@@ -2,40 +2,69 @@
 <html lang="en"><head><meta charset="utf-8"><title>Sukima</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#120d0c">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
 <style>
-:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
-html,body{height:100%;margin:0;background:#000;color:#fff;font:16px/1.45 "Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;overflow:hidden}
-button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #fff;outline-offset:2px}
-#app{position:relative;height:100%;max-width:calc(100vh*9/16);max-width:max(calc(100dvh*9/16),min(100vw,430px));margin:auto;overflow:hidden}
+:root{color-scheme:dark;--ink:#fff6ee;--dim:#c3b5ab;--bg:#120d0c;--card:#211917;--line:#43342f;--ac:#ff6a3d;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#app{position:relative;height:100%;max-width:max(calc(100dvh*9/16),min(100vw,430px));margin:auto;overflow:hidden;background:#000}
 #stage{position:absolute;inset:0;pointer-events:none}#stage iframe,#stage>div{width:100%;height:100%;border:0;display:block}
-#feed{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}#feed::-webkit-scrollbar{display:none}
+#feed{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;outline-offset:-3px}#feed::-webkit-scrollbar{display:none}
 .v{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
-.v .th{position:absolute;inset:0;background:#000 center/cover no-repeat;transition:opacity .25s}.v.on .th{opacity:0}
-.info{position:absolute;left:0;right:72px;bottom:0;padding:60px 16px calc(24px + env(safe-area-inset-bottom));text-shadow:0 1px 4px #000}
-.info b{display:block;font-size:15px}.info p{margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.side button,.side a{line-height:1.15}.side{position:absolute;right:8px;bottom:calc(28px + env(safe-area-inset-bottom));display:grid;gap:12px}
-.side button,.side a{width:60px;min-height:48px;border:0;border-radius:16px;background:#000a;color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;text-decoration:none}
-.side [aria-pressed=true]{background:#fff;color:#000}
-#tabs{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:linear-gradient(#000b,#0000)}
-#tabs button,.btn{flex:none;min-height:44px;border:0;border-radius:22px;padding:0 16px;background:#000a;font-weight:700}#tabs [aria-pressed=true],.btn{background:#fff;color:#000}
-#msg{position:absolute;left:16px;right:16px;top:42%;z-index:2;text-align:center;font-weight:700;text-shadow:0 1px 4px #000;pointer-events:none}
-#unmute{position:absolute;z-index:3;top:calc(72px + env(safe-area-inset-top));left:12px}
+.v::after{content:"";position:absolute;inset:auto 0 0;height:42%;background:linear-gradient(#0000,#000c);pointer-events:none}
+.th{position:absolute;inset:0;background:#000 center/cover no-repeat;transition:opacity .3s}.v.on .th{opacity:0}
+.info,.side{position:absolute;z-index:1;bottom:calc(22px + var(--sb))}
+.info{left:16px;right:84px}.info p{margin:8px 0 0;font-size:17px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 3px #0009;overflow-wrap:anywhere}.info p.all{-webkit-line-clamp:9}
+.who{display:flex;align-items:center;gap:10px}.who b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 3px #0009}
+.who button{flex:none;min-height:34px;padding:0 14px;border-radius:17px;background:var(--ink);color:#1a1110;font-size:13px;font-weight:700;position:relative}.who button::after{content:"";position:absolute;inset:-6px 0}
+.who [aria-pressed=true]{background:#fff3;color:var(--ink)}
+.side{right:8px;display:grid;gap:14px}.side button,.side a{width:60px;display:grid;justify-items:center;gap:3px;color:var(--ink);font-size:13px;font-weight:700;text-decoration:none;text-shadow:0 1px 3px #000}
+.side span{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#120d0c8c;transition:background .15s,scale .15s}.side button:active span{scale:.88}
+.side [aria-pressed=true] span{background:var(--ink);color:#1a1110}.side [data-a=save][aria-pressed=true] span{background:var(--ac)}.side [data-a=save][aria-pressed=true] svg{fill:currentColor}
+#bar{position:absolute;z-index:3;left:0;right:0;bottom:0;height:3px;background:#fff3;pointer-events:none}#bar i{display:block;height:100%;background:var(--ac);transform-origin:0;transform:scaleX(0)}
+header{position:absolute;inset:0 0 auto;z-index:4;display:flex;align-items:center;padding:calc(4px + var(--st)) 6px 26px 0;background:linear-gradient(#000b,#0000);pointer-events:none}header>*{pointer-events:auto}
+#tabs{flex:1;display:flex;overflow-x:auto;scrollbar-width:none;padding-left:6px;mask-image:linear-gradient(90deg,#000 86%,#0000)}#tabs::-webkit-scrollbar{display:none}#tabs::after{content:"";flex:0 0 36px}
+#tabs button{flex:none;min-height:48px;padding:0 10px;font-weight:700;color:#ffffffb8;position:relative;text-shadow:0 1px 3px #0009}#tabs [aria-pressed=true]{color:#fff}
+#tabs [aria-pressed=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:7px;height:3px;border-radius:2px;background:var(--ac)}
+#mb{flex:none;width:48px;height:48px;display:grid;place-items:center}
+#msg{position:absolute;inset:0;z-index:2;margin:0;padding:0 40px;display:grid;align-content:center;justify-items:center;text-align:center;pointer-events:none;background:var(--bg)}#msg:empty{display:none}
+#msg::before{content:"";width:64px;height:92px;margin-bottom:22px;border-radius:4px;background:linear-gradient(90deg,#4a3a34 46%,var(--ac) 46% 54%,#4a3a34 54%)}
+#msg.wait::before{animation:door 1.3s ease-in-out infinite alternate}@keyframes door{from{background:linear-gradient(90deg,#4a3a34 46%,var(--ac) 46% 54%,#4a3a34 54%);opacity:.55}to{opacity:1;transform:scaleX(1.12)}}
+#msg.over{inset:auto 16px calc(120px + var(--sb));background:var(--card);padding:14px 18px;border-radius:14px}#msg.over::before{display:none}
+#pau{position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;width:84px;height:84px;border-radius:50%;background:#120d0ca6;display:grid;place-items:center;pointer-events:none}#pau svg{fill:currentColor;margin-left:5px}
+#pop{position:absolute;z-index:3;left:50%;top:50%;translate:-50% -50%;color:var(--ac);pointer-events:none;opacity:0}#pop svg{fill:currentColor}#pop.go{animation:pop .7s ease-out}@keyframes pop{0%{opacity:0;scale:.5}25%{opacity:1;scale:1.15}60%{opacity:1;scale:1}100%{opacity:0}}
+#unmute{position:absolute;z-index:4;top:calc(64px + var(--st));left:50%;translate:-50% 0;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:23px;background:var(--ink);color:#1a1110;font-weight:700;white-space:nowrap}
+#toast{position:absolute;z-index:5;left:16px;right:16px;bottom:calc(24px + var(--sb));display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding:4px 6px 4px 18px;border-radius:14px;background:var(--ink);color:#1a1110}#toast button{min-height:44px;padding:0 14px;font-weight:700;color:#a83310}
 [hidden]{display:none!important}
-dialog{width:min(94vw,480px);max-height:88%;border:0;border-radius:20px;background:#1b1b1d;color:#fff;padding:22px;overflow:auto}dialog::backdrop{background:#000b}
-h1,h2{line-height:1.2;margin:0 0 10px}h2{font-size:18px;margin-top:22px}ol{padding-left:20px}a{color:#9cc7ff}
-input{width:100%;min-height:48px;border-radius:12px;border:1px solid #777;background:#000;padding:0 12px;margin:6px 0 10px;font-size:16px}
-.li{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid #444;padding:8px 0}.li button{min-height:44px;border:0;background:none;text-decoration:underline}.li a{overflow-wrap:anywhere}
+dialog{width:100%;max-width:520px;max-height:90%;margin:auto auto 0;border:0;border-radius:24px 24px 0 0;background:var(--card);color:var(--ink);padding:0 20px calc(28px + var(--sb));overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:#000a}
+@media(min-width:700px){dialog{margin:auto;border-radius:24px}}
+.hd{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;margin:0 -20px;padding:14px 10px 10px 20px;background:var(--card)}.hd button{width:48px;height:48px;display:grid;place-items:center}
+h1{font:400 28px/1.2 "Dela Gothic One",sans-serif;margin:0}h2{font-size:19px;line-height:1.3;margin:0 0 4px}
+dialog section,dialog details{padding:20px 0;border-top:1px solid var(--line)}dialog section:first-of-type{border-top:0;padding-top:6px}summary{font-size:19px;font-weight:700;min-height:32px;cursor:pointer}
+dialog p,label{color:var(--dim);margin:0 0 10px;display:block}ol{padding-left:22px;color:var(--dim)}a{color:#ff9d7d}
+.f{display:flex;gap:8px}input{flex:1;width:100%;min-height:50px;border-radius:14px;border:1.5px solid #8a7067;background:var(--bg);padding:0 14px;font-size:16px}input::placeholder{color:#9d8c83}
+.btn{flex:none;min-height:50px;border-radius:14px;padding:0 18px;background:var(--ink);color:#1a1110;font-weight:700}.btn.lo{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px #8a7067;min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;box-shadow:inset 0 0 0 1.5px #8a7067;font-weight:700}.chips [aria-pressed=true]{background:var(--ac);color:#1a0d08;box-shadow:none}
+.li{display:flex;gap:10px;align-items:center;justify-content:space-between;min-height:52px}.li a{color:var(--ink);text-decoration:none;font-weight:700}.li button{min-height:44px;padding:0 4px;color:var(--dim);text-decoration:underline}
+#sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}#sv.none{display:block;color:var(--dim)}#sv .li{display:block}#sv a{display:block;font-size:14px;line-height:1.4;font-weight:500}#sv i{display:block;aspect-ratio:9/14;border-radius:12px;background:#000 center/cover;margin-bottom:6px}#sv em{font-style:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#sv button{font-size:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <div id="app"><div id="stage"><div id="yt"></div></div><main id="feed" tabindex="0" aria-label="Japanese short videos"></main>
-<nav id="tabs"></nav><p id="msg" role="status"></p><button id="unmute" class="btn" hidden>Tap for sound</button></div>
-<dialog id="set"><h1>Sukima</h1><p>Short videos made in Japan, for Japanese viewers.</p>
-<form id="kf"><h2>YouTube API key</h2><p>Free from Google. It stays in this browser and is only sent to YouTube.</p>
+<p id="msg" role="status"></p><div id="pau" hidden><svg width="38" height="38" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div><div id="pop"><svg width="110" height="110" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></div><div id="bar"><i></i></div>
+<header><nav id="tabs" lang="ja"></nav><button id="mb" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></header>
+<button id="unmute" hidden><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 010 6"/></svg>Tap for sound</button><div id="toast" lang="ja" role="status" hidden><span></span><button>元に戻す</button></div></div>
+<dialog id="set"><div class="hd"><h1 lang="ja">すきま</h1><button id="close" aria-label="Close"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+<section class="need"><h2>What you’re into</h2><form id="mf"><label for="mi">These lead your feed. Japanese works best.</label><div class="f"><input id="mi" autocomplete="off" placeholder="例：格闘技, 猫"><button class="btn">Save</button></div><div class="chips" id="sg" lang="ja"></div></form></section>
+<section class="need"><h2>Saved</h2><div id="sv"></div></section>
+<section class="need"><h2>Channels you follow</h2><form id="cf"><label for="ch">Add one by its @handle</label><div class="f"><input id="ch" placeholder="@handle" autocomplete="off" autocapitalize="none"><button class="btn">Add</button></div><p id="cmsg" role="status"></p></form><div id="chs"></div></section>
+<section class="need"><h2>What it has learned</h2><p id="lt"></p><button class="btn lo" id="fg" type="button">Start over</button></section>
+<details id="kd"><summary>YouTube key</summary><form id="kf"><p>Free from Google. It stays in this browser and is only sent to YouTube.</p>
 <ol><li>Open the <a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" target="_blank" rel="noopener">YouTube Data API page</a> and press Enable.</li><li>Under Credentials, create an API key.</li><li>Restrict it to the YouTube Data API and to this site: <b id="org"></b></li></ol>
-<label for="key">Key</label><input id="key" type="password" autocomplete="off"><button class="btn">Save key</button></form>
-<form id="mf"><h2>What you’re into</h2><label for="mi">Topics, separated by commas. Japanese works best.</label><input id="mi" autocomplete="off" placeholder="例：格闘技, 猫, ラーメン"><button class="btn">Save topics</button></form>
-<form id="cf"><h2>Channels you follow</h2><label for="ch">Add a channel by its @handle</label><input id="ch" placeholder="@handle" autocomplete="off"><button class="btn">Add channel</button><p id="cmsg" role="status"></p><div id="chs"></div></form>
-<h2>What it has learned</h2><p id="lt"></p><button class="btn" id="fg" type="button">Start over</button><h2>Saved videos</h2><div id="sv"></div><p><button class="btn" id="close">Close</button></p></dialog>
+<label for="key">Key</label><div class="f"><input id="key" type="password" autocomplete="off"><button class="btn">Save</button></div></form></details></dialog>
 <script>
 {
 // Edit these: each tab picks one of its searches at random. One search costs 100 of the 10,000 free daily units.
@@ -44,7 +73,8 @@ const $=i=>document.getElementById(i),feed=$('feed');
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('shorts.'+k))??d}catch{return d}},store=(k,v)=>{try{localStorage.setItem('shorts.'+k,JSON.stringify(v))}catch{}};
 let key=load('key',''),tab=load('tab','おすすめ'),seen=load('seen',[]),saved=load('saved',[]),chans=load('chans',[]),cc=load('cc',true),likes=load('likes',{q:{},c:{}}),mine=load('mine',[]),pool=[],t0=0,looped=false;
 let items=[],cur=-1,player,ready=false,muted=true,busy=null,gen=0,fails=0;const pages={};
-const say=t=>$('msg').textContent=t;
+const say=t=>{const m=$('msg');m.textContent=t;m.className=(t.endsWith('…')?'wait':'')+(items.length?' over':'')};
+let tT;const toast=(t,undo)=>{const e=$('toast');e.firstChild.textContent=t;e.lastChild.onclick=()=>{undo();e.hidden=true};e.hidden=false;clearTimeout(tT);tT=setTimeout(()=>e.hidden=true,4500)};
 const api=async(p,q)=>{const r=await fetch(`https://www.googleapis.com/youtube/v3/${p}?`+new URLSearchParams({...q,key}));const j=await r.json();if(!r.ok)throw Error(/quota/i.test(j.error?.errors?.[0]?.reason||'')?'quota':j.error?.message||'YouTube error');return j};
 const secs=d=>{const m=/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(d||'');return m?(+m[1]||0)*3600+(+m[2]||0)*60+(+m[3]||0):1e9};
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
@@ -80,41 +110,47 @@ async function more(){
   finally{if(g===gen){busy=null;if(fails<4&&(items.length-cur<8||pool.length<20))more()}}}
 function judge(){const v=items[cur];if(!v||!t0)return;const s=(Date.now()-t0)/1000;t0=0;let f=0;try{f=player.getCurrentTime()/player.getDuration()}catch{}
   if(looped||f>.8)bump(v,1);else if(s<4&&!saved.some(x=>x.id===v.id)&&!chans.some(c=>c.id===v.cid))bump(v,-.5)}
-function slide(v){const s=document.createElement('section');s.className='v';s.innerHTML='<div class="th"></div><div class="info"><b></b><p></p></div><div class="side"><button data-a="save">Save</button><button data-a="follow">Follow</button><button data-a="no">Not for me</button><button data-a="cc">字幕</button><a target="_blank" rel="noopener">Open</a></div>';
+function slide(v){const s=document.createElement('section');s.className='v';s.innerHTML=`<div class="th"></div><div class="info" lang="ja"><div class="who"><b></b><button data-a="follow"></button></div><p></p></div><div class="side" lang="ja"><button data-a="save"><span><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12V21l-6-4.5L6 21z"/></svg></span>保存</button><button data-a="no" aria-label="興味なし, not interested"><span><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></span>興味なし</button><button data-a="cc"><span><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 14.5h6M16 14.5h1M7 11h2M12 11h5"/></svg></span>字幕</button><a target="_blank" rel="noopener" aria-label="開く, open in YouTube"><span><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5v14h14v-5M14 4h6v6M20 4l-9 9"/></svg></span>開く</a></div>`;
   s.querySelector('.th').style.backgroundImage=`url("https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg")`;s.querySelector('b').textContent=v.c;s.querySelector('p').textContent=v.t;s.querySelector('a').href='https://www.youtube.com/shorts/'+encodeURIComponent(v.id);s.v=v;marks(s);return s}
-function marks(s){const p=(a,on)=>s.querySelector(`[data-a=${a}]`).setAttribute('aria-pressed',on);p('save',saved.some(x=>x.id===s.v.id));p('follow',chans.some(c=>c.id===s.v.cid));p('cc',cc)}
+function marks(s){const p=(a,on)=>s.querySelector(`[data-a=${a}]`).setAttribute('aria-pressed',on);p('save',saved.some(x=>x.id===s.v.id));p('follow',chans.some(c=>c.id===s.v.cid));p('cc',cc);s.querySelector('[data-a=follow]').textContent=chans.some(c=>c.id===s.v.cid)?'フォロー中':'フォロー'}
 const allMarks=()=>[...feed.children].forEach(marks);
 const place=()=>{$('stage').style.transform=`translateY(${Math.max(cur,0)*feed.clientHeight-feed.scrollTop}px)`};
 function play(){if(!ready||!items[cur])return;player.loadVideoById(items[cur].id)}
-function track(){place();const i=Math.round(feed.scrollTop/feed.clientHeight);if(i===cur||!items[i])return;judge();feed.children[cur]?.classList.remove('on');cur=i;looped=false;place();play();
+function track(){place();const i=Math.round(feed.scrollTop/feed.clientHeight);if(i===cur||!items[i])return;judge();feed.children[cur]?.classList.remove('on');cur=i;looped=false;$('pau').hidden=true;place();play();
   seen=[...seen.filter(x=>x!==items[i].id),items[i].id].slice(-3000);store('seen',seen);if(items.length-i<8){if(fails<9)fails=0;more()}}
 feed.addEventListener('scroll',track);new ResizeObserver(()=>{feed.scrollTop=Math.max(cur,0)*feed.clientHeight;place()}).observe(feed);
+setInterval(()=>{let f=0;try{f=player.getCurrentTime()/player.getDuration()||0}catch{}$('bar').firstChild.style.transform=`scaleX(${feed.children[cur]?.classList.contains('on')?Math.min(f,1):0})`},250);
 const step=d=>feed.scrollTo({top:Math.max(0,cur+d)*feed.clientHeight,behavior:'smooth'});
 const captions=()=>{try{cc?(player.loadModule('captions'),player.setOption('captions','track',{languageCode:'ja'})):player.unloadModule('captions')}catch{}};
 window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{width:'100%',height:'100%',playerVars:{autoplay:1,mute:1,controls:0,playsinline:1,rel:0,fs:0,disablekb:1,hl:'ja',cc_lang_pref:'ja',cc_load_policy:cc?1:0,origin:location.origin},events:{
   onReady(){ready=true;player.mute();$('unmute').hidden=false;play()},
-  onStateChange(e){if(e.data===1){feed.children[cur]?.classList.add('on');t0||=Date.now();captions()}if(e.data===0){looped=true;player.seekTo(0);player.playVideo()}},
+  onStateChange(e){if(e.data===1){feed.children[cur]?.classList.add('on');t0||=Date.now();captions()}$('pau').hidden=e.data!==2||$('set').open;if(e.data===0){looped=true;player.seekTo(0);player.playVideo()}},
   onError(){t0=0;const s=feed.children[cur];if(s)s.querySelector('p').textContent='This video can’t play here. Skipping.';const at=cur;setTimeout(()=>cur===at&&step(1),900)}}})};
 {const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>say('Couldn’t reach YouTube.');document.head.append(s)}
 $('unmute').onclick=()=>{muted=false;player.unMute();player.setVolume(100);player.playVideo();$('unmute').hidden=true};
-feed.addEventListener('click',e=>{const s=e.target.closest('.v'),a=e.target.closest('[data-a]')?.dataset.a;if(!s||e.target.closest('a'))return;
-  if(!a){if(!ready)return;if(muted)return $('unmute').click();return player.getPlayerState()===1?player.pauseVideo():player.playVideo()}
-  if(a==='no'){bump(s.v,-6);t0=0;pool=pool.filter(v=>v.cid!==s.v.cid);const ahead=items.slice(cur+1);items.length=cur+1;while(feed.children.length>cur+1)feed.lastChild.remove();pool.push(...ahead.filter(v=>v.cid!==s.v.cid));fill();if(fails<9)fails=0;more();step(1);return}
+let tapT=0;feed.addEventListener('click',e=>{const s=e.target.closest('.v'),a=e.target.closest('[data-a]')?.dataset.a;if(!s||e.target.closest('a'))return;
+  if(!a){if(!ready)return;if(muted)return $('unmute').click();if(e.target.closest('.info p'))return e.target.classList.toggle('all');
+    if(tapT){clearTimeout(tapT);tapT=0;if(!saved.some(x=>x.id===s.v.id))s.querySelector('[data-a=save]').click();const o=$('pop');o.classList.remove('go');void o.offsetWidth;return o.classList.add('go')}
+    return tapT=setTimeout(()=>{tapT=0;player.getPlayerState()===1?player.pauseVideo():player.playVideo()},260)}
+  if(a==='no'){const c=s.v.cid,old=likes.c[c]||0;toast(s.v.c+' を非表示にしました',()=>{likes.c[c]=old;store('likes',likes)});bump(s.v,-12);t0=0;pool=pool.filter(v=>v.cid!==s.v.cid);const ahead=items.slice(cur+1);items.length=cur+1;while(feed.children.length>cur+1)feed.lastChild.remove();pool.push(...ahead.filter(v=>v.cid!==s.v.cid));fill();if(fails<9)fails=0;more();step(1);return}
   if(a==='save'){const on=saved.some(x=>x.id===s.v.id);bump(s.v,on?-3:3);saved=on?saved.filter(x=>x.id!==s.v.id):[s.v,...saved];store('saved',saved)}
   if(a==='follow'){const on=chans.some(c=>c.id===s.v.cid);if(!on&&blocked(s.v.cid))likes.c[s.v.cid]=0;chans=on?chans.filter(c=>c.id!==s.v.cid):[...chans,{id:s.v.cid,n:s.v.c}];store('chans',chans);tabs()}
   if(a==='cc'){cc=!cc;store('cc',cc);captions()}allMarks()});
 document.addEventListener('keydown',e=>{if($('set').open||e.target.matches('input'))return;if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();step(1)}if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();step(-1)}});
 function reset(){gen++;busy=null;fails=0;items=[];pool=[];cur=-1;t0=0;feed.replaceChildren();feed.scrollTop=0;if(ready)player.stopVideo();more()}
-function tabs(){const T=['おすすめ',...(chans.length?['フォロー']:[]),...Object.keys(TOPICS)];if(!T.includes(tab))tab='おすすめ';$('tabs').innerHTML='<button data-set>Menu</button>'+T.map(t=>`<button data-t="${t}" aria-pressed="${t===tab}">${t}</button>`).join('')}
-$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('set'in b.dataset)return menu();tab=b.dataset.t;store('tab',tab);tabs();reset()};
-function rows(el,a,label,href,rm){el.replaceChildren(...a.map(x=>{const d=document.createElement('div');d.className='li';const l=document.createElement('a');l.textContent=label(x);l.href=href(x);l.target='_blank';l.rel='noopener';const b=document.createElement('button');b.type='button';b.textContent='Remove';b.onclick=()=>{rm(x);lists();allMarks();tabs()};d.append(l,b);return d}));if(!a.length)el.textContent='None yet.'}
+function tabs(){const T=['おすすめ',...(chans.length?['フォロー']:[]),...Object.keys(TOPICS)];if(!T.includes(tab))tab='おすすめ';$('tabs').innerHTML=T.map(t=>`<button data-t="${t}" aria-pressed="${t===tab}">${t}</button>`).join('')}
+$('mb').onclick=()=>menu();$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;store('tab',tab);tabs();reset()};
+function rows(el,a,label,href,rm){el.replaceChildren(...a.map(x=>{const d=document.createElement('div');d.className='li';const l=document.createElement('a');if(el.id==='sv'){const i=document.createElement('i'),m=document.createElement('em');i.style.backgroundImage=`url("https://i.ytimg.com/vi/${encodeURIComponent(x.id)}/hqdefault.jpg")`;m.textContent=label(x);l.append(i,m)}else l.textContent=label(x);l.href=href(x);l.target='_blank';l.rel='noopener';const b=document.createElement('button');b.type='button';b.textContent='Remove';b.onclick=()=>{rm(x);lists();allMarks();tabs()};d.append(l,b);return d}));el.classList.toggle('none',!a.length);if(!a.length)el.textContent=el.id==='sv'?'Double-tap a video to save it here.':''}
 function lists(){rows($('chs'),chans,c=>c.n,c=>'https://www.youtube.com/channel/'+encodeURIComponent(c.id),c=>{chans=chans.filter(x=>x!==c);store('chans',chans)});rows($('sv'),saved,v=>v.t,v=>'https://www.youtube.com/shorts/'+encodeURIComponent(v.id),v=>{saved=saved.filter(x=>x!==v);store('saved',saved)})}
-function menu(){if(ready)player.pauseVideo();$('org').textContent=location.origin+'/*';$('key').value=key;$('mi').value=mine.join(', ');learned();lists();$('set').showModal()}
-$('close').onclick=()=>$('set').close();$('set').addEventListener('close',()=>{if(ready&&items.length)player.playVideo();if(!key)say('Add a YouTube API key in Menu to start.')});
+function menu(){if(ready)player.pauseVideo();$('org').textContent=location.origin+'/*';$('key').value=key;$('mi').value=mine.join(', ');learned();lists();sugg();document.querySelectorAll('.need').forEach(x=>x.hidden=!key);$('kd').open=!key;$('pau').hidden=true;$('set').showModal();$('set').scrollTop=0}
+$('close').onclick=()=>$('set').close();$('set').onclick=e=>{if(e.target===$('set'))$('set').close()};$('set').addEventListener('close',()=>{if(ready&&items.length)player.playVideo();if(!key)say('Add your YouTube key in the menu to start.')});
 $('kf').onsubmit=e=>{e.preventDefault();key=$('key').value.trim();store('key',key);$('set').close();reset()};
 const learned=()=>{const a=Object.entries(likes.q).filter(x=>x[1]>=1).sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>x[0]),n=Object.values(likes.c);$('lt').textContent=(a.length?'You seem to like: '+a.join('、')+'. ':'Nothing much yet. Watch what you like to the end and swipe past the rest. ')+`${n.filter(x=>x>=2).length} favorite channels, ${n.filter(x=>x<=-2).length} hidden.`};
+const terms=()=>[...new Set($('mi').value.split(/[,、，\n]/).map(x=>x.trim()).filter(Boolean))].slice(0,20);
+const sugg=()=>{const t=terms();$('sg').innerHTML=['格闘技','柴犬','ラーメン','漫才','アニメ','鉄道','キャンプ','歴史','怖い話','料理'].map(x=>`<button type="button" aria-pressed="${t.includes(x)}">${x}</button>`).join('')};
+$('sg').onclick=e=>{const x=e.target.closest('button')?.textContent;if(!x)return;const t=terms();$('mi').value=(t.includes(x)?t.filter(y=>y!==x):[...t,x]).join(', ');sugg()};$('mi').oninput=()=>sugg();
 $('fg').onclick=()=>{likes={q:{},c:{}};store('likes',likes);learned()};
-$('mf').onsubmit=e=>{e.preventDefault();mine=[...new Set($('mi').value.split(/[,、，\n]/).map(x=>x.trim()).filter(Boolean))].slice(0,20);store('mine',mine);tab='おすすめ';store('tab',tab);$('set').close();tabs();reset()};
+$('mf').onsubmit=e=>{e.preventDefault();mine=terms();store('mine',mine);tab='おすすめ';store('tab',tab);$('set').close();tabs();reset()};
 $('cf').onsubmit=async e=>{e.preventDefault();const h=$('ch').value.trim(),m=$('cmsg');if(!h)return;if(!key){m.textContent='Save a key first.';return}
   try{const c=(await api('channels',{part:'snippet',forHandle:h})).items?.[0];if(!c)throw Error('No channel has that handle.');if(!chans.some(x=>x.id===c.id))chans.push({id:c.id,n:c.snippet.title});store('chans',chans);$('ch').value='';m.textContent='Added.';lists();tabs();allMarks()}catch(x){m.textContent=x.message}};
 tabs();key?more():menu();
