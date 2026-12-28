@@ -1,0 +1,795 @@
+明白	めいはく		7	0	obvious; clear; plain; evident
+明白;偸閑;白地	あからさま		0	1	plain; frank; candid; open
+明かん	あかん;アカン		0	1	useless; no good; hopeless
+涎	よだれ		5	1	drool
+舎路	シアトル		3	1	Seattle
+夷;戎	えびす		1	0	provincial (i.e. a person who lives far from the city)|brutish, unsophisticated warrior (esp. used by Kyoto samurai to refer to samurai from eastern Japan)|foreigner; barbarian
+萎える	なえる	1	3	0	to lose strength; to become weak; to disappear (of energy, drive, etc.)|to wither; to droop; to wilt|to feel demotivated; to lose interest; to become disappointed
+萎びる	しなびる	1	0	1	to shrivel (e.g. cut vegetables, skin); to wilt; to fade; to wither
+萎れる;凋れる;悄れる	しおれる	1	5	1	to wither; to wilt; to droop; to fade|to be dejected; to be disheartened; to be depressed; to be crestfallen
+萎靡	いび		0	0	decline; decay
+えのき茸;榎茸	えのきたけ;えのきだけ;エノキタケ;エノキダケ		0	1	enoki mushroom (Flammulina velutipes); winter mushroom; velvet shank; enokitake
+炎;焔	ほのお;ほむら		7	0	flame; blaze|flames (of intense emotion, e.g. love, jealousy, anger); passion
+炎光	えんこう		0	0	flame
+炎暑	えんしょ		1	0	heat wave; intense heat
+炎症	えんしょう		4	0	inflammation; irritation
+炎症病巣	えんしょうびょうそう		0	0	inflamed part; site of inflammation
+炎上	えんじょう		4	0	going up in flames; destruction by fire (esp. of a large building)|stirring up a storm of criticism online (of an article, tweet, statement, etc.); becoming the target of an Internet pitchfork mob
+炎色;焔色	えんしょく		0	0	flame (color, colour); flame scarlet; bright reddish; orange
+炎天	えんてん		4	0	blazing heat; scorching sun
+炎天下	えんてんか		0	0	under blazing sun
+炎熱	えんねつ		1	0	sweltering heat
+鴎;鷗	かもめ;かまめ;カモメ		0	1	common gull (Larus canus); mew gull|gull (Laridae spp.); seagull
+開ける;空ける;明ける	あける	1	5	0	to open (a door, etc.); to unwrap (e.g. parcel, package); to unlock|to open (for business, etc.)|to empty; to remove; to make space; to make room|to move out; to clear out|to be away from (e.g. one's house); to leave (temporarily)
+開け放す;明け放す	あけはなす	5	0	0	to open wide (doors, windows, etc.); to fling open
+階	かい		7	0	storey; story; floor|stairs|stage (in chronostratigraphy)|counter for storeys and floors of a building
+階下	かいか		1	0	lower floor; downstairs|bottom of the stairs; foot of the stairs
+階級	かいきゅう		7	0	(social) class|rank; grade
+階級章	かいきゅうしょう		0	0	rank insignia
+階級闘争	かいきゅうとうそう		1	0	class struggle; class warfare; class conflict
+階数	かいすう		0	0	number of stairs or stories (storeys)|rank; order
+階層	かいそう		4	0	class; level; stratum; layer
+階段	かいだん		7	0	stairs; stairway; staircase
+鈎虫	こうちゅう		0	0	hookworm
+伎楽	ぎがく		0	0	ancient music
+伎女;妓女	ぎじょ		0	0	woman entertainer; prostitute
+忌み;斎み;忌;斎	いみ		0	0	mourning; abstinence|taboo|religious purification|pure; holy
+忌む;斎む;諱む	いむ	5	0	0	to avoid; to refrain from; to shun|to detest
+騎行	きこう		0	0	horseback riding
+騎士	きし		4	0	samurai on horseback|(medieval) knight
+騎士道	きしどう		1	0	chivalry
+騎射	きしゃ		0	0	shooting on horseback; equestrian archery
+騎手	きしゅ		5	0	horseman; rider; jockey
+騎乗	きじょう		1	0	riding (on horseback); mounting (a horse)
+騎馬	きば		4	0	horse riding; horseback riding; horseback rider
+騎馬戦	きばせん		0	0	mock cavalry battle; piggyback fight
+騎兵	きへい		1	0	cavalry; cavalryman; trooper
+騎兵隊	きへいたい		0	0	cavalry
+技;伎	わざ;ぎ		7	0	technique; art; skill; move
+技能;伎能	ぎのう		7	0	technical skill; ability; capacity
+技量;技倆;伎倆	ぎりょう		1	0	ability; competency; talent; skill
+空き地;あき地;明き地;空地	あきち		6	0	vacant land; unoccupied ground; empty lot
+恵比寿;恵比須;戎;夷;蛭子	えびす;ゑびす=恵比寿,恵比須;えべす=恵比須;ひるこ=蛭子		4	0	Ebisu; god of fishing and commerce
+茎	くき		6	0	stalk; stem
+撃つ;討つ;射つ	うつ	5	7	0	to shoot (at)|to attack; to defeat; to destroy; to avenge
+見事;美事	みごと		7	0	splendid; magnificent; excellent; fine|utter (esp. defeat); total; complete
+后;妃	きさき;きさい=后		1	0	empress; queen
+后宮	こうぐう		0	0	empress's palace; queen's palace|empress; queen
+斎	とき		0	0	meals exchanged by parishioners and priests
+斎く	いつく	5	0	0	to worship; to enshrine
+斎み垣	いみがき		0	0	shrine fence
+忌み日;忌日;斎日	いみび		0	0	unlucky day (according to astrology); (previously a) death anniversary; purification and fast day
+斎戒	さいかい		0	0	purification
+斎戒沐浴;斎戒もく浴	さいかいもくよく		0	0	purification; washing
+斎垣;忌垣	いがき		0	0	fence around a shrine
+斎宮	さいぐう		0	0	the ancient imperial princesses serving at the Ise shrine
+斎主	さいしゅ		0	0	master of religious ceremonies
+斎場	さいじょう		5	0	funeral hall|ceremony site
+斎日	さいじつ;さいにち		0	0	fast day
+斎服	さいふく		0	0	priestly vestments, esp. white silk robes worn at festivals
+崎;岬;埼;碕;﨑	さき		5	0	small peninsula; cape; promontory; headland
+上手い;美味い;旨い;巧い;甘い;美い	うまい	i	3	1	skillful; skilful; clever; expert|delicious; appetizing; appetising; tasty|fortunate; splendid; promising
+舎営	しゃえい		0	0	billeting; quarters
+舎監	しゃかん		0	0	dormitory dean
+舎兄	しゃけい		0	0	one's elder brother
+舎宅	しゃたく		0	0	residence
+舎弟	しゃてい		1	0	one's younger brother|underling (e.g. in yakuza); junior male peer; sworn younger brother
+舎利	しゃり;さり		1	0	bones left after cremation (esp. those of a Buddha or Boddhisatva)|grain of rice; cooked rice
+舎利塩	しゃりえん		0	0	Epsom salts; magnesium sulfate
+舎利別	しゃりべつ		0	0	syrup
+祝い;祝;斎	いわい;ゆわい		7	0	congratulation; congratulations; celebration; festival|congratulatory gift; present
+祝う;斎う	いわう	5	6	0	to celebrate; to congratulate; to observe (a festival)|to present (a gift) in celebration; to drink in celebration|to wish for (a happy future, good fortune, etc.); to pray for
+針;鉤;鈎	はり;ち=鉤,鈎		7	0	needle; pin|hook|stinger; thorn|hand (e.g. clock, etc.); pointer|staple (for a stapler)
+税引き	ぜいびき;ぜいひき		4	0	tax excluded
+税引前当期利益	ぜいびきまえとうきりえき		0	0	income before taxes; gross income
+税額	ぜいがく		5	0	amount of tax
+税関	ぜいかん		7	0	customs; customs house
+税金	ぜいきん		7	0	tax; duty
+税金申告	ぜいきんしんこく		0	0	tax return
+税収	ぜいしゅう		5	0	tax yields; revenue
+税制	ぜいせい		5	0	tax system
+税制改革	ぜいせいかいかく		0	0	tax reform
+税別	ぜいべつ		0	0	tax not included (in price); tax separate
+税別価格	ぜいべつかかく		0	0	price without tax included
+税法	ぜいほう		4	0	taxation law
+税務	ぜいむ		5	0	taxation business
+税務署	ぜいむしょ		6	0	tax office
+税理士	ぜいりし		4	0	tax counsellor; tax counselor; licensed tax accountant
+税率	ぜいりつ		5	0	tariff|tax rate
+疎い	うとい	i	0	0	distant (from someone); aloof; estranged|knowing little (of); ill-informed (about); ignorant (of); unfamiliar (with)
+疎か	おろそか		5	1	negligent; neglectful; careless; remiss
+疎ましい	うとましい	i	0	0	disagreeable; unpleasant; adverse; unsympathetic
+疎む	うとむ	5	0	0	to shun; to avoid; to ostracize; to neglect
+疎ら	まばら		5	1	sparse; thin; scattered; straggling
+疎んじる	うとんじる	1	0	0	to shun; to avoid; to ostracize; to neglect
+疎遠	そえん		6	0	estrangement; alienation; neglecting to stay in contact
+疎開	そかい		4	0	dispersal; evacuation; removal|spreading out (troops); deployment
+疎開者	そかいしゃ		0	0	evacuee
+疎外;疏外	そがい		6	0	estrangement; neglect; alienation|casting out; ostracism; giving the cold shoulder
+疎外感	そがいかん		0	0	feeling of alienation
+疎隔	そかく		0	0	alienation
+疎結合ニューラルネットワーク	そけつごうニューラルネットワーク		0	0	sparsely connected neural network
+疎通;疏通	そつう		4	0	(mutual) understanding; communication|passing without obstruction
+疎漏;粗漏	そろう		0	0	carelessness; negligence; oversight
+礎	いしずえ		4	0	foundation stone; cornerstone
+礎石	そせき		1	0	foundation stone; cornerstone
+憎い;悪い	にくい	i	1	0	hateful; abominable; poor-looking; detestable|amazing; fantastic; admirable; lovely
+憎しみ	にくしみ		6	0	hatred
+憎まれっ子	にくまれっこ		0	0	hated child; bad kid
+憎まれ口;にくまれ口	にくまれぐち		0	0	abusive language
+憎まれ役	にくまれやく		0	0	thankless role; ungracious part
+憎む;悪む	にくむ	5	6	0	to hate; to detest
+憎らしい	にくらしい	i	5	0	odious; hateful; detestable; horrible|(speaking ironically) darling
+憎悪	ぞうお		6	0	hatred; abhorrence; loathing; detestation
+打ち破る;討ち破る;打破る;撃ち破る;うち破る	うちやぶる	5	1	0	to break; to smash; to defeat; to destroy
+萎む;凋む	しぼむ	5	5	1	to wither (of flowers, dreams, etc.); to wilt; to droop; to shrivel
+椎茸;香蕈	しいたけ;シイタケ		3	1	shiitake mushroom (Lentinula edodes)
+梯子;階子;梯	はしご;ていし=梯子;ハシゴ		5	1	ladder|stairs|going to several places in succession (e.g. barhopping)
+鼎談;てい談	ていだん		0	0	tripartite talk; three-man talk
+鼎立	ていりつ		0	0	triangular position; three-cornered contest
+鼎立戦	ていりつせん		0	0	three-way contest
+討ち果す;討ち果たす;打ち果す;打ち果たす	うちはたす	5	0	0	to slay; to kill
+討ち入る	うちいる	5	0	0	to break into (a house to kill the master); to raid
+討議	とうぎ		7	0	debate; discussion
+討伐	とうばつ		0	0	subjugation (using military force); suppression; subduing
+討論	とうろん		7	0	debate; discussion
+導き	みちびき		1	0	guidance
+導き出す;導きだす	みちびきだす	5	1	0	to draw (conclusion); to deduce; to derive
+導く	みちびく	5	5	0	to guide; to lead; to show the way; to conduct|to derive; to deduce
+導火線	どうかせん		1	0	fuse
+導出	どうしゅつ		0	0	derivation (e.g. in math, logic); drawing (conclusion, summary etc.); leading (e.g. to a conclusion, opinion, etc.)
+導体	どうたい		0	0	conductor (electricity)
+導通	どうつう		0	0	conduction
+導通抵抗	どうつうていこう		0	0	resistance (to conduction)
+導電	どうでん		0	0	conduction
+導電性	どうでんせい		0	0	conductivity
+導電体	どうでんたい		0	0	conductor (elec)
+導電度	どうでんど		0	0	conductivity
+導電率	どうでんりつ		0	0	conductivity
+導入	どうにゅう		7	0	introduction; bringing in; leading in; installation
+謎	なぞ		6	0	riddle; puzzle; enigma; mystery|enigmatic; mysterious
+美	び		7	0	beauty
+美しい;愛しい	うつくしい	i	7	0	beautiful; pretty; lovely; sweet
+美化	びか		6	0	beautification; glorification
+美学	びがく		4	0	esthetics; aesthetics
+美観	びかん		1	0	fine view; beautiful sight
+美空	みそら		0	0	beautiful sky
+美港	びこう		0	0	beautiful port
+美辞麗句	びじれいく		1	0	flowery words; rhetorical flourishes
+美醜	びしゅう		0	0	beauty or ugliness|personal appearance; looks
+美術	びじゅつ		7	0	art; fine arts
+美術学校	びじゅつがっこう		0	0	art school
+美術館	びじゅつかん		7	0	art gallery; art museum
+美術大学	びじゅつだいがく		0	0	college of the arts; university of the arts; art university
+美術品	びじゅつひん		0	0	work of art
+美女	びじょ		6	0	beautiful woman
+美少女	びしょうじょ		0	0	beautiful girl
+美少年	びしょうねん		1	0	handsome youth (male); pretty boy
+美粧院	びしょういん		0	0	beauty shop
+美人	びじん		7	0	beautiful woman
+美人局	つつもたせ		0	0	badger game; scheme in which a man and woman trick another man into a compromising situation for blackmail
+美大	びだい		0	0	college of the arts; university of the arts; art university
+美男	びなん;びだん		1	0	handsome man
+美的	びてき		1	0	esthetic; aesthetic
+美的嫌悪	びてきけんお		0	0	aesthetic aversion
+美点	びてん		1	0	virtue; charm; merit; good point
+美徳	びとく		1	0	virtue
+美姫	びき		0	0	beautiful maiden; beauty
+美風	びふう		0	0	beautiful custom; fine custom; good custom
+美貌	びぼう		4	0	beautiful face; good looks; beauty
+美味	びみ		1	0	good flavor; good flavour; delicacy; dainty
+美味しい	おいしい;オイシイ	i	5	1	delicious; tasty; sweet|attractive; appealing; convenient; favorable
+美名	びめい		1	0	good name; high reputation
+美容	びよう		7	0	beauty; good figure; (beautiful) appearance; (beautiful) features|beautification; beauty treatment; beauty culture; cosmetics
+美容院	びよういん		6	0	beauty parlour; beauty parlor; beauty salon; hairdressing salon
+美容師	びようし		4	0	beautician; cosmetician; hairdresser; hair stylist
+美容整形	びようせいけい		0	0	cosmetic surgery
+美容体操	びようたいそう		0	0	calisthenics; callisthenics
+明かす	あかす	5	6	0	to pass (the night); to spend|to reveal; to divulge; to disclose; to expose|to prove; to verify
+明かり取り;明り取り;明りとり;明かり採り	あかりとり		0	0	skylight; dormer; transom; dormer window
+明かり障子	あかりしょうじ		0	0	paper screen door for admitting light
+明くる;翌る	あくる		5	1	next (day, morning, etc.); following
+あくる日;明くる日	あくるひ		5	0	next day; following day
+明けましておめでとうございます	あけましておめでとうございます		0	0	Happy New Year
+明け渡す;明渡す;開け渡す	あけわたす	5	1	0	to vacate; to surrender (e.g. a castle); to give up (e.g. a position); to hand over (e.g. power)
+明け方;明方;明けがた	あけがた		6	0	dawn
+明らか;顕らか	あきらか		7	0	clear; obvious; evident; plain|bright; light
+明らかにする	あきらかにする	s	0	0	to make clear; to clarify; to disclose; to make public
+明らかになる	あきらかになる	5	0	0	to become clear|to be made public
+明らむ	あからむ	5	0	0	to become luminous at dawn (esp. the sky)
+明るい;明い	あかるい	i	7	0	light; well-lit; well-lighted|bright (of a colour); brightly-coloured; brightly-colored|cheerful; bright; spirited; sunny (e.g. disposition)|encouraging (for the future of a project, etc.); promising; of fair prospects|familiar (with); knowledgeable (about); well versed (in)
+明るさ	あかるさ		0	0	brightness; luminance; cheerfulness
+明暗	めいあん		7	0	light and darkness; light and shade
+明解	めいかい		1	0	clear explanation
+明快	めいかい		5	0	clear; clear-cut; lucid; unequivocal
+明確	めいかく		7	0	clear; precise; definite; distinct
+明記	めいき		6	0	clear writing; specification
+明言	めいげん		4	0	declaration; statement
+明細	めいさい		6	0	details; particulars; specifics|detailed; minute|detailed statement
+明細書	めいさいしょ		0	0	detailed statement; detailed account; minute description; specifications
+明察	めいさつ		0	0	discernment; penetration; insight; intellectual acumen
+明治維新	めいじいしん		0	0	Meiji Restoration
+明治時代	めいじじだい		0	0	Meiji period (1868-1912)
+明示	めいじ		4	0	elucidation; explicit statement; specification
+明澄	めいちょう		0	0	lucid; clear
+明星	みょうじょう		1	0	morning star; Venus|preeminent person (within their own field); star (of the stage, silver screen, etc.)
+明赤色	めいせきしょく		0	0	bright red
+明朝	みょうちょう		6	0	tomorrow morning
+明度	めいど		0	0	brightness; lightness
+明日葉;鹹草	あしたば;あしたぐさ=鹹草;アシタバ		0	1	Angelica keiskei (species of angelica, a herb of the parsley family)
+明晩	みょうばん		5	0	tomorrow evening
+明敏	めいびん		0	0	intelligence; discernment
+明文	めいぶん		1	0	explicit statement (e.g. law); express provision
+明瞭;明りょう;明亮;明了	めいりょう		6	0	clear; plain; distinct; obvious
+明瞭度	めいりょうど		0	0	articulation
+明朗	めいろう		6	0	cheerful; bright|clear; clean; honest; fair
+明晰;明晳	めいせき		1	0	clear; distinct
+与え	あたえ		1	0	gift; godsend
+与える	あたえる	1	6	0	to give (esp. to someone of lower status); to bestow; to grant; to confer|to provide; to afford; to offer; to supply|to assign|to cause|to pass (a variable to a function)
+与え主	あたえぬし		0	0	giver
+与する;組する	くみする	s	0	0	to take part in; to be a party to; to side with; to support
+与る	あずかる	5	0	1	to participate in; to take part in; to play a part in|to receive; to be given; to enjoy
+与件	よけん		0	0	postulate; given conditions; data
+与国	よこく		0	0	ally
+与信	よしん		0	0	credit
+与太	よた;ヨタ		0	0	idle talk; nonsense; rubbish; humbug|fool; idiot; good-for-nothing fellow|irresponsible; nonsensical
+与太る	よたる	5	0	0	to live a wicked life
+与太郎	よたろう		0	0	Yotaro (rakugo character)
+与太話;ヨタ話;よた話	よたばなし=与太話,よた話;ヨタばなし=ヨタ話		0	0	idle gossip; foolish talk; yarn
+与奪	よだつ		0	0	giving and taking; plundering
+与点	よてん		0	0	point given
+与党	よとう		7	0	ruling party; government party; party in power; government
+与野党	よやとう		5	0	ruling and opposition parties; parties in and out of power
+与力	よりき		0	0	feudal era police rank
+刎死	ふんし		0	0	decapitating oneself
+刎頚;刎頸	ふんけい		0	0	decapitation
+咎める	とがめる	1	5	0	to blame; to reproach; to censure; to rebuke|to question (a suspect); to challenge|to aggravate (an injury); to be aggravated; to get inflamed|to prick (one's conscience)
+咎人;科人	とがにん		0	0	offender; criminal
+蠎;蟒蛇	うわばみ;ウワバミ		0	1	large snake|heavy drinking; heavy drinker
+かぎ括弧;鉤括弧;鈎括弧;鍵括弧	かぎかっこ		0	1	square bracket; Japanese-style quotation marks
+斎部	いみべ;いんべ		0	0	ancient Shinto priestly family
+三;３;参;弎	さん;み		7	0	three|tri-
+舎	しゃ		4	0	hut; house|boarding house; school dormitory
+導管;道管	どうかん		0	0	conduit; pipe; duct|vessel
+美男子	びだんし;びなんし		1	0	handsome man
+品;科;階	しな		5	0	article; item; thing; goods|quality|flirtatiousness; coquetry
+明後日	あさって;みょうごにち		5	0	day after tomorrow
+明示的	めいじてき		0	0	explicit
+明日	あした;あす;みょうにち		7	0	tomorrow|near future
+鮎魚女;鮎並;愛女;鮎並女	あいなめ;アイナメ		0	1	fat greenling (Hexagrammos otakii)
+明々;明明	あかあか		0	0	brightly lit; brightly lighted; lit up; lighted up
+明かり;明り;灯り;灯;灯かり;灯火	あかり		6	0	light; illumination; glow; gleam|lamp; light
+空き巣;空巣;明き巣	あきす		1	0	empty nest|empty house; empty home|burglary (of an empty house); burglar (who targets empty houses); sneak thief; prowler
+開く;空く;明く	あく	5	5	0	to open (e.g. doors)|to open (e.g. business, etc.)|to be empty|to be vacant; to be available; to be free|to be open (e.g. neckline, etc.)
+鮎;香魚;年魚	あゆ;こうぎょ=香魚;ねんぎょ=年魚;あい=鮎;アユ		4	1	sweetfish (Plecoglossus altivelis altivelis); ayu
+萎縮;委縮	いしゅく		4	0	withering; shrivelling; shrinking; atrophy
+討ち死に;討死;討死に	うちじに		0	0	death in battle; death on the battlefield
+撃ち止める;打ち止める;打ち留める;討ち止める;撃止める;打止める;討止める;打留める	うちとめる	1	5	0	to hammer into place|to end (a performance)|to kill; to slay; to shoot dead; to cut down
+討ち取る;討取る;打ち取る;打取る	うちとる	5	1	0	to kill (with a weapon)|to defeat an opponent|to get someone out|to arrest; to take prisoner
+疎々しい;疎疎しい	うとうとしい	i	0	0	unfriendly; distant; cold
+于蘭盆;盂蘭盆	うらぼん		0	0	Bon festival; Feast of Lanterns
+于蘭盆会;盂蘭盆会;盂蘭盆會	うらぼんえ		0	0	Bon festival; Feast of Lanterns; Buddhist ceremony held on July 15; ullambana
+伎芸	ぎげい		0	0	performing art; technique (in a performing art)
+明々後日;明明後日	しあさって;みょうみょうごにち		0	0	in three days' time; two days after tomorrow
+税込み;税込	ぜいこみ		4	0	tax included (e.g. price); before tax (e.g. salary)
+鼎坐;鼎座	ていざ		0	0	three people sitting in a triangle
+謎々;謎謎	なぞなぞ		5	1	riddle; puzzle; enigma
+与太者;與太者	よたもの;よたもん		0	1	hooligan; layabout; good-for-nothing; gangster
+階名	かいめい		0	0	name of a note in a movable do solfège system
+空き;明き	あき		6	0	space; room; gap; emptiness|vacancy; opening; empty seat|free time; time to spare|disuse; unused thing
+撥ねる;刎ねる	はねる	1	5	1	to hit (e.g. to have a car hit someone); to run into|to reject; to deny; to refuse|to eliminate; to exclude; to leave out|to flip; to splash; to splatter|to decapitate; to behead
+岬;崎	みさき		6	0	cape (on coast)
+明年	みょうねん		6	0	next year
+名月;明月	めいげつ		6	0	harvest moon (trad. 15th day of the 8th lunar month)|bright moon; full moon
+明治	めいじ		7	0	Meiji era (1868.9.8-1912.7.30)
+美妙	びみょう		0	0	elegant; exquisite
+美麗	びれい		0	0	beautiful; gorgeous
+明滅	めいめつ		0	0	flickering; blinking
+討幕	とうばく		0	0	attacking the shogunate
+疎水性	そすいせい		0	0	hydrophobic
+明け	あけ		0	0	dawn; daybreak|end; soon after something has ended|beginning (of a new year, month, etc.)
+明るむ	あかるむ	5	0	0	to brighten; to grow light
+鉤;鈎	かぎ		0	0	hook|hook bracket (Japanese quotation mark)
+明晰夢	めいせきむ		0	0	lucid dream; dream in which the dreamer is aware that they are dreaming
+明徴	めいちょう		0	0	clarification
+名君;明君	めいくん		1	0	wise ruler; enlightened monarch; benevolent lord
+明色	めいしょく		0	0	bright (light) colour (color)
+明哲	めいてつ		0	0	wisdom; sagacity; wise man
+謎解き	なぞとき		0	0	solution of a riddle
+憎憎しい;憎々しい	にくにくしい	i	0	0	hateful; detestable; loathsome
+憎さ	にくさ		0	0	hatefulness; hatred
+明後年	みょうごねん		0	0	year after next
+明き盲;明盲	あきめくら		0	0	illiterate or blind person; person who sees without understanding; amaurosis
+明眸	めいぼう		0	0	bright or beautiful eyes
+明朝	みんちょう		0	0	Ming dynasty (China, 1368-1644)|Ming (typeface); Minchō
+討究	とうきゅう		0	0	investigation; study; research
+皇妃;后妃	こうひ		0	0	empress; queen
+階梯;階程	かいてい		0	0	stairs|rank; grade; gradations; step|guide; guidebook|slanted ladder (exercise equipment)
+疎林	そりん		0	0	sparse woods
+疎水;疏水	そすい		0	0	canal; drainage|hydrophobic
+利き酒;きき酒;利酒;聞き酒;聞酒;唎き酒;唎酒	ききざけ		1	0	sake tasting; wine tasting
+萎縮症	いしゅくしょう		0	0	atrophy
+萎縮腎	いしゅくじん		0	0	contracted kidney
+明文化	めいぶんか		4	0	stipulation; stating clearly; documenting in writing; stating explicitly
+明主	めいしゅ		0	0	wise ruler
+開け払う;明け払う	あけはらう	5	0	0	to open; to vacate
+明け初める;明けそめる;明け染める	あけそめる	1	0	0	to begin to grow light; to dawn
+明治神宮	めいじじんぐう		0	0	Meiji Shrine
+明々白々;明明白白	めいめいはくはく		0	0	clearly evident; quite obvious; as clear as day; beyond any doubt
+明け放れる	あけはなれる	1	0	0	to give way to the light of the morning (i.e. the darkness gives way)
+明けの明星;明の明星;暁の明星	あけのみょうじょう		0	0	morning star; Lucifer; Phosphorus; Venus in the morning sky
+明春	みょうしゅん		0	0	next spring
+明け残る	あけのこる	5	0	0	to remain in the morning sky (i.e. the Moon and stars)
+明視	めいし		0	0	clarity of vision
+明断	めいだん		0	0	clear or definite judgement (judgment)
+明け透け	あけすけ		0	1	open; frank; outspoken; unreserved
+明媚;明美	めいび		0	0	picturesque (scenery); unspoilt; beautiful
+明け渡る	あけわたる	5	0	0	to become daylight
+明答	めいとう		0	0	definite answer
+明達	めいたつ		0	0	wisdom
+明け番	あけばん		0	0	day off; off duty
+明徳	めいとく		0	0	virtue|Meitoku era (of the Northern Court) (1390.3.26-1392.10.5); Meitoku era (of reunified Japan) (1392.10.5-1394.7.5)
+明け暮れ	あけくれ		4	0	morning and evening; all the time
+明鏡	めいきょう;みょうきょう;めいけい		0	0	polished mirror; clear mirror
+明鏡止水	めいきょうしすい		0	0	clear and serene (as a polished mirror and still water)
+空き家;空き屋;空家;明き家;空屋	あきや		4	0	vacant house; unoccupied house
+与圧	よあつ		0	0	pressurization; pressurisation
+中子;中心;茎	なかご		0	0	core|tang (of a sword, etc.)|middle of a nest of boxes
+討ち入り	うちいり		1	0	raid
+討っ手	うって		0	0	attacking party; punitive force; pursuers
+討伐軍	とうばつぐん		0	0	punitive force
+討ち滅ぼす	うちほろぼす	5	0	0	to destroy
+討論会	とうろんかい		0	0	debate; panel discussion; forum
+舎利塔	しゃりとう		0	0	reliquary
+舎費	しゃひ		0	0	dormitory maintenance fee
+鉤鼻;かぎ鼻;鈎鼻	かぎばな;かぎはな		0	0	hooked nose
+椎骨	ついこつ		0	0	vertebra; vertebrae
+椎間板	ついかんばん		1	0	intervertebral disk
+騎馬民族	きばみんぞく		0	0	equestrian tribe; equestrian people
+美丈夫	びじょうふ		0	0	good-looking man; fine figure of a man
+美女桜	びじょざくら		0	0	verbena
+美化運動	びかうんどう		0	0	a beautification drive
+美文	びぶん		0	0	flowery prose
+美文調	びぶんちょう		0	0	an ornate style
+美本	びほん		0	0	attractively bound book
+美田	びでん		0	0	fertile, productive field
+美妓	びぎ		0	0	beautiful maiko or geisha
+美形	びけい;びぎょう		0	0	beautiful face; beautiful looks|beauty; belle; handsome man
+美学的	びがくてき		0	0	aesthetic
+美声	びせい		1	0	beautiful voice
+美技	びぎ		0	0	excellent performance; fine play
+美育	びいく		0	0	training in aesthetics; aesthetic education; cultural study
+美服	びふく		0	0	fine clothing
+美的生活	びてきせいかつ		0	0	an aesthetic existence
+美俗	びぞく		0	0	a fine custom
+美美しい;美々しい	びびしい	i	0	0	beautiful
+美音	びおん		0	0	a sweet voice
+美食	びしょく		1	0	gourmet food; delicious food|dining on gourmet food; following a lavish diet; living as an epicure
+美食家	びしょくか		0	0	epicure; gourmet
+美酒	びしゅ		1	0	high-grade sake
+美容術	びようじゅつ		0	0	cosmetology
+美挙	びきょ		0	0	praiseworthy undertaking; commendable act
+美称	びしょう		0	0	euphemism; eulogistic name; poetical name; poetic name
+美術史	びじゅつし		0	0	art history
+美術的	びじゅつてき		0	0	artistic
+美術界	びじゅつかい		0	0	the world of the arts
+美術家	びじゅつか		0	0	artist
+美景	びけい		0	0	beautiful scenery
+美感	びかん		0	0	sense of beauty; aesthetic sense
+美意識	びいしき		4	0	sense of beauty; aesthetic sense
+美辞	びじ		0	0	flowery language; pretty words
+美髪	びはつ		0	0	beautiful hair
+美談	びだん		1	0	moving tale; impressive tale
+美質	びしつ		0	0	virtue; good qualities
+美顔	びがん		1	0	beautiful face
+美顔水	びがんすい		0	0	face lotion
+美顔術	びがんじゅつ		0	0	facial care or treatment
+階上	かいじょう		0	0	upper floor; upstairs|top of the stairs
+階乗	かいじょう		0	0	factorial
+階級社会	かいきゅうしゃかい		0	0	class society; class-based society; hierarchical society
+階級意識	かいきゅういしき		0	0	class consciousness
+開けっぱなし;開けっ放し;あけっ放し;明けっぱなし;明けっ放し	あけっぱなし		0	0	leaving open; leaving ajar|outspoken; frank
+咎め立て;咎めだて;とがめ立て	とがめだて		0	0	fault-finding; carping
+疎音	そいん		0	0	prolonged silence
+粗放;疎放	そほう		0	0	rough; careless; reckless; slovenly
+粗密;疎密	そみつ		0	0	coarseness and fineness; sparse or dense (growth)
+粗略;疎略	そりゃく		0	0	coarse; crude; rough
+涎掛け;よだれ掛け	よだれかけ;ヨダレカケ		0	1	bib; drool bib
+導水	どうすい		0	0	water conveyance
+導波管	どうはかん		0	0	waveguide
+導師	どうし		0	0	officiating priest; presiding priest at a ceremony|religious teacher; highly-ranked priest|guru; instructor (yoga, etc.)
+導関数	どうかんすう		0	0	derivative; derived function
+導線	どうせん		0	0	conducting wire
+憎気	にくげ		0	0	hateful; spiteful
+憎み合い	にくみあい		0	0	mutual hatred
+湯屋;斎屋	ゆや		0	0	public bathhouse|building with a bath (esp. in a shrine or temple)
+打ち首;討首	うちくび		0	0	decapitation; beheading
+炎々;炎炎	えんえん		0	0	blazing; fiery
+炎熱地獄	えんねつじごく		0	0	flames of hell
+税目	ぜいもく		1	0	items of taxation
+税吏	ぜいり		0	0	tax collector; tax official
+税制調査会	ぜいせいちょうさかい		0	0	tax system research commission; tax system research council; select committee on the taxation system; tax commission
+税金避難地	ぜいきんひなんち		0	0	tax haven
+税務官	ぜいむかん		0	0	a tax official; a revenue officer
+税源	ぜいげん		1	0	tax source; source of taxation revenue; taxable item
+税関吏	ぜいかんり		0	0	customs officer
+税関長	ぜいかんちょう		0	0	chief customs inspector
+明るみに出す;明るみにだす	あかるみにだす	5	0	0	to make public; to bring to light
+明け六つ	あけむつ		0	0	the sixth hour of the morning
+萎黄病	いおうびょう		0	0	chlorosis; greensickness
+礎を築く	いしずえをきずく	5	0	0	to lay the foundation (for)
+えびす講;恵比寿講;恵比須講;夷講;戎講	えびすこう		0	0	fete in honor of Ebisu (honour)
+階段を上る	かいだんをのぼる	5	0	0	to go up the stairs
+鼎の軽重を問う	かなえのけいちょうをとう	5	0	0	to call one's ability into question; to weigh one's ability
+崎崖	きがい		0	0	steepness of a mountain
+茎葉	けいよう		0	0	stems and leaves
+税金を掛ける;税金をかける	ぜいきんをかける	1	0	0	to place a tax on
+税調	ぜいちょう		0	0	tax system research commission; tax system research council; select committee on the taxation system; tax commission
+税を納める	ぜいをおさめる	1	0	0	to pay a tax
+礎材	そざい		0	0	foundation materials
+鼎革	ていかく		0	0	change of dynasty
+禎祥	ていしょう		0	0	good omen
+討匪	とうひ		0	0	suppression of bandits
+導因	どういん		0	0	incentive; inducement
+謎を掛ける;謎をかける	なぞをかける	1	0	0	to pose a riddle|to hint (at); to drop a hint
+導き手	みちびきて		0	0	guide
+明年度	みょうねんど		0	0	next (fiscal) year
+明朝体	みんちょうたい		0	0	Ming (typeface); Minchō
+明眸皓歯	めいぼうこうし		0	0	starry eyes and beautiful white teeth (said of beautiful women)
+明を失う	めいをうしなう	5	0	0	to lose one's eyesight
+導波管定数	どうはかんていすう		0	0	waveguide constant
+導入部	どうにゅうぶ		1	0	introduction
+税関申告書	ぜいかんしんこくしょ		0	0	customs declaration
+討論者	とうろんしゃ		0	0	debater
+美術愛好家	びじゅつあいこうか		0	0	art lover; lover of art
+美術監督	びじゅつかんとく		0	0	art director
+美術書	びじゅつしょ		0	0	art book
+美術商	びじゅつしょう		0	0	art dealer; fine art(s) shop
+美術展	びじゅつてん		4	0	art exhibition
+美術部	びじゅつぶ		0	0	art club
+明細表	めいさいひょう		0	0	itemized account; itemised account
+明治天皇	めいじてんのう		0	0	Emperor Meiji (1852-1912, reigned 1867-1912); Emperor Mutsuhito
+疎明	そめい		0	0	explanation (for purpose of convincing a judge)
+税収入	ぜいしゅうにゅう		0	0	tax revenue; tax revenues
+咎め	とがめ		0	0	blame; censure; rebuke; reproof
+萎縮性鼻炎	いしゅくせいびえん		0	0	atrophic rhinitis
+萎縮病	いしゅくびょう		0	0	dwarf disease (plants); leaf curl
+階級性	かいきゅうせい		0	0	class system
+階級政党	かいきゅうせいとう		0	0	class party
+階差	かいさ		0	0	difference
+階段教室	かいだんきょうしつ		0	0	classroom in tiers
+階段耕作	かいだんこうさく		0	0	terrace culture
+明けおめ	あけおめ;アケオメ		0	1	Happy New Year
+税引き前収益	ぜいびきせんしゅうえき		0	0	pretax profit
+税引き前損失	ぜいびきせんそんしつ		0	0	pretax loss
+税金還付	ぜいきんかんぷ		0	0	tax refund
+税支払い免除	ぜいしはらいめんじょ		0	0	tax relief
+税制中立	ぜいせいちゅうりつ		0	0	revenue neutrality
+税制優遇措置	ぜいせいゆうぐうそち		0	0	tax break
+税務調査	ぜいむちょうさ		0	0	tax inquiry; tax enquiry; tax investigation
+美容整形手術	びようせいけいしゅじゅつ		0	0	cosmetic surgery
+与党連立	よとうれんりつ		0	0	ruling coalition
+開けっぴろげ;開けっ広げ;明けっ広げ;明けっぴろげ	あけっぴろげ		0	0	unguarded; frank; open
+憎たらしい	にくたらしい;にくったらしい	i	0	0	odious; hateful; awful; horrid
+明かり窓;明り窓	あかりまど		0	0	transom; skylight; dormer window
+明け荷;明荷	あけに		0	0	luggage trunk for wrestlers and referees; wicker basket for a wrestler's belt, apron, etc.
+明るみ	あかるみ		0	0	bright place; the light|the open; light of day; public knowledge
+明烏;あけ烏;明け烏	あけがらす		0	0	daybreak sound of a crow|(name of) poetry anthology
+明け暮れる	あけくれる	1	0	0	to do nothing but; to spend all one's time doing
+明けても暮れても	あけてもくれても		0	0	day in and day out; all the time
+明けやらぬ	あけやらぬ		0	0	still dark; not yet dawn
+明け渡し	あけわたし		0	0	evacuation; surrender
+明太子	めんたいこ		0	0	walleye pollack roe (generally served salted and spiced with red pepper)
+税込価格	ぜいこみかかく		0	0	post-tax price; price including tax; tax-included price
+明夜	みょうや		0	0	tomorrow night
+導波路	どうはろ		0	0	waveguide (usually optical)
+導光板	どうこうばん		0	0	light guide; light-guiding plate; LGP; light-guiding panel
+美酒佳肴	びしゅかこう		0	0	fine wines and prized delicacies
+美人薄命	びじんはくめい		0	0	beauty and fortune seldom go together; the beautiful die young
+明窓浄机	めいそうじょうき		0	0	dustless desk by a well-lit window; well-lit and clean study conducive to learning
+明朗闊達	めいろうかったつ		0	0	upbeat and freehearted; cheerful and magnanimous
+榎;朴	えのき;エノキ		0	1	Japanese hackberry (Celtis sinensis var. japonica); Chinese nettle tree|enoki mushroom (Flammulina velutipes); winter mushroom; velvet shank; enokitake
+美肌;美膚	びはだ;びき=美肌		0	0	beautiful skin
+美白	びはく		0	0	prevention of sun-related skin damage|whitening (skin, teeth, etc.)
+謎めく	なぞめく	5	0	0	to be enigmatic; to be puzzling; to be wrapped in mystery
+税金泥棒	ぜいきんどろぼう		0	0	tax parasite (e.g. public servant, politician, welfare recipient); tax thief
+美味佳肴	びみかこう		0	0	delicacies; epicurean dishes
+明暗両面	めいあんりょうめん		0	0	(both) the bright and dark sides
+明哲保身	めいてつほしん		0	0	wisdom and self-protection; wise and skilled in the art of self-protection
+明朗快活	めいろうかいかつ		0	0	cheerful and openhearted
+明朗会計	めいろうかいけい		0	0	clear accounting; honest accounting (billing); transparent billing practices (in restaurant and bar charges, etc.)
+美辞麗句を連ねる	びじれいくをつらねる	1	0	0	to declaim; to string together all sorts of flowery words
+茎茶;莖茶	くきちゃ		0	0	twig tea; stem tea; kukicha; tea made from twigs pruned from the tea plant during its dormant season
+憎悪犯罪	ぞうおはんざい		0	0	hate crime
+階調	かいちょう		0	0	gradation; gradient
+税制度	ぜいせいど		0	0	tax system
+明る	あかる	5	0	0	to become bright; to become clear
+美乳	びにゅう		0	0	beautiful breasts; well-shaped breasts
+階建;階建て	かいだて		0	0	an N-storey building
+税	ぜい		0	0	tax
+階高	かいだか		0	0	height of storey; floor height
+明応	めいおう		0	0	Meiō era (1492.7.19-1501.2.29)
+明暦	めいれき		0	0	Meireki era (1655.4.13-1658.7.23)
+明和	めいわ		0	0	Meiwa era (1764.6.2-1772.11.16)
+憎み合う	にくみあう	5	0	0	to hate each other; to hate mutually
+明治十四年の政変	めいじじゅうよねんのせいへん		0	0	the failed Meiji-14 coup of 1881
+税抜き;税抜	ぜいぬき		0	0	tax excluded; excluding tax
+美容外科	びようげか		0	0	cosmetic surgery; aesthetic surgery
+美脚	びきゃく		0	0	beautiful legs; great legs
+騎乗位	きじょうい		0	0	sexual position where the man lies flat on his back and the woman sits on top; cowgirl position
+与式	よしき		0	0	the assigned equation
+明るみに出る;明るみにでる	あかるみにでる	1	0	0	to come to light
+うまい話;甘い話;旨い話;美味い話	うまいはなし		0	0	too-good-to-be-true offers (e.g. scams and frauds); too-good-to-be-true stories
+炎症性腸疾患	えんしょうせいちょうしっかん		0	0	inflammatory bowel disease; IBD
+与しやすい;与し易い	くみしやすい	i	0	0	easy to deal with; tractable; manageable
+鉤爪;カギ爪;かぎ爪;鈎爪	かぎづめ=鉤爪,かぎ爪,鈎爪;カギづめ=カギ爪;かぎつめ=鉤爪,かぎ爪,鈎爪		0	0	claw; talon
+階級差別	かいきゅうさべつ		0	0	classism; class discrimination
+後;后	ご		0	0	after
+与格	よかく		0	0	dative case
+税関手続;税関手続き	ぜいかんてつづき		0	0	customs procedures (at the airport, etc.)
+明太	メンタイ;めんたい		0	0	walleye pollack (Theragra chalcogramma); Alaska pollack|walleye pollack roe (generally served salted and spiced with red pepper)
+疎かにする	おろそかにする	s	0	1	to neglect; to ignore; to disregard; to make light of
+皓然;皎然	こうぜん		0	0	shining brightly; shining whitely
+技癢;伎癢	ぎよう		0	0	itching to show off one's abilities
+椎	しい;シイ		0	1	any beech tree of genus Castanopsis; chinquapin; chinkapin
+椎の木;しいの木	しいのき;シイノキ		0	1	any beech tree of genus Castanopsis
+騎馬警官	きばけいかん		0	0	mounted police officer
+弱竹;萎ゆ竹	なよたけ=弱竹;なゆたけ;ナヨタケ;ナユタケ		0	0	any thin, but flexible bamboo
+明	みょう		0	0	vidya (wisdom)|mantra|the coming (July 4, etc.)
+明	めい		0	0	brightness|discernment; insight; an eye (for)|eyesight; vision|nth year in the Meiji era (1868.9.8-1912.7.30)
+明	みん		0	0	Ming dynasty (China, 1368-1644)
+与那国蚕	よなぐにさん;ヨナグニサン		0	1	atlas moth (Attacus atlas)
+税金避難所	ぜいきんひなんじょ		0	0	tax haven
+謎かけ;謎掛け	なぞかけ		0	1	telling a riddle
+美化語	びかご		0	0	elegant speech (esp. the use of the prefixes "o-" and "go-"); refined language; polite language
+澎湃;彭湃;滂湃	ほうはい		0	0	as the sound of surging water|vigorous; surging; welling
+明楽	みんがく		0	0	Ming-era Chinese music (popularized in Japan during the early 17th century)
+明清楽	みんしんがく		0	0	Ming and Qing-era Chinese music (as popularized in Japan before the First Sino-Japanese war)
+戎克	ジャンク		0	1	junk (Chinese ship)
+税負担	ぜいふたん		0	0	tax burden
+榎葉	えのは;エノハ		0	1	landlocked masu salmon
+美尻	びしり		0	0	beautiful buttocks
+階位	かいい		0	0	rank; order
+蚊帳吊草;莎草	かやつりぐさ;しゃそう;カヤツリグサ		0	1	galingale (any plant of genus Cyperus, esp. species Cyperus microiria)|nut grass (Cyperus rotundus)
+磚子苗;莎草	くぐ;いぬくぐ=磚子苗;イヌクグ;クグ		0	1	Pacific island flatsedge (Cyperus cyperoides)
+税関検査	ぜいかんけんさ		0	0	customs inspection
+疎	そ		0	0	sparse|distant (of a relationship); estranged; alienated
+美濃紙	みのがみ		0	0	Mino paper (var. of Japanese paper)
+炎	えん		0	0	-itis (indicating an inflammatory disease)
+御;深;美	み		0	0	august|beautiful
+明治憲法	めいじけんぽう		0	0	Meiji Constitution (Constitution of the Empire of Japan)
+あくる年;明くる年	あくるとし		0	0	next year; following year
+あくる朝;明くる朝	あくるあさ;あくるあした		0	0	next morning; following morning
+明かりを消す;灯りを消す	あかりをけす	5	0	0	to turn the lights off
+明治節	めいじせつ		0	0	Emperor Meiji's birthday (November 3; national holiday held from 1927 to 1948)
+階段ホール	かいだんホール		0	0	stairwell
+階層アーキテクチャ	かいそうアーキテクチャ		0	0	layered architecture
+階層ディレクトリ	かいそうディレクトリ		0	0	layered directory
+階層ファイルモデル	かいそうファイルモデル		0	0	hierarchical file model
+階層プロトコル	かいそうプロトコル		0	0	layered protocol
+階層メニュー	かいそうメニュー		0	0	hierarchical menu
+階層化	かいそうか		0	0	stratification; classification
+階層化ディレクトリ	かいそうかディレクトリ		0	0	hierarchical directory
+階層化メニュー	かいそうかメニュー		0	0	hierarchical menu
+階層関係	かいそうかんけい		0	0	hierarchical relation
+階層記憶制御	かいそうきおくせいぎょ		0	0	HARC; Hierarchical Storage Archive and Retrieve Controller
+階層型ディレクトリ	かいそうがたディレクトリ		0	0	hierarchical directory
+階層型ファイルシステム	かいそうがたファイルシステム		0	0	hierarchical file system
+階層型メニュー	かいそうがたメニュー		0	0	hierarchical menu
+階層型ルーティング	かいそうがたルーティング		0	0	hierarchical routing
+階層形計算機ネットワーク	かいそうがたけいさんきネットワーク		0	0	hierarchical computer network
+階層構造	かいそうこうぞう		0	0	layered structure; layered system; stratification; hierarchical structure
+階層制約集合	かいそうせいやくしゅうごう		0	0	hierarchical constraint set
+階層表記法	かいそうひょうきほう		0	0	hierarchical notation
+階層表示	かいそうひょうじ		0	0	hierarchical display
+階層分類体系	かいそうぶんるいたいけい		0	0	hierarchical classification system
+階層木構造	かいそうきこうぞう		0	0	hierarchical tree structure
+疎結合	そけつごう		0	0	loosely-coupled
+疎結合システム	そけつごうシステム		0	0	loosely coupled system
+疎結合マルチプロセッサ	そけつごうマルチプロセッサ		0	0	Loosely-Coupled MultiProcessor
+導通試験	どうつうしけん		0	0	continuity test
+導入済み	どうにゅうずみ		0	0	already introduced; already installed; already implemented; already in place
+明確化	めいかくか		0	0	clarification; definition
+明示アドレシング	めいじアドレシング		0	0	explicit addressing
+明示アドレス指定	めいじアドレスしてい		0	0	explicit addressing
+明示的引用仕様	めいじてきいんようしよう		0	0	explicit interface
+明示的並列命令コンピューティング技術	めいじてきへいれつめいれいコンピューティングぎじゅつ		0	0	Explicitly Parallel Instruction Computing; EPIC
+明示内容参照	めいじないようさんしょう		0	0	explicit content reference
+明示範囲符	めいじはんいふ		0	0	explicit scope terminator
+明示番地指定	めいじばんちしてい		0	0	explicit addressing
+明示表現	めいじひょうげん		0	0	explicit expression
+明示変換	めいじへんかん		0	0	explicit conversion
+明示連結	めいじれんけつ		0	0	explicit link (process definition)
+明示輻輳通知	めいじふくそうつうち		0	0	explicit congestion notification
+明か;清か	さやか		0	1	clear; fresh; bright
+美腰	びこし		0	0	slim waist; beautiful waistline
+椎間板ヘルニア	ついかんばんヘルニア		0	0	disk herniation; herniated disk; hernia of intervertebral disk; slipped disk
+明石焼き;明石焼	あかしやき		0	0	var. of pottery from Hyogo prefecture|round balls made from eggs, flour, etc., (local food of Akashi)
+導管実体	どうかんじったい		0	0	pass-through entity (legal term); look-through entity; (fiscally) transparent entity
+導管課税	どうかんかぜい		0	0	conduit taxation
+明石潟	あかしがた;アカシガタ		0	1	Camellia sasanqua 'Akasigata' (cultivar of Christmas camellia)
+未央柳;美容柳	びようやなぎ;びょうやなぎ;ビヨウヤナギ;ビョウヤナギ		0	1	Chinese hypericum (Hypericum monogynum)
+謎を解く	なぞをとく	5	0	0	to solve a mystery
+導電性高分子	どうでんせいこうぶんし		0	0	conducting polymer; conductive polymer
+明らめる	あきらめる	1	0	0	to elucidate; to shed light on; to clarify
+憎まれっ子世にはばかる;憎まれっ子世に憚る	にくまれっこよにはばかる		0	0	ill weeds grow apace
+明日の事を言えば鬼が笑う	あすのことをいえばおにがわらう		0	0	nobody knows the morrow; speak of tomorrow and the ogres laugh
+明日の百より今日の五十	あすのひゃくよりきょうのごじゅう		0	0	a bird in the hand is worth two in the bush; fifty today is better than a hundred tomorrow
+明日は明日の風が吹く	あしたはあしたのかぜがふく;あすはあすのかぜがふく		0	0	tomorrow will take care of itself; let the morn come and the meat with it; tomorrow, the winds of tomorrow will blow
+明;清	さや		0	0	cleanly; purely
+導水管	どうすいかん		0	0	water pipe
+皓々;皎々;晧々;皓皓;晧晧;皎皎	こうこう;きょうきょう=皎々,皎皎		0	0	bright (esp. of the moon)|broad and empty
+階段の吹き抜け	かいだんのふきぬけ		0	0	stairwell
+階段昇降機	かいだんしょうこうき		0	0	stairlift; (home) chair lift
+対麻痺;対まひ;椎麻痺	ついまひ		0	0	paraplegia
+討議倫理学	とうぎりんりがく		0	0	discourse ethics
+美容室	びようしつ		0	0	beauty parlor
+疎水基	そすいき		0	0	hydrophobic group
+疎水コロイド	そすいコロイド		0	0	hydrophobic colloid
+疎抜く;うろ抜く	うろぬく	5	0	0	to thin out (e.g. seedlings)
+騎士道物語	きしどうものがたり		0	0	romance (e.g. the Arthurian romances)
+騎士修道会	きししゅうどうかい		0	0	military order
+明し暮らす;あかし暮らす	あかしくらす	5	0	0	to spend one's days and nights doing ...
+明り先;明りさき	あかりさき		0	0	source of light
+茎葉体	けいようたい		0	0	corm; cormus
+茎葉植物	けいようしょくぶつ		0	0	cormophyte
+明証	めいしょう		0	0	proof; evidence; corroboration
+明順応	めいじゅんのう		0	0	light adaptation
+明渠	めいきょ		0	0	open ditch
+騎	き		0	0	counter for horsemen
+明治期	めいじき		0	0	Meiji period
+灯;灯し;明かし	あかし		0	0	light (esp. as a religious offering); lamp
+美術史家	びじゅつしか		0	0	art historian
+美君	びくん		0	0	beautiful women
+明暗を分ける	めいあんをわける	1	0	0	to decide the outcome (e.g. game)|to be very different; to be sharply contrasted
+美品	びひん		0	0	like-new item; used item in mint condition|beautiful item
+炎夏	えんか		0	0	hot summer|middle of summer
+明代	みんだい		0	0	Ming dynasty (China, 1368-1644)
+開け放し;明け放し	あけはなし		0	0	leaving open; leaving ajar|outspoken; frank
+階段室	かいだんしつ		0	0	stairwell; stair hall; staircase
+階名唱法	かいめいしょうほう		0	0	solmization
+明神	みょうじん		0	0	great god; gracious deity; miracle-working god
+鮎漁	あゆりょう		0	0	fishing for ayu
+階;段階	きざはし;きだはし;はし=階		0	0	stairs|stairs at the front of a noh stage
+よだれを垂らす;涎を垂らす	よだれをたらす	5	0	0	to drool; to dribble; to slobber
+騎士団	きしだん		0	0	order of chivalry; chivalric order
+税理士試験	ぜいりししけん		0	0	certified tax accountant exam (examination); tax accountant exam (examination)
+美人画	びじんが		0	0	ukiyoe of beautiful women; bijin-ga
+税源移譲	ぜいげんいじょう		0	0	transfer of tax revenue sources (e.g. to local governments)
+舎人;舍人	しゃじん;とねり		0	0	servant; valet; footman|honorary junior official of the Imperial Household Department's Board of Ceremonies involved in miscellaneous duties related to ceremonies
+明王;妙王	みょうおう		0	0	Wisdom King; Vidyaraja
+階隠し	はしかくし;はしがくし		0	0	pent roof built atop the stairs of a shrine or a building in a classic aristocratic villa
+騎虎	きこ		0	0	riding a tiger
+騎虎の勢い	きこのいきおい		0	0	having no choice but to carry on; having no choice but to go on; being unable to change one's course of action; (with the) momentum of (a man) riding a tiger
+鴎髱	かもめづと		0	0	chignon resembling a seagull's spread tail feathers (Edo-period women's hairstyle)
+后町	きさきまち;きさいまち		0	0	women's pavilion (of the inner Heian palace)
+斎食	さいじき		0	0	morning meal (for priests, monks, etc.)|food offering at a Buddhist ceremony
+炎陽	えんよう		0	0	summer sun; summer
+美粧	びしょう		0	0	makeup
+美禄	びろく		0	0	high salary|alcohol
+茎頂	けいちょう		0	0	tip of a stem (of a plant)
+美之主貝	びのすがい;ビノスガイ		0	1	Mercenaria stimpsoni (species of Venus clam)
+騎銃	きじゅう		0	0	carbine (short gun used by cavalry)
+咎;科	とが		0	1	error; mistake; fault|sin; wrongdoing; offense
+階級制度	かいきゅうせいど		0	0	class system; caste system; hierarchical system
+美術工芸	びじゅつこうげい		0	0	arts and crafts; artistic handicraft; fine and applied art
+導;標	しるべ		0	0	guidance; guide
+美的感覚	びてきかんかく		0	0	aesthetic feeling; aesthetic sense; sense of beauty
+茎若布;茎わかめ	くきわかめ		0	0	wakame stem; central rib of the wakame leaf
+茎漬;茎漬け	くきづけ		0	0	salt pickling of a turnip or daikon, incl. leaves and stalk
+鮎釣り	あゆつり;あゆづり		0	0	ayu fishing
+鮎掛け	あゆかけ;アユカケ		0	1	fourspine sculpin (Cottus kazika)
+鮎擬	あゆもどき;アユモドキ		0	1	kissing loach (Leptobotia curta)
+美容法	びようほう		0	0	beauty regimen; beauty treatment; cosmetic technique
+美術評論家	びじゅつひょうろんか		0	0	art critic
+簎;矠	やす		0	1	fish spear; leister; lance; trident
+撃ち合う;討ち合う	うちあう	5	0	0	to exchange gunfire; to exchange shots
+空き店;明き店;空店;明店	あきだな;あきみせ		0	0	empty house; empty shop
+導き入れる	みちびきいれる	1	0	0	to lead into; to draw into
+与党議員	よとうぎいん		0	0	lawmakers from the ruling parties; government member of parliament
+税収増	ぜいしゅうぞう		0	0	increased tax revenue; tax increases
+税金滞納	ぜいきんたいのう		0	0	tax arrears; failure to pay tax
+美男葛	びなんかずら		0	0	scarlet kadsura (Kadsura japonica)|white sash tied around the head, with ends hanging down and tucked into belt, worn in kyogen to indicate a female character being played by a man
+税収不足	ぜいしゅうふそく		0	0	tax revenue shortfall
+導電性樹脂	どうでんせいじゅし		0	0	conductive resin
+導電性プラスチック	どうでんせいプラスチック		0	0	conductive plastic
+導電性ポリマー	どうでんせいポリマー		0	0	conductive polymer
+椎骨動脈	ついこつどうみゃく		0	0	vertebral artery
+椎間孔狭窄	ついかんこうきょうさく		0	0	vertebral canal stenosis
+萎縮性	いしゅくせい		0	0	atrophic
+萎縮性胃炎	いしゅくせいいえん		0	0	atrophic gastritis
+討滅	とうめつ		0	0	destroying; annihilating; eradicating
+美容液	びようえき		0	0	essence; liquid foundation; beauty lotion; serum
+舎利殿	しゃりでん		0	0	reliquary hall
+疎	おろ		0	0	incompletely; insufficiently; partially; somewhat
+美術運動	びじゅつうんどう		0	0	art movement
+祝い言;祝言;斎言	いわいごと		0	0	congratulatory words; prayer for happiness
+憎しみ合う;憎しみあう	にくしみあう	5	0	0	to hate each other; to hate mutually
+美酒に酔う	びしゅによう	5	0	0	to enjoy a good drink (esp. celebrating victory)
+美青年	びせいねん		0	0	handsome young man; Adonis
+明刻子	ミンコーツ		0	0	open three-of-a-kind (meld); three-of-a-kind made with a tile called from another player
+明刻	ミンコー;ミンコ		0	0	open three-of-a-kind (meld); three-of-a-kind made with a tile called from another player
+疎覚え	おろおぼえ		0	0	vague recollection; faint memory
+美しさ;愛しさ	うつくしさ		0	0	beauty
+明智	めいち		0	0	sagacity; wisdom; intelligence
+明知	めいち		0	0	knowing clearly
+あずかり知る;与り知る	あずかりしる	5	0	0	to be aware of; to know about; to be concerned in; to have to do with
+よだれを出す;涎をだす	よだれをだす	5	0	0	to drool; to salivate
+明礬石	みょうばんせき		0	0	alunite
+税サ込み;税サ込	ぜいサこみ		0	0	tax and service charge included
+斎行;斉行	さいこう		0	0	carrying out (a religious festival or ceremony)
+刎頸の交わり	ふんけいのまじわり		0	0	inseparable friendship
+刎頚の友;刎頸の友	ふんけいのとも		0	0	inseparable friend; sworn friend
+明かへん;明けへん;明へん	あかへん=明かへん,明へん;あけへん=明けへん,明へん		0	1	useless; no good; hopeless
+美ら	ちゅら;ちゅうら		0	0	beautiful; lovely
+税額控除	ぜいがくこうじょ		0	0	tax credit; tax exemption
+美文字	びもじ		0	0	beautifully written (Chinese) character
+明弁;明辨;明辯	めいべん		0	0	discernment; clear analysis|clear expression; distinguished speech
+疎行列	そぎょうれつ		0	0	sparse matrix
+与信業務	よしんぎょうむ		0	0	credit business
+萎靡沈滞	いびちんたい		0	0	decline of energy and vigour (vigor)
+萎え落ち	なえおち		0	0	disconnecting from an online game because one is losing
+騎馬立ち	きばだち		0	0	horse stance
+明礬	みょうばん;ミョウバン		0	1	alum
+美魔女	びまじょ		0	0	middle-aged woman who looks very young for her age (as through "magic")
+おいしいところを持っていく;美味しいところを持っていく;おいしい所を持っていく;美味しい所を持っていく	おいしいところをもっていく	5	0	0	to take a big bite|to take the best part; to steal all the good parts; to steal the show
+税抜価格;税抜き価格	ぜいぬきかがく		0	0	price without taxes added; price before tax
+鮎鮨	あゆずし		0	0	sweetfish sushi; ayu sushi; belly of sweetfish salted, pickled and served on rice
+炎色反応;焔色反応	えんしょくはんのう		0	0	flame reaction; flame test; flame coloration test
+明喩	めいゆ		0	0	simile
+美術工芸品	びじゅつこうげいひん		0	0	art works, traditional artifacts and antiques; artistic handicrafts; decorative art
+美術教育	びじゅつきょういく		0	0	art education
+明けない夜はない;明けない夜は無い	あけないよるはない		0	0	every night comes to an end; every night sees a dawn
+階段下	かいだんした		0	0	under the staircase; understairs
+炎検出器	ほのおけんしゅつき		0	0	flame detector
+美容所	びようしょ		0	0	beauty salon; beauty parlor
+美容店	びようてん		0	0	beauty salon; beauty parlor
+美婦	びふ		0	0	beautiful woman; beauty
+導入教育	どうにゅうきょういく		0	0	introductory education; orientation education (e.g. for new employees)
+憎悪表現	ぞうおひょうげん		0	0	hate speech
+疎か	おろか		5	1	not to mention ...; needless to say ...; not to speak of ...; not only ...
+鉤型;鉤形;鈎型;鈎形	かぎがた		0	0	hook-shaped; bent at a right angle
+美味しそう	おいしそう		0	1	delicious-looking; tasty-looking|hot; sexy; desirable
+税金対策	ぜいきんたいさく		0	0	tax planning; tax reduction strategy
+謎い	なぞい	i	0	0	mystifying; puzzling; perplexing; baffling
+階層分析法	かいそうぶんせきほう		0	0	analytic hierarchy process; AHP
+明鏡も裏を照らさず	めいきょうもうらをてらさず		0	0	even Homer nods; even a polished mirror conceals its reverse side
+撓;萎;撓り	しおり		0	0	interpenetration of spirit between the poet and nature in a haiku
+美男美女	びなんびじょ		0	0	beautiful man and woman; handsome couple
+憎からず	にくからず		0	0	affectionately; tenderly; lovingly
+憎からず思う	にくからずおもう	5	0	0	to feel affectionate towards; to have feelings for; to care for; to hold dear
+美食主義	びしょくしゅぎ		0	0	epicurism
+美食学	びしょくがく		0	0	gastronomy
+涎もの;よだれ物;涎もん;涎物	よだれもの=涎もの,よだれ物,涎物;よだれもん=よだれ物,涎もん,涎物		0	1	very attractive thing; something to drool over
+明日は我が身	あすはわがみ		0	0	what happens to one today may happen to another tomorrow; misfortunes can happen to anyone
+美装	びそう		0	0	fine dress; dressing beautifully
+美人の湯	びじんのゆ		0	0	hot spring (or bath) which is good for the skin
+美人湯	びじんゆ		0	0	hot spring (or bath) which is good for the skin
+美肌の湯	びはだのゆ		0	0	hot spring (or bath) which is good for the skin
+美肌湯	びはだゆ		0	0	hot spring (or bath) which is good for the skin
+謎染め;謎染	なぞぞめ		0	0	dyeing pattern incorporating a riddle
+与の重	よのじゅう		0	0	fourth jūbako tray; fourth stacked box
+四の膳;与の膳	よのぜん;しのぜん=四の膳		0	0	fourth tray (of food)
+謎仕様	なぞしよう		0	0	confusing set-up; puzzling method
+美人妻	びじんづま;びじんつま		0	0	beautiful wife
+税関告知書	ぜいかんこくちしょ		0	0	customs declaration (form)
+謎めいた	なぞめいた		0	0	enigmatic; puzzling; mysterious; wrapped in mystery
+与え給う;与えたもう;与え賜う;与えたまう	あたえたもう=与え給う,与えたもう,与え賜う;あたえたまう=与え給う,与え賜う,与えたまう	5	0	0	to bestow (esp. of a god); to grant
+美味ちい	おいちい;おいちー	i	0	1	delicious; tasty; sweet|attractive; appealing; convenient; favorable
+明日という日もある	あしたというひもある;あすというひもある		0	0	tomorrow is another day; there's always tomorrow
+炎昼	えんちゅう		0	0	hot summer early afternoon
+明所視	めいしょし		0	0	photopic vision; daylight vision; photopia
+導引	どういん		0	0	guidance; showing the way|massage|tao yin; Taoist Neigong; Taoist exercises
+炎管	えんかん		0	0	fire tube (in a boiler); furnace flue; smoke tube
+斎堂	さいどう		0	0	dining hall at a Zen temple or monastery; refectory
+炎症性	えんしょうせい		0	0	inflammatory; pro-inflammatory
+美濃	みの		0	0	Mino (former province located in the south of present-day Gifu Prefecture)
+美作	みまさか		0	0	Mimasaka (former province located in the northeast of present-day Okayama Prefecture)
+階段箪笥;階段たんす;階段タンス	かいだんたんす=階段箪笥,階段たんす;かいだんタンス=階段タンス		0	0	chest of drawers that also function as stairs
+明晰判明	めいせきはんめい		0	0	clear and distinct (e.g. perception, esp. in Cartesianism); having a clear head
+明治の大砲	めいじのたいほう		0	0	poor swing (golf); hanging back during the swing; Meiji-era cannon
+疎密波	そみつは		0	0	compressional wave; longitudinal wave; dilatational wave; wave of condensation and rarefaction
+美神	びしん		0	0	god of beauty; goddess of beauty; Venus
+美ボディ;美ボディー	びボディ=美ボディ;びボディー=美ボディー		0	0	beautiful body
+疎食;疏食	そし		0	0	vegetarian food; vegetarian diet
+美人は三日で飽きる;美人は３日で飽きる	びじんはみっかであきる		0	0	beauty is only skin-deep; one gets tired of a beauty in three days

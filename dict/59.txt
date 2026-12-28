@@ -1,0 +1,1360 @@
+掻っ攫う;かっ攫う;掻っさらう;掻攫う;搔っ攫う	かっさらう	5	0	1	to snatch (and run); to carry off; to swipe; to nab|to scoop up (and remove; sand, earth, etc.)
+刻刻;段段	ぎざぎざ;ギザギザ		5	1	notches; serration; indentation; jaggies (stair-step artifacts in computer images)|notched; serrated; jagged; corrugated
+頻りに	しきりに		5	1	frequently; repeatedly; often; incessantly|strongly; eagerly
+ま行;マ行;末行;麻行	まぎょう=ま行,末行,麻行;マぎょう=マ行		0	0	the "ma" column of the Japanese syllabary table (ma, mi, mu, me, mo)
+Λ;λ	ラムダ		0	0	lambda
+医	い		4	0	medicine; the healing art; healing; curing|doctor
+医員	いいん		0	0	medical staff; doctor
+医院	いいん		5	0	doctor's office (surgery); clinic; dispensary
+医院長	いいんちょう		0	0	head doctor
+医化学	いかがく		0	0	medical chemistry
+医家	いか		0	0	doctor
+医科	いか		5	0	medical science; medical department
+医科大学	いかだいがく		0	0	medical school
+医会	いかい		1	0	medical society
+医界	いかい		0	0	medical world
+医学	いがく		7	0	medical science; medicine
+医学界	いがくかい		0	0	medical world; medical circles; medical community
+医学技術士	いがくぎじゅつし		0	0	medical technician
+医学史	いがくし		0	0	history of medicine
+医学士	いがくし		0	0	Bachelor of Medicine; MB
+医学生	いがくせい		0	0	medical student
+医学生物学	いがくせいぶつがく		0	0	medical biology
+医学部	いがくぶ		0	0	medical faculty
+医学用語	いがくようご		0	0	medical term
+医官	いかん		1	0	medical officer
+医業	いぎょう		0	0	medical practice
+医局	いきょく		5	0	medical office (esp. in a hospital); doctor's office
+医師	いし		7	0	doctor; physician
+医師会	いしかい		5	0	medical association
+医師法	いしほう		0	0	medical practitioner's law
+医事	いじ		1	0	medical practice
+医事伝道	いじでんどう		0	0	medical missionary work
+医者	いしゃ		7	0	(medical) doctor; physician
+医術	いじゅつ		0	0	medicine; healing art
+医書	いしょ		0	0	medical book
+医籍	いせき		0	0	register of physicians
+医大	いだい		5	0	medical school
+医長	いちょう		4	0	medical director; chief physician
+医道	いどう		0	0	the art of medicine
+医伯	いはく		0	0	doctor
+医博	いはく		0	0	doctor of medicine; MD
+医務	いむ		1	0	medical affairs
+医務室	いむしつ		1	0	doctor's office; medical office; sickbay
+医薬	いやく		4	0	medicine|Pharmaceutical and Food Safety Bureau
+医薬品	いやくひん		7	0	medical and pharmaceutical products; medicinal supplies; drugs; pharmaceuticals
+医薬分業	いやくぶんぎょう		0	0	separation of medical and dispensary practice
+医用	いよう		0	0	medical use
+医療	いりょう		7	0	medical care; medical treatment
+医療サービス	いりょうサービス		0	0	medical service
+医療チーム	いりょうチーム		0	0	medical team
+医療器械	いりょうきかい		0	0	medical appliances; surgical instruments
+医療機関	いりょうきかん		0	0	medical institution
+医療材料	いりょうざいりょう		0	0	medical supplies
+医療施設	いりょうしせつ		0	0	medical facility
+医療車	いりょうしゃ		0	0	clinic car; traveling clinic; travelling clinic
+医療制度	いりょうせいど		0	0	health care system
+医療伝道	いりょうでんどう		0	0	medical missionary work
+医療品	いりょうひん		0	0	medical supplies
+医療保険	いりょうほけん		0	0	medical-care insurance
+医療報酬	いりょうほうしゅう		0	0	medical fee
+医療法人	いりょうほうじん		0	0	medical corporation
+医療輸送機	いりょうゆそうき		0	0	medical transport (plane)
+医療用	いりょうよう		0	0	medical use
+稲;稻	いね		7	0	rice plant
+鰻	うなぎ;むなぎ;ウナギ		5	1	eel (esp. the Japanese eel, Anguilla japonica)
+うな丼;鰻丼;うなぎ丼	うなどん=うな丼,鰻丼;うなぎどんぶり=鰻丼,うなぎ丼		0	0	bowl of eel and rice (donburi)
+往なす;去なす	いなす	5	0	1	to parry; to sidestep; to dodge
+画;劃	かく		5	0	stroke (of a kanji, etc.)
+画する;劃する	かくする	s	6	0	to draw (a line)|to demarcate; to mark; to divide; to map out|to plan
+画意	がい		0	0	meaning of a picture
+画一化	かくいつか		0	0	standardization; standardisation
+画一主義	かくいつしゅぎ		0	0	standardization; standardisation
+画一的	かくいつてき		0	0	uniform; standard
+画因	がいん		0	0	art motif
+画家	がか		7	0	painter; artist
+画架	がか		0	0	easel
+画会	がかい		0	0	artists' patrons' association
+画学	ががく		0	0	drawing
+画学紙	ががくし		0	0	drawing paper
+画期;劃期	かっき		0	0	transition from one epoch to another; change of era
+画稿	がこう		0	0	sketch
+画才	がさい		0	0	artistic talent
+画材	がざい		1	0	subject matter of a painting|art supplies; art materials
+画策	かくさく		1	0	planning; scheming; maneuvering; manoeuvring
+画紙	がし		0	0	drawing paper
+画室	がしつ		0	0	art studio
+画質	がしつ		0	0	image quality (film, video, etc.)
+画手	がしゅ		0	0	painter; artist
+画集	がしゅう		0	0	book of pictures (paintings, drawings, etc.); collection of pictures
+画匠	がしょう		0	0	painter; artist
+画商	がしょう		4	0	picture dealer; commercial art gallery
+画障	がしょう		0	0	pictured paper doors
+画心	がしん		0	0	artistic instinct
+画人	がじん		0	0	painter; artist
+画数;劃数	かくすう		6	0	stroke count
+画聖	がせい		0	0	master painter; great artist
+画仙紙	がせんし		0	0	drawing paper
+画然;劃然	かくぜん		0	0	distinct; clear-cut; sharp
+画素	がそ		0	0	picture element; image pixel; PEL
+画像	がぞう		7	0	image; picture; portrait
+画像処理	がぞうしょり		0	0	image processing
+画像処理装置	がぞうしょりそうち		0	0	image processing equipment
+画題	がだい		1	0	subject (of a painting); motif; theme|title of a painting
+画壇	がだん		1	0	artists' world; painting circles
+画談	がだん		0	0	discussions on art and painting
+画帖	がじょう		0	0	picture album
+画帳	がちょう		0	0	picture album
+画調	がちょう		0	0	tone of an image
+画定;劃定	かくてい		0	0	demarcation
+画道	がどう		0	0	art of painting
+画伯	がはく		1	0	master painter; artist
+画板	がばん		0	0	drawing board; drafting board
+画筆	がひつ		0	0	artist's brush
+画鋲;画びょう	がびょう		0	0	drawing pin; thumb tack
+画布	がふ		1	0	(oil painting) canvas
+画譜	がふ		0	0	picture book or album
+画風	がふう		1	0	style of painting
+画幅	がふく		0	0	picture scroll
+画報	がほう		0	0	illustrated news magazine; pictorial
+画法	がほう		1	0	art of drawing and painting
+画本	がほん		0	0	picture copybook
+画面	がめん		7	0	screen (of a TV, computer, etc.)|image (on a screen); picture; scene|surface of a painting (picture, drawing, etc.)
+画餅	がべい;がへい		0	0	something useless; picture of rice cakes
+画用紙	がようし		6	0	drawing paper
+画廊	がろう		5	0	art gallery (esp. artworks for sale); picture gallery
+画楼	がろう		0	0	high decorated building|picture-perfect mansion; stately home that looks as if it were from a painting
+絵;画	え;が=画		5	0	picture; drawing; painting; sketch|image (TV, film, etc.); picture; footage
+劃時代的;画時代的	かくじだいてき		0	0	epoch-making
+殻;骸	から		6	0	shell; husk; hull; pod
+活火山	かっかざん;かつかざん		1	0	active volcano
+活気	かっき		7	0	energy; liveliness
+活況	かっきょう		4	0	activity; briskness; prosperity
+活劇	かつげき		1	0	action film; action movie; action drama|riotous scene; fight scene
+活字	かつじ		7	0	printing type; movable type|printed text; print
+活字体	かつじたい		0	0	printed form (of writing); print|typeface
+活字体で書く	かつじたいでかく	5	0	0	to print (on a press)
+活性	かっせい		5	0	active
+活性化	かっせいか		0	0	stimulation (e.g. of an economy); revitalization (e.g. of a town); rejuvenation; invigoration|activation
+活性炭	かっせいたん		1	0	activated charcoal; activated carbon
+活動	かつどう		7	0	activity (of a person, organization, animal, volcano, etc.); action
+活動家	かつどうか		5	0	activist
+活動誌	かつどうし		0	0	specialty magazine; information digest
+活動者	かつどうしゃ		0	0	activist
+活動成果	かつどうせいか		0	0	results (of an activity)
+活発;活溌	かっぱつ		7	0	lively; active; vigorous; animated
+活発化	かっぱつか		0	0	increase in activity; activation
+活版	かっぱん		1	0	printing; typography
+活弁	かつべん		1	0	narrator in Japanese silent cinema
+活躍	かつやく		7	0	activity (esp. energetic); great efforts; conspicuous service|to flourish; to participate actively; to play an active role
+活用	かつよう		7	0	practical use; application|conjugation; inflection
+活量	かつりょう		0	0	activity
+活力	かつりょく		7	0	vitality; energy; dynamism
+活路	かつろ		4	0	means of survival; means of escape; way out of a difficulty
+活路開拓	かつろかいたく		0	0	developing a way or means
+去る;避る	さる	5	6	0	to leave; to go away|to pass; to elapse|to be distant|to send away; to drive off; to divorce|to (do) completely
+去月	きょげつ		0	0	last month
+去就	きょしゅう		4	0	leaving or staying|(one's) course of action; (one's) position; (one's) attitude
+去勢	きょせい		1	0	castration; enervation
+去年	きょねん;こぞ		7	0	last year
+去来	きょらい		1	0	coming and going; recurring (esp. thoughts)
+去痰	きょたん		0	0	expectoration
+穴;尻	けつ		0	0	ass; arse; buttocks|rear; end|acupuncture point|hole; notch
+攻め	せめ		5	0	attack; offence; offense|dominant partner of a homosexual relationship|a barrage of; a flood of
+攻める	せめる	1	7	0	to attack; to assault; to assail
+攻め入る	せめいる	5	0	0	to invade
+攻め滅ぼす	せめほろぼす	5	0	0	to attack and overthrow; to utterly destroy
+攻究;講究	こうきゅう		0	0	specialization (in a field of study); study
+攻撃	こうげき		7	0	attack; assault; raid; onslaught|criticism; censure; denunciation; condemnation
+攻撃ヘリコプター	こうげきヘリコプター		0	0	attack helicopter
+攻撃開始線	こうげきかいしせん		0	0	line of departure
+攻撃部隊	こうげきぶたい		0	0	attacking forces
+攻撃方向	こうげきほうこう		0	0	attacking direction
+攻守	こうしゅ		5	0	offense and defense; offence and defence; batting and fielding
+攻城	こうじょう		0	0	castle siege
+攻勢	こうせい		5	0	offensive (movement); aggression
+攻防	こうぼう		5	0	offense and defense; offence and defence
+攻防戦	こうぼうせん		0	0	battle
+攻略	こうりゃく		4	0	capture (of enemy territory); taking (by storm); conquest; attack|defeating (an opponent)|attacking (a problem) strategically
+刻	きざ		0	0	scratch
+刻;剋	こく		4	0	period of time (usu. a period of approx. two hours corresponding to one of the signs of the Chinese zodiac)|carving; engraving; cutting; mincing|victory|strictness; cruelty
+刻々;刻刻	こっこく;こくこく		4	0	moment by moment; hour by hour
+刻み	きざみ		4	0	shredded tobacco; notch; nick
+刻み出す	きざみだす	5	0	0	to carve out
+刻みつける;刻み付ける	きざみつける	1	0	0	to engrave; to carve out
+刻み目	きざみめ		0	0	notch; nick; marks on a ruler
+刻む	きざむ	5	6	0	to mince; to cut fine; to chop up; to hash|to carve; to engrave; to chisel; to notch|to tick away (time); to beat out (e.g. rhythm); to record the passing moments|to etch (into one's mind); to remember distinctly
+刻一刻	こくいっこく		6	0	moment by moment; hour by hour
+刻印	こくいん		1	0	carved seal; engraved stamp|to engrave (a seal); to carve|to make an impression (with a seal)
+刻下	こっか		0	0	the present
+刻苦	こっく		0	0	hard work
+刻苦勉励	こっくべんれい		0	0	being arduous; working diligently enduring hardships
+刻限	こくげん		0	0	time; appointed time
+刻字	こくじ		0	0	carving characters; carved characters
+刻本	こくほん		0	0	wood-block book
+妻;夫;具	つま		7	0	wife|garnish (esp. one served with sashimi)|embellishment
+妻子	さいし;つまこ;めこ		6	0	wife and children
+妻子持ち	さいしもち		0	0	man with wife and kids
+妻帯	さいたい		1	0	having a wife; marrying (a woman); marriage
+妻帯者	さいたいしゃ		0	0	married man
+時;刻;秋	とき		7	0	time; hour; moment|occasion; case|chance; opportunity; season|the times; the age; the day|tense
+治まる	おさまる	5	6	0	to die down (storm, anger, conflict, etc.); to calm down; to cool off; to abate|to be at peace; to be governed well|to subside (of pain, symptoms, etc.); to be alleviated; to get better; to ease off
+治める	おさめる	1	6	0	to govern; to manage|to subdue
+治安	ちあん		7	0	public order
+治安部隊	ちあんぶたい		0	0	security force; public safety force
+治具;冶具	ジグ		0	1	jig (tool)
+治水	ちすい		4	0	river management; river improvement; flood control
+治癒	ちゆ		4	0	healing; cure; recovery
+治療	ちりょう;じりょう		7	0	(medical) treatment; care; therapy; cure
+主;重	おも		5	0	chief; main; principal; important|main secondary or supporting role (in kyogen)
+主	しゅ;しゅう		5	0	(one's) master|Lord|the main thing; the majority; the primary concern
+主	ぬし		5	0	head (of a household, etc.); leader; master|owner; proprietor; proprietress|subject (of a rumour, etc.); doer (of a deed)|guardian spirit (e.g. long-resident beast, usu. with mystical powers); long-time resident (or employee, etc.)|husband
+主たる	しゅたる		4	0	main; principal; major
+主として	しゅとして		6	0	mainly; chiefly; primarily; for the most part
+主に	おもに		7	0	mainly; primarily
+主の祈り	しゅのいのり		0	0	the Lord's Prayer
+主の日	しゅのひ		0	0	the Sabbath; the Lord's Day
+主の箱	しゅのはこ		0	0	Ark of the Lord
+主の晩餐	しゅのばんさん		0	0	the Lord's Supper
+主因	しゅいん		4	0	primary cause; main factor
+主演	しゅえん		7	0	starring; playing the leading part
+主演者	しゅえんしゃ		0	0	star; leading actor
+主恩	しゅおん		0	0	the favor (favour) of one's master
+主音	しゅおん		0	0	tonic; keynote
+主家	しゅか;しゅけ		0	0	employer's house; master's house
+主我	しゅが		0	0	ego; self
+主我主義	しゅがしゅぎ		0	0	egoism; love of self
+主格	しゅかく		0	0	nominative case
+主格補語	しゅかくほご		0	0	subject complement
+主幹	しゅかん		4	0	chief editor; managing editor|manager; person in charge
+主幹研究員	しゅかんけんきゅういん		0	0	senior chief engineer
+主管	しゅかん		4	0	supervision; management; supervisor; manager
+主管機関	しゅかんきかん		0	0	administration
+主観	しゅかん		6	0	subjectivity; subject (philosophical); ego|one's personal opinion; one's own idea
+主観主義	しゅかんしゅぎ		0	0	subjectivism
+主観性	しゅかんせい		0	0	subjectivity
+主観的	しゅかんてき		6	0	subjective
+主観論	しゅかんろん		0	0	subjectivism
+主眼	しゅがん		4	0	main purpose; chief aim; focus|main point; gist; essence
+主眼点	しゅがんてん		0	0	main point
+主記憶	しゅきおく		0	0	main memory; main storage
+主義	しゅぎ		7	0	doctrine; rule; principle; -ism
+主義者	しゅぎしゃ		5	0	advocate (of a theory or principle); ideologist; ideologue|-ist (i.e. adherent to a belief system)
+主教	しゅきょう		1	0	bishop (Orthodox, Anglican, etc.)
+主教冠	しゅきょうかん		0	0	miter
+主教室	しゅきょうしつ		0	0	home room (in a school)
+主筋	しゅうすじ;しゅすじ		0	0	people close to the head man
+主君	しゅくん		1	0	lord; master
+主刑	しゅけい		0	0	principal penalty
+主計	しゅけい		4	0	paymaster; accountant
+主計局	しゅけいきょく		4	0	budget bureau
+主権;主權	しゅけん		7	0	sovereignty; supremacy; dominion
+主権回復	しゅけんかいふく		0	0	restoration of sovereignty
+主権国	しゅけんこく		0	0	sovereign nation
+主権在民	しゅけんざいみん		1	0	sovereignty of the people
+主権者	しゅけんしゃ		0	0	sovereign; ruler
+主権侵犯	しゅけんしんぱん		0	0	infringement of sovereignty
+主語	しゅご		1	0	subject
+主攻	しゅこう		0	0	main attack
+主査	しゅさ		4	0	chief examiner or investigator
+主催	しゅさい		7	0	sponsorship (i.e. conducting under one's auspices); promotion; organizing; organising
+主催国	しゅさいこく		0	0	sponsoring nation
+主催者	しゅさいしゃ		0	0	sponsor; promoter; impresario; organizer
+主宰	しゅさい		5	0	supervision; superintendence; chairmanship; chairman
+主宰者	しゅさいしゃ		0	0	president; chairman
+主殺し	しゅうごろし		0	0	murder of one's master|murderer of his master
+主産地	しゅさんち		0	0	chief producing center; chief producing centre
+主産物	しゅさんぶつ		0	0	main product
+主思い	しゅうおもい		0	0	worrying about one's master's affairs; one who so worries
+主事	しゅじ		1	0	manager; director; superintendent; overseer
+主治医	しゅじい		4	0	attending physician; physician in charge; (one's) family doctor
+主治効能	しゅじこうのう		0	0	chief effect (of a medicine)
+主軸	しゅじく		5	0	main spindle; main shaft|linchpin; pivot|principal axis; main axis
+主将	しゅしょう		5	0	commander-in-chief; supreme commander|captain (of a team)
+主上	しゅじょう;しゅしょう		0	0	emperor
+主情的	しゅじょうてき		0	0	emotional
+主情論	しゅじょうろん		0	0	emotionalism
+主色	しゅしょく		0	0	predominant color; predominant colour
+主食	しゅしょく		6	0	staple food
+主食物	しゅしょくぶつ		0	0	staple food; main article of diet
+主審	しゅしん		4	0	chief umpire; referee (soccer, boxing, etc.)
+主人顔	しゅじんがお		0	0	propriety air
+主人公	しゅじんこう		5	0	protagonist; main character; hero(ine) (of a story)|head of household
+主人持ち	しゅじんもち		0	0	samurai attached to a daimyo
+主人役	しゅじんやく		0	0	host; toastmaster
+主陣地	しゅじんち		0	0	main battle area
+主成分	しゅせいぶん		1	0	main ingredient; main component
+主製品	しゅせいひん		0	0	main products
+主席;首席	しゅせき		5	0	head; chief|chairman; governor; president|top student; head of the class|top seat; first desk (in orchestra)
+主席外交官	しゅせきがいこうかん		0	0	doyen of the diplomatic corps
+主席研究員	しゅせきけんきゅういん		0	0	executive chief engineer
+主席全権	しゅせきぜんけん		0	0	chief delegate
+主席判事	しゅせきはんじ		0	0	chief judge
+主戦	しゅせん		4	0	advocacy of war
+主戦投手	しゅせんとうしゅ		0	0	top pitcher
+主戦闘戦車	しゅせんとうせんしゃ		0	0	main battle tank
+主戦論	しゅせんろん		0	0	war advocacy; jingoism; bellicose argument
+主訴	しゅそ		0	0	main complaint
+主体	しゅたい		7	0	main constituent; core; nucleus|subject (philosophical); protagonist
+主体性	しゅたいせい		0	0	independence of will or action; self-direction; autonomy; initiative
+主体的	しゅたいてき		4	0	independent; responsible; active; proactive|subjective
+主題	しゅだい		7	0	subject; theme; motif
+主題歌	しゅだいか		0	0	theme song
+主知主義	しゅちしゅぎ		0	0	intellectualism
+主知的	しゅちてき		0	0	intellectual
+主張	しゅちょう		7	0	claim; insistence; assertion; advocacy
+主張者	しゅちょうしゃ		0	0	advocate
+主潮	しゅちょう		0	0	main current
+主調	しゅちょう		0	0	keynote|predominant element; main point
+主長	しゅちょう		0	0	head; chief
+主動	しゅどう		0	0	leadership
+主動的	しゅどうてき		0	0	autonomous
+主導	しゅどう		5	0	leadership; initiative; spearhead
+主導権	しゅどうけん		5	0	hegemony; leadership; initiative
+主導権を握る	しゅどうけんをにぎる	5	0	0	to seize the initiative
+主導者	しゅどうしゃ		0	0	bellwether
+主虹	しゅにじ		0	0	primary rainbow
+主日	しゅじつ		0	0	the Sabbath; the Lord's Day
+主任	しゅにん		7	0	person in charge; senior staff; manager; chief
+主任者	しゅにんしゃ		0	0	person in charge; manager; chief; head
+首脳者;主脳者	しゅのうしゃ		0	0	head; leading spirit
+主馬	しゅめ		0	0	equerry
+主帆	しゅはん		0	0	main sail
+主犯	しゅはん		4	0	principal offence; principal offense; principal offender
+主犯者	しゅはんしゃ		0	0	principal offender
+主班	しゅはん		0	0	head position
+主筆	しゅひつ		4	0	editor-in-chief
+主賓	しゅひん		1	0	main guest; guest of honor; guest of honour
+主婦	しゅふ		7	0	housewife; mistress (of the house); homemaker
+主部	しゅぶ		0	0	main part; complete subject; grammatical subject
+主物	しゅぶつ		0	0	the main thing
+主文	しゅぶん		1	0	the text; the main clause; the main part of a document
+主峰	しゅほう		1	0	the highest peak
+主法	しゅほう		0	0	main laws
+主砲	しゅほう		4	0	main battery; main armament
+主脈	しゅみゃく		0	0	main mountain range|midrib; costa|main vein (leaf)
+主務	しゅむ		1	0	person in charge|competent (authority, minister, etc.)
+主務大臣	しゅむだいじん		0	0	the cabinet minister in charge
+主命	しゅめい		0	0	ruler's orders; master's orders
+主役	しゅやく		7	0	leading part; leading actor; leading actress
+主薬	しゅやく		0	0	principal agent (in a medicine)
+主用	しゅよう		0	0	the master's business; necessary business
+主要	しゅよう		7	0	chief; main; principal; major
+主要駅	しゅようえき		0	0	principal stations
+主要工業	しゅようこうぎょう		0	0	key industries
+主要国	しゅようこく		0	0	principal countries
+主要人物	しゅようじんぶつ		0	0	key people
+主要点	しゅようてん		0	0	main point; keynote
+主要都市	しゅようとし		0	0	major city
+主要物価	しゅようぶっか		0	0	prices of staple commodities
+主翼	しゅよく		1	0	main wings (of an aeroplane, airplane)
+主流	しゅりゅう		5	0	mainstream; commonplace|main course (of a river); main stream
+主流派	しゅりゅうは		0	0	main faction
+主力	しゅりょく		5	0	main force; chief object; mainline
+主力株	しゅりょくかぶ		0	0	leading shares
+主力艦	しゅりょくかん		0	0	capital ship
+主力艦隊	しゅりょくかんたい		0	0	main fleet
+主力部隊	しゅりょくぶたい		0	0	main force; main troops
+趣旨;主旨	しゅし		7	0	meaning; point (e.g. of a statement); gist; effect|goal; intent; object; aim
+首脳;主脳	しゅのう		7	0	head; leader; top
+首脳会談;主脳会談	しゅのうかいだん		0	0	leadership conference; summit meeting; top-level conference
+首謀;主謀	しゅぼう		4	0	plotting; planning (crime, intrigue)|ringleader; mastermind; leader (of a plot)
+首謀者;主謀者	しゅぼうしゃ		0	0	ringleader; mastermind; leader (of a plot)
+主立つ;重立つ	おもだつ	5	0	0	to be main; to be principal; to be important; to be conspicuous
+女神;陰神;妻神	めがみ;じょしん=女神;おんながみ=女神;いんしん=陰神		4	0	goddess; female deity
+障壁;牆壁;墻壁	しょうへき		5	0	enclosing wall; boundary fence|obstacle; barrier
+尻;臀;後	しり		6	0	buttocks; behind; rump; bottom|undersurface; bottom|last place; end|consequence
+尻軽女	しりがるおんな		0	0	promiscuous woman; wanton girl
+尻取り;尻取	しりとり		0	1	shiritori; word-chain game; word game in which players must give a word starting with the last syllable of the word given by the previous player
+尻上がり;尻上り	しりあがり		0	0	rising intonation; upward inflection|rising tendency; upward trend; getting better; improvement|feet-first somersault hanging from the horizontal bar
+尻尾	しっぽ;しりお		5	0	tail (animal)|tail end; tip
+生き;活き	いき;イキ		4	0	living; being alive|freshness; liveliness; vitality|situation in which a group of stones cannot be captured because it contains two or more gaps (in go)|stet; leave as-is (proofreading)|damned
+生きる;活きる	いきる	1	7	0	to live; to exist|to make a living; to subsist|to be in effect; to be in use; to function|to come to life; to be enlivened|to be safe (in baseball, go, etc.)
+隻眼	せきがん		0	0	one eye|eye (for pictures, etc.)
+隻手	せきしゅ		0	0	one arm; one hand
+旋風;つむじ風;辻風;つじ風	せんぷう=旋風;つむじかぜ=旋風,つむじ風;つじかぜ=旋風,辻風,つじ風		4	0	whirlwind|sensation; commotion; hullabaloo
+阻む;沮む	はばむ	5	6	0	to keep someone from doing; to stop; to prevent; to check
+阻害;阻礙;阻碍	そがい		4	0	obstruction; inhibition
+阻止;沮止	そし		5	0	obstruction; check; hindrance; prevention
+かき回す;掻き回す;掻きまわす;搔き回す	かきまわす	5	0	0	to stir; to churn; to poke (a fire); to disturb (water)|to rummage around|to throw into confusion; to throw into chaos; to disturb
+かき合わせる;掻き合わせる;かき合せる;掻き合せる;搔き合わせる;搔き合せる	かきあわせる	1	0	0	to pull together with the hands; to adjust (e.g. one's collar); to arrange
+かき込む;掻き込む;掻きこむ;搔き込む	かきこむ	5	0	0	to bolt down (food); to gulp down; to shovel (into one's mouth)|to carry under the arm|to rake in; to rake towards one
+かき集める;掻き集める;搔き集める	かきあつめる	1	0	0	to gather up; to scrape up together; to rake
+かき氷;カキ氷;掻き氷;欠き氷;欠氷	かきごおり=かき氷,掻き氷,欠き氷,欠氷;カキごおり=カキ氷		3	0	shaved ice (usually served with flavored simple syrup); Italian ice; snow cone; sno-cone
+かき鳴らす;掻き鳴らす;搔き鳴らす	かきならす	5	0	0	to strum (an instrument); to thrum; to pluck
+かき乱す;掻き乱す;搔き乱す	かきみだす	5	0	0	to disturb; to upset; to ruffle; to stir up
+掻き立てる;かき立てる;掻きたてる;搔き立てる	かきたてる	1	0	0	to stir up; to poke (the fire); to beat (an egg)|to arouse (interest, feelings, etc.); to stir; to stoke; to whip up
+掻き毟る;掻きむしる;搔き毟る	かきむしる	5	0	1	to tear off; to pluck; to scratch off
+掻く;搔く	かく	5	5	1	to scratch|to perspire|to shovel; to paddle
+掻痒;そう痒;瘙痒;掻癢;搔痒	そうよう		0	0	itch; pruritus|amyctic; pruritic; itchy; irritating
+綻びる	ほころびる	1	5	1	to come apart at the seams; to be ripped; to be torn|to begin to open; to begin to bloom|to smile broadly; to break into a smile
+恥;辱;羞;耻;恥じ	はじ;じょく=辱		7	0	shame; embarrassment; disgrace
+恥じる;羞じる;耻じる;愧じる;慙じる	はじる	1	6	0	to feel ashamed
+注;註	ちゅう		7	0	annotation; explanatory note; comment
+注解;註解	ちゅうかい		0	0	gloss; explanatory notes; annotation
+注記;註記	ちゅうき		0	0	annotation; commentary; explanatory note
+注釈;註釈	ちゅうしゃく		1	0	notes; comment; remark; annotation
+注釈者;註釈者	ちゅうしゃくしゃ		0	0	annotator; commentator
+注文;註文	ちゅうもん		7	0	order (for an item)|request; demand; condition
+辻	つじ		5	0	intersection; crossing; crossroad; street corner
+辻褄	つじつま		5	1	coherence; consistency
+つじつまの合わない;辻褄の合わない	つじつまのあわない	i	0	0	incoherent; inconsistent
+爪楊枝;妻楊枝	つまようじ		5	0	toothpick
+費	ひ		4	0	cost; expense
+費やす	ついやす	5	6	0	to spend; to expend; to consume|to waste; to squander; to throw away|to devote
+費消	ひしょう		1	0	spending; consumption|misappropriation; embezzlement
+費用	ひよう		7	0	cost; expense
+鼻	はな		7	0	nose
+鼻が高い;鼻がたかい	はながたかい	i	0	0	proud|having a prominent nose
+鼻っ柱;鼻っぱしら	はなっぱしら		0	0	aggressiveness; competitive spirit; fighting spirit
+鼻を高くする	はなをたかくする	s	0	0	to be proud
+鼻を折る	はなをおる	5	0	0	to humble someone
+鼻を突き合わす	はなをつきあわす	5	0	0	to be closely crowded together
+鼻を明かす;鼻をあかす	はなをあかす	5	0	0	to outwit; to get the better of; to overcome a superior opponent and leave him speechless
+鼻炎	びえん		1	0	rhinitis; coryza; nasal inflammation
+鼻音	びおん		0	0	nasal voice|nasal stop; nasal occlusive; nasal
+鼻下	びか		0	0	upper-lip|subnasal
+鼻下長	びかちょう		0	0	amorous man; henpecked husband
+鼻歌;鼻唄	はなうた		1	0	humming; crooning
+鼻歌まじり;鼻歌交じり;鼻歌混じり;鼻歌交り	はなうたまじり		0	0	humming a tune; humming unconcernedly
+鼻革	はながわ		0	0	toe cover for clogs
+鼻汗	はなあせ		0	0	nose sweat
+鼻眼鏡;鼻メガネ;鼻めがね	はなめがね=鼻眼鏡,鼻めがね;はなメガネ=鼻メガネ;ハナメガネ		0	0	pince-nez glasses; pince-nez; nose glasses|Groucho glasses
+鼻づまり;鼻詰まり;鼻詰り	はなづまり		0	0	nasal congestion; nose being clogged up
+鼻筋;鼻すじ	はなすじ		0	0	bridge of nose
+鼻呼吸	はなこきゅう;びこきゅう		0	0	nasal respiration; breathing through one's nose
+鼻口	びこう		0	0	nose and mouth; muzzle (e.g. of a dog)|nostril; nostrils; naris; nares
+鼻向け	はなむけ		0	0	smelling (something); turning one's nose towards a smell
+鼻孔	びこう		0	0	nostril; nostrils; naris; nares
+鼻綱	はなづな		0	0	halter
+鼻高	はなたか		0	0	high nose; person with a high nose; pride
+鼻骨	びこつ		0	0	nasal bone
+鼻根	びこん		0	0	root of the nose|nose; sense of smell
+鼻持ちならぬ	はなもちならぬ		0	0	intolerable; disgusting
+鼻疾	びしつ		0	0	diseases of the nose
+鼻出血	びしゅっけつ		0	0	nosebleed
+鼻緒;花緒	はなお		0	0	sandal strap; geta strap
+鼻拭き	はなふき		0	0	handkerchief
+鼻水;はな水;洟水	はなみず		4	0	nasal mucus; dripping nose; snot
+鼻先;端先	はなさき		1	0	tip of nose|before one's eyes; under one's nose; in front of|tip (of something)
+鼻祖	びそ		0	0	founder; originator; introducer
+鼻息が荒い	はないきがあらい	i	0	0	imperious; proud|heavy (nasal breathing)
+鼻濁音	びだくおん		0	0	nasal sound
+鼻端	びたん		0	0	nose tip
+鼻柱	はなばしら		0	0	septum; bridge of nose
+鼻潰れ	はなつぶれ		0	0	flat nose; flat-nose person
+鼻つまみ;鼻摘み;鼻摘まみ	はなつまみ		0	0	uncouth person; disgusting fellow; nuisance; outcast
+鼻突き合い	はなつきあい		0	0	quarreling; quarrelling
+鼻内	びない		0	0	in the nose
+鼻ひげ;鼻髭	はなひげ		0	0	moustache; mustache
+鼻面;鼻づら	はなづら		0	0	muzzle; snout
+鼻毛	はなげ		0	0	nasal hair; nose hair|being infatuated with women|fool
+鼻木	はなぎ		0	0	nose ring (for cattle)
+鼻薬	はなぐすり		0	0	nose medicine (e.g. nasal spray)|bribe; hush money|soothing sweets (for a child)
+鼻梁	びりょう		0	0	bridge of the nose
+鼻輪	はなわ		0	0	nose ring
+頻出	ひんしゅつ		0	0	frequent appearance; frequent occurrence
+頻度	ひんど		4	0	frequency (of occurrence)
+頻発	ひんぱつ		6	0	frequent occurrence
+頻繁	ひんぱん		7	0	frequent; incessant
+米印;※印	こめじるし		0	0	komejirushi; Japanese punctuation mark similar in usage to an asterisk
+麻;苧	あさ=麻;お		5	0	cannabis (Cannabis sativa); hemp (plant)|hemp (fiber); linen; flax; jute
+麻幹	おがら		0	0	hemp reed; hemp stalk
+麻屑	あさくず		0	0	oakum; tow
+麻綱	あさづな		0	0	hemp rope
+麻疹;麻しん	はしか=麻疹;ましん		0	0	measles
+麻酔をかける	ますいをかける	1	0	0	to anesthetize; to anesthetise; to anaesthetize; to anaesthetise
+麻酔剤	ますいざい		0	0	anesthetic; anaesthetic; narcotic
+麻酔薬	ますいやく		0	0	anesthetic; anaesthetic; narcotic
+麻雀	マージャン;まーじゃん;まあじゃん		5	0	mahjong; mah-jongg
+麻雀屋;マージャン屋	マージャンや		0	0	mahjong parlour; mahjong parlor
+麻袋	あさぶくろ		0	0	jute bag
+麻縄	あさなわ		0	0	hemp rope
+麻婆豆腐;マーボー豆腐;マーボ豆腐	マーボーどうふ=麻婆豆腐,マーボー豆腐;マーボどうふ=麻婆豆腐,マーボ豆腐;マーボードーフ		0	0	mapo tofu; spicy Sichuan dish of tofu and minced meat
+麻布	あさぬの;まふ		5	0	hemp cloth; linen
+麻薬;痲薬	まやく		7	0	narcotic; drug; dope
+麻薬常習	まやくじょうしゅう		0	0	drug addiction
+麻薬常用	まやくじょうよう		0	0	narcotic addiction
+麻裏	あさうら		0	0	hemp-soled sandals
+麻裏草履	あさうらぞうり		0	0	hemp-soled sandals
+麿;麻呂	まろ		0	0	(person having) thin or shaved eyebrows|affectionate suffix for names of young men or pets
+戻す	もどす	5	6	0	to put back; to return; to give back; to restore (to a previous state, e.g. defrosting, reconstituting, reconciling)|to vomit; to throw up|to recover (of a market price)
+戻り	もどり		4	0	return; reaction; recovery|return (from a procedure)
+戻り道	もどりみち		0	0	the way back
+戻る	もどる	5	6	0	to turn back (e.g. half-way)|to return; to go back|to recover (e.g. something lost); to be returned|to rebound; to spring back
+檻	おり		5	0	cage; pen; (jail) cell
+玻璃;頗梨	はり		0	0	quartz|glass
+とんぼ返り;トンボ返り;蜻蛉返り;トンボ帰り;とんぼ帰り	とんぼがえり=とんぼ返り,蜻蛉返り,とんぼ帰り;トンボがえり=トンボ返り,トンボ帰り		0	0	somersault|returning from a destination right after arriving there; non-stop round trip; round trip without an overnight stop|abrupt change of direction
+螻蛄;螻	けら;おけら=螻蛄;ろうこ=螻蛄;ケラ;オケラ		0	1	mole cricket (esp. the Oriental mole cricket, Gryllotalpa orientalis)|being penniless; being broke
+褻	け		0	0	mundane; commonplace; ordinary
+輻射	ふくしゃ		0	0	radiation
+輻射点	ふくしゃてん		0	0	radiant point
+輻輳;輻湊	ふくそう		0	0	congestion (e.g. traffic); overcrowding|convergence (esp. optical)
+閻魔	えんま		0	0	Yama (king of the world of the dead, who judges the dead); Emma; Yan; Yomna
+医学博士	いがくはかせ;いがくはくし		0	0	doctor of medicine; MD
+画工	えだくみ;がこう		0	0	painter; artist
+画師;絵師	えし;がし=画師		1	0	painter; artist; painter supported by patron
+主客	しゅかく;しゅきゃく		1	0	host and guest|principal and auxiliary; subject and object (philosophical)|subject and object
+主根	おもね;しゅこん		0	0	main root; taproot
+主従	しゅうじゅう;しゅじゅう		1	0	master and servant; lord and retainer; employer and employee
+主人;主	しゅじん		7	0	head (of a household); proprietor (of a store); proprietress; landlord|one's husband|(one's) employer; (one's) master|host; hostess
+鼻鏡	はなかがみ;びきょう		0	0	nasal speculum
+鼻血	はなぢ;はなじ		1	0	nosebleed
+鼻腔	びこう;びくう		0	0	the nasal cavity
+鼻紙;花紙	はながみ		5	0	tissue paper; facial tissue; paper handkerchief
+鼻声	はなごえ;びせい		0	0	nasal voice
+鼻息	はないき;びそく		4	0	nasal breathing; breathing through one's nose|person's pleasure; excitement
+鼻茸	はなたけ;びじょう		0	0	nasal polyps; adenoids
+描く;画く	えがく;かく	5	5	0	to draw; to paint; to sketch|to depict; to describe|to picture in one's mind; to imagine|to form a certain shape (e.g. path of an action, appearance of an object, etc.)
+麻衣	あさごろも;まい		0	0	linen robe
+蜻蛉;蜻蜓	とんぼ;とんぼう;せいれい;トンボ		5	1	dragonfly; damselfly
+麻糸;麻絲	あさいと;まし		0	0	hemp yarn; linen thread
+麻織;麻織り	あさおり		0	0	hemp cloth
+生かす;活かす	いかす	5	7	0	to make (the best) use of; to put to good use; to leverage (skills, attributes, experience, etc.); to capitalise on (experience, etc.)|to let live; to keep alive|to revive; to resuscitate; to bring back to life|to restore (a deleted passage; in proofreading)
+生け花;生花;活け花;活花	いけばな;せいか=生花,活花		6	0	ikebana; Japanese art of flower arrangement|fresh flower; natural flower
+生ける;活ける	いける	1	1	0	to arrange (flowers); to plant|living; live
+うなぎ上り;うなぎ登り;鰻上り;鰻登り;うなぎ昇り	うなぎのぼり		0	0	rising rapidly (e.g. prices, popularity); soaring; skyrocketing; going through the roof
+主なる;重なる	おもなる		0	0	main; principal; important
+母屋;母家;主屋;主家	おもや		1	0	main building (of a manor)|central room (of a house)
+書き入れ時;かきいれ時;書入れ時;掻き入れ時	かきいれどき		0	0	busiest and most profitable business period; peak season
+かき混ぜる;掻き混ぜる;掻き交ぜる;掻き雑ぜる;掻きまぜる;かき交ぜる;搔き混ぜる;搔き交ぜる;搔き雑ぜる;搔きまぜる	かきまぜる	1	0	0	to mix; to stir; to scramble; to churn
+画一;劃一	かくいつ		4	0	uniformity; standardization; standardisation
+画引;画引き	かくびき		0	0	arranged by strokes
+画期的;劃期的	かっきてき		7	0	ground-breaking; revolutionary; unprecedented; epoch-making
+画讃;画賛;画讚	がさん		0	0	legend over a picture; inscription (legend, writing) on a painting
+画龍点睛;画竜点睛;画竜天睛;臥龍点睛	がりょうてんせい;がりゅうてんせい		0	0	finishing touch; completing (something) by executing the final, critical step
+刻み足;刻足	きざみあし		0	0	mincing steps
+酷薄;刻薄	こくはく		0	0	cruel; inhumane; callous; brutal
+刻々に;刻刻に	こっこくに		0	0	moment by moment; hour by hour
+首位;主位	しゅい		5	0	first place; head position; leading position
+主意;趣意	しゅい		0	0	main meaning; opinion; idea; aim
+主取;主取り	しゅうどり		0	0	entering the service of a daimyo
+主持;主持ち	しゅうもち;しゅもち		0	0	serving a master; employee
+主客転倒;主客顛倒	しゅかくてんとう;しゅきゃくてんとう		0	0	reversing the order of (relative) importance (of); putting the cart before the horse; the tables being turned; mistaking the insignificant for the essential
+主唱;首唱	しゅしょう		6	0	advocacy; promotion
+首領;主領	しゅりょう		4	0	head; chief; boss; leader
+責め苛む;責めさいなむ;攻め苛む	せめさいなむ	5	0	0	to torture; to persecute; to excruciate
+費える	ついえる	1	0	0	to be used up (e.g. one's savings); to dwindle away|to be wasted (time, effort, etc.)
+治す;直す	なおす	5	6	0	to cure; to heal|to fix; to correct; to repair|to do over again|to replace; to put back as it was|to convert (into a different state); to transform
+治る	なおる	5	6	0	to get better; to get well; to recover (from an illness); to be cured
+鼻風;鼻風邪;鼻かぜ	はなかぜ		0	0	head cold
+鼻くそ;鼻糞;鼻クソ;鼻屎	はなくそ=鼻くそ,鼻糞,鼻屎;はなクソ=鼻クソ		0	0	nasal discharge; nasal mucus; snot; booger
+鼻高々;鼻高高	はなたかだか		1	0	proudly; triumphantly
+鼻衝;鼻衝き;鼻突;鼻突き	はなつき		0	0	meeting head on
+鼻許;鼻元	はなもと		0	0	root of the nose
+頻々;頻頻;頻ぴん	ひんぴん		0	0	frequently; very often
+麻酔;痲酔;麻睡	ますい		6	0	anaesthesia; anesthesia
+麻痺;痲痺	まひ;マヒ		6	0	paralysis; palsy; numbness; stupor
+注疏;註疏;註疎;注疎	ちゅうそ		0	0	(detailed) commentary; notes; comments
+阻喪;沮喪	そそう		0	0	loss of spirit; dejection
+生き生き;活き活き	いきいき		7	0	in a lively way; vividly; freshly; animatedly
+刻一刻と	こくいっこくと		5	0	moment by moment; hour by hour
+医科学	いかがく		4	0	medical college
+医科歯科	いかしか		0	0	medical and dental college
+活写	かっしゃ		1	0	vivid description; painting a lively picture of
+尻込み;後込み;尻ごみ	しりごみ		0	0	recoil; hesitation; flinching; shrinking back
+治下	ちか		0	0	under the rule of
+治国	ちこく		0	0	government
+治産	ちさん		0	0	management of one's livelihood; management of one's property
+治世	ちせい;じせい		0	0	rule; reign|peaceful times
+鼻持ちならない	はなもちならない	i	0	0	foul-smelling; stinking|intolerable (behaviour, attitude, etc.); unbearable; disgusting
+費目	ひもく		1	0	item of expenditure
+頻尿	ひんにょう		0	0	pollakiuria; frequent urination
+鼻翼	びよく		0	0	wings of the nose (i.e. nostril)
+錻力;鉄葉;錻	ブリキ		3	1	tin plate
+活気付く;活気づく	かっきづく	5	0	0	to become animated; to liven up; to become active
+掻い摘む;かい摘む;かい摘まむ;掻い摘まむ;搔い摘む;搔い摘まむ	かいつまむ	5	0	1	to sum up; to summarize; to summarise
+尻餅;尻もち;尻餠	しりもち		0	0	falling on one's backside (behind, bottom); pratfall|mochi used to celebrate a child's first birthday; mochi tied to a baby's back if he starts walking before his first birthday in order to cause him to fall on his backside
+掻い繰る;搔い繰る	かいくる;かいぐる	5	0	1	to haul in hand over hand
+掻っ払い;掻払い;かっ払い;搔っ払い	かっぱらい		0	1	pilfering; snatching; swiping; filching|pilferer; (petty) thief; (bag) snatcher
+主神	しゅしん		0	0	chief god
+医療機器	いりょうきき		0	0	medical equipment
+戻し	もどし		5	0	returning; giving back
+悖る;戻る	もとる	5	0	1	to go against; to act contrary to; to run counter to; to deviate from
+治り	なおり		1	0	recovery
+尻切れトンボ;尻切れ蜻蛉;尻切れとんぼ	しりきれトンボ=尻切れトンボ;しりきれとんぼ=尻切れ蜻蛉,尻切れとんぼ		0	0	leaving unfinished; unfinished ending
+尻拭い;尻ぬぐい	しりぬぐい		0	0	cleaning up somebody else's mess; carrying the can|ass-wiping; arse-wiping
+後輪;尻輪	こうりん=後輪;あとわ=後輪;しずわ=後輪;しりわ		1	0	rear wheel|cantle
+辻占	つじうら		0	0	slip of paper with a fortune-telling message; street fortune-teller
+辻君	つじぎみ		0	0	streetwalker; nightwalker; prostitute
+攻め立てる;攻立てる	せめたてる	1	1	0	to make an incessant onslaught; to attack incessantly
+攻め込む	せめこむ	5	1	0	to invade; to attack; to breach; to penetrate
+攻め寄せる;攻寄せる	せめよせる	1	0	0	to make an onslaught (on); to close in (on)
+阻隔	そかく		0	0	separation; estrangement
+治乱	ちらん		0	0	(whether at) peace or at war; in peacetime and at war; order and chaos
+治験	ちけん		4	0	clinical trial
+治験薬	ちけんやく		0	0	investigational new drug
+主税局	しゅぜいきょく		4	0	(Japanese) Tax Bureau
+首脳部;主脳部	しゅのうぶ		4	0	executives; top management; governing body
+攻め口	せめくち;せめぐち		0	0	method of attack; place of attack
+かき玉汁;かきたま汁;かき卵汁;掻き玉汁;掻き卵汁	かきたまじる		0	0	egg soup
+活き造り;活き作り;生き作り;生作り	いきづくり		1	0	sashimi prepared from live fish, arranged in its original shape
+活魚;活け魚;生け魚	かつぎょ=活魚;いけうお		1	0	live fish and shellfish (kept in a tank in a restaurant)
+麻実油	あさみゆ;まじつゆ		0	0	hempseed oil
+麻酔注射	ますいちゅうしゃ		0	0	anesthetic injection; anaesthetic injection
+麻酔銃	ますいじゅう		0	0	tranquilizer gun; tranquiliser gun
+麻薬中毒	まやくちゅうどく		0	0	drug addiction
+麻薬犯罪	まやくはんざい		0	0	drug-related crime
+麻薬取締法	まやくとりしまりほう		0	0	(Japanese) Narcotics Control Law
+麻薬取締班	まやくとりしまりはん		0	0	narcotics squad; narc squad
+麻薬常用者	まやくじょうようしゃ		0	0	drug user or addict
+麻薬患者	まやくかんじゃ		0	0	drug addict
+麻織物	あさおりもの		0	0	hemp fabric
+攻め上る;攻めのぼる;攻上る;せめ上る	せめのぼる	5	0	0	to march on the capital
+攻め太鼓	せめだいこ		0	0	drum used in ancient warfare to signal an attack
+攻め手	せめて		0	0	offense; offence; method of attack
+攻守同盟	こうしゅどうめい		0	0	offensive and defensive alliance
+攻め抜く	せめぬく	5	0	0	to attack persistently
+攻囲	こうい		0	0	siege
+攻学	こうがく		0	0	dedication to study or research
+攻めあぐむ;攻め倦む	せめあぐむ	5	0	0	to lose the attacking initiative
+攻め落とす;攻め落す	せめおとす	5	0	0	to take by storm (e.g. a castle); to assault; to capture; to reduce
+攻め道具	せめどうぐ		0	0	offensive weapons
+攻撃力	こうげきりょく		0	0	offensive ability
+攻撃的	こうげきてき		0	0	offensive; aggressive
+攻撃軍	こうげきぐん		0	0	attacking force
+攻撃側	こうげきがわ		0	0	offensive camp; team at bat
+攻撃隊	こうげきたい		0	0	attack forces
+攻撃隊形	こうげきたいけい		0	0	attacking formation
+攻撃態勢	こうげきたいせい		0	0	attack preparedness
+攻撃精神	こうげきせいしん		0	0	aggressiveness
+費途	ひと		0	0	(way of) spending
+主任制	しゅにんせい		0	0	system under which schoolteachers are assigned additional administrative duties
+主我主義者	しゅがしゅぎしゃ		0	0	egoist
+主知主義者	しゅちしゅぎしゃ		0	0	intellectualist
+主情主義	しゅじょうしゅぎ		0	0	emotionalism
+主意主義	しゅいしゅぎ		0	0	voluntarism
+主意主義者	しゅいしゅぎしゃ		0	0	voluntarist
+主辞	しゅじ		0	0	subject; topic
+主観主義者	しゅかんしゅぎしゃ		0	0	subjectivist
+首脳会議;主脳会議	しゅのうかいぎ		0	0	summit meeting; top-level conference
+吻合	ふんごう		0	0	coincidence; conformity|anastomosis; inosculation
+妻女	さいじょ		0	0	one's wife; one's wife and daughter or daughters
+妻戸	つまど		0	0	(pair of) wooden doors in the interior of a home|door to a pavilion in a Heian period palace
+妻妾	さいしょう		0	0	one's wife and mistress(es)
+妻室	さいしつ		0	0	wife
+頻度数	ひんどすう		0	0	frequency
+鼻元思案	はなもとじあん;はなもとしあん		0	0	superficial (shortsighted) way of thinking; half-baked (foolish, ill-advised) idea
+鼻汁	はなじる;はなしる;びじゅう		0	0	(liquid) nasal mucus; nasal discharge; pituita; snot
+鼻熊	はなぐま;ハナグマ		0	1	coati; coatimundi
+治山	ちさん		1	0	forest conservation; afforestation
+治水工事	ちすいこうじ		0	0	riparian works; flood-control works
+治外法権	ちがいほうけん		1	0	extraterritoriality
+治安維持法	ちあんいじほう		0	0	Peace Preservation Act (1925)
+治安警察	ちあんけいさつ		0	0	security police
+治者	ちしゃ		0	0	ruler
+治略	ちりゃく		0	0	governance
+治療代	ちりょうだい		0	0	medical fees
+治療法	ちりょうほう		3	0	treatment; cure; remedy
+治績	ちせき		0	0	(legacy of an) administration
+隻影	せきえい		0	0	a glimpse of an object's outlines
+尻下がり	しりさがり		0	0	falling intonation|downward trend
+尻切れ	しりきれ		0	0	object cut off at the end; sudden, abrupt ending
+尻目;後目	しりめ		0	0	backward glance; sidelong glance|faceless ghost with an eye in its rump
+尻当て	しりあて		0	0	lining of pants seat
+尻抜け	しりぬけ		0	0	forgetfulness; leaving things unfinished
+尻押し	しりおし		0	0	pushing from behind|backing; supporting|instigation; instigator
+尻重	しりおも		0	0	slowcoach; lazybones; slowpoke
+尻すぼまり;尻窄まり	しりすぼまり		0	0	attenuating; fizzling out
+尻軽	しりがる		0	0	loose; promiscuous; unfaithful; wanton|quick; brisk; energetic; active|rash; thoughtless; careless
+尻癖	しりくせ		0	0	incontinence; promiscuity
+活人画	かつじんが		0	0	tableau vivant
+活用形	かつようけい		0	0	conjugated form
+活用語	かつようご		0	0	conjugated word
+活字本	かつじぼん		0	0	printed book
+活版印刷	かっぱんいんさつ		0	0	letterpress printing; moveable type printing
+活版本	かっぱんぼん		0	0	printed book
+活版屋	かっぱんや		0	0	a printer's; a printer
+活物	かつぶつ		0	0	living being
+活性汚泥	かっせいおでい		0	0	activated sludge
+活性剤	かっせいざい		0	0	activator
+活計	かっけい		0	0	livelihood
+活殺	かっさつ		0	0	life or death
+活殺自在	かっさつじざい		0	0	the power of life or death
+活栓	かっせん		0	0	valve; faucet; tap
+活動写真	かつどうしゃしん		0	0	moving picture
+活動的	かつどうてき		0	0	active; dynamic; energetic
+活断層	かつだんそう		0	0	active fault
+活眼	かつがん		0	0	keen or piercing eye
+活歴	かつれき		0	0	variety of kabuki, based on historical events
+鼻垂らし;はな垂らし;洟垂らし	はなたらし		0	0	runny-nosed child; sniveler; sniveller|greenhorn; inexperienced person
+医原病	いげんびょう		0	0	iatrogenic disease
+医療過誤	いりょうかご		0	0	medical malpractice
+細君;妻君	さいくん		0	0	one's wife|wife (of somebody below the speaker in rank)
+攻め馬;攻馬;責め馬;責馬	せめうま		0	0	breaking in a horse
+画架座	がかざ		0	0	Pictor (constellation); the Easel
+画境	がきょう		0	0	feeling of a painting; atmosphere of a painting; mood of a painting|state of mind when painting; mood to paint
+鰻屋;うなぎ屋	うなぎや		0	0	eel restaurant
+活け造り;活け作り;生け作り;生け造り;活作り	いけづくり		0	0	sashimi prepared from live fish, arranged in its original shape|fresh sashimi
+生き餌;生餌;活き餌;活餌	いきえ		0	0	live bait
+掻爬;搔爬	そうは		0	0	curettage
+かい巻き;掻巻;掻い巻き;かい巻;掻巻き;掻い巻;搔巻;搔い巻き	かいまき		0	1	sleeved quilt; futon with sleeves; cotton padded nightwear
+掻い掘り;かい掘り;掻掘;搔い掘り	かいぼり		0	1	draining a pond, lake, or ditch (esp. to remove fish, purify water, etc.)|cleaning a well
+かき揚げ;掻き揚げ;掻揚げ;掻き上げ;掻揚;掻上;掻上げ;搔き揚げ	かきあげ		0	0	mixed vegetable and seafood tempura|something pulled upwards|small castle with a simple earthen-walled moat|turning up a lamp wick
+掻い撫で;かい撫で;搔い撫で	かいなで		0	1	superficial (knowledge, learning, etc.); shallow
+殻竿;連枷;唐竿;唐棹;連架	からざお=殻竿,連枷,唐竿,唐棹;からさお=殻竿,連枷,唐竿,唐棹;れんか=連枷,連架		0	0	flail (for threshing grain)
+辻札	つじふだ		0	0	street corner bulletin board
+辻社	つじやしろ		0	0	small shrine built at a crossroads
+辻待ち;辻待	つじまち		0	0	vehicle waiting to be hired
+辻強盗	つじごうとう		0	0	highwayman
+辻堂	つじどう		1	0	wayside shrine
+辻斬り	つじぎり		0	0	killing a passerby in order to test a new sword
+辻説法	つじせっぽう		1	0	street preaching
+鼻白む	はなじろむ;はなじらむ	5	0	0	to look daunted; to look embarrassed; to be disappointed
+かき上げる;掻き上げる;掻き揚げる;かき揚げる;搔き上げる;搔き揚げる	かきあげる	1	0	0	to comb upwards; to brush up (a loose strand of hair)|to turn up a lamp wick
+かき口説く;掻き口説く;掻きくどく;搔き口説く	かきくどく	5	0	0	to complain; to pester; to plead; to beg
+掻き切る;かき切る;搔き切る	かききる	5	0	0	to cut; to slit
+掻き分ける;かき分ける;搔き分ける	かきわける	1	0	0	to push aside; to push one's way through
+かい出す;掻い出す;掻出す;搔い出す	かいだす	5	0	0	to bail out (water); to scoop out
+かき出す;掻き出す;掻きだす;搔き出す;搔きだす	かきだす	5	0	0	to scrape out; to rake out (e.g. ashes); to bail out (e.g. water)
+掻っ払う;掻払う;かっ払う;搔っ払う	かっぱらう	5	0	1	to swipe; to filch; to pilfer; to snatch
+掻い込む;かい込む;搔い込む;掻込む	かいこむ	5	0	0	to carry under the arm|to scoop up (liquid)
+掻き均す;掻き平す;搔き均す	かきならす	5	0	0	to smooth out; to rake
+掻き退ける;掻きのける;かき退ける;搔き退ける	かきのける	1	0	1	to push aside; to shove aside; to rake away (leaves)
+かき消す;掻き消す;搔き消す	かきけす	5	0	0	to erase; to drown out (e.g. a voice); to make disappear
+掻き消える;かき消える;搔き消える	かききえる	1	0	0	to disappear; to vanish into thin air
+かき起こす;掻き起こす;掻起す;かき起す;掻き起す;搔き起こす;搔き起す	かきおこす	5	0	0	to stir up (e.g. a fire)
+かき寄せる;掻き寄せる;搔き寄せる	かきよせる	1	0	0	to sweep together; to rake up; to gather up|to drag towards oneself; to pull nearer
+掻き落とす;かき落とす;掻き落す;かき落す;掻落す;搔き落す	かきおとす	5	0	0	to scrape off; to scrape away
+かき暮れる;掻き暮れる;掻き暗れる;搔き暮れる;搔き暗れる	かきくれる	1	0	1	to weep bitterly|to suddenly grow dark
+掻い潜る;かい潜る;掻いくぐる;搔い潜る	かいくぐる	5	0	1	to slip through; to slip past; to evade
+かき曇る;掻き曇る;搔き曇る	かきくもる	5	0	0	to become overcast
+収まり;納まり;治まり	おさまり		4	0	conclusion; end; settlement|balance; harmony; fitting (in)
+尻目にかける;尻目に懸ける	しりめにかける	1	0	0	to look askance (at); to look contemptuously; to look down on
+辻辻;辻々	つじつじ		0	0	every street corner; every crossing
+医学の祖	いがくのそ		0	0	founder of medical science
+医者に掛ける;医者にかける	いしゃにかける	1	0	0	to entrust to a doctor (for treatment)
+医者を呼ぶ	いしゃをよぶ	5	0	0	to call the doctor
+閻魔の庁	えんまのちょう		0	0	judgment seat of Yama (judgement)
+殻頂	かくちょう		0	0	apex of a shell; umbo
+活線	かっせん		0	0	live wire
+活軸	かつじく		0	0	live axle
+活字を組む	かつじをくむ	5	0	0	to set type
+活仏	かつぶつ		0	0	grand Lama; living Buddha
+活を入れる;喝を入れる	かつをいれる	1	0	0	to apply the art of resuscitation (in judo, etc.)|to breathe life into; to stimulate; to encourage someone; to give someone a pep talk
+活を求める	かつをもとめる	1	0	0	to try to find a way out
+去声	きょしょう;きょせい		0	0	falling tone (in Chinese)
+去勢牛	きょせいうし		0	0	ox; bullock
+妻子を携える	さいしをたずさえる	1	0	0	to be accompanied by one's family
+主傘	しゅさん		0	0	main parachute
+主述	しゅじゅつ		0	0	subject and predicate
+主節	しゅせつ		0	0	principal clause
+主の御名	しゅのみな		0	0	the Lord's name (esp. in Christianity)
+主控え	しゅびかえ		0	0	mainstay
+尻すぼみ;尻つぼみ;尻窄み	しりすぼみ=尻すぼみ,尻窄み;しりつぼみ=尻つぼみ,尻窄み		0	0	weak ending; tapering; anticlimax; tame ending
+尻の軽い女	しりのかるいおんな		0	0	wanton girl
+隻語	せきご		0	0	just a few words
+隻句	せっく		0	0	a few words
+治平	ちへい		0	0	peace and tranquility; peace and tranquillity
+費え;弊え;潰え	ついえ		0	0	wasteful expenses
+辻店	つじみせ		0	0	street stall
+鼻を削がれる	はなをそがれる	1	0	0	to have one's nose mutilated; to have one's nose cut off
+費用を持つ	ひようをもつ	5	0	0	to bear the expenses
+頻数	ひんすう		0	0	frequency
+主応力	しゅおうりょく		0	0	principal stress
+主働土圧係数	しゅどうどあつけいすう		0	0	coefficient of active earth pressure
+主信号	しゅしんごう		0	0	main signal; traffic signal
+刻み値	きざみち		0	0	increment; step value
+刻みに	きざみに		0	0	in steps of; in units of; calculated by
+主要諸元	しゅようしょげん		0	0	salient points
+主語助動詞倒置	しゅごじょどうしとうち		0	0	subject-auxiliary inversion
+主辞駆動句構造文法	しゅじくどうくこうぞうぶんぽう		0	0	head-driven phrase structure grammar; HPSG
+主辞素性規約	しゅじそせいきやく		0	0	head feature convention; HFC
+主辞素性原理	しゅじそせいげんり		0	0	head feature principle; HFP
+主要部	しゅようぶ		0	0	head
+主要部終端型	しゅようぶしゅうたんがた		0	0	head-final
+主要部先導型	しゅようぶせんどうがた		0	0	head-initial
+鰻巻き	うまき		0	0	omelette-wrapped eel; basted, roasted eel wrapped in a rolled omelette
+絵コンテ;画コンテ	えコンテ		0	0	storyboard (film, television); design for a series of movie scenes
+医学雑誌	いがくざっし		0	0	medical journal
+医学者	いがくしゃ		0	0	medical scientist
+医師国家試験	いしこっかしけん		0	0	National Medical Practitioners Qualifying Examination
+医療技術	いりょうぎじゅつ		0	0	medical technology
+医療費	いりょうひ		0	0	medical expenses; doctor's bill
+活動力	かつどうりょく		0	0	energy; vitality
+治療効果	ちりょうこうか		0	0	(medicine with) a curative effect; (having) therapeutic value
+治療費	ちりょうひ		0	0	cost of medical treatment; medical expenses; fees for treatment
+主任教授	しゅにんきょうじゅ		0	0	head (of a university department); chairperson
+輻射線	ふくしゃせん		0	0	radiation; radiant rays
+輻射熱	ふくしゃねつ		0	0	radiant heat; photothermal
+主著	しゅちょ		1	0	one's main (chief) (literary) work
+綻び	ほころび		0	0	open seam; seam that has come apart; tear
+頬白;画眉鳥;黄道眉	ほおじろ;ほほじろ=頬白;ホオジロ;ホホジロ		0	1	meadow bunting (species of passerine, Emberiza cioides)
+医科研	いかけん		0	0	Institute for Medical Sciences
+主イデアル	おもイデアル		0	0	principal ideal
+医事訴訟	いじそしょう		0	0	medical suit
+医薬部外品	いやくぶがいひん		0	0	quasi-drug; medicated products; quasi-medicine; product with relatively mild medicinal effect, sold in general stores as well as pharmacies
+医用テレメーター	いようテレメーター		0	0	medical telemeter
+医用生体工学	いようせいたいこうがく		0	0	medical biotechnology
+医用電子工学	いようでんしこうがく		0	0	medical electronics
+医療保障	いりょうほしょう		0	0	medical security
+鰻筒	うなぎづつ		0	0	eel trap
+画学生	ががくせい		0	0	art student
+画業	がぎょう		1	0	painting (as a profession); being a painter|achievements as a painter; one's works
+画趣	がしゅ		0	0	picturesqueness
+画像診断	がぞうしんだん		0	0	image diagnosis
+画眉	がび		0	0	penciling eyebrows
+画法幾何学	がほうきかがく		0	0	descriptive geometry
+殻斗	かくと		0	0	cupule; acorn cup
+活性アルミナ	かっせいアルミナ		0	0	activated alumina
+活性化エネルギー	かっせいかエネルギー		0	0	activation energy
+活物寄生	かつぶつきせい		0	0	parasite
+尻馬	しりうま		0	0	buttocks of a horse being ridden or followed|blind imitation
+尻馬に乗る	しりうまにのる	5	0	0	to follow suit; to imitate or follow someone blindly|to ride on someone's back; to ride someone's coattails; to take advantage (e.g. of another's popularity)
+医療システム	いりょうシステム		0	0	medical system
+医療ミス	いりょうミス		0	0	medical error
+医療関係者	いりょうかんけいしゃ		0	0	health care worker; medical personnel
+医療少年院	いりょうしょうねんいん		0	0	medical reformatory
+医療廃棄物	いりょうはいきぶつ		0	0	hospital waste
+医療保険制度	いりょうほけんせいど		0	0	medical insurance system
+医療補助者	いりょうほじょしゃ		0	0	paramedic
+攻撃型潜水艦	こうげきがたせんすいかん		0	0	attack submarine
+攻撃成果評価	こうげきせいかひょうか		0	0	damage assessment
+治療的クローニング	ちりょうてきクローニング		0	0	therapeutic cloning
+暮利比亜;玻里非	ボリビア;ボリヴィア		0	1	Bolivia
+刻み込む	きざみこむ	5	0	0	to etch (name, etc.); to carve (design)
+活字離れ	かつじばなれ		0	0	aliteracy; loss of interest in or shift away from reading (especially serious) books or literature
+閻魔大王	えんまだいおう		0	0	Yama; judge of the afterlife
+頻り	しきり		0	1	frequent; continual; constant; repeated
+去られん坊	さられんぼう		0	0	divorcing woman
+尻子玉	しりこだま;しりごだま		0	0	mythical ball inside the anus that is sought after by kappa
+活じめ;活きじめ	いきじめ		0	0	fresh-frozen (e.g. fish); quickly frozen
+生け間;活け間	いけま		0	0	compartment in a fishing boat with seawater for reviving or keeping alive fresh fish or bait
+医食同源	いしょくどうげん		0	0	a balanced diet leads to a healthy body; healthy food both prevents and cures sickness
+治乱興亡	ちらんこうぼう		0	0	nation's times of peace and war, rise and fall
+鼻にかける;鼻に掛ける	はなにかける	1	0	0	to be full of pride; to be boastful
+活け炭;埋け炭	いけずみ		0	0	banked fire; live charcoal banked up and covered with ash
+閻魔蟋蟀	えんまこおろぎ		0	0	Oriental garden cricket; Emma field cricket
+閻魔帳;えんま帳	えんまちょう		0	0	teacher's mark or grade book
+医者通い	いしゃがよい		0	0	course of medical treatment; under-the-doctor
+隻	せき		0	0	counter for ships (large boats)|counter for half of a pair (e.g. half of a folding screen)|counter for fish, birds, arrows, etc.
+活溌溌地;活発発地	かっぱつはっち;かっぱつぱっち		0	0	being full of vitality (energy); vigorous and in high spirits
+画一思考	かくいつしこう		0	0	uniformity of thought; uniform thinking
+画蛇添足	がだてんそく		0	0	making an unnecessary addition (to); gilding the lily
+活気横溢	かっきおういつ		0	0	being full of vitality (energy); in exuberant spirits; effervescent; ebullient
+活字世論	かつじせろん		0	0	public opinion (sentiment) as reflected in the print media
+活字中毒	かつじちゅうどく		0	0	addiction to the printed word; reading addict; book (print) junkie
+攻勢防御	こうせいぼうぎょ		0	0	attack as a form of defense; attacking (active) defense
+刻苦精進	こっくしょうじん		0	0	being arduous; working diligently enduring hardships; making a strenuous effort
+刻苦精励	こっくせいれい		0	0	being arduous; working diligently enduring hardships; making a strenuous effort
+妻子眷属	さいしけんぞく		0	0	one's wife, children, and other relations; one's whole family
+主義主張	しゅぎしゅちょう		0	0	one's principles and position
+主従関係	しゅじゅうかんけい		0	0	the relation of master to servant
+費用一切	ひよういっさい		0	0	all expenses
+麻姑掻痒;麻姑搔痒	まこそうよう		0	0	things happening exactly as one pleases (wishes); someone being very attentive to one's wishes
+主目的	しゅもくてき		0	0	main purpose; primary objective
+頻る	しきる	5	0	1	to do ... incessantly; to do ... hard
+鼻につく;鼻に付く	はなにつく	5	0	0	to be cloying; to be sick and tired with; to be disgusted with; to get up someone's nose|to stink
+羶血;膻血	せんけつ		0	0	stink of blood or meat|meat-eating barbarian; Westerner
+閻王	えんおう		0	0	Yama, judge of the afterlife
+攻めあぐねる;攻め倦ねる	せめあぐねる	1	0	0	to be at a loss how to continue; to become disheartened
+主夫	しゅふ		0	0	househusband; stay-at-home dad
+殻構造	かくこうぞう		0	0	shell structure
+かき抱く;掻き抱く;搔き抱く	かきいだく	5	0	0	to hug; to clasp to one's breast
+かき傷;掻き傷;掻き疵;搔き傷;搔き疵	かききず		0	0	scratch; scrape; abrasion
+かき玉;かき卵;掻き玉;掻き卵;掻玉;掻卵;搔き玉;搔き卵	かきたま		0	1	egg soup
+かっ込む;掻っ込む;掻込む;搔っ込む;搔込む	かっこむ	5	0	0	to bolt down (food); to gulp down; to shovel (into one's mouth)
+活	かつ		0	0	living; life|judo art of resuscitation|action; activity
+掻っ穿る;かっ穿じる;かっ穿る;掻っぽじる;掻っ穿じる;搔っ穿じる	かっぽじる	5	0	1	to dig up; to dig out; to pick (nose, teeth); to clean out (ears)
+医療器具	いりょうきぐ		0	0	medical apparatus; medical instruments
+麻雀打ち;マージャン打ち	マージャンうち		0	0	mahjong player
+尻を据える	しりをすえる	1	0	0	to sit down
+医療従事者	いりょうじゅうじしゃ		0	0	health care professional; medical worker
+广;麻垂れ	まだれ		0	0	kanji "dotted cliff" radical (radical 53)
+治安	じあん		0	0	Jian era (1021.2.2-1024.7.13)
+治暦	じりゃく;ちりゃく		0	0	Jiryaku era (1065.8.2-1069.4.13); Chiryaku era
+治承	じしょう;ちしょう		0	0	Jishō era (1177.8.4-1181.7.14); Chishō era
+戻ってくる;戻って来る;もどって来る	もどってくる	k	0	0	to come back
+戻って行く	もどっていく	5	0	0	to go back
+隻腕	せきわん		0	0	one-armed person; one-handed person
+鼻頭	はながしら		0	0	tip of the nose
+かき氷機;カキ氷機;かきごおり機;掻き氷機	かきごおりき=かき氷機,かきごおり機,掻き氷機;カキごおりき=カキ氷機		0	0	ice shaver; shaved ice machine
+麻薬及び向精神薬取締法	まやくおよびこうせいしんやくとりしまりほう		0	0	Narcotics and Psychotropics Control Law
+殻	がら		0	1	chicken bones (e.g. for soup); chicken carcass|poor-quality coke (coal)|left-overs; remnants
+麻雀牌;マージャン牌	マージャンパイ		0	0	mahjong tile
+主要因	しゅよういん		0	0	primary factor; main cause
+医者に掛かる;医者にかかる	いしゃにかかる	5	0	0	to consult a doctor
+画す;劃す	かくす	5	0	0	to draw (a line)|to demarcate; to mark; to divide; to map out|to plan
+尻に敷く;尻にしく	しりにしく	5	0	0	to dominate (usu. one's husband)
+麻薬問題担当長官	まやくもんだいたんとうちょうかん		0	0	drug czar; Director of the White House Office of National Drug Control Policy; ONDCP
+鼻先思案	はなさきじあん;はなさきしあん		0	0	superficial (shortsighted) way of thinking; half-baked (foolish, ill-advised) idea
+鼻先分別	はなさきふんべつ		0	0	superficial (shortsighted) way of thinking; half-baked (foolish, ill-advised) idea
+鼻ピ	はなピ		0	0	nose piercing; nose ring
+鼻ピアス	はなピアス		0	0	nose piercing; nose ring
+尻尾を出す;しっぽを出す	しっぽをだす	5	0	0	to show one's true colors (colours); to expose one's faults; to give oneself away
+尻尾を巻く	しっぽをまく	5	0	0	to tuck one's tail between one's legs; to admit defeat; to turn tail (and run)
+滑舌;活舌	かつぜつ		0	0	articulation; speaking one's lines smoothly; reciting one's lines well
+かき餅;欠餅;掻き餅;欠き餅;掻餅	かきもち		0	1	mochi cut thin, dried, and baked or fried
+治療薬	ちりょうやく		0	0	remedy; cure; therapeutic medication
+医療事故	いりょうじこ		0	0	medical error
+尻を持ち込む	しりをもちこむ	5	0	0	to bring a complaint to a person (who is responsible for the problem)
+医師団	いしだん		0	0	team of doctors
+医原性	いげんせい		0	0	iatrogenic (disease or condition caused by medical treatment)
+尻をまくる;ケツを捲る;尻を捲る	ケツをまくる=ケツを捲る;しりをまくる=尻をまくる,尻を捲る;けつをまくる=尻をまくる,尻を捲る	5	0	1	to suddenly assume an antagonistic attitude; to suddenly become defiant; to turn aggressive (in one's manner)|to moon; to point one's naked buttocks at someone; to give somebody the brown-eye
+攻撃性	こうげきせい		0	0	aggressiveness; aggression
+治安回復	ちあんかいふく		0	0	restoration of public order
+去勢コンプレックス	きょせいコンプレックス		0	0	castration complex
+麻薬犬	まやくけん		0	0	drug-sniffing dog
+主権国家	しゅけんこっか		0	0	sovereign nation
+麻生派	あそうは		0	0	Aso Faction (of the LDP)
+麻の中の蓬	あさのなかのよもぎ		0	0	nurture beats nature; keep good men company, and you shall be of the number; a mugwort amongst hemp (will grow straight, like the hemp)
+活人剣	かつじんけん;かつにんけん		0	0	life-saving sword (a killing sword may be a sword of life depending on how it is used)
+医者の不養生	いしゃのふようじょう		0	0	failing to practice what one preaches
+往ぬ;去ぬ	いぬ	5	0	0	to go home
+画角	がかく		0	0	angle of view (photography)
+鼻母音	びぼいん		0	0	nasal vowel
+去勢手術	きょせいしゅじゅつ		0	0	surgical castration; castration surgery; neutering; orchiectomy
+治安情勢	ちあんじょうせい		0	0	security situation
+主要業務	しゅようぎょうむ		0	0	primary business; primary function; primary focus
+鴻;菱食	ひしくい;ヒシクイ		0	1	bean goose (Anser fabalis)
+つじつまが合う;辻褄が合う	つじつまがあう	5	0	0	to be consistent; to be coherent
+隻手の音声	せきしゅのおんじょう		0	0	the sound of one hand clapping (a classic Zen koan)
+費用最小化	ひようさいしょうか		0	0	cost minimization; cost minimisation
+費用便益分析	ひようべんえきぶんせき		0	0	cost-benefit analysis
+戻入	れいにゅう		0	0	reversal of monies, funds, commissions
+麻薬探知犬	まやくたんちけん		0	0	drug-sniffing dog
+活性酸素	かっせいさんそ		0	0	reactive oxygen (i.e. free radicals, which can be destructive at high concentrations)
+去る者は日々に疎し;去る者は日日に疎し	さるものはひびにうとし		0	0	with time we forget those who have died; out of sight, out of mind|friendships fade with distance
+治山ダム	ちさんダム		0	0	erosion-control dam; soil saving dam
+画僧	がそう		0	0	artist-monk
+医学書	いがくしょ		0	0	medical book; medical journal
+輻	や		0	0	spoke
+娶わせる;娶せる;妻合わせる;妻合せる;妻せる	めあわせる	1	0	0	to marry off; to espouse to
+榻背	とうはい		0	0	back of a chair
+鼻の先	はなのさき		0	0	in front of your nose; right next to you|tip of one's nose
+麻冠	まかんむり		0	0	kanji "dotted cliff" radical (radical 53)
+麻冠	あさかんむり		0	0	kanji "hemp" radical at top
+鼻偏	はなへん		0	0	kanji "nose" radical at left
+医方明	いほうみょう		0	0	cikitsavidya (the ancient Indian study of medicine)
+尻焼烏賊	しりやけいか;シリヤケイカ		0	1	Japanese spineless cuttlefish (Sepiella japonica)
+尻をたたく;尻を叩く	しりをたたく	5	0	0	to encourage to do (something); to urge a person on; to demand action|to spank; to give a spanking; to hit someone on the bottom; to beat someone's backside
+主席法官	しゅせきほうかん		0	0	chief justice of the Court of Final Appeal of Hong Kong
+主祷文	しゅとうぶん		0	0	The Lord's Prayer
+主桁	しゅげた		0	0	main girder
+主原因	しゅげんいん		0	0	principal cause
+尻をあげる;尻を上げる	しりをあげる	1	0	0	to stand up|to leave
+殻むき;殻剥き	からむき		0	0	shelling (e.g. of eggs, nuts, crabs and such)
+尻餅をつく;尻餅を付く;尻餅を着く	しりもちをつく	5	0	0	to fall on one's backside
+刻する	こくする	s	0	0	to publish; to author
+活用語尾	かつようごび		0	0	conjugative suffix (i.e. "-iru" and "-eru" for ichidan verbs, "-i" for i-adjectives, etc.)
+阻却	そきゃく		0	0	rejection
+蜻蜒;蜻蜓	やんま;ヤンマ		0	1	darner (any dragonfly of family Aeshnidae); devil's darning needle|dragonfly (esp. a large one)
+爻	こう		0	0	yao (line representing yin or yang that comprises one third of a trigram)
+爻辞	こうじ		0	0	commentary (on any of the 384 lines of the hexagrams in the Book of Changes)
+去痰薬	きょたんやく		0	0	expectorant
+鼻で笑う	はなでわらう	5	0	0	to laugh scornfully
+鼻の高い;鼻のたかい	はなのたかい		0	0	proud
+主要国首脳会議	しゅようこくしゅのうかいぎ		0	0	Group of Eight; G8
+鼻息の荒い	はないきのあらい	i	0	0	imperious; proud
+主眼を置く;主眼をおく	しゅがんをおく	5	0	0	to think of as the main point; to make the main purpose; to put the focus on
+去勢不安	きょせいふあん		0	0	castration anxiety
+尻ぺんぺん	しりぺんぺん		0	0	spanking the bottom; spanking
+注する;註する	ちゅうする	s	0	0	to write down
+活気づける;活気付ける	かっきづける	1	0	0	to animate; to liven up; to cheer up
+鼻をかむ;洟をかむ	はなをかむ	5	0	0	to blow one's nose
+鬻ぐ;販ぐ	ひさぐ	5	0	1	to sell
+治部省	じぶしょう;おさむるつかさ		0	0	Ministry of Civil Administration (under the ritsuryo system)
+直;費;費直	あたい;あたえ=直,費;あたいえ=直		0	0	Atai (post-Taika hereditary title often given to regional administrators)
+刻みタバコ;刻みたばこ;刻み煙草	きざみタバコ=刻みタバコ;きざみたばこ=刻みたばこ,刻み煙草		0	0	shredded tobacco; pipe tobacco
+大鳥;鳳;鵬;鴻;凰	おおとり		0	0	large bird|peng (in Chinese mythology, giant bird said to transform from a fish)|fenghuang (Chinese phoenix)
+鼻であしらう	はなであしらう	5	0	0	to spurn; to snub; to treat with contempt
+主な	おもな		0	0	chief; main; principal; important
+主立った;重立った	おもだった		0	0	chief; leading; important; prominent
+画素間隔	がそかんかく		0	0	pel spacing
+画素進行方向	がそしんこうほうこう		0	0	pel path
+画素配列	がそはいれつ		0	0	pel array
+画像データ	がぞうデータ		0	0	image data; graphics data; digital image
+画像パターン認識	がぞうパターンにんしき		0	0	pictorial pattern recognition
+画像ファイル	がぞうファイル		0	0	graphics file
+画像圧縮	がぞうあっしゅく		0	0	image compression
+画像圧縮技術	がぞうあっしゅくぎじゅつ		0	0	image compression technology
+画像資料	がぞうしりょう		0	0	image data; documents incorporating images
+画像情報	がぞうじょうほう		0	0	image information; image data
+画像要素	がぞうようそ		0	0	picture element; pel
+画像劣化	がぞうれっか		0	0	image, video degradation
+画面サイズ	がめんサイズ		0	0	screen size
+画面取り込み	がめんとりこみ		0	0	screen capture
+画面上	がめんじょう		0	0	on-screen
+画面分割	がめんぶんかつ		0	0	screen separation
+活字ドラム	かつじドラム		0	0	print drum
+活字バー	かつじバー		0	0	type bar; printer bar
+活字ホイール	かつじホイール		0	0	print wheel
+活性文書型	かっせいぶんしょがた		0	0	active document type
+活性連結型	かっせいれんけつがた		0	0	active link type
+活用率	かつようりつ		0	0	activity ratio
+刻み幅	きざみはば		0	0	stride
+刻時トラック	こくじトラック		0	0	clock track
+刻時パルス	こくじパルス		0	0	clock signal; clock pulse
+刻時機構	こくじきこう		0	0	clock
+刻時信号	こくじしんごう		0	0	clock signal; clock pulse
+主エントリ	しゅエントリ		0	0	main-entry
+主キー	しゅキー		0	0	master key
+主クロック	しゅクロック		0	0	master clock
+主プログラム	しゅプログラム		0	0	main program
+主メモリ	しゅメモリ		0	0	main storage; main memory
+主レコードキー	しゅレコードキー		0	0	prime record key
+主管機関ディレクトリ管理領域	しゅかんきかんディレクトリかんりりょういき		0	0	Administration Directory Management Domain; ADDMD
+主管機関管理領域	しゅかんきかんかんりりょういき		0	0	Administration Management Domain; ADMD
+主管機関領域名	しゅかんきかんりょういきめい		0	0	administration domain name
+主記憶装置	しゅきおくそうち		0	0	main memory; primary storage
+主局	しゅきょく		0	0	master station
+主刻時機構	しゅこくじきこう		0	0	master clock
+主制御機構	しゅせいぎょきこう		0	0	main control unit
+主制御装置	しゅせいぎょそうち		0	0	main control unit
+主成分分析	しゅせいぶんぶんせき		0	0	principal component analysis; PCA
+主題表示	しゅだいひょうじ		0	0	subject indication
+主配線盤	しゅはいせんばん		0	0	MDF; Main Division Frame
+主力商品	しゅりょくしょうひん		0	0	leading product; flagship product; top product
+頻度分布	ひんどぶんぷ		0	0	frequency distribution
+戻り値	もどりち		0	0	return value; returned value
+輻輳状態	ふくそうじょうたい		0	0	congestion condition; congestion state
+輻輳制御	ふくそうせいぎょ		0	0	congestion control (e.g. in a network)
+鼻がグスグスする;鼻がぐすぐすする	はながグスグスする=鼻がグスグスする;はながぐすぐすする=鼻がぐすぐすする	s	0	0	to have a sniffle; to have a congested nose
+尻が軽い	しりがかるい	i	0	0	fast; brisk|careless; thoughtless; impudent; rash|(of a woman) wanton; promiscuous
+殻	かく		0	0	shell (e.g. electron shell)
+主要部品	しゅようぶひん		0	0	main parts; main components
+尻が重い;尻がおもい	しりがおもい	i	0	0	lazy; indolent; reluctant to get up off one's backside|clumsy
+攻撃機	こうげきき		0	0	attack aircraft
+去校	きょこう		0	0	leaving school (due to transfer)
+医歯薬学	いしやくがく		0	0	(study of) medicine, dentistry and pharmacology
+医歯薬	いしやく		0	0	medical, dental and pharmacological
+去る者追わず	さるものおわず		0	0	do not chase the one who leaves
+主演作品	しゅえんさくひん		0	0	movie in which ... has the starring role
+主演作	しゅえんさく		0	0	movie in which ... has the starring role
+主菜	しゅさい		0	0	main dish (e.g. meat, fish, but not rice); principal dish
+頻回	ひんかい		0	0	frequent
+去る者は追わず	さるものはおわず		0	0	do not pursue those who leave you
+去る者日々に疎し;去る者日日に疎し	さるものひびにうとし		0	0	out of sight, out of mind; the dead are forgotten with time
+治に居て乱を忘れず;治にいて乱を忘れず	ちにいてらんをわすれず		0	0	forewarned is forearmed; in fair weather prepare for foul; don't forget war in time of peace
+治安出動	ちあんしゅつどう		0	0	public security operation
+医生	いせい		0	0	bio-medical; biomedical|medical student
+頻脈	ひんみゃく		0	0	tachycardia
+去る者は追わず、来たる者は拒まず;去る者は追わず来たる者は拒まず	さるものはおわずきたるものはこばまず		0	0	do not chase one who leaves, do not reject one who comes
+尻の毛まで抜かれる	けつのけまでぬかれる;しりのけまでぬかれる	1	0	0	to get ripped off for every last penny
+鰻ざく;鰻作	うざく		0	0	eel and cucumber salad, finely sliced, dressed in sake, soy, and vinegar
+重あど;主あど	おもあど		0	0	main secondary or supporting role (in kyogen)
+主;主人	あるじ		0	0	head (of a household); proprietor (of a store); proprietress; landlord
+尻隠し	しりかくし		0	0	hiding one's mistakes (or wrongdoings, etc.)|back pocket
+鼻隠し	はなかくし		0	0	fascia board; facia board
+鼻科学	びかがく		0	0	rhinology; nasology
+鼻の下	はなのした		0	0	upper lip; philtrum; under one's nose|mouth
+閻魔顔	えんまがお		0	0	devilish face; diabolical face
+閻浮提	えんぶだい		0	0	Jambudvipa; continent of the terrestrial world
+活字メディア	かつじメディア		0	0	print media
+活字媒体	かつじばいたい		0	0	print media
+吻	ふん		0	0	proboscis
+鼻涙管	びるいかん		0	0	nasolacrimal duct; tear duct
+鼻が詰まる	はながつまる	5	0	0	to have a stuffed nose; to have a stuffy nose
+尻っぽ	しりっぽ		0	0	tail
+活性部位	かっせいぶい		0	0	active site
+活性中心	かっせいちゅうしん		0	0	active center
+主原料	しゅげんりょう		0	0	principal raw material; main raw material
+頻りと	しきりと		0	1	frequently; repeatedly; incessantly; continually|very; awfully
+尻が長い	しりがながい		0	0	being a guest for too long (e.g. of a neighbor)
+活版所	かっぱんじょ;かっぱんしょ		0	0	printer's; print shop
+主要納入先	しゅようのうにゅうさき		0	0	key customers; key customer; major clients; major client
+主筋	しゅきん		0	0	main reinforcement (in a reinforced-concrete structure)
+鰻重;うな重	うなじゅう		0	0	broiled eel served over rice in a lacquered box; broiled eel and rice served in two separate stacked boxes, with eel in top box and rice in bottom box
+掻っ切る;かっ切る;搔っ切る	かっきる	5	0	0	to cut; to slit; to slash
+活動銀河	かつどうぎんが		0	0	active galaxy
+主観的観念論	しゅかんてきかんねんろん		0	0	subjective idealism
+瘻管	ろうかん		0	0	fistula
+医療法	いりょうほう		0	0	Medical Care Act
+鼻をつまむ	はなをつまむ	5	0	0	to hold one's nose; to pinch one's nose
+綻ぶ	ほころぶ	5	0	1	to begin to open; to come out|to smile broadly|to come apart at the seams (clothes)
+鼻の穴	はなのあな		0	0	nostril; nostrils
+鼻中隔	びちゅうかく		0	0	nasal septum
+辻番	つじばん		0	0	town-watches from the Edo period
+治験実施計画書	ちけんじっしけいかくしょ		0	0	trial implementation protocol
+去年末	きょねんまつ		0	0	end of last year
+医療用医薬品	いりょうよういやくひん		0	0	ethical pharmaceuticals; prescription drugs
+妻問婚	つまどいこん		0	0	type of marriage where the man merely visits his wife without living with her; duolocal marriage
+画房	がぼう		0	0	artist's studio; workshop; studio; atelier
+瞻る	まばる	5	0	1	to keep a watch (on)
+主材	しゅざい		0	0	main ingredients; chief materials
+活動範囲	かつどうはんい		0	0	sphere of action; scope of activity; range of work
+掻灯;掻い灯し;搔い灯し;搔い灯	かいともし		0	0	lantern hanging from the eaves of a temple or shrine
+医師免許証	いしめんきょしょう		0	0	physician's license (licence); doctor's license; medical license
+医師免許	いしめんきょ		0	0	physician's license (licence); doctor's license; medical license; license to practice medicine
+治療者	ちりょうしゃ		0	0	healer; clinician; physician; person who gives treatment
+鴻基;洪基	こうき		0	0	foundation of a great project; base of a great enterprise
+爪白;端白;妻白	つまじろ;ツマジロ		0	1	silvertip shark (Carcharhinus albimarginatus, a requiem shark found throughout the tropical Indian and Pacific Oceans)
+端黒;妻黒	つまぐろ;ツマグロ		0	1	blacktip reef shark (Carcharhinus melanopterus, species of requiem shark mostly found in the Indo-Pacific)
+尻棘大蜥蜴	しりとげおおとかげ;シリトゲオオトカゲ		0	1	black-headed monitor (Varanus tristis, small species of carnivorous monitor lizard native to Australia); freckled monitor
+鼻太大蜥蜴	はなぶとおおとかげ;ハナブトオオトカゲ		0	1	crocodile monitor (Varanus salvadorii, species of carnivorous monitor lizard found in New Guinea); Salvadori's monitor; Papua monitor; artellia
+鼻を鳴らす;鼻をならす	はなをならす	5	0	0	to coo at; to behave like a spoiled child|to snort; to sniff
+尻端折り;尻端折	しりはしょり;しりばしょり;しりはしおり		0	0	tucking up the hem of one's garments
+尻からげ;尻紮げ	しりからげ		0	0	tucking up the hem of one's garments
+尻っ端折り;尻っ端折	しりっぱしょり		0	0	tucking up the hem of one's garments
+主鏡	しゅきょう		0	0	primary mirror (of a telescope); main mirror
+鼻瘤	びりゅう		0	0	rhinophyma; red swollen nose (often associated with alcoholism)
+つじつまを合わせる;辻褄を合わせる	つじつまをあわせる	1	0	0	to make one's story to seem coherent; to adjust one's story to fit the situation
+主系列星	しゅけいれつせい		0	0	main sequence star; main sequence stars
+主柱	しゅちゅう		0	0	central pillar|principal post; backbone of a society or community
+主人に仕える	しゅじんにつかえる	1	0	0	to serve a master; to serve one's employer faithfully
+辻駕籠	つじかご		0	0	street palanquin
+尻っぺた;尻ぺた	しりっぺた		0	0	backside
+尻がこそばゆい	しりがこそばゆい	i	0	0	feeling restless; feeling uncomfortable
+女君;妻君	めぎみ		0	0	someone else's daughter|one's wife
+鴻業;洪業	こうぎょう		0	0	glorious achievement
+方便;活計	たずき;たづき;たつき;たどき=方便		0	0	living; livelihood
+掻き壊す;かき壊す;掻きこわす;搔き壊す	かきこわす	5	0	0	to scratch open (a wound); to scratch off (a scab)
+尻の穴が小さい;ケツの穴が小さい	けつのあながちいさい=尻の穴が小さい;ケツのあながちいさい=ケツの穴が小さい		0	0	small-minded; petty; cowardly; chicken-hearted
+治安維持	ちあんいじ		0	0	maintenance of public order; maintaining security
+鼻毛を読む	はなげをよむ	5	0	0	to lead (a man) around by the nose
+鼻薬を嗅がせる;鼻薬をかがせる	はなぐすりをかがせる	1	0	0	to bribe
+鼻毛を数える	はなげをかぞえる	1	0	0	to lead (a man) around by the nose
+尻叩き;尻たたき	しりたたき		0	0	spanking|traditional ceremony where the newly-wed wife, upon entering her new home, is hit on the rump with a straw bundle etc., to ensure her fertility
+辻講釈	つじごうしゃく		0	0	stories (esp. war stories) or lectures told by someone near a road or temple while begging for money
+画舫	がぼう		0	0	exquisitely decorated pleasure boat
+主殿	しゅでん		0	0	main building (of a villa, palace, etc.)
+主殿造り;主殿造	しゅでんづくり		0	0	early phase of the shoin-zukuri residential architecture style
+鼻ペチャ;鼻ぺちゃ	はなペチャ=鼻ペチャ;はなぺちゃ=鼻ぺちゃ		0	0	small, flat nose
+辻芸	つじげい		0	0	street performance
+辻相撲	つじずもう		0	0	amateur wrestling on a street corner or in an empty field (esp. in autumn)|wrestling show in a roadside tent
+辻踊;辻踊り	つじおどり		0	0	dancing on a street corner
+辻風呂	つじぶろ		0	0	bathtub placed on the roadside and rented to customers
+医薬品各条	いやくひんかくじょう		0	0	drug monograph
+去り行く;去りゆく	さりゆく;さりいく=去り行く	5	0	0	to leave
+治する	じする;ちする	s	0	0	to be cured; to be healed|to cure; to heal|to rule
+鞦;尻繋	しりがい		0	0	crupper
+活褶曲	かつしゅうきょく		0	0	active fold
+鼻閉塞	びへいそく		0	0	nasal obstruction
+鼻閉	びへい		0	0	nasal obstruction
+鼻の下が長い	はなのしたがながい	i	0	0	soft on women; weak for women; easily charmed (by women)
+褻涜;褻瀆	せっとく		0	0	profanation; defiling something precious
+うなぎ飯;鰻飯	うなぎめし		0	0	eel kabayaki with rice
+鼻をすする;鼻を啜る;洟をすする;洟を啜る	はなをすする	5	0	0	to sniffle; to snivel
+医療費用保険	いりょうひようほけん		0	0	medical expenses insurance
+医療保障保険	いりょうほしょうほけん		0	0	medical life insurance
+麻薬密売	まやくみつばい		0	0	drug trafficking; dealing in illegal drugs
+妻入り;妻入	つまいり		0	0	Japanese traditional architectural style where the main entrance is on one or both of the gabled sides
+医薬品開発	いやくひんかいはつ		0	0	drug development
+治部煮;じぶ煮	じぶに		0	0	duck meat stew (dish from Ishikawa prefecture)
+鼻音化	びおんか		0	0	nasalization
+鼻甲介	びこうかい		0	0	nasal concha; turbinate bone
+鼻漏	びろう		0	0	rhinorrhea
+鼻栓	はなせん		0	0	nasal plug|wedge (in tusk mortise-and-tenon joint); wooden pin driven through tenon to hold it in place
+鼻曲がり;鼻曲り	はなまがり		0	0	curved nose|crosspatch|male salmon in the breeding season
+鼻咽頭	びいんとう		0	0	nasopharynx
+麻酔科学	ますいかがく		0	0	anesthesiology; anaesthesiology
+麻酔学	ますいがく		0	0	anesthesiology; anaesthesiology
+麻酔医	ますいい		0	0	anesthesiologist; anaesthesiologist; anesthetist; anaesthetist
+麻酔科医	ますいかい		0	0	anesthesiologist; anaesthesiologist; anesthetist; anaesthetist
+麻薬性鎮痛薬	まやくせいちんつうやく		0	0	narcotic analgesic
+麻痺性痴呆	まひせいちほう		0	0	paralytic dementia
+麻子仁	ましにん		0	0	hemp seed (folk medicine)
+麻の実	あさのみ		0	0	hemp seed
+阻塞気球	そさいききゅう		0	0	barrage balloon
+麻薬取引;麻薬取引き	まやくとりひき		0	0	drug deal; drug dealing; drug trafficking; drug trade
+活字書体	かつじしょたい		0	0	typeface
+攻撃者	こうげきしゃ		0	0	aggressor; assailant; invader
+麻薬中毒者	まやくちゅうどくしゃ		0	0	drug addict; junkie
+麻薬組織	まやくそしき		0	0	drug cartel; drug ring; drug syndicate
+活字印刷	かつじいんさつ		0	0	type printing; letterpress printing; typography
+医方	いほう		0	0	healing method
+攻め合い;攻合い	せめあい		0	0	attacking each other; capturing race (e.g. in go); mutual attack
+鰻裂き包丁;うなぎ裂き包丁;鰻サキ包丁	うなぎさきほうちょう=鰻裂き包丁,うなぎ裂き包丁;うなぎサキほうちょう=鰻サキ包丁		0	0	eel knife
+活け締め;活締め;活締;活〆;活け〆	いけじめ;いけしめ		0	0	draining blood from a live fish (from above the gills and at the base of the tail) to keep it fresh|fasting fish for several days to preserve flavour and quality (and reduce mortality during transport)|killing fish in a fishtank (immediately before cooking); fish killed in a fishtank
+生かる;活かる;埋かる	いかる	5	0	0	to be arranged (flowers, etc.); to be on display|to be buried
+活き締め;活締め	いきじめ;いきしめ		0	0	draining blood from a live fish (from above the gills and at the base of the tail) to keep it fresh|fasting fish for several days to preserve flavour and quality (and reduce mortality during transport)|killing fish in a fishtank (immediately before cooking); fish killed in a fishtank
+麻姑	まこ;まご		0	0	Ma Gu; legendary Taoist immortal with long talon-like fingernails|backscratcher
+麻薬密輸	まやくみつゆ		0	0	drug trafficking
+活性水素	かっせいすいそ		0	0	active hydrogen
+閻魔王	えんまおう		0	0	Yamaraja (king of the world of the dead, who judges the dead)
+閻魔天;焔摩天	えんまてん		0	0	Yama (as protector deity of the south in esoteric Buddhism)
+画塾	がじゅく		0	0	private painting school
+辻馬車	つじばしゃ		0	0	(horse-drawn) cab; gharry; fiacre
+活動過多	かつどうかた		0	0	hyperactivity
+活動過剰	かつどうかじょう		0	0	hyperactivity; overactivity
+吻殻綱	ふんかくこう		0	0	Rostroconchia (class of extinct molluscs)
+鼻の下を伸ばす	はなのしたをのばす	5	0	0	to have a lewd look on one's face; to ogle
+褻にも晴れにも	けにもはれにも		0	0	at ordinary times and on special occasions; on every occasion; at all times
+鼻盛り;鼻盛	はなもり		0	0	adjusting the height of eyeglasses (e.g. using nose pads)
+鼻疽菌	びそきん		0	0	Burkholderia mallei (bacterium that causes glanders)
+戻し交配	もどしこうはい		0	0	backcrossing (crossing a hybrid with one of its parents)|backcross
+戻し交雑	もどしこうざつ		0	0	backcrossing
+鰻鍋;う鍋;うなぎ鍋	うなべ=鰻鍋,う鍋;うなぎなべ=鰻鍋,うなぎ鍋		0	1	eel stew
+麻紐;麻ひも	あさひも		0	0	hemp cord; hemp twine
+鼻唇溝	びしんこう		0	0	nasolabial sulcus; nasolabial groove; nasolabial fold
+主要料理	しゅようりょうり		0	0	main course; main dish
+鼻周囲	びしゅうい		0	0	perirhinal; perinasal
+主とする	しゅとする		0	0	mostly involve; principally involve
+鼻紙袋	はながみぶくろ		0	0	silk or leather container for paper handkerchiefs, medicine, toothpicks, etc.
+阻害音	そがいおん		0	0	obstruent
+鼻紙入れ	はながみいれ		0	0	silk or leather container for paper handkerchiefs, medicine, toothpicks, etc.
+活性酢酸	かっせいさくさん		0	0	active acetate
+鼻ちょうちん;鼻提灯;洟提灯	はなちょうちん;はなぢょうちん=鼻提灯,洟提灯		0	0	snot bubble
+阻害剤	そがいざい		0	0	inhibitor
+鼻先蛙	はなさきがえる;ハナサキガエル		0	1	Ryukyu tip-nosed frog (Odorrana narina)
+鰻茶漬け;鰻茶漬;うな茶漬け;うなぎ茶漬け	うなちゃづけ=鰻茶漬け,鰻茶漬,うな茶漬け;うなぎちゃづけ=鰻茶漬け,鰻茶漬,うなぎ茶漬け		0	0	broiled eel on rice with green tea poured on top
+攻撃法	こうげきほう		0	0	attacking method; attacking strategy
+うなぎの寝床;鰻の寝床	うなぎのねどこ		0	0	long, narrow house (e.g. traditional Kyoto townhouse); eel bed
+鼻の頭	はなのあたま		0	0	tip of one's nose
+掻っ捌く;かっ捌く;搔っ捌く	かっさばく	5	0	1	to cut; to slit; to cut open
+画力	がりょく		0	0	drawing ability; skill at art
+治療食	ちりょうしょく		0	0	therapeutic diet; therapeutic food
+医薬の神	いやくのかみ		0	0	god of medicine
+主体思想;チュチェ思想	チュチェしそう;しゅたいしそう=主体思想		0	0	Juche (North Korean political ideology)
+尻穴	けつめど;しりあな;しんなな;ケツメド		0	0	anus|asshole; bastard
+画派	がは		0	0	school of painting
+殻を破る	からをやぶる	5	0	0	to break up and start anew; to break out of one's shell; to make a fresh start; to go outside oneself
+雌;女;妻;牝	め		0	0	female|smaller (of the two); weaker
+攻略本	こうりゃくぼん		0	0	strategy guide (book, e.g. for a video game); playing guide; book of hints
+主要紙	しゅようし		0	0	major newspaper; leading newspaper; widely circulated newspaper
+妻	さい		0	0	one's wife
+妻壁	つまがべ		0	0	gable wall
+端;妻	つま		0	0	edge; tip; end|gable wall|gable
+刻子	コーツ		0	0	pung; three-of-a-kind
+ケツが青い;尻が青い	ケツがあおい=ケツが青い;けつがあおい=尻が青い;しりがあおい=尻が青い	i	0	0	wet behind the ears; inexperienced; immature
+ケツ毛;尻毛	ケツげ=ケツ毛;しりげ=尻毛;けつげ=尻毛;しりけ=尻毛		0	0	butt hair; buttock hair; ass hair
+ケツ毛を抜く;尻毛を抜く	ケツげをぬく=ケツ毛を抜く;けつげをぬく=尻毛を抜く;しりげをぬく=尻毛を抜く	5	0	0	to startle someone; to make someone jump out of their skin; to take someone by surprise; to pull someone's butt hair
+せっ器;炻器	せっき		0	0	stoneware; pottery; ceramics fired at a high temperature
+主遣い;主使い	おもづかい		0	0	chief puppeteer (bunraku); manipulates the head and right arm
+鼻を刺す	はなをさす	5	0	0	to have a pungent smell; to have an acrid smell
+はな垂れ;洟垂れ;鼻垂れ	はなたれ		0	0	runny-nosed child; sniveler; sniveller|greenhorn; inexperienced person
+鼻をつく;鼻を突く;鼻を衝く	はなをつく	5	0	0	to assail the nostrils (smell)|to go nose-to-nose (with someone)
+主要組織適合遺伝子複合体	しゅようそしきてきごういでんしふくごうたい		0	0	major histocompatibility complex; MHC
+鼻髭鱓;花髭鱓	はなひげうつぼ;ハナヒゲウツボ		0	1	ribbon eel (Rhinomuraena quaesita)
+螻蛄才	けらざい		0	0	being a jack of all trades and master of none
+螻蛄芸	けらげい		0	0	being a jack of all trades and master of none
+主人在宅ストレス症候群	しゅじんざいたくストレスしょうこうぐん		0	0	retired husband syndrome; stress syndrome resulting from one's husband being at home
+医聖	いせい		0	0	great doctor; sage physician
+尻尾を掴む;尻尾をつかむ;しっぽを掴む	しっぽをつかむ	5	0	0	to have something on someone; to catch someone out; to trip someone up; to have evidence|to grab by the tail
+鼻先で笑う	はなさきでわらう	5	0	0	to laugh scornfully; to sneer at
+治効	ちこう		0	0	treatment efficacy
+玻璃長石	はりちょうせき		0	0	sanidine
+鼻洗浄器	はなせんじょうき		0	0	nasal irrigation device
+画像認証	がぞうにんしょう		0	0	verification by image (e.g. CAPTCHA); image authentication
+鼻白鎌海豚	はなじろかわいるか;ハナジロカマイルカ		0	1	white-beaked dolphin (Lagenorhynchus albirostris)
+尻に火がつく;尻に火が付く;尻にひがつく	しりにひがつく	5	0	0	to be pressed for time; to be pressed by urgent business; to have one's pants on fire
+尻バット	けつバット;ケツバット		0	0	spanking with a baseball bat
+医務官	いむかん		0	0	medical officer
+主菓子	おもがし		0	0	Japanese sweet eaten with koicha
+主唱者	しゅしょうしゃ		0	0	leading advocate; important proponent; strong advocator
+治療中	ちりょうちゅう		0	0	undergoing treatment (medical); receiving treatment
+綻ばす	ほころばす	5	0	1	to rip up (a seam); to burst; to tear; to break out (e.g. into a smile)
+鰻	うな;う		0	1	eel (esp. the Japanese eel, Anguilla japonica)
+麻薬王	まやくおう		0	0	druglord; drug baron
+主厨長	しゅちゅうちょう		0	0	head palace chef
+活荷重	かつかじゅう		0	0	live load (e.g. on bridge); liveload
+費用対効果	ひようたいこうか		0	0	cost-effectiveness
+螻羽;螻蛄羽	けらば;ケラバ		0	1	edge of a gabled roof; verge
+画素密度	がそみつど		0	0	pixel density
+主調音	しゅちょうおん		0	0	keynote
+頻度依存選択	ひんどいぞんせんたく		0	0	frequency-dependent selection
+主対角線	しゅたいかくせん		0	0	principal diagonal; main diagonal
+画竜	がりょう;がりゅう		0	0	drawn dragon; painted dragon
+活字文化	かつじぶんか		0	0	culture of the printed word; book culture
+麻混	あさこん;まこん		0	0	hemp blend; linen blend
+医昆虫学	いこんちゅうがく		0	0	medical entomology
+医動物学	いどうぶつがく		0	0	medical zoology; zoonotic medicine
+活用表	かつようひょう		0	0	conjugation table; conjugation chart; declension table
+尻かっちん;尻カッチン	けつかっちん=尻かっちん;けつカッチン=尻カッチン;ケツカッチン		0	1	deadline (esp. in the entertainment industry); fixed ending time
+尻尾を振る;しっぽを振る	しっぽをふる	5	0	0	to wag one's tail|to flatter; to butter up; to fawn (on)
+かき撫でる;掻き撫でる;搔き撫でる	かきなでる	1	0	0	to smooth with the hand; to stroke; to comb (down)|to strum (a stringed instrument); to pluck
+とんぼ玉;トンボ玉;蜻蛉玉	とんぼだま=とんぼ玉,蜻蛉玉;トンボだま=トンボ玉		0	0	glass bead
+主業	しゅぎょう		0	0	one's main profession
+主力戦車	しゅりょくせんしゃ		0	0	main battle tank; MBT
+麻の葉	あさのは		0	0	family crest shaped as a hemp leaf|motif made from entwined hexagons
+麻の葉楓	あさのはかえで;アサノハカエデ		0	1	deep-veined maple (Acer argutum)
+麻幹花	おがらばな;オガラバナ		0	1	Acer ukurunduense (species of Asian maple); Acer caudatum subsp. ukurundense
+刻銘	こくめい		0	0	inscription on stone monuments, metal receptacles, etc.; exergue; inscribing
+生け込む;活け込む	いけこむ	5	0	0	to arrange (e.g. flowers); to decorate
+掻敷;皆敷;苴;搔敷	かいしき		0	0	leaf, branch with leaves, or paper placed under a serving dish or offering
+活性酵素	かっせいこうそ		0	0	active enzyme
+治療不能	ちりょうふのう		0	0	untreatable; incurable
+治療不可能	ちりょうふかのう		0	0	untreatable; incurable
+鼻毛を抜く	はなげをぬく	5	0	0	to pull out nostril hairs|to outwit; to fool
+鼻疽	びそ		0	0	glanders; farcy
+医療大麻	いりょうたいま		0	0	medical cannabis; medical marijuana
+医療マリファナ	いりょうマリファナ		0	0	medical marijuana; medical cannabis
+主値	しゅち		0	0	principal value
+閻羅王	えんらおう		0	0	Yama (king of the world of the dead, who judges the dead); Emma; Yan; Yomna
+閻魔羅闍	えんまらじゃ		0	0	Yama (king of the world of the dead, who judges the dead); Emma; Yan; Yomna
+閻魔堂	えんまどう		0	0	temple hall dedicated to Yama
+画面共有	がめんきょうゆう		0	0	screen sharing
+医学的	いがくてき		0	0	medical
+医療不信	いりょうふしん		0	0	mistrust in medical services; distrust of medical practitioners
+鼻っ柱が強い	はなっぱしらがつよい	i	0	0	hard-nosed; strong-willed; determined; unyielding
+鼻っ柱をへし折る;鼻っ柱を圧し折る	はなっぱしらをへしおる	5	0	0	to take someone down a peg; to cut someone down to size; to dampen someone's confidence
+鼻っぱし	はなっぱし		0	0	aggressiveness; competitive spirit; fighting spirit
+鼻っ柱の強い	はなっぱしらのつよい	i	0	0	hard-nosed; strong-willed; determined; unyielding
+鼻っぱしが強い	はなっぱしがつよい	i	0	0	hard-nosed; strong-willed; determined; unyielding
+つじつまが合わない;辻褄が合わない	つじつまがあわない	i	0	0	incoherent; inconsistent
+鼻にかかった;鼻に掛かった	はなにかかった		0	0	nasal (voice); twangy
+鼻にかかる;鼻に掛かる	はなにかかる	5	0	0	to speak through the nose; to nasalize
+画面構成	がめんこうせい		0	0	screen layout (film, television); window layout (computer); photo layout; page layout
+画餅に帰す	がべいにきす	5	0	0	to come to nothing; to end in failure; to fall through
+鼻粘膜	びねんまく		0	0	nasal mucous membrane; nasal mucosa
+鼻息をうかがう;鼻息を窺う	はないきをうかがう	5	0	0	to sound out a person's feelings; to consult a person's pleasure
+鼻カタル	びカタル		0	0	nasal catarrh; rheum; rhinitis; coryza
+鴻毛	こうもう		0	0	something extremely light|feather of a large bird
+掻き;搔き	かき		0	0	stroke (swimming); arm stroke|adds strength or emphasis to verbs
+主星	しゅせい		0	0	primary star
+主戦場	しゅせんじょう		0	0	main theater of war; principal battlefield
+尻文字	しりもじ		0	0	writing characters in the air with one's behind (by moving one's hips)
+隻脚	せっきゃく		0	0	one-legged
+鼻中隔湾曲症;鼻中隔彎曲症	びちゅうかくわんきょくしょう		0	0	nasal septum deviation; deviated nasal septum
+刻舟	こくしゅう		0	0	not getting with the times; being unaware of how things are changing
+鼻洗浄	はなせんじょう;びせんじょう		0	0	nasal irrigation; nasal lavage; nasal douche; rhinenchysis
+掻い暮れ;搔い暮れ	かいくれ		0	1	(not) at all; wholly; entirely; completely
+鴻雁	こうがん		0	0	wild geese; large geese and small geese
+活動詞	かつどうし		0	0	modal verb
+主寝室	しゅしんしつ		0	0	main bedroom; master bedroom
+医療的ケア	いりょうてきケア		0	0	medical care
+医療的ケア児	いりょうてきケアじ		0	0	severely handicapped child who needs constant medical care
+医用蛭	いようびる		0	0	Hirudo nipponia (species of blood-sucking leech)
+医療ツーリズム	いりょうツーリズム		0	0	medical tourism
+医療観光	いりょうかんこう		0	0	medical tourism
+麻辣	マーラー		0	0	mala (spicy and numbing flavor)
+主浴槽	しゅよくそう		0	0	main bath (i.e. in a bathhouse)
+治療的流産	ちりょうてきりゅうざん		0	0	therapeutic abortion
+活語	かつご		0	0	living language
+画面コピー	がめんコピー		0	0	screen capture; screen dump; screen grab
+鼻血も出ない	はなぢもでない	i	0	0	not having a single penny left; drained of every last cent
+鼻血が出る	はなぢがでる	1	0	0	to have a nosebleed; to bleed at the nose
+医者泣かせ	いしゃなかせ		0	0	(being an) annoyance to one's doctor; troublesome patient
+主婦業	しゅふぎょう		0	0	homekeeping; housekeeping; housewifery
+麻雀荘;マージャン荘	マージャンそう		0	0	mahjong parlour; mahjong parlor
+麻雀クラブ	マージャンクラブ		0	0	mahjong parlour; mahjong parlor
+宏謨;洪謨;鴻謨	こうぼ		0	0	great plan; grand policy
+洪範;鴻範	こうはん		0	0	great model; great example (esp. of governing the world)
+尻相撲	しりずもう		0	0	shirizumo; back-to-back sumo; game in which players push each other with their buttocks
+主権在君	しゅけんざいくん		0	0	monarchical sovereignty
+主剤	しゅざい		0	0	principal agent (in a medicine)
+鼻が曲がる	はながまがる	5	0	0	one's nose wrinkles (from a strong stench)
+洪恩;鴻恩	こうおん		0	0	great debt of gratitude; great obligation
+側女;側妻;妻	そばめ		0	1	mistress; kept woman; concubine
+医学観察	いがくかんさつ		0	0	medical observation (esp. of emerging diseases by the Chinese authorities)
+活字化	かつじか		0	0	putting into print; setting in type; printing; publishing
+瘻孔	ろうこう		0	0	fistula
+鼻が利く;鼻が効く	はながきく	5	0	0	to have an acute sense of smell|to have a good nose (for bargains, something amiss, etc.); to have a keen nose; to have an ability to quickly uncover things
+鴻鵠	こうこく		0	0	giant bird|great person; magnanimous person; hero
+主伐	しゅばつ		0	0	final cutting (of trees); regeneration cutting
+画像石	がぞうせき		0	0	stone with a picture carved into it (ancient China)
+医療崩壊	いりょうほうかい		0	0	collapse of the medical care system; medical care breakdown
+画面越し	がめんごし		0	0	through a (computer, etc.) screen
+主婦層	しゅふそう		0	0	housewife demographic; housewives
+麻雀店;マージャン店	マージャンてん		0	0	mahjong parlour; mahjong parlor
+〻	おなじ		0	0	(vertical) iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)
+去り際;去りぎわ	さりぎわ		0	0	(moment of) departure; (upon) leaving; retirement
+治工具	じこうぐ		0	0	jigs and tools
+戻り梅雨	もどりづゆ		0	0	return of the rainy season; rainy season returning after a period of clear weather
+主体	チュチェ		0	1	Juche (North Korean political ideology); self-reliance|Juche (North Korean calendar)
+主尋問	しゅじんもん		0	0	direct examination; examination-in-chief
+治療方法	ちりょうほうほう		0	0	treatment strategy; method of treatment; therapeutic approach
+画展	がてん		0	0	exhibition of pictures; painting exhibition; art exhibition
+画仙	がせん		0	0	master painter
+画論	がろん		0	0	treatise on painting; essay on painting; theory of painting
+尻に帆かける;尻に帆掛ける	しりにほかける	1	0	0	to beat a hasty retreat; to turn tail and run away; to take to one's heels
+尻に帆をかける;尻に帆を掛ける	しりにほをかける	1	0	0	to beat a hasty retreat; to turn tail and run away; to take to one's heels
+頻用	ひんよう		0	0	frequent use
+攻め合う;攻合う	せめあう	5	0	0	to attack each other; to launch assaults on each other
+主読紙	しゅどくし		0	0	most-read newspaper (in a region)
+活動基準原価計算	かつどうきじゅんげんかけいさん		0	0	activity-based costing; ABC
+活動量計	かつどうりょうけい		0	0	activity tracker; fitness tracker
+掻器;搔器	そうき		0	0	(stone) scraper
+主都	しゅと		0	0	main city (of a district, province, etc.); major city
+麻婆茄子;麻婆ナス;麻婆なす	マーボーなす=麻婆茄子,麻婆なす;マーボなす=麻婆茄子,麻婆なす;マーボーナス=麻婆ナス;マーボナス=麻婆ナス		0	0	mabo nasu; fried eggplant with Chinese chili sauce
+医大生	いだいせい		0	0	medical student

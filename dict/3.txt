@@ -1,0 +1,711 @@
+〃	おなじ;おなじく		0	0	ditto mark
+比べ;較べ;競べ	くらべ		4	1	contest; comparison; competition
+吃逆;噦	しゃっくり		5	1	hiccup; hiccough
+手こずる;手古摺る;手子摺る;梃子摺る;梃摺る	てこずる	5	0	0	to have much trouble; to have a hard time; to not know how to handle
+布哇	ハワイ		3	1	Hawaii; Hawai'i
+沃度丁幾	ようどちんき;ヨードチンキ		3	1	tincture of iodine
+挺;梃	ちょう		0	0	counter for long and narrow things such as guns, scissors, spades, hoes, inksticks, palanquins, candles, jinrikishas, shamisen, oars, etc.
+画;劃	かく		5	0	stroke (of a kanji, etc.)
+画する;劃する	かくする	s	6	0	to draw (a line)|to demarcate; to mark; to divide; to map out|to plan
+画期;劃期	かっき		0	0	transition from one epoch to another; change of era
+画数;劃数	かくすう		6	0	stroke count
+画然;劃然	かくぜん		0	0	distinct; clear-cut; sharp
+画定;劃定	かくてい		0	0	demarcation
+劃時代的;画時代的	かくじだいてき		0	0	epoch-making
+較優位論	かくゆういろん		0	0	theory of comparative advantage
+侃侃諤諤;侃々諤々;侃々諤諤	かんかんがくがく		0	0	outspoken; arguing (heatedly) what one believes in; insisting on something without restraint
+鞠;毬;球	まり		0	0	ball (for sport, games, etc.)|kemari; type of football played by courtiers in ancient Japan
+吃り	どもり		0	1	stammer; stutter|stammerer; stutterer
+吃る	どもる	5	5	1	to stammer; to stutter
+吃音;きつ音	きつおん		0	0	stammering; stuttering; dysphemia
+吃驚;喫驚	びっくり;ビックリ		3	1	to be surprised; to be amazed; to be frightened; to be astonished|surprise (e.g. surprise party)
+喫水線;吃水線	きっすいせん		0	0	waterline (ship)
+球	きゅう		7	0	sphere|counter for balls
+球戯	きゅうぎ		0	0	billiards
+球技	きゅうぎ		4	0	ball game (e.g. baseball, tennis, soccer)
+球菌	きゅうきん		4	0	coccus
+球形	きゅうけい		1	0	globular shape; spherical shape
+球茎	きゅうけい		0	0	corm
+球根	きゅうこん		1	0	(plant) bulb
+球拾い	たまひろい		0	0	fetching balls (tennis, baseball, etc.)|ball boy
+球場	きゅうじょう		5	0	baseball stadium; ballpark
+球状	きゅうじょう		1	0	shape of a globe; globe shape|spherical
+球審	きゅうしん		1	0	umpire-in-chief; plate umpire
+球体	きゅうたい		1	0	sphere; globe; orb
+球団	きゅうだん		5	0	baseball team
+球面三角法	きゅうめんさんかくほう		0	0	spherical trigonometry
+境;界	さかい;きょう=境		7	0	border; boundary|turning point; watershed|area; region; spot; space|psychological state; mental state|cognitive object; something perceptible by the sense organs or mind
+境界	きょうかい		7	0	boundary; border; limit; bounds
+境界線	きょうかいせん		0	0	boundary line
+境界値問題	きょうかいちもんだい		0	0	boundary value problem
+境界調整	きょうかいちょうせい		0	0	alignment
+境遇	きょうぐう		6	0	one's circumstances; environment; situation (in life)
+境地	きょうち		4	0	state (of mind); mental state; emotional condition|field (of activity)|one's lot; circumstance; situation in life|place; region; area; land
+境内	けいだい		6	0	grounds (esp. of shrines and temples); compound; churchyard; precincts
+境目	さかいめ		1	0	borderline; boundary
+玉;球;珠;弾	たま		7	0	ball; sphere; globe; orb|bead (of sweat, dew, etc.); drop; droplet|ball (in sports)|pile (of noodles, etc.)|bullet
+玉突き;球撞き;玉つき;玉突	たまつき		1	0	billiards; pool|serial collisions (of cars)
+撃つ;討つ;射つ	うつ	5	7	0	to shoot (at)|to attack; to defeat; to destroy; to avenge
+撃砕	げきさい		0	0	pulverising
+撃退	げきたい		1	0	repulse; repelling (e.g. the enemy); driving back
+撃沈	げきちん		1	0	sending a ship to the bottom; sinking (a ship)|to sink a ship
+撃墜	げきつい		4	0	shooting down (aircraft)
+撃破	げきは		1	0	crushing
+撃滅	げきめつ		0	0	destruction; annihilation; extermination
+后;妃	きさき;きさい=后		1	0	empress; queen
+宏遠;弘遠;広遠	こうえん		0	0	vast and far-reaching
+宏壮;広壮	こうそう		0	0	grand; imposing; magnificent
+広い;弘い;廣い;宏い	ひろい	i	7	0	spacious; vast; wide
+広い支持	ひろいしじ		0	0	broad support; wide-ranging support
+広がり;拡がり	ひろがり		5	0	spread; span; expanse; extent
+広さ	ひろさ		7	0	extent
+広まる;弘まる	ひろまる	5	6	0	to spread; to be propagated
+広める;弘める	ひろめる	1	6	0	to spread; to propagate; to popularize; to disseminate|to broaden; to extend; to widen; to enlarge
+広域	こういき		5	0	wide area|wide view (of a digitally displayed map); zoomed-out view
+広角	こうかく		1	0	wide-angle
+広軌	こうき		0	0	broad gauge
+広義	こうぎ		1	0	wide sense (e.g. of a word); broad sense
+広告;廣告	こうこく		7	0	advertisement; advertising|announcement; notice
+広告社	こうこくしゃ		0	0	advertising agency
+広告主	こうこくぬし		0	0	advertiser; advertising sponsor
+広告代理店	こうこくだいりてん		0	0	advertising agency; advertising firm; advertising company
+広告塔	こうこくとう		0	0	billboard; advertising sign
+広告板	こうこくばん		0	0	billboard; (advertising) hoarding
+広州	こうしゅう;コアンチョウ;コワンチョウ		4	0	Guangzhou (China); Kwangchow; Canton
+広場	ひろば		7	0	public square; square; plaza; piazza|open space; clearing
+広大;宏大;弘大	こうだい		7	0	vast; extensive; immense; huge
+広島県	ひろしまけん		0	0	Hiroshima prefecture (Chūgoku area)
+広東	カントン		4	0	Guangdong (China); Kwangtung|Guangzhou; Kwangchow; Canton (China)
+広東語	カントンご		0	0	Cantonese (language)
+広漠	こうばく		0	0	vast; wide; boundless
+広範;広汎;廣汎	こうはん		5	0	wide; extensive; comprehensive; far-reaching
+広範囲	こうはんい		4	0	extensive; vast range; wide scope
+広報官	こうほうかん		0	0	public relations officer
+広報情報	こうほうじょうほう		0	0	public relations information
+広野	こうや		1	0	(a) plain
+校正;較正	こうせい		1	0	proofreading; correction of press|calibration
+考え	かんがえ		7	0	thinking; thought; view; opinion|idea; notion; imagination|intention; plan; design|consideration; judgement; deliberation; reflection|wish; hope; expectation
+考えてみれば;考えて見れば	かんがえてみれば		3	0	if you think about it; come to think of it
+考える;勘える;稽える	かんがえる	1	7	0	to think (about, of); to think over; to ponder; to contemplate|to consider; to bear in mind; to allow for; to take into consideration|to think (that); to believe; to hold (a view); to judge|to intend (to do); to think of (doing); to plan|to predict; to anticipate; to expect; to imagine
+考え込む;考えこむ	かんがえこむ	5	1	0	to ponder; to brood
+考え事;考えごと	かんがえごと		0	0	something to think about; one's thoughts; concern; worry|thinking about something; being absorbed in one's thoughts
+考え出す;考えだす	かんがえだす	5	1	0	to think out; to devise; to invent; to begin to think
+考え直す;考えなおす	かんがえなおす	5	3	0	to reconsider; to rethink; to reassess
+考え抜く	かんがえぬく	5	0	0	to think thoroughly
+考え方	かんがえかた		5	0	way of thinking
+考案;考按	こうあん		1	0	plan; device; idea; design
+考課	こうか		0	0	evaluation; rating
+考古学	こうこがく		5	0	archaeology; archeology
+考古学者	こうこがくしゃ		0	0	archeologist; archaeologist
+考査	こうさ		1	0	examination; consideration; test; quiz
+考察	こうさつ		4	0	consideration; inquiry; enquiry; investigation
+考証	こうしょう		1	0	(historical) investigation
+考慮	こうりょ		7	0	consideration; taking into account
+鋼;刃金	はがね;こう=鋼		4	0	steel
+頃合;頃合い	ころあい		0	0	suitable time; good time|propriety; moderation
+頃刻	けいこく		0	0	short period
+災い;禍;殃	わざわい		6	0	disaster; calamity; misfortune; trouble
+賛歌;讃歌;讚歌	さんか		4	0	song of praise; eulogy; paean; hymn
+讃賞	さんしょう		0	0	praise
+賛辞;讃辞;讚辞	さんじ		4	0	eulogy; compliment
+賛美;讚美;讃美	さんび		6	0	praise; glorification; extolment
+七;７;漆;柒	しち;なな;ひち;な		7	0	seven|hepta-
+七つ;７つ	ななつ		6	0	seven|seven years of age|four o'clock (old time system)
+七つの海	ななつのうみ		0	0	the seven seas
+七回忌	しちかいき		1	0	sixth anniversary of a death
+七角形	しちかっけい		0	0	heptagon
+七曲がり	ななまがり		0	0	tortuous or spiral (path)
+７月;七月	しちがつ;なながつ		5	0	July|seventh month of the lunar calendar
+七賢	しちけん		0	0	the Seven Wise Men (of Confucius's Analects)|Seven Sages of the Bamboo Grove
+七五三	しちごさん		1	0	festival (shrine visit) by children aged 7, 5 and 3|lucky numbers 7, 5 and 3
+七五調	しちごちょう		0	0	seven-and-five-syllable meter
+七週の祭	ななまわりのいわい		0	0	the Feast of Weeks; Pentecost
+七週の祭り	ななしゅうのまつり		0	0	the Feast of Weeks; Pentecost
+七十人訳聖書	しちじゅうにんやくせいしょ;ななじゅうにんやくせいしょ		0	0	Septuagint
+七十路	ななそじ		0	0	age seventy; one's seventies
+七重	ななえ		0	0	sevenfold; seven-ply
+七生	しちしょう		0	0	seven lives|seven generations
+七草;七種	ななくさ		1	0	the seven spring flowers|the seven fall flowers; the seven autumn flowers|the seventh of January; Festival of Seven Herbs
+七転び八起き;七転八起;七顛八起	ななころびやおき=七転び八起き,七転八起;しちてんはっき=七転八起,七顛八起		0	0	not giving up; keeping at it until one succeeds; falling seven times, getting up eight times|the vicissitudes of life; ups and downs in life
+七堂伽藍	しちどうがらん		0	0	complete seven-structured temple compound
+七道	しちどう		0	0	the seven districts of ancient Japan
+七年忌	しちねんき		0	0	seventh anniversary of a death
+七不思議	ななふしぎ		1	0	seven wonders (of a particular area)|total mystery; enigma; conundrum
+七福神	しちふくじん		1	0	Seven Gods of Fortune; Seven Deities of Good Luck; Seven Lucky Gods
+七分三分	しちぶさんぶ		0	0	seven to three (chances)
+七分袖	しちぶそで		0	0	three-quarter sleeves
+七分搗き	しちぶづき		0	0	seventy percent polished rice
+七辺形	しちへんけい		0	0	heptagon; septagon
+七宝	しっぽう;しちほう		1	0	the seven treasures (gold, silver, pearls, agate, crystal, coral, lapis lazuli)|cloisonne ware|shippō pattern (of overlapping circles)|shippō emblem
+七面鳥	しちめんちょう;シチメンチョウ		1	0	turkey (Meleagris gallopavo)
+七面倒	しちめんどう		0	0	great trouble; difficulty
+七夜	しちや		0	0	celebration of a child's seventh day
+七曜	しちよう		0	0	the seven luminaries (sun, moon, Mercury, Venus, Mars, Jupiter and Saturn)|the seven days of the week
+銃;砲	じゅう		5	0	gun; rifle; small arms
+銃火	じゅうか		1	0	gunfire
+銃器	じゅうき		4	0	small arms
+銃剣	じゅうけん		1	0	bayonet|guns and swords
+銃口	じゅうこう		1	0	gun point; muzzle
+銃殺	じゅうさつ		1	0	death by shooting
+銃身	じゅうしん		1	0	gun barrel
+銃声	じゅうせい		4	0	(sound of a) gunshot; (gun) report
+銃弾	じゅうだん		5	0	bullet (from a rifle)
+銃砲	じゅうほう		1	0	guns; firearms
+銃連射	じゅうれんしゃ		0	0	rapid (weapons) fire; hail of bullets
+称える;讃える;賛える	たたえる	1	0	0	to extol; to give praise
+刃	は		6	0	edge (of a knife or sword)|prong (of an electrical plug)
+刃	やいば		0	0	blade; sword|forged blade; wavy pattern on forged blades|sharpness
+刃傷	にんじょう		1	0	bloodshed
+刃傷沙汰	にんじょうざた		0	0	bloodshed
+刃針	はばり		0	0	lancet
+刃先	はさき		1	0	edge of blade
+刃物	はもの		5	0	edged tool; cutlery
+石畳;石だたみ;甃;石畳み	いしだたみ		1	0	stone paving; cobble paving; sett; flagstone|stone steps|check (pattern)|pavé; rectangular dessert (usu. made from chocolate or several layers of sponge cake)
+窃取	せっしゅ		0	0	theft; stealing; larceny
+窃盗	せっとう		5	0	theft; stealing; larceny
+窃盗罪	せっとうざい		0	0	(crime of) theft; (crime of) stealing; larceny
+窃盗犯	せっとうはん		0	0	theft; stealing; larceny
+閃かす	ひらめかす	5	0	1	to brandish; to flash; to display
+閃き	ひらめき		0	1	flair; flash|insight; flash (of inspiration, wit, etc.)|waving (e.g. of a flag in the wind)
+閃く	ひらめく;ひろめく	5	5	1	to flash (e.g. lightning); to flicker; to glitter; to sparkle|to flutter (e.g. flag); to wave; to undulate|to flash into one's mind (e.g. an idea); to come to one suddenly
+閃光;せん光	せんこう		0	0	flash (of light); glint|schiller
+掃き寄せる	はきよせる	1	0	0	to sweep up; to sweep into a heap
+掃き集める	はきあつめる	1	0	0	to sweep up together; to sweep into a heap
+掃き出す	はきだす	5	0	0	to release; to sweep out; to clean out
+掃き立て;掃立て	はきたて		0	0	being newly swept|gathering silkworms from the egg paper
+掃き溜め;掃きだめ;掃溜め;掃溜	はきだめ		0	0	rubbish heap; garbage dump
+掃き溜めに鶴	はきだめにつる		0	0	a jewel in a dunghill
+掃く	はく	5	5	0	to sweep; to brush; to clean|to gather silkworms
+掃海	そうかい		5	0	sweeping the sea for mines; dragging for mines
+掃海艇	そうかいてい		0	0	minesweeper
+掃除	そうじ		7	0	cleaning; sweeping; dusting; scrubbing
+掃除婦	そうじふ		0	0	cleaning woman
+掃討;掃蕩;剿討;掃盪	そうとう		4	0	cleaning up; sweeping up; mopping up
+打ち破る;討ち破る;打破る;撃ち破る;うち破る	うちやぶる	5	1	0	to break; to smash; to defeat; to destroy
+打つ;撃つ;撲つ	ぶつ	5	5	1	to hit (a person); to strike; to beat|to deliver (a speech); to give (an address)
+倒す;斃す;殪す;仆す	たおす	5	6	0	to throw down; to bring down; to blow down; to fell|to kill; to defeat; to beat|to overthrow; to trip up; to ruin|to leave unpaid; to cheat
+逃がす;迯がす	にがす	5	6	0	to set free; to let go; to release|to miss (e.g. a chance); to lose; to let get away; to fail to catch
+逃げる;迯げる	にげる	1	6	0	to escape; to run away
+逃げ延びる;逃げのびる;逃延びる	にげのびる	1	0	0	to make good one's escape; to escape to a safe place; to make one's getaway; to effect one's escape
+逃げおおせる;逃げ果せる;逃げ遂せる	にげおおせる	1	0	0	to escape; to make one's getaway; to manage to get away
+逃げ回る;逃げまわる;逃回る	にげまわる	5	1	0	to run around trying to escape; to run from place to place
+逃げ込む	にげこむ	5	1	0	to take refuge in; to succeed in running away
+逃げ失せる;逃げうせる	にげうせる	1	0	0	to escape; to run away
+逃げ出す;逃げだす;逃出す;にげ出す	にげだす	5	6	0	to run away; to flee; to make off; to take to one's heels|to start to run away
+逃げ走る	にげはしる	5	0	0	to flee; to run away
+逃げ落ちる	にげおちる	1	0	0	to escape safely
+逃げ惑う;逃げまどう;逃惑う	にげまどう	5	1	0	to run about trying to escape
+逃す;遁す	のがす	5	1	0	to miss (e.g. a chance); to lose; to let get away|to set free; to let go|to fail to ...
+逃れる;遁れる	のがれる	1	6	0	to escape
+逃走	とうそう		6	0	flight; desertion; escape
+逃避	とうひ		6	0	escape; evasion; flight
+逃亡	とうぼう		4	0	escape; flight; running away; elopement
+逃亡者	とうぼうしゃ		0	0	runaway; fugitive
+栃木県	とちぎけん		0	0	Tochigi prefecture (Kanto area)
+妃殿下	ひでんか		1	0	princess; Her Royal Highness
+披露目;広め;弘め;広目	ひろめ		0	0	making something widely known; introduction; debut; announcement
+比べる;較べる;競べる	くらべる	1	7	0	to compare; to make a comparison|to compete; to vie
+布	ぬの;ふ;にの;にぬ		7	0	cloth|bujian (spade-shaped bronze coin of ancient China)
+布巾	ふきん		5	0	tea-towel; dish cloth
+布告	ふこく		4	0	edict; ordinance; proclamation
+布施	ふせ		5	0	alms-giving; charity|offerings (usu. money) to a priest (for reading sutras, etc.)
+布石	ふせき		4	0	strategic arrangement of go stones; opening moves|preparation; preparatory steps; groundwork
+布団;蒲団;薄団	ふとん		7	0	futon; Japanese bedding consisting of a mattress and a duvet|round cushion used for Zen meditation (traditionally made of woven bulrush leaves)
+敷く;布く	しく	5	5	0	to spread out; to lay out|to take a position|to impose widely (e.g. over a city)
+敷設;布設	ふせつ		4	0	laying (a railroad, pipes, naval mines, etc.); construction
+ヨウ素;よう素;沃素	ヨウそ=ヨウ素;ようそ=よう素,沃素		0	0	iodine (I)
+冪;羃;巾	べき		0	0	exponent; power
+へい死;斃死	へいし		0	0	falling dead; perishing; dying
+膃肭臍;膃肭獣	おっとせい;オットセイ		0	1	fur seal (esp. the northern fur seal, Callorhinus ursinus); Alaskan fur seal
+蜃気楼	しんきろう		1	0	mirage
+訃音	ふおん;ふいん		0	0	report of a death
+訃報	ふほう		1	0	news of someone's death; obituary
+餃子	ギョーザ;ぎょうざ;ギョウザ;チャオズ		6	0	gyoza; pot sticker; crescent-shaped pan-fried dumplings stuffed with minced pork and vegetables
+鴃舌	げきぜつ		0	0	barbarian jabbering
+球面	きゅうめん		0	0	spherical surface
+頃;比	ころ;ごろ		5	1	(approximate) time; around; about; toward|suitable time (or condition)|time of year; season
+７０;七十;七〇	しちじゅう;ななじゅう;ななそ		5	0	seventy; 70
+七色	なないろ;しちしょく		1	0	the seven prismatic colors (colours)
+七日;７日	なのか;なぬか		5	0	seventh day of the month|seven days
+七夕;棚機;織女;棚幡	たなばた;しちせき=七夕		6	0	Star Festival (held in July or August); Tanabata; Festival of the Weaver
+打ち落とす;撃ち落とす;打ち落す;撃ち落す;打落す;撃落す	うちおとす	5	0	0	to knock down; to shoot down; to lop off
+撃ち殺す;打ち殺す;撃殺す;打殺す	うちころす	5	0	0	to shoot to death
+撃ち止める;打ち止める;打ち留める;討ち止める;撃止める;打止める;討止める;打留める	うちとめる	1	5	0	to hammer into place|to end (a performance)|to kill; to slay; to shoot dead; to cut down
+打ちまくる;撃ちまくる	うちまくる	5	1	0	to pound away; to hit at random; to hit ceaselessly
+画一;劃一	かくいつ		4	0	uniformity; standardization; standardisation
+画期的;劃期的	かっきてき		7	0	ground-breaking; revolutionary; unprecedented; epoch-making
+考えつく;考え付く	かんがえつく	5	0	0	to think of; to come up with
+布地;切れ地;切地;裂地	ぬのじ=布地;きれじ		4	0	cloth; fabric
+広報;弘報	こうほう		5	0	public relations; PR; publicity; public information|publicizing
+七七日;七々日	しちしちにち;なななぬか;なななのか		5	0	49th day after death
+七輪;七厘	しちりん		0	0	earthen charcoal brazier (for cooking)
+七宝焼;七宝焼き	しっぽうやき		0	0	cloisonne ware
+しめ縄;注連縄;七五三縄;標縄	しめなわ		0	0	rope used to cordon off consecrated areas or as a talisman against evil
+掃除機;掃除器	そうじき		6	0	vacuum cleaner; vacuum; hoover|cleaning device
+梃子;梃	てこ;テコ		0	1	lever|agent (causing something to happen); instrument; force|assistant; helper
+歯向かう;歯向う;刃向かう	はむかう	5	5	0	to strike back at; to bite back; to turn on; to rise against
+平目;鮃;比目魚	ひらめ;ヒラメ		0	1	flounder (esp. the large-tooth flounders of family Paralichthyidae, but also lefteye flounders of family Bothidae)|bastard halibut; olive flounder (Paralichthys olivaceus)
+広がる;拡がる	ひろがる	5	6	0	to spread (out); to extend; to stretch; to reach to
+広げる;拡げる;展げる	ひろげる	1	7	0	to spread; to extend; to expand; to enlarge|to unfold; to open; to unroll; to unwrap|to scatter about; to spread around|to make flourish; to cause to prosper
+広々;広広	ひろびろ		3	0	extensive; spacious
+褒める;誉める;賞める;称める;讃める	ほめる	1	6	0	to praise; to commend; to compliment; to speak well of
+拡げた腕;広げた腕	ひろげたうで		0	0	outstretched arms
+逃げ足	にげあし		5	0	running away; escaping on foot
+逃げ道;逃道;逃げ路	にげみち		6	0	way out; means to escape; escape route
+密か;秘か;窃か;私か	ひそか		5	0	secret; private; surreptitious
+七転八倒;七顛八倒	しちてんばっとう;しってんばっとう		0	0	tossing oneself about in great pain; writhing in agony
+掃滅;剿滅	そうめつ		0	0	wiping out; annihilation
+広大無辺	こうだいむへん		0	0	boundless; infinite; vast
+布教	ふきょう		4	0	propagation (e.g. a religion); proselytizing; missionary work
+掃射	そうしゃ		1	0	sweeping with fire; mowing down; strafing
+布置	ふち		0	0	arrangement; grouping
+敷衍;布衍;敷延	ふえん		0	0	expatiation; enlargement (e.g. on a point); elaboration; amplification|clear explanation; paraphrasing
+布陣	ふじん		4	0	battle formation|lineup (e.g. for a game)
+触れ;布令;触	ふれ		0	0	proclamation; official notice|touch; contact
+刃渡り;刃渡	はわたり		4	0	length of a blade (sword, knife, etc.)|walking on the edge of a sword
+広葉樹	こうようじゅ		4	0	broadleaf tree
+広間	ひろま		1	0	hall; saloon; spacious room; reception room
+逃げ	にげ		4	0	escape; getaway; evasion
+銃眼	じゅうがん		0	0	loophole; crenel; gun port; porthole
+銃丸	じゅうがん		0	0	bullet
+銃撃	じゅうげき		5	0	shooting; gunning (down)
+銃猟	じゅうりょう		0	0	shooting; hunting
+銃床	じゅうしょう		0	0	gunstock
+銃創	じゅうそう		0	0	gunshot wound
+逃げ腰;逃腰	にげごし		1	0	preparing to flee; being ready to run away
+球座標	きゅうざひょう		0	0	spherical coordinates
+比べ物にならない;比べものにならない;較べものにならない;較べ物にならない	くらべものにならない	i	0	0	cannot be compared with; no match for
+敷石;敷き石;甃石;鋪石	しきいし		1	0	paving stone; pavement
+銃架	じゅうか		0	0	arms rack; rifle stand
+布令	ふれい		0	0	official announcement; proclamation
+広告欄	こうこくらん		0	0	advertising section; classified ads; advertisement column; advertising space
+布引き;布引	ぬのびき		0	0	stretching of cloth
+高言;広言	こうげん		1	0	boasting; bragging; talking big
+銃刑	じゅうけい		0	0	execute by shooting to death (by firing squad)
+銃後	じゅうご		0	0	the homefront
+銃剣術	じゅうけんじゅつ		0	0	bayonet drill
+銃座	じゅうざ		0	0	emplacement
+銃傷	じゅうしょう		0	0	gunshot wound
+布切れ;布切	ぬのぎれ;ぬのきれ		0	0	piece of cloth
+布目	ぬのめ		1	0	texture; "grain" of a fabric or cloth; direction of the loom or weave in a roll of fabric
+布団蒸し;蒲団蒸し;布団蒸	ふとんむし		0	0	burying a person under a futon
+布海苔;鹿角菜;海蘿	ふのり;フノリ		0	0	funori; glue plant; marine alga of the genus Gloiopeltis|funori; glue used as sizing for textiles
+布袋	ぬのぶくろ;ふたい		0	0	cloth bag
+布袋	ほてい		0	0	Hotei; Budai; god of contentment, depicted as a pot-bellied monk who carries a large cloth bag on his back
+布袋腹	ほていばら		0	0	a potbelly
+しめ飾り;注連飾り;注連飾;七五三飾;標飾り	しめかざり		0	0	decorating shrines and gates with shimenawa ropes for the New Year
+喫緊;吃緊	きっきん		1	0	urgent; pressing; exigent
+広口	ひろくち		0	0	wide-mouthed (bottle, jar, etc.)|shallow bowl for displaying arranged flowers
+広小路	ひろこうじ		0	0	a (wide) main street
+広告効果	こうこくこうか		0	0	effectiveness of advertising
+広告料	こうこくりょう		0	0	advertising rates
+広告媒体	こうこくばいたい		0	0	advertising media
+広告費	こうこくひ		0	0	advertising expenses
+広告業	こうこくぎょう		0	0	the advertising industry
+広原;曠原	こうげん		0	0	wide plain or field
+広袖	ひろそで		0	0	wide sleeve
+広報部	こうほうぶ		0	0	public relations section or department
+広幅	ひろはば		0	0	double width cloth or fabric
+宏量;広量	こうりょう		0	0	generous; broad-hearted
+広縁	ひろえん		0	0	broad or spacious veranda; eaves
+広闊;広濶;宏闊;宏濶	こうかつ		0	0	spaciousness; extensiveness; expansiveness; vastness
+七三	しちさん		1	0	7 or 3 ratio; hair parted on one side
+七生報国	しちしょうほうこく		0	0	unfailing devotion to one's country
+七色唐辛子	なないろとうがらし		0	0	blend of seven spices (cayenne, sesame, Japanese pepper, citrus peel, etc.)
+七光;七光り	ななひかり		0	0	benefiting from the influence of a master or parent
+七草粥;七種粥;七草がゆ;七種がゆ	ななくさがゆ		0	0	rice gruel traditionally eaten on the 7th day of the new year containing the seven plants of spring
+七星天道虫;七星瓢虫	ななほしてんとう;ナナホシテントウ		0	1	seven-spot ladybird; seven-spotted ladybug (Coccinella septempunctata)
+七難	しちなん		0	0	the Seven Misfortunes|great number of faults or defects
+七難八苦	しちなんはっく		0	0	the Seven Misfortunes and Eight Pains|a series of disasters
+七竈;七竃	ななかまど;ナナカマド		0	1	Japanese rowan (Sorbus commixta)
+刃物三昧	はものざんまい		0	0	(engaging in a) knife fight
+比べ物;比べもの;較べもの;較べ物	くらべもの		0	0	something worthy of comparison; something being compared
+考究;攷究	こうきゅう		0	0	investigation; inquiry; research; study
+考え物;考えもの	かんがえもの		0	0	puzzle; problem
+考現学	こうげんがく		0	0	study of modern societies
+考証学	こうしょうがく		0	0	(in Chinese history) study of ancient texts
+考量	こうりょう		0	0	consideration; deliberation
+考え違い	かんがえちがい		0	0	mistaken idea; misunderstanding; wrong impression
+考え様	かんがえよう		0	0	way of thinking; one's perspective
+考課表	こうかひょう		0	0	personnel record; business record
+テコ入れ;てこ入れ;梃入れ;梃子入れ	テコいれ=テコ入れ;てこいれ=てこ入れ,梃入れ,梃子入れ		0	0	supporting; shoring up; promotion; propping-up
+球乗り;玉乗り	たまのり		0	0	balancing on a ball
+球面鏡	きゅうめんきょう		0	0	spherical mirror
+球面幾何学	きゅうめんきかがく		0	0	spherical geometry
+球威	きゅうい		5	0	(pitcher's) stuff
+球界	きゅうかい		4	0	the baseball world
+球宴	きゅうえん		0	0	baseball all-star game
+球電	きゅうでん		0	0	ball lightning
+賛美歌;讚美歌;讃美歌	さんびか		1	0	hymn; hymnal
+賛嘆;讃歎;讃嘆	さんたん		0	0	praise; extolment; extollment
+境界標	きょうかいひょう		0	0	landmark
+境涯	きょうがい		0	0	circumstances; one's situation or lot in life
+境域;疆域	きょういき		0	0	boundary; border; precinct; grounds
+懇々;懇懇;悃々;悃悃	こんこん		0	0	earnest; kind; sincere
+逃げ口	にげぐち		0	0	way of escape
+逃げ口上	にげこうじょう		0	0	evasive answer; excuse
+逃げ支度	にげじたく		0	0	preparing to flee
+逃げ水;逃水	にげみず		0	0	road mirage; water mirage
+逃げ場;逃場	にげば		1	0	refuge; escape
+逃散	ちょうさん;とうさん		0	0	fleeing in all directions; (in Japanese history, a reference to) farmers who abandoned their fields and fled to the cities or other districts to evade onerous taxes
+逃避行	とうひこう		1	0	flight; elopement
+逃避的	とうひてき		0	0	escapist; evasive
+沃土	よくど		0	0	rich soil; fertile land
+沃地	よくち		0	0	fertile land; oasis
+沃野	よくや		0	0	fertile fields or plain
+頃日	けいじつ		0	0	recently; these days
+掃き出し窓	はきだしまど		0	0	(sliding) glass door; patio door|small floor-level opening through which dirt is swept
+掃除人	そうじにん		0	0	janitor; cleaner
+掃き掃除	はきそうじ		0	0	sweeping and cleaning
+閃光電球	せんこうでんきゅう		0	0	flash bulb
+撃ち方	うちかた		0	0	way to shoot; how to shoot
+撃ち合い;撃合い	うちあい		1	0	gunfight; exchange of shots; firefight
+撃発	げきはつ		0	0	percussion (fuse)
+撃剣	げきけん;げっけん		0	0	fencing; kendo
+打ちそこなう;打ち損なう;撃ち損なう;撃ちそこなう	うちそこなう	5	0	0	to fail to hit; to miss
+逃げ切る;逃切る	にげきる	5	4	0	to make good one's escape; to get away; to outrun|to hold on (and win); to win narrowly
+逃れ出る	のがれでる	1	0	0	to scuttle off; to take flight
+逃げ去る	にげさる	5	0	0	to take flight; to disappear
+逃げ後れる	にげおくれる	1	0	0	to fail to escape
+逃げ帰る	にげかえる	5	0	0	to scurry home; to run home; to fly back
+逃げ隠れる	にげかくれる	1	0	0	to run away and hide
+撃ち払う;撃払う	うちはらう	5	0	0	to drive someone off with gunfire
+七曜表	しちようひょう		0	0	calendar
+蒲団皮;布団皮	ふとんがわ		0	0	quilting; ticking
+撃ち方やめ;撃ち方止め;打ち方やめ;打ち方止め	うちかたやめ		0	0	cease fire!
+劃一化	かくいつか		0	0	standardization; standardisation
+較差	かくさ		0	0	range
+考え深い	かんがえぶかい	i	0	0	thoughtful; deep-thinking
+考えられない	かんがえられない	i	0	0	unthinkable; unimaginable
+考えを伝える	かんがえをつたえる	1	0	0	to convey one's thoughts
+吃水;喫水	きっすい		0	0	sea gauge; draft; draught
+広狭	こうきょう		0	0	width; width and narrowness
+七味	しちみ		0	0	seven delicious flavors (flavours)|blend of seven spices (cayenne, sesame, Japanese pepper, citrus peel, etc.); shichimi
+七面体	しちめんたい		0	0	heptahedron
+銃の筒	じゅうのつつ		0	0	barrel of a gun
+銃を構えて	じゅうをかまえて		0	0	ready with a rifle leveled
+窃盗狂	せっとうきょう		0	0	kleptomaniac
+広い額	ひろいひたい		0	0	high brow; broad forehead
+広口瓶	ひろくちびん		0	0	jar; widemouthed bottle
+広広とした;広々とした	ひろびろとした		0	0	open; spacious; extensive
+広まり	ひろまり		4	0	spread
+布団を敷く	ふとんをしく	5	0	0	to lay out a futon; to make a bed
+刃を交える	やいばをまじえる	1	0	0	to cross swords (with)
+境界理論	きょうかいりろん		0	0	bounding theory
+橡;栃;栃の木;橡の木;杼	とちのき;とち=橡,栃,杼;トチノキ		0	1	Japanese horse chestnut (Aesculus turbinata)
+窃ちゃり	せっちゃり		0	0	bicycle theft
+広告収入	こうこくしゅうにゅう		0	0	advertising revenue
+広報課	こうほうか		0	0	public relations department (section, office)
+広報活動	こうほうかつどう		0	0	publicity (information) activities; public relations
+広報誌	こうほうし		0	0	PR brochure; public relations magazine
+掃除当番	そうじとうばん		0	0	one's turn for doing the sweeping (cleaning)
+球速	きゅうそく		1	0	speed of a pitched ball; (pitcher's) pace
+広く	ひろく		0	0	widely; far and wide; extensively; universally
+ヨウ化;沃化	ヨウか=ヨウ化;ようか=沃化		0	0	iodization; iodisation
+喃語	なんご		0	0	lover's whispers; sweet nothings; whispered intimacies|babbling (of a baby); babble
+賛;讃	さん		4	0	praise; tribute|inscription (on a painting)
+妃	ひ		3	0	princess; consort
+布線	ふせん		0	0	wiring
+打たれる;撃たれる	うたれる	1	0	0	to be struck; to be beaten
+広告スペース	こうこくスペース		0	0	advertising space
+広告市場	こうこくいちば		0	0	advertising market
+広場恐怖症	ひろばきょうふしょう		0	0	agoraphobia
+銃規制	じゅうきせい		0	0	gun control
+七本	ななほん		0	0	seven (long cylindrical things)
+刃文	はもん		0	0	temper pattern of a sword blade
+撃ち抜く	うちぬく	5	0	0	to shoot out (lights, window, etc.)
+撃鉄	げきてつ		0	0	percussion hammer; firing hammer; cocking piece
+銃弾跡	じゅうだんせき		0	0	bullet hole
+銃剣道	じゅうけんどう		0	0	form of modern martial art using the bayonet
+掃き手	はきて		0	0	hand touching the ground resulting in direct loss
+栃若	とちわか		0	0	Tochinishiki and Wakanohana I (dominant 1950s yokozuna)
+栃若時代	とちわかじだい		0	0	era during the 1950s dominated by grand champions Tochinishiki and Wakanohana I
+七方出	しちほうで		0	0	seven disguises of the ninja
+広範多岐	こうはんたき		0	0	extensive and wide-ranging
+沃野千里	よくやせんり		0	0	vast expanse of fertile land
+圃場;ほ場	ほじょう		0	0	cultivated land (field, garden, orchard, etc.)
+逃げ馬;逃馬	にげうま		0	0	front runner
+考えすぎる;考え過ぎる	かんがえすぎる	1	0	0	to think too much; to be over-concerned
+考えすぎ;考え過ぎ	かんがえすぎ		0	0	overthinking
+びっくり仰天;吃驚仰天	びっくりぎょうてん;きっきょうぎょうてん=吃驚仰天		0	0	astonished; stunned; startled out of one's wits; thunderstruck
+七言絶句	しちごんぜっく		0	0	poem of four lines, each of seven (Chinese) characters
+七言律詩	しちごんりっし		0	0	poem of eight lines, each of seven (Chinese) characters
+七十古希	しちじゅうこき		0	0	Men seldom live to be seventy (Du Fu (c.712-c.770)); Few people live to be seventy
+窃盗行為	せっとうこうい		0	0	theft; act of larceny
+掃討作戦	そうとうさくせん		0	0	mopping-up operation; search-and-destroy operation
+逃亡生活	とうぼうせいかつ		0	0	life on the run
+七並べ	しちならべ		0	0	fan-tan (card game); sevens; parliament
+七公三民	しちこうさんみん		0	0	land-tax rate during the Edo period, in which the government took 70 percent of the year's crop and the farmers kept 30 percent
+七珍万宝	しっちんまんぽう;しっちんまんぼう		0	0	the seven treasures and many other precious things; all the treasures in the world
+球茎甘藍	きゅうけいかんらん		0	0	kohlrabi
+閃緑岩	せんりょくがん		0	0	diorite
+考え倦ねる;考えあぐねる	かんがえあぐねる	1	0	0	to be at a loss; to think and think but get nowhere; to fail to come up with a good idea
+撃ち当てる	うちあてる	1	0	0	to hit (e.g. target)
+沃度	ようど;ヨード		0	0	iodine
+七味唐辛子	しちみとうがらし		0	0	blend of seven spices (cayenne, sesame, Japanese pepper, citrus peel, etc.)
+布片	ふへん		0	0	piece of cloth
+画す;劃す	かくす	5	0	0	to draw (a line)|to demarcate; to mark; to divide; to map out|to plan
+七変化	しちへんげ;シチヘンゲ		0	1	lantana (plant, flower)|hydrangea (Hydrangea macrophylla)|kabuki dance in which the dancer quickly changes his clothes seven times
+球種	きゅうしゅ		0	0	type of pitch
+布幅	ぬのはば		0	0	cloth width
+布幅いっぱい	ぬのはばいっぱい		0	0	cloth width excess
+広島焼き	ひろしまやき		0	0	Hiroshima-style okonomiyaki
+七分	しちぶん		0	0	type of baggy tobi trousers with the baggy part taking up seven-tenths of the full length of the trouser leg
+刃傷に及ぶ;にん傷に及ぶ	にんじょうにおよぶ	5	0	0	to come to bloodshed
+布団干し	ふとんほし		0	0	drying a futon (by hanging it outside in the sun)
+広報外交	こうほうがいこう		0	0	public diplomacy
+布製	ぬのせい		0	0	made of cloth
+七化け	ななばけ		0	0	kabuki dance in which the dancer quickly changes his clothes seven times|the seven common disguises of ninja
+窃盗団	せっとうだん		0	0	group of thieves
+掃いて捨てるほど	はいてすてるほど		0	0	a dime a dozen; two a penny
+銃撃戦	じゅうげきせん		0	0	firefight; gun battle; shoot-out
+七仏	しちぶつ		0	0	the seven previous incarnations of Buddha
+考え得る;考えうる	かんがえうる		0	0	to be conceivable
+逃避文学	とうひぶんがく		0	0	escapist literature
+銃砲刀剣類所持等取締法	じゅうほうとうけんるいしょじとうとりしまりほう		0	0	Swords and Firearms Control Law (1958)
+銃刀法	じゅうとうほう		0	0	Swords and Firearms Control Law (1958)
+球形嚢	きゅうけいのう		0	0	sacculus; saccule
+広域行政	こういきぎょうせい		0	0	broader-based local government
+広島	ひろしま;ヒロシマ		3	0	Hiroshima (city, prefecture)
+七日鮫	なぬかざめ;ナヌカザメ		0	1	blotchy swell shark (Cephaloscyllium umbratile)
+ヨウ化水素;沃化水素	ヨウかすいそ=ヨウ化水素;ようかすいそ=沃化水素		0	0	hydrogen iodide; HI
+栃葉人参	とちばにんじん;トチバニンジン		0	1	Japanese ginseng (Panax japonicus)
+ヨウ化カリウム;沃化カリウム	ヨウかカリウム=ヨウ化カリウム;ようかカリウム=沃化カリウム		0	0	potassium iodide; KI
+逃竄	とうざん		0	0	act of fleeing into hiding
+広頭小蛾	ひろずこが;ヒロズコガ		0	1	tineid (any moth of family Tineidae)
+七種競技	ななしゅきょうぎ		0	0	heptathlon
+考え合わせる	かんがえあわせる	1	0	0	to take (all of) into consideration
+七つ星	ななつぼし		0	0	the Big Dipper (asterism); the Plough; the Plow|family crest representing the seven luminaries (with one central circle surrounded by six other circles)|Japanese pilchard (Sardinops melanostictus); Japanese sardine
+広鼻猿類	こうびえんるい		0	0	platyrrhine (primate of infraorder Platyrrhini, which have nostrils that are far apart)
+考えをまとめる;考えを纏める	かんがえをまとめる	1	0	0	to collect one's thoughts; to gather one's thoughts; to put one's ideas in order
+七十二候	しちじゅうにこう		0	0	the 72 'climates' of the year based on the 24 solar seasons further divided into three
+広背筋	こうはいきん		0	0	latissimus dorsi muscle
+布銭	ふせん		0	0	bujian (spade-shaped bronze coin of ancient China)
+七大寺	しちだいじ		0	0	the seven great temples of Nara (Daian-ji, Gango-ji, Horyu-ji, Kofuku-ji, Saidai-ji, Todai-ji, Yakushi-ji)
+七観音	しちかんのん		0	0	the seven forms of Avalokitesvara|the seven Avalokitesvaras of Kyoto
+考慮に入れる;考慮にいれる	こうりょにいれる	1	0	0	to take into consideration; to bear in mind
+七年戦争	しちねんせんそう		0	0	Seven Years' War (1756-1763)
+閃ウラン鉱;センウラン鉱	せんウランこう=閃ウラン鉱;センウランこう=センウラン鉱		0	0	uraninite
+７００;七百;７百;七〇〇	ななひゃく;しちひゃく		0	0	700; seven hundred
+てこの原理;梃子の原理	てこのげんり		0	0	principle of leverage
+撃力	げきりょく		0	0	impulsive force
+逃げを打つ	にげをうつ	5	0	0	to (prepare to) run away (from one's responsibilities, etc.)
+七弦琴;七絃琴	しちげんきん		0	0	qin (7-stringed Chinese zither); guqin; seven-stringed koto
+七節;竹節虫	ななふし;ナナフシ		0	1	walking stick (any insect of order Phasmatodea); walkingstick; stick insect; leaf insect
+七衆	しちしゅ		0	0	seven orders of Buddhist disciples (monks, nuns, probationary nuns, male novices, female novices, male lay devotees, female lay devotees)
+球状船首	きゅうじょうせんしゅ		0	0	bulbous bow (on a ship to reduce drag)
+布衣	ほい;ほうい		0	0	(during the Edo period) plain kariginu
+掃引	そういん		0	0	sweeping; scanning
+訃	ふ		0	0	news of someone's death
+逃亡中	とうぼうちゅう		0	0	at large; fugitive
+掃除魚	そうじうお		0	0	cleaner fish
+境界要素法	きょうかいようそほう		0	0	boundary element method
+七つの星	ななつのほし		0	0	the Big Dipper (asterism); the Plough; the Plow|Sun, Moon, Mercury, Venus, Mars, Jupiter and Saturn
+広告会社	こうこくがいしゃ		0	0	advertising company
+広目天	こうもくてん		0	0	Virupaksa (Buddhist deity)
+広東料理;カントン料理	カントンりょうり		0	0	Cantonese food
+頃おい;比おい;頃;比	ころおい		0	0	time; period; days
+沃田	よくでん		0	0	fertile field; field with fertile soil
+考案者	こうあんしゃ		0	0	inventor; designer; planner
+境界合わせ	きょうかいあわせ		0	0	boundary alignment
+境界内オブジェクト集合	きょうかいないオブジェクトしゅうごう		0	0	bounded object set; BOS
+境界表現	きょうかいひょうげん		0	0	boundary representation
+広域ＬＡＮ	こういきラン		0	0	wide area LAN
+広域イーサネット	こういきイーサネット		0	0	wide area ethernet
+広域ネットワーク	こういきネットワーク		0	0	wide area network
+広域網	こういきもう		0	0	wide area network
+広帯域	こうたいいき		0	0	broadband
+広帯域ネットワーク	こうたいいきネットワーク		0	0	broadband network
+広帯域総合ディジタル通信網	こうたいいきそうごうディジタルつうしんもう		0	0	B-ISDN; Broadband Integrated Services Digital Network
+広帯域伝送	こうたいいきでんそう		0	0	broadband transmission
+銃規制法	じゅうきせいほう		0	0	gun control law
+布張り	ぬのばり		0	0	cloth-covered
+布袋葵	ほていあおい		0	0	Eichornia crassipes; water hyacinth
+栃栗毛	とちくりげ		0	0	dark chestnut (horse coat color)
+考	こう		0	0	thought|report on one's investigation into ...|deceased father
+逃がした魚は大きい	にがしたさかなはおおきい		0	0	the biggest fish is always the one that got away
+逃げるが勝ち	にげるがかち		0	0	he that fights and runs away may live to fight another day; fleeing is winning
+広報担当者	こうほうたんとうしゃ		0	0	person in charge of public relations; PR manager
+七三分け	しちさんわけ		0	0	side parting; hair parted to one side
+布帛	ふはく		0	0	fabric; cloth
+冪集合;羃集合	べきしゅうごう		0	0	power set
+粃糠疹	ひこうしん		0	0	pityriasis
+七半	ななはん;ナナハン		0	1	750cc motorcycle
+広報広聴	こうほうこうちょう		0	0	information dispersal (e.g. PR); information gathering (e.g. consultation)
+広報広聴課	こうほうこうちょうか		0	0	public information section (department) (of a government, etc.)
+七月革命	しちがつかくめい		0	0	July Revolution (France, 1830)
+撃ち込む;射ち込む	うちこむ	5	0	0	to fire into (e.g. a crowd); to launch (e.g. missiles); to lob (e.g. grenades)
+境界性人格障害	きょうかいせいじんかくしょうがい		0	0	borderline personality disorder; BPD
+球状星団	きゅうじょうせいだん		0	0	globular cluster
+布袋蘭	ほていらん;ホテイラン		0	1	fairy slipper (Calypso bulbosa, esp. Calypso bulbosa var. speciosa)
+ヨウ化銀;沃化銀	ヨウかぎん=ヨウ化銀;ようかぎん=沃化銀		0	0	silver iodide
+ヨウ化物;沃化物	ヨウかぶつ=ヨウ化物;ようかぶつ=沃化物		0	0	iodide
+ヨウ素価;沃素価	ヨウそか=ヨウ素価;ようそか=沃素価		0	0	iodine value; iodine number
+べき級数;冪級数;羃級数	べききゅうすう		0	0	power series
+閃電	せんでん		0	0	flash of lightning
+布達	ふたつ		0	0	notification|pre-1886 administrative order
+７月王政;七月王政	しちがつおうせい		0	0	(French) July Monarchy
+広辞苑	こうじえん		0	0	Kojien (Japanese dictionary published by Iwanami Shoten)
+七箇年;七カ年;七ヵ年;七ヶ年;七か年;七ケ年;７箇年;７カ年;７ヵ年;７ヶ年;７か年;７ケ年	ななかねん		0	0	septennial; recurring every seven years
+広聴;公聴	こうちょう		0	0	public consultation; public information
+逃がし弁	にがしべん		0	0	escape valve; release valve; relief valve
+考えれば考えるほど	かんがえればかんがえるほど		0	0	the more I think about it; the more one thinks about it
+七分丈	しちぶたけ;しちぶだけ		0	0	three-quarter length (usu. clothing)
+七草の節句;七種の節句	ななくさのせっく		0	0	Feast of the Seven Herbs of Health (January 7); one of the 5 seasonal festivals
+布子	ぬのこ		0	0	clothes padded with cotton
+注連;標;七五三	しめ		0	0	rope used to cordon off consecrated areas or as a talisman against evil
+七赤	しちせき		0	0	seventh of nine traditional astrological signs (corresponding to Venus and west)
+撃壌	げきじょう		0	0	to stamp on the ground rhythmically while singing|ancient Chinese game of wooden clog throwing
+七曜星	しちようせい		0	0	the Big Dipper (asterism); the Plough; the Plow|the seven luminaries (sun, moon, Mercury, Venus, Mars, Jupiter and Saturn)
+栃麺;橡麺	とちめん		0	0	noodles made from regular flour and horse chestnut flour
+栃麺棒	とちめんぼう		0	0	rolling pin for making horse chestnut noodles|hurry; haste; comparison to someone making horse chestnut noodles which requires great haste
+粃;秕	しいな;しいだ=粃;しいら=粃		0	0	empty grain husk; immature ear (e.g. wheat); hollow object|unripe fruit
+粃	みよさ		0	0	unripe fruit
+七大私学	しちだいしがく		0	0	seven boarding schools established in Kyoto by noble families during the early Heian period
+広告ビラ	こうこくビラ		0	0	advertising leaflet; advertising poster; poster
+広葉	こうよう		0	0	broad leaf
+七殿	しちでん		0	0	seven residential pavilions for court ladies (in the inner Heian Palace)
+七仏通戒偈	しちぶつつうかいげ		0	0	Verse of the Shared Morality of the Seven Buddhas
+七賢人	しちけんじん		0	0	the Seven Wise Men (of Greece); the Seven Sages of Greece
+ヨウ素１３１;沃素一三一	ヨウそひゃくさんじゅういち=ヨウ素１３１;ようそひゃくさんじゅういち=沃素一三一		0	0	iodine-131
+ヨウ素１２５;沃素一二五	ヨウそひゃくにじゅうご=ヨウ素１２５;ようそひゃくにじゅうご=沃素一二五		0	0	iodine-125
+ヨウ素デンプン反応;沃素澱粉反応	ヨウそデンプンはんのう=ヨウ素デンプン反応;ようそでんぷんはんのう=沃素澱粉反応		0	0	iodo-starch reaction
+掃除ロボット	そうじロボット		0	0	cleaning robot
+七つの大罪	ななつのたいざい;ななつのだいざい		0	0	the Seven Deadly Sins
+七つの罪源	ななつのざいげん		0	0	the Seven Deadly Sins
+吃驚;喫驚	きっきょう		0	0	surprise
+閃光信号	せんこうしんごう		0	0	flashing light signal
+閃光灯	せんこうとう		0	0	flashing light
+閃亜鉛鉱	せんあえんこう		0	0	sphalerite; zinc blende
+逃れ;遁れ	のがれ		0	0	escaping; evading
+逃亡犯罪人	とうぼうはんざいにん		0	0	fugitive from justice; fugitive criminal
+逃亡犯	とうぼうはん		0	0	fugitive from justice; fugitive criminal
+考古学界	こうこがくかい		0	0	archeological world (archaeological); world of archeology; archeological circles
+撃ち合う;討ち合う	うちあう	5	0	0	to exchange gunfire; to exchange shots
+賛する;讃する	さんする	s	0	0	to approve; to agree; to assent; to endorse|to inscribe|to praise; to laud
+広角レンズ	こうかくレンズ		0	0	wide-angle lens
+境する	さかいする	s	0	0	to bound; to set a boundary
+球磨焼酎	くまじょうちゅう;くましょうちゅう		0	0	Kumamoto rice shōchū
+銃犯罪	じゅうはんざい		0	0	gun crime; gun-related crime
+七情	しちじょう		0	0	seven emotions (in The Book of Rites: joy, anger, sorrow, fear, love, hate, desire); seven emotions (in Buddhism: joy, anger, sorrow, pleasure, love, hate, desire)|seven effects (of a traditional Chinese medicine)
+布教者	ふきょうしゃ		0	0	missionary; evangelist; propagandist
+逃げ溝;にげ溝;逃げみぞ	にげみぞ		0	0	clearance groove; under cut
+銃把	じゅうは		0	0	grip of a gun
+広汎子宮全摘出術	こうはんしきゅうぜんてきしゅつじゅつ		0	0	extended hysterectomy
+考え事にふける;考え事に耽る;考え事に耽ける	かんがえごとにふける	5	0	0	be absorbed in deep thought; be sunk in thought
+考えにふける;考えに耽る;考えに耽ける	かんがえにふける	5	0	0	to be absorbed in thought; to muse; to muse about; to think things through
+幅;布	の		0	0	unit of measurement for cloth breadth (30-38 cm)
+布衣始;布衣始め	ほういはじめ		0	0	ceremony in which an abdicated emperor puts on informal court clothes (e.g. kariginu, eboshi)
+讃岐式アクセント	さぬきしきアクセント		0	0	Sanuki accent, used in northern Shikoku
+讃談;讃歎;讚談;讚歎	さんだん		0	0	praising Buddha; sermon|praise (second of the five gates of mindfulness)|style of Buddhistic song of praise, usually praising Buddha, the Bodhisattva, the Buddhistic teachings, etc.
+球状帯	きゅうじょうたい		0	0	zona glomerulosa; glomerular zone
+七帯アルマジロ	ななつおびアルマジロ;ナナツオビアルマジロ		0	1	seven-banded armadillo (Dasypus septemcinctus)
+七イマーム派	しちイマームは		0	0	Sevener Shiism; branch of Shia Islam
+考え深げ;考えぶかげ	かんがえぶかげ		0	0	thoughtful; speculative
+刃毀れ;刃こぼれ	はこぼれ		0	0	nick in a blade (sword, knife); chip in a blade
+掃き清める	はききよめる	1	0	0	to sweep clean; to brush clean
+銃乱射	じゅうらんしゃ		0	0	shooting spree; shooting rampage; mass shooting
+讃岐うどん;讃岐饂飩	さぬきうどん		0	0	Sanuki udon; thick udon from Kagawa prefecture
+讃岐岩	さぬきがん		0	0	sanukite
+布おむつ;布御襁褓;布お襁褓;布オムツ	ぬのおむつ=布おむつ,布御襁褓,布お襁褓;ぬのオムツ=布オムツ		0	0	cloth diaper; cloth nappy
+広報担当官	こうほうたんとうかん		0	0	public relations officer; spokesman; spokesperson
+考え中	かんがえちゅう		0	0	(in the middle of) considering; deliberating
+球状体	きゅうじょうたい		0	0	spheroid; spherule
+テコでも動かない;てこでも動かない;梃子でも動かない	テコでもうごかない=テコでも動かない;てこでもうごかない=てこでも動かない,梃子でも動かない	i	0	0	refusing to budge; adamant; intransigent; unyielding
+七	チー		0	0	seven
+球趣	きゅうしゅ		0	0	interest in baseball
+吃	チー		0	1	forming a chow by picking up a tile discarded by another player
+七対子	チートイツ		0	0	seven pairs; winning hand composed of seven pairs
+布団かご;布団篭	ふとんかご		0	1	gabion; cage filled with stones
+球筋	たますじ		0	0	course of a thrown ball|course of a hit ball (golf, tennis, etc.)
+広汎性発達障害	こうはんせいはったつしょうがい		0	0	pervasive developmental disorder; PDD
+考試	こうし		0	0	test; exam
+考古学的	こうこがくてき		0	0	archeological; archaeological
+広島型原爆	ひろしまがたげんばく		0	0	Hiroshima-type A-bomb
+栃の実;橡の実	とちのみ		0	0	chestnut
+冪数;羃数	べきすう		0	0	exponent; power
+布教師	ふきょうし		0	0	missionary
+球陽	きゅうよう		0	0	history of the Ryukyu Kingdom, written in 1743-1745|Ryukyu islands
+七事式	しちじしき		0	0	seven tea ceremony procedures of the Senke school
+七事	しちじ		0	0	seven tea ceremony procedures of the Senke school
+考えにくい;考え難い;考え悪い	かんがえにくい	i	0	0	difficult to imagine; quite unlikely to; very doubtful; would not expect
+打ち手;撃ち手;打手;撃手	うちて		0	0	shooter|drummer (taiko, etc.)
+べき指数;冪指数;羃指数	べきしすう		0	0	exponent
+刃物師	はものし		0	0	cutler
+七度尋ねて人を疑え	ななたびたずねてひとをうたがえ;しちどたずねてひとをうたがえ		0	0	search thoroughly for something lost before you suspect someone of stealing it; be on sure ground before you accuse somebody
+娃々菜;わわ菜;娃娃菜	わわさい;ワワサイ=娃娃菜		0	0	baby Chinese cabbage; wawasai cabbage; variety of small Chinese cabbage
+ヨウ素酸;沃素酸	ヨウそさん=ヨウ素酸;ようそさん=沃素酸		0	0	iodic acid
+栃餅;とち餅	とちもち		0	0	cake made from pounded horse chestnuts and mochi rice
+銃火器	じゅうかき		0	0	firearm; small arms
+広葉樹林	こうようじゅりん		0	0	broad-leaved forest; broadleaf forest
+窃盗癖;窃盜癖	せっとうへき		0	0	kleptomania
+球面調和関数	きゅうめんちょうわかんすう		0	0	spherical harmonics
+粃糠	ひこう		0	0	bran; husks|furfur; branny scale
+境界性パーソナリティ障害	きょうかいせいパーソナリティしょうがい		0	0	borderline personality disorder
+七花八裂	しちかはちれつ		0	0	being torn to pieces
+広袤	こうぼう		0	0	area; expanse; spread; span
+考えを示す	かんがえをしめす	5	0	0	to state one's opinion
+撃攘	げきじょう		0	0	repulse (e.g. enemy); repelling; driving off
+抃舞	べんぶ		0	0	dancing and clapping one's hands with joy
+撃ち出す	うちだす	5	0	0	to begin shooting|to shoot out
+球児	きゅうじ		0	0	baseball-playing teenager; high-school baseball player
+逃げ得	にげとく		0	0	profiting by escaping (from punishment, payment, etc.)
+布包み	ぬのづつみ		0	0	something wrapped in cloth
+撃針	げきしん		0	0	firing pin
+撃茎	げきけい;げっけい		0	0	firing pin
+考古	こうこ		0	0	study of antiquities; archeology
+境界科学	きょうかいかがく		0	0	fringe science
+広葉桂	ひろはかつら;ヒロハカツラ		0	1	Cercidiphyllum magnificum (species of katsura)
+広葉雪笹	ひろはゆきざさ;ヒロハユキザサ		0	1	Maianthemum yesoense (flowering plant in the Asparagaceae family)
+吃音症	きつおんしょう		0	0	stuttering; stammering; dysphemia
+七音音階	しちおんおんかい		0	0	heptatonic scale; seven note scale; heptachord
+広告代理業	こうこくだいりぎょう		0	0	advertising agency business
+広義積分	こうぎせきぶん		0	0	improper integral
+考えもつかない;考えも付かない	かんがえもつかない	i	0	0	unthinkable; unimaginable; inconceivable; unclassifiable
+窃視症	せっししょう		0	0	voyeurism; scopophilia; scoptophilia
+窃視	せっし		0	0	peeping at (without permission)
+七大州;七大洲	ななだいしゅう;しちだいしゅう		0	0	the seven continents
+広告宣伝車	こうこくせんでんしゃ		0	0	billboard truck; advertising truck
+玉蕗;球蕗	たまぶき;タマブキ		0	1	Parasenecio farfarifolius var. bulbifer (variety of Indian plantain)
+銃士	じゅうし		0	0	musketeer
+魚子;斜子;魶子;七子;魚々子;七々子	ななこ		0	0	decorating a metal surface with small dots resembling fish eggs|twill weave; basket weave
+広域市	こういきし		0	0	metropolitan city (South Korea)
+斃れる;仆れる;殪れる	たおれる	1	0	0	to die; to be killed
+球質	きゅうしつ		0	0	characteristics of a (thrown) ball (light, heavy, etc.)
+球際	たまぎわ		0	0	ball control; focus on the ball
+銃撃犯	じゅうげきはん		0	0	gunman; shooter
+窃盗症	せっとうしょう		0	0	kleptomania
+窃盗強迫	せっとうきょうはく		0	0	kleptomania
+広東省	カントンしょう		0	0	Guangdong Province (China); Canton; Kwangtung
+広西チワン族自治区;広西壮族自治区	こうせいチワンぞくじちく		0	0	Guangxi Zhuang Autonomous Region (China)
+掃苔	そうたい		0	0	visit to a family grave (esp. during the Bon festival)|removal of moss from a tombstone
+撃術	げきじゅつ;キョクスル		0	0	Kuk Sul Do (Korean martial arts style)
+考えなし;考え無し	かんがえなし		0	0	unthinking; thoughtless; heedless; inconsiderate
+広域地図	こういきちず		0	0	small-scale map
+７０００;七千;７千;七〇〇〇	ななせん;しちせん		0	0	7000; seven thousand
+喃々;喃喃	なんなん		0	0	chatteringly; wittering on; prattling on; blathering on
+考えを巡らす;考えをめぐらす	かんがえをめぐらす	5	0	0	to contemplate; to ponder; to think long about; to turn over in one's mind
+７人制ラグビー;七人制ラグビー	しちにんせいラグビー		0	0	rugby sevens; seven-a-side rugby
+掃き捨てる;掃捨てる	はきすてる	1	0	0	to sweep away; to sweep out
+球技大会	きゅうぎたいかい		0	0	school inter-class ball-game competition
+七癖	ななくせ;しちくせ		0	0	some habits; some eccentricities
+広義の遺伝率	こうぎのいでんりつ		0	0	broad-sense heritability
+七宝つなぎ;七宝繋ぎ	しっぽうつなぎ		0	0	shippō pattern (of overlapping circles)
+七宝文	しっぽうもん		0	0	shippō pattern (of overlapping circles)
+七度	ななたび;しちど		0	0	seven times; many times|seventh (interval)
+七の和音	しちのわおん		0	0	seventh chord
+境界層	きょうかいそう		0	0	boundary layer
+七珍	しっちん;しちちん		0	0	the seven treasures (gold, silver, pearls, agate, crystal, coral, lapis lazuli)|the seven delicacies
+布マスク	ぬのマスク		0	0	cloth mask; cloth face mask
+掃除屋	そうじや		0	0	cleaner; janitor
+栃木	とちぎ		0	0	Tochigi (city, prefecture)
+讃岐	さぬき		0	0	Sanuki (former province located in present-day Kagawa Prefecture)
+７時;七時	しちじ		3	0	seven o'clock
+掃除用具入れ	そうじようぐいれ		0	0	cleaning equipment closet; broom closet
+境界;経界	けいかい		0	0	land boundary; border (between properties)
+七言	しちごん		0	0	Chinese poem with seven characters per line
+七夕祭り;七夕祭	たなばたまつり		0	0	Star Festival (held in July or August); Tanabata; Festival of the Weaver
+球技場	きゅうぎじょう		0	0	ball park; field for ball games
+閃電岩	せんでんがん		0	0	fulgurite
+閃光発音筒	せんこうはつおんとう		0	0	stun grenade; flashbang
+掃除機をかける;掃除機を掛ける	そうじきをかける	1	0	0	to vacuum; to clean with a vacuum cleaner

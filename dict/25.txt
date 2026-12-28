@@ -1,0 +1,735 @@
+だまし取る;騙し取る;騙しとる	だましとる	5	0	0	to take by deception; to defraud someone of; to swindle someone out of; to cheat someone out of
+朱欒;香欒;謝文	ザボン;ざぼん		0	1	pomelo (Citrus maxima); shaddock
+印;標;証;証し	しるし		7	0	mark; sign|symbol; emblem|badge; crest; flag|evidence; proof|token (of gratitude, affection, etc.)
+隠滅;堙滅;湮滅	いんめつ;えんめつ=湮滅		4	0	destruction (esp. of evidence); spoliation; suppression|hiding; concealment
+暇人;閑人;ひま人;隙人	ひまじん;かんじん=閑人		0	0	person with a lot of free time on their hands; person of leisure; idler; loafer
+碍子;がい子;礙子	がいし		0	1	insulator
+噛む;咬む;嚙む;嚼む	かむ	5	5	0	to bite|to chew; to gnaw; to masticate|to fumble one's words (esp. during a play, broadcast, etc.); to falter with one's words; to stutter; to stammer|to crash against (e.g. of waves); to break onto (shore)|to engage (of cogs, zippers, etc.); to mesh; to fit together
+挙げた	あげた		0	0	brought up (e.g. topic)
+挙げて	あげて		0	0	all; whole; en masse
+挙げられる	あげられる	1	0	0	to be arrested; to be caught; to be captured (e.g. data)
+挙って	こぞって		0	1	all; all together; unanimously
+挙行	きょこう		1	0	celebration (of ceremony); solemnization (e.g. of a marriage); solemnisation
+挙国	きょこく		1	0	the whole nation
+挙止	きょし		0	0	bearing; deportment
+挙式	きょしき		4	0	holding a ceremony; wedding ceremony
+挙手	きょしゅ		1	0	raising one's hand; show of hands (e.g. for a vote)|salute
+挙証	きょしょう		0	0	(presentation of) proof
+挙措	きょそ		0	0	behavior; behaviour; manner
+挙党	きょとう		4	0	whole party; party as a whole
+挙動	きょどう		1	0	conduct; behavior; behaviour
+挙兵	きょへい		0	0	raising an army
+九つ;９つ	ここのつ		6	0	nine|nine years of age|twelve o'clock (old time system)
+９月;九月	くがつ		5	0	September|ninth month of the lunar calendar
+九日;９日	ここのか;ここぬか		5	0	ninth day of the month|nine days
+備える;具える	そなえる	1	7	0	to furnish with; to equip with; to provide; to install|to prepare for; to make preparations for; to make provision for|to possess (all that is needed); to be endowed with; to be equipped with|to be born with; to have since birth
+継ぎ合わせる;はぎ合わせる;継ぎ合せる;継合せる	つぎあわせる	1	0	0	to join together; to patch together
+継ぎ接ぎ;継ぎはぎ;継接ぎ	つぎはぎ		5	1	patching (clothing); darning|cobbling together (other people's writings, thoughts, etc.); gathering
+継ぎ足す;継足す;接ぎ足す	つぎたす	5	0	0	to extend (e.g. a house); to add to (e.g. coals to a fire)
+継ぐ;嗣ぐ;続ぐ;襲ぐ	つぐ	5	6	0	to succeed (a person, to a position, etc.); to inherit; to take over; to follow|to patch (clothes); to mend; to repair|to add (e.g. charcoal to the fire); to replenish with; to feed with; to follow up with (e.g. remarks)
+継子;継っ子	ままこ=継子;けいし=継子;ままっこ		0	0	stepchild
+継承	けいしょう		5	0	inheritance; succession; accession|share-alike
+継承者	けいしょうしゃ		0	0	successor
+継走	けいそう		0	0	relay race
+継続	けいぞく		7	0	continuation
+継電器	けいでんき		0	0	(electric) relay
+継投	けいとう		5	0	relieving the (starting) pitcher
+継父	けいふ;ままちち		0	0	stepfather
+継母	けいぼ;ままはは		1	0	stepmother
+継ぎ目;継目	つぎめ		1	0	joint; seam; joining point
+隙;透き	すき;げき=隙;ひま=隙;すきけ=隙		6	0	gap; space|break; interlude; interval|chink (in one's armor, armour); chance; opportunity; weak spot|breach (of a relationship between people)
+隙間;すき間;透き間;透間;隙き間	すきま		6	0	crevice; crack; gap; opening|spare moment; interval; break; pause|chink (in one's armor, armour); unpreparedness; carelessness
+謙虚	けんきょ		6	0	modest; humble
+謙称	けんしょう		0	0	self-deprecating term; humble way of referring to oneself, one's abilities, one's possessions, etc.
+謙譲	けんじょう		0	0	modesty; humility
+謙譲の美徳	けんじょうのびとく		0	0	modest virtue
+謙譲語	けんじょうご		0	0	humble language (e.g. itadaku)
+謙遜;謙そん	けんそん		5	0	modesty; humility; being humble
+候	こう		0	0	season; weather
+候鳥	こうちょう		0	0	bird of passage; migratory bird
+候文	そうろうぶん		0	0	epistolary style (of Japanese literature)
+候補	こうほ		7	0	candidate; contender; prospect; pick|candidacy; candidature; nomination
+候補者	こうほしゃ		3	0	candidate; applicant
+候補生	こうほせい		0	0	cadet
+候補地	こうほち		0	0	proposed site; site chosen
+香気	こうき		1	0	fragrance
+香港	ホンコン		5	0	Hong Kong; Hongkong
+香港返還	ほんこんへんかん		0	0	return of Hong Kong (to mainland China)
+香辛料	こうしんりょう		4	0	spice; spices; condiment
+香水	こうすい		6	0	perfume
+香川県	かがわけん		0	0	Kagawa prefecture (Shikoku)
+香草	こうそう		0	0	herb; fragrant grass
+香典;香奠	こうでん		1	0	gift brought to a funeral (usu. money); funeral offering; condolence gift; incense money
+香道	こうどう		0	0	traditional incense-smelling ceremony
+香味	こうみ		1	0	smell and taste; flavour; flavor
+香味料	こうみりょう		0	0	flavoring; flavouring; spice
+香木	こうぼく		0	0	fragrant wood; aromatic tree
+香油	こうゆ		0	0	pomade; balm; perfumed oil
+香料	こうりょう		1	0	flavoring; flavouring; spices|fragrance; perfume; incense|condolence gift
+香炉	こうろ		1	0	censer; incense burner
+沙汰	さた		1	0	affair; state; incident; issue|verdict; sentence|directions; orders; command; instructions|notice; information; communication; news
+沙門	しゃもん;さもん		0	0	shramana (wandering monk)
+砂;沙;砂子	すな=砂,沙;いさご		7	0	sand; grit
+砂丘;沙丘	さきゅう;しゃきゅう		1	0	sand dune; sand hill
+紙	かみ		7	0	paper
+紙一枚	かみいちまい		0	0	one sheet of paper
+紙屑同然	かみくずどうぜん		0	0	as good as waste paper; mere scrap of paper
+紙型	かみがた;しけい		0	0	(paper) stencil; stereotype; papier-mâché mold (mould)
+紙芝居	かみしばい		4	0	kamishibai; storytelling with pictures; form of Japanese street theater and storytelling (popular from the 1930s to the 1950s)
+紙袋	かみぶくろ;かんぶくろ		4	0	paper bag
+紙幅	しふく		0	0	paper width|allotted number of pages (e.g. for article in magazine); assigned space|binding for calligraphy and paintings
+紙幣	しへい		7	0	paper money; note; bill
+紙包み	かみづつみ		0	0	paper package
+紙面	しめん		7	0	space on a page (e.g. in a newspaper)|surface of paper|letter; writings; document
+紙礫;紙つぶて	かみつぶて		0	0	paper pellet; spitball
+写し	うつし		4	0	copy; duplicate; facsimile; transcript
+写し絵;映し絵	うつしえ		0	0	sketch (depicting real people or nature); drawing sketched from real life|magic-lantern picture; child's copying pictures; shadowgraph|mirror image (e.g. of society); (metaphorical) depiction
+写る	うつる	5	6	0	to be photographed; to be projected
+写字	しゃじ		0	0	copying; transcription
+写実	しゃじつ		1	0	realism; depicting realistically; representing accurately
+写実主義	しゃじつしゅぎ		0	0	realism; literalism
+写実的	しゃじつてき		0	0	realistic; graphic; true to life
+写象	しゃしょう		0	0	image
+写植	しゃしょく;しゃちょく		1	0	phototypesetting
+写植機	しゃしょっき		0	0	phototypesetter
+写真;寫眞;寫真	しゃしん		7	0	photograph; photo; picture; snapshot
+写真屋	しゃしんや		1	0	photo studio; photographer|camera shop; photography supplies shop|photo processing shop; photo finishing shop
+写真家	しゃしんか		3	0	photographer
+写真館	しゃしんかん		0	0	photo studio
+写真顔	しゃしんがお		0	0	one's looks in a photo
+写真機店	しゃしんきてん		0	0	camera shop
+写真結婚	しゃしんけっこん		0	0	staged wedding photographs; photo-only wedding; having wedding photography taken without holding an actual wedding|marriage arranged after viewing photographs; picture marriage; photo marriage
+写真嫌い	しゃしんぎらい		0	0	cameraphobia; dislike of having one's photograph taken
+写真師	しゃしんし		0	0	photographer
+写真写り;写真うつり	しゃしんうつり		0	0	photogenicity
+写真術	しゃしんじゅつ		0	0	photography
+写真植字	しゃしんしょくじ		0	0	phototypesetting; photocomposition
+写真石版	しゃしんせきばん		0	0	photolithography
+写真測量	しゃしんそくりょう		0	0	photographic surveying
+写真帳	しゃしんちょう		0	0	photograph album
+写真電送	しゃしんでんそう		0	0	facsimile transmission; phototelegraphy
+写真凸版	しゃしんとっぱん		0	0	phototype
+写真判定	しゃしんはんてい		0	0	deciding the winner from a photo
+写真判定決勝	しゃしんはんていけっしょう		0	0	photo finish
+写真版	しゃしんばん		0	0	photostat; photographic plate; photogravure
+写真班	しゃしんはん		0	0	(newspaper) cameramen
+写真望遠鏡	しゃしんぼうえんきょう		0	0	photographic telescope
+写生	しゃせい		6	0	sketching; drawing from nature; portrayal; description
+写生画	しゃせいが		0	0	picture drawn from life
+写生文	しゃせいぶん		0	0	word picture
+写像	しゃぞう		0	0	mapping; map; image; representation
+写本	しゃほん		1	0	manuscript (book); written copy of a book; codex; transcription
+夙;宿;守公;守宮	しゅく		0	0	outcasts common around the Kyoto region from the Kamakura period to the Edo period
+夙に	つとに		0	1	for a long time; since long ago; from childhood|bright and early; early in the morning
+夙志	しゅくし		0	0	long-cherished desire
+夙成	しゅくせい		0	0	precocity
+夙夜	しゅくや		0	0	from morning till night; day and night; always
+上がる;揚がる;挙がる;上る	あがる	5	6	0	to rise; to go up; to come up; to ascend|to enter (esp. from outdoors); to come in; to go in|to enter (a school); to advance to the next grade|to get out (of water); to come ashore|to increase
+上げる;挙げる;揚げる	あげる	1	7	0	to raise; to elevate|to do up (one's hair)|to fly (a kite, etc.); to launch (fireworks, etc.); to surface (a submarine, etc.)|to land (a boat)|to deep-fry
+杉;椙	すぎ;スギ		7	0	Japanese cedar (Cryptomeria japonica)
+掻痒;そう痒;瘙痒;掻癢;搔痒	そうよう		0	0	itch; pruritus|amyctic; pruritic; itchy; irritating
+宙返り	ちゅうがえり		1	0	somersault; looping-the-loop
+椎茸;香蕈	しいたけ;シイタケ		3	1	shiitake mushroom (Lentinula edodes)
+渡る;亘る;渉る;亙る;弥る	わたる	5	6	0	to cross over; to go across|to extend; to cover; to range; to span
+なぎ倒す;薙ぎ倒す	なぎたおす	5	0	0	to mow down; to cut down; to knock down|to defeat; to beat
+薙刀;長刀;薙鉈;眉尖刀	なぎなた		0	0	naginata; polearm with a curved single-edged blade (similar to a glaive)|naginata; martial art of wielding the naginata
+入り込む;這入り込む;入りこむ;はいり込む	はいりこむ;いりこむ=入り込む,入りこむ	5	4	0	to go into; to come into; to penetrate; to get in|to become complicated
+入る;這入る	はいる	5	6	0	to enter; to go into|to break into|to join; to enroll|to contain; to hold; to accommodate|to have (an income of)
+這い松	はいまつ		0	0	creeping pine
+這い這い	はいはい		0	1	creeping; crawling
+這う;匍う;延う;爬う	はう	5	5	0	to creep; to crawl
+卑見;鄙見	ひけん		0	0	my humble opinion
+鄙言;卑言	ひげん		0	0	vulgar expression; vulgarism; slang expression
+卑語;鄙語	ひご		0	0	vulgar expression; vulgarism
+卑賎;卑賤;鄙賤	ひせん		0	0	low class; lowly (position); humble (condition)
+卑俗;鄙俗	ひぞく		0	0	vulgar; coarse; low
+卑劣;鄙劣	ひれつ		6	0	mean; contemptible; despicable; dirty
+卑猥;卑わい;鄙猥	ひわい		0	0	indecent; obscene
+被る;蒙る	こうむる	5	0	0	to suffer; to receive (kindness, rebuke, support); to sustain (damage)
+備え	そなえ		4	0	preparation; provision; guarding
+備え付ける;備えつける	そなえつける	1	5	0	to provide; to furnish; to equip; to install
+備後表	びんごおもて		0	0	high quality tatami covering made with soft rush from Hiroshima Prefecture
+備考	びこう		5	0	note (for reference); remarks; N.B.
+備荒	びこう		0	0	provision for famine
+備荒食	びこうしょく		0	0	emergency food
+備荒貯蓄	びこうちょちく		0	0	famine-relief fund
+備蓄	びちく		5	0	stockpile; reserves; storing; stocking up
+備蓄米	びちくまい		0	0	stockpile rice (kept by the government to use as emergency provisions); reserved rice
+備品	びひん		1	0	fixtures; furnishings; equipment
+備砲	びほう		0	0	armament
+備忘	びぼう		0	0	reminder
+備忘録	びぼうろく		0	0	notebook; memorandum; commonplace book
+標記	ひょうき		0	0	subject (of memo, email, etc.); title
+標語	ひょうご		6	0	motto; slogan; catchword
+標高	ひょうこう		5	0	elevation; height above sea level
+標識	ひょうしき		6	0	sign; mark; flag
+標準	ひょうじゅん		7	0	standard; level; norm
+標準化	ひょうじゅんか		0	0	standardization; standardisation
+標準語	ひょうじゅんご		1	0	standard language (used in government, education, etc.)|standard Japanese
+標準誤差	ひょうじゅんごさ		0	0	standard error; SE
+標準時	ひょうじゅんじ		0	0	standard time
+標準出力	ひょうじゅんしゅつりょく		0	0	stdout (computer); standard output file
+標準入力	ひょうじゅんにゅうりょく		0	0	stdin (computer); standard input file
+標準偏差	ひょうじゅんへんさ		0	0	standard deviation; SD
+標定	ひょうてい		0	0	standardization; standardisation; orientation
+標的	ひょうてき		5	0	target
+標本	ひょうほん		6	0	example; specimen; sample
+標榜;標ぼう	ひょうぼう		1	0	standing for; advocating; championing; professing (to be)
+表示;標示	ひょうじ		5	0	indication; expression; showing; manifestation|display; displaying|representation|(copyright) attribution
+表題;標題	ひょうだい		4	0	title; index; heading; headline
+表徴;標徴	ひょうちょう		0	0	appearing on the surface|symbol; sign|distinguishing mark; diagnostic character
+丙午	ひのえうま;へいご		0	0	Fire Horse (43rd year of the sexagenary cycle, e.g. 1906, 1966, 2026)
+妙	みょう		7	0	strange; weird; odd; curious|wonder; mystery; miracle; excellence|cleverness; adroitness; knack; skill
+妙案	みょうあん		1	0	ingenious idea; excellent plan; bright idea
+妙技	みょうぎ		1	0	exquisite skill; wonderful performance
+妙手	みょうしゅ		1	0	spectacular move (chess, shogi, etc.); brilliant move|expert; virtuoso; master
+妙味	みょうみ		1	0	exquisiteness; charm; beauty; nice point|advantage; profit; gain
+妙薬	みょうやく		1	0	wonder drug; miracle cure; elixir
+蒙古	もうこ		1	0	Mongolia
+了見;料簡;了簡	りょうけん		0	0	idea; thought; intention; design|discretion|forgiveness; pardon; toleration; tolerance
+了見違い;料簡違い;了簡違い	りょうけんちがい		0	0	wrong idea; delusion; indiscretion; false step
+料	りょう		5	0	fee; charge; rate|material
+料金	りょうきん		7	0	fee; charge; fare
+料金所	りょうきんじょ;りょうきんしょ		0	0	tollgate; toll booth
+料亭	りょうてい		5	0	ryotei; traditional Japanese restaurant (esp. a luxurious one)
+料理	りょうり		7	0	cooking; cookery; cuisine; meal|dealing with something; handling; administration; management
+料理屋	りょうりや		5	0	restaurant
+料理店	りょうりてん		0	0	restaurant
+料理道具	りょうりどうぐ		0	0	cookware; cooking gear
+料理法	りょうりほう		0	0	recipe
+料率	りょうりつ		0	0	tariff; rates
+涙;泪;涕	なみだ;なだ=涙;なんだ=涙		7	0	tear; tears; lachrymal secretion|sympathy
+涙ぐましい	なみだぐましい	i	1	0	touching; moving; painful
+涙声	なみだごえ		1	0	tearful voice
+嘴;喙;觜	くちばし=嘴,喙;はし=嘴,觜;クチバシ		5	1	beak; bill
+あぶり出し;炙り出し;焙り出し	あぶりだし		0	0	invisible writing revealed by applying heat; writing done in invisible ink
+あぶり出す;炙り出す;焙り出す	あぶりだす	5	0	0	to bring into the open; to reveal; to uncover (e.g. evidence); to bring to light
+炙る;焙る	あぶる	5	0	1	to warm (e.g. one's hands over a fire); to dry|to toast; to grill; to broil; to roast
+焙烙;炮烙	ほうろく;ほうらく		0	0	earthenware baking pan; parching pan|form of punishment in which a person is forced to walk on an oiled pipe over a charcoal fire (ancient China)
+霙	みぞれ		0	1	sleet|daikon shavings; grated daikon|shaved ice topped with honey
+騙す;瞞す	だます	5	5	0	to trick; to cheat; to deceive|to coax; to wheedle; to soothe and humor (humour)
+鯊;沙魚;蝦虎魚	はぜ		0	0	goby (fish)|yellowfin goby (Acanthogobius flavimanus)
+蒲;香蒲	がま;かば=蒲;こうほ=蒲;かま;ガマ		1	1	common cattail (Typha latifolia); common bulrush; common reedmace
+九;９;玖	きゅう;く;ここの;この;ここ		7	0	nine
+９０;九十;九〇	きゅうじゅう;くじゅう		5	0	ninety; 90
+香ばしい;芳ばしい	こうばしい	i	5	0	aromatic (roasted beans, roasted tea, etc.); fragrant (e.g. burning wood); pleasant-smelling; savory-smelling (e.g. barbecued meat)
+芳しい;香しい;馨しい	かんばしい	i	1	0	sweet-smelling; fragrant; aromatic|good (reputation, condition, results, etc.); favorable
+凧;紙鳶;紙凧	たこ=凧,紙凧;いかのぼり=凧,紙鳶;いか=凧,紙鳶;はた=凧		6	0	kite
+丙	へい;ひのえ		1	0	third rank; third class; third person (in a contract, etc.)|third sign of the Chinese calendar
+匙;匕	さじ;しゃじ;かい		6	1	spoon
+揚げ足を取る;揚げ足をとる;挙げ足を取る;挙げ足をとる	あげあしをとる	5	0	0	to jump on someone's (verbal) mistake; to trip someone up; to find fault with something someone says
+挙句;挙げ句;揚げ句;揚句	あげく		6	0	after (a long process); at the end of|last line (of a renga)
+あげくの果て;挙げ句の果て;挙句の果て;揚げ句の果て;揚句の果て	あげくのはて		0	0	finally; in the end; on top of all that
+鮎;香魚;年魚	あゆ;こうぎょ=香魚;ねんぎょ=年魚;あい=鮎;アユ		4	1	sweetfish (Plecoglossus altivelis altivelis); ayu
+写す	うつす	5	6	0	to transcribe; to duplicate; to reproduce; to imitate|to describe|to film; to picture; to photograph
+香り;薫り;馨り;香;薫	かおり		7	0	aroma; fragrance; scent; smell
+香る;薫る;馨る	かおる	5	6	0	to smell sweet; to be fragrant
+砂漠;沙漠	さばく		7	0	desert
+紙魚;衣魚;蠧魚	しみ;とぎょ=蠧魚		0	1	true bristletail (any insect of order Thysanura, esp. of family Lepismatidae)|Oriental silverfish (Ctenolepisma villosa)|someone who is unable to apply what they have read
+しめ縄;注連縄;七五三縄;標縄	しめなわ		0	0	rope used to cordon off consecrated areas or as a talisman against evil
+写真機;写真器	しゃしんき		1	0	(photographic) camera
+写生帖;写生帳	しゃせいちょう		0	0	sketchbook
+備え付け;備付	そなえつけ		1	0	equipment; provision
+備わる;具わる	そなわる	5	6	0	to be furnished with; to be provided with; to be equipped with|to be possessed of; to be endowed with; to be gifted with|to be among; to be one of
+宙吊り;宙づり;宙釣り	ちゅうづり		1	0	hanging in midair; suspended in midair|midair stunt; aerial stunt
+具に;備に;悉に	つぶさに		0	1	in detail; with great care; completely; fully
+はい回る;這い回る	はいまわる	5	0	0	to creep about; to crawl around
+表札;標札	ひょうさつ		6	0	nameplate; doorplate
+謙る;遜る	へりくだる	5	0	1	to deprecate oneself and praise the listener; to abase oneself
+這々;這這	ほうほう		0	0	confusedly; perplexity
+蒙昧;矇昧;曚昧	もうまい		0	0	ignorance; (lack of) enlightenment or civilization (civilisation); unenlightened; uncivilized
+映し出す;写し出す;映しだす;写しだす;うつし出す	うつしだす	5	4	0	to project; to show|to portray; to depict; to describe; to reflect
+紙くず;紙屑	かみくず		5	0	wastepaper; scrap of paper; paper scraps
+標示	ひょうじ		0	0	mark; sign; label; landmark
+継起	けいき		0	0	occurring in succession
+挙用	きょよう		0	0	appointment; promotion
+妙齢	みょうれい		0	0	young (usu. of a woman); blooming; in the prime of youth; marriageable|with a charm appropriate to one's age
+宙乗り	ちゅうのり		1	0	midair stunt; aerial stunts
+だまし討ち;騙し討ち;騙し打ち	だましうち		0	0	surprise attack; sneak attack; foul play
+芙蓉	ふよう;フヨウ		1	1	cotton rose (Hibiscus mutabilis); Confederate rose; dixie rosemallow|lotus blossom
+鄙	ひな		1	0	countryside; rural areas
+鄙びる	ひなびる	1	0	1	to become rustic; to be countrified
+香箱	こうばこ		0	0	incense box
+香合;香盒	こうごう		0	0	incense container
+香華;香花	こうげ;こうばな=香花		0	0	flowers and incense (given as a Buddhist offering)
+香合わせ	こうあわせ		0	0	incense-smelling game
+沙蚕;砂蚕	ごかい		0	1	ragworm; sandworm; clam worm (Hediste)
+継息子;まま息子	ままむすこ		0	0	stepson
+継娘;まま娘	ままむすめ		0	0	stepdaughter
+這いずる	はいずる	5	0	1	to creep; to crawl
+紙ばさみ;紙挟み	かみばさみ		0	0	paper holder; paper clip
+紙鋏;紙鋏み	かみばさみ		0	0	scissors for cutting paper
+紙切れ;紙きれ	かみきれ;かみぎれ=紙切れ		1	0	piece of paper; slip of paper; strip of paper; scrap of paper
+騙り	かたり		0	0	swindle; fraud
+蒙古斑	もうこはん		0	0	Mongolian spot; Mongolian blue spot; congenital dermal melanocytosis
+妙計	みょうけい		0	0	ingenious trick; good idea; clever scheme
+涙雨	なみだあめ		0	0	light rain; rain falling at a time of sadness
+涙ぐむ	なみだぐむ	5	1	0	to have tears in one's eyes; to be moved to tears
+涙金	なみだきん;なみだかね		0	0	(token amount of) consolation money
+涙嚢	るいのう		0	0	lachrymal sac; tear sac; dacryocyst
+涙腺	るいせん		0	0	tear gland; lacrimal gland
+料理人	りょうりにん		4	0	cook; chef
+写経	しゃきょう		1	0	hand-copied sutras; copying of a sutra
+紙片	しへん		1	0	piece (scrap, bit, strip) of paper
+紙上	しじょう		4	0	on paper; in the newspapers; in a letter
+写真集	しゃしんしゅう		5	0	photo book (esp. one featuring photos of female celebrities, models); photobook
+継ぎ歯;継歯	つぎば;つぎは		0	0	capped tooth; (dental) crown
+紙縒り;紙縒;紙撚り;紙撚;紙捻り;紙捻	こより;かみより		0	0	string made from twisted paper
+接ぎ穂;継ぎ穂;接穂;継穂	つぎほ;つぎぼ		0	0	scion; cion; (horticultural) graft|opportunity to continue a conversation
+しめ飾り;注連飾り;注連飾;七五三飾;標飾り	しめかざり		0	0	decorating shrines and gates with shimenawa ropes for the New Year
+挙国一致	きょこくいっち		0	0	national unity
+写実主義者	しゃじつしゅぎしゃ		0	0	realist
+写真製版	しゃしんせいはん		0	0	photoengraving; photomechanical process; photochemical engraving
+写譜	しゃふ		0	0	copying a musical score
+香具師;野師;弥四	やし		0	0	stall-keeper (esp. at a festival); street vendor; hawker; seller of unreliable merchandise
+さじ加減;匙加減	さじかげん		0	0	measured amount (esp. of medicine); dosing; quantity; prescription|manner of seasoning|making adjustments based on experience; doing something by feel; skill; knack
+涙もろい;涙脆い	なみだもろい	i	0	0	easily moved to tears; given to weeping; lachrymose
+涙管	るいかん		0	0	lachrymal or tear duct
+沙羅双樹;娑羅双樹	さらそうじゅ;しゃらそうじゅ;サラソウジュ		0	0	sal (tree) (Shorea robusta); saul|Japanese stewartia (Stewartia pseudocamellia)
+躙り口;にじり口	にじりぐち		0	0	small door which leads into a tea ceremony hut
+鮫皮;沙皮	さめがわ		0	0	shagreen (from a shark or stingray); sharkskin; shark leather
+紙一重	かみひとえ		1	0	paper-thin (difference)
+紙入れ;紙入	かみいれ		0	0	wallet; billfold; purse; handbag
+紙子;紙衣	かみこ;かみぎぬ=紙衣		0	0	paper garment
+紙切り	かみきり		0	0	paper silhouette cutout; paper knife
+紙花;紙纏頭	かみばな		0	0	paper flowers|paper handed out as a means of congratulations in a red light district (as a promise of a future money donation)
+紙表紙	かみびょうし		0	0	paper cover; paperback
+紙価	しか		0	0	price of paper
+紙巻き;紙巻	かみまき		0	0	something rolled in paper; paper roll|cigarette
+紙屋	かみや		0	0	paper store; paper merchant; paper seller; papermaking
+紙背	しはい		0	0	reverse side of a paper|reading between the lines
+紙屑拾い	かみくずひろい		0	0	ragpicker
+紙屑籠;紙屑かご;紙くずかご	かみくずかご		0	0	wastepaper basket; wastebasket
+紙帳	しちょう		0	0	paper mosquito net
+紙粘土;紙ねんど	かみねんど		0	0	papier mâché
+紙筆	しひつ		0	0	pen and paper; writing
+紙数	しすう		0	0	number of pages; page space
+紙鉄砲	かみでっぽう		0	0	popgun; origami popgun
+紙すき;紙漉き	かみすき		0	0	papermaking; paper-making; paper making
+紙器	しき		0	0	paper articles; containers, etc. made of paper
+紙質	ししつ		1	0	paper quality
+四手;垂;紙垂;椣;紙四手	しで=四手,垂,紙垂,椣;かみしで=紙垂,紙四手		1	0	zigzag-shaped paper streamer often used to adorn Shinto-related objects|hornbeam (deciduous tree in the birch family)
+継ぎ切れ;継切れ	つぎぎれ		0	0	patch (for mending clothes, fabric, etc.)
+継ぎ手;継手	つぎて		0	0	a coupler; a splice; a successor; an heir
+継ぎ台;継台;接ぎ台;接台	つぎだい		0	0	stool (stood on to reach high objects)|stock (in grafting)
+継ぎ立て;継立て	つぎたて		0	0	relay
+継ぎ当て;継当て	つぎあて		0	0	patchwork
+継泳	けいえい		0	0	swimming relay
+継ぎ物;継物	つぎもの		0	0	doing patchwork; an item needing patching
+継室	けいしつ		0	0	second wife
+継ぎ竿;継竿	つぎざお		0	0	a jointed fishing rod
+継ぎ紙;継紙	つぎがみ		0	0	paper patchwork
+継続的	けいぞくてき		4	0	continuous
+継電気	けいでんき		0	0	(electrical) relay
+揚げ足;挙げ足;上げ足;揚足;挙足;上足	あげあし		0	0	raised leg; lifting a leg|upturn (in the market)
+揚げ足取り;あげ足取り;あげ足とり;挙げ足取り;揚足取り	あげあしとり		0	0	faultfinding; carping; quibbling; cavilling
+隙間風;すきま風	すきまかぜ		0	0	draft; draught; cold air entering through the crack of a door or window|cooling off of a relationship; draft of cold air between two persons
+料地	りょうち		0	0	preserve (of land)
+料金別納郵便	りょうきんべつのうゆうびん		0	0	postpaid mail; postage paid
+料紙	りょうし		0	0	writing paper
+標本抽出	ひょうほんちゅうしゅつ		0	0	sampling
+標石	ひょうせき		0	0	stone signpost; milepost; boundary stone|stone marker (benchmark, triangulation pillar, etc.)
+標註	ひょうちゅう		0	0	marginal notations
+標旗	ひょうき;しるしばた		0	0	identification; marking flag
+標題音楽	ひょうだいおんがく		0	0	program music; programme music
+蒙古人種	もうこじんしゅ		0	0	Mongoloid race
+蒙古語	もうこご		0	0	Mongolian (language)
+蒙古襞	もうこひだ		0	0	epicanthus
+妙法	みょうほう		0	0	mysteries; excellent methods|marvelous law of Buddha; Saddharma|Lotus Sutra; teachings of the Lotus Sutra
+妙所	みょうしょ		0	0	point of beauty
+妙策	みょうさく		0	0	clever scheme
+妙趣	みょうしゅ		0	0	exquisite beauty or charms
+接ぎ木;接木;つぎ木;継ぎ木;継木	つぎき		1	0	grafting
+香車	きょうしゃ		0	0	lance
+香典返し	こうでんがえし		1	0	present given in return for funeral offering
+香の物;香物;香のもの	こうのもの		0	0	pickled vegetables
+香具	こうぐ		0	0	incense set (e.g. burner, tray, tongs, etc.); incense paraphernalia|incense components (e.g. sandalwood, musk, aloeswood)
+香香;香々	こうこう		0	0	pickled vegetables
+香煙	こうえん		0	0	incense smoke
+ほうじ茶;焙じ茶	ほうじちゃ		0	0	roasted green tea
+鄙歌	ひなうた		0	0	folk song
+謙抑	けんよく		0	0	humbling oneself
+騙し合い	だましあい		0	0	cheating each other
+騙し合う	だましあう	5	0	0	to cheat each other
+騙取	へんしゅ		0	0	swindling
+躙り寄る;にじり寄る	にじりよる	5	0	0	to sidle up to
+薙ぎ払う;なぎ払う	なぎはらう	5	0	0	to mow down
+騙し込む;だまし込む;騙しこむ	だましこむ	5	0	0	to deceive; to ensnare
+透かさず;隙かさず	すかさず		0	1	without a moment's delay
+写り;映り	うつり		1	0	projection; reflection; image; reception (e.g. TV)|match; harmony
+紙を破る	かみをやぶる	5	0	0	to tear (up) paper
+継電鍵	けいでんけん		0	0	relay key
+継夫	けいふ		0	0	second husband
+候補者を立てる	こうほしゃをたてる	1	0	0	to put up a candidate
+香を聞く	こうをきく	5	0	0	to smell incense
+香を焚く;香をたく	こうをたく	5	0	0	to cense; to burn incense
+紙上計画	しじょうけいかく		0	0	paper plan
+写真を写す	しゃしんをうつす	5	0	0	to photograph; to take a picture
+写真を撮る;写真をとる	しゃしんをとる	5	0	0	to take a picture
+沙弥	しゃみ;さみ		0	0	male Buddhist novice
+隙をうかがう;隙を窺う	すきをうかがう	5	0	0	to watch for an unguarded moment
+隙を見つける;隙を見付ける	すきをみつける	1	0	0	to seize an opportunity
+候調	そうろうちょう		0	0	epistolary style
+妙なる調べ	たえなるしらべ		0	0	enchanting melody; sweet tune
+騙し絵;だまし絵	だましえ		0	0	trompe l'oeil
+宙に浮く	ちゅうにうく	5	0	0	to float in the air|to be unfinished; to be unsettled; to be undecided
+継ぎ;接ぎ	つぎ		1	0	patch; patching|join; joining|successor; heir
+涙塞き敢えず	なみだせきあえず		0	0	unable to fight back tears
+涙を流す	なみだをながす	5	0	0	to shed tears
+涙をのむ;涙を呑む	なみだをのむ	5	0	0	to pocket an insult; to choke back one's tears
+涙を催す	なみだをもよおす	5	0	0	to be moved to tears
+標章	ひょうしょう		1	0	emblem; ensign; mark
+芙蓉峰	ふようほう		0	0	Mount Fuji; Mt. Fuji
+丙種	へいしゅ		0	0	C-grade; third-class
+妙に思う	みょうにおもう	5	0	0	to think (something) strange
+妙法蓮華経	みょうほうれんげきょう		0	0	Lotus Sutra
+蒙	もう		0	0	ignorance|covering; concealing|Mongolia
+香	きょう		0	0	lance
+香具師	こうぐし		0	0	master perfume maker
+香水瓶	こうすいびん		0	0	bottle of perfume (scent)
+紙細工	かみざいく		0	0	articles made out of paper (by hand); paperware
+紙吹雪	かみふぶき		1	0	confetti; ticker tape
+紙製品	かみせいひん		0	0	paper products
+写真週刊誌	しゃしんしゅうかんし		0	0	weekly pictorial magazine
+備考欄	びこうらん		0	0	notes; remarks (reference) column
+標識灯	ひょうしきとう		0	0	beacon light
+標準価格	ひょうじゅんかかく		0	0	standard price
+標準型	ひょうじゅんけい		0	0	standard type; standard size
+料金表	りょうきんひょう		0	0	list or table of charges; tariff; price list
+料理教室	りょうりきょうしつ		0	0	cooking class; cookery school
+料理番	りょうりばん		0	0	a cook
+継親	ままおや		0	0	stepparent
+継粉	ままこ		0	0	unmixed-in lump of flour
+公魚;若鷺;鰙	わかさぎ;ワカサギ		0	1	Japanese pond smelt (Hypomesus nipponensis)
+香	こう;こり		0	0	incense
+宙	ちゅう		5	0	space; air; midair|(from) memory; (by) heart
+鐙	あぶみ		0	0	stirrup
+標準画質チャンネル	ひょうじゅんがしつチャンネル		0	0	standard definition channel
+橇;樏;欙	かんじき;カンジキ		0	1	snowshoes
+薙刀術;長刀術	なぎなたじゅつ		0	0	art of using a naginata
+挙る	こぞる	5	0	0	to assemble everything together|to do something as a group
+騙されやすい;騙され易い	だまされやすい	i	0	1	gullible; naive
+這い出す;はい出す	はいだす	5	0	0	to crawl out; to creep out|to begin to crawl
+這い出る;はい出る	はいでる	1	0	0	to crawl out of; to creep out of
+涙する	なみだする	s	0	0	to cry; to shed tears; to be moved to tears
+さじを投げる;匙を投げる	さじをなげる	1	0	0	to give up (something as hopeless); to throw in the towel
+紙やすり;紙ヤスリ;紙鑢	かみやすり=紙やすり,紙鑢;かみヤスリ=紙ヤスリ		0	0	sandpaper; emery paper
+紙風船;紙ふうせん	かみふうせん		0	0	paper balloon
+紙番付	かみばんづけ		0	0	rankings written on paper
+這い上がる;這い上る	はいあがる	5	0	0	to creep up; to crawl up
+挙措進退	きょそしんたい		0	0	behavior; bearing; demeanor
+笙	しょう;そう		0	0	traditional Japanese wind instrument resembling panpipes; free-reed instrument used in Japanese court music
+料理の腕	りょうりのうで		0	0	cooking ability
+箙	えびら		0	0	quiver (of arrows)
+写メール	しゃメール		0	0	email with attached photos sent from a mobile phone|photo-email service provided by SoftBank Mobile
+標準以下	ひょうじゅんいか		0	0	below average
+騙し	だまし		0	0	deceiving; cheating; fooling
+挙動不審	きょどうふしん		0	0	suspicious behavior; acting suspiciously
+這いつくばる;這い蹲る	はいつくばる	5	0	0	to grovel; to go down on one's hands and knees
+這いつくばう;這い蹲う	はいつくばう	5	0	0	to grovel; to go down on one's hands and knees
+標本室	ひょうほんしつ		0	0	specimen room; herbarium
+沙羅;娑羅	しゃら;さら		0	0	sal (tree) (Shorea robusta); saul|Japanese stewartia (Stewartia pseudocamellia)
+騙し騙し	だましだまし		0	0	using every trick (in the book)
+騙る	かたる	5	0	0	to swindle out of; to cheat out of; to defraud of|to misrepresent oneself as; to pretend to be; to assume (a name or title); to falsify (e.g. a seal)
+薙ぐ	なぐ	5	0	0	to mow down; to scythe down; to knock someone off their feet
+紙相撲;紙ずもう	かみずもう		0	0	paper sumo; children's game of sumo played with paper cutouts of wrestlers
+焙煎	ばいせん		0	0	roasting (e.g. of coffee)
+香しい;馨しい;芳しい	かぐわしい	i	0	1	sweet-smelling; scentful; fragrant
+妙な話だが	みょうなはなしだが		0	0	curiously enough; oddly enough; strange to tell
+香菜	シャンツァイ;こうさい		0	0	coriander (Coriandrum sativum); cilantro; dhania; Chinese parsley
+料理長	りょうりちょう		0	0	head chef; master chef
+妙ちくりん;妙竹林	みょうちくりん		0	0	weird; odd
+紙巻たばこ;紙巻タバコ;紙巻きたばこ;紙巻きタバコ;紙巻煙草;紙巻き煙草	かみまきたばこ=紙巻たばこ,紙巻きたばこ,紙巻煙草,紙巻き煙草;かみまきタバコ=紙巻タバコ,紙巻きタバコ		0	0	cigarette
+写真立て	しゃしんたて		0	0	photo frame (with stand)
+写真画	しゃしんが		0	0	digitally altered photograph (e.g. made to look like an oil painting)
+蒙古症	もうこしょう		0	0	mongolism; Down's Syndrome
+継続は力なり	けいぞくはちからなり		0	0	perseverance makes one stronger; slow but steady wins the race
+香母酢;臭橙	かぼす;カボス		0	1	kabosu (type of citrus fruit) (Citrus sphaerocarpa)
+躙る	にじる	5	0	1	to shuffle one's feet|to trample underfoot
+香材	こうぼく		0	0	sweet-smelling wood
+沙汰の限り	さたのかぎり		0	0	out of the question; preposterous
+涙ながら;涙乍ら	なみだながら		0	0	while crying; in tears
+涙目	なみだめ		0	0	teary eyes
+継続審査	けいぞくしんさ		0	0	carrying over a bill from one Diet session to the next, being deliberated by a committee in the interim
+涙骨	るいこつ		0	0	lacrimal bone (of the skull)
+アブミ骨;あぶみ骨;鐙骨	アブミこつ=アブミ骨;あぶみこつ=あぶみ骨,鐙骨;とうこつ=鐙骨		0	0	stirrup (bone of the ear); stapes
+涙箸	なみだばし		0	0	dripping liquid (soup, sauce, etc.) from the tips of one's chopsticks (a breach of etiquette)
+紙飛行機;紙ヒコーキ;紙ひこうき	かみひこうき=紙飛行機,紙ひこうき;かみヒコーキ=紙ヒコーキ		0	0	paper airplane (aeroplane)
+帙	ちつ		0	0	protective covering for a book (often in the form of a folding case with clasps)|counter for book covers
+Ι;ι	イオタ		0	0	iota
+継父母	けいふぼ		0	0	(one's) step-parents
+紙箱;紙函	かみばこ		0	0	paper box; paper carton
+写メ	しゃメ		0	0	email with attached photos sent from a mobile phone|photo taken with a mobile phone; taking a photo with a mobile phone
+蒙昧主義	もうまいしゅぎ		0	0	obscurantism
+妙用	みょうよう		0	0	mysterious influence; mysterious effect
+備長炭	びんちょうずみ;びんちょうたん		0	0	high-grade charcoal produced from ubame oak (Quercus phillyraeoides)
+香り高い	かおりたかい	i	0	0	fragrant; aromatic
+継続性	けいぞくせい		0	0	continuity; continuance
+沙虫;石蚕	いさごむし		0	0	caddis worm; caddis-worm (caddisfly larva)
+料理書	りょうりしょ		0	0	cookbook
+備えあれば憂いなし;備えあればうれいなし;備えあれば患いなし;備えあれば患なし;備えあれば憂い無し;備えあれば患い無し	そなえあればうれいなし		0	0	if you are prepared you don't have to worry; it's good to have a shelter against every storm
+９００;九百;９百;九〇〇	きゅうひゃく;くひゃく		0	0	900; nine hundred
+写真等級	しゃしんとうきゅう		0	0	photographic magnitude
+写真レンズ	しゃしんレンズ		0	0	photographic lens
+写真天頂筒	しゃしんてんちょうとう		0	0	photographic zenith tube
+写真濃度	しゃしんのうど		0	0	photographic density
+標本平均	ひょうほんへいきん		0	0	sample mean; sample average
+蒙を啓く	もうをひらく	5	0	0	to enlighten
+笙の笛	しょうのふえ;そうのふえ		0	0	shō (Japanese free reed musical instrument)
+挙尾虫	しりあげむし;シリアゲムシ		0	1	scorpionfly (esp. the Japanese scorpionfly, Panorpa japonica); scorpion fly
+沙弥尼	しゃみに		0	0	female Buddhist novice
+沙穀	サゴ		0	1	sago (edible sago palm starch)
+サゴ椰子;沙穀椰子	サゴやし=サゴ椰子;さごやし=沙穀椰子;サゴヤシ		0	1	sago palm (Metroxylon sagu)
+香雨鳥	こううちょう;コウウチョウ		0	1	brown-headed cowbird (Molothrus ater)
+標本化	ひょうほんか		0	0	sampling (e.g. in signal processing)
+沙	しゃ;さ		0	0	one hundred-millionth
+香盤時計	こうばんどけい		0	0	incense clock
+備前焼	びぜんやき		0	0	Bizen ware (type of pottery)
+９１１事件;九一一事件	きゅういちいちじけん		0	0	September 11th attacks
+妙見菩薩	みょうけんぼさつ		0	0	Myōken (bodhisattva; deification of the North Star or the Big Dipper)
+焙じる	ほうじる	1	0	0	to roast (i.e. tea leaves)
+香味野菜	こうみやさい		0	0	potherb; pot herb
+宙ぶらりん;中ぶらりん	ちゅうぶらりん		0	0	dangling; hanging; suspended|pending; half done; in limbo; indecisive
+香盤表	こうばんひょう		0	0	(play or film) cast list
+標目	ひょうもく		0	0	entry heading; access point
+継ぎ目なし;継目なし;継ぎ目無し;継目無し	つぎめなし		0	0	seamless; jointless; one-piece
+継続シグナル	けいぞくシグナル		0	0	CONT (continue) signal
+継続行	けいぞくぎょう		0	0	continuation line
+継続発注	けいぞくはっちゅう		0	0	standing order
+継続文	けいぞくぶん		0	0	continued statement
+候補デスクリプタ	こうほデスクリプタ		0	0	candidate descriptor
+紙テープ	かみテープ		0	0	paper tape; paper streamer
+紙づまり;紙詰まり	かみづまり		0	0	paper jam
+紙送り	かみおくり		0	0	paper feed
+紙媒体	かみばいたい		0	0	paper medium; print medium (as opposed to other media)
+写真図書館	しゃしんとしょかん		0	0	photographic library
+標準ＭＩＤＩファイル	ひょうじゅんミディファイル		0	0	Standard MIDI File; SMF
+標準の応答メッセージ	ひょうじゅんのおうとうメッセージ		0	0	built-in greeting
+標準アクセス速度	ひょうじゅんアクセスそくど		0	0	standard access rate
+標準エラー	ひょうじゅんエラー		0	0	standard error
+標準データ形式	ひょうじゅんデータけいしき		0	0	standard data format
+標準モジュール	ひょうじゅんモジュール		0	0	standard module
+標準ライブラリ	ひょうじゅんライブラリ		0	0	standard library
+標準化団体	ひょうじゅんかだんたい		0	0	standards organization; standards body
+標準解像度	ひょうじゅんかいぞうど		0	0	standard resolution (of TVs, etc.)
+標準記法	ひょうじゅんきほう		0	0	standard notation
+標準正規分布	ひょうじゅんせいきぶんぷ		0	0	standard normal distribution; z-distribution
+標準属性	ひょうじゅんぞくせい		0	0	standard attribute
+標準的	ひょうじゅんてき		0	0	standard; standardized; average; normal
+標準入出力	ひょうじゅんにゅうしゅつりょく		0	0	standard input; output
+標題誌	ひょうだいし		0	0	title page
+標本化定理	ひょうほんかていり		0	0	sampling theorem
+標本間隔	ひょうほんかんかく		0	0	sampling interval
+標本時刻	ひょうほんじこく		0	0	sampling time
+標本分布	ひょうほんぶんぷ		0	0	sampling distribution
+料金体系	りょうきんたいけい		0	0	rate structure
+隙間市場;すき間市場	すきましじょう		0	0	niche market
+写真廃液	しゃしんはいえき		0	0	photographic processing waste water; photographic effluent; photo-processing waste
+標準準拠	ひょうじゅんじゅんきょ		0	0	standards compliance
+這柏槇	はいびゃくしん;ハイビャクシン		0	1	dwarf Japanese garden juniper (Juniperus chinensis var. procumbens)
+継受	けいじゅ		0	0	inheritance; taking over (a business, property)
+印す;標す;徴す	しるす	5	0	0	to leave (a mark, trace, etc.); to print; to stamp
+料金後納郵便	りょうきんこうのうゆうびん		0	0	postage deferred payment mail
+備えあれば憂えなし;備え有れば憂え無し	そなえあればうれえなし		0	0	if you are prepared you don't have to worry; 'tis good to have a shelter against every storm; when one is prepared, difficulties do not come
+紙婚式	かみこんしき		0	0	paper wedding (anniversary)
+宙域	ちゅういき		0	0	sector (of space)
+写真記者	しゃしんきしゃ		0	0	photojournalist
+候補者名簿	こうほしゃめいぼ		0	0	list of candidates; slate; list of nominees
+涙小管	るいしょうかん		0	0	lachrymal canal (lacrimal, lacrymal); lachrymal duct
+涙道	るいどう		0	0	lachrymal passage (lacrimal, lacrymal)
+涙点	るいてん		0	0	lachrymal punctum (lacrimal, lacrymal); lacrimal point
+備長	びんちょう		0	0	high-grade charcoal produced from ubame oak (Quercus phillyraeoides)
+標数	ひょうすう		0	0	characteristic (of a ring or field in algebra)
+写メる	しゃメる	1	0	0	to take a photo with a mobile phone|to email a photo taken with a mobile phone
+挙示	きょし		0	0	assignment; citation
+ほうほうの体;這々の体;這う這うの体;這這の体	ほうほうのてい		0	0	scuttling (to escape in a panic, in shame, etc.); scurrying; scrambling
+隙間の神	すきまのかみ		0	0	God of the gaps
+涙器	るいき		0	0	lacrimal apparatus
+写真複写機	しゃしんふくしゃき		0	0	photocopying machine; photocopier
+標準電波	ひょうじゅんでんぱ		0	0	standard time and frequency signal
+紙腔琴	しこうきん		0	0	Japanese variety of music box (invented in 1892 by Toda Kindo)
+這い戻る	はいもどる	5	0	0	to crawl back to
+標高変動ベクトル	ひょうこうへんどうベクトル		0	0	elevation fluctuation vector
+備忘価額	びぼうかがく		0	0	residual value; scrap value; memorandum price; memorandum value
+九箇年;九カ年;九ヵ年;九ヶ年;九か年;九ケ年;９箇年;９カ年;９ヵ年;９ヶ年;９か年;９ケ年	きゅうかねん		0	0	novennial; recurring every nine years
+笙歌	しょうか;せいか		0	0	singing and playing the shō
+妙ちきりん	みょうちきりん		0	0	weird; odd; bizarre; curious
+丙寅	ひのえとら;へいいん		0	0	Fire Tiger (3rd year of the sexagenary cycle, e.g. 1926, 1986, 2046)
+丙子	ひのえね;へいし		0	0	Fire Rat (13th year of the sexagenary cycle, e.g. 1936, 1996, 2056)
+丙戌	ひのえいぬ;へいじゅつ		0	0	Fire Dog (23rd year of the sexagenary cycle, e.g. 1946, 2006, 2066)
+丙申	ひのえさる;へいしん		0	0	Fire Monkey (33rd year of the sexagenary cycle, e.g. 1956, 2016, 2076)
+丙辰	ひのえたつ;へいしん		0	0	Fire Dragon (53rd year of the sexagenary cycle, e.g. 1916, 1976, 2036)
+涙滴型	るいてきがた		0	0	teardrop-shaped
+料理鋏	りょうりばさみ		0	0	kitchen scissors
+注連;標;七五三	しめ		0	0	rope used to cordon off consecrated areas or as a talisman against evil
+妙なる	たえなる		0	0	exquisite (e.g. melody); melodious; delicate; enchanting
+未だき;未き;夙	まだき		0	1	a very short while ago; very early (e.g. in the morning)
+明王;妙王	みょうおう		0	0	Wisdom King; Vidyaraja
+継姉	ままねえ		0	0	step-sister (elder); stepsister
+謙辞	けんじ		0	0	modest word; humble language
+料飲店	りょういんてん		0	0	bar and restaurant; cafe and restaurant
+香煎	こうせん		0	0	roasted barley flour|parched flour with various ingredients added and drunk in hot water
+妙諦	みょうてい;みょうたい		0	0	amazing truth; cardinal principle; key (to understanding)
+妙音	みょうおん		0	0	exquisite voice; exquisite music
+料理評論家	りょうりひょうろんか		0	0	food critic
+写り込み	うつりこみ		0	0	ghost image; unexpected appearance of something unwanted in a photograph, etc.
+焙焼	ばいしょう		0	0	roasting (in metallurgy, etc.); calcination; torrefaction
+継戦	けいせん		0	0	continuation of war
+香り米	かおりまい		0	0	aromatic rice; fragrant rice
+鄙振り;夷曲;夷振り	ひなぶり		0	0	appearing rustic|ancient song played at the court|comical tanka
+沙弥十戒	しゃみじっかい		0	0	the 10 precepts
+導;標	しるべ		0	0	guidance; guide
+料理学校	りょうりがっこう		0	0	cookery school; cooking school; culinary school; culinary academy
+紙パック	かみパック		0	0	drink box; carton (milk, juice, etc.); paper bag (for vacuum cleaners)
+香港ドル	ホンコンドル		0	0	Hong Kong dollar
+妙を得る	みょうをえる	1	0	0	to be skillful (skilful); to be clever
+写実性	しゃじつせい		0	0	realism; reality
+標準レンズ	ひょうじゅんレンズ		0	0	normal lens (photography); standard lens
+写真展	しゃしんてん		0	0	photo exhibition; exhibition of photographs; photograph exhibition; photographic exhibition
+継続協議	けいぞくきょうぎ		0	0	continued consultation; continuous conference
+香	か		0	0	smell (esp. a good smell); fragrance; scent; aroma
+写真愛好家	しゃしんあいこうか		0	0	shutter bug; photography enthusiast; keen (amateur) photographer
+謙譲語Ｉ;謙譲語１	けんじょうごいち		0	0	humble language in which the listener (or a third party) is the indirect object of an action (or the recipient of an object, etc.)
+謙譲語ＩＩ;謙譲語２	けんじょうごに		0	0	humble language in which an action or object is not directed toward the listener (or a third party); humble language used as a courtesy
+写真入り	しゃしんいり		0	0	illustrated (with photographs)
+写真コンテスト	しゃしんコンテスト		0	0	photography contest; photography competition
+標準和名	ひょうじゅんわめい		0	0	standard Japanese name
+料理酒	りょうりしゅ		0	0	cooking sake
+香匙	こうすくい;きょうじ;こうさじ		0	0	incense scoop
+香盆	こうぼん		0	0	incense tray
+香箸	こうばし;きょうじ		0	0	incense chopsticks
+香道具	こうどうぐ		0	0	incense set (e.g. burner, tray, tongs, etc.)
+香櫨園川雲雀貝	こうろえんかわひばりがい;コウロエンカワヒバリガイ		0	1	Xenostrobus securis (species of saltwater mussel)
+這い下りる	はいおりる	1	0	0	to climb down; to crawl down
+這いよる;這い寄る	はいよる	5	0	0	to crawl towards; to creep up to
+這い込む	はいこむ	5	0	0	to crawl into; to work oneself into
+炙り料理;あぶり料理	あぶりりょうり		0	0	cooking meat, fish, etc. over flames
+焙炉	ほいろ		0	0	drier; toaster
+香壇	こうだん		0	0	incense altar
+蒙古野馬	もうこのうま;モウコノウマ		0	1	Przewalski's horse (Equus ferus przewalskii); Dzungarian horse
+蒙古族	もうこぞく		0	0	Mongolian people
+涙堂	るいどう		0	0	eye bags; periorbital puffiness
+涙袋	なみだぶくろ		0	0	eye bags; periorbital puffiness
+標準光源	ひょうじゅんこうげん		0	0	standard candle; standard light source
+蒙古ガゼル	もうこガゼル;モウコガゼル		0	1	Mongolian gazelle (Procapra gutturosa); zeren
+砂石;沙石	させき;しゃせき		0	0	sand and stone; pebble
+紙皿	かみざら		0	0	paper plate; paper tray
+香水	こうずい		0	0	scented water used for purification; water offering to Buddha
+鄙懐;卑懐	ひかい		0	0	one's own thought; one's own idea
+鄙諺;卑諺	ひげん		0	0	vulgar proverb; popular saying
+渙散	かんさん		0	0	lysis|to lyse
+涙型;涙形	なみだがた		0	0	teardrop-shaped
+涙顔	なみだがお		0	0	tearful face; tear-stained face
+涙茸	なみだたけ;ナミダタケ		0	1	Serpula lacrymans (species of dry rot fungus)
+涙液	るいえき		0	0	lacrimal fluid; tears
+涙を誘う	なみだをさそう	5	0	0	to move to tears; to draw tears; to evoke tears
+紙っぺら	かみっぺら		0	0	piece of paper; paper scrap; paper strip
+写し取る	うつしとる	5	0	0	to make a copy; to transcribe; to reproduce; to trace
+標示板	ひょうじばん		0	0	sign (e.g. roadside, in park, etc.)
+入り切る;入りきる;這入り切る;這入りきる	はいりきる	5	0	0	to fit in
+継ぎ足し;継足し	つぎたし		0	0	addition; extension; elongation
+這い登る;這い上る	はいのぼる	5	0	0	to clamber; to climb with hands and feet; to crawl up; to creep up
+隙も与えず	すきもあたえず		0	0	before one could; in no time at all; without a gap
+紙	し		0	0	newspaper
+沙汰の外	さたのほか		0	0	absurd; unreasonable; out of the question; preposterous
+香袋;香嚢	こうぶくろ=香袋;こうのう		0	0	perfume pouch; incense bag|metallic scent ball (hung inside house, vehicle, etc.)
+涙混じり;涙まじり;涙交じり	なみだまじり		0	0	(doing something) in tears
+騙くらかす	だまくらかす	5	0	1	to trick; to cheat; to deceive
+写真メール	しゃしんメール		0	0	photo email (sent from mobile phone)
+隙あり;隙アリ	すきあり=隙あり;すきアリ=隙アリ;スキあり		0	0	chink in the armor (armour)
+料理通	りょうりつう		0	0	gourmet; gastronome
+紙コップ	かみコップ		0	0	paper cup
+雛蝙蝠;鄙蝙蝠	ひなこうもり;ヒナコウモリ		0	1	vesper bat (Vespertilionidae spp., esp. the Asian particolored bat, Vespertilio sinensis); evening bat; common bat
+継ぎ目なし鋼管;継目無し鋼管	つぎめなしこうかん		0	0	seamless steel pipe
+写仏;写佛	しゃぶつ		0	0	tracing a picture of a Buddhist image
+写真地図	しゃしんちず		0	0	photomap; photographic map
+紙土	かみつち		0	0	paper clay
+香盤	こうばん		0	0	incense tray; incense burner|programme (theater)|seating arrangement (in a theater)
+挙筋	きょきん		0	0	levator; levator muscle
+挙証責任	きょしょうせきにん		0	0	burden of proof
+候補化合物	こうほかごうぶつ		0	0	(pharmaceutical) candidate compound
+標本分散	ひょうほんぶんさん		0	0	sample variance
+標識再捕法	ひょうしきさいほほう		0	0	mark-and-recapture method
+這杜松	はいねず;ハイネズ		0	1	shore juniper (Juniperus conferta)
+料理下手;料理ベタ	りょうりべた=料理下手;りょうりベタ=料理ベタ		0	0	no good at cooking
+娑羅樹;沙羅樹	さらじゅ;しゃらじゅ		0	0	Japanese stewartia (Stewartia pseudocamellia)|sal (tree) (Shorea robusta); saul
+紙鍋	かみなべ		0	0	paper hotpot; hot pot dish cooked half-wrapped in paper
+写真撮影	しゃしんさつえい		3	0	photography; taking photographs
+香りがする	かおりがする	s	0	0	to smell; to smell of; to have a smell
+紙管	しかん		0	0	paper tube; cardboard tube
+紙筒	かみづつ;かみつつ		0	0	paper tube; cardboard tube
+鄙びた	ひなびた		0	1	rustic; rural; countrified
+写真花嫁	しゃしんはなよめ		0	0	picture bride
+継続戦争	けいぞくせんそう		0	0	The Continuation War (between Finland and the Soviet Union 1941-1944)
+涙滴状	るいてきじょう		0	0	teardrop shaped
+挙措を失う	きょそをうしなう	5	0	0	to lose one's composure; to lose one's temper
+みぞれ和え;霙和え	みぞれあえ		0	0	seasoning of grated daikon with soy and vinegar, usu. for fish or vegetables
+這裏	しゃり		0	0	inside this; within
+皿鉢;沙鉢;砂鉢	さわち;さはち;すなばち=砂鉢		0	0	platter; serving plate|flower arrangement in a shallow vase, using sand
+写字室	しゃじしつ		0	0	scriptorium
+料理番組	りょうりばんぐみ		0	0	cooking program; cookery show
+写真植字機	しゃしんしょくじき		0	0	phototypesetter; phototypesetting machine
+香港人;ホンコン人	ほんこんじん=香港人;ホンコンじん=ホンコン人		0	0	Hong Konger; person from Hong Kong
+標準規格	ひょうじゅんきかく		0	0	standard; standard specification
+写真測量法	しゃしんそくりょうほう		0	0	photogrammetry
+紙切りナイフ	かみきりナイフ		0	0	paper cutter; paper knife
+写真乳剤	しゃしんにゅうざい		0	0	photographic emulsion
+写真乾板	しゃしんかんぱん		0	0	dry plate (photography)
+紙製	かみせい;しせい		0	0	made from paper
+写真共有	しゃしんきょうゆう		0	0	photo-sharing (e.g. app, website, service, etc.); photograph sharing
+鐙革;あぶみ革	あぶみがわ		0	0	stirrup straps; stirrup leather
+香害	こうがい		0	0	upsetting others with one's odour (strong perfume, etc.)
+挙手の礼	きょしゅのれい		0	0	hand salute; military salute
+料理研究家	りょうりけんきゅうか		0	0	cooking expert; culinary researcher
+香料貿易	こうりょうぼうえき		0	0	spice trade
+料理レシピ	りょうりレシピ		0	0	recipe (cooking)
+紙牌	しはい		0	0	paper card; paper note
+涙を浮かべる;涙をうかべる	なみだをうかべる	1	0	0	to have tears in one's eyes; to be close to crying
+涙が出る	なみだがでる	1	0	0	to shed tears; to (begin to) cry
+沙汰止み	さたやみ		0	0	cancellation; abandonment
+標準世帯	ひょうじゅんせたい		0	0	standard family unit; family of two adults and two children
+這っても黒豆	はってもくろまめ		0	0	insisting one is right even after one has been proven wrong
+写真用紙	しゃしんようし		0	0	photographic paper; photo paper
+料理旅館	りょうりりょかん		0	0	traditional inn priding itself on its cuisine; Japanese-style restaurant with an attached inn
+料理温泉	りょうりおんせん		0	0	hot spring inn (onsen ryokan) priding itself on its cuisine
+標的型攻撃	ひょうてきがたこうげき		0	0	targeted attack
+紙の辞書	かみのじしょ		0	0	paper dictionary; printed dictionary
+料金箱	りょうきんばこ		0	0	fare box (in a bus, etc.)
+標柱	ひょうちゅう		0	0	marker; signpost; guide pole|levelling pole (surveying)
+料理上手	りょうりじょうず		0	0	being good at cooking; good cook
+継柱;継ぎ柱	けいちゅう=継柱;つぎばしら		0	0	spliced pole (building, electrical)
+写真記憶	しゃしんきおく		0	0	photographic memory
+継統	けいとう		0	0	accession to the throne
+継続費	けいぞくひ		0	0	continuing expenditure
+香子	きょうす		0	0	lance
+宙吊り議会;宙づり議会	ちゅうづりぎかい		0	0	hung parliament
+標的殺害	ひょうてきさつがい		0	0	targeted killing
+紙店	かみてん;かみみせ;かみだな		0	0	paper store; paper merchant; paper seller; paper maker
+挙	きょ		0	0	action; behavior; behaviour; move
+紙版	かみばん		0	0	paper edition; print edition; printed edition
+挙例	きょれい		0	0	giving an example; illustration
+料る;料理る	りょうる	5	0	0	to cook (food)
+隙を突く	すきをつく	5	0	0	to take advantage of one's carelessness; to perform a surprise attack
+香札	こうふだ		0	0	tiles used in incense-guessing games
+紙加工	かみかこう		0	0	paper converting
+香川	かがわ		0	0	Kagawa (prefecture)
+備中	びっちゅう		0	0	Bitchū (former province located in the west of present-day Okayama Prefecture)
+備前	びぜん		0	0	Bizen (former province located in the southeast of present-day Okayama Prefecture)
+備後	びんご		0	0	Bingo (former province located in the east of present-day Hiroshima Prefecture)
+隙間なく;すき間なく;透き間なく	すきまなく		0	0	closely; compactly; leaving no space
+九時五時;９時５時	くじごじ		0	0	nine-to-five (working hours); nine to five
+９時;九時	くじ		0	0	nine o'clock
+備州	びしゅう		0	0	Bishū (the three former provinces of Bizen, Bitchū and Bingo)
+蒙古人	もうこじん		0	0	Mongol; Mongolian
+写婚	しゃこん		0	0	staged wedding photographs; photo-only wedding; having wedding photography taken without holding an actual wedding|picture marriage; mail-order marriage
+砂子;沙子	すなご		1	0	gold dust; silver dust|sand; grit
+紙業	しぎょう		0	0	paper industry
+紙本	しほん		0	0	work on paper; text, image or calligraphy on paper
+紙クーポン	かみクーポン		0	0	paper coupon; paper voucher
+標準装備	ひょうじゅんそうび		0	0	standard equipment; standard feature
+標準英語	ひょうじゅんえいご		0	0	standard English
+騙かす	だまかす	5	0	1	to trick; to cheat; to deceive
+香箱座り	こうばこずわり		0	0	sitting with paws and tail tucked underneath the body (of a cat)
+継ぎ足	つぎあし		0	0	extension leg (apparatus, etc.)|tsugi-ashi; moving the back foot closer to the front foot and following with a big step
+紙マッチ	かみマッチ		0	0	matchbook; book of matches
+涙活	るいかつ		0	0	therapeutic crying for stress relief; having a good cry

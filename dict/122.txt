@@ -1,0 +1,2534 @@
+出来るようになる	できるようになる	5	0	1	to become possible; to become able to (do)
+	ペコペコ;ぺこぺこ		5	0	very hungry; starving; famished|fawning; bowing and scraping; being obsequious; being servile|giving in; being dented
+	ペチャパイ;ぺちゃぱい;ぺちゃパイ		0	0	flat-chested (girl, woman); having small breasts
+	ぺてん;ペテン		0	0	fraud; swindle
+ペテン師;ぺてん師	ペテンし=ペテン師;ぺてんし=ぺてん師		0	0	swindler; imposter; crook
+	ペラペラ;ぺらぺら		5	0	fluently (speaking a foreign language)|incessantly (speaking); glibly; garrulously; volubly|one after the other (flipping through pages)|thin (paper, cloth, etc.); flimsy; weak
+揺ら揺ら	ゆらゆら;ユラユラ		5	1	swaying; swinging; rocking; shaking
+空オケ	からオケ;カラオケ		5	1	karaoke
+基督	キリスト;クリスト		5	1	Christ
+キリスト教;基督教	キリストきょう		5	0	Christianity
+智利	チリ		3	1	Chile
+発条;撥条;弾機	ばね;ぜんまい=発条,撥条;はつじょう=発条,撥条;だんき=弾機;バネ		5	1	spring (e.g. coil, leaf); mainspring; power spring
+頁	ページ		5	1	page
+	ページアウト;ページ・アウト		0	0	page out
+	ページイン;ページ・イン		0	0	page in
+	ページェント		0	0	pageant
+	ページガール;ページ・ガール		0	0	page girl
+	ページボーイ;ページ・ボーイ		0	0	page boy
+	ページャ		0	0	pager
+	ページワン;ページ・ワン		0	0	page one (Japanese card game)
+	ページング		0	0	paging
+	ペース		5	0	pace
+	ペースト		0	0	paste (food, text, adhesive, etc.)
+	ペースメーカー;ペースメーカ		3	0	pacemaker|pacesetter
+	ペーソス		3	0	pathos
+ｐＨ	ペーハー;ピーエイチ;ピーエッチ;ペー・ハー;ピー・エイチ;ピー・エッチ		0	0	pH
+	ペーパー		3	0	paper
+	ペーパーカンパニー;ペーパー・カンパニー		0	0	bogus company; dummy corporation; shell company
+	ペーパークラフト		0	0	papercraft
+	ペーパークロマトグラフィー;ペーパー・クロマトグラフィー		0	0	paper chromatography
+	ペーパーテスト;ペーパー・テスト		0	0	written test
+	ペーパードライバー;ペーパードライバ;ペーパー・ドライバー;ペーパー・ドライバ		0	0	person who has a driving licence but little or no experience actually driving (license)
+	ペーパーバック		0	0	paperback
+	ペーパープラン;ペーパー・プラン		0	0	armchair plan; armchair theory; impractical plan
+	ペーパーホルダー;ペーパーホールダー;ペーパー・ホルダー;ペーパー・ホールダー		0	0	paper holder
+	ペーブメント		0	0	pavement; paved road (esp. stone-paved)
+	ペーブメントアーチスト;ペーブメント・アーチスト		0	0	pavement artist
+	ペール		3	0	pale|pail
+飛竜;白竜;剗竜;划竜	ペーロン		0	0	dragon boat (long 22-person canoe used for racing); races with such boats
+	ペア;ペヤ;ペアー		3	0	pair|pair-oared boat|pear
+	ペアオール		0	0	pair-oar
+	ペアオキュペーション;ペア・オキュペーション		0	0	pair occupation
+	ペアガラス;ペア・ガラス		0	0	double glazing
+	ペアスケーティング;ペア・スケーティング		0	0	pair skating
+	ペアリング;ペア・リング		3	0	couple's ring; set of rings worn by unmarried, unengaged couples|pairing
+	ペアレント		0	0	parent
+	ペアワイズ		0	0	pair-wise
+	ペイ		3	0	pay; salary|to pay (off); to be profitable|heroin
+	ペイデー		0	0	payday
+	ペイブリッジ;ペイ・ブリッジ		0	0	pay bridge
+	ペイメント		0	0	payment
+	ペイロードスペシャリスト;ペイロード・スペシャリスト		0	0	payload specialist
+	ペインクリニック		3	0	pain clinic
+	ペイント		3	0	paint
+	ペガサス;ペガスス;ペガソス;ペーガソス		0	0	Pegasus (star)|Pegasus (winged horse in Greek mythology)
+	ペキノロジー		0	0	Pekingology
+	ペシミスティック;ペシミスチック		3	0	pessimistic
+	ペシミスト		0	0	pessimist
+	ペシミズム		0	0	pessimism
+	ペスト		3	0	plague; black plague
+	ペダル		3	0	pedal
+	ペダンチズム		0	0	pedantism; pedanticism
+	ペダンチック		0	0	pedantic
+	ペダントリー		0	0	pedantry
+	ペチコート		0	0	petticoat
+	ペチコートガバメント;ペチコート・ガバメント		0	0	petticoat government
+	ペチュニア		0	0	petunia
+	ペッサリー		3	0	pessary; contraceptive diaphragm for vaginal use
+	ペッティング		0	0	heavy petting; sexual petting
+	ペット		3	0	pet|trumpet
+	ペットネーム;ペット・ネーム		0	0	pet name; nickname; name used to indicate affection, intimacy, informality, etc.
+	ペッパー		0	0	pepper
+	ペディキュア		0	0	pedicure
+	ペデスタル		0	0	pedestal
+	ペデストリアン		0	0	pedestrian
+	ペトリネット		0	0	Petri-net
+ペトリ皿	ペトリざら		0	0	Petri dish
+	ペトローリアム		3	0	petroleum
+	ペトロフード		0	0	petrofood; petroprotein; food produced using petroleum byproducts
+	ペドメーター		3	0	pedometer
+	ペナルティー;ペナルティ		3	0	penalty
+	ペナルティーエルア		0	0	penalty area
+	ペナルティーキック;ペナルティキック;ペナルティー・キック;ペナルティ・キック		0	0	penalty kick
+	ペナルティーゴール;ペナルティー・ゴール		0	0	penalty goal; PG
+	ペナルティーボックス;ペナルティー・ボックス		0	0	penalty box
+	ペナント		3	0	pennant
+	ペナントレース;ペナント・レース		0	0	regular-season game
+	ペニシリン		3	0	penicillin
+	ペニシリンアナフィラキシー		0	0	penicillin anaphylaxy
+	ペニシリンショック;ペニシリン・ショック		0	0	penicillin shock
+	ペニス		0	0	penis
+	ペパー		0	0	pepper
+	ペパーミント;ペパミント		0	0	peppermint
+	ペプシン		3	0	pepsin
+	ペプチド		0	0	peptide
+	ペプトン		0	0	peptone
+	ペリカン		3	0	pelican
+	ペリスコープ		0	0	periscope
+	ペリルポイント;ペリル・ポイント		0	0	peril point
+秘露	ペルー		3	1	Peru
+ペルシャ語;ペルシア語	ペルシャご=ペルシャ語;ペルシアご=ペルシア語		0	0	Persian (language); Farsi
+ペルシア人	ペルシアじん		0	0	Persian person
+	ペレストロイカ		0	0	perestroika (USSR reform movement)
+	ペレット		0	0	pellet
+	ペロペロ;ぺろぺろ		0	0	licking
+	ペン		5	0	pen
+	ペンキ		5	0	paint
+ペンキ塗り立て	ペンキぬりたて		0	0	wet paint
+	ペンギン		3	0	penguin
+	ペンクラブ;ペン・クラブ		3	0	PEN club; club for poets, play-wrights, essayists, editors, novelists
+	ペンション		3	0	pension (Western-style boardinghouse)
+	ペンシルストライプ;ペンシル・ストライプ		0	0	pencil stripe
+	ペンシルベニア;ペンシルバニア		3	0	Pennsylvania
+	ペンタゴン		3	0	pentagon
+	ペンタスロン		0	0	pentathlon
+	ペンタッチ		0	0	pen-touch
+	ペンダント		3	0	pendant
+	ペンチ		5	0	cutting pliers; lineman's pliers; combination pliers
+	ペンディング		0	0	pending
+	ペントハウス		0	0	penthouse
+	ペンネーム		3	0	pen-name
+	ペンパル;ペン・パル		0	0	pen pal
+	ペンフレンド		0	0	pen-friend
+	ペンホルダー;ペンホルダ		0	0	penholder; pen holder
+	ペンホルダーグリップ;ペンホルダー・グリップ		0	0	penholder grip
+ペン先	ペンさき		3	0	pen nibs
+違算;遺算	いさん		0	0	miscalculation
+遺愛	いあい		0	0	bequest; relic|cherished (by the deceased); treasured
+遺影	いえい		4	0	portrait of deceased person
+遺詠	いえい		0	0	posthumous song or poem
+遺家族	いかぞく		0	0	bereaved family
+遺戒;遺誡	いかい		0	0	one's last caution
+遺骸	いがい;ゆいがい		0	0	remains; corpse; body
+遺憾	いかん		7	0	regrettable; unsatisfactory; deplorable; lamentable
+遺業	いぎょう		0	0	work left uncompleted at death|work one accomplished during one's lifetime
+遺訓	いくん		1	0	teachings left by a deceased person; last instructions
+遺賢	いけん		0	0	able men left out of office
+遺言	ゆいごん;いごん;いげん		6	0	will; testament; last request
+遺言書	ゆいごんしょ;いごんしょ		0	0	will; testament
+遺言状	ゆいごんじょう		0	0	will; testament
+遺孤	いこ		0	0	orphan
+遺功	いこう		0	0	works following the deceased
+遺構	いこう		4	0	(archaeological) remains; remnants (of ancient structures); ancient foundation
+遺稿	いこう		1	0	posthumous manuscripts
+遺香	いこう		0	0	lingering odor of giver (clothes, etc.) (odour)
+遺告	ゆいごう		0	0	will; testament
+遺骨	いこつ		5	0	cremated remains (esp. the bones); ashes|remains (of war dead)
+遺恨	いこん		1	0	grudge; ill will; enmity
+遺財	いざい		0	0	bequest; inheritance
+遺作	いさく		4	0	posthumous works
+遺産	いさん		7	0	inheritance; bequest; legacy; heritage
+遺産相続	いさんそうぞく		0	0	inheritance; succession to property
+遺志	いし		4	0	wishes of a deceased person; dying wish
+遺事	いじ		0	0	reminiscences; memories
+遺児	いじ		4	0	orphan; child left by the deceased|abandoned child
+遺失	いしつ		1	0	loss
+遺失物	いしつぶつ		5	0	lost article; lost property
+遺書	いしょ		4	0	note left by a dead person; suicide note; testamentary letter; will|posthumous work
+遺臣	いしん		0	0	surviving retainer
+遺制	いせい		0	0	institutions bequeathed from the past
+遺精	いせい		0	0	nocturnal emissions (of semen); oneirogmus
+遺跡;遺蹟	いせき		7	0	historic ruins (remains, relics); archeological site
+遺草	いそう		0	0	posthumous works
+遺贈	いぞう		0	0	bequest; legacy
+遺族	いぞく		5	0	bereaved family; surviving family; family of the deceased
+遺体	いたい		7	0	corpse; remains
+遺脱	いだつ		0	0	omission
+遺著	いちょ		0	0	posthumous work
+遺伝	いでん		7	0	heredity; (genetic) inheritance
+遺伝暗号	いでんあんごう		0	0	genetic code
+遺伝因子組替え	いでんいんしくみかえ		0	0	recombinant gene splicing
+遺伝学	いでんがく		1	0	genetics; study of heredity
+遺伝子	いでんし		5	0	gene|genetic
+遺伝子工学	いでんしこうがく		1	0	genetic engineering
+遺伝情報	いでんじょうほう		0	0	genetic information
+遺伝性	いでんせい		0	0	inheritable character; inheritable; hereditary; inherited
+遺伝地図	いでんちず		0	0	genetic map
+遺伝病	いでんびょう		1	0	hereditary (genetic) disease
+遺伝法	いでんほう		0	0	laws of heredity
+遺徳	いとく		0	0	benefit from ancestors' virtue
+遺髪	いはつ		0	0	hair of the deceased
+遺品	いひん		4	0	things left (to one) by the deceased; inherited item; estate; memento|lost item; lost property
+遺風	いふう		0	0	hereditary custom; surviving tradition|teachings passed down from previous generations
+遺物	いぶつ		4	0	relic; remains; memento
+遺文	いぶん		0	0	literary remains
+遺芳	いほう		0	0	memory or autograph of deceased
+遺命	いめい		0	0	will; dying instructions
+遺留	いりゅう		1	0	bequest
+遺留品	いりゅうひん		1	0	lost articles
+遺漏	いろう		0	0	omission
+遺漏なく	いろうなく		0	0	complete; without omission
+遺址	いし		0	0	(historic) ruins
+押す;圧す;捺す	おす	5	7	0	to push; to press|to apply pressure from above; to press down|to stamp (i.e. a passport); to apply a seal|to affix (e.g. gold leaf)|to press (someone for something); to urge; to compel; to influence
+旺盛	おうせい		4	0	lively; vigorous; energetic; healthy|full of (energy, appetite, curiosity, etc.); brimming with
+河豚;鰒;鮐;魨;鯸;鯺	ふぐ;ふく=河豚;ふくべ=河豚;かとん=河豚;フグ		0	1	puffer fish; blow fish; fugu; globefish
+開ける;空ける;明ける	あける	1	5	0	to open (a door, etc.); to unwrap (e.g. parcel, package); to unlock|to open (for business, etc.)|to empty; to remove; to make space; to make room|to move out; to clear out|to be away from (e.g. one's house); to leave (temporarily)
+乾風;空風;から風	からかぜ		0	0	dry wind
+棺桶;棺おけ	かんおけ		0	0	coffin; casket
+基音	きおん		0	0	fundamental tone; fundamental note
+基幹	きかん		4	0	mainstay; nucleus; key
+基金	ききん		5	0	fund; foundation
+基軸通貨	きじくつうか		1	0	key currency
+基数の補数	きすうのほすう		0	0	radix complement
+基石	きせき		0	0	cornerstone; foundation stone
+基礎	きそ		7	0	foundation; basis
+基礎研究	きそけんきゅう		0	0	basic research
+基礎工事	きそこうじ		0	0	foundation works
+基礎試験	きそしけん		0	0	preclinical study; basic study
+基礎知識	きそちしき		0	0	fundamental knowledge
+基地	きち		7	0	base (military, expedition, etc.)
+基地閉鎖	きちへいさ		0	0	(military) base closing
+基調	きちょう		5	0	basic tone; underlying tone; basic theme; basis|trend|keynote
+基底	きてい		1	0	base; ground|basis
+基点	きてん		1	0	datum point; cardinal point; reference point; origin
+基板	きばん		1	0	substrate; (computer) circuit board
+基盤	きばん		7	0	foundation; basis; base; footing|bedrock|substrate (circuit board)
+基部	きぶ		1	0	base; foundation
+基本	きほん		7	0	basics; fundamentals; basis; foundation
+基本コンセプト	きほんコンセプト		0	0	basic concept
+基本概念	きほんがいねん		0	0	basic overview; basic concept
+基本原理	きほんげんり		0	0	fundamental idea; basic concept
+基本合意	きほんごうい		0	0	basic agreement
+基本周波数	きほんしゅうはすう		0	0	fundamental frequency
+基本条件	きほんじょうけん		0	0	basic conditions
+基本的	きほんてき		5	0	fundamental; basic
+基本的に	きほんてきに		0	0	basically; fundamentally
+気違い;気狂い;基地外;既知外	きちがい;キチガイ		5	1	madness; madman|enthusiast; freak; junkie
+基準化;規準化	きじゅんか		0	0	normalization; normalisation
+起因;基因	きいん		4	0	cause; origin
+糾弾;糺弾	きゅうだん		1	0	censure; denunciation; (verbal) attack; blaming
+糾明;糺明	きゅうめい		0	0	searching examination; establishing the facts through thorough examination
+糾問;糺問	きゅうもん		0	0	inquiry; enquiry
+空しく;虚しく	むなしく		0	0	in vain; to no purpose; fruitlessly
+空	から		7	0	emptiness; vacuum; blank
+空;虚	そら		5	0	sky; the air; the heavens|weather|far-off place; distant place|state of mind; feeling|(from) memory; (by) heart
+空き缶;空缶;あき缶	あきかん		4	0	empty can
+空き巣狙い;空き巣ねらい;空巣狙い	あきすねらい		0	0	burglary (of an empty house); burglar (who targets empty houses); sneak thief; prowler
+空き地;あき地;明き地;空地	あきち		6	0	vacant land; unoccupied ground; empty lot
+空き部屋;空部屋	あきべや		0	0	available room (hotel); vacancy; room to let
+虚しい;空しい	むなしい	i	5	0	empty; void; vacant|vain; fruitless; futile; ineffective|lifeless
+空っぽ	からっぽ		6	0	empty; vacant; hollow
+空で	そらで		0	0	off the top of one's head; from thin air|from memory
+空に帰する	くうにきする	s	0	0	to come to naught; to come to nought
+空位	くうい		1	0	vacant post; vacancy|post in name only
+空域管理	くういきかんり		0	0	airspace management
+空桶	からおけ		0	0	karaoke
+空間	くうかん		7	0	space; room; airspace
+空間軸	くうかんじく		0	0	spatial axis
+空気	くうき		7	0	air; atmosphere|mood; situation|someone with no presence; someone who doesn't stand out at all
+空気孔	くうきこう		0	0	air pocket; air hole
+空気調整	くうきちょうせい		0	0	air conditioning
+空虚	くうきょ		6	0	emptiness; hollowness; vacancy; void|inanity; pointlessness; meaninglessness
+空恐ろしい;そら恐ろしい	そらおそろしい	i	0	0	having vague fears; feeling alarmed; feeling gloomy (about the future); feeling apprehension
+空軍	くうぐん		7	0	air force
+空軍基地	くうぐんきち		0	0	air (force) base
+空軍連絡将校	くうぐんれんらくしょうこう		0	0	air liaison officer
+空隙	くうげき		0	0	vacant space; aperture; gap; opening
+空言;虚言	そらごと;くうげん=空言;むなこと		0	0	falsehood; lie
+空港	くうこう		7	0	airport
+空行	くうぎょう		0	0	blank line
+空撮	くうさつ		0	0	aerial photography
+空似;そら似	そらに		0	0	accidental resemblance
+空車	くうしゃ;からぐるま		6	0	empty conveyance; empty taxi; free taxi|having spaces available (of a parking lot)
+空手;唐手	からて		6	0	karate|empty handed
+空手家	からてか		0	0	karate practitioner
+空手形	からてがた;くうてがた		0	0	bad (fictitious) bill; empty promise
+空襲	くうしゅう		5	0	air-raid
+空集合	くうしゅうごう		0	0	empty set
+空所;空処	くうしょ		0	0	blank; empty space; gap
+空色	そらいろ		0	0	sky-blue
+空席	くうせき		5	0	empty seat; unoccupied seat|vacancy; vacant post
+空前	くうぜん		4	0	unprecedented; record-breaking
+空前絶後	くうぜんぜつご		0	0	(so marvelous or horrible that it may be) the first and probably the last
+空疎	くうそ		1	0	empty (e.g. argument); insubstantial; hollow; fruitless
+空想	くうそう		6	0	daydream; fantasy; fancy; vision
+空想科学小説	くうそうかがくしょうせつ		0	0	science fiction; sci-fi; fantasy fiction
+空相場	くうそうば		0	0	speculation; fictitious transaction
+空対空	くうたいくう		0	0	air-to-air
+空対地	くうたいち		0	0	air-to-surface
+空対地ミサイル	くうたいちミサイル		0	0	air-to-surface missile; ASM
+空中	くうちゅう		7	0	sky; air; mid-air
+空中機動	くうちゅうきどう		0	0	air mobile
+空中戦	くうちゅうせん		0	0	air battle; dog fight
+空中投下	くうちゅうとうか		0	0	airdrop; air drop
+空中浮遊	くうちゅうふゆう		0	0	levitation; floating on air|airborne (e.g. bacteria); aero-
+空中浮揚	くうちゅうふよう		0	0	levitation
+空中楼閣	くうちゅうろうかく		0	0	castle in the air
+空調	くうちょう		4	0	air conditioning
+空挺	くうてい		0	0	airborne
+空挺降下地域	くうていこうかちいき		0	0	drop zone
+空挺隊	くうていたい		0	0	paratroops
+空挺隊員	くうていたいいん		0	0	paratroopers
+空挺部隊	くうていぶたい		0	0	airborne troops
+空転	くうてん		4	0	racing (an engine); idling (an engine)|going in circles (esp. argument, discussion, etc.); spinning one's wheels
+空洞	くうどう		5	0	cave; hollow; cavity|hollow
+空洞化	くうどうか		0	0	making hollow; making meaningless|deindustrialization; deindustrialisation
+空白	くうはく		7	0	blank space (in documents)|vacuum; blank; void
+空漠	くうばく		0	0	vast; boundless|vague
+空費	くうひ		1	0	waste; wastefulness
+空飛ぶ	そらとぶ	5	0	0	to fly in the sky
+空飛ぶ円盤	そらとぶえんばん		0	0	flying saucer
+空腹	くうふく		6	0	empty stomach; hunger
+空腹時	くうふくじ		0	0	fasting
+空母	くうぼ		5	0	aircraft carrier
+空包	くうほう		0	0	blank ammunition; blank cartridge
+空名	くうめい		0	0	empty name; false reputation
+空模様	そらもよう		1	0	look of the sky; weather
+空輸	くうゆ		4	0	air transport; air lift; airlift
+空頼み	そらだのみ		0	0	vain hope
+空欄	くうらん		1	0	blank column; blank space
+空理	くうり		0	0	abstract or impracticable theory
+空陸	くうりく		1	0	land and air; land and air forces
+空涙;そら涙	そらなみだ		0	0	crocodile tears
+空冷	くうれい		1	0	air cooling
+空冷式	くうれいしき		0	0	air-cooled
+空路	くうろ		4	0	air route; air lane|by air; by plane
+空論	くうろん		1	0	abstract or impracticable theory
+決して	けっして;けして		7	0	(not) ever; (not) by any means; (not) in the least; (not) in any way
+決する	けっする	s	4	0	to decide; to determine
+決まりきった;極り切った;決まり切った;決り切った	きまりきった		0	0	fixed; obvious; commonplace
+きまり悪い;決まり悪い;決り悪い;極まり悪い	きまりわるい	i	0	0	feeling awkward; being ashamed; being bashful
+決まり文句;決り文句;きまり文句	きまりもんく		1	0	cliche; platitude; formula; set phrase
+決める;極める	きめる	1	6	0	to decide; to choose; to determine; to make up one's mind|to clinch (a victory); to decide (the outcome of a match)|to persist in doing; to go through with|to always do; to have made a habit of|to take for granted; to assume
+決め込む;決込む;極め込む;決めこむ	きめこむ	5	1	0	to take for granted; to assume|to pretend (to be); to act as if one were ...; to fancy oneself as being|to do intentionally; to persist in doing
+決め手;極め手	きめて		5	0	decider; person who decides|deciding factor; clincher; trump card; winning move
+決め付ける;決めつける	きめつける	1	6	0	to fix upon (one-sidedly); to (ignore somebody's position and) arbitrarily decide something is the case|to scold; to take (a person) to task
+決意	けつい		7	0	decision; determination; resolution
+決壊;決潰	けっかい		1	0	burst (e.g. dam, embankment, levee); breach; collapse; washout
+決議	けつぎ		7	0	resolution; vote; decision
+決行	けっこう		1	0	doing (with resolve); carrying out (e.g. a plan)
+決済	けっさい		5	0	settlement; payment of account
+決済手段	けっさいしゅだん		0	0	method of payment
+決裁	けっさい		4	0	sanction; approval
+決算	けっさん		7	0	settlement of accounts; closing accounts; financial results; reporting (of accounts)
+決死	けっし		1	0	preparedness for death; do-or-die spirit
+決死隊	けっしたい		0	0	suicide corps
+決勝	けっしょう		7	0	decision of a contest; finals (in sports)
+決勝戦	けっしょうせん		3	0	championship game; finals (of a tournament); deciding round
+決心	けっしん		6	0	determination; resolution
+決戦	けっせん		5	0	decisive battle; deciding match; play-off
+決然	けつぜん		1	0	decisive; resolute; determined
+決断	けつだん		7	0	decision; determination
+決定	けってい		7	0	decision; determination
+決定権	けっていけん		0	0	right to decide; having say (in a decision)
+決定的	けっていてき		5	0	definite; final; decisive; conclusive
+決闘	けっとう		1	0	duel; shoot-out
+決別;訣別	けつべつ		4	0	separation; farewell; parting
+決裂	けつれつ		5	0	breakdown; rupture
+剣呑;険難;険呑	けんのん		0	0	risky; dangerous; insecure
+硬い;固い;堅い;緊い	かたい	i	6	0	hard; solid; tough|stiff; tight; wooden; unpolished (e.g. writing)|strong; firm (not viscous or easily moved)|safe; steady; honest; steadfast|obstinate; stubborn
+堅苦しい;固苦しい	かたくるしい;かたぐるしい	i	1	0	formal; strict; ceremonious; stiff
+建てる	たてる	1	5	0	to build; to construct
+建て回す	たてまわす	5	0	0	to build around
+建て増す	たてます	5	0	0	to extend (building); to build on
+建議	けんぎ		4	0	proposition; motion; proposal; suggestion
+建具	たてぐ		1	0	fittings that open and close (doors, windows, shoji, fusuma, etc.); fixtures
+建国	けんこく		5	0	founding of a nation
+建国記念の日	けんこくきねんのひ		0	0	National Foundation Day (national holiday; February 11)
+建材	けんざい		4	0	building material
+建策	けんさく		0	0	making a plan; recommendation; suggestion
+建設	けんせつ		7	0	construction; establishment
+建設会社	けんせつがいしゃ		0	0	construction company
+建設者	けんせつしゃ		0	0	architect
+建設大臣	けんせつだいじん		0	0	Minister of Construction
+建設的	けんせつてき		4	0	constructive
+建設的関係	けんせつてきかんけい		0	0	constructive relationship
+建造	けんぞう		4	0	building; construction
+建造物	けんぞうぶつ		5	0	structure; building
+建築	けんちく		7	0	construction; architecture (of buildings)
+建築家	けんちくか		3	0	architect
+建白	けんぱく		0	0	petition; memorial
+建碑	けんぴ		0	0	erection of a monument
+建物	たてもの		7	0	building
+建立	こんりゅう;けんりつ		4	0	(act of) building (temple, monument, etc.); erection
+険しい;嶮しい	けわしい	i	6	0	precipitous; rugged; inaccessible; impregnable|grim; severe; stern
+険しい顔つき	けわしいかおつき		0	0	grim look
+険悪	けんあく		6	0	dangerous; perilous; threatening; stormy|stern (expression); hostile (attitude); sharp; harsh
+険阻;嶮岨	けんそ		0	0	precipice; steep (e.g. mountain pass)
+険相	けんそう		0	0	forbidding look; uncanny look
+険路;嶮路	けんろ		0	0	steep path
+元;本;素;基	もと		7	0	origin; source|base; basis; foundation; root|cause|ingredient; material|(somebody's) side; (somebody's) location
+元より;固より;素より	もとより		5	1	from the beginning; from the first; all along; originally|of course
+諺	ことわざ		5	1	proverb; saying; aphorism; maxim
+固まる	かたまる	5	6	0	to harden; to solidify|to become firm; to become certain|to gather (together); to assemble; to huddle together
+固め	かため		5	0	hardening; fortifying|pledge; vow|defense; defence; guarding
+固める;堅める	かためる	1	7	0	to harden; to freeze; to strengthen; to solidify|to put together; to collect; to gather; to consolidate|to make secure; to stabilize; to settle down; to strengthen (belief, resolution, etc.)|to fortify; to reinforce; to support|to wear for a specific purpose (armor, coat, etc.)
+固化	こか		1	0	solidification
+固形;固型	こけい		6	0	solid (body)
+固持	こじ		0	0	adherence (to one's beliefs) (positive nuance); persistence; sticking to one's guns; standing one's ground
+固辞	こじ		1	0	firm refusal
+固守	こしゅ		0	0	clinging
+固唾を飲む;固唾を呑む;固唾をのむ	かたずをのむ	5	0	0	to hold one's breath (in fear, anxiety, etc.)
+固体	こたい		6	0	solid (body); solid matter; solid-state
+固定	こてい		7	0	fixing (in place); being fixed (in place); securing; anchoring|fixing (e.g. salary, capital); keeping the same|fixation (histology)|user name (on an online forum like 2ch where the majority of users post anonymously)|user of an online handle (instead of posting anonymously)
+固定観念	こていかんねん		1	0	fixed idea; idée fixe; stereotype; prejudice
+固定給	こていきゅう		0	0	regular pay; fixed salary
+固定子	こていし		0	0	stator (elec.)
+固定資産	こていしさん		5	0	fixed assets
+固定長	こていちょう		0	0	fixed length (e.g. block)
+固定長ブロック	こていちょうブロック		0	0	fixed length block
+固定負債	こていふさい		0	0	fixed liabilities
+固有	こゆう		7	0	characteristic; traditional; peculiar; inherent
+固有値	こゆうち		0	0	eigenvalue
+固有名詞	こゆうめいし		1	0	proper noun
+固陋	ころう		0	0	stubbornly sticking to old ways; dislike of new things; narrow-mindedness
+刷本;刷り本;摺り本	すりほん		0	0	unbound book (damp from the press); printed sheets
+刷る;摺る	する	5	6	0	to print|to color or pattern fabric using a wooden mold
+すり替える;摩り替える;擦り替える;掏り替える;掏替える;摺り替える	すりかえる	1	0	0	to switch (secretly); to substitute; to sidestep (an issue)
+擦り付ける;擦りつける;すり付ける;摩り付ける;摺り付ける;摩りつける;擦付ける	なすりつける=擦り付ける,擦りつける;すりつける;こすりつける=擦り付ける,擦りつける	1	0	1	to rub on; to rub against; to wipe on; to nuzzle against (e.g. dog nosing a person)|to lay the blame on|to strike (a match)
+残る;遺る	のこる	5	6	0	to remain; to be left
+寺	てら		7	0	temple (Buddhist)
+寺院	じいん		7	0	Buddhist temple|religious building; church; cathedral; mosque
+勺;夕	しゃく;せき=勺		0	0	shaku; traditional unit of volume, approx. 18 ml|shaku; traditional unit of area, approx. 0.033 meters square
+出かわり	でかわり		0	0	periodical relief or replacement of workers
+出くわす;出会す;出喰わす	でくわす	5	1	0	to happen to meet; to come across
+出しにする	だしにする	s	0	0	to use (as a tool) for one's own advantage; to use as a pretext; to use as an excuse
+出しに使う	だしにつかう	5	0	0	to use as a pretext; to use as an excuse for doing something
+出し違う	だしちがう	5	0	0	to miss sending; to miss delivering
+出し殻	だしがら		0	0	grounds (of tea and coffee)
+出し合う	だしあう	5	1	0	to contribute jointly
+出し手	だして		0	0	one who furnishes the money
+だし汁;出し汁	だしじる		0	0	broth; stock; sauce
+出し渋る	だししぶる	5	0	0	to grudge; to be stingy; to be unwilling to pay
+出し惜しみ	だしおしみ		0	0	being reluctant to give out (pay, provide, etc.); giving out grudgingly
+出し惜しむ	だしおしむ	5	0	0	to grudge; to begrudge; to be stingy; to be unwilling to pay
+出し前	だしまえ		0	0	one's share (in the expenses)
+出し遅れ	だしおくれ		0	0	belated
+出し入れ	だしいれ		1	0	deposit and withdraw; taking in and out
+出し抜く	だしぬく	5	0	0	to outwit; to outmanoeuvre; to steal a march on; to get the jump on
+出し抜け;出しぬけ	だしぬけ		0	0	all of a sudden; unexpected; abrupt; sudden
+出し物;演し物;出物	だしもの		1	0	program (e.g. theatre, theater); programme|(theatrical) piece; number; performance; feature
+出し分	だしぶん		0	0	one's share (in the expenses)
+出し放題	だしほうだい		0	0	free flow of water
+出す	だす	5	7	0	to take out; to get out|to put out; to reveal; to show|to submit (e.g. thesis); to turn in|to publish; to make public|to send (e.g. letter)
+出たとこ勝負;出た所勝負	でたとこしょうぶ		0	0	leaving a matter to chance
+出っ歯	でっぱ		0	0	protruding tooth; overbite; bucktooth
+出っ張り;出っぱり	でっぱり		0	0	projection; protrusion; lump; bulge
+出っ張る;出っぱる	でっぱる	5	0	0	to project; to stand out; to jut out; to protrude
+出で立つ	いでたつ	5	0	0	to start; to leave
+出る	でる	1	7	0	to leave; to exit; to go out; to come out|to leave (on a journey); to depart; to start out; to set out|to move forward|to come to; to get to; to lead to; to reach|to appear; to come out; to emerge; to surface
+出る前	でるまえ		0	0	before going out
+出る釘は打たれる	でるくぎはうたれる		0	0	the nail that sticks out gets hammered down; people that stick out too much get punished|tall trees catch much wind; people that excel at something become disliked
+出違う	でちがう	5	0	0	to miss a visitor
+出演	しゅつえん		7	0	performance; appearance (in a stage, film, TV show, etc.)
+出演者	しゅつえんしゃ		0	0	performer; entertainer; actor
+出家	しゅっけ;すけ		1	0	entering the priesthood|priest; monk; bonze
+出家遁世	しゅっけとんせい		0	0	monastic seclusion
+出火	しゅっか		5	0	outbreak of fire
+出花	でばな		0	0	first brew of tea
+出荷	しゅっか		7	0	shipping; shipment; forwarding
+出すぎる;出過ぎる	ですぎる	1	1	0	to stick out too much; to protrude too far; to be too strong (e.g. of tea)|to be too forward; to be too assertive; to be pushy; to be obtrusive
+出芽	しゅつが		0	0	germination; sprouting
+出駕	しゅつが		0	0	departure (of a noble)
+出会	しゅっかい		0	0	encounter; chance meeting
+出会い;出逢い;出合い;出会;出合;出遭い	であい		5	0	meeting; rendezvous; encounter|confluence
+出回り	でまわり		1	0	supply (of a commodity)
+出回る;出まわる;出廻る	でまわる	5	1	0	to appear on the market; to be in season (e.g. fruit)|to circulate widely; to make the rounds; to go around; to float around
+出外れ	ではずれ		0	0	end; extremity (of a village)
+出格子	でごうし		0	0	projecting lattice; latticed bay window
+出殻	でがら		0	0	grounds (of tea and coffee)
+出額	でびたい		0	0	beetle brows; projecting forehead
+出掛け;出がけ;出掛	でがけ;でかけ=出掛け,出掛		1	0	(being) about to start out; (being) about to leave|having just left; (being) on the way
+出棺	しゅっかん		0	0	carrying out a coffin; funeral procession
+出監	しゅっかん		0	0	leaving prison
+出願	しゅつがん		6	0	application
+出願者	しゅつがんしゃ		0	0	applicant
+出願書類	しゅつがんしょるい		0	0	application form; application papers; file wrapper (patents)
+出願人	しゅつがんにん		0	0	applicant
+出渠	しゅっきょ		0	0	leaving the (repair) dock
+出漁期	しゅつぎょき		0	0	fishing season
+出漁区域	しゅつぎょくいき		0	0	fishing area
+出漁権	しゅつぎょけん		0	0	fishing rights
+出京	しゅっきょう		0	0	leaving for the capital|leaving the capital
+出郷	しゅっきょう		0	0	leaving one's home town; priest going out to teach
+出勤	しゅっきん		7	0	going to work; leaving for work; attendance (at work); being at work
+出勤時間	しゅっきんじかん		0	0	time for reporting to work|time one leaves home to go to work|working hours; number of hours worked
+出勤者	しゅっきんしゃ		0	0	workers on the job
+出勤日	しゅっきんび		0	0	employee's work day
+出勤簿	しゅっきんぼ		0	0	employee's attendance record
+出金	しゅっきん		3	0	withdrawal (of money); payment; contribution; investment
+出金額	しゅっきんがく		0	0	amount invested or contributed
+出金者	しゅっきんしゃ		0	0	contributor; investor; financier
+出群	しゅつぐん		0	0	excellence; pre-eminence
+出軍	しゅつぐん		0	0	expedition
+出稽古	でげいこ		0	0	giving lessons at pupils' homes|going to train in stable other than your own
+出迎え	でむかえ		6	0	meeting; reception
+出迎える	でむかえる	1	4	0	to meet; to greet
+出撃	しゅつげき		4	0	sortie; sally; attack
+出欠	しゅっけつ		6	0	attendance or absence
+出血	しゅっけつ		7	0	bleeding; haemorrhage; hemorrhage|bleeding money; red ink; selling below cost
+出血過多	しゅっけつかた		0	0	excessive bleeding
+出血死	しゅっけつし		0	0	bleeding to death
+出血症	しゅっけつしょう		0	0	bleeder's affliction
+出血斑	しゅっけつはん		0	0	bloody spots
+出嫌い	でぎらい		0	0	stay-at-home; shut-in; recluse
+出現	しゅつげん		7	0	appearance; arrival; make one's appearance
+出庫	しゅっこ		0	0	delivery from a storehouse; shipping|leaving a garage; leaving the depot
+出御	しゅつぎょ		0	0	emperor's arrival (at his office, etc.)
+出口	でぐち		7	0	exit; gateway; way out|outlet; vent; leak
+出口調査	でぐちちょうさ		0	0	exit poll
+出向	しゅっこう		5	0	temporary transfer (of an employee); secondment; relocation; loan|proceeding to; leaving for
+出向く	でむく	5	4	0	to go to; to proceed to; to leave for
+出港	しゅっこう		4	0	departure from a port; leaving port; setting sail
+出港船	しゅっこうせん		0	0	outgoing vessel
+出港停止	しゅっこうていし		0	0	embargo (on a ship)
+出航	しゅっこう		1	0	departure (of a boat, plane); setting sail; leaving port; putting out to sea
+出講	しゅっこう		0	0	giving lectures
+出獄	しゅつごく		1	0	release (from prison)
+出際	でぎわ		0	0	the time of setting out
+出札	しゅっさつ		0	0	issuing tickets
+出札係;出札掛	しゅっさつがかり		0	0	ticket agent
+出札口	しゅっさつぐち		0	0	ticket window
+出札所	しゅっさつじょ		0	0	ticket office
+出産	しゅっさん		7	0	childbirth; (giving) birth; delivery; parturition|production (of goods)
+出産祝い	しゅっさんいわい		0	0	celebration of a birth (usu. approx. one month after birth)|gift at the birth of a child; baby gift
+出産数	しゅっさんすう		0	0	number of births (including stillbirths)
+出仕	しゅっし		0	0	attendance; serving
+出仕事	でしごと		0	0	outside work
+出始める;出はじめる	ではじめる	1	0	0	to begin to appear; to begin to come in
+出師	すいし		0	0	dispatch of troops; despatch of troops; expedition
+出資	しゅっし		5	0	investment; contribution; financing
+出資額	しゅっしがく		0	0	amount of investment
+出資金	しゅっしきん		0	0	capital
+出資者	しゅっししゃ		0	0	investor; financier
+出歯	でば		0	0	protruding tooth; overbite
+出時	でどき		0	0	time of departure
+出社	しゅっしゃ		4	0	going to work (e.g. in the morning); coming to work
+出し;出汁	だし;ダシ		4	1	dashi (Japanese soup stock made from fish and kelp)|pretext; excuse; pretense (pretence); dupe
+出渋る	でしぶる	5	0	0	to be unwilling to go out
+出初め	でぞめ		0	0	debut
+出初式;出初め式	でぞめしき		0	0	New Year firefighters' event
+出商い	であきない		0	0	peddling
+出城	でじろ		0	0	branch castle
+出場	しゅつじょう		7	0	(stage) appearance; performance|participation (e.g. in a tournament)
+出場	でば		0	0	one's time (e.g. to go on stage); one's turn|source; origin; place of production
+出場者	しゅつじょうしゃ		0	0	participants; participating athletes
+出色	しゅっしょく		1	0	outstanding; excellent; remarkable
+出身	しゅっしん		7	0	person's origin (e.g. city, country, parentage, school)
+出身校	しゅっしんこう		0	0	one's old school or university; alma mater; the school or university one attended
+出身者	しゅっしんしゃ		5	0	alumnus (alumnae); graduate; old boy (girl)|former member of an organization|former inhabitant (country, region, etc.)
+出身地	しゅっしんち		3	0	birthplace; native place
+出刃	でば		1	0	knife; pointed carver
+出刃包丁;出刃庖丁	でばぼうちょう		0	0	knife; pointed carver
+出尽す;出尽くす	でつくす	5	1	0	to be all out; to exhaust
+出陣	しゅつじん		4	0	going into battle; departure for the front
+出世	しゅっせ		6	0	success in life; getting ahead; successful career; promotion
+出世間	しゅっせけん		0	0	monastic life
+出世間的	しゅっせけんてき		0	0	unworldly; religious
+出世作	しゅっせさく		1	0	work of art or literature that brings fame
+出世頭	しゅっせがしら		0	0	most successful (of one's relatives, classmates, etc.)
+出征	しゅっせい		1	0	going to war; departure for the front|departure for military service (in response to a draft)
+出征家族	しゅっせいかぞく		0	0	family of a soldier at the front
+出征軍	しゅっせいぐん		0	0	army in the field
+出征軍人	しゅっせいぐんじん		0	0	soldier at the front
+出生地	しゅっしょうち;しゅっせいち		0	0	birthplace
+出盛る	でさかる	5	0	0	to appear in profusion
+出精	しゅっせい		0	0	diligence; industry
+出席	しゅっせき		7	0	attendance; presence; appearance
+出席者	しゅっせきしゃ		5	0	those present; attendance
+出席簿	しゅっせきぼ		0	0	attendance record
+出席率	しゅっせきりつ		0	0	percentage of attendance
+出切る	できる	5	0	0	to be out of; to have no more at hand
+出先	でさき		1	0	one's destination
+出先機関	でさききかん		1	0	branch office
+出前	でまえ		6	0	home delivery (of food); outside catering
+出前持ち;出前持	でまえもち		0	0	delivery person (of food)
+出訴	しゅっそ		0	0	access to courts; bringing an action
+出訴期限法	しゅっそきげんほう		0	0	statute of limitations
+出窓	でまど		1	0	bay window
+出足	であし		5	0	turnout (of people)|start (e.g. race, campaign, term of office)|constant forward movement; initial charge; dash
+出損なう	でそこなう	5	0	0	to fail to go; to fail to come
+出替わり	でがわり		0	0	periodical relief or replacement of workers
+出替わる	でかわる	5	0	0	to take someone's place
+出題	しゅつだい		6	0	setting a question (for an exam, quiz, etc.)|setting a theme (for composition of poetry)
+出鱈目	でたらめ;デタラメ		5	1	nonsense; irresponsible remark; codswallop; hogwash|random; haphazard; unsystematic
+出炭	しゅったん		0	0	coal production
+出遅れる	でおくれる	1	4	0	to get a late start
+出張	しゅっちょう		7	0	business trip; official trip
+出張り	でばり		0	0	projection; ledge
+出張る	でばる	5	0	0	to project; to stand out; to jut out; to protrude|to go somewhere (e.g. for work); to proceed to; to leave for; to go on an official tour
+出張員	しゅっちょういん		0	0	agent; representative; dispatched official; despatched official
+出張所	しゅっちょうじょ		4	0	branch office; agency; sub-branch
+出張店	しゅっちょうてん		0	0	branch store
+出潮	でしお		0	0	high tide
+出超	しゅっちょう		1	0	excess of exports; favorable balance of trade; favourable balance of trade
+出直し	でなおし		4	0	adjustment; touch up
+出直す;出なおす	でなおす	5	1	0	to make a fresh start; to turn over a new leaf|to call again; to visit again; to come again
+出直る	でなおる	5	0	0	to set out again
+出廷	しゅってい		1	0	appearance in court
+出廷日	しゅっていび		0	0	court day
+出典	しゅってん		1	0	source (e.g. quotation); authority
+出展	しゅってん		4	0	exhibit; display
+出展者	しゅってんしゃ		0	0	exhibitors (at a trade show, etc.)
+出店	でみせ		5	0	food stand; food stall|branch store
+出土	しゅつど		4	0	archeological excavation (archaeological)
+出土品	しゅつどひん		1	0	artifact; excavated article; archaeological find
+いで湯;出湯;出で湯	いでゆ		0	0	hot spring
+出頭	しゅっとう		4	0	appearance; presence; attendance|surrender (e.g. to the police); turning oneself in
+出動	しゅつどう		5	0	sailing; marching; going out; dispatch
+出動命令	しゅつどうめいれい		0	0	marching orders; sailing orders
+出入	しゅつにゅう		4	0	in and out; income and expenses; free associations; run of the house
+出入り;出這入り	でいり=出入り;ではいり		6	0	going in and out; entering and exiting|visiting regularly; frequenting; having regular dealings with|income and expenditure; incomings and outgoings|increase and decrease; surplus and deficit; fluctuation|fight; trouble; quarrel; dispute
+出入りの商人	でいりのしょうにん		0	0	one's regular tradesman
+出入国	しゅつにゅうこく		0	0	emigration and immigration
+出任せ;出まかせ	でまかせ		0	0	speaking without thinking; words spoken without much thought
+出納	すいとう		6	0	receipts and expenditure (disbursements)
+出納係り;出納係	すいとうがかり		0	0	cashier; treasurer; teller
+出納簿	すいとうぼ		1	0	cashbook
+出馬	しゅつば		5	0	running (for election); coming forward as a candidate|going on horseback|going in person
+出発	しゅっぱつ		7	0	departure
+出発点	しゅっぱつてん		0	0	starting point; point of departure
+出帆	しゅっぱん		0	0	setting sail; departure (from a port)
+出版;出板	しゅっぱん		7	0	publication
+出版の自由	しゅっぱんのじゆう		0	0	freedom of the press
+出版屋	しゅっぱんや		0	0	publishing house
+出版界	しゅっぱんかい		0	0	the publishing world
+出版許可	しゅっぱんきょか		0	0	permission to publish
+出版業	しゅっぱんぎょう		0	0	publishing business
+出版業者	しゅっぱんぎょうしゃ		0	0	publisher
+出版元	しゅっぱんもと		1	0	publisher
+出版費	しゅっぱんひ		0	0	publishing costs
+出版部	しゅっぱんぶ		0	0	publishing department
+出版部数	しゅっぱんぶすう		0	0	circulation; number printed
+出版物	しゅっぱんぶつ		4	0	publication
+出版法	しゅっぱんほう		0	0	press law; publication law
+出版目録	しゅっぱんもくろく		0	0	catalog of publications; catalogue of publications
+出番	でばん		5	0	one's turn; one's shift|one's turn on stage; screen time; screentime
+出費	しゅっぴ		4	0	expenses; disbursements
+出品	しゅっぴん		7	0	exhibiting; showing; putting on display; putting up for sale
+出品国	しゅっぴんこく		0	0	exhibiting country
+出品者	しゅっぴんしゃ		0	0	seller; exhibitor
+出品人	しゅっぴんにん		0	0	exhibitor
+出品物	しゅっぴんぶつ		0	0	exhibit; article on display
+出不精;出無精	でぶしょう		0	0	stay-at-home; homebody
+出府	しゅっぷ		0	0	going to the capital; working in a government office
+出払い	ではらい		0	0	being out of
+出払う	ではらう	5	0	0	to be all out (e.g. of people); to be all elsewhere; to be all in use (e.g. of cars)|to be sold out; to have none left
+出物	でもの		0	0	rash; boil; eruption (skin)|secondhand article; bargain; good buy|fart
+出兵	しゅっぺい		1	0	dispatch of troops; despatch of troops; expedition
+出歩く	であるく	5	1	0	to go out; to go around; to walk about; to roam
+出放題	でほうだい		0	0	free flow (of water); random talk; nonsense
+出方	でかた		5	0	attitude; approach; move|theater usher; theatre usher
+出没	しゅつぼつ		1	0	making frequent appearances; appearing often; appearing and disappearing
+出奔	しゅっぽん		0	0	flight; running away; absconding; elopement
+出奔者	しゅっぽんしゃ		0	0	runaway; absconder; eloper
+出目	でめ		0	0	protruding eyes|number of pips visible after a throw of the dice
+出目金	でめきん;デメキン		0	0	telescope (variety of goldfish); telescope eye; demekin
+出戻り	でもどり		0	0	(of a woman) divorcing and moving back in with her parents|(of an employee) leaving a position only to return to it later|(of a ship) leaving from and returning to the same port
+出門	しゅつもん		0	0	going out
+出様	でよう		0	0	attitude; move; measures (to take)
+出来	しゅったい;しゅつらい		5	0	occurrence; happening; taking place|completion
+出来	でき		3	0	workmanship; craftsmanship; execution; finish|grades; results; score; record|quality (e.g. of a crop)|dealings; transactions
+出来ちゃった結婚;できちゃった結婚	できちゃったけっこん		0	0	marriage due to unintended pregnancy; shotgun wedding
+出来る;出きる;出來る	できる	1	6	1	to be able (in a position) to do; to be up to the task|to be ready; to be completed|to be made; to be built|to be good at; to be permitted (to do)|to become intimate; to take up (with somebody)
+出来るだけ;出来る丈	できるだけ		6	1	as much as one can; as much as possible; if at all possible
+できる限り;出来る限り	できるかぎり		0	0	as ... as one can; as ... as possible; as much as possible
+出来る限り早期;できる限り早期	できるかぎりそうき		0	0	as soon as possible; ASAP
+出来栄え;出来映え;出来ばえ	できばえ		1	0	result; effect; performance; success|workmanship; execution; shape and quality (of an article); finishing touches
+出来具合	できぐあい		0	0	result; effect; performance; success
+出来高	できだか		5	0	yield; crop; production; volume
+出来高仕事	できだかしごと		0	0	piecework
+出来高払い	できだかばらい		0	0	piecework payment
+出来合い	できあい		1	0	ready-made; common-law (wife)
+出来合う	できあう	5	0	0	to be ready-made; to become intimate with
+出来事;出来ごと	できごと;できこと=出来事		7	0	incident; affair; happening; event
+でき次第;出来次第	できしだい		0	0	as soon as completed
+出来秋	できあき		0	0	autumn at harvest time; fall at harvest time
+出来上がり;でき上がり;出来上り	できあがり		6	0	completion; finish|workmanship; result; outcome
+出来上がる;でき上がる;出来あがる;出来上る	できあがる	5	6	0	to be completed; to be finished; to be ready (e.g. to serve or eat)|to be very drunk
+出来心	できごころ		0	0	sudden impulse; passing fancy
+出来星	できぼし		0	0	upstart; mushroom millionaire
+出来値	できね		0	0	selling price
+出来立て;出来たて	できたて		0	1	just made; fresh (from the oven); newly-built (house)
+出藍	しゅつらん		0	0	pupil excelling his master
+出立	しゅったつ		0	0	departure
+出猟	しゅつりょう		0	0	going hunting
+出力	しゅつりょく		7	0	output (electrical, signal, etc.)
+出力線	しゅつりょくせん		0	0	output-line
+出力装置	しゅつりょくそうち		0	0	output unit; output device
+出塁	しゅつるい		4	0	getting on base; reaching first base|times on base; TOB
+出廬	しゅつろ		0	0	coming out of retirement
+出捐	しゅつえん		0	0	contribution; subscription
+出がらし;出涸らし;出涸し	でがらし		0	0	used up (tea leaves, coffee grounds); insipid (tea, coffee made from such leaves or grounds); watery
+出べそ;出臍	でべそ		0	1	protruding navel; outie
+すり足;摺り足;摺足	すりあし		0	0	sliding feet; shuffling (one's feet)|moving legs forward with feet never leaving the ground (exercise)
+盛ん;旺ん;壮ん	さかん		7	0	prosperous; flourishing; thriving; successful|popular; widespread|active; lively; energetic; vigorous|enthusiastic; eager; hearty; frequent
+川獺;獺;河獺	かわうそ;うそ=獺;おそ=獺;だつ=獺;カワウソ		0	1	otter (Lutra lutra)|Japanese river otter (Lutra lutra whiteleyi)
+腺	せん		0	0	gland
+腺様	せんよう		0	0	adenoid
+台所;臺處	だいどころ;だいどこ		7	0	kitchen|financial situation
+台無し;台なし;臺なし;臺無し	だいなし		6	0	mess; spoiled; spoilt; (come to) nothing
+台湾;台灣;臺灣	たいわん		5	0	Taiwan
+知覚;智覚	ちかく		6	0	perception; sensation; awareness
+知恵;智恵;智慧	ちえ		7	0	wisdom; wit; sagacity; sense|prajna (insight leading to enlightenment)
+知識;智識	ちしき		7	0	knowledge; information
+知能;智能	ちのう		6	0	intelligence; intellect; brains
+知力;智力	ちりょく		1	0	wisdom; intellectual power; intelligence; mental capacity
+壺;壷;壼	つぼ;ツボ;つほ;つふ		4	0	pot; jar; vase|dice cup|depression; basin (e.g. of a waterfall)|aim; what one wants; the mark|key point (of a conversation, etc.); essence
+突く;衝く;撞く;捺く	つく	5	5	0	to prick; to stab|to poke; to prod; to push; to thrust|to use (a cane); to prop oneself up with; to press against (the floor, etc.)|to attack|to brave (the rain, etc.)
+奈落;那落;捺落	ならく		0	0	Naraka; Hell; Hades|very bottom; the end; worst possible circumstances|trap room (of a theatre); below-stage basement
+捺印	なついん		0	0	affixing a seal
+捺染	なっせん		0	0	print
+発	はつ		7	0	departure; departing (from ...); departing (at time ...)|sending; sent (by ...); sent (at ...)|engine|counter for gunshots, bursts of gas, etc.; counter for bullets, bombs, etc.; counter for blows (punches)
+発する	はっする	s	6	0	to let out; to utter; to produce; to emit|to issue; to send; to give|to leave; to depart|to occur; to appear|to shoot (an arrow or bullet); to fire
+発育	はついく		6	0	(physical) growth; development
+発煙	はつえん		1	0	emitting smoke; fuming
+発煙筒	はつえんとう		1	0	smoke bomb; smoke candle
+発音	はつおん		6	0	pronunciation|production of sound
+発火	はっか		6	0	ignition; catching fire|firing (e.g. gun); discharging
+発芽	はつが		6	0	germination; sprouting; budding
+発覚	はっかく		7	0	detection (of a plot, fraud, etc.); discovery; coming to light; being uncovered
+発刊	はっかん		4	0	publish; start (new) publication
+発汗	はっかん		4	0	sweating; perspiration; sudation; hidrosis
+発癌;発ガン	はつがん=発癌;はつガン=発ガン		0	0	cancer causing; carcinogenesis
+発癌性;発がん性	はつがんせい		0	0	carcinogenic; cancer causing
+発揮	はっき		6	0	show (of power, ability, etc.); exhibition; demonstration; display
+発狂	はっきょう		0	0	madness; craziness; insanity
+発禁	はっきん		1	0	prohibition of sale; ban on sale
+発禁本	はっきんぼん		0	0	banned book
+発掘	はっくつ		7	0	excavation; exhumation|discovery (e.g. new talent)
+発券	はっけん		1	0	issuing (a banknote, ticket, etc.)
+発見	はっけん		7	0	discovery; detection; finding
+発見者	はっけんしゃ		0	0	discoverer
+発見料	はっけんりょう		0	0	finder's fee
+発現	はつげん		1	0	revelation; manifestation; appearance|expression (e.g. in molecular biology; protein expression or gene expression)
+発言	はつげん		7	0	statement; remark; observation; utterance
+発光	はっこう		4	0	emission (of light); radiation (of light); luminescence
+発光ダイオド;発光ダイオード	はっこうダイオド=発光ダイオド;はっこうダイオード=発光ダイオード		0	0	light emitting diode; LED
+発効	はっこう		5	0	coming into effect
+発行	はっこう		7	0	publication; issue (of journal, newspaper, etc.)|issue (of banknotes, bonds, passport, etc.)|raising an event (software)
+発行スケジュール	はっこうスケジュール		0	0	publishing schedule
+発行会社	はっこうがいしゃ		0	0	issuing company (e.g. of a credit card)
+発行者	はっこうしゃ		1	0	issuer; publisher
+発行所	はっこうしょ;はっこうじょ		0	0	publishing house; publishing office
+発行部数	はっこうぶすう		0	0	number of copies printed
+発酵;醗酵	はっこう		4	0	fermentation; zymosis
+発酵乳	はっこうにゅう		0	0	fermented milk; cultured milk; fermented milk product
+発作	ほっさ		7	0	fit; spasm; attack; seizure
+発散	はっさん		6	0	emission; emanation; radiation; diffusion|letting out (feelings); venting|divergence (of light)|divergence
+発射	はっしゃ		5	0	firing (esp. a rocket or missile); launching; shooting; discharge|ejaculation
+発車	はっしゃ		6	0	departure (of a train, car, etc.); starting; leaving
+発出	はっしゅつ		0	0	issue; sending out
+発祥	はっしょう		4	0	origin|appearance of auspicious omen
+発祥地	はっしょうち		1	0	cradle (of civilisation, civilization, etc.); birthplace
+発情	はつじょう		1	0	sexual excitement; estrus; oestrus; rut
+発色	はっしょく		1	0	coloring; colouring; colour development; production of colour
+発信	はっしん		7	0	dispatch; despatch; transmission; submission|informing (e.g. of opinion); sharing (thoughts, etc.); telling
+発信音	はっしんおん		0	0	tone; beep
+発信側	はっしんがわ		0	0	sender; transmitter
+発振	はっしん		0	0	oscillation
+発疹	はっしん;ほっしん		0	0	rash; eruption
+発進	はっしん		0	0	departure; takeoff
+発生	はっせい		7	0	outbreak; spring forth; occurrence; incidence|generation (e.g. of power or heat); genesis; origin|ontogeny; development of complex multicellular structures from cell(s) in a simple state
+発生学	はっせいがく		0	0	embryology
+発生率	はっせいりつ		0	0	frequency; rate of occurrence
+発声	はっせい		6	0	utterance; speaking; vocalization; vocalisation|leading a group of people (in cheering, singing, etc.)
+発想	はっそう		7	0	idea; conception; way of thinking|expression
+発送	はっそう		6	0	sending; forwarding; shipping
+発達	はったつ		7	0	development; growth
+発端	ほったん		7	0	origin; genesis; opening; start
+発着;はっ着	はっちゃく		7	0	arrival and departure
+発注;発註	はっちゅう		5	0	ordering (materials); placing an order; order
+発展	はってん		7	0	development; growth; expansion; extension|development (of a situation, story, etc.); advancement; progression; unfolding|playing around; having an active sex life
+発展中	はってんちゅう		0	0	under development; in progress
+発展途上国	はってんとじょうこく		5	0	developing country
+発電;發電	はつでん		7	0	generation (e.g. power)
+発電機	はつでんき		4	0	dynamo; power generator
+発電所	はつでんしょ		7	0	power plant; power station
+発動	はつどう		5	0	putting into operation|invocation
+発熱	はつねつ;ほつねつ		6	0	generation of heat|(attack of) fever; pyrexia
+発破	はっぱ		0	0	explosive blast (in construction, mining, etc.); blasting
+発売	はつばい		7	0	sale; offering for sale; release (for sale); launch (product)
+発売中	はつばいちゅう		0	0	now on sale
+発売日	はつばいび		0	0	day something goes on sale; date of issue; release date
+発表	はっぴょう		7	0	announcement; publication; presenting; statement
+発表会	はっぴょうかい		0	0	recital (i.e. of music, by a pupil)|presentation (e.g. product launch)
+発表者	はっぴょうしゃ		1	0	announcer; presenter; speaker; publisher
+発病	はつびょう		6	0	attack (disease)
+発泡	はっぽう		1	0	foaming
+発泡スチロール;発砲スチロール	はっぽうスチロール		4	0	styrofoam; styrene foam; expanded polystyrene
+発砲	はっぽう		5	0	firing; discharge of gun
+発明	はつめい		6	0	invention|intelligent; clever; smart
+発令	はつれい		4	0	official announcement; proclamation
+発勁	はっけい		0	0	fa jin; releasing internal power explosively
+ページ数;頁数	ページすう		0	0	number of pages
+保育;哺育	ほいく		5	0	nursing; nurturing; rearing; lactation
+暴く;発く	あばく	5	0	0	to disclose; to divulge; to expose|to open (and rob) a grave
+北京	ペキン;ペイチン		5	0	Beijing (China); Peking
+北京語	ペキンご		0	0	Beijing dialect (of Mandarin); Pekingese
+揺さぶる;揺さ振る	ゆさぶる	5	4	0	to shake; to jolt; to rock; to swing|to shake (e.g. the political world); to disturb; to shock; to upset|to put off a batter (by varying one's type of pitch)
+揺すぶる;揺す振る	ゆすぶる	5	0	0	to shake; to jolt; to rock; to swing
+揺すり起こす	ゆすりおこす	5	0	0	to shake someone awake
+揺らぐ	ゆらぐ	5	6	0	to swing; to sway; to shake; to tremble|to waver; to feel shaken; to become unstable
+揺らす	ゆらす	5	1	0	to rock; to shake; to swing
+揺り起こす	ゆりおこす	5	0	0	to shake someone awake
+揺り動かす;ゆり動かす	ゆりうごかす	5	0	0	to shake; to wave; to swing; to sway
+揺り動く	ゆりうごく	5	0	0	to quake; to swing
+揺り返し	ゆりかえし		0	0	aftershock; afterquake
+揺るぐ	ゆるぐ	5	1	0	to shake; to waver; to tremble
+揺れ	ゆれ		0	0	shaking; shake; jolt; jolting|unsettledness; instability; vacillating; wavering|existence of multiple spellings, pronunciations, usages, etc. for a single word
+揺れる	ゆれる	1	5	0	to shake; to sway; to waver
+揺れ動く;ゆれ動く	ゆれうごく	5	0	0	to shake; to tremble; to sway; to flicker|to be unsettled; to be unstable; to fluctuate; to waver (e.g. between options)
+揺籃期	ようらんき		0	0	infancy; in cradle
+立ち並ぶ;建ち並ぶ;立並ぶ	たちならぶ	5	1	0	to stand in a row (e.g. shops on a street); to line in a row; to line|to be equal to; to be on a par with
+海獺;猟虎;海猟;獺虎	らっこ;ラッコ		0	1	sea otter (Enhydra lutris)
+噺家;咄家	はなしか		0	0	professional comic (rakugo) storyteller
+哺乳	ほにゅう		1	0	lactation; suckling; mammal
+哺乳動物;ほ乳動物	ほにゅうどうぶつ		0	0	mammal
+哺乳瓶;ほ乳瓶	ほにゅうびん		0	0	baby bottle
+哺乳類;ほ乳類	ほにゅうるい		1	0	mammal; mammalian
+すりこ木;擂り粉木;擂粉木;摺り子木;摺子木	すりこぎ		0	1	pestle
+痺れ	しびれ		0	1	numbness; going to sleep (of a limb); pins and needles
+痺れる	しびれる	1	5	1	to become numb; to go to sleep (e.g. a limb)|to get an electric shock; to tingle (from an electric shock)|to be excited; to be titillated; to be mesmerized; to be enthralled
+痺れ感;しびれ感	しびれかん		0	0	numbness
+筐体;筺体;きょう体	きょうたい		3	0	case (of a machine, computer, etc.); casing; housing; enclosure
+苺;莓	いちご;イチゴ		5	1	strawberry (esp. the garden strawberry, Fragaria x ananassa)
+豎子;孺子;竪子	じゅし		0	0	child; young lad|stripling; greenhorn; inexperienced person
+靺鞨	まっかつ;まつかつ		0	0	Mohe (one of the Tungusic-speaking tribes)
+俺;己	おれ;おらあ=俺;おり=俺		7	0	I; me
+俺ら;俺等;己等	おれら;おいら		0	0	we; us|I; me
+乾咳;空咳	からせき;からぜき		0	0	dry cough; hacking cough|intentional cough (i.e. to get someone's attention)
+決定版	けっていはん;けっていばん		1	0	definitive piece; definitive (authoritative) edition; last word
+固執	こしつ;こしゅう		6	0	sticking to (an opinion, theory, belief, etc.); clinging to; adherence; persistence
+出漁	しゅつぎょ;しゅつりょう		1	0	going fishing
+出国	しゅっこく;しゅつごく		7	0	departure from a country
+出所;出処;出どころ	しゅっしょ=出所,出処;でどころ;でどこ=出所,出処		4	0	origin; source; authority|birthplace|release from prison; discharge from prison|exit; point of departure|time to take action
+出水	しゅっすい;でみず		1	0	flood; freshet; inundation
+出生	しゅっしょう;しゅっせい		7	0	birth
+出生過剰	しゅっしょうかじょう;しゅっせいかじょう		0	0	excessive birth (rate)
+出生証明書	しゅっしょうしょうめいしょ;しゅっせいしょうめいしょ		0	0	birth certificate
+出生数	しゅっしょうすう;しゅっせいすう		0	0	number of births; number of babies born
+出生年月日	しゅっしょうねんがっぴ;しゅっせいねんがっぴ		0	0	date of birth; DOB
+出生率	しゅっしょうりつ;しゅっせいりつ		0	0	birth rate
+出盛り	でさかり;でざかり		0	0	best time for (corn, etc.); season (for fruit, etc.)
+出船	でふね;でぶね;しゅっせん		0	0	departure of a ship (from a port); setting sail|outgoing ship; ship leaving port
+出端	では		0	0	chance of going out; opportunity (to succeed)|musical accompaniment for an actor going on stage
+出鼻;出端;出ばな;出はな	でばな=出鼻,出端,出ばな;ではな=出鼻,出端,出はな		0	0	projecting part (of a headland, etc.)|moment of departure; (on the) point of going out|outset; start; beginning
+出来物	できもの		0	1	tumour; tumor; growth; boil
+出来物	できぶつ;でけもの		0	0	able man; fine man
+注ぐ;灌ぐ;潅ぐ;濺ぐ;漑ぐ	そそぐ	5	6	0	to pour (into)|to sprinkle on (from above); to water (e.g. plants); to pour onto; to spray|to shed (tears)|to concentrate one's energy (strength, attention, etc.) on; to devote to; to fix (one's eyes) on|to flow into (e.g. of a river); to run into; to drain into
+発足	ほっそく;はっそく		7	0	starting; inauguration; launch; founding
+揺る;淘る;汰る	ゆる	5	6	0	to shake; to jolt; to rock (cradle); to swing
+揺する	ゆする	5	0	0	to shake; to jolt; to rock (cradle); to swing
+懺悔	さんげ;ざんげ		1	0	repentance; confession; penitence
+空き巣;空巣;明き巣	あきす		1	0	empty nest|empty house; empty home|burglary (of an empty house); burglar (who targets empty houses); sneak thief; prowler
+空き瓶;空きビン;空きびん;空瓶;空き壜	あきびん=空き瓶,空きびん,空き壜;あきビン=空きビン;からびん=空瓶		1	0	empty bottle
+空く	すく	5	5	0	to become less crowded; to thin out; to get empty|to be hungry
+開く;空く;明く	あく	5	5	0	to open (e.g. doors)|to open (e.g. business, etc.)|to be empty|to be vacant; to be available; to be free|to be open (e.g. neckline, etc.)
+遺棄	いき		5	0	abandonment; desertion
+虚ろ;空ろ;洞ろ;洞	うつろ		0	0	cavity; hollow; void|hollow (voice, smile, etc.); blank (eyes, look, etc.); vacant (expression, stare, etc.); empty (words, heart, etc.)
+塊;固まり;塊まり	かたまり		7	0	lump; mass; bundle; clump|group; crowd|embodiment (of an idea, quality, feeling etc.); personification
+唐揚げ;から揚げ;唐揚;空揚げ;カラ揚げ;空揚	からあげ=唐揚げ,から揚げ,唐揚,空揚げ,空揚;カラあげ=カラ揚げ;カラアゲ		1	0	deep-fried food (esp. chicken)
+基準;規準	きじゅん		7	0	standard; basis; criterion; norm
+決まる;決る;極る	きまる;キマる	5	6	0	to be decided; to be settled; to be fixed; to be arranged|to be unchanging; to be the same (as always); to be fixed; to be set|to be a fixed rule; to be destined; to be a convention; to be a custom|to be well executed (of a manoeuvre in a sport, game, etc.); to go well; to succeed; to connect (of a punch)|to look good (of clothing); to look sharp; to be stylish; to suit one
+決起;蹶起	けっき		4	0	rising to action; standing up against; jumping to one's feet
+決着;結着	けっちゃく		5	0	conclusion; decision; end; settlement
+建言;献言	けんげん		0	0	offering an opinion (to a superior, the government, etc.); proposal; suggestion; advice
+出処進退;出所進退	しゅっしょしんたい		1	0	advancing and retreating; appearance and disappearance; one's daily activities; one's course of action
+出版社;出版者	しゅっぱんしゃ		7	0	publisher; publishing house; publishing company
+すり込む;擦り込む;摺り込む;摩り込む;擂り込む;擦込む	すりこむ	5	0	0	to rub in (e.g. cream into the skin)|to grind and mix (e.g. pepper into miso)
+すり鉢;擂鉢;擂り鉢;摺り鉢	すりばち		0	0	(earthenware) mortar (for grinding)
+磨りガラス;擦りガラス;磨り硝子;磨硝子;擦り硝子;磨ガラス;擦硝子;擦ガラス;摺りガラス;摺ガラス;摺硝子;摺り硝子	すりガラス		0	1	ground glass; frosted glass
+浅見;淺見	せんけん		1	0	shallow view; superficial idea
+空々しい;空空しい	そらぞらしい	i	0	0	false; hypocritical
+そら豆;空豆;蚕豆	そらまめ;ソラマメ		0	1	broad bean (Vicia faba); horse bean; fava bean
+立つ;発つ	たつ	5	6	0	to stand; to rise; to stand up|to find oneself (e.g. in a difficult position)|to depart (on a plane, train, etc.)
+建つ	たつ	5	6	0	to be erected; to be built
+建て坪;建坪	たてつぼ		0	0	floor space (esp. of the ground floor only); floorage
+建前;建て前;立前;立て前	たてまえ		7	0	face; official stance; public position or attitude (as opposed to private thoughts)|ceremony for the erection of the framework of a house
+出会う;出逢う;出合う;出遭う;出あう	であう	5	6	0	to meet (by chance); to come across; to run across; to encounter|to meet (e.g. of rivers, highways, etc.)|to emerge and engage (an enemy)
+出入り口;出入口	でいりぐち		6	0	exit and entrance
+出かける;出掛ける	でかける	1	6	0	to go out (e.g. on an excursion or outing); to leave; to depart; to start|to be about to leave; to be just going out
+出稼ぎ;出かせぎ	でかせぎ		5	0	working away from home
+出そろう;出揃う	でそろう	5	1	0	to appear all together; to be all present
+発奮;発憤	はっぷん		1	0	being roused; being stimulated; being inspired; being spurred on
+話;話し;咄;噺	はなし		7	0	talk; speech; chat; conversation|topic; subject|discussions; negotiation; argument|rumor; talk; hearsay|tale; story; fable
+基づく;基付く;基く	もとづく	5	6	0	to be grounded on; to be based on; to be due to; to originate from
+揺;揺り	ゆり		1	0	vibration; flickering; jolting; tremor
+揺りかご;揺り籠;揺り篭;揺籠;揺篭;揺り籃;揺籃	ゆりかご		5	1	cradle
+空き;明き	あき		6	0	space; room; gap; emptiness|vacancy; opening; empty seat|free time; time to spare|disuse; unused thing
+決まり;決り;極まり;極り	きまり		6	0	rule; regulation|settlement; conclusion; end; agreement|habit; custom; habitual way|countenance in front of another person; face
+糺す;糾す;正す	ただす	5	5	1	to ascertain; to confirm; to verify; to make sure of
+梅雨明け;出梅	つゆあけ;しゅつばい=出梅		6	0	end of the rainy season
+硬さ;固さ;堅さ	かたさ		6	0	firmness; hardness; stiffness; honesty
+発起人	ほっきにん		6	0	originator; promoter
+揺るがす	ゆるがす	5	6	0	to shake; to swing; to sway; to shock
+基軸	きじく		4	0	basis; foundation; core; criterion
+基準法	きじゅんほう		4	0	basic law
+発揚	はつよう		0	0	exalting; raising; enhancing; rousing up
+固着	こちゃく		0	0	adherence; sticking (to); fixation
+知将;智将	ちしょう		0	0	skilled manager; resourceful general
+出しゃばる	でしゃばる	5	0	1	to intrude; to butt in; to meddle|to be forward; to be self-assertive; to show off; to be pushy
+発会	はっかい		1	0	opening a meeting; first meeting
+発布	はっぷ		1	0	proclamation; promulgation
+発露	はつろ		1	0	appearance; expression; manifestation
+出で立ち	いでたち		0	1	dress; outfit
+遺尿	いにょう		0	0	enuresis; bed wetting
+険しい顔	けわしいかお		0	0	grim face
+空振り	からぶり		4	0	striking (at something) and missing; swing and a miss; vain attempt
+空爆	くうばく		5	0	aerial bombing
+決め;極め	きめ		4	0	agreement; rule
+決め球	きめだま		4	0	winning pitch
+決勝点	けっしょうてん		4	0	winning point; winning goal; game point (tennis, etc.); finishing line
+決選投票;決戦投票	けっせんとうひょう		4	0	final vote; run-off ballot
+建設省	けんせつしょう		5	0	Ministry of Construction
+建築学	けんちくがく		4	0	architecture
+固定費	こていひ		4	0	fixed cost; fixed expense
+	ぺったり;ペッタリ		0	0	closely (sticking, clinging, etc.); tightly
+出来す;出かす	でかす	5	0	0	to do; to commit; to accomplish; to achieve
+寺社	じしゃ		1	0	temples and shrines
+空焚き;空だき;空焚;空炊き	からだき		0	0	heating a vessel without water in it; heating an empty pan, kettle, boiler, bathtub, etc.
+固溶体	こようたい		0	0	solid solution
+空対空ミサイル	くうたいくうミサイル		0	0	air-to-air missile
+空しくなる;虚しくなる	むなしくなる	5	0	0	to die; to expire
+腺病質	せんびょうしつ		0	0	scrofulosis; being in delicate health; lymphatic temperament
+腺熱	せんねつ		0	0	mononucleosis; glandular fever
+	ぺちゃくちゃ;ペチャクチャ		0	0	chattering; chit-chat; (ladies) prattle
+空下手	からへた		0	0	utterly lacking (in ability); hopeless; useless; poor
+空取引;空取り引き	からとりひき;くうとりひき		0	0	fictitious transaction; paper transaction
+空室;空き室	あきしつ;くうしつ=空室		1	0	vacant or unoccupied room
+空株	からかぶ;くうかぶ		0	0	fictitious stock
+ペット屋	ペットや		0	0	pet store
+遺墨	いぼく		0	0	autographs (brushwork) of departed person
+空梅雨	からつゆ		0	0	(unusually) dry rainy season
+発句	ほっく		1	0	first 17-syllable verse of a renga|haiku|first five-syllable line of a tanka
+刷り;摺り;刷	すり		1	0	printing
+出走	しゅっそう		4	0	entry in a race
+寺参り	てらまいり		0	0	ritual visits to a temple
+揺籃	ようらん		0	0	cradle
+揺るぎ無い;揺るぎない	ゆるぎない	i	0	0	solid; firm; steady; unshakeable
+空念仏	そらねんぶつ;からねんぶつ		0	0	empty words
+出生届け;出生届	しゅっしょうとどけ;しゅっせいとどけ		0	0	birth registration
+発振機;発振器	はっしんき		0	0	oscillator
+出合い頭;出会い頭;出合頭;出会頭	であいがしら		1	0	in passing another (esp. colliding with oncoming traffic, bumping into a person); the moment two persons or objects meet
+寺子屋;寺小屋	てらこや		1	0	temple elementary school (during the Edo period)
+遺失物取り扱い所	いしつぶつとりあつかいじょ		0	0	lost and found office
+遺失者	いしつしゃ		0	0	owner of a lost article
+遺失品	いしつひん		0	0	lost article
+遺伝子治療	いでんしちりょう		0	0	gene therapy
+遺言者	ゆいごんしゃ		0	0	testator
+遺言執行者	ゆいごんしっこうしゃ		0	0	executor
+遺言補足書	ゆいごんほそくしょ		0	0	codicil
+遺留分	いりゅうぶん		0	0	heir's distributive share
+遺族年金	いぞくねんきん		0	0	survivor's pension or annuity
+遺族扶助	いぞくふじょ		0	0	survivor's benefit
+遺族給付	いぞくきゅうふ		0	0	survivor's benefit
+遺習	いしゅう		0	0	old customs
+遺産相続人	いさんそうぞくにん		0	0	heir; heiress; inheritor
+遺産相続税	いさんそうぞくぜい		0	0	inheritance tax
+遺産管理	いさんかんり		0	0	administration of an estate
+遺産管理人	いさんかんりにん		0	0	administrator of an estate
+遺集	いしゅう		0	0	collection of writings by the deceased
+遺棄貨物	いきかもつ		0	0	abandoned goods
+遺贈分	いぞうぶん		0	0	legal portion
+空元気;から元気;カラ元気	からげんき=空元気,から元気;カラげんき=カラ元気		0	0	putting on a brave face; put-on cheeriness; pretending one is fine; show of courage
+空中分解	くうちゅうぶんかい		1	0	mid-air breakage or disintegration
+空中写真	くうちゅうしゃしん		0	0	aerial photograph
+空中査察	くうちゅうささつ		0	0	aerial inspection
+空中細菌	くうちゅうさいきん		0	0	air-borne bacteria
+空中給油	くうちゅうきゅうゆ		0	0	aerial refueling; in-flight refueling
+空中滑走	くうちゅうかっそう		0	0	gliding
+空中衝突	くうちゅうしょうとつ		0	0	midair collision
+空中線	くうちゅうせん		0	0	antenna
+空中権	くうちゅうけん		0	0	air rights
+空中爆撃	くうちゅうばくげき		0	0	air-raid
+空文	くうぶん		0	0	dead letter
+空出張	からしゅっちょう		0	0	fictitious business trip
+空世辞	からせじ		0	0	flattery; lip service
+空写し	からうつし		0	0	clicking the shutter of a camera without taking a picture (because no film is loaded, or in order to advance the film)
+空っけつ;空っ穴	からっけつ;カラッケツ		0	1	flat broke; stone broke; penniless
+空目	そらめ		0	0	seeing something that isn't actually there; hallucination; mistaking for something or someone else|pretending not to see; looking the other way; turning a blind eye|looking upwards
+空気力学	くうきりきがく		0	0	aerodynamics
+空気口	くうきこう		0	0	vent
+空気圧縮機	くうきあっしゅくき		0	0	air compressor
+空気伝染	くうきでんせん		0	0	air-borne infection
+空気汚染	くうきおせん		0	0	air pollution
+空気抜き	くうきぬき		0	0	ventilator
+空気制動機	くうきせいどうき		0	0	air brake
+空気抵抗	くうきていこう		0	0	air resistance
+空気枕	くうきまくら		0	0	air cushion
+空気浴	くうきよく		0	0	air bath
+空気清浄機	くうきせいじょうき		0	0	air purifier
+空気感染	くうきかんせん		0	0	airborne infection
+空気銃	くうきじゅう		0	0	air gun; air rifle
+空気機械	くうききかい		0	0	pneumatic machinery
+空合い;空合	そらあい		0	0	weather|course of events
+空回り	からまわり		1	0	racing (of an engine); spinning one's wheels; running idle|fruitless effort; going nowhere; going round in circles
+空耳;そら耳	そらみみ		0	0	mishearing|(feigned) deafness|homophonic translation of song lyrics for comic effect
+空身	からみ		0	0	traveling alone and with little luggage (travelling)
+空佐	くうさ		0	0	(Self Defense Force's Air Force) colonel (defence); lieutenant; major
+空ぶかし;空吹かし;空ふかし	からぶかし=空ぶかし,空吹かし;からふかし=空吹かし,空ふかし		0	0	idling (of an engine)
+空売り	からうり		0	0	short selling
+空即是色	くうそくぜしき		0	0	emptiness is form; illusion of the reality of matter
+空谷	くうこく		0	0	lonely or uninhabited valley
+空返事	そらへんじ;からへんじ		0	0	absentminded response
+空泣き	そらなき		0	0	false or crocodile tears; feigned sadness
+空押し	からおし		0	0	embossing; inkless stamping
+空空;空々	くうくう		0	0	empty; vacant; void
+空発	くうはつ		0	0	explosion without effect; wasted bullets
+空軍力	くうぐんりょく		0	0	air power
+空っ風;乾っ風;からっ風	からっかぜ		0	0	cold, strong, dry wind
+空洞化現象	くうどうかげんしょう		0	0	hollowing-out phenomenon
+空挺作戦	くうていさくせん		0	0	aerial tactics
+空将	くうしょう		0	0	(Self Defense Force's Air Force) general (defence); lieutenant; major
+空茶	からちゃ		0	0	tea served without sweets
+空き家;空き屋;空家;明き家;空屋	あきや		4	0	vacant house; unoccupied house
+空威張り;空いばり	からいばり		0	0	bluffing; bluster; bravado
+空音	そらね		0	0	imitated cry (of an animal); lie
+空拳	くうけん		0	0	with bare hands; with or from nothing
+空荷	からに		0	0	lacking cargo; in ballast
+空き時間	あきじかん		0	0	free time
+空恥ずかしい	そらはずかしい	i	0	0	feeling ashamed or embarrassed without knowing why
+空笑い;そら笑い	そらわらい		0	0	feigned laughter
+空馬	からうま		0	0	unburdened horse
+空域	くういき		4	0	airspace
+空堀;空濠	からぼり		0	0	dry moat
+空尉	くうい		0	0	(Self Defense Force's Air Force) captain (defence); lieutenant
+空き殻	あきがら		0	0	empty shell
+空理空論	くうりくうろん		0	0	impractical or useless theory
+空惚ける;空とぼける	そらとぼける	1	0	0	to feign ignorance; to play dumb
+空釣り	からづり		0	0	fishing without bait
+空港使用料	くうこうしようりょう		0	0	landing fee
+空蒸し	からむし		0	0	steaming (of food)
+うろ覚え;空覚え;うろ憶え	うろおぼえ;そらおぼえ=空覚え		0	0	vague recollection; faint memory|rote memorization; rote memorisation
+空景気	からげいき		0	0	false or superficial prosperity
+空買い	からがい		0	0	buying on margin
+空証文	からしょうもん		0	0	empty promise
+空閑地	くうかんち		0	0	vacant lot or land
+空き間;空間	あきま		0	0	vacancy; room for rent or lease
+空間芸術	くうかんげいじゅつ		0	0	spatial art; space art; plastic arts; formative arts
+空夢	そらゆめ		0	0	fabricated dream
+空寝	そらね		0	0	feigned sleep; playing possum
+空解け	そらどけ		0	0	coming untied
+空想力	くうそうりょく		0	0	(power of) imagination
+空想的	くうそうてき		0	0	imaginary; fantastical; visionary; utopian
+空想家	くうそうか		0	0	dreamer; daydreamer; visionary
+空戦	くうせん		0	0	air battle; dogfight
+すきっ腹;空きっ腹	すきっぱら		0	0	empty stomach; hunger
+空電	くうでん		0	0	static
+空説	くうせつ		0	0	groundless rumor or story (rumour)
+空閨	くうけい		0	0	lonely, spouseless bedroom; bedroom of a neglected spouse
+空際	くうさい		0	0	horizon; point where the sky meets the earth
+空箱;空き箱	からばこ=空箱;あきばこ		0	0	empty box
+空蝉;虚蝉;現人	うつせみ;うつそみ;うつしおみ=現人		0	0	man of this world; the real world; temporal things|cast-off cicada shell; cicada
+空談	くうだん		0	0	gossip; chatter
+空論家	くうろんか		0	0	a doctrinaire
+空嘯く	そらうそぶく	5	0	0	to feign ignorance or unconcern
+空輸貨物	くうゆかもつ		0	0	air freight; airborne cargo
+空騒ぎ;から騒ぎ	からさわぎ		0	0	making a fuss|Much Ado about Nothing (Shakespeare)
+空襲警報	くうしゅうけいほう		0	0	air-raid alarm
+空クジ;空くじ;空籤	からクジ=空クジ;からくじ=空くじ,空籤		0	1	blank (ticket); unsuccessful lottery ticket
+発火点	はっかてん		1	0	point of ignition; flash point
+発心	ほっしん		0	0	spiritual awakening; resolution
+発会式	はっかいしき		0	0	opening ceremony
+発向	はっこう		0	0	departure for a specified destination
+発行日	はっこうび		0	0	date of issue or publication
+発行市場	はっこうしじょう		0	0	issue market
+発光体	はっこうたい		0	0	luminous body
+発光動物	はっこうどうぶつ		0	0	luminous animal
+発光植物	はっこうしょくぶつ		0	0	luminous plant
+発光塗料	はっこうとりょう		0	0	luminous paint
+発作的	ほっさてき		0	0	spasmodic(ally); fitful
+発走	はっそう		0	0	start (of a race); first race
+発売禁止	はつばいきんし		0	0	prohibition of sale
+発声法	はっせいほう		0	0	vocalization; vocalisation
+ぜんまい仕掛け;ばね仕掛け;発条仕掛け	ぜんまいじかけ=ぜんまい仕掛け,発条仕掛け;ばねじかけ=ばね仕掛け,発条仕掛け		0	0	clockwork (motor, etc.); spring action
+発言力	はつげんりょく		0	0	forcefulness of speech; influential voice
+発言者	はつげんしゃ		0	0	speaker
+発言権	はつげんけん		4	0	right to speak
+発育盛り	はついくざかり		0	0	period of rapid growth
+発育期	はついくき		0	0	growth period
+発明品	はつめいひん		0	0	invention
+発明家	はつめいか		1	0	inventor
+発信人	はっしんにん		0	0	sender of a message
+発音記号	はつおんきごう		0	0	phonetic symbol
+発射台	はっしゃだい		0	0	launching pad
+発射薬	はっしゃやく		0	0	propellant
+発起;発企	ほっき;はっき=発起		0	0	proposal; promotion|spiritual awakening; resolution
+発案	はつあん		4	0	suggestion; proposition; proposal; idea|submission (of a bill); motion; proposal
+発案権	はつあんけん		0	0	the right to introduce a bill or measure
+発展性	はってんせい		0	0	possibility; potential; expandability
+発航	はっこう		0	0	departure of a ship
+発馬	はつば		0	0	start (of a horse race)
+発動機;發動機	はつどうき		0	0	engine
+発情期	はつじょうき		0	0	mating season; estrus (oestrus); estrum; the rut
+発給	はっきゅう		4	0	issuance (e.g. of a passport); issuing
+発達心理学	はったつしんりがく		0	0	developmental psychology
+発想法	はっそうほう		0	0	way of thinking
+発意	はつい		0	0	idea; suggestion; plan
+発話	はつわ		0	0	utterance; speech
+発酵素	はっこうそ		0	0	a ferment
+発電子	はつでんし		0	0	armature
+発語	はつご;ほつご		0	0	speech; utterance; starting to speak|word used to start a sentence
+発駅	はつえき		0	0	starting (train) station
+発熱量	はつねつりょう		0	0	calorific value
+発頭人	ほっとうにん		0	0	originator; promoter
+発ガン物質;発がん物質;発癌物質	はつガンぶっしつ=発ガン物質;はつがんぶっしつ=発がん物質,発癌物質		0	0	carcinogen; carcinogenic substance
+発議	はつぎ;ほつぎ		1	0	proposal; suggestion; motion; initiative
+発艦	はっかん		0	0	aeroplane taking off from a warship (airplane)
+溌剌;溌溂;潑剌;潑溂;発剌	はつらつ;ハツラツ		0	1	lively; vigorous; sprightly; animated
+固体物理学	こたいぶつりがく		0	0	solid state physics
+固体燃料	こたいねんりょう		0	0	solid fuel
+固形物	こけいぶつ		0	0	solid (body); solid matter; solid food
+固形燃料	こけいねんりょう		0	0	solid fuel
+固定金利	こていきんり		0	0	fixed interest rate
+固ゆで;固茹で	かたゆで		0	0	hard-boiled
+固茹で卵	かたゆでたまご		0	0	hard-boiled egg
+哺乳期	ほにゅうき		0	0	lactation period
+竺学	じくがく		0	0	Indian studies; Buddhist studies
+建白書	けんぱくしょ		0	0	petition; memorial
+建て売り;建売り;建売	たてうり		1	0	constructing and selling a ready-built house
+建売住宅;建て売り住宅;建売り住宅	たてうりじゅうたく		0	0	ready-built house; built-for-sale house
+建国記念日	けんこくきねんび		0	0	National Foundation Day
+建具屋	たてぐや		0	0	joiner; carpenter; cabinetmaker
+建値;建て値	たてね		1	0	official market quotations; exchange rates
+建て掛け	たてかけ		0	0	under construction
+建設業	けんせつぎょう		0	0	construction industry; construction business
+建増し;建て増し	たてまし		0	0	building addition or extension; an annex
+建網;建て網;立網;立て網	たてあみ		0	0	fish trap; set net
+建築士	けんちくし		4	0	authorized architect and builder; licensed architect; registered architect
+建築物	けんちくぶつ		3	0	building; structure
+建築面積	けんちくめんせき		0	0	building area
+建築基準法	けんちくきじゅんほう		0	0	the Building Standards Act
+建築費	けんちくひ		0	0	building expenses; construction costs
+建築業者	けんちくぎょうしゃ		0	0	builder; constructor
+建ぺい率;建蔽率;建坪率	けんぺいりつ		0	0	building-to-land ratio; building coverage ratio; land coverage; site coverage
+建議者	けんぎしゃ		0	0	a proposer
+建議案	けんぎあん		0	0	proposition
+堅太り;固太り	かたぶとり		0	0	solidly built person
+十薬;毒痛み;蕺草	どくだみ;じゅうやく=十薬;ドクダミ		0	1	chameleon plant (Houttuynia cordata)
+うつけ者;空け者;呆気者	うつけもの		0	0	fool; blockhead; idiot; dunce
+痺れエイ;痺れえい;痺れ鱝;痺れ鱏	しびれエイ=痺れエイ;しびれえい=痺れえい,痺れ鱝,痺れ鱏;シビレエイ		0	1	electric ray (any ray of order Torpediniformes)
+獺祭	だっさい		0	0	arraying a number of reference books in order to compose poetry; literary composition crammed with maxims, ancient episodes, legends, etc.|otters lining a catch of fish on a river bank; (people) making offerings (esp. of fish)
+山犬;豺	やまいぬ		0	0	Japanese wolf (Canis lupus hodophilax, extinct)|wild dog
+基本的人権	きほんてきじんけん		0	0	fundamental human rights
+基本単位	きほんたんい		0	0	base unit (metre, etc.); standard unit
+基本給	きほんきゅう		0	0	base pay
+基地局	きちきょく		0	0	base station
+基準内賃金	きじゅんないちんぎん		0	0	fixed wages
+基準外賃金	きじゅんがいちんぎん		0	0	extra wages
+基幹産業	きかんさんぎょう		0	0	key industries
+基数	きすう		1	0	cardinal number|base; radix
+基線	きせん		0	0	base line
+基礎代謝	きそたいしゃ		0	0	basal metabolism
+基礎体温	きそたいおん		0	0	basal body temperature
+基礎的	きそてき		0	0	fundamental; basic
+基礎控除	きそこうじょ		1	0	basic or standard deduction
+出入国管理	しゅつにゅうこくかんり		0	0	immigration (and emigration) control
+出たて;出立て	でたて		0	0	right after coming out; just graduated
+出だし;出出し;出々し	でだし		0	0	start; beginning
+出っ尻	でっちり		0	0	protruding buttocks; big butt
+出好き	でずき;ですき		0	0	gadabout
+出走馬	しゅっそうば		0	0	horse entered in a race
+出来不出来	できふでき		0	0	uneven results
+出来損ない;出来そこない;でき損ない;出来損い;でき損い	できそこない		0	0	failure; defective article; dead loss; botch|good-for-nothing; worthless person; flop
+出し投げ	だしなげ		1	0	winning techniques where the opponent is thrown without close bodily contact
+出版権	しゅっぱんけん		0	0	publishing rights; publication right; right to publish
+出始め	ではじめ		0	0	first appearance (of the season)
+出ずっぱり;出突っ張り;出ずっ張り	でずっぱり;でづっぱり=出突っ張り		0	0	being on stage without respite; performing continuously|staying out the entire time; being in attendance continuously (e.g. at a meeting)
+出校	しゅっこう		0	0	going to or leaving school
+出産率	しゅっさんりつ		0	0	birthrate
+出歯亀;出歯かめ	でばかめ;でばがめ=出歯亀		0	0	voyeur; Peeping Tom
+出穂	しゅっすい		0	0	appearance of ears of grain
+連子;櫺子	れんじ		0	0	latticework
+知者;智者	ちしゃ;ちさ		0	0	sage; wise man; wise person; man of wisdom|buddha; bodhisattva; enlightened priest
+知勇;智勇	ちゆう		0	0	wisdom and courage
+知略;智略	ちりゃく		0	0	ingenuity; resourcefulness
+知歯;智歯	ちし		0	0	wisdom tooth
+知徳;智徳	ちとく		0	0	knowledge and virtue
+知慮;智慮	ちりょ		0	0	foresight; wisdom; sagacity
+知謀;智謀	ちぼう		0	0	ingenuity; resourcefulness
+知嚢;智嚢	ちのう		0	0	wits; brains
+決水	けっすい		0	0	water bursting through (a dike)
+決まり手;決り手;極り手	きまりて		1	0	clincher; winning technique; official winning technique
+決河	けっか		0	0	river breaking through (its dikes)
+決定論	けっていろん		0	0	determinism
+決め所;極め所	きめどころ		0	0	crucial point|perfect chance; golden opportunity
+決断力	けつだんりょく		0	0	decisiveness
+決勝線	けっしょうせん		0	0	goal line
+決算日	けっさんび		0	0	settlement day; day of reckoning
+決算報告	けっさんほうこく		0	0	financial statement
+決算期	けっさんき		0	0	accounting period
+決闘状	けっとうじょう		0	0	dueling challenge
+決議文	けつぎぶん		0	0	written resolution
+決議事項	けつぎじこう		0	0	resolutions
+決議案	けつぎあん		0	0	resolutions
+決議権	けつぎけん		0	0	voting rights
+決議機関	けつぎきかん		0	0	voting body; caucus
+壺皿	つぼざら		0	0	small, deep dish; dice cup
+つぼ焼き;壺焼き;壷焼き;壺焼;壷焼	つぼやき		0	0	shellfish cooked in its own shell (esp. turban shell)|food cooked in a crockpot
+囃子方;噺子方	はやしかた		0	0	(noh) musician; orchestra leader
+葺き板	ふきいた		0	0	shingles
+寺男	てらおとこ		0	0	male temple employee (esp. one who does odd jobs)
+寺銭	てらせん		0	0	fee charged by a gambling house; house cut; banker's fee
+揺曳	ようえい		0	0	flutter; linger
+揺籃の地	ようらんのち		0	0	birthplace
+立て付け;建て付け;建付け;建てつけ;立付け;立てつけ	たてつけ		0	0	fitting (e.g. door, window); fit|succession; continuation; series; sequence
+険峻;嶮峻;剣峻	けんしゅん		0	0	steep; precipitous
+険難;嶮難	けんなん		0	0	steep; dangerous
+建て直す;建直す;建てなおす	たてなおす	5	0	0	to rebuild; to reconstruct
+建て替える	たてかえる	1	0	0	to rebuild; to reconstruct
+出し切る;出しきる	だしきる	5	1	0	to use up (all one's strength, ideas, etc.); to exert oneself; to do one's best
+出外れる	ではずれる	1	0	0	to be or lie just outside of
+出来すぎる;出来過ぎる	できすぎる	1	0	0	to be too much; to be too good to be true
+葺き替える	ふきかえる	1	0	0	to reroof; to rethatch; to retile
+揺り返す	ゆりかえす	5	0	0	to shake back
+ペン軸	ペンじく		0	0	penholder
+出陳	しゅっちん		0	0	submitting (something) to an exhibition
+出藍の誉れ	しゅつらんのほまれ		0	0	surpassing one's master
+揺動	ようどう		0	0	titubation; shaking; swinging
+揺らめく	ゆらめく	5	0	0	to flicker; to quiver; to waver; to sway
+揺さぶり;揺さ振り	ゆさぶり		4	0	shaking; jolting|shaking up (e.g. one's adversary); flustering (someone)
+空きを埋める	あきをうめる	1	0	0	to fill a gap
+遺憾にたえない;遺憾に堪えない	いかんにたえない	i	0	0	deeply regrettable
+俺たち;俺達	おれたち		0	0	we; us
+固い約束	かたいやくそく		0	0	solemn promise
+固練りコンクリート	かたねりコンクリート		0	0	stiff-consistency concrete
+空手の型	からてのかた		0	0	kata (in karate)
+空約束	からやくそく		0	0	empty promise
+棺に納める	かんにおさめる	1	0	0	to lay in a coffin
+棺を覆う	かんをおおう	5	0	0	to cover a coffin; to die
+基教	ききょう		0	0	Christianity
+基源	きげん		0	0	ingredient (of a traditional Chinese medicine)
+空圧	くうあつ		0	0	air pressure; pneumatic pressure
+空軍大尉	くうぐんたいい		0	0	air force captain
+空曹	くうそう		0	0	noncommissioned officer of the Japanese Air Self Defense Forces (Defence)
+空を掴む;空をつかむ	くうをつかむ	5	0	0	to grasp at the air
+決心が鈍る	けっしんがにぶる	5	0	0	to waver in one's resolution
+決心が揺らぐ	けっしんがゆらぐ	5	0	0	to lose one's resolve; to have one's resolution waver
+決心を固める	けっしんをかためる	1	0	0	to make a firm resolution
+決定稿	けっていこう		0	0	final manuscript
+決意が固い	けついがかたい	i	0	0	firmly determined
+決を取る;決を採る;決をとる	けつをとる	5	0	0	to take a vote
+険しい山	けわしいやま		0	0	steep mountain; craggy mountain
+建築中	けんちくちゅう		0	0	under construction
+出穂期	しゅっすいき		0	0	sprouting season (of ears of grain)
+摺本	しょうほん		0	0	folded book
+寺格	じかく		0	0	status of a Buddhist temple
+空を覆う;空を蓋う	そらをおおう	5	0	0	to cover up the sky (e.g. smoke)
+空を飛ぶ	そらをとぶ	5	0	0	to fly in the air
+建て直し;建直し	たてなおし		0	0	re-erection; rebuilding
+智日	ちにち		0	0	Chile and Japan
+出	で		5	0	coming out; going out; outflow; efflux|attending (work); appearing (on stage); one's turn to go on|start; beginning|origins; background; person (or item) originating from ...; graduate of ...|architectural member that projects outward
+発達を促す	はったつをうながす	5	0	0	to accelerate development
+頁付け	ページづけ		0	0	pagination
+空中落下	くうちゅうらっか		0	0	air pluviation; pluviate
+基底構造	きていこうぞう		0	0	base structure; underlying structure
+基底部門	きていぶもん		0	0	base component
+ＰＥＴボトル	ペットボトル		0	1	PET bottle (clear plastic beverage bottle)
+出塁率	しゅつるいりつ		0	0	on-base percentage
+空穴	からけつ		0	0	flat or stone broke
+基準点	きじゅんてん		0	0	point of reference; reference point
+基礎科学	きそかがく		0	0	basic science
+基本語	きほんご		0	0	basic vocabulary item
+空間感覚	くうかんかんかく		0	0	sense of space
+空気穴	くうきあな		0	0	air vent (hole)
+空調設備	くうちょうせつび		0	0	air conditioner
+建設機械	けんせつきかい		0	0	construction machinery
+建設工事	けんせつこうじ		0	0	construction work
+建設費	けんせつひ		0	0	construction (building) costs
+建築業	けんちくぎょう		0	0	building industry; construction industry; building trade
+建築現場	けんちくげんば		0	0	building (construction) site
+固定票	こていひょう		1	0	solid (an assured, a safe) vote; solid (assured) support
+出演料	しゅつえんりょう		0	0	performance fee (actor, singer, etc.)
+出国手続き	しゅっこくてつづき		0	0	departure (sailing) formalities
+出世魚	しゅっせうお		0	0	fish that are called by different names as they grow larger
+出席日数	しゅっせきにっすう		0	0	number of days (times) one has attended
+出張旅費	しゅっちょうりょひ		0	0	travel expenses; travel(ing) allowance
+出頭命令	しゅっとうめいれい		0	0	(issuing) order requiring somebody to report personally (to a police station); subpoena
+出発時間	しゅっぱつじかん		0	0	starting (departure) time
+出力端子	しゅつりょくたんし		0	0	output terminal
+発案者	はつあんしゃ		0	0	original proposer; originator; proponent; initiator
+発色現像	はっしょくげんぞう		0	0	colour development (of photographs); color development; chromogenic development
+発信局	はっしんきょく		0	0	sending office
+発声器官	はっせいきかん		0	0	vocal organs
+発達段階	はったつだんかい		0	0	developmental stage
+発着所	はっちゃくじょ		0	0	landing place (e.g. for steamers); station (e.g. bus); terminal
+発展的解消	はってんてきかいしょう		0	0	dissolution of several sections into a new organization (organisation)
+発売元	はつばいもと		0	0	original seller; sales agency
+発泡剤	はっぽうざい		0	0	foaming agent
+発明者	はつめいしゃ		0	0	inventor
+決まって;極まって;決って	きまって		5	0	always; without fail; invariably; usually
+決選	けっせん		0	0	final election; run-off
+建学	けんがく		1	0	foundation of a school
+棺;柩	かん=棺;ひつぎ;きゅう=柩		4	0	coffin; casket
+決	けつ		4	0	decision; vote
+鵺;鵼	ぬえ		0	0	Japanese chimera; mythical creature with a monkey's head, tanuki's body, tiger's limbs, and a snake tail|White's thrush (Zoothera dauma)|mysterious person; person of unknown character; enigma
+発問	はつもん		0	0	asking or putting a question; questioning
+ページ組み	ページぐみ		0	0	paging
+ペーパー電池	ペーパーでんち		0	0	paper cell
+ペガスス座	ペガススざ		0	0	Pegasus (constellation); the Winged Horse
+ペスト菌	ペストきん		0	0	plague bacillus (Yersinia pestis)
+ペット病	ペットびょう		0	0	pet-communicated infection
+ペプチド結合	ペプチドけつごう		0	0	peptide bond
+ペルシャ猫;ペルシア猫	ペルシャねこ=ペルシャ猫;ペルシアねこ=ペルシア猫		0	0	Persian cat
+ペルシュロン種	ペルシュロンしゅ		0	0	Percheron
+ペルセウス座	ペルセウスざ		0	0	Perseus (constellation)
+遺棄罪	いきざい		0	0	abandonment
+遺言証書	いごんしょうしょ		0	0	testamentary document
+遺族補償	いぞくほしょう		0	0	compensation to the bereaved family
+遺存種	いそんしゅ;いぞんしゅ		0	0	relict (species)
+遺伝子バンク	いでんしバンク		0	0	gene bank
+遺伝子型	いでんしがた		0	0	genotype
+遺伝子組み換え;遺伝子組換え	いでんしくみかえ		0	0	gene recombination|genetically modified; GM
+遺伝子操作	いでんしそうさ		0	0	gene manipulation
+遺伝子突然変異	いでんしとつぜんへんい		0	0	gene mutation
+遺筆	いひつ		0	0	writing left by the deceased
+発効日	はっこうび		0	0	effective date
+	ペンタブレット;ペン・タブレット		0	0	pen tablet
+遺伝子多型	いでんしたがた		0	0	polymorphisms
+	ペンダントトップ;ペンダント・トップ		0	0	pendant (jewellery)
+建玉	たてぎょく		0	0	position (in finance: amount of a security either owned or owed by an investor or dealer); open interest; outstanding account; sales or purchase contract
+出る杭は打たれる	でるくいはうたれる		0	0	the nail that sticks out gets hammered down; people that stick out too much get punished|tall trees catch much wind; people that excel at something become disliked
+	ペイテレビ;ペイ・テレビ		0	0	pay TV; pay television
+	ペイパービュー		0	0	pay-per-view
+遺伝子療法	いでんしりょうほう		0	0	gene therapy
+遺伝性疾患	いでんせいしっかん		0	0	hereditary disease; hereditary disorder
+基幹業務	きかんぎょうむ		0	0	mission-critical task; business-critical matter
+空挺師団	くうていしだん		0	0	Airborne Division
+空挺旅団	くうていりょだん		0	0	Airborne Brigade
+決定投票	けっていとうひょう		0	0	casting vote
+建設国債	けんせつこくさい		0	0	construction debt
+出稼ぎ労働者	でかせぎろうどうしゃ		0	0	migrant worker; economic nomad
+出会い系サイト	であいけいサイト		0	0	online dating Web site
+出血熱	しゅっけつねつ		0	0	hemorrhagic fever
+出自	しゅつじ		1	0	origin; birthplace|descent; lineage; ancestry; stock
+出世第一主義	しゅっせだいいちしゅぎ		0	0	careerism
+腺ペスト	せんペスト		0	0	bubonic plague
+発ガン性物質;発がん性物質;発癌性物質	はつガンせいぶっしつ=発ガン性物質;はつがんせいぶっしつ=発がん性物質,発癌性物質		0	0	carcinogen; carcinogenic substance
+発疹チフス	はっしんチフス;ほっしんチフス		0	0	typhus (epidemic)
+発声投票	はっせいとうひょう		0	0	voice vote
+発砲事件	はっぽうじけん		0	0	shooting incident
+	ペアルック;ペア・ルック		0	0	matching clothing worn by couples
+	ペソ		0	0	peso
+	ペットショップ;ペット・ショップ		0	0	pet shop
+片	ペンス		0	1	pence (monetary unit)
+波斯	ペルシャ;ペルシア;ハルシャ		0	1	Persia
+空で言う;そらで言う	そらでいう	5	0	0	to speak from memory
+空で読む;そらで読む	そらでよむ	5	0	0	to recite from memory
+空で歌う;そらで歌う	そらでうたう	5	0	0	to sing from memory
+空で覚える;そらで覚える	そらでおぼえる	1	0	0	to learn by heart (rote); to memorize; to memorise
+遺憾なく;遺憾無く;如何なく;如何無く	いかんなく		0	0	amply; sufficiently; fully; completely
+固唾	かたず;かたづ		0	0	saliva held in one's mouth during times of tension
+	ぺちゃんこ;ぺしゃんこ;ぺっちゃんこ;ぺったんこ;ペッタンコ;ぺたんこ		0	0	crushed flat; flattened; squashed; flat-topped|flat-chested girl|sound of a sticky rice cake sticking to something
+	ぺろりと;ぺろっと		0	0	while sticking out one's tongue
+基盤ソフト	きばんソフト		0	0	software infrastructure; underlying software
+建て込む;建込む	たてこむ	5	0	0	to be built up; to be crowded with houses
+	ぺこん;ぺこり;ぺこりん		0	0	sound of thin metal or plastic surface caving in and springing back|action of quickly bowing or lowering one's head; (with a) bob of the head
+	ペーパーワーク		0	0	paperwork
+空の旅	そらのたび		0	0	air travel; air trip
+空高く	そらたかく		0	0	high in the sky
+空高い	そらたかい	i	0	0	high in the sky
+揺り落とす;ゆり落とす	ゆりおとす	5	0	0	to shake down (e.g. nuts from a tree)
+ペン胼胝	ペンだこ		0	0	callus on one's middle finger (from writing)
+鷺草	さぎそう;サギソウ		0	1	fringed orchid (Pecteilis radiata); white egret flower; sagiso
+空白文	くうはくぶん		0	0	empty statement
+空白文字	くうはくもじ;くうはくもんじ		0	0	space character
+俺様;己様	おれさま		0	0	I; me|self-centered man; egotistical man; pompous man
+決定戦	けっていせん		0	0	deciding match; play-off; runoff
+決り手係;決まり手係	きまりてがかり		0	0	coach announcing the winner and winning technique
+出張費	しゅっちょうひ		0	0	travel expenses
+出バン	でバン;デバン		0	1	unloading goods from a container truck, etc.
+オレオレ詐欺;おれおれ詐欺;俺俺詐欺;俺おれ詐欺;おれ俺詐欺	オレオレさぎ=オレオレ詐欺;おれおれさぎ=おれおれ詐欺,俺俺詐欺,俺おれ詐欺,おれ俺詐欺		0	0	phone scam involving calls from pretended relatives in distress
+固い話	かたいはなし		0	0	serious topic (of conversation)
+建具師	たてぐし		0	0	woodworker; joiner
+痺れを切らす;しびれを切らす;痺れをきらす	しびれをきらす	5	0	0	to get tired of waiting; to grow impatient
+出産手当;出産手当て	しゅっさんてあて		0	0	maternity allowance; childbirth allowance
+遺憾千万	いかんせんばん		0	0	highly regrettable; utterly deplorable
+知者不惑;智者不惑	ちしゃふわく		0	0	a wise person always follows the right course; a wise man never wavers
+知勇兼備;智勇兼備	ちゆうけんび		0	0	having both wisdom and courage
+靫;空穂;靱	うつぼ;うつお		0	0	quiver (of arrows; cylindrical)
+遺体袋	いたいぶくろ		0	0	body bag
+出席部長	しゅっせきぶちょう		0	0	assistant section or department manager
+藺	い;イ		0	1	soft rush (Juncus effusus var. decipiens); common rush
+い草;イ草;藺草	いぐさ=い草,藺草;イぐさ=イ草;イグサ		0	0	soft rush (Juncus effusus var. decipiens); common rush
+空木;卯木	うつぎ		0	0	deutzia; Deutzia crenata
+虚;空;洞	うろ;うつお;うつほ;うつせ=虚,空		0	0	hollow; cavity; hole
+出しすぎる;出し過ぎる	だしすぎる	1	0	0	to overdo something (speed, exertion, etc.)
+空ける;虚ける	うつける	1	0	0	to become empty (hollow)|to relax from a tense situation into a vacant or absent minded state
+知恵才覚;智恵才覚	ちえさいかく		0	0	having wisdom and resources; being clever and talented
+知恵分別;智恵分別	ちえふんべつ		0	0	wisdom and good (common sense) judgment
+空転国会	くうてんこっかい		0	0	stalled session of the Diet (Japanese Parliament)
+固陋頑迷	ころうがんめい		0	0	obstinate; stubborn; hard-headed; pigheaded
+出世街道	しゅっせかいどう		0	0	highway to success
+出没自在	しゅつぼつじざい		0	0	appearing and disappearing at will; elusive; phantom-like
+出前講師	でまえこうし		0	0	lecturer on demand; guest speaker on demand
+発菩提心	はつぼだいしん		0	0	deciding to embrace Buddhism; deciding to seek enlightenment; seeking to have religious awakening
+	ペーパーレス		0	0	paperless
+撥水;発水	はっすい		0	0	water repellency
+空乏層	くうぼうそう		0	0	depletion layer (of transistor)
+出来っこない	できっこない		0	1	can never be able to
+揺蕩う;猶予う	たゆたう	5	0	1	to sway to and fro; to drift about; to flutter; to flicker|to be fickle; to be irresolute; to vacillate; to waver
+	ペットロス;ペット・ロス		0	0	emotional effect on pet owners from losing their pet
+基本法	きほんほう		0	0	fundamental law; basic (organic) law
+	ペイントボール		0	0	paintball
+ペンキ屋	ペンキや		0	0	painter (of buildings, etc.)
+	ペキニーズ		0	0	Pekinese (dog)
+	ペクチン		0	0	pectin; pectine
+	ペセタ		0	0	peseta (former Spanish currency)
+空	くう		0	0	empty air; sky|shunyata; emptiness; the lack of an immutable intrinsic nature within any phenomenon|air force|fruitlessness; meaninglessness|void (one of the five elements)
+出産休暇	しゅっさんきゅうか		0	0	maternity leave; eight weeks of compulsory leave following childbirth, plus an optional further six weeks|paternity leave
+固練り	かたねり		0	0	stiff consistency; thick paste
+かた焼き;かた焼;堅焼き;固焼き;堅焼;固焼	かたやき		0	0	hard-baked; hard
+ペンキ塗り	ペンキぬり		0	0	painting (houses, fences, etc.)
+ペン書き	ペンがき		0	0	writing or drawing in ink
+知;智	ち		0	0	wisdom|jnana (higher knowledge)
+空気圧	くうきあつ		0	0	air pressure (of tires)
+建設労働者	けんせつろうどうしゃ		0	0	construction worker
+発泡酒	はっぽうしゅ		0	0	happōshu; low-malt beer-like beverage|sparkling wine; sparkling liquor; sparkling alcohol
+	パンセ;ペンセ		0	0	thought; idea
+	ペドフィリア		0	0	pedophilia
+片尼	ペニー		0	1	penny (monetary unit); pence
+叺	かます		0	0	straw bag
+寺内	じない		0	0	inside a temple
+出やすい	でやすい	i	0	0	tending to break out or project easily
+	ペーパータオル;ペーパー・タオル		0	0	paper towel (esp. for drying one's hands); paper hand towel
+建久	けんきゅう		0	0	Kenkyū era (1190.4.11-1199.4.27)
+建仁	けんにん		0	0	Kennin era (1201.2.13-1204.2.20)
+建永	けんえい		0	0	Ken'ei era (1206.4.27-1207.10.25)
+建暦	けんりゃく		0	0	Kenryaku era (1211.3.9-1213.12.6)
+建保	けんぽう		0	0	Kenpō era (1213.12.6-1219.4.12)
+建長	けんちょう		0	0	Kenchō era (1249.3.18-1256.10.5)
+建治	けんじ		0	0	Kenji era (1275.4.25-1278.2.29)
+建武	けんむ		0	0	Kenmu era (of unified Japan) (1334.1.29-1336.2.29); Kenmu era (of the Northern Court) (1336.2.29-1338.8.28)
+建徳	けんとく		0	0	Kentoku era (of the Southern Court) (1370.7.24-1372.4.?)
+出発当日	しゅっぱつとうじつ		0	0	day of departure
+空手着	からてぎ		0	0	karate gi; karate uniform
+寺号	じごう		0	0	temple's name
+建設業者	けんせつぎょうしゃ		0	0	general (civil engineering and construction) contractor
+ペイ中	ペイちゅう		0	0	heroin addict
+寺中	じちゅう		0	0	in a temple; inside temple grounds|sub-temple
+決定打	けっていだ		0	0	decisive blow|game-winning hit (e.g. in baseball)
+	ペヨーテ		0	0	peyote
+寺社奉行	じしゃぶぎょう		0	0	governmental position of the shogunate, responsible for the management of temples and shrines
+空席待ち	くうせきまち		0	0	stand-by (on an airplane)
+出入国管理及び難民認定法	しゅつにゅうこくかんりおよびなんみんにんていほう		0	0	Immigration Control and Refugee Recognition Act
+出世コース	しゅっせコース		0	0	career track; promotional track; fast track; upward mobility
+基本理念	きほんりねん		0	0	basic principle; fundamental principle
+発光分光法	はっこうぶんこうほう		0	0	emission spectrography
+発破をかける;ハッパを掛ける;発破を掛ける	ハッパをかける=ハッパを掛ける;はっぱをかける=発破をかける,発破を掛ける	1	0	1	to set off an explosive|to start a fire under someone; to motivate someone with rough words
+空引き;空引	そらびき		0	0	loom; traditional loom
+空引き機	そらびきばた		0	0	loom; traditional loom
+発条秤;ばね秤	ばねばかり		0	0	spring balance; spring scale; pull tension gauge
+固有種	こゆうしゅ		0	0	endemic species
+基礎構造	きそこうぞう		0	0	infrastructure
+かたいことは言いっこなし;硬いことは言いっこなし;固いことは言いっこなし	かたいことはいいっこなし		0	0	let's put formalities aside; let's not speak so stiffly
+	ペールホワイト;ペール・ホワイト		0	0	pale white
+基本原則	きほんげんそく		0	0	fundamental principle; basic principle; general principle
+遺恨十年	いこんじゅうねん		0	0	grudge of ten years' standing; harbouring a grudge for many years
+建前主義	たてまえしゅぎ		0	0	tokenism; appearance for appearance's sake
+	ペンシルベニアダッチ;ペンシルベニア・ダッチ		0	0	Pennsylvania Dutch; Pennsylvania German
+揺らぎ	ゆらぎ		3	0	tremor; fluctuation
+鵺的;ぬえ的;ヌエ的	ぬえてき=鵺的,ぬえ的;ヌエてき=ヌエ的		0	0	mysterious; strange; sphinx-like; enigmatic
+できるだけ早く;出来るだけ早く	できるだけはやく		3	0	as soon as possible
+出格	しゅっかく		0	0	elative
+空気ギター	くうきギター		0	0	air guitar
+	ぺたぺた		0	0	sound of a flat surface repeatedly making contact with something|applying a seal or stamp again and again; pasting (paper) all over|daubing; smearing
+	ぺちゃぺちゃ		0	0	chatter; prattle|lapping (up); slurping|sound of juicy food being bitten into
+基調講演	きちょうこうえん		0	0	keynote speech
+	ピーカン;ペカン		0	0	pecan (Carya illinoinensis)
+建設中	けんせつちゅう		0	0	under construction
+つぼを心得る;壺を心得る	つぼをこころえる	1	0	0	to understand the essence; to catch the main points
+固定電話	こていでんわ		0	0	landline telephone; fixed-line telephone
+固電	こでん		0	0	landline telephone; fixed-line telephone
+空コン	からコン		0	0	empty (e.g. intermodal containers in the transport industry)
+出る所に出る;出るところに出る	でるところにでる	1	0	0	to go wherever one has to go (to get a matter settled, e.g. the court)
+出る幕ではない	でるまくではない		0	0	it is none of one's business; it is not one's place to say (do) something
+ペルシャ絨毯	ペルシャじゅうたん		0	0	Persian carpet
+	ペーパーカップ;ペーパー・カップ		0	0	paper cup
+発作性	ほっさせい		0	0	paroxysmal
+遺伝子研究	いでんしけんきゅう		0	0	genetic research
+決まり事;決まりごと	きまりごと		0	0	rule; established routine; standard operating procedure; SOP
+北京ダック	ペキンダック		0	0	Peking duck
+出納責任者	すいとうせきにんしゃ		0	0	person appointed by an electoral nominee to be in charge of their campaign-fund accounting
+極め出し;決め出し	きめだし		0	0	arm-barring force out; locking arms around an opponent and pushing him out of the ring
+すり合わせる;摺り合わせる;擦り合わせる;すり合せる;摺り合せる;擦り合せる	すりあわせる	1	0	0	to rub together|to reconcile (ideas, proposals, plans); to compare and adjust
+発泡性	はっぽうせい		0	0	effervescence; fizziness; foamability
+発酵病	はっこうびょう		0	0	zymotic disease
+空室あり;空室有り	くうしつあり		0	0	vacant rooms available
+	ペットフード;ペット・フード		3	0	pet food
+発火装置	はっかそうち		0	0	incendiary device
+建設業界	けんせつぎょうかい		0	0	(world of the) construction industry
+基本料金	きほんりょうきん		3	0	basic rate (i.e. excluding optional service fees, usage charges, etc.); basic charge; base cost; base price
+ペース配分	ペースはいぶん		0	0	pacing (e.g. in athletics, etc.); pacing oneself
+ペアを組む	ペアをくむ	5	0	0	to form a pair (pairs); to partner
+基本金	きほんきん		0	0	fund; endowment
+基本産業	きほんさんぎょう		0	0	basic industries
+基本ルール	きほんルール		0	0	basic rule
+鷺	さぎ;サギ		0	1	heron (Ardeidae)
+金椀;鋺	かなまり;かなわん=金椀		0	0	small metal bowl
+デキ婚;でき婚;出来婚	デキこん=デキ婚;できこん=でき婚,出来婚		0	0	marriage due to unintended pregnancy; shotgun wedding
+発育発達	はついくはったつ		0	0	physical growth and development
+	ぺんぺん		0	0	smack; spanking
+出世物語	しゅっせものがたり		0	0	success story
+すり合わせ;擦り合わせ;摺り合わせ;すり合せ;擦り合せ;摺り合せ	すりあわせ		0	0	comparing and adjusting; reconciling; knocking into shape; bouncing of ideas, opinions, etc. off each other to obtain a fine-tuned integrated whole|lapping; precision surface finishing; mating by rubbing together|margination
+基本ソフト	きほんソフト		0	0	operating system; OS
+空箸	そらばし		0	0	touching a food with one's chopsticks, then removing them without taking it (a breach of etiquette)
+固定費用	こていひよう		0	0	fixed cost
+固定為替相場制	こていかわせそうばせい		0	0	fixed exchange rate system
+ペンは剣よりも強し	ペンはけんよりもつよし		0	0	the pen is mightier than the sword
+発行機関	はっこうきかん		0	0	issuing authority
+空然	くうぜん		0	0	vacant and unthinking|something that should be there is not
+	ペルソナ		0	0	persona
+	ペルソナノングラータ		0	0	persona non grata
+摺り染め;摺り染;摺染	すりぞめ		0	0	coloring fabric by placing a paper stencil over it and brushing on the dye; fabric colored in such a manner
+発頭;癶	はつがしら		0	0	kanji "dotted tent" radical (radical 105)
+発頭	ほっとう		0	0	origin; promotion|originator; promoter
+空気を読む	くうきをよむ	5	0	0	to read the situation; to sense the mood
+	ペンネ		0	0	penne
+基	き		0	0	group|(free) radical|counter for installed or mounted objects (e.g. stone lanterns, gravestones, satellites)
+遺伝的浮動	いでんてきふどう		0	0	genetic drift
+発行官庁	はっこうかんちょう		0	0	issuing authority
+	ペッパーミル;ペッパー・ミル		0	0	pepper mill
+空メール	からメール		0	0	blank email (e.g. for signing up to an email list)
+	ペタンク		0	0	pétanque; petanque
+空気入れ	くうきいれ		0	0	air pump; bicycle pump
+ゆりかごから墓場まで;揺りかごから墓場まで;揺り籠から墓場まで;揺籃から墓場まで;揺り籃から墓場まで	ゆりかごからはかばまで		0	0	from the cradle to the grave
+ＰＥＴ	ペット		0	0	polyethylene terephthalate; PET|positron emission tomography; PET
+発情周期	はつじょうしゅうき		0	0	estrous cycle
+	ペプチドホルモン;ペプチド・ホルモン		0	0	peptide hormone
+寺入り	てらいり		0	0	to enrol in a temple school; child enrolled in a temple school|incarcerating a criminal in a temple as a form of punishment (popular during the latter Muromachi and Azuchi-Momoyama periods)|to go to a temple and repent (following a disaster, etc.)
+出納帳	すいとうちょう		0	0	receipt journal
+	ペスカトーレ		0	0	pescatore (used in reference to Italian dishes with seafood)
+ペルシア戦争;ペルシャ戦争	ペルシアせんそう=ペルシア戦争;ペルシャせんそう=ペルシャ戦争		0	0	Persian Wars
+遺伝子座	いでんしざ		0	0	genetic locus
+	ペペロンチーノ		0	0	spaghetti aglio, olio e peperoncino; spaghetti aglio e olio; spaghetti with garlic, olive oil, and dried red chili flakes|capsicum; chili pepper; cayenne; red pepper
+鷺苔	さぎごけ;サギゴケ		0	1	Miquel's mazus (species of small flowering plant, Mazus miquelii)
+	ペニバン		0	0	strap-on dildo
+出て行く;出ていく;出てゆく	でていく=出て行く,出ていく;でてゆく=出て行く,出てゆく	5	0	0	to go out and away; to leave
+基本情報	きほんじょうほう		0	0	basic information
+遺伝子疾患	いでんししっかん		0	0	genetic disorder
+	ペッカリー		0	0	peccary (Tayassuidae spp.)
+発音器	はつおんき		0	0	sound-producing organ (esp. of land-dwelling vertebrates and insects)
+発音器官	はつおんきかん		0	0	sound-producing organ (i.e. speech organs of mammals, wings of insects)
+ペロポネソス戦争	ペロポネソスせんそう		0	0	Peloponnesian War
+基底状態	きていじょうたい		0	0	ground state
+出エジプト記;出埃及記	しゅつエジプトき		0	0	Book of Exodus (Bible)
+ペトロの手紙一	ペトロのてがみいち		0	0	First Epistle of Peter (book of the Bible)
+ペトロの手紙二	ペトロのてがみに		0	0	Second Epistle of Peter (book of the Bible)
+ペルム紀	ペルムき		0	0	Permian period
+ペルセウス座流星群	ペルセウスざりゅうせいぐん		0	0	Perseids
+空劫	くうこう;くうごう		0	0	the kalpa of nothingness (the final aeon of the universe)
+	ペイズリー;ペーズリー		0	0	paisley (design); paisley motif
+空気タンク	くうきタンク		0	0	air tank (scuba)
+空気袋	くうきふくろ		0	0	air sac; bladder; air bag; windbag
+決定木	けっていぎ		0	0	decision tree
+揺すり蚊;揺り蚊;揺蚊	ゆすりか;ユスリカ		0	1	chironomid; nonbiting midge (any insect of family Chironomidae)
+イグサ科;藺草科	イグサか=イグサ科;いぐさか=藺草科		0	0	Juncaceae; rush family
+	べ;ぺ;べえ		0	0	word used at sentence-end (like a particle) to indicate speculation, volition or invitation|familiar suffix used after a personal name
+空間識失調	くうかんしきしっちょう		0	0	loss of equilibrium; vertigo
+壺;壷	こ		0	0	hu (ancient Chinese vessel shaped like a vase, usually used to store alcohol)
+出してくれる;出して呉れる	だしてくれる	1	0	0	to take out (e.g. garbage); to put out (e.g. dishes on table); to serve (e.g. meal); to get out (e.g. food from cupboard)
+俺っち	おれっち		0	0	we; us|I; me
+ペレーの毛	ペレーのけ		0	0	Pele's hair (threads of volcanic glass formed in mid-air)
+	ペントース		0	0	pentose
+基	もとい		0	0	cause
+	ページプリンター;ページ・プリンター		0	0	page printer
+発毛	はつもう		0	0	new hair growth
+	ペンタプリズム		0	0	pentaprism
+固定ハンドル	こていハンドル		0	0	online handle (esp. on an online forum like 2ch where the majority of users post anonymously); screen name; user name|user who uses an online handle (instead of posting anonymously)
+できない相談;出来ない相談	できないそうだん		0	0	impossible proposition; unreasonable proposal; tall order
+出国査証	しゅっこくさしょう		0	0	departure permit; exit visa
+遺伝子発現	いでんしはつげん		0	0	gene expression
+遺伝子プール	いでんしプール		0	0	gene pool
+遺伝子資源	いでんししげん		0	0	gene resource
+遺伝子ターゲッティング	いでんしターゲッティング		0	0	gene targeting
+遺伝子ライブラリー	いでんしライブラリー		0	0	gene library
+空燃比	くうねんひ		0	0	air-fuel ratio; AFR
+	ペイパー		0	0	paper
+できる限り早い;出来る限り早い	できるかぎりはやい	i	0	0	as soon as possible; at the earliest time
+基本数	きほんすう		0	0	monoploid number
+基ずく	もとずく	5	0	0	to be grounded on; to be based on; to be due to; to originate from
+壷黴;壺黴	つぼかび;ツボカビ		0	1	chytrid (any simple, algaelike fungi of order Chytridiales)
+固有職員	こゆうしょくいん		0	0	regular staff
+	ペンタトニック		0	0	pentatonic (scale)
+出糸突起	しゅっしとっき		0	0	spinneret (of a spider)
+ペニス羨望	ペニスせんぼう		0	0	penis envy
+空腹感	くうふくかん		0	0	feeling of emptiness in the stomach; sensation of hunger
+出歯鼠	でばねずみ;デバネズミ		0	1	African mole rat (any rodent of family Bathyergidae)
+発赤	ほっせき;はっせき		0	0	rubefaction (reddening of the skin)
+空諦	くうたい		0	0	truth of emptiness (holding that all things are void)
+出雲大社教	いずもおおやしろきょう;いずもたいしゃきょう		0	0	Izumo Oyashiro-kyo (sect of Shinto); Izumo Taisha-kyo
+ペン皿	ペンざら		0	0	pen tray
+賺す	すかす	5	0	0	to coax; to cajole; to humour (humor); to wheedle
+空かせる	すかせる	1	0	0	to feel hungry; to get hungry
+空かす	すかす	5	0	0	to feel hungry; to get hungry
+出国カード	しゅっこくカード		0	0	departure card; embarkation card; emigration card
+基語	きご		0	0	protolanguage; parent language|root word; word in the parent language
+基準にかなう;基準に適う	きじゅんにかなう	5	0	0	to meet the standard
+杓れる;決れる;抉れる	しゃくれる	1	0	1	to have an underbite; to have a protruding chin|to be concaved; to have a concave shape
+決闘者	けっとうしゃ		0	0	duellist; duelist; dueller; dueler
+出発時刻	しゅっぱつじこく		0	0	departure time; flight time
+基本五文型	きほんごぶんけい		0	0	the five basic sentence structures (SV, SVC, SVO, SVOO, SVOC)
+建水	けんすい		0	0	waste-water container (tea ceremony)
+決る;抉る;刳る;杓る	しゃくる;さくる=決る,抉る,刳る	5	0	1	to dig out; to gouge out; to hollow out|to scoop; to ladle; to bail|to jerk (one's chin)
+遺伝的多型	いでんてきたけい		0	0	genetic polymorphism
+遺伝子流動	いでんしりゅうどう		0	0	gene flow
+遺伝子重複	いでんしじゅうふく		0	0	gene duplication
+出隅;出角	ですみ;でずみ		0	0	external corner angle of two walls, planes, etc.
+空色朝顔	そらいろあさがお;ソライロアサガオ		0	1	grannyvine (species of morning glory, Ipomoea tricolor)
+基礎工学	きそこうがく		0	0	foundation engineering
+発射筒	はっしゃとう		0	0	(grenade, etc.) launcher
+北京料理;ペキン料理	ペキンりょうり		0	0	Beijing cuisine
+	ぺったん		0	0	flattening
+寺	じ		0	0	counter for temples
+固相	こそう		0	0	solid phase
+発生生物学	はっせいせいぶつがく		0	0	developmental biology
+出定	しゅつじょう		0	0	leaving a state of intense concentration
+発願	ほつがん		0	0	giving rise to the desire to save all sentient beings|praying; prayer
+空相	くうそう		0	0	the empty nature of all things
+	ペイオフ;ペイ・オフ		0	0	deposit insurance|payoff (e.g. in game theory)
+智山派	ちさんは;ちざんは		0	0	Chisan sect (of Shingi Shingon Buddhism); Chizan sect
+建ち絵図	たちえず		0	0	building diagram
+ペール缶	ペールかん		0	0	large can with a handle; pail
+出来すぎ;出来過ぎ	できすぎ		0	0	too good (in performance, workmanship, etc.)
+	ペラルゴニウム		0	0	pelargonium
+発場	はつじょう		0	0	arrival; place of arrival
+	ペアリフト;ペア・リフト		0	0	pair lift (ski)
+空賊	くうぞく		0	0	air pirate; air piracy
+空気呼吸器	くうきこきゅうき		0	0	respirator; breathing apparatus
+出社拒否症	しゅっしゃきょひしょう		0	0	anxiety or stress-induced inability to go to work
+固肥える	かたごえる	1	0	0	to put on a moderate amount of lean or firm weight; to gain healthy weight (e.g. from muscle); to become overweight as opposed to obese
+基礎率	きそりつ		0	0	basic rate; base rate
+出版記念パーティー	しゅっぱんきねんパーティー		0	0	(book) launch party
+ページの向き	ページのむき		0	0	page orientation
+	ページデータセット;ページ・データセット		0	0	page data set
+	ページビュー;ページ・ビュー		0	0	page view
+	ページファイル;ページ・ファイル		0	0	page file
+	ページフォルト;ページ・フォルト		0	0	page fault
+	ページフレーム;ページ・フレーム		0	0	page frame
+	ページプリンタ;ページ・プリンタ		0	0	page printer
+	ページミル		0	0	PageMill
+	ページモード;ページ・モード		0	0	page mode
+	ページャー		0	0	pager
+	ページレイアウトプログラム;ページ・レイアウト・プログラム		0	0	page layout program
+ページング可能	ページングかのう		0	0	pageable
+ページング技法	ページングぎほう		0	0	paging technique
+ページ印字装置	ページいんじそうち		0	0	page printer
+ページ記述言語	ページきじゅつげんご		0	0	Page Description Language; PDL
+ページ脚書き	ページあしがき		0	0	page footing
+ページ区切り	ページくぎり		0	0	page break
+ページ座標系	ページざひょうけい		0	0	page coordinate system
+ページ集合	ページしゅうごう		0	0	page set
+ページ書き込み保護	ページかきこみほご		0	0	page write protect
+ページ置換アルゴリズム	ページちかんアルゴリズム		0	0	page replacement algorithm
+ページ読取り装置	ページよみとりそうち		0	0	page reader
+ページ番号	ページばんごう		0	0	page number
+ページ番号を付ける;ページ番号をつける	ページばんごうをつける	1	0	0	to paginate
+ページ分け	ページわけ		0	0	pagination
+ページ変換例外	ページへんかんれいがい		0	0	page translation exception
+ページ本体	ページほんたい		0	0	page body
+ページ枠	ページわく		0	0	page frame
+	ペーパフィード;ペーパ・フィード		0	0	paper feed
+	ペイジャー		0	0	pager
+	ペイジング		0	0	paging
+	ペイパーユーズ		0	0	pay-per-use
+	ペイロード		0	0	payload (of a cell, packet, etc.)
+	ペインティング		0	0	painting
+	ペインティングソフトウェア;ペインティング・ソフトウェア		0	0	painting software
+	ペイントソフト;ペイント・ソフト		0	0	paint software
+	ペイントプログラム;ペイント・プログラム		0	0	paint program
+ペイント系プログラム	ペイントけいプログラム		0	0	paint program
+	ペギング		0	0	pegging
+	ペタ		0	0	peta-; 10^15
+	ペタバイト		0	0	petabyte; PB
+	ペネトレーションテスト		0	0	penetration test
+	ペリフェラル		0	0	peripheral
+	ペル		0	0	pel
+	ペンコンピュータ;ペン・コンピュータ		0	0	pen computer
+	ペンフリック;ペン・フリック		0	0	pen flick
+	ペンボタン		0	0	pen button
+ペン入力	ペンにゅうりょく		0	0	pen input
+遺伝的アルゴリズム	いでんてきアルゴリズム		0	0	genetic algorithm; GA
+基幹システム	きかんシステム		0	0	core system
+基幹業務データ	きかんぎょうむデータ		0	0	mission critical data
+基準クロック	きじゅんクロック		0	0	reference clock
+基準縁	きじゅんえん		0	0	reference edge; guide edge
+基準試験	きじゅんしけん		0	0	benchmark (test)
+基準時点	きじゅんじてん		0	0	base point in time; epoch
+基準値;規準値	きじゅんち		0	0	standard value; reference value; nominal value
+基準復帰記録	きじゅんふっききろく		0	0	return-to-reference recording
+基準領域	きじゅんりょういき		0	0	reference area
+基数記数法	きすうきすうほう		0	0	radix (numeration) system; radix notation
+基数表記法	きすうひょうきほう		0	0	radix (numeration) system; radix notation
+基調演説	きちょうえんぜつ		0	0	keynote speech
+基底アドレス	きていアドレス		0	0	base address
+基底アドレスレジスタ	きていアドレスレジスタ		0	0	base address register
+基底クラス	きていクラス		0	0	base class
+基底レジスタ	きていレジスタ		0	0	base register
+基底解	きていかい		0	0	basic solution
+基盤設備	きばんせつび		0	0	basic equipment
+基本ＳＧＭＬ文書	きほんエスジーエムエルぶんしょ		0	0	basic SGML document
+基本アクセスインターフェース	きほんアクセスインターフェース		0	0	basic rate interface; BRI
+基本アクセス法	きほんアクセスほう		0	0	basic access method
+基本インターフェース	きほんインターフェース		0	0	basic interface
+基本ウィンドウ	きほんウィンドウ		0	0	base window
+基本サービス	きほんサービス		0	0	basic service
+基本ソフトウェア	きほんソフトウェア		0	0	basic software
+基本外	きほんがい		0	0	non-basic
+基本割付け対象体	きほんわりつけたいしょうたい		0	0	basic layout object
+基本機能	きほんきのう		0	0	basic functionality
+基本記号	きほんきごう		0	0	basic symbol
+基本技術	きほんぎじゅつ		0	0	basic technology
+基本型符号化	きほんがたふごうか		0	0	primitive encoding
+基本形リンク制御	きほんがたリンクせいぎょ		0	0	basic mode link control
+基本形式	きほんけいしき		0	0	basic format
+基本構成部品	きほんこうせいぶひん		0	0	basic component
+基本項目	きほんこうもく		0	0	elementary item
+基本状態	きほんじょうたい		0	0	basic state; basic status
+基本制御プログラム	きほんせいぎょプログラム		0	0	BCP; Basic Control Program
+基本相互接続試験	きほんそうごせつぞくしけん		0	0	basic interconnection tests
+基本測定単位	きほんそくていたんい		0	0	basic measurement unit
+基本多言語面	きほんたげんごめん		0	0	basic multi-lingual plane; BMP
+基本値	きほんち		0	0	basic value
+基本電話サービス	きほんでんわサービス		0	0	basic telephone service
+基本入出力システム	きほんにゅうしゅつりょくシステム		0	0	basic input-output system; BIOS
+基本物理表現	きほんぶつりひょうげん		0	0	basic physical rendition; PD PR
+基本文	きほんぶん		0	0	basic statement
+基本文書型	きほんぶんしょがた		0	0	base document type
+基本文書要素	きほんぶんしょようそ		0	0	base document element
+基本変数	きほんへんすう		0	0	basic variable
+基本名	きほんめい		0	0	primitive name
+基本目標	きほんもくひょう		0	0	basic objective
+基本要素の表示様相	きほんようそのひょうじようそう		0	0	aspects of primitives
+基本要素属性	きほんようそぞくせい		0	0	primitive attribute
+基本論理対象体	きほんろんりたいしょうたい		0	0	basic logical object
+空きファイル	あきファイル		0	0	empty file
+空き媒体	あきばいたい		0	0	empty medium
+空き容量	あきようりょう		0	0	free space (on a disk)
+空のディスケット	からのディスケット		0	0	blank diskette
+空のディレクトリ	からのディレクトリ		0	0	empty directory
+空の文字列	からのもじれつ		0	0	empty string; null string
+空アドレス	くうアドレス		0	0	null address
+空状態	くうじょうたい		0	0	empty state; nil state
+空対応表	くうたいおうひょう		0	0	empty map
+空内部様式	くうないぶようしき		0	0	empty interior style
+空白デリミター	くうはくデリミター		0	0	white space delimiter
+空白化	くうはくか		0	0	blanking
+空白列	くうはくれつ		0	0	blank sequence
+空冷ファン	くうれいファン		0	0	cooling fan
+空列	くうれつ		0	0	null string
+空連結集合	くうれんけつしゅうごう		0	0	empty link set
+決定性言語	けっていせいげんご		0	0	deterministic language
+決定的文脈自由文法	けっていてきぶんみゃくじゆうぶんぽう		0	0	deterministic context-free grammar
+決定表	けっていひょう		0	0	decision table
+決定理論	けっていりろん		0	0	decision theory
+決定論的	けっていろんてき		0	0	deterministic
+固体撮像デバイス	こたいさつぞうデバイス		0	0	solid-state imaging device
+固定ディスク	こていディスク		0	0	hard disk; HD
+固定ディスクドライブ	こていディスクドライブ		0	0	fixed disk drive
+固定ディスク装置	こていディスクそうち		0	0	immovable disk unit
+固定ビットレート	こていビットレート		0	0	constant bit rate; CBR
+固定ヘッド	こていヘッド		0	0	fixed head
+固定ヘッド式ディスク	こていヘッドしきディスク		0	0	fixed-head disk
+固定関数発生器	こていかんすうはっせいき		0	0	fixed function generator
+固定基数記数法	こていきすうきすうほう		0	0	fixed radix (numeration) system; fixed radix notation
+固定基数表記法	こていきすうひょうきほう		0	0	fixed radix (numeration) system; fixed radix notation
+固定記憶装置	こていきおくそうち		0	0	read-only memory; ROM
+固定字送り	こていじおくり		0	0	constant spacing
+固定字送り幅	こていじおくりはば		0	0	character spacing
+固定小数点レジスタ	こていしょうすうてんレジスタ		0	0	fixed-point register
+固定小数点演算	こていしょうすうてんえんざん		0	0	fixed-point arithmetic
+固定小数点数	こていしょうすうてんすう		0	0	fixed-point data
+固定小数点表示法	こていしょうすうてんひょうじほう		0	0	fixed-point representation system
+固定小数点方式	こていしょうすうてんほうしき		0	0	fixed decimal mode
+固定接続	こていせつぞく		0	0	permanent connection; fixed connection
+固定属性	こていぞくせい		0	0	fixed attribute
+固定長セル	こていちょうセル		0	0	fixed length cell
+固定長パケット	こていちょうパケット		0	0	fixed length packet
+固定長レコード	こていちょうレコード		0	0	fixed length record
+固定媒体	こていばいたい		0	0	fixed media
+固定幅フォント	こていはばフォント		0	0	fixed-width font
+固有の大小順序	こゆうのだいしょうじゅんじょ		0	0	native collating sequence
+固有関数	こゆうかんすう		0	0	eigenfunction
+固有色	こゆうしょく		0	0	intrinsic colour
+固有色データ	こゆうしょくデータ		0	0	intrinsic colour data
+固有選択字句	こゆうせんたくじく		0	0	inherently optional token
+固有文字集合	こゆうもじしゅうごう		0	0	native character set
+出し入れ可能媒体	だしいれかのうばいたい		0	0	removable media
+出トラヒック	しゅつトラヒック		0	0	outgoing traffic
+出回線	しゅつかいせん		0	0	output line
+出現回数	しゅつげんかいすう		0	0	number of occurrences
+出現頻度	しゅつげんひんど		0	0	frequency (of appearance)
+出口点	でぐちてん		0	0	exit point
+出側	しゅつがわ		0	0	sending side
+出力サブシステム	しゅつりょくサブシステム		0	0	output subsystem
+出力チャンネル	しゅつりょくチャンネル		0	0	output channel
+出力データ	しゅつりょくデータ		0	0	output (data)
+出力デバイス	しゅつりょくデバイス		0	0	output device
+出力ファイル	しゅつりょくファイル		0	0	output file
+出力フォーマット	しゅつりょくフォーマット		0	0	output format
+出力ポート	しゅつりょくポート		0	0	output port
+出力モード	しゅつりょくモード		0	0	output mode
+出力レコード	しゅつりょくレコード		0	0	output record
+出力基本要素	しゅつりょくきほんようそ		0	0	display element; graphic primitive; output primitive
+出力機構	しゅつりょくきこう		0	0	output unit; output device
+出力手続き	しゅつりょくてつづき		0	0	output procedure
+出力処理	しゅつりょくしょり		0	0	output process
+出力先変更	しゅつりょくさきへんこう		0	0	output (re)direction
+出力待ち行列	しゅつりょくまちぎょうれつ		0	0	output queue
+発加入者	はっかにゅうしゃ		0	0	calling subscriber; calling party
+発局	はっきょく		0	0	sending office; transmitting office
+発見的	はっけんてき		0	0	heuristic
+発見的方法	はっけんてきほうほう		0	0	heuristic method
+発呼	はっこ		0	0	outgoing call
+発光素子	はっこうそし		0	0	light emitter (fiber optics)
+発行と引用	はっこうといんよう		0	0	publish and subscribe
+発信の否認不能	はっしんのひにんふのう		0	0	non-repudiation of submission
+発信拠点	はっしんきょてん		0	0	transmission point
+発信元	はっしんもと		0	0	originator
+発信源	はっしんげん		0	0	source (of a transmission, broadcast, etc.); point of origin
+発信時刻表示	はっしんじこくひょうじ		0	0	submission time stamp indication; MS
+発信者	はっしんしゃ		0	0	originator
+発信者識別番号	はっしんしゃしきべつばんごう		0	0	call ID
+発信者表示	はっしんしゃひょうじ		0	0	originator indication
+発信者要求代行受信者	はっしんしゃようきゅうだいこうじゅしんしゃ		0	0	originator requested alternate recipient
+発信証明	はっしんしょうめい		0	0	proof of submission
+発信頻度	はっしんひんど		0	0	transmission frequency
+発生源の否認不能	はっせいげんのひにんふのう		0	0	non-repudiation of origin
+発生順	はっせいじゅん		0	0	chronological
+発生頻度	はっせいひんど		0	0	frequency of occurrence
+頁送り	ページおくり		0	0	form feed; FF
+出版地	しゅっぱんち		0	0	place of publication
+出版地不明	しゅっぱんちふめい		0	0	without a place of publication; sine loco; s.l.
+遺伝資源へのアクセスと利益配分	いでんしげんへのアクセスとりえきはいぶん		0	0	access to genetic resources and benefit sharing; Access and Benefit-Sharing; ABS
+基礎年金番号	きそねんきんばんごう		0	0	universal pension number; common number shared between different pension schemes; basic pension number
+出展作品	しゅってんさくひん		0	0	works (art, etc.) on display
+遺灰	いはい		0	0	ashes (of the deceased); remains from cremation
+出発日	しゅっぱつび		0	0	day of departure
+基本設計	きほんせっけい		0	0	baseline design; preliminary design; basic design
+できちゃった婚;出来ちゃった婚	できちゃったこん		0	0	marriage due to unintended pregnancy; shotgun wedding
+発症	はっしょう		3	0	outbreak of an illness; onset of an illness; appearance of symptoms
+発生源	はっせいげん		0	0	source; origin
+空芯菜;空心菜	くうしんさい;クウシンサイ		0	1	Chinese water spinach (Ipomoea aquatica); ong choy; kang kong; water morning glory
+決着を付ける;決着をつける	けっちゃくをつける	1	0	0	to settle (a dispute)
+出欠を取る	しゅっけつをとる	5	0	0	to take a roll call; to take the register
+出店	しゅってん		0	0	setting up a stall or booth (bazaar, festival)|opening a branch office; opening a store
+ペースト状	ペーストじょう		0	0	paste (form); (as a) paste
+基本的権利	きほんてきけんり		0	0	basic right; fundamental right
+俺んち;俺ん家;オレん家	おれんち=俺んち,俺ん家;オレんち=オレん家;オレンチ		0	0	my house
+空港駅	くうこうえき		0	0	airport (rail) station
+空気読めない	くうきよめない	i	0	0	unable to read the situation; unable to pick up on the mood of a conversation
+空気を読めない	くうきをよめない	i	0	0	unable to read the situation; unable to pick up on the mood of a conversation
+基本権	きほんけん		0	0	fundamental right; fundamental human right
+壷洗い;壺洗い	つぼあらい		0	0	individually "washing" a partner's fingers or toes in one's vagina (esp. as a service at a soapland)
+建築様式	けんちくようしき		0	0	architectural style
+寺請;寺請け	てらうけ		0	0	certification issued by a temple to prove affiliation
+寺請制度	てらうけせいど		0	0	system used during the Edo era where commoners had to register with a temple in order to prove their Buddhist faith
+寺檀制度	じだんせいど		0	0	system used during the Edo era where commoners had to register with a temple in order to prove their Buddhist faith
+決す	けっす	5	0	0	to decide; to determine
+基層	きそう		0	0	base layer; substratum; binder course
+基層文化	きそうぶんか		0	0	fundamental culture (concept proposed by German folklorist Hans Naumann); deep culture
+固体ロケット	こたいロケット		0	0	solid-fuel rocket
+ぺろりと平らげる	ぺろりとたいらげる	1	0	0	to make short work of; to eat up quickly
+建屋	たてや		0	0	structure for housing heavy machinery
+基礎岩盤	きそがんばん		0	0	bed rock; foundation rock
+出張授業	しゅっちょうじゅぎょう		0	0	school visit
+出図	しゅつず		0	0	drawing release; release of a drawing
+発信機	はっしんき		0	0	transmitter; homing device
+空間内	くうかんない		0	0	inside a space
+	ぺたん		0	0	sound of something making firm contact with a flat surface
+摺動	しゅうどう		0	0	sliding or moving along a smooth surface with continuous contact on that surface
+出物腫れ物所嫌わず	でものはれものところきらわず		0	0	when you've got to go, you've got to go; farts and boils aren't choosy about where (or when) to appear
+空中ブランコ	くうちゅうブランコ		0	0	trapeze
+建国者	けんこくしゃ		0	0	founder (of a nation)
+	ペンタン		0	0	pentane
+出	しゅつ		0	0	coming out; emerging|being born into (a certain family); being a native of (a particular place)
+険;嶮	けん		0	0	steepness; steep place|harsh (look); sharp (tongue)
+発展型	はってんけい		0	0	variant; successor model
+出来が悪い	できがわるい	i	0	0	(having) bad marks or results (e.g. in school)|of poor quality or workmanship
+基礎技術	きそぎじゅつ		0	0	basic technology; generic technology
+出来うる限り;できうる限り;出来得る限り	できうるかぎり		0	0	as (much) as possible; as (far) as possible
+ペン字	ペンじ		0	0	pen writing; character written with a pen
+キメ顔;決め顔	キメがお=キメ顔;きめがお=決め顔		0	0	posed look (chic, sexy, sultry, etc.); facial expression and orientation presented when being photographed
+険しい目	けわしいめ		0	0	grim stare; stern look
+険しい声	けわしいこえ		0	0	sharp voice
+険しい言葉	けわしいことば		0	0	harsh language
+険しい表情	けわしいひょうじょう		0	0	stern expression; severe expression; grim expression
+	ペラグラ		0	0	pellagra
+出入り禁止;出入禁止	でいりきんし		0	0	ban on entering a building, venue, etc.
+発光細菌	はっこうさいきん		0	0	luminescent bacteria
+ペイロニー病;ペロニー病;ペーロニー病	ペイロニーびょう=ペイロニー病;ペロニーびょう=ペロニー病;ペーロニーびょう=ペーロニー病		0	0	Peyronie's disease
+ペン回し	ペンまわし		0	0	pen spinning; spinning a pen around between the fingers
+空港税	くうこうぜい		0	0	airport-imposed taxes; airport tax
+発電会社	はつでんかいしゃ		0	0	power generation company
+空中ブランコ曲芸師	くうちゅうブランコきょくげいし		0	0	trapeze artist; aerial artist
+発泡ワイン	はっぽうワイン		0	0	sparkling wine; spumante; mousseux
+出て来る;出てくる	でてくる	k	0	0	to come out; to appear; to turn up; to emerge
+基質	きしつ		0	0	substrate (i.e. in biochemistry)|matrix (i.e. in biology); stroma
+空胞	くうほう		0	0	vacuole (esp. in an animal cell)
+哺乳類型爬虫類	ほにゅうるいがたはちゅうるい		0	0	mammal-like reptile
+	ペプチダーゼ		0	0	peptidase
+哺乳類学	ほにゅうるいがく		0	0	mammalogy
+基本方針	きほんほうしん		0	0	basic policy; fundamental policy; fundamental plan of action
+	ペコリーノ		0	0	pecorino
+腺癌	せんがん		0	0	adenocarcinoma
+腺腫	せんしゅ		0	0	adenoma
+腺熱リケッチア症	せんねつリケッチアしょう		0	0	sennetsu rickettsiosis
+腺毛	せんもう		0	0	glandular hair
+空腸	くうちょう		0	0	jejunum
+	ペアレンツ		0	0	parents
+ハッテン場;発展場	ハッテンば=ハッテン場;はってんば=発展場;ハッテンバ		0	0	(gay) cruising spot; (gay) pick-up joint (e.g. bar)
+基礎医学	きそいがく		0	0	basic medicine
+空手道	からてどう		0	0	the way of karate; karate
+出土地	しゅつどち		0	0	archeological site (archaeological)
+空気ハンマー	くうきハンマー		0	0	pneumatic hammer
+	ペイントシステム;ペイント・システム		0	0	paint system
+	ペザント		0	0	peasant
+	ペダント		0	0	pedant
+	ペデストリアンデッキ;ペデストリアン・デッキ		0	0	pedestrian deck
+	ペディメント		0	0	pediment
+	ペレタイジング		0	0	pelletizing
+	ペンプロッター;ペン・プロッター		0	0	pen plotter
+	ペンシル		0	0	pencil
+	ペニシリンアレルギー;ペニシリン・アレルギー		0	0	penicillin allergy
+	ペンナイフ		0	0	penknife
+	ペンライト		0	0	penlight
+	ペントリット		0	0	penthrite
+固体レーザ	こたいレーザ		0	0	solid-state laser
+決定づける	けっていづける	1	0	0	to decide (e.g. an outcome); to dictate; to determine
+空力性能	くうりきせいのう		0	0	aerodynamic performance
+	ペヤ		0	0	pair
+	ペーパーゴールド;ペーパー・ゴールド		0	0	paper gold
+	ペーパーナイフ		0	0	paper-knife
+	ペストリー;ペイストリー;ペーストリー		0	0	pastry
+	ペイバイフォン		0	0	pay-by-phone
+	ペグ		0	0	peg
+	ペッグ		0	0	peg
+	ペグマタイト		0	0	pegmatite
+	ペナルティーエリア;ペナルティー・エリア		0	0	penalty area
+	ペニーウェート		0	0	pennyweight
+	ペパロニ		0	0	pepperoni
+	ペプシノーゲン		0	0	pepsinogen
+	ペルオキシソーム		0	0	peroxisome
+	ペトロダラー		0	0	petrodollar
+	ペトロラタム		0	0	petrolatum
+	ペインティングナイフ		0	0	painting-knife
+	ペンマンシップ		0	0	penmanship
+	ペニシラミン		0	0	penicillamine
+	ペニヒ		0	0	pfennig (monetary unit)
+	ペプラム		0	0	peplum
+	ペペロミア		0	0	peperomia
+ペポ南瓜	ペポかぼちゃ;ペポカボチャ		0	1	Cucurbita pepo; diverse species that includes many varieties of pumpkin, squash and zucchini
+	ペンステモン		0	0	penstemon; pentstemon; beardtongue
+	ペンタゾシン		0	0	pentazocine
+ペン画	ペンが		0	0	pen drawing; pen-and-ink drawing
+	ペトロール		0	0	white spirit; mineral spirits; mineral turpentine, turpentine substitute
+発情ホルモン	はつじょうホルモン		0	0	estrogen; oestrogen
+揺るぎ	ゆるぎ		0	0	shaking; swaying
+揺らめき	ゆらめき		0	0	shaking; swaying
+揺すれる	ゆすれる	1	0	0	to shake; to sway
+ペリパトス学派	ペリパトスがくは		0	0	Peripatetic school (of philosophy)
+揺り戻す	ゆりもどす	5	0	0	to swing back
+揺り戻し	ゆりもどし		0	0	swinging back; aftershock; backlash
+北京条約;ペキン条約	ペキンじょうやく		0	0	Convention of Peking (1860)
+出荷料	しゅっかりょう		0	0	shipping charges
+建築史	けんちくし		0	0	architectural history; history of architecture
+遺産税	いさんぜい		0	0	inheritance tax; estate duty
+遺伝子診断	いでんししんだん		0	0	genetic diagnosis
+発売所	はつばいしょ		0	0	sales office
+空振;空震	くうしん		0	0	atmospheric vibration; infrasound (as produced by volcanic activity)
+寺子	てらこ		0	0	child who attended a temple school
+固有射	こゆうしゃ		0	0	proper map; map such that the inverse image of a compact set is compact
+空間経済学	くうかんけいざいがく		0	0	spatial economics
+発話障害	はつわしょうがい		0	0	speech impediment; lalopathy
+	ペブルドバタフライフィッシュ;ペブルド・バタフライフィッシュ		0	0	pebbled butterflyfish (Chaetodon multicinctus); multiband butterflyfish
+基いて	もとづいて		0	0	based on; grounded on
+発送電	はっそうでん		0	0	electric power producer and supplier (PPS); electric power production and supply
+発送電分離	はっそうでんぶんり		0	0	separation of electrical power production from power distribution and transmission
+出会い系	であいけい		0	0	online dating website
+出でる	いでる	1	0	0	to go; to come
+空貸し	からがし		0	0	demanding payment for a non-existent loan
+	ペイガニズム		0	0	paganism
+摺箔;摺り箔	すりはく		0	0	impressed (glued) gold or silver foil on traditional Japanese fabric|type of noh costume
+発光器	はっこうき		0	0	bioluminescent organ; photophore
+出業者	でぎょうしゃ		0	0	exporter
+出産予定日	しゅっさんよていび		0	0	expected date of confinement; expected delivery date (of a baby)
+出待ち	でまち		0	0	waiting (e.g. at the stage door) for performers or celebrities to exit
+出にくい;出難い	でにくい	i	0	0	can't occur easily; difficult to happen
+ペレーの涙	ペレーのなみだ		0	0	Pele's tears (tearlike drops of volcanic glass)
+出射	しゅっしゃ		0	0	output; exit (act of exiting); extraction; launch
+建設地	けんせつち		0	0	construction site
+	ぺらっと		0	0	flipping (e.g. a page); peeling off|fluently
+出雲弁	いずもべん		0	0	Izumo dialect (spoken mostly in eastern Shimane prefecture)
+発信地	はっしんち		0	0	place of dispatch; place of origin
+基本形;基本型	きほんけい;きほんがた		0	0	fundamental form; basic form; basic pattern; basic model
+	ペリシアーズグレゴリー		0	0	Mauritian gregory (Stegastes pelicieri)
+出歯雀鯛	でばすずめだい;デバスズメダイ		0	1	blue green damselfish (Chromis viridis, a damselfish from the Indo-Pacific); blue-green chromis
+	ペルヴィアンクロミス		0	0	Peruvian chromis (Chromis intercrusma)
+	ペンバクロミス		0	0	Pemba chromis (Chromis pembae)
+	ぺたり;べたり		0	0	slapping on (stamp, sticker)|flopping down
+発音学	はつおんがく		0	0	phonetics; phonology
+発声学	はっせいがく		0	0	vocology
+	ペガススベニハゼ		0	0	greybearded pygmy goby (Trimma annosum, from the Indo-West Pacific)
+発泡ポリウレタン	はっぽうポリウレタン		0	0	foamed polyurethane; polyurethane foam
+ペレス目白鮫	ペレスめじろざめ;ペレスメジロザメ		0	1	Caribbean reef shark (Carcharhinus perezii, species of requiem shark found in the tropical waters of the western Atlantic Ocean from Florida to Brazil)
+	ペレンティーオオトカゲ		0	0	perentie (Varanus giganteus, largest species of carnivorous monitor lizard native to Australia)
+	ペールリップドサージョンフィッシュ;ペールリップドサージャンフィッシュ		0	0	palelipped surgeonfish (Acanthurus leucocheilus, species of Indo-Pacific tang)
+坪庭;壺庭	つぼにわ		0	0	inner garden (esp. small, traditional); courtyard
+ペン型;ペン形	ペンがた		0	0	pen-shaped; wand; stylus
+空気酸化	くうきさんか		0	0	atmospheric oxidation; oxidation upon exposure to the air; air oxidation; smoothering
+出養生	でようじょう		0	0	travelling somewhere to improve one's health; travelling somewhere to recuperate
+豺狼	さいろう		0	0	wolf|rapacious person; merciless and greedy person
+空っ惚ける;空っとぼける	そらっとぼける	1	0	0	to play dumb; to feign innocence
+空寂	くうじゃく		0	0	complete emptiness (i.e. as a denial of the inherent existence of all things); nirvana (where this emptiness is realized)
+葺く	ふく	5	0	0	to roof (a house with some material); to thatch; to shingle; to tile
+決めポーズ	きめポーズ;キメポーズ		0	0	signature pose; trademark pose
+空中給油機	くうちゅうきゅうゆき		0	0	air tanker; aerial tanker; airborne refuelling craft
+空気冷却	くうきれいきゃく		0	0	air cooling
+決め手に欠ける	きめてにかける	1	0	0	to be lacking a trump card; to be lacking conclusive evidence
+決め手を欠く	きめてをかく	5	0	0	to be lacking a trump card; to be lacking conclusive evidence
+きまりが悪い;決まりが悪い;決りが悪い;極りが悪い	きまりがわるい	i	0	0	embarrassed; ashamed
+空也餅	くうやもち		0	0	chunky mochi made with half-polished rice, stuffed with red bean paste
+出力荷重比	しゅつりょくかじゅうひ		0	0	specific power (W/kg)
+発想標語	はっそうひょうご		0	0	stylistic marking (in music, e.g. "dolce", "tranquillo", etc.)
+出雲系神話	いずもけいしんわ		0	0	Izumo mythology
+建て替え;建替え	たてかえ		0	0	rebuilding; reconstruction; re-erection
+建築確認	けんちくかくにん		0	0	building certification; building confirmation
+出しゃばり	でしゃばり		0	1	being intrusive; intrusive person
+空砲	くうほう		4	0	empty gun; gun loaded with blanks; firing a blank
+空白区	くうはくく		0	0	vacant constituency
+出居	いでい;でい		0	0	room that served both as a reception room and as a living room in a Heian-period mansion|temporary sitting place installed in the garden at the imperial court, used on the occasion of archery or sumo ceremonies
+発散級数	はっさんきゅうすう		0	0	divergent series
+基剤	きざい		0	0	base (e.g. of an ointment or suppository)
+出女	でおんな		0	0	unlicensed prostitute (Edo period)
+棺を蓋いて事定まる	かんをおおいてことさだまる		0	0	a person's worth is assessed only when their coffin is sealed
+ばね指;発条指	ばねゆび		0	0	trigger finger; flexor tendinitis
+発馬機	はつばき		0	0	starting gate; starting stalls
+発御	はつぎょ		0	0	departure (of the emperor, etc.)
+獺魚を祭る	かわうそうおをまつる		0	0	one of the 72 climates (from the 16th to the 20th of the first lunar month)
+寺領	じりょう		0	0	temple's territory; temple's estate
+寺務	じむ		0	0	temple affairs
+寺務所	じむしょ		0	0	office of a temple
+決めゼリフ;決め台詞;決め科白	きめゼリフ=決めゼリフ;きめぜりふ=決め台詞,決め科白		0	0	signature phrase; signature saying
+遺伝因子	いでんいんし		0	0	gene; genetic factor; genetic element
+	ペック		0	0	peck (unit of volume)
+	ペミカン		0	0	pemmican
+基盤岩	きばんがん		0	0	bedrock
+潺潺;潺々	せんせん		0	0	murmuringly (of a river, etc.)
+建て	だて		0	0	indicates storeys, structures, or materials used in a building|indicates denomination
+建て;建	たて		0	0	contract; commitment
+決答	けっとう		0	0	clear answer; definite answer
+極め;決め	ぎめ		0	1	contracted regular payment, e.g. monthly, weekly, etc.; by the (month, week, etc.)
+発展学習	はってんがくしゅう		0	0	enrichment program (i.e. for high-performing students); supplementary curriculum
+空の便	そらのびん		0	0	flight (plane)
+発電施設	はつでんしせつ		0	0	power generation facility
+遺体安置所	いたいあんちしょ		0	0	morgue
+空の煙	そらのけぶり		0	0	crematorium smoke rising in the sky
+だし巻き卵;出し巻き卵;だし巻きたまご;出し巻きたまご;出汁巻卵;だし巻き玉子;出し巻き玉子	だしまきたまご		0	0	rolled Japanese-style omelette
+出発予定時刻	しゅっぱつよていじこく		0	0	estimated time of departure; ETD
+発展途上	はってんとじょう		0	0	developing (e.g. industry, town, economy)
+発声練習	はっせいれんしゅう		0	0	voice training; vocal exercises
+空気伝送管	くうきでんそうかん		0	0	pneumatic tube
+空メ	からメ		0	0	blank email (e.g. for signing up to an email list)
+固定資産税	こていしさんぜい		0	0	real estate tax; fixed assets tax; property tax; rates
+空狐	くうこ		0	0	second-ranking fox spirit
+けんちん汁;建長汁;巻繊汁	けんちんじる		0	0	Japanese tofu and vegetable chowder
+すり下ろす;摺りおろす;摺り下ろす;擂りおろす;擂り下ろす;磨りおろす;磨り下ろす	すりおろす	5	0	0	to grate; to scrape off
+発受電電力量	はつじゅでんでんりょくりょう		0	0	generated and purchased electric power
+発受電	はつじゅでん		0	0	generated and purchased electric power
+遺伝子組み換え作物	いでんしくみかえさくもつ		0	0	genetically-modified crop; genetically-engineered crop; transgenic crop; GM crop
+ペクチン酸	ペクチンさん		0	0	pectic acid
+遺言信託	ゆいごんしんたく		0	0	testamentary trust
+遺臭	いしゅう		0	0	scent (of an animal while hunting)
+遺伝相談	いでんそうだん		0	0	genetic counseling; genetic counselling
+遺伝的	いでんてき		0	0	genetic; hereditary
+遺伝学者	いでんがくしゃ		0	0	geneticist
+梭子魚鰆;かます鰆;叺鰆;魳鰆	かますさわら;カマスサワラ		0	1	wahoo (species of fish, Acanthocybium solandri)
+発電効率	はつでんこうりつ		0	0	power generation efficiency; generating efficiency
+鷺笛	さぎふえ;サギフエ		0	1	longspine snipefish (Macroramphosus scolopax); common bellowsfish; snipe-fish; snipefish
+	ペンシルフィッシュ;ペンシル・フィッシュ		0	0	pencil fish (Nannostomus spp.)
+	ペヘレイ		0	0	pejerrey (Odontesthes bonariensis); Argentinian silverside
+	ペーシュカショーロ;ペーシュ・カショーロ		0	0	payara (Hydrolycus scomberoides); dog tooth characin; vampire fish
+空白期間	くうはくきかん		0	0	blank period; window period; interregnum
+空白時間	くうはくじかん		0	0	idle time; down time; window period
+基本計画	きほんけいかく		0	0	master plan; basic plan; general plan
+出血多量	しゅっけつたりょう		0	0	excessive bleeding; massive bleeding
+	ぺろり		0	0	(act of) licking
+出獄者	しゅつごくしゃ		0	0	released convict; discharged prisoner
+ペリシテ人	ペリシテじん		0	0	(a) Philistine; Philistine people
+発掘現場	はっくつげんば		0	0	dig site; excavation site
+発掘隊	はっくつたい		0	0	excavation team; dig team
+痺れが切れる;しびれが切れる	しびれがきれる	1	0	0	to go numb; to have pins and needles
+空き店;明き店;空店;明店	あきだな;あきみせ		0	0	empty house; empty shop
+出し店;出し見世	だしみせ		0	0	booth or stall set up on the sidewalk in front of a shop or home (esp. food booths at festivals)
+諺語	げんご		0	0	colloquialism; slang|proverb
+出発便	しゅっぱつびん		0	0	departure; outgoing flight; departing flight
+発錆	はっせい		0	0	rusting; onset of rust
+揺変性	ようへんせい		0	0	thixotropy
+出来レース	できレース		0	0	fixed game; bid-rigging; put-up job; contest in which the victor is practically known beforehand (e.g. due to unfair conditions or an obvious difference in strength)
+固有肝動脈	こゆうかんどうみゃく		0	0	arteria hepatica propria; hepatic artery proper; proper hepatic artery
+	ペティナイフ;プチナイフ;プチ・ナイフ		0	0	petit knife; small knife
+基礎的財政収支	きそてきざいせいしゅうし		0	0	primary balance
+発炎筒	はつえんとう		0	0	(warning) flare (esp. used on roads and railways)
+発行済み	はっこうずみ		0	0	issued (esp. stocks); on issue
+発行済み株式	はっこうずみかぶしき		0	0	issued stocks; outstanding stocks
+発生段階	はっせいだんかい		0	0	developmental stage
+空気調和	くうきちょうわ		0	0	air conditioning
+空気調和機	くうきちょうわき		0	0	air conditioning unit; AC unit; air conditioner
+空調機	くうちょうき		0	0	air conditioning unit; AC unit; air conditioner
+出場所	でばしょ		0	0	one's time (e.g. to go on stage); one's turn|source; origin; place of production
+遺品整理	いひんせいり		0	0	estate sale; estate liquidation
+出張版	しゅっちょうばん		0	0	branch-off edition (of a series)
+発想力	はっそうりょく		0	0	expressive power; inventiveness; creative power
+出題例	しゅつだいれい		0	0	sample exam question
+出資法	しゅっしほう		0	0	Investment Law; Capital Subscription Law
+出語り	でがたり		0	0	onstage appearance of the jōruri musicians and chanters (in kabuki)
+空の玄関	そらのげんかん		0	0	airport
+出禁	できん		0	0	ban on entering a building, venue, etc.
+揺り木馬	ゆりもくば		0	0	rocking-horse
+基本操作	きほんそうさ		0	0	elementary operation; basic operation; fundamental procedure
+	ぺっと		0	0	ptoo (i.e. spitting sound); ptew; ptooey
+空挺兵	くうていへい		0	0	paratrooper
+建設現場	けんせつげんば		0	0	construction site
+空け;虚け	うつけ		0	0	absentmindedness; dreaminess; simpleton; fool
+	ペールエール;ペイルエール;ペール・エール;ペイル・エール		0	0	pale ale
+出力細胞	しゅつりょくさいぼう		0	0	efferent neuron; efferent nerve; output cell; output neuron
+腺房	せんぼう		0	0	acinus
+出退勤	しゅったいきん		0	0	going to work and leaving work; clocking in and clocking out
+葺き;葺	ぶき		0	0	roofing; roofed with; thatching; thatched with
+出鼻をくじく;出鼻を挫く;出端をくじく;出端を挫く;出ばなをくじく;出ばなを挫く;出はなをくじく;出はなを挫く	でばなをくじく=出鼻をくじく,出鼻を挫く,出端をくじく,出端を挫く,出ばなをくじく,出ばなを挫く;ではなをくじく=出鼻をくじく,出鼻を挫く,出端をくじく,出端を挫く,出はなをくじく,出はなを挫く	5	0	0	to spoil someone's start; to kill someone's enthusiasm; to take the wind out of someone's sails
+智水	ちすい		0	0	purifying wisdom of a buddha|purifying water of wisdom used in a Buddhist baptism
+発光菌	はっこうきん		0	0	photogenic fungi; luminous fungi; Photobacterium
+発酵菌	はっこうきん		0	0	fermentation micro-organism; fermentative bacteria; zymocyte; fermentation germ
+遺伝的浮遊	いでんてきふゆう		0	0	genetic drift
+遺伝子浮動	いでんしふどう		0	0	genetic drift
+	ペンローズタイル;ペンローズ・タイル		0	0	Penrose tiling; Penrose tile
+空間充填	くうかんじゅうてん		0	0	space-filling
+出芽酵母	しゅつがこうぼ		0	0	budding yeast (esp. Saccharomyces cerevisiae)
+遺伝的変異	いでんてきへんい		0	0	genetic variation
+遺伝子頻度	いでんしひんど		0	0	gene frequency
+揺藻	ゆれも;ユレモ		0	1	Oscillatoria (cyanobacteria)
+基礎化粧品	きそけしょうひん		0	0	skin-care products
+発汗計	はっかんけい		0	0	diaphoremeter; sweat sensor; sweating rate meter
+出囃子	でばやし		0	0	on-stage performance by musicians in a kabuki play|shamisen accompaniment when a performer (esp. a rakugo story teller) appears on stage
+哺乳綱	ほにゅうこう		0	0	Mammalia
+哺乳形類	ほにゅうけいるい		0	0	Mammaliaformes
+出発地	しゅっぱつち		0	0	departure place; place of departure
+発信力	はっしんりょく		0	0	communicativity; ability to convey one's opinion, message, etc.; power to make oneself understood
+空間線量率	くうかんせんりょうりつ		0	0	air dose rate (esp. radioactivity)
+空間線量	くうかんせんりょう		0	0	air dose (esp. radioactivity)
+遺伝子産物	いでんしさんぶつ		0	0	gene product
+遺伝毒性	いでんどくせい		0	0	genotoxicity; genetic toxicity
+遺伝的組換え	いでんてきくみかえ		0	0	genetic recombination
+出洲;出州	でず;です		0	0	spit (of land)
+発射場	はっしゃじょう		0	0	launch site (e.g. for rockets, missiles, etc.); launching site
+	ペルオキシド		0	0	peroxide
+発明王	はつめいおう		0	0	master inventor; king of inventors (e.g. Edison)
+基材	きざい		0	0	substrate; base material; matrix; backing
+ペルー毛長アルマジロ	ペルーけながアルマジロ;ペルーケナガアルマジロ		0	1	Andean hairy armadillo (Chaetophractus nationi)
+出稿	しゅっこう		0	0	placing (an ad); submission of advertising copy|sending a manuscript for printing
+空間認識	くうかんにんしき		0	0	space perception; spatial perception; spatial awareness
+空間認識能力	くうかんにんしきのうりょく		0	0	spatial awareness; spatial perception
+基礎疾患	きそしっかん		0	0	underlying disease; primary illness; underlying condition
+建設局	けんせつきょく		0	0	construction bureau
+発起書	ほっきしょ		0	0	prospectus
+出展社	しゅってんしゃ		0	0	exhibiting company (at a trade show, etc.)
+ぺんぺん草;ペンペン草	ぺんぺんぐさ=ぺんぺん草;ペンペンぐさ=ペンペン草;ペンペングサ		0	0	shepherd's purse (Capsella bursa-pastoris)
+ぺんぺん草が生える	ぺんぺんぐさがはえる	1	0	0	to be in ruins; to be dilapidated; to be desolated
+空気シャワー	くうきシャワー		0	0	air shower
+固定相場	こていそうば		0	0	fixed exchange rates; pegged rate of exchange; fixed rate
+固定相場制	こていそうばせい		0	0	fixed exchange rate system
+遺言能力	いごんのうりょく		0	0	testamentary capacity
+ペンギン目	ペンギンもく		0	0	Sphenisciformes; order comprising the penguins
+立端;建端;立っ端;建っ端	たっぱ;タッパ		0	0	height (of a building, etc.)|height (of a person, thing, etc.)
+ペアリング暗号	ペアリングあんごう		0	0	pairing-based cryptography
+	ペイシェント;ペーシェント		0	0	patient
+	ペーパージャム;ペーパー・ジャム		0	0	paper jam
+出し子	だしこ		0	0	dried small sardines, etc. used to make fish stock|person in bank transfer scam whose role it is to withdraw the cash
+出ておいで;出てお出で	でておいで		0	0	come out!; where are you?
+発展的	はってんてき		0	0	developing; developmental
+	ペーパーウエイト		0	0	paperweight
+発色団	はっしょくだん		0	0	chromophore
+壺にはまる;つぼに嵌まる;ツボに嵌まる;壺に嵌まる	つぼにはまる=壺にはまる,つぼに嵌まる,壺に嵌まる;ツボにはまる=ツボに嵌まる	5	0	1	to hit the bull's-eye|to go as expected; to succeed (e.g. a plan)
+遺伝率	いでんりつ		0	0	heritability
+	ペッペッ;ぺっぺっ		0	0	spitting
+基準地価	きじゅんちか		0	0	benchmark land price (used to assess fixed-property taxes)
+空間干渉	くうかんかんしょう		0	0	space manipulation (e.g. supernatural ability)
+空気扱い	くうきあつかい		0	0	treating (someone) like they are air; ignoring (someone)
+決定率	けっていりつ		0	0	shooting rate (in ball games, e.g. volleyball, basketball, soccer, etc.); shooting percentage|success rate (esp. business, e.g. sales)
+出かかる;出掛かる;出懸かる;出掛る;出懸る	でかかる	5	0	0	to just appear; to be half out; to be on the tip of one's tongue
+	ペサハ		0	0	Pesach; Passover
+懺法	せんぼう		0	0	penitence by chanting sutras; confession (of sins); Tendai ritual of chanting Lotus Sutra or to Kanzeon, Amida, or Kichijoten for forgiveness of sins performed unknowingly|penitence sutra|guidebook to penitence
+ペンギン科	ペンギンか		0	0	Spheniscidae; family comprising the penguins
+固結び;堅結び	かたむすび		0	0	reef knot; flat knot; square knot
+	ペッ		0	0	phooey
+発酵食品	はっこうしょくひん		0	0	fermented food
+遺嘱	いしょく		0	0	dying wish; wish by dying person to be carried out after their death
+基底膜	きていまく		0	0	basement membrane; basal lamina
+発煙弾	はつえんだん		0	0	smoke grenade; smoke shell
+	ペーペー;ぺーぺー;ぺいぺい;ぺえぺえ		0	0	underling; newbie; small fry; newcomer
+痺れ茸;痺茸	しびれたけ;シビレタケ		0	1	Psilocybe venenata (species of psychoactive mushroom)
+決起会	けっきかい		0	0	kickoff party; rally; pep party
+決起集会	けっきしゅうかい		0	0	kickoff party; rally; pep party
+オレ流;俺流	オレりゅう=オレ流;おれりゅう=俺流		0	0	one's own way of thinking; one's independent approach
+空中庭園	くうちゅうていえん		0	0	hanging garden; hanging gardens
+遺伝子組み換え食品;遺伝子組換え食品	いでんしくみかえしょくひん		0	0	genetically modified food; GM food
+揺さぶられっ子症候群	ゆさぶられっこしょうこうぐん		0	0	shaken baby syndrome; SBS
+北場	ペーば		0	0	north round
+辺張待ち	ペンチャンまち		0	0	one-sided wait for the end tile of a three-in-a-row which will finish one's hand (i.e. for a 3 while holding 1-2, or for a 7 while holding 8-9)
+辺張	ペンチャン		0	0	one-sided wait for the end tile of a three-in-a-row which will finish one's hand (i.e. for a 3 while holding 1-2, or for a 7 while holding 8-9)
+北家	ペーチャ		0	0	north player
+遺骨収集	いこつしゅうしゅう		0	0	recovering the remains of soldiers (e.g. Japanese soldiers who died abroad during WWII)
+ペルー天竺鼠	ペルーてんじくねずみ;ペルーテンジクネズミ		0	1	montane guinea pig (Cavia tschudii)
+遺伝的荷重	いでんてきかじゅう		0	0	genetic load; genetic burden
+配牌	はいパイ;ペイパイ		0	0	dealt tiles
+発達検査	はってんけんさ		0	0	developmental test
+発達障害	はったつしょうがい		0	0	developmental disorder
+遺尿症	いにょうしょう		0	0	enuresis; bed-wetting
+決め打ち;決めうち	きめうち		0	0	targeting; aiming at a specific target; pinpointing|selective hitting; swinging only at certain types of pitches|having no choice in a move (e.g. mahjong, go, etc.)
+出しな	でしな		0	0	about to leave; about to start out
+出かした;出来した	でかした		0	1	well done; good job
+	ペープサート		0	0	paper theater; toy theater; puppet theater
+遺憾ながら	いかんながら		0	0	I regret to say; I'm sorry to say; unfortunately
+出ず入らず	でずいらず		0	0	neither gain nor loss; neither too much nor too little
+固め;堅め;固目;堅目	かため		0	0	hardness; firmness
+発毛剤	はつもうざい		0	0	hair growth formula; hair growth agent
+固定客	こていきゃく		0	0	built-in audience; regular customers
+出席を取る	しゅっせきをとる	5	0	0	to call the roll; to take attendance
+だし巻き;出し巻き;だし巻;出し巻	だしまき		0	0	rolled Japanese-style omelette
+空になる	からになる	5	0	0	to become empty; to be emptied
+空にする	からにする	s	0	0	to empty; to vacate; to evacuate
+出場権	しゅつじょうけん		0	0	right to appear (e.g. in Olympics); berth
+空間勾配	くうかんこうばい		0	0	spatial gradient
+基本中の基本	きほんちゅうのきほん		0	0	(most) basic of basics
+空雀鯛	そらすずめだい;ソラスズメダイ		0	1	neon damselfish (Pomacentrus coelestis); heavenly damselfish
+	ペパクラ		0	0	papercraft
+かた焼きそば;固焼きそば	かたやきそば		0	0	crispy noodles
+固有運動	こゆううんどう		0	0	proper motion
+ペン立て	ペンたて		0	0	pen holder; desk tidy
+出し値	だしね		0	0	shipping price
+建造ドック	けんぞうドック		0	0	building dock (e.g. for ships)
+	ペタライト		0	0	petalite
+寺内町	じないちょう;じないまち		0	0	town built within the semi-fortified compounds of a temple (during the Warring States period)
+基準線	きじゅんせん		0	0	reference line; base line; baseline; datum line
+ペリン扇歯鯨	ペリンおうぎはくじら;ペリンオウギハクジラ		0	1	Perrin's beaked whale (Mesoplodon perrini)
+空薫;空薫き;空炷	そらだき		0	0	burning incense without making its source obvious; pleasant smell coming from an unknown location
+出国管理	しゅっこくかんり		0	0	departure control
+出入国管理事務所	しゅつにゅうこくかんりじむしょ		0	0	immigration office
+発育不良	はついくふりょう		0	0	underdevelopment; poor development; maldevelopment; decreased growth
+固形ブイヨン	こけいブイヨン		0	0	bouillon cube; stock cube
+発芽玄米	はつがげんまい		0	0	germinated brown rice; sprouted brown rice
+発芽米	はつがまい		0	0	germinated rice; sprouted rice
+決まり字	きまりじ		0	0	beginning character or characters that uniquely identify a poem in the Hyakunin Isshu (esp. used in competitive karuta)
+遺伝性難聴	いでんせいなんちょう		0	0	hereditary deafness; genetic deafness
+	ペナルティースロー;ペナルティー・スロー		0	0	penalty throw; penalty shot
+空気が読めない	くうきがよめない	i	0	0	unable to read the situation; unable to pick up on the mood (e.g. of a conversation)
+遺残	いざん		0	0	persistence; vestigial remnant
+出しっぱなし;出しっ放し	だしっぱなし		0	0	leaving something as it is (after taking it out or turning it on)
+遺棄児	いきじ		0	0	abandoned child
+建て主;建主	たてぬし		0	0	client (of a builder, etc.); person having something built or constructed
+基体	きたい		0	0	base; substrate|substratum
+発声訓練	はっせいくんれん		0	0	voice training; vocal training
+遺産分割	いさんぶんかつ		0	0	partition of an estate (inheritance)
+	ペンキローラー;ペンキ・ローラー		0	0	paint roller
+空き腹;すき腹	すきはら;すきばら		0	0	empty stomach; hunger
+出玉;出球	でだま		0	0	ball won in a game of pachinko
+	ペイド		0	0	paid
+発熱体	はつねつたい		0	0	heating element; heat-generating element
+決算短信	けっさんたんしん		0	0	summary of accounts
+出っ鼻;出っ端	でっぱな		0	0	projecting part (of a headland, etc.)|moment of departure; (on the) point of going out|outset; start; beginning
+発展家	はってんか		0	0	playboy; playgirl; fast liver; person with an active sex life
+空風呂	からぶろ		0	0	steam bath|empty bath
+ペンキ絵	ペンキえ		0	0	picture painted with oil paint (esp. a landscape mural in a public bath)
+発来	はつらい		0	0	onset; outbreak
+固めの杯;固めの盃	かためのさかずき		0	0	cup of sake used to drink to the establishment of a partnership, commitment to marriage, etc.; nuptial cup of sake
+空気調節	くうきちょうせつ		0	0	air conditioning
+空間的関係	くうかんてきかんけい		0	0	spatial relation
+空間的	くうかんてき		0	0	spatial; space-like
+空間性	くうかんせい		0	0	extensity
+空胴共振器	くうどうきょうしんき		0	0	cavity resonator; microwave resonance cavity; rhumbataron
+空胞化	くうほうか		0	0	vacuolation; vacuolization
+空気にさらす;空気に晒す	くうきにさらす	5	0	0	to aerate; to air
+空気ポンプ	くうきポンプ		0	0	air pump
+空気ドリル	くうきドリル		0	0	pneumatic drill; air drill
+空気ガス	くうきガス		0	0	mixture of air and hydrocarbon gas or vapour
+空気バネ;空気ばね;空気発条	くうきバネ=空気バネ;くうきばね=空気ばね,空気発条		0	0	air suspension; air spring
+空想的社会改良家	くうそうてきしゃかいかいりょうか		0	0	utopian
+空想的社会主義	くうそうてきしゃかいしゅぎ		0	0	utopian socialism
+空事;虚事	そらごと		0	0	fake; fabrication
+空中魚雷	くうちゅうぎょらい		0	0	aerial torpedo
+空中電気	くうちゅうでんき		0	0	atmospheric electricity
+空中輸送	くうちゅうゆそう		0	0	air transportation; air transport; transport by air
+遺伝子地図	いでんしちず		0	0	genetic map
+遺伝子地図作製	いでんしちずさくせい		0	0	gene mapping
+固定効果	こていこうか		0	0	fixed effect
+決定係数	けっていけいすう		0	0	coefficient of determination
+遺伝子移入	いでんしいにゅう		0	0	introgression
+遺伝子導入	いでんしどうにゅう		0	0	transgenesis; transgenics; gene transfer
+遺伝子決定論	いでんしけっていろん		0	0	genetic determinism
+固有ベクトル	こゆうベクトル		0	0	eigenvector
+出口戦略	でぐちせんりゃく		0	0	exit strategy
+出来かねる;出来兼ねる	できかねる	1	0	1	to be unable to do; to find something difficult to do
+出産後	しゅっさんご		0	0	postnatal; post partum
+遺恨試合	いこんしあい		0	0	grudge match
+空気力学的	くうきりきがくてき		0	0	aerodynamic
+出来れば	できれば		0	1	if possible
+磨り出し;摺り出し	すりだし		0	0	polishing; polished item|match (to light fire with)
+基礎生産	きそせいさん		0	0	primary production
+遺伝子移植	いでんしいしょく		0	0	gene transplantation
+建設残土	けんせつざんど		0	0	construction waste soil; surplus excavation soil
+	ペコロス		0	0	small onion (ca 4 cm in diameter)
+出来役	できやく		0	0	scoring combination made with captured cards; meld
+発泡性酒類	はっぽうせいしゅるい		0	0	carbonated alcohols; category of alcoholic beverages in liquor tax law which includes beer, happoshu and other drinks with an alcohol percentage of 10 or less
+ペア壁紙	ペアかべがみ		0	0	matching-halves smartphone wallpapers (for lovers); paired wallpapers
+オレっ娘;俺っ娘;俺娘;俺っ子;俺子;オレっ子	オレっこ=オレっ娘,オレっ子;おれっこ=俺っ娘,俺娘,俺っ子,俺子		0	0	young woman who uses the first person pronoun "ore"
+発行人	はっこうにん		0	0	issuer; publisher
+	ペリペリ;ぺりぺり		0	0	light tearing or ripping sound; sound of tearing along perforated lines
+発掘調査	はっくつちょうさ		0	0	excavation (usu. archeological); dig
+潺湲	せんかん		0	0	gurgling; babbling; murmuring (stream, brook, etc...)
+	ペダルペール;ペダル・ペール		0	0	pedal pail; pedal bin; pedal trash can
+	ペイン		0	0	area within a window or GUI display
+出荷先	しゅっかさき		0	0	destination (of a delivery); consignee
+発塵	はつじん		0	0	raising dust; dust emission; dust generation
+空自	くうじ		0	0	Air Self-Defense Force; ASDF
+	ペダルボート;ペダル・ボート		0	0	pedal boat; pedalo; paddle boat
+空を使う	そらをつかう	5	0	0	to pretend not to know; to feign ignorance|to tell a lie; to lie
+決算書	けっさんしょ		0	0	financial statement; statement of accounts
+出来年	できどし		0	0	year of good crops; fruitful year; vintage year
+	ペットホテル;ペット・ホテル		0	0	pet hotel; boarding kennel
+	ペストル		0	0	muddler; cocktail pestle
+固食;コ食	こしょく=固食;コしょく=コ食		0	0	eating only one's favourite food; having an unvarying diet; eating poorly
+発話者	はつわしゃ		0	0	speaker
+空を切る	くうをきる	5	0	0	to fly through the air; to hurtle through the air|to strike at something and miss; to fan the air
+空屋敷;空き屋敷	あきやしき		0	0	empty residence; empty estate|empty lot
+	ペピーノ		0	0	pepino (Solanum muricatum)
+基礎代謝率	きそたいしゃりつ		0	0	basal metabolic rate; BMR
+決死行	けっしこう		0	0	taking action although it may result in death; acting while being fully prepared to die
+発光生物	はっこうせいぶつ		0	0	luminescent organism; photogenic organism
+	ペリット		0	0	pellet; bird pellet; undigested food regurgitated by a bird
+強請り;強請;揺すり	ゆすり		0	1	blackmail; extortion; racketeering|blackmailer; extortionist
+壺草;壷草	つぼくさ;ツボクサ		0	1	Asiatic pennywort (Centella asiatica); centella; gotu kola; Indian pennywort
+	ペルシュロン		0	0	Percheron (breed of draft horse)
+空塔速度	くうとうそくど		0	0	superficial velocity; superficial flow velocity
+発酵工学	はっこうこうがく		0	0	fermentation engineering
+発酵学	はっこうがく		0	0	zymology; fermentology
+ペットボトル症候群	ペットボトルしょうこうぐん		0	0	PET bottle syndrome; insulin deficiency allegedly caused by high consumption of drinks from plastic bottles
+空き巣被害	あきすひがい		0	0	burglary (carried out while a house is temporarily vacated)
+基本列	きほんれつ		0	0	fundamental sequence; Cauchy sequence
+空虚感	くうきょかん		0	0	feeling of emptiness; sense of void
+	ペーシェンス;ペイシェンス		0	0	patience (game); solitaire|patience; perseverance; persistence
+	ペルデーンドシ		0	0	perdendosi
+	ペザンテ		0	0	pesante
+寺納豆	てらなっとう		0	0	natto made by a temple and given to supporters at the end of the year
+固定側	こていがわ		0	0	fixed lateral; fixed side; fixed part
+ペン入れ	ペンいれ		0	0	inking a pencil sketch
+	ペチカ;ペーチカ		0	0	pechka; Russian oven; Russian stove
+基本群	きほんぐん		0	0	fundamental group
+基本相互作用	きほんそうごさよう		0	0	fundamental interaction; fundamental force
+	ペアウォッチ;ペアウオッチ;ペア・ウォッチ;ペア・ウオッチ		0	0	his-and-her watches; pair watches; couple watch set
+出世払い	しゅっせばらい		0	0	repaying a debt after achieving success; promise to repay a debt after achieving success
+ペイオフ解禁	ペイオフかいきん		0	0	removal of blanket government protection of bank deposits; introduction of limits on deposit insurance
+	ペンテコステ		0	0	Pentecost; Whitsunday|Shavuot
+基層語	きそうご		0	0	substratum; substrate
+揺り椅子	ゆりいす		0	0	rocking chair; rocker
+	ペストリーバッグ;ペストリー・バッグ		0	0	pastry bag; piping bag
+固定翼機	こていよくき		0	0	fixed-wing aircraft
+固定翼	こていよく		0	0	fixed wing (aircraft)
+固結	こけつ		0	0	hardening; consolidation
+基礎年金	きそねんきん		0	0	basic pension
+固体惑星	こたいわくせい		0	0	terrestrial planet; rocky planet
+	ペニスバンド;ペニス・バンド		0	0	strap-on dildo
+建ち家;建家	たちいえ;たてや=建家		0	0	house; building
+空飛ぶカヌー	そらとぶカヌー		0	0	canoe, etc. in very clear water (illusion of flying)|Flying Canoe (Canadian folk-tale)
+基礎自治体	きそじちたい		0	0	municipality; basic municipality
+空気砲	くうきほう		0	0	air cannon (toy)
+ペテンに掛ける	ペテンにかける	1	0	0	to swindle; to deceive
+遺宝	いほう		0	0	historical treasures
+基礎学力	きそがくりょく		0	0	fundamental academic skills; expected basic knowledge (of a subject)
+建艦	けんかん		0	0	building warships; naval construction
+俺が俺が	おれがおれが		0	0	me, me, me|egotistic; ego-driven
+建軍	けんぐん		0	0	founding of an army (navy, air force)
+建設工事保険	けんせつこうじほけん		0	0	builder's risk insurance; construction insurance
+	ペルセポネー;ペルセポネ;ペルセフォネ		0	0	Persephone (Greek goddess)
+いちご飴;苺飴;イチゴ飴	いちごあめ=いちご飴,苺飴;イチゴあめ=イチゴ飴		0	0	candy-coated strawberry on a stick
+空中浮遊生物	くうちゅうふゆうせいぶつ		0	0	aeroplankton
+空力	くうりき		0	0	aerodynamics
+発光信号	はっこうしんごう		0	0	flash signal (e.g. between ships); flashing caution signal; accident warning signal
+壺中;壷中	こちゅう		0	0	inside a jar|coward; timid person
+壺中の天地;壷中の天地	こちゅうのてんち		0	0	another world; enchanted land; joy from drinking and forgetting about the workaday world
+	ペドロヒメネス;ペドロ・ヒメネス		0	0	Pedro Ximénez (wine grape variety)
+	ペリキータ		0	0	Periquita (wine grape variety)
+	ペンシルケース;ペンシル・ケース		0	0	pencil case
+	ペンケース;ペン・ケース		0	0	pen case
+北	ペー		0	0	north wind tile|winning hand with a pung (or kong) of north wind tiles
+発;發;𤼵	ハツ		0	0	green dragon tile|winning hand with a pung (or kong) of green dragon tiles
+建武の新政	けんむのしんせい		0	0	Kenmu Restoration (1333-1336)
+基数詞	きすうし		0	0	cardinal numeral; cardinal number
+ページ違反	ぺーじいはん		0	0	page fault; access violation
+空盒気圧計	くうごうきあつけい		0	0	aneroid barometer
+	ペーパーカッター;ペーパー・カッター		0	0	paper cutter; paper trimmer
+基礎付ける;基礎づける	きそづける	1	0	0	to lay the foundation for (e.g. a theory); to lay the basis for
+基本行列	きほんぎょうれつ		0	0	elementary matrix
+出国税	しゅっこくぜい		0	0	departure tax|expatriation tax; emigration tax; exit tax
+発報	はっぽう		0	0	activation of an alarm; sounding a warning
+出ハケ	でハケ		0	0	getting on and off stage
+空地	くうち		5	0	vacant land; unoccupied ground; empty lot
+遺体整復師	いたいせいふくし		0	0	embalmer
+出足払い	であしばらい;であしはらい		0	0	advancing foot sweep
+固め技;固技	かためわざ		0	0	grappling technique (e.g. judo)
+	ペリドット;ペリドート		0	0	peridot
+空力ブレーキ	くうりきブレーキ		0	0	air brake; speedbrake|aerobraking; aerobrake
+基準振動	きじゅんしんどう		0	0	normal vibration
+固有振動	こゆうしんどう		0	0	characteristic vibration; normal mode
+出オチ;出落ち	でオチ=出オチ;でおち=出落ち		0	0	getting big laughs just from appearing on the stage (or screen, etc.)
+出張サービス	しゅっちょうサービス		0	0	housecall (doctor, nurse); outcall (prostitute)
+基本音	きほんおん		0	0	fundamental tone; fundamental note
+空中ケーブル	くうちゅうケーブル		0	0	aerial cableway; ropeway
+塊肉;固まり肉	かたまりにく		0	0	chunk of meat (e.g. for grilling); joint of meat
+立て場;立場;建て場;建場	たてば		0	0	stopping place for horse-drawn carriages and rickshaws (Edo period); high way resting place|wholesale rag dealer
+発育不全	はついくふぜん		0	0	underdevelopment; incomplete development|aplasia; hypoplasia; infantilism; dysgenesis
+俺氏	おれし		0	0	I; me
+発汗剤	はっかんざい		0	0	diaphoretic; sudatory; sudorific; sweating agent
+空の巣症候群	からのすしょうこうぐん		0	0	empty nest syndrome
+遺伝子組み換えでない;遺伝子組換えでない	いでんしくみかえでない	i	0	0	non-genetically modified; not genetically modified; non-GM; non-GMO
+固体化学	こたいかがく		0	0	solid-state chemistry
+空気感	くうきかん		0	0	atmosphere (esp. of a place or person); mood; vibe; ambience
+出域	しゅついき		0	0	leaving (a district, zone, etc.); going out of
+	ペロペロキャンディ;ペロペロキャンディー;ペロペロキャンデー;ぺろぺろキャンディ;ぺろぺろキャンディー;ぺろぺろキャンデー		0	0	lollipop; sucker
+建国の父	けんこくのちち		0	0	founding father
+北京原人	ペキンげんじん		0	0	Peking man (Homo erectus pekinensis)
+	ペイドメディア;ペイド・メディア		0	0	paid media (marketing activity that is paid for; e.g. advertising)
+発射基地	はっしゃきち		0	0	launch site (for missiles, rockets, etc.)
+空振り三振	からぶりさんしん		0	0	strikeout|(several) vain attempts; failing despite giving one's best
+基壇	きだん		0	0	platform on which a structure is built; stylobate; foundation
+出国審査	しゅっこくしんさ		0	0	departure inspection (when leaving a country)
+決号作戦	けつごうさくせん		0	0	Operation Ketsugō; Japanese military plan for responding to the Allied invasion of the homeland
+空白恐怖症	くうはくきょうふしょう		0	0	fear of having blank days (e.g. freelancer unable to find work); fear of not having anything planned
+北京官話	ペキンかんわ		0	0	Beijing dialect of Standard Chinese (as spoken during the Qing dynasty)
+空素;空巣;皆素	からす;カラス		0	0	dealt hand containing only 1-point cards (scoring combination)
+出生地主義	しゅっしょうちしゅぎ		0	0	jus soli; (principle of) birthright citizenship
+発着駅	はっちゃくえき		0	0	stop (on train route)
+出所者	しゅっしょしゃ		0	0	released prisoner; ex-convict; ex-con
+遺骨ペンダント	いこつペンダント		0	0	pendant containing the ashes of a deceased person
+つぼ湯;壺湯;壷湯	つぼゆ		0	0	small (usu. round) bathtub for a single person (in a bathhouse or hot spring)
+建設族	けんせつぞく		0	0	group of politicians who support construction interests; construction tribe
+遺伝子検査	いでんしけんさ		0	0	DNA test; genetic test; genetic testing
+空テン;空聴	からテン		0	0	tenpai with all potential winning tiles visible on table (impossible to win)
+苺スプーン	いちごスプーン;イチゴスプーン		0	1	spoon with a flat base used for squashing and eating strawberries
+ツボに入る;つぼに入る;壺に入る	ツボにはいる=ツボに入る;つぼにはいる=つぼに入る,壺に入る	5	0	0	to be mad about; to be hooked on
+つぼ金;壺金	つぼがね		0	0	gudgeon; knuckle (of a hinge)
+出題者	しゅつだいしゃ		0	0	person who sets questions (for an exam or quiz)
+出題範囲	しゅつだいはんい		0	0	coverage of an exam; what an exam covers
+空間群	くうかんぐん		0	0	space group
+	ペロブスカイト		0	0	perovskite
+出職	でしょく		0	0	job that requires traveling to work sites (e.g. repairman, gardener)
+発車ベル	はっしゃベル		0	0	(train) departure bell
+発車メロディー	はっしゃメロディー		0	0	departure melody (signalling a train is about to depart)
+固縮	こしゅく		0	0	rigidity (e.g. muscular); rigor
+	ペーパータトゥー;ペーパー・タトゥー		0	0	temporary tattoo; tattoo sticker
+空手チョップ;唐手チョップ	からてチョップ;カラテチョップ		0	0	karate chop (pro wrestling move)
+固定焦点カメラ	こていしょうてんカメラ		0	0	fixed-lens camera
+建設資材	けんせつしざい		0	0	construction materials
+発散型境界	はっさんがたきょうかい		0	0	divergent boundary; divergent plate boundary; constructive boundary; extensional boundary
+出たがり	でたがり		0	0	attention seeking; publicity seeking|attention seeker; publicity seeker
+ページ物	ページもの		0	0	bound multi-page document (e.g. book, booklet)
+固定ツイート	こていツイート		0	0	pinned tweet (that always appears at the top of one's account page); stickied tweet
+固ツイ	こツイ		0	0	pinned tweet; stickied tweet
+	ペドファイル		0	0	pedophile; paedophile
+揺さぶりをかける;揺さぶりを掛ける	ゆさぶりをかける	1	0	0	to try to unsettle someone; to throw off balance
+	ページトップ;ページ・トップ		0	0	(back to) page top; top of page
+いちご畑;イチゴ畑;苺畑	いちごばたけ=いちご畑,苺畑;イチゴばたけ=イチゴ畑		0	0	strawberry field; strawberry patch
+出丸	でまる		0	0	small castle projecting from a larger castle; tower projecting from a larger castle
+	ペンダントヘッド;ペンダント・ヘッド		0	0	pendant (jewellery)
+出和了り;出アガリ;出和がり	であがり=出和了り,出和がり;でアガリ=出アガリ;デアガリ		0	0	winning from another's discarded tile
+発祥の地	はっしょうのち		0	0	birthplace; origin; cradle; motherland
+出血性ショック	しゅっけつせいショック		0	0	hemorrhagic shock; haemorrhagic shock
+出血性	しゅっけつせい		0	0	hemorrhagic; haemorrhagic
+空嘔;空えずき	からえずき		0	0	retching; vomiturition
+建築構造	けんちくこうぞう		0	0	building construction
+遺烈	いれつ		0	0	achievements of one's ancestors
+空無辺処	くうむへんしょ		0	0	Kumuhensho; lowest heaven of Mushikikai; realm of non-form
+空書き;空書	そらがき;くうしょ=空書		0	0	air writing|spacial calligraphy (artform)
+鷺相撲	さぎずもう		0	0	game in which two people hop on one foot and push each other
+空っ下手	からっぺた		0	0	utterly lacking (in ability); hopeless; useless; poor
+	ペルメトリン		0	0	permethrin
+出席番号	しゅっせきばんごう		0	0	student number (for seating, etc. in class)
+	ぺけ;ペケ		0	0	failure; futility; uselessness; no good|x (mark); cross
+基底核	きていかく		0	0	basal ganglia; basal nuclei
+揺蕩う;猶予う	たゆとう	5	0	1	to sway to and fro; to drift about; to flutter; to flicker|to be fickle; to be irresolute; to vacillate; to waver
+	ペスカタリアン		0	0	pescetarian; pescatarian
+	ペスト;ペストウ		0	0	pesto
+遺伝子マーカー	いでんしマーカー		0	0	genetic marker
+決定的瞬間	けっていてきしゅんかん		0	0	decisive moment; critical moment; crucial moment
+発兌;發兌	はつだ		0	0	publication; printing
+遺珠	いしゅ		0	0	unknown literary masterpiece; lost pearl
+基本財	きほんざい		0	0	basic goods; primary goods
+基本財産	きほんざいさん		0	0	fundamental property; principal; endowment; permanent property
+基本のキ	きほんのキ		0	0	the absolute basics (esp. in educational contexts); most basic of basics; most fundamental thing
+基本再生産数	きほんさいせいさんすう		0	0	basic reproduction number; R0
+	ペットロボット;ペット・ロボット		0	0	robot pet; robotic pet
+発砲ゴム	はっぽうゴム		0	0	foam rubber
+発熱反応	はつねつはんのう		0	0	exothermic reaction; exothermal reaction; exoergic reaction
+智天使	ちてんし		0	0	cherubim; cherub
+北京五輪	ペキンごりん		0	0	Beijing Olympics (2008)
+摺師;刷り師;摺り師;刷師	すりし		0	0	woodblock printer; person who prints using woodblocks (as opposed to the carver who carves them)
+ツボを押さえる;つぼを押さえる;壺を押さえる	ツボをおさえる=ツボを押さえる;つぼをおさえる=つぼを押さえる,壺を押さえる	1	0	0	to grasp the important points; to hit the right points
+空士長	くうしちょう		0	0	airman first class (JASDF)
+空曹長	くうそうちょう		0	0	senior master sergeant (JASDF)
+空将補	くうしょうほ		0	0	major general (JASDF)
+基本賃金	きほんちんぎん		0	0	basic wage; regular wage; wages before subtractions or additions
+忽せにできない;揺るがせにできない	ゆるがせにできない	i	0	1	cannot be treated lightly; requiring careful attention; cannot be ignored
+出雲	いずも		0	0	Izumo (former province located in the east of present-day Shimane Prefecture)
+出羽	でわ;いでわ		0	0	Dewa (former province located in present-day Yamagata and Akita prefectures)
+	ペールオレンジ;ペール・オレンジ		0	0	pale orange (color)
+寺から里へ	てらからさとへ		0	0	putting the cart before the horse
+出世欲	しゅっせよく		0	0	desire to succeed in life; ambition to make one's mark in the world
+空振る	からぶる	5	0	0	to swing and miss
+空中散歩	くうちゅうさんぽ		0	0	stroll in the air (e.g. leisurely helicopter, airplane ride)
+発音区別符号	はつおんくべつふごう		0	0	diacritical mark; diacritic
+決死の覚悟	けっしのかくご		0	0	readiness to die; (in the) face of death
+懺悔室	ざんげしつ		0	0	(a) confessional
+固形食	こけいしょく		0	0	solid food; solids
+発着枠	はっちゃくわく		0	0	airport slot; takeoff and landing slots; departure and arrival slots
+遺す	のこす	5	0	0	to leave (to someone, esp. after one's death); to bequeath
+出入国在留管理庁	しゅつにゅうこくざいりゅうかんりちょう		0	0	Immigration Services Agency (of Japan); Immigration Bureau of Japan
+	ペコー;ピコー		0	0	pekoe (tea)
+	ペンジュラム		0	0	pendulum
+寺刹	じさつ		0	0	Buddhist temple
+決定科学	けっていかがく		0	0	decision science
+発源	はつげん		0	0	source (of a river); fountainhead
+基礎レン;基礎れん	きそレン=基礎レン;きそれん=基礎れん;キソレン		0	0	basic training; practicing the basics
+発根	はっこん		0	0	taking root; rooting
+基礎梁	きそばり		0	0	footing beam
+ペルー共和国	ペルーきょうわこく		0	0	Republic of Peru
+決疑論	けつぎろん		0	0	casuistry
+	ペイロールカード;ペイロール・カード		0	0	payroll card
+	ペイロール		0	0	payroll
+ペラ紙	ペラがみ		0	0	thin paper
+空挺堡	くうていほ		0	0	airhead
+空運	くううん		0	0	air transportation; air transport
+出生名	しゅっしょうめい		0	0	birth name
+固有名詞学	こゆうめいしがく		0	0	onomastics; onomatology
+固形脂	こけいし		0	0	solid fat

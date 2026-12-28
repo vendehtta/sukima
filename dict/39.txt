@@ -1,0 +1,2039 @@
+ＧＯサイン	ゴーサイン;ゴー・サイン		3	1	green light; (giving) permission; OK
+ＧＩ	ジーアイ		3	0	GI (soldier in the US Army); G.I.
+ＧＮＰ	ジーエヌピー		0	0	gross national product; GNP
+Ｇパン	ジーパン		5	1	jeans; dungarees
+欧羅巴	ヨーロッパ		3	1	Europe
+圧し合う;圧しあう	へしあう	5	0	0	to jostle; to push
+圧し込む;圧しこむ	へしこむ	5	0	0	to push into
+押し殺す;圧し殺す;押しころす;圧しころす;押殺す	おしころす	5	0	0	to crush to death; to stifle to death; to squeeze to death|to stifle (a laugh, etc.); to muffle (one's breathing); to subdue (one's voice); to conceal (e.g. one's emotions)
+圧し石	おしいし		0	0	stone weight
+へし折る;圧し折る	へしおる	5	0	0	to smash; to break
+圧する	あっする	s	0	0	to press|to oppress; to dominate; to overwhelm
+圧延	あつえん		1	0	rolling; extending by applying pressure
+圧延機	あつえんき		0	0	rolling machine
+圧延工場	あつえんこうじょう		0	0	rolling mill
+圧延鋼	あつえんこう		0	0	rolled steel
+圧覚	あっかく		0	0	sense of pressure
+圧巻;圧観	あっかん		4	0	highlight; best part|stunning; incredible; superb
+圧痕	あっこん		0	0	impression; indentation
+圧砕;あっ砕	あっさい		0	0	crushing
+圧砕機	あっさいき		0	0	grinder; crusher
+圧搾;あっ搾	あっさく		0	0	pressure; compression
+圧搾機;圧搾器	あっさくき		0	0	compressor; press
+圧搾空気	あっさくくうき		0	0	compressed air
+圧殺	あっさつ		1	0	crushing to death|crushing (hope, freedom, etc.); suppression; quashing; stifling
+圧死;あっ死	あっし		1	0	crushing to death
+圧縮;あっ縮	あっしゅく		7	0	compression; condensation; constriction; compaction
+圧縮空気	あっしゅくくうき		1	0	compressed air
+圧縮性	あっしゅくせい		0	0	compressibility
+圧縮率	あっしゅくりつ		0	0	compressibility; compression ratio
+圧出	あっしゅつ		0	0	pressing out
+圧勝	あっしょう		4	0	overwhelming victory; crushing victory; sweeping victory; landslide victory
+圧神	あっしん		0	0	pressure sensation
+圧制	あっせい		0	0	oppression; tyranny; despotism
+圧制者	あっせいしゃ		0	0	oppressor; tyrant
+圧制的	あっせいてき		0	0	oppressive; despotic
+圧政	あっせい		1	0	oppressive rule; tyrannical regime; despotism
+圧接	あっせつ		0	0	pressure welding
+圧着	あっちゃく		0	0	crimping; pressure bonding
+圧着端子	あっちゃくたんし;あつぎたんし		0	0	crimp contact; crimped terminal
+圧痛点	あっつうてん		0	0	pressure point
+圧電気	あつでんき		0	0	piezoelectricity
+圧電効果	あつでんこうか		0	0	piezoelectric effect
+圧倒	あっとう		6	0	to overwhelm (e.g. an opponent); to overpower; to crush; to defeat completely|to overwhelm (someone with emotion); to move; to impress; to fill with emotion|to intimidate; to frighten; to threaten
+圧倒的	あっとうてき		5	0	overwhelming
+圧倒的多数	あっとうてきたすう		0	0	overwhelming majority
+圧入	あつにゅう		0	0	indentation
+圧排	あっぱい		0	0	exclusion; retraction; displacement
+圧迫	あっぱく		6	0	pressure|oppression; suppression
+圧迫感	あっぱくかん		0	0	feeling of oppression
+圧迫性	あっぱくせい		0	0	compression
+圧力	あつりょく		7	0	pressure; stress|pressure (e.g. political); coercion; arm-twisting
+圧力計	あつりょくけい		0	0	manometer; pressure gauge
+圧力団体	あつりょくだんたい		1	0	pressure group; lobby
+圧力調整器	あつりょくちょうせいき		0	0	pressure regulator
+圧力鍋	あつりょくなべ		0	0	pressure cooker
+圧力波	あつりょくは		0	0	pressure wave
+押し;圧し	おし		5	0	push; pushing|weight; pressure|authority; forcefulness; boldness; audacity|to forcibly ...; to strongly ...
+押しつぶす;押し潰す;圧し潰す;押潰す;圧潰す;圧しつぶす	おしつぶす	5	1	0	to squash; to crush; to flatten
+押す;圧す;捺す	おす	5	7	0	to push; to press|to apply pressure from above; to press down|to stamp (i.e. a passport); to apply a seal|to affix (e.g. gold leaf)|to press (someone for something); to urge; to compel; to influence
+欧亜	おうあ		0	0	Europe and Asia
+欧化	おうか		0	0	Europeanization; Europeanisation; Westernization; Westernisation
+欧字	おうじ		0	0	European letters; Latin script
+欧州;欧洲	おうしゅう		5	0	Europe
+欧州委員会	おうしゅういいんかい		0	0	European Commission (executive of the EU)
+欧州共同体	おうしゅうきょうどうたい		0	0	European Community; EC
+欧州諸国	おうしゅうしょこく		0	0	European countries
+欧州通貨単位	おうしゅうつうかたんい		0	0	European Currency Unit; ECU
+欧州連合	おうしゅうれんごう		0	0	European Union; EU
+欧風	おうふう		1	0	European style; Occidental
+欧文	おうぶん		1	0	writing in a European language; European text; Roman letters
+欧米諸国	おうべいしょこく		0	0	the various countries of Europe and America; the West
+欧露	おうろ		0	0	European Russia
+概ね;大旨	おおむね		0	1	in general; generally; mostly; roughly|gist; point; main idea
+鎧;甲	よろい		4	0	armor; armour
+喧しい;八釜しい	やかましい	i	5	1	noisy; loud; clamorous; boisterous|much talked of; much-discussed; vexed|strict; severe; stern|particular; fussy; fastidious; fault-finding
+大いなる;巨なる;巨いなる	おおいなる		0	0	big; large; great
+喧々囂々;喧喧囂囂;喧々ごうごう	けんけんごうごう		0	0	wild uproar; pandemonium; clamor of voices; tumult|noisy; uproarious; clamorous
+喧嘩;諠譁	けんか;ケンカ		6	0	quarrel; brawl; fight; squabble
+喧嘩腰;けんか腰;ケンカ腰	けんかごし=喧嘩腰,けんか腰;ケンカごし=ケンカ腰		0	0	belligerent
+喧伝;けん伝	けんでん		0	0	spreading around (news, etc.); talking about widely
+喧騒;喧噪;けん騒;諠譟	けんそう		1	0	tumult; great noise; clatter; hustle and bustle
+孤城;弧城	こじょう		0	0	solitary castle; isolated castle
+弧を描く	こをえがく	5	0	0	to draw an arc (e.g. with a compass); to describe an arc (e.g. through the air)
+弧光	ここう		0	0	arc light
+弧状	こじょう		0	0	arc shape; crescent shape
+弧線	こせん		0	0	arc (of a circle)
+弧度	こど		0	0	degree of curvature
+虎魚;鰧	おこぜ		0	0	stingfish; scorpion fish; stonefish
+控え;扣え	ひかえ		4	0	reserve; spare; backup|note; memorandum|duplicate; copy; stub (of a ticket, etc.)|waiting one's turn
+控える;扣える	ひかえる	1	7	0	to be temperate in; to refrain; to abstain; to hold back|to make notes; to jot down (e.g. phone number)|to be in preparation for; to be in waiting for|to be soon; to be in the offing|to be in a close relationship (e.g. as a backer, etc.)
+控えめ;控え目;ひかえ目;控目	ひかえめ		3	0	moderate; reserved; conservative; humble
+控除;扣除	こうじょ		5	0	subtraction; deduction (e.g. tax); subsidy
+控訴	こうそ		7	0	appeal to a higher court; intermediate appeal
+控訴裁判所	こうそさいばんしょ		0	0	appeals court; appellate court
+控訴審	こうそしん		0	0	appeal trial
+座	ざ		5	0	seat; place|position; status|gathering; party; company; atmosphere (of a gathering)|stand; pedestal; platform|(historical) trade guild
+座り込み	すわりこみ		4	0	sit-in (i.e. in protest)
+座り込む;座りこむ;坐り込む;坐りこむ	すわりこむ	5	1	0	to sit down (and refuse to move); to sit-in (in protest)
+座る;坐る;据わる;据る	すわる	5	6	0	to sit; to squat|to assume (a position)|to hold steady; to hold still
+座右	ざゆう;ざう		1	0	(by) one's side; nearby location; place close to one's person; area by one's hand|you
+座右の銘	ざゆうのめい		0	0	favourite motto; pet saying
+座右銘	ざゆうめい;ざうめい		0	0	favourite motto; pet saying
+座技	すわりわざ		0	0	Aikido seated defence (defense)
+座興	ざきょう		0	0	entertainment (at a party); amusement; fun; trick
+座金	ざがね		0	0	metal washer
+座高;坐高	ざこう		0	0	one's sitting height
+座席	ざせき		7	0	seat
+座席番号	ざせきばんごう		0	0	seat number
+座席表	ざせきひょう		0	0	seating chart
+座禅;坐禅	ざぜん		6	0	zazen (seated Zen meditation, usu. in a cross-legged position)
+座談会	ざだんかい		6	0	symposium; round-table discussion
+座長	ざちょう		5	0	chairman|leader of a troupe; proprietor of a theatrical company
+座標系	ざひょうけい		0	0	coordinate system
+座標軸	ざひょうじく		1	0	coordinate axis
+座標変換	ざひょうへんかん		0	0	coordinate transformation
+座布団;座ぶとん;座蒲団;坐蒲団	ざぶとん		6	0	zabuton (flat floor cushion used when sitting or kneeling; usu. rectangular)
+座敷;坐敷	ざしき		6	0	tatami room; tatami mat room; formal Japanese room|dinner party in a tatami room (esp. when a geisha or maiko attends)
+座薬;坐薬	ざやく		0	0	suppository
+圧し掛かる;のし掛かる;伸し掛かる;伸し掛る	のしかかる	5	0	1	to lean over (someone); to bend over; to lean on|to weigh on one; to bear (heavily) on one; to lie on one
+性;相	さが		0	0	one's nature; one's destiny|custom; tradition; habit; convention
+性	せい		5	0	nature (of a person)|sex|gender|-ty; -ity; -ness; -cy
+性愛	せいあい		1	0	sexual love; eros
+性悪説	せいあくせつ		0	0	cynicism (of mankind); belief that human nature is fundamentally evil
+性格	せいかく		7	0	character (of a person); personality; disposition; nature|characteristics; nature (of a thing, event, etc.)
+性器	せいき		1	0	genitals
+性急	せいきゅう		6	0	hasty; rash; rushed; hurried
+性教育	せいきょういく		4	0	sex education
+性交	せいこう		1	0	sexual intercourse
+性向	せいこう		4	0	inclination; tendency; nature; character
+性行	せいこう		4	0	character and conduct
+性行為	せいこうい		0	0	sexual act; sexual intercourse
+性根	しょうね		1	0	nature; character; disposition
+性差	せいさ		0	0	difference between the sexes; sexual difference
+性質	せいしつ		7	0	nature; property; disposition
+性成熟	せいせいじゅく		0	0	sexual maturation
+性生活	せいせいかつ		0	0	sex life; sexual activities
+性腺摘除	せいせんてきじょ		0	0	castration
+性的	せいてき		7	0	(relating to) gender|sex; sexual
+性的関係	せいてきかんけい		0	0	sexual relations; sexual relationship
+性的衝動	せいてきしょうどう		0	0	sexual urge; sexual drive; libido
+性転換	せいてんかん		0	0	sex change
+性能	せいのう		7	0	ability; performance; efficiency
+性表現情報	せいひょうげんじょうほう		0	0	sexually explicit material
+性病	せいびょう		1	0	venereal disease; sexually transmitted infection; sexually transmitted disease; VD
+性分	しょうぶん		1	0	nature; disposition
+性癖	せいへき		1	0	disposition; inclination; characteristic; idiosyncrasy|sexual disposition; fetish
+性別	せいべつ		7	0	gender; distinction of sex; sex
+性遊戯	せいゆうぎ		0	0	sex game
+性欲;性慾	せいよく		1	0	sexual desire; sex drive; lust
+青;蒼;碧	あお		7	0	blue; azure|green|green light (traffic)|black (horse coat color)|blue 5-point card
+青い;蒼い;碧い	あおい	i	6	0	blue; azure|green|pale; gray; grey|unripe; inexperienced
+装う;粧う	よそおう	5	6	0	to dress (oneself in); to attire oneself in; to adorn; to decorate|to pretend; to feign; to affect; to disguise oneself as
+太祖;大祖	たいそ		0	0	founder; progenitor; emperor
+太刀;大刀;横刀	たち;だいとう=大刀,横刀		1	0	long sword (esp. the tachi, worn on the hip edge down by samurai); large sword|straight single-edged Japanese sword (from the mid-Heian period or earlier)|guandao; Chinese glaive
+太平洋;大平洋	たいへいよう		5	0	Pacific Ocean
+台木;砧木	だいぎ		0	0	stock (in grafting)|wood used as a platform (or base, etc.); block (i.e. chopping block); (gun) stock; unworked block of wood
+大々的;大大的	だいだいてき		4	0	great; grand; extensive; large-scale
+大いに	おおいに		7	0	very; much; greatly; a lot of
+大きな	おおきな		5	0	big; large; great
+大きさ	おおきさ		5	0	size; dimensions; volume
+大きなお世話;大きな御世話	おおきなおせわ		0	0	none of your business!; don't bother me!; keep out of it!
+大きに	おおきに		0	1	greatly; very much|thanks a lot
+大げさに言う	おおげさにいう	5	0	0	to exaggerate
+大雑把;大ざっぱ	おおざっぱ		6	0	rough (estimate, manner, etc.); crude; broad; loose
+大した	たいした		5	0	considerable; great; important; significant
+大して	たいして		5	1	(not so) much; (not) very
+大まか	おおまか		6	0	rough (estimate, outline, etc.); broad; general; loose|generous; openhanded
+大まかに言えば	おおまかにいえば		0	0	generally speaking; in a broad way
+大らか;多らか	おおらか		0	1	placid; composed; serene; calm|big hearted; broad-minded; magnanimous|great quantity (of something)
+大安	たいあん;だいあん		1	0	lucky day; auspicious day
+大威徳明王	だいいとくみょうおう		0	0	Yamantaka Vidya-raja; conqueror of Death
+大尉	たいい;だいい		4	0	captain (Army, U.S. Marine Corps, USAF); lieutenant (Navy); flight lieutenant (RAF, RAAF, RNZAF, etc.)
+大意	たいい		0	0	synopsis; precis; summary; gist
+大域	たいいき		0	0	wide area
+大宇宙	だいうちゅう		1	0	macrocosmos; macrocosm; the universe; the cosmos
+大雨	おおあめ		7	0	heavy rain
+大嘘;大ウソ;大うそ;大噓	おおうそ=大嘘,大うそ,大噓;おおウソ=大ウソ		0	0	outrageous lie; outright lie
+大奥	おおおく		1	0	inner palace (in Edo Castle); palace's ladies chambers; shogun's harem
+大奥様	おおおくさま		0	0	lady of the house
+大王	だいおう		1	0	great king
+大家;大屋	おおや		6	0	landlord; landlady
+大家	たいか		6	0	master; expert; authority; leading figure|mansion; large house|rich family; distinguished family
+大家族	だいかぞく		4	0	large family|extended family
+大火	たいか		4	0	large fire
+大会	たいかい		7	0	mass meeting; convention; rally; conference|tournament; competition; contest; meet|grand event
+大晦日;大みそか	おおみそか		5	0	New Year's Eve; December 31
+大海	たいかい;おおうみ		1	0	ocean; large sea|fabric pattern
+大外れ	おおはずれ		0	0	utter failure; gross mistake; wrong guess
+大外刈	おおそとがり		0	0	osotogari (in judo, a major sweeping leg throw)
+大概	たいがい		5	0	generally; mainly; usually; normally|nearly all; almost all; most|gist; summary; outline; main idea|staying within bounds; not overdoing (something); not getting carried away; not going too far|probably; perhaps; in all likelihood
+大学;大學	だいがく		7	0	university; college|former central university of Kyoto (established under the ritsuryo system for the training of government administrators)|the Great Learning (one of the Four Books)
+大学院	だいがくいん		7	0	graduate school
+大学生	だいがくせい		5	0	university student; college student
+大学卒	だいがくそつ		0	0	university graduate; college graduate
+大掛かり;大がかり	おおがかり		4	0	large-scale
+大企業	だいきぎょう		5	0	large company; large enterprise; large corporation
+大喜び	おおよろこび		6	0	great joy
+大器晩成	たいきばんせい		0	0	great talents mature late
+大気;大氣	たいき		7	0	atmosphere; air|magnanimity; generosity
+大気汚染	たいきおせん		0	0	air pollution
+大規模	だいきぼ		5	0	large-scale
+大規模集積回路	だいきぼしゅうせきかいろ		0	0	large-scale integration; LSI
+大規模戦争	だいきぼせんそう		0	0	all-out war; full-scale war
+大義名分	たいぎめいぶん		4	0	just cause; good reason; pretext; justification|duty (to one's country, sovereign, etc.)
+大詰めを迎える;大詰を迎える	おおづめをむかえる	1	0	0	to approach the finale; to come to a close
+大虐殺	だいぎゃくさつ		0	0	massacre; mass slaughter; genocide; holocaust
+大急ぎ;大いそぎ	おおいそぎ		5	0	great hurry; great haste; rush
+大鋸屑;おが屑	おがくず		0	0	sawdust
+大漁	たいりょう;たいぎょ		1	0	big catch (fishing); good haul
+大競争	だいきょうそう		0	0	megacompetition; mega-competition
+大仰;大形	おおぎょう		1	0	exaggeration
+大局	たいきょく		1	0	general situation; whole situation; larger picture; main point|overall situation of a game of go
+大筋	おおすじ		5	0	outline; summary; gist; basic points
+大金	たいきん;おおがね		6	0	large amount of money; great cost
+大空	おおぞら		4	0	wide open sky; the blue; heavens; firmament
+大群	たいぐん		1	0	large crowd; large herd; large flock; large school
+大型;大形	おおがた		7	0	large; large-sized; large-scale; big
+大型タンカー	おおがたタンカー		0	0	(petroleum) super tanker
+大型トラック	おおがたトラック		0	0	large truck; semi-trailer
+大型機	おおがたき		0	0	large passenger aircraft; jumbo jet
+大圏	たいけん		0	0	great circle
+大圏コース	たいけんコース		0	0	great circle route
+大圏航路	たいけんこうろ		0	0	great circle sailing route
+大嫌い	だいきらい		6	0	detestable; abhorrent; loathsome
+大言壮語	たいげんそうご		0	0	big talk; boasting; bragging
+大虎	おおとら		0	0	big tiger|drinker; staggering drunkard
+大鼓;大革	おおつづみ=大鼓;おおかわ		0	0	large hand drum
+大公	たいこう		1	0	archduke
+大好き	だいすき		7	0	loveable; very likeable; like very much
+大好きになる	だいすきになる	5	0	0	to come to like a lot; to fall in love
+大好物	だいこうぶつ		0	0	(one's) favourite food; (one's) favorite food
+大工	だいく		7	0	carpenter
+大慌て;大あわて	おおあわて		0	0	great haste; mad rush
+大国	たいこく		7	0	large country; major nation; great power|province of the highest rank (ritsuryo system)
+大黒柱	だいこくばしら		4	0	central pillar (of a building)|mainstay (e.g. of an economy); backbone (e.g. of a family); provider; main man
+大根	だいこん;だいこ;ダイコン		6	0	daikon (variety of large white Oriental radish, Raphanus sativus var. longipinnatus)|ham actor
+大佐	たいさ;だいさ		4	0	colonel; (navy) captain
+大差	たいさ		5	0	great difference; big difference; wide margin
+大災害	だいさいがい		0	0	great disaster
+大祭	たいさい		1	0	grand festival
+大祭り	おおまつり		0	0	grand festival
+大祭司	だいさいし		0	0	High Priest (of Israel)
+大阪市	おおさかし		0	0	Osaka city
+大阪府	おおさかふ		0	0	Osaka prefecture
+大作	たいさく		5	0	large-scale work; voluminous work|monumental work; great work; masterpiece
+大皿	おおざら		0	0	large plate; platter
+大使	たいし		7	0	ambassador
+大使館	たいしかん		7	0	embassy
+大使公邸	たいしこうてい		0	0	ambassador's residence
+大司教	だいしきょう		1	0	archbishop (Catholic)
+大志	たいし		1	0	ambition; aspiration
+大枝	おおえだ		1	0	large branch
+大事	だいじ		7	0	important; serious; crucial|valuable; precious|serious matter; major incident; matter of grave concern; crisis|great undertaking; great enterprise; great thing|safe; OK
+大字	おおあざ		1	0	larger section (of village)
+大寺院	だいじいん		0	0	large temple
+大赦	たいしゃ		0	0	amnesty; general pardon
+大社	たいしゃ;おおやしろ		4	0	grand shrine; famous shrine|Izumo Grand Shrine
+大主教	だいしゅきょう		0	0	archbishop (Orthodox, Anglican, etc.)
+大手	おおて		7	0	major company; big company|front castle gate|force attacking the front of a castle
+大樹	たいじゅ		1	0	large tree; big tree; huge tree
+大修道院	だいしゅうどういん		0	0	abbey
+大修道院長	だいしゅうどういんちょう		0	0	abbot; archimandrite
+大衆	たいしゅう		7	0	general public; the masses
+大衆文学	たいしゅうぶんがく		1	0	popular literature
+大暑	たいしょ		0	0	blistering heat|"major heat" solar term (approx. July 23)
+大書	たいしょ		0	0	writing in large letters
+大女	おおおんな		0	0	huge woman; giantess
+大勝	たいしょう		4	0	great victory; crushing victory
+大小	だいしょう		7	0	size|large and small (sizes); various sizes|daishō (matched pair of long and short swords)|large and small drums|long months and short months
+大笑い	おおわらい		1	0	great laughter; burst of laughter
+大詔	たいしょう		0	0	imperial rescript
+大賞	たいしょう		5	0	big prize; first prize
+大丈夫	だいじょうぶ;だいじょぶ		7	0	safe; secure; sound; problem-free|certainly; surely; undoubtedly|no thanks; I'm good; that's alright
+大臣	だいじん		7	0	cabinet minister
+大人	おとな;だいにん		7	0	adult; grown-up
+大人げない;大人気ない;大人気無い	おとなげない	i	0	0	immature; childish
+大人しい;温和しい	おとなしい	i	5	1	obedient; docile; quiet
+大人っぽい	おとなっぽい	i	3	0	grown-up (manner, etc.); mature; adult
+大水	おおみず		6	0	flood
+大勢;大ぜい	おおぜい;たいぜい		7	0	crowd of people; great number of people|in great numbers
+大勢	たいせい		5	0	general situation; general trend; general tendency; way things are moving
+大成功	だいせいこう		3	0	huge success
+大正	たいしょう		7	0	Taishō era (1912.7.30-1926.12.25); Taisho era
+大正時代	たいしょうじだい		0	0	Taishō period (1912-1926); Taisho period
+大生	だいせい		0	0	university student; college student
+大盛り;大盛	おおもり		6	0	large serving; large portion
+大聖	たいせい		0	0	great sage
+大声	おおごえ;たいせい		5	0	loud voice
+大西洋	たいせいよう		5	0	Atlantic Ocean
+大西洋横断	たいせいようおうだん		0	0	trans-Atlantic; trans-Atlantic crossing
+大昔;大むかし	おおむかし		1	0	great antiquity; old-fashioned; long ago
+大切	たいせつ;たいせち		7	0	important; necessary; indispensable|beloved; precious; dear; cherished|careful
+大雪	おおゆき;たいせつ		6	0	heavy snow|"major snow" solar term (approx. Dec. 7)
+大戦	たいせん		7	0	great war; great battle|world war
+大全	たいぜん		1	0	complete collection; large collection; complete works
+大層;大そう	たいそう		5	1	very; extremely; exceedingly; greatly|extreme; excessive; great many; large number of|splendid; impressive; tremendous; immense|exaggerated
+大掃除	おおそうじ		1	0	major cleanup; spring cleaning
+大相撲	おおずもう		5	0	professional sumo wrestling
+大騒ぎ	おおさわぎ		7	0	clamour; clamor; uproar; tumult
+大蔵	おおくら		7	0	Ministry of Finance
+大蔵省	おおくらしょう		7	0	Ministry of Finance (1869-2001)|Ministry of the Treasury (under the ritsuryo system)
+大蔵大臣	おおくらだいじん		0	0	Minister of Finance
+大損	おおぞん;だいそん;たいそん		0	0	heavy loss
+大多数	だいたすう		7	0	great majority
+大体	だいたい		6	1	outline; main points; gist; substance|generally; on the whole; mostly; almost|general; rough|in the first place; first and foremost; from the start; to begin with
+大隊	だいたい		5	0	battalion
+大代	だいだい		0	0	main telephone number
+大胆	だいたん		7	0	bold; daring; audacious
+大男	おおおとこ		1	0	big man; large man; tall man; giant
+大地	だいち		7	0	ground; earth; the solid earth; the (vast) land
+大地アース	たいちアース		0	0	external (earth) ground; signal ground
+大地震	おおじしん;だいじしん		0	0	major earthquake; large earthquake
+大中小	だいちゅうしょう		0	0	large, medium and small (businesses, rooms, etc.)
+大腸	だいちょう;おおわた		4	0	large intestine; large bowel; colon
+大通り	おおどおり		6	0	main street
+大抵;大てい	たいてい		6	1	mostly; ordinarily; usually; generally|probably|most; almost all|ordinary|proper; appropriate; moderate
+大敵	たいてき		1	0	great rival; powerful enemy; archenemy
+大都会	だいとかい		0	0	metropolis; big city
+大都市	だいとし		3	0	metropolis; large city
+大東亜共栄圏	だいとうあきょうえいけん		0	0	Greater East Asia Co-Prosperity Sphere
+大統一理論	だいとういつりろん		0	0	grand unified theory
+大統領	だいとうりょう		7	0	president (of a nation)|big man; boss; buddy; mate
+大統領選	だいとうりょうせん		0	0	presidential election
+大統領選挙	だいとうりょうせんきょ		0	0	presidential election
+大豆	だいず;ダイズ		6	0	soya bean (Glycine max); soybean; soy
+大同小異	だいどうしょうい		0	0	essentially the same with only minor differences
+大童;大わらわ	おおわらわ		0	0	working feverishly; strenuous efforts; furious dedication (to a task)
+大徳	だいとく;たいとく		1	0	great virtue|virtuous priest; priest|rich person
+大日	だいにち		0	0	Mahavairocana (Tathagata); Great Sun; Supreme Buddha of Sino-Japanese esoteric Buddhism
+大入り	おおいり		1	0	large attendance; full house; capacity audience
+大脳	だいのう		6	0	cerebrum
+大波	おおなみ		1	0	billow; surge; large wave
+大陪審	だいばいしん		0	0	grand jury
+大麦	おおむぎ;オオムギ		6	0	barley (Hordeum vulgare)
+大半	たいはん		7	0	majority; more than half; most (of)|mostly; largely; mainly; predominately
+大反対	だいはんたい		0	0	strong opposition
+大瓶	おおびん		0	0	large bottle
+大部	たいぶ;だいぶ		1	0	lengthy (of a book, etc.); voluminous|most (e.g. most part); greater; fairly; a good deal
+大部分	だいぶぶん		7	0	most part; greater part; majority
+大風呂敷	おおぶろしき		0	0	large furoshiki|big talk; vain boasting or bluster; blowing one's own trumpet; rodomontade
+大幅;大巾	おおはば		7	0	big; large; drastic; substantial|full-width cloth (approx. 72 cm wide for traditional Japanese clothing; approx. 140 cm wide for Western clothing)
+大幅刷新	おおはばさっしん		0	0	widescale reform
+大仏	だいぶつ		6	0	large statue of Buddha (trad. at least 4.8m high)
+大物	おおもの		5	0	important person; influential figure; big shot; big name|big game; big catch; big thing; valuable thing
+大分	だいぶ;だいぶん		7	1	considerably; greatly; a lot
+大分県	おおいたけん		0	0	Ōita prefecture (Kyūshū)
+大文字	おおもじ;だいもんじ		6	0	uppercase letter; capital letter|large character; large writing|the (kanji) character "dai" meaning "big"|huge character "dai" formed by fires lit on the side of a mountain in Kyoto on August 16 each year
+大文節	だいぶんせつ		0	0	large paragraph
+大柄	おおがら		1	0	large build|large pattern
+大別	たいべつ		6	0	general classification; broad categorization
+大変;大へん	たいへん		7	0	very; greatly; terribly; awfully|immense; enormous; great|serious; grave; dreadful; terrible|difficult; hard
+大便	だいべん		5	0	feces; excrement; shit
+大方	おおかた		7	0	large part; greater part; majority|people in general; general public; public at large|mostly; for the most part; almost; nearly|probably; maybe; perhaps
+大砲	たいほう		6	0	gun; cannon; artillery
+大望	たいもう;たいぼう		0	0	aspiration; ambition
+大凡;大よそ;凡そ;凡	おおよそ		0	1	about; roughly; approximately|generally; on the whole; as a rule|completely; quite; entirely; altogether|outline; gist
+大麻	たいま;おおあさ		5	0	hemp|cannabis; marijuana; pot; hashish|Shinto paper offerings
+大枚	たいまい		0	0	large sum (of money)
+大名	だいみょう		4	0	daimyo (Japanese feudal lord)
+大木	たいぼく		4	0	large tree
+大目に見る;大目にみる	おおめにみる	1	0	0	to overlook (a mistake, fault, etc.); to tolerate; to let pass; to give someone a break
+大目玉	おおめだま		0	0	good scolding
+大要	たいよう		0	0	summary; outline
+大理石	だいりせき		4	0	marble
+大陸	たいりく		7	0	continent|continental Asia (esp. mainland China)|continental Europe
+大陸間弾道ミサイル	たいりくかんだんどうミサイル		0	0	Intercontinental Ballistic Missile; ICBM
+大陸棚	たいりくだな		1	0	continental shelf
+大粒	おおつぶ		3	0	large drop (rain, sweat, tears, etc.); large grain-like object (grape, cherry, etc.)
+大量	たいりょう		7	0	large quantity; massive (quantity); mass (e.g. mass production, mass transit, mass destruction)
+大量生産	たいりょうせいさん		0	0	mass production
+大量破壊兵器	たいりょうはかいへいき		0	0	weapon of mass destruction; WMD
+大和絵;やまと絵;倭絵	やまとえ		0	0	Yamato-e (classical Japan decorative paintings)
+大和魂	やまとだましい		0	0	the Japanese spirit
+大和時代	やまとじだい		0	0	Yamato period (300-550 CE)
+大嘴;巨嘴鳥	おおはし;オオハシ		0	1	toucan
+滝;瀧	たき		7	0	waterfall
+鱈;大口魚;鰔	たら;タラ		0	0	gadid (any fish of the family Gadidae, incl. cod, haddock, whiting and pollack)|Pacific cod (Gadus macrocephalus)
+恥じる;羞じる;耻じる;愧じる;慙じる	はじる	1	6	0	to feel ashamed
+憧れ;憬れ	あこがれ		6	0	yearning; longing; aspiration; adoration
+憧れる;憬れる;憧憬れる	あこがれる	1	5	0	to long for; to yearn after; to admire; to be attracted by
+憧憬	どうけい;しょうけい		1	0	longing; yearning; aspiration; adoration
+貧しい	まずしい	i	6	0	poor; needy|lacking (quantity and quality-wise); poor; scanty; skimpy
+貧家	ひんか		0	0	poor home
+貧寒	ひんかん		0	0	destitution
+貧窮	ひんきゅう		0	0	great poverty
+貧窮化	ひんきゅうか		0	0	impoverishment
+貧苦	ひんく		0	0	hardships of poverty; serious poverty
+貧血	ひんけつ		6	0	anemia; anaemia
+貧血症	ひんけつしょう		0	0	anemia; anaemia
+貧鉱	ひんこう		0	0	low-grade ore
+貧困	ひんこん		7	0	poverty; penury; need; destitution|shortage; lack; want
+貧者	ひんじゃ		1	0	poor person
+貧弱	ひんじゃく		6	0	poor; meagre; meager; feeble
+貧相	ひんそう		1	0	seedy-looking; thin
+貧土	ひんど		0	0	poor soil; poor country
+貧農	ひんのう		1	0	poor farmer; needy peasant
+貧富	ひんぷ		6	0	wealth and poverty; rich and poor
+貧乏;貧之	びんぼう		6	0	poverty-stricken; destitute; poor; penurious
+貧乏所帯	びんぼうじょたい		0	0	poor household
+貧乏神	びんぼうがみ		0	0	god of poverty
+貧乏人	びんぼうにん		5	0	poor person; pauper; the poor; the indigent
+貧乏性	びんぼうしょう		0	0	parsimonious spirit; tendency to be frugal; inclination to scrimp and save|tendency to fuss over trivial things; worrier's disposition
+貧乏ゆすり;貧乏揺すり	びんぼうゆすり		0	0	shaking one's legs (usu. unconsciously); tapping one's foot; fidgeting (of the legs)
+貧乏揺るぎ;貧乏ゆるぎ	びんぼうゆるぎ		0	0	shaking one's legs (usu. unconsciously); tapping one's foot; fidgeting (of the legs)
+貧乏くじ;貧乏籤;貧乏鬮	びんぼうくじ		0	0	short end of the stick; short straw; unlucky number; blank
+貧民	ひんみん		1	0	poor people; the poor
+貧民街	ひんみんがい		0	0	slum
+貧民窟	ひんみんくつ		0	0	slum
+斧	おの		1	0	axe; hatchet
+碧眼	へきがん		0	0	blue eyes
+碧玉	へきぎょく		0	0	jasper
+碧空	へきくう		0	0	blue sky; azure sky
+碧山	へきざん		0	0	green mountains
+碧水	へきすい		0	0	blue water; green water
+霧	きり		7	0	fog; mist|spray
+霧雨	きりさめ		6	0	drizzle; light rain
+霧笛	むてき		0	0	foghorn
+利口;俐巧;悧巧;利巧	りこう		6	0	clever; intelligent; wise; bright|well-behaved (esp. children and pets); obedient; good
+朧気;朧げ;朧ろ気	おぼろげ		0	1	vague; faint; dim; indistinct
+隧道	すいどう;ずいどう;ついどう		0	0	tunnel
+大河	たいが		7	0	large river
+大願成就	たいがんじょうじゅ;だいがんじょうじゅ		0	0	realization of a great ambition; realisation of a great ambition
+大将	たいしょう;だいしょう		4	0	general; admiral|head; chief; leader; boss|old chap; mate; boss; chief|athlete who competes in the last match of a team competition (kendo, judo, etc.)
+大聖堂	だいせいどう		0	0	cathedral
+貧	ひん		1	0	poverty; penury; want; need
+大和;倭	やまと		5	0	(ancient) Japan|Yamato (former province located in present-day Nara Prefecture)
+青々;青青;蒼蒼;碧碧;蒼々;碧々	あおあお		1	0	verdant; fresh and green; bright green; lush
+梧桐;青桐	あおぎり;ごとう;アオギリ		0	1	Chinese parasol-tree (Firmiana simplex); Chinese-bottletree; Japanese varnishtree; phoenix-tree
+圧伏;圧服	あっぷく		0	0	overpower; subdue; keep down
+圧濾器;圧瀘器	あつろき		0	0	filter press
+大売り出し;大売出し	おおうりだし		0	0	big bargain sale
+大叔父;大伯父;従祖父	おおおじ		0	0	granduncle
+大叔母;大伯母	おおおば		0	0	grandaunt; great-aunt
+大きい	おおきい	i	7	0	big; large; great|loud|extensive; spacious|important; decisive; valuable|older; grown up
+大げさ;大袈裟	おおげさ		6	0	grandiose; exaggerated
+大さじ;大匙	おおさじ		4	0	tablespoon
+紙魚;衣魚;蠧魚	しみ;とぎょ=蠧魚		0	1	true bristletail (any insect of order Thysanura, esp. of family Lepismatidae)|Oriental silverfish (Ctenolepisma villosa)|someone who is unable to apply what they have read
+大蒜;蒜;葫	にんにく;ニンニク		3	1	garlic (Allium sativum)
+控え室;控室	ひかえしつ		6	0	waiting room; anteroom; antechamber; green room
+貧賎;貧賤	ひんせん		0	0	poor and lowly
+貧乏暮らし;貧乏暮し	びんぼうぐらし		0	0	needy circumstances; living in poverty
+鷹揚;大様	おうよう=鷹揚;おおよう;ようよう=鷹揚		0	0	large-hearted; generous; liberal; open-handed|placid; composed; cool; collected
+欧米	おうべい		5	0	Europe and America; the West
+大前提	だいぜんてい		6	0	major premise (in a syllogism)|important condition; basic premise; basic assumption|something that should be obvious to all; something that should not have to be argued; something that goes without mentioning
+座礁;坐礁	ざしょう		1	0	running aground; being stranded; grounding; beaching
+座乗;坐乗	ざじょう		0	0	(commander, visiting dignitary) going on board (warship, plane)
+座視;坐視	ざし		1	0	remaining an idle spectator; looking on unconcernedly (doing nothing)
+座州;座洲	ざす		0	0	stranding; running aground
+性悪	しょうわる;せいあく		0	0	ill-natured; inconstancy
+大喝	だいかつ		0	0	shouting in a thunderous voice
+大振り;大ぶり;おお振り	おおぶり		1	0	somewhat large; of a larger size; on the large size|large swing (bat, racquet, etc.); long sweeping stroke
+大弱り	おおよわり		0	0	extremely troubled; very puzzled
+大輪	たいりん		1	0	large-flowered
+大道芸	だいどうげい		0	0	street performing
+大福	だいふく		1	0	great fortune; good luck|rice cake stuffed with bean jam
+大蛇	だいじゃ;おろち		1	0	big snake; serpent
+大尽	だいじん		0	0	rich person; millionaire; magnate|big spender; debauchee
+大吉	だいきち		1	0	excellent luck
+大音声	だいおんじょう		0	0	very loud voice
+大卒	だいそつ		5	0	university graduate; having graduated from university
+大腿骨	だいたいこつ		0	0	thighbone; femur
+貧すれば鈍する	ひんすればどんする		0	0	poverty dulls the wit
+大洋	たいよう		5	0	ocean
+大股;大また	おおまた		0	0	spreading one's legs wide apart; straddle|long stride; big steps|thigh-scooping body drop
+大揚	おおよう		0	0	largeheartedness; liberality; catholicity; generousness
+榧	かや;かえ;カヤ		0	1	kaya (Torreya nucifera); Japanese nutmeg tree
+大韓民国	だいかんみんこく		1	0	Republic of Korea
+大山鳴動して鼠一匹;泰山鳴動して鼠一匹;大山鳴動してねずみ一匹	たいざんめいどうしてねずみいっぴき		0	0	much ado about nothing; The mountains have brought forth a mouse (Aesop)
+大人気	だいにんき		0	0	very popular; highly favoured
+座標	ざひょう		1	0	coordinate; coordinates
+霧吹き	きりふき		1	0	spraying|sprayer; atomizer; atomiser; vaporizer
+霧氷	むひょう		0	0	rime; hoarfrost; silver frost
+大穴	おおあな		1	0	large hole|great deficit; heavy losses|big and unexpected winnings; a killing (e.g. on a race)|dark horse (horse racing)
+大判	おおばん		1	0	large size (paper, book, etc.)|ōban; large oval gold coin used in the Edo period
+大台	おおだい		5	0	(major) mark; level; barrier|100-yen unit (stock market)
+大助かり	おおだすかり		1	0	great help
+大切り;大喜利;大切	おおぎり		0	0	large cut (e.g. of meat)|last piece of the day's programme; last act of a play; comic dialogue as the last item in vaudeville, music hall, etc.
+大口	おおぐち;おおくち		5	0	big mouth; mouth opened wide|boastful speech; tall talk; bragging; boasting|large amount; large quantity
+大関	おおぜき		5	0	ōzeki (second highest rank in sumo)
+性徴	せいちょう		0	0	sexual characteristics
+生来;性来	せいらい;しょうらい		1	0	by nature; naturally; by birth; innately
+性格診断	せいかくしんだん		0	0	personality assessment; personality analysis
+座椅子	ざいす		0	0	tatami chair; legless chair; small, legless chair used while sitting on tatami
+大学浪人	だいがくろうにん		0	0	student preparing to re-take initially failed university entrance examinations
+大本	たいほん		0	0	foundation; basic principles
+大門	だいもん;おおもん		1	0	large front gate
+太夫;大夫	たゆう		0	0	high-ranking noh actor|head of a school of noh performance|high ranking courtesan (esp. in Yoshiwara) (Edo-period)|jōruri narrator; manzai narrator|female role actor in kabuki
+座り;坐り	すわり		4	0	sitting|stability
+大犬座;おおいぬ座	おおいぬざ		0	0	Canis Major (constellation); the Greater Dog
+大病	たいびょう		4	0	serious illness; dangerous disease
+大悟	たいご;だいご		1	0	enlightenment; great wisdom
+大過	たいか		0	0	serious error; gross mistake
+大器	たいき		1	0	large container|person of great talent
+大綱	たいこう		5	0	fundamental principles; main lines|outline; summary; general features
+大冊	たいさつ		0	0	large or bulky book or volume
+大食漢	たいしょくかん		0	0	great eater; glutton
+大厄	たいやく		0	0	calamity; disaster; great misfortune; grand climacteric
+座臥	ざが		0	0	daily life; sitting and lying down
+大安吉日	たいあんきちじつ;たいあんきちにち		0	0	very auspicious day for all types of occasions (one of the six special days in the Japanese lunisolar calendar)
+大兵	だいひょう;たいへい		0	0	of great build or stature|great number of soldiers; great army
+大所	おおどころ;おおどこ		1	0	wealthy family; important person; bigwig
+大逆	たいぎゃく;だいぎゃく		1	0	high treason
+大技;大業	おおわざ		0	0	bold move (in sumo, judo, etc.); daring move; powerful technique
+控え帳	ひかえちょう		0	0	notebook
+控訴人	こうそにん		0	0	appellant
+控訴状	こうそじょう		0	0	petition of appeal
+控訴院	こうそいん		0	0	appellate court; court of appeal
+控訴理由	こうそりゆう		0	0	grounds for an appeal
+控訴棄却	こうそききゃく		0	0	dismissal of an intermediate appeal
+控訴期間	こうそきかん		0	0	term in which an appeal may be filed
+控訴権	こうそけん		0	0	right of appeal
+貧打	ひんだ		1	0	poor hitting
+斧正	ふせい		0	0	correction; revision
+斧鉞	ふえつ		0	0	axe
+欧化主義	おうかしゅぎ		0	0	Europeanism
+喧嘩早い;ケンカ早い;喧嘩ぱやい	けんかばやい=喧嘩早い;ケンカばやい=ケンカ早い;けんかぱやい=喧嘩ぱやい	i	0	0	quarrelsome; easy to anger
+喧嘩両成敗;けんか両成敗	けんかりょうせいばい		0	0	in a quarrel, both parties are to blame
+喧嘩別れ;けんか別れ;ケンカ別れ	けんかわかれ=喧嘩別れ,けんか別れ;ケンカわかれ=ケンカ別れ		0	0	(of a couple) fighting and splitting up
+大一番	おおいちばん		0	0	decisive game; important bout; crucial match
+大入り袋	おおいりぶくろ		0	0	bonus paid to employees on occasion of a full house
+大入道	おおにゅうどう		0	0	large, bald-headed monster; giant|large, bald man; big baldy|large monk
+大人	たいじん		0	0	person of virtue; great person; magnanimous person|giant|adult|exalted person
+大人物	だいじんぶつ		0	0	great man; magnanimous man
+大力	だいりき		0	0	immense physical strength
+大八車	だいはちぐるま		0	0	large two-wheeled wagon
+大上段	だいじょうだん		1	0	holding a sword above one's head (kendo posture)|haughty attitude; overbearing manner
+大弓	だいきゅう;おおゆみ		0	0	bow; longbow
+大小便	だいしょうべん		0	0	feces and urine
+大山;太山	たいざん		5	0	great mountain
+大山猫	おおやまねこ;オオヤマネコ		0	1	lynx (esp. the Eurasian lynx, Lynx lynx)
+大山椒魚	おおさんしょううお;オオサンショウウオ		0	1	Japanese giant salamander (Andrias japonicus)
+大元帥	だいげんすい		0	0	commander-in-chief; generalissimo
+大太鼓	おおだいこ		1	0	large drum; bass drum
+大凶	だいきょう		1	0	terrible luck; very bad luck
+大公国	たいこうこく		0	0	grand duchy
+大円	だいえん		0	0	large circle; great circle
+大手筋	おおてすじ		0	0	large-scale operators; big traders
+大写し	おおうつし		0	0	close-up
+大引け	おおびけ		1	0	closing (a market or trading session)|closing price
+大巧	たいこう		0	0	great talent
+大出来	おおでき		0	0	well-made; well-done; great success
+大本山	だいほんざん		1	0	head temple of a Buddhist sect
+大本営	だいほんえい		1	0	Imperial General Headquarters (Japan)
+大仕掛け	おおじかけ		0	0	large-scale
+大功	たいこう		0	0	distinguished or meritorious service
+大広間	おおひろま		1	0	banquet or reception hall
+大旦那	おおだんな		0	0	master; head of household; man of the house; principal supporter of a temple
+大白	たいはく		0	0	large cup
+大白鳥	おおはくちょう;オオハクチョウ		0	1	whooper swan (Cygnus cygnus)
+大礼	たいれい		0	0	state ceremony (esp. an enthronement); imperial ceremony|important ceremony (in one's life, e.g. wedding, funeral)
+大礼服	たいれいふく		0	0	court dress; full-dress uniform
+大目	おおめ		1	0	magnanimity; tolerance
+大立ち回り	おおたちまわり		0	0	fight; scuffle
+大立者;大立て者	おおだてもの		0	0	leading figure; prominent figure; big name; bigwig|star actor (of a troupe)
+大臼歯	だいきゅうし		0	0	molar
+大気圧	たいきあつ		0	0	atmospheric pressure
+大気圏	たいきけん		0	0	the atmosphere
+大任	たいにん		1	0	important task; important duty; important mission; heavy responsibility
+大あり;大有り	おおあり		0	0	plentiful; abundant; definitely extant
+大老	たいろう		1	0	(Edo-period) chief minister
+大同	だいどう		4	0	largely the same|Daidō era (806.5.18-810.9.19)
+大同団結	だいどうだんけつ		1	0	merger; (presenting a) united front
+大名行列	だいみょうぎょうれつ		0	0	daimyo's procession
+大名屋敷	だいみょうやしき		0	0	daimyo's mansion
+大名旅行	だいみょうりょこう		0	0	traveling in luxury; travelling in luxury; junket
+大当たり;大当り	おおあたり		4	0	big hit; big prize; bumper crop; striking it rich
+大回り	おおまわり		0	0	wide turn; detour; the long way around
+大回転	だいかいてん		4	0	the giant slalom
+大団円	だいだんえん		0	0	denouement; ending; conclusion; (grand) finale
+大成	たいせい		4	0	completion; accomplishment; attainment of greatness or success
+大自然	だいしぜん		4	0	nature; Mother Nature
+大身	たいしん		0	0	person of high rank or income
+大身	おおみ		0	0	long blade
+大乱	たいらん		1	0	rebellion; great uprising
+大豆油	だいずゆ;だいずあぶら		0	0	soybean oil
+大豆粕	だいずかす		0	0	soybean cake
+大君	たいくん		0	0	liege lord; shogunate
+大君;大王;王	おおきみ;おおぎみ		0	0	emperor; king; prince
+大役	たいやく		4	0	important task; important role; great duty; important mission|major part (in a film, play, etc.); leading role|high-scoring combination
+大学紛争	だいがくふんそう		0	0	campus strife
+大尾	たいび		0	0	end; conclusion; finale
+大見得	おおみえ		0	0	dramatic pose; grand gesture; grandstanding
+大系	たいけい		1	0	outline; survey; compendium
+大車輪	だいしゃりん		1	0	(gymnastical) giant swing; all-out effort; frenzied activity
+大足	おおあし		0	0	big feet; long stride
+大命	たいめい		0	0	imperial command; royal command
+大受け	おおうけ		0	0	big hit; great success
+大典	たいてん		1	0	grand ceremony; state ceremony|important law; legal canon
+大法	たいほう		0	0	important law; fundamental law
+大法廷	だいほうてい		0	0	full court; grand bench of the supreme court
+大河小説	たいがしょうせつ		0	0	roman-fleuve; long novel; epic novel
+大味	おおあじ		1	0	flat-tasting; bland; lacking in flavor|dull; flat; unimaginative; boring
+大呼	たいこ		0	0	loud cry; shout
+大往生	だいおうじょう		1	0	peaceful death
+大英断	だいえいだん		0	0	resolute decision
+大宗	たいそう		0	0	leading figure; foundation
+大国主義	たいこくしゅぎ		0	0	policy favouring major powers; policy of great powers favorable only to themselves
+大杯;大盃	たいはい		0	0	large cup
+大物食い	おおものぐい		0	0	giant-killer
+大所高所	たいしょこうしょ		0	0	broad perspective
+大和芋;大和いも	やまといも		0	0	Chinese yam (variety of Dioscorea opposita)|Japanese yam (variety of Dioscorea japonica)
+大和言葉;やまと言葉;大和ことば;大和詞	やまとことば		0	0	word of Japanese origin; native Japanese word
+大和煮	やまとに		0	0	beef boiled with soy sauce, ginger and sugar
+大和歌;倭歌	やまとうた		0	0	Japanese poem; waka; tanka
+大和撫子	やまとなでしこ;ヤマトナデシコ		0	1	large pink (Dianthus superbus var. longicalycinus)|woman who displays the feminine virtues of old Japan
+大乗	だいじょう		1	0	Mahayana (Buddhism); the Great Vehicle
+大乗仏教	だいじょうぶっきょう		0	0	Mahayana Buddhism
+大乗的	だいじょうてき		0	0	broad; great
+大降り	おおぶり		0	0	heavy rain; storm
+大勇	たいゆう		0	0	real courage
+大帝	たいてい		1	0	great emperor; ... the Great
+大風	おおかぜ;たいふう		0	0	gale; strong wind; high wind
+大海原	おおうなばら		0	0	the ocean; the great deep
+大もて;大モテ;大持て	おおもて=大もて,大持て;おおモテ=大モテ		0	0	great popularity
+大度	たいど		0	0	magnanimity
+大胆不敵	だいたんふてき		0	0	daring; fearless; audacious; bold
+大神宮	だいじんぐう		0	0	the Grand Shrine at Ise
+大政	たいせい		1	0	sovereign power; the reins of government
+大政奉還	たいせいほうかん		0	0	restoration of imperial rule
+大威張り;大いばり	おおいばり		0	0	bragging; showing off; pride
+大計	たいけい		0	0	grand-scale or long-range plan; farsighted policy
+大食	たいしょく		1	0	gluttony
+大食い	おおぐい		0	0	eating heavily; hearty eating; binge eating; gluttony|big eater; trencherman; gormandizer
+大荒れ	おおあれ		1	0	great storm; agitation; upheaval
+大逆事件	たいぎゃくじけん		0	0	(case of) high treason
+大逆罪	たいぎゃくざい		0	0	(the crime of) high treason
+大将軍	たいしょうぐん;だいしょうぐん		0	0	commander-in-chief|Taishōgun; one of the eight gods of the koyomi
+大陸移動説	たいりくいどうせつ		0	0	theory of continental drift
+大陸横断鉄道	たいりくおうだんてつどう		0	0	transcontinental railroad
+大陸性気候	たいりくせいきこう		0	0	continental climate
+大部屋	おおべや		1	0	large room|green room; waiting room for performers when off stage|junior actor; actor of small parts|large hospital room (for several patients); hospital ward|ōbeya; project management technique in manufacturing, involving group meetings in a common room
+大酒	おおざけ		0	0	heavy drinking
+大酒飲み	おおざけのみ		0	0	heavy drinker
+大師	だいし		4	0	great teacher (i.e. a buddha, bodhisattva or high monk, esp. Kobo Daishi)
+大家	たいけ		0	0	rich family; distinguished family
+大宮司	だいぐうじ		0	0	high priest of a great shrine
+大宮御所	おおみやごしょ		0	0	Empress Dowager's palace
+大挙	たいきょ		1	0	in full force; in great numbers; in droves|large-scale project; grand plan
+大根役者	だいこんやくしゃ		0	0	ham actor
+大根足;大根脚	だいこんあし		0	0	thick legs; fat legs; cankle; cankles
+大根おろし;大根下ろし;大根卸し	だいこんおろし;だいこおろし		0	0	grated daikon|daikon grater
+大息	たいそく		0	0	deep sigh
+大恩	だいおん		0	0	great debt of gratitude; great obligation
+大破	たいは		4	0	serious damage; drubbing
+大笑	たいしょう		0	0	loud laughter; hearty laugh
+大時代	おおじだい;だいじだい		4	0	old-fashioned; antiquated; anachronistic
+大真面目;大まじめ;大マジメ	おおまじめ=大真面目,大まじめ;おおマジメ=大マジメ		0	0	deadly serious; deadly earnest
+大野	おおの		5	0	large field
+大動脈	だいどうみゃく		4	0	aorta|important traffic route
+大猟	たいりょう		0	0	good bag (hunting)
+大著	たいちょ		1	0	voluminous work; bulky volume; tome|great work; masterpiece; magnum opus
+大脳皮質	だいのうひしつ		1	0	cerebral cortex
+大晦;大つごもり	おおつごもり		0	0	the last day of the year; New Year's Eve
+大黒	だいこく		0	0	god of wealth
+大黒天	だいこくてん		0	0	Mahakala (incarnation of Mahesvara)|Daikokuten (god of wealth)
+大欲;大慾	たいよく;だいよく		0	0	avarice
+大患	たいかん		0	0	serious illness; travails
+大略	たいりゃく		0	0	outline; summary; gist|roughly; generally; approximately
+大組み	おおぐみ		0	0	make-up (of a newspaper)
+大船	おおぶね;おおふね;たいせん		4	0	large boat
+大敗	たいはい		4	0	crushing defeat
+大酔	たいすい		0	0	dead drunk
+大御所	おおごしょ		1	0	leading figure; influential figure; mogul
+大黄	だいおう		0	0	rhubarb
+大幅物	おおはばもの		0	0	broadcloth
+大葬	たいそう		0	0	imperial funeral
+大寒	だいかん		0	0	(time of) extreme cold|"major cold" solar term (approx. January 20, roughly the coldest time of the year)
+大嵐	おおあらし		0	0	raging storm
+大衆化	たいしゅうか		1	0	popularization; popularisation
+大衆性	たいしゅうせい		1	0	popularity
+大衆紙	たいしゅうし		0	0	mass-market newspaper; tabloid newspaper
+大衆運動	たいしゅううんどう		0	0	mass movement; popular movement
+大筒	おおづつ		0	0	cannon
+大間違い	おおまちがい		0	0	great mistake
+大道	だいどう;たいどう		4	0	main street; avenue
+大道具	おおどうぐ		1	0	stage setting; scenery|stagehand; sceneshifter
+大過去	だいかこ		0	0	past perfect tense; pluperfect
+大業物	おおわざもの		0	0	first-rate sword
+大僧正	だいそうじょう		1	0	high priest
+大慈大悲	だいじだいひ		0	0	great compassion and mercy
+大義	たいぎ		4	0	great cause; moral law; justice
+大農	だいのう		1	0	large-scale (mechanized, mechanised) farming; wealthy farmer
+大腸炎	だいちょうえん		0	0	colitis
+大腸菌	だいちょうきん		4	0	Escherichia coli (E. coli)|colon bacterium
+大福帳	だいふくちょう		0	0	(Edo-period) account book
+大福餅	だいふくもち		0	0	rice cake stuffed with sweet bean jam
+大数	たいすう		0	0	great number; very large number|round number; approximate figure
+大罪	だいざい;たいざい		0	0	serious crime; grave sin
+大詰め;大詰	おおづめ		5	0	final scene; the end; finale
+大路	おおじ;たいろ		1	0	main street (esp. in a capital); main thoroughfare
+大鉈;大なた	おおなた		0	0	large sturdy broad-bladed knife, used in woodcraft and hunting
+大愚	たいぐ		0	0	great folly or fool
+大腿	だいたい		1	0	thigh
+大演習	だいえんしゅう		0	0	large-scale maneuvers; large-scale manoeuvres; war games
+大づかみ;大掴み	おおづかみ		0	0	rough (explanation, details, etc.); broad; general|grabbing a big handful
+大トカゲ;大蜥蜴;大とかげ	おおトカゲ=大トカゲ;おおとかげ=大蜥蜴,大とかげ;オオトカゲ		0	1	monitor lizard
+大静脈	だいじょうみゃく		0	0	vena cava
+大熊座;おおぐま座	おおぐまざ		0	0	Ursa Major (constellation)
+大儀	たいぎ		1	0	state ceremony|laborious; troublesome; irksome; arduous
+大潮	おおしお		1	0	spring tide
+大審院	だいしんいん		0	0	Supreme Court (until 1947); Great Court of Cassation
+大蔵経	だいぞうきょう		0	0	the Tripitaka (complete Buddhist canon)
+大慶	たいけい		0	0	great joy
+大権	たいけん		0	0	supreme authority
+大盤石;大磐石	だいばんじゃく		0	0	large rock; huge rock|being rock-solid; holding firm; being adamant
+大蝙蝠	おおこうもり;オオコウモリ		0	1	fruit bat (Pteropodidae spp.); flying fox; megabat
+大震災	だいしんさい		4	0	great earthquake (disaster)|Great Kanto earthquake of 1923
+大勲位	だいくんい		0	0	supreme order (i.e. of the chrysanthemum); highest possible order of merit
+大憲章	だいけんしょう		0	0	Magna Carta
+大賢	たいけん		0	0	great sage
+大観	たいかん		1	0	broad overview; general survey
+大難	だいなん;たいなん		0	0	great disaster; calamity
+大蟻食;大蟻食い	おおありくい;オオアリクイ		0	1	giant anteater (Myrmecophaga tridactyla)
+大願	たいがん		1	0	ambition; the Buddha's great vow (to save all people)
+大鑑	たいかん		0	0	encyclopedia
+大鷺	だいさぎ		0	0	great (white) egret
+泰山木;大山木	たいさんぼく;タイサンボク		0	1	evergreen magnolia (Magnolia grandiflora); southern magnolia; loblolly magnolia; bull bay
+太虚;大虚	たいきょ		0	0	the sky; the universe|taixu (the great vacuity, in Chinese philosophy, the primordial substance that gives rise to qi)
+押し麦;押麦;圧麦	おしむぎ		0	0	rolled barley; rolled oats
+圧点	あってん		0	0	pressure point
+圧縮機;圧縮器	あっしゅくき		0	0	compressor
+霧中	むちゅう		0	0	in the fog
+霧中信号	むちゅうしんごう		0	0	fog signal
+霧散	むさん		0	0	dispersing; vanishing
+弧灯	ことう		0	0	arc lamp
+朧月	おぼろづき		0	0	hazy moon (esp. on a spring night)
+朧月夜;おぼろ月夜;朧ろ月夜	おぼろづきよ		0	0	misty, moonlit night; (spring) night with a hazy moon
+朧夜;朧ろ夜;おぼろ夜	おぼろよ		0	0	misty, moonlit night
+朧昆布	おぼろこんぶ		0	0	shredded tangle or kelp
+性犯罪	せいはんざい		0	0	sex crime
+性行為感染症	せいこういかんせんしょう		0	0	sexually transmitted disease; sexually transmitted infection; STD; STI
+性状	せいじょう		0	0	characteristics
+性染色体	せいせんしょくたい		0	0	sex chromosome
+性根	しょうこん		0	0	perseverance; determination; tenacity; energy
+性情	せいじょう		0	0	nature; disposition
+性善説	せいぜんせつ		0	0	belief that human nature is fundamentally good
+性腺	せいせん		0	0	gonad; sexual gland
+性感	せいかん		0	0	sexual feelings
+性懲り	しょうこり		0	0	repenting; improving one's nature
+座元	ざもと		0	0	theater proprietor; theatre proprietor; producer
+座中	ざちゅう		0	0	gathering; theatrical troupe
+座付き;座付	ざつき		0	0	working in the theater (theatre); attached to a particular theater
+座礼	ざれい		0	0	bowing while sitting
+座主	ざす		0	0	temple's head priest
+座卓	ざたく		0	0	low table
+座所	ざしょ		0	0	throne; (the place of) a nobleman's seat
+座食;坐食	ざしょく		0	0	living in idleness
+座浴	ざよく		0	0	sitz bath
+座員	ざいん		1	0	member of a theatrical troupe
+座席指定券	ざせきしていけん		0	0	reserved-seat ticket
+座骨神経	ざこつしんけい		0	0	sciatic nerve
+坐骨神経痛;座骨神経痛	ざこつしんけいつう		0	0	sciatica; sciatic neuralgia; ischiodynia; ischias
+座業	ざぎょう		0	0	sedentary work
+坐像;座像	ざぞう		0	0	seated figure (e.g. of Buddha); sedentary statue; sedentary image
+座敷牢	ざしきろう		0	0	(Edo-period) room for confining criminals or lunatics
+座談	ざだん		0	0	conversation; discussion
+座頭	ざがしら		1	0	leader of a troupe
+座頭	ざとう		0	0	blind man|masseur (usu. blind)
+座頭鯨	ざとうくじら;ザトウクジラ		0	1	humpback whale (Megaptera novaeangliae)
+座職;坐職	ざしょく		0	0	sedentary work
+大向こう;大向う	おおむこう		0	0	gallery (of a theatre)|audience (at a theatre); the masses; the general public
+性に合う	しょうにあう	5	0	0	to be congenial; to agree with one; to be in one's nature
+装い;粧い	よそおい		4	0	dress; outfit; equipment; makeup
+圧力を加える	あつりょくをくわえる	1	0	0	to apply pressure to; to press
+大商い	おおあきない		4	0	heavy turnover (trading)
+大字片山	おおあざかたやま		0	0	name of a town section
+大雨注意報	おおあめちゅういほう		0	0	storm warning
+大いに喜ぶ	おおいによろこぶ	5	0	0	to be highly pleased
+大鎌	おおがま;だいかま		0	0	scythe
+大食らい	おおぐらい		0	0	glutton
+大声を出す	おおごえをだす	5	0	0	to raise one's voice; to shout
+大店	おおだな		4	0	large store
+大鍋	おおなべ		0	0	large pot; cauldron
+大宮人	おおみやびと		0	0	courtier
+大御代	おおみよ		0	0	glorious reign of the Emperor
+大揺れ	おおゆれ		0	0	turbulence; severe quake
+霧に覆われる	きりにおおわれる	1	0	0	to be enveloped in mist
+霧に包まれる	きりにつつまれる	1	0	0	to be shrouded in mist
+弧形	こけい		0	0	arc
+座布団を当てる	ざぶとんをあてる	1	0	0	to sit on a cushion
+座右の書	ざゆうのしょ		0	0	one's desk-side book
+性懲りもなく;性懲りも無く	しょうこりもなく		0	0	incorrigibly; doggedly; in spite of one's negative experiences
+性の良い;性のよい	しょうのよい	i	0	0	of good quality
+性の悪い	しょうのわるい	i	0	0	of poor quality; poor-quality; inferior quality
+性の区別	せいのくべつ		0	0	distinction of the sexes
+性の自由	せいのじゆう		0	0	sexual freedom
+大兄	たいけい		0	0	older brother|you (in ref. to male of greater age or status)
+太閤;大閤	たいこう		1	0	taikō (esp. Toyotomi Hideyoshi); title for a regent, later for the grand chancellor, also for the father of an Imperial adviser (advisor) who passed the role to his son
+大獄	たいごく		0	0	roundup; wholesale arrest
+大使館付き武官	たいしかんづきぶかん		0	0	military officer attached to embassy
+大使級会談	たいしきゅうかいだん		0	0	ambassador-level conference
+大衆に阿る	たいしゅうにおもねる	5	0	0	to sell out to the masses
+大正琴	たいしょうごと		0	0	Nagoya harp; Taishō koto; Japanese harp with two to five strings
+大喪	たいそう		1	0	funeral service of a Japanese emperor
+大砲三門	たいほうさんもん		0	0	three cannons
+大枚の金	たいまいのかね		0	0	large sum of money
+大歓迎	だいかんげい		0	0	warm welcome
+大学へ進む	だいがくへすすむ	5	0	0	to continue one's studies up to university; to go to university
+大学出の人	だいがくでのひと		0	0	university graduate
+大学に受かる	だいがくにうかる	5	0	0	to be accepted by a university
+大学寮	だいがくりょう		0	0	former central university of Kyoto (established under the ritsuryo system for the training of government administrators)
+大学を出る	だいがくをでる	1	0	0	to graduate from a university
+大極殿	だいごくでん		0	0	Council Hall in the Imperial Palace
+大西郷	だいさいごう		0	0	the Great Saigo
+大事に至る	だいじにいたる	5	0	0	to develop into a serious incident
+大儒	たいじゅ		0	0	great Confucian (scholar)|great scholar; person of great erudition
+大赤斑	だいせきはん		0	0	(Jupiter's) Great Red Spot
+大祖父	おおおおじ		0	0	great-grandfather
+大納言	だいなごん		0	0	chief councillor of state; chief councilor of state|large-grained variety of adzuki bean
+大ブリテン島	だいブリテンとう		0	0	Great Britain (island)
+大ブリテン;大不列顛;大不列顚	だいブリテン		0	0	Great Britain (island)
+控え書き	ひかえがき		0	0	memo; notes
+控え選手	ひかえせんしゅ		0	0	substitute player; reserve
+控えの間	ひかえのま		0	0	anteroom; antechamber
+控えの力士	ひかえのりきし		0	0	wrestler waiting at the ringside
+控え見本	ひかえみほん		0	0	duplicate sample
+控えを取る	ひかえをとる	5	0	0	to take a copy of
+貧乏に生まれる	びんぼうにうまれる	1	0	0	to be born poor; to be born into poverty
+斧斤	ふきん		0	0	axe
+大和心	やまとごころ		0	0	the Japanese spirit
+大和の国	やまとのくに		0	0	Yamato; Japan
+大歌	おおうた		0	0	Heian period court song
+圧密	あつみつ		0	0	consolidation
+圧密降伏応力	あつみつこうふくおうりょく		0	0	consolidation yield stress
+ＧＢ理論	ジービーりろん		0	0	government-binding theory; government and binding theory
+Ｇジャン	ジージャン		0	0	jean jacket; denim jacket
+圧搾ポンプ	あっさくポンプ		0	0	compression pump
+圧縮効率	あっしゅくこうりつ		0	0	compression efficiency
+圧縮酸素	あっしゅくさんそ		0	0	compressed oxygen
+圧迫包帯	あっぱくほうたい		0	0	pressure bandage
+圧力釜	あつりょくがま		0	0	pressure vessel
+圧力容器	あつりょくようき		0	0	pressure vessel
+欧米人	おうべいじん		0	0	Europeans and Americans; Westerners
+控除額	こうじょがく		0	0	amount deducted (from); deduction (from); abatement
+性行動	せいこうどう		0	0	sex (sexual) behavior (behaviour)
+性差別	せいさべつ		0	0	sexual discrimination; sex discrimination; sexism
+性衝動	せいしょうどう		0	0	sexual urge
+性道徳	せいどうとく		0	0	sexual morality
+性能特性	せいのうとくせい		0	0	performance characteristic
+性本能	せいほんのう		0	0	sex instinct
+大学教育	だいがくきょういく		0	0	university education; college education (training)
+大学教授	だいがくきょうじゅ		0	0	university (college) professor
+大型車	おおがたしゃ		0	0	large-sized car
+大衆車	たいしゅうしゃ		0	0	low-cost car designed for the mass market; economy car; popular car
+大衆食堂	たいしゅうしょくどう		0	0	cheap restaurant; eating place (house)
+大腿部	だいたいぶ		0	0	femur (femora)
+大道芸人	だいどうげいにん		0	0	street performer (comedian)
+大道商人	だいどうしょうにん		0	0	street vendor; peddler; hawker
+大病人	だいびょうにん		0	0	patient in a serious condition; serious case
+大和民族	やまとみんぞく		0	0	Yamato race
+大洋州	たいようしゅう		1	0	Oceania
+鎧戸	よろいど		0	0	slatted shutter; louver door (window)
+車前草;大葉子;車前	おおばこ;おんばこ;おばこ;しゃぜんそう=車前草;オオバコ		0	1	plantain (esp. Asian plantain, Plantago asiatica)
+性科学	せいかがく		0	0	sexology
+大それた	だいそれた		1	0	outrageous; monstrous; appalling; inordinate
+大安売り	おおやすうり		0	0	special bargain sale
+大軍	たいぐん		1	0	large army
+大仕事	おおしごと		0	0	big job; great task
+大所帯	おおじょたい		1	0	large family
+大代表	だいだいひょう		0	0	main (switchboard) number; main telephone (phone) number
+大納会	だいのうかい		0	0	last session (trading day, trading) of the year
+大発会	だいはっかい		0	0	first session (trading day) of the year
+大発生	だいはっせい		0	0	explosive increase (in number of pests); (severe) outbreak or upsurge of pests
+砧	きぬた		0	0	fulling block; wooden or stone block for beating cloth
+弧	こ		1	0	arc
+大年増	おおどしま		0	0	woman well past her prime; matron well-advanced in age
+圧縮空気機械	あっしゅくくうききかい		0	0	compressed air machine
+圧縮試験	あっしゅくしけん		0	0	compression test
+圧縮木材	あっしゅくもくざい		0	0	compressed wood
+圧電振動子	あつでんしんどうし		0	0	piezoelectric vibrator
+圧粉磁心	あっぷんじしん		0	0	dust core
+鎧蜥蜴	よろいとかげ		0	0	girdle-tailed lizard
+大陸国家	たいりくこっか		0	0	continental state (e.g. Australia)
+大やけど;大火傷	おおやけど		0	0	large burn or scald
+大鷭	おおばん;オオバン		0	1	coot (Fulica atra)
+大なり小なり	だいなりしょうなり		0	0	to a greater or lesser extent (degree); more or less
+大法官	だいほうかん		0	0	Lord Chancellor
+欧州中央銀行制度	おうしゅうちゅうおうぎんこうせいど		0	0	European System of Central Banks; ESCB
+性機能不全	せいきのうふぜん		0	0	sexual dysfunction
+性的虐待	せいてきぎゃくたい		0	0	sexual abuse
+性転換手術	せいてんかんしゅじゅつ		0	0	sex change surgery
+性犯罪者	せいはんざいしゃ		0	0	sex offender
+性比	せいひ		0	0	sex ratio
+大きな政府	おおきなせいふ		0	0	big government
+大学病院	だいがくびょういん		0	0	university hospital; teaching hospital
+大気汚染防止法	たいきおせんぼうしほう		0	0	Air Pollution Control Law
+大気質指標	たいきしつしひょう		0	0	air quality index; AQI
+大恐慌	だいきょうこう		0	0	Great Depression
+大銀行	だいぎんこう		0	0	big bank
+大衆薬	たいしゅうやく		0	0	over-the-counter drug
+大統領経済報告	だいとうりょうけいざいほうこく		0	0	Economic Report of the President (US)
+大統領候補	だいとうりょうこうほ		0	0	presidential candidate
+大統領代行	だいとうりょうだいこう		0	0	acting president
+大統領夫人	だいとうりょうふじん		0	0	first lady
+大量虐殺	たいりょうぎゃくさつ		0	0	massacre; genocide
+大量殺人	たいりょうさつじん		1	0	mass killing; mass murder; bloodbath
+大量出血	たいりょうしゅっけつ		0	0	hemorrhaging
+大量伝達	たいりょうでんたつ		0	0	mass communication
+貧困線	ひんこんせん		0	0	poverty line
+大弯;大彎	だいわん		0	0	greater curvature (of the stomach); curvatura ventriculi major
+大の字	だいのじ		0	0	shape of the "dai" kanji (esp. person with arms and legs outstretched); sprawling; lying spread-eagled
+大っぴら	おおっぴら		1	0	open; public; overt; free
+めかし込む;粧し込む	めかしこむ	5	0	1	to dress oneself up; to deck oneself out
+大化改新;大化の改新	たいかかいしん=大化改新;たいかのかいしん=大化の改新		0	0	Taika Reform of 645CE
+大儲け;大もうけ	おおもうけ		0	0	large profit; a killing
+大リーグ	だいリーグ		0	0	the Major Leagues; Major League Baseball; MLB
+大金持ち;大金持	おおがねもち;おおかねもち		0	0	very rich person; the super rich
+大人びる	おとなびる	1	0	0	to look (sound, behave) grown-up; to be adult-like; to mature
+大発見	だいはっけん		0	0	breakthrough; great discovery
+大忙し	おおいそがし		0	0	very busy (person or thing)
+霧状	きりじょう		0	0	spray; mist (not meteorological)
+大師範	だいしはん		0	0	master; grandmaster; senior instructor
+大天使	だいてんし		0	0	archangel
+圧面;癋見;べし見	べしみ		0	0	beshimi; noh mask with a slanted mouth, bulging eyes and large nostrils
+大嘗祭	だいじょうさい;おおにえのまつり;おおなめまつり		0	0	first ceremonial offering of rice by newly-enthroned Emperor
+大切に	たいせつに		0	0	carefully; with caution; with great care
+Ｇｏｏｇｌｅ	グーグル		0	0	Google
+欧州経済共同体	おうしゅうけいざいきょうどうたい		0	0	European Economic Community; EEC
+大冒険	だいぼうけん		0	0	great adventure
+大銀杏髷	おおいちょうまげ		0	0	ginkgo-leaf top-knot worn by makuuchi and juryo division wrestlers
+大阪場所	おおさかばしょ		0	0	Osaka (March) tournament
+控え布団;控布団	ひかえぶとん		0	0	waiting wrestler's sitting cushion
+控え力士;控力士	ひかえりきし		0	0	wrestler waiting his turn by the ring
+大横綱	だいよこづな		0	0	grand champion considered to be truly great, usually with over 10 makuuchi tournament wins
+大金星	だいきんぼし		0	0	surprise victory; upset; coup
+大字	だいじ		0	0	large character|alternative kanji used for numbers (esp. in financial contexts)
+大きな顔をする	おおきなかおをする	s	0	0	to look as if one is important; to swagger around
+鎧袖一触	がいしゅういっしょく		0	0	(beating someone) hands down; with a single blow
+弧影悄然	こえいしょうぜん		0	0	lonely and crestfallen; a lonely and heavy-hearted figure
+泰山鳴動;大山鳴動	たいざんめいどう		0	0	big fuss over nothing; much cry and little wool; much ado about nothing
+大喝一声	だいかついっせい		0	0	shouting in a thunderous voice; blustering out
+大兵肥満	だいひょうひまん;たいひょうひまん		0	0	big portly man
+大津波	おおつなみ		0	0	giant tsunami; giant tidal wave
+性産業	せいさんぎょう		0	0	sex industry
+性体験	せいたいけん		0	0	sexual experience
+大辞林	だいじりん		0	0	Daijirin (Japanese dictionary published by Sanseido)
+大建築	だいけんちく		0	0	edifice; monumental architecture; huge building
+大会社	だいがいしゃ		0	0	large industrial company; major corporation; big business
+大ニュース	だいニュース		0	0	big news
+大したことない;大した事ない;大したこと無い;大した事無い	たいしたことない	i	0	1	trivial; not amounting to much
+大学制度	だいがくせいど		0	0	university system
+大爆笑	だいばくしょう		0	0	very loud laugh; explosive laughter
+大欠伸;大あくび	おおあくび		0	0	big yawn
+大鬼蓮	おおおにばす		0	0	royal water lily; water platter
+大きく	おおきく		0	0	in a big way; on a grand scale
+大きめ;大き目	おおきめ		0	0	largish; biggish; a little bit larger
+大違い	おおちがい		0	0	great difference|major mistake
+大トロ;大とろ	おおトロ=大トロ;おおとろ=大とろ		0	0	fat under-belly of tuna (considered high-quality)
+大盤	おおばん		0	0	demonstration board (for Go, Shougi, etc.)
+大盤振る舞い;大盤振舞;大盤振舞い;椀飯振る舞い;椀飯振舞	おおばんぶるまい=大盤振る舞い,大盤振舞,大盤振舞い;おうばんぶるまい;おおばんふるまい=大盤振る舞い,大盤振舞い		1	0	lavish feast; splendid banquet|corporate largess; lavish hospitality
+大紫	おおむらさき;オオムラサキ		0	0	giant purple butterfly (species of nymphalid butterfly, Sasakia charonda)|Rhododendron oomurasaki (species of purple azalea)
+大死一番	だいしいちばん;たいしいちばん		0	0	exerting oneself to the utmost, prepared to die if necessary
+大関陥落	おおぜきかんらく		0	0	demotion from ōzeki ranking
+喧嘩沙汰	けんかざた		0	0	beginning (developing into) a quarrel (a fight, an altercation)
+弧城落月	こじょうらくげつ		0	0	feeling apprehensive; feeling (looking) lone and helpless; being down-and-out (ruined); helplessness of those in reduced circumstances
+性格美人	せいかくびじん		0	0	woman with a wonderful personality
+性格描写	せいかくびょうしゃ		0	0	character portrayal; characterization
+性的逸脱	せいてきいつだつ		0	0	sexual deviation; sexual anomaly
+大海一滴	たいかいいってき		0	0	a drop in the ocean (bucket)
+大廈高楼	たいかこうろう		0	0	large building and lofty tower; splendid (magnificent, palatial) structure
+大逆非道	たいぎゃくひどう		0	0	heinous; treacherous; atrocious; diabolic
+大逆無道	たいぎゃくむどう		0	0	heinous; treacherous; atrocious; diabolic
+大権干犯	たいけんかんぱん		0	0	infringing on the power of the sovereign
+大悟徹底	たいごてってい		0	0	attain divine enlightenment; perceive absolute truth; experience spiritual awakening
+大衆団交	たいしゅうだんこう		0	0	mass (labor) negotiation; mass bargaining session; public negotiation
+大衆路線	たいしゅうろせん		0	0	(adopting) a popular line; (taking) a populist line
+大詔渙発	たいしょうかんぱつ		0	0	promulgation of an Imperial rescript
+大尽振舞	だいじんぶるまい		0	0	royal treatment; entertain someone extravagantly
+大声疾呼	たいせいしっこ		0	0	shout with a loud voice; fulminate; vociferate
+大勢順応	たいせいじゅんのう		0	0	conformism; following the crowd; swimming with the tide; me-tooism
+大胆巧妙	だいたんこうみょう		0	0	bold and clever; daring and ingenious; audacious and masterly
+大胆奔放	だいたんほんぽう		0	0	bold and unrestrained; daring and unfettered
+大道演説	だいどうえんぜつ		0	0	street (soapbox) oratory; stump oratory
+大陸浪人	たいりくろうにん		0	0	prewar Japanese adventurer (political activist) in mainland China
+大漁貧乏	たいりょうびんぼう		0	0	impoverishment of fishermen because of a bumper catch; decline in fishermen's income caused by the sharply lower fish prices as a result of an overabundant catch
+貧血気味	ひんけつぎみ		0	0	tending to anemia; being somewhat anemic
+貧富貴賤	ひんぷきせん		0	0	rich and poor, high and low; people of all ranks
+碧眼紅毛	へきがんこうもう		0	0	blue eyes and red hair; Westerner
+大和島根	やまとしまね		0	0	the island country of Japan; the Japanese Isles
+粧す	めかす	5	0	1	to adorn oneself; to dress oneself up|to give an air of; to make oneself seem like
+大画面	だいがめん		0	0	large screen (TV, film, etc.)
+大馬鹿者;大バカ者;大ばか者	おおばかもの=大馬鹿者,大ばか者;おおバカもの=大バカ者		0	0	great fool; utter fool; complete idiot; absolute moron
+大の苦手	だいのにがて		0	0	dread; horror; hatred
+大混乱	だいこんらん		0	0	chaos; turmoil; pandemonium; havoc
+大人気;大人げ	おとなげ		0	0	adultness; maturity
+大枠	おおわく		0	0	general framework
+大事業	だいじぎょう		0	0	large enterprise; big business; large undertaking
+大夫	だいぶ;たいふ		0	0	high steward; grand master
+大きく水をあけて	おおきくみずをあけて		0	0	by a comfortable margin
+大陸狼	たいりくおおかみ		0	0	(European) gray wolf (carnivore, Canis lupus lupus); grey wolf
+座敷わらし;座敷童子;座敷童	ざしきわらし		0	0	protective household deity in Tōhoku, appearing as a red-faced child spirit with bobbed hair
+貧栄養湖	ひんえいようこ		0	0	lake with low nutrient level; oligotrophic lake; unproductive lake
+大裏白の木	おおうらじろのき;オオウラジロノキ		0	0	malus tschonoskii; white angel
+大亀の木	おおかめのき;オオカメノキ		0	0	forked viburnum (Viburnum furcatum); scarlet leaved viburnum
+大概にする	たいがいにする	s	0	0	to stay within bounds; to not take (something) to extremes; to not get carried away; to not go too far
+大事を取る;大事をとる	だいじをとる	5	0	0	to take care doing something; to be prudent; to take no chances; to play it safe
+Ｇメン	ジーメン		0	0	G-man; FBI agent|inspector
+大変化	だいへんか		0	0	major change; major transformation
+大の男	だいのおとこ		0	0	adult man
+大鮃	おひょう;オヒョウ		0	1	halibut (esp. the Pacific halibut, Hippoglossus stenolepis)
+大学院生	だいがくいんせい		0	0	graduate student
+大エビ;大海老;大蝦	おおエビ=大エビ;おおえび=大海老,大蝦		0	0	lobster
+大英帝国	だいえいていこく		0	0	the British Empire
+大阪;大坂	おおさか;おおざか		3	0	Osaka (city, prefecture)
+大怪我;大けが;大ケガ	おおけが=大怪我,大けが;おおケガ=大ケガ		0	0	serious injury
+大試合	おおしあい;だいしあい		0	0	big match; big game; important match; important game
+大は小を兼ねる	だいはしょうをかねる		0	0	the greater embraces the less; better too big than too small
+大邸宅	だいていたく		0	0	mansion
+大葉	おおば		0	0	beefsteak plant; perilla|megaphylls; large leaf
+大黒鼠	だいこくねずみ;ダイコクネズミ		0	0	white rat|white rat that serves Daikoku (god of wealth)
+大変革	だいへんかく		0	0	revolution; cataclysm; drastic change
+大綱	おおづな		0	0	thick rope|fundamental principles; outline; general features
+大学院理学研究科	だいがくいんりがくけんきゅうか		0	0	graduate school of sciences
+大取りより小取り	おおとりよりことり		0	0	it is wiser to make money steadily over time; light gains make heavy purse; better small takings than a large win
+大火事	おおかじ		0	0	big fire (buildings, etc. on fire)
+大	おお		2	0	large; big; great; major|older; senior|final; ultimate|rough; broad; general
+大	だい		3	0	large; big; great; huge|great; prominent; eminent; distinguished|-sized; as big as; the size of|university|large (e.g. serving size); large option
+大型装置科学	おおがたそうちかがく		0	0	big science (particle accelerators, space telescopes, etc.)
+大きすぎる;大き過ぎる	おおきすぎる	1	0	0	to be oversized (overloud, etc.)
+大祓;大祓え;大祓い	おおはらえ=大祓,大祓え;おおはらい=大祓,大祓い		0	0	great purification; purification rite performed twice a year, before daijōsai and after major disasters
+欧州通貨基金	おうしゅうつうかききん		0	0	European Monetary Fund; EMF
+欧州憲法	おうしゅうけんぽう		0	0	European Constitution
+欧州通貨制度	おうしゅうつうかせいど		0	0	European Monetary System; EMS
+欧州政治協力	おうしゅうせいじきょうりょく		0	0	European Political Co-operation; EPC
+欧州原子力共同体	おうしゅうげんしりょくきょうどうたい		0	0	European Atomic Community; Euratom
+性が合う	しょうがあう	5	0	0	to get along well with
+大洪水	だいこうずい		0	0	heavy flooding; disastrous flood; deluge|great flood (sent by a deity); flood myth
+大化	たいか		0	0	Taika era (645.6.19-650.2.15)
+大宝	たいほう;だいほう		0	0	great treasure|Taihō era (701.3.21-704.5.10); Daihō era
+大治	だいじ		0	0	Daiji era (1126.1.22-1131.1.29)
+大永	たいえい		0	0	Taiei era (1521.8.23-1528.8.20)
+碧色	へきしょく		0	0	green; emerald
+大打撃	だいだげき		0	0	serious damage; injury or loss; heavy blow
+大覚寺統	だいかくじとう		0	0	imperial lineage starting with Emperor Kameyama
+大東亜戦争	だいとうあせんそう		0	0	The Greater East Asian War; The Pacific War (1941-1945)
+大衆魚	たいしゅうぎょ		0	0	cheap fish for the masses (e.g. sardines, mackerel, pike)
+座が白ける;座がしらける	ざがしらける	1	0	0	to put a damper on proceedings (at a meeting, party, etc.)
+大日経	だいにちきょう		0	0	Mahavairocana Sutra; Mahavairocana Tantra
+大毘盧遮那成仏神変加持経	だいびるしゃなじょうぶつじんべんかじきょう		0	0	Mahavairocana Sutra; Mahavairocana Tantra
+大日如来	だいにちにょらい		0	0	Vairocana; Mahavairocana (Bliss Body of the historical Gautama Buddha); Dainichi Buddha; Nyorai Buddha
+大自在	だいじざい		0	0	complete freedom; great freedom; great unhinderedness
+座り心地	すわりごこち		0	0	level of comfort (of objects you sit on)
+大葉溝酸漿	おおばみぞほおずき		0	0	plant native to eastern Russia and Hokkaido (Mimulus sessilifolius Maxim. p)
+大伽藍	だいがらん		0	0	large temple edifice; large temple
+座繰り;座ぐり;座刳り;坐繰り;座繰;坐繰	ざぐり		0	0	reeling by hand (esp. silk); hand filature|counter sinking (making conical depression so screw-heads don't protrude above surface); spot facing (machining a flat space for bolt head, etc.); spotfacing|hollowing out (e.g. wooden chair seat, scallop pattern on roof, etc.)
+大麻草	たいまそう		0	0	hemp
+大麻樹脂	たいまじゅし		0	0	cannabis resin
+大阪高裁	おおさかこうさい		0	0	Osaka High Court
+大日本帝国陸軍	だいにっぽんていこくりくぐん		0	0	Imperial Japanese Army
+大日本帝国憲法;大日本帝國憲法	だいにっぽんていこくけんぽう		0	0	Constitution of the Empire of Japan; Meiji Constitution
+大日本帝国	だいにっぽんていこく		0	0	Empire of Japan (Japan's official name under the Meiji Constitution)
+大統領補佐官	だいとうりょうほさかん		0	0	presidential aide
+大口を叩く;大口をたたく	おおぐちをたたく;おおくちをたたく	5	0	0	to boast; to brag; to exaggerate
+大手を振る	おおでをふる;おおてをふる	5	0	0	to swing one's arms greatly while walking|to act freely; to be brazen
+大風呂敷を広げる	おおぶろしきをひろげる	1	0	0	to talk big; to be bombastic
+大見得を切る	おおみえをきる	5	0	0	to declare impressively
+大目玉を食らう;大目玉をくらう	おおめだまをくらう	5	0	0	to get scolded severely
+大禍時	おおまがとき		0	0	twilight; time for disasters (similar to 'the witching hour' but not midnight)
+大角豆;豇豆	ささげ;ササゲ		0	1	cowpea (Vigna unguiculata); cow pea; black-eyed pea; southern pea
+性感帯	せいかんたい		3	0	erogenous zone
+大括弧;大かっこ;大カッコ	だいかっこ=大括弧,大かっこ;だいカッコ=大カッコ		0	0	square brackets
+霧箱	きりばこ		0	0	cloud chamber
+大石	たいせき;おおいし		0	0	large stone; boulder|large group of stones (in the game of go)
+貧富の差	ひんぷのさ		0	0	disparity of wealth; wealth inequality; social inequality
+大番狂わせ	おおばんくるわせ		0	0	totally unexpected result; stunning upset
+大喧嘩;大げんか;大ゲンカ	おおげんか=大喧嘩,大げんか;おおゲンカ=大ゲンカ		0	0	big quarrel; huge fight; big row
+大躍進	だいやくしん		0	0	Great Leap Forward (failed attempt to industrialize China and increase agricultural production, from 1958-1960)|significant breakthrough; great strides
+Ｇｏｏｇｌｅ八分;グーグル八分	グーグルはちぶ		0	0	(of a website) being delisted or censored by the Google search engine
+性器ピアス	せいきピアス		0	0	genital piercing
+大浴場	だいよくじょう		0	0	large public bath
+大迷惑	だいめいわく;おおめいわく		0	0	great inconvenience; great deal of trouble; big nuisance; royal pain in the behind
+性具	せいぐ		0	0	sex toy; sex aid
+大鋸	おが;おおが		0	0	large saw; framed pit saw
+大局的	たいきょくてき		0	0	broad (view, perspective, etc.); wide; large
+大部隊	だいぶたい		0	0	battalion; large force
+装う;粧う	よそう	5	0	1	to serve; to dish up; to dish out|to dress (oneself in); to attire oneself in; to adorn; to decorate
+しようも無い;しょうも無い;仕様もない;仕様も無い;性もない	しようもない=しようも無い,仕様もない,仕様も無い;しょうもない=しょうも無い,仕様もない,仕様も無い,性もない;しょーもない	i	0	1	stupid; meaningless; worthless; pointless|hopeless (person, situation); beyond help; beyond saving
+大飯	おおめし		0	0	large meal; large meals
+大法螺;大ぼら	おおぼら		0	0	big lie; whopper
+大ぼらを吹く;大法螺を吹く	おおぼらをふく	5	0	0	to talk through one's hat; to blow one's own horn
+大流行	だいりゅうこう		0	0	big craze; boom; popular trend; huge popularity|widespread contagion; large outbreak
+大魚	たいぎょ		0	0	large fish
+大陸法	たいりくほう		0	0	civil law; continental law
+座を取り持つ	ざをとりもつ	5	0	0	to keep everybody entertained
+座を外す	ざをはずす	5	0	0	to withdraw from someone's presence; to leave the room
+貧乳	ひんにゅう		0	0	tiny breasts
+大王烏賊	だいおういか;ダイオウイカ		0	1	giant squid (Architeuthis martensi)
+性機能	せいきのう		0	0	sex function
+大ヒット	だいヒット		0	0	big hit; smash hit; popular item (e.g. movie, music)
+性格検査	せいかくけんさ		0	0	personality test
+大したことではない;大した事ではない;大した事では無い;大したことでは無い	たいしたことではない	i	0	0	trivial; not amounting to much; not a big deal
+大失敗	だいしっぱい		0	0	massive failure; debacle; fiasco
+性格類型	せいかくるいけい		0	0	character type; personality type
+大喪の礼	たいそうのれい		0	0	funeral service of a Japanese emperor
+大口バス	おおくちバス;おおぐちバス;オオクチバス;オオグチバス		0	0	largemouth bass (Micropterus salmoides); bigmouth bass
+欧州議会	おうしゅうぎかい		0	0	European Parliament
+大鷲	おおわし;オオワシ		0	1	Steller's sea eagle (Haliaeetus pelagicus)
+大勝利	だいしょうり		0	0	huge win; overwhelming victory
+大事件	だいじけん		3	0	major incident; major happening; big scandal
+大本教	おおもときょう		0	0	Ōmoto (religious sect founded in 1892 as an offshoot of Shinto)
+大衆部	だいしゅぶ		0	0	Mahasamghika (early Buddhist movement)
+大選挙区制	だいせんきょくせい		0	0	electoral system allowing for the election of multiple candidates from one district; multi-member constituent electoral system
+大っきい	おっきい	i	3	1	big; large; great
+大進歩	だいしんぽ		0	0	major progress; huge advance
+大量退職	たいりょうたいしょく		0	0	mass retirement (esp. that of the Japanese baby boomers)
+大人数	おおにんずう;おおにんず		0	0	large number of people
+大樺斑	おおかばまだら;オオカバマダラ		0	0	monarch butterfly (Danaus plexippus)
+欧亜大陸	おうあたいりく		0	0	Eurasia; Eurasian Continent
+大学校	だいがっこう		0	0	educational facility established in affiliation with a government agency
+大逆手	おおさかて		0	0	backward-twisting overarm throw
+大銀杏;大イチョウ	おおいちょう=大銀杏;おおイチョウ=大イチョウ		0	0	large ginkgo tree|ginkgo-leaf top-knot worn by makuuchi and juryo division wrestlers
+座り相撲	すわりずもう		0	0	wrestling performed in a sitting position
+大募集	だいぼしゅう		3	0	mass recruitment
+座学	ざがく		0	0	classroom learning (as contrasted to practical training); classroom lecture
+大飢饉	だいききん		0	0	severe famine
+大学進学	だいがくしんがく		3	0	continuing one's education into university
+大学院進学	だいがくいんしんがく		0	0	continuing one's education into graduate school
+圧縮袋	あっしゅくぶくろ		0	0	vacuum bag (used to make clothes, futons, etc. easier to store)
+大衆社会	たいしゅうしゃかい		0	0	mass society
+大衆小説	たいしゅうしょうせつ		0	0	novel for the masses; popular fiction; pulp
+大衆文化	たいしゅうぶんか		0	0	mass culture; pop culture; popular culture; culture of the people (as opposed to the elite)
+ＧＤＰ	ジーディーピー		0	0	gross domestic product; GDP
+大学芋	だいがくいも		0	0	candied sweet potato
+大事故	だいじこ		0	0	serious accident; major incident
+性的区別のない;性的区別の無い	せいてきくべつのない	i	0	0	gender-neutral
+大篆	だいてん		0	0	large seal script (dating from China's Spring and Autumn period onward)
+大漢和辞典	だいかんわじてん		0	0	Dai Kanwa Jiten (major Kanji Dictionary, edited by Morohashi Tetsuji)
+大政翼賛会	たいせいよくさんかい		0	0	Imperial Rule Assistance Association (1940-1945)
+砧骨;きぬた骨	きぬたこつ;ちんこつ=砧骨		0	0	incus; anvil
+瘧	おこり;わらわやみ		0	0	ague; intermittent fever; the shakes; malarial fever (old name)
+大河ドラマ	たいがドラマ		0	0	large-scale, long-running TV series (esp. of period pieces produced by NHK)
+大豆粉	だいずこ		0	0	soy flour
+大至急	だいしきゅう		0	0	as soon as possible; ASAP
+大霜降枝尺	おおしもふりえだしゃく		0	1	peppered moth (Biston betularia)
+ＧＵＩ	ジーユーアイ;グイ;グーイ		3	0	graphical user interface; GUI
+大女将	おおおかみ		0	0	senior proprietress (hostess) of a Japanese inn or restaurant
+大学祭	だいがくさい		0	0	university festival; rag day
+Ｇスポット	ジースポット		0	0	G-spot; Grafenberg spot
+ＧＮＰデフレーター	ジーエヌピーデフレーター		0	0	GNP deflator
+座頭虫	ざとうむし		0	1	harvestman; daddy longlegs (arachnid of order Opiliones)
+大蚊	ががんぼ;かがんぼ;ガガンボ		0	1	crane fly; daddy longlegs (insect of family Tipulidae)
+大量殺人者	たいりょうさつじんしゃ		0	0	mass murderer
+大東大蝙蝠	だいとうおおこうもり;ダイトウオオコウモリ		0	1	Daito flying fox (Pteropus dasymallus daitoensis)
+大玉押金亀子	おおたまおしこがね;オオタマオシコガネ		0	1	scarab beetle; sacred scarab (Scarabaeus sacer)
+大黒黄金	だいこくこがね;ダイコクコガネ		0	1	horned dung beetle (Copris ochus)
+貧乏暇なし;貧乏暇無し;貧乏ひまなし	びんぼうひまなし		0	0	there is no leisure for the poor
+大象虫	おおぞうむし;オオゾウムシ		0	1	Japanese giant weevil (Sipalinus gigas)
+大目白鮫	おおめじろざめ;オオメジロザメ		0	1	bull shark (Carcharhinus leucas)
+大型連休	おおがたれんきゅう		0	0	long holiday (esp. Golden Week in late April and early May)
+大変お世話になりありがとうございました	たいへんおせわになりありがとうございました		0	0	thank you for all your hard work
+性的倒錯	せいてきとうさく		0	0	paraphilia; sexual deviancy
+大船に乗る	おおぶねにのる	5	0	0	to gain a reliable foundation and be in a safe condition; to rest easy; to board a large ship
+大佐賀;大逆	おおさが;オオサガ		0	1	Sebastes iracundus (species of rockfish)
+喧然	けんぜん		0	0	noisy; boisterous; lively
+Χ;χ	カイ;キー		0	0	chi
+大フルマ鴎	おおフルマかもめ;オオフルマカモメ		0	1	giant petrel (esp. the southern giant petrel, Macronectes giganteus)
+大水薙鳥;大水凪鳥	おおみずなぎどり;オオミズナギドリ		0	1	streaked shearwater (species of seabird, Calonectris leucomelas)
+大頭	おおがしら		0	0	leader of a (large) group|large decorative black flagpole tassel made from tail hair (of a yak, horse, ox, etc.) or dyed hemp|leader of a (large) group|puffbird (any bird of family Bucconidae)|first makushita rikishi listed on the banzuke
+大宮	おおみや		0	0	imperial palace; shrine|Grand Empress Dowager; Empress Dowager|woman of imperial lineage who has borne a child|elderly woman of imperial lineage
+大鹿;麋	おおじか;オオジカ		0	0	large deer|moose; elk; red deer
+大母音推移	だいぼいんすいい		0	0	Great Vowel Shift
+斧旁	おのづくり		0	1	kanji "axe" radical at right
+大和紙魚	やまとしみ;ヤマトシミ		0	1	Oriental silverfish (Ctenolepisma villosa)
+瘧が落ちる	おこりがおちる	1	0	0	to wake from a fever-induced delirium
+大貝;頁	おおがい		0	0	kanji "big shell" radical
+貧乏くじを引く;貧乏籤を引く	びんぼうくじをひく	5	0	0	to get the short end of the stick; to get the bad end of a bargain
+愧赧	きたん		0	0	blushing with embarrassment
+大円鏡智	だいえんきょうち		0	0	adarsa-jnana (great-perfect-mirror wisdom, wisdom clearly elucidating all things)
+大木葉木菟	おおこのはずく;オオコノハズク		0	1	collared scops owl (Otus bakkamoena)
+大発作	だいほっさ		0	0	grand mal (seizure)
+大脳基底核	だいのうきていかく		0	0	basal ganglia; basal nuclei
+大脳辺縁系	だいのうへんえんけい		0	0	limbic system
+ＧＳＲ	ジーエスアール		0	0	galvanic skin response; GSR
+大百舌	おおもず;オオモズ		0	1	northern shrike; great grey shrike (Lanius excubitor)
+大瑠璃	おおるり;オオルリ		0	1	blue-and-white flycatcher (Cyanoptila cyanomelana)
+大葦切	おおよしきり;オオヨシキリ		0	1	great reed warbler (Acrocephalus arundinaceus)
+大地鷸;大地鴫	おおじしぎ;オオジシギ		0	1	Latham's snipe (Gallinago hardwickii)
+大杓鷸;大尺鷸	だいしゃくしぎ;ダイシャクシギ		0	1	Eurasian curlew (Numenius arquata)
+大膳	だいぜん;ダイゼン		0	1	black-bellied plover; grey plover (Pluvialis squatarola)
+大黒椋鳥擬	おおくろむくどりもどき;オオクロムクドリモドキ		0	1	common grackle (Quiscalus quiscula)
+大食細胞	たいしょくさいぼう		0	0	macrophage
+性腺刺激ホルモン	せいせんしげきホルモン		0	0	gonadotropic hormone (gonadotrophic)
+性ホルモン	せいホルモン		0	0	sex hormone (e.g. estrogen, testosterone)
+大西洋鮭	たいせいようさけ;タイセイヨウサケ		0	1	Atlantic salmon (Salmo salmar)
+大富豪	だいふごう		0	0	extremely rich person; multimillionaire; billionaire|daifugō; daihinmin; Japanese card game similar to President
+大茴香	だいういきょう;ダイウイキョウ		0	1	star anise (Illicium verum)
+座禅草	ざぜんそう;ザゼンソウ		0	1	eastern skunk cabbage (Symplocarpus foetidus)
+大不敬	だいふけい		0	0	crime against the imperial family (or a shrine dedicated to them, etc.)
+大和ゴキブリ	やまとゴキブリ;ヤマトゴキブリ		0	1	Japanese cockroach (Periplaneta japonica)
+大西洋鯡	たいせいようにしん;タイセイヨウニシン		0	1	Atlantic herring (Clupea harengus)
+性淘汰	せいとうた		0	0	sexual selection
+大白檜曾	おおしらびそ;オオシラビソ		0	1	Maries' fir (Abies mariesii)
+大胡麻斑蝶	おおごまだら;オオゴマダラ		0	1	tree nymph butterfly (Idea leuconoe)
+大蟇	おおひきがえる;オオヒキガエル		0	1	cane toad; marine toad; giant toad (Bufo marinus)
+大原則	だいげんそく		0	0	overriding principle; main principle; great principle
+大阪鮨	おおさかずし		0	0	Kansai-style sushi (esp. pressed sushi, such as battera)
+大阪の食い倒れ	おおさかのくいだおれ		0	0	financially ruining oneself by overindulging in food and drink (as a fabled tendency of the people of Osaka)
+大御所時代	おおごしょじだい		0	0	Ōgosho period (between the Kansei Reforms and the Tempo Reforms, approx. 1787-1843)
+大正政変	たいしょうせいへん		0	0	Taishō Political Crisis (1913)
+大空位時代	だいくういじだい		0	0	Great Interregnum (gap between Hohenstaufen and Habsburg rule of the Holy Roman Empire, approx. 1254-1273 CE)
+大航海時代	だいこうかいじだい		0	0	Age of Discovery; Age of Exploration
+大胸筋	だいきょうきん		0	0	pectoralis major muscle
+大腿四頭筋	だいたいしとうきん		0	0	quadriceps muscle
+大腿二頭筋	だいたいにとうきん		0	0	biceps femoris muscle
+大阪夏の陣;大坂夏の陣	おおさかなつのじん		0	0	summer campaign of the siege of Osaka (1615 CE)
+大阪冬の陣;大坂冬の陣	おおさかふゆのじん		0	0	winter campaign of the siege of Osaka (1614 CE)
+大陸鼯鼠	たいりくももんが;タイリクモモンガ		0	1	Siberian flying squirrel (Pteromys volans)
+大アメリカ鼯鼠	おおアメリカももんが;オオアメリカモモンガ		0	1	northern flying squirrel (Glaucomys sabrinus)
+大谷派	おおたには		0	0	Otani sect (of Shin Buddhism)
+貧毛類	ひんもうるい		0	0	oligochaetes
+大祖国戦争	だいそこくせんそう		0	0	Great Patriotic War (Russian name for the war along the eastern front during World War II)
+大カナダ藻	おおカナダも;オオカナダモ		0	1	Brazilian elodea (species of aquatic plant, Egeria densa)
+大薔薇苺	おおばらいちご;オオバライチゴ		0	1	Rubus croceacanthus (species of raspberry)
+大蓬;大艾	おおよもぎ;オオヨモギ		0	0	Artemisia montana
+座する;坐する	ざする	s	0	0	to sit; to squat|to be implicated
+座す;坐す	ざす	5	0	0	to sit; to squat|to be implicated
+大鷹	おおたか;オオタカ		0	1	northern goshawk (Accipiter gentilis)|female hawk (or falcon)|falconry (using a northern goshawk)
+大鷹狩;大鷹狩り	おおたかがり		0	0	falconry (using a northern goshawk)
+座面	ざめん		0	0	seat (of a chair)
+大胞子	だいほうし		0	0	macrospore
+大雅	だいが		0	0	major festal song (subgenre of the Shi Jing)
+大羽	おおばね		0	0	contour feather; quill feather
+大羽	おおば		0	0	large Japanese pilchard
+大数の法則	たいすうのほうそく		0	0	law of large numbers
+大鰻	おおうなぎ;オオウナギ		0	1	giant mottled eel (Anguilla marmorata); marbled eel
+大島桜	おおしまざくら;オオシマザクラ		0	1	Oshima cherry (Prunus speciosa)
+憧れの的	あこがれのまと		3	0	object of adoration, longing
+大の	だいの		0	0	large; big|grown (man, etc.)|great (friend, etc.); huge (football fan, etc.)
+性的少数者	せいてきしょうすうしゃ		0	0	sexual minority
+簧	した		0	0	reed (of a musical instrument)
+座標幾何学	ざひょうきかがく		0	0	coordinate geometry
+大連立	だいれんりつ		0	0	grand coalition; grand alliance
+大王椰子	だいおうやし;ダイオウヤシ		0	1	royal palm (esp. Cuban royal palm, Roystonea regia)
+大勲位菊花章	だいくんいきっかしょう		0	0	Supreme Orders of the Chrysanthemum
+大勲位菊花章頸飾;大勲位菊花章頚飾	だいくんいきっかしょうくびかざり		0	0	Collar of the Supreme Order of the Chrysanthemum
+大勲位菊花大綬章	だいくんいきくかだいじゅしょう		0	0	Grand Cordon of the Supreme Order of the Chrysanthemum
+圧	あつ		0	0	pressure; force
+性フェロモン	せいフェロモン		0	0	sex pheromone
+性細胞	せいさいぼう		0	0	sex cell
+性同一性障害	せいどういつせいしょうがい		0	0	gender identity disorder; GID; gender dysphoria
+大宝律令	たいほうりつりょう		0	0	Taiho Code (701 CE)
+大簇;太簇	たいそう;たいぞく		0	0	(in China) 3rd note of the ancient chromatic scale (approx. E)|first lunar month
+大呂	たいりょ;たいろ		0	0	second note of the ancient chromatic scale (approx. D sharp) (in China)|twelfth lunar month
+太食調;大食調	たいしきちょう;たいじきちょう		0	0	taishiki mode (one of the six main gagaku modes)
+縞蠅;縞蝿;大麻蠅;大麻蝿	しまばえ;シマバエ		0	1	lauxaniid fly (any fly of family Lauxaniidae)|flesh fly (any fly of family Sarcophagidae)
+鎧草	よろいぐさ;ヨロイグサ		0	1	Angelica dahurica (species of angelica)
+大姫蜘蛛	おおひめぐも;オオヒメグモ		0	1	common house spider (Achaearanea tepidariorum)
+大祓の詞	おおはらえのことば		0	0	norito read at a great purification event
+大幣	おおぬさ		0	0	being in great demand
+大成教	たいせいきょう		0	0	Taiseikyo (sect of Shinto)
+貧する	ひんする	s	0	0	to become poor; to be poor
+大阪弁	おおさかべん		0	0	Ōsaka dialect
+大嘗会	だいじょうえ		0	0	banquet on the occasion of the first ceremonial offering of rice by the newly-enthroned emperor
+性理学	せいりがく		0	0	neo-Confucianism (esp. from the Song period)
+大阪証券取引所	おおさかしょうけんとりひきじょ		0	0	Osaka Securities Exchange
+大証	だいしょう		0	0	Osaka Securities Exchange
+大宰府	だざいふ		0	0	dazaifu (under the ritsuryo system, governmental office with jurisdiction over Kyushu, Iki and Tsushima)
+大型化	おおがたか		0	0	increasing in size
+ＧＷ	ジーダブリュー		0	0	Golden Week; GW
+大学全入時代	だいがくぜんにゅうじだい		0	0	era in which university places outnumber university applicants; era of declining enrollment
+大人買い	おとながい		0	0	buying a large amount (esp. of collectible items aimed at kids, such as manga)
+大学入試センター試験	だいがくにゅうしセンターしけん		0	0	National Center Test for University Admissions
+大海烏	おおうみがらす;オオウミガラス		0	1	great auk (Pinguinus impennis)
+大嘴海烏	おおはしうみがらす;オオハシウミガラス		0	1	razorbill (Alca torda)
+大司教区	だいしきょうく		0	0	archdiocese
+大統領布告	だいとうりょうふこく		0	0	presidential decree; presidential proclamation
+大箱	おおばこ		0	0	large box; chest
+大御;御	おおみ=大御;おおん;おおむ		0	0	august (in ref. to the emperor or the gods); imperial; divine
+御御;御々;大御	おみ		0	0	honorific or polite prefix
+座屈	ざくつ		0	0	buckling
+大玉	おおだま		0	0	large ball; giant ball (e.g. as pushed by competing teams in a school sports day)
+大正デモクラシー	たいしょうデモクラシー		0	0	Taishō democracy
+欧州連合条約	おうしゅうれんごうじょうやく		0	0	Treaty on European Union (1993)
+ＧＡＴＴ	ガット		0	0	General Agreement on Tariffs and Trade; GATT
+大谷渡;大谷渡り	おおたにわたり;オオタニワタリ		0	1	Asplenium antiquum (species of spleenwort)
+大自在天	だいじざいてん		0	0	Mahesvara (Shiva in the Buddhist pantheon)
+大元帥明王	たいげんみょうおう;だいげんすいみょうおう		0	0	Atavaka (guardian deity)
+大声出す	おおごえだす	5	0	0	to raise one's voice; to shout
+大鳥;鳳;鵬;鴻;凰	おおとり		0	0	large bird|peng (in Chinese mythology, giant bird said to transform from a fish)|fenghuang (Chinese phoenix)
+Ｇ様	ジーさま		0	0	cockroach
+大の月	だいのつき		0	0	long month (i.e. having 31 days)
+大直毘神;大直備神	おおなおびのかみ		0	0	great god of restoration
+大禍津日神	おおまがつひのかみ		0	0	the great evil god
+大ボケ;大惚け;大呆け	おおボケ=大ボケ;おおぼけ=大惚け,大呆け		0	0	great idiot; fool; (saying) something silly or stupid
+大師堂	だいしどう		0	0	hall with an enshrined statue of Kobo Daishi (at a Shingon temple)
+大般若経	だいはんにゃきょう		0	0	Great Perfection of Wisdom Sutra
+喧々諤々;喧喧諤諤	けんけんがくがく		0	0	tumultuous (with everyone voicing their opinions simultaneously); uproarious
+大待宵草	おおまつよいぐさ;オオマツヨイグサ		0	1	red-sepaled evening primrose (Oenothera erythrosepala)
+莧	ひゆ;ひょう;ヒユ		0	1	Joseph's-coat (Amaranthus tricolor); tampala
+圧壊;圧潰	あっかい		0	0	crushing; breaking by applying pressure
+ＧＮＵ	グヌー;グニュー		0	0	GNU (computer OS, project, etc.)
+大なり	だいなり;ダイナリ		0	0	greater-than mark (>); right angle bracket
+圧縮アーカイバ	あっしゅくアーカイバ		0	0	data compression archiver
+圧縮アルゴリズム	あっしゅくアルゴリズム		0	0	compression algorithm
+圧縮モード	あっしゅくモード		0	0	compress mode
+圧縮技術	あっしゅくぎじゅつ		0	0	compression technology
+圧縮効果	あっしゅくこうか		0	0	compression efficiency
+圧伸器	あっしんき		0	0	compander; compandor
+圧電	あつでん		0	0	piezoelectric
+欧字コード	おうじコード		0	0	alphabetic code
+欧字コード化集合	おうじコードかしゅうごう		0	0	alphabetic coded set
+欧字集合	おうじしゅうごう		0	0	alphabetic character set
+欧字列	おうじれつ		0	0	alphabetic string
+欧数字コード	おうすうじコード		0	0	alphanumeric code
+欧数字コード化集合	おうすうじコードかしゅうごう		0	0	alphanumeric coded set
+欧数字データ	おうすうじデータ		0	0	alphanumeric data
+欧数字英数字データ	おうすうじえいすうじデータ		0	0	alphanumeric data
+欧数字英数字集合	おうすうじえいすうじしゅうごう		0	0	alphanumeric character set
+欧数字集合	おうすうじしゅうごう		0	0	alphanumeric character set
+欧文ピッチ処理	おうぶんピッチしょり		0	0	proportional spacing
+欧文フォント	おうぶんフォント		0	0	Latin font
+弧長	こちょう		0	0	arc length
+座標格子	ざひょうこうし		0	0	coordinate grid
+座標図形処理	ざひょうずけいしょり		0	0	coordinate graphics; line graphics
+座標点	ざひょうてん		0	0	coordinate point
+性能ペナルティ	せいのうペナルティ		0	0	performance penalty; efficiency penalty
+性能監視	せいのうかんし		0	0	performance monitoring
+性能管理	せいのうかんり		0	0	performance management
+性能評価	せいのうひょうか		0	0	benchmark
+大きさ引継ぎ配列	おおきさひきつぎはいれつ		0	0	assumed-size array
+大域モデリング変換	だいいきモデリングへんかん		0	0	global modelling transformation
+大域的	たいいきてき		0	0	global
+大域名	たいいきめい		0	0	global name
+大域要素	だいいきようそ		0	0	global entity
+大改訂	だいかいてい		0	0	major revision
+大記憶	だいきおく		0	0	mass storage
+大記憶ファイル	だいきおくファイル		0	0	mass storage file
+大記憶管理システム	だいきおくかんりシステム		0	0	mass storage control system; MSCS
+大小順序	だいしょうじゅんじょ		0	0	collating sequence
+大容量	だいようりょう		0	0	high capacity
+大容量データストレージ	だいようりょうデータストレージ		0	0	high capacity data storage
+大容量記憶システム	だいようりょうきおくシステム		0	0	MSS; Mass Storage System
+大容量記憶装置	だいようりょうきおくそうち		0	0	mass storage
+大ジョッキ	だいジョッキ		0	0	large beer mug
+欧州中央銀行	おうしゅうちゅうおうぎんこう		0	0	European Central Bank; ECB
+大分類	だいぶんるい		0	0	broad category
+貧困者	ひんこんしゃ		0	0	pauper; the needy; the poor
+太神楽;大神楽;代神楽	だいかぐら;ダイカグラ		0	0	grand kagura performance at Ise|type of performance including the lion dance and juggling|Camellia japonica 'Daikagura' (cultivar of Japanese camellia)
+大葉擬宝珠	おおばぎぼうし;オオバギボウシ		0	1	Hosta montana (species of plantain lily)
+大手毬	おおでまり;オオデマリ		0	1	Japanese snowball; Viburnum plicatum
+大往生を遂げる	だいおうじょうをとげる	1	0	0	to die peacefully; to have lived a full life
+座敷犬	ざしきけん		0	0	dog that is raised indoors
+大雀蜂;大スズメバチ	おおすずめばち=大雀蜂;おおスズメバチ=大スズメバチ;オオスズメバチ		0	1	Asian giant hornet (Vespa mandarinia); yak-killer hornet
+大手電気メーカー	おおてでんきメーカー		0	0	major electrical manufacturer; major company manufacturing electric devices
+大捕り物;大捕物	おおとりもの		0	0	roundup (criminals, animals, etc.); manhunt; crackdown; swoop
+大学者	だいがくしゃ		0	0	great scholar; savant; polymath
+大卒者	だいそつしゃ		0	0	university graduate
+大人のおもちゃ屋;大人の玩具屋	おとなのおもちゃや		0	0	adult toy shop (i.e. a sex shop)
+性的指向	せいてきしこう		0	0	sexual orientation
+大寄	おおよせ		0	0	calling many harlots and entertainers and have a big party|starting an important maneuver at the end of a game of go
+大寄せ茶会	おおよせちゃかい		0	0	formal tea gathering; formal tea party
+圧す	あっす	5	0	0	to press|to oppress; to dominate; to overwhelm
+座蒲;坐蒲	ざふ		0	0	round cushion used for Zen meditation (traditionally made of woven bulrush leaves)
+大型犬	おおがたけん		0	0	large-breed dog
+大岡裁き	おおおかさばき		0	0	judicial decision made with human kindness and warmth in a fair manner (from the decisions of Ōoka Tadasuke, a jurist in 17th century Japan)
+圧痛	あっつう		0	0	oppressive pain; tenderness; pressure pain
+大悪	だいあく		0	0	atrocity; outrage; heinousness
+大事の前の小事	だいじのまえのしょうじ		0	0	don't put the trivial ahead of the important; don't sweat the small stuff; don't bother with the details (before embarking on a great enterprise)|read the fine print; be careful of the small things (before embarking on a great enterprise)
+大男総身に知恵が回り兼ね;大男総身に知恵が回りかね	おおおとこそうみにちえがまわりかね		0	0	big heads have little wit
+性形質	せいけいしつ		0	0	sexual characteristic
+大王松	だいおうしょう;だいおうまつ;ダイオウショウ;ダイオウマツ		0	1	longleaf pine (Pinus palustris)
+性風俗	せいふうぞく		0	0	sexual culture; sexual mores|prostitution
+性俗	せいぞく		0	0	sexual culture; sexual mores
+座持ち	ざもち		0	0	entertaining guests
+大検	だいけん		0	0	University Entrance Qualification Examination (establishes the equivalent of high-school graduation prior to 2005)
+大学入学資格検定	だいがくにゅうがくしかくけんてい		0	0	University Entrance Qualification Examination (establishes the equivalent of high-school graduation prior to 2005)
+大負け	おおまけ		0	0	major loss; crushing defeat|big discount
+坐骨;座骨	ざこつ		0	0	ischium; ischial bone
+大見出し	おおみだし		0	0	banner headline
+大頭	だいがしら		0	0	school of kowakamai dance founded by Yamamoto Sirozaemon
+大纛	たいとう		0	0	large decorative black flagpole tassel made from tail hair (of a yak, horse, ox, etc.) or dyed hemp|emperor's encampment
+大頭;巨頭	おおあたま		0	0	large head; person with a large head
+大汗	おおあせ		0	0	heavy sweating; a great deal of sweat
+大汗	たいかん		0	0	Great Khan; Grand Khan
+大時化;大しけ	おおしけ		0	0	very stormy weather (at sea)|very poor catch of fish (due to stormy seas)
+大馬鹿;大バカ;大ばか	おおバカ=大バカ;おおばか=大馬鹿,大ばか		0	0	extreme foolishness; grave stupidity|big fool; damn idiot; utter fool
+大き;大	おおき		0	0	greater (of equal court ranks); upper; senior|a great deal; very much
+大い;大	おおい		0	0	a great deal; very much
+大東亜語	だいとうあご		0	0	Manchukuo dialect; Greater East Asian dialect
+ＧＡＢＡ	ギャバ		0	0	gamma-aminobutyric acid (GABA)
+大規模小売店舗立地法	だいきぼこうりてんぽりっちほう		0	0	Large-scale Retail Store Law
+喧嘩を売る;けんかを売る	けんかをうる	5	0	0	to pick a fight
+大和鞍;倭鞍;和鞍	やまとぐら;わぐら		0	0	Japanese-style ritual saddle
+大姉	だいし		0	0	Sister (i.e. a nun; sometimes used as a posthumous suffix)
+大変身	だいへんしん		0	0	makeover; major change
+坐剤;座剤	ざざい		0	0	suppository
+大猟獣	だいりょうじゅう		0	0	big game
+圧注	あっちゅう		0	0	douche
+大域変数	たいいきへんすう		0	0	global variable
+大角鹿	おおつのじか		0	0	giant fallow deer (extinct)
+性反応	せいはんのう		0	0	reaction; response
+ざ瘡;痤瘡;座瘡	ざそう		0	0	acne
+性	しょう		0	0	nature (of a person or thing)|that which does not change according to external influences
+性別役割分業	せいべつやくわりぶんぎょう		0	0	division of labor by gender role
+性役割	せいやくわり		0	0	gender role; sex role
+大西洋背美鯨	たいせいようせみくじら;タイセイヨウセミクジラ		0	1	North Atlantic right whale (Eubalaena glacialis)
+大菱形骨	だいりょうけいこつ		0	0	os trapezium; trapezium
+大巴旦	おおばたん;オオバタン		0	1	Moluccan cockatoo (Cacatua moluccensis); salmon-crested cockatoo
+大アナコンダ	おおアナコンダ;オオアナコンダ		0	1	green anaconda (Eunectes murinus)
+大黒慈姑	おおくろぐわい;オオクログワイ		0	1	Chinese water chestnut (Eleocharis dulcis var. tuberosa)
+大寒小寒	おおさむこさむ		0	0	first verse of a nursery rhyme sung by children on cold days (similar to "It's Raining, It's Pouring")
+性暴力	せいぼうりょく		0	0	sexual violence; gender-related violence
+大型植物	おおがたしょくぶつ		0	0	macroflora; large plant
+大粟反	おおあわがえり;オオアワガエリ		0	1	timothy (Phleum pratense); timothy grass
+大毛蓼	おおけたで;オオケタデ		0	1	kiss-me-over-the-garden-gate (Persicaria orientalis); prince's feather
+大寿林	おおじゅりん;オオジュリン		0	1	reed bunting (Emberiza schoeniclus)
+大野貝	おおのがい;オオノガイ		0	1	Mya arenaria oonogai (subspecies of soft-shell clam)
+圧し曲げる	へしまげる	1	0	0	to bend
+大マゼラン雲	だいマゼランうん		0	0	Large Magellanic Cloud (galaxy)
+大還暦	だいかんれき		0	0	120th birthday
+大剣	たいけん		0	0	large sword; long sword
+大型ハドロン衝突型加速器	おおがたハドロンしょうとつがたかそくき		0	0	Large Hadron Collider; LHC
+性的興奮	せいてきこうふん		0	0	sexual arousal; sexual excitation
+大成者	たいせいしゃ		0	0	person who achieves perfection; person who perfects (e.g. a theory)
+大蜈蚣	おおむかで;オオムカデ		0	1	Scolopendra subspinipes (species of centipede)
+大乗り;大ノリ	おおのり=大乗り;おおノリ=大ノリ		0	0	excitedly|type of rhythm for noh songs
+大乗り気	おおのりき		0	0	good mood; excited mood
+大悟の境に入る	たいごのきょうにはいる;だいごのきょうにはいる	5	0	0	to attain enlightenment
+大新聞	おおしんぶん;だいしんぶん		0	0	type of newspaper from the Meiji era (characterized by its use of political commentary written in literary language)|major newspaper
+性の解放	せいのかいほう		0	0	sexual liberation
+性風俗関連特殊営業	せいふうぞくかんれんとくしゅえいぎょう		0	0	sex establishment (as regulated by a specific Japanese law)
+性風俗産業	せいふうぞくさんぎょう		0	0	sex entertainment industry
+霧消	むしょう		0	0	vanishing like mist
+大骨	おおぼね		0	0	large bone; thick bone
+座を占める	ざをしめる	1	0	0	to take a seat; to sit|to occupy a position (e.g. committee president)
+璧	へき		0	0	bi (ancient Chinese artifact; flat jade or glass disc with a circular hole in the centre)
+性能保証	せいのうほしょう		0	0	performance guarantee; performance assurance
+大ショック	だいショック		0	0	great shock
+座法;坐法	ざほう		0	0	(formal) ways of sitting
+座り方	すわりかた		0	0	ways of sitting
+大和琴;倭琴	やまとごと		0	0	yamatogoto; wagon; six or seven-stringed native Japanese zither
+大前	おおまえ		0	0	presence (of a god, emperor, etc.)
+大棗	たいそう		0	0	jujube (Ziziphus jujube); Chinese date; red date
+ＧＵＴ	ジーユーティー;ガット		0	0	grand unified theory; GUT
+大水鼠	おおみずねずみ;オオミズネズミ		0	0	rakali (Hydromys chrysogaster); water-rat
+大貧民	だいひんみん		0	0	daihinmin; daifugō; Japanese card game similar to President
+大瀬	おおせ;オオセ		0	1	Japanese wobbegong (Orectolobus japonicus, species of carpet shark); Japanese carpet shark; fringe shark
+性交渉	せいこうしょう		0	0	sexual relations
+圧縮タオル	あっしゅくタオル		0	0	compressed towel; compress towel
+圧縮Ｔシャツ	アッシュクティーシャツ		0	0	compressed T-shirt
+大相場	おおそうば		0	0	boom (e.g. in stock prices)
+大儀そうに	たいぎそうに		0	0	wearily
+大学士	だいがくし		0	0	position at the imperial court in ancient China
+大型機械	おおがたきかい		0	0	heavy machinery; large machinery; plant
+大西洋黒鮪	たいせいようくろまぐろ;タイセイヨウクロマグロ		0	1	northern bluefin tuna (Thunnus thynnus); Atlantic bluefin tuna
+大川	おおかわ;たいせん		0	0	big river
+座敷着	ざしきぎ		0	0	dress worn by a geisha to a zashiki party
+大島紬	おおしまつむぎ		0	0	Oshima tsumugi weave; type of pongee from Oshima
+大阪白菜;大阪しろ菜	おおさかしろな		0	0	bok choy hybrid (Brassica campestris var. amplexicaulis) (pak choi, bokchoy)
+太歳;大歳	たいさい		0	0	Taisai; one of the eight gods of the koyomi
+大陰	だいおん		0	0	Daion; one of the eight gods of the koyomi
+大官	たいかん		0	0	high-ranking official
+大薯	だいじょ;ダイジョ		0	1	water yam (Dioscorea alata); winged yam; purple yam
+大学院入学試験	だいがくいんにゅうがくしけん		0	0	graduate school entrance examination
+大学院受験	だいがくいんじゅけん		0	0	(act of) taking a graduate school entrance examination
+大学院入試	だいがくいんにゅうし		0	0	graduate school entrance examination
+大地主	おおじぬし		0	0	big landowner; great landowner; land baron; landed magnate
+座観式庭園	ざかんしきていえん		0	0	small garden best enjoyed while sitting at a fixed viewing point
+大人ぶる	おとなぶる	5	0	0	to act like a grown up; to pretend to be an adult
+大暗斑	だいあんもん		0	0	Great Dark Spot (on Neptune)
+大行	たいこう		0	0	great enterprise; great task
+性感エステ	せいかんエステ		0	0	beauty parlour offering sexual massages
+大統領制	だいとうりょうせい		0	0	presidential system; presidential government
+大の虫を生かして小の虫を殺す	だいのむしをいかしてしょうのむしをころす		0	0	sacrifice something small in order to save something great; lose a leg to save one's life; to let a large bug live and kill a small one
+大の虫を生かして小の虫を殺せ	だいのむしをいかしてしょうのむしをころせ		0	0	sacrifice something small in order to save something great; lose a leg to save one's life; let a large bug live and kill a small one
+大般涅槃経	だいはつねはんぎょう		0	0	Mahayana Mahaparinirvana Sutra; Nirvana Sutra
+大歯団扇海老	おおばうちわえび;オオバウチワエビ		0	1	smooth fan lobster (Ibacus novemdentatus)
+太々神楽;太太神楽;大々神楽;大大神楽	だいだいかぐら		0	0	grand kagura performance at Ise
+大陸性	たいりくせい		0	0	continental|continentality
+大草原	だいそうげん		0	0	great plain; prairie; steppe; savanna|hahahaha; LMAO; ROFL
+おぼろ雲;朧雲	おぼろぐも		0	0	altostratus cloud
+霧雲	きりぐも		0	0	fog-like cloud; high fog; stratus cloud
+大内裏	だいだいり;たいだいり		0	0	greater palace; area centered on the inner palace, home to various administrative bodies
+大和政権	やまとせいけん		0	0	Yamato Court
+大化前代	たいかぜんだい		0	0	period in the sixth and seventh centuries prior to the Taika reform
+大和国家	やまとこっか		0	0	Yamato State
+大阪事件	おおさかじけん		0	0	Osaka Incident; plot by Oi Kentaro and the Liberal Party to support a Korean uprising, 1885
+大阪会議	おおさかかいぎ		0	0	Osaka Conference; meeting held by the leaders of the Meiji Restoration in Osaka to discuss the formation of a representative assembly (January-February, 1875)
+大日孁貴	おおひるめのむち		0	0	Sun Goddess; Amaterasu Ōmikami
+大国主命	おおくにぬしのみこと		0	0	Okuninushi; deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine
+大国主神	おおくにぬしのかみ		0	0	Okuninushi; deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine
+大己貴神;大穴牟遅神;大汝神	おおなむちのかみ;おおあなむちのかみ=大己貴神,大穴牟遅神		0	0	Okuninushi; deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine
+大穴牟遅命	おおあなむちのみこと		0	0	Okuninushi; deity of magic and medicine later viewed as equivalent to Daikokuten and celebrated at Izumo Grand Shrine
+大棟	おおむね		0	0	top ridge of a roof; main ridge of a roof
+大年神;大歳神	おおとしのかみ		0	0	guardian deity of grain farming; guardian deity of the rice harvest
+座を立つ;座を起つ	ざをたつ	5	0	0	to leave one's seat
+圧迫面接	あっぱくめんせつ		0	0	stress interview
+貧村	ひんそん		0	0	poor village
+大学別曹	だいがくべっそう		0	0	Heian-period boarding school (for children of a specific noble clan) established near the former central university of Kyoto
+貧道	ひんどう		0	0	imperfect (Buddhist) training; imperfection in one's (Buddhist) training; incomplete training; poor training|I; me
+朧;朧ろ	おぼろ		0	1	hazy; dim; faint; vague|minced fish or meat that is seasoned and fried
+性善	せいぜん;しょうぜん		0	0	intrinsic goodness
+大目付	おおめつけ		0	0	(government) inspector-general (Edo period); upper superintendent officer
+大衆文芸	たいしゅうぶんげい		0	0	popular literature
+大鼾;大いびき	おおいびき		0	0	loud snore
+性交体位	せいこうたいい		0	0	sex position
+大髭;大鬚	おおひげ		0	0	long and abundant moustache
+大額	おおびたい		0	0	men's hairstyle with small sideburns and a wide forehead (Edo period)
+大鬚回り	おおひげまわり;オオヒゲマワリ		0	1	Volvox (genus of green algae)
+大人可愛い;大人かわいい	おとなかわいい	i	0	0	adult-cute; grown-up but girlish; fashion style of adult women characterized by makeup and clothing that subtly emphasizes cuteness
+Ｇ;ｇ	ジー		0	0	G; g|gram|(acceleration due to) gravity|giga-|gravitational constant
+押され気味;圧され気味	おされぎみ		0	0	being on the ropes; losing ground
+座り直す	すわりなおす	5	0	0	to reseat oneself; to correct one's posture
+大猿子	おおましこ;オオマシコ		0	1	Pallas's rosefinch (Carpodacus roseus)
+大化け	おおばけ		0	0	change; metamorphosis; transformation
+大噴火	だいふんか		0	0	major volcanic eruption; large-scale eruption; violent eruption; great eruption
+性的二形	せいてきにけい		0	0	sexual dimorphism
+大規模地震対策特別措置法	だいきぼじしんたいさくとくべつそちほう		0	0	Large-Scale Earthquake Countermeasures Law (1979)
+大震法	たいしんほう		0	0	Large-Scale Earthquake Countermeasures Law (1979)
+大糸掛貝	おおいとかけがい;オオイトカケガイ		0	1	precious wentletrap (Epitonium scalare)
+大蛇貝	おおへびがい;オオヘビガイ		0	1	scaly worm shell (Serpulorbis imbricatus)
+大雪加	おおせっか;オオセッカ		0	1	Japanese marsh warbler (Megalurus pryeri)
+圧雪	あっせつ		0	0	compacted snow
+霧雪	むせつ		0	0	snow grain
+大腸がん;大腸癌;大腸ガン	だいちょうがん=大腸がん,大腸癌;だいちょうガン=大腸ガン		0	0	colorectal cancer; large bowel cancer
+大気大循環	たいきだいじゅんかん		0	0	atmospheric general circulation
+大循環	だいじゅんかん		0	0	systemic circulation|general circulation (of the atmosphere)
+大陰唇	だいいんしん		0	0	labia majora
+性器的性格	せいきてきせいかく		0	0	genital character (in psychoanalysis)
+大陸哲学	たいりくてつがく		0	0	continental philosophy
+ＧＨＱ	ジーエッチキュー		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+性的嗜好	せいてきしこう		0	0	sexual preference; sexual predilection
+大殿;大臣	おとど		0	0	minister (of government); noble
+大殿筋;大臀筋	だいでんきん		0	0	gluteus maximus
+大腸内視鏡	だいちょうないしきょう		0	0	colonoscope; colonoscopy
+鎧櫃	よろいびつ		0	0	storage chest for a suit of armour and a helmet
+大盛況	だいせいきょう		0	0	great success; roaring business|busy; packed-out
+大手術	だいしゅじゅつ		0	0	major surgery; major operation
+大陸プレート	たいりくプレート		0	0	continental plate
+座を持つ	ざをもつ	5	0	0	to entertain one's guests; to keep a group entertained
+大宗教	だいしゅうきょう		0	0	major religion; great religion
+大州;大洲	たいしゅう		0	0	continent
+圧力抑制	あつりょくよくせい		0	0	pressure suppression (e.g. pool, container in a nuclear power plant)
+圧力抑制プール	あつりょくよくせいプール		0	0	pressure suppression pool (nuclear reactor)
+圧力抑制室	あつりょくよくせいしつ		0	0	suppression pool (nuclear reactor); pressure suppression chamber
+大水青	おおみずあお;オオミズアオ		0	1	emperor moth (Actias artemis); Japanese moon moth
+大人じみた	おとなじみた		0	0	precocious; unchildlike; early-blooming
+大人しやか	おとなしやか		0	0	gentle; quiet; demure; sober
+大震	たいしん		0	0	violent earthquake; severe earthquake
+大手銀行	おおてぎんこう		0	0	major bank; big bank
+大規模停電	だいきぼていでん		0	0	major power outage; massive blackout
+大垣	おおがき		0	0	roofed mud wall around a villa or temple
+貧乏旅行	びんぼうりょこう		0	0	budget travel; penniless travel; travelling on the cheap
+大会旗	たいかいはた		0	0	tournament flag
+性感染症	せいかんせんしょう		0	0	sexually transmitted disease; sexually transmitted infection; STD; STI
+大動脈炎症候群	だいどうみゃくえんしょうこうぐん		0	0	aortitis syndrome
+性機能障害	せいきのうしょうがい		0	0	sexual dysfunction
+大都市圏	だいとしけん		0	0	greater metropolitan area; megalopolis; conurbation
+大店法	だいてんほう		0	0	Large-scale Retail Stores Law
+大社造り	たいしゃづくり;おおやしろづくり		0	0	oldest architectural style for Shinto shrines (e.g. used at Izumo shrine)
+大服茶;大福茶	おおぶくちゃ;だいぶくちゃ;だいふくちゃ		0	0	tea prepared for the New Year with the first water of the year
+大服;大福	おおぶく;だいぶく;たいふく		0	0	swallowing a great amount of tea or medicine|tea prepared for the New Year with the first water of the year
+大饗	たいきょう;おおあえ		0	0	large banquet
+大動脈解離	だいどうみゃくかいり		0	0	aortic dissection
+大スター	だいスター		0	0	big star; superstar
+大漁旗	たいりょうばた;たいりょうき		0	0	fishermen's banner hoisted to indicate a rich haul; big-catch flag
+大軍艦鳥	おおぐんかんどり;オオグンカンドリ		0	1	great frigatebird (Fregata minor)
+大勝ち	おおがち;おおかち		0	0	great victory; big win; huge profit; killing
+大幅削減	おおはばさくげん		0	0	sharp reduction; drastic cut
+大谷石	おおやいし		0	0	Oya tuff stone
+大強風	だいきょうふう		0	0	strong gale
+大資本	だいしほん		0	0	large amount of capital; large-cap; big-cap
+大勝負	おおしょうぶ		0	0	do-or-die game; crucial contest
+大鱮	おおたなご;オオタナゴ		0	1	Acheilognathus macropterus (species of cyprinid)
+大恩人	だいおんじん		0	0	great benefactor; person to whom one is greatly indebted
+大陸プレート境界	たいりくプレートきょうかい		0	0	continental plate boundary
+Ｇクレフ	ジークレフ		0	0	G clef; treble clef
+大津波警報	おおつなみけいほう		0	0	major tsunami warning
+大学図書館	だいがくとしょかん		0	0	university library; college library
+大理石像	だいりせきぞう		0	0	marble statue
+大学講師	だいがくこうし		0	0	university lecturer; college lecturer
+大手柄	おおてがら		0	0	glorious achievement; distinguished service
+大言	たいげん;だいげん		0	0	big talk; braggadocio
+大親友	だいしんゆう		0	0	best friend; close friend
+大病院	だいびょういん		0	0	large hospital; major hospital
+大先輩	だいせんぱい		0	0	someone who is greatly one's senior; veteran
+大戸	おおど;おおと		0	0	main door at the front of a house|front shutters
+大百科	だいひゃっか		0	0	large encyclopedia
+座りだこ;座り胼胝	すわりだこ		0	0	calluses (on one's ankles, insteps, etc.) caused by sitting seiza
+貧歯類	ひんしるい		0	0	edentates (i.e. anteaters, sloths, armadillos)
+貧小	ひんしょう		0	0	petty; trivial; trifling; paltry
+大手行	おおてこう		0	0	major banks; leading banks
+大儀ながら	たいぎながら		0	0	sorry to trouble you, but ...
+大満足	だいまんぞく		0	0	completely satisfied; as pleased as can be
+貧困地域	ひんこんちいき		0	0	poor region; deprived area
+大小前	だいしょうまえ		0	0	upstage center (in a noh play)
+大臣柱	だいじんばしら		0	0	downstage left pillar (on a noh stage)
+大陸ヨーロッパ	たいりくヨーロッパ		0	0	continental Europe
+大壁	おおかべ		0	0	wall bearing no exposed pillars
+大量死	たいりょうし		0	0	large number of deaths; massive fatalities
+大藩	たいはん		0	0	large feudal domain; large fiefdom; powerful clan
+大学予科	だいがくよか		0	0	preparatory course for college
+大乱戦	だいらんせん		0	0	battle royal
+圧力をかける;圧力を掛ける	あつりょくをかける	1	0	0	to apply pressure (on); to bring pressure upon; to lean on
+大変残念	たいへんざんねん		0	0	deep regret; great disappointment
+霧虹	きりにじ		0	0	fog bow; fogbow; mistbow; white rainbow
+大辛	おおから;おおがら		0	0	very spicy
+大脳交連	だいのうこうれん		0	0	cerebral commissure
+大柄	おおへい		0	0	arrogance; haughtiness; insolence
+大学入試	だいがくにゅうし		0	0	university entrance examination
+大犬の陰嚢	おおいぬのふぐり;オオイヌノフグリ		0	1	Persian speedwell (Veronica persica); large field speedwell; bird's-eye speedwell; birdeye speedwell
+大犬陰嚢	おおいぬふぐり;オオイヌフグリ		0	1	Persian speedwell (Veronica persica); large field speedwell; bird's-eye speedwell; birdeye speedwell
+大問題	だいもんだい		0	0	big problem
+ＧＭ	ジーエム		0	0	general manager; GM|guided missile|genetically modified; GM
+大作家	だいさっか		0	0	great writer; major writer
+大火砕流	だいかさいりゅう		0	0	large pyroclastic flow
+大量発行	たいりょうはっこう		0	0	large-scale issue (e.g. of bonds); large circulation
+大屋根	おおやね		0	0	main roof; housetop
+大根	おおね		0	0	root; source; origin; basis
+大観衆	だいかんしゅう		0	0	crowd (e.g. of spectators); huge audience
+大甘	おおあま		0	0	lenient|overoptimistic
+欧州通常戦力制限条約	おうしゅうつうじょうせんりょくせいげんじょうやく		0	0	Treaty on Conventional Armed Forces in Europe; CFE
+欧州通常戦力	おうしゅうつうじょうせんりょく		0	0	Conventional Armed Forces in Europe; CFE
+大歓声	だいかんせい		0	0	loud shout; excited cheering
+Ｇ１０	ジーテン		0	0	Group of Ten; G-10
+座入り	ざいり		0	0	entering a tea room
+大空襲	だいくうしゅう		0	0	major air raid; blitz
+大騒動	おおそうどう;だいそうどう		0	0	great tumult; great strife; big loud bang; bustle
+太師;大師	たいし		0	0	Senior Grand Tutor (senior-most of the top three civil positions of the Zhou Dynasty)|Grand Minister; Chancellor of the Realm
+太保;大保	たいほう;たいほ		0	0	Grand Protector (lowest of the top three civil positions of the Zhou Dynasty)|Minister of the Right (official in Nara and Heian periods)
+大鵬	たいほう		0	0	dapeng (giant bird in Chinese mythology, similar to the roc or Garuda)
+大邦	たいほう		0	0	large country; great nation; major power; great power
+大惨事	だいさんじ		0	0	great disaster; horrible tragedy; catastrophe; catastrophic event
+大和蜆	やまとしじみ;ヤマトシジミ		0	1	Corbicula japonica (species of basket clam)
+性欲処理	せいよくしょり		0	0	taking care of one's sexual urges; sexual gratification
+大和小灰蝶;大和蜆蝶	やまとしじみ;ヤマトシジミ		0	1	pale grass blue (species of gossamer-winged butterfly, Pseudozizeeria maha)
+大和三山	やまとさんざん		0	0	Three Mountains of Yamato (Mt. Miminashi, Mt. Kagu, and Mt. Unebi)
+大腿骨骨幹部骨折	だいたいこつこっかんぶこっせつ		0	0	femoral diaphyseal fracture
+圧受容体反射	あつじゅようたいはんしゃ		0	0	baroreceptor reflex; baroreflex
+鎧板;よろい板	よろいいた		0	0	louver slat; louvre slat
+大のお気に入り	だいのおきにいり		0	0	most favorite thing
+大麦若葉	おおむぎわかば		0	0	green barley; barley grass
+大人の事情	おとなのじじょう		0	0	pretext for not revealing something (e.g. actual reason for one's failure, vested interest, etc.)
+大人は赤子の心を失わず	たいじんはせきしのこころをうしなわず		0	0	great human beings never lose the innocence of childhood; a virtuous ruler never loses the spirit of the common people
+大吟醸	だいぎんじょう		0	0	top-quality sake brewed from rice grains milled to 50% of weight or less
+性選択	せいせんたく		0	0	sexual selection
+大葉柳	おおばやなぎ;オオバヤナギ		0	1	Salix urbaniana (species of willow)
+大麻取締法	たいまとりしまりほう		0	0	Cannabis Control Law (1948)
+大入り満員;大入満員	おおいりまんいん		0	0	full to capacity; full to bursting; house full; sellout
+大気光学現象	たいきこうがくげんしょう		0	0	atmospheric optical phenomenon
+大気光	たいきこう		0	0	airglow; nightglow
+大気差	たいきさ		0	0	atmospheric refraction; astronomical refraction
+大気循環	たいきじゅんかん		0	0	atmospheric circulation
+大耳狐	おおみみぎつね;オオミミギツネ		0	1	bat-eared fox (Otocyon megalotis)
+貧困層	ひんこんそう		0	0	underclasses; poorest segment of the population; the poor
+大量絶滅	たいりょうぜつめつ		0	0	extinction event; mass extinction
+大気圏外	たいきけんがい		0	0	outside Earth's atmosphere; outer space; exoatmosphere; exo-atmosphere
+大脳縦裂	だいのうじゅうれつ		0	0	great longitudinal fissure; longitudinal cerebral fissure; longitudinal fissure; interhemispheric fissure
+大脳鎌	だいのうかま		0	0	falx cerebri; cerebral falx
+大道走	おおみちばしり;オオミチバシリ		0	1	greater roadrunner (Geococcyx californianus)
+大アルマジロ	おおアルマジロ;オオアルマジロ		0	1	giant armadillo (Priodontes maximus)
+榧味噌	かやみそ		0	0	dish of white miso mixed with roasted Japanese nutmeg powder, sugar and sesame seeds, etc.
+大手	おおで		0	0	full length of one's arm (from shoulder to fingertip)
+大足尖鼠	おおあしとがりねずみ;オオアシトガリネズミ		0	1	long-clawed shrew (Sorex unguiculatus)
+大婚	たいこん		0	0	imperial wedding
+性海	しょうかい		0	0	world of tathata; the pure and absolute truth of the tathata is as wide as the sea
+大聖	だいしょう		0	0	Buddha|high-ranked bodhisattva
+大恋愛	だいれんあい		0	0	great love; passionate affair
+愧死	きし		0	0	dying of shame; being so ashamed one wants to die
+大和文字	やまともじ		0	0	Japanese syllabary symbols; kana
+Ｇ検定	ジーけんてい		0	0	G-test
+大網	だいもう		0	0	greater omentum; caul
+大蝶鮫	おおちょうざめ;オオチョウザメ		0	1	beluga (species of sturgeon, Huso huso)
+大量殺害	たいりょうさつがい		0	0	mass-killing; mass-murder; bloodbath
+大舟鴨	おおふながも;オオフナガモ		0	1	Fuegian steamer duck (Tachyeres pteneres); Magellanic flightless steamer duck
+大腿動脈	だいたいどうみゃく		0	0	femoral artery
+大腿筋	だいたいきん		0	0	femoral muscle; thigh muscle
+大絶賛	だいぜっさん		0	0	rave reviews; extremely high praise
+大衆的	たいしゅうてき		0	0	popular (among the general public); populist; plebian; low-brow
+大陸的	たいりくてき		0	0	continental|calm; not worried with unimportant details
+大豆レシチン	だいずレシチン		0	0	soy lecithin
+大衆娯楽	たいしゅうごらく		0	0	popular entertainment; mass entertainment; public amusement
+圧力差	あつりょくさ		0	0	pressure difference; pressure differential
+ＧＣＯＭ	ジーコム		0	0	Global Change Observation Mission; GCOM
+大腰筋	だいようきん		0	0	psoas major muscle
+碧雲	へきうん		0	0	bluish cloud|azure sky; blue sky
+大西洋標準時	たいせいようひょうじゅんじ		0	0	Atlantic Standard Time; AST
+大トリ;大とり;大取;大取り	おおトリ=大トリ;おおとり=大とり,大取,大取り		0	0	key performer; last performer of the day
+大鍬形	おおくわがた;オオクワガタ		0	1	giant stag beetle (Dorcus hopei)
+鎧う	よろう	5	0	0	to put on armour (armor); to wear armour; to arm oneself|to wear; to cover
+大女郎蜘蛛	おおじょろうぐも;オオジョロウグモ		0	1	golden web spider (Nephila pilipes)
+欧州楢	おうしゅうなら;オウシュウナラ		0	1	English oak (Quercus robur); pedunculate oak; common oak; French oak
+大局将棋	たいきょくしょうぎ		0	0	Taikyoku shogi (variant of shogi)
+大阪人	おおさかじん		0	0	Osakan (person)
+大原女	おはらめ;おおはらめ		0	0	woman peddler in Kyoto from Ohara (typically with a bundle of sticks, etc. on her head)
+大ゴキブリ;大蜚蠊	おおゴキブリ=大ゴキブリ;おおごきぶり=大蜚蠊;オオゴキブリ		0	1	Panesthia spadica (species of cockroach)
+鎧土竜蜚蠊	よろいもぐらごきぶり;ヨロイモグラゴキブリ		0	1	giant burrowing cockroach (Macropanesthia rhinoceros)
+大曲がり;大曲り	おおまがり		0	0	big bend (esp. in a road)
+大正解	だいせいかい		0	0	bang on the money; spot on; right answer
+大賛成	だいさんせい		0	0	complete agreement
+大暴れ	おおあばれ		0	0	rampaging; raging violently; going berserk
+大型動物	おおがたどうぶつ		0	0	megafauna; large animal
+大不況	だいふきょう		0	0	major recession; serious (economic) depression|Great Depression
+大活躍	だいかつやく		0	0	being very active; being very useful; playing a very active part; making a spectacular showing
+貧困問題	びんこんもんだい		0	0	poverty problem; poverty issue
+大森	おおもり		0	0	large forest
+欧州安定メカニズム	おうしゅうあんていメカニズム		0	0	European Stability Mechanism; ESM
+大フラミンゴ	おおフラミンゴ;オオフラミンゴ		0	1	greater flamingo (Phoenicopterus roseus)
+大目大千鳥	おおめだいちどり;オオメダイチドリ		0	1	greater sand plover (Charadrius leschenaultii)
+大千鳥	おおちどり;オオチドリ		0	1	Oriental plover (Charadrius veredus); Oriental dotterel
+大鵟	おおのすり;オオノスリ		0	1	upland buzzard (Buteo hemilasius)
+大冬眠鼠	おおやまね;オオヤマネ		0	1	edible dormouse (Glis glis); fat dormouse
+大明槓	ダイミンカン		0	0	turning a concealed pung into an open kong by calling another player's discard
+大三元	だいさんげん		0	0	big three dragons; winning hand consisting of pungs or kongs of each of the three types of dragon tiles
+大面梟	おおめんふくろう;オオメンフクロウ		0	1	masked owl (Tyto novaehollandiae); Australian masked owl
+大赤啄木鳥	おおあかげら;オオアカゲラ		0	1	white-backed woodpecker (Dendrocopos leucotos)
+Ｇペン	ジーペン		0	0	G-pen
+大四喜	タースーシー;だいスーシー		0	0	big four winds; winning hand containing four kongs or pungs of winds
+大音量	だいおんりょう		0	0	very loud volume; megavolume
+霧深い	きりぶかい;きりふかい	i	0	0	misty; foggy
+性的いたずら;性的悪戯;性的イタズラ	せいてきいたずら=性的いたずら,性的悪戯;せいてきイタズラ=性的イタズラ		0	0	sexual abuse; molestation
+大守宮	おおやもり;オオヤモリ		0	1	tokay gecko (Gekko gecko)
+控えめに言う;控え目に言う;控えめにいう;控目に言う;ひかえ目に言う	ひかえめにいう	5	0	0	to speak with restraint; to understate; to downplay; to put it mildly
+大人しく	おとなしく		0	1	meekly; obediently; submissively; quietly
+大知;大智	たいち;だいち		0	0	supreme wisdom; sage
+大袋鼯鼠	おおふくろももんが;オオフクロモモンガ		0	1	yellow-bellied glider (Petaurus australis)
+性的魅力	せいてきみりょく		0	0	sex appeal
+貧乏臭い	びんぼうくさい	i	0	0	shabby; mean; sorry; dingy
+大演説	だいえんぜつ		0	0	harangue; fervent speech
+大隠	たいいん		0	0	enlightened hermit
+大家さん;大屋さん	おおやさん		0	0	landlord; landlady
+大の大人	だいのおとな		0	0	grown man; grown woman; grown-up person; sensible person
+大変形	だいへんけい		0	0	large deformation
+鎧鼬魚	よろいいたちうお;ヨロイイタチウオ		0	1	snubnose brotula; armoured cusk (Hoplobrotula armata)
+鎧鮫	よろいざめ;ヨロイザメ		0	1	kitefin shark (Dalatias licha); seal shark
+大西洋鱈	たいせいようたら;タイセイヨウダラ		0	1	Atlantic cod (Gadus morhua)
+大根焚き	だいこたき;だいこんだき		0	0	daikon-offering ceremony (Ryotokuji temple, Kyoto)
+大和んちゅ	やまとんちゅ;ヤマトンチュ		0	1	Japanese mainlander
+大上段に構える	だいじょうだんにかまえる	1	0	0	to hold a sword above one's head|to be haughty; to be arrogant
+大音響	だいおんきょう		0	0	loud sound; loud reverberation
+ＧＩ値	ジーアイち		0	0	glycemic index
+ＧＩカット	ジーアイカット		0	0	GI haircut; crew cut
+大阪石	おおさかせき		0	0	osakaite
+大隅石	おおすみせき		0	0	osumilite
+貧困女子	ひんこんじょし		0	0	women with low disposable incomes; poverty girls
+大環状	だいかんじょう		0	0	macrocyclic; large ring
+性的欲望	せいてきよくぼう		0	0	sexual desire; lust
+性労働者	せいろうどうしゃ		0	0	sex worker
+大太刀	おおだち;おおたち		0	0	extra-long sword
+性風俗店	せいふうぞくてん		0	0	brothel; sex establishment
+性技	せいぎ		0	0	sexual techniques
+大旆	たいはい		0	0	banner (imperial, shogun, etc.); standard
+ヨーロッパ鰻;欧羅巴鰻	ヨーロッパうなぎ;ヨーロッパウナギ		0	1	European eel (Anguilla anguilla)
+欧州唐檜	おうしゅうとうひ;オウシュウトウヒ		0	1	Norway spruce (Picea abies)
+大西洋鎌海豚	たいせいようかわいるか;タイセイヨウカマイルカ		0	1	Atlantic white-sided dolphin (Lagenorhynchus acutus)
+大西洋斑海豚	たいせいようまだらいるか;タイセイヨウマダライルカ		0	1	Atlantic spotted dolphin (Stenella frontalis)
+圧条	あつじょう		0	0	layering (e.g. in gardening)
+大金鶏菊	おおきんけいぎく;オオキンケイギク		0	1	tickseed (Coreopsis lanceolata); tickweed; sand coreopsis; lanceleaf tickseed
+大反魂草	おおはんごんそう;オオハンゴンソウ		0	1	cutleaf coneflower (Rudbeckia laciniata); greenhead coneflower
+大泡立草	おおあわだちそう;オオアワダチソウ		0	1	giant goldenrod (Solidago gigantea var. leiophylla); late goldenrod
+大和沼蝦	やまとぬまえび;ヤマトヌマエビ		0	1	Yamato shrimp (Caridina multidentata); Amano shrimp
+喧嘩をふっかける;喧嘩を吹っかける;喧嘩を吹っ掛ける	けんかをふっかける	1	0	0	to pick a fight
+喧嘩を買う;けんかを買う	けんかをかう	5	0	0	to get into a fight; to take up the gauntlet; to accept a challenge
+大看板	おおかんばん		0	0	billboard; large signboard|first-rate influential performer (theatre, film, etc.); leading star; draw; attraction
+大和真蜱	やまとまだに;ヤマトマダニ		0	1	Ixodes ovatus (species of tick)
+大家族主義	だいかぞくしゅぎ		0	0	big family principle; extended family policy
+大切にする	たいせつにする	s	0	0	to cherish; to treasure; to prize; to set a high value on|to take good care of; to look after
+めかし屋;粧し屋	めかしや		0	0	fashionable person; dandy; flashy dresser; fop
+大便所	だいべんじょ		0	0	toilet for feces
+大人ニキビ;大人にきび;大人面皰	おとなニキビ=大人ニキビ;おとなにきび=大人にきび,大人面皰		0	0	adult acne
+大倭;大日本	おおやまと		0	0	Japan|Yamato (former province located in present-day Nara Prefecture)
+大感謝	だいかんしゃ		0	0	big thanks; great gratitude
+大枚をはたく;大枚を叩く	たいまいをはたく	5	0	0	to spend a fortune; to pay a high price
+大引き	おおびき		0	0	sleeper; lumber girder
+大食家	たいしょくか		0	0	big eater; trencherman; glutton
+大切な人	たいせつなひと		0	0	special someone; special person; precious one; significant other
+性格分析	せいかくぶんせき		0	0	character analysis; personality assessment
+性格判別	せいかくはんべつ		0	0	personality assessment
+性格判断	せいかくはんだん		0	0	character assessment; personality analysis
+大辞泉	だいじせん		0	0	Daijisen (Japanese dictionary published by Shogakukan)
+座部	ざぶ		0	0	seat (of chair, bench, etc.); seat base
+大声で叫ぶ	おおごえでさけぶ	5	0	0	to yell out loud; to shout loudly; to cry aloud; to scream loudly
+大手企業	おおてきぎょう		3	0	big corporation; major firm; leading company
+大気圏内	たいきけんない		0	0	within Earth's atmosphere; inner space
+大気圏内核実験	たいきけんないかくじっけん		0	0	atmospheric nuclear test
+Ｇｏｏｇｌｅ力;グーグル力	グーグルりょく		0	0	Google-fu; search engine skills
+大念仏	だいねんぶつ		0	0	loudly reciting Amithaba's name
+大教室	だいきょうしつ		0	0	lecture hall; lecture theatre; auditorium
+大韓帝国	だいかんていこく		0	0	Korean Empire (1897-1910)
+大韓民国	テハンミングク		0	1	Republic of Korea
+欧州遠征	おうしゅうえんせい		0	0	European campaign (esp. soccer)
+坐作進退;座作進退	ざさしんたい		0	0	deportment; behavior; carriage
+大陸命	たいりくめい		0	0	imperial army order
+大陸指	たいりくし		0	0	imperial army order (detailed)
+大海令	だいかいれい		0	0	imperial navy order
+大海指	たいかいし		0	0	imperial navy order (detailed)
+性豪	せいごう		0	0	sexual prodigy; stud; Don Juan
+大本営発表	だいほんえいはっぴょう		0	0	imperial headquarters announcement
+大丈夫	だいじょうふ		0	0	great man; fine figure of a man
+大評判	だいひょうばん		0	0	great popularity; sensation; good reputation
+大鈴	おおすず		0	0	large bell (at a shrine)
+性的差別	せいてきさべつ		0	0	sexual discrimination; sexism
+ＧＭＯ	ジーエムオー		0	0	genetically modified organism; GMO
+大海馬	おおうみうま;オオウミウマ		0	1	great seahorse (Hippocampus kelloggi); Kellogg's seahorse; offshore seahorse
+大殿	おおとの		0	0	current master; father of one's current master|minister (of government); noble
+大風	おおふう		0	0	arrogant; haughty|calm; placid
+大口顧客	おおくちこきゃく;おおぐちこきゃく		0	0	major customer; large customer
+大妖	たいよう		0	0	great demon; ghostly giant
+大恥をかく;大恥を掻く	おおはじをかく	5	0	0	to feel really ashamed; to feel extremely embarrassed; to feel humiliated; to have egg on one's face
+大恥	おおはじ		0	0	humiliation; shame; loss of face
+大阪都構想	おおさかとこうそう		0	0	Osaka Metropolis plan
+性のいい	しょうのいい	i	0	0	of good quality
+大手紙	おおてし		0	0	major newspapers
+大チョンボ;大ちょんぼ	だいチョンボ=大チョンボ;だいちょんぼ=大ちょんぼ		0	0	big goof; serious mistake
+姦しい;囂しい;喧しい	かしましい=姦しい,囂しい;かしがましい=囂しい;かまびすしい=囂しい,喧しい	i	0	1	noisy; boisterous
+大根餅	だいこんもち		0	0	turnip cake (dim sum dish); radish cake
+大正月	おおしょうがつ		0	0	first seven days of the year
+鎧窓	よろいまど		0	0	louvered window
+大日本帝国海軍;大日本帝國海軍	だいにっぽんていこくかいぐん		0	0	Imperial Japanese Navy (1872-1945)
+大学院大学	だいがくいんだいがく		0	0	graduate university; university concentrating on graduate-level education and advanced research; research university
+圧縮成型	あっしゅくせいけい		0	0	compression molding; compacting
+大陸地殻	たいりくちかく		0	0	continental crust
+榧蘭	かやらん;カヤラン		0	1	Thrixspermum japonicum (species of orchid)
+大鷺草	だいさぎそう;ダイサギソウ		0	0	Habenaria dentata (species of bog orchid)
+ヨーロッパ一位;欧羅巴一位	ヨーロッパいちい;ヨーロッパイチイ		0	1	yew (Taxus baccata); English yew; European yew
+大文字草	だいもんじそう;ダイモンジソウ		0	0	Saxifraga fortunei var. alpina (species of rockfoil flower)
+大字報	だいじほう		0	0	big-character poster (in China); large print wall newspaper
+大ゲイマ;大桂馬	おおゲイマ=大ゲイマ;おおげいま=大桂馬		0	0	ogeima (in go); large knight's move
+大葉蛇の鬚	おおばじゃのひげ;オオバジャノヒゲ		0	1	Ophiopogon planiscapus (flowering plant in the Asparagaceae family)
+大得意	だいとくい		0	0	excellent; very good; exultant; elated
+性的マイノリティー	せいてきマイノリティー		0	0	sexual minority
+大領	だいりょう;たいりょう		0	0	director of a district (ritsuryo system)
+大宰帥	おおみこともちのかみ;だざいのそつ;だざいのそち		0	0	director of the dazaifu (ritsuryo system)
+大博打;大博奕	おおばくち		0	0	risky speculation; big gamble; large bet
+性的奴隷	せいてきどれい		0	0	sex slave; sexual slavery
+性奴隷	せいどれい		0	0	sex slave; sexual slavery
+大釜	おおがま		0	0	cauldron
+斧槍	ふそう		0	0	halberd
+座位	ざい		0	0	sitting position
+大樽	おおだる		0	0	hogshead; puncheon; foudre
+性戯	せいぎ		0	0	sex act; sexual play
+大絶滅	たいぜつめつ		0	0	mass extinction; extinction event
+性経験	せいけいけん		0	0	sexual experience
+大輔	だゆう		0	0	vice-minister (Meiji period); undersecretary
+大臣政務官	だいじんせいむかん		0	0	parliamentary secretary
+大怪獣	だいかいじゅう		0	0	large monster (Japanese film genre)
+大衆向け	たいしゅうむけ		0	0	down-market; popular; mass-market
+大惑星	だいわくせい		0	0	giant planet; Jovian planet
+性愛文学	せいあいぶんがく		0	0	erotic literature
+大斎	たいさい		0	0	Great Lent; Great Fast
+大ファン	だいファン		0	0	big fan (of something or someone); great fan
+大本;大もと	おおもと		1	0	root; origin; source; cause|Ōmoto (religion)
+大冠	だいかんむり		0	0	kanji "big" radical at top
+大衆主義	たいしゅうしゅぎ		0	0	populism
+大袿	おおうちき		0	0	long-sleeved kimono (Heian period)
+大統領令	だいとうりょうれい		0	0	presidential decree; executive order
+大ボラ吹き;大法螺吹き;大ぼら吹き;大ぼらふき;大ボラふき;大法螺ふき	おおボラふき=大ボラ吹き,大ボラふき;おおぼらふき=大法螺吹き,大ぼら吹き,大ぼらふき,大法螺ふき		0	0	braggart; big talker; bigmouth
+大叫喚地獄	だいきょうかんじごく		0	0	Mahāraurava; The Hell of Great Wailing; The Great Screaming Hell; the fifth of eight hot hells in Buddhism
+ＧＫ	ジーケー		0	0	goalkeeper|goal kick|joint party (e.g. by students from several colleges)
+大陸塊	たいりくかい		0	0	continental block; continental landmass; craton
+大紫羅欄花	おおあらせいとう;オオアラセイトウ		0	1	Chinese violet cress (Orychophragmus violaceus)
+大陸間弾道弾	たいりくかんだんどうだん		0	0	intercontinental ballistic missile; ICBM
+Ｇ７	ジーセブン;ジー・セブン		0	0	Group of Seven; G7
+貧乏削り;びんぼう削り	びんぼうけずり		0	0	pencil sharpened at both ends; sharpening a pencil at both ends
+大コケ	おおコケ		0	0	flop (e.g. movie); total failure; box office bomb
+性懲りもない;性懲りも無い	しょうこりもない	i	0	0	incorrigible; dogged
+大動脈弁	だいどうみゃくべん		0	0	aortic valve
+大動脈瘤	だいどうみゃくりゅう		0	0	aortic aneurysm
+大実椰子	おおみやし;オオミヤシ		0	1	sea coconut (Lodoicea maldivica); coco de mer; double coconut
+大事;大ごと	おおごと		0	0	serious matter; major incident; matter of grave concern; crisis
+欧文脈	おうぶんみゃく		0	0	Japanese containing expressions literally translated from European languages
+大を成す	だいをなす	5	0	0	to achieve greatness; to achieve success
+大正海老	たいしょうえび;タイショウエビ		0	1	Chinese white shrimp (Fenneropenaeus chinensis); oriental shrimp; fleshy prawn
+大正天皇	たいしょうてんのう		0	0	Emperor Taishō (1879-1926, reigned 1912-1926); Emperor Yoshihito
+大かがり火;大篝火	おおかがりび		0	0	bonfire
+弧状列島	こじょうれっとう		0	0	island arc; crescent-shaped archipelago
+大道具方	おおどうぐかた		0	0	stagehand; sceneshifter
+大型類人猿	おおがたるいじんえん		0	0	great ape
+大悪人	だいあくにん		0	0	scum of the earth; monster; fiend
+大罪人	だいざいにん		0	0	scum of the earth; monster; fiend
+大業	たいぎょう		0	0	great deed; great enterprise; great work; massive undertaking
+大はしゃぎ;大燥ぎ	おおはしゃぎ		0	0	high spirits; gleeful mood
+大泣き	おおなき		0	0	crying hard; crying one's eyes out; loud crying; wailing
+貧は世界の福の神	ひんはせかいのふくのかみ		0	0	poverty is the greatest motivator; poverty is the mother of invention
+大泥棒;大どろぼう	おおどろぼう		0	0	master thief; notorious robber
+御根葉;大根葉	おねば		0	0	daikon, etc. trimmings, usu. added to rice
+大曼荼羅	だいまんだら		0	0	great mandala (in Shingon); mandala with an image of each deity
+貧乏人の子だくさん;貧乏人の子沢山	びんぼうにんのこだくさん		0	0	children are a poor man's riches
+貧乏子だくさん;貧乏子沢山	びんぼうこだくさん		0	0	children are a poor man's riches
+大人じみる;大人染みる	おとなじみる	1	0	0	to grow up; to become adult; to start behaving like an adult
+大毘盧遮那経	だいびるしゃなきょう		0	0	Mahavairocana Sutra; Mahavairocana Tantra
+喧嘩っ早い;ケンカっ早い;喧嘩っぱやい	けんかっぱやい=喧嘩っ早い,喧嘩っぱやい;ケンカっぱやい=ケンカっ早い	i	0	0	quarrelsome; easy to anger; quick to lose temper
+大矢;大箭	おおや		0	0	long arrow; person who can fire a long arrow
+大土蜘蛛	おおつちぐも;オオツチグモ		0	1	tarantula (any spider of family Theraphosidae)
+圧着肉	あっちゃきにく		0	0	restructured meat; restructured steak
+斧	よき		0	0	hatchet
+大隅	おおすみ		0	0	Ōsumi (former province located in the east of present-day Kagoshima Prefecture, including the Amami Islands)
+大株主	おおかぶぬし		0	0	major stockholder; large shareholder
+性別適合手術	せいべつてきごうしゅじゅつ		0	0	sex reassignment surgery; sex change surgery; SRS
+大天狗	だいてんぐ;おおてんぐ		0	0	large tengu; powerful tengu|big braggart; blowhard
+性学	せいがく		0	0	sexology
+貧乏舌	びんぼうじた;びんぼうした		0	0	being unable to discern good food from bad; poor person's taste (in food); unsophisticated palate
+性被害	せいひがい		0	0	sexual victimization
+性虐待	せいぎゃくたい		0	0	sexual abuse
+ＧＩＦアニメーション	ジフアニメーション		0	0	animated GIF; GIF animation
+ＧＩＦアニメ	ジフアニメ		0	0	animated GIF; GIF animation
+ＧＩＦ	ジフ;ギフ		0	0	GIF; graphics interchange format
+大だこ;大ダコ;大蛸	おおだこ=大だこ,大蛸;おおダコ=大ダコ;オオダコ		0	0	giant Pacific octopus (Enteroctopus dofleini); North Pacific giant octopus
+座左の銘	ざさのめい		0	0	favourite motto; pet saying
+性獣	せいじゅう		0	0	sex maniac; sex fiend
+大のほう;大の方	だいのほう		0	0	feces; excrement; number two
+圧縮ファイル	あっしゅくファイル		0	0	compressed file
+大脳脚	だいのうきゃく		0	0	cerebral peduncle
+ＧＪ	ジージェイ		0	0	good job
+大太鼓;鼉太鼓	だだいこ		0	0	dadaiko drum; large drum used for outdoor bugaku and gagaku performances
+大ご馳走;大ごちそう;大御馳走	おおごちそう;だいごちそう		0	0	large feast; big meal
+霧化	むか		0	0	atomization
+大外	おおそと		0	0	far out wide (horse racing); far outside
+大学ノート	だいがくノート		0	0	large notebook (usu. used for taking lecture notes)
+大ナマズ;大鯰	だいナマズ=大ナマズ;だいなまず=大鯰		0	0	giant catfish (mythological being thought to cause earthquakes)
+座板	ざいた		0	0	seat (horizontal part of a chair)|floorboard
+大改正	だいかいせい		0	0	far-reaching amendment; significant revision
+座下	ざか		0	0	nearby (one's seat); (by) one's side|Dear (Mr./Mrs.)
+座り湯	すわりゆ		0	0	bath with (compartmentalized) ledges for sitting
+斧琴菊	よきこときく		0	0	dyeing pattern with a yoki, koto bridge and a chrysanthemum
+大事にする	だいじにする	s	0	0	to take good care of; to treasure; to value; to hold dear
+喧嘩が強い;ケンカが強い;けんかが強い	けんかがつよい=喧嘩が強い,けんかが強い;ケンカがつよい=ケンカが強い	i	0	0	good at fighting; usually wins a fight
+性転換症	せいてんかんしょう		0	0	transsexualism
+性別違和	せいべついわ		0	0	gender dysphoria
+性同一性	せいどういつせい		0	0	gender identity
+性自認	せいじにん		0	0	gender identity
+欧米化	おうべいか		0	0	westernization
+大赤字	おおあかじ		0	0	being greatly in the red; taking a big loss; heavy deficit
+大峰石;大峯石	おおみねせき		0	0	ominelite
+大収納	だいしゅうのう		0	0	large storage space
+大唐米	たいとうまい;たいとうごめ		0	0	Champa rice
+大反響	だいはんきょう		0	0	big splash; big response; major repercussions
+性依存	せいいぞん		0	0	sexual addiction; sex addiction
+性的暴行	せいてきぼうこう		0	0	rape; sexual assault
+大	たい		0	0	nth year in the Taishō era (1912.7.30-1926.12.25)
+大人の対応	おとなのたいおう		0	0	handling things like an adult; behaving like a mature grown-up
+大げさにする	おおげさにする	s	0	0	to exaggerate
+大辞典	だいじてん		0	0	large dictionary; comprehensive dictionary; unabridged dictionary
+大張り切り;大はりきり;大張りきり	おおはりきり		0	0	great enthusiasm; high excitement
+圧電素子	あつでんそし		0	0	piezoelectric element; piezoelectric transducer; piezoelectric device
+欧文タイプライター	おうぶんタイプライター		0	0	Western typewriter; typewriter using Roman letters
+大議論	だいぎろん		0	0	great debate; great controversy
+大先生	だいせんせい		0	0	great teacher; great master; great author; great doctor
+性倒錯	せいとうさく		0	0	paraphilia; sexual deviancy
+欧文間隔	おうぶんかんかく		0	0	half-width space
+大作映画	たいさくえいが		0	0	epic film; big-budget movie
+座敷遊び	ざしきあそび		0	0	(private) geisha entertainment; being entertained by one or more geisha (in a tea house or traditional Japanese restaurant)
+大学デビュー	だいがくデビュー		0	0	attempting to change one's image when one starts university
+性的搾取	せいてきさくしゅ		0	0	sexual exploitation
+大人になる	おとなになる	5	3	0	to grow up; to become an adult
+大きくなる	おおきくなる	5	3	0	to grow up; to become an adult|to become big; to grow in size
+大軍	おおいくさ		0	0	great war; great battle
+座布団一枚;座布団１枚	ざぶとんいちまい		0	0	that was a good one!; what a stinger!; one zabuton
+性玩具	せいがんぐ		0	0	sex toy
+貧困率	ひんこんりつ		0	0	poverty rate
+大人用	おとなよう		0	0	for use by adults; for adults
+大運動会	だいうんどうかい		0	0	big athletic meet (esp. at school); sports day; field day
+欧州赤松	おうしゅうあかまつ;オウシュウアカマツ		0	0	Scots pine (Pinus sylvestris)
+性格が悪い	せいかくがわるい	i	0	0	nasty; mean; heartless; inconsiderate
+性格悪い	せいかくわるい	i	0	0	nasty; mean; heartless; inconsiderate
+性被害者	せいひがいしゃ		0	0	sexual abuse victim
+性的嫌がらせ	せいてきいやがらせ		0	0	sexual harassment
+ＧＰＴ	ジーピーティー		0	0	glutamic-pyruvic transaminase; GPT
+ＧＤＰＲ	ジーディーピーアール		0	0	General Data Protection Regulation (of the EU); GDPR
+大方針	だいほうしん		0	0	broad policy; overriding principle
+大ホール	だいホール		0	0	large hall
+貧者の一灯;貧者一灯	ひんじゃのいっとう		0	0	one's mite; widow's mite; one lantern from a poor man (i.e. no-one can give more than the only thing they have)
+控え壁;控壁	ひかえかべ		0	0	buttress
+大豆ミート	だいずミート		0	0	soy meat
+大豆肉	だいずにく		0	0	soy meat
+ＧｅＶ	ジェブ;ゲブ		0	0	giga electron volt
+大流行り	おおはやり		0	0	big craze; boom; popular trend; huge popularity|widespread contagion; large outbreak
+大口を開ける	おおぐちをあける	1	0	0	to gape; to open one's mouth wide
+控制	こうせい		0	0	restraint; containment
+大炊寮	おおいりょう;おおいづかさ		0	0	Bureau of the Imperial Palace Kitchens (under the ritsuryo system)
+性的自由	せいてきじゆう		0	0	sexual freedom
+性表現	せいひょうげん		0	0	sexual expression; expression of sexuality|gender expression (role)
+大耳	おおみみ		0	0	big ears
+大清帝国	だいしんていこく		0	0	Great Qing Empire (China, 1644-1912); Qing dynasty
+大隊長	だいたいちょう		0	0	battalion commander
+大祥忌	だいしょうき;たいしょうき		0	0	second anniversary of a person's death
+大祥	だいしょう		0	0	second anniversary of a person's death
+大統領府	だいとうりょうふ		0	0	Executive Office of the President (USA, etc.)
+大害	たいがい;だいがい		0	0	heavy damage; great harm
+貧乏パーマ	びんぼうパーマ		0	0	curly hairstyle created by braiding (rather than perming)
+貧困国	ひんこんこく		0	0	poor country; third world country; impoverished nation
+大悲観音	だいひかんのん		0	0	Kannon of Great Mercy (alt. name for Avalokiteshvara); Greatly Compassionate Kannon; Daihi Kannon
+性相近し、習い相遠し;性相近し習い相遠し	せいあいちかしならいあいとおし		0	0	by human nature we are close, through practice we grow apart; by nature, near together; by practice far apart
+大徳は小怨を滅す	だいとくはしょうえんをめっす		0	0	great virtues extinguish small grudges
+大義親を滅す	たいぎしんをめっす;たいぎおやをほろぼす		0	0	to sacrifice family for a greater cause
+大芝居	おおしばい		0	0	large-scale play; play with an A-list cast|big act; big charade; false display|theatre with a government licence (Edo period)
+大覚	だいかく;だいがく		0	0	great awakening; great enlightening|greatly awakened person|understanding; comprehension
+大山	おおやま		0	0	big gamble; big plunge|big mountain
+貧僧の重ね斎	ひんそうのかさねどき		0	0	good luck does not last; a poor priest's two memorial services (being so close in time the priest can only eat at one of them)
+大和叺;大和梭子魚;大和魳;大和梭魚	やまとかます;ヤマトカマス		0	1	Japanese barracuda (Sphyraena japonica)
+大食上戸餅食らい	たいしょくじょうごもちくらい		0	0	eating a lot, drinking a lot, and on top of that, eating mochi
+霧社事件	むしゃじけん		0	0	Musha Incident (Taiwan, 1930); Wushe Uprising
+大分	おおいた		0	0	Ōita (city, prefecture)
+大津	おおつ		0	0	Ōtsu (city in Shiga)
+大ロット	だいロット		0	0	large lot (manufacture); big lot
+大覚醒	だいかくせい		0	0	Great Awakening (18th century American Christian revival movement)
+大大;大々	だいだい		0	0	very big; very large|taking up a lot of space
+大二	だいに		0	0	daini (type of playing cards)
+大転子	だいてんし		0	0	greater trochanter; trochanter major
+大ピンチ	だいピンチ		0	0	(in) dire straits; (in a) serious bind; (in a) big pinch
+大合唱	だいがっしょう		0	0	large chorus
+大津絵	おおつえ		0	0	Otsu-e; Edo-period folk art genre of painting originating in Ōtsu
+大サービス	だいサービス		0	0	big treat; great offer
+大陸横断	たいりくおうだん		0	0	transcontinental
+大爆発	だいばくはつ		0	0	large explosion
+控股	こうこ		0	0	holdings; holding company
+大腸菌群数	だいちょうきんぐんすう		0	0	coliform (bacteria) count; total coliform
+ＧｏＴｏトラベル	ゴートゥートラベル;ゴーツートラベル		0	0	Go To Travel (government subsidy encouraging domestic travel during the COVID-19 pandemic)
+大貴族	だいきぞく		0	0	leading aristocrat; great house; grand seigneur; boyar
+大量注文	たいりょうちゅうもん		0	0	large order; bulk order
+大日本	だいにっぽん;だいにほん		0	0	Great Japan
+欧	おう		0	0	Europe
+大場	おおば		0	0	wide place|starting field containing any of the January, March or August 20-point cards
+ＧｏＴｏイート	ゴートゥーイート;ゴーツーイート		0	0	Go To Eat (government scheme encouraging people to eat out during the COVID-19 pandemic)
+大法	だいほう		0	0	great teachings (of the Buddha)|teachings of the Mahayana|most important ritual (in esoteric Buddhism)
+大坊主	おおぼうず;だいぼうず		0	0	large monk|large, bald man; big baldy|large, bald-headed monster
+座敷芸	ざしきげい		0	0	performance at a drinking party; party trick
+大パニック	だいパニック		0	0	(state of) utter panic; great panic
+大舞台	おおぶたい;だいぶたい		0	0	large stage; grand stage|the big stage; grand setting
+大荷物	おおにもつ		0	0	large amount of baggage; bulky baggage; cargo
+大規模半壊	だいきぼはんかい		0	0	partial building damage comprising 50-70% of the surface area
+大型店	おおがたてん		0	0	large store; large-scale store
+性処理	せいしょり		0	0	sexual relief; masturbation
+大鎧	おおよろい		0	0	box-shaped heavy armour, esp. used on horseback; ō-yoroi
+ＧｏＴｏ	ゴートゥー;ゴーツー		0	0	Go To Travel (government subsidy encouraging domestic travel during the COVID-19 pandemic)
+大好評	だいこうひょう		3	0	very highly commended; highly lauded; very well-received; very popular
+大袋	おおぶくろ		0	0	large bag
+性格俳優	せいかくはいゆう		0	0	character actor; character actress
+大リーガー	だいリーガー		0	0	major-leaguer; member of a major-league team
+大作戦	だいさくせん		0	0	large-scale operation; large-scale campaign; major mission
+大円団	だいえんだん		0	0	denouement; ending; conclusion; (grand) finale
+大正ロマン;大正浪漫	たいしょうロマン=大正ロマン;たいしょうろまん=大正浪漫		0	0	Taishō romanticism (style of art, architecture, etc.)
+大局観	たいきょくかん		0	0	broad view; big picture; wide perspective
+大貨	だいか		0	0	large truck
+性職者	せいしょくしゃ		0	0	sex worker
+大判焼き;大判焼	おおばんやき		0	0	ōban-yaki; thick pancake containing bean jam, served hot
+大集合	だいしゅうごう		3	0	great gathering
+性解放	せいかいほう		0	0	sexual liberation; emancipation from gender restrictions
+大逆転	だいぎゃくてん		0	0	dramatic turn-around; major reversal; great comeback; game changer

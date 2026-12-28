@@ -1,0 +1,3033 @@
+唆る	そそる	5	0	1	to excite; to incite; to stimulate; to arouse
+将又	はたまた		0	1	or
+ほとんどの人;殆どの人	ほとんどのひと		0	0	almost everyone
+縁;所縁	ゆかり;しょえん=所縁		0	1	connection (to a person, place, etc.); relation; affinity
+	ゆさゆさ		0	0	swaying (with large slow movements); shaking
+	ゆっくり		5	0	slowly; unhurriedly; without haste; leisurely|easily (e.g. in time); well; sufficiently; amply|well (e.g. sleep); comfortably
+	ゆとり		5	0	elbowroom; leeway; room; reserve
+揺ら揺ら	ゆらゆら;ユラユラ		5	1	swaying; swinging; rocking; shaking
+緩緩;緩々	ゆるゆる		0	1	very loose; slowly; leisurely
+＆;ａｎｄ;ＡＮＤ	アンド		3	1	and|AND (boolean operator)
+	ジュピター;ユピテル		0	0	Jupiter (Roman god)|Jupiter (planet)|Jupiter Symphony; Symphony No. 41 by Mozart
+	ユー		3	0	you
+	ユーカラ;ユカラ		3	0	yukar (Ainu oral saga)
+	ユーカリ		3	0	eucalyptus
+	ユーゲニズム		0	0	yugenism; expression of yūgen (in art)
+ユーコン准州	ユーコンじゅんしゅう		0	0	Yukon Territory
+	ユーゴ		3	0	Yugoslavia
+	ユーゴスラビア;ユーゴスラヴィア;ユーゴースラヴィア;ユーゴースラビア		3	0	Yugoslavia
+	ユーサネイジア		0	0	euthanasia
+	ユーザー;ユーザ		3	0	user
+	ユーザーインターフェイス;ユーザーインターフェース;ユーザインタフェース;ユーザー・インターフェイス;ユーザー・インターフェース;ユーザ・インタフェース		0	0	user interface
+	ユーザーズ		0	0	users
+	ユーザーフレンドリー		0	0	user-friendly
+	ユーザンス		0	0	usance
+	ユーザンスビル;ユーザンス・ビル		0	0	usance bill
+	ユース		3	0	youth|use
+	ユースホステル;ユース・ホステル		3	0	youth hostel
+	ユースマーケット;ユース・マーケット		0	0	youth market
+	ユーズドカー;ユーズド・カー		0	0	used car
+Ｕターン	ユーターン		0	0	U-turn|returning home (after a vacation)|returning to one's (rural) hometown (after having lived in a big city)
+	ユータナジー;ユータナージー		0	0	euthanasia
+	ユーティリティー;ユーティリティ;ユティリティー		0	0	utility|room with sink, washing machine, etc. in a house or apartment
+	ユーティリティープログラム;ユーティリティー・プログラム		0	0	utility program; utility programme
+	ユーティリティールーム;ユーティリティー・ルーム		0	0	utility room (with sink, washing machine, etc. in a house or apartment)
+	ユートピア;ユウトピア		3	0	utopia
+ＵＦＯ	ユーフォー;ユーエフオー;ユーフオー;ユー・エフ・オー		0	0	unidentified flying object; UFO
+	ユーフォロジー		0	0	ufology
+	ユーフュミズム		0	0	euphemism
+Ｕボート	ユーボート		0	0	U-boat; submarine
+	ユーモア;ヒューマー		5	0	humor; humour
+	ユーモラス		3	0	humorous
+	ユーモリスト		0	0	humorist
+	ユーモレスク;ユモレスク		0	0	humoresque
+	ユーラトム		0	0	European Atomic Energy Community; EURATOM
+	ユーレカ;ユリイカ		3	0	eureka
+	ユーロ		3	0	Euro-|euro (the currency)
+	ユーロカレンシー		0	0	Eurocurrency
+	ユーロクラート;ユーロクラット		0	0	Eurocrat
+	ユーロコミュニズム		0	0	Eurocommunism
+	ユーロソーシャリズム		0	0	Eurosocialism
+	ユーロダラー		0	0	Eurodollar
+	ユーロバンク		0	0	Eurobank (bank that accepts deposits and makes loans in foreign currencies)
+	ユーロビジョン		0	0	Eurovision
+	ユウロピウム;ユーロピウム		0	0	europium (Eu)
+	ユーロマネー;ユーロ・マネー		0	0	Eurocurrency
+	ユタ		3	0	Utah
+猶太	ユダヤ		3	1	Judea (southern Palestine)|Jews
+ユダヤ教会堂	ユダヤきょうかいどう		0	0	synagogue
+ユダヤ人	ユダヤじん		0	0	Jew; Jewish person
+	ユナイテッド		3	0	united
+	ユニーク;ユーニーク		3	0	unique; individual; original; unusual
+	ユニオン		3	0	union
+	ユニオンジャック;ユニオン・ジャック		0	0	Union Jack
+	ユニコーン		0	0	unicorn
+	ユニセックス		0	0	unisex
+ＵＮＩＣＥＦ	ユニセフ		3	0	United Nations Children's Fund (formerly Children's Emergency Fund); UNICEF
+	ユニゾン		0	0	unison
+	ユニタード		0	0	unitard
+	ユニックス		0	0	Unix
+	ユニット		3	0	unit|(musical) group; band
+	ユニットキッチン;ユニット・キッチン		0	0	small prefabricated kitchen in an apartment
+	ユニットコントロール;ユニット・コントロール		0	0	unit control
+	ユニットシステム;ユニット・システム		0	0	unit system
+	ユニットストックコントロール		0	0	unit stock control
+	ユニットドレス;ユニット・ドレス		0	0	unit dress
+	ユニットプライシング;ユニット・プライシング		0	0	unit pricing
+	ユニットロード;ユニット・ロード		0	0	unit load
+ユニット分離キャラクタ	ユニットぶんりキャラクタ		0	0	unit separator; US
+	ユニバーサル		3	0	universal
+	ユニバーサルスペース;ユニバーサル・スペース		0	0	universal space
+	ユニバーサルタイム;ユニバーサル・タイム		0	0	universal time
+	ユニバーシアード		3	0	Universiade; international multi-sport event for university athletes
+	ユニバーシティー		0	0	university
+	ユニバース		3	0	universe
+	ユニファイ		0	0	unify
+	ユニファイア		0	0	unifier
+	ユニフィケーション		0	0	unification
+	ユニフォーミティー		0	0	uniformity
+	ユニフォーム;ユニホーム		3	0	uniform
+	ユマニスム		0	0	humanism
+	ユリア		3	0	urea; carbamide
+葦;蘆;葭;芦	あし;よし;アシ;ヨシ		1	1	common reed (Phragmites australis)
+葦笛;蘆笛;芦笛;笳	あしぶえ;よしぶえ=葦笛,蘆笛,芦笛;ろてき=蘆笛,芦笛		0	0	reed pipe; reed flute
+芦毛;葦毛;あし毛;蘆毛	あしげ		0	0	dapple-grey (gray) (horse coat colour)
+委ねる	ゆだねる	1	5	0	to entrust (a matter) to; to leave to|to abandon oneself to (e.g. pleasure); to yield to (e.g. anger); to devote oneself to
+遺骸	いがい;ゆいがい		0	0	remains; corpse; body
+遺言	ゆいごん;いごん;いげん		6	0	will; testament; last request
+遺言書	ゆいごんしょ;いごんしょ		0	0	will; testament
+遺言状	ゆいごんじょう		0	0	will; testament
+遺告	ゆいごう		0	0	will; testament
+迂曲;紆曲	うきょく		0	0	meandering; winding
+円;圓	えん		7	0	yen (Japanese monetary unit)|circle
+円か	まどか		0	0	round|tranquil; contentedly at ease
+円やか	まろやか		0	1	round; circular; spherical|mellow (flavour, voice, etc.); mild; smooth
+円グラフ	えんグラフ		0	0	pie graph; pie chart
+円安	えんやす		7	0	cheap yen
+円為替	えんがわせ;えんかわせ		0	0	yen exchange
+円域	えんいき		0	0	yen bloc; yen area
+円運動	えんうんどう		0	0	circular motion
+円価	えんか		0	0	value of the yen
+円貨	えんか		0	0	yen currency
+円蓋	えんがい		0	0	cupola; dome; vault
+円環	えんかん		1	0	circle; ring; torus
+円規	えんき		0	0	pair of compasses
+円記号	えんきごう		0	0	yen symbol
+円軌道	えんきどう		0	0	circular orbit
+円丘	えんきゅう		0	0	knoll; hummock
+円居	まどい		0	0	small gathering; happy circle
+円曲	えんきょく		0	0	roundabout way (of speaking or working)
+円建て	えんだて		4	0	yen basis (for trade, exchange, etc.)|yen-denominated; yen-based
+円弧	えんこ		1	0	arc
+円光	えんこう		0	0	halo
+円高	えんだか		7	0	appreciation of the yen; strong yen; strengthening of the yen; high-valued yen
+円座	えんざ		0	0	sitting in circle; round straw mat
+円借款	えんしゃっかん		0	0	international yen loan
+円寂	えんじゃく		0	0	nirvana; death of the Buddha
+円周	えんしゅう		5	0	circumference
+円周率	えんしゅうりつ		0	0	Pi (3.1415926..)
+円熟	えんじゅく		1	0	ripeness; mellowness; maturity; perfection
+円心	えんしん		0	0	centre of circle; center of circle
+円刃刀	えんじんとう		0	0	round-edged scalpel
+円陣	えんじん		1	0	forming a circle; circular formation (orig. in battle); huddle; ring
+円錐;円すい	えんすい		0	0	cone
+円錐;丸錐	まるぎり		1	0	round gimlet
+円錐曲線	えんすいきょくせん		0	0	conic curve; conic section
+円錐形;円すい形	えんすいけい		0	0	cone shape
+円錐体	えんすいたい		0	0	cone
+円卓	えんたく		4	0	round table
+円卓会議	えんたくかいぎ		0	0	round-table conference; roundtable; round-table; round-table meeting
+円弾	えんだん		0	0	round shot
+円柱;丸柱	えんちゅう=円柱;まるばしら		1	0	column; shaft; cylinder|round pillar (esp. in buildings)
+円虫類	えんちゅうるい		0	0	round worms
+円頂	えんちょう		0	0	dome; cupola
+円転	えんてん		0	0	orotund; smooth circular motion; spherical; rolling smoothly
+円転滑脱	えんてんかつだつ		0	0	suave; tactful; smooth|versatile; adaptable
+円筒	えんとう		4	0	cylinder
+円筒形	えんとうけい		0	0	cylindrical
+円内	えんない		0	0	within the circle
+円盤	えんばん		6	0	disk; discus; platter|flying saucer|disc media (CD, DVD, etc.)
+円盤状	えんばんじょう		0	0	disk-shaped
+円盤投げ;円盤投	えんばんなげ		1	0	discus throw
+円舞	えんぶ		0	0	waltz
+円舞曲	えんぶきょく		0	0	waltz (composition)
+円墳	えんぷん;えんふん		0	0	round burial mound
+円本	えんぽん		0	0	one-yen book
+円盆;丸盆	まるぼん		0	0	round tray
+円満	えんまん		6	0	harmonious; peaceful; happy; amicable
+円罐	まるがま		0	0	cylindrical boiler
+円鉋	まるがんな		0	0	round carpenter's plane
+円顱	えんろ		0	0	tonsure; shaven head
+往き返り	ゆきかえり		0	0	round trip
+河床;川床	かしょう=河床;かわどこ;かわゆか=川床;ゆか=川床		0	0	riverbed|raised platform on the bank of a river for enjoying the cool in summer
+皆;皆んな	みんな;みな=皆		7	1	everyone; everybody; all|everything; all
+皆さん	みなさん		7	0	all; everyone; everybody
+皆既	かいき		0	0	total eclipse; totality
+皆既食;皆既蝕	かいきしょく		0	0	total eclipse (of sun by moon); totality
+皆既日食	かいきにっしょく		0	0	total solar eclipse
+皆勤	かいきん		0	0	perfect attendance
+皆済	かいさい		0	0	settlement
+皆殺し;鏖	みなごろし		1	0	massacre; annihilation; wholesale slaughter
+皆無	かいむ		4	0	nonexistent; nil; none; nothing (at all)
+皆目	かいもく		1	0	entirely; (not) at all
+皆様;皆さま;みな様	みなさま		7	0	everyone
+緩い	ゆるい	i	6	0	loose|lenient; lax|gentle (curve, slope, etc.)|slow; weak|soft; not firm
+緩み;弛み	ゆるみ		1	0	slack; looseness; play
+緩む;弛む	ゆるむ	5	6	0	to become loose; to slacken (e.g. rope)|to become less tense; to relax; to let one's guard down|to slacken (e.g. coldness, supervision); to become lax|to become softer (e.g. ground, facial expression); (of ice) to partially melt|to decrease (e.g. speed)
+緩める;弛める	ゆるめる	1	5	0	to loosen; to slacken|to relax (attention, efforts, etc.); to let down (one's guard); to relieve (tension)|to relax (a rule); to ease (e.g. restrictions); to loosen (control)|to reduce (speed); to slow down; to ease up|to make more gradual (of a slope)
+緩やか	ゆるやか		7	0	loose; slack|gentle (slope, curve); slow (speed)|lenient; liberal; lax
+丸;円	まる;マル		5	0	circle|entirety; whole; full; complete|money; dough; moola|enclosure inside a castle's walls|soft-shelled turtle
+丸み;丸味;円味;円み	まるみ		6	0	roundness; rotundity|mellowness; maturity
+丸窓;円窓	まるまど		0	0	circular window; round window
+丸天井;円天井	まるてんじょう		0	0	arched ceiling; vaulted ceiling; domed ceiling; circular ceiling
+丸花蜂;円花蜂	まるはなばち;マルハナバチ		0	1	bumblebee (Bombus sp.); bumble bee
+丸のみ;丸鑿;円鑿	まるのみ		0	0	gouge; scorper; scauper
+逆	ぎゃく		7	0	reverse; opposite|converse (of a hypothesis, etc.)|inverse (function)
+逆さ;倒さ	さかさ		6	0	inverted; upside down; reversed; back to front
+逆に	ぎゃくに		0	0	conversely; on the contrary
+逆らう	さからう	5	6	0	to go against; to oppose; to disobey; to defy
+逆ポーランド式	ぎゃくポーランドしき		0	0	reverse Polish notation; RPN
+逆境	ぎゃっきょう		6	0	adverse circumstances; adversity
+逆効果	ぎゃくこうか;ぎゃっこうか		6	0	opposite effect; adverse effect; backfiring
+逆行	ぎゃっこう;ぎゃくこう		1	0	reverse movement; retrogression; going backwards; moving in the wrong direction|retrogradation; retrogression
+逆行列	ぎゃくぎょうれつ		0	0	inverse matrix
+逆恨み	さかうらみ		0	0	being resented (by someone one holds resentment towards)|thinking ill of a person based on a misunderstanding; unjustified resentment caused by a misunderstanding; responding to kindness with resentment
+逆算	ぎゃくさん		1	0	counting backwards; calculating backwards|inverse operation; reverse operation
+逆子;逆児	さかご		0	0	breech presentation (feet or buttocks-first birth); breech delivery; breech birth
+逆襲	ぎゃくしゅう		4	0	counterattack
+逆上	ぎゃくじょう		0	0	going into a frenzy; flying into a rage
+逆上せる;上気せる	のぼせる	1	5	1	to feel dizzy; to have blood rush to one's head|to lose one's cool|to be obsessed; to be infatuated|to become conceited
+逆数	ぎゃくすう		0	0	reciprocal; inverse number; multiplicative inverse
+逆接	ぎゃくせつ		0	0	contrastive conjunction (but, however, etc.); contradictory conjunction
+逆説	ぎゃくせつ		1	0	paradox
+逆探知	ぎゃくたんち		1	0	phone trace; detecting the source of a telephone call
+逆提案	ぎゃくていあん		0	0	counter-proposal
+逆転;逆点	ぎゃくてん		5	0	(sudden) change; reversal; turn-around; coming from behind (baseball)
+逆撫で;逆なで	さかなで;ぎゃくなで		1	0	rubbing the wrong way (e.g. a cat); irritating
+逆風	ぎゃくふう		5	0	headwind; adverse wind
+逆噴射	ぎゃくふんしゃ		0	0	reverse thrust; retrofiring
+逆茂木	さかもぎ		0	0	abatis
+逆戻り	ぎゃくもどり		1	0	retrogression; reversal; relapse; doubling back
+逆輸入	ぎゃくゆにゅう		4	0	reimportation; reimport; reverse import; importing back|(cultural, etc.) reverse import (e.g. California rolls being introduced in Japan)
+逆用	ぎゃくよう		0	0	abuse; misuse; taking advantage of
+逆立ち	さかだち		6	0	handstand; headstand|being upside down; being in reverse
+逆立つ	さかだつ	5	0	0	to stand on end; to bristle up; to be ruffled
+逆流	ぎゃくりゅう		1	0	counter-current; adverse tide; regurgitation (of blood)
+逆鱗	げきりん		0	0	one's superior's anger|imperial wrath
+弓	ゆみ;ゆ;きゅう		6	0	bow (weapon)|archery|bow (for a violin, etc.)
+弓なり;弓形	ゆみなり;ゆみがた=弓形;きゅうけい=弓形		0	0	bow shape; arc; arch|segment (of a circle)
+弓弦	ゆみづる;ゆづる;ゆづら		0	0	bowstring
+弓矢;弓箭	ゆみや;きゅうし=弓矢		1	0	bow and arrow|weapon; arms
+許し;赦し	ゆるし		4	0	pardon; forgiveness; exemption; permission
+許す;赦す;聴す	ゆるす	5	7	0	to permit; to allow; to approve; to consent to|to forgive; to pardon; to excuse; to tolerate|to exempt (someone) from; to remit; to release; to let off|to acknowledge; to admit|to trust; to confide in; to let one's guard down
+結う	ゆう;いう	5	5	0	to do up (hair); to dress; to arrange|to tie; to bind; to fasten; to make (a fence)
+結わえる	ゆわえる	1	0	0	to bind; to fasten; to tie up
+結納	ゆいのう		1	0	engagement gift; (ceremonial) exchange of engagement gifts
+言うまでもない;言うまでも無い;言う迄も無い;言う迄もない	いうまでもない;ゆうまでもない	i	4	0	goes without saying; needless to say; obvious
+故	ゆえ		0	1	reason; cause; circumstances
+故に	ゆえに		6	1	therefore; consequently
+行き交う;行交う;行きかう	ゆきかう;いきかう	5	1	0	to come and go; to go back and forth
+行き合わせる;行き合せる	いきあわせる;ゆきあわせる	1	0	0	to happen upon (someone or something); to happen to meet
+行き先;行先	いきさき;ゆきさき		4	0	destination|whereabouts|future; prospects
+行き着く;行着く	ゆきつく;いきつく	5	0	0	to arrive at; to end up
+行き届く;行きとどく	いきとどく;ゆきとどく	5	5	0	to be scrupulous; to be attentive; to be prudent; to be complete
+行き暮れる;行暮れる	ゆきくれる	1	0	0	to be overtaken by darkness
+行く手	ゆくて		1	0	one's way; one's path
+行き成り;行成り;行き成;行成	いきなり;ゆきなり		6	1	abruptly; suddenly; all of a sudden; without warning
+行方;行衛	ゆくえ		7	0	(one's) whereabouts|outcome
+行方不明	ゆくえふめい		3	0	missing (of a person); lost; unaccounted for; whereabouts unknown
+行方不明者	ゆくえふめいしゃ		0	0	missing person
+昆虫	こんちゅう		7	0	insect; bug
+昆虫学	こんちゅうがく		0	0	entomology; study of insects
+昆虫採集	こんちゅうさいしゅう		0	0	insect collecting
+昆布茶	こぶちゃ;こんぶちゃ		0	0	kelp tea
+唆す;嗾す	そそのかす;そそなかす=唆す	5	5	1	to instigate; to tempt; to entice; to incite
+錆びる	さびる	1	5	0	to rust; to become rusty
+錆びつく;錆び付く;錆付く;さび付く;錆つく	さびつく	5	0	0	to become rusted together; to become rusted shut|to rust; to become (completely) rusty; to be covered with rust|to become rusty (of a skill or ability); to become less effective
+錆止め;さび止め	さびどめ		0	0	rust-proofing; anti-corrosive
+仕舞う;終う;了う;蔵う	しまう	5	5	1	to finish; to stop; to end; to put an end to|to close (a business, etc.); to close down; to shut down; to shut up|to put away; to put back; to keep; to store|to do completely; to finish|to do accidentally; to do without meaning to; to happen to do
+指	ゆび;および;おゆび		7	0	finger; toe; digit
+指貫;指ぬき;指貫き	ゆびぬき		0	0	thimble
+指結び	ゆびむすび		0	0	possum; phalanger
+指差す;指さす	ゆびさす	5	5	0	to point at
+指先	ゆびさき		4	0	fingertip; finger|toe tip; toe
+指輪;指環	ゆびわ		6	0	(finger) ring
+七;７;漆;柒	しち;なな;ひち;な		7	0	seven|hepta-
+漆;漆樹	うるし;ウルシ		4	0	East-Asian lacquer; japan|Chinese lacquer tree (Toxicodendron vernicifluum, formerly Rhus verniciflua)
+漆器	しっき		1	0	lacquer ware; lacquerware; lacquer work; lacquerwork
+漆黒	しっこく		1	0	jet black
+漆食;漆喰	しっくい		0	0	mortar; plaster; stucco
+漆塗り	うるしぬり		1	0	lacquering; lacquer ware
+終える;了える;卒える	おえる	1	7	0	to finish|to graduate
+従う;随う;順う;遵う;從う;隨う	したがう	5	6	0	to obey (an order, law, etc.); to abide by (a rule, custom, etc.); to follow; to observe|to follow (a person); to accompany; to go with|to go alongside (e.g. a river); to follow (e.g. a sign)|to serve (as); to engage in (work)
+祝い;祝;斎	いわい;ゆわい		7	0	congratulation; congratulations; celebration; festival|congratulatory gift; present
+巡礼;順礼	じゅんれい		4	0	pilgrimage; pilgrim
+遵守;順守	じゅんしゅ		5	0	observance (of laws, rules, etc.); adherence; obeying; following
+遵奉;順奉	じゅんぽう		0	0	obeying; observing; following
+遵法;順法	じゅんぽう		1	0	law observance; obeying the law
+順	じゅん;ずん		7	0	order; turn; sorting|obedient; docile; submissive; meek
+順々;順順	じゅんじゅん		0	0	in order; in turn
+順に	じゅんに		4	0	in order; in turn; one by one
+順位	じゅんい		7	0	order; rank; position (e.g. in a race); precedence
+順延	じゅんえん		1	0	postponement; moving to a later date
+順応	じゅんのう;じゅんおう		1	0	adaptation; accommodation; conforming; adjustment|acclimatization; acclimatisation
+順化;馴化	じゅんか		0	0	acclimatization; naturalization; acclimation
+順境	じゅんきょう		0	0	favorable circumstances; prosperity
+順繰り;順ぐり	じゅんぐり		0	0	in turns; alternately; in order
+順行	じゅんこう;じゅんぎょう		0	0	going in order; proceeding in order; moving forward in order|direct motion; prograde motion
+順次	じゅんじ		5	0	in order; sequential; seriatim
+順序	じゅんじょ		6	0	order; sequence; procedure
+順序通り	じゅんじょどおり		0	0	in (the proper) order; in (the correct) sequence
+順序不同	じゅんじょふどう		0	0	unordered; random order
+順序だてる;順序立てる	じゅんじょだてる	1	0	0	to put into order; to arrange (one's thoughts)
+順調	じゅんちょう		7	0	favourable; favorable; doing well; OK
+順番	じゅんばん		7	0	turn (in line); order of things; sequential order
+順風満帆	じゅんぷうまんぱん;じゅんぷうまんぽ		1	0	smooth sailing
+順列	じゅんれつ		0	0	permutation
+所以	ゆえん		0	0	reason; grounds
+将官	しょうかん		1	0	general; admiral
+将棋;象棋;象戯	しょうぎ		7	0	shogi; Japanese chess
+将棋倒し	しょうぎだおし		1	0	falling down one after another (like dominoes)|toppling shogi pieces (lined up in a row)
+将棋盤	しょうぎばん		0	0	shogi board
+将軍	しょうぐん		7	0	general; shogun
+将校;將校	しょうこう		5	0	commissioned officer
+将補	しょうほ		0	0	major general (JSDF)
+将来	しょうらい		7	0	future (usually near); prospects
+将来性	しょうらいせい		4	0	future prospects; promise
+将来像	しょうらいぞう		4	0	vision of the future
+将来展望	しょうらいてんぼう		0	0	future outlook; outlook for the future
+床;牀	ゆか		5	0	floor|stage (for the narrator and the shamisen player)|dining platform built across a river
+床しい;懐しい	ゆかしい	i	0	0	admirable; charming; refined|nostalgic|curious; eager to know (or see, experience, etc.)
+床下	ゆかした		4	0	under the floor
+床板	ゆかいた;しょうばん		0	0	floorboard
+譲り合う;譲りあう	ゆずりあう	5	0	0	to give and take; to make mutual concessions; to compromise
+譲り受ける;譲りうける	ゆずりうける	1	1	0	to inherit; to receive; to take over by transfer
+譲り渡す;譲りわたす	ゆずりわたす	5	4	0	to hand over; to turn over; to cede
+譲る	ゆずる	5	6	0	to hand over; to transfer; to turn over; to assign|to give up (e.g. one's seat); to give way|to yield; to concede; to give ground; to surrender|to sell|to postpone; to put off; to defer
+正に;将に;当に	まさに		6	1	exactly; surely; certainly; just|right then; just then; at that moment|just (about to); on the verge (of doing or happening)|duly; naturally
+行き場	ゆきば;いきば		0	0	place to go; destination
+脆い	もろい	i	5	1	brittle; fragile; weak; frail|tender-hearted; sentimental; easily moved
+雪	ゆき		7	0	snow; snowfall
+雪だるま;雪ダルマ;雪達磨	ゆきだるま=雪だるま,雪達磨;ゆきダルマ=雪ダルマ;ユキダルマ		1	0	snowman
+雪解け;雪どけ;雪融け;雪溶け	ゆきどけ		6	0	snow thaw; thawing
+雪見	ゆきみ		0	0	snow viewing
+雪合戦	ゆきがっせん		0	0	snowball fight
+雪国	ゆきぐに		4	0	snow country
+雪まつり;雪祭り;雪祭	ゆきまつり		0	0	snow festival
+雪女	ゆきおんな		0	0	yuki-onna (spirit in Japanese folklore); snow woman
+雪焼け	ゆきやけ		0	0	being tanned by sunlight reflected from snow; snow-burn
+雪男	ゆきおとこ		0	0	abominable snowman; yeti
+雪道;雪路	ゆきみち;ゆきじ=雪路		1	0	snow-covered road
+遡る;溯る;逆上る;泝る	さかのぼる	5	5	1	to go upstream|to go back (in time, to origin); to date back to; to trace back to; to make retroactive
+堆石	たいせき		0	0	(terminal) moraine
+堆積	たいせき		6	0	accumulation; pile; heap|sedimentation
+堆肥;たい肥	たいひ		4	0	compost; manure
+嘆かわしい	なげかわしい	i	1	0	sad; wretched; deplorable
+嘆き;歎き	なげき		6	0	grief; lamentation
+嘆き悲しむ	なげきかなしむ	5	0	0	to grieve and moan
+嘆く;歎く	なげく	5	5	0	to lament; to grieve; to regret|to deplore
+嘆願;歎願	たんがん		1	0	entreaty; appeal; petition
+嘆声;歎声	たんせい		0	0	sigh (of admiration or lamentation)
+嘆息;歎息	たんそく		1	0	sigh (of grief, disappointment, etc.); grieving; lamenting; deploring
+逆しま;倒	さかしま		4	0	reverse; inversion; upside down|unreasonable; absurd; wrong
+湯	ゆ		7	0	hot water|hot bath; hot spring|molten iron
+湯桶読み;湯桶読	ゆとうよみ		0	0	mixed kun-on kanji reading
+湯気	ゆげ		6	0	steam; vapour; vapor
+湯元;湯本	ゆもと		0	0	source of a hot spring
+湯上がり;湯上り;湯あがり	ゆあがり		0	0	after a bath; after taking a bath|large towel used after taking a bath; yukata worn after taking a bath
+湯船;湯舟;湯槽;湯ぶね	ゆぶね		1	0	bathtub|boat with a bathtub rented to customers (Edo period)
+湯殿	ゆどの		0	0	bathroom
+湯豆腐	ゆどうふ		0	0	boiled tofu
+湯沸かし器;湯沸器	ゆわかしき		1	0	water-heater; water-boiler
+尿	にょう;ゆばり;いばり;ゆまり;ばり;しい;しし;しと		4	0	urine
+巴;鞆絵	ともえ		4	0	tomoe; heraldic design composed of two or more interlocked comma-shaped figures
+爆撃	ばくげき		7	0	bombing (raid)
+爆撃機	ばくげきき		0	0	bomber (aircraft)
+爆砕	ばくさい		0	0	blasting
+爆死	ばくし		1	0	death from explosion; death from bombing|bombing (in sales); flopping
+爆笑	ばくしょう		4	0	roar of laughter (from multiple people); burst of laughter; uproarious laughter|laughing hard (by a single person)
+爆心地	ばくしんち		0	0	centre of explosion; center of explosion; hypocentre; hypocenter
+爆弾	ばくだん;バクダン		7	0	bomb|alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)
+爆竹	ばくちく		4	0	firecracker
+爆沈	ばくちん		0	0	blowing up and sinking
+爆破	ばくは		5	0	destructive blast; blowing up; explosion
+爆発	ばくはつ		7	0	explosion; detonation; eruption|eruption (of discontent, etc.); outburst; outpouring
+爆発管	ばくはつかん		0	0	detonator
+爆発性	ばくはつせい		0	0	explosiveness; explosivity; explosibility
+爆発的	ばくはつてき		0	0	explosive|sudden and dramatic (of an increase in sales, popularity, etc.); explosive; rapid; abrupt
+爆発物	ばくはつぶつ		0	0	explosive (material)
+爆発力	ばくはつりょく		0	0	explosive power
+爆風	ばくふう		1	0	bomb blast; blast (from an explosion); shock wave
+爆薬	ばくやく		1	0	explosive; blasting powder
+爆雷	ばくらい		0	0	depth charge
+爆裂	ばくれつ		0	0	exploding
+反比;逆比	はんぴ=反比;ぎゃくひ=逆比		0	0	inverse ratio
+帆	ほ		4	0	sail
+帆走	はんそう		1	0	sailing
+帆柱;檣	ほばしら		0	0	mast
+帆立	ほたて;ホタテ		0	1	Japanese scallop (Patinopecten yessoensis); Yesso scallop
+帆立貝;ほたて貝;海扇	ほたてがい;ホタテガイ		0	1	Japanese scallop (Patinopecten yessoensis); Yesso scallop
+百合	ゆり;ゆる;ユリ		5	0	lily (Lilium spp.)|yuri; genre of comics and novels about female homosexuality
+百合根;ユリ根	ゆりね=百合根;ユリね=ユリ根		0	0	lily bulb
+復刻;覆刻;複刻	ふっこく		4	0	republication; reissue; reprinting; reproduction
+覆い;被い;蔽い;掩い	おおい		1	0	cover; mantle; shroud; hood
+覆す	くつがえす	5	4	0	to overturn; to capsize; to upset|to overthrow (government etc.)|to reverse (decision etc.); to disprove (an established theory etc.); to overrule
+覆る	くつがえる	5	1	0	to topple over; to be overturned; to capsize|to be overruled; to be reversed; to be discredited
+覆水盆に返らず;覆水盆に帰らず	ふくすいぼんにかえらず		0	0	what's done is done; it is no use crying over spilt milk; spilt water won't go back into its tray
+覆面	ふくめん		6	0	mask; veil; disguise|anonymous; unmarked; incognito
+分	ふん		3	0	minute (unit of time)|fun (one tenth of a monme, 5.787 grains)
+分	ぶ		0	0	one-tenth; one percent (one-tenth of a wari); 3 mm (one-tenth of a sun); 2.4 mm (one-tenth of a mon, a traditional unit used to measure shoe sizes)|one-quarter of a ryō (obsolete unit of currency)|thickness|advantageous circumstances|one-tenth of a monme of silver
+分	ぶん		5	0	part; portion; share|amount; worth (as in "two days' worth"); enough (for)|one's means; one's place; one's lot; one's social position|one's duty; one's part|condition; state (of affairs); extent; rate (as in "at this rate")
+分かず	わかず		0	0	without differentiation
+分かち与える;分ち与える;分かちあたえる	わかちあたえる	1	0	0	to apportion; to share; to divide and give out
+分かち合う;分かちあう;分ち合う;わかち合う;分ちあう	わかちあう	5	0	0	to share
+分かち取る	わかちとる	5	0	0	to divide the spoils; to receive a share
+分かち書き;わかち書き	わかちがき		0	0	separating words in Japanese with spaces (e.g. in kana-only books for children)
+分かつ;分つ;別つ	わかつ	5	4	0	to divide; to separate|to share; to distribute|to distinguish
+分からず屋;わからず屋;分らず屋;没分暁漢	わからずや;ぼつぶんぎょうかん=没分暁漢		6	0	obstinate person; blockhead
+分かり;解り;判り;分り	わかり		5	0	understanding; comprehension
+分かりきった;分かり切った	わかりきった		0	0	obvious; undeniable
+分かり良い	わかりよい	i	0	0	easy to understand
+分かれ出る	わかれでる	1	0	0	to branch out; to diverge; to radiate
+分かれ目;分れ目;別れ目	わかれめ		4	0	fork; junction; parting of the ways|turning point
+分け;別け	わけ		5	0	sharing; division|draw; tie
+分ける;別ける	わける	1	7	0	to divide (into); to split (into); to part; to separate|to share; to distribute; to deal out; to dish out|to distinguish; to discriminate; to differentiate (between)|to break up (a fight); to mediate|to call a draw; to tie
+分け合う	わけあう	5	1	0	to share
+分け取り	わけどり		0	0	sharing; division
+分け取る	わけとる	5	0	0	to apportion; to share
+分け入る	わけいる	5	1	0	to force one's way; to push through
+分け売り	わけうり		0	0	selling separately
+分け目	わけめ		0	0	dividing line; parting (of the hair); partition; crisis
+分け与える	わけあたえる	1	0	0	to distribute; to hand out
+分け離す	わけはなす	5	0	0	to separate from; to detach
+分け良い;分けよい	わけよい	i	0	0	easy to divide
+分院	ぶんいん		1	0	branch (of an institution); branch temple; detached building
+分営	ぶんえい		0	0	outpost; detached garrison
+分液漏斗;分液ロート;分液ろうと	ぶんえきろうと=分液漏斗,分液ろうと;ぶんえきロート=分液ロート		0	0	separatory funnel; separating funnel
+分煙	ぶんえん		0	0	separation of smoking and non-smoking areas
+分化	ぶんか		4	0	specialization; specialisation; differentiation
+分家	ぶんけ		1	0	branch family; cadet family; establishing a branch family
+分科	ぶんか		1	0	department; section; branch; course
+分科会	ぶんかかい		5	0	subcommittee; subworking group; breakout session
+分課	ぶんか		0	0	subdivision; section; branch
+分会	ぶんかい		1	0	branch; chapter
+分解	ぶんかい		6	0	disassembly; dismantling; disaggregating; analysis|factorization|decomposition; resolution|deblocking
+分解蒸溜法	ぶんかいじょうりゅうほう		0	0	cracking
+分解的	ぶんかいてき		0	0	analytical
+分解能	ぶんかいのう		0	0	resolution; resolving power
+分界	ぶんかい		0	0	demarcation
+分界線	ぶんかいせん		0	0	line of demarcation
+分外	ぶんがい		0	0	not within proper limits; excessive; unmerited; special
+分割	ぶんかつ		7	0	partition; division; separation; segmenting
+分割ウィンドウ	ぶんかつウィンドウ		0	0	split window
+分割払い	ぶんかつばらい		1	0	payment by installments; payment by instalments; hire-purchase
+分轄	ぶんかつ		0	0	separate jurisdiction
+分巻	ぶんまき		0	0	alternating-current winding
+分館	ぶんかん		0	0	annex (of a library, museum, etc.)
+分岐	ぶんき		6	0	divergence; ramification; bifurcation; branching off
+分岐駅	ぶんきえき		0	0	junction
+分岐線	ぶんきせん		0	0	branch line; spur
+分岐点	ぶんきてん		4	0	junction; crossroads; division point; parting of ways
+分教場	ぶんきょうじょう		0	0	detached classroom; small branch school
+分業	ぶんぎょう		6	0	division of labor; division of labour; specialization; specialisation
+分局	ぶんきょく		0	0	branch office; local office
+分極	ぶんきょく		0	0	polarization (light, radio waves); polarisation
+分極化	ぶんきょくか		0	0	polarization; polarisation; lining up with
+分区	ぶんく		0	0	subdistrict
+分権	ぶんけん		4	0	decentralization of authority; decentralisation of authority
+分県地図	ぶんけんちず		0	0	prefecture-by-prefecture map; atlas of Japan divided by prefecture; map of a single prefecture
+分遣	ぶんけん		0	0	detachment; detail
+分限者	ぶげんじゃ;ぶげんしゃ		0	0	rich man; man of wealth
+分光	ぶんこう		0	0	spectrum
+分光学	ぶんこうがく		0	0	spectroscopy
+分光器	ぶんこうき		0	0	spectroscope; spectrograph
+分厚い;ぶ厚い;ブ厚い;部厚い	ぶあつい=分厚い,ぶ厚い,部厚い;ブあつい=ブ厚い	i	1	0	bulky; massive; thick; heavy
+分工場	ぶんこうじょう		0	0	branch factory
+分校	ぶんこう		4	0	branch school
+分骨	ぶんこつ		0	0	part of a person's ashes
+分載	ぶんさい		0	0	publishing part by part (e.g. in a magazine)
+分際	ぶんざい		0	0	social standing
+分冊	ぶんさつ		1	0	separate volume; fascicle; fascicule
+分散	ぶんさん		7	0	dispersion; breakup; scattering; decentralization|variance|dispersion
+分散型	ぶんさんがた		0	0	distribution; dispersion
+分散処理	ぶんさんしょり		0	0	distributed processing; decentralized processing
+分散投資	ぶんさんとうし		0	0	diversified investment
+分餐	ぶんさん		0	0	distribution (of bread and wine during Communion)
+分子	ぶんし		7	0	numerator|molecule|member; element
+分子間力	ぶんしかんりょく		0	0	intermolecular forces
+分子説	ぶんしせつ		0	0	molecular theory
+分子量	ぶんしりょう		0	0	molecular weight
+分詞	ぶんし		0	0	participle
+分室	ぶんしつ		1	0	detached office; annex
+分社	ぶんしゃ		0	0	branch shrine|corporate spin-off; split-off business
+分周	ぶんしゅう		0	0	division
+分周回路	ぶんしゅうかいろ		0	0	clock division circuit
+分宿	ぶんしゅく		0	0	billeting
+分署	ぶんしょ		0	0	substation; branch office
+分掌	ぶんしょう		0	0	division of duties
+分乗	ぶんじょう		4	0	riding separately
+分譲	ぶんじょう		5	0	selling (real-estate) lots
+分譲地	ぶんじょうち		0	0	lots for sale
+分蝕	ぶんしょく		0	0	partial eclipse
+分身	ぶんしん;ぶんじん		4	0	other self; alter ego; part of oneself (in someone or something else); representation of oneself|incarnations of Buddha
+分進	ぶんしん		0	0	dividing and advancing
+分針	ふんしん		0	0	minute hand
+分水界	ぶんすいかい		0	0	watershed; divide
+分水山脈	ぶんすいさんみゃく		0	0	watershed; divide
+分水線	ぶんすいせん		0	0	watershed; divide
+分水嶺	ぶんすいれい		1	0	watershed; divide
+分数	ぶんすう		5	0	fraction
+分析	ぶんせき		7	0	analysis
+分析化学	ぶんせきかがく		0	0	analytical chemistry
+分析試験	ぶんせきしけん		0	0	assaying
+分析表	ぶんせきひょう		0	0	analysis table
+分析学	ぶんせきがく		0	0	analytics
+分節	ぶんせつ		0	0	articulation
+分体	ぶんたい		0	0	fission
+分隊	ぶんたい		0	0	squad; team
+分担	ぶんたん		7	0	taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment; allotment
+分担額	ぶんたんがく		0	0	amount allotted; contribution
+分担金	ぶんたんきん		0	0	share of expenses; contribution
+分団	ぶんだん		0	0	branch (of a larger organization); local chapter
+分地	ぶんち		0	0	parceling out an estate
+分注	ぶんちゅう		0	0	dispensing (e.g. reagent from a pipette); dispensation
+分店	ぶんてん		0	0	branch store; branch of a firm
+分点	ぶんてん		0	0	equinoctal point; equinoctial point|division points (along lines)
+分度器	ぶんどき		0	0	protractor
+分党	ぶんとう		0	0	secession from a party
+分銅	ふんどう;ぶんどう;ふんどん		0	0	weight (for scales); counterweight
+分納	ぶんのう		0	0	installment payment or delivery; instalment payment or delivery
+分派	ぶんぱ		1	0	faction; branch; sect; denomination
+分派主義	ぶんぱしゅぎ		0	0	sectarianism; sectionalism
+分配	ぶんぱい		7	0	division; splitting; sharing; distribution
+分配金	ぶんぱいきん		0	0	dividend (on shares)
+分配者	ぶんぱいしゃ		0	0	dispenser
+分売	ぶんばい		1	0	selling separately
+分泌液	ぶんぴつえき		0	0	secretion
+分泌物	ぶんぴつぶつ;ぶんぴぶつ		0	0	secretion
+分秒	ふんびょう		0	0	moment
+分布	ぶんぷ		6	0	distribution; allocation
+分賦	ぶんぷ		0	0	assignment; allocation
+分封	ぶんぽう		0	0	hiving off; swarming; dividing a fief
+分別	ふんべつ		5	0	discretion; prudence; good sense; judgement
+分別	ぶんべつ		6	0	separation (e.g. of rubbish when recycling); classification; discrimination; division
+分別心	ふんべつしん		0	0	prudence; distinction; discrimination
+分別盛り	ふんべつざかり		0	0	the age of wisdom; around forty
+分娩;分べん	ぶんべん		1	0	childbirth; delivery; confinement
+分娩臥床	ぶんべんがしょう		0	0	lying-in bed
+分娩期	ぶんべんき		0	0	time of delivery (of a child)
+分娩作用	ぶんべんさよう		0	0	delivery; parturition
+分娩時	ぶんべんじ		0	0	time of delivery (of a child)
+分捕り品	ぶんどりひん		1	0	loot; booty; plunder
+分捕り物	ぶんどりもの		0	0	loot; booty; plunder
+分捕る	ぶんどる	5	1	0	to capture; to seize; to plunder
+分母	ぶんぼ		6	0	denominator
+分木	ぶんぎ		0	0	-ary tree
+分野	ぶんや		7	0	field; sphere; realm; division
+分与	ぶんよ		1	0	distribution; allocation; dispensation; impartation
+分与税	ぶんよぜい		0	0	tax allotment (to local government)
+分利	ぶんり		0	0	crisis (in an illness)
+分離	ぶんり		7	0	separation; partition; detachment; segregation
+分離主義者	ぶんりしゅぎしゃ		0	0	separatists; schismatics
+分立	ぶんりつ		6	0	segregation; separation; independence
+分流	ぶんりゅう		1	0	distributary; tributary; branched flow (river, current, etc.)
+分留;分溜	ぶんりゅう		0	0	fractional distillation; fractionation
+分量	ぶんりょう		6	0	amount; quantity
+分力	ぶんりょく		0	0	component of force
+分類	ぶんるい		6	0	classification; categorization; sorting
+分類学	ぶんるいがく		0	0	taxonomy; science of classification
+分類表	ぶんるいひょう		0	0	classified table; classification table
+分列	ぶんれつ		0	0	filing off (in a parade)
+分列式	ぶんれつしき		0	0	military review
+分裂	ぶんれつ		7	0	split; division; break up
+分裂性	ぶんれつせい		0	0	fissionable
+分裂物質	ぶんれつぶっしつ		0	0	fissionable materials
+分袂	ぶんべい		0	0	parting (from someone)
+分け隔て;わけ隔て;別け隔て	わけへだて		0	0	distinction; favoritism; favouritism; discrimination
+別て;別けて;分けて	わけて		0	0	above all; especially; particularly; all the more
+箆;篦	へら;ヘラ		0	0	spatula|(artificially cultured) Japanese crucian carp
+豊か	ゆたか		7	0	abundant; wealthy; plentiful; rich|very; extremely; full of; great
+殆ど;殆んど;幾ど	ほとんど		5	1	mostly; nearly; practically; well-nigh
+夢	ゆめ		7	0	dream
+夢にも	ゆめにも		1	0	(not) in the slightest; (not) at all
+夢を見る	ゆめをみる	1	0	0	to dream (i.e. while asleep); to have a dream|to dream (of the future)|to have a fleeting experience
+夢見る;夢みる	ゆめみる	1	1	0	to dream (of)
+夢幻	むげん;ゆめまぼろし		1	0	dreams; fantasy; visions
+夢心地	ゆめごこち		0	0	dreamy state of mind; ecstasy; trance
+尤なる	ゆうなる		0	0	superb; outstanding
+尤度	ゆうど		0	0	likelihood
+尤物	ゆうぶつ		0	0	something superior|beautiful woman
+愉快	ゆかい		6	0	pleasant; delightful; enjoyable; joyful
+愉楽	ゆらく		0	0	pleasure
+油井	ゆせい		4	0	oil well
+油脂	ゆし		1	0	fat; fats and oils
+油断	ゆだん		6	0	negligence; carelessness; inattention; unpreparedness
+油断大敵	ゆだんたいてき		0	0	don't let your guard down; carelessness is the great enemy; danger comes soonest when it is despised
+油田	ゆでん		7	0	oil field
+癒着	ゆちゃく		7	0	adhesion; conglutination|collusion; collusive relationship
+諭旨	ゆし		0	0	official suggestion; official advice; official instruction
+諭示	ゆし		0	0	admonition; injunction; instruction; message
+輸液	ゆえき		1	0	transfusion
+輸血	ゆけつ		4	0	blood transfusion
+輸出	ゆしゅつ;しゅしゅつ		7	0	export; exportation|efferent
+輸出規制	ゆしゅつきせい		0	0	export controls
+輸出入	ゆしゅつにゅう		5	0	export and import
+輸送	ゆそう		7	0	transport; transportation
+輸送機	ゆそうき		0	0	transport aircraft; transport plane
+輸入	ゆにゅう;しゅにゅう		7	0	import; importation; introduction|afferent
+輸入額	ゆにゅうがく		0	0	level of imports
+輸贏	ゆえい;しゅえい		0	0	gain or loss; victory or defeat
+唯一	ゆいいつ;ゆいつ;ゆういつ		7	0	only; sole; unique
+唯一無二	ゆいいつむに;ゆいつむに		0	0	one and only; unique
+唯我独尊	ゆいがどくそん		0	0	self-conceit; self-centeredness; vainglory
+唯我論	ゆいがろん		0	0	solipsism (phil.)
+唯心論	ゆいしんろん		0	0	spiritualism; idealism; mentalism
+唯美主義	ゆいびしゅぎ		0	0	estheticism
+唯物論	ゆいぶつろん		1	0	materialism (philosophy)
+唯理論	ゆいりろん		0	0	rationalism
+佑助	ゆうじょ		0	0	assistance
+優	ゆう		0	0	Excellent (grade); A|superiority; excellence|gentle; graceful; elegant
+優に;裕に	ゆうに		1	0	easily (reach, exceed, etc.); comfortably; amply; fully
+優渥	ゆうあく		0	0	gracious
+優位	ゆうい		5	0	predominance; superiority; ascendancy; advantage
+優位性	ゆういせい		0	0	superiority; predominance
+優越	ゆうえつ		1	0	supremacy; predominance; being superior to
+優越感	ゆうえつかん		6	0	superiority complex; sense of superiority
+優越権	ゆうえつけん		0	0	special rights; predominant rights
+優越性	ゆうえつせい		0	0	supremacy; predominance
+優越複合	ゆうえつふくごう		0	0	superiority complex
+優艶;優婉	ゆうえん		0	0	charming; fascinating; beautiful; elegant
+優雅	ゆうが		4	0	elegant; graceful; refined|leisurely; comfortable; easy; carefree
+優遇	ゆうぐう		5	0	favorable treatment; favourable treatment; hospitality; warm reception
+優者	ゆうしゃ		0	0	superior individual
+優秀	ゆうしゅう		7	0	superior; excellent; brilliant; outstanding
+優秀品	ゆうしゅうひん		0	0	high-grade merchandise
+優柔	ゆうじゅう		0	0	indecisive; irresolute; weak
+優柔不断	ゆうじゅうふだん		1	0	indecisiveness; shilly-shally; irresolution; vacillation
+優女	やさおんな;やさめ;ゆうじょ		0	0	gentle woman; affectionate woman|beautiful graceful woman
+優勝	ゆうしょう		7	0	overall victory; championship
+優勝旗	ゆうしょうき		0	0	championship pennant
+優勝者	ゆうしょうしゃ		0	0	prize winner; pennant winner; victor
+優勝馬	ゆうしょうば		0	0	winning horse
+優勝杯	ゆうしょうはい		0	0	championship cup
+優勝劣敗	ゆうしょうれっぱい		0	0	survival of the fittest
+優勢	ゆうせい		7	0	superiority; superior power; predominance; preponderance
+優性	ゆうせい		0	0	dominance|dominant
+優生	ゆうせい		1	0	eugenics
+優生学	ゆうせいがく		0	0	eugenics
+優生結婚	ゆうせいけっこん		0	0	eugenic marriage
+優先	ゆうせん		7	0	preference; priority; precedence
+優先扱い	ゆうせんあつかい		0	0	priority treatment; preferential treatment
+優先外貨	ゆうせんがいか		0	0	preferred foreign currency
+優先株	ゆうせんかぶ		0	0	preferred stock; preference shares
+優先権	ゆうせんけん		1	0	priority; preference; preferential right; right of way
+優先順位	ゆうせんじゅんい		0	0	priority; order of precedence
+優先的	ゆうせんてき		4	0	preferential
+優待	ゆうたい		1	0	preferential treatment; hospitality; warm reception; cordial welcome
+優待券	ゆうたいけん		0	0	complimentary ticket; courtesy card; discount coupon
+優等	ゆうとう		0	0	(academic) excellence; superiority; honors (e.g. graduating with); cum laude
+優等賞	ゆうとうしょう		0	0	honor prize; honour prize
+優等賞状	ゆうとうしょうじょう		0	0	grand-prize diploma
+優等生	ゆうとうせい		6	0	honor student; honours student; model student; prize pupil
+優等卒業生	ゆうとうそつぎょうせい		0	0	honor graduate; honours graduate
+優美	ゆうび		4	0	grace; refinement; elegance; daintiness
+優良	ゆうりょう		5	0	superior; excellent; fine
+優良株	ゆうりょうかぶ		0	0	blue-chip stock; gilt-edged stock
+優良児	ゆうりょうじ		0	0	superior child
+優良馬	ゆうりょうば		0	0	thoroughbred horse
+優良品	ゆうりょうひん		0	0	superior articles
+優劣	ゆうれつ		1	0	(relative) merits; superiority or inferiority; quality
+優諚	ゆうじょう		0	0	gracious imperial message
+勇	ゆう		2	0	bravery; courage; heroism
+勇往	ゆうおう		0	0	spirited advance; energetically going forward
+勇往邁進	ゆうおうまいしん		0	0	dash and go; pushing forward
+勇敢	ゆうかん		6	0	brave; heroic; gallant
+勇敢さ	ゆうかんさ		0	0	bravery; heroism; gallantry
+勇気	ゆうき		7	0	courage; bravery; valour; valor
+勇気づけ;勇気付け	ゆうきづけ		0	0	encouragement
+勇気づける;勇気付ける	ゆうきづける	1	0	0	to encourage; to cheer
+勇決	ゆうけつ		0	0	decisiveness
+勇健	ゆうけん		0	0	sound health
+勇士	ゆうし		1	0	brave warrior; hero; brave man
+勇者	ゆうしゃ;ゆうじゃ		4	0	hero; the brave; man of valour (valor)
+勇将	ゆうしょう		0	0	brave general; great soldier
+勇進	ゆうしん		0	0	dashing forward bravely
+勇図	ゆうと		0	0	ambitious undertaking
+勇戦	ゆうせん		0	0	brave fight; desperate fight
+勇壮;雄壮	ゆうそう		1	0	heroic; brave; majestic; soul-stirring
+勇断	ゆうだん		1	0	resolute decision
+勇飛	ゆうひ		0	0	flying jump; great achievement
+勇夫	ゆうふ		0	0	valiant man
+勇婦	ゆうふ		0	0	heroine; brave woman
+勇武	ゆうぶ		0	0	bravery; valor; valour; military prowess
+勇名	ゆうめい		0	0	fame (for one's bravery); great renown
+勇猛	ゆうもう;ゆうみょう		1	0	daring; brave; bold; valiant
+勇猛心	ゆうもうしん		0	0	intrepid spirit
+勇躍	ゆうやく		0	0	taking heart; being in high spirits
+勇力	ゆうりょく		0	0	courage
+勇烈	ゆうれつ		0	0	bravery; valor; valour; courage
+勇邁	ゆうまい		0	0	heroic; courageous
+友愛	ゆうあい		4	0	fraternity; friendship
+友引	ともびき;ゆういん		0	0	good day for business and lawsuits (trial day)
+友義	ゆうぎ		0	0	friendship's responsibilities
+友誼国家	ゆうぎこっか		0	0	friendly nation
+友軍	ゆうぐん		0	0	friendly army; friendly troops; allied army
+友軍部隊	ゆうぐんぶたい		0	0	friendly troops
+友交	ゆうこう		0	0	friendship; amity; companionship
+友好	ゆうこう		7	0	friendship
+友好国	ゆうこうこく		0	0	friendly nation
+友好条約	ゆうこうじょうやく		0	0	treaty of friendship
+友好通商航海	ゆうこうつうしょうこうかい		0	0	(treaty of) friendship, commerce and navigation
+友好的	ゆうこうてき		0	0	friendly; amicable
+友情	ゆうじょう		7	0	friendship; fellowship; camaraderie
+友人	ゆうじん		7	0	friend
+友党	ゆうとう		0	0	allied political party
+友邦	ゆうほう		1	0	friendly nation
+宥和	ゆうわ		0	0	appeasement; placation; propitiation
+幽暗;幽闇	ゆうあん		0	0	gloom; darkness; seclusion
+幽雅	ゆうが		0	0	profound elegance; refinement
+幽界	ゆうかい		0	0	hades; realm of the dead
+幽閑	ゆうかん		0	0	quiet and secluded
+幽鬼	ゆうき		0	0	ghost; revenant; spirit (of the dead); departed soul
+幽客	ゆうかく		0	0	orchid|hermit
+幽居	ゆうきょ		0	0	hermitage; retreat; retirement; seclusion
+幽境	ゆうきょう		0	0	solitude; secluded place
+幽契	ゆうけい		0	0	secret promise made to the gods
+幽景	ゆうけい		0	0	quiet sequestered scene
+幽玄	ゆうげん		0	0	mysterious profundity; quiet beauty; the subtle and profound; yūgen
+幽香	ゆうこう		0	0	fragrance
+幽魂	ゆうこん		0	0	spirits of the dead
+幽室	ゆうしつ		0	0	darkened room; quiet room
+幽寂	ゆうじゃく		0	0	quiet; sequestered
+幽寂味	ゆうじゃくみ		0	0	solitude; quiet
+幽趣	ゆうしゅ		0	0	a quiet (natural) setting
+幽囚	ゆうしゅう		0	0	imprisonment
+幽愁	ゆうしゅう		0	0	deep contemplation; melancholy; gloom
+幽勝	ゆうしょう		0	0	beautiful and quiet scene
+幽然	ゆうぜん		0	0	quiet and secluded
+幽窓	ゆうそう		0	0	quiet window (poet.); dark window
+幽体	ゆうたい		0	0	ethereal body
+幽谷	ゆうこく		0	0	deep ravine; glen
+幽鳥	ゆうちょう		0	0	mountain bird
+幽微	ゆうび		0	0	dim; indistinct
+幽閉	ゆうへい		1	0	confinement; imprisonment; incarceration
+幽冥界	ゆうめいかい		0	0	hades; realm of the dead
+幽明相隔てる	ゆうめいあいへだてる	1	0	0	to die
+幽門	ゆうもん		0	0	pylorus; opening of stomach into duodenum
+幽林	ゆうりん		0	0	deep forest
+幽霊	ゆうれい		6	0	ghost; specter; spectre; apparition
+幽霊屋敷	ゆうれいやしき		0	0	haunted house
+幽霊会社	ゆうれいがいしゃ		0	0	bogus company; paper company
+幽霊株	ゆうれいかぶ		0	0	watered stock; bogus shares
+幽霊人口	ゆうれいじんこう		0	0	ghost population
+幽霊船	ゆうれいせん		0	0	ghost ship; phantom ship
+幽霊話	ゆうれいばなし		0	0	ghost story
+幽邃	ゆうすい		0	0	retired and quiet; secluded
+幽邃境	ゆうすいきょう		0	0	secluded place
+悠々自適;悠悠自適	ゆうゆうじてき		1	0	living a life of leisure with dignity; living quietly and comfortably free from worldly cares; otium cum dignitate
+悠久	ゆうきゅう		1	0	eternity; perpetuity; permanence
+悠然	ゆうぜん		0	0	calm; composed; leisurely
+悠長	ゆうちょう		1	0	leisurely; slow; deliberate; easygoing
+悠揚	ゆうよう		0	0	self-possessed; calm
+憂鬱症;憂欝症	ゆううつしょう		0	0	melancholia; severe depression
+憂患	ゆうかん		0	0	sorrow; worry; distress
+憂苦	ゆうく		0	0	trouble; distress; sorrow
+憂国	ゆうこく		1	0	patriotic concern for the future of one's country
+憂思	ゆうし		0	0	grieving
+憂愁	ゆうしゅう		0	0	melancholy; gloom; grief
+憂色	ゆうしょく		0	0	melancholy air; anxious look; traces of sorrow; gloom
+憂心	ゆうしん		0	0	grieving heart
+憂世	ゆうせい		0	0	worrying about world conditions
+憂戚	ゆうせき		0	0	grief
+憂憤	ゆうふん		0	0	grief and anger
+憂悶	ゆうもん		0	0	anguish; mortification
+憂慮	ゆうりょ		4	0	anxiety; concern; fear
+憂懼	ゆうく		0	0	fear; apprehension; dread
+有	ゆう		5	0	existence|possession; having|limited company
+有する	ゆうする	s	6	0	to have; to possess; to own; to be endowed with
+有意	ゆうい		0	0	significant; meaningful|intentional; volitional
+有意義	ゆういぎ		6	0	significant; useful; meaningful; worthwhile
+有為	ゆうい		0	0	capable; able; talented; promising
+有益	ゆうえき		6	0	beneficial; profitable; useful; helpful
+有価証券	ゆうかしょうけん		5	0	marketable securities; stocks and bonds
+有害	ゆうがい		7	0	harmful; hazardous
+有害無益	ゆうがいむえき		0	0	more harm than good; harmful and of no use
+有感地震	ゆうかんじしん		1	0	perceptible earthquake
+有閑マダム	ゆうかんマダム		0	0	bourgeoise wife
+有機	ゆうき		5	0	organic
+有機塩溶媒	ゆうきえんようばい		0	0	organochloride solvent
+有給	ゆうきゅう		4	0	salaried; with pay|vacation; (paid) holiday
+有給休暇	ゆうきゅうきゅうか		0	0	paid vacation; leave
+有形	ゆうけい		1	0	material; tangible; concrete
+有形固定資産	ゆうけいこていしさん		0	0	tangible fixed assets; tangible property; property, plant and equipment; PPE
+有権者	ゆうけんしゃ		7	0	(eligible) voter; elector; constituent; the electorate|holder of a right; rightsholder; right holder|bigwig; person with political clout
+有限	ゆうげん		6	0	finite; limited
+有限会社	ゆうげんがいしゃ		1	0	limited company; company structure for small businesses, abolished in 2006 (YK)
+有限個	ゆうげんこ		0	0	countable
+有功	ゆうこう		0	0	merit
+有効	ゆうこう		7	0	valid; effective|yuko (judo)
+有効ポテンシャル	ゆうこうポテンシャル		0	0	effective potential
+有効期限	ゆうこうきげん		0	0	term of validity; expiration date (of medicine, credit card, etc.)
+有効作用	ゆうこうさよう		0	0	effective action
+有効数字	ゆうこうすうじ		0	0	significant figures; significant digits
+有効性	ゆうこうせい		0	0	validity; effectiveness
+有罪	ゆうざい		7	0	guilt; culpability
+有志	ゆうし		5	0	interested person; volunteer; supporter
+有識者	ゆうしきしゃ		5	0	expert; knowledgeable person; authority (on a subject)
+有終	ゆうしゅう		1	0	perfection
+有償	ゆうしょう		4	0	(involving) payment; (involving) compensation; paying a fee
+有神論	ゆうしんろん		0	0	theism; belief in existence of a god or gods
+有人	ゆうじん		4	0	manned; occupied; piloted
+有数	ゆうすう		5	0	prominent; leading; foremost; distinguished
+有声	ゆうせい		0	0	voiced; vocal
+有声音	ゆうせいおん		0	0	voiced sound
+有線	ゆうせん		4	0	wired; cabled|communication by wire
+有線放送	ゆうせんほうそう		0	0	cable broadcast
+有体	ゆうたい		0	0	tangible; corporeal
+有体資産	ゆうたいしさん		0	0	tangible assets
+有体動産	ゆうたいどうさん		0	0	tangible property
+有体物	ゆうたいぶつ		0	0	something material; tangible object
+有袋類	ゆうたいるい		0	0	marsupial
+有段者	ゆうだんしゃ		0	0	person holding a dan rank; black belt (martial arts); dan player (go, shogi)
+有毒	ゆうどく		6	0	poisonous; toxic
+有能	ゆうのう		6	0	able; capable; competent; talented
+有望	ゆうぼう		7	0	good prospects; full of hope; promising
+有無	うむ;ゆうむ		7	0	existence or nonexistence; presence or absence|consent or refusal; yes or no
+有名	ゆうめい		7	0	famous|fame
+有名人	ゆうめいじん		3	0	celebrity; famous person; public figure; big name
+有名無実	ゆうめいむじつ		1	0	in name but not in reality
+有用	ゆうよう		4	0	useful; helpful
+有用性	ゆうようせい		0	0	usefulness
+有理式	ゆうりしき		0	0	rational expression
+有理数	ゆうりすう		0	0	rational number
+有料	ゆうりょう		7	0	fee-charging; paid; not free|toll road
+有料道路	ゆうりょうどうろ		0	0	toll road
+有力	ゆうりょく		7	0	influential; prominent|strong; likely; plausible; potent
+猶子	ゆうし		0	0	nephew (like a son); another child considered as one's own
+猶予	ゆうよ		7	0	postponement; deferment; extension (of time)
+猶予なく	ゆうよなく		0	0	without delay; promptly
+由縁	ゆえん		0	0	acquaintance; relation; affinity; reason
+由緒	ゆいしょ		6	0	history; pedigree; lineage
+由来	ゆらい		6	0	origin; source; history; derivation|originally; from the start; by nature
+由来書	ゆらいしょ		0	0	history; memoirs
+裕福	ゆうふく		6	0	wealthy; rich; affluent; well-off
+誘因	ゆういん		1	0	contributing cause; exciting cause; incentive; motive
+誘拐	ゆうかい		7	0	abduction; kidnapping; kidnaping
+誘拐犯	ゆうかいはん		0	0	kidnapper; kidnaper; abductor
+誘拐犯人	ゆうかいはんにん		0	0	a kidnapper; an abductor
+誘起	ゆうき		0	0	evocation; inducement; giving rise to
+誘致	ゆうち		5	0	attraction; lure; invitation
+誘電	ゆうでん		0	0	induction; induced electricity|dielectric; inductive
+誘電正接	ゆうでんせいせつ		0	0	dielectric tangent
+誘電体	ゆうでんたい		0	0	dielectric
+誘電率	ゆうでんりつ		0	0	dielectric constant; permittivity; conductivity
+誘導	ゆうどう		7	0	guidance; leading; induction; introduction
+誘発	ゆうはつ		1	0	inducing; causing; triggering; giving rise to
+誘惑	ゆうわく		6	0	temptation; allurement; lure; enticement
+誘惑物	ゆうわくもの		0	0	lure
+遊園地	ゆうえんち		6	0	amusement park
+遊郭;遊廓	ゆうかく		1	0	(licensed) red light district
+遊戯	ゆうぎ		1	0	game; play; sports
+遊休	ゆうきゅう		1	0	idle; unused; fallow
+遊興	ゆうきょう		1	0	merrymaking (esp. wine and women); pleasures
+遊撃;游撃	ゆうげき		4	0	raid; military attack by a mobile unit; hit-and-run attack; search-and-kill mission|shortstop; short
+遊撃手	ゆうげきしゅ		4	0	shortstop; short
+遊撃戦	ゆうげきせん		0	0	guerrilla warfare; unconventional warfare
+遊撃隊員	ゆうげきたいいん		0	0	irregular forces
+遊女	ゆうじょ		1	0	prostitute; harlot
+遊説	ゆうぜい		5	0	election tour; election campaign; stumping
+遊底	ゆうてい		0	0	breechblock (of a gun)
+遊蕩	ゆうとう		0	0	self-indulgent pleasure
+遊歩道	ゆうほどう		0	0	promenade; esplanade
+遊牧	ゆうぼく		4	0	nomadism
+遊覧船	ゆうらんせん		0	0	pleasure cruise; sightseeing boat; excursion boat
+遊里	ゆうり		0	0	red light district
+遊離	ゆうり		1	0	separation; isolation|extrication; release; isolation
+郵政省	ゆうせいしょう		5	0	(former) Ministry of Posts and Telecommunications (now Ministry of Internal Affairs and Communications)
+郵政大臣	ゆうせいだいじん		0	0	Minister of Posts and Telecommunications
+郵税	ゆうぜい		0	0	postage
+郵送	ゆうそう		7	0	mailing; posting
+郵送料	ゆうそうりょう		0	0	mailing costs; postal charges; postage
+郵袋	ゆうたい		0	0	mailbag
+郵便為替	ゆうびんかわせ		1	0	postal money order
+郵便屋	ゆうびんや		0	0	postman; mailman; letter carrier; mail carrier
+郵便局	ゆうびんきょく		7	0	post office
+郵便私書箱	ゆうびんししょばこ		0	0	post office box
+郵便袋	ゆうびんぶくろ		0	0	mail bag
+郵便貯金	ゆうびんちょきん		0	0	postal savings (deposit)
+郵便配達	ゆうびんはいたつ		0	0	postal delivery; mail delivery|postman; mailman
+郵便番号	ゆうびんばんごう		0	0	postal code
+郵便物	ゆうびんぶつ		0	0	mail; postal matter; postal item
+郵便料金	ゆうびんりょうきん		0	0	postage; postal charges
+雄大	ゆうだい		6	0	grand; magnificent; majestic; great
+雄弁	ゆうべん		4	0	oratory; eloquence
+雄弁家	ゆうべんか		0	0	orator; eloquent speaker; accomplished orator
+融解	ゆうかい		0	0	fusion; melting; liquefaction
+融合	ゆうごう		4	0	agglutination; adhesion; fusion; combination
+融資	ゆうし		5	0	financing; loan
+融除	ゆうじょ		0	0	ablation shield (rocket)
+融雪	ゆうせつ		1	0	melted snow; melting of snow
+融通がきく;融通が利く	ゆうずうがきく	5	0	0	to be flexible; to be accommodating
+夕べ;昨夜	ゆうべ;さくや=昨夜;ゆんべ=昨夜		6	0	evening|last night; yesterday evening
+夕まぐれ;夕間暮れ	ゆうまぐれ		0	0	evening twilight
+夕闇;夕やみ	ゆうやみ		0	0	dusk; twilight
+夕映え	ゆうばえ		0	0	sunset glow
+夕刊	ゆうかん		7	0	evening paper
+夕顔	ゆうがお		0	0	bottle gourd (Lagenaria siceraria, esp. Lagenaria siceraria var. hispida)|moonflower (Ipomoea alba)
+夕刻	ゆうこく		4	0	evening; evening hour
+夕焼け;夕焼	ゆうやけ		6	0	evening glow; red sunset; afterglow (of sunset)
+夕食	ゆうしょく		7	0	evening meal; dinner
+夕食後	ゆうしょくご		0	0	after dinner
+夕日;夕陽	ゆうひ;せきじつ=夕日;せきよう=夕陽		6	0	evening sun; setting sun
+夕風	ゆうかぜ		0	0	evening breeze
+夕暮れ;夕暮;夕ぐれ	ゆうぐれ		6	0	evening; dusk; twilight
+夕暮れ族	ゆうぐれぞく		0	0	couple with older man and younger woman; May-December romance
+夕方;夕がた	ゆうがた		7	0	evening; dusk
+夕霧	ゆうぎり;せきむ		1	0	evening mist
+夕立;夕立ち	ゆうだち		6	0	(sudden) evening shower (rain)
+夕立にあう;夕立に遭う;夕立ちにあう	ゆうだちにあう	5	0	0	to be caught in an evening shower
+夕涼み;夕涼;夕凉	ゆうすずみ		0	0	evening cool; cool of the evening
+揺さぶる;揺さ振る	ゆさぶる	5	4	0	to shake; to jolt; to rock; to swing|to shake (e.g. the political world); to disturb; to shock; to upset|to put off a batter (by varying one's type of pitch)
+揺すぶる;揺す振る	ゆすぶる	5	0	0	to shake; to jolt; to rock; to swing
+揺すり起こす	ゆすりおこす	5	0	0	to shake someone awake
+揺らぐ	ゆらぐ	5	6	0	to swing; to sway; to shake; to tremble|to waver; to feel shaken; to become unstable
+揺らす	ゆらす	5	1	0	to rock; to shake; to swing
+揺り起こす	ゆりおこす	5	0	0	to shake someone awake
+揺り動かす;ゆり動かす	ゆりうごかす	5	0	0	to shake; to wave; to swing; to sway
+揺り動く	ゆりうごく	5	0	0	to quake; to swing
+揺り返し	ゆりかえし		0	0	aftershock; afterquake
+揺るぐ	ゆるぐ	5	1	0	to shake; to waver; to tremble
+揺れ	ゆれ		0	0	shaking; shake; jolt; jolting|unsettledness; instability; vacillating; wavering|existence of multiple spellings, pronunciations, usages, etc. for a single word
+揺れる	ゆれる	1	5	0	to shake; to sway; to waver
+揺れ動く;ゆれ動く	ゆれうごく	5	0	0	to shake; to tremble; to sway; to flicker|to be unsettled; to be unstable; to fluctuate; to waver (e.g. between options)
+来る;來る	くる	k	6	0	to come (spatially or temporally); to approach; to arrive|to come back; to do ... and come back|to come to be; to become; to get; to grow|to come from; to be caused by; to derive from|to come to (i.e. "when it comes to spinach ...")
+理化学	りかがく		1	0	physics and chemistry
+理科	りか		7	0	science (inc. mathematics, medicine, etc.); natural science|science department (university); science course|science (as a school subject)
+理解	りかい		7	0	understanding; comprehension; appreciation; sympathy
+理学	りがく		7	0	physical science; natural science|physics|lixue (Song-era Chinese philosophy)
+理学部	りがくぶ		5	0	department of science
+理系	りけい		5	0	science
+理工	りこう		4	0	science and technology
+理工学部	りこうがくぶ		4	0	department of science and engineering
+理事	りじ		7	0	director; trustee
+理事長	りじちょう		0	0	board chairman
+理神	りしん		0	0	deism; belief in God as creator of universe
+理性	りせい		6	0	reason; reasoning power; (one's) sense
+理想	りそう		7	0	ideal; ideals
+理想主義	りそうしゅぎ		1	0	idealism
+理想的	りそうてき		4	0	ideal
+理知;理智	りち		0	0	intellect; intelligence
+理念	りねん		7	0	(Platonic) ideal (of how things ought to be, e.g. human rights); foundational principle; idea; conception (e.g. of the university)
+理髪	りはつ		4	0	haircut
+理髪師	りはつし		0	0	barber
+理髪店	りはつてん		0	0	barbershop; barber shop
+理非	りひ		1	0	right and wrong
+理非曲直	りひきょくちょく		0	0	the rights and wrongs (of a case)
+理不尽	りふじん		4	0	unreasonable; irrational; outrageous; absurd
+理法	りほう		0	0	law
+理由	りゆう;わけ		7	0	reason; pretext; motive
+理容師	りようし		1	0	barber; hairdresser
+理論	りろん		7	0	theory
+硫黄	いおう;ゆおう		5	0	sulfur (S); sulphur
+隆起	りゅうき		1	0	protuberance; bulge; protrusion; projection|rise; uplift; upheaval; elevation
+隆盛	りゅうせい		4	0	prosperity; flourishing; thriving
+了	りょう		4	0	finish; completion; the end
+了解;諒解;領解;領会	りょうかい		7	0	comprehension; consent; understanding; agreement|OK; roger (on two-way radio)
+了覚	りょうかく		0	0	coming to understand
+了見;料簡;了簡	りょうけん		0	0	idea; thought; intention; design|discretion|forgiveness; pardon; toleration; tolerance
+了見違い;料簡違い;了簡違い	りょうけんちがい		0	0	wrong idea; delusion; indiscretion; false step
+了知	りょうち		0	0	knowing; understanding; appreciation
+咆哮;咆吼	ほうこう		0	0	roar; howl; yell; bellow
+恣意;肆意	しい		1	0	arbitrariness
+游魚	ゆうぎょ		0	0	fish swimming about in water
+紆余	うよ		0	0	meandering; winding
+紆余曲折	うよきょくせつ		0	0	turns and twists; ups and downs; meandering; complications
+茹でる;湯でる	ゆでる;うでる	1	5	0	to boil (something in hot water)|to treat with medicinal steam (a swelling, etc.)
+茹蛸;茹でタコ;茹でダコ;茹で蛸;茹だこ;茹ダコ	ゆでだこ=茹蛸,茹で蛸,茹だこ;ゆでタコ=茹でタコ;ゆでダコ=茹でダコ,茹ダコ;ゆでたこ=茹蛸,茹で蛸		0	0	boiled octopus|person as red as a lobster
+盧溝橋;蘆溝橋	ろこうきょう		0	0	Marco Polo Bridge (China)
+蜆	しじみ;シジミ		0	1	basket clam (Corbiculidae spp.); freshwater clam; freshwater mussel
+鰆	さわら;サワラ		0	1	Japanese Spanish mackerel (Scomberomorus niphonius)
+円滑	えんかつ;えんこつ		7	0	smooth; undisturbed; uninterrupted; harmonious
+円鏡	えんきょう;まるかがみ		0	0	round mirror
+円形;丸型;丸形;円型	えんけい=円形;まるがた		6	0	round shape; circle; circular form
+逆三角形	ぎゃくさんかくけい;ぎゃくさんかっけい		0	0	inverted triangle
+行き;往き	いき;ゆき		7	0	the way there; outbound leg; outbound trip; departing leg|bound for ...|outbound ticket
+行き違い;行違い	いきちがい;ゆきちがい		6	0	crossing without meeting (e.g. letters in the post, people on the road); going astray|difference of opinion; misunderstanding; estrangement; disagreement
+行き詰まり;行き詰り;行詰り;行詰まり	いきづまり;ゆきづまり		4	0	deadlock; stalemate; impasse; dead end
+行き止まり;行止まり;行き止り;行止り	いきどまり;ゆきどまり		5	0	dead end; cul-de-sac; blind alley; no through road (i.e. on signage)|end; end of the road; end point; as far as one can go
+行き方;行方	いきかた;ゆきかた		0	0	way (of going); route|way (of doing); method
+行き来;往き来;行来	ゆきき;いきき		6	0	coming and going; keeping in touch; visiting each other|street traffic; highway
+行く;逝く;往く	いく;ゆく	5	5	0	to go; to move (in a direction or towards a specific location); to head (towards); to be transported (towards)|to proceed; to take place|to pass through; to come and go|to walk|to die; to pass away
+行く末;行末	ゆくすえ		1	0	one's future; one's fate|one's way; one's path
+昆布	こんぶ;こぶ;コンブ		6	0	kombu (usu. Saccharina japonica); konbu; kelp; any edible species from the family Laminariaceae
+四;４;肆	し;よん=四;よ=四		7	0	four
+順風	じゅんぷう		1	0	favourable wind; favorable wind
+濯ぐ;雪ぐ	すすぐ;そそぐ;ゆすぐ=濯ぐ	5	0	1	to rinse; to wash out|to have one's revenge; to wipe out a disgrace
+帆船	はんせん;ほぶね		4	0	sailing ship; sailing boat; sailing vessel
+分限	ぶげん;ぶんげん		0	0	social standing; wealth
+分泌	ぶんぴつ;ぶんぴ		6	0	secretion
+分明	ふんみょう;ぶんみょう;ぶんめい		0	0	clearness; clear understanding
+雄しべ;雄蕊;雄蘂;雄蕋	おしべ;ゆうずい=雄蕊,雄蘂,雄蕋		0	0	stamen
+融通	ゆうずう;ゆうづう;ゆずう		6	0	lending (money); finance; loan|adaptability; versatility; flexibility; accommodation
+夕飯	ゆうはん;ゆうめし		6	0	evening meal
+揺る;淘る;汰る	ゆる	5	6	0	to shake; to jolt; to rock (cradle); to swing
+揺する	ゆする	5	0	0	to shake; to jolt; to rock (cradle); to swing
+浴衣	ゆかた;よくい		6	0	yukata (light cotton kimono worn in the summer or used as a bathrobe)
+歪む	ゆがむ;いがむ	5	5	0	to warp; to bend; to contort|to be perverted; to be warped (of a view, mind, etc.); to be distorted; to be cross-grained
+歪める	ゆがめる;いがめる	1	0	0	to bend; to curve; to warp; to distort|to bend (the truth); to falsify; to twist|to corrupt; to sully
+茹だる;茹る	ゆだる;うだる	5	0	1	to boil; to seethe|to be oppressed by heat
+釉薬;上薬;釉;上釉	うわぐすり;ゆうやく=釉薬;ゆう=釉		0	0	glaze; overglaze; enamel
+許嫁;許婚	いいなずけ;いいなづけ;きょこん=許婚;きょか=許嫁;ゆいなずけ=許嫁		0	0	fiance; fiancee
+言う;云う;謂う	いう;ゆう	5	7	0	to say; to utter; to declare|to name; to call|to go (e.g. "the alarm went ping"); to make a noise
+行き渡る;行きわたる;行渡る	いきわたる;ゆきわたる	5	6	0	to diffuse; to spread throughout; to prevail; to become widespread
+覆う;被う;掩う;蔽う;蓋う	おおう	5	7	0	to cover; to hide; to conceal; to wrap
+終わる;終る;了わる;卒わる;畢わる;竟わる;了る;卒る;畢る;竟る	おわる	5	7	0	to end; to come to an end; to close; to finish
+逆さま;逆様;倒	さかさま		0	0	inverted; upside down; reversed; back to front
+錆;錆び	さび		6	0	rust
+仕舞い;仕舞;終い;了い	しまい		0	0	end; close; finish; termination|noh dance in plain clothes
+締め切り;締切り;締切;〆切;〆切り;乄切り;閉め切り;閉切り	しめきり		7	0	deadline; closing; cut-off; end|cofferdam|closed (door, window, etc.)
+締め切る;閉め切る;〆切る;閉切る;締切る	しめきる	5	6	0	to close up; to shut up (e.g. behind doors)|to cut off (e.g. because a deadline has expired); to close off (e.g. subscription list)
+床几;床机;将几;牀几	しょうぎ		0	0	camp stool; folding stool
+順々に;順順に	じゅんじゅんに		5	0	in order; in turn
+円ら	つぶら		0	1	round and cute (esp. of eyes)
+爆ぜる;罅ぜる	はぜる	1	0	0	to burst open; to pop; to split
+丸い;円い	まるい;まろい	i	6	0	round; circular; spherical|curved; smooth|harmonious; calm; peaceful; amiable
+丸顔;円顔	まるがお		1	0	round face; moon face
+憂鬱;憂うつ;憂欝;悒鬱;幽鬱;幽欝;悒欝	ゆううつ		5	0	depression; melancholy; dejection; gloom
+友誼;友宜	ゆうぎ		1	0	friendship; friendly relations; fellowship
+雄姿	ゆうし		1	0	majestic figure; imposing figure; impressive appearance; magnificent appearance
+勇退;優退	ゆうたい		4	0	bowing out; retiring voluntarily
+郵便;〒	ゆうびん		7	0	mail service; postal service; mail; post|mail; postal matter; postal items
+幽冥;幽明	ゆうめい		0	0	semidarkness; deep and strange; hades; the present and the other world
+悠々;悠悠	ゆうゆう		6	0	quiet; calm; leisurely|distant; far off; boundless; endless|easily; comfortably; without difficulty
+幽々;幽幽	ゆうゆう		0	0	deep; dark
+有利;優利	ゆうり		7	0	advantageous; favourable; better; stronger|profitable; lucrative; gainful; paying
+行きずり;行き摺り;行き摩り	ゆきずり		0	0	passing; casual
+柚子;柚	ゆず;ゆ=柚;ゆう=柚;ユズ		4	1	yuzu (Citrus ichangensis x C. reticulata)
+由々しい;由由しい	ゆゆしい	i	1	0	grave; serious; alarming
+揺;揺り	ゆり		1	0	vibration; flickering; jolting; tremor
+揺りかご;揺り籠;揺り篭;揺籠;揺篭;揺り籃;揺籃	ゆりかご		5	1	cradle
+ゆりの木;百合の樹;百合の木;百合樹;百合木	ゆりのき;ユリノキ		0	1	tulip tree (Liriodendron tulipifera); tuliptree; yellow poplar
+湯沸かし;湯沸し;湯沸	ゆわかし		0	0	teakettle; kettle
+理屈;理窟	りくつ		7	0	theory; reason
+隆々;隆隆	りゅうりゅう		0	0	prosperous; flourishing; thriving|muscular; brawny
+了承;諒承;領承	りょうしょう		7	0	acknowledgement; acknowledgment; understanding (e.g. "please be understanding of the mess during our renovation"); noting
+分かち;分ち;別ち	わかち		4	0	distinction; differentiation; discrimination
+分かりきる;分かり切る;分り切る	わかりきる	5	0	0	to be evident; to be obvious; to understand completely
+分かりにくい;分かり難い;判りにくい;解りにくい;判り難い;解り難い;分かり悪い	わかりにくい	i	3	1	hard to understand; incomprehensible; unintelligible
+分かりやすい;分かり易い	わかりやすい	i	0	1	easy to understand
+分かる;解る;判る;分る	わかる	5	6	1	to understand; to comprehend; to grasp; to see|to become clear; to be known; to be discovered; to be realized|I know!; I think so too!
+分かれ争う;別れ争う	わかれあらそう	5	0	0	to quarrel and separate
+分かれ道;別れ道;わかれ道;分れ道;別れ路	わかれみち		1	0	branch road; forked road; branch; fork|crossroads (of a course of events); turning point; parting of the ways
+分かれる;分れる	わかれる	1	7	0	to branch; to fork; to diverge|to separate; to split; to divide|to disperse; to scatter
+分け前;別け前	わけまえ		1	0	share; portion; quota; cut
+嘆じる;歎じる	たんじる	1	0	0	to grieve; to lament; to deplore|to admire; to sigh in admiration
+嘆ずる;歎ずる	たんずる	1	0	0	to grieve; to lament; to deplore|to admire; to sigh in admiration
+行き過ぎ;行きすぎ	いきすぎ;ゆきすぎ		6	0	going too far; going to extremes
+行き過ぎる;行きすぎる;行過ぎる	いきすぎる;ゆきすぎる	1	4	0	to go too far; to go past|to go to extremes; to overdo it
+順路	じゅんろ		5	0	(regular) route; fixed route; specified route; suggested route
+有機物	ゆうきぶつ		6	0	organic matter
+湯のみ;湯呑み;湯飲み;湯呑;湯飲	ゆのみ		5	0	teacup
+揺るがす	ゆるがす	5	6	0	to shake; to swing; to sway; to shock
+指切り;指きり	ゆびきり		5	0	pinky swear; pinky promise; hooking each other's little fingers to confirm a promise
+ユダヤ教	ユダヤきょう		3	0	Judaism
+円相場	えんそうば		5	0	yen exchange rate
+逆転勝ち	ぎゃくてんがち		5	0	winning after defeat seems certain; coming from behind to win
+幽棲;幽栖	ゆうせい		0	0	living a quiet life in seclusion away from the masses
+諒察;亮察;了察	りょうさつ		0	0	consideration; taking into account; sympathy with
+べら棒;箆棒;篦棒;便乱坊	べらぼう;ベラボー		0	1	absurd; unreasonable; awful; terrible|fool; idiot
+順良;循良	じゅんりょう		0	0	good and obedient; gentle; meek
+順当	じゅんとう		5	0	proper; right; reasonable
+雄渾	ゆうこん		0	0	magnificent; sublime; vigorous; bold
+覆没	ふくぼつ		0	0	capsizing and sinking
+嘆美;歎美	たんび		0	0	admiration; adoration; extolling
+遊泳;游泳	ゆうえい		1	0	swimming; bathing|getting on in the world
+雄飛	ゆうひ		0	0	launching out; embarking upon (a career)
+誘引	ゆういん		1	0	enticement; inducement; attraction
+誘殺	ゆうさつ		0	0	seduction and killing
+遊食	ゆうしょく		0	0	living in idleness
+遊弋	ゆうよく		0	0	cruising; patrolling
+緩め;弛め;緩目	ゆるめ		0	1	somewhat loose
+分が悪い	ぶがわるい	i	0	0	at a disadvantage; in an unfavourable position; having poor prospects; standing little chance
+分遣隊	ぶんけんたい		0	0	detachment
+分筆	ぶんぴつ		0	0	subdivision of a lot
+円錐台	えんすいだい		0	0	truncated cone; frustum of a cone
+覆土	ふくど		1	0	covering seeds with soil
+分速	ふんそく		0	0	speed per minute
+逆徒	ぎゃくと		0	0	rebel; traitor
+帆影	ほかげ		0	0	sight of a sail (in the distance)
+有刺鉄線	ゆうしてっせん		0	0	barbed wire
+指の節	ゆびのふし		0	0	knuckle
+有機化学	ゆうきかがく		1	0	organic chemistry
+行き詰まる;行き詰る;行きづまる;行詰まる;行詰る	いきづまる;ゆきづまる	5	1	0	to come to a dead end; to come to a standstill; to reach a deadlock; to reach an impasse
+湯浴み;湯あみ	ゆあみ		0	0	(taking a) bath; hot spring cure
+順逆	じゅんぎゃく		0	0	right and wrong; loyalty and treason; obedience and disobedience
+遊学	ゆうがく		1	0	studying abroad; travelling to study; traveling to study
+遊楽	ゆうらく		0	0	amusement
+遊子	ゆうし		0	0	wanderer; traveller; traveler
+遊軍	ゆうぐん		0	0	reserve corps; flying squadron
+遊芸	ゆうげい		0	0	artistic accomplishments
+理解力	りかいりょく		0	0	(power of) understanding; comprehensive faculty
+理路	りろ		1	0	logic; reasoning; argument
+理想郷	りそうきょう		1	0	ideal land; earthly paradise; Utopia; Arcadia
+理容	りよう		1	0	barbering; haircutting; hairdressing
+隆鼻術	りゅうびじゅつ		0	0	cosmetic (plastic) surgery of the nose; rhinoplasty; nose job
+隆運	りゅううん		0	0	prosperity; good fortune
+遊覧	ゆうらん		4	0	sightseeing
+湯たんぽ;湯湯婆	ゆたんぽ		0	0	hot-water bottle
+逆潮	ぎゃくちょう;さかしお		0	0	weather tide; adverse current
+油紙	あぶらがみ;ゆし		0	0	oil paper; oiled paper
+帆布	はんぷ;ほぬの		0	0	sailcloth; canvas
+雪庇;雪ぴ	せっぴ;ゆきびさし=雪庇		0	0	overhanging snow; cornice
+行き倒れ	いきだおれ;ゆきだおれ		0	0	person collapsed and dying (dead) in the street
+行き帰り	ゆきかえり;いきかえり		1	0	going and returning (e.g. work, school); both ways
+湧出;涌出	ゆうしゅつ;ようしゅつ		1	0	gushing out; welling up; springing up
+逆比例	ぎゃくひれい		0	0	inverse proportion
+逆賊	ぎゃくぞく		0	0	rebel; traitor; insurgent
+油煙;油烟	ゆえん		0	0	lamp soot (smoke)
+油槽	ゆそう		0	0	oil tank
+愉悦	ゆえつ		0	0	joy; pleasure; delight
+誘蛾灯	ゆうがとう		0	0	light trap (for killing insects)
+融和	ゆうわ		5	0	harmony; reconciliation
+融点	ゆうてん		0	0	fusion point; melting point
+将兵	しょうへい		4	0	officers and men
+将帥	しょうすい		0	0	commander
+悠遠	ゆうえん		0	0	faraway; remoteness
+雪降り	ゆきふり		0	0	snowfall
+雪煙	ゆきけむり		0	0	spray of snow (smoke-like)
+雪下ろし;雪降ろし;雪おろし	ゆきおろし		0	0	wind blowing snow down a mountain|removing snow from the roof of a house
+有機体	ゆうきたい		0	0	organic body; organism
+夢物語	ゆめものがたり		1	0	account of a dream|fantastic story; wild tale; empty dream; pipe dream
+遊民	ゆうみん		0	0	idler; the unemployed
+遊離基	ゆうりき		0	0	free radical
+揺るぎ無い;揺るぎない	ゆるぎない	i	0	0	solid; firm; steady; unshakeable
+有力者	ゆうりょくしゃ		4	0	influential person; man of importance
+遊山	ゆさん		1	0	excursion; outing; picnic
+有産階級	ゆうさんかいきゅう		0	0	the propertied class; bourgeoisie
+雄性	ゆうせい		0	0	male characteristics; manliness
+郵政	ゆうせい		5	0	postal system
+遊星	ゆうせい		0	0	planet
+郵船	ゆうせん		1	0	mail boat
+雄図	ゆうと		0	0	ambitious plan (enterprise); grand project
+行きがけ;行き掛け;行掛	いきがけ;ゆきがけ		0	0	one's way; one's route
+夕月夜	ゆうづきよ;ゆうづくよ		0	0	evening moon; moonlit evening; moonlight evening
+有徳	うとく;ゆうとく		0	0	virtuous; rich
+有職;有識	ゆうしょく=有職;ゆうそく;ゆうしき=有職;ゆうそこ=有職		1	0	holding a job; being employed
+雄編;雄篇	ゆうへん		0	0	masterpiece
+嘆賞;嘆称;歎賞;歎称	たんしょう		0	0	admiration; praise
+円形劇場	えんけいげきじょう		0	0	amphitheater; amphitheatre
+遺言者	ゆいごんしゃ		0	0	testator
+遺言執行者	ゆいごんしっこうしゃ		0	0	executor
+遺言補足書	ゆいごんほそくしょ		0	0	codicil
+昆布出し	こんぶだし		0	0	soup stock made from kombu
+昆虫学者	こんちゅうがくしゃ		0	0	entomologist
+浴衣がけ;浴衣掛け;ゆかた掛け	ゆかたがけ		0	0	wearing a yukata; (in) one's informal summer kimono
+雪平鍋;行平鍋	ゆきひらなべ		0	0	light-coloured ceramic cooking pan with a lid and short spout|aluminum saucepan with a handle (usu. wooden) and often with snowflake-style embossed pattern (aluminium)
+行く先	ゆくさき;いくさき		1	0	destination|whereabouts|future; prospects
+行く行く	ゆくゆく		0	1	on the way; someday
+行き当たる;行き当る;行当たる;行当る	ゆきあたる;いきあたる	5	0	0	to hit; to run into; to light on; to strike into
+行き戻り	ゆきもどり		0	0	going and returning; divorced woman
+行きつ戻りつ	ゆきつもどりつ;いきつもどりつ		0	0	going up and down; going back and forth
+行く春	ゆくはる		0	0	the fading of spring
+行き悩む;行悩む	ゆきなやむ;いきなやむ	5	0	0	to reach an impasse or deadlock
+行きがかり;行き掛かり;行き掛り	いきがかり;ゆきがかり		0	0	(by force of) circumstances
+湧出量	ゆうしゅつりょう		0	0	output
+分子式	ぶんししき		0	0	molecular formula
+分光分析	ぶんこうぶんせき		0	0	spectroscopic analysis
+分析心理学	ぶんせきしんりがく		0	0	analytical psychology
+分相応	ぶんそうおう		0	0	within one's means
+分脈	ぶんみゃく		0	0	branch; offshoot; tributary; fork
+分割統治	ぶんかつとうち		0	0	divide and rule; divide and conquer
+分数式	ぶんすうしき		0	0	fractional expression
+分離課税	ぶんりかぜい		0	0	separate taxation
+分類目録	ぶんるいもくろく		0	0	classified catalog; classified catalogue
+分類法	ぶんるいほう		0	0	classification system; classification method
+分蘖;分けつ;分げつ;分糵	ぶんけつ=分蘖,分けつ,分糵;ぶんげつ=分蘖,分げつ,分糵		0	0	tiller; offshoot
+歩引き;分引き	ぶびき		0	0	discount
+逆上がり	さかあがり		0	0	(gymnastics) pulling oneself upward with a forward, circling movement; back hip circle
+逆毛	さかげ		0	0	back-combed hair; puffed up hair; teased hair
+逆手	ぎゃくて;さかて		4	0	underhand grip; backhand grip (e.g. in tennis)|unexpected twist; turning the tables (on an opponent)
+逆心	ぎゃくしん		0	0	treachery
+逆立てる	さかだてる	1	0	0	to stand on end (hair, fur); to bristle; to ruffle (up)
+逆光	ぎゃっこう		0	0	backlight (in photography, etc.); illumination (of the subject) from behind
+逆光線	ぎゃっこうせん;ぎゃくこうせん		0	0	backlight (in photography, etc.); illumination (of the subject) from behind
+逆作用	ぎゃくさよう		0	0	reaction; adverse effect
+逆臣	ぎゃくしん		0	0	treacherous retainer
+逆さ言葉	さかさことば		0	0	word said backwards; word of opposite meaning
+逆命題	ぎゃくめいだい		0	0	converse proposition
+逆波;逆浪	さかなみ;ぎゃくろう=逆浪;げきろう=逆浪		0	0	choppy seas; head sea
+逆性石鹸	ぎゃくせいせっけん		0	0	positive or antiseptic soap
+逆巻く	さかまく	5	0	0	to surge (water or waves)
+逆剃り	さかぞり		0	0	shaving against the grain
+逆宣伝	ぎゃくせんでん		0	0	counterpropaganda
+逆修	ぎゃくしゅ		0	0	holding a memorial service for oneself|an older person conducting a memorial service for a deceased, younger person
+逆剥け	さかむけ		0	1	hangnail
+逆捩じ;逆ねじ;逆捻	さかねじ		0	0	turning an object in the wrong direction|retort
+逆産	ぎゃくざん		0	0	baby born feet (or buttocks) first; breech birth
+逆落とし;逆落し	さかおとし		0	0	dropping (something) headfirst down a precipice|downhill rush; plunging down a precipice
+逆運	ぎゃくうん		0	0	bad luck; reverse of fortune
+逆順	ぎゃくじゅん		0	0	reverse order; following a contrary path
+逆夢	さかゆめ		0	0	a dream which is contradicted by reality
+逆さまつげ;逆さまつ毛;逆さ睫毛;さかさまつ毛;逆さ睫	さかさまつげ		0	0	turned-in eyelashes; ingrown eyelashes; trichiasis
+逆説的	ぎゃくせつてき		0	0	paradoxical
+逆関数;逆函数	ぎゃくかんすう		0	0	inverse function
+逆縁	ぎゃくえん		0	0	bad deed which ultimately results in the creation of a good Buddhist|older person conducting a funeral service for a younger relative, in particular, a parent for a child
+逆ざや;逆鞘;逆ザヤ	ぎゃくざや=逆ざや,逆鞘;ぎゃくザヤ=逆ザヤ		0	0	(discount rate) negative spread; loss margin; back spread; downturn
+逆輸出	ぎゃくゆしゅつ		0	0	reexportation
+油圧	ゆあつ		1	0	oil pressure; hydraulics
+油圧器	ゆあつき		0	0	hydraulic equipment
+油状	ゆじょう		0	0	oily
+油性	ゆせい		1	0	oil-based
+油性塗料	ゆせいとりょう		0	0	oil-based paint
+油単	ゆたん		0	0	oilcloth
+油送船;油槽船	ゆそうせん		0	0	an oil tanker
+油送管	ゆそうかん		0	0	oil pipeline
+油剤	ゆざい		0	0	oil-based (or greasy) medicine
+油脂工業	ゆしこうぎょう		0	0	the oil and fat industry
+油彩	ゆさい		4	0	oil painting
+油然	ゆうぜん		0	0	welling or bubbling up
+油層	ゆそう		0	0	an oil stratum
+癒合	ゆごう		0	0	agglutination; adhesion
+諭告	ゆこく		0	0	admonition; public announcement
+輸入手形	ゆにゅうてがた		0	0	an import bill
+輸入制限	ゆにゅうせいげん		0	0	import restrictions
+輸入品	ゆにゅうひん		0	0	imported goods
+輸入港	ゆにゅうこう		0	0	port of entry
+輸入割り当て制度	ゆにゅうわりあてせいど		0	0	an import quota system
+輸入割り当て制	ゆにゅうわりあてせい		0	0	an import quota system
+輸入税	ゆにゅうぜい		0	0	import duties
+輸入超過	ゆにゅうちょうか		0	0	excess of imports
+輸入課徴金	ゆにゅうかちょうきん		0	0	surcharge on imports
+輸出手形	ゆしゅつてがた		0	0	an export bill
+輸出制限	ゆしゅつせいげん		0	0	export restrictions
+輸出保険	ゆしゅつほけん		0	0	export insurance
+輸出信用状	ゆしゅつしんようじょう		0	0	export letter of credit
+輸出品	ゆしゅつひん		0	0	exported goods
+輸出港	ゆしゅつこう		0	0	export port
+輸出検査	ゆしゅつけんさ		0	0	export inspection
+輸出税	ゆしゅつぜい		0	0	export duties
+輸出超過	ゆしゅつちょうか		1	0	excess of exports
+輸卵管	ゆらんかん		0	0	oviduct; Fallopian tubes
+輸尿管	ゆにょうかん		0	0	ureter
+輸送船	ゆそうせん		0	0	transport ship; troop ship
+輸送量	ゆそうりょう		0	0	traffic; volume or quantity of goods transported
+輸送費	ゆそうひ		0	0	shipping charges; transportation expenses
+輸精管	ゆせいかん		0	0	spermatic duct; vas deferens; spermaduct
+誘拐罪	ゆうかいざい		0	0	(the crime of) kidnapping (kidnaping)
+誘導体	ゆうどうたい		0	0	derivative
+誘導弾	ゆうどうだん		0	0	guided missile
+誘導尋問	ゆうどうじんもん		0	0	leading question
+誘導電流	ゆうどうでんりゅう		0	0	induced current
+猶予期間	ゆうよきかん		0	0	grace period; moratorium
+野太い;篦太い;箆太い	のぶとい	i	0	0	audacious; daring; bold; impudent|throaty (voice); rough; deep; hoarse
+唯名論	ゆいめいろん		0	0	nominalism
+唯物史観	ゆいぶつしかん		0	0	historical materialism
+唯物弁証法	ゆいぶつべんしょうほう		0	0	dialectical materialism
+堆朱	ついしゅ		0	0	red lacquerware with patterns carved in relief
+堆積作用	たいせきさよう		0	0	sedimentation
+堆積学	たいせきがく		0	0	sedimentology
+堆積岩	たいせきがん		0	0	sedimentary rock
+堆積物	たいせきぶつ		0	0	sediment; deposit
+堆積層	たいせきそう		0	0	sedimentary layer
+堆積輪廻	たいせきりんね		0	0	cycle of sedimentation
+融通手形	ゆうずうてがた		0	0	an accommodation bill
+融通無碍;融通無礙	ゆうずうむげ;ゆうづうむげ		0	0	free, unfettered and flexible; versatile; adaptable
+融解点	ゆうかいてん		0	0	melting point
+融解熱	ゆうかいねつ		0	0	the heat of fusion
+脆性	ぜいせい		0	0	brittleness
+脆弱性;ぜい弱性	ぜいじゃくせい		0	0	vulnerability; weakness; fragility
+漆負け	うるしまけ		0	0	poison ivy rash; urushiol-induced contact dermatitis; toxicodendron dermatitis; rhus dermatitis
+漆絵	うるしえ		0	0	a lacquer painting
+皆伝	かいでん		0	0	initiation into an art or discipline
+皆兵	かいへい		0	0	universal conscription
+皆兵制度	かいへいせいど		0	0	system of universal conscription
+皆皆様;皆々様	みなみなさま		0	0	Ladies and Gentlemen!; all of you; everyone
+皆納	かいのう		0	0	full payment of a tax
+皆勤賞	かいきんしょう		0	0	prize for perfect attendance
+結納金	ゆいのうきん		0	0	betrothal money
+結い綿	ゆいわた		0	0	traditional hairstyle worn by unmarried women
+順応性	じゅんのうせい;じゅんおうせい		0	0	adaptability; flexibility
+順法闘争	じゅんぽうとうそう		0	0	labor slowdown; labour slowdown
+順送り	じゅんおくり		1	0	sending or passing along
+夕化粧	ゆうげしょう		0	0	evening makeup
+夕月	ゆうづき		0	0	the evening moon
+夕凪	ゆうなぎ		0	0	evening calm
+夕明り	ゆうあかり		0	0	lingering light of evening
+夕菅	ゆうすげ		0	0	daily lily
+夕晴れ	ゆうばれ		0	0	a clear evening
+夕餉	ゆうげ		0	0	evening meal; supper; dinner
+夕靄	ゆうもや		0	0	evening haze or mist
+友禅染;友禅染め	ゆうぜんぞめ		1	0	type of dyeing method or pattern; silk printed by the Yuzen process
+有孔虫	ゆうこうちゅう		0	0	foraminifer; foraminiferan
+有夫	ゆうふ		0	0	having a husband; being married
+有半	ゆうはん		0	0	half again of a designated unit
+有史	ゆうし		1	0	recorded in history; historical
+有史以来	ゆうしいらい		0	0	since the dawn of history
+有功章	ゆうこうしょう		0	0	medal for merit
+有司	ゆうし		0	0	public servant; government official
+有気音	ゆうきおん		0	0	aspirate; aspirated consonant
+有色	ゆうしょく		0	0	colored; coloured
+有色野菜	ゆうしょくやさい		0	0	brightly colored vegetables; brightly coloured vegetables
+有名税	ゆうめいぜい		0	0	price of fame; penalty of greatness
+有余	ゆうよ		0	0	a little more than; a little over; upwards of
+有形文化財	ゆうけいぶんかざい		0	0	tangible cultural properties
+有形財産	ゆうけいざいさん		0	0	tangible assets
+有形無形	ゆうけいむけい		0	0	tangible and intangible; material and spiritual
+有声音化	ゆうせいおんか		0	0	vocalization; vocalisation
+有事	ゆうじ		4	0	emergency
+有事立法	ゆうじりっぽう		0	0	legislation to deal with emergencies
+有価	ゆうか		0	0	valuable (object); negotiable (instrument)
+有効需要	ゆうこうじゅよう		0	0	effective demand
+有性	ゆうせい		0	0	sexual
+有限花序	ゆうげんかじょ		0	0	definite inflorescence
+有限級数	ゆうげんきゅうすう		0	0	finite series
+有限責任	ゆうげんせきにん		0	0	limited liability
+有畜農業	ゆうちくのうぎょう		0	0	farming complemented by raising livestock
+有害食品	ゆうがいしょくひん		0	0	harmful food
+有配	ゆうはい		0	0	dividend-paying (stock)
+有視界飛行	ゆうしかいひこう		0	0	visual flight
+有産	ゆうさん		0	0	propertied; monied
+有袋動物	ゆうたいどうぶつ		0	0	a marsupial
+有期	ゆうき		0	0	definite (period or term)
+有期年金	ゆうきねんきん		0	0	fixed-term annuity
+有期刑	ゆうきけい		0	0	definite term (of a prison sentence)
+有税	ゆうぜい		1	0	taxable
+有税品	ゆうぜいひん		0	0	taxable goods
+有閑	ゆうかん		0	0	leisured
+有閑階級	ゆうかんかいきゅう		0	0	the leisured class
+有蓋	ゆうがい		0	0	covered; roofed; lidded
+有蓋貨車	ゆうがいかしゃ		0	0	boxcar
+有煙炭	ゆうえんたん		0	0	soft or bituminous coal
+有意的	ゆういてき		0	0	intentional; significant
+有意差	ゆういさ		0	0	significant difference; statistical significance
+有資格者	ゆうしかくしゃ		0	0	licensed or qualified or eligible person
+有鉤条虫	ゆうこうじょうちゅう		0	0	pork tapeworm (Taenia solium)
+有線電信	ゆうせんでんしん		0	0	wire telegraph
+有機水銀中毒	ゆうきすいぎんちゅうどく		0	0	organic mercury poisoning
+有機化合物	ゆうきかごうぶつ		1	0	organic compound
+有機的	ゆうきてき		1	0	organic|coordinated; working in a coordinated fashion
+有機農業	ゆうきのうぎょう		0	0	organic farming
+有蹄類	ゆうているい		0	0	ungulates
+有償契約	ゆうしょうけいやく		0	0	an onerous contract; contract made for a consideration
+有職者	ゆうしょくしゃ		0	0	employed person
+有職故実	ゆうそくこじつ		0	0	studies in usages and practices of the ancient court and military households
+有識	ゆうしき		0	0	well-informed; learned
+宥和政策	ゆうわせいさく		0	0	appeasement policy
+郵券	ゆうけん		0	0	postage stamp
+郵便切手	ゆうびんきって		1	0	postage stamp
+郵便年金	ゆうびんねんきん		0	0	postal annuity
+郵便車	ゆうびんしゃ		0	0	mail truck
+郵便受け;郵便受	ゆうびんうけ		1	0	mailbox; letter box; letterbox; mail slot
+郵便船	ゆうびんせん		0	0	mail boat
+郵便はがき;郵便葉書	ゆうびんはがき		0	0	postcard
+郵便箱	ゆうびんばこ		0	0	mailbox
+覆滅	ふくめつ		0	0	ruination
+覆審	ふくしん		0	0	judicial review
+覆輪	ふくりん		0	0	ornamental border
+指人形	ゆびにんぎょう		0	0	hand puppet; glove puppet
+指折り;指折	ゆびおり		1	0	leading; prominent; eminent; foremost|counting on one's fingers
+指相撲	ゆびずもう		0	0	thumb wrestling
+ゆで卵;ゆで玉子;茹で卵;茹で玉子	ゆでたまご		0	0	boiled egg
+夢占い	ゆめうらない		0	0	oneiromancy; dream fortune-telling
+夢合わせ	ゆめあわせ		0	0	dream reading
+夢判断	ゆめはんだん		0	0	interpretation of dreams; dream reading; oneirocriticism; oneiroscopy|The Interpretation of Dreams (book by Sigmund Freud, 1900)
+夢見	ゆめみ		1	0	having a dream
+夢枕	ゆめまくら		0	0	at the bedside where one dreams
+夢現;夢うつつ	ゆめうつつ		0	0	half asleep and half awake; trance|dream and reality
+夢解き	ゆめとき		0	0	dream interpretation
+夢路	ゆめじ		0	0	dreamland; land of Nod; realm of dreams
+夢語り	ゆめがたり		0	0	account of a dream|fantastic story; wild tale; empty dream; pipe dream
+湯口	ゆぐち		0	0	hot-water tap; hot spring
+湯女	ゆな		0	0	women who assist bathers at hot-springs resorts
+湯あたり;湯当たり;湯中り	ゆあたり		0	0	dizziness caused by prolonged hot bath
+湯文字	ゆもじ;いもじ		0	0	woman's loincloth (worn as a kimono underskirt)|single-layer absorbent bathrobe (worn during or after a bath)
+湯水	ゆみず		1	0	hot and cold water|abundant item; plentiful item
+湯加減	ゆかげん		0	0	water temperature (esp. bath)
+湯玉	ゆだま		0	0	bubbles in boiling water
+湯冷まし	ゆざまし		0	0	boiled water which has cooled
+湯冷め	ゆざめ		0	0	feeling chilly after taking a bath
+湯花;湯華	ゆばな		0	0	hot-springs mineral deposits (resembling flowers); flowers of sulphur; geyserite
+湯の花;湯の華	ゆのはな		0	0	hot-springs mineral deposits (resembling flowers); flowers of sulphur; geyserite
+湯巻き	ゆまき		0	0	garment worn by nobles when bathing
+湯垢;湯あか	ゆあか		0	0	scale (i.e. hard water coating in a kettle, etc.); fur
+湯屋;斎屋	ゆや		0	0	public bathhouse|building with a bath (esp. in a shrine or temple)
+湯疲れ	ゆづかれ		0	0	weariness caused by prolonged hot bath
+湯通し	ゆどおし		0	0	soaking fabric in lukewarm water (to soften and remove starch); desizing; moistening with steam|blanching (food); parboiling food
+湯葉;湯波;油皮;豆腐皮	ゆば		0	0	tofu skin; dried beancurd; delicacy made from the skin of gently boiled soybean milk
+湯煮	ゆに		0	0	boiling (e.g. food)
+湯煙;湯けむり	ゆけむり		0	0	steam
+湯煎;湯せん	ゆせん		0	0	warming (something) in a vessel placed in hot water
+湯銭	ゆせん		0	0	fee for public bath
+湯のし;湯熨;湯熨斗	ゆのし		0	0	steam ironing
+湯灌;湯潅	ゆかん		0	0	washing a corpse for burial
+理外	りがい		0	0	supra-rational
+理事会	りじかい		0	0	board of directors; board of trustees
+理知的	りちてき		0	0	intellectual
+理屈っぽい	りくつっぽい	i	0	0	argumentative
+理屈屋	りくつや		0	0	quibbler
+理性的	りせいてき		1	0	rational
+理神論	りしんろん		0	0	deism
+理財	りざい		0	0	finance; economy
+理財家	りざいか		0	0	financier
+理想化	りそうか		0	0	idealization; idealisation
+理想型	りそうけい		0	0	ideal type
+理想家	りそうか		0	0	idealist
+理数	りすう		1	0	science and mathematics
+理詰め;理詰	りづめ		1	0	reasoning; logic; persuasion
+理路整然	りろせいぜん		0	0	logical; cogent; well-reasoned
+理論的	りろんてき		0	0	theoretical
+理論物理学	りろんぶつりがく		0	0	theoretical physics
+理論家	りろんか		0	0	theorist
+理論闘争	りろんとうそう		0	0	theoretical dispute
+爆心	ばくしん		1	0	center of an explosion; centre of an explosion
+爆音	ばくおん		4	0	(sound of an) explosion or detonation; roar (of a machine)
+爆弾声明	ばくだんせいめい		0	0	bombshell announcement
+爆裂弾	ばくれつだん		0	0	bomb; bombshell
+爆傷	ばくしょう		0	0	injuries caused by an explosion; injuries caused by an bombing
+将士	しょうし		0	0	officers and men
+将卒	しょうそつ		0	0	officers and men
+将軍家	しょうぐんけ		1	0	family positioned to accede to the shogunate
+将軍職	しょうぐんしょく		0	0	the shogunate
+将星	しょうせい		0	0	commander
+床上	ゆかうえ		1	0	on a floor; above floor level
+床上浸水	ゆかうえしんすい		0	0	inundation above floor level
+床面積	ゆかめんせき		0	0	floor space
+床暖房	ゆかだんぼう		0	0	floor heating; underfloor heating
+床運動	ゆかうんどう		0	0	floor exercises
+境域;疆域	きょういき		0	0	boundary; border; precinct; grounds
+帆前船	ほまえせん		0	0	sailboat; sailing boat
+帆桁	ほげた		0	0	(sail) yard; boom
+帆掛け船;帆掛船;帆かけ船	ほかけぶね		0	0	sailboat
+帆綱	ほづな		0	0	halyard
+憂鬱質	ゆううつしつ		0	0	susceptibility to depression
+優生手術	ゆうせいしゅじゅつ		0	0	eugenic sterilization; eugenic sterilisation
+優生保護法	ゆうせいほごほう		1	0	Eugenic Protection Act
+優先株主	ゆうせんかぶぬし		0	0	holder of preferred stock
+幽門狭窄	ゆうもんきょうさく		0	0	pyloric stenosis
+幽遠	ゆうえん		0	0	deep and remote
+遊休施設	ゆうきゅうしせつ		0	0	unused facilities or equipment
+遊行	ゆうこう		0	0	gadding around; gallivanting; tour|wandering; walking aimlessly
+遊技	ゆうぎ		1	0	games; pastimes
+遊技場;遊戯場	ゆうぎじょう		0	0	amusement center (centre); game arcade; gambling hall
+遊吟	ゆうぎん		0	0	wandering minstrel
+遊泳術	ゆうえいじゅつ		0	0	how to get along in the world; how to get on in life; how to swim
+遊歩	ゆうほ		4	0	walk; promenade
+遊牧民	ゆうぼくみん		0	0	nomad
+遊金	ゆうきん		0	0	idle money; idle capital
+遊侠;游侠	ゆうきょう		0	0	chivalrous person
+遊軍記者	ゆうぐんきしゃ		0	0	roving reporter
+遊客	ゆうかく		0	0	sightseer; playboy; frequenter of red-light districts
+遊動円木	ゆうどうえんぼく		0	0	swinging log; horizontal bar
+遊猟	ゆうりょう		0	0	hunting
+遊惰	ゆうだ		0	0	indolence
+遊資	ゆうし		0	0	idle funds; idle capital
+遊歴	ゆうれき		0	0	tour
+遊撃隊	ゆうげきたい		0	0	commando unit
+遊蕩児	ゆうとうじ		0	0	debauched person
+遊戯的	ゆうぎてき		0	0	playful
+遊興税	ゆうきょうぜい		0	0	entertainment tax
+遊興費	ゆうきょうひ		0	0	entertainment expenses
+遊覧地	ゆうらんち		0	0	resort
+遊覧客	ゆうらんきゃく		0	0	sightseer; tourist
+遊離基反応	ゆうりきはんのう		0	0	reaction of free radicals
+雄心	ゆうしん;おごころ		0	0	heroic spirit; brave heart; aspiration; ambition
+雄志	ゆうし		0	0	great ambition; lofty aspiration
+雄勁	ゆうけい		0	0	vigorous; powerful
+雄峰	ゆうほう		0	0	majestic mountain
+雄途	ゆうと		0	0	brave enterprise
+雄偉	ゆうい		0	0	magnificent
+弓手;左手	ゆんで		0	0	one's left hand; bow hand
+弓矢八幡	ゆみやはちまん		0	0	god of war
+弓取り式;弓取式	ゆみとりしき		0	0	bow-twirling ceremony at the end of a day of sumo wrestling
+弓師	ゆみし		0	0	bow maker; bowyer
+弓張り;弓張	ゆみはり		0	0	stringing a bow; person who strings bows|crescent moon|paper lantern with a bow-shaped handle
+弓張り月	ゆみはりづき		0	0	crescent moon
+弓張り提灯;弓張提灯	ゆみはりぢょうちん		0	0	paper lantern with bow-shaped handle
+弓勢	ゆんぜい		0	0	strength needed to pull back a bow
+譲り合い;譲合	ゆずりあい		0	0	compromise; mutual concessions; give-and-take
+譲り状	ゆずりじょう		0	0	deed of transfer
+譲渡人	じょうとにん;ゆずりわたしにん		0	0	transferor; assignor
+譲葉;交譲木;楪	ゆずりは;ユズリハ		0	1	false daphne (Daphniphyllum macropodum); yuzuriha
+雪の下	ゆきのした;ユキノシタ		0	1	strawberry saxifrage (Saxifraga stolinifera); mother-of-thousands; creeping saxifrage; strawberry geranium
+雪女郎	ゆきじょろう		0	0	snow woman
+雪山	ゆきやま;せつざん;せっさん;せっせん		1	0	snowy mountain; permanently snow-covered mountain|pile of snow|Himalayas
+雪化粧	ゆきげしょう		0	0	coating of snow; blanket of snow
+雪玉;雪だま	ゆきだま		0	0	snowball
+雪目	ゆきめ		0	0	snow blindness
+雪肌;雪膚	ゆきはだ;せっき=雪肌;せっぷ=雪膚		0	0	snow's surface|lily-white skin; fair skin
+雪靴;雪沓;雪ぐつ	ゆきぐつ		0	0	snow boots|yuki-gutsu; traditional Japanese snow boots made of straw
+雪折れ	ゆきおれ		0	0	breaking under the weight of snow
+雪投げ	ゆきなげ		0	0	snowball fight
+雪花;雪華	ゆきばな=雪花;せっか		0	0	snowflake
+雪囲い	ゆきがこい		0	0	snowshed
+雪見灯籠	ゆきみどうろう		0	0	three-legged stone lantern
+雪見酒	ゆきみざけ		0	0	sake drunk while viewing a snowy scene
+雪見障子	ゆきみしょうじ		0	0	shoji with glass window behind a sliding bottom half
+雪兎;雪うさぎ	ゆきうさぎ;ユキウサギ		0	1	mountain hare (Lepus timidus); blue hare; tundra hare; variable hare|hare made of snow
+雪空	ゆきぞら		0	0	snow-laden sky
+雪あかり;雪明り;雪明かり	ゆきあかり		0	0	brightness of snow; reflected light of snow; (by) snow light
+雪柳	ゆきやなぎ		0	0	Thunberg spirea; Spirea thunbergii
+雪除け;雪よけ	ゆきよけ		0	0	snow fence; snowbreak
+雪遊び	ゆきあそび		0	0	playing in the snow
+雪割り草;雪割草	ゆきわりそう;ユキワリソウ		0	0	hepatica (Hepatica nobilis var. japonica); liverleaf; liverwort|bird's-eye primrose (Primula farinosa subsp. modesta); mealy primrose
+雪晴れ	ゆきばれ		0	0	clear weather after snowfall
+雪景色	ゆきげしき		1	0	snow scene; snowscape; snowy landscape
+雪雲	ゆきぐも		0	0	snow-laden clouds
+雪催い	ゆきもよい		0	0	threatening to snow
+雪かき;雪掻き;雪搔き	ゆきかき		0	0	snow shoveling (shovelling); snow clearing; snow removal|snow shovel; snow plow; snow plough
+雪模様	ゆきもよう		0	0	weather portending snow|snowflake pattern
+雪質	ゆきしつ		0	0	snow's quality
+雪つぶて;雪礫	ゆきつぶて		0	0	snowball
+結い上げる;結上げる	ゆいあげる	1	0	0	to wear one's hair up; to arrange one's hair
+指折り数える	ゆびおりかぞえる	1	0	0	to count on one's fingers|to count down the days (in anticipation); to look forward to
+湯引く	ゆびく	5	0	0	to parboil; to scald
+湯がく;湯掻く;茹がく;湯搔く	ゆがく	5	0	0	to parboil; to scald
+揺り返す	ゆりかえす	5	0	0	to shake back
+隆昌	りゅうしょう		0	0	prosperity
+締め;〆	しめ		4	0	tie up; bind; fastening; tightening|sum; total amount; total|judo choking (strangling) techniques|last meal eaten when going restaurant hopping|completion; conclusion; rounding off
+誘爆	ゆうばく		1	0	induced explosion; secondary explosion
+有尾類	ゆうびるい		0	0	urodeles (tailed amphibians)
+故あって;故有って	ゆえあって		0	0	for a certain reason; owing to unavoidable circumstances
+揺らめく	ゆらめく	5	0	0	to flicker; to quiver; to waver; to sway
+揺さぶり;揺さ振り	ゆさぶり		4	0	shaking; jolting|shaking up (e.g. one's adversary); flustering (someone)
+湧水	ゆうすい		4	0	spring; welling of water
+右筆;祐筆	ゆうひつ		0	0	private secretary; amanuensis
+漆かぶれ;漆瘡れ;漆瘡	うるしかぶれ		0	0	poison ivy rash; urushiol-induced contact dermatitis; toxicodendron dermatitis; rhus dermatitis
+円熟した	えんじゅくした		0	0	mellow; mature; fully developed; ripe
+円を描く	えんをえがく	5	0	0	to make a circle (e.g. draw, paint, describe, walk, drive, etc.)
+円を成す	えんをなす	5	0	0	to form a circle
+覆い隠す;おおい隠す;覆いかくす	おおいかくす	5	0	0	to mask; to cover; to cloak; to hide
+熊の胆;熊胆	くまのい;ゆうたん=熊胆		0	0	bear's gall (used as medicine for the stomach); bear's bile
+逆旅	げきりょ		0	0	inn
+逆になる	ぎゃくになる	5	0	0	to become inverted; to become reversed
+漆工	しっこう		0	0	japanning; lacquer work
+締め切り日;締切日;〆切日;乄切日	しめきりび		1	0	time limit; closing day; deadline
+将棋指し	しょうぎさし		0	0	shogi player
+将棋の駒	しょうぎのこま		0	0	shogi piece
+将中に将たる	しょうちゅうにしょうたる		0	0	to be a leader among leaders
+唆し	そそのかし		0	1	instigation
+嘆;歎	たん		0	0	sigh|grief; lamentation
+分が薄い	ぶがうすい		0	0	thin
+分相機	ぶんそうき		0	0	phase splitter
+分に過ぎた;分にすぎた	ぶんにすぎた		0	0	above one's means (station); undue
+恣;擅;縦;肆	ほしいまま		0	1	selfish; self-indulgent; arbitrary
+円で囲む;丸で囲む	まるでかこむ;えんでかこむ=円で囲む	5	0	0	to enclose (a word, letter, symbol, etc.) with a circle
+唯物主義	ゆいぶつしゅぎ		0	0	materialism
+有為の材	ゆういのざい		0	0	able person; person of talent
+勇気を奮い起こす	ゆうきをふるいおこす	5	0	0	to muster up one's courage
+憂虞	ゆうぐ		0	0	anxiety; fear
+優弧	ゆうこ		0	0	superior (major) arc
+遊失	ゆうしつ		0	0	shortstop error
+有衆	ゆうしゅう		0	0	the multitudes; the people
+優勝を争う	ゆうしょうをあらそう	5	0	0	to contend for victory
+侑食	ゆうしょく		0	0	assisting at dinner; dining with a superior
+夕食抜き	ゆうしょくぬき		0	0	without having supper
+友人間	ゆうじんかん		0	0	among one's friends
+友人を訪ねる	ゆうじんをたずねる	1	0	0	to call on a friend
+優性形質	ゆうせいけいしつ		0	0	dominant character
+融接	ゆうせつ		0	0	fusion welding
+雄断	ゆうだん		0	0	manly decision
+郵貯	ゆうちょ		5	0	postal (post-office) savings (deposit)
+誘電子	ゆうでんし		0	0	(electrical) inductor
+裕度	ゆうど		0	0	electrical tolerance
+雄武	ゆうぶ		0	0	bravery
+右文	ゆうぶん		0	0	respect for literary culture
+遊冶郎	ゆうやろう		0	0	libertine; man of pleasure
+悠々自適の生活;悠悠自適の生活	ゆうゆうじてきのせいかつ		0	0	life free from worldly cares
+邑落	ゆうらく		0	0	hamlet
+有力馬	ゆうりょくば		0	0	hopeful (promising or strong) candidate
+融朗	ゆうろう		0	0	brightness; clearness
+誘惑に負ける	ゆうわくにまける	1	0	0	to yield to temptation; to succumb
+勇を鼓す	ゆうをこす	5	0	0	to screw up one's courage; to take heart
+雪を丸める	ゆきをまるめる	1	0	0	to make a snowball
+輸銀	ゆぎん		4	0	import-export bank
+癒傷組織	ゆしょうそしき		0	0	wound-healing tissue
+愉色	ゆしょく		0	0	cheerful expression; pleased look
+輸入盤	ゆにゅうばん		0	0	imported disk (record, blu-ray, game, etc.)
+指を詰める	ゆびをつめる	1	0	0	to cut off a finger (as an act of apology)|to catch one's finger (in a door, etc.)
+弓なりになる;弓形になる	ゆみなりになる	5	0	0	to arch; to be curved; to become bow-shaped; to bend backward
+弓を引く	ゆみをひく	5	0	0	to draw a bow|to oppose; to defy; to disobey one's superiors; to rebel
+夢を結ぶ	ゆめをむすぶ	5	0	0	to sleep; to fall asleep
+緩やかに進む	ゆるやかにすすむ	5	0	0	to proceed slowly
+理解を深める	りかいをふかめる	1	0	0	to cultivate a better understanding
+理外の理	りがいのり		0	0	transcendental reason
+理学修士	りがくしゅうし		0	0	Master of Science
+理が非でも	りがひでも		0	0	by fair means or foul; right or wrong
+理性に訴える	りせいにうったえる	1	0	0	to appeal to one's reason
+理のある	りのある		0	0	justifiable; warranted; reasonable
+隆替	りゅうたい		0	0	rise and decline
+分かちがたい;分かち難い	わかちがたい	i	0	0	inseparable
+分かれ	わかれ		1	0	offshoot; branch; fork
+脆弱;ぜい弱	ぜいじゃく		4	0	weak; frail; fragile
+逆転分布係数	ぎゃくてんぶんぷけいすう		0	0	population inversion factor
+分散補償量計算シート	ぶんさんほしょうりょうけいさんシート		0	0	dispersion compensation calculation sheet
+有限状態文法	ゆうげんじょうたいぶんぽう		0	0	finite-state grammar
+	ユミル		0	0	Ymir (giant in Norse mythology)
+皆既月食	かいきげっしょく		0	0	total eclipse of the Moon
+逆転層	ぎゃくてんそう		0	0	inversion layer
+指使い;指遣い	ゆびづかい		0	0	fingering (of a musical instrument)
+順応力	じゅんのうりょく		0	0	adaptability; capacity for adaptation
+嘆願書	たんがんしょ		0	0	(written) petition
+爆弾発言	ばくだんはつげん		0	0	bombshell announcement (statement)
+復刻版;覆刻版;複刻版;復刻板	ふっこくばん		1	0	facsimile edition; reprint
+分解写真	ぶんかいしゃしん		0	0	photographic playback
+分解修理	ぶんかいしゅうり		0	0	(complete) overhaul
+分子生物学	ぶんしせいぶつがく		0	0	molecular biology
+分隊長	ぶんたいちょう		0	0	squad leader; divisional officer
+分布図	ぶんぷず		0	0	distribution map; distribution diagram
+分離派	ぶんりは		0	0	separatists; secessionists
+分類基準	ぶんるいきじゅん		0	0	classificatory criterion
+分列行進	ぶんれつこうしん		0	0	marching in file
+愉快犯	ゆかいはん		0	0	crime committed for fun; criminal who takes delight in people's reaction to his crimes
+油圧計	ゆあつけい		0	0	oil pressure gauge
+輸送機関	ゆそうきかん		0	0	(means of) transport
+輸送力	ゆそうりょく		0	0	carrying power; transportation (carrying) capacity
+輸入業者	ゆにゅうぎょうしゃ		0	0	importer; import merchant (trader); importing firm
+輸入自由化	ゆにゅうじゆうか		0	0	liberalization of imports; liberalisation of imports
+優勝決定戦	ゆうしょうけっていせん		0	0	deciding match (in a competition for a cup (pennant))
+優勝候補	ゆうしょうこうほ		0	0	favorite (top choice) for the championship (favourite); best bet for the title
+優勝戦	ゆうしょうせん		0	0	championship tournament; finals
+優先事項	ゆうせんじこう		0	0	priority matter
+優先席	ゆうせんせき		0	0	priority seat; courtesy seat; seat provided in trains, buses, etc. for the use of the disabled, young children, the elderly, pregnant women, etc.
+優良店	ゆうりょうてん		0	0	store holding a special commendation (e.g. from the mayor)
+友好関係	ゆうこうかんけい		0	0	(establish) friendly (cordial) relations (with, between); (form) friendship (e.g. with a nation)
+有価物	ゆうかぶつ		0	0	valuables
+有害物質	ゆうがいぶっしつ		0	0	toxic substance
+有機農法	ゆうきのうほう		0	0	organic agriculture (farming)
+有機肥料	ゆうきひりょう		1	0	organic fertilizer; organic fertiliser
+有限集合	ゆうげんしゅうごう		0	0	finite set
+有効期間	ゆうこうきかん		0	0	term of validity; period for which something is valid (e.g. ticket)
+有効打	ゆうこうだ		0	0	telling blow
+有罪判決	ゆうざいはんけつ		0	0	guilty verdict; judgment of guilty (judgement)
+有性生殖	ゆうせいせいしょく		0	0	sexual reproduction; zoogamy
+有声子音	ゆうせいしいん		0	0	voiced consonant
+有線通信	ゆうせんつうしん		0	0	cable communications
+有望株	ゆうぼうかぶ		0	0	hopeful stock (share)
+有名校	ゆうめいこう		0	0	famous school or university
+有理関数	ゆうりかんすう		0	0	rational function
+有料駐車場	ゆうりょうちゅうしゃじょう		0	0	toll parking lot; toll car park
+誘拐事件	ゆうかいじけん		0	0	kidnapping; kidnaping
+誘導電動機	ゆうどうでんどうき		0	0	induction motor
+遊休地	ゆうきゅうち		0	0	idle land
+遊覧飛行	ゆうらんひこう		0	0	sightseeing flight
+郵便書簡	ゆうびんしょかん		0	0	letter-card
+郵便小包	ゆうびんこづつみ		0	0	parcel
+郵便振替	ゆうびんふりかえ		0	0	postal transfer
+理科大学	りかだいがく		0	0	college of science
+理学博士	りがくはかせ;りがくはくし		0	0	Doctor of Science; DSc
+理工科	りこうか		0	0	department of science and technology
+理工系	りこうけい		0	0	science and technology
+理事国	りじこく		0	0	member country of the executive committee in an international organization (organisation)
+理想論	りそうろん		0	0	idealistic thought (argument)
+理論体系	りろんたいけい		0	0	body of theory
+了解事項	りょうかいじこう		0	0	understanding (between the two)
+丸屋根;円屋根	まるやね		0	0	dome; vaulted roof; cupola
+逆回転	ぎゃくかいてん		0	0	spinning the opposite way; backspin (tennis, baseball); counter
+分断	ぶんだん		0	0	dividing into parts
+分葱	わけぎ;ワケギ		0	1	Welsh onion (Allium wakegi); cibol; spring onion
+優駿	ゆうしゅん		1	0	fine racehorse
+夕景色	ゆうげしき		0	0	evening scene; evening landscape
+将	しょう		5	0	commander; general; leader
+理	り		5	0	reason; principle; logic|general principle (as opposed to individual concrete phenomenon)|(in neo-Confucianism) the underlying principles of the cosmos
+ユーカリ油	ユーカリゆ		0	0	eucalyptus oil
+ユークリッド幾何学	ユークリッドきかがく		0	0	Euclidean geometry
+ユークリッド空間	ユークリッドくうかん		0	0	Euclidean space
+ユダヤ暦	ユダヤれき		0	0	Jewish calendar
+ユニット家具	ユニットかぐ		0	0	unit furniture
+ユニット型投資信託	ユニットがたとうししんたく		0	0	unit-type investment trust
+ユネスコ憲章	ユネスコけんしょう		0	0	UNESCO charter
+ユリウス暦	ユリウスれき		0	0	Julian calendar
+円環体	えんかんたい		0	0	solid torus
+円形脱毛症	えんけいだつもうしょう		0	0	alopecia areata; spot baldness
+円錐振子	えんすいふりこ		0	0	conical pendulum
+円錐図法	えんすいずほう		0	0	conical projection
+円筒図法	えんとうずほう		0	0	cylindrical projection
+円偏光	えんへんこう		0	0	circular polarization of light; circular polarisation of light
+皆の者	みなのもの		0	0	everybody
+郵政事業庁	ゆうせいじぎょうちょう		0	0	Postal Services Agency
+順番待ち	じゅんばんまち		0	0	waiting one's turn
+有意義に過ごしてください;有意義に過ごして下さい	ゆういぎにすごしてください		0	0	have a good time!
+理念的	りねんてき		0	0	conceptual
+逆上せ	のぼせ		0	1	hot flash; rush of blood to the head
+	ユーザビリティ		0	0	usability
+	ユニークビジター;ユニーク・ビジター		0	0	unique visitor (to a website)
+	ユニバーサルサービス;ユニバーサル・サービス		0	0	universal service
+	ユビキタス;ユービキタス		0	0	ubiquitous computing|ubiquitous
+円建て外債	えんだてがいさい		0	0	yen-denominated foreign bond; samurai bond; bond denominated in yen issued by a non-Japanese issuer
+爆破予告	ばくはよこく		0	0	bomb warning
+分だけ	ぶんだけ		0	0	in proportion to; just as much as
+分別ゴミ	ふんべつゴミ		0	0	dividing up rubbish into burnable and non-burnable
+油田掘削施設	ゆでんくっさくしせつ		0	0	oil rig
+輸出関連株	ゆしゅつかんれんかぶ		0	0	export-related shares
+輸出主導型経済	ゆしゅつしゅどうがたけいざい		0	0	export-driven economy
+有機ゴミ	ゆうきゴミ		0	0	organic waste
+有機汚染物質	ゆうきおせんぶっしつ		0	0	organic pollutant
+有機水銀	ゆうきすいぎん		0	0	organic mercury
+有権解釈	ゆうけんかいしゃく		0	0	authoritative interpretation (of a law); binding interpretation
+有効成分	ゆうこうせいぶん		0	0	active ingredient
+有罪答弁	ゆうざいとうべん		0	0	guilty plea
+有線テレビ	ゆうせんテレビ		0	0	closed-circuit television|community antenna television; CATV|pay TV
+理学療法士	りがくりょうほうし		1	0	physiotherapist; physical therapist
+逆上せ上がる;のぼせ上がる	のぼせあがる	5	0	0	to be beside oneself; to lose one's head; to go mad with something
+爆	ばく		0	0	burst of laughter; roar of laughter
+爆睡	ばくすい		0	0	sleeping like a log; (being) fast asleep (bombed, crashed)
+殆;幾	ほとほと		0	1	quite (usu. negative connotation); utterly; really
+	ゆったり		3	0	comfortable; easy; calm; relaxed|loose; spacious
+行き違う	ゆきちがう;いきちがう	5	0	0	to cross (each other); to pass (each other)|to misunderstand; to go amiss
+友愛会	ゆうあいかい		0	0	fraternal association; friendship society; fraternity
+夕空	ゆうぞら		0	0	evening sky; twilight sky
+夕ご飯;夕御飯;夕ごはん	ゆうごはん		0	0	evening meal; dinner; supper
+理解しあう;理解し合う	りかいしあう	5	0	0	to reach mutual understanding; to understand each other
+分かり出す	わかりだす	5	0	0	to take notice
+覆われ	おおわれ		0	0	cover (e.g. of snow, trees, etc.)
+分かり辛い;分かりづらい	わかりづらい	i	0	0	difficult to understand
+逆相	ぎゃくそう		0	0	antiphase; reverse phase
+揺り落とす;ゆり落とす	ゆりおとす	5	0	0	to shake down (e.g. nuts from a tree)
+分荷	ぶんか		0	0	divided delivery of cargo, etc. (to different places)
+夕礼	ゆうれい		0	0	evening assembly (company)
+理髪室	りはつしつ		0	0	barbershop; barber shop
+優勝額	ゆうしょうがく		0	0	portrait of a tournament winner
+爆走	ばくそう		0	0	racing noisily (in a car, motorcycle, etc.); roaring (e.g. down the street)
+	ユニバーサルデザイン;ユニバーサル・デザイン		0	0	universal design
+ユーロ円債	ユーロえんさい		0	0	Euro-yen bond
+逆玉	ぎゃくたま		0	0	man who marries a wealthy or upwardly-mobile woman; (male) gold digger
+殆どない	ほとんどない		0	1	almost never; few and far between; little or nothing; hardly any
+分不相応	ぶんふそうおう		0	0	beyond one's means or position
+輸入量	ゆにゅうりょう		0	0	import volume
+円滑洒脱	えんかつしゃだつ		0	0	being smooth, free and easy; refined and unconventional
+円満解決	えんまんかいけつ		0	0	amicable settlement; settling the case leaving no parties dissatisfied
+円満具足	えんまんぐそく		0	0	(things) being complete, tranquil, and in harmony
+優々閑々;優優閑閑;悠々緩々;悠悠緩緩;悠々閑々;悠悠閑閑	ゆうゆうかんかん		0	0	composed and unhurried; easygoing and leisurely; in indolence
+勇気凛々;勇気凛凛	ゆうきりんりん		0	0	full of spirit; brimming with courage; high-spirited; mettlesome
+勇猛果敢	ゆうもうかかん		0	0	daring and resolute; having dauntless courage
+遊蕩三昧	ゆうとうざんまい		0	0	being absorbed in self-indulgent pleasures; giving oneself up to debauchery and dissipation
+行き会う;行会う;行き逢う;行き合う;行逢う	いきあう;ゆきあう	5	0	0	to meet somebody by chance; to happen upon
+行き当たりばったり;行きあたりばったり;行き当りばったり	いきあたりばったり;ゆきあたりばったり		0	0	random; by chance; haphazard; hit-or-miss
+行き所;行所	いきどころ;ゆきどころ		0	0	place to go; destination
+堆く;うず高く	うずたかく		0	1	piled up high; in a heap
+	ユーズド		3	0	used (e.g. used car)
+緩まる;弛まる	ゆるまる	5	0	0	to become loose; to slacken; to soften
+分かり合う	わかりあう	5	0	0	to understand (each other); to comprehend
+有識経験者	ゆうしきけいけんしゃ		0	0	knowledgeable and experienced person
+ゆとり教育	ゆとりきょういく		0	0	cram-free education; pressure-free education
+円形交差点	えんけいこうさてん		0	0	roundabout; traffic circle; rotary
+百合鴎	ゆりかもめ;ユリカモメ		0	1	black-headed gull (Chroicocephalus ridibundus); hooded gull
+有用微生物群	ゆうようびせいぶつぐん		0	0	effective microorganisms; EM
+覆い被さる;覆いかぶさる	おおいかぶさる;おいかぶさる	5	0	0	to hang over; to cover|to fall upon someone (responsibility, burden, pressure, etc.)
+覆い被せる;覆いかぶせる	おおいかぶせる	1	0	0	to cover up with something
+雄気堂々;雄気堂堂	ゆうきどうどう		0	0	with heroic drive and boundless energy
+円満退職	えんまんたいしょく		0	0	amicable resignation (retirement); resigning (retiring) from one's job of one's free will
+逆転優勝	ぎゃくてんゆうしょう		0	0	upset victory; come-from-behind victory
+爆弾宣言	ばくだんせんげん		0	0	bombshell announcement (declaration)
+爆弾発表	ばくだんはっぴょう		0	0	bombshell announcement (statement)
+有益無害	ゆうえきむがい		0	0	beneficial and harmless
+唯一不二	ゆいいつふじ		0	0	one and only; unique
+唯一無比	ゆいいつむひ		0	0	one and only; unique
+勇敢無比	ゆうかんむひ		0	0	being unmatched (unparalleled) for bravery
+勇気百倍	ゆうきひゃくばい		0	0	inspire someone with fresh courage; with redoubled courage
+有言実行	ゆうげんじっこう		0	0	carrying out one's words; being as good as one's word; making good on one's promise
+憂国慨世	ゆうこくがいせい		0	0	worrying about the conditions of the country out of sheer patriotism
+雄材大略	ゆうざいたいりゃく		0	0	superior talent and strategic wisdom; outstanding abilities and a talent for developing and implementing grand strategies
+有志一同	ゆうしいちどう		0	0	all those interested (in the matter); all those willing; (from) all of us; (from) everyone concerned
+遊説旅行	ゆうぜいりょこう		0	0	stumping (electioneering) tour
+雄大無比	ゆうだいむひ		0	0	unparalleled grandeur; the grandest; the most spectacular
+幽体離脱	ゆうたいりだつ		0	0	out-of-body experience
+誘致合戦	ゆうちかっせん		0	0	rivalry over winning the right to host an event; competition to lure (attract, invite) (institutions, manufacturing facilities, foreign tourists, etc.) to a locality
+勇猛精進	ゆうみょうしょうじん;ゆうもうしょうじん		0	0	engage in ascetic practices with dauntless spirit
+有名無名	ゆうめいむめい		0	0	well-known and unknown; somebodies and nobodies; both famous and humble
+勇猛無比	ゆうもうむひ		0	0	most brave; as brave as any; unmatched for valor
+有力候補	ゆうりょくこうほ		0	0	major contender; strong (leading) candidate; front runner
+幽霊社員	ゆうれいしゃいん		0	0	bogus (phantom) employee
+融和路線	ゆうわろせん		0	0	policy of reconciliation
+癒着体質	ゆちゃくたいしつ		0	0	tendency to form collusive ties; predisposition to generate cozy (collusive) relationships
+理論武装	りろんぶそう		0	0	being prepared for a theoretical (ideological) argument; being armed with theoretical backing
+〆粕;搾滓;搾め糟;搾めかす;搾め滓;乄粕	しめかす		0	0	oil cake; scrap cake
+分祀;分祠	ぶんし		0	0	separation of worship; movement of an enshrined deity to another shrine
+羆	ひぐま;ひ;しくま;しぐま;ヒグマ		0	1	brown bear (Ursus arctos)
+征く	ゆく	5	0	0	to conquer; to subjugate
+行きつけ;行き付け;行付け	いきつけ;ゆきつけ		0	0	regular; usual; favourite; favorite
+分社化	ぶんしゃか		0	0	company split-up; spinning off of a separate company
+雪ん子	ゆきんこ		0	0	snow child (type of winter spirit)
+夢か現か	ゆめかうつつか		0	0	feeling as if in a dream
+分岐進化	ぶんきしんか		0	0	cladogenesis
+郵政民営化	ゆうせいみんえいか		0	0	postal privatisation (privatisation of Japan Post)
+箆鹿;篦鹿	へらじか;ヘラジカ		0	1	moose (Alces alces); elk
+言うまでもなく;言うまでも無く;言う迄もなく;言う迄も無く	いうまでもなく;ゆうまでもなく		0	0	obviously; as we all know; needless to say; of course
+逆凪	さかなぎ		0	0	backlash (after use of 'magic')
+爆燃	ばくねん		0	0	deflagration|knocking (e.g. in car engines)
+有道	ゆうどう;ゆうとう		0	0	being good; being virtuous; virtuous person
+理論化学	りろんかがく		0	0	theoretical chemistry
+理性のタガ;理性の箍;理性のたが	りせいのたが=理性の箍,理性のたが;りせいのタガ=理性のタガ		0	0	the bounds of reason; the limits of (common) sense
+	ユッカ		0	0	yucca (plant of the lily family)
+	ユニオンショップ;ユニオン・ショップ		0	0	union shop
+ユリア樹脂	ユリアじゅし		0	0	urea resin
+分散図	ぶんさんず		0	0	dispersion diagram
+嚆矢	こうし		0	0	whistling arrow used to signal the start of battle|start (e.g. of a movement); beginning; dawn
+理科離れ	りかばなれ		0	0	science phobia
+逆手打ち	ぎゃくてうち		0	0	backhand (tennis, etc.)
+郵便記号	ゆうびんきごう		0	0	(Japanese) postal symbol
+有機色素	ゆうきしきそ		0	0	organic dye (optical disc media)
+円関数	えんかんすう		0	0	circular function; trigonometric function
+逆三角関数	ぎゃくさんかくかんすう		0	0	inverse trigonometric function; cyclometric function
+ゆすり取る;強請り取る	ゆすりとる	5	0	0	to extort; to shake down (for money)
+分教会	ぶんきょうかい		0	0	branch temple or church
+逆引き;逆引	ぎゃくびき		0	0	reverse lookup (e.g. dictionary, address resolution, etc.)
+理にかなう;理に適う	りにかなう	5	0	0	to make sense
+夕冷え	ゆうびえ		0	0	evening chill; cool of the evening
+維摩経	ゆいまきょう		0	0	Vimalakirti Sutra
+結納式	ゆいのうしき		0	0	traditional Japanese engagement ceremony; engagement party
+癒着胎盤	ゆちゃくたいばん		0	0	placenta accreta
+逆鱗に触れる	げきりんにふれる	1	0	0	to infuriate one's superior; to incur the anger of one's boss; to bring (a superior's) wrath down upon one|to incur the Imperial wrath; to offend the Emperor
+順接	じゅんせつ		0	0	resultative (refers to a conjunction where what follows is a result of the preceding)
+分子線エピタキシー	ぶんしせんエピタキシー		0	0	molecular beam epitaxy; MBE
+油分	ゆぶん		0	0	oil content
+指詰め	ゆびつめ		0	0	getting one's finger caught (e.g. in a door); getting one's finger pinched; jamming one's finger in a door|yakuza finger-cutting ritual
+伏鉢;覆鉢	ふくばち		0	0	fukubachi; inverted bowl that sits above the base of a pagoda finial
+郵政民営化担当大臣	ゆうせいみんえいかたんとうだいじん		0	0	State Minister in Charge of Postal Services Privatization
+輸送艦艇	ゆそうかんてい		0	0	military transport vessel
+爆発物取締罰則	ばくはつぶつとりしまりばっそく		0	0	Criminal Regulations to Control Explosives
+盧溝橋事件;蘆溝橋事件	ろこうきょうじけん		0	0	Marco Polo Bridge Incident (July 7, 1937)
+輸出額	ゆしゅつがく		0	0	export value; value of exports
+輸入枠	ゆにゅうわく		0	0	import ceiling
+みなまで言うな;皆まで言うな	みなまでいうな		0	0	don't finish what you're saying; stop what you're saying
+ゆかた地;浴衣地	ゆかたじ		0	0	yukata cloth material; special light woven material 36-40cm wide for making yukata
+優劣つけがたい	ゆうれつつけがたい		0	0	it's hard to choose (because both are excellent)
+	ユーザーニーズ;ユーザー・ニーズ		0	0	user needs (generally in market research and IT)
+分娩室;分べん室	ぶんべんしつ		0	0	maternity room; delivery room
+逆手に取る	さかてにとる	5	0	0	to use somebody's (argument, attack) against them
+輸入米	ゆにゅうまい		0	0	imported rice
+湯桶	ゆとう		0	0	pail-like wooden container typically lacquered in Japanese style, used for holding and serving hot liquids
+円文	えんもん		0	0	round design
+昆布巻き;昆布巻	こぶまき;こんぶまき		0	0	type of food (sliced dried herring or other fish wrapped in kombu seaweed and boiled)
+覆面パトカー	ふくめんパトカー		0	0	unmarked police car
+理解度	りかいど		0	0	comprehension; understanding
+譲受人;譲り受け人	ゆずりうけにん;じょうじゅにん=譲受人		0	0	assignee; grantee; transferee
+揺らぎ	ゆらぎ		3	0	tremor; fluctuation
+順光	じゅんこう		0	0	direct light
+故無い;故ない	ゆえない	i	0	0	without a reason
+遊里語	ゆうりご		0	0	language used in red-light districts during the Edo period
+理容室	りようしつ		0	0	barbershop; barber shop
+爆発音	ばくはつおん		0	0	sound of an explosion
+逆推進ロケット	ぎゃくすいしんロケット		0	0	retrorocket
+逆調	ぎゃくちょう		0	0	unfavourable condition; adverse position
+逆コース	ぎゃくコース		0	0	reverse course; reversion
+逆子体操	さかごたいそう		0	0	exercise regime to convert breech presentation; trying to correct an unborn child's improper position so that the head comes out first
+郵便民営化	ゆうびんみんえいか		0	0	postal privatisation (privatisation of Japan Post)
+逆ナン	ぎゃくナン		0	0	women picking up men
+分格	ぶんかく		0	0	partitive
+有志連合	ゆうしれんごう		0	0	Coalition of the Willing (nations who supported America's preemptive strike in Iraq in 2003)
+有志同盟	ゆうしどうめい		0	0	Coalition of the Willing (nations who supported America's preemptive strike in Iraq in 2003)
+理に落ちる	りにおちる	1	0	0	to become overly logical; to be hairsplitting
+逆ギレ;逆切れ;逆ぎれ	ぎゃくギレ=逆ギレ;ぎゃくぎれ=逆切れ,逆ぎれ		0	0	snapping back (at someone); lashing out (despite being in the wrong); counterblast; counteroffensive
+逆援	ぎゃくえん		0	0	women paying boys for sex
+諭吉	ゆきち;ユキチ		0	0	10,000 yen note
+分散恋愛	ぶんさんれんあい		0	0	(gen. of a woman) loving two or more partners without favour
+結納品	ゆいのうひん		0	0	betrothal gift
+油密	ゆみつ		0	0	oil tight (seal, joint, etc.)
+逆流性食道炎	ぎゃくりゅうせいしょくどうえん		0	0	reflux esophagitis
+輸入感染症	ゆにゅうかんせんしょう		0	0	infectious disease originating overseas entering the country through an infected traveller or goods
+逆捩じを食わせる;逆ねじを食わせる	さかねじをくわせる	1	0	0	to retort; to turn the tables (on someone)
+諭旨免職	ゆしめんしょく		0	0	resignation under instruction
+締め日;締日;〆日	しめび		0	0	time limit; closing day; settlement day (payment); deadline
+許すまじ	ゆるすまじ		0	0	unforgivable; inexcusable; unpardonable
+油断も隙もない;油断も隙も無い	ゆだんもすきもない		0	0	one must constantly be on one's guard with ...; one cannot be too careful of ...
+夢枕に立つ	ゆめまくらにたつ	5	0	0	to appear in one's dream
+夢のまた夢;夢の又夢	ゆめのまたゆめ		0	0	dream within a dream; (beyond) one's wildest dreams; entirely unrealizable dream; pie in the sky
+努努;夢夢;努々;夢々	ゆめゆめ		0	0	certainly; absolutely|(not even) a little bit|diligently|dreams
+	ユニラテラリズム		0	0	unilateralism
+理念型	りねんけい		0	0	ideal type
+癒着関係	ゆちゃくかんけい		0	0	extremely close relationship; collusive relationship
+郵政公社	ゆうせいこうしゃ		0	0	Japan Post
+有爪動物	ゆうそうどうぶつ		0	0	velvet worm (Onychophora)
+有限責任会社	ゆうげんせきにんがいしゃ;ゆうげんせきにんかいしゃ		0	0	limited liability company (US, Australia, etc.); LLC
+輸入国	ゆにゅうこく		0	0	importing country
+逆方向	ぎゃくほうこう		0	0	the opposite direction; the other way
+	ユーラシア		0	0	Eurasia
+逆とったり	さかとったり		0	0	arm bar throw counter
+有理化;有利化	ゆうりか		0	0	rationalization (modifying part of an irrational expression, esp. denominators, to exclude roots or irrational numbers)
+雪と墨	ゆきとすみ		0	0	diametric opposites; night and day; black and white; snow and ink
+円高ドル安	えんだかドルやす		0	0	appreciation of the yen against the (American) dollar
+円安ドル高	えんやすドルだか		0	0	depreciation of the yen against the (American) dollar
+	ゆうパック		3	0	Yu-Pack; Japan Post's domestic parcel delivery service
+有毒ガス	ゆうどくガス		0	0	noxious gas; poisonous gas; toxic fumes
+漆屋	うるしや		0	0	lacquer shop; lacquerer
+友禅菊	ゆうぜんぎく		0	0	Tartarian aster (Aster Novi-Belgii)
+分の	ぶんの		0	0	-th (e.g. one fifth)
+郵便配達人	ゆうびんはいたつにん		0	0	mailman; postman; mail carrier; post carrier
+融雪ヒータ	ゆうせつヒータ		0	0	snow melting heater
+箆鷺	へらさぎ		0	1	common spoonbill (Platalea leucorodia)
+行き方;行方	ゆきがた;いきがた		0	0	(one's) whereabouts
+有休	ゆうきゅう		0	0	paid vacation; paid holiday
+優先座席	ゆうせんざせき		0	0	priority seating
+雄親	ゆうしん		0	0	sire; male parent
+分波器	ぶんぱき		0	0	splitter (device that splits and reassembles signals from different frequencies)
+分かんない;分んない;解んない;判んない	わかんない	i	0	0	not understanding; not knowing
+ＵＳＢ	ユーエスビー		0	0	universal serial bus; USB
+ＵＳＢメモリー	ユーエスビーメモリー		0	0	USB flash drive; USB memory stick; thumb drive
+ＵＲＬ	ユーアールエル		0	0	uniform resource locator; URL
+ユニオンショップ制	ユニオンショップせい		0	0	union shop system (employment of only union members)
+逆換	ぎゃっかん;ぎゃくかん		0	0	(logical) inversion
+輸入関税	ゆにゅうかんぜい		0	0	import duty
+輸入割当;輸入割り当て	ゆにゅうわりあて		0	0	import quota
+輸入数量規制	ゆにゅうすうりょうきせい		0	0	import quota
+輸出補助金	ゆしゅつほじょきん		0	0	export subsidy
+輸出自主規制	ゆしゅつじしゅきせい		0	0	voluntary export restraint; VER
+逆進税	ぎゃくしんぜい		0	0	regressive tax
+ジャイナ教;耆那教	ジャイナきょう=ジャイナ教;じゃいなきょう=耆那教;じなきょう=耆那教		0	0	Jainism
+優等財	ゆうとうざい		0	0	superior goods
+遊泳者	ゆうえいしゃ		0	0	swimmer
+勇侠	ゆうきょう		0	0	chivalry; bravery
+順序数	じゅんじょすう		0	0	ordinal number
+分からん	わからん		0	0	I don't know
+逆２乗の法則;逆二乗の法則	ぎゃくにじょうのほうそく		0	0	inverse square law
+ＵＨＦ	ユーエイチエフ;ユーエッチエフ		0	0	ultrahigh frequency; UHF
+	ユニテリアン		0	0	Unitarian
+有糸分裂	ゆうしぶんれつ		0	0	mitosis
+Υ;υ	ウプシロン;ユプシロン;オイプシロン		0	0	upsilon
+弓偏	ゆみへん		0	0	kanji "bow" radical at left
+誘拐者	ゆうかいしゃ		0	0	abductor
+分霊	ぶんれい		0	0	division of a shrine's tutelary deity, in order to share it with another shrine; spirit divided in such a manner
+蘆薈	ろかい		0	0	aloe
+裄	ゆき		0	0	distance from the seam in the back of a kimono to the end of the sleeve
+行構え	ゆきがまえ;ぎょうがまえ		0	0	kanji "going" radical
+油頁岩	ゆけつがん		0	0	oil shale
+理由をつける;理由を付ける	りゆうをつける	1	0	0	to give a reason
+唯識	ゆいしき		0	0	vijnapti-matrata (theory that all existence is subjective and nothing exists outside of the mind)
+行き違いになる	いきちがいになる;ゆきちがいになる	5	0	0	to miss each other; to cross (in the post); to go astray; to go wrong
+ゆで麺;茹で麺;湯で麺	ゆでめん		0	0	boiled noodles
+	ユッケ		0	0	yukhoe (Korean dish of seasoned raw beef topped with an egg yolk)
+夕雲	ゆうぐも		0	0	early evening cloud; clouds at sunset
+順を追って	じゅんをおって		0	0	in order; from start to end
+ゆりかごから墓場まで;揺りかごから墓場まで;揺り籠から墓場まで;揺籃から墓場まで;揺り籃から墓場まで	ゆりかごからはかばまで		0	0	from the cradle to the grave
+円板状エリテマトーデス	えんばんじょうエリテマトーデス		0	0	discoid lupus erythematosus
+昆虫ホルモン	こんちゅうホルモン		0	0	insect hormone (i.e. ecdysone)
+雄性ホルモン	ゆうせいホルモン		0	0	male hormone
+柚子胡椒;ゆず胡椒;柚胡椒	ゆずこしょう;ゆずごしょう		0	0	condiment paste made from yuzu zest and chili peppers (chile)
+ユダヤ教会	ユダヤきょうかい		0	0	synagogue
+皆の衆	みなのしゅう		0	0	everybody
+円口類	えんこうるい		0	0	cyclostomes (eel-like jawless fishes with round mouths used for sucking)
+床掃除	ゆかそうじ		0	0	cleaning floors
+ゆうばり型護衛艦	ゆうばりがたごえいかん		0	0	Yubari class destroyer escort
+指猿	ゆびざる;ユビザル		0	1	aye-aye (Daubentonia madagascariensis)
+弓鋸;弓のこ	ゆみのこ		0	0	hacksaw
+ゆで汁;茹で汁	ゆでじる		0	0	broth left over after boiling meat, fish, vegetables, etc.; stock
+優性の法則	ゆうせいのほうそく		0	0	(Mendel's) law of dominance
+優劣の法則	ゆうれつのほうそく		0	0	(Mendel's) law of dominance
+分離の法則	ぶんりのほうそく		0	0	(Mendel's) law of segregation
+分子遺伝学	ぶんしいでんがく		0	0	molecular genetics
+逆断層	ぎゃくだんそう		0	0	reverse fault
+有色人種	ゆうしょくじんしゅ		0	0	people of color (colour); non-white races
+分子進化	ぶんししんか		0	0	molecular evolution
+分子進化学	ぶんししんかがく		0	0	(study of) molecular evolution
+了解済み	りょうかいずみ		0	0	accepted; understood
+了承済み	りょうしょうずみ		0	0	acknowledged; accepted; agreed
+弓作成	ゆみさくせい		0	0	bowyery; bow making; bowcraft
+柚坊;柚子坊	ゆずぼう		0	0	swallowtail butterfly larva (a pest of citrus plants)
+有櫛動物	ゆうしつどうぶつ		0	0	ctenophore (aquatic invertebrate of the phylum Ctenophora)
+輸出国	ゆしゅつこく		0	0	exporting country
+湯室	ゆむろ		0	0	room for boiling water|bathroom; bath
+勇将の下に弱卒なし;勇将の下に弱卒無し	ゆうしょうのもとにじゃくそつなし		0	0	followers take after their leaders; there are no cowardly soldiers under a brave general
+勇将弱卒	ゆうしょうじゃくそつ		0	0	there are no cowardly soldiers under a superior general
+逆輸入車	ぎゃくゆにゅうしゃ		0	0	reverse-imported vehicle (esp. high-displacement motorcycles meant for sale outside Japan)
+ユダの手紙	ユダのてがみ		0	0	Epistle of Jude (book of the Bible)
+逆走	ぎゃくそう		0	0	going in the opposite direction|going against the wind|running or operating a machine in reverse (such as an electric motor)
+遊水地	ゆうすいち		0	0	anti-flood pond; manmade pond used to prevent flooding
+	ゆらり		0	0	swaying (only once, in a large, slow motion)|relaxedly
+	ゆらりゆらり		0	0	swaying (repeatedly, in a large, slow motion)
+ユーロ建て	ユーロだて		0	0	denominated in euros
+弓筈;弓弭	ゆみはず;ゆはず		0	0	nock (of a bow)
+ユリ科;百合科	ユリか=ユリ科;ゆりか=百合科		0	0	Liliaceae (the lily family)
+揺すり蚊;揺り蚊;揺蚊	ゆすりか;ユスリカ		0	1	chironomid; nonbiting midge (any insect of family Chironomidae)
+	ユーザーズガイド		0	0	user's guide
+幽霊部員	ゆうれいぶいん		0	0	member of a (school) club who does not partake in the club's activities
+ＵＭＡ	ユーマ		0	0	unidentified mysterious animal
+夢見心地	ゆめみごこち		0	0	dreamy state of mind
+	ユーザーガイド;ユーザー・ガイド		0	0	user guide; users' guide
+ＵＮＥＰ	ユネップ		0	0	United Nations Environment Program; UNEP
+円錐面	えんすいめん		0	0	(circular) conical surface
+有翅昆虫類	ゆうしこんちゅうるい		0	0	pterygotes (winged insects)
+有翅類	ゆうしるい		0	0	pterygotes (winged insects)
+有翅昆虫	ゆうしこんちゅう		0	0	pterygote (winged insect)
+理体	りたい		0	0	noumenon
+理性論	りせいろん		0	0	rationalism
+円柱座標	えんちゅうざひょう		0	0	cylindrical coordinates
+順縁	じゅんえん		0	0	favorable condition (for entering the priesthood)|dying in order (from oldest to youngest)
+順不同	じゅんふどう		0	0	(listed in) no particular order; arbitrary order; random order
+有胞子性乳酸菌	ゆうほうしせいにゅうさんきん		0	0	Bacillus coagulans, species of lactic acid-forming Bacillus bacteria
+分析的言語	ぶんせきてきげんご		0	0	analytic language
+油圧ショベル	ゆあつショベル		0	0	excavator; power shovel; digger
+分析哲学	ぶんせきてつがく		0	0	analytical philosophy; analytic philosophy
+分の悪い	ぶのわるい	i	0	0	disadvantageous; long (odds)
+幽霊蜘蛛	ゆうれいぐも;ユウレイグモ		0	1	pholcid spider (any spider of family Pholcidae, esp. species Pholcus crypticolens)|harvestman; daddy longlegs
+葦辺;蘆辺	あしべ		0	0	reedy shore
+円鱗	えんりん		0	0	cycloid scale
+理解語彙	りかいごい		0	0	passive vocabulary
+有史以前	ゆうしいぜん		0	0	prehistory
+有利子負債	ゆうりしふさい		0	0	interest-bearing liabilities; interest-bearing debt; debt with interest; liability with interest
+分別蒸留	ぶんべつじょうりゅう		0	0	fractional distillation
+有限生成	ゆうげんせいせい		0	0	finitely generated; of finite type
+有限型	ゆうげんがた		0	0	of finite type
+分詞構文	ぶんしこうぶん		0	0	participial construction; participle construction
+了する	りょうする	s	0	0	to finish; to complete|to understand
+緩り	ゆるり		0	1	unhurriedly; leisurely; slowly; relaxedly
+分光光度計	ぶんこうこうどけい		0	0	spectrophotometer
+梅桃;山桜桃;英桃;桜桃	ゆすらうめ;ゆすら;ユスラウメ		0	1	Nanking cherry (Prunus tomentosa); downy cherry
+昆孫	こんそん		0	0	sixth-generation descendant; great-great-great-great-grandchild
+分類学者	ぶんるいがくしゃ		0	0	taxonomist
+有限要素法	ゆうげんようそほう		0	0	finite element method
+螠	ゆむし;ユムシ		0	1	spoonworm (esp. species Urechis unicinctus)
+有鬚動物	ゆうしゅどうぶつ		0	0	pogonophoran (any worm of phylum Pogonophora)
+円貨建;円貨建て	えんかだて		0	0	yen-denominated (e.g. bond)
+勇気を出す	ゆうきをだす	5	0	0	to summon courage; to be brave
+籬;間狭;笆;架	ませ		0	0	divider between boxes (i.e. for box seats) in a theatre, etc.
+理論空燃比	りろんくうねんひ		0	0	theoretical air fuel ratio
+分の一;分の１	ぶんのいち		0	0	one Nth part (e.g. one fifth, one tenth); one out of N
+輸配送	ゆはいそう		0	0	transportation and delivery
+唯一神教	ゆいいつしんきょう		0	0	monotheism
+幽霊の正体見たり枯れ尾花	ゆうれいのしょうたいみたりかれおばな		0	0	fear makes the wolf bigger than he is; things are not as scary as they seem; the ghost, when examined closely, is withered silver grass
+分類群	ぶんるいぐん		0	0	taxon
+誘眠剤	ゆうみんざい		0	0	hypnotic drug
+理学士	りがくし		0	0	Bachelor of Science; BSc; BS
+行き道;行道;行き路;行路	ゆきみち		0	0	route (when going somewhere); way (to get somewhere)
+	ユースケース;ユース・ケース		0	0	use case
+ＵＳＢハブ	ユーエスビーハブ		0	0	USB hub
+雪風	ゆきかぜ		0	0	snow-bearing wind; wind bringing snow
+油性ペン	ゆせいペン		0	0	permanent marker
+油性マーカー	ゆせいマーカー		0	0	permanent marker
+油性マジック	ゆせいマジック		0	0	permanent marker
+爆乳	ばくにゅう		0	0	enormous breasts
+理系離れ;理系ばなれ	りけいばなれ		0	0	flight from science
+ＵＡ能力の登録	ユーエーのうりょくのとうろく		0	0	UA capabilities registration
+	ユーアイ		0	0	UI
+ＵＭＡ	ユーエムエー		0	0	Unlicensed Mobile Access; UMA
+	ユーエムビー		0	0	UMB
+ユーザーＩＤ	ユーザーアイディー		0	0	user identification; user id
+	ユーザーアカウント;ユーザー・アカウント		0	0	user account
+	ユーザーインタフェース;ユーザー・インタフェース		0	0	user interface
+	ユーザーサポート;ユーザー・サポート		0	0	user support
+	ユーザーマニュアル;ユーザーズマニュアル;ユーザマニュアル;ユーザーズ・マニュアル;ユーザー・マニュアル;ユーザ・マニュアル		0	0	users' manual; users' guide
+	ユーザートラヒック;ユーザー・トラヒック		0	0	user traffic
+	ユーザーフレンドリ		0	0	user-friendly
+ユーザー辞書	ユーザーじしょ		0	0	user dictionary
+ユーザー情報	ユーザーじょうほう		0	0	user information
+ユーザー側;ユーザ側	ユーザーがわ=ユーザー側;ユーザがわ=ユーザ側		0	0	user side
+ユーザー定義	ユーザーていぎ		0	0	user defined; user specific
+ユーザー登録	ユーザーとうろく		0	0	user registration
+ユーザー認証	ユーザーにんしょう		0	0	user authentication
+ユーザー名	ユーザーめい		0	0	username
+ユーザー網インタフェース	ユーザーあみインタフェース		0	0	user network interface; UNI
+	ユーザアカウント;ユーザ・アカウント		0	0	user account
+	ユーザエージェント;ユーザ・エージェント		0	0	user agent
+	ユーザデータ;ユーザ・データ		0	0	user data
+	ユーザフォーラム;ユーザ・フォーラム		0	0	user forum
+	ユーザフレンドリ		0	0	user-friendly
+	ユーザレベル;ユーザ・レベル		0	0	user level
+ユーザ関数	ユーザかんすう		0	0	user function
+ユーザ登録	ユーザとうろく		0	0	user registration
+ユーザ部	ユーザぶ		0	0	user part
+ユーザ要望	ユーザようぼう		0	0	user request
+	ユースウェア		0	0	useware
+	ユーズネット		0	0	Usenet
+	ユーティリティプログラム;ユーティリティ・プログラム		0	0	utility program; service program
+	ユーティリティルーチン;ユーティリティ・ルーチン		0	0	utility routine; service routine
+	ユーティリティルーチンプログラム		0	0	utility routine program; service routine program
+	ユードラ		0	0	Eudora
+	ユーピーエス		0	0	UPS
+	ユーユーエンコード		0	0	uuencode
+	ユーユーシーピー		0	0	UUCP
+	ユーユーデコード		0	0	uudecode
+	ユニオンクエリ;ユニオン・クエリ		0	0	union query
+	ユニキャスト		0	0	unicast
+	ユニコード		0	0	Unicode
+	ユニコードコンソーシアム;ユニコード・コンソーシアム		0	0	Unicode Consortium
+ユニコード技術委員会	ユニコードぎじゅついいんかい		0	0	Unicode Technical Committee; UTC
+	ユニターム		0	0	uniterm
+	ユニファイドメッセージング;ユニファイド・メッセージング		0	0	unified messaging
+	ユニフォームリソースロケータ;ユニフォーム・リソース・ロケータ		0	0	Uniform Resource Locator; URL
+	ユニプロセッサ		0	0	uni-processor
+円筒プリンター	えんとうプリンター		0	0	barrel printer
+逆アセンブラ	ぎゃくアセンブラ		0	0	disassembler
+逆アセンブル	ぎゃくアセンブル		0	0	disassembly
+逆クリッピング	ぎゃくクリッピング		0	0	shielding; reverse clipping
+逆フーリエ変換;逆フーリェ変換	ぎゃくフーリエへんかん=逆フーリエ変換;ぎゃくフーリェへんかん=逆フーリェ変換		0	0	inverse Fourier transform
+逆ポーランド記法	ぎゃくポーランドきほう		0	0	reverse Polish notation; RPN
+逆ポーランド表記式計算器	ぎゃくポーランドひょうきしきけいさんき		0	0	calculator with postfix notation logic; calculator with suffix notation logic; calculator with reverse-Polish notation logic
+逆ポーランド表記法	ぎゃくポーランドひょうきほう		0	0	suffix notation; postfix notation; reverse Polish notation
+逆高速フーリエ変換	ぎゃくこうそくフーリエへんかん		0	0	inverse fast Fourier transform
+逆切り落し	ぎゃくきりおとし		0	0	shielding; reverse clipping
+逆多重化	ぎゃくたじゅうか		0	0	demultiplexing
+逆読み	ぎゃくよみ		0	0	backward reading
+逆符号化	ぎゃくふごうか		0	0	decode
+逆編集	ぎゃくへんしゅう		0	0	de-edit
+逆方向ＬＡＮチャネル	ぎゃくほうこうランチャネル		0	0	backward LAN channel
+逆方向通信路	ぎゃくほうこうつうしんろ		0	0	backward channel
+逆方向読取り	ぎゃくほうこうよみとり		0	0	backward reading
+順ファイル	じゅんファイル		0	0	sequential file
+順呼出し	じゅんよびだし		0	0	sequential access
+順次アクセス	じゅんじアクセス		0	0	sequential access; serial access
+順次走査	じゅんじそうさ		0	0	sequential scanning
+順序回路	じゅんじょかいろ		0	0	sequential circuit
+順序制御	じゅんじょせいぎょ		0	0	sequencing
+順序性	じゅんじょせい		0	0	ordering; alignment
+順序探索	じゅんじょたんさく		0	0	linear search
+順序番号	じゅんじょばんごう		0	0	sequence-number
+順序付ける	じゅんじょづける	1	0	0	to order; to place in order
+順序木	じゅんじょぎ		0	0	ordered tree
+順序列型	じゅんじょれつがた		0	0	sequence type
+順読み	じゅんよみ		0	0	forward reading
+順番検査	じゅんばんけんさ		0	0	sequence check
+順番付ける	じゅんばんづける	1	0	0	to sequence
+順番列	じゅんばんれつ		0	0	sequence
+順編成	じゅんへんせい		0	0	sequential organization
+順編成法	じゅんへんせいほう		0	0	BSAM; Basic Sequential Access Method
+順編成ファイル	じゅんへんせいファイル		0	0	sequential file
+順方向通信路	じゅんほうこうつうしんろ		0	0	forward channel
+順方向読取り	じゅんほうこうよみとり		0	0	forward reading
+爆弾マーク	ばくだんマーク		0	0	bomb
+分割バー	ぶんかつバー		0	0	division bar
+分割プロット	ぶんかつプロット		0	0	subplot
+分間	ふんかん		2	0	minutes (period of)
+分岐構成体	ぶんぎこうせいたい		0	0	branch construct
+分岐接続	ぶんきせつぞく		0	0	multipoint connection
+分岐予測	ぶんきよそく		0	0	branch prediction
+分散ＣＯＭ	ぶんさんシーオーエム		0	0	Distributed Component Object Model
+分散ＤｏＳ攻撃	ぶんさんディーオーエスこうげき		0	0	Distributed Denial of Service attacks
+分散コンピューティング	ぶんさんコンピューティング		0	0	distributed computing
+分散コンピューティング環境	ぶんさんコンピューティングかんきょう		0	0	Distributed Computing Environment; DCE
+分散データベース	ぶんさんデータベース		0	0	distributed data base
+分散データ処理	ぶんさんデータしょり		0	0	distributed data processing; DDP
+分散化	ぶんさんか		0	0	decentralization
+分散協調処理	ぶんさんきょうちょうしょり		0	0	distributed cooperative processing
+分散型データベース	ぶんさんがたデータベース		0	0	distributed database
+分散型データベース管理システム	ぶんさんがたデータベースかんりシステム		0	0	Distributed DataBase Management System; DDBMS
+分散型トランザクション	ぶんさんがたトランザクション		0	0	distributed transaction
+分散試験法	ぶんさんしけんほう		0	0	distributed test method
+分散処理システム	ぶんさんしょりシステム		0	0	distributed processing system
+分散処理環境	ぶんさんしょりかんきょう		0	0	DCE; Distributed Computing Environment
+分散制御	ぶんさんせいぎょ		0	0	decentralized control
+分散配置	ぶんさんはいち		0	0	distributed, decentralized arrangement
+分散分析法	ぶんさんぶんせきほう		0	0	analysis of variance
+分散名前解析	ぶんさんなまえかいせき		0	0	distributed name resolution
+分周器	ぶんしゅうき		0	0	frequency demultiplier; frequency divider
+分析形分類体系	ぶんせきがたぶんるいたいけい		0	0	analytical classification system
+分析合成形分類体系	ぶんせきごうせいがたぶんるいたいけい		0	0	analytico-synthetic classification system
+分析手法	ぶんせきしゅほう		0	0	analytical method
+分配法則	ぶんぱいほうそく		0	0	distributive law
+分離記号	ぶんりきごう		0	0	separator
+分離子	ぶんりし		0	0	separator
+分離子文字	ぶんりしもじ		0	0	separator character
+分離符	ぶんりふ		0	0	separator
+分類記号	ぶんるいきごう		0	0	class symbol; class mark
+分類作業	ぶんるいさぎょう		0	0	classifying
+分類体系	ぶんるいたいけい		0	0	classification system
+分類番号	ぶんるいばんごう		0	0	class number
+輸出権	ゆしゅつけん		0	0	export license, permit
+輸送問題	ゆそうもんだい		0	0	transportation problem
+優先Ｎサービスデータ単位	ゆうせんエンサービスデータたんい		0	0	expedited (N)-service-data-unit; (N)-expedited-data-unit
+優先リンクセット	ゆうせんリンクセット		0	0	priority link set
+優先語	ゆうせんご		0	0	preferred term
+優先使用語	ゆうせんしようご		0	0	preferred term
+優先度	ゆうせんど		0	0	degree of relative priority
+有意瞬間	ゆういしゅんかん		0	0	significant instant
+有意状態	ゆういじょうたい		0	0	significant condition
+有機ＥＬ	ゆうきイーエル		0	0	organic electroluminescence
+有効ＰＰＤＵ	ゆうこうピーピーディーユー		0	0	valid PPDU
+有効ＳＰＤＵ	ゆうこうエスピーディーユー		0	0	valid SPDU
+有効けた	ゆうこうけた		0	0	significant digit
+有効けた演算	ゆうこうけたえんざん		0	0	significant digit arithmetic
+有効データ転送速度	ゆうこうデータてんそうそくど		0	0	effective data transfer rate
+有効域	ゆうこういき		0	0	scoping unit
+有効化	ゆうこうか		0	0	validation
+有効桁	ゆうこうけた		0	0	significant digit
+有効試験事象	ゆうこうしけんじしょう		0	0	valid test event
+有効状態	ゆうこうじょうたい		0	0	active state
+有効範囲	ゆうこうはんい		0	0	scope; valid range; coverage
+有向ビーム表示装置	ゆうこうビームひょうじそうち		0	0	calligraphic display device; directed beam display device
+有償収集	ゆうしょうしゅうしゅう		0	0	non-gratuitous acquisition
+誘電性プラスチック	ゆうでんせいプラスチック		0	0	conductive plastic
+遊休時間	ゆうきゅうじかん		0	0	idle time
+誘導子	ゆうどうし		0	0	inductor (electronics)
+有翼	ゆうよく		0	0	winged
+ＵＮ	ユーエン		0	0	United Nations; UN
+爆薬庫	ばくやくこ		0	0	munitions bunker
+ユビキタス社会	ユビキタスしゃかい		0	0	society where IT related gadgets are prevalent and their function transparent (from "ubiquitous computing")
+ユビキタス環境	ユビキタスかんきょう		0	0	computing environment characterized by "ubiquitous computing"
+分かり兼ねる;分かりかねる	わかりかねる	1	0	0	to be difficult to ascertain; to be difficult to understand
+雪椿;雪つばき	ゆきつばき;ユキツバキ		0	1	snow camellia (Camellia japonica subsp. rusticana)
+覆輪馬酔木	ふくりんあせび		0	0	Pieris japonica; fukurin; Lily of the valley bush; andromeda
+遊具	ゆうぐ		0	0	play equipment; playground equipment
+紆余曲折を経て	うよきょくせつをへて		0	0	after many twists and turns; after much trouble
+有機エレクトロニクス	ゆうきエレクトロニクス		0	0	organic electronics
+分注器	ぶんちゅうき		0	0	dispensing burette
+輸送車	ゆそうしゃ		0	0	transport truck; transport vehicle
+誘導灯	ゆうどうとう		0	0	emergency exit light; guide light
+分離主義	ぶんりしゅぎ		0	0	separatism; secessionism
+分離論	ぶんりろん		0	0	separatism; secessionism
+夕景	ゆうけい;せっけい;せきけい		0	0	evening; dusk|evening scene; evening landscape
+輸出管理	ゆしゅつかんり		0	0	export control; export controls
+緩キャラ	ゆるキャラ;ユルキャラ		0	1	costumed mascot character (oft. devised for PR purposes by local governments, government departments, etc.)
+油樽	あぶらたる;ゆそん		0	0	oil barrel; oil cask
+融剤	ゆうざい		0	0	flux (substance mixed with a solid in order to lower its melting point); fusing agent
+円板状分子	えんばんじょうぶんし		0	0	disc-like molecule
+理;理り	ことわり		0	0	reason; logic; sense; natural way of things
+順位表	じゅんいひょう		0	0	ranking table (e.g. sports league)
+有機リン	ゆうきリン		0	0	organic phosphorus|organophosphorus
+理由の原理	りゆうのげんり		0	0	principle of reason (logic)
+将を射んと欲すれば先ず馬を射よ	しょうをいんとほっすればまずうまをいよ		0	0	do not shoot straight for the top; he that would the daughter win, must with the mother first begin; if you want to shoot the general, first shoot his horse
+分秒を争う	ふんびょうをあらそう	5	0	0	to have no time to lose; to fight with every minute and every second
+雄弁は銀沈黙は金	ゆうべんはぎんちんもくはきん		0	0	speech is silver, silence is golden
+夕焼けは晴れ朝焼けは雨	ゆうやけははれあさやけはあめ		0	0	red sky at night, shepherd's delight; red sky in the morning, shepherd's warning
+分子軌道	ぶんしきどう		0	0	molecular orbital; MO
+逆飛び込み	さかとびこみ		0	0	headlong dive; header; plunge
+由々しき;由由しき	ゆゆしき		0	0	grave; serious; alarming
+鬆	す		0	1	cavity (in old root vegetables, tofu, metal casting, etc.); pore; hollow; bubble|porous; pithy; spongy
+爆轟;爆ごう	ばくごう		0	0	detonation
+幽霊文字	ゆうれいもじ		0	0	ghost character (apocryphal JIS kanji); phantom character
+円滑にする	えんかつにする	s	0	0	to smooth; to harmonize; to facilitate; to streamline
+有期間社員	ゆうきかんしゃいん		0	0	worker with a fixed term contract of employment
+指文字	しもんじ;ゆびもじ		0	0	fingerspelling (in sign language for the deaf); finger alphabet
+理学療法	りがくりょうほう		0	0	physiotherapy; physical therapy
+床材	ゆかざい		0	0	flooring (material)
+弓懸け;弓懸;弓掛け;弽;韘	ゆがけ		0	0	archer's glove (with a groove for pulling the string)
+逆遺伝学	ぎゃくいでんがく		0	0	reverse genetics
+靫;靱	ゆぎ;ゆき		0	0	quiver (of arrows; box-shaped)
+遊泳動物	ゆうえいどうぶつ		0	0	nekton
+遊泳生物	ゆうえいせいぶつ		0	0	nekton
+遊泳肢	ゆうえいし		0	0	pleopod; swimmeret
+昆虫ウイルス	こんちゅうウイルス		0	0	insect virus
+匆々;怱々;匆匆;怱怱	そうそう		0	0	busy; hurried; rushed|yours sincerely; yours in haste
+誘電泳動	ゆうでんえいどう		0	0	dielectrophoresis
+雪だるま式;雪達磨式	ゆきだるましき		0	0	snowballing (phenomenon, effect)
+理論値	りろんち		0	0	theoretical value
+理論づける;理論付ける	りろんづける	1	0	0	to theorize
+夕張メロン	ゆうばりメロン		0	0	Yūbari melon (sweet orange melon grown in Yūbari City, Hokkaido)
+理解を示す	りかいをしめす	5	0	0	to show understanding; to appreciate; to be positive about
+ゆうちょ銀行;郵貯銀行	ゆうちょぎんこう		3	0	JP Bank (former Postal Savings Bank, created when the Postal Services were privatized)
+有鱗類	ゆうりんるい		0	0	Squamata (order of scaled reptiles)|Pholidota (order of pangolins)
+遊走細胞	ゆうそうさいぼう		0	0	wandering cell
+	ユークロマチン		0	0	euchromatin
+	ユビキノン		0	0	ubiquinone
+有頭動物	ゆうとうどうぶつ		0	0	craniate
+有羊膜類	ゆうようまくるい		0	0	Amniota; amniotes
+分岐学	ぶんきがく		0	0	cladistics
+雪豹	ゆきひょう;ユキヒョウ		0	1	snow leopard (Panthera uncia); ounce
+有限体	ゆうげんたい		0	0	finite field
+理力	りりょく;りりき		0	0	the force (in Star Wars)
+游蛇	ゆうだ;ユウダ		0	1	water snake
+	ユースドカー		0	0	used car
+分泌腺	ぶんぴつせん		0	0	secretory gland
+理論哲学	りろんてつがく		0	0	theoretical philosophy
+蘆木	ろぼく		0	0	calamite
+優勝争い	ゆうしょうあらそい		0	0	championship race; struggle for victory
+円柱尿	えんちょうにょう		0	0	cylindruria
+錆色;さび色	さびいろ		0	0	rust (colour)
+	ゆくりなく		0	0	unexpectedly
+疣贅	ゆうぜい		0	0	wart; verruca
+瑜伽	ゆが		0	0	yoga
+油症	ゆしょう		0	0	yusho (disease caused by PCB ingestion)
+行き掛かる	ゆきかかる	5	0	0	to be about to go; to start going; to pass by
+弓引く	ゆみひく	5	0	0	to bend a bow; to shoot an arrow|to rise up against; to rebel against
+	ユニバーサルジョイント;ユニバーサル・ジョイント		0	0	universal joint
+結わえ付ける	ゆわえつける	1	0	0	to tie; to bind; to fasten
+	ユーカリスト		0	0	Eucharist; Holy Communion
+	ユージオメーター		0	0	eudiometer
+	ユーディオメーター		0	0	eudiometer
+	ユーフォニアム;ユーフォニウム;ユーフォニューム		0	0	euphonium
+	ユニタリータックス;ユニタリー・タックス		0	0	unitary tax
+	ユニティー		0	0	unity
+	ユーティリタリアニズム		0	0	utilitarianism
+	ユートピアン		0	0	utopian
+爆煙	ばくえん		0	0	fumes from an explosion
+ゆっくり地震	ゆっくりじしん		0	0	slow earthquake; low-frequency earthquake; silent earthquake
+有機質肥料	ゆうきしつひりょう		0	0	organic fertilizer
+	ユルト		0	0	yurt
+円相	えんそう		0	0	circle painted with a single stroke in Zen calligraphy
+皆伐	かいばつ		0	0	clear-cut logging; clear-cutting
+分留塔	ぶんりゅうとう		0	0	fractionating column
+分解者	ぶんかいしゃ		0	0	decomposer
+分解性プラスチック	ぶんかいせいプラスチック		0	0	degradable plastic
+分解電圧	ぶんかいでんあつ		0	0	decomposition voltage
+分解蒸留	ぶんかいじょうりゅう		0	0	cracking (in petroleum refining)
+有利と踏む	ゆうりとふむ	5	0	0	to be advantageous; to be a favorite (to win)
+諒;了	りょう		0	0	fact; truth; understanding; consideration
+湯めぐり;湯巡り	ゆめぐり		0	0	visiting multiple hot springs; onsen tour
+理想像	りそうぞう		0	0	idealized image
+理想気体	りそうきたい		0	0	ideal gas; perfect gas
+逆カルチャーショック	ぎゃくカルチャーショック		0	0	reverse culture shock
+誘導化石	ゆうどうかせき		0	0	derived fossil
+揺るぎ	ゆるぎ		0	0	shaking; swaying
+揺らめき	ゆらめき		0	0	shaking; swaying
+揺すれる	ゆすれる	1	0	0	to shake; to sway
+郵便集配人	ゆうびんしゅうはいにん		0	0	postman; mailman; postie
+郵便ポスト	ゆうびんポスト		0	0	postbox; mailbox; pillar box
+遊走子	ゆうそうし		0	0	zoospore
+遊星歯車	ゆうせいはぐるま		0	0	planetary gear; planetary wheel
+遊戯療法	ゆうぎりょうほう		0	0	play therapy
+誘導路	ゆうどうろ		0	0	taxiway
+誘導加熱	ゆうどうかねつ		0	0	induction heating
+誘導コイル	ゆうどうコイル		0	0	induction coil
+誘電加熱	ゆうでんかねつ		0	0	dielectric heating
+有肺類	ゆうはいるい		0	0	pulmonates
+有色体	ゆうしょくたい		0	0	chromoplast; chromoplastid
+有酸素運動	ゆうさんそうんどう		0	0	aerobic exercise
+有彩色	ゆうさいしょく		0	0	chromatic color; chromatic colour
+有界	ゆうかい		0	0	bounded
+宥恕	ゆうじょ		0	0	forgiveness; generosity
+優勢勝ち	ゆうせいがち		0	0	winning by judges' decision (in judo)
+優角	ゆうかく		0	0	reflex angle
+将来有望	しょうらいゆうぼう		0	0	of great promise; with a promising future
+許しがたい;許し難い	ゆるしがたい	i	0	0	hard-to-forgive; intolerable; inexcusable; unpardonable
+分粒	ぶんりゅう		0	0	sizing; grading
+分離器;分離機	ぶんりき		0	0	separator; extractor
+分捕り	ぶんどり		0	0	snatching; snatched item
+分析的	ぶんせきてき		0	0	analytical; analytic
+分け持つ	わけもつ	5	0	0	to share
+揺り戻す	ゆりもどす	5	0	0	to swing back
+揺り戻し	ゆりもどし		0	0	swinging back; aftershock; backlash
+爆殺	ばくさつ		0	0	killing with a bomb; killing in a bombing
+有害植物	ゆうがいしょくぶつ		0	0	noxious plant; harmful plant
+茹でこぼす;茹で溢す	ゆでこぼす	5	0	0	to boil, then discard the liquid (in order to remove astringency)
+円唇母音	えんしんぼいん		0	0	rounded vowel
+円板	えんばん		0	0	disk; disc
+円板クラッチ	えんばんクラッチ		0	0	disc clutch; disk clutch
+Ｕ字溝	ユーじこう		0	0	U-shaped gutter
+箆蝶鮫	へらちょうざめ;ヘラチョウザメ		0	1	American paddlefish (Polyodon spathula)
+有意水準	ゆういすいじゅん		0	0	significance level; level of significance; critical p-value
+夕霞	ゆうがすみ		0	0	evening breeze; evening mist
+爆縮	ばくしゅく		0	0	implosion
+有要	ゆうよう		0	0	matter (thing, concept) of high (vital, extreme) importance
+湧泉;涌泉	ゆうせん		0	0	bubbling spring; gushing spring; fountain
+雄藩	ゆうはん		0	0	barony of the first degree|influential feudal clan
+帆翔	はんしょう		0	0	soaring
+皆々;皆皆	みなみな		0	0	all; everyone; everybody|everything
+皆脚類	かいきゃくるい		0	0	pantopods
+有限性	ゆうげんせい		0	0	finiteness; finitude
+理解しがたい	りかいしがたい		0	0	hard to understand; Byzantine fashion
+有理	ゆうり		0	0	rational|rational (number or function)
+遊女屋	ゆうじょや		0	0	brothel
+逆チョコ	ぎゃくチョコ		0	0	chocolate given by a boy to a girl on Valentine's day (the other way around is the norm in Japan)
+指笛	ゆびぶえ		0	0	whistling through one's fingers; whistle made by sticking one's fingers in one's mouth and blowing
+優先取組物質;優先取り組み物質	ゆうせんとりくみぶっしつ		0	0	substances requiring priority action (with regard to environmental issues); priority substance
+輸送科	ゆそうか		0	0	Transportation Corps (Service branch of the Japan Ground Self-Defense Force)
+輸出業者	ゆしゅつぎょうしゃ		0	0	exporter
+分蜜糖	ぶんみつとう		0	0	centrifugal sugar; sugar freed from liquid by a centrifuge
+順方向電圧	じゅんほうこうでんあつ		0	0	forward voltage (e.g. of a semiconductor)
+順方向電圧降下	じゅんほうこうでんあつこうか		0	0	forward voltage drop (e.g. in a semiconductor)
+堆い;うず高い;堆高い	うずたかい	i	0	1	piled up high; in a heap
+	ユウゼン		0	0	wrought iron butterflyfish (Chaetodon daedalma)
+理の当然	りのとうぜん		0	0	standing to reason; natural
+分譲マンション	ぶんじょうマンション		0	0	condo; condominium; condominium apartment
+ユーラシア川獺	ユーラシアかわうそ		0	0	European otter (Lutra lutra); common otter; Eurasian otter
+分有	ぶんゆう		0	0	partial ownership; possession in portions
+逆転写	ぎゃくてんしゃ		0	0	reverse transcription
+逆転写酵素	ぎゃくてんしゃこうそ		0	0	reverse transcriptase
+夕潮;夕汐	ゆうしお		0	0	evening tide
+皆婚社会	かいこんしゃかい		0	0	marriage-oriented society (in which most people are married, usu. at a young age)
+錆び錆び	さびさび		0	1	rusted; rusty
+友禅	ゆうぜん		0	0	type of dyeing method or pattern; silk printed by the Yuzen process
+遊行	ゆぎょう		0	0	pilgrimage; travelling around (by a monk)
+逆性	ぎゃくせい		0	0	inverse; reverse; retro-; contra-
+遊走	ゆうそう		0	0	migrating; wandering; plano-; ambulato-
+分枝	ぶんし		0	0	bifurcation; branch; branching; branched chain|branched|rami-
+分生子	ぶんせいし		0	0	conidia; conidiospore; conidium; conidio-|conidial
+分離片	ぶんりへん		0	0	sequestrum; discerption|sequestral|sequestro-
+遊山船	ゆさんぶね		0	0	excursion boat; pleasure boat
+有機溶剤	ゆうきようざい		0	0	organic solvent
+幽静	ゆうせい		0	0	profoundly quiet; serene
+帆檣	はんしょう		0	0	mast
+指金	ゆびがね		0	0	(finger) ring|metal thimble
+円匙	えんし;えんぴ		0	0	small shovel
+雪間	ゆきま		0	0	break in the snow; patch of ground not covered in snow
+逆さ別れ	さかさわかれ		0	0	a child dying before its parents
+雪代;雪しろ	ゆきしろ		0	0	snow water; melt water
+誘導ミサイル	ゆうどうミサイル		0	0	guided missile; GM
+分光計	ぶんこうけい		0	0	spectrometer
+茹で海老;茹海老	ゆでえび		0	0	boiled red prawn, shrimp, lobster, etc. (sometimes used as a New Year decoration)
+逆捩じを食う;逆ねじを食う;逆捩を食う	さかねじをくう	5	0	0	to have the tables turned on one
+雪吊り;雪吊;雪釣り;雪釣	ゆきづり;ゆきつり		0	0	placing ropes or wires around trees to protect them from the snow; ropes stretched from the top of a tree to the lower branches to prevent their breaking under heavy snow
+結城紬;結城つむぎ	ゆうきつむぎ		0	0	silk products produced near Yūki (using natural indigo dye); Yūki pongee
+湯をわかす;湯を沸す	ゆをわかす	5	0	0	to boil water; to get the bath ready
+湯立て;湯立ち;湯立	ゆだて=湯立て,湯立;ゆだち=湯立ち,湯立		0	0	Shinto ritual in which a shaman or priest soaks bamboo grass in boiling water and sprinkles the water on worshippers (originally a form of divination, later a purification ceremony, now primarily used to pray for good health)
+有吻類	ゆうふんるい		0	0	snout beetle
+有機栽培	ゆうきさいばい		0	0	organic farming; organic cultivation
+分国法	ぶんこくほう		0	0	laws established by daimyo applicable only in their own domain (during the Warring States period)
+鴛鴦茶	えんおうちゃ;ユンヨンチャー		0	0	drink of black tea mixed with coffee
+澆季	ぎょうき		0	0	frivolous age; degenerate period in history; decadent age
+ＵＳＢバスパワー	ユーエスビーバスパワー		0	0	USB bus power
+床タイル	ゆかタイル		0	0	floor tile
+分裂選挙	ぶんれつせんきょ		0	0	split election (where two or more candidates from the same party stand)
+遊説先	ゆうぜいさき		0	0	campaign stop; stop on a speaking tour
+仕舞い;仕舞;終い;了い	じまい		0	1	ending; quitting; closing|ending before one had time to do something one wanted or intended to
+有力筋	ゆうりょくすじ		0	0	influential quarters
+順向	じゅんこう		0	0	proactive
+順向性	じゅんこうせい		0	0	proactive
+順向抑制	じゅんこうよくせい		0	0	proactive inhibition
+逆向抑制	ぎゃっこうよくせい		0	0	retroactive inhibition
+分子イメージング	ぶんしイメージング		0	0	molecular imaging
+分解検査	ぶんかいけんさ		0	0	overhaul; check-up; inspection
+由緒正しい;由緒ただしい	ゆいしょただしい	i	0	0	having an ancient and honorable origin
+湯番	ゆばん		0	0	person at a public bath in charge of heating the water and filling the baths
+分取	ぶんしゅ		0	0	fractionation; batching; isolation
+湯汲み;湯くみ	ゆくみ		0	0	drawing hot water; person who draws hot water|employee who pours clean hot water used for rinsing in a bathhouse|ladle (esp. used in bathhouses)
+湯具	ゆぐ		0	0	accessories used for bathing|garment used while bathing
+湯女風呂	ゆなぶろ		0	0	bathhouse used for prostitution (Edo period)
+友会	ゆうかい		0	0	association; club; friends of ...
+分裂症	ぶんれつしょう		0	0	schizophrenia
+郵便事業	ゆうびんじぎょう		0	0	postal service; post service
+Ｕ;ｕ	ユー		0	0	U; u
+結い方	ゆいかた		0	0	hair style; way of dressing hair
+逆さクラゲ;逆さ海月;逆さくらげ	さかさクラゲ=逆さクラゲ;さかさくらげ=逆さ海月,逆さくらげ;サカサクラゲ		0	1	upside-down jellyfish (Cassiopea ornata); jellyfish of the genus Cassiopea|traditional love hotel; traditional Japanese inn specially for couples
+雪消え月;雪消月	ゆきぎえづき		0	0	second lunar month
+唯識派	ゆいしきは		0	0	Consciousness-Only School (of Buddhism); Yogacara
+唯識宗	ゆいしきしゅう		0	0	Hosso sect (of Buddhism)
+分屯基地	ぶんとんきち		0	0	sub base; sub-base; minor base
+分屯地	ぶんとんち		0	0	vice-camp; sub-camp
+分屯	ぶんとん		0	0	vice-; sub-
+雪装束	ゆきしょうぞく		0	0	clothing for going out in the snow; snow gear
+夢違え	ゆめちがえ;ゆめたがえ		0	0	act of praying or performing an incantation so that a bad dream does not come true
+行く年	ゆくとし;いくとし		0	0	the passing year; the old year
+行き交い;行交い;往き交い	ゆきかい;いきかい		0	0	coming and going; traffic
+郵便局員	ゆうびんきょくいん		0	0	mail clerk; post-office clerk; post-office worker; postal employee
+弓矢神道	ゆみやしんとう		0	0	Yumiya Shinto (Edo-period sect of Yoshida Shinto)
+郵政事業民営化	ゆうせいじぎょうみんえいか		0	0	postal service privatization
+雪夜	ゆきよ		0	0	snowy night
+雪輪	ゆきわ		0	0	snowflake-shaped family crest
+雪止め;雪止	ゆきどめ		0	0	snow guard (to prevent snow from sliding off of a roof); snow stop
+雪持ち;雪持	ゆきもち		0	0	having leaves and branches loaded with snow|snow guard (to prevent snow from sliding off of a roof); snow stop
+雪眼鏡	ゆきめがね		0	0	snow goggles
+雪娘	ゆきむすめ		0	0	snow woman
+雪消;雪解	ゆきげ		0	0	snow melting|water from melting snow
+雪水	ゆきみず		0	0	water from melted snow
+雪転がし	ゆきころがし		0	0	game in which one makes a big snowball by rolling it around in the snow
+雪混じり;雪まじり;雪交じり;雪雑じり	ゆきまじり		0	0	(something) mixed with snow
+雪仏	ゆきぼとけ		0	0	snow figure of Buddha
+雪頬白	ゆきほおじろ;ユキホオジロ		0	1	snow bunting (Plectrophenax nivalis)
+雪踏み	ゆきふみ		0	0	trampling down snow on a path|foot-worn instrument for trampling snow
+雪腹	ゆきばら		0	0	back pain due to the cold accompanying a snowfall
+雪袴	ゆきばかま		0	0	work hakama for use in the snow
+雪野原	ゆきのはら		0	0	snow-covered field
+雪溜まり	ゆきだまり		0	0	snowdrift
+雪叩き	ゆきたたき		0	0	knocking snow off (one's clogs, etc.)
+雪鋤	ゆきすき		0	0	removing snow (e.g. from a roof)
+雪白	ゆきじろ		0	0	snow white|refined sugar
+雪笹	ゆきざさ;ユキザサ		0	1	Maianthemum japonicum (species of monocot)
+雪氷	せっぴょう;ゆきこおり		0	0	snow and ice|snow ice; frozen snow
+雪形	ゆきがた		0	0	shape of the lingering snow on a mountainside
+雪起こし;雪起し	ゆきおこし		0	0	thunder before a snowstorm
+雪あられ;雪霰	ゆきあられ		0	0	soft hail; snow pellets
+雪嵐	ゆきあらし		0	0	snowstorm; blizzard
+雪の花;雪の華	ゆきのはな		0	0	snowdrop (Galanthus spp.)|snow falling like flower petals; snow on a tree resembling a flower|red snow
+雪室	ゆきむろ		0	0	house for storing snow|snow cavern
+雪対策	ゆきたいさく		0	0	measures against snow; snow control measures; snow countermeasures
+融雪機	ゆうせつき		0	0	snow-melting machine; snow melter
+雪占	ゆきうら		0	0	divining the year's crop yields from the shape of lingering snow
+指板	しばん;ゆびいた		0	0	fingerboard; fretboard|finger plate
+郵便配達員	ゆうびんはいたついん		0	0	postman; postwoman; postal delivery worker
+弓場始め	ゆばはじめ		0	0	ceremony on the fifth day of the 10th lunar month in which the emperor would watch prize archery (Heian and Kamakura periods)|first firing of the bow (after the New Year or the reconstruction of the archery range (in military families))
+分離可能	ぶんりかのう		0	0	separable; detachable
+唯心	ゆいしん		0	0	doctrine that all phenomena are produced from consciousness (a central teaching of the Avatamska sutra)|spiritualism (in philosophy)
+唯物	ゆいぶつ		0	0	materialism (in philosophy)
+唯物的	ゆいぶつてき		0	0	materialistic
+唯心的	ゆいしんてき		0	0	spiritualistic
+行手;行き手	ゆきて;いきて		0	0	someone who is going
+理科系	りかけい		0	0	science course
+円高不況	えんだかふきょう		0	0	recession caused by the strong yen
+脆化	ぜいか		0	0	embrittlement
+ユリオプス属	ユリオプスぞく		0	0	Euryops (genus of flowering plant)
+	ユニットバス;ユニット・バス		0	0	modular bath; prefabricated bath
+分子ガストロノミー	ぶんしガストロノミー		0	0	molecular gastronomy
+理解不能	りかいふのう		0	0	impossible to understand; impossible to decipher
+郵便制度	ゆうびんせいど		0	0	mail system; postal service; postal system; post
+輸入禁止	ゆにゅうきんし		0	0	ban on import; import ban; import prohibition; prohibition of importation
+輸送手段	ゆそうしゅだん		0	0	means of transportation; means of transport
+理会	りかい		0	0	being aware
+柚餅子	ゆべし		0	0	sweet yuzu-flavoured steamed dumpling
+雪の果て	ゆきのはて		0	0	last snows; snow remaining after the anniversary of Buddha's death
+雪舐;雪ねぶり	ゆきねぶり		0	0	snow remaining in the form of a mist after it has melted
+郵便業務	ゆうびんぎょうむ		0	0	mail service; postal service
+郵務局	ゆうむきょく		0	0	Postal Bureau (within the Ministry of Posts and Telecommunications)
+雄風	ゆうふう		0	0	strong breeze
+遺言信託	ゆいごんしんたく		0	0	testamentary trust
+逆さ鯰;逆鯰	さかさなまず;サカサナマズ		0	1	upside-down catfish (Synodontis nigriventris)
+遊歩甲板	ゆうほかんぱん;ゆうほこうはん		0	0	promenade deck
+湯取り;淦取り;湯取	ゆとり		0	0	clothing to absorb dampness after bathing; yukata|twice-boiled rice (for sick persons)
+湯取り飯	ゆとりめし		0	0	twice-boiled rice (for sick persons)
+雪しまき;雪風巻	ゆきしまき		0	0	blizzard; snowstorm
+分裂症患者	ぶんれつしょうかんじゃ		0	0	schizophrenic
+郵便投票	ゆうびんとうひょう		0	0	postal voting; postal ballot; voting by mail
+有力新聞	ゆうりょくしんぶん		0	0	leading newspaper; prestigious newspaper
+有力紙	ゆうりょくし		0	0	influential newspaper; leading newspaper
+将棋を指す	しょうぎをさす	5	0	0	to play shogi
+ユダヤ系	ユダヤけい		0	0	Jewish
+遊牧民族	ゆうぼくみんぞく		0	0	nomadic tribe; nomadic people; nomadic race
+逆行性健忘症	ぎゃっこうせいけんぼうしょう		0	0	retrograde amnesia
+逆浸透膜	ぎゃくしんとうまく		0	0	reverse osmosis membrane
+輸出信用	ゆしゅつしんよう		0	0	export credit
+輸入信用状	ゆにゅうしんようじょう		0	0	import letter of credit
+ゆで麺機;ゆで麺器;茹で麺機;茹で麺器;湯で麺機;湯で麺器	ゆでめんき		0	0	noodle boiler; noodle boiling machine
+理觀	りかん		0	0	contemplation of principle
+有機塩素化合物	ゆうきえんそかごうぶつ		0	0	organochlorine compound
+有機塩素系化合物	ゆうきえんそけいかごうぶつ		0	0	organochlorine compound
+有機塩基	ゆうきえんき		0	0	organic base
+有機塩素	ゆうきえんそ		0	0	organochlorine
+融資額	ゆうしがく		0	0	amount financed; loan amount
+有機塩素系	ゆうきえんそけい		0	0	organochlorine
+順位戦	じゅんいせん		0	0	rank-deciding competitions (e.g. in go or shogi)
+友人宅	ゆうじんたく		0	0	friend's house; home of a friend
+覆面強盗	ふくめんごうとう		0	0	masked burglar; masked bandit
+優良賞	ゆうりょうしょう		0	0	prize for excellence; prize of excellence
+優秀賞	ゆうしゅうしょう		0	0	award of excellence; merit award
+有罪確定	ゆうざいかくてい		0	0	guilty verdict; guilty as charged
+有向グラフ	ゆうこうグラフ		0	0	directed graph; digraph
+有償ボランティア	ゆうしょうボランティア		0	0	volunteer who receives payment (cash, goods, etc.)
+湯水のように使う	ゆみずのようにつかう	5	0	0	to spend (money) like water; to spend (money) like it grows on trees; to throw around (one's money); to play ducks and drakes with
+湯水のごとく;湯水の如く	ゆみずのごとく		0	0	like water; like it grows on trees
+鞆	とも		0	0	archer's left-wrist protector
+有利不利	ゆうりふり		0	0	advantage or disadvantage
+有利になる	ゆうりになる	5	0	0	to gain an advantage; to enjoy an advantage; to turn the tables (on)
+順を追う	じゅんをおう	5	0	0	to follow in order; to go through step-by-step
+誘発電位	ゆうはつでんい		0	0	evoked potential
+誘惑的	ゆうわくてき		0	0	alluring; enticing; tempting; seductive
+誘導性	ゆうどうせい		0	0	inductive; inducible
+遊園	ゆうえん		0	0	playground (for children); park
+融和を図る;融和をはかる	ゆうわをはかる	5	0	0	to try to be reconciled (with); to take measures to bring about reconciliation
+有酸素	ゆうさんそ		0	0	aerobic; with oxygen
+融資枠	ゆうしわく		0	0	ceiling on loans; credit line
+悠揚迫らぬ	ゆうようせまらぬ		0	0	calm; composed
+悠揚迫らず	ゆうようせまらず		0	0	calmly; composedly
+有効回答	ゆうこうかいとう		0	0	valid response
+有毒物質	ゆうどくぶっしつ		0	0	poisonous substance; toxic substance
+有毒物	ゆうどくぶつ		0	0	poison; poisonous substance
+輸出拡大	ゆしゅつかくだい		0	0	expansion of exports; export expansion
+遊女歌舞伎	ゆうじょかぶき		0	0	harlots' kabuki; prostitutes' kabuki
+裕福層	ゆうふくそう		0	0	wealthy people; the rich
+夕座	ゆうざ		0	0	evening service
+輸出志向	ゆしゅつしこう		0	0	export orientation; export mentality
+揺り木馬	ゆりもくば		0	0	rocking-horse
+指パッチン;指ぱっちん	ゆびパッチン=指パッチン;ゆびぱっちん=指ぱっちん		0	0	snapping one's fingers; finger-snap
+円椎;円ら椎	つぶらじい;ツブラジイ		0	1	Castanopsis cuspidata (species of chinquapin)
+分権化	ぶんけんか		0	0	decentralization (of power); decentralisation
+熊掌	ゆうしょう		0	0	bear's palm (meat treasured in Ancient China)
+魚翅	ユイチー;イウチー;ぎょし		0	0	shark fin
+指をくわえる;指を咥える;指を銜える	ゆびをくわえる	1	0	0	to look on enviously while doing nothing; to hold a finger in one's mouth
+柚香菊	ゆうがぎく		0	0	Japanese aster (Kalimeris pinnatifida); false aster
+柚香焼;柚香焼き	ゆうがやき		0	0	citrus-grilled
+行き当たり;行き当り;行当たり;行当り	いきあたり;ゆきあたり		0	0	end of a road; end of a street
+行き付ける;行付ける	ゆきつける;いきつける	1	0	0	to visit regularly; to frequent; to haunt
+融通性	ゆうずうせい		0	0	flexibility; elasticity
+夢日記	ゆめにっき		0	0	dream journal; dream diary
+	ユーグレナ		0	0	euglena
+分子状窒素	ぶんしじょうちっそ		0	0	molecular nitrogen
+指差し確認;指さし確認;指差確認	ゆびさしかくにん		0	0	pointing and calling (occupational safety method)
+指差し;指差;指さし	ゆびさし;ゆびざし=指差し,指差		0	0	pointing at
+分裂組織	ぶんれつそしき		0	0	meristematic tissue; meristem
+有終の美	ゆうしゅうのび		0	0	crowning glory (e.g. winning the last game of the season, creating a final spectacular art work)
+	ユースカルチャー;ユース・カルチャー		0	0	youth culture
+ＵＳＳＲ	ユーエスエスアール		0	0	Union of Soviet Socialist Republics; USSR; Soviet Union
+ＵＳＡ	ユーエスエー		3	0	United States of America; USA|United States Army; U.S. Army; USA
+理学的所見	りがくてきしょけん		0	0	physical findings; physical examination findings
+融氷液	ゆうひょうえき		0	0	deicer; de-icer; deicing fluid; de-icing fluid
+融氷期	ゆうひょうき		0	0	thawing season; thaw; season when the ice melts
+融氷	ゆうひょう		0	0	melting ice
+輸胆管	ゆたんかん		0	0	bile duct
+	ユンボ		0	0	backhoe; power shovel
+有機米	ゆうきまい		0	0	organic rice
+遊休農地	ゆうきゅうのうち		0	0	unused agricultural land; abandoned crop fields; farmland lying fallow
+帆足;帆脚	ほあし		0	0	rope that ties the lower end of the sail to the hull (on a Japanese-style ship)
+有資格	ゆうしかく		0	0	eligibility (e.g. to perform a job); qualification; licence
+有毒菌	ゆうどくきん		0	0	poisonous fungus; poisonous mushroom
+優性遺伝子	ゆうせいいでんし		0	0	dominant gene
+円環面	えんかんめん		0	0	anchor ring; torus
+分子系統学	ぶんしけいとうがく		0	0	molecular phylogenetics; molecular phylogeny
+誘導抗力	ゆうどうこうりょく		0	0	induced drag
+有機合成化学	ゆうきごうせいかがく		0	0	synthetic organic chemistry; organic synthetic chemistry
+茹で	ゆで		0	0	boiling
+指を鳴らす	ゆびをならす	5	0	0	to snap one's fingers|to pop one's fingers; to crack one's knuckles
+	ユニークマヌカファクター;ユニーク・マヌカ・ファクター		0	0	unique manuka factor; UMF; quality grading system for manuka honey
+揺藻	ゆれも;ユレモ		0	1	Oscillatoria (cyanobacteria)
+理科年表	りかねんぴょう		0	0	chronological scientific tables
+有生	うしょう;ゆうせい		0	0	living thing|animate
+湯量	ゆりょう		0	0	quantity of hot spring water
+有名ブランド	ゆうめいブランド		0	0	big-name brand; brand-name goods
+有色鉱物	ゆうしょくこうぶつ		0	0	mafic mineral; colored mineral; coloured mineral; dark mineral
+昆虫綱	こんちゅうこう		0	0	Insecta (class comprising the insects)
+遊漁船	ゆうぎょせん		0	0	sport fishing boat; sport fisher
+分断選択	ぶんだんせんたく		0	0	disruptive selection
+	ユーロビート;ユーロ・ビート		0	0	Euro beat; Eurobeat
+逆オークション	ぎゃくオークション		0	0	reverse auction; name-your-price auction
+誘発性	ゆうはつせい		0	0	inducibility
+順番に	じゅんばんに		0	0	in turns; in series; in number order; by rotation
+有櫛動物門	ゆうしつどうぶつもん		0	0	Ctenophora; phylum comprising the comb jellies
+有鱗目	ゆうりんもく		0	0	Squamata; order of scaled reptiles|Pholidota (order of pangolins)
+ユダ公	ユダこう		0	0	Jew
+	ユダヤロビー;ユダヤ・ロビー		0	0	Jewish lobby; Israel lobby
+逆写像	ぎゃくしゃぞう		0	0	inverse mapping
+油膜	ゆまく		0	0	oil film; oil slick
+皆中	かいちゅう		0	0	hitting all the targets (archery)
+漆芸	しつげい		0	0	(Japanese) lacquer art
+理想真空	りそうしんくう		0	0	perfect vacuum
+有孔	ゆうこう		0	0	perforated; porous
+円蓋状	えんがいじょう		0	0	cupular; domed
+分布域	ぶんぷいき		0	0	area of distribution; distribution range; distribution region
+幽艶;幽婉	ゆうえん		0	0	modest and beautiful; profound and elegant
+幽回忌	ゆうかいき		0	0	memorial ceremony held on the 100th day of a person's death
+幽思	ゆうし		0	0	rumination; ruminating; careful pondering
+幽霊烏賊	ゆうれいいか;ユウレイイカ		0	1	Chiroteuthis imperator (species of squid)
+ユウレイイカ科	ユウレイイカか		0	1	Chiroteuthidae; family of squids
+油色	ゆしょく;ゆうしょく		0	0	coating a painting with a layer of transparent oil
+湯を沸かして水にする	ゆをわかしてみずにする		0	0	wasting one's efforts; rendering one's efforts futile
+理論生物学	りろんせいぶつがく		0	0	theoretical biology
+	ユニホック;ユニホッケー		0	0	floorball; unihockey
+ＵＦＯキャッチャー	ユーフォーキャッチャー		0	0	claw crane; toy crane; crane game; arcade game where the player captures stuffed animals, etc. with a UFO-like crane
+逆セクハラ	ぎゃくセクハラ		0	0	reverse sexual harassment; sexual harassment of males by females
+分散分析	ぶんさんぶんせき		0	0	analysis of variance; ANOVA
+尤度関数	ゆうどかんすう		0	0	likelihood function
+尤度比	ゆうどひ		0	0	likelihood ratio
+尤度比検定	ゆうどひけんてい		0	0	likelihood ratio test
+分割表	ぶんかつひょう		0	0	contingency table
+油圧作動油	ゆあつさどうゆ		0	0	hydraulic oil; hydraulic fluid
+ほ座;帆座	ほざ		0	0	Vela (constellation); the Sails
+遊星歯車装置	ゆうせいはぐるまそうち		0	0	planetary gear; epicyclic gear
+逆元	ぎゃくげん		0	0	inverse element
+夢オチ;夢落ち	ゆめオチ=夢オチ;ゆめおち=夢落ち		0	0	"it was all a dream"-ending
+ユウレイガエル科	ユウレイガエルか		0	0	Heleophrynidae; family of frogs
+ユビナガガエル科	ユビナガガエルか		0	0	Leptodactylidae; family of frogs
+分椎目	ぶんついもく		0	0	Temnospondyli; extinct order of tetrapods
+有尾目	ゆうびもく		0	0	Caudata; Urodela; order comprising the salamanders
+油脂化学	ゆしかがく		0	0	oleochemistry; oil and fat chemistry
+有力視	ゆうりょくし		0	0	regarding as very likely (to win, succeed, etc.)
+指点字	ゆびてんじ		0	0	finger Braille; system of communicating with the deaf-blind in which the receiver's fingers are tapped like a Braille typewriter
+雪深い	ゆきぶかい	i	0	0	snowy; covered in deep snow
+爆装	ばくそう		0	0	equipping with bombs (e.g. aircraft)
+油淋鶏	ユーリンチー;ユーリンジー		0	0	Chinese-style fried chicken topped with chopped scallions and sweet vinegar and soy sauce
+分綴	ぶんてつ		0	0	syllabication; hyphenation
+湯切り	ゆぎり		0	0	draining hot water (e.g. from noodles)
+了解心理学	りょうかいしんりがく		0	0	comprehensive psychology; comprehension psychology
+ゆず茶;柚子茶;柚茶	ゆずちゃ		0	0	citron tea|jelly-like concentrate of sweetened citron peel used to make citron tea
+油断禁物	ゆだんきんもつ		0	0	be on your guard!; take care!
+幽門側胃切除術	ゆうもんそくいせつじょじゅつ		0	0	distal gastrectomy
+分離肺換気	ぶんりはいかんき		0	0	differential lung ventilation; differential pulmonary ventilation
+油断は禁物	ゆだんはきんもつ		0	0	be on your guard!; take care!
+分子雲	ぶんしうん		0	0	molecular cloud
+有精卵	ゆうせいらん		0	0	fertilized egg
+将来ビジョン	しょうらいビジョン		0	0	vision for the future
+分娩台	ぶんべんだい		0	0	(childbirth) delivery table; birthing table
+円タク	えんタク		0	0	one-yen taxi (in the Taisho and Showa periods); taxi
+分級	ぶんきゅう		0	0	classification (of particles, using fluid resistance)
+指切りげんまん;指きりげんまん;指切拳万	ゆびきりげんまん		0	0	pinky swear; pinky promise; making a pledge by hooking each other's little fingers
+円錐角膜	えんすいかくまく		0	0	keratoconus
+円周角	えんしゅうかく		0	0	angle at the circumference; circumferential angle; inscribed angle
+豊かの海	ゆたかのうみ		0	0	Mare Fecunditatis (lunar mare); Sea of Fertility
+理美容師	りびようし		0	0	hairdresser; beautician; cosmetician
+有機酸	ゆうきさん		0	0	organic acid
+鴆;酖	ちん		0	0	poisonfeather bird; zhenniao; zhen; mythical poisonous bird (of ancient China)
+遊戯施設	ゆうぎしせつ		0	0	play facility; fairground attraction; playground facility; amusement facility
+誘導多能性幹細胞	ゆうどうたのうせいかんさいぼう		0	0	induced pluripotent stem cell; iPS cell
+分化能	ぶんかのう		0	0	cell potency; differentiation potency
+揺さぶられっ子症候群	ゆさぶられっこしょうこうぐん		0	0	shaken baby syndrome; SBS
+サビ猫;さび猫;錆猫;錆び猫	サビねこ=サビ猫;さびねこ=さび猫,錆猫,錆び猫;サビネコ		0	0	tortoiseshell cat
+ユーロ圏	ユーロけん		0	0	eurozone; euro zone; euro area
+皆が皆	みんながみんな;みながみな		0	1	each and all; every single one; everybody
+分光測定	ぶんこうそくてい		0	0	spectrometry; spectroscopy
+分光法	ぶんこうほう		0	0	spectroscopy
+順子	シュンツ;じゅんツ		0	0	chow; three-in-a-row
+咆号	ほうごう		0	0	yell; roar; howl
+	ユーチューブ		0	0	YouTube (Internet video-sharing web site)
+分解掃除	ぶんかいそうじ		0	0	overhaul; taking apart and cleaning
+優遇措置	ゆうぐうそち		0	0	preferential treatment; privilege; favor; benefit
+〆る	しめる	1	0	0	to total; to sum|to kill (fish, poultry, etc.)
+逆差別	ぎゃくさべつ		0	0	reverse discrimination
+理系女	りけいじょ		0	0	woman in STEM (science, technology, engineering, mathematics); female scientist
+理系女子	りけいじょし		0	0	woman in STEM (science, technology, engineering, mathematics); female scientist
+理由付け;理由づけ	りゆうづけ		0	0	rationalization; justification
+爆散	ばくさん		0	0	bursting and scattering; popping and being dispersed
+譲り	ゆずり		0	0	inheritance; something given or received
+逆立ちしても	さかだちしても		0	0	no matter how hard one might try; no matter what one does; even if one stood on one's head
+郵便マーク	ゆうびんマーク		0	0	(Japanese) postal symbol
+爆弾低気圧	ばくだんていきあつ		0	0	bomb cyclone; explosive low-pressure system
+湯を使う	ゆをつかう	5	0	0	to take a hot bath
+結い目;結目	ゆいめ		0	0	knot
+結い付ける;結付ける	ゆいつける	1	0	0	to tie together|to wear habitually (a hairstyle)
+有効個体数	ゆうこうこたいすう		0	0	effective population size
+有塩	ゆうえん		0	0	salted; with salt
+友人価格	ゆうじんかかく		0	0	mate's rate; preferential rate of payment offered to a friend
+	ユニ		0	0	uni-; single; unitary; sole
+夕食時	ゆうしょくじ		0	0	dinnertime; suppertime
+円塚;丸塚	まるづか;まるか;えんちょう=円塚		0	0	round burial mound
+行く方	ゆくかた		0	0	(one's) destination
+逆位置	ぎゃくいち		0	0	inverted position (tarot card, etc.); reversed position
+ゆず湯;柚子湯	ゆずゆ		0	0	yuzu bath; hot citron bath
+柚味噌	ゆずみそ;ゆみそ		0	0	miso with sugar, sake, yuzu juice and skin|hollowed out yuzu stuffed with miso and yuzu juice then baked
+蜆汁	しじみじる		0	0	soup with basket clams (usu. miso soup)
+指を折る	ゆびをおる	5	0	0	to count on one's fingers
+理屈と膏薬はどこへでもつく;理屈と膏薬はどこへでも付く	りくつとこうやくはどこへでもつく		0	0	one can give a plausible argument for anything
+順行性心筋保護	じゅんこうせいしんきんほご		0	0	antegrade cadioplegia
+逆さ箸	さかさばし		0	0	taking food with one's chopsticks upside down (a breach of etiquette)
+指を離す	ゆびをはなす	5	0	0	to let go
+ユーラシア大陸	ユーラシアたいりく		0	0	Eurasian continent; Eurasia
+分画;分劃	ぶんかく		0	0	demarcation; graduation|fractionation; fraction
+優勝テープ	ゆうしょうテープ		0	0	finish line tape
+湯炊き	ゆだき		0	0	boiling (esp. rice)
+逆さ吊り	さかさづり		0	0	hanging upside down
+雄黄	ゆうおう		0	0	orpiment
+分析者	ぶんせきしゃ		0	0	analyst; assayer
+分析官	ぶんせきかん		0	0	analyst; assayer
+円石	えんせき		0	0	round stone; pebble; boulder; cobblestone|coccolith
+円石藻	えんせきそう		0	0	coccolithophorid
+誘客	ゆうきゃく		0	0	drawing in customers; attracting an audience; luring customers
+有力説	ゆうりょくせつ		0	0	popular theory; widely-accepted theory
+逆さ読み	さかさよみ		0	0	reading a word backwards (often to make slang)
+理屈に合う	りくつにあう	5	0	0	to be reasonable; to stand to reason; to be logical; to hold water
+ＵＳＣＡＲ	ユースカー		0	0	United States Civil Administration of the Ryukyu Islands (1950-1972); USCAR
+分離果	ぶんりか		0	0	schizocarp
+行き掛けの駄賃;行きがけの駄賃;いきがけの駄賃;ゆきがけの駄賃	いきがけのだちん=行き掛けの駄賃,行きがけの駄賃,いきがけの駄賃;ゆきがけのだちん=行き掛けの駄賃,行きがけの駄賃,ゆきがけの駄賃		0	0	taking the opportunity to do something; doing something incidentally; doing something while (you) are at it; doing something on the way
+夢巨頭	ゆめごんどう;ユメゴンドウ		0	1	pygmy killer whale (Feresa attenuata)
+有罪証拠	ゆうざいしょうこ		0	0	corpus delicti
+弓は袋に太刀は鞘	ゆみはふくろにたちはさや		0	0	the world is at peace; bows in bags and swords in sheaths
+油断なく;油断無く	ゆだんなく		0	0	alertly; vigilantly; warily; diligently
+雪を欺く	ゆきをあざむく	5	0	0	to be as white as snow
+理屈をつける	りくつをつける	1	0	0	to find an excuse; to rationalize; to find a pretext
+湯気を立てて怒る	ゆげをたてておこる	5	0	0	to boil with rage; to seethe; to be furious; to fume with anger
+行く先々;行く先先	ゆくさきざき;いくさきざき		0	0	everywhere; everywhere one goes; wherever one goes
+優位に立つ	ゆういにたつ	5	0	0	to dominate; to prevail; to be superior to; to get ahead of
+油断させる	ゆだんさせる	1	0	0	to put someone off his guard; to throw someone off his guard
+油団	ゆとん		0	0	oiled multi-layered paper sheet used to sit or sleep on (during the summer); oiled-paper cushion; wax-cloth
+ゆるしの秘跡;赦しの秘跡	ゆるしのひせき		0	0	sacrament of penance and reconciliation
+昆虫食	こんちゅうしょく		0	0	entomophagy; insect eating
+分電盤	ぶんでんばん		0	0	distribution board; panelboard; circuit breaker panel; fusebox
+有職料理	ゆうそくりょうり		0	0	yūsoku cuisine; banquet cuisine based on that of Heian period nobility
+堆肥化	たいひか		0	0	composting
+指の腹	ゆびのはら		0	0	ball of a finger; finger cushion; pulp of the finger; pad of the finger
+順手	じゅんて		0	0	overhand grip
+	ユーザーライク;ユーザライク;ユーザー・ライク;ユーザ・ライク		0	0	user-friendly
+	ユーザーライセンス;ユーザライセンス;ユーザー・ライセンス;ユーザ・ライセンス		0	0	user license; user licence
+勇兵	ゆうへい		0	0	brave soldier; brave warrior
+湯風呂	ゆぶろ		0	0	steam bath|hot water bath
+油性ペンキ	ゆせいペンキ		0	0	oil paint; oil-based paint
+湯飲み茶碗;湯のみ茶碗;湯呑み茶碗;湯吞み茶碗	ゆのみぢゃわん		0	0	teacup
+分離不安	ぶんりふあん		0	0	separation anxiety
+	ゆた;ユタ		0	0	shaman (Okinawa, Amami); medium; exorcist
+分散性	ぶんさんせい		0	0	dispersiveness
+逆;倒	さか		0	0	inverse; reverse
+有意性検定	ゆういせいけんてい		0	0	test of significance; significance test
+分子生態学	ぶんしせいたいがく		0	0	molecular ecology
+逆転写ポリメラーゼ連鎖反応	ぎゃくてんしゃポリメラーゼれんさはんのう		0	0	reverse transcription polymerase chain reaction; RT-PCR
+分布関数	ぶんぷかんすう		0	0	distribution function
+爆破事件	ばくはじけん		0	0	bombing incident
+小灰蝶;蜆蝶	しじみちょう;シジミチョウ		0	1	gossamer-winged butterflies (Lycaenidae spp.)
+指マン;指まん	ゆびマン=指マン;ゆびまん=指まん		0	0	finger-banging (manual stimulation of female genital organs)
+雪茶	ゆきちゃ		0	0	Tibetan drink made from dried lichen
+雪柄	ゆきがら		0	0	snowflake pattern (esp. on winter clothing)
+円柱形	えんちゅうけい		0	0	column shape; cylinder; columnar
+円柱状	えんちゅうじょう		0	0	column shape; cylinder; columnar
+茹で時間;ゆで時間	ゆでじかん		0	0	boiling time
+	ユニバレ		0	0	being found out wearing (cheap) clothes from the clothing chain Uniqlo
+分類辞	ぶんるいじ		0	0	classifier (in Japanese and Chinese linguistics)
+ユスティニアヌス法典	ユスティニアヌスほうてん		0	0	Justinian Code; Corpus Juris Civilis
+湯畑	ゆばたけ		0	0	hot spring area where mineral deposits are harvested
+分籍	ぶんせき		0	0	establishment of a family registry (separate from one's parents')
+分籍届	ぶんせきとどけ		0	0	notification of separation from family register; notification of creation of a new family register
+ゆとり世代	ゆとりせだい		0	0	generation of students educated under the "pressure-free" system (from the late 1970s onward)
+丸く;円く	まるく		0	0	in a circle|amicably
+油砂	ゆさ		0	0	oil sands; tar sands; bituminous sands
+茹で上げる;茹であげる;ゆで上げる	ゆであげる;うであげる=茹で上げる,茹であげる	1	0	0	to boil something until it is done (e.g. vegetables)
+茹で上がる;茹であがる;ゆで上がる;茹で上る	ゆであがる;うであがる=茹で上がる,茹であがる,茹で上る	5	0	0	to be completely boiled; to be boiled to a turn
+円マーク	えんマーク		0	0	yen symbol; yen sign
+理解を求める	りかいをもとめる	1	0	0	to ask for understanding
+	ユマニスト		0	0	humanist
+分散和音	ぶんさんわおん		0	0	broken chord|arpeggio
+	ユーザービリティ;ユーザービリティー		0	0	usability
+分合	ぶんごう		0	0	dividing and uniting
+優決定系	ゆうけっていけい		0	0	overdetermined
+爆買い;爆買	ばくがい		0	0	binge shopping; shopping spree
+輸送形態	ゆそうけいたい		0	0	form of transport; mode of transport
+分けいい	わけいい	i	0	0	easy to divide
+漱ぐ	すすぐ;ゆすぐ	5	0	1	to rinse (one's mouth); to gargle
+理義字	りぎじ		0	0	kanji composed entirely of duplicate radicals
+理義	りぎ		0	0	reason and justice
+熊野権現	ゆやごんげん		0	0	kami of the three main Kumano shrines
+分布曲線	ぶんぷきょくせん		0	0	distribution curve
+分布係数	ぶんぷけいすう		0	0	distribution factor
+分布荷重	ぶんぷかじゅう		0	0	distributed load
+円熟味	えんじゅくみ		0	0	mellowness
+逆睫毛;さかまつ毛;逆睫	さかまつげ		0	0	turned-in eyelashes; ingrown eyelashes; trichiasis
+覆い尽くす;覆いつくす	おおいつくす	5	0	0	to cover fully; to wrap around
+	ユーモアのセンス;ユーモアセンス;ユーモア・センス		0	0	sense of humor; sense of humour
+爆速	ばくそく		0	0	detonation velocity; velocity of detonation; VOD|extreme speed; explosive speed
+順建て	じゅんだて		0	0	picking parts (automobile production line); picking part
+元	ユアン		0	1	yuan (monetary unit of China)
+柚柑	ゆこう;ユコウ		0	1	yukou (Citrus yuko); Japanese citrus variety
+逆格子	ぎゃくこうし		0	0	reciprocal lattice (crystallography)
+強請り;強請;揺すり	ゆすり		0	1	blackmail; extortion; racketeering|blackmailer; extortionist
+遊人	ゆうじん		0	0	someone without a fixed occupation; man of leisure; playboy
+輸送管	ゆそうかん		0	0	transport pipe; pipeline; duct
+分置	ぶんち		0	0	division (of an organization); branch
+雪の肌;雪の膚	ゆきのはだえ;ゆきのはだ		0	0	perfectly white skin (woman); skin as white as snow
+遊離酸	ゆうりさん		0	0	free acid
+逆叉;逆戟	さかまた;サカマタ		0	0	orca; killer whale
+ゆず酒;柚子酒	ゆずしゅ		0	0	yuzu liqueur; yuzu-flavored alcohol
+油柑	ゆかん;ユカン		0	1	emblic myrobalan (Phyllanthus emblica); emblic; myrobalan; Indian gooseberry
+雪梨	ゆきなし;ユキナシ		0	0	snow pear (Pyrus nivalis)
+有責	ゆうせき		0	0	fault; responsibility; culpability
+ユスラ椰子	ユスラやし;ユスラヤシ		0	1	Alexander palm (Archontophoenix alexandrae); Alexandra palm; king Alexander palm; king palm
+ゆかりご飯;紫ご飯;紫御飯	ゆかりごはん		0	0	rice sprinkled with red perilla
+掻敷;皆敷;苴;搔敷	かいしき		0	0	leaf, branch with leaves, or paper placed under a serving dish or offering
+有限状態機械	ゆうげんじょうたいきかい		0	0	finite-state machine; FSM
+有限オートマトン	ゆうげんオートマトン		0	0	finite automaton
+	ユビキタスコンピューティング;ユビキタス・コンピューティング		0	0	ubiquitous computing
+輸入車	ゆにゅうしゃ		0	0	imported vehicle; foreign car
+輸租田	ゆそでん		0	0	taxable rice field (ritsuryo system)
+蚊母樹;柞	いすのき;ゆすのき;ゆしのき;ひょんのき;イスノキ;ユスノキ;ヒョンノキ		0	0	Distylium racemosum (evergreen tree of the winter-hazel genus)
+誘惑者	ゆうわくしゃ		0	0	seducer; tempter; temptress; enticer
+有言不実行	ゆうげんふじっこう		0	0	all talk, no action
+指芸	ゆびげい		0	0	posing and moving the fingers as an art form; finger-tutting
+	ユーロセント;ユーロ・セント		0	0	euro cent
+分母を払う;分母をはらう	ぶんぼをはらう	5	0	0	to cancel a denominator; to clear an equation of fractions
+分割統治法	ぶんかつとうちほう		0	0	divide and conquer
+強請る	ゆする	5	0	1	to solicit; to demand; to extort
+夕蝉;夕ぜみ;夕蟬	ゆうぜみ		0	0	cicada singing at dusk
+ＵＴＦ８;ＵＴＦ-８	ユーティーエフはち;ユーティーエフエイト		0	0	Unicode 8-bit UCS Transformation Format; UTF-8
+将来の夢	しょうらいのゆめ		0	0	dream for the future; hopes for the future
+揺り椅子	ゆりいす		0	0	rocking chair; rocker
+故なしとしない;故無しとしない	ゆえなしとしない	i	0	0	reasonable; understandable; justified; not without reason
+分岐器	ぶんきき;ぶんぎき		0	0	railroad switch; turnout
+理容店	りようてん		0	0	barbershop; barber shop
+理容所	りようしょ		0	0	barbershop; barber shop
+	ユネスコ		0	0	United Nations Educational, Scientific and Cultural Organization; UNESCO
+逆レイプ	ぎゃくレイプ		0	0	reverse rape; sexual assault by a female of a male
+爆誕	ばくたん		0	0	sudden emergence; sudden formation; coming out of nowhere; bursting onto the scene
+堆	たい		0	0	bank (river, lake)
+理解の範疇を超える	りかいのはんちゅうをこえる	1	0	0	to go over one's head; to be beyond one's comprehension
+有毒動物	ゆうどくどうぶつ		0	0	poisonous animal
+	ユーシャンベルジア		0	0	Euchambersia (genus of therocephalian therapsid)
+許しを請う;許しを乞う	ゆるしをこう	5	0	0	to beg forgiveness; to ask for someone's pardon; to ask for permission
+	ユール;ユウル		0	0	Yule; Christmas period
+行方をくらます;行方を晦ます;行方を暗ます	ゆくえをくらます	5	0	0	to disappear; to vanish; to bolt; to go into hiding
+有鉤条虫症	ゆうこうじょうちゅうしょう		0	0	taeniasis; cysticercosis
+有機野菜	ゆうきやさい		0	0	organic vegetables; organically grown vegetables
+分散型台帳	ぶんさんがただいちょう		0	0	blockchain
+ＵＨＴ	ユーエイチティー;ユーエッチティー		0	0	ultrahigh temperature (e.g. pasteurization); UHT
+床面	ゆかめん		0	0	floor; floor surface
+遊戯銃	ゆうぎじゅう		0	0	toy gun
+逆電	ぎゃくでん		0	0	(TV or radio host) calling a listener
+逆電圧	ぎゃくでんあつ		0	0	reverse voltage
+指差喚呼;指差し喚呼	しさかんこ=指差喚呼;ゆびさしかんこ		0	0	pointing and calling (occupational safety method)
+円唇	えんしん		0	0	rounding of the lips; rounded (e.g. vowel)
+行きしな	いきしな;ゆきしな		0	0	(on) the way; (on) one's way; (en) route
+歩割;分割	ぶわり		0	0	rate; ratio; percentage|commission; poundage; percentage
+油浸	ゆしん		0	0	oil immersion
+	ユニブラン;ユニ・ブラン		0	0	Ugni blanc (wine grape variety)
+忽せ	ゆるがせ;いるかせ		0	1	negligent; careless
+忽せにする	ゆるがせにする	s	0	1	to be negligent; to neglect; to slight
+将;当	はた		0	0	or; otherwise|furthermore; also
+指サック	ゆびサック		0	0	finger stall; fingerstall; finger cot; rubber finger tip
+緩か	ゆるか		0	0	loose; slack|gentle; easy; slow|lenient; liberal; lax
+逆位	ぎゃくい		0	0	(chromosomal) inversion
+	ユニバーサルシリアルバス;ユニバーサル・シリアル・バス		0	0	universal serial bus; USB
+油滴	ゆてき		0	0	drop of oil
+ＹｏｕＴｕｂｅｒ	ユーチューバー		0	1	YouTuber; YouTube celebrity
+分子エレクトロニクス	ぶんしエレクトロニクス		0	0	molecular electronics
+理論言語学	りろんげんごがく		0	0	theoretical linguistics
+覆面算	ふくめんざん		0	0	verbal arithmetic; alphametic; cryptarithmetic; cryptarithm
+順番こ	じゅんばんこ		0	0	alternating; taking turns
+指切拳万、嘘ついたら針千本呑ます	ゆびきりげんまんうそついたらはりせんぼんのます		0	0	Finger cut-off, ten thousand fist-punches, whoever lies has to swallow a thousand needles; words said when making a pinky swear
+有理型関数	ゆうりけいかんすう;ゆうりがたかんすう		0	0	meromorphic function
+	ユーラシアプレート;ユーラシア・プレート		0	0	Eurasia Plate; Eurasian Plate
+有向	ゆうこう		0	0	directed; oriented
+床関数	ゆかかんすう		0	0	floor function
+爆上げ	ばくあげ		0	0	explosive increase; rising dramatically; shooting up
+夕暮れ泣き;夕暮泣き	ゆうぐれなき		0	0	baby colic
+友好都市	ゆうこうとし		0	0	sister city; twin town
+指汚しとて、切られもせず;指汚しとて切られもせず	ゆびきたなしとてきられもせず		0	0	it's hard to cut one's ties to close relatives even if they are wicked; you don't cut your finger off just because it's dirty
+爆管	ばっかん		0	0	igniter (cartridge); primer; detonator
+	ユニークユーザー;ユニークユーザ;ユニーク・ユーザー;ユニーク・ユーザ		0	0	unique user (of a website); UU
+有印	ゆういん		0	0	signed; sealed; having a signature or seal
+誘導反応	ゆうどうはんのう		0	0	induced reaction
+夢追い人	ゆめおいびと		0	0	dream chaser; dreamer
+夢の夢	ゆめのゆめ		0	0	dream within a dream; (beyond) one's wildest dreams; entirely unrealizable dream; pie in the sky
+夢を追う	ゆめをおう	5	0	0	to go after one's dreams; to follow one's dreams; to purse one's dreams
+夕	ゆう		5	0	evening
+床暖	ゆかだん		0	0	underfloor heating
+爆発的噴火	ばくはつてきふんか		0	0	explosive eruption
+脆弱国家	ぜいじゃくこっか		0	0	fragile state
+分譲住宅	ぶんじょうじゅうたく		0	0	built-for-sale house; ready-made home
+雪解け水;雪どけ水	ゆきどけみず		0	0	snowmelt; meltwater; melted snow
+郵便差出箱;郵便差し出し箱	ゆうびんさしだしばこ		0	0	postbox; mailbox; mail box
+円塔	えんとう		0	0	round tower
+Ｕ字ロック	ユーじロック		0	0	U-lock; D-lock
+理解に苦しむ	りかいにくるしむ	5	0	0	to be unable to understand; to baffle one's understanding; to be beyond one's comprehension
+勇気を持つ;勇気をもつ	ゆうきをもつ	5	0	0	to have (the) courage (to); to be courageous
+分断線	ぶんだんせん		0	0	dividing line; demarcation line
+爆弾を抱える	ばくだんをかかえる	1	0	0	to carry a bomb; to have a bomb about to go off|to have an imminent problem; to be in danger of relapse
+夕暮れ時	ゆうぐれどき		0	0	time around sunset; early evening
+夢にも思わない	ゆめにもおもわない	i	0	0	not in the slightest; not in one's wildest dreams
+有訴者	ゆうそしゃ		0	0	person reporting to have symptoms (of a disease, etc.)
+夢にも思う	ゆめにもおもう	5	0	0	to have in one's dreams
+有意性	ゆういせい		0	0	significance (esp. in statistics)
+有病率	ゆうびょうりつ		0	0	prevalence (rate)
+雄	ゆう		0	0	male; man|excellence; greatness; best (of); great person
+分益小作	ぶんえきこさく		0	0	tenant farming; sharecropping
+空素;空巣;皆素	からす;カラス		0	0	dealt hand containing only 1-point cards (scoring combination)
+有線電話	ゆうせんでんわ		0	0	landline telephone; fixed-line telephone
+ユニコーン企業	ユニコーンきぎょう		0	0	unicorn (privately held startup company valued at over US$1 billion)
+有価証券報告書	ゆうかしょうけんほうこくしょ		0	0	annual securities report; asset securities reports
+爆発性戦争残存物	ばくはつせいせんそうざんそんぶつ		0	0	explosive remnants of war; ERW
+分析器	ぶんせきき		0	0	analyzer (device)
+逆さ卍	さかさまんじ		0	0	right-facing swastika; clockwise swastika
+逆卍	ぎゃくまんじ		0	0	right-facing swastika; clockwise swastika
+有効求人倍率	ゆうこうきゅうじんばいりつ		0	0	ratio of job openings to job applicants
+ゆず風呂;柚子風呂	ゆずぶろ		0	0	yuzu bath; hot citron bath
+分離不定詞	ぶんりふていし		0	0	split infinitive
+昆虫類	こんちゅうるい		0	0	Insecta; the insects
+有口湖	ゆうこうこ		0	0	exorheic lake; open lake
+分散系	ぶんさんけい		0	0	disperse system; dispersoid
+分散媒	ぶんさんばい		0	0	dispersion medium
+分散相	ぶんさんそう		0	0	dispersed phase
+分散質	ぶんさんしつ		0	0	dispersed phase
+分岐群	ぶんきぐん		0	0	clade
+分子線	ぶんしせん		0	0	molecular beam
+行きがかり上;行き掛かり上;行き掛り上	いきがかりじょう;ゆきがかりじょう		0	0	by force of circumstance; in the circumstances; given the circumstances
+遊色効果	ゆうしょくこうか		0	0	iridescence; play of color; opalescence
+湯水のように	ゆみずのように		0	0	like water; like it grows on trees
+ＵＢ	ユービー		0	0	modular bath; prefabricated bath
+ＵＰ	ユーピー;アップ		0	0	upstairs
+円仏教	えんぶつきょう		0	0	Won Buddhism
+覆面レスラー	ふくめんレスラー		0	0	masked wrestler
+理に勝って非に落ちる	りにかってひにおちる		0	0	to lose an argument despite being in the right; to have the right on one's side, yet succumb to another
+ＵＨＤＴＶ	ユーエッチディーティーブイ		0	0	ultra high-definition television; UHDTV
+理解者	りかいしゃ		0	0	understanding person; supporter
+皆して;皆んなして	みんなして;みなして=皆して		0	1	everyone at once; everyone together
+有蹄動物	ゆうていどうぶつ		0	0	ungulate; hoofed animal
+油断ならない	ゆだんならない	i	0	0	treacherous; dangerous; untrustworthy; sneaky
+油断のならない	ゆだんのならない		0	0	treacherous; dangerous; untrustworthy; sneaky
+	ユニバーサルホッケー;ユニバーサル・ホッケー		0	0	floorball; unihockey
+誘導加熱器	ゆうどうかねつき		0	0	induction heater; inductive heater; IH
+夢路をたどる;夢路を辿る	ゆめじをたどる	5	0	0	to have a dream; to walk along the road of dreams
+夢を語る	ゆめをかたる	5	0	0	to talk of one's dreams (esp. unrealistic, far-fetched ones); to dream out loud
+嘆きの壁	なげきのかべ		0	0	Wailing Wall (Jerusalem); Western Wall
+ＵＭＬ	ユーエムエル		0	0	Unified Modeling Language; UML
+逆に言えば;逆にいえば	ぎゃくにいえば		0	0	if anything; conversely; putting it the other way around; coming at it from the opposite angle
+逆に言うと;逆にいうと	ぎゃくにいうと		0	0	if anything; conversely; putting it the other way around; coming at it from the opposite angle
+爆釣	ばくちょう		0	0	big catch (of fish); big haul
+覆面作家	ふくめんさっか		0	0	anonymous author; pseudonymous author; writer who conceals his identity
+揺さぶりをかける;揺さぶりを掛ける	ゆさぶりをかける	1	0	0	to try to unsettle someone; to throw off balance
+輸出貿易管理令	ゆしゅつぼうえきかんりれい		0	0	Export Trade Control Order
+弓使い	ゆみづかい		0	0	bowing (a string instrument)
+弓使い	ゆみつかい		0	0	archer (character, in anime, video games, etc.); bowman
+有効に使う	ゆうこうにつかう	5	0	0	to make good use of; to use to one's advantage
+輸出入銀行	ゆしゅつにゅうぎんこう		0	0	export-import bank
+分割線	ぶんかつせん		0	0	dividing line; parting line; separation line
+理牌	リーパイ		0	0	sorting one's tiles
+蘆荻;芦荻	ろてき		0	0	reeds; reed and silver grass
+理容院	りよういん		0	0	barbershop; barber shop
+爆発火災	ばくはつかさい		0	0	fire caused by explosion
+指しゃぶり;指シャブリ	ゆびしゃぶり=指しゃぶり;ゆびシャブリ=指シャブリ		0	0	thumb-sucking
+爆発炎上	ばくはつえんじょう		0	0	exploding in flames; erupting in flames
+油井管	ゆせいかん		0	0	oil well pipe
+油溶性	ゆようせい		0	0	oil solubility
+湯種	ゆだね		0	0	tangzhong; water roux; yudane; gelatinous paste made by heating a mixture of flour and water, used in breadmaking
+逆向き	ぎゃくむき		0	0	opposite direction; reverse|retrorse
+勇気ある;勇気有る	ゆうきある		0	0	courageous; brave; bold; valiant
+皆様方	みなさまがた		0	0	everyone; everybody; ladies and gentlemen
+円柱レンズ	えんちゅうレンズ		0	0	cylindrical lens
+分かったもんじゃない	わかったもんじゃない		0	0	there's no knowing; there's no telling; it's anyone's guess; who knows?
+理解を得る	りかいをえる	1	0	0	to gain the understanding (of); to obtain consent (from)
+爆圧	ばくあつ		0	0	pressure from an explosion; blast pressure; shock wave
+爆粉	ばくふん		0	0	detonating powder
+分かち持つ;分かちもつ;わかち持つ;別ち持つ	わかちもつ	5	0	0	to have in common; to share
+	ユニ		0	0	uniform
+郵便区	ゆうびんく		0	0	postal delivery zone; postal zone
+締めパフェ;〆パフェ	しめパフェ;シメパフェ		0	1	parfait eaten at the end of a meal
+Ｕターンラッシュ	ユーターンラッシュ		0	0	traffic jams at the end of a (multi-day) holiday caused by returning vacation-goers
+ＵＳＭＣＡ	ユーエスエムシーエー		0	0	United States-Mexico-Canada Agreement; Agreement between the United States of America, the United Mexican States, and Canada; USMCA
+有害サイト	ゆうがいサイト		0	0	harmful website; malicious website
+誘拐婚	ゆうかいこん		0	0	marriage by abduction; marriage by capture; bride kidnapping
+分子マーカー	ぶんしマーカー		0	0	molecular marker
+有名店	ゆうめいてん		0	0	famous (commercial) establishment; well-known store (shop, restaurant)
+有棘細胞癌	ゆうきょくさいぼうがん		0	0	spinocellular carcinoma; squamous-cell carcinoma; prickle cell carcinoma
+逆玉の輿	ぎゃくたまのこし		0	0	man marrying into wealth and power
+有婦	ゆうふ		0	0	having a wife; being married
+遊標	ゆうひょう		0	0	vernier
+遊尺	ゆうしゃく		0	0	vernier
+遊標尺	ゆうひょうしゃく		0	0	vernier; device with a vernier scale
+夕虹	ゆうにじ		0	0	evening rainbow
+有妻	ゆうさい		0	0	having a wife; being married
+遊糸	ゆうし;あそぶいと		0	0	gossamer
+雄心勃々;雄心勃勃	ゆうしんぼつぼつ		0	0	aspiring; ambitious
+雄視	ゆうし		0	0	overwhelming; overpowering; prevailing
+優賞	ゆうしょう		0	0	high praise; hearty applause; cordial commendation; special reward
+勇姿	ゆうし		0	0	brave figure; valiant figure; heroic figure; gallant figure
+箆鮒	へらぶな;ヘラブナ		0	1	(artificially cultured) Japanese crucian carp
+有料化	ゆうりょうか		0	0	changing from free to paid (e.g. a service); starting to charge
+幽明境を異にする;幽冥境を異にする;幽明界を異にする;幽冥界を異にする	ゆうめいさかいをことにする	s	0	0	to die; to quit this world; to return to the earth; to go the way of all flesh
+嗜欲;嗜慾;耆欲	しよく		0	0	liking (for); appetite; weakness; fondness
+逆さ磔	さかさはりつけ		0	0	upside-down crucifixion
+逆磔	さかさばっつけ;さかばりつけ		0	0	upside-down crucifixion
+床ドン	ゆかドン;ユカドン		0	0	pinning someone on the floor by lying on them|banging on the floor (e.g. to quieten one's neighbor)
+有声化	ゆうせいか		0	0	vocalization; vocalisation; voicing
+幽霊語	ゆうれいご		0	0	ghost word
+夕影	ゆうかげ		0	0	light of the setting sun|figure lit by the evening sun
+	ゆるふわ		0	0	soft and fluffy (e.g. hair)
+行き場所	いきばしょ;ゆきばしょ		0	0	place to go; place one can go
+優勝カップ	ゆうしょうカップ		0	0	championship cup; trophy
+夢見草	ゆめみぐさ		0	0	cherry blossom
+理気	りき		0	0	li and qi; li and chi; (in Song-period neo-Confucianism) the underlying principles and the material phenomena of the cosmos
+瑜伽行唯識学派	ゆがぎょうゆいしきがくは		0	0	Yoga Practice School; Consciousness-Only School
+瑜伽行派	ゆがぎょうは		0	0	Yogacara (school); Yogachara
+瑜伽師	ゆがし		0	0	yoga master
+雪の結晶	ゆきのけっしょう		0	0	snow crystal; snowflake
+分子シャペロン	ぶんしシャペロン		0	0	molecular chaperone
+湯張り	ゆばり		0	0	preparing a bath; running a bath
+	ユナニミスム		0	0	Unanimism
+Ｕｎｉｘ系;ユニックス系	ユニックスけい		0	0	Unix-derived (e.g. Linux, BSD, AIX); Unix family (of operating systems); Unix-like
+忽せにできない;揺るがせにできない	ゆるがせにできない	i	0	1	cannot be treated lightly; requiring careful attention; cannot be ignored
+逆転ホームラン	ぎゃくてんホームラン		0	0	unexpected comeback
+遊興施設	ゆうきょうしせつ		0	0	amusement facility
+分別臭い	ふんべつくさい	i	0	0	prudent-looking
+逆もまた然り;逆もまたしかり	ぎゃくもまたしかり		0	0	vice versa; also the converse; reverse is true
+逆も然り;逆もしかり	ぎゃくもしかり		0	0	vice versa; also the converse; reverse is true
+油条	ユウティアオ;ヨウティヤオ		0	0	youtiao; deep-fried dough; Chinese cruller; Chinese fried churro
+逆３Ｐ	ぎゃくさんピー		0	0	reverse threesome (e.g. with two men and a woman instead of two women and one man)
+覆	ふく		0	0	concealment (of one's vices); veil; cover
+弓取り	ゆみとり		0	0	bow-twirling ceremony at the end of a day of sumo wrestling
+脆くも	もろくも		0	0	quickly (succumb, collapse, etc.); easily; without resistance (despite hopes to the contrary)
+皆具	かいぐ		0	0	set (of clothes, armor, gear, etc.)
+	ユニバーサリティ;ユニバーサリティー		0	0	universality
+	ユーティリティープレーヤー;ユーティリティー・プレーヤー		0	0	utility player; person able to handle any role
+譲り渡し;譲渡し	ゆずりわたし		0	0	transfer; assignment; conveyance
+爆売れ	ばくうれ		0	0	selling like hotcakes; explosive sales
+歪み	ゆがみ;いがみ		0	0	contortion; distortion; warp; bend|kink (in one's character); twist
+由緒ある	ゆいしょある		0	0	venerable; prestigious; with a long history
+有権	ゆうけん		0	0	holding a right (e.g. to vote, copyright); eligibility|having clout; having (political) power
+ユーザー車検	ユーザーしゃけん		0	0	owner-performed vehicle inspection
+雪虫	ゆきむし;ユキムシ		0	0	flies that appear in Tohoku and Hokkaido in late autumn or early winter (esp. the woolly apple aphid)|flies that appear above fallen snow in the early spring (esp. certain species of small winter stonefly and true crane fly)
+雪汁	ゆきしる;ゆきじる		0	0	snow water; melt water
+行きはよいよい帰りは怖い;行きは良い良い帰りは怖い;行きはよいよい帰りはこわい	いきはよいよいかえりはこわい;ゆきはよいよいかえりはこわい		0	0	going there is easy but coming back is hard
+行方知れず	ゆくえしれず		0	0	missing (of a person); lost; unaccounted for; whereabouts unknown
+分刻み	ふんきざみ		0	0	counting by the minute (of a schedule, etc.)
+分解図	ぶんかいず		0	0	exploded view (drawing); illustrated parts breakdown
+円陣を組む	えんじんをくむ	5	0	0	to form a circle; to stand in a circle
+逆側	ぎゃくがわ		0	0	opposite side; other side
+円盾	まるたて		0	0	round shield; buckler
+郵趣	ゆうしゅ		0	0	philately
+郵趣家	ゆうしゅか		0	0	philatelist; stamp collector
+有責性	ゆうせきせい		0	0	culpability
+逆罪	ぎゃくざい		0	0	crime of killing one's master or parent (Edo period)|very grave sin
+順現業	じゅんげんごう		0	0	agami karma; karma with a cause and effect in this life
+順次業	じゅんじごう		0	0	sancita karma; karma whose cause is in the present life but whose effect is in the next life
+順生業	じゅんしょうごう		0	0	sancita karma; karma whose cause is in the present life but whose effect is in the next life
+順後業	じゅんごごう		0	0	prarabdha karma; karma whose cause is in the present life but whose effect comes in the life after the next life or later
+優生思想	ゆうせいしそう		0	0	eugenic thought; idea of eugenics
+帆風	ほかぜ		0	0	tailwind
+逆向性健忘	ぎゃっこうせいけんぼう		0	0	retrograde amnesia
+順世派	じゅんせいは		0	0	Charvaka (ancient school of Indian materialism); Lokayata
+雪捨て場;雪捨場	ゆきすてば		0	0	snow disposal yard; snow dump
+有人探査	ゆうじんたんさ		0	0	manned mission (e.g. space probe)
+夢の国	ゆめのくに		0	0	dreamworld; dreamland; la-la land
+ゆる募;緩募;ユル募	ゆるぼ=ゆる募,緩募;ユルぼ=ユル募;ユルボ		0	0	non-urgent recruitment
+湯シャン	ゆシャン		0	0	no-poo; hair washing in hot water alone
+逆質問	ぎゃくしつもん		0	0	asking a question back (e.g. to an interviewer)
+魚香	ユーシャン		0	0	yuxiang (Chinese seasoning mixture)
+丸提灯;丸ちょうちん;円提灯	まるちょうちん		0	0	round paper lantern
+湯川ポテンシャル	ゆかわポテンシャル		0	0	Yukawa potential
+将来的	しょうらいてき		3	0	future; possible; potential; prospective

@@ -1,0 +1,790 @@
+ＣＤプレーヤー;ＣＤプレイヤー	シーディープレーヤー=ＣＤプレーヤー;シーディープレイヤー=ＣＤプレイヤー		3	0	CD player
+隣の芝生は青い;となりの芝生は青い	となりのしばふはあおい		0	0	the grass is always greener on the other side of the fence
+ＣＩＡ	シーアイエー		0	0	Central Intelligence Agency (US); CIA
+ＣＭ	シーエム		3	0	commercial (radio, TV, etc.); ad; commercial message|construction management|contract manufacturer|customer management|court martial
+ＣＴＳ	シーティーエス		0	0	computerized typesetting system (computerised); CTS|cold type system; CTS
+ＣＴＣ	シーティーシー		0	0	centralized traffic control (centralised); CTC
+ＣＤ	シーディー		0	0	compact disk; CD|cash dispenser|(negotiable) certificate of deposit
+ＣＤ−ＲＯＭ;ＣＤＲＯＭ	シーディーロム		0	0	compact disk read-only memory; CD-ROM
+Σ;σ;ς	シグマ		0	0	sigma
+ラー油;辣油	ラーユ		0	0	(Chinese) chili oil; chile oil; chilli oil
+牡蠣;牡蛎;蠣;硴	かき;ぼれい=牡蠣,牡蛎;カキ		3	1	oyster; oyster shell
+垣;牆	かき		4	0	fence; hedge; barrier; wall
+垣間見る;かいま見る	かいまみる	1	1	0	to take a peep at; to catch a glimpse of
+垣根	かきね		6	0	hedge; fence|border; limit
+閣下	かっか		1	0	your Excellency; his Excellency; her Excellency
+閣外	かくがい		1	0	outside the Cabinet
+閣議	かくぎ		5	0	cabinet meeting
+閣僚	かくりょう		7	0	cabinet ministers
+閣僚レベル	かくりょうレベル		0	0	cabinet-level
+患う;煩う	わずらう	5	6	0	to be ill; to suffer from|to worry about; to be concerned about|to have trouble doing ...; to be unable to ...; to fail to ...
+患者	かんじゃ		7	0	patient
+患難	かんなん		0	0	affliction
+患部	かんぶ		1	0	affected part; diseased part; wound
+喜ぶ;悦ぶ;歓ぶ;慶ぶ;欣ぶ	よろこぶ	5	6	0	to be delighted; to be glad; to be pleased|to congratulate|to gratefully accept
+気;氣	き		7	0	spirit; mind; heart|nature; disposition|motivation; intention|mood; feelings|ambience; atmosphere; mood
+気まま;気儘;気侭;氣儘	きまま		5	0	willful; wilful; selfish; self-centered|carefree; do-as-you-please; freewheeling; free spirited
+気象;氣象	きしょう		7	0	weather; climate
+欣快	きんかい		0	0	pleasant; delightful
+欣喜雀躍	きんきじゃくやく		0	0	jump up for joy
+決別;訣別	けつべつ		4	0	separation; farewell; parting
+県;縣	けん		5	0	prefecture (Japan); county (China, Taiwan, Norway, etc.); department (France); province (Italy, Spain, etc.)
+さざ波;細波;漣;小波	さざなみ		0	1	ripple (on water); wavelets|ripple (e.g. of uneasiness); unrest; disturbance
+産院	さんいん		1	0	maternity hospital
+産科	さんか		4	0	obstetrics
+産科学	さんかがく		0	0	obstetrics
+産休	さんきゅう		1	0	maternity leave; paternity leave
+産業	さんぎょう		7	0	industry
+産業機械	さんぎょうきかい		1	0	industrial machinery
+産後	さんご		1	0	postpartum; after childbirth
+産児制限	さんじせいげん		1	0	birth control
+産出	さんしゅつ		1	0	production; output; turning out
+産地	さんち		7	0	producing area
+産着;産衣	うぶぎ;うぶぎぬ=産衣;さんい=産衣		0	0	clothes for a newborn baby; baby clothes
+産婦人科	さんふじんか		6	0	maternity and gynaecology department (gynecology); department of obstetrics and gynaecology (gynecology)
+産婦人科医	さんふじんかい		0	0	obstetrician-gynecologist; obstetrician and gynaecologist; ob-gyn
+産物	さんぶつ		6	0	product; produce|result; fruit
+産毛;うぶ毛;生毛	うぶげ		0	0	downy hair; down; vellus hair; peach fuzz|lanugo
+産卵	さんらん		5	0	egg-laying; spawning
+産卵口	さんらんこう		0	0	vulva; vulvae
+趣;趣き	おもむき		6	0	meaning; tenor; gist|effect; influence|appearance; aspect|grace; charm; refinement; taste
+趣向	しゅこう		4	0	plan; idea; design; plot
+趣好	しゅこう		0	0	partiality
+趣旨;主旨	しゅし		7	0	meaning; point (e.g. of a statement); gist; effect|goal; intent; object; aim
+趣味	しゅみ		7	0	hobby; pastime|tastes; preference; liking
+述べる;宣べる;陳べる	のべる	1	6	0	to state; to express; to mention
+唇;脣	くちびる		6	0	lips
+生まれる;産まれる;生れる;産れる	うまれる	1	5	0	to be born
+生み出す;生みだす;産み出す;産みだす;うみ出す	うみだす	5	6	0	to create; to bring forth; to produce|to invent; to think up and bring into being|to give birth to; to bear
+生み付ける;産み付ける;生みつける;産みつける	うみつける	1	0	0	to lay; to spawn
+宣教	せんきょう		1	0	religious mission; religious proclamation
+宣教師	せんきょうし		4	0	missionary
+宣言	せんげん		7	0	declaration; proclamation; announcement
+宣言発表	せんげんはっぴょう		0	0	declaration
+宣告	せんこく		6	0	sentence; verdict; pronouncement
+宣誓	せんせい		4	0	oath; abjuration; pledge
+宣戦	せんせん		4	0	declaration of war
+宣伝	せんでん		7	0	publicity; advertisement; advertising; propaganda
+那辺;奈辺	なへん		0	0	where
+奈落;那落;捺落	ならく		0	0	Naraka; Hell; Hades|very bottom; the end; worst possible circumstances|trap room (of a theatre); below-stage basement
+帆柱;檣	ほばしら		0	0	mast
+赴く;趣く;趨く	おもむく;おもぶく	5	3	0	to go in the direction of; to proceed toward; to proceed according to; to repair to|to become; to face (facts, circumstances, etc.)
+憂い;愁い;患い	うれい		1	0	sorrow; grief; anguish; distress|trouble; affliction; anxiety; fear
+隣;隣り;鄰	となり		7	0	next (to); adjoining; adjacent|house next door; neighbouring house; next-door neighbour; next-door neighbor
+隣家	りんか		6	0	neighbouring house; neighboring house
+隣人	りんじん		6	0	neighbour; neighbor; neighbourhood; neighborhood
+隣席	りんせき		1	0	next seat; adjacent seat
+隣接	りんせつ		5	0	adjacency; contiguity; being adjoined
+隣接部隊	りんせつぶたい		0	0	adjacent units
+劣る	おとる	5	6	0	to be inferior to; to be less good at; to fall behind
+劣悪	れつあく		4	0	inferior; coarse; poor quality; inadequate
+劣化	れっか		4	0	deterioration; degradation; drop in quality|becoming unattractive (because of aging)
+劣才	れっさい		0	0	inferior talents
+劣者	れっしゃ		0	0	an inferior
+劣弱	れつじゃく		0	0	inferiority
+劣弱意識	れつじゃくいしき		0	0	inferiority complex
+劣情	れつじょう		0	0	animal passions; carnal desire; lust
+劣勢	れっせい		4	0	inferiority (e.g. numerical); inferior position; disadvantage; unfavorable situation
+劣勢感	れっせいかん		0	0	inferiority complex
+劣性	れっせい		0	0	inferiority; recessiveness|recessive
+劣等	れっとう		0	0	inferiority; low grade
+劣等感	れっとうかん		6	0	inferiority complex
+劣等複合	れっとうふくごう		0	0	inferiority complex
+劣敗	れっぱい		0	0	defeat of the weaker
+連	れん		0	0	two reams (of paper); 1000 sheets (of paper)|stanza; verse|tribe (in taxonomy)|forecast (bet); bet which predicts the top 2 finishers (i.e. quinella or perfecta bet)|party; company; group; set
+連なる;列なる	つらなる	5	6	0	to extend; to stretch out; to stand in a row|to attend; to participate in|to enrol; to enroll; to join|to have a connection; to be related; to be linked
+連ねる;列ねる	つらねる	1	6	0	to line up; to put in a row|to add (to a group); to accept (as a member of an organization, etc.); to join (e.g. a list)|to link; to put together; to string together (e.g. compliments); to enumerate|to take along with; to bring with
+連れ	つれ;ツレ		6	0	companion; company|tritagonist
+連れしょん;連れション	つれしょん=連れしょん;つれション=連れション		0	0	going to the bathroom in a group; going off to urinate together
+連れて	つれて		0	0	as; in proportion to
+連れる	つれる	1	6	0	to take (someone) with one; to bring along; to go with; to be accompanied by
+連れ去る;連去る	つれさる	5	4	0	to take (someone) away; to carry off; to abduct; to kidnap
+連れ合い	つれあい		0	0	one's husband; one's wife
+連れ込む;連れこむ	つれこむ	5	1	0	to bring (somebody into a place)
+連れ出す;連出す	つれだす	5	1	0	to take (someone) out (for a walk, to lunch, etc.)|to entice out; to lure away
+連れ添う;つれ添う	つれそう	5	1	0	to become a couple; to be man and wife; to be married to
+連れ戻す	つれもどす	5	0	0	to bring back
+連れ立つ;連立つ	つれだつ	5	1	0	to accompany; to go with; to go together
+連歌	れんが		1	0	early Japanese poetry form; poetic dialogue
+連休	れんきゅう		7	0	consecutive holidays
+連係;連繋;聯繋	れんけい		1	0	connection; linking; linkage; link
+連携	れんけい		5	0	cooperation; coordination; link
+連結	れんけつ		4	0	concatenation; coupling; connection; linking
+連結決算	れんけつけっさん		0	0	consolidated balance sheet
+連語	れんご		0	0	compound word; phrase; collocation|copula
+連行	れんこう		5	0	taking (a suspect to the police); dragging (someone) away
+連合;聯合	れんごう		7	0	union; alliance; combination|RENGO (Japanese Trade Union Confederation)
+連合王国	れんごうおうこく		0	0	the United Kingdom
+連合会	れんごうかい		5	0	association; federation
+連合作戦	れんごうさくせん		0	0	combined operation
+連鎖	れんさ		4	0	chain; chaining; connection|(genetic) linkage
+連座;連坐	れんざ		4	0	implication (in a crime); involvement
+連載	れんさい		5	0	serialization; serialisation; serial story
+連載小説	れんさいしょうせつ		0	0	serial; serialized novel; serialised novel
+連れ子;連子	つれこ		0	0	child from previous marriage; child of a former spouse; stepchild
+連射	れんしゃ		0	0	rapid-fire
+連署	れんしょ		0	0	joint signature
+連勝	れんしょう		5	0	consecutive victories; series of victories
+連戦	れんせん		5	0	series of battles; successive battles
+連戦連勝	れんせんれんしょう		0	0	succession of victories
+連戦連敗	れんせんれんぱい		0	0	succession of defeats
+連想;聯想	れんそう		6	0	association (of ideas); being reminded (of something); suggestion
+連続	れんぞく		7	0	continuation; succession; series
+連続殺人	れんぞくさつじん		0	0	serial murders
+連打	れんだ		5	0	repeated blows; striking repeatedly; barrage|consecutive hits (e.g. boxing, baseball)
+連体形	れんたいけい		0	0	attributive form (of a Japanese verb or adjective)
+連体詞	れんたいし		0	0	pre-noun adjectival; adnominal adjective
+連帯	れんたい		7	0	solidarity|joint; collective
+連帯感	れんたいかん		0	0	feeling of solidarity
+連隊;聯隊	れんたい		4	0	regiment
+連濁	れんだく		0	0	euphonic change of unvoiced to voiced sound (on the first consonant of the non-initial mora of a compound)
+連中	れんちゅう;れんじゅう;れんぢゅう		7	0	company; lot; bunch; gang|troupe; company (of musicians)
+連動	れんどう		4	0	operating together; working together; being linked (to); being tied (to)
+連日	れんじつ		7	0	day after day; every day
+連日連夜	れんじつれんや		0	0	every day and every night
+連覇	れんぱ		5	0	successive championships
+連敗	れんぱい		5	0	consecutive defeats; series of defeats
+連発;連ぱつ	れんぱつ		4	0	running continuously; firing in rapid succession
+連番	れんばん		0	0	consecutive number; serial number
+連峰;連峯	れんぽう		4	0	mountain range
+連邦;聯邦	れんぽう		7	0	commonwealth; federation of states; confederation; union
+連邦議会	れんぽうぎかい		0	0	federal parliament; federal congress
+連邦取引委員会	れんぽうとりひきいいんかい		0	0	Federal Trade Commission (USA); FTC
+連邦首相	れんぽうしゅしょう		0	0	federal chancellor
+連邦制度	れんぽうせいど		0	0	federalism
+連邦当局	れんぽうとうきょく		0	0	federal authorities
+連邦予算	れんぽうよさん		0	0	federal budget
+連盟;聯盟	れんめい		5	0	league; federation; union; alliance
+連用	れんよう		5	0	continuous use
+連用形	れんようけい		0	0	conjunctive form; continuative form; -masu stem of a Japanese verb
+連絡;聯絡	れんらく		7	0	contacting; (making) contact; getting in touch; communication|connection (with a train, bus, etc.); joining (a railway line, etc.); meeting|connection (between matters, incidents, etc.); relation; link
+連絡駅	れんらくえき		0	0	connecting station; station where you change
+連絡会	れんらくかい		0	0	liaison group; liaison committee; liaison council
+連絡先	れんらくさき		3	0	contact address
+連絡線	れんらくせん		0	0	connecting line
+連絡船	れんらくせん		0	0	ferry; ferryboat
+連立;聯立	れんりつ		5	0	coalition; alliance; union|standing side-by-side
+傲岸;倣岸	ごうがん		0	0	haughty; arrogant; supercilious
+掣肘;制肘	せいちゅう		0	0	restraint; restriction; control; check
+疣	いぼ;イボ		0	1	wart
+攣る;痙る	つる	5	0	1	to cramp; to be cramped; to contract
+茣蓙;蓙;呉蓙	ござ		5	1	rush mat; matting; mat
+誣いる	しいる	1	0	0	to slander; to accuse falsely
+誣言	ふげん		0	0	calumny; slander; false charge
+辣腕	らつわん		0	0	shrewdness; sharpness; astuteness; acumen
+鬣	たてがみ		0	1	mane (of a horse, lion, etc.)
+隣国	りんごく;りんこく		5	0	neighbouring country; neighboring country; adjacent country
+箱;函;匣;筥;筐;凾	はこ;ハコ		7	0	box; case; chest; package|car (of a train, etc.)|shamisen case; shamisen|public building; community building|counter for boxes (or boxed objects)
+生む;産む	うむ	5	6	0	to give birth; to bear (child); to lay (eggs)|to produce; to yield; to give rise to; to deliver
+主意;趣意	しゅい		0	0	main meaning; opinion; idea; aim
+膣;腟	ちつ		0	0	vagina
+連れて行く;連れていく;連れてゆく;つれて行く	つれていく=連れて行く,連れていく,つれて行く;つれてゆく=連れて行く,連れてゆく,つれて行く	5	5	0	to take someone (to some place); to take someone along; to lead someone away
+隣り合う;隣合う	となりあう	5	6	0	to adjoin each other; to sit side by side
+倣う;傚う;慣らう	ならう	5	6	1	to imitate; to follow; to emulate
+連れてくる;連れて来る;つれて来る	つれてくる	k	5	0	to bring someone along
+隣り合わせ;隣合わせ;隣り合せ;隣合せ	となりあわせ		6	0	adjoining each other
+閣内	かくない		4	0	(inside the) Cabinet
+欣懐	きんかい		0	0	thinking happily of
+連破	れんぱ		1	0	winning successively; defeating one's enemy in succession
+誣告	ぶこく		0	0	false accusation; slander; calumny
+那由他;那由多	なゆた		0	0	an extremely great number (often said to be 100 million)|10^60 (or 10^72)
+連理の松	れんりのまつ		0	0	pines with entwined branches
+連理	れんり		1	0	trees with entwined branches|intimate male and female relationship
+産廃	さんぱい		1	0	industrial waste
+連綿	れんめん		0	0	unbroken; uninterrupted; on and on; continuous
+連弾	れんだん		0	0	four handed performance (on the piano)
+連合軍	れんごうぐん		0	0	allied forces; the Allies (e.g. in WWII)
+連累	れんるい		0	0	complicity; implication; involvement
+連作	れんさく		4	0	planting a field with the same crop each year; repeated cultivation; monocropping|collaborative literary work; story made up by several writers working on it in turn|series (of novels); cycle (of poems, songs); sequence
+連山	れんざん		1	0	mountain range|Lian Shan (Xia period method of Chinese divination)
+隣邦	りんぽう		0	0	neighboring country; neighbouring country
+産褥熱	さんじょくねつ		0	0	puerperal fever
+産婦	さんぷ		1	0	woman in childbirth; woman who is just about to give birth; woman who has just given birth
+宣布	せんぷ		0	0	proclamation; dissemination; promulgation
+隣村	りんそん;となりむら		1	0	neighboring village; neighbouring village
+産業界	さんぎょうかい		5	0	the industrial world
+産品	さんぴん		4	0	products
+産別会議	さんべつかいぎ		0	0	Congress of Industrial Organizations (Organisation); CIO
+産量	さんりょう		4	0	output
+隣近所	となりきんじょ		1	0	neighbors; neighbours; neighborhood; neighbourhood
+産声;うぶ声	うぶごえ		1	0	first cry of a newborn baby
+連判	れんばん;れんぱん		0	0	joint seal; joint signatures
+産み落とす;生み落とす;産み落す;生み落す	うみおとす	5	0	0	to give birth to; to drop (a calf, foal, etc.); to lay (an egg)
+垣根越し	かきねごし		0	0	over the fence (e.g. looking, conducting a conversation)|back-fence
+宣伝文句	せんでんもんく		0	0	sales message; sales copy
+宣伝価値	せんでんかち		0	0	propaganda value
+宣伝効果	せんでんこうか		0	0	impact of publicity or propaganda
+宣伝映画	せんでんえいが		0	0	propaganda film
+宣伝屋	せんでんや		0	0	one skilled at obtaining publicity
+宣伝記事	せんでんきじ		0	0	publicity article
+宣伝員	せんでんいん		0	0	publicist; propagandist
+宣伝費	せんでんひ		0	0	publicity or advertising expenses
+宣伝戦	せんでんせん		0	0	propaganda war
+宣伝機関	せんでんきかん		0	0	publicity arm or organ
+宣言書	せんげんしょ		0	0	(written) declaration
+宣告書	せんこくしょ		0	0	(written) judgement or verdict (judgment)
+宣揚	せんよう		0	0	enhancement (e.g. of national prestige); raising; heightening; promotion
+宣戦布告	せんせんふこく		0	0	declaration of war; proclamation of war
+宣誓式	せんせいしき		0	0	administration of an oath
+宣誓供述書	せんせいきょうじゅつしょ		0	0	affidavit
+宣誓書	せんせいしょ		0	0	(written) oath
+閣員	かくいん		0	0	Cabinet Minister
+趣意書	しゅいしょ		1	0	prospectus
+産土神	うぶすながみ		0	0	guardian deity of one's birthplace
+産み月	うみづき		0	0	final month of pregnancy; month in which childbirth is due
+産出高	さんしゅつだか		0	0	(amount of) output; production; yield
+産気	さんけ		0	0	labor pains; labour pains
+産卵期	さんらんき		0	0	spawning season; breeding season; laying period
+産別	さんべつ		4	0	industrial union
+産児	さんじ		0	0	newborn baby; childbirth
+産金	さんきん		0	0	gold mining
+産軍複合体	さんぐんふくごうたい		0	0	military-industrial complex
+産前	さんぜん		1	0	prior to childbirth
+産室	さんしつ		0	0	maternity room; delivery room
+産科医	さんかい		0	0	obstetrician
+産痛	さんつう		0	0	labor pains; labour pains
+産湯	うぶゆ		0	0	a baby's first bath
+産道	さんどう		0	0	birth canal
+産業予備軍	さんぎょうよびぐん		0	0	industrial reserve force|the ranks of the unemployed
+産業別組合	さんぎょうべつくみあい		0	0	industrial union (one relating to a specific industry or occupation); vertical union
+産業革命	さんぎょうかくめい		1	0	the Industrial Revolution
+産業組合	さんぎょうくみあい		0	0	industrial association; industrial guild
+産業資本	さんぎょうしほん		0	0	industrial capital
+産褥;産じょく	さんじょく		0	0	confinement (for childbirth); bed used by a woman in childbirth|postpartum period; postnatal period
+産褥期;産じょく期	さんじょくき		0	0	postpartum period; postnatal period; puerperal period; puerperium
+産額	さんがく		1	0	(amount of) production
+隣人愛	りんじんあい		0	0	neighborly love; neighbourly love
+隣付き合い	となりづきあい		0	0	neighborly relations; neighbourly relations
+隣保	りんぽ		0	0	neighbouring house; neighboring house; neighbors; neighbours
+隣保事業	りんぽじぎょう		0	0	settlement work; social work; welfare work
+隣保館	りんぽかん		0	0	settlement house; neighborhood house; voluntarily run welfare facility
+隣室	りんしつ		4	0	next or adjoining room
+隣接地	りんせつち		0	0	adjoining land
+隣組	となりぐみ		1	0	neighborhood association (established in Japan in 1940); neighbourhood association
+四手;垂;紙垂;椣;紙四手	しで=四手,垂,紙垂,椣;かみしで=紙垂,紙四手		1	0	zigzag-shaped paper streamer often used to adorn Shinto-related objects|hornbeam (deciduous tree in the birch family)
+つるべ打ち;つるべ撃ち;釣瓶打ち;釣瓶撃ち;連べ打ち;釣瓶うち	つるべうち		0	0	firing in rapid succession; volley of shots
+連れ小便;連小便	つれしょうべん		0	0	going off to urinate together
+連子;櫺子	れんじ		0	0	latticework
+連子窓	れんじまど		0	0	lattice window
+連れ込み宿;連込み宿	つれこみやど		1	0	hotel catering for lovers; hotel that rents rooms by the hour
+連句;聯句	れんく		1	0	linked verse; couplet
+連立内閣	れんりつないかく		0	0	coalition cabinet; coalition government
+連立方程式	れんりつほうていしき		0	0	simultaneous equations
+連年	れんねん		0	0	every year; year after year
+連合国	れんごうこく		0	0	allied nations|the Allies (World War I, World War II)
+連合政権	れんごうせいけん		0	0	coalition government
+連合艦隊	れんごうかんたい		0	0	combined fleet
+連名	れんめい		4	0	joint signature
+連判状	れんばんじょう		0	0	jointly sealed covenant; compact under joint signatures; petition
+連投	れんとう		4	0	pitching in consecutive games|making multiple posts (on a website); posting multiple comments
+連邦制	れんぽうせい		0	0	federal system
+連邦国家	れんぽうこっか		0	0	federation
+連邦準備制度	れんぽうじゅんびせいど		0	0	(US) Federal Reserve System
+連吟	れんぎん		0	0	duet
+連声	れんじょう		0	0	Japanese sandhi
+連夜	れんや		1	0	every evening; night after night
+連呼	れんこ		1	0	calling repeatedly (e.g. someone's name)|pronouncing successively (usu. repeating a syllable with voicing, as in "tsuzuku")
+連枝	れんし		0	0	off-shoot; noble (family) sibling
+連発銃	れんぱつじゅう		0	0	repeating firearm; a repeater
+連奏	れんそう		0	0	performance by two or more musicians playing similar instruments
+連帯債務	れんたいさいむ		0	0	joint liability
+連帯保証	れんたいほしょう		1	0	joint liability on guarantee
+連珠;聯珠	れんじゅ		0	0	variant of gobang (game)
+連記	れんき		1	0	multiple entry; listing
+連記投票	れんきとうひょう		0	0	secret balloting with multiple entries
+連隊長	れんたいちょう		0	0	regimental commander
+連隊旗	れんたいき		0	0	regimental colors; regimental colours
+連動機	れんどうき		0	0	clutch (mechanism)
+連接	れんせつ		0	0	connection|link (on a web page)
+連結器	れんけつき		1	0	connector; coupler
+連続関数	れんぞくかんすう		0	0	continuous function
+連歌師	れんがし		0	0	renga poet
+連関	れんかん		4	0	connection; relation; linkage
+連鎖反応	れんさはんのう		1	0	chain reaction|nuclear chain reaction
+連鎖店	れんさてん		0	0	chain store
+連鎖状球菌	れんさじょうきゅうきん		0	0	streptococcus
+つり目;ツリ目;釣り目;吊り目;つり眼;ツリ眼;釣り眼;吊り眼;攣り目;吊目;吊眼	つりめ=つり目,釣り目,吊り目,つり眼,釣り眼,吊り眼,攣り目,吊目,吊眼;ツリめ=ツリ目,ツリ眼		0	0	slant eyes; almond-shaped eyes; eyes that are turned up at the corners
+劣性遺伝	れっせいいでん		0	0	recessive heredity
+劣性遺伝形質	れっせいいでんけいしつ		0	0	recessive trait
+劣等生	れっとうせい		0	0	poor student
+殻竿;連枷;唐竿;唐棹;連架	からざお=殻竿,連枷,唐竿,唐棹;からさお=殻竿,連枷,唐竿,唐棹;れんか=連枷,連架		0	0	flail (for threshing grain)
+疣足	いぼあし		0	0	parapodium
+いぼ痔;疣痔	いぼじ		0	0	hemorrhoids; haemorrhoids; blind piles
+欣喜	きんき		0	0	pleasure
+欣然;忻然	きんぜん		0	0	joyful; cheerful
+産気づく;産気付く	さんけづく	5	0	0	to go into labor; to go into labour
+隣り合わせる	となりあわせる	1	0	0	to adjoin
+連分数	れんぶんすう		0	0	continued fraction
+連星	れんせい		0	0	binary star
+宣下	せんげ		0	0	imperial proclamation
+生み;産み	うみ		5	0	birth; giving birth|creating; bringing into the world
+煩い;患い	わずらい		1	0	worry; agony; vexation|illness; sickness
+趣のある	おもむきのある		0	0	tasteful; elegant; refined; charming
+垣根越しに見る	かきねごしにみる	1	0	0	to look over the fence
+患者を入れる	かんじゃをいれる	1	0	0	to admit a patient
+欣悦	きんえつ		0	0	joy; gladness
+欣求浄土	ごんぐじょうど		0	0	seeking rebirth in the Pure Land
+産制	さんせい		0	0	birth control
+産を成す	さんをなす	5	0	0	to amass a fortune
+趣向を凝らす	しゅこうをこらす	5	0	0	to devise an elaborate plan; to exercise one's ingenuity; to work out a scheme
+隣接県	りんせつけん		0	0	neighboring prefecture; neighbouring prefecture
+隣接した	りんせつした		0	0	adjoining; neighboring; neighbouring; adjacent
+劣角	れっかく		0	0	minor angle
+劣弧	れっこ		0	0	minor arc
+連休明け	れんきゅうあけ		0	0	end of consecutive holidays
+連衡	れんこう		0	0	alliance (esp. originally of individual member states of the Six Kingdoms with the Qin dynasty)
+連辞	れんじ		0	0	copula
+連チャン;連荘;連ちゃん	れんチャン=連チャン,連荘;れんちゃん=連荘,連ちゃん;レンチャン		0	0	repeated events (meetings, drinking sessions, etc.); series of events; streak; straight|dealer continuing as dealer and east after winning; dealer keep
+連絡を絶つ	れんらくをたつ	5	0	0	to lose contact with (someone); to stop communication with; to go missing; to disappear
+連絡を取る;連絡をとる	れんらくをとる	5	0	0	to get in touch with
+連帯保証人	れんたいほしょうにん		0	0	joint surety; surety jointly and severally liable; co-maker; co-endorser
+産業再生	さんぎょうさいせい		0	0	industrial revival or recovery
+連む	つるむ	5	0	1	to go with (a companion); to hang out with; to do together
+宣言的	せんげんてき		0	0	declarative
+連量	れんりょう		0	0	weight of 1000 sheets of paper; ream weight
+連係プレー	れんけいプレー		4	0	good teamwork play
+産業構造	さんぎょうこうぞう		0	0	industrial structure
+産業社会	さんぎょうしゃかい		0	0	industrial society
+産業廃棄物	さんぎょうはいきぶつ		0	0	industrial waste
+産卵場所	さんらんばしょ		0	0	spawning grounds; egg-laying site
+宣伝活動	せんでんかつどう		0	0	propaganda activities
+隣町;となり町	となりまち		0	0	neighboring town; neighbouring town; adjacent town
+劣性遺伝子	れっせいいでんし		0	0	recessive gene
+連勝複式	れんしょうふくしき		0	0	quinella (bet); dual forecast; reverse forecast
+連続写真	れんぞくしゃしん		0	0	sequence photographs; serial photographs; photographic strip
+連続体	れんぞくたい		0	0	continuum; continua
+連邦政府	れんぽうせいふ		0	0	federal government (e.g. USA, Australia, Mexico, Germany, Canada)
+連絡会議	れんらくかいぎ		0	0	liaison conference
+連絡切符	れんらくきっぷ		0	0	connection (interline) ticket
+連立政権	れんりつせいけん		0	0	coalition government
+欣求	ごんぐ		0	0	earnest aspiration (to go to paradise)
+石女;産まず女;不生女	うまずめ;せきじょ=石女;しゃくにょ=石女		0	0	barren woman; sterile woman
+産油国	さんゆこく		4	0	oil-producing countries (nations)
+秦皮;梣	とねりこ;トネリコ		0	1	Japanese ash (Fraxinus japonica)
+檣楼	しょうろう		0	0	top
+連続ドラマ	れんぞくドラマ		0	0	drama serial
+閣内相	かくないしょう		0	0	Cabinet ministers
+閣議決定	かくぎけってい		0	0	cabinet decision
+産業スパイ	さんぎょうスパイ		1	0	industrial espionage
+劣化ウラン	れっかウラン		0	0	depleted uranium
+連結子会社	れんけつこがいしゃ		0	0	consolidated subsidiary
+連結純利益	れんけつじゅんりえき		0	0	consolidated net profit
+連結利益	れんけつりえき		0	0	consolidated profit
+連続殺人犯	れんぞくさつじんはん		0	0	serial killer
+連続放火	れんぞくほうか		0	0	a series of arson cases
+連立野党	れんりつやとう		0	0	opposition coalition party
+連立与党	れんりつよとう		0	0	ruling coalition party
+産経新聞	さんけいしんぶん		0	0	Sankei newspaper
+連続画像	れんぞくがぞう		0	0	sequential art or pictures (type of printed, graphic storytelling, differentiated from manga by its liberal use of page space, often only one panel per page, and sparing use of dialogue)
+連画	れんが		0	0	sequential art or pictures (type of printed, graphic storytelling, differentiated from manga by its liberal use of page space, often only one panel per page, and sparing use of dialogue)
+連続優勝	れんぞくゆうしょう		0	0	consecutive tournament victories
+連合体	れんごうたい		0	0	federation
+初;初心;産;生	うぶ		0	1	innocent; naive; unsophisticated; inexperienced|birth-
+連邦参議院	れんぽうさんぎいん		0	0	Bundesrat (lower house of the German parliament)
+劣らず	おとらず		0	0	with the best of them; as the next fellow
+宣伝工作	せんでんこうさく		0	0	propaganda work; propaganda efforts (maneuvers)
+宣伝攻勢	せんでんこうせい		0	0	propaganda campaign (offensive); advertising (promotional) offensive
+宣伝路線	せんでんろせん		0	0	(adopting) a publicity (an advertising) policy; a propaganda line
+宣撫工作	せんぶこうさく		0	0	pacification work (activity)
+連帯責任	れんたいせきにん		0	0	collective responsibility; joint liability
+連綿不断	れんめんふだん		0	0	long and uninterrupted (unbroken)
+劣性形質	れっせいけいしつ		0	0	recessive trait; recessive character
+連れ帰る;つれ帰る	つれかえる	5	0	0	to bring (someone) back home; to take (someone) back home
+ＣＡＴＶ	シーエーティービー;シーエーティーブイ		0	0	community antenna television; CATV
+ＣＴ	シーティー		0	0	computerized tomography; CT
+連れ去り	つれさり		0	0	abduction; kidnapping
+Ｃ＋＋言語	シープラスプラスげんご		0	0	C++; C plus plus
+産業連関分析	さんぎょうれんかんぶんせき		0	0	interindustry relations analysis
+辣韮;薤;辣韭	らっきょう;らっきょ;ラッキョウ;ラッキョ		0	1	Japanese leek (Allium chinense); Chinese onion|sour-sweet pickle of Japanese leek
+連続発生	れんぞくはっせい		0	0	consecutive occurrences
+産業連関表	さんぎょうれんかんひょう		0	0	interindustry relations table; input-output table
+宣する	せんする	s	0	0	to announce; to declare
+連翹	れんぎょう;レンギョウ		0	0	weeping forsythia (Forsythiae fructus, Forsythia suspensa); weeping golden bell
+患者家族	かんじゃかぞく		0	0	patient and relatives
+宣べ伝える	のべつたえる	1	0	0	to proclaim (e.g. gospel)
+宣誓人	せんせいじん		0	0	affiant (person who executes an affidavit)
+膣液	ちつえき		0	0	vaginal secretion (during arousal); vaginal lubricant
+膣分泌液	ちつぶんぴつえき		0	0	vaginal secretion (during arousal); vaginal lubricant
+ＣＦＩＴ	シーフィット		0	0	Controlled Flight Into Terrain; CFIT
+産	さん		0	0	(giving) birth; childbirth; delivery; confinement|native of; product of|assets; property; fortune
+連立不等式	れんりつふとうしき		0	0	simultaneous inequalities
+産学協同	さんがくきょうどう		0	0	industry-university cooperation
+産学協同体	さんがくきょうどうたい		0	0	educational-industrial complex
+連鎖球菌;レンサ球菌	れんさきゅうきん=連鎖球菌;レンサきゅうきん=レンサ球菌		0	0	streptococcus
+攣縮	れんしゅく		0	0	spasm
+産卵管	さんらんかん		0	0	ovipositor
+閣僚会議	かくりょうかいぎ		0	0	cabinet meeting; meeting of ministers
+連邦政府裁判所	れんぽうせいふさいばんしょ		0	0	federal court (US)
+宣伝部	せんでんぶ		0	0	advertising department; public relations department; PR department
+連座制	れんざせい		0	0	system of guilt by association (especially that of Japanese election law, which stipulates that an elected official may lose his position if someone in his campaign commits a crime)
+産学官	さんがくかん		0	0	industry-academic-government (cooperation, etc.)
+連邦準備銀行	れんぽうじゅんびぎんこう		0	0	Federal Reserve Bank (USA)
+連ドラ	れんドラ		0	0	drama serial
+産科医療	さんかいりょう		0	0	obstetric care
+産科医師	さんかいし		0	0	obstetrician
+憂え;愁え;患え	うれえ		0	0	lamentation|grief; anguish|anxiety|illness|mourning
+連合赤軍	れんごうせきぐん		0	0	Coalition Red Army (defunct Japanese armed militant group)
+産前産後	さんぜんさんご		0	0	before and after childbirth
+ＣＲＴ	シーアルティー		0	0	cathode-ray tube; CRT
+ＣＡＴＶインターネット	シーエーティーブイインターネット		0	0	cable Internet (connection)
+ＣＧＩ	シージーアイ		0	0	common gateway interface; CGI|computer generated imagery; CGI
+連動性	れんどうせい		0	0	linkage; co-movement; interrelation; interconnectedness
+産業政策	さんぎょうせいさく		0	0	industrial policy
+産業組織	さんぎょうそしき		0	0	industrial organization
+連続スペクトル	れんぞくスペクトル		0	0	continuous spectrum
+劣等財	れっとうざい		0	0	inferior goods
+宣撫	せんぶ		0	0	pacification
+産生	さんせい		0	0	production
+欣欣然;欣々然	きんきんぜん		0	0	quite joyous; quite cheerful; quite happy
+連なり	つらなり		0	0	series (of something); range (e.g. of mountains)
+連火	れんが		0	0	kanji "fire" radical at bottom
+連勝式	れんしょうしき		0	0	forecast (bet); bet which predicts the top 2 finishers (i.e. quinella or perfecta bet)
+鞣す	なめす	5	0	1	to tan (leather, hide, etc.); to dress
+なめし革;なめし皮;鞣し革;鞣革;鞣皮	なめしがわ		0	0	leather; tanned animal hide; suede|kanji "tanned leather" radical (radical 178)
+連絡を取り合う	れんらくをとりあう	5	0	0	to keep in contact (e.g. by phone, mail, etc.); to keep in touch
+ＣＤラジカセ	シーディーラジカセ		0	0	CD radio-cassette player; CD radio-cassette recorder
+患畜	かんちく		0	0	animal under treatment; patient (referring to pets)
+ＣＩＳ	シーアイエス		0	0	Commonwealth of Independent States; CIS|critical incident stress; CIS
+疣猪	いぼいのしし;イボイノシシ		0	1	warthog (Phacochoerus aethiopicus)
+疣蛙	いぼがえる;イボガエル		0	0	toad with wart-covered skin (esp. the Japanese toad or the wrinkled frog)
+Ｃ４植物	シーよんしょくぶつ		0	0	C4 plant (any plant, such as corn, that uses C4 carbon fixation)
+Ｃ３植物	シーさんしょくぶつ		0	0	C3 plant (any plant, such as rice, that uses C3 carbon fixation)
+ＣＡＭ植物	カムしょくぶつ		0	0	CAM plant (any plant, such as the pineapple, that uses crassulacean acid metabolism)
+宣誓陳述書	せんせいちんじゅつしょ		0	0	sworn statement
+連絡網	れんらくもう		0	0	contact network; phone tree; contact information for relevant people (in a given organization)
+産婆術	さんばじゅつ		0	0	maieutics
+Ｃカード	シーカード		0	0	card carried by divers to prove they are certified
+連体修飾語	れんたいしゅうしょくご		0	0	modifier of a non-inflectable word
+連用修飾語	れんようしゅうしょくご		0	0	modifier of an inflectable word
+連絡がつく;連絡が付く	れんらくがつく	5	0	0	to make contact
+ＣＡＤ	キャド		0	0	computer-aided design; CAD
+ＣＡＭ	キャム		0	0	computer-aided manufacturing; CAM
+ＣＧ	シージー		0	0	computer graphics; CG|computer-generated imagery; CGI
+ＣＧＳ単位系	シージーエスたんいけい		0	0	centimetre-gram-second system of units
+ＣＡＩ	シーエーアイ		0	0	computer-assisted instruction; CAI; computer-aided instruction
+ＣＴスキャナー	シーティースキャナー		0	0	CT scanner
+疣々;疣疣	いぼいぼ		0	1	warts; wart-like bumps
+ＣＩＳＣ	シスク		0	0	complex instruction set computer; CISC
+ＣＦ	シーエフ		0	0	commercial film; CF
+連絡が取れる;連絡がとれる	れんらくがとれる	1	0	0	to (be able to) make contact; to (be able to) get in touch
+ＣＯＤ	シーオーディー		0	0	chemical oxygen demand; COD|cash on delivery; COD
+連鎖球菌性咽頭炎	れんさきゅうきんせいいんとうえん		0	0	streptococcal throat infection; strep throat
+Ｃ型肝炎	シーがたかんえん		0	0	hepatitis C
+Ｃ型	シーがた		0	0	type C (hepatitis, etc.)
+連鎖不平衡	れんさふへいこう		0	0	linkage disequilibrium
+連鎖群	れんさぐん		0	0	linkage group (genetics)
+ＣＥＯ	シーイーオー		0	0	chief executive officer; CEO
+産卵回遊	さんらんかいゆう		0	0	spawning migration
+宣伝文	せんでんぶん		0	0	blurb
+連続性	れんぞくせい		0	0	continuity
+連接的	れんせつてき		0	0	coherent
+産する	さんする	s	0	0	to bear (a child); to be born|to produce; to yield; to be produced; to be yielded
+県;縣	あがた		0	0	territory (pre-Taika: under the Yamato court; Heian: under a provincial governor, etc.)
+産女;姑獲鳥;孕女	うぶめ		0	0	Ubume; birthing woman ghost in Japanese folklore
+産学	さんがく		0	0	industry-academic; industry-university
+連邦大統領	れんぽうだいとうりょう		0	0	federal president (e.g. in Germany)
+ＣＣＤ	シーシーディー		0	0	CCD; charge-coupled device
+ＣＤ−Ｒ;ＣＤＲ	シーディーアール		0	0	CD-R
+ＣＤ−ＤＡ;ＣＤＤＡ	シーディーディーエー		0	0	compact disc digital audio; CD-DA
+ＣＰＭ	シーピーエム		0	0	critical path method; CPM|cost per mille; CPM; cost per thousand|control program for microcomputers; CP/M
+宣言の有効範囲	せんげんのゆうこうはんい		0	0	scope of declaration
+宣言完結文	せんげんかんけつぶん		0	0	declarative sentence
+宣言型マクロ命令	せんげんけいマクロめいれい		0	0	declarative macro instruction
+宣言型言語	せんげんがたげんご		0	0	declarative language
+宣言形言語	せんげんがたげんご		0	0	declarative language
+宣言済み具象構文	せんげんずみぐしょうこうぶん		0	0	declared concrete syntax
+宣言子	せんげんし		0	0	declarator
+宣言部分	せんげんぶぶん		0	0	declaratives
+宣言部分集合	せんげんぶぶんしゅうごう		0	0	declaration subset
+宣言文	せんげんぶん		0	0	declarative statement
+隣接ドメイン	りんせつドメイン		0	0	adjacent domain
+隣接ノード	りんせつノード		0	0	adjacent node
+隣接局	りんせつきょく		0	0	neighboring office; adjoining office
+隣接局通知	りんせつきょくつうち		0	0	neighbor notification
+隣接節点	りんせつせってん		0	0	adjacent node
+隣接単位料金区域	りんせつたんいりょうきんくいき		0	0	adjacent message area
+隣接定義域	りんせつていぎいき		0	0	adjacent domain
+劣化故障	れっかこしょう		0	0	degradation failure
+連係編集	れんけいへんしゅう		0	0	linkage editing
+連係編集プログラム	れんけいへんしゅうプログラム		0	0	linker; linking program
+連結リスト	れんけつリスト		0	0	chained list; linked list
+連結リスト探索	れんけつリストたんさく		0	0	chained list search
+連結演算子	れんけつえんざんし		0	0	concatenation operator
+連結型宣言	れんけつがたせんげん		0	0	link type declaration
+連結型宣言部分集合	れんけつがたせんげんぶぶんしゅうごう		0	0	link type declaration subset
+連結式	れんけつしき		0	0	concatenation expression
+連結集合	れんけつしゅうごう		0	0	link set
+連結集合宣言	れんけつしゅうごうせんげん		0	0	link set declaration
+連結処理	れんけつしょり		0	0	link process
+連結処理定義	れんけつしょりていぎ		0	0	link process definition
+連結性	れんけつせい		0	0	connectivity
+連結操作	れんけつそうさ		0	0	linked-operations
+連結属性	れんけつぞくせい		0	0	link attribute
+連結網	れんけつもう		0	0	web
+連結網表示	れんけつもうひょうじ		0	0	view
+連言	れんごん		0	0	(logical) conjunction
+連鎖シーケンス	れんさシーケンス		0	0	chained sequence
+連鎖リスト	れんさリスト		0	0	chained list; linked list
+連鎖リスト探索	れんさリストたんさく		0	0	chained list search
+連想関係	れんそうかんけい		0	0	associative relation
+連想記憶装置	れんそうきおくそうち		0	0	associative storage; content addressable storage
+連想検索	れんそうけんさく		0	0	associative retrieval
+連想配列	れんそうはいれつ		0	0	associative array
+連続関係	れんぞくかんけい		0	0	consecutive relation
+連続項目	れんぞくこうもく		0	0	contiguous items
+連続紙	れんぞくし		0	0	continuous forms; continuous forms paper
+連続帳票	れんぞくちょうひょう		0	0	continuous form
+連続分布	れんぞくぶんぷ		0	0	continuous distribution
+連続用紙	れんぞくようし		0	0	continuous-feed paper; fan-fold paper
+連文節変換	れんぶんせつへんかん		0	0	group paragraph conversion
+連邦航空管理局	れんぽうこうくうかんりきょく		0	0	Federal Aviation Administration; FAA
+連邦赤字	れんぽうあかじ		0	0	federal (budget) deficit
+連邦貿易委員会	れんぽうぼうえきいいんかい		0	0	Federal Trade Commission; FTC
+連絡節	れんらくせつ		0	0	linkage section
+鬣犬;たてがみ犬	たてがみいぬ;タテガミイヌ		0	0	hyena
+連結事業	れんけつじぎょう		0	0	consolidated operations
+連絡盤	れんらくばん		0	0	bus tie (electrical)
+連銭葦毛	れんぜんあしげ		0	0	dapple gray (horse coat color); dapple grey
+産す	さんす	5	0	0	to bear (a child); to be born|to produce; to yield; to be produced; to be yielded
+生す;産す	むす	5	0	0	to grow (of moss, etc.)
+膣排気音	ちつはいきおん		0	0	vaginal flatulence; flatus vaginalis
+連絡通路	れんらくつうろ		0	0	(connecting) passageway; accessway; walk-through; skyway
+隣地	りんち		0	0	adjoining land
+隣の花は赤い	となりのはなはあかい		0	0	the grass is always greener on the other side of the fence; the neighbour's flowers are redder
+膣カンジダ症;膣カンジタ症	ちつカンジダしょう=膣カンジダ症;ちつカンジタしょう=膣カンジタ症		0	0	vaginal yeast infection; thrush; candidiasis
+宣命	せんみょう;せみょう		0	0	imperial edict (written in a classical grandiose style)
+宣命体	せんみょうたい		0	0	writing style in the manner of an imperial edict
+連写	れんしゃ		0	0	continuous shooting (photography); consecutive shooting; rapid shooting
+連写速度	れんしゃそくど		0	0	continuous shooting speed (photo)
+膣痙攣;膣けいれん	ちつけいれん		0	0	vaginismus; vaginal spasm
+膣炎;腟炎	ちつえん		0	0	vaginitis
+膣トリコモナス症	ちつトリコモナスしょう		0	0	vaginal trichomoniasis
+膣前庭;腟前庭	ちつぜんてい		0	0	vaginal vestibule; vulvar vestibule
+鞣	なめし		0	0	tanning
+劣後債	れつごさい		0	0	subordinated debt
+膣圧	ちつあつ		0	0	vaginal tightness; vaginal pressure
+連節バス	れんせつバス		0	0	articulated bus; bendy bus
+膣壁	ちつへき		0	0	vaginal wall
+膣内	ちつない		0	0	intravaginal
+膣内射精	ちつないしゃせい		0	0	intravaginal ejaculation
+膣口	ちつこう		0	0	vaginal opening
+産官学	さんかんがく		0	0	industry, government and academia
+疣贅	ゆうぜい		0	0	wart; verruca
+産後サポーター	さんごサポーター		0	0	postpartum pelvic support belt
+疣鯛	いぼだい;イボダイ;エボダイ		0	1	Japanese butterfish (Psenopsis anomala); melon seed
+劣	れつ		0	0	sub-; inferior; minor
+連辞関係	れんじかんけい		0	0	syntagmatic relation
+連玉	れだま;レダマ		0	1	Spanish broom (Spartium junceum)
+連理草	れんりそう;レンリソウ		0	1	Lathyrus quinquenervius (species of vetchling)
+連刷	れんさつ		0	0	se-tenant
+連合野	れんごうや		0	0	association area (of the cerebral cortex)
+連合心理学	れんごうしんりがく		0	0	association psychology
+漣音	れんおん		0	0	mordent
+連音	れんおん		0	0	sandhi; liaison|trill
+連想検査	れんそうけんさ		0	0	association test
+連続撮影	れんぞくさつえい		0	0	continuous shooting (camera)
+連珠形	れんじゅけい		0	0	lemniscate
+連珠毛	れんじゅもう		0	0	monilethrix; moniliform hair; beaded hair
+連邦王国	れんぽうおうこく		0	0	United Kingdom; UK
+連結詞	れんけつし		0	0	copula; connective
+閣外相	かくがいしょう		0	0	minister outside the cabinet; junior minister
+趣味家	しゅみか		0	0	connoisseur; devotee
+疣雁木エイ;疣雁木えい;疣雁木鱝;疣雁木鱏	いぼがんぎエイ=疣雁木エイ;いぼがんぎえい=疣雁木えい,疣雁木鱝,疣雁木鱏;イボガンギエイ		0	1	thornback ray (Raja clavata); thornback skate
+Ｃ言語	シーげんご		0	0	C programming language
+鰣	はす;ハス		0	1	three-lips (freshwater fish of the minnow family, Opsariichthys uncirostris)
+錣;錏;𩊱	しころ		0	0	series of articulated plates attached to the back and sides of a Japanese helmet
+宣明暦	せんみょうれき		0	0	Tang lunar calendar, used for 823 years in Japan
+産みの子;生みの子	うみのこ		0	0	one's child; a child one has brought into the world
+連れ舞;連舞	つれまい		0	0	dance done by two persons or more
+宣耀殿	せんようでん;せんにょうでん		0	0	ladies' pavilion (of the inner Heian Palace)
+宣旨	せんじ;ぜじ		0	0	written imperial order (late Heian period)
+Ｃ;ｃ	シー		0	0	C; c|Celsius|cyan
+連れ込み旅館	つれこみりょかん		0	0	traditional love hotel; traditional Japanese inn specially for couples
+連れ込み;連込み	つれこみ		0	0	taking one's lover to a hotel
+ＣＦＣ	シーエフシー		0	0	chlorofluorocarbon; CFC|Common Fund for Commodities; CFC
+連れ歩く	つれあるく	5	0	0	to walk with; to make someone tag along|to carry around (esp. a child); to carry about
+疣螺;疣辛螺	いぼにし;イボニシ		0	1	Thais clavigera (species of rock shell)
+連絡事項	れんらくじこう		0	0	message; informative matter
+連鎖倒産	れんさとうさん		0	0	chain-reaction bankruptcy; chain bankruptcy
+連合国軍最高司令官総司令部	れんごうこくぐんさいこうしれいかんそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+ＣＢ	シービー		0	0	Citizens' Band; CB (radio)|convertible bond|chronic bronchitis|chemical and biological (weapons)|center back
+訣辞	けつじ		0	0	words of parting; farewells; goodbyes
+ＣＡＮＤＵ炉	キャンドゥろ		0	0	CANDU reactor; Candu reactor
+患者負担	かんじゃふたん		0	0	medical expenses borne by the patient; patient contribution; patient share; co-payment
+連続鋳造	れんぞくちゅうぞう		0	0	continuous casting
+産業資本主義	さんぎょうしほんしゅぎ		0	0	industrial capitalism
+連邦警察	れんぽうけいさつ		0	0	federal police (US, Brazil, Australia, etc.)
+那辺加	なべか;ナベカ		0	1	Omobranchus elegans (species of combtooth blenny)
+連邦裁判所	れんぽうさいばんしょ		0	0	federal court
+連続的	れんぞくてき		0	0	consecutive; continuous; successive
+連帯意識	れんたいいしき		0	0	sense of solidarity
+連合規約	れんごうきやく		0	0	Articles of Confederation (1781)
+連絡員	れんらくいん		0	0	contact; liaison
+Ｃクレフ	シークレフ		0	0	C clef
+連続殺人鬼	れんぞくさつじんき		0	0	serial killer
+膣がん;膣癌	ちつがん		0	0	vaginal cancer
+劣機	れっき		0	0	inability to follow Buddhist teachings; person unable to follow Buddhist teachings
+連結売上高	れんけつうりあげだか		0	0	consolidated sales; consolidated net sales
+閣僚理事会	かくりょうりじかい		0	0	ministerial council; council of ministers
+連結ベース	れんけつベース		0	0	consolidated basis
+連結納税制度	れんけつのうぜいせいど		0	0	consolidated taxation system; consolidated tax payment system
+産業廃棄物処理場	さんぎょうはいきぶつしょりじょう		0	0	industrial waste treatment plant
+産業技術	さんぎょうぎじゅつ		0	0	industrial science and technology; industrial techniques
+ＣＦＥ条約	シーエフイーじょうやく		0	0	Treaty on Conventional Armed Forces in Europe; CFE Treaty
+産業用ロボット	さんぎょうようロボット		0	0	industrial robot
+産業用	さんぎょうよう		0	0	industrial
+産業廃棄物処理施設	さんぎょうはいきぶつしょりしせつ		0	0	industrial waste disposal facility; wastes treatment facility
+産炭	さんたん		0	0	coal mining
+ＣＩＴＥＳ	サイテス		0	0	Convention on International Trade in Endangered Species of Wild Fauna and Flora; CITES
+連音符	れんおんぷ		0	0	tuplet (e.g. triplet)
+膣外射精	ちつがいしゃせい		0	0	extra-vaginal ejaculation
+膣垢	ちつこう		0	0	vaginal smear
+辣白菜	ラーパーツァイ;ラーバイサイ;ラーバイツァイ		0	0	hot-and-sour cabbage
+趣旨説明	しゅしせつめい		0	0	explanation of aim (esp. of a legislative bill); rationalization
+連続戻し交配	れんぞくもどしこうはい		0	0	linebreeding; continuous back crossing
+連体格	れんたいかく		0	0	genitive case; adnominal case
+連続写像	れんぞくしゃぞう		0	0	continuous transformation; continuous mapping
+鬣狼	たてがみおおかみ;タテガミオオカミ		0	1	maned wolf (Chrysocyon brachyurus)
+ＣＧアニメーション	シージーアニメーション		0	0	computer animation
+垣間	かいま		0	0	chink (e.g. in fence); gap (e.g. in hedge)
+連絡帳	れんらくちょう		0	0	correspondence notebook (e.g. between teacher and parents); contact notebook; communication notebook
+劣等種	れっとうしゅ		0	0	inferior species; inferior breed; inferior race
+連体	れんたい		0	0	pre-noun adjectival; adnominal adjective
+患いつく;患い付く;煩いつく;煩い付く	わずらいつく	5	0	0	to become sick; to fall ill; to be confined to bed
+宣伝ビラ	せんでんビラ		0	0	promotional leaflet; handbill; flyer
+産神	うぶがみ		0	0	guardian deity of pregnant women, newborn babies and one's birthplace
+産の神	うぶのがみ		0	0	guardian deity of pregnant women, newborn babies and one's birthplace
+劣等人種	れっとうじんしゅ		0	0	inferior race (of people); untermenschen
+劣化コピー	れっかコピー		0	0	inferior copy
+隣同士;隣通し	となりどうし;となりどし;となりどおし		0	0	next-door neighbors; (living, sitting) next to each other
+連風牌	レンフォンパイ;れんぷうはい		0	0	tiles matching both the round wind and one's seat wind|pung (or kong) of these tiles (meld)
+趣味性	しゅみせい		0	0	particular interest; fondness
+鰣魚	じぎょ;ジギョ		0	1	Reeves' shad (Tenualosa reevesii); Chinese shad
+疣海蜷	いぼうみにな;イボウミニナ		0	1	Batillaria zonalis (small sandy shore snail)
+産立て飯	うぶたてめし		0	0	thanksgiving rice dish after childbirth
+産の飯	さんのめし		0	0	thanksgiving rice dish after childbirth
+Ｃレーション	シーレーション		0	0	C ration; canned wet ration formerly used by the U.S. military
+ＣＡＰＴＣＨＡ	キャプチャ		0	0	CAPTCHA; captcha; challenge-response test for distinguishing humans from machines (usu. requiring typing characters from a distorted image)
+ＣＤシングル	シーディーシングル		0	0	CD single
+連合国最高司令官	れんごうこくさいこうしれいかん		0	0	Supreme Commander for the Allied Powers (in Japan); SCAP
+連合国最高司令官総司令部	れんごうこくさいこうしれいかんそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+連合国総司令部	れんごうこくそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+連絡調整	れんらくちょうせい		0	0	liaison and coordination
+産み分け	うみわけ		0	0	gender preselection; selection of the sex of offspring
+宣伝係	せんでんがかり		0	0	publicist; public relations officer; press agent; propagandist
+連星系	れんせいけい		0	0	binary system
+連鎖地図	れんさちず		0	0	linkage map
+連鎖解析	れんさかいせき		0	0	linkage analysis
+隣辺	りんぺん		0	0	adjacent side; cathetus
+隣接辺	りんせつへん		0	0	adjacent side
+連結送水管	れんけつそうすいかん		0	0	integrated hydrant system
+連環	れんかん		0	0	links; chain; shackle; linking
+連邦法	れんぽうほう		0	0	federal law; federal legislation
+産機	さんき		0	0	industrial machinery
+産地直送	さんちちょくそう		0	0	direct from the farm; farm-fresh
+産直	さんちょく		0	0	direct from the farm; farm-fresh
+曰わく;宣わく;曰く	のたまわく		0	1	according to ...; ... says
+膣閉鎖症	ちつへいさしょう		0	0	vaginal atresia
+劣位	れつい		0	0	inferior position; inferior situation; disadvantage; subordination
+産後鬱;産後うつ	さんごうつ		0	0	postpartum depression; postnatal depression
+産後抑鬱症	さんごよくうつしょう		0	0	postpartum depression; postnatal depression
+疣鼻猿	いぼはなざる;イボハナザル		0	1	snub-nosed monkey (Rhinopithecus spp., esp. the golden snub-nosed monkey, Rhinopithecus roxellana)
+ＣＭソング	シーエムソング		0	0	advertising jingle; song used in a commercial
+誣謗;誣妄	ふぼう		0	0	slander
+連取	れんしゅ		0	0	scoring in succession (points, sets, etc.)
+閣僚級	かくりょうきゅう		0	0	cabinet-level
+劣決定系	れつけっていけい		0	0	underdetermined system
+膣鏡	ちつきょう		0	0	vaginal speculum; colposcope
+連泊	れんぱく		0	0	staying for two or more nights in a row (e.g. at a hotel)
+ＣＰ	シーピー		0	0	commercial paper; CP|communist party; CP|cerebral palsy; cerebral paralysis; CP|counterpurchase|cleaner production
+連装砲	れんそうほう		0	0	mounting for two or more guns (e.g. naval turret, tank)
+隣県	りんけん		0	0	neighboring prefecture; adjacent prefecture
+とねりこ葉の楓;秦皮葉の楓;梣葉の楓	とねりこばのかえで;トネリコバノカエデ		0	1	box elder (Acer negundo); boxelder maple; ash-leaved maple; maple ash
+ＣＲＩＳＰＲ	クリスパー		0	0	clustered regularly interspaced short palindromic repeats; CRISPR
+疣井守	いぼいもり;イボイモリ		0	1	Anderson's crocodile newt (Echinotriton andersoni); Anderson's newt; Ryukyu spiny newt; Japanese warty newt
+産子	うぶこ		0	0	shrine parishioner
+産子検定	さんしけんてい		0	0	progeny test (for beef cattle)|reproduction test (for pigs)
+産子数	さんしすう		0	0	litter size; number of offspring
+産子	さんし		0	0	offspring (esp. livestock); progeny
+連作障害	れんさくしょうがい		0	0	repeated cultivation damage (same crop, same soil); continuous cropping hazard; replant failure
+攣れる	つれる	1	0	1	to have a cramp|to be pulled too tight
+ＣＱＣ	シーキューシー		0	1	close quarters combat; CQC
+ＣＡ	シーエー		0	0	cabin attendant; flight attendant|Certification Authority; CA|carbohydrate antigen|chronological age
+Ｃスイッチ	シースイッチ		0	0	two-way switch (UK); three-way switch (US)
+連合関係	れんごうかんけい		0	0	associative relationship; federated relationship|paradigmatic relation
+閣外協力	かくがいきょうりょく		0	0	cooperation with the government from outside the cabinet
+産駒	さんく		0	0	horse offspring
+ＣＶ	シーヴィー		0	0	voice actor
+連装	れんそう		0	0	coaxial mounting; multiple mounting
+連鎖律	れんさりつ		0	0	chain rule
+連結成分	れんけつせいぶん		0	0	connected component
+垣を作る	かきをつくる	5	0	0	to put up an (emotional) wall (between two people); to become distant|to form a wall (of people)
+隣の芝は青い	となりのしばはあおい		0	0	the grass is always greener on the other side of the fence
+隣の糂粏味噌	となりのじんだみそ		0	0	the grass is always greener on the other side of the fence; the neighbour's salted rice bran paste (smells sweeter)
+垣堅くして犬入らず	かきかたくしていぬいらず		0	0	a wholesome household can not be disturbed from the outside; a house divided against itself cannot stand; a firm fence keeps the dogs out
+劣後ローン	れつごローン		0	0	subordinated loan
+辣子鶏	ラーズージー		0	0	laziji; spicy Sichuan chicken dish
+趣味が悪い	しゅみがわるい	i	0	0	bad taste (e.g. in clothes); poor taste
+Ｃａ	シーエー		0	0	calcium (Ca)
+趣深い	おもむきぶかい	i	0	0	elegant; charming; refined; enchanting
+ＣＫ	シーケー		0	0	corner kick (soccer)
+宣材写真	せんざいしゃしん		0	0	promotional photo (models, singers, etc.)
+宣伝材料	せんでんざいりょう		0	0	advertising material; promotional material; propaganda material
+宣材	せんざい		0	0	promotional material; advertising material; propaganda material
+連符	れんぷ		0	0	tuplet (e.g. triplet)
+劣後	れつご		0	0	subordination
+ＣＤラック	シーディーラック		0	0	CD rack; CD storage rack
+隣人トラブル	りんじんトラブル		0	0	neighbourhood dispute (neighborhood); neighbourhood quarrel; grievance with one's neighbour
+連勤	れんきん		0	0	working consecutive days (without a holiday)
+趣味嗜好	しゅみしこう		0	0	interests and preferences
+連勝単式	れんしょうたんしき		0	0	perfecta (bet); exacta; straight forecast
+連単	れんたん		0	0	perfecta (bet); exacta; straight forecast
+連複	れんぷく		0	0	quinella (bet); dual forecast; reverse forecast
+宣伝チラシ;宣伝ちらし	せんでんチラシ=宣伝チラシ;せんでんちらし=宣伝ちらし		0	0	promotional flyer; advertising leaflet; circular
+宣明	せんめい		0	0	stating clearly; declaration; proclamation
+連邦直轄地	れんぽうちょっかつち		0	0	federal district (e.g. in India)
+連邦直轄領	れんぽうちょっかつりょう		0	0	union territory (e.g. in India); federal territory
+連邦管区	れんぽうかんく		0	0	federal district (esp. in Russia)
+連邦市	れんぽうし		0	0	federal city (e.g. Moscow and St Petersburg in Russia)
+Ｃ層	シーそう		0	0	children's demographic (target audience)
+産繭	さんけん		0	0	(silkworm) cocoon production
+連絡事務所	れんらくじむしょ		0	0	de-facto embassy; liaison office
+連絡事務局	れんらくじむきょく		0	0	de-facto embassy; liaison office
+欣栄	きんえい		0	0	joy and glory; joyous glory; pleasure
+連続体力学	れんぞくたいりきがく		0	0	continuum mechanics
+産褥婦;産じょく婦	さんじょくふ		0	0	woman who has recently given birth
+宣う;曰う	のたまう;のたもう	5	0	1	to say; to be pleased to say
+連れ	づれ		2	0	in the company of; accompanied by ...; as a group comprising ...|likes of ...
+産地偽装	さんちぎそう		0	0	fraudulent claim of product origin
+趣致	しゅち		0	0	taste; elegance; charm
+連警	れんけい		0	0	federal police (US, Brazil, Australia, etc.)
+連接都市	れんせつとし		0	0	conurbation
+連字	れんじ		0	0	logotype (printing)|kanji compound
+産飯	うぶめし		0	0	thanksgiving rice dish after childbirth
+患難時代	かんなんじだい		0	0	Great Tribulation
+連帯経済	れんたいけいざい		0	0	solidarity economy
+産業動物	さんぎょうどうぶつ		0	0	livestock; farm animals
+産業民主主義	さんぎょうみんしゅしゅぎ		0	0	industrial democracy
+連木	れんぎ		0	0	wooden pestle
+連木で腹を切る	れんぎではらをきる	5	0	0	to do something impossible; to disembowel oneself with a pestle
+産声を上げる;産声をあげる	うぶごえをあげる	1	0	0	to give one's first cry (of a newborn baby)|to be born; to come into being; to be formed; to first see the light of day
+那覇	なは		0	0	Naha (city in Okinawa)
+ＣＯＶＩＤー１９	コビッドじゅうきゅう;コビッドナインティーン		0	0	COVID-19; coronavirus disease 2019
+ＣＯＶＩＤ	コビッド		0	0	COVID-19; coronavirus disease 2019
+連通	れんつう		0	0	communication; connection; joining together
+連通管	れんつうかん		0	0	communicating vessels
+連絡を入れる	れんらくをいれる	1	0	0	to contact; to get in touch with; to check in (with)
+産業化	さんぎょうか		0	0	industrialization; industrialisation
+産米	さんまい		0	0	rice produced
+連れ高	つれだか		0	0	rise in stock price in response to rises of other stocks
+連れ回す;連れまわす	つれまわす	5	0	0	to take (someone) to one place after another (forcibly); to drag (someone) around
+連邦最高裁判事	れんぽうさいこうさいはんじ		0	0	(Associate) Justice of the Supreme Court of the United States
+連動装置	れんどうそうち		0	0	interlock; interlocking device
+連続運転	れんぞくうんてん		0	0	continuous operation (of a machine, etc.); continuous running
+連続起業家	れんぞくきぎょうか		0	0	serial entrepreneur
+産育休	さんいくきゅう		0	0	childcare leave
+産褥麻痺	さんじょくまひ		0	0	milk fever; parturient paresis; postparturient hypocalcemia
+連絡運輸	れんらくうんゆ		0	0	joint carriage; through-ticketing; transportation of passengers or freight handled by two or more companies via an arrangement
+産業の米	さんぎょうのこめ		0	0	staple product of an industry; core product
+漣々;漣漣	れんれん		0	0	flowing endlessly (of tears); rippling (of water)
+連々;連連	れんれん		0	0	continuous; unbroken; uninterrupted

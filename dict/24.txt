@@ -1,0 +1,874 @@
+甘子;天魚;雨子	あまご;アマゴ		0	1	land-locked variety of red-spotted masu trout (Oncorhynchus masou ishikawae); amago
+儘ならぬ;侭ならぬ	ままならぬ		0	1	unable to do (as one wishes); able to do only with great effort; almost impossible to do; beyond one's control
+儘ならない;侭ならない	ままならない	i	0	1	unable to do (as one wishes); able to do only with great effort; almost impossible to do; beyond one's control
+嘘;噓	うそ;ウソ		6	0	lie; fib; falsehood; untruth|mistake; error|unwise move; bad decision|no way!; unbelievable!; really?!
+嘘っぱち;嘘っ八	うそっぱち		0	0	downright lie
+嘘っ八百	うそっぱっぴゃく		0	0	full of lies
+嘘で固める;嘘でかためる	うそでかためる	1	0	0	to fabricate a web of lies
+嘘をつく;嘘を付く;嘘を吐く;ウソを付く;ウソを吐く;うそを付く;うそを吐く	うそをつく=嘘をつく,嘘を付く,嘘を吐く,うそを付く,うそを吐く;ウソをつく=ウソを付く,ウソを吐く	5	0	0	to tell a lie; to fib
+嘘字	うそじ		0	0	incorrect character
+嘘つき;嘘吐き;嘘付き;ウソ付き;ウソ吐き;うそ付き;噓吐き;うそ吐き	うそつき=嘘つき,嘘吐き,嘘付き,うそ付き,噓吐き,うそ吐き;ウソつき=ウソ付き,ウソ吐き		5	0	liar; fibber
+嘘八百;ウソ八百;うそ八百	うそはっぴゃく=嘘八百,うそ八百;ウソはっぴゃく=ウソ八百		0	0	pack of lies; complete fabrication
+官界	かんかい		4	0	bureaucracy
+官求品	かんきゅうひん		0	0	fluorescent light bulb
+官許	かんきょ		0	0	government permission; official licence; official license; government permit
+官憲	かんけん		1	0	officials; authorities
+官公庁	かんこうちょう		4	0	government and municipal offices; public agencies
+官事	かんじ		0	0	government business
+官舎;官舍	かんしゃ		1	0	official residence
+官職	かんしょく		1	0	government service; official position; civil service
+官製	かんせい		1	0	government-manufactured
+官庁	かんちょう		7	0	government office; government agency; authorities
+官庁街	かんちょうがい		0	0	government district
+官邸	かんてい		7	0	official residence (e.g. of the prime minister)
+官能	かんのう		1	0	the senses|sensuality; carnality
+官能的	かんのうてき		0	0	sensual; voluptuous; sexy; arousing
+官費	かんぴ		0	0	government expense
+官報	かんぽう		4	0	official daily gazette; official telegram
+官房	かんぼう		5	0	government secretariat
+官房長	かんぼうちょう		0	0	Chief Cabinet Secretary
+官房長官	かんぼうちょうかん		5	0	Chief Cabinet Secretary|Chief of Staff of the Presidency
+官命	かんめい		0	0	official orders
+官用	かんよう		0	0	official use; government business
+官吏	かんり		1	0	government official; clerk
+官僚	かんりょう		7	0	bureaucrat; government official; bureaucracy
+官僚化	かんりょうか		0	0	bureaucratization; bureaucratisation
+官僚主義	かんりょうしゅぎ		0	0	bureaucracy
+官話	かんわ		0	0	Qing Mandarin (standard variety of Chinese spoken by official classes during the Qing dynasty)|Mandarin (branch of Chinese spoken in northern and southwestern China)
+柑橘類;かんきつ類;甘橘類	かんきつるい		1	0	citrus fruits
+甘い	あまい	i	6	0	sweet-tasting; sweet; sugary; sugared|fragrant (smelling); sweet (music)|lightly salted; light in salt; not spicy|naive; overly optimistic; soft on; generous|half-hearted; not finished properly
+甘い小説	あまいしょうせつ		0	0	sentimental novel
+甘え	あまえ		4	0	lack of self-reliance; depending on others
+甘えっ子	あまえっこ		0	0	spoilt child
+甘える	あまえる	1	6	0	to behave like a spoiled child; to fawn on|to take advantage of; to presume upon (e.g. another's benevolence); to depend on
+甘く見る	あまくみる	1	0	0	to not take seriously; to take lightly
+甘ったるい;甘たるい	あまったるい=甘ったるい;あまたるい=甘たるい	i	0	0	sentimental; mushy|sugary; saccharine; sickly-sweet
+甘やかす	あまやかす	5	6	0	to pamper; to spoil
+甘栗	あまぐり		0	0	broiled sweet chestnuts
+甘言	かんげん		1	0	sweet words; smooth talk; cajolery; flattery
+甘言は偶人を喜ばす	かんげんはぐうじんをよろこばす		0	0	sweet words only please a fool; flattery works on puppets and fools
+甘口	あまくち		1	0	sweet flavour; sweet flavor; mildness|flattery|stupidity
+甘酒;醴	あまざけ		0	0	sweet half sake; sweet drink made from fermented rice
+甘受	かんじゅ		1	0	submitting to (a demand, one's fate, etc.); putting up with; resigning oneself to; accepting (without complaint)
+甘酢	あまず		1	0	sweet vinegar
+甘草	かんぞう		0	0	liquorice; licorice
+甘党	あまとう		0	0	person who prefers sweet things to alcoholic drinks; person with a sweet tooth
+甘美	かんび		1	0	sweet (taste); luscious|sweet (melody, dream, etc.); delightful; pleasant; mellow
+甘味料	かんみりょう		1	0	sweetener (sugar, honey, saccharin, maltose, etc.); sweetening agent; sweetening
+甘露	かんろ		1	0	nectar; sweetness
+記	き		1	0	account; history; chronicle; annals|Kojiki; Records of Ancient Matters
+記す;誌す;識す	しるす;きす=記す	5	7	0	to write down; to note; to jot down|to remember
+記憶	きおく		7	0	memory; recollection; remembrance|storage
+記憶装置	きおくそうち		0	0	storage (device); memory
+記憶媒体	きおくばいたい		0	0	storage medium; recording medium
+記憶法	きおくほう		0	0	mnemonic
+記憶容量	きおくようりょう		0	0	storage capacity; memory capacity
+記憶力が良い;記憶力がよい	きおくりょくがよい	i	0	0	having good memory
+記号	きごう		6	0	symbol; code; sign; notation
+記号論理学	きごうろんりがく		0	0	symbolic logic
+記載	きさい		5	0	mention (in a document); record; entry; statement
+記事	きじ		7	0	article; news story; report; account
+記者	きしゃ		7	0	reporter; journalist
+記者会見	きしゃかいけん		3	0	press conference
+記者団	きしゃだん		0	0	press group; press corps; group of reporters; press organization
+記述	きじゅつ		7	0	description; account
+記述子	きじゅつし		0	0	descriptor
+記章;徽章	きしょう		1	0	medal; badge; insignia
+記数法	きすうほう		0	0	numeration system; number representation system
+記帳	きちょう		4	0	registry; entry; book-keeping; signature
+記入	きにゅう		6	0	entry (in a form, register, diary, etc.); filling in; filling out
+記念;紀念	きねん		7	0	commemoration; celebration; honoring the memory of something; turning something into a memento
+記念館	きねんかん		0	0	museum (esp. in memory of a person or event); memorial hall
+記念式典	きねんしきてん		0	0	memorial ceremony
+記念切手	きねんきって		0	0	special issue stamp
+記念日	きねんび		7	0	memorial day; commemoration day; anniversary
+記念碑	きねんひ		4	0	commemorative plaque (usu. on a stone); stone monument (bearing an inscription)
+記譜	きふ		0	0	writing a musical score
+記譜法	きふほう		0	0	musical notation
+記法	きほう		0	0	notation
+記名	きめい		1	0	signature; register|to put one's name on; to sign|stamped name; typed name
+記録	きろく		7	0	record; minutes; document|record (e.g. in sports); results; score|to record; to document|to set a record (e.g. in sports); to show a result; to reach a value
+記録映画	きろくえいが		0	0	documentary film
+丘上	きゅうじょう		0	0	hilltop
+丘疹	きゅうしん		0	0	pimple; papule
+丘陵	きゅうりょう		4	0	hill
+丘陵地帯	きゅうりょうちたい		0	0	hill country; hilly area
+襟足;えり足;衿足;領脚	えりあし		0	0	hairline at nape of neck; nape of neck
+掘り下げる;掘下げる	ほりさげる	1	1	0	to dig down|to dig into (a matter); to delve into; to probe into; to investigate
+掘り起こす;掘り起す;掘起す	ほりおこす	5	1	0	to dig up; to unearth; to uncover
+掘り出す;掘出す	ほりだす	5	1	0	to dig out; to pick up
+掘り当てる;掘りあてる;掘当てる	ほりあてる	1	1	0	to strike (gold, oil, etc.); to find (e.g. buried treasure); to dig up
+掘り抜く;掘抜く;堀り抜く	ほりぬく	5	0	0	to dig through; to drill into; to excavate
+掘る	ほる	5	6	0	to dig; to excavate; to hollow|to delve into|to dig up (e.g. vegetables)|(for two men) to have anal sex
+宏遠;弘遠;広遠	こうえん		0	0	vast and far-reaching
+広い;弘い;廣い;宏い	ひろい	i	7	0	spacious; vast; wide
+広まる;弘まる	ひろまる	5	6	0	to spread; to be propagated
+広める;弘める	ひろめる	1	6	0	to spread; to propagate; to popularize; to disseminate|to broaden; to extend; to widen; to enlarge
+広大;宏大;弘大	こうだい		7	0	vast; extensive; immense; huge
+弘済会	こうさいかい		0	0	benefit association
+肘掛け椅子;肘掛椅子;ひじ掛け椅子;肱掛椅子;ひじ掛けいす;肘掛けいす;肘掛いす;肱かけ椅子	ひじかけいす		0	0	armchair; chair with arm rests|senior staff
+さつま芋;薩摩芋;甘薯;甘藷	さつまいも;かんしょ=甘薯,甘藷;サツマイモ		5	1	sweet potato (Ipomoea batatas)
+傘	かさ		7	0	umbrella; parasol|something shaped like an umbrella or a conical hat; shade (of a lamp); mushroom cap; pileus
+傘屋	かさや		0	0	umbrella shop
+傘下	さんか		5	0	affiliated with; under jurisdiction of; under the umbrella
+傘形碍子	かさがたがいし		0	0	umbrella insulator
+傘紙	かさがみ		0	0	oiled umbrella paper
+傘歯車	かさはぐるま		0	0	bevel gear
+傘持ち;傘持	かさもち		0	0	umbrella carrier; servant who carried a long-handled umbrella for a noble
+傘寿	さんじゅ		0	0	80th birthday
+傘地	かさじ		0	0	umbrella cloth
+傘立て	かさたて		0	0	umbrella stand
+上手い;美味い;旨い;巧い;甘い;美い	うまい	i	3	1	skillful; skilful; clever; expert|delicious; appetizing; appetising; tasty|fortunate; splendid; promising
+上手く;旨く;巧く;甘く	うまく		0	1	skilfully; skillfully; well; aptly|successfully; smoothly|deliciously
+重り;錘	おもり		1	0	weight|sinker (fishing)
+鍾乳石;鐘乳石	しょうにゅうせき		0	0	stalactite
+鍾乳洞;鐘乳洞	しょうにゅうどう		1	0	limestone cave; limestone cavern
+鐘	かね		7	0	bell (often a large hanging bell); chime
+鐘楼	しょうろう;しゅろう		1	0	belfry; bell tower
+鞘	さや		1	1	scabbard; sheath|cap (on pen, brush, etc.); case; sleeve|margin (between two prices); spread; markup; commission|enclosure; outer fence
+嬢;娘	じょう		4	0	unmarried woman|Miss|-ess; -ette
+錘状	すいじょう		0	0	spindle shaped
+折;折り	おり		7	0	opportunity; chance; occasion; time|folding; fold; pleat; crease|small food box (wooden or cardboard)|folding in ... (two, three, etc.)|counter for folded items
+折から;折りから;折柄;折り柄	おりから;おりがら=折柄,折り柄		4	0	just then; at that time; right then; at that moment|appropriate moment
+折も折;折りも折	おりもおり		0	0	at that very moment; at precisely that time; just when
+折り合い;折合い	おりあい		4	0	agreement (e.g. business, dispute); understanding; compromise; settlement|mutual relations (between family members, coworkers, etc.)
+折り合う;折合う	おりあう	5	1	0	to reach an agreement; to come to an understanding; to compromise (with); to meet halfway|to get along well with
+折り込む;折込む	おりこむ	5	0	0	to fold inside
+折り重なる;折重なる	おりかさなる	5	1	0	to lie on top of one another; to be in a heap
+折り重ねる;折重ねる	おりかさねる	1	0	0	to fold and pile up
+折りたたみ;折り畳み;折畳み	おりたたみ		5	0	folding; collapsible; telescopic
+折りたたみ机;折り畳み机	おりたたみつくえ		0	0	folding desk
+折り畳む;折りたたむ	おりたたむ	5	0	0	to fold up; to fold into layers
+折り返し;折返し	おりかえし		6	0	by return; (call or write back) without delay|lapel; cuff; turn-up; flap|going back; returning; turn (marathon, swimming, etc.)|chorus; refrain|shuttle service
+折り返す;折返す	おりかえす	5	6	0	to turn up (hem, sleeves, etc.); to fold back (e.g. page)|to turn back; to double back; to return|to loopback (a signal, message, etc.)
+折る	おる	5	6	0	to break; to fracture; to break off; to snap off|to fold; to bend|to make (origami)|to interrupt; to end
+折れる	おれる	1	5	0	to break; to be broken; to snap; to fracture|to be folded|to give in; to back down; to yield; to submit|to turn (a corner)
+折れ曲がる	おれまがる	5	0	0	to bend; to wind; to twist; to zig-zag
+折れ目	おれめ		0	0	a fold; a crease
+折衝	せっしょう		5	0	negotiation
+折衷;折中	せっちゅう		6	0	compromise; cross; blending; eclecticism
+折衷案	せっちゅうあん		0	0	compromise proposal
+折半	せっぱん		4	0	halving; splitting evenly; sharing equally
+蜘蛛	くも;ちちゅ;ちちゅう;ちしゅ;クモ		6	1	spider
+渡る;亘る;渉る;亙る;弥る	わたる	5	6	0	to cross over; to go across|to extend; to cover; to range; to span
+撞木;鐘木	しゅもく;しもく		0	0	T-shaped wooden bell hammer
+粘り	ねばり		7	0	stickiness; viscosity|tenacity; persistence
+粘り気	ねばりけ		1	0	stickiness
+粘り強い;ねばり強い	ねばりづよい	i	4	0	tenacious; persevering; persistent; stubborn|sticky
+粘る	ねばる	5	6	0	to be sticky; to be adhesive|to persevere; to persist; to stick to; to hold out
+粘液	ねんえき		0	0	mucus; mucilage; viscous liquid; phlegm
+粘性	ねんせい		1	0	viscosity
+粘着	ねんちゃく		6	0	cohesion; adhesion
+粘着力	ねんちゃくりょく		0	0	adhesive power; viscosity
+粘度	ねんど		0	0	viscosity
+粘土;埴土;埴	ねんど=粘土;ねばつち=粘土;へなつち=粘土,埴土;へな=粘土,埴		6	0	clay
+粘土質	ねんどしつ		0	0	clay-like; clayey; argillaceous
+粘膜	ねんまく		4	0	mucous membrane
+粘稠;黏稠	ねんちゅう		0	0	viscous
+覗き;覘き	のぞき		0	0	peep; peeping|peep show; device with lens mounted on a stand or in a box to view enlarged pictures
+覗く;覘く;窺く;臨く	のぞく	5	5	0	to peek (through a keyhole, gap, etc.)|to look down into (a ravine, etc.)|to peek into (a shop, bookstore, etc.)|to sneak a look at; to take a quick look at|to peep (through a telescope, microscope, etc.)
+８の字;八の字	はちのじ		0	0	figure eight; figure of eight|shape of "hachi", the kanji for eight
+八角形;８角形	はっかくけい;はっかっけい		0	0	eight-sided shape; octagon
+８月;八月	はちがつ		5	0	August|eighth month of the lunar calendar
+八日;８日	ようか		5	0	eighth day of the month|eight days
+８００万;八百万;８００００００;八〇〇〇〇〇〇	はっぴゃくまん		0	0	8,000,000; eight million
+披露目;広め;弘め;広目	ひろめ		0	0	making something widely known; introduction; debut; announcement
+肘;肱;臂	ひじ;ヒジ		5	0	elbow
+肘鉄	ひじてつ		0	0	elbowing (someone)|rejection; rebuff
+紡錘;錘	ぼうすい=紡錘;つむ;つみ=錘		0	0	spindle
+娘	むすめ		7	0	daughter|girl (i.e. a young, unmarried woman)
+娘さん	むすめさん		0	0	daughter
+娘心	むすめごころ		0	0	girlish mind; girlish innocence
+娘盛り	むすめざかり		0	0	bloom of youth; prime of girlhood
+娘婿	むすめむこ		4	0	son-in-law
+名木;銘木	めいぼく		1	0	old tree of historical interest|excellent wood; precious woods; choice wood
+命名;銘名	めいめい		4	0	naming; christening
+銘々;銘銘	めいめい		5	1	each; individual
+銘記	めいき		1	0	keep in mind; take note of; remember
+銘酒;名酒	めいしゅ		0	0	famous brand of sake; choice sake
+銘茶;名茶	めいちゃ		0	0	fine tea; brand-name tea; famous tea; choice tea
+銘柄	めいがら		5	0	brand; make; description|trading name of stocks and securities
+誘い	さそい;いざない		4	0	invitation; introduction|temptation
+誘いをかける	さそいをかける	1	0	0	to invite; to call out
+誘い掛ける;誘いかける	さそいかける	1	0	0	to invite
+誘い合う	さそいあう	5	0	0	to ask each other
+誘い出す	さそいだす	5	1	0	to lure; to invite out
+誘い水	さそいみず		1	0	pump priming|cause; impetus; spark; trigger
+誘う	さそう;いざなう	5	7	0	to invite; to ask (someone to do); to call (for); to take (someone) along|to tempt; to lure; to entice; to seduce|to induce (tears, laughter, sleepiness, etc.); to arouse (e.g. sympathy); to provoke
+おびき出す;誘き出す	おびきだす	5	0	0	to lure out of; to decoy out of|to drive to (tears, sleep, etc.); to evoke (sympathy, etc.)
+誘因	ゆういん		1	0	contributing cause; exciting cause; incentive; motive
+誘拐	ゆうかい		7	0	abduction; kidnapping; kidnaping
+誘拐犯	ゆうかいはん		0	0	kidnapper; kidnaper; abductor
+誘拐犯人	ゆうかいはんにん		0	0	a kidnapper; an abductor
+誘起	ゆうき		0	0	evocation; inducement; giving rise to
+誘致	ゆうち		5	0	attraction; lure; invitation
+誘電	ゆうでん		0	0	induction; induced electricity|dielectric; inductive
+誘電正接	ゆうでんせいせつ		0	0	dielectric tangent
+誘電体	ゆうでんたい		0	0	dielectric
+誘電率	ゆうでんりつ		0	0	dielectric constant; permittivity; conductivity
+誘導	ゆうどう		7	0	guidance; leading; induction; introduction
+誘発	ゆうはつ		1	0	inducing; causing; triggering; giving rise to
+誘惑	ゆうわく		6	0	temptation; allurement; lure; enticement
+誘惑物	ゆうわくもの		0	0	lure
+余;餘	よ		0	0	other; another; remaining; leftover|over; more than|I; me
+余地;餘地	よち		7	0	place; room; margin; scope
+了解;諒解;領解;領会	りょうかい		7	0	comprehension; consent; understanding; agreement|OK; roger (on two-way radio)
+領域	りょういき		7	0	area; domain; territory; field
+領事	りょうじ		4	0	consul
+領事館	りょうじかん		6	0	consulate
+領収	りょうしゅう		6	0	receipt (of money); receiving
+領収書	りょうしゅうしょ		6	0	simplified receipt with a blank line to be filled out with the customer's name (used specifically for claiming expenses); hand-written receipt
+領収証	りょうしゅうしょう		0	0	simplified receipt with a blank line to be filled out with the customer's name (used specifically for claiming expenses); hand-written receipt
+領地	りょうち		1	0	territory; dominion; grounds (e.g. school)
+領土	りょうど		7	0	dominion; territory; possession
+領布	りょうふ		0	0	area distribution
+領有	りょうゆう		5	0	possession (esp. of a territory)
+厘;釐	りん=厘;り		5	0	one-hundredth; 0.3 mm (one-hundredth of a sun); 0.1 percent (one-hundredth of a wari); 0.0375 grams (one-hundredth of a monme)|rin (monetary unit; 0.001 yen)
+厘毛	りんもう		0	0	farthing; trifle
+侘びる;佗びる	わびる	1	0	0	to be worried; to be grieved; to pine for
+倡佯;倘佯;徜徉	しょうよう		0	0	wandering
+喘ぐ	あえぐ	5	0	0	to gasp; to pant; to breathe hard|to suffer; to struggle
+喘息;ぜん息	ぜんそく		4	0	asthma
+嘯く;嘘ぶく	うそぶく	5	0	1	to boast; to brag|to recite (a song or poem to oneself)|to bark; to roar; to howl
+攘夷	じょうい		1	0	expel the barbarians; expulsion of the foreigners; late Edo period (19th century) revolutionary slogan
+毟る;挘る	むしる	5	0	0	to pluck; to pick; to tear
+窘める;嗜める	たしなめる	1	0	1	to chide; to rebuke; to reprove
+茘枝	れいし;レイシ		0	0	litchi (Nephelium litchi); lychee; lichee; litchi nut|bitter melon (Momordica charantia); bitter gourd|Thais bronni (species of muricid gastropod)
+隘路;あい路	あいろ		0	0	defile; narrow path|bottleneck; impasse
+馘首	かくしゅ		0	0	dismissal; discharge|beheading; decapitation
+剥ぐ;剝ぐ;折ぐ	はぐ=剥ぐ;へぐ	5	5	0	to tear off; to peel off; to rip off; to strip off|to strip of (clothes, rank, etc.); to deprive of; to divest of
+八;８;捌	はち;や		7	0	eight
+八つ;８つ	やっつ;やつ		5	0	eight|eight years of age|two o'clock (old time system)
+余り;餘り	あまり;あんまり		6	1	remainder; remnant; rest; balance|(not) very; (not) much|too much; excessively; overly|extreme; great; severe; tremendous|more than; over
+儘;侭	まま;まんま;ママ		5	1	as it is; as one likes; because; as|condition; state|sic; sic erat scriptum; the quoted matter has been transcribed exactly as found in the source text
+襟;衿;領	えり		6	0	collar; lapel; neckband; neck|nape of the neck; scruff of the neck
+丘;岡;壟;陸符	おか		7	0	hill; height; knoll; rising ground|bonus points awarded to the winner at the end of a game
+岡辺;丘辺	おかべ		0	0	vicinity of a hill
+折々;折折	おりおり		4	0	occasionally; now and then; from time to time
+折り紙;折紙	おりがみ		6	0	origami; art of paper folding|hallmark; certificate of authenticity
+折り込み;折込み;折込	おりこみ;オリコミ		1	0	insert (in a magazine, newspaper, etc.); foldout; insertion
+折り曲げる;折曲げる	おりまげる	1	1	0	to bend; to turn up; to turn down; to double
+折り目;折目	おりめ		1	0	fold; crease; pleat|manners; courtesy; responsible behavior (behaviour)
+折れ返る;折返る	おれかえる	5	0	0	to tell again and again; to repeat; to refrain; to turn up
+広報;弘報	こうほう		5	0	public relations; PR; publicity; public information|publicizing
+折角	せっかく		5	1	with trouble; at great pains|rare; valuable; precious; long-awaited|kind; generous|specially; especially; expressly
+粘々;粘粘	ねばねば;ネバネバ		5	1	sticky; gluey; gummy; glutinous|stickiness; something sticky
+徘徊;俳徊;徘回	はいかい		1	0	loitering; roaming; sauntering; wandering about
+掘り返す;掘返す;堀り返す	ほりかえす	5	1	0	to dig up; to turn up; to tear up|to rake up (e.g. old scandal); to dig over
+掘り出し物;掘出し物;堀り出し物	ほりだしもの		1	0	(lucky) find; bargain; good buy; treasure trove
+堀割;堀り割り;堀割り;掘割;掘り割り;掘割り	ほりわり		0	0	canal; waterway; ditch
+了承;諒承;領承	りょうしょう		7	0	acknowledgement; acknowledgment; understanding (e.g. "please be understanding of the mess during our renovation"); noting
+濾過器;ろ過器;瀘過器	ろかき		0	0	strainer; colander; filter
+侘び;侘;佗;佗び	わび		0	0	taste for the simple and quiet; rustic simplicity; austere refinement; wabi|enjoyment of a quiet life
+侘しい;侘びしい;佗しい	わびしい	i	0	1	miserable; wretched; lonely; dreary
+侘住い;佗住い;佗住居	わびずまい		0	0	solitary life; wretched abode
+甘味;甘み;あま味	あまみ		6	0	sweetness; sugary taste|sweets; dessert; cake
+鬘	かつら;かずら;カツラ		5	1	wig; hairpiece; toupee
+領海	りょうかい		6	0	territorial waters
+領空	りょうくう		6	0	territorial airspace
+官民	かんみん		5	0	government and people; government and private sector; public and private sector
+掘削;掘鑿	くっさく		4	0	digging out; excavation
+掘進	くっしん		0	0	tunnelling (through); excavation; drilling; boring
+折檻	せっかん		0	0	physical punishment; beating; smacking; spanking|severe scolding; chastisement; discipline
+誘引	ゆういん		1	0	enticement; inducement; attraction
+誘殺	ゆうさつ		0	0	seduction and killing
+粘土作り	ねんどづくり		0	0	made of clay
+錘形	つむがた		0	0	spindle-shaped; fusiform
+甘んじる	あまんじる	1	1	0	to content oneself with; to be resigned to (one's fate); to be contented (satisfied) with (one's lot)
+肘掛け;肘掛;ひじ掛け	ひじかけ		0	0	armrest (of a chair); elbow rest
+喘ぎ	あえぎ		0	0	gasping; puffing; wheezing|asthma
+領分	りょうぶん		1	0	territory; domain; dominion; possession
+甘心	かんしん		0	0	satisfaction
+甘えび;甘海老	あまえび;アマエビ		0	1	northern shrimp (Pandalus borealis); sweet shrimp; northern pink prawn; red shrimp
+銘文	めいぶん		1	0	inscription
+銘菓;名菓	めいか		0	0	excellent sweet; confection of an established name
+銘打つ	めいうつ	5	1	0	to engrave an inscription; to call (designate) itself; to mark; to label
+粘い	ねばい	i	0	0	sticky
+粘っこい	ねばっこい	i	1	0	sticky; stiff; tenacious; persistent
+粘つく;粘付く	ねばつく	5	0	0	to be sticky; to be stringy; to be glutinous
+粘板岩	ねんばんがん		0	0	clay rock; slate
+折れ合う;おれ合う	おれあう	5	0	0	to get along with; to compromise; to make concessions; to come to an agreement
+領内	りょうない		5	0	(within a) territory; domains
+領袖	りょうしゅう		4	0	leader; chief; boss
+鞘当て	さやあて		0	0	rivalry for the heart of a woman|quarrel over something trivial
+官位	かんい		0	0	office and rank; an official rank
+８０;八十	はちじゅう;やそ		5	0	eighty; 80
+官辺	かんぺん		0	0	government or official circles; official quarters
+誘蛾灯	ゆうがとう		0	0	light trap (for killing insects)
+粘液分泌腺	ねんえきぶんぴつせん;ねんえきぶんぴせん		0	0	mucus gland
+掘りごたつ;掘り炬燵;掘り火燵;掘炬燵;掘火燵	ほりごたつ		0	0	sunken kotatsu; low table over a hole in the floor (may have a heat source underneath and a hanging quilt to retain warmth)
+官公吏	かんこうり		0	0	officialdom
+官印	かんいん		0	0	official seal
+官立	かんりつ		0	0	national; governmental
+官有	かんゆう		0	0	government-owned; state-owned
+官名	かんめい		0	0	official position or title
+官学	かんがく		0	0	government school
+官金	かんきん		0	0	government funds
+官制	かんせい		0	0	government-regulated organization or facility, etc. (organisation)
+官版	かんぱん		0	0	government publication
+官府	かんぷ		0	0	government (office)
+官紀	かんき		0	0	rules which officials must follow
+官軍	かんぐん		1	0	government forces; loyalist army
+官能主義	かんのうしゅぎ		0	0	sensualism
+官能主義者	かんのうしゅぎしゃ		0	0	sensualist
+官途	かんと		0	0	government service; becoming an official
+官設	かんせつ		0	0	governmentally or nationally established or run
+官尊民卑	かんそんみんぴ		0	0	putting the officials and bureaucrats above the people; treating the governors as more important than the governed; statism
+官営	かんえい		0	0	government management
+官給	かんきゅう		0	0	government supply; government issue
+官給品	かんきゅうひん		0	0	government-issued goods
+官等	かんとう		0	0	official rank
+官費留学	かんぴりゅうがく		0	0	studying abroad at government expense
+官費留学生	かんぴりゅうがくせい		0	0	student studying abroad at government expense
+官業	かんぎょう		1	0	government-run enterprise
+官僚主義者	かんりょうしゅぎしゃ		0	0	bureaucrat
+官僚政治	かんりょうせいじ		0	0	bureaucratic government
+官需	かんじゅ		0	0	official demand
+官権	かんけん		1	0	governmental authority
+官選	かんせん		0	0	government-appointed
+鐘声	しょうせい		0	0	sound of a bell
+鐘撞	かねつき		0	0	ringing of a bell; bell ringer
+鐘撞堂	かねつきどう		0	0	belfry; bell tower
+誘い込む	さそいこむ	5	0	0	to entice; to tempt; to invite someone to join in
+誘拐罪	ゆうかいざい		0	0	(the crime of) kidnapping (kidnaping)
+誘導体	ゆうどうたい		0	0	derivative
+誘導弾	ゆうどうだん		0	0	guided missile
+誘導尋問	ゆうどうじんもん		0	0	leading question
+誘導電流	ゆうどうでんりゅう		0	0	induced current
+肘枕	ひじまくら		0	0	using one's elbows as a pillow
+肘鉄砲	ひじでっぽう;ひじてっぽう		0	0	elbowing (someone)|rejection; rebuff
+くも膜;蜘蛛膜	くもまく		0	0	the arachnoid (membrane)
+くも膜下出血;クモ膜下出血;蜘蛛膜下出血	くもまくかしゅっけつ=くも膜下出血,蜘蛛膜下出血;クモまくかしゅっけつ=クモ膜下出血		0	0	subarachnoid hemorrhage; subarachnoid haemorrhage
+鞘取り;さや取り	さやとり		0	0	arbitrage; long-short trade; pairs trade; spread trade|brokerage; brokering
+銘刀	めいとう		0	0	sword inscribed with the name of the swordsmith
+銘仙	めいせん		0	0	meisen silk
+銘酒屋	めいしゅや		0	0	seller of high-quality sake; (Meiji or Taisho era) brothel
+銘々皿;銘銘皿	めいめいざら		0	0	small plates for individual helpings of food
+領水	りょうすい		0	0	territorial waters
+領主	りょうしゅ		1	0	feudal lord
+領国	りょうごく		0	0	territory; fiefdom; feudal domain
+から傘;唐傘;傘	からかさ		0	0	paper umbrella; bamboo-and-paper umbrella parasol
+掘り井戸;掘井戸	ほりいど		0	0	a well
+掘り抜き井戸;掘抜き井戸;掘抜井戸	ほりぬきいど		0	0	artesian well; tapped well
+掘削機	くっさくき		0	0	excavator
+折り入って	おりいって		0	0	earnestly
+折れ口	おれくち		0	0	break; split
+折り尺	おりじゃく		0	0	folding ruler
+折戸;折り戸	おりど		0	0	folding door
+折本;折り本	おりほん		0	0	folding book; folded sections of a book
+折り句;折句	おりく		0	0	acrostic poetry; acrostic
+折り目正しい;折目正しい	おりめただしい	i	0	0	well-mannered; courteous
+折り返し点	おりかえしてん		1	0	turning point; turnaround point (e.g. in a race); turning back point
+折り返し運転	おりかえしうんてん		1	0	shuttling back and forth; shuttle service
+折衷主義	せっちゅうしゅぎ		0	0	eclecticism
+折れ釘	おれくぎ		0	0	bent nail; crooked nail|'L' hook (nail or screw); square bend screw hook
+折り紙付き;折り紙つき;折り紙付	おりがみつき		0	0	guaranteed; authentic; certified
+折り詰め	おりづめ		0	0	food packed in a wooden box
+折り鞄	おりかばん		0	0	briefcase; portfolio
+折り敷き	おりしき		0	0	kneeling
+折線	せっせん		0	0	broken line
+折り箱;折箱	おりばこ		0	0	box made of thin wood or cardboard
+折り襟	おりえり		0	0	turned-down collar; lapel
+折り鶴;折鶴	おりづる		0	0	folded paper crane
+甘干し	あまぼし		0	0	persimmon cured in the sun
+甘皮	あまかわ		0	0	epidermis; cuticle; scarfskin|endocarp
+甘えん坊;甘えんぼう;あまえん坊	あまえんぼう		1	0	wheedling child; spoiled child (spoilt); pampered child; child who always demands attention
+甘辛い	あまからい	i	0	0	salty-sweet
+甘苦	かんく		0	0	sweetness and bitterness; joys and sorrows
+甘食	あましょく		0	0	sweet bun
+甘茶	あまちゃ		0	0	Hydrangea macrophylla var. thunbergii (variety of bigleaf hydrangea)|sweet hydrangea leaf; hydrangea tea
+甘茶蔓	あまちゃづる;アマチャヅル		0	1	jiaogulan (species of herbaceous vine; Gynostemma pentaphyllum)
+甘海苔	あまのり		0	0	laver
+甘納豆	あまなっとう		0	0	sugared red beans
+甘酸っぱい;甘ずっぱい	あまずっぱい	i	0	0	sweet and sour; bittersweet
+甘塩	あまじお		0	0	slightly salted
+甘酸	かんさん		0	0	sweetness and bitterness; joys and sorrows
+甘鯛;甘ダイ	あまだい=甘鯛;あまダイ=甘ダイ;アマダイ		0	1	tilefish (Branchiostegus spp.); blanquillo; horse-head fish
+甘藻	あまも;アマモ		0	1	eelgrass (Zostera marina)
+甘露煮	かんろに		0	0	candied (chestnuts)|sweetened boiled fish
+記号論	きごうろん		0	0	semiotics
+記名投票	きめいとうひょう		0	0	signed ballot
+記名株	きめいかぶ		0	0	registered stock
+記事文	きじぶん		0	0	descriptive composition
+記念物	きねんぶつ		0	0	souvenir; memento
+記念品	きねんひん		0	0	souvenir; memento
+記念祭	きねんさい		0	0	anniversary; commemoration
+記者席	きしゃせき		0	0	press gallery; press box
+記述文法	きじゅつぶんぽう		0	0	descriptive grammar
+記紀	きき		0	0	the Kojiki and Nihon-shoki
+記憶力	きおくりょく		0	0	memory; ability to remember
+記憶素子	きおくそし		0	0	(computer) storage cell; storage element
+記憶障害	きおくしょうがい		0	0	defect of memory
+記録文学	きろくぶんがく		0	0	reportage; documentary
+記録的	きろくてき		4	0	record(-setting)
+記録係	きろくがかり		0	0	record keeper; recorder; archivist
+粘り腰	ねばりごし		0	0	strong pelvis or hips
+粘液質	ねんえきしつ		0	0	phlegmatic temperament
+粘着剤	ねんちゃくざい		0	0	adhesive; agglutinant; pressure sensitive adhesive
+攘夷論	じょういろん		0	0	(late Edo-period) principle of excluding foreigners
+嘘泣き;ウソ泣き;うそ泣き	うそなき=嘘泣き,うそ泣き;ウソなき=ウソ泣き		0	0	faking crying; crocodile tears
+嘘発見器;ウソ発見器;うそ発見器	うそはっけんき=嘘発見器,うそ発見器;ウソはっけんき=ウソ発見器		0	0	lie detector
+折れ込む;おれ込む	おれこむ	5	0	0	to be folded under or inside
+折よく;折りよく;折良く;折り好く;折好く	おりよく		0	0	fortunately; luckily
+折り悪く	おりわるく		0	0	unfortunately
+折悪しく;折り悪しく	おりあしく		0	0	unfortunately; at a bad time; at an unfortunate moment
+粘りつく;粘り着く;粘り付く	ねばりつく	5	0	0	to adhere to; to stick to; to cling to
+折り節;折節	おりふし		0	0	occasionally; at times; the season; from time to time
+領民	りょうみん		0	0	population of a fief
+折伏	しゃくぶく;じゃくぶく		0	0	preaching down; breaking down somebody's false beliefs through confrontation (in order to convert them to the right faith)
+誘爆	ゆうばく		1	0	induced explosion; secondary explosion
+甘い汁を吸う	あまいしるをすう	5	0	0	to be onto a good thing; to make money without working; to line one's pockets
+甘やかして育てる	あまやかしてそだてる	1	0	0	to bring up indulgently; to coddle
+折に触れて;折にふれて;折りに触れて;折りにふれて	おりにふれて		1	0	at every opportunity; whenever possible; whenever the occasion arises; from time to time
+鐘の音	かねのね		0	0	chimes; toll of a bell
+鐘を突く	かねをつく	5	0	0	to strike a bell
+甘蔗	かんしょ;かんしゃ		0	0	sugar cane
+官女	かんじょ		0	0	court lady
+官と民の協力	かんとみんのきょうりょく		0	0	cooperation between the private and public sectors
+官に就く	かんにつく	5	0	0	to enter the government service
+甘夢	かんむ		0	0	sweet (pleasant) dreams
+官窯	かんよう		0	0	governmental porcelain furnace
+記号で表す	きごうであらわす	5	0	0	to represent by signs
+記録に載せる	きろくにのせる	1	0	0	to put on record
+記録を破る	きろくをやぶる	5	0	0	to break the record; to break a record
+弘誓	ぐぜい		0	0	Buddha's great vows
+弘法	ぐほう		0	0	spreading Buddhist teachings
+弘仁格	こうにんきゃく		0	0	Ordinance of the Konin Era
+傘伐林	さんばつりん		0	0	shelterwood forest
+娘子軍	じょうしぐん;ろうしぐん		0	0	female-led army; all-female regiment|female group
+喘息が起こる	ぜんそくがおこる	5	0	0	to have an attack of asthma
+粘着性	ねんちゃくせい		0	0	adhesion; stickiness; viscosity
+銘板;銘盤	めいばん		0	0	nameplate; plaque
+銘を刻む	めいをきざむ	5	0	0	to engrave an inscription
+誘電子	ゆうでんし		0	0	(electrical) inductor
+誘惑に負ける	ゆうわくにまける	1	0	0	to yield to temptation; to succumb
+侘と寂	わびとさび		0	0	taste for the simple and quiet; wabi and sabi
+記念写真	きねんしゃしん		0	0	commemorative photograph; souvenir photograph
+記述的妥当性	きじゅつてきだとうせい		0	0	descriptive adequacy
+記号トークン	きごうトークン		0	0	sign token
+官製葉書	かんせいはがき		0	0	official (government) postcard; postal card
+記憶喪失	きおくそうしつ		0	0	loss of memory; amnesia
+記載事項	きさいじこう		0	0	items mentioned; contents (of a record); recorded items; entries
+記念樹	きねんじゅ		0	0	memorial tree
+記念出版	きねんしゅっぱん		0	0	commemorative publication
+記念論文集	きねんろんぶんしゅう		0	0	collection of essays contributed in celebration of something; festschrift
+蜘蛛の巣;クモの巣;くもの巣	くものす=蜘蛛の巣,くもの巣;クモのす=クモの巣		0	0	spiderweb; spider web; spider's web; cobweb
+誘拐事件	ゆうかいじけん		0	0	kidnapping; kidnaping
+誘導電動機	ゆうどうでんどうき		0	0	induction motor
+領海線	りょうかいせん		0	0	territorial limits
+領土保全	りょうどほぜん		0	0	maintenance of territorial integrity
+甘夏柑	あまなつかん		0	0	sweet (variety of) Watson pomelo
+甘夏	あまなつ;アマナツ		0	0	amanatsu (Citrus natsudaidai); sweet form of Chinese citron
+旨煮;甘煮	うまに;あまに=甘煮		0	0	fish, meat, and vegetables stewed in a thick, sweet sauce of soy sauce, sugar and mirin
+閘門	こうもん		0	0	lock gate
+甘柿	あまがき		0	0	sweet persimmon
+獏;貘	ばく;バク		0	1	tapir (Tapirus spp.)|mo; mythological Chinese chimera similar to a tapir, said to devour bad dreams
+官員	かんいん		0	0	government official
+官営企業	かんえいきぎょう		0	0	government enterprise
+官治	かんち		0	0	direct administration by the government
+官署	かんしょ		0	0	government office
+官撰	かんせん		0	0	government compilation
+官展	かんてん		0	0	exhibition sponsored by the government
+官能基	かんのうき		0	0	functional group
+官能検査	かんのうけんさ		0	0	sensory evaluation
+官武	かんぶ		0	0	civilian and military man
+官僚制	かんりょうせい		0	0	bureaucracy
+甘菜	かんさい		0	0	sugar beet
+甘辛	あまから		1	0	sweetness and saltiness; salted and sweetened taste
+官	かん		0	0	government service; the bureaucracy
+嘘つけ;嘘付け;嘘吐け;ウソ付け;うそ付け	うそつけ=嘘つけ,嘘付け,嘘吐け,うそ付け;ウソつけ=ウソ付け		0	0	you're lying; yeah, right; liar; fibber
+領空侵犯	りょうくうしんぱん		0	0	airspace incursion; airspace violation
+おびき寄せる;誘き寄せる	おびきよせる	1	0	0	to lure someone; to entice someone
+甘いもの好き;甘い物好き	あまいものずき		0	0	sweet tooth; love of sweet things
+粘り抜く	ねばりぬく	5	0	0	to stick it out; to see it to the end
+甘いもの;甘い物	あまいもの		0	0	sweets; sweet food
+蜘蛛の子を散らす	くものこをちらす	5	0	0	to scatter in all directions (like baby spiders)
+粘液便	ねんえきべん		0	0	mucous feces; mucous stool
+甘っちょろい	あまっちょろい	i	0	0	overly optimistic; easygoing; irresponsible; naive
+嘘っこ	うそっこ		0	0	(doing something) for fun; not for keeps
+旨くやる;巧くやる;甘くやる	うまくやる	5	0	1	to manage something successfully; to be successful
+領する	りょうする	s	0	0	to own; to receive; to understand
+８００;八百;８百;八〇〇	はっぴゃく;やお		0	0	800; eight hundred|multitude; large number
+甘辛両党;甘辛両刀	あまからりょうとう		0	0	taste for both wines and sweets; having a liking for both alcoholic beverages and sweet things
+官紀紊乱	かんきびんらん		0	0	laxity in official discipline; civil service corruption
+官能小説	かんのうしょうせつ		0	0	erotic novel; amorous novel; pornographic novel
+官民格差	かんみんかくさ		0	0	disparity (of income, pensions, etc.) between public and private employees
+官僚主導	かんりょうしゅどう		0	0	initiative taken by bureaucrats in the drafting of government policies and bills (rather than by politicians)
+誘致合戦	ゆうちかっせん		0	0	rivalry over winning the right to host an event; competition to lure (attract, invite) (institutions, manufacturing facilities, foreign tourists, etc.) to a locality
+甘藍	かんらん		0	0	cabbage
+折しも;折りしも	おりしも		0	0	at that (very) moment; just then
+娘役	むすめやく		0	0	female part or role (drama, kabuki, etc.)
+折り方;折方	おりかた;おりがた		0	0	origami instructions
+おびき入れる;誘き入れる	おびきいれる	1	0	0	to lure; to entice
+折れ線グラフ	おれせんグラフ		0	0	line graph
+嘘も方便;うそも方便	うそもほうべん		0	0	the end justifies the means; circumstances may justify a lie
+領	りょう		0	0	territory (of country, feudal domain, etc.)
+記念誌	きねんし		0	0	commemorative publication
+鞘を払う	さやをはらう	5	0	0	to draw a sword
+甘汞	かんこう		0	0	calomel (mercury chloride)
+弘仁	こうにん		0	0	Kōnin era (810.9.19-824.1.5)
+弘長	こうちょう		0	0	Kōchō era (1261.2.20-1264.2.28)
+弘安	こうあん		0	0	Kōan era (1278.2.29-1288.4.28)
+弘和	こうわ		0	0	Kōwa era (of the Southern Court) (1381.2.10-1384.4.28)
+弘治	こうじ		0	0	Kōji era (1555.10.23-1558.2.28)
+弘化	こうか		0	0	Kōka era (1844.12.2-1848.2.28)
+弘法にも筆の誤り	こうぼうにもふでのあやまり		0	0	Homer sometimes nods; even Kōbō Daishi's handwriting contains mistakes
+記者室	きしゃしつ		0	0	press room; press gallery
+官寺	かんじ		0	0	state-sponsored temples, particularly those favored and protected by the shogunate during the Kamakura period
+銘	めい		0	0	inscription; epitaph|(manufacturer's) engraved signature|motto; maxim; precept
+鐘鼎文	しょうていぶん		0	0	bronze-vessel and bell inscriptions
+折り紙を付ける;折紙を付ける	おりがみをつける	1	0	0	to guarantee (someone's ability or the quality of their work); to vouch for; to endorse
+記録面	きろくめん		0	0	recording surface (e.g. of CD, tape, etc.)
+掘っ立て小屋;掘っ建て小屋;掘建て小屋;掘立小屋	ほったてごや		0	0	hut; shanty; hovel; shack|house built directly into the ground with no supporting stones
+記する	きする	s	0	0	to write down; to note|to remember
+折り山	おりやま		0	0	pleat or fold peak
+折りぐけ	おりぐけ		0	0	fold and blindstitch a pleat or folded edge
+記録保管所	きろくほかんしょ		0	0	archive
+甘ロリ	あまロリ		0	0	sweet Lolita (fashion style) (as opposed to Gothic Lolita)
+官製談合	かんせいだんごう		0	0	collusive bidding at the initiative of government agencies
+うまい話;甘い話;旨い話;美味い話	うまいはなし		0	0	too-good-to-be-true offers (e.g. scams and frauds); too-good-to-be-true stories
+喘鳴	ぜんめい		0	0	stridor; wheezing; noisy breathing
+侘び寂び;侘寂;詫び寂び	わびさび;ワビサビ		0	1	wabi-sabi; aesthetic sense in Japanese art centered on the acceptance of transience and imperfection
+官僚機構	かんりょうきこう		0	0	bureaucratic organization; bureaucracy
+記者証	きしゃしょう		0	0	journalist identification; press pass
+８３会	はちさんかい		0	0	collectively, the 83 new LDP members of parliament elected in the Sept. 2005 general election
+折りたたみ印刷物;おりたたみ印刷物;折り畳み印刷物;折畳印刷物	おりたたみいんさつぶつ		0	0	leaflet; folded printed matter
+記者クラブ	きしゃクラブ		0	0	press club; correspondents' club
+記録会	きろくかい		0	0	track meet; athletic event for recording official times
+粘着テープ	ねんちゃくテープ		0	0	adhesive tape; sticky tape
+折鶴蘭	おりづるらん		0	0	St Bernard's lily (Chlorophytum comosum); ribbon plant; spider plant
+粘着ゴム	ねんちゃくゴム		0	0	adhesive gum; adhesive putty; blutack; blu-tack
+官庁出版物	かんちょうしゅっぱんぶつ		0	0	official publication; public documents
+甘い物は別腹	あまいものはべつばら		0	0	there's always room for dessert; there's another stomach for dessert
+蜘蛛の巣理論;くもの巣理論	くものすりろん		0	0	cobweb theorem
+記憶術	きおくじゅつ		0	0	mnemonics; art of memorizing; mnemonic device
+記憶部	きおくぶ		0	0	storage unit; memory unit
+Θ;θ	シータ;テータ		0	0	theta
+テータ関数;Θ関数	テータかんすう		0	0	theta function
+誘拐者	ゆうかいしゃ		0	0	abductor
+蔘精	じんせい		0	0	essence of ginseng
+記録をつける;記録を付ける	きろくをつける	1	0	0	to keep a record; to keep a tally
+銘醸	めいじょう		0	0	famous winery; famous brewery
+鞘長	さやなが;サヤナガ		0	1	spear squid (Loligo bleekeri)
+粘菌	ねんきん		0	0	myxomycete; slime mold
+尼鷺;甘鷺	あまさぎ;アマサギ		0	1	cattle egret (Bubulcus ibis)
+粘土鉱物	ねんどこうぶつ		0	0	clay mineral
+弘仁貞観時代	こうにんじょうがんじだい		0	0	Kōnin-Jōgan period (of Japanese art history, approx. 794-894 CE)
+粘液水腫	ねんえきすいしゅ		0	0	myxedema; myxoedema
+娘子;嬢子;娘御	じょうし=娘子,嬢子;むすめご		0	0	(grown) woman; lady|(someone else's) wife
+８０００;八千;８千;八〇〇〇	はっせん;やち=八千		0	0	8000; eight thousand|many
+八万四千;８万４千;８４０００	はちまんよんせん;はちまんしせん		0	0	many|84,000
+８０万;八十万;８０００００;八〇〇〇〇〇	はちじゅうまん		0	0	800,000; eight hundred thousand
+儘よ	ままよ		0	1	whatever; never mind; I don't care; the hell with it
+娘細胞;嬢細胞	じょうさいぼう;むすめさいぼう=娘細胞		0	0	daughter cell
+娘核;嬢核	じょうかく		0	0	daughter nucleus
+鞘味泥	さやみどろ;サヤミドロ		0	1	oedogonium (any of a genus of filamentous green algae)
+茘枝貝	れいしがい;レイシガイ		0	1	Thais bronni (species of muricid gastropod)
+蜘蛛海星;蜘蛛人手	くもひとで;クモヒトデ		0	1	brittle star (any starfish-like echinoderm of the order Ophiuroidea); brittlestar|Ophioplocus japonicus (species of brittlestar)
+肘当て;ひじ当て	ひじあて		0	0	(detachable) elbow rest; arm rest; elbow pad|elbow strike (karate)
+肘打ち	ひじうち		0	0	elbow strike (karate)
+官司	かんし		0	0	government office; public office|government official
+クモ膜下腔;蜘蛛膜下腔	クモまくかくう=クモ膜下腔;くもまくかくう=蜘蛛膜下腔		0	0	subarachnoid space
+官;司;寮;首;長	つかさ		0	0	chief; head|(Yaeyama Islands in Okinawa) person (usually a woman) whose duty it is to officiate at religions ceremonies
+折曲厳禁	おりまげげんきん		0	0	do not fold; do not bend
+甘噛み;あま噛み	あまがみ;あまかみ		0	0	play-biting
+記憶にとどめる;記憶に留める	きおくにとどめる	1	0	0	to remember; to keep in mind
+甘蔗糖	かんしょとう		0	0	cane sugar
+笠貝;傘貝	かさがい;カサガイ		0	1	limpet (esp. species Cellana mazatlandica)
+粘弾性	ねんだんせい		0	0	viscoelasticity
+嘘のよう;嘘の様;ウソの様;うその様	うそのよう=嘘のよう,嘘の様,うその様;ウソのよう=ウソの様		0	0	hard to believe; fabulous; unbelievable; incredible
+誘眠剤	ゆうみんざい		0	0	hypnotic drug
+弘通	ぐずう;ぐつう		0	0	spread (of Buddhist teachings)
+８進数;八進数	はちしんすう		0	0	octal; base 8
+記憶イメージ	きおくイメージ		0	0	storage image; core image
+記憶セル	きおくセル		0	0	storage cell; storage element
+記憶管理	きおくかんり		0	0	memory management
+記憶機構	きおくきこう		0	0	storage (device)
+記憶場所	きおくばしょ		0	0	location
+記憶装置の保護	きおくそうちのほご		0	0	storage protection
+記憶装置の保護キー	きおくそうちのほごキー		0	0	storage protection key
+記憶装置表示	きおくそうちひょうじ		0	0	memory indication; storage indication
+記憶単位	きおくたんい		0	0	storage unit
+記憶番地	きおくばんち		0	0	storage location
+記憶保護	きおくほご		0	0	storage protection
+記憶列	きおくれつ		0	0	storage sequence
+記憶列結合	きおくれつけつごう		0	0	storage association
+記号アドレス	きごうアドレス		0	0	symbolic address
+記号型言語	きごうかたげんご		0	0	symbolic language
+記号文字	きごうもじ		0	0	symbolic-character
+記号列	きごうれつ		0	0	symbol string
+記者発表	きしゃはっぴょう		0	0	press release; announcement
+記述項	きじゅつこう		0	0	entry (COBOL)
+記述子要素	きじゅつしようそ		0	0	descriptor elements
+記述的マーク	きじゅつてきマーク		0	0	descriptive markup
+記述名	きじゅつめい		0	0	descriptive name
+記法識別子	きほうしきべつし		0	0	notation identifier
+記法宣言	きほうせんげん		0	0	notation declaration
+記法属性	きほうぞくせい		0	0	notation attribute
+記法名	きほうめい		0	0	notation name
+記録開始	きろくかいし		0	0	record start
+記録境界文字	きろくきょうかいもじ		0	0	record boundary character
+記録再生	きろくさいせい		0	0	record and playback
+記録終了	きろくしゅうりょう		0	0	record end
+記録情報	きろくじょうほう		0	0	recorded information
+記録媒体	きろくばいたい		0	0	recording medium; storage medium
+記録変調方式	きろくへんちょうほうしき		0	0	RZ; Return-to-Zero
+記録密度	きろくみつど		0	0	bit density; recording density; packing density
+折りたたみ連続紙	おりたたみれんぞくし		0	0	fanfold paper; zig-zag fold paper; z-fold paper
+折り返しポイント	おりかえしポイント		0	0	loopback point
+折り返し試験	おりかえししけん		0	0	loop back test
+折れ線	おれせん		0	0	polyline|broken line; zigzag; polygonal line
+折れ線束表	おれせんたばひょう		0	0	polyline bundle table
+折返しテスト	おりかえしテスト		0	0	loopback test
+折返し試験	おりかえししけん		0	0	loopback test
+誘電性プラスチック	ゆうでんせいプラスチック		0	0	conductive plastic
+領域確保	りょういきかくほ		0	0	partitioning
+領域型出力基本要素	りょういきがたしゅつりょくきほんようそ		0	0	area primitive
+領域集合	りょういきしゅうごう		0	0	fill area set
+領域束表	りょういきたばひょう		0	0	fill area bundle table
+領域定義属性	りょういきていぎぞくせい		0	0	domain defined attributes
+領域塗りつぶし	りょういきぬりつぶし		0	0	area filling
+喘ぎ声;あえぎ声	あえぎごえ		0	0	panting; gasping; heavy breathing
+喘ぎ喘ぎ	あえぎあえぎ		0	1	gasping; breathing heavily
+誘導子	ゆうどうし		0	0	inductor (electronics)
+領有権	りょうゆうけん		0	0	territorial right; dominion
+領有権問題	りょうゆうけんもんだい		0	0	territorial dispute
+記者会見場	きしゃかいけんじょう		0	0	location of a press conference; press conference room
+誘導灯	ゆうどうとう		0	0	emergency exit light; guide light
+儘に;随に	ままに		0	1	as (e.g. "do as one is told", "as we age we gain wisdom"); wherever (e.g. "wherever my fancy took me")
+記号性	きごうせい		0	0	symbol characteristic; nature of a symbol
+嘘から出たまこと;嘘から出た実;嘘から出た誠;うそから出たまこと;嘘から出た真;ウソから出たマコト	うそからでたまこと;ウソからでたマコト=ウソから出たマコト		0	0	something intended as a lie or joke which (by chance) ends up being true; lie turned truth
+嘘つきは泥棒の始まり;嘘吐きは泥棒の始まり;うそつきは泥棒の始まり;嘘つきは泥棒のはじまり	うそつきはどろぼうのはじまり		0	0	show me a liar, and I will show you a thief
+記憶をたどる;記憶を辿る	きおくをたどる	5	0	0	to reach back into one's memory; to search one's mind; to recall
+銘じる	めいじる	1	0	0	to stamp; to engrave; to inscribe
+銘ずる	めいずる	1	0	0	to stamp; to engrave; to inscribe
+銘する	めいする	s	0	0	to stamp; to engrave; to inscribe
+馘す	かくす	5	0	0	to fire
+甘葛	あまずら		0	0	jiaogulan (species of herbaceous vine; Gynostemma pentaphyllum)
+掘採	くっさい		0	0	mining
+錘	すい		0	0	counter for spindles|weight (for scales)
+錘;沈子;墜子	いわ;ちんし=沈子		0	0	weight (of a fishing net)
+蜘蛛の子	くものこ		0	0	baby spider
+誘電泳動	ゆうでんえいどう		0	0	dielectrophoresis
+領海侵犯	りょうかいしんぱん		0	0	intrusion into territorial waters; violation of territorial waters
+領土侵犯	りょうどしんぱん		0	0	violation of territorial sovereignty; intrusion into territory
+記号解析	きごうかいせき		0	0	symbolic analysis
+粘液腺	ねんえきせん		0	0	mucous gland
+粘膜下層	ねんまくかそう		0	0	submucosa
+甘菜	あまな;アマナ		0	1	Tulipa edulis (species of tulip with an edible bulb)
+記述言語学	きじゅつげんごがく		0	0	descriptive linguistics
+折板;へぎ板;剥板;折ぎ板;剝板	へぎいた		0	0	splint; shingle
+蜘蛛猿	くもざる;クモザル		0	1	spider monkey
+蜘蛛の巣黴	くものすかび;クモノスカビ		0	1	Rhizopus (saprobic fungus)
+記号学	きごうがく		0	0	semiotics; semiology
+記号素	きごうそ		0	0	moneme
+掘り進む	ほりすすむ	5	0	0	to burrow through; to dig through
+肘頭滑液包炎	ちゅうとうかつえきほうえん		0	0	olecranon bursitis
+肘頭滑液嚢炎	ちゅうとうかつえきのうえん		0	0	olecranoid bursitis; miner's elbow
+領得	りょうとく		0	0	understanding|theft
+誘導化石	ゆうどうかせき		0	0	derived fossil
+誘導路	ゆうどうろ		0	0	taxiway
+誘導加熱	ゆうどうかねつ		0	0	induction heating
+誘導コイル	ゆうどうコイル		0	0	induction coil
+誘電加熱	ゆうでんかねつ		0	0	dielectric heating
+領略	りょうりゃく		0	0	understanding; comprehending
+官能性	かんのうせい		0	0	functionality
+掘っ立て;掘っ建て;掘立て;掘建て	ほったて		0	0	erection of a pillar by sinking it directly into the ground
+掘っ立て柱;掘っ建て柱	ほったてばしら		0	0	pillar sunk into the ground
+官官接待;官々接待	かんかんせったい		0	0	bureaucrats entertaining bureaucrats using public funds
+粘土層	ねんどそう		0	0	layer of clay; clay stratum
+領土回復主義	りょうどかいふくしゅぎ		0	0	irredentism
+領土回復主義者	りょうどかいふくしゅぎしゃ		0	0	irredentist
+八箇年;八カ年;八ヵ年;八ヶ年;八か年;八ケ年;８箇年;８カ年;８ヵ年;８ヶ年;８か年;８ケ年	はちかねん		0	0	octennial; recurring every eight years
+折罫	おりけい		0	0	crease; creasing; crease line
+記録欠缺の主張	きろくけんけつのしゅちょう		0	0	alleging diminution
+官庫	かんこ		0	0	national treasury|warehouse owned by the government
+記号学者	きごうがくしゃ		0	0	symbolist
+記号論学者	きごうろんがくしゃ		0	0	symbolist
+甘味所;甘味処	かんみどころ;あまみどころ		0	0	cafe featuring Japanese-style sweets
+粘度計	ねんどけい		0	0	viscometer
+粘性率	ねんせいりつ		0	0	viscosity (coefficient); dynamic viscosity (coefficient)
+甘鱪;甘鱰	アマシイラ;あましいら		0	0	luvar (Luvarus imperialis, species of perciform fish closely related to the surgeonfish)
+娘分	むすめぶん		0	0	treating somebody as one's own daughter; someone who is treated as a daughter
+喘音;ぜん音	ぜんおん		0	0	stridor|stridulous
+首切る;首斬る;馘る;剄る	くびきる	5	0	0	to behead; to decapitate|to fire; to dismiss
+鞘尻	さやじり		0	0	tip of a scabbard
+甘ったれる	あまったれる	1	0	0	to behave like a spoiled child; to behave like a spoilt child; to fawn on|to depend and presume upon another's benevolence
+官船	かんせん		0	0	government-owned ship
+甘夏蜜柑	あまなつみかん		0	0	sweet form of Watson pomelo (Citrus natsudaidai f. kawanonatsudaidai)
+銘々盆;銘銘盆	めいめいぼん		0	0	type of tray to serve sweets individually
+誘導ミサイル	ゆうどうミサイル		0	0	guided missile; GM
+甘い言葉	あまいことば		0	0	alluring words; endearing words; sugared words; sweet words
+弘法筆を選ばず;弘法筆を択ばず	こうぼうふでをえらばず		0	0	a good workman does not blame his tools
+甘んずる	あまんずる	1	0	0	to content oneself with; to be resigned to (one's fate); to be contented (satisfied) with (one's lot)
+粘土団子	ねんどだんご		0	0	seed ball ("natural farming" technique)
+ほぞ穴;枘穴	ほぞあな		0	0	mortice; mortise
+枘	ほぞ		0	1	tenon; cog; dovetail; pivot
+嘘偽り;ウソ偽り;嘘いつわり	うそいつわり=嘘偽り,嘘いつわり;ウソいつわり=ウソ偽り		0	0	great lie; falsehood
+弘徽殿	こきでん;こうきでん		0	0	ladies' pavilion (of the inner Heian Palace)
+官衙	かんが		0	0	government office; government agency
+官廨	かんかい		0	0	government office; government agency
+甘やか	あまやか		0	0	sweet (voice, fragrance, etc.)
+鐘状火山	しょうじょうかざん		0	0	lava dome
+官房学	かんぼうがく		0	0	cameralism
+粘膜癌	ねんまくがん		0	0	mucosal cancer; mucosal carcinoma
+記録破り	きろくやぶり		0	0	record-breaking
+甘い顔をする	あまいかおをする	s	0	0	to go easy on somebody; to be easygoing; to be lenient
+クモ恐怖症;蜘蛛恐怖症	クモきょうふしょう=クモ恐怖症;くもきょうふしょう=蜘蛛恐怖症		0	0	arachnophobia
+官宅	かんたく		0	0	official residence (for public servants)
+クモ形類;蜘蛛形類	クモがたるい=クモ形類;くもがたるい=蜘蛛形類		0	0	arachnids
+記憶保持	きおくほじ		0	0	memory retention
+折り返し地点	おりかえしちてん		0	0	turning point; turnaround point (e.g. in a race); turning back point
+クモ類;蜘蛛類	クモるい=クモ類;くもるい=蜘蛛類		0	0	arachnids|araneids
+錘鰤	つむぶり;ツムブリ		0	1	rainbow runner (Elagatis bipinnulata); rainbow yellowtail; Spanish jack; Hawaiian salmon
+記念講演	きねんこうえん		0	0	memorial lecture; commemorative speech
+記念大会	きねんたいかい		0	0	commemoration meeting
+折り線	おりせん		0	0	line to fold along (e.g. origami, packaging); bend line
+記述的科学	きじゅつてきかがく		0	0	descriptive science
+記述的	きじゅつてき		0	0	descriptive
+誘発電位	ゆうはつでんい		0	0	evoked potential
+誘惑的	ゆうわくてき		0	0	alluring; enticing; tempting; seductive
+誘導性	ゆうどうせい		0	0	inductive; inducible
+記憶錯誤	きおくさくご		0	0	paramnesia
+記憶増進	きおくぞうしん		0	0	hypermnesia
+記念スタンプ	きねんスタンプ		0	0	commemorative stamp; cachet
+記号化	きごうか		0	0	symbolization; coding; encoding
+記述問題	きじゅつもんだい		0	0	essay question
+領置	りょうち		0	0	retention; keeping in custody (e.g. of a court)
+折丁;折り丁	おりちょう		0	0	quire (bookbinding); gathering; section; signature
+掘足綱	くっそくこう		0	0	Scaphopoda (class of molluscs comprising the tooth shells)
+記念メダル	きねんメダル		0	0	commemorative medal
+官禄	かんろく		0	0	official government rank and salary|government stipend
+肘関節	ちゅうかんせつ		0	0	elbow joint
+傘張り;傘貼り;傘はり	かさはり		0	0	making paper umbrellas; overlaying an umbrella framework|paper umbrella maker
+誘導抗力	ゆうどうこうりょく		0	0	induced drag
+丘葦鴨	おかよしがも;オカヨシガモ		0	1	gadwall (Anas strepera)
+粘滑	ねんかつ		0	0	mucilaginous; demulcent
+甘じょっぱい;甘塩っぱい	あまじょっぱい	i	0	0	salty-sweet
+甘味噌;甘みそ	あまみそ		0	0	low-salt miso; sweet miso
+甘粕;甘糟	あまかす		0	0	thick amazake; thick sweet sake
+誘発性	ゆうはつせい		0	0	inducibility
+折居地鼠	おりいじねずみ;オリイジネズミ		0	1	Ryukyu shrew (Crocidura orii); Orii's shrew
+甘肌	あまはだ		0	0	endocarp
+嘘の皮	うそのかわ		0	0	total lie; big lie; complete lie
+掘り尽くす;掘りつくす;堀りつくす	ほりつくす	5	0	0	to work out (a mine); to exhaust (vein of ore)
+折りたたみ傘;折り畳み傘;折畳み傘;折たたみ傘;おりたたみ傘	おりたたみがさ		0	0	folding umbrella
+折りたたみナイフ;折り畳みナイフ	おりたたみナイフ		0	0	folding knife; clasp-knife; penknife
+官僚的	かんりょうてき		0	0	bureaucratic
+掘り崩す	ほりくずす	5	0	0	to undermine; to sap; to dig away
+名説;銘説	めいせつ		0	0	excellent idea; great suggestion; excellent opinion
+銘柄米	めいがらまい		0	0	brand-name rice
+銘旗	めいき		0	0	flag used at funerals showing the name and rank of the deceased
+鐘堂	しょうどう		0	0	belfry; bell tower
+８９３	やくざ		0	0	yakuza
+領土主権	りょうどしゅけん		0	0	territorial sovereignty
+記憶喪失症	きおくそうしつしょう		0	0	amnesia; loss of memory
+誘導多能性幹細胞	ゆうどうたのうせいかんさいぼう		0	0	induced pluripotent stem cell; iPS cell
+嘘くさい;うそ臭い;嘘臭い;ウソ臭い	うそくさい=嘘くさい,うそ臭い,嘘臭い;ウソくさい=ウソ臭い	i	0	0	contrived; false-sounding
+嘘っぽい;噓っぽい	うそっぽい;ウソっぽい	i	0	0	contrived; false-sounding
+領土問題	りょうどもんだい		0	0	territorial dispute; territorial issue
+記銘	きめい		0	0	memorization
+記憶に新しい	きおくにあたらしい	i	0	0	fresh in one's mind; fresh in one's memory
+記念受験	きねんじゅけん		0	0	taking the entrance examination for a school without regard for one's chances of passing
+娘娘	ニャンニャン		0	0	Niangniang; Chinese goddess
+かん水;梘水;鹹水;乾水;漢水	かんすい		0	0	lye water (for making Chinese noodles)
+記念撮影	きねんさつえい		0	0	taking a commemorative photo
+團平喜佐古	だんべいきさご;ダンベイキサゴ		0	1	Umbonium giganteum (species of sea snail)
+甘茶の木	あまちゃのき		0	0	Hydrangea macrophylla var. thunbergii (variety of bigleaf hydrangea)
+誘客	ゆうきゃく		0	0	drawing in customers; attracting an audience; luring customers
+官爵	かんしゃく;かんじゃく;かんざく;つかさこうぶり		0	0	government post and court rank
+嘘と坊主の頭はゆったことがない	うそとぼうずのあたまはゆったことがない		0	0	having never told a lie
+官公署	かんこうしょ		0	0	government and public offices; public agency
+掘り込む;掘りこむ;掘込む	ほりこむ	5	0	0	to dig into
+嘘寝	うそね		0	0	feigned sleep; playing possum
+甘王	あまおう		0	1	amaou; strawberry cultivar
+粘土板	ねんどばん		0	0	clay tablet; clay disc
+甘い声	あまいこえ		0	0	sweet voice; seductive voice
+粘液酸	ねんえきさん		0	0	mucic acid
+粘液腫	ねんえきしゅ		0	0	mucous tumor; myxoma
+粘液細菌	ねんえきさいきん		0	0	myxobacteria; slime bacteria
+記述統計学	きじゅつとうけいがく		0	0	descriptive statistics
+クモの糸;蜘蛛の糸;くもの糸	くものいと=蜘蛛の糸,くもの糸;クモのいと=クモの糸		0	0	spider's thread; spider silk
+銘々膳;銘銘膳	めいめいぜん		0	0	individual dining table
+肘木;肱木	ひじき		0	0	ancon; bracket; corbel piece
+官本	かんぽん		0	0	official publication; government publication|book belonging to a government office
+記念貨幣	きねんかへい		0	0	commemorative coin; memorial coin
+甘々;甘甘	あまあま		0	0	sweet; sugary
+記憶力がいい	きおくりょくがいい	i	0	0	having good memory
+蜘蛛蘭	くもらん;クモラン		0	1	Taeniophyllum glandulosum (species of orchid)
+傘鉾;笠鉾	かさぼこ		0	0	combined umbrella and halberd carried on floats in some festivals
+八進法;８進法	はっしんほう		0	0	octal numeral system; octal notation
+甘野老	あまどころ;アマドコロ		0	1	angular Solomon's seal (Polygonatum odoratum); scented Solomon's seal
+官物	かんぶつ;かんもつ		0	0	government property|taxes and other fees paid by the provinces to the government (ritsuryo system)
+官稲	かんとう		0	0	state-owned rice (ritsuryo system)
+誘惑者	ゆうわくしゃ		0	0	seducer; tempter; temptress; enticer
+官房審議官	かんぼうしんぎかん		0	0	secretariat councillor; assistant vice-minister; deputy director-general
+鐘塔	しょうとう		0	0	(Western) bell tower; campanile; belfry
+肘張る	ひじばる	5	0	0	to stick out one's elbows|to be obstinate; to be haughty
+甘言蜜語	かんげんみつご		0	0	honeyed words; flattery
+粘り勝ち	ねばりがち		0	0	hard-fought win; winning through perseverance
+官地	かんち		0	0	government land; public land
+８ナンバー	はちナンバー		0	0	licence plate beginning with 8 used by police, ambulance, etc. vehicles|special-use vehicle (e.g. police car, ambulance, sprinkler truck)
+折り込み広告;折込み広告	おりこみこうこく		0	0	advertising insert (e.g. in a newspaper); inserted flyer
+鐘銘	しょうめい		0	0	inscription on a temple bell
+記憶違い	きおくちがい		0	0	mistaken memory; trick of the memory; slip of the memory
+娘一人に婿八人	むすめひとりにむこはちにん		0	0	being besieged by suitors; to be popular; eight suitors for one daughter
+甘井先ず竭く	かんせいまずつく		0	0	the flame that burns twice as bright burns half as long; the well with sweet water will be the first to run dry
+折もあろうに;折りもあろうに	おりもあろうに		0	0	of all times (for this to happen); of all days
+誘導反応	ゆうどうはんのう		0	0	induced reaction
+甘ちちこい	あまちちこい	i	0	0	sickly-sweet; overly sweet
+銘柄牛肉	めいがらぎゅうにく		0	0	branded beef
+折れ	おれ		0	0	fold; bend; broken part
+折りたたみ自転車;折り畳み自転車;折畳み自転車	おりたたみじてんしゃ		0	0	folding bicycle; folding bike
+折りたたみ式;折り畳み式;折畳み式	おりたたみしき		0	0	foldable; collapsible
+記載漏れ	きさいもれ		0	0	omission (from a list, record, etc.)
+甘いマスク	あまいマスク		0	0	handsome face; beautiful features
+記事広告	きじこうこく		0	0	advertorial; paid article; sponsored article
+８強;八強	はちきょう;はっきょう		0	0	quarterfinal round; final eight
+弘法も筆の誤り	こうぼうもふでのあやまり		0	0	Homer sometimes nods; even Kōbō Daishi's handwriting contains mistakes
+甘粛省	かんしゅくしょう		0	0	Gansu Province (China)
+粘剤	ねり		0	0	mucilaginous material used to make washi
+粘結	ねんけつ		0	0	caking; coking
+粘結剤	ねんけつざい		0	0	binder; bond; binding agent
+粘結炭	ねんけつたん		0	0	coking coal; caking coal
+粘	ねば		0	0	stickiness; gumminess; sticky material; gummy material|clay
+甘ったれ	あまったれ		0	0	overreliance on others; excessive babyishness|spoiled person (esp. child)
+誘いに乗る	さそいにのる	5	0	0	to be lured; to be tempted; to go along with somebody's suggestion; to be talked into doing
+甘味	かんみ		0	0	sweetness; sugary taste|sweets; dessert; cake|charm; appeal|taste; flavour; flavor
+８Ｋ	はちケー		0	0	8K (resolution)
+誘導加熱器	ゆうどうかねつき		0	0	induction heater; inductive heater; IH
+８ＫＴＶ	はちケイティーブイ		0	0	8K TV; TV with approx. 8,000 horizontal pixels
+娘っ子;娘っこ	むすめっこ		0	0	girl; lass; young thing; chick
+甘え上手	あまえじょうず		0	0	being good at being spoiled; being good at using puppy-dog eyes; person who is good at getting others to spoil them
+甘唐辛子;甘とうがらし	あまとうがらし		0	0	bell pepper; sweet pepper
+記念硬貨	きねんこうか		0	0	commemorative coin
+記憶が飛ぶ	きおくがとぶ	5	0	0	to forget everything; to lose one's memory (e.g. of a period); to black out
+官兵	かんぺい		0	0	government soldier|officers and other ranks; officers and enlisted
+領導	りょうどう		0	0	leadership; guidance
+記憶にない;記憶に無い	きおくにない	i	0	0	not in one's recollection; having no recollection (of); having no memory (of)
+誘拐婚	ゆうかいこん		0	0	marriage by abduction; marriage by capture; bride kidnapping
+官民一体	かんみんいったい		0	0	unified effort of government and private sector
+官服	かんぷく		0	0	official uniform; official dress
+官製メディア	かんせいメディア		0	0	government-controlled media
+八時間労働制;８時間労働制	はちじかんろうどうせい		0	0	eight-hour working day system
+八時間制;８時間制	はちじかんせい		0	0	eight-hour day
+８０５０問題	はちじゅうごじゅうもんだい;はちまるごまるもんだい		0	0	8050 problem; social issue of reclusive people in their 50s living with parents in their 80s
+クモ貝;くも貝;蜘蛛貝	くもがい=くも貝,蜘蛛貝;クモがい=クモ貝;クモガイ		0	1	spider conch (Lambis lambis)
+八割方;８割方	はちわりがた		0	0	about 80%; almost certainly; mostly
+官戸	かんこ		0	0	low-caste servants of public ministries (in the ritsuryō system)
+領野	りょうや		0	0	area; domain; territory; field
+領主制	りょうしゅせい		0	0	manorial system; manorialism
+甘ちゃん	あまちゃん		0	0	softy; pushover; wishy-washy person
+弘前	ひろさき		0	0	Hirosaki (city in Aomori)
+８時;八時	はちじ		0	0	eight o'clock
+８８	ぱちぱち		0	0	clap clap; good job
+折助	おりすけ		0	0	manservant employed by a samurai (Edo period)
+記念碑的	きねんひてき		0	0	monumental
+記念すべき	きねんすべき		0	0	commemorable; worth commemorating; momentous; monumental
+甘活	あまかつ		0	0	eating sweet food
+嘘をつけ;嘘を付け;嘘を吐け;ウソを付け;うそを付け	うそをつけ=嘘をつけ,嘘を付け,嘘を吐け,うそを付け;ウソをつけ=ウソを付け		0	0	you're lying; yeah, right; liar; fibber
+銘入り;銘入	めいいり		0	0	engraved with the name of the maker (e.g. on a sword)
+官房機密費	かんぼうきみつひ		0	0	Cabinet Secretariat classified fund; secret Cabinet expenses
+うまい話には裏がある;甘い話には裏がある;旨い話には裏がある;上手い話には裏うらがある	うまいはなしにはうらがある		0	0	if it sounds too good to be true, it probably is; there's a flip side to every coin
+甘松香	かんしょうこう;あままつこう		0	0	spikenard (essential oil, perfume); nard
+甘松	かんしょう		0	0	spikenard; nard

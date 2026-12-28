@@ -1,0 +1,1142 @@
+逸る	はぐる	5	0	1	to stray from; to get lost
+罅;皹;皸	ひび;あかぎれ=皹,皸		5	1	crack; fissure|rift; split|chaps; skin fissure
+軈て;頓て;漸て	やがて		5	1	before long; soon; shortly|almost; nearly|finally; in the end; eventually
+漸と	やっと		5	1	at last; finally|barely; narrowly; just; by the skin of one's teeth
+Ｘ線;エックス線	エックスせん		3	0	X-ray
+檸檬	レモン;れもん		5	1	lemon
+一散に;逸散に	いっさんに		0	0	at top speed
+逸らす	そらす	5	5	0	to turn away (one's eyes, face, etc.); to avert; to divert (e.g. one's attention); to evade (e.g. a question)|to displease; to annoy; to offend; to upset|to miss (the target, ball, etc.)
+逸れ矢	それや		0	0	stray arrow
+逸機	いっき		1	0	missing a chance
+逸球	いっきゅう		0	0	muffed ball
+逸材	いつざい		1	0	outstanding talent; person of exceptional talent; gifted person
+逸事	いつじ		0	0	anecdote; unknown fact
+逸出	いっしゅつ		0	0	escape; excelling; prominence
+逸早く;いち早く;逸速く	いちはやく		0	0	promptly; quickly; without delay|before others; first
+逸走	いっそう		0	0	escape; scud; scamper away
+逸足	いっそく		0	0	swiftness; fleetness of foot; swift horse|outstanding talent; person of great talent
+逸脱	いつだつ		4	0	deviation; departure|omission
+逸品	いっぴん		1	0	excellent article; fine item; rare beauty; masterpiece
+逸物	いちもつ;いつぶつ;いちぶつ;いつもつ;いちもち		0	0	first-rate specimen; first-rate object; superb item; superb article
+逸文;佚文	いつぶん		0	0	lost work; lost writings|partially lost work; literary fragment; work that survives through quotations|work of a superior quality
+逸聞	いつぶん		0	0	something unheard of
+逸話	いつわ		1	0	anecdote
+永遠	えいえん		7	0	eternity; perpetuity; permanence; immortality
+永久歯	えいきゅうし		0	0	permanent tooth
+永久性	えいきゅうせい		0	0	permanency
+永久脱毛	えいきゅうだつもう		0	0	removing hair permanently
+永訣	えいけつ		0	0	last farewell
+永劫	えいごう		0	0	eternity; perpetuity
+永子作;永小作	えいこさく		0	0	perpetual land lease; perpetual tenant farmer
+永子作権	えいこさくけん		0	0	perpetual land lease
+永寿	えいじゅ		0	0	long life; longevity
+永住	えいじゅう		5	0	permanent residence
+永住権	えいじゅうけん		0	0	permanent residence; denizenship
+永住者	えいじゅうしゃ		0	0	foreigner with permanent-residence visa; permanent resident
+永世	えいせい		1	0	eternity; perpetuity; immortality; permanence
+永世中立	えいせいちゅうりつ		0	0	permanent neutrality
+永世中立国	えいせいちゅうりつこく		0	0	permanently neutral country
+永生	えいせい		0	0	eternal life; immortality
+永続	えいぞく		4	0	permanence; continuation
+永続性	えいぞくせい		0	0	persistent; permanence
+永代	えいたい		4	0	permanence; eternity
+永代借地	えいたいしゃくち		0	0	perpetual lease
+永日	えいじつ		0	0	long spring day
+永年間	ながねんかん		0	0	long period of time
+永別	えいべつ		0	0	last farewell
+永眠	えいみん		0	0	eternal sleep; death
+永牢	えいろう		0	0	life imprisonment
+泳ぐ;游ぐ	およぐ	5	6	0	to swim
+円錐;丸錐	まるぎり		1	0	round gimlet
+円柱;丸柱	えんちゅう=円柱;まるばしら		1	0	column; shaft; cylinder|round pillar (esp. in buildings)
+円盆;丸盆	まるぼん		0	0	round tray
+延べる;伸べる;展べる	のべる	1	0	0	to lay out (a futon); to make (bed); to spread out; to stretch|to postpone; to extend
+骸骨;がい骨	がいこつ		5	0	skeleton
+核	かく		7	0	stone (of a fruit); pit; pip|core (of an organization, team, etc.); nucleus; heart|nuclear weapons|nucleus (of an atom)|nucleus (of a cell)
+核エネルギー	かくエネルギー		0	0	nuclear energy
+核家族	かくかぞく		4	0	nuclear family
+核開発	かくかいはつ		0	0	nuclear development
+核災害	かくさいがい		0	0	nuclear disaster
+核酸	かくさん		4	0	nucleic acid
+核子	かくし		0	0	nucleon
+核実験	かくじっけん		5	0	nuclear (bomb) test
+核心	かくしん		7	0	core; heart (of the matter); point; crux
+核仁	かくじん		0	0	nuclear bonding; nuclear force
+核戦争	かくせんそう		0	0	nuclear warfare
+核弾頭	かくだんとう		5	0	nuclear warhead
+核燃料	かくねんりょう		5	0	atomic fuel; nuclear fuel
+核爆弾	かくばくだん		0	0	nuclear weapon
+核爆発	かくばくはつ		1	0	nuclear explosion
+核反応	かくはんのう		0	0	nuclear reaction
+核反応炉	かくはんのうろ		0	0	nuclear reactor
+核武装	かくぶそう		4	0	nuclear arms
+核分裂	かくぶんれつ		4	0	nuclear fission|karyokinesis (division of a cell nucleus during mitosis or meiosis)
+核兵器	かくへいき		7	0	nuclear weapon
+核兵器実験	かくへいきじっけん		0	0	nuclear test
+核融合	かくゆうごう		4	0	nuclear fusion
+核抑止力	かくよくしりょく		0	0	nuclear deterrent force
+殻;骸	から		6	0	shell; husk; hull; pod
+乾びる;涸びる;嗄びる;枯らびる	からびる	1	0	0	to dry up; to shrivel
+丸;円	まる;マル		5	0	circle|entirety; whole; full; complete|money; dough; moola|enclosure inside a castle's walls|soft-shelled turtle
+丸っこい	まるっこい	i	0	0	round; spherical; circular
+丸っきり;丸っ切り	まるっきり		5	1	completely; absolutely; totally; (not) at all
+丸で	まるで		5	1	quite; entirely; completely; at all|as if; as though; just like
+丸み;丸味;円味;円み	まるみ		6	0	roundness; rotundity|mellowness; maturity
+丸める	まるめる	1	6	0	to make round; to roll up; to curl up|to seduce; to cajole; to explain away|to round off (a fraction)
+丸め込む	まるめこむ	5	5	0	to coax; to cajole; to wheedle; to win over|to roll up and put into (something); to bundle up
+丸一	まるいち		0	0	bisected-circle seal
+丸刈り;丸刈	まるがり		4	0	buzz cut; close crop
+丸瓦	まるがわら		0	0	convex roof tile
+丸見え;まる見え;丸みえ	まるみえ		1	0	full view; plain sight; completely visible
+丸公	まるこう		0	0	official price
+丸鋼	まるこう		0	0	round steel bar
+丸腰	まるごし		1	0	unarmed; without weapons
+丸剤	がんざい		0	0	pill
+丸ごと;丸事;丸毎	まるごと		4	1	in its entirety; whole; wholly
+丸持ち	まるもち		0	0	moneyed man
+丸写し	まるうつし		0	0	copying in entirety (verbatim)
+丸取り	まるどり		0	0	monopolizing; monopolising; monopolization; monopolisation
+丸首	まるくび		0	0	round-necked (T-shirt)
+丸十	まるじゅう		0	0	cross in a circle
+丸出し;丸だし;まる出し	まるだし		1	0	exposing fully; uncovering completely; being in full view; putting on display
+弾傷;丸傷	たまきず		0	0	bullet wound; gunshot wound
+丸勝ち	まるがち		0	0	complete victory; clean record
+丸焼き	まるやき		0	0	whole roast (e.g. pig, turkey, etc.)
+丸焼け	まるやけ		0	0	total fire loss; completely burned
+丸石	まるいし		0	0	boulder; cobble
+丸洗い	まるあらい		1	0	washing a kimono (or futon, etc.) without taking it apart; laundering whole
+丸窓;円窓	まるまど		0	0	circular window; round window
+丸損	まるぞん		0	0	total loss
+丸太	まるた		4	0	log
+丸太材	まるたざい		0	0	round timber
+丸太小屋	まるたごや		0	0	log cabin; blockhouse
+丸太足場	まるたあしば		0	0	scaffolding
+丸帯	まるおび		0	0	one-piece sash
+丸彫り	まるぼり		0	0	three dimensional sculpture
+丸つぶれ;丸潰れ	まるつぶれ		0	0	complete ruin; collapse|losing (something) completely (e.g. face)
+丸底	まるぞこ		0	0	round-bottom
+丸天井;円天井	まるてんじょう		0	0	arched ceiling; vaulted ceiling; domed ceiling; circular ceiling
+丸砥石	まるといし		0	0	grindstone
+丸禿	まるはげ		0	0	complete baldness
+丸呑み;丸飲み;丸のみ	まるのみ		0	0	swallowing whole; swallowing without chewing|taking something in without fully understanding it|accepting without reservation; accepting something as-is
+丸花蜂;円花蜂	まるはなばち;マルハナバチ		0	1	bumblebee (Bombus sp.); bumble bee
+丸負け	まるまけ		0	0	complete defeat
+丸坊主	まるぼうず		0	0	close-cropped head; bald hill
+丸本	まるぼん;まるほん		1	0	reciter's book; complete set of books
+丸儲け;丸もうけ;まる儲け	まるもうけ		0	0	clear profit; great profit (without any investment)
+丸木	まるき		1	0	log
+丸木橋	まるきばし		0	0	log bridge
+丸木造り	まるきづくり		0	0	rustic work
+丸薬	がんやく		0	0	pill
+丸裸;まる裸	まるはだか		1	0	being stark-naked|having no possessions; losing all one's belongings
+丸裸になる	まるはだかになる	5	0	0	to be stripped of all one's clothes|to lose everything one has
+丸のみ;丸鑿;円鑿	まるのみ		0	0	gouge; scorper; scauper
+丸髷;丸曲	まるまげ;まるわげ		0	0	traditional married woman's hair style with an oval chignon on top|men's hairstyle (Edo period)
+岸	きし		7	0	bank; coast; shore
+岸壁	がんぺき		4	0	quay; wharf; jetty|steep cliff; cliff wall
+岸辺;岸べ	きしべ		6	0	shore; bank (of a body of water)
+吸い込む;吸込む;吸いこむ	すいこむ	5	6	0	to inhale; to breathe in; to suck up; to imbibe|to absorb; to soak up
+吸い取る;吸取る;吸いとる	すいとる	5	1	0	to suck up; to absorb; to squeeze (money)
+吸い付く;吸いつく;吸付く	すいつく	5	0	0	to stick to
+吸う;喫う	すう	5	6	0	to smoke; to breathe in; to inhale|to suck; to sip; to slurp|to absorb; to soak up|to kiss
+吸引	きゅういん		1	0	absorption; suction; aspiration|attraction; draw
+吸気	きゅうき		1	0	inhalation (of air); inhaled air|intake (e.g. of air)
+吸金剛	ここんごう		0	0	Hevajra; Eternal Vajra (tantric Buddhist deity)
+吸血	きゅうけつ		0	0	bloodsucking; sucking blood
+吸血鬼	きゅうけつき		4	0	vampire; bloodsucker
+吸口;吸い口	すいくち		0	0	mouthpiece; cigarette holder; cigarette filter (tip)|fragrant garnish (for soup)
+吸収	きゅうしゅう		7	0	absorption; suction; attraction
+吸い上げる;吸いあげる;吸上げる	すいあげる	1	1	0	to suck up; to pump up; to draw up; to absorb|to siphon off (profits, etc.); to exploit|to take up others' opinions, hopes, etc.
+吸塵	きゅうじん		0	0	dust vacuuming
+吸着	きゅうちゃく		1	0	adsorption|adhesion (by suction); attachment; sticking to
+吸入	きゅうにゅう		1	0	inhalation
+吸盤	きゅうばん		0	0	suction cup; suction pad; sucker
+吸い物;吸物	すいもの		1	0	clear broth soup, with ingredients and garnish floating in and on it
+怯える;脅える;悸える	おびえる	1	3	0	to become frightened; to be frightened (of); to be scared (of)
+頚静脈;頸静脈	けいじょうみゃく		0	0	jugular vein
+頸動脈;頚動脈;けい動脈	けいどうみゃく		0	0	carotid artery
+芸者;藝者	げいしゃ		4	0	geisha; professional female entertainer, usu. at traditional banquets
+芸術;藝術	げいじゅつ		7	0	(fine) art; the arts
+芸術家	げいじゅつか		5	0	artist
+芸術作品	げいじゅつさくひん		0	0	work of art; artwork; objet d'art
+芸術的	げいじゅつてき		1	0	artistic
+芸人	げいにん		4	0	entertainer (esp. in a traditional art); performer; artiste|talented person; accomplished person
+芸大	げいだい		0	0	university of arts; arts college
+芸当	げいとう		0	0	performance; trick; feat; stunt|extraordinary deed; daring act; bold move
+芸能	げいのう		7	0	public entertainment; performing arts|accomplishments; attainments
+芸能界	げいのうかい		0	0	show business; entertainment industry; world of entertainment
+芸能人	げいのうじん		5	0	performer; entertainer; celebrity
+芸風	げいふう		1	0	style of acting
+芸名	げいめい		4	0	stage name
+券	けん		6	0	ticket; coupon; bond; certificate
+券面	けんめん		0	0	face (of a bond, bill, etc.)
+戸;門	と		7	0	door (esp. Japanese-style)|shutter; window shutter
+戸外	こがい		4	0	open air; outdoors; outside
+戸外撮影	こがいさつえい		0	0	outdoor photography
+戸口	とぐち		1	0	door; doorway
+戸主	こしゅ		0	0	head of a household
+戸数	こすう		5	0	number of households (houses)
+戸籍	こせき		7	0	family register|census
+戸籍係	こせきがかり		0	0	family registration official
+戸棚	とだな		6	0	cupboard; locker; closet; wardrobe
+戸締まり;戸締り	とじまり		6	0	locking up (doors and windows); fastening the doors
+戸板	といた		1	0	sliding door (esp. when removed from its frame and used for carrying things or people)|large flounder
+戸別	こべつ		1	0	house-to-house; door-to-door; each house
+戸惑い	とまどい		5	0	being at sea; losing one's bearings; confusion; wonderment
+戸惑う	とまどう	5	6	0	to be bewildered; to be perplexed
+首ったけ;首っ丈;頸っ丈	くびったけ		0	0	deeply in love with; madly in love with; heads over heels in love with; to be crazy about
+首筋;頚筋;頸筋;首すじ	くびすじ		1	0	nape of the neck; back of the neck; scruff of the neck
+首飾り;頸飾り;頚飾り	くびかざり		1	0	necklace; choker
+首輪;頸環;頸輪;頚輪	くびわ		1	0	(animal) collar|necklace; choker
+常	とこ		0	0	constant; unchanging; eternal
+常しなえ	とこしなえ		0	0	eternity
+常に	つねに		7	0	always; constantly
+常軌	じょうき		1	0	normal course (of action); proper course; regular way
+常時	じょうじ		5	0	usually; ordinarily; always|continuous; 24-hour (operation, care, etc.); constant; always on
+常識	じょうしき		7	0	common sense; good sense; common knowledge; general knowledge
+常習	じょうしゅう		4	0	custom; common practice; habit
+常習者	じょうしゅうしゃ		0	0	habitual offender; addict
+常習犯	じょうしゅうはん		0	0	habitual criminal; recidivist|recidivism; habitual criminal activity
+常世	とこよ		0	0	eternalness; forever unchanging|distant land over the sea; world of the dead
+常世の国;常世国	とこよのくに		0	0	distant country; heaven; hades
+常設	じょうせつ		5	0	standing (committee); permanent (exhibit)
+常体	じょうたい		0	0	direct style
+常駐	じょうちゅう		4	0	permanent stationing; staying permanently|resident (program, file, etc.)
+常日頃;常日ごろ	つねひごろ		0	0	everyday; always; at all times; frequently
+常任	じょうにん		5	0	standing; regular; permanent
+常任委員	じょうにんいいん		0	0	member of a standing committee
+常分数	じょうぶんすう		0	0	proper fraction
+常務	じょうむ		5	0	managing director; executive director|routine business; regular business
+常用	じょうよう		6	0	habitual use; daily use
+常用漢字	じょうようかんじ		5	0	kanji for common use; jōyō kanji; list of 2,136 kanji established in 2010, formerly a list of 1,945 established in 1981
+常用対数	じょうようたいすう		0	0	common logarithm; base-10 logarithm
+常用癖	じょうようへき		0	0	addiction
+常緑	じょうりょく		1	0	evergreen
+常緑樹	じょうりょくじゅ		1	0	evergreen tree
+常連;定連	じょうれん		5	0	regular customer; regular patron; frequenter|constant companion
+蒸かす;蒸す	ふかす	5	5	0	to steam (food)
+蒸ける	ふける	1	0	0	to become ready to eat (as a result of steaming)
+蒸し暑い;むし暑い;蒸暑い	むしあつい	i	6	0	humid; sultry
+蒸し蒸し	むしむし		0	1	hot and humid
+蒸し返す;蒸返す	むしかえす	5	1	0	to reheat; to steam over|to bring up again (a problem that has been dealt with); to take up again; to drag up; to rehash
+蒸す	むす	5	6	0	to steam (food, towel, etc.)|to be hot and humid; to be sultry
+蒸らす	むらす	5	0	0	to cook by steam
+蒸れる	むれる	1	0	0	to be stuffy; to moulder; to molder
+蒸気;蒸汽	じょうき		5	0	steam; vapour; vapor|steamboat; steam locomotive
+蒸散	じょうさん		0	0	transpiration
+蒸着	じょうちゃく		0	0	vacuum deposition
+蒸発	じょうはつ		6	0	evaporation|disappearance (of people intentionally concealing their whereabouts); unexplained disappearance
+蒸留;蒸溜;蒸餾	じょうりゅう		0	0	distillation
+蒸留水	じょうりゅうすい		0	0	distilled water
+醸し出す;かもし出す;醸しだす	かもしだす	5	1	0	to create (an atmosphere, feeling, etc.); to produce; to engender
+醸す	かもす	5	0	0	to brew (sake, etc.)|to cause; to bring on; to bring about; to give rise to
+醸成	じょうせい		4	0	brewing; fermenting|arousing; causing; creating; fermenting
+醸造	じょうぞう		4	0	brewing
+醸造学	じょうぞうがく		0	0	zymurgy
+醸造所	じょうぞうしょ;じょうぞうじょ		0	0	brewery; distillery
+伸し	のし		5	0	stretching|sidestroke (swimming)
+圧し掛かる;のし掛かる;伸し掛かる;伸し掛る	のしかかる	5	0	1	to lean over (someone); to bend over; to lean on|to weigh on one; to bear (heavily) on one; to lie on one
+のし上がる;伸し上がる	のしあがる	5	0	0	to stand on tiptoe; to rise in the world; to become arrogant
+伸し上げる	のしあげる	1	0	0	to promote; to make richer
+伸す	のす	5	0	1	to stretch; to extend; to lengthen; to spread|to gain influence; to become stronger; to increase (e.g. in scope)|to go further; to extend one's journey|to smooth out; to roll out; to spread out (something folded)|to iron out (creases)
+伸びやか	のびやか		6	0	comfortable; carefree
+伸びる;延びる	のびる	1	6	0	to stretch; to extend; to lengthen; to grow (of hair, height, grass, etc.)|to straighten out; to be flattened; to become smooth|to spread (of paint, cream, etc.)|to stretch out (e.g. of a hand); to extend|to lose elasticity; to become slack; to become soggy (e.g. noodles)
+伸び広がる	のびひろがる	5	0	0	to stretch out
+伸び縮み	のびちぢみ		0	0	expansion and contraction; elasticity; flexibility
+伸び上がる	のびあがる	5	0	0	to stretch; to reach to; to stand on tiptoe
+伸び伸び	のびのび		6	1	comfortably; peacefully; with one's mind at ease; calmly|(growing) quickly
+伸び悩む	のびなやむ	5	4	0	to be sluggish (business); to make little progress; to not grow as much as expected
+伸び率;延び率	のびりつ		5	0	growth rate; coefficient of extension
+伸べ広げる	のべひろげる	1	0	0	to stretch out
+伸筋	しんきん		0	0	protractor muscle
+伸縮	しんしゅく		1	0	expansion and contraction; elasticity; flexibility
+伸縮自在	しんしゅくじざい		0	0	elastic; flexible; telescoping; expandable
+伸縮性	しんしゅくせい		0	0	elasticity
+伸縮税率	しんしゅくぜいりつ		0	0	flexible tariff
+伸縮法	しんしゅくほう		0	0	sliding scale
+伸展	しんてん		0	0	expansion; extension
+伸度	しんど		0	0	elasticity
+伸し餅;伸餅	のしもち		0	0	flattened rice cakes
+漸く	ようやく		5	1	finally; at last|barely; narrowly; hardly; only just|gradually; little by little; by degrees
+漸近	ぜんきん		0	0	asymptote
+漸近線	ぜんきんせん		0	0	asymptotic line
+漸近的自由	ぜんきんてきじゆう		0	0	asymptotic freedom
+漸減	ぜんげん		1	0	gradual decrease; decline
+漸次;漸時	ぜんじ		1	0	gradually; slowly; little by little; incrementally
+漸進	ぜんしん		1	0	gradual progress; steady advance
+漸増	ぜんぞう		0	0	gradual increase
+貸し;貸	かし		6	0	loan; lending|favor; favour; debt; obligation|creditor; method of lending; credit side
+貸しボート	かしボート		0	0	hire boat; rental boat
+貸し出す;貸出す	かしだす	5	6	0	to lend; to loan; to let out on hire
+貸し馬車	かしばしゃ		0	0	carriage for hire
+貸付;貸し付け;貸付け;貸し付;貸しつけ	かしつけ		5	0	loan
+貸す;藉す	かす	5	6	0	to lend; to loan|to rent out; to hire out
+貸家;貸し家;貸屋;貸し屋	かしや;かしいえ=貸家,貸し家		4	0	house for rent
+貸金庫;貸し金庫	かしきんこ		0	0	safe-deposit box
+貸借	たいしゃく		6	0	loan; debit and credit; lending and borrowing
+貸借対照表	たいしゃくたいしょうひょう		0	0	balance sheet
+貸し倒れ;貸倒れ;貸倒	かしだおれ		1	0	bad debt; irrecoverable debt
+貸付金	かしつけきん		0	0	loan
+貸方;貸し方	かしかた		0	0	creditor; lender; credit side (of the ledger)|method of lending
+貸与	たいよ		4	0	loan; lending
+茸;蕈;菌	きのこ;たけ;キノコ		6	1	mushroom
+長い;永い	ながい	i	6	0	long (distance, length)|long (time); protracted; prolonged
+長続き;永続き	ながつづき		6	0	lasting long; continuation; keeping at (something); sticking to (something)
+長年;永年	ながねん;えいねん=永年		7	0	long time; many years
+邸宅;第宅	ていたく		6	0	mansion; residence
+邸内	ていない		1	0	grounds; premises
+瞳;眸	ひとみ		6	0	pupil (of eye)|eye
+箸	はし		6	0	chopsticks
+沸かす;鎔かす	わかす	5	6	0	to boil; to heat|to excite
+湧き出す;わき出す;沸き出す;涌き出す	わきだす	5	0	0	to gush out
+湧き上がる;沸き上がる;わき上がる;湧きあがる;沸きあがる;湧き上る;沸き上る;涌き上る;沸上がる	わきあがる	5	0	0	to boil up; to come to the boil; to seethe|to arise; to break out|to get excited; to be in uproar
+沸き返る;沸きかえる	わきかえる	5	1	0	to boil up; to seethe|to get excited; to be in an uproar
+沸き立つ	わきたつ	5	0	0	to boil strongly|to be excited
+沸点	ふってん		0	0	boiling point
+沸騰	ふっとう		6	0	boiling; seething|becoming heated (e.g. debate); excitement; agitation; fermentation|soaring (prices); shooting up
+沸騰点	ふっとうてん		0	0	boiling point
+朴直;樸直	ぼくちょく		0	0	simplicity; honesty; naivete
+輸液	ゆえき		1	0	transfusion
+輸血	ゆけつ		4	0	blood transfusion
+輸出	ゆしゅつ;しゅしゅつ		7	0	export; exportation|efferent
+輸出規制	ゆしゅつきせい		0	0	export controls
+輸出入	ゆしゅつにゅう		5	0	export and import
+輸送	ゆそう		7	0	transport; transportation
+輸送機	ゆそうき		0	0	transport aircraft; transport plane
+輸入	ゆにゅう;しゅにゅう		7	0	import; importation; introduction|afferent
+輸入額	ゆにゅうがく		0	0	level of imports
+輸贏	ゆえい;しゅえい		0	0	gain or loss; victory or defeat
+只;唯;徒;但;常	ただ;タダ		6	1	ordinary; common; usual|free of charge|unaffected; as is; safe|only; merely; just; simply|but; however; nevertheless
+遊撃;游撃	ゆうげき		4	0	raid; military attack by a mobile unit; hit-and-run attack; search-and-kill mission|shortstop; short
+庸愚	ようぐ		0	0	mediocrity; imbecility
+庸人	ようじん		0	0	common man
+唸り	うなり		0	0	groan; moan|roar; howl; growl; bellow|hum (e.g. motor); buzz (e.g. bee, wire in wind); sough|beat tone; beats
+唸る;呻る	うなる	5	5	0	to groan; to moan|to roar; to howl; to growl|to hum (engine, wind, etc.); to buzz; to whiz; to sough|to ooh and aah (in admiration)|to sing in a strong, low voice (esp. traditional chant or recitation)
+嘸	さぞ		5	1	surely; certainly; no doubt; indeed
+枸杞	くこ;クコ		0	1	Chinese matrimony vine (Lycium chinense); Chinese wolfberry; goji
+クエン酸;枸櫞酸	クエンさん=クエン酸;くえんさん=枸櫞酸		0	0	citric acid
+涸れる	かれる	1	0	0	to dry up (spring, pond, etc.); to run out
+游魚	ゆうぎょ		0	0	fish swimming about in water
+炸薬;さく薬	さくやく		0	0	explosives
+炸裂;さく裂	さくれつ		3	0	violent explosion; bursting
+眸子	ぼうし		0	0	eye; pupil
+稍;漸	やや		5	1	a little; partially; somewhat; slightly
+羸弱	るいじゃく		0	0	weakness; feebleness; imbecility
+麬;麩;麸	ふすま		0	1	wheat bran
+麩質;麸質	ふしつ		0	0	gluten
+逸れる	それる	1	5	1	to turn away; to bear off; to veer away; to swerve from|to deviate (e.g. of a conversation); to digress; to go astray; to wander
+永久;常;長しえ;常しえ;永え;永	えいきゅう=永久;とこしえ=永久,長しえ,常しえ,永え,永;とわ=永久,常		7	0	eternity; permanence; perpetuity|Eikyū era (1113.7.13-1118.4.3)
+永存	えいそん;えいぞん		0	0	durability; permanence; perpetuity
+円形;丸型;丸形;円型	えんけい=円形;まるがた		6	0	round shape; circle; circular form
+蒸籠;蒸篭;井籠;井篭	せいろ;せいろう		0	1	bamboo steamer; steaming basket; wooden frame holder with reed base used to steam food over a pot|soba served on a small wickerwork tray; wickerwork tray (for serving soba)
+逸書;佚書	いっしょ		0	0	lost book
+逸する;佚する	いっする	s	1	0	to lose (a chance); to miss (a chance)|to overlook; to omit; to forget|to deviate
+逸楽;佚楽	いつらく		0	0	pleasure
+永々;永永	えいえい		0	0	forever
+貸し切り;貸切り;貸切	かしきり		6	0	reserving (for exclusive use); (full) booking; chartering; block reservation
+貸出;貸し出し;貸出し	かしだし		7	0	lending; loaning
+首;頸;頚	くび;クビ		7	0	neck|head|dismissal; discharge; firing (from a job)
+頸部;頚部;けい部	けいぶ		0	0	neck (region)
+枯渇;涸渇	こかつ		1	0	drying up; running dry|running out; being exhausted; being drained
+伸長;伸張;伸暢	しんちょう		1	0	expansion; extension; elongation; stretching
+吸い殻;吸殻;吸いがら;吸がら	すいがら		6	0	cigarette end; cigarette butt; tobacco ashes
+吸い取り紙;吸取り紙;吸取紙	すいとりがみ		0	0	blotting paper
+常々;常常	つねづね		1	0	always; usually
+長々;長長;永永;永々	ながなが		1	0	long; drawn-out; very long
+長らく;永らく	ながらく		6	0	long; (for a) long time
+伸ばす;延ばす	のばす	5	6	0	to grow long (e.g. hair, nails)|to lengthen; to extend; to stretch|to reach out; to hold out|to straighten; to smooth out|to spread evenly (dough, cream, etc.)
+伸び;延び	のび;ノビ		7	0	growth; development|stretching (one's body, e.g. when waking up)|(ability to) spread (of paint, cream, etc.)|elongation; extension; carry (e.g. of sound); sustain
+伸るか反るか;乗るか反るか	のるかそるか		0	1	win or lose; sink or swim; make or break; all or nothing
+丸暗記;まる暗記;丸諳記	まるあんき		0	0	rote memorization (memorisation); rote learning; indiscriminate memorizing (memorising)
+丸い;円い	まるい;まろい	i	6	0	round; circular; spherical|curved; smooth|harmonious; calm; peaceful; amiable
+丸顔;円顔	まるがお		1	0	round face; moon face
+丸木舟;丸木船;独木舟	まるきぶね		0	0	dugout canoe
+丸々;丸丸	まるまる		6	0	plump; rotund; chubby|entirely; completely; wholly
+蒸し器;蒸器	むしき		0	0	steamer; steam cooker
+屋敷;邸	やしき		7	0	residence; estate; grounds; premises
+沸き起こる;湧き起こる;わき起こる;涌き起こる;沸き起る;湧き起る;涌き起る	わきおこる	5	1	0	to well up; to burst; to arise
+湧き出る;わき出る;涌き出る;沸き出る	わきでる	1	0	0	to gush forth
+沸く	わく	5	5	0	to grow hot (e.g. water); to boil|to get excited (at); to erupt (in applause, cheering, etc.); to be in a ferment; to take place energetically|to ferment|to melt (of metal)
+貸渋り;貸し渋り	かししぶり		0	0	reluctance to lend
+貸間;貸し間	かしま		5	0	room to let; room for rent
+泳ぎ;游ぎ	およぎ		4	0	swimming
+丸抱え;丸がかえ	まるがかえ		1	0	completely financed; sponsored; under patronage
+尸諌;屍諌	しかん		0	0	admonishing (one's master) at the cost of one's life
+遊泳;游泳	ゆうえい		1	0	swimming; bathing|getting on in the world
+常置	じょうち		0	0	permanent; standing
+芸術院	げいじゅついん		4	0	academy of arts; arts academy
+芸術祭	げいじゅつさい		4	0	art festival
+戸別訪問	こべつほうもん		4	0	door-to-door visit; door-to-door canvassing (canvasing)
+首巻き;首巻;頸巻き;頸巻;頚巻き;頚巻;首まき	くびまき		0	0	comforter; muffler; neckerchief; scarf
+皸が切れる;皹が切れる;ひびが切れる	ひびがきれる	1	0	0	to be chapped (e.g. skin)
+蒸発皿	じょうはつざら		0	0	evaporating dish
+常例	じょうれい		0	0	usual practice; custom; common usage
+常食	じょうしょく		1	0	daily food; regular diet; staple food
+常態	じょうたい		1	0	normal state (condition)
+醸造酒	じょうぞうしゅ		0	0	brewage; liquor
+核の傘	かくのかさ		1	0	nuclear umbrella
+涸らす	からす	5	0	0	to dry up; to exhaust (e.g. resources, talent)
+貸金;貸し金	かしきん		4	0	loan; advance
+沸々;沸沸	ふつふつ		0	1	simmer; bubble out; flow out
+逸る;早る	はやる	5	0	1	to be impatient; to be eager; to be restless; to be rash|to be excited; to be in high spirits
+芸術愛好家	げいじゅつあいこうか		0	0	art lover; lover of the arts
+Ｘ線撮影;エックス線撮影	エックスせんさつえい		0	0	x-ray photography
+貸本屋;貸し本屋	かしほんや		0	0	rental library
+貸本;貸し本	かしほん		1	0	books for loan
+戸戸;戸々	ここ		0	0	each house; every house
+戸口;戸々;戸戸	ここう		0	0	houses and inhabitants; population
+マル秘;丸秘	マルひ=マル秘;まるひ=丸秘		0	0	confidential; secret; classified
+戸籍謄本	こせきとうほん		3	0	official copy of the family register
+戸籍抄本	こせきしょうほん		0	0	official copy of part of family register
+吸い出す;吸出す	すいだす	5	0	0	to suck (or draw) out; to aspirate
+戸袋	とぶくろ		0	0	box (built-in) for containing shutters
+蒸し菓子;蒸菓子	むしがし		0	0	steamed confection (e.g. manjū, uirō, steamed yōkan); steamed cake
+戸	こ		0	0	counter for houses, households, apartments, etc.
+常夏	とこなつ		1	0	everlasting summer
+券売機	けんばいき		1	0	ticket machine; ticket-vending machine
+丸干し	まるぼし		0	0	whole dried small fish; whole dried daikon
+丸太ん棒	まるたんぼう		0	0	log
+丸材	まるざい		0	0	log
+吸入器	きゅうにゅうき		0	0	inhaler; inhalator; inspirator
+吸水	きゅうすい		0	0	water absorption
+吸水性	きゅうすいせい		1	0	water absorbency
+吸収合併	きゅうしゅうがっぺい		0	0	merger; takeover
+吸収剤	きゅうしゅうざい		0	0	absorbent
+吸い付ける;吸いつける;吸付ける	すいつける	1	0	0	to attract; to be used to
+吸血動物	きゅうけつどうぶつ		0	0	bloodsucker
+吸音	きゅうおん		0	0	sound absorption
+吸音材	きゅうおんざい		0	0	acoustic material; acoustic absorbent material
+吸湿	きゅうしつ		0	0	moisture absorbing
+吸湿性	きゅうしつせい		0	0	absorbency; hygroscopicity
+吸飲	きゅういん		0	0	sucking in
+吸い飲み;吸飲み	すいのみ		0	0	feeding cup
+戸主権	こしゅけん		0	0	rights accruing to the head of a household (according to laws now obsolete)
+戸ごと;戸毎	こごと		0	0	from door to door
+戸障子	としょうじ		0	0	doors and shoji (sliding doors with paper panes)
+戸籍法	こせきほう		0	0	Family Registration Law
+戸籍調べ	こせきしらべ		0	0	census-taking; examining family registers
+輸入手形	ゆにゅうてがた		0	0	an import bill
+輸入制限	ゆにゅうせいげん		0	0	import restrictions
+輸入品	ゆにゅうひん		0	0	imported goods
+輸入港	ゆにゅうこう		0	0	port of entry
+輸入割り当て制度	ゆにゅうわりあてせいど		0	0	an import quota system
+輸入割り当て制	ゆにゅうわりあてせい		0	0	an import quota system
+輸入税	ゆにゅうぜい		0	0	import duties
+輸入超過	ゆにゅうちょうか		0	0	excess of imports
+輸入課徴金	ゆにゅうかちょうきん		0	0	surcharge on imports
+輸出手形	ゆしゅつてがた		0	0	an export bill
+輸出制限	ゆしゅつせいげん		0	0	export restrictions
+輸出保険	ゆしゅつほけん		0	0	export insurance
+輸出信用状	ゆしゅつしんようじょう		0	0	export letter of credit
+輸出品	ゆしゅつひん		0	0	exported goods
+輸出港	ゆしゅつこう		0	0	export port
+輸出検査	ゆしゅつけんさ		0	0	export inspection
+輸出税	ゆしゅつぜい		0	0	export duties
+輸出超過	ゆしゅつちょうか		1	0	excess of exports
+輸卵管	ゆらんかん		0	0	oviduct; Fallopian tubes
+輸尿管	ゆにょうかん		0	0	ureter
+輸送船	ゆそうせん		0	0	transport ship; troop ship
+輸送量	ゆそうりょう		0	0	traffic; volume or quantity of goods transported
+輸送費	ゆそうひ		0	0	shipping charges; transportation expenses
+輸精管	ゆせいかん		0	0	spermatic duct; vas deferens; spermaduct
+箸休め	はしやすめ		0	0	entremets; intermezzo; small palate-cleansing dish served between courses
+箸置き;箸置	はしおき		0	0	chopstick rest
+箸箱	はしばこ		0	0	chopstick case
+蒸気圧	じょうきあつ		0	0	steam pressure
+蒸気船;蒸汽船	じょうきせん		0	0	steamship; steamboat; steamer
+蒸気機関	じょうききかん		1	0	steam engine
+蒸気機関車	じょうききかんしゃ		0	0	steam locomotive
+蒸発熱	じょうはつねつ		0	0	evaporation heat
+蒸し風呂;蒸風呂	むしぶろ		0	0	steam bath
+蒸留酒	じょうりゅうしゅ		0	0	distilled liquor; spirits
+蒸留器	じょうりゅうき		0	0	still
+蒸し焼き;蒸焼き;蒸し焼;蒸焼	むしやき		0	0	baking foods in a covered pan; foods baked in a covered pan
+蒸し鍋	むしなべ		0	0	steamer; casserole dish
+永久磁石	えいきゅうじしゃく		0	0	permanent magnet
+永小作権	えいこさくけん		0	0	the right to tenant farm in perpetuity
+綸子;綾子	りんず		0	0	figured satin
+綸言	りんげん		0	0	imperial words
+岸頭	がんとう		0	0	shore; wharf
+核力	かくりょく		0	0	nuclear force
+核果	かっか		0	0	drupe; stone fruit
+核拡散	かくかくさん		0	0	nuclear proliferation
+核物理学	かくぶつりがく		0	0	nuclear physics
+核軍縮	かくぐんしゅく		0	0	nuclear disarmament
+核膜	かくまく		0	0	nuclear membrane
+核質	かくしつ		0	0	nucleoplasm; karyoplasm
+伸び盛り;伸びざかり;伸盛り	のびざかり		0	0	growth period; period of rapid growth
+逸失利益	いっしつりえき		0	0	lost profit
+逸民	いつみん		0	0	retired person; recluse
+定法;常法	じょうほう		0	0	fixed rule|usual way; usual method
+定宿;常宿	じょうやど		0	0	one's regular inn; one's usual hotel
+常人	じょうじん		0	0	ordinary person; run-of-the-mill people; John Doe; Jane Doe
+常平倉	じょうへいそう		0	0	(historical) granary
+常用者	じょうようしゃ		0	0	constant user; addict
+常任委員会	じょうにんいいんかい		4	0	standing committee
+常任理事国	じょうにんりじこく		0	0	permanent member of the UN Security Council
+常会	じょうかい		0	0	regular meeting|ordinary Diet session
+常住	じょうじゅう		0	0	always; constantly; eternally|constancy; eternity|permanent residence
+常事	じょうじ		0	0	normal affair
+常夜灯;常夜燈	じょうやとう		0	0	light that stays on all night; lamp that is kept burning all night; nightlight
+常客	じょうきゃく		0	0	regular customer; patron
+常春	とこはる		0	0	everlasting spring
+常套手段;常とう手段	じょうとうしゅだん		1	0	one's habitual practice; usual measure; old trick
+常套句;常とう句	じょうとうく		0	0	conventional phrase; stock phrase; cliche|frequently used musical (guitar) phrase
+常套語	じょうとうご		0	0	hackneyed expression
+常得意;定得意	じょうとくい		0	0	regular customer; patron
+常習的	じょうしゅうてき		0	0	habitual
+常務取締役	じょうむとりしまりやく		0	0	managing director
+常設館	じょうせつかん		0	0	movie theater; movie theatre; cinema
+常備	じょうび		1	0	standing; reserve; always having ready
+常備金	じょうびきん		0	0	reserve fund
+常備軍	じょうびぐん		0	0	standing army
+常備薬	じょうびやく		0	0	household medicine
+常勤	じょうきん		4	0	full-time employment
+常温	じょうおん		1	0	normal temperature; room temperature|constant temperature; fixed temperature
+常勝	じょうしょう		1	0	invincible; ever-victorious; unconquerable; unbeaten
+常雇い	じょうやとい		0	0	regular employment; full-time employment|regular employee; full-time employee; permanent employee
+常道	じょうどう		1	0	normal practice; proper practice
+常数	じょうすう		0	0	constant; invariable
+常置委員会	じょうちいいんかい		0	0	standing committee
+常節;床伏	とこぶし;トコブシ		0	1	Sulculus diversicolor supertexta (species of abalone or ear shell)
+常闇	とこやみ		0	0	everlasting darkness
+常識的	じょうしきてき		4	0	ordinary; sensible; commonplace
+木肌;樹肌;木皮;樸;木膚	きはだ=木肌,樹肌,木膚;こはだ		0	0	bark (of a tree)
+漸進主義	ぜんしんしゅぎ		0	0	gradualism; slow-and-steady policy
+漸進的	ぜんしんてき		0	0	gradual
+漸落	ぜんらく		0	0	gradual decline
+キノコ狩り;きのこ狩り;茸狩り	キノコがり=キノコ狩り;きのこがり=きのこ狩り,茸狩り;たけがり=茸狩り		0	0	mushroom gathering
+キノコ雲;きのこ雲;茸雲	キノコぐも=キノコ雲;きのこぐも=きのこ雲,茸雲		0	0	mushroom cloud (from nuclear explosion, etc.)
+貸し元;貸元	かしもと		0	0	financier; lender; financial backer|gambling boss; head of a gambling house
+貸し手;貸手	かして		1	0	lender
+貸出金;貸し出し金;貸出し金	かしだしきん		0	0	money given as loan
+貸付信託	かしつけしんたく		0	0	loan trust
+貸し主;貸主	かしぬし		0	0	lender; creditor; landlord
+貸し自動車	かしじどうしゃ		0	0	rental car
+貸し衣装	かしいしょう		0	0	clothing or costumes for rent
+貸し別荘	かしべっそう		0	0	vacation rental (property)
+貸し売り	かしうり		0	0	selling on credit
+貸し借り	かしかり		1	0	lending and borrowing
+貸し席;貸席	かしせき		0	0	(meeting) room for rent
+貸し料;貸料	かしりょう		0	0	rent; loan charges
+貸越;貸し越し;貸越し	かしこし		0	0	overdraft
+貸費	たいひ		0	0	(student) loan
+貸費生	たいひせい		0	0	student on a scholarship-loan
+貸賃;貸し賃	かしちん		0	0	rental fee; rent; hire charge
+遊侠;游侠	ゆうきょう		0	0	chivalrous person
+頸木;軛;衡	くびき		0	1	yoke|constraints; oppression
+頚骨;頸骨	けいこつ		0	0	neckbones
+頸椎;頚椎	けいつい		0	0	cervical vertebrae
+醸造家	じょうぞうか		0	0	brewer
+醸造業	じょうぞうぎょう		0	0	brewing industry
+芸子;藝子	げいこ		0	0	geisha
+芸文	げいぶん		1	0	art and literature
+芸の虫	げいのむし		0	0	devotee of the arts
+芸妓;芸奴;芸姑	げいぎ;げいこ		1	0	geisha
+芸事	げいごと		0	0	traditional performing arts (e.g. shamisen, koto, dance, etc.); accomplishments
+芸苑	げいえん		0	0	artistic and literary circles
+芸林	げいりん		0	0	artistic and literary circles
+芸域	げいいき		1	0	range of skills
+芸術至上主義	げいじゅつしじょうしゅぎ		0	0	art for art's sake; l'art pour l'art; ars gratia artis
+芸無し;芸なし	げいなし		0	0	unaccomplished person; uninteresting person; nobody
+芸道	げいどう		0	0	performing arts; accomplishment (in performing arts)
+芸談	げいだん		0	0	talk about art
+伸し歩く;のし歩く	のしあるく	5	0	0	to swagger
+貸し下げる;貸下げる	かしさげる	1	0	0	to lend; to loan
+貸し切る;貸切る;貸しきる	かしきる	5	0	0	to reserve (for exclusive use); to charter; to book|to lend out completely; to lend out all of (something)
+貸し付ける;貸付ける;貸しつける	かしつける	1	1	0	to lend; to loan
+屍;尸	しかばね;かばね;し		1	0	corpse|kanji "corpse" radical
+逸を以て労を待つ	いつをもってろうをまつ	5	0	0	to wait for the enemy to tire at ease
+核崩壊	かくほうかい		0	0	disintegration of a cell nucleus
+核防衛力	かくぼうえいりょく		0	0	nuclear defenses; nuclear defences
+貸店舗;貸し店舗	かしてんぽ		0	0	store for rent
+芸者を上げる;芸者を揚げる	げいしゃをあげる	1	0	0	to call in a geisha
+芸術論	げいじゅつろん		0	0	essay on art
+芸をする犬	げいをするいぬ		0	0	dog that knows (does) tricks
+洸洸;洸々	こうこう		0	0	valiant; brave; surge (of water)
+洸洋	こうよう		0	0	unfathomable; great expanse of water; incoherent
+尸位素餐	しいそさん		0	0	neglecting the duties of an office while taking pay
+宸翰	しんかん		0	0	Imperial letter
+常軌を逸した	じょうきをいっした		0	0	aberrant; eccentric; erratic
+常識に欠ける	じょうしきにかける	1	0	0	to lack in common sense
+醸造酢	じょうぞうす		0	0	brewed vinegar
+醸母	じょうぼ		0	0	leaven; yeast
+蒸民;烝民	じょうみん		0	0	the masses; the people
+常夏の国	とこなつのくに		0	0	land of everlasting summer
+戸を開ける	とをあける	1	0	0	to open the door
+戸を立てる	とをたてる	1	0	0	to shut a door
+戸を破る	とをやぶる	5	0	0	to bust down a door; to break a door open
+丸く収まる;丸くおさまる;丸く治まる	まるくおさまる	5	0	0	to settle peacefully; to work out peacefully; to come to an amicable solution; to become reconciled
+丸くなって	まるくなって		0	0	in a circle (ring)
+円で囲む;丸で囲む	まるでかこむ;えんでかこむ=円で囲む	5	0	0	to enclose (a word, letter, symbol, etc.) with a circle
+丸のまま;丸の侭	まるのまま		0	1	in its entirety; whole
+丸々と太った;丸丸と太った	まるまるとふとった		0	0	rotund; plump; chubby
+丸を付ける	まるをつける	1	0	0	to mark a correct answer with a circle
+蒸し	むし		4	0	steaming
+輸銀	ゆぎん		4	0	import-export bank
+輸入盤	ゆにゅうばん		0	0	imported disk (record, blu-ray, game, etc.)
+庸君	ようくん		0	0	stupid ruler
+庸才	ようさい		0	0	mediocre talent
+沸きが早い	わきがはやい	i	0	0	quick to warm up (e.g. of a kettle)
+核文法	かくぶんぽう		0	0	core grammar
+θ理論	シータりろん		0	0	theta-theory
+丸一日;まる一日;丸１日;まる１日	まるいちにち		0	0	the whole day; all the day
+丸一週間	まるいっしゅうかん		0	0	the whole week; all the week
+丸一月	まるひとつき		0	0	the whole month; all the month
+丸一ヶ月;丸一ヵ月;丸一カ月;丸一か月;丸一箇月;丸一ケ月	まるいっかげつ		0	0	the whole month; all the month
+丸一年;まる一年	まるいちねん		0	0	the whole year; all the year
+核廃棄物	かくはいきぶつ		0	0	nuclear waste
+核分裂生成物	かくぶんれつせいせいぶつ		0	0	fission product
+吸湿剤	きゅうしつざい		0	0	desiccant; moisture absorbent
+吸収力	きゅうしゅうりょく		0	0	absorbing power
+芸術活動	げいじゅつかつどう		0	0	artistic activities
+芸術品	げいじゅつひん		0	0	work (object) of art
+常識家	じょうしきか		0	0	sensible person
+常識人	じょうしきじん		0	0	person of common sense; common sense man
+常任指揮者	じょうにんしきしゃ		0	0	regular (permanent) conductor
+輸送機関	ゆそうきかん		0	0	(means of) transport
+輸送力	ゆそうりょく		0	0	carrying power; transportation (carrying) capacity
+輸入業者	ゆにゅうぎょうしゃ		0	0	importer; import merchant (trader); importing firm
+輸入自由化	ゆにゅうじゆうか		0	0	liberalization of imports; liberalisation of imports
+貸出用	かしだしよう		5	0	circulation or lending (e.g. library books)
+丸屋根;円屋根	まるやね		0	0	dome; vaulted roof; cupola
+丸のこ;丸ノコ;丸鋸	まるのこ=丸のこ,丸鋸;まるノコ=丸ノコ		0	0	circular saw; buzz saw
+吸い上げ;吸上げ	すいあげ		1	0	suction; sucking
+戸車	とぐるま		0	0	sash roller; door roller; roller for a sliding door
+常民	じょうみん		0	0	(common) people
+長の;永の	ながの		0	0	long; eternal
+枸橘;枳殻;枳	からたち;きこく=枳殻;カラタチ		0	1	trifoliate orange (Poncirus trifoliata); hardy orange
+躯;骸;身	むくろ		1	0	(dead) body; corpse
+芸;藝	げい		5	0	art; craft; accomplishment; artistic skill
+それ弾;それ玉;逸れ弾;逸れ玉	それだま		0	0	stray bullet
+逸史	いっし		0	0	anecdotal history
+永久革命論	えいきゅうかくめいろん		0	0	permanent revolution
+永久機関	えいきゅうきかん		0	0	perpetual motion machine; perpetual motion engine; perpetuum mobile
+永久公債	えいきゅうこうさい		0	0	perpetual bond
+永久硬水	えいきゅうこうすい		0	0	permanent hard water
+永久磁場	えいきゅうじば		0	0	permanent magnetic field
+永久磁石発電機	えいきゅうじしゃくはつでんき		0	0	permanent magnet generator
+永久組織	えいきゅうそしき		0	0	permanent tissue
+永久電流	えいきゅうでんりゅう		0	0	permanent current
+永久凍土	えいきゅうとうど		0	0	permafrost
+核の冬	かくのふゆ		0	0	nuclear winter
+核アレルギー	かくアレルギー		0	0	nuclear allergy; antipathy shown by the Japanese to nuclear weapons
+核クラブ	かくクラブ		0	0	nuclear club
+核ミサイル	かくミサイル		0	0	nuclear missile
+核移植	かくいしょく		0	0	nuclear transplantation
+核黄疸	かくおうだん		0	0	nuclear icterus
+核拡散防止条約	かくかくさんぼうしじょうやく		0	0	Treaty on the Non-Proliferation of Nuclear Weapons; Nuclear Non-Proliferation Treaty
+核型	かくがた		0	0	karyotype; caryotype
+核磁気共鳴	かくじききょうめい		0	0	nuclear magnetic resonance; NMR
+核磁子	かくじし		0	0	nuclear magneton
+核種	かくしゅ		0	0	nuclide
+核小体	かくしょうたい		0	0	nucleolus
+核戦略	かくせんりゃく		0	0	nuclear strategy
+核戦力	かくせんりょく		0	0	nuclear force
+核相	かくそう		0	0	nuclear phase
+核相交代	かくそうこうたい		0	0	alternation of nuclear phases
+核蛋白質	かくたんぱくしつ		0	0	nucleoprotein
+核燃料サイクル	かくねんりょうサイクル		0	0	nuclear fuel cycle
+核燃料再処理	かくねんりょうさいしょり		0	0	nuclear fuel reprocessing
+核廃絶	かくはいぜつ		0	0	total abolition of nuclear weapons
+核融合反応	かくゆうごうはんのう		0	0	nuclear fusion reaction
+核抑止論	かくよくしろん		0	0	nuclear deterrent theory
+貸与権	たいよけん		0	0	lending rights (for copyrighted works under Japan's copyright law)
+丸覚え;まる覚え	まるおぼえ		0	0	full memorization; full memorisation
+永久雇用	えいきゅうこよう		0	0	permanent employment
+核兵器保有量	かくへいきほゆうりょう		0	0	nuclear arsenal
+核保有量	かくほゆうりょう		0	0	nuclear stockpile
+常時接続	じょうじせつぞく		0	0	always-on connection (esp. to the Internet)
+貸出し限度	かしだしげんど		0	0	credit line
+輸出関連株	ゆしゅつかんれんかぶ		0	0	export-related shares
+輸出主導型経済	ゆしゅつしゅどうがたけいざい		0	0	export-driven economy
+常用外	じょうようがい		0	0	(kanji) not in the jōyō set
+永らえる;長らえる;存える	ながらえる	1	0	0	to have a long life; to live a long time
+嘸かし	さぞかし		0	1	certainly; surely
+逸らかす	はぐらかす	5	0	1	to dodge (e.g. a question); to evade; to sidestep|to give (someone) the slip
+丸きり;丸切り	まるきり		0	1	completely; absolutely; totally; (not) at all
+丸一晩	まるひとばん		0	0	whole night; all night
+丸網機	まるあみき		0	0	circular knitting machine
+常電導磁気浮上式鉄道	じょうでんどうじきふじょうしきてつどう		0	0	non-superconducting maglev train
+吸い込み口;吸込み口	すいこみぐち		0	0	inlet; port; sink
+吸い込み;吸込み	すいこみ		0	0	drawing; suction; intake
+常;恒	つね		5	0	usual state of things
+常陸梅	ひたちうめ		0	0	era during early 1900s dominated by the grand champions Hitachiyama and Umegatani II
+常陸梅時代	ひたちうめじだい		0	0	era during early 1900s dominated by the grand champions Hitachiyama and Umegatani II
+吸い寄せる;吸寄せる	すいよせる	1	0	0	to draw in; to attract
+輸入量	ゆにゅうりょう		0	0	import volume
+常住坐臥	じょうじゅうざが		0	0	at all times; day in, day out; constantly; always
+常用手段	じょうようしゅだん		0	0	one's usual practice; one's old trick; one's usual modus operandi; the same old tactic
+丸まる	まるまる	5	5	0	to become rounded; to roll into a ball
+長いこと;長い事;永いこと;永い事	ながいこと		0	0	for a long time
+逸楽生活	いつらくせいかつ		0	0	a life given up to pleasure; pleasure-seeking lifestyle
+永久欠番	えいきゅうけつばん		0	0	retired (uniform) number
+永久不変	えいきゅうふへん		0	0	permanence; forever unchanging
+永劫回帰	えいごうかいき		0	0	eternal recurrence; eternal return
+永字八法	えいじはっぽう		0	0	Eight Principles of Yong; principles for writing the eight basic brush strokes in Chinese characters
+永代供養	えいたいくよう		0	0	services performed in perpetuity by a Buddhist temple for the repose of a departed soul
+芸術家肌	げいじゅつかはだ		0	0	being something of an artist; having something of the artist in one
+常套表現	じょうとうひょうげん		0	0	conventional (stock) phrase; hackneyed expression; platitude; cliche
+漸落市況	ぜんらくしきょう		0	0	sagging market
+核保有国	かくほゆうこく		0	0	nuclear power; nuclear state
+丸裸にする	まるはだかにする	s	0	0	to strip a person of all his or her clothes|to leave someone with nothing; to leave someone penniless; to steal someone blind
+貸して上げる;貸してあげる	かしてあげる	1	0	0	to lend (e.g. money)
+核不拡散	かくふかくさん		0	0	nuclear nonproliferation
+核問題	かくもんだい		0	0	nuclear issue; nuclear problem
+丸葉青だも	まるばあおだも;マルバアオダモ		0	1	Japanese flowering ash (Fraxinus sieboldiana)
+Ｘ脚;エックス脚	エックスきゃく		0	0	knock knees; knock-kneedness
+せん馬;騸馬	せんば		0	0	gelding; castrated horse
+芸者屋;藝者屋	げいしゃや		0	0	geisha house
+貸金業	かしきんぎょう		0	0	money lending business
+永観	えいかん		0	0	Eikan era (983.4.15-985.4.27)
+永延	えいえん		0	0	Eien era (987.4.5-989.8.8)
+永祚	えいそ		0	0	Eiso era (989.8.8-990.11.7)
+永承	えいしょう		0	0	Eishō era (1046.4.14-1053.1.11)
+永保	えいほう;えいほ		0	0	Eihō era (1081.2.10-1084.2.7); Eiho era
+永長	えいちょう		0	0	Eichō era (1096.12.17-1097.11.21)
+永治	えいじ		0	0	Eiji era (1141.7.10-1142.4.28)
+永暦	えいりゃく		0	0	Eiryaku era (1160.1.10-1161.9.4)
+永万	えいまん		0	0	Eiman era (1165.6.5-1166.8.27)
+永仁	えいにん		0	0	Einin era (1293.8.5-1299.4.25)
+永和	えいわ		0	0	Eiwa era (of the Northern Court) (1375.2.27-1379.3.22)
+永徳	えいとく		0	0	Eitoku era (of the Northern Court) (1381.2.24-1384.2.27)
+永享	えいきょう		0	0	Eikyō era (1429.9.5-1441.2.17)
+永正	えいしょう		0	0	Eishō era (1504.2.30-1521.8.23)
+永禄	えいろく		0	0	Eiroku era (1558.2.28-1570.4.23)
+丸行灯	まるあんどん		0	0	cylindrical paper lantern
+輸送艦艇	ゆそうかんてい		0	0	military transport vessel
+核燃料化	かくねんりょうか		0	0	(nuclear fuel) enrichment
+綸旨	りんじ		0	0	the Emperor's command; private message from an emperor
+輸出額	ゆしゅつがく		0	0	export value; value of exports
+輸入枠	ゆにゅうわく		0	0	import ceiling
+核保有	かくほゆう		0	0	nuclear
+吸水管	きゅうすいかん		0	0	siphon; suction pipe
+核廃棄	かくはいき		0	0	abandoning nuclear weapons, etc.; nuclear disposal
+丸投げ	まるなげ		0	0	wholesale delegation; hundred-percent subcontracting; leaving all the decision-making to somebody else
+輸入米	ゆにゅうまい		0	0	imported rice
+常住不断	じょうじゅうふだん		0	0	ceaseless; constant; uninterrupted
+常住不滅	じょうじゅうふめつ		0	0	everlasting; forever unchanging; undying
+吸収性	きゅうしゅうせい		0	0	absorbability; absorbency
+蒸し鳥	むしとり		0	0	steamed chicken
+戸建て;戸建	こだて		0	0	(separate) house; detached house
+吸収体	きゅうしゅうたい		0	0	absorbent
+核兵器国	かくへいきこく		0	0	nuclear-weapon state
+核不拡散条約	かくふかくさんじょうやく		0	0	Nuclear Non-Proliferation Treaty; NPT
+頸動脈エコー	けいどうみゃくエコー		0	0	carotid duplex (ultrasound)
+輸入感染症	ゆにゅうかんせんしょう		0	0	infectious disease originating overseas entering the country through an infected traveller or goods
+箸使い	はしづかい		0	0	chopstick usage
+吸血こうもり;吸血蝙蝠	きゅうけつこうもり		0	0	vampire bat
+箸にも棒にも掛からない	はしにもぼうにもかからない		0	0	hopeless; unmanageable; incorrigible
+箸初め	はしぞめ		0	0	weaning ceremony
+核抑止	かくよくし		0	0	nuclear deterrence
+貸室;貸し室	かししつ		0	0	room for rent (lease); room to let; office space for rent (lease)
+ＸＯ醤	エックスオージャン		0	0	XO sauce (spicy seafood sauce used primarily in Cantonese cooking)
+芸歴	げいれき		0	0	one's history as a performer
+永久選挙人名簿	えいきゅうせんきょにんめいぼ		0	0	permanent voter registration list
+輸入国	ゆにゅうこく		0	0	importing country
+蒸し物;蒸しもの;蒸物	むしもの		0	0	food cooked by steaming
+箸袋	はしぶくろ		0	0	chopstick envelope; chopstick wrapper; paper envelope in which chopsticks are presented
+核施設	かくしせつ		0	0	nuclear facility
+核科学	かくかがく		0	0	nuclear science
+核科学者	かくかがくしゃ		0	0	nuclear scientist
+核実験室	かくじっけんしつ		0	0	nuclear laboratory
+丸穴	まるあな		0	0	round hole
+吸煙器	きゅうえんき		0	0	smoke filter
+ＸＭＬ	エックスエムエル		0	0	extensible markup language; XML
+常ならず	つねならず		0	0	unusually; uncharacteristically
+輸入関税	ゆにゅうかんぜい		0	0	import duty
+輸入割当;輸入割り当て	ゆにゅうわりあて		0	0	import quota
+輸入数量規制	ゆにゅうすうりょうきせい		0	0	import quota
+輸出補助金	ゆしゅつほじょきん		0	0	export subsidy
+輸出自主規制	ゆしゅつじしゅきせい		0	0	voluntary export restraint; VER
+芸がない;芸が無い	げいがない	i	0	0	lacking skill; uninspiring; unexciting; dull
+永良部大蝙蝠	えらぶおおこうもり;エラブオオコウモリ		0	1	northern Ryukyu fruit bat (Pteropus dasymallus dasymallus)
+永良部海蛇	えらぶうみへび;エラブウミヘビ		0	1	Erabu black-banded sea krait (Laticauda semifasciata)
+永良部鰻	えらぶうなぎ;エラブウナギ		0	1	Erabu black-banded sea krait (Laticauda semifasciata)
+常温核融合	じょうおんかくゆうごう		0	0	cold fusion
+涸沼糸蜻蛉	ひぬまいととんぼ;ヒヌマイトトンボ		0	1	Mortonagrion hirosei (species of damselfly)
+核外遺伝子	かくがいいでんし		0	0	plasmagene
+Θ;θ	シータ;テータ		0	0	theta
+匸構え	かくしがまえ		0	1	kanji "hiding-box" radical (radical 23)
+尸冠	しかばねかんむり		0	1	kanji "corpse" radical
+戸冠	とかんむり		0	0	kanji "door" radical
+戸垂れ	とだれ		0	0	kanji "door" radical
+丸襟	まるえり		0	0	round collar (of Western clothing)
+頸上;首紙;首上;頸紙	くびかみ		0	0	neckband; round upright collar (on some traditional Japanese clothing)
+漸次的	ぜんじてき		0	0	gradual; slow
+常不軽	じょうふきょう;ぞうふきょう		0	0	Sadaparibhuta (bodhisattva)
+核磁気共鳴映像法	かくじききょうめいえいぞうほう		0	0	nuclear magnetic resonance imaging; NMRI
+尉鶲;常鶲;上鶲	じょうびたき;ジョウビタキ		0	1	Daurian redstart (Phoenicurus auroreus)
+鮸	にべ;ニベ		0	1	drum; croaker (any fish of the family Sciaenidae)|Nibe croaker (Nibea mitsukurii)
+漸悟	ぜんご		0	0	gradual enlightenment
+ジャージャー麺;炸醤麺;ジャージャン麺	ジャージャーめん;ジャージャンめん		0	0	zhajiangmian (Chinese dish of ground pork over wheat noodles)
+鶸;金翅雀	ひわ;ヒワ		0	1	cardueline finch (any finch of subfamily Carduelinae, esp. the Eurasian siskin, Carduelis spinus)
+輸出国	ゆしゅつこく		0	0	exporting country
+Ｘデー	エックスデー		0	0	day in the near future when a major event is expected to occur
+蒸発岩	じょうはつがん		0	0	evaporite
+漸新世	ぜんしんせい		0	0	Oligocene epoch
+丸葉萩	まるばはぎ;マルバハギ		0	1	leafy lespedeza (species of bush clover, Lespedeza cyrtobotrya)
+貸株;貸し株	かしかぶ		0	0	stock loan; lending stock
+核医学	かくいがく		0	0	nuclear medicine
+丸山ワクチン	まるやまワクチン		0	0	Maruyama vaccine (said to be effective against leprosy, cancer and cutaneous tuberculosis)
+椋木;椋の木;樸樹;椋	むくのき;むく=椋;ムクノキ		0	1	Aphananthe oriental elm (Aphananthe aspera); mukutree
+貸付真実法	かしつけしんじつほう		0	0	truth in lending act
+実;核	さね		0	0	seed (of a fruit); pit; pip; stone|tongue (projecting strip on a board that fits into a groove on another board)|clitoris
+芸術大学	げいじゅつだいがく		0	0	university of arts; arts college
+枢;戸まら	とまら		0	1	extensions on the top and bottom of a door that fit into cavities in the frame (as part of a pivot hinge)
+ひびが入る;罅が入る;皹が入る;皸が入る	ひびがはいる	5	0	0	to get cracked; to develop a crack; to be fissured
+沸騰水型原子炉	ふっとうすいがたげんしろ		0	0	boiling-water reactor; BWR
+蒸気タービン	じょうきタービン		0	0	steam turbine
+常磁性	じょうじせい		0	0	paramagnetism
+常磁性体	じょうじせいたい		0	0	paramagnetic substance; paramagnet
+Ｘ染色体	エックスせんしょくたい		0	0	X chromosome
+常染色体	じょうせんしょくたい		0	0	autosome (non-sex chromosome)
+芸のない	げいのない	i	0	0	uninspiring; unexciting; dull; unrefined
+戸閉蜘蛛;戸立蜘蛛	とたてぐも;トタテグモ		0	1	trapdoor spider (any spider of family Ctenizidae); folding trapdoor spider (any spider of family Antrodiaetidae)
+吸虫類	きゅうちゅうるい		0	0	trematodes (i.e. flukes)
+吸虫	きゅうちゅう		0	0	trematode (i.e. a fluke)
+常磐木	ときわぎ		0	0	evergreen tree
+常盤桜	ときわざくら		0	0	round leaved primula (Primula obconica); primrose; poison primrose
+丸付数字;丸付き数字	まるつきすうじ		0	0	number enclosed within a circle (symbol)
+常香盤	じょうこうばん		0	0	incense clock (marks time with a smouldering train of incense)
+芸能者	げいのうしゃ		0	0	performer
+丸	がん		0	0	fishball; meatball|pill
+戸部	こぶ;こほう		0	0	Ministry of Revenue (Tang-dynasty China)
+鐸	たく;すず;ぬりて;ぬて;さなき		0	0	duo (ancient Chinese bell with a clapper and a long handle)|large wind bell
+頚髄;頸髄	けいずい		0	0	cervical spinal cord; cervical cord
+貸し携帯;貸しけいたい;かし携帯	かしけいたい;カシケイタイ		0	0	rental mobile phone; rental cell phone; cell phone that is rented
+蒸しパン;蒸パン	むしパン		3	0	steamed bun; steamed bread
+丸葉朝顔	まるばあさがお;マルバアサガオ		0	1	common morning glory (Ipomoea purpurea)
+常磐津節	ときわずぶし		0	0	style of jōruri narrative used for kabuki dances
+常磐津	ときわず;ときわづ		0	0	style of jōruri narrative used for kabuki dances
+輸配送	ゆはいそう		0	0	transportation and delivery
+常歩	じょうほ;なみあし		0	0	walk (horse gait)
+貸出期間;貸し出し期間	かしだしきかん		0	0	lending-period; period of loan (e.g. for a library book)
+Ｘ端末	エックスたんまつ		0	0	Xterm; Xterminal
+ＸＯＲ	エックスオア;エクスオア;エクソア		0	0	XOR (boolean operator)
+永久記憶装置	えいきゅうきおくそうち		0	0	permanent storage
+永久変数	えんきゅうへんすう		0	0	permanent variable
+核具象構文	かくぐしょうこうぶん		0	0	core concrete syntax
+丸括弧;丸カッコ;丸かっこ;丸がっこ	まるかっこ=丸括弧,丸かっこ;まるカッコ=丸カッコ;まるがっこ=丸括弧,丸がっこ		0	0	parentheses; round brackets
+丸め	まるめ		0	0	rounding
+丸め誤差	まるめごさ		0	0	rounding error
+丸漢フォント	まるかんフォント		0	0	Marukan font
+常駐型プログラム	じょうちゅうがたプログラム		0	0	terminate and stay resident program
+輸出権	ゆしゅつけん		0	0	export license, permit
+輸送問題	ゆそうもんだい		0	0	transportation problem
+嘸や	さぞや		0	1	surely; certainly
+頸椎脱臼;頚椎脱臼	けいついだっきゅう		0	0	cervical dislocation
+麩;麸	ふ		0	0	wheat gluten (usu. steamed or baked)
+常識を覆す	じょうしきをくつがえす	5	0	0	to defy conventional wisdom
+丸葉の木	まるばのき;マルバノキ		0	1	Disanthus cercidifolius (species of witch-hazel)
+常勤講師	じょうきんこうし		0	0	(full-time) lecturer
+核シェルター	かくシェルター		0	0	nuclear bomb shelter
+永遠の生命	えいえんのせいめい		0	0	eternal life
+輸送車	ゆそうしゃ		0	0	transport truck; transport vehicle
+永田町	ながたちょう		0	0	Nagata-chō (Japan's political center; equiv. of Downing Street)
+常態化	じょうたいか		0	0	normalization (of a social problem, of a situation, etc.)
+輸出管理	ゆしゅつかんり		0	0	export control; export controls
+逸す	いっす	5	0	0	to lose (a chance); to miss (a chance)|to overlook; to omit; to forget|to deviate; to depart from (the norm, etc.)
+箸台	はしだい		0	0	chopstick rest
+箸枕;箸まくら	はしまくら		0	0	chopstick rest
+貸しはがし;貸し剥がし;貸し剥し;貸し剝がし;貸し剝し	かしはがし		0	0	withdrawal of loan credit (e.g. by a bank); retraction of credit; insistence on repayment
+芸は身を助く	げいはみをたすく		0	0	art brings bread
+芸術は長く人生は短し	げいじゅつはながくじんせいはみじかし		0	0	art is long, life is short; ars longa, vita brevis
+常套;常とう	じょうとう		0	0	conventionality; triteness
+クコの実;枸杞の実	クコのみ=クコの実;くこのみ=枸杞の実		0	0	Chinese wolfberry fruit (Lycium chinense); Chinese matrimony vine fruit
+クエン酸回路;枸櫞酸回路	クエンさんかいろ=クエン酸回路;くえんさんかいろ=枸櫞酸回路		0	0	citric acid cycle
+クエン酸塩;枸櫞酸塩	クエンさんえん=クエン酸塩;くえんさんえん=枸櫞酸塩		0	0	citrate
+頸袋	けいたい		0	0	dewlap
+うなり声;唸り声	うなりごえ		0	0	groan; moan|roar; growl|buzz; hum (e.g. motor); whistling (e.g. wind, wires in the wind)
+游蛇	ゆうだ;ユウダ		0	1	water snake
+常識哲学	じょうしきてつがく		0	0	philosophy of common sense
+芸術映画	げいじゅつえいが		0	0	art film
+蒸発計	じょうはつけい		0	0	evaporimeter
+沸石	ふっせき		0	0	zeolite
+常連客	じょうれんきゃく		0	0	regular customer
+丸八	まるはち;マルハチ		0	1	Cyathea mertensiana (species of tree fern)
+貸切風呂;貸し切り風呂	かしきりぶろ		0	0	reservable private bath
+永遠回帰	えいえんかいき		0	0	eternal return; eternal recurrence
+常光線	じょうこうせん		0	0	ordinary ray
+丸文字	まるもじ		0	0	rounded handwriting
+丸字	まるじ		0	0	rounded handwriting
+唸り出す;唸りだす;うなり出す	うなりだす	5	0	0	to let out a roar (hum, groan, moan); to produce a loud noise
+常衡	じょうこう		0	0	avoirdupois system
+永逝	えいせい		0	0	death; dying
+永続的	えいぞくてき		0	0	permanent; perpetual; persistent; lasting
+常飲	じょういん		0	0	regular drinking; habitual drinking
+丸まっちい	まるまっちい	i	0	0	plump; chubby
+貸座敷;貸し座敷	かしざしき		0	0	tatami-mat room rented out for meetings, meals, etc.|place for assignations|(Edo-period) brothel
+枸杞子	くこし		0	0	extract of Chinese wolfberry fruit
+輸送科	ゆそうか		0	0	Transportation Corps (Service branch of the Japan Ground Self-Defense Force)
+輸出業者	ゆしゅつぎょうしゃ		0	0	exporter
+核融合炉	かくゆうごうろ		0	0	nuclear fusion reactor
+丸々太った;丸丸太った	まるまるふとった		0	0	rotund; plump; chubby
+核開発計画	かくかいはつけいかく		0	0	nuclear development program; nuclear program
+マル優;丸優	マルゆう=マル優;まるゆう=丸優		0	0	tax-free small-sum savings system (often used by the elderly and the disabled); non-tax plan for small savings
+頸腕症候群	けいわんしょうこうぐん		0	0	cervico-omo-brachial syndrome
+頸肩腕症候群	けいけんわんしょうこうぐん		0	0	cervicobrachial syndrome; indicates pain, swelling, weakness and/or numbness in the neck/shoulder region, used when specific diagnosis is not known
+核攻撃	かくこうげき		0	0	nuclear attack; nuclear strike
+核化学	かくかがく		0	0	nuclear chemistry
+蒸し餅	むしもち		0	0	steamed mochi
+蒸餅	じょうべい		0	0	steamed mochi; manjū; bread
+Ｘマス	エックスマス		0	0	Xmas; Christmas
+常衡オンス	じょうこうオンス		0	0	avoirdupois ounce
+核疑惑	かくぎわく		0	0	suspicion of having (or to be making) nuclear weapons
+常滑焼き;常滑焼	とこなめやき		0	0	Tokoname ware
+永遠の眠り	えいえんのねむり		0	0	eternal slumber; everlasting rest; death
+核テロ	かくテロ		0	0	nuclear terrorism
+丸煮	まるに		0	0	boiling something whole (e.g. vegetable, fish); cooking something whole
+早舟;早船;舸	はやぶね;はやふね		0	0	type of fast military ship
+常御所	つねのごしょ		0	0	room or pavilion of residence for the master of the house (Heian period palatial-style architecture)|room where the emperor usually lives in the imperial palace
+丸太船;丸太舟	まるたぶね		0	0	wooden transport ship used on Lake Biwa|vessel made from logs, e.g. large dugout canoe
+戸口調査	ここうちょうさ		0	0	national census; door-to-door census
+戸棚風呂	とだなぶろ		0	0	type of public bath from the Edo period
+常談	じょうだん		0	0	normal conversation
+芸娼妓	げいしょうぎ		0	0	geisha and prostitutes
+芸娼妓解放令	げいしょうぎかいほうれい		0	0	ordinance liberating all geisha and prostitutes (1872)
+常寧殿	じょうねいでん;そうねいでん		0	0	ladies' pavilion (of the inner Heian Palace)
+沸かし湯;わかし湯	わかしゆ		0	0	hot water (esp. cold mineral spring water heated up at the right temperature for bathing)
+庸;力代	よう=庸;ちからしろ		0	0	tax paid to avoid forced labor (ritsuryo period); tax in kind
+Ｘ;ｘ	エックス		0	0	X; x|unknown quantity; an unknown
+丸尾雨傘	まるおあまがさ;マルオアマガサ		0	1	banded krait (Bungarus fasciatus)
+常夏月	とこなつづき		0	0	sixth lunar month
+核子構造	かくしこうぞう		0	0	nucleon structure
+常寂光土	じょうじゃっこうど		0	0	land of eternally tranquil light (highest realm in Tendai Buddhism)
+丸簾貝	まるすだれがい;マルスダレガイ		0	1	embossed venus (species of venus clam, Venus toreuma)
+貸付残高	かしつけざんだか		0	0	debit balance; outstanding credit; outstanding loan
+頸動脈狭窄症;頚動脈狭窄症	けいどうみゃくきょうさくしょう		0	0	carotid stenosis; carotid artery stenosis
+常識はずれ;常識外れ	じょうしきはずれ		0	0	unconventional; eccentric; offbeat; aberrant
+常識学派	じょうしきがくは		0	0	(Scottish) School of Common Sense
+常識テスト	じょうしきテスト		0	0	test of general knowledge
+常緑高木	じょうりょくこうぼく		0	0	tall, evergreen tree
+核燃料棒	かくねんりょうぼう		0	0	nuclear fuel rod; nuclear rod
+吸収線量	きゅうしゅうせんりょう		0	0	absorbed dose (radiation)
+核の番人	かくのばんにん		0	0	nuclear watchdog (i.e. the IAEA)
+輸入禁止	ゆにゅうきんし		0	0	ban on import; import ban; import prohibition; prohibition of importation
+輸送手段	ゆそうしゅだん		0	0	means of transportation; means of transport
+吸収不良症候群	きゅうしゅうふりょうしょうこうぐん		0	0	malabsorption syndrome
+戸籍簿	こせきぼ		0	0	family registry (of the district); original of one's family register; archive of family registers
+憑坐;寄坐;尸童;憑子	よりまし		0	0	child or doll used as a vessel for a spirit invoked by a shaman or miko
+核燃料プール	かくねんりょうプール		0	0	(spent) nuclear fuel storage pool
+頸動脈小体;頚動脈小体	けいどうみゃくしょうたい		0	0	carotid body; carotid glomus
+丸青目鱛	まるあおめえそ;マルアオメエソ		0	1	Chlorophthalmus borealis (species of greeneye)
+檸檬鮫	れもんざめ;レモンザメ		0	1	sicklefin lemon shark (Negaprion acutidens); sharptooth lemon shark
+蒸し飯;蒸飯	むしめし		0	0	steamed rice (esp. cold rice reheated by steaming it)|mochi rice with red beans steamed in a steaming basket; rice with red beans (eaten on celebratory occasions)
+芸術家村	げいじゅつかむら		0	0	artists' colony; colony of artists
+戸毎眼張;戸毎目張;戸毎鮴	とごっとめばる;トゴットメバル		0	1	Sebastes joyneri (genus of fish); rockfish
+芸術性	げいじゅつせい		0	0	artistry; artistic quality; artistic character
+常灯明;常燈明	じょうとうみょう		0	0	continuously burning light (e.g. at a Buddhist altar)
+常灯	じょうとう		0	0	continuously burning light (e.g. at a Buddhist altar)|roadside lamp that stays lit all night
+貸し事務所;貸事務所	かしじむしょ		0	0	office for rent; office to let
+輸出信用	ゆしゅつしんよう		0	0	export credit
+輸入信用状	ゆにゅうしんようじょう		0	0	import letter of credit
+券取り出し口;券取出口	けんとりだしぐち		0	0	ticket dispensing slot (on ticket machines or ticket barriers)
+長;永	なが		0	0	long
+常座	じょうざ		0	0	upstage right (on a noh stage)
+沸き	わき		0	0	boiling
+Ｘ指定	エックスしてい		0	0	X-rated; X-rating
+貸物	かしもの		0	0	items for rent; items for loan
+吸茎	きゅうけい		0	0	fellatio; irrumation
+蒸気暖房	じょうきだんぼう		0	0	steam heating
+核再処理工場	かくさいしょりこうじょう		0	0	nuclear reprocessing plant
+吸って吐く	すってはく	5	0	0	to breathe in and breathe out
+輸出拡大	ゆしゅつかくだい		0	0	expansion of exports; export expansion
+輸出縮小	しゅしゅつしゅくしょう		0	0	export reduction; export contraction
+吸汗性	きゅうかんせい		0	0	sweat absorbency
+常磐黄櫨	ときわはぜ;トキワハゼ		0	1	Japanese mazus (Mazus pumilus)
+輸出志向	ゆしゅつしこう		0	0	export orientation; export mentality
+吸汗	きゅうかん		0	0	absorbing sweat
+戸当たり;戸当り	とあたり		0	0	doorstop; door stop; door stopper
+丸椅子;丸いす	まるいす		0	0	stool
+貸しビル	かしビル		0	0	(office) building for rent
+長き;永き	ながき		0	0	long distance; long time
+沸き上げる;沸上げる	わきあげる	1	0	0	to heat something up
+永楽銭	えいらくせん		0	0	Chinese coinage produced during the reign of the Yongle Emperor (used in Japan from the Muromachi period to the early Edo period)
+蒸気霧	じょうきぎり		0	0	steam fog; sea smoke
+蒸し暑さ	むしあつさ		0	0	heat and humidity
+蒸散作用	じょうさんさよう		0	0	transpiration
+マル暴;丸暴	マルぼう=マル暴;まるぼう=丸暴;マルボウ		0	0	yakuza group
+丸棒	まるぼう		0	0	round bar (of metal, etc.)
+丸耳象	まるみみぞう;マルミミゾウ		0	1	African forest elephant (Loxodonta cyclotis)
+輸胆管	ゆたんかん		0	0	bile duct
+丸くなる	まるくなる	5	0	0	to mellow (e.g. personality)|to be rounded|to huddle; to cower; to be hunched; to curl up
+永年在職議員	えいねんざいしょくぎいん		0	0	long-standing member of the Diet
+核ゲノム	かくゲノム		0	0	nuclear genome
+核分裂反応	かくぶんれつはんのう		0	0	nuclear fission; fission reaction
+核異性体転移	かくいせたいてんい		0	0	isomeric transition
+貸倒金;貸し倒れ金;貸倒れ金	かしだおれきん		0	0	uncollectable accounts; bad debt
+逸言	いつげん		0	0	exaggeration; saying too much; verbal slip
+吸着音	きゅうちゃくおん		0	0	click consonant; click; click sound; suction stop
+永久保存	えいきゅうほぞん		0	0	permanent preservation; permanent repository; keeping something permanently; preservation in perpetuity
+永久保存版	えいきゅうほぞんばん		0	0	permanent edition; timeless edition; collector's version; only issue of non-regularly printed magazine or mook
+芸香;うん香	うんこう;ウンコウ		0	0	common rue (Ruta graveolens)
+邸	てい		0	0	residence; mansion
+丸ペン	まるペン		0	0	mapping pen
+伸びしろ;伸び代	のびしろ		0	0	room for growth; potential; promise
+漸う	ようよう		0	1	finally|barely; only just|gradually
+常夜鍋	じょうやなべ;じょうよなべ;とこやなべ		0	0	shabu-shabu-like hotpot dish with pork, spinach, etc.
+マル査;丸査	マルさ=マル査;まるさ=丸査;マルサ		0	1	tax inspection division|tax inspector; tax dick|tax inspection
+唸るほど;唸る程;うなる程	うなるほど		0	0	to a great extent; incredibly (tasty, much, etc.); (money) to burn; rolling in (cash)
+貸方票	かしかたひょう		0	0	credit memorandum; credit note
+戸板平目	といたびらめ		0	0	large flounder
+戸板返し	といたがえし		0	0	stage prop in kabuki, consisting of a revolving panel with a life-size doll on each side|rapid change in a situation, person's attitude, etc.
+核分裂性物質	かくぶんれつせいぶっしつ		0	0	fissile material; fissionables
+核分裂性	かくぶんれつせい		0	0	fissility|fissile; fissionable
+箸が転んでもおかしい年頃;箸が転んでも可笑しい年頃	はしがころんでもおかしいとしごろ		0	0	age at which even the slightest things seem funny (esp. said of a girl in the late teens); age where even chopsticks rolling is amusing
+永代使用料	えいたいしようりょう		0	0	one-time fee for grave land rental
+丸聞こえ;まる聞こえ;丸ぎこえ	まるぎこえ		0	0	being able to hear everything (esp. when one was not intended to)
+マルＣ;丸Ｃ	マルシー=マルＣ;まるシー=丸Ｃ		0	0	copyright symbol; copyright sign|copyright
+首元;頸元	くびもと		0	0	base of the throat; bottom of the neck
+Ｘ線回折	エックスせんかいせつ		0	0	X-ray diffraction
+核のゴミ;核のごみ;核の塵	かくのゴミ=核のゴミ;かくのごみ=核のごみ,核の塵		0	0	radioactive waste
+箸洗い	はしあらい		0	0	simple and light soup taken between courses in a kaiseki meal, or during a formal tea ceremony
+箸が進む	はしがすすむ	5	0	0	to eat a lot|appetizing
+箸を取る	はしをとる	5	0	0	to take up one's chopsticks (to begin a meal); to start to eat; to eat
+箸紙	はしがみ		0	0	chopstick paper wrapper; paper sheath for chopsticks
+箸筒	はしづつ		0	0	cylindrical chopsticks container
+円塚;丸塚	まるづか;まるか;えんちょう=円塚		0	0	round burial mound
+茸飯	きのこめし		0	0	rice with grilled mushrooms
+常衣	じょうい		0	0	everyday clothes; ordinary clothes; casual wear
+炸麺	ジャーメン		0	0	fried noodles
+丸まま	まるまま		0	1	in its entirety; whole; wholly
+常人逮捕	じょうじんたいほ		0	0	citizen's arrest
+丸齧り	まるかじり		0	1	biting into a whole fruit (esp. apple)
+常在	じょうざい		0	0	resident; indigenous; always existing
+常在戦場	じょうざいせんじょう		0	0	always conducting oneself as though one were on a battlefield; being combat ready at all times (of a person)
+核心に触れる	かくしんにふれる	1	0	0	to get to the heart (of the matter); to come to the main point
+常規	じょうき		0	0	standard; common standard; standard rule; standard way of doing
+貸し地	かしち		0	0	land for rent
+きのこ取り;キノコ取り;茸取り;茸とり	キノコとり=キノコ取り;きのことり=きのこ取り,茸取り,茸とり		0	0	mushroom gathering
+丸皿;丸盤	まるざら		0	0	round plate
+芸舞妓	げいまいこ		0	0	geisha and maiko
+頸輪蝙蝠	くびわこうもり;クビワコウモリ		0	1	Japanese short-tailed bat (Eptesicus japonensis)
+逸れる	はぐれる	1	5	1	to lose sight of (one's companions); to stray from|to miss (one's chance to ...)
+常考	じょうこう		0	0	isn't it obvious?; that's common sense
+蒸留所;蒸溜所	じょうりゅうじょ;じょうりゅうしょ		0	0	distillery
+丸ぽちゃ	まるぽちゃ		0	1	plump; buxom; chubby
+漸	ぜん		0	0	gradual progress
+核ジャック	かくジャック		0	0	hijacking of nuclear material
+蒸気浴	じょうきよく		0	0	vapor bath; vapour bath; steam bath
+宸襟	しんきん		0	0	mind of the emperor; inner feelings of the emperor
+芸なし猿;芸無し猿	げいなしざる		0	0	useless person; good-for-nothing
+沸きこぼれる;沸き零れる	わきこぼれる	1	0	0	to bubble over; to boil over
+漸化式	ぜんかしき		0	0	recurrence relation; recurrence formula
+蒸し餃子	むしギョーザ		0	0	steamed gyoza
+蒸し魚	むしざかな		0	0	steamed fish
+常夜	とこよ;じょうや		0	0	perpetual night|continuing all night
+丸大豆	まるだいず		0	0	whole soybeans; unprocessed soybeans
+一;逸	いっち		0	0	most; best
+逸	いち		0	1	very; excellent
+常識判断	じょうしきはんだん		0	0	commonsense judgement
+蒸し鶏	むしどり		0	0	steamed chicken
+永久保管	えいきゅうほかん;とわほかん		0	0	permanent storage (radioactives, data, etc.)
+骸炭	がいたん		0	0	coke (carbon fuel)
+せいろ蒸し;蒸籠蒸し	せいろむし		0	0	steaming (of food) using a bamboo steamer
+蒸籠	チョンロン		0	0	Chinese bamboo steamer
+常動曲	じょうどうきょく		0	0	moto perpetuo; perpetuum mobile; perpetual motion
+丸く;円く	まるく		0	0	in a circle|amicably
+醸造アルコール	じょうぞうアルコール		0	0	distilled alcohol (sometimes added in the production of sake)
+伸縮包帯	しんしゅくほうたい		0	0	elastic bandage
+戸走り	とばしり		0	0	runner (of a sliding door)|tree wax; insect wax; Chinese wax
+常用薄明	じょうようはくめい		0	0	civil twilight
+枯滝;涸滝;涸れ滝;枯れ滝	かれたき		0	0	dried up waterfall; dry waterfall|simulated waterfall in a dry garden
+輸送形態	ゆそうけいたい		0	0	form of transport; mode of transport
+永久磁石同期電動機	えいきゅうじしゃくどうきでんどうき		0	0	permanent magnet synchronous motor; PMSM; brushless electric motor
+輸送管	ゆそうかん		0	0	transport pipe; pipeline; duct
+吸収線	きゅうしゅうせん		0	0	absorption line
+蒸散計	じょうさんけい		0	0	atmometer; evaporimeter
+蒸発散	じょうはっさん		0	0	evapotranspiration
+永遠の旅人	えいえんのたびびと		0	0	perpetual traveller (traveler); permanent traveller; permanent tourist
+貸し惜しみ	かしおしみ;カシオシミ		0	1	Lyonia ovalifolia (species of plant in the Ericaceae family)
+蒸熱	じょうねつ		0	0	steaming|hot and humid; sultry
+蒸暑	じょうしょ		0	0	sultry; muggy; steamy; sticky
+箸渡し	はしわたし		0	0	passing a bone fragment from one pair of chopsticks to another while placing the remains of the deceased in a funerary urn; two people picking up the same bone fragment with chopsticks at the same time|passing food from one pair of chopsticks to another (a breach of etiquette); two people picking up the same piece of food with chopsticks at the same time
+輸入車	ゆにゅうしゃ		0	0	imported vehicle; foreign car
+輸租田	ゆそでん		0	0	taxable rice field (ritsuryo system)
+戸外制作	こがいせいさく		0	0	en plein air; plein air painting
+永垂不朽	えいすいふきゅう		0	0	one's fame or achievements being passed down eternally
+漸層法	ぜんそうほう		0	0	climax (rhetoric); gradation
+常花	とこばな		0	0	eternally flowering flower (usu. made of metal)
+戸籍名	こせきめい		0	0	one's official name; one's registered name; one's name as it appears on the family register
+核燃料デブリ	かくねんりょうデブリ		0	0	nuclear fuel debris
+常微分方程式	じょうびぶんほうていしき		0	0	ordinary differential equation
+丸走;マル走	まるそう=丸走;マルそう=マル走		0	0	biker gang
+吸着原子	きゅうちゃくげんし		0	0	adatom; adsorbed atom
+麩菓子;ふ菓子;麸菓子	ふがし		0	0	candy made from wheat gluten; wheat-gluten snack
+のし棒;延し棒;伸し棒	のしぼう		0	0	rolling pin
+伸ばし棒;のばし棒;延ばし棒	のばしぼう		0	0	rolling pin|extension bar|katakana-hiragana prolonged sound mark
+伸子;籡	しんし		0	0	temple (in a loom); tenter
+丸わかり;丸分かり;丸分り	まるわかり		0	0	understanding completely; understanding all there is to know
+蒸し煮;蒸煮	むしに		0	0	simmering after steaming|simmering (in a small amount of broth); smothering; estouffade
+常備兵役	じょうびへいえき		0	0	active and (first) reserve duty
+丸みを帯びた;丸味を帯びた	まるみをおびた		0	0	roundish; sort of round
+核分裂連鎖反応	かくぶんれつれんさはんのう		0	0	fission chain reaction
+永久運動	えいきゅううんどう		0	0	perpetual motion
+丸眼鏡	まるめがね		0	0	round frame glasses; round-lensed eyeglasses
+丸い卵も切りようで四角	まるいたまごもきりようでしかく		0	0	harsh words make the going rough; consider your words; a round egg can be cut into a square
+Ｘスポーツ	エックススポーツ		0	0	extreme sports
+炸	ザー		0	0	deep-fried
+炸子鶏	ザーヅーチー		0	0	(Chinese style) deep-fried chicken
+吸い入れる;吸いいれる;吸い容れる	すいいれる	1	0	0	to suck in; to take in; to sop up; to take up
+常軌を逸する	じょうきをいっする	s	0	0	to defy accepted norms; to go off the rails; to be eccentric
+蒸留塔	じょうりゅうとう		0	0	distillation column; distilling column
+券面額	けんめんがく		0	0	face value (of a bond, cheque, etc.); face amount
+永久就職	えいきゅうしゅうしょく		0	0	marrying to become a housewife; permanent employment (once one becomes a housewife)
+貸しを作る	かしをつくる	5	0	0	to create a debt in one's favor (e.g. by doing someone a favor); to create an obligation in one's favor
+常設展	じょうせつてん		0	0	permanent exhibition
+箸立て;はし立て	はしたて		0	0	chopstick stand|weaning ceremony
+常時雇用	じょうじこよう		0	0	full-time employment
+芸の肥やし	げいのこやし		0	0	something that will help develop one's artistic skill
+吸引性肺炎	きゅういんせいはいえん		0	0	aspiration pneumonia
+のし板;伸し板	のしいた		0	0	rolling board (for noodles, bread, mochi, etc.); pastry board
+常駐プログラム	じょうちゅうプログラム		0	0	resident program; terminate and stay resident program
+羸痩	るいそう		0	1	emaciation; weight loss
+核様体	かくようたい		0	0	nucleoid
+醸造調味料	じょうぞうちょうみりょう		0	0	fermented seasoning (e.g. mirin, cooking sake, miso)
+常温保存	じょうおんほぞん		0	0	storage at room temperature
+鶸色;ひわ色	ひわいろ		0	0	muted greenish yellow
+簸る	ひる	5	0	0	to winnow (grain)
+吸啜反射;吸てつ反射	きゅうてつはんしゃ		0	0	sucking reflex
+芸者上がり;芸者あがり;芸者上り;芸者上;藝者上がり;藝者上り	げいしゃあがり		0	0	ex-geisha; former geisha
+芸者買い;藝者買い	げいしゃかい		0	0	hiring a geisha
+芸者遊び	げいしゃあそび		0	0	being entertained by a geisha
+輸出貿易管理令	ゆしゅつぼうえきかんりれい		0	0	Export Trade Control Order
+輸出入銀行	ゆしゅつにゅうぎんこう		0	0	export-import bank
+永久失格	えいきゅうしっかく		0	0	permanent disqualification; lifetime disqualification
+芸能記者	げいのうきしゃ		0	0	entertainment journalist; entertainment reporter; gossip columnist
+芸能リポーター;芸能レポーター	げいのうリポーター=芸能リポーター;げいのうレポーター=芸能レポーター		0	0	entertainment reporter; entertainment journalist; gossip columnist
+芸術の秋	げいじゅつのあき		0	0	autumn, the best season for enjoying art
+蒸しタオル	むしタオル		0	0	steamed towel; steaming hot towel
+涸れ川	われがわ		0	0	dried-up river; wadi; dry arroyo
+蒸気ポンプ	じょうきポンプ		0	0	steam pump (esp. on a fire engine)
+丸台	まるだい		0	0	braiding stand with a circular top
+芸が細かい	げいがこまかい	i	0	0	attentive to detail; meticulous in one's work
+吸熱	きゅうねつ		0	0	absorption of heat
+吸熱反応	きゅうねつはんのう		0	0	endothermic reaction; endothermal reaction; endoergic reaction
+逸年号	いつねんごう		0	0	unofficial era name; apocryphal era name
+永続革命論	えいぞくかくめいろん		0	0	theory of permanent revolution (esp. Trotsky)
+芸術のための芸術	げいじゅつのためのげいじゅつ		0	0	art for art's sake; l'art pour l'art; ars gratia artis
+芸達者	げいだっしゃ;げいたっしゃ		0	0	versatile entertainer; all-round performer; person skilled in their craft
+綸言汗の如し;綸言汗のごとし	りんげんあせのごとし		0	0	like sweat cannot return inside the body, the word of an emperor cannot be unsaid
+常陸	ひたち		0	0	Hitachi (former province located in the major part of present-day Ibaraki Prefecture)
+芸は身を助ける	げいはみをたすける		0	0	art brings bread
+芸が身を助けるほどの不幸せ;芸が身を助けるほどの不仕合	げいがみをたすけるほどのふしあわせ		0	0	being able to live as an artist is no blessing
+常見	じょうけん		0	0	eternalism (belief in permanence of things); sassatavada
+吸いかけ;吸い掛け	すいかけ		0	0	half-finished (cigarette); half-smoked
+頸管	けいかん		0	0	cervical duct; cervical canal
+常識論	じょうしきろん		0	0	common-sense expectation; obvious conclusion; conventional wisdom; received opinion
+鶸茶	ひわちゃ		0	0	yellow-greenish light brown
+常盆	じょうぼん		0	0	established gambler's den; gambler's den in a fixed location
+吸気口	きゅうきこう		0	0	air inlet; intake vent
+吸血姫	きゅうけつき		0	0	female vampire; vampiress
+吸収合併存続会社	きゅうしゅうがっぺいそんぞくがいしゃ		0	0	surviving company (in a merger)
+吸収合併消滅会社	きゅうしゅうがっぺいしょうめつがいしゃ		0	0	absorbed company; merged corporation
+常緑植物	じょうりょくしょくぶつ		0	0	evergreen plant
+貸出券;貸し出し券;貸出し券	かしだしけん		0	0	library card
+丸きし;丸っきし	まるっきし		0	1	completely; absolutely; totally; (not) at all
+常圧	じょうあつ		0	0	normal pressure; ordinary pressure; normobaric
+伸びをする	のびをする	s	0	0	to stretch (one's body)
+クエン酸カリウム;枸櫞酸カリウム	クエンさんカリウム=クエン酸カリウム;くえんさんカリウム=枸櫞酸カリウム		0	0	potassium citrate
+丸提灯;丸ちょうちん;円提灯	まるちょうちん		0	0	round paper lantern
+丸面子;丸めんこ;丸メンコ	まるめんこ=丸面子,丸めんこ;まるメンコ=丸メンコ		0	0	round menko

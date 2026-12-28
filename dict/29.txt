@@ -1,0 +1,1108 @@
+	ゝ		0	0	repetition mark in hiragana
+朱欒;香欒;謝文	ザボン;ざぼん		0	1	pomelo (Citrus maxima); shaddock
+依願	いがん		1	0	in accordance with one's request
+依願免官	いがんめんかん		0	0	retirement at one's own request
+依拠	いきょ		1	0	dependence
+依然	いぜん		7	0	still; as yet; as it has been
+依然として	いぜんとして		5	0	still; as yet; as of old
+依存性	いぞんせい		0	0	dependence
+依存度	いぞんど		0	0	degree of dependence; dependency rate; reliance
+依託;依托	いたく		0	0	entrustment|leaning against; propping up
+依託射撃	いたくしゃげき		0	0	firing from elbow rests
+依頼	いらい		7	0	request; commission; entrusting (with a matter)|dependence; reliance
+依頼者	いらいしゃ		1	0	client; requester
+依頼状	いらいじょう		0	0	written request
+依頼心	いらいしん		0	0	spirit of dependence
+依怙	えこ		0	0	favoritism; favouritism; partiality; prejudice
+依怙贔屓;えこ贔屓;依怙贔負;依估贔屓	えこひいき		0	1	favoritism; favouritism; partiality; prejudice
+意固地;依怙地;依估地	いこじ;えこじ=依怙地,依估地		0	0	obstinate; stubborn; obdurate; headstrong
+因る;拠る;依る;由る	よる	5	5	1	to be due to; to be caused by|to depend on; to turn on|to be based on; to come from|to be based at (a location, an organization); to be headquartered at
+鬱積;欝積	うっせき		0	0	accumulation (e.g. of emotions, grievances, etc.); buildup; suppression (e.g. of anger)
+貝	かい		7	0	shellfish|seashell; shell
+貝ボタン	かいボタン		0	0	mother-of-pearl button
+貝殻;貝がら;貝殼	かいがら		6	0	seashell; shell
+貝柱	かいばしら		0	0	adductor muscle|adductor muscle of a bivalve (e.g. scallop, etc.)
+貝毒	かいどく		0	0	shellfish poison
+貝類	かいるい		0	0	shellfish
+喝采;喝さい	かっさい		1	0	cheers; applause; ovation; acclamation
+喝破	かっぱ		1	0	arguing someone down; scolding; rebuking|proclaiming (the truth); expounding
+感銘;肝銘	かんめい		6	0	deep impression
+肝;胆	きも;たん=胆;キモ		7	0	liver; innards|courage; spirit; pluck; guts|crux; essential point; key
+肝炎	かんえん		5	0	hepatitis
+肝硬変	かんこうへん		4	0	cirrhosis of the liver
+肝臓	かんぞう		7	0	liver
+肝油	かんゆ		0	0	fish-liver oil (cod, shark, etc.)
+肝要	かんよう		4	0	extremely important; essential; vital; crucial
+輝かしい;耀かしい;赫かしい;輝やかしい	かがやかしい	i	6	0	brilliant; glorious; glittering; bright
+輝かす	かがやかす	5	1	0	to light up; to brighten
+輝き;赫き;耀き	かがやき		4	0	brightness; brilliance; brilliancy; radiance
+輝く;耀く;赫く;燿く;煌く	かがやく	5	5	0	to shine; to glitter; to sparkle
+輝石	きせき		0	0	pyroxene; augite
+輝線	きせん		0	0	bright line
+輝度	きど		1	0	brightness; luminance
+輝煌帝	きこうてい		0	0	poetic word for the sun
+溝渠	こうきょ		0	0	ditch; sewer; canal
+溝鼠;どぶ鼠	どぶねずみ;ドブネズミ		0	1	brown rat (Rattus norvegicus); common rat; Norway rat|dark grey (colour, color); dark gray|secret evil-doer
+初めから;始めから	はじめから		0	0	from the beginning
+初めに;始めに	はじめに		5	0	first; firstly; first of all; to begin with|Introduction; Preface
+始めは;初めは	はじめは		0	0	at first; in the beginning; originally
+思い過ごし;思いすごし	おもいすごし		0	0	groundless fear; thinking too much; making too much of
+思いのまま	おもいのまま		0	0	as one pleases; to one's heart's content
+思いやり;思い遣り	おもいやり		7	0	consideration; thoughtfulness; sympathy; compassion
+思い過す;思い過ごす	おもいすごす	5	0	0	to think too much of; to make too much of
+思いがけず;思い掛けず	おもいがけず		0	0	unexpectedly; surprisingly
+思い詰める;思いつめる	おもいつめる	1	1	0	to think hard; to brood over; to worry too much (about); to torment oneself (with the thought of)
+思い込む;思いこむ	おもいこむ	5	6	0	to be convinced (that); to be under the impression (that); to feel sure (that); to assume (that)|to make up one's mind; to set one's heart on; to be determined (to do); to be bent on|to be obsessed (with a thought, idea, etc.); to think about obsessively
+思い残す	おもいのこす	5	1	0	to regret
+思いとどまる;思い止まる;思い止どまる	おもいとどまる	5	5	0	to give up (a plan or idea); to desist from (doing)
+思い出す;思いだす;おもい出す;思出す	おもいだす	5	6	0	to recall; to remember; to recollect
+思い巡らす;思いめぐらす	おもいめぐらす	5	0	0	to think over; to ponder; to ruminate; to reflect
+思い焦がれる;想い焦がれる;思いこがれる;想いこがれる;思い焦れる;想い焦れる	おもいこがれる	1	0	0	to pine for
+思い上がる;思いあがる	おもいあがる	5	6	0	to be conceited
+思い切った	おもいきった		0	0	bravely; drastic
+思いっきり;思いっ切り	おもいっきり		3	0	to one's heart's content; as much as one wants; as hard as one can; with all one's strength|resolution; decisiveness; determination; resignation
+思い切る;思いきる	おもいきる	5	6	0	to give up all thoughts of; to abandon; to despair of|to make up one's mind; to take a momentous decision
+思い知る	おもいしる	5	1	0	to realize; to realise
+思い直す;思いなおす	おもいなおす	5	6	0	to re-think; to think back upon; to change one's mind
+思い当たる;思いあたる;思い当る	おもいあたる	5	5	0	to suddenly understand (esp. on basis of experience or memory); to come to mind; to recall (in a flash); to be reminded of
+思い入れ;思いいれ;想い入れ;思入れ;想入れ	おもいいれ		0	0	emotional attachment|attitude (expressing emotion); meditative pose (e.g. an actor); posing for effect
+思い悩む	おもいなやむ	5	1	0	to worry about; to be worried about; to fret about; to not know what to do
+思いつき;思い付き	おもいつき		5	0	plan; idea; suggestion
+思い浮かぶ	おもいうかぶ	5	0	0	to occur to; to remind of; to come to mind
+思い返す	おもいかえす	5	1	0	to re-think; to think back upon; to change one's mind
+思い乱れる	おもいみだれる	1	0	0	to be worried about
+思い立つ;思いたつ	おもいたつ	5	1	0	to set one's mind on doing; to get the idea of doing; to make up one's mind
+思い惑う	おもいまどう	5	0	0	to be at a loss
+思える	おもえる	1	0	0	to seem; to appear likely
+思しい	おぼしい	i	0	1	appears to be; apparently
+思わず	おもわず		7	0	unconsciously; involuntarily; instinctively; reflexively
+思われる	おもわれる	1	0	0	to seem; to appear
+思案	しあん		1	0	careful thought; consideration; deliberation; reflection
+思案に余る	しあんにあまる	5	0	0	to be at wit's end; to be at a loss for what to do
+思案投首;思案投げ首	しあんなげくび		0	0	being at one's wit's end; being (quite) at a loss (what to do)
+思惟	しい;しゆい		0	0	thought; thinking; contemplation; consideration|using wisdom to get to the bottom of things; focusing one's mind; deep contemplation; concentrated thought
+思考	しこう		7	0	thought; consideration; thinking
+思索	しさく		1	0	speculation; thinking; meditation
+思春期	ししゅんき		4	0	puberty; adolescence
+思想	しそう		7	0	thought; idea; ideology
+思想犯	しそうはん		0	0	ideological offense; crime of espousing dangerous ideas; political crime; ideological offender
+思潮	しちょう		1	0	trend of thought
+思弁	しべん		0	0	speculation
+思慕	しぼ		1	0	yearning; longing for; deep affection
+思慮	しりょ		1	0	prudence; discretion; thought
+思慮深い	しりょぶかい	i	0	0	prudent; thoughtful; discreet
+思惑;思わく	おもわく		7	0	expectation; anticipation; prediction; forecast|purpose; intention; motive; ulterior motive|others' opinions of one|speculation
+思惑買い;思惑買;思わく買い	おもわくがい		0	0	speculative buying; buying long; buying on margin
+支隊;枝隊	したい		0	0	detached force; detachment
+枝	えだ		7	0	branch; bow; bough; twig
+枝垂れ柳;垂れ柳;枝垂柳	しだれやなぎ;シダレヤナギ		0	1	weeping willow (Salix babylonica)
+枝切り	えだきり		0	0	pruning
+枝接ぎ	えだつぎ		0	0	cleft grafting
+枝豆	えだまめ		1	0	edamame (green soybeans)
+枝道;岐路	えだみち		0	0	branch road; byroad; side street|digression
+枝葉末節	しようまっせつ		0	0	unimportant details; inessentials
+芝	しば		5	0	lawn; sod; turf
+芝刈り機;芝刈機;芝刈り器	しばかりき		0	0	lawnmower
+芝居	しばい		7	0	play; drama
+芝居小屋	しばいごや		1	0	playhouse; theatre; theater
+芝生	しばふ		6	0	lawn; grass
+芝草	しばくさ		1	0	lawn; sod; turf
+謝する	しゃする	s	0	0	to thank|to apologize; to apologise|to say farewell; to retreat; to retire|to refuse|to pay back; to settle old scores
+謝る	あやまる	5	6	0	to apologize; to apologise
+謝意	しゃい		4	0	gratitude; thanks
+謝罪	しゃざい		7	0	apology
+謝辞	しゃじ		1	0	thanks; apology
+謝絶	しゃぜつ		0	0	refusal
+謝肉祭	しゃにくさい		0	0	carnival (festival held before Lent)
+謝礼	しゃれい		5	0	reward; honorarium; remuneration
+初	はつ;うい		7	0	first; new
+始め;初め	はじめ		6	0	beginning; start; outset; opening|first (in line, etc.)|origin|such as ...; not to mention ...
+初めて;始めて;甫めて	はじめて		5	0	for the first time|only after ... is it ...; only when ... do you ...
+初める	そめる	1	1	0	to begin to
+初演	しょえん		5	0	first performance
+初夏	しょか;はつなつ		6	0	early summer
+初荷	はつに		0	0	first cargo of the year
+初回	しょかい		4	0	first time; first innings; initial attempt|first; initial
+初学者	しょがくしゃ		0	0	beginning student; beginner
+初釜	はつがま		0	0	first tea ceremony of New Year
+初期	しょき		7	0	early (days); initial stage|initial
+初期化	しょきか		0	0	initialization; initialisation|formatting; resetting
+初期設定	しょきせってい		0	0	default settings; initial settings; initial configuration|initialization; initialisation
+初期選択項目	しょきせんたくこうもく		0	0	initial choice
+初期段階	しょきだんかい		0	0	initial stage
+初期値	しょきち		0	0	initial value; initializing value; default value
+初期投資	しょきとうし		0	0	initial investment
+初期投資コスト	しょきとうしコスト		0	0	initial investment cost
+初級	しょきゅう		6	0	elementary level; beginner level
+初詣;初詣で;初もうで	はつもうで		5	0	first shrine visit of New Year
+初婚	しょこん		1	0	first marriage
+初産婦	しょさんぷ		0	0	primipara
+初志	しょし		0	0	original intention
+初志貫徹	しょしかんてつ		0	0	carrying out one's original intention
+初耳	はつみみ		1	0	something heard for the first time; hearing something for the first time
+初手	しょて		0	0	beginning; start
+初秋	しょしゅう;はつあき		1	0	early autumn (fall)
+初出	しょしゅつ;うぶだし		4	0	first appearance
+初春	しょしゅん;はつはる		1	0	beginning of spring|first month of the lunar calendar; New Year
+初旬	しょじゅん		5	0	first 10 days of the month
+初場所	はつばしょ		5	0	New Year's (January) tournament, held in Tokyo
+初審	しょしん		0	0	first trial
+初心	しょしん		6	0	original intention; initial resolution
+初心者	しょしんしゃ		4	0	beginner
+初雪	はつゆき		6	0	first snow (of the season); first snowfall
+初体験	はつたいけん;しょたいけん		0	0	first experience (of something)|first sexual experience
+初対面	しょたいめん		4	0	first meeting; first interview with
+初代	しょだい		5	0	first generation; founder
+初誕生	はつたんじょう		0	0	first birthday
+初段	しょだん		1	0	first rank in the senior class (in martial arts, go, etc.); lowest rank; one dan
+初潮	しょちょう		1	0	first menstruation
+初冬	しょとう;はつふゆ		1	0	early winter
+初投稿	はつとうこう		0	0	first (written) contribution
+初等	しょとう		1	0	elementary; primary
+初頭	しょとう		5	0	beginning (of a century, etc.)
+初日	しょにち;しょじつ		7	0	first day; opening day
+初日	はつひ		0	0	New Year's Day sunrise
+初日の出	はつひので		0	0	first sunrise of the year; sunrise on New Year's Day
+初乳	しょにゅう		0	0	colostrum; foremilk; first milk
+初任給	しょにんきゅう		6	0	initial salary
+初版	しょはん		4	0	first edition
+初犯	しょはん		0	0	first offence; first offense; first offender
+初歩	しょほ		6	0	basics; rudiments; elements; ABCs of ...
+初夢	はつゆめ		6	0	first dream of the year
+初夜	しょや		0	0	first night; first watch of the night; bridal night
+初恋;はつ恋	はつこい		6	0	first love; puppy love
+初老	しょろう		4	0	past middle age; nearing old age; near-elderly|age 40
+飾る;餝る;錺る;荘る	かざる	5	7	0	to decorate; to ornament; to adorn|to display; to exhibit; to put on show; to arrange|to mark (e.g. the day with a victory); to adorn (e.g. the front page); to grace (e.g. the cover)|to affect (a manner); to keep up (appearances); to embellish; to dress up
+逝去	せいきょ		1	0	death
+惜しむ;吝しむ;愛しむ	おしむ	5	6	0	to be frugal; to be sparing|to value; to hold dear|to regret (e.g. a loss); to feel sorry (for)|to be unwilling; to be reluctant
+舵;梶;楫;檝	かじ		6	0	rudder; helm
+朝;晨	あさ=朝;あした		7	0	morning|breakfast
+朝	ちょう		0	0	dynasty|reign|period; epoch; age|court|North Korea
+朝っぱら;朝っ腹	あさっぱら		0	0	early morning
+朝シャン	あさシャン		0	0	shampooing in the morning
+朝会	ちょうかい;あさかい		0	0	morning assembly; morning gathering; morning meeting
+朝刊	ちょうかん		7	0	morning newspaper
+朝顔	あさがお;アサガオ		6	0	Japanese morning glory (Ipomoea nil); picotee morning glory; ivy morning glory|funnel-shaped object; bell (e.g. of a trumpet); funnel-shaped urinal
+朝起き	あさおき		0	0	early rising
+朝稽古	あさげいこ		0	0	early-morning practice
+朝三暮四	ちょうさんぼし		0	0	being preoccupied with immediate (superficial) differences without realizing that there are no differences in substance; six of one and half a dozen of another
+朝市	あさいち		1	0	morning market
+朝焼け;朝焼	あさやけ		1	0	morning glow; sunrise colors; sunrise colours
+朝食;朝餉	ちょうしょく=朝食;あさげ;あさけ		7	0	breakfast
+朝寝	あさね		0	0	sleeping late in the morning
+朝寝坊	あさねぼう		1	0	oversleeping; late riser
+朝鮮	ちょうせん		5	0	Korea
+朝鮮語	ちょうせんご		0	0	Korean (language)
+朝鮮戦争	ちょうせんせんそう		0	0	Korean War (1950-1953)
+朝鮮半島	ちょうせんはんとう		5	0	Korean peninsula
+朝鮮民主主義人民共和国	ちょうせんみんしゅしゅぎじんみんきょうわこく		5	0	Democratic People's Republic of Korea (North Korea); DPRK
+朝早く	あさはやく		0	0	early in the morning
+朝廷	ちょうてい		1	0	Imperial Court
+朝日;旭	あさひ		7	0	morning sun
+朝飯前	あさめしまえ		0	0	very easy; piece of cake; child's play; easy as pie|before breakfast
+朝晩	あさばん		1	0	morning and evening
+朝方	あさがた		4	0	early morning; early hours; early in the morning
+朝霧	あさぎり		1	0	morning fog; morning mist
+朝夕	あさゆう;ちょうせき;ちょうじゃく;ぢょうじゃく		4	0	morning and evening|from morning until night; constantly
+朝立ち;朝勃ち;朝起ち	あさだち		0	0	erection when waking in the morning; nocturnal penile tumescence; morning glory; morning wood|early morning departure
+朝令暮改	ちょうれいぼかい		1	0	an unsettled course of action; (orders or laws) being revised often with no guiding principles
+朝礼	ちょうれい		6	0	morning assembly (at a company, school, etc.); morning gathering
+朝露	あさつゆ;ちょうろ		0	0	morning dew
+朝もや;朝靄	あさもや		0	0	morning mist
+帝;御門	みかど;ごもん=御門		5	0	emperor (of Japan); mikado|(the gates of an) imperial residence
+帝位	ていい		0	0	imperial throne; the Crown
+帝威	ていい		0	0	imperial majesty
+帝王	ていおう		1	0	sovereign; emperor; monarch
+帝王学	ていおうがく		0	0	education for governing as a monarch; kingcraft
+帝王神権説	ていおうしんけんせつ		0	0	theory of the divine right of kings
+帝王切開	ていおうせっかい		1	0	Caesarean section (Cesarean); C-section
+帝王切開術	ていおうせっかいじゅつ		0	0	Caesarean section (Cesarean); C-section
+帝冠	ていかん		0	0	imperial crown; diadem
+帝京	ていきょう		5	0	the capital
+帝業	ていぎょう		0	0	imperial task
+帝国	ていこく		7	0	empire|imperial
+帝国主義	ていこくしゅぎ		4	0	imperialism
+帝国主義的	ていこくしゅぎてき		0	0	imperialistic
+帝座	ていざ		0	0	imperial throne
+帝室	ていしつ		0	0	Imperial Family; Imperial Household
+帝都	ていと		1	0	imperial capital
+帝土	ていど		0	0	imperial domain
+帝道	ていどう		0	0	the imperial way; principles of imperial rule
+帝徳	ていとく		0	0	emperor's virtue
+帝日	ていじつ		0	0	lucky day
+帝廟	ていびょう		0	0	imperial mausoleum
+帝命	ていめい		0	0	imperial order
+帝陵	ていりょう		0	0	imperial mausoleum
+伝;伝手	つて		1	1	means of making contact; intermediary; go-between|connections; influence; pull; good offices
+伝	でん		0	0	legend; tradition|biography; life|method; way|horseback transportation and communication relay system used in ancient Japan
+伝い	づたい		0	0	along (wall, coast, river, etc.); alongside; following
+伝う	つたう	5	6	0	to go along; to walk along; to follow
+伝え	つたえ		0	0	legend; tradition
+伝える	つたえる	1	5	0	to convey; to report; to transmit; to communicate
+伝え聞く	つたえきく	5	0	0	to learn by hearsay
+伝え話	つたえばなし		0	0	legend
+伝わる	つたわる	5	6	0	to be handed down; to be introduced; to be transmitted; to be circulated
+伝音器	でんおんき		0	0	megaphone; speaking tube; sound box
+伝家	でんか		1	0	heirloom; trump card; last resort; family tradition
+伝奇	でんき		1	0	romance (fiction)
+伝奇小説	でんきしょうせつ		0	0	romance (fiction)
+伝奇的	でんきてき		0	0	legendary
+伝記	でんき		4	0	biography; life story
+伝記作者	でんきさくしゃ		0	0	biographer
+伝記物	でんきもの		0	0	biographical writings
+伝記文学	でんきぶんがく		0	0	biographical literature
+伝言板	でんごんばん		0	0	message board
+伝授	でんじゅ		1	0	(giving) instruction; initiation
+伝習	でんしゅう		0	0	undergoing training; learning
+伝書鳩;伝書バト	でんしょばと=伝書鳩;でんしょバト=伝書バト		0	0	carrier pigeon; homing pigeon
+伝承;傳承	でんしょう		4	0	handing down (information); legend; tradition; folklore
+伝承文学	でんしょうぶんがく		0	0	oral literature; folk literature
+伝世	でんせい		0	0	transmission from generation to generation
+伝声管	でんせいかん		0	0	speaking tube; voice pipe
+伝声器	でんせいき		0	0	speaking tube
+伝説	でんせつ		7	0	tradition; legend; folklore
+伝染	でんせん		6	0	contagion; infection
+伝染病	でんせんびょう		4	0	contagious disease; communicable disease; transmissible disease; infectious disease
+伝線	でんせん		0	0	run (in a stocking)
+伝奏	でんそう		0	0	delivering a message to the emperor
+伝送	でんそう		4	0	transmission; communication; circulation; dissemination
+伝送エラー	でんそうエラー		0	0	transmission error
+伝送ブロック終結	でんそうブロックしゅうけつ		0	0	end of transmission block; ETB
+伝送終了	でんそうしゅうりょう		0	0	end of transmission; EOT
+伝送制御拡張	でんそうせいぎょかくちょう		0	0	datalink escape; DLE
+伝送先	でんそうさき		0	0	destination (of transmission)
+伝送速度	でんそうそくど		0	0	transmission speed; baud rate
+伝送路	でんそうろ		0	0	line; transmission line; transmission path; transmission route
+伝達	でんたつ		6	0	transmission (e.g. news, chemical signals, electricity); communication; delivery; conveyance
+伝単	でんたん		0	0	propaganda leaflet
+伝統	でんとう		7	0	tradition; convention
+伝統的	でんとうてき		5	0	traditional; conventional
+伝導	でんどう		1	0	conduction; transmission
+伝導性	でんどうせい		0	0	conductivity
+伝導度	でんどうど		0	0	conductivity
+伝導率	でんどうりつ		0	0	conductivity
+伝道	でんどう		4	0	missionary work; proselytizing; preaching; evangelism
+伝道師	でんどうし		1	0	evangelist
+伝道者	でんどうしゃ		0	0	evangelist; evangelistic worker
+伝道集会	でんどうしゅうかい		0	0	evangelistic meeting
+伝道船	でんどうせん		0	0	missionary boat
+伝播	でんぱ;でんぱん		1	0	transmission; propagation; spread; circulation
+伝馬	てんま		0	0	post horse
+伝馬船	てんません;てんまぶね		0	0	large sculling boat
+伝搬	でんぱん		0	0	transmission; propagation; spread
+伝票	でんぴょう		4	0	chit; sales slip; voucher
+伝聞	でんぶん		1	0	hearsay; rumor; rumour; report
+伝法	でんぼう;でんぽう		1	0	teaching Buddhism; rough person; bullying; ostentatious bravado
+伝法肌	でんぼうはだ		0	0	rough-and-tumble; bullying disposition
+伝来	でんらい		1	0	ancestral; hereditary; imported; transmitted
+伝令	でんれい		1	0	delivering an order; dispatch of an order|messenger; orderly; runner
+伝令者	でんれいしゃ		0	0	herald; orderly; messenger
+膝	ひざ;ヒザ		6	0	knee|lap; knee and thigh (while sitting)
+膝蓋骨	しつがいこつ		0	0	kneecap; patella
+膝蓋腱反射	しつがいけんはんしゃ		0	0	kneecap (patellar) reflex
+膝関節	しつかんせつ		0	0	knee joint
+膝頭;膝がしら	ひざがしら		0	0	kneecap
+宝;財;貨;寳;寶	たから		7	0	treasure
+宝くじ;宝クジ;宝籤;宝鬮	たからくじ=宝くじ,宝籤,宝鬮;たからクジ=宝クジ		7	0	lottery|lottery ticket
+宝玉	ほうぎょく		0	0	jewel; precious stone; gem
+宝庫	ほうこ		4	0	treasury; treasure house; storehouse; repository|treasure trove; rich source (of)
+宝生	ほうしょう		0	0	Ratnasambhava; The Jewel-born (a dhyani-Buddha)
+宝石	ほうせき		7	0	gem; jewel; precious stone
+宝島	たからじま		0	0	treasure island
+宝箱	たからばこ		0	0	treasure chest; strongbox
+けちん坊;吝嗇ん坊	けちんぼう;けちんぼ		0	0	miser; cheapskate; skinflint
+栞;枝折り;枝折	しおり		0	1	bookmark|guidebook
+うつ病;鬱病;ウツ病;欝病	うつびょう=うつ病,鬱病,欝病;ウツびょう=ウツ病		3	0	depression
+緘口令;箝口令;かん口令;鉗口令	かんこうれい		0	0	gag order; gag rule; gag law
+臍;𦜝	へそ;ほぞ;ヘソ		5	1	navel; belly button|protrusion or depression in the middle of an object|center; centre; most important part; main point
+訝しい	いぶかしい	i	0	0	suspicious; doubtful
+訝しむ	いぶかしむ	5	0	0	to be suspicious of; to be doubtful of; to be dubious of
+訝る	いぶかる	5	0	0	to wonder; to puzzle oneself about; to feel anxious about; to suspect
+踝	くるぶし		0	1	ankle; malleolus; ankle bone
+麝香	じゃこう;ジャコウ		0	1	musk
+麝香鹿	じゃこうじか;ジャコウジカ		0	1	musk deer
+麝香水	じゃこうすい		0	0	musk water; musk scent
+麝香鼠	じゃこうねずみ;ジャコウネズミ		0	1	Asian house shrew (Suncus murinus)
+麝香猫	じゃこうねこ;ジャコウネコ		0	1	civet cat
+麝香豌豆	じゃこうえんどう		0	0	sweet peas
+依存	いぞん;いそん		5	0	dependence; reliance
+依頼人	いらいにん		0	0	client; requester
+溝	みぞ;どぶ		7	0	ditch; drain; gutter; trench|groove; tread|gap (between people, countries, etc.); gulf
+行く;逝く;往く	いく;ゆく	5	5	0	to go; to move (in a direction or towards a specific location); to head (towards); to be transported (towards)|to proceed; to take place|to pass through; to come and go|to walk|to die; to pass away
+枝葉	しよう;えだは		6	0	branches and leaves; foliage|unimportant details; nonessentials; side issue; digression
+初産	ういざん;しょざん;しょさん;はつざん		1	0	first childbirth
+朝飯;あさ飯	あさめし;あさはん		5	0	breakfast
+伝言	でんごん		6	0	verbal message; word (from someone)
+宝物;宝もの	たからもの;ほうもつ=宝物		6	0	treasure; treasured item; prized possession
+吝嗇;悋嗇	りんしょく		0	0	stinginess; miser; miserliness; selfishness
+歴青;瀝青	れきせい;チャン		0	0	asphalt; bitumen
+瞑る;暝る	つぶる;つむる	5	5	1	to close (one's eyes); to shut
+朝ご飯;朝ごはん;朝御飯	あさごはん		5	0	breakfast
+委嘱;依嘱	いしょく		4	0	commissioning; entrusting (with); request; appointment (to a position)
+初々しい;初初しい	ういういしい	i	1	0	innocent; naive; artless; unsophisticated
+うっ血;鬱血;欝血	うっけつ		0	0	blood congestion|-stasis
+鬱蒼;欝蒼	うっそう		0	0	thick; dense; luxuriant
+鬱憤;欝憤;うっ憤	うっぷん		0	0	resentment; grudge; pent-up anger; frustration
+思い;想い;念い	おもい		7	0	thought|imagination; mind; heart|desire; wish; hope; expectation|love; affection|feelings; emotion; sentiment; experience
+思いつく;思い付く	おもいつく	5	6	0	to think of; to hit upon; to come into one's mind; to be struck with an idea|to remember; to recall
+思い出;想い出;思いで;想いで;思出	おもいで		7	0	memories; recollections; reminiscence
+思う;想う;念う;憶う;懐う;惟う	おもう	5	7	0	to think; to consider; to believe; to reckon|to think (of doing); to plan (to do)|to judge; to assess; to regard|to imagine; to suppose; to dream|to expect; to look forward to
+貝割;貝割り;卵割り;卵割;穎割り;穎割	かいわり		0	0	radish sprout
+肝心;肝腎	かんじん		7	0	essential; important; crucial; vital
+勘所;肝所;甲所	かんどころ		0	0	position on the fingerboard (of a shamisen, koto, etc.)|vital point; crux
+帝闕;帝欠	ていけつ		0	0	imperial palace gate; imperial palace
+帝政;帝制	ていせい		4	0	imperial government; imperialism; monarchical rule
+伝唱;伝誦	でんしょう		0	0	tradition
+初節供;初節句	はつぜっく		1	0	baby's first annual festival
+因って;仍って;依って;依て;仍て	よって		0	1	therefore; consequently; accordingly; for that reason
+思い違い;思いちがい	おもいちがい		1	0	misunderstanding; misapprehension; false impression; misconception|to be mistaken; to have the wrong idea
+思い違いをする	おもいちがいをする	s	0	0	to misunderstand
+枝族;支族	しぞく		0	0	tribe; branch family
+思い切って;思いきって	おもいきって		7	0	resolutely; boldly; decisively; daringly
+思う存分;思うぞんぶん	おもうぞんぶん		6	0	to one's heart's content; to one's complete satisfaction; as much as one likes; heartily
+思いがけない;思い掛けない;思い掛け無い	おもいがけない	i	6	0	unexpected; contrary to expectations; by chance; casual
+思料;思量	しりょう		0	0	careful consideration; thought
+朝貢	ちょうこう		1	0	bringing tribute
+伝動	でんどう		0	0	transmission (of motive power); drive; gearing
+枝ぶり;枝振り	えだぶり		0	0	shape of a tree
+枝毛	えだげ		0	0	split end of hair
+初めまして;始めまして	はじめまして		0	1	How do you do?; I am glad to meet you
+初舞台	はつぶたい		4	0	debut; initial stage appearance
+宝典	ほうてん		0	0	precious book; handbook; thesaurus; treasury of words
+宝蔵	ほうぞう		0	0	treasure house; treasury
+貝塚	かいづか;かいずか		1	0	shell heap; shell mound; kitchen midden
+貝殻虫;介殻虫	かいがらむし;カイガラムシ		0	1	scale insect
+貝細工;貝ざいく	かいざいく		0	0	shellwork
+思議	しぎ		0	0	conjecture; guess
+思い余る;思いあまる	おもいあまる	5	1	0	to not know how to act or what to do; to be at a loss
+思い描く	おもいえがく	5	3	0	to imagine; to picture; to figure; to see
+瀝青炭;歴青炭	れきせいたん		0	0	bituminous coal
+謝恩	しゃおん		0	0	(expression of) gratitude
+芝地	しばち		0	0	grass plot
+初七日	しょなのか;しょなぬか		0	0	memorial service held on the seventh day following a person's death
+初子	ういご;はつご		1	0	first child
+初孫	ういまご;はつまご		1	0	first grandchild
+宝石店	ほうせきてん		0	0	jewelry store; jewellery store
+朝見	ちょうけん		1	0	audience with the Emperor; imperial audience
+朝野	ちょうや		0	0	government and people; those in and out of the court or government; the entire nation
+思い起こす;思い起す;思起す	おもいおこす	5	4	0	to recall; to remember
+思い思い	おもいおもい		4	0	just as (each) one likes; as (each) one pleases; as (each) one prefers; (each) in one's own way
+思い知らせる;思いしらせる	おもいしらせる	1	1	0	to make someone realize (e.g. their mistake); to bring (something) home to someone; to teach someone a lesson
+思い浮かべる	おもいうかべる	1	1	0	to be reminded of; to call to mind
+初校	しょこう		0	0	first proof; first-proof sheets
+初陣	ういじん		4	0	one's first campaign; one's first battle
+初空	はつそら;はつぞら		0	0	sky on New Year's morning
+芝居気	しばいぎ;しばいげ		0	0	theatrical
+依估	いこ;えこ		0	0	unfairness
+貝殻追放	かいがらついほう		0	0	ostracism
+貝殻骨	かいがらぼね		0	0	shoulder blade; scapula
+箝口;緘口;鉗口	かんこう;けんこう=箝口,鉗口		0	0	keeping silent; silence|restraining (speech); gagging; muzzling
+朝日影	あさひかげ		0	0	morning sunlight
+朝凪	あさなぎ		0	0	morning calm (over the ocean)
+朝来	ちょうらい		0	0	ever since morning
+朝臣	ちょうしん		0	0	courtier
+朝参り	あさまいり		0	0	early-morning visit to a temple or shrine
+朝明け	あさあけ		0	0	dawn; daybreak
+朝風	あさかぜ		0	0	morning breeze
+朝風呂	あさぶろ		0	0	morning bath
+朝政	ちょうせい		0	0	government by the imperial court
+朝帰り	あさがえり		1	0	coming home in the morning (after staying out all night)
+朝酒	あさざけ		0	0	a morning drink (of sake)
+朝家	ちょうか		0	0	the imperial family or household
+朝恩	ちょうおん		0	0	imperial blessing or favor (favour)
+朝湯;あさ湯	あさゆ		0	0	morning bath
+朝な朝な	あさなあさな		0	0	every morning
+朝賀	ちょうが		0	0	New Year's greetings or well-wishes offered by retainers to the Emperor
+朝間	あさま		0	0	during the morning
+朝駆け	あさがけ		1	0	early-morning attack
+朝潮	あさしお		0	0	morning tide
+朝敵	ちょうてき		0	0	an enemy of the court; traitor
+朝憲	ちょうけん		0	0	laws of a nation; constitution
+朝曇り	あさぐもり		0	0	a cloudy morning
+朝鮮人	ちょうせんじん		0	0	Korean person (esp. North Korean); Korean people
+朝鮮人参;朝鮮ニンジン;朝鮮にんじん	ちょうせんにんじん=朝鮮人参,朝鮮にんじん;ちょうせんニンジン=朝鮮ニンジン;チョウセンニンジン		0	0	Asian ginseng (Panax ginseng)
+朝議	ちょうぎ		0	0	court council; privy council
+伝受	でんじゅ		0	0	being initiated (e.g. into the arts); receiving instruction
+伝染性	でんせんせい		0	0	contagiousness
+伝統主義	でんとうしゅぎ		0	0	traditionalism
+伝統主義者	でんとうしゅぎしゃ		0	0	traditionalist
+謝状	しゃじょう		0	0	thank-you letter; letter of apology
+謝金	しゃきん		0	0	reward; monetary expression of thanks
+謝恩会	しゃおんかい		1	0	thank-you party
+謝罪広告	しゃざいこうこく		0	0	published apology
+膝小僧	ひざこぞう		0	0	kneecap
+膝元;膝下;ひざ元;膝許	ひざもと;しっか=膝下		0	0	near one's knee|(by) one's side; (at) one's hand|place under the protection (of one's parents, etc.); (under) the care (of)|territory of a powerful person|address used after the names of one's parents, grandparents, etc. in a letter
+膝行	しっこう		0	0	moving forward by sliding on one's knees (in the presence of high-ranking individuals)
+膝拍子	ひざびょうし		0	0	keeping time by tapping one's knees
+膝枕;膝まくら	ひざまくら		0	0	laying one's head in someone's lap
+ひざ掛け;膝掛け;膝かけ;ひざ掛;膝掛	ひざかけ		0	0	lap blanket
+膝詰め;ひざ詰め;膝づめ;膝詰	ひざづめ		0	0	(sitting) knee-to-knee; face-to-face
+膝詰め談判	ひざづめだんぱん		0	0	direct negotiations; pressing a demand with a face-to-face talk
+宝刀	ほうとう		1	0	treasured sword
+宝貝	たからがい;タカラガイ		0	1	cowrie; cowry
+宝物殿	ほうもつでん		0	0	(shrine) repository or treasure house; (shrine) sanctuary
+宝冠	ほうかん		1	0	diadem; jeweled crown
+宝冠章	ほうかんしょう		0	0	Orders of the Precious Crown; Orders of the Sacred Crown
+宝剣	ほうけん		0	0	treasured sword
+宝船	たからぶね		0	0	treasure ship|picture of a treasure ship bearing the Seven Gods of Good Fortune
+宝殿	ほうでん		0	0	(shrine) repository or treasure house; (shrine) sanctuary
+宝器	ほうき		0	0	treasured article or vessel; outstanding individual
+宝鑑	ほうかん		0	0	superb or valuable book
+肝いり;肝入り;肝煎;肝煎り;胆煎り	きもいり		0	0	good offices; auspices; sponsorship; help|village official (during the Edo period)
+肝心要;肝腎要	かんじんかなめ		0	0	crucial; key; most important; main (point)
+肝吸い;肝吸;きも吸;きも吸い	きもすい		0	0	eel-liver soup
+肝胆	かんたん		0	0	the liver and gall bladder; one's inner being
+肝試し;肝だめし;胆試し	きもだめし		0	0	test of courage (e.g. at a frightening place such as a graveyard); dare
+肝っ魂;肝ったま;肝魂;肝玉;肝っ玉;胆玉	きもったま;きもだま=肝魂,肝玉,胆玉		0	0	guts; pluck; nerve; spirit
+悋気;吝気;りん気	りんき		0	0	jealousy
+吝嗇家	りんしょくか		0	0	miser
+鬱金;欝金	うこん;ウコン		0	1	turmeric (Curcuma domestica)
+初一念	しょいちねん		0	0	original intention
+初口	しょくち		0	0	beginning
+初生	しょせい		0	0	firstborn; first-produced; newborn
+初生り	はつなり		0	0	first fruits
+初生児	しょせいじ		0	0	newborn baby
+初氷	はつごおり		0	0	first ice of winter
+初号	しょごう		0	0	first number (e.g. issue of a magazine)|No. 1 type
+初年	しょねん		4	0	first year; early years (of a reign or era)
+初年兵	しょねんへい		0	0	new or raw recruit
+初役	はつやく		0	0	first role
+初花	はつはな;ういばな		0	0	first flower of the season or year; first flowering on a plant|first menstruation|woman who has just reached adulthood
+初見	しょけん		1	0	seeing for the first time; first sight; first meeting|sight-reading
+初乗り	はつのり		0	0	first ride (in a new vehicle, in the new year, etc.)|base-fare zone; starting fare; base fare
+初乗り料金	はつのりりょうきん		0	0	base fare for a bus or train or taxi
+初物	はつもの		1	0	first of the season (e.g. produce, catch)|virgin
+初発	しょはつ		0	0	start; first departure
+初盆	はつぼん		0	0	first Bon Festival following the death of a family member
+初姿	はつすがた		0	0	first wearing (of kimono) in the New Year
+初音	はつね		1	0	first warbling heard in a New Year
+初航海	はつこうかい		0	0	maiden voyage
+初速	しょそく		0	0	initial velocity
+初経	しょけい		0	0	menarche; first menstruation
+初湯	はつゆ		0	0	first bath of the year|first bath in one's life (i.e. for a baby)
+初等科	しょとうか		0	0	elementary course
+初等教育	しょとうきょういく		1	0	elementary education
+初診	しょしん		1	0	initial medical examination
+初診料	しょしんりょう		0	0	fee for an initial medical examination
+初穂;初穗	はつほ;はつお		0	0	first ears of rice of the season; first crops of the season; first harvest of the season|offering (to the gods)
+初霜	はつしも		0	0	first frost of the year
+初顔合わせ	はつかおあわせ		1	0	first meeting; first contest between
+枝折戸;枝折り戸;柴折戸	しおりど		0	0	garden gate made of branches and twigs; wicket gate
+しだれ桜;枝垂桜;枝垂れ桜;垂れ桜	しだれざくら;シダレザクラ		0	0	weeping cherry (Prunus spachiana); shidare cherry
+芝刈り;芝刈	しばかり		0	0	lawn mowing
+芝海老;芝エビ;芝えび	しばえび=芝海老,芝えび;しばエビ=芝エビ;シバエビ		0	0	shiba shrimp (prawn, Metapenaeus joyneri)
+思いの丈;思いのたけ	おもいのたけ		0	0	one's whole heart; everything one feels
+思い出し笑い	おもいだしわらい		0	0	laughing while reminiscing
+思弁哲学	しべんてつがく		0	0	speculative philosophy
+思し召し;思召;おぼし召し	おぼしめし		0	0	thoughts; opinion; (one's) discretion|however much money you wish to give (as alms, a fee at a museum, etc.)|fondness (for a significant other, etc.; often used teasingly); love; fancy; liking
+思いのほか;思いの外	おもいのほか		0	0	unexpectedly; surprisingly; unexpected
+思い込み;思いこみ	おもいこみ		1	0	wrong impression; subjective impression; assumption; prejudice
+思考力	しこうりょく		0	0	ability to think
+思念	しねん		0	0	thought
+思い者	おもいもの		0	0	sweetheart
+思索的	しさくてき		0	0	contemplative; meditative
+思わせぶり;思わせ振り	おもわせぶり		0	0	significant; suggestive; insinuating; meaningful|words or behaviour that hints at a deeper meaning
+思い通り;思いどおり	おもいどおり		0	0	as one expects; as one wants; to one's satisfaction; as one sees fit
+思いなしか;思い做しか	おもいなしか		0	0	imagination
+思うつぼ;思うツボ;思う壷;思う壺	おもうつぼ=思うつぼ,思う壷,思う壺;おもうツボ=思うツボ		0	0	one's wishes; one's expectations|just as expected
+思惑師	おもわくし		0	0	speculator
+思惑違い	おもわくちがい		0	0	miscalculation; disappointment
+思想界	しそうかい		0	0	world of ideas
+思想家	しそうか		0	0	thinker
+思想劇	しそうげき		0	0	play dealing with ideas
+思想警察	しそうけいさつ		0	0	thought police
+思う様;思うさま	おもうさま		0	0	to one's heart's content
+思うまま;思う儘	おもうまま		0	0	as one wishes; as one pleases; to one's heart's content
+どぶ川;溝川	どぶがわ		0	0	ditch with running water; drainage channel
+溝水	どぶみず		0	0	ditch water
+ドブ板;どぶ板;溝板	どぶいた=どぶ板,溝板;ドブいた=ドブ板		0	0	boards covering a ditch (drainage, sewage, etc.)
+肝胆相照らす;肝胆相照す	かんたんあいてらす	5	0	0	to be profoundly compatible; to be inseparable; to be so close as to reveal to each other the bottom of one's heart
+思い入る	おもいいる	5	0	0	to ponder; to contemplate
+思い及ぶ	おもいおよぶ	5	0	0	to hit upon something
+思い合う	おもいあう	5	0	0	to love one another
+思い合わせる;思い合せる	おもいあわせる	1	0	0	to consider (all the circumstances); to bear (a number of things) in mind
+思い至る;思い到る;想い至る;想い到る	おもいいたる	5	0	0	to realize; to realise; to hit upon something
+思い回す	おもいまわす	5	0	0	to ponder; to recall
+思い定める	おもいさだめる	1	0	0	to make up one's mind; to be determined
+思い寄る	おもいよる	5	0	0	to recall; to hit upon...; to occur to (one)|to feel the call of ...
+思い設ける	おもいもうける	1	0	0	to anticipate; to expect
+思いやる;思い遣る	おもいやる	5	3	0	to be considerate; to sympathize with; to sympathise with
+思いもよらない;思いも寄らない	おもいもよらない	i	0	0	unexpected; unforeseen; inconceivable
+思い煩う;思いわずらう	おもいわずらう	5	0	0	to worry about; to be vexed
+思案に暮れる	しあんにくれる	1	0	0	to be lost in thought
+宝の持ち腐れ	たからのもちぐされ		0	0	pearls thrown before swine; unused possession; useless possession; waste of talent
+朝夕の行	あさゆうのぎょう		0	0	morning and evening services
+謝り	あやまり		1	0	excuse; apology
+依願退職	いがんたいしょく		0	0	retirement at one's own request
+枝分かれ	えだわかれ		0	0	ramification; branching off
+枝を剪る	えだをきる	5	0	0	to prune a tree
+枝を矯める	えだをためる	1	0	0	to straighten a branch
+思い出の記	おもいでのき		0	0	one's memoirs|keepsake (not from a dead person)
+思い出話	おもいでばなし		1	0	reminiscent talk
+思いを致す;思いをいたす	おもいをいたす	5	0	0	to think of; to give one's thought to
+輝き渡る	かがやきわたる	5	0	0	to shine out far and wide
+活を入れる;喝を入れる	かつをいれる	1	0	0	to apply the art of resuscitation (in judo, etc.)|to breathe life into; to stimulate; to encourage someone; to give someone a pep talk
+肝葉	かんよう		0	0	lobe of the liver
+輝輝;輝々	きき		0	0	brilliance
+肝に銘じる	きもにめいじる	1	0	0	to be deeply impressed; to take to heart; to engrave on one's heart; to bear in mind
+肝を冷やす;きもを冷やす	きもをひやす	5	0	0	to be struck with terror; to be terrified; to be scared to death
+芝居がかる;芝居掛かる;芝居掛る	しばいがかる	5	0	0	to be affected; to be theatrical; to be pompous
+芝居の筋	しばいのすじ		0	0	plot of a play
+芝居を打つ	しばいをうつ	5	0	0	to play a trick; to put up a false show; to deceive someone|to put on a play; to present a play; to give a play
+初葉	しょよう		0	0	beginning of an epoch; initial period
+朝食を出す	ちょうしょくをだす	5	0	0	to serve breakfast
+伝って登る	つたってのぼる	5	0	0	to shin up; to climb up
+帝劇	ていげき		0	0	The Imperial Theater
+伝染を防ぐ	でんせんをふせぐ	5	0	0	to prevent infection
+初に	はつに		0	0	for the first time
+初巳	はつみ		0	0	first Serpent day of the year
+貝独楽	べいごま;べえごま;ばいごま;ベーゴマ;べーごま		0	1	spinning top (traditionally made of Japanese babylon shell)
+膝の皿	ひざのさら		0	0	kneecap
+膝を崩す	ひざをくずす	5	0	0	to sit at ease
+膝を交えて	ひざをまじえて		0	0	intimately; sitting knee to knee
+宝算	ほうさん		0	0	the Emperor's age
+宝塔	ほうとう		0	0	two-storied Buddhist tower
+溝がある;溝が有る	みぞがある	5	0	0	to be estranged
+溝形鋼	みぞがたこう		0	0	channel (type of section steel)
+溝掘り機	みぞほりき		0	0	ditching machine
+溝レール	みぞレール		0	0	grooved rail
+伝達特性	でんたつとくせい		0	0	transfer characteristic
+伝達関数	でんたつかんすう		0	0	transfer function
+依存症	いぞんしょう;いそんしょう		3	0	dependence (on alcohol, drugs, etc.)
+肝臓がん;肝臓癌	かんぞうがん		0	0	liver cancer
+溝泥	どぶどろ		0	0	ditch mud
+初等数学	しょとうすうがく		0	0	elementary mathematics
+初飛行	はつひこう		0	0	maiden flight (e.g. of an aircraft)
+初戦	しょせん		5	0	first match (in a series)
+伝承叙事詩	でんしょうじょじし		0	0	oral epic
+伝導体	でんどうたい		0	0	conductor; transmitter
+宝石商	ほうせきしょう		0	0	jeweler; gem dealer; jeweler's (jewelry) shop
+宝石箱	ほうせきばこ		0	0	jewel box; jewelry box; jewelry case; casket
+初球	しょきゅう		5	0	pitcher's first pitch (to batter)
+疝気	せんき		0	0	colic
+宝飾	ほうしょく		4	0	jewels and ornaments; jewelry; jewellery
+依存効果	いそんこうか		0	0	dependence effect
+貝殻状割れ口	かいがらじょうわれくち		0	0	conchoidal fracture
+貝杓子	かいじゃくし		0	0	shell ladle
+肝吸虫	かんきゅうちゅう		0	0	Chinese liver fluke (Clonorchis sinensis); Oriental liver fluke
+肝臓移植	かんぞういしょく		0	0	liver transplantation
+肝機能	かんきのう		0	0	liver function
+肝不全	かんふぜん		0	0	liver failure
+思想の自由	しそうのじゆう		0	0	freedom of thought
+思想的	しそうてき		0	0	ideological
+初犯者	しょはんしゃ		0	0	first offender
+思う壺にはまる;思う壷にはまる;思うつぼにはまる	おもうつぼにはまる	5	0	0	to turn out just as one wished; to play into the hands (of)
+思し召す;思召す;思しめす;思し食す;思食す	おぼしめす	5	0	0	to think (only used to speak of others)|to turn one's attention toward (only used to speak of others); to have feelings for (only used to speak of others)|to honour the target of one's emotions
+思わしい	おもわしい	i	0	0	suitable; satisfactory; desirable
+思わしくない	おもわしくない	i	0	0	disappointing; unsatisfactory; unsuitable
+初年度	しょねんど		0	0	first year; initial (year)
+吝かでない;吝かで無い	やぶさかでない	i	0	1	ready (to do); willing
+朝鮮朝顔	ちょうせんあさがお		0	0	thorn apple; jimsonweed; Datura stramonium
+吝ん坊	しわんぼう		0	0	miser
+思わぬ幸運	おもわぬこううん		0	0	godsend; big win
+初土俵	はつどひょう		0	0	first tournament for a wrestler
+初優勝	はつゆうしょう		0	0	first championship win (esp. sumo)
+初っ切り	しょっきり		0	0	comic sumo performance
+初日を出す	しょにちをだす	5	0	0	to achieve one's first victory after a string of losses
+朝な夕な	あさなゆうな		0	0	morning and evening
+思えてならない	おもえてならない		0	0	cannot help feeling that; cannot help thinking that
+思慮分別	しりょふんべつ		0	0	discreet and well-advised judgment; wise and mature judgment; making judgment with prudence
+躄;膝行	いざり		0	0	crawling on the ground; shuffling on one's knees|cripple
+躄る;膝行る	いざる	5	0	1	to shuffle (on one's bottom or knees); to crawl|to shift position (of an object)
+鬱;欝	うつ		3	1	depression; low spirits
+初;初心;産;生	うぶ		0	1	innocent; naive; unsophisticated; inexperienced|birth-
+朝風	ちょうふう		0	0	period style
+初っ端;初っぱな	しょっぱな		0	1	(very) beginning; start
+朝々暮々;朝朝暮暮	ちょうちょうぼぼ		0	0	every morning and evening
+思想信条	しそうしんじょう		0	0	one's thought and beliefs
+朝雲暮雨	ちょううんぼう		0	0	sexual liaison
+枝角	えだづの;えだつの		0	0	antler (deer, etc.)
+依代;依り代;憑代	よりしろ		0	0	object representative of a divine spirit; object to which a spirit is drawn or summoned; object or animal occupied by a kami
+思いきや	おもいきや		0	0	contrary to expectations; or so we thought, but ...
+輝安鉱	きあんこう		0	0	stibnite (mineral); antimonite
+カツ上げ;喝上げ	カツあげ=カツ上げ;かつあげ=喝上げ;カツアゲ		0	1	extortion; shakedown
+吝か	やぶさか		0	0	reluctant; hesitant
+思いあぐねる;思い倦ねる	おもいあぐねる	1	0	0	to think something over and over; to rack one's brains; to be at a loss
+思い迷う	おもいまよう	5	0	0	to be unable to make up one's mind; to be undecided
+思わせる	おもわせる	1	0	0	to make somebody believe (something); to give somebody the impression
+思わぬ	おもわぬ		0	0	unexpected; unforeseen
+穎割れ大根;貝割れ大根	かいわれだいこん		0	0	(white) radish sprouts
+枝	し		0	0	counter for long, thin things (i.e. swords)
+初刷;初刷り;初摺;初摺り	しょずり;しょさつ=初刷;はつずり		0	0	first print (run)|first print of the new year (esp. newspaper printed on January 1)
+宝飾品	ほうしょくひん		0	0	jewelry; jewellery
+帝国議会	ていこくぎかい		0	0	Imperial Diet; legislative assembly of Japan (1889-1947)|Imperial Diet; legislative assembly of the Holy Roman Empire
+膝皿貝;火皿貝;石鼈;爺が背	ひざらがい=膝皿貝,火皿貝,石鼈;じいがせ=石鼈,爺が背;ヒザラガイ		0	1	chiton (any marine mollusk of the class Polyplacophora); sea cradle|Japanese chiton (Acanthopleura japonica)
+宝亀	ほうき		0	0	Hōki era (770.10.1-781.1.1)
+宝治	ほうじ		0	0	Hōji era (1247.2.28-1249.3.18)
+宝徳	ほうとく		0	0	Hōtoku era (1449.7.28-1452.7.25)
+宝永	ほうえい		0	0	Hōei era (1704.3.13-1711.4.25)
+宝暦	ほうれき;ほうりゃく		0	0	Hōreki era (1751.10.27-1764.6.2)
+朝鮮征伐	ちょうせんせいばつ		0	0	Imjin War (1592-1597)
+朝鮮出兵	ちょうせんしゅっぺい		0	0	Imjin War (1592-1597)
+朝鮮動乱	ちょうせんどうらん		0	0	Korean War (1950-1953)
+朝鮮事変	ちょうせんじへん		0	0	Korean War (1950-1953)
+宝珠	ほうじゅ;ほうしゅ		0	0	precious orb|Cintamani stone; wish-fulfilling jewel|hōju; uppermost spherical part of a pagoda finial
+溝酸漿	みぞほおずき		0	0	monkey flower (plant); mimulus (plant) (Mimulus nepalensis var. japonicus)
+肝疾患	かんしっかん		0	0	liver disease
+思いがする	おもいがする	s	0	0	to feel as though ...
+思いを馳せる;思いをはせる	おもいをはせる	1	0	0	to think about; to send one's heart out to; to give more than a passing thought to; to think of something far away
+思いを寄せる;想いを寄せる;想いをよせる;思いをよせる	おもいをよせる	1	0	0	to give one's heart to; to fall in love|to turn one's mind towards; to think of
+思いを晴らす	おもいをはらす	5	0	0	to get one's revenge
+肝を据える	きもをすえる	1	0	0	to do with determination
+肝をつぶす;肝を潰す	きもをつぶす	5	0	0	to be frightened out of one's wits; to be amazed; to be astounded; to be stunned
+朝食後	ちょうしょくご		0	0	after breakfast
+輝銅鉱	きどうこう		0	0	vitreous copper; copper glance; chalcocite
+伝言ゲーム	でんごんゲーム		0	0	Chinese whispers; telephone (game)
+貝合わせ;貝合せ	かいあわせ		0	0	kai-awase; Heian period shell-matching game|kai-awase; Heian period shell comparison game|tribadism; tribbing
+思い当たるふしがある;思い当たる節がある	おもいあたるふしがある	5	0	0	to have something (likely) come to mind; to be reminded of something; to understand a point
+初歩的	しょほてき		0	0	elementary; basic; rudimentary
+肝癌;肝がん;肝ガン	かんがん=肝癌,肝がん;かんガン=肝ガン		0	0	liver cancer (esp. hepatoma)
+肝炎ウイルス	かんえんウイルス		0	0	hepatitis virus
+初期症状	しょきしょうじょう		0	0	initial symptom
+伝家の宝刀を抜く	でんかのほうとうをぬく	5	0	0	to employ one's secret weapon; to play one's trump card; to use the ace up one's sleeve
+思っても見ない;思ってもみない	おもってもみない	i	0	0	unexpected; unforeseen; inconceivable
+肝細胞	かんさいぼう		0	0	hepatocyte; liver cell
+初売り	はつうり		3	0	first business conducted by retailers in the New Year
+初買い	はつがい		0	0	going shopping on January 2
+依存状態	いぞんじょうたい		0	0	state of dependence
+肝機能障害	かんきのうしょうがい		0	0	impairment of liver function
+朝一番	あさいちばん		3	0	first thing in the morning
+箝口令をしく;箝口令を敷く;緘口令を敷く	かんこうれいをしく	5	0	0	to impose a gag order; to hush up; to order someone not to mention something
+帝揚羽	みかどあげは;ミカドアゲハ		0	1	common jay (species of swallowtail butterfly, Graphium doson)
+朝鮮蟷螂	ちょうせんかまきり		0	0	narrow-winged mantis
+伝え反り	つたえぞり		0	0	underarm forward body drop
+朝一;朝イチ	あさいち=朝一;あさイチ=朝イチ		0	0	first thing in the morning
+朝日新聞	あさひしんぶん		0	0	Asahi Shimbun (newspaper)
+伝統文化	でんとうぶんか		3	0	traditional culture
+初期の結核	しょきのけっかく		0	0	incipient tuberculosis; initial-stage tuberculosis
+帝国主義者	ていこくしゅぎしゃ		0	0	imperialist
+朝霧草	あさぎりそう		0	0	silvermound aretemisia
+朝自習	あさじしゅう		0	0	studying in the morning (by oneself); brief "self-study" period before morning classes begin
+枝尺	えだしゃく		0	0	geometer moth; geometrid (of the Ennominae subfamily)
+依存関係	いぞんかんけい		0	0	dependence (relationship); dependency (relationship)
+初会合	はつかいごう		0	0	first meeting
+朝鮮縞栗鼠	ちょうせんしまりす		0	1	Korean chipmunk (Tamias sibiricus barberi)
+貝蛸	かいだこ;カイダコ		0	1	greater argonaut (species of paper nautilus, Argonauta argo)
+芝桜	しばざくら;シバザクラ		0	1	moss phlox (Phlox subulata); moss pink
+朝鮮鮒	ちょうせんぶな;チョウセンブナ		0	1	roundtail paradisefish (Macropodus ocellatus)
+Ν;ν	ニュー		0	0	nu
+溝五位	みぞごい;ミゾゴイ		0	1	Japanese night heron (Gorsachius goisagi)
+初編;初篇	しょへん		0	0	volume one; first volume
+飾り車;餝り車	かざりぐるま		0	0	carriage beautifully decorated with gold, silver, gems, etc., for use by Heian era nobles at festivals and like activities
+初子	はつね		0	0	first Day of the Rat of the New Year|first Day of the Rat of the month (esp. of the 11th month)
+磽确;墝埆	こうかく;ぎょうかく		0	1	stony, fallow land
+宝さかって入る時はさかって出る	たからさかっているときはさかってでる		0	0	ill-gotten gains fade as fast as they were obtained
+宝の山に入りながら手を空しくして帰る	たからのやまにいりながらてをむなしくしてかえる		0	0	to have a good opportunity only to let it slip from your grasp; to come home empty-handed despite having entered treasure mountain
+宝は湧き物	たからはわきもの		0	0	those who seek riches will find them; fortune comes to those who seek it
+貝偏	かいへん		0	0	kanji "shell" radical at left
+思考回路	しこうかいろ		0	0	patterns of thinking; train of thought
+帝釈天	たいしゃくてん		0	0	Śakra (Deva); Shakra; Indra; Shakra Devanam Indra
+芝麻醤	チーマージャン		0	0	Chinese sesame paste
+宝蔵院流	ほうぞういんりゅう		0	0	Hozoin-ryu (school of sojutsu)
+初挑戦	はつちょうせん		3	0	first challenge; first try
+輝石安山岩	きせきあんざんがん		0	0	pyroxene andesite
+伝令ＲＮＡ	でんれいアールエヌエー		0	0	messenger RNA; mRNA
+思うがまま	おもうがまま		0	0	to one's heart's content or satisfaction
+膝蓋腱	しつがいけん		0	0	patellar tendon
+禊萩;溝萩	みそはぎ;みぞはぎ;ミソハギ;ミゾハギ		0	1	Lythrum anceps (species of loosestrife)
+どぶに捨てる;溝に捨てる	どぶにすてる	1	0	0	to throw down the drain; to waste
+思いもかけない;思いも掛けない	おもいもかけない	i	0	0	unexpected; contrary to expectations; unforeseen
+伝統的建造物群保存地区	でんとうてきけんぞうぶつぐんほぞんちく		0	0	traditional architectures preservation district
+伝統的論理学	でんとうてきろんりがく		0	0	traditional logic
+朝鮮蓬	ちょうせんよもぎ;チョウセンヨモギ		0	1	Chinese mugwort (Artemisia argyi); Argy wormwood; Argy's wormwood
+謝謝;謝々	シェシェ;シエシエ		0	0	thanks; thank you
+思いやられる;思い遣られる	おもいやられる	1	0	0	to be worried about; to be concerned about
+宝飾店	ほうしょくてん		0	0	jewellers
+朝日る	あさひる;アサヒる	5	0	1	to fabricate (stories); to make up
+ケチ臭い;けち臭い;吝嗇臭い	ケチくさい=ケチ臭い;けちくさい=けち臭い,吝嗇臭い	i	0	0	mean; stingy
+初動捜査	しょどうそうさ		0	0	initial investigation (by police)
+宝瓶宮	ほうへいきゅう		0	0	Aquarius (11th zodiacal sign); the Water Bearer; the Water Carrier
+思ってもいない	おもってもいない	i	0	0	unanticipated; unexpected
+貝多羅葉	ばいたらよう;ばいたらば		0	0	pattra (palmyra leaves used in Ancient India for writing upon)
+宝冠大綬章	ほうかんだいじゅしょう		0	0	Grand Cordon of the Order of the Precious Crown
+宝冠牡丹章	ほうかんぼたんしょう		0	0	Order of the Precious Crown, Peony
+宝冠白蝶章	ほうかんしろちょうしょう		0	0	Order of the Precious Crown, Butterfly
+宝冠藤花章	ほうかんとうかしょう		0	0	Order of the Precious Crown, Wistaria
+宝冠杏葉章	ほうかんきょうようしょう		0	0	Order of the Precious Crown, Apricot
+宝冠波光章	ほうかんはこうしょう		0	0	Order of the Precious Crown, Ripple
+伝染性単核球症	でんせんせいたんかくきゅうしょう		0	0	infectious mononucleosis; mono; glandular fever
+宝探し;宝さがし;宝捜し	たからさがし		0	0	treasure hunting; treasure hunt|lucky dip; game involving finding hidden prizes from a sand box, barrel of leaves, etc.
+肝蛭	かんてつ		0	0	sheep liver fluke (Fasciola hepatica)
+宝石羽太	ほうせきはた;ホウセキハタ		0	1	brown-spotted grouper (Epinephelus chlorostigma)
+初宮参り	はつみやまいり		0	0	first visit of a child to the shrine of its tutelary deity (usu. when the child is about 30 days old)
+貝	ばい;バイ		0	1	Japanese babylon (species of shelled mollusk, Babylonia japonica); Japanese ivory shell|spinning top (traditionally made from a Japanese babylon shell)
+初出場	はつしゅつじょう		0	0	debut
+帝国兵	ていこくへい		0	0	imperial soldier
+思いやり予算;思い遣り予算	おもいやりよさん		0	0	omoiyari yosan; appreciation payment; financial support towards welfare benefits and allowances of U.S. forces stationed in Japan
+朝型	あさがた		0	0	morning (person)
+思案顔	しあんがお		0	0	pensive (or worried) look on one's face
+宝字	ほうじ		0	0	kanji for "takara" (impressed on the obverse of a coin)
+朝練	あされん		0	0	morning training (e.g. before school)
+朝鮮料理	ちょうせんりょうり		0	0	Korean food; Korean cooking
+朝鮮鼬	ちょうせんいたち;チョウセンイタチ		0	1	Korean yellow weasel (Mustela sibirica coreana)
+宝号	ほうごう		0	0	name (of a buddha or bodhisattva)
+初期エンドソーム	しょきエンドソーム		0	0	early endosome
+依存適合性	いぞんてきごうせい		0	0	dependent conformance
+輝度信号	きどしんごう		0	0	luminance signal; Y signal
+初期デフォルト	しょきデフォルト		0	0	initial default
+初期化コード	しょきかコード		0	0	initialization code
+初期化プログラム	しょきかプログラム		0	0	initial program
+初期化子	しょきかし		0	0	initializer
+初期化部	しょきかぶ		0	0	initialization section
+初期画面	しょきがめん		0	0	opening screen
+初期刊本	しょきかんぼん		0	0	incunabulum
+初期故障	しょきこしょう		0	0	initial failure
+初期条件モード	しょきじょうけんモード		0	0	initial condition mode; reset mode
+初期状態	しょきじょうたい		0	0	initial state
+初期値設定プログラム単位	しょきちせっていプログラムたんい		0	0	block data program unit
+初期点	しょきてん		0	0	initial point
+初期不良	しょきふりょう		0	0	early failure
+初期連結集合	しょきれんけつしゅうごう		0	0	initial link set
+伝送スピード	でんそうスピード		0	0	transmission speed
+伝送パス	でんそうパス		0	0	transmission path
+伝送経路遅延	でんそうけいろちえん		0	0	transmission path delay; one-way propagation time
+伝送故障	でんそうこしょう		0	0	transmission fault
+伝送制御プロトコル	でんそうせいぎょプロトコル		0	0	Transmission Control Protocol; TCP
+伝送制御文字	でんそうせいぎょもじ		0	0	transmission control character
+伝送損失	でんそうそんしつ		0	0	transmission loss
+伝送遅延	でんそうちえん		0	0	transmission delay
+伝送遅延変動	でんそうちえんへんどう		0	0	transmission delay variation
+伝送品質	でんそうひんしつ		0	0	transmission quality
+伝送路長	でんそうろちょう		0	0	link length
+伝達コスト	てんたつコスト		0	0	transmission cost
+伝達情報量	でんたつじょうほうりょう		0	0	transinformation (content); transferred information; transmitted information; mutual information
+伝播側	でんぱんそく		0	0	propagation law
+伝播遅延	でんぱちえん		0	0	propagation delay
+伝搬遅延	でんぱんちえん		0	0	propagation delay
+伝票発行処理	でんぴょうはっこうしょり		0	0	billing
+思うに;惟うに	おもうに		0	0	presumably; conceivably; in my opinion; in my view
+喝	かつ		0	0	exclamation used to scold practitioners (in Zen)|scolding or threatening with a shout
+思い立ったが吉日	おもいたったがきちじつ;おもいたったがきちにち		0	0	no time like the present; make hay while the sun shines; it's an auspicious day (for doing it) when you've just had the idea
+吝い	しわい	i	0	1	stingy; cheap; very frugal
+朝鮮連翹;朝鮮連ぎょう	ちょうせんれんぎょう;チョウセンレンギョウ		0	1	Korean golden bells; Forsythia vahl
+貝母	ばいも;バイモ		0	1	fritillary; Fritillaria verticillata var. thunbergii
+思いを遂げる;想いを遂げる	おもいをとげる	1	0	0	to achieve one's desire
+朝っぱらから	あさっぱらから		0	0	very early in the morning; so early in the morning; at this ungodly hour
+帝国憲法	ていこくけんぽう		0	0	Meiji Constitution (Constitution of the Empire of Japan)
+思いがち;思い勝ち	おもいがち		0	0	apt to think; tend to think
+依頼書	いらいしょ		0	0	written request; request for ...; application for ...
+謝す	しゃす	5	0	0	to thank|to apologize; to apologise|to say farewell; to retreat; to retire|to refuse|to pay back; to settle old scores
+思考様式	しこうようしき		0	0	way of thinking; thought pattern; thinking pattern
+喝食	かっしき;かしき;かつじき		0	0	announcing meals (at a Zen monastery); meal announcer|noh mask resembling a young attendant who announces mealtimes in a Zen monastery
+思考の原理	しこうのげんり		0	0	principle of thought (logic)
+初座	しょざ		0	0	first half of a tea ceremony (in which the charcoal is set and light food served)
+思う念力岩をも通す;思う念力岩をも徹す	おもうねんりきいわをもとおす		0	0	where there is a will, there is a way
+初心忘るべからず;初心忘る可からず	しょしんわするべからず		0	0	we were all beginners once; never lose your humility; don't let success get to your head; don't forget where you came from
+朝起きは三文の徳	あさおきはさんもんのとく		0	0	the early bird catches the worm
+膝が笑う	ひざがわらう	5	0	0	to have one's knees be about to give way
+思う事言わねば腹膨る	おもうこといわねばはらふくる		0	0	if you don't speak your mind, you'll feel uneasy afterwards
+初めとする	はじめとする	s	0	1	commencing with; including
+初心者マーク	しょしんしゃマーク		0	0	sticker for new car drivers (green and yellow)
+初心運転者標識	しょしんうんてんしゃひょうしき		0	0	sticker for new car drivers (green and yellow)
+転手;点手;伝手	てんじゅ		0	0	tuning peg (on a biwa or shamisen)
+輝点	きてん		0	0	light spot (e.g. blip on radar); always-on pixel (as a defect in LCD screens, etc.); calescence point
+思い出深い	おもいでぶかい	i	0	0	profoundly memorable
+朝鮮鐘	ちょうせんしょう;ちょうせんがね		0	0	Korean bell
+うつ状態;鬱状態;欝状態	うつじょうたい		0	0	depressive state (e.g. of manic depression); depressive condition
+伝達会社	でんたつかいしゃ		0	0	(power, electricity) transmission company
+朝ドラ	あさドラ		0	0	morning soap opera; morning television serial
+思い切らせる	おもいきらせる	1	0	0	to dissuade; to change someone's mind; to make someone give up the idea of
+伝統中国医学	でんとうちゅうごくいがく		0	0	traditional Chinese medicine
+麝香腺	じゃこうせん		0	0	musk gland
+初度	しょど		0	0	first-time; initial
+初度適用	しょどてきよう		0	0	first-time adoption; initial application (e.g. of a new technology)
+ひざを付き合わせる;膝を突き合わせる;膝をつき合わせる;膝を付き合わせる;ひざを突き合わせる	ひざをつきあわせる	1	0	0	to meet face-to-face; to discuss unreservedly
+瀝青岩	れきせいがん		0	0	asphalt rock; asphalt stone; bituminous rock; rock asphalt
+肝臓茸	かんぞうたけ;カンゾウタケ		0	1	beefsteak fungus (Fistulina hepatica); beefsteak mushroom
+伝い歩き	つたいあるき		0	0	walking while holding on to something (such as a wall or table); cruising (i.e. children learning to walk)
+思い続ける	おもいつづける	1	0	0	to think constantly about; to dwell on
+枝線	えだせん		0	0	branch line
+思い見る;惟る;惟みる	おもいみる;おもんみる=惟る,惟みる	1	0	0	to reflect carefully
+伝統芸能	でんとうげいのう		0	0	traditional art; traditional performance art
+思想統制	しそうとうせい		0	0	thought control; thought censorship
+枝角類	しかくるい		0	0	cladocerans
+膝をつく;膝を突く	ひざをつく	5	0	0	to fall to one's knees; to go down on one's knees (e.g. to express respect)
+貝部	ばいぶ		0	0	kanji "shell" radical (154)
+伝染性軟属腫	でんせんせいなんぞくしゅ		0	0	molluscum contagiosum; viral infection of the skin
+初午	はつうま		0	0	first "horse day" in any lunar month, but esp. the second lunar month; traditional day for worship at "fox deity" shrines
+溝状舌	こうじょうぜつ		0	0	fissured tongue
+初回生産限定盤	しょかいせいさんげんていばん		0	0	first-run limited edition production recording
+初回仕様限定盤	しょかいしようげんていばん		0	0	first-run limited edition technical recording
+初期のころ;初期の頃	しょきのころ		0	0	the earliest
+初号試写	しょごうししゃ		0	0	first screening; preview of movie
+伝染性紅斑	でんせんせいこうはん		0	0	erythema infectiosum
+伝言	つてこと		0	0	verbal message; word (from someone)|rumour; rumor
+麝香牛	じゃこううし;ジャコウウシ		0	1	muskox (Ovibos moschatus); musk ox
+思い知らす	おもいしらす	5	0	0	to make someone realize (e.g. their mistake); to bring (something) home to someone; to teach someone a lesson
+芝居好き	しばいずき		0	0	theatergoer; someone who likes plays
+初袷	はつあわせ		0	0	the first time in the year that one wears an awase kimono
+思索家	しさくか		0	0	thinker
+初鰹;初松魚	はつがつお		0	0	the first bonito of the season
+朝ぼらけ	あさぼらけ		0	0	light of dawn; daybreak
+朝焼けは雨、夕焼けは晴れ;朝焼けは雨夕焼けは晴れ	あさやけはあめゆうやけははれ		0	0	red sky at night, sailors delight; red sky in morning, sailors take warning; red sky at night, shepherds delight; red sky in morning, shepherds take warning
+初商い	はつあきない		0	0	first sale of the year; first trade of the year
+初凪	はつなぎ		0	0	first lull of the year; lull on New Year's Day
+初当選	はつとうせん		0	0	winning one's first election; being elected for the first time
+思い出の品	おもいでのしな		0	0	keepsake; memorabilia; memento
+初日が出る	しょにちがでる	1	0	0	to achieve one's first victory after a string of losses
+帝釈	たいしゃく		0	0	Śakra (Deva); Shakra; Indra; Shakra Devanam Indra
+朝霜	あさしも;あさじも		0	0	morning frost
+貝割れ菜	かいわれな		0	0	white radish sprouts; daikon sprouts
+貝割り菜;貝割菜	かいわりな		0	0	rape seedlings|(white) radish sprouts
+朝寒	あささむ		0	0	morning cold; morning chill
+宝生如来	ほうしょうにょらい		0	0	Ratnasambhava
+伝法灌頂	でんぼうかんじょう		0	0	consecration ritual for the conferral of the status of Acharya (in esoteric Buddhism)
+初冠雪	はつかんせつ		0	0	first snow to settle on a mountain
+初冠	ういこうぶり;ういかぶり;ういかむり;ういかんむり;しょかん		0	0	noh cap with a rolled or drooping tail (indicative of nobility)
+麝香揚羽;麝香鳳蝶	じゃこうあげは;ジャコウアゲハ		0	1	Chinese windmill (species of red-bodied swallowtail butterfly, Atrophaneura alcinous)
+帝展	ていてん		0	0	Imperial Academy art exhibition
+初風呂	はつぶろ		0	0	first bath of the year
+芝居者	しばいもの		0	0	actor; actress; someone who works at a theater
+溝溜	こうりゅう		0	0	drain and pool for collecting sewage, etc.
+溝浚い	どぶさらい		0	0	cleaning out mud from a ditch or drain
+初会	しょかい		0	0	meeting for the first time; first meeting
+朝堂院	ちょうどういん		0	0	reception compound; part of the palace where important ceremonies were held
+朝陽	ちょうよう		0	0	morning sun; sunrise
+初霜月	はつしもづき		0	0	tenth lunar month
+初月	しょげつ;はつづき;はつつき		0	0	first month of the lunar calendar|first month|first moon of the month; new moon
+初市	はついち		0	0	first market of the year
+挿げる;箝げる	すげる	1	0	0	to tie; to fix; to attach
+朝顔貝	あさがおがい;アサガオガイ		0	1	common purple snail (Janthina janthina); common purple sea snail; violet snail; purple bubble raft snail
+枝垂れ;枝垂;垂れ	しだれ		0	0	weeping form (e.g. tree)
+枝垂れる;垂れる	しだれる	1	0	0	to droop; to hang down; to weep
+枝垂れ桃;垂れ桃	しだれもも;シダレモモ		0	0	weeping peach (Prunus persica var. pendula)
+枝垂れ梅;垂れ梅	しだれうめ;ヒダレウメ		0	0	weeping plum (Prunus mume f. pendula); weeping Japanese apricot
+枝垂れ彼岸;垂れ彼岸	しだれひがん		0	0	weeping cherry
+初値	はつね		0	0	first quotation for a stock at the first exchange meeting of the New Year|initial share price during a public offering
+伝え合う;伝えあう	つたえあう	5	0	0	to exchange (messages, thoughts, etc.); to communicate
+朝活	あさかつ		0	0	using early morning time (before going to work) for some other activity (e.g. study)
+伝達手段	でんたつしゅだん		0	0	means of communication; media of communication; organ of communication; tool of communication
+伝統工芸	でんとうこうげい		0	0	traditional craft; traditional handicrafts
+肝移植	かんいしょく		0	0	liver transplant
+初鳩	はつばと		0	0	pigeon seen on the morning of the New Year (e.g. as one is going to the shrine or temple for the New Year prayers)
+初烏;初鴉	はつがらす		0	0	crow cawing on New Year's Day
+初鴬;初鶯	はつうぐいす		0	0	first Japanese bush warbler to chirp this year (i.e. spring)
+初鶏	はつとり;はとり		0	0	first cockcrowing of the year
+初富士	はつふじ		0	0	gazing at Mount Fuji on New Year's day
+初景色	はつげしき		0	0	scenery seen on the morning of the first day of the year
+初東風	はつこち		0	0	first eastern wind of the year; first eastern wind of the spring
+貝焼き;貝焼	かいやき		0	0	shellfish baked in the shell|abalone, scallops, etc. simmered in the shell
+初朔日	はつついたち		0	0	first day of the second month
+貝寄せ;貝寄;貝寄風	かいよせ		0	0	west wind in the early spring (traditionally on the night of the 20th day of the second month of the lunar calendar); wind that blows seashells ashore
+膝窩	しっか		0	0	popliteal fossa; popliteal space; area behind the knee
+朝服	ちょうふく		0	0	clothes worn by the nobility when attending Court
+帝大	ていだい		0	0	(former) imperial university
+帝国大学	ていこくだいがく		0	0	(former) imperial university
+伝染る	うつる	5	0	1	to be infected; to be contagious
+輝銀鉱	きぎんこう		0	0	argentite; silver glance
+輝水鉛鉱	きすいえんこう		0	0	molybdenite
+初め;初	ぞめ		0	0	first doing of ... (ever, in one's life, in the new year, etc.)
+伝説上	でんせつじょう		0	0	legendary; fabled; fabulous
+膝隠し	ひざかくし		0	0	standing panel used in Kansai-area rakugo to hide the performer's legs from view; knee-hider
+伝統音楽	でんとうおんがく		0	0	traditional music
+初動対応	しょどうたいおう		0	0	initial response
+初動対処	しょどうたいしょ		0	0	initial response
+初滑り;初すべり	はつすべり		0	0	first ski of the season; first ski run
+朝学習	あさがくしゅう		0	0	morning studies; studying before school
+朝習	あさがく		0	0	morning studies; studying before school
+帝銀事件	ていぎんじけん		0	0	Tengin Bank robbery (1948), in which 12 people died of cyanide poisoning
+謝礼金	しゃれいきん		0	0	reward money; reward; honorarium
+神庫;宝倉	ほくら;じんこ=神庫		0	0	small shrine|depository for sacred objects
+初動	しょどう		0	0	initial response (e.g. to a crisis); action in the earliest stages|initial shock (of an earthquake); preliminary tremor
+朝座	あさざ		0	0	morning service
+初制覇	はつせいは		0	0	first victory
+思しき	おぼしき		0	1	apparently; appears to be
+溝蜆;土負蜆	どぶしじみ;ドブシジミ		0	1	Sphaerium japonicum (species of fingernail clam)
+喝食行者	かっしきあんじゃ		0	0	meal announcer (at a Zen monastery)
+溝腹綱	こうふくこう		0	0	Solenogastres (subclass of small worm-like molluscs)
+膝蓋反射	しつがいはんしゃ		0	0	patellar reflex
+膝窩静脈	しつかじょうみゃく		0	0	popliteal vein
+膝窩動脈	しつかどうみゃく		0	0	popliteal artery
+朝鮮玉入れ	ちょうせんたまいれ		0	0	pachinko
+宝瓶;泡瓶	ほうひん;ほうびん		0	0	handleless Japanese tea pot
+宝瓶	ほうびょう		0	0	vase|vessel for water used in an esoteric Buddhist baptism
+宝位	ほうい		0	0	rank of the emperor; the imperial throne
+宝祚	ほうそ		0	0	rank of the emperor; the imperial throne
+宝永小判	ほうえいこばん		0	0	hōei koban; koban coined during the Hōei period
+宝永地震	ほうえいじしん		0	0	1707 Hōei earthquake
+宝永通宝	ほうえいつうほう		0	0	coin used during the Hōei period (ca. 1708)
+肝静脈	かんじょうみゃく		0	0	hepatic vein
+肝門脈	かんもんみゃく		0	0	hepatic portal vein
+肝蛭症	かんてつしょう		0	0	fascioliasis
+肝臓炎	かんぞうえん		0	0	hepatitis
+肝細胞癌;肝細胞がん	かんさいぼうがん		0	0	hepatoma
+肝管	かんかん		0	0	hepatic duct
+肝斑	かんぱん;しみ		0	0	chloasma; liver spot
+肝動脈	かんどうみゃく		0	0	hepatic artery
+初句	しょく		0	0	first five syllables (of a tanka); first line (of a poem)
+枝る	えだる;エダる	5	0	0	to work without sleep or rest
+ジャコウネコ科;麝香猫科	ジャコウネコか=ジャコウネコ科;じゃこうねこか=麝香猫科		0	0	Viverridae; family of viverrids (e.g. civets)
+貝紫色	かいむらさきいろ		0	0	Tyrian purple; royal purple
+貝殻状断口	かいがらじょうだんこう		0	0	conchoidal fracture
+貝紫	かいむらさき		0	0	Tyrian purple
+肝が据わる	きもがすわる	5	0	0	to have guts; to be plucky; to have nerves of steel
+膝蹴り;ひざ蹴り;膝げり	ひざげり		0	0	knee strike; kneeing
+思考停止	しこうていし		0	0	ceasing to think; refusing to think critically; giving up thinking (for oneself)|going blank; mental block; inability to think clearly
+麝香アンテロープ	じゃこうアンテロープ;ジャコウアンテロープ		0	1	suni (Neotragus moschatus)
+初登場	はつとうじょう		0	0	debut; first appearance
+初笑い	はつわらい		0	0	first laugh of the year
+朝腹	あさはら		0	0	early morning
+初品	しょひん		0	0	Initial parts; first article; first off-tool parts (from a manufacturing process)
+枝肉	えだにく		0	0	dressed carcass; meat on the bone
+宝石学	ほうせきがく		0	0	gemology; gemmology
+朝鮮山赤蛙	ちょうせんやまあかがえる;チョウセンヤマアカガエル		0	1	Dybowski's frog (Rana dybowskii)
+初公開	はつこうかい		0	0	debut; opening; first public exhibition
+初表	しょおもて;はつおもて		0	0	first page of a renka or renku
+初参	しょさん		0	0	being in someone's service for the first time; participating for the first time|visiting a shrine (or temple) for the first time
+初参り;初参	はつまいり		0	0	first shrine visit of the New Year
+初項	しょこう		0	0	first term (e.g. of sequence); initial term
+枝神;裔神	えだがみ		0	0	enshrined deity of a subordinate shrine
+想い人;思い人	おもいびと		0	0	loved one; lover; sweetheart
+枝角羚羊	えだつのれいよう;エダツノレイヨウ		0	0	pronghorn (Antilocapra americana); prong buck; pronghorn antelope
+初給	しょきゅう		0	0	starting salary; initial payment
+貝を吹く	かいをふく	5	0	0	to blow a conch; to blow a trumpet shell; to blow the war horn
+伝写	でんしゃ		0	0	copying and transmitting a text
+芝生茸	しばふたけ;シバフタケ		0	1	scotch bonnet (Marasmius oreades); fairy ring mushroom; fairy ring champignon
+伝達性海綿状脳症	でんたつせいかいめんじょうのうしょう		0	0	transmissible spongiform encephalopathy; TSE
+帝王切開出産	ていおうせっかいしゅっさん		0	0	Caesarean section birth
+初級者	しょきゅうしゃ		0	0	beginner; novice; neophyte
+喝采を送る;喝采をおくる	かっさいをおくる	5	0	0	to applaud; to cheer (for)
+訝しげ;訝げ	いぶかしげ		0	1	quizzical; puzzled; inquisitive; suspicious
+枝つき燭台;枝付き燭台	えだつきしょくだい		0	0	candelabra; candelabrum; girandole
+肝が太い	きもがふとい	i	0	0	bold; daring; unflappable
+初エッチ	はつエッチ		0	0	losing one's virginity; first-time sex
+枝刈り;枝狩り	えだかり		0	0	pruning (e.g. decision tree)
+帝蝶鮫	みかどちょうざめ;ミカドチョウザメ		0	1	Sakhalin sturgeon (Acipenser mikadoi)
+初生値	しょせいち		0	0	initial ratio
+朝鮮蛤	ちょうせんはまぐり;チョウセンハマグリ		0	1	Korean hard clam (Meretrix lamarckii)
+芝焼き;芝焼	しばやき		0	0	burning grass in spring (to kill insects)
+思いふける;思い耽る;思い耽ける	おもいふける	5	0	0	to be lost in thought; to be immersed in reverie
+伝統食	でんとうしょく		0	0	traditional food; ancestral food
+依報	えほう		0	0	circumstantial retribution; circumstances (e.g. geographical, societal) one is born into because of karma in previous lives
+思惑	しわく		0	0	perceptive mental disturbances
+宝篋印塔	ほうきょういんとう		0	0	Hōkyōin pagoda; pagoda containing a Hōkyōin sutra
+謝恩使	しゃおんし		0	0	Ryukyuan mission to Edo upon the change of the Ryukyuan King
+麝香連理草	じゃこうれんりそう;ジャコウレンリソウ		0	1	sweet pea (Lathyrus odoratus)
+宝蜱	たからだに;タカラダニ		0	1	erythaeid mite (Erythraeoidea spp.)
+依命	いめい		0	0	by order (of a superior); as instructed; official (e.g. notification)
+輝くばかり	かがやくばかり		0	0	radiant
+朝鮮漬け;朝鮮漬	ちょうせんづけ		0	0	kimchi; kimchee
+朝粥	あさがゆ		0	0	breakfast rice gruel
+依頼主	いらいぬし		0	0	client|sender
+依願免職	いがんめんしょく		0	0	dismissal at one's request
+依頼料	いらいりょう		0	0	retaining fee; retainer
+宝珠の玉	ほうじゅのたま		0	0	Cintamani stone; wish-fulfilling jewel
+朝幕	ちょうばく		0	0	imperial-shogunal (e.g. relations, etc.)
+朝鮮服	ちょうせんふく		0	0	traditional Korean clothing
+朝鮮薊	ちょうせんあざみ;チョウセンアザミ		0	1	globe artichoke (Cynara scolymus)
+膝丈;ひざ丈	ひざたけ		0	0	knee-length (clothing)
+伝家の宝刀;殿下の宝刀	でんかのほうとう		0	0	one's last resort; trump card|treasured family sword
+初穂料	はつほりょう		0	0	ceremony fee; money dedicated to the gods when participating in a ceremony
+朝マラ;朝魔羅	あさマラ=朝マラ;あさまら=朝魔羅		0	0	morning wood; morning erection
+初鳴き;初鳴	はつなき		0	0	first song or chirp, etc. (in the year) of a particular bird or insect species
+初鳴日	しょめいび		0	0	first day (in the year) that a particular species of bird or insect, etc. sing or chirp
+伝記映画	でんきえいが		0	0	biographical film; biographical movie; biopic
+思うように	おもうように		0	0	as one wishes; the way one wants; to one's satisfaction
+宝尽くし;宝づくし;宝尽し	たからづくし		0	0	collection of treasures; collection of luck-bringing items|pattern with drawings of several lucky items
+初紅葉	はつもみじ;はつもみじば;はつもみちば		0	0	first maple leaves to turn red in the season
+膝下;ひざ下	ひざした		0	0	below the knee
+膝上	ひざうえ;しつじょう		0	0	above the knee
+朝食券	ちょうしょくけん		0	0	breakfast voucher; breakfast coupon
+伝統医学	でんとういがく		0	0	traditional medicine
+初生ひな鑑別師;初生雛鑑別師	しょせいひなかんべつし		0	0	chicken sexer
+朝日蘭	あさひらん;アサヒラン		0	1	Eleorchis japonica (species of orchid)
+貝塚伊吹	かいづかいぶき;カイヅカイブキ		0	1	Hollywood juniper (Juniperus chinensis var. kaizuka); Chinese pyramid juniper
+枝鞭;枝むち	えだむち		0	0	birch rod
+溝隠	みぞかくし;ミゾカクシ		0	1	Chinese lobelia (Lobelia chinensis)
+輝く女性	かがやくじょせい		0	0	women who excel; women in prominent positions
+宝形造;方形造り;方形造	ほうぎょうづくり		0	0	pyramidal roof; polygonal roof
+肝臓病	かんぞうびょう		0	0	liver disease; liver disorder; hepatic disease
+疝痛	せんつう		0	0	colic; celialgia; enteralgia; gripes
+初便り	はつだより		0	0	first letter (of the year, season, etc.); first correspondence
+初等関数	しょとうかんすう		0	0	elementary function
+初競り;初セリ;初せり	はつせり=初競り,初せり;はつセリ=初セリ		0	0	first wholesale produce market of the year (usu. auction of seafood, fruit, etc.)
+思いを込める	おもいをこめる	1	0	0	to show one's affection; to express one's love
+初期キリスト教	しょきキリストきょう		0	0	early Christianity; ante-Nicene era Christianity
+朝が早い	あさがはやい	i	0	0	waking up early; getting up early; early rising
+溝貝;土負貝	どぶがい;ドブガイ		0	1	Chinese pond mussel (Sinanodonta woodiana)
+芝居茶屋	しばいぢゃや		0	0	tearoom attached to a theater (esp. in Kabuki)
+思わず知らず;思わずしらず	おもわずしらず		0	0	without noticing; before one realizes; before one is aware of
+思考実験	しこうじっけん		0	0	thought experiment; gedankenexperiment
+初夜権	しょやけん		0	0	right of first night; jus primae noctis; droit du seigneur
+輝緑岩	きりょくがん		0	0	diabase; dolerite
+伝統ある	でんとうある		0	0	long-established; old-established; traditional
+芝蘭	しらん		0	0	reishi mushroom and thoroughwort; fragrant plants|talented; virtuous
+宝灯;宝燈	ほうとう		0	0	lighted lamp (or candle, etc.) provided as a religious offering; votive light
+吝かではない;吝かでは無い	やぶさかではない	i	0	1	ready (to do); willing
+朝鮮通信使	ちょうせんつうしんし		0	0	Korean delegation to Japan (Edo period)
+依存症者	いぞんしょうしゃ		0	0	addict; dependent (person)
+枝条	しじょう		0	0	branch (of a tree)
+枝変わり;枝変り	えだがわり		0	0	bud sport; bud mutation; bud variation
+膝車	ひざぐるま		0	0	kneecap|knee wheel (judo)
+伝書	でんしょ		0	0	book or scroll that has been handed down through generations; book of secrets|delivering a letter
+思い切り;思いきり	おもいきり		6	0	to one's heart's content; as much as one wants; as hard as one can; with all one's strength|resolution; decisiveness; determination; resignation
+朝に道を聞かば、夕べに死すとも可なり;朝に道を聞かば夕べに死すとも可なり	あしたにみちをきかばゆうべにしすともかなり		0	0	if a man hears the Way in the morning, he may die in the evening without regret
+肝に銘ずる;肝に命ずる	きもにめいずる	1	0	0	to engrave in one's heart; to inscribe on one's liver
+初桜;初櫻	はつざくら		0	0	first cherry blossom of the year
+初語	しょご		0	0	first word (of an infant)
+膝カックン;膝かっくん	ひざカックン=膝カックン;ひざかっくん=膝かっくん;ヒザカックン		0	0	knee dislocation|making somebody's knees bend (by hitting them behind the knees with one's own knees)
+謝罪会見	しゃざいかいけん		0	0	apology press conference
+初おろし;初下ろし	はつおろし		0	0	wearing something for the first time
+思いを巡らす;思いをめぐらす	おもいをめぐらす	5	0	0	to contemplate; to ponder; to think over; to reflect
+思いを巡らせる;思いをめぐらせる	おもいをめぐらせる	1	0	0	to contemplate; to ponder; to think over; to turn over in one's mind
+初学	しょがく		0	0	learning (a subject) for the first time; start of one's study
+芝居っ気	しばいっけ		0	0	striving for effect; heroics; dramatics; showmanship
+朝夕食;朝・夕食	ちょうゆうしょく		0	0	breakfast and dinner
+初陣を飾る;初陣をかざる	ういじんをかざる	5	0	0	to win one's first battle (game, match)
+膝立ち	ひざだち		0	0	kneeling
+輝蒼鉛鉱	きそうえんこう		0	0	bismuthinite
+輝銀銅鉱	きぎんどうこう		0	0	stromeyerite
+初転法輪	しょてんぽうりん;しょてんぼうりん;しょてんほうりん		0	0	setting in motion the wheel of the dharma; the first turning of the wheel
+思い上がり;思いあがり	おもいあがり		0	0	conceit; hubris; vanity; presumption
+貝肉	かいにく		0	0	shellfish meat
+宝石泥棒	ほうせきどろぼう		0	0	jewel thief
+膝とも談合	ひざともだんごう		0	0	two heads are better than one; consult even with your knees
+初仕事	はつしごと		0	0	first day returning to work after the New Years holiday|first task at a new job; newcomer's first job
+芝麻球	チーマーチュー;チーマーカオ		0	0	fried sesame ball
+初菊	はつぎく		0	0	first chrysanthemum of the year
+朝蜘蛛	あさぐも		0	0	spider that appears in the morning (said to be good luck)
+朝雲	あさぐも;ちょううん		0	0	morning clouds
+宝物庫	ほうもつこ		0	0	treasure house; storage for valuable property
+初出品;初だし品;うぶだし品;初出し品	はつしゅっぴん=初出品;うぶだしひん		0	0	selling something for the first time; item on sale for the first time
+初歩の初歩	しょほのしょほ		0	0	absolute basics; very rudiments
+思いっきし;思いっ切し	おもいっきし		0	0	with all one's strength; with all one's heart|resignation; resolution
+初蝉	はつぜみ		0	0	first sound of cicadas of the year
+初版本	しょはんぼん		0	0	first edition (book)
+宝の山	たからのやま		0	0	gold mine; treasure trove; golconda; mountain of treasures
+溝削り	みぞけずり		0	0	fluting; grooving
+朝会	あさかい		0	0	early morning tea ceremony (on a summer day)
+朝型人間	あさがたにんげん		0	0	morning person; early bird; lark
+初頭効果	しょとうこうか		0	0	primacy effect
+朝虹	あさにじ		0	0	morning rainbow
+宝結び	たからむすび		0	0	endless knot; treasure knot|takaramusubi emblem (clan crest made of knots)
+思い出作り	おもいでづくり		0	0	memory-making; making memories
+朝日文字	あさひもじ		0	0	Asahi characters; simplified kanji formerly used by the Asahi Shimbun newspaper
+ひざを交える;膝を交える	ひざをまじえる	1	0	0	to be sitting with amicably; to be close to someone
+伝持の八祖	でんじのはっそ		0	0	the eight doctrinal patriarchs who expounded the teachings (Nagarjuna, Nagabodhi, Vajrabodhi, Amoghavajra, Yi Xing, Huigo and Kukai) (in Shingon)
+伝助	でんすけ;デンスケ		0	0	roulette-like street gambling|portable tape-recorder (used by reporters)
+伝助賭博;デンスケ賭博	でんすけとばく=伝助賭博;デンスケとばく=デンスケ賭博		0	0	deceptive betting game (such as the shell game); street fraud; trickery|densuke; roulette-like deceptive street gambling
+貝葉;唄葉	ばいよう		0	0	palm-leaf manuscript
+初稿	しょこう		0	0	first draft; first proof
+膝を打つ;ひざを打つ	ひざをうつ	5	0	0	to express sudden recognition and being impressed; to slap one's knee
+貝覆い;貝おおい	かいおおい;かいおい=貝覆い		0	0	kai-awase; Heian period shell-matching game
+朝命	ちょうめい		0	0	imperial command; government order
+初期メン	しょきメン		0	0	founding member (of a music group, etc.); initial member
+初期メンバー	しょきメンバー		0	0	founding member (of a music group, etc.); initial member
+帝国臣民	ていこくしんみん		0	0	imperial subject
+膝を落とす;ひざを落とす	ひざをおとす	5	0	0	to drop to one's knees; to sink to one's knees
+初訳	しょやく		0	0	first translation
+伝教	でんぎょう;でんきょう		0	0	missionary work (esp. Buddhist); preaching
+初任	しょにん		0	0	first appointment (to a post)
+初刊	しょかん		0	0	first publication
+宝毛	たからげ;たからけ		0	0	single, long white (or translucent) body hair (said to bring good luck according to folklore)
+帝国軍人	ていこくぐんじん		0	0	imperial soldier; soldier in an imperial army
+思うところがある;思う所がある	おもうところがある	5	0	0	to have something on one's mind; to have (undisclosed) reservations; to feel conflicted
+初電	しょでん		0	0	first train (of the day)|first telegram (about a particular topic)
+初めのうち;始めのうち;始めの内;初めの内	はじめのうち		0	0	at first; initially; in the beginning
+伝本	でんぽん		0	0	existing manuscript; extant copy; manuscript handed down from the past
+伝存	でんそん		0	0	to be handed down from antiquity

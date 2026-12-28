@@ -1,0 +1,898 @@
+亜細亜	アジア		4	1	Asia
+亜爾加里	アルカリ		5	1	alkali
+や行;ヤ行;也行;夜行	やぎょう=や行,也行,夜行;ヤぎょう=ヤ行		0	0	the "ya" column of the Japanese syllabary table (ya, yu, yo)
+亜鉛	あえん		4	0	zinc (Zn)
+亜鉛引き;亜鉛引	あえんびき		0	0	zinc-coated; galvanized; galvanised
+亜鉛華	あえんか		0	0	zinc white; zinc oxide; flowers of zinc
+亜鉛凸版	あえんとっぱん		0	0	photoengraving
+亜鉛板	あえんばん		0	0	zinc plate; zinc sheet
+亜鉛版	あえんばん		0	0	zinc etching
+亜鉛末	あえんまつ		0	0	zinc dust
+亜欧	あおう		0	0	Asia and Europe; Eurasia
+亜温帯	あおんたい		0	0	subtemperate zone
+亜科	あか		0	0	subfamily
+亜寒帯	あかんたい		0	0	subarctic zone
+亜群	あぐん		0	0	subgroup
+亜綱	あこう		0	0	subclass
+亜爾然丁	アルゼンチン		0	1	Argentina
+亜種	あしゅ		1	0	subspecies
+亜硝酸	あしょうさん		0	0	nitrous acid
+亜硝酸塩	あしょうさんえん		0	0	nitrite
+亜成層圏	あせいそうけん		0	0	substratosphere
+亜聖	あせい		0	0	sage of the second order
+亜属	あぞく		0	0	subgenus
+亜族	あぞく		0	0	subgroup (of the periodic table)|(taxonomical) subtribe
+亜炭	あたん		0	0	lignite; brown coal
+亜熱帯	あねったい		4	0	subtropics
+亜米利加;亜墨利加	アメリカ		3	1	America|United States of America
+アメリカ合衆国;亜米利加合衆国	アメリカがっしゅうこく		3	0	United States of America
+亜米利加杉	アメリカすぎ		0	0	redwood
+亜麻	あま;アマ		0	0	flax (Linum usitatissimum); linseed
+亜麻糸	あまいと		0	0	flax yarn
+亜麻織物	あまおりもの		0	0	flax fabrics; linen
+亜麻仁	あまに		0	0	flaxseed; linseed
+亜麻仁油;あまに油	あまにゆ		0	0	linseed oil; flaxseed oil
+亜麻製	あませい		0	0	flaxen; linen
+亜麻布	あまぬの		0	0	linen
+亜流	ありゅう		1	0	(inferior) imitator; epigone; poor imitation; copycat|follower; adherent; person belonging to the same school (e.g. of thought)
+亜硫酸	ありゅうさん		0	0	sulfurous acid; sulphurous acid
+亜硫酸塩	ありゅうさんえん		0	0	sulfite
+亜鈴;唖鈴;啞鈴	あれい;アレイ		0	1	dumbbell
+亜剌比亜;亜拉毘亜	アラビア		0	1	Arabia
+亜砒酸;亜ヒ酸	あひさん=亜砒酸;あヒさん=亜ヒ酸		0	0	arsenious acid; arsenous acid (H3AsO3)|arsenic trioxide; white arsenic (As2O3)
+茜	あかね;アカネ		1	1	madder (esp. Japanese madder, Rubia argyi)|madder (red color)
+茜色;あかね色	あかねいろ		0	0	madder red; dark red; crimson
+果せる;遂せる	おおせる	1	0	1	to succeed in doing; to manage to do; to finish doing
+果たし合い;果し合い	はたしあい		0	0	duel
+果たす;果す	はたす	5	6	0	to accomplish; to achieve; to carry out; to fulfill|to do ... completely; to do ... entirely
+果て	はて		4	0	the end; the extremity; the limit; the limits
+果てし	はてし		0	0	end; limit; bounds; extremity
+果てしがない;果てしが無い	はてしがない	i	0	0	endless; boundless; fathomless; eternal
+果てしない;果てし無い	はてしない	i	6	0	endless; boundless; everlasting
+果てし無く;果てしなく	はてしなく		0	0	eternally; interminably
+果てる	はてる	1	1	0	to end; to be finished; to be exhausted|to die; to perish|to do utterly; to do completely
+果敢	かかん		4	0	resolute; determined; bold
+果菜	かさい		0	0	fruits and vegetables
+果実	かじつ		6	0	fruit; nut; berry|fruits; profit
+果実酒	かじつしゅ		0	0	fruit wine (e.g. cider, wine, plum liquor); fruit liqueur
+果実店	かじつてん		0	0	fruit store
+果樹	かじゅ		4	0	fruit tree
+果樹園	かじゅえん		1	0	orchard; fruit farm
+果汁	かじゅう		4	0	fruit juice
+果食	かしょく		0	0	fruit eating; eating fruit
+果然	かぜん		0	0	as was expected
+果断	かだん		1	0	decisive; resolute; drastic
+果糖	かとう		0	0	fructose; fruit sugar
+果肉	かにく		1	0	flesh of fruit
+果皮	かひ		0	0	pericarp (ripened ovary wall forming part of a fruit)|skin (of a fruit); peel; rind
+果物;菓物	くだもの;かぶつ=果物		7	0	fruit
+果物屋	くだものや		0	0	fruit store; fruit dealer; fruit seller; fruiterer
+果報	かほう		0	0	good fortune; luck; happiness|vipaka (retribution)
+果報は寝て待て	かほうはねてまて		0	0	good things come to those who wait
+果報者	かほうもの		0	0	lucky fellow
+改める;検める;革める	あらためる	1	7	0	to change; to alter; to revise; to replace|to reform; to correct; to mend; to improve|to examine; to check; to inspect|to do properly; to do formally
+含む;銜む	ふくむ;くくむ	5	6	0	to contain; to comprise; to have; to hold|to hold in the mouth|to bear in mind; to understand; to harbor (grudge, etc.); to harbour|to express (emotion, etc.); to imply
+喜の字	きのじ		0	0	77th birthday
+喜び勇む	よろこびいさむ	5	0	0	to be in high spirits
+喜ぶ;悦ぶ;歓ぶ;慶ぶ;欣ぶ	よろこぶ	5	6	0	to be delighted; to be glad; to be pleased|to congratulate|to gratefully accept
+喜んで;悦んで	よろこんで		5	0	with pleasure ...
+喜悦	きえつ		0	0	joy
+喜び歌う	よろこびうたう	5	0	0	to rejoice and sing
+喜歌劇	きかげき		0	0	comic opera
+喜劇	きげき		7	0	comedy; funny show
+喜劇映画	きげきえいが		0	0	comic film
+喜捨	きしゃ		0	0	almsgiving
+喜寿	きじゅ		1	0	77th birthday
+喜色	きしょく		0	0	glad countenance; joyful look
+喜色満面	きしょくまんめん		0	0	being all smiles with joy
+喜怒哀楽	きどあいらく		1	0	human emotions (joy, anger, grief and pleasure)
+嬉々;嬉嬉;喜々;喜喜	きき		0	0	merry; joyful; gleeful
+亀の子;龜の子	かめのこ		0	0	young turtle (tortoise)|turtle (tortoise) shell
+亀の手;龜の手	かめのて		0	0	barnacle
+亀鑑;龜鑑	きかん		0	0	pattern; example; model; paragon
+亀甲;龜甲	きっこう;きこう		1	0	tortoise shell
+亀裂;龜裂;き裂	きれつ		5	0	crack; crevice; fissure; chap
+宜しい	よろしい	i	5	1	good; OK; all right; fine
+宜しく;宜敷く	よろしく		5	1	well; properly; suitably|best regards; please remember me; please treat me favorably (favourably); please take care of|just like ...; as though one were ...|by all means; of course
+蟻巻;蚜虫	ありまき;アリマキ		0	1	aphid; plant louse; plant lice
+検診;健診	けんしん		5	0	physical examination; medical examination; health checkup; health screening
+検印	けんいん		0	0	seal of approval
+検疫	けんえき		4	0	quarantine; medical inspection
+検閲	けんえつ		6	0	censorship|inspection; examination
+検温器	けんおんき		0	0	clinical thermometer
+検眼	けんがん		0	0	eye examination; optometry
+検眼医	けんがんい		0	0	optometrist
+検挙	けんきょ		4	0	arrest; roundup
+検査	けんさ		7	0	inspection (e.g. customs, factory); examination; scan (e.g. MRI, PET, etc.)
+検索	けんさく		4	0	looking up (e.g. a word in a dictionary); retrieval (e.g. data); searching for; referring to
+検察	けんさつ		7	0	examination; investigation; prosecution
+検札	けんさつ		0	0	ticket inspection
+検事	けんじ		7	0	public prosecutor
+検出	けんしゅつ		4	0	detection; sense (e.g. sensor)
+検証	けんしょう		7	0	verification; inspection
+検針	けんしん		1	0	inspection of a meter; reading a meter|needle detection (in garments, etc.); needle inspection
+検束	けんそく		0	0	arrest; custody; detention
+検定	けんてい		7	0	official certification; official approval; inspection; verification|certification examination; licensing examination; proficiency test|hypothesis testing
+検討	けんとう		7	0	consideration; examination; investigation; study
+検討委員会	けんとういいんかい		0	0	investigative commission
+検尿	けんにょう		0	0	urinalysis
+検波	けんぱ		0	0	detection (e.g. radio waves); detecting|demodulation
+検便	けんべん		1	0	stool (feces) examination
+検問	けんもん		5	0	inspection; examination; check
+検問所	けんもんじょ;けんもんしょ		0	0	check station; checkpoint
+検量線	けんりょうせん		0	0	calibration curve; standard curve; analytical curve
+次ぐ;亜ぐ	つぐ	5	6	0	to rank next to; to come after
+斜め;斜;傾	ななめ;なのめ		6	0	slanting; tilted; sloping; diagonal|distorted (feeling); slanted (e.g. view of the world); bad (mood); amiss
+斜めに	ななめに		0	0	diagonally; obliquely; slantingly; slantwise
+斜角	しゃかく		0	0	bevel
+斜角柱	しゃかくちゅう		0	0	oblique prism
+斜視	しゃし		0	0	strabismus; squint
+斜線	しゃせん		0	0	oblique line; forward slash
+斜辺	しゃへん		0	0	hypotenuse; oblique line
+斜面	しゃめん		7	0	slope; slanting surface; bevel
+斜陽	しゃよう		1	0	setting sun|decline (e.g. of industry)
+醜い;見憎い	みにくい	i	6	0	ugly; unattractive|unsightly; unseemly
+醜悪	しゅうあく		1	0	ugly; unsightly; hideous; mean
+醜態;醜体	しゅうたい		1	0	disgraceful behavior; disgraceful behaviour; shameful sight
+ブ男;醜男	ブおとこ=ブ男;ぶおとこ=醜男;しこお=醜男		0	0	ugly man
+醜聞	しゅうぶん		1	0	scandal
+障る	さわる	5	5	0	to be harmful to; to hinder; to interfere with; to irritate
+障害;障がい;障碍;障礙	しょうがい;しょうげ=障碍,障礙		7	0	obstacle; impediment; hindrance; difficulty|handicap; impairment; disability; disorder
+障害物;障碍物	しょうがいぶつ		0	0	obstacle; hurdle
+障害物競走	しょうがいぶつきょうそう		0	0	obstacle race
+障子	しょうじ		6	0	shoji (paper sliding door)
+障泥烏賊	あおりいか;アオリイカ		0	0	bigfin reef squid; oval squid (Sepioteuthis lessoniana)
+障壁;牆壁;墻壁	しょうへき		5	0	enclosing wall; boundary fence|obstacle; barrier
+総括;綜括	そうかつ		5	0	summarization; summary; generalization|review (by labour or political movements of past activities, results, etc.)
+総覧;綜覧;總覽	そうらん		1	0	guide; general survey; conspectus; comprehensive bibliography
+総理;綜理	そうり		7	0	prime minister (as the head of a cabinet government); premier|leading; overseeing; leader; overseer
+霜	しも		6	0	frost|white hair; grey hair; gray hair
+霜解け	しもどけ		0	0	thaw; thawing
+霜害	そうがい		0	0	frost damage
+霜降り;霜降	しもふり		1	0	speckled with white; salt-and-pepper (pattern, fabric, etc.)|marbling (of beef)|(of fish, chicken, shellfish, etc.) blanching by exposure to boiling and then icy water|formation of frost
+霜柱	しもばしら		0	0	frost columns; ice needles
+墜死	ついし		0	0	falling to one's death
+墜落	ついらく		7	0	fall; crash (e.g. aircraft)
+霜焼け;霜焼	しもやけ		0	0	frostbite; chilblains
+抜かす;吐かす	ぬかす	5	6	0	to omit; to leave out; to skip|to overtake; to pass|to say; to speak
+抜かる	ぬかる	5	1	0	to make a mistake
+抜きん出る;抜きんでる;抽んでる;擢んでる	ぬきんでる	1	0	0	to surpass; to outdo; to excel; to stand out|to tower above (the surrounding landscape)
+抜き取る	ぬきとる	5	1	0	to pull out; to draw out; to disconnect|to steal contents of; to pilfer (from); to pickpocket
+抜き出す;ぬき出す	ぬきだす	5	1	0	to pick out; to single out; to select|to extract; to draw out; to pull out; to distill
+抜き打ち;抜打ち	ぬきうち		1	0	drawing a katana and attacking in the same stroke|doing (something) suddenly and without warning; doing without prior notice
+抜き放つ	ぬきはなつ	5	0	0	to unsheathe
+抜く	ぬく	5	5	0	to pull out; to draw out; to extract; to unplug|to omit; to leave out; to go without; to skip|to do to the end; to carry through|to let out (e.g. air from a tyre); to drain (e.g. water from a bath); to empty|to pick out; to choose; to select; to extract
+抜ける;脱ける	ぬける	1	5	0	to come out; to fall out; to be omitted; to be missing|to fade; to discolour|to wear a hole (e.g. clothes)|to leave (e.g. a meeting)|to be clear; to be transparent (e.g. of the sky)
+抜け殻;脱け殻;抜殻;脱殻;蛻	ぬけがら		0	0	cast-off skin (snake, insect, etc.); husk; empty shell; exuvia
+抜け出す;抜けだす;脱け出す	ぬけだす	5	6	0	to slip out; to sneak away; to break free; to get through (a difficult situation)|to break into the lead; to get ahead|to begin to fall out (e.g. hair)|to break out (of a loop)
+抜け出る;脱け出る	ぬけでる	1	1	0	to slip out; to steal out|to excel; to stand out
+抜け落ちる	ぬけおちる	1	1	0	to come out (e.g. hair); to fall out; to collapse (e.g. building, floor)|to be left out; to be omitted
+抜群	ばつぐん;ばっくん;バツグン		7	0	outstanding; excellent; exceptional; surpassing|preeminence; distinction; extraordinariness
+抜糸	ばっし		0	0	removal of stitches; removal of sutures
+抜歯	ばっし		0	0	tooth extraction
+抜擢;抜てき	ばってき;ばったく=抜擢		1	0	selection (esp. from many people for an important job position); exceptional promotion
+抜刀	ばっとう		0	0	drawing a sword; drawn sword
+抜本的	ばっぽんてき		5	0	drastic; radical
+埠頭;ふ頭;阜頭	ふとう		1	0	pier; wharf; quay; dock
+府県	ふけん		4	0	prefectures (of Japan, excl. Tokyo and Hokkaido)
+府知事	ふちじ		4	0	prefectural governor (of Osaka or Kyoto)
+府庁	ふちょう		6	0	prefectural office (of Osaka or Kyoto)
+膜	まく		5	0	membrane; film
+密接;蜜接	みっせつ		7	0	close (relationship, connection, etc.); intimate; near|close (together)
+蜜柑	みかん;ミカン		5	1	mandarin (esp. the satsuma mandarin (Citrus unshiu)); mandarin orange; tangerine; clementine|citrus (Citrus spp.)
+蜜柑畑;みかん畑	みかんばたけ		0	0	mandarin plantation
+蜜蜂	みつばち;みちばち;ミツバチ		0	1	honeybee (Apis sp.); honey bee
+夜	よる;よ		7	0	evening; night|dinner
+夜ごと;夜毎	よごと		0	0	every night; nightly
+夜なべ	よなべ		0	0	night work
+夜な夜な	よなよな		1	0	every evening; night after night
+夜もすがら;終夜	よもすがら		0	0	all night
+夜暗;夜闇	やあん;よやみ=夜闇		0	0	dead of night; shades of night; black of night
+夜陰	やいん		0	0	shades of evening; dead of night
+夜烏	よがらす		0	0	night crow
+夜雨	やう		0	0	night rain
+夜営	やえい		0	0	encamping at night
+夜伽	よとぎ		0	0	attending someone through the night (guard, nurse)|act of a woman sleeping with a man (at his bidding)|keeping overnight vigil over body before burial
+夜稼ぎ	よかせぎ		0	0	night work; burglary
+夜会	やかい		1	0	evening party
+夜会結び	やかいむすび		0	0	evening hairdo
+夜会服	やかいふく		0	0	evening dress
+夜回り	よまわり		1	0	night watch; night watchman
+夜学	やがく		6	0	night school; evening school; evening class|night study
+夜学校	やがっこう		0	0	night school
+夜間	やかん		7	0	night; nighttime
+夜間営業	やかんえいぎょう		0	0	open at night
+夜間勤務	やかんきんむ		0	0	night work
+夜間撮影	やかんさつえい		0	0	night photography
+夜間中学	やかんちゅうがく		0	0	evening middle school
+夜間部	やかんぶ		0	0	night-school season
+夜気	やき		0	0	night air; stillness of night; cool evening
+夜汽車	よぎしゃ		0	0	night train
+夜詰め	よづめ		0	0	night watch
+夜宮;宵宮	よみや		0	0	festival-eve vigil; eve of a festival vigil
+夜業	やぎょう		0	0	night work; night shift
+夜曲	やきょく		1	0	nocturne
+夜勤	やきん		4	0	night shift
+夜具	やぐ		5	0	bedding; bedclothes
+夜空	よぞら		6	0	night sky
+夜景	やけい		6	0	night view; night skyline; nightscape
+夜警	やけい		0	0	night watchman
+夜光	やこう		0	0	nocturnal luminescence; noctilucence
+夜光時計	やこうどけい		0	0	luminous watch; luminous clock
+夜光虫	やこうちゅう;ヤコウチュウ		0	0	Noctiluca scintillans (luminescent species of dinoflagellate)
+夜光塗料	やこうとりょう		0	0	luminous paint
+夜攻め	よぜめ		0	0	night attack
+夜叉	やしゃ		1	0	yaksha (Buddhist guardian deities sometimes depicted as demonic warriors)
+夜桜	よざくら		1	0	cherry blossoms at night
+夜晒	よざらし		0	0	leaving things exposed outside all night
+夜仕事	よしごと		0	0	night work
+夜市	よいち		0	0	night market
+夜襲	やしゅう		0	0	night attack; nocturnal assault
+夜商い	よあきない		0	0	night trading
+夜商人	よあきんど		0	0	night shopkeeper; night storekeeper; night-hawker
+夜上がり	よあがり		0	0	weather clearing at night
+夜色	やしょく		0	0	shades of night; night scene
+夜食	やしょく		1	0	supper; night meal; late-night snack; "fourth meal"
+夜深い	よぶかい	i	0	0	(staying) up late at night
+夜戦	やせん		0	0	night warfare
+夜船	よふね		0	0	night boat
+夜前	やぜん		0	0	last night
+夜想曲	やそうきょく		0	0	nocturne
+夜鷹;蚊母鳥;怪鴟	よたか;ぶんぼちょう=蚊母鳥;ヨタカ		0	1	grey nightjar (Caprimulgus indicus)|nightjar (any bird of family Caprimulgidae); goatsucker|streetwalker; low class prostitute (Edo period)|soba vendors who walk around at night; soba sold by these vendors
+夜着	よぎ		0	0	night-clothes; heavy kimono-like quilt
+夜中;夜なか	よなか		6	0	middle of the night; dead of night
+夜昼	よるひる		0	0	day and night
+夜長;夜永	よなが		0	0	long night (esp. of autumn)
+夜鳥	やちょう		0	0	nocturnal bird
+夜通し;夜どおし	よどおし		1	0	all night; throughout the night
+夜釣り;夜釣	よづり		0	0	night angling; night fishing
+夜盗	やとう		0	0	night burglar
+夜盗虫	やとうむし;よとうむし		0	0	cutworm; army worm
+夜討ち	ようち		1	0	night attack
+夜逃げ	よにげ		1	0	night flight (without paying); skipping out by night; moonlight flit
+夜働き	よばたらき		0	0	night work
+夜道	よみち		1	0	street at night; making a night journey
+夜凪	よなぎ		0	0	evening calm
+夜尿症	やにょうしょう		0	0	bed-wetting; enuresis
+夜這い;婚;婚い	よばい		0	0	creeping at night into a woman's bedroom; stealing into a girl's bedroom at night to make love; sneaking visit
+夜泊	やはく		0	0	night mooring
+夜風	よかぜ		0	0	night wind
+夜分	やぶん		0	0	evening; night; nighttime
+夜歩き	よあるき		0	0	walking around at night
+夜霧	よぎり		0	0	night fog
+夜明かし;夜明し	よあかし		0	0	staying up all night; all-night vigil
+夜明け;夜明	よあけ		6	0	dawn; daybreak
+夜明けの明星	よあけのみょうじょう		0	0	morning star
+夜盲症	やもうしょう		0	0	night blindness
+夜目にも明るい	よめにもあかるい	i	0	0	bright even in the dark; clearly visible at night
+夜遊び	よあそび		1	0	nightlife; night amusements
+夜来	やらい		0	0	overnight; since last night
+夜嵐	よあらし		0	0	night storm
+夜立ち	よだち		0	0	setting out at night
+夜露	よつゆ;やろ		0	0	evening dew; night dew
+夜郎自大	やろうじだい		0	0	throwing one's weight around without knowing one's limitations; Yelang thinks too highly of itself
+油虫;あぶら虫;蚜虫	あぶらむし;アブラムシ		0	1	aphid; plant louse|cockroach|hanger-on; parasite
+落ちる;堕ちる;墜ちる;落る	おちる	1	7	0	to fall down; to drop; to fall (e.g. rain); to sink (e.g. sun or moon)|to be omitted; to be missing|to decrease; to sink|to fail (e.g. exam or class); to lose (contest, election, etc.)|to crash; to degenerate; to degrade; to fall behind
+溜まり;溜り	たまり		0	0	pile; pool; collection|gathering spot|waiting place for a wrestler beside the ring|liquid runoff from miso preparation|tamari; variety of rich soy sauce (used for sashimi, etc.)
+溜める	ためる	1	5	0	to amass; to accumulate; to store|to leave unpaid
+溜め込む;貯め込む;ため込む;溜込む	ためこむ	5	0	0	to save up; to stockpile; to stash away; to hoard
+溜まる;溜る	たまる	5	5	1	to collect; to gather; to save; to accumulate
+溜池;ため池;溜め池	ためいけ		0	0	reservoir; pond
+倡佯;倘佯;徜徉	しょうよう		0	0	wandering
+檜;檜木;桧;桧木	ひのき;ひ=檜,桧;ヒノキ		0	1	hinoki cypress (Chamaecyparis obtusa); Japanese cypress
+焜炉	こんろ;コンロ		5	1	cooking stove; burner (gas, electric, etc.); range; cooktop
+猜疑	さいぎ		1	0	suspicion; jealousy
+猜疑心	さいぎしん		0	0	suspicion (of others); jealousy
+臍繰り;綜麻繰	へそくり;ヘソクリ		0	1	secret savings; secret stash; money hidden away
+亀卜;龜卜	きぼく;かめうら		0	0	tortoise-shell divination
+醜女	しゅうじょ;しこめ;ぶおんな		5	0	homely woman; plain-looking woman|female demon
+夜寒	よさむ		0	0	night cold; chill of night; cold night
+夜行	やこう;やぎょう		1	0	walking around at night; night travel|night train
+夜中	やちゅう		0	0	during the night; at night
+夜半	やはん;よわ		1	0	midnight; dead of night
+夜番	やばん;よばん		0	0	night watch; night sentry
+夜話;夜咄	やわ=夜話;よばなし		1	0	night chat; tale told at night|evening tea party (starting around 6pm)|book of informal essays
+倅;悴;伜	せがれ		0	0	son|punk; brat|penis
+阿片;鴉片;亜片	あへん;アヘン		0	1	opium
+検算;験算	けんざん		0	0	verification of accounts; checking figures; arithmetic check
+検視;検屍;検死	けんし		4	0	autopsy; inquest; investigation of death
+四股名;醜名;しこ名	しこな		0	1	wrestler's stage name
+総合;綜合	そうごう		7	0	synthesis; coordination; putting together; integration|comprehensive
+ため息;溜息;溜め息	ためいき		5	0	sigh
+大蒜;蒜;葫	にんにく;ニンニク		3	1	garlic (Allium sativum)
+抜け穴;抜穴	ぬけあな		1	0	secret passage; underground passage|loophole
+抜け道;抜け路;抜道	ぬけみち		1	0	byway; bypath; byroad; secret path|loophole; excuse
+儚い;果敢ない;果敢無い;果無い;果ない;果敢い	はかない	i	5	1	fleeting; transient; short-lived; momentary|empty (dream, etc.); mere (hope); faint (possibility)
+果たし状;果し状	はたしじょう		0	0	letter of challenge (to a duel, etc.)
+果たして;果して	はたして		7	0	as was expected; just as one thought; sure enough|really; actually; ever
+抜粋;抜萃;抜枠	ばっすい		6	0	extract; excerpt; selection
+夜間預金々庫;夜間預金金庫	やかんよきんきんこ		0	0	night-deposit safe
+良い;善い;好い;佳い;吉い;宜い	よい;えい	i	7	0	good; excellent; fine; nice|sufficient; enough; ready; prepared|profitable (deal, business offer, etc.); beneficial|OK; all right; fine; no problem
+夜更かし;夜更し;夜ふかし	よふかし		6	0	staying up late; keeping late hours; sitting up late at night; nighthawk
+夜更け;夜ふけ;夜深け	よふけ		5	0	late at night; small hours of the morning
+夜店;夜見世	よみせ		1	0	night stall; night shop; night fair
+黄泉の国;夜見の国	よみのくに		0	0	hades; realm of the dead; the next world
+夜々;夜夜	よよ		0	0	every evening; night after night
+夜々中;夜夜中	よるよなか		0	0	midnight
+喜び;歓び;慶び;悦び	よろこび		7	0	joy; delight; rapture; pleasure
+夜泣き	よなき		0	0	crying (of an infant) at night; baby colic
+夜鳴き	よなき		0	0	crying or singing (of bird, etc.) at night
+府中	ふちゅう		0	0	provincial capital (under the ritsuryo system); provincial office|public place of imperial rule
+怜悧;伶俐	れいり		0	0	clever; bright; sharp; wise
+咥える;銜える;啣える	くわえる	1	0	1	to hold in one's mouth
+府立	ふりつ		7	0	prefectural; managed by an urban prefecture (Osaka or Kyoto)
+喜ばす;悦ばす	よろこばす	5	6	0	to delight; to give pleasure
+喜ばしい;悦ばしい	よろこばしい	i	4	0	delightful; joyous; joyful; happy
+検分;見分	けんぶん		1	0	inspection; examination; survey
+膜状	まくじょう		0	0	membranous; membraneous; filmy
+亜硫酸ナトリウム	ありゅうさんナトリウム		0	0	sodium sulfite
+検察官	けんさつかん		5	0	public prosecutor
+検察庁	けんさつちょう		4	0	Public Prosecutor's Office
+検事正	けんじせい		4	0	chief public prosecutor
+抜け目	ぬけめ		1	0	imprudence; oversight; omission; mistake
+検鏡	けんきょう		0	0	microscopic examination; microscopy
+検流計	けんりゅうけい		0	0	galvanometer
+抜かり	ぬかり		0	0	blunder; miss; slip; oversight
+抜け毛;脱け毛	ぬけげ		1	0	fallen hair; combings; hair left on comb
+溜飲;留飲	りゅういん		0	0	acid reflux; bile reflux; pyrosis; stomach acid (when it enters the esophagus)|gloating; gratification; satisfaction
+斜影	しゃえい		0	0	slanted or oblique shadow
+斜滑降	しゃかっこう		0	0	traversing (in skiing)
+蜜	みつ;みち		4	0	nectar|honey|honeydew|treacle; molasses|sorbitol (when visible as dark patches inside an apple)
+果樹栽培	かじゅさいばい		0	0	fruit growing; pomiculture
+抜き身;抜身	ぬきみ		0	0	naked sword; drawn sword|shellfish removed from the shell
+抜き刷り;抜刷り;抜刷;抜き刷	ぬきずり		0	0	offprint; reprint
+醜行	しゅうこう		0	0	disgraceful (scandalous) conduct; shameful behavior; shameful behaviour
+府下	ふか		0	0	suburban districts (of a metropolis); within an urban-prefecture
+霜雪	そうせつ		0	0	frost and snow
+果樹栽培者	かじゅさいばいしゃ		0	0	orchardist; fruit grower
+膜質	まくしつ		0	0	property of a film or membrane
+膜壁	まくへき		0	0	membrane wall
+抜け上がる	ぬけあがる	5	0	0	to be balding in the front; to have a receding hairline
+抜き手;抜手	ぬきて;ぬきで		0	0	overarm stroke (type of traditional Japanese swimming style)
+抜き去る;抜きさる;抜去る	ぬきさる	5	1	0	to pass; to overtake; to leave behind|to pull out; to extract; to remove; to take away
+抜き打ち解散	ぬきうちかいさん		0	0	sudden dissolution of a legislature
+抜け目ない;抜け目無い	ぬけめない	i	0	0	shrewd; astute; cunning; alert
+抜き合わせる	ぬきあわせる	1	0	0	to draw swords and face off
+抜き糸	ぬきいと		0	0	drawn thread
+抜け作	ぬけさく		0	0	fool; blockhead
+抜き足で	ぬきあしで		0	0	stealthily
+抜き足差し足;ぬき足さし足;抜き足さし足;抜足差足	ぬきあしさしあし		0	0	stealthy footsteps; walking on tiptoe
+抜け参り	ぬけまいり		0	0	pilgrimage to the Ise Grand Shrine without a travel permit or permission from one's parents or relatives (Edo period)
+抜き放す	ぬきはなす	5	0	0	to unsheathe one's sword
+抜剣	ばっけん		0	0	drawing one's sword
+抜き差し;抜差し	ぬきさし		0	0	addition and deletion; taking out and putting in; plugging and unplugging|making do; getting by; managing
+抜き差しならぬ	ぬきさしならぬ		0	0	sticky (situation); finding oneself trapped
+抜き荷	ぬきに		0	0	pilfered goods
+抜き書き;抜書き;抜書	ぬきがき		0	0	extract; excerpt
+抜け替わる;抜け変わる;抜け代わる;抜けかわる;抜け替る;抜け代る;抜け変る	ぬけかわる	5	0	0	to fall out and be replaced; to shed; to moult (molt)
+抜け裏	ぬけうら		0	0	byway; bypass
+抜き読み	ぬきよみ		0	0	skimming a text
+抜け駆け;抜駆け	ぬけがけ		0	0	stealing a march on; getting a head start; secretly acting before others|solo raid on an enemy's camp (for glory)
+抜錨	ばつびょう		0	0	weighing anchor; setting sail
+涜神	とくしん		0	0	blasphemy
+涜職	とくしょく		0	0	corruption; bribery
+斜交い;はす交い	はすかい		0	1	aslant; oblique; diagonal; askew
+斜光	しゃこう		0	0	slanting rays of light
+斜坑	しゃこう		0	0	inclined shaft
+斜塔	しゃとう		0	0	leaning tower
+斜陽族	しゃようぞく		0	0	declining or impoverished aristocracy
+斜頸;斜頚	しゃけい		0	0	torticollis; wryneck; stiff neck
+墜落事故	ついらくじこ		0	0	plane crash|fall (accident)
+醜名	しゅうめい		0	0	scandal
+醜状	しゅうじょう		0	0	disgraceful state of affairs
+醜業	しゅうぎょう		0	0	prostitution
+醜業婦	しゅうぎょうふ		0	0	prostitute
+醜類	しゅうるい		0	0	evil-doers
+府議会	ふぎかい		1	0	prefectural assembly (in Kyoto or Osaka)
+蜜月	みつげつ		1	0	honeymoon|being in an intimate relationship; honeymoon (period)
+みつ豆;蜜豆	みつまめ		0	0	mixture of boiled beans, agar cubes, fruit pieces and syrup
+夜目	よめ		0	0	in the dark
+夜盗蛾	よとうが		0	0	cabbage armyworm
+夜祭り;夜祭	よまつり		0	0	night festival
+夜鳴き蕎麦	よなきそば		0	0	ambulatory evening vendor of noodles (or the noodles themselves)
+夜籠り	よごもり		0	0	the dead of night; praying all night in a shrine or temple
+夜鷹蕎麦	よたかそば		0	0	ambulatory evening vendor of noodles (or the noodles themselves)
+亀の甲;龜の甲	かめのこう		0	0	tortoise shell
+霜囲い	しもがこい		0	0	covering which protects against frost
+霜夜	しもよ		0	0	frosty night
+霜枯れ	しもがれ		0	0	nipped by frost; bleak
+霜枯れ時	しもがれどき		0	0	winter (season); slack or off season
+霜除け;霜よけ	しもよけ		0	0	covering which protects against frost
+道祖神;塞の神;障の神	どうそじん=道祖神;どうそしん=道祖神;さいのかみ;さえのかみ		0	0	traveler's guardian deity (traveller)
+桧皮;檜皮	ひわだ;ひはだ		0	0	cypress bark
+桧皮葺;桧皮葺き;桧皮ぶき;檜皮葺き;檜皮葺	ひわだぶき		0	0	cypress bark roof; hinoki bark thatching
+檜舞台;桧舞台;ひのき舞台;ヒノキ舞台	ひのきぶたい=檜舞台,桧舞台,ひのき舞台;ヒノキぶたい=ヒノキ舞台		0	0	stage made of Japanese cypress (in noh, kabuki, etc.)|the limelight; the big stage; the big time
+障子紙	しょうじがみ		0	0	shoji paper
+亜麻色	あまいろ		0	0	flax color; flax colour; beige; ecru
+亜リン酸;亜燐酸	あリンさん=亜リン酸;ありんさん=亜燐酸		0	0	phosphonic acid (H3PO3); phosphorous acid
+稜線	りょうせん		0	0	ridgeline; lines of a mountain ridge
+検圧	けんあつ		0	0	measuring pressure
+検圧器	けんあつき		0	0	pressure gauge
+検字	けんじ		0	0	stroke-count index
+検地	けんち		0	0	land survey; cadastral survey
+検体	けんたい		1	0	specimen; sample; object to be examined
+検車	けんしゃ		0	0	motor vehicle inspection
+検事局	けんじきょく		1	0	prosecutor's office
+検事控訴	けんじこうそ		0	0	public prosecutor's appeal
+検事総長	けんじそうちょう		0	0	prosecutor general; attorney general
+検波器	けんぱき		0	0	wave gauge
+検定教科書	けんていきょうかしょ		0	0	authorized textbook; authorised textbook
+検定料	けんていりょう		0	0	examination fee
+検定試験	けんていしけん		0	0	certification examination; licensing examination; licensure examination
+検品	けんぴん		0	0	inspection; checking (goods, products)
+検査役	けんさやく		0	0	inspector
+検査官	けんさかん;けんしょうかん		0	0	inspector; examiner; auditor
+検疫官	けんえきかん		0	0	quarantine inspector
+検疫所	けんえきじょ;けんえきしょ		1	0	quarantine station
+検案	けんあん		0	0	autopsy
+検案書	けんあんしょ		0	0	certificate of post-mortem
+検校;撿挍	けんぎょう;けんこう		0	0	temple administrator; shrine administrator|villa administrator|highest ranking blind court official
+検眼鏡	けんがんきょう		0	0	ophthalmoscope
+検温	けんおん		0	0	temperature measurement
+検番;見番	けんばん		0	0	geisha call-office; assignation office for geisha|geisha on call
+検痰	けんたん		0	0	sputum test
+検認	けんにん		0	0	probate|validation; certification; accreditation
+検潮器	けんちょうき		0	0	tide gauge
+検閲官	けんえつかん		0	0	inspector; censor
+検糖計	けんとうけい		0	0	saccharimeter
+溜まり水;たまり水	たまりみず		0	0	stagnant water
+溜まり場;たまり場;溜り場	たまりば		0	0	gathering spot; haunt; rendezvous; meeting place
+霜枯れる	しもがれる	1	0	0	to be withered or nipped by frost
+溜飲が下がる	りゅういんがさがる	5	0	0	to feel relieved; to feel satisfied
+障り	さわり		0	0	hindrance; obstacle; harm; bad effect
+斜に構える	しゃにかまえる;はすにかまえる;ななめにかまえる	1	0	0	to couch (a sword)|to look at cynically or ironically
+醜の御楯	しこのみたて		0	0	the humble shield of our Sovereign Lord
+夜の帳;夜のとばり	よるのとばり		0	0	veil of darkness; curtain of night
+茜の根	あかねのね		0	0	madder root
+亜炭化物	あたんかぶつ		0	0	subcarbide
+果核	かかく		0	0	putamen
+果物籠	くだものかご		0	0	fruit basket
+検査員	けんさいん		0	0	inspector
+霜を置いた	しもをおいた		0	0	gray; grey; frosted; hoary
+斜投影	しゃとうえい		0	0	oblique projection
+醜と美	しゅうとび		0	0	ugliness and beauty
+障子の腰	しょうじのこし		0	0	lower part of a shoji (paper sliding-door)
+障子の桟	しょうじのさん		0	0	frame of a shoji (paper sliding-door)
+溜め	ため		0	0	cesspool; sink; manure sink
+斜め応力	ななめおうりょく		0	0	oblique stress
+斜め入射	ななめにゅうしゃ		0	0	oblique incidence
+府警	ふけい		5	0	prefectural police
+府庫	ふこ		0	0	treasury
+府税	ふぜい		1	0	urban prefectural tax (of Osaka or Kyoto)
+醜い争い	みにくいあらそい		0	0	scandalous dispute
+宜しかったら	よろしかったら		0	1	if you don't mind; if you like
+宜しくやる	よろしくやる	5	0	1	to make out with; to make cozy with (cosy)|to do at one's own discretion
+抜去	ばっきょう		0	0	extraction; withdrawal; evulsion; avulsion
+斜格性	しゃかくせい		0	0	obliqueness
+斜格性の階層	しゃかくせいのかいそう		0	0	obliqueness hierarchy
+斜格性統御	しゃかくせいとうぎょ		0	0	obliqueness command
+検非違使	けびいし;けんびいし;けいびいし		0	0	police and judicial chief (Heian and Kamakura periods)
+亜鉛華軟膏	あえんかなんこう		0	0	zinc oxide ointment
+亜鉛中毒	あえんちゅうどく		0	0	zinc poisoning
+亜鉛鉄板	あえんてっぱん		0	0	galvanized sheet iron; galvanised sheet iron; galvanized sheet metal
+亜鉛鉄	あえんてつ		0	0	galvanized iron; galvanised iron
+亜音速	あおんそく		0	0	subsonic speed
+亜寒帯気候	あかんたいきこう		0	0	subarctic climate
+亜急性	あきゅうせい		0	0	subacute; subacute illness
+亜酸化窒素	あさんかちっそ		0	0	nitrous oxide (N2O)
+亜大陸	あたいりく		0	0	subcontinent
+亜脱臼	あだっきゅう		0	0	subluxation
+亜熱帯気候	あねったいきこう		0	0	subtropical climate
+亜熱帯高気圧	あねったいこうきあつ		0	0	subtropical high; subtropical anticyclone
+亜熱帯植物	あねったいしょくぶつ		0	0	subtropical plants
+亜熱帯林	あねったいりん		0	0	subtropical forest
+亜硫酸ガス	ありゅうさんガス		1	0	sulphurous acid gas; sulfurous acid gas; sulphur dioxide gas; sulfur dioxide gas
+阿弗利加;亜弗利加	アフリカ		3	1	Africa
+検出器	けんしゅつき		0	0	detector
+障害者;障がい者;障碍者;障礙者	しょうがいしゃ		5	0	disabled person; handicapped person; person with a (physical or mental) disability
+障壁画	しょうへきが		0	0	pictures on (room) partitions
+夜行性	やこうせい		1	0	nocturnality; nocturnal habits
+果ては	はては		1	0	in the end; on top of that
+喜望峰	きぼうほう		1	0	Cape of Good Hope
+甜菜;てん菜	てんさい;テンサイ		0	1	sugar beet (Beta vulgaris)
+蜜蝋	みつろう		0	0	beeswax
+轡;銜;鑣;馬銜;轡銜	くつわ=轡,銜,鑣,馬銜;くつばみ		0	0	bit (mouthpiece)
+亜鉛合金	あえんごうきん		0	0	zinc alloy
+亜高山帯	あこうざんたい		0	0	subalpine zone
+亜硝酸アミル	あしょうさんアミル		0	0	amyl nitrite
+亜硝酸アンモニウム	あしょうさんアンモニウム		0	0	ammonium nitrite
+亜硝酸カリウム	あしょうさんカリウム		0	0	potassium nitrite
+亜硝酸ナトリウム	あしょうさんナトリウム		0	0	sodium nitrite
+亜硝酸菌	あしょうさんきん		0	0	nitrite bacteria
+亜熱帯ジェット気流	あねったいジェットきりゅう		0	0	subtropical jet stream
+亜熱帯多雨林	あねったいたうりん		0	0	subtropical rain forest
+亜目	あもく		0	0	suborder
+亜門	あもん		0	0	subphylum; subdivision
+亜硫酸パルプ	ありゅうさんパルプ		0	0	sulfite pulp
+亜硫酸水素ナトリウム	ありゅうさんすいそナトリウム		0	0	sodium hydrogen sulfite
+亜砒酸塩	あひさんえん		0	0	arsenite
+果菜類	かさいるい		0	0	fruits and vegetables
+果樹園芸	かじゅえんげい		0	0	fruit growing
+検索エンジン	けんさくエンジン		0	0	search engine
+検察審査会	けんさつしんさかい		0	0	Committee for the Inquest of Prosecution
+夜間着陸訓練	やかんちゃくりくくんれん		0	0	night landing practice; NLP
+亜富汗斯坦;阿富汗斯坦;阿富汗斯	アフガニスタン		0	1	Afghanistan
+抜き	ぬき		5	0	leaving out; omitting; skipping; dispensing with|(beating) in succession; in a row
+検収	けんしゅう		0	0	acceptance inspection; collating; receipt and inspection
+府省	ふしょう		0	0	government departments; ministries and agencies
+夜遅く;夜おそく	よるおそく		0	0	late at night; at a late hour
+醜怪	しゅうかい		0	0	monstrously ugly; hideous; ugly and bizarre
+抜け忍;抜忍	ぬけにん		0	0	runaway ninja; fugitive ninja
+検知;見知	けんち		0	0	detection
+夜目遠目	よめとおめ		0	0	seen in the dark or at a distance; (a woman) looking prettier when seen in the dark or at a distance
+夜が明ける;夜があける	よがあける	1	0	0	dawn breaks; day dawns
+抜山蓋世	ばつざんがいせい		0	0	great strength and energy (of a mighty hero); Herculean strength and vitality
+抜本塞源	ばっぽんそくげん		0	0	eradication of (sources of) evil; laying the ax to the root of evil
+怜悧狡猾	れいりこうかつ		0	0	cunning; crafty; shrewd; guileful
+検討会	けんとうかい		0	0	meeting convened to discuss issues; planning conference; review meeting; feedback session
+醜貌	しゅうぼう		0	0	hideous face
+抜染	ぬきぞめ;ばっせん		0	0	discharge printing; discharge style
+府連	ふれん		0	0	(Osaka, Kyoto) party chapter
+障害年金	しょうがいねんきん		0	0	disability pension; invalid pension
+アメリカ山法師;亜米利加山法師	アメリカやまぼうし;アメリカヤマボウシ		0	1	flowering dogwood (Cornus florida)
+檜葉;桧葉	ひば;ヒバ		0	0	hinoki leaf|hiba false arborvitae (species of cypress, Thujopsis dolabrata)|small ornamental false cypress (i.e. a variety of hinoki or a related species)
+夜糞峰榛	よぐそみねばり;ヨグソミネバリ		0	1	Japanese cherry birch (Betula grossa)
+夜のしじま;夜の静寂	よるのしじま		0	0	stillness of night
+甜茶	てんちゃ;テンチャ		0	0	tian cha; sweet tea; blackberry leaf tea|Chinese blackberry (Rubus suavissimus)
+抜き取り検査	ぬきとりけんさ		0	0	sequential sampling inspection (with reposition)
+検索候補	けんさくこうほ		0	0	search results
+こざと偏;阜偏	こざとへん		0	0	kanji "mound" or "small village" radical at left (radical 170)
+斜	はす;しゃ		0	0	diagonal
+夜を明かす	よをあかす	5	0	0	to stay up all night; to spend the night without sleep
+檜皮色	ひわだいろ		0	0	dusky-red; color of cypress bark
+検見;毛見	けみ		0	0	Edo period inspection of rice plants
+検見	けんみ		0	0	inspection; audit|patrol
+くわえ込む;咥え込む;銜え込む;咥えこむ;銜えこむ	くわえこむ	5	0	0	to hold fast deep in (one's mouth or other orifice, often used in a sexual context)|to bring in a man for sex
+夜型	よるがた		0	0	nocturnal (person)
+検索表	けんさくひょう		0	0	taxonomic key
+喜び事;慶び事	よろこびごと		0	0	auspicious event; celebration
+夜も日も明けない	よもひもあけない		0	0	cannot live even a minute without someone or something; meaning the world to one
+夜の目も寝ず	よのめもねず		0	0	sitting up all night; staying up all night
+溜まり醤油;たまり醤油	たまりじょうゆ		0	0	tamari soy sauce; variety of rich soy sauce (used for sashimi, etc.)
+カメ虫;亀虫;椿象;龜虫	かめむし=亀虫,椿象,龜虫;カメむし=カメ虫;カメムシ		0	1	shield bug; stink bug
+抜きつ抜かれつ	ぬきつぬかれつ		0	0	back-and-forth; neck-and-neck
+検査法	けんさほう		0	0	method of examination or inspection
+障害者教育	しょうがいしゃきょういく		0	0	special education; education of the handicapped
+宜しきを得る	よろしきをえる	1	0	0	to be just about right; to be quite appropriate
+夜を日に継いで;夜を日についで	よをひについで		0	0	day and night; turning night into day
+よろしくお願いします;宜しくお願いします	よろしくおねがいします		0	0	please remember me; please help me; please treat me well; I look forward to working with you|please do; please take care of
+よろしくお願いいたします;宜しくお願い致します	よろしくおねがいいたします		0	0	please remember me; please help me; please treat me well; I look forward to working with you|please do; please take care of
+検死官	けんしかん		0	0	coroner
+夜目遠目笠の内;夜目遠目傘の内;夜目遠目笠のうち;夜目遠目傘のうち	よめとおめかさのうち		0	0	women appear the most beautiful when viewed from afar, in the dark, or when wearing a bamboo hat; seeing less is more
+検索文字列	けんさくもじれつ		0	0	search string
+夜間高校	やかんこうこう		0	0	evening high school
+斜体	しゃたい		3	0	oblique type; slanted type|division ring; skew field
+夜直	やちょく		0	0	night duty; night shift
+検討中	けんとうちゅう		0	0	under investigation; under consideration; under review; pending (decision, etc.)
+斜陽産業	しゃようさんぎょう		0	0	sunset industry; declining industry
+夜行列車	やこうれっしゃ		0	0	night train
+障子に目あり	しょうじにめあり		0	0	walls have ears; sliding doors have eyes
+抜け抜け	ぬけぬけ;ヌケヌケ		0	1	freely; impudently; brazenly; shamelessly
+霜降り作り;霜降作り;霜降り造り;霜降造り	しもふりづくり		0	0	fish, chicken, shellfish, etc. blanched by exposure to boiling and then icy water
+検査手数料	けんさてすうりょう		0	0	inspection fee
+検査証明書	けんさしょうめいしょ		0	0	inspection certificate
+銜え箸	くわえばし		0	0	holding one's chopsticks in one's mouth (a breach of etiquette)
+斜長石	しゃちょうせき		0	0	plagioclase feldspar
+アメリカ人参;亜米利加人参	アメリカにんじん;アメリカニンジン		0	0	American ginseng (Panax quinquefolius)
+檜扇;桧扇	ひおうぎ		0	0	formal folding fan made of hinoki cypress|blackberry lily (Belamcanda Chinensis); leopard lily; leopard flower
+Μ;μ	ミュー		0	0	mu
+てき儻;倜儻	てきとう		0	0	exceedingly wiser than the common man
+抜本	ばっぽん		0	0	eradication|drastic
+抜本	ぬきほん		0	0	excerpt; selection
+ため息をつく;溜息をつく;溜め息をつく;溜息を吐く;ため息を吐く;溜め息を吐く	ためいきをつく	5	0	0	to sigh; to breathe a sigh
+亜界	あかい		0	0	subkingdom
+亜連	あれん		0	0	(taxonomical) subtribe
+霜降	そうこう		0	0	"frost descent" solar term (approx. October 23)
+半挿;楾;𤭯;匜	はんぞう;はにそう=半挿,𤭯;はにぞう=半挿,匜		0	0	teapot-like object made typically of lacquerware and used to pour hot and cold liquids|basin of water with two handles on either side used for washing one's face or hands
+果糖ぶどう糖液糖;果糖ブドウ糖液糖	かとうぶどうとうえきとう=果糖ぶどう糖液糖;かとうブドウとうえきとう=果糖ブドウ糖液糖		0	0	HFCS 55; high fructose corn syrup containing 55% fructose
+甜麺醤	テンメンジャン		0	0	sweet flour paste (Chinese seasoning)
+果	か		0	0	phala (attained state, result)|enlightenment (as the fruits of one's Buddhist practice)|fruit|counter for pieces of fruit
+果実酢	かじつす		0	0	fruit vinegar
+喜知次;吉次	きちじ;キチジ		0	1	broadbanded thornyhead (Sebastolobus macrochir); broadfin thornyhead; kichiji rockfish
+蜜吸い;蜜吸	みつすい;ミツスイ		0	1	honeyeater (any of a number of long-tongued Australasian songbirds, esp. the cardinal honeyeater, Myzomela cardinalis)
+斜張橋	しゃちょうきょう		0	0	cable-stayed bridge
+検索条件	けんさくじょうけん		3	0	search criteria
+蜜教;蜜教え	みつおしえ;ミツオシエ		0	1	honeyguide (any bird of family Indicatoridae)
+亜	あ		0	0	sub-|-ous (indicating a low oxidation state); -ite|Asia|Argentina|Arabia
+夜明け前が一番暗い	よあけまえがいちばんくらい		0	0	it's always darkest before the dawn; the darkest hour is just before the dawn
+斜め読み	ななめよみ		0	0	skim reading|diagonal reading (e.g. as a simple code)
+府	ふ		0	0	(metropolitan) prefecture (of Osaka and Kyoto)|the centre or seat (of) (center)|(government) office|fu; historical administrative unit in China, Korea and Vietnam
+夜顔	よるがお;ヨルガオ		0	1	moonflower (Ipomoea alba)
+箜篌	くご;くうご		0	0	konghou (ancient Chinese harp)
+検知器	けんちき		0	0	sensor; detector
+夜酒	よざけ		0	0	nightcap; drink at night
+実蝿;実蠅;果実蝿;果実蠅	みばえ;ミバエ		0	1	fruit fly (any insect of family Tephritidae)
+蜜柑小実蠅;蜜柑小実蝿	みかんこみばえ;ミカンコミバエ		0	1	Oriental fruit fly (Bactrocera dorsalis)
+抜け目のない	ぬけめのない	i	0	0	shrewd; astute; cunning; alert
+抜け目がない	ぬけめがない	i	0	0	shrewd; astute; cunning; alert
+検潮儀	けんちょうぎ		0	0	tide gauge
+検電器	けんでんき		0	0	voltage detector; voltage tester; electroscope
+膜鳴楽器	まくめいがっき		0	0	membranophone
+亜鳴禽類	あめいきんるい		0	0	suboscines (songbirds of suborder Tyranni)
+夜陰に乗じて	やいんにじょうじて		0	0	under cover of night
+宜しければ	よろしければ		0	1	if you please; if you don't mind; when you're ready; if you want
+纜;艫綱	ともづな		0	0	stern line; mooring line
+夜っぴて	よっぴて		0	0	all night; throughout the night
+亜空間	あくうかん		0	0	hyperspace; subspace
+亜光速	あこうそく		0	0	near light speed; sublight speed
+斜面対策工	しゃめんたいさくこう		0	0	slope stabilization
+亜ジチオン酸ナトリウム	あジチオンさんナトリウム		0	0	sodium dithionite
+斜横足	ななめよこあし		0	0	leg-yield (horse gait)
+障害迂回	しょうがいうかい		0	0	fail-over; fault bypass
+夜間外出禁止令	やかんがいしゅつきんしれい		0	0	curfew
+検査キー	けんさキー		0	0	check key
+検査プログラム	けんさプログラム		0	0	checking program
+検査合計	けんさごうけい		0	0	checksum
+検査数字	けんさすうじ		0	0	check digit
+検査文字	けんさもじ		0	0	check character
+検査問題	けんさもんだい		0	0	check problem
+検索インタフェース	けんさくインタフェース		0	0	search interface
+検索エンジンポジショニング	けんさくエンジンポジショニング		0	0	search engine positioning
+検索エンジンマーケティング	けんさくエンジンマーケティング		0	0	search engine marketing
+検索エンジン対策	けんさくエンジンたいさく		0	0	search engine optimization
+検索ツール	けんさくツール		0	0	search tool
+検索パス	けんさくパス		0	0	search path
+検索ポート	けんさくポート		0	0	retrieval port
+検索ロボット	けんさくロボット		0	0	search robot
+検索機能	けんさくきのう		0	0	lookup function; search function
+検索結果	けんさくけっか		0	0	search results
+検索項目	けんさくこうもく		0	0	search item
+検索時概念組合せ索引作業	けんさくじがいねんくみあわせさくいんさぎょう		0	0	post-coordinated indexing
+検索者	けんさくしゃ		0	0	searcher; person using a search engine
+検索速度	けんさくそくど		0	0	search speed
+検出可能セグメント	けんしゅつかのうセグメント		0	0	detectable segment
+検出可能要素	けんしゅつかのうようそ		0	0	detectable element
+検出部	けんしゅつぶ		0	0	read station
+検証試験	けんしょうしけん		0	0	verification test
+検討結果	けんとうけっか		0	0	results of an investigation
+検討対象	けんとうたいしょう		0	0	subject of an investigation; object being examined
+障害しきい値	しょうがいしきいち		0	0	fault threshold
+障害セクタ	しょうがいセクタ		0	0	faulty sector
+障害回復	しょうがいかいふく		0	0	fault recovery
+障害地点	しょうがいちてん		0	0	blocking point; point of blockage
+障害追跡	しょうがいついせき		0	0	fault trace
+障害復旧	しょうがいふっきゅう		0	0	disaster recovery; fault clearing; fault restoration
+障害率しきい値	しょうがいりつしきいち		0	0	fault-rate threshold
+膜型キーボード	まくがたキーボード		0	0	membrane keyboard
+檜林	ひのきばやし		0	0	cypress woodland
+抜き足差し足忍び足	ぬきあしさしあししのびあし		0	0	stealthy footsteps; walking on tiptoe
+合歓の木;合歓木;夜合樹	ねむのき;ネムノキ		0	1	silk tree (Albizia julibrissin)
+蜜蓋掻き器	みつがいかきき		0	0	capping scraper (beekeeping, apiculture)
+蜜蓋	みつがい		0	0	cappings (type of bees wax, beekeeping, apiculture)
+検図	けんず		0	0	drawing check; check of drawing
+検討図	けんとうず		0	0	draft (drawing, plan, etc.)
+抜き付け	ぬきつけ		0	0	maneuver to draw a sword from its scabbard and cut immediately
+～;〜	にょろ		0	0	tilde; wave dash
+膜迷路	まくめいろ		0	0	membranous labyrinth (of the inner ear); membraneous labyrinth
+錘;沈子;墜子	いわ;ちんし=沈子		0	0	weight (of a fishing net)
+斜歯歯車	はすばはぐるま		0	0	helical gear
+果食動物	かしょくどうぶつ		0	0	frugivore
+蜜腺	みつせん		0	0	nectary
+ため桶;溜め桶;溜桶	ためおけ		0	0	bucket (for carrying sake, soy sauce, etc.)|manure bucket|rainwater bucket (for dousing fires)
+斜方形	しゃほうけい		0	0	rhombus; rhomb; diamond (geometrical shape)
+障害児	しょうがいじ		0	0	handicapped child; handicapped children
+斜字	しゃじ		0	0	oblique letter; slanting character
+夜行動物	やこうどうぶつ		0	0	nocturnal animal
+検する	けんする	s	0	0	to inspect; to supervise
+夜香木	やこうぼく;ヤコウボク		0	1	night jessamine (Cestrum nocturnum); night jasmine; lady of the night; queen of the night
+亜急性硬化性全脳炎	あきゅうせいこうかせいぜんのうえん		0	0	subacute sclerosing panencephalitis
+留分;溜分	りゅうぶん		0	0	fraction (e.g. in distillation); cut
+ミツスイ科;蜜吸科	ミツスイか=ミツスイ科;みつすいか=蜜吸科		0	0	Meliphagidae (honeyeater family of birds)
+夜驚症	やきょうしょう		0	0	night terror
+膜骨	まくこつ		0	0	membrane bone
+亜低木	あていぼく		0	0	subshrub
+亜乱炭椎	アランスミシー		0	0	Alan Smithee (pseudonym used by film directors who wish to disown a project); Allen Smithee
+検査係	けんさがかり		0	0	inspector; gauger; passer
+果てしのない	はてしのない	i	0	0	interminable; unending; endless; boundless
+障害者職業能力開発校	しょうがいしゃしょくぎょうのうりょくかいはつこう		0	0	business skill development school for handicapped people
+果たせるかな;果たせる哉;果せる哉	はたせるかな		0	0	as expected
+果柄	かへい		0	0	stem (of a fruit); gynophore
+儚む;果敢なむ;果敢無む	はかなむ	5	0	1	to despair of; to see the vanity of
+夜ご飯;夜ごはん;夜御飯	よるごはん		0	0	dinner; evening meal
+喜怒	きど		0	0	joy and anger|human emotions
+夜の目も寝ない	よのめもねない		0	0	staying up all night
+夜の目	よのめ		0	0	eyes of the night|eyes asleep; at night
+夜更けて;夜ふけて	よふけて		0	0	late at night; deep in the night
+斜眼	しゃがん		0	0	sidelong glance; squint
+夜語り	よがたり		0	0	evening chat
+夜這星;夜這い星;婚星;婚い星	よばいぼし		0	0	meteor; shooting star
+検知閾値	けんちいきち		0	0	detection threshold
+垜;安土;堋	あずち		0	0	mound on which targets are placed (in archery); firing mound
+斜格	しゃかく		0	0	oblique case
+夜蛾	やが;ヤガ		0	0	owlet moth (members of the family Noctuidae); noctuid
+抜苦与楽	ばっくよらく		0	0	a Buddha or Bodhisattva taking away suffering and conferring peace
+亜皮西尼	アビシニア		0	1	Abyssinia (Empire of Ethiopia, 980 BCE to 1974 CE)
+稜	りょう		0	0	edge; angle|ridge (e.g. of a mountain)
+夜泊まり;夜泊り	よどまり		0	0	night mooring (for a boat)|sleeping away for the night (esp. in a red light district)
+夜網	よあみ		0	0	night fishing with nets
+抜き打ち検査	ぬきうちけんさ		0	0	spot check; snap inspection; surprise test
+膜電位	まくでんい		0	0	membrane potential
+喜雨	きう		0	0	friendly shower; welcome rain; rain that comes after a drought
+障子貼る	しょうじはる	5	0	0	to clean and repaper shoji in preparation for winter
+綜	あぜ		0	0	warp controller (on a loom)
+溜塗り;溜塗;ため塗り;溜め塗り;溜め塗	ためぬり		0	0	lacquering technique that uses a coloured-lacquer undercoating and a transparent-lacquer topcoat
+検番芸者	けんばんげいしゃ		0	0	geisha belonging to a call-office (usually a skilled geisha)
+夜中;夜じゅう	よじゅう		0	0	all night; the whole night
+抜き足;抜足;ぬき足	ぬきあし		0	0	stealthy footsteps
+斜めならず	ななめならず;なのめならず		0	0	unusually; extraordinarily; uncommonly
+障屏;障蔽	しょうへい		0	0	partitions in a Japanese house (e.g. screens, sliding doors, etc.)
+醜	しゅう		0	0	ugliness|shame; disgrace
+はす向かい;斜向かい;斜向い;はす向い	はすむかい		0	0	catercorner; diagonally opposite
+亜旧石器時代	あきゅうせっきじだい		0	0	Epipaleolithic (era)
+夜の蝶	よるのちょう		0	0	hostess (at a bar, cabaret, etc.)
+宜陽殿;儀陽殿	ぎようでん		0	0	pavilion housing imperial treasures and historical artifacts (in Heian Palace)
+霜降月;霜降り月	しもふりづき		0	0	eleventh lunar month
+夜濯ぎ	よすすぎ		0	0	washing clothes at night (during the height of the summer)
+夜涼	やりょう		0	0	cool evening air|cooling oneself outside during the summer
+稜角	りょうかく		0	0	corner; sharp corner|dihedral angle
+障泥;泥障	あおり;しょうでい=障泥		0	0	saddle flap
+抜刀術	ばっとうじゅつ		0	0	art of sword drawing
+検数	けんすう		0	0	tally
+宜;諾	むべ;うべ		0	0	truly; indeed
+醜語	しゅうご		0	0	swear word; dirty word|coprolalia
+醜語症	しゅうごしょう		0	0	coprolalia; uncontrollable use of obscene language
+検出装置	けんしゅつそうち		0	0	detector; detecting device; detecting unit; sensing device
+夜光貝	やこうがい;ヤコウガイ		0	1	great green turban (Turbo marmoratus)
+検定済み;検定済	けんていずみ		0	0	authorized; approved
+抜き差しならない	ぬきさしならない	i	0	0	be inextricably involved; be in a sticky situation
+夜干	よぼし		0	0	drying clothes at night
+検針済;検針済み	けんしんずみ		0	0	needle detection complete
+検討作業	けんとうさぎょう		0	0	review work; study; investigation
+抜本改革	ばっぽんかいかく		0	0	fundamental reform; dramatic overhaul
+果物時計草	くだものとけいそう;クダモノトケイソウ		0	1	passion fruit (Passiflora edulis); passionfruit
+膜性迷路	まくせいめいろ		0	0	membranous labyrinth (of the inner ear); membraneous labyrinth
+膜性骨	まくせいこつ		0	0	membranous bone
+膜性	まくせい		0	0	membranous
+膜性腎症	まくせいじんしょう		0	0	membranous nephropathy
+夜摩天	やまてん		0	0	heaven without fighting; one of the six heavens of the desire realm
+檜扇菖蒲	ひおうぎあやめ;ヒオウギアヤメ		0	1	Arctic iris (Iris setosa)
+夜光雲	やこううん		0	0	noctilucent clouds
+ミカン科;蜜柑科	ミカンか=ミカン科;みかんが=蜜柑科		0	0	Rutaceae; citrus family of plants
+抜き勾配	ぬきこうばい		0	0	draft angle
+抜きしろ	ぬきしろ		0	0	draft (in casting); amount of taper for molded or cast parts
+霜朝	しもあさ		0	0	frosty morning
+検索避け	けんさくよけ		0	0	making a web page hard to find through search engines; avoiding search engines
+醜女	ぶす;ブス		0	1	extremely ugly woman
+亜弾性	あだんせい		0	0	hypoelasticity
+検定統計量	けんていとうけいりょう		0	0	test statistic
+検出力	けんしゅつりょく		0	0	statistical power; power
+府民税	ふみんぜい		0	0	prefectural residents' tax (in Kyoto or Osaka)
+抜き型	ぬきがた		0	0	cutter (e.g. cookie cutter); punching die
+斜交	しゃこう		0	0	oblique
+斜交群	しゃこうぐん		0	0	symplectic group
+斜交座標	しゃこうざひょう		0	0	oblique coordinates
+斜交座標系	しゃこうざひょうけい		0	0	oblique coordinate system
+斜交軸	しゃこうじく		0	0	oblique axis
+斜列	しゃれつ		0	0	parastichy
+斜交不整合	しゃこうふせいごう		0	0	angular unconformity
+抜き出る;抜出る	ぬきでる	1	0	0	to surpass; to outdo; to excel; to stand out|to tower above (the surrounding landscape)
+宜しゅう	よろしゅう		0	1	best regards; please remember me; please treat me favorably (favourably); please take care of
+亜氷期	あひょき		0	0	stadial; stade; period of lower temperatures during an interglacial period
+亜間氷期	あかんぴょうき		0	0	interstadial; interstade; period of higher temperatures during a glacial period
+亜高木	あこうぼく		0	0	subcanopy tree; understory tree; semi-tall tree
+綜絖	そうこう		0	0	heddle; heald; part of a loom, a wire or cord with an eye, through which the warp threads are threaded
+府内	ふない		0	0	within the prefecture (of Kyoto or Osaka)
+亜米利加沼鹿	アメリカぬまじか;アメリカヌマジカ		0	1	marsh deer (Blastocerus dichotomus)
+夜出発	よるしゅっぱつ		0	0	evening departure; night departure
+夜の女	よるのおんな		0	0	street prostitute; streetwalker; lady of the night
+夜の秋	よるのあき		0	0	cool, late summer night
+夜の底	よるのそこ		0	0	dark of the night; darkness of the night
+夜行バス	やこうバス		0	0	overnight bus; night bus
+抜き技	ぬきわざ		0	0	counterattack while evading the opponent's attack (kendo)
+検査所	けんさじょ		0	0	inspection station; inspection centre
+亜人	アじん;あじん		0	0	subhuman; demi-human
+府立高等学校	ふりつこうとうがっこう		0	0	prefectural senior high school (in Kyoto and Osaka prefectures); public senior high school (in Kyoto and Osaka prefectures)
+夜を徹する	よをてっする	s	0	0	to stay up all night; to sit up all night; to do something all night
+霜が降りる	しもがおりる	1	0	0	to become frosted; to become frosty
+霜取り	しもとり		0	0	defrost; defrosting
+夜型人間	よるがたにんげん		0	0	night person; night owl
+検面調書	けんめんちょうしょ		0	0	public prosecutor's record of a statement given before a prosecutor
+抜き打ち調査	ぬきうちちょうさ		0	0	spot check; snap inspection; surprise test
+果実食主義	かじつしょくしゅぎ		0	0	fruitarianism
+夜目が利く;夜目がきく	よめがきく	5	0	0	to see well in the dark; to have good night vision
+ミカン状果;蜜柑状果	ミカンじょうか=ミカン状果;みかんじょうか=蜜柑状果		0	0	hesperidium
+宜なるかな	むべなるかな;うべなるかな		0	1	quite right; indeed; truly; well said
+𤭯;匜;半挿	はそう;はぞう		0	0	wide-mouthed ceramic vessel having a small hole in its spherical base (into which bamboo was probably inserted to pour liquids)|teapot-like object made typically of lacquerware and used to pour hot and cold liquids
+果物の王様	くだもののおうさま		0	0	the king of fruits (ref. to durian)
+検察側	けんさつがわ		0	0	the prosecution; prosecution side
+甜菜糖;テンサイ糖	てんさいとう=甜菜糖;テンサイとう=テンサイ糖		0	0	beet sugar
+墜落場所	ついらくばしょ		0	0	crash site (esp. aircraft)
+夜行便	やこうびん		0	0	overnight flight; red-eye flight
+抜きがたい;抜き難い;抜難い	ぬきがたい	i	0	0	deep-rooted (suspicion, etc.)
+抜くべからざる	ぬくべからざる		0	0	deep-rooted (suspicion, etc.)
+検索語	けんさくご		0	0	search term; search word
+捗;果;計;量	はか		0	1	progress
+夜天	やてん		0	0	night sky
+膜厚	まくあつ		0	0	film thickness; coating thickness
+果つる	はつる		0	0	coming to an end; dying out
+夜座;夜坐	やざ		0	0	nocturnal seated Zen meditation (esp. around 8pm)|sitting at night
+夜用	よるよう		0	0	nighttime use; overnight
+検挙率	けんきょりつ		0	0	arrest rate; clear-up rate; crime-arrest ratio
+夜明け方	よあけがた		0	0	dawn; daybreak
+夜	や		0	0	counter for nights
+醜形恐怖症	しゅうけいきょうふしょう		0	0	dysmorphophobia; body dysmorphic disorder; cacophobia
+夜叉五倍子	やしゃぶし;ヤシャブシ		0	1	Alnus firma (species of alder)
+夜逃げ屋	よにげや		0	0	fly-by-night arranger; person who helps others flee creditors
+障害者福祉	しょうがいしゃふくし		0	0	welfare for the handicapped
+亜原子粒子	あげんしりゅうし		0	0	subatomic particle
+果物ナイフ	くだものナイフ		0	0	fruit knife; paring knife
+検索ワード	けんさくワード		0	0	search term; search word
+醜婦	しゅうふ		0	0	ugly woman; unattractive woman
+斜方晶系	しゃほうしょうけい		0	0	orthorhombic crystal system
+果樹園芸学	かじゅえんげいがく		0	0	pomology; fruit crop science
+障害競走	しょうがいきょうそう		0	0	steeplechase (horse race)
+障害走	しょうがいそう		0	0	hurdle race; hurdling
+斜め顔	ななめがお		0	0	diagonal view of face (artist term); three-quarter view of face
+亜アンチモン酸	あアンチモンさん		0	0	antimonious acid; antimonous acid
+蜜語	みつご		0	0	sweet whispers of love; sweet nothings; lovers' whispers
+甜言蜜語	てんげんみつご		0	0	honeyed words; flattery
+魚子;斜子;魶子;七子;魚々子;七々子	ななこ		0	0	decorating a metal surface with small dots resembling fish eggs|twill weave; basket weave
+魚子織り;斜子織り;魚子織;斜子織	ななこおり		0	0	twill weave; basket weave
+醜いアヒルの子;醜い家鴨の子	みにくいアヒルのこ=醜いアヒルの子;みにくいあひるのこ=醜いアヒルの子		0	0	ugly duckling
+検卵	けんらん		0	0	egg candling; egg testing
+墜落死	ついらくし		0	0	death by falling
+抜毛症	ばつもうしょう		0	0	trichotillomania
+抜毛癖	ばつもうへき		0	0	trichotillomania
+抜毛	ばつもう		0	0	pulling out one's hair; trichotillomania
+留出;溜出	りゅうしゅつ		0	0	distillation
+夜の営み	よるのいとなみ		0	0	sexual intercourse; sex
+夜露死苦;夜露四苦;夜呂死苦	よろしく		0	0	best regards; please remember me; please treat me favorably (favourably); please take care of
+嫉む;妬む;猜む	そねむ	5	0	0	to be jealous of; to envy; to begrudge
+蜜源植物	みつげんしょくぶつ		0	0	bee plant; honey plant
+喜劇的	きげきてき		0	0	comical; farcical
+喜びの声	よろこびのこえ		0	0	shout of joy; cry of pleasure; jubilant comments
+霜降り肉	しもふりにく		0	0	marbled meat (esp. beef)
+果汁１００％のジュース;果汁１００パーセントのジュース	かじゅうひゃくパーセントのジュース		0	0	100% fruit juice
+検身	けんしん		0	0	strip search
+夜間学校	やかんがっこう		0	0	evening school; night school
+抜け参宮	ぬけさんぐう		0	0	pilgrimage to the Ise Grand Shrine without a travel permit or permission from one's parents or relatives (Edo period)
+溜飲を下げる;留飲を下げる	りゅういんをさげる	1	0	0	to satisfy oneself (by doing); to find relief (in doing)
+檜風呂;ひのき風呂;ヒノキ風呂	ひのきぶろ=檜風呂,ひのき風呂;ヒノキぶろ=ヒノキ風呂		0	0	Japanese cypress wood bathtub; hinoki tub
+亜熱帯高圧帯	あねったいこうあつたい		0	0	subtropical high-pressure belt; subtropical ridge; subtropical high; horse latitudes
+宜候;好候;宜う候	ようそろ;ようそろう;よーそろー;ヨーソロー		0	1	keep (it) steady (after a turn)|understood; alright
+検修場	けんしゅうじょう		0	0	classification yard (railway); marshalling yard
+検修	けんしゅう		0	0	inspection and repair
+夜間照明	やかんしょうめい		0	0	night lighting; nighttime illumination
+亜金属光沢	あきんぞくこうたく		0	0	submetallic luster; submetallic lustre
+アジア人;亜細亜人	アジアじん		3	0	Asian
+斜頭症	しゃとうしょう		0	0	plagiocephaly; flat head syndrome
+検針日	けんしんび		0	0	day of inspection
+検診日;健診日	けんしんび		0	0	day of medical examination
+検索エンジン最適化	けんさくエンジンさいてきか		0	0	search engine optimization (optimisation); SEO
+検査薬	けんさやく		0	0	diagnostic agent (esp. pregnancy test)
+霜髪	そうはつ		0	0	frost-white hair
+くわえ煙草;咥えタバコ;咥え煙草;銜え煙草;銜えタバコ	くわえタバコ=咥えタバコ,銜えタバコ;くわえたばこ=くわえ煙草,咥え煙草,銜え煙草		0	1	smoking a cigarette without holding it with one's fingers; holding a cigarette in one's mouth
+府営	ふえい		0	0	(under) urban prefectural management (Osaka or Kyoto)
+夜間病院	やかんびょういん		0	0	night hospital
+蜜月旅行	みつげつりょこう		0	0	honeymoon trip
+夜勤明け	やきんあけ		0	0	(being) off night duty; end of a night shift
+斜長岩	しゃちょうがん		0	0	anorthosite
+検事長	けんじちょう		0	0	superintending prosecutor
+抜きネタ	ぬきネタ;ヌキネタ		0	0	scoop; exclusive news
+蜜砂糖	みつざとう		0	0	treacle; molasses
+抜け;脱け	ぬけ		0	0	omission; slip; error; fault|definition (of photograph); sharpness; clarity (sound); flow
+検索履歴	けんさくりれき		0	0	search history
+喜び泣き	よろこびなき		0	0	crying for joy
+夜職	よるしょく		0	0	night work (in the entertainment business or sex industry)
+抜爪術	ばっそうじゅつ		0	0	declawing; onychectomy
+抜爪	ばっそう		0	0	nail removal; declawing
+検査器械	けんさきかい		0	0	medical diagnostic instruments
+障害者施設	しょうがいしゃしせつ		0	0	facility for the disabled; special needs home
+夜道怪	やどうかい		0	0	folk monster who wanders at night injuring and kidnapping people
+府道	ふどう		0	0	prefectural road
+亜国	あこく		0	0	Argentina
+斜め上	ななめうえ		0	0	diagonally upward|(going in a) completely unexpected direction (of a story, result, etc.)
+抜針	ばっしん		0	0	needle removal; needle withdrawal
+夜の街	よるのまち		0	0	nightlife districts; drinking districts
+桧笠;檜笠;ひのき笠;檜木笠;桧木笠	ひのきがさ;ひがさ=桧笠,檜笠		0	0	conical hat
+抜け役;ぬけ役	ぬけやく		0	0	scoring combination in a dealt hand that becomes worth more at the end of the game if the player's total score is above 88
+検食	けんしょく		0	0	inspection of food (before it is served at a school, nursing home, etc.)|food sample (used to determine the source of contamination in the event of food poisoning)
+みかん酒;ミカン酒;蜜柑酒	みかんしゅ=みかん酒,蜜柑酒;ミカンしゅ=ミカン酒		0	0	mandarin-flavored shochu
+蜜漬け;蜜漬;みつ漬け	みつづけ		0	0	soaking in honey; soaking in syrup; nuts, fruit, etc. soaked in honey or syrup
+夜食テロ	やしょくテロ		0	0	displaying or posting images of appetizing food on social media, television, etc. late at night; late-night food terrorism
+抜け感	ぬけかん		0	0	air of (deliberate) imperfection (esp. in make-up)
+溜席;タマリ席;たまり席;溜り席;溜まり席	たまりせき=溜席,たまり席,溜り席,溜まり席;タマリせき=タマリ席		0	0	ringside seat
+夜討ち朝駆け	ようちあさがけ		0	0	early-morning and late-night visits (e.g. by reporters)|early-morning and late-night attacks
+巻子;綜麻	へそ		0	0	bobbin; reel; spool
+蜜月時代	みつげつじだい		0	0	honeymoon period (e.g. between two countries)
+府民	ふみん		0	0	prefectural resident (of Osaka or Kyoto)

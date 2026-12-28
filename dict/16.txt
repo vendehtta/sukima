@@ -1,0 +1,551 @@
+成吉思汗;ジンギス汗	ジンギスかん;ジンギスカン		3	1	jingisukan; grilled mutton and vegetable dish|slotted dome cast iron grill (used for jingisukan)
+紐育;紐約;新約克	ニューヨーク		3	1	New York
+哀れ;憐れ;憫れ	あわれ;あはれ		6	0	pity; sorrow; grief; misery|pitiable; pitiful; pathetic; miserable|alack; alas
+哀れみ;憐れみ	あわれみ		0	0	pity; compassion
+哀れむ;憐れむ;閔れむ	あわれむ	5	5	0	to pity; to feel sympathy for; to sympathize with; to sympathise with
+為す;成す	なす	5	6	1	to build up; to establish|to form; to become (a state)|to accomplish; to achieve; to succeed in|to change into|to do; to perform
+なり手;成り手;成手;為り手;為手	なりて		0	0	person willing to take on a role; willing candidate
+河豚;鰒;鮐;魨;鯸;鯺	ふぐ;ふく=河豚;ふくべ=河豚;かとん=河豚;フグ		0	1	puffer fish; blow fish; fugu; globefish
+褐色	かっしょく		4	0	dark brown; colour of tanned skin
+褐藻	かっそう		0	0	brown algae; phaeophyceae
+褐炭	かったん		0	0	brown coal; lignite
+褐毛和種	あかげわしゅ		0	0	type of Japanese cow
+耐える;堪える	たえる	1	7	0	to bear; to stand; to endure; to put up with|to support; to withstand; to resist; to brave|to be fit for; to be equal to
+堪え兼ねる;耐兼ねる;堪えかねる	たえかねる	1	0	0	to be unable to endure; to be unable to stand (something); to lose patience
+岐阜県	ぎふけん		0	0	Gifu prefecture (Chūbu area)
+岐路	きろ		4	0	forked road; crossroads
+空手;唐手	からて		6	0	karate|empty handed
+軒;簷;檐;宇	のき		6	0	eaves|narrow aisle surrounding the core of a temple building
+源	みなもと		7	0	source (of a river); fountainhead|source; origin; root
+源氏物語	げんじものがたり		0	0	The Tale of Genji (Heian period classic)
+源泉;原泉	げんせん		4	0	source (of a spring, etc.)|source (of payment, energy, knowledge, etc.); origin; wellspring
+源流	げんりゅう		4	0	source (e.g. of a river); headwaters|origin of something continuous (language, culture, etc.)
+五月晴れ;五月晴;皐月晴れ;さつき晴れ	さつきばれ		1	0	fine weather during the rainy season
+巷;岐;衢	ちまた		4	0	the public; the street (e.g. "word on the street")|street; district; quarters|location (e.g. of a battle); scene (e.g. of carnage)|divide (e.g. between life and death)|fork (in a road); crossroads
+五月;皐月	さつき		0	1	satsuki azalea (Rhododendron indicum)
+枝道;岐路	えだみち		0	0	branch road; byroad; side street|digression
+集荷;蒐荷	しゅうか		4	0	collection of cargo (esp. produce, etc.); cargo booking
+徐ろに;徐に	おもむろに		0	1	suddenly; abruptly|deliberately; slowly; gently
+徐行	じょこう		6	0	going slowly
+徐歩	じょほ		0	0	walking slowly
+錐	きり		0	0	drill; gimlet; awl; auger
+成し遂げる;成しとげる;為し遂げる	なしとげる	1	6	0	to accomplish; to finish; to fulfill
+成り下がる;なり下がる;成り下る;成下がる;成下る	なりさがる	5	0	0	to be degraded; to come down in the world; to lose status; to be ruined
+成り果てる;成果てる	なりはてる	1	0	0	to be reduced to ...
+成り上がる;成上がる;成り上る	なりあがる	5	0	0	to rise (suddenly) in the world (to a higher position)
+成り立つ;成立つ	なりたつ	5	6	0	to consist of; to be made up of; to be composed of|to be concluded (e.g. of an agreement); to hold true (e.g. of a theory); to be valid|to be viable (of a business, lifestyle, etc.); to carry on; to keep going
+成る;為る	なる	5	6	1	to become; to get; to grow; to be|to result in; to prove to be|to consist of; to be composed of|to succeed; to be complete|to change into; to be exchanged for
+成るべく;成る可く	なるべく		5	1	as (much) as possible; as (much) as one can; wherever practicable; if possible
+成る丈;成るたけ	なるたけ;なるだけ=成る丈		0	1	as (much) as possible; as (much) as one can; wherever practicable; if possible
+成育	せいいく		1	0	growth (to maturity); being brought up; growing up; raising
+成果	せいか		7	0	(good) result; outcome; fruits (of one's labors); product
+成金;成り金	なりきん		5	0	upstart; nouveau riche; new money; new rich|piece promoted to gold general
+成句	せいく		0	0	idiom; set phrase; idiomatic phrase|proverb; saying; quote; aphorism
+成型;成形	せいけい		1	0	cast; mold; mould; casting|forming; shaping; fashioning
+成功	せいこう		7	0	success; hit
+成婚	せいこん		1	0	marriage; wedding
+成就	じょうじゅ		1	0	fulfillment; fulfilment; realization; realisation
+成熟	せいじゅく		6	0	maturity; ripeness
+成人	せいじん		7	0	adult (esp. person 20 years old or over); grownup|becoming an adult; coming of age; growing up (to be a man, woman)
+成人の日	せいじんのひ		0	0	Coming of Age Day (national holiday; second Monday in January); Adult's Day
+成績	せいせき		7	0	results; record; grades; marks
+成績表	せいせきひょう		0	0	report card; result sheet
+成層圏	せいそうけん		4	0	stratosphere
+成長	せいちょう		7	0	growth; development; growing up; becoming an adult|growth (of a company, the economy, etc.)
+成長曲線	せいちょうきょくせん		0	0	logistic curve; growth curve
+成長率	せいちょうりつ		0	0	growth rate
+なる程;成る程;成程;成るほど	なるほど;ナルホド		5	1	I see; that's right; indeed
+成年	せいねん		6	0	adult age; majority
+成敗	せいばい		0	0	punishment; judgement; judgment
+成仏	じょうぶつ		1	0	attaining Buddhahood; becoming a Buddha; entering Nirvana|going to heaven; resting in peace; dying (peacefully)
+成分	せいぶん		7	0	ingredient; component; composition
+成文化	せいぶんか		0	0	codification
+成立	せいりつ		7	0	formation; establishment; materialization; coming into existence|conclusion (e.g. of a deal); reaching (e.g. an agreement); approval; completion|being valid (of a theory, argument, etc.); holding; applying
+耐火	たいか		1	0	fireproof
+耐久	たいきゅう		5	0	endurance; persistence
+耐震	たいしん		1	0	resistant to earthquakes
+耐震性	たいしんせい		0	0	earthquake-proof
+耐熱	たいねつ		1	0	heat-resisting
+耐乏生活	たいぼうせいかつ		0	0	hard life; life of austerity
+逐一	ちくいち;ちくいつ		1	0	one by one; in detail; minutely
+逐語訳	ちくごやく		0	0	word-for-word translation; literal translation
+逐次	ちくじ		1	0	successively; one after another; sequentially; one by one
+逐電	ちくでん		0	0	flight; absconding
+追う;逐う	おう	5	7	0	to chase; to run after; to pursue; to follow after|to follow (a set order, a trend, etc.)|to drive out; to get rid of; to oust; to expel|to drive (e.g. a herd)|to be pressed (e.g. for time)
+吐き気;吐気;吐きけ;嘔き気	はきけ		4	0	nausea; sickness in the stomach
+吐き捨てる;はき捨てる;吐きすてる;吐き棄てる	はきすてる	1	0	0	to spit out; to eject; to dump
+吐き出す	はきだす	5	1	0	to vomit; to spit out
+吐く	つく	5	5	1	to breathe out; to breathe|to tell (a lie); to use (foul language)|to vomit; to throw up; to spit up
+吐血	とけつ		0	0	vomiting of blood
+吐息	といき		0	0	sigh; long breath
+吐露	とろ		4	0	expressing one's mind; speaking out
+唐	とう		1	0	Tang dynasty (China, 618-907); T'ang dynasty
+唐音	とうおん;とういん		0	0	tō-on; Tang reading; on reading of a kanji based on Song dynasty and later Chinese
+唐茄子	とうなす		0	0	squash; pumpkin
+唐詩	とうし		0	0	poetry of the Tang period; Tang poetry
+唐辛子;唐芥子;蕃椒	とうがらし;とんがらし=唐辛子;ばんしょう=蕃椒;トウガラシ		6	0	capsicum (Capsicum annuum, esp. the cultivated chili peppers); chili pepper (chile, chilli); cayenne; red pepper|shichimi pepper
+唐草	からくさ		1	0	arabesque pattern|toothed medick (Medicago polymorpha)
+唐草模様	からくさもよう		0	0	arabesque; scrollwork
+唐突	とうとつ		4	0	abrupt; sudden
+唐様	からよう		0	0	Chinese design; Chinese style|traditional architecture associated with Zen
+二;２;弐;弍;貳;貮	に;ふた;ふ;ふう		7	0	two
+２０;二十;廿;弐拾;二〇;卄	にじゅう;はた=二十		5	0	twenty; 20
+伐つ	うつ	5	0	0	to strike; to attack; to punish
+伐採	ばっさい		5	0	felling timber; cutting down trees; logging; lumbering
+伐倒	ばっとう		0	0	felling
+伐木	ばつぼく		0	0	felling; logging
+抜かす;吐かす	ぬかす	5	6	0	to omit; to leave out; to skip|to overtake; to pass|to say; to speak
+紐	ひも;ヒモ		6	1	string; cord|man who is financially dependent on a woman; gigolo; pimp|restrictions; conditions|mantle (shellfish, etc.)|small intestine (beef, pork); oviduct meat (chicken)
+紐帯	ちゅうたい		0	0	important connection; important social foundation; close relation; tight relationship
+ひも付き;紐付き;ヒモ付き;ひも付;紐付;ヒモ付	ひもつき=ひも付き,紐付き,ひも付,紐付;ヒモつき=ヒモ付き,ヒモ付		0	0	having strings attached (of a loan, etc.); having conditions attached; having restrictions attached|having a string or cord attached (of a bag, clothing, etc.); something with a string attached|having a lover (of a woman); woman with a male lover
+預言者;予言者	よげんしゃ		0	0	prophet; predictor; prognosticator
+予備;預備	よび		7	0	reserve; spare|preparation; preliminaries
+預かり;預り	あずかり		4	0	under custody; under supervision|undecided match; draw; tie
+預かり物	あずかりもの		0	0	something left in charge
+預かる	あずかる	5	6	0	to look after; to take care of; to keep; to hold on to|to be put in charge of; to be given responsibility for; to be entrusted with|to withhold (an announcement); to reserve (judgment); to leave undecided|to take upon oneself (to do); to settle (a matter) oneself
+預け	あずけ		1	0	custody; keeping
+預ける	あずける	1	6	0	to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody); to entrust (someone) with|to put (someone) in charge of; to leave (a matter) in someone's hands; to let (someone) decide|to lean on; to put one's weight on
+預け金	あずけきん		0	0	key money
+預け入れる	あずけいれる	1	4	0	to make a deposit
+預金	よきん		7	0	deposit; bank account
+零;０;〇	れい		6	0	zero; nought
+鰐	わに;ワニ		0	1	crocodile; alligator
+鰐口	わにぐち		0	0	wide mouth|alligator|temple gong
+鰐鮫	わにざめ		0	0	ferocious shark
+匐行疹	ふっこうしん		0	0	ringworm
+沐浴	もくよく		0	0	bathing; washing one's body or hair; ablution
+舐めずる	なめずる	5	0	0	to lick one's lips
+舐める;嘗める;甞める	なめる	1	5	0	to lick; to lap; to suck|to taste|to experience (esp. a hardship)|to look down on (someone); to make fun of; to put down; to treat with contempt|to lick (at; of flames); to burn
+舐る;舐ぶる	ねぶる	5	0	1	to lick
+蜀黍;唐黍	もろこし;モロコシ		0	1	sorghum (Sorghum bicolor); Indian millet
+餞;贐	はなむけ;せん=餞		0	1	farewell gift; parting gift; viaticum
+仇;寇;讐;賊	あだ;あた=仇;あたん=仇		1	0	foe; enemy; rival|resentment; enmity; grudge|harm; injury
+切り出す;切りだす;切出す;伐り出す;伐りだす;鑽り出す	きりだす	5	1	0	to quarry; to cut (timber); to cut and carry off|to begin to talk; to break the ice; to broach|to start a fire (with flint, by rubbing sticks together, etc.)|to select and extract (from a media file); to splice out
+預かり所	あずかりじょ;あずかりしょ		5	0	cloakroom; parcel room
+唐揚げ;から揚げ;唐揚;空揚げ;カラ揚げ;空揚	からあげ=唐揚げ,から揚げ,唐揚,空揚げ,空揚;カラあげ=カラ揚げ;カラアゲ		1	0	deep-fried food (esp. chicken)
+収集;蒐集;拾集;蒐輯	しゅうしゅう		7	0	collecting; accumulating; gathering|collection (of art, stamps, insects, etc.)|garbage collection; waste collection
+徐々に;徐徐に;除々に;除除に	じょじょに		7	0	gradually; steadily; slowly; little by little
+成員;正員	せいいん		0	0	member; regular member; active member
+耐え忍ぶ;堪え忍ぶ;耐えしのぶ;堪えしのぶ;たえ忍ぶ;堪忍ぶ;耐忍ぶ	たえしのぶ	5	0	0	to put up with; to endure; to bear patiently
+成り立ち;成立ち	なりたち		1	0	the way in which something came about; origin|structure; organization; the way something is constructed
+成り行き;成行き;成りゆき;なり行き;成行	なりゆき		6	0	course (of events); development; progress; outcome|market order; order without limit
+二心;弐心	ふたごころ;にしん;じしん		0	0	duplicity; treachery; double-dealing
+源氏	げんじ		4	0	Genji (the character in the Genji Monogatari)|the Minamoto family
+憐憫;憐愍	れんびん		0	0	pity; compassion; mercy
+成算	せいさん		6	0	hope of success; prospects of success
+預血	よけつ		0	0	depositing blood (in a blood bank)
+預託	よたく		4	0	depositing (of money, valuables, etc.); deposition
+逐年	ちくねん		0	0	annually; year by year
+岐阜	ぎふ		5	0	Gifu (city, prefecture)
+徐脈	じょみゃく		0	0	bradycardia
+ならず者;成らず者;破落戸	ならずもの		0	0	ruffian; scoundrel; rogue; rascal
+耐障害性	たいしょうがいせい		0	0	fault-tolerance
+成虫	せいちゅう		1	0	imago; adult (insect)
+成否	せいひ		5	0	success or failure; outcome; result
+析出	せきしゅつ		0	0	separation; deposition; precipitation
+成り済まし;成りすまし	なりすまし		0	0	identity fraud; forgery (e.g. of email); spoofing|masquerade (esp. for evil purposes)
+成りすます;成り済ます	なりすます	5	0	1	to pose as; to impersonate
+唐人	とうじん		0	0	Chinese person
+唐物	とうぶつ;からもの;とうもつ		0	0	Chinese goods; imported goods
+唐松;落葉松	からまつ;らくようしょう=落葉松;カラマツ		0	1	(Japanese) larch (Larix leptolepis, Larix kaempferi)
+源平	げんぺい		1	0	Genji and Heike clans; two opposing sides
+耐え難い;耐えがたい;堪え難い;堪えがたい;耐難い	たえがたい	i	0	0	unbearable; intolerable; unendurable
+鰐皮	わにがわ		0	0	crocodile or alligator skin (hide)
+逐日	ちくじつ		0	0	day by day; every day; with each passing day
+預貯金	よちょきん		5	0	deposits and savings; bank account
+耐乏	たいぼう		1	0	austerity; voluntary privation
+耐久消費財	たいきゅうしょうひざい		0	0	durable (consumer) goods
+耐水	たいすい		1	0	water-resistant; waterproof
+唐獅子	からしし;からじし		0	0	(artistic portrait of a) lion
+源泉所得税	げんせんしょとくぜい		0	0	income tax withheld at the source
+源泉徴収	げんせんちょうしゅう		0	0	tax withholding at the source
+源泉課税	げんせんかぜい		0	0	tax withholding at the source
+鰐足	わにあし		0	0	bowlegs; knock-kneed
+逐字訳	ちくじやく		0	0	word-for-word translation; literal translation
+逐条	ちくじょう		0	0	point by point; article by article
+吐き下し	はきくだし		0	0	vomit and diarrhea or excreta (diarrhoea)
+吐乳	とにゅう		0	0	(baby) vomiting up milk
+吐剤	とざい		0	0	emetic
+吐瀉	としゃ		0	0	vomiting and diarrhea (diarrhoea)
+預かり人;預り人	あずかりにん		0	0	person entrusted with someone's money, belongings, land, etc.|person in charge of someone taken into custody
+預け物	あずけもの		0	0	object left in a person's charge
+預金者	よきんしゃ		0	0	depositor
+預金準備率	よきんじゅんびりつ		0	0	cash-deposit ratio
+預り証;預かり証	あずかりしょう		4	0	claim check; baggage check; luggage check; deposit receipt
+成人式	せいじんしき		0	0	coming-of-age ceremony
+成人映画	せいじんえいが		0	0	adult movie
+成人病	せいじんびょう		5	0	adult diseases
+成人教育	せいじんきょういく		0	0	adult education
+成り上がり者	なりあがりもの		0	0	upstart; parvenu
+成文	せいぶん		1	0	written expression; writing
+成文法	せいぶんほう		0	0	written law; statutory law
+成文律	せいぶんりつ		0	0	written law; statute law
+成年式	せいねんしき		0	0	coming-of-age ceremony
+成り行き注文;成行き注文;成行注文	なりゆきちゅうもん		0	0	market order; order without limit
+成因	せいいん		0	0	origin; cause
+成体	せいたい		0	0	adult organism; imago
+成長点	せいちょうてん		0	0	point of growth
+成長株	せいちょうかぶ		1	0	growth stock; person with future promise
+成典	せいてん		0	0	law code; established rites
+成約	せいやく		4	0	conclusion of a contract
+成案	せいあん		4	0	definite plan
+成敗	せいはい		0	0	success and failure
+成魚	せいぎょ		1	0	adult fish
+成鳥	せいちょう		1	0	adult bird
+成業	せいぎょう		0	0	completion of one's work
+成層火山	せいそうかざん		0	0	stratovolcano; composite volcano
+成語	せいご		0	0	set phrase; idiomatic expression
+成熟期	せいじゅくき		0	0	period of maturity; adolescence; puberty
+整形手術;成形手術	せいけいしゅじゅつ		0	0	orthopedic surgery; plastic surgery
+唐人の寝言	とうじんのねごと		0	0	gibberish
+唐子	からこ		0	0	boy or doll dressed in ancient Chinese clothes|hairstyle inspired by such a doll (esp. for female children) (Edo period)
+唐土;唐	もろこし;とうど=唐土		0	0	Chinese
+唐戸	からど		0	0	hinged door
+唐本	とうほん		0	0	books from China
+唐臼	からうす		0	0	mortar
+唐衣;韓衣	からころも		0	0	ancient Chinese clothes
+唐糸	からいと		0	0	China-made thread or yarn
+唐金	からかね		0	0	bronze
+唐門	からもん		0	0	karamon; large gate with a karahafu gable (typically at a temple, shrine or castle)
+唐変木	とうへんぼく		0	0	oaf; bigot
+唐津焼;唐津焼き	からつやき		0	0	Karatsu ware; Karatsu porcelain
+唐胡麻	とうごま;トウゴマ		0	1	castor oil plant (Ricinus communis); castor oil bean
+唐紅;韓紅	からくれない		0	0	crimson
+唐破風	からはふ		0	0	karahafu; bow-shaped eaves of a gabled roof; undulating gable; cusped gable
+唐紙	からかみ		0	0	thick printed paper (for covering sliding doors)|paper sliding-door; sliding door covered with thick paper
+から傘;唐傘;傘	からかさ		0	0	paper umbrella; bamboo-and-paper umbrella parasol
+唐黍	とうきび;トウキビ		0	1	Indian millet
+唐墨	からすみ;とうぼく		0	0	Chinese ink
+唐歌	からうた		0	0	Chinese poem
+唐錦	からにしき		0	0	Chinese brocade
+唐芋;唐薯	とういも=唐芋;からいも		0	0	sweet potato (Ipomoea batatas)
+唐檜	とうひ;トウヒ		0	1	spruce tree (esp. Picea jezoensis hondoensis, a variety of Ezo spruce)
+唐櫃	からびつ		0	0	six-legged Chinese-style chest
+耐久力	たいきゅうりょく		0	0	stamina
+耐久性	たいきゅうせい		4	0	durability
+耐水性	たいすいせい		0	0	water resistance
+耐火力	たいかりょく		0	0	fire resistant
+耐火性	たいかせい		0	0	fire resistance
+耐火建築	たいかけんちく		0	0	fireproof building
+耐火煉瓦	たいかれんが		0	0	firebrick
+耐圧	たいあつ		1	0	pressure-resistant
+耐圧力	たいあつりょく		0	0	capacity to resist pressure
+耐用年数	たいようねんすう		0	0	(machine's) service life
+耐性	たいせい		4	0	resistance (e.g. to antibiotics); tolerance (e.g. drug tolerance)
+耐性菌	たいせいきん		1	0	antibiotic-resistant bacteria
+耐食;耐蝕	たいしょく		0	0	corrosion-resistant
+耐風構造	たいふうこうぞう		0	0	wind-resistant construction
+耐湿	たいしつ		0	0	resisting moisture
+耐湿性	たいしつせい		0	0	moisture resistance; humidity resistance
+耐寒	たいかん		0	0	resistance to cold
+耐酸	たいさん		0	0	acid-resistant
+耐熱合金	たいねつごうきん		0	0	heat-resistant alloys
+耐熱鋼	たいねつこう		0	0	heat-resistant steel
+耐震家屋	たいしんかおく		0	0	earthquake-resistant buildings
+耐震構造	たいしんこうぞう		0	0	earthquake-resistant construction
+紐付き融資	ひもつきゆうし		0	0	tied loan
+紐革	ひもかわ		0	0	strap; thong
+紐革饂飩	ひもかわうどん		0	0	flat noodles
+殻竿;連枷;唐竿;唐棹;連架	からざお=殻竿,連枷,唐竿,唐棹;からさお=殻竿,連枷,唐竿,唐棹;れんか=連枷,連架		0	0	flail (for threshing grain)
+成り切る;成りきる	なりきる	5	0	0	to turn completely into; to become completely
+成り代わる	なりかわる	5	0	0	to do in place of or on behalf of (someone)
+成り変わる	なりかわる	5	0	0	to change; to change into; to become
+追って;逐って;追而	おって		0	0	later on; shortly; presently; afterwards|P.S.
+預貸率	よたいりつ		1	0	loan-deposit ratio
+成果を収める	せいかをおさめる	1	0	0	to achieve success
+成空	せいくう		0	0	come to nothingness
+成功裏;成功裡	せいこうり		0	0	(with a) successful outcome; (ending in) success
+成功を望む	せいこうをのぞむ	5	0	0	to hope to succeed
+成長を阻む	せいちょうをはばむ	5	0	0	to hinder the growth of (e.g. plants, someone); to hamper the growth of
+耐熱性	たいねつせい		0	0	heat-resisting property
+耐アルカリ性	たいアルカリせい		0	0	alkali resistance
+逐条審議	ちくじょうしんぎ		0	0	article-by-article discussion
+唐朝	とうちょう		0	0	Tang dynasty (China, 618-907); T'ang dynasty
+吐出	としゅつ		0	0	vomit; spew; disgorge
+成り角	なりかく		0	0	promoted bishop
+成駒;成り駒	なりこま;なりごま		0	0	promoted piece
+斐然	ひぜん		0	0	beautiful; florid
+紐の端	ひものはし		0	0	end of a string
+紐を結ぶ	ひもをむすぶ	5	0	0	to tie a string
+憐情	れんじょう		0	0	compassion; pity
+成犬	せいけん		0	0	adult dog; fully-grown dog; mature dog
+成銀	なりぎん		0	0	promoted silver general
+成桂	なりけい		0	0	promoted knight
+成香	なりきょう		0	0	promoted lance
+収集家;蒐集家	しゅうしゅうか		0	0	collector
+成功者	せいこうしゃ		0	0	successful person
+成功率	せいこうりつ		0	0	success rate
+成績証明書	せいせきしょうめいしょ		0	0	transcript of results; report of results
+成長過程	せいちょうかてい		0	0	growth process
+成長期	せいちょうき		0	0	growth period; growing season
+成長産業	せいちょうさんぎょう		0	0	growth industry
+成年者	せいねんしゃ		0	0	adult; person of full age
+吐しゃ物;吐瀉物	としゃぶつ		0	0	vomit and excreta
+預金口座	よきんこうざ		0	0	bank account
+預金通帳	よきんつうちょう		0	0	(deposit) passbook; bankbook
+預託金	よたくきん		0	0	deposit
+褐鉄鉱	かってっこう		0	0	limonite; brown hematite
+錐揉み;錐もみ;きり揉み	きりもみ		0	1	tailspin; spin|drilling; boring
+成り上がり;成上り	なりあがり		0	0	upstart; parvenu; jumped-up person
+鞐	こはぜ		0	0	clasp
+０歳;０才;ゼロ歳;零歳;ゼロ才;零才	ゼロさい;れいさい=０歳,０才,零歳,零才		0	0	under 1 year old (of a baby); 0 years old
+褐藻類	かっそうるい		0	0	brown algae
+源	げん		0	0	source; origin
+成果主義賃金体系	せいかしゅぎちんぎんたいけい		0	0	merit-based wage system
+成長戦略	せいちょうせんりゃく		0	0	growth strategy
+預金保護	よきんほご		0	0	bank deposit guarantee
+預金保証	よきんほしょう		0	0	bank deposit guarantee
+預金利率	よきんりりつ		0	0	deposit interest rate
+預貯金残高	よちょきんざんだか		0	0	bank balance
+紐解く;繙く	ひもとく	5	0	0	to read (a book); to open (a book) to read|to unravel (e.g. a mystery); to discover (the truth)
+預け主	あずけぬし		0	0	depositor
+徐行戦術	じょこうせんじゅつ		0	0	go-slow tactics (of Japanese railway workers)
+成人指定	せいじんしてい		0	0	rated for "adults only"
+成績不振	せいせきふしん		0	0	poor (academic) performance; poor (business) results (showing)
+成長小説	せいちょうしょうせつ		0	0	novel of formation (education); novel of character development; novel which traces the intellectual, moral, spiritual or social development of a young person; Bildungsroman
+耐乏予算	たいぼうよさん		0	0	austerity (belt-tightening) budget
+唐突千万	とうとつせんばん		0	0	very sudden; very abrupt
+成金趣味	なりきんしゅみ		0	0	the ostentation (bad taste) of the nouveau riche; air of vulgar prosperity
+成田離婚	なりたりこん		0	0	Narita divorce; divorce of a newlywed couple upon returning (to Narita Airport) from their honeymoon abroad
+ジンギスカン鍋;成吉思汗鍋;ジンギス汗鍋	ジンギスカンなべ		0	0	slotted dome cast iron grill for preparing the Genghis Khan dish|Japanese mutton and vegetable dish
+耐風	たいふう		0	0	wind resistance
+成功報酬	せいこうほうしゅう		0	0	fee contingent upon success; contingency fee; completion bonus
+耐火物	たいかぶつ		0	0	refractory; heat resistance material; high temperature resistance material
+成果主義	せいかしゅぎ		0	0	results-oriented approach; resultism; belief in results
+唐楓	とうかえで;トウカエデ		0	0	trident maple; acer buergerianum
+成り込む	なりこむ	5	0	0	to incorporate
+逐語的;遂語的	ちくごてき		0	0	word-for-word; verbatim
+唐宋音	とうそうおん		0	0	tōsō-on; Tang-Song reading; on reading of a kanji based on Song dynasty and later Chinese
+唐草文	からくさもん		0	0	arabesque; scrollwork
+耐久商品	たいきゅうしょうひん		0	0	durable (consumer) goods
+伐る	きる	5	0	0	to cut down (e.g. trees)
+舐め舐め	なめなめ		0	0	licking
+成れの果て;なれの果て	なれのはて		0	0	the mere shadow of one's former self; the ruin of what one once was
+成熟度	せいじゅくど		0	0	(degree of) maturity
+成道	じょうどう		0	0	completing the path to becoming a Buddha (by attaining enlightenment)
+源泉徴収票	げんせんちょうしゅうひょう		0	0	tax certificate slip; statement of earnings; tax-income certificate
+柝;析	たく;き		0	0	wooden clappers (signalling the beginning or end of a performance)
+成長事業	せいちょうじぎょう		0	0	(high) growth business
+耐容１日摂取量;耐容一日摂取量	たいよういちにちせっしゅりょう		0	0	tolerable daily intake; TDI
+耐容線量	たいようせんりょう		0	0	tolerance dose
+なす術もない;為す術もない;成す術もない;なすすべも無い;為す術も無い;為すすべもない;成す術も無い;成すすべもない	なすすべもない	i	0	1	having no choice; at a loss for what to do; at one's wits' end
+源氏名	げんじな		0	0	"professional name" used by hostesses and geisha
+舐め回す;舐めまわす;嘗め回す;なめ回す;嘗めまわす	なめまわす	5	0	0	to lick all over; to run one's tongue over
+沐猴にして冠す	もっこうにしてかんす		0	0	to only look the part (but otherwise be wholly unsuited for it); a monkey wearing a crown
+弐つ	ふたつ		0	0	two
+舐り箸;ねぶり箸	ねぶりばし		0	0	licking one's chopsticks (a breach of etiquette)
+耐久財	たいきゅうざい		0	0	durable goods; durables
+源五郎	げんごろう;ゲンゴロウ		0	1	diving beetle|Japanese predacious diving beetle (Cybister japonicus)
+褐色矮星;褐色わい星	かっしょくわいせい		0	0	brown dwarf
+纐纈	こうけち;こうけつ		0	0	style of tie-dyeing used during the Nara era
+成功を収める;成功をおさめる	せいこうをおさめる	1	0	0	to achieve success
+成長ホルモン;生長ホルモン	せいちょうホルモン		0	0	growth hormone (esp. somatotropin in animals and auxins in plants)
+唐茱萸;唐胡頽子	とうぐみ;トウグミ		0	1	Elaeagnus multiflora var. hortensis (variety of goumi)
+唐竹	とうちく;トウチク		0	1	Chinese temple bamboo (Sinobambusa tootsik); tootsik bamboo
+唐竹;漢竹	からたけ;かんちく=漢竹		0	0	descending vertical sword attack (in kendo, etc.)
+唐当帰	からとうき;カラトウキ		0	1	dong quai (aromatic herb used to treat various gynecological symptoms, Angelica sinensis)
+成ってない;成っていない	なってない=成ってない;なっていない=成っていない		0	1	unacceptable; no good; complete failure; inadequate
+唐人稗	とうじんびえ;トウジンビエ		0	1	pearl millet (Pennisetum glaucum)
+源平時代	げんぺいじだい		0	0	Gempei period (late 11th century-late 12th century CE)
+成劫	じょうこう;じょうごう		0	0	the kalpa of formation (the first aeon of the universe)
+とうの昔;疾うの昔;当の昔;唐の昔;遠の昔	とうのむかし		0	0	a long time ago
+耐え抜く;耐えぬく	たえぬく	5	0	0	to stick it out (until the end)
+嘗め;舐め;嘗;舐	なめ		0	0	lick|bottom card of the draw pile
+氐	てい		0	0	Di (ancient Chinese ethnic group)|Chinese "root" constellation (one of the 28 mansions)
+川螻蛄;襀翅;𧐐	かわげら;カワゲラ		0	1	stonefly (any insect of order Plecoptera, esp. those of family Perlidae)
+吐根	とこん;トコン		0	1	ipecac (species of shrub, Cephaelis ipecacuanha); ipecacuanha
+唐棕櫚;唐棕梠	とうじゅろ;トウジュロ		0	0	miniature Chusan palm (Trachycarpus wagnerianus); (poss. Trachycarpus fortunei)
+耐え得る;耐えうる	たえうる		0	0	to withstand; to be able to endure
+唐楽	とうがく		0	0	Tang-era Chinese music|tōgaku; style of gagaku based on Tang-era Chinese music and ancient Indian song and dance
+逐次通訳	ちくじつうやく		0	0	consecutive interpretation; consecutive interpreting
+成果物	せいかぶつ		0	0	deliverables
+預金残高証明書	よきんざんだかしょうめいしょ		0	0	bank certificate; bank certification; bank certification of deposit
+成層	せいそう		0	0	stratification
+紐虫	ひもむし;ヒモムシ		0	1	ribbon worm (any worm of phylum Nemertea)
+紐形動物	ひもがたどうぶつ		0	0	nemertean (any worm of phylum Nemertea)
+預かり金;預り金	あずかりきん		0	0	deposit (received)
+成ろう事なら	なろうことなら		0	1	if possible; if circumstances allow
+成長予測	せいちょうよそく		0	0	growth forecast
+源項目	げんこうもく		0	0	source item
+耐タンパー性	たいタンパーせい		0	0	tamper resistant
+逐一命令操作	ちくいちめいれいそうさ		0	0	single step operation; step-by-step operation
+逐次印字装置	ちくじいんじそうち		0	0	character printer; serial printer
+逐次刊行物	ちくじかんこうぶつ		0	0	serial publication
+逐次実行	ちくじじっこう		0	0	sequential execution
+耐震基準	たいしんきじゅん		0	0	earthquake resistance standards
+紐パン	ひもパン;ヒモパン		0	0	string bikini; g-string; thong
+成分名	せいぶんめい		0	0	ingredient name; constituent name
+耐圧試験	たいあつしけん		0	0	pressure test
+預言書	よげんしょ		0	0	prophetic writing (e.g. Biblical); written prophecy
+唐梅	からうめ;とうばい;カラウメ;トウバイ		0	1	wintersweet (Chimonanthus praecox); Japanese allspice
+唐木瓜	からぼけ;カラボケ		0	0	kara flowering quince; Choenomeles lagenaria
+唐糸草	からいとそう;カライトソウ		0	1	Sanguisorba hakusanensis
+成り行きに任せる	なりゆきにまかせる	1	0	0	to leave to take its own course; to let a matter take care of itself
+唐木	からき		0	0	exotic non-Japanese wood (rosewood, ebony, blackwood, etc.); imported wood
+吐き気を催す	はきけをもよおす	5	0	0	to feel nauseated; to feel sick
+成文憲法	せいぶんけんぽう		0	0	codified constitution; written constitution
+唐樒	とうしきみ		0	0	star anise (Illicium verum)
+なる様になる;成るように成る;成る様に成る	なるようになる		0	1	whatever will be, will be; things happen the way they happen
+ならぬ堪忍するが堪忍;成らぬ堪忍するが堪忍	ならぬかんにんするがかんにん		0	0	to endure what is unendurable is true endurance
+吐物	とぶつ		0	0	vomit; vomitus
+成書	せいしょ		0	0	book
+唐果物;唐菓物;唐菓子	からくだもの;とうがし=唐菓子		0	0	deep-fried Chinese pastry (sweetened with jiaogulan)
+鰐亀	わにがめ;ワニガメ		0	1	alligator snapping turtle (Macroclemys temminckii)
+逐語	ちくご		0	0	following a text word by word (e.g. when translating)
+唐鞍	からくら;からぐら		0	0	Chinese-style ritual saddle
+耐屈曲	たいくっきょく		0	0	flexibility; bend-tolerance
+錐体細胞	すいたいさいぼう		0	0	cone cell|pyramidal cell
+褐色脂肪組織	かっしょくしぼうそしき		0	0	brown adipose tissue; brown fat
+成さしめる	なさしめる	1	0	0	to force to do; to compel
+唐桃	からもも;カラモモ		0	1	apricot (Prunus armeniaca)|Prunus persica var. densa (Chinese variety of peach)
+吐きかける;吐き掛ける	はきかける	1	0	0	to spit
+予参;預参	よさん		0	0	act of joining a crowd or assembly of people; attendance
+なし得る;成し得る;成しうる;成しえる	なしうる=なし得る,成し得る,成しうる;なしえる=なし得る,成し得る,成しえる		0	0	to be able to do; to be capable of doing
+唐鰯	からいわし;カライワシ		0	1	Hawaiian ladyfish (Elops hawaiensis)
+唐天竺	からてんじく		0	0	China and India; far away
+耐火被覆	たいかひふく		0	0	fire resistive covering; fireproof coating; fireproof covering
+耐火被覆材	たいかひふくざい		0	0	fire resistive covering material
+吐き薬;吐薬	はきぐすり		0	0	emetic
+預け入れ;預入;預入れ	あずけいれ		0	0	deposit
+錐	すい		0	0	cone; pyramid
+成長促進	せいちょうそくしん		0	0	growth promotant
+紐タイ	ひもタイ		0	1	shoestring tie; string tie
+０９０金融	ゼロキューゼロきんゆう		0	0	"090" financing; loan sharks operating from a cellphone (i.e. without a fixed phone number)
+成長面	せいちょうめん		0	0	growth surface
+耐候性	たいこうせい		0	0	weather resistance (e.g. in building material)
+紐ネクタイ	ひもネクタイ		0	0	bolo tie; string tie
+氐宿;とも星	ともぼし		0	0	Chinese "root" constellation (one of the 28 mansions)
+唐縮緬	とうちりめん		0	0	mousseline de laine; mousseline; light woollen fabric
+吐き散らす;吐散らす	はきちらす	5	0	0	to spit out all around; to vomit all around|to spew out (e.g. dirty language)
+紐鏡	ひもかがみ		0	0	small ancient mirror tied with a cord
+唐三盆	とうさんぼん		0	0	high-quality sugar imported from China
+耐風性	たいふうせい		0	0	wind resistance
+耐熱ガラス	たいねつガラス		0	0	heat-resistant glass (e.g. Pyrex); refractory glass
+成り丈	なりたけ		0	1	as (much) as possible; as (much) as one can; wherever practicable; if possible
+唐衣	からぎぬ		0	0	short coat for noblewomen (Nara and Heian period)
+唐風	とうふう;からふう		0	0	Chinese style
+唐机	とうづくえ		0	0	desk made in China; Chinese style desk
+耐雪	たいせつ		0	0	snow resistant; snowproof
+成り;為り	なり		0	0	being promoted
+唐名	とうみょう;とうめい;からな		0	0	Chinese name for a high government office (ritsuryo period)
+耐熱材料	たいねつざいりょう		0	0	heat-resistant material
+預金保険制度	よきんほけんせいど		0	0	deposit insurance system
+預金残高	よきんざんだか		0	0	account balance
+成幼虫	せいようちゅう		0	0	adult and larval stages (e.g. of an insect)
+斐紙	ひし		0	0	traditional Japanese paper made from the fibre of plant species Diplomorpha sikokiana (high quality, glossy)
+唐の芋	とうのいも		0	0	var. of taro with long purple stalks
+唐菜	とうな;トウナ		0	1	tang cai (Brassica rapa var. toona)
+源氏星	げんじぼし		0	0	Rigel (star in the constellation Orion); Beta Orionis; Beta Ori; Genji star
+褐変	かっぺん		0	0	browning
+錐体路	すいたいろ		0	0	pyramidal tract; corticospinal tract
+源五郎鮒	げんごろうぶな;ゲンゴロウブナ		0	1	Japanese crucian carp (Carassius cuvieri); white crucian carp
+皐月鱒	さつきます;サツキマス		0	1	sea-run variety of red-spotted masu trout (subspecies of cherry salmon, Oncorhynchus masou ishikawae); red-spotted masu salmon
+鰐鱛	わにえそ;ワニエソ		0	1	wanieso lizardfish (Saurida wanieso)
+ワニトカゲギス目;鰐蜥蜴鱚目	ワニトカゲギスもく=ワニトカゲギス目;わにとかげぎすもく=鰐蜥蜴鱚目		0	0	Stomiiformes (order of deep-sea ray-finned fishes)
+唐箕	とうみ		0	0	winnower; grain fan
+収集癖;蒐集癖	しゅうしゅうへき		0	0	collecting mania; mania for collecting; collectionism
+成道会	じょうどうえ		0	0	Bodhi Day; Buddhist holiday on December 8 to celebrate Shakyamuni's enlightenment
+吐く	はく	5	5	0	to vomit; to throw up; to spit up|to emit; to send forth; to breathe out|to give (an opinion); to make (a comment); to express; to tell|to confess
+預金保険	よきんほけん		0	0	deposit insurance
+なす角;成す角	なすかく		0	0	formed angle; angle made
+唐紙障子	からかみしょうじ		0	0	sliding door covered with thick patterned paper
+唐紙	とうし		0	0	Chinese paper
+成長路線	せいちょうろせん		0	0	growth path; route to growth
+成績書	せいせきしょ		0	0	transcript of results (esp. student grades); report of results
+耐乾性	たいかんせい		0	0	xerophilous; drought-resistant
+褐色細胞腫	かっしょくさいぼうしゅ		0	0	pheochromocytoma; phaeochromocytoma
+褐色斑	かっしょくはん		0	0	chloasma; brown macule; brown spot; brown patch
+ジンギスカン料理;成吉思汗料理;ジンギス汗料理	ジンギスカンりょうり=ジンギスカン料理;ジンギスかんりょうり=成吉思汗料理,ジンギス汗料理		0	0	Japanese mutton and vegetable dish
+褐色人種	かっしょくじんしゅ		0	0	brown race; brown-skinned race
+耐病性	たいびょうせい		0	0	disease resistance; disease tolerance
+耐用	たいよう		0	0	durability
+成り掛ける	なりかける	1	0	1	to be on the verge; to be on the brink; to get close
+成り掛かる;成り掛る	なりかかる	5	0	1	to be on the verge; to be on the brink; to get close
+成長市場	せいちょうしじょう		0	0	growing market; growth market
+唐行きさん;唐行き様;唐行様	からゆきさん		0	1	karayuki-san; young Japanese women who were sent to work (mainly as prostitutes) in foreign countries, esp. in Southeast Asia (Meiji to early Showa)
+唐行き	からゆき		0	1	karayuki-san; young Japanese women who were sent to work (mainly as prostitutes) in foreign countries, esp. in Southeast Asia (Meiji to early Showa)
+唐文字	からもじ		0	0	Chinese characters; kanji
+褐変反応	かっぺんはんのう		0	0	browning reaction
+褐色;搗色;勝つ色	かちいろ=褐色,搗色;かついろ=褐色,勝つ色;かちんいろ=褐色		0	0	dark indigo (almost black)
+豆腐よう;豆腐餻;唐芙蓉	とうふよう		0	0	Okinawan-style fermented tofu
+成績優秀者	せいせきゆうしゅうしゃ		0	0	high achiever; student with good academic results
+成り行き任せ;成行き任せ	なりゆきまかせ		0	0	leaving something to chance; drifting; (being) happy-go-lucky
+預託証券	よたくしょうけん		0	0	depository receipt
+成功度	せいこうど		0	0	degree of success; success rate
+鰐梨	わになし;ワニナシ		0	1	avocado (Persea americana); alligator pear
+吐水	とすい		0	0	water release
+吐水口	とすいこう;とすいぐち		0	0	spout (for water)
+成年後見人	せいねんこうけんにん		0	0	adult guardian; guardian of adult
+成年被後見人	せいねんひこうけんにん		0	0	adult ward
+預入	よにゅう		0	0	deposit
+耐炎性	たいえんせい		0	0	flame-resistant; flameproof
+鰐魚	がくぎょ		0	0	crocodile; alligator; crocodilian
+生り木責め;成り木責め;成木責め;成木責	なりきぜめ		0	0	traditional Koshogatsu ceremony where one person beats a fruit tree (usu. persimmon tree) with a pole while threatening to cut it down if it does not provide a plentiful harvest, with another person responding "I will, I will" for the tree
+成功の鍵;成功のカギ	せいこうのかぎ=成功の鍵;せいこうのカギ=成功のカギ		0	0	key success factor; key to success; KSF
+呉茱萸;唐薑	ごしゅゆ=呉茱萸;からはじかみ;ゴシュユ		0	1	Tetradium ruticarpum (species of deciduous trees)
+紐づける;紐付ける;ひも付ける	ひもづける	1	0	0	to link (information, accounts, etc.); to associate; to connect
+紐歯鯨	ひもはくじら;ヒモハクジラ		0	1	strap-toothed whale (Mesoplodon layardii); Layard's beaked whale
+耐薬品性	たいやくひんせい		0	0	chemical resistance; resistant to chemicals; chemical proof
+預かり資産	あずかりしさん		0	0	assets on deposit; assets in custody; deposit assets
+紐パンツ	ひもパンツ;ヒモパンツ		0	0	string bikini; g-string; thong
+紐付け;ひも付け;紐づけ	ひもづけ		0	0	linking; linkage; associating (information); connecting
+唐代	とうだい		0	0	Tang dynasty (China, 618-907); Tang era
+預言	よげん		1	0	prophecy
+成分無調整牛乳	せいぶんむちょうせいぎゅうにゅう		0	0	nonhomogenized milk; unhomogenized milk
+成分調整牛乳	せいぶんちょうせいぎゅうにゅう		0	0	homogenized milk
+預流	よる		0	0	sotāpanna; śrotāpanna; stream-winner; stream-entrant
+成鶏	せいけい		0	0	adult chicken; mature fowl
+吐き戻し	はきもどし		0	0	regurgitation
+吐き戻す	はきもどす	5	0	0	to regurgitate
+吐いた唾は飲めぬ	はいたつばはのめぬ		0	0	words once spoken cannot be taken back
+紐鶏頭	ひもげいとう;ヒモゲイトウ		0	1	love-lies-bleeding (Amaranthus caudatus); tassel flower; velvet flower; foxtail amaranth
+成屋蘭	なりやらん;ナリヤラン		0	1	bamboo orchid (Arundina graminifolia)
+耐燃性	たいねんせい		0	0	flame resistance (esp. plastic, insulation, etc.); fire resistance; burning resistance
+鰐口クリップ	わにぐちクリップ;ワニグチクリップ		0	1	crocodile clip; alligator clip
+唐納豆	からなっとう		0	0	natto made by a temple and given to supporters at the end of the year
+唐織;唐織り	からおり		0	0	karaori; Chinese weave; cloth decorated with birds and flowers in silk|noh theater costume made with karaori weave
+成人女性	せいじんじょせい		0	0	adult female; woman
+０型;ゼロ型	ゼロがた		0	0	type O blood; blood group O
+耐力壁	たいりょくへき;たいりょくかべ		0	0	load-bearing wall; bearing wall
+吐き気がする	はきけがする	s	0	0	to feel nauseous
+成すべきこと;成すべき事;なす可きこと;なす可き事	なすべきこと		0	1	things to do; must-do items; one's duty; what is required
+なるべく早く;成るべく早く	なるべくはやく		0	0	as soon as possible; as quickly as possible; speedily; without delay
+耐震化	たいしんか		0	0	earthquake proofing
+成人年齢	せいじんねんれい		0	0	age of majority; age of adulthood
+成型肉;成形肉	せいけいにく		0	0	restructured meat; restructured steak
+成長痛	せいちょうつう		0	0	growing pains
+耐久レース	たいきゅうレース		0	0	endurance race (motorsport)
+舐め尽くす;嘗め尽くす;なめ尽くす;舐めつくす	なめつくす	5	0	0	to lick clean; to lick fully|to engulf (in flame)
+成人ＡＤＨＤ	せいじんエーディーエッチディー		0	0	adult attention deficit hyperactivity disorder; adult ADHD
+成すべき;なす可き	なすべき		0	1	should do; ought to do; must do
+徐波睡眠	じょはすいみん		0	0	non-REM sleep
+褐錫鉱	かっしゃくこう		0	0	stannoidite
+空手チョップ;唐手チョップ	からてチョップ;カラテチョップ		0	0	karate chop (pro wrestling move)
+成猫	せいびょう;せいねこ		0	0	adult cat; fully-grown cat
+０;〇;零	ゼロ		3	0	zero; nought; nil|nothing; zilch
+成年年齢	せいねんねんれい		0	0	age of majority; age of adulthood
+枯茶;唐茶	からちゃ		0	0	tawny brown; dark vermillion
+錐台	すいだい		0	0	frustum (of a cone or pyramid)
+錐体	すいたい		0	0	cone; pyramid; conic solid|petrosa; retinal cone
+徐冷	じょれい		0	0	annealing; slow cooling
+成長物語	せいちょうものがたり		0	0	coming-of-age tale
+預かり主;預り主	あずかりぬし		0	0	person entrusted with someone's money, belongings, land, etc.
+成果給	せいかきゅう		0	0	performance-based pay; performance-based compensation; commission
+耐候性鋼	たいこうせいこう		0	0	atmospheric-corrosion resistant steel; weathering steel
+褐	かち;かつ;かちん		0	0	dark indigo (almost black)|coarse cloth
+褐を釈く;褐を解く	かつをとく	5	0	0	to enter government service; to become an official; to don an official uniform; to remove commoners' clothing
+唐絵	からえ		0	0	Chinese painting; painting with Chinese subject; Chinese-style painting
+吐蕃	とばん		0	0	Tibetan Empire (618-842 CE)
+伐期	ばっき		0	0	time for harvesting (of trees)
+耐暑	たいしょ		0	0	resistance to heat
+耐寒性	たいかんせい		0	0	cold resistance
+耐暑性	たいしょせい		0	0	heat resistance
+成人男性	せいじんだんせい		0	0	adult male; man
+舐めプレイ	なめプレイ;ナメプレイ		0	0	going insultingly easy on an opponent; not trying one's best (due to the perceived low amount of effort required)|licking (as a part of sexual intercourse)
+成るべくなら	なるべくなら		0	1	if possible; preferably; if circumstances allow
+徐行運転	じょこううんてん		0	0	driving at reduced speed; running at reduced speed (e.g. train)
+耐えきれる	たえきれる	1	0	0	to bear; to stand; to endure; to put up with
+成獣	せいじゅう		0	0	adult animal
+耐震工学	たいしんこうがく		0	0	earthquake engineering; seismic engineering
+成人男子	せいじんだんし		0	0	adult male; man
+源氏絵	げんじえ		0	0	genji-e; ukiyo-e depicting scenes from The Tale of Genji

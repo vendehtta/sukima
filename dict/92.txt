@@ -1,0 +1,1998 @@
+すすり泣く;啜り泣く;啜りなく	すすりなく	5	0	0	to sob
+瓜姆;瓦無	グアム;グァム;ガム		3	1	Guam
+	ジェスチャー;ジェスチャ;ゼスチャー		3	0	gesture|charades (game)
+	ジェントルマン;ゼントルマン		0	0	gentleman
+	セミナー;ゼミナール;セミナール;セミナ		3	0	seminar
+	ゼネコン		3	0	general contractor; main contractor; major construction company
+	ゼネスト		3	0	general strike
+	ゼネラルマネージャー;ゼネラル・マネージャー;ゼネラルマネジャー;ゼネラル・マネジャー		3	0	general manager
+	ゼミ		3	0	seminar
+	ゼラチン;ジェラチン		3	0	gelatin; gelatine
+	ゼリー;ジェリー;ジェリィ		3	0	jello (gelatin-based dessert); jelly|gel; jelly
+	ゼロゼロセブン;ゼロ・ゼロ・セブン		0	0	007 (James Bond's code in the books and films); double-oh-seven
+	ゼロックス		3	0	Xerox
+ゼロ次	ゼロじ		0	0	zero-order
+ゼロ地点	ゼロちてん		0	0	ground zero
+発条;撥条;弾機	ばね;ぜんまい=発条,撥条;はつじょう=発条,撥条;だんき=弾機;バネ		5	1	spring (e.g. coil, leaf); mainspring; power spring
+びらん剤;糜爛剤;ビラン剤	びらんざい=びらん剤,糜爛剤;ビランざい=ビラン剤		0	0	blister agent; vesicant
+鵜	う;ウ		1	0	cormorant (Phalacrocoracidae spp.)
+鵜飼い;鵜飼	うかい;うがい		0	0	cormorant fishing|cormorant fisherman
+鵜呑み	うのみ		0	0	swallowing without chewing|swallowing (e.g. a story); accepting without questioning
+瓜	うり;ウリ		1	0	melon; gourd
+瓜二つ;うり二つ	うりふたつ		0	0	(as alike as) two peas in a pod
+応える;報える;徹える	こたえる	1	5	0	to respond; to answer; to meet (e.g. demands, expectations)|to affect; to take a toll; to strike home; to have an effect on
+応じて	おうじて		0	0	in proportion to; according to; depending on
+応じる	おうじる	1	7	0	to respond; to satisfy; to accept; to comply with
+応援	おうえん		7	0	aid; assistance; help; support|cheering; rooting (for); support
+応援歌	おうえんか		0	0	cheering song; supporters' song
+応援団	おうえんだん		0	0	cheering group; cheering squad
+応援団長	おうえんだんちょう		0	0	leader of a cheering group; head cheerleader
+応急	おうきゅう		4	0	emergency; first-aid
+応急攻撃	おうきゅうこうげき		0	0	hasty attack
+応急渡河	おうきゅうとか		0	0	hasty crossing
+応酬	おうしゅう		4	0	exchange; reciprocation; give-and-take; return|reply; riposte
+応召	おうしょう		1	0	responding to a call-up for military service; answering a call-up
+応接	おうせつ		6	0	reception (e.g. of visitors); dealing with
+応接セット	おうせつセット		0	0	lounge suite
+応接間	おうせつま		0	0	reception room; parlor; parlour
+応接室	おうせつしつ		0	0	drawing room; parlour; parlor|reception office
+応戦	おうせん		1	0	fighting back; returning fire; counter-attack; responding to an attack
+応対;応待	おうたい		6	0	dealing with (people, customers, complaints, etc.); receiving (callers, visitors, etc.); attending to; handling
+応諾	おうだく		1	0	consent; compliance
+応答	おうとう		6	0	reply; answer; response
+応答能	おうとうのう		0	0	competence
+応分	おうぶん		4	0	according to one's abilities; appropriate; reasonable
+応募	おうぼ		7	0	application; subscription; entry (competition, raffle, etc.); enlistment
+応募者	おうぼしゃ		3	0	applicant
+応報	おうほう		0	0	retribution
+応用	おうよう		7	0	(practical) application; putting to practical use|applied
+応用物理学	おうようぶつりがく		0	0	applied physics
+応用問題	おうようもんだい		0	0	application problem; exercises
+応用力	おうようりょく		0	0	adaptability; ability to apply knowledge to new situations; practical skills
+応力	おうりょく		0	0	stress (e.g. on a mechanical part); tension
+鰍;杜父魚	かじか;とふぎょ=杜父魚;カジカ		0	1	sculpin (any fish of family Cottidae, incl. the bullheads and the miller's-thumb)|Japanese fluvial sculpin (Cottus pollux)
+樺;桜皮	かば=樺;かんば=樺;かにわ;カバ		1	1	birch (esp. Japanese white birch)
+兜;冑;甲;胄	かぶと		4	0	helmet (of a warrior); headpiece
+釜	かま		6	0	iron pot; kettle
+かまを掘る;カマを掘る;釜を掘る	かまをほる=かまを掘る,釜を掘る;カマをほる=カマを掘る	5	0	1	to perform anal sex; to bugger; to sodomize; to sodomise|to crash one's car into the back of another
+給う;賜う	たまう	5	0	0	to give|to do ...
+菜	な		1	0	greens; vegetables|rape (Brassica napus); rapeseed
+菜っ葉;菜葉	なっぱ		0	0	greens; vegetable leaves; leaf vegetable
+菜園	さいえん		4	0	vegetable garden
+菜種	なたね		1	0	rapeseed; coleseed
+菜種殻	なたねがら		0	0	rapeseed hulls
+菜種油	なたねあぶら		0	0	rapeseed oil; canola oil
+菜食	さいしょく		6	0	vegetable diet
+菜食主義者	さいしょくしゅぎしゃ		0	0	vegetarian
+作	さく		7	0	work (e.g. of art); production|harvest; cultivation; farming; crop|technique
+作り;造り	つくり		5	0	making; producing; manufacturing; building|appearance (attire, make-up, etc.)|build; physique|sashimi|forced (smile, etc.)
+作り顔	つくりがお		0	0	affected look; made-up face
+作り泣き	つくりなき		0	0	make-believe crying
+造り酒屋;作り酒屋;造酒屋	つくりざかや		1	0	sake brewer; sake brewery
+作り出す;創り出す;つくり出す;創りだす;作りだす;造り出す;造りだす	つくりだす	5	4	0	to manufacture; to produce; to raise (crops)|to invent; to dream up; to create
+作り笑い	つくりわらい		5	0	forced laugh; forced smile
+作り上げる;作りあげる;造り上げる;造りあげる	つくりあげる	1	6	0	to build up; to complete; to construct; to create|to make up; to fabricate; to invent; to cook up
+作り身	つくりみ		0	0	sliced raw fish
+作り声	つくりごえ		0	0	feigned voice; unnatural voice
+作り損じる	つくりそんじる	1	0	0	to fail in making
+作り替える;作りかえる;作り換える	つくりかえる	1	0	0	to remake; to remold; to remould; to convert
+作り直す;つくり直す;作りなおす	つくりなおす	5	1	0	to remake; to rebuild
+作り眉	つくりまゆ		0	0	painted eyebrows
+作り病	つくりやまい		0	0	feigned illness
+作り物;作りもの;造り物	つくりもの		1	0	artificial product; man-made product; imitation; fake|fiction; made-up story|decoration (e.g. for a festival)|theatrical prop (esp. a large prop in noh or kyogen, e.g. tree, well, boat)|crop
+作り方	つくりかた		0	0	style of building; construction; workmanship; way of making|recipe|how to grow (something)
+作り名	つくりな		0	0	alias; pseudonym; pen name; nom de plume
+作り盲	つくりめくら		0	0	feigned blindness
+作り木	つくりぎ		0	0	well-trimmed tree
+作り立てる	つくりたてる	1	0	0	to adorn; to decorate; to dress up; to build up
+作り話	つくりばなし		5	0	fiction; made-up story; fable; fabrication
+作意	さくい		0	0	idea; design; motif; conception
+作為	さくい		1	0	artificiality; pretence; contrived act|commission (of a crime); feasance
+作家	さっか		7	0	author; writer; novelist; artist
+作歌	さっか		1	0	writing songs or poems; poem
+作興	さっこう		0	0	promoting; arousing
+作業	さぎょう		7	0	work; operation; manufacturing; fatigue duty
+作業グループ	さぎょうグループ		0	0	working group
+作業衣	さぎょうい		0	0	work clothes
+作業場	さぎょうば		0	0	workshop; works
+作業費	さぎょうひ		0	0	operational expense
+作業部会	さぎょうぶかい		0	0	working group; task force
+作業部会案	さぎょうぶかいあん		0	0	working draft
+作業服	さぎょうふく		0	0	work clothes; workwear; boilersuit; overalls
+作業用	さぎょうよう		0	0	for work; for manufacturing
+作業療法	さぎょうりょうほう		0	0	occupational therapy
+作業領域	さぎょうりょういき		0	0	workspace; working area
+作曲	さっきょく		7	0	composition; setting (of music)
+作曲家	さっきょくか		3	0	composer
+作曲者	さっきょくしゃ		0	0	composer
+作詞	さくし		5	0	(writing) song lyrics
+作詩	さくし		1	0	versification; verse making
+作詩法	さくしほう		0	0	versification
+作者	さくしゃ		7	0	creator (of a work); author; writer; artist
+作者未詳	さくしゃみしょう		0	0	anonymous; of unknown authorship
+作場	さくば		0	0	farm; workshop
+作図	さくず		0	0	drawing a figure; drawing a diagram|construction
+作成	さくせい		5	0	drawing up (e.g. legal document, contract, will, etc.); preparing; writing; framing
+作成技術	さくせいぎじゅつ		0	0	implementation technique
+作成者	さくせいしゃ		0	0	implementor; author
+作製	さくせい		6	0	manufacture; production
+作戦;策戦	さくせん		7	0	tactics; strategy|military operation; naval operation
+作戦オーバーレー	さくせんオーバーレー		0	0	operation overlay
+作戦計画	さくせんけいかく		0	0	operation plan; scheme of operations; plan of campaign
+作戦上	さくせんじょう		0	0	operational; strategic
+作戦地域	さくせんちいき		0	0	area of operation
+作戦命令	さくせんめいれい		0	0	operation order
+作男	さくおとこ		0	0	farm hand; tenant
+作土	さくど		0	0	surface soil
+作当たり	さくあたり		0	0	good crop
+作動	さどう		6	0	operation; functioning; running
+作病	さくびょう		0	0	feigned illness
+作品	さくひん		7	0	work (e.g. book, film, composition, etc.); opus; performance; production
+作譜	さくふ		0	0	log (i.e. work-file)
+作風	さくふう		4	0	style (of a work, author, artist, etc.); characteristics
+作物	さくぶつ		0	0	literary work
+作物	さくもつ		6	0	crop; crops; (agricultural) produce; farm products
+作文	さくぶん		7	0	writing (an essay, prose, etc.); composition|formal writing with little real meaning
+作柄	さくがら		4	0	crop conditions|quality (of art)
+作法	さほう;さくほう		4	0	manners; etiquette; propriety|manner of production (esp. of prose, poetry, etc.); way of making
+作務衣	さむえ;さむい		0	0	samue; monk's working clothes
+作用	さよう		7	0	action; operation; effect; function
+作用積分	さようせきぶん		0	0	action integral
+作例	さくれい		0	0	model of writing; example of writing|example sentence (in a dictionary); illustrative sentence
+桜んぼ;桜ん坊;桜桃;桜んぼう	さくらんぼ=桜んぼ,桜ん坊,桜桃;さくらんぼう=桜ん坊,桜桃,桜んぼう;サクランボ		1	1	cherry fruit (esp. sweet cherry, Prunus avium)
+桜色	さくらいろ		0	0	cherry blossom (colour, color)
+桜肉;さくら肉	さくらにく		0	0	horse meat
+桜飯	さくらめし		0	0	rice boiled with soy sauce and sake
+止まる;留まる;停まる;駐まる;止る;留る	とまる	5	6	0	to stop (moving); to come to a stop|to stop (doing, working, being supplied); to come to a halt; to cease; to be stopped|to alight; to perch on
+止める;留める;停める	とめる	1	5	0	to stop; to turn off|to park|to prevent; to suppress (a cough); to hold back (tears); to hold (one's breath)|to stop (someone from doing something); to dissuade; to forbid; to prohibit|to notice; to be aware of; to concentrate on; to pay attention to
+賜る;賜わる;給わる	たまわる	5	0	0	to be given; to be granted; to be honored with; to be honoured with|to give; to bestow; to confer; to honor
+賜暇	しか		0	0	furlough; leave of absence
+森;杜	もり		7	0	forest|shrine grove
+是か非か	ぜかひか		1	0	right or wrong
+是が非でも	ぜがひでも		1	0	rightly or wrongly; by all possible means
+是正	ぜせい		7	0	correction; revision; redressing; rectifying
+是認	ぜにん		1	0	approval
+是非	ぜひ		7	0	certainly; without fail|right and wrong; pros and cons
+税引き	ぜいびき;ぜいひき		4	0	tax excluded
+税引前当期利益	ぜいびきまえとうきりえき		0	0	income before taxes; gross income
+税額	ぜいがく		5	0	amount of tax
+税関	ぜいかん		7	0	customs; customs house
+税金	ぜいきん		7	0	tax; duty
+税金申告	ぜいきんしんこく		0	0	tax return
+税収	ぜいしゅう		5	0	tax yields; revenue
+税制	ぜいせい		5	0	tax system
+税制改革	ぜいせいかいかく		0	0	tax reform
+税別	ぜいべつ		0	0	tax not included (in price); tax separate
+税別価格	ぜいべつかかく		0	0	price without tax included
+税法	ぜいほう		4	0	taxation law
+税務	ぜいむ		5	0	taxation business
+税務署	ぜいむしょ		6	0	tax office
+税理士	ぜいりし		4	0	tax counsellor; tax counselor; licensed tax accountant
+税率	ぜいりつ		5	0	tariff|tax rate
+惜しい	おしい	i	6	0	regrettable; disappointing; unfortunate|precious; dear; valuable|too good for; deserving better|almost (but not quite); close (but no cigar)
+惜しむ;吝しむ;愛しむ	おしむ	5	6	0	to be frugal; to be sparing|to value; to hold dear|to regret (e.g. a loss); to feel sorry (for)|to be unwilling; to be reluctant
+惜敗	せきはい		1	0	regrettable defeat; defeat by a narrow margin
+絶縁	ぜつえん		4	0	breaking off relations; disconnection|insulation (esp. electrical); isolation
+絶縁抵抗	ぜつえんていこう		0	0	insulation resistance
+絶叫	ぜっきょう		1	0	scream; shriek; shout; exclamation
+絶句	ぜっく;ぜく		4	0	being lost for words; becoming speechless|jueju (Chinese quatrain with lines of either five or seven syllables)
+絶交	ぜっこう		6	0	breaking off a relationship; permanent breach of friendship; rupture
+絶好	ぜっこう		7	0	best; ideal; perfect
+絶体絶命;絶対絶命	ぜったいぜつめい		0	0	desperate situation with no escape; being driven into a corner; being cornered; last extremity
+絶対	ぜったい		7	0	definitely; absolutely; unconditionally|absolute; unconditional; unmistakable|absoluteness
+絶対アドレス	ぜったいアドレス		0	0	absolute address
+絶対位置	ぜったいいち		0	0	absolute (as opposed to relative) position
+絶対誤差	ぜったいごさ		0	0	absolute error
+絶対湿度	ぜったいしつど		0	0	absolute humidity
+絶対値	ぜったいち		0	0	absolute value
+絶対必要	ぜったいひつよう		0	0	absolutely necessary
+絶対論	ぜったいろん		0	0	absolutism (phil.)
+絶大	ぜつだい		4	0	tremendous; immense
+絶頂	ぜっちょう		4	0	top (of a mountain); summit|peak; height; zenith; climax|orgasm; climax
+絶版	ぜっぱん		1	0	out of print
+絶壁	ぜっぺき		1	0	precipice; cliff|flat head
+絶望	ぜつぼう		7	0	despair; hopelessness
+絶妙	ぜつみょう		4	0	exquisite; superb; perfect; miraculous
+絶命	ぜつめい		0	0	end of life; death; annihilation
+絶滅	ぜつめつ		5	0	extinction; extermination|eradication; stamping out; wiping out
+絶倫	ぜつりん		0	0	matchless; peerless; unequaled; unequalled
+舌禍	ぜっか		0	0	careless remark; incriminating remark; unfortunate statement; slip of the tongue
+舌戦	ぜっせん		1	0	war of words
+占い;卜	うらない		6	0	fortune-telling; divination
+占う;卜う	うらなう	5	6	0	to tell someone's fortune; to forecast; to predict; to divine
+潜む;潛む;濳む	ひそむ	5	6	0	to lurk; to be hidden; to be concealed; to lie dormant
+潜める;濳める	ひそめる	1	0	0	to hide; to conceal|to lower volume (of a sound or one's voice) so as not to be heard|to become quiet and inconspicuous
+潜り	もぐり		1	0	diving; diver|unlicensed (doctor, driver, etc.); unregistered; unqualified|outsider; stranger
+潜り戸;くぐり戸	くぐりど		0	0	side door; side gate
+潜り込む;もぐり込む;潜りこむ	もぐりこむ	5	1	0	to slip into; to crawl into (under); to conceal oneself (under)|to sneak into; to infiltrate
+潜航	せんこう		1	0	submarine voyage; underwater navigation
+潜在	せんざい		7	0	potentiality; dormancy; latency
+潜時	せんじ		0	0	latency
+潜水	せんすい		4	0	diving; submerging; going underwater
+潜水艦	せんすいかん		7	0	submarine
+潜水夫	せんすいふ		0	0	diver
+潜入	せんにゅう		1	0	infiltration; sneaking in; going undercover
+潜熱	せんねつ		0	0	latent heat
+潜伏	せんぷく		1	0	concealment; hiding; ambush|incubation; latency; dormancy
+潜望鏡	せんぼうきょう		0	0	periscope
+銭箱	ぜにばこ		0	0	cash box
+前	ぜん		4	0	last (i.e. immediately preceding); previous; ex-; former|pre- (e.g. premodern)|before|before; earlier
+前衛	ぜんえい		5	0	advance guard; vanguard|avant-garde (e.g. music)
+前衛戦	ぜんえいせん		0	0	skirmish; prefinals (in games)
+前科	ぜんか		1	0	previous conviction; criminal record; previous offense; previous offence
+前科者	ぜんかしゃ;ぜんかもの		0	0	former convict; old offender; ex-convict; person with a criminal record
+前回	ぜんかい		7	0	previous time; last time; previous installment; previous instalment
+前額	ぜんがく		0	0	forehead
+前額部	ぜんがくぶ		0	0	forehead; frontal
+前官	ぜんかん		0	0	one's former post
+前期	ぜんき		7	0	first term; first half-year; preceding period; early period
+前記	ぜんき		4	0	aforesaid; above-mentioned; said; above
+前戯	ぜんぎ		0	0	(sexual) foreplay
+前金払い	まえきんばらい;ぜんきんばらい		0	0	payment in advance
+前駆	ぜんく;せんぐ;ぜんぐ		1	0	outrider (person riding horseback in the lead position of a cavalcade); outriding|harbinger; herald; precursor; forerunner|anticipation
+前駆戦	ぜんくせん		0	0	skirmish; prefinal (in games)
+前屈	ぜんくつ		0	0	bend forward
+前軍	ぜんぐん		0	0	front-line troops
+前掲	ぜんけい		0	0	above-mentioned; given above; previously shown
+前景	ぜんけい		0	0	foreground; front view
+前件	ぜんけん		0	0	aforementioned; previous case|antecedent
+前賢	ぜんけん		0	0	wise men of the past
+前言	ぜんげん		1	0	previous remarks
+前古	ぜんこ		0	0	old times; ancient days
+前後	ぜんご		7	0	front and rear; front and back; before and behind; back and forth|before and after|around; about; approximately|order; context|consequences
+前後左右	ぜんごさゆう		0	0	in all directions
+前後不覚	ぜんごふかく		0	0	unconsciousness; having no recollection of one's actions
+前行	ぜんぎょう		0	0	previous line
+前行	ぜんこう		0	0	former conduct
+前項	ぜんこう		1	0	preceding clause; previous paragraph|antecedent (of a ratio)
+前号	ぜんごう		0	0	preceding issue
+前座	ぜんざ		1	0	opening performance; opening act; curtain raiser|minor performer; minor storyteller; subordinate part
+前菜	ぜんさい		1	0	hors d'oeuvre; appetizer; appetiser; starter
+前山	ぜんざん		1	0	foothills; first range of mountains
+前史	ぜんし		1	0	prehistory
+前史時代	ぜんしじだい		0	0	prehistoric period
+前者	ぜんしゃ		6	0	the former
+前車	ぜんしゃ		0	0	car in front; the car ahead; preceding car
+前車軸	ぜんしゃじく		0	0	front axle
+前借	ぜんしゃく		0	0	getting an advance; loan
+前借金	ぜんしゃくきん;ぜんしゃっきん		0	0	loan; advance
+前週	ぜんしゅう		4	0	last week; the week before
+前述	ぜんじゅつ		1	0	aforementioned; above-mentioned
+前書	ぜんしょ		0	0	previous writing; first of two books; previous letter
+前哨	ぜんしょう		0	0	outpost
+前哨騎兵	ぜんしょうきへい		0	0	outpost cavalry
+前哨勤務	ぜんしょうきんむ		0	0	outpost duty
+前哨戦	ぜんしょうせん		4	0	(preliminary) skirmish|prelude; preliminary encounter; warm-up match (e.g. before a final)
+前哨線	ぜんしょうせん		0	0	scouting line
+前哨地	ぜんしょうち		0	0	outpost
+前照灯	ぜんしょうとう		0	0	headlights
+前章	ぜんしょう		0	0	prior chapter
+前場	ぜんば		1	0	morning session (stock exchange); morning trading
+前条	ぜんじょう		0	0	preceding article or entry
+前審	ぜんしん		0	0	preliminary trials
+前身	ぜんしん		5	0	antecedents; ancestor; previous position; previous existence
+前進	ぜんしん		7	0	advance; moving forward; progress
+前進運動	ぜんしんうんどう		0	0	forward motion
+前進基地	ぜんしんきち		0	0	advance base
+前進軸	ぜんしんじく		0	0	axis of advance
+前進部隊	ぜんしんぶたい		0	0	advance troops
+前進力	ぜんしんりょく		0	0	driving power
+前人	ぜんじん		0	0	predecessor; people of former times
+前世	ぜんせ		0	0	one's previous life; previous existence
+前世	ぜんせい		1	0	antiquity; the previous era
+前世界	ぜんせかい		1	0	prehistoric age
+前世紀	ぜんせいき		1	0	last century; ancient times
+前世生存	ぜんせせいぞん		0	0	pre-existence
+前生	ぜんしょう		0	0	previous existence
+前節	ぜんせつ		1	0	preceding paragraph, section, or verse
+前説	ぜんせつ		0	0	former opinion
+前線	ぜんせん		5	0	(weather) front|front line; forward area; action zone
+前奏	ぜんそう		0	0	prelude; overture
+前奏曲	ぜんそうきょく		1	0	prelude; overture
+前装	ぜんそう		0	0	muzzle loading
+前装砲	ぜんそうほう		0	0	muzzle loader
+前代	ぜんだい		1	0	previous generation; former ages
+前代未聞	ぜんだいみもん		4	0	unheard-of; unprecedented; unparalleled in history (unparallelled); record-breaking
+前端	ぜんたん		0	0	front end
+前段	ぜんだん		1	0	preceding paragraph; first part
+前置	ぜんち		0	0	preface; introduction
+前置詞	ぜんちし		0	0	preposition
+前著	ぜんちょ		1	0	ibid.; the above-mentioned publication
+前庭	ぜんてい;まえにわ		1	0	front garden; front yard|vestibule (of the ear)
+前提	ぜんてい		7	0	condition; assumption; prerequisite; hypothesis|intention; intent; aim; goal|premise (in logic)
+前提条件	ぜんていじょうけん		0	0	precondition; prerequisite
+前哲	ぜんてつ		0	0	former men of wisdom and virtue
+前電	ぜんでん		0	0	the last telegram
+前登録	ぜんとうろく		0	0	preregistration
+前途	ぜんと		7	0	future; prospects; outlook|journey ahead; distance yet to cover
+前途有望	ぜんとゆうぼう		0	0	promising future
+前頭部	ぜんとうぶ		0	0	front; forehead
+前日	ぜんじつ;まえび		5	0	previous day; day before; eve; prior day
+前任	ぜんにん		1	0	former (incumbent); predecessor
+前任者	ぜんにんしゃ		1	0	predecessor
+前任地	ぜんにんち		0	0	former post
+前年	ぜんねん		7	0	the preceding year; the previous year; last year
+前年度	ぜんねんど		5	0	preceding fiscal year
+前納	ぜんのう		0	0	prepayment; advance payment
+前脳	ぜんのう		0	0	forebrain; prosencephalon
+前半期	ぜんはんき		0	0	the first half-year; first half of the year
+前半戦	ぜんはんせん;ぜんぱんせん		4	0	first half of the game or match
+前非	ぜんぴ		0	0	past misdeed; past error; past folly; past sin
+前表	ぜんぴょう		0	0	omen; portent; sign; premonition
+前夫;先夫	ぜんぷ=前夫;せんぷ=先夫		0	0	former husband; late husband
+前婦;先婦	ぜんぷ=前婦;せんぷ=先婦		0	0	previous wife; late wife
+前部	ぜんぶ		4	0	front part; fore; front
+前文	ぜんぶん		4	0	the above sentence; the foregoing remark|preamble (to a statute, constitution, etc.)|opening part of a letter (used for season's greetings, asking after someone's health, etc.)
+前便	ぜんびん		0	0	one's previous letter; one's last letter
+前方	ぜんぽう		6	0	forward; frontward; ahead|rectangular front
+前方後円墳	ぜんぽうこうえんふん		1	0	keyhole-shaped tumulus (form of ancient Imperial grave)
+前方再補給点	ぜんぽうさいほきゅうてん		0	0	forward arming and refueling point
+前方不注意	ぜんぽうふちゅうい		0	0	not watching where one is driving; not keeping one's eyes on the road
+前坊	ぜんぼう		0	0	former crown prince; the late crown prince
+前名	ぜんめい		0	0	one's previous name
+前面	ぜんめん		5	0	front part; frontage; facade|initial pledge (e.g. election); opening slogan
+前門	ぜんもん		1	0	front gate
+前夜	ぜんや		7	0	last night; the previous night|night before (Christmas, etc.); eve (of festival, major event, etc.)
+前夜祭	ぜんやさい		4	0	the eve (of a festival) (e.g. Christmas Eve)
+前約	ぜんやく		0	0	previous engagement; previous promise
+前葉	ぜんよう		0	0	preceding page|anterior pituitary
+前立腺	ぜんりつせん		1	0	prostate gland
+前略	ぜんりゃく		5	0	dispensing with the preliminaries ...|omitting the previous part
+前例	ぜんれい		7	0	precedent
+前歴	ぜんれき		1	0	personal history
+前列	ぜんれつ		1	0	front row
+前翅	ぜんし		0	0	fore-wing (of insect)
+前膊	ぜんはく		0	0	forearm
+前蹤	ぜんしょう		0	0	precedent
+善	ぜん		7	0	good; goodness; right; virtue
+善は急げ	ぜんはいそげ		0	0	move with haste (when you have no doubts)
+善悪	ぜんあく		6	0	good and evil
+善意	ぜんい		7	0	virtuous mind|good intentions; good will|positive mindset|bona fides; good faith
+善因善果	ぜんいんぜんか		0	0	good action lead to good rewards; one good turn deserves another
+善果	ぜんか		0	0	good results
+善感	ぜんかん		0	0	successful vaccination; positive reaction
+善業	ぜんごう		0	0	good deeds
+善玉	ぜんだま		1	0	good person
+善後	ぜんご		0	0	giving careful thought to the future; finishing up carefully
+善行	ぜんこう		1	0	good deed; good conduct; benevolence
+善根	ぜんこん		0	0	good deeds; charity
+善哉	ぜんざい		0	0	well done!; bravo!|zenzai; red bean soup made with azuki beans
+善事	ぜんじ		0	0	good thing; good deed
+善処	ぜんしょ		1	0	dealing appropriately (with a situation); taking proper measures; handling (an issue) carefully; making the best of (a bad bargain)
+善書	ぜんしょ		0	0	beautiful calligraphy; calligrapher; good book
+善心	ぜんしん		0	0	virtue; moral sense; conscience
+善人	ぜんにん		1	0	good person; virtuous person
+善性	ぜんせい		0	0	innate goodness of man
+善政	ぜんせい		0	0	good government
+善戦	ぜんせん		4	0	fighting a good fight; putting up a good fight; fighting bravely
+善男善女	ぜんなんぜんにょ		0	0	pious men and women; religious people; the faithful
+善知識;善智識	ぜんちしき;ぜんぢしき		0	0	friend who guides one to Buddhism through teaching
+善導	ぜんどう		0	0	proper guidance
+善道	ぜんどう		0	0	path of virtue; righteousness
+善徳	ぜんとく		0	0	virtues
+善美	ぜんび		0	0	the good and the beautiful
+善用	ぜんよう		0	0	good use
+善良	ぜんりょう		1	0	goodness; excellence; virtue
+善隣	ぜんりん		4	0	good neighbour; good neighbor
+善隣友好	ぜんりんゆうこう		0	0	neighbourly friendship; neighborly friendship
+善霊	ぜんれい		0	0	spirit of goodness
+漸近	ぜんきん		0	0	asymptote
+漸近線	ぜんきんせん		0	0	asymptotic line
+漸近的自由	ぜんきんてきじゆう		0	0	asymptotic freedom
+漸減	ぜんげん		1	0	gradual decrease; decline
+漸次;漸時	ぜんじ		1	0	gradually; slowly; little by little; incrementally
+漸進	ぜんしん		1	0	gradual progress; steady advance
+漸増	ぜんぞう		0	0	gradual increase
+然	ぜん		0	0	-like
+全	ぜん		4	0	all; whole; entire; complete|complete (set); in total
+全域	ぜんいき		5	0	the whole area
+全員	ぜんいん;ぜいいん		7	0	all members; all hands; everyone; everybody
+全欧	ぜんおう		0	0	all Europe
+全音	ぜんおん		0	0	whole tone
+全音符	ぜんおんぷ		0	0	whole note; semibreve
+全家	ぜんか		0	0	the whole family; the whole house
+全科	ぜんか		0	0	complete course
+全荷重	ぜんかじゅう		0	0	full load
+全会一致	ぜんかいいっち		0	0	unanimous
+全会衆	ぜんかいしゅう		0	0	the whole assembly; the whole congregation
+全壊;全潰	ぜんかい		1	0	complete destruction
+全快	ぜんかい		5	0	complete recovery of health
+全開	ぜんかい		1	0	opening fully|full throttle; full power
+全角	ぜんかく		0	0	em; em quad (printing); full-width character
+全額	ぜんがく		5	0	total; full amount; sum
+全巻	ぜんかん		1	0	the whole reel; the whole volume; the complete set
+全館	ぜんかん		1	0	entire building
+全岸	ぜんがん		0	0	all the banks (of a river)
+全休止符	ぜんきゅうしふ		0	0	whole note rest; semibreve rest
+全級	ぜんきゅう		0	0	the whole class
+全強風	ぜんきょうふう		0	0	whole gale
+全局	ぜんきょく		0	0	general situation; whole aspect
+全曲	ぜんきょく		4	0	all compositions; the entire composition
+全躯	ぜんく		0	0	the whole body
+全軍	ぜんぐん		1	0	whole army; whole team|all armies; all teams
+全形	ぜんけい		0	0	the whole form; perfect form
+全景	ぜんけい		0	0	panoramic view; bird's-eye view
+全景写真	ぜんけいしゃしん		0	0	panoramic photo
+全権	ぜんけん		4	0	plenipotentiary powers; full authority
+全権委員	ぜんけんいいん		0	0	plenipotentiary
+全権公使	ぜんけんこうし		0	0	minister plenipotentiary
+全権大使	ぜんけんたいし		0	0	ambassador plenipotentiary
+全戸	ぜんこ		1	0	all the houses (in town)
+全候補	ぜんこうほ		0	0	all candidates
+全校	ぜんこう		4	0	the whole school
+全甲	ぜんこう		0	0	all-A (student)
+全国区	ぜんこくく		0	0	national constituency
+全国大会	ぜんこくたいかい		0	0	national convention; national competition; national athletic meet
+全国中継	ぜんこくちゅうけい		0	0	nation-wide hookup; nationwide broadcast
+全国的	ぜんこくてき		3	0	nationwide; countrywide; national; throughout the country
+全国的範囲	ぜんこくてきはんい		0	0	country-wide
+全国放送	ぜんこくほうそう		0	0	national network broadcast; nation-wide broadcast
+全国民	ぜんこくみん		0	0	the whole nation
+全山	ぜんざん		0	0	the whole mountain
+全史	ぜんし		0	0	complete history
+全市	ぜんし		1	0	the whole city|all the cities; every city
+全市民	ぜんしみん		0	0	all citizens|all the city's inhabitants; the whole city
+全紙	ぜんし		0	0	the whole sheet; the whole newspaper
+全質化	ぜんしつか		0	0	transubstantiation
+全射	ぜんしゃ		0	0	surjection; onto mapping; epimorphism
+全社	ぜんしゃ		4	0	whole company; all the companies
+全集	ぜんしゅう		7	0	complete works; complete collection; complete series
+全住民	ぜんじゅうみん		0	0	all the inhabitants
+全書	ぜんしょ		0	0	complete book; complete set; treatise
+全勝	ぜんしょう		5	0	complete victory|winning a tournament with no losses
+全勝軍	ぜんしょうぐん		0	0	ever-victorious army
+全焼	ぜんしょう		1	0	burned down; entirely destroyed
+全心	ぜんしん		0	0	one's whole heart
+全身	ぜんしん		7	0	whole (body); full-length (e.g. portrait)|systemic
+全身衰弱	ぜんしんすいじゃく		0	0	general prostration
+全身像	ぜんしんぞう		0	0	full-length portrait or statue
+全身病	ぜんしんびょう		0	0	general constitutional illness
+全身不随	ぜんしんふずい		0	0	total paralysis
+全身麻酔	ぜんしんますい		0	0	general anesthesia; general anaesthesia
+全身浴	ぜんしんよく		0	0	full-body bath; full-body bathing
+全人	ぜんじん		5	0	saint; person well-balanced morally and intellectually
+全人格	ぜんじんかく		0	0	one's whole personality
+全人生	ぜんじんせい		0	0	the whole life
+全図	ぜんず		0	0	complete map; whole view
+全数	ぜんすう		0	0	whole number; all|total; complete; exhaustive; 100% (inspection, search, etc.)|diploid
+全世界	ぜんせかい		5	0	the whole world
+全勢力	ぜんせいりょく		0	0	full force
+全生涯	ぜんしょうがい		0	0	one's whole life
+全盛	ぜんせい		4	0	height of prosperity
+全盛期	ぜんせいき		0	0	heyday; golden age
+全盛時代	ぜんせいじだい		0	0	golden age
+全製品	ぜんせいひん		0	0	manufactured article
+全席	ぜんせき		0	0	all tickets
+全責任	ぜんせきにん		0	0	full responsibility
+全然	ぜんぜん		6	0	(not) at all; (not) in the slightest|wholly; entirely; completely; totally|extremely; very
+全速	ぜんそく		0	0	full speed
+全速力	ぜんそくりょく		6	0	full speed
+全損	ぜんそん		0	0	total loss
+全体	ぜんたい		7	0	whole; entirety; whatever (is the matter)
+全体で	ぜんたいで		0	0	in all
+全体として	ぜんたいとして		0	0	overall
+全体に	ぜんたいに		0	0	generally
+全体主義	ぜんたいしゅぎ		4	0	totalitarianism
+全体主義国	ぜんたいしゅぎこく		0	0	totalitarian state
+全隊	ぜんたい		0	0	the entire force (of soldiers)
+全単射	ぜんたんしゃ		0	0	bijection
+全段	ぜんだん		0	0	the whole page; the entire column
+全知全能;全智全能	ぜんちぜんのう		0	0	omniscience and omnipotence
+全地	ぜんち		0	0	the whole world; all lands
+全地方	ぜんちほう		0	0	the whole area
+全長	ぜんちょう		4	0	over-all length; span
+全通	ぜんつう		0	0	opening of the whole (railway line)
+全天	ぜんてん		0	0	all heaven
+全天候	ぜんてんこう		0	0	all-weather; weather-proof
+全店	ぜんてん		1	0	the whole store
+全都	ぜんと		0	0	the whole metropolis
+全土	ぜんど		5	0	whole nation; whole land; whole country
+全島	ぜんとう		1	0	the whole island
+全道	ぜんどう		0	0	all Hokkaido
+全二重	ぜんにじゅう		0	0	full duplex; FDX
+全日	ぜんじつ		5	0	all days
+全日制	ぜんにちせい		4	0	the full-day (school system)
+全乳	ぜんにゅう		0	0	whole milk
+全納	ぜんのう		0	0	full payment
+全能	ぜんのう		0	0	almighty; omnipotent
+全能者	ぜんのうしゃ		0	0	the Almighty; The Omnipotent One
+全能力	ぜんのうりょく		0	0	full capacity; all one's ability
+全波受信機	ぜんぱじゅしんき		0	0	all-wave receiver
+全廃	ぜんぱい		5	0	total abolition; full phase-out; total repeal
+全廃論者	ぜんぱいろんしゃ		0	0	abolitionist
+全敗	ぜんぱい		1	0	complete defeat; losing all of one's matches; finishing the tournament with no wins
+全反射	ぜんはんしゃ		0	0	total reflection
+全般	ぜんぱん		7	0	(the) whole|as a whole; in general; at large
+全般に	ぜんぱんに		0	0	in general; overall; generally
+全般支援	ぜんぱんしえん		0	0	general support
+全般前哨	ぜんぱんぜんしょう		0	0	general outpost
+全般前哨線	ぜんぱんぜんしょうせん		0	0	general outpost line
+全般的	ぜんぱんてき		0	0	general; overall; across-the-board
+全般的に	ぜんぱんてきに		0	0	generally; overall; across the board; as a whole
+全備	ぜんび		0	0	completeness; perfection; consummation
+全豹	ぜんぴょう		0	0	the whole; all the rest
+全品	ぜんぴん		0	0	all goods
+全部	ぜんぶ		7	0	all; entire; whole; altogether
+全部保険	ぜんぶほけん		0	0	full insurance
+全封地	ぜんほうち		0	0	the whole fief
+全幅	ぜんぷく		1	0	full; wholehearted; utmost; all|overall width
+全幅的	ぜんぷくてき		0	0	fully
+全文	ぜんぶん		5	0	whole passage; full text; whole sentence; full paragraph
+全米	ぜんべい		5	0	all-America; pan-American; all of America
+全編;全篇	ぜんぺん		1	0	whole book (volume); complete episode
+全便	ぜんびん		0	0	all flights; entire fleet|all mail
+全貌	ぜんぼう		4	0	whole story; full picture; full particulars
+全民衆	ぜんみんしゅう		0	0	all the peoples
+全滅	ぜんめつ		6	0	annihilation; total destruction; complete destruction; crushing defeat
+全免	ぜんめん		0	0	complete exemption
+全面	ぜんめん		5	0	whole surface; entire
+全面禁止	ぜんめんきんし		0	0	complete prohibition
+全面広告	ぜんめんこうこく		0	0	full page advertisement
+全面戦争	ぜんめんせんそう		0	0	total war; all-out war
+全面的	ぜんめんてき		7	0	total; complete; all-out; general
+全訳	ぜんやく		1	0	complete translation
+全癒	ぜんゆ		0	0	complete healing
+全優	ぜんゆう		0	0	straight A's
+全容	ぜんよう		5	0	full portrait; whole aspect; full story
+全翼飛行機	ぜんよくひこうき		0	0	flying wing
+全裸	ぜんら		1	0	stark naked; nude
+全裸体	ぜんらたい		0	0	stark naked body
+全量	ぜんりょう		4	0	the whole quantity
+全力	ぜんりょく		7	0	all one's power (strength, energy, efforts); one's utmost
+全霊	ぜんれい		0	0	one's whole soul
+全論点	ぜんろんてん		0	0	all the points in question; the whole point
+禅;禪	ぜん		6	0	dhyana (profound meditation)|Zen (Buddhism)
+禅寺	ぜんでら		4	0	Zen temple
+禅宗	ぜんしゅう		1	0	Zen (Buddhism)
+禅僧	ぜんそう		1	0	Zen priest
+禅問答	ぜんもんどう		1	0	Zen dialogue; Zen questions and answers
+膳	ぜん		4	0	small dining table (usu. for a single person); serving tray (with legs)|meal; food; serving|counter for bowlfuls of rice|counter for pairs of chopsticks
+探し求める;捜し求める;探しもとめる;捜しもとめる	さがしもとめる	1	1	0	to search for; to seek for; to look for
+探し当てる;探しあてる;捜し当てる	さがしあてる	1	0	0	to find out; to discover; to detect
+捜査	そうさ		7	0	search (esp. in criminal investigations); investigation; inquiry; enquiry
+捜査当局	そうさとうきょく		0	0	investigating authorities; law enforcement authority
+捜査本部	そうさほんぶ		0	0	(criminal) investigation headquarters
+捜索	そうさく		7	0	search (esp. for someone or something missing); manhunt|legally authorized search of a person, building, etc.
+作り付け;造り付け;作りつけ;造りつけ	つくりつけ		0	0	built-in; fixed; attached
+遜色;そん色	そんしょく		0	0	inferiority
+遜色がある	そんしょくがある	5	0	0	inferior to; suffering by comparison with; unable to compare with
+遜色がない;遜色が無い	そんしょくがない	i	0	0	standing comparison with; comparing favorably with; by no means inferior to; equal to
+探し出す;捜し出す;探しだす;捜しだす;さがし出す	さがしだす	5	0	0	to track down; to locate; to find out; to smoke out
+畜殺	ちくさつ		0	0	slaughter (of livestock)
+畜殺場	ちくさつば		0	0	abattoir
+畜産	ちくさん		4	0	animal husbandry; livestock industry
+畜舎	ちくしゃ		0	0	cattle shed; barn
+畜生	ちくしょう;ちきしょう		5	0	beast (i.e. any animal other than man)|person reborn into the animal realm|brute (i.e. a contemptible human being)|damn it; damn; Christ; for Christ's sake
+畜生道	ちくしょうどう		0	0	animal realm|unforgivable action; indefensible lifestyle|incest
+停会	ていかい		0	0	adjournment; suspension of a meeting; recess of legislature
+停学	ていがく		6	0	suspension from school
+停止	ていし;ちょうじ		7	0	stoppage; coming to a stop; halt; standstill|ceasing (movement, activity, etc.); suspension (of operations); interruption (e.g. of electricity supply); cutting off|suspension (of payment, licence, etc.); (temporary) prohibition; ban
+停止価格	ていしかかく		0	0	pegged price
+停止時間	ていしじかん		0	0	stop time
+停止線	ていしせん		0	0	stop line
+停車	ていしゃ		6	0	stopping (of a train, car, etc.); stop
+停職	ていしょく		1	0	suspension from office
+停戦	ていせん		5	0	armistice; ceasefire
+停船	ていせん		1	0	stopping a ship; detention; quarantine
+停船場	ていせんじょう		0	0	ferry landing
+停滞	ていたい		7	0	stagnation; tie-up; standstill; congestion
+停電	ていでん		7	0	power outage; electricity outage; blackout; failure of electricity supply
+停電日	ていでんび		0	0	no-electricity day
+停頓	ていとん		0	0	deadlock; standstill; stalemate; set-back
+停泊;碇泊	ていはく		4	0	anchorage; anchoring; mooring
+停留	ていりゅう		0	0	stop; halt
+停留所	ていりゅうじょ		6	0	stop (bus, tram, etc.); station; stopping place
+定年;停年	ていねん		7	0	retirement age
+杜撰	ずさん;ずざん		5	1	careless; sloppy; faulty|using unreliable sources (in a piece of writing); piece of writing with unreliable sources or many errors
+杜漏	ずろう		0	0	careless; negligent
+時鳥;子規;不如帰;杜鵑;霍公鳥;蜀魂;沓手鳥;杜宇;田鵑;沓直鳥;郭公	ほととぎす;しき=子規;ふじょき=不如帰;とけん=杜鵑;しょっこん=蜀魂;くつてどり=沓手鳥,沓直鳥;とう=杜宇;ホトトギス		0	1	lesser cuckoo (Cuculus poliocephalus)
+答え;答;応え;報え	こたえ;いらえ=答え,応え		7	0	answer; reply; response; solution
+拝見;拜見	はいけん		6	0	seeing; looking at
+浜	はま;ハマ		7	0	beach; seashore|captured pieces (in the game of go); captured stones|Yokohama
+浜辺;浜べ	はまべ		6	0	beach; foreshore
+瓶;壜;罎	びん;ビン		7	0	bottle; jar; decanter; flagon
+瓶詰め;瓶詰;壜詰め;壜詰	びんづめ		6	0	bottling; bottled
+譜面	ふめん		1	0	sheet music; score
+譜面台	ふめんだい		0	0	music stand
+蕗;苳;款冬;菜蕗	ふき;ふふき=蕗;フキ		1	1	giant butterbur (Petasites japonicus); Japanese sweet coltsfoot
+補う	おぎなう	5	6	0	to supplement; to make up for; to compensate for; to cover (a shortage, loss, etc.)
+補遺	ほい		0	0	supplement; addendum; appendix
+補角	ほかく		0	0	supplement
+補完	ほかん		4	0	complementation; supplementation; completion
+補間	ほかん		0	0	interpolation
+補給	ほきゅう		7	0	supply; supplying; replenishment
+補給幹線	ほきゅうかんせん		0	0	main supply route
+補強	ほきょう		7	0	reinforcement; strengthening
+補欠;補闕	ほけつ		6	0	filling a vacancy; supplementation|substitute; deputy; alternate; spare
+補語	ほご		0	0	complement
+補修	ほしゅう		4	0	repair; mending
+補習教育	ほしゅうきょういく		0	0	further education; supplementary education
+補充	ほじゅう		6	0	replenishment; supplementation; supplement; replacement
+補助	ほじょ		7	0	assistance; support; aid; help|subsidy; supplement; subvention; grant-in-aid|auxiliary; subsidiary|spot (in bodybuilding)
+補助漢字	ほじょかんじ		0	0	supplementary kanji; 5,801 kanji coded in JIS X 0212 to supplement those in JIS X 0208
+補助艦艇	ほじょかんてい		0	0	auxiliary vessel
+補助記憶装置	ほじょきおくそうち		0	0	auxiliary storage; secondary storage
+補助金	ほじょきん		0	0	assistance payment; subsidiary aid
+補助動詞	ほじょどうし		0	0	subsidiary verb (in Japanese); auxiliary verb
+補償	ほしょう		7	0	compensation; reparation
+補償金	ほしょうきん		0	0	compensation payment; reparation
+補数	ほすう		0	0	complement (of a number)
+補正	ほせい		7	0	correction; revision; compensation (e.g. to a pendulum)
+補則	ほそく		0	0	supplementary rules
+補足	ほそく		6	0	supplement; complement
+補題	ほだい		0	0	lemma; lemmata
+補聴器	ほちょうき		4	0	hearing aid
+補綴	ほてつ;ほてい		0	0	mending; revision; supplementation|(dental) prosthesis; prosthetic
+補導;輔導	ほどう		1	0	guidance; protective custody
+輔弼;補弼	ほひつ		0	0	giving the Emperor advice on affairs of state; assistance; counsel
+輔翼;補翼	ほよく		0	0	aid; assistance
+卜	ぼく		0	0	choosing; settling; fixing
+卜居	ぼっきょ		0	0	choosing a homesite by divination
+卜者	ぼくしゃ		0	0	fortune teller; soothsayer; diviner
+卜占	ぼくせん		0	0	augury; fortune-telling; divination
+卜筮	ぼくぜい		0	0	fortunetelling; divination
+翻す;飜す	ひるがえす	5	6	0	to turn over; to turn around|to change (one's mind); to reverse (one's decision); to take back (one's words)|to fly (flag, etc.); to wave (skirt, cape, etc.)
+翻る;飜る	ひるがえる	5	1	0	to flutter (in the wind); to wave; to flap; to fly|to turn over; to flip over|to suddenly change (attitude, opinion, etc.); to suddenly switch; to alter; to flip
+翻訳;飜訳	ほんやく		7	0	translation|deciphering; decoding|translation
+翻弄;飜弄	ほんろう		1	0	trifling with; toying with; playing with; making sport of|tossing about (a ship)
+野;埜	の;や;ぬ		7	0	plain; field|hidden (structural) member|wild|lacking a political post
+曜日	ようび		7	0	day of the week
+竜の口	たつのくち		0	0	dragon-head gargoyle; gutter spout
+竜宮;龍宮	りゅうぐう		1	0	Palace of the Dragon King; palace from the story of Urashima Tarō (said to be located at the bottom of the sea)
+竜骨	りゅうこつ		0	0	keel
+竜座;りゅう座	りゅうざ		0	0	Draco (constellation); the Dragon
+竜車	りゅうしゃ		0	0	imperial carriage
+竜舌蘭;龍舌蘭	りゅうぜつらん;リュウゼツラン		0	1	agave; maguey|American aloe; century plant (Agave americana)
+竜胆	りんどう;りゅうたん;リンドウ		0	1	gentian (Gentiana scabra var. buergeri); autumn bellflower
+竜田姫	たつたひめ		0	0	Tatsutahime; goddess of autumn; goddess of fall
+竜頭	りゅうず;リューズ;リュウズ		0	0	crown (of a watch); stem|cannon (of a bell)
+竜頭蛇尾	りゅうとうだび		0	0	a strong beginning and a weak ending; an anticlimax
+竜攘虎搏	りゅうじょうこはく		0	0	fierce fighting
+竜舟;龍舟	りゅうしゅう		0	0	dragon boat (long 22-person canoe used for racing)
+竜神;龍神	りゅうじん		0	0	dragon god; dragon king|naga
+零戦;ゼロ戦	ゼロせん;れいせん=零戦		0	0	Zero fighter plane
+作す;做す	なす;さくす=作す	5	0	0	to make
+凛;凜	りん		1	0	cold; frigid; bracing|dignified
+凛然;凜然	りんぜん		0	0	commanding; awe-inspiring
+啜る	すする	5	0	1	to slurp; to sip (loudly)|to sniffle; to sniff
+喘息;ぜん息	ぜんそく		4	0	asthma
+嗜好	しこう		4	0	taste; liking; preference
+嗜好品	しこうひん		0	0	luxury grocery item (e.g. alcohol, coffee, tea, tobacco); indulgence; something consumed for taste or stimulant effect rather than nourishment
+嘴;喙;觜	くちばし=嘴,喙;はし=嘴,觜;クチバシ		5	1	beak; bill
+潜心;潛心	せんしん		0	0	meditation
+窘める;嗜める	たしなめる	1	0	1	to chide; to rebuke; to reprove
+糜爛	びらん;ビラン		0	1	inflammation; erosion (skin, mucous membranes); ulceration; abscess
+糜爛性	びらんせい		0	0	irritating; poisonous (gas)
+薇	ぜんまい;ゼンマイ		0	1	royal fern (Osmunda japonica); flowering fern; osmund; fiddlehead fern
+藜	あかざ;アカザ		0	1	white gooseweed (Chenopodium album); fat hen; lamb's-quarters; pigweed
+蠕動	ぜんどう		0	0	vermiculation; peristalsis; crawling like a worm
+贅沢	ぜいたく		6	0	luxury; extravagance|to live in luxury; to indulge oneself|lavish (use of something); abundant; copious; wasteful|excessive (e.g. demands, expectations)
+贅沢品;ぜいたく品	ぜいたくひん		0	0	luxury item
+韜晦	とうかい		0	0	hidden (talents, etc.); self-concealment; self-effacement
+韜略	とうりゃく		0	0	strategy; tactics
+可惜;惜	あたら;あったら		0	1	alas; regrettably; to my great regret; tragically
+甲虫;カブト虫;かぶと虫;兜虫	かぶとむし=甲虫,かぶと虫,兜虫;カブトむし=カブト虫;カブトムシ		0	1	rhinoceros beetle (esp. the Japanese rhinoceros beetle, Trypoxylus dichotomus)
+作り損なう	つくりそこなう;つくりぞこなう	5	0	0	to fail in making
+桜花	おうか;さくらばな		1	0	cherry blossom
+前金	まえきん;ぜんきん		0	0	advance payment; money paid in advance
+前足;前脚;前肢	まえあし;ぜんし=前肢;ぜんきゃく=前脚		1	0	forefoot; forefeet; foreleg; forelimb
+前歯	まえば;ぜんし		1	0	front tooth
+前半	ぜんはん;ぜんぱん		7	0	first half
+前輪	ぜんりん;まえわ		1	0	front wheel|saddle fork
+前腕	ぜんわん;まえうで		0	0	forearm
+全国	ぜんこく		7	0	the whole country
+全治	ぜんち;ぜんじ		4	0	complete recovery; healing
+停車場	ていしゃじょう;ていしゃば		0	0	generic term for rail yards, junctions, railway stations, etc.
+竜顔;龍顔	りゅうがん;りょうがん		0	0	Imperial countenance; face of the Emperor
+竜虎;龍虎	りゅうこ;りょうこ		0	0	dragon and tiger; two mighty rivals
+虜;擒;俘虜	とりこ		1	0	captive; prisoner|victim (of love, etc.); slave (to one's lust, etc.)
+杜父魚;杜夫魚	かくぶつ		0	1	fourspine sculpin (species of fish, Cottus kazika)
+伊勢海老;伊勢エビ;伊勢えび;伊勢蝦;竜蝦	いせえび=伊勢海老,伊勢えび,伊勢蝦,竜蝦;いせエビ=伊勢エビ;イセエビ		0	0	spiny lobster (esp. Japanese spiny lobster, Panulirus japonicus)
+占書;卜書	うらぶみ		0	0	diviner's book
+探し回る;探しまわる;捜し回る;探し廻る;捜し廻る	さがしまわる	5	6	0	to search about for; to hunt around for; to look high and low for; to look everywhere for
+探す;捜す	さがす	5	6	0	to search for; to look for; to hunt for; to seek|to search (a house, pocket, etc.); to search through; to rummage in (e.g. a drawer); to fish around
+作付け;作付	さくづけ;さくつけ		4	0	planting
+桜;櫻	さくら;サクラ		7	0	cherry tree; cherry blossom|fake buyer; paid audience; shill; seat filler|hired applauder|horse meat
+税込み;税込	ぜいこみ		4	0	tax included (e.g. price); before tax (e.g. salary)
+是々非々;是是非非	ぜぜひひ		0	0	free and unbiased; fair and just; ruling or judging what's right is right and what's wrong is wrong; calling spade a spade
+全国津々浦々;全国津津浦浦	ぜんこくつつうらうら		0	0	all over the country
+善後策	ぜんごさく		1	0	remedial measure; countermeasure; counter-measure; relief measure
+前人未到;前人未踏	ぜんじんみとう		1	0	untrodden (region, field of study, etc.); unprecedented (discovery, achievement, etc.)
+全線;全船	ぜんせん		4	0	the whole line; all lines; the whole ship
+前々回;前前回	ぜんぜんかい		0	0	the time before last
+全知;全智	ぜんち		0	0	omniscience
+前兆;前徴	ぜんちょう		4	0	omen; portent; sign; premonition
+前篇;前編	ぜんぺん		1	0	first part; first volume; prequel
+竜の落とし子;竜の落し子	たつのおとしご;タツノオトシゴ		0	1	seahorse; sea horse
+竜巻;竜巻き	たつまき		1	0	tornado; waterspout
+作り事;作り言	つくりごと		0	0	fabrication; lie; fiction
+造り手;作り手	つくりて		0	0	maker; builder; creator; tenant farmer
+作る;造る;創る	つくる	5	7	0	to make; to produce; to manufacture; to build|to prepare (food); to brew (alcohol)|to raise; to grow; to cultivate; to train|to till|to draw up (a document); to make out; to prepare; to write
+杜絶;途絶	とぜつ		1	0	stoppage; interruption; cessation; suspension
+留める;止める;停める	とどめる	1	6	0	to stop; to stay (e.g. the night); to cease; to put an end to|to contain; to keep (in position, in place); to limit|to record (e.g. a fact); to retain
+謙る;遜る	へりくだる	5	0	1	to deprecate oneself and praise the listener; to abase oneself
+補佐;輔佐	ほさ		7	0	aid; help; assistance; assistant
+凛々しい;凜々しい;凛凛しい;律々しい;凜凜しい;律律しい	りりしい	i	0	0	gallant; brave; imposing; awe-inspiring
+凛々;凛凛;凜々;凜凜	りんりん		0	0	severe; intense; awe-inspiring; commanding|biting; bitter (cold); piercing; frigid
+凛冽;凛烈;凜烈;凜冽	りんれつ		0	0	biting (cold); severe; intense; piercing
+応ずる	おうずる	1	6	0	to answer; to respond; to meet|to satisfy; to accept
+潜る	くぐる	5	6	1	to go under; to pass under; to go through; to pass through|to dive (into or under the water)|to evade; to get around; to slip past|to survive; to surmount
+潜る	もぐる;むぐる	5	0	0	to dive (into or under water)|to get under; to get into; to get in; to creep into|to hide oneself (esp. from the government); to conceal oneself; to go underground
+絶対に	ぜったいに		5	0	absolutely; unconditionally; never (with neg. verb)
+是非とも;是非共	ぜひとも		5	0	by all means; at all costs; absolutely
+補任	ほにん;ぶにん;ふにん		0	0	appointment to office
+潜行	せんこう		1	0	underwater navigation|going underground; going into hiding; travelling incognito; traveling incognito
+然諾	ぜんだく		0	0	consent; saying yes
+絶息	ぜっそく		0	0	expiry; dying; death
+絶佳	ぜっか		0	0	superb (view, landscape)
+全麦	ぜんばく		0	0	whole-wheat
+絶世	ぜっせい		0	0	peerless; matchless; unrivaled; unrivalled
+卜する	ぼくする	s	0	0	to tell (a person's) fortune; to divine; to fix; to choose
+畜類	ちくるい		0	0	livestock; domestic animals
+浜風	はまかぜ		0	0	sea breeze; beach wind
+浜茄子;浜梨	はまなす;はまなし=浜梨;ハマナス		0	1	rugosa rose (Rosa rugosa); Japanese rose; Ramanas rose
+補助翼	ほじょよく		0	0	aileron
+補習	ほしゅう		1	0	supplementary lessons
+竜;龍	りゅう;たつ;りょう		5	0	dragon (esp. a Chinese dragon)|naga; semi-divine human-cobra chimera in Hindu and Buddhist mythology|promoted rook
+譜めくり;譜捲り	ふめくり		0	0	page-turner
+釜茹で	かまゆで;かまうで		0	0	boiling in an iron pot|boiling to death (punishment during the Warring States period)
+竜皮巻	りゅうひまき		0	0	white fish vinegared and rolled with kombu
+矜持;矜恃	きょうじ;きんじ		0	0	pride; dignity; self-respect
+虜囚	りょしゅう		0	0	captive; prisoner
+惜別	せきべつ		0	0	reluctance to part; sorrow at parting
+補記	ほき		0	0	addition (to a text); additional entry (e.g. to a database)
+諜報	ちょうほう		1	0	secret information; intelligence
+舌代	ぜつだい;しただい		0	0	a notice
+譜代;譜第	ふだい		0	0	successive generations|hereditary daimyo (whose ancestors supported Tokugawa Ieyasu prior to the battle of Sekigahara)
+絶海	ぜっかい		0	0	distant seas
+絶食	ぜっしょく		0	0	fasting
+絶島	ぜっとう		0	0	lonely (isolated) island
+絶唱	ぜっしょう		1	0	superb poem or song
+絶景	ぜっけい		0	0	superb view; picturesque scenery
+絶無	ぜつむ		0	0	nothing; nil; naught; nought
+作況指数	さっきょうしすう		4	0	rice-crop index
+作付面積	さくづけめんせき		4	0	planted area
+賜杯	しはい		4	0	Emperor's cup; trophy given by the Emperor
+賜物;賜	たまもの		0	0	gift; boon|(good) result; fruit (e.g. of one's efforts)
+瓜実顔	うりざねがお		0	0	oval face (e.g. of a beautiful woman)
+禅定	ぜんじょう		0	0	dhyana-samadhi (meditative concentration)|ascetic practice atop a sacred mountain (in Shugendō)|mountain top
+全身全霊	ぜんしんぜんれい		1	0	complete devotion; body and soul; one's best
+前頭葉	ぜんとうよう		1	0	frontal lobe
+舌鋒	ぜっぽう		0	0	sharp tongue; eloquence
+舌癌	ぜつがん		0	0	cancer of the tongue
+舌音	ぜつおん		0	0	lingual sound
+舌端	ぜったん		0	0	tip of the tongue; speech; way of talking
+舌頭	ぜっとう		0	0	tip of the tongue; speech; way of talking
+応接係	おうせつかかり;おうせつがかり		0	0	receptionist; desk clerk
+背負い投げ	せおいなげ;しょいなげ;ぜおいなげ		1	0	seoi nage (judo); shoulder throw; back-carry throw
+鵜匠	うしょう;うじょう		0	0	cormorant fisherman
+馬肥やし;馬肥;苜蓿	うまごやし;もくしゅく=苜蓿;まごやし=苜蓿;おおい=苜蓿;ウマゴヤシ		0	0	toothed medick (Medicago polymorpha); hairy medick; bur clover|white clover (Trifolium repens)
+ぜんまい仕掛け;ばね仕掛け;発条仕掛け	ぜんまいじかけ=ぜんまい仕掛け,発条仕掛け;ばねじかけ=ばね仕掛け,発条仕掛け		0	0	clockwork (motor, etc.); spring action
+応手	おうしゅ		0	0	(primarily in shogi or go) response; countermeasure; counter-measure
+応召兵	おうしょうへい		0	0	conscript; draftee; selectee; inductee
+応用心理学	おうようしんりがく		0	0	applied psychology
+応用科学	おうようかがく		0	0	applied science
+応用数学	おうようすうがく		0	0	applied mathematics
+応変	おうへん		0	0	appropriate (urgent) response; expediency
+応急手当;応急手当て	おうきゅうてあて		0	0	first-aid (treatment)
+応急策	おうきゅうさく		0	0	emergency or temporary measure
+応募資金	おうぼしきん		0	0	subscribed capital
+応訴	おうそ		0	0	countersuit
+応需;應需	おうじゅ		0	0	responding to a demand; answering a request
+兜蟹;甲蟹;鱟魚;鱟	かぶとがに;カブトガニ		0	1	horseshoe crab
+補欠選挙	ほけつせんきょ		0	0	special election; by-election
+補正予算	ほせいよさん		5	0	revised budget; supplementary budget
+補充兵	ほじゅうへい		0	0	reservist; recruit
+補色	ほしょく		0	0	complementary color; complementary colour
+補回	ほかい		0	0	extra innings
+補血	ほけつ		0	0	blood replenishment
+補注;補註	ほちゅう		0	0	supplementary note
+補肥	ほひ		0	0	supplementary or additional fertilizer (fertiliser)
+補訂	ほてい		0	0	revising (and supplementing); expansion
+補巻	ほかん		0	0	supplement; supplementary volume
+補給路	ほきゅうろ		0	0	supply route; supply road; communications (military)
+補填;補塡	ほてん		1	0	compensating; making up for; supplementation
+補整	ほせい		0	0	adjust (by supplementing)
+補講	ほこう		0	0	supplementary classes or lectures
+補職	ほしょく		0	0	appointment to an official post
+釜飯;釜めし	かまめし		0	0	rice, meat and vegetable dish served in a small pot
+釜敷;釜敷き	かましき		0	0	kettle rest
+譜代大名	ふだいだいみょう		0	0	hereditary daimyo (whose ancestors supported Tokugawa Ieyasu prior to the battle of Sekigahara)
+譜表	ふひょう		0	0	staff; stave; score
+惜しげ;惜し気;惜気	おしげ		0	0	reluctance; regret; frugality
+惜春	せきしゅん		0	0	lamenting the passing of spring; lamenting the passing of one's youth
+畜犬	ちくけん;ちっけん		0	0	pet dog; keeping a dog
+畜産学	ちくさんがく		0	0	animal husbandry
+嗜虐的	しぎゃくてき		0	0	sadistic
+嗜虐性	しぎゃくせい		0	0	sadism
+嗜眠	しみん		0	0	deep sleep; torpor
+絶交状	ぜっこうじょう		0	0	letter breaking off relations; Dear John letter
+絶対主義	ぜったいしゅぎ		0	0	absolutism
+絶対主義者	ぜったいしゅぎしゃ		0	0	an absolutist
+絶対多数	ぜったいたすう		1	0	absolute majority
+絶対的	ぜったいてき		4	0	absolute
+絶対者	ぜったいしゃ		0	0	the Absolute
+絶対音感	ぜったいおんかん		0	0	absolute pitch; perfect pitch
+絶対温度	ぜったいおんど		1	0	absolute temperature; measure of temperature from absolute zero (-273C)
+絶対量	ぜったいりょう		1	0	absolute amount; absolute quantity
+絶対評価	ぜったいひょうか		0	0	evaluation on an absolute scale
+絶対零度	ぜったいれいど		0	0	absolute zero
+絶品	ぜっぴん		1	0	superb piece of work; masterpiece; exquisite item; perfection
+絶後	ぜつご		0	0	(of a kind) never to be seen again
+絶倒	ぜっとう		0	0	extreme excitement; sidesplitting laughter
+絶家	ぜっけ		0	0	extinct family
+絶望的	ぜつぼうてき		0	0	desperate; hopeless
+絶勝	ぜっしょう		0	0	splendor; splendour; superb view
+絶筆	ぜっぴつ		1	0	one's last writing; ceasing to write
+絶縁体	ぜつえんたい		0	0	insulator
+絶縁線	ぜつえんせん		0	0	insulated wire
+絶賛;絶讃	ぜっさん		1	0	high praise; great admiration; rave reviews
+脆性	ぜいせい		0	0	brittleness
+脆弱性;ぜい弱性	ぜいじゃくせい		0	0	vulnerability; weakness; fragility
+浜焼き	はまやき		0	0	freshly caught seafood broiled at a beach
+菜食主義	さいしょくしゅぎ		0	0	vegetarianism
+菜っ葉服;菜葉服	なっぱふく		0	0	(light blue) overalls; workman's overalls
+菜漬け	なづけ		0	0	greens pickled in salt (mizuna, mustard leaves, etc.)
+菜種梅雨	なたねづゆ		0	0	long spell of rain in early spring
+菜箸;菜ばし	さいばし		0	0	long chopsticks (for cooking, serving, etc.)
+銭苔	ぜにごけ		0	0	liverwort
+銭金	ぜにかね		0	0	money
+銭亀	ぜにがめ;ゼニガメ		0	1	baby spotted turtle; immature Japanese pond turtle; young Japanese terrapin
+賜金	しきん		0	0	monetary grant (from the government)
+停滞前線	ていたいぜんせん		0	0	stationary weather front
+善女	ぜんにょ		0	0	pious woman
+膳部	ぜんぶ		0	0	food (on a table) (esp. a small Japanese table); dinner; cover (in a restaurant)|cook; chef; person who prepares food
+舌下腺	ぜっかせん		0	0	sublingual gland
+舌根	ぜっこん		0	0	root of the tongue
+潜水母艦	せんすいぼかん		0	0	submarine carrier
+潜水服	せんすいふく		0	0	diving suit
+潜水病	せんすいびょう		0	0	decompression sickness; caisson disease; the bends
+潜水器	せんすいき		0	0	diving apparatus
+潜伏性	せんぷくせい		0	0	latency
+潜伏期	せんぷくき		0	0	incubation period
+潜在的	せんざいてき		0	0	latent; potential
+潜在意識	せんざいいしき		1	0	subconsciousness; subconscious (awareness)
+潜在失業	せんざいしつぎょう		0	0	invisible unemployment
+潜在主権	せんざいしゅけん		0	0	residual sovereignty
+潜函	せんかん		0	0	caisson
+潜函病	せんかんびょう		0	0	caisson disease; the bends
+潜航艇	せんこうてい		0	0	midget submarine
+潜勢力	せんせいりょく		0	0	latent energy; potential
+桜花爛漫	おうからんまん		0	0	riot of cherry blossoms
+桜狩り	さくらがり		0	0	looking for or at cherry blossoms
+桜前線	さくらぜんせん		0	0	cherry blossom front
+桜草	さくらそう;サクラソウ		0	1	primula (any flower of genus Primula, which includes primroses, cowslips and cyclamens)|Siebold's primrose (Primula siebold)
+さくら紙;桜紙	さくらがみ		0	0	sakuragami (type of soft, thin washi paper)
+桜湯	さくらゆ		0	0	drink made of boiled water poured over preserved cherry leaves and blossoms
+桜餅	さくらもち		0	0	rice cake with bean paste wrapped in a preserved cherry leaf
+桜漬け	さくらづけ		0	0	pickled cherry blossoms
+作画	さくが		1	0	drawing pictures; painting pictures; taking photographs
+作況	さっきょう		1	0	crops; quality
+作為的	さくいてき		1	0	intentional; deliberate; contrived; artificial
+作為犯	さくいはん		0	0	crime of commission
+作劇	さくげき		1	0	playwriting
+作劇術	さくげきじゅつ		0	0	dramaturgy
+禅尼	ぜんに		0	0	Zen nun
+禅画	ぜんが		0	0	Zen painting
+禅学	ぜんがく		0	0	Zen studies; Zen practice
+禅味	ぜんみ		0	0	the flavor of Zen; the flavour of Zen; air or style of disinterestedness
+禅林	ぜんりん		0	0	Zen temple
+禅門	ぜんもん		0	0	Zen; entering the path of Zen
+禅家	ぜんけ		0	0	Zen; Zen temple; Zen priest
+禅堂	ぜんどう		0	0	zendo (Zen meditation hall)
+禅話	ぜんわ		0	0	Zen talk
+禅譲	ぜんじょう		1	0	abdication (of a Chinese emperor) in favor of a virtuous successor (as opposed to an heir)|smooth transference of power (responsibility, etc.)
+税目	ぜいもく		1	0	items of taxation
+税吏	ぜいり		0	0	tax collector; tax official
+税制調査会	ぜいせいちょうさかい		0	0	tax system research commission; tax system research council; select committee on the taxation system; tax commission
+税金避難地	ぜいきんひなんち		0	0	tax haven
+税務官	ぜいむかん		0	0	a tax official; a revenue officer
+税源	ぜいげん		1	0	tax source; source of taxation revenue; taxable item
+税関吏	ぜいかんり		0	0	customs officer
+税関長	ぜいかんちょう		0	0	chief customs inspector
+贅肉;ぜい肉	ぜいにく		0	0	excess flesh; surplus fat; flab
+贅沢三昧	ぜいたくざんまい		0	0	indulging in every possible luxury
+贅言	ぜいげん		0	0	verbosity; redundancy
+瓜田	かでん		0	0	melon field; melon patch
+漸進主義	ぜんしんしゅぎ		0	0	gradualism; slow-and-steady policy
+漸進的	ぜんしんてき		0	0	gradual
+漸落	ぜんらく		0	0	gradual decline
+竜王;龍王	りゅうおう		4	0	Dragon King|promoted rook
+竜涎香;龍涎香	りゅうぜんこう;りゅうえんこう		0	0	ambergris
+竜骨座;りゅうこつ座	りゅうこつざ		0	0	Carina (constellation); the Keel
+竜馬;龍馬	りゅうめ		0	0	splendid horse|promoted bishop
+竜脳	りゅうのう		0	0	borneol (crystalline turpenoid alcohol)
+竜眼;龍眼	りゅうがん;リュウガン		0	1	longan (Euphoria longana)
+竜の髭	りゅうのひげ;リュウノヒゲ		0	1	dwarf mondo grass (Ophiopogon japonicus)
+竜騎兵	りゅうきへい		0	0	dragoon
+全人教育	ぜんじんきょういく		0	0	all-round education
+全方位外交	ぜんほういがいこう		0	0	(Japanese) omnidirectional foreign policy
+全会	ぜんかい		5	0	whole assembly
+全体会議	ぜんたいかいぎ		0	0	plenary session; general meeting; plenum
+全体集合	ぜんたいしゅうごう		0	0	universal set
+全学	ぜんがく		4	0	whole college
+全盲	ぜんもう		1	0	total blindness
+全段抜き	ぜんだんぬき		0	0	banner (headlines)
+全面講和	ぜんめんこうわ		0	0	overall peace treaty
+全音階	ぜんおんかい		0	0	diatonic scale
+全勝優勝	ぜんしょうゆうしょう		0	0	winning a championship with a perfect record
+全寮	ぜんりょう		0	0	whole dormitory; every dormitory
+全寮制	ぜんりょうせい		0	0	system where all students live in dormitories; residential system; boarding system (e.g. boarding school)
+全権委任	ぜんけんいにん		0	0	complete power of attorney
+探し物;捜し物	さがしもの		3	0	looking for something; searching for something|object being sought
+捜索隊	そうさくたい		1	0	search party
+前半生	ぜんはんせい		0	0	first half of one's life
+前世紀の遺物	ぜんせいきのいぶつ		0	0	relic from an earlier age; something extremely outmoded
+前立腺肥大症	ぜんりつせんひだいしょう		1	0	enlargement of the prostate
+前立腺炎	ぜんりつせんえん		0	0	inflammation of the prostate
+前途遼遠	ぜんとりょうえん		0	0	goal; destination
+前駆症状	ぜんくしょうじょう		0	0	prodrome; premonitory symptom; advance symptom
+前輪駆動	ぜんりんくどう		0	0	front-wheel drive
+前衛派	ぜんえいは		0	0	the avant-garde
+諜報機関	ちょうほうきかん		0	0	intelligence agency; secret service
+作り付ける;作りつける;造り付ける;造りつける	つくりつける	1	0	0	to fix (e.g. to a wall); to secure; to install|to plant
+桜貝;さくら貝	さくらがい;サクラガイ		0	1	Nitidotellina nitidula (species of tellin)
+潜像	せんぞう		0	0	latent image
+銭葵	ぜにあおい;ゼニアオイ		0	1	common mallow (Malva sylvestris var. mauritiana)
+前傾	ぜんけい		1	0	forward inclination (of the body); bending forward|anteversion
+ウリ科;瓜科	ウリか=ウリ科;うりか=瓜科		0	0	Cucurbitaceae; gourd family
+応急手当を施す;応急手当てを施す	おうきゅうてあてをほどこす	5	0	0	to give (a person) first-aid; to administer first aid
+応召者	おうしょうしゃ		0	0	draftee; conscript
+応仁の乱	おうにんのらん		0	0	Ōnin War (1467-1477)
+補い	おぎない		1	0	replenishment; supplement; reparation
+惜しげなく;惜し気なく;惜しげ無く;惜し気無く	おしげなく		0	0	freely; generously; liberally; ungrudgingly
+惜しみ無く;惜しみなく	おしみなく		1	0	without stint; freely
+惜しむべき	おしむべき		0	0	lamentable; regrettable
+作業班	さぎょうはん		0	0	work party
+作文の題	さくぶんのだい		0	0	subject of a composition
+税金を掛ける;税金をかける	ぜいきんをかける	1	0	0	to place a tax on
+税調	ぜいちょう		0	0	tax system research commission; tax system research council; select committee on the taxation system; tax commission
+税を納める	ぜいをおさめる	1	0	0	to pay a tax
+是是非非主義	ぜぜひひしゅぎ		0	0	principle of being fair and just; fair and unbiased policy (unbiassed)
+銭入れ	ぜにいれ		0	0	till; purse; handbag
+銭の取れる	ぜにのとれる	1	0	0	to be worth the money
+全権を委ねる	ぜんけんをゆだねる	1	0	0	to entrust (a person) with power of attorney (to do something for one)
+前車輪	ぜんしゃりん		0	0	front wheel
+前進角	ぜんしんかく		0	0	angle of advance
+前住所	ぜんじゅうしょ		0	0	one's former address
+喘息が起こる	ぜんそくがおこる	5	0	0	to have an attack of asthma
+前大統領	ぜんだいとうりょう		0	0	previous president (immediately preceding the incumbent); former president
+善と悪	ぜんとあく		0	0	good and evil
+全優の学生	ぜんゆうのがくせい		0	0	straight A student
+善隣関係	ぜんりんかんけい		0	0	good neighborly relations; good neighbourly relations
+善隣政策	ぜんりんせいさく		0	0	Good Neighbor Policy
+前例に倣う	ぜんれいにならう	5	0	0	to follow (copy after) a precedent
+全アジア会議	ぜんアジアかいぎ		0	0	Pan-Asiatic Conference
+賜り物	たまわりもの		0	0	boon; gift
+畜産業	ちくさんぎょう		0	0	stockraising
+畜力	ちくりょく		0	0	animal power
+杜氏	とうじ;とじ		0	0	chief brewer at a sake brewery
+浜伝い	はまづたい		0	0	along the beach
+浜っ子	はまっこ		0	0	native of Yokohama
+補強筋	ほきょうきん		0	0	reinforcement bar
+竜虎の争い	りゅうこのあらそい		0	0	well-matched contest; fight between a dragon and a tiger
+脆弱;ぜい弱	ぜいじゃく		4	0	weak; frail; fragile
+応力経路;応力径路	おうりょくけいろ		0	0	stress path
+全自動	ぜんじどう		0	0	totally automatic
+桜祭り;桜祭	さくらまつり		0	0	cherry blossom festival
+絶叫マシン;絶叫マシーン	ぜっきょうマシン=絶叫マシン;ぜっきょうマシーン=絶叫マシーン		0	0	thrill ride (at an amusement park)
+絶対敬語	ぜったいけいご		0	0	absolute respectful speech; absolute honorifics
+補佐役	ほさやく		0	0	assistant; adjunct; lieutenant
+	ゼンスト		0	0	general strike
+	ゼブラゾーン;ゼブラ・ゾーン		0	0	zebra crossing; zebra zone
+応援演説	おうえんえんぜつ		0	0	campaign (vote-getting) speech (for a candidate)
+応急修理	おうきゅうしゅうり		0	0	temporary repairs
+応募用紙	おうぼようし		0	0	application form
+作業員	さぎょういん		0	0	laborer; labourer; blue-collar worker
+作業仮説	さぎょうかせつ		0	0	working hypothesis
+作業時間	さぎょうじかん		0	0	working hours
+作詞家	さくしか		0	0	lyric writer; lyricist; songwriter
+作詞者	さくししゃ		0	0	lyric writer; lyricist; songwriter
+作用点	さようてん		0	0	point of action (e.g. of a lever)
+税関申告書	ぜいかんしんこくしょ		0	0	customs declaration
+絶対君主制	ぜったいくんしゅせい		0	0	absolute monarchy
+絶対権力	ぜったいけんりょく		0	0	absolute authority or power (over someone or something)
+潜在能力	せんざいのうりょく		0	0	potential; latent faculties; potential capacities
+前衛美術	ぜんえいびじゅつ		0	0	avant-garde art
+前期試験	ぜんきしけん		0	0	midyear examinations
+前傾姿勢	ぜんけいしせい		0	0	forward-bent posture
+全国紙	ぜんこくし		0	0	national paper; paper with a national circulation
+捜査陣	そうさじん		0	0	criminal investigation squad (team)
+諜報員	ちょうほういん		0	0	intelligence operative; spy
+停止信号	ていししんごう		0	0	stop signal; stoplight
+停車時間	ていしゃじかん		0	0	stoppage time
+停泊地	ていはくち		0	0	anchorage (area); moorage; roadstead
+定年退職;停年退職	ていねんたいしょく		0	0	(compulsory) retirement (e.g. on reaching the age of 65); mandatory retirement; reaching retirement age
+補給線	ほきゅうせん		0	0	supply line
+補強証拠	ほきょうしょうこ		0	0	corroboration; supporting evidence
+補佐官	ほさかん		0	0	aide
+補助員	ほじょいん		0	0	assistant; helper
+補助線	ほじょせん		0	0	additional line
+補足説明	ほそくせつめい		0	0	supplementary explanation
+補助人	ほじょにん		0	0	limited guardian
+補助参加人	ほじょさんかにん		0	0	auxiliary intervenor (in a lawsuit)
+補助参加	ほじょさんか		0	0	auxiliary intervention (in a lawsuit)
+作中人物	さくちゅうじんぶつ		0	0	characters (in a novel, movie, etc.)
+税収入	ぜいしゅうにゅう		0	0	tax revenue; tax revenues
+惜しくも	おしくも		0	0	to one's regret; regrettably; to one's chagrin
+舌苔	ぜったい		0	0	fur (on one's tongue)
+前轍	ぜんてつ		0	0	wheel tracks left by vehicles that have passed before
+全高	ぜんこう		0	0	overall height; distance from the ground to the highest point of an object
+全問	ぜんもん		0	0	all the questions (in an exam, quiz, etc.)
+杜若;燕子花;燕子	かきつばた;カキツバタ		0	1	rabbitear iris (Iris laevigata)
+浜千鳥	はまちどり		0	0	plover on the beach; plovers near the shore
+浜木綿	はまゆう		0	0	crinum
+補集合	ほしゅうごう		0	0	complementary set; complement
+すすり泣き;啜り泣き;歔欷き	すすりなき		0	0	sobbing; sob; weeping
+応札	おうさつ		4	0	making a bid; tendering a bid
+譜	ふ		1	0	(sheet) music; (musical) note; (musical) score|genealogy; family tree|record of a game of go, shogi, chess, etc.
+全日本	ぜんにほん;ぜんにっぽん		0	0	all-Japan|all-Japan championships; (Japanese) national championships
+全休	ぜんきゅう		0	0	whole (period)|absence during a complete tournament
+ゼロクーポン債	ゼロクーポンさい		0	0	zero coupon loan
+ゼロ国債	ゼロこくさい		0	0	zero national debt
+ゼロサム社会	ゼロサムしゃかい		0	0	zero-sum society
+ゼロ位法	ゼロいほう		0	0	zero method
+０歳;０才;ゼロ歳;零歳;ゼロ才;零才	ゼロさい;れいさい=０歳,０才,零歳,零才		0	0	under 1 year old (of a baby); 0 years old
+応急処置	おうきゅうしょち		0	0	emergency measure; emergency procedures|first-aid treatment; stop-gap treatment; temporary repairs
+応用化学	おうようかがく		0	0	applied chemistry
+応用地質学	おうようちしつがく		0	0	applied geology
+応用力学	おうようりきがく		0	0	applied mechanics
+兜頭巾	かぶとずきん		0	0	helmet-shaped hood
+菜の花	なのはな		1	0	rape blossoms; rapeseed flowers
+善管	ぜんかん		0	0	good management; good manager
+くぐり抜ける;潜り抜ける	くぐりぬける	1	0	0	to go through; to pass through|to struggle through; to get through (difficulties, danger, etc.); to escape (through the cordon); to evade (the law)
+全銀システム	ぜんぎんシステム		0	0	interbank payments system
+	ゼロエミッション;ゼロ・エミッション		0	0	zero-emission
+作業要員	さぎょうよういん		0	0	work force
+税引き前収益	ぜいびきせんしゅうえき		0	0	pretax profit
+税引き前損失	ぜいびきせんそんしつ		0	0	pretax loss
+税金還付	ぜいきんかんぷ		0	0	tax refund
+税支払い免除	ぜいしはらいめんじょ		0	0	tax relief
+税制中立	ぜいせいちゅうりつ		0	0	revenue neutrality
+税制優遇措置	ぜいせいゆうぐうそち		0	0	tax break
+税務調査	ぜいむちょうさ		0	0	tax inquiry; tax enquiry; tax investigation
+絶対過半数	ぜったいかはんすう		0	0	absolute majority
+絶滅危惧種	ぜつめつきぐしゅ		0	0	endangered species
+潜望鏡深度	せんぼうきょうしんど		0	0	periscope depth
+前がん病変	ぜんがんびょうへん		0	0	precancerous lesion
+前線部隊	ぜんせんぶたい		0	0	frontline troops
+全二重通信	ぜんにじゅうつうしん		0	0	full duplex transmission; full duplex communication
+全面核戦争	ぜんめんかくせんそう		0	0	all-out nuclear war
+停戦ライン	ていせんライン		0	0	line of control
+停戦協定	ていせんきょうてい		0	0	cease-fire deal
+停戦合意	ていせんごうい		0	0	cease-fire agreement
+補完医学	ほかんいがく		0	0	complementary medicine
+補筆	ほひつ		0	0	retouch; correction; improvement
+卜骨	ぼっこつ		0	0	fortune-telling using animal bones
+賜与	しよ		0	0	giving a gift (to a subordinate)
+補助輪	ほじょりん		0	0	training wheels; stabilizers
+嗜む	たしなむ;たしむ	5	0	1	to have a taste for; to be fond of; to enjoy (in moderation); to have an interest in (e.g. a hobby)|to be modest; to be prudent; to watch (e.g. one's behaviour)
+惜しげもなく;惜し気もなく;惜しげも無く;惜し気も無く;惜気もなく	おしげもなく		0	0	freely; generously; liberally; ungrudgingly
+前月	ぜんげつ		0	0	last month; previous month
+前作	ぜんさく;まえさく		0	0	previous work; preceding work|first crop grown in a double-cropped field; preceding crop
+絶する	ぜっする	s	0	0	to be unspeakable; to be unimaginable
+前王	ぜんのう;ぜんおう		0	0	former king; late king
+	ゼッケン		0	0	cloth bib displaying a competitor's number; athlete's number
+絶滅種	ぜつめつしゅ		0	0	extinct species
+関	ぜき		0	0	honorific added to names of makuuchi and juryo division wrestlers
+税込価格	ぜいこみかかく		0	0	post-tax price; price including tax; tax-included price
+是非曲直	ぜひきょくちょく		0	0	rights and wrongs (of a case); relative merits (of a case)
+前途多難	ぜんとたなん		0	0	having many difficulties in store; grim prospects
+前途洋々;前途洋洋	ぜんとようよう		0	0	with a rosy future; offering promising prospects
+全面安	ぜんめんやす		0	0	across-the-board fall in prices
+応変能力	おうへんのうりょく		0	0	ability to take proper steps to meet the situation; ability to adapt oneself to (the requirement of) the moment
+瓜田李下	かでんりか		0	0	Be careful not to invite the least suspicion; Leave no room for scandal
+杜撰脱漏	ずさんだつろう		0	0	careless (slipshod) and with many omissions
+税金泥棒	ぜいきんどろぼう		0	0	tax parasite (e.g. public servant, politician, welfare recipient); tax thief
+是正措置	ぜせいそち		0	0	corrective action (measure); rectification
+舌禍事件	ぜっかじけん		0	0	trouble caused by a slip of the tongue
+絶対安静	ぜったいあんせい		0	0	complete bed rest; complete rest and quiet
+絶対服従	ぜったいふくじゅう		0	0	absolute obedience; complete submission
+絶滅寸前	ぜつめつすんぜん		0	0	Critically Endangered (conservation status); CE
+是非判断	ぜひはんだん		0	0	discrimination of right and wrong; distinguishing between right and wrong
+是非善悪	ぜひぜんあく		0	0	rights and wrongs; the relative merits (of a case); propriety
+善悪不二	ぜんあくふに		0	0	Good and evil are but two faces of the same coin
+善意銀行	ぜんいぎんこう		0	0	center for collecting charitable contributions (money, goods, and-or services) and distributing them to people in need
+善意通訳	ぜんいつうやく		0	0	goodwill guide; volunteer guide and interpreter for foreign residents and tourists
+全員一致	ぜんいんいっち		0	0	unanimity
+前衛芸術	ぜんえいげいじゅつ		0	0	avant-garde art
+全員無事	ぜんいんぶじ		0	0	Everyone is safe (all right)
+前官礼遇	ぜんかんれいぐう		0	0	(being granted) the privileges of one's former (official) post
+前後関係	ぜんごかんけい		0	0	context (of a passage)
+前虎後狼	ぜんここうろう		0	0	one calamity followed close on the heels of another; out of the frying pan into the fire; tiger in front, wolf in the back
+善後処置	ぜんごしょち		0	0	remedial measure; preventive measure; the best way to cope with (meet) the situation
+善後措置	ぜんごそち		0	0	remedial measure; preventive measure; the best way to cope with (meet) the situation
+善後対策	ぜんごたいさく		0	0	remedial measure; preventive measure; the best way to cope with (meet) the situation
+前後撞着	ぜんごどうちゃく		0	0	self-contradiction; self-inconsistency
+前後矛盾	ぜんごむじゅん		0	0	self-contradiction; self-inconsistency
+善哉善哉	ぜんざいぜんざい		0	0	Well done!; Great!; Bravo!
+前時代的	ぜんじだいてき		0	0	premodern; old-fashioned; outmoded; antiquated
+前人未発	ぜんじんみはつ		0	0	unprecedented; unheard-of; never propounded (discovered, invented) by anyone before
+善戦苦闘	ぜんせんくとう		0	0	putting up a good fight against some odds
+前兆現象	ぜんちょうげんしょう		0	0	precursor; premonitory phenomena; telltale signs; advance warnings
+前程万里	ぜんていばんり		0	0	a bright (rosy) future awaiting one; having the world before one
+前途多望	ぜんとたぼう		0	0	promising (rosy, bright) future; offering promising prospects
+前途有為	ぜんとゆうい		0	0	having a very promising future; offering promising prospects
+全面対決	ぜんめんたいけつ		0	0	all-out (frontal, total) confrontation
+全面撤退	ぜんめんてったい		0	0	total (full-scale) withdrawal; complete pullout (pullback)
+全面否定	ぜんめんひてい		0	0	total denial; complete denial; denying totally (flatly, outright)
+漸落市況	ぜんらくしきょう		0	0	sagging market
+全力投球	ぜんりょくとうきゅう		0	0	using all of one's strength (to); giving (it) everything one has got; going full-out|throwing a ball as hard as one can
+善隣外交	ぜんりんがいこう		0	0	good-neighbor diplomacy; a good-neighbor policy
+停頓状態	ていとんじょうたい		0	0	standstill; deadlock; stalemate; doldrums
+韜晦趣味	とうかいしゅみ		0	0	propensity to efface oneself; being prone to conceal one's talent
+譜代相伝	ふだいそうでん		0	0	hereditary succession
+嗜み	たしなみ		0	1	taste (in goods, etc.)|manners; etiquette|modesty; restraint; prudence|knowledge, experience (of the arts, etc.); accomplishments|taking care of one's personal appearance
+前転	ぜんてん		0	0	forward somersault; forward roll
+竜骨弁	りゅうこつべん		0	0	keel petal (type of flower)
+贅	ぜい		0	0	extravagance; luxury
+前職	ぜんしょく		0	0	last position; previous job|predecessor
+全国総合開発計画	ぜんこくそうごうかいはつけいかく		0	0	Comprehensive National Development Plan (1962-)
+全総	ぜんそう		0	0	Comprehensive National Development Plan (1962-)
+前帯状回	ぜんたいじょうかい		0	0	anterior cingulate gyrus
+前帯状回皮質	ぜんたいじょうかいひしつ		0	0	anterior cingulate cortex
+税制度	ぜいせいど		0	0	tax system
+鵜松明樺	うだいかんば;ウダイカンバ		0	1	monarch birch (Betula maximowicziana); Japanese birch
+瓜の木;瓜木	うりのき;ウリノキ		0	1	Alangium platanifolium var. trilobum
+	ゼーゼー;ゼイゼイ;ゼエゼエ;ぜーぜー;ぜいぜい;ぜえぜえ		0	0	gasping for breath; puffing and panting; wheezing
+全国高等学校野球選手権大会	ぜんこくこうとうがっこうやきゅうせんしゅけんたいかい		0	0	Japan's National High School Baseball Tournament (Koshien)
+	ゼムクリップ;ゼム・クリップ		0	0	paper clip; Gem clip
+	ゼラニウム		0	0	geranium (usu. a cultivated pelargonium)
+前置胎盤	ぜんちたいばん		0	0	placenta previa
+停車駅	ていしゃえき		0	0	stop (on a train's route)
+税	ぜい		0	0	tax
+前平衡過程	ぜんへいこうかてい		0	0	preequilibrium process
+補論	ほろん		0	0	addendum
+瓜の蔓に茄子はならぬ;瓜の蔓に茄子は生らぬ	うりのつるになすびはならぬ		0	0	like begets like; the apple doesn't fall far from the tree; eggplants don't grow on gourd vines
+瓜の蔓	うりのつる		0	0	gourd vine
+全英オープン	ぜんえいオープン		0	0	All-England Open|Wimbledon (tennis tournament)|The Open Championship (golf)
+全豪オープン	ぜんごうオープン		0	0	Australian Open (tennis)
+絶好調	ぜっこうちょう		3	0	in perfect form; going swimmingly
+作庭	さくてい		0	0	creating a garden; landscape gardening
+応和	おうわ		0	0	Ōwa era (961.2.16-964.7.10)
+応徳	おうとく		0	0	Ōtoku era (1084.2.7-1087.4.7)
+応保	おうほう		0	0	Ōhō era (1161.9.4-1163.3.29)
+応長	おうちょう		0	0	Ōchō era (1311.4.28-1312.3.20)
+応安	おうあん		0	0	Ōan era (of the Northern Court) (1368.2.18-1375.2.27)
+応永	おうえい		0	0	Ōei era (1394.7.5-1428.4.27)
+応仁	おうにん		0	0	Ōnin era (1467.3.5-1469.4.28)
+禅師	ぜんじ;ぜんし		0	0	monk; priest, particularly a high-ranking Zen monk honored by the imperial court
+作業員宿舎	さぎょういんしゅくしゃ		0	0	construction camp; bunkhouse; workers' living quarters
+潜水作業員	せんすいさぎょういん		0	0	diver
+竜舎;竜車	りゅうしゃ		0	0	ryūsha; spherical part of a pagoda finial between the hōju and suien
+兜率天	とそつてん		0	0	Tusita heaven; Tushita; one of the six heavens of the desire realm
+潜り	くぐり		0	1	side door; side gate; wicket gate
+作り目	つくりめ		0	0	cast-on stitch
+補作	ほさく		0	0	adding something to or altering a finished work of art; something added or altered in this manner
+すすり込む;啜り込む;啜りこむ	すすりこむ	5	0	0	to slurp noisily
+全財産	ぜんざいさん		0	0	everything one owns
+補助定理	ほじょていり		0	0	lemma
+補選	ほせん		0	0	bye-election; by-election
+瓜田に履を納れず	かでんにくつをいれず		0	0	avoid compromising situations
+全地球測位	ぜんちきゅうそくい		0	0	global positioning (system, satellite, etc.)
+作業量	さぎょうりょう		0	0	workload; quantity of work; work rate; units produced
+税抜き;税抜	ぜいぬき		0	0	tax excluded; excluding tax
+絶対運動	ぜったいうんどう		0	0	absolute (as opposed to relative) motion
+潜水艇	せんすいてい		0	0	submarine; submersible vessel
+潜く	かずく;かづく	5	0	0	to force something under the surface of the water
+作業着	さぎょうぎ		0	0	work clothes; fatigues
+前言往行	ぜんげんおうこう		0	0	words and deeds of the people of yore
+全方位	ぜんほうい		0	0	every direction
+是非無い;是非ない	ぜひない	i	0	0	unavoidable; inevitable
+是非も無い;是非もない	ぜひもない		0	0	unavoidable; inevitable
+是非に及ばず	ぜひにおよばず		0	0	unavoidable; inevitable; cannot be helped; of necessity
+前衛的	ぜんえいてき		0	0	avant-garde
+前巻	ぜんかん		0	0	previous volume
+桜の木;さくらの木;サクラの木	さくらのき=桜の木,さくらの木;サクラのき=サクラの木		0	0	cherry tree
+喘鳴	ぜんめい		0	0	stridor; wheezing; noisy breathing
+筮竹	ぜいちく		0	0	bamboo divination stick
+前立腺癌	ぜんりつせんがん		0	0	prostate cancer
+作業記憶	さぎょうきおく		0	0	working memory
+前車の轍を踏む	ぜんしゃのてつをふむ	5	0	0	to repeat the mistake of somebody; to make the same mistake as that of ...; to follow the rut of the preceding cart
+前轍を踏む	ぜんてつをふむ	5	0	0	to repeat the mistake of somebody; to make the same mistake as that of ...
+惜しがる	おしがる	5	0	0	to appear to regret something
+絶対安定多数	ぜったいあんていたすう		0	0	overwhelming majority (number of parliamentary seats required in order for the ruling coalition to chair all standing committees and pass bills without the support of other parties)
+捜査官	そうさかん		3	0	police investigator; investigator
+嗜眠性脳炎	しみんせいのうえん		0	0	encephalitis lethargica
+惜敗率	せきはいりつ		0	0	ratio of the margin of loss of an electoral candidate in a single-constituent district (used to break ties when determining the representative of a proportionally represented district)
+瓜坊	うりぼう		0	1	wild boar piglet
+絶対菜食主義者	ぜったいさいしょくしゅぎしゃ		0	0	vegan
+膳越し	ぜんごし		0	0	rudely reaching over one's serving tray to grab food behind it with one's chopsticks
+潜脱	せんだつ		0	0	circumvention of the law; evasion of the law (by using legal means to obtain a result normally only obtainable by illegal ones)
+全天候型	ぜんてんこうがた		0	0	all-weather; weather-proof
+	ゼネラル		0	0	general
+前頭骨	ぜんとうこつ		0	0	frontal bone (of the skull)
+舌骨	ぜっこつ		0	0	hyoid bone (of the skull)
+税関手続;税関手続き	ぜいかんてつづき		0	0	customs procedures (at the airport, etc.)
+前庭蝸牛神経	ぜんていかぎゅうしんけい		0	0	vestibulocochlear nerve
+前庭神経	ぜんていしんけい		0	0	vestibular nerve
+杜仲茶	とちゅうちゃ		0	0	Tochū tea (high in minerals and reputed to be beneficial for weight loss and in cases of high blood pressure)
+杜仲	とちゅう;トチュウ		0	1	hardy rubber tree (near-threatened species often used in Chinese medicine, Eucommia ulmoides)
+トチュウ科;杜仲科	トチュウか=トチュウ科;とちゅうか=杜仲科		0	0	Eucommiaceae (monotypic plant family containing only the hardy rubber tree)
+銭形海豹	ぜにがたあざらし;ゼニガタアザラシ		0	1	harbor seal (Phoca vitulina); harbour seal; common seal
+全称	ぜんしょう		0	0	(logical) universal
+菜	さい		0	0	side dish
+前庭球	ぜんていきゅう		0	0	vestibular bulb (aggregation of erectile tissue within the clitoris)
+応能原則	おうのうげんそく		0	0	ability-to-pay principle (of taxation)
+応益原則	おうえきげんそく		0	0	benefit principle (of taxation)
+	ゼロサムゲーム;ゼロサム・ゲーム		0	0	zero-sum game
+ゼロ和ゲーム	ゼロわゲーム		0	0	zero-sum game
+浜松	はままつ		3	0	Hamamatsu (city)
+瓜羽虫;瓜金花虫	うりはむし;ウリハムシ		0	1	cucurbit leaf beetle (Aulacophora femoralis)
+竜盤類	りゅうばんるい		0	0	Saurischia (order of dinosaurs with lizard-like pelvic structures)
+竜田揚げ;竜田揚;立田揚げ;立田揚	たつたあげ		0	0	dish of fish or meat flavoured with soy sauce, mirin, etc., coated with starch and then deep-fried
+菜切り包丁	なきりぼうちょう		0	0	nakiri knife; vegetable knife
+補助単位	ほじょたんい		0	0	supplementary SI unit (radian and steradian)
+Ζ;ζ	ゼータ		0	0	zeta
+潜海燕	もぐりうみつばめ;モグリウミツバメ		0	1	diving petrel (esp. the common diving petrel, Pelecanoides urinatrix)
+綿蛮;緜蛮	めんばん		0	0	chirping of a small bird
+銭	ぜに		0	0	round coin with a (square) hole in the center|coin made of non-precious materials|money
+惜しむらくは	おしむらくは		0	0	it is to be regretted that ...; it is a pity that ...; it is unfortunately that ...
+浜防風	はまぼうふう;ハマボウフウ		0	1	Glehnia littoralis (species of umbellifer used in Chinese medicine)
+補説	ほせつ		0	0	supplementary explanation; supplementary information
+漸次的	ぜんじてき		0	0	gradual; slow
+作り皮;革	つくりかわ;つくりがわ		0	0	leather; tanned animal hide|kanji "leather" radical (radical 177)
+全粒粉	ぜんりゅうふん		0	0	whole wheat flour
+全角カタカナ	ぜんかくカタカナ		0	0	full-width katakana
+全角カナ	ぜんかくカナ		0	0	full-width kana
+全角文字	ぜんかくもじ		0	0	full-width character; regular character in the JIS, Unicode, etc. standards
+全角数字	ぜんかくすうじ		0	0	full-width digit
+全角ローマ字	ぜんかくローマじ		0	0	full-width Roman character
+禅那	ぜんな		0	0	dhyana (profound meditation)
+桜海老;桜えび;桜エビ;桜蝦	さくらえび=桜海老,桜えび,桜蝦;さくらエビ=桜エビ;サクラエビ		0	0	sakura shrimp (Sergia lucens)
+全力を挙げる;全力を上げる	ぜんりょくをあげる	1	0	0	to use all one's strength (ability)
+卜伝流	ぼくでんりゅう		0	0	Shinto-ryu (school of kenjutsu)
+応身	おうじん		0	0	nirmanakaya (response body, form taken by a buddha according to the capabilities of those who are to be saved)
+全体論	ぜんたいろん		0	0	(philosophical) holism; wholism
+前成説	ぜんせいせつ		0	0	preformation (theory)
+杜鵑草;時鳥草;油点草	ほととぎす;ほととぎすそう;ホトトギス;ホトトギスソウ		0	1	toad lily (Tricyrtis hirta)
+全身性エリテマトーデス	ぜんしんせいエリテマトーデス		0	0	systemic lupus erythematosus; SLE
+前葉ホルモン	ぜんようホルモン		0	0	adenohypophyseal hormone
+前胸腺	ぜんきょうせん		0	0	prothoracic gland
+前胸腺ホルモン	ぜんきょうせんホルモン		0	0	prothoracic gland hormone
+漸悟	ぜんご		0	0	gradual enlightenment
+兜率;都卒	とそつ		0	0	Tusita (heaven, pure land)
+全体主義国家	ぜんたいしゅぎこっか		0	0	totalitarian state
+前癌状態	ぜんがんじょうたい		0	0	precancerous state; premalignant state
+	ゼブラ;ズィーブラ		0	0	zebra
+前世療法	ぜんせいりょうほう		0	0	past life therapy; past life regression
+是	ぜ		0	0	righteousness; justice; right
+孜々;孜孜	しし		0	0	assiduously; diligently
+孜々として;孜孜として	ししとして		0	0	assiduously; diligently
+孜々営々;孜孜営営	ししえいえい		0	0	assiduously; with unremitting zeal
+ゼファニヤ書;ゼパニヤ書	ゼファニヤしょ=ゼファニヤ書;ゼパニヤしょ=ゼパニヤ書		0	0	Zephaniah (book of the Bible)
+ゼカリヤ書	ゼカリヤしょ		0	0	Zechariah (book of the Bible)
+絶対年代	ぜったいねんだい		0	0	absolute age
+漸新世	ぜんしんせい		0	0	Oligocene epoch
+前頭筋	ぜんとうきん		0	0	frontalis muscle
+善悪の区別	ぜんあくのくべつ		0	0	distinction between right and wrong; distinction between good and bad
+竜駕;龍甕	りょうが;りゅうが		0	0	imperial carriage
+補償装置	ほしょうそうち		0	0	compensator; compensating device
+桜島大根	さくらじまだいこん		0	0	Sakurajima daikon (the largest variety of radish in the world)
+税金避難所	ぜいきんひなんじょ		0	0	tax haven
+全国水平社	ぜんこくすいへいしゃ		0	0	Burakumin rights organization formed in 1922
+全戦全敗	ぜんせんぜんぱい		0	0	failed at every attempt; defeated in every (match, battle, etc.)
+全北区	ぜんほっく;ぜんほくく		0	0	Holarctic (region)
+捜査網	そうさもう		0	0	(police) dragnet
+桜桃忌	おうとうき		0	0	anniversary that celebrates author Dazai Osamu's birthday, and incidentally, the day his body was found after he was involved in a double suicide
+絶対等級	ぜったいとうきゅう		0	0	absolute magnitude
+是非是非	ぜひぜひ		3	1	certainly; by all means
+作編曲	さくへんきょく		0	0	composition and arrangement
+作用反作用の法則	さようはんさようのほうそく		0	0	action-reaction law; Newton's third law of motion
+全か無かの法則	ぜんかむかのほうそく		0	0	all-or-none law
+絶対音楽	ぜったいおんがく		0	0	absolute music
+浜跳虫	はまとびむし;ハマトビムシ		0	1	beach flea (any amphipod of family Talitridae); sand flea; sand hopper
+前年比	ぜんねんひ		0	0	year on year; on the previous year
+全画面表示	ぜんがめんひょうじ		0	0	full screen display
+全画面	ぜんがめん		0	0	full screen
+前意識	ぜんいしき		0	0	preconscious (psychoanalysis)
+嗜癖	しへき		0	0	addiction
+前駆体	ぜんくたい		0	0	(biochemical) precursor
+税負担	ぜいふたん		0	0	tax burden
+善玉菌	ぜんだまきん		0	0	good germ; good bacteria
+全身写真	ぜんしんしゃしん		0	0	full-length photograph; whole body picture
+竜灯	りゅうとう		0	0	phosphorescent lights seen at sea at night; lights that can be seen on the altar of gods, intended as an offering
+応化	おうか		0	0	applied chemistry|adaptation
+応化	おうげ;おうけ		0	0	assumption of a suitable form (by a buddha or bodhisattva)
+前期中等教育	ぜんきちゅうとうきょういく		0	0	lower secondary education (e.g. middle school)
+遜色のない	そんしょくのない		0	0	standing comparison with; comparing favorably with; by no means inferior to; equal to
+応鐘	おうしょう		0	0	(in China) 12th note of the ancient chromatic scale (approx. C sharp)|tenth month of the lunar calendar
+全音音階	ぜんおんおんかい		0	0	whole-tone scale
+瓜実蠅;瓜実蝿	うりみばえ;ウリミバエ		0	1	melon fly (Bactrocera cucurbitae)
+桜鱒	さくらます;サクラマス		0	1	masu salmon (Oncorhynchus masou)
+潜在変数	せんざいへんすう		0	0	latent variable (e.g. in statistics)
+全真教	ぜんしんきょう		0	0	Quanzhen (school of Taoism)
+觜	し		0	0	Chinese "Turtle Beak" constellation (one of the 28 mansions)
+觜宿;とろき星	とろきぼし		0	0	Chinese "Turtle Beak" constellation (one of the 28 mansions)
+浜菅	はますげ;ハマスゲ		0	1	nut grass (Cyperus rotundus)
+作家の卵	さっかのたまご		0	0	aspiring writer
+前層	ぜんそう		0	0	presheaf; anterior layer
+零因子	ぜろいんし;れいいんし		0	0	zero divisor; null factor; nil factor
+税関検査	ぜいかんけんさ		0	0	customs inspection
+前漢	ぜんかん		0	0	Former Han dynasty (China, 206 BCE-9 CE); Western Han dynasty
+浜の真砂は尽きるとも世に盗人の種は尽きまじ	はまのまさごはつきるともよにぬすびとのたねはつきまじ		0	0	the sand on the beach may disappear, but the makings of thieves never shall
+前妻	ぜんさい		0	0	ex-wife; former wife; previous wife
+竜笛;龍笛	りゅうてき;りょうてき		0	0	dragon flute; medium-pitched bark-covered bamboo transverse flute with seven holes, used in gagaku
+竜血樹	りゅうけつじゅ;リュウケツジュ		0	1	dragon tree (Dracaena draco)
+梅桃;山桜桃;英桃;桜桃	ゆすらうめ;ゆすら;ユスラウメ		0	1	Nanking cherry (Prunus tomentosa); downy cherry
+桜桃	おうとう		0	0	cherry (tree; esp. sweet cherry or Nanking cherry)
+浜昼顔	はまひるがお;ハマヒルガオ		0	1	seashore false bindweed (Calystegia soldanella)
+補助椅子;補助いす	ほじょいす		0	0	auxiliary seat; booster seat; baby seat
+全粒	ぜんりゅう		0	0	whole grain
+作り;造り	づくり		0	0	making; forming; cultivating; growing|form; appearance
+全村	ぜんそん		0	0	the whole village|all the villages (in an area)
+補足情報	ほそくじょうほう		0	0	supplementary information
+善根宿	ぜんこんやど		0	0	free lodging (for pilgrims, etc.)
+絶対領域	ぜったいりょういき		0	0	exposed skin between top of knee-high socks and hemline of skirt
+善逝	ぜんぜい		0	0	Sugata (the well-gone; epithet of Buddha)
+応供	おうぐ		0	0	arhat (meritorious person, esp. an epithet of Buddha)
+補助形容詞	ほじょけいようし		0	0	subsidiary adjective (in Japanese); auxiliary adjective
+作出	さくしゅつ		0	0	new creation; new invention; new production; new breed
+補充書	ほじゅうしょ		0	0	brief (legal, patent, etc.)
+前提技術	ぜんていぎじゅつ		0	0	underlying technology; technical premise; precursor technology
+前出	ぜんしゅつ		0	0	aforementioned; above-mentioned; given above; previous
+	ゼットハチマル		0	0	Z80
+	ゼットブイポート		0	0	ZV PORT
+	ゼットモデム		0	0	ZMODEM
+ゼロアドレス命令	ゼロアドレスめいれい		0	0	zero address instruction
+	ゼロサプレス;ゼロ・サプレス		0	0	zero suppression
+ゼロサプレス機能	ゼロサプレスきのう		0	0	zero suppression function
+ゼロ以外	ゼロいがい		0	0	non-zero
+ゼロ行列	ゼロぎょうれつ		0	0	zero matrix; null matrix
+ゼロ充てん	ゼロあてん		0	0	zerofill
+ゼロ番目	ゼロばんめ		0	0	zero argument
+ゼロ復帰記録	ゼロふっききろく		0	0	return-to-zero recording; RZ
+ゼロ抑制	ゼロよくせい		0	0	zero suppression
+ゼロ抑制機能	ゼロよくせいきのう		0	0	zero suppression function
+応答メッセージ	おうとうメッセージ		0	0	greeting
+応答確認	おうとうかくにん		0	0	response confirmation
+応答時間	おうとうじかん		0	0	response time
+応答時間ウインドウ	おうとうじかんウインドウ		0	0	response time window; response window
+応答側	おうとうがわ		0	0	responder
+応用ＢＯＳ	おうようビーオーエス		0	0	application BOS
+応用アソシエーション	おうようアソシエーション		0	0	application-association; association
+応用コンテキスト	おうようコンテキスト		0	0	application context
+応用ソフトウェア	おうようソフトウェア		0	0	application software
+応用ソフトウェアプログラム	おうようソフトウェアプログラム		0	0	application software program
+応用データ	おうようデータ		0	0	application data
+応用パッケージ	おうようパッケージ		0	0	application package
+応用プログラム	おうようプログラム		0	0	application program; application software
+応用プロセス	おうようプロセス		0	0	application-process
+応用管理	おうようかんり		0	0	application-management
+応用管理応用エンティティ	おうようかんりおうようエンティティ		0	0	application-management-application-entity
+応用規則	おうようきそく		0	0	application convention
+応用技術	おうようぎじゅつ		0	0	practical technology
+応用研究	おうようけんきゅう		0	0	practical research; applied research
+応用特有情報	おうようとくゆうじょうほう		0	0	application-specific information
+作業環境	さぎょうかんきょう		3	0	work environment
+作業ディレクトリ	さぎょうディレクトリ		0	0	working directory
+作業域	さぎょういき		0	0	work(ing) space; work(ing) area
+作業場所節	さぎょうばしょせつ		0	0	working-storage section (COBOL)
+作業負荷	さぎょうふか		0	0	workload
+作図装置	さくずそうち		0	0	plotter
+作図装置増分量	さくずそうちぞうぶんりょう		0	0	plotter step size
+作成システム	さくせいシステム		0	0	originating system
+作成者語	さくせいしゃご		0	0	implementor-name
+作成中	さくせいちゅう		0	0	under construction; in preparation
+作成日時	さくせいにちじ		0	0	creation-time
+作動電圧表示器	さどうでんあつひょうじき		0	0	operating voltage indicator
+作用対象	さようたいしょう		0	0	operand
+絶縁増幅器	ぜつえんぞうふくき		0	0	isolated amplifier
+絶対トラックアドレス	ぜったいトラックアドレス		0	0	absolute track address
+絶対パス名	ぜったいパスめい		0	0	absolute pathname
+絶対ベクトル	ぜったいベクトル		0	0	absolute vector
+絶対座標	ぜったいざひょう		0	0	absolute coordinate; absolute address
+絶対座標指令	ぜったいざひょうしれい		0	0	absolute command; absolute instruction
+絶対座標命令	ぜったいざひょうめいれい		0	0	absolute command; absolute instruction
+絶対番地	ぜったいばんち		0	0	absolute address
+潜在受信者	せんざいじゅしんしゃ		0	0	potential recipient
+前景画像	ぜんけいがぞう		0	0	foreground image; dynamic image
+前進回復	ぜんしんかいふく		0	0	forward recovery
+前置プロセッサ	ぜんちプロセッサ		0	0	front end processor
+前置表記法	ぜんちひょうきほう		0	0	prefix notation; Polish notation; parenthesis-free notation; Lukasiewicz notation
+前方境界面	ぜんぽうきょうかいめん		0	0	front plane
+前方参照	ぜんぽうさんしょう		0	0	forward reference
+前方推論	ぜんぽうすいろん		0	0	forward reasoning (AI)
+前方端	ぜんぽうたん		0	0	leading edge
+全けた上げ	ぜんけたあげ		0	0	complete carry
+全加算器	ぜんかさんき		0	0	full adder
+全稼働時間	ぜんかどうじかん		0	0	busy period
+全桁上げ	ぜんけたあげ		0	0	complete carry
+全減算器	ぜんげんさんき		0	0	full subtracter
+全国書誌	ぜんこくしょし		0	0	national bibliography
+全社規模	ぜんしゃきぼ		0	0	corporate-wide
+全集合	ぜんしゅうごう		0	0	universal set
+全消去機能	ぜんしょうきょきのう		0	0	clear all function
+全体語	ぜんたいご		0	0	collective term
+全体配列	ぜんたいはいれつ		0	0	whole array
+全二重伝送	ぜんにじゅうでんそう		0	0	duplex transmission
+全文検索	ぜんぶんけんさく		0	0	full-text search
+全米科学財団	ぜんべいかがくざいだん		0	0	National Science Foundation (USA); NSF
+全米情報インフラストラクチャ	ぜんべいじょうほうインフラストラクチャ		0	0	National Information Infrastructure; NII
+停止シグナル	ていしシグナル		0	0	quit signal
+補完規則	ほかんきそく		0	0	ELSE-rule
+補助グループＩＤ	ほじょグループアイディー		0	0	supplementary group ID
+補助コンソール	ほじょコンソール		0	0	auxiliary console
+補助デスクリプタ	ほじょデスクリプタ		0	0	auxiliary descriptor
+補助バッテリ	ほじょバッテリ		0	0	auxiliary battery
+補助記憶	ほじょきおく		0	0	external storage; auxiliary storage
+補助装置	ほじょそうち		0	0	auxiliary device; auxiliary equipment
+補助入力装置	ほじょにゅうりょくそうち		0	0	auxiliary input device
+補数の底	ほすうのそこ		0	0	complement base
+補数演算	ほすうえんざん		0	0	complementary operation
+補数演算子	ほすうえんざんし		0	0	complement operator
+補数回路	ほすうかいろ		0	0	complementer
+補数器	ほすうき		0	0	complementer
+補足編	ほそくへん		0	0	auxiliary part
+	ゼタ		0	0	zetta-; 10^21
+	ゼプト		0	0	zepto-; 10^-21
+癜風	でんぷう		0	0	chromophytosis; tinea versicolor
+全国安全週間	ぜんこくあんぜんしゅうかん		0	0	National Safety Week
+前近代的	ぜんきんだいてき		0	0	premodern; feudalistic
+絶対静止	ぜったいせいし		0	0	absolute rest
+杜松	ねず;ネズ		0	1	temple juniper (Juniperus rigida); needle juniper
+ウの目タカの目;鵜の目鷹の目	ウのめタカのめ=ウの目タカの目;うのめたかのめ=鵜の目鷹の目		0	0	eyes of a predator; keen eyes; eyes of a cormorant, eyes of a hawk
+前段階	ぜんだんかい		0	0	preliminary step; first step
+浜萱草	はまかんぞう;ハマカンゾウ		0	1	daylily
+全面高	ぜんめんだか		0	0	general rise in stock prices
+前車の覆るは後車の戒め	ぜんしゃのくつがえるはこうしゃのいましめ		0	0	learn wisdom from the follies of others; learn from others' mistakes; the toppling over of the cart in front serves as a warning for the cart behind
+竜虎相搏つ	りゅうこあいうつ		0	0	a fight between equally great opponents
+	ゼロコスト;ゼロ・コスト		0	0	zero cost
+全反射プリズム	ぜんはんしゃプリズム		0	0	total reflection prism
+応募作品	おうぼさくひん		0	0	work sent to a competition; competition entry
+前掲書	ぜんけいしょ		0	0	(in the work) cited; aforementioned work; op. cit. (opere citato, opus citatum)
+釜揚げうどん;釜揚げ饂飩	かまあげうどん		0	0	straight-from-the-pot udon; udon noodles pulled straight from the pot and served in the hot water used for boiling (traditionally without being soaked in cold water), eaten by dipping in sauce
+補助用言	ほじょようげん		0	0	auxiliary inflecting word; in Japanese, auxiliary verbs and adjectives
+全身火だるま	ぜんしんひだるま		0	0	body set on fire from head to foot (like a daruma doll being ritually incinerated)
+潜熱蓄熱	せんねつちくねつ		0	0	latent heat storage
+全身性	ぜんしんせい		0	0	systemic
+絶技	ぜつぎ		0	0	special move (e.g. in martial arts)
+前庭窓	ぜんていそう		0	0	vestibular window; oval window; fenestra ovalis
+前庭器官	ぜんていきかん		0	0	vestibular system; vestibular organs
+蠕虫	ぜんちゅう		0	0	worm; helminth
+補欠分子族	ほけつぶんしぞく		0	0	prosthetic group
+菜飯	なめし		0	0	rice boiled with greens
+杜鵑花	とけんか		0	0	satsuki azalea (Rhododendron indicum)
+応答長	おうとうちょう		0	0	impulse response length
+前胸背板	ぜんきょうはいばん		0	0	pronotum
+前転跳び	ぜんてんとび		0	0	forward handspring (gymnastics)
+ゼノンの逆説	ゼノンのぎゃくせつ		0	0	Zeno's paradoxes
+補酵素	ほこうそ		0	0	coenzyme
+補酵素Ｑ	ほこうそキュー		0	0	coenzyme Q
+補因子	ほいんし		0	0	cofactor (biochemistry)
+前口動物	ぜんこうどうぶつ		0	0	protostome
+補酵素Ａ	ほこうそエー		0	0	coenzyme A
+作業療法士	さぎょうりょうほうし		0	0	occupational therapist
+作用素	さようそ		0	0	operator
+応用倫理学	おうようりんりがく		0	0	applied ethics
+作業者	さぎょうしゃ		0	0	operator; worker; maker
+竜脚類	りゅうきゃくるい		0	0	sauropods
+竜船	りゅうせん		0	0	dragon boat
+瑜伽	ゆが		0	0	yoga
+アカザ科;藜科	アカザか=アカザ科;あかざか=藜科		0	0	Chenopodiaceae; plant family (now included within family Amaranthaceae)
+前駆陣痛	ぜんくじんつう		0	0	Braxton-Hicks contractions; practice contractions; false labor pains
+前項に規定する	ぜんこうにきていする	s	0	0	prescribed in the preceding paragraph
+作り茸	つくりたけ;ツクリタケ		0	1	common mushroom (Agaricus bisporus)
+絶待	ぜつだい;ぜったい		0	0	absoluteness; incomparability; supremacy
+	ゼラチンペーパー;ゼラチン・ペーパー		0	0	gelatin paper
+	ゼネラルマーチャンダイズストア;ゼネラル・マーチャンダイズ・ストア		0	0	general merchandise store
+	ゼスチュア		0	0	gesture
+	ゼスイット		0	0	Jesuit
+ゼーマン効果	ゼーマンこうか		0	0	Zeeman effect
+	ゼネラルスタッフ;ゼネラル・スタッフ		0	0	general staff
+	ゼネラルストライキ;ゼネラル・ストライキ		0	0	general strike
+	ゼネラルユニオン;ゼネラル・ユニオン		0	0	general union
+	ゼネラリスト		0	0	generalist
+	ゼネレーション		0	0	generation
+	ゼノタイム		0	0	xenotime
+	ゼログラフィー		0	0	xerography
+	ゼブ		0	0	zebu
+	ゼブー		0	0	zebu
+	ゼオライト		0	0	zeolite
+	ゼファー		0	0	zephyr
+	ゼロゲーム;ゼロ・ゲーム		0	0	losing without scoring a point; being skunked
+	ゼロベース		0	0	zero-base
+	ゼロサム		0	0	zero-sum
+捜査員	そうさいん		0	0	investigator (usu. of criminal cases)
+全面積	ぜんめんせき		0	0	total size (of land); square measure
+	ゼリービーンズ;ジェリービーンズ;ゼリー・ビーンズ;ジェリー・ビーンズ		0	0	jelly beans; jellybeans; jelly bean; jellybean
+竜宮の使い	りゅうぐうのつかい;リュウグウノツカイ		0	1	king of herrings (Regalecus glesne); oarfish; ribbonfish
+釜場	かまば		0	0	boiler room
+作用因	さよういん		0	0	efficient cause
+翻って;飜って	ひるがえって		0	0	conversely; from another angle
+補助的	ほじょてき		0	0	ancillary; auxiliary
+補助元帳	ほじょもとちょう		0	0	subsidiary ledger
+補助機関	ほじょきかん		0	0	auxiliary engine
+補欠選手	ほけつせんしゅ		0	0	spare player; substitute; sub; benchwarmer
+寒葵;杜衡	かんあおい;とこう=杜衡;カンアオイ		0	1	Asarum nipponicum (species of wild ginger)
+補佐人;輔佐人	ほさにん		0	0	assistant; aide; curator
+ゼーゼー言う;ゼイゼイ言う;ゼエゼエ言う;ぜーぜー言う;ぜいぜい言う;ぜえぜえ言う	ゼーゼーいう=ゼーゼー言う;ゼイゼイいう=ゼイゼイ言う;ゼエゼエいう=ゼエゼエ言う;ぜーぜーいう=ぜーぜー言う;ぜいぜいいう=ぜいぜい言う;ぜえぜえいう=ぜえぜえ言う	5	0	0	to wheeze; to breathe with difficulty; to gasp
+作画崩壊	さくがほうかい		0	0	inconsistently, horribly drawn animated film or cartoon; animated cartoon episode of lower picture quality than other episodes in the same series
+桜咲く;サクラ咲く	さくらさく=桜咲く;サクラさく=サクラ咲く	5	0	0	to pass an exam
+桜散る;サクラ散る	さくらちる=桜散る;サクラちる=サクラ散る;サクラチル	5	0	0	to fail an exam|to fall (of cherry blossom petals)
+補法	ほほう		0	0	revitalizing treatment that stimulates the organs or the meridians (in Chinese medicine)
+補薬	ほやく		0	0	adjuvant|revitalizing stimulant (in Chinese medicine)
+	ゼロメートル;ゼロ・メートル		0	0	sea level
+藜海老	あかざえび;アカザエビ		0	1	Japanese lobster (Metanephrops japonicus)
+作用角	さよかく		0	0	working angle; angle of action|(camshaft) duration
+前程	ぜんてい		0	0	the journey before one; distance one has to travel
+応用編	おうようへん		0	0	set of problems (e.g. in a textbook) in which previously learned skills are applied to real world situations; practical assessment
+応用言語学	おうようげんごがく		0	0	applied linguistics
+前房	ぜんぼう		0	0	anterior chamber (of the eyes)
+全期	ぜんき		0	0	whole term; entire period
+停留場	ていりゅうじょう		0	0	stop (bus, streetcar, etc.)
+０９０金融	ゼロキューゼロきんゆう		0	0	"090" financing; loan sharks operating from a cellphone (i.e. without a fixed phone number)
+補する	ほする	s	0	0	to appoint; to assign; to designate
+舌耕	ぜっこう		0	0	spoken word performance; oral arts
+応用科学大学	おうようかがくだいがく		0	0	university of applied science (e.g. the Dutch "Hogeschool" and the German "Fachhochschule" institutes of higher education)
+前罪	ぜんざい		0	0	previous conviction
+浜靫	はまうつぼ;ハホウツボ		0	0	broomrape (Orobanche coerulescens)
+善悪二元論	ぜんあくにげんろん		0	0	good and evil dualism; Manicheanism
+善神	ぜんしん		0	0	good God; good deities|true teachings of Buddha
+ゼブラソマ属	ゼブラソマぞく		0	0	Zebrasoma (genus of 7 species of marine tang in the family Acanthuridae with pointed snouts and forward facing spines at the base of the tail)
+税理士試験	ぜいりししけん		0	0	certified tax accountant exam (examination); tax accountant exam (examination)
+前期比	ぜんきひ		0	0	compared to previous period; quarter-to-quarter basis; from the previous quarter
+銭勘定	ぜにかんじょう		0	0	counting the revenues and expenditures; counting the gains and losses
+喘音;ぜん音	ぜんおん		0	0	stridor|stridulous
+潜り門;潜門	くぐりもん		0	0	small gate
+補償光学	ほしょうこうがく		0	0	adaptive optics (esp. in a telescope)
+応竜;応龍	おうりゅう		0	0	Yinglong; dragon and rain deity in Chinese mythology
+菜単;菜單	さいたん		0	0	menu (at a Chinese restaurant)
+禅宗様	ぜんしゅうよう		0	0	traditional Zen-style architecture
+禅室	ぜんしつ		0	0	room for zazen meditation; room for Buddhist practices|Zen monk's quarters|head priest (of a Zen temple)
+嗜虐	しぎゃく		0	0	sadism
+補助記号	ほじょきごう		0	0	supplementary symbol (number, punctuation, etc.)
+税源移譲	ぜいげんいじょう		0	0	transfer of tax revenue sources (e.g. to local governments)
+補助符号	ほじょふごう		0	0	supplementary symbol (number, punctuation, etc.)
+是生滅法	ぜしょうめっぽう		0	0	the law of arising and ceasing; the law of creation and destruction
+諜者	ちょうじゃ;ちょうしゃ		0	0	spy
+単于	ぜんう		0	0	Chanyu; supreme leader of the Xiongnu people
+単于都護府	ぜんうとごふ		0	0	Protectorate General of the Central Asian Nomadic Lands; Chinese office established in Inner Mongolia in 650 CE
+諜す	ちょうす	5	0	0	to spy on
+銭遣い	ぜにづかい		0	0	(way of) spending money
+補充法	ほじゅうほう		0	0	suppletion|suppletive
+潜水艦発射弾道ミサイル	せんすいかんはっしゃだんどうミサイル		0	0	submarine-launched ballistic missile; SLBM
+浜芹	はまぜり;ハマゼリ		0	1	Cnidium japonicum (species of umbellifer)
+全額出資	ぜんがくしゅっし		0	0	wholly owned (e.g. subsidiary); fully owned
+譜本	ふほん		0	0	book of traditional Japanese music
+前室	ぜんしつ		0	0	front room; front parlor; lobby; anticum|anterior ventricle
+染衣	ぜんえ		0	0	black dyed garment; black dyed kimono
+釜風呂;竈風呂	かまぶろ		0	0	steam bath (often using brine)
+絶好機	ぜっこうき		0	0	golden opportunity
+応天門	おうてんもん;おうでんもん		0	0	main southern gate of the Heian Palace's reception compound
+応天門の変	おうてんもんのへん		0	0	Ōtenmon conspiracy (political incident in 866CE centered around the destruction by fire of the main gate of the imperial palace)
+宣旨	せんじ;ぜじ		0	0	written imperial order (late Heian period)
+Ｚ;ｚ	ゼット;ゼッド		0	0	Z; z
+作物所;造物所	つくもどころ		0	0	palace workshop responsible for making furnishings, etc. (Heian period)
+補訂版	ほていばん		0	0	expanded edition (of a dictionary)
+竜天栄螺	りゅうてんさざえ;リュウテンサザエ		0	1	tapestry turban (species of turban shell, Turbo petholatus)
+桜月	さくらづき		0	0	third lunar month
+禅院	ぜんいん		0	0	Zen temple
+作務	さむ		0	0	work in a Zen temple (e.g. cleaning, working in the fields)
+前方一致	ぜんぽういっち		0	0	left-hand match; begins-with match; matching a sub-string with the beginning of a field
+前仏	ぜんぶつ		0	0	Buddha prior to Gautama|Gautama Buddha; Shakyamuni
+禅浄	ぜんじょう		0	0	Zen Buddhism and Pure Land Buddhism
+応	おう		0	0	agreement; affirmative|aye; yes; OK; okay
+全割	ぜんかつ		0	0	holoblastic cleavage
+前臼歯	ぜんきゅうし		0	0	premolar
+浜手	はまて		0	0	place near the beach; place near the shore
+絶対的観念論	ぜったいてきかんねんろん		0	0	absolute idealism
+脆化	ぜいか		0	0	embrittlement
+応力腐食割れ	おうりょくふしょくわれ		0	0	stress corrosion cracking
+禅知;禅智	ぜんち		0	0	wisdom obtained from meditation|wisdom and meditation
+浜雲雀	はまひばり;ハマヒバリ		0	1	shore lark (Eremophila alpestris); horned lark
+菜種菜	なたねな;ナタネナ		0	1	rape (seed oil plant, Brassica campestris)
+潜在精巣	せんざいせいそう		0	0	cryptorchidism; undescended testis; retained testis
+前年同期	ぜんねんどうき		0	0	year-before period; corresponding period of previous year; same period a year ago
+前年同月	ぜんねんどうげつ		0	0	same period of last year; the same month a year ago; year-ago month
+零半	ゼロはん;ゼロハン		0	1	50cc motorbike
+善狐	ぜんこ		0	0	benevolent fox (in mythology)
+前後工程	ぜんごこうてい		0	0	to and fro process; back and forth process; cooperative process; collaborative process
+瓜実条虫	うりざねじょうちゅう;ウリザネジョウチュウ		0	1	dog tapeworm (Dipylidium caninum); cucumber tapeworm; double-pore tapeworm
+桜鍋	さくらなべ		0	0	horse-meat hotpot
+全地球	ぜんちきゅう		0	0	whole earth|global
+全地球測位システム	ぜんちきゅうそくいシステム		0	0	global positioning system; GPS
+ゼロ成長	ゼロせいちょう		0	0	zero growth; zero economic growth; no-growth economy
+作話	さくわ		0	0	confabulation; fabrication
+	ゼフィルス		0	0	hairstreak (any gossamer-winged butterfly of tribe Theclini)
+前廊	ぜんろう		0	0	porch; portico; colonnaded entranceway; ante-hall
+零空間;ゼロ空間	ぜろくうかん=零空間;れいくうかん=零空間;ゼロくうかん=ゼロ空間		0	0	null space
+ゼプト秒	ゼプトびょう		0	0	zeptosecond
+全科開業医	ぜんかかいぎょうい		0	0	general practitioner; GP
+浜鯛	はまだい;ハマダイ		0	1	queen snapper (Etelis coruscans); ruby snapper; flame snapper
+兜魚;冑魚	かぶとうお;カブトウオ		0	1	large-headed midnight fish (Poromitra crassiceps)|armored fish; armoured fish
+桜鯛	さくらだい;サクラダイ		0	1	cherry anthias (Sacura margaritacea)
+銭鱮	ぜにたなご;ゼニタナゴ		0	1	Acheilognathus typus (species of bitterling-like cyprinid)
+	ゼゼラ		0	0	Biwia zezera (species of cyprinid)
+	ゼブラフィッシュ		0	0	zebrafish (Danio rerio)
+作業監督者	さぎょうかんとくしゃ		0	0	operation supervisor
+全部床義歯	ぜんぶしょうぎし		0	0	complete denture
+捜索願;捜索願い	そうさくねがい		0	0	request for a police search; application to the police to search for a missing person
+絶対悪	ぜったいあく		0	0	absolute evil
+全国遊説	ぜんこくゆうぜい		0	0	nationwide election campaign
+絶縁抵抗計	ぜつえんていこうけい		0	0	insulation resistance tester
+作詞作曲	さくしさっきょく		0	0	songwriting (words and music)
+全州	ぜんしゅう		0	0	statewide; all-state
+作戦会議	さくせんかいぎ		0	0	strategy meeting; council of war
+潜入者	せんにゅうしゃ		0	0	intruder; infiltrator
+作戦開始日	さくせんかいしび		0	0	start day for military operation; departure day; D-Day
+癜	なまず		0	0	tinea versicolor
+絶飲食	ぜついんしょく		0	0	fasting
+前嚢	ぜんのう		0	0	anterior capsule (ophthalmology)
+禅法	ぜんぽう;ぜんぼう		0	0	method of Buddhist study and practice that is based in meditative concentration; meditative methods used in Zen Buddhism
+前医	ぜんい		0	0	one's previous doctor
+作り器;作り機	つくりき		0	0	-maker (e.g. ice-maker)
+応援者	おうえんしゃ		0	0	supporter; cheerer (e.g. from the sidelines at a sporting event); rooter
+作動中	さどうちゅう		0	0	in operation (of a machine, especially security cameras); in use; in action
+勢	ぜい		0	0	group engaged in some activity (players, companies, forces, etc.)
+蠕虫病	ぜんちゅうびょう		0	0	helminthiasis
+作業中	さぎょうちゅう		0	0	work-in-progress; working state
+全段階	ぜんだんかい		0	0	all stages; every level; entire sequence
+税収増	ぜいしゅうぞう		0	0	increased tax revenue; tax increases
+税金滞納	ぜいきんたいのう		0	0	tax arrears; failure to pay tax
+選する	せんする;ぜんする	s	0	0	to choose; to take; to select; to pick out
+撰する	せんする;ぜんする	s	0	0	to write (prose, etc.)|to compile (an anthology)
+ゼロ回答	ゼロかいとう		0	0	nil return; nothing offered (e.g. in wage negotiations)
+全体計画	ぜんたいけいかく		0	0	master plan; overall plan
+前月比	ぜんげつひ		0	0	month-to-month basis; month-over-month
+停止期間	ていしきかん		0	0	downtime
+税収不足	ぜいしゅうふそく		0	0	tax revenue shortfall
+捜査主任	そうさしゅにん		0	0	chief investigator; head of the investigation; lead investigator
+捜査令状	そうされいじょう		0	0	search warrant
+捜査線	そうさせん		0	0	criminal investigation
+全国各地	ぜんこくかくち		0	0	every region of the country; all corners of the country; nationwide
+止まる;留まる;停まる;駐まる	とどまる	5	5	1	to remain; to abide; to stay (in the one place)|to be limited to; to be confined to; to only account for
+嗜糞症	しふんしょう		0	0	coprophilia
+禅語	ぜんご		0	0	Zen terminology; Zen words
+前面に出す	ぜんめんにだす	5	0	0	to highlight something; to bring something to the forefront
+桜襲;桜襲ね;桜重;桜重ね	さくらがさね		0	0	combination of layered colours, esp. for kimono (usu. white and light indigo)
+応札倍率	おうさつばいりつ		0	0	bid-to-cover ratio
+絶滅危機	ぜつめつきき		0	0	endangerment (of a species)
+絶滅危惧	ぜつめつきぐ		0	0	threatened (species); endangered
+絶滅危険種	ぜつめつきけんしゅ		0	0	endangered species
+竜宮城;龍宮城	りゅうぐうじょう		0	0	Palace of the Dragon King; palace from the story of Urashima Taro (said to be located at the bottom of the sea)
+補間法	ほかんほう		0	0	interpolation
+補外法	ほがいほう		0	0	extrapolation
+補足的	ほそくてき		0	0	complementary; supplementary
+補助者	ほじょしゃ		0	0	assistant
+補体	ほたい		0	0	complement (blood proteins)
+全摘出	ぜんてきしゅつ		0	0	total removal of an organ or tissue
+作り込み;造り込み	つくりこみ		0	0	manufacturing; craftsmanship; build|molding a sword blade
+全米一	ぜんべいいち		0	0	number one in all of America; best in all of America
+前鰓類	ぜんさいるい		0	0	prosobranchs
+前壁	ぜんぺき		0	0	anterior wall; front wall
+全作	ぜんさく		0	0	whole work; all of the works
+全作品	ぜんさくひん		0	0	oeuvre; complete works
+舌炎	ぜつえん		0	0	glossitis
+舌圧子	ぜつあつし		0	0	tongue depressor
+舌咽神経	ぜついんしんけい		0	0	glossopharyngeal nerve
+舌下神経	ぜっかしんけい		0	0	hypoglossal nerve
+舌下錠	ぜっかじょう		0	0	sublingual tablet
+舌下	ぜっか		0	0	sublingual; under the tongue
+前処理	ぜんしょり		0	0	preprocessing; pretreatment
+膳立て	ぜんだて		0	0	setting the table; laying the table|setting up; getting one's ducks in a row; running interference; setting the stage
+浜辺葡萄;浜辺ぶどう	はまべぶどう;ハマベブドウ		0	1	sea grape (Coccoloba uvifera); baygrape
+浜撫子	はまなでしこ;ハマナデシコ		0	1	Dianthus japonicus (species of pink)
+全快祝い;全快祝	ぜんかいいわい		0	0	celebration of complete recovery from illness
+なたね粕;菜種粕	なたねかす		0	0	rapeseed meal; rapeseed lees
+全粉乳	ぜんふんにゅう		0	0	whole milk powder
+全宇宙	ぜんうちゅう		0	0	whole universe; total universe; all of creation
+絶縁フィルム	ぜつえんフィルム		0	0	insulator film; insulator tape; electrical film
+作陶	さくとう		0	0	porcelain making; ceramics making; pottery making
+補	ほ		0	0	assistant ...; probationary ...
+全卵	ぜんらん		0	0	whole egg; egg white and egg yolk
+捜査課	そうさか		0	0	criminal investigation department; CID; criminal investigation section
+	ゼブロイド		0	0	zebroid; zebra hybrid
+潜降	せんこう		0	0	diving
+全獣類	ぜんじゅうるい		0	0	holotherians; members of a problematic clade containing Kuehneotherium and all living therians
+竜弓類	りゅうきゅうるい		0	0	Sauropsida (branch of amniotes that includes reptiles, birds and non-avian dinosaurs)
+前頭前皮質	ぜんとうぜんひしつ		0	0	prefrontal cortex
+補助券	ほじょけん		0	0	voucher; coupon
+桜樹	おうじゅ		0	0	cherry tree
+桜味噌;さくら味噌;桜みそ	さくらみそ		0	0	miso mixed with minced great burdock, ginger, etc. and sweetened with sugar
+桜吹雪	さくらふぶき		0	0	blizzard of falling cherry blossoms; flurry of falling cherry blossoms
+桜皮	おうひ		0	0	cherry tree inner bark
+桜皮細工;樺細工	かばざいく		0	0	cherry bark work; cherry bark art
+前門の虎後門の狼	ぜんもんのとらこうもんのおおかみ		0	0	between the devil and the deep sea; out of the frying pan into the fire
+舌背音	ぜっぱいおん		0	0	dorsal; dorsal consonant
+舌頂音	ぜっちょうおん		0	0	coronal; coronal consonant
+絶対真空	ぜったいしんくう		0	0	perfect vacuum; absolute vacuum
+停波	ていは		0	0	end of transmission (radio, television, telephony, etc.); closure of transmission
+前帯状皮質	ぜんたいじょうひしつ		0	0	anterior cingulate cortex
+Ｚ検定	ゼットけんてい		0	0	Z-test
+作動油	さどうゆ		0	0	hydraulic oil; hydraulic fluid
+全翼機	ぜんよくき		0	0	flying wing
+絶対優位	ぜったいゆうい		0	0	absolute advantage
+全学共闘会議	ぜんがくきょうとうかいぎ		0	0	All-Campus Joint Struggle League; student group active at universities throughout Japan between 1968 and 1969
+全共闘	ぜんきょうとう		0	0	All-Campus Joint Struggle League; student group active at universities throughout Japan between 1968 and 1969
+全否定	ぜんひてい		0	0	complete denial; complete disavowal; total negation
+銭失い	ぜにうしない		0	0	waste of money
+全身性疾患	ぜんしんせいしっかん		0	0	systemic disease; systemic disorder
+全身疾患	ぜんしんしっかん		0	0	systemic disease; systemic disorder
+全人的	ぜんじんてき		0	0	holistic; whole-person
+全的	ぜんてき		0	0	total; complete
+全スト	ぜんスト		0	0	stripping completely; taking everything off
+全球地球観測システム	ぜんきゅうちきゅうかんそくシステム		0	0	Global Earth Observation System of Systems; GEOSS
+前言撤回	ぜんげんてっかい		0	0	taking back what one just said; eating one's words; negating one's previous comment, opinion, etc.
+舌尖	ぜっせん		0	0	tip of the tongue; tongue tip; lingual apex
+全国高等学校総合体育大会	ぜんこくこうとうがっこうそうごうたいいくたいかい		0	0	Interscholastic Athletic Meet; inter-school athletics competition
+畜産物	ちくさんぶつ		0	0	animal product; livestock product
+停留精巣	ていりゅうせいそう		0	0	cryptorchidism; undescended testicle
+停留睾丸	ていりゅうこうがん		0	0	cryptorchidism; undescended testicle
+善因	ぜんいん		0	0	good cause (that will bring a good reward); good deed
+補佐的	ほさてき		0	0	supportive (role); assistant; assisting
+応量器	おうりょうき		0	0	mendicant priest's begging bowl
+応器	おうき		0	0	mendicant priest's begging bowl
+全体的	ぜんたいてき		3	0	overall; on the whole
+竜骨突起	りゅうこつとっき		0	0	keel (bird bone); carina
+作する	さくする	s	0	0	to make; to produce; to manufacture
+作画監督	さくがかんとく		0	0	animation director
+作監	さっかん		0	0	animation director
+絶念	ぜつねん		0	0	giving up; abandoning (hope, plans)
+補給基地	ほきゅうきち		0	0	supply base; storage depot
+潜在空隙	せんざいくうげき		0	0	potential space
+絶対数	ぜったいすう		0	0	number (on its own, without considering its proportion to the whole); overall number
+作業現場	さぎょうげんば		0	0	job site; workplace
+作品名	さくひんめい		0	0	title (of a work of art)
+善意の第三者	ぜんいのだいさんしゃ		0	0	bona fide third party; bona fide third person
+善意占有	ぜんいせんゆう		0	0	bona fide possession
+前夜式	ぜんやしき		0	0	wake
+前十字靱帯;前十字靭帯	ぜんじゅうじじんたい		0	0	anterior cruciate ligament; ACL
+絶縁材料	ぜつえんざいりょう		0	0	insulating material
+絶縁テープ	ぜつえんテープ		0	0	electrical tape; insulating tape; friction tape
+絶対空間	ぜったいくうかん		0	0	absolute space
+絶対奪格	ぜったいだつかく		0	0	ablative absolute
+絶対上昇限度	ぜったいじょうしょうげんど		0	0	absolute ceiling
+杠秤;扛秤;杜斤	ちぎばかり;ちきり=杠秤,扛秤;ちぎり=杠秤,扛秤;ちぎ=杠秤,扛秤;ちき=杠秤,扛秤		0	0	large beam balance; weighbeam
+作り置き	つくりおき		0	0	pre-made (esp. food); prepared in advance
+前日譚	ぜんじつたん		0	0	prequel|retrospective (talk, etc.)
+潜らせる	くぐらせる	1	0	1	to make something pass through (esp. in cooking); to dip something (into)
+竜胆色	りんどういろ		0	0	gentian blue; salvia blue
+兜蝦;兜海老	かぶとえび;カブトエビ		0	1	tadpole shrimp (Triopsidae spp.); shield shrimp
+蠕動運動	ぜんどううんどう		0	0	peristalsis; peristaltic movement; vermiculation
+全速前進	ぜんそくぜんしん		0	0	Full speed ahead!; Full steam ahead!
+	ゼロから		0	0	(starting) from nothing; from scratch
+前鋸筋	ぜんきょきん		0	0	serratus anterior muscle
+	ゼブラウツボ		0	0	zebra moray (Gymnomuraena zebra)
+前後の見境もなく	ぜんごのみさかいもなく		0	0	without considering the consequences; recklessly; imprudently; going overboard
+すすり上げる;啜り上げる;啜上げる	すすりあげる	1	0	0	to sniffle; to snuffle|to sob
+全微分	ぜんびぶん		0	0	total differential; total derivative
+禅道	ぜんどう		0	0	Zen ascetic practices; Zen meditation|Zen teachings; Zen
+糜汁	びじゅう		0	0	chyme
+糜粥	びじゅく		0	0	chyme
+全タイ	ぜんタイ;ゼンタイ		0	1	zentai; skin-tight suit that covers the entire body
+補い合う	おぎないあう	5	0	0	to complement
+潜舵	せんだ		0	0	hydroplane (submarines); diving plane; diving rudder
+絶対圧力	ぜったいあつりょく		0	0	absolute pressure
+絶対王政;絶対王制	ぜったいおうせい		0	0	absolute monarchy
+絶対視	ぜったいし		0	0	taking something as absolute truth; regarding something as absolute
+絶対知	ぜったいち		0	0	absolute knowledge
+絶対貧困	ぜったいひんこん		0	0	absolute poverty
+絶対的貧困	ぜったいてきひんこん		0	0	absolute poverty
+補助犬	ほじょけん		0	0	assistance dog; helper dog
+全室	ぜんしつ		0	0	all rooms
+税サ込み;税サ込	ぜいサこみ		0	0	tax and service charge included
+全英	ぜんえい		0	0	All Britain (e.g. tournament); All England
+浜菱	はまびし;ハマビシ		0	1	caltrop (Tribulus terrestris); cat's head; devil's thorn; devil's weed
+	ぜよ		0	0	indicates emphasis, intention, etc.
+かぶと焼き;兜焼き;かぶと焼;兜焼	かぶとやき		0	0	broiled fish head (esp. sea bream)
+漸	ぜん		0	0	gradual progress
+補器室	ほきしつ		0	0	auxiliary machinery room
+全聾;全ろう	ぜんろう		0	0	total deafness
+全身性硬化症	ぜんしんせいこうかしょう		0	0	systemic sclerosis
+税額控除	ぜいがくこうじょ		0	0	tax credit; tax exemption
+諜報網	ちょうほうもう		0	0	espionage network; intelligence network
+応力腐食	おうりょくふしょく		0	0	stress corrosion
+絶対安全	ぜったいあんぜん		0	0	fail-safe; foolproof; totally safe
+作刀	さくとう		0	0	Japanese sword making
+桜人	さくらびと		0	0	cherry blossom viewer; cherry blossom admirer
+Ｚ染色体	ゼットせんしょくたい		0	0	Z chromosome
+漸化式	ぜんかしき		0	0	recurrence relation; recurrence formula
+	ぜんご;ぜいご;ゼンゴ;ゼイゴ		0	0	scales of a horse mackerel; (keeled) scute
+補完医療	ほかんいりょう		0	0	complementary therapy; complementary medicine; alternative medicine
+全能性	ぜんのうせい		0	0	totipotency
+全かつら;全鬘	ぜんかつら		0	0	full wig; whole wig
+絶縁塗料	ぜつえんとりょう		0	0	(electrical) insulating coating; insulating varnish
+作業道	さぎょうどう		0	0	auxiliary logging road
+応え	ごたえ		0	0	response; feeling|worth ...ing; worthwhile ...ing; satisfying to ...
+釜炒り茶;釜炒茶	かまいりちゃ		0	0	green tea fired in hot pans after a short withering (common Chinese technique)
+応急措置	おうきゅうそち		0	0	stopgap measure; quick-fix solution
+前泊	ぜんぱく		0	0	spending one night ahead (e.g. at a hotel near the airport the night before catching a flight); spending the night before
+作業手順	さぎょうてじゅん		0	0	work procedure; operational procedure
+捜査権	そうさけん		0	0	right to investigate; investigatory power
+作命	さくめい		0	0	operation order
+全体像	ぜんたいぞう		0	0	complete picture; panorama; what it all adds up to; bird's eye view
+応能主義	おうのうしゅぎ		0	0	ability-to-pay principle (of taxation)
+全点	ぜんてん		3	0	all items; all parts; all points
+停止問題	ていしもんだい		0	0	halting problem
+釜煎り;釜熬り	かまいり		0	0	boiling to death (punishment during the Warring States period)
+補殺	ほさつ		0	0	assist
+善玉コレステロール	ぜんだまコレステロール		0	0	HDL cholesterol; high-density lipoprotein cholesterol; good cholesterol
+	ゼクト		0	0	Sekt
+作中	さくちゅう		0	0	within the story (of a book, play, movie, etc.)
+	ゼノフォビア		0	0	xenophobia
+	ゼツェッション;ゼツェシオン		0	0	secession (esp. in art, architecture, etc.)
+絶対君主	ぜったいくんしゅ		0	0	absolute monarch
+浜菜	はまな;ハマナ		0	1	sea kale (Crambe maritima)
+税抜価格;税抜き価格	ぜいぬきかがく		0	0	price without taxes added; price before tax
+前半国会	ぜんはんこっかい		0	0	Diet session up to the creation of the budget
+応相談	おうそうだん		0	0	obtaining agreement by consultation; matters settled in an interview
+蓄養;畜養	ちくよう		0	0	livestock husbandry (esp. fish); breeding; stocking
+作品集	さくひんしゅう		0	0	anthology; collection of works
+全波	ぜんぱ		0	0	all-wave (receiver); full wave
+全身麻酔薬	ぜんしんますいやく		0	0	general anesthetic; general anaesthetic
+桜切る馬鹿梅切らぬ馬鹿	さくらきるばかうめきらぬばか		0	0	prune your plum trees, but not your cherry trees
+浜堤	ひんてい		0	0	beach ridge
+	ゼウス		0	0	Zeus (Greek god); Xeus
+菜心	さいしん;サイシン		0	1	choy sum (Brassica rapa var. parachinensis); choi sum; Chinese flowering cabbage
+前窓	ぜんそう		0	0	front window; windshield
+釜玉うどん	かまたまうどん		0	0	udon with raw egg, and shoyu, dashi, etc.
+瓜楓	うりかえで;ウリカエデ		0	1	hawthorn-leaf maple (Acer crataegifolium); uri maple
+瓜肌楓;瓜膚楓	うりはだかえで;ウリハダカエデ		0	1	grey-budded snake-bark maple (Acer rufinerve); redvein maple; Honshū maple
+菜豆	さいとう;サイトウ		0	0	haricot; kidney bean
+作り字;作字	つくりじ		0	0	made-up kanji; Chinese character of one's own creation|creating a character with a group of people
+作字;削字	さくじ		0	0	designing a font|creating a new character not currently available
+前震	ぜんしん		0	0	foreshock
+全順序	ぜんじゅんじょ		0	0	total order (relation)
+前日談	ぜんじつだん		0	0	prequel; retrospective talk; (a) retrospective
+浜簪;浜かんざし	はまかんざし;ハマカンザシ		0	1	thrift (Armeria maritima); sea thrift; sea pink
+絶対収束	ぜったいしゅうそく		0	0	absolute convergence
+作用機序	さようきじょ		0	0	mechanism of action (e.g. drug); mode of action; action mechanism
+絶縁状	ぜつえんじょう		0	0	letter breaking off with someone; Dear John letter
+応用経済学	おうようけいざいがく		0	0	applied economics
+禅刹	ぜんさつ;ぜんせつ		0	0	Zen temple
+浜藜	はまあかざ;ハマアカザ		0	1	patent saltbush (Atriplex subcordata); sea purslane
+停学処分	ていがくしょぶん		0	0	suspension from school
+ゼロデイ攻撃	ゼロデイこうげき		0	0	zero-day attack
+補給艦	ほきゅうかん		0	0	supply vessel; replenishment oiler; replenishment vessel
+補給船	ほきゅうせん		0	0	supply vessel; supply ship|cargo spacecraft
+作業台	さぎょうだい		0	0	workbench; work table
+漸層法	ぜんそうほう		0	0	climax (rhetoric); gradation
+全面協力	ぜんめんきょうりょく		0	0	full cooperation
+全米オープン	ぜんべいオープン		0	0	US Open (esp. tennis and golf championships)
+全力を尽くす	ぜんりょくをつくす	5	0	0	to do one's best; to put forth every effort
+０型;ゼロ型	ゼロがた		0	0	type O blood; blood group O
+潜伏先	せんぷくさき		0	0	hideout (e.g. of fugitive from justice); hiding place
+善良の風俗	ぜんりょうのふうぞく		0	0	good morals; public order
+	ゼロヨン		0	0	quarter-mile drag race
+作用線	さようせん		0	0	line of action
+応射	おうしゃ		0	0	return fire; shooting back
+頭襟;兜巾;頭巾	ときん		0	0	black headgear worn by yamabushi
+釜中の魚	ふちゅうのうお		0	0	fish in a pot about to be boiled; person who is blissfully unaware of deadly danger
+鵜呑みにする;鵜のみにする	うのみにする	s	0	0	to swallow (e.g. a story); to accept without questioning|to swallow (food) whole; to gobble up; to gulp down
+前方宣言	ぜんぽうせんげん		0	0	forward declaration
+全仏オープン	ぜんふつオープン		0	0	French Open (tennis); Roland-Garros
+応接に暇がない;応接にいとまがない	おうせつにいとまがない	i	0	0	too busy to deal with; unable to keep up
+栓塞	ぜんそく		0	0	embolus
+翻;飜	ハン;ファン		0	0	han; fan; unit that doubles the score of a hand
+全国瞬時警報システム	ぜんこくしゅんじけいほうシステム		0	0	nationwide instantaneous alert system; J-Alert system; Japan's satellite-based disaster warning system
+桜でんぶ;桜田麩;桜田ぶ;桜田麸	さくらでんぶ		0	0	pink fish floss; fish that has been finely shredded, seasoned and colored pink
+税金対策	ぜいきんたいさく		0	0	tax planning; tax reduction strategy
+全域木	ぜんいきぎ		0	0	spanning tree
+応募資格	おうぼしかく		0	0	qualification requirement (for a job)
+絶縁変圧器	ぜつえんへんあつき		0	0	isolation transformer; isolating transformer; insulating transformer
+補装具	ほそうぐ		0	0	supportive device (for the disabled, e.g. prosthetic limb); assistive device
+補水	ほすい		0	0	rehydration; supply of water
+補助貨幣	ほじょかへい		0	0	subsidiary coin; subsidiary money
+竜脈;龍脈	りゅうみゃく		0	0	long mai (feng shui); longmai; the air or energy flowing down from an undulating mountain range
+竜穴;龍穴	りゅうけつ		0	0	dragon's den|auspicious place for a temple, town, etc. to be built (feng shui)
+	ぜ		3	0	I can tell you|heh
+全国人民代表大会	ぜんこくじんみんだいひょうたいかい		0	0	National People's Congress (of the People's Republic of China); NPC
+全人代	ぜんじんだい		0	0	National People's Congress (of the People's Republic of China); NPC
+絶起	ぜっき		0	0	oversleeping and hence feeling despair
+全国通訳案内士	ぜんこくつうやくあんないし		0	0	tour guide-interpreter; tour guide licensed for guiding foreigners in Japan
+畜肉	ちくにく		0	0	meat (of domesticated animals)
+竜眼肉	りゅうがんにく		0	0	dried longan
+脆弱国家	ぜいじゃくこっか		0	0	fragile state
+応援合戦	おうえんがっせん		0	0	cheerleading competition; cheering contest
+補給食	ほきゅうしょく		0	0	dietary supplement (for sports); energy supplement; nutritional supplement
+絶頂期	ぜっちょうき		0	0	peak period; pinnacle; prime; zenith
+前席	ぜんせき		0	0	front seat
+全校集会	ぜんこうしゅうかい		0	0	school assembly
+ゼロ歳児	ゼロさいじ		0	0	child under a year old
+浜大蒜;浜蒜	はまにんにく;ハマニンニク		0	1	American dune grass (Leymus mollis)
+停留点	ていりゅうてん		0	0	stationary point
+瓜蒂	かてい		0	0	stem and calyx of muskmelon (used in traditional Chinese medicine)
+作戦実行	さくせんじっこう		0	0	putting a plan into operation
+潜水空母	せんすいくうぼ		0	0	submarine aircraft carrier
+前婚	ぜんこん		0	0	(one's) previous marriage
+作物栽培学	さくもつさいばいがく		0	0	agronomy
+善男	ぜんなん		0	0	pious man
+善女人	ぜんにょにん		0	0	pious woman; female believer
+善男子	ぜんなんし		0	0	pious man
+前々日;前前日	ぜんぜんじつ		0	0	two days before; day before yesterday
+舌鋒鋭い	ぜっぽうするどい	i	0	0	sharp (tongue, criticism, etc.); cutting; scathing
+兜を脱ぐ	かぶとをぬぐ	5	0	0	to accept one's inferiority; to take one's hat off to someone|to give up; to surrender; to strike one's colors
+補助言語	ほじょげんご		0	0	auxiliary language
+贅沢を言う;ぜいたくを言う	ぜいたくをいう	5	0	0	to ask for too much; to expect too much
+前々;前前	ぜんぜん		0	0	(one) before last; two before; two in front (e.g. rows)
+絶対菜食主義	ぜったいさいしょくしゅぎ		0	0	veganism
+畜産副産物	ちくさんふくさんぶつ		0	0	animal by-product
+櫻井鉱;桜井鉱	さくらいこう		0	0	sakuraiite
+釜石石	かまいしせき		0	0	kamaishilite
+潜血	せんけつ		0	0	occult blood
+ウリ状果;瓜状果	ウリじょうか=ウリ状果;うりじょうか=瓜状果		0	0	pepo
+絶望視	ぜつぼうし		0	0	viewing as hopeless; feeling that all is lost
+全角スペース	ぜんかくスペース		0	0	full-width space; em space
+前方互換	ぜんぽうごかん		0	0	forward compatible; upward compatible
+前方互換性	ぜんぽうごかんせい		0	0	forward compatibility; upward compatibility
+竜華会	りゅうげえ		0	0	Buddha's birthday (8th day of the 4th lunar month)
+全員参加	ぜんいんさんか		0	0	participation by all
+税関告知書	ぜいかんこくちしょ		0	0	customs declaration (form)
+前年同月比	ぜんねんどうげつひ		0	0	compared to the same month the previous year (e.g. in statistics, sales, electricity usage)
+桜並木	さくらなみき		0	0	row of cherry trees (lining a street)
+潜伏キリシタン	せんぷくキリシタン		0	0	underground Christian; secret Christian (during the Edo period)
+０;〇;零	ゼロ		3	0	zero; nought; nil|nothing; zilch
+遜色ない;遜色無い	そんしょくない	i	0	0	standing comparison with; comparing favorably with; by no means inferior to; equal to
+ゼミ生	ゼミせい		0	0	seminar student
+喋々;喋喋;諜々;諜諜	ちょうちょう		0	0	glibly; volubly; at great length
+	ぜってー;ぜってぇ;ぜってえ		0	0	definitely; absolutely; without doubt|absolute; unconditional
+前線基地	ぜんせんきち		0	0	frontline (military) base; forward base; outpost
+前打音	ぜんだおん		0	0	appoggiatura
+全面禁煙	ぜんめんきんえん		0	0	absolutely no smoking|complete smoking ban; total ban on smoking
+嗜虐心	しぎゃくしん		0	0	sadistic desires; sadistic feelings
+全党	ぜんとう		0	0	all (political) parties|the whole party
+贅沢を言えばきりがない;贅沢を言えばキリがない;贅沢を言えば切りがない	ぜいたくをいえばきりがない=贅沢を言えばきりがない,贅沢を言えば切りがない;ぜいたくをいえばキリがない=贅沢を言えばキリがない		0	0	one can never be completely satisfied
+瓜類	うりるい		0	0	cucurbits (Cucurbitaceae spp., esp. edible); gourds
+全ツッパ	ぜんツッパ		0	0	going all out without regarding an opponent's hand
+全力疾走	ぜんりょくしっそう		0	0	running as fast as one can
+給う;賜う	たもう	5	0	0	to give|to do ...
+ゼロメートル地帯	ゼロメートルちたい		0	0	area of land at sea-level; sea-level zone
+惜しみない;惜しみ無い	おしみない	i	0	0	generous; unstinting
+卜人	ぼくじん		0	0	fortune teller; diviner
+浜笛吹	はまふえふき;ハマフエフキ		0	1	spangled emperor (species of emperor bream, Lethrinus nebulosus)
+潜伏期間	せんぷくきかん		0	0	incubation period
+作絵;作り絵;つくり絵	つくりえ		0	0	tsukuri-e; painting technique with initial lines painted over by opaque color and redrawn later
+竜吐水;龍吐水	りゅうどすい		0	0	hand-operated fire pump|water pistol; squirt gun; water gun
+嗜欲;嗜慾;耆欲	しよく		0	0	liking (for); appetite; weakness; fondness
+作家性	さっかせい		0	0	one's characteristics as a writer; characteristics of a creator
+	ゼタバイト;ゼッタバイト		0	0	zettabyte; ZB
+菜類	なるい;さいるい		0	0	(edible) greens; leafy greens; vegetables
+銭	ぜぜ		0	0	money
+全一	ぜんいつ		0	0	perfect whole; unity
+銭太鼓	ぜにだいこ		0	0	zenidaiko; hollow bamboo baton with coins strung on the inside, used as a folk percussion instrument
+応護;擁護	おうご		0	0	the Buddha's help (aid, succour)
+応報刑論	おうほうけいろん		0	0	theory of retribution; retributivism; retributive justice
+応報主義	おうほうしゅぎ		0	0	retributivism; retributive justice; principle of punitive justice; belief that crimes deserve suitable punishment
+応報刑主義	おうほうけいしゅぎ		0	0	retributivism; retributive justice; principle of punitive justice; belief that crimes deserve suitable punishment
+補助活用	ほじょかつよう		0	0	classical form of i-adjective inflection formed by contraction of the "ku" adverbial form with the classical verb "ari" ("aru")
+全般性不安障害	ぜんぱんせいふあんしょうがい		0	0	generalized anxiety disorder; GAD
+瑜伽行唯識学派	ゆがぎょうゆいしきがくは		0	0	Yoga Practice School; Consciousness-Only School
+瑜伽行派	ゆがぎょうは		0	0	Yogacara (school); Yogachara
+瑜伽師	ゆがし		0	0	yoga master
+	ゼロウェイスト;ゼロ・ウェイスト		0	0	zero waste; waste prevention
+菜切り;菜切	なきり		0	0	nakiri knife; vegetable knife|cutting vegetables
+畜主	ちくしゅ		0	0	livestock owner; animal farmer
+畜産場	ちくさんじょう		0	0	livestock farm; animal farm
+釜山	プサン;ふざん		0	0	Busan (South Korea); Pusan
+絶体	ぜったい		0	0	desperate situation with no escape; being driven into a corner; being cornered; last extremity
+ゼロサム思考	ゼロサムしこう		0	0	zero-sum thinking
+前景化	ぜんけいか		0	0	foregrounding
+全羅北道	チョルラプクト;ぜんらほくどう		0	0	Jeollabuk-do (South Korea); North Jeolla Province
+全羅南道	チョルラナムド;ぜんらなんどう		0	0	Jeollanam-do (South Korea); South Jeolla Province
+卜術	ぼくじゅつ		0	0	fortune-telling; divination
+絶不調	ぜつふちょう;ぜっふちょう		0	0	very bad condition; (in) terrible form; serious slump
+作動音	さどうおん		0	0	sound of operation; operation noise; running noise
+作り込む;造り込む	つくりこむ	5	0	0	to perfect; to detail; to polish; to bring to completion
+畜種	ちくしゅ		0	0	livestock species; domestic animal varieties
+絶場	ぜつば		0	0	starting field which contains the November and/or December 20-point card
+全高調波歪;全高調波歪み	ぜんこうちょうはひずみ		0	0	total harmonic distortion; THD
+絶	ぜつ		0	0	starting field which contains the November and/or December 20-point card
+畜牛	ちくぎゅう		0	0	cattle
+全地形対応車	ぜんちけいたいおうしゃ		0	0	all-terrain vehicle; ATV; quad bike
+絶対命令	ぜったいめいれい		0	0	peremptory command; must-obey order; absolute instruction|categorical imperative
+Ｚ世代	ゼットせだい		0	0	generation Z
+作業唄;作業歌	さぎょううた		0	0	work song
+作家買い	さっかがい		0	0	buying a book, manga, etc. because one is a fan of the author
+潜水反射	せんすいはんしゃ		0	0	diving reflex
+兜町	かぶとちょう		0	0	Kabutochō (neighbourhood of Nihonbashi, Tokyo, where the Tokyo Stock Exchange is located)|Tokyo Stock Exchange
+前向性健忘	ぜんこうせいけんぼう		0	0	anterograde amnesia
+応援上映	おうえんじょうえい		0	0	film screening where the audience is encouraged to participate through cheering; cheer screening
+畜産試験場	ちくさんしけんじょう		0	0	livestock experiment station; domestic animal research centre
+兜合わせ	かぶとあわせ		0	0	frot (sex act)
+全粒穀物	ぜんりゅうこくもつ		0	0	whole grains
+前々年;前前年	ぜんぜんねん		0	0	two years before
+	ゼロエミ		0	0	zero-emission
+補助通貨	ほじょつうか		0	0	fractional currency (e.g. cents, pence)
+畜糞	ちくふん		0	0	cattle manure; livestock manure; dung
+全曜日	ぜんようび		0	0	every day of the week; all days

@@ -1,0 +1,3243 @@
+響めき;響き;響動めき	どよめき		0	1	commotion; stir
+見す見す	みすみす		5	1	before one's own eyes; from under one's very nose; without doing anything; without resistance
+	みんみん		0	0	sound of the cicadas
+みんみん蝉;蛁蟟	みんみんぜみ;ミンミンゼミ		0	1	robust cicada (Oncotympana maculaticollis); mingming cicada
+み使い;御使い	みつかい		0	0	angel
+西貢;柴棍	サイゴン		0	1	Saigon
+西比利亜;西伯利亜;西伯利	シベリア;シベリヤ		3	1	Siberia|cake made with layers of sweet bean paste and sponge cake
+寿府	ジュネーブ		3	1	Geneva
+	マイクロスコープ;ミクロスコープ		0	0	microscope
+	ミーイズム		3	0	me-ism
+	ミーティング		5	0	meeting
+	ミート		3	0	meat
+	ミートソース;ミート・ソース		0	0	meat sauce; Bolognese sauce
+	ミーハー;みいはあ		3	0	faddist; follow-the-crowd type; poser; trend junkie
+	ミール		3	0	meal (food, ground grain)|Mir (Russian space station)
+	ミーンズテスト;ミーンズ・テスト		0	0	means test
+木乃伊	ミイラ;みいら		3	1	mummy
+	ミキサー;ミキサ		3	0	mixer
+	ミキシング		0	0	mixing
+	ミクスト;ミックスト		0	0	mixed
+	ミクロ		5	0	micro
+	ミクロコスモス		0	0	microcosm
+	ミクロネシア		3	0	Micronesia
+	ミクロメーター;ミクロメータ		0	0	(ocular or stage) micrometer
+	ミクロン		3	0	micron
+ＭｉＧ	ミグ		3	1	Mig (Russian aeroplane, airplane); MIG
+弥撒	ミサ		3	1	(Catholic) Mass
+	ミサイル		5	0	missile
+ミサイル駆逐艦	ミサイルくちくかん		0	0	(guided) missile destroyer
+ミサイル防衛	ミサイルぼうえい		0	0	missile defence; missile defense
+	ミザントロープ		0	0	misanthrope
+	ミシガン		3	0	Michigan
+	ミシン		5	0	sewing machine
+	ミス		5	0	mistake; error; failure|Miss|myth
+	ミスアンダスタンディング		0	0	misunderstanding
+	ミスキャスト		0	0	miscasting
+	ミスジャッジ		0	0	misjudgement; misjudgment
+	ミスター		3	0	mister; Mr
+	ミステイク;ミステーク		0	0	mistake
+	ミスティー		0	0	misty
+	ミスティシズム		0	0	mysticism
+	ミスティフィケーション		0	0	mystification
+	ミステリー;ミステリ		3	0	mystery
+	ミステリーサークル;ミステリー・サークル		0	0	crop circle
+	ミステリアス		3	0	mysterious
+	ミスト		0	0	mist
+	ミストラル		0	0	mistral
+	ミスフォーチュン		0	0	misfortune
+	ミスプ		0	0	misprint
+	ミスプリ		0	0	misprint
+	ミスプリント		5	0	misprint
+	ミスマッチ		3	0	mis-match
+	ミスリード		0	0	misleading
+	ミズ		3	0	Ms
+	ミズーリ		3	0	Missouri
+	ミセス;ミセズ		5	0	Mrs
+	ミゼット		0	0	midget
+	ミゼットハウス;ミゼット・ハウス		0	0	midget house
+	ミゼラブル		3	0	miserable
+	ミゼリーインデックス;ミゼリー・インデックス		0	0	misery index
+	ミックス		5	0	mix|mixed-race person; multiracial person
+	ミックスジュース;ミックス・ジュース		0	0	mixed juice
+	ミックスメディア;ミックス・メディア		0	0	mixed media
+	ミッション		3	0	mission|delegation|transmission
+	ミッションスクール;ミッション・スクール		0	0	mission school
+	ミット		3	0	mitt
+	ミッドナイト		3	0	midnight
+	ミッドナイトショー;ミッドナイト・ショー		0	0	midnight show
+	ミッドナイトブルー;ミッドナイト・ブルー		0	0	midnight blue
+	ミップス		0	0	MIPS (million instructions per second)
+	ミディ		3	0	midi (i.e. midiskirt)
+	ミディアム;メディウム;ミーディアム;メディアム;メジウム;メジューム		0	0	medium (cooked, roasted, etc.); (of) middle degree|medium; intermediary substance; media; (transparent) base (ink)
+	ミディアムサイズ;ミディアム・サイズ		0	0	medium size
+	ミディアムレア;ミディアム・レア		0	0	medium rare
+	ミディオクラシー		0	0	mediocracy
+	ミディコミ		0	0	MIDI communication|medium-sized communications
+	ミディロック;ミディ・ロック		0	0	middy look
+	ミトコンドリア		3	0	mitochondria
+	ミトン		0	0	mitten
+	ミドル		3	0	middle
+	ミドルエージ;ミドルエイジ;ミドル・エージ;ミドル・エイジ		0	0	middle age
+	ミドルエージシンドローム		0	0	middle age syndrome
+	ミドルクラス;ミドル・クラス		0	0	middle class
+	ミドルティーン;ミドル・ティーン		0	0	middle teens
+	ミドルホール;ミドル・ホール		3	0	par-four hole
+	ミドルマネージマント		0	0	middle management
+ミドル級	ミドルきゅう		3	0	middleweight class
+	ミニ		4	0	mini-|miniskirt; mini-skirt
+	ミニオン		0	0	minion
+	ミニカー		0	0	minicar
+	ミニコミ		3	0	communications within a small range
+	ミニコン		0	0	mini-computer
+	ミニコンピュータ;ミニコンピューター		0	0	mini-computer
+	ミニコンポ		0	0	mini component
+	ミニサイクル		0	0	minicycle
+	ミニサイズ;ミニ・サイズ		0	0	mini size
+	ミニシアター;ミニ・シアター		0	0	small cinema; arthouse cinema
+	ミニスカート		3	0	miniskirt; mini-skirt
+	ミニステート		0	0	ministate
+	ミニチュア;ミニアチュール;ミニアチュア		3	0	miniature
+	ミニチュアカー;ミニチュア・カー		0	0	miniature car
+	ミニッツステーキ;ミニッツ・ステーキ		0	0	minute steak
+	ミニディスク		3	0	minidisc; MD
+	ミニバッファ		3	0	minibuffer
+	ミニピル		0	0	minipill
+	ミニファクス		0	0	minifacsimile
+	ミニフロッピーディスク		0	0	mini floppy disk
+	ミニマム		3	0	minimum
+	ミニム		0	0	minim
+	ミニレター;ミニ・レター		0	0	aerogramme; aerogram
+	ミネストローネ		0	0	minestrone
+	ミネソタ		3	0	Minnesota
+	ミネラル		3	0	mineral
+	ミネラルウォーター;ミネラルウォータ;ミネラルウォタ;ミネラルウオーター;ミネラル・ウォーター;ミネラル・ウォータ;ミネラル・ウォタ;ミネラル・ウオーター		0	0	mineral water
+	ミネルウァ;ミネルヴァ;ミネルバ;ミナーヴァ		0	0	Minerva (Roman goddess)
+	ミミック		3	0	mimic
+	ミモザ		0	0	mimosa
+	ミモレ		0	0	mid-calf length (skirt, etc.)
+	ミャンマー		3	0	Myanmar
+	ミュージアム		3	0	museum
+	ミュージカル		3	0	musical
+	ミュージカルコメディー;ミュージカル・コメディー		0	0	musical comedy
+	ミュージカルショー;ミュージカル・ショー		0	0	musical show
+	ミュージカルプレー;ミュージカル・プレー		0	0	musical play
+	ミュージシャン		3	0	musician
+	ミュージック		5	0	music
+	ミュージックセラピー;ミュージック・セラピー		0	0	music therapy
+	ミュージックテープ;ミュージック・テープ		0	0	music tape
+	ミュータント		0	0	mutant
+	ミュート		0	0	mute
+	ミュンヘン		3	0	Munich; Muenchen
+	ミラー		3	0	mirror
+	ミラーサイト;ミラー・サイト		0	0	(ftp or WWW) mirror site
+	ミラージュ		3	0	mirage
+	ミラーボール;ミラー・ボール		0	0	mirror ball; disco ball; glitter ball
+	ミラクル		3	0	miracle
+	ミリ		4	0	milli-; 10^-3|millimetre; millimeter
+	ミリオネア		0	0	millionaire
+	ミリオン		3	0	million|million seller
+	ミリオンセラー;ミリオン・セラー		3	0	million seller
+	ミリグラム		3	0	milligram; mg
+	ミリセカンド;ミリセコンド		0	0	millisecond
+	ミリタリールック;ミリタリー・ルック		3	0	military look
+	ミリタリスト		0	0	militarist
+	ミリタリズム		0	0	militarism
+	ミリバール		3	0	millibar
+粍	ミリメートル;ミリメーター		5	1	millimeter; millimetre
+	ミリリットル		3	0	millilitre; milliliter; mL
+ミリ波	ミリは		0	0	milli-wave
+	ミルウォーキー		3	0	Milwaukee
+	ミルキーウェー;ミルキー・ウェー		0	0	Milky Way
+	ミルキーハット		0	0	casual felt hat (originally white)|Milky Hat (female singing group)
+	ミルク		5	0	milk
+	ミルクコーヒー;ミルク・コーヒー		0	0	milk coffee; white coffee
+	ミルクセーキ;ミルクシェーク;ミルク・セーキ;ミルク・シェーク		0	0	milk shake
+	ミルクティー;ミルクティ;ミルク・ティー;ミルク・ティ		0	0	tea with milk
+	ミルクファイバーライス		0	0	milk fiber rice; milk fibre rice
+	ミルフィーユ;ミルフイユ		0	0	mille-feuille (type of pastry)
+	ミンク		3	0	mink
+	ミンクのコート		0	0	mink coat
+	ミンスパイ;ミンス・パイ		0	0	mince pie
+	ミンスミート		0	0	mincemeat
+	ミンチ;メンチ		3	0	minced meat; ground meat
+	ミント		3	0	mint; peppermint
+	ミントジュレップ;ミント・ジュレップ		0	0	mint julep
+	ミューズ;ムーサ		3	0	Muse; one's muse
+	メヌエット;ミニュエット		0	0	minuet
+	メンチカツ;ミンチカツ		0	0	fried cake of minced meat
+案山子;鹿驚	かかし;かがし;あんざんし;そおど=案山子;そおず=案山子;そほず=案山子;そほど=案山子		0	1	scarecrow|figurehead; dummy
+淫ら;猥ら	みだら		0	0	obscene; indecent; lewd; bawdy
+右	みぎ		7	0	right; right-hand side|afore-mentioned (esp. in vertical Japanese writing); foregoing; forgoing; above
+右から左へ	みぎからひだりへ		0	0	from right to left; in one ear and out the other|nice and quick; with speed and address; without further ado
+右と言えば左;右といえば左	みぎといえばひだり		0	0	always contradicting what other people say
+右下	みぎした		3	0	lower right
+右回り	みぎまわり		0	0	clockwise rotation; CW; right-handed rotation
+右詰め;右づめ	みぎづめ		0	0	right justification; aligning to the right
+右手	みぎて		7	0	right hand|right-hand side; right-hand direction; (on) the right
+右小括弧	みぎしょうかっこ		0	0	closing parenthesis
+右上	みぎうえ		3	0	upper right
+右足;右脚	みぎあし;うそく=右足		3	0	right foot|right leg
+右中括弧	みぎちゅうかっこ		0	0	closing brace
+右目	みぎめ		0	0	right eye
+右腕	みぎうで;うわん		5	0	right arm|right-hand man; right hand; right-hand person|right-handed pitcher
+嬰児	えいじ;みどりご		0	0	infant; baby
+雅びた	みやびた		0	0	elegant; graceful
+雅やか;雅びやか	みやびやか		0	0	elegant; graceful
+海	うみ;み;わた;わだ		7	0	sea; ocean; waters
+海驢;葦鹿;海馬	あしか;みち=海驢;アシカ		0	1	eared seal (esp. the California sea lion, Zalophus californianus); sea lion
+皆;皆んな	みんな;みな=皆		7	1	everyone; everybody; all|everything; all
+皆さん	みなさん		7	0	all; everyone; everybody
+皆殺し;鏖	みなごろし		1	0	massacre; annihilation; wholesale slaughter
+皆様;皆さま;みな様	みなさま		7	0	everyone
+柿;柹	かき;カキ		6	0	kaki; Japanese persimmon (Diospyros kaki)
+樫;橿;櫧;檍	かし;かしい=樫;カシ		1	1	evergreen oak
+看る	みる	1	5	0	to look after (often medically); to take care of
+看取る	みとる	5	0	0	to care for (the sick); to nurse; to attend (someone's deathbed)
+竿;棹	さお		6	0	rod; pole|neck (of a shamisen, etc.); shamisen|beam (i.e. the crossbar of a balance)|single line (esp. as a flying formation for geese)|penis
+さお竹;竿竹	さおだけ		0	0	bamboo pole
+輝く;耀く;赫く;燿く;煌く	かがやく	5	5	0	to shine; to glitter; to sparkle
+宮崎県	みやざきけん		0	0	Miyazaki prefecture (Kyushu)
+宮参り	みやまいり		0	0	miyamairi; newborn child's first visit to a shrine (within about 30 days of being born)|visiting a shrine
+宮城県	みやぎけん		0	0	Miyagi prefecture (Tōhoku area)
+去る;避る	さる	5	6	0	to leave; to go away|to pass; to elapse|to be distant|to send away; to drive off; to divorce|to (do) completely
+卿	きょう;けい		3	0	Lord; Sir|state minister (under the ritsuryo system)
+響き渡る;響きわたる	ひびきわたる	5	1	0	to resound; to echo; to reverberate
+響く	ひびく	5	5	0	to resound; to be heard far away|to reverberate; to shake; to vibrate|to come (home); to remain (with someone)|to have an effect; to make an impression
+響笛	きょうてき		0	0	vibrating pipe
+襟元;衿元;襟もと;えり元	えりもと		1	0	(around the) neck; nape|collar (at the front)
+襟足;えり足;衿足;領脚	えりあし		0	0	hairline at nape of neck; nape of neck
+見出す;見いだす;見出だす;見い出す	みいだす;みだす=見出す	5	5	0	to find out; to discover; to notice; to detect|to select; to pick out|to look out (from the inside)|to be wide-eyed (in surprise, anger, etc.)
+見える	みえる	1	6	0	to be seen; to be in sight|to look; to seem; to appear|to come
+見え透く;見えすく	みえすく	5	0	0	to be transparent; to be easily seen through; to be obvious; to be apparent
+見かけ上;見掛け上	みかけじょう		0	0	apparent
+見くびる;見縊る	みくびる	5	0	0	to underrate; to belittle; to look down on; to despise
+見窄らしい;見すぼらしい	みすぼらしい	i	5	1	shabby; seedy
+見せしめ	みせしめ		1	0	(making a) lesson (of); (setting an) example; warning
+見せびらかす	みせびらかす	5	6	0	to show off; to flaunt
+見せる	みせる	1	6	0	to show; to display
+見せ掛け;見せかけ	みせかけ		5	0	seeming; pose; show; pretense
+見せつける;見せ付ける	みせつける	1	1	0	to make a display of; to show off; to flaunt
+見世物;見せ物	みせもの		1	0	show; exhibition; spectacle
+見っともない	みっともない	i	5	1	shameful; disgraceful; indecent; unseemly
+見て取る;見てとる	みてとる	5	0	0	to perceive; to grasp (the situation)
+見やる;見遣る	みやる	5	0	0	to look at; to gaze; to stare at
+見る;観る;視る	みる	1	6	0	to see; to look; to watch; to view|to examine; to look over; to assess; to check|to look after; to attend to; to take care of; to keep an eye on|to experience; to meet with (misfortune, success, etc.)|to try ...; to have a go at ...; to give ... a try
+見違える;見ちがえる	みちがえる	1	6	0	to hardly recognise; to mistake for something or somebody else
+見逸れる	みそれる	1	0	0	to fail to recognize; to fail to recognise|to underestimate
+見栄を張る;見栄をはる;見えを張る;見えをはる	みえをはる	5	0	0	to be pretentious; to put on airs; to show off
+見越す	みこす	5	1	0	to anticipate; to foresee
+見猿	みざる		0	0	see-not monkey (one of the three wise monkeys)
+見下げる	みさげる	1	0	0	to look down over; to look down on
+見下す	みくだす	5	4	0	to look down (on); to condescend (to)
+見下ろす;見おろす	みおろす	5	6	0	to overlook; to command a view of; to look down on|to despise; to look down on
+見果てる	みはてる	1	0	0	to see through to the finish; to be seen to the end
+見回す;見廻す;見まわす	みまわす	5	1	0	to look around; to survey
+見開き	みひらき		1	0	(two-page) spread; two pages opposite each other
+見開く	みひらく	5	1	0	to open one's eyes wide
+見覚える	みおぼえる	1	0	0	to remember; to recollect; to recognize; to recognise
+見間違い	みまちがい		0	0	misjudgement; misjudgment; mistake in vision
+見間違える;見まちがえる	みまちがえる	1	0	0	to misperceive visually; to misread; to mistake for something or somebody else
+見境	みさかい		0	0	distinction; discrimination
+見極める;見きわめる	みきわめる	1	6	0	to ascertain; to make sure of; to determine; to probe
+見苦しい	みぐるしい	i	6	0	unsightly; ugly; unseemly; indecent
+見計らう;見はからう	みはからう	5	1	0	to choose at one's own discretion|to choose when to do something; to estimate (the time for something)
+見誤る	みあやまる	5	1	0	to mistake someone for someone else; to misread; to misjudge
+見交わす	みかわす	5	0	0	to exchange glances
+見向く	みむく	5	1	0	to look around; to look towards (us)
+見合い;見合	みあい		6	0	formal marriage interview; marriage meeting
+見合う	みあう	5	1	0	to exchange glances|to correspond; to counterbalance
+見合わせる;見合せる	みあわせる	1	6	0	to exchange glances; to look at each other|to postpone; to put off; to withhold; to abandon|to contrast; to compare
+見込む	みこむ	5	5	0	to anticipate; to expect; to estimate; to count on|to place confidence in; to put trust in; to trust|to find promising; to see good prospects (in)|to set one's eye on (e.g. prey); to mark (e.g. as a victim); to hold spellbound
+見頃;見ごろ	みごろ		0	0	best time to see
+見殺し	みごろし		1	0	letting (someone) die without helping
+見事;美事	みごと		7	0	splendid; magnificent; excellent; fine|utter (esp. defeat); total; complete
+見失う	みうしなう	5	6	0	to lose sight of; to miss
+見捨てる;見棄てる;見すてる	みすてる	1	6	0	to abandon; to fail; to desert; to forsake
+見守る;見戍る;目戍る	みまもる	5	6	0	to watch over; to watch attentively
+見受ける;見うける	みうける	1	4	0	to catch sight of; to see; to suppose; to assume from appearances
+見習う;見倣う	みならう	5	6	0	to follow another's example
+見出し	みだし		7	0	heading; headline; title; caption|index|headword
+見出し語	みだしご		1	0	headword (in a dictionary); entry word
+見上げる;見あげる	みあげる	1	6	0	to look up at; to raise one's eyes|to look up to; to admire; to respect
+見据える;見すえる	みすえる	1	1	0	to stare fixedly at; to fix one's gaze on|to make sure of; to set one's eyes on (e.g. the future); to focus on
+見すます;見澄ます	みすます	5	0	0	to observe carefully; to make sure
+見晴らし;見晴し;見はらし	みはらし		6	0	view; prospect; outlook|viewing platform; overlook
+見晴らす;見晴す	みはらす	5	5	0	to command a view; to look out over (onto, across, etc.); to overlook
+見積もる;見積る	みつもる	5	1	0	to estimate
+見積書;見積り書;見積もり書	みつもりしょ		0	0	written estimate; quotation; quote
+見切り	みきり		4	0	abandonment; giving up; forsaking|bargain sale; selling off cheaply|edge (e.g. of an architectural member); boundary
+見送り	みおくり		7	0	seeing one off; farewell; escort
+見送る	みおくる	5	7	0	to see someone off (at a station, an airport, etc.); to escort (e.g. home)|to follow something with one's eyes until it is out of sight|to let pass; to pass up (an opportunity etc.); to let a pitch go by (baseball); to watch a batted ball go into the stands|to shelve (a plan, deliberation on a bill, etc.); to postpone|to have someone related or close to you die; to bury someone
+見損なう;見そこなう;見損う	みそこなう	5	5	0	to misjudge; to mistake; to misread|to misjudge (someone); to overestimate|to miss seeing; to overlook; to fail to notice
+見損ねる	みそこねる	1	0	0	to miss seeing
+見知らぬ;見しらぬ	みしらぬ		4	0	strange; unfamiliar; unknown
+見張る;見はる;瞠る	みはる	5	6	0	to stand watch; to stand guard; to look out|to open (one's eyes) wide
+見直し	みなおし		5	0	review; reconsideration; revision
+見直す;見なおす	みなおす	5	7	0	to look at again|to re-examine (policy, estimate, plan, etc.); to review|to get a better opinion of; to see in a more positive light|to improve; to recover (market, illness, etc.)
+見通す;見とおす	みとおす	5	1	0	to see without obstruction; to see through|to forecast; to predict; to anticipate
+見渡す;見わたす	みわたす	5	6	0	to look out over; to survey (scene); to take an extensive view of
+見当たる;見あたる;見当る	みあたる	5	4	0	to be found
+見透かす	みすかす	5	1	0	to see through; to see the true nature of something
+見納め;見おさめ;見収め	みおさめ		0	0	last look; farewell look
+見抜く;見ぬく	みぬく	5	1	0	to see through; to see into (someone's heart, mind, etc.); to perceive; to find out
+見舞う	みまう	5	7	0	to ask after (someone's health); to visit|to attack; to strike; to meet with misfortune; to suffer an attack
+見分ける;見わける	みわける	1	1	0	to distinguish; to recognize; to recognise; to tell apart
+見聞き	みきき		1	0	information; experience; observation; seeing and hearing
+見返す	みかえす	5	1	0	to look (stare) back at (somebody)|to look at again; to re-examine|to prove oneself superior (to someone who had previously been condescending)|to look back (behind oneself)
+見返り	みかえり		5	0	reward; compensation; repayment; something done or given in return|collateral; security|turning to look behind
+見方	みかた		7	0	viewpoint; point of view|way of understanding; way of appreciating; how to look at something (e.g. noh, train schedule)
+見飽きる	みあきる	1	0	0	to be tired of looking at
+見本	みほん		6	0	sample; specimen; pattern|model; example
+見本市	みほんいち		4	0	trade fair
+見目良い	みめよい	i	0	0	good-looking
+見優り	みまさり		0	0	compare favourably; compare favorably
+見落とす;見落す	みおとす	5	6	0	to overlook; to fail to notice; to miss (seeing)
+見立てる;見たてる	みたてる	1	1	0	to select; to choose|to diagnose (an illness); to judge|to liken to something else; to regard as something else (e.g. to use another person as a mirror)|to see someone off|to look after; to be (someone's) guardian
+見劣り	みおとり		1	0	unfavourable comparison; unfavorable comparison
+見咎める;見とがめる	みとがめる	1	0	0	to find fault with; to question
+遣わす;使わす	つかわす	5	0	0	to send; to dispatch; to despatch|to bestow (favour, etc.); to grant (e.g. pardon)
+源	みなもと		7	0	source (of a river); fountainhead|source; origin; root
+孤児;孤;みなし子	こじ=孤児;みなしご		5	0	orphan|person without friends
+湖	みずうみ		7	0	lake
+御輿;神輿;神興	みこし;しんよ=神輿;じんよ=神輿		6	0	portable shrine (carried in festivals)|palanquin|buttocks; lower back; waist; hips
+港;湊	みなと		7	0	harbour; harbor; port
+港町	みなとまち		0	0	port city; harbor city; harbour city
+貢ぎ	みつぎ		0	0	tribute
+貢ぐ	みつぐ	5	0	0	to support (someone) financially; to finance; to supply (money); to give (in support)|to present (money or gifts) to a monarch (feudal lord, etc.)
+三つ;３つ	みっつ;みつ		7	0	three|three years of age
+三つ角	みつかど		0	0	three corners
+三つ子	みつご		0	0	three-year-old|triplets
+三つ身	みつみ		0	0	toddler clothes (by children after age 3, before age 5); baby clothes
+三つ折り;三つ折	みつおり		1	0	threefold; folded in three
+三つ組	みつぐみ		0	0	set of three
+三つ揃い	みつぞろい		0	0	three-piece suit
+三つ巴	みつどもえ		0	0	3 fat-comma shapes arranged to form a circle|3-way struggle (wrestling, etc.)
+三つ半	みつばん		0	0	three-stroke alarm
+三つ又;三つ叉;三つまた;三つ股;三叉	みつまた;さんさ=三叉		0	0	three-pronged fork; trident|trifurcate; three-pronged; three-way (e.g. outlet)
+三つ紋	みつもん		0	0	triple family crest
+三桁	さんけた;みけた		0	0	three-digit number; hundreds column
+三月	みつき		0	0	three months
+三行半;三下半;三下り半	みくだりはん		0	0	letter of divorce
+三十路	みそじ		0	0	age thirty; one's thirties
+三重	さんじゅう;みえ		0	0	triple; treble; threefold; three-ply
+三重県	みえけん		0	0	Mie prefecture (Kinki area)
+三人;３人	さんにん;みたり		5	0	three people
+三世	さんぜ;みよ		0	0	three temporal states of existence; past, present and future|three generations
+三日;３日	みっか		5	0	third day of the month|three days
+三日月	みかづき;みかずき		6	0	new moon; crescent moon
+三日三晩	みっかみばん		0	0	three days and three nights
+三日三夜	みっかみよ		0	0	3 days and 3 nights
+三日天下	みっかてんか;みっかでんか		0	0	short-lived rule; being in power only for a brief period; brief championship
+三日坊主;三日ぼうず	みっかぼうず		0	0	person who cannot stick to anything; unsteady worker; monk for three days
+三日路	みっかじ		0	0	three-day journey
+三毛	みけ;ミケ		0	0	calico (pattern); tortoiseshell-and-white|calico cat; tortoiseshell-and-white cat
+三毛猫	みけねこ		0	0	calico cat; tortoiseshell-and-white cat
+三椏	みつまた;ミツマタ		0	1	Oriental paper bush (Edgeworthia chrysantha); mitsumata
+惨め;不見目	みじめ		6	0	miserable; wretched; unhappy; sad
+使い;遣い	つかい		7	0	errand; mission; going as envoy|messenger; bearer; errand boy; errand girl|familiar spirit|use; usage; user; trainer
+使い勝手;使いがって;使いかって	つかいがって=使い勝手,使いがって;つかいかって=使い勝手,使いかって		0	0	ease of use; user-friendliness; usability; utility
+使いこなす;使い熟す	つかいこなす	5	1	0	to handle (men); to master (a tool); to manage; to acquire a command of (a language)
+使い果たす;使い果す;遣い果たす;遣い果す	つかいはたす	5	1	0	to use up; to squander
+使いすぎる;使い過ぎる	つかいすぎる	1	0	0	to use excessively; to use too much; to spend too much; to overwork someone
+使い慣らす	つかいならす	5	0	0	to accustom oneself to using; to train; to break in (horses)
+使い慣れる;使いなれる;使い馴れる	つかいなれる	1	1	0	to get accustomed to using
+使い古す	つかいふるす	5	0	0	to wear out (something)
+使い込む;使いこむ;遣い込む	つかいこむ	5	1	0	to embezzle; to misappropriate; to peculate|to accustom oneself to using; to use for a long time
+使い頃	つかいごろ		0	0	handy
+使い残し	つかいのこし		0	0	remnant; remainder; odds and ends; leavings
+使い残り	つかいのこり		0	0	remnant; remainder; odds and ends; leavings
+使い手;遣い手	つかいて		1	0	user; consumer; employer|master (e.g. of swordsmanship)|prodigal; spendthrift
+使いで;使い出;遣い出	つかいで		0	0	lasting quality; good wearing ability; going a long way
+使い尽くす	つかいつくす	5	0	0	to use up; to squander
+使い切る;使いきる;遣い切る	つかいきる	5	1	0	to use up; to exhaust; to wear out
+使い先	つかいさき		0	0	the place where one is sent on an errand
+使い賃	つかいちん		0	0	messenger tip or charge
+使い道;使いみち;使い途	つかいみち		6	0	purpose; utility; objective|way to use something
+使い物;使いもの;遣い物	つかいもの		1	0	useful thing; usable article|present; gift
+使い分け;使いわけ;使分け	つかいわけ		4	0	proper use; using (different things) for different purposes
+使い分ける;使いわける	つかいわける	1	1	0	to use properly; to use (different things) for different purposes
+使い歩き	つかいあるき		0	0	running errands; errand boy; errand girl
+使い方;遣い方	つかいかた		5	0	way to use something; treatment; management (of help)
+使いよう;使い様	つかいよう		0	0	how to use
+使い立て	つかいだて		0	0	causing you trouble
+使い料	つかいりょう		0	0	use
+使う;遣う	つかう	5	7	0	to use (a thing, method, etc.); to make use of; to put to use|to use (a person, animal, puppet, etc.); to employ; to handle; to manage|to use (time, money, etc.); to spend; to consume|to use (language); to speak
+使者	ししゃ		4	0	messenger; envoy; emissary
+使者を遣わす	ししゃをつかわす	5	0	0	to dispatch a messenger; to despatch a messenger
+使臣	ししん		0	0	envoy
+使節	しせつ		7	0	envoy; ambassador; delegate; emissary
+使節団	しせつだん		0	0	mission; delegation
+使丁	してい		0	0	servant; janitor; messenger
+使徒	しと		1	0	apostle; disciple
+使徒継承	しとけいしょう		0	0	apostolic succession
+使徒行伝	しとぎょうでん		0	0	Acts of the Apostles (book of the Bible)
+使徒書	しとしょ		0	0	the Epistles (of the New Testament)
+使徒書簡	しとしょかん		0	0	the Epistles (of the New Testament)
+使徒承伝	しとしょうでん		0	0	apostolic succession
+使徒信経	しとしんきょう		0	0	Apostle's Creed
+使徒信条	しとしんじょう		0	0	Apostles' Creed
+使徒達	しとたち		0	0	the Apostles
+使途	しと		5	0	purpose for which money is spent; the way money is spent; how goods are used
+使命	しめい		7	0	mission; errand|task; duty; obligation
+使命者	しめいしゃ		0	0	messenger
+使役	しえき		0	0	setting (someone) to work; employment; using|causative (verb, etc.)
+使役動詞	しえきどうし		0	0	causative verb
+使用	しよう		7	0	use; application; employment; utilization
+使用価値	しようかち		0	0	utility value
+使用可能	しようかのう		0	0	available; enabled; can be used; may be used
+使用許可	しようきょか		0	0	license; licence
+使用禁止	しようきんし		0	0	prohibition of use (of); ban on using (something)
+使用権	しようけん		0	0	use; right to use
+使用済み	しようずみ		5	0	used (ticket, stamp, etc.); spent (fuel, battery, etc.)
+使用者	しようしゃ		4	0	user; consumer|employer
+使用人	しようにん		6	0	employee; servant
+使用方	しようほう		0	0	method of use
+使用方法	しようほうほう		0	0	how to use (something); usage instructions; directions (for usage); use
+使用法	しようほう		0	0	usage method; directions
+使用料	しようりょう		4	0	use fee; rent
+使用量	しようりょう		0	0	amount used
+使用例	しようれい		0	0	example of use; usage example; use example
+使嗾;指嗾	しそう;しぞく		0	0	instigation
+使聘	しへい		0	0	exchange of diplomatic representatives
+姿	すがた		7	0	figure; form; shape|appearance; dress; guise|state; condition; picture; image|form (of a waka)|dressed in ...; wearing ...
+姿を消す	すがたをけす	5	0	0	to disappear; to vanish
+姿見	すがたみ		0	0	full-length mirror
+姿勢	しせい		7	0	posture; pose; position; stance|attitude; approach; stance
+姿造り;姿作り	すがたづくり		0	0	sashimi prepared from live fish, arranged in its original shape
+姿態;姿体	したい		0	0	figure; form; style
+耳	みみ		7	0	ear|hearing|edge; crust|selvedge (non-fray machined edge of fabrics); selvage
+耳が遠い;耳がとおい	みみがとおい	i	0	0	poor hearing
+耳を澄ます;耳をすます	みみをすます	5	0	0	to listen carefully; to strain one's ears
+耳を貸す;耳をかす	みみをかす	5	0	0	to lend an ear to; to listen to
+耳垢;耳あか	みみあか;じこう=耳垢		0	0	earwax; cerumen
+耳障り	みみざわり		6	0	hard (on the ears); offensive (to the ear); rasping; rough
+耳飾り	みみかざり		1	0	earring
+耳栓	みみせん		0	0	earplug (for protection against noise or water)
+自ら	みずから		7	0	oneself|oneself; for oneself; personally; in person
+自らの手で	みずからのてで		0	0	with one's own hands
+鹿	しか;かせぎ;か;ろく;シカ		5	0	deer (esp. the sika deer, Cervus nippon); cervid
+鹿児島県	かごしまけん		0	0	Kagoshima prefecture (Kyushu)
+鹿追	しかおい		0	0	hinged bamboo water cup or trough, which makes a percussive sound periodically as it tips over
+湿す	しめす	5	0	0	to wet; to moisten; to dampen
+湿り	しめり		1	0	dampness; humidity; moisture
+湿る	しめる;しとる	5	6	0	to become damp; to become moist; to become wet|to lack energy; to be in a slump; to be in low spirits; to feel depressed
+湿気	しっけ;しっき		6	0	moisture; humidity; dampness
+湿気る	しける;しっける	15	0	0	to be damp; to be moist
+湿原	しつげん		4	0	marshy grassland; wetlands
+湿潤	しつじゅん		0	0	damp; moist; humid
+湿疹;湿しん	しっしん		4	0	eczema; rash
+湿性	しっせい		0	0	wet (pleurisy)
+湿地	しっち		5	0	damp ground; wetland; bog; marsh
+湿電池	しつでんち		0	0	wet cell battery
+湿度	しつど		6	0	level of humidity
+湿度計	しつどけい		0	0	hygrometer; hygrograph
+湿布	しっぷ		0	0	(wet) compress; poultice; fomentation
+実;子	み		5	0	fruit; nut|seed|(in broth) pieces of meat, vegetable, etc.|content; substance
+実り;稔り	みのり		4	0	ripening (of a crop)|crop; harvest
+実る;稔る	みのる	5	6	0	to bear fruit; to ripen
+受ける;請ける;承ける;享ける	うける;ウケる	1	6	0	to receive; to get|to catch (e.g. a ball)|to be struck by (wind, waves, sunlight, etc.)|to sustain (damage); to incur (a loss); to suffer (an injury); to feel (influence)|to undergo (e.g. surgery); to take (a test); to accept (a challenge)
+寿;壽	ことぶき		5	0	congratulations; felicitations; best wishes|longevity; long life
+寿く	ことぶく	5	0	0	to congratulate; to wish one well
+寿ぐ;言祝ぐ	ことほぐ	5	0	0	to congratulate; to wish (someone) well; to celebrate
+寿賀	じゅが		0	0	long-life celebrations, particularly the 61st, 77th and 88th birthdays
+寿司飯;すし飯;鮨飯;鮓飯	すしめし		0	0	rice seasoned with vinegar, sugar and salt, used for preparing sushi; sushi rice
+寿像	じゅぞう		0	0	statue (of a living person)
+寿盃	じゅはい		0	0	toasting; drinking to someone's health
+寿命	じゅみょう		7	0	life span
+寿齢	じゅれい		0	0	long life; age; life
+寿老人	じゅろうじん		0	0	god of longevity
+醜い;見憎い	みにくい	i	6	0	ugly; unattractive|unsightly; unseemly
+俊才;駿才;儁才	しゅんさい		0	0	prodigy; talented person; person of exceptional talent; genius
+俊足;駿足	しゅんそく		4	0	swiftness of foot; fast runner|swift horse; fleet steed|person of great talent; gifted person
+承る;受け賜る	うけたまわる	5	6	0	to hear; to be told; to know|to receive (order); to undertake; to comply; to take (a reservation, etc.)
+承継;紹継	しょうけい		1	0	succession; accession; inheritance
+承前	しょうぜん		0	0	continued (from)
+承諾	しょうだく		7	0	consent; approval; acceptance; agreement
+承知	しょうち		7	0	knowledge; awareness|consent; acceptance; assent; admitting|forgiving; pardoning; excusing
+承知の幕	しょうちのまく		0	0	agreement
+承知尽く	しょうちずく;しょうちづく		0	0	acting on mutual agreement
+承知の助;承知之助	しょうちのすけ		0	0	OK; sure; yessir!; okey dokey!
+承認	しょうにん		7	0	recognition; acknowledgement; acknowledgment; approval
+承認状	しょうにんじょう		0	0	certificate of approval
+診る	みる	1	6	0	to examine (medically)
+身	み		7	0	body|oneself|one's place; one's position|main part; meat (as opposed to bone, skin, etc.); wood (as opposed to bark); blade (as opposed to its handle)
+身から出た錆	みからでたさび		0	0	paying for one's mistakes; getting one's just deserts; suffering the consequences (of one's own actions); reaping what you sow
+身じろぎもしない	みじろぎもしない	i	0	0	didn't stir an inch; not stirring a muscle
+身じろぐ;身動ぐ	みじろぐ	5	0	0	to stir; to move
+身繕い;身づくろい	みづくろい		0	0	dressing oneself; personal grooming
+身なり;身形	みなり		6	0	dress; attire; clothing; getup
+身にしみる;身に染みる;身に沁みる	みにしみる	1	0	0	to sink deeply into one's mind; to come home to; to go to one's heart|to pierce one's body (e.g. of wind, cold, etc.)
+身の回り;身のまわり;身の廻り	みのまわり		6	0	one's personal belongings; one's vicinity; one's daily life; everyday necessities
+身の上	みのうえ		6	0	one's station in life; one's personal history; one's circumstances|one's lot; one's destiny; one's future
+身の代金;身代金	みのしろきん		0	0	ransom
+身をかがめる;身を屈める	みをかがめる	1	0	0	to stoop; to bend over
+身を投じる	みをとうじる	1	0	0	to throw oneself (into an activity)
+身寄り;身より	みより		6	0	relative; relation
+身近	みぢか		6	0	near oneself; close to one; familiar
+身空	みそら		0	0	body; one's fortune
+身元;身許;身もと	みもと		7	0	person's identity; ID; past; background
+身元確認	みもとかくにん		0	0	identification; background check; identity confirmation
+身構え;身がまえ	みがまえ		1	0	posture; attitude
+身丈	みたけ		0	0	length (of clothing)
+身振り;身ぶり;身振	みぶり		6	0	gesture; gesticulation; motion
+身震い;身振い;身ぶるい	みぶるい		1	0	shivering (with cold); trembling (with fear); shuddering
+身代わり;身代り;身替わり;身替り	みがわり		4	0	substitution (for someone else); substitute; stand-in; scapegoat
+身投げ	みなげ		5	0	throwing oneself (e.g. into the water to commit suicide)
+身内;身うち	みうち		7	0	relatives; one's family|friends; members of the same organization|followers; henchmen|one's whole body
+身分	みぶん		7	0	(social) standing; status; position; rank|identity; birth; origin|one's circumstances; one's means
+身分証明書	みぶんしょうめいしょ		4	0	identification papers; ID; piece of identification; identity document
+身柄	みがら		7	0	one's person
+水	みず;み		7	0	water (esp. cool, fresh water, e.g. drinking water)|fluid (esp. in an animal tissue); liquid|flood; floodwaters|water offered to wrestlers just prior to a bout|break granted to wrestlers engaged in a prolonged bout
+水掛け論;水かけ論;水掛論	みずかけろん		0	0	endless argument; pointless argument; fruitless dispute; futile discussion
+水溜り;水たまり;水溜まり;水溜	みずたまり		1	0	puddle; pool of water
+水をさす;水を注す;水を差す	みずをさす	5	0	0	to pour water (into); to dilute with water|to hinder; to hamper; to throw cold water on; to put a damper on
+水菓子	みずがし		0	0	jelly dessert|fruit
+水割り	みずわり		4	0	cutting an alcoholic beverage (usu. whisky or shōchū); diluting an alcoholic beverage; cut drink; diluted drink
+水気;水け	みずけ;すいき=水気		4	0	water content; moisture; juiciness; dampness|water vapor (vapour); steam|dropsy; edema; oedema
+水玉	みずたま		1	0	drop of water|polka dots
+水玉模様	みずたまもよう		0	0	polka dots
+水際;水ぎわ	みずぎわ		1	0	beach; water's edge|coastline; national border; before entering the country
+水撒き;水まき	みずまき		0	0	watering; sprinkling
+水子;稚子;若子	みずこ;みずご;ちし=稚子		0	0	aborted, stillborn or miscarried foetus (fetus)
+水子供養	みずごくよう		0	0	memorial service to appease an aborted foetus
+水煮	みずに		0	0	boil in water
+水車	すいしゃ;みずぐるま		1	0	water wheel|water turbine; hydraulic turbine
+水商売	みずしょうばい		1	0	chancy trade or business with uncertain profitability|night entertainment business (e.g. hostess bar); nightlife business
+水色	みずいろ		6	0	light blue; pale blue; aqua
+水浸し;水びたし	みずびたし		1	0	submersion; inundation; being flooded
+水炊き;水たき;水炊	みずたき;みずだき=水炊き,水炊		0	0	food (esp. chicken and vegetables) boiled in plain water (or sometimes dashi, etc.) and served with dipping sauce (esp. ponzu)
+水かさ;水嵩	みずかさ		1	0	volume of water (in a river, pond, flood, etc.)
+水増し	みずまし		6	0	dilution; watering down|inflation (of budget, claim, etc.); padding
+水着	みずぎ		6	0	bathing suit; swimsuit; swimmers
+水柱	みずばしら;すいちゅう		0	0	column of water; water column
+水虫	みずむし		1	0	athlete's foot|water boatman (esp. species Hesperocorixa distanti)|Asellus hilgendorfi (species of aquatic sowbug)
+水芭蕉	みずばしょう		0	0	Asian skunk cabbage (Lysichiton camtschatcense)
+水瓶;水がめ;水甕	みずがめ		1	0	water jug
+水瓶座;みずがめ座	みずがめざ		0	0	Aquarius (constellation); the Water Carrier; the Water Bearer
+水泡;水沫	すいほう=水泡;みなわ		1	0	foam; bubble|nothing
+水無月	みなづき;みなつき		0	0	June; sixth month of Gregorian calendar|triangles of sweet rice jelly topped with adzuki beans (eaten in the sixth month)
+水面	すいめん;みなも		7	0	water's surface
+水揚げ;水あげ	みずあげ		4	0	landing; unloading (e.g. a ship)|catch (of fish); takings|sales (of a shop)|defloration (e.g. of a geisha)|preservation (of cut flowers, in ikebana)
+水疱瘡;水ぼうそう	みずぼうそう		0	0	chickenpox; chicken pox
+瑞々しい;瑞瑞しい;水々しい;水水しい	みずみずしい	i	5	1	fresh and youthful; lively; vibrant; vivacious
+瑞穂の国	みずほのくに		0	0	Japan, the Land of Abundant Rice
+西	にし		7	0	west
+西アフリカ	にしアフリカ		0	0	West Africa
+西ドイツ	にしドイツ		4	0	West Germany (1949-1990); Federal Republic of Germany
+西ヨーロッパ	にしヨーロッパ		0	0	Western Europe
+西瓜;水瓜	すいか;スイカ		5	1	watermelon (Citrullus lanatus)
+西欧	せいおう		7	0	Western Europe|the West; the Occident; Europe
+西海岸	にしかいがん		0	0	west coast
+西岸	せいがん		0	0	west coast; west bank
+西寄り	にしより		0	0	westerly
+西経	せいけい		0	0	west longitude
+西口	にしぐち		5	0	west entrance
+西向き	にしむき		0	0	facing west
+西側	にしがわ		5	0	west side; west bank
+西南	せいなん;にしみなみ		4	0	south-west
+西南西	せいなんせい		1	0	west-southwest
+西日;西陽	にしび		1	0	westering sun; setting sun
+西半球	にしはんきゅう		0	0	western hemisphere; the Occident
+西部	せいぶ		7	0	western part; the west (of a region)|the West (United States)
+西部劇	せいぶげき		0	0	western (film genre)
+西風	にしかぜ;せいふう		1	0	west wind
+西北	せいほく;にしきた		1	0	north-west
+西北西	せいほくせい		1	0	west-northwest
+西洋	せいよう		7	0	the West; the Occident; Western countries
+西洋松露	せいようしょうろ		0	0	(European) truffle
+西洋人	せいようじん		6	0	Western people
+西洋葱	せいようねぎ		0	0	leek (edible plant, Allium porrum)|chive (edible plant, Allium schoenoprasum)
+西暦	せいれき		6	0	Common Era; CE; Christian Era; anno domini|Western (Gregorian) calendar
+占地;湿地	しめじ;シメジ		0	1	Lyophyllum shimeji (species of edible mushroom)|euagaric fungus (in grocery stores, usu. refers to cultivated field mushrooms, etc.)
+穿ちすぎた	うがちすぎた		0	0	farfetched
+穿山甲	せんざんこう;センザンコウ		0	1	pangolin; scaly anteater
+穿刺	せんし		0	0	paracentesis; centesis; puncture; tap
+穿通	せんつう		0	0	penetration
+双六;双陸;雙六;壽語録;寿語録	すごろく;すぐろく=双六,雙六		0	0	race game (board game where the object is to reach the goal first)|trad. Japanese board games played with dice, esp. ban-sugoroku
+掃討;掃蕩;剿討;掃盪	そうとう		4	0	cleaning up; sweeping up; mopping up
+操	みさお;そう		4	0	fidelity; honour; honor; constancy|chastity (of a woman); faithfulness (e.g. to one's husband)
+替え;換え;代え	かえ;がえ		4	0	change; alteration; substitute; spare|rate of exchange
+替え玉;替玉	かえだま		5	0	proxy; ringer; substitute; double|second serving of noodles (to add to previously purchased ramen)
+短い;短かい	みじかい	i	6	0	short|brief
+短歌	たんか;みじかうた		7	0	tanka; 31-mora Japanese poem
+帝;御門	みかど;ごもん=御門		5	0	emperor (of Japan); mikado|(the gates of an) imperial residence
+汀;渚;水際	みぎわ		0	0	water's edge; shore; waterside
+汀線	ていせん;みぎわせん		0	0	shoreline; beach line
+店じまい;店仕舞い;店仕舞;店閉まい	みせじまい		0	0	closing up shop (for the day)|stopping business; going out of business
+店先;店さき	みせさき		4	0	storefront; shopfront
+店番;見世番	みせばん		1	0	tending a store|salesperson; sales clerk; shop assistant
+都;京	みやこ		7	0	capital (esp. Kyoto, Japan's former capital); seat of government|capital (of music, fashion, etc.); city (e.g. of light)|location of the Imperial Palace
+都風	みやこふう		0	0	city style; metropolitan
+都落ち	みやこおち		0	0	leaving (fleeing) the capital
+土産	みやげ		7	0	local specialty or souvenir bought as a gift while travelling|present brought by a visitor|something unpleasant that one is given (e.g. an illness while on vacation); unwelcome gift; disservice
+導き	みちびき		1	0	guidance
+導き出す;導きだす	みちびきだす	5	1	0	to draw (conclusion); to deduce; to derive
+導く	みちびく	5	5	0	to guide; to lead; to show the way; to conduct|to derive; to deduce
+道;途;路;径	みち		7	0	road; path; street; lane|route; way|distance; journey|road (e.g. to victory); course|way (of living, proper conduct, etc.); moral principles
+道ならぬ	みちならぬ		0	0	immoral
+道ならぬ恋	みちならぬこい		0	0	illicit love affair
+道のり;道程	みちのり;どうてい=道程		4	0	distance; journey; itinerary|path (e.g. to one's goal); way; process; route
+道筋	みちすじ		5	0	path; route; itinerary
+道行き;道行	みちゆき		0	0	going down the road; travelling; traveling|lyric composition describing scenery a traveler sees on the way (traveller)|eloping
+道行く	みちゆく	5	0	0	to walk down the road
+道端;道ばた	みちばた		6	0	roadside; wayside
+道標	どうひょう;みちじるし		1	0	guidepost; signpost
+道連れ;道づれ	みちづれ		1	0	fellow traveler; fellow traveller; travelling companion|taking someone along unwillingly (e.g. in death); forcing to take part
+南	みなみ		7	0	south
+南アジア	みなみアジア		0	0	South Asia
+南アフリカ	みなみアフリカ		5	0	South Africa
+南クリル	みなみクリル		0	0	South Kuril (Islands)
+南回帰線	みなみかいきせん		0	0	Tropic of Capricorn
+南寄り	なんより;みなみより		1	0	southerly (wind); from the south
+南口	みなみぐち		4	0	south entrance
+南向き	みなみむき		0	0	facing south; southern exposure
+南シナ海;南支那海	みなみシナかい=南シナ海;みなみしなかい=南支那海		0	0	South China Sea
+南十字星	みなみじゅうじせい		0	0	Southern Cross (asterism formed with the brightest four stars of the constellation Crux)
+南太平洋	みなみたいへいよう		0	0	South Pacific
+南半球	みなみはんきゅう		1	0	southern hemisphere
+南風	なんぷう;みなみかぜ;はえ		1	0	south wind; southerly wind
+２０;二十;廿;弐拾;二〇;卄	にじゅう;はた=二十		5	0	twenty; 20
+二十日鼠;廿日鼠	はつかねずみ;ハツカネズミ		0	1	house mouse (Mus musculus)
+二十日大根;廿日大根	はつかだいこん;ハツカダイコン		0	1	radish (Raphanus sativus var. sativus)
+韮;韭	にら;みら;かみら;ニラ		0	1	Chinese chive; garlic chive (Allium tuberosum)
+認める	みとめる	1	6	0	to recognize; to recognise; to observe; to notice|to deem; to judge; to assess|to approve; to deem acceptable; to allow|to admit; to accept; to confess (to a charge)|to watch steadily; to observe carefully
+蠅;蝿	はえ;ハエ		5	1	fly (any insect of infraorder Muscomorpha)|person of no worth; pisher; scrub
+すき焼き;すき焼;鋤焼き;鋤焼;剥焼;寿喜焼	すきやき;スキヤキ		5	0	sukiyaki; thin slices of beef, cooked with various vegetables in a table-top cast-iron pan
+板	いた		7	0	board; plank|sheet (of metal); plate (of glass); pane; slab|cutting board; chopping board|chef (esp. of high-end Japanese cuisine); cook|stage (i.e. at a theatre)
+板挟み;板挾み;板ばさみ	いたばさみ		0	0	being stuck between a rock and a hard place; being in a dilemma; being torn between conflicting demands
+板金屋	ばんきんや		0	0	sheet metal worker
+板紙	いたがみ		1	0	cardboard; paperboard; pasteboard
+板前	いたまえ		1	0	chef (esp. of high-end Japanese cuisine); cook|area of a kitchen that contains the chopping board
+板締	いたじめ		0	0	method of making patterns via pressing cloth between carved boards
+板塀	いたべい		0	0	wooden fence; board fence
+版画;板画	はんが		7	0	woodcut; woodblock print; art print
+版元;板元	はんもと		1	0	publisher
+避く	さく	5	0	0	to avoid
+避暑	ひしょ		6	0	escaping the summer heat; going somewhere cooler during the summer; summering
+避暑地	ひしょち		0	0	place that is cool in the summer; place one goes to escape the heat of summer; summer retreat
+避難	ひなん		7	0	taking refuge; finding shelter; evacuation; escape
+避難訓練	ひなんくんれん		0	0	disaster drill
+避難者	ひなんしゃ		0	0	evacuee
+避妊	ひにん		7	0	contraception
+避雷針	ひらいしん		0	0	lightning rod
+微塵	みじん;びじん		3	0	particle; atom; little piece|not at all; not the slightest
+微塵子;水蚤	みじんこ;ミジンコ		0	1	water flea (Daphnia spp.)
+みじん切り;微塵切り	みじんぎり		3	0	finely chopped (cooking)
+眉間	みけん		0	0	brow; glabella; middle forehead; area between the eyebrows
+美空	みそら		0	0	beautiful sky
+不見転芸者	みずてんげいしゃ		0	0	loose geisha
+夫婦連れ	ふうふづれ;めおとづれ;みょうとづれ		0	0	husband and wife travelling together (traveling)
+変わり目;変り目;替わり目;替り目;変目	かわりめ		1	0	turning point; change; transition; turn (of the tide, century, etc.)
+峰;嶺;峯	みね		6	0	peak; summit; ridge; top|back of a blade
+没;歿	ぼつ		1	0	death|rejection (of a manuscript, etc.)|lacking; without
+没年;歿年	ぼつねん		1	0	year of a person's death|one's age at death
+磨き砂	みがきずな		0	0	polishing sand
+磨き紙	みがきがみ		0	0	emery paper
+磨き上げる	みがきあげる	1	0	0	to polish up; to shine up
+磨き粉	みがきこ		0	0	polishing powder
+磨く;研く;琢く	みがく	5	5	0	to polish; to shine; to brush (e.g. teeth); to grind (e.g. lens)|to refine (e.g. a skill); to improve; to cultivate
+満たす;充たす	みたす	5	7	0	to satisfy (conditions, one's appetite, etc.); to meet (e.g. demands); to fulfill; to gratify|to fill (e.g. a cup); to pack; to supply
+満ち干;満干	みちひ;まんかん=満干		0	0	ebb and flow
+満ち引き;満引き	みちひき		0	0	ebb and flow
+満足;滿足	まんぞく		7	0	satisfaction; contentment; gratification|sufficient; satisfactory; enough; adequate|satisfying (an equation)
+満潮;満ち潮	まんちょう=満潮;みちしお		1	0	high tide; high water; full tide
+味覚	みかく		6	0	taste; palate; sense of taste
+味噌	みそ		6	0	miso; fermented condiment usu. made from soybeans|innards (from crabs, shrimps, etc.) resembling miso|key (main) point; good part (of something)|weakling; weak person|try
+味噌汁;みそ汁	みそしる		5	0	miso soup
+味方;身方;御方	みかた		7	0	friend; ally; supporter|taking sides with; supporting; standing by; backing up
+味醂;味淋	みりん		0	1	mirin; type of sweet rice wine used in cooking
+未解決	みかいけつ		4	0	unsettled; pending; unresolved
+未解決問題	みかいけつもんだい		0	0	unresolved problem
+未開	みかい		6	0	uncivilized; uncivilised; primitive; savage|undeveloped (land); unexplored (territory, field, etc.)|unbloomed (flower)
+未開墾	みかいこん		0	0	uncultivated
+未開墾地	みかいこんち		0	0	virgin soil; uncultivated land
+未開拓	みかいたく		1	0	undeveloped (area); unexplored (field of study); wild (areas); untapped area
+未開拓地	みかいたくち		0	0	undeveloped area
+未開発	みかいはつ		1	0	undeveloped (countries); backward; unentered
+未確定	みかくてい		0	0	unsettled; pending
+未確認飛行物体	みかくにんひこうぶったい		0	0	unidentified flying object; UFO
+未刊	みかん		0	0	unpublished
+未刊行	みかんこう		0	0	unpublished
+未完	みかん		1	0	incomplete; unfinished
+未完成	みかんせい		1	0	incompletion; incomplete; unfinished
+未帰還者	みきかんしゃ		0	0	unrepatriated person
+未記入	みきにゅう		0	0	blank (book)
+未教育	みきょういく		0	0	untrained
+未経過	みけいか		0	0	unexpired
+未経験	みけいけん		1	0	inexperienced
+未経験者	みけいけんしゃ		0	0	inexperienced person
+未決	みけつ		1	0	pending; undecided|unconvicted; awaiting judgement
+未決監	みけつかん		0	0	detention prison
+未決済	みけっさい		0	0	outstanding (account)
+未決算	みけっさん		0	0	outstanding (account)
+未決囚	みけつしゅう		0	0	unconvicted prisoner; prisoner under trial
+未決定	みけってい		0	0	undecided
+未見	みけん		0	0	not yet seen; unseen; unacquainted; unknown
+未公表	みこうひょう		0	0	not yet officially announced
+未耕地	みこうち		0	0	uncultivated land
+未墾	みこん		0	0	uncultivated; wild
+未墾地	みこんち		0	0	uncultivated land
+未婚	みこん		6	0	unmarried; not yet married
+未婚者	みこんしゃ		0	0	unmarried person
+未済	みさい		0	0	executory; unpaid
+未使用	みしよう		0	0	unused
+未収	みしゅう		1	0	accrued; outstanding
+未収載	みしゅうさい		0	0	unlisted
+未収入金	みしゅうにゅうきん		0	0	accounts receivable
+未就学児童	みしゅうがくじどう		0	0	preschool child
+未熟	みじゅく		6	0	unripe; green|inexperienced; immature; unskilled
+未熟児	みじゅくじ		4	0	premature baby
+未熟者	みじゅくもの		0	0	green hand; novice
+未処置	みしょち		0	0	untreated
+未処分	みしょぶん		0	0	unsettled; unfinished; undivided (profits)
+未消化	みしょうか		0	0	undigested (food)|unfulfilled (orders); unused (funds)
+未詳	みしょう		0	0	unknown; unidentified
+未信者	みしんじゃ		0	0	unbeliever; inquirer
+未進	みしん		0	0	nonpayment of tribute
+未遂	みすい		7	0	failed attempt (at a crime, suicide, etc.)
+未遂罪	みすいざい		0	0	attempted crime
+未成	みせい		0	0	uncompleted; unfinished; crude
+未成年者	みせいねんしゃ		3	0	minor; person under age
+未成品	みせいひん		0	0	unfinished goods
+未製品	みせいひん		0	0	unfinished article
+未設	みせつ		0	0	uninstalled; projected
+未然	みぜん		6	0	before it happens; previously
+未然に防ぐ	みぜんにふせぐ	5	0	0	to prevent; to take precautions
+未然形	みぜんけい		0	0	nai stem (of a Japanese verb); irrealis form; imperfective form
+未組織	みそしき		0	0	unorganized; unorganised
+未知	みち		6	0	not yet known; unknown; strange
+未知数	みちすう		4	0	(an) unknown; unknown number; variable|unknown quantity; not yet known
+未着	みちゃく		0	0	not yet arrived
+未着手	みちゃくしゅ		0	0	(work) not yet started
+未定	みてい		7	0	not yet fixed; undecided; pending
+未定義	みていぎ		0	0	undefined; unspecified
+未定稿	みていこう		0	0	unfinished manuscript
+未登記	みとうき		0	0	unregistered
+未踏査	みとうさ		0	0	unexplored
+未読	みどく		0	0	unread
+未届け	みとどけ		0	0	failing to report; unreported; not officially registered (e.g. spouse)
+未納	みのう		6	0	payment default; overdue on a payment
+未配当	みはいとう		0	0	undivided (profits)
+未発見	みはっけん		0	0	undiscovered; not found; unexplored
+未発行	みはっこう		0	0	unissued
+未発達	みはったつ		0	0	undeveloped
+未発表	みはっぴょう		4	0	unpublished; not yet announced
+未払い;未払	みはらい;みばらい		4	0	unpaid; overdue
+未払い込み	みはらいこみ		0	0	not paid up (capital)
+未払費用	みはらいひよう		0	0	accrued expenses
+未聞	みもん		0	0	unheard
+未亡人	みぼうじん		4	0	widow
+未満	みまん		5	0	less than; under; below
+未明	みめい		7	0	early dawn; grey of morning; gray of morning
+未来	みらい		7	0	the future (usually distant)|future tense|the world to come
+未来完了	みらいかんりょう		0	0	future perfect tense
+未来型	みらいがた		0	0	futuristic
+未来指向;未来志向	みらいしこう		0	0	future oriented
+未来像	みらいぞう		0	0	vision of the future
+未来派	みらいは		1	0	futurism
+未了	みりょう		1	0	unfinished; unfilled (order); unexecuted
+未練	みれん		6	0	lingering attachment; lingering affection; regret; reluctance
+魅了	みりょう		4	0	fascination|to charm; to fascinate; to mesmerize
+魅力	みりょく		7	0	charm; fascination; glamour; glamor
+魅力的	みりょくてき		3	0	charming; fascinating; attractive
+魅惑	みわく		6	0	attraction; fascination; lure; captivation
+巳	み;し		5	0	the Snake (sixth sign of the Chinese zodiac); the Serpent
+巳年;へび年;ヘビ年	みどし=巳年;へびどし=巳年,へび年;ヘビどし=ヘビ年		0	0	year of the Snake
+密会	みっかい		1	0	clandestine meeting
+密教	みっきょう		1	0	esoteric Buddhism; Tantric Buddhism; Vajrayana; secret Buddhist teachings
+密航	みっこう		4	0	smuggling (people); stowing away
+密告	みっこく		1	0	anonymous report; (secret) information; tip-off; informing (against)
+密室	みっしつ		5	0	locked room|secret room
+密集	みっしゅう		6	0	crowding together; clustering together; close formation; swarm
+密接;蜜接	みっせつ		7	0	close (relationship, connection, etc.); intimate; near|close (together)
+密着	みっちゃく		4	0	close adhesion; sticking firmly to; being glued to|relating closely to; having relevance to|contact printing
+密通	みっつう		0	0	adultery; misconduct; intrigue; criminal connection
+密度	みつど		6	0	density
+密売	みつばい		6	0	smuggling; bootlegging; illicit trade
+密売品	みつばいひん		0	0	smuggled goods; contraband
+密封	みっぷう		1	0	hermetically seal; sealing (e.g. envelope)
+密閉	みっぺい		1	0	shutting tightly; making airtight; sealing hermetically
+密輸	みつゆ		7	0	smuggling; contraband trade
+密猟	みつりょう		4	0	poaching
+密猟者	みつりょうしゃ		0	0	poacher
+密令	みつれい		0	0	secret orders
+蜜柑	みかん;ミカン		5	1	mandarin (esp. the satsuma mandarin (Citrus unshiu)); mandarin orange; tangerine; clementine|citrus (Citrus spp.)
+蜜柑畑;みかん畑	みかんばたけ		0	0	mandarin plantation
+蜜蜂	みつばち;みちばち;ミツバチ		0	1	honeybee (Apis sp.); honey bee
+脈;脉	みゃく		6	0	pulse|vein|chain (of mountains, etc.)|hope|thread (of an argument)
+脈打つ	みゃくうつ	5	0	0	to pound (e.g. heart); to pulse (e.g. vein); to pulsate
+脈動	みゃくどう		0	0	pulsation; pulsatory motion
+脈絡	みゃくらく		6	0	logical connection; chain of reasoning; coherence; context|blood vessel
+脈搏数	みゃくはくすう		0	0	pulse rate
+妙	みょう		7	0	strange; weird; odd; curious|wonder; mystery; miracle; excellence|cleverness; adroitness; knack; skill
+妙案	みょうあん		1	0	ingenious idea; excellent plan; bright idea
+妙技	みょうぎ		1	0	exquisite skill; wonderful performance
+妙手	みょうしゅ		1	0	spectacular move (chess, shogi, etc.); brilliant move|expert; virtuoso; master
+妙味	みょうみ		1	0	exquisiteness; charm; beauty; nice point|advantage; profit; gain
+妙薬	みょうやく		1	0	wonder drug; miracle cure; elixir
+民意	みんい		5	0	popular will; will of the people
+民営	みんえい		5	0	private management
+民営化	みんえいか		4	0	privatization; privatisation
+民営化企業	みんえいかきぎょう		0	0	privatized business; privatised business
+民家	みんか		5	0	private house
+民間	みんかん		7	0	private; non-governmental; non-official; civilian|folk; popular
+民間航空機	みんかんこうくうき		0	0	private aircraft
+民間人	みんかんじん		0	0	private citizen; civilian
+民間飛行	みんかんひこう		0	0	civil aviation
+民業	みんぎょう		1	0	private enterprise
+民芸	みんげい		4	0	folk craft; folk art
+民芸品	みんげいひん		0	0	(article of) folk craft
+民権	みんけん		1	0	civil rights
+民戸	みんこ		0	0	private house
+民国	みんこく		0	0	(Republic of) China (i.e. Taiwan)
+民事	みんじ		5	0	civil affairs; civil case
+民事裁判	みんじさいばん		0	0	civil trial
+民事事件	みんじじけん		0	0	civil case
+民事上	みんじじょう		0	0	civil
+民事訴訟	みんじそしょう		0	0	civil action; civil suit; civil proceedings
+民事的	みんじてき		0	0	civil
+民主	みんしゅ		7	0	democracy; popular sovereignty|Democratic Party (esp. DPJ)
+民主化	みんしゅか		0	0	democratization; democratisation
+民主化運動	みんしゅかうんどう		0	0	democratic movement; movement towards democracy
+民主活動家	みんしゅかつどうか		0	0	democratic activist
+民主国	みんしゅこく		4	0	democratic state
+民主主義	みんしゅしゅぎ		5	0	democracy
+民主政治	みんしゅせいじ		0	0	democratic government
+民主政体	みんしゅせいたい		0	0	democratic form of government
+民主的	みんしゅてき		5	0	democratic
+民主党	みんしゅとう		5	0	Democratic Party (esp. DPJ or US Democratic Party)|Constitutional Democratic Party of Japan
+民主党全国委員会	みんしゅとうぜんこくいいんかい		0	0	Democratic National Committee (US); DNC
+民需	みんじゅ		4	0	private demand
+民需品	みんじゅひん		0	0	consumer goods
+民衆	みんしゅう		7	0	people; populace; masses
+民衆駅	みんしゅうえき		0	0	railway station built with government and popular support
+民衆的	みんしゅうてき		0	0	popular
+民宿	みんしゅく		4	0	pension; guesthouse; bed and breakfast; private home providing lodging for travelers (travellers)
+民情	みんじょう		0	0	condition (sentiment) of the people
+民心	みんしん		1	0	popular sentiment
+民人	みんじん		0	0	the people; the public
+民数記	みんすうき		0	0	Numbers (book of the Bible)
+民政	みんせい		4	0	civil administration; civil government|politics focused on the promotion of public welfare
+民政長官	みんせいちょうかん		0	0	civil governor
+民生	みんせい		5	0	public welfare; the people's livelihood
+民生委員	みんせいいいん		1	0	district welfare officer
+民選	みんせん		0	0	popular election
+民俗学	みんぞくがく		0	0	folklore studies; folkloristics
+民族意識	みんぞくいしき		0	0	national consciousness
+民族学	みんぞくがく		0	0	ethnology
+民族学者	みんぞくがくしゃ		0	0	ethnologist
+民族史	みんぞくし		0	0	history of a people
+民族自決	みんぞくじけつ		4	0	self-determination of peoples
+民族主義	みんぞくしゅぎ		5	0	nationalism
+民族宗教	みんぞくしゅうきょう		0	0	ethnic religion
+民族精神	みんぞくせいしん		0	0	racial spirit; national spirit
+民族大虐殺	みんぞくだいぎゃくさつ		0	0	racial genocide
+民族的	みんぞくてき		0	0	ethnic; racial; national
+民団	みんだん		1	0	foreign-settlement corporation
+民度	みんど		0	0	cultural standard (of the people); moral standard; cultural level; social manners|standard of living
+民徳	みんとく		0	0	national morality
+民風	みんぷう		0	0	national customs
+民福	みんぷく		0	0	national welfare
+民兵	みんぺい		5	0	militia; militiaman
+民法	みんぽう		7	0	civil law; civil code
+民望	みんぼう		0	0	hopes of the people
+民本主義	みんぽんしゅぎ		0	0	politics of the people (democratic theory of Sakuzō Yoshino, 1878-1933)
+民約説	みんやくせつ		0	0	social-contract theory
+民有	みんゆう		1	0	private ownership
+民謡	みんよう		7	0	folk song; popular song
+民利	みんり		0	0	people's interests
+民力	みんりょく		0	0	national manpower
+民論	みんろん		0	0	public opinion
+民話	みんわ		6	0	folk tale; folktale; folk story; folklore
+民譚集	みんだんしゅう		0	0	collection of folk stories
+婿;聟;壻	むこ		6	0	husband; groom|(one's) son-in-law
+婿選び	むこえらび		0	0	search for a husband for one's daughter
+婿養子;ムコ養子	むこようし=婿養子;ムコようし=ムコ養子		0	0	son-in-law taken (adopted) into family
+冥福;めい福	めいふく;みょうふく=冥福		3	0	happiness in the next world
+冥利	みょうり		1	0	providence; luck; favor; favour
+名目	めいもく;みょうもく		7	0	name; title; appellation; (something) nominal|(under the) pretext (of); pretense
+明星	みょうじょう		1	0	morning star; Venus|preeminent person (within their own field); star (of the stage, silver screen, etc.)
+明朝	みょうちょう		6	0	tomorrow morning
+明晩	みょうばん		5	0	tomorrow evening
+木菟;角鴟;木兎;鴟鵂	みみずく=木菟,角鴟,鴟鵂;みみづく=木菟,角鴟,鴟鵂;ずく=木菟;つく=木菟,木兎;ミミズク		0	1	horned owl
+勿れ;莫れ;毋れ;无れ	なかれ		0	1	must not; do not
+勿体;物体	もったい		0	0	superior airs; air of importance|overemphasis
+勿体ぶる;勿体振る	もったいぶる	5	0	1	to put on airs; to assume importance
+勿論	もちろん		5	1	of course; certainly; naturally
+乱す;紊す	みだす	5	6	0	to throw into disorder; to disarrange; to disturb (order, peace, etc.); to corrupt (public morals)
+乱れる;紊れる	みだれる	1	6	0	to be disordered; to be disarranged; to be disarrayed; to be disheveled|to be discomposed; to be upset; to get confused; to be disturbed|to lapse into chaos (due to war, etc.)
+乱れ髪;みだれ髪	みだれがみ		0	0	disheveled hair; unravelled hair
+陵	みささぎ;みはか;りょう		5	0	imperial mausoleum; Emperor's tomb|big hill
+緑;翠	みどり		7	0	green|greenery (esp. fresh verdure)
+みどりの日;緑の日	みどりのひ		0	0	Greenery Day (national holiday; May 4)
+緑色;みどり色;翠色	みどりいろ;りょくしょく=緑色;すいしょく=翠色		6	0	green; emerald green; green color of new foliage; verdure
+巫女寄せ	みこよせ		0	0	spiritism; necromancy; sorcery
+拿捕;だ捕;拏捕	だほ		0	0	capture; seizure|military capture of a foreign vessel; making a prize of
+桿菌;杆菌	かんきん		0	0	bacillus
+漲る	みなぎる	5	0	1	to rise high (of water); to overflow; to swell|to be filled with (emotion, energy, etc.); to be bursting with; to be brimming with; to pervade (of an atmosphere, feeling, etc.)
+禊	みそぎ		0	0	purification ceremony (performed with water); ritual purification; ablutions
+茗荷	みょうが		1	0	Japanese ginger (Zingiber mioga)
+蚯蚓	みみず;めめず;きゅういん;ミミズ		0	1	earthworm
+鑿	のみ		0	1	chisel
+鑿井;さく井;削井	さくせい		0	0	well drilling
+鑿岩機;削岩機	さくがんき		0	0	rock drill; pneumatic drill; jackhammer
+霙	みぞれ		0	1	sleet|daikon shavings; grated daikon|shaved ice topped with honey
+鯣;寿留女	するめ;スルメ		0	1	dried squid; dried cuttlefish|Japanese common squid (Todarodes pacificus)|(thing that) grows on one over time
+鷦鷯;三十三才	みそさざい;しょうりょう;さざき;ささぎ;さざい;みそさんざい;ミソサザイ		0	1	winter wren (Troglodytes troglodytes)
+右側	みぎがわ;うそく		6	0	right side; right-hand side
+右端;右はし	みぎはし;うたん=右端		1	0	right end; right edge
+幹	みき;かん		7	0	(tree) trunk; (arrow) shaft; (tool) handle; backbone
+見栄;見栄え;見映;見映え;見え	みえ=見栄,見え;みばえ=見栄,見栄え,見映,見映え		6	0	airs; pretensions; show; ostentation
+溝	みぞ;どぶ		7	0	ditch; drain; gutter; trench|groove; tread|gap (between people, countries, etc.); gulf
+三;３;参;弎	さん;み		7	0	three|tri-
+三七日	みなぬか;みなのか;さんしちにち		0	0	21st day after death; 21st day after birth
+三組;３組	さんくみ;みくみ		0	0	set of three; three sets; three classes
+耳たぶ;耳朶	みみたぶ;じだ=耳朶		0	0	earlobe
+駿馬	しゅんめ;しゅんば		0	0	swift horse
+壬	じん;みずのえ		0	0	9th in rank; ninth sign of the Chinese calendar
+水鳥	すいちょう;みずとり;みずどり		4	0	waterfowl; water bird; shorebird
+水薬	すいやく;みずぐすり		0	0	potion; liquid medicine
+西方	せいほう;さいほう;にしがた		4	0	western direction|Western Pure Land (Amitabha's Buddhist paradise)|western fighter in a match (e.g. sumo)
+店;見世	みせ		5	0	store; shop; establishment; restaurant
+兎欠;兎唇;兎脣;兎口;欠唇;三つ口	いぐち=兎欠,兎唇,兎脣,欠唇;としん=兎唇,兎脣;みつくち=兎唇,兎口,三つ口;とけつ=兎欠		0	0	harelip; cleft lip
+南西	なんせい;みなみにし		7	0	southwest
+南側	みなみがわ;なんそく		5	0	south side
+南東	なんとう;みなみひがし		7	0	southeast
+鳩尾;水落;水落ち	みぞおち;みずおち		0	1	pit of the stomach; solar plexus|place where water falls
+避ける;除ける	さける=避ける;よける	1	5	0	to avoid (physical contact with)|to avoid (situation)|to ward off; to avert|to put aside; to move out of the way
+夫婦	ふうふ;めおと;みょうと		7	0	married couple; husband and wife; man and wife|his and hers; pair of objects, one larger (for man), one smaller (for woman)
+未曾有;未曽有	みぞう		0	0	unprecedented; unheard-of; record-breaking
+密入国	みつにゅうこく;みつにゅうごく		6	0	smuggling oneself into a country; illegal immigration
+明後日	あさって;みょうごにち		5	0	day after tomorrow
+明日	あした;あす;みょうにち		7	0	tomorrow|near future
+憤怒;忿怒	ふんぬ;ふんど		0	0	anger; rage; resentment; indignation
+癸	き;みずのと		0	0	10th in rank; tenth sign of the Chinese calendar
+英知;叡智;叡知;英智;睿智	えいち		4	0	wisdom; intelligence; intellect
+襟;衿;領	えり		6	0	collar; lapel; neckband; neck|nape of the neck; scruff of the neck
+替え歌;替歌	かえうた		1	0	parody (of a song); new lyrics to an old melody; song parody
+換える;替える;代える	かえる	1	6	0	to replace|to exchange; to interchange|to substitute
+代わり;替わり;代り;替り	かわり		7	0	substitute; replacement; substituting; replacing|stand-in; proxy; alternate; deputy|compensation; exchange; return|another helping; second helping; seconds; refill|upcoming program; upcoming programme
+替わる;代わる;換わる;替る;代る;換る	かわる	5	6	0	to succeed; to relieve; to replace|to take the place of; to substitute for; to take over for; to represent|to be exchanged; to change (places with); to switch
+明々後日;明明後日	しあさって;みょうみょうごにち		0	0	in three days' time; two days after tomorrow
+承引	しょういん		0	0	consent; acceptance; agreement
+承服;承伏	しょうふく		1	0	accepting; consenting; agreeing; submission
+寿司;鮓;鮨	すし		6	0	sushi; anything made with vinegared rice (may also contain vegetables, spices, fish, or other delicacies)
+すし詰め;鮨詰め;寿司詰め;鮨詰	すしづめ		0	0	jam-packed; packed in like sardines
+使い捨て;遣い捨て;使い捨	つかいすて;つかいずて		6	0	throwaway; disposable; single-use
+使いどころ;使い所;使い処	つかいどころ		0	0	use
+使いやすい;使い易い	つかいやすい	i	0	0	easy to use
+二十歳;２０歳;二十;廿	はたち		5	0	20 years old
+二十日;２０日;廿日	はつか		5	0	twentieth day of the month|twenty days
+板金;鈑金;板銀	ばんきん=板金,鈑金;いたがね=板金,板銀		1	0	sheet metal; metal plate
+響き;響	ひびき		7	0	echo; reverberation|sound (esp. the distinctive sound of an object or activity, e.g. rain, gun, gallop, drum); noise|quality of a sound (e.g. a fine phrase, clear voice, resonant bell); feeling of a sound; emotion or feeling inspired by something heard or read
+憤懣;忿懣	ふんまん		0	0	anger; resentment; indignation; chagrin
+没後;歿後	ぼつご		4	0	after death; posthumously
+見落し;見落とし;見落	みおとし		1	0	oversight; omission; something overlooked; thing left unnoticed
+見覚え;見憶え	みおぼえ		5	0	remembrance; recollection; recognition
+見返し;見返	みかえし		1	0	endpaper (of a book); end-paper|facing (material sewn on the inside edge of a garment)|looking back; triumphing over (a rival)
+見かけ;見掛け	みかけ		4	0	outward appearance|apparent
+見かける;見掛ける	みかける	1	4	0	to (happen to) see; to notice; to catch sight of
+見比べる;見較べる	みくらべる	1	6	0	to compare with the eye
+巫女;神子;巫子	みこ;ふじょ=巫女		4	0	miko; shrine maiden; young girl or woman (trad. an unmarried virgin) who assists priests at shrines|medium; sorceress; shamaness
+尊;命	みこと		0	0	Lord; Highness
+詔;勅;御言宣	みことのり;ちょく=勅;しょう=詔		6	0	imperial decree; imperial edict
+見込み;見込	みこみ		7	0	hope; promise; possibility; chance|expectation; anticipation; forecast; estimate|side of a structural member
+未成年;未青年	みせいねん		6	0	minor; not of age
+見せかける;見せ掛ける	みせかける	1	0	0	to pretend; to feign
+三十日;晦日;晦	みそか;つごもり=晦日,晦;みそ=晦;かいじつ=晦日		5	0	last day of the month
+濫りがわしい;猥りがわしい	みだりがわしい	i	0	0	morally corrupt; slovenly; obscene
+妄りに;濫りに;猥りに	みだりに		0	1	without authority|without reason; unnecessarily|recklessly; indiscriminately; arbitrarily
+満ちる;充ちる;盈ちる	みちる	1	6	0	to be full|to wax (e.g. moon)|to rise (e.g. tide)|to mature; to expire
+見つかる;見付かる	みつかる	5	7	0	to be found; to be discovered
+貢ぎ物;貢物	みつぎもの		0	0	tribute
+見つける;見付ける;見附ける;見附る	みつける;みっける=見付ける,見附ける,見附る	1	6	0	to discover; to find (e.g. an error in a book); to come across; to detect|to locate; to find (e.g. something missing); to find fault|to be used to seeing; to be familiar with
+見つめる;見詰める;凝める	みつめる	1	7	0	to stare at; to gaze at; to look hard at; to watch intently
+見積もり;見積り;見積	みつもり		6	0	estimate; estimation; valuation; quotation
+未踏	みとう		0	0	untrodden; unexplored
+見通し;見透し;見通	みとおし		7	0	unobstructed view; perspective; visibility; vista|forecast; outlook; prospect; prediction|insight; foresight
+見届ける	みとどける	1	6	0	to make sure of; to assure oneself of; to see with one's own eyes; to ascertain
+見なす;見做す;看做す	みなす	5	5	1	to consider as; to regard (as equivalent); to deem (as); to equate
+見習い;見習	みならい		6	0	apprenticeship; probation; learning by observation|apprentice; trainee; probationer
+見慣れる;見馴れる;見なれる	みなれる	1	1	0	to become used to seeing; to be familiar with
+峰打ち;刀背打ち	みねうち		0	0	striking with the back of the sword
+見逃す;見のがす;見遁す;見逃がす	みのがす	5	6	0	to miss; to overlook; to fail to notice|to let pass (a matter); to overlook (e.g. a wrongdoing); to turn a blind eye to|to pass up (e.g. an opportunity)|to let (a good ball) go by
+身巾;身幅	みはば		0	0	width of a garment
+見舞い;見舞	みまい		7	0	visiting ill or distressed people; writing get-well letters|get-well gifts; get-well letters|expression of sympathy; expression of concern; enquiry; inquiry
+耳が肥えている	みみがこえている	1	0	0	to have an ear for music
+脈拍;脈搏	みゃくはく		6	0	pulse; pulse rate; pulsation; stroke of pulse
+見破る;看破る	みやぶる	5	1	0	to see through (a plot, lie, etc.); to penetrate into; to discover; to find out
+苗字;名字	みょうじ		6	0	surname; family name
+民族	みんぞく		7	0	people; race; nation; ethnic group
+民俗	みんぞく		5	0	folk customs; folkways; ethnic customs
+勿体ない;勿体無い;物体ない;物体無い	もったいない	i	5	1	wasteful; a waste|too good; more than one deserves; unworthy of|impious; profane; sacrilegious
+股;腿	もも		5	0	thigh|femoral
+忘れな草;勿忘草	わすれなぐさ;ワスレナグサ		0	0	forget-me-not (esp. the water forget-me-not, Myosotis scorpioides)
+使える;遣える	つかえる	1	0	0	to be usable; to be serviceable; to be useful
+履く;佩く;穿く;着く;帯く	はく	5	5	0	to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear|to affix (a sword to one's hip)
+見放す;見離す	みはなす	5	6	0	to abandon; to give up on; to desert
+湿っぽい	しめっぽい	i	6	0	damp; humid; wet|gloomy; melancholy
+見限る	みかぎる	5	6	0	to give up on; to turn one's back (on); to abandon; to forsake
+身軽;身がる	みがる		6	0	agile; nimble; light (of foot)|casual (clothing); light (e.g. luggage)|carefree; with limited responsibility
+岬;崎	みさき		6	0	cape (on coast)
+水入らず;水いらず	みずいらず		6	0	(being) by oneself; with no outsiders present
+水臭い;水くさい	みずくさい	i	5	0	stand-offish; distant; not frank; reserved|watery (alcohol, coffee, etc.)
+見ず知らず	みずしらず		6	0	strange; unfamiliar; unknown; new|unfamiliarity; strangeness; stranger
+店開き;見世開き	みせびらき		6	0	starting a business|opening a store (for the day)
+見た目	みため		5	0	appearance; (outward) looks; exterior appearance
+道草	みちくさ		5	0	loitering on the way|wayside grass
+道順	みちじゅん		6	0	route; way; course; directions
+見どころ;見所;見処	みどころ		6	0	point worthy of note; highlight; high point; main attraction|good prospects for the future; promise
+認め	みとめ		6	0	approval; acceptance; recognition; acknowledgement|private seal; signet
+認め印;認印	みとめいん		5	0	private seal; personal seal; unregistered seal; informal seal
+見とれる;見惚れる;見ほれる;見蕩れる	みとれる=見とれる,見惚れる,見蕩れる;みほれる=見惚れる,見ほれる	1	6	0	to be fascinated (by); to be captivated by; to be enchanted by; to gaze admiringly at
+耳元;耳許;耳もと	みみもと		6	0	close to the ear
+耳より;耳寄り	みみより		5	0	welcome (news); inviting; encouraging; tempting
+明年	みょうねん		6	0	next year
+見る見る	みるみる		5	1	very fast; in a twinkle; before one's eyes
+見分け	みわけ		6	0	distinction
+西紀	せいき		0	0	Christian era
+見過ごす;見過す	みすごす	5	6	0	to let go by; to let pass; to overlook; to miss
+響めく;響く;響動めく	どよめく	5	5	1	to resound|to make a stir
+ミトラ教;ミトラス教	ミトラきょう=ミトラ教;ミトラスきょう=ミトラス教		0	0	Mithraism
+掃滅;剿滅	そうめつ		0	0	wiping out; annihilation
+味読	みどく		0	0	appreciating a book; perusal
+見劣りがする	みおとりがする	s	0	0	to compare unfavorably (unfavourably, poorly) with; to be not so good as
+密栓	みっせん		0	0	stopping tightly; sealing hermetically
+水浴び	みずあび		0	0	bathing (swimming) in cold water
+婿入;婿入り	むこいり		0	0	being adopted into the family of one's bride
+穿鑿	せんさく		0	0	scrutiny; digging into; excavation; inquiry into
+妙齢	みょうれい		0	0	young (usu. of a woman); blooming; in the prime of youth; marriageable|with a charm appropriate to one's age
+見よう見まね;見よう見真似;見様見真似;見ようみまね;みよう見真似	みようみまね		0	0	learning by watching others; learning by imitation
+御前	ごぜん;ごぜ;みまえ		0	0	presence (of a nobleman, the emperor, etc.)|outrider (person riding horseback in the lead position of a cavalcade)|My Lord; My Lady
+行幸	ぎょうこう;みゆき;ぎょうごう		0	0	imperial visit
+版木;板木	はんぎ;ばんぎ=板木		1	0	(printing) block|woodcut
+梅の実;実梅	うめのみ=梅の実;みうめ=実梅		0	0	Japanese apricot; ume
+緑虫	みどりむし;ミドリムシ		0	1	euglena (freshwater flagellate)
+未整理	みせいり		0	0	pending; incomplete
+見え隠れ;見えかくれ;見えがくれ	みえかくれ=見え隠れ,見えかくれ;みえがくれ=見え隠れ,見えがくれ		4	0	appearing and disappearing; slipping in and out of view
+見せ場	みせば		4	0	highlight (scene); high point; climax; showtime|show-off scene (of an actor in a play)
+見応え;見ごたえ	みごたえ		1	0	(being) worth seeing; impressive
+見極め	みきわめ		1	0	ascertainment
+見切り発車	みきりはっしゃ		4	0	starting a train (or bus, etc.) before all the passengers are on board|making a snap decision; starting an action without considering objections to it any longer
+見張り	みはり		4	0	watch-keeping; guard; lookout
+見逃し;見遁し	みのがし		1	0	overlooking|letting a good ball go by
+見立て	みたて		1	0	choice; selection|diagnosis; medical opinion|judgement; opinion; estimation|comparison (in haiku, tanka, etc.); likening
+見知る	みしる	5	0	0	to recognise; to recognize; to know by sight; to become acquainted with
+蓑	みの		1	0	straw raincoat
+見付け出す;見つけだす;見つけ出す	みつけだす	5	0	0	to find out; to discover; to locate
+道板	みちいた		0	0	removable ramps for trucks
+海松貝;水松貝;みる貝	みるがい;ミルガイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+	ミレニアム;ミレニウム		3	0	millennium
+水っぽい	みずっぽい	i	0	0	watery; soggy|racy; titillating; sexy; suggestive
+右利き	みぎきき		1	0	right-handedness; right-handed person; right-hander
+見得	みえ		0	0	pose; posture
+濫りがましい;猥りがましい;妄りがましい	みだりがましい	i	0	0	morally corrupt
+道案内	みちあんない		1	0	guidance; showing the way; guide|guidepost; signpost; waymark
+満ち欠け	みちかけ		0	0	waxing and waning (of the Moon)
+満ち足りる	みちたりる	1	1	0	to be content; to have enough; to be happy; to be sufficient
+乱れ;紊れ	みだれ		5	0	disorder; disturbance; unrest
+緑の黒髪	みどりのくろかみ		0	0	glossy black hair (young woman); raven black hair
+磨き;研き	みがき		4	0	polish; improvement; burnishing
+身勝手	みがって		1	0	selfish; self-centred; egotistical
+身頃;裑	みごろ		0	0	body of a garment; bodice
+実入り	みいり		1	0	crop; harvest; ripeness|income; profits|loaded (e.g. intermodal containers in the transport industry)
+見かけ倒し;見掛け倒し	みかけだおし		0	0	false impression; deceptive appearance; mere show
+見かねる;見兼ねる	みかねる	1	0	0	to be unable to let pass unnoticed; to be unable to be indifferent; to be unable to just watch (without doing anything)
+見回る	みまわる	5	1	0	to make one's rounds; to patrol
+見目麗しい	みめうるわしい	i	0	0	good-looking; fair; beautiful
+耳新しい	みみあたらしい	i	0	0	novel; new; unfamiliar; hear for the first time
+耳が早い;耳が速い;耳がはやい	みみがはやい		0	0	being quick-eared; having sharp ears; being first to know about something
+耳学問	みみがくもん		0	0	pick-up knowledge; second-hand knowledge; hearsay
+耳鳴り	みみなり		0	0	tinnitus; ringing in the ears
+耳聡い	みみざとい	i	0	0	sharp-eared; have sharp ears; picks things up fast
+南アメリカ	みなみアメリカ		0	0	South America
+身の程;身のほど	みのほど		0	0	one's social position; one's place; one's standing
+見定める	みさだめる	1	1	0	to make sure of; to ascertain; to confirm; to grasp
+実生	みしょう		0	0	seedling; plant raised from the seed
+密使	みっし		1	0	secret messenger
+見繕う;見つくろう	みつくろう	5	0	0	to choose (a thing) at one's own discretion; to use one's discretion in choosing
+密林	みつりん		4	0	close thicket; dense forest; jungle|amazon.com
+密偵	みってい		0	0	spy; emissary
+見忘れる	みわすれる	1	0	0	to forget; to fail to recognize; to fail to recognise
+深山	みやま;しんざん		4	0	mountain recess; deep in the mountains
+身銭	みぜに		1	0	one's own money
+水洗い	みずあらい		1	0	washing with cold water (without using soap, etc.)
+水切り;水きり	みずきり		1	0	straining; draining|drainer; strainer; colander|cutwater (on ship); forefoot; drip (on building); flashing|stone skipping; skipping rocks; ducks and drakes|snipping the stem of a cut flower without raising it out of water
+水汲み	みずくみ		0	0	drawing water
+水先案内	みずさきあんない		1	0	pilotage; pilot
+水資源	みずしげん		0	0	water resources
+水仕事	みずしごと		0	0	scrubbing and washing; kitchen work
+水責め	みずぜめ		0	0	water torture
+脈管	みゃっかん;みゃくかん		0	0	blood vessel; duct
+妙計	みょうけい		0	0	ingenious trick; good idea; clever scheme
+西独	せいどく		5	0	West Germany (1949-1990)
+穿孔	せんこう		0	0	perforation; punching; boring; drilling
+蜜	みつ;みち		4	0	nectar|honey|honeydew|treacle; molasses|sorbitol (when visible as dark patches inside an apple)
+御名	みな		0	0	name of God (esp. in Christian contexts); name of Christ
+水引	みずひき		0	0	decorative Japanese cord made from twisted paper|Antenoron filiforme; Polygonum filiforme
+明後年	みょうごねん		0	0	year after next
+御幸	ぎょうき;みゆき;ごうき;ごこう		1	0	imperial visit; imperial outing
+手斧;手おの;釿	ておの;ちょうな=手斧,釿		0	0	hatchet|adze; adz
+水辺;水べ	みずべ;すいへん=水辺		4	0	waterside; waterfront
+水底	すいてい;みなそこ;みずそこ;みずぞこ		1	0	sea or river bottom
+水洟;水ばな;水鼻	みずばな		0	0	runny nose; (watery) nasal mucus
+水草	みずくさ;すいそう		1	0	water plant; aquatic plant; waterweed; hydrophyte
+水煙;水烟	みずけむり;すいえん		0	0	mist over a body of water; spray|suien; four decorative metal plates joined at right angles forming part of a pagoda finial
+名聞	めいぶん;みょうもん		0	0	reputation
+神酒;御酒	しんしゅ=神酒;みき;みわ		0	0	sacred wine or sake; sake offered to the gods
+明朝	みんちょう		0	0	Ming dynasty (China, 1368-1644)|Ming (typeface); Minchō
+御霊屋	おたまや;みたまや		0	0	mausoleum
+見栄坊	みえぼう		0	0	fop; swell; dude; coxcomb
+姿絵	すがたえ		0	0	portrait
+板敷き;板敷	いたじき		0	0	wooden floor
+水茎	みずぐき		0	0	writing brush; brush strokes
+水差し;水差;水指;水指し	みずさし		1	0	pitcher; water jug; watering can|container of fresh water for replenishing the kettle and rinsing bowls (tea ceremony)
+三度;３度;三たび	さんど=三度,３度;みたび=三度,三たび		4	0	three times; thrice|third (musical interval)|many times; over and over again; often; frequently
+受け;請け;承け	うけ;ウケ		5	0	popularity; favour; favor; reception|defense; defence; reputation|agreement|receiver of technique (e.g. in martial arts)|submissive partner of a homosexual relationship
+三日月形	みかづきがた		0	0	crescent shape
+名利	めいり;みょうり		0	0	fame and fortune
+西遊	せいゆう;さいゆう		1	0	westward trip; trip to the West
+使い走り	つかいばしり;つかいはしり		1	0	running errands (for someone else)|errand boy; gofer; dogsbody
+蝿取り;蠅取り;蝿取;蠅取	はえとり;はいとり		0	0	catching flies; fly-catcher; flytrap; flypaper|jumping spider
+耳環;耳輪	みみわ		0	0	earring (non-pierced); helix
+磨き立てる	みがきたてる	1	0	0	to polish (up); to dress up
+明春	みょうしゅん		0	0	next spring
+明鏡	めいきょう;みょうきょう;めいけい		0	0	polished mirror; clear mirror
+猛火	もうか;みょうか		0	0	raging flames; roaring flames; raging fire
+憤然;忿然	ふんぜん		0	0	angry; indignant; wrathful; enraged
+布海苔;鹿角菜;海蘿	ふのり;フノリ		0	0	funori; glue plant; marine alga of the genus Gloiopeltis|funori; glue used as sizing for textiles
+御子;皇子;皇女;み子	みこ		0	0	Son of God|child of an emperor
+御手洗	みたらし		0	0	font of purifying water placed at the entrance of a shrine
+御代;御世	みよ		0	0	(imperial) reign; period
+御言;命	みこと		0	0	the spoken words of the emperor or a noble
+ご影;御影	ごえい;みえい=御影;ぎょえい=御影		0	0	image (esp. of a deity, buddha, royal, noble, etc.)
+御影石;みかげ石	みかげいし		0	0	granite
+御霊;御魂	みたま;ごりょう=御霊		1	0	spirit of a deceased person|the Holy Ghost; the Holy Spirit
+御簾	みす;ぎょれん		0	0	bamboo blind
+受け口;受口;承口	うけぐち;うけくち		0	0	mouth with a protruding lower lip and jaw|socket; receiving window; slot
+都入り	みやこいり		0	0	arriving in the capital
+都人	みやこびと;とじん		0	0	residents of the capital; townsfolk
+都忘	みやこわすれ		0	0	China aster
+都育ち	みやこそだち		0	0	city-bred
+都鳥	みやこどり;ミヤコドリ		0	1	Eurasian oystercatcher (Haematopus ostralegus)|Cinnalepeta pulchella (species of spiral-shelled gastropod)
+土産話	みやげばなし		0	0	tales of one's travels
+身一つ	みひとつ		0	0	one's body alone; having nothing except one's body; just oneself (with no belongings)
+身元保証	みもとほしょう		0	0	personal reference
+身支度;身仕度;身じたく	みじたく		1	0	dress; outfit; getup|to dress oneself; to outfit oneself
+身欠き鰊	みかきにしん		0	0	dried, sliced herring
+身じまい;身仕舞い;身仕舞	みじまい		0	0	dressing oneself (e.g. to go out); outfitting oneself
+身売り	みうり		1	0	selling oneself (into bondage) (esp. for prostitutes)
+身奇麗;身綺麗	みぎれい		0	0	neat personal appearance
+身知らず	みしらず		0	0	self-conceit; neglecting one's health
+身重	みおも		1	0	pregnant
+身持ち;身持	みもち		0	0	conduct; behavior; behaviour|being pregnant
+身動き	みうごき		4	0	moving about; stirring about
+身過ぎ;身すぎ	みすぎ		0	0	one's living; one's livelihood
+身悶え;身もだえ	みもだえ		0	0	writhing (in agony)
+身罷る	みまかる	5	0	0	to pass away; to die
+身請け;身受け;身請	みうけ		0	0	paying to get someone (esp. a geisha, prostitute, etc.) out of bondage
+身贔屓;身びいき	みびいき		0	0	favoritism (towards relatives); favouritism; nepotism
+身ごもる;身籠る;身篭る;身籠もる;身篭もる;妊る;孕る;姙る	みごもる	5	0	0	to become pregnant
+見下げ果てた	みさげはてた		0	0	contemptible; despicable
+見切り品	みきりひん		0	0	bargain or clearance goods (esp. of imperfect produce)
+見本組み	みほんぐみ		0	0	specimen page
+見目	みめ		0	0	appearance; looks
+見る目	みるめ		0	0	public opinion; public eye; (in) the eyes of others|discerning eye; an eye (for sth)|perspective; way of looking at things; point of view
+見目形	みめかたち		0	0	appearance; features; looks
+見込み違い	みこみちがい		0	0	miscalculation
+見回り;見廻り	みまわり		1	0	patrolling; one's rounds; inspection tour|watchman; patrolman
+見好い;見良い	みよい	i	0	0	pleasant to look at|easy to see
+見てくれ;見て呉れ	みてくれ		0	0	appearance; outward show
+見返り物資	みかえりぶっし		0	0	collateral (goods)
+見返り品	みかえりひん		0	0	collateral security
+見返り資金	みかえりしきん		0	0	collateral (money); collateral or counterpart fund
+見知り	みしり		0	0	recognition; acquaintance
+見知り越し	みしりごし		0	0	being well-known to
+見やすい;見易い	みやすい	i	0	0	easy to see; easy to read|easy to understand
+見物;見もの	みもの		0	0	sight; attraction; spectacle; something worth seeing
+見せ所	みせどころ		0	0	a place or opportunity to make a display of
+見たところ;見た所	みたところ		3	1	in appearance; to look at; judging from appearances
+見取り図;見取図	みとりず		1	0	rough sketch|floor plan; blueprint
+見せ金	みせがね		0	0	displaying money (to prove that one actually has it)
+見て見ぬ振り;見て見ぬふり	みてみぬふり		0	0	pretending not to see something; turning a blind eye to; burying one's head in the sand
+見にくい;見難い	みにくい	i	0	0	hard to see|obscure; indistinct; illegible
+見張り所;見張所	みはりしょ		0	0	lookout; watchhouse
+見張り番	みはりばん		0	0	guard; lookout; watch
+見習工;見習い工	みならいこう		0	0	apprentice
+不見転;見ず転	みずてん		0	0	acting on an impulse; doing something without considering the consequences|loose morals (e.g. of a geisha); easy virtue
+見場;見端	みば		0	0	appearance; look
+見晴台;見晴らし台;見晴し台	みはらしだい		0	0	lookout platform; viewing platform; observation tower; viewpoint
+見違い	みちがい		0	0	failing to recognize; failing to recognise; mistaking for
+見ざる聞かざる言わざる;見猿聞か猿言わ猿	みざるきかざるいわざる		0	0	see no evil, hear no evil, and speak no evil; the three wise monkeys
+見様	みよう		0	0	point of view; way of seeing
+見舞い状	みまいじょう		0	0	get-well card; sympathy letter
+見舞金;見舞い金	みまいきん		0	0	(monetary) present to a person in distress; condolence money; gift of money in token of one's sympathy; solatium
+見舞い品	みまいひん		0	0	goods offered to a person in distress
+見舞い客;見舞客	みまいきゃく		0	0	visitor to a sick or distressed person; hospital visitor; inquirer
+未来永劫	みらいえいごう;みらいようごう		0	0	forevermore; for eternity
+未来形	みらいけい		0	0	future tense
+未決拘留	みけつこうりゅう		0	0	detention pending trial
+未発	みはつ		1	0	before an event takes place
+未開社会	みかいしゃかい		0	0	a primitive society
+味噌すり;味噌擂り	みそすり		0	0	grinding miso|flattery; flatterer|monk
+味噌擂り坊主	みそすりぼうず		0	0	low-ranking monk (tasked with doing kitchen chores)|monk
+味噌っ歯	みそっぱ		0	0	decayed (baby) tooth
+味噌っかす;味噌っ滓;味噌っ粕	みそっかす		0	1	miso lees; miso strainings; miso dregs|child who is made light of; child who is left out of games; immature child or person; good-for-nothing
+味噌漬け	みそづけ		0	0	meat or fish or vegetables preserved in miso
+味醂干し	みりんぼし		0	0	fish sliced open, seasoned with mirin, soy sauce, etc. and dried in the sun
+味蕾	みらい		0	0	taste bud
+物怪;勿怪	もっけ;もけ=物怪		0	1	unexpected
+姿焼き;姿焼	すがたやき		0	0	seafood cooked whole so that it retains its original form
+柿色	かきいろ		0	0	reddish-brown; yellowish-brown
+柿渋	かきしぶ		0	0	(astringent) persimmon juice
+こけら落とし;杮落とし;こけら落し;杮落し;柿落とし;柿落し	こけらおとし		0	0	opening of a new theater (theatre)
+婿取り	むことり		0	0	adopting a son-in-law into one's family; marrying off one's daughter
+寿司屋;すし屋;鮨屋	すしや		0	0	sushi shop; sushi restaurant; sushi bar
+皆皆様;皆々様	みなみなさま		0	0	Ladies and Gentlemen!; all of you; everyone
+密生	みっせい		1	0	growing thickly; growing densely
+密行	みっこう		0	0	prowling about; traveling in secret; travelling in secret
+密告者	みっこくしゃ		0	0	informer; informant; betrayer; snitch
+密画	みつが		0	0	detailed drawing or picture
+密事	みつじ		0	0	a secret
+密約	みつやく		4	0	secret agreement
+密計	みっけい		0	0	secret plan
+密送	みっそう		0	0	sending in secret
+密書	みっしょ		0	0	secret message
+密殺	みっさつ		0	0	secret butchery
+密航者	みっこうしゃ		0	0	stowaway
+密造	みつぞう		1	0	illicit manufacturing; illicit distilling; moonshining
+密造酒	みつぞうしゅ		0	0	illicitly brewed liquor; moonshine
+密密	みつみつ		0	0	secretly; privately
+密葬	みっそう		1	0	private funeral; secret burial
+密貿易	みつぼうえき		0	0	smuggling
+密雲	みつうん		0	0	dense clouds; overcast
+密漁	みつりょう		1	0	poaching (fish or seafood)
+密漁者	みつりょうしゃ		0	0	poacher
+密語	みつご		0	0	talking in whispers; confidential words
+密儀	みつぎ		0	0	secret rites; secrets
+密談	みつだん		1	0	private talk; confidential talk; secret talk
+密謀	みつぼう		0	0	conspiracy
+密輸入	みつゆにゅう		1	0	smuggling in
+密輸出	みつゆしゅつ		1	0	smuggling out
+密輸品	みつゆひん		0	0	smuggled goods
+密議	みつぎ		0	0	secret conference
+蜜月	みつげつ		1	0	honeymoon|being in an intimate relationship; honeymoon (period)
+みつ豆;蜜豆	みつまめ		0	0	mixture of boiled beans, agar cubes, fruit pieces and syrup
+弥陀	みだ		0	0	Amitabha
+板子	いたご		0	0	ship plank
+板戸	いたど		0	0	wooden door
+板目	いため		0	0	seam of joined boards|cross grain (of wood)|thick card made from several sheets of washi paper
+板目紙	いためがみ		0	0	thick card made from several sheets of washi paper
+板囲い	いたがこい		0	0	boarding; board fence
+板金工	ばんきんこう		0	0	sheet metal worker
+板門店	パンムンジョム;はんもんてん		5	0	Panmunjon (Korea); Joint Security Area (Korean Demilitarized Zone)
+板屋	いたや		0	0	shingle roof; house with a shingle roof
+板屋貝	いたやがい;イタヤガイ		0	1	Japanese bay scallop (Pecten albicans)
+板書	ばんしょ		0	0	(act of) writing on a blackboard
+板張り	いたばり		1	0	boarding; wooden floor
+板葺き;板葺	いたぶき		0	0	shingle roofing
+板の間	いたのま		1	0	wooden floor; room with a wooden floor|changing room (at a public bath)
+板の間稼ぎ	いたのまかせぎ		0	0	bathhouse thievery; stealing someone else's clothes and valuables at a bathhouse
+板壁	いたかべ		0	0	wooden wall
+水入らずで;水いらずで	みずいらずで		0	0	privately; with outsiders barred; en famille
+水入り	みずいり		1	0	break granted to wrestlers engaged in a prolonged bout
+水入れ	みずいれ		0	0	water vessel
+水上	みなかみ		0	0	headwaters; source
+水口	みずぐち		4	0	spout
+水木	みずき;ミズキ		1	0	dogwood (Cornus controversa)
+水心	みずごころ		0	0	knowing how to swim|returning a favor
+水加減	みずかげん		1	0	amount of water
+水争い	みずあらそい		0	0	dispute over water rights; dispute over the distribution of water into paddies during the summer (in rural areas)
+水先	みずさき		0	0	direction of a current; course of a ship
+水呑み百姓;水飲み百姓	みずのみびゃくしょう		0	0	poor peasant or farmer
+水牢	みずろう		0	0	(punishment by being placed in a) water-filled chamber
+水芸	みずげい		0	0	tricks with water
+水攻め	みずぜめ		0	0	inundating a castle; cutting off a castle's water supply
+水油	みずあぶら		0	0	hair oil
+水蘚;水苔	みずごけ;ミズゴケ		0	1	sphagnum; peat moss; bog moss
+水枕	みずまくら		0	0	water-filled pillow
+水杯;水盃	みずさかずき		0	0	farewell cups of water
+水物	みずもの		0	0	liquid; beverage; drink|food with high water content|gamble; uncertain affair; matter of chance
+水性	みずしょう		0	0	fluidity; wanton
+水風呂	みずぶろ		0	0	cold bath; taking a cold bath
+水垢	みずあか		0	0	(mineralogical) fur
+水垢離	みずごり		0	0	cold-water ablutions
+水茶屋	みずぢゃや;みずちゃや		0	0	(Edo-period) roadside teahouse where one would go to relax (in comparison with a restaurant style teahouse and teahouse offering sexual services); tea stall
+水屋	みずや		0	0	purificatory font at shrines and temples|kitchen|cupboard|room adjacent to a tea ceremony room, where utensils are washed|vendor of drinking water
+水はけ;水捌け	みずはけ		0	0	drainage
+水栽培	みずさいばい		0	0	hydroponics
+水時計	みずどけい		0	0	water clock
+水秤	みずばかり		0	0	a water level
+水飢饉	みずききん		0	0	drought; water shortage
+水菜;みず菜	みずな;ミズナ		0	1	mizuna (Brassica rapa var. nipposinica); potherb mustard|Elatostema umbellatum var. majus (variety of plant related to the nettles)
+水盛り	みずもり		0	0	(using a) level
+水船	みずぶね		0	0	water trough; track pan; cistern; water tank|boat transporting water (esp. drinking water); water boat|waterlogged boat|coffin
+水蛇座;みずへび座	みずへびざ		0	0	Hydrus (constellation); the Water Snake
+水遊び	みずあそび		1	0	bathing (in a lake, river, or in the sea); playing in the water; playing with water
+水飲み;水呑み	みずのみ		1	0	(act of) drinking water|(water) drinking container; glass; tumbler|peasant
+水かき;水掻き;蹼;水搔き	みずかき		0	0	web (between fingers or toes)|paddle; paddle blade
+水腹	みずばら		0	0	waterlogged stomach; allaying hunger with water
+水鉄砲	みずでっぽう		1	0	water pistol; squirt gun; water gun
+水増し株	みずましかぶ		0	0	watered stock
+水増し資本	みずまししほん		0	0	watered capital
+水増し資産	みずまししさん		0	0	watered assets
+水際作戦	みずぎわさくせん		0	0	shoreline protection or operations
+水飴;水あめ	みずあめ		0	0	mizuame; glucose syrup; starch syrup; corn syrup
+水澄まし;水澄し;水澄;水すまし	みずすまし;ミズスマシ		0	1	whirligig beetle (any insect of family Gyrinidae, esp. the Japanese whirligig beetle, Gyrinus japonicus)|pond skater; water strider
+水ぶくれ;水膨れ;水脹れ	みずぶくれ		0	0	blister
+水翻し;水こぼし	みずこぼし		0	0	waste-water container (tea ceremony); slop jar; slop basin
+水蟷螂	みずかまきり		0	0	water stick; water scorpion
+水鏡	みずかがみ		0	0	reflective water surface; reflecting water
+宮人	みやびと		0	0	(noble) courtier
+宮仕え	みやづかえ		0	0	court service
+宮守	みやもり		0	0	court or shrine guard
+宮居	みやい		0	0	shrine; imperial palace
+宮家	みやけ		1	0	house of a prince of the blood
+宮様	みやさま		0	0	prince; princess
+右左	みぎひだり		1	0	right and left
+右巻き;右巻	みぎまき		0	0	clockwise
+右書き	みぎがき		0	0	writing from right to left
+青海亀;黿	あおうみがめ;アオウミガメ		0	1	green turtle (Chelonia mydas)
+避妊法	ひにんほう		0	0	contraceptive method or measures
+避妊薬	ひにんやく		0	0	a contraceptive
+避病院	ひびょういん		0	0	isolation hospital
+避寒	ひかん		0	0	going somewhere warmer for the winter; wintering
+避寒地	ひかんち		0	0	place with warmer weather to spend the winter
+避暑客	ひしょきゃく		0	0	summer visitor
+避難民	ひなんみん		5	0	evacuees; displaced persons; refugees
+避難所	ひなんじょ		0	0	shelter; safe shelter; evacuation shelter; place of refuge
+避難梯子	ひなんばしご		0	0	fire escape; fire ladder
+名代	みょうだい		1	0	proxy; representative
+名号	みょうごう;めいごう		0	0	Buddha's name (esp. when used in prayer)|fame; renown
+名跡	みょうせき		0	0	family name; professional name
+民有林	みんゆうりん		0	0	privately owned forest
+民事訴訟法	みんじそしょうほう		0	0	(Japanese) Civil Proceedings Act (1890, revised in 1926)
+民定憲法	みんていけんぽう		0	0	democratic constitution
+民具	みんぐ		1	0	everyday articles which have come to be regarded as folk art
+民俗芸能	みんぞくげいのう		1	0	folk entertainment
+民俗音楽	みんぞくおんがく		0	0	folk music
+民俗舞踊	みんぞくぶよう		0	0	folk dance; ethnic dance
+民約論	みんやくろん		0	0	social-contract theory
+民族性	みんぞくせい		0	0	racial or national characteristics
+民族音楽	みんぞくおんがく		0	0	ethnic music
+民衆化	みんしゅうか		0	0	popularization; popularisation
+民間伝承	みんかんでんしょう		0	0	folklore
+民間放送	みんかんほうそう		4	0	commercial broadcasting
+民間資本	みんかんしほん		0	0	private capital
+民間療法	みんかんりょうほう		0	0	folk remedies
+民権主義	みんけんしゅぎ		0	0	democracy (as propounded by Sun Yat-sen)
+冥加	みょうが		0	0	divine protection; divine blessing; providence|blessed; fortunate; lucky|monetary offering (to a temple or shrine)|form of Edo period business tax
+冥加金	みょうがきん		0	0	monetary offering (to a temple or shrine)|form of Edo period business tax
+脈所	みゃくどころ		0	0	spot where the pulse may be taken; vital point
+脈々;脈脈	みゃくみゃく		0	0	continuous; unbroken; ceaseless
+竿頭	かんとう		0	0	top of a pole
+西土	せいど		0	0	western lands (China, India, etc.); the West
+西日本	にしにほん;にしにっぽん		5	0	western Japan; Japan west of the Itoigawa-Shizuoka Tectonic Line, i.e. the Chūbu region and westward
+スイカ割り;西瓜割り	スイカわり=スイカ割り;すいかわり=西瓜割り		0	0	watermelon splitting (game)
+西明かり	にしあかり		0	0	twilight; western evening sky
+西欧化	せいおうか		0	0	westernization; westernisation
+西洋化	せいようか		0	0	westernization; westernisation
+西洋式	せいようしき		1	0	western style or fashion
+西洋画	せいようが		0	0	Western painting
+西洋風	せいようふう		0	0	western style
+西洋紙	せいようし		0	0	(western) paper
+西高東低	せいこうとうてい		1	0	high barometric pressure to the west, low pressure to the east
+西哲	せいてつ		0	0	Western philosopher
+西班牙	スペイン		3	1	Spain
+西陣織;西陣織り	にしじんおり		0	0	Nishijin silk fabrics; Nishijin brocade
+西域	せいいき		1	0	western regions of China
+西漸	せいぜん		0	0	westward advance
+深山烏;深山鴉	みやまがらす;ミヤマガラス		0	1	rook (species of crow, Corvus frugilegus)
+深山桜	みやまざくら		0	0	Miyama cherry (Prunus maximowiczii); Korean cherry
+深雪	しんせつ;みゆき		0	0	deep snow
+湿生植物	しっせいしょくぶつ		0	0	hydrophyte
+湿田	しつでん		0	0	a paddy moist all year due to improper irrigation
+湿り気	しめりけ		1	0	moisture
+湿式	しっしき		0	0	wet (process)
+湿板	しつばん;しっぱん		0	0	wet plate (photography)
+道糸	みちいと		0	0	fishing line
+道普請	みちぶしん		0	0	road repair
+道々;道道	みちみち		0	0	along the way; along the road
+海松;水松	みる;すいしょう=水松;ミル		0	1	stag seaweed (Codium fragile); green sea fingers; dead man's fingers; felty fingers
+替え刃;替刃	かえば		0	0	spare or new razor blade
+替え地;替地;かえ地	かえち		0	0	substitute land; substitute lot|land substitution; land exchange
+替わり狂言;替り狂言;替狂言	かわりきょうげん		0	0	upcoming program; upcoming programme
+替え着	かえぎ		0	0	change of clothing; spare clothing
+畿内	きない		1	0	territories in the vicinity of the capital and under direct imperial rule; (in Japanese history) the five kuni in the immediate vicinity of Kyoto
+店構え;見世構え	みせがまえ		1	0	store's appearance (esp. shop front, signs, etc.)
+木槿;槿	むくげ;もくげ;ムクゲ		0	1	rose of Sharon (Hibiscus syriacus); Korean rose
+妙法	みょうほう		0	0	mysteries; excellent methods|marvelous law of Buddha; Saddharma|Lotus Sutra; teachings of the Lotus Sutra
+妙所	みょうしょ		0	0	point of beauty
+妙策	みょうさく		0	0	clever scheme
+妙趣	みょうしゅ		0	0	exquisite beauty or charms
+もも肉;股肉;腿肉	ももにく		0	0	leg (meat); round; ham
+穿孔機;せん孔機	せんこうき		0	0	drilling machine; boring machine; drill press|keypunch; card punching machine
+三日間;３日間	みっかかん		0	0	three days
+三つ指	みつゆび		0	0	bowing while pressing three fingers of each hand on floor
+三指鴎	みつゆびかもめ		0	0	black-legged kittiwake
+三つ葉;三葉	みつば;ミツバ		0	1	mitsuba (Cryptotaenia japonica); Japanese honewort; Japanese honeywort; Japanese chervil|three-leaved; trefoil
+三斑鶉;三府鶉	みふうずら;ミフウズラ		0	1	barred button quail (Turnix suscitator)
+三つ編み	みつあみ		0	0	braid (hair, cord. etc.); plait
+耳打ち;耳うち;耳打	みみうち		1	0	whispering into a person's ear
+耳垂れ	みみだれ		0	0	ear discharge
+耳くそ;耳屎;耳糞	みみくそ		0	0	earwax; cerumen
+耳かき;耳掻き;耳搔き	みみかき		0	0	earpick|ear cleaning (with an earpick)
+耳遠い	みみどおい	i	0	0	hard of hearing|unfamiliar
+耳隠し	みみかくし		0	0	hairdo covering the ears
+耳擦り	みみこすり		0	0	whispering
+使い込み	つかいこみ		0	0	embezzlement
+使途不明金	しとふめいきん		0	0	unaccounted-for expenditures
+緑十字	りょくじゅうじ;みどりじゅうじ		0	0	green cross (safety symbol)
+卿相	けいしょう		0	0	court nobles and state ministers
+乱れ箱;乱箱	みだればこ		0	0	lidless box for clothes
+鹿爪らしい	しかつめらしい	i	0	1	formal; stiff; pompous; stern
+蝿地獄;蠅地獄	はえじごく;ハエジゴク		0	1	Venus flytrap; Venus's flytrap
+蝿取り草;蝿取草;蠅取草	はえとりぐさ;はえとりそう;ハエトリグサ;ハエトリソウ		0	1	Venus flytrap; Venus's flytrap
+短夜;短か夜	みじかよ;たんや=短夜		0	0	short summer night
+見入る	みいる	5	4	0	to gaze at; to fix one's eyes upon
+見下げ果てる	みさげはてる	1	0	0	to despise; to scorn; to look down on
+見切る	みきる	5	0	0	to see everything; to see all|to abandon; to give up|to sell at a loss; to sell off
+見尽くす	みつくす	5	0	0	to see everything
+見初める	みそめる	1	0	0	to fall in love at first sight
+見返る	みかえる	5	0	0	to look back
+見とる;見取る	みとる	5	0	0	to perceive; to understand
+見変える;見替える	みかえる	1	0	0	to forsake one thing for another
+見残す	みのこす	5	0	0	to leave unseen or unread
+見晴るかす;見はるかす;見晴かす;見霽かす	みはるかす	5	0	0	to look out over (far into the distance); to command a view of
+魅入る	みいる	5	1	0	to entrance; to possess; to enthrall
+水際立つ;水際だつ	みずぎわだつ	5	0	0	to be splendid; to be superb
+右四つ	みぎよつ		1	0	hold in which both wrestlers obtain an underarm grip with the right hand and an overarm grip with the left
+耳慣れる;耳馴れる	みみなれる	1	1	0	to be something familiar
+乱れ飛ぶ	みだれとぶ	5	1	0	to fly wildly about
+穿つ	うがつ	5	0	0	to drill; to bore; to pierce; to pass through|to hit the mark; to get to the heart of (the matter); to be true to (nature)
+替え心;替え芯	かえしん		0	0	spare lead
+道を訊く;道を聞く	みちをきく	5	0	0	to ask the way
+身を守る;身を護る	みをまもる	5	0	0	to defend oneself; to protect oneself
+もっけの幸い;物怪の幸い;勿怪の幸い	もっけのさいわい		0	0	windfall; piece of good luck
+板切れ;板きれ	いたきれ		0	0	scrap lumber; piece of wood
+板につく;板に付く;板に着く	いたにつく	5	0	0	to get used to; to become accustomed to|to be at home (on the stage)
+衿裏	えりうら		0	0	lining of the collar
+身持ちの堅い女	みもちのかたいおんな		0	0	chaste woman; virtuous woman
+鹿の子	かのこ		0	0	cloth dyed in a dappled pattern|pattern of white spots; dapples|mochi containing red bean paste
+水を引く	みずをひく	5	0	0	to draw water (e.g. from a river); to lead water to (e.g. a field, a pond); to supply water to; to irrigate
+癸丑	みずのとうし;きちゅう		0	0	Water Ox (50th year of the sexagenary cycle, e.g. 1913, 1973, 2033)
+癸未	みずのとひつじ;きび		0	0	Water Sheep (20th year of the sexagenary cycle, e.g. 1943, 2003, 2063)
+寿教室	ことぶききょうしつ		0	0	culture courses for the aged
+鹿皮;鹿革	しかがわ		0	0	deerskin
+鹿の角	しかのつの		0	0	antler
+姿勢を正す	しせいをただす	5	0	0	to straighten oneself
+使命を帯びる	しめいをおびる	1	0	0	to be charged with a mission
+使命を果たす	しめいをはたす	5	0	0	to carry out one's mission
+使用済み切手	しようずみきって		0	0	used stamps
+道を開く;道を拓く	みちをひらく	5	0	0	to open up a path; to clear a path|to open up doors; to pave the way
+寿命を延ばす	じゅみょうをのばす	5	0	0	to prolong one's life
+承久の変	じょうきゅうのへん		0	0	Jōkyū uprising
+姿を現す;姿を表す;姿をあらわす	すがたをあらわす	5	0	0	to make an appearance; to show up
+寿司の具	すしのぐ		0	0	ingredients for sushi
+寿司を握る	すしをにぎる	5	0	0	to make hand-rolled sushi
+西南の役	せいなんのえき		0	0	the Satsuma Rebellion
+西洋碁	せいようご		0	0	checkers
+西洋将棋	せいようしょうぎ		0	0	chess
+使いにやる;使いに遣る	つかいにやる	5	0	0	to send a person on an errand
+使いものにならない;使い物にならない	つかいものにならない	i	0	0	no use; useless; not fit for its purpose
+使いをやる	つかいをやる	5	0	0	to send a messenger
+西回り;西廻り	にしまわり		0	0	taking a western route; west circuit|travelling the globe westwards; going from east to west
+蝿帳;蠅帳	はいちょう		0	0	fly-net cupboard
+聿旁;筆旁	ふでづくり		0	1	kanji "brush" radical
+見当たらない	みあたらない	i	4	0	not be found
+見得を切る	みえをきる	5	0	0	to assume a posture; to pose; to make a defiant (proud) gesture
+身が細る	みがほそる	5	0	0	to lose weight; to become thin
+右に出る;右にでる	みぎにでる	1	0	0	to be superior to
+右の通り	みぎのとおり		0	0	as above-mentioned
+右寄り	みぎより		0	0	right of center (politically); right-leaning; tending to the right
+操を守る	みさおをまもる	5	0	0	to adhere to one's principles; to preserve one's chastity
+短すぎる;短過ぎる	みじかすぎる	1	0	0	to be too short
+水入りの相撲	みずいりのすもう		0	0	match with a break
+水で薄める	みずでうすめる	1	0	0	to water down; to dilute with water
+水の面	みのも;みずのおも;みずのつら		0	0	surface of the water; face of the water
+水の性	みずのせい		0	0	properties of water
+水増し予算	みずましよさん		0	0	budget of padded (empty) figures
+水をかける;水を掛ける	みずをかける	1	0	0	to sprinkle water on (something); to spray water on; to splash water on; to squirt water on|to hinder; to hamper; to stifle; to throw cold water on
+水を通さない	みずをとおさない	i	0	0	impervious to water
+水を飛ばす	みずをとばす	5	0	0	to splash water
+水を満たす	みずをみたす	5	0	0	to fill (a glass) with water
+店の上がり	みせのあがり		0	0	income from a shop
+店屋	みせや		0	0	store; shop
+魅せられる	みせられる	1	0	0	to be enchanted; to be charmed
+店を開く	みせをひらく	5	0	0	to open a business
+溝がある;溝が有る	みぞがある	5	0	0	to be estranged
+溝形鋼	みぞがたこう		0	0	channel (type of section steel)
+溝掘り機	みぞほりき		0	0	ditching machine
+溝レール	みぞレール		0	0	grooved rail
+御霊代	みたましろ		0	0	something worshiped as a symbol for the spirit of the dead
+御台	みだい		0	0	wife of a shogun or a highest-ranking nobleman
+道の端	みちのはし		0	0	edge of a street
+導き手	みちびきて		0	0	guide
+道辺	みちべ		0	0	roadside
+道を急ぐ	みちをいそぐ	5	0	0	to hurry on one's way
+道を切り開く	みちをきりひらく	5	0	0	to open a path
+道を阻む	みちをはばむ	5	0	0	to obstruct one's way
+未踏峰;未登峰	みとうほう		1	0	unclimbed mountain
+認めがたい;認め難い	みとめがたい	i	0	0	unapprovable; unable to be confirmed
+港祭り	みなとまつり		0	0	port festival
+身に余る光栄;身にあまる光栄	みにあまるこうえい		0	0	undeserved honor (honour); too great an honour
+醜い争い	みにくいあらそい		0	0	scandalous dispute
+峰伝い	みねづたい		0	0	along the ridges
+峰続き	みねつづき		0	0	succession of peaks
+峰々;峰峰	みねみね		0	0	peaks
+身の証を立てる;身の証しを立てる	みのあかしをたてる	1	0	0	to establish one's innocence; to prove oneself right|to prove one's identity
+実のある	みのある		0	0	solid; substantial; substantive
+三柱の神	みはしらのかみ		0	0	the three main gods: Amaterasu Omikami, Tsukuyomi no Mikoto and Susano-o no Mikoto; three precious children
+見張り台	みはりだい		0	0	watchtower; watch tower; lookout tower
+身分柄	みぶんがら		0	0	status; social standing
+身分の高い	みぶんのたかい	i	0	0	important; having a high status; having standing; exalted
+耳が利く	みみがきく	5	0	0	to have a sharp ear
+耳を塞ぐ	みみをふさぐ	5	0	0	to stop (plug) one's ears
+脈をとる;脈を取る	みゃくをとる	5	0	0	to take someone's pulse
+脈を診る	みゃくをみる	1	0	0	to examine one's pulse
+宮様お二所	みやさまおふたところ		0	0	two Imperial princes
+妙に思う	みょうにおもう	5	0	0	to think (something) strange
+明年度	みょうねんど		0	0	next (fiscal) year
+妙法蓮華経	みょうほうれんげきょう		0	0	Lotus Sutra
+見る度に	みるたびに		0	0	whenever (each time) one sees (it)
+見るべき;見る可き	みるべき		0	0	worth seeing; must-see; noticeable; noteworthy
+弥勒	みろく		1	0	Maitreya (Bodhisattva); Miroku
+身を厭う	みをいとう	5	0	0	to take good care of oneself
+身を入れる	みをいれる	1	0	0	to exert oneself; to devote oneself to
+身を修める	みをおさめる	1	0	0	to order one's life
+身を清める	みをきよめる	1	0	0	to cleanse oneself
+身を殺して仁をなす;身を殺して仁を為す	みをころしてじんをなす	5	0	0	to do an act of benevolence at the sacrifice of oneself
+身を捨てる	みをすてる	1	0	0	to throw away one's life
+身を立てる	みをたてる	1	0	0	to make a success in life
+身を翻す	みをひるがえす	5	0	0	to turn aside adroitly; to dodge
+身を伏せる	みをふせる	1	0	0	to lie face-down
+実を結ぶ	みをむすぶ	5	0	0	to bear fruit
+身を持ち崩す	みをもちくずす	5	0	0	to ruin oneself
+身を寄せる	みをよせる	1	0	0	to live under another's roof; to become a dependent on|to flatten oneself (against); to lean in close to
+民社党	みんしゃとう		5	0	Democratic Socialist Party
+明朝体	みんちょうたい		0	0	Ming (typeface); Minchō
+民泊	みんぱく		0	0	private residence temporarily taking lodgers
+民放	みんぽう		5	0	commercial broadcast
+民踊	みんよう		0	0	folk dance
+鹿砦;鹿柴;鹿寨	ろくさい		0	0	abatis
+鹿野苑	ろくやおん		0	0	Magadaava (where Buddha delivered his first sermon); The Deer Park
+	メテオ;ミーティア		0	0	meteor
+	ミニマリストプログラム;ミニマリスト・プログラム		0	0	minimalist program; minimalist programme
+承認図	しょうにんず		0	0	approved plan or drawing
+３０;三十;三〇;参拾;卅;丗	さんじゅう;みそ		5	0	thirty; 30
+	ミスコン		0	0	beauty contest to name Miss ...
+	ミスターレディー;ミスター・レディー		0	0	transvestite
+	ミルクプラント;ミルク・プラント		0	0	dairy; milk plant
+	ミルクホール;ミルク・ホール		0	0	milk bar; small shop selling milk, sweets, snacks, limited foodstuffs, etc.
+使いっ走り;使いっぱしり	つかいっぱしり		0	0	gofer; dogsbody; person who is made to do things or get things for someone else
+竿秤;棹秤	さおばかり		0	0	beam balance; steelyard
+承諾書	しょうだくしょ		0	0	letter of acceptance; letter of consent
+西欧諸国	せいおうしょこく		0	0	West European countries
+西欧文明	せいおうぶんめい		0	0	Western civilization; Western civilisation
+西側諸国	にしがわしょこく		0	0	Western countries; (former) Western Bloc countries
+西洋史	せいようし		0	0	history of the Western world
+西洋文明	せいようぶんめい		0	0	Western civilization; Western civilisation
+土産物屋;みやげ物屋;みやげもの屋	みやげものや		0	0	souvenir store; gift shop
+未開人	みかいじん		0	0	barbarian; savage; savage (primitive) people (race)
+未開地	みかいち		0	0	savage (barbaric) land; backward region; undeveloped area
+未確認情報	みかくにんじょうほう		0	0	unconfirmed information
+未納者	みのうしゃ		0	0	person in arrears; (tax) defaulter
+未来学	みらいがく		0	0	futurology
+密閉容器	みっぺいようき		0	0	airtight container
+密輸船	みつゆせん		0	0	smuggler
+民間団体	みんかんだんたい		0	0	nongovernment organization (organisation); NGO
+民族衣装	みんぞくいしょう		0	0	national costume; (in) native dress
+見境なしに	みさかいなしに		0	0	indiscriminately; giving no heed to
+右向き	みぎむき		0	0	facing right
+見付;見附;見付け;見附け	みつけ		0	0	approach (to a castle gate)|front of a structural member
+湿舌	しつぜつ		0	0	wet (moist) tongue
+水桶;水おけ	みずおけ		0	0	pail (for water); bucket|cistern; water tank
+短め;短目;短かめ;短か目	みじかめ		4	0	shortish; rather short; somewhat short
+板ガラス	いたガラス		4	0	plate glass; sheet glass
+板チョコ	いたチョコ		0	0	chocolate bar; bar of chocolate
+蜜蝋	みつろう		0	0	beeswax
+蓑虫;簔虫	みのむし;ミノムシ		0	1	bagworm; bagworm moth
+水不足	みずぶそく		0	0	water shortage; shortage of water supply
+板場	いたば		0	0	kitchen (in a restaurant)|cook; chef
+	ミニマムアクセス;ミニマム・アクセス		0	0	minimum access
+民生用	みんせいよう		0	0	consumer (use)
+民生用機	みんせいようき		0	0	consumer equipment
+民事再生法	みんじさいせいほう		0	0	Civil Rehabilitation Law
+ミシン刺繍	ミシンししゅう		0	0	machine embroidery
+ミシン糸	ミシンいと		0	0	sewing cotton
+ミリメートル波	ミリメートルは		0	0	extremely high frequency wave; EHF
+ミンク鯨	ミンクくじら;ミンククジラ		0	1	minke whale; piked whale (Balaenoptera acutorostrata)
+右手の法則	みぎてのほうそく		0	0	(Fleming's) right-hand rule
+右螺子の法則	みぎねじのほうそく		0	0	corkscrew rule
+皆の者	みなのもの		0	0	everybody
+未知語	みちご		0	0	unknown language; unknown word
+身につける;身に付ける;身に着ける	みにつける	1	3	0	to learn; to acquire knowledge|to carry; to wear (clothes, etc.); to put on
+西和	せいわ		0	0	Spanish-Japanese
+民事法律扶助制度	みんじほうりつふじょせいど		0	0	civil legal aid system (e.g. legal aid for poor people)
+民事法律扶助	みんじほうりつふじょ		0	0	civil legal aid system (e.g. legal aid for poor people)
+身柄拘束	みがらこうそく		0	0	physical restraint (e.g. by police); (taking into) custody; detention
+水廻り;水まわり;水周り;水回り	みずまわり		0	0	part of a building where water is circulated (kitchen, bathroom, etc.); wet area
+躱す;避わす	かわす	5	0	1	to dodge; to evade; to avoid; to sidestep
+	ミクロファイナンス		0	0	microfinance
+	ミューチュアルファンド;ミューチュアル・ファンド		0	0	mutual fund
+使用済み核燃料;使用済核燃料	しようずみかくねんりょう		0	0	spent nuclear fuel
+鹿威し	ししおどし		0	1	water-filled bamboo tube which clacks against a stone when emptied; device for scaring birds from gardens
+身代金要求	みのしろきんようきゅう		5	0	ransom demand
+水俣病	みなまたびょう		5	0	Minamata disease
+避妊ピル	ひにんピル		0	0	contraceptive pill
+未公開株式	みこうかいかぶしき		0	0	private equity
+密入国斡旋業者	みつにゅうこくあっせんぎょうしゃ		0	0	people smuggler
+民間部門	みんかんぶもん		0	0	private sector
+民主改革	みんしゅかいかく		0	0	democratic reform
+民主主義国家	みんしゅしゅぎこっか		0	0	democratic nation; democratic country
+右肩上がり	みぎかたあがり		0	0	growing (graph rising to the right); expanding; soaring
+右肩下がり	みぎかたさがり		0	0	decreasing (graph falling to the right); shrinking; declining
+	マイロ;ミロ		0	0	milo; grain sorghum
+	ミアリー;ミアリ		0	0	merely
+	ミズンマスト		0	0	mizzen mast
+右肩	みぎかた		0	0	right shoulder
+穿る	ほじる;ほじくる	5	0	1	to dig up; to dig out; to pick (nose, teeth, etc.); to clean (ears)|to pry into; to examine closely; to dredge up
+見栄っ張り;見栄っぱり;見えっ張り	みえっぱり		0	0	vain person; ostentatious person; show-off
+身の毛	みのけ		0	0	body hair
+身構える	みがまえる	1	0	0	to put oneself on guard; to stand ready; to square off
+水しぶき;水飛沫	みずしぶき		0	0	splash (of water); spray
+水の泡	みずのあわ		0	0	coming to nothing|bubble on the surface of water|something that is short-lived
+道すがら	みちすがら		0	0	along the road; along the way
+没する;歿する	ぼっする	s	0	0	to sink; to go down; to set|to pass away; to die|to disappear; to vanish|to confiscate
+未処理	みしょり		0	0	untreated; left unattended (to); still to be dealt with; unprocessed
+	みみっちい	i	0	0	tightfisted; stingy; miserly; small-minded
+密	みつ		0	0	dense; thick; crowded|close (relationship); intimate|minute; fine; careful|secret|esoteric Buddhism; secret Buddhist teachings
+避止	ひし		0	0	abstention
+	ミルラ		0	0	myrrh
+	みっちり		0	0	intensely; severely; strictly; hard|tightly; compactly; closely
+使い出す	つかいだす	5	0	0	to start using; to try out
+三言	みこと		0	0	three words
+	みたい		3	0	-like; sort of; similar to; resembling
+ミャンマー語	ミャンマーご		0	0	Burmese (language)
+水漏れ;水漏;水漏り	みずもれ=水漏れ,水漏;みずもり=水漏,水漏り		0	0	(water) leak
+南ア連邦	みなみアれんぽう		0	0	The Union of South Africa
+南アフリカ連邦	みなみアフリカれんぽう		0	0	The Union of South Africa
+見切り売り	みきりうり		0	0	bargain sale; clearance sale; rummage sale
+見向きもしない	みむきもしない	i	0	0	taking no notice; ignoring; not even looking at
+見続ける	みつづける	1	0	0	to gaze long at
+未開封	みかいふう		0	0	unopened (state); with an unbroken seal
+見え見え	みえみえ		0	0	obvious; transparent
+	ミニスカ		0	0	mini-skirt
+緑組	みどりぐみ		0	0	green class
+未必の故意	みひつのこい		0	0	conscious neglect; willful negligence; wilful negligence
+未練がましい	みれんがましい	i	0	0	not knowing when to let go (give up, etc.); unwilling to resign; having lingering attachment; regretful
+湿し水	しめしみず		0	0	dampening solution; dampening agent
+板さん	いたさん		0	0	cook
+	ミノタウロス;ミノタウルス;ミーノータウロス		0	0	Minotaur
+水斑	すいはん;みずぶち		0	0	water spot (e.g. dried on a dish after washing)
+水腐れ	みずくされ		0	0	water rot (decay of crops due to excess water)
+三つ巴の戦い;三つどもえの戦い	みつどもえのたたかい		0	0	playoff for the tournament win with three wrestlers participating
+三つ巴戦	みつどもえせん		0	0	playoff for the tournament win with three wrestlers participating
+水入り二番後撮り直し	みずいりにばんごとりなおし		0	0	rematch due to overlong (over 10 min) bout
+板番付	いたばんづけ		0	0	large wooden boards listing rankings hung, outside tournament venues
+水引幕	みずひきまく		0	0	purple curtain on the hanging roof above the ring
+澪標;澪つくし	みおつくし;みおじるし=澪標;れいひょう=澪標;みおづくし=澪標		0	0	marks in a water channel; channel buoys
+	ミスる	5	0	0	to make a mistake; to mess up; to make an error; to err
+西語	せいご		0	0	Spanish (language)
+水蜘蛛;水グモ	みずぐも=水蜘蛛;みずグモ=水グモ;ミズグモ		0	1	water spider (Argyroneta aquatica)|ninja water-walking shoes
+耳の不自由	みみのふじゆう		0	0	deafness; the deaf
+使いすぎ;使い過ぎ	つかいすぎ		0	0	overuse; overload
+明夜	みょうや		0	0	tomorrow night
+西戎	せいじゅう		0	0	Xirong; Rong; inhabitants of the extremities of China as early as the Shang dynasty (1765-1122 BCE); barbarians to the west
+身を引く	みをひく	5	0	0	to resign; to abandon; to step aside; to back out of
+水漉し;水こし;水濾し;水濾	みずこし		0	0	water filter; strainer; colander
+	ミ		0	0	mi; me; 3rd note of a major scale in movable-do solfège|E (note in the fixed-do system)
+西方浄土	さいほうじょうど		0	0	Western Pure Land (Amitabha's Buddhist paradise)
+名字帯刀	みょうじたいとう		0	0	the right to bear a surname and to wear a sword (during the Edo period)
+身を寄せ合う	みをよせあう	5	0	0	to go into a huddle
+身につく;身に付く	みにつく	5	0	0	to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)|to retain
+板簾;板すだれ	いたすだれ		0	0	Venetian blind
+板長	いたちょう		0	0	head chef
+西表山猫	いりおもてやまねこ;イリオモテヤマネコ		0	1	Iriomote cat (Prionailurus bengalensis iriomotensis)
+襟ぐり;衿ぐり;襟刳り;衿刳り	えりぐり		0	0	neckline (of dress, etc.)
+道幅	みちはば		0	0	width of a road
+水温む	みずぬるむ		0	0	warming of water (in spring)
+水出しコーヒー;水だしコーヒー	みずだしコーヒー		0	0	cold-brew coffee
+身振り手振り;身ぶり手ぶり	みぶりてぶり		0	0	gestures; gesturing
+西下	さいか		0	0	going west; leaving for the west
+身の回り品;身のまわり品	みのまわりひん		0	0	personal effects
+港区	みなとく		0	0	Harbour Ward (e.g. in Tokyo)
+槿花一日	きんかいちじつ		0	0	evanescent glory; passing prosperity
+槿花一朝	きんかいっちょう		0	0	evanescent glory; passing prosperity
+使命意識	しめいいしき		0	0	sense of (one's) mission; awareness of one's duty (calling)
+未開野蛮	みかいやばん		0	0	primitive and barbarous; uncivilized and barbaric
+三日月眉	みかづきまゆ		0	0	arched eyebrows
+身柄送検	みがらそうけん		0	0	turning a suspect over to the public prosecutor's office; committing a suspect to trial
+身分意識	みぶんいしき		0	0	status consciousness; perception of one's social status
+身分詐称	みぶんさしょう		0	0	false personation; misrepresentation of one's social position
+身分相応	みぶんそうおう		0	0	appropriate to one's lot in life; within one's means; fitting to one's position; suitable to one's social status
+身元不明	みもとふめい		0	0	(a person or body being) unidentifiable (unidentified)
+苗字帯刀	みょうじたいとう		0	0	the right to bear a surname and to wear a sword (during the Edo period)
+未練未酌	みれんみしゃく		0	0	regret and sympathy; having lingering attachment and sympathy toward someone
+耳年増	みみどしま		0	0	young woman with a lot of superficial knowledge about sex, etc.
+耳にタコができる;耳にたこができる;耳に胼胝ができる	みみにタコができる=耳にタコができる;みみにたこができる=耳にたこができる,耳に胼胝ができる	1	0	0	to be told or made to hear something so often that you (metaphorically) get calluses on your ears
+雅;雅び	みやび		0	0	refinement; elegance; grace
+御影	みかげ		0	0	divine spirit; spirit of the dead
+	みいちゃんはあちゃん		0	0	faddist; follow-the-crowd type; lowbrow; poser
+鹿尾菜;羊栖菜	ひじき;ヒジキ		0	1	hijiki (dark edible seaweed usu. sold in dried black strips; Hizikia fusiformis)
+耳にする	みみにする	s	0	0	to hear; to hear by chance; to hear by accident; to catch (the sound)
+身を乗り出す	みをのりだす	5	0	0	to bend oneself forward (esp. in curiosity or excitement); to hang out (e.g. over a balcony)
+水飯	すいはん;みずめし		0	0	rice washed in cold water; dried rice soaked in water to soften
+右横	みぎよこ		0	0	right side
+見た限りでは	みたかぎりでは		0	0	from what (I've) seen; given that ...
+水をあける	みずをあける	1	0	0	to open up a lead (over one's opponent)
+右脇	みぎわき		0	0	right armpit; right side
+御心	みこころ		0	0	(another's) spirit|God's heart or spirit; Lord's will
+身をやつす;身を窶す	みをやつす	5	0	0	to be enthralled by|to be disguised as
+脈理	みゃくり		0	0	cord; cording; stria; striae
+西洋すぐり;西洋酸塊	せいようすぐり;セイヨウスグリ		0	0	(European) gooseberry (Ribes uva-crispa)
+見せパン	みせパン		0	0	panties made to be seen; panties that conceal enough to not be embarrassing if seen
+ミズキ科	ミズキか		0	0	Cornaceae (dogwood family of plants)
+西洋榛	せいようはしばみ;セイヨウハシバミ		0	1	Eurasian hazel (Corylus avellana)
+三手楓	みつでかえで;ミツデカエデ		0	1	ivy-leaved maple (Acer cissifolium)
+深山莢迷	みやまがまずみ;ミヤマガマズミ		0	0	Wright viburnum; viburnum wrightii
+水目	みずめ;ミズメ		0	0	Japanese cherry birch; betula grossa
+板屋楓	いたやかえで;イタヤカエデ		0	1	painted maple (Acer mono)
+水楢	みずなら;ミズナラ		0	1	Mongolian oak (Quercus mongolica)
+水ようかん;水羊羹;水羊かん;水羊羮	みずようかん		0	0	mizu yōkan; soft adzuki-bean jelly
+ミウラ折り;三浦折り	ミウラおり=ミウラ折り;みうらおり=三浦折り		0	0	Miura map fold; special technique for folding used on some solar panel arrays
+耳を傾ける;耳をかたむける	みみをかたむける	1	0	0	to lend an ear; to hearken; to give an ear to; to listen carefully
+	ミュオン;ミューオン		0	0	muon
+鹿肉	しかにく		0	0	venison; deer meat
+	ミル		0	0	mil (one thousandth of an inch)|mill
+	ミニバイク		0	0	minibike
+	ミノス		0	0	Minos
+	ミリミクロン		0	0	millimicron
+妙な話だが	みょうなはなしだが		0	0	curiously enough; oddly enough; strange to tell
+替えズボン	かえズボン		0	0	spare trousers (pants, slacks)
+三つどもえの争い;三つ巴の争い	みつどもえのあらそい		0	0	three-cornered battle
+実りある	みのりある		0	0	rewarding; fruitful; fertile; productive
+鹿毛	かげ		0	0	fawn colour|fawn-colored horse
+妙ちくりん;妙竹林	みょうちくりん		0	0	weird; odd
+未確認	みかくにん		0	0	unconfirmed; unidentified
+宮	みや		0	0	shrine|palace; imperial residence|Imperial prince; Imperial princess|headboard with built-in shelves, drawers, etc.
+満ち溢れる;満ちあふれる	みちあふれる	1	0	0	to be full of (e.g. adventure, youth, energy); to be overflowing with
+見積り価格;見積価格	みつもりかかく		0	0	quote; estimated price
+ミイラ取りがミイラになる	ミイラとりがミイラになる		0	0	intending to persuade someone and instead being persuaded oneself; going for wool and coming home shorn; the biter bit; the mummy hunter himself becomes a mummy
+	ミンサー		0	0	traditional textile of the Yaeyama Islands in Okinawa
+満ち満ちる;充満る	みちみちる	1	0	0	to be full to the brim
+見切り線	みきりせん		0	0	boundary; edge; break line
+西洋崇拝主義	せいようすうはいしゅぎ		0	0	worship or admiration of Western cultures
+禊祓	みそぎはらえ		0	0	ritual purification; cleansing of crimes, impurities, etc.
+	ミュール		0	0	mule (animal)|mule (women's footwear)|spinning mule; Compton's mule
+	ミスコンテスト;ミス・コンテスト		0	0	beauty contest; beauty pageant
+使い倒す	つかいたおす	5	0	0	to use within an inch of its life; to use every little bit of; to get the most out of
+道を失う	みちをうしなう	5	0	0	to lose one's way; to be at a loss
+道を付ける	みちをつける	1	0	0	to make a road|to give an elementary lesson
+道を探る	みちをさぐる	5	0	0	to seek a path; to find one's way
+	マイコバクテリア;ミコバクテリア		0	0	mycobacteria
+身の毛がよだつ;身の毛が弥立つ	みのけがよだつ	5	0	0	to have one's hair stand on end
+みかじめ料;見かじめ料;見ヶ〆料;見ケ〆料	みかじめりょう		0	0	protection money
+	ミーティアライト		0	0	meteorite
+身に覚えがある;身に覚えが有る	みにおぼえがある	5	0	0	to have the memory of having done something oneself
+身に覚えのある	みにおぼえのある		0	0	having the memory of having done something oneself; familiar (to one); guilty (look, expression, etc.)
+満つ;充つ	みつ	5	0	0	to be full|to wax (e.g. moon)|to rise (e.g. tide)|to mature; to expire
+満たない;満たざる	みたない=満たない;みたざる=満たざる		0	0	less than; fraction of; below
+广;麻垂れ	まだれ		0	0	kanji "dotted cliff" radical (radical 53)
+慶雲;景雲;卿雲	けいうん;きょううん=慶雲		0	0	auspicious cloud|Keiun era (704.5.10-708.1.11); Kyōun era
+承和	じょうわ;しょうわ		0	0	Jōwa era (834.1.3-848.6.13); Shōwa era
+承平	じょうへい;しょうへい		0	0	Jōhei era (931.4.26-938.5.22); Shōhei era
+承暦	じょうりゃく;しょうりゃく		0	0	Jōryaku era (1077.11.17-1081.2.10); Shōryaku era
+承徳	じょうとく;しょうとく		0	0	Jōtoku era (1097.11.21-1099.8.28); Shōtoku era
+承安	しょうあん;じょうあん		0	0	Shōan era (1171.4.21-1175.7.28); Jōan era
+寿永	じゅえい		0	0	Juei era (1182.5.27-1184.4.16)
+承元	じょうげん;しょうげん		0	0	Jōgen era (1207.10.25-1211.3.9); Shōgen era
+承久	じょうきゅう;しょうきゅう		0	0	Jōkyū era (1219.4.12-1222.4.13); Shōkyū era
+承応	しょうおう;じょうおう		0	0	Shōō era (1652.9.18-1655.4.13); Jōō era
+承保	じょうほう;しょうほ;しょうほう		0	0	Jōhō era (1074.8.23-1077.11.17); Shōho era; Shōhō era
+板寄せ;板寄	いたよせ		0	0	Itayose method; method of trading employed on Japanese exchanges
+民間調査機関	みんかんちょうさきかん		0	0	private investigation agency
+身元調査	みもとちょうさ		0	0	identity or background check (often to see if someone is a burakumin)
+板状	ばんじょう		0	0	board, plank or sheet shaped
+弥勒仏	みろくぶつ		0	0	Maitreya
+弥勒菩薩	みろくぼさつ		0	0	Maitreya (Bodhisattva); Miroku
+土産物	みやげもの		0	0	souvenir
+杮;木屑;柿;𣏕	こけら		0	0	chopped wood; wood chips|thin shingles
+こけら葺き;杮葺;杮葺き;柿葺;柿葺き	こけらぶき		0	0	shingling; shingled roof
+溝酸漿	みぞほおずき		0	0	monkey flower (plant); mimulus (plant) (Mimulus nepalensis var. japonicus)
+	ミナレット		0	0	minaret
+身を固める	みをかためる	1	0	0	to settle down; to get a steady job; to marry and raise a family|to attire oneself; to outfit oneself
+除け;避け	よけ		0	1	protection; repellent
+使命感	しめいかん		0	0	sense of duty; sense of purpose; vocation
+板絵	いたえ		0	0	artwork on wood, canvas, metal sheet, etc.
+右証拠として	みぎしょうことして		0	0	in witness whereof ...
+使用中	しようちゅう		0	0	in use; occupied (e.g. toilet); engaged
+耳そろえて;耳揃えて	みみそろえて		0	0	all at once (usu. of payment); at one go
+民族独立	みんぞくどくりつ		0	0	tribal independence
+身の丈	みのたけ		0	0	stature; body height
+見える化	みえるか		0	0	visualization; rendering visible (e.g. a problem); digitization
+みなまで言うな;皆まで言うな	みなまでいうな		0	0	don't finish what you're saying; stop what you're saying
+ほじくり出す;穿り出す	ほじくりだす	5	0	0	to pick something out (nose, hole, etc.)|to pry (into people's private affairs)
+ほじくり返す;穿り返す	ほじくりかえす	5	0	0	to dig up; to expose; to disclose
+衿芯	えりしん		0	0	collar core (stiff fabric, etc. inside a collar)
+衿下	えりした		0	0	usu. the drop between collar and bottom hem on kimono, yukata, etc.
+身八つ	みやつ		0	0	small opening in the side of some traditional Japanese clothing (located where the sleeve meets the bodice, below the armpit)
+身八つ口;身八口	みやつぐち		0	0	small opening in the side of some traditional Japanese clothing for women and children (e.g. kimono, yukata) (located where the sleeve meets the bodice, below the armpit)
+耳絎	みみぐけ		0	0	blindstitched machined fabric edge (selvedge) forming a fold, pleat, edge, etc.
+身請け金;身請金;身請銀	みうけがね;みうけきん=身請け金,身請金		0	0	money needed to buy a geisha or prostitute out of bondage
+	ミドルネーム;ミドル・ネーム		0	0	middle name
+未受精卵;未授精卵	みじゅせいらん		0	0	unfertilized egg
+西端	せいたん		0	0	western edge (e.g. of city); west side
+耳触り;耳ざわり	みみざわり		0	0	feeling one gets from listening to something
+密集方陣	みっしゅうほうじん		0	0	phalanx
+ｍｉｘｉ疲れ	ミクシィづかれ		0	0	growing tired of the social network mixi
+耳ピアス	みみピアス		0	0	ear piercing; earring
+耳ピ	みみピ		0	0	ear piercing; earring
+	ミドルエージクライシス;ミドルエージ・クライシス		0	0	mid-life crisis
+身だしなみ;身嗜み	みだしなみ		0	0	(personal) appearance; (personal) grooming|essential skill; required knowledge
+民族浄化	みんぞくじょうか		0	0	ethnic cleansing
+身元照会先	みもとしょうかいさき		0	0	reference (e.g. on CV, resume)
+水やり;水遣り	みずやり		0	0	watering (plants)
+水を向ける	みずをむける	1	0	0	to try and draw someone out; to fish for information|(for a shrine maiden) to present water to spirits while invoking them|to offer water before a grave
+右寄せ	みぎよせ		0	0	right-aligned; right-justified
+三日にあげず;三日に上げず	みっかにあげず		0	0	at very frequent intervals; almost every other day; constantly
+身元不明者	みもとふめいしゃ		0	0	John Doe; Jane Doe; person unknown
+身二つになる;身ふたつになる	みふたつになる	5	0	0	to give birth
+脈がある;脈が有る	みゃくがある	5	0	0	to have a pulse; to be alive|to have a chance; to be not altogether hopeless
+眠剤	みんざい		0	0	sleeping pills
+見切りを付ける;見切りをつける	みきりをつける	1	0	0	to give up as hopeless; to wash one's hands (of someone or something)
+水と油	みずとあぶら		0	0	incompatible; (going together) like oil and water
+身も蓋もない;身も蓋も無い;身もふたもない;実も蓋もない;実も蓋も無い	みもふたもない	i	0	0	blunt; to the point; direct; outspoken
+民間軍事会社	みんかんぐんじがいしゃ		0	0	private military company
+右払い	みぎはらい		0	0	in calligraphy, a triangular stroke going from upper left to lower right
+身過ぎ世過ぎ;身すぎ世すぎ	みすぎよすぎ		0	0	one's living; one's livelihood
+柿の種	かきのたね		0	0	kaki (Japanese persimmon) seed|spicy baked or fried mochi chips in this shape
+西ナイル熱	にしナイルねつ		0	0	West Nile fever
+脈絡膜	みゃくらくまく		0	0	choroid; chorioid; choroid coat
+実のない;実の無い	みのない	i	0	0	insubstantial; pointless
+姿勢反射	しせいはんしゃ		0	0	postural reflex
+	ミートローフ;ミート・ローフ		0	0	meat loaf; meatloaf
+身の置き所がない;身の置き所が無い	みのおきどころがない	i	0	0	(so ashamed or embarrassed that) one does not know where to put oneself; feeling out of place
+西も東も分からない	にしもひがしもわからない		0	0	not knowing one's way around; not familiar with the area; not knowing what to do
+耳を揃えて;耳をそろえて	みみをそろえて		0	0	(to pay off) in full
+冥利に尽きる;冥利につきる	みょうりにつきる	1	0	0	to feel blessed to be in one's position; to be thankful for one's good fortune
+冥利が尽きる;冥利がつきる	みょうりがつきる	1	0	0	to be frowned upon by Fortune
+右ハンドル	みぎハンドル		0	0	right hand drive (of cars, etc.)
+三日ばしか;三日はしか;三日麻疹	みっかばしか=三日ばしか,三日麻疹;みっかはしか=三日はしか,三日麻疹		0	0	rubella; German measles; three day measles
+道に迷う;道にまよう	みちにまよう	5	0	0	to lose one's way; to get lost
+民族分布	みんぞくぶんぷ		0	0	ethnic distribution; tribal distribution
+民族集団	みんぞくしゅうだん		0	0	ethnic group
+民族紛争	みんぞくふんそう		0	0	ethnic conflict
+民主主義体制	みんしゅしゅぎたいせい		0	0	democratic system
+身分証	みぶんしょう		0	0	identification papers; ID
+帝揚羽	みかどあげは;ミカドアゲハ		0	1	common jay (species of swallowtail butterfly, Graphium doson)
+道形に;道なりに	みちなりに		0	0	along the road (e.g. following its curves without turning off at any intersection); along the street
+三所攻め	みところぜめ		0	0	triple attack force out
+褌	みつ		0	0	T-shaped section of a loincloth|mawashi
+見合い結婚;見合結婚	みあいけっこん		0	0	arranged marriage
+密入国者	みつにゅうこくしゃ		0	0	illegal immigrant
+密出国	みつしゅっこく		0	0	smuggling oneself out of a country
+西日	せいにち		0	0	Spanish-Japanese (gen. for translations and dictionaries)
+御台所	みだいどころ		0	0	wife of a shogun or a highest-ranking nobleman
+	ミロのビーナス		0	0	Venus de Milo (classical Greek sculpture of Aphrodite)
+未然防止	みぜんぼうし		0	0	prevention
+民事裁判所	みんじさいばんしょ		0	0	civil court
+民族差別	みんぞくさべつ		0	0	ethnic discrimination
+使い魔	つかいま		0	0	familiar (spirit or otherwise magical creature which aids a magician or sorcerer); familiar spirit
+三日と上げず;三日とあげず	みっかとあげず		0	0	almost every day; constantly
+見せ合う	みせあう	5	0	0	to show each other
+見る間に	みるまに		0	0	quickly, suddenly (while one is watching); before one's eyes
+身悶える;身もだえる	みもだえる	1	0	0	to writhe (in agony)
+避妊具	ひにんぐ		0	0	contraceptive device; birth-control device
+寿福	じゅふく		0	0	long life and happiness
+ミニ新幹線	ミニしんかんせん		0	0	mini-shinkansen
+右フック	みぎフック		0	0	right hook (e.g. in boxing, etc.)
+都をどり;都踊り	みやこをどり=都をどり;みやこおどり=都踊り		0	0	dance performance held in April by geisha and maiko in Kyoto's Gion district
+三日月湖	みかづきこ		0	0	oxbow lake; billabong
+ミシシッピ鰐	ミシシッピわに		0	1	American alligator (Alligator mississippiensis)
+南象海豹	みなみぞうあざらし;ミナミゾウアザラシ		0	1	southern elephant seal (Mirounga leonina)
+西縁	せいえん		0	0	western edge; west margin
+針孔;針眼	めど=針孔;みぞ=針孔;みず;はりめど=針孔;しんこう=針孔		0	0	eye of a needle|hole
+西洋蜜蜂	せいようみつばち		0	1	Western honeybee; European honeybee (Apis mellifera)
+西洋わさび;西洋山葵	せいようわさび		0	0	horseradish (Armoracia rusticana)
+見えざる手	みえざるて		0	0	invisible hand
+密か事;密事	みそかごと;ひそかごと		0	0	amorous affair; liaison
+道教え;道教;路導	みちおしえ		0	1	tiger beetle (esp. the Japanese tiger beetle, Cicindela japonica)
+南槌鯨	みなみつちくじら;ミナミツチクジラ		0	1	Arnoux's beaked whale (Berardius arnuxii)
+箕作鮫	みつくりざめ;ミツクリザメ		0	1	goblin shark (Mitsukurina owstoni)
+水蛸;水章魚	みずだこ;ミズダコ		0	1	giant Pacific octopus (Enteroctopus dofleini); North Pacific giant octopus
+	ミッシングリンク;ミッシング・リンク		0	0	missing link (i.e. transitional fossil)
+ミュー粒子;μ粒子	ミューりゅうし		0	0	muon
+ミトコンドリアＤＮＡ	ミトコンドリアディーエヌエー		0	0	mitochondrial DNA
+水ガラス	みずガラス		0	0	water glass (sodium or potassium silicate solution); soluble glass
+ミツグ君	ミツグくん		0	0	man who is easily compelled into giving a woman gifts; man only used to receive gifts from
+	ミーム		0	0	meme (idea, etc. spreading from person to person within a culture)|(Internet) meme
+Μ;μ	ミュー		0	0	mu
+溝五位	みぞごい;ミゾゴイ		0	1	Japanese night heron (Gorsachius goisagi)
+水薙鳥;水凪鳥	みずなぎどり;ミズナギドリ		0	1	petrel (esp. petrels of family Procellariidae)
+水篶;三篶	みすず		0	1	Sasamorpha borealis (species of bamboo grass unique to Japan)
+見てもらう;見て貰う;診てもらう;診て貰う	みてもらう	5	0	0	to see (a doctor, etc.)|to consult (someone)
+みなみじゅうじ座;南十字座	みなみじゅうじざ		0	0	Crux (constellation)
+南十字	みなみじゅうじ		0	0	Southern Cross (asterism formed with the brightest four stars of the constellation Crux)
+箕宿;箕星	みぼし		0	0	Chinese "winnowing basket" constellation (one of the 28 mansions)
+西洋紙魚	せいようしみ;セイヨウシミ		0	1	silverfish (Lepisma saccharina)
+未成熟	みせいじゅく		0	0	immaturity; infancy
+耳偏	みみへん		0	0	kanji "ear" radical at left
+身偏	みへん		0	0	kanji "body" radical at left
+自ら進んで	みずからすすんで		0	0	by choice; of one's own free will; on one's own initiative; off one's own bat
+水も滴る;水もしたたる	みずもしたたる	5	0	0	to be splendidly handsome
+身分不相応	みぶんふそうおう		0	0	beyond one's means or position; inappropriate to one's lot in life
+身の回りの世話をする	みのまわりのせわをする	s	0	0	to wait on someone hand and foot; to take personal care of someone
+西神	せいしん		0	0	(in the) Kobe area
+	ミリタリー		0	0	military
+	ミアキス		0	0	miacis
+水上下;水裃	みずかみしも		0	0	light blue samurai costume commonly worn when committing suicide
+水烏賊	みずいか;ミズイカ		0	1	bigfin reef squid; oval squid (Sepioteuthis lessoniana)
+右に同じ	みぎにおなじ		0	0	like he said; same for me; ditto
+西仏法僧	にしぶっぽうそう;ニシブッポウソウ		0	1	European roller (species of bird, Coracias garrulus)
+土産品	みやげひん		0	0	souvenir
+御食津神;御饌津神;三狐神	みけつかみ;さぐじ		0	0	any god of foodstuffs|Uka-no-Mitama (god of rice)
+妙用	みょうよう		0	0	mysterious influence; mysterious effect
+	ミエリン		0	0	myelin
+	ミルクレープ;ミル・クレープ		0	0	mille crêpes (French cake made from layers of crêpes)
+腿上げ;もも上げ	ももあげ		0	0	high knee (exercise drill where one brings one's knees up high while walking or running)
+	ミミガー		0	0	Okinawan dish of pig ears
+	ミートボール		0	0	meatball
+西国	さいごく;さいこく		0	0	the western part of Japan (esp. Kyushu, but ranging as far east as Kinki)|western nations (esp. India or Europe)|33 temples in the Kinki area containing a statue of Avalokitesvara|a pilgrimage of these temples
+西国三十三所	さいごくさんじゅうさんしょ;さいこくさんじゅうさんしょ		0	0	33 temples in the Kinki area containing a statue of Avalokitesvara
+西国巡礼	さいごくじゅんれい;さいこくじゅんれい		0	0	pilgrimage of the Saigoku-Sanjūsansho (33 temples in the Kinki region)
+見目より心	みめよりこころ		0	0	a gentle spirit is more important than looks; handsome is as handsome does
+皆の衆	みなのしゅう		0	0	everybody
+ミキサー車	ミキサーしゃ		0	0	concrete mixer truck
+三指樹懶	みゆびなまけもの;ミユビナマケモノ		0	1	three-toed sloth
+	ミシミシ;みしみし		0	0	creaking; groaning (e.g. under physical stress)
+右ずれ断層	みぎずれだんそう		0	0	dextral fault; right-lateral fault
+南アジア語族	みなみアジアごぞく		0	0	Austro-Asiatic (family of languages)
+深山頬白	みやまほおじろ;ミヤマホオジロ		0	1	yellow-throated bunting (Emberiza elegans)
+避難生活	ひなんせいかつ		0	0	living in evacuation shelters
+三日熱	みっかねつ		0	0	tertian malaria (causing a fever that recurs every second day)
+蜜吸い;蜜吸	みつすい;ミツスイ		0	1	honeyeater (any of a number of long-tongued Australasian songbirds, esp. the cardinal honeyeater, Myzomela cardinalis)
+西岩燕	にしいわつばめ;ニシイワツバメ		0	1	common house martin (species of songbird, Delichon urbica)
+宮古蟇	みやこひきがえる;ミヤコヒキガエル		0	1	Miyako toad (Bufo gargarizans miyakonis, a subspecies of the Asiatic toad endemic to the Ryukyu Islands)
+深山川蜻蛉	みやまがわとんぼ;ミヤマガワトンボ		0	1	Calopteryx cornelia (species of damselfly)
+ハエ叩き;蝿叩き;蠅叩き	ハエたたき=ハエ叩き;はえたたき=蝿叩き,蠅叩き;ハエタタキ		0	1	fly swatter; flyswatter; fly swat
+緑猿	みどりざる;ミドリザル		0	1	green monkey (Chlorocebus sabaeus, sometimes considered to be a subspecies of Chlorocebus aethiops)
+水を打ったよう	みずをうったよう		0	0	(suddenly) quiet
+実り多い	みのりおおい	i	0	0	fruitful; successful
+耳かす;耳滓	みみかす		0	0	earwax; cerumen
+耳あて;耳当て	みみあて		0	0	earmuffs (for protection against cold); ear warmers
+道連れにする	みちづれにする	s	0	0	to force (someone) to take part; to take along unwillingly
+獣;猪;鹿	しし		0	0	hunting (of animals such as boar, deer, etc.)
+猪狩り;鹿狩り;獣狩り;猪狩;鹿狩;獣狩	ししがり		0	0	hunting (of animals such as boar, deer, etc.)
+鹿;鹿肉	かのしし		0	0	deer meat
+	ミセル		0	0	micelle
+ミカ書	ミカしょ		0	0	Micah (book of the Bible)
+西ローマ帝国	にしローマていこく		0	0	Western Roman Empire
+西ゴート	にしゴート		0	0	Visigoth
+三日酔い	みっかよい		0	0	hangover (that still lingers two days after drinking)
+土産品店	みやげひんてん		0	0	souvenir shop
+明	みょう		0	0	vidya (wisdom)|mantra|the coming (July 4, etc.)
+明	みん		0	0	Ming dynasty (China, 1368-1644)
+磨きをかける;磨きを掛ける	みがきをかける	1	0	0	to polish up (on); to refine; to hone; to round out|to polish (by rubbing)
+宮城野萩	みやぎのはぎ;ミヤギノハギ		0	1	Thunberg's lespedeza (species of bush clover, Lespedeza thunbergii)
+水虎の尾	みずとらのお		0	0	Eusteralis yatabeana (species of plant in the mint family)
+禊萩;溝萩	みそはぎ;みぞはぎ;ミソハギ;ミゾハギ		0	1	Lythrum anceps (species of loosestrife)
+姿形;姿かたち	すがたかたち		0	0	appearance; figure; shape; form
+土産店	みやげてん		0	0	souvenir shop
+見かけによらず;見掛けによらず;見掛けに依らず	みかけによらず		0	0	in contrast to (one's, its) appearance
+耳覆い	みみおおい		0	0	earflaps; earmuffs
+西山派	せいざんは		0	0	Seizan sect (of Pure Land Buddhism)
+	ミロンガ		0	0	milonga (tango-like dance)|place where the milonga and tango is danced
+見分けがつく;見分けが付く	みわけがつく	5	0	0	to be able to tell apart; to distinguish; to recognize
+実物	みもの		0	0	ornamental plant used primarily for the visual effect of its fruit
+見に出かける;見に出掛ける	みにでかける	1	0	0	to go to see (something); to attend (e.g. game, performance)
+見に来る;見にくる	みにくる	k	0	0	to come and see (someone, something); to visit
+見に行く;見にいく	みにいく	5	0	0	to go to see (something, someone); to visit
+西南戦争	せいなんせんそう		0	0	Satsuma Rebellion (1877)
+身分事項	みぶんじこう		0	0	matters for identification; documentation
+苗族;ミャオ族	ミャオぞく		0	0	Miao (people); Hmong
+苗	ミャオ;びょう		0	0	Miao (people); Hmong
+未確認生物	みかくにんせいぶつ		0	0	mysterious and unconfirmed animals (e.g. chupacabra, etc.)
+	ミディアムウェル;ミディアム・ウェル		0	0	half-way between medium and well done
+実もない	みもない	i	0	0	empty; meaningless; worthless
+蜜教;蜜教え	みつおしえ;ミツオシエ		0	1	honeyguide (any bird of family Indicatoridae)
+	ミー		0	0	me
+身を起こす	みをおこす	5	0	0	to get up (e.g. from bed)|to make one's way in the world; to achieve in life
+見して	みして		0	0	show me
+衿先;襟先;えり先	えりさき		0	0	collar points; tip of a collar
+身につまされる	みにつまされる	1	0	0	to sympathize deeply with; to strike a chord of sympathy
+西安事件	せいあんじけん		0	0	Xi'an Incident (involving the arrest and confinement of Chiang Kai-shek, December 1936)
+	ミーアキャット		0	0	meerkat (Suricata suricatta); suricate
+腿赤ノスリ	ももあかノスリ;モモアカノスリ		0	1	Harris's hawk (Parabuteo unicinctus); Harris hawk
+	ミニマルミュージック;ミニマル・ミュージック		0	0	minimal music
+	ミュージカルソー		0	0	musical saw
+	ミュージックホール;ミュージック・ホール		0	0	music hall
+ＭＩＤＩ	ミディ;ミディー		0	0	musical instrument digital interface; MIDI
+水に流す	みずにながす	5	0	0	to forgive and forget; to let bygones be bygones; to sweep under the carpet; to wipe the slate clean
+	ミンネザング		0	0	minnesong (12th-14th century German love song); minnesang
+	ミンネゼンガー;ミンネジンガー		0	0	minnesinger
+	ミンネ		0	0	love of a knight for a courtly lady (upon which he is unable to act)
+	ミンストレル		0	0	minstrel
+	ミンストレルショー;ミンストレル・ショー		0	0	minstrel show
+峰桜;嶺桜	みねざくら;ミネザクラ		0	1	Japanese alpine cherry (Prunus nipponica)
+明楽	みんがく		0	0	Ming-era Chinese music (popularized in Japan during the early 17th century)
+明清楽	みんしんがく		0	0	Ming and Qing-era Chinese music (as popularized in Japan before the First Sino-Japanese war)
+御先;御前	みさき;おんさき		0	0	animal messenger of the gods (i.e. a fox)
+	ミトコンドリアイブ;ミトコンドリア・イブ		0	0	mitochondrial Eve
+密着取材	みっちゃくしゅざい		0	0	close coverage (of an event, celebrity, etc.); close reporting; total coverage
+	ミフェプリストン		0	0	mifepristone (abortifacient steroid developed under the name RU-486)
+右上がり;右上り	みぎあがり		0	0	rising diagonally up and to the right|growing; expanding; soaring
+道の駅	みちのえき		0	0	roadside station (government-designated rest area found along roads and highways)
+実がなる;実が生る	みがなる	5	0	0	to bear fruit; to produce a crop
+耳の遠い;耳のとおい	みみのとおい	i	0	0	hard of hearing
+耳の早い	みみのはやい	i	0	0	quick-eared
+見本請求	みほんせいきゅう		0	0	sample request
+都節音階	みやこぶしおんかい		0	0	miyako-bushi scale (characteristic Japanese hemitonic pentatonic scale: mi, fa, la, ti, do)
+民謡音階	みんようおんかい		0	0	folk scale (anhemitonic pentatonic scale: mi, so, la, ti, re)
+実蝿;実蠅;果実蝿;果実蠅	みばえ;ミバエ		0	1	fruit fly (any insect of family Tephritidae)
+蜜柑小実蠅;蜜柑小実蝿	みかんこみばえ;ミカンコミバエ		0	1	Oriental fruit fly (Bactrocera dorsalis)
+西洋鋸草	せいようのこぎりそう;セイヨウノコギリソウ		0	1	yarrow (Achillea millefolium); milfoil
+蠅取蜘蛛;蝿取蜘蛛;蠅虎;蝿虎	はえとりぐも;ハエトリグモ		0	1	jumping spider (any spider of family Salticidae)
+蝿取り紙;蠅取り紙;蝿取紙;蠅取紙	はえとりがみ		0	0	flypaper
+水虻	みずあぶ;ミズアブ		0	1	soldier fly (any fly of family Stratiomyidae, esp. species Stratiomys japonica)
+板皮類	ばんぴるい		0	0	placoderms (extinct fishes of class Placodermi)
+蓑笠子	みのかさご;ミノカサゴ		0	1	luna lionfish (Pterois lunulata)
+未	み		4	0	not yet; un-
+水無月祓;六月祓	みなづきばらえ		0	0	summer purification rites (held at shrines on the last day of the 6th lunar month)
+御神楽	みかぐら		0	0	kagura (esp. when performed at the imperial palace)
+禊教	みそぎきょう		0	0	Misogi-kyo (sect of Shinto)
+御嶽教;御岳教	おんたけきょう;みたけきょう		0	0	Ontake-kyo (sect of Shinto); Mitake-kyo
+西晋	せいしん		0	0	Western Jin dynasty (China, 265-317); Western Chin dynasty
+脈絡膜炎	みゃくらくまくえん		0	0	choroiditis
+民間信仰	みんかんしんこう		0	0	folk beliefs; folk religion
+御手洗川	みたらしがわ		0	0	river in which worshippers wash their hands (and rinse their mouth) prior to entering a shrine
+軫宿;みつかけ星	みつかけぼし		0	0	Chinese "Chariot" constellation (one of the 28 mansions)
+三焦;三の焦	さんしょう=三焦;みのわた		0	0	san jiao (triple heater; functional metabolic organ in Chinese medicine)
+見かけによらない;見掛けによらない;見掛けに依らない	みかけによらない		0	0	does not match (one's, its) appearance
+道草を食う;道草をくう	みちくさをくう	5	0	0	to loiter (on the way); to waste time
+避けて通れない	さけてとおれない	i	0	0	cannot be avoided (of a problem, etc.); unavoidable; inevitable
+三つ子の魂百まで;三つ子の魂百迄	みつごのたましいひゃくまで		0	0	the child is father to the man; the soul of a child of three (is the same) at 100
+西周	せいしゅう		0	0	Western Zhou dynasty (China, c 1046-771 BCE); Western Chou dynasty
+西漢	せいかん		0	0	Western Han dynasty (China, 206 BCE-9 CE); Former Han dynasty
+西角目鳥	にしつのめどり;ニシツノメドリ		0	1	Atlantic puffin (Fratercula arctica)
+三礼	さんらい;さんれい;みれい		0	0	adoration which is performed three times or repeatedly; act of worship which is performed three times or repeatedly
+店棚;見世棚	みせだな		0	0	store; shop
+身をひそめる;身を潜める	みをひそめる	1	0	0	to hide oneself
+澪;水脈;水尾	みお		0	0	waterway; channel|wake (of a ship)
+見れば見るほど	みればみるほど		0	0	the more one looks (at it) the more...
+柿の木	かきのき;カキノキ		0	0	Japanese persimmon (Diospyros kaki); Chinese persimmon; kaki
+見えつ隠れつ	みえつかくれつ		0	0	coming into and out of sight
+西アジア	にしアジア		0	0	West Asia
+	ミスタイプ		0	0	to mistype|typographical error; typo
+見	み		0	0	looking; viewing|(please) try (to)
+使用できる;使用出来る	しようできる	1	0	0	fit for use; available; operational; practicable
+	ミオシン		0	0	myosin
+美濃紙	みのがみ		0	0	Mino paper (var. of Japanese paper)
+西洋実桜	せいようみざくら;セイヨウミザクラ		0	1	sweet cherry (Prunus avium); mazzard
+実桜	みざくら		0	0	cherry tree with edible fruit (esp. sweet cherry or Nanking cherry); cherry (fruit)
+	み		0	0	-ness (as in sweetness); -th (as in warmth)|-ness (as in deepness, weakness); -th (as in depth)|alternating between ... and ...
+味	み		0	0	(sense of) taste|counter for food, drink, medicine, etc.
+民部省	みんぶしょう;たみのつかさ		0	0	Ministry of Popular Affairs (1869-1871)|Ministry of Popular Affairs (under the ritsuryo system)
+見れる	みれる	1	0	0	to be able to see
+見ての通り;見てのとおり	みてのとおり		0	0	as you see; as you can see
+未来進行形	みらいしんこうけい		0	0	future progressive tense
+御;深;美	み		0	0	august|beautiful
+御堂	みどう		0	0	enshrinement hall (of a buddha); temple|cathedral (esp. Catholic)
+瑞	みず;ずい		0	0	good omen
+民主国家	みんしゅこっか		0	0	democracy; democratic nation
+民主社会	みんしゅしゃかい		0	0	democratic society
+巫女舞	みこまい		0	0	shrine maiden's ceremonial dance (in kagura)
+身が入る	みがはいる	5	0	0	to give one's everything; to make one's best effort; to be enthused; to put your back into it
+見て回る;見てまわる	みてまわる	5	0	0	to look around; to tour
+ミトコンドリア脳筋症	ミトコンドリアのうきんしょう		0	0	mitochondrial encephalomyopathy
+宮座	みやざ		0	0	organization of shrine parishioners in a hamlet; parish guild
+西洋カボチャ;西洋南瓜	せいようカボチャ=西洋カボチャ;せいようかぼちゃ=西洋南瓜		0	0	buttercup squash (Cucurbita maxima)
+西洋桜草	せいようさくらそう;セイヨウサクラソウ		0	1	primula (any flower of genus Primula, which includes primroses, cowslips and cyclamens)
+西洋梨	せいようなし;セイヨウナシ		0	1	European pear (Pyrus communis)
+西洋山薄荷	せいようやまはっか;セイヨウヤマハッカ		0	1	lemon balm (Melissa officinalis); sweet balm
+西洋風蝶草	せいようふうちょうそう		0	0	spider flower (Cleome hassleriana)
+西洋タンポポ;西洋蒲公英	せいようタンポポ=西洋タンポポ;せいようたんぽぽ=西洋蒲公英		0	0	common dandelion (Taraxacum officinale)
+見島牛	みしまうし		0	0	Mishima cattle
+都鱮	みやこたなご;ミヤコタナゴ		0	1	Tokyo bitterling (species of cyprinid fish, Tanakia tanago)
+身を任せる	みをまかせる	1	0	0	to give oneself to (esp. of a woman to a man); to surrender oneself to
+みなし配当	みなしはいとう		0	0	consent dividend; constructive dividend; deemed dividend
+御綱柏	みつながしわ;みつなかしわ		0	0	Asplenium antiquum (species of spleenwort)|Dendropanax trifidus (species of flowering plant)|leaves used for serving or offering sake, rice, etc.
+西洋柊	せいようひいらぎ;セイヨウヒイラギ		0	1	English holly (Ilex aquifolium)
+鱗板;こけら板;杮板;柿板	こけらいた		0	0	thin shingles
+妙見菩薩	みょうけんぼさつ		0	0	Myōken (bodhisattva; deification of the North Star or the Big Dipper)
+ビン南語;ミン南語;閩南語	ビンなんご=ビン南語,閩南語;ミンなんご=ミン南語,閩南語		0	0	Southern Min; Minnan; southern branch of Min Chinese
+西洋料理	せいようりょうり		0	0	Western food; Western-style food
+耳の日	みみのひ		0	0	World Hearing Day (March 3)
+身を焼く	みをやく	5	0	0	to burn (with jealousy, desire, etc.)
+	ミックスサンド;ミックス・サンド		0	0	assorted sandwiches
+姿図	すがたず		0	0	elevation diagram (of a building); profile sketch
+みかん箱;ミカン箱	みかんばこ=みかん箱;ミカンばこ=ミカン箱		0	0	cardboard box for mandarin oranges
+鶚;雎鳩	みさご;しょきゅう=雎鳩;ミサゴ		0	1	osprey (Pandion haliaetus); fish hawk
+	ミッシュメタル;ミッシュ・メタル		0	0	misch metal
+緑の指	みどりのゆび		0	1	green thumb (i.e. natural gardener)
+耳落	みみおち		0	0	removing edges; cutting edges
+西序	せいじょ		0	0	memorial rite involving the western sanctum
+味覚音痴	みかくおんち		0	0	having no sense of taste
+民衆扇動	みんしゅうせんどう		0	0	demagoguery; demagogy
+使用頻度	しようひんど		0	0	frequency of use
+身を委ねる;身をゆだねる	みをゆだねる	1	0	0	to yield oneself (to something); to devote oneself (to something); to surrender oneself (to something)
+身包みはがれる;身ぐるみはがれる	みぐるみはがれる	1	0	0	to be stripped of all one has
+身ぐるみ;身包み	みぐるみ		0	0	all one has; all one's possessions
+	ミキサタイル		0	0	mixer tile
+	ミクロセル		0	0	microcell
+	ミクロデータ;ミクロ・データ		0	0	micro data
+ミシン目	ミシンめ		0	0	perforation
+	ミスク		0	0	misc
+	ミッションクリティカル;ミッション・クリティカル		0	0	mission critical
+	ミッドティア		0	0	mid tier
+	ミッドレンジ		0	0	midrange
+	ミッドレンジマシン;ミッドレンジ・マシン		0	0	mid-range machine
+	ミッドレンジモデル;ミッドレンジ・モデル		0	0	mid-range model
+	ミップマッピング		0	0	Multum In Parvo mapping; MIP mapping; MIPMAP
+	ミドルウェア		0	0	middleware
+ミドルタワー型	ミドルタワーがた		0	0	middle-tower-style
+ミドルタワー型ＰＣ	ミドルタワーがたピーシー		0	0	middle-tower-style PC
+ミドルタワー型コンピュータ	ミドルタワーがたコンピュータ		0	0	middle-tower-style computer
+	ミドルレンジマシン		0	0	middle range machine
+	ミドルレンジモデル;ミドル・レンジ・モデル		0	0	middle range model
+ミニＤＶＤ;ｍｉｎｉＤＶＤ	ミニディーブイディー		0	0	mini DVD
+	ミニセットアップ		0	0	mini-Setup
+	ミニタワー;ミニ・タワー		0	0	mini tower
+ミニタワー型	ミニタワーがた		0	0	mini-tower-style
+ミニタワー型ＰＣ	ミニタワーがたピーシー		0	0	mini-tower-style PC
+ミニタワー型コンピュータ	ミニタワーがたコンピュータ		0	0	mini-tower-style computer
+	ミニチュアカード;ミニチュア・カード		0	0	miniature card
+	ミラーサーバー;ミラーサーバ;ミラー・サーバー;ミラー・サーバ		0	0	mirror server
+	ミラードライブ;ミラー・ドライブ		0	0	mirrored drives
+	ミラーページ;ミラー・ページ		0	0	mirror page (WWW)
+	ミラーリング		0	0	mirroring
+	ミリネジ		0	0	metric screw threads
+ミリ秒	ミリびょう		0	0	millisecond
+	ミルネット		0	0	MILNET
+右シフト	みぎシフト		0	0	right shift (bitwise, arithmetic)
+右下隅	みぎしたすみ		0	0	bottom right corner
+右手座標系	みぎてざひょうけい		0	0	right-handed coordinate system
+右上隅	みぎうえすみ		0	0	top right corner
+右揃え	みぎそろえ		0	0	right justification
+右大括弧	みぎだいかっこ		0	0	closing bracket
+見掛け変数	みかけへんすう		0	0	dummy variable
+見計らい送本	みはからいそうほん		0	0	sending on approval; sending on approbation
+見出しラベル	みだしラベル		0	0	beginning-of-file label; header label; HDR
+見出しレコード	みだしレコード		0	0	header record
+使い捨てパスワード	つかいすてパスワード		0	0	disposable password
+使い捨て装置	つかいすてそうち		0	0	throw-away device
+使用パラメータ制御	しようパラメータせいぎょ		0	0	user parameter control; UPC
+使用ベース	しようベース		0	0	usage based
+使用メモリ	しようメモリ		0	0	memory used
+使用可能時間	しようかのうじかん		0	0	available time
+使用可能性	しようかのうせい		0	0	availability
+使用規制	しようきせい		0	0	usage restrictions, limitations
+使用許諾契約	しようきょだくけいやく		0	0	(software) license agreement
+使用距離	しようきょり		0	0	usable distance (of a fiber)
+使用契約	しようけいやく		0	0	license agreement
+使用条件	しようじょうけん		0	0	requirement
+使用性試験	しようせいしけん		0	0	usability test; fitness-for-use test
+使用不能時間	しようふのうじかん		0	0	unavailable time
+使用率	しようりつ		0	0	utilization rate; activity ratio
+使用率パラメータ制御	しようりつパラメータせいぎょ		0	0	user parameter control; UPC
+承認者	しょうにんしゃ		0	0	approver; authorizer
+承認者表示	しょうにんしゃひょうじ		0	0	authorizing users indication
+承認履歴	しょうにんりれき		0	0	approval log
+西暦２０００年問題	せいれきにせんねんもんだい		0	0	Year 2000 problem
+穿孔カード	せんこうカード		0	0	punch card
+穿孔テープ	せんこうテープ		0	0	punched tape
+穿孔位置	せんこういち		0	0	punch position; punching position
+穿孔機構	せんこうきこう		0	0	punch (e.g. card, tape)
+穿孔済カード	せんこうずみカード		0	0	punched card
+穿孔装置;せん孔装置	せんこうそうち		0	0	punch
+穿孔通路	せんこうつうろ		0	0	punch path
+穿孔部	せんこうぶ		0	0	punch station
+穿孔翻訳機	せんこうほんやくき		0	0	interpreter (device)
+未規定	みきてい		0	0	unspecified
+未知状態	みちじょうたい		0	0	unknown state
+未定義の動作	みていぎのどうさ		0	0	undefined behavior; unspecified behavior
+未定義値	みていぎち		0	0	undefined value
+未登録アクセス	みとうろくアクセス		0	0	non-registered access
+未登録所有者識別子	みとうろくしょゆうしゃしきべつし		0	0	unregistered owner identifier
+魅力的機能	みりょくてききのう		0	0	desirable feature
+密結合	みつけつごう		0	0	tightly-coupled
+密結合システム	みつけつごうシステム		0	0	tightly coupled system
+密閉型	みっぺいがた		0	0	encapsulated type|closed type (e.g. headphones); sealed type
+水子地蔵	みずこじぞう		0	0	Ksitigarbha statue erected to help deliver miscarried and aborted fetuses to buddhahood (foetuses)
+未来学者	みらいがくしゃ		0	0	futurist; futurologist
+西	せい		0	0	Spain|Spanish (language)
+使用時	しようじ		0	0	when using
+身をかわす;身を躱す	みをかわす	5	0	0	to dodge; to evade
+避妊リング	ひにんリング		0	0	intrauterine device; IUD; contraceptive ring
+	ミード		0	0	mead; honey wine; ambrosia; nectar of the gods
+認め合う	みとめあう	5	0	0	to mutually recognize; to agree; to accept
+桿状核球	かんじょうかくきゅう		0	0	band cell; stab cell
+緑豊か	みどりゆたか		0	0	lushly green; verdant
+耳に入る;耳にはいる	みみにはいる	5	0	0	to reach one's ears; to come to one's knowledge; to hear about; to learn of (by chance)
+身のこなし;身の熟し	みのこなし		0	0	carriage; poise; bearing; demeanor
+避難場	ひなんば		0	0	refuge; evacuation center
+避難場所	ひなんばしょ		0	0	evacuation site; exposure; refuge shelter; shelter
+宮大工	みやだいく		0	0	carpenter specializing in temple, shrine, etc. construction
+西洋紫陽花	せいようあじさい;セイヨウアジサイ		0	1	Western hydrangea; Hydrangea macrophylla
+都忘れ	みやこわすれ		0	0	Miyamayomena savateri; Gymnaster savatieri
+みなし有価証券	みなしゆうかしょうけん		0	0	deemed securities
+乱れ勝ち;乱勝	みだれかち		0	0	undone victory; upset victory; lost victory
+身を切るよう;身を切る様	みをきるよう		0	0	piercing (cold); biting (wind)
+身銭を切る	みぜにをきる	5	0	0	to use one's own money; to pay for from one's own pocket
+水を得た魚	みずをえたうお		0	0	someone who is in their element; fish that has found water
+耳を疑う	みみをうたがう	5	0	0	to not believe one's ears
+身を隠す	みをかくす	5	0	0	to hide oneself
+身を投げる	みをなげる	1	0	0	to throw oneself (e.g. off a cliff, etc.)
+ミサイル攻撃	ミサイルこうげき		0	0	missile attack
+民法上の身分	みんぽうじょうのみぶん		0	0	civil status; status (of a person) under the Civil Code
+蜜蓋掻き器	みつがいかきき		0	0	capping scraper (beekeeping, apiculture)
+民主主義国	みんしゅしゅぎこく		0	0	democratic state; (a) democracy
+民主主義者	みんしゅしゅぎしゃ		0	0	democrat
+蜜蓋	みつがい		0	0	cappings (type of bees wax, beekeeping, apiculture)
+深山嫁菜	みやまよめな		0	0	Miyamayomena savateri
+身分制	みぶんせい		0	0	class system
+身分制度	みぶんせいど		0	0	class system
+身を粉にする	みをこにする	s	0	0	to work assiduously; to give one's all; to make the utmost effort; to make (grind) one's body into dust
+避難誘導灯	ひなんゆうどうとう		0	0	(illuminated) emergency exit signs
+民衆文化	みんしゅうぶんか		0	0	popular culture
+西洋語	せいようご		0	0	western language
+民法典	みんぽうてん		0	0	Civil Code
+見る影もない;見る影も無い	みるかげもない	i	0	0	mere shadow of one's former self; having no trace left (of former glories, talent, looks, etc.); unrecognizable (as the person one used to be); unrecognisable
+見るに堪えない	みるにたえない		0	0	so miserable that it is painful to look at; can't bear to look at; painful to watch
+見るに忍びない	みるにしのびない	i	0	0	(so miserable that it is) painful to look at; painful to watch
+民間会社	みんかんかいしゃ		0	0	private company; private corporation
+承諾年齢	しょうだくねんれい		0	0	age of consent
+水水母	みずくらげ		0	0	aurelia (Aurelia aurita)
+水拭き	みずぶき		0	0	wiping with a damp cloth
+見紛う;見まがう;見まごう	みまがう=見紛う,見まがう;みまごう=見紛う,見まごう	5	0	0	to mistake (A for B); to misread
+南区	みなみく		0	0	south district
+寿退社	ことぶきたいしゃ		0	0	resigning from a company on marriage (of a woman)
+西欧人	せいおうじん		0	0	Westerner
+見ぬが花	みぬがはな		0	0	reality can not compete with imagination; prospect is often better than possession
+見ると聞くとは大違い	みるときくとはおおちがい		0	0	there is a great difference between being told about something and actually seeing it with your own eyes
+見る目嗅ぐ鼻	みるめかぐはな		0	0	Yama's pole with a human head on the top (able to discern good and evil of the dead)|(being a) fuss-pot; complaining about things in the public eye
+鹿を追う者は山を見ず;鹿を逐う者は山を見ず	しかをおうものはやまをみず		0	0	zeal is a bad servant; the person who chases a deer does not see the mountain
+身を捨ててこそ浮かぶ瀬もあれ;身を捨ててこそ浮かぶ瀬も有れ	みをすててこそうかぶせもあれ		0	0	nothing ventured, nothing gained
+水の低きに就くが如し	みずのひくきにつくがごとし		0	0	water seeks its own level
+水の流れと人の行方	みずのながれとひとのゆくえ		0	0	Life is an unknown course
+水は低きに流る	みずはひくきにながる		0	0	water seeks its own level
+板子一枚下は地獄	いたごいちまいしたはじごく		0	0	there is only the thickness of the boat's planking between one and perdition; on a boat, one is only an inch or two from a watery grave
+桿状;かん状	かんじょう		0	0	rod-shaped; bacillary; bacilliform; baculiform
+桿状体;かん状体;杆状体	かんじょうたい		0	0	rod (shape of cell)
+	ミオグロビン		0	0	myoglobin
+道なき道	みちなきみち		0	0	trackless path
+未来人	みらいじん		0	0	man of the future; Homo futurus
+竿	かん		0	0	counter for poles, rods, etc.
+味噌たき;味噌炊き	みそたき		0	0	annual event of miso-making|first steps of miso making, from simmering the beans to fermentation
+板間静脈	いたのまじょうみゃく		0	0	diploic vein; vena diploica
+	ミーティングルーム;ミーティング・ルーム		0	0	meeting room
+民間企業	みんかんきぎょう		0	0	private enterprise; private business; private company; private firm
+見舞われる	みまわれる	1	0	0	to experience; to witness; to undergo; to suffer
+身をもって;身を以て	みをもって		0	0	with one's own body; by one's own action; through one's own experience; firsthand
+西王母	せいおうぼ		0	0	Queen Mother of the West (an ancient Chinese goddess)
+承句	しょうく		0	0	development of a text|the second line in a four-line Chinese poem
+民兵組織	みんぺいそしき		0	0	militia; paramilitary group
+腿節	たいせつ		0	0	femur (in entomology)
+承認証	しょうにんしょう		0	0	seal of approval
+承認証明書	しょうにんしょうめいしょ		0	0	certificate of approval
+承認印	しょうにんいん		0	0	seal of approval
+身の毛のよだつ;身の毛の弥立つ	みのけのよだつ	5	0	0	hair-raising; bloodcurdling; horrible; shocking
+使用期限	しようきげん		0	0	expiry date; use-by date; date of expiry
+	ミントキャンディ;ミントキャンディー;ミントキャンデー		0	0	mint candy; mints; roll of mints
+西浄	せいじん;せいちん		0	0	toilet in a Zen temple
+水チャネル	みずチャネル		0	0	aquaporin
+三つ鼎	みつがなえ		0	0	three people sitting in a triangle
+南背美鯨	みなみせみくじら;ミナミセミクジラ		0	1	southern right whale (Eubalaena australis)
+寿星桃	じゅせいとう;ジュセイトウ		0	1	Prunus persica var. densa (Chinese variety of peach)
+西部戦線	せいぶせんせん		0	0	the Western Front
+ミクロ経済学	ミクロけいざいがく		0	0	micro-economics
+蜜腺	みつせん		0	0	nectary
+ミルク蛇	ミルクへび;ミルクヘビ		0	1	milk snake (Lampropeltis triangulum)
+使君子	しくんし;シクンシ		0	1	Rangoon creeper (Quisqualis indica)
+見せばや	みせばや;ミセバヤ		0	1	Siebold's stonecrop (Hylotelephium sieboldii)
+西田哲学	にしだてつがく		0	0	Nishida's philosophy (foundation for the Kyoto school of philosophy)
+西洋医学	せいよういがく		0	0	Western medicine
+	ミドルエンド;ミドル・エンド		0	0	middle level; mid-range
+使用域	しよういき		0	0	register
+未登録語	みとうろくご		0	0	unregistered word
+ＭＩＳ	ミス;エムアイエス		0	0	management information system (MIS)
+駿河問い	するがどい		0	0	Japanese bondage torture (hands and feet are behind the victim's back, and they are hanged from the ceiling with a rock on their back)
+実栗;三稜草	みくり;ミクリ		0	1	branched bur-reed (Sparganium erectum); simplestem bur-reed
+使徒言行録	しとげんこうろく		0	0	Acts of the Apostles (book of the Bible)
+砌	みぎり;みぎん		0	1	time; age; chance; moment
+民政党	みんせいとう		0	0	Constitutional Democratic Party (1927-1940)
+民進党	みんしんとう		0	0	Democratic Party (formed in 2016 from the merger of the DPJ and Ishin)|Democratic Progressive Party (Taiwan)
+水がかかる	みずがかかる	5	0	0	to pour water on; to irrigate
+水の道	みずのみち		0	0	water way
+深山樒	みやましきみ;ミヤマシキミ		0	1	Japanese skimmia (Skimmia japonica, esp. S. j. var. japonica)
+未訳	みやく		0	0	untranslated
+	ミスアンドアウトレース;ミス・アンド・アウトレース		0	0	miss-and-out race (track cycling); elimination race
+味噌玉	みそだま		0	0	miso ball; bean paste ball
+承	しょう		0	0	second line of a four-line Chinese poem
+西洋箱柳	せいようはこやなぎ;セイヨウハコヤナギ		0	1	Lombardy poplar (Populus nigra var. italica)
+三井寺歩行虫;三井寺芥虫	みいでらごみむし;ミイデラゴミムシ		0	1	Pheropsophus jessoensis (species of bombardier beetle)
+	ミドルマネジメント;ミドルマネージメント;ミドル・マネジメント;ミドル・マネージメント		0	0	middle management
+	ミリアンペア		0	0	milliampere
+	ミリキュリー		0	0	millicurie
+	ミーリング		0	0	milling|milling machine
+	ミンチボール;メンチボール;ミンチ・ボール;メンチ・ボール		0	0	meatball
+	ミンチパイ;ミンチ・パイ		0	0	mince pie|meat pie
+味噌樽	みそだる		0	0	miso barrel
+	ミクスチャー;ミクスチュア		0	0	mixture
+	ミュージックボックス;ミュージック・ボックス		0	0	music box
+	ミュージカルボー;ミュージカル・ボー		0	0	musical bow
+	ミュージカルボックス;ミュージカル・ボックス		0	0	musical box
+	ミュージカルグラス;ミュージカル・グラス		0	0	musical glasses
+見抜ける	みぬける	1	0	0	to be transparent; to be penetrable
+響かせる	ひびかせる	1	0	0	to make something resound
+響かす	ひびかす	5	0	0	to make something resound
+板鰓類	ばんさいるい		0	0	elasmobranchs
+見合わす;見合す	みあわす	5	0	0	to exchange glances; to look at each other|to postpone; to put off; to withhold; to abandon|to contrast; to compare
+水飲み場	みずのみば		0	0	drinking fountain; water fountain; bubbler; (animal) watering hole
+	ミートパイ;ミート・パイ		0	0	meat pie
+	マイクロスコピック;ミクロスコピック		0	0	microscopic
+	ミクロトーム;マイクロトーム		0	0	microtome
+	ミドルアイアン;ミドル・アイアン		0	0	middle iron
+	ミドルスクール;ミドル・スクール		0	0	middle school
+	ミッドフィールダー		0	0	midfielder
+	ミグマタイト		0	0	migmatite
+	ミリタリーマーチ;ミリタリー・マーチ		0	0	military march
+	ミルクパン;ミルク・パン		0	0	milk pan
+	ミルカー		0	0	milker
+	ミリボルト		0	0	millivolt
+	ミメシス;ミメーシス		0	0	mimesis
+	ミミクリー;ミミクリ		0	0	mimicry (esp. biological)
+	ミモザサラダ;ミモザ・サラダ		0	0	mimosa salad
+	ミネラルコルチコイド;ミネラル・コルチコイド		0	0	mineral corticoid
+	ミニラボ		0	0	minilab
+	ミニマルアート;ミニマル・アート		0	0	minimal art
+	ミニマリズム		0	0	minimalism
+	ミニスター		0	0	minister
+	ミソジニー		0	0	misogyny
+	ミストレス		0	0	mistress
+	ミティゲーション		0	0	mitigation
+	ミクス		0	0	mix
+	ミクストダブルス;ミクスト・ダブルス		0	0	mixed doubles
+	ミクサー		0	0	mixer
+	ミエローマ		0	0	myeloma
+	ミロナイト		0	0	mylonite
+	ミオパシー		0	0	myopathy
+	ミスティック		0	0	mystic
+	ミソロジー		0	0	mythology
+水茄子;水なす	みずなす		0	0	var. of eggplant (Solanum melongena) which can be eaten raw|pickled (in rice bran or vinegar) (whole) eggplant
+見渡せる	みわたせる	1	0	0	to look out over; to look onto
+	ミルキングアクション;ミルキング・アクション		0	0	milking action
+	ミリングマシン;ミリング・マシン		0	0	milling machine
+板皮魚類	ばんぴぎょるい		0	0	placoderms (extinct fishes of class Placodermi)
+	ミュージックコンクレート		0	0	musique concrète
+	ミールワーム;ミルワーム		0	0	mealworm
+ミオグロビン尿	ミオグロビンにょう		0	0	myoglobinuria
+	ミスプレー		0	0	misplay
+	ミュトス;ミトス		0	0	mythos
+	ミソロジスト		0	0	mythologist
+	ミッシー		0	0	missy
+	ミニゴルフ;ミニ・ゴルフ		0	0	minigolf; miniature golf; crazy golf
+	ミノキシジル		0	0	minoxidil
+都草;百脈根	みやこぐさ;ミヤコグサ		0	1	bird's-foot trefoil (Lotus corniculatus, esp. Lotus corniculatus var. japonicus); birdsfoot trefoil
+	ミュゼット		0	0	musette; musical instrument of the bagpipe family
+	ミルクチョコレート;ミルク・チョコレート		0	0	milk chocolate
+	ミルクポンチ;ミルク・ポンチ		0	0	milk punch
+海松菜	みるな;ミルナ		0	1	Salsola komarovii (species of saltwort)
+ミンコフスキー時空	ミンコフスキーじくう		0	0	Minkowski space-time
+	ミントソース;ミント・ソース		0	0	mint sauce
+ミュンヘン一揆	ミュンヘンいっき		0	0	Beer Hall Putsch (1923); Munich Putsch
+ミュンヘン会談	ミュンヘンかいだん		0	0	Munich Conference (1938)
+ミュンヘン協定	ミュンヘンきょうてい		0	0	Munich Agreement (1938); Munich Pact
+没前;歿前	ぼつぜん		0	0	prior to death; during one's lifetime
+ミツスイ科;蜜吸科	ミツスイか=ミツスイ科;みつすいか=蜜吸科		0	0	Meliphagidae (honeyeater family of birds)
+民族大移動	みんぞくだいいどう		0	0	Völkerwanderung; great migration in Europe, 4th to 6th century CE
+魅する	みする	s	0	0	to charm; to bewitch; to enchant; to captivate
+西黒丸烏	にしこくまるがらす;ニシコクマルガラス		0	1	Eurasian jackdaw (Corvus monedula)
+西南学派	せいなんがくは		0	0	Southwest school (of neo-Kantian philosophy)
+	ミューズリー;ムースリ		0	0	muesli
+水音	みずおと		0	0	sound of water
+道柳	みちやなぎ;ミチヤナギ		0	1	knotgrass (Polygonum aviculare)
+味噌を擂る;味噌をする	みそをする	5	0	0	to lick someone's boots; to flatter
+御明かし;御灯;御灯明	みあかし;ごとう=御灯;みとう=御灯		0	0	lighted lamp (or candle, etc.) provided as a religious offering
+	ミツワー		0	0	Mitzvah
+磨きガラス	みがきガラス		0	0	polished plate glass
+みんなの党	みんなのとう		0	0	Your Party (a Japanese political party)
+三柱門	みはしらもん		0	0	wicket (e.g. in cricket); castle; stumps
+三貴子	みはしらのうずのみこ		0	0	the three main Shinto gods: Amaterasu Omikami, Tsukuyomi no Mikoto and Susano-o no Mikoto; three precious children
+蚯蚓蜥蜴	みみずとかげ;ミミズトカゲ		0	1	worm lizard; amphisbaenian
+耳茸	じじょう;みみたけ		0	0	ear polyp; aural polyp
+鹿の角切り	しかのつのきり		0	0	Deer-Antler-Cutting Ceremony (held in Nara between late October and early November)
+味噌糞;ミソ糞;味噌クソ	みそくそ=味噌糞;ミソくそ=ミソ糞;みそクソ=味噌クソ;ミソクソ		0	0	harsh; severe (e.g. criticism, verbal attack)|jumble; mess
+使令	しれい		0	0	giving orders to someone and making use of him|servant
+蓑亀	みのがめ		0	0	old turtle with seaweed growing on its back
+道芝	みちしば		0	0	roadside grass; roadside weeds|guidance (sometimes esp. referring to guidance in love); guidepost; guide|Chinese fountain grass (Pennisetum alopecuroides)
+明代	みんだい		0	0	Ming dynasty (China, 1368-1644)
+道走	みちばしり;ミチバシリ		0	1	roadrunner
+身が持たない;身がもたない	みがもたない	i	0	0	unable to stay healthy; ruining one's health; exceeding the limits of one's body|unable to maintain one's fortune
+身元保証人	みもとほしょうにん		0	0	(personal) guarantor; (personal) surety; person providing a character reference
+皆々;皆皆	みなみな		0	0	all; everyone; everybody|everything
+耳釣り	みみつり		0	0	"ear-hanging" scallop spat, i.e. piercing the resilium to string them
+水張り	みずばり		0	0	spreading a piece of wet washing or paper on a board
+南アランド	みなみアランド		0	0	rand (currency of South Africa)
+明神	みょうじん		0	0	great god; gracious deity; miracle-working god
+認印付き指輪	みとめいんつきゆびわ		0	0	signet ring; seal ring
+承知の上で	しょうちのうえで		0	0	intentionally; on purpose; deliberately; taking something into account
+西洋館	せいようかん		0	0	western style-house (esp. those built before WWII)
+民族統一主義	みんぞくとういつしゅぎ		0	0	irredentism
+没地;歿地	ぼつち		0	0	dead place; place of death
+民事介入暴力	みんじかいにゅうぼうりょく		0	0	racketeering by interceding in civil disputes and threatening the use of violence
+鹿せんべい;鹿煎餅	しかせんべい		0	0	rice crackers for feeding the deer (in Nara)
+御髪;お髪	おぐし;みぐし=御髪		0	0	hair
+姿煮	すがたに		0	0	seafood cooked in a way that preserves its original shape
+使いの者	つかいのもの		0	0	messenger; envoy; emissary
+	ミススペル		0	0	misspelling
+	ミレットシードバタフライフィッシュ		0	0	millet butterflyfish (Chaetodon miliaris); lemon butterflyfish; milletseed butterflyfish
+	ミヤコテングハギ		0	0	orangespine unicornfish (Naso lituratus, species of Pacific tang formerly confused with Naso elegans of the Indian Ocean)
+	ミナミイスズミ		0	0	chub sp. (Kyphosus sp.)
+	ミゾレフグ		0	0	spotted pufferfish (Arothron meleagris)
+	ミゾレチョウチョウウオ		0	0	sunburst butterflyfish (Chaetodon kleinii); blacklip butterflyfish; Klein's butterflyfish; whitespotted butterflyfish
+使って表す;使って表わす	つかってあらわす	5	0	0	to express ... in terms of ...
+使わざるを得ず	つかわざるをえず		0	0	forced to use; forced into a position
+	ミスジチョウチョウウオ		0	0	oval butterflyfish (Chaetodon lunulatus); pinstripe butterflyfish; redfin butterflyfish
+	ミナミハタタテダイ		0	0	threeband pennantfish (Heniochus chrysostomus); pennant bannerfish; horned coralfish
+	ミカドチョウチョウウオ		0	0	eastern triangular butterflyfish (Chaetodon baronessa)
+未登録	みとうろく		0	0	unregistered; non-registered
+西部インド洋	せいぶインドよう		0	0	Western Indian Ocean
+	ミナミイソハゼ		0	0	Eviota japonica (species of pygmy goby found in Japanese waters)
+	ミドリハゼ		0	0	divine dwarf goby (Eviota epiphanes)
+	ミツバイソハゼ		0	0	pepperfin pygmy goby (Eviota punctulata); green bubble goby
+身熟し;身ごなし	みごなし		0	0	one's carriage; one's demeanor; agility; body movements
+	ミツバヤツメ		0	0	Pacific lamprey (Lampetra tridentata); Pacific three-toothed lamprey
+	ミズワニ		0	0	crocodile shark (Pseudocarcharias kamoharai)
+	クログチニザ;チョコレートサージャンフィッシュ;チョコレートサージョンフィッシュ;ミミックサージャンフィッシュ;ミミックサージョンフィッシュ		0	0	chocolate surgeonfish (Acanthurus pyroferus, Indo-Pacific species of tang); mimic surgeonfish; orange-gilled surgeonfish
+角髪	みずら;つのがみ		0	0	hairstyle with buns on each side of the head
+水をやる;水を遣る	みずをやる	5	0	0	to water (a plant, a flower etc.)
+ミツクリザメ科	ミツクリザメか		0	0	Mitsukurinidae; family of goblin sharks
+ミツクリザメ属	ミツクリザメぞく		0	0	Mitsukurina (genus of only living species of goblin shark in the family Mitsukurinidae)
+ミズワニ属	ミズワニぞく		0	0	Pseudocarcharias (sole genus of the family Pseudocarchariidae containing one species of crocodile shark)
+ミズワニ科	ミズワニか		0	0	Pseudocarchariidae; family whose only member is a species of mackerel shark known as the crocodile shark
+	ミナミナガサキトラザメ		0	0	New Zealand catshark (Bythaelurus dawsoni, species endemic to New Zealand)
+	ミルクシャーク;ミルク・シャーク		0	0	milk shark (Rhizoprionodon acutus, species of requiem shark found in the eastern Atlantic and the Indo-Pacific)
+三筋琉球雀鯛	みすじりゅうきゅうすずめだい;ミスジリュウキュウスズメダイ		0	1	whitetail dascyllus (Dascyllus aruanus); humbug dascyllus; banded dascyllus; white-tailed damselfish
+	ミツボシクロスズメダイ		0	0	threespot dascyllus (Dascyllus trimaculatus, species of Indo-Pacific damselfish)
+ミスジリュウキュウスズメダイ属	ミスジリュウキュウスズメダイぞく		0	0	Dascyllus (genus of damselfish in the family Pomacentridae)
+水風船	みずふうせん		0	0	water balloon
+緑細大蜥蜴	みどりほそおおとかげ;ミドリホソオオトカゲ		0	1	emerald tree monitor (Varanus prasinus, species of arboreal carnivorous monitor lizard found from New Guinea to Queensland, Australia); green tree monitor
+妙ちきりん	みょうちきりん		0	0	weird; odd; bizarre; curious
+	ミッチェルオオトカゲ		0	0	Mitchell's water monitor (Varanus mitchelli, species of carnivorous monitor lizard native to Australia)
+耳の痛い	みみのいたい		0	0	being painfully-true (e.g. reprimand); making one's ears burn; striking home (e.g. remark)
+南アフリカ共和国	みなみアフリカきょうわこく		0	0	Republic of South Africa
+水大蜥蜴	みずおおとかげ;ミズオオトカゲ		0	1	water monitor (Varanus salvator, species of carnivorous monitor lizard common from Sri Lanka in the west to the Philippines in the east); common water monitor
+乱れ打ち;乱れ撃ち;乱れうち	みだれうち		0	0	random pounding (e.g. on a drum)
+三日月燕魚	みかづきつばめうお;ミカヅキツバメウオ		0	1	golden spadefish (Platax boersii, species of Indo-West Pacific spadefish found in Indonesia, New Guinea, and the Philippines); Boer's batfish
+板屋根	いたやね		0	0	shingle roof
+見巧者	みごうしゃ		0	0	experienced viewer (of theatre, kabuki, etc.); kabuki connoisseur
+板金鎧	ばんきんよろい		0	0	plate armor; plate armour
+壬申	みずのえさる;じんしん		0	0	Water Monkey (9th year of the sexagenary cycle, e.g. 1932, 1992, 2052)
+癸酉	みずのととり;きゆう		0	0	Water Rooster (10th year of the sexagenary cycle, e.g. 1933, 1993, 2053)
+壬午	みずのえうま;じんご		0	0	Water Horse (19th year of the sexagenary cycle, e.g. 1942, 2002, 2062)
+壬辰	みずのえたつ;じんしん		0	0	Water Dragon (29th year of the sexagenary cycle, e.g. 1952, 2012, 2072)
+癸巳	みずのとみ;きし		0	0	Water Snake (30th year of the sexagenary cycle, e.g. 1953, 2013, 2073)
+壬寅	みずのえとら;じんいん		0	0	Water Tiger (39th year of the sexagenary cycle, e.g. 1902, 1962, 2022)
+癸卯	みずのとう;きぼう		0	0	Water Rabbit (40th year of the sexagenary cycle, e.g. 1903, 1963, 2023)
+壬子	みずのえね;じんし		0	0	Water Rat (49th year of the sexagenary cycle, e.g. 1912, 1972, 2032)
+壬戌	みずのえいぬ;じんじゅつ		0	0	Water Dog (59th year of the sexagenary cycle, e.g. 1922, 1982, 2042)
+癸亥	みずのとい;きがい		0	0	Water Boar (60th year of the sexagenary cycle, e.g. 1923, 1983, 2043)
+西サハラ	にしサハラ		0	0	Western Sahara
+響銅;胡銅器;砂張;佐波理	さはり		0	0	copper alloy with traces of silver, lead, or tin
+禄;祿	ろく		0	0	stipend; reward
+	ミノ		0	0	plain tripe; cow rumen
+板唐戸	いたからど		0	0	door made of one or several wooden planks and no door framework
+水の餅	みずのもち		0	0	mochi offered when drawing the first water of the year
+水餅	みずもち		0	0	mochi soaked in water (to protect against mold); rice cakes preserved in water
+水貝	みずがい		0	0	sliced abalone served in cold water
+ミサイル基地	ミサイルきち		0	0	missile site
+見境なく;見境無く;見さかいなく	みさかいなく		0	0	indiscriminately
+寿命を縮める	じゅみょうをちぢめる	1	0	0	to shorten one's life
+板塔婆	いたとうば		0	0	wooden grave tablet
+水心あれば魚心	みずごころあればうおごころ		0	0	if you do a favor for somebody, you will get a return favor; if the water is kind to fish, the fish will be friendly toward water too; mutual back-scratching
+身の置き所もない	みのおきどころもない	i	0	0	(so ashamed or embarrassed that) one does not know where to put oneself; feeling out of place
+西域都護府	せいいきとごふ		0	0	Protectorate General of the Western Regions; Han-period Chinese office established in East Turkestan in 60 BCE
+鹿の子絞り;鹿の子絞;鹿子絞り	かのこしぼり		0	0	cloth dyed in a dapple pattern
+鹿の子斑	かのこまだら		0	0	pattern of white spots; dapples
+鹿の子餅	かのこもち		0	0	mochi containing red bean paste
+鹿子の木	かごのき;カゴノキ		0	1	Litsea coreana (species of tree in the laurel family)
+水明かり;水明り	みずあかり		0	0	faint reflection of light upon the water in the dark
+見始め;見始	みはじめ		0	0	seeing for the first time; first sight
+御国;み国;御國	みくに		0	0	country|Japan
+粃	みよさ		0	0	unripe fruit
+耳が痛い;耳がいたい	みみがいたい	i	0	0	being painfully-true (e.g. reprimand); making one's ears burn; striking home (e.g. remark)|having an earache; feeling pain in one's ear
+水仕女	みずしめ		0	0	female servant who works in the kitchen
+水締め	みずしめ;みずじめ		0	0	water-binding; compaction by watering; hydraulic filling; hydraulic tilling
+ミリスチン酸	ミリスチンさん		0	0	myristic acid
+お山;御山	おやま;みやま=御山		0	0	mountain
+宮地	みやち;みやじ		0	0	grounds of a Shinto shrine
+冥加に余る	みょうがにあまる	5	0	0	to receive too many blessings; to be excessively favoured; to be too good for
+鹿島立ち	かしまだち		0	0	to set upon a journey; to start travelling; to set off on a trip
+見越し	みこし		0	0	anticipation; expectation|looking over (e.g. a fence)
+みこしを据える;御輿を据える	みこしをすえる	1	0	0	to ensconce oneself (e.g. in a chair); to settle oneself down; to plant oneself
+御輿を担ぐ;みこしを担ぐ;神輿を担ぐ;神輿をかつぐ	みこしをかつぐ	5	0	0	to wheedle a person into doing something|to carry a portable shrine
+水葬礼	すいそうれい;みずそうれい		0	0	burial at sea
+明王;妙王	みょうおう		0	0	Wisdom King; Vidyaraja
+西の対	にしのたい		0	0	western side house (in traditional palatial-style architecture)
+見世女郎	みせじょろう		0	0	low-class prostitute who was kept in a sort of cage at the front of the establishment (Edo period)
+御帳台	みちょうだい		0	0	curtained sleeping platform in shinden-style residences (used by people of high rank)
+替え名;代え名;替名	かえな		0	0	alternative name; alternate name|assumed name of a customer in a brothel (for anonymity)|stage name
+密夫	みっぷ		0	0	lover (of a married woman)
+使い回す;使いまわす	つかいまわす	5	0	0	to use one thing for several purposes; to use the same thing on multiple occasions|to work someone hard; to order around; to boss
+水白粉	みずおしろい		0	0	liquid face-whitening makeup
+承香殿	しょうきょうでん;そきょうでん		0	0	banquet and concert pavilion (of the inner Heian Palace)
+板畳	いただたみ		0	0	tatami mat with a wooden plank for a core (used in tokonoma, etc.)|wooden floor
+身を誤る	みをあやまる	5	0	0	to err; to take the wrong path; to go astray
+御斎会	ごさいえ;みさいえ		0	0	imperial event at which high monks recited the Golden Light Sutra to pray for national security and good harvests (held annually at the palace from the 8th to the 14th of the first lunar month, between the Nara and Muromachi periods)
+妙諦	みょうてい;みょうたい		0	0	amazing truth; cardinal principle; key (to understanding)
+西の丸	にしのまる		0	0	western citadel; west wing of the Edo castle (where the heir apparent or retired shogun would live)
+身を焦がす	みをこがす	5	0	0	to burn with love
+お母;御母	おかあ;みおも=御母		0	1	mother
+	ミニバン;ミニ・バン		0	0	minivan; people carrier
+水中り;水あたり;水当り	みずあたり		0	0	water poisoning
+水喧嘩;水げんか	みずげんか		0	0	dispute over the distribution of water into paddies during the summer (in rural areas)
+水機関;水絡繰り;水絡繰	みずからくり		0	0	puppet powered by (falling) water; water-powered contrivance; show using such a device (in Edo-period Osaka)
+鹿垣;猪垣	ししがき		0	0	branch-twined hedge around a field to keep out wild boars and deer|abatis
+三具足	みつぐそく		0	0	three implements for worship (incense burner, flower vase and candle-stand)
+妙音	みょうおん		0	0	exquisite voice; exquisite music
+西壁	せいへき		0	0	west face; west wall
+身の上話	みのうえばなし		0	0	life story; personal narrative; story of one's life
+見づらい;見辛い	みづらい	i	0	0	hard to see; indistinct; obscure; illegible|painful to look at
+見渡し	みわたし		0	0	viewing; view; viewpoint
+見付き	みつき		0	0	appearance|front of a structural member
+身近い	みぢかい	i	0	0	near oneself; close to one; familiar
+身軽い	みがるい	i	0	0	nimble; light
+身じろぎ;身動ぎ	みじろぎ		0	0	stirring; slight movement
+道沿い	みちぞい		0	0	along the road; at the side of the road
+ｍｉｘｉ	ミクシ		0	0	Mixi (Japanese social networking website)
+身の処し方	みのしょしかた		0	0	what action to take; what to do with oneself
+身上がり;身揚がり;身上り;身揚り	みあがり		0	0	taking a day off by paying one's own fee to one's master (of a prostitute; often in order to see her lover)
+神籤;御籤;御鬮	みくじ		0	0	fortune slip (usu. bought at a shrine)
+道半ば	みちなかば		0	0	midway; halfway through; in the course of
+耳貝	みみがい;ミミガイ		0	1	ass's ear abalone (Haliotis asinina); donkey's ear abalone
+海松食;水松食	みるくい;ミルクイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+三輪神道	みわしんとう		0	0	Miwa Shinto (sect of amalgamated Shinto developed in the Muromachi Period)
+海松食貝;水松食貝	みるくいがい;ミルクイガイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+未分化	みぶんか		0	0	undifferentiated; unspecialized
+西南日本	せいなんにほん		0	0	southwest Japan (southwest of the Itoigawa-Shizuoka Tectonic Line)
+西南日本内帯	せいなんにほんないたい		0	0	area of southwestern Japan north of the Median Tectonic Line
+西南日本外帯	せいなんにほんがいたい		0	0	area of southwestern Japan south of the Median Tectonic Line
+未復員者	みふくいんしゃ		0	0	unrepatriated person
+未払金;未払い金	みはらいきん		0	0	arrears; arrearage
+未払勘定;未払い勘定	みはらいかんじょう		0	0	outstanding account; unpaid account
+未熟児網膜症	みじゅくじもうまくしょう		0	0	retinopathy of prematurity
+未経過保険料	みけいかほけんりょう		0	0	prepaid insurance premium; unearned premium; unexpired premium
+未到	みとう		0	0	unreached; unattained; unachieved; unprecedented
+未生以前	みしょういぜん		0	0	before one's birth; before one was born
+未生	みしょう		0	0	unborn
+代わり;替わり;代り;替り	がわり		0	0	substitute for ...
+湿らす	しめらす	5	0	0	to dampen; to moisten
+湿らせる	しめらせる	1	0	0	to dampen; to moisten
+西方教会	せいほうきょうかい		0	0	Western Church; Western Christianity
+民有地	みんゆうち		0	0	private land; privately-owned land
+水切りかご;水切り籠	みずきりかご		0	0	dish drainer; drainer tray; draining basket; perforated basket
+三角草	みすみそう;ミスミソウ		0	1	hepatica (Hepatica nobilis var. japonica); liverleaf
+使わざるを得ない	つかわざるをえない	i	0	0	forced to use; forced into a position
+宮古上布	みやこじょうふ		0	0	high quality hemp cloth from Miyakojima (Okinawa prefecture)
+水浅葱	みずあさぎ		0	0	light light blue; pale blue
+深山鍬形	みやまくわがた;ミヤマクワガタ		0	1	Miyama stag beetle (Lucanus maculifemoratus)
+耳毛	みみげ;じもう		0	0	ear hair; hairs of the tragus
+水霜	みずじも		0	0	frozen dew (at the end of autumn)|amniotic fluid
+見合わせ;見合せ	みあわせ		0	0	looking at each other|postponement; suspension; interruption
+耳掃除	みみそうじ		0	0	ear cleaning; cleaning one's ears
+耳掻草;耳かき草;耳掻き草;耳搔草	みみかきぐさ;ミミカキグサ		0	1	Utricularia bifida (species of bladderwort)
+	ミニブログ		0	0	mini-blog (e.g. Twitter); micro-blog
+水鱶	みずぶか;ミズブカ		0	1	blue shark (Prionace glauca, species of circumglobal requiem shark)
+水葵;雨久花	みずあおい;ミズアオイ		0	1	Monochoria korsakowii (species of flowering plant)
+民族国家	みんぞくこっか		0	0	nation-state
+	ミクソゾア		0	0	myxozoa
+ミュンヒハウゼン症候群	ミュンヒハウゼンしょうこうぐん		0	0	Munchausen's syndrome
+	ミサンガ		0	0	misanga bracelet; good luck charm made from knotted embroidery floss, thread or gimp
+三椏紙	みつまたがみ		0	0	mitsumata paper; type of Japanese paper made from the Oriental paper bush
+三河万歳;三河萬歳	みかわまんざい		0	0	Mikawa manzai; style of manzai originating in the Mikawa region in Aichi prefecture
+三十日蕎麦;晦日蕎麦;晦日そば	みそかそば		0	0	soba eaten at the end of the month (esp. at the end of the year)
+箕借り婆	みかりばば		0	0	old woman ghost from the Kanto region
+素甘;寿甘	すあま		0	1	sweet mochi cake
+西大鵟	にしおおのすり;ニシオオノスリ		0	1	long-legged buzzard (Buteo rufinus)
+南大頭	みなみおおがしら;ミナミオオガシラ		0	1	brown tree snake (Boiga irregularis)
+微塵粉;みじん粉	みじんこ		0	0	rice granules; coarse glutinous rice flour (often used in candy production)
+魅惑的	みわくてき		0	0	charming; fascinating; enchanting; bewitching
+民間薬	みんかんやく		0	0	folk medicine
+民主自由党	みんしゅじゆうとう		0	0	Democratic Liberal Party (formed 1948)
+民自党	みんじとう		0	0	Democratic Liberal Party (formed 1948)
+使	し		0	0	messenger|police and judicial chief (Heian and Kamakura periods)|klesha (polluting thoughts such as greed, hatred and delusion, which result in suffering)
+水中毒	みずちゅうどく		0	0	water intoxication
+使用目的	しようもくてき		0	0	intended use; intended purpose
+水魚	みずうお;ミズウオ		0	1	long snouted lancetfish (Alepisaurus ferox)
+三又槍魚	みつまたやりうお;ミツマタヤリウオ		0	1	Pacific blackdragon (Idiacanthus antrostomus)
+箕作柄長提灯鮟鱇	みつくりえながちょうちんあんこう;ミツクリエナガチョウチンアンコウ		0	1	triplewart seadevil (Cryptopsaras couesii)
+緑河豚	みどりふぐ;ミドリフグ		0	1	green spotted puffer (Tetraodon nigroviridis)
+蚯蚓鯊	みみずはぜ;ミミズハゼ		0	1	flat-headed goby (Luciogobius guttatus)
+南鮪	みなみまぐろ;ミナミマグロ		0	1	southern bluefin tuna (Thunnus maccoyii)
+宮部岩魚	みやべいわな;ミヤベイワナ		0	1	Miyabe charr (Salvelinus malma miyabei)
+耳が肥える	みみがこえる	1	0	0	to have an ear for music
+妙を得る	みょうをえる	1	0	0	to be skillful (skilful); to be clever
+民族解放	みんぞくかいほう		0	0	national liberation
+民族解放運動	みんぞくかいほううんどう		0	0	national liberation movement
+民族解放戦争	みんぞくかいほうせんそう		0	0	war of national liberation
+避難路	ひなんろ		0	0	evacuation route; escape route (for evacuees)
+南海岸	みなみかいがん		0	0	south coast; southern shore
+冥護	みょうご;めいご		0	0	secret aid by the gods
+	ミクソウイルス		0	0	myxovirus
+使い捨てる;遣い捨てる	つかいすてる	1	0	0	to use and then throw away
+身の振り方	みのふりかた		0	0	one's future course
+身を落とす	みをおとす	5	0	0	to descend; to stoop; to degrade oneself; to be reduced to
+身ごしらえ;身拵え	みごしらえ		0	0	dress; outfit; equipment
+見櫓;見せ櫓	みせやぐら		0	0	observation tower; scout tower
+脈診;脉診	みゃくしん		0	0	diagnostic sphygmopalpation (in traditional Chinese medicine); medical diagnosis performed by feeling one's pulse
+短	みじか		0	0	short; brief
+見世物小屋;見せ物小屋	みせものごや		0	0	show tent; circus tent; freak show
+避難口	ひなんぐち		0	0	evacuation door; escape hatch
+導き入れる	みちびきいれる	1	0	0	to lead into; to draw into
+味噌煮;みそ煮	みそに		0	0	food cooked in miso; cooking in miso
+水金	みずきん;すいきん		0	0	liquid gold (used for applying gold to ceramics, etc.)|Wednesday and Friday|bribe; sweetener; douceur
+水金梅	みずきんばい;ミズキンバイ		0	1	Ludwigia stipulacea (species of primrose-willow)
+民間賃貸住宅	みんかんちんたいじゅうたく		0	0	privately rented housing
+民放テレビ	みんぽうテレビ		0	0	commercial television
+みたらし団子;御手洗団子	みたらしだんご		0	0	skewered rice dumplings in a sweet soy glaze
+未舗装	みほそう		0	0	unpaved; unsurfaced
+見るに見かねる;見るに見兼ねる	みるにみかねる		0	0	unable to let pass unnoticed; unable to be indifferent; unable to just watch (without doing anything); can't bear to see
+緑の党	みどりのとう		0	0	Green Party; The Greens
+未就学	みしゅうがく		0	0	preschool (not yet entered school)
+三つ葉のクローバー	みつばのクローバー		0	0	three-leaf clover
+味噌和え;味噌韲え	みそあえ		0	0	salad (or fish, etc.) dressed with miso
+民間債権	みんかんさいけん		0	0	private debt
+ミリアンペア計	ミリアンペアけい		0	0	milliammeter
+実山椒	みさんしょう		0	0	green Japanese peppercorn; unripe Japanese peppercorn
+民有化	みんゆうか		0	0	privatization
+見るから	みるから		0	0	at a glance; obviously
+見好げ	みよげ		0	0	pleasant to look at
+水インフラ	みずインフラ		0	0	water infrastructure
+見た目に美しい	みためにうつくしい	i	0	0	beautiful to the eye; pleasant to the eye; sightly
+南東風	みなみごち		0	0	east wind inclining towards the south
+三葉芹	みつばぜり;ミツバゼリ		0	1	mitsuba (Cryptotaenia japonica); Japanese honewort; Japanese honeywort; Japanese chervil
+店を構える	みせをかまえる	1	0	0	to run a shop; to have a shop
+西洋薄荷	せいようはっか;セイヨウハッカ		0	1	peppermint (Mentha x piperita)
+民族上	みんぞくじょう		0	0	ethnic; racial
+板厚	いたあつ		0	0	board thickness
+柿ピー	かきピー;カキピー		0	0	mix of peanuts and spicy baked or fried mochi chips in the shape of kaki (Japanese persimmon) seeds
+未開国	みかいこく		0	0	uncivilized country
+右隣	みぎどなり		0	0	neighbour to the right
+右の耳から左の耳	みぎのみみからひだりのみみ		0	0	in one ear and out the other
+ミッドウェー海戦	ミッドウェーかいせん		0	0	Battle of Midway (June 1942)
+緑貽貝	みどりいがい;ミドリイガイ		0	1	Asian green mussel (Perna viridis)
+壬生菜;みぶ菜	みぶな;ミブナ		0	1	Brassica campestris var. laciniifolia (variety of wild mustard)
+水の華;水の花	みずのはな		0	0	algal bloom; water bloom|lotus flower
+水注ぎ	みずつぎ		0	0	container of fresh water for replenishing the kettle and rinsing bowls (tea ceremony)
+	ミノルカ		0	0	Minorca (chicken breed)
+	ミモレットチーズ;ミモレット・チーズ		0	0	mimolette cheese
+味噌餡;味噌あん;みそ餡	みそあん		0	0	sweet paste of white beans and miso
+腿口類	たいこうるい		0	0	Merostomata (group comprising the sea scorpions and the horseshoe crabs)
+	ミルポワ		0	0	mirepoix
+脈絡網膜炎	みゃくらくもうまくえん		0	0	chorioretinitis
+脈絡叢	みゃくらくそう		0	0	choroid plexus; chorioid plexus
+脈管系	みゃくかんけい		0	0	vascular system
+脈管炎	みゃっかんえん		0	0	vasculitis
+脈管学	みゃっかんがく		0	0	angiology
+二四六九士;西向く侍;西向く士;西向くさむらい	にしむくさむらい		0	0	mnemonic for remembering the months with fewer than 31 days (ni, shi, mu, ku, etc.)
+西洋流	せいようりゅう		0	0	Western ways; Western customs; Western habits
+ミラノ風カツレツ	ミラノふうカツレツ		0	0	cotoletta alla milanese; Milanese cutlet (of veal)
+三日の餅;三日の餠	みかのもちい		0	0	Heian-period ceremony where a newlywed groom and bride eat a rice-cake on the third night after the wedding ceremony
+三日夜の餅;三日夜の餠	みかよのもち		0	0	Heian-period ceremony where a newlywed groom and bride eat a rice-cake on the third night after the wedding ceremony
+緑の革命	みどりのかくめい		0	0	green revolution
+ミトコンドリアＤＮＡハプログループ	ミトコンドリアディーエヌエーハプログループ		0	0	mitochondrial DNA haplogroup
+西進	せいしん		0	0	proceeding west
+	ミックスフライ;ミックス・フライ		0	0	plate of assorted fried food
+	ミニバスチーム		0	0	junior basketball team
+	ミニバス		0	0	minibus
+	ミニマックス		0	0	minimax
+耳がダンボ	みみがダンボ		0	0	pricking up one's ears and listening; listening attentively
+耳をダンボにする	みみをダンボにする	s	0	0	to prick up one's ears; to listen attentively; to make one's ears (like) Dumbo's
+西洋絹柳	せいようきぬやなぎ;セイヨウキヌヤナギ		0	1	osier (Salix viminalis)
+海松色;水松色	みるいろ		0	0	dark yellowish green (similar to olive green)
+海松茶;水松茶	みるちゃ		0	0	brown tinged with olive green
+ミカン科;蜜柑科	ミカンか=ミカン科;みかんが=蜜柑科		0	0	Rutaceae; citrus family of plants
+道楽	みちがく		0	0	form of gagaku performed while marching
+	ミミナガバンディクート		0	0	bilby (Macrotis lagotis); dalgyte
+	ミニバー		0	0	minibar
+	ミンダナオジムヌラ		0	0	Mindanao gymnure (Podogymnura truei); Mindanao moonrat
+	ミナミジェントルキツネザル		0	0	southern lesser bamboo lemur (Hapalemur meridionalis); southern bamboo lemur; rusty-gray bamboo lemur; southern gentle lemur
+民間分類	みんかんぶんるい		0	0	folk taxonomy
+見せブラ	みせブラ		0	0	show-off bra; wearing clothes that reveal part of the bra (on purpose)
+未解明	みかいめい		0	0	unexplained; unsolved; unclear
+鹿猪	しかいのしし;シカイノシシ		0	1	babirusa (Babyrousa babyrussa)
+見ぬふり;見ぬ振り	みぬふり		0	0	pretending not to see something; turning a blind eye to; burying one's head in the sand
+耳抜き;耳ぬき	みみぬき		0	0	ear clearing; clearing the ears; equalizing pressure in the ears with external pressure
+三帯アルマジロ	みつおびアルマジロ;ミツオビアルマジロ		0	1	Brazilian three-banded armadillo (Tolypeutes tricinctus)
+	ミラーレス		0	0	mirrorless
+味噌豆	みそまめ		0	0	soybean|soybeans boiled until soft for making miso
+板かす;板粕;板糟	いたかす		0	0	sake lees in a block
+西ゴリラ	にしゴリラ;ニシゴリラ		0	1	western gorilla (Gorilla gorilla)
+未熟卵	みじゅくらん		0	0	immature ovum
+未成熟卵	みせいじゅくらん		0	0	immature ovum
+ミクソゾア門	ミクソゾアもん		0	0	Myxozoa; phylum of parasitic animals
+ミミズトカゲ亜目	ミミズトカゲあもく		0	0	Amphisbaenia; suborder comprising the worm lizards
+味噌も糞も一緒	みそもくそもいっしょ		0	0	not distinguishing between what's good and bad; miso and shit are the same
+角髪土竜	みずらもぐら;ミズラモグラ		0	1	Japanese mountain mole (Euroscaptor mizura)
+西部土竜	せいぶもぐら;セイブモグラ		0	1	Townsend's mole (Scapanus townsendii)
+ミズラモグラ属	ミズラモグラぞく		0	0	Euroscaptor; genus of moles
+耳日不見	みみひみず;ミミヒミズ		0	1	Chinese shrew mole (Uropsilus soricipes)
+ミツバチ科	ミツバチか		0	0	Apidae; family of bees
+見切れる	みきれる	1	0	0	to accidentally be visible (in a play, TV show, etc.)|to be partly cut off (in a photo, video, etc.); to be partly in the frame
+板石	いたいし		0	0	stone slab; flagstone
+西夏文字	せいかもじ		0	0	Tangut script
+西遼	せいりょう		0	1	Western Liao (Central Asian Khitan empire, 1132-1211 CE)
+耳穿山甲	みみせんざんこう;ミミセンザンコウ		0	1	Chinese pangolin (Manis pentadactyla)
+みなみのかんむり座	みなみのかんむりざ		0	0	Corona Australis (constellation); the Southern Crown
+はえ座;蝿座	はえざ		0	0	Musca (constellation); the Fly
+みなみのうお座;南魚座	みなみのうおざ		0	0	Piscis Austrinus (constellation); the Southern Fish
+みなみのさんかく座;南三角座	みなみのさんかくざ		0	0	Triangulum Australe (constellation); the Southern Triangle
+見えにくい;見え難い	みえにくい	i	0	0	hard to see; obscured
+未回答	みかいとう		0	0	unanswered
+未使用品	みしようひん		0	0	unused item; never-used item
+みりん風調味料;味醂風調味料	みりんふうちょうみりょう		0	0	mirin-style condiment; mirin-like seasoning; low-alcohol mirin
+味覚障害	みかくしょうがい		0	0	dysgeusia; taste disorder
+	ミラクルフルーツ;ミラクル・フルーツ		0	0	miracle fruit (Synsepalum dulcificum); miracle berry
+南オポッサム	みなみオポッサム;ミナミオポッサム		0	1	common opossum (Didelphis marsupialis); southern opossum; black-eared opossum
+右側通行	みぎがわつうこう		0	0	driving on the right-hand side; driving on the right side of the road
+使用済み燃料プール	しようずみねんりょうプール		0	0	spent fuel pool; SPF; storage pool for spent nuclear fuel
+身分証明	みぶんしょうめい		0	0	identification
+道しるべ;道標;道導	みちしるべ		0	0	guidepost; signpost|guide; manual; handbook|tiger beetle (esp. the Japanese tiger beetle, Cicindela japonica)
+身になる;実になる	みになる	5	0	0	to do one good; to be beneficial; to be good for the body; to be helpful|to stand in someone else's shoes
+	みく		0	0	sword, dagger, etc. used in crime
+民族服	みんぞくふく		0	0	folk costume; traditional clothing; national clothing
+南ア	なんア;みなみア		0	0	South Africa
+水場	みずば		0	0	watering hole; watering place
+	ミンス		0	0	Democratic Party of Japan
+使用前	しようぜん		0	0	before use; pre-service; pre-operational
+使用後	しようご		0	0	after use; after occurring
+右へ倣え;右へ習え	みぎへならえ		0	0	follow the person to your right (command to form a line)|following someone's example; imitating someone; following suit
+水ぎせる;水煙管;水ギセル	みずぎせる=水ぎせる,水煙管;みずギセル=水ギセル		0	0	hookah; waterpipe
+水タバコ;水煙草	みずタバコ=水タバコ;みずたばこ=水煙草		0	0	hookah; waterpipe|alpine gesneriad (Conandron ramondioides)
+見てろよ	みてろよ		0	0	just you wait and see (as a threat)
+民放局	みんぽうきょく		0	0	commercial broadcasting station
+民間放送局	みんかんほうそうきょく		0	0	commercial broadcaster; commercial radio or TV station
+	ミルティーユ		0	0	blueberry; bilberry
+箕	み		0	0	winnow; winnowing basket; winnowing fan
+身に余る;身にあまる	みにあまる	5	0	0	to be undeserved; to be more than one deserves|to be more than one can handle
+水いぼ;水イボ;水疣	みずいぼ=水いぼ,水疣;みずイボ=水イボ		0	0	water warts; molluscum contagiosum; viral infection of the skin
+見送り人;見送人	みおくりにん		0	0	someone who has come to say farewell; those who have come to say farewell; people at a send-off
+民暴	みんぼう;ミンボー		0	0	racketeering by interceding in civil disputes and threatening the use of violence
+三ツ星;三つ星;３つ星;三ッ星	みつぼし		0	0	three stars (shape)|three stars (rating)|Orion's belt; Chinese "Three Stars" constellation (one of the 28 mansions)
+棹立ち;竿立ち	さおだち		0	0	bolting upright; rearing up (horse)
+ミヤコグサ属	ミヤコグサぞく		0	0	Lotus; genus of legume
+西京	さいきょう		0	0	western capital; Kyoto
+西京味噌	さいきょうみそ		0	0	Kyoto-style miso; Kyoto-style sweet white bean paste (esp. used for pickling fish)
+西京焼き;西京焼	さいきょうやき		0	0	Kyoto-style grilled fish; fish slices pickled overnight in Kyoto-style sweet white bean paste, then grilled
+西洋林檎	せいようりんご;セイヨウリンゴ		0	1	apple (Malus domestica)
+南スーダン	みなみスーダン		0	0	South Sudan
+見せ消ち	みせけち		0	0	showing a mistake in a manuscript (e.g. with a dot or a line)
+南朝鮮	みなみちょうせん;ナムチョソン		0	0	South Korea
+西京漬け;西京漬	さいきょうづけ		0	0	fish pickled in sweet Kyoto-style miso
+店印	てんいん;みせじるし		0	0	store stamp; stamp on receipt indicating item was bought in said store
+明刻子	ミンコーツ		0	0	open three-of-a-kind (meld); three-of-a-kind made with a tile called from another player
+明刻	ミンコー;ミンコ		0	0	open three-of-a-kind (meld); three-of-a-kind made with a tile called from another player
+未晒し;未晒	みさらし;みざらし		0	0	unbleached; undyed
+西場	シャーば		0	0	west round
+道筋をつける;道筋を付ける	みちすじをつける	1	0	0	to pave the way; to put in motion; to put on the road (to)
+民政移管	みんせいいかん		0	0	transition from military rule to democratic government
+見栄張る	みえばる	5	0	0	to be pretentious; to put on airs
+皆が皆	みんながみんな;みながみな		0	1	each and all; every single one; everybody
+水掻千鳥;水掻き千鳥	みずかきちどり;ミズカキチドリ		0	1	semipalmated plover (Charadrius semipalmatus)
+西大千鳥	にしおおちどり;ニシオオチドリ		0	1	Caspian plover (Charadrius asiaticus)
+西家	シャーチャ		0	0	west player
+南面梟	みなみめんふくろう;ミナミメンフクロウ		0	1	grass owl (Tyto capensis); African grass owl
+南山クイ	みなみやまクイ;ミナミヤマクイ		0	1	southern mountain cavy (Microcavia australis)
+勿体をつける;もったいを付ける;勿体を付ける	もったいをつける	1	0	0	to put on airs; to assume importance
+耳タコ;耳たこ;耳胼胝	みみタコ=耳タコ;みみたこ=耳たこ,耳胼胝		0	0	having been told something so often that one is fed up with it
+身を置く	みをおく	5	0	0	to put oneself in (situation, environment, etc.); to surround oneself with
+	ミスディレクション		0	0	misdirection
+三柱鳥居	みつばしらとりい;みつはしらとりい		0	0	triangular three-pillar torii
+身を削る	みをけずる	5	0	0	to undergo great hardships; to waste away from great effort and worry
+水戻し	みずもどし		0	0	soaking (dried goods) in water
+見られたものではない	みられたものではない	i	0	0	not a pretty sight; appalling; not a good look
+見せ牌	みせはい;みせパイ		0	0	tile accidentally or mistakenly shown to other players
+ミシシッピー鳶	ミシシッピーとび;ミシシッピートビ		0	1	Mississippi kite (Ictinia mississippiensis)
+見られたものじゃない	みられたものじゃない	i	0	0	not a pretty sight; appalling; not a good look
+西洋人参	せいようにんじん;セイヨウニンジン		0	1	American ginseng (Panax quinquefolius)|Western carrot cultivars
+身のため;身の為	みのため		0	0	one's best interests; one's own good
+三箱	さんはこ;さんぱこ;みはこ;さんばこ		0	0	three boxes; three box-shaped things; three containers
+磨き込む;磨きこむ	みがきこむ	5	0	0	to polish; to rub up
+見つめ合う;見つめあう;見詰め合う;見詰めあう	みつめあう	5	0	0	to stare at each other; to lock eyes with
+見つめ返す;見つめかえす;見詰め返す;見詰めかえす	みつめかえす	5	0	0	to stare back at; to look back at
+名色	みょうしき		0	0	namarupa; name and form
+	ミスファイア		0	0	misfire
+耳金	みみがね		0	0	lug
+耳翼	みみつばさ		0	0	pinna (of the ear); auricle
+ミスを犯す	ミスをおかす	5	0	0	to make a mistake
+蓑鳩	みのばと;ミノバト		0	1	Nicobar pigeon (Caloenas nicobarica)
+穿った	うがった		0	0	shrewd; penetrating; keen
+帝蝶鮫	みかどちょうざめ;ミカドチョウザメ		0	1	Sakhalin sturgeon (Acipenser mikadoi)
+耳付き	みみつき		0	0	deckle-edged (e.g. paper)|eared (e.g. jug); with lugs
+身をよじる;身を捩る	みをよじる	5	0	0	to twist; to turn; to writhe (e.g. in pain); to twist around
+民間外交	みんかんがいこう		0	0	popular diplomacy; public diplomacy; people's diplomacy; diplomacy carried out by non-government officials
+南毛鼻ウォンバット	みなみけはなウォンバット;ミナミケバナウォンバット		0	1	southern hairy-nosed wombat (Lasiorhinus latifrons)
+ミャオ語;苗語	ミャオご		0	0	Miao (language); Hmong
+耳塚	みみづか		0	0	burial mound for severed ears
+味噌炒め;みそ炒め	みそいため		0	0	fried dish seasoned with miso
+蓑笠;簑笠;簔笠	みのかさ;さりつ;さりゅう		0	0	sedge hat and straw rain cape
+蚯蚓鳴く	みみずなく		0	0	cry of earthworms (heard on autumn nights and rainy days)
+勿忘草色;忘れな草色	わすれなぐさいろ		0	0	forget-me-not blue
+三日月藻	みかづきも		0	0	Closterium (genus of algae)
+穿ち過ぎ;穿ちすぎ	うがちすぎ		0	0	reading too much into things
+西洋種	せいようだね;せいようしゅ		0	0	Western cultivar; Western variety; Western breed
+身の置き場がない;身の置き場が無い	みのおきばがない	i	0	0	feeling out of place; feeling that one doesn't belong; feeling at a loss in the situation
+水切り棚;水切棚	みずきりだな		0	0	dish drainer; draining board
+緑がかる;緑掛かる	みどりがかる	5	0	0	to be greenish; to be tinged green
+	ミートハンマー;ミート・ハンマー		0	0	meat tenderizer
+磨き液	みがきえき		0	0	polish; cleaner; polishing liquid
+三笠石	みかさせき		0	0	mikasaite
+明礬石	みょうばんせき		0	0	alunite
+未来記	みらいき		0	0	forecast of the future
+未来的	みらいてき		0	0	futuristic
+三条蝸牛;三条舞舞	みすじまいまい;ミスジマイマイ		0	1	Euhadra peliomphala (species of land snail)
+宮寺	ぐうじ;みやでら;みやてら		0	0	Buddhist temple within a Shinto shrine
+婿入婚;婿入り婚	むこいりこん		0	0	marriage in which a man is adopted into the bride's family; uxorilocal marriage
+水だめ	みずだめ		0	0	sump
+響岩	きょうがん		0	0	phonolite; clinkstone
+水抜き	みずぬき		0	0	draining (esp. pipes from water for the winter)|drainhole; drain; drainage
+深山独活	みやまうど;ミヤマウド		0	1	Aralia glabra (species of spikenard)
+密意	みつい		0	0	hidden intention
+名神大社	みょうじんたいしゃ		0	0	shrine listed in the Engi-Shiki as of the highest rank
+水が合わない	みずがあわない	i	0	0	does not agree with; does not get along with
+名神	みょうじん		0	0	shrine ranking system (ritsuryo system)
+脈を打つ	みゃくをうつ	5	0	0	to pulsate; to throb
+ミカン状果;蜜柑状果	ミカンじょうか=ミカン状果;みかんじょうか=蜜柑状果		0	0	hesperidium
+南扇歯鯨	みなみおうぎはくじら;ミナミオウギハクジラ		0	1	Gray's beaked whale (Mesoplodon grayi)
+未収金	みしゅうきん		0	0	account receivable; outstanding account
+南鎌海豚	みなみかわいるか;ミナミカマイルカ		0	1	Peale's dolphin (Lagenorhynchus australis)
+南半道海豚	みなみはんどういるか;ミナミハンドウイルカ		0	1	Indo-Pacific bottlenose dolphin (Tursiops aduncus)
+水向日葵	みずひまわり;ミズヒマワリ		0	1	Senegal tea plant (Gymnocoronis spilanthoides); giant green hygro
+道を空ける;道を開ける;道をあける	みちをあける	1	0	0	to make way for; to make room for; to get out of the way|to pave the way for; to open up opportunity
+見せ方	みせかた		0	0	presentation techniques; way of showing something
+見上げるよう;見上げる様	みあげるよう		0	0	towering; astonishingly high
+未収録	みしゅうろく		0	0	not included (in a compilation, album, etc.)
+	ミニマル		0	0	minimal
+水循環	みずじゅんかん		0	0	water cycle; hydrologic cycle
+身も世もない;身も世も無い	みもよもない	i	0	0	heartrending; desperate; hopeless; full of grief
+身も世もあらぬ;身も世も在らぬ	みもよもあらぬ		0	0	heartrending; desperate; hopeless; full of grief
+右ひじ;右肘	みぎひじ		0	0	right elbow
+深山金鳳花	みやまきんぽうげ;ミヤマキンポウゲ		0	1	meadow buttercup (Ranunculus acris var. nipponicus)
+未着品	みちゃくひん		0	0	goods in transit; stock yet to arrive
+水っぱな;水っ洟;水っ鼻	みずっぱな		0	0	runny nose; (watery) nasal mucus
+民民規制;民々規制	みんみんきせい		0	0	min-min kisei; deals between companies which restrict competition
+身に覚えの無い;身に覚えのない	みにおぼえのない		0	0	having no memory of (having done something); having nothing to do with; having no knowledge of; knowing nothing about
+水太り	みずぶとり		0	0	flabby
+ミイラ化	ミイラか		0	0	mummification
+ミミズ腫れ;みみず腫れ;蚯蚓腫れ;蚯蚓脹れ;みみず脹れ	ミミズばれ=ミミズ腫れ;みみずばれ=みみず腫れ,蚯蚓腫れ,蚯蚓脹れ,みみず脹れ		0	1	wale (on the skin); welt; weal
+水大砲	みずたいほう		0	0	water cannon
+身の程知らず	みのほどしらず		0	0	not knowing one's social position; overweening; overreaching; forgetting who one is
+南日本	みなみにほん;みなみにっぽん		0	0	southern Japan (usu. referring to Kyushu and southwards)
+宮号	みやごう		0	0	Imperial surname; title borne by a prince of the blood as a head of a house
+湿生	しっせい		0	0	hydrarch
+三従兄弟	みいとこ		0	1	third cousin
+西表菊頭蝙蝠	いりおもてきくがしらこうもり;イリオモテキクガシラコウモリ		0	1	Imaizumi's horseshoe bat (Rhinolophus imaizumii); Iriomote horseshoe bat
+見張り役	みはりやく		0	0	person standing watch; guard duty
+身元保証書	みもとほしょうしょ		0	0	personal reference letter; personal reference guarantee
+西燕千鳥	にしつばめちどり;ニシツバメチドリ		0	1	collared pratincole (Glareola pratincola); common pratincole
+	みっしり		0	0	strictly; severely|fully|closely; tightly
+御墓	みはか		0	0	imperial tomb
+見え始める	みえはじめる	1	0	0	to come within sight
+味方につける;味方に付ける	みかたにつける	1	0	0	to enlist as a supporter; to win over to one's side; to gain as one's ally
+深山金梅	みやまきんばい;ミヤマキンバイ		0	1	cinquefoil (Potentilla matsumurae); potentilla; Japanese alpine perennial of the rose family
+	ミグレニン		0	0	migrenin (analgesic)
+水出し	みずだし		0	0	infusing in cold water (coffee, tea, etc.)
+見渡す限り;見渡すかぎり	みわたすかぎり		0	0	as far as the eye can see
+西洋酸桃	せいようすもも;セイヨウスモモ		0	1	common plum (Prunus domestica); European plum
+見せ玉	みせぎょく		0	0	layering; placing a large amount of orders and cancelling before they are executed (with the intent of manipulating the market)
+見せ板	みせいた		0	0	layering; placing a large amount of orders and cancelling before they are executed (with the intent of manipulating the market)
+蛟;虬;虯;螭	みずち;みつち		0	0	mizuchi; mythical dragon-like beast
+南跳鯊	みなみとびはぜ;ミナミトビハゼ		0	1	southern Japanese mudskipper (Periophthalmus argentilineatus)
+水先人	みずさきにん;すいさきにん		0	0	(boat) pilot
+板状軟氷	ばんじょうなんぴょう		0	0	young ice
+道均し	みちならし		0	0	road leveling; road levelling
+	ミステリーショッパー;ミステリー・ショッパー		0	0	mystery shopper
+	メンチカツレツ;ミンチカツレツ;メンチ・カツレツ;ミンチ・カツレツ		0	0	fried cake of minced meat
+味噌をつける;味噌を付ける	みそをつける	1	0	0	to make a mess of it; to make a hash of it; to fail and lose face; to embarrass oneself|to spread miso (e.g. on konnyaku)
+未公開	みこうかい		0	0	unpublished; not made public; unlisted (e.g. stock); unreleased
+鹿の子編み	かのこあみ		0	0	moss stitch; pique
+	ミコナゾール		0	0	miconazole
+身も心も	みもこころも		0	0	body and soul; mind and body
+明礬	みょうばん;ミョウバン		0	1	alum
+鹿猿	しかざる		0	0	earthenware toy portraying a monkey sitting on top of a deer (often a bell)
+見る人が見れば	みるひとがみれば		0	0	to the trained eye
+短さ	みじかさ		0	0	brevity; shortness
+見取り	みとり		0	0	perception; grasp
+使い回し;使いまわし	つかいまわし		0	0	reuse
+看取り;見取り	みとり		0	0	nursing; caring for the sick|deathwatch; attendance at a deathbed
+未就学児	みしゅうがくじ		0	0	pre-school child; pre-schooler
+未申告	みしんこく		0	0	undeclared
+三筋	みすじ;ミスジ		0	1	misuji (cut of beef, usu. from the chuck)|shamisen; samisen
+	みんなさん		0	0	all; everyone; everybody
+使い心地	つかいごこち		0	0	ease of use; pleasantness of use; comfort level
+	ミリュー		0	0	milieu; (an) environment
+みなし仮設住宅;見做し仮設住宅;看做し仮設住宅	みなしかせつじゅうたく		0	0	post-disaster public-funded rental accommodation
+	ミリオタ		0	0	military nerd; war nerd
+	ミリタリーオタク;ミリタリー・オタク		0	0	military nerd; war nerd
+竿燈;竿灯	かんとう		0	0	Kanto Festival (Akita)|street light
+板割り;板割	いたわり		0	0	board breaking; board splitting
+水シャワー	みずシャワー		0	0	cold shower
+宮付き	みやつき		0	0	(bed) having a headboard with built-in shelves, drawers, etc.
+身の危険	みのきけん		0	0	danger to oneself; (fear of) one's physical safety
+身の安全	みのあんぜん		0	0	one's physical safety; personal security
+身を挺する;身をていする;身を呈する	みをていする	s	0	0	to risk one's life (to do); to put one's life on the line|to step forward (to do); to give one's all
+右に曲がる	みぎにまがる	5	0	0	to turn right; to turn to the right
+民画	みんが		0	0	picture depicting everyday life; folk art
+右に折れる	みぎにおれる	1	0	0	to turn to the right
+道を譲る;道をゆずる	みちをゆずる	5	0	0	to yield; to give way to; to make way for
+柿餅	かきもち		0	0	persimmon-filled mochi
+味噌煮込みうどん	みそにこみうどん		0	0	udon cooked in a broth containing miso paste
+見つめ直す;見つめなおす;見詰め直す;見詰めなおす	みつめなおす	5	0	0	to take another good look at; to reconsider; to analyze; to reexamine
+みぞれ和え;霙和え	みぞれあえ		0	0	seasoning of grated daikon with soy and vinegar, usu. for fish or vegetables
+見ヶ〆;見かじめ;見ケ〆	みかじめ		0	1	supervision; management
+水蕨	みずわらび;ミズワラビ		0	1	water sprite (Ceratopteris thalictroides); Indian fern; water fern; oriental waterfern
+宮古島花蕨	もやこじまはなわらび;ミヤコジマハナワラビ		0	1	kamraj (Helminthostachys zeylanica); tunjuk-langit; di wu gong
+西洋油菜	せいようあぶらな;セイヨウアブラナ		0	1	rapeseed (Brassica napus); rapa; colza
+板舟	いたふね;いたぶね		0	0	plank raft|display stand for seafood (Edo period)
+宮入貝	みやいりがい;ミヤイリガイ		0	1	miyairigai (Oncomelania hupensis nosophora); freshwater snail that acts as an intermediate host of the Japanese blood fluke
+深山鶉	みやまうずら;ミヤマウズラ		0	1	Goodyera schlechtendaliana (species of orchid)
+水蜻蛉	みずとんぼ;ミズトンボ		0	1	Habenaria sagittifera (species of bog orchid)
+水千鳥	みずちどり;ミズチドリ		0	0	Platanthera hologlottis (species of orchid)
+深山小米草	みやみこごめぐさ;ミヤマコゴメグサ		0	1	Euphrasia insignis (species of eyebright)
+未婚化	みこんか		0	0	tendency to not get married; declining marriage rate
+	ミニチュアパーク;ミニチュア・パーク		0	0	miniature park; park with miniature buildings, models, etc.
+西蛮蜀黍;西潘蜀黍	せいばんもろこし;セイバンモロコシ		0	1	Johnson grass (Sorghum halepense); Johnsongrass; Egyptian millet
+溝隠	みぞかくし;ミゾカクシ		0	1	Chinese lobelia (Lobelia chinensis)
+深山秋の麒麟草	みやまあきのきりんそう;ミヤマアキノキリンソウ		0	1	European goldenrod (Solidago virgaurea); woundwort
+深山東菊	みやまあずまぎく;ミヤマアズマギク		0	1	Thunberg's fleabane (Erigeron thunbergii)
+三道具;三つ道具	みつどうぐ		0	0	the three weapons for catching criminals (Edo period)
+	ミニトマト;ミニ・トマト		0	0	cherry tomato
+西洋七竈	せいようななかまど;セイヨウナナカマド		0	1	rowan (Sorbus aucuparia); mountain-ash
+西洋花梨	せいようかりん;セイヨウカリン		0	1	medlar (Mespilus germanica); common medlar; Crataegus germanica
+密室の暴力	みっしつのぼうりょく		0	0	violence behind closed doors; domestic violence
+姿勢制御	しせいせいぎょ		0	0	attitude control
+民族植物学	みんぞくしょくぶつがく		0	0	ethnobotany
+三手篦羊歯	みつでへらしだ;ミツデヘラシダ		0	1	Java fern (Microsorum pteropus)
+西洋酸の木	せいようすのき;セイヨウスノキ		0	1	common bilberry (Vaccinium myrtillus); blue whortleberry; European blueberry; bilberry
+西洋杜松	せいようねず;セイヨウネズ		0	1	common juniper (Juniperus communis)
+穿頭	せんとう		0	0	trepanning; trepanation; trephining
+西洋栃の木	せいようとちのき;セイヨウトチノキ		0	1	horse chestnut (Aesculus hippocastanum); conker tree
+	ミッドセンチュリー		0	0	mid-century
+水の精	みずのせい		0	0	water spirit; water nymph; naiad
+店をたたむ;店を畳む	みせをたたむ	5	0	0	to close down a business; to shut a business
+店だし;店出し;見世出し;みせ出し;見世だし	みせだし		0	0	misedashi; debut of an apprentice geisha; ceremony in which a shikomi becomes a maiko
+水口	みなくち		0	0	paddy sluice
+西洋音楽	せいようおんがく		0	0	Western music
+御柱	おんばしら;みはしら		0	0	Onbashira Festival; log-dragging festival held once every six years in Suwa, Nagano
+三つ鱗	みつうろこ		0	0	mitsuuroko emblem (three triangles in a triangular pattern; Hōjō clan symbol)
+	ミラネーゼ		0	0	Milanese
+身を包む	みをつつむ	5	0	0	to wear; to be dressed in; to be adorned in; to clad oneself with
+身をさらす;身を晒す;身を曝す	みをさらす	5	0	0	to expose oneself (e.g. to danger)
+未完了	みかんりょう		0	0	incomplete; unfinished|imperfect
+	ミクヴェ;ミクワ;ミクバ;ミクヴァ;ミクワー;ミクウェ		0	0	mikveh; mikvah
+実をつける;実を付ける	みをつける	1	0	0	to bear fruit; to produce fruit
+耳に残る	みみにのこる	5	0	0	to remain in memory (of sounds and words); to linger in one's ears
+	ミッドタウン		0	0	midtown; mid-town; middle of a town
+	ミニゲーム		0	0	minigame; mini game; subgame; microgame|practice game, usu. with reduced players
+未病	みびょう		0	0	ill health before symptoms appear|presymptomatic; pre-symptomatic
+耳蝉;耳蟬	みみずく;ミミズク		0	1	auricled leafhopper (Ledra auditura)
+西教	せいきょう		0	0	Western religion; Christianity
+承認欲求	しょうにんよっきゅう		0	0	need for social approval and self-esteem
+民衆殺戮	みんしゅうさつりく		0	0	democide
+身動きが取れない;身動きがとれない	みうごきがとれない	i	0	0	unable to move; dead in the water; completely helpless
+	ミルクガラス;ミルク・ガラス		0	0	milk glass (opaque glass, usu. white)
+ミサイル巡洋艦	ミサイルじゅんようかん		0	0	missile cruiser
+民主的平和論	みんしゅてきへいわろん		0	0	democratic peace theory
+都大路	みやこおおじ		0	0	avenue in the capital; busy main street of the capital; main thoroughfare
+	ミオトニー		0	0	myotonia
+竿姉妹	さおしまい		0	0	women who have had sex with the same man; pole sisters
+西海岸標準時	にしかいがんひょうじゅんじ		0	0	Pacific Standard Time; PST
+身柄を拘束する	みがらをこうそくする	s	0	0	to detain; to take into custody
+民譚	みんだん		0	0	folk tale; folklore
+民間説話	みんかんせつわ		0	0	folk tale; folklore
+	ミーリングマシン;ミーリング・マシン		0	0	milling machine
+姿をくらます;姿を晦ます;姿を暗ます	すがたをくらます	5	0	0	to disappear; to vanish; to abscond; to decamp
+民主制	みんしゅせい		0	0	democracy; democratic system of government
+湿球温度	しっきゅうおんど		0	0	wet-bulb temperature
+水行	みずぎょう;すいぎょう		0	0	cold-water ablutions
+避難指示	ひなんしじ		0	0	evacuation order; evacuation notice
+避難勧告	ひなんかんこく		0	0	evacuation advisory; official advice to evacuate
+身を案じる	みをあんじる	1	0	0	to be worried about; to be concerned for someone's welfare
+味噌おでん;味噌御田	みそおでん		0	0	oden made with hatcho miso
+みゆき族	みゆきぞく		0	0	young men and women who frequented Miyuki Street, Ginza, in the summer of 1964
+水切り台;水きり台	みずきりだい		0	0	drainboard; draining board
+見終える	みおえる	1	0	0	to finish watching (e.g. a movie)
+身が引き締まる;身が引締まる	みがひきしまる	5	0	0	to become tense; to become serious; to become sober|sobering; bracing
+民工	みんこう		0	0	(rural) migrant worker (in China)
+見っともいい	みっともいい	i	0	1	decent; respectable; dignified; becoming
+	ミュスカデル		0	0	Muscadelle (wine grape variety)
+味噌こし;味噌漉し	みそこし		0	0	miso strainer
+蜜語	みつご		0	0	sweet whispers of love; sweet nothings; lovers' whispers
+蓑になり笠になり	みのになりかさになり		0	0	helping and protecting in all ways; acting as a raincoat (protecting from rain) and acting as a hat (protecting from sun)
+	ミュラートゥルガウ;ミューラートゥルガウ;ミュラー・トゥルガウ;ミューラー・トゥルガウ		0	0	Müller-Thurgau (wine grape variety)
+	ミュラーレーベ;ミューラーレーベ		0	0	Müllerrebe (wine grape variety)
+使役犬	しえきけん		0	0	working dog
+	ミッキーナイフ;ミッキー・ナイフ		0	0	small folding knife with a rectangular blade used to sharpen pencils
+磨き布	みがきぬの		0	0	polishing cloth
+西	シャー		0	0	west wind tile|winning hand with a pung (or kong) of west wind tiles
+ミレニアル世代	ミレニアルせだい		0	0	millennial generation
+	ミレニアルズ		0	0	millennials
+	ミリメシ;ミリめし		0	0	military rations
+味得	みとく		0	0	appreciating fully (e.g. work of art)
+味到	みとう		0	0	appreciating fully (e.g. work of art)
+実芭蕉	みばしょう;ミバショウ		0	0	banana
+	ミディスカート		0	0	midiskirt; midi skirt
+	ミモレット		0	0	Mimolette (cheese)
+西流	せいりゅう		0	0	flowing west (e.g. of a river)
+	ミドリフ		0	0	midriff; upper abdomen|clothing that exposes the midriff
+	ミドリフトップ;ミドリフ・トップ		0	0	midriff top; crop top; belly shirt
+ミルク色	ミルクいろ		0	0	milk-white; milky
+道中	みちなか		0	0	middle of the road; on the road|on the way (to one's destination)
+民族誌	みんぞくし		0	0	ethnography
+脈なし;脈無し	みゃくなし		0	0	just friends; no romantic interest; no pulse
+見違う;見ちがう	みちがう	5	0	0	to hardly recognise; to mistake for something or somebody else
+板材	いたざい		0	0	wooden board; plank
+使い古し	つかいふるし		0	0	worn-out
+脈無し病;脈なし病	みゃくなしびょう		0	0	pulseless disease
+水蓼	みずたで;ミズタデ		0	1	water pepper (Persicaria hydropiper)
+	ミルシート		0	0	Mill Test Report; Mill Test Certificate; quality assurance document used in steelmaking industry
+民間機	みんかんき		0	0	civilian aircraft
+雅び男	みやびお		0	0	elegant and refined man
+民屋	みんおく		0	0	(private) house; average person's house
+	ミュオグラフィー;ミュオグラフィ		0	0	muography (imaging technique); muon tomography
+板付き	いたつき		0	0	being on stage when the curtain opens|wooden floor; wooden-floored room|thinly-sliced food grilled on a cedar board
+耳に挟む;耳にはさむ	みみにはさむ	5	0	0	to happen to hear; to overhear
+板焼き	いたやき		0	0	thinly-sliced food grilled on a cedar board
+未成年者喫煙禁止法	みせいねんしゃきつえんきんしほう		0	0	Law for Prohibiting Minors from Smoking
+	みたいです		0	0	it seems that|as if
+	みたいだ		0	0	it seems that|as if
+醜いアヒルの子;醜い家鴨の子	みにくいアヒルのこ=醜いアヒルの子;みにくいあひるのこ=醜いアヒルの子		0	0	ugly duckling
+湿布薬	しっぷやく		0	0	poultice; cataplasm
+西諺	せいげん		0	0	Western saying; Western proverb
+見逃し配信	みのがしはいしん		0	0	missed-program webcast; webcast of a serialized TV show (after the TV broadcast); catch-up TV
+見なし;見做し;看做し	みなし		0	1	deemed; presumptive; imputed
+未読スルー	みどくスルー		0	0	ignoring a text message by leaving it unopened and marked as "unread" (in online chatting)
+未成年者略取	みせいねんしゃりゃくしゅ		0	0	child abduction; kidnapping of a minor
+水氷	みずごおり		0	0	mixture of ice and water (for keeping fish fresh)
+替え玉受験;替玉受験	かえだまじゅけん		0	0	proxy test-taking
+	ミディアムヒル;ミディアム・ヒル		0	0	medium hill (in ski jumping); MH
+三日コロリ	みっかころり		0	0	cholera
+見も知らぬ	みもしらぬ		0	0	completely unknown (usu. of people); unfamiliar; complete (stranger)
+右万字;右卍;右まんじ;右卐	みぎまんじ		0	0	right-facing swastika; clockwise swastika
+みどりの窓口;緑の窓口	みどりのまどぐち		0	0	JR ticket office; JR ticket counter; green ticket window
+見られる	みられる	1	0	0	to be seen; to be in sight|to be able to see|to see|to be worth watching; to be worth seeing
+	ミュールシング		0	0	mulesing
+右クリック	みぎクリック		3	0	right-click
+南東北	みなみとうほく		0	0	southern Tohoku (usually Miyagi, Yamagata and Fukushima prefectures)
+板バネ;板ばね;板発条	いたバネ=板バネ;いたばね=板ばね,板発条		0	0	leaf spring; plate spring
+蜜源植物	みつげんしょくぶつ		0	0	bee plant; honey plant
+	ミックスダブルス;ミックス・ダブルス		0	0	mixed doubles
+	ミュージックビデオ;ミュージック・ビデオ		0	0	music video
+姿を見せる	すがたをみせる	1	0	0	to show up; to appear; to turn up
+見るは法楽	みるはほうらく		0	0	seeing is enjoying|looking doesn't cost a thing
+見たり聞いたり	みたりきいたり		0	0	seeing and hearing; (from) one's own experiences
+実が入る	みがはいる	5	0	0	to ripen|to give one's everything; to make one's best effort
+道を踏み外す	みちをふみはずす	5	0	0	to go astray; to become corrupt; to go bad
+右横書き;右横書	みぎよこがき		0	0	writing horizontally from right to left
+土産菓子	みやげがし;みやげかし		0	0	local sweets (sold as a souvenir)
+脈石	みゃくせき		0	0	gangue; veinstone
+味噌ラーメン	みそラーメン		0	0	miso ramen
+緑がかった	みどりがかった		0	0	greenish; tinged with green
+	ミートゥー;ミー・トゥー		0	0	me too|Me Too (movement); MeToo
+塗	みどろ		0	1	covered with; stained; smeared
+避難通貨	ひなんつうか		0	0	safe-haven currency
+ミサ曲	ミサきょく		0	0	mass; setting of the ordinary of the mass (Kyrie, Credo, etc.)
+ミサ典書	ミサてんしょ		0	0	missal; mass book
+未来予知	みらいよち		0	0	precognition; prescience
+ミニ国家	ミニこっか		0	0	microstate; ministate
+未練たらたら;未練タラタラ	みれんたらたら=未練たらたら;みれんタラタラ=未練タラタラ		0	0	regretful; irresolute
+未練たらしい	みれんたらしい	i	0	0	not knowing when to let go (give up, etc.); unwilling to resign; having lingering attachment; regretful
+	ミーニング		0	0	meaning
+民	みん		0	0	citizen; resident; person|user (of a website, esp. as a collective, e.g. Twittersphere)
+西行	せいこう		0	0	going west; heading westward
+右に出る者はない;右に出るものはない	みぎにでるものはない	i	0	0	being second to none; being in a league of one's own
+身バレ;身ばれ	みバレ=身バレ;みばれ=身ばれ		0	0	being doxxed; being doxed; having one's personal information revealed online (against one's will)
+味噌ダレ;味噌だれ;味噌タレ;味噌たれ;味噌垂れ	みそダレ=味噌ダレ;みそだれ=味噌だれ,味噌垂れ;みそタレ=味噌タレ;みそたれ=味噌たれ,味噌垂れ		0	0	miso-based sauce; miso sauce
+	ミストサウナ;ミスト・サウナ		0	0	mist sauna; lower-temperature sauna
+見込み客	みこみきゃく		0	0	prospective client; sales lead
+ミランダ警告	ミランダけいこく		0	0	Miranda warning
+	みんなぼっち		0	0	(being) alone together
+西岸海洋性気候	せいがんかいようせいきこう		0	0	marine west coast climate
+民衆文字	みんしゅうもじ		0	0	demotic (ancient Egyptian script)
+西夏	せいか		0	0	Western Xia (1038-1227); Western Hsia; Tangut Empire; Mi-nyak
+西夏語	せいかご		0	0	Tangut (language)
+西魏	せいぎ		0	0	Western Wei dynasty (China, 535-557)
+ビン語;ミン語;閩語	ビンご=ビン語,閩語;ミンご=ミン語,閩語		0	0	Min Chinese (language); Min
+御息所	みやすどころ;みやすんどころ		0	0	concubine of an emperor; female court attendant who serves in the emperor's bedchamber
+宮女	きゅうじょ;みやおんな		0	0	female court attendant; court lady
+湿潤療法	しつじゅんりょうほう		0	0	moist wound healing; hydrocolloid dressing
+見間違う	みまちがう	5	0	0	to misperceive visually; to misread; to mistake for something or somebody else
+湿果	しっか		0	0	fleshy fruit
+耳を揃える;耳をそろえる	みみをそろえる	1	0	0	to get together all the money necessary (to pay off a debt)
+ミュンスターバーグ錯視	ミュンスターバーグさくし		0	0	café wall illusion (optical illusion); Münsterberg illusion
+板ずり;板摺り;板摺	いたずり		0	0	salt rubbing; sprinkling salt over a vegetable and rolling it on a cutting board
+未加工	みかこう		0	0	unprocessed; raw; unfinished
+姿を隠す	すがたをかくす	5	0	0	to hide; to conceal oneself
+使い切りカメラ	つかいきりカメラ		0	0	disposable camera; single-use camera
+使い捨てカメラ	つかいすてカメラ		0	0	disposable camera; single-use camera
+使い切り	つかいきり		0	0	throwaway; disposable; single-use
+使い捨てコンタクトレンズ	つかいすてコンタクトレンズ		0	0	disposable contact lenses
+使い捨てコンタクト	つかいすてコンタクト		0	0	disposable contact lenses
+使い捨てレンズ	つかいすてレンズ		0	0	disposable contact lenses
+皆して;皆んなして	みんなして;みなして=皆して		0	1	everyone at once; everyone together
+避難地	ひなんち		0	0	evacuation site; refuge shelter; shelter
+民主社会主義	みんしゅしゃかいしゅぎ		0	0	democratic socialism
+みなし再入国許可	みなしさいにゅうこくきょか		0	0	special re-entry permit
+耳コピー;耳コピ	みみコピー=耳コピー;みみコピ=耳コピ		0	0	playing (music) by ear; transcribing (music) by ear
+	ミニパトカー;ミニ・パトカー		0	0	mini patrol car; small police car
+避難経路図	ひなんけいろず		0	0	emergency evacuation map; escape route plan; escape route map
+避難経路	ひなんけいろ		0	0	escape route; evacuation route
+水清ければ魚棲まず	みずきよければうおすまず		0	0	being too morally upright will not earn you friends; fish will not live in water that is too clean
+ミラノ勅令	ミラノちょくれい		0	0	Edict of Milan; 313 CE edict that proclaimed religious tolerance in the Roman Empire
+	ミントチョコ;ミント・チョコ		0	0	mint chocolate
+西洋菓子	せいようがし		0	0	Western confectionery
+	ミンスク		0	0	Minsk (Belarus)
+見てのお楽しみ	みてのおたのしみ		0	0	wait until you actually see it
+西洋骨牌;西洋カルタ;西洋かるた;西洋歌留多	せいようカルタ=西洋カルタ;せいようかるた=西洋かるた,西洋歌留多		0	0	Western playing cards
+密着ドキュメント	みっちゃくドキュメント		0	0	close coverage reportage; close reporting
+	みたいな		0	0	something like that; sort of like that; similar to that; in that vein
+	ミニテスト		0	0	quiz; small test
+響きあう;響き合う	ひびきあう	5	0	0	to sound together; to vibrate mutually; to reverberate
+寿司米;すし米	すしまい;すしごめ		0	0	sushi rice; rice used for sushi
+右も左もわからない;右も左も分からない	みぎもひだりもわからない	i	0	0	being unfamiliar with a locality; not knowing one's way around|not knowing one's right hand from the left; being clueless
+湿気っぽい	しけっぽい	i	0	0	damp; humid; moist
+南ヨーロッパ	みなみヨーロッパ		0	0	Southern Europe
+	ミキシングボウル;ミキシング・ボウル		0	0	mixing bowl
+湿地帯	しっちたい		0	0	wetlands; marshland
+	みたく		0	0	like; similarly to
+湿潤大陸性気候	しつじゅんたいりくせいきこう		0	0	humid continental climate
+使い番	つかいばん		0	0	errand runner|messenger (Azuchi-Momoyama period); patroller|minor official (Edo period)
+	ミオンボ		0	0	miombo; Brachystegia genus of trees
+使用感	しようかん		0	0	one's impression of a product after trying it out|feel of a product (during use); usability; user experience|signs of use (of a product); wear and tear
+身元引受人	みもとひきうけにん		0	0	guarantor; surety; person responsible for another's behavior
+御代替わり;御世替わり;御代替り	みよがわり		0	0	(Japanese) imperial succession
+西軍	せいぐん		0	0	western army (in a civil war)|Western Army (Battle of Sekigahara)
+右半身	みぎはんしん		0	0	right half of the body
+水を切る;水をきる	みずをきる	5	0	0	to drain the water; to lose the water; to squeeze out the water
+蜜月旅行	みつげつりょこう		0	0	honeymoon trip
+緑ナンバー	みどりナンバー		0	0	green registration plate with white characters (used for business use cars)
+未知の領域	みちのりょういき		0	0	uncharted territory; unknown waters; unfamiliar terrain
+右上手	みぎじょうず		0	0	right-handed outside grip (on one's opponent's belt)
+水かけ菜	みずかけな		0	0	mizukakena (Brassica rapa variety)
+右前	みぎまえ		0	0	front right; front and right; before and right; right side under (clothing)
+右後ろ	みぎうしろ		0	0	rear right; back right; right and behind
+耳が聞こえない	みみがきこえない	i	0	0	to be deaf; to not be able to hear
+避妊手術	ひにんしゅじゅつ		0	0	surgical sterilization; contraceptive operation
+	ミート		0	0	hitting the ball squarely|matching correctly (e.g. engaging a clutch)
+味覚の秋	みかくのあき		0	0	autumn, season of the tastes
+実りの秋;稔りの秋	みのりのあき		0	0	autumn, the harvest season
+	ミニマリスト		0	0	minimalist (person, artist)
+身にまとう;身に纏う	みにまとう	5	0	0	to wear; to be dressed in; to have on
+皆様方	みなさまがた		0	0	everyone; everybody; ladies and gentlemen
+未精製	みせいせい		0	0	crude; rough; unrefined; raw
+蜜砂糖	みつざとう		0	0	treacle; molasses
+見境がつかない;見境が付かない	みさかいがつかない	i	0	0	cannot tell one thing from another; cannot distinguish (e.g. good from bad)
+右奥	みぎおく		0	0	rear right (corner, etc.); on the right and at the end; right-hand side and at the back
+溝削り	みぞけずり		0	0	fluting; grooving
+水雷;水神鳴り;水神鳴	みずがみなり;みずかみなり		0	0	thunder accompanied by rain|lightning that does not start a fire
+味盲	みもう		0	0	ageusia; taste blindness
+密営	みつえい;ミリョン		0	0	secret military camp (Korea); guerrilla camp
+緑のカーテン	みどりのカーテン		0	0	green wall; living wall; vertical garden
+	ミストシャワー;ミスト・シャワー		0	0	mist shower
+水無川;水無し川	みずなしがわ;みなしがわ		0	0	dry river; wadi; arroyo
+ミシン縫い	ミシンぬい		0	0	machine sewing; sewing by machine
+避難先	ひなんさき		0	0	place of refuge; refugee destination
+西洋かぶれ;西洋気触れ	せいようかぶれ		0	0	Western affectations; excessively westernized person; wannabe Westerner
+水際対策	みずぎわたいさく		0	0	protection measures at ports and airports (against smuggling, disease, etc.)
+湿	しつ		0	0	moisture; humidity; dampness|scabies; sarcoptic mange; the itch
+湿食	しっしょく		0	0	wet corrosion
+寿	じゅ		0	0	age; years|longevity; long life|congratulation; celebration; congratulatory gift
+西洋哲学	せいようてつがく		0	0	Western philosophy
+微塵子浮草	みじんこうきくさ;ミジンコウキクサ		0	1	Asian watermeal (Wolffia globosa)
+耳に付く;耳につく	みみにつく	5	0	0	to catch one's attention; to catch one's ear; to be annoying to one's ear
+密売買	みつばいばい		0	0	illicit traffic; contraband
+ＭＩＬＦ	ミルフ		0	0	MILF
+	ミニパト		0	0	mini patrol car; small police car
+密植	みっしょく		0	0	dense planting
+	ミディ		0	0	middy; middy blouse; blouse with a sailor collar
+	ミススペリング;ミス・スペリング		0	0	misspelling
+緑燕	みどりつばめ;ミドリツバメ		0	1	tree swallow (Tachycineta bicolor)
+使役動物	しえきどうぶつ		0	0	working animal; draught animal; draft animal
+耳馴染み;耳なじみ	みみなじみ		0	0	familiarity (of a sound, etc.)
+民族自決主義	みんぞくじけつしゅぎ		0	0	principle of national self-determination
+民芸紙	みんげいし		0	0	mingeishi (type of washi)
+西洋古典学	せいようこてんがく		0	0	Western classical studies; classics
+	ミステリーツアー;ミステリー・ツアー		0	0	mystery tour
+変わり絵;変り絵;替わり絵;替り絵	かわりえ		0	0	picture that changes as one folds or cuts it (e.g. from a picture of a smiling man to a man with a frown)
+使用権限	しようけんげん		0	0	usage authorization
+身を沈める	みをしずめる	1	0	0	to sink (into one's seat, etc.)|to leap to one's death (by drowning)|to be reduced to (esp. working as a prostitute)
+避けては通れない	さけてはとおれない	i	0	0	cannot be avoided (of a problem, etc.); unavoidable; inevitable
+美濃	みの		0	0	Mino (former province located in the south of present-day Gifu Prefecture)
+鹿児島	かごしま		0	0	Kagoshima (city, prefecture)
+宮崎	みやざき		0	0	Miyazaki (city, prefecture)
+水戸	みと		0	0	Mito (city in Ibaraki)
+宮城	みやぎ		0	0	Miyagi (prefecture)
+三重	みえ		0	0	Mie (prefecture)
+駿河	するが		0	0	Suruga (former province located in the central and northern parts of present-day Shizuoka Prefecture)
+三河	みかわ		0	0	Mikawa (former province located in the east of present-day Aichi Prefecture)
+美作	みまさか		0	0	Mimasaka (former province located in the northeast of present-day Okayama Prefecture)
+陸奥	むつ;みちのく		0	0	Mutsu (former province located in present-day Fukushima, Miyagi, Iwate, and Aomori prefectures)
+南回り;南廻り	みなみまわり		0	0	southern route
+西廻り航路;西回り航路	にしまわりこうろ		0	0	east-to-west sea route
+西海道	さいかいどう		0	0	Saikaidō (alt. name for the Kyūshū region)
+冥助	みょうじょ		0	0	divine protection; divine blessing; providence
+	ミルクフランス;ミルク・フランス		0	0	breadstick filled with milk-flavored cream; cream-filled baguette
+民営鉄道	みんえいてつどう		0	0	private railway
+民鉄	みんてつ		0	0	private railway
+都する	みやこする	s	0	0	to choose as one's capital; to have as one's capital
+	みそ		0	0	go ahead and try; why don't you give it a go?
+身を躍らせる	みをおどらせる	1	0	0	to jump; to leap; to throw oneself
+響胴	きょうどう		0	0	sound box (of a musical instrument); soundbox
+深山花忍	みやまはなしのぶ;ミヤマハナシノブ		0	1	Polemonium caeruleum subsp. yezoense var. nipponicum (variety of Jacob's ladder)
+見残し	みのこし		0	0	leaving something unseen; things unseen
+湿球黒球温度	しっきゅうこっきゅうおんど		0	0	wet-bulb globe temperature; WBGT
+	ミスリーディング		0	0	misleading
+水換え;水替え	みずかえ		0	0	changing the water (e.g. in a fish tank)|well cleaning
+右打ち	みぎうち		0	0	hitting right-handed (with a racket, bat, etc.)|hitting to right (field)
+右打者	みぎだしゃ		0	0	right-handed batter
+右バッター	みぎバッター		0	0	right-handed batter
+水落とし	みずおとし		0	0	draining water from pipes (for the winter)
+身振り言語	みぶりげんご		0	0	body language
+見えづらい;見え辛い	みえづらい	i	0	0	hard to see; indistinct; obscure; illegible
+民報	みんぽう		0	0	non-official newspaper; private newspaper
+承諾殺人	しょうだくさつじん		0	0	consensual homicide; killing somebody with their consent
+見立て殺人	みたてさつじん		0	0	calling card murder (e.g. in murder mystery fiction)
+密室殺人	みっしつさつじん		0	0	locked-room murder (e.g. in murder mystery fiction)
+水仕	みずし		0	0	kitchen work; housework|scullion; servant who works in the kitchen (usu. female)
+蓑曳鶏	みのひきどり		0	0	minohiki chicken (Japanese long-tailed breed)
+川緑;藿香	かわみどり;カワミドリ		0	1	Korean mint (Agastache rugosa); purple giant hyssop
+見ず出;不見出	みずで		0	0	declaring one will participate in the game without first looking at one's dealt hand (when being the dealer)
+ミクロネシア連邦	ミクロネシアれんぽう		0	0	Federated States of Micronesia
+南スーダン共和国	みなみスーダンきょうわこく		0	0	Republic of South Sudan
+ミャンマー連邦共和国	ミャンマーれんぽうきょうわこく		0	0	Republic of the Union of Myanmar
+御言葉;み言葉	みことば		0	0	God's word; word of God
+	ミシシッピ		0	0	Mississippi
+みなし残業;見なし残業	みなしざんぎょう		0	0	expected overtime (stipulated as a specific number of hours)
+身を尽くす	みをつくす	5	0	0	to give one's everything; to do one's best
+未成線	みせいせん		0	0	uncompleted (railway) line
+みかん酒;ミカン酒;蜜柑酒	みかんしゅ=みかん酒,蜜柑酒;ミカンしゅ=ミカン酒		0	0	mandarin-flavored shochu
+蜜漬け;蜜漬;みつ漬け	みつづけ		0	0	soaking in honey; soaking in syrup; nuts, fruit, etc. soaked in honey or syrup
+	ミニコント		0	0	small (comedy) sketch; short skit
+水濡れ;水ぬれ	みずぬれ		0	0	getting wet; wetting; exposure to water
+見取り稽古	みとりけいこ		0	0	learning from observing others
+避諱	ひき		0	0	avoiding using a name (naming taboo in ancient China)
+密勅	みっちょく		0	0	secret order of the Emperor; confidential imperial command
+	ミスコピー		0	0	bad photocopy
+民事調停	みんじちょうてい		0	0	civil conciliation; civil mediation
+見るも	みるも		0	0	patently; clearly at first glance
+脈あり;脈有り	みゃくあり		0	0	having a romantic interest; having a pulse
+	ミニッツ		0	0	minute (unit of time)|instant; moment|(meeting) minutes; record of proceedings
+３つの密;三つの密	みっつのみつ		0	0	three Cs; three conditions that facilitate the transmission of infectious diseases (closed spaces, crowds, and close contact)
+密陀僧	みつだそう		0	0	litharge; lead monoxide
+密陀	みつだ		0	0	litharge; lead oxide
+密陀絵	みつだえ		0	0	mitsuda-e; litharge painting; oil painting with litharge as a desiccant|painting with a glue and pigment mixture, coated with litharge oil for luster
+蜜月時代	みつげつじだい		0	0	honeymoon period (e.g. between two countries)
+見本品	みほんひん		0	0	sample article; sample item; demonstration model
+	ミゼール		0	0	misère (in card games)
+	ミリワット		0	0	milliwatt; mW
+	ミリレム		0	0	millirem; mrem
+	ミリシーベルト		0	0	millisievert; mSv
+見張りを立てる	みはりをたてる	1	0	0	to set a watch; to post guards
+すし酢;寿司酢;鮨酢	すしず		0	0	seasoned vinegar used for preparing sushi rice

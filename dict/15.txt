@@ -1,0 +1,2948 @@
+嚏;嚔	くしゃみ;くさめ;くっさめ;クシャミ		5	1	sneeze|spoken twice in response to someone sneezing as a charm against an early death
+小便をする	しょうべんをする;しょんべんをする	s	0	0	to pee; to piss
+小便を垂れる	しょんべんをたれる	1	0	0	to pee; to piss
+小っぽけ	ちっぽけ		0	1	very small; tiny
+序でに;序に	ついでに		5	1	incidentally; taking the opportunity; while (you) are at it; on the occasion
+	ワイワイ;わいわい		5	0	noisily; clamorously; boisterously|incessantly (complaining, pestering, etc.); going on and on; making a fuss (of something); playing up|loudly (crying); wailing; bawling; howling
+	わくわく;ワクワク		5	0	trembling; getting nervous; excited; thrilled
+	わらわら;ワラワラ		0	0	bustling; shuffling; squirming; creepy crawly
+	ワレメちゃん;われめちゃん		0	0	vulva; slit; cunt; vagina
+	ワッシャー;ウォッシャー;ワッシャ		0	0	washer
+	ウォッチ;ウオッチ;ワッチ		0	0	watch (timepiece)|watch (turn to watch or guard something); watching|watch cap
+	ヴァギナ;ワギナ;バギナ		0	0	vagina
+	バニラ;ヴァニラ;ワニラ		3	0	vanilla
+	ワーカー		3	0	worker
+	ワーカホリック		0	0	workaholic
+	ワーキング		3	0	working
+	ワーキングカップル;ワーキング・カップル		0	0	working couple
+	ワーキンググループ;ワーキング・グループ		0	0	working group
+	ワーキングホリデー;ワーキング・ホリデー		0	0	working holiday
+	ワーキングランチ;ワーキング・ランチ		0	0	working lunch
+	ワーク		3	0	work
+	ワークシェアリング;ワークシェリング		0	0	work-sharing
+	ワークショップ;ワクショップ		3	0	workshop
+	ワークステーション		3	0	workstation
+	ワークソング;ワーク・ソング		0	0	work song
+	ワークブック		0	0	workbook
+	ワークベンチ		0	0	workbench
+	ワークロード		0	0	workload
+ワーク取り付け台	ワークとりつけだい		0	0	(manufacturing) fixtures
+	ワースト		3	0	worst
+	ワード		3	0	word|word|Word; Microsoft Word
+	ワードプロセッサ;ワードプロセッサー;ワード・プロセッサ;ワード・プロセッサー		0	0	word processor
+	ワードローブ		0	0	wardrobe
+	ワーニング;ウォーニング		0	0	warning
+	ワープ		3	0	warp (fictional faster-than-light spacecraft propulsion)
+	ワープロ		5	0	word processor
+ワープロ馬鹿	ワープロばか		0	0	someone whose kanji-writing ability has suffered due to overreliance on the kana-to-kanji conversion systems used to input Japanese text on a computer
+	ワーム		0	0	worm
+	ワールド		3	0	world
+	ワールドエンタープライズ;ワールド・エンタープライズ		0	0	world enterprise; multi-national enterprise
+	ワールドカップ		3	0	World Cup (e.g. soccer)
+	ワールドクラス;ワールド・クラス		0	0	world class
+	ワールドゲームズ;ワールド・ゲームズ		0	0	World Games
+	ワールドシリーズ;ワールド・シリーズ		3	0	World Series (baseball)
+Ｙシャツ	ワイシャツ		5	1	shirt; business shirt; dress shirt
+	ワイズ		3	0	wise
+	ワイド		3	0	wide
+	ワイドショー;ワイド・ショー		3	0	infotainment television program; TV gossip show; (tabloid) talk show; talk show featuring discussion of current news, etc.
+	ワイドバンド		0	0	wide-band
+	ワイナリー		0	0	winery
+	ワイパー;ワイパ		3	0	windshield wipers
+	ワイフ		0	0	wife
+	ワイプ		0	0	wipe (film transition)|picture-in-picture; PiP|wipe; tissue; cloth
+	ワイプアウト;ワイプ・アウト		0	0	wipe out
+	ワイプイン;ワイプ・イン		0	0	wipe in
+	ワイヤ;ワイヤー;ワイア		3	0	wire|wire rope
+	ワイヤード		0	0	wired
+	ワイヤグラス;ワイヤ・グラス		0	0	wire glass
+	ワイヤラッピング		0	0	wire-wrapping
+	ワイヤレス		3	0	wireless|wireless microphone
+	ワイヤレスマイク;ワイヤレス・マイク		0	0	wireless mike
+	ワイルド		3	0	wild
+	ワイルドピッチ;ワイルド・ピッチ		0	0	wild pitch
+	ワイン		5	0	wine
+	ワインカラー;ワイン・カラー		0	0	wine color; wine colour
+	ワインクーラー;ワイン・クーラー		0	0	wine cooler; wine bucket|wine cooler (fruit juice cocktail)
+	ワイングラス;ワイン・グラス		0	0	wine glass
+	ワインドアップ		0	0	windup; wind-up
+	ワインリスト;ワイン・リスト		0	0	wine list
+	ワインレッド;ワイン・レッド		0	0	wine red
+	ワウ		3	0	wow (audio)
+	ワウフラッター;ワウフラッタ;ワウ・フラッター;ワウ・フラッタ		0	0	wow and flutter
+	ワクチン		3	0	vaccine
+	ワゴン		3	0	wagon|tea wagon; teacart; tea trolley|station wagon; estate car
+	ワゴンサービス;ワゴン・サービス		0	0	trolley service; table-side service
+	ワゴンセール;ワゴン・セール		0	0	bargain corner to sell off stock cheaply; cart sale
+華盛頓	ワシントン		3	1	Washington, DC (United States)|Washington (US state)
+	ワスプ		0	0	wasp|White Anglo-Saxon Protestant; WASP
+	ワセリン		0	0	vaseline; petroleum jelly; petrolatum
+	ワックス		3	0	wax (for polishing)
+	ワット		5	0	watt
+	ワッフル		0	0	waffle
+	ワッペン		3	0	badge (sewn on clothing); embroidered badge; emblem|sticker (with illustrated design)
+	ワニス;バニッシュ;バーニッシュ		0	0	varnish
+	ワラビー		3	0	wallaby
+	ワラント;ウォラント;ウォーラント		3	0	warrant
+１	ワン		3	0	one
+	ワンゲル		0	0	mountain trekking; hiking
+	ワンサイド		0	0	one-sided
+	ワンススルー;ワンス・スルー		0	0	once through (system)
+	ワンステップ		0	0	one-step
+	ワンタッチ;ワン・タッチ		3	0	single button press
+	ワンダー;ワンダ		3	0	wonder|wander
+	ワンダーフォーゲル		0	0	mountain trekking; hiking
+	ワンダーランド		0	0	wonderland
+	ワンテンカメラ		0	0	110 camera
+	ワンピース		5	0	dress
+	ワンポイントリリーフ;ワン・ポイント・リリーフ		3	0	relief pitcher brought in to face one batter
+	ワンマン;ワン・マン		3	0	one-man (show, team, etc.)|tyrant; dictatorial person|conductorless bus (i.e. having only a driver); conductorless train
+	ワンマンショー;ワンマンショウ;ワンマン・ショー;ワンマン・ショウ		0	0	one-man show
+	ワンマンバス;ワンマン・バス		0	0	bus without a conductor; one-man bus
+	ワンルームマンション		3	0	studio apartment; studio flat
+	ワンレングス;ワン・レングス		0	0	haircut of uniform length
+	ワンワン;わんわん		0	0	bow-wow; woof; arf; barking|wah-wah; bawling; wailing|clamouring; clamoring; echoing; loudly|dog; doggy; bow-wow
+	ワンワンスタイル;ワンワン・スタイル		0	0	doggy style; doggie style
+悪	わる;ワル		0	0	wicked person; evil person; scoundrel; bad guy|bad thing; mischief
+悪い;惡い;惡るい	わるい	i	6	0	bad; poor; undesirable|poor (quality); inferior; insufficient|evil; sinful|ugly; not beautiful|at fault; to blame; in the wrong
+悪く言う	わるくいう	5	0	0	to speak badly (of); to speak ill (of); to bad-mouth
+悪さ	わるさ		5	0	badness; mean mischief
+悪ガキ;悪餓鬼;悪がき	わるガキ=悪ガキ;わるがき=悪餓鬼,悪がき		0	0	brat
+悪気	わるぎ		5	0	ill will; malice; evil intent
+悪びれる;悪怯れる	わるびれる	1	0	0	to act timid (about doing); to show diffidence; to feel ashamed; to feel guilty
+悪賢い	わるがしこい	i	5	0	cunning; crafty; wily; sly
+悪巧み;悪だくみ	わるだくみ		0	0	wiles; sinister design; trick; conspiracy
+悪者	わるもの		6	0	bad guy; villain; evildoer; scoundrel
+悪乗り;悪のり;悪ノリ	わるのり=悪乗り,悪のり;わるノリ=悪ノリ		0	0	getting carried away; going too far; overdoing
+悪場	わるば		0	0	dangerous spot
+悪推量	わるずいりょう		0	0	distrust; unjust suspicion
+悪酔い;悪酔	わるよい		0	0	drunken sickness; getting sick from drinking|drunken frenzy; becoming violent or disorderly when drunk
+悪騒ぎ	わるさわぎ		0	0	making an excessive fuss; disorderly merrymaking
+悪あがき;悪足掻き;悪足搔き	わるあがき		0	0	useless resistance; vain struggle
+悪達者	わるだっしゃ		0	0	fast slipshod work
+悪遊び	わるあそび		0	0	prank; evil pleasures; gambling
+悪ふざけ;悪巫山戯	わるふざけ		1	0	prank; practical joke; horseplay; mischievous trick
+悪洒落;悪じゃれ;悪戯	わるじゃれ;あくぎ=悪戯;わるざれ=悪戯		0	0	offensive joke
+暗い;昏い;冥い;闇い	くらい	i	6	0	dark; gloomy; murky|depressed; dispirited; down in the dumps; dark (mood)|dark (in colour); dull|ill-boding; dark (e.g. past); suspicious|unlikely (to succeed); hopeless; unpromising
+伊佐木;鶏魚	いさき;いさぎ;イサキ;イサギ		0	1	chicken grunt (species of fish, Parapristipoma trilineatum); threeline grunt
+威張る;意張る	いばる;えばる=威張る	5	6	0	to put on airs; to act big; to throw one's weight about; to be overbearing
+意外	いがい		7	0	unexpected; surprising
+意気;意氣	いき		4	0	spirit; heart; disposition
+意気軒昂;意気軒高;意気軒昻	いきけんこう		1	0	in high spirits; elated
+意気込む;意気ごむ;息込む	いきごむ	5	4	0	to be enthusiastic about; to be eager; to be keen
+意気消沈;意気銷沈	いきしょうちん		1	0	depressed in spirits; dispirited; disheartened; rejection
+意気阻喪;意気沮喪	いきそそう		0	0	depressed in spirits; rejection; disheartened; lacking nerve
+意気地	いくじ;いきじ		6	0	self-respect; self-confidence; guts; backbone
+意気地なし;意気地無し	いくじなし		0	0	coward; sissy; weakling; loser
+意気地のない	いくじのない	i	0	0	spineless; backboneless; timid; cowardly
+意気投合	いきとうごう		1	0	hit it off with (a person); find a kindred spirit in (a person); sympathy; mutual understanding
+意義	いぎ		7	0	meaning; significance
+意見	いけん		7	0	opinion; view; comment
+意見交換	いけんこうかん		0	0	exchange of ideas; exchange of opinions; brainstorming
+意固地;依怙地;依估地	いこじ;えこじ=依怙地,依估地		0	0	obstinate; stubborn; obdurate; headstrong
+意志	いし		6	0	will; volition; intention; intent
+意志の強い	いしのつよい	i	0	0	strong-minded; strong-willed; having great willpower
+意志の疎通;意志の疏通	いしのそつう		0	0	mutual understanding; agreement of wills
+意思決定機関;意志決定機関	いしけっていきかん		0	0	decision-making body
+意志薄弱	いしはくじゃく		0	0	weak-willed; lacking a purpose; lacking will power to be patient, purposeful, or resolute
+意思	いし		5	0	intention; wish; purpose; mind (to do)
+意思決定;意志決定	いしけってい		5	0	decision-making
+意思表示;意志表示	いしひょうじ		5	0	expressing one's feelings; communicating one's intention|declaration of intent
+意識	いしき		7	0	consciousness|becoming aware (of); awareness; sense|mano-vijnana (mental consciousness, cognizer of sensory information)
+意識体	いしきたい		0	0	discarnate entity
+意識不明	いしきふめい		0	0	unconscious; senseless
+意趣	いしゅ		0	0	grudge; malice; spite|intention|disposition; obstinacy|reason|revenge
+意匠	いしょう		1	0	design
+意図	いと		7	0	intention; aim; design
+意図的	いとてき		4	0	intentional; on purpose
+意想外	いそうがい		0	0	unexpected; unsuspected
+意地	いじ		7	0	stubbornness; obstinacy; willpower; pride|disposition; nature|appetite; desire; greed
+意地っ張り	いじっぱり		0	0	obstinate; stubborn|obstinate person; stubborn person
+意地悪	いじわる		6	0	malicious; ill-tempered; unkind
+意中	いちゅう		1	0	one's mind; one's heart; one's intention
+意馬	いば		0	0	uncontrolled
+意馬心猿	いばしんえん		0	0	it is hard to keep one's worldly desires and passions in check
+意表	いひょう		4	0	surprise; something unexpected
+意味	いみ		7	0	meaning; significance; sense
+意味合い;意味あい;意味合	いみあい		4	0	implication; nuance; shade of meaning; connotation
+意味深長;意味慎重;意味深重	いみしんちょう		0	0	with profound (often hidden) meaning; pregnant with significance; meaningful; suggestive
+意味論	いみろん		0	0	semantics; the study of meaning
+意訳	いやく		0	0	free translation; liberal translation
+意力	いりょく		0	0	will; will-power
+雲呑;饂飩	ワンタン		0	1	wonton (Chinese dumpling); won ton; wantan; wanton
+夏	なつ		7	0	summer
+夏衣	なつごろも		0	0	summer clothes
+夏羽織	なつばおり		0	0	summer haori (coat)
+夏越し	なつごし		0	0	keeping over the summer
+夏掛け	なつがけ		0	0	summer-use futon
+夏期学校	かきがっこう		0	0	summer school
+夏期大学	かきだいがく		0	0	university summer school; college summer school
+夏季休暇	かききゅうか		0	0	summer vacation
+夏菊	なつぎく		0	0	early chrysanthemums
+夏休み	なつやすみ		7	0	summer vacation; summer holiday
+夏枯れ	なつがれ		0	0	summer slump
+夏山	なつやま		1	0	summery mountain|mountain that is often climbed in summer
+夏蚕	なつご		0	0	summer silkworms
+夏至	げし		6	0	summer solstice
+夏至線	げしせん		0	0	Tropic of Cancer
+夏至点	げしてん		0	0	summer solstitial point
+夏時間	なつじかん		4	0	daylight saving time; daylight savings time; summer time
+夏時刻	なつじこく		0	0	daylight saving time; daylight savings time; summer time
+夏場	なつば		4	0	summertime
+夏場所	なつばしょ		4	0	summer (May) tournament, held in Tokyo
+夏蝉	なつぜみ		0	0	summer cicadas
+夏前に	なつまえに		0	0	before summer
+夏大根	なつだいこん		0	0	summer daikon
+夏着	なつぎ		0	0	summer clothes
+夏虫	なつむし		0	0	summer insect; summer insects
+夏日	かじつ		0	0	summer day
+夏負け	なつまけ		0	0	suffering from summer heat
+夏服	なつふく		1	0	summer clothing
+夏物	なつもの		1	0	summer goods
+夏帽子	なつぼうし		0	0	summer hat; straw hat
+夏蜜柑;夏みかん	なつみかん;ナツミカン		0	0	Chinese citron (Citrus natsudaidai); bitter summer orange (mandarin)
+夏眠	かみん		0	0	estivation
+夏木立	なつこだち		0	0	grove in summer
+夏野	なつの		0	0	summer fields
+夏炉冬扇	かろとうせん		0	0	summer fires and winter fans; useless things
+我;吾;吾れ;我れ	われ;わ=我,吾;あれ;あ=我,吾;わぬ=我,吾;わろ=我		4	0	I; me|oneself
+我が君	わがきみ		0	0	my lord
+我が身;わが身;我身	わがみ		1	0	myself; oneself
+我が党;我党	わがとう		0	0	my party; our party
+我ながら;我乍ら	われながら		1	0	even if I say so myself; for me (to do such a thing)
+我も我も	われもわれも		0	0	vying with one another
+我が意を得る	わがいをえる	1	0	0	to approve of
+我が事;我がこと	わがこと		0	0	personal affair; one's own affair
+我勝ち;我がち;われ勝ち	われがち		0	0	everybody for himself; everyone for themselves
+我が心;わが心;我心	わがこころ		0	0	my heart
+我人	われひと		0	0	myself and others
+我先に	われさきに		0	0	self first; striving to be first; scrambling for
+我知らず;われ知らず;我しらず	われしらず		0	0	involuntarily; instinctively; without realizing; unconsciously
+我が物;我がもの;我物;わが物	わがもの		0	0	one's own property; possessions
+我が物顔;我物顔	わがものがお		0	0	looking or acting as if one owned the place
+我が方;我方	わがほう		0	0	our side; we
+我褒め	われぼめ		0	0	self-praise
+我が儘;我儘;我がまま;我侭;我が侭	わがまま		5	1	selfish; egoist
+海	うみ;み;わた;わだ		7	0	sea; ocean; waters
+蟹;蠏	かに;カニ		6	1	crab
+かに座;蟹座;蠏座	かにざ		0	0	Cancer (constellation); the Crab
+割り引き券;割引券	わりびきけん		1	0	discount coupon or ticket
+割り引く;割引く	わりびく	5	5	0	to discount
+割り栗	わりぐり		0	0	rubble; broken stone
+割栗石;割り栗石;割ぐり石;割りぐり石	わりぐりいし		0	0	crushed rock; macadam
+割り材;割材	わりざい		0	0	split log; split timber|mixer (for an alcoholic drink)
+割り出す;割出す	わりだす	5	6	0	to calculate; to compute|to deduce; to infer; to conclude
+割り振り;割振り;割りふり	わりふり		1	0	allocation; assignment; allotment
+割り振る;割振る;割ふる	わりふる	5	1	0	to assign; to allot; to divide among; to distribute
+割り切る;割切る	わりきる	5	6	0	to find a clear solution; to come to a clean decision; to give a clear explanation|to divide exactly (without remainder); to divide evenly
+割り切れない;割りきれない	わりきれない	i	0	0	indivisible; unconvincing; incomprehensible; unaccounted for
+割り切れる;割切れる	わりきれる	1	0	0	to be divisible (by); to be divided without residue (remainder)|to be satisfied; to be convinced
+割り前勘定;割前勘定	わりまえかんじょう		0	0	each paying for his own account; sharing the expenses; Dutch treat
+割り増し金	わりましきん		0	0	premium; bonus
+割竹;割り竹	わりだけ;わりたけ		0	0	split bamboo; bamboo slat; bamboo split|noisy bamboo baton used by night watchmen (Edo period)
+割り当てる;割当てる	わりあてる	1	6	0	to assign; to allot; to allocate; to divide among
+割り当て額;割当額	わりあてがく		0	0	allotment; allocation
+割り麦;割麦	わりむぎ		0	0	ground barley; cracked barley
+割り判	わりばん		0	0	seal over the edges of adjacent sheets
+割り普請	わりぶしん		0	0	dividing work among several contractors
+割り返し	わりかえし		0	0	rebate
+割り方;割方;割りかた	わりかた		0	0	comparatively; quite; rather|rate; ratio; percentage; proportion
+割り木;割木	わりき		0	0	split firewood
+割り戻し金	わりもどしきん		0	0	rebate money
+割り戻す;割戻す	わりもどす	5	0	0	to rebate; to give a kickback
+割り楔	わりくさび		0	0	split wedge
+割り鏨	わりたがね		0	0	ripping chisel
+割る	わる	5	6	0	to divide|to cut; to halve; to separate; to split|to break; to crack; to smash|to dilute|to fall below
+割れ	われ		0	0	broken piece|below (a certain level, point, quantity, etc.); dropping below|illegal downloading and distribution of commercial software; warez
+割れる;破れる	われる	1	5	0	to break; to be smashed|to split; to crack; to fissure; to be torn|to be divided (opinion, vote, etc.); to split (e.g. of a party)|to come to light; to become clear; to be identified; to be revealed|to be distorted (of a sound)
+割れ易い	われやすい	i	0	0	brittle; fragile; easily cracked; perishable
+割れ物注意	われものちゅうい		0	0	Fragile; Handle With Care
+割判	わりはん		0	0	tally impression
+喚く;叫く	わめく	5	5	1	to shout; to cry; to scream; to clamour
+患う;煩う	わずらう	5	6	0	to be ill; to suffer from|to worry about; to be concerned about|to have trouble doing ...; to be unable to ...; to fail to ...
+規格	きかく		5	0	standard; norm
+規格化	きかくか		0	0	standardization; standardisation; normalization (e.g. in maths)
+規格原案	きかくげんあん		0	0	draft of a standard; draft standard
+基準化;規準化	きじゅんか		0	0	normalization; normalisation
+規制	きせい		7	0	regulation; (traffic) policing; control; restriction
+規則	きそく		7	0	rule; regulation
+規則を破る	きそくをやぶる	5	0	0	to break the rules; to violate the rules; to infringe the rules
+規則正しい;規則正い	きそくただしい	i	0	0	regular; well-regulated; systematic; orderly
+規則的	きそくてき		1	0	systematic; regular; routine
+規定	きてい		7	0	stipulation; prescription; provision; regulation
+規定値	きていち		0	0	control value; minimal required value
+規程	きてい		4	0	official regulations; inner rules
+規模	きぼ		7	0	scale; scope; plan; structure
+規模の経済	きぼのけいざい		0	0	economies of scale
+規約	きやく		5	0	agreement; rules; code; protocol
+規律;紀律	きりつ		7	0	order; observance; discipline|rules; law; regulations
+技;伎	わざ;ぎ		7	0	technique; art; skill; move
+強膜;鞏膜	きょうまく		0	0	sclera
+業	わざ		0	0	deed; act; work; performance
+業物	わざもの		0	0	sharp sword
+曲げ物;曲物;綰物	まげもの=曲げ物,曲物;わげもの		0	0	circular box|article for pawning
+僅か;纔か	わずか		5	1	(a) little; (a) few; slight; small (amount)|only; just; merely
+琴;箏;筝	こと;そう=箏,筝		7	0	koto (13-stringed Japanese zither)|zheng (Chinese zither); guzheng
+薫製;燻製;熏製;くん製	くんせい		0	0	smoked food; smoking (fish, meat, etc.)|smoked
+鶏	にわとり;とり;かけ;くたかけ;ニワトリ		6	0	chicken (Gallus gallus domesticus); domestic chicken|chicken meat
+鶏舎	けいしゃ		0	0	poultry house
+鶏頭	けいとう;ケイトウ		0	1	silver cock's comb (Celosia argentea, esp. crested cock's comb, Celosia argentea var. cristata)
+鶏肉;鳥肉;とり肉	とりにく;けいにく=鶏肉;ちょうにく=鳥肉		4	0	chicken meat|fowl; poultry; bird meat
+鶏鳴	けいめい		0	0	crowing of a cock; crowing of a rooster|cockcrow; dawn; daybreak
+鶏卵	けいらん		1	0	hen's egg
+隙;透き	すき;げき=隙;ひま=隙;すきけ=隙		6	0	gap; space|break; interlude; interval|chink (in one's armor, armour); chance; opportunity; weak spot|breach (of a relationship between people)
+隙間;すき間;透き間;透間;隙き間	すきま		6	0	crevice; crack; gap; opening|spare moment; interval; break; pause|chink (in one's armor, armour); unpreparedness; carelessness
+圏	けん		0	0	sphere; circle; range; area|category
+圏外	けんがい		1	0	(being) out of range (e.g. mobile network, radar, missiles); (being) out of contention; (being) beyond influence
+圏内	けんない		4	0	(being) within range (radio, commuting, etc.); (being) within the sphere (e.g. of influence)
+吾子	あこ;わこ		0	0	my child
+吾木香;吾亦紅	われもこう		0	0	burnet
+宏遠;弘遠;広遠	こうえん		0	0	vast and far-reaching
+宏壮;広壮	こうそう		0	0	grand; imposing; magnificent
+広い;弘い;廣い;宏い	ひろい	i	7	0	spacious; vast; wide
+広大;宏大;弘大	こうだい		7	0	vast; extensive; immense; huge
+膏薬;脂薬;油薬	こうやく=膏薬;あぶらぐすり		0	0	plaster; patch|ointment; liniment
+昏睡	こんすい		1	0	coma|dead sleep
+昏睡状態;こん睡状態	こんすいじょうたい		0	0	comatose state
+昏倒;こん倒	こんとう		0	0	swoon; faint
+昏迷	こんめい		0	0	stupefaction; stupor; unconsciousness; confusion
+災い;禍;殃	わざわい		6	0	disaster; calamity; misfortune; trouble
+さざ波;細波;漣;小波	さざなみ		0	1	ripple (on water); wavelets|ripple (e.g. of uneasiness); unrest; disturbance
+すり替える;摩り替える;擦り替える;掏り替える;掏替える;摺り替える	すりかえる	1	0	0	to switch (secretly); to substitute; to sidestep (an issue)
+山葵;和佐比	わさび;ワサビ		5	1	wasabi (Wasabia japonica); Japanese horseradish
+子供;子ども;小供	こども		7	0	child
+子馬;小馬;仔馬	こうま		0	0	small horse; pony|foal; colt; filly
+氏	うじ		0	0	family name; lineage; birth|clan
+氏子	うじこ		1	0	shrine parishioner
+氏子札	うじこふだ		0	0	charm for shrine visitors
+氏子帳	うじこちょう		0	0	shrine visitors' register
+氏神	うじがみ		1	0	patron god; tutelar deity; guardian deity; local deity
+氏名	しめい;うじな		7	0	(full) name; identity
+私	わたし		7	0	I; me
+私宛	わたしあて;わたくしあて		0	0	my address
+私儀	わたくしぎ		0	0	as for me; I
+私自身	わたしじしん;わたくしじしん		3	0	myself
+私たち;私達;わたし達;わたくし達	わたしたち=私たち,私達,わたし達;わたくしたち=私たち,私達,わたくし達		6	0	we; us
+私立	しりつ;わたくしりつ		7	0	private (establishment)
+脂;膏;膩	あぶら		6	0	fat; tallow; lard; grease
+式	しき		5	0	equation; formula; expression|ceremony|style
+式次第	しきしだい		1	0	program of a ceremony (programme)
+式辞	しきじ		1	0	ceremonial address
+式場	しきじょう		4	0	ceremonial hall (e.g. wedding, funeral); hall for ceremonies; place of ceremony
+式典	しきてん		5	0	ceremony; rites
+式服	しきふく		0	0	ceremonial dress
+若い	わかい	i	6	0	young; youthful|immature; green|low (number); small
+若さ	わかさ		5	0	youth
+若死に	わかじに		0	0	premature death
+若者	わかもの		7	0	young man; young woman; young people; youth
+若手	わかて		5	0	young person
+若人	わこうど;わかうど;わかびと		1	0	young person
+若造;若蔵;若僧	わかぞう		1	0	youngster; neophyte; greenhorn
+若鳥丼	わかどりどん		0	0	young chicken on rice
+若布;和布;稚海藻;裙蔕菜	わかめ;ワカメ		5	1	wakame (species of edible brown seaweed, Undaria pinnatifida)
+若返る	わかがえる	5	1	0	to be rejuvenated; to feel young again
+若葉;嫩葉	わかば;どんよう=嫩葉		4	0	new leaves; young leaves; fresh verdure
+手かせ;手枷;手桎;手械;手梏;梏	てかせ;てがせ=手枷,手桎,手械,手梏,梏;てかし=手枷,手桎,手械;てがし=手枷,手桎,手械;しゅかい=手械		0	0	handcuffs
+従う;随う;順う;遵う;從う;隨う	したがう	5	6	0	to obey (an order, law, etc.); to abide by (a rule, custom, etc.); to follow; to observe|to follow (a person); to accompany; to go with|to go alongside (e.g. a river); to follow (e.g. a sign)|to serve (as); to engage in (work)
+従える;随える	したがえる	1	5	0	to be accompanied by; to be attended by; to take along (someone)|to conquer; to subjugate; to subdue
+序で;序	ついで		6	1	opportunity; occasion; chance
+序の口;序ノ口	じょのくち		1	0	the beginning (as in "this is only the beginning")|lowest division in sumo
+序曲	じょきょく		1	0	overture; prelude
+序章	じょしょう		1	0	prologue; preface
+序説	じょせつ		1	0	introduction
+序盤	じょばん		5	0	the opening(s) (e.g. in a game of go or chess)
+序文;叙文	じょぶん		1	0	preface; foreword; introduction
+序幕	じょまく		1	0	curtain-raiser; prologue
+序列	じょれつ		4	0	rank; ranking order; hierarchy
+序論	じょろん		0	0	introduction; preface
+勝つ;克つ;贏つ	かつ	5	6	0	to win; to gain victory
+小さい	ちいさい	i	6	0	small; little; tiny|slight; below average (in degree, amount, etc.); minor; small|low (e.g. sound); soft (e.g. voice)|unimportant; petty; insignificant; trifling|young; juvenile
+小さっぱりした	こさっぱりした		0	0	neat; tidy; trim
+小じんまり;小ぢんまり	こじんまり=小じんまり;こぢんまり=小ぢんまり		0	1	snugly; neatly; compactly; cosily
+小っちゃい	ちっちゃい	i	0	1	tiny; little; wee
+小委員会	しょういいんかい		0	0	subcommittee
+小雨	こさめ;しょうう;こあめ		6	0	light rain; drizzle
+小液胞	しょうえきほう		0	0	vesicle
+小屋	こや;しょうおく		7	0	hut; cabin; shed; (animal) pen|small theatre (theater); temporary playhouse; circus tent; booth|one's own house
+小火器	しょうかき		0	0	small arms
+小学	しょうがく		5	0	elementary school; primary school; grade school|school for children over eight years old in ancient China|traditional Chinese philology
+小学校	しょうがっこう		7	0	primary school; elementary school; grade school
+小学生	しょうがくせい		7	0	elementary school student; primary school student; grade school student
+小間物	こまもの		0	0	sundries
+小気味	こきみ;こきび		1	0	sentiment; feeling
+小気味良い;小気味よい;小気味いい;小気味好い	こきみよい=小気味良い,小気味よい,小気味好い;こきみいい=小気味良い,小気味いい	i	1	0	delightful; satisfying; gratifying; brisk
+小規模	しょうきぼ		5	0	small scale
+小規模ビジネス	しょうきぼビジネス		0	0	small business
+小競り合い;小競合い;小ぜり合い	こぜりあい		1	0	skirmish; brush (with the enemy); small fight with a military enemy|squabble; quarrel; brief argument; exchange of words
+小金	こがね		1	0	small sum of money
+小熊のプーさん	こぐまのプーさん		0	0	Winnie the Pooh
+小型化	こがたか		0	0	miniaturization; miniaturisation; downsizing
+小型自動車	こがたじどうしゃ		0	0	compact car
+小型新聞	こがたしんぶん		0	0	tabloid
+小計	しょうけい		0	0	subtotal
+小結;小結び	こむすび		4	0	wrestler of the fourth highest rank
+小遣い;小遣	こづかい;こずかい		6	0	pocket money; spending money; pin money; allowance
+小遣い銭;小遣銭	こづかいせん;こづかいぜに		0	0	pocket money; spending money; pin money; allowance
+小言;叱言	こごと		1	0	scolding; telling-off; rebuke; lecture|complaint; grumbling; fault-finding
+小虎	ことら		0	0	small tiger|light drinker; occasional drinker
+小口現金	こぐちげんきん		0	0	petty cash
+小康	しょうこう		4	0	lull; breathing spell; respite|remission (of an illness); becoming stable
+小高い	こだかい	i	1	0	slightly elevated
+小国	しょうこく		5	0	small country
+小細工	こざいく		1	0	intricate workmanship; delicate handiwork|cheap trick; petty trick; obvious stratagem
+小作農	こさくのう		0	0	tenant farming
+小さじ;小匙	こさじ		4	0	teaspoon
+小皿	こざら		1	0	small dish
+小山	こやま		5	0	hill; knoll
+小指;子指	こゆび		6	0	little finger; pinky|little toe
+小枝	こえだ		1	0	twig; spray
+小児	しょうに;しょうじ		5	0	young child; infant
+小児科	しょうにか		6	0	pediatrics
+小児科医	しょうにかい		0	0	paediatrician; pediatrician
+小児麻痺	しょうにまひ		0	0	poliomyelitis; polio; infantile paralysis
+小耳	こみみ		0	0	overhear; happened to hear that
+小耳に挟む;小耳にはさむ	こみみにはさむ	5	0	0	to happen to hear; to overhear
+小舟;小船	こぶね;おぶね=小舟		1	0	small boat
+小銃	しょうじゅう		5	0	rifle; small arms
+小春	こはる		1	0	10th month of the lunisolar calendar (traditional first month of winter, approx. November); late autumn; late fall
+小春日和;小春びより	こはるびより		0	0	Indian summer (around November); mild late autumn weather; mild late fall weather
+小楯	こだて		0	0	small shield; screen
+小松菜	こまつな;コマツナ		0	0	Japanese mustard spinach (Brassica rapa var. perviridis)
+小食;少食	しょうしょく		1	0	light eating; spare diet; not eating much
+小心	しょうしん		1	0	timidity; cowardice|prudence; pedantry
+小心翼々;小心翼翼	しょうしんよくよく		0	0	very timid; very nervous; faint-hearted
+小振り;小ぶり	こぶり		0	0	smallish; on the small side; somewhat small; undersized|short swing of a bat, racquet, etc.
+小人	しょうにん;こびと;しょうじん;こども		6	0	child; small person|dwarf; midget|narrow-minded person; mean person
+小水	しょうすい		0	0	urine; urination; small quantity of water
+小数	しょうすう		5	0	fraction (part of); decimal fraction
+小数点;少数点	しょうすうてん		6	0	decimal point; radix point
+小生	しょうせい		1	0	I; me; my humble self
+小石;礫	こいし		1	0	pebble
+小切手	こぎって		7	0	cheque; check
+小節	しょうせつ		0	0	bar; measure|short pause (in writing)|petty principles; minor details
+小説	しょうせつ		7	0	novel; (short) story
+小説家	しょうせつか		4	0	novelist; fiction writer
+小雪	こゆき		1	0	light snow
+小川	おがわ		7	0	stream; brook; creek
+小銭	こぜに		1	0	small change; coins|small sum of money
+小僧	こぞう		4	0	youngster; boy; kid; brat|young Buddhist monk; young bonze|young shop-boy; errand boy; apprentice
+小憎らしい	こにくらしい	i	0	0	provoking; rather annoying|(speaking ironically) darling
+小隊	しょうたい		1	0	platoon
+小滝	おたき		0	0	cascade
+小町	こまち		1	0	belle; (town) beauty
+小鳥	ことり		6	0	small bird; little bird
+小刀	こがたな;しょうとう		1	0	(small) knife|short sword; small sword
+小島	こじま;しょうとう;おじま		5	0	small island; islet
+小豆	あずき;しょうず;アズキ		6	0	adzuki bean (Vigna angularis)
+小道具	こどうぐ		4	0	small tool; gadget|(stage) properties; prop|prop master
+小突く	こづく	5	0	0	to poke; to push
+小脳	しょうのう		1	0	cerebellum
+小麦	こむぎ		7	0	wheat
+小麦色	こむぎいろ		0	0	light brown; golden brown; tan
+小麦粉	こむぎこ		6	0	wheat flour
+小鉢	こばち		1	0	small bowl
+小判	こばん		1	0	koban; small oval gold coin used in the Edo period|oval; elliptical; oblong|small size (of paper)
+小判型;小判形	こばんがた		0	0	oval; elliptical; oblong
+小鼻	こばな		0	0	nostrils; wings of the nose
+小鰭;小肌	こはだ;コハダ		0	1	mid-sized konoshiro gizzard shad (i.e. about 15 cm in size)
+小品	しょうひん		4	0	short piece (of music, writing); small work (painting, sculpture, etc.); literary sketch; essay|small article; small item
+小瓶	こびん		0	0	small bottle
+小物	こもの		4	0	accessories; small articles|minor character; small fry; weak one
+小物入れ	こものいれ		0	0	accessory case
+小文字	こもじ		6	0	lowercase letter|small letter
+小柄;小がら	こがら		5	0	small build; small stature; petite|small pattern
+小変	しょうへん		0	0	slight change
+小片	しょうへん		0	0	small piece; fragment; bit
+小便小僧	しょうべんこぞう		0	0	Manneken Pis (cupid-like statue urinating into a fountain); Petit Julien
+小面	しょうめん		0	0	facet
+小話;小咄;小噺	こばなし;しょうわ=小話		1	0	anecdote|brief (comic) story
+小脇;小わき	こわき		0	0	under one's arm; (in) the armpit
+小惑星	しょうわくせい		4	0	asteroid
+小癪	こしゃく		0	1	impudent; cheeky
+少額;小額	しょうがく		4	0	small sum (e.g. of money); small denomination
+少閑;小閑;少関	しょうかん		0	0	short interval of leisure; short break or breather; lull
+小食家;少食家	しょうしょくか		0	0	light eater
+少敵;小敵	しょうてき		0	0	weak opponent; weak enemy
+笑い;咲い;嗤い;笑	わらい		7	0	laugh; laughter|smile|sneer|sex aids (e.g. dildos, pornographic books, erotic woodblock prints, etc.)
+笑い事;笑いごと	わらいごと		0	0	laughing matter
+笑い上戸	わらいじょうご		0	0	merry drinker|one who laughs easily
+笑い声	わらいごえ		6	0	(sound of) laughter; laughing voice
+笑い種;笑い草;笑いぐさ	わらいぐさ		0	0	laughingstock
+笑い茸;笑い蕈;笑茸	わらいたけ;わらいだけ;ワライタケ;ワライダケ		0	1	Panaeolus papilionaceus (species of poisonous mushroom)
+笑いこける;笑い転ける;笑い倒ける	わらいこける	1	0	0	to roll about with laughter; to laugh heartily
+笑い話	わらいばなし		1	0	funny story; funny anecdote
+笑う;咲う;嗤う	わらう	5	6	0	to laugh|to smile|to sneer; to ridicule|to be dumbfounded; to be flabbergasted
+随意	ずいい;ずい		1	0	voluntary; optional; free; elective
+随一	ずいいち;ずいいつ		4	0	best; greatest; first
+随行	ずいこう		1	0	attendant; follower
+随行員	ずいこういん		0	0	attendant
+随時	ずいじ		4	0	whenever necessary; as needed; as required; as occasion demands|at any time; at all times
+随所;随処	ずいしょ		4	0	everywhere; at every turn
+随想	ずいそう		1	0	random thoughts; occasional thoughts; desultory thoughts
+随筆;隨筆	ずいひつ		6	0	essays; miscellaneous writings; literary jottings
+随分;ずい分;隨分	ずいぶん		6	1	very; extremely; surprisingly; considerably|terrible; horrid; contemptible; reprehensible|remarkable; extraordinary
+戦慄く;戦く	わななく	5	0	1	to tremble; to shiver; to shake
+疎外;疏外	そがい		6	0	estrangement; neglect; alienation|casting out; ostracism; giving the cold shoulder
+疎通;疏通	そつう		4	0	(mutual) understanding; communication|passing without obstruction
+すっぱ抜き;素っ破抜き;素破抜き;透っ破抜き;透破抜き	すっぱぬき		0	0	exposure; disclosure; exposé; revelation
+草鞋	わらじ		0	0	straw sandals
+草鞋虫	わらじむし		0	0	wood louse; wood lice; slater
+態と	わざと		5	1	on purpose; deliberately; intentionally
+稚鰤	わらさ;ワラサ		0	1	middle-sized Japanese amberjack (species of yellowtail, Seriola quinqueradiata)
+腸	ちょう;はらわた;わた		6	0	guts; bowels; intestines
+鳥;鶏;禽	とり;トリ		7	0	bird|bird meat (esp. chicken meat); fowl; poultry
+鳥肌;鶏肌	とりはだ		1	0	gooseflesh; goose pimples; goose bumps
+通す;徹す;透す	とおす	5	6	0	to stick through; to force through|to spread throughout; to thoroughly diffuse|to make a path between two points|to proceed in a logical manner|to let pass; to allow through
+通る;徹る;透る	とおる	5	6	0	to go by; to go past; to go along; to travel along|to run (between; of a rail service, bus route, etc.); to operate (between); to connect|to go indoors; to go into a room; to be admitted; to be shown in|to penetrate; to pierce; to skewer; to go through|to permeate; to soak into; to spread throughout
+轍	わだち;てつ		1	0	rut; wheel track; furrow
+纏いつく;纏い付く;まとい付く	まといつく	5	0	1	to entwine; to follow about
+纏う	まとう	5	0	1	to put on; to wear; to be clad in
+纏まり	まとまり		0	1	unity; coherence; consistency; coordination|settlement; conclusion; completion
+纏め	まとめ		5	1	settlement; conclusion; summary
+纏める	まとめる	1	5	1	to collect; to put (it all) together; to integrate; to consolidate|to summarize; to aggregate|to bring to a conclusion; to finalize; to settle; to put in order|to establish; to decide
+纏わる;纏る	まつわる	5	0	0	to coil around; to follow about|to be related to; to concern; to be associated with
+渡し守;渡し守り;渡守	わたしもり		0	0	ferryman
+渡し船;渡し舟	わたしぶね		1	0	ferry; ferryboat
+渡す	わたす	5	7	0	to ferry across (e.g. a river); to carry across; to traverse|to lay across; to build across|to hand over; to hand in; to pass; to give
+渡り	わたり;ワタリ		4	0	crossing; passage; transit|importing; import|wandering; wanderer|migration|contact; relations; negotiations
+渡り合う	わたりあう	5	1	0	to fight; to compete; to contest; to contend (with)|to argue; to dispute heatedly
+渡り者	わたりもの		0	0	wanderer
+渡り鳥	わたりどり		4	0	migratory bird; bird of passage
+渡り歩く	わたりあるく	5	0	0	to wander from place to place; to change jobs
+渡り廊下	わたりろうか		1	0	passage
+渡る;亘る;渉る;亙る;弥る	わたる	5	6	0	to cross over; to go across|to extend; to cover; to range; to span
+踏まえる	ふまえる	1	5	0	to be based on; to take into account; to build upon; to have origin in|to have one's feet firmly planted on; to plant oneself on
+踏み外す	ふみはずす	5	0	0	to miss one's footing|to be off the right track; to be on the wrong path
+踏み固める	ふみかためる	1	0	0	to tread down so as to harden (soil, snow, etc.)
+踏み荒らす;踏荒らす;踏み荒す	ふみあらす	5	0	0	to trample down; to devastate
+踏み込む	ふみこむ	5	1	0	to step into (e.g. someone else's territory); to break into; to raid|to come to grips with; to get to the core of
+踏みとどまる;踏み止まる;踏み留まる	ふみとどまる	5	0	0	to stay on; to remain; to hold out; to hold one's ground|to stop (doing); to give up
+踏み出す;踏みだす;踏出す	ふみだす	5	1	0	to step forward; to step forth; to advance|to start; to embark on; to set forth on; to take steps toward
+踏み消す	ふみけす	5	0	0	to stamp out (a fire)
+踏み切る;踏切る	ふみきる	5	6	0	to take off; to jump; to leap|to take the plunge; to decide; to embark on; to venture into|to step out of the ring
+踏みしめる;踏み締める	ふみしめる	1	0	0	to step firmly; to harden by treading
+踏み倒す;踏倒す	ふみたおす	5	0	0	to trample down; to crush underfoot; to kick down|to avoid paying (e.g. a debt); to jump (a bill); to bilk; to shirk
+踏み入れる;踏みいれる	ふみいれる	1	1	0	to walk in on; to tread upon
+踏み破る	ふみやぶる	5	0	0	to break by stepping on; to trample; to stomp on; to stamp through|to walk across; to travel on foot
+踏み抜く	ふみぬく	5	0	0	to tread (a nail) into the sole of one's foot; to tread through (the floor)
+踏み分ける	ふみわける	1	0	0	to push through (a crowd, vegetation, etc.)
+踏みにじる;踏み躙る	ふみにじる	5	0	0	to trample underfoot; to tread on; to crush with a foot
+踏む;履む;践む	ふむ	5	6	0	to step on; to tread on; to trample on|to set foot on (e.g. foreign soil); to stand on; to visit|to experience; to undergo|to follow (rules, principles, etc.); to go through (e.g. formalities); to complete|to estimate; to guess; to judge; to value
+踏ん張る;踏んばる	ふんばる	5	6	0	to brace one's legs; to straddle; to stand firm; to plant oneself (somewhere)
+ふんぞり返る;踏ん反り返る;ふん反り返る	ふんぞりかえる	5	0	0	to lie on one's back with legs outstretched; to recline|to get cocky; to be arrogant
+踏査	とうさ		0	0	survey; exploration; field investigation
+透かし	すかし		1	0	watermark (in a stamp, banknote, etc.)|openwork (engraving, carving, etc.)
+透かす	すかす	5	0	0	to look through|to hold up to the light|to make an opening; to leave space; to space (lines); to prune (trees)|to fart without making a sound
+透き通る;透きとおる;透き徹る	すきとおる	5	6	0	to be transparent; to be see-through; to be clear|to be clear (voice, sound)
+透く	すく	5	0	0	to be transparent; to leave a gap
+透ける	すける	1	0	0	to be transparent; to show through
+透過	とうか		1	0	penetration; permeation; transmission
+透過性	とうかせい		0	0	transparency; permeability
+透視	とうし		1	0	seeing through|fluoroscopy; roentgenoscopy|clairvoyance; seeing through (objects); second sight
+透視図法	とうしずほう		0	0	perspective drawing; (use of) perspective
+透徹	とうてつ		1	0	penetration; absolutely clear; not dirty; clearness
+透明	とうめい		7	0	transparent; clear
+透明性	とうめいせい		0	0	transparency
+童	わらべ;わらんべ;わらわ;わっぱ		1	0	child
+わらべ歌;わらべ唄;童歌;童唄	わらべうた		0	1	children's song; nursery song
+煩わしい	わずらわしい	i	6	0	troublesome; annoying; complicated
+煩わす	わずらわす	5	0	0	to trouble; to bother; to annoy; to give trouble
+伏する	ふくする	s	0	0	to crouch; to stoop; to bend down; to prostrate oneself|to yield; to submit; to surrender|to hide; to conceal oneself
+伏して	ふして		0	0	bowing down; humbly; respectfully
+伏し倒れる	ふしたおれる	1	0	0	to fall down
+伏し拝む	ふしおがむ	5	0	0	to kneel and worship
+伏せる	ふせる	15	5	0	to turn over (face down); to lay face down; to lay upside down|to point downwards (eyes, head, etc.); to cast down (eyes)|to lie (one's body) face down; to lie flat (on the ground)|to conceal; to hide; to keep secret; to place in hiding (e.g. troops for an ambush)|to lie down; to retire; to go to bed (with an illness)
+伏せ籠	ふせかご		0	0	coop; hen coop
+伏在	ふくざい		0	0	lying concealed; being hidden
+伏射	ふくしゃ		0	0	shooting lying prone
+伏射濠	ふくしゃごう		0	0	sheltered trench
+伏水	ふくすい		0	0	water gone underground (to emerge as a spring)
+伏線	ふくせん		4	0	foreshadowing|preparation; precautionary measures
+伏奏	ふくそう		0	0	report to the throne
+伏兵	ふくへい		4	0	ambush; troops in ambush|unexpected opposition; unexpected obstacle
+伏魔殿	ふくまでん		0	0	abode of demons; hotbed (of graft); pandemonium
+福	ふく		5	0	good fortune; happiness; blessing; good luck
+福井県	ふくいけん		0	0	Fukui prefecture (Hokuriku area)
+福岡県	ふくおかけん		0	0	Fukuoka prefecture (Kyushu)
+福音	ふくいん		1	0	good news|gospel (teachings or revelations of Jesus Christ)
+福祉	ふくし;ふくち		7	0	welfare; well-being; social welfare; social security
+福祉機器	ふくしきき		0	0	assistive products (e.g. wheel chairs, hearing aids, etc.)
+福祉国家	ふくしこっか		0	0	welfare state
+福島県	ふくしまけん		0	0	Fukushima prefecture (Tōhoku area)
+福利	ふくり		1	0	welfare
+福笑い	ふくわらい		0	0	game like "pin the tail on the donkey"
+沸かす;鎔かす	わかす	5	6	0	to boil; to heat|to excite
+湧き出す;わき出す;沸き出す;涌き出す	わきだす	5	0	0	to gush out
+湧き上がる;沸き上がる;わき上がる;湧きあがる;沸きあがる;湧き上る;沸き上る;涌き上る;沸上がる	わきあがる	5	0	0	to boil up; to come to the boil; to seethe|to arise; to break out|to get excited; to be in uproar
+沸き返る;沸きかえる	わきかえる	5	1	0	to boil up; to seethe|to get excited; to be in an uproar
+沸き立つ	わきたつ	5	0	0	to boil strongly|to be excited
+分かず	わかず		0	0	without differentiation
+分かち与える;分ち与える;分かちあたえる	わかちあたえる	1	0	0	to apportion; to share; to divide and give out
+分かち合う;分かちあう;分ち合う;わかち合う;分ちあう	わかちあう	5	0	0	to share
+分かち取る	わかちとる	5	0	0	to divide the spoils; to receive a share
+分かち書き;わかち書き	わかちがき		0	0	separating words in Japanese with spaces (e.g. in kana-only books for children)
+分かつ;分つ;別つ	わかつ	5	4	0	to divide; to separate|to share; to distribute|to distinguish
+分からず屋;わからず屋;分らず屋;没分暁漢	わからずや;ぼつぶんぎょうかん=没分暁漢		6	0	obstinate person; blockhead
+分かり;解り;判り;分り	わかり		5	0	understanding; comprehension
+分かりきった;分かり切った	わかりきった		0	0	obvious; undeniable
+分かり良い	わかりよい	i	0	0	easy to understand
+分かれ出る	わかれでる	1	0	0	to branch out; to diverge; to radiate
+分かれ目;分れ目;別れ目	わかれめ		4	0	fork; junction; parting of the ways|turning point
+分け;別け	わけ		5	0	sharing; division|draw; tie
+分ける;別ける	わける	1	7	0	to divide (into); to split (into); to part; to separate|to share; to distribute; to deal out; to dish out|to distinguish; to discriminate; to differentiate (between)|to break up (a fight); to mediate|to call a draw; to tie
+分け合う	わけあう	5	1	0	to share
+分け取り	わけどり		0	0	sharing; division
+分け取る	わけとる	5	0	0	to apportion; to share
+分け入る	わけいる	5	1	0	to force one's way; to push through
+分け売り	わけうり		0	0	selling separately
+分け目	わけめ		0	0	dividing line; parting (of the hair); partition; crisis
+分け与える	わけあたえる	1	0	0	to distribute; to hand out
+分け離す	わけはなす	5	0	0	to separate from; to detach
+分け良い;分けよい	わけよい	i	0	0	easy to divide
+粉米;小米	こごめ		0	0	crushed rice; tiny pieces of rice
+分け隔て;わけ隔て;別け隔て	わけへだて		0	0	distinction; favoritism; favouritism; discrimination
+別て;別けて;分けて	わけて		0	0	above all; especially; particularly; all the more
+別れ	わかれ		7	0	parting; separation; farewell
+別れ別れ	わかれわかれ		0	0	separate
+別れ路	わかれじ		0	0	parting of the ways; the way to hades; one's way after the parting
+弁える;辨える	わきまえる	1	5	1	to discern (e.g. right from wrong); to discriminate; to distinguish|to know (manners, one's place, etc.); to understand; to bear in mind
+暮れる;眩れる;暗れる;昏れる	くれる	1	7	0	to get dark; to grow dark|to end (of a day, year, season, etc.); to come to an end; to close|to be sunk in (e.g. despair); to be lost in (e.g. thought); to be overcome with
+脇見;わき見;傍視	わきみ;ぼうし=傍視		5	0	looking from the side|looking aside
+忘れっぽい	わすれっぽい	i	0	0	forgetful
+忘れる	わすれる	1	5	0	to forget; to leave carelessly; to be forgetful of; to forget about
+忘れ形見	わすれがたみ		0	0	memento (from a dead person); souvenir; keepsake|orphan; posthumous child
+忘れ物;忘れもの	わすれもの		6	0	lost article; something forgotten
+綿;棉;草綿	わた;ワタ		6	1	cotton plant (Gossypium spp.)|batting; wadding; padding
+綿飴;綿あめ	わたあめ		0	0	cotton candy; fairy floss
+訳	わけ		6	1	conclusion from reasoning, judgement or calculation based on something read or heard; reason; cause; meaning
+訳が分からない;訳がわからない;わけが分からない;訳が分らない	わけがわからない	i	0	0	incomprehensible; nonsensical; puzzling; mysterious|I don't get it; I'm confused; I'm lost
+脂汗;膏汗;油汗	あぶらあせ		0	0	cold sweat; greasy sweat
+吏員	りいん		0	0	official
+吏臭	りしゅう		0	0	officialism; red tape
+吏人	りじん		0	0	officials
+吏党	りとう		0	0	party of officials
+吏道	りどう		0	0	official ethics
+吏務	りむ		0	0	the work of officials
+理由	りゆう;わけ		7	0	reason; pretext; motive
+輪;環	わ		7	0	ring; circle; loop|hoop|wheel|circle (e.g. of friends)
+輪ゴム	わゴム		6	0	rubber band; elastic band
+輪切り	わぎり		4	0	cutting in round slices; round slice|dividing into groups (e.g. by ability)
+輪投げ	わなげ		0	0	quoits; ring toss
+輪留め;輪止め	わどめ		0	0	wheel stops; wedges; blocks; parking curb|linchpin
+漏る;洩る	もる	5	5	0	to leak; to run out
+漏れ;洩れ;泄れ	もれ		0	0	leakage|omission; oversight|I; me
+漏れ聞く	もれきく	5	0	0	to overhear
+漏洩;漏えい;漏泄	ろうえい;ろうせつ=漏洩,漏泄		3	0	leak (of secrets, information, etc.); disclosure; divulging|leak (of gas, liquid, etc.); leakage; escape (of gas); coming through (of light)
+漏出	ろうしゅつ		1	0	leaking out; leak
+漏水	ろうすい		0	0	water leakage; water leak
+漏電	ろうでん		0	0	short circuit; leakage (of electricity); electrical fault
+漏斗	じょうご;ろうと;ロート		0	0	funnel
+漏話	ろうわ		0	0	cross talk
+倭寇;和寇;倭冦;和冦	わこう		0	0	wokou; wakou; Japanese pirates of the Middle Ages
+和;倭	わ		5	0	sum|harmony; peace|Japan; Japanese-style
+和英	わえい		6	0	Japanese-English|Japanese-English dictionary
+和英辞典	わえいじてん		0	0	Japanese-English dictionary
+和音	わおん		1	0	chord|"on" reading of a kanji
+和歌;倭歌	わか		6	0	waka; classic Japanese poem, esp. a tanka, often 31 morae
+和歌山県	わかやまけん		0	0	Wakayama prefecture (Kinki area)
+和菓子	わがし		4	0	wagashi; traditional Japanese confectionery
+和解	わかい;わげ		7	0	reconciliation; amicable settlement; accommodation; compromise|court-mediated settlement
+和楽	わがく		0	0	Japanese music
+和気あいあい;和気藹々;和気藹藹;和気靄々;和気靄靄	わきあいあい		0	0	harmonious; peaceful; congenial; friendly
+和牛	わぎゅう		4	0	Wagyu beef; Japanese beef
+和金	わきん		0	0	Japanese wakin goldfish variety
+和語;倭語	わご		5	0	Japanese language|native Japanese words (as opposed to Chinese-derived words and other foreign loanwords)
+和魂洋才	わこんようさい		0	0	Japanese spirit with Western learning
+和紙	わし;わがみ		5	0	washi; Japanese paper
+和室	わしつ		6	0	Japanese-style room
+和尚;和上	おしょう=和尚;かしょう;わじょう		1	0	preceptor or high priest (esp. in Zen or Pure Land Buddhism)|preceptor or high priest (in Tendai or Kegon Buddhism)|preceptor or high priest (in Shingon, Hosso, Ritsu or Shin Buddhism)|second highest priestly rank in Buddhism|monk (esp. the head monk of a temple)
+和食	わしょく		6	0	Japanese food; Japanese-style meal; Japanese cuisine
+和製	わせい		1	0	Japanese-made
+和装	わそう		1	0	Japanese clothing; being dressed in a kimono|Japanese-style bookbinding
+和綴じ;和とじ	わとじ		0	0	Japanese-style bookbinding
+和独	わどく		0	0	Japanese-German (e.g. dictionary)
+和風	わふう		6	0	Japanese style|light wind; moderate breeze
+和服	わふく		6	0	Japanese clothes
+和文	わぶん		1	0	Japanese text; sentence in Japanese
+和平	わへい		7	0	peace
+和平プロセス	わへいプロセス		0	0	peace process
+和平協定	わへいきょうてい		0	0	peace agreement; peace accord
+和平交渉	わへいこうしょう		0	0	peace talks; peace negotiations
+和睦	わぼく		0	0	reconciliation; peace; rapprochement
+和本	わほん		0	0	book bound in Japanese style
+和訳	わやく		1	0	Japanese translation
+和洋	わよう		1	0	Japan and Europe
+和洋折衷	わようせっちゅう		1	0	blending of Japanese and Western styles
+話者	わしゃ		0	0	speaker; narrator|speaker (of a language)
+話術	わじゅつ		1	0	art of conversation
+話題	わだい		7	0	topic; subject
+話法	わほう		0	0	narration
+歪曲;わい曲	わいきょく		0	0	distortion; falsification; perversion
+歪度	わいど		0	0	skewness
+歪力	わいりょく		0	0	stress; tension
+賄賂	わいろ;ワイロ		6	0	bribe; sweetener; douceur
+脇;腋;掖	わき		6	0	armpit; under one's arm; side; flank|beside; close to; near; by|aside; to the side; away; out of the way|off-track; off-topic|deuteragonist; supporting role
+脇差;脇指;脇差し	わきざし		0	0	wakizashi; short sword worn by samurai
+脇腹;わき腹	わきばら		0	0	side (of the torso); flank|illegitimate child; child born by someone other than one's wife
+脇役;傍役;わき役	わきやく		6	0	supporting role (actor); minor role
+惑星	わくせい		4	0	planet
+枠;框	わく		7	0	frame; framework|border; box|limit; restriction; quota|category; bracket; class|time slot (in a broadcasting schedule)
+枠内	わくない		5	0	within the limits (framework, boundaries, price, etc.)
+鷲	わし;ワシ		4	1	eagle (Accipitridae family)
+鰐	わに;ワニ		0	1	crocodile; alligator
+鰐口	わにぐち		0	0	wide mouth|alligator|temple gong
+鰐鮫	わにざめ		0	0	ferocious shark
+詫び	わび		5	0	apology; excuse
+詫状;詫び状	わびじょう		0	0	letter of apology
+藁	わら;ワラ		5	1	straw
+わら靴;藁沓;藁靴;藁履;藁ぐつ;わら沓	わらぐつ		0	0	straw boots
+藁紙;わら紙	わらがみ		0	0	straw paper; rice paper
+わら半紙;藁半紙;ワラ半紙	わらばんし=わら半紙,藁半紙;ワラばんし=ワラ半紙		0	0	straw paper
+藁葺き;藁葺;藁ぶき	わらぶき		0	0	straw-thatching; straw-thatched roof
+藁苞	わらづと		0	0	straw wrapper
+蕨	わらび		1	0	bracken
+椀	わん		6	0	bowl (wooden)|counter for bowls of food or drink
+湾	わん		7	0	bay; gulf; inlet
+湾岸	わんがん		5	0	gulf coast; bay coast
+湾曲;彎曲;弯曲;わん曲	わんきょく		1	0	curve; bend; crook
+湾入;彎入	わんにゅう		0	0	embayment; gulf; indentation
+碗	わん		0	0	bowl (ceramic, porcelain)|counter for bowls of food or drink
+腕章	わんしょう		1	0	armband; arm band; brassard
+腕白	わんぱく		5	1	naughty; mischievous; unruly
+腕力	わんりょく		6	0	physical strength; brute strength; arm strength
+侘びる;佗びる	わびる	1	0	0	to be worried; to be grieved; to pine for
+佗歌	わびうた		0	0	sad song; singing in a lonesome tone
+佗寝;佗び寝	わびね		0	0	lonesome sleep; sleeping alone
+佗人	わびびと		0	0	lonesome person; unwanted person; poverty-stricken person
+佗声	わびごえ		0	0	sad voice
+彎月	わんげつ		0	0	crescent
+彎月状	わんげつじょう		0	0	crescent shape
+掏る	する;スる	5	0	1	to pickpocket; to steal
+掏摸;掏児	すり;スリ		5	1	pickpocket
+燻蒸;熏蒸;薫蒸;くん蒸	くんじょう		1	0	fumigation; smoking (out)
+猥シャツ	わいシャツ		0	0	obscene shirt (pun)
+猥雑	わいざつ		0	0	vulgar; indecent; crude; sordid|jumbled (of a place); disorderly; chaotic; messy
+猥談;わい談	わいだん		0	0	indecent talk; dirty story
+猥本	わいほん		0	0	pornography; obscene book
+猥褻	わいせつ;ワイセツ		0	1	obscene; indecent; dirty; improper
+矮躯	わいく		0	0	small stature
+矮小;わい小	わいしょう		1	0	diminutive; dwarfish; pygmy; stunted|narrow (e.g. thinking); small
+罠;羂	わな		6	0	snare; trap (for catching wild game, etc.)|trap (i.e. ruse, subterfuge, etc.)
+輪奈	わな		0	0	loop (of thread, string, etc.)
+腋臭;狐臭;胡臭	わきが;えきしゅう=腋臭;わきくさ=腋臭;わきくそ=腋臭;ワキガ		0	1	body odor (odour); abnormal underarm odor
+腋毛;脇毛	わきげ		0	0	underarm hair; armpit hair
+蟠りなく	わだかまりなく		0	1	with no ill feeling
+贏余	えいよ		0	0	remainder
+麒麟;騏驎	きりん;キリン		5	1	giraffe (Giraffa camelopardalis)|qilin (Chinese unicorn)|Kirin (brand of beer)
+悪口;惡口	わるぐち;わるくち;あっこう		6	0	slander; bad-mouthing; abuse; insult
+悪癖	あくへき;わるぐせ		0	0	bad habit; vice
+閏月;うるう月	うるうづき;じゅんげつ=閏月		0	0	intercalary month (lunar calendar); leap month
+夏時	かじ;なつどき		0	0	summertime
+夏草	なつくさ;なつぐさ		1	0	summer grass
+海神;綿津見	かいじん;かいしん=海神;わたつみ;わだつみ		1	0	sea god; Poseidon; Neptune|sea; ocean
+割賦	かっぷ;わっぷ		1	0	allotment; quota; payment in installments; payment in instalments
+鶏冠	とさか;けいかん;トサカ		0	1	cockscomb; crest
+私事;私ごと	しじ=私事;わたくしごと		1	0	personal affairs; private matter|personal secret; privacy
+小便	しょうべん;しょんべん		6	0	urine; piss; pee|breaking a contract
+少女;乙女;小女	しょうじょ=少女,小女;おとめ=少女,乙女		7	0	little girl; maiden; young lady; female usually between 7 and 18 years old
+伏勢;伏せ勢	ふくぜい=伏勢;ふせぜい		0	0	ambush
+和太鼓	わだいこ;わたいこ		0	0	Japanese drum
+和名	わみょう;わめい		1	0	Japanese name (often of plants and animals, and written in kana)
+意気揚々;意気揚揚	いきようよう		0	0	triumphant; exultant; in high and proud spirits
+意向;意嚮	いこう		7	0	intention; idea; inclination; wish
+意欲;意慾	いよく		7	0	will; desire; ambition; urge (e.g. creative urge)
+閏年;うるう年	うるうどし;じゅんねん=閏年		5	0	leap year
+夏季	かき;なつき		6	0	summer season
+惟神;随神	かんながら;かむながら;かみながら;いしん=惟神		0	0	as a god|as was done in the age of the gods
+惟神の道;随神の道;惟神道	かんながらのみち;かむながらのみち		0	0	the Way of the Gods; Shinto; Shintoism
+基準;規準	きじゅん		7	0	standard; basis; criterion; norm
+規範;軌範	きはん		6	0	model; standard; pattern; norm
+強固;鞏固	きょうこ		4	0	firm; strong; solid; stable
+小粋;小意気	こいき		1	0	stylish; smart; chic; tasteful
+子犬;仔犬;小犬	こいぬ		3	0	puppy|small dog
+子牛;小牛;仔牛;犢	こうし;こうじ		6	0	calf; small cow
+小売;小売り	こうり		6	0	retail
+小躍り;小踊り	こおどり		1	0	dancing or jumping for joy
+小包;小包み	こづつみ		6	0	parcel; package
+子猫;仔猫;子ネコ;小猫;子ねこ;仔ネコ	こねこ=子猫,仔猫,小猫,子ねこ;こネコ=子ネコ,仔ネコ;コネコ		4	0	kitten|small cat
+子羊;仔羊;小羊;羔	こひつじ		5	0	lamb
+小間使い;小間使	こまづかい		0	0	maid; handmaid
+朱儒;侏儒	しゅじゅ		0	0	dwarf
+少々;少少;小々;小小	しょうしょう		6	0	just a minute; small quantity
+少量;小量	しょうりょう		6	0	small quantity; small amount|narrowmindedness
+夏祭;夏祭り	なつまつり		1	0	summer festival
+夏向;夏向き	なつむき		0	0	for summer
+夏やせ;夏痩せ;夏痩	なつやせ		0	0	losing weight over the summer
+福引;福引き	ふくびき		0	0	lottery; tombola; drawing
+伏し目;伏目	ふしめ		1	0	downcast look
+伏す	ふす	5	0	0	to bend down; to bow down; to prostrate oneself|to hide oneself
+伏字;伏せ字	ふせじ		0	0	symbol used in place of a censored word (e.g. blank, circle, X, asterisk)|turn (in set-type proofing); upside-down character
+伏せ樋;伏樋	ふせどい		0	0	covered drain
+伏せ縫い;伏縫	ふせぬい		0	0	hemming
+伏せ屋;伏屋	ふせや		0	0	humble cottage; hut
+踏切;踏切り;踏み切り;踏み切	ふみきり		6	0	railway crossing; railroad crossing; train crossing; level crossing|starting line; scratch|determination|stepping over the edge of the ring
+踏み車;踏車	ふみぐるま		0	0	treadmill
+踏みつける;踏み付ける;踏付ける	ふみつける	1	0	0	to trample down; to tread on|to ignore; to spurn
+踏み鳴らす	ふみならす	5	0	0	to stamp one's feet
+漏らす;洩らす	もらす	5	6	0	to let leak; to let out (e.g. light)|to let out (a secret); to leak (information); to divulge; to disclose|to give utterance to (e.g. one's dissatisfaction); to vent; to express; to reveal (e.g. one's true intentions)|to wet one's pants|to omit; to leave out
+漏れる;洩れる	もれる	1	5	0	to leak out; to escape; to come through; to shine through|to find expression; to give vent|to leak out; to be divulged; to be disclosed|to be omitted; to be left out; to be excluded; to be not included
+分かち;分ち;別ち	わかち		4	0	distinction; differentiation; discrimination
+分かりきる;分かり切る;分り切る	わかりきる	5	0	0	to be evident; to be obvious; to understand completely
+分かりにくい;分かり難い;判りにくい;解りにくい;判り難い;解り難い;分かり悪い	わかりにくい	i	3	1	hard to understand; incomprehensible; unintelligible
+分かりやすい;分かり易い	わかりやすい	i	0	1	easy to understand
+分かる;解る;判る;分る	わかる	5	6	1	to understand; to comprehend; to grasp; to see|to become clear; to be known; to be discovered; to be realized|I know!; I think so too!
+分かれ争う;別れ争う	わかれあらそう	5	0	0	to quarrel and separate
+分かれ道;別れ道;わかれ道;分れ道;別れ路	わかれみち		1	0	branch road; forked road; branch; fork|crossroads (of a course of events); turning point; parting of the ways
+別れる	わかれる	1	6	0	to part (usu. of people); to part from; to part with; to be apart from|to separate (of a couple); to break up; to divorce|to lose (e.g. one's mother); to be bereaved
+分かれる;分れる	わかれる	1	7	0	to branch; to fork; to diverge|to separate; to split; to divide|to disperse; to scatter
+若々しい;若若しい	わかわかしい	i	6	0	youthful; young; young-looking
+我が;我;吾が	わが		7	0	my; our; one's own
+我が国;我国;わが国	わがくに		7	0	our country; our land; one's own country
+我輩;吾輩;我が輩;吾が輩;わが輩	わがはい		1	0	I; me; myself
+我が家;わが家;我家	わがや;わがいえ		7	0	one's house; one's home; one's family
+沸き起こる;湧き起こる;わき起こる;涌き起こる;沸き起る;湧き起る;涌き起る	わきおこる	5	1	0	to well up; to burst; to arise
+湧き出る;わき出る;涌き出る;沸き出る	わきでる	1	0	0	to gush forth
+沸く	わく	5	5	0	to grow hot (e.g. water); to boil|to get excited (at); to erupt (in applause, cheering, etc.); to be in a ferment; to take place energetically|to ferment|to melt (of metal)
+湧く;涌く	わく	5	5	0	to well (up); to gush forth (of water); to spring out; to surge|to appear (esp. suddenly) (sweat, tears, etc.)|to feel emotions from (joy, bravery, etc.)|to hatch (esp. of parasitic insects, etc.)
+枠組み;枠組	わくぐみ		5	0	frame|framework; outline
+分け前;別け前	わけまえ		1	0	share; portion; quota; cut
+態々;態態	わざわざ		5	1	expressly; especially; taking the trouble (to do); going to the trouble of (doing)|intentionally; deliberately
+忘れがち;忘れ勝ち	わすれがち		0	0	forgetful; oblivious of; negligent
+忘れな草;勿忘草	わすれなぐさ;ワスレナグサ		0	0	forget-me-not (esp. the water forget-me-not, Myosotis scorpioides)
+早稲;早生	わせ		1	0	early ripening rice|early-ripening fruit (grain, etc.)|person who becomes physically or mentally mature at an early age
+侘び;侘;佗;佗び	わび		0	0	taste for the simple and quiet; rustic simplicity; austere refinement; wabi|enjoyment of a quiet life
+侘しい;侘びしい;佗しい	わびしい	i	0	1	miserable; wretched; lonely; dreary
+侘住い;佗住い;佗住居	わびずまい		0	0	solitary life; wretched abode
+詫びる;詫る	わびる	1	5	0	to apologize; to apologise
+割り;割	わり		7	0	rate; ratio; proportion; percentage|profit|assignment|10%; unit of ten percent|match; schedule of matches
+割合;割り合い	わりあい		7	0	rate; ratio; percentage; proportion|comparatively|contrary to expectations
+割り当て;割当て;割当	わりあて;かっとう=割当		6	0	allotment; assignment; allocation; quota|allocation
+割り印;割印	わりいん		0	0	seal over the edges of adjacent sheets; tally impression
+割り勘;割勘	わりかん		1	0	splitting the cost; Dutch treat
+割り書き;割書き	わりがき		0	0	interlinear notes; notes between lines of text
+割り込み;割込み;割込	わりこみ		4	0	queue jumping; breaking into a line; muscling in on; wedging oneself in|interrupt
+割り込む;割込む;割りこむ;わり込む	わりこむ	5	6	0	to cut into (a line, conversation, etc.); to force oneself into (e.g. a crowd); to wedge oneself into; to squeeze oneself into|to fall below (of stock prices, sales, etc.); to drop below
+割り算;わり算;割算	わりざん		5	0	division
+割高;割り高	わりだか		5	0	comparatively high; fairly expensive
+割り注;割注	わりちゅう		0	0	inserted notes
+割り付け;割付け;割付	わりつけ		0	0	allotment; assignment; allocation; distribution
+割り付ける;割りつける;割付ける;割付る	わりつける	1	0	0	to allot; to distribute; to lay out; to divide among
+割に;割りに	わりに		6	0	comparatively; relatively; pretty; rather|unexpectedly; unusually|considering; for one's ...; for its ...; in spite of
+割り箸;割箸;割りばし;わり箸	わりばし		6	0	dispensable chopsticks; throwaway chopsticks
+割引;割引き;割り引き;割り引	わりびき		7	0	discount; reduction; rebate|tenths discounted; tenths reduced
+割符;割り符	わりふ;わっぷ=割符		0	0	tally; check; piece of wood or paper split in half and given to each party as a form of proof (e.g. of a transaction)
+割り前;割前	わりまえ		0	0	share; portion; quota
+割り増し;割増;割増し	わりまし		1	0	extra (charge, fare, etc.); premium; bonus; (after a number) tenths increase
+割安;割り安	わりやす		5	0	economical; comparatively cheap
+悪いたずら;悪悪戯	わるいたずら		0	0	mischief
+悪ずれ;悪擦れ;悪摺れ;悪擦	わるずれ		0	0	over-sophistication
+割れ目;破れ目;割目;破目	われめ;ワレメ		6	0	chasm; interstice; crevice; crack|vulva; slit; cunt; vagina
+割れ物;割物;破れ物;破物	われもの		0	0	fragile item; broken article
+我ら;我等;吾等;吾ら	われら		4	0	we; us
+我々;吾々;我我;吾吾	われわれ		7	0	we
+羽	わ;ば;ぱ		6	0	counter for birds, rabbits, etc.
+把	わ;ば;ぱ		5	0	counter for bundles
+和楽	わらく		0	0	peace and harmony
+小売り店;小売店	こうりてん		7	0	retail store; retail shop
+夏ばて;夏バテ	なつばて=夏ばて;なつバテ=夏バテ		5	0	suffering from summer heat; summer heat fatigue
+小火	ぼや;しょうか		5	0	small fire
+纏まる	まとまる	5	5	1	to find resolution; to be settled; to be agreed on; to be completed|to be collected; to be assembled; to be brought together|to be well arranged; to be in order; to be unified; to take shape
+和式	わしき		5	0	Japanese-style (esp. in reference to squat toilets)
+割合に	わりあいに		5	0	comparatively
+意気込み	いきごみ		5	0	ardor; enthusiasm
+割って入る	わってはいる	5	0	0	to wedge one's way in; to push in (between); to step in (between); to interrupt (a conversation, quarrel, etc.)
+割引債	わりびきさい		4	0	discount bond
+規正	きせい		1	0	correction
+踏破	とうは		1	0	travelling on foot; traveling on foot|travelling all over
+踏襲;蹈襲	とうしゅう		1	0	following (a precedent, former policy, etc.); continuing with; sticking to; observing
+随伴	ずいはん		1	0	attendance; accompanying; following|adjoint
+随順	ずいじゅん		0	0	obeying meekly; faithfully following (one's master)
+随従	ずいじゅう		0	0	following the lead of; playing second fiddle to; follower
+小型;小形	こがた		7	0	small; small-sized; small-scale; miniature
+福徳	ふくとく		1	0	fortune; happiness and prosperity
+服罪;伏罪	ふくざい		0	0	penal servitude; submitting to a sentence; pleading guilty
+拍動;搏動	はくどう		0	0	pulsation; pulsebeat
+意中の人	いちゅうのひと		0	0	sweetheart; person in one's thoughts (heart)
+粋がる;意気がる	いきがる	5	0	0	to be pretentious; to put on airs; to try to appear smart; to act brave
+序破急	じょはきゅう		0	0	artistic modulations in traditional Japanese performances; opening, middle and climax (end)
+若葉マーク	わかばマーク		0	0	sticker for new car drivers
+籠手;篭手;小手	こて		0	0	gauntlet (used in Kendo); bracer; fencing glove
+福袋	ふくぶくろ		0	0	lucky-dip bag; grab bag; mystery package (with a variety of articles possibly worth more than the purchase price)
+意地を張る;意地をはる	いじをはる	5	0	0	to not give in; to be obstinate; to be stubborn; to be perverse
+序次	じょじ		0	0	order; sequence
+若草	わかくさ		1	0	green grass; young (fresh) grass
+小芥子	こけし		0	1	limbless wooden doll; kokeshi doll
+私小説	ししょうせつ;わたくししょうせつ		1	0	I-novel; novel narrated in the first person
+小切り子;小切子;筑子	こきりこ		0	0	clave-like folk instrument; two bamboo pieces beaten together
+和合	わごう		1	0	harmony; concord; agreement; unity
+こっ恥ずかしい;小っ恥ずかしい	こっぱずかしい	i	0	0	a little embarrassing; (a little) shameful
+和製英語	わせいえいご		1	0	Japanese word constructed of elements from one or more English terms; pseudo-English word or phrase coined in Japan; wasei eigo
+	ワンボックスカー;ワン・ボックス・カー		3	0	minivan; people-mover; 6-8 seat automobile with sliding door or doors
+小声	こごえ		4	0	low voice; whisper
+小口	こぐち		5	0	cut end; edge (of a page, etc.)|small amount; small quantity; small sum|beginning; clue|tiger's den; jaws of death; dangerous place
+小幅	こはば		4	0	small; narrow|single-breadth cloth (approx. 36 cm wide)
+小娘	こむすめ		0	0	young girl; lass; adolescent female
+小分け	こわけ		1	0	subdivision
+小役人	こやくにん		0	0	petty official
+小魚;小肴;細小魚	こざかな;いさな=小魚,細小魚		1	0	small fish; fry
+漏れなく;漏れ無く	もれなく		0	1	without omission; in full
+漏り	もり		0	0	leak; leakage (of rain)
+小暗い	おぐらい;こぐらい	i	0	0	dusky; dim; shady
+氏族	しぞく		4	0	clan; family
+和楽器	わがっき		0	0	traditional Japanese musical instrument
+	ワーロック		0	0	warlock
+小職	しょうしょく		0	0	lowly government servant; humble government servant|I; me
+小才	しょうさい;こさい		0	0	cleverness
+小用	こよう;しょうよう		0	0	trifling matter|urination; urine
+小路	こうじ;しょうじ		1	0	lane; alley
+汚穢	おわい;おあい;あえ;わえ;おかい		0	0	night soil|muck; filth; dirt
+和声	わせい;かせい		1	0	harmony; concord; consonance
+和裁	わさい		1	0	Japanese dressmaking; kimono making
+湾口	わんこう		0	0	entrance to a bay; mouth of a bay
+忘れ去る	わすれさる	5	1	0	to forget completely; to leave behind
+別れ話	わかればなし		1	0	talk about divorce or separation
+鰐皮	わにがわ		0	0	crocodile or alligator skin (hide)
+透析	とうせき		4	0	dialysis
+随員	ずいいん		4	0	member of an entourage or retinue or party; attendant
+勝ち得る;勝得る;贏ち得る	かちえる	1	1	0	to achieve; to win; to gain; to attain
+式部	しきぶ		4	0	(Meiji era) official responsible for court ceremonies
+若返り	わかがえり		4	0	rejuvenation; restoration of youth
+小犬座	こいぬざ		0	0	Canis Minor (constellation); the Lesser Dog
+小奇麗;小綺麗;小ぎれい	こぎれい		0	0	neat; trim; tidy; pretty
+小腸	しょうちょう		1	0	small intestine
+小破	しょうは		0	0	slight damage
+小引	しょういん		0	0	short preface; brief foreword
+小事	しょうじ		1	0	trifling matter; trifle
+小道;小路;小径;小逕	こみち;しょうけい=小径,小逕		1	0	path; lane|small diameter; small radius
+小憩;少憩	しょうけい		0	0	short break; breather; brief recess; rest
+小冊子	しょうさっし		4	0	booklet; pamphlet
+小社	しょうしゃ		0	0	(our) company; (my) company|small company|small shrine
+小史	しょうし		0	0	short or concise history
+小市民	しょうしみん		1	0	petty bourgeois; lower middle class
+小前提	しょうぜんてい		0	0	minor premise
+疎水;疏水	そすい		0	0	canal; drainage|hydrophobic
+纏綿	てんめん		0	0	entanglement; clinging affection; involvement
+纏足;纒足	てんそく		0	0	foot-binding
+若芽	わかめ		0	0	sprouts; new shoots; young buds
+惑乱	わくらん		0	0	bewilderment; confusion
+綿繰り	わたくり		0	0	cotton ginning
+小人数	こにんずう;こにんず		1	0	small number of people
+小姑	こじゅうとめ;こじゅうと		0	0	sister-in-law
+若衆	わかしゅ;わかしゅう		0	0	young man (in the Edo period, esp. one with forelocks who has not yet had his coming-of-age ceremony)|young male prostitute; young kabuki actor (who may also act as a homosexual prostitute)|younger partner in a homosexual relationship
+まとわり付く;纏わりつく;纏わり付く;まつわり付く;纏り付く;纒り付く;纒わり付く	まとわりつく=まとわり付く,纏わりつく,纏わり付く;まつわりつく=纏わりつく,纏わり付く,まつわり付く	5	0	1	to coil about; to follow about; to surround; to cling to
+掌編;掌篇;小編;小篇	しょうへん		0	0	(very) short story or article; short short story; conté
+矮人	わいじん		0	0	dwarf
+矮星;わい星	わいせい		0	0	dwarf star
+矮樹	わいじゅ		0	0	low or short tree
+和平工作	わへいこうさく		0	0	peace initiative; peace overture
+和平会議	わへいかいぎ		0	0	peace conference
+和字;倭字	わじ		0	0	native Japanese characters (i.e. hiragana and katakana); kana|kanji that originated in Japan (as opposed to China)
+和姦	わかん		0	0	(consensual) sexual intercourse
+和書	わしょ		0	0	book in Japanese|book bound in the Japanese style
+和船	わせん		0	0	Japanese-style ship
+和漢	わかん		0	0	Japanese-Chinese; Japan and China
+和戦	わせん		0	0	war and peace; peace
+和魂漢才	わこんかんさい		0	0	the Japanese spirit imbued with Chinese learning
+和親	わしん		0	0	friendship
+和議	わぎ		4	0	peace conference; peace negotiations
+湾岸戦争	わんがんせんそう		0	0	the Gulf War
+湾流	わんりゅう		0	0	the Gulf Stream
+湾頭	わんとう		0	0	bay shore
+忘れん坊	わすれんぼう		0	0	forgetful person
+忘るな草	わするなぐさ		0	0	forget-me-not
+破風;搏風	はふ		0	0	gable
+破れ鍋;割れ鍋	われなべ		0	0	cracked pot
+破れ鐘;割れ鐘;破鐘;われ鐘;割鐘	われがね		0	0	cracked bell
+琴柱;箏柱;筝柱	ことじ		0	0	bridge of a koto
+童女	どうじょ;どうにょ;わらわめ		0	0	(young) girl
+湧き水;涌き水;わき水	わきみず		0	0	spring water
+小糠;粉糠	こぬか		0	0	rice bran
+鰐足	わにあし		0	0	bowlegs; knock-kneed
+透写	とうしゃ		0	0	tracing
+透写紙	とうしゃし		0	0	tracing paper
+透き見	すきみ		0	0	peeping
+透析療法	とうせきりょうほう		0	0	dialysis; dialytic treatment
+透明体	とうめいたい		0	0	a transparent body
+透視力	とうしりょく		0	0	clairvoyant powers
+透視画法	とうしがほう		0	0	(the artistic technique of) perspective
+透磁率	とうじりつ		0	0	magnetic permeability
+透かし彫り	すかしぼり		0	0	fretwork
+透かし絵	すかしえ		0	0	(artistic) transparency
+随身	ずいしん		0	0	an attendant
+随伴者	ずいはんしゃ		0	0	attendant; member of an entourage or retinue or party
+随従者	ずいじゅうしゃ		0	0	follower
+随喜	ずいき		0	0	deep gratitude; overwhelming joy; great happiness
+随想録	ずいそうろく		0	0	essays; collection of miscellaneous thoughts
+随感	ずいかん		0	0	random thoughts; occasional impressions
+随意筋	ずいいきん		0	0	voluntary muscle
+序言	じょげん		0	0	foreword; preface; introduction
+序奏	じょそう		0	0	introduction
+序詞	じょし;じょことば		0	0	foreword; preface; introduction|prefatory modifying statement (of a waka, etc.)
+序開き	じょびらき		0	0	beginnings; origins
+序数	じょすう		0	0	ordinal number
+序盤戦	じょばんせん		0	0	early stages (of a game); opening phase
+割引手形	わりびきてがた		0	0	discounted bill
+割引市場	わりびきしじょう		0	0	discount market
+割引歩合	わりびきぶあい		0	0	discount rate
+割引発行	わりびきはっこう		0	0	discount issue
+割引時間	わりびきじかん		0	0	discounted hours; reduced rate hours
+割増料金;割り増し料金;割増し料金	わりましりょうきん		0	0	surcharge; extra charge
+割増運賃	わりましうんちん		0	0	additional freight
+割増賃金	わりましちんぎん		1	0	extra pay
+夏作	なつさく		0	0	crops planted in summer
+夏季熱	かきねつ		0	0	summer fever
+夏風邪	なつかぜ		0	0	summer cold (illness); summer flu
+夏鳥	なつどり		0	0	a bird of summer
+宏量;広量	こうりょう		0	0	generous; broad-hearted
+広闊;広濶;宏闊;宏濶	こうかつ		0	0	spaciousness; extensiveness; expansiveness; vastness
+昏々;昏昏	こんこん		0	0	fast asleep; dead to the world
+式日	しきじつ		0	0	day of a ceremony or event
+式台	しきだい		0	0	step in a Japanese entranceway
+式目	しきもく		0	0	(feudal era) law code
+式次	しきじ		0	0	program of a ceremony; programme of a ceremony
+式法	しきほう		0	0	ceremony; manners
+式部官	しきぶかん		0	0	official responsible for court ceremonies
+式部省	しきぶしょう		0	0	(Nara and Heian era) ministry of ceremonies
+式微	しきび		0	0	a decline
+鷲座;わし座	わしざ		0	0	Aquila (constellation); the Eagle
+鷲掴み;鷲づかみ;わし掴み;ワシ掴み	わしづかみ=鷲掴み,鷲づかみ,わし掴み;ワシづかみ=ワシ掴み		0	0	grabbing hold; eagle grip; tight hold
+鷲鼻;わし鼻;ワシ鼻	わしばな=鷲鼻,わし鼻;ワシばな=ワシ鼻		0	0	aquiline nose; Roman nose; hook nose
+輪回し	わまわし		0	0	hoop trundling or rolling
+輪抜け	わぬけ		0	0	jumping through a hoop
+輪乗り	わのり		0	0	riding (a horse) in a circle
+輪差	わさ		0	0	a loop; a trap
+訳合;訳合い	わけあい		0	1	reason; circumstances; meaning
+訳知り	わけしり		0	0	man of the world; experienced in matters of the heart
+訳柄	わけがら		0	0	reason; circumstances; meaning
+訳無い;訳ない	わけない	i	0	1	easy; simple|there's no way that ...
+渡り初め	わたりぞめ		0	0	bridge-opening ceremony; first crossing of a bridge
+渡り奉公	わたりぼうこう		0	0	working as a servant for a series of masters
+渡り板	わたりいた		0	0	gangplank
+渡し場;渡場	わたしば		0	0	ferry landing; point of departure or arrival for ferries
+渡し賃	わたしちん		0	0	ferriage
+渡し銭	わたしせん		0	0	ferriage
+小刀細工	こがたなざいく		0	0	carving with a knife; handiwork done with a knife|cheap trick; simple trickery; petty stratagem
+小口扱い	こぐちあつかい		0	0	small lot consignment
+小爪	こづめ		0	0	half-moon (of a fingernail)
+小天地	しょうてんち		0	0	a small world
+小手	こて		1	0	forearm
+小手先	こてさき		4	0	tip of the hand; (use of) one's hands|cheap trick; superficial wit; superficial cleverness|cheap; makeshift (e.g. measures); shortsighted; perfunctory
+小手調べ	こてしらべ		0	0	preliminary test or trial; tryout
+小心者	しょうしんもの		0	0	timid person; coward
+小出し	こだし		1	0	(apportioning) in small amounts
+小半日	こはんにち		0	0	nearly half a day; approximately half a day
+小生意気	こなまいき		0	0	impudence; cheekiness; impertinence
+小冊	しょうさつ		0	0	pamphlet; booklet
+小正月	こしょうがつ		0	0	Little New Year (festival held on January 15); 14th-16th days of the first month of the year; Koshogatsu
+小田原提灯	おだわらぢょうちん		0	0	(collapsible) cylindrical paper lantern
+小田原評定	おだわらひょうじょう		0	0	fruitless discussion; inconclusive discussion
+小吏	しょうり		0	0	petty official
+小曲	しょうきょく		1	0	short piece of music
+小休止	しょうきゅうし		1	0	short break; breather
+小伝	しょうでん		0	0	biographical sketch
+小会派	しょうかいは		0	0	minor political party
+小回り	こまわり		1	0	tight turn|adaptability; flexibility; maneuverability
+小百合	さゆり		0	0	lily
+小百姓	こびゃくしょう		0	0	peasant; small farmer
+小成	しょうせい		0	0	minor success; small success
+小宇宙	しょううちゅう		1	0	microcosmos; microcosm
+小字	こあざ		0	0	small administrative unit (of a village)
+小我	しょうが		0	0	the self; the ego
+小作	こさく		1	0	tenant farming
+小作り	こづくり		0	0	small build; small size
+小作人	こさくにん		0	0	tenant farmer
+小作米	こさくまい		0	0	rice paid as rent
+小作料	こさくりょう		0	0	rent paid by a tenant farmer
+小作権	こさくけん		0	0	tenant rights
+小兵	こひょう		1	0	small build; small stature
+小坊主	こぼうず		0	0	young priest; scamp
+小豆色;あずき色;アズキ色	あずきいろ=小豆色,あずき色;アズキいろ=アズキ色		0	0	reddish-brown
+小豆粥	あずきがゆ		0	0	rice gruel with adzuki beans
+小売物価指数	こうりぶっかしすう		1	0	retail price index
+小売値段	こうりねだん		0	0	retail price
+小売商	こうりしょう		0	0	retail trade
+小児病	しょうにびょう		4	0	childhood diseases
+小児喘息	しょうにぜんそく		0	0	infantile asthma
+小見出し	こみだし		0	0	subheading; subtitle
+小利	しょうり		0	0	small profit
+小利口	こりこう		0	0	clever; smart
+小男	こおとこ		0	0	small man
+小足	こあし		0	0	mincing steps
+小身	しょうしん		0	0	humble position
+小刻み	こきざみ		4	0	mincing; chopping finely|short and repeated (movements) (e.g. trembling, stepping quickly)|gradual; bit by bit; little by little
+小夜	さよ		0	0	evening
+小夜曲	さよきょく;しょうやきょく		0	0	serenade
+小知;小智	しょうち		0	0	superficial knowledge; shallow wisdom
+小姓	こしょう		0	0	(noble's) page
+小官	しょうかん		0	0	petty official|I; me
+小太り;小肥り	こぶとり		0	0	plump
+小股;小また	こまた		0	0	short steps; mincing stride|crotch; groin; thigh
+小者	こもの		0	0	young person|servant; errand boy in a samurai family|person of lowly status
+小乗仏教	しょうじょうぶっきょう		0	0	Hinayana Buddhism|Theravada Buddhism
+小乗的	しょうじょうてき		0	0	narrow-minded
+小便所	しょうべんじょ		0	0	urinal
+小勇	しょうゆう		0	0	brute courage
+小首	こくび		0	0	head
+小屋掛け;小屋掛	こやがけ		0	0	pitching a tent; putting up a shack or tent (e.g. a circus tent)|(theater, circus, etc.) tent or shack
+小柄	こづか		0	0	knife attached to the sheath of a sword
+小胆	しょうたん		0	0	timidity
+小昼	こひる;こびる		0	0	just before noon|late-morning snack
+小為替	こがわせ		1	0	(former) postal note (abolished in 1951); postal order
+小差	しょうさ		4	0	slight difference; narrow margin
+小唄	こうた		1	0	kouta; traditional ballad accompanied by shamisen
+小荷物	こにもつ		0	0	parcel; package
+小宴	しょうえん		0	0	small (dinner) party
+小党	しょうとう		1	0	small political party
+小骨	こぼね		1	0	small bones
+小袖	こそで		1	0	short sleeved kimono (worn as an undergarment during the Heian period)|padded silk garment
+小紋	こもん		0	0	fine pattern
+小馬鹿;小ばか;小バカ;小莫迦	こばか=小馬鹿,小ばか,小莫迦;こバカ=小バカ;コバカ		0	0	fool; someone beneath one's contempt
+小商い	こあきない		0	0	a small business
+少欲;小欲;少慾;小慾	しょうよく		0	0	(being) slightly covetous; a little covetousness
+小異	しょうい		1	0	minor differences
+小粒	こつぶ		1	0	small grain; small stature or ability
+小善	しょうぜん		0	0	a small kindness; minor good deed
+小喧しい	こやかましい	i	0	0	nagging; fault-finding
+小寒	しょうかん		0	0	"minor cold" solar term (approx. January 6)
+小景	しょうけい		0	0	(a bit of) fine scenery
+小禄	しょうろく		0	0	small stipend
+小童;小わっぱ	こわっぱ;こわらわ=小童;こわらべ=小童		0	1	boy; child; youth; brat
+小買い	こがい		0	0	buying in small quantity
+小策	しょうさく		0	0	petty trick; ruse
+小過	しょうか		0	0	slight mistake
+小間物屋	こまものや		0	0	haberdashery; sundries store
+小雀	こがら;コガラ		0	1	willow tit (Parus montanus)
+小勢	こぜい		0	0	a small force
+小農	しょうのう		0	0	small farmer
+小槌	こづち		1	0	(small) mallet; gavel
+小腹	こばら		0	0	belly; abdomen
+小舅	こじゅうと		0	0	brother-in-law
+小熊座	こぐまざ		0	0	Ursa Minor (constellation); the Lesser Bear
+小歌	こうた		0	0	Heian era court lady's song (accompanying men's oouta); court lady singing a kouta|ditty; ballad; short, hummable, popular tune from Muromachi era to early Edo era|kyogen kouta; style of kyogen song based on the Muromachi songs, often love ballad|noh kouta; unusual style of noh song based on the Muromachi songs
+小綬鶏	こじゅけい;コジュケイ		0	1	Chinese bamboo partridge (Bambusicola thoracicus)
+小じわ;小皺	こじわ		0	0	fine wrinkles; crow's feet
+小潮	こしお		0	0	neap tide
+小器	しょうき		0	0	small container; person of small capacities
+小膝	こひざ		0	0	knee
+小論	しょうろん		1	0	short article; short essay|(one's own) article or essay
+小選挙区制	しょうせんきょくせい		0	0	single-seat constituency system
+小賢しい	こざかしい	i	0	0	clever; shrewd; crafty; cunning
+小頭	こがしら		0	0	head of an organizational section; head of an organisational section
+小鴨	こがも;コガモ		0	1	green-winged teal (species of duck, Anas crecca)
+小糠雨;こぬか雨	こぬかあめ		0	0	light or fine rain; drizzle
+小難	しょうなん		0	0	small misfortune
+小難しい	こむずかしい;こむつかしい	i	0	0	slightly difficult; somewhat bothersome; troublesome; peevish
+小鬢	こびん		0	0	lock of hair (on the side of the head)
+笑いもの;笑い者;笑い物	わらいもの		1	0	laughingstock; butt of ridicule
+笑われ者	わらわれもの		0	0	laughingstock
+笑い絵	わらいえ		0	0	comic or pornographic picture
+笑い顔	わらいがお		0	0	smiling face
+踏切番;踏み切り番	ふみきりばん		0	0	gatekeeper; crossing guard
+踏み台;踏台	ふみだい		1	0	stool (stood on to reach high objects); small stepladder|stepping stone
+踏み石;踏石	ふみいし		0	0	stepping stone
+踏み込み	ふみこみ		1	0	dealing fully (with); going into (issue, etc.); stepping into; breaking or rushing into|alcove
+踏み板;踏板	ふみいた		0	0	board (across a ditch, etc.)|step; tread; footboard; running board|pedal (of an organ, etc.); treadle
+踏み段;踏段	ふみだん		0	0	step; (flight of) stairs
+踏み場	ふみば		0	0	place to stand
+踏み絵;踏絵	ふみえ		4	0	fumi-e; fumie; tablet bearing Christian images, on which Edo-period authorities forced suspected Christians to trample|allegiance test; loyalty test
+惑溺	わくでき		0	0	indulgence; addiction; infatuation
+わさび漬け;山葵漬け;山葵漬	わさびづけ		0	0	pickled Japanese horseradish; wasabi cut up and mixed with sake lees
+意気衝天;意気昇天	いきしょうてん		0	0	in high spirits
+意地汚ない;意地汚い;意地穢い	いじきたない	i	0	0	gluttonous; greedy
+意志的	いしてき		0	0	strong-willed; volitional
+意義深い	いぎぶかい	i	0	0	significant; important
+意趣返し	いしゅがえし		0	0	revenge
+意識的	いしきてき		4	0	conscious; deliberate; intentional
+若大将	わかだいしょう		0	0	young commander; young leader; young master
+若水	わかみず		0	0	first water drawn from a well on New Year's Day
+若木	わかぎ		1	0	young tree; sapling
+若旦那	わかだんな		0	0	young master; young gentleman
+若白髪	わかしらが		0	0	prematurely gray hair; prematurely grey hair
+若気	わかげ		0	0	youthful impetuosity; youthful vitality
+若年寄;若年寄り	わかどしより		0	0	young person acting like an old person|officials who helped the council of elders during the Edo period
+若向き	わかむき		0	0	intended for the young
+若作り	わかづくり		0	0	dressing oneself up to look young; altering one's appearance to look young; dressing younger than one's age
+若君	わかぎみ		0	0	young lord or prince
+若ハゲ;若禿;若はげ;若禿げ	わかハゲ=若ハゲ;わかはげ=若禿,若はげ,若禿げ		0	0	premature baldness
+若松	わかまつ		4	0	young pine; New Year's symbolic pine decoration
+若枝	わかえだ		0	0	young branch; sprig
+若い者;若いもの	わかいもの		1	0	young man; young woman; young people; youth|young employee; young manservant; young follower
+若武者	わかむしゃ		1	0	young warrior
+若草色	わかくさいろ		0	0	bright green; chartreuse green
+若宮	わかみや		1	0	young imperial prince|child of the imperial family|shrine dedicated to a child of the god of the main shrine|newly built shrine (to which a divided tutelary deity has just been transferred)
+若党	わかとう		0	0	foot-man; foot soldier
+若菜	わかな		1	0	young greens; young herbs
+若盛り	わかざかり		0	0	prime of youth
+若湯	わかゆ		0	0	first hot bath on New Year's Day
+若紫	わかむらさき		0	0	light purple; mauve
+若殿	わかとの		0	0	young lord|successor of one's current lord
+若隠居	わかいんきょ		0	0	early retirement
+若様;若さま	わかさま		0	0	young master; son of a high-ranking person
+若緑	わかみどり		0	0	fresh green; color of young pine; colour of young pine
+若鳥;若鶏	わかどり		0	0	chick; chicken
+氏人	うじひと		0	0	person of blood lineage; clan member
+氏寺	うじでら		0	0	shrine built to a guardian deity
+氏族制度	しぞくせいど		0	0	family or clan system
+細切れ;こま切れ;小間切れ	こまぎれ		0	0	small pieces; fragments|chopped meat; scraps (of beef, pork, etc.)
+鶏口	けいこう		0	0	mouth of a chicken
+鶏群	けいぐん		0	0	flock of chickens
+鶏糞	けいふん		0	0	poultry manure; chicken droppings
+伏流	ふくりゅう		1	0	subterranean stream
+伏流水	ふくりゅうすい		0	0	underground water
+話芸	わげい		0	0	(the art of) storytelling
+話柄	わへい		0	0	topic; subject
+話頭	わとう		0	0	topic; subject
+規則書	きそくしょ		0	0	rulebook
+規格判	きかくばん		0	0	standard size
+規格品	きかくひん		0	0	standardized article or goods; standardised article or goods
+規範的	きはんてき		0	0	normative
+鳥刺し;鶏刺し;鳥刺;鶏刺	とりさし		0	0	catching birds (using a birdlime-covered pole); bird catcher|slices of raw chicken meat; chicken sashimi
+漏刻	ろうこく		0	0	water clock
+蟹工船;蠏工船	かにこうせん		0	0	crab-canning boat
+かに玉;蟹玉;蠏玉	かにたま		0	0	Chinese dish with fried egg and crab
+蟹缶;蠏缶	かにかん		0	0	canned crab
+まとめ役;纏め役	まとめやく		0	0	mediator; peacemaker; troubleshooter; manager
+纏頭	てんとう		0	0	a tip
+綿入れ	わたいれ		0	0	padding with cotton|garment padded with cotton; wadded clothes
+綿弓	わたゆみ		0	0	tool for willowing cotton
+綿毛	わたげ;めんもう		0	0	down; fuzz; fluff
+綿打ち	わたうち		0	0	cotton beating
+綿抜き;綿貫	わたぬき		0	0	unpadded kimono|1st day of the 4th month of the lunisolar calendar
+綿油	わたあぶら		0	0	cottonseed oil
+綿ぼこり;綿埃	わたぼこり		0	0	dustballs; cotton dust; fluff; flecks of fibre (fiber)
+綿菓子	わたがし		0	0	cotton candy
+綿雪	わたゆき		0	0	large snowflakes
+綿帽子	わたぼうし		0	0	bride's silk floss headdress|clumps of snow (on tree branches, stones, etc.)
+綿雲	わたぐも		0	0	fleecy clouds (esp. cumulus clouds)
+綿摘み	わたつみ		0	0	picking cotton
+膏血	こうけつ		0	0	(hard-earned rewards of) sweat and blood
+膏肓	こうこう;こうもう		0	0	innermost part of the body (where a disease cannot be treated)
+藁人形;わら人形;ワラ人形	わらにんぎょう=藁人形,わら人形;ワラにんぎょう=ワラ人形		0	0	straw doll; straw figure; straw effigy
+藁布団;わら布団;藁蒲団	わらぶとん		0	0	straw futon; straw mattress; palliasse
+藁灰	わらばい		0	0	straw ashes
+藁屋根;わら屋根	わらやね		0	0	straw-thatched roof
+脇戸	わきど		0	0	side door
+脇目;わき目	わきめ		0	0	looking aside; (from the) eyes of an onlooker
+脇道;わき道;脇路;傍道	わきみち		0	0	side road; byroad|digression (e.g. from argument)
+小馬座	こうまざ		0	0	Equuleus (constellation); the Colt
+福耳	ふくみみ		0	0	plump ears (large, fleshy earlobes), said to bring good fortune
+福寿	ふくじゅ		1	0	long life and happiness
+福寿草	ふくじゅそう;フクジュソウ		0	1	pheasant's eye (species of buttercup, Adonis ramosa)
+福助	ふくすけ		4	0	large-headed dwarf statue, bringer of good luck
+福利厚生	ふくりこうせい		4	0	employee welfare; employee benefits; fringe benefits
+福祉事務所	ふくしじむしょ		0	0	welfare office; social security office
+福相	ふくそう		0	0	happy-looking
+福神漬;福神漬け	ふくじんづけ		0	0	sliced vegetables pickled in soy sauce
+福音書	ふくいんしょ		0	0	the Gospels
+福音教会	ふくいんきょうかい		0	0	Evangelical Church
+福禄寿	ふくろくじゅ		0	0	Fukurokuju; god of happiness, prosperity and long life
+福運	ふくうん		0	0	happiness and good fortune
+福々しい;福福しい	ふくぶくしい	i	0	0	(plump and) happy-looking
+福利表	ふくりひょう		0	0	compound interest table
+熏蒸剤	くんじょうざい		0	0	fumigant
+枠外	わくがい		4	0	(beyond the) limits; scope; boundary
+割れ返る	われかえる	5	0	0	to break completely; to bring the house down
+割り解す;割解す	わりほぐす	5	0	0	to beat (e.g. egg); to whip (e.g. cream)
+笑い出す	わらいだす	5	0	0	to burst into laughter
+笑い飛ばす	わらいとばす	5	0	0	to laugh away; to laugh off
+踏みならす;踏み均す	ふみならす	5	0	0	to trample flat; to beat a path
+踏みしだく;踏み拉く	ふみしだく	5	0	0	to trample; to crush underfoot
+踏み迷う	ふみまよう	5	0	0	to lose one's way; to go astray
+踏みこたえる;踏み堪える	ふみこたえる	1	0	0	to stand firm; to hold out
+踏み越える	ふみこえる	1	0	0	to step over or across; to overcome
+踏み違える	ふみちがえる	1	0	0	to misstep; to stray
+踏み潰す;踏みつぶす	ふみつぶす	5	0	0	to trample; to crush underfoot
+意地ずく;意地尽く;意地づく;意地尽	いじずく=意地ずく,意地尽く,意地尽;いじづく=意地尽く,意地づく,意地尽		0	0	obstinacy; stubbornness
+意味付ける	いみづける	1	1	0	to give meaning to
+詫び入る	わびいる	5	0	0	to apologize sincerely; to apologise sincerely
+小アジア	しょうアジア		0	0	Asia Minor; Anatolia
+小弟;少弟	しょうてい		0	0	younger brother|I; me
+小店;小見世	しょうてん=小店;こみせ		0	0	little shop; small shop; small store|my shop|low class whorehouse in Fujiwara (Edo period); low class brothel|passage formed under the eaves of houses after heavy snowfalls (Tōhoku region)
+透かさず;隙かさず	すかさず		0	1	without a moment's delay
+透明度	とうめいど		0	0	transparency; degree of clearness
+氏素性;氏素姓	うじすじょう		0	0	(a person's) family background; lineage
+氏より育ち	うじよりそだち		0	0	nurture over nature; how one is brought up matters more than one's origins
+和独辞典	わどくじてん		0	0	Japanese-German dictionary
+罠にかかる;罠に掛かる	わなにかかる	5	0	0	to be caught in a trap (snare, etc.)|to fall for (a trick, ambush, etc.)
+私ども;私共;私供	わたくしども;わたしども		0	0	we; us|I; me; my store (business, etc.)
+私する	わたくしする	s	0	0	to use (public property) as if it belonged to oneself; to misappropriate; to appropriate; to embezzle
+渡し	わたし		4	0	ferry (crossing); ferry(boat)|delivery
+業師	わざし		1	0	tricky wrestler; shrewd fellow
+災いする	わざわいする	s	0	0	to be the ruin of (a person)
+煩い;患い	わずらい		1	0	worry; agony; vexation|illness; sickness
+意気が揚がる	いきがあがる	5	0	0	to be in high spirits
+意気盛ん	いきさかん		4	0	in high spirits
+意見を言う	いけんをいう	5	0	0	to state one's opinion
+意見を吐く	いけんをはく	5	0	0	to give one's opinion
+意見を持つ	いけんをもつ	5	0	0	to hold an opinion
+意味が通らない	いみがとおらない	i	0	0	incomprehensible; not making sense
+意味を捉える	いみをとらえる	1	0	0	to grasp the meaning
+意味を取る	いみをとる	5	0	0	to follow the sense; to understand the meaning of
+意を得ない	いをえない	i	0	0	beyond one's comprehension; beyond one's grasp
+意を酌む;意をくむ;意を汲む	いをくむ	5	0	0	to enter into a person's feelings; to guess what somebody feels (using one's intuition)
+意を迎える	いをむかえる	1	0	0	to cater to another's wish; to accommodate; to be agreeable
+規矩	きく		0	0	rule; standard; compass and ruler
+規則で縛る	きそくでしばる	5	0	0	to restrict (a person) by rule
+規則を守る	きそくをまもる	5	0	0	to abide (by the rules); to keep to the regulations
+圏点	けんてん		0	0	emphasis mark (used in Japanese text in a way similar to underlining)
+小一時間	こいちじかん		0	0	nearly one hour
+小売りに卸す	こうりにおろす	5	0	0	to sell wholesale to a retailer
+小型赤家蚊	こがたあかいえか;コガタアカイエカ		0	1	Culex tritaeniorhynchus (species of mosquito)
+小締まり	こじまり		0	0	firmer tendency
+小面憎い	こづらにくい	i	0	0	cheeky; saucy; pert
+小銭入れ	こぜにいれ		0	0	change purse
+小荷物扱い	こにもつあつかい		0	0	parcel consignment
+小箱;小筥;小匣	こばこ		0	0	small box; casket
+小目	こもく		0	0	3-4 point (in go); komoku
+小戻す	こもどす	5	0	0	to rally a little (e.g. market)
+式を挙げる	しきをあげる	1	0	0	to hold a ceremony
+式を立てる	しきをたてる	1	0	0	to formularize (a theory); to formularise
+氏姓制度	しせいせいど		0	0	uji-kabane system; system of clans and hereditary titles (of the Yamato court)
+氏の意見	しのいけん		0	0	his opinion
+小委	しょうい		0	0	subcommittee
+小１;小一	しょういち		0	0	first year of elementary school; first year elementary school student
+小斎	しょうさい		0	0	abstinence (in Catholicism)
+小主観	しょうしゅかん		0	0	small ego
+小乗	しょうじょう		0	0	Hinayana (Buddhism); the Lesser Vehicle
+小説を書く	しょうせつをかく	5	0	0	to write a novel
+小東京	しょうとうきょう		0	0	epitome of Tokyo; miniature Tokyo
+小便を漏らす	しょうべんをもらす	5	0	0	to wet one's pants; to wet oneself
+小胞	しょうほう		0	0	vesicle
+小名	しょうみょう		0	0	minor feudal lord
+透けて写る	すけてうつる	5	0	0	to be seen through
+箏曲;筝曲	そうきょく		1	0	koto music
+踏鞴;蹈鞴	たたら		0	1	foot-operated bellows; foot bellows
+蹈鞴を踏む;踏鞴を踏む;たたらを踏む	たたらをふむ	5	0	0	to stumble a step or two forward (when trying to stop); to pass one's destination and stumble a step or two forward; to totter
+序でがある;序でが有る	ついでがある	5	0	1	to have occasion to do
+透察	とうさつ		0	0	insight
+透視図	とうしず		0	0	transparent view; perspective drawing
+透磁性	とうじせい		0	0	magnetic permeability
+透徹した	とうてつした		0	0	clear; lucid; penetrating
+透り	とおり		0	0	penetration (as of light)
+若いうち;若い内	わかいうち		0	0	period of youth; while young
+若く見える	わかくみえる	1	0	0	to look young; to seem young
+若侍	わかざむらい		0	0	young samurai
+若竹亭	わかたけてい		0	0	the Wakatake Variety Theater
+分かちがたい;分かち難い	わかちがたい	i	0	0	inseparable
+若夫婦	わかふうふ		0	0	young couple
+分かれ	わかれ		1	0	offshoot; branch; fork
+別れに臨ん	わかれにのぞん		0	0	parting (with)
+別れを惜しむ	わかれをおしむ	5	0	0	to loathe to part (with); to be reluctant to leave (someone)
+我宗の徒	わがしゅうのと		0	0	believer of my denomination
+我が身を恨む	わがみをうらむ	5	0	0	to blame oneself
+和気	わき;かき		0	0	harmonious atmosphere
+沸きが早い	わきがはやい	i	0	0	quick to warm up (e.g. of a kettle)
+脇に置く;傍に置く;脇におく;わきに置く	わきにおく	5	0	0	to lay aside; to set aside
+脇による;脇に寄る;わきに寄る	わきによる	5	0	0	to stand aside; to step to the side; to move aside
+脇能	わきのう		0	0	minor piece in noh plays
+枠にはまる;枠に嵌まる	わくにはまる	5	0	0	to be stereotypical
+枠を付ける	わくをつける	1	0	0	to set a frame; to frame
+和訓;倭訓	わくん		0	0	Japanese reading of a Chinese character
+訳なく;訳無く	わけなく		0	1	easily; without difficulty
+訳の分かった	わけのわかった		0	0	sensible
+訳の分からない言葉	わけのわからないことば		0	0	meaningless words; words that make no sense
+訳もなく;訳も無く	わけもなく		0	1	without cause; without reason
+和讃;和讚	わさん		0	0	hymns of praise in Japanese
+禍の府	わざわいのふ		0	0	sink of iniquity
+災いを招く	わざわいをまねく	5	0	0	to bring calamity upon oneself; to invite disaster; to court disaster
+技を磨く	わざをみがく	5	0	0	to improve one's skill
+和して同ぜず	わしてどうぜず		0	0	harmonize but not agree (harmonise)
+輪島塗り	わじまぬり		0	0	Wajima lacquer
+忘れられる	わすれられる	1	0	0	to slip into obscurity; to be forgotten
+私も又	わたくしもまた		0	0	me too; I also
+綿の実	わたのみ		0	0	cotton seed
+侘と寂	わびとさび		0	0	taste for the simple and quiet; wabi and sabi
+和文英訳	わぶんえいやく		0	0	Japanese-English translation
+わめき声;喚き声	わめきごえ		0	0	yell; shout; outcry
+喚き立てる;わめき立てる;喚きたてる	わめきたてる	1	0	0	to yell; to bawl out
+笑いの渦	わらいのうず		0	0	clamor of laughter
+割興	わりこう		0	0	discount industrial bank bond
+割のいい	わりのいい	i	0	0	paying; remunerative; advantageous; profitable
+悪い行い	わるいおこない		0	0	bad deed; evil deed
+悪知恵	わるぢえ;わるじえ		1	0	craft; cunning; guile; serpentine wisdom
+割れた卵	われたたまご		0	0	broken egg
+和を結ぶ	わをむすぶ	5	0	0	to make peace
+湾内	わんない		0	0	inside the bay
+透水性	とうすいせい		0	0	permeability
+漏話結合	ろうわげつごう		0	0	crosstalk coupling
+漏洩電流	ろうえいでんりゅう		0	0	leakage current
+	ワンド;ウォンド		0	0	wand|(riverine) lagoon; fluvial lagoon
+意味の関係理論	いみのかんけいりろん		0	0	relational theory of meaning
+意味原理	いみげんり		0	0	semantics principle
+意味部門	いみぶもん		0	0	semantic component
+意味役割	いみやくわり		0	0	semantic role
+意味上の主語	いみじょうのしゅご		0	0	sense subject
+意味上の目的語	いみじょうのもくてきご		0	0	sense object
+枠線	わくせん		0	0	grid-line (e.g. in spreadsheet); enclosing line
+	ワンウェイびん;ワンウェーびん;ワンウエイびん		0	0	one way bottle; non-returnable bottle
+	ワンレン		0	0	haircut of uniform length
+小マダム;子マダム	こマダム;コマダム		0	1	little madam; young and fashion-conscious woman married to a high-earning man
+小っこい;小い	ちっこい	i	0	1	very small
+意見書	いけんしょ		0	0	opinion in writing; written opinion; argument
+	ワイドニュース;ワイド・ニュース		0	0	news program; news programme
+	ワイドレンズ;ワイド・レンズ		0	0	wide-angle lens
+	ワンダン		0	0	down one out; one down
+	ワンツー;ワン・ツー		0	0	one-two punch
+和英辞書	わえいじしょ		0	0	Japanese-English dictionary
+小豆鱒	あずきます		0	0	rock cod; black-saddled grouper
+	ワイヴァーン;ワイバーン;ワイヴァン		0	0	wyvern (two-legged dragon); wivern
+意識下	いしきか		0	0	subconscious
+意見広告	いけんこうこく		0	0	protest advertising (on an issue by a pressure group)
+意匠権	いしょうけん		0	0	design right; right(s) to a design
+意匠登録	いしょうとうろく		0	0	registration of a design
+意味内容	いみないよう		0	0	semantic content (of a term); meaning (of a sentence)
+閏秒;うるう秒	うるうびょう		0	0	leap second
+夏期休暇	かききゅうか		0	0	summer vacation; summer holidays
+割引価格	わりびきかかく		0	0	reduced price
+割引切符	わりびききっぷ		0	0	reduced fare ticket; discount ticket
+規制解除	きせいかいじょ		0	0	deregulation; removal (easing) of (official) restrictions
+規制緩和	きせいかんわ		0	0	deregulation; removal (easing) of (official) restrictions; relaxation of regulations
+規則違反	きそくいはん		0	0	breach of the rules
+規定打席	きていだせき		0	0	regulation at batting
+小型乗用車	こがたじょうようしゃ		0	0	small (compact) car; minicar
+小股掬い	こまたすくい		0	0	over-thigh scooping body drop
+小品集	しょうひんしゅう		0	0	collection of literary sketches; sketch book
+随筆家;隨筆家	ずいひつか		0	0	essayist
+随筆集;隨筆集	ずいひつしゅう		0	0	collection of essays (miscellaneous writings, literary jottings, etc.)
+透明人間	とうめいにんげん		0	0	invisible person (in science fiction, etc.)
+福祉事業	ふくしじぎょう		0	0	welfare work
+和声学	わせいがく		0	0	harmonics
+和声法	わせいほう		0	0	law of harmony
+猥褻文書	わいせつぶんしょ		0	0	indecent writings; pornography
+公魚;若鷺;鰙	わかさぎ;ワカサギ		0	1	Japanese pond smelt (Hypomesus nipponensis)
+子安貝;小安貝	こやすがい;コヤスガイ		0	1	cowrie (esp. the chocolate cowrie, Mauritia mauritiana); cowry
+小鹿;子鹿	こじか		0	0	fawn
+若奥様;若奥さま	わかおくさま		0	0	young wife; young married woman
+序二段	じょにだん		1	0	jonidan (second lowest) division
+小臼歯	しょうきゅうし		0	0	premolar (tooth)
+小手投げ	こてなげ		1	0	armlock throw; forearm throw
+小選挙区	しょうせんきょく		5	0	small electoral district; single-member constituency
+小太鼓	こだいこ		0	0	small drum
+小料理屋	こりょうりや		0	0	small restaurant; eating house
+渡し込み	わたしこみ		0	0	technique of throwing one's opponent by pushing his chest while holding his thigh; thigh-grabbing push down
+分葱	わけぎ;ワケギ		0	1	Welsh onion (Allium wakegi); cibol; spring onion
+腕骨	わんこつ		0	0	wristbone; carpus; carpal bone
+笹;篠;小竹	ささ		4	0	bamboo grass; generally smaller species of running bamboo that do not shed their sheaths (e.g. Sasa spp.)
+序	じょ		0	0	order; ordering|beginning; start|foreword; preface; introduction|opening of a song (in gagaku or noh)
+小降り	こぶり		0	0	light rain; drizzle
+小判鮫	こばんざめ		0	1	remora; suckerfish; sharksucker (any fish of family Echeneidae)|live sharksucker (Echeneis naucrates)
+ワラント債	ワラントさい		0	0	warrant loan; bonds with warrants
+	ワーホリ		0	0	working holiday|person on a working holiday
+ワット時	ワットじ		0	0	watt hour
+意思能力	いしのうりょく		0	0	mental capacity
+意字	いじ		0	0	ideogram
+意識の流れ	いしきのながれ		0	0	stream of consciousness
+意識一般	いしきいっぱん		0	0	transcendental appreciation
+意識障害	いしきしょうがい		0	0	disturbance of consciousness
+意識喪失	いしきそうしつ		0	0	loss of consciousness
+意趣晴らし	いしゅばらし		0	0	revenge
+意地悪い	いじわるい	i	0	0	ill-natured; mean; nasty; sadistic
+閏日;うるう日	うるうび;じゅんじつ=閏日		0	0	leap day
+夏柑	なつかん		0	0	Chinese citron (Citrus natsudaidai)
+夏山冬里方式	なつやまふゆさとほうしき		0	0	rotated grazing
+夏水仙	なつずいせん		0	0	belladonnalily
+夏布団	なつぶとん		0	0	summer bedclothes
+夏緑樹林	かりょくじゅりん		0	0	summer green forest
+我が意を得たり;わが意を得たり	わがいをえたり		0	0	you've hit the nail on the head; that's just what I thought; that's exactly like I feel; that's exactly what I think, too
+我が世の春	わがよのはる		0	0	heyday; prime; one's glory; the height of one's prosperity
+我にもあらず;我にも非ず	われにもあらず		0	0	absentmindedly; in spite of oneself
+割れ目噴火	われめふんか		0	0	fissure eruption
+割引政策	わりびきせいさく		0	0	discount policy
+脇の下;わきの下;腋の下	わきのした		0	0	armpit; axilla
+夏日	なつび		1	0	hot summer day|day on which the temperature reaches at least 25 degrees Celsius
+小書き;小書	こがき		0	0	small script
+和西	わせい		0	0	Japanese-Spanish
+割と;割りと	わりと		3	0	relatively; comparatively
+福祉車両	ふくししゃりょう		0	0	vehicle for disabled persons; assistive vehicle
+小女子	こうなご;コウナゴ		1	0	young lancefish; young sand lance
+ワン切り	ワンぎり;ワンギリ		0	0	one-ring hang-up call (to receive a call back, oft. for scams); missed call for exchanging phone numbers; wangiri
+透視度	とうしど		0	0	horizontal transparency; clearness (of water); visibility (esp. for scuba diving)
+	ワールドワイドウェブ;ワールドワイドウェッブ;ワールドワイド・ウェブ;ワールドワイド・ウェッブ		0	0	World Wide Web; WWW
+	ワイルドカード;ワイルド・カード		0	0	wild card; wildcard
+ワン切り詐欺	ワンぎりさぎ		0	0	one-ring fraud
+意思決定過程;意志決定過程	いしけっていかてい		0	0	decision-making process
+意思表示カード	いしひょうじカード		0	0	donor card
+夏季オリンピック	かきオリンピック		0	0	Summer Olympics
+小規模金融	しょうきぼきんゆう		0	0	microfinance
+小切手外交	こぎってがいこう		0	0	checkbook diplomacy; chequebook diplomacy
+小売り市場	こうりいちば		0	0	retail market
+小売価格	こうりかかく		5	0	retail price
+小法廷	しょうほうてい		0	0	petty bench of the supreme court; small claims court
+福利厚生費	ふくりこうせいひ		0	0	welfare expense
+枠番連勝	わくばんれんしょう		0	0	bracket win (in horse-racing); bracket quinella
+橇;樏;欙	かんじき;カンジキ		0	1	snowshoes
+	わっ;ワッ		0	0	boo! (sound used to scare someone)|ugh (dissatisfaction, aggravation)|ulp (consternation)
+	ワルツ;ウォールツ		0	0	waltz
+小弯;小彎	しょうわん		0	0	lesser curvature (of the stomach); curvatura ventriculi minor
+弯入	わんにゅう		0	0	curved indentation (esp. in stomach)
+小節	こぶし		0	0	undulating melodic ornamentation or embellishment, esp. in folk and popular songs|unit of timber measurement
+和露	わろ		0	0	Japan and Russia; Japanese-Russian
+我が校;わが校	わがこう		0	0	our school; my school
+渡り蟹;渡蟹	わたりがに;わたりかに;ワタリガニ;ワタリカニ		0	1	swimming crab (Portunus trituberculatus); Japanese blue crab
+態とらしい	わざとらしい	i	0	1	unnatural; affected; studied; forced
+細切り;小間切り	こまぎり		0	0	chopping finely; slicing up finely|something chopped up finely
+若くして	わかくして		0	0	at a young age; while still young
+小うるさい	こうるさい	i	0	0	particular; hard to please; fussy
+小止み	こやみ;おやみ		0	0	lull (e.g. in the rain); break
+小型車	こがたしゃ		0	0	small car; compact car
+小動物	しょうどうぶつ		0	0	small animal
+小論文	しょうろんぶん		0	0	short essay; pamphlet; tract
+笑い掛ける;笑いかける	わらいかける	1	0	0	to smile (at); to grin (at)
+忘れかける	わすれかける	1	0	0	to start forgetting
+踏んだり蹴ったり	ふんだりけったり		0	0	having one misfortune after another; insult to injury
+儂;私	わし		0	1	I; me
+分かり出す	わかりだす	5	0	0	to take notice
+和平会談	わへいかいだん		0	0	peace conference; peace talks
+別れさせ屋	わかれさせや		0	0	professional relationship ender
+分かり辛い;分かりづらい	わかりづらい	i	0	0	difficult to understand
+小太刀	こだち		0	0	short sword; small sword
+径	けい;わたり		0	0	diameter
+小羽鵜	こばねう		0	0	short-winged cormorant
+透過モード	とうかモード		0	0	transparent mode
+透過率	とうかりつ		0	0	transmittance; permeability
+	わっと;ワッと;ワっと		0	0	suddenly and in a loud voice (e.g. sobbing)
+	ウェアウルフ;ワーウルフ;ウェアーウルフ		0	0	werewolf
+若い者頭;若者頭	わかいものがしら;わかものがしら=若者頭		0	0	functionary charged with training and organizing young wrestlers
+序二段格	じょにだんかく		0	0	referee officiating the second lowest division
+序ノ口格;序の口格	じょのくちかく		0	0	referee officiating the lowest division
+腕白相撲	わんぱくずもう		0	0	children's sumo
+腕白横綱	わんぱくよこづな		0	0	champion of children's sumo
+踏み俵	ふみだわら		0	0	bales forming the steps to climb onto the ring
+割かし;割りかし	わりかし		0	1	comparatively; quite; rather
+和暦	われき		0	0	Japanese calendar|Japanese imperial year
+意識を失う	いしきをうしなう	5	0	0	to lose consciousness
+若潮	わかしお		0	0	transitional tide between spring and neap tides
+若番	わかばん		0	0	lower number; lower numbers
+	わ		3	0	indicates emotion or admiration|indicates emphasis|I; me|wah!|boo!
+意思疎通;意志疎通	いしそつう		3	0	(coming to a) mutual understanding; understanding each other
+意匠惨憺	いしょうさんたん		0	0	taxing one's ingenuity in devising something; agonizing over designing or creating something; making strenuous efforts to devise good ways and means to do something
+鶏口牛後	けいこうぎゅうご		0	0	better to be the beak of a rooster than the rump of a bull; better to be the leader of a small group than a subordinate in a large organization; better to be a big fish in a little pond than a little fish in a big pond
+鶏鳴狗盗	けいめいくとう		0	0	person who resorts to petty tricks; person of small caliber who is only capable of petty tricks
+小国寡民	しょうこくかみん		0	0	small country with a small population (The Chinese philosopher Lao-tze's ideal of a state)
+小人閑居	しょうじんかんきょ		0	0	a small-minded person being idle (tends to do evil)
+和光同塵	わこうどうじん		0	0	mingling with the world by hiding one's true talent or knowledge; living a quiet life by effacing oneself
+山葵田	わさびでん		0	0	wetland wasabi terrace
+我が子;わが子	わがこ		0	0	one's own child; one's own children
+閏	うるう		0	1	embolism; intercalation
+式神;識神;職神	しきがみ		0	0	form of magic or divination (e.g. animating objects to act as the sorcerer's agent)
+訳がない;わけが無い;訳が無い	わけがない	i	3	1	there is no way that ...|easy; simple
+我を忘れる;われを忘れる	われをわすれる	1	0	0	to forget oneself; to lose control of oneself
+分かり合う	わかりあう	5	0	0	to understand (each other); to comprehend
+笑い川蝉;笑い翡翠;笑翡翠	わらいかわせみ;ワライカワセミ		0	1	laughing kookaburra (Dacelo novaeguineae)
+笑い鴎	わらいかもめ;ワライカモメ		0	1	laughing gull (Leucophaeus atricilla)
+意見具申	いけんぐしん		0	0	offering one's opinion (to someone on something)
+意識過剰	いしきかじょう		0	0	hyperconsciousness; too great a sense (of); something being only one's imagination; letting imagination run away with one
+意識転換	いしきてんかん		0	0	change in mentality; changing one's way of thinking; adjusting psychologically to shifting circumstances
+意識変革	いしきへんかく		0	0	radical change in mentality; radically changing one's way of thinking; radical change in consciousness
+意識朦朧;意識もうろう	いしきもうろう		0	0	being in a hazy state; being only half conscious; feeling dopey
+意志堅固	いしけんご		0	0	strong determination; strong-willed; having strong will power; firmness of purpose
+意趣遺恨	いしゅいこん		0	0	grudge; spite; malice; rancor
+意欲満々;意欲満満	いよくまんまん		0	0	full of zeal; highly motivated; very eager
+規矩準縄	きくじゅんじょう		0	0	rules and standards; norms; criteria
+鶏群一鶴	けいぐんいっかく		0	0	a swan among ducklings; a diamond among stones; a great figure among the common run of men
+昏迷状態	こんめいじょうたい		0	0	befuddled (bewildered, confused) state; stupor
+小夜時雨	さよしぐれ		0	0	light shower on a night in late autumn and early winter
+小心姑息	しょうしんこそく		0	0	timid and evasive (person); timid and makeshift (approach, measure, etc.)
+小身微禄	しょうしんびろく		0	0	(in) a humble position with a small stipend
+随喜渇仰	ずいきかつごう		0	0	worship with adoration; ardent admiration
+随伴現象	ずいはんげんしょう		0	0	epiphenomenon
+福祉商法	ふくししょうほう		0	0	unscrupulous business practices based on an appeal to one's social conscience; sales methods in which someone falsely claims to represent a charitable organization
+福徳円満	ふくとくえんまん		0	0	being perfectly happy and prosperous; wealth and happiness
+伏竜鳳雛	ふくりょうほうすう		0	0	gifted young person who shows much promise; unrecognized genius; great person whose talent is hidden under a bushel
+脇見運転;わき見運転	わきみうんてん		0	0	looking aside while driving; taking one's eyes off the road ahead while driving
+和敬清寂;和敬静寂	わけいせいじゃく		0	0	harmony, respect, purity and tranquility; the four most important elements of the tea ceremony
+和食回帰	わしょくかいき		0	0	revival of Japanese food
+話題沸騰	わだいふっとう		0	0	being much talked about; creating a stir; being the talk of town
+和衷協同	わちゅうきょうどう		0	0	harmonious cooperation; close cooperation
+吾唯足知	われただたるをしる		0	0	I am content with what I am (have); Rich is the person who is content with what he is
+腕白小僧	わんぱくこぞう		0	0	naughty boy; mischievous boy; little rascal; brat
+腕白仲間	わんぱくなかま		0	0	group (gang) of naughty (mischievous) boys
+腕白坊主	わんぱくぼうず		0	0	naughty boy; mischievous boy; little rascal; brat
+腕力沙汰;腕力ざた	わんりょくざた		0	0	resorting (coming) to fisticuffs; coming to blows; settling with violence
+小中学校	しょうちゅうがっこう		0	0	elementary and middle schools
+蟠る	わだかまる	5	0	1	to lurk; to hover in the background|to be coiled up; to stretch tortuously
+訳ではない;訳では無い;わけでは無い	わけではない		3	1	it does not mean that ...; I don't mean that ...; it is not the case that...
+訳にはいきません	わけにはいきません		0	1	impossible to do (although wants to)
+訳にはいかない;わけには行かない;訳には行かない	わけにはいかない		0	1	cannot (due to external circumstances); cannot afford to; must not; impossible to
+	ワイドロー		0	0	wide-low (description of a small truck)
+小鱒	こます		0	0	baby trout; troutling
+小倉あん;小倉餡	おぐらあん		0	0	sweet adzuki bean paste made of a mixture of mashed and whole beans
+小倉百人一首	おぐらひゃくにんいっしゅ		0	0	Ogura Anthology of One Hundred Tanka by One Hundred Poets
+楓;槭樹;蛙手;鶏冠木	かえで=楓,槭樹;かえるで=楓,蛙手,鶏冠木;カエデ		0	0	maple (tree) (Acer spp.)
+小柄	しょうへい		0	0	sterigma
+圏域	けんいき		0	0	sphere (e.g. of knowledge, influence)
+悪びれずに	わるびれずに		0	0	calmly; with good grace
+輪をかける;輪を掛ける	わをかける	1	0	0	to exceed; to be even more (so); to exaggerate
+夏椿	なつつばき;ナツツバキ		0	1	Japanese stewartia (Stewartia pseudocamellia)
+夏櫨	なつはぜ;ナツハゼ		0	1	oldham blueberry (Vaccinium oldhamii)
+小檀;小真弓	こまゆみ;コマユミ		0	0	spindle tree; euonymus alatus f. ciliatodentatus
+小楢	こなら;コナラ		0	1	konara oak (Quercus serrata); pin oak
+小峰楓	こみねかえで;コミネカエデ		0	0	garden maple; komine maple; acer micranthum
+小葉団扇楓	こはうちわかえで;コハウチワカエデ		0	0	Siebold maple; acer sieboldianum
+我関せず	われかんせず		0	0	no concern of mine; nothing to do with me
+小まめ;小マメ;小忠実	こまめ=小まめ,小忠実;こマメ=小マメ		0	1	diligent; earnest; attentive to detail; brisk (working, moving)
+輪っぱ	わっぱ;ワッパ		0	0	circular bento box|something ring-shaped|handcuffs
+輪っか	わっか		0	0	ring; loop (of rope)|halo (of an angel)
+	ワゴンモール		0	0	plastic moulding over cables to prevent damage by wheels; cable protector
+	わんさガール		0	0	small-part actress; female extras
+	ワンサイドゲーム;ワンサイド・ゲーム		0	0	one-sided game
+苧環;小田巻	おだまき;オダマキ		0	1	fan columbine (Aquilegia flabellata)|hemp yarn wound into a hollow ball|egg custard dish on a base of udon noodles
+	わんさ;わんさか		0	0	in swarms; in great crowds
+	ワンパターン;ワンパタン;ワン・パターン;ワン・パタン		0	0	predictable; repetitive; being in a rut; set in one's ways
+小部分	しょうぶぶん		0	0	small part (of the whole)
+小企業	しょうきぎょう		0	0	small business; small company
+小部屋	こべや		0	0	small room; closet; cubicle; booth
+小家族化	しょうかぞくか		0	0	shrinking family (size)
+小象	こぞう		0	0	young elephant; baby elephant
+小取り回し;小取回し;小取回	ことりまわし;こどりまわし		0	0	lively or quick witted person
+私	あっし;わっし		0	0	I; me
+小熊;子熊	こぐま		0	0	small bear; bear cub
+意	い		0	0	feelings; thoughts|meaning
+透過画像	とうかがぞう		0	0	computer image with a transparent background|transmission image (X-ray image, etc.)
+小テスト	しょうテスト		0	0	quiz; short test; mini test
+意味深	いみしん;いみぶか		0	0	with profound (often hidden) meaning; pregnant with significance; meaningful; suggestive
+小京都	しょうきょうと		0	0	Little Kyoto; small town with historical features reminiscent of Kyoto
+小	しょう		3	0	smallness; small item|short month (i.e. having fewer than 31 days)|elementary school|smaller (of two things, places, etc. with the same name); inferior|younger (of two people with the same name); junior
+割れ鍋に綴じ蓋;破れ鍋に綴じ蓋;破鍋に綴蓋;割れ鍋に閉じ蓋	われなべにとじぶた		0	0	there is a suitable spouse for everyone; every Jack has his Jill; a mended lid for a cracked pot
+	ワンアウト;ワンナウト;ワン・アウト		0	0	one out
+藁草履	わらぞうり		0	0	straw zori
+	わなわな		0	0	trembling from fear; trembling all over
+小さめ;小さ目	ちいさめ		0	0	smallish; on the small side
+伏長;伏せ長	ふせなが		0	0	going (e.g. of a flight of stairs); length
+	わあ;わあっ;わっ		0	0	wow!; oh!; eek!; gee!|yeah!; alright!; hurray!|waah!; boohoo!
+笏	しゃく		0	0	shaku (flat wooden or ivory baton carried in the right hand when in ceremonial imperial or Shinto garb)
+小鰺刺	こあじさし;コアジサシ		0	0	little tern (the official bird of Chiba); sterna albifrons
+和銅	わどう		0	0	Wadō era (708.1.11-715.9.2)
+わが社;我が社;我社	わがしゃ		0	0	our company; my company
+小堀流	こぼりりゅう		0	0	kobori; swimming while wearing armor
+和名抄;倭名鈔	わみょうしょう		0	0	Wamyōruijushō (famous Heian-period Japanese dictionary)
+倭名類聚鈔	わみょうるいじゅしょう		0	0	Wamyōruijushō (famous Heian-period Japanese dictionary)
+脇侍;脇士;夾侍;挟侍	わきじ=脇侍,脇士;きょうじ		0	0	flanking image (e.g. in a Buddha triad)
+脇寺	わきでら		0	0	sub-temple; affiliated temple
+小籠包	ショウロンポウ;ショーロンポー;シャオロンパ		0	0	xiaolongbao (eastern Chinese steamed bun); soup dumpling
+伏鉢;覆鉢	ふくばち		0	0	fukubachi; inverted bowl that sits above the base of a pagoda finial
+和様	わよう		0	0	(traditional) Japanese style
+小括弧;小かっこ;小カッコ	しょうかっこ=小括弧,小かっこ;しょうカッコ=小カッコ		0	0	parentheses; parenthesis; (round) brackets
+小括	しょうかつ		0	0	summary (e.g. in a thesis); summation
+規制改革担当大臣	きせいかいかくたんとうだいじん		0	0	State Minister in Charge of Regulatory Reform
+規制改革	きせいかいかく		0	0	regulatory reform
+小ちゃい	ちいちゃい	i	0	0	small; little; tiny
+矮惑星	わいわくせい		0	0	dwarf planet
+話	わ		0	0	counter for stories, episodes of TV series, etc.
+氏	し		4	0	Mr; Mrs; Ms; Miss|clan|he; him|counter for people
+私雨	わたくしあめ		0	0	local rainfall (esp. at the top of a mountain); isolated showers
+規則通り;規則どおり	きそくどおり		0	0	by the rules
+笑い転げる;笑いころげる	わらいころげる	1	0	0	to roll about with laughter; to be convulsed with laughter; to laugh one's head off
+割引率	わりびきりつ		0	0	discount rate
+小児性愛	しょうにせいあい		0	0	paedophilia; pedophilia; pederosis
+踏ん切り	ふんぎり		0	0	determination; decision
+訳あって	わけあって		0	0	for some (unspecified) reason
+纏る	まつる	5	0	0	to blindstitch the inside of a fold with (equally spaced) threadings (i.e. pulling shoe lacing tight)
+意表外	いひょうがい		0	0	unexpected; surprising
+	わあわあ		0	0	loudly (wailing, making a noise, etc.)
+和算	わさん		0	0	Japanese mathematics; mathematics developed in Japan
+圏論	けんろん		0	0	category theory
+	わや;わいや		0	0	unreasonable; absurd; irrational; confused|very
+	わやく		0	0	trickery
+小便器	しょうべんき		0	0	urinal
+割り勘勝ち;割勘勝ち	わりかんがち		0	0	"winner" of a meal paid for by dutch treat (i.e. the person who eats the most)
+割り勘負け;割勘負け	わりかんまけ		0	0	"loser" of a meal paid for by dutch treat (i.e. the person who eats the least)
+夏山冬里	なつやまふゆさと		0	0	pasturing cattle in summer and feeding them indoors during winter; rotated grazing
+夏至祭	げしまつり;げしさい		0	0	midsummer feast; summer solstice celebration; St John's day
+小股の切れ上がった	こまたのきれあがった		0	0	(of a woman) slender and smartly shaped
+若い燕;若いツバメ	わかいつばめ=若い燕;わかいツバメ=若いツバメ		0	0	young lover of an older woman; boy toy
+小手返し	こてがえし		0	0	Aikido technique, wherein the opponent is brought down by twisting his or her arm away from the body
+	ワイドスクリーン;ワイド・スクリーン		0	0	widescreen
+意欲的	いよくてき		0	0	ambitious; motivated; willful
+割に合う;割にあう;割りに合う	わりにあう	5	0	0	to be worth it; to pay
+割の悪い;割りの悪い	わりのわるい	i	0	0	unprofitable; disadvantageous; not worth it
+割を食う	わりをくう	5	0	0	to be put at a disadvantage; to get the short end of the stick
+意気天を衝く	いきてんをつく	5	0	0	to be in high spirits
+意気に感じる	いきにかんじる	1	0	0	to be positively affected by someone's strength of spirit
+意気に燃える	いきにもえる	1	0	0	to be fired up with enthusiasm for accomplishing something
+径間;渡り間	けいかん=径間;わたりま		0	0	distance between two points; distance between opposite supports of arch, bridge; span
+	ワンコール;ワン・コール		0	0	one-ring scam|one ring; disconnecting a call after one ring has gone through
+蟠り	わだかまり		0	1	cares; ill feeling; reserve
+わんぱく盛り;腕白盛り	わんぱくざかり		0	0	(at the) peak of mischievousness; little demon (of children)
+小型武器	こがたぶき		0	0	small arms; light weapons
+小型球形ウイルス	こがたきゅうけいウイルス		0	0	small round structured virus; SRSV
+小首を傾げる;小首をかしげる	こくびをかしげる	1	0	0	to bend one's head slightly to one side; to look slightly doubtful
+我に返る	われにかえる	5	0	0	to come to one's senses|to calm down
+侘び寂び;侘寂;詫び寂び	わびさび;ワビサビ		0	1	wabi-sabi; aesthetic sense in Japanese art centered on the acceptance of transience and imperfection
+規則性	きそくせい		0	0	regularity
+訳知り顔;わけ知り顔	わけしりがお		0	0	know-it-all airs; I-know-how-it-is look
+	ワンダフル;ワンダホー;ワンダーホー		3	0	wonderful
+福祉心理学	ふくししんりがく		0	0	psychology for human services
+	ワーキングメモリー;ワーキング・メモリー		0	0	working memory
+罠網	わなみ		0	0	snare
+若気の至り	わかげのいたり		0	0	youthful indiscretion; youthful enthusiasm; youthful excess
+草鞋を脱ぐ;わらじを脱ぐ	わらじをぬぐ	5	0	0	to complete one's journey
+椀子蕎麦;椀子そば	わんこそば		0	1	soba noodles in broth served continuously so that the guest or customer never has an empty bowl
+小康状態	しょうこうじょうたい		0	0	state of reduced activity; lull; state of abeyance; stable condition
+	ワープロソフト;ワープロ・ソフト		0	0	word processing software
+小選挙区比例代表並立制	しょうせんきょくひれいだいひょうへいりつせい		0	0	electoral system comprised of single-seat constituencies and proportionally represented multiple-seat constituencies
+意味不明	いみふめい		3	0	of uncertain meaning; ambiguous; cryptic; nonsensical
+踏み殺す;踏殺す	ふみころす	5	0	0	to trample to death; to kill underfoot
+	ワピチ		0	0	wapiti (Cervus canadensis); elk
+まとめ買い;纏め買い	まとめがい		0	0	collecting together and buying; doing a big shop
+式年遷宮	しきねんせんぐう		0	0	construction of a new shrine and transfer of the enshrined object from the old to the new, occurring at a regular, preordained time
+小さな	ちいさな		3	0	small; little; tiny
+小泉チルドレン	こいずみチルドレン		0	0	the 83 new LDP members of parliament elected in the Sept. 2005 general election; children of (Junichiro) Koizumi
+鶏がら;鶏ガラ;鳥ガラ;鳥がら;鳥殻;鶏殻	とりがら=鶏がら,鳥がら,鳥殻,鶏殻;とりガラ=鶏ガラ,鳥ガラ		0	0	chicken bones; chicken carcass
+透かしっ屁	すかしっぺ		0	1	silent fart
+小褄取り;小褄取	こづまとり;こづまどり		0	0	rear toe pick
+小手捻り	こてひねり		0	0	arm-locking twist down
+割り出し;割出し	わりだし		0	0	upper-arm force out
+踏み出し	ふみだし		0	0	rear step out
+ワイン色	ワインいろ		0	0	burgundy (red)
+意表を突く;意表をつく	いひょうをつく	5	0	0	to take (someone) by surprise; to do something unexpected
+	ワンセット;ワン・セット		0	0	one set
+	ワンセグ		3	0	1seg (Japanese terrestrial digital broadcasting service for mobile devices)
+小父	おじ		0	1	old man; mister
+小母	おば		0	1	old lady; ma'am
+小吉	しょうきち		0	0	slightly good luck (as a fortune telling result)
+椀盛り;椀盛	わんもり		0	0	food cooked by boiling or stewing
+藁しべ;藁稭	わらしべ		0	0	central stalk of a dried rice plant
+意味をなさない	いみをなさない		0	0	not making sense; meaningless
+意味をなす;意味を成す	いみをなす	5	0	0	to make sense; to be meaningful
+	ワインテイスティング;ワイン・テイスティング		0	0	wine tasting
+意識調査	いしきちょうさ		3	0	attitude survey; opinion poll
+小売値	こうりね		0	0	retail price
+透視性	とうしせい		0	0	transparency
+若者好き	わかものずき		0	0	being fond of young people|being popular with young people
+惑星探査	わくせいたんさ		0	0	planetary exploration
+割引料金	わりびきりょうきん		0	0	discount; reduced rate
+規則動詞	きそくどうし		0	0	regular verb
+和仏	わふつ		0	0	Japanese-French (e.g. dictionary)
+和仏辞典	わふつじてん		0	0	Japanese-French dictionary
+小鷺	こさぎ		0	1	little egret (Egretta garzetta)
+小篆	しょうてん		0	0	small seal script (arising during China's Warring States period)
+宏池会	こうちかい		0	0	Kōchikai (political faction of the LDP)
+わたし的;私的	わたしてき		0	0	my personal (e.g. opinion)
+話題になる	わだいになる	5	0	0	to be in the news; to be talked about; to become a popular topic of conversation; to become the talk of the town
+意を決する	いをけっする	s	0	0	to resolve; to ready (oneself); to make up one's mind
+笑う門には福来る;笑う門には福来たる	わらうかどにはふくきたる		0	0	laugh and grow fat; good fortune and happiness will come to the home of those who smile
+渡る世間に鬼はない;渡る世間に鬼は無い	わたるせけんにおにはない		0	0	all people aren't evil; don't distrust everyone; there is kindness to be found everywhere
+渡りに船	わたりにふね		0	0	godsend; lifesaver; timely offer; windfall
+小	こ		2	0	small; little; slight|slightly less than; just about|somewhat; somehow|minor; petty
+瘧	おこり;わらわやみ		0	0	ague; intermittent fever; the shakes; malarial fever (old name)
+	ワンラインダイヤグラム;ワン・ライン・ダイヤグラム		0	0	one-line diagram
+圏谷	けんこく		0	0	cirque; corrie; cwm
+	ワンコイン		0	0	one-coin (i.e. able to be paid for with only one coin, esp. a 500-yen coin, sometimes a 100-yen coin); costing 500 yen; costing 100 yen
+意に介する	いにかいする	s	0	0	to mind; to care; to worry
+割込通話	わりこみつうわ		0	0	call-waiting (phone option)
+若い時の苦労は買うてもせよ;若いときの苦労は買うてもせよ	わかいときのくろうはこうてもせよ		0	0	spare no effort while you are young; heavy work in youth is quiet rest in old age
+分かんない;分んない;解んない;判んない	わかんない	i	0	0	not understanding; not knowing
+ワンクリック詐欺	ワンクリックさぎ		0	0	one-click fraud (online fraud and extortion technique often used by spammers)
+	ワイヤゲージ;ワイヤ・ゲージ		0	0	wire gauge
+	ワイヤロープ;ワイヤーロープ;ワイヤ・ロープ;ワイヤー・ロープ		0	0	wire rope
+	ワイピング		0	0	wiping
+	ワンクール;ワン・クール		0	0	one run of a television series
+若女将	わかおかみ		0	0	proprietress-to-be of a Japanese inn or restaurant
+渡し箸	わたしばし		0	0	resting one's chopsticks across the top of one's bowl (a breach of etiquette)
+渡り箸	わたりばし		0	0	using one's chopsticks to jump from side dish to side dish without pausing to eat rice in between (a breach of etiquette)
+規模に関する収穫	きぼにかんするしゅうかく		0	0	returns to scale
+規範的経済学	きはんてきけいざいがく		0	0	normative economics
+	ワイルドフラワー		0	0	wildflower
+小バエ;小蠅;小蝿	こばえ=小蠅,小蝿;こバエ=小バエ;コバエ		0	1	small household fly (e.g. fruit fly)
+割れ鐘のような声;破れ鐘のような声;われ鐘のような声	われがねのようなこえ		0	0	resounding voice; thunderous voice
+福岡	ふくおか		3	0	Fukuoka (city, prefecture)
+我思う故に我あり;我思うゆえに我あり;我思う故に我在り;我思う故に我有り	われおもうゆえにわれあり		0	0	I think, therefore I am; cogito, ergo sum
+小雨決行;少雨決行	しょううけっこう		0	0	canceled only in case of heavy rain
+	ワーキングドッグ;ワーキング・ドッグ		0	0	working dog (police dog, guide dog, etc.)
+渡鴉;渡り烏;渡烏	わたりがらす;ワタリガラス		0	1	common raven (Corvus corax)
+小児麻酔	しょうにますい		0	0	pediatric anesthesia
+小笠和大蝙蝠	おがさわおおこうもり;オガサワオオコウモリ		0	1	Bonin flying fox (Pteropus pselaphon)
+若虫	わかむし		0	0	nymph (immature form of an insect)
+輪紋海豹	わもんあざらし;ワモンアザラシ		0	1	ringed seal (Pusa hispida)
+小鰭巨頭	こびれごんどう;コビレゴンドウ		0	1	short-finned pilot whale (Globicephala macrorhyncus)
+小豆象虫	あずきぞうむし;アズキゾウムシ		0	1	adzuki bean weevil (Callosobruchus chinensis)
+小網座	こあみざ		0	0	Reticulum (constellation); the Reticle
+	ワンルームアパート;ワン・ルーム・アパート		0	0	studio apartment; bed-sitter
+分からん	わからん		0	0	I don't know
+	ワームホール		0	0	wormhole
+	ワディ;ワジ		0	0	wadi; river bed (usu. dry); arroyo
+小信天翁	こあほうどり;コアホウドリ		0	1	Laysan albatross (Diomedea immutabilis)
+渡信天翁	わたりあほうどり;ワタリアホウドリ		0	1	wandering albatross (Diomedea exulans)
+綰ねる	わがねる	1	0	0	to bend into a loop (wire, hair, etc.)
+綏撫	すいぶ;ずいぶ		0	0	lulled into peacefulness; comforted and consoled
+冏構え	けいがまえ		0	1	kanji radical 13 ("upside-down box")
+ワ冠	ワかんむり		0	0	kanji radical "wa" or "covering" at top (radical 14)
+式構え	しきがまえ		0	0	kanji "ceremony" radical (radical 56)
+わいせつ罪;猥褻罪	わいせつざい		0	0	criminal indecency
+小松引き	こまつひき		0	0	collecting herbs and pulling out young pine trees by the roots (annual event held on the first day of the Rat in the New Year)
+嚠喨;瀏亮	りゅうりょう		0	0	clear and resounding (as a voice or musical instrument)
+小衣蛾	こいが;コイガ		0	1	common clothes moth (Tineola biselliella)
+小満	しょうまん		0	0	"grain full" solar term (approx. May 21)
+小暑	しょうしょ		0	0	"minor heat" solar term (approx. July 7)
+小雪	しょうせつ		0	0	"minor snow" solar term (approx. November 22)
+童部	わらわべ		0	0	child servant; temple page|my (young or child-like) wife|young slacker (who has not yet attained adulthood)
+忘れ草;萱草	わすれぐさ		0	1	Hemerocallis fulva var. kwanso (variety of daylily)|tobacco
+小紐	こひも		0	0	small strap tied at the waist of a hanpi
+忘れ緒;忘緒	わすれお		0	0	decorative gauze strap that hangs from the front left side of the kohimo when tying closed one's hanpi
+小貝	こがい		0	0	small shell; small shellfish|kanji "shell" radical at left
+早稲田	わせだ;わさだ		0	0	field of early-blooming (or ripening) rice
+昏冥	こんめい		0	0	darkness; gloom
+	ワンランク;ワン・ランク		0	0	one rank; one grade
+	ワインセラー;ワイン・セラー		0	0	wine cellar
+鷲木菟	わしみみずく;ワシミミズク		0	1	Eurasian eagle owl (Bubo bubo)
+	ワインバー;ワイン・バー		0	0	wine bar
+	ワインディングロード;ワインディング・ロード		0	0	winding road
+	ワインビネガー;ワイン・ビネガー		0	0	wine vinegar
+	ワインラック;ワイン・ラック		0	0	wine rack
+小笠原流	おがさわらりゅう		0	0	Ogasawara-ryu (school of etiquette)|punctilious etiquette|Ogasawara-ryu (school of archery, incl. horseback archery)|Ogasawara-ryu (school of military strategy)
+小発作	しょうほっさ		0	0	petit mal (seizure)
+小瑠璃	こるり;コルリ		0	1	Siberian blue robin (Luscinia cyane)
+小葦切	こよしきり;コヨシキリ		0	1	black-browed reed warbler (Acrocephalus bistrigiceps)
+小千鳥	こちどり;コチドリ		0	1	little ringed plover (Charadrius dubius)
+小夜鳴き鳥;小夜啼鳥	さよなきどり;サヨナキドリ		0	1	nightingale (Luscinia megarhynchos)
+夏茱萸;夏胡頽子	なつぐみ;ナツグミ		0	1	goumi (species of oleaster, Elaeagnus multiflora); cherry silverberry
+輪尾狐猿	わおきつねざる;ワオキツネザル		0	1	ring-tailed lemur (Lemur catta)
+若;稚	わか		0	0	youth|child (esp. of the young son of someone of high social standing)|young; new
+割り干し大根;割干し大根;割干大根	わりぼしだいこん		0	0	strips of daikon sliced the long way and dried
+割り干し;割干し;割干	わりぼし		0	0	strips of daikon sliced the long way and dried
+わらび粉;蕨粉	わらびこ		0	0	bracken starch (starch produced from the rhizomes of bracken)
+わらび糊;蕨糊	わらびのり		0	1	type of glue produced from bracken starch
+わらび餅;蕨餅	わらびもち		0	0	bracken-starch dumpling; type of dumpling traditionally made using bracken starch
+	ワールドワイド		0	0	worldwide
+輪紋ゴキブリ	わもんゴキブリ;ワモンゴキブリ		0	1	American cockroach (Periplaneta americana)
+	ワーキングマザー;ワーキング・マザー		0	0	working mother
+小胞体	しょうほうたい		0	0	endoplasmic reticulum
+ワッハーブ派	ワッハーブは		0	0	Wahhabism; Wahabism (orthodox Sunni sect of Islam)
+我が妻;我が夫	わがつま		0	0	my spouse (esp. used to refer to one's wife); my wife; my husband
+輪虫	わむし;ワムシ		0	1	rotifer
+小児病院	しょうにびょういん		0	0	children's hospital; pediatric hospital
+	わい;わえ		0	0	indicates emotion
+詫びをいれる;詫びを入れる	わびをいれる	1	0	0	to make an apology
+福音史家	ふくいんしか		0	0	evangelist (i.e. Matthew, Mark, Luke or John)
+福音主義	ふくいんしゅぎ		0	0	evangelicalism|evangelism
+和琴	わごん		0	0	wagon; yamatogoto; six-stringed native Japanese zither
+小茄子	こなすび		0	0	small eggplant|Japanese yellow loosestrife (Lysimachia japonica)
+夏の月	なつのつき		0	0	the (cool) summer moon
+小杉	こすぎ		0	0	thin Japanese paper (used as tissue during the Edo period)
+和解離婚	わかいりこん		0	0	divorce by settlement
+割引が効く	わりびきがきく	5	0	0	to be able to get a (type of) discount
+	ワルキューレ;ヴァルキューレ;ヴァルキュリヤ;ワルキュリエ		0	0	Valkyrie
+ワッセルマン反応	ワッセルマンはんのう		0	0	Wassermann reaction
+	ワクフ		0	0	waqf (Muslim endowment)
+話題作	わだいさく		0	0	much-discussed work (book, film, etc.)
+別れ会	わかれかい		0	0	farewell party
+目木;小蘗	めぎ;メギ		0	1	Japanese barberry (Berberis thunbergii)
+悪茄子	わるなすび;ワルナスビ		0	1	Carolina horsenettle (Solanum carolinense)
+私	わい;わて		0	0	you
+小口径	しょうこうけい		0	0	small calibre; small caliber
+万子;萬子	ワンズ;マンズ;ワンツ		0	1	character tiles
+小っちゃな	ちっちゃな;チッチャな		0	1	tiny; little; wee
+小鷹	こたか		0	0	small hawk or falcon (used for hunting)|falconry (using small hawks or falcons)
+小鷹狩;小鷹狩り	こたかがり		0	0	falconry (using small hawks or falcons)
+小長元坊	こちょうげんぼう;コチョウゲンボウ		0	1	merlin (Falco columbarius); pigeon hawk
+	ワロス		0	0	LOL; haha
+小胞子	しょうほうし		0	0	microspore
+小胞子嚢	しょうほうしのう		0	0	microsporangium
+随意契約	ずいいけいやく		0	0	negotiated contract; limited tender contract
+小雅	しょうが		0	0	minor festal song (subgenre of the Shi Jing)
+綿羽	わたばね;めんう		0	0	plumule; down feather
+小人河馬	こびとかば;コビトカバ		0	1	pygmy hippopotamus (Choeropsis liberiensis)
+瓠;瓢;匏	ふくべ;ひょう=瓢		0	1	Lagenaria siceraria var. gourda (variety of bottle gourd); gourd (container) made from its fruit|Lagenaria siceraria var. depressa (variety of bottle gourd)
+瓠;匏;瓢	ひさご;ひさこ;ひさ=瓠;ひょう=瓢		0	0	dried gourd, used as flask
+小悪魔	こあくま		0	0	(young) seductress; temptress|little devil; imp
+脇付	わきづけ		0	0	any of a number of respectful terms written after the addressee's name in a formal letter
+小上がり;小上り	こあがり		0	0	raised tatami-floored seating area (usu. in a Japanese restaurant); small separate dining room
+Ｙ染色体アダム	ワイせんしょくたいアダム		0	0	Y-chromosomal Adam
+Ｙ染色体	ワイせんしょくたい		0	0	Y chromosome
+式叉摩那	しきしゃまな		0	0	probationary nun (undergoing a two-year probationary period before receiving ordainment)
+	ワカモレ;ワカモーレ;グワカモーレ;グワカモレ		0	0	guacamole
+訳じゃない	わけじゃない		3	1	it does not mean that ...; I don't mean that ...; it is not the case that
+腋芽;脇芽;わき芽	えきが=腋芽;わきめ		0	0	axillary bud; lateral bud
+ワインバーグサラム理論	ワインバーグサラムりろん		0	0	Weinberg-Salam theory
+意味が通る	いみがとおる	5	0	0	to be comprehensible
+意味が通じる	いみがつうじる	1	0	0	to be comprehensible
+意味不	いみふ;イミフ		0	0	of uncertain meaning; ambiguous; cryptic; nonsensical
+和声的短音階	わせいてきたんおんかい		0	0	harmonic minor scale
+病葉	わくらば		0	0	blighted leaves; diseased leaves
+枠物語	わくものがたり		0	0	frame story; frame narrative; frame tale
+夏越の祓;夏越しの祓;名越しの祓	なごしのはらえ		0	0	summer purification rites (held at shrines on the last day of the 6th lunar month)
+式部職	しきぶしょく		0	0	Board of Ceremonies (part of the Imperial Household Agency)
+小幣;小麻	こぬさ		0	0	thinly cut hemp or paper mixed with rice (scattered as an offering to the gods)
+式年	しきねん		0	0	year in which an imperial memorial ceremony is held (the 3rd, 5th, 10th 20th, 50th and 100th years after death and every 100 years thereafter)
+式年祭	しきねんさい		0	0	imperial memorial ceremony (held on the anniversary of the emperor's or empress's death, on fixed years)
+式年遷宮祭	しきねんせんぐうさい		0	0	fixed-interval transfer ceremony (wherein a shrine's sacred object is transferred to a newly constructed main hall)
+	わかし;ワカシ		0	0	young Japanese amberjack
+氏文	うじぶみ		0	0	ancient clan record (incl. their origins, their achievements, etc.)
+意にかなう;意に適う;意に叶う	いにかなう	5	0	0	to satisfy (one); to meet (one's) desire
+意思確認書	いしかくにんしょ		0	0	letter of intent
+小中学生	しょうちゅうがくせい		3	0	elementary and middle school pupils
+和集合	わしゅうごう		0	0	union
+子ぎつね;子狐;子ギツネ;小狐;小ギツネ	こぎつね=子ぎつね,子狐,小狐;こギツネ=子ギツネ,小ギツネ;コギツネ		0	0	fox cub; little fox; small fox; juvenile fox
+意志未来	いしみらい		0	0	volitional future
+夏	か		0	0	Xia dynasty (China, perhaps c. 2070-1600 BCE, perhaps mythological); Hsia dynasty
+若き	わかき		0	0	young person; youth|young
+夏官	かかん		0	0	Ministry of War (Zhou-dynasty China)
+吏部;李部	りぶ;りほう		0	0	Ministry of Personnel (Tang-dynasty China)
+小人ペンギン	こびとペンギン;コビトペンギン		0	1	little penguin (Eudyptula minor); fairy penguin
+小惑星帯	しょうわくせいたい		0	0	asteroid belt
+小鼓	こつづみ;しょうこ		0	0	small hand drum
+ワゴン車	ワゴンしゃ		0	0	station wagon; estate car|minivan; people carrier
+若鮎	わかあゆ;わかゆ		0	0	young sweetfish
+小エビ;小海老;小蝦	こエビ=小エビ;こえび=小海老,小蝦;コエビ		0	0	shrimp (infraorder Caridea)|small shrimp, prawn or lobster
+小啄木鳥;小啄木	こげら;コゲラ		0	1	pygmy woodpecker (Dendrocopos kizuki)
+戯奴	わけ		0	0	you
+小室	こむろ		0	0	areole
+小走り	こばしり		0	0	trot; half run; jog|girl in charge of menial tasks in a samurai family
+和洋中	わようちゅう		0	0	Japanese, Chinese and Western (e.g. when referring to food styles available, etc.)
+伯父さん;叔父さん;小父さん	おじさん;オジサン;オジさん		0	1	uncle|old man; mister|manybar goatfish (Parupeneus multifasciatus)
+小母さん	おばさん		0	1	old lady; ma'am
+我にもなく;我にも無く	われにもなく		0	0	in spite of oneself; absently; involuntarily
+若やぐ	わかやぐ	5	0	0	to act young; to look young
+小包郵便物	こづつみゆうびんぶつ		0	0	parcel (to be sent by post)
+ＷＡＮ	ワン		0	0	wide area network; WAN
+	ワンポイント;ワン・ポイント		0	0	one point|stitched ornament; small needlepoint design|relief pitcher brought in to face one batter
+訳が違う;わけが違う	わけがちがう	5	0	0	to be incomparable; to be completely different matters; to be completely different things
+意志の自由	いしのじゆう		0	0	freedom of will
+小事件	しょうじけん		0	0	minor incident; sideshow
+小の月	しょうのつき		0	0	short month (i.e. having fewer than 31 days)
+小	お		0	0	small; narrow|familiar prefix|slightly; a bit
+細;小	ささ;さざ		0	0	small; little
+小賀玉の木;小賀玉木;黄心樹	おがたまのき;オガタマノキ		0	1	Michelia compressa (species of Japanese tree similar to champak)
+輪袈裟	わげさ		0	0	loop-shaped monk's stole
+透湿防水性素材	とうしつぼうすいせいそざい		0	0	breathable-waterproof material; waterproof-breathable fabric
+小商人	こあきんど		0	0	small businessman; petty trader
+悪ぶる	わるぶる	5	0	0	to act tough; to act bad; to act worse than one really is
+小鍋	こなべ		0	0	small saucepan; small pot
+踏歩変換	とうほへんかん		0	0	lead change (horse gait)
+	ワークシート		0	0	worksheet
+脇机	わきづくえ		0	0	drawer unit (next to a desk); return
+意味深い	いみぶかい	i	0	0	deeply meaningful; profound; rich (in meaning)
+小なり	しょうなり;ショウナリ		0	0	less-than mark (<); left angle bracket
+	ワーキングセット;ワーキング・セット		0	0	working set
+	ワーキングディレクトリ;ワーキング・ディレクトリ		0	0	working directory
+	ワーキングドキュメント;ワーキング・ドキュメント		0	0	working document
+	ワークエリア;ワーク・エリア		0	0	work area
+	ワークグループ		0	0	workgroup
+	ワークグループネットワーク;ワークグループ・ネットワーク		0	0	workgroup network
+	ワークス		0	0	Works
+	ワークステーションウィンドウ;ワークステーション・ウィンドウ		0	0	workstation window
+	ワークステーションビューポート;ワークステーション・ビューポート		0	0	workstation viewport
+ワークステーション依存セグメント記憶域	ワークステーションいぞんセグメントきおくいき		0	0	workstation dependent segment storage; WDSS
+ワークステーション記述表	ワークステーションきじゅつひょう		0	0	workstation description table
+ワークステーション型式	ワークステーションけいしき		0	0	workstation type
+ワークステーション光源	ワークステーションこうげん		0	0	workstation light source
+ワークステーション識別子	ワークステーションしきべつし		0	0	workstation identifier
+ワークステーション種別	ワークステーションしゅべつ		0	0	workstation category
+ワークステーション状態リスト	ワークステーションじょうたいリスト		0	0	workstation state list
+ワークステーション独立セグメント記憶域	ワークステーションどくりつセグメントきおくいき		0	0	workstation independent segment storage; WISS
+ワークステーション変換	ワークステーションへんかん		0	0	workstation transformation
+	ワークスペース		0	0	workspace
+	ワークパッド		0	0	WorkPad
+	ワークフロー		0	0	workflow
+ワーク環境	ワークかんきょう		0	0	work environment
+ワード境界	ワードきょうかい		0	0	word boundary
+	ワードアート		0	0	WordArt
+	ワードスター		0	0	WordStar; word processor popular during the 1980s
+	ワードパーフェクト		0	0	WordPerfect
+	ワードパッド		0	0	Wordpad
+	ワードプロセッシング;ワード・プロセッシング		0	0	word processing
+	ワードラップ;ワード・ラップ		0	0	word wrap
+ワード数	ワードすう		0	0	word count
+ワープロ通信	ワープロつうしん		0	0	word processor communication
+ワールド座標	ワールドざひょう		0	0	world coordinate
+ワールド座標系	ワールドざひょうけい		0	0	world coordinate system
+	ワイエムシーケー		0	0	YMCK
+	ワイツーケー		0	0	Y2K
+ワイドＬＡＮサービス	ワイドランサービス		0	0	wide LAN service
+	ワイドインターネット;ワイド・インターネット		0	0	WIDE Internet
+	ワイドエリアネットワーク;ワイド・エリア・ネットワーク		0	0	wide area network; WAN
+	ワイドスカジー		0	0	WideSCSI
+	ワイピー		0	0	YP
+	ワイモデム		0	0	YMODEM
+	ワイヤースピード;ワイヤー・スピード		0	0	wire speed
+	ワイヤードロジック;ワイヤード・ロジック		0	0	wired logic
+	ワイヤーフレーム;ワイヤー・フレーム		0	0	wire frame model
+	ワイヤーフレームモデル;ワイヤーフレーム・モデル		0	0	wireframe model
+ワイヤフレーム表現	ワイヤフレームひょうげん		0	0	wire frame representation
+	ワイヤリング		0	0	wiring
+ワイヤレスＬＡＮ	ワイヤレスラン		0	0	wireless LAN
+	ワイヤレスネットワーク;ワイヤレス・ネットワーク		0	0	wireless network
+ワイルドカード文字	ワイルドカードもじ		0	0	wildcard character
+	ワス		0	0	WAS
+	ワンタイムパスワード;ワンタイム・パスワード		0	0	one-time password
+	ワンチップコンピュータ;ワン・チップ・コンピュータ		0	0	one-chip computer
+	ワンチップマイクロコンピュータ;ワンチップマイクロコンピューター;ワン・チップ・マイクロコンピュータ;ワン・チップ・マイクロコンピューター		0	0	one-chip microcomputer
+	ワンツースリー;ワン・ツー・スリー		0	0	1, 2, 3; one, two, three
+意思決定支援システム;意志決定支援システム	いしけっていしえんシステム		0	0	decision support system; DSS
+意味ネットワーク	いみネットワーク		0	0	semantic network (AI)
+意味関係	いみかんけい		0	0	semantic relation
+意味分析	いみぶんせき		0	0	semantic factoring
+割り込みコントローラ	わりこみコントローラ		0	0	interrupt controller
+割り込みサービスルーチン	わりこみサービスルーチン		0	0	interrupt service routine
+割り込みハンドラ	わりこみハンドラ		0	0	interrupt handler
+割り込みベクタ	わりこみベクタ		0	0	interrupt vector
+割り込みベクトル	わりこみベクトル		0	0	interrupt vector
+割り込み信号	わりこみしんごう		0	0	interrupt signal
+割り込み方式	わりこみほうしき		0	0	interrupt-driven
+割り込み要求	わりこみようきゅう		0	0	Interrupt Request; IRQ
+割引サービス	わりびきサービス		0	0	reduced rate service; discounted service
+割込みレジスタ	わりこみレジスタ		0	0	interrupt register
+割込み記号	わりこみきごう		0	0	intercalator
+割込み分類	わりこみぶんるい		0	0	intercalation
+割付けの流れ	わりつけのながれ		0	0	layout stream
+割付け構造	わりつけこうぞう		0	0	layout structure
+割付け順番	わりつけじゅんばん		0	0	sequential layout order
+割付け処理	わりつけしょり		0	0	layout process
+割付け体裁	わりつけていさい		0	0	layout style
+割付け対象体	わりつけたいしょうたい		0	0	layout object
+割付け対象体クラス	わりつけたいしょうたいクラス		0	0	layout object class
+割付け配列	わりつけはいれつ		0	0	allocatable array
+割付け類別	わりつけるいべつ		0	0	layout category
+基準値;規準値	きじゅんち		0	0	standard value; reference value; nominal value
+規格参照区切り子集合	きかくさんしょうくぎりししゅうごう		0	0	reference delimiter set
+規格参照具象構文	きかくさんしょうぐしょうこうぶん		0	0	reference concrete syntax
+規格参照予約名	きかくさんしょうよやくめい		0	0	reference reserved name
+規格参照容量集合	きかくさんしょうようりょうしゅうごう		0	0	reference capacity set
+規格参照量集合	きかくさんしょうりょうしゅうごう		0	0	reference quantity set
+規格制定	きかくせいてい		0	0	standards creation
+規制機能	きせいきのう		0	0	control function; regulatory function; policing function
+規約に従って	きやくにしたがって		0	0	according to the rules
+小型化技術	こがたかぎじゅつ		0	0	miniaturization technology
+小計機能	しょうけいきのう		0	0	subtotal function
+小数点以下の桁数	しょうすうてんいかのけたすう		0	0	number of decimal places
+小数点記号	しょうすうてんきごう		0	0	decimal marker
+小文字名前開始文字	こもじなまえかいしもじ		0	0	lower-case name start characters
+小文字名前文字	こもじなまえもじ		0	0	lower-case name characters
+小面データ	しょうめんデータ		0	0	facet data
+小面除去	しょうめんじょきょ		0	0	facet culling
+小面法線	しょうめんほうせん		0	0	facet normal
+透過なデータ	とうかなデータ		0	0	transparent (data)
+透過原稿ユニット	とうかげんこうユニット		0	0	transparency unit
+透過的	とうかてき		0	0	transparent
+透過的データ	とうかてきデータ		0	0	transparent (data)
+透視投影	とうしとうえい		0	0	perspective projection
+透視変換	とうしへんかん		0	0	perspective transformation
+漏れ電流	もれでんりゅう		0	0	leakage current
+意のままに;意の儘に	いのままに		0	0	at will
+若き日	わかきひ		0	0	younger days; youth
+規模効果	きぼこうか		0	0	economy of scale
+小ジョッキ	しょうジョッキ		0	0	small beer mug
+鶏胸肉;とりむね肉	とりむねにく		0	0	chicken breast meat
+小汚い	こぎたない	i	0	0	somehow dirty; slightly dirty; dingy|somewhat base; vaguely underhanded
+小切れ	こぎれ		0	0	small piece (e.g. of cloth)
+小腰	こごし		0	0	waist
+小腰をかがめる;小腰を屈める	こごしをかがめる	1	0	0	to bow slightly; to make a slight bow
+小突き回す;こづき回す	こづきまわす	5	0	0	to push (someone) around; to shove around; to treat roughly; to bully
+小手毬	こでまり		0	0	Reeves spirea (Spiraea cantoniensis)
+	わはは		0	0	bahaha; bwahaha
+小児愛者	しょうにあいしゃ		0	0	paedophile; pedophile
+小児性愛者	しょうにせいあいしゃ		0	0	paedophile; pedophile
+意地張る;意地ばる;意地はる	いじばる=意地張る,意地ばる;いじはる=意地張る,意地はる	5	0	0	to be stubborn; to be obstinate; to be perverse; to not give in
+意味段落	いみだんらく		0	0	logical paragraph (as opposed to a formal paragraph); segment of text expressing a single meaning
+規範意識	きはんいしき		0	0	normative consciousness
+分かり兼ねる;分かりかねる	わかりかねる	1	0	0	to be difficult to ascertain; to be difficult to understand
+佗助椿	わびすけつばき;ワビスケツバキ		0	1	Camellia japonica 'Wabisuke' (cultivar of common camellia)
+小葉擬宝珠	こばぎぼうし;コバギボウシ		0	1	Hosta sieboldii (species of plantain lily)
+小蒲	こがま		0	0	Typha orientalis
+小羊歯;小歯朶	こしだ;コシダ		0	1	Old World forked fern (Dicranopteris linearis)
+煩わせる	わずらわせる	1	0	0	to trouble; to bother; to annoy
+意に満たない	いにみたない		0	0	unsatisfactory
+割増手当;割り増し手当	わりましてあて		0	0	salary supplement, e.g. for work performed at inconvenient times or as overtime allowance usually for so-called exempt workers, i.e. workers who are expected to work a certain number of overtime hours
+福祉施設	ふくししせつ		0	0	welfare institution; welfare facility
+小頭症	しょうとうしょう		0	0	microcephaly
+夏季料金	かきりょうきん		0	0	summer rate
+規格外品	きかくがいひん		0	0	non-standard product; non-standard goods
+割り下;割下	わりした		0	0	sukiyaki stock; stock mixed with soy sauce, mirin and sugar (used to flavor sukiyaki)
+小部	しょうぶ		0	0	(of a book, etc.) short
+儘に;随に	ままに		0	1	as (e.g. "do as one is told", "as we age we gain wisdom"); wherever (e.g. "wherever my fancy took me")
+随喜の涙を流す	ずいきのなみだをながす	5	0	0	to cry tears of joy; to weep for joy
+随喜の涙	ずいきのなみだ		0	0	tears of joy
+綿作	めんさく;わたさく		0	0	cotton production
+意を得る	いをえる	1	0	0	to get (e.g. the gist of something); to understand|to turn out as one thought
+嚏の木	はなひりのき;ハナヒリノキ		0	1	Leucothoe grayana (species of ericaceous plant)
+わさび大根;山葵大根	わさびだいこん		0	0	horseradish
+山葵の木	わさびのき;ワサビノキ		0	1	horseradish tree (Moringa oleifera)
+小型犬	こがたけん		0	0	small-breed dog; toy dog
+	ワクチンソフト;ワクチン・ソフト		0	0	antivirus software
+悪っぽい	わるっぽい	i	0	0	baddish; badish
+意符	いふ		0	0	part of a kanji for which the role is primarily to represent the meaning (as opposed to the pronunciation)
+小間結び;細結び	こまむすび		0	0	reef knot; flat knot; square knot
+小耳木兎	こみみずく		0	0	short-eared owl (Asio flammeus)
+小椋鳥	こむくどり		0	0	red-cheeked myna (Sturnus phillippensis); violet-backed starling
+小戻り	こもどり		0	0	recovering slightly; making a small rally
+小山羊;子山羊	こやぎ		0	0	kid; young goat; goatling
+小技;小業	こわざ		0	0	delicate technique (in sumo, judo, etc.); little trick; subtle maneuver
+笏拍子;尺拍子	しゃくびょうし;さくほうし		0	0	clapper (two long pieces of wood that are clapped together; used in gagaku, etc.)
+小盗人	こぬすびと		0	0	sneak thief
+我が身をつねって人の痛さを知れ;我が身を抓って人の痛さを知れ	わがみをつねってひとのいたさをしれ		0	0	walk a mile in other's shoes to understand their suffering; you can't appreciate others' suffering until you've gone through it yourself; pinch yourself and know others' pain
+鶏口となるも牛後となる勿れ;鶏口となるも牛後となるなかれ	けいこうとなるもぎゅうごとなるなかれ		0	0	better be the head of a dog than the tail of a lion; better be first in a village than second at Rome; better to be the mouth of a chicken than the rear end of a cow
+小の虫を殺して大の虫を生かす	しょうのむしをころしてだいのむしをいかす		0	0	to sacrifice something small in order to save something great; to lose a leg to save one's life; to kill a small bug and save a large one
+小事は大事	しょうじはだいじ		0	0	a small leak can sink a great ship
+小人閑居して不善をなす;小人閑居して不善を為す	しょうじんかんきょしてふぜんをなす		0	0	an idle brain is the devil's shop
+訳あり;訳アリ;訳有り	わけあり=訳あり,訳有り;わけアリ=訳アリ;ワケアリ		0	0	having special circumstances (e.g. problems, issues, advantages, flaws, defects, etc.); imperfect (merchandise); with defects
+若い頃;若いころ	わかいころ		3	0	one's youth; early life; one's early days; one's early years
+小さい頃;小さいころ	ちいさいころ		3	0	as a child; when one was a child
+藁婚式	わらこんしき		0	0	straw wedding (anniversary)
+伏角	ふっかく;ふくかく		0	0	dip (angle that the direction of a compass needle makes with the horizon)
+随伴現象説	ずいはんげんしょうせつ		0	0	epiphenomenalism
+強皮症;鞏皮症	きょうひしょう		0	0	scleroderma
+序でながら;序ながら	ついでながら		0	1	incidentally; taking the opportunity; while (you) are at it; on the occasion
+小子	しょうし		0	0	little child|I; me; my humble self
+小妹;少妹	しょうまい		0	0	little sister; younger sister|my younger sister|I; me
+規制監督	きせいかんとく		0	0	regulatory oversight
+	ワーキングプア;ワーキング・プア		0	0	working poor
+纏まった	まとまった		0	1	large; heavy; massed; quite a lot|definite; coherent; congruous; unitary
+	ワーファリン		0	0	warfarin
+和林檎	わりんご;ワリンゴ		0	1	Chinese apple (Malus asiatica)
+輪針;輪ばり	わばり		0	1	circular needle (knitting)
+意外性	いがいせい		0	0	unpredictability; element of surprise
+鰐亀	わにがめ;ワニガメ		0	1	alligator snapping turtle (Macroclemys temminckii)
+大和鞍;倭鞍;和鞍	やまとぐら;わぐら		0	0	Japanese-style ritual saddle
+	ワイアーム;ウィルム		0	0	wyrm (variety of wyvern)
+規制機関	きせいきかん		0	0	regulatory body
+鶏足	けいそく		0	0	chicken leg
+	ワンパス		0	0	one-pass (e.g. compiler)
+	ワンプライスショップ		0	0	one-price store
+	ワンプーアオバト		0	0	wompoo pigeon (Ptilinopus magnificus)
+小鬼	こおに		0	0	imp; elf; pixie; goblin
+倭国;和国	わこく		0	0	Japan; name for Japan used in ancient China
+ワイ合意	ワイごうい		0	0	Wye Accord; Wye River Memorandum
+小遣い帳;小遣帳	こづかいちょう		0	0	cash book
+漏斗胸	ろうときょう;ろときょう		0	0	funnel chest; pectus excavatum
+小間板;こま板;駒板	こまいた		0	0	cutting guide board for noodles
+	ワンボックス		0	0	minivan; people-mover; 6-8 seat automobile with sliding door or doors
+ワイスマン説	ワイスマンせつ		0	0	Weismannism
+小菱形骨	しょうりょうけいこつ		0	0	trapezoid bone
+規範文法	きはんぶんぽう		0	0	prescriptive grammar
+小巴旦	こばたん;コバタン		0	1	yellow-crested cockatoo (Cacatua sulphurea)
+	ワンストップ;ワン・ストップ		0	0	one-stop; (making) one stop|one-stop service
+意味情報	いみじょうほう		0	0	semantic information; meaningful information
+規範倫理学	きはんりんりがく		0	0	normative ethics
+和方	わほう		0	0	traditional Japanese medicine
+若手科学者賞	わかてかがくしゃしょう		0	0	The Young Scientists' Prize
+	ワンストップサービス;ワン・ストップ・サービス		0	0	one-stop service
+我郎;和郎	わろ;わろう		0	0	you
+ワフド党	ワフドとう		0	0	Wafd Party (Egypt)
+わい化;矮化	わいか		0	0	dwarfing; stunting
+踏み替える;踏みかえる;踏み換える;踏換える	ふみかえる	1	0	0	to change, e.g. step
+和痛分娩	わつうぶんべん		0	0	delivery with little pain (i.e. use of pain-reducing drugs)
+	わね;わねぇ;わねー;わねえ		3	0	isn't it?; it really is
+夏	げ		0	0	summer (on the lunisolar calendar: 16th day of the 4th month to the 15th day of the 7th month)
+和時計	わどけい		0	0	clocks made in Japan, mainly in the Edo period; clocks that tell Japanese time
+小谷渡;小谷渡り	こたにわたり;コタニワタリ		0	1	hart's-tongue fern (Asplenium scolopendrium)
+小糠草	こぬかぐさ;コヌカグサ		0	1	redtop (species of bent grass, Agrostis gigantea)
+技あり;技有り	わざあり		0	0	waza-ari (in judo, a half-point awarded for good but incomplete execution)
+まとめ上げる;纏め上げる	まとめあげる	1	0	0	to compile; to bring together; to weave; to put together
+夏めく	なつめく	5	0	0	to become summerly; to become like summer
+規則立つ	きそくだつ	5	0	0	to be regular
+	ワッフルスラブ;ワッフル・スラブ		0	0	waffle slab
+	ワラルー		0	0	wallaroo
+	ワーレット		0	0	wallet
+	ワットメーター		0	0	wattmeter
+	ワイルドライス;ワイルド・ライス		0	0	wild rice
+	ワイルドウオーター;ワイルド・ウオーター		0	0	wild water
+	ワイヤブラシ;ワイヤ・ブラシ		0	0	wire brush
+	ワイヤラス;ワイヤ・ラス		0	0	wire lath
+	ワーカーズコレクティブ;ワーカーズ・コレクティブ		0	0	workers' collective
+	ワークハウス		0	0	workhouse
+小型二輪	こがたにりん		0	0	motorcycle, greater than or equal to 250cc
+小マゼラン雲	しょうマゼランうん		0	0	Small Magellanic Cloud (galaxy)
+和解案	わかいあん		0	0	settlement; compromise settlement; settlement offer
+	バニリン;ヴァニリン;ワニリン		0	0	vanillin
+	ウォーデン;ワーデン;ウオーデン		0	0	warden
+	ワールドミュージック;ワールド・ミュージック		0	0	world music
+僅かに;纔かに	わずかに		0	1	slightly; a little|barely; narrowly|only; just; merely
+腕足類	わんそくるい		0	0	brachiopod
+	ワイヤレスマイクロホン;ワイヤレス・マイクロホン		0	0	wireless microphone
+	ワンウェイ;ワンウエイ;ワンウェー;ワンウエー		0	0	one-way
+	ワンオブゼム;ワン・オブ・ゼム		0	0	one of them
+	ワンシーター		0	0	one-seater
+	ワンスモア		0	0	once more
+	ワンツーパンチ;ワン・ツー・パンチ		0	0	one-two punch
+	ワインドアップポジション;ワインドアップ・ポジション		0	0	windup position
+	ワンマンカー;ワン・マン・カー		0	0	conductorless bus (i.e. having only a driver); conductorless train
+	ワンマンコントロール;ワンマン・コントロール		0	0	one-man control
+	ワンライティングシステム;ワン・ライティング・システム		0	0	one-writing system
+ワーテルローの戦い	ワーテルローのたたかい		0	0	Battle of Waterloo (1815)
+ワット秒	ワットびょう		0	0	watt-second
+ワット計	ワットけい		0	0	wattmeter
+ワットタイラーの乱	ワットタイラーのらん		0	0	Peasants' Revolt (England, 1831); Wat Tyler's Rebellion
+ワルシャワ条約機構	ワルシャワじょうやくきこう		0	0	Warsaw Treaty Organization
+	ワルファリン		0	0	warfarin
+割殻;破殻	われから;ワレカラ		0	1	skeleton shrimp (Caprella mutica); spectre shrimp; specter shrimp
+惑星状星雲	わくせいじょうせいうん		0	0	planetary nebula
+和する	わする	s	0	0	to get along|to add (one's own concordant voice, etc.)
+	ワンルーム;ワン・ルーム		0	0	one room apartment; studio apartment
+椀種	わんだね		0	0	soup ingredients (esp. seafood, tofu, egg)
+割り接ぎ;割りつぎ	わりつぎ		0	0	cleft grafting; crown grafting
+漏れ落ちる	もれおちる	1	0	0	to leak down|to be omitted; to be missing
+	ワトルバード		0	0	wattlebird (Anthochaera genus)
+湧き立つ;涌き立つ	わきたつ	5	0	0	to appear suddenly
+夏安居	げあんご		0	0	summer retreat where monks stay in the same place to study
+夏中	げちゅう		0	0	period during which monks may go into a summer retreat
+夏中;夏じゅう	なつじゅう		0	0	whole summer; summer long
+脇目も振らず;脇目もふらず;わき目もふらず;わき目も振らず	わきめもふらず		0	0	without looking aside; looking neither right nor left; wholeheartedly; single-mindedly
+忘れがたい;忘れ難い	わすれがたい	i	0	0	unforgettable; memorable
+小ソクラテス学派	しょうソクラテスがくは		0	0	minor Socratic schools (of philosophy)
+弁え;辨え	わきまえ		0	1	discernment; discretion|knowledge; understanding; sense
+分け持つ	わけもつ	5	0	0	to share
+踏み面	ふみめん;ふみづら		0	0	tread (of a wheel); step (of a stair)
+意志力	いしりょく		0	0	willpower
+意地でも	いじでも		0	0	at any cost; at any price; at any expense
+意味ありげ;意味あり気;意味有りげ	いみありげ		0	0	meaningful; suggestive; telling; significant
+小蜈蚣	こむかで;コムカデ		0	1	symphylan (any centipede-like arthropod of class Symphyla)
+鶏小屋	にわとりごや;とりごや		0	0	henhouse; chicken coop
+和装本	わそうぼん		0	0	book bound in the traditional Japanese style
+藁仕事	わらしごと		0	0	making things out of straw (winter work for farmers)
+小新聞	こしんぶん		0	0	type of newspaper from the Meiji era|minor journal; local newspaper
+小気味よげに	こきみよげに		0	0	in a gloating manner
+漏れ出す	もれだす	5	0	0	to leak out
+和顔愛語	わがんあいご		0	0	with a gentle face and a nice word
+小窓	こまど		0	0	small window; fenestella; scuttle (type of hatch on a ship)
+随に;随意に	まにまに		0	1	at the mercy of (e.g. wind, waves); (act) as one is told (by)
+小電力	しょうでんりょく		0	0	low-power (electric)
+小腹が立つ;小腹がたつ	こばらがたつ	5	0	0	to be slightly offended; to be somewhat irritated
+和柄	わがら		0	0	traditional Japanese pattern; traditional Japanese design
+小翼羽	しょうよくう		0	0	alula; bastard wing
+	ワーディング		0	0	wording
+小平次元	こだいらじげん		0	0	Kodaira dimension
+福笹	ふくざさ		0	0	lucky bamboo branch (sold during the Toka Ebisu festival in early January)
+小馬鹿にする;小ばかにする;小バカにする;小莫迦にする	こばかにする=小馬鹿にする,小ばかにする,小莫迦にする;こバカにする=小バカにする;コバカにする	s	0	0	to look down on; to treat with contempt; to treat disparagingly; to sneer at
+小ブルジョア	しょうブルジョア		0	0	petit bourgeois; petty bourgeois
+割座	わりざ		0	0	sitting posture with the legs bent back on each side; Japanese traditional informal female sitting posture; w-sitting; reverse tailor style sitting
+和包丁	わぼうちょう		0	0	Japanese knife
+別れさせる	わかれさせる	1	0	0	to destroy a relationship
+小車	こぐるま;おぐるま		0	0	wheeled palanquin (with a castle-shaped box)
+伏龍;伏竜	ふくりゅう		0	0	suicide divers (part of the Japanese Special Attack Units during WWII)
+	ワカウツボ;ハナビラウツボ		0	0	whitemouth moray eel (Gymnothorax meleagris, was Gymnothorax chlorostigma)
+	マルケサスバタフライフィッシュ;マルケサンバタフライフィッシュ;ワイルダーズバタフライフィッシュ		0	0	Marquesas butterflyfish (Chaetodon declivis declivis); Wilder's butterflyfish (Chaetodon declivis wilderi)
+ワカソ属	ワカソぞく		0	0	Coregonus (genus of salmon in the family Salmonidae); whitefishes
+小人症	こびとしょう		0	0	dwarfism
+箏曲家	そうきょくか		0	0	koto player
+伏越し	ふせこし		0	0	inverted siphon; siphon culvert
+小庭	こにわ;しょうてい		0	0	small garden; small place
+小家	こいえ;しょうか		0	0	small and simple home
+ワン子;わん子	ワンこ=ワン子;わんこ=わん子;ワンコ		3	1	dog; doggy; bow-wow
+小爪川獺	こつめかわうそ;コツメカワウソ		0	1	Asian small-clawed otter (Aonyx cinerea)
+怏々;怏怏;鞅々;鞅鞅	おうおう		0	0	discontented; unhappy
+惑星科学	わくせいかがく		0	0	planetary science
+小	ぐゎー		0	0	small; little; dear
+小倅;小せがれ	こせがれ		0	0	one's son|you little bastard; you little brat
+私田	しでん;わたくしだ		0	0	privately owned rice field
+鐺;璫;木尻;小尻	こじり		0	0	(ornamental) tip of a scabbard|bottom of a bargeboard or cantilever
+小形雀蜂	こがたすずめばち;コガタスズメバチ		0	1	yellow-vented hornet (Vespa analis)
+和妻	わづま		0	0	branch of ancient Japanese magic tricks inherited mainly from oral tradition
+惑星系	わくせいけい		0	0	planetary system; star system
+夏座敷	なつざしき		0	0	room arranged for the summer (by removing screens and doors to improve air flow)
+小望月	こもちづき		0	0	moon on the night before a full moon; moon on the 14th day of the month (by the lunar calendar)
+藁で束ねても男は男	わらでたばねてもおとこはおとこ		0	0	rich or poor, a man is a man; a man whose hair is tied with straw is still a man
+矮小不規則銀河;わい小不規則銀河	わいしょうふきそくぎんが		0	0	dwarf irregular galaxy
+鳥鍋;鶏鍋	とりなべ		0	0	chicken cooked in a shallow pan with vegetables
+	ワンシーン;ワン・シーン		0	0	one scene (e.g. in a movie)
+	ワンテンポ;ワン・テンポ		0	0	one beat
+	ワッサー		0	0	peacherine; hybrid of a peach and a nectarine; cross between a peach and a nectarine
+小の虫を殺して大の虫を助ける	しょうのむしをころしてだいのむしをたすける		0	0	to sacrifice something small in order to save something great; to lose a leg to save one's life; to kill a small bug and help a large one
+脇が甘い;わきが甘い;ワキが甘い	わきがあまい=脇が甘い,わきが甘い;ワキがあまい=ワキが甘い	i	0	0	poor at preventing one's opponent from getting an underarm grip|having weak defenses; off one's guard; vulnerable (to attack)
+小猿;子猿;子ザル;子ざる;仔猿	こざる=小猿,子猿,子ざる,仔猿;こザル=子ザル		0	0	baby monkey|small monkey
+ワットマン紙	ワットマンし		0	0	Whatman paper
+和鏡;倭鏡	わきょう		0	0	Japanese-style mirror
+小暗がり	こくらがり		0	0	dimness; dimly lit place
+小倉織	こくらおり		0	0	warp rib weave cotton fabric (from Kokura)
+若頭	わかがしら		0	0	leader of a crime syndicate's henchmen; young leading subordinate in yakuza group
+小菊	こぎく		0	0	small chrysanthemum
+和算家	わさんか		0	0	scholar of Japanese mathematics; expert of Japanese maths
+和三盆	わさんぼん		0	0	refined Japanese sugar
+透き通す;透きとおす;透通す;透き徹す;透徹す	すきとおす	5	0	0	to be visible through; to be seen through; to shine through
+和同開珎	わどうかいちん;わどうかいほう		0	0	Japan's first circulated coinage (minted in 708 CE)
+小夜嵐	さよあらし		0	0	strong nighttime wind
+割れ窓理論	われまどりろん		0	0	broken windows theory; criminological theory stating that serious crime can be prevented by maintaining the good physical condition of an urban environment
+夏い	なつい	i	0	0	blisteringly hot; relentlessly hot; scorching
+ワイル病	ワイルびょう		0	0	Weil's disease; Weil's syndrome; severe leptospirosis
+錣;錏;𩊱	しころ		0	0	series of articulated plates attached to the back and sides of a Japanese helmet
+ワン公;わん公	ワンこう=ワン公;わんこう=わん公		0	0	dog
+鳥肌になる;鶏肌になる	とりはだになる	5	0	0	to have goosebumps
+小豆飯	あずきめし		0	0	rice boiled with adzuki beans
+小嚢	しょうのう		0	0	follicle; saccule; vesicle; little sac
+透明ガラス	とうめいガラス		0	0	clear glass; plain glass
+小座敷	こざしき		0	0	small tatami room|extension of the main room of a home (in traditional palatial-style architecture)|room smaller than four and a half tatami (in tea ceremony)
+小政党	しょうせいとう		0	0	small political party
+渡殿;渡り殿	わたどの=渡殿;わたりどの		0	0	roofed corridor connecting two buildings (in traditional palatial-style architecture)
+透渡殿	すきわたどの;すいわたどの		0	0	roofed path (lacking walls) connecting the main residence and the side houses (in traditional palatial architecture)
+和親条約	わしんじょうやく		0	0	treaty of peace and amity; peace treaty
+式楽	しきがく		0	0	ceremonial music
+綿屑	わたくず		0	0	cotton waste; flue
+小料理	こりょうり		0	0	casual dish (esp. Japanese food); simple dish
+割り石;割石	わりいし		0	0	broken stones; rubble
+和漢薬	わかんやく		0	0	Japanese and Chinese medicine; oriental medicine
+踏み歩く;踏みあるく	ふみあるく	5	0	0	to tramp; to hike
+意地が悪い	いじがわるい	i	0	0	malicious; deliberately mean
+小桶	こおけ		0	0	small bucket
+和鋏	わばさみ		0	0	U-shaped scissors with no place to put one's fingers
+割り鹿の子	わりかのこ		0	0	type of Japanese hairstyle for young women (late Edo period)
+踏歌	とうか		0	0	type of dance where the ground is stamped (Heian period)
+若桐	わかぎり		0	0	young paulownia tree
+沸かし湯;わかし湯	わかしゆ		0	0	hot water (esp. cold mineral spring water heated up at the right temperature for bathing)
+脇明け;腋明け	わきあけ		0	0	robe worn by military officials with a round collar, unstitched open sides, and no wrapped fabric along the bottom|small opening in the side of traditional Japanese clothing (where the sleeve meets the bodice, below the armpit); clothing with such an opening (usu. worn by women or children)
+意臨	いりん		0	0	copying calligraphy without sticking to the model (calligraphy); copying freely
+Ｙ;ｙ	ワイ		0	0	Y; y|yellow
+意味するもの	いみするもの		0	0	meaning; connotation; denotation
+意を用いる;いを用いる	いをもちいる	1	0	0	to pay attention to
+忘れ霜	わすれじも		0	0	late frost; frost in late spring
+小草生月	おぐさおいづき		0	0	second lunar month
+夏初月;夏端月	なつはづき		0	0	4th month of the lunar calendar
+別れ霜	わかれじも		0	0	late frost; frost in late spring
+訳にはいけない	わけにはいけない		0	1	cannot (due to external circumstances); cannot afford to; must not; impossible to
+夏館	なつやかた		0	0	villa arranged appropriately for summer; mansion arranged appropriately for summer
+夏芝居	なつしばい		0	0	summer play
+忘れ扇	わすれおうぎ		0	0	discarded fan (in autumn); forgotten fan
+藁塚	わらづか		0	0	mound of straw; pile of straw
+夏雲	なつぐも;かうん		0	0	summer cloud; summer clouds
+夏霧	なつぎり		0	0	summer fog; summer mist
+小松	こまつ		0	0	small pine; young pine
+	ワロタ;わろた		0	0	LOL; ROTFL; haha
+透脱	とうだつ;ちょうとつ		0	0	liberation; reaching enlightenment
+小笠原猿子	おがさわらましこ;オガサワラマシコ		0	1	Bonin grosbeak (Chaunoproctus ferreorostris, extinct)
+和傘	わがさ		0	0	Japanese umbrella
+小身者	しょうしんもの		0	0	person with a humble salary; person of a low condition
+小地震	しょうじしん		0	0	minor earthquake
+小循環	しょうじゅんかん		0	0	pulmonary circulation
+小陰唇	しょういんしん		0	0	labia minora
+若やか	わかやか		0	0	youthful
+小袋	こぶくろ		0	0	small bag
+鶏冠海苔	とさかのり;トサカノリ		0	1	Meristotheca papulosa (species of edible red alga)
+わさび醤油;山葵醤油	わさびじょうゆ		0	0	soy sauce flavoured with grated wasabi (used for sashimi, etc.)
+透明水彩	とうめいすいさい		0	0	watercolor; transparent watercolor (as opposed to gouache); aquarelle
+若きリーダー	わかきリーダー		0	0	young leader
+小倉アイス	おぐらアイス		0	0	ice cream mixed with adzuki bean paste
+小手術	しょうしゅじゅつ		0	0	minor surgery; minor operation
+邏卒	らそつ		0	0	serviceman on patrol
+椀形アンテナ	わんようアンテナ		0	0	dish antenna; parabolic antenna
+猥言	わいげん		0	0	dirty word
+猥語	わいご		0	0	dirty word
+鶏冠に来る;とさかに来る	とさかにくる	k	0	0	to get mad
+小虫	こむし;しょうちゅう		0	0	small insect; midge|vermicule
+規制撤廃	きせいてっぱい		0	0	abolition of regulations; deregulation
+	ワークライフバランス;ワークライフ・バランス		0	0	work-life balance
+踏んづける;踏ん付ける	ふんづける	1	0	0	to step on; to trample down; to tread on
+福祉政策	ふくしせいさく		0	0	welfare policy; social welfare measures
+規那	キナ		0	1	cinchona
+規那丁幾	キナチンキ		0	1	tincture of cinchona
+キナ皮;規那皮	キナひ		0	0	cinchona bark
+別れ際	わかれぎわ		0	0	at parting; on parting
+湾岸危機	わんがんきき		0	0	Gulf War (1990); Persian Gulf crisis
+小動き	こうごき		0	0	minor fluctuations (e.g. in a market); small movements
+笑い死に	わらいじに		0	0	death by laughter
+福茶	ふくちゃ		0	0	lucky tea (var. of tea made from sea tangle, black soybeans, pepper, pickled plums, etc. and drunk on festive occasions); New Year tea
+小袋と小娘	こぶくろとこむすめ		0	0	to raise a girl is costlier than one would expect (like how a small bag can hold more than it seems); small bag and young woman|young women are fragile and great care must be taken with them (just as with small bags)
+鶏眼	けいがん		0	0	corn (on one's foot)
+鶏姦	けいかん		0	0	homosexual sex between males; buggery; sodomy
+鶏冠石	けいかんせき		0	0	realgar
+笑える	わらえる	1	0	0	to laugh; to break into laughter; to be made to laugh|to be funny; to be laughable; to make one laugh; to make one smile
+意識を変える;意識をかえる	いしきをかえる	1	0	0	to alter one's state of consciousness; to change one's mindset; to change one's attitude
+割り目;割目	わりめ		0	0	crack; split; break; fracture
+規律正しい	きりつただしい	i	0	0	well-ordered; systematic
+湾曲部	わんきょくぶ		0	0	bend; flexure
+随意的	ずいいてき		0	0	voluntary; optional
+小口バス	こくちバス;コクチバス		0	1	smallmouth bass (Micropterus dolomieu)
+小返り	こがえり		0	0	inclined plane
+腸香;黄鯝魚	わたか;ワタカ		0	1	wataka (Ischikauia steenackeri) (freshwater fish of the carp family)
+鰐鱛	わにえそ;ワニエソ		0	1	wanieso lizardfish (Saurida wanieso)
+ワニトカゲギス目;鰐蜥蜴鱚目	ワニトカゲギスもく=ワニトカゲギス目;わにとかげぎすもく=鰐蜥蜴鱚目		0	0	Stomiiformes (order of deep-sea ray-finned fishes)
+藁苞	わらすぼ;ワラスボ		0	1	Odontamblyopus lacepedii (species of eel goby)
+	ワードサラダ;ワード・サラダ		0	0	word salad (symptom of neurological disorder)|word salad (nonsensical computer-generated text)
+鶏飯	けいはん;ケーファン		0	0	dish of seasoned chicken with rice, pickles, etc. (from Kagoshima and Okinawa)
+霏々;霏霏	ひひ		0	0	incessant falling (e.g. rain, snow); prolonged continuation (of something)
+吏僚	りりょう		0	0	public servant; government official
+意向調査	いこうちょうさ		0	0	survey; poll
+ワールドカップ予選	ワールドカップよせん		0	0	World Cup qualifier; World Cup qualifying
+透角閃石	とうかくせんせき		0	0	tremolite
+透かし細工	すかしざいく		0	0	openwork
+透明質	とうめいしつ		0	0	hyaloplasm
+透明帯	とうめいたい		0	0	zona pellucida
+	わっしょい;わっしょ		0	0	heave-ho!; heave!
+夏本番	なつほんばん		0	0	midsummer; height of summer
+子芋;小芋	こいも		0	0	secondary taro corm; daughter taro corm; taro cormel; taro bud
+小塊	しょうかい		0	0	small lump; knob; nut; blob
+透明感	とうめいかん		0	0	feeling of transparency; sense of translucence
+脇柱	わきばしら		0	0	downstage left pillar (on a noh stage), by which the supporting actor introduces himself|doorjamb; jambe; jamb
+沸き	わき		0	0	boiling
+湧き;涌き	わき		0	0	welling (up); gushing forth (of water); springing out; surging|appearing (esp. suddenly)|frothing of water (due to an advancing school of fish)
+脇句	わきく		0	0	second verse (in a linked series of poems)
+脇座;ワキ座	わきざ=脇座;ワキざ=ワキ座		0	0	downstage left (in noh), where the secondary actor is often seated
+脇正面;ワキ正面	わきじょうめん=脇正面;ワキしょうめん=ワキ正面		0	0	side seating (to stage right in noh)|centerstage right (noh)
+小拍子	こびょうし		0	0	wooden rods (square, used in a pair) used in Kansai-area rakugo (e.g. to mark scene changes); small clapper
+小門	こもん		0	0	small gate; side gate; wicket gate; side door
+割引運賃	わりびきうんちん		0	0	cheap fare; discount fare
+割引制度	わりびきせいど		0	0	discount system; discount arrangement
+意見が一致	いけんがいっち		0	0	seeing eye to eye; reaching an agreement; coinciding in opinion
+小舞;木舞	こまい		0	0	laths; bamboo lathing|short kyogen dance, danced to chanted accompaniment
+和文体	わぶんたい		0	0	literary style from the Heian era onwards, often mainly in kana and written by women
+和酒	わしゅ		0	0	traditional Japanese alcohol (primarily sake, but also shōchū and fruit wine)
+規制強化	きせいきょうか		0	0	tightening of regulations
+和平合意	わへいごうい		0	0	peace accord; peace agreement
+	ワンコインタクシー;ワンコイン・タクシー		0	0	500-yen taxi
+	ワンコインバス;ワンコイン・バス		0	0	100-yen bus
+ワンコイン弁当	ワンコインべんとう		0	0	500-yen bento
+和臭;和習	わしゅう		0	0	touch of Japanese; tinge of Japanese; Japanese flavour (flavor); Japanese style (e.g. of kanbun writing, in contrast to actual Chinese)
+和菓子屋	わがしや		0	0	Japanese-style confectionary store
+和菓子店	わがしてん		0	0	Japanese-style confectionary store
+小選挙区制度	しょうせんきょくせいど		0	0	single-seat constituency system
+小辛	こがら		0	0	slightly spicy
+夏期	かき		5	0	summer term (e.g. school); summer period
+小所帯	しょうじょたい		0	0	small scale|small family
+和唐紙	わとうし		0	0	thick Japanese paper resembling Chinese paper (from late Edo period onward)
+小規模金融機関	しょうきぼきんゆうきかん		0	0	secondary bank
+小屋組;小屋組み	こやぐみ		0	0	roof truss; roof frame
+湾岸紛争	わんがんふんそう		0	0	Gulf War (1990)
+	ワーン		0	0	waa; baw; boohoo
+意義素	いぎそ		0	0	sememe; semanteme; irreducible unit of meaning
+小宅	しょうたく		0	0	house; home
+悪げ;悪気	わるげ		0	0	seeming bad
+笑いを取る	わらいをとる	5	0	0	to get a laugh
+若衆歌舞伎	わかしゅかぶき		0	0	young men's kabuki
+小春日	こはるび		0	0	mild late autumn day (around November); mild late fall day
+小屋根	こやね		0	0	small roof (e.g. over the first storey of a building, a window, an attached shed or veranda, etc.); overhang
+小椎	こじい;コジイ		0	1	Castanopsis cuspidata (species of chinquapin)
+福祉電話	ふくしでんわ		0	0	care telephone (e.g. for the aged, disabled, etc.)
+	ワンクッション;ワン・クッション		0	0	cushion to soften the blow; something that cushions the blow
+若者言葉	わかものことば		0	0	words used by young people; slang
+若者語	わかものご		0	0	young people's language
+小金目梟	こきんめふくろう;コキンメフクロウ		0	1	little owl (Athene noctua)
+	ワインオープナー;ワイン・オープナー		0	0	wine opener; corkscrew
+ワシントン条約	ワシントンじょうやく		0	0	Washington Convention (i.e. Convention on International Trade in Endangered Species of Wild Fauna and Flora)
+割安感	わりやすかん		0	0	sense that something is relatively inexpensive or undervalued
+随伴植物	ずいはんしょくぶつ		0	0	companion plants
+和僑	わきょう		0	0	Japanese person living and working abroad (esp. in Asia as a business person)
+和僑会	わきょうかい		0	0	association of overseas Japanese merchants
+和協	わきょう		0	0	harmonious cooperation; close cooperation
+沸き上げる;沸上げる	わきあげる	1	0	0	to heat something up
+腕足動物	わんそくどうぶつ		0	0	brachiopod
+小玉貝	こたまがい;コタマガイ		0	1	Gomphina melanegis (species of Venus clam)
+若い衆	わかいしゅ;わかいしゅう		0	0	young man; youth; lad|servant boy; young shopboy
+若者文化	わかものぶんか		0	0	youth culture
+若々しさ;若若しさ	わかわかしさ		0	0	youthfulness; juvenility
+小豆アイス	あずきアイス		0	0	ice cream mixed with adzuki bean paste
+圏界面	けんかいめん		0	0	tropopause
+腕神経叢	わんしんけいそう		0	0	brachial plexus
+漏尽通	ろじんつう		0	0	extinction of contamination (one of the six supernormal Buddhist powers)
+夏学期	なつがっき		0	0	summer term (of school); summer quarter
+和封筒	わふうとう		0	0	Japanese-style oblong, open end envelope
+割子;破籠;割り子;破子;割籠;破り子;破り籠;割り籠	わりご		0	0	partitioned lidded wooden lunchbox|food served in such a box
+訳あり商品;わけあり商品;ワケアリ商品;訳アリ商品;訳有り商品	わけありしょうひん=訳あり商品,わけあり商品,訳有り商品;ワケアリしょうひん=ワケアリ商品;わけアリしょうひん=訳アリ商品		0	0	imperfect product (sold at a discounted price); defect merchandise
+我が物にする;我がものにする;我物にする;わが物にする	わがものにする	s	0	0	to make something one's own; to appropriate for oneself
+	わよ		0	0	emphatic sentence-ending particle
+卩	わりふ		0	0	kanji "seal" radical (radical 26)
+小著	しょうちょ		0	0	small book|my book
+小豆蒄;小荳蒄	しょうずく;ショウズク		0	0	cardamom (Elettaria cardamomum); cardamon
+早稲女;ワセ女	わせじょ=早稲女;ワセじょ=ワセ女;ワセジョ		0	0	female student or graduate of Waseda University|woman who allegedly pursues a career at the expense of love, feminine interests, etc.
+Ｙ染色体ハプログループ	ワイせんしょくたいハプログループ		0	0	Y-chromosome haplogroup
+漏れ伝わる	もれつたわる	5	0	0	to be transmitted; to be conveyed; to be leaked; to be passed along
+災い転じて福となす;禍転じて福となす;災い転じて福と為す;禍転じて福と為す	わざわいてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+災いを転じて福となす;禍を転じて福となす;禍を転じて福と為す;災いを転じて福と為す	わざわいをてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+矮性	わいせい		0	0	dwarfism|dwarf; stunted; diminutive
+悪くなる	わるくなる	5	0	0	to get worse; to deteriorate; to go from bad to worse; to become worse|to spoil (of food); to go bad; to perish
+和定食	わていしょく		0	0	Japanese-style set menu
+小腹が空く;小腹がすく	こばらがすく	5	0	0	to become a little hungry; to become a bit peckish
+渡りの時期	わたりのじき		0	0	bird migration period
+小赤啄木鳥	こあかげら;コアカゲラ		0	1	lesser spotted woodpecker (Dendrocopos minor)
+夏羽	なつばね		0	0	summer plumage; nuptial plumage
+小甘藻	こあまも;コアマモ		0	1	dwarf eelgrass (Nanozostera japonica); Japanese eelgrass
+和食処	わしょくどころ		0	0	Japanese style restaurant; Japanese style dining hall
+和食膳	わしょくぜん		0	0	tray of traditional Japanese food
+透け透け	すけすけ;スケスケ		0	1	see-through; sheer
+ワオキツネザル属	ワオキツネザルぞく		0	0	Lemur; genus containing the ring-tailed lemur
+小目	しょうもく		0	0	parvorder
+小道走	こみちばしり;コミチバシリ		0	1	lesser roadrunner (Geococcyx velox)
+小海雀	こうみすずめ;コウミスズメ		0	1	least auklet (Aethia pusilla)
+小人猪	こびといのしし;コビトイノシシ		0	1	pygmy hog (Porcula salvania)
+藁帽子	わらぼうし		0	0	straw hat
+意生身	いしょうしん		0	0	mind-made body; body as born out of a certain kind of intent or mindfulness
+小地鼠	こじねずみ;コジネズミ		0	1	Asian lesser white-toothed shrew (Crocidura shantungensis)
+渡瀬地鼠	わたせじねずみ;ワタセジネズミ		0	1	lesser Ryukyu shrew (Crocidura watasei); Watase's shrew
+鶏卵素麺	けいらんそうめん		0	0	sweet of egg yolks drawn into strands and boiled in sugar syrup (orig. from Portugal); angel hair; fios de ovos
+ワニ目	ワニもく		0	0	Crocodilia; Crocodylia; order comprising the crocodilians
+小便袋	しょうべんぶくろ		0	0	rubber bag for collecting urine|urinary bladder
+小便臭い	しょうべんくさい	i	0	0	stinking of urine|childish; immature; inexperienced
+若年犯罪者	わかねんはんざいしゃ		0	0	juvenile offender
+わいせつ行為;猥褻行為	わいせつこうい		0	0	act of obscenity; obscene act; lewd act; indecent act
+和物;倭物	わもの		0	0	Japanese-made thing; Japanese goods; Japanese style thing
+笑;ｗ	わら;わらい		0	0	LOL; haha
+和漢混淆文;和漢混交文	わかんこんこうぶん		0	0	mixed writing of literary Japanese and Chinese
+	ワズ;わず		0	0	was|was just in; just left; just did
+私語り	わたしがたり		0	0	first-person narrative
+和製語	わせいご		0	0	Japanese word constructed of elements from foreign languages
+	ワンマイルウェア;ワンマイルウエア;ワン・マイル・ウェア;ワン・マイル・ウエア		0	0	clothes for wearing near home; casual clothes
+こじし座;小獅子座	こじしざ		0	0	Leo Minor (constellation); the Small Lion
+こぎつね座;小狐座	こぎつねざ		0	0	Vulpecula (constellation); the Fox
+小網	しょうもう		0	0	lesser omentum
+	ワーキングウーマン;ワーキング・ウーマン		0	0	working woman
+小行列式	しょうぎょうれつしき		0	0	minor (determinant)
+わら細工;藁細工	わらざいく		0	0	straw work; straw craft
+	わさわさ;ワサワサ		0	0	restless; fidgety; lively; busy
+曲物屋;曲げ物屋;綰物屋	わげものや		0	0	cylindrical box shop
+	ワンメーター;ワン・メーター		0	0	(within) basic fare (of a taxi meter, without being charged for mileage)
+和机	わづくえ		0	0	Japanese-style desk (short, used while sitting on the floor)
+	ワンピ		0	0	dress
+黄皮木;黄枇	わんぴ;ワンピ		0	1	wampee (Clausena lansium)
+小顔	こがお		0	0	small face (of a woman; generally considered attractive)
+小的	こまと		0	0	small mark; small target
+小麦グルテン	こむぎグルテン		0	0	wheat gluten
+ｗｋｔｋ	ワクテカ		0	0	being excited; having the jitters (with expectation)
+完了	ワンラ		0	0	end; completion
+小日本	シャオリーベン		0	0	Japanese person; Jap
+我が日本	わがにほん		0	0	our country Japan
+矮小陰茎	わいしょういんけい		0	0	micropenis
+意識改革	いしきかいかく		0	0	renewing oneself; changing one's way of thinking
+小ボケ;小ぼけ;小呆け	こぼけ=小ぼけ,小呆け;こボケ=小ボケ		0	0	doing or saying something a little stupid
+小鞄	こかばん		0	0	small bag; small satchel
+透明ランナー	とうめいランナー		0	0	ghost runner; placeholder used when fewer than 9 members are present on a team
+狭;小	さ		0	0	narrow; thin
+小腰筋	しょうようきん		0	0	psoas minor muscle
+小戦	しょうせん		0	0	brush; clash; encounter; skirmish
+小脳性	しょうのうせい		0	0	cerebellar
+氏ぬ	しぬ	5	0	0	to die
+	わしわし		0	0	many people talking noisily|chowing down; scarfing down|roughly (of actions)
+	わちゃわちゃ		0	0	chattering; chit-chat; (ladies) prattle
+悪目立ち	わるめだち		0	0	being obtrusive; being conspicuous (in a bad way)
+患いつく;患い付く;煩いつく;煩い付く	わずらいつく	5	0	0	to become sick; to fall ill; to be confined to bed
+	ワナビー;ワナビ		0	0	wannabe; wannabee
+夏空	なつぞら		0	0	summer sky; summery weather; clear, blazing summer weather
+小丘	しょうきゅう		0	0	hillock; small hill; knoll; hummock
+悪い癖;悪いくせ	わるいくせ		0	0	bad habit; bad habits
+	ワンボ		0	0	minivan; people-mover; 6-8 seat automobile with sliding door or doors
+小夏	こなつ		0	0	hyuganatsu (species of citrus, Citrus tamurana)
+小形ペンギン	こがたペンギン;コガタペンギン		0	1	little penguin (Eudyptula minor); fairy penguin
+小笠原蜚蠊	おがさわらごきぶり;オガサワラゴキブリ		0	1	Surinam cockroach (Pycnoscelus surinamensis)
+割り下地	わりしたじ		0	0	sukiyaki stock; stock mixed with soy sauce, mirin and sugar (used to flavor sukiyaki)
+	ワロエナイ		0	0	it's no laughing matter; I can't laugh about it
+小旅行	しょうりょこう		0	0	short trip; brief journey; excursion
+小児脂肪便症	しょうにしぼうびんしょう		0	0	celiac disease; coeliac disease
+小花梗	しょうかこう		0	0	pedicel
+小花柄	しょうかへい		0	0	pedicel
+割とどうでも良い;割とどうでもよい	わりとどうでもよい	i	0	0	I couldn't care less; not caring less
+割増償却	わりまししょうきゃく		0	0	additional depreciation deduction
+訳あり品;わけあり品;ワケアリ品;訳アリ品;訳有り品	わけありひん=訳あり品,わけあり品,訳有り品;ワケアリひん=ワケアリ品;わけアリひん=訳アリ品		0	0	imperfect product (sold at a discounted price); defect merchandise
+意味がある	いみがある	5	0	0	to have meaning; to be meaningful
+若かりし頃	わかりしころ		0	0	one's younger days; when one was young
+小麦胚芽	こむぎはいが		0	0	wheat germ
+小麦胚芽油	こむぎはいがゆ		0	0	wheat germ oil
+訳がある	わけがある	5	0	0	to have a reason; to have an excuse
+和色	わしょく		0	0	traditional Japanese colours (colors)|addition color
+われと思わんもの;我と思わんもの;我と思わん者;われと思わん者	われとおもわんもの		0	0	those confident in themselves
+小鍬形;小鍬形虫	こくわがた;コクワガタ		0	0	Dorcus rectus (species of stag beetle)
+鰐梨	わになし;ワニナシ		0	1	avocado (Persea americana); alligator pear
+ワニナシ属	ワニナシぞく		0	0	Persea; genus of evergreen trees, including the avocado
+	わっせ		0	0	heave-ho!
+意余って言葉足らず	いあまってことばたらず		0	0	unable to find adequate words (e.g. to express feelings); being at a loss for words
+小フラミンゴ	こフラミンゴ;コフラミンゴ		0	1	lesser flamingo (Phoenicopterus minor)
+小嘴フラミンゴ	こばしフラミンゴ;コバシフラミンゴ		0	1	James's flamingo (Phoenicoparrus jamesi); Puna flamingo
+小嘴千鳥	こばしちどり;コバシチドリ		0	1	Eurasian dotterel (Charadrius morinellus); dotterel
+小明槓	ショウミンカン		0	0	forming a four-of-a-kind by adding a self-drawn tile to an open three-of-a-kind
+小笠原大蝙蝠	おがさわらおおこうもり;オガサワラオオコウモリ		0	1	Bonin flying fox (Pteropus pselaphon); Bonin fruit bat
+小菊頭蝙蝠	こきくがしらこうもり;コキクガシラコウモリ		0	1	little Japanese horseshoe bat (Rhinolophus cornutus); Japanese lesser horseshoe bat
+王牌	ワンパイ		0	0	dead wall
+小三元	しょうさんげん		0	0	little three dragons; winning hand that contains two pungs or kongs of dragons and a pair of the third dragon
+小四喜	シャオスーシー;しょうスーシー		0	0	little four winds; winning hand consisting of three kongs or pungs of winds and a pair of the fourth wind
+笑いのツボ;笑いのつぼ;笑いの壺	わらいのツボ=笑いのツボ;わらいのつぼ=笑いのつぼ,笑いの壺		0	0	sense of humour (humor); funny bone
+悪いところ取り;悪いとこどり;悪いところどり;悪い所取り;悪いとこ取り	わるいところどり=悪いところ取り,悪いところどり,悪い所取り;わるいとこどり=悪いとこどり,悪い所取り,悪いとこ取り		0	0	worst of both worlds
+訳の分からない;訳のわからない;わけの分からない;訳の分らない	わけのわからない		0	0	incomprehensible; nonsensical; puzzling; mysterious
+和薬	わやく		0	0	traditional Japanese medicine; Japanese folk medicine
+小村	しょうそん;こむら		0	0	small village; hamlet
+和約	わやく		0	0	peace settlement
+	ワンデルング		0	0	hiking; tramping; walking in the country
+福建土楼	ふっけんどろう		0	0	type of circular or square earth building built from the 12th century in Fujian, China
+意味がない;意味が無い	いみがない	i	0	0	useless; no future in it; doesn't make sense; having no point
+悪い虫	わるいむし		0	0	undesirable lover (boyfriend, girlfriend)|passion; temper; irritability
+喚き散らす;わめき散らす	わめきちらす	5	0	0	to rant and rave; to raise hell
+意見がまとまる;意見が纏まる	いけんがまとまる	5	0	0	to agree on; to agree about
+綿繰り機;綿繰機	わたくりき		0	0	cotton gin; cotton ginning machine
+	ワンペナ		0	0	one-stroke penalty (golf)
+夏藤	なつふじ;ナツフジ		0	0	Milettia japonica (species of flowering plant)
+夏冬	かとう		0	0	summer and winter
+我らが;我等が;吾らが;吾等が	われらが		0	0	our
+意見を述べる	いけんをのべる	1	0	0	to state one's opinion; to offer one's opinion; to opine
+透綾;透き綾	すきや;すきあや		0	0	thin silk material
+輪を描く	わをかく	5	0	0	to form a circle; to move in a circle|to draw a circle
+意味ない;意味無い	いみない	i	0	0	meaningless; pointless
+小遣い稼ぎ;小遣稼ぎ	こづかいかせぎ		0	0	earning extra money (e.g. from a side job)
+叔父ちゃん;伯父ちゃん;小父ちゃん	おじちゃん;おっちゃん=小父ちゃん		0	1	middle-aged man; uncle
+小繭蜂	こまゆばち;コマユバチ		0	1	braconid; member of the Braconidae (family of parasitic wasps)
+小鳴き;笹鳴き	ささなき		0	0	twittering of a bush warbler (esp. during winter); tiny twittering
+和凧	わだこ		0	0	Japanese kite
+勿忘草色;忘れな草色	わすれなぐさいろ		0	0	forget-me-not blue
+夏近し;なつ近し	なつちかし		0	0	near summer; end of spring
+踏青	とうせい		0	0	outing in spring
+悪口を言う;悪口をいう	わるぐちをいう;わるくちをいう	5	0	0	to insult; to say something insulting about; to bad-mouth
+漏入	ろうにゅう		0	0	leak (water, etc., coming in); infiltration
+小味	こあじ		0	0	delicate flavor; subtle feeling; subtlety; delicacy
+笑い仏;笑仏	わらいほとけ		0	0	smiling Buddha (statue); laughing Buddha
+福神	ふくじん		0	0	god of fortune
+福の神	ふくのかみ		0	0	god of fortune; god of wealth
+意識を回復する	いしきをかいふくする	s	0	0	to resuscitate; to revive; to regain consciousness; to come round
+藁にもすがる思いで;藁にも縋る思いで;わらにもすがる思いで;ワラにもすがる思いで	わらにもすがるおもいで=藁にもすがる思いで,藁にも縋る思いで,わらにもすがる思いで;ワラにもすがるおもいで=ワラにもすがる思いで		0	0	hoping against hope; desperately hoping; as a last hope
+藁にも縋る;藁にもすがる	わらにもすがる;ワラにもすがる	5	0	0	to grasp at straws; to resort to desperate measures
+纏繞	てんじょう		0	0	twining around; entangling
+福地鉱	ふくちこう		0	0	fukuchilite
+透輝石	とうきせき		0	0	diopside; malacolite
+透閃石	とうせんせき		0	0	tremolite
+わさび菜;ワサビ菜;山葵菜	わさびな=わさび菜,山葵菜;ワサビな=ワサビ菜		0	0	wasabi greens; wasabi leaves
+小学部	しょうがくぶ		0	0	elementary school (esp. the elementary school section of a school that also encompasses other grades); primary school
+	ワオ;ワオー		0	0	wow
+伯母ちゃん;叔母ちゃん;小母ちゃん	おばちゃん		0	0	auntie; older woman
+輪抜奴;輪抜け奴	わぬけやっこ;ワヌケヤッコ		0	1	bluering angelfish (Pomacanthus annularis)
+小柱	こばしら		0	0	trough shell adductor muscle; columella
+訳ありげ;訳有りげ;訳あり気;訳有り気	わけありげ		0	0	seeming to have a problem, issue, etc.
+	ワンプ		0	0	mill wrapper; wrapping paper
+和人地	わじんち		0	0	Edo-period realm of the Japanese (as opposed to the Ainu) in southern Hokkaido
+式内社	しきないしゃ		0	0	shrine listed in the Engi-Shiki
+	ワーオ		0	0	wow
+湾外	わんがい		0	0	beyond the bay
+小頭鼠海豚	こがしらねずみいるか;コガシラネズミイルカ		0	1	vaquita (Phocoena sinus); cochito; gulf porpoise
+小川小抹香	おがわこまっこう;オガワコマッコウ		0	1	dwarf sperm whale (Kogia sima)
+小抹香	こまっこう;コマッコウ		0	1	pygmy sperm whale (Kogia breviceps)
+小針海豚	こはりいるか;コハリイルカ		0	1	Burmeister's porpoise (Phocoena spinipinnis)
+小背美鯨	こせみくじら;コセミクジラ		0	1	pygmy right whale (Caperea marginata)
+小鯱海豚	こしゃちいるか;コシャチイルカ		0	1	Haviside's dolphin (Cephalorhynchus heavisidii)
+小人海豚	こびといるか;コビトイルカ		0	1	tucuxi (Sotalia fluviatilis)
+別れを告げる	わかれをつげる	1	0	0	to say goodbye; to bid farewell
+忘れられない	わすれられない	i	0	0	unforgettable; memorable; haunting; indelible
+鶏蜱	わくも;ワクモ		0	1	chicken mite (Dermanyssus gallinae)
+１ドリンク制;ワンドリンク制	ワンドリンクせい		0	0	one-drink minimum (at a restaurant, karaoke-bar, etc.)
+小板	こいた		0	0	small plank; piece of wood
+小札;小実	こざね		0	0	armor platelet
+小都市	しょうとし		0	0	small city
+小理屈;小理窟	こりくつ		0	0	quibble; pointless argument
+強膜炎;鞏膜炎	きょうまくえん		0	0	scleritis
+椀形;椀型	わんがた		0	0	bowl-shaped; dome-shaped
+	ワンちゃん;わんちゃん;ワンチャン		0	0	doggie; pooch; bow-wow
+鳥飯;鶏飯	とりめし		0	0	chicken and rice
+話題性	わだいせい		0	0	newsworthiness; news hook; topicality; popularity (of a topic, issue, etc.)
+蕨手刀	わらびてとう;わらびでとう;わらびでのかたな		0	0	type of iron sword with curved pommel (Nara period)
+わな猟;罠猟	わなりょう		0	0	animal trapping; hunting with traps
+小天狗蝙蝠	こてんぐこうもり;コテングコウモリ		0	1	Ussuri tube-nosed bat (Murina ussuriensis)
+小山蝙蝠	こやまこうもり;コヤマコウモリ		0	1	Japanese noctule (Nyctalus furvus)
+小劇場	しょうげきじょう		0	0	little theater; small theater
+若取り	わかどり		0	0	picking young fruit or vegetables
+小蜂	こばち;コバチ		0	1	chalcid (fly, wasp); chalcis (fly)
+小房	しょうぼう		0	0	cellule; cellula|small room (esp. with tatami mats)|floret (of broccoli, etc.)
+小高い丘	こだかいおか		0	0	small hill; low hill; hillock
+娃々菜;わわ菜;娃娃菜	わわさい;ワワサイ=娃娃菜		0	0	baby Chinese cabbage; wawasai cabbage; variety of small Chinese cabbage
+小像	しょうぞう		0	0	statuette; figurine
+惑星間航行	わくせいかんこうこう		0	0	interplanetary cruise; planetary travel
+小僧っ子;小僧子	こぞっこ		0	0	brat; greenhorn; novice; green youth
+沸きこぼれる;沸き零れる	わきこぼれる	1	0	0	to bubble over; to boil over
+和小物	わこもの		0	0	Japanese trinket
+福音伝道者	ふくいんでんどうしゃ		0	0	evangelist; gospeler; gospeller
+透光性	とうこうせい		0	0	translucency
+和婚	わこん		0	0	traditional Japanese wedding
+藁束	わらたば		0	0	bundle of straw; sheaf
+福木	ふくぎ;フクギ		0	1	fukugi (Garcinia subelliptica); happiness tree
+小灰蝶;蜆蝶	しじみちょう;シジミチョウ		0	1	gossamer-winged butterflies (Lycaenidae spp.)
+小祠	しょうし		0	0	small hokora; small shrine
+和文タイプライター	わぶんタイプライター		0	0	Japanese typewriter; typewriter that can type using Japanese characters
+鶏唐揚げ;鶏から揚げ;鶏唐揚;鳥唐揚げ;鳥から揚げ;とり唐揚げ	とりからあげ		0	0	deep-fried chicken
+	ワインディング		0	0	winding (e.g. electrical)|winding; curving; meandering|hair style with tightly wound curls
+小型トラック	こがたトラック		0	0	small truck; pickup truck; pickup; van
+意向尊重	いこうそんちょう		0	0	respecting the intentions or wishes of someone
+意向打診	いこうだしん		0	0	sounding out the intentions or wishes of someone
+割とどうでもいい	わりとどうでもいい	i	0	1	I couldn't care less; not caring less
+腕法	わんぽう		0	0	way of holding a calligraphy brush; position of the arm used for a particular type of calligraphy
+鶏がらスープ;鶏ガラスープ	とりがらスープ=鶏がらスープ;とりガラスープ=鶏ガラスープ		0	0	chicken broth; chicken soup
+小玉	こだま		0	0	small ball; globule; bead; small vegetable or piece of fruit
+小玉銀	こだまぎん		0	0	Edo-period lump of silver used as currency
+	ワンペア;ワン・ペア		0	0	one pair (poker)
+	ワンフロア;ワン・フロア		0	0	one floor (of a building); single floor
+渡りをつける;渡りを付ける	わたりをつける	1	0	0	to make contact (with); to get in touch; to enter into relations; to come to an understanding
+小炭	こずみ		0	0	small charcoal
+腸抜き	わたぬき		0	0	gutting (esp. a fish); gutted fish
+ワックス脱毛	ワックスだつもう		0	0	waxing (hair removal)
+ワイマール憲法;ヴァイマル憲法	ワイマールけんぽう=ワイマール憲法;ヴァイマルけんぽう=ヴァイマル憲法		0	0	Weimar Constitution (Germany, 1919-1945)
+小陪審	しょうばいしん		0	0	petty jury; petit jury
+ワイド番組	ワイドばんぐみ		0	0	long TV show (lasting several hours)
+疏注;疏註	そちゅう		0	0	notes; comment; remark; annotation
+藁をもすがる	わらをもすがる	5	0	0	to grasp at straws; to resort to desperate measures
+枠連	わくれん		0	0	bracket win (in horse-racing); bracket quinella
+意識化	いしきか		0	0	conscientization; (formation of) critical consciousness
+意向形	いこうけい		0	0	volitional form
+夏毛	なつげ		0	0	summer fur; summer coat; summer plumage
+悪いことは言わない;悪い事は言わない;悪いことはいわない;悪い事はいわない	わるいことはいわない		0	0	I'm telling you this for your own good; here's some friendly advice
+意識が高い	いしきがたかい	i	0	0	highly conscious; highly aware; well-versed; highly knowledgable
+意識高い系	いしきたかいけい		0	0	person who is overly conscious about appearing interesting (esp. online)
+ワンゲル係数	ワンゲルけいすう		0	0	proportion of one's income spent on one's dog
+分けいい	わけいい	i	0	0	easy to divide
+話題を振る;話題をふる	わだいをふる	5	0	0	to bring up a subject
+意に反する	いにはんする	s	0	0	going against one's will; contrary to one's intentions; going against one's desire; going contrary to one's wishes
+小売業;小売り業	こうりぎょう		0	0	retail trade; retailing
+小洒落た;小じゃれた	こじゃれた		0	0	a little stylish; chic; trendy
+Ｗｉ‐Ｆｉ;ＷｉＦｉ	ワイファイ;ワイハイ		0	0	Wi-Fi; WiFi; wireless local area network; wireless LAN
+	ワンポイントアドバイス;ワンポイント・アドバイス;ワン・ポイント・アドバイス		0	0	hint; do's and don'ts
+	ワンポイントレッスン;ワンポイント・レッスン		0	0	short lesson dealing with one specific point
+忘れ得ぬ;忘れえぬ	わすれえぬ		0	0	unforgettable
+若い時の苦労は買ってもせよ;若いときの苦労は買ってもせよ	わかいときのくろうはかってもせよ		0	0	spare no effort while you are young; heavy work in youth is quiet rest in old age
+小洒落る	こじゃれる	1	0	0	to be somewhat stylish; to be somewhat chic
+小線源治療	しょうせんげんちりょう		0	0	brachytherapy
+小線源	しょうせんげん		0	0	radioactive small source
+小皇帝	しょうこうてい		0	0	little emperor; spoilt only child (in China)
+	ワンチャンス;ワン・チャンス		0	0	one chance; only opportunity
+割の良い	わりのよい	i	0	0	paying; remunerative; advantageous; profitable
+草鞋銭	わらじせん		0	0	small amount of money (to buy sandals or cover travel expenses); small farewell gift
+小蝶鮫	こちょうざめ;コチョウザメ		0	1	sterlet (Acipenser ruthenus)
+透水	とうすい		0	0	permeation (e.g. of water); percolation; seepage
+透水層	とうすいそう		0	0	permeable layer; pervious layer
+小球	しょうきゅう		0	0	small ball; globule; spherule; pellet
+	ワレズ;ウェアーズ		0	0	warez; illegal downloading and distribution of commercial software
+小間物屋を開く	こまものやをひらく	5	0	0	to vomit; to spew
+小蕙蘭	こけいらん;コケイラン		0	1	Oreorchis patens (species of orchid)
+小一葉蘭	こいちようらん;コイチヨウラン		0	1	Ephippianthus schmidtii (species of orchid)
+小阿仁千鳥	こあにちどり;コアニチドリ		0	1	Amitostigma kinoshitae (species of orchid)
+夏海老根	なつえびね;ナツエビネ		0	1	Calanthe reflexa (species of orchid)
+小花	しょうか		0	0	small flower; floret|pseudanthium
+小米草	こごめぐさ;コゴメグサ		0	1	eyebright (Euphrasia sp.)
+笑ける	わらける	1	0	0	to laugh (suddenly); to begin to laugh; to be made to laugh
+小豆梨	あずきなし;アズキナシ		0	1	alder-leafed whitebeam (Sorbus alnifolia); Korean whitebeam
+	ワンオペレーション;ワン・オペレーション		0	0	staffing a restaurant, retail outlet etc. with one person (esp. during the night shift); one-man operation; one-person operation
+	ワンオペ		0	0	staffing a restaurant, retail outlet etc. with one person (esp. during the night shift); one-man operation; one-person operation
+小旗	こばた		0	0	small flag
+鰐口クリップ	わにぐちクリップ;ワニグチクリップ		0	1	crocodile clip; alligator clip
+透け感	すけかん		0	0	see-through sensation (for clothing); gauziness
+小さな政府	ちいさなせいふ		0	0	small government; limited government
+規制薬物	きせいやくぶつ		0	0	controlled substance
+こま切れ肉;細切れ肉;こまぎれ肉;小間切れ肉	こまぎれにく		0	0	pieces of meat (often sold in a pack); shaved meat
+夏の盛り	なつのさかり		0	0	height of summer; hottest part of summer
+	ワッチキャップ;ウォッチキャップ;ワッチ・キャップ;ウォッチ・キャップ		0	0	watch cap
+小包爆弾	こづつみばくだん		0	0	parcel bomb; mail bomb; letter bomb
+小首を傾ける;小首をかたむける	こくびをかたむける	1	0	0	to bend one's head slightly to one side; to look slightly doubtful
+小紋河豚	こもんふぐ;コモンフグ		0	1	finepatterned puffer (Takifugu poecilonotus)
+	ワーママ		0	0	working mother
+小人投げ	こびとなげ		0	0	dwarf-throwing; dwarf-tossing; midget-tossing
+	ワンジー		0	0	onesie (jumpsuit)
+	ワーキングママ;ワーキング・ママ		0	0	working mother
+箏の琴	そうのこと		0	0	koto
+	ワンチャン		0	0	one chance; only opportunity|maybe; perhaps; there is a chance that|one-night stand
+	ワンナイトラブ;ワンナイト・ラブ		0	0	single sexual encounter; one-night stand
+	ワンナイトスタンド;ワン・ナイト・スタンド		0	0	single-night performance (theatre, comedy, etc.); one-night stand
+ワイヤレス充電	ワイヤレスじゅうでん		0	0	wireless charging
+小揚げ;小揚	こあげ		0	0	unloading a barge|small pieces of fried tofu|palanquin that carried guests to and from the red light district
+脇へそれる;脇へ逸れる	わきへそれる	1	0	0	to digress; to stray from the subject|to miss the target; to fly wide of the mark
+笑かす	わらかす	5	0	0	to make laugh; to set to laughing
+笑わせる	わらわせる	1	0	0	to make laugh; to set to laughing
+笑わかす	わらわかす	5	0	0	to make laugh; to set to laughing
+小ロシア	しょうロシア		0	0	Little Russia; Ukraine
+小吃	シャオチー		0	0	xiaochi; Chinese street food consumed as a light meal or snack
+伏し浮き;ふし浮き	ふしうき		0	0	prone float; dead-man's float
+話題を呼ぶ	わだいをよぶ	5	0	0	to attract public attention; to create a stir; to arouse interest
+若魚	わかうお		0	0	young fish
+若魚子	わかなご;ワカナゴ		0	0	young Japanese amberjack (species of yellowtail, Seriola quinqueradiata)
+意思が強い	いしがつよい	i	0	0	determined; strong-willed
+踏み越す;踏越す	ふみこす	5	0	0	to step out of the ring; to put one's foot outside the ring
+夏休みの友	なつやすみのとも		0	0	booklet with homework assignments for the summer vacation
+氏子総代	うじこそうだい		0	0	parishioner representative
+福音伝道	ふくいんでんどう		0	0	evangelism
+透漆;透き漆	すきうるし		0	0	clear lacquer
+鶏群の一鶴	けいぐんのいっかく		0	0	a swan among ducklings; a diamond among stones; a great figure among the common run of men
+小蜜柑草	こみかんそう;コミカンソウ		0	1	chamberbitter (Phyllanthus urinaria); gripeweed; shatterstone; stonebreaker
+小獣	しょうじゅう		0	0	small animal (mammal)
+夏の大三角	なつのだいさんかく		0	0	Summer Triangle (asterism)
+萬	ワン;マン		0	0	counter for character tiles
+踏み跡;踏みあと	ふみあと		0	0	footprints; trail (of someone)
+詠春拳;咏春拳	えいしゅんけん		0	0	Wing Chun (traditional Chinese martial art)
+序数詞	じょすうし		0	0	ordinal numeral; ordinal number
+小道具方	こどうぐかた		0	0	prop master; property master
+和鋼	わこう		0	0	traditional Japanese steel (e.g. used in swords)
+	ワークアウト		0	0	workout (physical exercise)|workout (management method)
+小型類人猿	こがたるいじんえん		0	0	lesser ape
+漏電遮断器;漏電しゃ断器	ろうでんしゃだんき		0	0	earth leakage circuit breaker; ground fault circuit interrupter; GFCI; residual current device
+	ワルシャワ;ワルソー		0	0	Warsaw (Poland)
+意味調べ	いみしらべ		0	0	looking up the meaning (of a word)
+小鼻をうごめかす;小鼻を蠢かす	こばなをうごめかす	5	0	0	to put on a triumphant air
+小鼻を膨らます;小鼻をふくらます	こばなをふくらます	5	0	0	to look displeased; to flare one's nostrils
+和温療法	わおんりょうほう		0	0	waon therapy; soothing warmth therapy
+わがままを言う;我儘を言う;我が儘を言う;我侭を言う;我が侭を言う;我がままを言う	わがままをいう	5	0	0	to be unreasonable; to whine; to act like a baby
+福豆	ふくまめ		0	0	parched beans scattered on Setsubun
+小説化	しょうせつか		0	0	novelizing; novelising
+纏;纏い	まとい		0	0	battle standard decorated with hanging strips of paper or leather|fireman's standard (Edo period)
+死ね;氏ね;市ね	しね		0	0	drop dead; go to hell; fuck you; fuck off and die
+和製漢語	わせいかんご		0	0	Japanese word constructed from Sino-Japanese elements; wasei kango
+話題化	わだいか		0	0	topicalization
+罠をかける;罠を掛ける	わなをかける	1	0	0	to set a trap
+透翅蛾	すかしばが;スカシバガ		0	1	clearwing (any insect of family Sesiidae); clearwing moth
+	ワラーチ;ワラッチェ		0	0	huaraches; huarache sandals
+意味飽和	いみほうわ		0	0	semantic satiation
+小家族	しょうかぞく		0	0	small family
+１Ｋ	ワンケー		0	0	apartment with one bedroom and a kitchen
+１ＤＫ	ワンディーケー		0	0	apartment with one bedroom and a combined dining room and kitchen
+１ＬＤＫ	ワンエルディーケー		0	0	apartment with one bedroom and a combined living room, dining room and kitchen
+笑いを噛み殺す;笑いをかみ殺す	わらいをかみころす	5	0	0	to stifle a laugh; to hold back a laugh
+笑いを誘う	わらいをさそう	5	0	0	to cause laughter; to extract a smile
+笑いジワ;笑い皺;笑いじわ	わらいジワ=笑いジワ;わらいじわ=笑い皺,笑いじわ		0	0	laugh line; smile line; nasolabial fold
+踏切板;踏切り板	ふみきりばん		0	0	spring board; vaulting board; takeoff board
+わ行;ワ行;和行	わぎょう=わ行,和行;ワぎょう=ワ行		0	0	the "wa" column of the Japanese syllabary table (wa, wi, we, wo)
+小天狗	こてんぐ		0	0	small tengu|promising young martial arts practitioner
+小麦外皮	こむぎがいひ		0	0	wheat bran
+ワロン語	ワロンご		0	0	Walloon (language)
+福音派	ふくいんは		0	0	evangelicals
+我関せず焉	われかんせずえん		0	0	no concern of mine; nothing to do with me
+湧かす;涌かす	わかす	5	0	0	to breed (e.g. maggots); to let breed
+小麦畑	こむぎばたけ		0	0	wheat field
+小寒い	こさむい	i	0	0	chilly; a little cold
+輪縄	わなわ		0	0	lariat; lasso; slip noose
+小盛り;小盛	こもり;しょうもり		0	0	small portion; small serving
+小並感	しょうなみかん;こなみかん		0	0	childish reaction (like that of an elementary school student); unsophisticated reaction
+矮小化	わいしょうか		0	0	reduction (in size); shrinking; minimization|trivializing (an issue); making light of; playing down
+鶏ミンチ	とりミンチ		0	0	minced chicken; ground chicken
+夏厨	なつちゅう		0	0	summerfag; young and inexperienced user who joins an online community during the summer
+	ワインビーフ;ワイン・ビーフ		0	0	beef from cattle fed on grape pomace
+和洋室	わようしつ		0	0	hotel room with both Western and Japanese elements (usu. with Western-style beds and a separate tatami-floored living area)
+	ワークデスク;ワーク・デスク		0	0	work desk; office desk
+	ワークチェア;ワーク・チェア		0	0	desk chair; office chair; computer chair
+福建省	ふっけんしょう		0	0	Fujian Province (China)
+夏季五輪	かきごりん		0	0	Summer Olympics
+小っちゃこい	ちっちゃこい	i	0	1	small; little
+小輩	しょうはい		0	0	lowly person; person with a humble salary; insignificant person
+渡辺鉱	わたなべこう		0	0	watanabeite
+随伴行列	ずいはんぎょうれつ		0	0	adjoint matrix; Hermitian conjugate
+和モダン	わモダン		0	0	modern Japanese (design or architecture); traditionally Japanese (design) in a modern form
+	ワールドレコード;ワールド・レコード		0	0	world record
+我が仏;わが仏	わがほとけ		0	0	my dear; my Buddha
+	ワタワタ;わたわた		0	0	flustered; confused; panicked
+１Ｄａｙ使い捨てコンタクトレンズ;１デー使い捨てコンタクトレンズ;ワンデー使い捨てコンタクトレンズ	ワンデーつかいすてコンタクトレンズ		0	0	daily disposable contact lenses
+１Ｄａｙ;１デー;１デイ	ワンデー=１Ｄａｙ,１デー;ワンデイ=１Ｄａｙ,１デイ		0	0	one-day|single-use (contact lenses, etc.); daily-disposable
+１Ｄａｙコンタクト;１デーコンタクト	ワンデーコンタクト		0	0	daily disposable contact lenses
+１Ｄａｙコンタクトレンズ;１デーコンタクトレンズ	ワンデーコンタクトレンズ		0	0	daily disposable contact lenses
+	わっさわっさ;ワッサワッサ		0	0	with a bustle; with a hubbub
+ワイン醸造	ワインじょうぞう		0	0	winemaking
+	わたるな		0	0	no crossing; do not cross
+小気候	しょうきこう		0	0	microclimate
+小辞典	しょうじてん		0	0	small dictionary; abridged dictionary; pocket dictionary; glossary
+和露辞典	わろじてん		0	0	Japanese-Russian dictionary
+僅かしか	わずかしか		0	1	(nothing) but a little
+小地域	しょうちいき		0	0	small area; subregion
+小学校区	しょうがっこうく		0	0	primary school district; elementary school district
+輪になる	わになる	5	0	0	to gather in a circle; to form a circle
+	ワンボックスワゴン		0	0	van
+小椅子	こいす		0	0	small chair
+	ワガドゥグー;ワガドゥグ;ワガドゥーグー		0	0	Ouagadougou (Burkina Faso); Vagaga
+笑いのネタ	わらいのネタ		0	0	butt of a joke; punchline
+笑いが起こる	わらいがおこる	5	0	0	laughter breaks out
+和洋合奏	わようがっそう		0	0	wayō gassō; mixed orchestra using Japanese and Western instruments
+和字間隔	わじかんかく		0	0	full-width space
+福建語	ふっけんご		0	0	Hokkien (language); Fukien; Fujian
+私なり	わたしなり		0	0	(in) my own way
+小型電子機器	こがたでんしきき		0	0	small electrical and electronic equipment
+和裁士	わさいし		0	0	kimono maker; kimono tailor
+ワンオペ育児	ワンオペいくじ		0	0	solo childrearing and housework (despite being married)
+小２;小二	しょうに		0	0	second year of elementary school; second year elementary school student
+小３;小三	しょうさん		0	0	third year of elementary school; third year elementary school student
+小４;小四	しょうよん		0	0	fourth year of elementary school; fourth year elementary school student
+小５;小五	しょうご		0	0	fifth year of elementary school; fifth year elementary school student
+小６;小六	しょうろく		0	0	sixth year of elementary school; sixth year elementary school student
+福祉司	ふくしし		0	0	welfare official; welfare worker
+意識が戻る	いしきがもどる	5	0	0	to recover consciousness; to come to
+訳ではありません	わけではありません		0	1	it does not mean that ...; I don't mean that ...; it is not the case that...
+小恥ずかしい	こはずかしい	i	0	0	a little embarrassing; (a little) shameful
+福禄	ふくろく		0	0	happiness and prosperity|Fukurokuju; god of happiness, prosperity and long life
+宏謨;洪謨;鴻謨	こうぼ		0	0	great plan; grand policy
+	ワイハ		0	0	Hawaii
+分かったもんじゃない	わかったもんじゃない		0	0	there's no knowing; there's no telling; it's anyone's guess; who knows?
+割り入れる;割りいれる;割入れる;わり入れる	わりいれる	1	0	0	to crack (an egg, etc.) into a container
+分かち持つ;分かちもつ;わかち持つ;別ち持つ	わかちもつ	5	0	0	to have in common; to share
+笑い崩れる;笑いくずれる	わらいくずれる	1	0	0	to break down laughing
+	ワークアラウンド		0	0	workaround
+	ワンバウンド;ワン・バウンド		0	0	one bounce (of a ball); one-hopper
+伏せ石	ふせいし		0	0	laying stones flat (e.g. in gardens)|method for assigning colors to players (othello)
+綿草石蚕	わたちょろぎ;ワタチョロギ		0	1	lamb's-ear (Stachys byzantina)
+忘れもしない	わすれもしない	i	0	0	unforgettable; impossible to forget; lucidly remember
+涸れ川	われがわ		0	0	dried-up river; wadi; dry arroyo
+小波	こなみ		0	0	ripple (on water); wavelets
+私	わたくし		0	0	I; me|personal (affairs, etc.); private|selfishness; partiality|secrecy; confidentiality
+小耳症	しょうじしょう		0	0	microtia
+童;童衆	わらし		0	0	child
+詠;咏	えい		0	0	recitation (of a poem); chanting; singing|composition (of a poem); composed poem
+	ワイヤーアクション		0	0	wire work; wire fu
+小祥忌	しょうしょうき		0	0	first anniversary of a person's death
+小祥	しょうしょう		0	0	first anniversary of a person's death
+夏野菜	なつやさい		0	0	summer vegetables
+疏	そ;しょ		0	0	detailed commentary; explanation; annotation|memorial to the throne (esp. itemized)
+小中高	しょうちゅうこう		0	0	elementary, junior high and high school
+和弓	わきゅう		0	0	yumi; Japanese-style bow|Japanese-style archery
+小浮草	こうきくさ;コウキクサ		0	1	common duckweed (Lemna minor); lesser duckweed
+笑うに笑えない	わらうにわらえない	i	0	0	being unable to laugh (at a funny but serious situation); forced to hold back laughter
+小花	こばな		0	0	small hanafuda deck
+麒麟も老いぬれば駑馬に劣る;騏驎も老いぬれば駑馬に劣る	きりんもおいぬればどばにおとる		0	0	even an outstanding person becomes inferior when getting old
+小桜インコ	こざくらインコ;コザクラインコ		0	1	rosy-faced lovebird (Agapornis roseicollis)
+小蒜	こびる;めびる;コビル;メビル		0	1	wild rocambole (Allium grayi)|Alpine leek (Allium victorialis var. platyphyllum)
+小陰	しょういん		0	0	the lesser yin (within yin-yang)
+規則に従う	きそくにしたがう	5	0	0	to go by the rules; to observe the regulations
+わら納豆;藁納豆	わらなっとう		0	0	straw-wrapped natto
+小孔	しょうこう		0	0	stoma|ostiole
+小当たり;小当り	こあたり		0	0	sounding someone out; putting out a feeler; testing the waters|small jackpot (esp. pachinko)
+小芝居	こしばい		0	0	small theatre; kabuki performed in a small theatre|little performance; short acted scene; act; routine
+籰;篗	わく		0	0	spool (of thread); reel
+惑	わく		0	0	klesha
+小洞燕	しょうどうつばめ;ショウドウツバメ		0	1	sand martin (Riparia riparia)
+透気性	とうきせい		0	0	air-permeability; breathability
+ワット数	ワットすう		0	0	wattage
+意表に出る	いひょうにでる	1	0	0	to take (someone) by surprise; to do something unexpected
+我こそは	われこそは		0	0	I; as for me
+若い時は二度ない;若いときは二度ない	わかいときはにどない		0	0	you are only young once; youth doesn't come twice; gather ye rosebuds while ye may
+	ワン;わん		0	0	woof; arf; bow-wow
+忘れ花	わすればな		0	0	late bloomer; flower blooming after its usual season (esp. in winter)
+	ワーシップ		0	0	worship
+和歌山	わかやま		0	0	Wakayama (city, prefecture)
+福井	ふくい		0	0	Fukui (city, prefecture)
+福島	ふくしま		0	0	Fukushima (city, prefecture)
+小ロット	しょうロット		0	0	small lot (manufacture, etc.)
+若狭	わかさ		0	0	Wakasa (former province located in the south of present-day Fukui Prefecture)
+隙間なく;すき間なく;透き間なく	すきまなく		0	0	closely; compactly; leaving no space
+笑い泣き	わらいなき		0	0	crying with laughter
+小葉のとねりこ;小葉梣;小葉の梣	こばのとねりこ		0	1	Chinese flowering ash (Fraxinus lanuginosa form. serrata)
+枠状	わくじょう		0	0	frame-shaped; frame-like
+私	わっち		0	0	I; me
+小隊長	しょうたいちょう		0	0	platoon commander; section commander
+小獅子	こじし		0	0	kojishi; noh mask representing a young lion|lion cub
+小丸	こまる		0	0	komaru (type of playing cards)
+小転子	しょうてんし		0	0	lesser trochanter; trochanter minor
+	ワーケーション		0	0	workation; combining working away with leisure pursuits
+小手を翳す	こてをかざす	5	0	0	to shade one's eyes with one's hand (blocking sunlight, looking afar, etc.)
+我は仮説を作らず;我は仮説をつくらず;われは仮説をつくらず	われはかせつをつくらず		0	0	I feign no hypotheses; hypotheses non fingo
+小斑点	しょうはんてん		0	0	speckle
+夏萩	なつはぎ;ナツハギ		0	0	bush clover blossoming in the summer (esp. Lespedeza thunbergii)
+	ワイルドキャット		0	0	wildcat
+踏み割る	ふみわる	5	0	0	to step on (something) and break it
+小袖料	こそでりょう		0	0	betrothal money given from man to woman
+雲呑麺;ワンタン麺	ワンタンメン		0	0	ramen soup with wontons
+規整	きせい		0	0	regulation; standardization
+伏臥	ふくが		0	0	lying face down; lying on one's face; lying prostrate
+小場	こば		0	0	starting field not containing any 20-point cards (in hanafuda)
+割り切り	わりきり		0	0	clear solution; clean decision
+歪率;歪み率;ひずみ率	ひずみりつ;わいりつ=歪率		0	0	distortion factor
+わかめ酒	わかめざけ		0	0	drinking alcohol from a woman's crotch
+若め;若目	わかめ		0	0	youngish; young-looking
+	ワイオミング		0	0	Wyoming
+和煦	わく		0	0	warmth of the spring sun
+和式トイレ	わしきトイレ		0	0	Japanese-style squat toilet
+	ワイドパンツ;ワイド・パンツ		0	0	wide-leg pants
+	わきわき		0	0	itching-to-grab gesture (made with one's hands)
+ワライ語	ワライご		0	0	Waray (language)
+矮小銀河	わいしょうぎんが		0	0	dwarf galaxy
+１Ｒ	ワンアール;ワン・アール		0	0	one room apartment; studio apartment
+若社長	わかしゃちょう		0	0	young CEO; young company president
+小形包装物	こがたほうそうぶつ		0	0	small packet (Japan Post international mail service for packages weighing less than 2 kg)
+和伊	わい		0	0	Japanese-Italian
+ワクチン接種	ワクチンせっしゅ		0	0	vaccination
+小島嶼開発途上国	しょうとうしょかいはつとじょうこく		0	0	Small Island Developing States; SIDS
+小回りがきく;小回りが利く;小回りが効く	こまわりがきく	5	0	0	to have a short turning radius (e.g. car)|to be adaptable; to be quick to respond to shifting circumstances
+小確幸	しょうかっこう		0	0	simple pleasure (in life)
+和事	わごと		0	0	wagoto; love scene; style of acting for love stories
+綿菅	わたすげ;ワタスゲ		0	1	cotton grass (Eriophorum vaginatum subsp. fauriei)
+踏切遮断機;踏み切遮断機	ふみきりしゃだんき		0	0	railway crossing gate; railroad crossing gate; level crossing gate
+小江戸	こえど		0	0	Little Edo; town or neighbourhood with an old townscape reminiscent of Edo
+小金持ち	こがねもち		0	0	moderately wealthy person
+小器用	こぎよう;こきよう		0	0	skillful; clever; versatile; handy
+伏在静脈	ふくざいじょうみゃく		0	0	saphenous vein; saphena
+吏読;吏道;吏吐	りと;りとう		0	0	Idu (archaic writing system that uses Chinese characters to represent the Korean language)
+疎食;疏食	そし		0	0	vegetarian food; vegetarian diet
+おだまき蒸し;小田巻蒸し;苧環蒸し;小田巻蒸;苧環蒸	おだまきむし		0	0	odamaki mushi; egg custard dish on a base of udon noodles
+踏ん切りがつく;踏ん切りが付く	ふんぎりがつく	5	0	0	to find the resolve (to do); to make up one's mind (with); to act on a thought
+山葵が利く	わさびがきく	5	0	1	to be highly seasoned with wasabi; to be pungent|to be biting (of a remark, action); to be witty
+鶏南蛮;鳥南蛮;とり南蛮	とりなんばん		0	0	chicken nanban
+小葉	しょうよう		0	0	lobe; lobule; lobulus|leaflet; foliole; microphyll
+話題騒然	わだいそうぜん		0	0	being much talked about; creating a stir; being the talk of town
+踏み上げ	ふみあげ		0	0	short squeeze; loss-cutting of short positions
+小休憩	しょうきゅうけい		0	0	short break; breather

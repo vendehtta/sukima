@@ -1,0 +1,2937 @@
+	げっそり;ゲッソリ		0	0	to be disheartened; to be dejected; to be discouraged; to be disappointed|suddenly (losing a lot of weight); looking emaciated; becoming very thin
+	ゲップ;げっぷ		0	0	belch; burp; eructation
+ゲラゲラ笑う;げらげら笑う	ゲラゲラわらう=ゲラゲラ笑う;げらげらわらう=げらげら笑う	5	0	0	to guffaw; to roar with laughter; to laugh heartily
+	ゲロ;げろ		0	0	vomit; spew; puke; vomiting|confessing
+	げろげろ;ゲロゲロ		0	0	that's gross!; disgusting!
+ゲンを担ぐ;験を担ぐ;げんを担ぐ	ゲンをかつぐ=ゲンを担ぐ;げんをかつぐ=験を担ぐ,げんを担ぐ	5	0	0	to be superstitious
+	ケロケロ;けろけろ;ゲロゲロ;げろげろ;ゲコゲコ;げこげこ		0	0	croak; ribbit; sound of frogs
+	ゲージ		3	0	gauge
+	ゲーセン;ゲイセン		0	0	game arcade; video arcade
+	ゲート		3	0	gate (for entry, boarding, etc.)|gate|logic element
+	ゲートアレイ;ゲート・アレイ		0	0	gate array
+	ゲートイン;ゲート・イン		0	0	entering the starting gate
+	ゲートウェイ;ゲートウエイ;ゲートウェー		0	0	gateway
+	ゲートボール;ゲート・ボール		3	0	gate ball (game similar to croquet)
+	ゲーブルウインドー;ゲーブル・ウインドー		0	0	gable window
+	ゲーマー		0	0	gamer
+	ゲーム		5	0	game
+	ゲームオーバー;ゲーム・オーバー		0	0	game over
+	ゲームオール;ゲーム・オール		0	0	game all
+	ゲームカウント;ゲーム・カウント		0	0	game count
+	ゲームセット;ゲーム・セット		3	0	game, set and match; end of the game; end of the match
+	ゲームセンター;ゲイムセンター;ゲーム・センター;ゲイム・センター		3	0	game arcade; video arcade; penny arcade
+	ゲームポイント;ゲーム・ポイント		0	0	game point
+	ゲイ		3	0	gay person (esp. male)
+	ゲイバー;ゲイ・バー		0	0	gay bar
+	ゲイボーイ;ゲイ・ボーイ		0	0	host in a bar for male homosexuals; effeminate man who talks and dresses like a woman; young male homosexual
+	ゲイリブ;ゲイ・リブ		3	0	gay lib(eration)
+	ゲイン		3	0	gain
+	ゲシュタポ		3	0	Gestapo
+	ゲシュタルト		0	0	gestalt
+	ゲスト		3	0	guest
+	ゲストハウス		0	0	guesthouse
+	ゲストメンバー;ゲスト・メンバー		0	0	guest member
+	ゲゼルシャフト		0	0	gesellschaft; society
+	ゲッツー;ゲットツー;ゲット・ツー		0	0	double-play
+	ゲットー		3	0	ghetto
+	ゲノム		3	0	genome
+	ゲバリスタ		3	0	Guevarista
+	ゲバルト		0	0	(political) violence; violent tactics used by political radicals
+	ゲリマンダー		0	0	gerrymander
+	ゲリラ		3	0	guerrilla; guerrilla warfare|sudden
+ゲリラ戦	ゲリラせん		0	0	guerrilla warfare
+ゲリラ兵	ゲリラへい		0	0	guerrilla
+	ゲル		3	0	gel|yurt|money
+	ゲルト		0	0	money
+	ゲルピン		0	0	money-shortage crisis
+	ゲルマニウム		0	0	germanium (Ge)
+日耳曼	ゲルマン		3	1	Germanic (people, language, culture, etc.)
+	ゲレンデ		3	0	ski slope
+	ゲン		3	0	gene
+下家;下屋	したや;げや;しもや		0	0	small attached annex; lean-to
+下界	げかい		1	0	the world; the earth|this world (as opposed to heaven)
+下巻	げかん		0	0	last volume (in set)
+下句	げく		0	0	the last part of a poem or Bible verse
+下血	げけつ		0	0	bloody bowel discharge
+下戸	げこ		1	0	non-drinker; someone who cannot drink
+下御	げぎょ		0	0	dismounting
+下向	げこう		0	0	leaving the capital
+下校	げこう		1	0	coming home from school
+下国	げこく		0	0	province of the lowest rank (ritsuryo system)
+下獄	げごく		0	0	being sent to prison
+下座	げざ		1	0	coming down from one's seat and prostrating oneself (to pay obeisance)|musicians' box on the left side of the stage|lower seat
+下剤	げざい		0	0	laxative; purgative; evacuant
+下阪	げはん		0	0	proceeding from Tokyo to Osaka
+下策	げさく		0	0	poor plan
+下山	げざん;げさん		4	0	descending (mountain)
+下種張る;下衆張る;下種ばる;下司ばる	げすばる	5	0	0	to be churlish; to be crude; to be boorish; to be vulgar
+下車	げしゃ		7	0	alighting (from a train, bus, etc.); getting off; getting out (of a car)
+下手人	げしゅにん		0	0	offender; criminal
+下手物	げてもの;ゲテモノ		0	1	low-quality products; strange thing; strange combination
+下種根性	げすこんじょう		0	0	mean feelings
+下種女	げすおんな		0	0	woman of low rank
+下宿	げしゅく		6	0	boarding; lodging; board and lodging; room and board|boarding house; lodging house; lodgings
+下宿屋	げしゅくや		0	0	lodging house
+下宿人	げしゅくにん		0	0	lodger; roomer
+下宿料	げしゅくりょう		0	0	board-and-room charge
+下旬	げじゅん		7	0	last third of a month; 21st to the last day of a month
+下書	げしょ		0	0	draft; rough copy
+下女	げじょ		0	0	maid servant
+下女下男	げじょげなん		0	0	servants
+下乗	げじょう		0	0	dismounting
+下城	げじょう		0	0	withdrawing from the castle
+下人	げにん		0	0	low-rank person; menial
+下水	げすい		6	0	drainage; ditch; gutter; sewerage|sewage; black water
+下水管	げすいかん		0	0	sewer pipe
+下水溝	げすいこう		0	0	drainage ditch; canal
+下水道	げすいどう		5	0	sewer; sewer system; sewerage; drain
+下水板	げすいいた		0	0	wooden sewer covers
+下世話	げせわ		0	0	common saying; everyday talk; common parlance
+下姓	げしょう		0	0	person of humble birth
+下船	げせん		0	0	disembarkation; getting off a ship; going ashore
+下僧	げそう		0	0	low-rank priest
+下足	げそく		0	0	footwear (esp. outdoor shoes, as opposed to slippers, etc.); footgear
+下足番	げそくばん		0	0	doorman in charge of footwear
+下足料	げそくりょう		0	0	footwear-checking charge
+下駄	げた		6	0	geta; Japanese wooden clogs|turn (in set-type proofing); upside-down character
+下駄を預ける	げたをあずける	1	0	0	to leave everything to (someone)
+下駄屋	げたや		0	0	clog shop; geta shop
+下駄掛け	げたがけ		0	0	wearing wooden clogs
+下駄直し	げたなおし		0	0	repairing clogs; clog repairer
+下駄箱;げた箱	げたばこ		0	0	shoe rack (in an entrance); cupboard (for shoes and clogs)
+下駄番	げたばん		0	0	toe guards on clogs; footwear doorman
+下駄履き	げたばき		0	0	wearing wooden clogs|floatplane
+下達	かたつ;げたつ		0	0	commanding a subordinate
+下男	げなん		0	0	manservant
+下殿	げでん		0	0	leaving the palace
+下田	げでん		1	0	worn-out rice land
+下熱	げねつ		0	0	being lowered (of a fever)
+下馬	げば		1	0	dismounting
+下馬先	げばさき		0	0	dismounting place
+下馬評	げばひょう		1	0	rumor; rumour; gossip; speculation
+下卑	げび		0	0	vulgarity; coarseness; crudeness
+下卑る	げびる	1	0	0	to become vulgar; to coarsen
+下品	げひん		6	0	vulgar; indecent; coarse; crude
+下僕	げぼく		0	0	manservant
+下野	げや		4	0	retirement from public office|going into opposition; losing power
+下薬	げやく		0	0	laxative
+下落	げらく		5	0	depreciation; decline; fall; slump
+下痢	げり		6	0	diarrhea; diarrhoea
+下略	げりゃく;かりゃく		0	0	remaining text omitted (in quotation)
+下劣	げれつ		0	0	base; mean; vulgar; despicable
+下郎	げろう		0	0	servant; valet; menial
+下疳	げかん		0	0	chancre
+夏至	げし		6	0	summer solstice
+夏至線	げしせん		0	0	Tropic of Cancer
+夏至点	げしてん		0	0	summer solstitial point
+蝦蛄;青竜蝦	しゃこ;シャコ		0	1	mantis shrimp (any marine crustacean of order Stomatopoda, esp. the species Oratosquilla oratoria)
+解せない	げせない	i	0	0	inscrutable; incomprehensible
+解脱	げだつ		1	0	liberation from earthly desires and the woes of man; deliverance of one's soul; moksha; mukti
+解毒	げどく		0	0	detoxification; counteracting poison; neutralizing poison
+解毒剤	げどくざい		0	0	antidote
+解毒薬	げどくやく		0	0	antidote
+解熱	げねつ		6	0	lowering a fever; alleviation of fever
+解熱剤	げねつざい		1	0	fever medicine; antipyretic; antifebrile
+解熱薬	げねつやく		0	0	antipyretic; antifebrile
+外科	げか		7	0	surgery|department of surgery (hospital, etc.)
+外科医	げかい		4	0	surgeon
+外科学	げかがく		0	0	surgery (academic discipline)
+外典	がいてん;げてん;げでん		0	0	Apocrypha (i.e. as opposed to the Biblical canon)|non-Buddhist writings (esp. Confucian writings)
+外道	げどう		0	0	tirthika; non-Buddhist teachings; non-Buddhist|heterodoxy; unorthodoxy; heresy; heretic|demon; devil; fiend; brute|type of fish one did not intend to catch
+外面;外づら	がいめん=外面;そとづら;げめん=外面		6	0	outer surface; outward appearance; outside; exterior|outside; outer; outward; exterior
+角	かく		5	0	angle|square; cube|bishop|third degree (of the Japanese and Chinese pentatonic scale)|Chinese "horn" constellation (one of the 28 mansions)
+角	かど		7	0	corner; edge|(street) corner; turning|rough edges (of one's character, words, etc.); abrasiveness; harshness; sharpness
+角	つの		5	0	horn; antler|antenna; feeler; tentacle (e.g. of a snail)|horn-like projection (e.g. peaks of whipped cream)
+角運動量	かくうんどうりょう		0	0	angular momentum
+角砂糖	かくざとう		0	0	cube sugar; sugar cube
+角材	かくざい		1	0	squared timber; rectangular lumber
+角錐;角すい	かくすい		0	0	pyramid
+角速度	かくそくど		0	0	angular velocity
+角笛	つのぶえ		0	0	horn (instrument; made of animal horn); bugle; hunting horn
+角度	かくど		7	0	angle
+角皮	かくひ		0	0	cuticle
+角帽	かくぼう		0	0	mortarboard; trencher|(square) academic cap formerly worn by Japanese university students
+角膜	かくまく		4	0	cornea
+角立てる	かどだてる	1	0	0	to be sharp; to be pointed
+寒い	さむい;さぶい	i	6	0	cold (e.g. weather)|uninteresting (esp. joke); lame; dull; weak
+寒がり	さむがり		0	0	being sensitive to the cold; person who is sensitive to the cold
+寒がる	さむがる	5	0	0	to be bothered by coldness; to complain about the cold
+寒さ	さむさ		7	0	coldness
+寒害	かんがい		0	0	damage from cold weather
+寒気;寒け	さむけ;かんき=寒気		6	0	chill; the shivers; shivering fit|cold; coldness; cold air
+寒空	さむぞら		0	0	wintry sky; cold weather (in winter); wintry weather
+寒暑	かんしょ		0	0	hot and cold; summer and winter
+寒村	かんそん		1	0	deserted village; poor village
+寒帯	かんたい		0	0	frigid zone
+寒帯林	かんたいりん		0	0	taiga; boreal forest; Arctic forest
+寒暖計	かんだんけい		5	0	thermometer
+寒地	かんち		0	0	cold region
+寒中	かんちゅう		1	0	mid-winter; cold season
+寒天	かんてん		1	0	freezing weather|agar-agar; vegetable gelatin
+寒波	かんぱ		6	0	cold wave
+寒風	かんぷう		1	0	cold wind
+寒夜	かんや		0	0	cold night
+寒流	かんりゅう		0	0	cold current
+寒冷	かんれい		6	0	cold; coldness; chilliness
+還俗	げんぞく		0	0	return to secular life; secularization; secularisation
+鑑みる;鑒みる	かんがみる	1	0	0	to take into account; to bear in mind; to consider; to learn from
+鑑識;鑒識	かんしき		1	0	judgement; judgment; discernment; discrimination|appraisal (e.g. of an antique); evaluation; assessment|forensics; (criminal) identification; crime lab
+戯作者	げさくしゃ		0	0	fiction writer; dime novelist
+逆鱗	げきりん		0	0	one's superior's anger|imperial wrath
+拒む	こばむ	5	6	0	to refuse; to reject; to decline|to prevent (from doing); to deny (e.g. access); to block
+拒食	きょしょく		0	0	refusing food
+拒食症	きょしょくしょう		1	0	anorexia
+拒絶	きょぜつ		6	0	refusal; rejection
+拒絶反応	きょぜつはんのう		4	0	(organ) rejection|unthinking dismissal; strong reaction (against)
+拒否	きょひ		7	0	refusal; rejection; denial; veto
+拒否権	きょひけん		5	0	right of veto
+駒	こま		5	0	piece (in shogi, chess, etc.)|bridge (of a violin, etc.)
+駒鳥	こまどり;コマドリ		0	1	Japanese robin (Erithacus akahige)
+隅;角	すみ;すま=隅		7	0	corner; nook; recess
+芸者;藝者	げいしゃ		4	0	geisha; professional female entertainer, usu. at traditional banquets
+芸術;藝術	げいじゅつ		7	0	(fine) art; the arts
+芸術家	げいじゅつか		5	0	artist
+芸術作品	げいじゅつさくひん		0	0	work of art; artwork; objet d'art
+芸術的	げいじゅつてき		1	0	artistic
+芸人	げいにん		4	0	entertainer (esp. in a traditional art); performer; artiste|talented person; accomplished person
+芸大	げいだい		0	0	university of arts; arts college
+芸当	げいとう		0	0	performance; trick; feat; stunt|extraordinary deed; daring act; bold move
+芸能	げいのう		7	0	public entertainment; performing arts|accomplishments; attainments
+芸能界	げいのうかい		0	0	show business; entertainment industry; world of entertainment
+芸能人	げいのうじん		5	0	performer; entertainer; celebrity
+芸風	げいふう		1	0	style of acting
+芸名	げいめい		4	0	stage name
+迎撃	げいげき		4	0	intercept; interception; counter-attack
+迎撃機	げいげきき		0	0	interceptor; interceptor aircraft
+迎合	げいごう		1	0	ingratiation; pandering; catering (to); going along with (someone or something)
+迎賓館	げいひんかん		5	0	reception hall (esp. for visiting state dignitaries); guest house|State Guest House (esp. Akasaka palace, also guest house in Kyoto)
+鯨飲	げいいん		0	0	drinking hard; drinking like a fish
+鯨肉;クジラ肉	げいにく=鯨肉;くじらにく=鯨肉;クジラにく=クジラ肉		1	0	whale meat
+鯨油	げいゆ		0	0	whale oil
+劇	げき		7	0	drama; play|powerful drug
+劇映画	げきえいが		1	0	film drama
+劇化	げきか		1	0	dramatization; dramatisation
+劇界	げきかい		0	0	the stage; theatrical world
+劇剤	げきざい		0	0	powerful medicine; violent poison
+劇作	げきさく		4	0	play writing
+劇作家	げきさっか		0	0	playwright; dramatist
+劇詩	げきし		0	0	dramatic poetry
+激臭;劇臭	げきしゅう		0	0	pungent smell; sharp smell; strong odor (odour)
+劇暑;激暑	げきしょ		0	0	severe heat; intense heat; oppressive heat
+劇場	げきじょう		7	0	theatre; theater; playhouse
+劇場通い	げきじょうがよい		0	0	attending shows
+劇団	げきだん		5	0	troupe; theatrical company
+劇壇	げきだん		0	0	the stage; the theatrical world
+劇談	げきだん		0	0	talk on drama
+劇通	げきつう		0	0	dramatic expert
+劇的;激的	げきてき		7	0	dramatic; exciting; touching|extreme
+劇道	げきどう		0	0	drama; dramatic art
+劇毒	げきどく		0	0	deadly poison
+劇評	げきひょう		1	0	drama criticism
+劇文学	げきぶんがく		0	0	dramatic literature
+劇薬	げきやく		1	0	powerful medicine; strong poison
+撃砕	げきさい		0	0	pulverising
+撃退	げきたい		1	0	repulse; repelling (e.g. the enemy); driving back
+撃沈	げきちん		1	0	sending a ship to the bottom; sinking (a ship)|to sink a ship
+撃墜	げきつい		4	0	shooting down (aircraft)
+撃破	げきは		1	0	crushing
+撃滅	げきめつ		0	0	destruction; annihilation; extermination
+激化	げきか;げっか		5	0	intensification; aggravation
+激減	げきげん		4	0	dramatic decrease; sharp drop; sudden fall
+激賞	げきしょう		1	0	enthusiastic praise
+激情	げきじょう		1	0	violent emotion; passion; fury
+激戦;劇戦	げきせん		5	0	fierce battle; hard-fought battle; hot contest; severe fight
+激増	げきぞう		1	0	sharp increase; sudden rise
+激怒	げきど		4	0	rage; indignation; exasperation
+激闘	げきとう		1	0	fierce fighting
+激動	げきどう		7	0	violent shock; agitation; turbulence; turmoil
+激突	げきとつ		4	0	crash into; clash
+激発	げきはつ		0	0	fit; spasm; outburst
+激流	げきりゅう		1	0	raging stream; rapids
+激励	げきれい		7	0	encouragement; spurring (on); cheering (on)
+激烈;劇烈	げきれつ		1	0	violence; vehemence; fury; fervour
+隙;透き	すき;げき=隙;ひま=隙;すきけ=隙		6	0	gap; space|break; interlude; interval|chink (in one's armor, armour); chance; opportunity; weak spot|breach (of a relationship between people)
+月影	げつえい;つきかげ		0	0	moonlight; moon; moonbeams
+月下に	げっかに		0	0	in the moonlight
+月下氷人	げっかひょうじん		0	0	go-between; matchmaker; Cupid
+月額	げつがく		5	0	monthly amount (sum)
+月刊	げっかん		7	0	monthly publication; monthly issue
+月刊誌	げっかんし		0	0	monthly magazine
+月間	げっかん		5	0	month-long period; (during) month
+月給	げっきゅう		6	0	monthly salary
+月極;月極め;月決め;月ぎめ	つきぎめ;げっきょく=月極		0	0	monthly contract; paying by the month
+月桂冠	げっけいかん		1	0	laurel wreath
+月桂樹	げっけいじゅ;ゲッケイジュ		0	1	bay laurel (Laurus nobilis); bay tree; sweet bay; laurel tree
+月経	げっけい		4	0	menstruation; menstrual period
+月経周期	げっけいしゅうき		0	0	menstrual cycle
+月経前	げっけいまえ		0	0	premenstrual
+月光	げっこう		6	0	moonlight; moonbeam
+月事	げつじ		0	0	menstruation
+月謝	げっしゃ		6	0	monthly tuition fee
+月収	げっしゅう		4	0	monthly income
+月色	げっしょく		0	0	moonlight
+月食;月蝕	げっしょく		6	0	lunar eclipse
+月水金	げっすいきん		0	0	Mon-Wed-Fri
+月長石	げっちょうせき		0	0	moonstone
+月賦	げっぷ		5	0	monthly installment (instalment); monthly payment
+月並み;月並;月次	つきなみ;げつじ=月次		6	0	every month|trite; commonplace; conventional; hackneyed
+月報	げっぽう		1	0	monthly report
+月末	げつまつ;つきずえ		6	0	end of the month
+月明	げつめい		0	0	moonlight
+月面	げつめん		4	0	moon's surface
+月曜	げつよう		7	0	Monday
+月曜日	げつようび		5	0	Monday
+月例	げつれい		4	0	monthly
+月例会	げつれいかい		0	0	monthly meeting
+月齢	げつれい		0	0	age of the Moon; number of days since the new moon|age in months (esp. of an infant)
+拳骨	げんこつ		5	1	(clenched) fist; knuckles
+見参	けんざん;げんざん		0	0	seeing; meeting
+軒;簷;檐;宇	のき		6	0	eaves|narrow aisle surrounding the core of a temple building
+軒下	のきした		1	0	under the eaves
+軒昂	けんこう		0	0	high-spirited; being in high spirits
+軒数	けんすう		0	0	number of houses
+軒先	のきさき		1	0	edge of the eaves; house frontage
+軒並み;軒並	のきなみ		6	0	row of houses|every house; each house; every door|all; totally; altogether; across the board
+元悪	げんあく		0	0	head gangster
+元気	げんき		7	0	lively; full of spirit; energetic; vigorous|healthy; well; fit; in good health
+元気者	げんきもの		0	0	live wire (a person)
+元気づける;元気付ける	げんきづける	1	0	0	to pep up; to cheer up
+元気よく;元気良く	げんきよく		0	0	cheerfully; spiritedly; vigorously; lively
+元勲	げんくん		0	0	elder statesman
+元号	げんごう		6	0	name of an imperial era (e.g. Heisei, Shōwa); Japanese era name
+元始	げんし		0	0	origin
+元始祭	げんしさい		0	0	Festival of Origins (January 3)
+元首	げんしゅ		7	0	sovereign; ruler; head of state
+元帥;元師	げんすい		4	0	(field) marshal; (fleet) admiral; general of the army
+元帥府	げんすいふ		0	0	Supreme Military Council (1898-1945)
+元標	げんぴょう		0	0	zero milestone
+元本	がんぽん;げんぽん		4	0	principal (invest.); capital
+元老	げんろう		1	0	elder statesman; doyen; old-timer; authority|Genro (member of a pre-WWII body that informally advised the emperor)
+元老院	げんろういん		0	0	(Roman) senate
+元禄	げんろく		4	0	Genroku era (1688.9.30-1704.3.13)
+元寇	げんこう		0	0	Mongol invasions of Japan
+原	げん		0	0	original; primitive; primary; fundamental
+原案	げんあん		5	0	original plan; original bill; original motion; draft
+原案委員会	げんあんいいんかい		0	0	draft committee
+原意	げんい		0	0	original meaning
+原因	げんいん;げいいん		7	0	cause; origin; source
+原因結果	げんいんけっか		0	0	cause and effect; causality
+原因調査	げんいんちょうさ		0	0	investigation (to determine the cause of something)
+原因不明	げんいんふめい		0	0	cause unknown
+原音	げんおん		0	0	fundamental tone
+原価計算	げんかけいさん		0	0	cost accounting
+原画	げんが		4	0	original picture|key frame; key animation
+原画像	げんがぞう		0	0	original image
+原器	げんき		0	0	standard (for weights and measures)
+原義	げんぎ		4	0	original meaning
+原句	げんく		0	0	original passage (in document)
+原型	げんけい		4	0	prototype; model; pattern; archetypal
+原形	げんけい		4	0	original form; base form
+原形質	げんけいしつ		0	0	protoplasm; plasma
+原語	げんご		1	0	original word; original language
+原稿	げんこう		7	0	manuscript; copy; draft; notes
+原稿稼ぎ	げんこうかせぎ		0	0	living on one's writing
+原稿紙	げんこうし		0	0	manuscript paper
+原稿用紙	げんこうようし		7	0	Japanese writing paper (lined with a square grid, one square per character); manuscript paper
+原稿料	げんこうりょう		0	0	manuscript fee; payment for a piece of writing
+原鉱	げんこう		0	0	(raw) ore
+原告	げんこく		7	0	plaintiff; accuser; prosecutor
+原裁判	げんさいばん		0	0	original judgment; original judgement
+原裁判所	げんさいばんしょ		0	0	original court; court of first instance
+原材料	げんざいりょう		4	0	raw materials; ingredients
+原罪	げんざい		0	0	original sin
+原作	げんさく		7	0	original work
+原作者	げんさくしゃ		0	0	original author (of a work)
+原産	げんさん		4	0	place of origin; habitat
+原産地	げんさんち		4	0	place of origin (of a plant or animal species, etc.); natural habitat; original home|place of origin (of manufactured goods)
+原産物	げんさんぶつ		0	0	primary product
+原始	げんし		6	0	origin; beginning; genesis|primeval; primordial; primitive
+原始教会	げんしきょうかい		0	0	the early church; the primitive church
+原始時代	げんしじだい		0	0	primitive times
+原始人	げんしじん		1	0	primitive man
+原始的	げんしてき		0	0	primitive; original
+原始動物	げんしどうぶつ		0	0	protozoa
+原始林	げんしりん		0	0	primeval forest; virgin forest
+原子	げんし		6	0	atom
+原子雲	げんしぐも;げんしうん		0	0	atomic cloud
+原子価	げんしか		0	0	valence; valency
+原子核	げんしかく		4	0	nucleus; atomic nucleus
+原子時代	げんしじだい		0	0	atomic age
+原子症	げんししょう		0	0	symptoms of atomic illness
+原子説	げんしせつ		0	0	atomic theory
+原子戦	げんしせん		0	0	atomic war
+原子戦争	げんしせんそう		0	0	atomic war
+原子弾頭	げんしだんとう		0	0	atomic warhead
+原子破壊機	げんしはかいき		0	0	cyclotron
+原子爆弾	げんしばくだん		1	0	atomic bomb; A-bomb
+原子爆発	げんしばくはつ		0	0	atomic explosion
+原子病	げんしびょう		0	0	radiation sickness
+原子物理学	げんしぶつりがく		0	0	atomic physics; nuclear physics
+原子兵器	げんしへいき		0	0	atomic weapons
+原子砲	げんしほう		0	0	atomic cannon
+原子量	げんしりょう		0	0	atomic weight
+原子力	げんしりょく		7	0	atomic energy; nuclear power
+原子力学	げんしりきがく		0	0	atomic mechanics
+原子力発電	げんしりょくはつでん		0	0	nuclear power generation; nuclear electricity generation
+原子力発電所	げんしりょくはつでんしょ		0	0	nuclear power plant; nuclear power station
+原子炉	げんしろ		5	0	atomic reactor; nuclear reactor
+原糸	げんし		0	0	thread for weaving
+原紙	げんし		1	0	stencil; template|silkworm egg sheet
+原詩	げんし		0	0	original poem
+原種	げんしゅ		1	0	seed stock; seed grain; foundation seed|pure breed; original strain; ancestor
+原住民	げんじゅうみん		1	0	native people; aboriginal; indigenous people
+原書	げんしょ		6	0	original document (not a copy or adaptation); book in its original language (esp. a European language)
+原状	げんじょう		0	0	original state
+原色	げんしょく		1	0	primary colour; primary color|pure color; unmixed color; striking color|original color (of a painting, etc. as opposed to a reproduction)
+原色写真版	げんしょくしゃしんばん		0	0	tricolor printing; tricolour printing
+原色版	げんしょくばん		0	0	tricolor printing; tricolour printing
+原審	げんしん		1	0	original sentence
+原振クロック	げんしんクロック		0	0	master clock; atomic clock
+原振動	げんしんどう		0	0	fundamental vibration
+原人	げんじん		4	0	primitive man
+原図	げんず		0	0	original drawing
+原水爆	げんすいばく		4	0	atomic and hydrogen bombs; nuclear and thermonuclear bombs
+原寸	げんすん		1	0	actual size; full size
+原寸大	げんすんだい		0	0	actual size; full size
+原成岩	げんせいがん		0	0	primary rocks
+原成岩石	げんせいがんせき		0	0	primary rocks
+原生	げんせい		4	0	primeval; primordial; primitive; pristine
+原生動物	げんせいどうぶつ		0	0	protozoan
+原生林	げんせいりん		0	0	primeval forest; virgin forest
+原籍	げんせき		0	0	original domicile; permanent address
+原潜	げんせん		4	0	nuclear submarine
+原繊維	げんせんい		0	0	raw fibers; raw fibres; minute fibers; minute fibres
+原像	げんぞう		0	0	original statue
+原則	げんそく		7	0	principle; general rule|as a rule; in principle; in general
+原則として	げんそくとして		0	0	as a rule; in general; in principle; basically
+原則的	げんそくてき		0	0	general
+原隊	げんたい		0	0	one's home unit
+原虫	げんちゅう		0	0	protozoan
+原著	げんちょ		1	0	the original work
+原著者	げんちょしゃ		0	0	author
+原典	げんてん		1	0	original (text)
+原点	げんてん		7	0	starting point; origin; beginning|origin (of coordinate axes)|datum point
+原糖	げんとう		0	0	unrefined sugar
+原頭	げんとう		0	0	the field; the parade ground
+原動	げんどう		0	0	motive
+原動機	げんどうき		1	0	motor
+原動力	げんどうりょく		5	0	motive power; driving force
+原爆	げんばく		7	0	atomic bomb; A-bomb
+原爆症	げんばくしょう		0	0	atomic-bomb sickness; symptoms of radiation sickness caused by an atomic-bomb (i.e. high fever, nausea); illness caused by atomic-bomb radiation exposure (e.g. leukemia, malignant tumors)
+原発	げんぱつ		5	0	nuclear power plant; nuclear power generation|primary (e.g. primary immunodeficiency syndrome)
+原判決	げんはんけつ		1	0	original judgement; judgment in prior instance
+原板	げんぱん;げんばん		0	0	negative (of a picture)
+原版	げんぱん;げんばん		1	0	form (printing); forme; typesetting plate; original plate|original edition (of a publication)
+原盤	げんばん		0	0	original recording
+原被	げんぴ		0	0	plaintiff and defendant
+原票	げんぴょう		0	0	stub (of a checkbook, chequebook)
+原品	げんぴん		0	0	the original article
+原付;原付き	げんつき		1	0	motorized two-wheeled vehicle (with a displacement of less than 50cc); scooter; moped
+原物	げんぶつ		0	0	the original
+原文	げんぶん		4	0	original text
+原簿	げんぼ		1	0	ledger; original record; register
+原本	げんぽん		4	0	the original; original copy; script
+原民	げんみん		0	0	aborigines
+原綿	げんめん		0	0	raw cotton
+原毛	げんもう		0	0	raw wool
+原木	げんぼく		1	0	pulpwood; raw timber; unprocessed timber; logs|original (or ancestor) of a tree cultivar
+原野	げんや		4	0	waste land; wilderness; moor; field
+原薬	げんやく		0	0	(bulk) drug substance
+原油	げんゆ		7	0	crude oil
+原油流出	げんゆりゅうしゅつ		0	0	(crude) oil spill
+原由	げんゆう		0	0	reason; cause
+原理	げんり		7	0	principle; theory; fundamental truth
+原理主義	げんりしゅぎ		0	0	fundamentalism
+原理主義者	げんりしゅぎしゃ		0	0	fundamentalist
+原料	げんりょう		7	0	raw materials
+原論	げんろん		0	0	theory; principles
+厳に	げんに		1	0	strictly; severely; rigidly
+厳科	げんか		0	0	severe punishment; rigorous measures
+厳戒	げんかい		1	0	strict guard
+厳格	げんかく		7	0	strict; severe; stern; rigid
+厳寒	げんかん		1	0	intense cold
+厳禁	げんきん		1	0	strict prohibition; ban; interdiction
+厳君	げんくん		0	0	your honored father; your honoured father
+厳訓	げんくん		0	0	strict instruction
+厳刑	げんけい		0	0	severe punishment
+厳酷	げんこく		0	0	severity; rigor; rigour
+厳旨	げんし		0	0	strict order; your order
+厳守	げんしゅ		6	0	strict observance; rigid adherence; scrupulous compliance
+厳重	げんじゅう;げんじょう;げんちょう		7	0	strict; severe; stringent; rigorous
+厳粛	げんしゅく		4	0	grave; solemn; serious|harsh (e.g. truth); hard; strict
+厳暑	げんしょ		0	0	extreme heat
+厳正	げんせい		1	0	strict; rigid; exact; fair
+厳正科学	げんせいかがく		0	0	exact science
+厳正中立	げんせいちゅうりつ		0	0	strict neutrality
+厳選	げんせん		1	0	careful selection; careful screening; hand-picking
+厳然;儼然	げんぜん		1	0	grave; solemn; stern; authoritative
+厳存	げんそん		0	0	real existence
+厳探	げんたん		0	0	strict search; sharp lookout
+厳談	げんだん		0	0	strong protest; demand for an explanation; serious talk
+厳冬	げんとう		1	0	severe winter
+厳罰	げんばつ		1	0	severe punishment; rigorous measures
+厳秘	げんぴ		0	0	strict secret; top-secret
+厳美渓	げんびけい		0	0	Genbi Gorge (Ichinoseki-shi, Iwate-ken)
+厳父	げんぷ		0	0	your honored father; your honoured father
+厳封	げんぷう		0	0	sealing hermetically
+厳密	げんみつ		6	0	strict; close; precise; scrupulous
+厳密に言えば;厳密にいえば	げんみつにいえば		0	0	strictly speaking
+厳命	げんめい		0	0	strict order; peremptory command
+厳容	げんよう		0	0	stern expression
+厳律	げんりつ		0	0	strict law
+幻影	げんえい		1	0	phantom; vision; illusion
+幻覚	げんかく		6	0	hallucination; illusion
+幻覚剤	げんかくざい		0	0	hallucinogen; psychedelic
+幻姿	げんし		0	0	apparition
+幻視	げんし		0	0	visual hallucination; vision
+幻想	げんそう		7	0	fantasy; illusion; vision; dream
+幻想劇	げんそうげき		0	0	non-realistic drama
+幻像	げんぞう		0	0	phantom; vision; illusion
+幻聴	げんちょう		0	0	auditory hallucination
+幻灯;幻燈	げんとう		0	0	slide (used for projection)|magic lantern
+幻滅	げんめつ		1	0	disillusionment
+幻惑	げんわく		1	0	fascination; glamor; glamour; bewitching
+弦楽;絃楽	げんがく		4	0	music for strings; string music
+弦楽器;絃楽器	げんがっき		1	0	string instrument; stringed instrument
+弦楽五重奏曲	げんがくごじゅうそうきょく		0	0	string quintet
+弦楽四重奏曲	げんがくしじゅうそうきょく		0	0	string quartet
+弦月	げんげつ		0	0	crescent moon
+減圧	げんあつ		1	0	decompression
+減価	げんか		0	0	price reduction; depreciation; abatement
+減価償却	げんかしょうきゃく		4	0	depreciation
+減額	げんがく		5	0	reduction; diminution; abatement
+減刑	げんけい		1	0	reduction of penalty; commutation of a sentence
+減産	げんさん		5	0	decrease in production
+減資	げんし		0	0	reduction of capital
+減収	げんしゅう		5	0	fall; decrease (in income)
+減少	げんしょう		7	0	decrease; reduction; decline
+減食	げんしょく		1	0	cutting down on food intake; reducing rations; reducing allowance of food
+減衰	げんすい		1	0	attenuation; damping; decay
+減衰器	げんすいき		0	0	attenuator
+減数	げんすう		0	0	decreasing in number|subtrahend
+減税	げんぜい		5	0	tax reduction
+減速	げんそく		7	0	deceleration
+減退	げんたい		4	0	decline; ebb; failure; decay
+減点	げんてん		6	0	subtracting points|points deducted
+減配	げんぱい		1	0	reduction in a dividend; smaller ration
+減反;減段	げんたん		5	0	reduction (of crop size); reduction of acreage (under cultivation)
+減俸	げんぽう		1	0	salary reduction; salary cut
+減法	げんぽう		0	0	subtraction
+減免	げんめん		4	0	reduction and exemption (e.g. taxes); mitigation and remission (e.g. in criminal law)
+減量	げんりょう		5	0	loss in weight (esp. body weight); weight reduction|loss in quantity; reduction of quantity
+源氏物語	げんじものがたり		0	0	The Tale of Genji (Heian period classic)
+源泉;原泉	げんせん		4	0	source (of a spring, etc.)|source (of payment, energy, knowledge, etc.); origin; wellspring
+源流	げんりゅう		4	0	source (e.g. of a river); headwaters|origin of something continuous (language, culture, etc.)
+玄関;玄關	げんかん		7	0	entrance; front door; entryway; entranceway
+玄関先	げんかんさき		0	0	entrance; front door
+玄関番	げんかんばん		0	0	doorkeeper; doorman; porter
+玄人;黒人	くろうと;くろと		6	0	expert; professional; master; connoisseur|woman in the nightlife business; demimondaine; geisha and prostitutes
+玄孫	げんそん;やしゃご		0	0	great-great-grandchild; fourth-generation descendant
+玄麦	げんばく		0	0	unpolished wheat or barley
+玄武岩	げんぶがん		0	0	basalt; whin(stone)
+玄米	げんまい		4	0	unpolished rice; unmilled rice; brown rice
+玄米茶	げんまいちゃ		0	0	tea (with roasted rice)
+現に	げんに		7	0	actually; really
+現価	げんか		0	0	current price
+現況	げんきょう		4	0	present condition
+現業	げんぎょう		1	0	on-site work; work-site operations
+現金	げんきん		7	0	cash; ready money; money on hand; currency|mercenary; self-interested; calculating
+現金引き出し	げんきんひきだし		0	0	cash withdrawal
+現金及び預金	げんきんおよびよきん		0	0	cash on hand and in banks
+現金自動支払機;現金自動支払い機	げんきんじどうしはらいき		0	0	cash dispenser
+現金自動預け払い機	げんきんじどうあずけばらいき		0	0	automatic teller machine; ATM
+現金自動預金支払機	げんきんじどうよきんしはらいき		0	0	automatic teller machine; ATM
+現金正価	げんきんせいか		0	0	cash price
+現金払い	げんきんばらい		0	0	cash payment; paying in cash
+現行	げんこう		5	0	present; current; in operation
+現在	げんざい		7	0	now; current; present; present time
+現在のところ;現在の所	げんざいのところ		0	0	at the present time; as of now; at this time
+現在地	げんざいち		0	0	present location; current location; "you are here" (on map)
+現時代	げんじだい		0	0	the present era
+現時点	げんじてん		5	0	present point (i.e. in history); at the present time
+現実	げんじつ		7	0	reality; actuality; hard fact
+現実主義	げんじつしゅぎ		0	0	realism
+現実的	げんじつてき		3	0	realistic; pragmatic
+現住所	げんじゅうしょ		6	0	(present) address
+現象	げんしょう		7	0	phenomenon
+現場	げんば;げんじょう		7	0	actual spot; scene; scene of the crime; site|shop floor; factory floor; (on) site
+現状	げんじょう		7	0	present condition; existing state; status quo; current state
+現職	げんしょく		5	0	present post; current office; (an) incumbent
+現世;現し世	げんせい=現世;げんせ=現世;げんぜ=現世;うつしよ		1	0	present world; present age; transient world; life|recent epoch (i.e. the Holocene epoch)
+現像	げんぞう		6	0	development (of film); photographic processing
+現代	げんだい		7	0	nowadays; modern era; modern times; present-day
+現代科学	げんだいかがく		0	0	present-day science; modern science
+現代詩	げんだいし		0	0	modern poetry
+現代人	げんだいじん		0	0	modern person; people of today
+現代文明	げんだいぶんめい		0	0	modern civilization; modern civilisation
+現地	げんち		7	0	actual place; local; on-site
+現地駐在員	げんちちゅうざいいん		0	0	local resident
+現物	げんぶつ		5	0	actual article or goods|spots (stocks, foreign exchange, commodities, etc.)|(in) kind (income, benefit, rent, taxes, investment, etc.)
+現役	げんえき		7	0	active duty; active service|student taking (university) entrance exams while still enrolled in school; student who passed their university entrance exams on the first try
+現用	げんよう		0	0	currently used
+絃声	げんせい		0	0	sound of the strings
+弦線;絃線	げんせん		0	0	catgut
+舷側	げんそく		0	0	ship's side; broadside
+言外	げんがい		1	0	unexpressed; unspoken; implied; implicit
+言及	げんきゅう		5	0	reference; allusion
+言語	げんご;ごんご;げんきょ		7	0	language
+言語学	げんごがく		0	0	linguistics
+言語学者	げんごがくしゃ		0	0	linguist
+言語特有	げんごとくゆう		0	0	language specific
+言行	げんこう		1	0	speech and behaviour (behavior)
+言行一致	げんこういっち		0	0	acting up to one's words; consistency between speech and action
+言質	げんち;げんしつ;げんしち		4	0	commitment; pledge; promise
+言説	げんせつ		0	0	remark; statement; discourse
+言動	げんどう		7	0	speech and conduct; words and deeds
+言明	げんめい		1	0	declaration; statement; assertion
+言論	げんろん		7	0	(one's) speech; expression of views; discussion
+言論を封殺する	げんろんをふうさつする	s	0	0	to suppress the freedom of speech
+限界	げんかい		7	0	limit; bound
+限界点	げんかいてん		0	0	threshold; breaking point
+限定	げんてい		7	0	limit; restriction
+限定的	げんていてき		0	0	limited; limiting; restrictive
+限度	げんど		7	0	limit; bounds
+限度額	げんどがく		5	0	limit (amount, e.g. on credit card, loan, expenditure)
+恒温器	こうおんき		0	0	incubator
+恒久	こうきゅう		7	0	permanence; perpetuity
+恒久化	こうきゅうか		0	0	making permanent
+恒常	こうじょう		4	0	constancy; permanence
+恒心	こうしん		0	0	steadiness; constancy
+恒星	こうせい		1	0	(fixed) star (i.e. not a planet, meteorite, etc.)
+恒等式	こうとうしき		0	0	identity
+恒例	こうれい		7	0	established practice; custom
+荒い	あらい	i	6	0	rough; wild; violent; rude|immoderate; extravagant; reckless
+荒い波	あらいなみ		0	0	rough waves; raging waves; stormy seas
+荒っぽい;粗っぽい	あらっぽい	i	6	0	wild; violent; rough-mannered; rude|rough (e.g. work); crude; coarse; careless
+荒らす;荒す	あらす	5	6	0	to lay waste; to devastate; to damage|to invade; to break into|to troll (e.g. web forums); to spam
+荒れる	あれる	1	6	0	to be stormy; to be rough|to be rough (of skin); to be chapped|to be ruined; to fall into ruin|to be in a bad temper; to lose one's temper
+荒れ狂う	あれくるう	5	0	0	to rampage; to run wild; to go berserk; to run amok|to be violent (waves, wind, etc.); to be rough
+荒磯	あらいそ		0	0	reefy coast; windswept and wave-beaten shore
+荒隠元;莢隠元	さやいんげん		0	0	French beans; string beans
+荒稼ぎ	あらかせぎ		1	0	making a killing; making easy money; robbery
+荒海	あらうみ		1	0	rough sea; stormy sea
+荒行	あらぎょう		0	0	asceticism
+荒仕事	あらしごと		0	0	rough work; hard work
+荒城	こうじょう		1	0	ruined castle
+荒天	こうてん		1	0	stormy weather
+荒唐無稽	こうとうむけい		1	0	absurd; nonsensical; preposterous
+荒波	あらなみ		4	0	raging waves; stormy seas|hardships; troubles; adversities
+荒廃	こうはい		4	0	ruin; destruction; devastation; waste
+荒武者	あらむしゃ		0	0	daredevil; rowdy
+荒木;新木;粗木	あらき		5	0	logs in bark; rough wood; unseasoned timber; new lumber
+荒立てる	あらだてる	1	0	0	to aggravate; to make serious
+荒涼;荒寥	こうりょう		0	0	desolate; dreary; bleak
+黒	くろ		7	0	black|black go stone|guilt; guilty person
+黒い	くろい	i	6	0	black|dark; blackish; sun-tanned (skin)|suspicious; criminal; illicit|darkened and dirty; sooty; covered in dirt|evil; wicked; black-hearted
+黒い霧	くろいきり		1	0	thick fog (of suspicion); black veil of secrecy; covered-up crime, unethical act, etc.
+黒くする	くろくする	s	0	0	to blacken
+黒ずむ	くろずむ	5	1	0	to blacken; to darken
+黒っぽい	くろっぽい	i	4	0	dark; blackish
+黒ばむ	くろばむ	5	0	0	to blacken; to become black
+黒まる	くろまる	5	0	0	to blacken; to become black
+黒める	くろめる	1	0	0	to blacken (something); to make something black|to talk wrong into right
+黒らか	くろらか		0	0	blackness; deep black
+黒奴	こくど		0	0	black person; slave
+黒んぼ;黒ん坊	くろんぼ;くろんぼう=黒ん坊;クロンボ;クロンボー		0	1	black person; darkie; golliwog|well-tanned person|(wheat) smut|stagehand (in kabuki); prompter
+黒衣の宰相	こくいのさいしょう		0	0	Buddhist priest who is a government minister
+黒雲母	くろうんも		0	0	biotite; black or green mica
+黒影;黒翳	こくえい		0	0	silhouette; dark shadow
+黒縁;黒ぶち	くろぶち		0	0	black rim; black edge
+黒鉛	こくえん		4	0	graphite
+黒海	こっかい		5	0	Black Sea
+黒褐色	こっかっしょく		0	0	blackish brown
+黒眼鏡	くろめがね		0	0	sunglasses; shady glasses; dark glasses
+黒蟻	くろあり;クロアリ		0	0	black ant
+黒金剛石	くろこんごうせき		0	0	black diamond; carbon; carbonado
+黒血	くろち		0	0	venous blood
+黒鍵	こっけん		0	0	black key (on a piano, organ, etc.)
+黒光り;黒びかり	くろびかり		1	0	black lustre; black luster
+黒砂糖	くろざとう		1	0	(unrefined) brown sugar; muscovado
+黒山	くろやま		1	0	large crowd; mass of people
+黒子;黒衣	くろご;くろこ		0	0	stage assistant dressed in black (in kabuki); stagehand; prompter|behind-the-scenes supporter; string-puller
+黒子	ほくろ;こくし;ははくそ;ははくろ;ほくそ;ホクロ		5	1	mole; lentigo; beauty spot
+黒死病	こくしびょう		0	0	plague; Black Death
+黒字	くろじ		7	0	(being in) the black; surplus|black letter
+黒漆	こくしつ		0	0	black lacquer
+黒蛇	くろへび		0	0	blacksnake
+黒松	くろまつ;クロマツ		1	0	black pine (Pinus thunbergii); Japanese black pine
+黒焼き;黒焼	くろやき		0	0	charring; something charred|traditional medicine made from charred ingredients
+黒焼け	くろやけ		0	0	charring; something charred
+黒焦げ;黒こげ	くろこげ		0	0	charred; burnt black; scorched black
+黒色	くろいろ;こくしょく		4	0	black (colour, color)
+黒色癌	こくしょくがん		0	0	melanocarcinoma; melanotic carcinoma
+黒色腫	こくしょくしゅ		0	0	melanoma
+黒色人種	こくしょくじんしゅ		0	0	black race
+黒人	こくじん		7	0	black person
+黒人霊歌	こくじんれいか		0	0	Negro spiritual
+黒水引	くろみずひき		0	0	black and white string
+黒水熱	こくすいねつ		0	0	blackwater fever
+黒星	くろぼし		4	0	black spot; black dot; bull's-eye|mark indicating a defeat|loss; failure; mistake; faux pas
+黒線	こくせん		0	0	black line
+黒船	くろふね		1	0	black ships; Western ships that came to Japan between the 16th and 19th centuries, esp. those of the Perry Expedition in 1853|foreign disruptor (of the Japanese market); product, person, etc. arriving from the West and disturbing the Japanese market
+黒鼠	くろねずみ		0	0	black rat
+黒装束	くろしょうぞく		0	0	black clothes
+黒帯	くろおび		0	0	black belt (judo, karate, etc.)
+黒炭	こくたん		0	0	bituminous coal
+黒檀;黒壇	こくたん		0	0	ebony
+黒地	くろじ		1	0	black ground; black cloth
+黒茶	くろちゃ		0	0	deep brown
+黒潮	くろしお		4	0	Kuroshio Current; Japan Current
+黒点	こくてん		1	0	black spot; dark spot|sunspot
+黒塗り;黒塗	くろぬり		1	0	blackened; black-painted; black-lacquered; blacked out|blackened thing
+黒土	こくど;くろつち		1	0	black terracotta; black soil
+黒豆;烏豆	くろまめ;クロマメ		0	0	black soybean
+黒頭巾	くろずきん		0	0	black hood
+黒内障;黒底翳	こくないしょう=黒内障;くろそこひ		0	0	black cataract; amaurosis
+黒肉	くろにく		0	0	black sealing ink; black stamp pad
+黒猫;黒ネコ	くろねこ=黒猫;くろネコ=黒ネコ		1	0	black cat
+黒麦	くろむぎ;クロムギ		0	1	rye (Secale cereale)
+黒板	こくばん		6	0	blackboard
+黒板拭き	こくばんふき		0	0	blackboard eraser
+黒表	こくひょう		0	0	black list
+黒豹	くろひょう		0	0	black panther
+黒風	こくふう		0	0	sky-darkening dust storm
+黒風白雨	こくふうはくう		0	0	sudden rain shower in a dust storm
+黒服	くろふく		0	0	black suit; mourning clothes|black-suited staff member (e.g. in restaurant, sex establishment, etc.)
+黒米;玄米	くろごめ;くろまい=黒米;こくまい=黒米		0	0	unpolished rice; unmilled rice; brown rice|black rice
+黒幕	くろまく		4	0	black curtain|wirepuller; mastermind; backroom manipulator; éminence grise
+黒木	くろき		4	0	unbarked lumber
+黒目;黒眼	くろめ		0	0	pupil and (dark) iris of the eye
+黒紋付;黒紋付き	くろもんつき		0	0	black crested garment
+黒曜岩	こくようがん		0	0	obsidian
+黒曜石;黒耀石	こくようせき		1	0	obsidian
+黒緑	くろみどり		0	0	blackish green
+黒枠	くろわく		0	0	mourning borders
+黒あざ;黒痣	くろあざ		0	0	black mole; beauty mark
+黒繻子	くろじゅす		0	0	black satin
+黒苺	くろいちご;クロイチゴ		0	1	Rubus mesogaeus (species of blackberry)
+黒銹病	くろさびびょう		0	0	black rust
+肴;酒菜	さかな		1	0	appetizer or snack served with drinks|performance to liven up a bar; conversation to liven up a party
+晒木綿;晒し木綿	さらしもめん		0	0	bleached cotton cloth
+糸口;緒;絲口	いとぐち		5	0	beginning; start; first step|clue; lead; hint|thread end
+歯;齒	は		7	0	tooth
+七;７;漆;柒	しち;なな;ひち;な		7	0	seven|hepta-
+寂れる;荒びれる	さびれる	1	0	0	to decline (in prosperity); to become deserted; to become desolate|to taper off (of a sound)
+酒	さけ;ささ;き;くし;しゅ		7	0	alcohol; sake
+酒を過ごす	さけをすごす	5	0	0	to drink too much (alcohol)
+酒宴	しゅえん		0	0	drinking party; banquet; feast
+酒屋	さかや		6	0	liquor store; wine shop; bottle shop|sake dealer; liquor-store owner; brewer
+酒気	しゅき		1	0	liquor smell; tipsiness
+酒気帯び運転	しゅきおびうんてん		0	0	drunk driving; driving under the influence (of alcohol); DUI; legal category based on blood alcohol content
+酒好き	さけずき		1	0	love of drink; fondness for alcohol; person who likes to drink; drinker
+酒豪	しゅごう		1	0	heavy drinker
+酒肴	しゅこう;さけさかな		0	0	food and (alcoholic) drinks; food eaten with an alcoholic drink; accompaniment to a drink
+酒処	さけどころ		0	0	drinking place; bar; izakaya
+酒場	さかば		4	0	bar; pub; tavern
+酒石酸	しゅせきさん		0	0	tartaric acid
+酒仙	しゅせん		0	0	heavy drinker
+酒造	しゅぞう		4	0	sake brewing
+酒代	さかだい		0	0	alcohol expenses|tip
+酒池肉林	しゅちにくりん		0	0	sumptuous feast; debauch
+酒名	しゅめい		0	0	sake brand
+酒類	しゅるい		4	0	alcoholic drinks; liquor
+終える;了える;卒える	おえる	1	7	0	to finish|to graduate
+習い	ならい		1	0	as is habit; the way life normally is
+習う	ならう	5	6	0	to take lessons in; to be taught; to learn (from a teacher); to study (under a teacher)
+習わし;慣わし	ならわし		1	0	custom; habit; customary practice
+習慣	しゅうかん		7	0	habit|(social) custom; practice; convention
+習作	しゅうさく		0	0	(a) study (e.g. in music, art, sculpture, etc.); etude; practice piece
+習字	しゅうじ		1	0	penmanship; calligraphy
+習熟;修熟	しゅうじゅく		1	0	proficiency; mastery; becoming proficient (in)
+習性	しゅうせい		4	0	habit|behavior; behaviour; trait; nature
+習癖	しゅうへき		0	0	(bad) habit
+緒	お		5	0	cord; strap; thong|string (of a musical instrument, bow, etc.)
+緒作	しょさく		0	0	various works
+緒戦	しょせん;ちょせん		1	0	beginning of hostilities; beginning of competition
+焼売;燒賣	しゅうまい;シュウマイ;シューマイ		0	1	shumai; shaomai; steamed meat dumpling (Chinese-style)
+冗談;戯談;串戯;串戲	じょうだん;ぎだん=戯談;げだん=戯談		7	0	jest; joke; funny story
+正眼;青眼	せいがん		0	0	holding one's sword pointing towards the opponent's eyes (kendo stance)|warm, welcoming eyes
+青;蒼;碧	あお		7	0	blue; azure|green|green light (traffic)|black (horse coat color)|blue 5-point card
+青い;蒼い;碧い	あおい	i	6	0	blue; azure|green|pale; gray; grey|unripe; inexperienced
+青い鳥	あおいとり		0	0	bluebird of happiness
+青ざめる;蒼ざめる;青褪める;蒼褪める	あおざめる	1	6	0	to become pale; to turn pale
+青果	せいか		4	0	fruit(s) and vegetables; produce
+青海原	あおうなばら		0	0	the blue sea
+青玉	せいぎょく		0	0	sapphire; jacinth
+青筋	あおすじ		0	0	vein (esp. in head)
+青空	あおぞら		7	0	blue sky
+青空市場;あおぞら市場	あおぞらいちば		0	0	open-air market; outdoor market
+青懸巣	あおかけす;アオカケス		0	1	blue jay (Cyanocitta cristata)
+青菜	あおな		1	0	greens
+青酸	せいさん		1	0	hydrocyanic acid; prussic acid; hydrogen cyanide
+青じそ;青ジソ;青紫蘇	あおじそ=青じそ,青紫蘇;あおジソ=青ジソ		0	1	green beefsteak plant; green perilla
+青臭い;青くさい	あおくさい	i	0	0	inexperienced; immature; green; naive|grassy-smelling; smelling of raw vegetation
+青春	せいしゅん		7	0	youth; springtime of life; adolescent
+青春期	せいしゅんき		0	0	puberty; adolescence; youth
+青少年	せいしょうねん		5	0	youth; young person
+青畳	あおだたみ		0	0	new mat
+青色	あおいろ;せいしょく		4	0	blue
+青信号	あおしんごう		1	0	green light (traffic)|green light; go-ahead signal; permission to go ahead (with something)
+青森県	あおもりけん		0	0	Aomori prefecture (Tōhoku area)
+青図	あおず		0	0	blueprint
+青草	あおくさ;せいそう		0	0	green grass
+青虫	あおむし		0	0	cabbageworm (caterpillar of the cabbage white butterfly)
+青天の霹靂;晴天の霹靂;青天のへきれき;晴天のへきれき	せいてんのへきれき		0	0	a bolt out of the blue
+青天井	あおてんじょう		0	0	blue sky|skyrocketing (of prices); having no limit; the sky being the limit
+青天井予算	あおてんじょうよさん		0	0	limitless budget
+青天白日	せいてんはくじつ		0	0	being cleared of all the charge (brought against one); being found completely innocent
+青田買い	あおたがい		4	0	speculatively buying a rice harvest, while the fields are still green|recruiting of university students before the agreed date
+青砥	あおと		1	0	medium-grade millstone
+青銅	せいどう		1	0	bronze
+青銅器時代	せいどうきじだい		0	0	Bronze Age
+青銅色	せいどうしょく		0	0	bronze; bronzed
+青二才;青二歳	あおにさい		0	0	green youth; immature youth; novice; greenhorn
+青年	せいねん		7	0	youth; young man
+青白い;蒼白い;青じろい	あおじろい	i	6	0	pale; pallid|bluish-white
+青物	あおもの		0	0	vegetables; (edible) greens|blueback (any fish with a bluish back, such as the Japanese sardine)
+青膨れ;青脹れ;青ぶくれ	あおぶくれ		0	0	dropsical (blue-green) swelling
+青嵐	あおあらし;せいらん		1	0	wind blowing through fresh verdure|mountain air
+青藍色	せいらんしょく		0	0	livid
+青カビ;青かび;青黴	あおカビ=青カビ;あおかび=青かび,青黴;アオカビ		0	0	blue mold; blue mould; penicillium
+粗筋;荒筋;あら筋	あらすじ		6	1	outline; summary; argument
+粗利;荒利	あらり		0	0	gross profit; gross margin
+荒利益;粗利益	あらりえき		0	0	gross profit; gross margin
+挿入;插入	そうにゅう		6	0	insertion; incorporation; infixing
+相撲;角力	すもう;すまい		7	0	sumo wrestling|wrestler; rikishi
+卒する	そっする	s	0	0	to die; to pass away
+卒業	そつぎょう		7	0	graduation; completion (of a course)|moving on (from); outgrowing (something); leaving (a group, company, etc.); quitting
+卒業後	そつぎょうご		3	0	after graduation
+卒業試験	そつぎょうしけん		0	0	graduation examination; graduation test
+卒業式	そつぎょうしき		3	0	graduation ceremony; commencement
+卒業証書	そつぎょうしょうしょ		0	0	graduation certificate; diploma; testamur
+卒業生	そつぎょうせい		3	0	graduate; alumnus
+卒伍	そつご		0	0	rank and file; the ranks
+卒者	そつしゃ		0	0	graduate
+卒寿;卆寿	そつじゅ		0	0	90th birthday
+卒中	そっちゅう		0	0	cerebral stroke; apoplexy
+卒論	そつろん		0	0	graduation thesis; bachelor's degree thesis
+筒	つつ		6	0	pipe; tube; cylinder|gun barrel|gun; cannon|well lining; well curb
+筒状	つつじょう;とうじょう		0	0	cylindrical; tubular
+毒	どく		7	0	poison; toxicant|harm; evil influence|ill will; spite; malice|abusive language
+毒液	どくえき		0	0	venom
+毒科学	どくかがく		0	0	toxicology; toxicological
+毒見役;毒味役	どくみやく		0	0	taster for poison
+毒殺	どくさつ		1	0	poisoning; kill by poison
+毒蛇	どくじゃ;どくへび		0	0	poisonous snake; poisonous serpent
+毒性	どくせい		4	0	toxicity; virulence|toxic; virulent; poisonous
+毒舌	どくぜつ		1	0	wicked tongue; abusive language
+毒素	どくそ		1	0	toxin; poisonous substance
+毒草	どくそう		0	0	poisonous plant
+毒キノコ;毒茸	どくキノコ=毒キノコ;どくきのこ=毒茸;どくたけ=毒茸		0	0	toadstool; poisonous mushroom
+毒づく;毒突く	どくづく	5	0	0	to curse (at someone); to call someone names; to speak bitterly
+毒物	どくぶつ		1	0	poisonous substance; toxic substance; poison
+毒薬	どくやく		6	0	poison
+杯;盃;坏;巵;卮;盞;觚;觴;酒盃	さかずき;さかづき;うき=盞		6	0	sake cup; cup for alcoholic beverages
+秒	びょう		6	0	second (unit of time)|arc second
+秒針	びょうしん		0	0	second hand (of clock)
+秒速	びょうそく		4	0	per second
+秒読み	びょうよみ		6	0	countdown
+穂先;鋒先	ほさき		0	0	ear (e.g. of wheat)|tip (e.g. of brush or spear); spearhead
+棒	ぼう		7	0	pole; rod; stick; baton|line; dash|spoken monotonously
+棒グラフ	ぼうグラフ		0	0	bar graph; bar chart
+棒暗記	ぼうあんき		0	0	indiscriminate learning by heart
+棒状	ぼうじょう		1	0	cylinder or rod-shaped
+棒切れ;棒きれ;棒切	ぼうきれ;ぼうぎれ=棒切れ,棒切		0	0	stick; piece of wood; billet; piece of a broken pole
+棒線	ぼうせん		0	0	straight line
+棒立ち	ぼうだち		1	0	standing upright; standing bolt upright; rearing
+防ぐ;禦ぐ;拒ぐ	ふせぐ	5	6	0	to defend against; to protect against|to prevent; to avert; to avoid
+鱒	ます;マス		1	1	trout; sea trout
+矛先;鉾先;ほこ先;鋒先;鋒	ほこさき		4	0	point of spear; spearhead|brunt; aim of attack; force of argument
+木菟;角鴟;木兎;鴟鵂	みみずく=木菟,角鴟,鴟鵂;みみづく=木菟,角鴟,鴟鵂;ずく=木菟;つく=木菟,木兎;ミミズク		0	1	horned owl
+癒える	いえる	1	0	0	to recover; to be healed
+癒す;癒やす	いやす	5	0	0	to heal; to cure; to satisfy (e.g. hunger, thirst); to alleviate (e.g. sorrow, fatigue)
+癒着	ゆちゃく		7	0	adhesion; conglutination|collusion; collusive relationship
+諒とする	りょうとする	s	0	0	to acknowledge; to understand; to appreciate
+了解;諒解;領解;領会	りょうかい		7	0	comprehension; consent; understanding; agreement|OK; roger (on two-way radio)
+厳;儼	げん		0	0	strict; stern
+檄を飛ばす;げきを飛ばす;激を飛ばす	げきをとばす	5	0	0	to issue a manifesto; to appeal
+檄文	げきぶん		0	0	written appeal; manifesto; declaration
+猊下	げいか		0	0	your highness; your grace; your eminence
+猊鼻渓	げいびけい		0	0	Geibi Gorge (Ichinoseki, Iwate)
+痒い	かゆい;かいい	i	5	1	itchy
+眩惑	げんわく		0	0	dazzling; blinding
+目眩;眩暈;目まい;目眩い	めまい;げんうん=眩暈		5	1	dizziness; giddiness; vertigo
+蚰蜒	げじげじ;げじ;ゲジゲジ;ゲジ		0	1	house centipede (Scutigeromorpha spp.)|contemptible person; skunk; wretch; louse
+蚰蜒眉	げじげじまゆ		0	0	bushy eyebrows
+蠎;蟒蛇	うわばみ;ウワバミ		0	1	large snake|heavy drinking; heavy drinker
+衒う	てらう	5	0	0	to show off; to parade; to pretend
+衒学	げんがく		0	0	pedantry; display of learning
+衒気	げんき		0	0	affectation; ostentation; vanity
+衒耀	げんよう		0	0	false glitter
+うわ言;譫言;囈語;囈言	うわごと;せんげん=譫言;げいご=囈語		0	1	talking in delirium; incoherent muttering
+饒舌;冗舌	じょうぜつ;にょうぜつ		1	0	talkativeness; garrulity; loquacity
+鯒;牛尾魚	こち;コチ		0	1	flathead (esp. the bartailed flathead, Platycephalus indicus)
+鴃舌	げきぜつ		0	0	barbarian jabbering
+齧歯類;げっ歯類	げっしるい		0	0	rodent
+下作	げさく;したさく		0	0	poor manufacture; poor quality; inferior goods
+下段	げだん;かだん		1	0	lower tier; lower step; lower column; lower berth|low position (of a sword in kendo, etc.)
+下知	げじ;げち;げぢ		0	0	command; order
+下輩	かはい;げはい		0	0	inferior; low-class person
+下民	かみん;げみん		0	0	the masses; the lower classes; the common people
+角界	かくかい;かっかい		4	0	the world of sumo
+戯作	げさく;ぎさく		0	0	cheap literature; writing for amusement|light literature popular in the late Edo period
+元凶;元兇	げんきょう;がんきょう		4	0	ringleader; main culprit|main cause; source
+元服	げんぷく;げんぶく		0	0	male coming-of-age-ceremony|(of a newly married woman in the Edo period) shaving one's eyebrows, blackening one's teeth, and wearing one's hair in the marumage style
+元利	がんり;げんり		1	0	principal and interest
+現存	げんぞん;げんそん		1	0	existing; living; extant
+黒衣	こくい;こくえ;くろぎぬ		4	0	black clothes
+黒雲	くろくも;こくうん		0	0	dark clouds; black clouds
+黒煙	こくえん;くろけむり		4	0	black smoke
+黒熊	くろくま;くろぐま		0	0	black bear
+黒白	くろしろ;こくはく;こくびゃく		1	0	black and white; right and wrong
+黒髪	くろかみ;こくはつ		1	0	black hair
+黒斑;黒駁;黒ぶち	こくはん=黒斑;くろぶち;くろふ=黒斑;くろまだら=黒斑		0	0	black spot; black speck
+黒穂	くろほ;くろぼ		0	0	smut
+緒論	しょろん;ちょろん		0	0	introduction; preface
+卒去	しゅっきょ;そっきょ		0	0	death (of a noble, etc.)
+虜;擒;俘虜	とりこ		1	0	captive; prisoner|victim (of love, etc.); slave (to one's lust, etc.)
+孑孑;孑々;孑孒;棒振	ぼうふら;ぼうふり;ボーフラ;ボウフラ		0	1	mosquito larva; wriggler; maggot
+青々;青青;蒼蒼;碧碧;蒼々;碧々	あおあお		1	0	verdant; fresh and green; bright green; lush
+青浮草;青萍	あおうきくさ		0	0	duckweed
+梧桐;青桐	あおぎり;ごとう;アオギリ		0	1	Chinese parasol-tree (Firmiana simplex); Chinese-bottletree; Japanese varnishtree; phoenix-tree
+青大将;黄頷蛇	あおだいしょう;アオダイショウ		0	1	Japanese rat snake (Elaphe climacophora)
+粗;荒	あら;アラ		0	1	remaining bony parts (of a fish after filleting)|flaw (esp. of a person); fault; defect|rice chaff|rough|crude; raw; natural; wild
+荒々しい;荒荒しい	あらあらしい	i	6	0	rough; wild; rude; harsh
+荒削り;粗削り	あらけずり		1	0	rough-hewn; incomplete; unrefined; still in the process of being formed
+荒野;荒れ野;曠野	こうや=荒野,曠野;あれの=荒野,荒れ野;あらの=荒野,曠野		6	0	wasteland; wilderness; deserted land; prairie
+荒れ果てる;荒果てる	あれはてる	1	1	0	to fall into ruin; to be desolated
+終わる;終る;了わる;卒わる;畢わる;竟わる;了る;卒る;畢る;竟る	おわる	5	7	0	to end; to come to an end; to close; to finish
+切っ先;鋒;切尖;切先	きっさき;ほう=鋒		0	0	point (of a sword, etc.)|pointed verbal attack
+黒々;黒黒	くろぐろ		0	0	in deep black; in jet black
+黒猩々;黒猩猩	くろしょうじょう		0	0	chimpanzee
+黒円;黒丸	くろまる		0	0	black spot; black dot; bull's-eye|middle dot; interpunct
+激震;劇震	げきしん		1	0	severe earthquake; violent tremor
+激甚;劇甚	げきじん		1	0	intenseness; violence; severity; vehemence
+激痛;劇痛	げきつう		1	0	sharp pain; acute pain; intense pain
+劇務;激務	げきむ		1	0	exhausting work; hard work; severe duty
+激論;劇論	げきろん		4	0	heated argument; heated discussion; heated debate
+下克上;下剋上	げこくじょう		1	0	juniors dominating seniors; inferiors overthrowing their superiors; retainer supplanting his lord
+下種;下衆;下司	げす		0	0	low-life; sleazebag; boor|person of humble rank; humble person; peasant; menial
+下賎;下賤	げせん		0	0	low birth; humble origin|lowly; base; vulgar; coarse
+原価;元価	げんか		4	0	cost price
+元素;原素	げんそ		6	0	element; chemical element|(classical) element (e.g. earth, water, air, fire)
+厳達;厳逹	げんたつ		0	0	strict order
+原注;原註	げんちゅう		0	0	the original notes
+寒々;寒寒	さむざむ		1	0	wintry; very cold-looking (e.g. landscape)|bleak (e.g. room, street); desolate; empty (of furnishings)
+晒し;曝し;晒;曝	さらし		0	0	bleaching; bleached cotton|doxxing; doxing; making someone's private information public without permission (esp. online)|public humiliation (as an Edo period punishment)
+晒す;曝す	さらす	5	5	0	to expose (to the sun, public, danger, etc.)|to bleach; to refine|to rinse (vegetables); to soak|to doxx; to dox; to make someone's private information public without permission (esp. online)
+習得;修得	しゅうとく		6	0	learning; acquisition (of a skill, knowledge, etc.)
+率先;帥先;卒先	そっせん		6	0	taking the initiative
+率直;卒直	そっちょく		7	0	frank; candid; straightforward; openhearted
+卒倒;率倒;卆倒	そっとう		0	0	fainting; swooning
+卒爾;率爾	そつじ		0	0	abrupt; sudden
+卒然;率然	そつぜん		0	0	sudden; unexpected; unannounced; abrupt
+卒都婆;卒塔婆;率塔婆	そとば;そとうば=卒塔婆,率塔婆		0	0	stupa; dagoba|wooden grave tablet
+毒々しい;毒毒しい	どくどくしい	i	0	0	poisonous; venomous; poisonous-looking|hateful; detestable; loathsome; odious|gaudy; garish; heavy; gross
+毒味;毒見	どくみ		0	0	tasting (food or drink) for poison|checking the taste (of a dish); seeing how something tastes
+狒々;狒狒	ひひ;ヒヒ		0	1	baboon|lecher; dirty old man; skirt-chaser
+矛;鉾;戈;鋒;戟;桙;槍	ほこ;とかり=鋒		1	0	long-handled Chinese spear; lance; pike|weapon; arms|grip of a bow|parade float decorated with long-handled Chinese spears
+了承;諒承;領承	りょうしょう		7	0	acknowledgement; acknowledgment; understanding (e.g. "please be understanding of the mess during our renovation"); noting
+原題	げんだい		1	0	original title
+源氏	げんじ		4	0	Genji (the character in the Genji Monogatari)|the Minamoto family
+激変;劇変	げきへん		5	0	sudden change; upheaval
+激昂;激高	げっこう;げきこう		1	0	excitement; exasperation; indignation; rage
+諒察;亮察;了察	りょうさつ		0	0	consideration; taking into account; sympathy with
+激越	げきえつ		0	0	violent; vehement
+玄妙	げんみょう		0	0	abstruse; occult; mysterious
+鯨飲馬食	げいいんばしょく		0	0	drinking like a fish and eat like a horse; eating mountains of food and drink oceans of liquor
+現実離れ	げんじつばなれ		0	0	unreality; becoming disconnected from reality
+減殺	げんさい;げんさつ		1	0	lessening; diminishing; reducing
+角逐	かくちく		0	0	competition; rivalry; vying (with)
+習練	しゅうれん		0	0	practice; practising; training; discipline
+現有	げんゆう		4	0	present; existing
+棒術	ぼうじゅつ		0	0	bōjutsu (art of using a stick as a weapon)
+棒に振る	ぼうにふる	5	0	0	to make a mess of; to sacrifice; to waste
+棒高跳び;棒高跳	ぼうたかとび		1	0	pole vault
+棒読み	ぼうよみ		1	0	reading in a monotone|reading a Chinese classical text without translating it into Japanese
+毒牙	どくが		0	0	poison fang|sinister ways; crooked means; clutches; wily ways
+毒ガス	どくガス		4	0	poison gas
+毒矢	どくや		0	0	poisoned arrow (dart)
+胴元;筒元	どうもと		0	0	banker (gambling); bookmaker; person who runs a gambling den; person who rents out space for gambling and charges commission|manager; boss
+鯨波;鯢波	げいは		0	0	raging waves|battle cry; war cry
+幻術	げんじゅつ		0	0	magic; sorcery; wizardry; witchcraft|magic (illusion); conjuring
+減耗	げんもう;げんこう		0	0	natural decrease
+下の下	げのげ		0	0	the lowest (of its kind); the poorest
+厳として;儼として	げんとして		0	0	resolutely; determinedly; strictly; authoritatively
+青葉	あおば		4	0	fresh leaves
+金蠅;金蝿;青蠅;青蝿	きんばえ;キンバエ		0	1	greenbottle fly (esp. species Lucilia caesar)
+酒かす;酒粕;酒糟	さけかす		0	0	sake lees
+	ゲートル		0	0	gaiter; puttee
+	ゲラゲラ;げらげら		0	0	guffawing; roaring (with laughter); (laughing) heartily
+水綿;青みどろ;青味泥;青緑	あおみどろ;アオミドロ		0	1	spirogyra; algae forming pond scum
+青柳	あおやぎ;あおやなぎ		4	0	green willow (i.e. one that has budded)|meat of the trough shell (Mactra chinensis)
+芸術院	げいじゅついん		4	0	academy of arts; arts academy
+芸術祭	げいじゅつさい		4	0	art festival
+劇画	げきが		4	0	comic strip with dramatic story
+月産	げっさん		4	0	monthly output (production)
+月内	げつない		4	0	by the end of this month
+原資	げんし		4	0	capital; principal
+減員	げんいん		4	0	reduction of staff
+減益	げんえき		5	0	decrease in profits
+減給	げんきゅう		4	0	pay cut; salary cut
+現行犯	げんこうはん		5	0	flagrante delicto; caught red-handed
+現尺	げんしゃく		0	0	full size
+現段階	げんだんかい		5	0	present stage; current phase|current rank; present grade
+荒らげる	あららげる	1	4	0	to roughen (e.g. one's attitude); to raise (one's voice)
+現ずる	げんずる	1	0	0	to appear; to reveal; to show
+減ずる	げんずる	1	0	0	to decrease; to be reduced; to grow less; to abate|to reduce; to lessen; to cut down; to mitigate|to subtract; to deduct; to take off
+恒河沙	ごうがしゃ;こうがしゃ		0	0	10^52 (or 10^56)|innumerable
+棒鱈	ぼうだら		0	0	dried codfish soaked in water for few days, and cooked almost to dryness in soy sauce and water (Kyoto speciality)
+糒;干し飯;乾し飯;干飯;乾飯	ほしい=糒;ほしいい		0	0	dried boiled rice used mainly as provisions of samurai troops and travelers (travellers)
+芸術愛好家	げいじゅつあいこうか		0	0	art lover; lover of the arts
+荒蕪地	こうぶち		0	0	wild land; wasteland; wilderness
+荒淫	こういん		0	0	sexual indulgence
+恒数	こうすう		0	0	a constant (e.g. in science)
+荒誕	こうたん		0	0	exaggerated beyond recognition; nonsense; wild talk; lies
+習い事;習いごと	ならいごと		1	0	accomplishment; lessons (in an art, skill, etc.); practice
+酒飲み;酒呑み;酒呑	さけのみ		1	0	(heavy) drinker; drunkard; tippler; boozer
+青磁	せいじ;あおじ		0	0	celadon porcelain
+青年期	せいねんき		0	0	adolescence
+青天	せいてん		0	0	blue sky
+棒鋼	ぼうこう		0	0	steel rod
+毒気	どっき;どっけ;どくけ		0	0	poisonous air; poisonous gas; poisonous vapour|poisonous ingredient; poisonous nature; toxicity|malice; spite; ill will
+角行	かくぎょう;かっこう;かくこう		0	0	bishop
+迎春	げいしゅん		0	0	New Year's greetings
+源平	げんぺい		1	0	Genji and Heike clans; two opposing sides
+減債	げんさい		0	0	partial payment of a debt; reduction of a debt
+筒抜け	つつぬけ		1	0	being overheard; being leaked (e.g. secrets)|going in one ear and out the other
+筒袖	つつそで		0	0	tight sleeve (of a kimono or dress)
+緒言	しょげん;ちょげん		0	0	foreword; preface
+緒締め	おじめ		0	0	string-fastener; drawstring on pouch or purse (handbag)
+軒灯;軒燈	けんとう		0	0	lamp or electric light at the eaves of a house; door light
+現ナマ;現なま;現生	げんナマ=現ナマ;げんなま=現なま,現生		0	0	cold cash; hard cash
+酒色	しゅしょく		0	0	wine and women; sensual pleasures; dissipation
+酒保	しゅほ		0	0	canteen; post exchange; PX
+酒家	しゅか		0	0	wine shop; liquor store; pub; heavy drinker
+酒盛り;酒盛	さかもり		1	0	drinking bout; merrymaking
+酒精	しゅせい		0	0	(ethyl) alcohol; spirits of wine
+酒税	しゅぜい		4	0	liquor tax; tax on alcohol
+酒販	しゅはん		1	0	liquor trade
+酒店	さかだな;さかみせ;しゅてん;さけてん		4	0	alcohol-selling shop
+習俗	しゅうぞく		1	0	manners and customs; folkways; usage
+酒浸り;酒びたり	さけびたり;さかびたり		0	0	liquor-soaked|continuous drinking; daily drinking; binge drinking
+酒癖	さけぐせ;さけくせ;しゅへき		0	0	drinking habits; drunken behavior; drunken behaviour
+懈怠	けたい;かいたい;けだい;げたい		0	0	laziness; indolence; negligence (of duties)|misfeasance; nonfeasance; negligence; laches|kausidya
+玄冬	げんとう;けんとう		0	0	winter
+減摩;減磨	げんま		0	0	reduction in friction; lubrication
+棒杙;棒杭	ぼうぐい		0	0	stake; pile
+晒し者;さらし者;晒しもの;晒者;曝し者	さらしもの		0	0	pilloried criminal exposed to public view; public scorn or humiliation; person shamed in front of others
+拳固	げんこ		0	0	fist
+原子物理学者	げんしぶつりがくしゃ		0	0	nuclear physicist
+原石	げんせき		1	0	(raw) ore|unpolished gemstone
+原曲	げんきょく		0	0	original song; original melody
+原初	げんしょ		1	0	origin; source; beginning; starting point
+原拠	げんきょ		0	0	grounds; basis
+原級	げんきゅう		0	0	one's former grade|positive grade
+原爆犠牲者	げんばくぎせいしゃ		0	0	atomic bomb victim
+原籍地	げんせきち		0	0	(one's) domicile
+源泉所得税	げんせんしょとくぜい		0	0	income tax withheld at the source
+源泉徴収	げんせんちょうしゅう		0	0	tax withholding at the source
+源泉課税	げんせんかぜい		0	0	tax withholding at the source
+荒土	こうど		0	0	wasteland; barren or infertile soil
+荒立つ	あらだつ	5	0	0	to become rough (waves, temper, etc.); to become excited|to become aggravated
+荒夷	あらえびす		0	0	(in Japanese history) crude warrior from the eastern parts of the country; wild man
+荒れ肌;あれ肌	あれはだ		0	0	rough skin
+荒業;荒技	あらわざ		0	0	physical labor; physical labour; manual work; heavy work|drastic move (e.g. hold or strike in martial arts); power technique; display of power
+荒肝	あらぎも		0	0	guts
+荒事	あらごと		1	0	(theatrical) fighting scene
+荒事師	あらごとし		0	0	actor who specializes in ruffian roles (specialises)
+荒法師	あらほうし		0	0	ferocious (armed) monk
+荒くれ者	あらくれもの		0	0	ruffian; rowdy (person)
+荒物	あらもの		0	0	household tools (e.g. brooms, dustpans); household utensils; sundries
+荒物屋	あらものや		0	0	variety store
+荒れ放題	あれほうだい		0	0	left in a state of neglect; left to go to ruin; left to run wild (e.g. of a garden)
+荒れ性;あれ性	あれしょう		0	0	dry or chapped skin
+荒巻;苞苴;新巻	あらまき		1	0	salted salmon; fish wrapped in (bamboo) leaves
+荒神	こうじん		0	0	god of a cooking stove
+荒原	こうげん		0	0	wilderness
+荒馬	あらうま		0	0	untamed horse; unbroken horse; wild horse; bronco
+荒れ模様	あれもよう		1	0	stormy; threatening
+荒縄;粗縄	あらなわ		0	0	straw rope
+荒駒	あらごま		0	0	wild or untamed horse
+荒壁;粗壁	あらかべ		0	0	rough-coated wall
+荒療治	あらりょうじ		1	0	drastic treatment; rough-and-ready treatment; drastic remedy|drastic measures; drastic steps
+減反政策	げんたんせいさく		0	0	policy of reducing acreage (under cultivation)
+減水	げんすい		1	0	subsiding of water
+減号	げんごう		0	0	minus sign
+減作	げんさく		0	0	poor crop; diminished yield
+減速材	げんそくざい		0	0	moderator
+減速装置	げんそくそうち		0	0	reduction gear
+減量経営	げんりょうけいえい		0	0	streamlined management
+減等	げんとう		0	0	reduction; mitigation; commutation; demotion
+減債基金	げんさいききん		0	0	amortization fund; amortisation fund; sinking fund
+減損	げんそん		0	0	decrease; diminution; loss; impairment
+減塩	げんえん		1	0	reduction of salt; sodium restriction
+減塩食	げんえんしょく		0	0	low-salt diet; low-sodium diet
+減算	げんざん		0	0	subtraction
+鯨脂	げいし		0	0	blubber
+筒井	つつい		4	0	round well
+筒井筒	つついづつ		0	0	well curb of a round well
+筒切り	つつぎり		0	0	round slices
+筒先	つつさき		0	0	nozzle; muzzle; gunpoint
+筒音	つつおと		0	0	the sound of gunfire
+筒鳥	つつどり;ツツドリ		0	1	Oriental cuckoo (Cuculus saturatus)
+逆波;逆浪	さかなみ;ぎゃくろう=逆浪;げきろう=逆浪		0	0	choppy seas; head sea
+癒合	ゆごう		0	0	agglutination; adhesion
+卒業論文	そつぎょうろんぶん		0	0	graduation thesis
+駒下駄	こまげた		0	0	low wooden clogs; komageta
+駒落ち	こまおち		0	0	handicap
+軒丈	のきたけ		0	0	height from the ground to a building's eaves
+軒別	けんべつ		0	0	house to house
+軒輊	けんち		0	0	high and low; disparity
+軒端	のきば		0	0	eaves; edge of the eaves
+寒中水泳	かんちゅうすいえい		0	0	swimming in the middle of winter or the cold season
+寒月	かんげつ		0	0	wintry moon; a winter month
+寒心	かんしん		0	0	deplorable; alarming
+寒気団	かんきだん		0	0	a cold air mass
+寒色	かんしょく		0	0	cold color; cold colour
+寒行	かんぎょう		0	0	winter spiritual austerities
+寒竹	かんちく;カンチク		0	1	marbled bamboo (Chimonobambusa marmorea)
+寒冷前線	かんれいぜんせん		1	0	cold front
+寒冷紗	かんれいしゃ		0	0	cheesecloth
+寒卵	かんたまご		0	0	egg laid in winter
+寒参り	かんまいり		0	0	winter visit to a shrine
+寒垢離	かんごり		0	0	cold-water ablutions performed in winter
+寒国	かんこく		0	0	cold country; cold region
+寒明け	かんあけ		0	0	the beginning of spring
+寒肥	かんごえ		0	0	winter manure
+寒点	かんてん		0	0	cold points (of the skin)
+寒剤	かんざい		0	0	freezing mixture; refrigerant
+寒梅	かんばい		0	0	plum tree which blossoms in winter; early-flowering plum tree; early plum blossoms
+寒晒し	かんざらし		0	0	exposure to cold
+寒菊	かんぎく;カンキク		0	1	winter chrysanthemum (cultivar of Chrysanthemum indicum)
+寒極	かんきょく		0	0	a place of extreme cold
+寒椿	かんつばき		1	0	camellia-like plant native to China
+寒暖	かんだん		1	0	cold and heat; (degree of) temperature
+寒餅	かんもち		0	0	mochi made in winter
+寒稽古	かんげいこ		0	0	mid-winter training
+現下	げんか		1	0	the present time|current
+現今	げんこん		0	0	the present (day or age)
+現出	げんしゅつ		1	0	appearance; emergence
+現代化	げんだいか		0	0	modernization; modernisation
+現代的	げんだいてき		4	0	modernistic
+現代語	げんだいご		0	0	modern language; contemporary language; living language|modern Japanese; Japanese as spoken since the Meiji period or alternatively, since the end of World War II
+現任	げんにん		0	0	present post
+現地報告	げんちほうこく		0	0	on-the-spot report
+現在完了	げんざいかんりょう		0	0	present perfect tense
+現在高	げんざいだか		0	0	amount on hand
+現行法	げんこうほう		0	0	existing law; existing laws; laws in force
+現有勢力	げんゆうせいりょく		0	0	effective strength; current strength
+現実化	げんじつか		0	0	realization; realisation
+現実主義者	げんじつしゅぎしゃ		0	0	a realist
+現実性	げんじつせい		0	0	realistic; practical; feasible
+現実感	げんじつかん		0	0	sense of reality
+現物相場	げんぶつそうば		0	0	spot quotations
+現物給与	げんぶつきゅうよ		0	0	salary paid in kind
+現金売り	げんきんうり		0	0	cash sales
+現金書留	げんきんかきとめ		0	0	registered mail for the purpose of sending money
+現金買い	げんきんがい		0	0	cash purchases
+現前	げんぜん		0	0	before one's eyes
+現品	げんぴん		0	0	actual article|goods in stock; stocks
+現送	げんそう		0	0	sending or transporting cash
+現高	げんだか		0	0	the present amount; amount on hand
+現員	げんいん		0	0	present members
+現象学	げんしょうがく		0	0	phenomenology
+現象界	げんしょうかい		0	0	the phenomenal world
+現象論	げんしょうろん		0	0	phenomenology; phenomenalism
+現場中継	げんばちゅうけい		0	0	on-the-spot broadcast
+現場検証	げんばけんしょう		0	0	on-the-site inspection
+現業員	げんぎょういん		0	0	a field worker; outside worker
+現勢	げんせい		0	0	current state; present or actual strength
+現数	げんすう		0	0	present number
+現像液	げんぞうえき		0	0	developing solution
+毒人参	どくにんじん		0	0	hemlock
+毒刃	どくじん		0	0	assassin's dagger
+毒手	どくしゅ		0	0	a dirty or underhanded trick
+毒虫	どくむし		0	0	poisonous insect
+毒物学	どくぶつがく		0	0	toxicology
+毒酒	どくしゅ		0	0	poisoned sake; poisoned alcohol
+毒消し	どくけし		0	0	antidote
+毒害	どくがい		0	0	poison
+毒除け;毒よけ	どくよけ		0	0	protection against poison
+毒婦	どくふ		0	0	temptress; vamp; siren; femme fatale
+毒魚	どくぎょ		0	0	poisonous fish
+毒筆	どくひつ		0	0	(wielding a) vicious or poison pen
+毒グモ;毒蜘蛛;毒ぐも	どくグモ=毒グモ;どくぐも=毒蜘蛛,毒ぐも		0	0	poisonous spider; venomous spider
+毒腺	どくせん		0	0	venom gland; poison gland
+毒蛾	どくが		0	0	poisonous moth
+下水処理	げすいしょり		0	0	water treatment
+下駄履き住宅	げたばきじゅうたく		0	0	residential building in which the first floor is occupied by businesses
+紫雲英	げんげ		0	0	Chinese milk vetch
+蜂起;鋒起	ほうき		1	0	uprising; revolt
+棒引き	ぼうびき		1	0	cancellation; writing off (a debt)|indicating a long sound in kana|tug o' war; tug of war
+棒倒し	ぼうたおし		0	0	game in which the object is to topple the opposing team's pole
+棒組み;棒組	ぼうぐみ		0	0	galley setting
+棒磁石	ぼうじしゃく		0	0	bar magnet
+棒縞	ぼうじま		0	0	stripes
+酒太り	さけぶとり		0	0	beer belly
+酒手	さかて		0	0	drinking money|tip; gratuity
+酒乱	しゅらん		1	0	drunken frenzy; drunken violence|person who is prone to violence when drunk
+酒毒	しゅどく		0	0	alcoholic poisoning
+酒杯;酒盃	しゅはい		0	0	sake cup; wine cup
+酒客	しゅかく		0	0	drinker
+酒徒	しゅと		0	0	drinker; drinking companions
+酒席	しゅせき		1	0	drinking party
+酒造家	しゅぞうか		0	0	brewer; distiller; vintner
+酒造場	しゅぞうじょう		0	0	brewery; distillery; winery
+酒造業	しゅぞうぎょう		0	0	brewing; distilling; wine-making
+酒断ち	さかだち		0	0	swearing off liquor
+酒量	しゅりょう		1	0	amount of drink; one's drinking capacity
+酒器	しゅき		0	0	utensil used for serving or drinking sake; sake drinking set
+酒蔵;酒倉	さかぐら		1	0	sake brewery|wine cellar|bar; bar-room
+酒興	しゅきょう		0	0	merrymaking
+酒樽	さかだる		0	0	wine cask or barrel
+十薬;毒痛み;蕺草	どくだみ;じゅうやく=十薬;ドクダミ		0	1	chameleon plant (Houttuynia cordata)
+粗玉;荒玉;新玉;璞	あらたま		0	0	unpolished and uncut gem
+粗砥;荒砥	あらと		0	0	rough grindstone
+青山	せいざん;あおやま		5	0	lush mountain; green mountain|grave; burial place
+青底翳;青内障	あおそこひ		0	1	glaucoma
+青木	あおき;アオキ		5	0	Japanese laurel; spotted laurel; Aucuba japonica|live tree
+青瓦台	せいがだい;チョンワデ		0	0	the Blue House (South Korea's presidential palace)
+青史	せいし		0	0	(written) history
+青年会	せいねんかい		0	0	young persons' association
+青年団	せいねんだん		4	0	young persons' association
+青写真	あおじゃしん		4	0	blueprint; cyanotype|blueprint (for the future); plan
+青田	あおた		1	0	green paddy
+青立ち	あおだち		0	0	failing to ripen or blossom
+青色申告	あおいろしんこく		1	0	blue return; blue-paper income-tax return; type of income tax return filing which allows for special income deductions
+青地	あおじ		0	0	blue cloth; blue ground; blue background
+青竹	あおだけ		1	0	green bamboo
+青豆	あおまめ		0	0	large green soybean|green peas
+青貝	あおがい		0	0	limpet
+青果市場	せいかいちば		0	0	fruit and vegetable market
+青空教室	あおぞらきょうしつ		0	0	open-air classes
+青物市場	あおものいちば		0	0	fruit and vegetable market
+青物屋	あおものや		0	0	vegetable shop; greengrocery; seller of vegetables
+青のり;青海苔	あおのり		0	0	green laver (Enteromorpha); green dried seaweed; nori
+青海亀;黿	あおうみがめ;アオウミガメ		0	1	green turtle (Chelonia mydas)
+青枯病;青枯れ病	あおがれびょう		0	0	bacterial wilt (caused by the bacteria Ralstonia solanacearum)
+青梅	あおうめ		4	0	unripe plum
+青書	せいしょ		0	0	Blue Book (government-issued report)
+青息	あおいき		0	0	anxious or pained sigh
+青息吐息	あおいきといき		1	0	deep distress
+青馬;白馬	あおうま		0	0	dark-colored horse with a lustrous coat (coloured)|white horse
+青票	せいひょう		1	0	blue ballot (representing an opposition vote)
+青黒い;黝い;蒼黒い	あおぐろい	i	0	0	black with hints of blue (as in a bruise); bluish black
+青蛙	あおがえる		0	0	green (tree) frog
+青雲	せいうん		4	0	blue sky|erudition; detachment from the world; high rank
+青楼	せいろう		0	0	officially sanctioned brothel (Edo-period)
+青酸中毒	せいさんちゅうどく		0	0	cyanide poisoning
+青銅器	せいどうき		1	0	bronze ware
+青豌豆	あおえんどう		0	0	green peas
+青瓢箪;青びょうたん	あおびょうたん		0	0	green calabash; unripe gourd|scrawny, pale person; sallow-faced person
+青鮫	あおざめ;アオザメ		0	1	shortfin mako shark (Isurus oxyrinchus)
+青蠅;青蝿;蒼蠅;蒼蝿	あおばえ;せいよう=青蠅,青蝿;そうよう=蒼蠅,蒼蝿		0	0	bluebottle fly
+青鷺	あおさぎ;アオサギ		0	1	grey heron (Ardea cinerea); gray heron
+言下	げんか;ごんか		1	0	promptly
+言文一致	げんぶんいっち		0	0	unification of the written and spoken forms of a language
+言行録	げんこうろく		0	0	record of a person's words and deeds
+言言;言々	げんげん		0	0	every word
+言責	げんせき		0	0	responsibility for one's words
+言辞	げんじ		1	0	language; speech
+言語中枢	げんごちゅうすう		0	0	language center (brain); language centre
+言語地理学	げんごちりがく		0	0	linguistic geography
+言語地理	げんごちり		0	0	linguistic geography
+言語障害	げんごしょうがい		1	0	speech impediment; speech disorder
+言語療法	げんごりょうほう		0	0	speech therapy
+言論機関	げんろんきかん		0	0	organ of public opinion
+恒久的	こうきゅうてき		0	0	permanent; perpetual; lasting
+恒久性	こうきゅうせい		0	0	permanence; perpetuity
+恒性	こうせい		0	0	constancy
+恒星年	こうせいねん		0	0	a sidereal year
+恒常性	こうじょうせい		0	0	homeostasis; homoeostasis|constancy
+恒常的	こうじょうてき		0	0	constant; invariable; chronic; everlasting
+恒産	こうさん		1	0	fixed property; real property|fixed occupation
+恒温	こうおん		0	0	constant temperature
+恒温動物	こうおんどうぶつ		0	0	homeotherm
+さらし首;晒し首;曝し首;晒首;曝首	さらしくび		0	0	criminal's head on public display; displaying a beheaded head; beheaded head
+晒し粉;さらし粉	さらしこ		0	0	bleaching powder
+晒し飴	さらしあめ		0	0	sweet rice jelly; (whitish) rice candy
+弦楽四重奏	げんがくしじゅうそう		0	0	string quartet
+舷灯;げん灯	げんとう		0	0	running lights; sidelight; side light
+舷門	げんもん		0	0	gangway
+舷窓	げんそう		0	0	porthole
+舷梯	げんてい		0	0	gangway (ladder)
+舷頭	げんとう		0	0	gunwale
+黒八丈	くろはちじょう		0	0	thick black silk from Hachijo Island
+黒文字	くろもじ;クロモジ		0	0	Lindera umbellata (species of spicebush)|toothpick|natural wooden chopsticks (tea ceremony)|black characters; black text
+黒字倒産	くろじとうさん		0	0	business insolvency due to liquidity problems
+黒色火薬	こくしょくかやく		0	0	black powder; gunpowder
+黒百合	くろゆり;クロユリ		0	1	black lily (Fritillaria camtschatcensis); Kamchatka lily; Kamchatka fritillary
+黒竹	くろちく		0	0	black bamboo
+黒作り	くろづくり		0	0	squid chopped, salted and mixed in its own ink
+黒房	くろぶさ		0	0	black tassel hung above the northwest corner of the ring
+黒点周期	こくてんしゅうき		0	0	sunspot cycle
+黒貂	くろてん;ふるき;クロテン		0	1	sable (Martes zibellina)
+黒斑病	こくはんびょう		0	0	purple spot (on a plant)
+黒鴨	くろがも		0	0	black scoter (duck)
+黒穂病	くろほびょう		0	0	smut
+黒樫	くろがし		0	0	black oak
+黒鮪	くろまぐろ;クロマグロ		0	1	Pacific bluefin tuna (Thunnus orientalis)
+黒鵐	くろじ		0	0	gray bunting; grey bunting
+黒鯛;黒だい	くろだい;クロダイ		0	0	black porgy (Acanthopagrus schlegeli)
+黒鶫	くろつぐみ;クロツグミ		0	1	Japanese thrush (Turdus cardis)
+黒カビ;黒かび;黒黴	くろカビ=黒カビ;くろかび=黒かび,黒黴;クロカビ		0	0	black mold (Aspergillus niger); black mould
+黒鷺	くろさぎ		0	0	eastern reef heron
+拒否反応	きょひはんのう		0	0	rejection
+幻怪	げんかい		0	0	strange or mysterious and troubling
+幻覚症	げんかくしょう		0	0	hallucinosis
+幻夢	げんむ		0	0	dreams; visions; phantasms
+幻想曲	げんそうきょく		1	0	fantasy; fantasia
+玄能;玄翁	げんのう		0	0	sledgehammer
+玄関払い	げんかんばらい		0	0	refusing to see a visitor
+衒学者	げんがくしゃ		0	0	pedant; bookworm
+衒学的	げんがくてき		0	0	pedantic
+限外	げんがい		0	0	excess; extra
+限定版	げんていばん		0	0	limited edition
+限定戦争	げんていせんそう		0	0	limited war
+限界状況	げんかいじょうきょう		0	0	critical situation
+限界効用	げんかいこうよう		0	0	marginal utility
+限界顕微鏡	げんかいけんびきょう		0	0	high magnification microscope
+月下	げっか		0	0	in the moonlight
+月下美人	げっかびじん		0	0	Dutchman's pipe cactus (Epiphyllum oxypetalum); night-blooming cereus; queen of the night
+月世界	げっせかい		0	0	moon; lunar world
+月刊雑誌	げっかんざっし		0	0	monthly magazine
+月旦	げったん		0	0	first day of the month|character sketch; comments on personalities; commentary
+月利	げつり		0	0	monthly interest
+月俸	げっぽう		0	0	monthly salary
+月桂	げっけい		0	0	bay laurel (Laurus nobilis); bay tree; sweet bay; laurel tree|moon; moonlight|katsura tree on the moon (in Chinese legends)
+月経困難症	げっけいこんなんしょう		0	0	dysmenorrhea; dysmenorrhoea
+月経帯	げっけいたい		0	0	sanitary napkin
+月給日	げっきゅうび		0	0	pay day
+月給取り	げっきゅうとり		0	0	salaried employee
+月評	げっぴょう		0	0	monthly review
+月賦販売	げっぷはんばい		0	0	selling on a (monthly) installment plan (instalment); hire purchase
+月輪	げつりん;がつりん;がちりん		0	0	(full) moon; moon when it's round
+外宮	げくう;げぐう		1	0	outer shrine of the Ise Grand Shrine
+外題	げだい		0	0	title (of a play)
+激浪	げきろう		0	0	raging sea
+激語	げきご		0	0	harsh language
+激憤	げきふん		0	0	resentment; indignation
+激職;劇職	げきしょく		0	0	busy job; exhausting work
+劇中	げきちゅう		1	0	during a play
+劇中劇	げきちゅうげき		1	0	play within a play
+劇症肝炎	げきしょうかんえん		0	0	acute hepatitis
+埒外	らちがい		0	0	out of bounds; beyond the pale
+埒内	らちない		0	0	within bounds; within the pale
+饒舌家;冗舌家	じょうぜつか		0	0	talkative person; chatterbox
+角叉	つのまた		0	0	red algae
+角刈り;角刈	かくがり		0	0	crew cut
+角切り	かくぎり		0	0	cut into cubes; diced
+角地	かどち		1	0	corner lot
+角灯	かくとう		0	0	square hand-lantern
+角角しい;角々しい	かどかどしい	i	0	0	intractable; angular
+角貝	つのがい		0	0	tusk shell
+角突き合い;角突合い	つのつきあい		0	0	constant quarreling; constant quarrelling; bickering; wrangling
+角店	かどみせ		0	0	corner store
+角盆	かくぼん		0	0	square tray
+角柱	かくちゅう;かくばしら		0	0	prism|polygonal (esp. square) pillar|bamboo
+角帯	かくおび		0	0	man's stiff sash
+角書き	つのがき		0	0	two-line subtitle
+角袖	かくそで		0	0	square sleeves
+角通	かくつう		0	0	expert
+角瓶	かくびん		0	0	rectangular bottle
+角細工	つのざいく		0	0	horn carving
+カド番;角番;かど番	カドばん=カド番;かどばん=角番,かど番		0	0	make-or-break game in a go or shogi tournament|ozeki-ranked wrestler being in danger of losing his rank if he fails to win 8 or more bouts in a 15-day tournament
+角蛙	つのがえる;ツノガエル		0	1	horned frog (Ceratophrys spp.)
+角膜炎	かくまくえん		0	0	inflammation of the cornea
+角膜移植	かくまくいしょく		0	0	corneal transplant
+角隠し	つのかくし		0	0	bride's head-dress
+角質	かくしつ		1	0	keratin; corneum; cuticle; collagen
+角樽	つのだる		0	0	two-handled keg
+角錐台	かくすいだい		0	0	truncated pyramid
+芸子;藝子	げいこ		0	0	geisha
+芸文	げいぶん		1	0	art and literature
+芸の虫	げいのむし		0	0	devotee of the arts
+芸妓;芸奴;芸姑	げいぎ;げいこ		1	0	geisha
+芸事	げいごと		0	0	traditional performing arts (e.g. shamisen, koto, dance, etc.); accomplishments
+芸苑	げいえん		0	0	artistic and literary circles
+芸林	げいりん		0	0	artistic and literary circles
+芸域	げいいき		1	0	range of skills
+芸術至上主義	げいじゅつしじょうしゅぎ		0	0	art for art's sake; l'art pour l'art; ars gratia artis
+芸無し;芸なし	げいなし		0	0	unaccomplished person; uninteresting person; nobody
+芸道	げいどう		0	0	performing arts; accomplishment (in performing arts)
+芸談	げいだん		0	0	talk about art
+撃発	げきはつ		0	0	percussion (fuse)
+撃剣	げきけん;げっけん		0	0	fencing; kendo
+角立つ	かどだつ	5	0	0	to be sharp; to be rough
+角目立つ	つのめだつ	5	0	0	to be sharp; to be rough
+角張る	かどばる	5	0	0	to be angular; to jut out; to be pointed; to be sharp|to be formal; to be stiff; to be ceremonious
+酒臭い	さけくさい	i	0	0	reeking of liquor; smelling of alcohol
+青雲の志	せいうんのこころざし		0	0	high (lofty) ambition
+荒らし回る	あらしまわる	5	1	0	to break into (houses here and there); to rampage
+荒れ	あれ		4	0	stormy weather; tempest; chaps (of skin)
+荒れた	あれた		0	0	wild; neglected; rough (e.g. skin)
+荒れ地を拓く	あれちをひらく	5	0	0	to open up unbroken land
+糸口を開く;緒を開く	いとぐちをひらく	5	0	0	to find a clue; to make a beginning
+角行灯	かくあんどん		0	0	square paper lantern
+角落ち	かくおち		0	0	shogi game with the superior player playing without the kaku
+角牛	かくぎゅう		0	0	bullfight
+角取り	かくとり		0	0	capturing a bishop
+角に切る	かくにきる	5	0	0	to cut into squares (cubes)
+角分散	かくぶんさん		0	0	angular dispersion
+角を捨てる	かくをすてる	1	0	0	to sacrifice a bishop
+角距	かっきょ		0	0	angular distance
+角のある	かどのある		0	0	angled; angular
+角を取る	かどをとる	5	0	0	to round off the corners
+寒の入り	かんのいり		0	0	beginning of midwinter
+寒鮒	かんぶな		0	0	crucian carp caught in midwinter
+寒冷地	かんれいち		0	0	cold district; northern district
+拒止	きょし		0	0	refusal
+鯨骨	げいこつ		0	0	whale bone
+芸者を上げる;芸者を揚げる	げいしゃをあげる	1	0	0	to call in a geisha
+芸術論	げいじゅつろん		0	0	essay on art
+迎賓	げいひん		0	0	welcoming honored guests (esp. from overseas)
+芸をする犬	げいをするいぬ		0	0	dog that knows (does) tricks
+逆旅	げきりょ		0	0	inn
+劇を演じる	げきをえんじる	1	0	0	to perform a play
+下宿人を置く;下宿人をおく	げしゅくにんをおく	5	0	0	to take in lodgers; to keep boarders
+月給が上がる	げっきゅうがあがる	5	0	0	to get a raise in salary
+月商	げっしょう		0	0	monthly sales
+月相	げっそう		0	0	lunar phase; phase of the Moon
+月央	げつおう		0	0	middle of the month
+月金	げつきん		0	0	Mondays and Fridays
+弦歌;絃歌	げんか		0	0	singing and (string) music
+原価を割って	げんかをわって		0	0	below cost
+厳寒の候	げんかんのこう		0	0	the coldest season (weather)
+元気づく;元気付く	げんきづく	5	0	0	to get encouraged; to become heightened in spirits; to recover one's strength
+原級に留める	げんきゅうにとどめる	1	0	0	to keep (a student) back (to repeat a grade)
+元気を付ける	げんきをつける	1	0	0	to encourage; to give courage to
+原稿を寄せる	げんこうをよせる	1	0	0	to contribute an article
+原告対被告	げんこくたいひこく		0	0	plaintiff versus defendant
+弦材	げんざい		0	0	civil engineering chord member
+幻肢	げんし		0	0	phantom limb
+現体制	げんたいせい		0	0	the present regime; the existing regime
+限度を超える	げんどをこえる	1	0	0	to go beyond the limit; to pass the limit
+現内閣	げんないかく		0	0	present cabinet
+元禄袖	げんろくそで		0	0	short and round sleeves of a kimono
+言を守る	げんをまもる	5	0	0	to keep one's word
+黒式尉;黒色尉	こくしきじょう		0	0	noh mask used for old man roles (usu. black)
+駒座	こまざ		0	0	Equuleus (constellation); the Colt
+駒損	こまそん		0	0	loss of material
+酒癖が悪い	さけぐせがわるい	i	0	0	being a bad drunk
+酒造り	さけづくり		1	0	sake brewing
+酒の気	さけのけ		0	0	looking tipsy; seeming drunk
+酒を勧める	さけをすすめる	1	0	0	to press alcohol on someone; to urge somebody to drink; to offer alcohol to someone
+酒を絶やす	さけをたやす	5	0	0	to run out of sake; to be out of sake; to run out of alcohol
+緒につく;緒に就く	しょにつく;ちょにつく	5	0	0	to be started; to get underway
+荒んだ心	すさんだこころ		0	0	dissolute mind; hardened heart
+青化物	せいかぶつ		0	0	cyanide
+青松	せいしょう		0	0	green pine
+青色症	せいしょくしょう		0	0	cyanosis
+青年輩	せいねんはい		0	0	young people
+青藍	せいらん		0	0	indigo blue
+筒型;筒形	つつがた		0	0	tube-shaped; cylindrical
+毒のある	どくのある		0	0	poisonous; toxic; noxious|malicious; spiteful; hurtful
+毒を盛る	どくをもる	5	0	0	to poison (e.g. food, drink); to administer poison
+秒時計	びょうどけい		0	0	stop watch
+棒温度計	ぼうおんどけい		0	0	bar thermometer
+棒で殴る	ぼうでなぐる	5	0	0	to hit with a club
+棒を引く	ぼうをひく	5	0	0	to draw a line
+癒傷組織	ゆしょうそしき		0	0	wound-healing tissue
+埒があかない;埒が明かない;らちが明かない	らちがあかない;ラチがあかない	i	0	0	make no progress; remain unsettled
+諒闇;諒陰;亮闇	りょうあん		0	0	court mourning (for the late emperor or empress); national mourning
+幻覚症状	げんかくしょうじょう		0	0	hallucination
+	ゲイル		0	0	gale
+言語運用	げんごうんよう		0	0	(linguistic) performance
+言語学的観念論	げんごがくてきかんねんろん		0	0	linguistic conceptualism
+言語学的実在論	げんごがくてきじつざいろん		0	0	linguistic realism
+言語機能	げんごきのう		0	0	language faculty
+言語知識	げんごちしき		0	0	knowledge of language
+言語能力	げんごのうりょく		0	0	(linguistic) competence; language capability
+原理とパラメータのアプローチ	げんりとパラメータのアプローチ		0	0	principles and parameters approach
+	ゲバ		0	0	(political) violence; violent tactics used by political radicals
+	ゲネプロ		0	0	dress rehearsal; costume rehearsal
+荒れ球	あれだま		0	0	wild ball (usually a pitcher with poor control)
+ゲーム差	ゲームさ		0	0	distance in the standings between two teams expressed as the difference in number of games won or lost
+下水工事	げすいこうじ		0	0	drainage (sewerage) works
+下水処理場	げすいしょりじょう		0	0	sewage (treatment) plant
+芸術活動	げいじゅつかつどう		0	0	artistic activities
+芸術品	げいじゅつひん		0	0	work (object) of art
+劇場街	げきじょうがい		0	0	theater district (quarter); theatre district
+激戦区	げきせんく		0	0	closely contested constituency; highly competitive marketplace; battleground
+原子力時代	げんしりょくじだい		0	0	atomic age
+原子力船	げんしりょくせん		0	0	nuclear(-powered) ship (vessel)
+原子論	げんしろん		0	0	atomic theory; atomism
+厳冬期	げんとうき		1	0	coldest period
+弦楽四重奏団	げんがくしじゅうそうだん		0	0	string quartet
+現金収入	げんきんしゅうにゅう		0	0	(having) a cash income
+現行法規	げんこうほうき		0	0	existing laws; regulations now (at present) in force
+現場監督	げんばかんとく		1	0	field overseer; site foreman
+現状維持	げんじょういじ		0	0	maintaining the status quo
+現代英語	げんだいえいご		0	0	current (present-day) English
+現代劇	げんだいげき		0	0	contemporary drama
+現代史	げんだいし		0	0	contemporary history
+現代版	げんだいばん		1	0	modern version; modern edition; updated, contemporary edition
+現地時間	げんちじかん		0	0	local time
+現地人	げんちじん		0	0	native
+現地生産	げんちせいさん		0	0	local production
+現地調査	げんちちょうさ		0	0	field survey; field work (research); on-the-spot investigation
+現地法人	げんちほうじん		0	0	local subsidiary
+言語教育	げんごきょういく		0	0	language education
+言語心理学	げんごしんりがく		0	0	linguistic psychology; psycholinguistics (esp. from a psychological standpoint)
+限定詞	げんていし		0	0	determiner; qualifier; determinative
+青果物	せいかぶつ		0	0	fruit and vegetables; greengrocery
+青空駐車	あおぞらちゅうしゃ		0	0	parking on the street; curbside parking; kerbside parking; unauthorized parking outdoors
+青年時代	せいねんじだい		0	0	(one's) youth; one's younger days
+減衰率	げんすいりつ		0	0	attenuation (factor, rate)
+現金問屋	げんきんどんや		0	0	cash-basis wholesaler
+原液	げんえき		1	0	undiluted solution (of)
+原酒	げんしゅ		1	0	refined sake not diluted in water; undiluted sake; unblended whisky (whiskey)
+あばら屋;あばら家;荒ら屋;荒ら家;荒屋;荒家	あばらや		0	0	dilapidated house; tumbledown house; hovel; miserable shack|my house; my home|small resting place comprising four pillars and a roof (with no walls)
+黒鳥	こくちょう;コクチョウ		1	1	black swan (Cygnus atratus)
+習合	しゅうごう		0	0	syncretism
+青み;青味	あおみ		0	0	blueness; greenness; tinge of blue; tinge of green|(vegetable) garnish
+齧歯目;げっ歯目	げっしもく		0	0	Rodentia; order comprising the rodents
+寒	かん		1	0	midwinter; cold season; coldest days of the year
+芸;藝	げい		5	0	art; craft; accomplishment; artistic skill
+言	げん;こと		5	0	word; remark; statement
+檄	げき		1	0	(written) appeal; circular; manifesto|encouragement; encouraging words; letter of encouragement
+ゲージ圧力	ゲージあつりょく		0	0	pressure gauge
+ゲージ理論	ゲージりろん		0	0	gauge theory
+ゲート回路	ゲートかいろ		0	0	gate circuit
+ゲームの理論	ゲームのりろん		0	0	game theory; theory of games
+ゲシュタルト心理学	ゲシュタルトしんりがく		0	0	Gestalt psychology
+ゲラダ狒狒;ゲラダ狒々	ゲラダひひ;ゲラダヒヒ		0	1	gelada (Theropithecus gelada); gelada baboon
+外陣	げじん;がいじん		0	0	outer sanctum; nave; transept
+角化症	かくかしょう		0	0	keratosis
+角加速度	かくかそくど		0	0	angular acceleration
+角距離	かくきょり		0	0	angular distance
+角鮫	つのざめ;ツノザメ		0	1	dogfish (any shark of family Squalidae)
+角質層	かくしつそう		0	0	stratum corneum; horny layer; cornified layer
+角周波数	かくしゅうはすう		0	0	angular frequency
+角測量	かくそくりょう		0	0	angle measurement
+角度ゲージ	かくどゲージ		0	0	angle gauge
+角膜ヘルペス	かくまくヘルペス		0	0	herpetic keratitis
+角膜乾燥症	かくまくかんそうしょう		0	0	corneal xerosis
+角膜銀行	かくまくぎんこう		0	0	eye bank
+角膜反射	かくまくはんしゃ		0	0	corneal reflex
+角目鳥	つのめどり;ツノメドリ		0	1	horned puffin (Fratercula corniculata)
+角蜥蜴	つのとかげ;ツノトカゲ		0	1	horned lizard; horned toad
+寒紅梅	かんこうばい		0	0	winter plum tree with reddish blossoms
+寒帯気団	かんたいきだん		0	0	polar air mass
+寒帯前線	かんたいぜんせん		0	0	polar front
+寒帯前線ジェット気流	かんたいぜんせんジェットきりゅう		0	0	polar front jet stream
+寒天培地	かんてんばいち		0	0	nutrient agar
+寒冷高気圧	かんれいこうきあつ		0	0	cold anticyclon
+青酸カリウム	せいさんカリウム		0	0	potassium cyanide
+原料粉末	げんりょうふんまつ		0	0	base powder; bulk powder
+原末	げんまつ		0	0	base powder; bulk powder
+現場主義	げんばしゅぎ		0	0	bottom-up approach to management; on-the-spot decision-making; hands-on approach (policy, etc.)
+原核細胞	げんかくさいぼう		0	0	prokaryotic cell
+角打ち;角打	かくうち		0	0	combined liquor store and bar; combined off-license and pub (licence)|drinking alcohol while standing in the shop
+角煮	かくに		0	0	stew of cubed meat or fish (esp. pork belly or tuna)
+荒む;進む;遊む	すさむ	5	0	0	to grow wild; to run to waste; to become degenerate|to become rough (of art, craft, etc.); to lose refinement; to deteriorate (of skill)|to intensify (of wind, rain, etc.); to become more severe
+月例経済報告	げつれいけいざいほうこく		0	0	monthly economic report
+原子力安全委員会	げんしりょくあんぜんいいんかい		0	0	Nuclear Safety Commission
+原子力委員会	げんしりょくいいんかい		0	0	Atomic Energy Commission (US)
+原生保護	げんせいほご		0	0	wilderness preservation
+原油価格	げんゆかかく		0	0	crude oil price
+原油供給	げんゆきょうきゅう		0	0	oil supply
+原油生産	げんゆせいさん		0	0	oil production
+幻覚キノコ	げんかくキノコ		0	0	hallucinogenic mushroom
+減損会計	げんそんかいけい		0	0	asset-impairment accounting
+源	げん		0	0	source; origin
+現金取引市場	げんきんとりひきいちば		0	0	spot market
+現金注入	げんきんちゅうにゅう		0	0	cash infusion
+現金投資	げんきんとうし		0	0	cash investment
+現職大統領	げんしょくだいとうりょう		0	0	incumbent president
+現代医療	げんだいいりょう		0	0	modern medicine
+言論の自由	げんろんのじゆう		0	0	free speech; freedom of speech
+限局性回腸炎	げんきょくせいかいちょうえん		0	0	localized ileitis; regional ileitis
+習慣性薬物	しゅうかんせいやくぶつ		0	0	addictive drug
+青酸カリ	せいさんカリ		1	0	potassium cyanide
+青少年犯罪	せいしょうねんはんざい		0	0	youth crime
+青痣;青あざ	あおあざ		0	0	bruise
+角出	つのだし;ツノダシ		0	1	moorish idol (Zanclus cornutus, species of Indo-Pacific perciform fish)
+ゲール語	ゲールご		0	0	Gaelic (language)
+気	げ		0	1	seeming; giving the appearance of; giving one the feeling of
+痒み	かゆみ		0	0	itch
+減じる	げんじる	1	0	0	to decrease; to be reduced; to grow less; to abate|to reduce; to lessen; to cut down; to mitigate|to subtract; to deduct; to take off
+塒;蜷局	とぐろ		0	1	coil
+塒;寝ぐら	ねぐら		0	1	roost; nest|pad; crib; one's home; sleeping place
+青粉	あおこ;アオコ		0	0	powderized green laver|blue-green algae (esp. Microcystis spp.); cyanobacteria|algal bloom; water bloom
+アオコ毒;青粉毒	アオコどく=アオコ毒;あおこどく=青粉毒		0	0	poisonous algae bloom (often green in color) (colour)
+現地調達	げんちちょうたつ		0	0	local procurement; local content; sourcing locally
+現調	げんちょう		0	0	local procurement; local content; sourcing locally
+現先	げんさき		0	0	repurchase (esp. bonds, debt, etc.); buy-back
+現先取引	げんさきとりひき		0	0	transaction with repurchase agreement
+埒;埓	らち;らっち		0	0	bounds; limits|boundary fence (esp. of horse-riding ground)
+絃	げん		0	0	string (of a shamisen, etc.)|stringed instrument
+撃鉄	げきてつ		0	0	percussion hammer; firing hammer; cocking piece
+	ジェノミクス;ゲノミクス		0	0	genomics
+下宿生	げしゅくせい		0	0	boarder; boarding student
+減色	げんしょく		0	0	reduced colours; reduced colors
+鑑;鑒	かがみ		0	0	model; pattern; paragon; exemplar
+青組	あおぐみ		0	0	blue team
+青年の家	せいねんのいえ		0	0	training and accommodation institution for young men
+常;恒	つね		5	0	usual state of things
+角俵	かどだわら		0	0	bales forming the outer rim of the ring
+青房	あおぶさ		0	0	green tassel hung above the northeast corner of the ring
+青光り	あおびかり		0	0	bluish sheen; steel-blue sheen
+青白きインテリ	あおじろきインテリ		0	0	armchair intellectual
+青白	あおじろ		0	0	blue and white|paleness; pallidness
+下忍	げにん		0	0	low-ranking ninja
+秒進分歩	びょうしんふんぽ;びょうしんふんほ		0	0	rapid progress; minute-by-minute progress
+黒御影	くろみかげ		0	0	black granite
+玄昌石	げんしょうせき		0	0	type of slate (from Miyagi pref.)
+粗塩;あら塩;荒塩	あらじお;あらしお		0	0	coarse salt; unrefined salt
+劇場版	げきじょうばん		0	0	movie version (based on TV series, anime, etc.); the movie
+荒くれ	あらくれ		0	0	rough; rowdy; wild; violent|rough person; rowdy person
+荒ごなし;粗ごなし	あらごなし		0	0	crushing up; grinding|rough preparation; spadework
+粗挽き;粗びき;荒挽き;あら挽き;荒びき;粗碾き	あらびき		0	0	coarsely ground (e.g. coffee, grain); minced (e.g. meat)
+原子力安全保安院;原子力安全・保安院	げんしりょくあんぜんほあんいん		0	0	Nuclear and Industrial Safety Agency; NISA
+現代新書	げんだいしんしょ		0	0	a series of paperbacks published since 1964 by Kodansha
+外科手術	げかしゅじゅつ		0	0	surgery; surgical procedure
+寒気凛々;寒気凛凛	かんきりんりん		0	0	it (the weather) being piercing (bitterly) cold
+寒中見舞;寒中見舞い	かんちゅうみまい		0	0	winter greeting card; inquiring after someone's health in the cold season
+言々句々;言言句句	げんげんくく		0	0	every single word and phrase; each and every word
+現世利益	げんせりやく;げんぜりやく		0	0	benefits gained in this world through observance of the Buddhist teachings; happiness gained in this world through observance of the Buddhist teachings
+青田売買	あおたばいばい		0	0	dealing in unharvested rice crop
+黒田売買	くろたばいばい		0	0	dealing in rice speculating on the year's harvest before seedlings are set out
+黒物家電	くろものかでん		0	0	black goods; consumer electronics products
+芸術家肌	げいじゅつかはだ		0	0	being something of an artist; having something of the artist in one
+戯作三昧	げさくざんまい		0	0	being absorbed in writing popular novels (cheap fiction); being absorbed in writing something to amuse oneself
+外題学問	げだいがくもん		0	0	putting on a knowing air when one only knows the title of the book (play, etc.); pretending to understand the nature of something when one only knows its name
+月下推敲	げっかすいこう		0	0	polish; elaboration; repeatedly working over one's writing; being very scrupulous in the choice of diction
+月給泥棒	げっきゅうどろぼう		0	0	freeloader; slacker; lazy worker who does not deserve his salary
+原因究明	げんいんきゅうめい		0	0	investigation to determine the cause (of); tracing something back to its origin
+衒学趣味	げんがくしゅみ		0	0	pedantry; display of one's learning; being of a pedantic disposition
+元気いっぱい;元気一杯	げんきいっぱい		0	0	brimming with health (vigor, vigour); full of vitality; full of health
+元気旺盛	げんきおうせい		0	0	brimming with vitality; full of vigor; full of life
+元気はつらつ;元気溌剌	げんきはつらつ		0	0	full of energy; full of liveliness; full of pep
+言行齟齬	げんこうそご		0	0	inconsistency of speech and action; failing to act up to one's words; not practicing what one preaches
+現実認識	げんじつにんしき		0	0	accepting (acknowledging) the reality
+現実路線	げんじつろせん		0	0	(following) a pragmatic (policy) line (approach)
+現状打破	げんじょうだは		0	0	abandonment of the status quo; destroying the status quo; overthrowing the present situation
+現状把握	げんじょうはあく		0	0	grasping the present situation; having an accurate grasp of the situation
+現状否定	げんじょうひてい		0	0	refusal to accept the present situation; denial of the existing situation; negation of the status quo
+減点主義	げんてんしゅぎ		0	0	demerit system; points-off system
+原野商法	げんやしょうほう		0	0	fraudulent sale of worthless land (e.g. by overstating its future value)
+恒久不変	こうきゅうふへん		0	0	permanent and immutable
+青春群像	せいしゅんぐんぞう		0	0	youthful crowd; crowd of young people coming into their own
+青春時代	せいしゅんじだい		0	0	one's youth; one's youthful days (years); the flower of one's youth; the springtime of one's life
+癒着体質	ゆちゃくたいしつ		0	0	tendency to form collusive ties; predisposition to generate cozy (collusive) relationships
+現	げん		0	0	present (e.g. government, administration); current; existing
+毒薬条項	どくやくじょうこう		0	0	poison pill (anti-takeover measure)
+青女	あおおんな		0	0	young girl unused to the ways of the world
+青花	あおばな		0	0	spiderwort (alias)
+青い花	あおいはな		0	0	spiderwort (alias)
+青華;青花	せいか		0	0	ceramics with a blue pattern on a white background
+癒し系;いやし系	いやしけい		0	0	therapy; healing; rejuvenating; refreshing
+原チャリ	げんチャリ		0	0	motor scooter; moped; motorized bicycle
+原チャ	げんチャ		0	0	motor scooter; moped; motorized bicycle
+減	げん		0	0	reduction; decrease|subtraction
+元気出して	げんきだして		0	0	keep up your strength; chin up!
+元気出せよ	げんきだせよ		0	0	lighten up!; cheer up!
+黒番	くろばん		0	0	black to play (in go)
+元職	げんしょく		0	0	former job; former position
+幻妖	げんよう		0	0	confusing people|magic|ghost, monster, etc., the true identity of which is unknown
+黒酸塊;黒すぐり;黒スグリ	くろすぐり=黒酸塊,黒すぐり;くろスグリ=黒スグリ;クロスグリ		0	0	blackcurrant (Ribes nigrum)
+黒房酸塊;黒房すぐり;黒房スグリ	くろふさすぐり=黒房酸塊,黒房すぐり;くろふさスグリ=黒房スグリ;クロフサスグリ		0	0	blackcurrant (Ribes nigrum)
+現生生物学	げんせいせいぶつがく		0	0	neontology
+青だも	あおだも;アオダモ		0	1	Chinese flowering ash (Fraxinus lanuginosa form. serrata)
+角榛	つのはしばみ;ツノハシバミ		0	1	Japanese hazel (Corylus sieboldiana)
+青肌;青膚	あおはだ;アオハダ		0	1	Ilex macropoda (species of holly common in Japan)
+激辛	げきから		0	0	extremely spicy; fiery hot|extremely harsh (criticism, review, etc.); scathing
+	げんなり;ゲンナリ		0	0	to be weary; to be worn out; to be tired|to be fed up (with); to be sick of|to be dejected; to be dispirited; to be disheartened
+	ゲット		0	0	getting (something); obtaining; scoring (goal, point, etc.)
+解せる	げせる	1	0	0	to understand; to comprehend
+チンゲン菜;青梗菜	チンゲンサイ;チンゲンさい		0	1	bok choy (Brassica rapa subsp. chinensis; esp. cultivars with green stalks); pak choi; Chinese cabbage
+原価管理	げんかかんり		0	0	cost management; cost tracking
+弦理論	げんりろん		0	0	string theory
+厳密解	げんみつかい		0	0	exact solution
+角氷	かくごおり		0	0	ice cube
+芸者屋;藝者屋	げいしゃや		0	0	geisha house
+軒	けん		0	0	counter for buildings (esp. houses)|suffix for a pen name, stage name, etc.
+原動機付自転車;原動機付き自転車	げんどうきつきじでんしゃ		0	0	motorized two-wheeled vehicle (with a displacement of less than 50cc); motorized bicycle
+下	げ		0	0	lowness (of degree, value, etc.); inferiority|second volume (of two); third volume (of three)
+劇物	げきぶつ		0	0	deleterious substance; toxic substance
+習わす;慣わす	ならわす	5	0	0	to make (someone) learn|to be accustomed to ...; to be used to ...; to always ...
+荒治療	あらちりょう		0	0	drastic treatment; rough-and-ready treatment; drastic remedy|drastic measures; drastic steps
+角形;角型	かくがた		0	0	square shape; oblong; rectangle
+原子番号	げんしばんごう		0	0	atomic number
+黒みつ;黒蜜	くろみつ		0	0	brown sugar syrup
+毒する	どくする	s	0	0	to be a bad influence (on something); to corrupt; to poison
+痒がる	かゆがる	5	0	0	to complain of itching; to be bothered by an itch (or rash, etc.); to feel itchy; to have an itch (or rash, etc.)
+幻想的	げんそうてき		0	0	fantastic; magical; wondrous; whimsical
+原因療法	げんいんりょうほう		0	0	definitive therapy
+癒着胎盤	ゆちゃくたいばん		0	0	placenta accreta
+逆鱗に触れる	げきりんにふれる	1	0	0	to infuriate one's superior; to incur the anger of one's boss; to bring (a superior's) wrath down upon one|to incur the Imperial wrath; to offend the Emperor
+元慶	がんぎょう;げんけい		0	0	Gangyō era (877.4.16-885.2.21); Genkei era
+元永	げんえい		0	0	Gen'ei era (1118.4.3-1120.4.10)
+元暦	げんりゃく		0	0	Genryaku era (1184.4.16-1185.8.14)
+元久	げんきゅう		0	0	Genkyū era (1204.2.20-1206.4.27)
+元仁	げんにん		0	0	Gennin era (1224.11.20-1225.4.20)
+元応	げんおう		0	0	Gen'ō era (1319.4.28-1321.2.23)
+元亨	げんこう		0	0	Genkō era (1321.2.23-1324.12.9)
+元徳	げんとく		0	0	Gentoku era (1329.8.29-1331.8.9)
+元弘	げんこう		0	0	Genkō era (1331.8.9-1334.1.29)
+元中	げんちゅう		0	0	Genchū era (of the Southern Court) (1384.4.28-1392.10.5)
+元亀	げんき		0	0	Genki era (1570.4.23-1573.7.28)
+元和	げんな;げんわ		0	0	Genna era (1615.7.13-1624.2.30); Genwa era
+元文	げんぶん		0	0	Genbun era (1736.4.28-1741.2.27)
+元治	げんじ		0	0	Genji era (1864.2.20-1865.4.7)
+酒匠	さかしょう		0	0	master of sake; sake sommelier
+厳重注意	げんじゅうちゅうい		0	0	reprimand; stern warning
+青田刈り	あおたがり		0	0	harvesting rice while it is still green|recruiting of university students before the agreed date
+言語障害者	げんごしょうがいしゃ		0	0	speech-impaired person; person with a speech impediment; mute
+青姦;青かん	あおかん		0	1	sleeping under the stars|having sex outdoors
+青森ねぶた祭;青森ねぶた祭り	あおもりねぶたまつり		0	0	Aomori Nebuta Festival (August 2-7)
+寒々しい;寒寒しい	さむざむしい	i	0	0	bleak; chilly; dreary
+元気を出す;元気をだす	げんきをだす	5	0	0	to cheer up
+青緑	あおみどり		0	0	blue-green; turquoise; aqua
+激ウマ;激うま;激旨	げきウマ=激ウマ;げきうま=激うま,激旨		0	0	seriously delicious|very skillful; proficient
+黒ビール	くろビール		0	0	stout; dark beer; porter's ale
+角が立つ	かどがたつ;つのがたつ	5	0	0	to cause offense
+青年客気	せいねんかっき		0	0	youthful ardor; rash impulse of an inexperienced youth
+現代舞踊	げんだいぶよう		0	0	contemporary dance; modern dance
+毒質	どくしつ		0	0	toxic property; toxicity
+ゲン直し;験直し;げん直し	ゲンなおし=ゲン直し;げんなおし=験直し,げん直し		0	0	improvement in one's luck; changing one's luck
+月下老人	げっかろうじん		0	0	go-between; matchmaker
+言及リンク	げんきゅうリンク		0	0	backlink
+角字	かくじ		0	0	type of lettering consisting of thick vertical and horizontal lines which is often used in seals
+現実味	げんじつみ		0	0	(sense of) reality
+黒ロリ	くろロリ		0	0	black Lolita (fashion style)
+拒否る	きょひる	5	0	0	to refuse; to reject; to deny
+拒絶感	きょぜつかん		0	0	feelings of rejection
+夏至祭	げしまつり;げしさい		0	0	midsummer feast; summer solstice celebration; St John's day
+現地到着	げんちとうちゃく		0	0	arrival on location
+現地着	げんちちゃく		0	0	arrival on location
+現着	げんちゃく		0	0	arrival on location (esp. used in transport industries, police, etc.)
+現場到着	げんばとうちゃく		0	0	arrival on scene; arrival on location
+現場着	げんばちゃく		0	0	arrival on scene; arrival on location
+青くなる	あおくなる	5	0	0	to become blue; to turn green|to turn pale; to blanch (with fear)
+卒アル	そつアル		0	0	classbook; yearbook; school graduation album
+現役合格	げんえきごうかく		0	0	passing university entrance exams in the last year of high school (instead of failing then taking gap year(s))
+卒なく	そつなく;ソツなく		0	1	without (making) any mistakes; flawlessly; accurately
+言語に絶する	げんごにぜっする	s	0	0	to be beyond words; to defy description
+言を左右にする	げんをさゆうにする	s	0	0	to equivocate; to beat around the bush
+言を待たない;言をまたない;言を俟たない	げんをまたない		0	0	needless to say; it goes without saying that
+下痢止め	げりどめ		0	0	antidiarrheal; paregoric; obstipant
+角質肥厚	かくしつひこう		0	0	skin thickening
+黒石	くろいし		0	0	black stone|black (go pieces)
+減感	げんかん		0	0	desensitization; hyposensitization
+現代社会	げんだいしゃかい		3	0	modern society
+月面着陸	げつめんちゃくりく		0	0	moon landing
+元型	げんけい		0	0	archetype
+毒針	どくしん;どくばり		0	0	stinger (of a bee, etc.)|needle covered with poison
+幻日	げんじつ		0	0	parhelion; sun dog; sundog (bright spot on either side of the Sun caused by refraction of sunlight through ice crystals in the atmosphere)
+幻月	げんげつ		0	0	paraselene; moon dog; moondog (bright spot on either side of the Moon caused by refraction of moonlight through ice crystals in the atmosphere)
+黒胡椒;黒こしょう;黒コショウ	くろこしょう=黒胡椒,黒こしょう;くろコショウ=黒コショウ;クロコショウ		0	0	black pepper (Piper nigrum)
+黒ダイヤ	くろダイヤ		0	0	black diamond
+黒パン	くろパン		0	0	brown bread; rye bread
+癒着関係	ゆちゃくかんけい		0	0	extremely close relationship; collusive relationship
+毒性物質	どくせいぶっしつ		0	0	toxic (poisonous) substance
+芸歴	げいれき		0	0	one's history as a performer
+卒園	そつえん		0	0	finishing kindergarten; graduating from kindergarten
+卒園式	そつえんしき		0	0	kindergarten graduation ceremony
+角兜	つのかぶと		0	0	spiked helmet
+角砂糖ばさみ	かくさとうばさみ		0	0	sugar tongs
+源泉徴収票	げんせんちょうしゅうひょう		0	0	tax certificate slip; statement of earnings; tax-income certificate
+青蓮院流	しょうれんいんりゅう		0	0	style of calligraphy
+黒人兵	こくじんへい		0	0	black (i.e. African-American) soldier; buffalo soldier
+角力	かくりょく		0	0	comparison of strength; contest of strength|sumo
+激戦地	げきせんち		0	0	site of a bloody battle
+かゆいところに手が届く;痒いところに手が届く;かゆい所に手が届く;痒い所に手が届く	かゆいところにてがとどく	5	0	0	to be extremely thorough, focusing on even the finest of details
+毒男;独男	どくお		0	0	(2-ch term) lonely heart; male virgin; loser; geek
+青菜に塩	あおなにしお		0	0	feeling sad or downhearted; down in the dumps
+青は藍より出でて藍より青し	あおはあいよりいでてあいよりあおし		0	0	the student has become the master; blue dye comes from the indigo plant and is bluer than indigo
+青目;青眼	あおめ		0	0	blue eyes|a Westerner
+元	げん		0	0	unknown (e.g. in an equation)|element (of a set)|yuan (monetary unit of China)|New Taiwan dollar|Yuan dynasty (China, 1271-1368); Yüan dynasty; Mongol dynasty
+恒常性維持機構	こうじょうせいいじきこう		0	0	homeostatic mechanism
+青椒肉絲	チンジャオロース;チンジャオロースー;チンジャオロウスー		0	1	Chinese-style stir-fry containing green peppers and meat; pepper steak (US)
+現代音楽	げんだいおんがく		0	0	modern music
+限度枠	げんどわく		0	0	allowable range; bound; limit
+原告適格	げんこくてきかく		0	0	standing (of a legal case, e.g. whether there are grounds to prosecute)
+現在進行形	げんざいしんこうけい		0	0	present continuous tense; present progressive form
+寒鯛	かんだい		0	1	Asian sheepshead wrasse (Semicossyphus reticulatus)|scarbreast tuskfin (Choerodon azurio)
+下刻	げこく		0	0	final third of a two-hour period
+元姓	げんせい		0	0	former surname; original surname
+激似	げきに		0	0	greatly resembling
+黒鶴	くろづる		0	1	common crane (Grus grus)
+現代仮名遣い;現代仮名遣	げんだいかなづかい		0	0	modern kana orthography (1946 reform, amended 1986); new kana orthography
+源氏名	げんじな		0	0	"professional name" used by hostesses and geisha
+かゆみ止め;痒み止め	かゆみどめ		0	0	anti-itch medication; antipruritic drug
+	ゲッ;げっ;ゲ;げ		0	0	exclamation of surprised disappointment, disgust, or worry (yuck, ick, ack, eeew, crap!, blech, gross)
+現地通貨	げんちつうか		0	0	local currency
+月	げつ		0	0	Monday
+酒気を帯びる	しゅきをおびる	1	0	0	to tie one on; to get drunk
+角番大関	かどばんおおぜき		0	0	ozeki-ranked wrestler in danger of losing his rank
+黒い雨	くろいあめ		0	0	heavily polluted, radioactive rain sometimes following an atmospheric nuclear explosion (esp. that of Hiroshima)
+原発銀座	げんぱつぎんざ		0	0	area where a string of nuclear power plants are located
+荒らし	あらし		0	0	(Internet) troll; disturber|raising havoc; laying waste; trolling; vandalism|robbery; holdup|robber; thief
+限界効用逓減の法則	げんかいこうようていげんのほうそく		0	0	law of diminishing marginal utility
+限界効用均等の法則	げんかいこうようきんとうのほうそく		0	0	law of equimarginal utility
+限界費用	げんかいひよう		0	0	marginal cost
+限界利潤	げんかいりじゅん		0	0	marginal profit
+限界利益	げんかいりえき		0	0	marginal profit; marginal income
+限界消費性向	げんかいしょうひせいこう		0	0	marginal propensity to consume
+限界貯蓄性向	げんかいちょちくせいこう		0	0	marginal propensity to save
+限界収入	げんかいしゅうにゅう		0	0	marginal revenue
+限界生産物逓減の法則	げんかいせいさんぶつていげんのほうそく		0	0	law of diminishing marginal product
+原綴り;原綴	もとつづり;げんてつ=原綴		0	0	original spelling or kana usage|spelling in original language (for words transliterated into another language or script)
+現物給付	げんぶつきゅうふ		0	0	benefit in kind
+恒常所得仮説	こうじょうしょとくかせつ		0	0	permanent income hypothesis
+現在価値	げんざいかち		0	0	present value
+芸がない;芸が無い	げいがない	i	0	0	lacking skill; uninspiring; unexciting; dull
+月中	げつちゅう;がつちゅう		0	0	(for the) whole month
+月中旬	げつちゅうじゅん		0	0	middle of the month; mid-month
+黒後家蜘蛛	くろごけぐも;クロゴケグモ		0	1	black widow spider (Latrodectus mactans)
+減圧手術	げんあつしゅじゅつ		0	0	decompression surgery; surgery under decompression
+芫菁	げんせい		0	0	cantharides
+源五郎	げんごろう;ゲンゴロウ		0	1	diving beetle|Japanese predacious diving beetle (Cybister japonicus)
+鯨鬚	くじらひげ;げいしゅ;げいす		0	1	whalebone; baleen
+黒色矮星;黒色わい星	こくしょくわいせい		0	0	black dwarf
+青色巨星	せいしょくきょせい		0	0	blue giant (star)
+鯨類	げいるい		0	0	cetaceans
+青歯	あおば		0	0	Bluetooth (variety of short-range wireless LAN)
+青葉木菟;青葉梟	あおばずく;アオバズク		0	1	brown hawk owl (Ninox scutulata)
+角竜	つのりゅう		0	0	ceratopsian (any quadrupedal herbivorous dinosaur of infraorder Ceratopsia)
+現認	げんにん		0	0	on-the-spot (report); eyewitness (report)
+ゲージ粒子	ゲージりゅうし		0	0	gauge boson
+元素記号	げんそきごう		0	0	chemical symbol (i.e. H for hydrogen, O for oxygen, etc.)
+黒体	こくたい		0	0	black body (object that absorbs all electromagnetic radiation)
+黒体放射	こくたいほうしゃ		0	0	black-body radiation
+原子時計	げんしどけい		0	0	atomic clock
+原子核分裂	げんしかくぶんれつ		0	0	nuclear fission
+	ゲフィルテフィッシュ		0	0	gefilte fish
+青葱;青ねぎ;青ネギ	あおねぎ=青葱,青ねぎ;あおネギ=青ネギ		0	0	green spring onion
+減数分裂	げんすうぶんれつ		0	0	meiosis
+	ゲノムプロジェクト;ゲノム・プロジェクト		0	0	genome project
+闃然	げきぜん		0	0	quiet and still; without sign of life
+現然	げんぜん		0	0	clearly visible
+黒足信天翁	くろあしあほうどり;クロアシアホウドリ		0	1	black-footed albatross (Diomedea nigripes)
+痒疹;癢疹	ようしん		0	0	rash that accompanies a severe itch; prurigo
+黒牛の舌;黒牛舌魚	くろうしのした;クロウシノシタ		0	1	black cow-tongue (species of tonguefish, Paraplagusia japonica)
+青龍;青竜	せいりょう;しょうりょう;せいりゅう		0	0	blue dragon (an auspicious creature in Chinese mythology)|Azure Dragon (god said to rule over the eastern heavens)
+玄武	げんぶ;げんむ		0	0	Black Tortoise (god said to rule over the northern heavens)|seven mansions (Chinese constellations) of the northern heavens
+原始星	げんしせい		0	0	protostar
+角宿	すぼし		0	0	Chinese "horn" constellation (one of the 28 mansions)
+角釘;角くぎ	かくくぎ		0	0	square nail; square peg
+鋒鋩	ほうぼう		0	0	the tip of an edged instrument|sharp words; vicious character
+激安	げきやす		0	0	dirt cheap; super cheap; bargain-priced
+寒露	かんろ		0	0	late-autumn or early-winter dew|"cold dew" solar term (approx. October 8)
+軒忍;軒荵	のきしのぶ;ノキシノブ		0	1	weeping fern (Lepisorus thunbergianus)
+闃寂	げきせき;げきじゃく		0	0	silent and still; desolate
+下宮	げぐう		0	0	building of a Shinto shrine complex built upon the lowest ground
+角偏	つのへん		0	0	kanji "horn" radical at left
+原子団	げんしだん		0	0	group (of atoms)
+角形	かくけい;かっけい		0	0	polygon; -gon|Japanese rectangular envelope (opening on the short side)
+黒犀	くろさい;クロサイ		0	1	black rhinoceros (Diceros bicornis)
+棒々鶏;棒棒鶏	バンバンジー		0	0	bang bang chicken (Szechuan dish of chicken in a spicy sauce)
+黒毛	くろげ		0	0	black hair|black-haired horse
+黒毛和種	くろげわしゅ		0	0	Japanese Black (breed of cattle)
+黒毛和牛	くろげわぎゅう		0	0	Japanese Black (breed of cattle)
+偈	げ		0	0	gatha (poetic verse of a scripture)
+黒盗賊鴎	くろとうぞくかもめ;クロトウゾクカモメ		0	1	parasitic jaeger; Arctic skua (Stercorarius parasiticus)
+駒鶇	こまつぐみ;コマツグミ		0	1	American robin (Turdus migratorius)
+黒歌鳥	くろうたどり;クロウタドリ		0	1	blackbird (Turdus merula)
+黒酢	くろず		0	0	black vinegar, usu. produced from unpolished rice|charred kelp or shiitake mushrooms ground and mixed with vinegar, used to dress raw fish and vegetables
+毒苺;毒イチゴ	どくいちご=毒苺;どくイチゴ=毒イチゴ		0	0	false strawberry (Duchesnea chrysantha); mock strawberry
+	ゲームソフト;ゲーム・ソフト		0	0	video game; game program
+黒頸コブラ	くろくびコブラ;クロクビコブラ		0	1	black-necked spitting cobra (Naja nigricollis)
+角蝉	つのぜみ;ツノゼミ		0	1	treehopper (any insect of family Membracidae, esp. the species Orthobelus flavipes)
+酒石英	しゅせきえい		0	0	cream of tartar; potassium hydrogen tartrate
+酒石	しゅせき		0	0	tartar (as formed during the fermentation of wine, etc.)
+角閃石	かくせんせき		0	0	amphibole
+酒蒸し;酒蒸	さかむし		0	0	seafood seasoned with salt and sake then steamed
+青魚	あおざかな		0	0	blueback (any fish with a bluish back, such as the Japanese sardine)
+青森椴松	あおもりとどまつ;アオモリトドマツ		0	1	Maries' fir (Abies mariesii)
+原史時代	げんしじだい		0	0	protohistory (the period between prehistory and history)
+ゲルマン語派	ゲルマンごは		0	0	Germanic (branch of languages)
+原牛	げんぎゅう		0	0	aurochs; urus (extinct ancestor of the modern cow, Bos taurus)
+原発性免疫不全症候群	げんぱつせいめんえきふぜんしょうこうぐん		0	0	primary immunodeficiency syndrome
+青河原鶸	あおかわらひわ;アオカワラヒワ		0	1	European greenfinch (Carduelis chloris)
+ゲノム分析	ゲノムぶんせき		0	0	genome analysis
+青足鴫	あおあししぎ;アオアシシギ		0	1	greenshank (species of sandpiper, Tringa nebularia)
+黒揚羽;黒揚羽蝶;黒鳳蝶	くろあげは;クロアゲハ		0	1	spangle (species of black swallowtail butterfly, Papilio protenor)
+ツノゴケ類;角苔類	ツノゴケるい=ツノゴケ類;つのごけるい=角苔類		0	0	hornworts (non-vascular plants of order Anthocerotopsida)
+	グエノン;ゲノン;グェノン		0	0	guenon (any Old World monkey of genus Cercopithecus)
+現金自動出入機	げんきんじどうしゅつにゅうき		0	0	automatic teller machine; ATM
+青春映画	せいしゅんえいが		0	0	youth film; teen movie
+源平時代	げんぺいじだい		0	0	Gempei period (late 11th century-late 12th century CE)
+原生代	げんせいだい		0	0	Proterozoic era
+黒雷鳥	くろらいちょう;クロライチョウ		0	1	black grouse (Tetrao tetrix); blackcock (male black grouse); greyhen (female black grouse)
+減圧潜水	げんあつせんすい		0	0	decompression diving
+現在戸籍	げんざいこせき		0	0	present family register
+ゲロを吐く;げろを吐く	ゲロをはく=ゲロを吐く;げろをはく=げろを吐く	5	0	0	to throw up; to vomit; to spew
+月火	げつか		0	0	Monday and Tuesday
+寒がりや;寒がり屋	さむがりや		0	0	someone who feels the cold; someone sensitive to cold
+	ゲストルーム;ゲスト・ルーム		0	0	guest room
+減感剤	げんかんざい		0	0	desensitizer
+激励会	げきれいかい		0	0	encouragement rally; pep rally; spirit rally
+青蔓藤	あおつづらふじ		0	0	queen coralbead (Cocculus orbiculatus)
+青梨	あおなし		0	0	Harbin pear (Pyrus ussuriensis var. hondoensis); Ussurian pear; Chinese pear
+毒電波	どくでんぱ		0	0	radio waves, as sent out and received by people's minds
+黒ぼく;黒ぼこ	くろぼく=黒ぼく;くろぼこ=黒ぼこ		0	0	crumbly black topsoil|porous hardened lava
+ｒｅｍ	レム		0	0	rem (unit of radiation dose)
+厳密に言うと;厳密にいうと	げんみつにいうと		0	0	strictly speaking
+限月	げんげつ;きりげつ		0	0	contract month; delivery month (of a futures contract)
+芸術大学	げいじゅつだいがく		0	0	university of arts; arts college
+迎撃ミサイル	げいげきミサイル		0	0	interceptor missile
+習うより慣れろ;習うより慣れよ	ならうよりなれろ=習うより慣れろ;ならうよりなれよ=習うより慣れよ		0	0	experience is the best teacher; custom makes all things easy; you learn best by doing; practice makes perfect
+筒子;餅子	ピンズ;トンズ=筒子		0	0	dot tiles; circle tiles
+寒疣	さぶいぼ		0	1	goosebumps; goose pimples
+青鞜	せいとう		0	0	bluestocking
+寒冷渦	かんれいうず		0	0	cold vortex
+減圧症	げんあつしょう		0	0	decompression sickness; the bends
+青タン	あおタン		0	0	bruise
+黒ゴマ	くろゴマ		0	0	black sesame (seeds)
+恒星系	こうせいけい		0	0	star system
+恒星月	こうせいげつ		0	0	sidereal month
+恒星時	こうせいじ		0	0	sidereal time
+恒星日	こうせいじつ		0	0	sidereal day
+恒星天	こうせいてん		0	0	sphere of fixed stars (in the Ptolemaic system)
+角運動量保存の法則	かくうんどうりょうほぞんのほうそく		0	0	law of conservation of angular momentum
+ゲイリュサックの法則;ゲーリュサックの法則	ゲイリュサックのほうそく=ゲイリュサックの法則;ゲーリュサックのほうそく=ゲーリュサックの法則		0	0	Gay-Lussac's law
+撃力	げきりょく		0	0	impulsive force
+	ゲマインシャフト		0	0	gemeinschaft; community
+戟	げき		0	0	ji (ancient Chinese halberd)
+月琴	げっきん		0	0	yueqin (4-stringed Chinese lute)
+阮咸	げんかん		0	0	ruanxian (4 or 5-stringed Chinese lute); ruan
+黒雀蜂	くろすずめばち;クロスズメバチ		0	1	Vespula flaviceps (species of yellowjacket)
+黒蠅	くろばえ;クロバエ		0	1	blowfly (excluding bluebottles and greenbottles)
+黒丸花蜂	くろまるはなばち;クロマルハナバチ		0	1	Bombus ignitus (species of bumblebee)
+黒大蟻	くろおおあり;クロオオアリ		0	1	Japanese carpenter ant (Camponotus japonicus)
+黒山蟻	くろやまあり;クロヤマアリ		0	1	Japanese wood ant (Formica japonica)
+	ガイア;ゲー		0	0	Gaia (Greek goddess); Gaea
+緑鳩;青鳩	あおばと;アオバト		0	1	white-bellied green pigeon (Treron sieboldii)
+原子エネルギー	げんしエネルギー		0	0	atomic energy
+原子力研究所	げんしりょくけんきゅうじょ		0	0	Atomic Energy Research Institute
+鯨蝋;鯨ろう	げいろう;くじらろう		0	0	spermaceti (waxy substance found in the head cavities of sperm whales)
+拳万	げんまん		0	0	pinky swear; pinky promise; linking little fingers to confirm a promise
+言語論的転回	げんごろんてきてんかい		0	0	linguistic turn
+青色発光ダイオード	あおいろはっこうダイオード		0	0	blue light-emitting diode; blue LED
+芸のない	げいのない	i	0	0	uninspiring; unexciting; dull; unrefined
+酒癖の悪い	さけぐせのわるい	i	0	0	being a bad drunk
+原生生物	げんせいせいぶつ		0	0	protist; protistan; protoctist
+棒人間	ぼうにんげん		0	0	stick figure; stick person
+荒ぶる神	あらぶるかみ		0	0	malevolent god
+酒饌	しゅせん		0	0	food and (alcoholic) drink
+黒住教	くろずみきょう		0	0	Kurozumi-kyo (sect of Shinto)
+現在分詞	げんざいぶんし		0	0	present participle
+激する	げきする	s	0	0	to intensify|to be excited; to fly into a rage; to get into a passion|to dash against|to encourage
+現状有姿	げんじょうゆうし		0	0	as is; in (its) present state; in (its) present condition
+黒魔術	くろまじゅつ		0	0	black magic
+幻獣	げんじゅう		0	0	cryptid (unidentified mysterious creature); mythical beast
+芸能者	げいのうしゃ		0	0	performer
+現在形	げんざいけい		0	0	present form; present tense
+現在時制	げんざいじせい		0	0	present; present tense
+現在完了形	げんざいかんりょうけい		0	0	present perfect tense
+習慣づける;習慣付ける	しゅうかんづける	1	0	0	to make a habit of; to make it a practice to
+毒菌	どくきん		0	0	poison mushroom
+青田売り;青田うり	あおたうり		0	0	pre-harvest estimate of a rice field's yield and selling price
+弦鳴楽器	げんめいがっき		0	0	chordophone
+酒槽	さかぶね;しゅそう		0	0	sake cask; sake tun
+限定用法	げんていようほう		0	0	restrictive (use)
+現物支給	げんぶつしきゅう		0	0	payment in kind
+酒母	しゅぼ		0	0	yeast mash; yeast starter
+卒	そつ		0	0	low-ranking soldier|graduation; outgrowing; moving on (from)|low-ranking samurai (1870-1872)|death (of a noble, etc.)
+卒族	そつぞく		0	0	low-ranking samurai (1870-1872)
+原形不定詞	げんけいふていし		0	0	bare infinitive; root infinitive
+現人神;荒人神	あらひとがみ		0	0	emperor; living god; god incarnate|miracle-working god (who appears as the occasion demands)
+弦	げん		0	0	bowstring|string (of a shamisen, etc.); stringed instrument|chord
+黒木蔦	くろきづた;クロキヅタ		0	1	Caulerpa scalpelliformis (species of green alga)
+減衰定数	げんすいじょうすう		0	0	damping ratio; decay constant
+毒舌家	どくぜつか		0	0	person with a sharp tongue
+現象的意識	げんしょうてきいしき		0	0	phenomenal consciousness
+黒ずくめ;黒尽め	くろずくめ		0	0	completely black; black from top to bottom; black from head to toe
+原子力潜水艦	げんしりょくせんすいかん		0	0	nuclear submarine
+限目	げんめ		0	0	nth period (e.g. nth class in school day)
+ゲルマン人	ゲルマンじん		0	0	Germanic peoples
+角張る;角ばる	かくばる	5	0	0	to be square; to be angular; to be jagged|to be formal; to be stiff; to be ceremonious
+原体験	げんたいけん		0	0	formative experience (from one's youth)
+現の証拠;験の証拠	げんのしょうこ;ゲンノショウコ		0	1	Thunberg's geranium (Geranium thunbergii)
+現実逃避	げんじつとうひ		0	0	escape from reality; escapism; ostrichism
+げろげろ吐く	げろげろはく	5	0	0	to vomit; to throw up
+ゲロゲロ鳴く	ゲロゲロなく	5	0	0	to croak (e.g. like a frog)
+ゲートウェー交換機	ゲートウェーこうかんき		0	0	gateway switch
+	ゲートウェイサービス;ゲートウェーサービス;ゲートウェイ・サービス;ゲートウェー・サービス		0	0	gateway service
+	ゲームコントロールアダプタ;ゲーム・コントロール・アダプタ		0	0	game control adapter
+	ゲームポート;ゲーム・ポート		0	0	game port
+ゲーム理論	ゲームりろん		0	0	theory of games
+ゲストＩＤ	ゲストアイディー		0	0	guest ID
+ゲストＯＳ	ゲストオーエス		0	0	guest Operating System
+	ゲストコンピュータ;ゲスト・コンピュータ		0	0	guest computer
+原ＥＩＴ	げんイーアイティー		0	0	original-EITs
+原稿台	げんこうだい		0	0	copy holder; stand for holding papers during typing, etc.|glass part of a scanner, copier, etc.
+原始プログラム	げんしプログラム		0	0	source program
+原始モジュール	げんしモジュール		0	0	source module; compilation unit
+原始言語	げんしげんご		0	0	source language
+原始文書型	げんしぶんしょがた		0	0	source document type (of a link)
+原始要素型	げんしようそがた		0	0	source element type (of a link)
+原資料	げんしりょう		0	0	original source
+厳密認証	げんみつにんしょう		0	0	strong authentication
+減基数の補数	げんきすうのほすう		0	0	diminished radix complement; radix-minus-one complement
+減算器	げんざんき		0	0	subtracter
+減衰ひずみ	げんすいひずみ		0	0	attenuation distortion
+減衰係数	げんすいけいすう		0	0	attenuation coefficient
+減衰時間	げんすいじかん		0	0	deceleration time
+減衰量	げんすいりょう		0	0	attenuation
+減衰歪み	げんすいひずみ		0	0	attenuation distortion
+減法混色	げんぽうこんしょく		0	0	subtractive mixture colors
+源項目	げんこうもく		0	0	source item
+現位置	げんいち		0	0	current position
+現割付け位置	げんわりつけいち		0	0	current layout position
+現金自動取引装置	げんきんじどうとりひきそうち		0	0	ATM; Automatic Teller Machine
+現行の作業ディレクトリ	げんこうのさぎょうディレクトリ		0	0	current working directory
+現在レコード	げんざいレコード		0	0	current record
+現在行番号	げんざいぎょうばんごう		0	0	current line number
+現在状態	げんざいじょうたい		0	0	current situation; current conditions
+現在世界	げんざいせかい		0	0	modern world
+現在値	げんざいち		0	0	current value
+現在点	げんざいてん		0	0	current point
+現属性	げんぞくせい		0	0	current attribute
+現対応表	げんたいおうひょう		0	0	current map
+現地化	げんちか		0	0	localization
+現付番	げんふばん		0	0	current rank
+現要素	げんようそ		0	0	current element
+現連結集合	げんれんけつしゅうごう		0	0	current link set
+言語トランスレータ	げんごトランスレータ		0	0	language translator
+言語プロセッサ	げんごプロセッサ		0	0	language processor
+言語結合	げんごけつごう		0	0	language binding
+言語構成要素	げんごこうせいようそ		0	0	language construct
+言語処理系	げんごしょりけい		0	0	language processor
+言語対象	げんごたいしょう		0	0	language object
+言語表示	げんごひょうじ		0	0	language indication
+言語名	げんごめい		0	0	language name
+言語要素	げんごようそ		0	0	language construct; entity
+限界検査	げんかいけんさ		0	0	marginal test; marginal check
+限界試験	げんかいしけん		0	0	marginal test; marginal check
+限定子	げんていし		0	0	qualifier
+限定保証	げんていほしょう		0	0	limited warranties
+限度検査	げんどけんさ		0	0	limit check
+荒布	あらめ;アラメ		0	1	arame (species of kelp, Eisenia bicyclis)
+原子力空母	げんしりょくくうぼ		0	0	nuclear-powered aircraft carrier
+卒業アルバム	そつぎょうアルバム		0	0	classbook; yearbook; graduation album
+角印	かくいん		0	0	square seal (companies, etc.)
+荒節	あらぶし;あらよ		0	0	common and low grade type of katsuobushi|bamboo rod used during imperial exorcism ceremonies
+原子力基本法	げんしりょくきほんほう		0	0	Atomic Energy Basic Law
+迎車	げいしゃ		0	0	taxi en route to a customer
+言語獲得	げんごかくとく		0	0	language acquisition
+黒魔法	くろまほう		0	0	black magic
+青軸	あおじく		0	0	cultivar of Japanese apricot (Prunus mume)|cultivar of mulberry
+青文字	あおもじ		0	0	Litsea cubeba
+寒菅	かんすげ		0	0	Carex morrowii
+現代用語	げんだいようご		0	0	word of recent origin; neologism; recent word; modern term
+現場を押さえる;現場をおさえる	げんばをおさえる	1	0	0	to catch in the act (of)
+厳戒態勢	げんかいたいせい		0	0	high alert; a state of high alert; on alert
+卒業検定	そつぎょうけんてい		0	0	driving school qualifying test (can lead to waiver of a formal test)
+卒検	そっけん		0	0	driving school qualifying test
+青毛	あおげ		0	0	black (horse coat color)
+黒鹿毛	くろかげ		0	0	dark bay (horse coat color)
+青鹿毛	あおかげ		0	0	brown (horse coat color)
+黒栗毛	くろくりげ		0	0	black chestnut (horse coat color)
+軒樋	のきどい		0	0	rain gutter; roof gutter; eaves gutter
+黒葦毛	くろあしげ		0	0	steel gray (horse coat color); steel grey
+解す	げす	5	0	0	to understand; to comprehend
+激す	げきす	5	0	0	to intensify|to be excited; to fly into a rage; to get into a passion|to dash against|to encourage
+癒し;癒やし	いやし		0	0	healing; soothing; therapy; comfort
+棒状分子	ぼうじょうぶんし		0	0	rod-like molecule
+角部屋	かどべや		0	0	corner room
+幻覚作用	げんかくさよう		0	0	hallucinogenic
+現住建造物	げんじゅうけんぞうぶつ		0	0	inhabited building
+荒地;荒れ地	あれち;こうち=荒地		0	0	wasteland; wilderness; abandoned land; devastated land
+原盤権	げんばんけん		0	0	master license (recording)
+芸は身を助く	げいはみをたすく		0	0	art brings bread
+芸術は長く人生は短し	げいじゅつはながくじんせいはみじかし		0	0	art is long, life is short; ars longa, vita brevis
+原点に帰る;原点に返る	げんてんにかえる	5	0	0	to go back to the starting point
+酒は百薬の長	さけはひゃくやくのちょう		0	0	good wine makes good blood; sake is the best of all medicines
+習い性となる;習い性と成る	ならいせいとなる		0	0	habit is a second nature
+毒にも薬にもならない	どくにもくすりにもならない	i	0	0	harmless but pointless; neither bad nor good
+毒を食らわば皿まで;毒をくらわば皿まで	どくをくらわばさらまで		0	0	once you've committed a crime, commit to it; in for a penny, in for a pound; if you've eaten poison, (lick) the plate
+荒び海苔	すさびのり;スサビノリ		0	1	Porphyra yezoensis (species of edible purple laver)
+顕界	げんかい		0	0	this world; present world (as opposed to the realm of the dead)
+幻肢痛	げんしつう		0	0	phantom pain
+言語交換	げんごこうかん		0	0	language exchange
+玄関口	げんかんぐち		0	0	entrance door; front door|gateway (to a region, etc.)
+現代小説	げんだいしょうせつ		0	0	contemporary novel; modern novel
+秒殺	びょうさつ		0	0	winning in a flash; instant defeat
+	グレーン;ゲレイン;ゲレーン;グレイン		0	0	grain (1-7000 of a pound, approx. 64.80 mg)|grain (wheat, etc.)
+ゲーム機	ゲームき		0	0	console; game console; game machine; gaming machine
+ゲーム機エミュレータ	ゲームきエミュレータ		0	0	(game) emulator
+酒の上で	さけのうえで		0	0	under the influence of alcohol
+玄蕃寮	げんばりょう		0	0	The Agency for Buddhists and Foreigners (ritsuryo system)
+青野菜	あおやさい;アオヤサイ		0	0	green crop; green vegetable
+元朝	げんちょう		0	0	Yuan dynasty (China, 1271-1368); Yüan dynasty; Mongol dynasty
+青面金剛	しょうめんこんごう;せいめんこんごう		0	0	Blue-Faced Vajra
+癒し犬;癒やし犬	いやしけん		0	0	therapy dog
+角す	かくす	5	0	0	to compare (e.g. in a competition)
+	ゲリラライブ;ゲリラ・ライブ		0	0	surprise concert
+ゲラ刷り	ゲラずり		0	0	galley proof
+	ゲラ		0	0	galley; tray used for printing|galley proof
+下足室	げそくしつ		0	0	footwear room
+下足	げそ		0	0	squid tentacles
+恒久的施設	こうきゅうてきしせつ		0	0	permanent establishment (in tax law)
+恒久施設	こうきゅうしせつ		0	0	permanent establishment (in tax law)
+現金通貨	げんきんつうか		0	0	cash currency in circulation; physical currency
+言語地図	げんごちず		0	0	linguistic map; linguistic atlas
+原核生物	げんかくせいぶつ		0	0	prokaryote; procaryote
+厳責	げんせき		0	0	strong reprimand; rebuke
+拒否処分	きょひしょぶん		0	0	(judicial) denial
+原猿類	げんえんるい		0	0	prosimian
+黒糖	こくとう;くろとう		0	0	(unrefined) brown sugar; muscovado
+原口	げんこう		0	0	blastopore
+原索動物	げんさくどうぶつ		0	0	protochordate
+酒呑童子;酒顛童子;酒天童子;朱点童子	しゅてんどうじ		0	0	Shuten-dōji; mythical Japanese oni (demon) who lived on Mt. Ōe
+小間板;こま板;駒板	こまいた		0	0	cutting guide board for noodles
+齧歯動物;げっ歯動物	げっしどうぶつ		0	0	gnawing animal|rodent
+齧歯	げっし		0	0	rodent
+角鰈	つのがれい;ツノガレイ		0	1	Alaska plaice (Pleuronectes quadrituberculatus)
+月桃	げっとう;ゲットウ		0	1	shell ginger (Alpinia zerumbet)
+黒芥子	くろがらし;クロガラシ		0	1	black mustard (Brassica nigra)
+黒藻	くろも;クロモ		0	1	hydrilla (species of aquatic plant, Hydrilla verticillata)|Papenfussiella kuromo (species of brown algae)
+黒慈姑	くろぐわい;クログワイ		0	1	Eleocharis kuroguwai (species of spikerush)|Chinese water chestnut (Eleocharis dulcis var. tuberosa)
+黒炭	くろずみ		0	0	black charcoal
+現金化	げんきんか		0	0	changing into cash; encashment; cashing
+言語使用域	げんごしよういき		0	0	register
+毒蜥蜴	どくとかげ;ドクトカゲ		0	1	heloderm (any venomous lizard of genus Heloderma, incl. the gila monster and the beaded lizard)
+青矢柄	あおやがら;アオヤガラ		0	1	bluespotted cornetfish (Fistularia commersonii)
+寒	さむ;さぶ		0	0	cold
+勒する	ろくする	s	0	0	to manage|to carve; to write (for posterity)
+芸術映画	げいじゅつえいが		0	0	art film
+ゲエズ語;ゲーズ語	ゲエズご=ゲエズ語;ゲーズご=ゲーズ語		0	0	Ge'ez (language)
+原発性胆汁性肝硬変	げんぱつせいたんじゅうせいかんこうへん		0	0	primary biliary cirrhosis
+夏	げ		0	0	summer (on the lunisolar calendar: 16th day of the 4th month to the 15th day of the 7th month)
+	ゲンチアナ		0	0	gentian (esp. the great yellow gentian, Gentiana lutea)
+寒気立つ	さむけだつ	5	0	0	to feel cold; to have a chill
+玄同	げんどう		0	0	hiding one's intelligence to avoid being different from the common people
+青眼狗母魚	あおめえそ;アオメエソ		0	1	Chlorophthalmus albatrossis (species of greeneye)
+毒麦	どくむぎ;ドクムギ		0	1	darnel (Lolium temulentum)
+青汁	あおじる		0	0	aojiru; vegetable juice drink made from green leafy vegetables
+荒ぶ;進ぶ;遊ぶ	すさぶ	5	0	0	to grow wild; to run to waste; to become degenerate|to become rough (of art, craft, etc.); to lose refinement; to deteriorate (of skill)|to intensify (of wind, rain, etc.); to become more severe
+月球儀	げっきゅうぎ		0	0	moon globe
+毒空木	どくうつぎ;ドクウツギ		0	1	Coriaria japonica (species of shrub)
+	ゲームメーカー;ゲーム・メーカー		0	0	(video) game developer
+	ゲートウエー		0	0	gateway
+	ゲージブロック;ゲージ・ブロック		0	0	gauge block
+	ゲージガラス;ゲージ・ガラス		0	0	gauge glass
+	ゲットセット;ゲット・セット		0	0	get set
+	ゲッター		0	0	getter
+原付二種	げんつきにしゅ		0	0	motorcycle less than or equal to 125cc
+原付一種	げんつきいっしゅ		0	0	motorcycle, less than or equal to 50cc
+	ガーンジー;ゲルンジー		0	0	guernsey
+黒梶木;黒旗魚	くろかじき;クロカジキ		0	1	Indo-Pacific blue marlin (Makaira mazara)
+原始宗教	げんししゅうきょう		0	0	primitive religion
+棒針	ぼうばり		0	0	knitting needle
+諒;了	りょう		0	0	fact; truth; understanding; consideration
+諒する	りょうする	s	0	0	to acknowledge; to understand; to appreciate
+黒茶色	くろちゃいろ		0	0	deep brown
+角藻	つのも;ツノモ		0	1	dinoflagellate of genus Ceratium
+夏安居	げあんご		0	0	summer retreat where monks stay in the same place to study
+夏中	げちゅう		0	0	period during which monks may go into a summer retreat
+原因において自由な行為	げんいんにおいてじゆうなこうい		0	0	actio libera in causa; manufacturing the conditions of one's own defence (e.g. getting drunk in order to commit a crime)
+防ぎ;禦ぎ;拒ぎ	ふせぎ		0	0	defense; defence; protecting; preventing
+黒丸烏	こくまるがらす;コクマルガラス		0	1	Daurian jackdaw (Corvus dauuricus)
+棒先	ぼうさき		0	0	end (of a stick, rod, pole, etc.)|end of a palanquin carrying pole|palanquin bearer
+現象学的社会学	げんしょうがくてきしゃかいがく		0	0	phenomenological sociology
+現象学的還元	げんしょうがくてきかんげん		0	0	phenomenological reduction
+言語社会学	げんごしゃかいがく		0	0	linguistic sociology
+玄関ホール	げんかんホール		0	0	entrance hall
+寒葵;杜衡	かんあおい;とこう=杜衡;カンアオイ		0	1	Asarum nipponicum (species of wild ginger)
+玄室	げんしつ		0	0	burial chamber
+埒が明く;埓が明く	らちがあく	5	0	0	to come to a settlement
+激励演説	げきれいえんぜつ		0	0	speech of encouragement; pep talk
+阮朝;グエン朝	げんちょう=阮朝;グエンちょう=グエン朝		0	0	Nguyen Dynasty (Vietnam; 1802-1945)
+黒胆汁質	こくたんじゅうしつ		0	0	melancholic temperament
+毒杯	どくはい		0	0	cup of poisoned alcohol
+	ゲーゲー;げえげえ;げーげー		0	0	(with a) vomiting sound
+とぐろを巻く;塒を巻く;蜷局を巻く	とぐろをまく	5	0	0	to coil itself (e.g. a snake)|to loaf around
+習習;習々	しゅうしゅう		0	0	gentle breeze
+月下香	げっかこう		0	0	tuberose (Polianthes tuberosa)
+習熟度	しゅうじゅくど		0	0	proficiency level; degree of skill; learning level
+現代戦	げんだいせん		0	0	modern warfare
+減却	げんきゃく		0	0	reduction; decrease
+原獣類	げんじゅうるい		0	0	prototherians
+荒地鼠	あれちねずみ;アレチネズミ		0	1	lesser Egyptian gerbil (Gerbillus gerbillus)
+黒紫色	こくししょく		0	0	dark purple
+原初元	げんしげん		0	0	primitive element (of a finite field)
+現病歴	げんびょうれき		0	0	history of present illness
+現金自動預入支払機	げんきんじどうあずけいれしはらいき		0	0	automatic teller machine; ATM
+角括弧;角がっこ;角ガッコ	かくがっこ=角括弧,角がっこ;かくガッコ=角ガッコ		0	0	square brackets
+卒業制作	そつぎょうせいさく		0	0	art project which is done in place of a graduation thesis at a college of arts
+卒制	そつせい;そっせい		0	0	art project which is done in place of a graduation thesis at a college of arts
+言語資料	げんごしりょう		0	0	corpus; linguistic data; text corpus
+原単位	げんたんい		0	0	output level (e.g. in manufacturing); consumption rate (e.g. fuel, power); intensity
+埒もない;埒も無い;埓もない;埓も無い	らちもない;らっちもない	i	0	0	incoherent; vague; silly; foolish
+現代文	げんだいぶん		0	0	modern Japanese; current written style
+玄鳥	げんちょう		0	0	swallow
+限外濾過	げんがいろか		0	0	ultrafiltration
+ゲン担ぎ;験担ぎ;げん担ぎ	ゲンかつぎ=ゲン担ぎ;げんかつぎ=験担ぎ,げん担ぎ		0	0	superstition; acting superstitiously (for good luck)
+酒焼け;酒やけ	さけやけ;さかやけ		0	0	facial flushing; drink-reddened face|having a hoarse voice after drinking; raspiness caused by over-drinking
+青金石	せいきんせき		0	0	Lazurite
+原子層エピタキシー	げんしそうエピタキシー		0	0	atomic layer epitaxy; ALE; atomic layer deposition; ALD
+荒神	あらがみ		0	0	powerful deity (sometimes impetuous); miraculous spirit
+青羽挵;青翅挵	あおばせせり;アオバセセリ		0	1	blue-winged skipper butterfly
+泫然	げんぜん		0	0	spilling tears in large drops; crying out in anguish; crying out in sorrow
+	ゲンロクダイ		0	0	brown-banded butterflyfish (Chaetodon modestus); modest butterflyfish
+酒旗	さかばた		0	0	flag raised as a sign for an izakaya
+角髪	みずら;つのがみ		0	0	hairstyle with buns on each side of the head
+角を矯めて牛を殺す	つのをためてうしをころす	5	0	0	to throw the baby out with the bath water; to strain at a gnat and swallow a camel; to obsess over insignificant details and miss the larger point; to straighten the horns and kill the cow
+黒尖鮫	くろとがりざめ;クロトガリザメ		0	1	silky shark (Carcharhinus falciformis, species of circumtropical requiem shark)
+黒縁目白鮫	くろへりめじろざめ;クロヘリメジロザメ		0	1	copper shark (Carcharhinus brachyurus, only member of Carcharhinus found mostly at temperate latitudes); bronze whaler; narrowtooth shark
+現地語	げんちご		0	0	indigenous language; local language; vernacular; native tongue
+黒細大蜥蜴	くろほそおおとかげ;クロホソオオトカゲ		0	1	black tree monitor (Varanus beccarii, species of monitor lizard from the Aru Islands of eastern Indonesia); Beccari's monitor
+月暈;月がさ	つきがさ;げつうん=月暈		0	0	lunar halo
+元気印	げんきじるし		0	0	mark of liveliness; sign of activity
+現生	げんしょう		0	0	present world
+現生	げんせい		0	0	living in the present
+下水道管渠	げすいどうかんきょ		0	0	sewage pipe
+棒球	ぼうだま		0	0	powerless straight ball
+黒星饅頭鯛	くろほしまんじゅうだい;クロホシマンジュウダイ		0	1	spotted scat (Scatophagus argus, species of Indo-Pacific scat which occurs in green and red morphs); green scat; red scat
+黒絽	くろろ		0	0	black "ro" silk gauze
+ゲル状	ゲルじょう		0	0	gel|gelatinous; gelled
+青苔	せいたい;あおごけ		0	0	green moss
+青銅時代	せいどうじだい		0	0	Bronze Age
+	ゲームパッド		0	0	gamepad
+減光	げんこう		0	0	light reduction; dimming of a light
+減光フィルター	げんこうフィルター		0	0	neutral-density filter
+粗研ぎ;荒研ぎ	あらとぎ		0	0	sharpening with a rough grindstone; rough sharpening
+角茄子	つのなす;ツノナス		0	1	nipplefruit; apple of Sodom (Solanum mammosum); titty fruit; cow's udder
+角座標	かくざひょう		0	0	angular coordinate(s)
+酒さ;酒皶;酒皻	しゅさ		0	0	rosacea
+軒丸瓦	のきまるがわら		0	0	eave-end roof tile (comprising a convex semi-cylindrical tile and a decorative pendant)
+軒平瓦	のきひらがわら		0	0	eave-end roof tile (comprising a broadly concave tile and near-rectangular decorative cap)
+青鬼	あおおに		0	0	(horned) blue demon; blue ogre
+青洟;青ばな;青鼻	あおばな		0	0	greenish nasal mucus; green snot
+青っぱな;青っ洟	あおっぱな		0	0	greenish nasal mucus; green snot
+限量子	げんりょうし		0	0	quantifier
+撃壌	げきじょう		0	0	to stamp on the ground rhythmically while singing|ancient Chinese game of wooden clog throwing
+寒雷	かんらい		0	0	winter thunder; thunderstorm accompanying a cold front
+荒働き	あらばたらき		0	0	hard work; rough physical labour
+寒雨	かんう		0	0	cold winter rain
+寒雲	かんうん		0	0	clouds in midwinter; cold winter clouds
+寒煙;寒烟	かんえん		0	0	cold smoke
+寒鰤	かんぶり		0	0	yellowtail caught during the cold season; cold yellowtail
+寒鯉	かんごい		0	0	koi carp caught during the cold season
+寒蝉	かんぜみ;かんせん;かんぜん		0	0	cicadas which sing in late autumn
+現役世代	げんえきせだい		0	0	working generation; people still working
+駒を動かす	こまをうごかす	5	0	0	to make a move; to move a piece (e.g. in shogi)
+駒を進める	こまをすすめる	1	0	0	to advance to the next stage (e.g. in a tournament)
+酒肉	しゅうにく		0	0	alcohol and meat; food and drink
+	ゲームカセット		0	0	game-cassette; game cartridge
+寒鴉	かんあ		0	0	winter crow
+寒烏	かんがらす		0	0	crow in winter
+角を生やす	つのをはやす	5	0	0	to get jealous; to grow horns
+角を出す	つのをだす	5	0	0	to get jealous; to grow horns
+現実界	げんじつかい		0	0	the real world; reality; the actual world
+月氏;月支	げっし		0	0	Yuezhi; Rouzhi; an ancient Central Asian people
+青きな粉;青黄な粉;青黄粉	あおきなこ;あおぎなこ=青黄な粉,青黄粉		0	0	soy flour made from parched green soybeans
+荒漠	こうばく		0	0	desolate (e.g. plains); ruined
+酒虫	さかむし;さけむし;しゅちゅう		0	0	mythical spirit residing in a person's body that generates a desire to drink (also said to turn water into alcohol)
+外教	がいきょう;げきょう		0	0	foreign religion (esp. Christianity)|religion other than Buddhism
+酒壺;酒壷	さかつぼ;しゅこ		0	0	sake jar; jar containing alcohol
+角状	かくじょう		0	0	horned; horn-shaped; hornlike; corneous
+角苔	つのごけ;ツノゴケ		0	1	hornwort
+激写	げきしゃ		0	0	(taking a) spectacular photograph; photo taken at just the right moment
+激厚	げきあつ		0	0	very thick; seriously thick
+現金掛け値なし;現金掛値なし	げんきんかけねなし		0	0	cash only, prices as advertised
+芸娼妓	げいしょうぎ		0	0	geisha and prostitutes
+芸娼妓解放令	げいしょうぎかいほうれい		0	0	ordinance liberating all geisha and prostitutes (1872)
+酒楼	しゅろう		0	0	restaurant
+Ｒ;ｒ	アール		0	0	R; r|radius|curve|nth year in the Reiwa era (May 1, 2019-)|refrigerator
+言語化	げんごか		0	0	verbalizing; putting into words
+軒天	のきてん		0	0	eave
+荒くれ男	あらくれおとこ		0	0	rowdy fellow; tough; bully; ruffian
+原腸	げんちょう		0	0	archenteron
+駒寄せ	こまよせ		0	0	small fence to keep out people and horses
+毒化	どっか		0	0	toxification; turning toxic; turning poisonous
+原価主義	げんかしゅぎ		0	0	cost basis; cost principle
+毒芹	どくぜり;ドクゼリ		0	1	Mackenzie's water hemlock (Cicuta virosa)
+黒人英語	こくじんえいご		0	0	African American Vernacular English; AAVE; Black English; ebonics
+黒蝶貝	くろちょうがい;クロチョウガイ		0	1	black-lip pearl oyster (Pinctada margaritifera)
+習合神道	しゅうごうしんとう		0	0	syncretized Shinto; amalgamated Shinto
+酒盗	しゅとう		0	0	dish of pickled skipjack tuna entrails sometimes mixed with sake, honey, mirin and onions (specialty of Kochi Prefecture)
+現号	げんごう		0	0	current model
+黒水晶	くろすいしょう		0	0	black quartz
+毒荏	どくえ;ドクエ		0	1	Japanese tungoil tree (Vernicia cordata)
+毒を以て毒を制す	どくをもってどくをせいす		0	0	fight fire with fire; set a thief to catch a thief; fight one evil with another
+現代思想	げんだいしそう		0	0	contemporary philosophy; modern thought
+下乳	したちち;げにゅう		0	0	lower breast; underboob
+言語行為	げんごこうい		0	0	speech act
+現物市場	げんぶつしじょう		0	0	spot market
+駒草	こまくさ;コマクサ		0	1	dicentra (Dicentra peregrina)
+青麻;青苧	あおそ		0	0	ramie fibre (fiber)
+黒檜;黒桧;𣜌	くろべ;くろび=黒檜,黒桧;クロベ;クロビ		0	1	Japanese arborvitae (Thuja standishii)
+下駄スケート	げたスケート		0	0	geta with skating blades; skates made from geta
+黒縁目白	くろへりめじろ;クロヘリメジロ		0	1	copper shark (Carcharhinus brachyurus, only member of Carcharhinus found mostly at temperate latitudes); bronze whaler; narrowtooth shark
+酒浸し	さけびたし;さかびたし		0	0	liquor-soaked|continuous drinking; daily drinking; binge drinking
+青紫	あおむらさき		0	0	bluish purple
+原子炉格納容器	げんしろかくのうようき		0	0	containment vessel; reactor container (nuclear reactor)
+原発事故	げんぱつじこ		0	0	nuclear power plant accident; nuclear accident
+原子核工学	げんしかくこうがく		0	0	nucleonics; nuclear engineering
+原発性肺高血圧症	げんぱつせいはいこうけつあつしょう		0	0	primary pulmonary hypertension
+原発巣	げんぱつそう		0	0	primary lesion
+原子力工学	げんしりょくこうがく		0	0	nuclear engineering
+原子炉衛星	げんしろえいせい		0	0	nuclear-powered satellite
+原子力損害賠償法	げんしりょくそんがいばいしょうほう		0	0	Atomic Energy Damage Compensation Law (1961)
+原子力財産保険	げんしりょくざいさんほけん		0	0	nuclear energy property insurance
+月面基地	げつめんきち		0	0	lunar base; moon base
+現預金	げんよきん		0	0	cash equivalent
+	ゲマトリア		0	0	gematria
+胴丸;筒丸	どうまる		0	0	light torso armour opening at the right, originally used for infantry combat; dō-maru
+減弱	げんじゃく		0	0	reduction; weakening; attenuation; diminution
+原子力施設	げんしりょくしせつ		0	0	nuclear power facility; NPF; nuclear facility; nuclear installation
+原乳	げんにゅう		0	0	raw milk; fresh milk
+寒九	かんく		0	0	ninth day of the cold season (approx January 13th)
+寒蜆	かんしじみ		0	0	Shijimi clam caught during winter
+玄猪	げんちょ		0	0	day of the boar in the tenth month|mochi eaten on the day of the boar (esp. at the time of the boar)
+原発震災	げんぱつしんさい		0	0	combined earthquake and nuclear power plant disaster
+黒質	こくしつ		0	0	substantia nigra
+黒皮症	こくひしょう		0	0	melanosis
+黒熱病	こくねつびょう		0	0	kala-azar; black fever; visceral leishmaniasis
+黒泥土	こくでいど		0	0	muck soil
+黒化	こっか		0	0	blackening
+黒化液	こっかえき		0	0	blackening solution
+黒体輻射	こくたいふくしゃ		0	0	black-body radiation
+黒む	くろむ	5	0	0	to blacken
+玄草	げんそう;ゲンソウ		0	1	Thunberg's geranium (Geranium thunbergii)
+青星	あおぼし		0	0	Sirius (star in the constellation Canis Major); Alpha Canis Majoris; the Dog Star
+源氏星	げんじぼし		0	0	Rigel (star in the constellation Orion); Beta Orionis; Beta Ori; Genji star
+黒液	こくえき		0	0	black liquor
+黒字転換	くろじてんかん		0	0	returning to profit; turnaround
+青緑色	せいりょくしょく		0	0	bluish-green; turquoise; aqua
+青化法	せいかほう		0	0	cyanide process
+青黛	せいたい		0	0	blue eyebrow pencil; blue eyebrows|deep blue; dark blue
+青髯	あおひげ		0	0	use of blue eyebrow pencil to indicate a character has shaved his cheeks (in kabuki)
+青っぽい	あおっぽい	i	0	0	bluish; greenish|immature; inexperienced; green; naive
+現金不足	げんきんふそく		0	0	cash shortage; illiquidity
+隅柱;角柱	すみばしら		0	0	corner post; corner pillar|downstage right pillar (on a noh stage)
+限性遺伝	げんせいいでん		0	0	sex-limited inheritance
+限局	げんきょく		0	0	restriction; localization
+限定出版	げんていしゅっぱん		0	0	limited publication
+限外顕微鏡	げんがいけんびきょう		0	0	ultramicroscope
+酒石酸塩	しゅせきさんえん		0	0	tartrate
+現存在	げんそんざい		0	0	Dasein; philosophical concept introduced by Heidegger
+青血引	あおちびき;アオチビキ		0	1	blue-gray snapper (Aprion virescens); green jobfish
+青武鯛	あおぶたい;アオブダイ		0	1	Scarus ovifrons (species of parrotfish)
+青魚	あおうお;アオウオ		0	1	black carp (Mylopharyngodon piceus)
+源五郎鮒	げんごろうぶな;ゲンゴロウブナ		0	1	Japanese crucian carp (Carassius cuvieri); white crucian carp
+鱒の介;鱒之介	ますのすけ;マスノスケ		0	1	chinook salmon (Oncorhynchus tshawytscha); king salmon; tyee salmon; Columbia River salmon
+言論界	げんろんかい		0	0	the press; journalism; fourth estate
+現代文学	げんだいぶんがく		0	0	contemporary literature; modern literature
+酒米	しゅまい;さかまい;さかごめ;さけごめ		0	0	brewer's rice
+原料費	げんりょうひ		0	0	cost of raw materials; raw material cost
+芸術家村	げいじゅつかむら		0	0	artists' colony; colony of artists
+言述	げんじゅつ		0	0	discourse; expression of thoughts, ideas, etc.
+芸術性	げいじゅつせい		0	0	artistry; artistic quality; artistic character
+黒龍;黒竜	こくりゅう		0	0	black dragon
+黒み;黒味	くろみ		0	0	black tinge; black colour; black color
+黒身	くろみ		0	0	meat of a fish (e.g. tuna) that is dark red with blood, usu. coming from the parts close to the spine
+荒ぶる	あらぶる		0	0	savage; wild; unruly; fierce
+諺語	げんご		0	0	colloquialism; slang|proverb
+黒色炭素	こくしょくたんそ		0	0	black carbon
+激走	げきそう		0	0	flat-out run; driving at full speed
+原画展	げんがてん		0	0	exhibition of original images
+晒裏;さらし裏;晒し裏	さらしうら		0	0	bleached lining (esp. tabi); bleached interior
+原発危機	げんぱつきき		0	0	nuclear crisis; nuclear power-plant crisis
+現代語訳	げんだいごやく		0	0	modern translation; translation into modern language (of a classical text, e.g. The Tale of Genji)
+ゲノム創薬	ゲノムそうやく		0	0	genomic drug discovery
+ゲノム倍加	ゲノムばいか		0	0	genome doubling
+	ゲノムインプリンティング;ゲノム・インプリンティング		0	0	genomic imprinting
+言語行動	げんごこうどう		0	0	verbal behaviour; language behaviour
+言語活動	げんごかつどう		0	0	linguistic activity|language (as defined by Saussure; langue and parole)
+言語年代学	げんごねんだいがく		0	0	glottochronology
+言語遊戯	げんごゆうぎ		0	0	word game
+角閃岩	かくせんがん		0	0	amphibolite
+角膜切開	かくまくせっかい		0	0	keratotomy; corneal incision
+角礫岩	かくれきがん		0	0	breccia
+幻歯痛	げんしつう		0	0	phantom tooth pain
+原型炉	げんけいろ		0	0	prototype reactor
+現役選手	げんえきせんしゅ		0	0	active player; player on the active list
+黒足カコミスル	くろあしカコミスル;クロアシカコミスル		0	1	Central American cacomistle (Bassariscus sumichrasti)
+減車	げんしゃ		0	0	reduction in the number of vehicles, carriages, etc.; reduction in vehicle runs (bus, taxi, etc.)
+減価償却費	げんかしょうきゃくひ		0	0	depreciation cost; depreciation expense
+月餅	げっぺい		0	0	mooncake; disc-shaped confection of wheat-flour dough filled with bean paste, usu. eaten during Autumn in China
+験	げん;けん		0	0	effect; efficacy|omen
+黒南風	くろはえ		0	0	southerly wind blowing at the start of the rainy season
+衒い	てらい		0	0	affectation; pretension
+黒人参	くろにんじん;クロニンジン		0	1	wild carrot (Daucus carota); Queen Anne's lace
+現代美術	げんだいびじゅつ		0	0	contemporary art
+黒熊	こぐま		0	0	black yak's tail
+黒梅擬;黒梅擬き;鼠李	くろうめもどき;クロウメモドキ		0	1	Japanese buckthorn (Rhamnus japonica var. decipiens)
+ゲスト出演	ゲストしゅつえん		0	0	making a guest appearance; guest starring
+減税政策	げんぜいせいさく		0	0	tax cut policy; tax reduction policy; tax-abatement policy
+下水処理施設	げすいしょりしせつ		0	0	sewage treatment facility; sewage treatment works
+元気回復	げんきかいふく		0	0	recovering one's spirits; rejuvenation; refection
+激	げき		0	0	extremely; terrifically; super
+下編;下篇	げへん		0	0	second volume (of two); third volume (of three)
+青春小説	せいしゅんしょうせつ		0	0	youth novel
+現代生活	げんだいせいかつ		0	0	contemporary life; present-day life
+駒繋ぎ;駒繋	こまつなぎ;コマツナギ		0	1	Indigofera pseudotinctoria (species of legume)
+蟒草	うわばみそう;ウワバミソウ		0	1	Elatostema umbellatum var. majus (variety of plant related to the nettles)
+	ゲムズボック		0	0	gemsbok (Oryx gazella)
+荒々しさ;荒荒しさ	あらあらしさ		0	0	roughness; rudeness; wildness; harshness
+退紅;荒染;桃花染	あらぞめ		0	0	light crimson (dye)
+棒砂糖	ぼうざとう		0	0	sugarloaf
+あらげ木耳;荒毛木耳;粗毛木耳	あらげきくらげ;アラゲキクラゲ		0	1	cloud ear fungus (Auricularia polytricha); wood ear fungus; black fungus
+黒豆の木;黒豆木	くろまめのき;クロマメノキ		0	1	bog bilberry (Vaccinium uliginosum); northern bilberry
+寒熱	かんねつ		0	0	cold and heat|chills and fever
+寒熱往来	かんねつおうらい		0	0	alternating chills and fever
+下医	かい;げい		0	0	bad physician; bad doctor
+青切り	あおきり		0	0	fruit harvested before it's ripened
+限定形容詞	げんていけいようし		0	0	attributive adjective
+酒に弱い	さけによわい	i	0	0	weak-headed; can't drink much; can't hold one's liquor; can't take one's drink
+原反	げんたん		0	0	original fabric; whole cloth
+玄米粉	げんまいこ		0	0	unpolished rice powder; brown rice flour
+黒牛	こくぎゅう;くろうし		0	0	black cattle
+黒豚	くろぶた		0	0	Berkshire pig
+黒麹菌	くろこうじきん		0	0	Aspergillus niger; Aspergillus awamorii; black koji mold
+黒穂菌	くろぼきん;クロボキン		0	1	smut fungus (Microbotryum violaceum)
+ゲルトナー菌	ゲルトナーきん		0	0	Gartner's bacillus; form of salmonella that causes gastroenteritis in humans
+原因菌	げんいんきん		0	0	causative microorganism; pathogenic bacteria; pathogen
+青花紙	あおばながみ		0	0	spiderwort-dyed paper (used for making a rough sketch when dyeing)
+角食	かくしょく		0	0	square bread; Pullman loaf; sandwich loaf|bread
+恒星船	こうせいせん		0	0	starship; interstellar spacecraft
+恒星間宇宙船	こうせいかんうちゅうせん		0	0	starship; interstellar spacecraft
+	ゲームプランナー;ゲーム・プランナー		0	0	game designer
+黒歴史	くろれきし		0	0	dark history; dark past; something one wants to forget or pretend never happened
+月虹	げっこう		0	0	moonbow; lunar rainbow; whitish rainbow cast by moonlight; lunar bow
+幻日環	げんじつかん		0	0	parhelic circle
+黒足猫	くろあしねこ;クロアシネコ		0	1	black-footed cat (Felis nigripes)
+原獣亜綱	げんじゅうあこう		0	0	Prototheria
+黒狐猿	くろきつねざる;クロキツネザル		0	1	black lemur (Eulemur macaco)
+角回	かくかい		0	0	angular gyrus; angular convolution
+毒性学	どくせいがく		0	0	toxicology
+劇画調	げきがちょう		0	0	exaggerated; dramatized
+原生生物界	げんせいせいぶつかい		0	0	Protista; protist kingdom
+下駄と焼き味噌	げたとやきみそ		0	0	things that look similar but are completely different; geta and grilled miso
+黒粕	くろかす		0	0	sake lees with black or brown specks (from oxidation enzymes produced by the yeast)
+荒粕	あらかす		0	0	fish fertilizer; fertilizer made from fish scraps
+黒海亀	くろうみがめ;クロウミガメ		0	1	East Pacific green turtle (Chelonia mydas agassizii); black sea turtle
+	ゲーミフィケーション		0	0	gamification
+言論弾圧	げんろんだんあつ		0	0	suppression of speech; suppression of dissent; censorship
+緒	しょ;ちょ		0	0	beginning; inception
+言論統制	げんろんとうせい		0	0	regulation of freedom of speech
+黒革;黒皮	くろかわ		0	0	black-dyed leather|leather dyed in deep indigo|edible mushroom in the Thelephoraceae family
+黒皮	くろかわ;クロカワ		0	1	Indo-Pacific blue marlin (Makaira mazara)
+原発性側索硬化症	げんぱつせいそくさくこうかしょう		0	0	primary lateral sclerosis; PLS
+角髪土竜	みずらもぐら;ミズラモグラ		0	1	Japanese mountain mole (Euroscaptor mizura)
+黒シャツ隊	くろシャツたい		0	0	blackshirts (Italian fascist group); squadristi; camicie nere
+黒シャツ党	くろシャツとう		0	0	blackshirts (Italian fascist group); squadristi; camicie nere
+黒シャツ	くろシャツ		0	0	black shirt|blackshirts
+言語音	げんごおん		0	0	speech sound
+厳罰化	げんばつか		0	0	toughening the law; making the law stricter
+現代風	げんだいふう		0	0	modern style; modernness
+寒酸	かんさん		0	0	suffering in poverty; abject poverty
+青酢	あおず		0	0	liquid seasoning made from leaf vegetables mixed with sake, mirin, sugar, etc.
+現業職	げんぎょうしょく		0	0	blue-collar work
+荒石	あらいし		0	0	unprocessed stone; rubble
+青石	あおいし		0	0	bluish stone; greenish stone|blue-tinged tuff
+現業庁	げんぎょうちょう		0	0	government agency providing public services; government agency involved in public enterprise
+現業官庁	げんぎょうかんちょう		0	0	government agency providing public services; government agency involved in public enterprise
+原始仏教	げんしぶっきょう		0	0	pre-sectarian Buddhism; the earliest Buddhism; original Buddhism
+黒契丹	カラキタイ		0	1	Kara Khitai (Central Asian Khitan empire, 1132-1211 CE)
+	ゲームデザイン;ゲーム・デザイン		0	0	game design
+黒便	こくべん		0	0	black stools
+外官	げかん		0	0	public official stationed outside the capital (under the ritsuryo system)
+黒板消し	こくばんけし		0	0	blackboard eraser
+酒造米	しゅぞうまい		0	0	rice for sake brewing; brewers' rice
+酒息	さかいき;さけいき		0	0	reek of liquor in one's breath
+青海牛	あおうみうし;アオウミウシ		0	1	Hypselodoris festiva (species of sea slug)
+原発相	げんぱつしょう		0	0	Minister for the Restoration from and Prevention of Nuclear Accidents
+現国	げんこく		0	0	modern Japanese (esp. as a school subject)
+現代国語	げんだいこくご		0	0	modern Japanese (esp. as a school subject)
+角叫鳥	つのさけびどり;ツノサケビドリ		0	1	horned screamer (Anhima cornuta)
+角質化	かくしつか		0	0	keratinization
+角化	かくか		0	0	keratinization; cornification
+棒茶	ぼうちゃ		0	0	twig tea; stem tea; kukicha
+ゲス野郎;下衆野郎;下種野郎	ゲスやろう=ゲス野郎;げすやろう=下衆野郎,下種野郎		0	0	sleazebag; asshole; shithead; lowlife
+棒振り	ぼうふり		0	0	waving a stick|conductor (orchestra, etc.)
+解脱者	げだつしゃ		0	0	person who has reached nirvana, enlightenment, etc.
+青褐	あおかち		0	0	dark indigo tinged with brighter blue
+青白橡	あおしらつるばみ		0	0	bright yellow-green tinged with grey
+青短;青タン;青たん;青丹;青冊	あおたん=青短,青たん,青丹,青冊;あおタン=青タン		0	0	5-point card with a blue tanzaku; blue ribbon card|scoring combination consisting of the three 5-point cards with blue tanzaku
+青丹	あおに		0	0	greenish-black earth|green verditer|dark green tinged with yellow
+青鈍	あおにび		0	0	grey tinged with green; grey tinged with blue
+毒女	どくじょ;どくおんな		0	0	single woman; spinster
+青色光	あおいろこう		0	0	blue light (e.g. of LED); blue glow; cadmium blue
+原風景	げんふうけい		0	0	indelible scene of one's childhood; earliest remembered scene
+酒肆	しゅし		0	0	liquor shop; bar; barroom
+角家	かどや		0	0	house located on a street corner; corner house
+黒鳶色	くろとびいろ		0	0	reddish brown tinged with black
+黒電話	くろでんわ		0	0	black rotary-dial telephone
+ゲリラ豪雨	ゲリラごうう		0	0	unexpectedly strong rain (for the region, etc.); sudden rain
+ゲリラ雪	ゲリラゆき		0	0	unexpectedly strong snowstorm (for the region, etc.); sudden snowstorm
+現法	げんぽう;げんほう		0	0	local subsidiary
+毒牙にかかる	どくがにかかる	5	0	0	to fall victim (to); to get into the clutches (of)
+激太り	げきぶとり		0	0	extreme weight gain; sudden weight gain; rapid weight gain; ballooning up
+黒ゴキブリ;黒ごきぶり;黒蜚蠊	くろごきぶり=黒ごきぶり,黒蜚蠊;くろゴキブリ=黒ゴキブリ;クロゴキブリ		0	1	smoky brown cockroach (Periplaneta fuliginosa); smokybrown cockroach
+原子力村;原子力ムラ	げんしりょくむら=原子力村;げんしりょくムラ=原子力ムラ		0	0	nuclear power village; tight-knit community of legislators, regulators and manufacturers involved in the promotion of nuclear power
+酒石酸水素カリウム	しゅせきさんすいそカリウム		0	0	potassium bitartrate; potassium hydrogen tartrate; cream of tartar
+ゲーム業界	ゲームぎょうかい		0	0	game industry
+角封筒	かくふうとう;かくぶうとう		0	0	western-style envelope
+現政権	げんせいけん		0	0	current administration; present government
+角が取れる	かどがとれる	1	0	0	to mellow; to become softened by maturity
+酒瓶	さかびん;しゅびん;しゅへい;さけびん		0	0	sake bottle
+寒天蛸	かんてんだこ;カンテンダコ		0	1	seven-arm octopus (Haliphron atlanticus)
+鯨偶蹄目	くじらぐうていもく;げいぐうていもく		0	0	Cetartiodactyla; order comprising the even-toed ungulates and whales
+	ゲットアウト;ゲット・アウト		0	0	departure; getting out; going away; getting away
+角栓	かくせん		0	0	blackhead
+言語生活	げんごせいかつ		0	0	linguistic aspects of life; linguistic behaviour
+	ゲスい	i	0	0	sleazy; vulgar; low-life; shabby
+青嶺	あおね;あおねろ		0	0	lush mountain; green mountain
+現地採用	げんちさいよう		0	0	hiring locally; locally-hire; local employee; employment of local staff
+角柱形	かくちゅうけい		0	0	prismatic shape
+原価割れ	げんかわれ		0	0	below cost (e.g. sales)
+ゲーム開発	ゲームかいはつ		0	0	game development
+棒付き;棒つき	ぼうつき		0	0	on a stick
+言行不一致	げんこうふいっち		0	0	inconsistency between one's words and actions; insincerity; saying one thing and doing another
+黒禿鷲	くろはげわし;クロハゲワシ		0	1	cinereous vulture (Aegypius monachus); monk vulture; Eurasian black vulture; European black vulture
+弦管打	げんかんだ		0	0	wind, string and percussion instruments
+ゲーム化	ゲームか		0	0	turning a movie, comic, etc. into a (computer) game|gamification
+原画マン	げんがマン		0	0	key animator; lead animator
+原画家	げんがか		0	0	key animator; lead animator
+荒唐	こうとう		0	0	absurd; nonsensical; ridiculous; idiotic
+激白	げきはく		0	0	candidly revealing (secrets); revelation; disclosure; confession
+卒業証明書	そつぎょうしょうめいしょ		0	0	graduation certificate; diploma; testamur
+黒レベル	くろレベル		0	0	black level (image)
+ゲーム木	ゲームき		0	0	game tree
+言語接触	げんごせっしょく		0	0	language contact
+現行品	げんこうひん		0	0	current product (currently available or on the market); existing product
+棒飴	ぼうあめ		0	0	candy stick; stick candy; candy on a stick (e.g. lollipop); cylindrical candy
+元気百倍	げんきひゃくばい		0	0	extremely healthy; lively; in good spirits
+黒岩蜥蜴擬	くろいわとかげもどき;クロイワトカゲモドキ		0	1	Kuroiwa's ground gecko (Goniurosaurus kuroiwae); Ryukyu eyelid gecko
+下足場	げそくば		0	0	area for storing (outdoor) footwear
+外科用マスク	げかようマスク		0	0	surgical mask
+黒玉	くろだま;くろたま		0	0	black ball|black, round sigil|pupil|black candy
+黒玉	こくぎょく		0	0	jet (gemstone)
+毒入り	どくいり		0	0	poisoned
+毒を吐く	どくをはく	5	0	0	to spew venom; to speak ill (of people)
+減胎手術	げんたいしゅじゅつ		0	0	selective reduction operation; multifetal pregnancy reduction
+減胎	げんたい		0	0	selective reduction; multifetal pregnancy reduction
+	げほげほ;ゲホゲホ		0	0	(wet) cough; (sound of) coughing
+卒乳	そつにゅう		0	0	weaning
+習慣的	しゅうかんてき		0	0	habitual; customary
+習慣性流産	しゅうかんせいりゅうざん		0	0	habitual abortion; recurrent miscarriage; recurrent fetal loss; recurrent pregnancy loss
+習慣性	しゅうかんせい		0	0	habit-forming|habitual
+卒煙	そつえん		0	0	quitting smoking
+卒業旅行	そつぎょうりょこう		0	0	graduation trip
+卒後	そつご		0	0	after graduation
+黒山椒魚	くろさんしょううお;クロサンショウウオ		0	1	Japanese black salamander (Hynobius nigrescens)
+青みがかった;青味がかった	あおみがかった		0	0	bluish; tinged with blue
+黒みがかった;黒味がかった	くろみがかった		0	0	blackish; dark
+荒げる	あらげる	1	0	0	to roughen (e.g. one's attitude); to raise (one's voice)
+現地紙	げんちし		0	0	local newspaper
+	ゲームハード;ゲーム・ハード		0	0	video game hardware; video game console
+	ゲハ		0	0	video game hardware; video game console
+寒水	かんすい		0	0	cold water|water in midwinter
+黒鰱	こくれん;コクレン		0	1	bighead carp (Aristichthys nobilis)
+青紅葉	あおもみじ		0	0	maple tree not yet turned red|kasane color combination (green at front and russet behind)
+寒蛩	かんきょう		0	0	chirping of crickets in late autumn
+寒郷	かんきょう		0	0	poor isolated village|one's hometown
+寒苦	かんく		0	0	suffering caused by the cold
+寒苦鳥	かんくちょう;かんくどり;かんくとり		0	0	cold-suffering bird; kankuchō; imaginary bird said to live in the Himalayas who forgets the cold of night as soon as morning comes|(lazy) person who is poor at practicing asceticism; person unlikely to reach satori
+寒暁	かんぎょう;かんきょう		0	0	cold winter dawn
+寒雀	かんすずめ		0	0	winter sparrow (said to be tasty and having healing properties); sparrow in winter
+	ゲームスタート;ゲーム・スタート		0	0	beginning of a game
+青蜜柑	あおみかん		0	0	green mandarin; mandarin variety that can be eaten while the skin is green
+青饅;青ぬた	あおぬた		0	0	salad of fish and vegetables, dressed with crushed mustard leaves and greens seasoned with sake lees, miso and vinegar
+黒い目	くろいめ		0	0	observant eye
+棒登り;棒のぼり	ぼうのぼり		0	0	pole climbing (gymnastics)
+軒を並べる	のきをならべる	1	0	0	to stand side by side; to stand in a row
+軒を連ねる	のきをつらねる	1	0	0	to stand side by side; to stand in a row
+角巻;角巻き	かくまき		0	0	large square winter shawl
+元素鉱物	げんそこうぶつ		0	0	native element mineral; native element
+角銀鉱	かくがんこう		0	0	horn silver; chlorargyrite; cerargyrite
+黒銅鉱	こくどうこう		0	0	tenorite
+激混み	げきこみ		0	0	crowded
+寒桜	かんざくら;カンザクラ		0	1	Prunus kanzakura (species of winter-blooming cherry tree)|Chinese primrose (Primula sinensis)
+原初的	げんしょてき		0	0	early; primitive; primordial
+寒緋桜	かんひざくら;カンヒザクラ		0	1	Taiwan cherry (Prunus campanulata); winter cherry tree
+	ゲートウェイドラッグ;ゲートウェードラッグ;ゲートウェイ・ドラッグ;ゲートウェー・ドラッグ		0	0	gateway drug
+黒実鶯神楽	くろみのうぐいすかぐら;クロミノウグイスカズラ		0	1	blue honeysuckle (Lonicera caerulea var. emphyllocalyx)
+青木まりこ現象;青木まり子現象	あおきまりこげんしょう		0	0	Mariko Aoki phenomenon; phenomenon of feeling an urge to defecate when stepping inside a bookstore
+現行犯人	げんこうはんにん		0	0	flagrant offender
+とぐろを解く;塒を解く;蜷局を解く	とぐろをほどく	5	0	0	to uncoil itself
+毒鱓	どくうつぼ;ドクウツボ		0	1	giant moray (Gymnothorax javanicus)
+元気が出る;元気がでる	げんきがでる	1	0	0	to feel uplifted; to be cheered up; to hearten; to be inspired
+角縁の眼鏡	かくぶちのめがね		0	0	horn-rimmed glasses; bop glasses
+角縁眼鏡	つのぶちめがね		0	0	horn-rimmed glasses; horn-rimmed spectacles
+青年トルコ党	せいねんトルコとう		0	0	the Young Turks
+毒気を抜かれる	どっきをぬかれる;どくけをぬかれる;どっけをぬかれる	1	0	0	to be taken aback; to be dumbfounded
+黒鉄黐	くろがねもち;クロガネモチ		0	1	kurogane holly (Ilex rotunda)
+ゲルマン語	ゲルマンご		0	0	Germanic language
+原資産	げんしさん		0	0	underlying asset; underlying security; underlier
+荒れ止め;荒れどめ	あれどめ		0	0	protecting the skin from becoming rough|lotion for rough skin; salve
+荒れ寺	あれでら		0	0	dilapidated temple; temple ruins; abandoned temple
+元気づけ;元気付け	げんきづけ		0	0	pep-up; reassurance; pick-me-up; restorative
+寒梅粉	かんばいこ		0	0	flour made from cooked glutinous rice
+芸舞妓	げいまいこ		0	0	geisha and maiko
+酒食	しゅしょく		0	0	food and (alcoholic) drink
+酒食らい	さけくらい;さけぐらい		0	0	heavy drinker
+黒赤蝙蝠	くろあかこうもり;クロアカコウモリ		0	1	Hodgson's bat (Myotis formosus); Bartel's myotis
+玄海躑躅	げんかいつつじ;ゲンカイツツジ		0	1	Rhododendron mucronulatum var. ciliatum (variety of azalea)
+月面探査車	げつめんたんさしゃ		0	0	lunar rover; Moon rover
+月面車	げつめんしゃ		0	0	lunar rover; Moon buggy
+元素周期表	げんそしゅうきひょう		0	0	periodic table of elements
+現在に至る	げんざいにいたる		0	0	arriving at the present; present-day
+現状渡し	げんじょうわたし		0	0	handing over in its present state; selling as-is, without warranty (esp. second-hand goods)
+恒星間	こうせいかん		0	0	interstellar
+化城	げじょう		0	0	castle magically created by the Buddha
+減災	げんさい		0	0	natural disaster reduction; reduction of the effects of a natural disaster
+粗切り;荒切り	あらぎり		0	0	rough cut
+迎恩	げいおん		0	0	welcoming reception
+角っこ	かどっこ		0	0	corner; edge
+現役生	げんえきせい		0	0	student taking (university) entrance exams while still enrolled in school; student who passed their university entrance exams on the first try
+角質落とし;角質落し	かくしつおとし		0	0	exfoliation; skin cleansing
+芸なし猿;芸無し猿	げいなしざる		0	0	useless person; good-for-nothing
+原糸体	げんしたい		0	0	protonema
+減設	げんせつ		0	0	removal (of equipment, facilities, etc.); scaling back; downgrading
+角速度一定	かくそくどいってい		0	0	constant angular velocity; CAV
+限界ゲージ	げんかいゲージ		0	0	limit gauge; limit gage
+限外ろ過膜	げんがいろかまく		0	0	ultrafiltration membrane
+劇場型勧誘	げきじょうがたかんゆう		0	0	advertising fraudulent investment schemes with glossy brochures, phone calls, etc.
+青色吐息	あおいろといき		0	0	deep distress
+玄武岩質マグマ	げんぶがんしつマグマ		0	0	basaltic magma
+玄武岩質	げんぶがんしつ		0	0	basaltic
+	ゲー		0	0	(video) game
+	ゲー;げー		0	0	yuck|vomit; vomiting
+	ゲノムデータベース;ゲノム・データベース		0	0	genome database
+限界集落	げんかいしゅうらく		0	0	marginal village; depopulated village where most inhabitants are senior citizens
+	ゲタゲタ;げだげだ		0	0	boisterously (laughing)
+荒荷	あらに		0	0	bulk cargo; bulk freight
+現代っ子	げんだいっこ		0	0	child of the times; modern kid; kids of today; with-it youngster
+ツノクサリ蛇;角鎖蛇	ツノクサリへび=ツノクサリ蛇;つのくさりへび=角鎖蛇;ツノクサリヘビ		0	1	cerastes; horned viper; horned adder
+言語野	げんごや		0	0	language area of the cortex; speech centre (center)
+言表	げんぴょう		0	0	verbal expression
+現社	げんしゃ		0	0	modern society
+寒地植物	かんちしょくぶつ		0	0	psychrophyte
+寒地荒原	かんちこうげん		0	0	cold desert; arctic desert; fell-field
+青雁皮	あおがんぴ;アオガンピ		0	1	aoganpi (Wikstroemia retusa); ganpi
+舷	げん		0	0	side of a boat; gunwale
+原生地	げんせいち		0	0	wilderness; virgin land; wild land|habitat; native land
+卒原発	そつげんぱつ		0	0	moving beyond nuclear energy (e.g. to renewable energy)
+減原発	げんげんぱつ		0	0	reducing dependence on nuclear energy
+実に;實に	じつに;げに;まことに		7	0	indeed; really; absolutely; truly
+	ゲーオタ		0	0	video game nerd
+限流	げんりゅう		0	0	current-limiting
+月卿雲客	げっけいうんかく		0	0	court nobles and other courtiers allowed into the Imperial Palace
+減収減益	げんしゅうげんえき		0	0	decrease in income and profit
+	ゲームアプリ;ゲーム・アプリ		0	0	game app
+寒水石	かんすいせき		0	0	whitish marble (from northern Ibaraki); white limestone
+激高	げきだか		0	0	extremely expensive
+現代アート	げんだいアート		0	0	contemporary art
+減輝	げんき		0	0	decalescence
+限局性	げんきょくせい		0	0	localized; circumscribed
+限局性腸炎	げんきょくせいちょうえん		0	0	regional enteritis
+月経前症候群	げっけいぜんしょうこうぐん		0	0	premenstrual syndrome; PMS
+月経前緊張症	げっけいぜんきんちょうしょう		0	0	premenstrual tension; PMT
+月経痛	げっけいつう		0	0	menstrual pain; menstrual cramps; algomenorrhea
+月経閉止期	げっけいへいしき		0	0	menopause
+月経期	げっけいき		0	0	menstrual period
+月経不順	げっけいふじゅん		0	0	menstrual irregularity; irregular menstruation
+月経前不快気分障害	げっけいぜんふかいきぶんしょうがい		0	0	premenstrual dysphoric disorder; PMDD
+月経前不機嫌性障害	げっけいぜんふきげんせいしょうがい		0	0	premenstrual dysphoric disorder; PMDD
+月経カップ	げっけいカップ		0	0	menstrual cup
+黒呪術	こくじゅじゅつ		0	0	black magic
+月宮殿	げっきゅうでん;がっくうでん;がっくでん		0	0	moon palace of the Hindu god Chandra|imperial palace
+月宮	げっきゅう;がっくう;がっく		0	0	moon palace of the Hindu god Chandra
+下衆の後知恵;下種の後知恵;下司の後知恵;げすの後知恵;下種のあと知恵	げすのあとぢえ		0	0	hindsight is 20-20 (even for a fool); an afterwit is everybody's wit
+黒猿	くろざる;クロザル		0	1	Celebes crested macaque (Macaca nigra); crested black macaque; Sulawesi crested macaque; black ape
+玄猿	げんえん		0	0	gibbon
+寒造り	かんづくり		0	0	made in the winter (sake)
+角パイプ	かくパイプ		0	0	square pipe; square tube
+青果店	せいかてん		0	0	greengrocer; fruit and vegetable shop
+ゲルバー橋	ゲルバーきょう		0	0	cantilever bridge; Gerber bridge
+青鸞	せいらん;セイラン		0	1	argus pheasant (Argusianus argus)
+撃攘	げきじょう		0	0	repulse (e.g. enemy); repelling; driving off
+酒枡	さかます		0	0	masu container for drinking or measuring sake
+拒絶査定	きょぜつさてい		0	0	final rejection (e.g. of a patent)
+減磁	げんじ		0	0	demagnetization
+原告団	げんこくだん		0	0	plaintiff group; plaintiffs
+黒札	くろふだ		0	0	kurofuda; type of Japanese playing cards
+角変位	かくへんい		0	0	angular displacement
+青鱚	あおぎす;アオギス		0	1	small-scale whiting (Sillago parvisquamis); blue whiting
+元宵	げんしょう		0	0	night of the 15th day of the first month in the lunar calendar
+元夕	げんせき		0	0	night of the 15th day of the first month in the lunar calendar
+黒太刀魳;黒太刀梭子魚;黒太刀梭魚;黒太刀魣	くろたちかます;クロタチカマス		0	1	snake mackerel (Gempylus serpens)
+黒平鯵	くろひらあじ;クロヒラアジ		0	1	blue trevally (Carangoides ferdau); banded trevally; barred trevally; Ferdau's trevally
+角苦瓜	つのにがうり;ツノニガウリ		0	1	horned melon (Cucumis metuliferus); kiwano; African horned cucumber; jelly melon
+原郷	げんきょう		0	0	urheimat; original homeland of a people or of a language
+元宵節	げんしょうせつ		0	0	lantern festival, held on the night of the 15th day of the first month in the lunar calendar
+減容	げんよう		0	0	volume reduction; reducing volume
+蚰蜒羊歯	げじげじしだ;ゲジゲジシダ		0	1	Japanese beech fern (Thelypteris decursive-pinnata)
+撃針	げきしん		0	0	firing pin
+撃茎	げきけい;げっけい		0	0	firing pin
+青鈴蘭	あおすずらん;アオスズラン		0	1	Epipactis papillosa (species of orchid)
+黒変	こくへん		0	0	blackening; going black; turning black
+減便	げんびん		0	0	reduction in service (flights, buses, etc.)
+晒菜升麻;更科升麻	さらしなしょうま;サラシナショウマ		0	1	bugbane (Cimicifuga simplex)
+青鶏頭	あおげいとう;アオゲイトウ		0	1	red-root amaranth (Amaranthus retroflexus); redroot pigweed; red-rooted pigweed; common amaranth
+荒地野菊	あれちのぎく;アレチノギク		0	1	flax-leaf fleabane (Conyza bonariensis); hairy fleabane; Argentine fleabane
+黒花狼牙	くろばなろうげ;クロバナロウゲ		0	1	purple marshlocks (Comarum palustre); swamp cinquefoil; marsh cinquefoil
+言語新作	げんごしんさく		0	0	neologism (esp. medical)
+黒カンガルー	くろカンガルー;クロカンガルー		0	1	western grey kangaroo (Macropus fuliginosus); black-faced kangaroo; mallee kangaroo; sooty kangaroo
+棒青海苔	ぼうあおのり;ボウアオノリ		0	1	gutweed (Ulva intestinalis); grass kelp
+寒忌竹	かんきちく;カンキチク		0	1	centipede plant (Homalocladium platycladum); tapeworm plant; ribbonbush
+荒茶	あらちゃ		0	0	aracha; unprocessed tea; unrefined tea; crude tea
+黒臼子	くろうすご;クロウスゴ		0	1	Alaska blueberry (Vaccinium ovalifolium); early blueberry; oval-leaf bilberry; oval-leaf blueberry
+青の栂桜	あおのつがざくら;アオノツガザクラ		0	1	Aleutian mountainheath (Phyllodoce aleutica)
+下代	げだい		0	0	wholesale price
+限定販売	げんていはんばい		0	0	limited edition sale; limited sale
+減歩	げんぶ		0	0	reallocating private land to public use (e.g. parks, roads); reduction in the amount of private land following a land reallocation; reducing the area of private land to reallocate it to public uses
+激甚災害	げきじんさいがい		0	0	major disaster (that necessitates economic support to its victims); serious disaster; catastrophe
+ゲーム脳	ゲームのう		0	0	game brain; dementia caused by overuse of electronic games
+黒キャベツ	くろキャベツ;クロキャベツ		0	0	cavolo nero (cultivar of Brassica oleracea acephala); lacinato kale; Tuscan kale; black kale
+解官	げかん;かいかん		0	0	dismissing a government official
+現任者	げんにんしゃ		0	0	present holder of an office
+減三和音	げんさんわおん		0	0	diminished chord; diminished triad
+荒地瓜;荒れ地瓜	あれちうり;アレチウリ		0	1	bur cucumber (Sicyos angulatus); star cucumber
+現代美術館	げんだいびじゅつかん		0	0	contemporary art museum; museum of contemporary art
+	ジオマンシー;ゲオマンシー		0	0	geomancy
+青線地帯	あおせんちたい		0	0	area around a red-light district where illegal prostitution occurred (marked on police maps by a blue line) (1940s-1956)
+青線	あおせん		0	0	blue line|area around a red-light district where illegal prostitution occurred (marked on police maps by a blue line) (1940s-1956)|non-legal public waterway (denoted by a blue line on cadastral maps; sometimes no longer physically existing)
+青線区域	あおせんくいき		0	0	area around a red-light district where illegal prostitution occurred (marked on police maps by a blue line) (1940s-1956)
+原始関数	げんしかんすう		0	0	primitive function
+原水	げんすい		0	0	raw water
+青文字系	あおもじけい		0	0	blue letter style; comparatively mature fashion style named after fashion magazines featuring it (whose cover titles are printed in blue)
+毒親	どくおや		0	0	toxic parent; parent who interferes excessively in their children's lives
+ゲーム性	ゲームせい		0	0	playability; game-like quality
+限定品	げんていひん		0	0	limited stocks; limited lines; limited supplies
+減流抵抗器	げんりゅうていこうき		0	0	current decreasing resistor
+減流	げんりゅう		0	0	current reduction (usu. electrical)
+荒潮;荒塩	あらしお		0	0	violent tide; fierce tidal current
+原始キリスト教	げんしキリストきょう		0	0	early Christianity; 1st and 2nd century Christianity
+現実政治	げんじつせいじ		0	0	realpolitik; pragmatic politics
+現金輸送車	げんきんゆそうしゃ		0	0	armoured car (for transporting valuables); security van
+青嘴鸛	あおはしこう;アオハシコウ		0	0	Abdim's stork (Ciconia abdimii); white-bellied stork
+月経過多	げっけいかた		0	0	menorrhea; hypermenorrhea; epimenorrhagia; profuse menstruation
+激戦州	げきせんしゅう		0	0	swing state
+月月火水木金金	げつげつかすいもくきんきん		0	0	seven-day workweek; working every day of the week; Mon-Mon-Tue-Wed-Thu-Fri-Fri
+劇伴	げきばん		0	0	background music (in a movie, television drama, etc.)
+激ムズ;激むず	げきムズ=激ムズ;げきむず=激むず		0	0	extremely difficult
+月火水	げつかすい		0	0	Monday, Tuesday and Wednesday
+月火水木金	げつかすいもくきん		0	0	weekday; Monday, Tuesday, Wednesday, Thursday and Friday
+月火水木	げつかすいもく		0	0	Monday, Tuesday, Wednesday and Thursday
+原文ママ;原文まま;原文儘	げんぶんママ=原文ママ;げんぶんまま=原文まま,原文儘		0	0	sic; sic erat scriptum; the quoted matter has been transcribed exactly as found in the source text
+原文のまま;原文のママ;原文の儘	げんぶんのまま=原文のまま,原文の儘;げんぶんのママ=原文のママ		0	0	sic; sic erat scriptum; the quoted matter has been transcribed exactly as found in the source text
+毒血症	どくけつしょう		0	0	toxemia; toxaemia
+現代病	げんだいびょう		0	0	modern disease; disease of our time
+	ゲロる	5	0	0	to throw up; to vomit|to divulge; to reveal; to confess
+現金取引	げんきんとりひき		0	0	cash transaction
+現物取引	げんぶつとりひき		0	0	spot transaction
+原則禁煙	げんそくきんえん		0	0	smoking-free principle; no-smoking rule; smoking ban; ban on smoking
+幻人;眩人	げんじん		0	0	witchcraft user; magician
+黒目豆	くろめまめ;クロメマメ		0	0	black-eyed pea; black-eyed bean
+黒大豆	くろだいず;クロダイズ		0	0	black soybean
+厳にする	げんにする	s	0	0	to strengthen; to fortify; to secure
+青天白日旗	せいてんはくじつき		0	0	Blue Sky with a White Sun; party flag and emblem of the Kuomintang (Chinese Nationalist Party)
+青天白日満地紅旗	せいてんはくじつまんちこうき		0	0	Blue Sky, White Sun, and a Wholly Red Earth; flag of the Republic of China
+激おこぷんぷん丸;激おこプンプン丸	げきおこぷんぷんまる=激おこぷんぷん丸;げきおこプンプンまる=激おこプンプン丸		0	0	state of extreme rage
+激低	げきひく		0	0	extremely low
+諒恕	りょうじょ		0	0	consideration (for someone's circumstances); compassion; pardon; mercy
+	ゲヴュルツトラミネール;ゲヴュルツトラミーナー		0	0	Gewürztraminer (wine grape variety); Gewurztraminer
+言語政策	げんごせいさく		0	0	language policy
+現姓	げんせい		0	0	one's current family name; woman's family name after she married
+現金資産	げんきんしさん		0	0	cash assets
+黒闇天	こくあんてん		0	0	Kalaratri (Deva)
+青年実業家	せいねんじつぎょうか		0	0	young businessman
+黒犬	くろいぬ		0	0	black dog
+原理運動	げんりうんどう		0	0	Moon movement; Moonism; Unificationism
+月震	げっしん		0	0	moonquake
+筒	ピン		0	0	counter for dot tiles
+言語人類学	げんごじんるいがく		0	0	linguistic anthropology
+元弘の乱	げんこうのらん		0	0	Genkō War (1331-1333); Genkō Incident
+元弘の変	げんこうのへん		0	0	Genkō Incident (1331-1333); Genkō War
+黒髭	くろひげ		0	0	black beard|type of noh mask with a black beard and protruding chin
+恒常所得	こうじょうしょとく		0	0	permanent income
+	ゲストスピーカー;ゲスト・スピーカー		0	0	guest speaker
+習い性	ならいしょう		0	0	ingrained habit; second nature
+減塩醤油;減塩醬油	げんえんしょうゆ		0	0	low-salt soy sauce (containing less than 9% salt)
+棒ほど願って針ほど叶う	ぼうほどねがってはりほどかなう		0	0	you can't always get what you want; man plans and God laughs; things don't always turn out the way you hope
+卒コン	そつコン		0	0	graduation concert|farewell concert for a group or band member
+卒業コンサート	そつぎょうコンサート		0	0	graduation concert (school, etc.)|farewell concert for a group or band member
+下駄の雪	げたのゆき		0	0	hanger-on; lackey; sycophant; snow stuck under a geta sandal
+	ゲームエンジン;ゲーム・エンジン		0	0	game engine
+元始天尊	げんしてんそん		0	0	Yuanshi Tianzun (one of the supreme divinities of Taoism)
+角兵衛獅子	かくべえじし;かくべじし		0	0	traveling entertainer who wears a lion mask and does tumbling acts
+角蜻蛉	つのとんぼ;ツノトンボ		0	1	owlfly (any insect of family Ascalaphidae); owl fly
+劇症;激症	げきしょう		0	0	acute and serious; hyperacute; fulminant
+元期	げんき		0	0	epoch
+減肉	げんにく		0	0	pipe wall thinning
+	ゲートキーパー		0	0	gatekeeper (in suicide prevention); person who prevents others from committing suicide (by noticing they are depressed and talking to them about it, etc.)|gatekeeper (in media, networking, etc.)
+寒暖差アレルギー	かんだんさアレルギー		0	0	non-allergic (vasomotor) rhinitis brought about by a sudden change in temperature
+寒暖差	かんだんさ		0	0	temperature difference
+ゲノム編集	ゲノムへんしゅう		0	0	genome editing; genome engineering
+黒塗りメイク	くろぬりメイク		0	0	blackface
+駒形	こまがた		0	0	koma shape; five-sided shape in the form of a koma (shogi game piece)
+青海波;清海波;青海破	せいがいは		0	0	seigaiha; wave pattern
+原薬等登録原簿	げんやくなどとうろくげんぼ		0	0	drug master file; DMF
+原因分析	げんいんぶんせき		0	0	cause analysis; causal analysis; diagnosis
+青肉	あおにく		0	0	green flesh (melon, etc.)|green meat (e.g. discolored tuna meat)
+言語島	げんごとう		0	0	language island; speech island
+原材料名	げんざいりょうめい		0	0	ingredients; list of ingredients
+玄米パン	げんまいパン		0	0	steamed bread made with unpolished rice flour
+	ゲージタイ;ゲージ・タイ		0	0	gauge tie (railroad)
+黒字化	くろじか		0	0	moving into the black; becoming profitable
+棒キャンディ;棒キャンディー;棒キャンデー	ぼうキャンディ=棒キャンディ;ぼうキャンディー=棒キャンディー;ぼうキャンデー=棒キャンデー		0	0	candy stick; lollipop
+限度見本	げんどみほん		0	0	boundary sample; limit sample; minimum acceptance sample
+青身	あおみ		0	0	flesh of a blueback fish
+棒付きキャンディー;棒つきキャンディー;棒付きキャンディ;棒つきキャンディ;棒付きキャンデー;棒つきキャンデー	ぼうつきキャンディー=棒付きキャンディー,棒つきキャンディー;ぼうつきキャンディ=棒付きキャンディ,棒つきキャンディ;ぼうつきキャンデー=棒付きキャンデー,棒つきキャンデー		0	0	lollipop
+言語聴覚療法	げんごちょうかくりょうほう		0	0	speech-language-hearing therapy
+ゲロ袋;げろ袋	ゲロぶくろ=ゲロ袋;げろぶくろ=げろ袋		0	0	sick bag; barf bag
+下座音楽	げざおんがく		0	0	musical accompaniment and sound effects (esp. in kabuki)
+下座唄	げざうた		0	0	song sung behind the scenes (kabuki)
+青焼き;青焼	あおやき		0	0	blueprint; cyanotype
+下駄を履かせる;下駄をはかせる;げたを履かせる	げたをはかせる	1	0	0	to inflate (figures); to jack up (e.g. a score); to pad
+荒壁土	あらかべつち		0	0	clay, straw, etc. mix used for rough undercoat of wall; cob
+芸の肥やし	げいのこやし		0	0	something that will help develop one's artistic skill
+言語哲学	げんごてつがく		0	0	philosophy of language
+寒風摩擦	かんぷうまさつ		0	0	rubdown with a dry towel
+原作レイプ	げんさくレイプ		0	0	unfaithful adaptation; hideous adaptation; terrible spin-off
+酒の肴;酒のさかな	さけのさかな		0	0	appetizer or snack served with drinks; accompaniment to an (alcoholic) drink
+酒のお供;酒のお友	さけのおとも		0	0	appetizer or snack served with drinks; accompaniment to an (alcoholic) drink
+卒婚	そつこん		0	0	amicable breakup of a married couple (without filing for divorce)
+ゲーム感覚	ゲームかんかく		0	0	(with a) mindset as if one were playing a video game; thinking of (treating) something as though it were a game
+酒塩	さかしお		0	0	sake used for seasoning (oft. containing a small amount of salt); cooking sake; seasoning with sake
+ゲソ痕	ゲソこん		0	0	footprints (of a suspect at a crime scene)
+現況有姿	げんきょうゆうし		0	0	as is; in (its) present state; in (its) present condition
+青切符	あおきっぷ		0	0	blue traffic violation ticket (designating a minor violation)
+黒竜江省	こくりゅうこうしょう		0	0	Heilongjiang Province (China)
+青海省	せいかいしょう		0	0	Qinghai Province (China)
+勒	ろく		0	0	bit (horse mouthpiece)|second stroke in the Eight Principles of Yong; rightward stroke
+厳罰主義	げんばつしゅぎ		0	0	severe punishment policy; zero-tolerance policy; draconianism
+ゲル化剤	ゲルかざい		0	0	gelling agent; gellatinizing agent; setting agent; gellant
+減枠	げんわく		0	0	reduction (of an allowance, limit, quota, etc.)
+卒倒病菌	そっとうびょうきん		0	0	Thuringian bacillus
+原子線	げんしせん		0	0	atomic beam
+原子ビーム	げんしビーム		0	0	atomic beam
+元気モリモリ;元気もりもり	げんきモリモリ=元気モリモリ;げんきもりもり=元気もりもり		0	0	full of energy; full of liveliness; full of pep
+黥首	げいふ		0	0	tattooing the forehead of a criminal (Edo-period punishment)
+恒等写像	こうとうしゃぞう		0	0	identity mapping; identity function
+恒等作用素	こうとうさようそ		0	0	identity operator
+恒等変換	こうとうへんかん		0	0	identity transformation
+恒等関係	こうとうかんけい		0	0	identity relation
+撃術	げきじゅつ;キョクスル		0	0	Kuk Sul Do (Korean martial arts style)
+恒等関数	こうとうかんすう		0	0	identity function; identity operator
+恒等	こうとう		0	0	identity
+恒信風	こうしんふう		0	0	trade wind
+下衆の勘繰り;下衆の勘ぐり;下司の勘ぐり;下種の勘繰り;げすの勘ぐり;下司の勘繰り;下種の勘ぐり;下衆のかんぐり;下種のかんぐり;下司のかんぐり;げすの勘繰り	げすのかんぐり		0	0	putting a deliberately bad interpretation (on a person's actions); petty-minded suspicion
+ゲノム編集食品	ゲノムへんしゅうしょくひん		0	0	genetically modified foods; genetically engineered foods
+黥面	げいめん		0	0	face tattoo; facial tattoo
+月面宙返り	げつめんちゅうがえり		0	0	moonsault (type of somersault)
+原産国	げんさんこく		0	0	country of origin (of goods)
+原産国表示	げんさんこくひょうじ		0	0	country of origin labeling; COOL
+原産地証明書	げんさんちしょうめいしょ		0	0	certificate of origin
+原著作物	げんちょさくぶつ		0	0	underlying work; original work
+下痢便	げりべん		0	0	loose stool; watery stool
+青金	あおきん		0	0	green gold
+青年イタリア	せいねんイタリア		0	0	Young Italy (19th century political movement)
+激甘	げきあま		0	0	super-sweet; sickly-sweet|overly kind; overly soft (on someone)
+秒角	びょうかく		0	0	arc second; arcsecond; second of arc
+	げら;ゲラ		0	0	person who laughs a lot
+棒渦巻銀河	ぼううずまきぎんが		0	0	barred spiral galaxy
+元号法	げんごうほう		0	0	Era Name Act; Era Name Law
+外科的手術	げかてきしゅじゅつ		0	0	surgical operation; surgical procedure; surgery
+鯨骨生物群集	げいこつせいぶつぐんしゅう		0	0	whale-fall community; whale-fall fauna
+弦楽合奏	げんがくがっそう		0	0	string ensemble
+言語権	げんごけん		0	0	linguistic rights
+芸者上がり;芸者あがり;芸者上り;芸者上;藝者上がり;藝者上り	げいしゃあがり		0	0	ex-geisha; former geisha
+芸者買い;藝者買い	げいしゃかい		0	0	hiring a geisha
+芸者遊び	げいしゃあそび		0	0	being entertained by a geisha
+外科結び	げかむすび		0	0	surgeon's knot
+軒猿	のきざる		0	0	ninja (esp. those serving the Uesugi clan during the Sengoku period)
+拒馬	きょば		0	0	cheval de frise; portable anti-cavalry frame
+酒寿司;酒鮨;酒ずし	さけずし		0	0	fermented sushi made with sake instead of vinegar (speciality of Kagoshima)
+言外の意味	げんがいのいみ		0	0	subtext; implication; connotation; implicit meaning
+	ゲフンゲフン;げふんげふん		0	0	ahem; cough-cough; noise in lieu of a comment or contrary view
+黒ナンバー	くろナンバー		0	0	black registration plate with yellow characters (used for business use light motor vehicles)
+青ナンバー	あおナンバー		0	0	blue registration plate with white characters (used for diplomatic vehicles); diplomatic vehicle registration plate
+寒松	かんしょう		0	0	winter pine; pine tree that endures the cold of winter|person who does not waver from their own principles
+アラを探す;粗を探す;あらを探す;荒を探す	アラをさがす=アラを探す;あらをさがす=粗を探す,あらを探す,荒を探す	5	0	0	to find fault (with)
+酒の席	さけのせき		0	0	situation where alcohol is being served; (over) a drink
+青春１８きっぷ;青春十八きっぷ;青春１８切符;青春十八切符	せいしゅんじゅうはちきっぷ		0	0	Seishun 18 ticket; seasonally available railway ticket for 5 days of unlimited travel on non-Shinkansen JR trains
+芸能記者	げいのうきしゃ		0	0	entertainment journalist; entertainment reporter; gossip columnist
+芸能リポーター;芸能レポーター	げいのうリポーター=芸能リポーター;げいのうレポーター=芸能レポーター		0	0	entertainment reporter; entertainment journalist; gossip columnist
+黒曹以	くろそい;クロソイ		0	1	Korean rockfish (Sebastes schlegelii); Schlegel's black rockfish
+幻灯機	げんとうき		0	0	magic lantern; slide projector
+芸術の秋	げいじゅつのあき		0	0	autumn, the best season for enjoying art
+	ゲームブック		0	0	gamebook; choose your own adventure book
+青竹色	あおたけいろ;あおだけいろ		0	0	blue-green; malachite green; color of green bamboo
+秒で	びょうで		0	0	in an instant; in a flash; right away; immediately
+ＧｅＶ	ジェブ;ゲブ		0	0	giga electron volt
+寒の戻り	かんのもどり		0	0	return to midwinter cold; cold spell in spring
+ゲーム開発者	ゲームかいはつしゃ		0	0	video game developer
+	ゲームバランス;ゲーム・バランス		0	0	game balance; balance between difficulty and enjoyability
+	ゲー		0	0	7th note in the diatonic scale; sol; so; G
+酒合戦	さけかっせん		0	0	drinking game
+現時	げんじ		0	0	now; the present time; the present era
+劇場型犯罪	げきじょうがたはんざい		0	0	sensational crime that becomes a media event; theatrical crime
+駒札	こまふだ		0	0	wooden signboard with a peaked top (usu. with information about a historical place)
+儼乎	げんこ		0	0	grave; solemn; stern
+月賦払い	げっぷばらい		0	0	paying in monthly installments (instalments); monthly payments
+黒目がち;黒目勝ち	くろめがち		0	0	large-pupilled; dark-eyed; having large irises
+青朽葉	あおくちば		0	0	bluish russet
+荒び;進び;遊び	すさび		0	1	amusement; diversion (to pass time); pastime; recreation
+酒ヤクザ;酒やくざ;酒８９３	さけヤクザ=酒ヤクザ;さけやくざ=酒やくざ,酒８９３		0	0	drinking until one is broke/smashed/useless/wasted
+限界分析	げんかいぶんせき		0	0	marginal analysis
+棒姉妹	ぼうしまい		0	0	pogo sisters; women who have had sex with the same man
+黒雁	こくがん;コクガン		0	1	brent goose (Branta bernicla); brant; brant goose
+ゲノムワイド関連解析	ゲノムワイドかんれんかいせき		0	0	genome-wide association study; GWAS
+原始共産制	げんしきょうさんせい		0	0	primitive communism
+ゲーム障害	ゲームしょうがい		0	0	gaming disorder; out-of-control obsession with gaming
+原始惑星系円盤	げんしわくせいけいえんばん		0	0	protoplanetary disk
+原級留置	げんきゅうりゅうち		0	0	repeating a school grade; grade retention; grade repetition
+青系統	あおけいとう		0	0	the blues; bluish colors
+寒食	かんしょく		0	0	Chinese tradition of consuming only cold food on the 105th day after the winter solstice; 105th day after the winter solstice
+現代貨幣理論	げんだいかへいりろん		0	0	Modern Monetary Theory; Modern Money Theory; neo-chartalism
+減音	げんおん		0	0	dampening (sound)|diminishing (chord, interval)
+激安店	げきやすてん		0	0	shop selling goods at very cheap prices; super cheap store; super discounter
+芸が細かい	げいがこまかい	i	0	0	attentive to detail; meticulous in one's work
+黥	げい;いれずみ		0	0	tattoo (esp. a traditional Japanese one); tattooing
+原典版	げんてんばん		0	0	urtext edition
+現代主義	げんだいしゅぎ		0	0	modernism
+卒展	そつてん		0	0	graduation exhibition; exhibition of graduating students' work
+	ゲイパレード;ゲイ・パレード		0	0	pride parade; gay parade
+現金給付	げんきんきゅうふ		0	0	cash disbursement (e.g. for care of elderly); cash benefit
+旒;流	りゅう		0	0	counter for flags, banners, etc.
+激安ショップ	げきやすショップ		0	0	shop selling goods at very cheap prices; super cheap store; super discounter
+黒ぼく土	くろぼくど		0	0	crumbly black topsoil (esp. from weathered volcanic ash); loam soil
+	ゲーミングチェア;ゲーミング・チェア		0	0	gaming chair
+原始共同体	げんしきょうどうたい		0	0	primitive community; primitive (communist) society
+芸術のための芸術	げいじゅつのためのげいじゅつ		0	0	art for art's sake; l'art pour l'art; ars gratia artis
+毒魳	どくかます;ドクカマス		0	1	great barracuda (Sphyraena barracuda)
+月旦評	げったんひょう		0	0	character sketch; comments on personalities; commentary
+芸達者	げいだっしゃ;げいたっしゃ		0	0	versatile entertainer; all-round performer; person skilled in their craft
+毒餌	どくえ		0	0	poisonous bait
+習わぬ経は読めぬ	ならわぬきょうはよめぬ		0	0	you can't do something if you don't know how to do it; you can't read a sutra (by heart) if you haven't learned it
+毒ガス室	どくガスしつ		0	0	gas chamber
+青森	あおもり		0	0	Aomori (city, prefecture)
+芸は身を助ける	げいはみをたすける		0	0	art brings bread
+芸が身を助けるほどの不幸せ;芸が身を助けるほどの不仕合	げいがみをたすけるほどのふしあわせ		0	0	being able to live as an artist is no blessing
+下戸の建てた蔵はない;下戸の建てた蔵は無い	げこのたてたくらはない		0	0	don't act all high and mighty just because you don't drink; no teetotaler has (ever) built a storehouse
+毒棘	どくきょく		0	0	poisonous spine; venomous spine
+毒毛	どくもう		0	0	poisonous hair; urticating hair; urticating bristles
+毒針毛	どくしんもう		0	0	urticating hair; urticating bristles; poisonous hair; poisonous spine
+青よろし	あおよろし		0	1	scoring combination consisting of the June, September, and October 5-point cards
+黒種草;黒種子草	くろたねそう;クロタネソウ		0	1	love-in-a-mist (Nigella damascena); ragged lady; fennelflower; nigella
+青葦;青蘆	あおあし		0	0	lush waterside reeds
+激変星	げきへんせい		0	0	cataclysmic variable; cataclysmic variable star; CV
+黒人大学	こくじんだいがく		0	0	black university (e.g. in the US); black college
+	ゲストボーカル;ゲストヴォーカル;ゲスト・ボーカル;ゲスト・ヴォーカル		0	0	guest vocalist; guest singer
+	ゲタ		0	0	net (in go); geta
+原名	げんめい		0	0	original name
+元曲	げんきょく		0	0	yuanqu (form of Chinese classical drama); Yuan drama
+青磁色	せいじいろ		0	0	celadon green; pale sea-green
+下痢症	げりしょう		0	0	diarrheal disease; diarrhea
+現代日本語	げんだいにほんご		0	0	modern Japanese
+胴二;筒二	どうに		0	0	second player (out of three); player that goes after the dealer
+原料乳	げんりょうにゅう		0	0	raw milk; unpasteurized milk
+	ゲームグラフィッカー;ゲーム・グラフィッカー		0	0	video game artist
+月９	げつく;げっく		0	0	9 PM Monday (TV time slot for romantic dramas)
+黒楓	くろかえで;クロカエデ		0	1	black maple (Acer nigrum)
+	げぼ;ゲボ		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+元気でね	げんきでね		0	0	take care; take good care of yourself
+原子核融合	げんしかくゆうごう		0	0	nuclear fusion
+	ゲイラカイト;ゲイラ・カイト		0	0	Gayla kite
+現行犯逮捕	げんこうはんたいほ		0	0	in flagrante delicto arrest; arrest of somebody in the act of committing a crime
+拒否者	きょひしゃ		0	0	refuser; objector
+現代華	げんだいか		0	0	gendaika; modern, non-traditional school of ikebana
+原始反射	げんしはんしゃ		0	0	primitive reflex
+現実問題	げんじつもんだい		0	0	practical problem; practical matter
+筒状花	とうじょうか		0	0	tubular flower; disk floret
+減築	げんちく		0	0	reducing the floor space when remodeling a building
+激カワ;激かわ	げきカワ=激カワ;げきかわ=激かわ		0	0	super cute; extremely cute
+源氏絵	げんじえ		0	0	genji-e; ukiyo-e depicting scenes from The Tale of Genji

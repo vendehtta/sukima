@@ -1,0 +1,1763 @@
+彼処;彼所	あそこ;あすこ;かしこ;アソコ;あしこ;あこ		5	1	there; over there; that place; yonder|genitals; private parts; nether regions|that far; that much; that point
+彼の	あの;あん		3	1	that; those; the
+あの人;彼の人	あのひと		3	0	he; she; that person
+あの方;彼の方	あのかた		3	0	that gentleman; that lady; he; she
+彼;彼れ	あれ;あ=彼		5	1	that; that thing|that person|then; that time|that place (over there)|down there (i.e. one's genitals)
+狼狽える	うろたえる	1	0	1	to be flustered; to lose one's presence of mind
+	ぼーっと;ボーっと;ボーッと;ぼうっと;ぼおっと;ボウッと;ボウっと;ボオッと;ボオっと		3	0	in a daze; absent-mindedly; vacantly; abstractedly|dimly; hazily; faintly; vaguely|with a roar (of flames); with a whoosh; flaring up
+惚け;呆け	ぼけ;ボケ		5	1	fool; idiot|dotage; senility; dementia|touched in the head (from); out of it (from); feeling sluggish (from); not yet up to par (after)|funny man (of a comedy duo)
+	ボサボサ;ぼさぼさ		0	0	ruffled (hair, brush bristles, etc.); unkempt; dishevelled; untidy|idling away time; dawdling; dilly-dallying
+	ぼちぼち;ボチボチ		0	0	leisurely; slowly; gradually; steadily|soon; shortly|here and there; scattered; dotted|not bad; passable; so-so
+	ぼちゃん;ぽちゃん		0	0	splash; plop
+ぼっ手繰り	ぼったくり;ボッタクリ		0	1	rip-off; unfair overcharging; clip joint
+	ぼつぼつ		0	0	gradually; little by little; in a breezy manner|soon; before long|here and there; scattered|spots; dots; pimples; rash
+	ぼやく;ボヤく	5	0	0	to grumble; to complain
+	ぼやける	1	5	0	to become dim; to become blurred
+	ぼりぼり;ぽりぽり		0	0	munching; crunching|scratching (an itch)
+ぼりぼり食べる	ぼりぼりたべる	1	0	0	to eat with a munching or crunching sound
+	ぼろい;ボロい	i	0	0	profitable|worn-out; crumbling
+	ぼろぼろ;ボロボロ		5	0	worn-out; ragged; tattered; battered|crumbling; dry and crumbly|falling (in drops or clumps); scattering|(physically or mentally) worn-out; exhausted|(coming to light) one after another
+ボロ布;ぼろ布;ボロ切れ;ぼろ切れ;襤褸切れ	ボロきれ=ボロ切れ;ぼろきれ=ぼろ布,ぼろ切れ,襤褸切れ;ボロぬの=ボロ布;ぼろぬの=ぼろ布		0	0	old cloth; rag
+	ぼんやり;ボンヤリ		5	0	dimly; faintly; indistinctly; vaguely|absentmindedly; vacantly; carelessly|idly; aimlessly|absence of mind; fool; blockhead; dunce
+	ポタポタ;ぽたぽた;ボタボタ;ぼたぼた;ぼとぼと;ボトボト;ポトポト;ぽとぽと		5	0	dripping; trickling; drop by drop; in drops|wet and heavy (snow, clay, etc.)
+	ぽちゃぽちゃ;ちゃぽちゃぽ;ぼちゃぼちゃ;ぴちゃぴちゃ;パチャパチャ;チャポチャポ;バチャバチャ;ピチャピチャ		0	0	splashing (water)|chubby (and cute); plump
+	ウォッカ;ウオッカ;ウオツカ;ウォトカ;ヲッカ;ウォツカ;バトカ;ヴォドカ;ボトカ		3	0	vodka
+	ブール;ボーア		3	0	boule (round loaf of white bread)|Boer
+	ボー;ボウ		3	0	bow (weapon)|bow; bowknot|bow tie
+	ボーイ		5	0	boy|bellboy; porter; waiter
+	ボーイスカウト;ボーイ・スカウト		3	0	Boy Scouts
+	ボーイソプラノ;ボーイ・ソプラノ		0	0	boy soprano
+	ボーイッシュ		0	0	boyish
+	ボーイハント;ボーイ・ハント		0	0	boy hunt
+	ボーイフレンド		5	0	boyfriend; male friend
+	ボーイング;ボウイング		3	0	bowing (of a string instrument)|Boeing (Company)
+	ボーカラー;ボー・カラー		3	0	bow collar
+	ボーカリスト;ヴォーカリスト		3	0	vocalist
+	ボーカル;ヴォーカル		3	0	vocal (performance); vocals; singing|vocalist; singer
+	ボーカルソロ;ボーカル・ソロ		0	0	vocal solo
+	ボーキサイト;ボーザイト		0	0	bauxite
+	ボーク		3	0	balk
+	ボーグ		0	0	vogue
+	ボーゲン		0	0	snowplough turn (skiing); wedge turn|arc|bow (for stringed instruments)
+	ボースン		0	0	boatswain; bosun
+	ボウタイ;ボータイ;ボウ・タイ;ボー・タイ		0	0	bow tie
+	ボーダー		3	0	border (pattern); stripes|border; boundary|border; edge; rim|boarder (e.g. snowboarder)
+	ボーダーライン;ボーダー・ライン		3	0	border line
+	ボート		5	0	boat; rowing boat
+	ボートネック;ボート・ネック		0	0	boat neck
+	ボートピープル;ボート・ピープル		3	0	boat people (esp. from Vietnam); boat refugees; refugees fleeing by boat
+	ボード		3	0	board
+	ボードセーリング;ボードセイリング		3	0	boardsailing; windsurfing
+	ボードビリアン		0	0	vaudevillian
+	ボードビル		0	0	vaudeville
+	ボードレベル		0	0	board-level
+	ボーナス;ボナス		5	0	bonus
+	ボウリング;ボーリング		3	0	bowling (esp. tenpin)|boring; drilling
+	ボール		5	0	ball|ball (pitch that falls outside of the strike zone)|bowl|board (cardboard, pasteboard, etc.)
+	ボールド		3	0	bold
+	ボールベアリング;ボール・ベアリング		0	0	ball bearing
+	ボールペン;ボール・ペン		5	0	ball-point pen
+ボール盤	ボールばん		0	0	drill press; drilling machine
+	ボーレート;ボードレート;ボー・レート;ボード・レート		0	0	baud rate
+	ボーロ		0	0	small, round cookie; small, round biscuit
+	ボーン		3	0	bone|Bourne (shell)
+	ボーンヘッド		0	0	bonehead play
+	ボア		0	0	boa|bore|boar
+	ボイコット		3	0	boycott
+	ボイジャー;ボイエジャ		3	0	voyager
+	ボイス		3	0	voice
+	ボイスメールボックス;ボイス・メール・ボックス		0	0	voice mail box
+	ボイスレコーダー;ボイス・レコーダー		3	0	dictaphone; dictation system
+	ボヤール		0	0	boyar (Russian aristocrat)
+	ボイラー;ボイラ		3	0	boiler
+	ボウラー		0	0	bowler
+	ボウル		3	0	bowl
+	ボウルゲーム;ボウル・ゲーム		0	0	bowl game (American football)
+	ボキャブラリー		0	0	vocabulary
+	ボギー;ボキー		3	0	bogey (golf); bogie
+	ボクサー		3	0	boxer|boxer (dog breed)
+	ボクシング		3	0	boxing
+ボクシングの試合	ボクシングのしあい		0	0	boxing bout
+	ボコーダー;ボコーダ		3	0	vocoder
+	ボサノバ;ボサノヴァ;ボサノーヴァ		3	0	bossa nova
+	ボス		3	0	boss; leader; head|boss (difficult enemy in a video game, usu. at the end of a section or level)
+	ボストン		3	0	Boston
+	ボスニア		3	0	Bosnia
+	ボスニア・ヘルツェゴビナ;ボスニアヘルツェゴビナ		0	0	Bosnia-Herzegovina
+鈕;釦	ボタン		5	1	button (clothing)|push-button
+	ボタンダウン		0	0	button down
+	ボタンホール		0	0	buttonhole
+	ボタンロック		0	0	button lock
+	ボックス		3	0	box|box (in theatre); booth (in restaurant, etc.)|small rectangular building (e.g. telephone box)|rectangular field area (batter's box, catcher's box)|box (calfskin)
+	ボックスカーフ;ボックス・カーフ		0	0	box calf
+	ボックスシート;ボックス・シート		0	0	box seat
+	ボックスストア;ボックス・ストア		0	0	box store
+	ボツリヌス		0	0	botulinus (bacillus)
+	ボツワナ		3	0	Botswana
+	ボディー;ボディ;ボデー;バディー;バディ		3	0	body|body blow (in boxing)
+	ボディーシャンプー;ボディー・シャンプー		0	0	body shampoo
+	ボディスーツ;ボディースーツ		0	0	bodysuit
+	ボディーチェック;ボディチェック;ボディー・チェック;ボディ・チェック		0	0	strip-searching; security check
+	ボディートーク;ボディー・トーク		0	0	body talk
+	ボディートリートメント;ボディー・トリートメント		0	0	body treatment
+	ボディービル;ボディビル		0	0	bodybuilding
+	ボディーブロー;ボディブロー;ボディー・ブロー;ボディ・ブロー		3	0	body blow (e.g. boxing)
+	ボディーペインティング;ボディペインティング;ボディー・ペインティング;ボディ・ペインティング		0	0	body painting
+	ボディライン;ボディーライン;ボディ・ライン;ボディー・ライン		0	0	contours of one's body; figure
+	ボディーランゲージ;ボディランゲージ;ボディー・ランゲージ;ボディ・ランゲージ		0	0	body language
+	ボディコン		3	0	body-conscious (look); tight-fitting (clothing)
+	ボトム		3	0	bottom|lower garment (e.g. jeans, slacks, skirt, etc.)|hem (of trousers, skirt, etc.)
+	ボトムアウト;ボトム・アウト		0	0	bottom out
+	ボトムアップ		0	0	bottom-up
+	ボトムライン		0	0	bottom-line
+	ボトムレス		0	0	bottomless
+	ボトル		3	0	bottle
+	ボトルキープ;ボトル・キープ		0	0	practice of buying a bottle of spirits at a bar which is then kept there for the customer
+	ボトルネック		0	0	bottleneck
+	ボナンザグラム		0	0	bonanzagram (fill-in-the-blanks puzzle)
+	ボブ;ボッブ		3	0	bob (haircut)
+	ボブスレー;ボッブスレー		3	0	bobsleigh; bobsled
+	ボヘミアン		0	0	Bohemian
+	ボヘミアングラス;ボヘミアン・グラス		0	0	Bohemian glass
+	ボム		0	0	bomb
+	ぼやぼや;ボヤボヤ		5	0	to be careless; to be inattentive; to be absentminded; to be slow|long and disheveled (e.g. hair) (dishevelled)
+	ボランタリーチェーン;ボランタリー・チェーン		0	0	voluntary chain
+	ボランティア;ボランテァ;バランティア		3	0	volunteer
+	ボリューム		5	0	volume (sound level)|volume (books)|volume; substantial quantity (e.g. hearty meal); bulk; bulkiness|any kind of adjustment knob, not necessarily for sound
+	ボリュームコントロール;ボリューム・コントロール		0	0	volume control
+	ボリシェヴィキ;ボルシェビキ;ボリシェビキ;ボルシェヴィキ		0	0	Bolshevik
+	ボルシチ		0	0	borscht (Eastern European and Russian soup, usu. made with beets); borsch
+	ボルダー;ボールダー		0	0	boulder (esp. in free climbing)
+	ボルテージ;ボルテイジ		3	0	voltage|excitement; enthusiasm
+	ボルト;ヴォルト		3	0	volt|bolt
+	ボレー		3	0	volley
+	ボレロ		3	0	bolero (dance)|bolero (clothing); shrug
+	ボロン		0	0	boron
+	ボン		3	0	good
+	ボンゴ		0	0	bongo
+	ボンジュール		0	0	good day; good morning
+	ボンソワール		0	0	good evening
+	ボンディング		0	0	bonding
+	ボンド		3	0	bond
+	ボンネット		3	0	bonnet; (car) hood|bonnet (hat)
+	ボンベ		3	0	compressed gas cylinder; aerosol spray can
+	ボンベイブラッド;ボンベイ・ブラッド		0	0	Bombay blood type; Hh blood group
+	ボンレスハム;ボンレス・ハム		0	0	boneless ham
+臼;碓;舂	うす		1	0	millstone; mortar
+臼歯	きゅうし;うすば		0	0	molar
+臼砲	きゅうほう		0	0	mortar
+牡丹	ぼたん;ボタン		1	1	tree peony (Paeonia suffruticosa); moutan|wild boar (meat)
+ぼた餅;牡丹餅	ぼたもち		0	1	adzuki bean-covered mochi; botamochi
+牡蠣;牡蛎;蠣;硴	かき;ぼれい=牡蠣,牡蛎;カキ		3	1	oyster; oyster shell
+茅屋	ぼうおく;かやや		0	0	thatched cottage; hovel; my humble cottage
+茅舎	ぼうしゃ		0	0	thatched cottage; hovel; my humble cottage
+兼	けん		5	0	cum (e.g. bedroom-cum-study); holding both roles (e.g. Prime Minister and Minister of Foreign Affairs); and; in addition
+兼す	けんす		0	0	to combine with; to serve as both; to hold an additional post; to use with
+兼ねる	かねる	1	6	1	to be unable to; to find difficult (unpleasant, awkward, painful) to do|to serve two or more functions or roles simultaneously; to contain (or combine) two or more features|to work in two or more jobs simultaneously (positions, etc.); to do alongside|to hesitate to do something (out of consideration for others)|to think of the future (as well as the present)
+兼ね合い;兼合い	かねあい		4	0	equilibrium; good balance; poise
+兼ね仕える	かねつかえる	1	0	0	to serve at the same time
+兼ね備える	かねそなえる	1	4	0	to have both; to possess both; to combine with
+兼ね役	かねやく		0	0	carrying on a second line of work
+兼営	けんえい		1	0	operating or carrying on simultaneously
+兼官	けんかん		0	0	holding of concurrent (official) posts; concurrent post
+兼業農家	けんぎょうのうか		1	0	part-time farmer
+兼勤	けんきん		0	0	additional post
+兼行	けんこう		0	0	doing simultaneously
+兼修	けんしゅう		0	0	studying two lines together (as a major and a minor)
+兼職	けんしょく		1	0	holding another position; serving concurrently as|concurrent position
+兼摂	けんせつ		0	0	serving concurrently as; holding the additional post of
+兼帯	けんたい		0	0	combined use; combination; filling two positions; serving two purposes
+兼題	けんだい		0	0	subject for a poem
+兼任	けんにん		4	0	serving concurrently as; holding the additional post of
+兼備	けんび		0	0	being proficient in both; combine both
+兼併	けんぺい		0	0	uniting; unity
+兼補	けんぽ		0	0	carrying on a second line of work
+兼務	けんむ		4	0	serving concurrently as; holding the additional post of|additional post
+兼用	けんよう		1	0	multi-use; combined use; combination; serving two purposes
+呼び回る	よびまわる	5	0	0	to call out (for someone)
+呼び覚ます;呼びさます;呼覚ます	よびさます	5	0	0	to wake up (someone; by calling out); to awaken|to bring back (e.g. memories); to evoke; to recall
+呼びかける;呼び掛ける;呼掛ける	よびかける	1	6	0	to call out to; to hail; to address|to appeal
+呼び寄せる;呼びよせる;呼寄せる	よびよせる	1	1	0	to call; to summon; to send for; to call together
+呼び起こす;呼び起す;呼起こす;呼起す;喚び起こす;喚び起す	よびおこす	5	1	0	to wake (someone) up (by calling for them); to awaken|to call (to mind); to bring back (memories); to evoke; to arouse (e.g. interest)
+呼び迎える	よびむかえる	1	0	0	to send for
+呼び込む;呼びこむ;呼込む	よびこむ	5	1	0	to call in; to invite; to bring in
+呼び止める;呼びとめる;呼び留める;呼止める;呼留める	よびとめる	1	1	0	to (call and) stop; to call (someone) to stop; to hail (e.g. a taxi)
+呼び捨て;呼捨て	よびすて		6	0	addressing (someone) without using a suffix such as "-san" or "-chan" (considered impolite)
+呼び出す;呼びだす;呼出す;喚び出す	よびだす	5	6	0	to summon; to call (e.g. phone); to convene; to decoy|to invoke (e.g. subroutine); to call; to open (e.g. a file)
+呼び水;呼水	よびみず		4	0	pump-priming; rousing; stimulation
+呼び声;呼声	よびごえ;こせい=呼声		1	0	call; hail; yell
+呼び入れる;呼入れる	よびいれる	1	0	0	to call in; to invite; to bring in
+呼び付ける;呼びつける;呼付ける	よびつける	1	0	0	to summon; to get used to call
+呼び返す	よびかえす	5	0	0	to call back; to recall
+呼び戻す;呼戻す	よびもどす	5	1	0	to call (someone) back; to recall; to call home|to bring back (memories, etc.); to recall; to revive
+呼び立てる	よびたてる	1	0	0	to call out; to ask someone to come
+呼び鈴;呼鈴;呼びりん	よびりん		0	0	bell (used for summoning or signalling); buzzer
+呼ぶ;喚ぶ;招ぶ	よぶ	5	7	0	to call out (to); to call; to invoke|to summon (a doctor, etc.)|to invite|to designate; to name; to brand|to garner (support, etc.); to gather
+呼応	こおう		4	0	hailing each other|acting in concert; responding (to); sympathizing (with)|agreement; concord
+呼気	こき		0	0	exhaled air; exhalation; expiration
+呼吸	こきゅう		7	0	breathing; respiration|knack; trick; secret (of doing something)|harmony; balance; synchronization; accord|short interval; short pause
+呼吸器	こきゅうき		4	0	respiratory organs
+呼吸器系	こきゅうきけい		0	0	respiratory system
+呼吸法	こきゅうほう		0	0	breathing techniques; breath control
+呼称	こしょう		4	0	naming; giving a name; designation; denomination|nominal
+購読	こうどく		4	0	buying and reading (book, magazine, etc.); subscribing (incl. free subscriptions); taking (e.g. newspaper)
+購読料	こうどくりょう		0	0	subscription charge
+購入	こうにゅう		7	0	purchase; buy
+購入者	こうにゅうしゃ		0	0	purchaser
+購入注文	こうにゅうちゅうもん		0	0	purchase order
+購買;校売	こうばい		6	0	procurement; purchase; buying|school store; co-op; school canteen; tuck shop
+購買力	こうばいりょく		4	0	buying power; purchasing power
+鋼;刃金	はがね;こう=鋼		4	0	steel
+鋼管	こうかん		1	0	steel pipe
+鋼玉	こうぎょく		0	0	corundum
+鋼材	こうざい		4	0	steel material
+鋼索	こうさく		0	0	steel cable; steel wire rope
+鋼線	こうせん		0	0	steel wire
+鋼鉄	こうてつ		1	0	steel
+呆ける;惚ける;耄ける	ぼける=呆ける,惚ける;ほうける;ボケる	1	5	1	to grow senile; to be childish with age|to be mentally slow; to be befuddled|to play stupid; to say something stupid (oft. on purpose; esp. as part of a comedic routine)|to become engrossed in; to become absorbed in
+暈ける	ぼける	1	5	1	to be faded; to be hazy; to be blurred; to be out of focus
+崎;岬;埼;碕;﨑	さき		5	0	small peninsula; cape; promontory; headland
+埼玉県	さいたまけん		0	0	Saitama prefecture (Kanto area)
+飼いならす;飼い慣らす;飼い馴らす	かいならす	5	0	0	to tame (e.g. animal); to domesticate
+飼う	かう	5	6	0	to keep (a pet or other animal); to have; to own; to raise
+飼育	しいく		7	0	breeding; raising; rearing
+飼料	しりょう		4	0	fodder; feed
+灼熱;しゃく熱	しゃくねつ		1	0	becoming red hot; red heat; scorching heat; incandescence|running high (of emotions); burning (with passion, enthusiasm, etc.)
+焼ける;灼ける;妬ける	やける	1	5	0	to burn; to be roasted; to be heated; to be sunburnt|to be jealous; to be envious
+壺;壷;壼	つぼ;ツボ;つほ;つふ		4	0	pot; jar; vase|dice cup|depression; basin (e.g. of a waterfall)|aim; what one wants; the mark|key point (of a conversation, etc.); essence
+発電;發電	はつでん		7	0	generation (e.g. power)
+煩悩;煩惱	ぼんのう		1	0	worldly desires; evil passions; appetites of the flesh|klesha (polluting thoughts such as greed, hatred and delusion, which result in suffering)
+彼	かれ		5	0	he; him|boyfriend
+彼ら;彼等	かれら		7	0	they; them
+彼岸	ひがん		6	0	equinoctial week (when Buddhist services are held)|Buddhist services during the equinoctial week|nirvana
+彼岸花	ひがんばな;ヒガンバナ		0	0	red spider lily (Lycoris radiata); cluster amaryllis
+彼岸会	ひがんえ		0	0	Buddhist services during the equinoctial week
+彼氏	かれし		1	0	boyfriend|he; him
+彼女	かのじょ		7	0	she; her|girlfriend
+彼奴	あいつ;きゃつ;かやつ;あやつ		5	1	he; she; that guy
+彼方	かなた;あなた		6	1	beyond; across; the other side; the distance
+彼方	あちら;あっち;あち		6	1	that way; that direction; over there; yonder|that (one)|that person|there; over there; foreign country (esp. a Western nation)
+分からず屋;わからず屋;分らず屋;没分暁漢	わからずや;ぼつぶんぎょうかん=没分暁漢		6	0	obstinate person; blockhead
+ピン音;拼音;併音	ピンイン		0	1	Pinyin; Chinese romanization system
+募金	ぼきん		5	0	fund-raising; collection of funds
+募債	ぼさい		1	0	raising of a loan; loan floatation
+募集	ぼしゅう		7	0	recruitment; invitation; selection; advertisement|raising (funds, donations, etc.); collection; subscription; solicitation|flotation (of shares, loans, etc.)
+墓穴	ぼけつ;はかあな		1	0	grave (pit)
+墓穴を掘る	ぼけつをほる	5	0	0	to dig your own grave; to bring calamity upon oneself; to put your foot in it
+墓誌	ぼし		0	0	epitaph; inscription on a tomb
+墓碑	ぼひ		1	0	gravestone; tombstone
+墓碑銘	ぼひめい		0	0	epitaph; inscription on a tombstone
+墓標;墓表	ぼひょう;はかじるし=墓標		1	0	grave marker; gravestone; headstone|writing on a headstone (name, date of death, etc.)
+慕情	ぼじょう		0	0	longing; yearning
+暮春	ぼしゅん		0	0	late spring
+暮色	ぼしょく		0	0	dusk; twilight scene
+母印	ぼいん		0	0	thumbprint
+母音	ぼいん;ぼおん		1	0	vowel
+母語	ぼご		0	0	mother tongue; native language|protolanguage; parent language
+母校	ぼこう		4	0	alma mater
+母港	ぼこう		1	0	home port
+母国	ぼこく		5	0	one's home country; one's homeland
+母国語	ぼこくご		5	0	language of one's country; mother tongue; native language
+母細胞	ぼさいぼう		0	0	mother cell; metrocyte
+母子	ぼし;ははこ;おやこ		5	0	mother and child
+母集団	ぼしゅうだん		0	0	population; universe; parent set
+母性	ぼせい		4	0	motherhood; maternity
+母性愛	ぼせいあい		1	0	maternal love
+母船	ぼせん		1	0	depot ship; mother ship
+母体	ぼたい		5	0	mother's body (esp. when pregnant or after giving birth)|parent body; parent organization; base; basis
+母胎	ぼたい		1	0	womb; uterus|parent body; base; basis
+母堂	ぼどう		0	0	your (his) mother
+母乳	ぼにゅう		4	0	mother's milk
+母斑	ぼはん		0	0	mole; birthmark
+簿外	ぼがい		1	0	unaccounted; off the books
+簿記	ぼき		1	0	journalization (accounts); journalisation; bookkeeping
+菩薩	ぼさつ;ぼさち		4	0	bodhisattva; one who has reached enlightenment but vows to save all beings before becoming a buddha|High Monk (title bestowed by the imperial court)|title bestowed to Shinto kami in manifestation theory
+菩提樹	ぼだいじゅ;ボダイジュ		1	0	Tilia miqueliana (species of linden tree)|sacred fig (Ficus religiosa); bodhi tree; bo tree; peepal tree
+呆然;茫然;ぼう然;惘然	ぼうぜん;もうぜん=惘然;ボーゼン		0	0	dumbfounded; overcome with surprise; in blank amazement; in a daze
+亡君	ぼうくん		0	0	one's deceased lord
+亡兄	ぼうけい		0	0	one's deceased elder brother
+亡国	ぼうこく		1	0	ruined country
+亡魂	ぼうこん		0	0	departed soul; spirit
+亡妻	ぼうさい		0	0	deceased wife; late wife
+亡姉	ぼうし		0	0	one's late elder sister
+亡子	ぼうし		0	0	dead child
+亡児	ぼうじ		0	0	one's dead child
+亡失	ぼうしつ		0	0	loss (e.g. of an item)
+亡状	ぼうじょう		0	0	discourtesy; lawlessness
+亡親	ぼうしん		0	0	deceased parent
+亡祖父	ぼうそふ		0	0	deceased grandfather; (one's) late grandfather
+亡婦	ぼうふ		0	0	deceased wife; deceased lady
+亡母	ぼうぼ		0	0	deceased mother; late mother
+亡命	ぼうめい		7	0	flight from one's country; seeking asylum; defection; emigration (for political reasons)
+亡命者	ぼうめいしゃ		0	0	refugee; exile; displaced persons
+亡友	ぼうゆう		0	0	deceased friend
+亡霊	ぼうれい		1	0	departed spirit; soul of the dead|ghost; apparition
+傍観	ぼうかん		6	0	looking on; remaining a spectator
+傍観者	ぼうかんしゃ		0	0	onlooker; bystander
+傍訓	ぼうくん		0	0	marginal notes
+傍系	ぼうけい		0	0	collateral family; subsidiary line; affiliate|coset
+脇見;わき見;傍視	わきみ;ぼうし=傍視		5	0	looking from the side|looking aside
+傍若無人;旁若無人	ぼうじゃくぶじん		1	0	behaving outrageously as though there were no one around; acting without consideration for others; arrogance; audacity
+傍受	ぼうじゅ		1	0	interception; monitoring; tapping
+傍証;旁証	ぼうしょう		0	0	supporting evidence; corroboration
+傍人	ぼうじん		0	0	bystander
+傍線	ぼうせん		0	0	underline; side line (equivalent to underlining in vertically written text)
+傍聴	ぼうちょう		7	0	listening (to a lecture, hearing, parliament session, etc.); attending (without participating); sitting in (e.g. on a meeting); observing
+傍聴券	ぼうちょうけん		0	0	admission ticket
+傍聴人	ぼうちょうにん		0	0	observer; spectator (e.g. in court); (member of the) public; visitor
+傍聴席	ぼうちょうせき		0	0	visitor's gallery; seats for the public
+傍聴無料	ぼうちょうむりょう		0	0	admission free
+傍聴料	ぼうちょうりょう		0	0	admission fee
+傍点;旁点	ぼうてん		0	0	marks or dots written alongside a word to indicate stress or draw the reader's attention; emphasis mark|guiding marks written beside kanji to facilitate reading of kanbun
+剖検	ぼうけん		0	0	autopsy; necropsy
+坊さん	ぼうさん		6	0	Buddhist priest; monk|boy
+坊や	ぼうや		1	0	boy; son; child|mere boy; stripling; greenhorn
+坊間	ぼうかん		0	0	all over town
+坊主;房主	ぼうず		6	0	Buddhist priest; bonze|close-cropped hair; crew cut; person with a shorn head|boy; sonny; lad|not catching anything (in fishing)|the August 20-point card
+坊主憎けりゃ袈裟まで憎い	ぼうずにくけりゃけさまでにくい		0	0	if you dislike someone, you will end up hating everything he stands for; hate a priest, and you will hate his very vestments
+坊主頭	ぼうずあたま		0	0	close-cropped hair; shaven head
+妨害;妨碍;妨礙	ぼうがい		7	0	disturbance; obstruction; hindrance; jamming
+妨害物	ぼうがいぶつ		0	0	obstacle
+妨業	ぼうぎょう		0	0	sabotage
+妨業員	ぼうぎょういん		0	0	saboteur
+帽子	ぼうし		7	0	hat; cap
+帽章	ぼうしょう		0	0	cap badge
+忘恩	ぼうおん		0	0	ingratitude; thanklessness
+忘我	ぼうが		0	0	trance; ecstasy; enthusiasm
+忘却	ぼうきゃく		6	0	lapse of memory; forgetting completely; (consigning to) oblivion
+忘年	ぼうねん		0	0	forgetting the hardships of the old year|forgetting one another's age difference
+忘年会	ぼうねんかい		6	0	year-end party; "forget-the-year" party; bōnenkai
+房事	ぼうじ		0	0	sex; sexual intercourse; lovemaking
+暴飲	ぼういん		1	0	heavy drinking
+暴飲暴食	ぼういんぼうしょく		0	0	drinking and eating too much
+暴虐	ぼうぎゃく		1	0	tyranny; atrocity
+暴挙	ぼうきょ		4	0	violence; reckless action; (an) outrage
+暴君	ぼうくん		1	0	tyrant; despot
+暴行	ぼうこう		5	0	assault; outrage; act of violence|rape; sexual assault
+暴食	ぼうしょく		1	0	overeating; gluttony
+暴走	ぼうそう		5	0	acting rashly; running wildly; behaving recklessly; reckless driving|runaway (process)|reckless baserunning
+暴走族	ぼうそうぞく		0	0	young motorcycle-riding delinquents; bōsōzoku
+暴徒	ぼうと		4	0	insurgent; rioter; mob
+暴騰	ぼうとう		6	0	sudden rise; sharp rise; boom; skyrocketing
+暴動	ぼうどう		7	0	insurrection; rebellion; revolt; riot
+暴発	ぼうはつ		1	0	spontaneous discharge; accidental gun discharge
+暴風	ぼうふう;あらし		4	0	storm; windstorm; gale
+暴風雨	ぼうふうう;あらし		6	0	rainstorm; storm
+暴戻	ぼうれい		0	0	tyranny; atrocity; brutality
+暴落	ぼうらく		7	0	slump; crash; heavy fall; sudden decline
+暴利	ぼうり		1	0	excessive profits; usury
+暴力	ぼうりょく		7	0	violence; mayhem
+暴力団	ぼうりょくだん		5	0	bōryokudan; gangster organization (organisation); crime syndicate; yakuza
+望遠	ぼうえん		1	0	seeing at a distance
+望遠鏡	ぼうえんきょう		6	0	telescope
+望郷	ぼうきょう		1	0	homesickness; nostalgia
+望郷の念	ぼうきょうのねん		0	0	sense of nostalgia
+望月	もちづき;ぼうげつ		5	0	full moon; moon on the 15th day of the month (by the lunar calendar)|full moon of the eighth lunar month
+某	ぼう		3	0	certain; one
+某国	ぼうこく		0	0	certain country
+某氏	ぼうし		0	0	a certain person; unnamed person; Mr. So-and-so; a certain someone who shall remain unnamed
+某所	ぼうしょ		0	0	certain place
+某日	ぼうじつ		0	0	certain day
+棒	ぼう		7	0	pole; rod; stick; baton|line; dash|spoken monotonously
+棒グラフ	ぼうグラフ		0	0	bar graph; bar chart
+棒暗記	ぼうあんき		0	0	indiscriminate learning by heart
+棒状	ぼうじょう		1	0	cylinder or rod-shaped
+棒切れ;棒きれ;棒切	ぼうきれ;ぼうぎれ=棒切れ,棒切		0	0	stick; piece of wood; billet; piece of a broken pole
+棒線	ぼうせん		0	0	straight line
+棒立ち	ぼうだち		1	0	standing upright; standing bolt upright; rearing
+冒険	ぼうけん		7	0	adventure; venture|venture which is unlikely to succeed; risky attempt; danger; hazard
+冒険者	ぼうけんしゃ		0	0	adventurer
+冒険小説	ぼうけんしょうせつ		0	0	adventure story; novel of adventure
+冒頭	ぼうとう		7	0	beginning; start; outset
+紡機	ぼうき		0	0	spinning machine
+紡糸	ぼうし		0	0	spinning; spun cotton (wool)
+紡織	ぼうしょく		1	0	spinning and weaving
+紡錘;錘	ぼうすい=紡錘;つむ;つみ=錘		0	0	spindle
+紡績	ぼうせき		6	0	spinning (textiles)|spun yarn
+紡績工場	ぼうせきこうじょう		0	0	spinning mill; cotton mill
+紡毛	ぼうもう		0	0	carded wool
+膨張;膨脹;ぼう張	ぼうちょう		7	0	expansion; swelling; increase; growth
+膨張度	ぼうちょうど		0	0	dilation (of a sound wave in acoustics)
+膨張率	ぼうちょうりつ		0	0	rate of expansion
+膨満	ぼうまん		0	0	inflation
+謀議	ぼうぎ		1	0	plot; conspiracy; conference
+謀臣	ぼうしん		0	0	strategist; tactician; schemer
+謀反;謀叛	むほん;ぼうはん=謀叛		1	0	rebellion; uprising; insurrection
+謀略	ぼうりゃく		1	0	strategy; stratagem; trick; scheme
+貿易	ぼうえき		7	0	trade (foreign)
+貿易会社	ぼうえきがいしゃ		0	0	trading company
+貿易業	ぼうえきぎょう		0	0	trading business
+貿易港	ぼうえきこう		0	0	trade port
+貿易収支	ぼうえきしゅうし		0	0	trade balance
+貿易品	ぼうえきひん		0	0	articles of commerce
+貿易法	ぼうえきほう		0	0	trade law
+防衛	ぼうえい		7	0	defense; defence; protection
+防衛庁長官	ぼうえいちょうちょうかん		0	0	Director General of (former) Defence Agency (Defense)
+防衛部長	ぼうえいぶちょう		0	0	assistant chief of staff, g3
+防疫	ぼうえき		4	0	communicable disease control (e.g. by quarantine, disinfection, etc.); prevention of epidemics
+防音	ぼうおん		6	0	soundproof(ing)
+防音室	ぼうおんしつ		0	0	soundproof room
+防火	ぼうか		6	0	fire prevention; fire fighting; fire proof
+防火扉	ぼうかとびら		0	0	fire door
+防火壁	ぼうかへき		0	0	firewall
+防寒	ぼうかん		1	0	protection against cold
+防寒服	ぼうかんふく		0	0	arctic clothes
+防空	ぼうくう		4	0	air defense; air defence
+防空砲	ぼうくうほう		0	0	air defense artillery; air defence artillery
+防御;防禦	ぼうぎょ		7	0	defense; defence; safeguard; protection
+防御部隊	ぼうぎょぶたい		0	0	defending forces
+防護マスク	ぼうごマスク		0	0	protective mask
+防災	ぼうさい		7	0	disaster preparedness; prevention of damage resulting from a natural disaster; protection against disaster
+防災訓練	ぼうさいくんれん		0	0	disaster prevention practice
+防止	ぼうし		7	0	prevention; check
+防止指針	ぼうしししん		0	0	prevention guideline
+防止法	ぼうしほう		0	0	anti-... law
+防湿	ぼうしつ		0	0	damp proofing; moisture proofing
+防臭	ぼうしゅう		1	0	odor-resistant; odour-resistant
+防臭剤	ぼうしゅうざい		0	0	deodorant; deodorizer; deodoriser
+防除	ぼうじょ		1	0	prevention (of plant disease and insect damage); (pest) control; extermination (of harmful insects)|protection (against natural disasters)
+防人	さきもり;ぼうじん		0	0	soldiers garrisoned at strategic posts in Kyushu in ancient times|Chinese soldiers stationed to protect remote regions of the country during the Tang dynasty
+防塵;防じん	ぼうじん		0	0	protection against dust|dust-proof; dust-tight
+防塵室	ぼうじんしつ		0	0	cleanroom
+防塵着	ぼうじんぎ		0	0	dustproof clothing one would use in a cleanroom
+防水	ぼうすい		6	0	waterproofing; making watertight
+防総省	ぼうそうしょう		0	0	Department of Defense (Defence)
+防虫	ぼうちゅう		1	0	protection from insects; insect repellence
+防虫剤	ぼうちゅうざい		1	0	insect repellent
+防長官	ぼうちょうかん		0	0	Secretary of Defence (Defense)
+防毒	ぼうどく		1	0	gasproofing
+防毒面	ぼうどくめん		0	0	gas mask
+防波堤	ぼうはてい		4	0	breakwater; mole
+防犯	ぼうはん		5	0	prevention of crime|security (device, camera, etc.)
+防備	ぼうび		0	0	defense; defence; defensive preparations
+防腐	ぼうふ		1	0	preservation from decay; prevention of putrefaction; embalmment; antisepsis
+防腐剤	ぼうふざい		0	0	antiseptic|preservative
+防壁	ぼうへき		0	0	protective wall; bulwark
+僕	ぼく		7	0	I; me|you|manservant
+僕ら;僕等	ぼくら		3	0	we
+僕たち;僕達	ぼくたち		3	0	we
+僕仲間	ぼくなかま		0	0	fellow servant
+僕婢	ぼくひ		0	0	male and female servants
+卜	ぼく		0	0	choosing; settling; fixing
+卜居	ぼっきょ		0	0	choosing a homesite by divination
+卜者	ぼくしゃ		0	0	fortune teller; soothsayer; diviner
+卜占	ぼくせん		0	0	augury; fortune-telling; divination
+卜筮	ぼくぜい		0	0	fortunetelling; divination
+墨画	ぼくが		0	0	India-ink drawing
+墨痕	ぼっこん		0	0	ink marks; handwriting
+墨守	ぼくしゅ		0	0	adherence (to custom, tradition)
+墨汁	ぼくじゅう		0	0	India ink; China ink|ink (of a cuttlefish, etc.)
+墨書	ぼくしょ		1	0	writing in India ink
+墨池	ぼくち		0	0	inkstone well; inkhorn
+墨堤	ぼくてい		0	0	banks of the Sumida river
+撲殺	ぼくさつ		0	0	beat to death
+撲滅	ぼくめつ		6	0	eradication; extermination; destruction; suppression
+朴直;樸直	ぼくちょく		0	0	simplicity; honesty; naivete
+朴念仁	ぼくねんじん		0	0	quiet unsociable person|obstinate person; blockhead
+朴訥;木訥;朴とつ	ぼくとつ		0	0	unsophisticated; ruggedly honest; artless; unaffected
+牧師	ぼくし		4	0	pastor; minister; clergyman; reverend
+牧人	ぼくじん		0	0	shepherd; herdsman
+牧草	ぼくそう		4	0	pasture; grass
+牧草地	ぼくそうち		0	0	pasture; grassland; meadow
+牧畜	ぼくちく		6	0	stock-farming; livestock farming; cattle breeding
+牧畜業	ぼくちくぎょう		0	0	stock-farming; cattle breeding
+牧童	ぼくどう		0	0	herdboy; shepherd boy; young ranch hand; cowboy
+牧野	ぼくや		4	0	pasture land; ranch
+牧羊	ぼくよう		0	0	sheep farming
+牧羊者	ぼくようしゃ		0	0	sheep breeder; sheepman; shepherd
+勃起	ぼっき		3	0	erection (usu. penis); standing erect; stiffening
+勃興	ぼっこう		0	0	sudden rise to power; sudden rise in prosperity
+勃発;ぼっ発	ぼっぱつ		1	0	outbreak (e.g. of war); outburst; sudden occurrence
+没;歿	ぼつ		1	0	death|rejection (of a manuscript, etc.)|lacking; without
+没我的	ぼつがてき		0	0	self-effacing; selfless
+没交渉	ぼっこうしょう;ぼつこうしょう		0	0	lack of relation (to); independence (of)
+没収	ぼっしゅう		4	0	forfeiture; seizure; confiscation; impounding
+没書	ぼっしょ		0	0	rejected manuscript
+没頭	ぼっとう		6	0	immersing oneself in; being absorbed in; devoting oneself to; giving oneself up entirely to
+没入	ぼつにゅう		0	0	immersion; being absorbed in
+没年;歿年	ぼつねん		1	0	year of a person's death|one's age at death
+没落	ぼつらく		6	0	ruin; fall; collapse
+凡フライ	ぼんフライ		0	0	easy fly
+凡眼	ぼんがん		0	0	(through) a layman's eyes
+凡器	ぼんき		0	0	ordinary talent
+凡愚	ぼんぐ		0	0	common person; foolish commoner
+凡骨	ぼんこつ		0	0	ordinary person
+凡才	ぼんさい		0	0	mediocrity; ordinary ability
+凡作	ぼんさく		0	0	mediocre work; poor work
+凡策	ぼんさく		0	0	mediocre policy; commonplace policy; worthless policy
+凡試合	ぼんしあい		0	0	dull match; dull game
+凡失	ぼんしつ		0	0	common mistake
+凡手	ぼんしゅ		0	0	mediocre ability; person of ordinary skills|uninteresting (trivial, worthless) move (go, shogi, othello, etc.)
+凡庶	ぼんしょ		0	0	common people
+凡書	ぼんしょ		0	0	ordinary book; ordinary handwriting
+凡小	ぼんしょう		0	0	small and of mediocre talent
+凡常	ぼんじょう		0	0	ordinary; common
+凡戦	ぼんせん		0	0	dull game
+凡僧	ぼんそう;ぼんぞう		0	0	unranked priest; ordinary priest|foolish monk
+凡俗	ぼんぞく		0	0	mediocrity; the masses; ordinary run of men
+凡打	ぼんだ		1	0	poor batting
+凡退	ぼんたい		1	0	out in 1-2-3 order
+凡庸	ぼんよう		1	0	mediocre; ordinary; commonplace; banal
+凡流	ぼんりゅう		0	0	ordinary style
+凡慮	ぼんりょ		0	0	ordinary minds; ordinary men
+盆	ぼん		7	0	tray|family; household|O-Bon; Bon Festival; Lantern Festival; Festival of the Dead|gambler's den
+盆画	ぼんが		0	0	tray landscape
+盆景	ぼんけい		0	0	miniature garden; tray landscape
+盆栽	ぼんさい		4	0	bonsai; miniature potted plant
+盆祭り	ぼんまつり		0	0	Bon Festival
+盆石	ぼんせき		0	0	tray-landscape foundation stone
+盆地	ぼんち		6	0	basin (e.g. between mountains)
+盆暮れ;盆暮	ぼんくれ		0	0	Bon and year-end festivals
+盆踊り;盆踊	ぼんおどり		6	0	Bon Festival dance; Lantern Festival dance
+鳴き声;啼き声;啼声;鳴声	なきごえ		4	0	cry (esp. animal); roar; chirp; tweet
+鳴く;啼く	なく	5	5	0	to make sound (of an animal); to call; to cry; to whine|to make a meld call (e.g. pung, kong)
+妄挙	ぼうきょ		0	0	unreasonable actions; lack of discrimination
+妄弁	ぼうべん		0	0	incoherent talk
+妄用	ぼうよう		0	0	misuse; abuse
+木瓜	ぼけ;ボケ;ぼっか;もけ		0	1	Japanese quince (Chaenomeles speciosa); flowering quince
+木剣	ぼっけん;ぼくけん;もくけん;もっけん		0	0	bokken; wooden sword
+木石	ぼくせき		0	0	trees and stones|unfeeling person
+予て;兼ねて	かねて		5	1	previously; already; for some time; for quite a while
+幼い;稚い;幼けない;稚けない	おさない=幼い;いとけない	i	6	0	very young; little|childish; immature
+幼なじみ;幼馴染み;幼馴染	おさななじみ;おさなじみ		6	0	childhood friend; friend from infancy; old playmate
+幼魚	ようぎょ		1	0	fry (young fish)
+幼形進化	ようけいしんか		0	0	paedomorphosis; pedomorphosis
+幼子;幼な子;おさな子	おさなご		1	0	infant; baby; little child
+幼児	ようじ		7	0	young child; toddler|child over 1 but not yet of school age
+幼児ポルノ	ようじポルノ		0	0	child pornography
+幼児語	ようじご		0	0	baby talk (e.g. "choo-choo" for train); words and speech patterns used by infants
+幼時	ようじ;おさなどき		1	0	childhood; infancy
+幼若	ようじゃく		0	0	juvenile
+幼女	ようじょ		1	0	little girl
+幼少	ようしょう		4	0	infancy; childhood; tender age
+幼心;おさな心	おさなごころ		0	0	child's mind; child's heart; young mind
+幼生	ようせい		1	0	larva; larvae
+幼稚	ようち		6	0	infancy|childish; infantile; immature; primitive
+幼稚園	ようちえん		7	0	kindergarten
+幼虫	ようちゅう		4	0	larva; grub; maggot
+幼年	ようねん		1	0	childhood; infancy
+翼	つばさ;よく		7	0	wing|Chinese "Wings" constellation (one of the 28 mansions)
+楼閣	ろうかく		4	0	multistoried building
+楼門	ろうもん		0	0	two-storied gate; tower gate
+狼	おおかみ;おおかめ;おいぬ;オオカミ		4	0	wolf (Canis lupus)|wolf in sheep's clothing; womanizer
+狼煙;烽火;狼烟	のろし;ろうえん=狼煙,狼烟;ほうか=烽火		0	0	beacon; skyrocket; signal fire; smoke signals|starting shot; starting signal
+狼狽	ろうばい		0	0	confusion; dismay; consternation; panic
+狼藉	ろうぜき;ろうじゃく		0	0	disorder; confusion|violence; outrage; riot
+狼藉者	ろうぜきもの		0	0	rioter; ruffian
+曼珠沙華	まんじゅしゃげ;マンジュシャゲ		0	0	red spider lily (Lycoris radiata); cluster amaryllis; cluster belladonna; manjusaka
+拇印	ぼいん		0	0	thumb print
+拇指;母指;栂指	ぼし		0	0	thumb; pollex
+昴	すばる;すまる;ぼう		1	0	Chinese "Hairy Head" constellation (one of the 28 mansions); Pleiades; Seven Sisters
+暈し	ぼかし		0	1	shading off; gradation|bokashi composting; fermented composting
+暈す;暈かす	ぼかす	5	5	1	to blur; to shade off; to gradate|to obscure; to make ambiguous
+梵語	ぼんご		0	0	Sanskrit
+梵妻	ぼんさい		0	0	Buddhist priest's wife
+梵字	ぼんじ		0	0	script used to write Sanskrit (esp. Siddham)
+梵鐘	ぼんしょう		0	0	bonshō; Buddhist temple bell
+梵天王	ぼんてんおう		0	0	Brahma (Hindu creator god)
+梵和辞典	ぼんわじてん		0	0	Sanskrit-Japanese dictionary
+眸子	ぼうし		0	0	eye; pupil
+ホウ酸;ほう酸;硼酸	ホウさん=ホウ酸;ほうさん=ほう酸,硼酸		0	0	boric acid
+ホウ素;ほう素;硼素	ホウそ=ホウ素;ほうそ=ほう素,硼素		0	0	boron (B)
+胼胝;胝	たこ;べんち=胼胝;へんち=胼胝		0	1	callus; callosity; corn
+膀胱	ぼうこう		0	0	urinary bladder
+膀胱炎	ぼうこうえん		0	0	cystitis; inflammation of the bladder
+茫洋;芒洋	ぼうよう		0	0	vast; limitless; boundless
+茫然自失;呆然自失;ぼうぜん自失	ぼうぜんじしつ		0	0	stupor; stupefaction; trance; (being) dumbfounded
+荼枳尼	だきに		0	0	Dakini (fairy-goddess)
+蓼	たで;タデ		1	1	knotweed (Polygonaceae); jointweed; smartweed|water pepper (Persicaria hydropiper)
+蓼食う虫も好き好き;タデ食う虫も好き好き;蓼喰う虫も好き好き;タデ喰う虫も好き好き	たでくうむしもすきずき=蓼食う虫も好き好き,蓼喰う虫も好き好き;タデくうむしもすきずき=タデ食う虫も好き好き,タデ喰う虫も好き好き		0	0	some prefer nettles; there's no accounting for taste; every man to his taste
+襤褸	ぼろ;らんる;ボロ		0	1	rag; scrap; tattered clothes|fault (esp. in a pretense, pretence); defect|run-down; shabby; junky
+襤褸家;襤褸屋;ぼろ屋;ぼろ家	ぼろや		0	0	run-down shabby house
+貔貅;豼貅	ひきゅう		0	0	ferocious leopard-like beast (Chinese legendary animal)|brave warrior
+鍼	はり		0	0	(acupuncture) needle|acupuncture
+鍼灸;針灸	しんきゅう		4	0	acupuncture and moxibustion
+鍼治	しんじ		0	0	acupuncture
+鍼術;針術	しんじゅつ		0	0	acupuncture
+鯔;鰡;鮱	ぼら;ボラ		0	1	striped mullet (Mugil cephalus)
+卯	う;ぼう		3	0	the Rabbit (fourth sign of the Chinese zodiac); the Hare|hour of the Rabbit (around 6am, 5-7am, or 6-8am)
+兼業	けんぎょう		1	0	perusing as a side business; doing in addition to one's main work; running (businesses) simultaneously|side business; job on the side
+鋼板;甲鈑	こうはん;こうばん		6	0	steel sheet; steel plate; steel plates
+南瓜	かぼちゃ;ぼうぶら;なんか;カボチャ		5	1	pumpkin (Cucurbita sp.); squash
+墓参り;墓参	はかまいり;ぼさん=墓参		6	0	visit to a grave
+墓石	ぼせき;はかいし		4	0	tombstone; gravestone
+墓地	ぼち;はかち		7	0	cemetery; graveyard
+戊	つちのえ;ぼ		0	0	5th in rank; fifth sign of the Chinese calendar
+墨客	ぼっかく;ぼっきゃく		0	0	artist; writer
+牧場	ぼくじょう;まきば		7	0	farm (livestock); stock farm; ranch; station|pasture; meadow; grazing land
+凡人	ぼんじん;ぼんにん		6	0	ordinary person; average person; mediocre person
+凡百	ぼんひゃく;ぼんぴゃく		0	0	many; many kinds
+凡夫	ぼんぷ;ぼんぶ		0	0	ordinary person|unenlightened person
+盆灯籠	ぼんとうろう;ぼんどうろう		0	0	Bon Festival lantern
+暴言	ぼうげん		1	0	abusive language; violent language; wild words
+妄信;盲信	ぼうしん=妄信;もうしん		5	0	blind acceptance; blind belief; credulity
+妄説	ぼうせつ;もうせつ		0	0	fallacy; false report
+妄想;盲想	もうそう;ぼうそう		1	0	wild idea; delusion
+妄動;盲動	もうどう;ぼうどう=妄動		0	0	rash act; reckless act
+妄評	ぼうひょう;もうひょう		0	0	unfair criticism; abusive remarks
+孑孑;孑々;孑孒;棒振	ぼうふら;ぼうふり;ボーフラ;ボウフラ		0	1	mosquito larva; wriggler; maggot
+梵刹	ぼんさつ;ぼんせつ		0	0	temple
+恐れる;怖れる;畏れる;懼れる;惧れる	おそれる	1	6	0	to fear; to be afraid of
+飼い犬;飼犬	かいいぬ		1	0	pet dog
+飼い主;飼主	かいぬし		4	0	(pet) owner; keeper
+兼々;予々;兼兼;予予;兼ね兼ね	かねがね		0	1	since long ago; already; for quite a while; for some time now
+凝り;凝;痼り	しこり;こり=凝り,凝		1	0	muscle stiffness (esp. in shoulders)|lump (in tissue, esp. breast); swelling; hardening; lesion|lingering discomfort; uneasiness; bad aftertaste; unpleasant feeling
+凝る;痼る	しこる	5	0	0	to stiffen; to harden
+謀殺	ぼうさつ		0	0	premeditated murder; deliberate murder; willful murder; wilful murder
+忙殺	ぼうさつ		1	0	being extremely busy; being swamped with work
+膨大;厖大;尨大	ぼうだい		7	0	huge; vast; enormous; colossal|swelling; expansion
+傍注;旁註;傍註	ぼうちゅう		0	0	marginal notes; side notes; gloss
+冒涜;冒とく;冒瀆;冒讀	ぼうとく		0	0	blasphemy; curse; profanity; sacrilege
+某々;某某	ぼうぼう		0	0	so-and-so
+望楼;望樓	ぼうろう		0	0	watchtower; observation tower; lookout
+母型;母形	ぼけい		0	0	matrix (printing)
+坊ちゃん;坊っちゃん	ぼっちゃん		6	0	son (of others); boy; young master|green young man from a well-to-do family; young man innocent of the ways of the world
+没後;歿後	ぼつご		4	0	after death; posthumously
+勃々;勃勃	ぼつぼつ		0	0	spirited; rising; energetic
+凡々;凡凡	ぼんぼん		0	0	ordinary; usual
+曼荼羅;曼陀羅	まんだら;マンダラ		1	0	mandala
+呼び出し;呼出し;呼出	よびだし		4	0	call; summons; paging; curtain call|usher who calls the names of wrestlers, sweeps the ring, etc.|telephone number at which a person without a telephone can be reached
+	ー		0	0	long vowel mark (usually only used in katakana)
+亡父	ぼうふ		1	0	deceased father; late father
+亡夫	ぼうふ		1	0	deceased husband; late husband
+防具	ぼうぐ		0	0	guard; protector; defensive armament; personal armor (armour)
+呼びかけ;呼び掛け	よびかけ		7	0	call; appeal
+防戦	ぼうせん		6	0	defensive fight (battle)
+小火	ぼや;しょうか		5	0	small fire
+翼翼;翼々	よくよく		0	0	prudent; very careful
+呼び名;呼名	よびな		6	0	popular name; common name; given name
+彼方此方	あちこち;あちらこちら;あっちこっち;かなたこなた;あなたこなた;アチコチ		5	1	here and there; all around; everywhere; throughout|to get things in the wrong order (back to front); to become muddled up
+彼此;彼是	あれこれ;かれこれ=彼此;ひし=彼此;アレコレ		5	1	this and that; this or that; one thing or another; this way and that|around; about; round about; roughly
+あの世;彼の世	あのよ		5	0	the other world; world of the dead; netherworld
+防水布	ぼうすいふ		0	0	waterproof cloth
+防水扉	ぼうすいひ		0	0	watertight door
+牧歌的	ぼっかてき		1	0	pastoral; idyllic
+遼遠	りょうえん		0	0	remote; far off
+望見	ぼうけん		0	0	watching from afar
+没却	ぼっきゃく		0	0	ignoring; losing sight of (an objective); discarding
+膨隆	ぼうりゅう		0	0	swelling up
+呼号	こごう		0	0	crying out; proclaiming
+翼賛	よくさん		0	0	supporting (e.g. a government); backing up; assistance; countenance
+防虫加工	ぼうちゅうかこう		0	0	mothproof (finish)
+望外	ぼうがい		1	0	unexpected (joy, success, etc.); unanticipated; beyond what one hoped; beyond one's expectations
+防潮堤	ぼうちょうてい		0	0	tide embankment; seawall
+菩提	ぼだい		1	0	bodhi; enlightenment|happiness in the next world
+貿易風	ぼうえきふう		0	0	trade wind
+暴風圏	ぼうふうけん		0	0	storm zone
+棒術	ぼうじゅつ		0	0	bōjutsu (art of using a stick as a weapon)
+卜する	ぼくする	s	0	0	to tell (a person's) fortune; to divine; to fix; to choose
+牧笛	ぼくてき		0	0	shepherds pipe
+木刀	ぼくとう;ぼくっとう;ぼくた;きがたな		1	0	wooden sword
+棒に振る	ぼうにふる	5	0	0	to make a mess of; to sacrifice; to waste
+棒高跳び;棒高跳	ぼうたかとび		1	0	pole vault
+没我	ぼつが		0	0	selflessness
+没常識	ぼつじょうしき		0	0	lack of common sense
+没にする	ぼつにする;ボツにする	s	0	1	to reject (a manuscript); to turn down (a proposal)
+棒読み	ぼうよみ		1	0	reading in a monotone|reading a Chinese classical text without translating it into Japanese
+鍼医;針医	はりい		0	0	acupuncturist
+没個性	ぼつこせい		0	0	lack of individuality or personality
+没個性的	ぼつこせいてき		0	0	impersonal
+	ボックスレンチ;ボックス・レンチ		0	0	socket wrench; box wrench; socket spanner
+盆の窪	ぼんのくぼ		0	1	hollow at nape of the neck
+購入先	こうにゅうさき		0	0	retailer
+牟子	ぼうし		0	0	cap worn by masked dancer (cap covers hair and nape and reaches to the shoulders)
+文旦;文橙	ぶんたん=文旦;ぼんたん;ブンタン;ボンタン		0	1	pomelo (Citrus maxima); shaddock
+呼ばれる	よばれる	1	0	0	to be called (a name); to be referred to (as)|to be treated to something (e.g. a meal); to be invited to
+	ぼそぼそ		0	0	whispering; subdued; murmuring; muttering|dry and tasteless
+呼ばわり	よばわり		1	0	denouncing; calling (e.g. somebody a thief); branding (as)
+棒鱈	ぼうだら		0	0	dried codfish soaked in water for few days, and cooked almost to dryness in soy sauce and water (Kyoto speciality)
+	ぼぼ;ボボ		0	0	pussy (i.e. female genitals)|sexual intercourse
+痼疾	こしつ		0	0	chronic disease
+飼養	しよう		0	0	breeding; raising
+	ぼらぼら		0	0	one after another
+棒鋼	ぼうこう		0	0	steel rod
+墓所	ぼしょ;はかしょ;はかどころ		1	0	graveyard
+没食子	ぼっしょくし;もっしょくし		0	0	gallnut
+木履	ぽっくり;ぼっくり;ぼくり;ぽくり		0	0	girl's lacquered wooden geta|wooden footwear; clogs; sabots
+飼い葉桶;飼葉桶;飼い葉おけ	かいばおけ		0	0	manger; crib
+暮夜	ぼや		0	0	night; evening
+幼名	ようめい;ようみょう;おさなな		0	0	childhood name
+棒杙;棒杭	ぼうぐい		0	0	stake; pile
+募兵	ぼへい		0	0	recruiting
+募金運動	ぼきんうんどう		0	0	fund-raising drive or campaign
+募金箱	ぼきんばこ		0	0	collection box
+募集人員	ぼしゅうじんいん		0	0	number of people to be admitted or accepted
+募集広告	ぼしゅうこうこく		0	0	recruitment advertisement
+募集費	ぼしゅうひ		0	0	recruiting expenses
+墓前	ぼぜん		1	0	in front of a grave
+墓誌銘	ぼしめい		0	0	name of the writer of a gravestone epitaph, engraved after the epitaph
+暮秋	ぼしゅう		0	0	late autumn (fall)
+暮雪	ぼせつ		0	0	twilight snowfall
+暮雲	ぼうん		0	0	twilight clouds
+暮鐘	ぼしょう		0	0	twilight tolling of a bell
+亡羊の嘆	ぼうようのたん		0	0	bemoaning the frustration of reaching truth (for surplus of academic paths); being at a loss
+亡命文学	ぼうめいぶんがく		0	0	exile literature
+亡命生活	ぼうめいせいかつ		0	0	life in exile
+亡命政権	ぼうめいせいけん		0	0	government in exile
+忙中	ぼうちゅう		0	0	(in the midst of) busyness
+忘失	ぼうしつ		0	0	lose; forget
+望蜀	ぼうしょく		0	0	insatiability
+発動機;發動機	はつどうき		0	0	engine
+勃然	ぼつぜん		0	0	suddenly; all at once|flaring up (in anger); in a flare
+防水加工	ぼうすいかこう		0	0	waterproof finish
+防火戸	ぼうかど		0	0	a fire door
+防火建築	ぼうかけんちく		0	0	a fireproof building
+防火塗料	ぼうかとりょう		0	0	fire-resistant paint
+防火線	ぼうかせん		0	0	a firebreak
+防共	ぼうきょう		0	0	anticommunist (policies or measures)
+防炎	ぼうえん		0	0	fire prevention
+防炎剤	ぼうえんざい		0	0	fire-extinguishing agent
+防食;防蝕	ぼうしょく		0	0	protection against corrosion
+防食剤;防蝕剤	ぼうしょくざい		0	0	an anti-corrosive (agent)
+防空壕	ぼうくうごう		1	0	air-raid shelter; bomb shelter
+防風	ぼうふう;ボウフウ		0	0	protection against wind|Saposhnikovia divaricata (species of umbellifer used in Chinese medicine)|Glehnia littoralis (species of umbellifer used in Chinese medicine)
+防砂林	ぼうさりん		0	0	stand of trees planted to control the movement of sand
+防音装置	ぼうおんそうち		0	0	soundproofing (device)
+防雪	ぼうせつ		0	0	anti-snow (device or facility or measure)
+防雪林	ぼうせつりん		0	0	snowbreak (forest)
+防湿剤	ぼうしつざい		0	0	desiccant; desiccating agent
+防弾	ぼうだん		4	0	bulletproof; bombproof
+防御率	ぼうぎょりつ		0	0	earned run average; ERA
+防寒具	ぼうかんぐ		0	0	heavy outfit designed to keep out the cold
+防寒靴	ぼうかんぐつ		0	0	arctic boots
+防塞;防寨	ぼうさい		0	0	fort; defensive position
+防暑	ぼうしょ		0	0	protection against heat
+防潜網	ぼうせんもう		0	0	anti-submarine net
+防熱	ぼうねつ		0	0	heat resistance
+防衛庁	ぼうえいちょう		5	0	Japan Defense Agency (became Ministry of Defense in January 2007)
+防衛施設庁	ぼうえいしせつちょう		4	0	(Japanese) Defense Facilities Administration Agency (Defence)
+防諜	ぼうちょう		0	0	counterintelligence; counterespionage
+防縮	ぼうしゅく		0	0	shrinkproof
+防縮加工	ぼうしゅくかこう		0	0	pre-shrunk
+防護	ぼうご		5	0	protection
+坊主刈り	ぼうずがり		0	0	closely cropped hair
+房中	ぼうちゅう		0	0	within a room
+紡錘形	ぼうすいけい		0	0	spindle-shaped
+紡績工	ぼうせきこう		0	0	a spinner; spinning mill employee
+紡績糸	ぼうせきいと		0	0	spun yarn
+傍白	ぼうはく		0	0	(theatrical) aside
+傍流	ぼうりゅう		0	0	branch; tributary
+傍題	ぼうだい		0	0	subtitle (e.g. of a book)
+膀胱結石	ぼうこうけっせき		0	0	bladder stones; cystoliths
+没理想	ぼつりそう		0	0	(literary) realism; detached perspective
+没趣味	ぼつしゅみ		0	0	commonplace; vapid; insipid
+棒引き	ぼうびき		1	0	cancellation; writing off (a debt)|indicating a long sound in kana|tug o' war; tug of war
+棒倒し	ぼうたおし		0	0	game in which the object is to topple the opposing team's pole
+棒組み;棒組	ぼうぐみ		0	0	galley setting
+棒磁石	ぼうじしゃく		0	0	bar magnet
+棒縞	ぼうじま		0	0	stripes
+水かき;水掻き;蹼;水搔き	みずかき		0	0	web (between fingers or toes)|paddle; paddle blade
+扼殺	やくさつ		0	0	strangulation (with the hands or arms)
+彼我	ひが		0	0	self and others; this and that; both sides; oneself and one's opponent
+あれ程;彼程	あれほど		3	1	to that extent
+謀計	ぼうけい		0	0	conspiracy; plot
+狼火	ろうか		0	0	signal fire; beacon
+狼座;おおかみ座	おおかみざ		0	0	Lupus (constellation); the Wolf
+母子年金	ぼしねんきん		0	0	widowed mother's allowance
+母子家庭	ぼしかてい		0	0	single-mother household; fatherless family
+母子寮	ぼしりょう		0	0	home for mothers and children
+母子健康手帳	ぼしけんこうてちょう		0	0	maternity health record book; mother and child health notebook
+母后	ぼこう		0	0	empress dowager
+母系	ぼけい		0	0	maternal line; mother's side of the family
+母系制	ぼけいせい		0	0	matriarchy
+母系家族	ぼけいかぞく		0	0	matrilineal family
+母権	ぼけん		0	0	maternal rights
+母線	ぼせん		0	0	generating line|bus
+母艦	ぼかん		1	0	mother ship
+某月	ぼうげつ		0	0	a certain month
+某誌	ぼうし		0	0	a certain publication
+牧夫	ぼくふ		0	0	herdsman
+牧牛	ぼくぎゅう		0	0	pasturing cattle
+牧民	ぼくみん		0	0	governing
+牧羊犬	ぼくようけん		0	0	sheepdog
+牧羊地	ぼくようち		0	0	pasture or grazing land
+牧地	ぼくち		0	0	pasture or grazing land
+牧者	ぼくしゃ		0	0	herdsman; ranch hand
+牧舎	ぼくしゃ		1	0	barn; stable
+牧神	ぼくしん		0	0	god of shepherds, herdsmen, flocks and herds; Pan; Faunus
+牧師館	ぼくしかん		0	0	parsonage; rectory; vicarage
+牧歌	ぼっか		0	0	shepherd's song|pastoral poem; pastoral song; pastoral; bucolic
+暴力革命	ぼうりょくかくめい		0	0	violent revolution
+暴圧	ぼうあつ		0	0	violent suppression
+暴民	ぼうみん		0	0	a mob
+暴状	ぼうじょう		0	0	an atrocity or outrage
+暴政	ぼうせい		0	0	tyranny
+暴威	ぼうい		0	0	tyranny; abuse of power; violence (e.g. of a storm)
+暴悪	ぼうあく		0	0	violence
+暴漢	ぼうかん		1	0	hoodlum; ruffian
+暴慢	ぼうまん		0	0	ill-mannered; overbearing
+暴論	ぼうろん		1	0	irrational (line of) argument
+冒険談	ぼうけんだん		0	0	tale of adventure
+冒頭陳述	ぼうとうちんじゅつ		0	0	opening statement
+帽子屋	ぼうしや		0	0	hat shop; hat store; hatter; hatmaker
+帽子掛け;帽子かけ;帽子掛	ぼうしかけ		0	0	hat rack; hat stand; hat peg
+木石漢	ぼくせきかん		0	0	unfeeling or callous person
+木鐸	ぼくたく		0	0	bell with wooden clapper|leader; guide (of the public)
+鋼鉄板	こうてつばん		0	0	steel plate
+鋼製	こうせい		0	0	made of steel
+兼有	けんゆう		0	0	having both
+幼友達	おさなともだち		1	0	childhood friend
+幼生器官	ようせいきかん		0	0	larval organ
+幼年時代	ようねんじだい		1	0	childhood
+幼年期	ようねんき		0	0	childhood; infancy
+幼君	ようくん		0	0	young lord or master
+幼児教育	ようじきょういく		0	0	preschool education; early childhood education
+幼児期	ようじき		0	0	early childhood
+幼芽	ようが		0	0	(wheat) germ
+幼弱	ようじゃく		0	0	young and weak
+幼童	ようどう		0	0	little child
+幼齢	ようれい		0	0	childhood
+幼顔	おさながお		0	0	baby's face
+盆提灯	ぼんぢょうちん		0	0	Bon Festival lantern
+菩提心	ぼだいしん		0	0	aspiration for Buddhahood
+菩提寺	ぼだいじ		1	0	one's family temple; temple with one's family grave
+購求	こうきゅう		0	0	purchase
+購買者	こうばいしゃ		0	0	buyer
+購買部	こうばいぶ		0	0	school store; co-op
+購買組合	こうばいくみあい		0	0	cooperative society
+購読者	こうどくしゃ		0	0	subscriber; reader; buyer
+翼手目	よくしゅもく		0	0	Chiroptera; animal order comprising the bats
+貿易外収支	ぼうえきがいしゅうし		0	0	invisible trade balance
+貿易自由化	ぼうえきじゆうか		0	0	trade liberalization; trade liberalisation
+貿易依存度	ぼうえきいぞんど		0	0	degree of dependence on foreign trade
+貿易商	ぼうえきしょう		0	0	trader
+貿易摩擦	ぼうえきまさつ		0	0	trade friction
+牡丹杏	ぼたんきょう		0	0	variety of Japanese plum
+牡丹雪;ぼたん雪;ボタン雪	ぼたんゆき=牡丹雪,ぼたん雪;ボタンゆき=ボタン雪		0	0	large snowflakes
+飼い殺し;飼殺し	かいごろし		0	0	keeping a domestic animal beyond its useful life|keeping a person on the payroll without utilizing their skills
+飼い猫;飼猫	かいねこ		1	0	pet cat
+飼い桶	かいおけ		0	0	manger
+飼い鳥;飼鳥	かいどり		0	0	pet bird; cage bird
+飼い葉;飼葉	かいば		0	0	fodder
+雪洞	ぼんぼり		0	1	paper-covered lamp or lantern
+呼び子;呼子	よびこ		0	0	whistle
+呼び出し状	よびだしじょう		0	0	summons
+呼び出し電話;呼出し電話;呼出電話	よびだしでんわ		0	0	telephone number at which person without a phone can be reached
+呼び込み;呼込み	よびこみ		1	0	barker; tout; hawker; someone who attempts to attract patrons to entertainment events, shops, bars, and such, by exhorting passing public|calling out to potential customers
+呼吸中枢	こきゅうちゅうすう		0	0	respiratory center; respiratory centre
+呼吸困難	こきゅうこんなん		0	0	labored breathing; laboured breathing; dyspnea; dyspnoea
+呼吸運動	こきゅううんどう		0	0	respiratory movement
+呼び売り	よびうり		0	0	peddling
+呼び物;呼びもの;呼物	よびもの		1	0	main attraction; special feature; big draw
+呼び屋	よびや		0	0	promoter
+呼び値;呼値	よびね		0	0	nominal price
+呼び上げる	よびあげる	1	0	0	to call out
+呼び交わす	よびかわす	5	0	0	to call each other's names
+呼び集める	よびあつめる	1	0	0	to call together; to convene
+呼び慣れる;呼慣れる	よびなれる	1	0	0	to be used to calling (someone by a certain name)
+彼の地;かの地	かのち		0	0	there; that place
+購書	こうしょ		0	0	purchased books; purchasing books
+呼応して	こおうして		0	0	in response; in concert
+翼を張る	つばさをはる	5	0	0	to spread (one's) wings
+翼を広げる	つばさをひろげる	1	0	0	to spread one's wings
+鋼色	はがねいろ		0	0	steel blue
+硼酸末	ほうさんまつ		0	0	borax powder
+棒温度計	ぼうおんどけい		0	0	bar thermometer
+防火造り	ぼうかづくり		0	0	fireproof construction
+妨害放送	ぼうがいほうそう		0	0	radio jamming
+暴虐を極める	ぼうぎゃくをきわめる	1	0	0	to act with extreme violence
+某高校	ぼうこうこう		0	0	a certain high school
+暴虎馮河	ぼうこひょうが		0	0	foolhardy courage
+忙殺される	ぼうさつされる	1	0	0	to be very busily occupied; to be swamped with work
+帽子を取る;帽子をとる	ぼうしをとる	5	0	0	to take off one's hat
+忙中閑有り	ぼうちゅうかんあり		0	0	find odd moments of leisure in one's busy life
+棒で殴る	ぼうでなぐる	5	0	0	to hit with a club
+暴動を治める;暴動を収める	ぼうどうをおさめる	1	0	0	to quell a disturbance
+坊の主	ぼうのあるじ		0	0	master of the priests quarters
+房の内	ぼうのうち		0	0	inside of a chamber
+某の仕業	ぼうのしわざ		0	0	the work (doings) of so-and-so
+茫漠	ぼうばく		0	0	vast; boundless|vague; obscure
+暴風域	ぼうふういき		0	0	storm area (winds of 25mps or more)
+暴力団狩り	ぼうりょくだんがり		0	0	roundup of gangsters
+暴力に訴える	ぼうりょくにうったえる	1	0	0	to resort to violence
+忙を厭わず	ぼうをいとわず		0	0	despite one's busyness
+棒を引く	ぼうをひく	5	0	0	to draw a line
+僕んとこ;僕ん所	ぼくんとこ		0	1	at my place
+母材	ぼざい		0	0	welding base metal; parent metal|base material (in construction, etc.)
+母子とも;母子共	ぼしとも		0	0	both mother and child
+戊辰	つちのえたつ;ぼしん		0	0	Earth Dragon (5th year of the sexagenary cycle, e.g. 1928, 1988, 2048)
+戊戌	ぼじゅつ		0	0	Earth Dog (35th year of the sexagenary cycle, e.g. 1958, 2018, 2078)
+梵天	ぼんてん;ぼんでん		0	0	Brahma (Hindu god)|large staff with plaited paper streamers (used at religious festivals or as a sign)|buoy (used in longline fishing, gillnetting, etc.)|down puff (on the end of an ear pick)
+凡ならざる	ぼんならざる		0	0	uncommon; extraordinary; rare
+盆の縁	ぼんのふち		0	0	edge of a tray
+梵唄	ぼんばい		0	0	song in praise of Buddhas virtues
+幼児殺し	ようじごろし		0	0	infanticide
+翼状	よくじょう		0	0	wing shape
+翼棟	よくとう		0	0	wing (of a building)
+遼東の豕	りょうとうのいのこ		0	0	taking pride in something mundane, thinking it is exceptional; Liaodong boar
+楼観	ろうかん		0	0	watchtower
+母音性	ぼいんせい		0	0	vocalic
+母語話者	ぼごわしゃ		0	0	native speaker
+橡;栃;栃の木;橡の木;杼	とちのき;とち=橡,栃,杼;トチノキ		0	1	Japanese horse chestnut (Aesculus turbinata)
+兼ねない	かねない		0	1	quite capable of ...; could happen; not unlikely to
+ぼっ手繰る	ぼったくる	5	0	1	to overcharge; to rip off
+ボキャ貧	ボキャひん		0	0	lacking the words to say what one means
+牡丹海老;牡丹蝦	ぼたんえび		0	1	botan shrimp (Pandalus nipponensis)
+	ボールカウント;ボール・カウント		0	0	count of balls and strikes
+ぼろを出す;襤褸を出す	ぼろをだす	5	0	0	to reveal the faults
+鋼索鉄道	こうさくてつどう		0	0	cable railway; funicular railway
+傍系血族	ぼうけいけつぞく		0	0	collateral relation by blood
+妨害工作	ぼうがいこうさく		0	0	sabotage
+妨害行為	ぼうがいこうい		0	0	interference; obstruction; sabotage
+暴走運転	ぼうそううんてん		0	0	reckless driving
+暴力団員	ぼうりょくだんいん		0	0	member of an organized crime group; gangster; mobster; yakuza
+冒険家	ぼうけんか		0	0	adventurer
+冒険心	ぼうけんしん		0	0	adventurous spirit; sense of adventure
+貿易黒字	ぼうえきくろじ		0	0	trade surplus
+貿易障壁	ぼうえきしょうへき		0	0	trade barrier
+貿易赤字	ぼうえきあかじ		0	0	trade deficit
+防衛費	ぼうえいひ		0	0	defense costs; defence costs; ERA
+防護壁	ぼうごへき		0	0	protective wall
+翼面積	よくめんせき		0	0	wing area
+呼び塩	よびじお		0	0	desalting (drawing salt) from salted food; salt used for desalting
+防潮	ぼうちょう		0	0	protection against the tide
+防風林	ぼうふうりん		0	0	windbreak (forest); shelterbelt
+幼妻;幼な妻	おさなづま		0	0	very young bride; child bride; childish wife
+硼砂;ホウ砂	ほうしゃ=硼砂;ホウしゃ=ホウ砂		0	0	borax
+荼毘;荼毗	だび		0	0	cremation
+楼	ろう		0	0	tower; tall building; belvedere|turret; lookout; watchtower
+鵺;鵼	ぬえ		0	0	Japanese chimera; mythical creature with a monkey's head, tanuki's body, tiger's limbs, and a snake tail|White's thrush (Zoothera dauma)|mysterious person; person of unknown character; enigma
+ボーア磁子	ボーアじし		0	0	Bohr magneton
+ボース粒子	ボースりゅうし		0	0	boson
+ボーデの法則	ボーデのほうそく		0	0	Bode's law
+ボール爆弾	ボールばくだん		0	0	ball bomb
+ボール螺子	ボールねじ		0	0	ball screw
+ボイルの法則	ボイルのほうそく		0	0	Boyle's law
+ボイル油	ボイルゆ		0	0	boiled oil
+ボギー車	ボギーしゃ		0	0	bogie car
+ボツリヌス菌	ボツリヌスきん		0	0	Clostridium botulinum (bacteria that causes botulism)
+ボランティア活動	ボランティアかつどう		0	0	volunteer activities; volunteerism
+ボルタの電池	ボルタのでんち		0	0	voltaic cell
+ボルツマン定数	ボルツマンていすう		0	0	Boltzmann's constant
+ボンド紙	ボンドし		0	0	bond paper
+牡丹皮	ぼたんぴ		0	0	peony root bark
+牡丹鸚哥	ぼたんいんこ		0	1	lovebird (esp. Lilian's lovebird, Agapornis lilianae)
+彼や是や;彼や此れや	あれやこれや		0	1	this and that
+	ボコボコ;ぼこぼこ;ポコポコ;ぽこぽこ		0	0	with a burble|hollow (sounding)|holey; full of holes or dents; lumpy; bumpy|viciously beating; hitting and kicking repeatedly|here and there
+盆暗	ぼんくら		0	1	stupidity; idiocy|blockhead; idiot; dimwit; mediocrity
+あいつ等;彼奴ら;彼奴等	あいつら		3	1	they
+ボツリヌス中毒	ボツリヌスちゅうどく		0	0	botulism food poisoning
+	ボディビルダー		0	0	bodybuilder
+	ボトックス		0	0	Botox
+呼び水式経済政策	よびみずしきけいざいせいさく		0	0	pump priming
+呼吸器疾患	こきゅうきしっかん		0	0	respiratory illness
+呼吸不全	こきゅうふぜん		0	0	respiratory failure
+購買習慣	こうばいしゅうかん		0	0	buying habit
+亡命希望者	ぼうめいきぼうしゃ		0	0	asylum seeker
+傍論	ぼうろん		0	0	digression; dicta; dictums
+暴力団抗争	ぼうりょくだんこうそう		0	0	gangland war
+貿易保険	ぼうえきほけん		0	0	trade insurance
+防衛能力	ぼうえいのうりょく		0	0	defense capability; defence capability
+防弾ガラス	ぼうだんガラス		0	0	bulletproof glass
+卜骨	ぼっこつ		0	0	fortune-telling using animal bones
+勃起障害	ぼっきしょうがい		0	0	erectile dysfunction; ED
+幼児死亡率	ようじしぼうりつ		0	0	infant mortality rate
+幼児突然死症候群	ようじとつぜんししょうこうぐん		0	0	sudden infant death syndrome; SIDS
+鍼治療;針治療	はりちりょう		0	0	acupuncture treatment
+	ボリュームディスカウント;ボリューム・ディスカウント		0	0	volume discount
+	ボートレース;ボート・レース		0	0	boat race
+幼児虐殺	ようじぎゃくさつ		0	0	Massacre of the Innocents; episode of infanticide by Herod that appears in the New Testament
+暮利比亜;玻里非	ボリビア;ボリヴィア		0	1	Bolivia
+彼女ら;彼女等	かのじょら		0	0	they (females); them
+	ボーダーレス		0	0	borderless
+滂沱	ぼうだ		0	0	streaming (of tears); pouring
+没する;歿する	ぼっする	s	0	0	to sink; to go down; to set|to pass away; to die|to disappear; to vanish|to confiscate
+防滴	ぼうてき		0	0	protection against drops of water
+	ボンタイル		0	0	thick spray-on coating for walls
+牡馬;雄馬	ぼば=牡馬;おうま;おま;おすうま;おんま		0	0	male horse
+	ボイン;ぼいん		0	0	big breasts
+呼びにやる;呼びに遣る	よびにやる	5	0	0	to send for (doctor, etc.)
+ボール投げ	ボールなげ		0	0	ball game; playing catch
+	ボンボン		0	0	bonbon
+母数	ぼすう		0	0	(statistical) parameter
+膨張剤;膨脹剤	ぼうちょうざい		0	0	leavening agent (such as sourdough, yeast, baking powder)
+呼吸を合わせる	こきゅうをあわせる	1	0	0	to synchronise the breathing with the opponent prior to the start of a match
+翼竜	よくりゅう		0	0	pterosaur
+彼なり	かれなり		0	0	(in) his way; peculiar to him
+墨黠虜	ぼくかつりょ		0	0	late Edo-period pejorative for Americans
+暮色蒼然	ぼしょくそうぜん		0	0	dusky; somber light of a gathering dusk
+忙中有閑	ぼうちゅうゆうかん		0	0	having free time to spare in the midst of busyness; leisure in the intervals of one's work
+暴虐非道	ぼうぎゃくひどう		0	0	violent and cruel; tyrannical and atrocious
+墨痕淋漓	ぼっこんりんり		0	0	dripping ink marks; a work of calligraphy being written in bold and vivid strokes
+ボール紙	ボールがみ		0	0	cardboard; pasteboard
+呼び方	よびかた		0	0	way of calling
+幼気	いたいけ		0	1	young and sweet; adorable; cute; tender|pitiful; touching; pathetic; helpless
+幼気ない	いたいけない	i	0	1	innocent; helpless; tender
+妄言多謝	もうげんたしゃ;ぼうげんたしゃ		0	0	kindly excuse my reckless remarks; please excuse my thoughtless words
+暴悪無類	ぼうあくむるい		0	0	incomparably ruthless; diabolical
+防遏手段	ぼうあつしゅだん		0	0	preventive measure
+妨害戦術	ぼうがいせんじゅつ		0	0	obstructive tactics; harassing tactics
+冒険野郎	ぼうけんやろう		0	0	adventure lover
+暴力沙汰	ぼうりょくざた		0	0	(committing, resorting to) an act of violence
+暴力手段	ぼうりょくしゅだん		0	0	violent means
+撲滅運動	ぼくめつうんどう		0	0	exterminatory measure; eradication campaign
+煩悩具足	ぼんのうぐそく		0	0	possessing worldly desires and passions
+凡庸愚昧	ぼんようぐまい		0	0	ordinary and ignorant; mediocre and stupid
+	ポキッと;ぽきっと;ぼきっと		0	0	snappingly; with a snap
+惘惘;惘々	もうもう;ぼうぼう		0	0	flat; listless (through despair)
+茫々;茫茫	ぼうぼう		0	1	vast (ocean, desert, etc.); boundless; extensive|vague (e.g. memories); unclear; fuzzy; hazy|rampant (weeds, etc.); running wild; overgrown|unkempt (hair, beard, etc.); shaggy; scraggly
+ぼろ儲け	ぼろもうけ		0	0	easy money; easy gain; making a killing
+	ボンネットバス;ボンネット・バス		0	0	bus with front engine; cab-behind-engine bus
+狼狽気味	ろうばいぎみ		0	0	being rather confused; looking somewhat dismayed (perturbed)
+防浸	ぼうしん		0	0	watertight; waterproof
+彼方任せ;貴方任せ;あなた任せ	あなたまかせ		0	0	leaving everything to Buddha's providence; depending on others; leaving things to others
+	ボックスカルバート		0	0	box culvert
+いたいけ盛り;幼気盛り	いたいけざかり		0	1	tender age
+	ボレーシュート;ボレー・シュート		0	0	kicking a ball in mid-air (soccer, football)
+ボール箱	ボールばこ		0	0	cardboard box; carton
+	ボストンバッグ;ボストン・バッグ		0	0	Boston bag; overnight bag; traveling bag (travelling)
+	ボビン		0	0	bobbin
+ボルタ電池	ボルタでんち		0	0	voltaic cell
+ボルドー液	ボルドーえき		0	0	Bordeaux mixture (fungicide)
+	ボルネオ		0	0	Borneo
+	ボイップ		0	0	Voice over IP; VoIP
+	ぼけっと;ボケッと;ボケっと		0	0	absent-mindedly; idly; vacantly; doing nothing
+ぼたん鍋;牡丹鍋	ぼたんなべ		0	0	boar meat hot pot; boar stew
+貿易上	ぼうえきじょう		0	0	trade (foreign)
+芒硝	ぼうしょう		0	0	sal mirabilis; mirabilite; sodium sulfate decahydrate; sodium sulphate decahydrate
+ボロ勝ち;ぼろ勝ち	ボロがち=ボロ勝ち;ぼろがち=ぼろ勝ち		0	0	decisive win; winning hands down
+彼自身	かれじしん		0	0	himself; he himself
+	ボリュームゾーン;ボリューム・ゾーン		0	0	mass-market segment; main (e.g. price range); largest (e.g. age group)
+狼少年;オオカミ少年	おおかみしょうねん=狼少年;オオカミしょうねん=オオカミ少年		0	0	boy raised by wolves|boy who cried wolf
+幼稚園児	ようちえんじ		0	0	kindergartener; preschooler
+墨跡;墨蹟	ぼくせき		0	0	writing (especially of a Zen monk); penmanship
+菩提を弔う	ぼだいをとむらう	5	0	0	to hold a memorial service for the dead, praying for their happiness in the next life by chanting sutras
+貿易船	ぼうえきせん		0	0	trading vessel
+暴力団組員	ぼうりょくだんくみいん		0	0	mobsters; gangsters
+飼いならし;飼い馴らし;飼い慣らし	かいならし		0	0	taming; the taming of
+飼い犬に手をかまれる;飼い犬に手を噛まれる	かいいぬにてをかまれる	1	0	0	to be betrayed by a trusted follower
+ぼろ糞;襤褸糞	ぼろくそ;ボロクソ		0	1	worthless; shit|disparaging; demeaning
+母子手帳	ぼしてちょう		0	0	maternity health record book; mother and child health notebook
+凡ミス	ぼんミス		0	0	basic mistake; careless mistake
+防止策	ぼうしさく		0	0	prevention measure; preventive measures
+拇指対向性;母指対向性	ぼしたいこうせい;おやゆびたいこうせい		0	0	ability to oppose the thumb; opposable thumb
+	ぼる	5	0	0	to ask a high price; to overcharge
+	ぼろっちい;ボロっちい	i	0	0	worn-out; crumbling
+暴投	ぼうとう		0	0	wild pitch
+坊主畳	ぼうずだたみ		0	0	tatami mat without a "heri" (edge)
+没風流	ぼつふうりゅう		0	0	unrefined; tasteless; inelegant; prosaic
+没風流漢	ぼつふうりゅうかん		0	0	prosaic person; person of an unromantic turn of mind; philistine
+防衛省	ぼうえいしょう		0	0	Ministry of Defense
+防衛力	ぼうえいりょく		0	0	defense capability (defence)
+	ボコる;ぼこる	5	0	0	to beat the hell out of
+呼び声が高い	よびごえがたかい		0	0	being widely talked about as a prominent prospect (for)
+	ぼやっと;ボヤっと		0	0	absentmindedly; dazedly; vaguely
+	ボラティリティ		0	0	volatility (esp. of a financial market)
+ボロ負け;ぼろ負け	ボロまけ=ボロ負け;ぼろまけ=ぼろ負け		0	0	decisive defeat; rout; thrashing; losing big
+呼吸筋	こきゅうきん		0	0	respiratory muscles
+	ボディーボード;ボディボード;ボディー・ボード;ボディ・ボード		0	0	body board
+	ボールボーイ;ボール・ボーイ		0	0	ball boy
+	ボーラ		0	0	bola (weapon); bolas
+𥝱;杼;禾予	じょ		0	0	10^24
+ボツリヌス毒素	ボツリヌスどくそ		0	0	botulin
+狼男	おおかみおとこ		0	0	werewolf
+防衛機制	ぼうえいきせい		0	0	defense mechanism
+募金活動	ぼきんかつどう		0	0	fund-raising activities
+ボスニア紛争	ボスニアふんそう		0	0	Bosnian Conflict (1992-1998)
+呼吸機能	こきゅうきのう		0	0	respiratory function
+ボウリング場;ボーリング場	ボウリングじょう=ボウリング場;ボーリングじょう=ボーリング場		0	0	bowling alley
+幼少期	ようしょうき		3	0	(early) childhood
+坊ちゃん刈り;坊ちゃん刈	ぼっちゃんがり		0	0	bowl cut; mushroom cut
+呼び戻し;呼戻し	よびもどし		0	0	pulling body slam
+防銹	ぼうしゅう		0	0	anti-rust
+防錆	ぼうせい		0	0	anti-rust
+貿易量	ぼうえきりょう		0	0	amount of trade; trade volume
+暴力シーン	ぼうりょくシーン		0	0	violent scene (in a movie, etc.)
+防犯カメラ	ぼうはんカメラ		3	0	security camera
+杼;梭	ひ		0	0	shuttle (of a loom)
+防火訓練	ぼうかくんれん		0	0	fire drill
+母音調和	ぼいんちょうわ		0	0	vowel harmony
+煩悩鷺	ぼんのうさぎ		0	1	yellow bittern (Ixobrychus sinensis)
+	ボードゲーム;ボード・ゲーム		0	0	board game
+房水	ぼうすい		0	0	aqueous humor
+防衛策	ぼうえいさく		0	0	defense plan
+呼び慕う	よびしたう	5	0	0	to call fondly
+	ボリシェヴィズム;ボルシェヴィズム;ボルシェビズム;ボリシェビズム		0	0	Bolshevism
+	ボット		0	0	bot (autonomous computer program, esp. on a network)
+幼き	おさなき		0	0	very young|childish; immature
+愛様;幼様	いとさん;いとさま=幼様		0	1	daughter (of a good family)
+貿易サービス収支	ぼうえきサービスしゅうし		0	0	balance on goods and services
+	ボーイズラブ;ボーイズ・ラブ		0	0	comics or novels about male homosexuality, targeted at young women
+購買力平価	こうばいりょくへいか		0	0	purchasing power parity; PPP
+幼稚産業保護論	ようちさんぎょうほごろん		0	0	infant-industry argument; theory of infant-industry protection
+惚け茄子	ぼけなす;ボケナス		0	1	slow-witted person; dimwit; halfwit|faded, dull-colored eggplant
+埼玉	さいたま		3	0	Saitama (city, prefecture)
+亡弟	ぼうてい		0	0	one's deceased younger brother
+亡妹	ぼうまい		0	0	one's deceased younger sister
+ボトル缶	ボトルかん		0	0	aluminium can shaped like a bottle (aluminum); metal bottle
+防煙	ぼうえん		0	0	protection from smoke; anti-smoke
+ボースアインシュタイン凝縮	ボースアインシュタインぎょうしゅく		0	0	Bose-Einstein condensate
+	ボソン		0	0	boson
+	ボーリウム		0	0	bohrium (Bh)
+	ボンデージ		0	0	(sexual) bondage
+兼業主婦	けんぎょうしゅふ		0	0	part-time mom; working mother
+母音交替	ぼいんこうたい		0	0	vowel shift
+母音三角形	ぼいんさんかっけい;ぼいんさんかくけい		0	0	vowel triangle
+鋩子	ぼうし		0	0	the edge at the very tip of a sword
+攴繞;攵繞	ぼくにょう		0	1	kanji "strike" radical at right (radical 66)
+攵	のぶん;ぼくづくり		0	0	kanji "strike" radical at right (radical 66)
+牡丹防風	ぼたんぼうふう;ボタンボウフウ		0	1	Peucedanum japonicum (species of umbellifer with edible leaves)
+呼び合う	よびあう	5	0	0	to call each other; to call out to one another
+芒種	ぼうしゅ		0	0	"grain in ear" solar term (approx. June 6, when awns begin to grow on grains)
+暴力団対策法	ぼうりょくだんたいさくほう		0	0	Anti-Organized Crime Law (1991)
+	ボイストレーナー;ヴォイストレーナー;ボイス・トレーナー;ヴォイス・トレーナー		0	0	vocal coach
+菩提道場	ぼだいどうじょう		0	0	Bodhi-manda (place of Buddhist practice or meditation, esp. the place under the bodhi tree where Buddha attained enlightenment)
+卜伝流	ぼくでんりゅう		0	0	Shinto-ryu (school of kenjutsu)
+胼胝体	べんちたい		0	0	corpus callosum
+翼鏡	よくきょう		0	0	speculum (bright patch on the wings of ducks)
+狼瘡	ろうそう		0	0	lupus (esp. lupus vulgaris)
+	ボイル		0	0	to boil (cook)|voile (type of fabric)
+	ボイルド		0	0	boiled (e.g. eggs, potatoes)
+防衛戦	ぼうえいせん		0	0	defensive battle
+防衛線	ぼうえいせん		0	0	line of defence (defense); lines (as in enemy lines, etc.)
+	ボンボヤージュ;ボンヴォヤージュ;ボンボヤージ;ボンボワイヤージュ;ボン・ボヤージュ;ボン・ヴォヤージュ;ボン・ボヤージ;ボン・ボワイヤージュ		0	0	bon voyage; have a nice trip
+膀胱鏡	ぼうこうきょう		0	0	cystoscope
+膀胱癌;膀胱がん	ぼうこうがん		0	0	bladder cancer
+飼兎	かいうさぎ		0	0	domestic rabbit (variety of European rabbit, Oryctolagus cuniculus)
+啼兎;鳴兎	なきうさぎ;ナキウサギ		0	1	pika (rabbit-like animal of family Ochotonidae)
+翼廊	よくろう		0	0	transept
+	ぼんぼん;ボンボン		0	0	fiercely (e.g. of a fire burning)|bong-bong (of clock ringing)|with repeated bangs (e.g. of fire cracker)|striking clock|green young man from a well-to-do family
+	ボディーガード;ボディガード		0	0	bodyguard
+	ボールガール;ボール・ガール		0	0	ball girl (as in tennis)
+	ボートダイブ;ボート・ダイブ		0	0	boat dive
+	ボイヤンシーコントロールデバイス;ボイヤンシー・コントロール・デバイス		0	0	buoyancy control device; BCD
+紡錘体	ぼうすいたい		0	0	spindle
+防音設備	ぼうおんせつび		0	0	soundproofing
+ボーア人;ブーア人;ブール人	ボーアじん=ボーア人;ブーアじん=ブーア人;ブールじん=ブール人		0	0	Boer
+ボーア半径	ボーアはんけい		0	0	Bohr radius
+ボーア戦争;ブーア戦争;ブール戦争	ボーアせんそう=ボーア戦争;ブーアせんそう=ブーア戦争;ブールせんそう=ブール戦争		0	0	(second) Boer War (1899-1902)
+戊辰戦争	ぼしんせんそう		0	0	Boshin War (Japanese civil war between Imperial and shogunate forces, 1868-1869)
+菩提達磨	ぼだいだるま		0	0	Bodhidharma
+幼	いと		0	0	young
+	ぼくぼく		0	0	sound of quiet walking
+灼か;灼たか	あらたか		0	1	clearly miraculous; remarkably miraculous; striking
+房	ぼう		0	0	chamber; room; cell (prison); atrium|home of a monk; monk|Chinese "room" constellation (one of the 28 mansions)
+	ボトムクォーク;ボトムクオーク;ボトム・クォーク;ボトム・クオーク		0	0	bottom quark
+母趾外反症	ぼしがいはんしょう		0	0	bunion; hallux valgus
+	ボールルーム		0	0	ballroom
+ボイスバロットの法則	ボイスバロットのほうそく		0	0	Buys-Ballot's law
+ボイルシャルルの法則	ボイルシャルルのほうそく		0	0	combined gas law
+母平均	ぼへいきん		0	0	population mean
+彼岸桜	ひがんざくら;ヒガンザクラ		0	1	higan cherry (species of weeping cherry tree, Prunus subhirtella); early-flowering cherry (around the spring equinox)|double weeping rosebud cherry (Prunus pendula)
+牡丹桜	ぼたんざくら		0	0	any oriental variety of cherry tree descended from the Oshima cherry
+坊	ぼう;ぼん		0	0	bonze; monk|monk's dwelling|boy; son; sonny|I; me|little
+飼いバト;飼い鳩	かいバト=飼いバト;かいばと=飼い鳩		0	0	domestic pigeon
+ボーマン嚢	ボーマンのう		0	0	Bowman's capsule
+母核	ぼかく		0	0	mother nucleus
+	ボランチ		0	0	defensive midfielder (soccer, football)
+呼び声の高い	よびごえのたかい	i	0	0	widely viewed as a prominent prospect (for)
+	ボジョレーヌーヴォー;ボージョレヌーボー;ボージョレーヌーヴォー;ボジョレー・ヌーヴォー;ボージョレ・ヌーボー;ボージョレー・ヌーヴォー		0	0	Beaujolais Nouveau
+棒人間	ぼうにんげん		0	0	stick figure; stick person
+	ボソリ;ぼそり;ポソリ;ぽそり		0	0	whispering; murmuring; subdued
+	ボンバックス		0	0	Indian silk-cotton tree (Bombax ceiba)
+	ボーンチャイナ;ボーン・チャイナ		0	0	bone china
+昴宿	ぼうしゅく		0	0	Chinese "Hairy Head" constellation (one of the 28 mansions); Pleiades; Seven Sisters
+昴星	ぼうせい;すばるぼし		0	0	Chinese "Hairy Head" constellation (one of the 28 mansions); Pleiades; Seven Sisters
+襷星;翼宿	たすきぼし		0	0	Chinese "Wings" constellation (one of the 28 mansions)
+	ボインボイン		0	0	big breasts|big-breasted
+兼轄	けんかつ		0	0	joint administration
+呼吸孔	こきゅうこう		0	0	breathing hole
+	ボナン		0	0	bonang (small gongs used in the Javanese gamelan)
+墨汁嚢	ぼくじゅうのう		0	0	ink sac (in cephalopods)
+防衛大臣	ぼうえいだいじん		0	0	Minister of Defense; Minister of Defence
+防衛相	ぼうえいしょう		0	0	Minister of Defense; Minister of Defence
+ボタンの木	ボタンのき		0	0	buttonwood tree (the American sycamore, Platanus occidentalis); buttonball tree
+	ボイリング		0	0	boiling
+翼鰓類	よくさいるい		0	0	pterobranchs (hemichordates of class Pterobranchia)
+呼格	こかく		0	0	vocative case
+菩提薩埵	ぼだいさった		0	0	bodhisattva
+	ボディーコンシャス;ボディコンシャス;ボディー・コンシャス;ボディ・コンシャス		0	0	body-conscious (look); tight-fitting (clothing)
+翼果	よっか;よくか		0	0	samara; key
+	ボーランド		0	0	Borland
+ボールド体	ボールドたい		0	0	boldface
+	ボイスコーデック;ボイス・コーデック		0	0	voice codec
+	ボイスメール;ボイスメイル;ボイス・メール;ボイス・メイル		0	0	voice mail; voicemail
+	ボイスメッセージ;ボイス・メッセージ		0	0	voice message
+	ボイスメッセージング;ボイス・メッセージング		0	0	voice messaging
+	ボイラプレート		0	0	boilerplate
+	ボクセル		0	0	voxel
+	ボタンバー;ボタン・バー		0	0	button bar
+	ボックスモデル;ボックス・モデル		0	0	box model
+	ボリュームセット;ボリューム・セット		0	0	volume set
+	ボリュームマネージャ;ボリューム・マネージャ		0	0	volume manager
+	ボリュームラベル;ボリューム・ラベル		0	0	beginning-of-volume label; volume (header) label; volume header
+	ボリュームレンダリング;ボリューム・レンダリング		0	0	volume rendering
+ボリューム見出しラベル	ボリュームみだしラベル		0	0	beginning-of-volume label; volume (header) label; volume header
+ボリューム始めラベル	ボリュームはじめラベル		0	0	beginning-of-volume label; volume (header) label; volume header
+ボリューム指示子	ボリュームしじし		0	0	current volume pointer
+ボリューム終わりラベル	ボリュームおわりラベル		0	0	end-of-volume label; EOV
+ボリューム集合	ボリュームしゅうごう		0	0	volume set
+呼ばれるプログラム	よばれるプログラム		0	0	called program; subprogram
+呼び出し時間;呼出時間	よびだしじかん		0	0	access time
+呼び出し法	よびだしほう		0	0	access mode
+呼び出し命令	よびだしめいれい		0	0	call instruction
+呼ぶプログラム	よぶプログラム		0	0	calling program
+呼出し列	よびだしれつ		0	0	calling sequence
+呼出側	よびだしがわ		0	0	calling side
+呼処理	こしょり		0	0	call processing
+呼制御	こせいぎょ		0	0	call control
+呼制御手順	こせいぎょてじゅん		0	0	call control procedure
+呼損率	こそんりつ		0	0	blocking ratio
+母関数	ぼかんすう		0	0	generating function
+防護領域	ぼうごりょういき		0	0	guarded area
+防爆形	ぼうばくがた		0	0	explosion proof
+彼等;彼ら	あれら		0	1	those (indicating something distant from both speaker and listener, or something understood without naming it directly)
+	ボンタン		0	0	baggy pants, worn by construction workers and juvenile delinquents
+呼び出し側	よびだしがわ		0	0	caller; calling party
+朴伴	ぼくはん;ボクハン		0	1	Camellia japonica 'Bokuhan' (cultivar of common camellia)
+ボクシング部	ボクシングぶ		0	0	boxing club
+ボール遊び	ボールあそび		0	0	playing with balls (e.g. football, playing catch, etc.)
+	ぼってり		0	0	fleshy; plump; chubby; corpulent|to apply thickly; to slap on; to coat with something thick
+	ぼたり;ぼったり		0	0	falling with a splat; oozing; dripping
+ボタン電池	ボタンでんち		0	0	button battery; watch battery; button cell
+某省	ぼうしょう		0	0	a certain ministry; an unspecified ministry
+防災週間	ぼうさいしゅうかん		0	0	Disaster Preparedness Week
+防災の日	ぼうさいのひ		0	0	Disaster Preparedness Day (September 1)
+防カビ;防黴	ぼうカビ=防カビ;ぼうかび=防黴;ぼうばい=防黴		0	0	mold prevention; mildew prevention
+防カビ剤;防黴剤	ぼうカビざい=防カビ剤;ぼうかびざい=防黴剤;ぼうばいざい=防黴剤		0	0	anti-mold agent; mildew-proofing agent
+膨張式	ぼうちょうしき		0	0	inflatable (in the sense of "needs to be inflated for normal use")
+棒状分子	ぼうじょうぶんし		0	0	rod-like molecule
+膨潤	ぼうじゅん		0	0	swelling (with fluid)
+彼個人	かれこじん		0	0	he himself|his personal
+彼女自身	かのじょじしん		0	0	herself; she herself
+	ボツる	5	0	0	to scrap (work in progress, esp. illustration); to reject; to shelve; to cancel (plans, etc.)
+	ヴォールト;ボールト		0	0	vault
+あちら立てればこちらが立たぬ;彼方立てれば此方が立たぬ	あちらたてればこちらがたたぬ		0	0	it's hard to please everybody; damned if you do and damned if you don't
+盆と正月が一緒に来たよう;盆と正月が一緒に来た様	ぼんとしょうがつがいっしょにきたよう		0	0	as if Christmas and one's birthday had come at the same time; as if Lady Luck had just visited twice; as if the Bon Festival and New Year had come at the same time|as if the two busiest days of the year had come at the same time
+ボタンを掛ける	ボタンをかける	1	0	0	to fasten a button
+幼い頃;幼いころ	おさないころ		0	0	when one was a very young child; very early in one's life
+彼とか	かんとか;カントカ		0	1	something; something or other; so-and-so
+防沫;防まつ	ぼうまつ		0	0	splash-proof
+望遠レンズ	ぼうえんレンズ		0	0	telephoto lens
+ボタン穴;ボタン孔	ボタンあな		0	0	buttonhole
+彼を知り己を知れば百戦殆からず	かれをしりおのれをしればひゃくせんあやうからず		0	0	if you know your enemy and know yourself, in a hundred battles you will never be defeated; know your enemy
+梵僧	ぼんそう		0	0	monk (esp. one who maintains his purity)
+呼び習わす;呼びならわす;呼び慣らわす;呼び馴らわす;呼習わす;呼慣らわす	よびならわす	5	0	0	to become accustomed to calling (e.g. someone by a certain name)
+没ネーム	ぼつネーム;ボツネーム		0	0	manga that has been rejected by an editor
+	ボブキャット		0	0	bobcat (Lynx rufus)
+呼吸酵素	こきゅうこうそ		0	0	respiratory enzyme
+幼生生殖	ようせいせいしょく		0	0	paedogenesis; pedogenesis
+	ボリジ		0	0	borage (Borago officinalis)
+	ボアコンストリクター;ボア・コンストリクター		0	0	boa constrictor (Boa constrictor)
+呼び	よび		0	0	call; invitation
+坊ち	ぼんち		0	1	young gentleman; boy
+ぼんぼん時計	ぼんぼんどけい		0	0	striking clock; wall clock; pendulum clock
+	ぼそっと;ボソッと;ボソっと;ぼさっと;ボサッと;ボサっと		0	0	absent-mindedly; vacantly; idly; lazily|in a whisper
+	ぼやかす	5	0	0	to make ambiguous
+	ボールアンパイア;ボール・アンパイア		0	0	ball umpire
+	ボーディングブリッジ;ボーディング・ブリッジ		0	0	boarding bridge
+	ボーディングカード;ボーディング・カード		0	0	boarding card
+	ボーディングパス;ボーディング・パス		0	0	boarding pass
+	ボーディングスクール;ボーディング・スクール		0	0	boarding school
+	ボーディング		0	0	boarding
+	ボビンレース;ボビン・レース		0	0	bobbin lace
+	ボーダープリント;ボーダー・プリント		0	0	border print
+	ボウウインドー;ボウ・ウインドー		0	0	bow window
+翼甲類	よくこうるい		0	0	pteraspids (extinct armoured jawless fishes)
+	ボーカルミュージック;ボーカル・ミュージック		0	0	vocal music
+	ボルトアンペア		0	0	volt-ampere
+	ボルタンメトリー		0	0	voltammetry
+	ボランタリズム		0	0	voluntarism
+呼ばわる	よばわる	5	0	0	to call out; to shout
+	ボールゲーム;ボール・ゲーム		0	0	ball game
+	ボールパーソン;ボール・パーソン		0	0	ball person; ball boy; ball girl
+	ボートマン;ボート・マン		0	0	boat man
+	ボートデッキ;ボート・デッキ		0	0	boat deck
+	ボーテル		0	0	boatel
+	ボートハウス		0	0	boathouse
+	ボディーシザーズ;ボディー・シザーズ		0	0	body scissors (pro wrestling move)
+	ボディースカルプチャー;ボディー・スカルプチャー		0	0	body sculpture
+	ボディースラム;ボディスラム;ボディー・スラム;ボディ・スラム		0	0	body slam (pro wrestling move)
+	ボディーウエーブ		0	0	bodywave (breakdancing)
+	ボイルドエッグ;ボイルド・エッグ		0	0	boiled egg
+	ボイラーマン		0	0	boilerman
+	ボラード		0	0	bollard
+	ボローニャソーセージ;ボローニャ・ソーセージ		0	0	bologna sausage
+	ボロメーター		0	0	bolometer
+	ボートネックライン;ボート・ネックライン		0	0	boot neckline
+	ボラン		0	0	borane
+	ボーダーライト;ボーダー・ライト		0	0	border light
+	ボタニカルアート		0	0	botanical art
+	ボトルグリーン;ボトル・グリーン		0	0	bottle green
+	ボトルシップ;ボトル・シップ		0	0	ship in a bottle
+	ボウガン;ボーガン		0	0	modern crossbow; bow gun
+	ボックスカメラ;ボックス・カメラ		0	0	box camera
+	ボックスコート;ボックス・コート		0	0	box coat
+	ボックスプリーツ;ボックス・プリーツ		0	0	box pleat
+	ボックススパナ;ボックス・スパナ		0	0	box spanner
+	ボーカルスコア;ボーカル・スコア		0	0	vocal score
+	ボレーキック;ボレー・キック		0	0	volley kick
+	ボルタメーター;ボルトメーター		0	0	voltameter; voltmeter
+	ボーリングマシン;ボーリング・マシン		0	0	boring machine
+	ボディアーマー;ボディーアーマー;ボデーアーマー;ボディ・アーマー;ボディー・アーマー;ボデー・アーマー		0	0	body armor; body armour
+防弾チョッキ	ぼうだんチョッキ		0	0	bulletproof vest
+	ボノボ		0	0	bonobo (Pan paniscus)
+	ボルゾイ		0	0	borzoi (breed of dog)
+	ボンバジーン		0	0	bombazine
+鍼療法	はりりょうほう		0	0	acupuncture therapy
+鍼のつぼ;鍼の壷	はりのつぼ		0	0	acupuncture point
+鍼麻酔	はりますい		0	0	anesthesia by acupuncture
+鍼師;はり師	はりし		0	0	acupuncturist
+	ボカッ;ボカン		0	0	bop; pow; bonk; thump
+没前;歿前	ぼつぜん		0	0	prior to death; during one's lifetime
+棒針	ぼうばり		0	0	knitting needle
+翼下	よっか;よくか		0	0	under the wing (esp. of an aircraft)|under one's wing; under one's control
+没収試合	ぼっしゅうじあい		0	0	forfeited game
+没取	ぼっしゅ		0	0	forfeiture (of assets); confiscation
+没義道;無義道	もぎどう;ぼつぎどう=没義道		0	0	brutality; inhumanity
+防塁	ぼうるい		0	0	bulwark; earthwork
+防衛計画の大綱	ぼうえいけいかくのたいこう		0	0	National Defense Program Outline
+膨圧	ぼうあつ		0	0	turgor pressure
+紡績機械	ぼうせききかい		0	0	spinning machine; spinning machinery
+棒先	ぼうさき		0	0	end (of a stick, rod, pole, etc.)|end of a palanquin carrying pole|palanquin bearer
+房室	ぼうしつ		0	0	room; chamber|monk in charge of business in the monks' quarters|bedroom (of a married couple)|locule (in a plant ovary)|atria and ventricles
+房室弁	ぼうしつべん		0	0	atrioventricular valve
+房室結節	ぼうしつけっせつ		0	0	atrioventricular node; AV node
+乏尿	ぼうにょう		0	0	oliguria
+簿価	ぼか		0	0	book value
+妨害工作員	ぼうがいこうさくいん		0	0	saboteur
+墓園;墓苑	ぼえん		0	0	cemetery; graveyard
+勃起不全	ぼっきふぜん		0	0	erectile dysfunction
+防衛機構	ぼうえいきこう		0	0	defence mechanism; defense mechanism
+母音動詞	ぼおんどうし		0	0	vowel stem verb; ichidan verb
+防水着	ぼうすいぎ		0	0	waterproof clothing
+防水性	ぼうすいせい		0	0	waterproof property
+戊申詔書	ぼしんしょうしょ		0	0	Imperial Rescript of 1908
+	ボクシングデー;ボクシング・デー		0	0	Boxing Day (public holiday in the UK, Aus., Canada, etc.)
+	ボーラーハット;ボーラー・ハット		0	0	bowler hat
+呼吸鎖	こきゅうさ		0	0	respiratory chain
+	ボナパルティズム;ボナパルチズム;ボナパルチスム;ボナパルティスム		0	0	Bonapartism
+ぼろくそに言う;襤褸糞に言う	ぼろくそにいう	5	0	0	to speak ill of; to speak very disparagingly about; to speak very harshly about
+没地;歿地	ぼつち		0	0	dead place; place of death
+呼び樋	よびどい		0	0	elbow; gooseneck; rainspout
+防燃	ぼうねん		0	0	fireproof; fire-resistant
+兼学	けんがく		0	0	concurrently studying the teachings of two or more different schools or sects
+	ボトラー		0	0	bottler
+僕女;ボク女	ぼくおんな=僕女;ボクおんな=ボク女		0	0	woman who uses the usually male personal pronoun "boku" to refer to herself
+	ビューブランメル;ボウブラメル		0	0	Beaubrummel (damselfish species, Stegastes flavilatus)
+	ボディアヌスヴルピヌス		0	0	Western pigfish (Bodianus vulpinus)
+防止剤	ぼうしざい		0	0	inhibitor; prevention agent
+	ボックスセット;ボックス・セット		0	0	box set
+	ボルネオメジロザメ		0	0	Borneo shark (Carcharhinus borneensis, species of requiem shark found in Borneo and China)
+	ボウズハギ		0	0	oneknife unicornfish (Naso thynnoides, species of Indo-Pacific tang)
+	ボーテックス;ボルテックス		0	0	vortex
+	ボガートホソオオトカゲ		0	0	Louisiade tree monitor (Varanus bogerti, species of carnivorous monitor lizard)
+幼芽鞘	ようがしょう		0	0	coleoptile; acrospire
+鋼青色	こうせいしょく		0	0	electric blue; steel blue
+帽	ぼう		0	0	hat; cap
+防水シート	ぼうすいシート		0	0	waterproof sheet; tarpaulin; tarp; flysheet (of a tent)
+棒球	ぼうだま		0	0	powerless straight ball
+紡車	ぼうしゃ		0	0	spinning wheel
+戊寅	つちのえとら;ぼいん		0	0	Fire Tiger (15th year of the sexagenary cycle, e.g. 1938, 1998, 2058)
+戊子	つちのえね;ぼし		0	0	Earth Rat (25th year of the sexagenary cycle, e.g. 1948, 2008, 2068)
+戊申	つちのえさる;ぼしん		0	0	Earth Monkey (45th year of the sexagenary cycle, e.g. 1908, 1968, 2028)
+戊午	つちのえうま;ぼご		0	0	Earth Horse (55th year of the sexagenary cycle, e.g. 1918, 1978, 2038)
+墨魚	ぼくぎょ		0	0	cuttlefish; squid
+某社	ぼうしゃ		0	0	certain company; unnamed company
+盆休み	ぼんやすみ		0	0	Bon holidays; Bon holiday period (in mid-August)
+防犯装備	ぼうはんそうび		0	0	security equipment (pepper spray, taser, batons, etc.)|anti-theft device
+幼帝	ようてい		0	0	young emperor
+翼状針	よくじょうしん		0	0	butterfly needle; winged needle
+鍼灸師	しんきゅうし		0	0	acupuncturist and practitioner of moxibustion
+呼起	こき		0	0	recollection; calling to mind
+房中術	ぼうちゅうじゅつ		0	0	ability in the bedroom; art of lovemaking
+房術	ぼうじゅつ		0	0	ability in the bedroom; art of lovemaking
+茅門;萱門	かやもん;ぼうもん=茅門		0	0	thatched-roof gate (used as the entrance to a garden, esp. of a tea ceremony house)|my home
+	ボーボー;ボウボウ;ぼうぼう;ぼーぼー		0	0	vigorously (burning); furiously; fiercely
+鋼鉄製	こうてつせい		0	0	(made of) steel
+母岩	ぼがん		0	0	base rock; country rock; gangue; host rock
+	ボルボックス		0	0	Volvox (genus of green algae)
+楼主	ろうしゅ		0	0	owner of a brothel or restaurant
+亡八;忘八	ぼうはち		0	0	customer at a brothel; john; someone who has forgotten the eight virtues|brothel; owner of a brothel
+膨張宇宙	ぼうちょううちゅう		0	0	expanding universe
+楼上	ろうじょう		0	0	on top of a tall building; balcony; upper floor
+墨家	ぼっか;ぼくか		0	0	mohist; follower of mohism
+翼長	よくちょう		0	0	wing length (esp. of a bird); wingspan (esp. of an aircraft)
+母性本能	ぼせいほんのう		0	0	maternal instinct
+母性遺伝	ぼせいいでん		0	0	maternal inheritance
+鋼枠	こうわく		0	0	steel formwork; steel sets
+簿価会計	ぼかかいけい		0	0	book-value accounting
+臼状火山	きゅうじょうかざん		0	0	pyroclastic cone
+	ボンゴレ;ヴォンゴレ		0	0	clam sauce pasta; vongole (e.g. spaghetti alle vongole)
+暴風雪	ぼうふうせつ		0	0	blizzard; snowstorm
+幼びる	おさなびる	1	0	0	to appear childish
+防刃	ぼうじん		0	0	stab-proof; knife-proof
+冒険的	ぼうけんてき		0	0	adventurous; risky; hazardous; perilous
+坊様;坊ん様	ぼんさま		0	0	monk; priest|boy
+	ぼっちゃま		0	0	son; boy
+牧会書簡	ぼっかいしょかん		0	0	Pastoral Epistles (i.e. Timothy 1 and 2, Titus)
+跼まる	せぐくまる;せくぐまる	5	0	0	to bend down with a round back
+跼む	せくぐむ	5	0	0	to bend down with a round back
+	ボンドガール;ボンド・ガール		0	0	Bond girl
+防災頭巾	ぼうさいずきん		0	0	disaster hood; protective hood worn during earthquakes and other disasters (e.g. to protect from falling objects)
+防空頭巾	ぼうくうずきん		0	0	air-raid hood
+	ボンネットヘッド		0	0	bonnethead (Sphyrna tiburo, species of hammerhead shark found in the Western Hemisphere)
+ボンネット撞木鮫	ボンネットしゅもくざめ;ボンネットシュモクザメ		0	1	bonnethead (Sphyrna tiburo, species of hammerhead shark found in the Western Hemisphere)
+防護服	ぼうごふく		0	0	protective clothing
+幼児虐待	ようじぎゃくたい		0	0	child abuse
+防止対策	ぼうしたいさく		0	0	preventive measure
+呼吸窮迫症候群	こきゅうきゅうはくしょうこうぐん		0	0	respiratory distress syndrome
+傍観的	ぼうかんてき		0	0	hands-off; indifferent; spectatorial
+防衛計画	ぼうえいけいかく		0	0	defence program; defence plan
+ホウ酸塩;硼酸塩	ホウさんえん=ホウ酸塩;ほうさんえん=硼酸塩		0	0	borate
+狼魚	おおかみうお;オオカミウオ		0	1	Bering wolffish (Anarhichas orientalis)
+坊主沙魚	ぼうずはぜ;ボウズハゼ		0	1	Sicyopterus japonicus (species of goby)
+望遠魚	ぼうえんぎょ;ボウエンギョ		0	1	telescopefish (Giganturidae spp., esp. species Gigantura chuni)
+暴力行為	ぼうりょくこうい		0	0	act of violence; violent behavior
+購入価格	こうにゅうかかく		0	0	purchase price
+膀胱造影	ぼうこうぞうえい		0	0	cystography; cystogram
+暴風津波	ぼうふうつなみ		0	0	storm surge
+ボックス席	ボックスせき		0	0	box seat; (restaurant) booth; box (theater, sports stadium, etc.)
+防しわ加工;防皺加工	ぼうしわかこう		0	0	crease proofing; crease resistant finish
+	ボアーハウンド		0	0	boarhound (dog)
+	ボキボキ;ポキポキ;ぽきぽき;ぼきぼき		0	0	cracking sound (e.g. cracking one's knuckles); crunching sound
+彼岸西風	ひがんにし		0	0	westerly wind blowing around the time of the spring equinox
+飼育員	しいくいん		0	0	caretaker (at a zoo or aquarium); keeper; attendant; breeding staff
+盆踊り唄;盆踊り歌;盆踊歌;盆踊唄	ぼんおどりうた		0	0	Bon Festival dance song
+冒険資本	ぼうけんしほん		0	0	venture capital
+防水長靴	ぼうすいながぐつ		0	0	waterproof long boots|waders
+防水ズボン	ぼうすいズボン		0	0	waders
+狼人間	おおかみにんげん		0	0	werewolf
+かの国;彼の国	かのくに		0	0	that country
+呼び出し放送;呼出放送;呼出し放送	よびだしほうそう		0	0	announcement calling for someone (e.g. "would XX please come to the ticket counter")
+臼蓋形成不全	きゅうがいけいせいふぜん		0	0	acetabular dysplasia
+臼蓋	きゅうがい		0	0	acetabular roof
+呼び捨てにする;呼捨てにする	よびすてにする	s	0	0	to address (someone) without using a suffix such as "-san" or "-chan"; to refer to (someone) without a title suffix
+防火用水	ぼうかようすい		0	0	water for fighting fires
+ボイド管	ボイドかん		0	0	cardboard tube for pouring concrete into on building sites
+	ボイド		0	0	void
+翼形類	よくけいるい		0	0	Pteriomorphia (subclass of bivalve molluscs)
+襤褸団扇船喰虫	ぼろうちわふなくいむし;ボロウチワフナクイムシ		0	1	Uperotus clava (species of shipworm)
+翼形;翼型	よくがた		0	0	airfoil profile; aerofoil profile; wing section
+	ボックビール;ボック・ビール		0	0	bock beer
+ボストン茶会事件	ボストンちゃかいじけん		0	0	Boston Tea Party (1773)
+	ボロネーゼ		0	0	bolognese
+膨張係数	ぼうちょうけいすう		0	0	coefficient of expansion
+膨大部	ぼうだいぶ		0	0	ampulla
+膀胱括約筋	ぼうこうかつやくきん		0	0	sphincter muscle of urinary bladder
+棒砂糖	ぼうざとう		0	0	sugarloaf
+	ぼったい	i	0	0	appearing quite ...
+冒険旅行	ぼうけんりょこう		0	0	adventure travel; adventuresome trip; safari
+防虫網	ぼうちゅうもう		0	0	insect net; mosquito net
+	ぼっち		0	0	small point; knob; protuberance|aloneness; loneliness; solitude
+暈け	ぼけ;ボケ		0	1	blur; lack of focus; unsharpness
+防菌	ぼうきん		0	0	anti-microbial; antifungal; antimicrobe
+ボトルネック効果	ボトルネックこうか		0	0	bottleneck effect
+ボンベイ型	ボンベイがた		0	0	hh blood group; Bombay blood group; Bombay phenotype
+幼若ホルモン	ようじゃくホルモン		0	0	juvenile hormone
+幼若化反応	ようじゃくかはんのう		0	0	blastogenesis
+盆梅	ぼんばい		0	0	plum bonsai
+タデ科;蓼科	タデか=タデ科;たでか=蓼科		0	0	Polygonaceae; knotweed or smartweed family of plants
+蓼藍	たであい;タデアイ		0	1	dyer's knotweed (Persicaria tinctoria, used to produce indigo dye)
+煩悩魔	ぼんのうま		0	0	demon of ill desires that injures one's body and mind
+ボタン型電池	ボタンがたでんち		0	0	watch battery; button cell
+芒硝泉	ぼうしょうせん		0	0	hot spring rich in sodium sulfate; sodium sulfate spring
+	ボルネオヤマネコ		0	0	bay cat (Catopuma badia); Bornean cat; Bornean bay cat; Bornean marbled cat
+	ボクシンググローブ;ボクシング・グローブ		0	0	boxing glove
+翼葉	よくよう		0	0	petiole wing (leaf)
+襤褸滓	ぼろかす;ボロカス		0	1	harsh criticism|something worthless or of little value
+拇趾;母趾	ぼし		0	0	big toe; great toe; hallex
+防音壁	ぼうおんへき		0	0	noise barrier; soundproof wall; soundwall; sound barrier
+梵	ぼん		0	0	Brahman; Brahma; ultimate reality of the universe (in Hinduism)|Brahma; Hindu creator god|Sanskrit
+あの子;彼の子;あの娘;彼の娘	あのこ		0	0	that child; that kid; that boy; that girl
+坊主殺し	ぼうずごろし		0	0	female or male prostitute serving a monk; luring a monk into depredation
+暴走車	ぼうそうしゃ		0	0	recklessly driven car; runaway vehicle
+あの世千日この世一日;彼の世千日此の世一日	あのよせんにちこのよいちにち		0	0	a day in life is better than a thousand days in the afterlife; better one day in this world than a thousand in the next
+あの様;彼の様	あのよう		0	1	such; like that; in that way
+	ボンキュッボン;ボン・キュッ・ボン;ボンッキュッボン		0	0	hourglass figure; having a good-looking, full-bodied figure (of a woman); big breasts and buttocks, tight waist
+遼	りょう		0	0	Liao (dynasty, 916-1125 CE); Khitan Empire
+購買力平価説	こうばいりょくへいかせつ		0	0	purchasing power parity theory; PPP theory
+	ボクサーパンツ;ボクサー・パンツ		0	0	boxer briefs; tight boxers
+	ボクサーブリーフ;ボクサー・ブリーフ		0	0	boxer briefs
+ぼうえんきょう座;望遠鏡座	ぼうえんきょうざ		0	0	Telescopium (constellation); the Telescope
+梵学	ぼんがく		0	0	study of Sanskrit|study of Buddhism
+呼出音;呼び出し音;呼出し音	よびだしおん		0	0	ringtone; ring tone|ringback tone; ringing tone
+坊主くさい;坊主臭い	ぼうずくさい	i	0	0	overly pious; sanctimonious; priestly; monkish
+	ぼやき		0	0	complaint; grumble
+棒茶	ぼうちゃ		0	0	twig tea; stem tea; kukicha
+棒振り	ぼうふり		0	0	waving a stick|conductor (orchestra, etc.)
+坊主丸儲け	ぼうずまるもうけ		0	0	monks make pure profit; monks need no capital and have no expenses, so their income is pure profit
+	ボーイミーツガール;ボーイ・ミーツ・ガール		0	0	boy meets girl
+	ボラ		0	0	bora
+戊種	ぼしゅ		0	0	person whose physical suitability for conscription in the former Japanese military could not be determined in that year (e.g. due to illness)
+ボストン糖蜜災害	ボストンとうみつさいがい		0	0	Boston Molasses Disaster (January 15, 1919); Great Molasses Flood
+	ボーダーシャツ;ボーダー・シャツ		0	0	horizontally striped shirt; border shirt
+	ボンボ		0	0	bass drum
+	ボヴァリズム;ボヴァリスム;ボバリスム;ボバリズム		0	0	bovarysme; bovarism; tendency toward escapist daydreaming
+蓼酢	たでず		0	0	water pepper vinegar; vinegar infused and mixed with water pepper leaves, esp. served with salt-grilled sweetfish
+	ぽきり;ぽきん;ぼきり;ぼきん		0	0	snappingly; with a snap
+鍼灸院	しんきゅういん		0	0	acupuncture and moxibustion clinic
+	ボンジョルノ;ボン・ジョルノ		0	0	good morning; good day
+	ボナセーラ;ボナ・セーラ		0	0	good evening
+梵天丸もかくありたい	ぼんてんまるもかくありたい		0	0	I wish the same for myself
+呼吸が合う	こきゅうがあう	5	0	0	to get along; to hit it off; to be on the same page; to work well together
+	ボンブ		0	0	bombe; bombe glacée
+防雨	ぼうう		0	0	protection against rain; rainproof; raintight
+亡羊	ぼうよう		0	0	lost sheep
+ボリビア栗鼠猿	ボリビアりすざる;ボリビアリスザル		0	1	black-capped squirrel monkey (Saimiri boliviensis)
+	ボーナスステージ;ボーナス・ステージ		0	0	bonus stage
+	ボンテボック		0	0	bontebok (Damaliscus pygargus)
+募集株式	ぼしゅうかぶしき		0	0	shares available for subscription; share for subscription
+防湿庫	ぼうしつこ		0	0	moisture-proof cabinet
+棒付き;棒つき	ぼうつき		0	0	on a stick
+	ボトムス		0	0	lower garment (e.g. jeans, slacks, skirt, etc.)
+	ボッコボコ;ぼっこぼこ		0	0	severely beaten up; repeatedly punched and kicked; thoroughly defeated|attacked relentlessly (with words); fiercely criticised; bombarded with verbal abuse
+傍濾胞細胞	ぼうろほうさいぼう		0	0	parafollicular cell
+棒飴	ぼうあめ		0	0	candy stick; stick candy; candy on a stick (e.g. lollipop); cylindrical candy
+暴力的	ぼうりょくてき		0	0	violent
+翼状筋	よくじょうきん		0	0	pterygoid muscle|alary muscle
+	ボリュームサラダ;ボリューム・サラダ		0	0	large salad; filling salad
+翼沙魚	つばさはぜ;ツバサハゼ		0	1	loach goby (Rhyacichthys aspro)
+乏精子症	ぼうせいししょう		0	0	oligozoospermia; oligospermia
+彼岸潮	ひがんじお		0	0	equinoctial tide; equinoctial spring tide
+棒登り;棒のぼり	ぼうのぼり		0	0	pole climbing (gymnastics)
+飼育室	しいくしつ		0	0	breeding facility (e.g. lab. animals); breeding room
+彼岸の入り	ひがんのいり		0	0	first day of the equinoctial week
+	ボディピアス;ボディーピアス;ボディ・ピアス;ボディー・ピアス		0	0	body-piercing
+暴噴	ぼうふん		0	0	blowout (oil well, gas field, etc.)
+	ぼんじり;ぽんじり		0	0	pope's nose; parson's nose; meat from around the coccyx of a chicken
+墓域	ぼいき		0	0	cemetery area; land set aside for burial
+	ボードコード;ボーコード;ボード・コード;ボー・コード		0	0	Baudot code
+防毒マスク	ぼうどくマスク		0	0	gas mask
+	ボーカロイド		0	0	Vocaloid; singing voice synthesis software and related products, or a humanoid persona voiced by such software
+ボカロＰ	ボカロピー		0	0	Vocaloid producer; person producing music using Vocaloid systems
+	ヴォカリーズ;ヴォーカリーズ;ボカリーズ;ボーカリーズ		0	0	vocalise; singing exercise
+扼す	やくす	5	0	0	to command; to dominate|to prevent; to obstruct|to grip; to hold
+呼吸点	こきゅうてん		0	0	liberty (of a stone in go)
+	ボトリチス		0	0	botrytis (Botrytis cinerea); noble rot
+彼流	かれりゅう		0	0	his style; her style; his way (of); her way (of)
+ボタ山;ぼた山	ボタやま=ボタ山;ぼたやま=ぼた山		0	0	slagheap; slag heap; pile of coal waste
+翼幅	よくふく;よくはば		0	0	wingspan
+翼スパン	よくスパン		0	0	wingspan; wingspread
+	ボイストレーニング;ボイス・トレーニング		0	0	voice training
+翼手類	よくしゅるい		0	0	chiropterans (i.e. bats)
+	ボディアート;ボディーアート;ボディ・アート;ボディー・アート		0	0	body art
+	ボリューミー		0	0	voluminous (hair, clothing, etc.); hearty (meal); filling; bulky
+母星	ぼせい		0	0	homeworld; home planet; mother planet
+啼泣	ていきゅう		0	0	crying; wailing; bawling
+	ぼっと		0	0	with a roar (of flames); with a whoosh; flaring up|suddenly blushing|in a daze; absent-mindedly; vacantly; abstractedly|dimly; hazily; faintly; vaguely
+呼集	こしゅう		0	0	gathering (esp. troops); getting together; mustering
+ボンフェローニ補正	ボンフェローニほせい		0	0	Bonferroni correction
+母分散	ぼぶんさん		0	0	population variance
+母性効果	ぼせいこうか		0	0	maternal effect
+	ボコハラム;ボコ・ハラム		0	0	Boko Haram; African Islamist terrorist group
+暴君竜	ぼうくんりゅう		0	0	Tyrannosaurus rex
+灼く	やく	5	0	0	to tan (i.e. suntan); to burn
+忘恩行為	ぼうおんこうい		0	0	act of ingratitude
+防災無線	ぼうさいむせん		0	0	wireless-activated disaster warning system
+母乳栄養	ぼにゅうえいよう		0	0	breast feeding; maternal feeding
+暴動鎮圧	ぼうどうちんあつ		0	0	riot control
+ボタンを掛け違える;ボタンをかけ違える	ボタンをかけちがえる	1	0	0	to button up wrong; to start from the wrong button|to bungle up the order
+燼滅	じんめつ		0	0	completely destroying (esp. by fire); burning to ashes|becoming extinct; disappearing
+墨	ぼく		0	0	Mexico
+ボクっ娘;ボクっ子;僕っ娘;僕っ子	ボクっこ=ボクっ娘,ボクっ子;ぼくっこ=僕っ娘,僕っ子		0	0	young woman who uses the first person pronoun "boku"
+	ボーター		0	0	boater
+防塵服	ぼうじんふく		0	0	dust-preventive clothing; dust-free workwear; dustproof workwear
+彼式	あれしき		0	1	so trifling; so trivial
+暴	ぼう		0	0	violence; force
+母貝	ぼがい		0	0	pearl oyster
+呼出符号;呼び出し符号	よびだしふごう		0	0	(radio) call sign; (radio) call letters
+	ボンナペティ;ボン・ナペティ		0	0	enjoy!
+幼形成熟	ようけいせいじゅく		0	0	neoteny
+防鳥ネット	ぼうちょうネット		0	0	bird net; bird netting
+防鳥網	ぼうちょうあみ		0	0	bird net; bird netting
+防鳥	ぼうちょう		0	0	birdproofing; protection from birds
+幼鳥	ようちょう		0	0	young bird; juvenile; chick
+	ボラバイト		0	0	paid volunteer work (e.g. on a farm); work which is not done primarily to earn money
+盆茣蓙;盆ござ	ぼんござ		0	0	gambling mat (for dice games)|altar mat for laying out offerings during the Bon festival
+望診	ぼうしん		0	0	the four examinations (in Chinese medicine: seeing, hearing, asking, touching)
+貿易協定	ぼうえききょうてい		0	0	trade agreement
+幼児洗礼	ようじせんれい		0	0	infant baptism; pedobaptism; paedobaptism
+	ボテボテ;ぼてぼて		0	0	bulky (e.g. clothing); ungainly; heavy; big|poorly hit; weak
+	ボテッと;ぼてっと		0	0	podgily; plumply; thickly
+棒青海苔	ぼうあおのり;ボウアオノリ		0	1	gutweed (Ulva intestinalis); grass kelp
+鋼繊維	こうせんい		0	0	metal fiber (esp. used in reinforced concrete); steel fiber
+	ボドゲ		0	0	board game
+	ボナペティ		0	0	bon appétit
+	ボスキャラ;ボス・キャラ		0	0	boss character (video games)
+幼根	ようこん		0	0	radicle
+坊主めくり;坊主捲り	ぼうずめくり		0	0	bozu mekuri; bonze turnup; card game played with a hyakunin isshu deck
+狼爪	ろうそう;おおかみづめ		0	0	dewclaw
+凡事	ぼんじ		0	0	reasonable thing; natural thing
+凡事徹底	ぼんじてってい		0	0	do your best; give it your all
+募入	ぼにゅう		0	0	allotment (of shares, bonds, etc.); flotation; subscription
+	ボイシング		0	0	voicing
+防災倉庫	ぼうさいそうこ		0	0	emergency supplies storehouse
+防災非常袋	ぼうさいひじょうぶくろ		0	0	survival bag; bag filled with emergency supplies
+	ボルダリング		0	0	bouldering
+幼稚園教諭	ようちえんきょうゆ		0	0	kindergarten teacher
+僕んち;僕ん家	ぼくんち;ボクンチ		0	1	my home
+	ボジョレーヌーボー;ボジョレー・ヌーボー		0	0	Beaujolais Nouveau
+	ボナンザ		0	0	bonanza
+防衛本能	ぼうえいほんのう		0	0	protective instinct; defensive instinct
+紡績機	ぼうせきき		0	0	spinning machine; spinner; jenny
+防護巡洋艦	ぼうごじゅんようかん		0	0	protected cruiser
+彼岸河豚	ひがんふぐ;ヒガンフグ		0	1	panther puffer (Takifugu pardalis)
+防寒帽	ぼうかんぼう		0	0	arctic cap; watch cap
+防弾ベスト	ぼうだんベスト		0	0	bulletproof vest
+幼者	ようしゃ		0	0	young child; infant
+	ボーダーコリー;ボーダー・コリー		0	0	border collie
+	ボウリングレーン;ボウリング・レーン		0	0	bowling lane
+ぼろぼろの木;ボロボロの木	ぼろぼろのき=ぼろぼろの木;ボロボロのき=ボロボロの木;ボロボロノキ		0	0	Schoepfia jasminodora (tree of family Schoepfiaceae)
+ぼかし染め;暈し染め;ぼかし染;暈し染	ぼかしぞめ		0	0	gradation dyeing
+妨害罪	ぼうがいざい		0	0	(crime of) obstruction; obstruction charge
+	ボイスチャット;ボイス・チャット		0	0	voice chat (e.g. in a video game)
+	ボイチャ		0	0	voice chat
+	ボルドー		0	0	Bordeaux
+亡羊補牢	ぼうようほろう		0	0	locking the barn door after the horse has bolted; doing something too late; mending the pen after the sheep are lost
+購う	あがなう	5	0	0	to buy; to pay for
+	ボバル		0	0	Bobal (wine grape variety)
+紡毛糸	ぼうもうし		0	0	woolen yarn; woollen yarn; knitting wool
+ボテ腹	ボテばら		0	0	belly of a pregnant woman
+防衛軍	ぼうえいぐん		0	0	defence forces; defence corps
+呼気検査	こきけんさ		0	0	breath test; breathalyzer test
+	ボンナイフ		0	0	small folding knife with a rectangular blade used to sharpen pencils
+	ボタニカル		0	0	botanical
+暴風警報	ぼうふうけいほう		0	0	storm warning
+ホウケイ酸;硼珪酸	ホウケイさん=ホウケイ酸;ほうけいさん=硼珪酸		0	0	borosilicic acid
+ホウケイ酸ガラス;硼珪酸ガラス	ホウケイさんガラス=ホウケイ酸ガラス;ほうけいさんガラス=硼珪酸ガラス		0	0	borosilicate glass
+ホウケイ酸塩;硼珪酸塩	ホウケイさんえん=ホウケイ酸塩;ほうけいさんえん=硼珪酸塩		0	0	borosilicate
+発;發;𤼵	ハツ		0	0	green dragon tile|winning hand with a pung (or kong) of green dragon tiles
+予てより;兼ねてより	かねてより		0	1	previously; already; beforehand; in advance
+	ボイセンベリー;ボイズンベリー;ボイゼンベリー		0	0	boysenberry (Rubus ursinus x R. idaeus)
+	ボディビルディング;ボディービルディング;ボディ・ビルディング;ボディー・ビルディング		0	0	bodybuilding
+暴排	ぼうはい		0	0	combating organized crime; elimination of criminal gangs
+	ボックスドライバー;ボックス・ドライバー		0	0	nut spinner
+暴力団排除	ぼうりょくだんはいじょ		0	0	combating organized crime; elimination of criminal gangs
+	ボリウッド		0	0	Bollywood
+	ボッチャ		0	0	boccia (sport, similar to bocce, played by people with impaired motor skills)
+母樹	ぼじゅ		0	0	seed tree; mother tree
+	ボクササイズ		0	0	Boxercise (trademark)
+	ボツ		0	0	rejection (of a manuscript, etc.)
+棒ほど願って針ほど叶う	ぼうほどねがってはりほどかなう		0	0	you can't always get what you want; man plans and God laughs; things don't always turn out the way you hope
+墨譜	ぼくふ;はかせ		0	0	pitch and length marks (to accompany a Buddhist liturgical chant, etc.)
+没入感	ぼつにゅうかん		0	0	sense of immersion (esp. in video games, etc.); immersion
+幼児退行	ようじたいこう		0	0	infantile regression
+呼吸器学	こきゅうきがく		0	0	pulmonology; pneumology; respirology
+飼育箱	しいくばこ		0	0	insect rearing cage
+飼育瓶;飼育びん	しいくびん		0	0	bottle for raising insects
+望観	ぼうかん		0	0	observation; looking out (into the distance)
+	ボールプール;ボール・プール		0	0	ball pit; ball pool
+臼茸	うすたけ;ウスタケ		0	1	shaggy chanterelle (Turbinellus floccosus); scaly chanterelle; woolly chanterelle
+貿易戦争	ぼうえきせんそう		0	0	trade war
+茫然;ぼう然	ぼうぜん		0	0	vague
+鋼球	こうきゅう		0	0	steel ball; bearing ball
+幼保園	ようほえん		0	0	combined day-care center and kindergarten
+煩悩の犬は追えども去らず	ぼんのうのいぬはおえどもさらず		0	0	one cannot escape from one's worldly desires; the hounds of earthly desires would return each time they are driven away
+幼物語	おさなものがたり		0	0	stories from one's childhood|children's story; fairy tale
+棒キャンディ;棒キャンディー;棒キャンデー	ぼうキャンディ=棒キャンディ;ぼうキャンディー=棒キャンディー;ぼうキャンデー=棒キャンデー		0	0	candy stick; lollipop
+呼吸停止	こきゅうていし		0	0	cessation of breathing; respiratory arrest
+飼育場	しいくじょう		0	0	breeding ground; breeding farm
+棒付きキャンディー;棒つきキャンディー;棒付きキャンディ;棒つきキャンディ;棒付きキャンデー;棒つきキャンデー	ぼうつきキャンディー=棒付きキャンディー,棒つきキャンディー;ぼうつきキャンディ=棒付きキャンディ,棒つきキャンディ;ぼうつきキャンデー=棒付きキャンデー,棒つきキャンデー		0	0	lollipop
+ボーナス商戦	ボーナスしょうせん		0	0	bonus-time sales offensive
+ボロが出る;ぼろが出る;襤褸が出る	ボロがでる=ボロが出る;ぼろがでる=ぼろが出る,襤褸が出る	1	0	0	to have one's faults exposed; to have one's secrets blown
+牡丹刷毛	ぼたんばけ		0	0	kabuki brush (type of powder brush)
+防護団	ぼうごだん		0	0	civilian defense corps (pre-war Japan)
+防犯システム	ぼうはんシステム		0	0	security system
+ボス弁	ボスべん		0	0	independent lawyer; lawyer with their own practice
+幼獣	ようじゅう		0	0	young animal (esp. mammal)
+幼体	ようたい		0	0	immature form (of an organism); young animal
+兼務寺	けんむじ		0	0	Buddhist temple without a dedicated head priest
+	ボディタッチ;ボディータッチ;ボディ・タッチ;ボディー・タッチ		0	0	touching (somebody)
+暴雨	ぼうう		0	0	torrential rain
+防戦一方	ぼうせんいっぽう		0	0	defensive-only
+遼寧省	りょうねいしょう		0	0	Liaoning Province (China)
+暴力団関係者	ぼうりょくだんかんけいしゃ		0	0	person involved in a gang; person with gangster associations; yakuza member
+	ボイスパーカッション;ボイス・パーカッション		0	0	vocal percussion; beatboxing
+	ボイパ		0	0	vocal percussion; beatboxing
+防錆剤	ぼうせいざい		0	0	anti-corrosive (agent); anti-rust; corrosion inhibitor
+購買層	こうばいそう		0	0	purchasers; customer base; market (for a product)
+防火シャッター	ぼうかシャッター		0	0	fire shutter
+幼稚園バス	ようちえんバス		0	0	school bus (for kindergarten children); kindergarten bus
+	ボーノ		0	0	delicious; great; wonderful
+	ボッコンチーニ		0	0	bocconcini
+	ボゴタ		0	0	Bogotá (Colombia)
+防災行政無線	ぼうさいぎょうせいむせん		0	0	government emergency radio system for disaster prevention and relief
+棒渦巻銀河	ぼううずまきぎんが		0	0	barred spiral galaxy
+幼児性愛者	ようじせいあいしゃ		0	0	pedophile; paedophile
+呼吸器感染	こきゅうきかんせん		0	0	respiratory tract infection; RTI
+	ボイトレ		0	0	voice training
+暴挙に出る	ぼうきょにでる	1	0	0	to resort to violence; to perform a drastic act
+彼女なり	かのじょなり		0	0	(in) her way; peculiar to her
+冒険団	ぼうけんだん		0	0	team of adventurers; group of adventurers
+彼ピッピ;彼ぴっぴ	かれピッピ=彼ピッピ;かれぴっぴ=彼ぴっぴ		0	0	boyfriend; almost boyfriend
+彼ピ;彼ぴ	かれピ=彼ピ;かれぴ=彼ぴ		0	0	boyfriend
+	ボディソープ;ボディーソープ;ボディ・ソープ;ボディー・ソープ		0	0	body soap
+紡毛織物	ぼうもうおりもの		0	0	woolen fabric; woollen fabric
+牧場主	ぼくじょうしゅ		0	0	rancher; cattleman; person who owns or runs a ranch
+謀将	ぼうしょう		0	0	military general skilled at strategy
+防火水槽	ぼうかすいそう		0	0	fire cistern
+防カメ	ぼうカメ		0	0	security camera
+母体保護法	ぼたいほごほう		0	0	Maternal Health Act
+	ボンビー;ぼんびー		0	0	poor; poverty-stricken; destitute
+暴力を振るう;暴力をふるう	ぼうりょくをふるう	5	0	0	to behave violently; to commit violence; to use force
+紡織業	ぼうしょくぎょう		0	0	spinning and weaving industry; textile industry
+防撓材	ぼうとうざい		0	0	stiffener
+防遏	ぼうあつ		0	0	prevention; preclusion
+妨害機	ぼうがいき		0	0	jammer (e.g. radio signals)
+防楯	ぼうじゅん		0	0	gun shield (esp. artillery)
+盆と正月	ぼんとしょうがつ		0	0	the Bon Festival and New Year|two great things (happening at the same time)
+幼児期健忘	ようじきけんぼう		0	0	childhood amnesia; infantile amnesia
+棒姉妹	ぼうしまい		0	0	pogo sisters; women who have had sex with the same man
+暴支膺懲	ぼうしようちょう		0	0	punishing savage China
+卜人	ぼくじん		0	0	fortune teller; diviner
+	ボーテ		0	0	beauté; beauty
+牡丹色	ぼたんいろ		0	0	light crimson; scarlet tinged with purple
+発兌;發兌	はつだ		0	0	publication; printing
+墓上	ぼじょう		0	0	on a grave; by a grave
+防衛装備庁	ぼうえいそうびちょう		0	0	Acquisition, Technology & Logistics Agency (of the Ministry of Defense)
+あなた様;貴方様;彼方様	あなたさま		0	0	you
+墓室	ぼしつ		0	0	burial chamber
+ボール拾い	ボールひろい		0	0	fetching balls (tennis, baseball, etc.)|ball boy
+梵本	ぼんぽん;ぼんぼん		0	0	book in Sanskrit characters (e.g. scripture); book from India
+梵文	ぼんぶん		0	0	Sanskrit writing; Sanskrit text|Sanskrit scripture; scripture in Sanskrit characters
+	ボンバー;ボマー		0	0	bomber
+亡	ぼう		0	0	death|the late; the deceased
+暴を以て暴に易う;暴をもって暴に易う	ぼうをもってぼうにかう		0	0	to replace one tyranny by another; to use violence against violence
+勃	ぼつ		0	0	Bulgaria
+	ボー		0	0	baud
+幼	よう		0	0	infancy; childhood; infant; child
+牧	ぼく		0	0	regional governor in ancient China
+母教会	ぼきょうかい		0	0	mother church; main church|church where one was baptized
+	ボマイェ		0	0	bomaye (wrestling move); Kinshasa knee strike
+防火管理者	ぼうかかんりしゃ		0	0	fire protection manager
+	ボディシェイミング;ボディーシェイミング;ボディ・シェイミング;ボディー・シェイミング		0	0	body shaming
+	ボイスチェンジャー;ボイス・チェンジャー		0	0	voice changer
+	ボイチェン		0	0	voice changer
+	ボックスシーツ;ボックス・シーツ		0	0	fitted sheet; box sheet
+防舷材	ぼうげんざい		0	0	fender (on a boat)
+防舷物	ぼうげんぶつ		0	0	fender (on a boat)
+彼の;彼	かの		0	1	that well-known ...
+ボーナス払い	ボーナスばらい		0	0	loan, credit card, etc. arrangement where one makes an extra payment on receiving a bonus
+卜術	ぼくじゅつ		0	0	fortune-telling; divination
+盆明け	ぼんあけ		0	0	just after O-Bon; the period (immediately) after O-Bon
+盆棚	ぼんだな		0	0	shelf with offerings for welcoming the spirits of one's ancestors during the Bon Festival
+盆花	ぼんばな		0	0	O-Bon flower; flower placed on a shelf to welcome the spirits during O-Bon
+	ボーラス		0	0	bolus
+	ボディス		0	0	bodice
+	ボランタリー;ヴォランタリー		0	0	voluntary
+ボタン連打	ボタンれんだ		0	0	button mashing (e.g. in video games); repeated button-pushing
+購入日	こうにゅうび		0	0	purchase date
+幼稚園生	ようちえんせい		0	0	kindergartener; preschooler
+兼担	けんたん		0	0	serving concurrently as; holding the additional post of
+防汚剤	ぼうおざい		0	0	antifoulant; antifouling
+防汚塗料	ぼうおとりょう		0	0	antifouling paint
+防汚	ぼうお		0	0	antifouling; stain resistance; stain-proofing; anti-soiling
+ボツワナ共和国	ボツワナきょうわこく		0	0	Republic of Botsawana
+ボリビア多民族国	ボリビアたみんぞくこく		0	0	Plurinational State of Bolivia
+簿冊	ぼさつ		0	0	(bound) book; notebook
+坊ちゃん団子;坊っちゃん団子	ぼっちゃんだんご		0	0	Botchan dango; tricolor dango on a skewer (matcha, egg yolk, and red bean paste)
+盆中	ぼんなか		0	0	gambler's den
+翼開長;翼開張	よくかいちょう		0	0	wingspan (of a bird); wingspread
+防衛食	ぼうえいしょく		0	0	defense rations
+防災拠点	ぼうさいきょてん		0	0	disaster prevention base
+	ボンボニエール		0	0	bonbonnière; sweet box; candy box; party favour
+ボケ味;ぼけ味;暈け味	ボケあじ=ボケ味;ぼけあじ=ぼけ味,暈け味		0	0	bokeh; out-of-focus style; blur style
+ボス戦	ボスせん		0	0	boss battle; boss fight
+募集要項	ぼしゅうようこう		0	0	application information; application guidelines; application handbook
+ぼっち飯	ぼっちめし		0	0	solitary meal
+購入品	こうにゅうひん		0	0	purchased item; purchased goods; (a) purchase
+妄言	もうげん;ぼうげん		0	0	reckless remark; rash remark; thoughtless words; falsehood
+暴言を吐く;暴言をはく	ぼうげんをはく	5	0	0	to hurl abuse (at); to use abusive language
+防眩	ぼうげん		0	0	antiglare (filter, mirror, etc.)
+萌芽更新	ほうがこうしん;ぼうがこうしん		0	0	coppicing; coppice regeneration

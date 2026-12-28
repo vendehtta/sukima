@@ -1,0 +1,995 @@
+	ずかずか		0	0	making a rude entrance; barging in
+	ズキズキ;ずきずき		5	0	throbbing with pain
+	ずけずけ;つけつけ;づけづけ		0	0	(speak) bluntly; frankly
+	ずっしり;ずしり;ずしっ;ズシッと		0	0	heavily; profoundly
+	ずっと;ずーっと;ずうっと		5	0	continuously in some state (for a long time, distance); throughout; all along; the whole time|much (better, etc.); by far; far and away|far away; long ago|direct; straight
+ずばずば言う	ずばずばいう	5	0	0	to speak one's mind; to speak very frankly
+	ずばり;ズバリ		5	0	decisively; decidedly; boldly; once and for all|precisely; exactly
+ずぶ濡れ	ずぶぬれ		0	0	dripping wet; soaked; drenched
+滑らす	ずらす	5	5	1	to shift; to slide (e.g. something away from something else); to move (e.g. something out of the way)|to put off; to delay; to postpone; to stagger (e.g. working hours)
+	ずらっと;ズラッと		0	0	in a line; in a row
+	ずるずる;ズルズル;づるづる		5	0	(dragging a large or heavy item) slowly|(falling) little by little; (slipping) gradually; (drawing back) slowly; with a slither|on and on; while putting off; slovenly; interminably|with a slurp; with a sniffle|loose; lax; inconclusive; unresolved
+	ずれ		1	0	gap; lag; slippage|difference; discrepancy|shear (e.g. shear stress)
+	ずれる;ズレる	1	5	0	to slide; to slip off; to get dislocated; to be out of alignment
+	ずんずん		0	0	rapidly (e.g. progress, moving forward); growing visibly; quickly; steadily
+迚も	とても;とっても		5	1	very; awfully; exceedingly|(not) at all; by no means; simply (cannot)
+惚け;呆け	ぼけ;ボケ		5	1	fool; idiot|dotage; senility; dementia|touched in the head (from); out of it (from); feeling sluggish (from); not yet up to par (after)|funny man (of a comedy duo)
+	イズム;ズム		3	0	ism|-ism
+	ズートスーツ		0	0	zoot suit
+	ズーミング		0	0	zooming
+	ズーム		3	0	zoom
+	ズームイン;ズーム・イン		0	0	zoom in
+	ズームレンズ;ズーム・レンズ		3	0	zoom lens
+	ズシン;ずしん		0	0	thud
+	ズッキーニ		0	0	zucchini; courgette
+	ズック		0	0	canvas; duck; sailcloth; burlap
+	ズボン		5	0	trousers; pants
+逸文;佚文	いつぶん		0	0	lost work; lost writings|partially lost work; literary fragment; work that survives through quotations|work of a superior quality
+芋茎;芋苗	ずいき		0	0	taro stem
+汚い;穢い;汚ない	きたない	i	6	0	dirty; filthy; foul; unclean|disordered; messy; untidy; poor (e.g. handwriting)|indecent (language, etc.); dirty; vulgar; coarse|dastardly; mean; base; underhanded|stingy; greedy
+汚いやり方	きたないやりかた		0	0	dirty trick
+汚す;穢す	よごす=汚す;けがす	5	6	0	to pollute; to contaminate; to soil; to make dirty|to disgrace; to dishonour; to dishonor; to defile
+汚らわしい;穢らわしい	けがらわしい	i	0	0	filthy; unfair; dirty; untouchable
+汚れ;穢れ	けがれ		0	0	uncleanness; impurity; defilement|disgrace; shame; stain; blot|uncleanliness from contact with death, pregnancy, menstruation, etc.
+汚れる;穢れる	けがれる	1	0	0	to be violated; to be corrupted; to be polluted; to be stained
+汚れる	よごれる	1	6	0	to get dirty; to become dirty|to become sullied; to become corrupted; to lose one's chastity
+汚職	おしょく		7	0	corruption
+汚辱	おじょく		0	0	disgrace; humiliation; insult
+汚水	おすい		4	0	filthy water; sewage
+汚染	おせん		7	0	pollution; contamination
+汚染菌	おせんきん		0	0	contaminant
+汚染源	おせんげん		0	0	source of pollution
+汚染除去	おせんじょきょ		0	0	decontamination
+汚損	おそん		0	0	staining; spoiling; soiling; defacing
+汚濁	おだく		4	0	pollution; contamination; corruption; graft
+汚泥	おでい		1	0	sludge; slime; dregs; mire|hopeless situation; hell; despair
+汚点	おてん		1	0	stain; blot; flaw; disgrace
+汚物	おぶつ		1	0	filth (esp. excrement, feces, urine); muck; waste; garbage
+汚名	おめい		4	0	stigma; dishonour; dishonor; infamy
+虚々実々;虚虚実実	きょきょじつじつ		1	0	full of wiles and tricks; match between persons equal in shrewdness mobilizing all the tricks each can muster; shrewdly avoiding the opponent's strong points and attacking its weaknesses
+空しく;虚しく	むなしく		0	0	in vain; to no purpose; fruitlessly
+虚栄	きょえい		1	0	vanity; vainglory
+虚偽	きょぎ;こぎ		5	0	falsehood; untruth; lie; misinformation|fallacy (logic)
+虚空	こくう		1	0	empty space; empty sky
+虚空蔵	こくうぞう		0	0	Akasagarbha (bodhisattva); the Receptacle of Void
+虚言	きょげん;きょごん		1	0	falsehood; lie
+虚構	きょこう		6	0	fiction; fabrication; concoction|fictitious; fictional; imaginary
+虚弱	きょじゃく		1	0	feebleness; weakness; imbecility
+虚飾	きょしょく		1	0	ostentation; show; affectation
+虚心	きょしん		1	0	open-minded; receptive; free from preconceived ideas
+虚心坦懐	きょしんたんかい		0	0	with an open and calm mind; with no preconceived notions; without reserve; frank
+虚数	きょすう		0	0	imaginary number
+虚勢	きょせい		0	0	bluff; false show of power; bold front
+虚像	きょぞう		1	0	virtual image|false image; pretense; pretence
+虚脱	きょだつ		1	0	lethargy; despondency; mental numbness|(physical) collapse; prostration
+虚報	きょほう		0	0	false news; canard; fabricated news story; misinformation
+虚無	きょむ		6	0	nihility; nothingness
+虚無主義	きょむしゅぎ		0	0	nihilism
+虚無僧	こむそう		0	0	begging Zen priest of the Fuke sect (wearing a sedge hood and playing a shakuhachi flute)
+虚妄	きょもう;きょぼう;こもう		0	0	falsehood; untruth; lie
+虚礼	きょれい		1	0	empty (useless) formalities
+漁網;魚網	ぎょもう		0	0	fishing net
+魚屋	さかなや		1	0	fish market; fish dealer
+魚介;魚貝	ぎょかい		1	0	marine products; seafood; fish and shellfish
+魚介類;魚貝類	ぎょかいるい		4	0	marine products; seafood; fish and shellfish
+魚群	ぎょぐん		1	0	school of fish
+魚座;うお座	うおざ		0	0	Pisces (constellation); the Fish; the Fishes
+魚市場	うおいちば		1	0	fish market
+魚精	ぎょせい		0	0	milt; fish semen
+魚拓	ぎょたく		0	0	fish print|snapshot of a web page (to preserve its contents)
+魚釣り;魚つり;魚釣	さかなつり;うおつり;いおつり		1	0	fishing
+魚肉	ぎょにく		1	0	fish meat
+魚雷	ぎょらい		1	0	torpedo
+魚雷艇	ぎょらいてい		0	0	torpedo boat
+魚類	ぎょるい		4	0	fish; fishes
+驚かす	おどろかす	5	6	0	to surprise; to frighten; to create a stir
+驚き	おどろき;オドロキ		7	0	surprise; astonishment; wonder; amazement
+驚き入る	おどろきいる	5	0	0	to be astonished; to be amazed
+驚く;愕く;駭く	おどろく	5	5	0	to be surprised; to be astonished
+驚くべき	おどろくべき		0	0	astonishing; amazing; surprising; wonderful
+驚異	きょうい		4	0	wonder; miracle; amazement; prodigy
+驚喜	きょうき		0	0	pleasant surprise
+驚嘆;驚歎	きょうたん		1	0	wonder; admiration; being struck with admiration
+驚天動地	きょうてんどうち		0	0	astounding; startling; world-shaking; amazing
+驚愕;驚がく	きょうがく		3	0	astonishment; amazement; surprise; fright
+空;虚	そら		5	0	sky; the air; the heavens|weather|far-off place; distant place|state of mind; feeling|(from) memory; (by) heart
+虚しい;空しい	むなしい	i	5	0	empty; void; vacant|vain; fruitless; futile; ineffective|lifeless
+空言;虚言	そらごと;くうげん=空言;むなこと		0	0	falsehood; lie
+呆ける;惚ける;耄ける	ぼける=呆ける,惚ける;ほうける;ボケる	1	5	1	to grow senile; to be childish with age|to be mentally slow; to be befuddled|to play stupid; to say something stupid (oft. on purpose; esp. as part of a comedic routine)|to become engrossed in; to become absorbed in
+惚れる	ほれる	1	5	0	to fall in love; to be in love; to be charmed with; to lose one's heart to
+惚れ惚れ	ほれぼれ;ほれほれ		0	1	fondly; admiringly; with fascination; with adoration
+惚れ込む;ほれ込む	ほれこむ	5	0	0	to be charmed by
+惚気る	のろける;ノロケる;ノロける	1	0	1	to go on about (one's love affairs); to speak proudly of (one's spouse, girlfriend, etc.); to speak fondly of
+婚姻	こんいん		4	0	marriage; matrimony
+婚姻届	こんいんとどけ		0	0	marriage registration
+婚姻法	こんいんほう		0	0	marriage laws
+婚外性交	こんがいせいこう		0	0	adultery; extra-marital intercourse
+婚期	こんき		0	0	marriageable age; chance of marriage
+婚儀	こんぎ		1	0	wedding ceremony
+婚約	こんやく		7	0	engagement; betrothal
+婚約指輪	こんやくゆびわ		0	0	engagement ring
+婚礼	こんれい		1	0	marriage ceremony; wedding
+囚人;召人	しゅうじん=囚人;めしゅうど;めしうど		4	0	prisoner
+囚人労働	しゅうじんろうどう		0	0	prison labor; prison labour; forced labor; forced labour
+修法	しゅほう;ずほう;すほう		0	0	prayer and austerities
+集落;聚落	しゅうらく;じゅらく=聚落		7	0	settlement; village; community; town|(bacterial) colony
+順	じゅん;ずん		7	0	order; turn; sorting|obedient; docile; submissive; meek
+上がり;揚がり	あがり		7	0	rise; increase; ascent|income; takings; earnings; proceeds|completion; end; finish|end result (e.g. of crafts); how something comes out; finish|finishing (in a board or card game, etc.)
+上がる;揚がる;挙がる;上る	あがる	5	6	0	to rise; to go up; to come up; to ascend|to enter (esp. from outdoors); to come in; to go in|to enter (a school); to advance to the next grade|to get out (of water); to come ashore|to increase
+上げ;揚げ	あげ		5	0	tuck (e.g. in a dress)|rise (e.g. in price)
+上げる;挙げる;揚げる	あげる	1	7	0	to raise; to elevate|to do up (one's hair)|to fly (a kite, etc.); to launch (fireworks, etc.); to surface (a submarine, etc.)|to land (a boat)|to deep-fry
+上板;上げ板;揚げ板;揚板	あげいた		0	0	movable floor boards; trap door
+図;圖	ず		7	0	drawing; picture; diagram; figure|sight; scene
+図案	ずあん		1	0	design; sketch
+図画	ずが;とが		1	0	drawing; painting; picture
+図解;圖解	ずかい		4	0	schematic; schema; illustration; explanatory diagram
+図鑑	ずかん		4	0	pictorial book; picture book; illustrated reference book; identification manual
+図形	ずけい		6	0	figure; shape; graphic
+図示	ずし		5	0	showing by a diagram; illustrating; representing graphically
+図式	ずしき		4	0	diagram; graph; schema
+図書	としょ;ずしょ		7	0	books
+図書館	としょかん;ずしょかん		7	0	library
+図星に当たる	ずぼしにあたる	5	0	0	to hit the bull's-eye
+図星を指す	ずぼしをさす	5	0	0	to hit the nail on the head; to guess exactly right
+図太い	ずぶとい	i	0	0	bold; shameless; cheeky; brash
+図版	ずはん		4	0	plate; illustration; figure
+図表	ずひょう		6	0	chart; diagram; graph; figure
+図柄	ずがら		4	0	design; pattern
+図法	ずほう		0	0	drawing; draftsmanship; draughtsmanship; projection
+図面	ずめん		4	0	drawing; diagram; plans; blueprint
+厨;廚	くりや		0	0	kitchen
+厨子;廚子	ずし		0	0	miniature shrine with double doors (used to store important Buddhist items such as sutras, etc.)|cabinet with double doors (used by the nobility to store books, etc.)|(in Okinawa) carved and decorated stone container for storing the bones of one's ancestors
+厨房;厨坊;廚房	ちゅうぼう		4	0	kitchen; galley|(Internet) troll
+随意	ずいい;ずい		1	0	voluntary; optional; free; elective
+随一	ずいいち;ずいいつ		4	0	best; greatest; first
+随行	ずいこう		1	0	attendant; follower
+随行員	ずいこういん		0	0	attendant
+随時	ずいじ		4	0	whenever necessary; as needed; as required; as occasion demands|at any time; at all times
+随所;随処	ずいしょ		4	0	everywhere; at every turn
+随想	ずいそう		1	0	random thoughts; occasional thoughts; desultory thoughts
+随筆;隨筆	ずいひつ		6	0	essays; miscellaneous writings; literary jottings
+随分;ずい分;隨分	ずいぶん		6	1	very; extremely; surprisingly; considerably|terrible; horrid; contemptible; reprehensible|remarkable; extraordinary
+瑞気	ずいき		0	0	good omen
+数珠	じゅず;ずず;じゅじゅ		1	0	rosary; string of prayer beads
+切火;鑽火;切り火;鑽り火;鑚火;鑚り火	きりび		0	0	striking sparks with flint and steel or by rubbing sticks together (usu. to start a fire); fire lit by sparks from flint and steel, etc.|purification ceremony in which sparks are struck in the direction of someone (oft. for good luck)
+川蝉;翡翠;魚狗	かわせみ;ひすい=翡翠;しょうびん=翡翠;カワセミ		0	0	kingfisher (esp. the common kingfisher, Alcedo atthis)|jade (gem)|beautiful lustrous colour similar to that of the kingfisher's feathers
+線	せん		7	0	line; stripe; stria|line (e.g. telephone line); wire|ray (e.g. X-ray); beam|line (e.g. of a railroad); track; route; lane|outline; contours; form
+線グラフ	せんグラフ		0	0	line graph; line chart
+線画	せんが		1	0	line drawing
+線形;線型	せんけい		1	0	linear
+線形代数	せんけいだいすう		0	0	linear algebra
+線形論理	せんけいろんり		0	0	linear logic
+線香	せんこう		1	0	incense stick
+線速度	せんそくど		0	0	linear velocity
+線分	せんぶん		0	0	line segment
+線量	せんりょう		4	0	dose (of radioactivity)
+線路	せんろ		7	0	railway track; railway line; railroad; railway
+繊維;線維	せんい		7	0	fibre; fiber; textile
+銑	ずく		0	0	pig iron
+銑鉄	せんてつ;ずくてつ		1	0	pig iron
+棚	たな		7	0	shelf; ledge; rack|trellis
+棚卸し;棚卸;たな卸;たな卸し;店卸;棚おろし;店卸し	たなおろし		0	0	stocktaking; inventory count|faultfinding
+棚上げ	たなあげ		4	0	shelving; pigeonholing
+塚;冢	つか		5	0	mound; heap; hillock|burial mound; tomb; tumulus; barrow
+棚晒し;店晒し;棚ざらし;店ざらし;店曝し;棚曝し	たなざらし		0	0	shopworn goods; dead stock; shelf warmer|being left unresolved for a long time (e.g. a problem); being shelved
+転覆;顛覆;転ぷく;顚覆	てんぷく		6	0	overturning; capsizing|overthrow (e.g. of a government)
+顛末;顚末	てんまつ		0	0	details (of an incident, event, etc.); whole story; course of events; facts
+杜撰	ずさん;ずざん		5	1	careless; sloppy; faulty|using unreliable sources (in a piece of writing); piece of writing with unreliable sources or many errors
+杜漏	ずろう		0	0	careless; negligent
+党	とう		7	0	party (political)|person who is fond of; fan of
+党員	とういん		5	0	party member
+党首	とうしゅ		5	0	party leader
+党争	とうそう		0	0	party strife; faction
+党内	とうない		5	0	party-internal
+党派	とうは		5	0	faction; party; clique
+党派心	とうはしん		0	0	factionalism
+党利	とうり		4	0	party interests
+党利党略	とうりとうりゃく		0	0	party political interests; partisan politics
+頭突きをする	ずつきをする	s	0	0	to butt heads; to head-butt
+頭蓋骨;頭がい骨;頭骸骨	ずがいこつ;とうがいこつ		0	0	skull; cranium
+頭巾	ずきん		1	0	hood; kerchief
+頭骨	とうこつ;かしらぼね;ずこつ		1	0	skull
+頭上	ずじょう		4	0	overhead; above one's head; high in the sky
+頭痛	ずつう		7	0	headache
+頭脳	ずのう		6	0	head; brains|intellect; understanding
+屯;党	たむろ=屯;たむら		0	0	gathering; place where people gather
+豚;豕	ぶた;ブタ		6	0	pig (Sus scrofa domesticus)|pork|fatso; fatty
+豚に真珠	ぶたにしんじゅ		0	0	(cast) pearls before swine
+豚カツ;豚かつ	とんカツ=豚カツ;とんかつ=豚かつ;トンカツ		5	1	tonkatsu; breaded pork cutlet
+豚小屋	ぶたごや		0	0	pigsty
+豚足	とんそく		0	0	pig's feet
+豚肉;ぶた肉	ぶたにく;とんにく=豚肉		6	0	pork
+ブタ箱;豚箱	ブタばこ=ブタ箱;ぶたばこ=豚箱		0	0	police cell; lockup
+杯;盃;坏;巵;卮;盞;觚;觴;酒盃	さかずき;さかづき;うき=盞		6	0	sake cup; cup for alcoholic beverages
+博愛	はくあい		6	0	charity; benevolence; philanthropy; (love for) humanity
+博愛家	はくあいか		0	0	philanthropist
+博愛主義	はくあいしゅぎ		0	0	philanthropism
+博引旁証;博引傍証	はくいんぼうしょう		0	0	citing copious references
+博雅	はくが		0	0	extensive knowledge; erudition
+博学	はくがく		5	0	erudition; extensive learning
+博学者	はくがくしゃ		0	0	person of extensive learning; well-read person; polymath
+博学多才	はくがくたさい		0	0	wide knowledge and versatile talents
+博学力行	はくがくりょっこう		0	0	wide learning and energetic activity
+博士	はかせ		7	0	expert; learned person|doctor; PhD; Dr.|instructor at the imperial court (ritsuryo period)|pitch and length marks (to accompany a Buddhist liturgical chant, etc.)
+博士課程	はくしかてい;はかせかてい		0	0	doctoral course
+博士号	はかせごう;はくしごう		0	0	doctor's degree; doctorate; PhD
+博識	はくしき		1	0	extensive knowledge; erudition
+博大	はくだい		0	0	large and wide
+博徒	ばくと		1	0	gambler
+博物	はくぶつ		4	0	natural history|wide learning; broad area of learning
+博物学	はくぶつがく		0	0	natural history
+博物館	はくぶつかん		7	0	museum
+博聞	はくぶん		0	0	well-informed; erudite
+博覧	はくらん		0	0	extensive reading; wide knowledge
+博覧会	はくらんかい		7	0	fair; exhibition; exposition
+博覧強記	はくらんきょうき		0	0	encyclopedic knowledge and strong memory
+博奕宿	ばくちやど		0	0	gambling den
+木菟;角鴟;木兎;鴟鵂	みみずく=木菟,角鴟,鴟鵂;みみづく=木菟,角鴟,鴟鵂;ずく=木菟;つく=木菟,木兎;ミミズク		0	1	horned owl
+夜這い;婚;婚い	よばい		0	0	creeping at night into a woman's bedroom; stealing into a girl's bedroom at night to make love; sneaking visit
+揚げ	あげ		4	0	frying; fried food|aburaage; thin deep-fried slices of tofu
+揚げ出し豆腐;揚出し豆腐	あげだしどうふ		0	0	lightly deep-fried tofu
+揚げ場	あげば		0	0	landing-stage
+揚げ物;揚げもの;あげ物	あげもの		1	0	deep-fried food
+揚幕;揚げ幕	あげまく		0	0	entrance curtain (in noh)
+揚子江	ようすこう		0	0	Yangtze River (in China)
+揚水	ようすい		0	0	pumping up water (e.g. to a high place for energy storage)
+揚水車	ようすいしゃ		0	0	scoop wheel
+揚陸	ようりく		0	0	unloading (a ship)|landing; disembarkation
+揚陸艦	ようりくかん		0	0	landing ship; amphibious warfare ship
+楊枝;楊子;揚枝	ようじ		0	0	toothpick; skewer for eating moist wagashi (steel, bamboo, etc.)
+僚艦	りょうかん		0	0	consort ship
+僚機	りょうき		0	0	consort plane
+僚船	りょうせん		1	0	consort ship
+僚友	りょうゆう		1	0	colleague; workmate; comrade; coworker
+俚言;里言	りげん		0	0	dialect|language of the common people; colloquial language; slang
+俚諺	りげん		0	0	proverb; saying
+俚語;里語	りご		0	0	dialect|language of the common people; colloquial language; slang
+俚耳	りじ		0	0	the ears of the public
+俚俗	りぞく		0	0	vulgarity; rural customs
+俚謡;里謡	りよう		0	0	ballad; folk song; popular song
+作す;做す	なす;さくす=作す	5	0	0	to make
+嗚咽;鳴咽	おえつ		0	0	sobbing; weeping; fit of crying
+嗚呼;噫;嗟	ああ;あー;あぁ;アー;アア;アァ		3	1	ah!; oh!; alas!|yes; indeed; that is correct|aah; gah; argh|hey!; yo!|uh huh; yeah yeah; right; gotcha
+浚渫	しゅんせつ		0	0	dredging
+狡い	ずるい;こすい	i	5	1	sly; cunning; sneaky; crafty|miserly; mean; stingy
+胚芽;はい芽	はいが		0	0	germ (of a cereal, e.g. wheat, rice); embryo bud
+胚子	はいし		0	0	embryo
+胚珠	はいしゅ		0	0	ovule
+胚胎	はいたい		0	0	germination; pregnancy|arising (in); resulting (from); originating (in)
+胚乳	はいにゅう		0	0	albumen (of a seed, esp. the endosperm)
+蓚酸;シュウ酸	しゅうさん=蓚酸;シュウさん=シュウ酸		0	0	oxalic acid
+誦経	じゅきょう;ずきょう		0	0	chanting or reading the sutras
+鑽孔機;鑚孔機	さんこうき		0	0	boring machine; punching machine; perforator
+隧道	すいどう;ずいどう;ついどう		0	0	tunnel
+鱚;鼠頭魚	きす;キス		0	1	sillago (any fish of genus Sillago, esp. the Japanese whiting, Sillago japonica)
+魚	さかな;うお		7	0	fish
+七夕;棚機;織女;棚幡	たなばた;しちせき=七夕		6	0	Star Festival (held in July or August); Tanabata; Festival of the Weaver
+頭打ち	あたまうち;ずうち		4	0	reaching a peak; reaching the limit; plateauing; maxing out
+博	はく;ばく		4	0	doctor; PhD|exposition; fair; exhibition
+博士論文	はかせろんぶん;はくしろんぶん		0	0	doctoral dissertation; doctoral thesis
+博打;博奕	ばくち		0	0	gambling; gaming|speculation; undertaking a risky venture
+佚	いつ		0	0	being comfortable; relaxing
+螟虫;髄虫	ずいむし;めいちゅう=螟虫		0	0	pyralid larva; borer
+揚げ足を取る;揚げ足をとる;挙げ足を取る;挙げ足をとる	あげあしをとる	5	0	0	to jump on someone's (verbal) mistake; to trip someone up; to find fault with something someone says
+挙句;挙げ句;揚げ句;揚句	あげく		6	0	after (a long process); at the end of|last line (of a renga)
+あげくの果て;挙げ句の果て;挙句の果て;揚げ句の果て;揚句の果て	あげくのはて		0	0	finally; in the end; on top of all that
+逸書;佚書	いっしょ		0	0	lost book
+逸する;佚する	いっする	s	1	0	to lose (a chance); to miss (a chance)|to overlook; to omit; to forget|to deviate
+逸楽;佚楽	いつらく		0	0	pleasure
+虚ろ;空ろ;洞ろ;洞	うつろ		0	0	cavity; hollow; void|hollow (voice, smile, etc.); blank (eyes, look, etc.); vacant (expression, stare, etc.); empty (words, heart, etc.)
+浚う;渫う	さらう	5	5	1	to sweep away; to wash away; to dredge
+図々しい;図図しい	ずうずうしい;ずーずーしい	i	5	0	impudent; shameless; brazen; forward
+ズル休み;ずる休み;狡休み	ズルやすみ=ズル休み;ずるやすみ=ずる休み,狡休み		0	0	skipping school or work without a good reason; playing truant; playing hooky
+楚々;楚楚	そそ		0	0	graceful; neat
+捕らわれる;捕われる;囚われる;捉われる	とらわれる	1	6	0	to be caught; to be captured; to be taken prisoner; to be arrested|to be seized with (fear, etc.); to be a slave to; to stick to; to adhere to
+のろけ話;惚気話;ノロケ話	のろけばなし=のろけ話,惚気話;ノロケばなし=ノロケ話		0	0	boastful talk about one's love life; speaking fondly about one's sweetheart; going on about one's love affairs
+伯楽;博労;馬喰	ばくろう;はくらく=伯楽		1	0	cattle or horse trader; good judge of horses or cattle
+蒙昧;矇昧;曚昧	もうまい		0	0	ignorance; (lack of) enlightenment or civilization (civilisation); unenlightened; uncivilized
+柚子;柚	ゆず;ゆ=柚;ゆう=柚;ユズ		4	1	yuzu (Citrus ichangensis x C. reticulata)
+虚栄心	きょえいしん		5	0	vanity
+ずる賢い;狡賢い	ずるがしこい	i	0	0	devious; cunning; sly; crafty
+惚ける;恍ける	とぼける	1	5	1	to play dumb; to feign ignorance; to play innocent; to have a blank facial expression|to play the fool|to be in one's dotage
+汚れ	よごれ		7	0	dirt; filth; stain; blot
+揚言;颺言	ようげん		0	0	opening declaration; profession; declaration in public; proclamation
+随伴	ずいはん		1	0	attendance; accompanying; following|adjoint
+随順	ずいじゅん		0	0	obeying meekly; faithfully following (one's master)
+随従	ずいじゅう		0	0	following the lead of; playing second fiddle to; follower
+魚竜	ぎょりゅう		0	0	ichthyosaur
+博捜	はくそう		0	0	searching far and wide
+ずば抜ける	ずばぬける	1	0	0	to tower above the rest; to be by far the best; to be prominent; to be outstanding
+図体	ずうたい		0	0	body; frame
+婚約者	こんやくしゃ		4	0	fiance; fiancee
+汚らしい;穢らしい	きたならしい	i	0	0	dirty-looking; filthy; disgusting; squalid
+空しくなる;虚しくなる	むなしくなる	5	0	0	to die; to expire
+線審	せんしん		1	0	line judge; linesman
+党議	とうぎ		5	0	party conference; party council|party decision; party resolution
+汚穢	おわい;おあい;あえ;わえ;おかい		0	0	night soil|muck; filth; dirt
+豚児	とんじ		0	0	my child; my son
+囚徒	しゅうと		0	0	prisoner; convict
+図星	ずぼし		0	0	bull's-eye; the mark
+党大会	とうたいかい		0	0	(political) party convention
+党紀	とうき		0	0	party discipline
+党略	とうりゃく		4	0	party politics (tactics)
+党勢	とうせい		4	0	strength of a party
+党弊	とうへい		0	0	party evils
+党籍	とうせき		4	0	party membership; party register
+随員	ずいいん		4	0	member of an entourage or retinue or party; attendant
+棚引く;たな引く;棚曳く	たなびく	5	0	1	to trail (of smoke, clouds, etc.); to hang (of mist, haze, etc.); to lie (over); to linger
+揚力	ようりょく		1	0	dynamic lift; lifting power
+空蝉;虚蝉;現人	うつせみ;うつそみ;うつしおみ=現人		0	0	man of this world; the real world; temporal things|cast-off cicada shell; cicada
+博引	はくいん		0	0	extensive references (in a text)
+博愛主義者	はくあいしゅぎしゃ		0	0	philanthropist
+図抜ける;頭抜ける	ずぬける	1	0	0	to tower above; to stand out
+頭突き	ずつき		0	0	head-butting; head-butt
+頭陀袋;ずだ袋;ずた袋	ずだぶくろ=頭陀袋,ずだ袋;ずたぶくろ=頭陀袋,ずた袋		0	0	sack; carry-all bag
+頭重	ずおも		0	0	heavy-headed; haughty
+頭脳流出	ずのうりゅうしゅつ		0	0	brain drain; outflow of talent
+頭寒足熱	ずかんそくねつ		0	0	keeping the head cool and feet warm
+頭蓋	ずがい;とうがい		0	0	cranium; skull
+囚役	しゅうえき		0	0	prison labor; prison labour
+浚渫作業	しゅんせつさぎょう		0	0	dredging operations
+浚渫船	しゅんせつせん		0	0	dredger
+浚渫機	しゅんせつき		0	0	dredger
+寸胴	ずんどう;ずんど		0	0	cylindrical container (pot, vase, etc.)|having no waist (straight body figure, not curvy); being stumpy|sleeveless (coat etc.)
+図工	ずこう		1	0	drawing and manual arts (school subject)
+図会	ずえ		0	0	collection of pictures
+図取り	ずどり		0	0	sketching; drawing a plan; sketch
+図案家	ずあんか		0	0	designer
+図説	ずせつ		1	0	illustration; diagram
+図録	ずろく		1	0	illustrated book; picture book
+党人	とうじん		1	0	party man; party woman; member of a political party
+党是	とうぜ		1	0	party platform; party principles
+党則	とうそく		0	0	party rules; party regulations
+党務	とうむ		4	0	party business
+党規	とうき		0	0	party rules; party regulations
+党閥	とうばつ		0	0	party faction; party clique
+随身	ずいしん		0	0	an attendant
+随伴者	ずいはんしゃ		0	0	attendant; member of an entourage or retinue or party
+随従者	ずいじゅうしゃ		0	0	follower
+随喜	ずいき		0	0	deep gratitude; overwhelming joy; great happiness
+随想録	ずいそうろく		0	0	essays; collection of miscellaneous thoughts
+随感	ずいかん		0	0	random thoughts; occasional impressions
+随意筋	ずいいきん		0	0	voluntary muscle
+聚斂	しゅうれん		0	0	(levying of a) heavy taxation
+豚草	ぶたくさ;ブタクサ		0	1	ragweed (Ambrosia artemisiifolia)
+惚気	のろけ		0	1	speaking fondly about one's sweetheart (spouse, girlfriend, etc.); going on about one's love affairs
+惚れ薬;ほれ薬	ほれぐすり		0	0	love potion; philter; aphrodisiac
+婚礼衣装	こんれいいしょう		0	0	wedding clothes
+婚家	こんか		0	0	one's in-laws (esp. a woman's in-laws)
+線条	せんじょう		0	0	line; a streak
+線香代	せんこうだい		0	0	money brought to a funeral; incense money|fee for a geisha's time
+線香花火	せんこうはなび		0	0	toy fireworks; sparklers
+線描	せんびょう		1	0	line drawing
+棚浚え	たなざらえ		0	0	clearance sale
+揚げ戸;揚戸	あげど		0	0	push-up door; roll-up shutter
+揚げ出し;揚出し	あげだし		0	0	lightly deep-fried (food, esp. tofu)
+揚げ玉	あげだま		0	0	bits of fried batter left after cooking tempura
+揚羽蝶;鳳蝶	あげはちょう;アゲハチョウ		0	1	swallowtail butterfly (esp. the citrus swallowtail butterfly, Papilio xuthus)
+揚げ足;挙げ足;上げ足;揚足;挙足;上足	あげあし		0	0	raised leg; lifting a leg|upturn (in the market)
+揚げ足取り;あげ足取り;あげ足とり;挙げ足取り;揚足取り	あげあしとり		0	0	faultfinding; carping; quibbling; cavilling
+揚げ油	あげあぶら		0	0	cooking oil
+揚屋;揚げ屋	あげや		0	0	high-class Edo-period pleasure house (where outside prostitutes were hired to entertained guests)
+揚げ巻;揚巻;総角	あげまき		0	0	old-fashioned boys' hairstyle|Meiji period women's hairstyle|type of dance in kabuki|knots in colour of four cardinal points hanging from the roof above the ring (color)|constricted tagelus (Sinonovacula constricta); Chinese razor clam
+揚陸艦艇	ようりくかんてい		0	0	landing ship
+揚々;揚揚	ようよう		0	0	triumphant; exultant; in high and proud spirits
+揚げ超	あげちょう		0	0	excess of withdrawals over deposits
+揚雲雀;揚げ雲雀;揚げひばり;揚げヒバリ;上げ雲雀	あげひばり=揚雲雀,揚げ雲雀,揚げひばり,上げ雲雀;あげヒバリ=揚げヒバリ		0	0	soaring skylark; high-flying skylark
+揚げ鍋;揚鍋	あげなべ		0	0	deep fryer; pot used for frying
+上げ底;揚げ底;上底;揚底	あげぞこ;あげそこ		0	0	false bottom; fake bottom; raised bottom; platform (shoes)|exaggeration; overstatement
+虚字	きょじ		0	0	kanji representing verb or adjective
+虚伝	きょでん		0	0	false rumor; false rumour
+虚仮	こけ;コケ		0	1	folly; fool
+虚仮威し;コケ脅し;コケ威し;虚仮脅し	こけおどし=虚仮威し,虚仮脅し;コケおどし=コケ脅し,コケ威し		0	1	empty threat; bluff; paper tiger
+こけ猿;虚仮猿	こけざる		0	0	foolish monkey
+虚名	きょめい		0	0	false reputation; empty title; empty name
+虚位	きょい		0	0	nominal rank
+虚実	きょじつ		1	0	falsehood and truth; fiction and fact
+虚弱体質	きょじゃくたいしつ		0	0	weak constitution
+虚弱児	きょじゃくじ		0	0	physically weak or sickly child
+虚根	きょこん		0	0	imaginary root
+虚無的	きょむてき		0	0	nihilistic
+虚無党	きょむとう		0	0	the Nihilists
+虚辞	きょじ		0	0	falsehood|syntactic expletive
+虚業	きょぎょう		0	0	risky business
+虚説	きょせつ		0	0	groundless rumor; groundless rumour
+虚誕	きょたん		0	0	exaggerated talk
+虚聞	きょぶん		0	0	false rumor; false rumour; false reputation
+繚乱;撩乱	りょうらん		0	0	profusely (esp. flowers blooming in great profusion)
+魚心あれば水心	うおごころあればみずごころ		0	0	if you do a favor for somebody, you will get a return favor; if a fish is friendly toward water, water will be kind to the fish too; mutual back-scratching
+魚の目;うおの目	うおのめ;ウオノメ		0	0	corn (on one's foot)
+魚灯	ぎょとう		0	0	lights to lure fish
+魚油	ぎょゆ		0	0	fish oil
+魚河岸;魚がし	うおがし		1	0	riverside fish market
+魚板	ぎょばん		0	0	large flat wooden plank shaped like a fish, struck like a gong at temple to indicate time of day
+魚肥	ぎょひ		0	0	fertilizer made from fish parts (fertiliser)
+魚信	ぎょしん		0	0	bite (of a fish on a hook); strike
+魚粉	ぎょふん		0	0	fish meal
+魚道	ぎょどう		0	0	path taken by school of fish; fish ladder; fishway
+魚梯	ぎょてい		0	0	fish ladder
+魚族	ぎょぞく		0	0	fish
+魚眼レンズ	ぎょがんレンズ		0	0	fisheye lens
+魚群探知機	ぎょぐんたんちき		0	0	fishfinder
+魚腹	ぎょふく		0	0	fish entrails
+魚類学	ぎょるいがく		0	0	study of fish; ichthyology
+魚鱗	ぎょりん		0	0	fish scales
+魚礁;漁礁	ぎょしょう		0	0	fish reef; reef where fish live and breed
+汚行	おこう		0	0	scandalous conduct
+汚れ物;汚れもの	よごれもの		0	0	dirty things (dishes, laundry, etc.)
+汚れ役	よごれやく		1	0	role of a villain (film, drama, etc.); bad-guy role; social outcast role
+汚臭	おしゅう		0	0	foul smell
+繊維素;線維素	せんいそ		0	0	cellulose|fibrin
+驚倒	きょうとう		0	0	being very surprised; being utterly astonished; being shocked
+驚異的	きょういてき		0	0	wonderful; astounding; marvellous
+誦する;唱する	しょうする;じゅする=誦する;ずする=誦する	s	0	0	to recite; to chant; to read aloud
+揚抗比	ようこうひ		0	0	lift-drag ratio
+ズボン吊り	ズボンつり		0	0	suspenders
+瑞兆	ずいちょう		0	0	auspicious sign; good omen
+髄液	ずいえき		0	0	cerebrospinal fluid
+瑞祥	ずいしょう		0	0	auspicious sign; good omen
+図に当たる	ずにあたる	5	0	0	to hit the bull's-eye; to go as expected
+図に乗る;頭に乗る	ずにのる	5	0	0	to get carried away; to become over-excited; to push one's luck; to push a good thing too far
+線維束;繊維束	せんいそく		0	0	fascicle|fiber bundle; fibre bundle
+虚虚実実の戦い;虚々実々の戦い	きょきょじつじつのたたかい		0	0	match between persons equal in shrewdness
+虚式	きょしき		0	0	imaginary expression
+虚をつく;虚を突く;虚を衝く	きょをつく	5	0	0	to attack the enemy in his unguarded moment
+汚れた手	よごれたて;けがれたて		0	0	dirty hands; grimy hands
+婚礼の儀	こんれいのぎ		0	0	wedding ceremony
+魚を取る;魚をとる;魚を捕る;魚を獲る;魚を穫る	さかなをとる	5	0	0	to catch fish
+囚衣	しゅうい		0	0	prison uniform
+聚散	しゅうさん		0	0	collection and distribution
+瑞雲	ずいうん		0	0	auspicious clouds
+瑞宝章	ずいほうしょう		1	0	Orders of the Sacred Treasure
+頭が高い	ずがたかい		0	0	haughty; holding one's head high
+図面を引く	ずめんをひく	5	0	0	to draw a plan
+図を描く	ずをかく	5	0	0	to draw a diagram
+線織面	せんしきめん		0	0	ruled surface
+線の太い	せんのふとい	i	0	0	strong-nerved; decisive
+線を引く	せんをひく	5	0	0	to draw a line
+棚ぼた;棚牡丹	たなぼた;タナボタ		0	1	godsend; windfall
+塚穴	つかあな		0	0	grave
+塚を築く	つかをきずく	5	0	0	to pile up a mound
+捕らわれ;捕われ;囚われ	とらわれ		1	0	imprisonment; captive
+囚われた考え;捕らわれた考え;とらわれた考え	とらわれたかんがえ		0	0	prejudiced opinion; conventional ideas
+豚舎	とんしゃ		0	0	pigpen; pigsty
+揚炭機	ようたんき		0	0	coal hoist; coal unloader
+揚陸料	ようりくりょう		0	0	landing charge
+線形順序	せんけいじゅんじょ		0	0	linear precedence; LP
+	ズロース;ドロワーズ;ドロワース		0	0	drawers; knickers; bloomers
+汚染物質	おせんぶっしつ		0	0	pollutant; contaminant
+虚数単位	きょすうたんい		0	0	imaginary unit
+虚脱感	きょだつかん		0	0	despondency
+魚雷発射管	ぎょらいはっしゃかん		0	0	torpedo tube
+婚外交渉	こんがいこうしょう		0	0	extramarital sex
+婚前交渉	こんぜんこうしょう		0	0	premarital sexual relations (intercourse)
+囚人服	しゅうじんふく		0	0	prison uniform
+図像学	ずぞうがく		0	0	iconography
+随筆家;隨筆家	ずいひつか		0	0	essayist
+随筆集;隨筆集	ずいひつしゅう		0	0	collection of essays (miscellaneous writings, literary jottings, etc.)
+髄膜炎	ずいまくえん		1	0	meningitis
+呪詛;呪咀;咒詛	じゅそ;ずそ=呪詛		0	0	curse; malediction; hex
+狡ける	ずるける	1	0	1	to shirk one's duties; to be idle; to play truant|to come loose; to come undone; to get untied
+魚籠	びく		0	0	(wicker) basket used for carrying fish; creel
+図学	ずがく		0	0	graphics
+髄膜	ずいまく		0	0	meninges
+豚汁;とん汁;ぶた汁	とんじる=豚汁,とん汁;ぶたじる=豚汁,ぶた汁		0	0	pork miso soup; miso soup with pork and vegetables
+恍け;惚け	とぼけ		0	0	assumed innocence; feigned ignorance
+胚葉	はいよう		0	0	germ layer; germinal epithelium
+図像	ずぞう		0	0	icon|simple ink drawing (of a buddha, mandala, etc.)
+汚染者負担原則	おせんしゃふたんげんそく		0	0	Polluter Pays Principle; PPP
+線状	せんじょう		0	0	linear
+棚田	たなだ		0	0	terraced rice-fields
+揚音	ようおん		0	0	acute (accent, etc.)
+揚音符	ようおんぷ		0	0	acute accent
+棚から牡丹餅;棚からぼた餅	たなからぼたもち		0	0	sudden windfall; unexpected piece of good luck; azuki-covered mochi (fallen) from a shelf
+汚職政治家	おしょくせいじか		0	0	corrupt politician
+汚染レベル	おせんレベル		0	0	contamination level
+線量計	せんりょうけい		0	0	dosimeter
+党員集会	とういんしゅうかい		0	0	caucus
+党内派閥	とうないはばつ		0	0	intra-party faction
+豚まん;豚饅	ぶたまん		0	0	steamed bun with minced pork filling
+ずわい蟹;ズワイ蟹;楚蟹	ずわいがに=ずわい蟹,楚蟹;ズワイがに=ズワイ蟹;ズワイガニ		0	1	snow crab (Chionoecetes opilio); queen crab
+	ずつ;づつ		2	0	apiece; each|at a time; piecemeal
+尽くめ	ずくめ;づくめ		0	1	entirely; completely; all; nothing but
+	ズバズバ;ずばずば		0	0	straightforwardly; being outspoken
+	ずぼら;ズボラ;ずべら;ズベラ		0	0	sloppy; slovenly; slipshod; negligent
+	ずらり;ズラリ		3	0	in a row; in a line
+魚の食い	さかなのくい		0	0	fish biting (striking, taking bait)
+線上	せんじょう		0	0	on the line; borderline
+博する	はくする	s	0	0	to win; to gain; to earn|to spread (one's name, etc.)
+博す	はくす	5	0	0	to win; to gain; to earn|to spread (one's name, etc.)
+豚骨	とんこつ		0	0	dish made with pork belly and bones, simmered with miso, sake, vegetables, etc. (from Kagoshima)
+魚体	ぎょたい		0	0	fish body
+魚料理	さかなりょうり		0	0	fish-based cooking; fish dish
+線径	せんけい		0	0	wire diameter
+ずぶ焼き入れ	ずぶやきいれ		0	0	immersion quenching (hardening by dropping heated metal into water or oil)
+	ずぶり		0	0	(stabbing) through; (plunging) into
+揚げ豆腐	あげどうふ		0	0	sliced deep-fried tofu
+揚げ蒲鉾	あげかまぼこ		0	0	deep-fried kamaboko
+虚血性	きょけつせい		0	0	ischemic
+ずれ込む	ずれこむ	5	0	0	to drag on; to be delayed
+虚;空;洞	うろ;うつお;うつほ;うつせ=虚,空		0	0	hollow; cavity; hole
+空ける;虚ける	うつける	1	0	0	to become empty (hollow)|to relax from a tense situation into a vacant or absent minded state
+図がない;図が無い	ずがない	i	0	0	unthinkable; extraordinary; preposterous; cannot be
+ずっと前に	ずっとまえに		0	0	a long time ago
+虚実混交;虚実混淆	きょじつこんこう		0	0	mishmash of truth and untruth; mixture of fiction and fact
+汚名返上	おめいへんじょう		0	0	clear one's name; redeem oneself; clear (vindicate) one's honor (reputation)
+虚実皮膜	きょじつひまく		0	0	the difference between truth and fiction in art being very subtle; Art abides in a realm that is neither truth nor fiction
+虚心平気	きょしんへいき		0	0	with an open and calm mind; without reserve; with utmost candor; with no preconceived notions
+虚脱状態	きょだつじょうたい		0	0	state of lethargy; absolute bewilderment; daze; mental numbness
+随喜渇仰	ずいきかつごう		0	0	worship with adoration; ardent admiration
+随伴現象	ずいはんげんしょう		0	0	epiphenomenon
+杜撰脱漏	ずさんだつろう		0	0	careless (slipshod) and with many omissions
+頭脳明晰	ずのうめいせき		0	0	being clearheaded; having a keen (sharp, brilliant) mind
+党議拘束	とうぎこうそく		0	0	compulsory adherence to a party decision; restrictions on party debate
+党派根性	とうはこんじょう		0	0	partisan spirit (prejudice); partisanship; factionalism
+博学多識	はくがくたしき		0	0	erudition and extensive knowledge
+博識多才	はくしきたさい		0	0	wide knowledge and versatile talents; profound learning and varied attainments
+博覧多識	はくらんたしき		0	0	erudition and extensive knowledge; widely read and well-informed
+胚	はい		0	0	embryo; germ (e.g. wheat germ)
+慙愧;慚愧;斬鬼	ざんき;ざんぎ		0	0	(feeling of) shame
+慙愧に堪えない;慚愧に堪えない	ざんきにたえない		0	0	feeling deeply ashamed of oneself; overwhelmed with shame
+党首脳	とうしゅのう		0	0	party leaders; party executive
+胚性幹細胞	はいせいかんさいぼう		0	0	embryonic stem cell; ES
+胚性	はいせい		0	0	embryonic; embryonal
+譚詩曲	たんしきょく		0	0	ballade
+譚歌	たんか		0	0	ballad
+虚学	きょがく		0	0	the soft sciences (social science, humanities, etc.)
+汚い爆弾	きたないばくだん		0	0	dirty bomb
+虚勢を張る	きょせいをはる	5	0	0	to bluff; to act brave; to put on a bold front
+棚に上げる;棚にあげる	たなにあげる	1	0	0	to be blind to one's shortcomings; to play innocent
+揚げ床;上げ床;揚床;上床	あげどこ		0	0	raised seedbed
+豚丼	ぶたどん;とんどん		0	0	rice covered with pork and vegetables
+汚穢屋;おわい屋	おわいや		0	0	person who gathers night soil
+	ズージャー		0	0	jazz
+辛い	づらい;ずらい	i	0	1	difficult to ...; hard to ...
+	すっぽり;ずっぽり;ずっぽし		3	0	entirely; completely|cleanly; snugly
+博多どんたく	はかたどんたく		0	0	Hakata Dontaku Festival (Fukuoka)
+汚名をそそぐ;汚名を雪ぐ;汚名をすすぐ;汚名を濯ぐ	おめいをそそぐ=汚名をそそぐ,汚名を雪ぐ,汚名を濯ぐ;おめいをすすぐ=汚名を雪ぐ,汚名をすすぐ,汚名を濯ぐ	5	0	0	to clear one's name
+図画工作	ずがこうさく		0	0	drawing and manual arts (school subject)
+魚心	うおごころ		0	0	favor done for somebody
+魚醤	ぎょしょう		0	0	fish sauce (made from fermented salted fish)
+魚醤油	うおしょうゆ		0	0	fish sauce (made from fermented salted fish)
+聚楽	じゅらく		0	0	grey wall covering material (gray)
+線引き	せんびき;せんひき		0	0	delineation; demarcation|drawing a line (e.g. between what's acceptable and unacceptable)|(measuring) ruler
+	ずらかる	5	0	0	to run away; to flee; to escape; to make a getaway
+	ずしずし		0	0	thump; thud (sound representing the footfalls of something heavy)
+	ずんぐり		0	0	short and stout; small but wide around
+	ずんぐりむっくり		0	0	very short and stout; small but quite wide around
+	ずきんずきん		0	0	throbbing (pain); pounding; stinging
+	ずきん;ズキン		0	0	throbbing (pain); pounding
+	ズーノーシス		0	0	zoonosis (disease transmissible from animals to humans or vice versa)
+虚仮にする	こけにする;コケにする	s	0	1	to make a fool of someone
+博多祇園山笠	はかたぎおんやまかさ		0	0	festival held in July in Fukuoka City; Hakata Gion Yamakasa Festival (often just called Yamakasa Festival)
+	ずばっと		0	0	without hesitation; frankly (esp. speaking); bluntly; without shilly-shallying|cutting (forcefully, directly); piercingly
+狡	ずる		0	1	cunning deed; sly trick; foul play|cunning person; sly fellow; cheat
+党首討論	とうしゅとうろん		0	0	debate between party leaders (in the Japanese Diet)
+汚職疑惑	おしょくぎわく		0	0	suspicion of corruption
+頭捻り	ずぶねり		0	0	head pivot throw
+線形関数	せんけいかんすう		0	0	linear function
+好き	ずき		0	0	love of; affection for; enthusiast for; lover of|being attractive to; being liked by
+棚割り;棚割	たなわり		0	0	shelving allocation; planogram
+	ズッコケ;ずっこけ		0	0	not the norm|foolish|stupid
+	ずっこける	1	0	0	to fall down (e.g. off a chair); to slip down (e.g. one's eyeglasses); to slide down|to make a fool of oneself|to whoop it up; to be on the spree; to cut loose; to mess around
+畚	ふご;もっこ;もっこう;いしみ		0	0	implement for carrying heavy loads, generally made of bamboo and woven grass or rope
+揚子江鰐	ようすこうわに		0	1	Chinese alligator (Alligator sinesis)
+婚姻届書;婚姻届け書	こんいんとどけしょ		0	0	marriage registration
+婚姻手続;婚姻手続き	こんいんてつづき		0	0	marriage procedures; procedure of marriage
+婚姻要件具備証明書	こんいんようけんぐびしょうめいしょ		0	0	certificate of legal capacity to contract marriage; certification of one's legal capacity to be married
+線スペクトル	せんスペクトル		0	0	line spectrum
+囚人のジレンマ	しゅうじんのジレンマ		0	0	prisoner's dilemma; prisoners' dilemma
+惚け茄子	ぼけなす;ボケナス		0	1	slow-witted person; dimwit; halfwit|faded, dull-colored eggplant
+線条痕;旋条痕	せんじょうこん		0	0	rifling marks on a fired bullet
+魚すき;魚鋤	うおすき		0	0	seafood and vegetables cooked sukiyaki style
+揚げ物鍋	あげものなべ		0	0	agemono nabe, thick pot for deep frying
+魚影	ぎょえい		0	0	outline of a solitary fish (as seen through the water when fishing, etc.)
+綏撫	すいぶ;ずいぶ		0	0	lulled into peacefulness; comforted and consoled
+臚列	ろれつ		0	0	lined up in a row
+棚へ上げる	たなへあげる	1	0	0	to be blind to one's shortcomings; to play innocent
+博多弁	はかたべん		0	0	Hakata dialect
+ずうずう弁;ずーずー弁;ズーズー弁	ずうずうべん=ずうずう弁;ずーずーべん=ずーずー弁;ズーズーべん=ズーズー弁		0	0	thick Tōhoku accent (wherein some "j" sounds become "z" sounds)
+魚偏	うおへん		0	0	kanji "fish" radical at left
+ずには居られない	ずにはいられない	i	0	1	feel compelled to; can't help but feel; can't help but do
+魚田	ぎょでん		0	0	skewered fish, coated with miso and cooked
+婚約破棄	こんやくはき		0	0	breaking off an engagement
+婚外子	こんがいし		0	0	child born out of wedlock; illegitimate child; love child
+頭痛の種	ずつうのたね		0	0	cause for headaches; pain in the neck; source of worry
+髄鞘	ずいしょう		0	0	myelin sheath (around the axon of a neuron)
+柚子胡椒;ゆず胡椒;柚胡椒	ゆずこしょう;ゆずごしょう		0	0	condiment paste made from yuzu zest and chili peppers (chile)
+胚盤胞	はいばんほう		0	0	blastocyst; blastodermic vesicle
+胚盤	はいばん		0	0	germinal disk; blastodisk; blastodisc|scutellum (of a grass seed)
+豚脂	とんし		0	0	lard; pig fat
+揚羽	あげは;アゲハ		0	1	swallowtail butterfly (esp. the citrus swallowtail butterfly, Papilio xuthus)
+済み;済	ずみ;すみ		1	0	arranged; taken care of; settled; completed
+頭青花鶏	ずあおあとり;ズアオアトリ		0	1	chaffinch (Fringilla coelebs)
+柚坊;柚子坊	ゆずぼう		0	0	swallowtail butterfly larva (a pest of citrus plants)
+魚鳥	ぎょちょう		0	0	fishes and birds
+線虫類	せんちゅうるい		0	0	nematodes
+線虫	せんちゅう		0	0	nematode
+線形虫	せんけいちゅう		0	0	nematomorph; horsehair worm; gordian worm; hair worm (any of the parasitic nematode-like worms of phylum Nematomorpha)
+ズビニ鉤虫	ズビニこうちゅう;ズビニコウチュウ		0	1	old world hookworm (Ancylostoma duodenale)
+	ズーオロジー;ゾゥアラジィ;ゾウオロジー		0	0	zoology
+	ゼブラ;ズィーブラ		0	0	zebra
+	ジール;ズィール		0	0	zeal
+惚れた腫れた	ほれたはれた		0	0	head over heels; madly (in love)
+線量当量	せんりょうとうりょう		0	0	dose equivalent
+ズボン下	ズボンした		0	0	long johns; long underpants; long underwear
+迚もじゃないが	とてもじゃないが		0	1	simply (cannot); definitely (cannot); absolutely (cannot); by no means
+迚も迚も	とてもとても		0	1	simply (cannot)
+随意契約	ずいいけいやく		0	0	negotiated contract; limited tender contract
+線形写像;線型写像	せんけいしゃぞう		0	0	linear mapping; linear map
+奚琴	けいきん		0	0	xiqin (2-stringed Chinese musical instrument)
+	ズルナ		0	0	zurna (Anatolian woodwind instrument); surnay
+瑞宝双光章	ずいほうそうこうしょう		0	0	Order of the Sacred Treasure, Gold and Silver Rays
+瑞宝単光章	ずいほうたんこうしょう		0	0	Order of the Sacred Treasure, Silver Rays
+線形計画法	せんけいけいかくほう		0	0	linear programming
+婚姻色	こんいんしょく		0	0	nuptial coloration (colouration)
+棚蜘蛛;店蜘蛛	たなぐも;タナグモ		0	1	araneomorph funnel-web spider (any spider of family Agelenidae)
+楚;杪	すわえ;ずわえ;すわい;ずわい		0	0	switch (cane used for flogging)
+隋	ずい		0	0	Sui dynasty (China, 581-618)
+虚	きょ		0	0	unpreparedness|falsehood|Chinese "Emptiness" constellation (one of the 28 mansions)
+とみて星;虚宿	とみてぼし		0	0	Chinese "Emptiness" constellation (one of the 28 mansions)
+磚子苗;莎草	くぐ;いぬくぐ=磚子苗;イヌクグ;クグ		0	1	Pacific island flatsedge (Cyperus cyperoides)
+瑞	みず;ずい		0	0	good omen
+線形動物	せんけいどうぶつ		0	0	nematode
+虚空蔵菩薩	こくうぞうぼさつ		0	0	Akasagarbha (bodhisattva)
+瑞鳥	ずいちょう		0	0	auspicious bird (i.e. crane)
+瑞獣	ずいじゅう		0	0	auspicious beast (i.e. qilin)
+棚氷	たなごおり		0	0	ice shelf
+何ぞ;奚	なんぞ;なにぞ;なぞ		0	0	something|what|why; how
+頭光	ずこう		0	0	halo (of a Buddhist statue); nimbus
+	ずぶの		0	0	complete; total; absolute
+	ズリセン;ずりせん		0	0	masturbation (male)
+ずり上がる	ずりあがる	5	0	0	to creep up; to ride up
+尽くし;尽し	づくし;ずくし		0	0	all sorts of; all kinds of
+線表	せんぴょう		0	0	Gantt chart
+	ズームボックス;ズーム・ボックス		0	0	zoom box
+図形エディタ;図形エディター	ずけいエディタ=図形エディタ;ずけいエディター=図形エディター		0	0	image editor
+図形記号	ずけいきごう		0	0	graphic symbol
+図形記述子	ずけいきじゅつし		0	0	picture descriptor; PD
+図形処理	ずけいしょり		0	0	computer graphics
+図形表示装置	ずけいひょうじそうち		0	0	graphic display (device)
+図形文字	ずけいもじ		0	0	graphic character
+図形文字列	ずけいもじれつ		0	0	graphic character string
+図形要素	ずけいようそ		0	0	graphic element
+図表一覧	ずひょういちらん		0	0	list of illustrations
+線間隔	せんかんかく		0	0	line spacing
+線形システム	せんけいシステム		0	0	linear system
+線形フィルタ	せんけいフィルタ		0	0	linear filter
+線形リスト	せんけいリスト		0	0	linear list
+線形探索	せんけいたんさく		0	0	linear search
+線形独立;線型独立	せんけいどくりつ		0	0	linearly independent
+線形二元系列生成機	せんけいにげんけいれつせいせいき		0	0	linear binary sequence generator
+線形表記法	せんけいひょうきほう		0	0	linear notation
+線形分類体系	せんけいぶんるいたいけい		0	0	linear classification system
+線形補間	せんけいほかん		0	0	linear interpolation
+線形方程式	せんけいほうていしき		0	0	linear equation
+線種	せんしゅ		0	0	linetype
+線状ネットワーク	せんじょうネットワーク		0	0	linear network
+線状網	せんじょうもう		0	0	linear network
+線進行方向	せんしんこうほうこう		0	0	line progression
+線図形処理	せんずけいしょり		0	0	coordinate graphics; line graphics
+線幅倍率	せんぷくばいりつ		0	0	linewidth scale factor
+線分文字発生器	せんぶんもじはっせいき		0	0	stroke character generator
+博物館学	はくぶつかんがく		0	0	museology; museum studies
+博物館資料	はくぶつかんしりょう		0	0	museum material; museum piece
+婚前契約書	こんぜんけいやくしょ		0	0	prenuptial agreement; prenup
+婚前契約	こんぜんけいやく		0	0	prenuptial agreement; prenup
+揚げじゃが	あげじゃが		0	0	fried potato (incl. French fries, chips, croquettes, etc.)
+豚めし;豚飯	ぶためし		0	0	pork with rice
+婚姻挙行者	こんいんきょこうしゃ		0	0	marriage solemnizer; marriage celebrant
+ズールー族	ズールーぞく		0	0	Zulu tribe
+随喜の涙を流す	ずいきのなみだをながす	5	0	0	to cry tears of joy; to weep for joy
+随喜の涙	ずいきのなみだ		0	0	tears of joy
+誦す	じゅす;ずす	5	0	0	to recite; to chant; to read aloud
+線源	せんげん		0	0	source of radiation; radiation source
+婚外	こんがい		0	0	extramarital (e.g. sex)
+婚前	こんぜん		0	0	premarital; prenuptial
+	ずどん		0	0	thud; bang
+塚造	つかつくり;ツカツクリ		0	1	megapode (any bird of family Megapodiidae, incl. brush turkeys and mallee fowl); mound builder
+豚菜	ぶたな;ブタナ		0	0	cat's-ear (Hypochoeris radicata); false dandelion
+図工室	ずこうしつ		0	0	drawing and manual arts room; arts and craft room
+魚心あれば水心あり;魚心有れば水心有り	うおこころあればみずこころあり		0	0	if you do a favor for somebody, you will get a return favor; if a fish is friendly toward water, water will be kind to the fish too; you scratch my back and I'll scratch yours
+随伴現象説	ずいはんげんしょうせつ		0	0	epiphenomenalism
+胚幹細胞	はいかんさいぼう		0	0	embryonic stem cell
+尽く;尽	ずく;づく		0	1	relying entirely on ...; using solely ...|with the sole purpose of ...|based on (mutual consent, etc.)
+ずく無し;尽無し	ずくなし		0	1	bum; slacker; good-for-nothing; loser
+ずくが無い	ずくがない	i	0	1	unmotivated; unenthusiastic
+	ずく		0	0	putting oneself into something; exerting oneself
+頭巾海豹	ずきんあざらし;ズキンアザラシ		0	1	hooded seal (Cystophora cristata)
+魚食動物	ぎょしょくどうぶつ		0	0	piscivore
+棚卸資産;棚卸し資産	たなおろししさん		0	0	inventory; stock on hand
+豚インフルエンザ	ぶたインフルエンザ		0	0	swine influenza
+	ずんと;づんと		0	0	much; remarkably; noticeably|not at all (with neg. verb)|quickly and vigorously; unhesitatingly
+胚膜	はいまく		0	0	embryonic membrane
+穢れのない;汚れのない;汚れの無い;穢れの無い	けがれのない	i	0	0	pure; clean; untouched; innocent
+	ズボンプレッサー;ズボン・プレッサー		0	0	trouser press
+	ズームバック;ズーム・バック		0	0	zooming out
+	ズームアウト;ズーム・アウト		0	0	zoom out
+	ズームアップ;ズーム・アップ		0	0	zooming in; close-up
+婚活;婚カツ	こんかつ=婚活;こんカツ=婚カツ		0	0	searching for a marriage partner; marriage hunting; activities leading to marriage (e.g. dating, courtship)
+磚茶	たんちゃ;だんちゃ		0	0	brick tea
+揚程	ようてい		0	0	lifting height (of a pump, etc.)
+胚嚢	はいのう		0	0	embryo sac
+汚れ落とし	よごれおとし		0	0	getting stains out; getting rid of stains
+寸胴鍋	ずんどうなべ		0	0	stockpot
+	ずい;ずいっ		0	0	straightforwardly; readily; without hesitation
+汚し	よごし		0	0	soiling; polluting; being dirty|shame; disgrace; dishonor; dishonour|chopped fish, shellfish or vegetables, dressed with (miso or other) sauce
+虚言症	きょげんしょう		0	0	mythomania
+線材	せんざい		0	0	wire rod; wire
+	ずらずら		0	0	in succession; in an endless stream; continuing without pause or interruption
+	ズルチン		0	0	dulcin (type of artificial sweetener)
+ずんべら棒;ずんべら坊	ずんべらぼう		0	0	plain (e.g. face); smooth|slovenly
+ずべら坊	ずべらぼう		0	0	plain (e.g. face); smooth|slovenly
+頭蓋穿孔	ずがいせんこう		0	0	trepanation
+図式的	ずしきてき		0	0	simplistic
+ずり落ちる	ずりおちる	1	0	0	to slip down; to slide down; to glide down
+夜這星;夜這い星;婚星;婚い星	よばいぼし		0	0	meteor; shooting star
+揚収	ようしゅう		0	0	lifting and recovery (e.g. in marine salvage)
+嗚呼嗚呼	ああああ;あーあー;あーーー;アアアア;アーアー;アーーー		3	1	aaah!; oooh!; oh no!; oh boy!
+	ズナガアカボウ		0	0	Bodianus tanyokidus (species of hogfish)
+	ズジキツネベラ		0	0	fourline hogfish (Bodianus trilineatus); threeline hogfish
+汚	よごれ;ヨゴレ		0	1	oceanic whitetip shark (Carcharhinus longimanus)
+楊弓;揚弓	ようきゅう;あげゆみ=揚弓		0	0	small toy bow that can be shot while sitting, popular in the Edo period
+図譜	ずふ		0	0	illustrated reference book; illustrated catalog
+慚恚;慙恚	ざんい		0	0	being ashamed and angry
+シュウ酸カルシウム;蓚酸カルシウム	シュウさんカルシウム=シュウ酸カルシウム;しゅうさんカルシウム=蓚酸カルシウム		0	0	calcium oxalate
+博奕打ち;博打打ち;ばくち打ち;博打打;博奕打	ばくちうち		0	0	professional gambler; gamester
+厨子棚	ずしだな		0	0	cabinet with double doors (used by the nobility to store books, etc.)
+桷;棠梨;酸実	ずみ;ズミ		0	1	Toringo crabapple (Malus sieboldii)
+線積分	せんせきぶん		0	0	line integral; path integral; contour integral; curve integral
+譚詩	たんし		0	0	ballade
+党本部	とうほんぶ		0	0	party headquarters
+驚駭	きょうがい		0	0	being very surprised
+虚静	きょせい		0	0	calm and free of ambition or care
+獄;人屋;囚獄	ごく=獄;ひとや		0	0	jail; gaol; prison
+珠数	ずず		0	0	rosary
+党職	とうしょく		0	0	party position; party post
+	ずして		0	0	without doing; not being
+	ずとも		0	0	even without doing; even without being
+	ずに		0	0	without doing
+魚汁	いしる;いしり;よしる;よしり		0	0	fish sauce made of salted and fermented sardines, mackerel, or squid; a specialty of the Noto Peninsula of Ishikawa Prefecture
+蕊;蘂;蕋	ずい;しべ		0	0	pistil (of a flower)|stamen
+虚舟	うつろぶね		0	0	unidentified craft said to have washed ashore in Ibaraki Prefecture during the Edo period (sometimes alleged to have been a UFO)
+虚舟	きょしゅう		0	0	empty boat
+	ズウォティ;ズロチ;ズウォチ		0	0	złoty (Polish currency); zloty
+寸寸;寸々	ずたずた;ずだずだ;ズタズタ;ズダズダ		0	1	to pieces; into shreds
+受領	ずりょう;ずろう		0	0	provincial governor (from the middle of the Heian period)
+Ｚ;ｚ	ゼット;ゼッド		0	0	Z; z
+揚代;揚げ代	あげだい		0	0	fee paid for the services of a geisha or prostitute
+魚氷に上る;うお氷に上る	うおひにのぼる;うおこおりにのぼる		0	0	third climate of spring (when the ice breaks and fish start appearing near the surface)
+ずり下がる	ずりさがる	5	0	0	to slide down; to slip down
+汚職警官	おしょくけいかん		0	0	corrupt policeman; dirty cop
+図絵	ずえ		0	0	drawing; picture
+揚巻貝	あげまきがい;アゲマキガイ		0	1	constricted tagelus (Sinonovacula constricta); Chinese razor clam
+党名	とうめい		0	0	party name; name of a political party
+胚芽米	はいがまい		0	0	germ rice; half-milled rice; semi-polished rice; rice with the germ
+汚言症	おげんしょう		0	0	coprolalia; uncontrollable use of obscene language
+揚水発電所	ようすいはつでんしょ		0	0	pumped storage power plant; pumped storage power station
+揚水発電	ようすいはつでん		0	0	pumped storage; pumped-storage power generation; pumping up generation; pumped-storage hydroelectricity
+線量限度	せんりょうげんど		0	0	dose limit
+汚鮫	よごれざめ;ヨゴレザメ		0	1	oceanic whitetip shark (Carcharhinus longimanus)
+汚染水	おせんすい		0	0	contaminated water; polluted water; dirty water
+ウオノエ科;魚の餌科	ウオノエか=ウオノエ科;うおのえか=魚の餌科		0	0	Cymothoidae; family of isopods
+ズベ公;ずべ公	ズベこう=ズベ公;ずべこう=ずべ公		0	0	female delinquent
+豆打	ずんだ		0	1	mashed boiled green soybeans
+柚餅子	ゆべし		0	0	sweet yuzu-flavoured steamed dumpling
+魚鱗癬	ぎょりんせん		0	0	ichthyosis
+髄質	ずいしつ		0	0	medulla
+髄膜腫	ずいまくしゅ		0	0	meningioma
+髄脳	ずいのう		0	0	myelencephalon
+髄	ずい		0	0	medulla; marrow; pith
+魚種	ぎょしゅ		0	0	fish species
+驚かせる	おどろかせる	1	0	0	to surprise; to frighten; to create a stir
+頭血腫	とうけっしゅ;ずけっしゅ		0	0	cephalhematoma
+頭脳集団	ずのうしゅうだん		0	0	think tank
+随意的	ずいいてき		0	0	voluntary; optional
+虚鯊;洞鯊	うろはぜ;ウロハゼ		0	1	Glossogobius olivaceus (species of goby)
+婚姻適齢	こんいんてきれい		0	0	legal age of marriage
+線香立て	せんこうたて		0	0	incense holder; incense burner
+汚れた金	よごれたかね		0	0	dirty money
+砰	ずり		0	1	earth removed from a mine (or tunnel, etc.)
+	ずり		0	0	shear (wind, fluids)|chicken gizzard
+豚コレラ	とんコレラ;ぶたコレラ		0	0	hog cholera; swine fever
+線が太い	せんがふとい	i	0	0	impressive; tough
+線が細い	せんがほそい	i	0	0	sensitive; fragile; feeble; indecisive
+蓚酸ナトリウム	しゅうさんナトリウム		0	0	sodium oxalate
+党税調	とうぜいちょう		0	0	party tax deliberation committee
+党幹部	とうかんぶ		0	0	leading members of a party; party executive; party leadership; senior party members
+線区	せんく		0	0	train line; bus line
+魚翅	ユイチー;イウチー;ぎょし		0	0	shark fin
+随伴植物	ずいはんしょくぶつ		0	0	companion plants
+柚香菊	ゆうがぎく		0	0	Japanese aster (Kalimeris pinnatifida); false aster
+柚香焼;柚香焼き	ゆうがやき		0	0	citrus-grilled
+虚飾的	きょしょくてき		0	0	ostentatious; showy
+虚語	きょご		0	0	lie; falsehood
+虚血	きょけつ		0	0	ischemia; ischaemia
+虚血性心疾患	きょけつせいしんしっかん		0	0	ischemic heart disease; ischaemic heart disease; coronary artery disease; coronary heart disease
+虚無主義者	きょむしゅぎしゃ		0	0	nihilist
+空け;虚け	うつけ		0	0	absentmindedness; dreaminess; simpleton; fool
+豚トロ;豚とろ	とんトロ=豚トロ;とんとろ=豚とろ		0	0	fatty pork (from cheek, neck or shoulder)
+婚衣	こんい		0	0	nuptial plumage
+魚粕;魚かす;魚滓	ぎょかす;うおかす		0	0	fish meal
+虚偽記載	きょぎきさい		0	0	misrepresentation; misstatement
+胚発生	はいはっせい		0	0	embryogenesis; embryogeny; embryonic development
+魚フライ	さかなフライ		0	0	fried fish
+頭蓋内損傷	ずがいないそんしょう		0	0	intracranial injury
+頭蓋内	ずがいない		0	0	intracranial; endocranial
+厨子甕	ずしがめ		0	0	decorated pottery container for storing the bones of one's ancestors (Okinawa)
+頭蓋外	ずがいがい		0	0	extracranial
+魚味噌;魚みそ	うおみそ		0	0	miso mixed with fish (often tai)
+揚げカス;揚げかす;揚げ滓	あげカス=揚げカス;あげかす=揚げかす,揚げ滓		0	0	scraps of food, batter, etc. remaining in deep-frying oil
+汚物入れ	おぶついれ		0	0	sanitary waste receptacle; sanitary napkin disposal bin (in a bathroom); fecal specimen receptacle (at a hospital)
+線形動物門	せんけいどうぶつもん		0	0	Nematoda; phylum of roundworms
+ズージャ語;ズージャー語	ズージャご=ズージャ語;ズージャーご=ズージャー語		0	0	secret language used in the postwar Showa period where certain words are read backwards
+汚言	おげん		0	0	frequently uttering obscene words or socially inappropriate remarks
+慙死;慚死	ざんし		0	0	dying of shame; being so ashamed one wants to die
+揚げ浜;揚浜	あげはま		0	0	artificially flooded salt farm above the high-tide mark|captured pieces (in the game of go); captured stones
+博士研究員	はくしけんきゅういん		0	0	postdoc; postdoctoral fellow; postdoctoral researcher
+虚偽表示	きょぎひょうじ		0	0	false representation; misrepresentation; false labelling; misstatement
+	ずぼり		0	0	vigorously; really getting stuck into
+党の枠	とうのわく		0	0	party lines (politics)
+	ズ;ず		0	0	s (pluralizing suffix); es|'s (possessive suffix); s'; es'
+線維症;繊維症	せんいしょう		0	0	fibrosis
+博打の木	ばくちのき;バクチノキ		0	1	Prunus zippeliana (East Asian species of prunus)
+線描画	せんびょうが		0	0	line drawing
+線文字	せんもじ		0	0	linear script (e.g. Linear A, Linear B)
+ゆず茶;柚子茶;柚茶	ゆずちゃ		0	0	citron tea|jelly-like concentrate of sweetened citron peel used to make citron tea
+	すぽん;スポン;ずぼん		0	0	snugly (into hole, container, etc.); tightly (fitting, covering); firmly|(with a) pop (i.e. sound of a cork, etc. being pulled out of a hole in one movement); with a plop; (fall) straight
+豚しゃぶ	ぶたしゃぶ		0	0	pork shabu-shabu
+汚涜	おとく		0	0	blasphemy; desecration
+	ズベ;ずべ		0	0	female delinquent
+汚部屋	おべや;おへや		0	0	messy room; dirty room; unclean room
+汚ギャル	おギャル		0	0	unhygienic young woman; dirty girl
+驚異の部屋	きょういのへや		0	0	cabinet of curiosities; chamber of curiosities; Wunderkammer
+頭黒鶏冠鳧	ずぐろとさかげり;ズグロトサカゲリ		0	1	masked lapwing (Vanellus miles); masked plover; spur-winged plover
+魚眼	ぎょがん		0	0	fish eye
+豚ロース	ぶたロース		0	0	pork loin; pork roast
+線路脇	せんろわき		0	0	ditch next to railway track
+魚焼き器;魚焼器	さかなやきき		0	0	fish grill; fish oven
+豚	とん		0	0	pig; pork
+豚丹毒	とんたんどく		0	0	swine erysipelas
+豚尾猿	ぶたおざる;ブタオザル		0	1	pig-tailed macaque (Macaca nemestrina)
+線対称	せんたいしょう		0	0	line symmetry; reflection symmetry; axial symmetry
+魚を釣る	さかなをつる	5	0	0	to fish; to angle
+線量測定	せんりょうそくてい		0	0	dosimetry
+線維芽細胞	せんいがさいぼう		0	0	fibroblast
+線維腺腫	せんいせんしゅ		0	0	fibroadenoma
+線維腫;繊維腫	せんいしゅ		0	0	fibroma
+線毛	せんもう		0	0	pilus; fimbria
+線条体	せんじょうたい		0	0	corpus striatum; striatum
+豚鼻;ブタ鼻	ぶたばな=豚鼻;ブタばな=ブタ鼻		0	0	pig's snout; nose resembling a pig's snout|snorting like a pig (while laughing)
+豚鼻蝙蝠	ぶたばなこうもり;ブタバナコウモリ		0	1	Kitti's hog-nosed bat (Craseonycteris thonglongyai); bumblebee bat; Old World hog-nosed bat
+驚いたことに	おどろいたことに		0	0	surprisingly; astonishingly; amazingly; alarmingly
+揚げ斎	あげどき		0	0	last death anniversary for which there is a memorial service held (usu. the 32nd or 49th)
+	ずっこい;ずるっこい	i	0	0	sly; cunning; sneaky; crafty
+ズールー語	ズールーご		0	0	Zulu (language)
+棚機つ女;棚機津女;織女	たなばたつめ		0	0	female weaver|Vega (star in the constellation Lyra); Alpha Lyrae
+ゆず湯;柚子湯	ゆずゆ		0	0	yuzu bath; hot citron bath
+柚味噌	ゆずみそ;ゆみそ		0	0	miso with sugar, sake, yuzu juice and skin|hollowed out yuzu stuffed with miso and yuzu juice then baked
+魚眼石	ぎょがんせき		0	0	apophyllite; fish-eye stone
+党官僚	とうかんりょう		0	0	apparatchik
+揚子江河海豚	ようすこうかわいるか;ヨウスコウカワイルカ		0	1	baiji (Lipotes vexillifer); Chinese river dolphin; Yangtze dolphin
+ずり上げる	ずりあげる	1	0	0	to slide up; to drag up
+党費	とうひ		0	0	party expenses|party membership fee
+捕われの身;囚われの身	とらわれのみ		0	0	captive; prisoner
+豚もおだてりゃ木に登る;ブタもおだてりゃ木に登る;豚も煽てりゃ木に登る	ぶたもおだてりゃきにのぼる=豚もおだてりゃ木に登る,豚も煽てりゃ木に登る;ブタもおだてりゃきにのぼる=ブタもおだてりゃ木に登る		0	0	flattery will motivate anyone; flattery can do wonders; even a pig will climb up a tree if flattered
+頭;首	こうべ;かぶり=頭;ず=頭;つむり=頭;つむ=頭;つぶり=頭;かぶ=頭		0	0	head
+汚い手を使う	きたないてをつかう	5	0	0	to play a dirty trick; to use underhanded methods; to hit below the belt; to play false
+ずた襤褸	ずたぼろ;ズタボロ;ずたボロ		0	1	in tatters; in pieces; wiped out
+ズッ友;ずっ友	ズッとも=ズッ友;ずっとも=ずっ友		0	0	friends forever
+ズリ山;ずり山	ズリやま=ズリ山;ずりやま=ずり山		0	0	slagheap; slag heap; pile of coal waste
+揚げ麩;揚げふ;揚げ麸	あげふ		0	0	deep-fried wheat gluten
+線素	せんそ		0	0	line element
+虚無感	きょむかん		0	0	sense of emptiness; empty feeling; feeling of meaninglessness
+魚食蝙蝠	うおくいこうもり;ウオクイコウモリ		0	1	fisherman bat (Noctilionidae spp.); bulldog bat
+揚げパン	あげパン		0	0	deep-fried bread (usu. topped in sugar)
+惚れ直す	ほれなおす	5	0	0	to rekindle one's love; to fall in love again (with a person one has previously been in love with)
+魚形	ぎょけい		0	0	fish-shaped; fish-like; pisciform
+揚水機	ようすいき		0	0	water pump
+揚げ煮;揚煮	あげに		0	0	fry-simmering; cooking by first briefly deep-frying, then simmering in broth|fry-simmered food; fried food in broth
+線同期	せんどうき		0	0	line synchronization
+魚付林;魚つき林;魚付き林	うおつきりん		0	0	fish-breeding forest; riverside or coastal forest that encourages fish breeding
+線速度一定	せんそくどいってい		0	0	constant linear velocity; CLV
+空事;虚事	そらごと		0	0	fake; fabrication
+汚職撲滅	おしょくぼくめつ		0	0	eradication of corruption
+	ズボッと;ずぼっと		0	0	something going right into or coming right out of a place where it fits snugly
+線形回帰	せんけいかいき		0	0	linear regression
+線形性;線型性	せんけいせい		0	0	linearity
+線形結合;線型結合	せんけいけつごう		0	0	linear combination
+揚げ餃子	あげギョーザ		0	0	deep-fried gyoza
+棚経	たなぎょう		0	0	chanting sutras in front of a shōryōdana (of a monk during the Bon Festival)
+豚っ鼻	ぶたっぱな		0	0	pig's snout; nose resembling a pig's snout
+博物誌	はくぶつし		0	0	natural history
+	ジンミー;ズィンミー		0	0	dhimmi; non-Muslim citizens of an Islamic state
+魚卵	ぎょらん		0	0	fish eggs; roe; hard roe
+頭脳労働者	ずのうろうどうしゃ		0	0	brain worker; brain-worker; white-collar worker; mental worker
+頭脳労働	ずのうろうどう		0	0	brain work; mental work; nonmanual labor
+驚くほど;驚く程;おどろく程	おどろくほど		3	0	to a surprising degree; to a remarkable extent; surprisingly; astonishingly
+柚柑	ゆこう;ユコウ		0	1	yukou (Citrus yuko); Japanese citrus variety
+	ズブズブ;ずぶずぶ		0	0	(sink) deeply (into mud, snow, etc.)|(thrust) deeply (into a soft object)|(involved) too deeply (in a matter, relationship, etc.)|drenched; soaked; sodden
+博多織	はかたおり		0	0	silk fabric made in Hakata; Hakata cloth
+ゆず酒;柚子酒	ゆずしゅ		0	0	yuzu liqueur; yuzu-flavored alcohol
+揚重	ようじゅう		0	0	lifting (heavy load)
+線形微分方程式;線型微分方程式	せんけいびぶんほうていしき		0	0	linear differential equation
+虚部	きょぶ		0	0	imaginary part (of complex number)
+	ず		0	0	not doing
+線型空間	せんけいくうかん		0	0	linear space
+博物館法	はくぶつかんほう		0	0	Museum Act; Museum Law
+豚カツソース;豚かつソース	とんかつソース=豚かつソース;とんカツソース=豚カツソース;トンカツソース		0	1	tonkatsu sauce; sauce made from ketchup, Worcester, soy, mirin, mustard, etc.
+線形従属;線型従属	せんけいじゅうぞく		0	0	linearly dependent
+汚水だめ;汚水溜め	おすいだめ		0	0	cesspit; cesspool
+魚問屋	うおどんや		0	0	fish wholesaler
+魚捕り;魚取り	さかなとり		0	0	fishing, esp. using a net or trap; catching fish
+頭黒禿鸛	すぐろはげこう;ズグロハゲコウ		0	1	jabiru (Jabiru mycteria)
+魚目燕石	ぎょもくえんせき		0	0	imitation that looks identical to the original; fake causing the original to lose value
+博戯	はくぎ;ばくぎ		0	0	gambling game; game of chance
+揚羽擬き;擬鳳蝶;揚羽擬	あげはもどき;アゲハモドキ		0	1	mock swallowtail butterfly moth (Epicopeia hainesii)
+線ファスナー	せんファスナー		0	0	zip fastener; zipper
+汚れを知らない	けがれをしらない	i	0	0	innocent (e.g. child); pure (e.g. heart)
+線形代数学;線型代数学	せんけいだいすうがく		0	0	linear algebra
+虚偽報道	きょぎほうどう		0	0	false reporting; fake news
+虚偽報告	きょぎほうこく		0	0	false report
+汚れ仕事	よごれしごと		0	0	dirty work; unpleasant task
+魚子;斜子;魶子;七子;魚々子;七々子	ななこ		0	0	decorating a metal surface with small dots resembling fish eggs|twill weave; basket weave
+魚子織り;斜子織り;魚子織;斜子織	ななこおり		0	0	twill weave; basket weave
+	ずっぷり		0	0	completely submerged (e.g. in water)|completely soaked (e.g. with rain)
+揚棄	ようき		0	0	sublimation (philosophy); abandonment
+ずぶの素人	ずぶのしろうと		0	0	absolute beginner; complete amateur
+棚代	たなだい		0	0	shelf space rent; shelf space fee
+豚を盗んで骨を施す	ぶたをぬすんでほねをほどこす		0	0	you cannot excuse a bad deed with a petty act of benevolence; steal a pig and give the feet for alms
+博士	はくし		5	0	doctor; PhD; Dr.|expert; learned person
+線維膜	せんいまく		0	0	fibrous capsule; tunica fibrosa
+	ずる	5	0	0	to slide; to slip off; to get dislocated|to drag; to pull
+ずり込む	ずりこむ	5	0	0	to slide into; to slip into
+ずり出る	ずりでる	1	0	0	to slide out; to glide out; to slip out
+ずり這い;ズリ這い	ずりばい=ずり這い;ズリばい=ズリ這い		0	1	crawling with the belly against the floor (baby)
+魚肉ソーセージ	ぎょにくソーセージ		0	0	fish sausage
+婚姻関係	こんいんかんけい		0	0	marital relationship; marital relations
+豚骨ラーメン	とんこつラーメン		0	1	tonkotsu ramen; pork bone broth ramen
+豚ミンチ	ぶたミンチ		0	0	minced pork; ground pork
+豚バラ;豚ばら;豚肋	ぶたバラ=豚バラ;ぶたばら=豚ばら,豚肋		0	0	boneless pork rib; boned pork rib
+豚バラ肉;豚ばら肉;豚肋肉	ぶたバラにく=豚バラ肉;ぶたばらにく=豚ばら肉,豚肋肉		0	0	boneless pork rib; boned pork rib
+豚味噌;豚みそ	ぶたみそ		0	0	miso mixed with pork; pork miso
+ゆず風呂;柚子風呂	ゆずぶろ		0	0	yuzu bath; hot citron bath
+髄膜炎菌	ずいまくえんきん		0	0	meningococcus (Neisseria meningitidis)
+随伴行列	ずいはんぎょうれつ		0	0	adjoint matrix; Hermitian conjugate
+線形変換;線型変換	せんけいへんかん		0	0	linear transformation
+線型作用素	せんけいさようそ		0	0	linear operator
+線形化	せんけいか		0	0	linearization
+	ズンバ		0	0	zumba (exercise program)
+ズル剥け;ずる剥け;ズル剝け;ずる剝け	ズルむけ=ズル剥け,ズル剝け;ずるむけ=ずる剥け,ずる剝け		0	0	(skin) peeling fully off
+線維筋痛症	せんいきんつうしょう		0	0	fibromyalgia
+惚れっぽい	ほれっぽい	i	0	0	soon to fall in love
+線香をあげる;線香を上げる	せんこうをあげる	1	0	0	to offer incense (for a departed person); to light an incense stick
+魚市;さかな市	さかないち		0	0	fish market
+魚店	さかなだな		0	0	fish dealer
+頭脳線	ずのうせん		0	0	head line (in palm reading)
+譚	たん		0	0	story; tale
+党歴	とうれき		0	0	party history (political)|one's history as a party member
+ズージャ読み	ズージャよみ		0	0	reverse reading (e.g. "shisu" instead of "sushi"); backwards reading
+囚	しゅう		0	0	imprisonment|captive; prisoner
+諚	じょう		0	0	lord's command
+党史	とうし		0	0	history of a (political) party
+胚移植	はいいしょく		0	0	embryo transfer; embryo transplant
+党同伐異	とうどうばつい		0	0	narrow partisanship
+頭	ず		0	0	head
+党論	とうろん		0	0	view of a political party; party opinion; party platform
+図化	ずか		0	0	plotting (of maps); mapping; compilation
+博奕;博弈	ばくえき;ばくよう		0	0	gambling
+豚フル	ぶたフル		0	0	swine flu; swine influenza
+魚菜	ぎょさい		0	0	fish and vegetables; side dishes (e.g. with rice)
+惚れたが因果	ほれたがいんが		0	0	no matter how unfortunate it is, you cannot stop love; falling in love is an unfortunate fate
+魚焼きグリル	さかなやきグリル		0	0	fish grill
+魚は頭から腐る	さかなはあたまからくさる		0	0	the fish rots from the head; decay starts at the top
+	ズーレー		0	0	lesbian
+図上演習	ずじょうえんしゅう		0	0	war game
+図上	ずじょう		0	0	on a map; on a chart
+豚熱	ぶたねつ		0	0	hog cholera; swine fever
+党総裁	とうそうさい		0	0	president of the party; party leader
+図師	ずし		0	0	instructor; guide|specialist in making diagrams, charts, etc.
+	ズリネタ;ずりネタ		0	0	jack-off material; something to masturbate to
+ｚｉｎｅ	ジン		0	0	zine
+線膨張係数	せんぼうちょうけいすう		0	0	coefficient of linear expansion
+線膨張	せんぼうちょう		0	0	linear expansion
+魚香	ユーシャン		0	0	yuxiang (Chinese seasoning mixture)
+豚糞;豚ぷん;豚ふん	とんふん=豚糞,豚ふん;とんぷん=豚糞,豚ぷん		0	0	pig manure

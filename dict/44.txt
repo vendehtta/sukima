@@ -1,0 +1,1393 @@
+馬酔木	あせび;あしび;あせぼ;あせぶ;アセビ		0	1	Japanese andromeda (Pieris japonica); lily-of-the-valley
+炬燵掛け;炬燵掛;火燵掛	こたつがけ		0	1	futon or cloth attached to the kotatsu's frame; cover for kotatsu
+こたつ布団;炬燵布団	こたつぶとん		0	0	quilt coverlet for a kotatsu; kotatsu quilt
+本の	ほんの		7	1	mere; only; just; slight
+犬薄荷	いぬはっか;イヌハッカ		0	1	catnip (Nepeta cataria); catmint
+ＬＳＤ	エルエスディー		0	0	lysergic acid diethylamide; LSD
+Ｌサイズ	エルサイズ;エル・サイズ		0	0	L size; large size
+ＬＰレコード	エルピーレコード		0	0	long-playing record; long-play record; LP record
+第希蘭	テヘラン		3	1	Tehran (Iran)
+芬蘭	フィンランド		3	1	Finland
+馬尼剌	マニラ		3	1	Manila (Philippines)
+馬克	マルク		3	1	mark (currency)
+馬来西亜	マレーシア		3	1	Malaysia
+ＬＩＳＰ	リスプ		0	0	Lisp (programming language)
+厩;廐;馬屋;廏	うまや;まや=馬屋		1	0	stable; barn
+鶯;鴬	うぐいす;ウグイス		0	1	Japanese bush warbler (Horornis diphone); Japanese nightingale|greenish brown|having a beautiful voice
+鶯色;うぐいす色;鴬色	うぐいすいろ		0	0	olive green; greenish brown
+炬燵;火燵	こたつ;コタツ		5	1	kotatsu; table over an electric heater (orig. a charcoal brazier in a floor well) with a hanging quilt that retains heat
+海参;煎海鼠;熬海鼠	いりこ		0	0	dried sea slug
+噛む;咬む;嚙む;嚼む	かむ	5	5	0	to bite|to chew; to gnaw; to masticate|to fumble one's words (esp. during a play, broadcast, etc.); to falter with one's words; to stutter; to stammer|to crash against (e.g. of waves); to break onto (shore)|to engage (of cogs, zippers, etc.); to mesh; to fit together
+すくい取る;掬い取る	すくいとる	5	0	0	to dip out; to scoop up; to ladle out
+すくい出す;掬い出す;掬いだす	すくいだす	5	0	0	to bail (e.g. water from a boat); to ladle
+すくい上げる;掬い上げる;掬いあげる	すくいあげる	1	0	0	to scoop up; to dip up
+掬う;抄う	すくう	5	5	1	to scoop; to ladle out
+京	きょう;けい		5	0	imperial capital (esp. Kyoto)|final word of an iroha poem|10^16; 10,000,000,000,000,000; ten quadrillion
+京華	けいか		0	0	capital; national capital
+京響	きょうきょう		0	0	Kyoto Symphony Orchestra
+京形	きょうがた		0	0	style current in the capital
+京阪;京坂	けいはん		3	0	Kyoto-Osaka; Kyoto and Osaka
+京阪神	けいはんしん		0	0	Kyoto-Osaka-Kobe
+京師	けいし		0	0	capital; metropolis; old Kyoto
+京滋地方	けいじちほう		0	0	Kyoto-Shiga district
+京女;京おんな	きょうおんな		0	0	Kyoto woman
+京人	けいじん		0	0	citizen of the capital
+京人形	きょうにんぎょう		0	0	Kyoto doll
+京地	きょうち		0	0	former capital region (i.e. Kyoto and its environs)
+京都府	きょうとふ		0	0	Kyoto Prefecture
+京表	きょうおもて		0	0	vicinity of Kyoto
+京風	きょうふう		0	0	Kyoto style; urbanity; refinement
+京物	きょうもの		0	0	Kyoto products
+京方	きょうがた		0	0	the direction of Kyoto; Kansai area; citizens of Kyoto; nobles
+京葉	けいよう		0	0	Tokyo and Chiba
+喬木	きょうぼく		0	0	tall tree; forest tree; arbor; arbour
+犬;狗	いぬ;イヌ		7	0	dog (Canis (lupus) familiaris)|squealer; rat; snitch; informer|loser; asshole|counterfeit; inferior; useless; wasteful
+犬猿の仲	けんえんのなか		1	0	like cats and dogs; (on) very bad terms; relationship of dogs and monkeys
+犬歯	けんし		0	0	eyetooth; cuspid; canine (tooth); dogtooth
+犬舎	けんしゃ		0	0	kennel; doghouse
+犬儒学派	けんじゅがくは		0	0	cynic (phil.)
+犬小屋	いぬごや		0	0	kennel; dog house
+犬かき;犬掻き;犬搔き	いぬかき		0	0	dog paddle (swimming style); doggy paddle
+犬張子;犬張り子	いぬはりこ		0	0	papier-mâché dog
+犬追物	いぬおうもの		0	0	dog-hunting event of Kamakura period
+元;本;素;基	もと		7	0	origin; source|base; basis; foundation; root|cause|ingredient; material|(somebody's) side; (somebody's) location
+糊口;餬口	ここう		0	0	bare livelihood; subsistence
+誤り;謬り;謬	あやまり		7	0	error; mistake; slip; bug
+誤る;謬る	あやまる	5	6	0	to make a mistake (in); to commit an error; to do incorrectly; to err|to be wrong; to be incorrect; to be false; to be mistaken|to mislead; to misguide; to lead astray
+催し	もよおし		7	0	event; festivities; function; social gathering
+催し物;催物	もよおしもの;もようしもの		1	0	(program of) entertainments; special events; exhibitions; amusements
+催す	もよおす	5	6	0	to hold (an event); to give (a dinner, party, etc.)|to feel (sensation, emotion, call of nature, etc.); to show signs of
+催淫剤	さいいんざい		0	0	aphrodisiac
+催告	さいこく		0	0	notification
+催促	さいそく		6	0	pressing; urging; demanding; demand
+催促状	さいそくじょう		0	0	dun; letter requesting money, etc.
+催眠	さいみん		1	0	hypnosis
+催眠剤	さいみんざい		0	0	sleeping medicine; hypnotic; soporific
+催眠術	さいみんじゅつ		1	0	hypnotism
+催眠薬	さいみんやく		0	0	sleeping medicine
+催涙ガス	さいるいガス		0	0	tear gas
+催涙銃	さいるいじゅう		0	0	tear-gas gun
+催涙弾	さいるいだん		0	0	tear-gas bomb
+崎;岬;埼;碕;﨑	さき		5	0	small peninsula; cape; promontory; headland
+斬る	きる	5	4	0	to kill (a human) using a blade (sword, machete, knife, etc.); to slice (off); to lop (off); to cut (off)
+斬新;嶄新	ざんしん		4	0	novel; original; new; innovative
+瞬く	またたく;まばたく;まだたく	5	5	0	to blink (one's eyes); to wink; to bat|to twinkle (e.g. stars); to flicker; to waver
+瞬間	しゅんかん		7	0	moment; second; instant
+瞬間電断	しゅんかんでんだん		0	0	power flicker
+瞬刻	しゅんこく		0	0	moment; instant
+瞬時	しゅんじ		4	0	instant; moment; (split) second; (in a) flash
+瞬断	しゅんだん		0	0	power flicker
+焼ける;灼ける;妬ける	やける	1	5	0	to burn; to be roasted; to be heated; to be sunburnt|to be jealous; to be envious
+浸る;漬る	ひたる	5	6	0	to be soaked in; to be flooded; to be submerged|to be immersed in (joy, memories, alcohol, etc.); to give oneself over to; to bask in
+瀬;湍	せ		5	0	shallows; shoal|rapids; current; torrent|position; place|chance; opportunity
+瀬戸	せと		4	0	strait; channel
+瀬戸際	せとぎわ		4	0	brink; critical moment
+瀬戸内海	せとないかい		0	0	Seto Inland Sea; Inland Sea
+瀬戸物;瀬戸もの	せともの;セトモノ		5	0	earthenware; porcelain; china; pottery
+瀬戸物市	せとものいち		0	0	ceramic market
+責め	せめ		1	0	responsibility; liability; blame|torture; torment; persecution
+責める	せめる	1	6	0	to condemn; to blame; to criticize; to criticise|to urge; to press; to pester|to torture; to torment; to persecute|to break in (a horse)
+責め立てる;責めたてる;責立てる	せめたてる	1	0	0	to criticize harshly; to blame; to accuse; to grill|to urge; to press
+責任	せきにん		7	0	duty; responsibility (incl. supervision of staff)|liability; onus
+責任者	せきにんしゃ		5	0	person in charge (including a supervisory role for other staff); person responsible for ...; responsible party; supervisor
+責任転嫁	せきにんてんか		1	0	shift the responsibility (for something) on to (someone); pass the buck
+責任範囲	せきにんはんい		0	0	responsible area; area of responsibility
+責任分担	せきにんぶんたん		0	0	sharing of responsibilities
+責務	せきむ		5	0	duty; obligation
+切り解く;斬り解く;切解く;斬解く	きりほどく	5	0	0	to cut open (a tied bundle); to release (prisoners)
+斬り合い;切り合い;切合い;斬合い	きりあい		0	0	crossing swords; fighting with swords; cutting each other (in fighting)
+切り刻む;斬り刻む;斬刻む	きりきざむ	5	0	0	to hew; to chop up; to mangle; to mince
+切り込む;斬り込む;切込む;斬込む	きりこむ	5	1	0	to cut deep into|to cut one's way into (an enemy position); to rush on; to raid; to attack|to press someone hard (e.g. with questions); to get to the heart of (a matter)
+切り殺す;斬り殺す;切殺す;斬殺す	きりころす	5	0	0	to kill with a sword (knife, dagger, etc.); to slay; to put to the sword
+切り散らす;斬り散らす;切散らす	きりちらす	5	0	0	to cut down all; to slash promiscuously
+切り死に;斬り死に	きりじに		0	0	fighting to the death (with swords)
+切り倒す;斬り倒す;切倒す	きりたおす	5	1	0	to cut down; to chop down; to fell
+切り破る;斬り破る;切破る	きりやぶる	5	0	0	to cut to pieces
+切り伏せる;斬り伏せる	きりふせる	1	0	0	to slay; to cut down (a foe)
+切り払う;斬り払う;切払う	きりはらう	5	0	0	to clear away; to clear land; to prune; to lop off
+説	せつ		5	0	theory; doctrine|opinion; view|rumour; rumor; gossip; hearsay
+説き出す	ときいだす	5	0	0	to begin to speak; to begin to explain
+説き伏せる;説伏せる	ときふせる	1	0	0	to confute; to argue down; to persuade; to convince
+説き聞かせる	とききかせる	1	0	0	to explain; to reason
+説き明かす	ときあかす	5	0	0	to explain; to solve; to make clear
+説く	とく	5	5	0	to explain; to advocate; to preach; to persuade
+説教	せっきょう		6	0	sermon; preaching|remonstration; scolding; lecturing
+説得	せっとく		7	0	persuasion
+説得力	せっとくりょく		3	0	persuasiveness; powers of persuasion; cogency
+説明	せつめい		7	0	explanation; exposition
+説明書	せつめいしょ		4	0	(printed) instructions; manual; explanatory leaflet (pamphlet, note); description
+説諭	せつゆ		0	0	persuasion; convincing
+説話	せつわ		1	0	tale; narrative
+炒る;煎る;熬る	いる	5	1	0	to roast; to parch; to toast; to boil down
+測候所	そっこうじょ		4	0	weather measurement station
+測地	そくち		1	0	geodetic survey
+測長機	そくちょうき		0	0	length measuring machine
+測定	そくてい		7	0	measurement
+測度	そくど		0	0	measure
+測量	そくりょう		6	0	measurement; surveying
+測量機械	そくりょうきかい		0	0	surveying instrument; surveyor's level
+測量技師	そくりょうぎし		0	0	surveyor; surveying engineer
+測量図	そくりょうず		0	0	survey map
+第	だい		2	0	prefix for forming ordinal numbers
+第一;第１	だいいち		5	0	first; foremost; number one|most important|best; greatest; most|above all; besides; in any case; to begin with
+第一位;第１位	だいいちい		0	0	first place
+第一印象	だいいちいんしょう		1	0	first impression
+第一課	だいいっか		0	0	lesson one; first lesson
+第一楽章	だいいちがくしょう		0	0	first movement (mus)
+第一章	だいいっしょう		0	0	chapter one; first chapter
+第一条	だいいちじょう		0	0	first article
+第一審	だいいっしん		0	0	first hearing
+第一人者	だいいちにんしゃ		5	0	leading person; foremost figure
+第一部長	だいいちぶちょう		0	0	assistant chief of staff, g1
+第一歩	だいいっぽ		5	0	first step
+第三者	だいさんしゃ		5	0	third party; third person; outsider; disinterested person
+第三部長	だいさんぶちょう		0	0	assistant chief of staff, g3
+第二;第２	だいに		3	0	second
+第二次	だいにじ		0	0	the second ...
+第二次大戦;第２次大戦	だいにじたいせん		0	0	Second World War; World War II; WWII; WW2
+第二部長	だいにぶちょう		0	0	assistant chief of staff, g2
+第二量子化	だいにりょうしか		0	0	second quantisation; second quantization
+第六感	だいろっかん		0	0	the sixth sense; intuition; hunch
+浸かる;漬かる	つかる	5	4	0	to be submerged; to be soaked|to be pickled; to be well seasoned|to be totally immersed (in a condition, e.g. laziness)
+漬ける;浸ける	つける	1	6	0	to soak (in); to steep; to dip; to dunk|to pickle; to preserve (in salt, vinegar, etc.)
+漬け込む;漬込む	つけこむ	5	0	0	to pickle thoroughly; to pickle a large amount
+漬物;漬け物	つけもの		6	0	tsukemono; Japanese pickled vegetables
+漬物石;漬け物石	つけものいし		0	0	weight stone (placed on pickles)
+邸宅;第宅	ていたく		6	0	mansion; residence
+妬ましい	ねたましい	i	0	0	jealous; envious
+妬み;嫉み	ねたみ		0	0	jealousy; envy
+妬む;嫉む	ねたむ	5	5	0	to be jealous of; to envy; to begrudge
+都;京	みやこ		7	0	capital (esp. Kyoto, Japan's former capital); seat of government|capital (of music, fashion, etc.); city (e.g. of light)|location of the Imperial Palace
+冬	ふゆ		7	0	winter
+冬季	とうき		7	0	(season of) winter
+冬休み	ふゆやすみ		6	0	winter vacation; winter holidays
+冬空	ふゆぞら		0	0	winter sky
+冬向き	ふゆむき		0	0	for winter use
+冬山	ふゆやま		1	0	wintry mountain|mountain that is often climbed during the winter
+冬至	とうじ		5	0	winter solstice
+冬物	ふゆもの		1	0	winter clothing
+冬眠	とうみん		6	0	hibernation; winter sleep; torpor
+冬ごもり;冬篭り;冬籠り	ふゆごもり		0	0	hibernation; staying indoors during winter
+憧れ;憬れ	あこがれ		6	0	yearning; longing; aspiration; adoration
+憧れる;憬れる;憧憬れる	あこがれる	1	5	0	to long for; to yearn after; to admire; to be attracted by
+馬	うま;いま;おま;ウマ		7	0	horse|horse racing|promoted bishop
+馬の合う	うまのあう	5	0	0	to get along well with
+馬の耳に念仏	うまのみみにねんぶつ		0	0	preaching to the deaf; reading the nenbutsu into a horse's ear
+馬脚	ばきゃく		0	0	horse's legs|stage actor who plays the role of a horse's legs
+馬具	ばぐ		1	0	horse tack; horse gear; harness
+馬市	うまいち		0	0	horse market
+馬耳東風	ばじとうふう		0	0	utter indifference; talking to the wall; praying to deaf ears
+馬鹿げた	ばかげた;バカげた		0	0	absurd; foolish
+馬鹿にする	ばかにする;バカにする	s	0	0	to make fun of; to look down on; to make light of
+馬鹿にならない	ばかにならない;バカにならない		0	1	something not insignificant; not to be sneezed at
+馬鹿にできない;馬鹿に出来ない	ばかにできない;バカにできない		0	0	someone (something) not to be trifled with
+馬鹿は死ななきゃ治らない;バカは死ななきゃ治らない	ばかはしななきゃなおらない=馬鹿は死ななきゃ治らない;バカはしななきゃなおらない=バカは死ななきゃ治らない		0	0	once a fool, always a fool; idiots will only be cured when they die
+馬鹿も一芸	ばかもいちげい		0	0	even a fool has one talent
+馬鹿を見る;バカを見る;ばかを見る	ばかをみる=馬鹿を見る,ばかを見る;バカをみる=バカを見る	1	0	0	to feel like an idiot; to make a fool of yourself
+馬鹿者;バカ者;ばか者	ばかもの=馬鹿者,ばか者;バカもの=バカ者;バカモノ		0	0	moron; idiot; stupid person
+バカ受け;馬鹿受け	バカうけ=バカ受け;ばかうけ=馬鹿受け		0	0	ridiculously good reception; being extremely well-received
+バカ正直;馬鹿正直;ばか正直	バカしょうじき=バカ正直;ばかしょうじき=馬鹿正直,ばか正直		0	0	honest to a fault; foolishly honest; naively honest
+馬鹿馬鹿しい	ばかばかしい;バカバカしい	i	0	1	absurd; ridiculous; silly; ludicrous
+馬鹿野郎;バカ野郎;馬鹿やろう;ばか野郎	ばかやろう=馬鹿野郎,馬鹿やろう,ばか野郎;バカやろう=バカ野郎;バカヤロー;バカヤロウ		0	0	goddamn idiot; moron; nitwit
+馬鹿力;バカ力;ばか力	ばかぢから=馬鹿力,ばか力;バカぢから=バカ力		0	0	great physical power; animal strength
+バカ話;馬鹿話;ばか話	バカはなし=バカ話;ばかばなし=馬鹿話,ばか話		0	0	foolish talk
+馬車	ばしゃ;うまぐるま		4	0	coach (horse-drawn); carriage; wagon; cart
+馬術	ばじゅつ		1	0	horsemanship; equestrian art; (art of) riding
+馬小屋	うまごや		0	0	stable
+馬丁	ばてい		0	0	stable boy; stable hand; groom
+馬跳び;馬跳	うまとび		0	0	(game of) leapfrog; leapfrogging
+馬頭	ばとう		1	0	Hayagriva; Horsehead (tantric Buddhist deity)
+馬肉	ばにく		1	0	horsemeat
+馬匹	ばひつ		0	0	horses
+馬面	うまづら;ばめん;うまがお		0	0	long thin face|Black Scraper (fish)
+馬力	ばりき		1	0	horsepower; hp|energy; vitality; vigour
+這う;匍う;延う;爬う	はう	5	5	0	to creep; to crawl
+搬出	はんしゅつ		1	0	carrying out (esp. heavy objects, artwork, furniture); taking out
+搬送	はんそう		4	0	transportation; conveyance; delivery|hospitalization; transfer to hospital
+搬送波	はんそうは		0	0	carrier wave
+搬入	はんにゅう		4	0	carrying in (esp. heavy objects, artwork, furniture); bringing in; taking in
+般若	はんにゃ		1	0	prajna; wisdom required to attain enlightenment|noh mask of a grinning, horned demoness (represents a woman's rage and jealousy)|family crest designed after the Hannya noh mask|dreadful face (esp. of a woman driven mad by jealousy); terrifying facial expression
+微笑み;頬笑み;ほほ笑み	ほほえみ;ほおえみ=微笑み,頬笑み		0	0	smile
+微笑む;ほほ笑む;頬笑む	ほほえむ	5	5	0	to smile
+謬見	びゅうけん		0	0	fallacy
+謬説	びゅうせつ		0	0	fallacy; fallacious argument
+謬論	びゅうろん		0	0	fallacy; mistaken opinion
+頬っぺ	ほっぺ		0	1	cheek
+頬っぺた;頰っぺた;頬っ辺;頰っ辺	ほっぺた		5	1	cheek
+頬紅;ほお紅	ほおべに		0	0	cheek rouge; blusher; blush
+頬骨	ほおぼね;きょうこつ;ほほぼね;つらぼね		0	0	cheekbones; zygomatic bone; malar bone
+頬髭;頬髯	ほおひげ		0	0	whiskers; sideburns; sideboards
+本	ほん		5	0	book; volume; script|this; present|main; head|real; regular|counter for long cylindrical things; counter for films, TV shows, etc.; counter for goals, home runs, etc.; counter for telephone calls
+本案	ほんあん		0	0	this plan
+本位	ほんい		5	0	standard; basis; principle
+本意	ほんい;ほい		1	0	real intention; true motive; true will|original intention; original purpose; original hope
+本員	ほんいん		0	0	this member (of an assembly)
+本院	ほんいん		1	0	this institution; the main institution
+本営	ほんえい		0	0	headquarters
+本影	ほんえい		0	0	umbra
+本屋	ほんおく		0	0	principal residence
+本屋	ほんや		6	0	bookstore; bookshop|publisher|main building
+本音	ほんね		7	0	real intention; motive; true opinion; what one really thinks
+本家	ほんけ;ほけ;いや;ほんいえ		4	0	head house (family); birthplace; originator
+本家本元	ほんけほんもと		0	0	original home; birthplace; originator
+本科	ほんか		1	0	regular course; this lesson
+本会議	ほんかいぎ		5	0	plenary session; regular session
+本街道	ほんかいどう		0	0	main road
+本格	ほんかく		5	0	original method or procedure|serious; orthodox; classical; genuine
+本格化	ほんかくか		5	0	regularization; regularisation; getting up speed; proceeding at full tilt
+本格的	ほんかくてき		7	0	genuine; real; regular; normal|full-scale; full-blown; all-out|full-fledged; professional
+本管	ほんかん		0	0	main pipe
+本館	ほんかん		4	0	main building
+本願	ほんがん		5	0	Amida Buddha's original vow; long-cherished desire
+本気	ほんき		7	0	seriousness; earnestness; truth; sanctity
+本義	ほんぎ		1	0	true meaning; underlying principle
+本拠	ほんきょ		5	0	stronghold; inner citadel; base; headquarters
+本拠地	ほんきょち		0	0	stronghold; inner citadel; base; headquarters
+本業	ほんぎょう		5	0	principal occupation; core business
+本局	ほんきょく		1	0	main office
+本筋	ほんすじ		1	0	main thread (of a story)
+本金庫	ほんきんこ		0	0	main depository
+本契約	ほんけいやく		0	0	contract (entered into on the basis of a promise or previous agreement); formal agreement; contract at hand
+本結び	ほんむすび		0	0	square knot
+本建築	ほんけんちく		1	0	permanent construction
+本絹	ほんけん		0	0	pure silk
+本源	ほんげん		0	0	origin; root; cause; principle
+本校	ほんこう		4	0	main school; principal school|this school; our school
+本稿	ほんこう		0	0	this manuscript
+本降り	ほんぶり		0	0	heavy rainfall; heavy snowfall; steady rainfall; downpour
+本国	ほんごく;ほんこく		7	0	home country; one's own country|suzerain country (from the perspective of the vassal state); colonizing country|country of one's ancestors|this country
+本国人	ほんごくじん		0	0	native; citizen
+本腰	ほんごし		4	0	strenuous effort; earnestness; seriousness
+本妻	ほんさい		0	0	one's legal wife
+本旨	ほんし		1	0	main object; principal object; true aim
+本紙	ほんし		5	0	this newspaper
+本試験	ほんしけん		0	0	final examination
+本誌	ほんし		1	0	this magazine
+本字	ほんじ		0	0	kanji (as opposed to kana)|original form of a Chinese character (as opposed to a simplified or abbreviated form)|Chinese character from which another Chinese character derives
+本質	ほんしつ		7	0	essence; true nature; substance; reality
+本社	ほんしゃ;ほんじゃ		7	0	head office; main office; headquarters; parent company|main shrine|this company; this shrine
+本州	ほんしゅう		0	0	Honshū (largest of the four main islands of Japan); Honshu
+本署	ほんしょ		0	0	police headquarters; main office; this office
+本書	ほんしょ		5	0	text; script; this book
+本省	ほんしょう		4	0	ministry proper; home office; head office|this ministry; this department
+本章	ほんしょう		0	0	this chapter
+本場	ほんば		7	0	home (of something); place famous for its ...; center (e.g. of manufacture); best place (for)|place of origin; birthplace; cradle|morning session; last session in the morning
+本場所	ほんばしょ		1	0	official sumo tournament (six per year)
+本場物	ほんばもの		0	0	genuine article
+本職	ほんしょく		4	0	principal occupation; main job|professional; an expert; specialist|I (of a government official, etc.); me
+本心	ほんしん		6	0	true feelings; real intention; one's heart|one's right mind; one's senses; one's conscience
+本人	ほんにん		7	0	the person in question; the person themselves; said person
+本陣	ほんじん		1	0	troop headquarters; stronghold|inn designated for use by a daimyo (Edo period)
+本数	ほんすう		4	0	number of long thin objects (movies, TV programs, baseball games, etc.) (programmes)
+本性	ほんしょう;ほんせい		1	0	true character; real nature
+本籍	ほんせき		4	0	one's registered domicile (as recorded in the family register); one's legal domicile (as opposed to where one lives)
+本籍地	ほんせきち		0	0	permanent domicile
+本節	ほんせつ		0	0	this chapter; this passage; this section
+本節	ほんぶし		0	0	top-quality dried bonito
+本線	ほんせん		6	0	main line; trunk line
+本船	ほんせん		1	0	mother ship; this ship
+本船渡し	ほんせんわたし		0	0	free on board (i.e. seller pays to have goods placed on a ship); FOB
+本然	ほんぜん;ほんねん		0	0	natural; inborn; inherent; innate
+本膳	ほんぜん		0	0	main course (of a formal meal)|extremely high-grade Japanese meal served all at once (on a table with legs)
+本訴	ほんそ		1	0	original suit; main lawsuit; main action
+本草	ほんぞう		1	0	plants; medicinal herbs
+本草学	ほんぞうがく		0	0	study of plants, minerals, and animals for use in Chinese medicine; herbalism; pharmacognosy
+本葬	ほんそう		1	0	formal funeral
+本則	ほんそく		1	0	rules; original rules
+本尊	ほんぞん		1	0	principal object of worship at a temple (usu. a buddha or bodhisattva); principal image; idol|the man himself; the person at the heart of the matter
+本体	ほんたい;ほんだい		7	0	substance; real form|main part; main unit; body (of a machine)|this machine; this appliance|object of worship (at a shrine, temple, etc.)|noumenon
+本隊	ほんたい		4	0	main body (of an army); main force|these troops
+本題	ほんだい		4	0	main question; real issue at hand
+本棚	ほんだな		6	0	bookshelves; bookshelf; bookcase
+本朝	ほんちょう		4	0	this land; our country; Imperial Court
+本調子	ほんちょうし;ほんじょうし		4	0	one's normal condition; one's usual state|keynote (esp. shamisen); proper key
+本通り	ほんどおり		0	0	main street; boulevard
+本店	ほんてん;ほんだな		7	0	head office; main office; main store; flagship store|this store; our store
+本殿	ほんでん		1	0	main shrine; inner sanctuary
+本島	ほんとう		4	0	main island|this island
+本盗	ほんとう		0	0	stealing home
+本当;本當	ほんとう;ほんと;ホント;ホントー;ホントウ		7	0	truth; reality; actuality; fact|proper; right; correct; official|genuine; authentic; real; natural
+本堂	ほんどう		4	0	main temple building; nave
+本道	ほんどう		1	0	highway; main road; the right road|internal medicine (in Chinese medical practice)
+本読み	ほんよみ		1	0	script reading; scenario reading|avid reader; bookworm|reading a book; reading books
+本曇り	ほんぐもり		0	0	low-cloud overcast
+本日	ほんじつ		6	0	today; this day
+本年	ほんねん		6	0	this (current) year
+本能	ほんのう		6	0	instinct
+本箱	ほんばこ		5	0	bookcase
+本番	ほんばん		7	0	performance; take; going before an audience or on-air|game; season; crucial moment|penetrative vaginal sex (with a prostitute); unsimulated sex (in an adult movie)
+本舞台	ほんぶたい		1	0	main stage; public place
+本部	ほんぶ		7	0	headquarters; head office; main office
+本物	ほんもの		7	0	genuine article; real thing; real deal
+本俸	ほんぽう		0	0	regular salary; basic salary; full pay
+本縫い	ほんぬい		0	0	final stitching
+本邦	ほんぽう		1	0	this country; our country
+本望	ほんもう		1	0	long-cherished ambition; satisfaction
+本務	ほんむ		0	0	duty; regular business
+本名	ほんみょう;ほんめい		7	0	real name
+本命	ほんめい		4	0	favorite (to win); favourite; likely winner|one's heart's desire; first choice
+本木	もとき		4	0	original stock
+本来	ほんらい		7	0	originally; primarily|essentially; intrinsically; naturally; by nature|proper; rightful; legal; normal
+本流	ほんりゅう		4	0	main course (of a river)|mainstream; main current (e.g. of thought)
+本領	ほんりょう		4	0	characteristic quality; special character; one's real ability; one's specialty|one's function; one's duty|fief; inherited estate
+本塁	ほんるい		4	0	base; stronghold; main fort|home base; home plate
+本塁打	ほんるいだ		5	0	home run
+本論	ほんろん		0	0	main discourse; this subject; body (of a speech)
+本籤	ほんくじ		0	0	first prize in a private lottery
+万歳;萬歳	まんざい		0	0	door-to-door manzai; form of comedy originally performed at people's homes by entertainers during the New Year festivities; precursor to modern day manzai
+万葉集;萬葉集	まんようしゅう		0	0	Man'yōshū (8th century anthology of Japanese poetry)
+薬	くすり		7	0	medicine; pharmaceuticals; (legal) drugs; pill|efficacious chemical (gunpowder, pesticide, etc.)|(pottery) glaze|(illegal) drug; narcotic|small bribe
+薬屋;くすり屋	くすりや		0	0	pharmacy; drugstore; chemist's (shop); apothecary|pharmacist; druggist; chemist; apothecary
+薬価	やっか;やくか		4	0	National Health Insurance drug price; NHI drug price
+薬学	やくがく		4	0	(study of) pharmacy; pharmaceutics
+薬局	やっきょく		6	0	pharmacy; drugstore; chemist's (shop)|hospital pharmacy; dispensary
+薬効物	やっこうぶつ		0	0	medically effective ingredient
+薬剤	やくざい		4	0	medicine; drug; chemical
+薬剤師	やくざいし		4	0	pharmacist; chemist
+薬師	やくし		1	0	Bhaisajyaguru; Pindola; The Healing Buddha
+薬指;くすり指	くすりゆび		6	0	ring finger; fourth finger
+薬草	やくそう		1	0	medicinal herb
+薬箱	くすりばこ		0	0	medicine box
+薬品	やくひん		7	0	medicine; chemicals
+薬品会社	やくひんがいしゃ		0	0	pharmaceutical company
+薬物	やくぶつ		5	0	medicines; drugs
+薬味	やくみ		1	0	condiment (e.g. grated or chopped topping such as daikon, wasabi, ginger, green onion, red pepper); spice
+薬莢;薬きょう	やっきょう		0	0	(ammunition) cartridge; shell case
+練り上げる;練りあげる;練上げる;煉り上げる;錬り上げる	ねりあげる	1	1	0	to knead well|to polish; to refine
+錬金術	れんきんじゅつ		1	0	alchemy|way of making money; moneymaker; money-spinner
+錬成;練成	れんせい		0	0	training; drilling
+炒り子;熬り子;煎り子;炒子	いりこ		0	0	small dried sardine
+炬火	きょか;こか		0	0	pine torch; torchlight; firebrand|bonfire
+爬虫	はちゅう		0	0	reptile
+爬虫類;は虫類	はちゅうるい		3	0	reptiles
+蔬菜	そさい		0	0	greens; vegetables
+馬刀貝;馬蛤貝;蟶貝;マテ貝	まてがい=馬刀貝,馬蛤貝,蟶貝;マテがい=マテ貝		0	0	razor clam
+麬;麩;麸	ふすま		0	1	wheat bran
+鼬;鼬鼠	いたち;イタチ		0	1	weasel (esp. the Japanese weasel, Mustela itatsi)|mustelid (any other member of the weasel family, incl. badgers, martens, minks, ferrets, otters, polecats, stoats, skunks, etc.)
+鼬ごっこ	いたちごっこ;イタチごっこ;イタチゴッコ		0	1	going round in circles; game of cat and mouse; pointless and repetitive back-and-forth|itachigokko; Japanese children's game
+京洛	きょうらく;けいらく		0	0	capital (esp. Kyoto)
+瞬き	まばたき;またたき;まだたき;めばたき		0	0	blink (of eyes); wink|twinkling (of stars); flicker (of light); blink (of light)
+頬;頰	ほお;ほほ		6	0	cheek (of face)
+本腹	ほんばら;ほんぷく		0	0	legitimate (child)
+本文	ほんぶん;ほんもん		7	0	text (of a book, document, etc.); body (of a letter)|this passage; this sentence
+万;萬	まん;よろず		5	0	10,000; ten thousand|myriad|everything; all
+万華鏡;萬花鏡	まんげきょう;ばんかきょう		1	0	kaleidoscope
+面;頬	つら;ツラ		7	0	face; mug|surface|cheek meat
+切り捨てる;切捨てる;斬り捨てる	きりすてる	1	6	0	to cut down; to slay|to truncate; to round down; to round off|to omit; to discard; to cast away
+切りつける;斬りつける;切り付ける;斬り付ける;切付ける	きりつける	1	0	0	to cut at; to slash at
+切り取り;切取り;斬り取り;斬取り	きりとり;きりどり		1	0	cutting; tearing off; cutting off; clipping|cutting (for a railroad, highway, etc.); cut|robbery with assault; burglary
+切れ味;斬れ味;切味;斬味	きれあじ		4	0	sharpness; cutting ability|quickness (of wit); incisiveness; technical proficiency; skill|peppiness (of a ball)
+醤油;しょう油;醬油;正油	しょうゆ;しょうゆう;しょゆ;しょゆう		6	0	soy sauce; shoyu
+責め苛む;責めさいなむ;攻め苛む	せめさいなむ	5	0	0	to torture; to persecute; to excruciate
+漬け焼き;つけ焼き;付け焼き;漬焼き;漬焼;付焼き;付焼	つけやき		0	0	dish broiled in a mix of soy sauce, mirin, etc.; broiling with soy sauce, mirin, etc.
+計る;測る;量る	はかる	5	6	0	to measure; to weigh; to survey; to time (sound, gauge, estimate)|to conjecture; to infer; to surmise
+馬鹿;莫迦;破家;馬稼	ばか;バカ		6	1	idiot; moron; fool|trivial matter; folly; absurdity|stupid; foolish; dull; absurd|fervent enthusiast; nut; person singularly obsessed with something|Mactra chinensis (species of trough shell)
+伯楽;博労;馬喰	ばくろう;はくらく=伯楽		1	0	cattle or horse trader; good judge of horses or cattle
+頬杖をつく;頬づえをつく;頬杖を突く	ほおづえをつく	5	0	0	to rest one's chin in one's hands
+本卦還り;本卦帰り	ほんけがえり		0	0	reaching age of 60; dotage; second childhood
+本末転倒;本末顛倒	ほんまつてんとう		1	0	failing to properly evaluate the (relative) importance (of); putting the cart before the horse; mistaking the cause for the end; mistaking the insignificant for the essential
+元々;本々;元元;本本	もともと		6	1	originally; by nature; from the start
+薬缶;薬罐;薬鑵;藥罐	やかん		5	1	kettle
+やかん頭;薬缶頭;薬罐頭;薬鑵頭	やかんあたま		0	0	bald head
+第一集;第一輯	だいいっしゅう		0	0	first series
+冬期	とうき		5	0	winter; wintertime; winter term
+本当に	ほんとうに;ほんとに;ホントに;ホントーに;ホントウに		5	0	really; truly
+岬;崎	みさき		6	0	cape (on coast)
+馬鹿らしい	ばからしい;バカらしい	i	5	0	absurd; foolish; stupid; silly
+錬磨;練磨	れんま		0	0	training; practice; practising; cultivation
+馬身	ばしん		1	0	horse's length
+第五	だいご		0	0	the fifth
+第一声	だいいっせい		4	0	first words said (e.g. when meeting someone); first thing out of one's mouth|first speech; inaugural address
+第三;第３	だいさん		0	0	the third
+冬将軍	ふゆしょうぐん		0	0	General Winter; hard winter; Jack Frost
+本分	ほんぶん		1	0	one's duty; one's part
+本土	ほんど		5	0	mainland; the country proper|native country; country where one was born|pure land; Buddha realm
+本懐	ほんかい		0	0	one's long-cherished desire
+本末	ほんまつ		0	0	essence and fringe; beginning and ending; root and branch; means and end
+本舗	ほんぽ		1	0	head office; main shop
+犬槙;犬槇	いぬまき;イヌマキ		0	1	yew plum pine (Podocarpus macrophyllus)
+犬黄楊	いぬつげ;イヌツゲ		0	1	Japanese holly (Ilex crenata)
+馬蝿;馬蠅	うまばえ		0	0	horse botfly (Gasterophilus intestinalis)
+薬玉;くす玉;クス玉	くすだま=薬玉,くす玉;クスだま=クス玉		0	0	ornamental ball-shaped scent bag|decorative paper ball (for festive occasions)
+京劇	きょうげき;けいげき		1	0	classical Chinese opera
+松明;炬	たいまつ;しょうめい=松明;きょ=炬		1	0	torch (made of pine, bamboo, reed, etc.); flambeau; torchlight
+瀬戸引き	せとびき		0	0	enameling; enamelware
+馬子	まご		0	0	packhorse driver
+バカ貝;馬鹿貝;馬珂貝	バカがい=バカ貝;ばかがい=馬鹿貝,馬珂貝;バカガイ		0	1	Mactra chinensis (species of trough shell)
+薬になる	くすりになる	5	0	0	to be beneficial (to); to do (a person) good
+練り;煉り;錬り	ねり		4	0	kneading; gloss; tempering|paste (e.g. bean paste, mustard paste)|parading of portable shrines and floats at festivals
+錬鉄;練鉄	れんてつ		0	0	wrought iron
+責任感	せきにんかん		4	0	sense of responsibility
+責め道具;責道具	せめどうぐ		0	0	instruments of torture
+説法	せっぽう		1	0	lecture; sermon; preaching; moralizing
+馬主	うまぬし;ばしゅ;ばぬし		4	0	owner of a horse (esp. racehorse)|registered owner (of a racehorse)
+馬糞	ばふん;まぐそ		0	0	horse dung
+薬湯	やくとう;くすりゆ;やくゆ		0	0	medicated bath|(medical) decoction; infusion|medicinal hot spring
+犬侍	いぬざむらい		0	0	cowardly or depraved samurai
+京都	きょうと		5	0	Kyoto (city, prefecture)
+催涙	さいるい		4	0	lacrimator; dacryagogue; tear-inducing agent
+測距儀	そっきょぎ		0	0	range finder
+測深	そくしん		0	0	(depth) sounding
+薬効	やっこう		1	0	medical efficacy; effect of a medicine
+薬舗	やくほ		0	0	drugstore; pharmacy; chemist
+薬籠	やくろう		0	0	medicine chest (container)
+斬首	ざんしゅ		0	0	decapitation|decapitated head
+頬被り;頬かぶり;頬かむり;頰冠り	ほおかぶり=頬被り,頬かぶり,頰冠り;ほおかむり=頬被り,頬かむり		0	0	covering one's head with a handkerchief, scarf, etc.; tying a cloth around one's head|feigning ignorance; shutting one's eyes (to)
+馬上	ばじょう		1	0	horseback; riding
+馬方	うまかた		0	0	packhorse driver
+馬返し	うまがえし		0	0	point along a (mountain) pass beyond which a horse cannot travel
+馬回り	うままわり		0	0	a daimyo's (mounted) guards or retainers
+馬の足	うまのあし		0	0	minor or untalented actor (relegated to roles such as the legs of a stage horse)
+馬券	ばけん		4	0	(horse racing) betting ticket
+馬肥やし;馬肥;苜蓿	うまごやし;もくしゅく=苜蓿;まごやし=苜蓿;おおい=苜蓿;ウマゴヤシ		0	0	toothed medick (Medicago polymorpha); hairy medick; bur clover|white clover (Trifolium repens)
+馬乗り	うまのり		0	0	horseback riding|sitting astride; straddling
+馬首	ばしゅ		0	0	neck of a horse
+馬革	ばかく		0	0	horsehide
+馬追い	うまおい		0	0	loading a horse with passengers or baggage|driving a horse into a pen|Hexacentrus japonicus (species of katydid); Hexacentrus unicolor (species of katydid)
+馬食	ばしょく		0	0	heavy eating
+馬耕	ばこう		0	0	tilling with horses
+馬の骨;馬のほね	うまのほね		0	0	person of doubtful origin
+バカ丁寧;馬鹿丁寧;ばか丁寧	バカていねい=バカ丁寧;ばかていねい=馬鹿丁寧,ばか丁寧		0	0	overly polite; excessively polite; polite to a fault
+馬鹿当り	ばかあたり		0	0	great hit
+馬鹿臭い	ばかくさい	i	0	0	absurd
+馬鹿面	ばかづら		0	0	foolish face; stupid look on one's face
+馬鹿笑い;バカ笑い;ばか笑い	ばかわらい=馬鹿笑い,ばか笑い;バカわらい=バカ笑い		0	0	horse laugh; guffaw; wild laughter
+バカ騒ぎ;馬鹿騒ぎ;ばか騒ぎ	バカさわぎ=バカ騒ぎ;ばかさわぎ=馬鹿騒ぎ,ばか騒ぎ		0	0	horseplay; fooling around
+馬場	ばば		5	0	horse-riding ground
+馬そり;馬橇	ばそり		0	0	horse-drawn sleigh
+馬蹄	ばてい		0	0	horse's hooves
+馬蹄形	ばていけい		0	0	horseshoe-shaped
+馬頭観音	ばとうかんのん		0	0	Hayagriva (manifestation of Avalokitesvara with an ornament in the shape of a horse's head)
+馬齢	ばれい		0	0	(one's own) age
+馬糧;馬料	ばりょう		0	0	horse feed
+冬支度;冬仕度	ふゆじたく		0	0	preparations for winter
+冬日	ふゆび		0	0	the winter sun
+冬木立	ふゆこだち		0	0	barren trees in winter
+冬毛	ふゆげ		0	0	winter fur; winter plumage
+冬瓜	とうがん;とうが		0	0	wax gourd (Benincasa hispida); ash gourd; white gourd; winter melon
+冬至線	とうじせん		0	0	the Tropic of Capricorn
+冬服	ふゆふく		0	0	winter clothing
+冬枯れ	ふゆがれ		0	0	wintry desolation; poor business conditions
+冬着	ふゆぎ		0	0	winter clothing
+冬場	ふゆば		4	0	the winter season
+冬越し	ふゆごし		0	0	wintering; passing the winter
+催眠療法	さいみんりょうほう		0	0	hypnotherapy
+切り込み;斬り込み;切込み	きりこみ		1	0	cut; notch|raid; attack
+切り捨て;切捨て;斬り捨て;斬捨て	きりすて		4	0	cutting a person down (without a second thought); sacrificing; throwing to the wolves; treating as sword fodder|omission; rounding down (e.g. fractions); truncation
+第一人称	だいいちにんしょう		0	0	first person
+第一次世界大戦;第１次世界大戦	だいいちじせかいたいせん		1	0	World War I; First World War
+第一次産業	だいいちじさんぎょう		1	0	primary industry
+第一流	だいいちりゅう		0	0	first-class
+第一義	だいいちぎ		4	0	primary significance; primary importance; first principle|absolute truth; ultimate truth
+第一線	だいいっせん		5	0	the front (of a battlefield); forefront
+第二人称	だいににんしょう		0	0	second person
+第二次世界大戦;第２次世界大戦	だいにじせかいたいせん		5	0	Second World War; World War II; WWII; WW2
+第二次性徴;第２次性徴	だいにじせいちょう		0	0	secondary sex characteristic
+第二次産業	だいにじさんぎょう		0	0	secondary industry
+第二組合	だいにくみあい		0	0	rival labor union; rival labour union
+第二義	だいにぎ		0	0	secondary meaning; of secondary import
+第三人称	だいさんにんしょう		0	0	third person
+第三世界	だいさんせかい		0	0	Third World
+第三次産業	だいさんじさんぎょう		1	0	tertiary industry
+第三国	だいさんごく		4	0	a third country
+第三帝国	だいさんていこく		0	0	the Third Reich; Nazi Germany
+第三紀	だいさんき		1	0	the Tertiary period
+第三階級	だいさんかいきゅう		0	0	the third estate; the bourgeoisie
+第三勢力	だいさんせいりょく		1	0	a third force
+第五列	だいごれつ		0	0	fifth column
+第四階級	だいよんかいきゅう		0	0	the fourth estate; the proletariat
+咬傷	こうしょう		0	0	biting wound; bite
+噛み傷;かみ傷;咬み傷;噛傷	かみきず		0	0	bite (wound)
+責め苦;責苦	せめく		0	0	torture; pains (of hell)
+攻め馬;攻馬;責め馬;責馬	せめうま		0	0	breaking in a horse
+漬け菜	つけな		0	0	pickled greens
+掬い投げ	すくいなげ		0	0	variety of beltless arm throw
+すくい網;掬い網	すくいあみ		0	0	scoop net; dip net; insect net
+薬方	やくほう		0	0	prescription
+薬包紙	やくほうし		0	0	paper for wrapping powdered medicine
+薬代	くすりだい		1	0	charge for medicine
+薬用	やくよう		1	0	medicinal use
+薬用石鹸	やくようせっけん		0	0	medicinal soap
+薬用酒	やくようしゅ		0	0	alcoholic beverage for medicinal purposes
+薬用植物	やくようしょくぶつ		0	0	medicinal plant; medicinal herb
+薬礼	やくれい		0	0	medical fee
+薬学者	やくがくしゃ		0	0	pharmacologist
+薬局方;薬局法	やっきょくほう		0	0	pharmacopeia
+薬事法	やくじほう		0	0	(Japanese) Pharmaceutical Affairs Law
+薬物療法	やくぶつりょうほう		0	0	pharmacotherapy
+薬研	やげん		0	0	druggist's mortar
+薬毒	やくどく		0	0	poison in medicine
+薬食い;薬食	くすりぐい		0	0	winter-time practice of eating meat of animals such as boar and deer to ward off cold
+薬害	やくがい		4	0	harmful side effects of a medicine or drug
+薬酒	やくしゅ		0	0	alcoholic beverage for medicinal purposes
+薬殺	やくさつ		0	0	killing by poison; poisoning
+薬師如来	やくしにょらい		1	0	Bhaisajyaguru (buddha able to cure all ills)
+薬瓶	くすりびん		0	0	medicine bottle; vial
+薬液	やくえき		0	0	liquid medicine
+薬理	やくり		1	0	effect of a drug
+薬理学	やくりがく		1	0	pharmacology
+薬園	やくえん		0	0	medicinal-herb garden
+薬禍	やっか		0	0	harmful side effects of a medicine or drug
+薬種	やくしゅ		0	0	drugs; ingredients (for Chinese medicine)
+薬餌	やくじ		0	0	medicine; drugs
+薬餌療法	やくじりょうほう		0	0	treatment by medicine and diet
+薬籠中の物	やくろうちゅうのもの		0	0	complete mastery of or over; at one's beck and call
+説伏;説服	せっぷく		0	0	persuasion
+説明文	せつめいぶん		1	0	explanatory note
+説教師	せっきょうし		0	0	preacher
+説経	せっきょう		1	0	lecture on the sutras
+説経節	せっきょうぶし		0	0	sutra-based ballads accompanied by the samisen
+瀬戸焼き;瀬戸焼	せとやき		0	0	ceramic ware from Seto (Aichi Prefecture)
+瀬踏み	せぶみ		1	0	sounding out; measuring the depths (of a river)
+斬殺	ざんさつ		0	0	putting to the sword
+斬新奇抜;嶄新奇抜	ざんしんきばつ		0	0	novel; unconventional; cutting-edge
+斬罪	ざんざい		0	0	(execution by) decapitation
+躬行	きゅうこう		0	0	executing by oneself
+本丸	ほんまる		1	0	inner citadel|core; center; centre; focus
+本山	ほんざん		4	0	head temple|this temple
+本元	ほんもと		1	0	origin; main branch of family
+本予算	ほんよさん		4	0	main budget
+本文批評	ほんもんひひょう		0	0	textual criticism
+本手	ほんて		0	0	ace up one's sleeve; trump card|basic melody (esp. on koto and shamisen)|proper move (in go, shogi, etc.); appropriate move|expert; professional; specialist; master
+本代	ほんだい		0	0	money for books
+本庁	ほんちょう		1	0	central government office; this office
+本立て	ほんたて		1	0	bookends
+本件	ほんけん		5	0	this matter; this case
+本色	ほんしょく		0	0	one's real character
+本宅	ほんたく		0	0	one's principal residence; main home
+本因坊	ほんいんぼう		5	0	Hon'inbō; Honinbo; grand master of the game of go
+本式	ほんしき		0	0	formal; orthodox; in earnest
+本位記号	ほんいきごう		0	0	natural (sign)
+本位貨幣	ほんいかへい		0	0	standard money; standard coin; legal tender
+本決まり;本決り;本極まり	ほんぎまり		1	0	definite decision; final decision
+本姓	ほんせい		0	0	real or original name
+本官	ほんかん		0	0	official post; regular post; permanent office|principal post (as opposed to secondary post)|I (of someone in government or the civil service)
+本邸	ほんてい		0	0	principal residence
+本島人	ほんとうじん		0	0	inhabitants of main island
+本格小説	ほんかくしょうせつ		0	0	serious novel; genuinely attempted novel
+本格派	ほんかくは		0	0	classical school or style (e.g. of music, baseball pitching, etc.); orthodox school; authentic style|purist; follower of the orthodox school
+本組み	ほんぐみ		0	0	(page) makeup
+本復	ほんぷく		0	0	complete recovery from illness
+本給	ほんきゅう		1	0	basic or regular salary
+本態性高血圧	ほんたいせいこうけつあつ		0	0	essential hypertension
+本質的	ほんしつてき		3	0	essential; substantial; substantive; intrinsic
+本選	ほんせん		0	0	final selection
+本震	ほんしん		0	0	main shock (of an earthquake)
+頬杖;頰杖;面杖	ほおづえ=頬杖,頰杖;ほほづえ=頬杖,頰杖;つらづえ		0	0	resting one's chin in one's hands|brace (in construction); angle brace
+頬桁	ほおげた		0	0	cheekbone
+頬ずり;頬擦り;頬摺り	ほおずり		0	0	rubbing cheeks together (as a display of affection); pressing cheeks together
+測地学	そくちがく		0	0	geodesy
+測地線	そくちせん		0	0	geodesic line
+測地衛星	そくちえいせい		0	0	geodetic satellite
+測定法	そくていほう		0	0	method of measurement
+測深機	そくしんき		0	0	depth finder
+測量船	そくりょうせん		0	0	survey ship
+測程器	そくていき		0	0	(ship's) log
+測鉛	そくえん		0	0	sounding lead; plummet
+妬心	としん		0	0	jealousy
+犬死に;犬死	いぬじに		0	0	dying in vain; wasteful sacrifice of life
+犬食い	いぬくい;いぬぐい		0	0	eating like a dog; sloppy eating
+犬畜生	いぬちくしょう		0	0	mangy cur; low animal; beast
+犬釘	いぬくぎ		0	0	spike; dog nail
+犬馬	けんば		0	0	dogs and horses; one's humble self
+犬儒	けんじゅ		0	0	cynic
+犬ぞり;犬ゾリ;犬橇	いぬぞり=犬ぞり,犬橇;いぬゾリ=犬ゾリ		0	0	dog sled; dog sleigh
+犬鷲;狗鷲	いぬわし;イヌワシ		0	1	golden eagle (Aquila chrysaetos)
+切り合う;斬り合う	きりあう	5	0	0	to fight with swords; to cross swords
+切り返す;切返す;斬り返す	きりかえす	5	1	0	to slash back|to strike back; to counterattack; to retort|to cut the wheel|to perform a twisting backward knee trip
+責め付ける;責めつける	せめつける	1	0	0	to heap blame upon
+薬石効無く;薬石効なく	やくせきこうなく		0	0	no medical treatment having proved effective
+説き及ぶ;説及ぶ	ときおよぶ	5	0	0	to mention; to refer to; to touch upon
+説き分ける	ときわける	1	0	0	to explain carefully or by making distinctions
+説きつける;説き付ける;説付ける	ときつける	1	0	0	to persuade
+説き起こす;説き起す;説起こす;説起す	ときおこす	5	0	0	to begin an explanation (argument, story, etc.)
+説き勧める;説勧める	ときすすめる	1	0	0	to persuade
+頬張る;頬ばる	ほおばる;ほうばる	5	0	0	to stuff one's cheeks; to fill one's mouth (with food)
+催事場	さいじじょう		0	0	event hall
+ウマが合う;馬が合う	ウマがあう=ウマが合う;うまがあう=馬が合う	5	0	0	to get on well (with a person); to be a good match with one's horse (e.g. of a rider)
+馬に乗る	うまにのる	5	0	0	to get on a horse; to mount a horse
+喬志	きょうし		0	0	pride; self-conceit
+京都の産	きょうとのさん		0	0	native of Kyoto
+京都府警	きょうとふけい		0	0	Kyoto Prefectural Police
+斬りかかる;切りかかる;斬り掛かる;切り掛かる;斬り掛る;切り掛る;斬掛かる;切掛かる;斬掛る;切掛る	きりかかる	5	0	0	to assault with a sword; to stab at; to slash at
+薬の力	くすりのちから		0	0	effectiveness of a drug; efficacy of a drug
+薬をつける;薬を付ける	くすりをつける	1	0	0	to apply medicine
+京浜	けいひん		0	0	Tokyo and Yokohama
+犬猿	けんえん		0	0	cats and dogs (as an example of a bad relationship); dogs and monkeys
+犬馬の労	けんばのろう		0	0	rendering what little service one can
+責任を避ける	せきにんをさける	1	0	0	to shirk a responsibility
+責任を取る;責任をとる	せきにんをとる	5	0	0	to take responsibility
+責任を担う	せきにんをになう	5	0	0	to shoulder responsibility
+責任を逃れる	せきにんをのがれる	1	0	0	to shirk one's responsibility
+責を果たす	せきをはたす	5	0	0	to fulfill one's responsibility
+説を立てる	せつをたてる	1	0	0	to put forward a theory
+瀬を下る	せをくだる	5	0	0	to descend the rapids
+測鎖	そくさ		0	0	measuring chain
+第一級殺人;第１級殺人	だいいっきゅうさつじん		0	0	first-degree murder (in US, etc. law)
+第３種郵便物;第三種郵便物	だいさんしゅゆうびんぶつ		0	0	third-class mail matter; (item sent by) third-class mail
+馬鹿なことをする;馬鹿な事をする;馬鹿な事を為る	ばかなことをする	s	0	0	to do a silly thing
+謬伝	びゅうでん		0	0	false report (rumor, rumour)
+冬めく	ふゆめく	5	0	0	to become wintry
+頬を染める	ほおをそめる	1	0	0	to blush
+本腰を入れる	ほんごしをいれる	1	0	0	to set about in earnest; to put one's back into something
+本初	ほんしょ		0	0	beginning; origin; start
+本省詰め	ほんしょうづめ		0	0	service at the head office; work at the home office
+本年度	ほんねんど		0	0	current year (fiscal, academic, etc.)
+本の間	ほんのあいだ		0	0	between the pages of a book|between two books
+ほんの少し;本の少し	ほんのすこし		3	0	just a little
+本の虫	ほんのむし		0	0	bookworm; bibliophile; bibliophage
+本欄	ほんらん		5	0	this column
+本を編む	ほんをあむ	5	0	0	to compile a book
+本を出す	ほんをだす	5	0	0	to publish a book; to put out a book
+本を広げる	ほんをひろげる	1	0	0	to open a book
+瞬く間に;またたく間に	またたくまに		0	0	in the twinkling of an eye; in a flash
+本を正す;元を正す;本を糺す;元を糺す;本をただす;元をただす	もとをただす	5	0	0	to go to the bottom of an affair; to inquire into the origin
+薬罐を掛ける;薬罐をかける	やかんをかける	1	0	0	to put a kettle on (the stove)
+薬包	やくほう		0	0	chartula; cartridge
+薬を打つ	やくをうつ	5	0	0	to inject a unit of dope
+錬鋼	れんこう		0	0	wrought steel
+煉丹術;錬丹術;練丹術	れんたんじゅつ		0	0	alchemy; art of making elixirs
+馬刺し;馬刺	ばさし		0	0	horse-meat sashimi
+搬送周波数	はんそうしゅうはすう		0	0	carrier frequency
+瞬時獲得モデル	しゅんじかくとくモデル		0	0	instantaneous acquisition model
+説明的妥当性	せつめいてきだとうせい		0	0	explanatory adequacy
+馬脚を現す;馬脚をあらわす;馬脚を露わす;馬脚を露す	ばきゃくをあらわす	5	0	0	to reveal one's true nature; to show one's true colours; to give oneself away; to be exposed (of a lie, etc.)
+瞬間接着剤	しゅんかんせっちゃくざい		0	0	(tube of) instant glue
+測定器	そくていき		1	0	measuring instrument
+測定装置	そくていそうち		0	0	measuring device
+測定値	そくていち		0	0	measured value
+測量器	そくりょうき		0	0	surveying instrument
+測量士	そくりょうし		0	0	registered surveyor
+冬期休暇	とうききゅうか		0	0	winter vacation (holidays)
+冬鳥	ふゆどり		1	0	winter bird (resident)
+搬入日	はんにゅうび		0	0	days (period) (designated) for the seeding in of exhibits
+薬学部	やくがくぶ		0	0	pharmaceutical department; college of pharmacy
+薬物中毒	やくぶつちゅうどく		0	0	medicinal poisoning; chemical poisoning; drug poisoning|drug addiction
+薬理作用	やくりさよう		0	0	medicinal action
+錬金術師	れんきんじゅつし		3	0	alchemist
+馬鍬	まぐわ;まんが;うまぐわ		0	0	harrow; rake
+馬陸	やすで;ヤスデ		0	1	millipede
+頬白;画眉鳥;黄道眉	ほおじろ;ほほじろ=頬白;ホオジロ;ホホジロ		0	1	meadow bunting (species of passerine, Emberiza cioides)
+薬科大学	やっかだいがく		0	0	pharmaceutical college; college of pharmacy
+薬疹	やくしん		0	0	drug rash (eruption)
+轡;銜;鑣;馬銜;轡銜	くつわ=轡,銜,鑣,馬銜;くつばみ		0	0	bit (mouthpiece)
+紬;紡ぎ	つむぎ		1	0	pongee; soft thin cloth woven from raw silk
+第一次	だいいちじ		0	0	the first ...; primary
+第三次	だいさんじ		0	0	the third ...; tertiary
+第二部	だいにぶ		0	0	second division; secondary division
+馬車馬	ばしゃうま		0	0	cart-horse; work-horse|doing something wholeheartedly; doing with one's undivided attention
+京都議定書	きょうとぎていしょ		0	0	Kyoto Protocol
+第三者割当増資	だいさんしゃわりあてぞうし		0	0	third-party allocation of shares
+第三政党	だいさんせいとう		0	0	third party
+冬季オリンピック	とうきオリンピック		0	0	Winter Olympics
+馬番連勝	ばばんれんしょう		0	0	post (horse racing)
+本社移転	ほんしゃいてん		0	0	headquarter shift
+本真;本間	ほんま;ホンマ		0	1	truth; reality
+本土ミサイル防衛	ほんどミサイルぼうえい		0	0	national missile defense (US) (defence); NMD
+薬草療法	やくそうりょうほう		0	0	herbal therapy
+薬物検査	やくぶつけんさ		0	0	drug test
+薬物使用	やくぶつしよう		0	0	drug use
+薬物治療	やくぶつちりょう		0	0	drug therapy
+薬物統制	やくぶつとうせい		0	0	drug control
+薬物不法所持	やくぶつふほうしょじ		0	0	drug possession
+薬物乱用	やくぶつらんよう		0	0	drug abuse
+薬名	やくめい		0	0	name of a drug or medicine
+本葉	ほんば;ほんよう		0	0	true leaf; foliage leaf
+本葉	もとは		0	0	trunk leaves; leaves near the base of a stem
+馬鹿げる	ばかげる;バカげる	1	0	0	to look foolish
+冬作物	ふゆさくもつ		0	0	winter crops
+冬作	ふゆさく		0	0	winter crops
+馬の背	うまのせ		0	0	horseback
+本状	ほんじょう		0	0	this document; this letter; this writing
+馬鹿な真似	ばかなまね		0	0	tomfoolery; monkey business
+斬馬刀	ざんばとう		0	0	zanbatō; long-handled Chinese anti-cavalry sword
+爬行性	はこうせい		0	0	sluggishness
+ウグイス嬢;うぐいす嬢;鶯嬢;鴬嬢	うぐいすじょう=うぐいす嬢,鶯嬢,鴬嬢;ウグイスじょう=ウグイス嬢		0	0	female announcer; woman who makes public announcements (e.g. from an election campaign truck)
+バカの壁;馬鹿の壁	バカのかべ=バカの壁;ばかのかべ=馬鹿の壁		0	0	stupidity barrier; stupidity as an obstacle to coming to a mutual understanding
+斬鉄剣	ざんてつけん		0	0	sword that cuts iron
+本編;本篇	ほんぺん		0	0	original story; original version|this volume
+本割り	ほんわり		0	0	regular matches in an official tournament
+本会	ほんかい		0	0	formal meeting (committee, etc.); session|this (the aforementioned, our) association (society, organisation)
+馬鹿慇懃	ばかいんぎん		0	0	overdone politeness; polite to a fault; feigned politeness
+薬九層倍	くすりくそうばい		0	0	there is a huge markup in medicines, making it a profitable field; medicines sell for ten times the cost of their ingredients; medicine ten times
+薬石無効	やくせきむこう		0	0	neither medicines nor medical care having little effect on a patient
+馬勒	ばろく		0	0	bridle
+本艦	ほんかん		0	0	this (battle)ship; aforementioned ship
+頬染める	ほほそめる	1	0	0	to blush
+ＬＳＩ	エルエスアイ		0	0	large scale integrated circuit; LSI
+ＬＬ	エルエル		0	0	extra-large (clothing size); XL|language laboratory; LL
+ＬＰ	エルピー		0	0	long-play (record); long-playing; LP|linear programming|line printer|laser printer|Liberal Party
+責任回避	せきにんかいひ		0	0	avoidance of responsibility; shirking (one's) responsibility
+責任問題	せきにんもんだい		0	0	a question (an issue) of where responsibility (liability) lies; a question of who is responsible (to blame)
+説教泥棒	せっきょうどろぼう		0	0	preaching burglar; burglar who preaches at the victim about the methods of preventing similar crimes
+説教坊主	せっきょうぼうず		0	0	tub-thumping preacher; preacher (priest) who is good at delivering a sermon; pulpiteer (usually with contemptuous implication)
+説得上手	せっとくじょうず		0	0	persuasiveness; skilled in the art of persuasion
+説話文学	せつわぶんがく		0	0	legendary literature; narrative literature
+第一義的	だいいちぎてき		0	0	fundamental; primary; most important
+馬鹿律儀	ばかりちぎ		0	0	honest and straightforward to a fault
+本懐成就	ほんかいじょうじゅ		0	0	realization of a great ambition; attainment of one's most cherished desire; one's earnest prayer being answered
+本人次第	ほんにんしだい		0	0	being up to the person himself
+本領安堵	ほんりょうあんど		0	0	recognition and guarantee, by the shogunate, of ownership of the inherited estate of a samurai who pledged allegiance to it (in the Kamakura and early Muromachi periods)
+鎬	しのぎ		0	1	ridge on the side of a sword blade|ridged pattern
+しのぎを削る;鎬を削る	しのぎをけずる	5	0	0	to compete ruthlessly; to sharpen swords
+鎬鑿	しのぎのみ		0	0	chisel for making dovetail joints
+本選挙	ほんせんきょ		0	0	original selection
+本部長	ほんぶちょう		0	0	general manager; director-general
+慙愧;慚愧;斬鬼	ざんき;ざんぎ		0	0	(feeling of) shame
+本歌	ほんか;もとうた		0	0	original verse poem
+京菜	きょうな;キョウナ		0	0	mizuna (Brassica rapa var. nipposinica); potherb mustard
+薬箋	やくせん		0	0	prescription
+説明責任	せつめいせきにん		0	0	accountability; being held accountable
+頬の削げた;頬の殺げた	ほおのそげた		0	0	hollow-cheeked
+犬椈	いぬぶな;イヌブナ		0	1	Japanese beech (Fagus japonica)
+責付く;責っ付く	せっつく	5	0	1	to pester someone (e.g. to buy something)
+催涙スプレー	さいるいスプレー		0	0	tear gas defense spray (e.g. mace, pepper)
+馬子にも衣装;馬子にも衣裳	まごにもいしょう		0	0	anybody can look good with the right clothes; clothes make the man; fine feathers make fine birds; clothes on a packhorse driver
+元も子もない;本も子もない	もともこもない		0	0	losing everything; coming to nothing; having lost the interest and the principal
+本学	ほんがく		0	0	this university; this educational establishment
+京阪奈	けいはんな		0	1	Kyoto-Osaka-Nara
+責任逃れ;責任のがれ	せきにんのがれ		0	0	avoiding or dodging responsibility
+漬け	づけ		0	0	pickled (something)|pickled in (something); preserved in; dipped in|overreliance on (e.g. medication); excessive use of; addiction to; immersion in
+いたちの道;鼬の道	いたちのみち		0	0	not to write to or visit someone; road of the weasel (it is believed that if someone blocks the path a weasel, he will never take that path again)
+噛ます;咬ます;嚼ます	かます	5	0	1	to force someone to clamp with their teeth; to force into someone's mouth (e.g. a gag)|to wedge into a space|to inflict (a blow); to deal (a hit)|to pull (a joke); to say or do (something stupid); to try (a bluff)
+説明がつく;説明が付く	せつめいがつく	5	0	0	to explain adequately; to be accountable
+瞬間湯沸し器	しゅんかんゆわかしき		0	0	instant water heater; on-demand water heater
+京都五山	きょうとござん		0	0	Kyoto Gozan; the five most important Rinzai temples of Kyoto, as well as Nanzen-ji
+第一次上海事変	だいいちじシャンハイじへん		0	0	Shanghai Incident; January 28 Incident (1932)
+第二次上海事変	だいにじシャンハイじへん		0	0	Battle of Shanghai (1937)
+馬鹿チョンカメラ	ばかチョンカメラ;バカチョンカメラ		0	1	automatic camera
+馬鹿でもチョンでも	ばかでもチョンでも		0	0	easy; simple; even if you're an idiot or a simpleton
+犬殺し	いぬころし		0	0	dogcatcher; person who used to catch dogs and execute them for rabies prevention
+京ことば;京言葉;京詞	きょうことば		0	0	Kyoto dialect; Kyoto accent
+馬連;馬楝	ばれん		0	0	disk-shaped pad for pressing paper when making a print from a wood block; rubbing pad; baren
+犬酸漿	いぬほおずき		0	0	black nightshade (plant) (Solanum nigrum)
+薬業界	やくぎょうかい		0	0	pharmaceutical industry; medicine industry
+第三のビール;第３のビール	だいさんのビール		0	0	cheap, malt-free beer-like alcoholic beverage
+馬鹿っぽい	ばかっぽい;バカっぽい	i	0	1	stupid; silly
+責任を持って	せきにんをもって		0	0	responsibly; properly; correctly
+本月	ほんげつ		0	0	this month
+責任を持つ;責任をもつ	せきにんをもつ	5	3	0	to be responsible for; to bear the responsibility of
+責任を果たす	せきにんをはたす	5	0	0	to fulfill one's responsibilities
+うぐいす張り;鶯張り;鴬張り	うぐいすばり		0	0	nightingale (flooring); method of laying floors to deliberately make a noise (like a nightingale's call) when walked across (security feature)
+馬面剥;馬面剝	うまづらはぎ;ウマヅラハギ		0	1	black scraper fish (Novodon modestus)
+本人負担	ほんにんふたん		0	0	paying for the purchase (expense) out of one's own pocket; being responsible for the payment of one's share of the purchase price, expense, etc.
+馬鹿穴	ばかあな		0	0	clearance hole (hole for a bolt, screw, etc., which is large enough to allow the thread, etc. to pass through)
+本鈴	ほんれい		0	0	bell signalling that work, class, etc. has formally begun
+本来なら	ほんらいなら		0	0	by all rights; properly speaking; legally speaking
+萬刀;卍刀	まんとう		0	0	ninja weapon disguised as a pair of garden shears
+薬害ヤコブ病訴訟	やくがいヤコブびょうそしょう		0	0	Japanese lawsuit involving cases where hospitalized patients contracted Creutzfeld-Jakob disease from infected transplants
+犬猫	いぬねこ		0	0	dogs and cats; pets|something trivial; worthless thing
+瀬取り	せどり		0	0	ship-to-ship cargo transfer; off-shore delivery (into smaller boats)
+綬	じゅ		0	0	ribbon; cordon
+冬芽	とうが		0	0	winter buds; winter sprouts
+瀬戸際政策	せとぎわせいさく		0	0	brinkmanship
+瀬戸際外交	せとぎわがいこう		0	0	brinkmanship diplomacy
+噛ませる;嚼ませる;咬ませる	かませる	1	0	1	to force someone to clamp with their teeth; to force into someone's mouth (e.g. a gag)|to wedge into a space|to inflict (a blow); to deal (a hit)|to pull (a joke); to say or do (something stupid); to try (a bluff)
+鼬の最後っ屁	いたちのさいごっぺ		0	0	final emergency measure; final defence when one is cornered (defense)
+犬と猿	いぬとさる		0	0	cats and dogs (as an example of a bad relationship); dogs and monkeys
+本膳料理	ほんぜんりょうり		0	0	extremely high-grade Japanese meal served all at once (on a table with legs)
+馬鹿よけ	ばかよけ;バカよけ		0	0	foolproof
+本体価格	ほんたいかかく		0	0	base price; pre-tax price
+ＬＨＲ	ロングホームルーム;ロング・ホームルーム		0	0	long homeroom; occasional or periodic extra long registration class or assembly in a school (e.g. for activities not related to class work)
+馬鹿チョン	ばかチョン;バカチョン		0	1	foolproof; idiot-proof|point-and-shoot (camera)
+本有	ほんぬ;ほんう		0	0	state (or period) of life
+本動詞	ほんどうし		0	0	main verb
+本木にまさる末木なし;本木に勝る末木なし	もときにまさるうらきなし		0	0	of soup and love, the first is the best; one's first spouse tends to be better than any subsequent spouse
+馬鹿松茸	ばかまつたけ;バカマツタケ		0	1	Tricholoma bakamatsutake (mushroom); false matsutake
+ＬＣＤ	エルシーディー		0	0	liquid crystal display; LCD
+本波布;本飯匙倩	ほんはぶ		0	1	Okinawan habu (Trimeresurus flavoviridis)
+本わさび;本山葵	ほんわさび		0	0	wasabi (Wasabia japonica)
+本当のところ;本当の所;ホントの所	ほんとうのところ=本当のところ,本当の所;ホントのところ=ホントの所		0	0	in truth; in actuality; at heart|the truth; the real story
+頬白鮫	ほおじろざめ;ほほじろざめ;ホオジロザメ;ホホジロザメ		0	1	great white shark; white pointer (Carcharodon carcharias)
+鼬鮫	いたちざめ;イタチザメ		0	1	tiger shark (Galeocerdo cuvier)
+本マグロ;本まぐろ;本鮪	ほんマグロ=本マグロ;ほんまぐろ=本まぐろ,本鮪;ホンマグロ		0	1	Pacific bluefin tuna (edible fish, Thunnus orientalis)
+説話集	せつわしゅう		0	0	collection of stories (esp. myths, legends, etc.)
+冬頭	ふゆがしら		0	0	kanji "winter" radical at top (radical 34)
+薬物動態	やくぶつどうたい		0	0	pharmacokinetics
+本宮	ほんぐう;もとみや		0	0	main shrine
+本初子午線	ほんしょしごせん		0	0	prime meridian
+馬偏	うまへん		0	0	kanji "horse" radical at left
+瞬ぐ	まじろぐ	5	0	0	to wink; to blink; to twinkle; to flicker
+冬木	ふゆき;ふゆぎ		0	0	tree as seen in winter (esp. a barren deciduous tree)|evergreen tree
+本来の面目	ほんらいのめんぼく		0	0	one's true nature; one's original face
+犬も歩けば棒に当たる;犬も歩けば棒に当る;犬もあるけば棒に当たる	いぬもあるけばぼうにあたる		0	0	bad things happen to those who attempt things; if a dog walks they will hit a stick|good luck may come unexpectedly
+般若波羅蜜多	はんにゃはらみった		0	0	prajna-paramita (perfection of wisdom)
+京女鷸	きょうじょしぎ;キョウジョシギ		0	1	ruddy turnstone (species of sandpiper, Arenaria interpres)
+責任を問われる	せきにんをとわれる	1	0	0	to be answerable (for); to take the blame
+本鯖	ほんさば		0	0	chub mackerel (Scomber japonicus)
+犬枇杷;天仙果	いぬびわ;イヌビワ		0	1	Ficus erecta (species of ficus)
+馬鈴薯澱粉	ばれいしょでんぷん		0	0	potato starch
+ＬＡＮ	ラン		0	0	local area network; LAN
+冬葱;冬ねぎ;冬ネギ	ふゆき=冬葱;ふゆねぎ=冬ねぎ;ふゆネギ=冬ネギ		0	0	Welsh onion (Allium fistulosum); Japanese bunching onion
+頬白鴨	ほおじろがも;ホオジロガモ		0	1	common goldeneye (species of duck, Bucephala clangula)
+馬鼻疽	ばびそ		0	0	glanders (contagious disease of horses)
+馬糞鷹	まぐそだか;まぐそたか		0	0	common buzzard (Buteo buteo)
+鼬魚	いたちうお;イタチウオ		0	1	goatsbeard brotula (species of ophidiiform fish, Brotula multibarbata)
+京の着倒れ	きょうのきだおれ		0	0	financially ruining oneself by buying too many clothes (as a fabled tendency of the people of Kyoto)
+馬鹿たれ;馬鹿垂れ	ばかたれ;バカタレ		0	1	idiot; moron
+瞬間移動	しゅんかんいどう		0	0	teleportation
+第一審裁判所	だいいっしんさいばんしょ		0	0	court of first instance
+第四紀	だいよんき;だいしき		0	0	Quaternary period
+頬筋	きょうきん		0	0	buccinator muscle
+咬筋	こうきん		0	0	masseter muscle
+薬が効く	やくがきく	5	0	0	to have medicine be effective
+本願寺派	ほんがんじは		0	0	Honganji sect (of Shin Buddhism)
+本革;本皮	ほんがわ;ほんかわ		0	0	real leather
+冬来たりなば春遠からじ	ふゆきたりなばはるとおからじ		0	0	when winter comes spring isn't far behind
+本作	ほんさく		0	0	this piece; this work
+キン族;京族	キンぞく		0	0	Kinh (people); Vietnamese (people)
+芬々;芬芬	ふんぷん		0	0	(of a smell, esp. a good smell) strong
+冬至点	とうじてん		0	0	winter solstitial point
+薬	やく		0	0	dope; narcotic; drug
+本気を出す	ほんきをだす	5	0	0	to make a serious effort
+万子;萬子	ワンズ;マンズ;ワンツ		0	1	character tiles
+馬鹿に	ばかに;バカに		0	0	ridiculously; unusually; exceptionally
+本有的	ほんゆうてき		0	0	innate
+本有	ほんゆう		0	0	innateness; innate feature (or character, etc.)
+犬嫌い	いぬぎらい		0	0	dog hater; dog hating
+本目	ほんめ		0	0	type of flat knot used in nets
+冬瓜子	とうがし		0	0	wax gourd seed; winter melon seed
+京胡	きょうこ		0	0	jinghu (2-stringed Chinese instrument played with a bow)
+馬大頭;鬼蜻蜓	おにやんま;オニヤンマ		0	1	Siebold's dragonfly (Anotogaster sieboldii); jumbo dragonfly
+第一巻	だいいっかん		0	0	volume 1; first volume
+綬章	じゅしょう		0	0	ribbon; cordon
+本諸子	ほんもろこ;ホンモロコ		0	1	willow gudgeon (species of fish, Gnathopogon caerulescens)
+薬室	やくしつ		0	0	chamber (of a gun)
+犬四手	いぬしで;イヌシデ		0	1	Chonowski's hornbeam (Carpinus tschonoskii)
+本地垂迹説	ほんじすいじゃくせつ		0	0	manifestation theory (holding that Shinto gods are manifestations of buddhas)
+冬官	とうかん		0	0	Ministry of Works (Zhou-dynasty China)
+責任著者	せきにんちょしゃ		0	0	corresponding author
+馬頭琴	ばとうきん		0	0	morin khuur (stringed musical instrument of Mongolian origin); matouqin
+馬草;秣	まぐさ;うまくさ		0	0	fodder
+煎れる;炒れる;熬れる	いれる	1	0	0	to be roasted; to be parched
+馬賊	ばぞく		0	0	mounted bandit (esp. historically in NE China from the end of the Qing dynasty)
+犬も食わない;犬も喰わない;犬もくわない	いぬもくわない	i	0	0	avoided by everybody; disliked by everybody; not even a dog will eat (it)
+漬く;浸く	つく	5	0	0	to be immersed|to be pickled
+山鼠;冬眠鼠	やまね;ヤマネ;やまねみず=山鼠		0	1	Japanese dormouse (Glirulus japonicus)
+ＬＥＤ	エルイーディー		0	0	light-emitting diode; LED
+薬王菩薩	やくおうぼさつ		0	0	Bhaisajyaraja (bodhisattva)
+ＬＡＰ	ラップ		0	0	link access protocol; LAP
+馬銜	はみ;はめ;ハミ		0	1	bit (mouthpiece)
+第四;第４	だいよん		0	0	fourth
+般若心経	はんにゃしんぎょう		0	0	Heart Sutra
+本経	ほんぎょう		0	0	main sutra (of a lecture)
+本地	ほんじ;ほんち		0	0	land of origin
+本地身	ほんじしん		0	0	(dharma-body of) Vairocana
+第一回	だいいっかい		0	0	first time|first; initial
+薬傷	やくしょう		0	0	chemical burn; chemical injury
+迸り;逬り	とばっちり;とばしり;とばちり		0	1	splash; spray|chance blow; by-blow; getting dragged into (a quarrel, etc.); getting mixed up in
+ＬＡＮエミュレーション	ランエミュレーション		0	0	LAN emulation
+ＬＬＣ	エルエルシー		0	0	logical link control; LLC|long-life coolant; LLC
+ＬＺＨ	エルゼットエイチ		0	0	LZH; Lempel-Ziv and Haruyasu compression algorithm
+ＬＵ分解	エルユーぶんかい		0	0	LU decomposition
+ＬＡＰＭ	ラップエム		0	0	Link Access Procedure for Modems; LAPM
+ＬａＴｅＸ	ラテック;ラテフ		0	0	LaTeX; document preparation and typesetting system
+責任追跡	せきにんついせき		0	0	accountability
+測定方法	そくていほうほう		0	0	measuring method
+第４世代言語;第四世代言語	だいよんせだいげんご		0	0	fourth generation language; 4GL
+第５世代コンピュータ;第五世代コンピュータ;第５世代コンピューター;第五世代コンピューター	だいごせだいコンピュータ=第５世代コンピュータ,第五世代コンピュータ;だいごせだいコンピューター=第５世代コンピューター,第五世代コンピューター		0	0	Fifth Generation Computer System; FGCS
+第一レベルドメイン	だいいちレベルドメイン		0	0	top-level domain
+第二種電気通信事業者	だいにしゅでんきつうしんじぎょうしゃ		0	0	type II carriers
+本システム	ほんシステム		0	0	main, primary system
+本ドキュメント	ほんドキュメント		0	0	primary document
+本メール	ほんメール		0	0	this email
+本学システム	ほんがくシステム		0	0	expert system
+本体種別表示	ほんたいしゅべつひょうじ		0	0	typed body
+本体集団	ほんたいしゅうだん		0	0	body group
+本体部	ほんたいぶ		0	0	body part
+本体部暗号化表示	ほんたいぶあんごうかひょうじ		0	0	body part encryption indication
+本番運用	ほんばんうんよう		0	0	production run
+本来受信者	ほんらいじゅしんしゃ		0	0	preferred recipient
+犬笛	いぬぶえ		0	0	dog whistle
+ＬＤＬ	エルディーエル		0	0	Low-density lipoprotein; LDL
+第一幕目	だいいちまくめ		0	0	first act (play, ballet, opera, etc.)
+本曲	ほんきょく		0	0	var. of traditional shakuhachi music
+本切羽	ほんせっぱ		0	0	functioning cuff buttons on a jacket (i.e. those that can be buttoned and unbuttoned)|surgeon's cuffs
+本開き	ほんびらき		0	0	functioning cuff buttons on a jacket (i.e. those that can be buttoned and unbuttoned)|surgeon's cuffs
+馬印;馬標;馬験	うまじるし		0	0	battle standard raised next to the horse of a commander
+第九	だいく		0	0	the ninth|Beethoven's Ninth Symphony
+本枯	ほんかれ		0	0	high grade katsuobushi (with mold)
+本石楠花	ほんしゃくなげ;ホンシャクナゲ		0	1	Rhododendron metternichii
+冬牡丹	ふゆぼたん		0	0	Paeonia suffrutticosa; tree peony
+責めを負う;責を負う	せめをおう	5	0	0	to take the blame; to take responsibility; to assume liability; to bear the burden
+第八脳神経	だいはちのうしんけい		0	0	eighth brain nerve; nervus vestibulocochlearis; vestibulocochlear nerve
+薬事監視員	やくじかんしいん		0	0	pharmaceutical inspector
+瞬発力	しゅんぱつりょく		0	0	high power; high power output; explosiveness; explosive power
+瞬発	しゅんぱつ		0	0	instantaneous
+第三次世界大戦;第３次世界大戦	だいさんじせかいたいせん		0	0	World War III; Third World War
+バカが移る;馬鹿が移る	バカがうつる=バカが移る;ばかがうつる=馬鹿が移る	5	0	0	to catch 'the stupid' (e.g. from talking to stupid people, watching mindless TV, etc.)
+犬種	けんしゅ		0	0	breed of dog
+第一言語	だいいちげんご		0	0	first language
+催馬楽	さいばら		0	0	genre of Heian-period Japanese court music (primarily consisting of gagaku-styled folk melodies)
+責了	せきりょう		0	0	leaving the remaining corrections up to the printer after having finished proofreading; OK with corrections
+馬は馬連れ	うまはうまづれ		0	0	birds of a feather flock together; horses work best together; don't mix your horses with your cows
+バカとハサミは使いよう;バカとはさみは使いよう;ばかとはさみは使いよう;馬鹿とはさみは使いよう;馬鹿と鋏は使い様	バカとハサミはつかいよう=バカとハサミは使いよう;バカとはさみはつかいよう=バカとはさみは使いよう;ばかとはさみはつかいよう=ばかとはさみは使いよう,馬鹿とはさみは使いよう,馬鹿と鋏は使い様		0	0	everything comes in handy when used correctly; use the right tools for the right job; fools and (blunt) scissors have to be used in the right way
+馬鹿につける薬はない;バカにつける薬はない;バカに付ける薬は無い;馬鹿に付ける薬は無い	ばかにつけるくすりはない=馬鹿につける薬はない,馬鹿に付ける薬は無い;バカにつけるくすりはない=バカにつける薬はない,バカに付ける薬は無い		0	0	a born fool is never cured; there is no medicine for fools
+馬鹿の一つ覚え;バカの一つ覚え;ばかの一つ覚え	ばかのひとつおぼえ=馬鹿の一つ覚え,ばかの一つ覚え;バカのひとつおぼえ=バカの一つ覚え		0	0	one who knows little often repeats it
+薬より養生	くすりよりようじょう		0	0	prevention is better than cure
+第一次性徴	だいいちじせいちょう		0	0	primary sexual characteristic
+馬頭星雲	ばとうせいうん		0	0	Horsehead Nebula
+本田	ほんでん		0	0	rice paddy
+ＬＦＧ	エルエフジー		0	0	lexical-functional grammar; LFG
+瞬殺	しゅんさつ		0	0	defeating in an instant|instant kill
+第一関節	だいいちかんせつ		0	0	first knuckle joint
+本伝	ほんでん		0	0	primary biography; standard biography
+瞬目反射	しゅんもくはんしゃ		0	0	corneal reflex; blink reflex
+本間	ほんけん		0	0	measure of length corresponding to 6 shaku (approx. 1.82 meters)
+測量家	そくりょうか		0	0	surveyor
+本権	ほんけん		0	0	property right to an estate; title
+ＬＰＳ	エルピーエス		0	0	lipopolysaccharide; LPS
+第四の壁	だいしのかべ;だいよんのかべ		0	0	fourth wall (in fiction)
+本発明	ほんはつめい		0	0	present invention
+爬虫両棲類学;爬虫両生類学	はちゅうりょうせいるいがく		0	0	herpetology
+第二水俣病	だいにみなまたびょう		0	0	Niigata Minamata disease
+第一哲学	だいいちてつがく		0	0	first philosophy
+本論文	ほんろんぶん		0	0	this thesis; this article; the article under consideration
+冬苺	ふゆいちご;フユイチゴ		0	1	Rubus buergeri (species of raspberry)
+爬龍;爬竜	はありい;ハーリー		0	1	Okinawan dragon boat race
+責め具;責具	せめぐ		0	0	instrument of torture
+爬行	はこう		0	0	creeping; crawling
+犬サフラン	いぬサフラン;イヌサフラン		0	1	meadow saffron (Colchicum autumnale); autumn crocus; naked lady
+掬する	きくする	s	0	0	to scoop up (with both hands)|to empathize with; to take into consideration
+京都賞	きょうとしょう		0	0	Kyoto Prize
+犬香需;犬こうじゅ;犬香じゅ	いぬこうじゅ;イヌコウジュ		0	1	Mosla punctulata (plant)
+練れる;煉れる;錬れる	ねれる	1	0	0	to be well-kneaded|to be seasoned; to be experienced; to be mature and well-rounded
+薬店	やくてん		0	0	pharmacy (esp. one without facilities to prepare their own medicines); drugstore; chemist
+冬安居	ふゆあんご		0	0	winter retreat
+本能的	ほんのうてき		0	0	instinctive; instinctual
+本天	ほんてん		0	0	silk velvet
+本ビロード;本天鵞絨	ほんビロード		0	0	silk velvet
+冬葵	ふゆあおい;フユアオイ		0	1	cluster mallow (Malva verticillata)
+咬創	こうそう		0	0	biting wound; bite
+薬棚	やくだな		0	0	medicine cabinet
+催吐薬	さいとやく		0	0	emetic
+本意ない;本意無い	ほいない	i	0	0	reluctant; unwilling|unfortunate; sad (when something doesn't go as planned or as you had hoped)
+第二共和政	だいにきょうわせい		0	0	(French) Second Republic
+第２帝政	だいにていせい		0	0	(French) Second Empire
+第一帝政	だいいちていせい		0	0	(French) First Empire
+漬け汁	つけじる;つけしる		0	0	marinade
+本占地;本湿地	ほんしめじ;ホンシメジ		0	1	Lyophyllum shimeji (species of edible mushroom)
+本来から言えば	ほんらいからいえば		0	0	by all rights; legally speaking; properly speaking
+本来であれば	ほんらいであれば		0	0	by all rights; legally speaking; properly speaking
+冬型	ふゆがた		0	0	wintery|atmospheric pressure pattern in winter; winter pressure pattern
+搬送物	はんそうぶつ		0	0	product being carried on a conveyor, etc.
+本命チョコ	ほんめいチョコ		0	0	chocolate given to a man on Valentine's day out of genuine sentiment
+馬軍	うまいくさ		0	0	cavalry|cavalry battle
+第二言語	だいにげんご		0	0	second language
+謬妄	びゅうもう		0	0	fallacy; conjecture|baseless thing; random thing
+薬膳	やくぜん		0	0	medicinal cooking (based on traditional Chinese medicine)
+第一度熱傷	だいいちどねっしょう		0	0	first degree burn
+第二度熱傷	だいにどねっしょう		0	0	second degree burn
+第三度熱傷	だいさんどねっしょう		0	0	third degree burn
+測定限界	そくていげんかい		0	0	measurement limit; measurement limitation; measuring limit
+ＬＰＥ	エルピーイー		0	0	liquid phase epitaxy; LPE
+本図	ほんず		0	0	this drawing
+本厄	ほんやく		0	0	critical year in one's life; inauspicious year
+本省人	ほんしょうじん		0	0	person from one's own province (China)|person whose ancestors lived in Taiwan before the Kuomintang-related immigration wave
+ＬＯＨＡＳ	ロハス;ロハース		0	1	LOHAS; Lifestyles Of Health And Sustainability; market segment made up of ecologically conscious consumers
+斬奸状	ざんかんじょう		0	0	letter explaining the reasons for cutting down an alleged villain; assassin's written vindication of his killing
+付け台;付台;漬け台;漬台	つけだい		0	0	counter in a sushi restaurant
+馬体	ばたい		0	0	body of a horse
+第三インターナショナル;第３インターナショナル	だいさんインターナショナル		0	0	Third International; Communist International
+鮬	せいご;セイゴ		0	1	juvenile Japanese sea perch (under two years of age and 25 cm in length)
+紡ぎ糸;紬糸;つむぎ糸	つむぎいと		0	0	(spun) silk thread|spun thread (wool, etc.)
+斬撃	ざんげき		0	0	slash; slashing attack
+催事	さいじ		0	0	special event
+薬煉;薬練;天鼠子;天鼠矢	くすね		0	0	boiled pine pitch and oil (traditionally used as a glue in archery, etc.)
+責任校了	せきにんこうりょう		0	0	leaving the remaining corrections up to the printer after having finished proofreading; OK with corrections
+本祭;本祭り	ほんまつり		0	0	main festival; main day of a festival
+馬道	めどう;めんどう;めど;うまみち		0	0	long roofed passageway (originally having an earthen floor and used as a bridle path)
+本門	ほんもん		0	0	latter half of the Lotus Sutra, which describes the nature of the Buddha
+薬物依存	やくぶついそん;やくぶついぞん		0	0	drug dependence
+馬齢を重ねる	ばれいをかさねる	1	0	0	to have aged without having accomplished anything
+馬鹿囃子;馬鹿ばやし;ばか囃子	ばかばやし		0	0	orchestra present at Japanese festival; festival music (may be sung from a festival float)
+本品	ほんぴん		0	0	this product; this item; this article
+本郷	ほんごう		0	0	one's hometown
+馬糞紙	ばふんし		0	0	rough cardboard made from straw
+いたちの道切り;鼬の道切り	いたちのみちきり		0	0	not to write to or visit someone; road of the weasel (it is believed that if someone blocks the path a weasel, he will never take that path again)
+京童部	きょうわらわべ		0	0	Kyoto's children|Kyoto's young people, who are noisy and gossiping on the least pretext
+京童	きょうわらべ;きょうわらんべ;きょうわらわ		0	0	Kyoto's children|Kyoto's young people, who are noisy and gossiping on the least pretext
+本統	ほんとう		0	0	main branch of a family|truth; reality
+責	せき		0	0	responsibility; duty; obligation
+瀬取り船;瀬取船	せどりぶね		0	0	small boat used for unloading goods from a large boat anchored nearby
+Ｌ;ｌ	エル		0	0	L; l
+薬味皿	やくみざら		0	0	plate for compounding condiments; small dish for serving condiments
+薬石	やくせき		0	0	various medicines; medical treatment|supper in a Zen temple; rice porridge served for supper in a Zen temple
+本能寺の変	ほんのうじのへん		0	0	Honnōji Incident; forced suicide of daimyo Oda Nobunaga by his samurai general Akechi Mitsuhide (June 21, 1582)
+冬隣	ふゆどなり		0	0	late autumn that makes it seem like winter is coming
+本項	ほんこう		0	0	nub; core of the issue
+冬トピア	ふゆトピア		0	1	Fuyutopia (government program to help create a winter living environment in northern Hokkaido)
+本美之主貝	ほんびのすがい;ホンビノスガイ		0	1	quahog (Mercenaria mercenaria); quahaug; hard clam; hard-shell clam
+馬蹄螺	ばていら;バテイラ		0	1	Omphalius pfeifferi pfeifferi (subspecies of top shell)
+本多髷	ほんだまげ		0	0	type of male haircut (Edo period)
+馬鹿鳥	ばかどり		0	0	albatross
+馬尾藻;神馬藻;莫告藻	ほんだわら=馬尾藻,神馬藻;なのりそ=神馬藻,莫告藻;なのりそも=莫告藻;ホンダワラ		0	1	Sargassum fulvellum (species of edible brown alga)
+鼬萩	いたちはぎ;イタチハギ		0	1	false indigo (Amorpha fruticosa); bastard indigo; leadwort
+馬下駄	うまげた		0	0	low geta (once used when cleaning the garden)
+本星	ほんぼし		0	0	real culprit
+鼬穴熊	いたちあなぐま;イタチアナグマ		0	1	ferret badger (esp. the Chinese ferret-badger, Melogale moschata)
+第一子	だいいっし		0	0	firstborn; first child; eldest child
+本暦	ほんれき		0	0	reference koyomi; main almanac
+冬景色	ふゆげしき		0	0	winter landscape; winter scenery; wintry landscape; wintry scene
+馬鹿鮫	ばかざめ;バカザメ		0	1	basking shark (Cetorhinus maximus)
+ＬＷＲ	エルダブリューアール		0	0	light-water reactor; LWR
+ＬＯＣＡ	ロカ		0	0	loss-of-coolant accident; LOCA
+責任保険	せきにんほけん		0	0	liability insurance
+第二外国語;第２外国語	だいにがいこくご		0	0	second foreign language
+冬至粥	とうじがゆ		0	0	azuki bean rice gruel eaten on the day of the winter solstice (to chase away demons that spread contagious diseases)
+冬林檎	ふゆりんご		0	0	apple sold during the winter; winter apple
+冬菜	ふゆな		0	0	winter vegetables; winter greens|tang cai
+冬至南瓜;冬至カボチャ	とうじかぼちゃ=冬至南瓜;とうじカボチャ=冬至カボチャ		0	0	custom of keeping a pumpkin or squash during the winter and eating it on the day of the winter solstice
+冬北斗	ふゆほくと		0	0	the Big Dipper seen on a winter night
+測位	そくい		0	0	positioning; measurement of position
+斬り捨て御免;切り捨て御免;斬捨て御免;切捨て御免;斬捨御免;切捨御免	きりすてごめん		0	0	right of samurai to kill commoners for perceived affronts (Edo period)
+斬首刑	ざんしゅけい		0	0	decapitation
+馬車鉄道	ばしゃてつどう		0	0	horse tramway
+馬櫛;馬梳	うまぐし;まぐし=馬櫛		0	0	curry-comb
+馬上槍試合	ばじょうやりじあい		0	0	jousting match; joust; tournament (medieval)
+説き明かし;説明し	ときあかし		0	0	explanation; exposition
+犬ころ	いぬころ		0	0	pup; puppy; whelp
+頬袋;頬嚢	ほおぶくろ		0	0	cheek pouch
+頬側	きょうそく		0	0	buccal
+催眠ガス	さいみんガス		0	0	sleeping gas
+本表	ほんぴょう		0	0	main table|this table
+礬水;礬砂;陶砂	どうさ;ドーサ		0	1	dōsa; sizing solution made of alum and glue for treating washi
+薬品臭	やくひんしゅう		0	0	chemical smell
+第一塩	だいいちえん		0	0	primary salt
+本染分倍良	ほんそめわけべら;ホンソメワケベラ		0	1	bluestreak cleaner wrasse (Labroides dimidiatus)
+汎化;般化	はんか		0	0	generalization (psychology, linguistics, etc.)
+本機	ほんき		0	0	this device|this plane
+薬中	やくちゅう		0	0	drug addict; junkie
+薬物投与	やくぶつとうよ		0	0	drug administration; giving of a drug; medication
+掬い;抄い	すくい		0	0	scooping
+第三セクター	だいさんセクター		0	0	joint venture of government and business; business venture financed jointly by the public and private sectors; semi-public sector; third sector
+般若経	はんにゃきょう;はんにゃぎょう		0	0	Prajnaparamita Sutra; Perfection of Wisdom Sutra
+般若波羅蜜	はんにゃはらみつ		0	0	prajna-paramita (perfection of wisdom)
+本幕	ほんまく		0	0	fully raising the curtain when an actor enters or exits (noh)|curtain with a family crest
+責任能力	せきにんのうりょく		0	0	legal competency; criminal responsibility; ability to fulfil one's responsibilities; full accountability
+本領を発揮	ほんりょうをはっき		0	0	to display one's real ability; to show one's real ability; to show one's stuff; to show oneself at one's best
+説明会	せつめいかい		0	0	information session; briefing; explanatory meeting
+咬合面	こうごうめん		0	0	masticating surface; occlusal surface
+説示	せつじ		0	0	instructions; explanation
+説明的科学	せつめいてきかがく		0	0	explanatory science
+説明的	せつめいてき		0	0	explanatory; expository; elucidatory
+説教者	せっきょうしゃ		0	0	preacher
+瞬間的	しゅんかんてき		0	0	momentary; instantaneous
+馬鹿でかい	ばかでかい;バカでかい	i	0	0	enormous; gargantuan; immense; ridiculously large
+犬薺	いぬなずな;イヌナズナ		0	1	woodland draba (Draba nemorosa); woodland whitlow-grass
+第一次石油危機	だいいちじせきゆきき		0	0	first oil crisis
+本狂言	ほんきょうげん		0	0	discrete kyogen (performed between two noh plays)
+馬名	ばめい		0	0	horse's name
+犬憑き	いぬつき		0	0	cynanthropy
+責任体制	せきにんたいせい		0	0	responsibility-taking system; taking responsibility
+測高器	そっこうき		0	0	hypsometer
+測候	そっこう		0	0	meteorological observation
+測光	そっこう		0	0	photometry
+測光器	そっこうき		0	0	photometer
+本因坊戦	ほんいんぼうせん		0	0	Hon'inbō Tournament (annual professional go competition); Honinbo Tournament
+本生り;本成り	もとなり		0	0	fruit grown near the root
+第一報	だいいっぽう		0	0	first report (esp. of an incident, disaster, or news story); initial report
+犬樟	いぬぐす;イヌグス		0	0	Machilus thunbergii (species of laurel)
+薬理学者	やくりがくしゃ		0	0	pharmacologist
+薬剤学	やくざいがく		0	0	pharmaceutics
+漬けっぱなし;浸けっぱなし;漬けっ放し;浸けっ放し	つけっぱなし		0	0	soaking something; leaving something to soak
+イヌ科;犬科	イヌか=イヌ科;いぬか=犬科		0	0	Canidae; family containing domestic dogs, wolves, foxes, etc.
+犬矢来	いぬやらい		0	0	short arched (traditionally bamboo) fence around walls of traditional townhouses, esp. in Kyoto (protects lower walls from fouling or damage)
+こたつ虫;炬燵虫	こたつむし		0	0	someone who curls up under a kotatsu all winter; kotatsu bug; kotatsu snail
+薬漬け;薬漬;クスリ漬け	くすりづけ=薬漬け,薬漬;クスリづけ=クスリ漬け		0	0	overprescription; overmedication; drug dependence
+本醸造	ほんじょうぞう		0	0	pure brew (e.g. sake, soy sauce)
+薬剤耐性菌	やくざいたいせいきん		0	0	drug-resistant bacterium; drug-resistant bacteria
+芬	ふん		0	0	Finland
+京阪式アクセント	けいはんしきアクセント		0	0	Keihan-style accent; Kyoto-Osaka accent
+第三者委員会	だいさんしゃいいんかい		0	0	independent committee; third-party panel
+催奇性	さいきせい		0	0	teratogenicity
+薬物四法	やくぶつよんぽう		0	0	the four drug-control laws of Japan
+第六天	だいろくてん		0	0	sixth heaven (of the desire realm)
+催奇形性	さいきけいせい		0	0	teratogenicity
+爬虫綱	はちゅうこう		0	0	Reptilia
+京紫	きょうむらさき		0	0	somewhat reddish purple
+第四脳室	だいよんのうしつ		0	0	fourth ventricle; brain structure
+冬型気圧配置	ふゆがたきあつはいち		0	0	atmospheric pressure pattern in winter; winter pressure pattern
+犬ジステンパー	いぬジステンパー		0	0	canine distemper
+冬虫夏草	とうちゅうかそう;ふゆむしなつくさ;トウチュウカソウ		0	0	caterpillar fungus (esp. Cordyceps sinensis)
+顰める;嚬める	ひそめる	1	0	1	to knit (one's eyebrows)
+測量学	そくりょうがく		0	0	surveying; land surveying
+本番行為	ほんばんこうい		0	0	sexual intercourse (esp. with a prostitute); actual sex (in movies, etc.)
+犬皮	けんぴ		0	0	dog skin; dog hide; dog fur
+本耳日不見	ほんみみひみず;ホンミミヒミズ		0	1	gracile shrew mole (Uropsilus gracilis)
+第二胃	だいにい		0	0	reticulum
+第四胃	だいよんい		0	0	abomasum (fourth compartment of the stomach of a ruminant); maw; rennet-bag
+京滋	けいじ		0	0	Kyoto-Shiga; Kyoto and Shiga
+京津	けいしん		0	0	Kyoto-Otsu; Kyoto and Otsu
+本来無一物	ほんらいむいちもつ		0	0	all things are essentially nothingness; all things come from nothingness; originally, there was nothing; Zen reminder to free oneself from attachments
+馬房	ばぼう		0	0	stall (i.e. in a stable)
+第一種の過誤	だいいっしゅのかご		0	0	type I error
+第二種の過誤	だいにしゅのかご		0	0	type II error
+般若面	はんにゃめん;はんにゃづら		0	0	noh mask of a grinning, horned demoness (represents a woman's rage and jealousy)|dreadful face (esp. of a woman driven mad by jealousy); terrifying facial expression
+馬鹿も休み休み言え;ばかも休み休み言え	ばかもやすみやすみいえ		0	0	stop talking nonsense; don't be ridiculous; give me a break
+京官	きょうかん;けいかん		0	0	public official stationed in the capital (under the ritsuryo system)
+本間	ほんま		0	0	official size of a tatami mat for measuring room size (esp. a Kyoto-size tatami mat)|basic rhythm (in traditional Japanese music)
+漬物屋	つけものや		0	0	pickle store; pickle shop; pickle dealer
+京間	きょうま		0	0	standard measurement for the distance between pillars in the Kansai area (approx. 197 cm)|Kyoto-size tatami mat (approx. 190 cm by 95 cm)
+本みりん;本味醂	ほんみりん		0	0	(true) mirin; mirin containing alcohol
+冬季五輪	とうきごりん		0	0	Winter Olympic Games; Winter Olympics
+咬𠺕吧	ジャガタラ		0	1	Jakarta|Java|potato (Solanum tuberosum)|striped fabric imported from Java (often cotton, sometimes mixed with silk)
+本醸造酒	ほんじょうぞうしゅ		0	0	sake brewed without addition of saccharides and no more than 120 litres of seed alcohol per tonne
+馬着	ばちゃく		0	0	horse blanket; horse rug
+瞬間風速	しゅんかんふうそく		0	0	instantaneous wind speed; instantaneous wind velocity
+第一リン酸カルシウム	だいいちリンさんカルシウム		0	0	monocalcium phosphate; monobasic calcium phosphate
+馬場馬術	ばばばじゅつ		0	0	dressage
+犬派	いぬは		0	0	dog person
+犬神	いぬがみ		0	0	evil dog spirit; dog god
+犬神使い	いぬがみつかい;いぬがみづかい		0	0	evil shaman; witch doctor
+催奇形物質	さいきけいぶっしつ		0	0	teratogen
+本券	ほんけん		0	0	stock certificate; bond|this ticket; official ticket
+犬に論語	いぬにろんご		0	0	wasting one's breath (trying to explain something); (reading) the Analects of Confucius to a dog
+本音を言う;本音をいう	ほんねをいう	5	0	0	to speak one's mind; to be frank; to tell the truth
+本日は晴天なり	ほんじつはせいてんなり		0	0	testing, testing
+本好き	ほんずき		0	0	book lover; lover of books|bibliophilism; love of books
+バカ女;馬鹿女	ばかおんな=馬鹿女;バカおんな=バカ女;ばかじょ=馬鹿女;バカじょ=バカ女		0	0	stupid girl; stupid woman
+瀬田蜆	せたしじみ;セタシジミ		0	1	Corbicula sandai (species of basket clam)
+馬達加斯加	マダガスカル		0	1	Madagascar
+本気度	ほんきど		0	0	(degree of) seriousness; level of commitment
+ＬＴＥ	エルティーイー		0	0	Long Term Evolution; LTE; standard for wireless communication of high-speed data in mobile telephony
+犬服	いぬふく		0	0	dog clothes; dogwear
+搬入口	はんにゅうぐち		0	0	service entrance; delivery entrance
+ＬＡＭＰ	ランプ		0	0	LAMP; solution stack of free, open source software
+ＬＮＧ	エルエヌジー		0	0	liquefied natural gas; LNG
+測定不能	そくていふのう		0	0	unmeasurable; impossible to measure
+本土人	ほんどじん		0	0	mainlander; person from the mainland
+第三国人	だいさんごくじん		0	0	national of a third country|foreigner (esp. Chinese and Korean) resident in Japan
+瞬速	しゅんそく		0	0	blindingly quick speed; (in) a flash; (in) the blink of an eye
+薬物去勢	やくぶつきょせい		0	0	chemical castration
+馬蛭	うまびる;ウマビル		0	1	Whitmania pigra (species of leech)
+催眠術師	さいみんじゅつし		0	0	hypnotist; mesmerist
+本気にする	ほんきにする	s	0	0	to take seriously; to believe in; to fall for
+催眠術をかける;催眠術を掛ける	さいみんじゅつをかける	1	0	0	to hypnotize; to hypnotise
+爬虫類学者	はちゅうるいがくしゃ		0	0	herpetologist
+爬虫類学	はちゅうるいがく		0	0	herpetology
+ほっぺたが落ちる;頬っぺたが落ちる;頬っ辺が落ちる	ほっぺたがおちる	1	0	0	to think something is delicious; to think something is scrumptious
+第三者のためにする契約	だいさんしゃのためにするけいやく		0	0	third party beneficiary contract
+第三者異議の訴え	だいさんしゃいぎのうったえ		0	0	third-party action against execution
+第三者割当株	だいさんしゃわりあて		0	0	private allocation (of new shares); third-party allocation (of new shares)
+馬船	うまぶね		0	0	horse-carrying military ship
+京芋	きょういも;キョウイモ		0	1	shrimp-shaped taro variety
+紬鯊	つむぎはぜ;ツムギハゼ		0	1	yellowfin toxic goby (Yongeichthys criniger); horny goby
+冬菊	ふゆぎく		0	1	winter chrysanthemum (Chrysanthemum indicum) (hardy chrysanth variety)
+冬野菜	ふゆやさい		0	0	winter vegetables
+冬霧	ふゆぎり		0	0	winter fog; fog during winter
+冬月	とうげつ		0	0	winter; winter season|winter moon
+犬の子	いんのこ		0	0	puppy; whelp|magic word said to comfort a frightened child and put him to sleep
+炬燵やぐら;炬燵櫓	こたつやぐら		0	0	square latticed wooden frame for a kotatsu
+説破	せっぱ		0	0	confuting; arguing down
+第一趾	だいいちし		0	0	first toe; big toe; great toe; hallux
+第二趾	だいにし		0	0	second toe; long toe; inner toe (bird)
+第三趾	だいさんし		0	0	middle toe
+第四趾	だいよんし		0	0	fourth toe; ring toe; outer toe (bird)
+第五趾	だいごし		0	0	little toe
+冬桜	ふゆざくら;フユザカラ		0	1	winter cherry (Prunus parvifolia)|winter cherry blossoms
+本県	ほんけん		0	0	this prefecture
+催行	さいこう		0	0	carrying out a trip (according to plans)
+冬尺	ふゆしゃく;フユシャク		0	1	winter moth (Geometridae spp.)
+本題に入る	ほんだいにはいる	5	0	0	to get down to business; to cut to the chase; to get straight to the point; to move on to the main subject
+薬玉詰草	くすだまつめくさ;クスダマツメクサ		0	1	hop trefoil (Trifolium campestre); low hop clover
+漬けダレ;漬けだれ;付けダレ;付けだれ;浸けダレ;漬けタレ;漬けたれ;付けタレ;付けたれ;漬け垂れ	つけダレ=漬けダレ,付けダレ,浸けダレ;つけだれ=漬けだれ,付けだれ,漬け垂れ;つけタレ=漬けタレ,付けタレ;つけたれ=漬けたれ,付けたれ,漬け垂れ		0	1	dipping sauce
+瀬戸茅;背戸茅	せとがや;セトガヤ		0	1	Japanese foxtail (Alopecurus japonicus)
+馬疫	ばえき		0	0	horse disease
+京舞	きょうまい		0	0	traditional Kyoto dance
+説き難い;説きにくい;説きがたい	ときにくい=説き難い,説きにくい;ときがたい=説き難い,説きがたい	i	0	0	difficult to explain
+説述	せつじゅつ		0	0	explaining an idea; exposition; explanation
+説き示す	ときしめす	5	0	0	to explain; to show; to demonstrate
+薬味酒	やくみしゅ		0	0	medicinal drink made from plants steeped in mirin
+馬乳酒	ばにゅうしゅ		0	0	kumis; kumiss; koumiss; fermented mare's milk
+第一党	だいいっとう		0	0	leading party (e.g. in parliament); dominant party
+馬面蝙蝠	うまづらこうもり;ウマヅラコウモリ		0	1	epauletted fruit bat (Epomophorus spp.)
+薬浴	やくよく		0	0	medicated bath
+第四次中東戦争	だいよじちゅうとうせんそう		0	0	Yom Kippur War; fourth Arab-Israeli war (October 6-25, 1973)
+第２相試験;第二相試験	だいにそうしけん		0	0	phase II study; phase II trial
+第２期;第二期	だいにき		0	0	second term; second stage
+第３脳室;第三脳室	だいさんのうしつ		0	0	third ventricle
+第３相試験;第三相試験	だいさんそうしけん		0	0	phase III study; phase III trial
+第１相試験;第一相試験	だいいっそうしけん		0	0	phase I study; phase I trial
+第３次中東戦争;第三次中東戦争	だいさんじちゅうとうせんそう		0	0	Six-Day War; Third Arab-Israeli War (June 5-10, 1967)
+第３債務者;第三債務者	だいさんさいむしゃ		0	0	garnishee
+第１級;第一級	だいいっきゅう		0	0	first-class; first-rate
+犬桜	いぬざくら;イヌザクラ		0	1	Prunus buergeriana (species of flowering cherry)
+本身	ほんみ		0	0	real sword (as opposed to a wooden practice sword)
+説明者	せつめいしゃ		0	0	briefer; elucidator; exponent; expositor
+冬芝	ふゆしば		0	0	lawn grass for cold areas
+第１次オイルショック;第一次オイルショック	だいいちじオイルショック		0	0	oil crisis of 1973-74; first oil shock
+第２次オイルショック;第二次オイルショック	だいにじオイルショック		0	0	second oil crisis (1979)
+薬理活性	やくりかっせい		0	0	pharmacological activity
+妬く;嫉く	やく	5	0	0	to be jealous of; to be envious of; to envy
+本領発揮	ほんりょうはっき		0	0	show one's real ability; illustration of the distinctive character of (something)
+瞬く間	またたくま		0	0	brief moment; blink of an eye (time span)
+瞬膜	しゅんまく		0	0	nictitating membrane; haw
+ＬＰガス	エルピーガス		0	0	liquefied petroleum gas; LPG
+ＬＰＧ	エルピージー		0	0	liquefied petroleum gas; LPG
+冬薔薇	ふゆそうび;ふゆばら		0	0	winter rose
+本支店	ほんしてん		0	0	head and branch offices
+馬鹿さ加減;バカさ加減;ばかさ加減	ばかさかげん=馬鹿さ加減,ばかさ加減;バカさかげん=バカさ加減		0	0	extent of (one's) foolishness; degree of stupidity
+バカ高い;馬鹿高い;ばか高い	バカたかい=バカ高い;ばかたかい=馬鹿高い,ばか高い;ばかだかい	i	0	0	ridiculously expensive; stupidly expensive
+薬事	やくじ		0	0	pharmaceutical affairs
+京友禅	きょうゆうぜん		0	0	Kyoyuzen dyeing; Kyoto printed silk
+Ｌ字溝	エルじこう		0	0	L-shaped gutter; L-shaped drain
+本チャン;本ちゃん	ほんチャン=本チャン;ほんちゃん=本ちゃん;ホンチャン		0	0	performance; take; going before an audience or on-air|game; season; crucial moment|actual sexual intercourse (i.e. not simulated); penetration
+本気で	ほんきで		0	0	seriously; in earnest; for real; all out
+冬戦争	ふゆせんそう		0	0	The Winter War (between Finland and the Soviet Union 1939-1940)
+本人確認	ほんにんかくにん		0	0	identity verification
+本態性振戦	ほんたいせいしんせん		0	0	essential tremor
+犬雁足	いぬがんそく;イヌガンソク		0	1	Oriental ostrich fern (Pentarhizidium orientale)
+犬蕨	いぬわらび;イヌワラビ		0	1	Japanese painted fern (Athyrium niponicum); pictum
+京菓子	きょうがし		0	0	traditional Kyoto-style confectionery (often used in tea ceremony)
+犬榧	いぬがや;イヌガヤ		0	1	Japanese plum-yew (Cephalotaxus harringtonia); Harrington's cephalotaxus; cowtail pine
+犬升麻	いぬしょうま;イヌショウマ		0	1	Japanese bugbane (Cimicifuga biternata)
+馬の脚形;馬の足形;馬足形;馬脚形;毛茛	うまのあしがた;ウマノアシガタ		0	1	buttercup (Ranunculus japonicus)
+催花雨	さいかう		0	0	spring rain that falls around the time that flowers bloom; spring rain that hastens the blooming of flowers
+責任を負う	せきにんをおう	5	0	0	to bear responsibility for; to be liable for; to answer for; to take the blame for
+京畿	けいき		0	0	territories in the vicinity of Kyoto|territories in the vicinity of the imperial palace
+犬っころ	いぬっころ		0	0	pup; puppy; whelp|damn dog; mutt
+第五の力;第５の力	だいごのちから		0	0	fifth force; fifth force of nature
+馬油	バーユ;マーユ		0	0	horse oil; extract of horse subcutaneous fat, used in cosmetics and traditional medicine
+薬師三尊	やくしさんぞん		0	0	Bhaishajyaguru triad; image of Bhaishajyaguru Buddha flanked by the Bodhisattvas Suryaprabha and Candraprabha
+薬食同源	やくしょくどうげん		0	0	proper diet and Chinese herbal medicine share the same principles
+ＬＩＤＡＲ	ライダー;ライダ		0	0	lidar; LIDAR; Laser Imaging Detection and Ranging; Light Detection And Ranging
+馬鈴薯;馬鈴藷	ばれいしょ		0	0	potato (Solanum tuberosum)
+本かや;本榧;本カヤ	ほんかや=本かや,本榧;ほんカヤ=本カヤ		0	0	genuine kaya (as opposed to imitation kaya)
+冬天	とうてん		0	0	winter sky; wintry weather
+馬糞塚;馬糞塚	ばふんづか		0	0	dunghill
+犬芥;犬辛子	いぬがらし;イヌガラシ		0	1	variableleaf yellowcress (Rorippa indica)
+馬徳里	マドリード;マドリッド		0	1	Madrid (Spain)
+瞬く;屡叩く;屢叩く	しばたたく;しばたく=瞬く;しばだたく	5	0	0	to blink (one's eyes); to wink; to bat
+ＬＧＢＴ	エルジービーティー		0	0	lesbian, gay, bisexual, transgender; LGBT
+頬を紅潮させる	ほおをこうちょうさせる	1	0	0	to blush; to have flushed cheeks
+咬合	こうごう		0	0	occlusion (dentistry)
+冬祭り;冬祭	ふゆまつり		0	0	winter festival
+バカ安;馬鹿安;ばか安	バカやす=バカ安;ばかやす=馬鹿安,ばか安		0	0	bargain price
+馬毛	うまげ		0	0	horsehair; horse hair; hair from mane and tail used for brushes and string instrument bows
+京城	けいじょう		0	0	imperial palace|capital; metropolis|Keijō (name given to Seoul during the Japanese occupation)
+測量標	そくりょうひょう		0	0	survey marker; station marker
+薬袋	やくたい		0	0	prescription bag; pharmacy bag
+第四世界	だいよんせかい		0	0	Fourth World
+第一世界	だいいちせかい		0	0	First World
+第二世界	だいにせかい		0	0	Second World
+犬戎	けんじゅう		0	0	Quanrong; ethnic group from northwest of China during the Zhou dynasty (1046-221 BCE)
+Ｌドーパ	エルドーパ		0	0	L-DOPA
+馬産	ばさん		0	0	breeding horses
+瀬戸内式気候	せとうちしききこう		0	0	climate of the Setouchi Region
+冬の大三角	ふゆのだいさんかく		0	0	Winter Triangle (asterism)
+薬科	やっか		0	0	pharmacy (subject)
+萬	ワン;マン		0	0	counter for character tiles
+馬には乗ってみよ人には添うてみよ;馬には乗って見よ人には添うて見よ	うまにはのってみよひとにはそうてみよ		0	0	you can't judge someone until you've spent time with them; you can't judge something until you've tried it; try a horse by riding him, and judge a man by living with him
+頬肉;ほほ肉	ほほにく;ほおにく=頬肉;ホホニク		0	1	cheek meat
+第二県紙	だいにけんし		0	0	minor local newspaper
+馬並み;ウマ並み	うまなみ=馬並み;ウマなみ=ウマ並み		0	0	hung like a horse; big-dicked
+犬の遠吠え	いぬのとおぼえ		0	0	backbiting of a coward; grumblings of a loser
+馬鹿と天才は紙一重;バカと天才は紙一重	ばかとてんさいはかみひとえ=馬鹿と天才は紙一重;バカとてんさいはかみひとえ		0	0	there's but a fine line between genius and insanity
+馬太	マタイ		0	1	Matthew (the Apostle)
+ＬＴ貿易	エルティーぼうえき		0	0	1962 trade agreement between Japan and China
+第二の故郷;第二のふるさと	だいにのこきょう=第二の故郷;だいにのふるさと		0	0	one's second home; home away from home
+馬に乗るまでは牛に乗れ	うまにのるまではうしにのれ		0	0	learn to crawl before you learn to walk; until you ride a horse, ride a cow
+馬鹿は風邪を引かない;バカは風邪を引かない;ばかは風邪を引かない	ばかはかぜをひかない=馬鹿は風邪を引かない,ばかは風邪を引かない;バカはかぜをひかない=バカは風邪を引かない		0	0	stupid people don't catch colds
+馬簾	ばれん		0	0	long strips of decorative paper or leather attached to a matoi
+馬の耳に風	うまのみみにかぜ;むまのみみにかぜ		0	0	preaching to the deaf; wind (blowing) into a horse's ear
+第一号店	だいいちごうてん		0	0	original store; first store
+責め落とす;責め落す	せめおとす	5	0	0	to press (someone to do something)|to make confess
+本症	ほんしょう		0	0	this symptom
+嫉む;妬む;猜む	そねむ	5	0	0	to be jealous of; to envy; to begrudge
+ＬＤＫ	エルディーケー		0	0	combined living room, dining room and kitchen
+本人訴訟	ほんにんそしょう		0	0	lawsuit undertaken without legal representation; pro se lawsuit
+頬っ被り;頰っ被り	ほっかむり;ほっかぶり		0	0	covering one's head with a handkerchief, scarf, etc.; tying a cloth around one's head
+馬吊;馬弔	マーディアオ;マーテイアオ;マーチャオ		0	0	madiao (Chinese playing cards); ma diao
+薬念	ヤンニョム;ヤンニョン		0	0	Korean spice mix
+第三の性	だいさんのせい		0	0	third gender; third sex
+薬種屋	やくしゅや		0	0	apothecary; druggist; chemist|pharmacy; drugstore
+薬種商	やくしゅしょう		0	0	apothecary; druggist; chemist
+頬が緩む;頬がゆるむ	ほおがゆるむ;ほほがゆるむ	5	0	0	to grin
+馬鹿みたい	ばかみたい;バカみたい		0	1	foolish; idiotic; stupid; ridiculous
+バカ売れ;馬鹿売れ;ばか売れ	バカうれ=バカ売れ;ばかうれ=馬鹿売れ,ばか売れ		0	0	selling like mad; selling like hotcakes; flying off the shelves
+頬染め	ほおぞめ		0	0	red or pink coloration on the cheeks of an illustrated character (to represent blushing)
+薬をやる	くすりをやる;やくをやる;クスリをやる;ヤクをやる	5	0	0	to do drugs; to take (illicit) drugs
+斬奸	ざんかん		0	0	killing a villain (with a sword, dagger, etc.)
+炬燵テーブル	こたつテーブル		0	1	(electric) kotatsu table
+本登記	ほんとうき		0	0	full registration (e.g. real estate transaction); non-provisional registration
+瀬切れ	せぎれ		0	0	drying up (of the surface of a riverbed)
+薬剤抵抗性	やくざいていこうせい		0	0	drug resistance
+薬剤耐性	やくざいたいせい		0	0	drug resistance
+万次郎鉱;萬次郎鉱	まんじろうこう		0	0	manjiroite
+礬土直閃石	ばんどちょくせき		0	0	gedrite
+犬カフェ	いぬカフェ		0	0	dog-friendly café; eatery which allows people to bring their pet dogs and provides separate menus for dogs and their owners
+催乳薬	さいにゅうやく		0	0	galactogogue; galactagogue
+本採用	ほんさいよう		0	0	permanent employment; being hired as a regular employee; non-trial appointment
+薬食	ヤクシク		0	0	yaksik (sweet Korean dish with rice and nuts)
+薬飯	ヤッパプ;ヤクパプ		0	0	yakbap (sweet Korean dish with rice and nuts)
+犬連れ	いぬづれ		0	0	person bringing their dog along (for something); person walking their dog
+ＬＩＮＥ	ライン		0	0	LINE (instant messaging software)
+第一バイオリン;第一ヴァイオリン	だいいちバイオリン=第一バイオリン;だいいちヴァイオリン=第一ヴァイオリン		0	0	first violin; first violinist
+第二バイオリン;第二ヴァイオリン	だいにバイオリン=第二バイオリン;だいにヴァイオリン=第二ヴァイオリン		0	0	second violin; second violinist
+馬インフルエンザ	うまインフルエンザ		0	0	equine influenza; horse flu
+ほんの気持ち;本の気持ち	ほんのきもち		0	0	small token of one's sentiments|just slightly; only a bit
+測桿	そっかん		0	0	surveying pole
+京雀	きょうすずめ		0	0	gossipy Kyotoite
+馬防柵	ばぼうさく		0	0	anti-cavalry palisade (Sengoku period)
+本ガス	ほんガス		0	0	town gas; piped gas; reticulated gas
+馬取;馬取り	うまとり		0	0	stablehand; groom
+説教臭い;説教くさい	せっきょうくさい	i	0	0	preachy; sanctimonious
+漬け魚;漬魚	つけざかな;つけうお		0	0	pickled fish
+犬走り	いぬばしり		0	0	scarcement; berm; ledge
+犬顔	いぬがお		0	0	dog-like face
+京男	きょうおとこ		0	0	Kyoto man; man from Kyoto
+犬肉	いぬにく		0	0	dog meat; dog flesh
+馬鹿な子ほど可愛い	ばかなこほどかわいい		0	0	a foolish child is more precious
+錬る	ねる	5	0	0	to temper (steel)
+馬鹿舌;バカ舌	ばかじた=馬鹿舌;バカじた=バカ舌		0	0	poor taste (in food); unsophisticated palate
+犬の川端歩き	いぬのかわばたあるき		0	0	window-shopping without any money; going out and returning without having bought or eaten anything; dog's walk on the riverbank
+京の都	きょうのみやこ		0	0	Kyoto
+馬力荷重	ばりきかじゅう		0	0	power loading; weight per horsepower
+第一条件	だいいちじょうけん		0	0	most important condition (for); first prerequisite
+第一感	だいいっかん		0	0	first impression; immediate thought
+本当にまあ	ほんとうにまあ		0	0	how admirably; how wonderfully; how skillfully
+ＬＤＳ	エルディーエス		0	0	Loeys-Dietz syndrome; LDS
+本音と建前;本音と建て前	ほんねとたてまえ;ホンネとタテマエ		0	0	one's true feelings and one's official stance (which may be at odds); one's real motive and one's stated reason
+覬覦	きゆ		0	0	covetousness
+綬を結ぶ	じゅをむすぶ	5	0	0	to enter government service; to become an official; to don an official uniform; to tie the ribbon
+第三の道	だいさんのみち		0	0	Third Way (in politics)
+馬医者	うまいしゃ		0	0	horse doctor; horse veterinarian
+本寺	ほんじ		0	0	head temple|this temple
+本坊	ほんぼう		0	0	head temple (of a branch temple)|head priest's temple quarters
+第２波;第二波	だいには		0	0	second wave
+般涅槃	はつねはん		0	0	parinirvana; final release from the cycle of karma and rebirth
+本所	ほんしょ		0	0	main office|this office
+京に田舎あり	きょうにいなかあり		0	0	even in bustling cities there are places that have a rural quality to them; (even) Kyoto is rustic in places
+京の夢大阪の夢;京の夢、大阪の夢	きょうのゆめおおさかのゆめ		0	0	the dreams of Kyoto, the dreams of Osaka
+本金	ほんきん		0	0	pure gold|capital stock|liquid gold (used for applying gold to ceramics, etc.)
+京野菜	きょうやさい		0	0	Kyoto vegetables; vegetables traditionally grown in and around Kyoto
+馬盥	ばだらい;うまだらい		0	0	washtub for horses; horse tub
+測線	そくせん		0	0	measuring line (surveying)
+京畿道	キョンギド;けいきどう		0	0	Gyeonggi-do (South Korea); Gyeonggi Province
+本場風	ほんばふう		0	0	authentic (to the region it is from); in the original style
+本アカウント	ほんアカウント		0	0	main account (on social media, etc.); principal account; real-name account
+本アカ	ほんアカ		0	0	main account (on social media, etc.); principal account; real-name account
+第二新卒;第２新卒	だいにしんそつ		0	0	recent graduate looking to change jobs
+犬萩;山豆花	いぬはぎ;イヌハギ		0	1	woolly lespedeza (Lespedeza tomentosa) (species of flower)
+責任追及	せきにんついきゅう		0	0	pursuing liability; finding out who is at fault; trying to pin the blame on someone
+本土方言	ほんどほうげん		0	0	mainland dialects (of Japanese, as opposed to the Ryukyu languages)
+馬鹿を言う;バカを言う;ばかを言う	ばかをいう=馬鹿を言う,ばかを言う;バカをいう=バカを言う	5	0	0	to talk nonsense
+本審査	ほんしんさ		0	0	(actual) screening (as opposed to prescreening)
+第二級殺人;第２級殺人	だいにきゅうさつじん		0	0	second-degree murder (in US, etc. law)
+瞬眠	しゅんみん		0	0	microsleep
+馬鹿っ花;ばかっ花;馬鹿花	ばかっぱな		0	0	bakappana (type of hanafuda game)
+嫉み;妬み	そねみ		0	0	jealousy; envy
+本門佛立宗	ほんもんぶつりゅうしゅう		0	0	Honmon Butsuryū-shū (branch of Nichiren Buddhism)
+馬鹿と煙は高い所へ上る;バカと煙は高い所へ上る	ばかとけむりはたかいところへのぼる=馬鹿と煙は高い所へ上る;バカとけむりはたかいところへのぼる=バカと煙は高い所へ上る		0	0	fools fall easily for flattery; fools and smoke rise to great heights
+馬鹿を言え;バカを言え	ばかをいえ=馬鹿を言え;バカをいえ=バカを言え		0	0	stop talking nonsense; don't be ridiculous; give me a break
+搬送帯	はんそうたい		0	0	conveyor belt
+犬棒かるた;犬棒カルタ	いぬぼうかるた=犬棒かるた;いぬぼうカルタ=犬棒カルタ		0	0	inubō karuta (type of iroha karuta originating in Edo)
+第一波;第１波	だいいっぱ		0	0	first wave
+第３波;第三波	だいさんぱ		0	0	third wave
+本歌取り	ほんかどり		0	0	adaptation of a famous poem
+蔬食	そしょく		0	0	vegetarian diet; vegetarian food
+本人談	ほんにんだん		0	0	person's own words; personal story; direct quote
+第一種	だいいっしゅ		0	0	type 1; category 1; first class
+第二種	だいにしゅ		0	0	type 2; category 2; second class
+馬群	ばぐん		0	0	herd of horses; pack of horses (in a race)

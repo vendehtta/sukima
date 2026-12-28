@@ -1,0 +1,714 @@
+ゲンを担ぐ;験を担ぐ;げんを担ぐ	ゲンをかつぐ=ゲンを担ぐ;げんをかつぐ=験を担ぐ,げんを担ぐ	5	0	0	to be superstitious
+	ので;んで		3	0	that being the case; because of ...; the reason is ...; given that ...
+蔓延る;蔓る	はびこる	5	5	1	to become overgrown; to grow thick|to spread; to run rampant; to thrive; to prevail
+只管;一向;頓	ひたすら		5	1	intently; single-mindedly; devotedly; solely
+間誤付かせる	まごつかせる	1	0	1	to fluster; to abash; to befuddle
+間誤付く	まごつく	5	5	1	to be confused; to be flustered; to be at a loss
+軈て;頓て;漸て	やがて		5	1	before long; soon; shortly|almost; nearly|finally; in the end; eventually
+Γ;γ	ガンマ;ガンマー		3	0	gamma
+梓	あずさ;し;アズサ		1	1	Japanese cherry birch (Betula grossa)|yellow catalpa (Catalpa ovata)|Japanese mallotus (Mallotus japonicus)|printing block|catalpa bow
+梓弓	あずさゆみ		0	0	catalpa bow; spirit bow; bow used to summon spirits, made of Japanese cherry birch, catalpa, or other wood
+易い	やすい	i	5	0	easy|likely to ...; have a tendency to ...|easy to ...
+易しい	やさしい	i	6	1	easy; plain; simple
+易学	えきがく		0	0	study of divination
+易感染性	いかんせんせい		0	0	compromised
+易経	えききょう		0	0	The Book of Changes; Yijing; I Ching
+易者	えきしゃ		0	0	fortuneteller; diviner
+易動度	いどうど		0	0	mobility
+碓氷峠	うすいとうげ		0	0	Usui Pass
+臼;碓;舂	うす		1	0	millstone; mortar
+円;圓	えん		7	0	yen (Japanese monetary unit)|circle
+餓鬼	がき;ガキ		0	1	brat; kid; urchin; little devil|preta; hungry ghost
+ガキ大将;餓鬼大将	ガキたいしょう=ガキ大将;がきだいしょう=餓鬼大将		0	0	leader of the pack (of a group of kids); neighborhood bully (neighbourhood)
+餓鬼道	がきどう		0	0	hungry ghost (preta) realm
+餓狼	がろう		0	0	hungry wolf
+間	あいだ;あわい		7	0	space (between); gap; interval; distance|period of time (during, while); duration; interval|between (two parties or things)|among (a group)|relations (between); relationship
+間	ま		5	0	time; pause|space|room
+間にある	あいだにある		0	0	intervening
+間に合う;間にあう	まにあう	5	6	0	to be in time (for)|to serve (suit, meet) the purpose; to be good enough; to be enough; to manage
+間の子;合いの子;あいの子;合の子	あいのこ		0	0	person of mixed parentage; crossbreed; Eurasian; mulatto|hybrid; crossbreed
+間もなく;間も無く	まもなく		7	1	soon; shortly; before long; in a short time|having no time to ...; with no time to ...
+間を置いて	まをおいて;あいだをおいて		0	0	intermittently; at intervals (of); after a pause
+間違い	まちがい		7	0	mistake; error; blunder|accident; mishap; trouble|improper conduct (e.g. between man and woman); indiscretion
+間違える	まちがえる	1	6	0	to make a mistake (in); to commit an error (e.g. in calculation)|to confuse; to mistake something for something else
+間一髪	かんいっぱつ		6	0	hair's breadth
+間一髪のところ;間一髪の所	かんいっぱつのところ		0	0	close call; narrow escape
+間延び;間のび	まのび		0	0	taking a long time; slowness; sluggishness|lack of firmness; looseness; slovenliness
+間隔	かんかく		7	0	space; interval|space character; whitespace
+間狂言	あいきょうげん		0	0	kyogen interlude; short scene during a noh play, performed by a kyogen actor (usu. explaining the play)
+間近;真近	まぢか;まじか		7	0	proximity; nearness; soon; nearby
+間隙	かんげき		0	0	gap
+間欠;間歇	かんけつ		0	0	intermittence; intermittent
+間口	まぐち		4	0	frontage; width (of a building, plot of land, etc.)|breadth (e.g. of one's knowledge); scope (e.g. of one's work); range
+間合い;間合	まあい		1	0	interval; distance; break; pause|suitable time; appropriate opportunity|distance between opponents (kendo)
+間際;真際	まぎわ		6	0	the point just before; the point of doing; the verge of happening
+間者	かんじゃ		0	0	spy; secret agent
+間借り	まがり		6	0	renting a room
+間取り	まどり		4	0	layout (of a house or apartment); arrangement of rooms
+間食	かんしょく		6	0	eating between meals; snacking
+間数	まかず		0	0	number of rooms
+間接	かんせつ		7	0	indirection; indirectness
+間接照準射撃	かんせつしょうじゅんしゃげき		0	0	indirect fire
+間接税	かんせつぜい		4	0	indirect tax
+間接的	かんせつてき		5	0	indirect
+間接目的語	かんせつもくてきご		0	0	indirect object
+間奏曲	かんそうきょく		0	0	interlude; intermezzo
+間貸し	まがし		0	0	renting a room
+間断	かんだん		1	0	break in time; interruption; pause
+間男	まおとこ		0	0	married woman's secret lover; paramour|adultery (by a married woman)
+間中;間じゅう	あいだじゅう		4	0	during
+間諜	かんちょう		0	0	spy; secret agent
+間投詞	かんとうし		0	0	interjection
+間抜け	まぬけ;マヌケ		5	0	stupid; foolish; idiotic; inane|fool; idiot; blockhead; half-wit
+間柄;間がら	あいだがら		5	0	relationship; relation; terms (good, friendly, etc.)
+間膜	かんまく		0	0	ligament
+閑話;間話	かんわ		0	0	quiet conversation|gossiping; idle talk
+伎女;妓女	ぎじょ		0	0	woman entertainer; prostitute
+飢え;餓え;饑え	うえ		4	0	hunger; starvation
+飢える;餓える;饑える	うえる;かつえる=飢える,餓える	1	6	0	to starve; to be famished; to be hungry|to be starved of (e.g. love); to be thirsty for (e.g. knowledge); to be hungry for
+弓	ゆみ;ゆ;きゅう		6	0	bow (weapon)|archery|bow (for a violin, etc.)
+弓具	きゅうぐ		0	0	things used in archery
+弓なり;弓形	ゆみなり;ゆみがた=弓形;きゅうけい=弓形		0	0	bow shape; arc; arch|segment (of a circle)
+弓弦	ゆみづる;ゆづる;ゆづら		0	0	bowstring
+弓術	きゅうじゅつ		0	0	(Japanese) archery
+弓道	きゅうどう		1	0	kyudo; Japanese archery
+弓矢;弓箭	ゆみや;きゅうし=弓矢		1	0	bow and arrow|weapon; arms
+教え;訓	おしえ		7	0	teaching; instruction; teachings; precept
+教える;訓える	おしえる	1	6	0	to teach; to instruct|to tell; to inform|to preach
+靴;沓;履;鞋	くつ		7	0	shoe; shoes; boots; footwear
+靴下;くつ下;沓下	くつした		6	0	socks; sock; stockings; stocking
+靴底;沓底	くつぞこ		0	0	sole (of a shoe)|sole (fish)
+訓育	くんいく		0	0	discipline
+訓戒;訓誡	くんかい		1	0	warning; admonition; lesson or a phrase that teaches you not to do something
+訓示	くんじ		4	0	instruction; direction; briefing
+訓辞	くんじ		0	0	admonitory speech (e.g. to students); words of admonition
+訓点	くんてん		0	0	guiding marks for rendering classical Chinese into Japanese
+訓読	くんどく		0	0	kun'yomi (native Japanese reading of a kanji)|reading a Chinese text (kanbun) in Japanese
+訓読み	くんよみ		5	0	kun reading; kun'yomi; native Japanese reading of a Chinese character
+訓令	くんれい		1	0	directive; instructions
+訓練;訓連	くんれん		7	0	training; drill; practice; discipline
+訓話	くんわ		0	0	exemplum; apologue
+渓間;谿間;溪間	けいかん		0	0	ravine
+渓谷;谿谷;溪谷	けいこく		4	0	valley (with a river running through it); gorge; ravine; canyon
+渓流;谿流	けいりゅう		1	0	mountain stream; mountain torrent
+渓流釣り	けいりゅうづり		0	0	mountain stream fishing
+経文;經文	きょうもん		0	0	scriptural text; scriptures; sutras
+鼓	つづみ		1	0	hand drum
+胡弓;鼓弓	こきゅう		0	0	kokyū; 3 or 4-stringed bowed Japanese musical instrument|any Asian string instrument played with a bow
+鼓室	こしつ		0	0	tympanic cavity
+鼓手	こしゅ		0	0	drummer
+鼓手長	こしゅちょう		0	0	drum major
+鼓吹	こすい		0	0	rousing (courage, morale, etc.); encouragement|advocacy; promotion (of a belief); encouragement; inspiring (someone with an idea)
+鼓吹者	こすいしゃ		0	0	advocate; propagator
+鼓腸;鼓脹	こちょう		0	0	flatulence; meteorism; tympanites; bloat
+鼓笛	こてき		0	0	drum and fife
+鼓笛隊	こてきたい		0	0	drum and fife band
+鼓動	こどう		1	0	beat; palpitation; pulsation; throbbing
+鼓舞	こぶ		1	0	encouragement; inspiration; rousing; stirring up
+鼓舞激励	こぶげきれい		0	0	encouragement
+鼓腹	こふく		0	0	happiness; contentment
+鼓膜	こまく		1	0	eardrum; tympanic membrane
+合い釘;合釘;間釘;合いくぎ;合くぎ	あいくぎ		0	0	double-pointed nail; dowel
+合い判;合判;相判;間判	あいばん		0	0	medium-sized paper (approx. 15x21 cm, used for notebooks)|medium-sized photo print (approx. 10x13 cm)
+合いの手;合の手;間の手;相の手;あいの手	あいのて		1	0	interlude (in traditional Japanese music)|chanting or clapping along (during a song or dance)|interjection
+合着;間着;合い着	あいぎ		0	0	between-season wear; spring and autumn clothing
+三つ;３つ	みっつ;みつ		7	0	three|three years of age
+三尉;３尉	さんい		0	0	second lieutenant (JGSDF)
+三回;３回	さんかい		3	0	three times
+３月;三月	さんがつ		5	0	March|third month of the lunar calendar
+三佐;３佐	さんさ		1	0	major (JGSDF)
+３時;三時	さんじ		5	0	3 o'clock|afternoon snack (eaten around 3 o'clock)|three ages of Buddhism (following the death of Gautama Buddha; age of the true law, age of the copied law, and age of the degeneration of the law); three ages of the dharma
+３次元;三次元	さんじげん		4	0	three dimensions; three dimensional; 3D; 3-D|real world; IRL (in real life)
+三十日;３０日	さんじゅうにち		3	0	thirtieth day of the month|thirty days
+三十八度線;３８度線	さんじゅうはちどせん		5	0	the 38th Parallel
+三人;３人	さんにん;みたり		5	0	three people
+三人殺し;３人殺し	さんにんごろし;さんにんころし		0	0	triple murder
+三人組;３人組	さんにんぐみ		0	0	trio; gang of three; threesome
+３０００;三千;３千;三〇〇〇	さんぜん		5	0	3000; three thousand|many
+三曹;３曹	さんそう		0	0	sergeant (JGSDF)
+三等;３等	さんとう		1	0	third class
+三等軍曹;３等軍曹	さんとうぐんそう		0	0	sergeant
+三等分;３等分	さんとうぶん		0	0	trisect
+三日;３日	みっか		5	0	third day of the month|three days
+三倍;３倍	さんばい		0	0	three-fold; three times
+３００;三百;３百;三〇〇	さんびゃく		5	0	300; three hundred|300 mon; trifling amount; two-bit item|shyster
+三本;３本	さんぼん		5	0	three (long cylindrical things)|three-of-a-kind (in a dealt hand)
+三枚;３枚	さんまい		4	0	three flat objects (sheets of paper, pieces of cloth, etc.)|cutting a fish into two boneless fillets and a piece with the skeleton
+三塁;３塁	さんるい		5	0	third base
+試し;験し;験	ためし		6	0	trial; test
+試す;験す	ためす	5	6	0	to attempt; to test; to try out
+寿司飯;すし飯;鮨飯;鮓飯	すしめし		0	0	rice seasoned with vinegar, sugar and salt, used for preparing sushi; sushi rice
+従う;随う;順う;遵う;從う;隨う	したがう	5	6	0	to obey (an order, law, etc.); to abide by (a rule, custom, etc.); to follow; to observe|to follow (a person); to accompany; to go with|to go alongside (e.g. a river); to follow (e.g. a sign)|to serve (as); to engage in (work)
+従える;随える	したがえる	1	5	0	to be accompanied by; to be attended by; to take along (someone)|to conquer; to subjugate; to subdue
+従って	したがって		6	1	therefore; consequently; accordingly
+従業	じゅうぎょう		1	0	employment
+従業員	じゅうぎょういん		7	0	employee; worker
+従軍	じゅうぐん		5	0	military service; serving in a war; taking part in a campaign
+従軍記者	じゅうぐんきしゃ		0	0	war correspondent
+従兄	じゅうけい;いとこ		1	0	cousin (elder male)
+従兄弟	いとこ;じゅうけいてい		5	1	cousin (male)
+従姉	じゅうし;いとこ		0	0	cousin (elder female)
+従姉妹	いとこ;じゅうしまい		3	1	cousin (female)
+従事	じゅうじ		6	0	engaging in (work); pursuing (e.g. studies); following (a profession); being involved in
+従者	じゅうしゃ		1	0	follower; attendant; valet; servant
+従属	じゅうぞく		6	0	subordination; dependency
+従属変数	じゅうぞくへんすう		0	0	dependent variable
+従弟	じゅうてい;いとこ		0	0	cousin (younger male)
+従犯	じゅうはん		0	0	accomplice; complicity
+従僕	じゅうぼく		0	0	attendant male servant
+従妹	じゅうまい;いとこ		0	0	cousin (younger female)
+従来	じゅうらい		7	0	up to now; so far|traditional; conventional; usual; existing
+従来型	じゅうらいがた		0	0	existing (type, form)
+誓い	ちかい		4	0	oath; vow
+誓う;盟う	ちかう	5	6	0	to swear; to vow; to take an oath; to pledge
+誓願	せいがん		0	0	(religious) vow|prayer (for something by making a vow)
+誓言	せいげん		0	0	attestation; attest; vow or oath (made to the gods)
+誓文	せいもん		0	0	written oath
+誓約	せいやく		4	0	oath; vow; pledge; covenant
+栓抜き;栓抜	せんぬき		5	0	bottle opener; corkscrew
+選考;銓衡;詮衡	せんこう		5	0	selection; screening
+窓;窗;牖	まど		7	0	window
+窓越し;窓ごし	まどごし		1	0	viewing through a window; passing through a window; going through a window; doing through a window
+窓口	まどぐち		7	0	counter; window; teller window; ticket window|contact person; point of contact
+窓際	まどぎわ		6	0	(at the) window
+窓際の席	まどぎわのせき		0	0	window-side seat
+窓辺;窓べ	まどべ		0	0	by the window
+窓枠	まどわく		0	0	window frame; sash
+直と;頓と	ひたと		0	1	close to|directly (e.g. staring)|suddenly (e.g. stopping)
+逓減	ていげん		0	0	gradual decrease; gradual diminution
+逓信	ていしん		4	0	communications (e.g. post, tele.)
+逓送	ていそう		0	0	forwarding
+逓増	ていぞう		0	0	gradual increase
+逓伝	ていでん		0	0	relay
+摘み;摘まみ;撮み;抓み	つまみ		3	1	knob; handle; button|snack (to have with a drink); side dish|a pinch (e.g. of salt)|(file) handle|picking; harvesting
+摘む;抓む	つむ	5	5	0	to pick; to pluck|to snip; to cut; to nip; to trim
+時鳥;子規;不如帰;杜鵑;霍公鳥;蜀魂;沓手鳥;杜宇;田鵑;沓直鳥;郭公	ほととぎす;しき=子規;ふじょき=不如帰;とけん=杜鵑;しょっこん=蜀魂;くつてどり=沓手鳥,沓直鳥;とう=杜宇;ホトトギス		0	1	lesser cuckoo (Cuculus poliocephalus)
+頓死	とんし		0	0	sudden death
+頓着ない;頓着無い	とんじゃくない;とんちゃくない	i	0	0	indifferent; unconcerned
+頓珍漢	とんちんかん;トンチンカン		0	1	absurdity; contradiction; incoherence; irrelevance
+虹;霓	にじ		6	0	rainbow
+墓	はか		7	0	gravesite; tomb
+墓穴	ぼけつ;はかあな		1	0	grave (pit)
+墓穴を掘る	ぼけつをほる	5	0	0	to dig your own grave; to bring calamity upon oneself; to put your foot in it
+墓誌	ぼし		0	0	epitaph; inscription on a tomb
+墓碑	ぼひ		1	0	gravestone; tombstone
+墓碑銘	ぼひめい		0	0	epitaph; inscription on a tombstone
+墓標;墓表	ぼひょう;はかじるし=墓標		1	0	grave marker; gravestone; headstone|writing on a headstone (name, date of death, etc.)
+蔓延;まん延;蔓衍	まんえん		1	0	spread (e.g. of a disease); rampancy; infestation; proliferation
+垓	がい		0	0	10^20; 100,000,000,000,000,000,000; hundred quintillion
+抓る;抓める	つねる=抓る;つめる	5	0	1	to pinch; to nip
+しな垂れる;撓垂れる	しなだれる	1	0	1	to droop
+しな垂れかかる;撓垂れ掛かる	しなだれかかる	5	0	1	to lean coquettishly against; to snuggle into; to nestle into
+苺;莓	いちご;イチゴ		5	1	strawberry (esp. the garden strawberry, Fragaria x ananassa)
+躓く	つまずく;つまづく	5	5	1	to trip (over); to stumble|to fail; to suffer a setback
+鰓;腮;顋	えら;エラ		0	1	gills; branchia|angle of the mandible; gonial angle
+三;３;参;弎	さん;み		7	0	three|tri-
+三角形;３角形	さんかくけい;さんかっけい		6	0	triangle
+三組;３組	さんくみ;みくみ		0	0	set of three; three sets; three classes
+谷;渓;谿	たに		7	0	valley
+墓参り;墓参	はかまいり;ぼさん=墓参		6	0	visit to a grave
+墓石	ぼせき;はかいし		4	0	tombstone; gravestone
+墓地	ぼち;はかち		7	0	cemetery; graveyard
+合鴨;間鴨	あいがも		0	0	cross between a mallard and domestic duck
+間の戸;合いの戸	あいのと		0	0	door between the rooms
+餓死	がし;がしん		6	0	(death from) starvation; starving to death
+大叔父;大伯父;従祖父	おおおじ		0	0	granduncle
+検算;験算	けんざん		0	0	verification of accounts; checking figures; arithmetic check
+従順;柔順	じゅうじゅん		1	0	obedient; gentle; meek; submissive
+寿司;鮓;鮨	すし		6	0	sushi; anything made with vinegared rice (may also contain vegetables, spices, fish, or other delicacies)
+摘む;摘まむ;撮む;抓む	つまむ	5	6	1	to pinch; to hold (between one's fingers); to pick up (with chopsticks, tweezers, etc.)|to pick up and eat; to snack on|to pick out (the main point); to summarize; to sum up|to bewitch; to possess; to fascinate
+間近い;真近い	まぢかい	i	1	0	near at hand
+間々;間間	まま		0	0	occasionally; now and then; sometimes
+易々;易易	やすやす		0	0	easily; readily; with ease; without trouble
+麓;梺	ふもと		6	1	foot (of a mountain or hill); bottom; base
+間違う	まちがう	5	6	0	to make a mistake; to be incorrect; to be mistaken
+間に合わせる;間に合せる	まにあわせる	1	6	0	to make do with; to manage with; to make shift|to get (something) done in time; to have ready (by)
+間に合わせ;間に合せ	まにあわせ		5	0	makeshift
+間伐	かんばつ		4	0	periodic thinning (e.g. forest)
+従的	じゅうてき		0	0	subordinate; secondary
+訓釈	くんしゃく		0	0	explaining the meanings of old words
+従前	じゅうぜん		1	0	previous; former
+弓状	きゅうじょう		0	0	bow-shaped; arched
+誓って	ちかって		4	0	surely; upon my word; by Jove|(with neg) by no means; never
+狭間;迫間;間	はざま;はさま		4	0	interval; space; interstice; threshold|valley; gorge; ravine|loophole (in a wall); crenel; eyelet
+譲位;讓位	じょうい		0	0	abdication
+従価税	じゅうかぜい		0	0	ad valorem duty; ad valorem tax
+従属節	じゅうぞくせつ		0	0	subordinate clause
+間八;勘八	かんぱち;カンパチ		0	1	greater amberjack (Seriola dumerili); purplish amberjack; greater yellowtail
+訓導	くんどう		0	0	instruction; guidance; tutelage
+窓ガラス;窓硝子	まどガラス		0	0	windowpane; window glass
+間尺に合わない	ましゃくにあわない	i	0	0	does not pay; not worth (one's) while
+誓詞	せいし		0	0	vow; oath; pledge
+墓所	ぼしょ;はかしょ;はかどころ		1	0	graveyard
+合服;間服;合い服	あいふく		0	0	between-season wear; spring and autumn clothing
+窓外	そうがい		1	0	outside a window
+従卒	じゅうそつ		0	0	orderly; underling
+従物	じゅうぶつ		0	0	accessory (thing); appurtenance
+間数	けんすう		1	0	number of ken (in length or breadth)
+三度;３度;三たび	さんど=三度,３度;みたび=三度,三たび		4	0	three times; thrice|third (musical interval)|many times; over and over again; often; frequently
+三等星;３等星	さんとうせい		0	0	third magnitude star
+三部;３部	さんぶ		4	0	three parts; three copies
+頓着	とんちゃく;とんじゃく		0	0	being concerned about or mindful of
+墓守り	はかもり		0	0	grave keeper
+墓前	ぼぜん		1	0	in front of a grave
+墓場	はかば		1	0	graveyard; cemetery
+墓誌銘	ぼしめい		0	0	name of the writer of a gravestone epitaph, engraved after the epitaph
+窓明り	まどあかり		0	0	light coming in or leaking through a window
+窓掛け;窓掛	まどかけ		0	0	curtains
+窓際族	まどぎわぞく		0	0	useless employees (shunted off by a window to pass their remaining time until retirement)
+従容	しょうよう		0	0	calm; composed; tranquil
+従属国	じゅうぞくこく		0	0	dependency; appanage
+従量税	じゅうりょうぜい		0	0	(taxation) a specific duty
+頓狂	とんきょう		0	0	wild; in disarray
+頓知;頓智	とんち		0	1	quick wit; ready wit
+頓挫	とんざ		0	0	setback; deadlock; being at a standstill or impasse
+頓馬	とんま		0	0	idiot; fool; dope
+頓痴気	とんちき		0	1	numbskull; dimwit; idiot; fool
+間引き;間びき	まびき		1	0	thinning out; pruning; culling; curtailing|infanticide
+間引き運転	まびきうんてん		0	0	curtailed transit schedule
+間夫	まぶ		0	0	a married woman's paramour; lover
+間欠泉;間歇泉;間けつ泉	かんけつせん		0	0	geyser
+間欠熱;間歇熱;間けつ熱	かんけつねつ		0	0	an intermittent fever
+間代	まだい		0	0	room rent
+間色	かんしょく		0	0	compound color; compound colour
+間作;相作	かんさく=間作;あいさく		0	0	catch crop; intercropping
+間抜け面	まぬけづら		0	0	a foolish or stupid look
+間借り人	まがりにん		0	0	lodger; tenant; roomer
+間接照明	かんせつしょうめい		0	0	indirect lighting
+間接話法	かんせつわほう		0	0	indirect speech; indirect narration
+間接撮影法	かんせつさつえいほう		0	0	fluoroscopy (method)
+間接撮影	かんせつさつえい		0	0	fluoroscopy
+間接選挙	かんせつせんきょ		1	0	indirect election
+間脳	かんのう		0	0	the interbrain; the diencephalon
+間然	かんぜん		0	0	being liable to criticism
+間道	かんどう		0	0	side road; shortcut
+間遠	まどお		0	0	at long distance; in long intervals
+易断	えきだん		0	0	divination; fortunetelling
+誓文払い	せいもんばらい		0	0	bargain sale
+誓約書	せいやくしょ		1	0	written oath; covenant; pledge
+誓紙	せいし		0	0	written oath
+妓楼	ぎろう		0	0	brothel
+訓告	くんこく		1	0	reprimand; admonition
+訓詁	くんこ		0	0	interpretation; exegesis
+訓詁学	くんこがく		0	0	exegetics
+訓義	くんぎ		0	0	reading and meaning of a kanji
+訓電	くんでん		0	0	telegraphed instructions
+蔓草;つる草	つるくさ		0	0	vine; creeper
+三日間;３日間	みっかかん		0	0	three days
+三年;３年	さんねん		3	0	three years
+三等賞;３等賞	さんとうしょう		0	0	third prize
+三等親;３等親	さんとうしん		0	0	third degree of kinship
+皓歯	こうし		0	0	pearly white teeth
+弓手;左手	ゆんで		0	0	one's left hand; bow hand
+弓矢八幡	ゆみやはちまん		0	0	god of war
+弓取り式;弓取式	ゆみとりしき		0	0	bow-twirling ceremony at the end of a day of sumo wrestling
+弓師	ゆみし		0	0	bow maker; bowyer
+弓馬	きゅうば		0	0	archery and horsemanship
+弓張り;弓張	ゆみはり		0	0	stringing a bow; person who strings bows|crescent moon|paper lantern with a bow-shaped handle
+弓張り月	ゆみはりづき		0	0	crescent moon
+弓張り提灯;弓張提灯	ゆみはりぢょうちん		0	0	paper lantern with bow-shaped handle
+弓勢	ゆんぜい		0	0	strength needed to pull back a bow
+弓箭	きゅうせん		0	0	bows and arrows; war
+靴脱ぎ;沓脱ぎ;沓脱	くつぬぎ		0	0	place where one can remove one's shoes before entering a house
+靴脱ぎ石;沓脱ぎ石	くつぬぎいし		0	0	stepping stone
+間切る	まぎる	5	0	0	to plow through (a wave) (plough); to tack (against the wind)
+間引く	まびく	5	1	0	to thin out (plants, seedlings, crops, etc.); to cull|to run on a curtailed schedule; to cut down; to reduce|to kill a newborn child (due to financial difficulties)
+間を開ける;間を空ける	まをあける;あいだをあける	1	0	0	to leave space (between)
+間を取る	あいだをとる	5	0	0	to take the middle (between the two); to split the difference
+間の宿	あいのしゅく		0	0	resting place between inn towns (Edo period); town situated between two post towns
+易損品	いそんひん		0	0	fragile article
+易を見る	えきをみる	1	0	0	to divine
+間髪を入れず;間髪をいれず;間髪を容れず	かんはつをいれず;かんぱつをいれず		0	0	immediately; instantly; with nary a pause; without a moment's delay
+ガキ共;餓鬼ども;餓鬼共	ガキども=ガキ共;がきども=餓鬼ども,餓鬼共		0	1	damn kids
+訓解	くんかい		0	0	interpretation; explanation
+渓声;谿声	けいせい		0	0	sound of a valley stream
+皓礬	こうばん		0	0	zinc sulfate heptahydrate; white vitriol
+梓匠	ししょう		0	0	cabinetmaker; woodworker
+梓に上せる	しにのぼせる	1	0	0	to bring (a book) into the world; to publish
+従因	じゅういん		0	0	secondary cause
+従節	じゅうせつ		0	0	subordinate clause
+従たる	じゅうたる		0	0	subordinate; secondary; junior; incidental
+従三位	じゅさんみ		0	0	second grade of the third rank of honor (honour)
+栓を抜く	せんをぬく	5	0	0	to uncork a bottle
+誓い交わす	ちかいかわす	5	0	0	to vow to each other
+誓いを立てる	ちかいをたてる	1	0	0	to make a vow; to take an oath
+逓降変圧器	ていこうへんあつき		0	0	step-down transformer
+逓次	ていじ		0	0	successively; in order
+間が良い;間がよい	まがよい	i	0	0	lucky
+やさしい文章;易しい文章	やさしいぶんしょう		0	0	easy (simple) writing
+弓なりになる;弓形になる	ゆみなりになる	5	0	0	to arch; to be curved; to become bow-shaped; to bend backward
+弓を引く	ゆみをひく	5	0	0	to draw a bow|to oppose; to defy; to disobey one's superiors; to rebel
+間隙比	かんげきひ		0	0	void ratio
+３０;三十;三〇;参拾;卅;丗	さんじゅう;みそ		5	0	thirty; 30
+間に	あいだに		0	0	while; during (the time when)
+訓練所	くんれんじょ;くんれんしょ		0	0	training school
+訓練生	くんれんせい		0	0	trainee
+三分の一;３分の１	さんぶんのいち		0	0	one third; a third part
+間仕切り;間じきり	まじきり		1	0	partition between two rooms; room divider; partition wall
+間氷期	かんぴょうき		0	0	interglacial period; interglacial; interglaciation
+頓に	とみに;とにに;とんに		0	0	suddenly; all at once; rapidly
+頓服薬;屯服薬	とんぷくやく		0	0	dose of medicine to be taken only once
+頓服;屯服	とんぷく		0	0	dose of medicine to be taken only once
+易	えき		1	0	type of cleromancy divination (described in the Book of Changes) performed with long sticks|The Book of Changes; Yijing; I Ching
+訓	くん;くに		4	0	native Japanese reading of a Chinese character|precept; lesson; one's teachings
+栓	せん		4	0	stopper; cork; plug; bung|tap; faucet; stopcock
+簓	ささら		0	0	bamboo whisk
+三本立て;３本立て	さんぼんだて		0	0	triple feature (e.g. movie)
+間接費	かんせつひ		0	0	overhead
+墓掘り	はかほり		0	0	gravedigger
+間違いない;間違い無い	まちがいない	i	4	0	certain; sure; doubtless|I have no doubt; You can depend on it; It's a safe bet
+撓む;橈む	たわむ	5	0	1	to bend; to warp|to lose heart
+撓わ;撓	たわわ		0	1	heavily laden (of a branch); sagging; drooping; bent low
+窓側	まどがわ		0	0	window-side
+間伐材	かんばつざい		0	0	timber from forest thinning; thinned wood
+間違え	まちがえ		0	0	mistake; error; blunder|accident; mishap; trouble|improper conduct (e.g. between man and woman); indiscretion
+訓令式ローマ字	くんれいしきローマじ		0	0	Kunrei-shiki romanization (romanisation); official kana romanization system
+合駒;合い駒;間駒	あいごま		0	0	piece placed to block opponent's check
+間食い	あいだぐい		0	0	eating between meals; snacking
+たわみ計;撓み計	たわみけい		0	0	deflectometer
+間質性	かんしつせい		0	0	interstitial
+杳として;沓として	ようとして		0	0	no information; no clue; completely unknown
+撓み	たわみ		0	1	bend; curvature; deflection
+易姓革命	えきせいかくめい		0	0	revolution (change of dynasty) decreed by Heaven when the incumbent emperor is found lacking in moral virtue (old Chinese political thought)
+餓死寸前	がしすんぜん		0	0	being on the verge of starvation; being about to starve
+弓馬槍剣	きゅうばそうけん		0	0	archery, horsemanship, spearsmanship, and swordsmanship; martial arts in general
+弓馬刀槍	きゅうばとうそう		0	0	archery, horsemanship, spearsmanship, and swordsmanship; martial arts in general
+訓民正音	くんみんせいおん		0	0	Hunmin-jongum; the Hankul (Hangul) alphabet (of Korea); the Onmun (Enmun)
+鼓腹撃壌	こふくげきじょう		0	0	(people) sing the praises (enjoy the blessings) of peace
+間断なく	かんだんなく		0	0	continuously; constantly; incessantly
+靴摺り;沓摺り	くつずり		0	0	door sill; threshold plate
+逓倍	ていばい		0	0	multiplication (e.g. of frequencies)
+逓倍器	ていばいき		0	0	multiplier (e.g. frequency)
+間が抜ける	まがぬける	1	0	0	to look stupid; to have a critical lack
+間尺	けんじゃく;ましゃく		0	0	measuring rope with 'ken' (182cm) marked; measurement
+間	かん		3	0	interval; period of time|among; between; inter-|good opportunity; chance|estrangement; discord; alienation|spy; secret agent
+間もない頃;間もないころ;間も無い頃;間も無いころ	まもないころ		0	0	in the early period (of something); at the beginning
+妓生	キーセン;キーサン;ぎせい		0	0	kisaeng (Korean female entertainer)
+飢えに苦しむ;餓えに苦しむ	うえにくるしむ	5	0	0	to suffer from hunger
+間投助詞	かんとうじょし		0	0	interjectory particle (e.g. "yo", "ne", "sa")
+間が悪い	まがわるい	i	0	0	embarrassed; awkward|unlucky; inopportune
+妓夫	ぎゅう;ぎふ		0	0	pimp; brothel tout
+	のです;のだ;んです;んだ		3	0	the expectation is that ...; the reason is that ...; the fact is that ...; the explanation is that ...
+間接喫煙	かんせつきつえん		0	0	passive smoking; secondhand smoke
+頓と	とんと		0	1	completely|not at all
+撓る	しなる;しわる	5	0	1	to bend; to warp; to yield|to be supple (e.g. bamboo, body); to be flexible; to be pliant
+撓う	しなう	5	0	1	to bend; to warp; to yield|to be supple (e.g. bamboo, body); to be flexible; to be pliant
+いとこ違い;従兄弟違い	いとこちがい		0	0	parent's cousin; first-cousin once removed
+間もない	まもない	i	0	0	after (practically) no time; immediately after; just|having no time to
+間を置く	まをおく;あいだをおく	5	0	0	to pause; to have a short intermission
+間違っても	まちがっても		0	0	never (even in error); never, ever; never, no matter what happens; by no means
+３カードモンテ	スリーカードモンテ		0	0	three-card monte (card game)
+ゲン直し;験直し;げん直し	ゲンなおし=ゲン直し;げんなおし=験直し,げん直し		0	0	improvement in one's luck; changing one's luck
+窓外放出	そうがいほうしゅつ		0	0	defenestration (throwing something or somebody out the window)
+墓泥棒	はかどろぼう		0	0	grave robber; grave robbing
+間が持てない	まがもてない		0	0	not knowing what to do with the time one has on one's hand
+間を持つ	まをもつ	5	0	0	to have a controlling presence; to have a certain aura
+鰓呼吸;えら呼吸	えらこきゅう		0	0	branchial respiration (breathing using gills)
+間に合っている	まにあっている	1	0	0	to already have enough; to already have what one needs|to be on time
+	ん		0	0	yes; yeah; uh huh|huh?; what?|not|'s; of; belonging to|at (place, time); in; on; during
+窓口販売	まどぐちはんばい		0	0	over the counter sales (often of financial packages)
+窓販	まどはん		0	0	over the counter sales (often of financial packages)
+間	けん		0	0	ken (6 shaku, approx. 1.818 m)|counter used to number the gaps between pillars
+訓仮名	くんがな		0	0	kanji used to represent syllables, based on their "kun" readings (prior to the advent of kana)
+蔓	つる		0	1	vine; bine; tendril; runner|bow; temple arm; sidepiece; lug arm|connections; contacts; influence; financial supporter
+従業者	じゅうぎょうしゃ		0	0	worker; employee; person being employed
+従軍慰安婦	じゅうぐんいあんふ		0	0	women working in military brothels (esp. those forced into prostitution as a form of sexual slavery by the Japanese military during WWII); (campaign) comfort women
+皓然;皎然	こうぜん		0	0	shining brightly; shining whitely
+弓偏	ゆみへん		0	0	kanji "bow" radical at left
+渓壑;谿壑	けいがく		0	0	ravine; chasm|ravenous desire; insatiable desire
+渓澗;谿澗	けいかん		0	0	mountain stream; valley
+渓水;谿水	けいすい		0	0	mountain stream; the water of a mountain stream
+渓泉;谿泉	けいせん		0	0	a spring that gushes forth from a valley
+輓近	ばんきん		0	0	lately; recently; in recent times
+蔓茘枝	つるれいし;ツルレイシ		0	1	bitter melon (Momordica charantia); bitter gourd
+頓悟	とんご		0	0	sudden enlightenment
+鰓蓋;エラ蓋;えら蓋	えらぶた=鰓蓋,えら蓋;さいがい=鰓蓋;エラぶた=エラ蓋;エラブタ		0	0	gill cover; operculum
+弓鋸;弓のこ	ゆみのこ		0	0	hacksaw
+弓作成	ゆみさくせい		0	0	bowyery; bow making; bowcraft
+間充織	かんじゅうしき		0	0	mesenchyme
+間葉	かんよう		0	0	mesenchyme
+３時のおやつ;三時のおやつ;三時のお八つ	さんじのおやつ		0	0	afternoon refreshment; afternoon tea
+弓筈;弓弭	ゆみはず;ゆはず		0	0	nock (of a bow)
+間接キス	かんせつキス		0	0	indirect kiss (e.g. drinking from a cup someone has just used)
+妓	ぎ		0	0	geisha
+蔓生	まんせい		0	0	creeping (i.e. growing along the ground, etc. similar to a vine)
+蔓性植物;つる性植物	まんせいしょくぶつ=蔓性植物;つるせいしょくぶつ		0	0	creeper (plant that grows along the ground, etc. similar to a vine)
+つる植物;蔓植物	つるしょくぶつ		0	0	creeper (creeping plant); trailer (trailing plant); climber (climbing plant); vine
+ん家;家	んち		0	1	's house; 's home
+３Ｄ映画	スリーディーえいが;さんディーえいが		0	0	3D movie
+３Ｄ映像	スリーディーえいぞう;さんディーえいぞう		0	0	3D image
+鰓孔	えらあな;さいこう		0	0	gill slit|pharyngeal slit
+鰓裂	さいれつ		0	0	gill slit
+撓める;橈める	たわめる	1	0	1	to bend (a piece of wood, etc.); to bow
+従	じゅう		0	0	subordinate; secondary; junior; incidental
+簓子	ささらこ;ささらのこ		0	0	notched bamboo rod rubbed with an implement similar to a bamboo whisk (used as a percussion instrument)|wooden vertical batten
+３Ｐ	さんピー		0	0	threesome (sexual activity)
+従位接続詞	じゅういせつぞくし		0	0	subordinating conjunction
+訓む	よむ	5	0	0	to pronounce kanji (using the native Japanese reading)
+間性	かんせい		0	0	intersex
+輓馬	ばんば		0	0	draft horse; cart horse
+三人乗り;３人乗り	さんにんのり		0	0	three people on the same vehicle (usu. bike)
+三回生;３回生	さんかいせい		0	0	third year (college) student; junior
+間怠っこい;間だるっこい	まだるっこい	i	0	1	slow; tedious; sluggish; dull|irritating
+間だるっこしい	まだるっこしい	i	0	1	slow; tedious; sluggish; dull|irritating
+間怠い;間だるい	まだるい	i	0	1	slow; tedious; sluggish; dull|irritating
+籬;間狭;笆;架	ませ		0	0	divider between boxes (i.e. for box seats) in a theatre, etc.
+３密;三密	さんみつ		0	0	three Cs; three conditions that facilitate the transmission of infectious diseases (closed spaces, crowds, and close contact)|three mysteries (Buddha's body, speech and mind)
+現の証拠;験の証拠	げんのしょうこ;ゲンノショウコ		0	1	Thunberg's geranium (Geranium thunbergii)
+窓拭き;窓ふき	まどふき		0	0	window cleaning
+従来技術	じゅうらいぎじゅつ		0	0	existing technology; conventional technology; prior art
+窓付き封筒	まどつきふうとう		0	0	window envelope; billing envelope
+窓付き	まどつき		0	0	window (e.g. in an envelope, box, etc.); aperture
+３Ｄ	スリーディー;さんディー		0	0	3D; three dimensional
+間隔計時機構	かんかくけいじきこう		0	0	interval timer
+間隔比率	かんかくひりつ		0	0	spacing ratio
+間隔文字	かんかくもじ		0	0	space character
+間合せ機能	まあわせきのう		0	0	inquiry function
+間接アドレス	かんせつアドレス		0	0	indirect address
+間接参照	かんせつさんしょう		0	0	indirect referencing
+間接色指定	かんせついろしてい		0	0	indirect colour specification
+間接発信	かんせつはっしん		0	0	indirect submission
+間接発進ポート	かんせつはっしんポート		0	0	indirect-submission port
+間接利用者	かんせつりようしゃ		0	0	indirect user
+従局	じゅうきょく		0	0	slave station
+従属コンパイル	じゅうぞくコンパイル		0	0	dependent compilation; separate compilation
+従属リスト	じゅうぞくリスト		0	0	dependence list
+従属局	じゅうぞくきょく		0	0	tributary station
+従来型銅線	じゅうらいがたどうせん		0	0	existing copper line
+窓表示域変換	まどひょうじいきへんかん		0	0	window; viewport transformation; viewing transformation
+従い	したがい		0	0	in accordance with; subordinate to
+間接選挙制	かんせつせんきょせい		0	0	indirect electoral system
+蔓梅擬	つるうめもどき;ツルウメモドキ		0	1	Celastrus orbiculatus
+間に合わす	まにあわす	5	0	0	to make something be done in time
+	んとする;んとす	s	0	0	to try to (do); to want to|to be about to (do, happen)
+従事者	じゅうじしゃ		0	0	someone engaged in a certain pursuit; practitioner; worker; employee
+皓々;皎々;晧々;皓皓;晧晧;皎皎	こうこう;きょうきょう=皎々,皎皎		0	0	bright (esp. of the moon)|broad and empty
+弓懸け;弓懸;弓掛け;弽;韘	ゆがけ		0	0	archer's glove (with a groove for pulling the string)
+蔓巻	つるまき;ツルマキ		0	1	zebra sole (Zebrias zebrinus)
+間細胞	かんさいぼう		0	0	interstitial cell
+鼓す	こす	5	0	0	to beat (a drum)|to pluck up courage
+鼓する	こする	s	0	0	to beat (a drum)|to pluck up courage
+躓き	つまずき		0	1	stumbling|failure; misstep
+間がない;間が無い	まがない	i	0	0	not long has passed since ...
+撓める	ためる	1	0	0	to bend; to train (e.g. a branch)
+弓引く	ゆみひく	5	0	0	to bend a bow; to shoot an arrow|to rise up against; to rebel against
+蔓穂	つるぼ;ツルボ		0	1	Scilla scilloides (species of squill)
+蔓苔桃	つるこけもも;ツルコケモモ		0	1	small cranberry (Vaccinium oxycoccos)
+験する	けんする	s	0	0	to attempt; to test; to try out
+	ムビラ;ンビラ		0	0	mbira
+従量	じゅうりょう		0	0	charging according to usage
+墓園;墓苑	ぼえん		0	0	cemetery; graveyard
+窓の桟	まどのさん		0	0	window frame; window sill
+間接受身	かんせつうけみ		0	0	indirect passive
+つる返し;蔓返し	つるがえし		0	1	digging up, removing sprouts from, and replanting tubers (esp. of the sweet potato) to make for a bigger end product
+三箇年;三カ年;三ヵ年;三ヶ年;三か年;三ケ年;３箇年;３カ年;３ヵ年;３ヶ年;３か年;３ケ年	さんかねん		0	0	triennial
+ゲン担ぎ;験担ぎ;げん担ぎ	ゲンかつぎ=ゲン担ぎ;げんかつぎ=験担ぎ,げん担ぎ		0	0	superstition; acting superstitiously (for good luck)
+３元材料	さんげんざいりょう		0	0	ternary material (e.g. semiconductor)
+窓口機関	まどぐちきかん		0	0	contact organization
+蔓竜胆	つるりんどう;ツルリンドウ		0	0	Tripterospermum japonicum
+間投	かんとう		0	0	interjection
+	んがため		0	0	in order to
+間の抜けた	まのぬけた		0	0	idiotic; dolt; bonehead
+三二年テーゼ;３２年テーゼ	さんじゅうにねんテーゼ		0	0	1932 Theses; Comintern policy documents urging overthrow of Japan's imperial and metayage systems
+間違い電話	まちがいでんわ		0	0	wrong number
+間違え電話	まちがえでんわ		0	0	wrong number
+んと欲す	んとほっす		0	0	to endeavor to; to aspire to
+葛;蔓	かずら;カズラ		0	0	creeping plant; creeper; vine; liana
+梓巫女	あずさみこ		0	0	female medium who summons spirits by sounding the string of a catalpa bow
+従来農法;從來農法	じゅうらいのうほう		0	0	traditional farming
+蔓荊	はまごう;ハマゴウ		0	1	beach vitex (Vitex rotundifolia); round-leaf vitex
+纓	えい		0	0	tail (of a traditional Japanese cap)|chinstrap
+訓言	くんげん		0	0	admonitory speech; words of admonition
+間切り;間切	まぎり		0	0	sailing windward
+鼓膜炎	こまくえん		0	0	tympanitis; myringitis
+鰓弓	さいきゅう		0	0	branchial arch; gill arch
+弓矢神道	ゆみやしんとう		0	0	Yumiya Shinto (Edo-period sect of Yoshida Shinto)
+窓貝	まどがい;マドガイ		0	0	windowpane oyster (Placuna placenta)
+弓場始め	ゆばはじめ		0	0	ceremony on the fifth day of the 10th lunar month in which the emperor would watch prize archery (Heian and Kamakura periods)|first firing of the bow (after the New Year or the reconstruction of the archery range (in military families))
+鰓弁	さいべん		0	0	gill lamella; branchial lamella; gill filament
+窓外投擲	そうがいとうてき		0	0	defenestration (throwing something or somebody out the window)
+鼓膜張筋	こまくちょうきん		0	0	tensor tympani muscle
+鼓索	こさく		0	0	chorda tympani
+験者	けんざ;けんじゃ		0	0	mountaineering ascetic; practitioner of mountain asceticism
+頓才	とんさい		0	0	wit
+間欠的;間歇的	かんけつてき		0	0	intermittent
+間質	かんしつ		0	0	stroma
+間柱	まばしら		0	0	stud; puncheon
+間擦疹	かんさつしん		0	0	intertrigo
+間に合い	まにあい		0	0	makeshift
+	んまい	i	0	0	delicious; appetizing; appetising
+訓誨	くんかい		0	0	giving guidance; explaining
+訓化	くんか		0	0	giving guidance; explaining
+訓み下し;読み下し	よみくだし		0	0	reading a text from start to finish|transliterating classical Chinese into Japanese
+弓	きゅう		0	0	bow (and arrow)|unit of distance to an archery target (approx. six feet)|unit of distance for land surveying (approx. eight feet)
+訓示規定	くんじきてい		0	0	advisory provision; discretionary provision
+頓首	とんしゅ;とんじゅ		0	0	respectfully yours|kowtowing; kowtow
+頓首再拝	とんしゅさいはい		0	0	respectfully yours
+間の狂言	あいのきょうげん		0	0	kyogen interlude; short scene during a noh play, performed by a kyogen actor (usu. explaining the play)
+徴;験	しるし		0	0	sign; indication; omen
+験	げん;けん		0	0	effect; efficacy|omen
+窓敷居	まどしきい		0	0	window-sill; window-ledge
+窓台	まどだい		0	0	window-sill; window-ledge
+墓に布団は着せられぬ	はかにふとんはきせられぬ		0	0	it is too late to show filial piety once your parents are dead
+間葉系細胞	かんようけいさいぼう		0	0	mesenchymal cell
+易々;易易	いい		0	0	easy; simple; plain
+易	い		0	0	easiness
+間接部門	かんせつぶもん		0	0	internal division; back-office section; indirect department
+間髪	かんぱつ;かんはつ		0	0	immediately; instantly; with nary a pause; without a moment's delay
+間葦	あいあし;アイアシ		0	1	Phacelurus latifolius (species of perennial grass)
+間紙	あいがみ;あいし		0	0	paper put between newly completed prints to prevent the ink from smudging; interleaf; slip sheet
+間銀;合銀	あいぎん		0	0	handling fee; commission
+間遮	あいしゃ		0	0	piece placed to block opponent's check; interposed piece
+間銭	あいせん		0	0	handling fee; commission
+間に立つ	あいだにたつ	5	0	0	to mediate; to intervene
+間の楔;合の楔;合いの楔	あいのくさび		0	0	wedge (for securing objects together)|tie; bond
+間の子船	あいのこぶね		0	0	semi-Western, semi-Japanese wooden sailing boat, popular during the latter half of the Meiji period and the Taisho period
+間の間;相の間	あいのま		0	0	room connecting the two main rooms of a building; intermediate room
+間日	まび;あいび		0	0	day off (between working days)|50th, 53rd, 55th or 59th day of the sexagenary cycle|non-fever day (when running an intermittent fever, e.g. malaria)
+相物;間物;合物	あいもの		0	0	fresh or dried fish preserved in salt
+蔓金梅	つるきんばい;ツルキンバイ		0	1	Potentilla yokusaiana (species of cinquefoil)
+従量制	じゅうりょうせい		0	0	measured rate system; cost charged by quantity; pay-as-you-go; pay-for-use
+３Ｄプリンタ;３Ｄプリンター	スリーディープリンタ=３Ｄプリンタ;スリーディープリンター=３Ｄプリンター		0	0	3D printer
+３次元コンピュータグラフィックス;三次元コンピュータグラフィックス	さんじげんコンピュータグラフィックス		0	0	3D computer graphics; 3DCG
+間期死	かんきし		0	0	interphase death
+飢え死に;餓え死に;飢死に;飢え死;飢死;饑死	うえじに;かつえじに		5	0	(death from) starvation; starving to death
+間接証拠	かんせつしょうこ		0	0	indirect evidence; circumstantial evidence
+間接正犯	かんせつせいはん		0	0	indirect principal offender; indirect perpetrator; principal offender in the second degree
+易行道	いぎょうどう		0	0	the easy way; attaining rebirth in the Pure Land through the vows of Amitabha (as opposed to one's own efforts)
+間違い探し	まちがいさがし		0	0	spot the difference (puzzle); photo hunt
+間奏	かんそう		0	0	interlude; intermezzo
+三十一日;３１日	さんじゅういちにち		3	0	thirty-first day of the month|thirty-one days
+三ツ星;三つ星;３つ星;三ッ星	みつぼし		0	0	three stars (shape)|three stars (rating)|Orion's belt; Chinese "Three Stars" constellation (one of the 28 mansions)
+間違いなく;間違い無く	まちがいなく		0	0	clearly; unmistakably; certainly; without a doubt
+	ン;うん;ん		0	0	some (at the start of a number in place of a digit)
+いとこ煮;従兄弟煮	いとこに		0	0	vegetables boiled in miso
+蔓性;つる性	つるせい		0	0	vine-like; climbing; creeping
+蔓質;蔓立ち	つるだち		0	0	vine-like; climbing; creeping
+墓域	ぼいき		0	0	cemetery area; land set aside for burial
+墓荒らし	はかあらし		0	0	grave-robbing
+弓は袋に太刀は鞘	ゆみはふくろにたちはさや		0	0	the world is at peace; bows in bags and swords in sheaths
+簓蜱	ささらだに;ササラダニ		0	1	moss mite (Oribatida spp.); box mite; beetle mite; oribatid mite
+易き	やすき		0	0	easiness; simpleness
+易きにつく;易きに付く	やすきにつく	5	0	0	to take the easy way out; to take the path of least resistance
+蔓紫	つるむらさき;ツルムラサキ		0	1	Malabar spinach (Basella alba); Indian spinach
+いとこ半;従兄弟半	いとこはん		0	0	first cousin once removed
+窓側席	まどがわせき		0	0	window seat
+間ずっと	あいだずっと		0	0	throughout; all through; right through
+撓める	いためる	1	0	0	to treat leather, sharkskin, etc. with glue and pound until hard
+栓の木;栓木	せんのき;センノキ		0	1	castor aralia (Kalopanax septemlobus); prickly castor oil tree
+間違いなし;間違い無し	まちがいなし		0	0	certain; sure; doubtless
+３Ｋ;三Ｋ	さんケー		0	0	difficult, dirty, and dangerous (work)|apartment with three bedrooms and a kitchen
+３Ｋ放射;三Ｋ放射	さんケーほうしゃ		0	0	3K radiation; cosmic background radiation
+間質細胞	かんしつさいぼう		0	0	interstitial cell; stromal cell
+窓間壁	そうかんへき		0	0	pier
+ガンマ分布;γ分布;Γ分布	ガンマぶんぷ		0	0	gamma distribution
+間章	かんしょう		0	0	interlude; intermission|insert chapter; special chapter
+間がいい	まがいい	i	0	0	lucky
+撓やか	たわやか		0	1	flexible; pliant; pliable; supple
+従属栄養	じゅうぞくえいよう		0	0	heterotrophy
+撓曲	とうきょく		0	0	flexure
+弓奏楽器	きゅうそうがっき		0	0	bowed stringed instrument
+間が持たない	まがもたない		0	0	not knowing what to do with the time one has on one's hand
+かずら橋;蔓橋	かずらばし		0	0	vine bridge; suspension bridge made from vines
+墓じまい	はかじまい		0	0	dismantling a (family) tomb
+蔓人参	つるにんじん;ツルニンジン		0	1	deodeok (Codonopsis lanceolata); todok
+蔓荒布	つるあらめ;ツルアラメ		0	1	Ecklonia stolonifera (edible species of brown algae)
+３ＰＬ	スリーピーエル;さんピーエル		0	0	third-party logistics; 3PL
+沓取り;沓取	くつとり		0	0	footwear carrier; servant who carried his master's footwear
+沓持ち;沓持	くつもち		0	0	footwear carrier; servant who carried his master's footwear|professional jester
+従軍牧師	じゅうぐんぼくし		0	0	military chaplain
+間を持たす	まをもたす	5	0	0	to fill in time; to stall (e.g. an audience)
+間を持たせる	まをもたせる	1	0	0	to fill in time; to stall (e.g. an audience)
+間に入る	あいだにはいる	5	0	0	to act as an intermediary; to step in; to come between; to intervene
+３路スイッチ;三路スイッチ	さんろスイッチ		0	0	two-way switch (UK); three-way switch (US)
+エラ張り;えら張り;鰓張り	エラばり=エラ張り;えらばり=えら張り,鰓張り		0	0	being square-jawed
+エラが張る;えらが張る;鰓が張る	エラがはる=エラが張る;えらがはる=えらが張る,鰓が張る	5	0	0	to be square-jawed
+エラ骨;えら骨;鰓骨	エラぼね=エラ骨;えらぼね=えら骨,鰓骨;さいこつ=鰓骨		0	0	jawbone; mandible|branchial arches (in fish); gill arches
+蔓脚類	まんきゃくるい;つるあしるい		0	0	Cirripedia; barnacles
+３９	さんきゅう		0	0	thank you
+贓物;賍物	ぞうぶつ;ぞうもつ		0	0	stolen goods
+贓品;賍品	ぞうひん		0	0	stolen goods
+３Ｄプリント	スリーディープリント		0	0	3D printing
+３Ｄ印刷機	スリーディーいんさつき		0	0	3D printer
+３Ｄ眼鏡;３Ｄメガネ	スリーディーめがね=３Ｄ眼鏡;スリーディーメガネ=３Ｄメガネ		0	0	3D glasses
+３Ｄグラス	スリーディーグラス		0	0	3D glasses
+３Ｄ酔い	スリーディーよい		0	0	virtual reality sickness; 3D sickness
+３Ｄカメラ	スリーディーカメラ		0	0	3D camera; stereo camera
+３Ｄテレビ	スリーディーテレビ		0	0	3D television
+３Ｄグラフィックス	スリーディーグラフィックス		0	0	3D graphics
+３Ｄプロジェクションマッピング	スリーディープロジェクションマッピング;スリーディー・プロジェクション・マッピング		0	0	3D projection mapping; projection mapping
+靴新しと雖も首に加えず;沓新しと雖も首に加えず	くつあたらしといえどもくびにくわえず		0	0	there must be a clear distinction between the upper and lower classes; even new shoes must not be worn on the head
+栓子	せんし		0	0	embolus
+栓塞	ぜんそく		0	0	embolus
+一向;頓	ひたぶる		0	1	determined; single-minded; intent; desperate
+間主観性	かんしゅかんせい		0	0	intersubjectivity
+間主観的	かんしゅかんてき		0	0	intersubjective
+	ンゴ		0	0	indicates failure, regret, etc.
+鰓板	さいばん		0	0	gill plate; branchial plate; gill lamella; branchial lamella
+餓鬼んちょ	がきんちょ;ガキンチョ;ガキんちょ		0	1	brat; kid; urchin; little devil
+涓滴岩を穿つ	けんてきいわをうがつ		0	0	slow but steady wins the race; constant effort will result in success; constant dripping wears away a stone
+間引き菜	まびきな		0	0	vegetable thinnings (for salad)
+易者身の上知らず	えきしゃみのうえしらず		0	0	people don't know themselves as well as they know others; even if you know what will happen to others, you don't know what will happen to yourself; a fortune teller can't tell their own future
+撓り	しなり		0	1	bending; warping; flexibility; pliability
+撓;萎;撓り	しおり		0	0	interpenetration of spirit between the poet and nature in a haiku
+餓虎	がこ		0	0	starving tiger
+	んな		0	0	such (about the actions of the listener, or about ideas expressed or understood by the listener); like that; that sort of
+従国	じゅうこく		0	0	dependency; appanage
+間接フリーキック	かんせつフリーキック		0	0	indirect free kick (soccer)
+逓信大臣	ていしんだいじん		0	0	Minister of Communications and Transportation (1885-1949)
+ばんえい競馬;輓曳競馬	ばんえいいけいば		0	0	ban'ei; form of horse racing in which draft horses pull heavy sleds up sand ramps
+	んで		0	0	and then; and so; and; so then
+３Ｌ	スリーエル		0	0	XXL (clothing size)
+３高;三高	さんこう		0	0	being highly educated, having a high salary and being tall; three highs|high-valued yen, high stock prices and high land prices (usu. in reference to the Bubble Era)
+従軍記章	じゅうぐんきしょう		0	0	service medal; war medal
+つる割病;蔓割れ病	つるわれびょう		0	0	Fusarium wilt
+間接自慢	かんせつじまん		0	0	indirect bragging (esp. on social media; by casually showing off something bragworthy as if it were unintended)
+弓兵	きゅうへい		0	0	archer; bowman; bow-wielding soldier|crossbow soldier
+間取り図	まどりず		0	0	floor plan
+３／４カップ;４分の３カップ	よんぶんのさんカップ		0	0	3/4 cup (bra)
+３／４カップブラ;４分の３カップブラ;３／４カップ・ブラ;４分の３カップ・ブラ	よんぶんのさんカップブラ		0	0	3/4 cup bra
+鰓嚢	さいのう;えらぶくろ		0	0	gill sac; branchial sac; branchial pouch; inner branchial groove
+屯食;頓食	とんじき;とじき		0	0	egg-shaped glutinous rice ball (Heian, Kamakura periods); tray or container for serving rice balls
+	ちわ;ちわっ;ちわー;んちわ;にちわ;んちわー;にちわー		0	0	hello; hi
+三色パン;３色パン	さんしょくパン		0	0	sweet bread with three different fillings
+	ンドゥイヤ;ンドゥーヤ		0	0	'nduja (spreadable salami); nduja
+	ンジャメナ;ヌジャメナ;ウンジャメナ;エンジャメナ		0	0	N'Djamena (Chad)
+易疲労	いひろう		0	0	getting tired easily
+弓使い	ゆみづかい		0	0	bowing (a string instrument)
+弓使い	ゆみつかい		0	0	archer (character, in anime, video games, etc.); bowman
+	んん;んー		0	0	hm; um|huh?; what?|nuh-uh; no
+つる薔薇;ツル薔薇;蔓薔薇;蔓バラ;蔓ばら	つるバラ=蔓バラ;つるばら=つる薔薇,蔓薔薇,蔓ばら;ツルばら=ツル薔薇;ツルバラ		0	1	climbing rose; rambling rose
+間髪入れず;間髪いれず;間髪容れず	かんはついれず;かんぱついれず		0	0	immediately; instantly; with nary a pause; without a moment's delay
+間を裂く	あいだをさく	5	0	0	to estrange (two friends); to come between (two people); to drive a wedge
+訓練場	くんれんじょう		0	0	training range; training grounds; training area
+易感染	いかんせん		0	0	susceptibility to infection; lack of resistance to infection
+撓角法	とうかくほう		0	0	slope deflection method
+撓み角法;たわみ角法	たわみかくほう		0	0	slope deflection method
+頓呼法	とんこほう		0	0	apostrophe (figure of speech)
+頓用	とんよう		0	0	single use; single dose; one-off use
+誓い合う	ちかいあう	5	0	0	to make a joint vow; to swear together; to pledge
+墓上	ぼじょう		0	0	on a grave; by a grave
+墓室	ぼしつ		0	0	burial chamber
+頓	とみ;とん;とに		0	0	attaining enlightenment in one effort (without ascetic practices, etc.)
+鼓楼	ころう;くろう		0	0	temple tower housing a drum for marking the passing of time
+三等海佐;３等海佐	さんとうかいさ		0	0	lieutenant-commander (JMSDF)
+三等空曹;３等空曹	さんとうくうそう		0	0	staff sergeant (JASDF)
+三等陸佐;３等陸佐	さんとうりくさ		0	0	major (JGSDF)
+三等陸尉;３等陸尉	さんとうりくい		0	0	second lieutenant (JGSDF)
+三等陸曹;３等陸曹	さんとうりくそう		0	0	sergeant (JGSDF); sergeant second class
+間延びした	まのびした		0	0	slow; dull; stupid; sluggish
+従量料金	じゅうりょうりょうきん		0	0	meter rate; usage charge
+弓取り	ゆみとり		0	0	bow-twirling ceremony at the end of a day of sumo wrestling
+三次会;３次会	さんじかい		0	0	after-afterparty; third party of the night
+訓練機	くんれんき		0	0	trainer aircraft
+誓書	せいしょ		0	0	written oath
+間知石	けんちいし		0	0	wedge-shaped stone used in stone walls; square stone narrowing at one end
+間知ブロック	けんちブロック		0	0	wedge-shaped concrete block used to construct walls; square concrete block narrowing at one end
+従属的	じゅうぞくてき		0	0	subordinate; dependent; subsidiary; subservient
+誓書	せいしょ		0	0	written oath
+間雲;閑雲	かんうん		0	0	gently floating clouds
+３Ｎ	スリーエン		0	0	no complaints, no returns, no cancellations
+３秒ルール;三秒ルール	さんびょうルール		0	0	three-second rule (food hygiene myth)
+３つの密;三つの密	みっつのみつ		0	0	three Cs; three conditions that facilitate the transmission of infectious diseases (closed spaces, crowds, and close contact)
+まん延防止等重点措置;蔓延防止等重点措置	まんえんぼうしとうじゅうてんそち		0	0	semi-state of emergency coronavirus measures
+まん防;蔓防	まんぼう		0	0	semi-state of emergency coronavirus measures

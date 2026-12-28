@@ -1,0 +1,2846 @@
+	ヽ		0	0	repetition mark in katakana
+明白;偸閑;白地	あからさま		0	1	plain; frank; candid; open
+擽ったい;擽ぐったい	くすぐったい	i	5	1	ticklish|embarrassing
+擽る;擽ぐる	くすぐる	5	5	1	to tickle|to tickle (one's curiosity, vanity, etc.); to arouse; to appeal to; to flatter|to make laugh; to amuse; to entertain
+白口	しろぐち;シログチ		0	1	silver white croaker (Pennahia argentata); silver croaker; white croaker
+好き者	すきもの		0	0	dilettante; lecher; nymphomaniac
+	ぼちゃん;ぽちゃん		0	0	splash; plop
+	ぼりぼり;ぽりぽり		0	0	munching; crunching|scratching (an itch)
+	ぽかぽか;ポカポカ;ぽっかぽか;ポッカポカ		5	0	pleasantly warm; nice and warm|repeatedly (hitting someone); again and again; over and over
+	ぽかん;ポカン;ぱかん;パカン		5	0	vacantly; blankly; absentmindedly|openmouthed; with one's mouth wide-open; gaping; flabbergasted|with a whack; with a thump
+	ポコチン;ぽこちん		0	0	willy; penis
+	ポタポタ;ぽたぽた;ボタボタ;ぼたぼた;ぼとぼと;ボトボト;ポトポト;ぽとぽと		5	0	dripping; trickling; drop by drop; in drops|wet and heavy (snow, clay, etc.)
+ポタポタ落ちる;ぽたぽた落ちる	ポタポタおちる=ポタポタ落ちる;ぽたぽたおちる=ぽたぽた落ちる	1	0	0	to fall in drops; to drip down; to trickle down
+	ぽちゃぽちゃ;ちゃぽちゃぽ;ぼちゃぼちゃ;ぴちゃぴちゃ;パチャパチャ;チャポチャポ;バチャバチャ;ピチャピチャ		0	0	splashing (water)|chubby (and cute); plump
+	ぽっきり		0	0	snappingly; with a snap|merely ...; having just ...
+	ぽってり		0	0	plump; fat; thick (e.g. curry); full (e.g. lips)
+	ぽつぽつ		0	0	dots; spots|bit by bit; little by little; gradually|here and there; scattered; dotted|in drops; (falling) lightly
+	ぽろぽろ;ポロポロ		0	0	in large drops
+ポン引き;ぽん引き	ポンびき=ポン引き;ポンぴき=ポン引き;ぽんびき=ぽん引き;ぽんぴき=ぽん引き		0	0	tout; swindler; con-man|pimp
+カルメ焼き;カルメ焼;軽目焼	カルメやき		0	0	honeycomb toffee; sponge toffee; foam candy from heated brown sugar mixed with baking soda
+白耳義	ベルギー		3	1	Belgium
+飛竜;白竜;剗竜;划竜	ペーロン		0	0	dragon boat (long 22-person canoe used for racing); races with such boats
+	ポーカー		3	0	poker
+	ポーカーフェイス;ポーカーフェース;ポーカー・フェイス;ポーカー・フェース		0	0	poker face
+	ポーク		0	0	pork
+	ポークカツ;ポーク・カツ		0	0	pork cutlet
+	ポークカツレツ;ポーク・カツレツ		0	0	pork cutlet
+	ポークソテー;ポーク・ソテー		0	0	pork saute
+	ポークチョップ;ポーク・チョップ		0	0	pork chop
+	ポーセリン;ポーセレン;ポースレン		0	0	porcelain
+	ポーズ;ポース		3	0	pose|pause
+	ポーター		3	0	porter
+	ポータビリティ;ポータビリティー		0	0	portability
+	ポータブル		3	0	portable
+	ポーチ;パウチ		3	0	porch|pouch
+	ポート		3	0	port
+	ポートタワー;ポート・タワー		0	0	port tower
+	ポートフォリオ		3	0	portfolio
+	ポートワイン;ポート・ワイン		0	0	port wine
+	ポーラー;ポーラ;ポーラル		0	0	polar
+	ポーラータイ;ポーラー・タイ		0	0	bolo tie; bola tie; shoestring necktie
+波蘭	ポーランド		0	1	Poland
+ポーランド語	ポーランドご		0	0	Polish (language)
+	ポーリング		0	0	polling
+	ポール;ポル		3	0	pole|poll
+	ポア		0	0	death (Aum Shinrikyou term)
+	ポイズン		0	0	poison
+	ポインタ;ポインター		0	0	pointer (dog breed); English pointer|pointer (rod); pointing stick|(mouse) pointer; mouse cursor|pointer (programming)
+	ポインティング		0	0	pointing
+	ポイント		3	0	point|points (of a railway); switch
+	ポイントアンドシュート;ポイント・アンド・シュート		0	0	point and shoot
+	ポイントオブビュー;ポイント・オブ・ビュー		0	0	point of view
+	ポイントゲッター;ポイント・ゲッター		0	0	point getter; high scorer
+	ポイントサイズ;ポイント・サイズ		0	0	point size
+	ポエジー		0	0	poetry
+	ポエティカル		0	0	poetical
+	ポエティック		0	0	poetic
+	ポエトリー		0	0	poetry
+	ポエム		3	0	poem
+	ポケッタブル		0	0	pocketable
+	ポケット		5	0	pocket
+	ポケットコンピューター;ポケットコンピュータ;ポケット・コンピューター;ポケット・コンピュータ		0	0	pocket computer; pocket PC
+	ポケットサイズ		3	0	pocket-size
+	ポケットベル;ポケット・ベル		3	0	pager; beeper
+	ポケットマネー;ポケット・マネー		3	0	pocket money
+	ポシビリティー		3	0	possibility
+	ポジ		0	0	positive (photography)
+	ポシェット;ポジェット		3	0	pochette; pouch (usu. hung from the shoulder by a long cord)
+	ポジショニング		3	0	positioning
+	ポジション		3	0	position
+	ポジティブ;ポジティヴ		3	0	positive (e.g. thinking)|positive (photography)|positive (electrical polarity)
+	ポジトロン		0	0	positron
+ＰＯＳシステム	ポスシステム;ピーオーエスシステム		0	0	point of sales system; POS system
+	ポスター;ポスタ		5	0	poster
+	ポスターカラー;ポスター・カラー		0	0	poster color; poster colour
+	ポスターセッション;ポスター・セッション		0	0	poster session
+	ポスターバリュー;ポスター・バリュー		0	0	poster value
+	ポスト		5	0	postbox; mailbox; mail box; pillar box|post; position|post (e.g. goalpost)|post- (e.g. post-Cold War)
+	ポストイット		0	0	Post-it®; Post-it note; sticky note
+	ポストオフィス;ポスト・オフィス		0	0	post office
+	ポストカード		0	0	postcard
+	ポストシーズン		0	0	post-season
+	ポストスクリプト		0	0	postscript
+	ポストドク;ポスドク		0	0	postdoc; postdoctoral fellow; postdoctoral researcher
+	ポストプロセス		0	0	post-process
+	ポストマスタ;ポストマスター		0	0	postmaster
+	ポストモダン;ポスト・モダン		0	0	postmodern|postmodernism
+	ポタージュ		3	0	potage (thick soup)
+	ポタリ;ぽたり		0	0	drip; fall drop-by-drop|suddenly (of drops of water)
+	ポタリング		0	0	bicycling around aimlessly; taking a long comfortable bicycle ride
+	ポット		5	0	pot (esp. teapot, coffee-pot)|vacuum bottle; thermos flask
+	ポップ		3	0	pop|signage; display; billboard (as used to decorate arcade games)
+	ポップアート;ポップ・アート		3	0	pop art
+	ポップアップ		0	0	pop-up
+	ポップアップウィンドウ;ポップアップウインドウ;ポップアップ・ウィンドウ;ポップアップ・ウインドウ		0	0	pop-up window
+	ポップカントリー;ポップ・カントリー		0	0	pop country
+	ポップグループ;ポップ・グループ		0	0	pop (music) group
+	ポップゴスペル;ポップ・ゴスペル		0	0	pop gospel
+	ポップジャズ;ポップ・ジャズ		0	0	pop jazz
+	ポップス		3	0	pop music; popular music
+	ポップフライ;ポップ・フライ		0	0	pop fly
+	ポテト		3	0	potato|French fries; chips; fried potato|sweet potato
+	ポテトチップ;ポテト・チップ		0	0	potato chip
+	ポテトチップス;ポテト・チップス		3	0	potato chips; potato crisps
+	ポテトフライ;ポテト・フライ		0	0	fried potato; French fries; chips
+	ポテンシャル		3	0	potential
+	ポテンツ		0	0	potency
+	ポトフ		3	0	pot-au-feu
+	ポニーテール;ポニーテイル		3	0	ponytail
+	ポピー;ポッピー		0	0	poppy
+	ポピュラー		3	0	popular
+	ポピュラーミュージック;ポピュラー・ミュージック		0	0	popular music
+	ポピュラリティー;ポピュラリティ		0	0	popularity
+	ポピュリズム;ポピュリスム		0	0	populism (politics)|populism; literary movement in France that emerged in the 1930s
+	ポピュレーション		0	0	population
+	ポプリ		3	0	potpourri
+	ポプリン		0	0	poplin
+	ポマト		0	0	pomato; cross of a tomato and a potato
+	ポメラニアン		0	0	Pomeranian
+	ポラリス		0	0	Polaris (star in the constellation Ursa Minor); Alpha Ursae Minoris; the North Star|UGM-27 Polaris (nuclear submarine-launched ballistic missile)
+	ポラロイドカメラ;ポラロイド・カメラ		0	0	Polaroid camera
+ポラロイド写真	ポラロイドしゃしん		0	0	Polaroid picture
+	ポリ		2	0	poly-|polyethylene|police|polyphonic
+	ポリープ;ポリプ		3	0	polyp|polyp
+	ポリアミド		0	0	polyamide
+	ポリエステル		0	0	polyester
+	ポリエチレン		3	0	polyethylene
+	ポリオ		3	0	polio
+	ポリオウイルス		0	0	poliovirus
+	ポリグラフ		0	0	polygraph; lie detector
+	ポリゴン		0	0	polygon
+	ポリシー;ポリシ		3	0	policy
+	ポリス		3	0	police|polis (ancient Greek city state)|-city
+	ポリスアカデミー;ポリス・アカデミー		0	0	police academy
+	ポリスコート;ポリス・コート		0	0	police court
+	ポリスチレン		0	0	polystyrene
+	ポリスチロール		0	0	polystyrol
+	ポリセントリズム		0	0	polycentrism
+	ポリッシュリムーバー;ポリッシュ・リムーバー		0	0	polish remover
+	ポリティカルアパシー;ポリティカル・アパシー		0	0	political apathy
+	ポリティカルフィクション;ポリティカル・フィクション		0	0	political fiction
+	ポリティシャン		0	0	politician
+	ポリティクス;ポリティックス		0	0	politics
+	ポリネシア		3	0	Polynesia
+	ポリファーマシー		0	0	polypharmacy
+	ポリフォニー		0	0	polyphony
+	ポリプロピレン		3	0	polypropylene
+	ポリマー		3	0	polymer
+	ポリモーフィズム;ポリモルフィズム;ポリモフィズム		0	0	polymorphism
+	ポリューション		0	0	pollution
+	ポルカ		3	0	polka
+	ポルカドット;ポルカ・ドット		0	0	polka dot
+葡萄牙	ポルトガル		3	1	Portugal
+ポルトガル語	ポルトガルご		0	0	Portuguese (language)
+	ポルノ		3	0	pornography; porn; porno
+	ポルノグラフィー;ポルノグラフィ		0	0	pornography
+	ポレミック		0	0	polemic
+	ポロ		3	0	polo
+	ポロニウム		0	0	polonium (Po)
+	ポロネーズ		0	0	polonaise
+	ポンチョ		0	0	poncho
+	ポンド		3	0	pound (unit of weight)|pound (currency); pound sterling|pond
+	ポンプ		3	0	pump
+	ポンポン;ぽんぽん		3	0	pompon; pompons; bobbles|tummy; tumtum|bang-bang; pop-pop; tap-tap|without reservation; unreservedly; snappishly; outspokenly
+引く;曳く;牽く	ひく	5	5	0	to pull; to tug; to lead (e.g. a horse)|to draw (attention, sympathy, etc.); to attract (e.g. interest)|to draw back (e.g. one's hand); to draw in (one's chin, stomach, etc.); to pull in|to draw (a card, mahjong tile, etc.)|to draw (a line, plan, etc.)
+厭き性;飽き性	あきしょう		0	0	fickle nature; flighty temperament; inconstant person
+楽	らく		6	0	comfort; ease; relief; (at) peace|easy; simple; without trouble; without hardships|(economically) comfortable|raku pottery|sukha (happiness)
+楽しい;愉しい;娯しい	たのしい	i	6	0	enjoyable; fun; pleasant; happy
+楽しみ;愉しみ	たのしみ		7	0	enjoyment; pleasure; diversion; amusement|anticipation; looking forward to
+楽しみにする	たのしみにする	s	0	0	to look forward to something
+楽しむ;愉しむ;楽む	たのしむ	5	6	0	to enjoy (oneself)
+楽員	がくいん		0	0	bandsman
+楽園	らくえん		4	0	paradise; Eden; Elysium
+楽屋	がくや		4	0	dressing room; green room; backstage|behind the scenes; the inside; inside affairs
+楽観	らっかん		5	0	optimism; taking an optimistic view
+楽観的	らっかんてき		7	0	optimistic; hopeful
+楽観論	らっかんろん		0	0	optimism
+楽器	がっき		7	0	musical instrument
+楽器演奏者	がっきえんそうしゃ		0	0	(musical) instrumentalist
+楽曲	がっきょく		4	0	musical composition; tune
+楽劇	がくげき		1	0	musical play; opera
+楽士	がくし		0	0	musician; bandsman
+楽勝	らくしょう		1	0	easy victory; walkover|easy peasy; child's play; cakewalk; walk in the park
+楽章	がくしょう		4	0	(musical) movement
+楽想	がくそう		0	0	melodic subject; theme; motif
+楽隊	がくたい		1	0	band; orchestra
+楽団	がくだん		4	0	orchestra; band
+楽天	らくてん		1	0	optimism
+楽天家	らくてんか		1	0	optimist; easy-going person
+楽天主義	らくてんしゅぎ		0	0	optimism
+楽天主義者	らくてんしゅぎしゃ		0	0	optimist
+楽天的	らくてんてき		6	0	optimistic
+楽譜	がくふ		6	0	score; sheet music
+贋金;偽金	にせがね		0	0	counterfeit money
+贋首;偽首	にせくび		0	0	falsified severed head
+汽車	きしゃ		6	0	train (esp. long distance train)|steam train
+汽車賃	きしゃちん		0	0	train fare
+汽水	きすい		0	0	brackish water
+汽船	きせん		6	0	steamship; steamboat; steamer
+汽笛	きてき		6	0	steam whistle
+偽;贋	にせ		7	0	imitation; fake; phony; counterfeit|pseudo-
+偽り;詐り	いつわり		1	0	lie; falsehood; fiction; fabrication
+偽り語る	いつわりかたる	5	0	0	to speak falsely
+偽り者	いつわりもの		0	0	impostor; liar
+偽り誓う	いつわりちかう	5	0	0	to swear falsely
+偽る;詐る;譃わる	いつわる	5	1	0	to lie; to cheat; to pretend; to feign|to trick; to deceive
+偽悪	ぎあく		0	0	pretense of evil; pretence of evil
+偽印;贋印	ぎいん=偽印;にせいん		0	0	forged seal
+偽学	ぎがく		0	0	false science; science out of line with the world of thought
+偽計	ぎけい		0	0	deceptive plan
+偽言	ぎげん		0	0	falsehood
+偽作	ぎさく		0	0	apocryphal work; forgery; spurious article
+偽史	ぎし		0	0	falsified history
+疑似症;偽似症	ぎじしょう		0	0	suspected case (disease)
+偽者;贋者	にせもの		0	0	impostor; imposter; pretender; liar
+偽書	ぎしょ		0	0	spurious letter; apocryphal book; forgery
+偽称	ぎしょう		0	0	assuming a false name
+偽証	ぎしょう		4	0	false evidence; perjury; false testimony
+偽証罪	ぎしょうざい		0	0	crime of perjury
+偽証者	ぎしょうしゃ		0	0	perjurer; false witness
+偽性;偽製	ぎせい		0	0	pseudo; fake; imitation
+偽誓	ぎせい		0	0	perjury; false oath
+偽善	ぎぜん		1	0	hypocrisy
+偽善者	ぎぜんしゃ		0	0	hypocrite; dissembler; wolf in sheep's clothing; fox in a lamb's skin
+偽造	ぎぞう		7	0	forgery; falsification; fabrication; counterfeiting
+偽造罪	ぎぞうざい		0	0	forgery
+偽電	ぎでん		0	0	false telegram
+偽妊娠	ぎにんしん		0	0	false pregnancy; phantom pregnancy; pseudopregnancy
+偽版	ぎはん		0	0	pirated edition
+偽筆	ぎひつ		0	0	forged handwriting; plagiarism
+偽報	ぎほう		0	0	false report
+偽本	ぎほん		0	0	spurious book; forgery
+偽名	ぎめい		1	0	false name; alias; assumed name; pseudonym
+偽薬;擬薬	ぎやく		0	0	inactive placebo; placebo
+軽い	かるい;かろい	i	6	0	light (i.e. not heavy); feeling light (i.e. offering little resistance, moving easily)|light (i.e. of foot); effortless; nimble; agile|non-serious; minor; unimportant; trivial|slight; small; gentle; soft|easy; simple
+軽んじる	かろんじる	1	1	0	to look down on; to make light of
+軽音楽	けいおんがく		1	0	light music; popular music
+軽歌劇	けいかげき		0	0	light opera
+軽快	けいかい		6	0	light (of movements); nimble; sprightly; springy|light-hearted; cheerful; buoyant; jaunty|taking a turn for the better (of an illness); receding of symptoms; recovery; convalescence
+軽機	けいき		0	0	light machine gun
+軽機関銃	けいきかんじゅう		1	0	light machine gun
+軽気球	けいききゅう		0	0	dirigible balloon
+軽騎兵	けいきへい		0	0	light cavalry
+軽挙妄動	けいきょもうどう		0	0	rash and blind act
+軽業	かるわざ		0	0	acrobatics; risky undertaking
+軽金属	けいきんぞく		1	0	light metals
+軽減	けいげん		5	0	abatement; reduction
+軽口	かるくち		1	0	talkative; loose-lipped; persiflage; frivolous talk
+軽工業	けいこうぎょう		1	0	light industry
+軽視	けいし		6	0	making light of; thinking little of; slighting; belittling
+軽傷	けいしょう		7	0	minor injury
+軽少	けいしょう		0	0	trifling; slight
+軽焼き	かるやき		0	0	wafer
+軽症	けいしょう		1	0	minor illness
+軽食	けいしょく		1	0	light meal
+軽震	けいしん		4	0	weak earthquake
+軽水炉	けいすいろ		0	0	light-water reactor
+軽石	かるいし		1	0	pumice stone
+軽装	けいそう		1	0	light clothing; dressing light|light equipment; light armaments
+軽度	けいど		1	0	slight (degree); light
+軽輩	けいはい		0	0	underling
+軽薄	けいはく		6	0	frivolous; flippant; superficial; shallow
+軽犯罪	けいはんざい		1	0	minor offence; minor offense; misdemeanor; misdemeanour
+軽侮	けいぶ		0	0	contempt; scorn
+軽蔑;軽べつ	けいべつ		6	0	scorn; disdain; contempt
+軽便	けいべん;けいびん		0	0	handy; convenient; simple; portable|narrow-gauge railway; light railway
+軽妙	けいみょう		4	0	light and easy; lambent; clever; witty
+軽油	けいゆ		4	0	diesel oil; gas oil|light oil
+軽輸送ヘリコプター	けいゆそうヘリコプター		0	0	light transport helicopter
+軽率;軽卒	けいそつ		6	0	rash; thoughtless; careless; hasty
+軽量	けいりょう		5	0	light weight
+軽労働	けいろうどう		0	0	light labor; light labour
+軽佻浮薄	けいちょうふはく		0	0	frivolity; levity; shallowness; superficiality
+牽引;けん引	けんいん		0	0	traction; towing; hauling; pulling|driving (e.g. economic growth)
+牽引車	けんいんしゃ		0	0	tractor; towing vehicle|driving force; leading role
+牽引力	けんいんりょく		0	0	pulling power
+牽強	けんきょう		0	0	distortion of facts
+牽強付会	けんきょうふかい		0	0	farfetched (argument, opinion); forced (sense, view); strained (interpretation); distorted
+牽制;けん制	けんせい		0	0	check; keeping in check; restraint; curbing|containment (of enemy forces); diversionary action; feint operation; show of force|pickoff throw; holding a runner on base
+牽制球;けん制球;けんせい球	けんせいきゅう		0	0	pickoff attempt; throw to check a runner
+牽束	けんそく		0	0	restraint; being exclusively absorbed in something
+牽連	けんれん		0	0	related to
+厚遇;好遇	こうぐう		1	0	cordial welcome; hearty welcome; kind treatment; hospitality
+いい加減;好い加減;好加減	いいかげん		5	0	irresponsible; perfunctory; careless|lukewarm; half-baked; halfhearted; vague|reasonable; moderate|considerably; quite; rather; pretty
+好き	すき		5	0	liked; well-liked; favourite; favorite|in love (with); loved; romantically interested (in)|faddism; eccentricity|the way one likes; (as) it suits one|refined taste; elegant pursuits
+好き嫌い	すききらい		6	0	likes and dislikes; pickiness (about food); choosiness; fussiness
+好き勝手	すきかって		0	0	doing whatever one pleases
+好く	すく	5	0	0	to like; to love; to be fond of
+好ましい	このましい	i	7	0	nice; likeable; desirable
+好み	このみ		7	0	liking; taste; choice
+好みにより	このみにより		0	0	depending on one's preference
+好む	このむ	5	6	0	to like; to prefer
+好意	こうい		7	0	kindness; favor; favour; friendliness|goodwill; affection; liking (for someone); love
+好餌	こうじ		0	0	bait; decoy; lure|easy prey; easy victim; sucker
+好演	こうえん		1	0	good performance
+好学	こうがく		0	0	love of learning
+好感	こうかん		7	0	good feeling; good will; favourable impression; favorable impression
+好漢	こうかん		0	0	fine fellow
+好奇心	こうきしん		6	0	curiosity; inquisitiveness
+好機	こうき		5	0	good opportunity; chance
+好況	こうきょう		4	0	prosperous conditions; healthy economy
+好個	こうこ		0	0	excellent; fine; pertinent
+好事家	こうずか		0	0	dilettante; person of fantastic taste
+好事魔多し	こうじまおおし		0	0	Lights are usually followed by shadows
+好手;巧手	こうしゅ		0	0	expert; skillful person|good move (in shogi, go, etc.); clever move
+好尚	こうしょう		0	0	taste; fancy; fashion
+好色	こうしょく		1	0	lasciviousness; lechery; salaciousness; lust
+好色っ漢;好色漢	こうしょっかん=好色っ漢;こうしょくかん=好色漢		0	0	lecher
+好色者	こうしょくしゃ		0	0	luster; lusting person
+好人物	こうじんぶつ		0	0	good-natured person; nice person
+好男子	こうだんし		0	0	handsome man
+好調	こうちょう		7	0	favourable; favorable; promising; satisfactory
+好適	こうてき		0	0	ideal; fit; fitted; fitting
+好転	こうてん		6	0	changing for the better
+好都合	こうつごう		6	0	convenient; favorable; favourable; expedient
+好投	こうとう		5	0	good (nice) pitching
+好評	こうひょう		5	0	favorable reception; good reputation; popularity
+好物	こうぶつ		6	0	favourite dish (favorite); favourite food
+好例	こうれい		1	0	good example
+慌ただしい;慌しい;遽しい	あわただしい	i	6	0	busy; hurried; confused; flurried
+国威	こくい		1	0	national prestige
+国営	こくえい		7	0	government management; state management
+国営企業	こくえいきぎょう		0	0	state-run business
+国営通信	こくえいつうしん		0	0	government news; state-run news
+国益	こくえき		5	0	national interest
+国王	こくおう		5	0	king; queen; monarch; sovereign|the Crown (as a focus of authority in the UK, etc.); the throne
+国家	こっか		7	0	state; country; nation
+国家テロ	こっかテロ		0	0	state (sponsored) terrorism
+国家主席	こっかしゅせき		0	0	head of state
+国家独占	こっかどくせん		0	0	state monopoly
+国歌	こっか		4	0	national anthem
+国花	こっか		1	0	national flower
+国会	こっかい		7	0	National Diet; legislative assembly of Japan (1947-)|Imperial Diet; legislative assembly of Japan (1889-1947)|legislative assembly; parliament; congress
+国会議員	こっかいぎいん		5	0	member of the Diet; Diet member; member of parliament; MP
+国会議事堂	こっかいぎじどう		4	0	national parliament or congress building (e.g. National Diet Building (Japan), United States Capitol (USA), Houses of Parliament (UK), etc.)
+国外	こくがい		7	0	outside the country; abroad
+国外脱出	こくがいだっしゅつ		0	0	fleeing abroad
+国旗	こっき		7	0	national flag
+国技	こくぎ		5	0	national sport (e.g. sumo)
+国境;国界;国堺	こっきょう;くにざかい;こっかい=国界,国堺		7	0	national border; provincial border
+国教	こっきょう		1	0	state religion
+国慶節	こっけいせつ		1	0	anniversary of founding (of PRC); national celebration time
+国庫	こっこ		5	0	national treasury
+国語	こくご		7	0	national language|Japanese language (often as a school subject in Japan)|native Japanese words (as opposed to loanwords)
+国交	こっこう		7	0	diplomatic relations
+国債	こくさい		5	0	national debt; national securities; government bonds; government securities
+国際	こくさい		7	0	international
+国際援助機関	こくさいえんじょきかん		0	0	international aid organization (organisation)
+国際化	こくさいか		7	0	internationalization; internationalisation; i18n (in IT)
+国際関係	こくさいかんけい		0	0	international relations
+国際機関	こくさいきかん		0	0	international organization; international organisation
+国際規格	こくさいきかく		0	0	international standard
+国際規模	こくさいきぼ		0	0	international scale
+国際空港	こくさいくうこう		0	0	international airport
+国際交流	こくさいこうりゅう		0	0	international exchange
+国際市場	こくさいしじょう		0	0	international market
+国際社会	こくさいしゃかい		0	0	international community; international society; the world
+国際通貨基金	こくさいつうかききん		0	0	International Monetary Fund; IMF
+国際的	こくさいてき		7	0	international
+国際的取引き	こくさいてきとりひき		0	0	international trade
+国際的貿易	こくさいてきぼうえき		0	0	international trade
+国際展開	こくさいてんかい		0	0	international expansion
+国際返信切手券	こくさいへんしんきってけん		0	0	international reply-paid coupon
+国際法	こくさいほう		5	0	international law; law of nations
+国策	こくさく		4	0	national policy
+国産	こくさん		7	0	domestic; domestically-produced; produced within a country
+国産車	こくさんしゃ		0	0	domestically produced car
+国史	こくし		1	0	history of a nation; Japanese history
+国士	こくし		4	0	distinguished citizen; patriot
+国事	こくじ		1	0	national affairs
+国事犯	こくじはん		0	0	political offence; political offense
+国字	こくじ		0	0	country's official writing system; native script|kana|kanji that originated in Japan (as opposed to China)
+国璽	こくじ		0	0	the seal of state
+国手	こくしゅ		0	0	skilled physician; noted doctor; master
+国書	こくしょ		1	0	diplomatic message sent by a head of state; sovereign letter|book written in Japanese (as opposed to Chinese, etc.); Japanese book; national literature (of Japan)
+国辱	こくじょく		0	0	national disgrace
+国粋	こくすい		1	0	national characteristics
+国粋主義	こくすいしゅぎ		1	0	nationalism; extreme patriotism
+国是	こくぜ		4	0	national policy
+国勢	こくせい		4	0	state of a country (population, resources, etc.); condition of a country; strength of a country
+国政	こくせい		5	0	national politics; political situation; statecraft; body politic
+国税	こくぜい		7	0	national tax
+国税局	こくぜいきょく		5	0	revenue office; taxation bureau
+国税庁	こくぜいちょう		5	0	National Tax Agency (Japan)
+国籍	こくせき		7	0	nationality; citizenship|nationality (ship, airplane, etc.); registration; flag
+国籍言語	こくせきげんご		0	0	national language
+国籍条項	こくせきじょうこう		0	0	nationality clause; legislated ban on foreigners taking up public posts
+国全土	こくぜんど		0	0	the whole nation
+国葬	こくそう		1	0	state funeral; national funeral
+国賊	こくぞく		0	0	traitor; rebel
+国大	こくだい		4	0	national university
+国中;国じゅう	くにじゅう;こくじゅう;こくちゅう=国中		0	0	all over the country; everywhere in the country; throughout the nation
+国定	こくてい		1	0	state-sponsored; national
+国鉄	こくてつ		7	0	national railway (esp. former Japan National Railways)
+国電	こくでん		0	0	city electric train service operated by (former) Japanese National Railways
+国土	こくど;くにつち		7	0	country; territory; domain; realm
+国土庁長官	こくどちょうちょうかん		0	0	Director General of National Land Agency
+国道	こくどう		7	0	national highway
+国内	こくない;こくだい;くぬち		7	0	internal; domestic
+国内規格	こくないきかく		0	0	domestic standard; local standard
+国内経済	こくないけいざい		0	0	domestic economy
+国内総生産	こくないそうせいさん		0	0	gross domestic product; GDP
+国費	こくひ		6	0	national expenditure; government spending; public funds
+国賓	こくひん		4	0	state guest
+国富	こくふ		1	0	national wealth
+国文	こくぶん		1	0	national literature
+国別	くにべつ		0	0	by country
+国宝	こくほう		6	0	national treasure
+国防	こくぼう		7	0	national defence; national defense
+国防総省	こくぼうそうしょう		0	0	Department of Defense (U.S.); the Pentagon
+国防長官	こくぼうちょうかん		0	0	Secretary of Defence (Defense)
+国防費	こくぼうひ		0	0	defence expenditure; defense expenditure; defence cost; defense cost
+国民	こくみん		7	0	people (of a country); nation; citizen; national
+国民の休日	こくみんのきゅうじつ		0	0	citizen's holiday; by law, any weekday that falls between two other national holidays (e.g. between 1985 and 2006 May 4, now Greenery Day)
+国民宿舎	こくみんしゅくしゃ		1	0	inexpensive hotel operated by a local government
+国民総生産	こくみんそうせいさん		5	0	gross national product; GNP
+国民投票	こくみんとうひょう		5	0	national referendum
+国務	こくむ		5	0	affairs of state
+国務省	こくむしょう		5	0	State Department
+国務大臣	こくむだいじん		4	0	minister of state; cabinet minister (Japan)
+国務長官	こくむちょうかん		5	0	Secretary of State
+国名	こくめい		7	0	country name
+国有	こくゆう		7	0	national ownership; state ownership; government ownership
+国立	こくりつ		7	0	national
+国立図書館	こくりつとしょかん		0	0	national library
+国立大学	こくりつだいがく		0	0	national university
+国連	こくれん		7	0	United Nations; UN
+国連旗	こくれんき		0	0	the United Nations flag
+国連事務総長	こくれんじむそうちょう		0	0	UN Secretary General
+国連総会	こくれんそうかい		0	0	United Nations General Assembly; General Assembly of the United Nations
+国連大使	こくれんたいし		0	0	UN ambassador
+忽ち	たちまち		5	1	in an instant; in a moment; immediately; right away|suddenly; all of a sudden; all at once
+災い;禍;殃	わざわい		6	0	disaster; calamity; misfortune; trouble
+災禍	さいか		0	0	disaster; accident; calamity; catastrophe
+災害	さいがい		7	0	calamity; disaster; misfortune
+災難	さいなん		6	0	calamity; misfortune; disaster
+災難に遭う	さいなんにあう	5	0	0	to meet with misfortune
+災厄	さいやく		0	0	calamity; disaster; accident
+寿;壽	ことぶき		5	0	congratulations; felicitations; best wishes|longevity; long life
+精錬;製錬;精煉	せいれん		1	0	refining; refinement; smelting|training
+製	せい		5	0	-made; make
+製菓	せいか		1	0	confectionery production
+製缶工場	せいかんこうじょう		0	0	(tin) can factory
+製靴	せいか		0	0	shoe-making
+製鋼	せいこう		5	0	steel manufacture
+製鋼業	せいこうぎょう		0	0	steel industry
+製鋼所	せいこうじょ;せいこうしょ		0	0	steelworks; steel mill; steelmaking plant
+製作	せいさく		7	0	manufacture; production
+製作者	せいさくしゃ		0	0	manufacturer; producer
+製図	せいず		5	0	drafting; drawing
+製図家	せいずか		0	0	cartographer
+製造	せいぞう		7	0	manufacture; production
+製造者	せいぞうしゃ		0	0	manufacturer
+製造品	せいぞうひん		0	0	manufactured goods
+製鉄	せいてつ		6	0	iron manufacture
+製糖	せいとう		1	0	sugar manufacture
+製版	せいはん		1	0	plate-making (printing)
+製氷	せいひょう		0	0	ice making
+製品	せいひん		7	0	manufactured goods; finished goods; product
+製品ライン	せいひんライン		0	0	product line
+製品戦略	せいひんせんりゃく		0	0	product strategy
+製粉	せいふん		1	0	milling; grinding into flour
+製粉所	せいふんじょ;せいふんしょ		0	0	flour mill; gristmill
+製法	せいほう		4	0	manufacturing method; recipe; formula
+製本	せいほん		1	0	book making (binding, publishing)
+製薬	せいやく		7	0	medicine manufacture; drug manufacture
+切火;鑽火;切り火;鑽り火;鑚火;鑚り火	きりび		0	0	striking sparks with flint and steel or by rubbing sticks together (usu. to start a fire); fire lit by sparks from flint and steel, etc.|purification ceremony in which sparks are struck in the direction of someone (oft. for good luck)
+扇情;煽情	せんじょう		0	0	suggestiveness; sensationalism; stirring up strong emotions
+扇動;煽動	せんどう		1	0	incitement; sedition; agitation; abetting
+煽て	おだて		0	1	instigation; flattery
+煽てる	おだてる	1	5	1	to flatter; to soft-soap; to sweet talk; to cajole
+煽り	あおり		0	0	gust (of wind); blast|influence; impact|instigation; agitation; incitement|tailgating|low angle (photo or drawing)
+煽りを食う	あおりをくう	5	0	0	to suffer a blast or indirect blow; to be subject to the surplus force of an impetus
+煽る	あおる	5	5	0	to fan (oneself, flames, etc.)|to flap (in the wind)|to instigate; to stir up; to incite; to agitate|to drive up prices (by buying a large amount of something)|to take a photo from a low angle
+良し;善し;好し	よし;えし		0	1	good; excellent; fine; nice
+素人;白人	しろうと;しろと;しらびと;しらひと		7	0	amateur; layman; ordinary person; novice|respectable woman (i.e. not a prostitute, hostess, geisha)
+双六;双陸;雙六;壽語録;寿語録	すごろく;すぐろく=双六,雙六		0	0	race game (board game where the object is to reach the goal first)|trad. Japanese board games played with dice, esp. ban-sugoroku
+追い越し;追越;追越し	おいこし		1	0	passing; overtaking
+追い越す;追越す;追いこす	おいこす	5	6	0	to pass (e.g. car); to overtake|to surpass; to outstrip; to get ahead of; to outdistance
+追い回す;追いまわす;追回す	おいまわす	5	1	0	to chase about; to hang on; to drive hard
+追い詰める;追いつめる	おいつめる	1	1	0	to corner; to drive to the wall; to run down; to track down
+追いやる;追い遣る	おいやる	5	0	0	to drive away; to order off; to chase away|to force into an unpleasant situation (bankruptcy, prostitution, suicide, etc.)
+追い込み;追込み;追いこみ	おいこみ		4	0	final stage; final stretch; final spurt; last spurt|live printing area (in publishing)|gallery (in a theatre)|driving (animals, fish, etc.); herding; chasing|forcing another player to fold (so that oneself can participate in the game)
+追い込む	おいこむ	5	7	0	to herd; to drive; to chase; to corral|to corner; to force someone into doing|to go hard; to push yourself; to make a last charge|to run on (e.g. lines in printing)
+追い散らす;追散らす	おいちらす	5	0	0	to drive away; to scatter; to rout
+追い出す	おいだす	5	6	0	to expel; to drive out
+追い打ち;追い撃ち;追い討ち;追打ち;追撃ち;追討ち	おいうち		4	0	attacking a fleeing enemy|additional attack on a weakened enemy; additional blow to an already unfortunate situation
+追い抜く;追抜く	おいぬく	5	5	0	to pass (a car); to overtake|to surpass; to outstrip; to outdistance; to outsail
+追い払う;追いはらう;追払う	おいはらう;おいぱらう=追い払う,追払う	5	1	0	to drive away; to clear; to scatter; to disperse
+追い返す;追返す	おいかえす	5	1	0	to drive away; to turn away; to send away; to repel
+追い立てる;追いたてる;追立てる	おいたてる	1	1	0	to drive on; to urge forward (e.g. cattle); to rouse (game from its cover); to shoo away|to press a tenant to leave; to evict
+追う;逐う	おう	5	7	0	to chase; to run after; to pursue; to follow after|to follow (a set order, a trend, etc.)|to drive out; to get rid of; to oust; to expel|to drive (e.g. a herd)|to be pressed (e.g. for time)
+追っ払う;追っぱらう	おっぱらう	5	0	0	to chase away; to drive away; to drive out
+追っ手;追手	おって		0	0	pursuer; pursuing party; posse
+追っ付け	おっつけ		0	0	by and by; before long
+追憶	ついおく		1	0	recollection; reminiscence
+追加	ついか		7	0	addition; supplement; appending; appendix
+追加料金	ついかりょうきん		0	0	additional fees; charges
+追及	ついきゅう		7	0	investigation (e.g. into someone's guilt); questioning; pressing; hounding|catching up; overtaking
+追求	ついきゅう		6	0	pursuit (of a goal, ideal, etc.); search; chase; seeking after
+追究;追窮	ついきゅう		6	0	investigation (e.g. academically, of the unknown); close inquiry (enquiry)
+追撃	ついげき		4	0	pursuit (of a fleeing enemy); chase
+追試験	ついしけん		0	0	supplementary exam
+追従	ついじゅう		0	0	following (e.g. someone's opinion); being servile to; adherence; compliance
+追伸;追申	ついしん		5	0	postscript; post scriptum; PS; P.S.
+追随	ついずい		4	0	following (in the footsteps of)|catching up with; coming level with
+追跡	ついせき		7	0	chase; pursuit; tracking; stalking|following up; tracing
+追善	ついぜん		1	0	mass for the dead; Buddhist service held on the anniversary of someone's death
+追想	ついそう		1	0	recollection; reminiscence
+追体験	ついたいけん		0	0	vicarious experience
+追徴	ついちょう		5	0	supplementary charge; additional collection
+追悼	ついとう		7	0	mourning (dead persons); memorial
+追悼会	ついとうかい		0	0	memorial services
+追悼式	ついとうしき		0	0	memorial services
+追突	ついとつ		6	0	rear-end collision
+追認	ついにん		1	0	ratification; confirmation
+追慕	ついぼ		0	0	cherishing the memory of; yearning for
+追放	ついほう		7	0	exile; banishment; eviction; deportation|elimination (e.g. of poverty); removal
+都;京	みやこ		7	0	capital (esp. Kyoto, Japan's former capital); seat of government|capital (of music, fashion, etc.); city (e.g. of light)|location of the Imperial Palace
+都雅	とが		0	0	graceful; sophisticated
+都会	とかい		7	0	city|Tokyo Metropolitan Assembly
+都合	つごう		7	0	circumstances; condition; convenience|to arrange; to manage|to lend money; to raise money|in all; in total; all told
+都市	とし		7	0	town; city; municipal; urban
+都心	としん		7	0	city centre (center) (esp. capital city); urban centre; heart of city a metropolis
+都庁	とちょう		7	0	Tokyo Government Office
+都度	つど		4	0	each (every) time; whenever
+都道府県	とどうふけん		5	0	prefectures (of Japan); largest administrative divisions of Japan: Tokyo-to, Osaka-fu, Kyoto-fu, Hokkaido and the remaining prefectures
+都内	とない		7	0	(within) the (Tokyo) metropolitan area
+都風	みやこふう		0	0	city style; metropolitan
+都民	とみん		5	0	city populace; resident of Tokyo
+都民会館	とみんかいかん		0	0	Tokyo meeting hall
+都落ち	みやこおち		0	0	leaving (fleeing) the capital
+都立	とりつ		7	0	metropolitan; managed by the Tokyo Metropolitan Government
+豆;荳;菽	まめ;マメ		5	0	legume (esp. edible legumes or their seeds, such as beans, peas, pulses, etc.); beans; peas|soya bean (Glycine max); soybean; soy|female genitalia (esp. the clitoris)|kidney|miniature; tiny
+入れる;容れる;函れる	いれる	1	5	0	to put in; to let in; to take in; to bring in|to admit; to accept; to employ; to hire|to accept; to comply; to grant; to adopt (a policy, etc.)|to include|to pay (one's rent, etc.)
+能	のう		7	0	talent; gift; function|noh (theatre)
+能ある鷹は爪を隠す;能有る鷹は爪を隠す;脳ある鷹は爪を隠す	のうあるたかはつめをかくす		0	0	a wise man keeps some of his talents in reserve; one shouldn't show off; the person who knows most often says least; a skilled hawk hides its talons
+能楽	のうがく		5	0	noh play
+能楽堂	のうがくどう		0	0	noh theatre; noh theater
+能狂言	のうきょうげん		0	0	noh farce; noh interlude
+能事	のうじ		0	0	one's work
+能書	のうしょ		0	0	excellent calligraphy; calligraphy
+能書き	のうがき		1	0	advertising the excellence of one's wares; boasting; self-advertisement|statement of the virtues of a medicine; description of the virtues of a drug
+能動	のうどう		4	0	activity
+能動態	のうどうたい		0	0	active voice
+能動的	のうどうてき		5	0	active
+能動免疫	のうどうめんえき		0	0	active immunity
+能筆	のうひつ		0	0	skillful penmanship; skilled calligrapher
+能舞台	のうぶたい		0	0	noh stage
+能文	のうぶん		0	0	skilled in writing
+能文家	のうぶんか		0	0	skilled writer
+能弁家	のうべんか		0	0	orator
+能無し;能なし	のうなし		0	0	incompetence; ne'er-do-well|incompetent; dimwitted; brainless
+能面	のうめん		1	0	noh mask
+能役者	のうやくしゃ		1	0	noh actor
+能吏	のうり		0	0	able official; capable official
+能率	のうりつ		6	0	efficiency|moment (i.e. magnetic moment)
+能率給	のうりつきゅう		0	0	efficiency wages; performance-based remuneration
+能率賃金	のうりつちんぎん		0	0	efficiency wages
+能率的	のうりつてき		0	0	efficient
+能力	のうりょく		7	0	ability; faculty
+白	しろ		7	0	white|innocence; innocent person|blank space|white go stone|white dragon tile
+白い	しろい	i	6	0	white
+白ける	しらける	1	0	0	to be dampened (of the mood, interest, etc.); to be spoiled (e.g. of the atmosphere); to become subdued; to turn sour|to turn white; to fade (to white); to grow light (at dawn)
+白け世代	しらけせだい		0	0	generation of young people (esp. of the 1970s) apathetic about social issues
+白む	しらむ;しろむ	5	1	0	to grow light; to become white; to turn grey (gray)
+白バイ	しろバイ		6	0	motorcycle police|white-colored police motorcycle
+白亜;白堊	はくあ		1	0	chalk (mineral)|white wall
+白亜紀	はくあき		1	0	Cretaceous Period
+白亜質	はくあしつ		0	0	chalky
+白衣	はくい;びゃくえ;びゃくい;はくえ;しろきぬ;しろぎぬ		6	0	white clothes; white robe|white gown (worn by doctors, chemists, etc.)|commoner without rank (in ancient China)|layperson
+白衣明妃	びゃくえみょうひ		0	0	Pandara
+白羽	しらは		4	0	white feather
+白煙	はくえん		0	0	white smoke
+白化個体	はくかこたい		0	0	albino
+白河夜船;白川夜船;白川夜舟	しらかわよふね;しらかわよぶね		0	0	being fast asleep (and totally unaware of what is going on around one)|know-it-all manner
+白禍	はっか		0	0	White Peril (i.e. takeover by white race(s))
+白樺	しらかば;しらかんば;シラカバ;シラカンバ		4	0	Japanese white birch (Betula platyphylla var. japonica)
+白眼視	はくがんし		0	0	looking coldly on; looking upon disapprovingly; frowning on
+白蟻;白あり;白アリ	しろあり=白蟻,白あり;しろアリ=白アリ;シロアリ		0	1	termite; white ant
+白菊	しらぎく		1	0	white chrysanthemum
+白金	はっきん		0	0	platinum (Pt)
+白鯨	はくげい		0	0	white whale|Moby Dick
+白血球	はっけっきゅう		4	0	leukocyte; leucocyte; white blood cell
+白血病	はっけつびょう		5	0	leukemia
+白狐	しろぎつね;びゃっこ		0	0	albino fox; white (spiritual) fox
+白黒	しろくろ		4	0	black and white; monochrome|good and evil; right and wrong; guilt and innocence
+白菜	はくさい;ハクサイ		6	0	napa cabbage (Brassica rapa subsp. pekinensis); nappa cabbage; Chinese cabbage
+白子	しらこ;しろこ		1	0	soft roe; milt|albino
+しらす干し;白子干し;白子干	しらすぼし;シラスボシ		0	0	dried young sardines
+白紙	はくし;しらかみ		7	0	white paper; flyleaf|blank paper|clean slate; lack of prior opinion, positions, etc.|scratch; beginning
+白寿	はくじゅ		1	0	99th birthday
+白書	はくしょ		7	0	white paper
+白状	はくじょう		6	0	confession
+白身	しろみ		1	0	egg white|white-fleshed fish (e.g. tai, hirame, karei); white meat; fatty meat|sapwood
+白人	はくじん		7	0	white person; Caucasian
+白刃	はくじん;しらは		0	0	drawn sword; naked sword
+白線	はくせん		6	0	white line|linea alba (anot.)
+白滝	しらたき		0	0	shirataki noodles; white noodles made from konjak starch, often used in sukiyaki|waterfall resembling a white sheet
+白痴	はくち		1	0	idiot; retard; idiocy; profound mental retardation
+白茶ける	しらちゃける	1	0	0	to fade; to discolour; to discolor
+白昼	はくちゅう		1	0	daytime; midday
+白鳥	はくちょう;しろとり;しらとり;ハクチョウ		6	0	swan (Cygnus spp.)|white-feathered bird
+白桃	はくとう		0	0	white peach
+白日	はくじつ		1	0	bright sunshine; broad daylight
+白熱	はくねつ		6	0	white heat; incandescence|becoming excited; getting heated (e.g. of a discussion); reaching a climax
+白米	はくまい;しらよね;しろごめ		1	0	polished rice; (uncooked) white rice
+白墨	はくぼく		0	0	blackboard chalk
+白木	しらき		1	0	plain wood; unfinished woodwork
+白夜	びゃくや;はくや		1	0	night under the midnight sun; white night (at extreme latitudes); night during which the sun doesn't set
+白鱚	しろぎす;シロギス		0	1	Japanese whiting (Sillago japonica)
+函蓋	かんがい		0	0	box and cover
+函渠	かんきょ		0	0	drain with an oblong cross-section
+函人	かんじん		0	0	armorer; armourer
+函嶺	かんれい		0	0	the Hakone Mountains
+鮒;鯽	ふな;フナ		0	1	crucian carp (Carassius spp.)
+飽かす;厭かす	あかす	5	0	0	to bore; to tire; to weary; to stultify|to use lavishly (and without regret)
+飽かず	あかず		0	0	with untiring zeal
+飽き飽き;厭き厭き	あきあき		0	0	getting tired of; getting sick of; getting bored with; getting fed up with
+飽くことを知らない	あくことをしらない	i	0	0	insatiable
+飽くまで;飽く迄	あくまで		0	1	to the end; to the bitter end; to the last; stubbornly|after all; it must be remembered; only; purely
+飽食	ほうしょく		4	0	gluttony; satiation; engorgement
+飽和	ほうわ		6	0	saturation; satiation
+飽和状態	ほうわじょうたい		0	0	saturation
+命	いのち		7	0	life; life force|lifetime; lifespan|most important thing; foundation; core
+命じる	めいじる	1	6	0	to order; to command|to appoint
+命じ終わる	めいじおわる	5	0	0	to finish giving orders
+命ずる	めいずる	1	6	0	to order; to command|to appoint
+命の綱	いのちのつな		0	0	the thread of life
+命運	めいうん		4	0	fate; destiny
+命がけ;命懸け;命掛け	いのちがけ		1	0	putting one's life on the line; staking one's life (on); risking one's life; life and death situation
+命綱	いのちづな		1	0	lifeline; safety rope; safety tether
+命根	めいこん		0	0	life
+命取り;命とり	いのちとり		1	0	fatal; deadly; mortal
+命拾い	いのちびろい		1	0	narrow escape from death
+命数	めいすう		0	0	span of life; one's term of existence; one's time (alive); one's days|destiny; fate|assigning a name to a number
+命題	めいだい		4	0	proposition; thesis; notion; theory|problem; issue; challenge
+命知らず	いのちしらず		0	0	recklessness; daredevilry; rashness
+命中	めいちゅう		6	0	(direct) hit; hitting the mark
+命中数	めいちゅうすう		0	0	number of hits
+命中弾	めいちゅうだん		0	0	(direct) hit; straight shot
+命日	めいにち		6	0	anniversary of a person's death; monthly return of the date of someone's death
+命脈	めいみゃく		1	0	life; thread of life
+命冥加	いのちみょうが		0	0	providential protection
+命名;銘名	めいめい		4	0	naming; christening
+命令	めいれい		7	0	order; command; decree; directive|(software) instruction; statement
+命令一下	めいれいいっか		0	0	handed-down order; issued instruction; word of command
+命令形	めいれいけい		0	0	imperative form; command
+命令書	めいれいしょ		0	0	decree; directive
+命令文	めいれいぶん		0	0	imperative sentence; imperative statement
+命令法	めいれいほう		0	0	imperative mood
+幽暗;幽闇	ゆうあん		0	0	gloom; darkness; seclusion
+幽雅	ゆうが		0	0	profound elegance; refinement
+幽界	ゆうかい		0	0	hades; realm of the dead
+幽閑	ゆうかん		0	0	quiet and secluded
+幽鬼	ゆうき		0	0	ghost; revenant; spirit (of the dead); departed soul
+幽客	ゆうかく		0	0	orchid|hermit
+幽居	ゆうきょ		0	0	hermitage; retreat; retirement; seclusion
+幽境	ゆうきょう		0	0	solitude; secluded place
+幽契	ゆうけい		0	0	secret promise made to the gods
+幽景	ゆうけい		0	0	quiet sequestered scene
+幽玄	ゆうげん		0	0	mysterious profundity; quiet beauty; the subtle and profound; yūgen
+幽香	ゆうこう		0	0	fragrance
+幽魂	ゆうこん		0	0	spirits of the dead
+幽室	ゆうしつ		0	0	darkened room; quiet room
+幽寂	ゆうじゃく		0	0	quiet; sequestered
+幽寂味	ゆうじゃくみ		0	0	solitude; quiet
+幽趣	ゆうしゅ		0	0	a quiet (natural) setting
+幽囚	ゆうしゅう		0	0	imprisonment
+幽愁	ゆうしゅう		0	0	deep contemplation; melancholy; gloom
+幽勝	ゆうしょう		0	0	beautiful and quiet scene
+幽然	ゆうぜん		0	0	quiet and secluded
+幽窓	ゆうそう		0	0	quiet window (poet.); dark window
+幽体	ゆうたい		0	0	ethereal body
+幽谷	ゆうこく		0	0	deep ravine; glen
+幽鳥	ゆうちょう		0	0	mountain bird
+幽微	ゆうび		0	0	dim; indistinct
+幽閉	ゆうへい		1	0	confinement; imprisonment; incarceration
+幽冥界	ゆうめいかい		0	0	hades; realm of the dead
+幽明相隔てる	ゆうめいあいへだてる	1	0	0	to die
+幽門	ゆうもん		0	0	pylorus; opening of stomach into duodenum
+幽林	ゆうりん		0	0	deep forest
+幽霊	ゆうれい		6	0	ghost; specter; spectre; apparition
+幽霊屋敷	ゆうれいやしき		0	0	haunted house
+幽霊会社	ゆうれいがいしゃ		0	0	bogus company; paper company
+幽霊株	ゆうれいかぶ		0	0	watered stock; bogus shares
+幽霊人口	ゆうれいじんこう		0	0	ghost population
+幽霊船	ゆうれいせん		0	0	ghost ship; phantom ship
+幽霊話	ゆうれいばなし		0	0	ghost story
+幽邃	ゆうすい		0	0	retired and quiet; secluded
+幽邃境	ゆうすいきょう		0	0	secluded place
+陽の皮	ようのかわ		0	0	foreskin
+陽炎	かげろう;ようえん		1	0	heat haze; shimmer of hot air
+陽画	ようが		0	0	positive (photographic) image
+陽気	ようき		6	0	cheerful; jovial; merry; lively|weather; season|spirit of yang
+陽極	ようきょく		0	0	anode; plus terminal; positive pole
+陽光	ようこう		4	0	sunshine; sunlight
+陽子	ようし		5	0	proton
+陽子線	ようしせん		0	0	proton beam
+陽性	ようせい		4	0	positivity
+陽電子	ようでんし		1	0	positron
+陽皮	ようひ		0	0	foreskin
+陽物	ようぶつ		0	0	phallus; penis
+落書き;楽書き;落書;楽書	らくがき		4	0	scrawl; scribble; graffiti; doodle
+狼煙;烽火;狼烟	のろし;ろうえん=狼煙,狼烟;ほうか=烽火		0	0	beacon; skyrocket; signal fire; smoke signals|starting shot; starting signal
+剽軽	ひょうきん		0	1	facetious; droll; funny
+剽軽者	ひょうきんもの		0	0	comical person
+剽窃;ひょう窃	ひょうせつ		0	0	plagiarism; piracy
+剽盗	ひょうとう		0	0	highwayman
+剽悍	ひょうかん		0	0	fierceness; daring
+賽の河原	さいのかわら		0	0	Children's Limbo|futile; unrewarding
+賽銭;さい銭	さいせん		0	0	monetary offering; offertory
+鑽孔機;鑚孔機	さんこうき		0	0	boring machine; punching machine; perforator
+骰子;賽子;賽ころ;骨子	さいころ;サイコロ		0	1	dice; die
+黽勉	びんべん		0	0	industry; diligence
+嗽;漱	うがい		5	1	gargling; rinsing one's mouth
+偽札;贋札;にせ札	にせさつ;がんさつ=贋札;ぎさつ=偽札;にせふだ		0	0	counterfeit paper money|forged document
+偽君子	ぎくんし;にせくんし		0	0	hypocrite; snob
+偽物;贋物;ニセ物;にせ物	にせもの=偽物,贋物,にせ物;にせもん=偽物,贋物,にせ物;がんぶつ=贋物;ぎぶつ=偽物;ニセもの=ニセ物;ニセもん=ニセ物;ニセモノ;ニセモン		6	0	spurious article; forgery; counterfeit; imitation
+軽やか	かろやか;かるやか		4	0	light; easy; non-serious; minor
+切り出す;切りだす;切出す;伐り出す;伐りだす;鑽り出す	きりだす	5	1	0	to quarry; to cut (timber); to cut and carry off|to begin to talk; to break the ice; to broach|to start a fire (with flint, by rubbing sticks together, etc.)|to select and extract (from a media file); to splice out
+曾;曽	ひい;ひ;そう		0	0	great (i.e. great-grandson, great-grandmother)
+嘗て;曾て;都て	かつて;かって=曾て		5	1	once; before; formerly; ever|never yet; never before; first time; still not happened
+曾祖父;曽祖父	そうそふ;ひいじじ;ひじじ;ひおおじ		0	0	great-grandfather; great-granddad; great-grandad
+曾祖母;曽祖母	そうそぼ;ひいばば;ひばば;ひおおば		0	0	great-grandmother; great-grandma
+辰巳;巽	たつみ		0	0	southeast
+白髪	しらが;はくはつ;しろかみ;しらかみ		6	0	white hair; grey hair; gray hair
+命	めい		0	0	order; command; decree|life|destiny; fate
+箱;函;匣;筥;筐;凾	はこ;ハコ		7	0	box; case; chest; package|car (of a train, etc.)|shamisen case; shamisen|public building; community building|counter for boxes (or boxed objects)
+飽きる;厭きる;倦きる;倦る	あきる	1	6	0	to get tired of; to lose interest in; to be fed up with; to have enough
+命からがら;命辛々;命辛辛	いのちからがら;いのちがらがら=命辛々,命辛辛		1	0	for dear life; barely escaping alive
+追い風;追風	おいかぜ;おいて		5	0	tailwind; fair wind; favorable wind (favourable)|favorable condition (favourable); advantageous situation
+追いつく;追い付く;追い着く;追付く;追着く;おい付く	おいつく	5	6	0	to catch up (with); to draw level; to pull even; to reach|to be compensated; to make up for one's losses
+たわけ者;戯け者;白痴者;戲け者;白癡者	たわけもの		0	0	idiot; dummy; joker; fool
+微か;幽か	かすか		5	1	faint; dim; weak; slight|poor; wretched; meagre; meager
+軽々;軽軽	かるがる;かろがろ		4	0	lightly; easily; carelessly
+軽々しい;軽軽しい	かるがるしい;かろがろしい	i	1	0	rash; thoughtless; imprudent; careless
+歌留多;骨牌;加留多;嘉留太;軽板;軽多;賀留多	かるた;カルタ		5	1	karuta; traditional Japanese playing cards
+関数;函数	かんすう		0	0	function|function (programming)
+偽装;擬装	ぎそう		6	0	camouflage; disguise|pretense; feigning; masquerade
+国;邦;國	くに		7	0	country; state|region|national government; central government|home (i.e. hometown, home country)
+国々;国国	くにぐに		7	0	countries
+幸運;好運	こううん		6	0	good luck; fortune
+白々しい;白白しい	しらじらしい	i	0	0	barefaced (e.g. lie); shameless; transparent|pure white; very clear
+銀;白銀;白金	ぎん=銀;しろがね;しろかね		7	0	silver (Ag)|silver coin; money|silver medal|silver colour; silver color|bank
+好き好き;好きずき	すきずき		5	0	matter of taste
+曾孫;曽孫;ひ孫	ひまご;そうそん=曾孫,曽孫;ひいまご;ひこ;ひひこ;ひこまご		0	0	great-grandchild
+楽しげ;愉しげ	たのしげ		1	0	happy; cheerful; pleasant
+能弁;能辯	のうべん		0	0	eloquence; oratory
+日当たり;日あたり;日当り;陽当り;陽当たり;陽あたり;日当	ひあたり		6	0	exposure to the sun; sunny place|per day
+日差し;陽射し;日射し;陽差し;日ざし;陽ざし;日差;陽射	ひざし		6	0	sunlight; rays of the Sun
+陽だまり;日だまり;日溜まり;日溜り;陽溜まり;陽溜り	ひだまり		0	0	sunny spot; exposure to the sun
+日焼け;日やけ;陽焼け;日焼	ひやけ		6	0	sunburn; suntan; tan|becoming discolored from the sun (e.g. paper); yellowing
+船;舟;槽	ふね		7	0	ship; boat; watercraft; vessel|tank; tub; vat; trough|counter for boat-shaped containers (e.g. of sashimi)
+尊;命	みこと		0	0	Lord; Highness
+憂鬱;憂うつ;憂欝;悒鬱;幽鬱;幽欝;悒欝	ゆううつ		5	0	depression; melancholy; dejection; gloom
+幽冥;幽明	ゆうめい		0	0	semidarkness; deep and strange; hades; the present and the other world
+幽々;幽幽	ゆうゆう		0	0	deep; dark
+良い;善い;好い;佳い;吉い;宜い	よい;えい	i	7	0	good; excellent; fine; nice|sufficient; enough; ready; prepared|profitable (deal, business offer, etc.); beneficial|OK; all right; fine; no problem
+陽	よう		7	0	(the) positive|yang (in Chinese divination)|the open; visible place; public place
+良く;善く;能く;好く;克く	よく		3	1	nicely; properly; well; skillfully|frequently; often|I'm glad that you ...; thank you for ...|(you have) quite the nerve to; I don't know how you can ...
+楽才	がくさい		0	0	talent for music
+楽人;歌舞人	がくじん=楽人;うたまいのひと		0	0	musician (esp. Gagaku)
+楽師	がくし		0	0	master musician
+楽聖	がくせい		0	0	celebrated musician; master musician
+楽匠	がくしょう		0	0	celebrated musician
+楽壇	がくだん		1	0	musical world
+楽調	がくちょう		0	0	musical tone
+楽典	がくてん		0	0	compositional rules; musical grammar
+楽律	がくりつ		0	0	metre or rhythm in Chinese and Japanese traditional music
+楽界	がっかい		0	0	musical world
+好誼;好宜	こうぎ		0	0	warm friendship
+追いかける;追い掛ける;追い駆ける;追掛ける	おいかける	1	5	0	to chase; to run after; to pursue
+追っかける;追っ掛ける	おっかける	1	5	0	to chase; to run after; to pursue
+誼;誼み;好;好み	よしみ;ぎ=誼;よしび=誼,好		0	1	friendship; friendly relations; connection; relation
+扇ぐ;煽ぐ	あおぐ	5	5	0	to fan|to incite; to instigate
+飽き	あき		6	0	weariness; boredom; tedium; tiresomeness
+白粉	おしろい		5	0	(face) powder
+軽はずみ	かるはずみ;かろはずみ		6	0	thoughtless; rash; hasty; imprudent
+国力	こくりょく		6	0	national power
+都市ガス	としガス		5	0	town gas; city gas; municipal gas
+良く良く;能く能く;善く善く	よくよく		0	1	exceedingly; very
+楽しめる	たのしめる	1	1	0	to be able to enjoy
+煽情的;扇情的	せんじょうてき		0	0	inflammatory; lascivious; sensational
+幽棲;幽栖	ゆうせい		0	0	living a quiet life in seclusion away from the masses
+軽微	けいび		1	0	slight; little; insignificant
+軽易	けいい		0	0	easy; light; simple
+追討	ついとう		0	0	tracking down and killing; punitive expedition
+追贈	ついぞう		0	0	conferring court rank posthumously
+国内向け	こくないむけ		0	0	for domestic use
+都	と		0	0	Metropolis (of Tokyo); (Tokyo) Metropolitan District; metropolitan prefecture|counter for cities and towns|capital
+飽きっぽい;厭きっぽい	あきっぽい	i	0	0	easily bored; quick to lose interest; fickle; capricious
+白蓮	びゃくれん		0	0	white lotus|purity; pure heart
+白骨	はっこつ		4	0	white (bleached) bone; skeleton
+白鳥の湖	はくちょうのみずうみ		0	0	Swan Lake (ballet)
+白昼夢;白中夢	はくちゅうむ		0	0	daydream; waking dream
+白票	はくひょう		1	0	blank ballot; white ballot
+白銑	はくせん		0	0	white pig iron
+白扇	はくせん		0	0	(plain) white fan
+白色	しろいろ;はくしょく		4	0	white
+飽満	ほうまん		0	0	satiety; surfeit
+命乞い;命ごい;命乞	いのちごい		0	0	begging for one's life; pleading for one's life
+国王陛下	こくおうへいか		0	0	His Majesty the King
+白檀	びゃくだん;ビャクダン		0	0	Indian sandalwood (Santalum album); white sandalwood
+白檀油	びゃくだんゆ		0	0	sandalwood oil
+	ポルダー		0	0	low-lying land reclaimed from the sea
+軽自動車	けいじどうしゃ		4	0	light motor vehicle (up to 660cc and 64bhp); k-car; kei car
+好景気	こうけいき		4	0	good times; boom; (wave of) prosperity
+好守	こうしゅ		4	0	good fielding
+好成績	こうせいせき		4	0	good results
+好天	こうてん		4	0	fine weather
+ポン酢	ポンず		0	0	juice pressed from a bitter orange|ponzu (Japanese sauce made primarily of soy sauce and citrus juice)
+シラを切る;しらを切る;白を切る	シラをきる=シラを切る;しらをきる=しらを切る,白を切る	5	0	0	to feign ignorance; to pretend to be ignorant of; to play innocent; to brazen it out
+	ポン;ぽん		0	0	with a slap; with a pop; with a plop|without batting an eyelid|generously|cutesy suffix applied to names
+白魚	しらうお;シラウオ		0	1	icefish (Salangidae spp., esp. the Japanese icefish, Salangichthys microdon); noodlefish; whitebait
+陽春	ようしゅん		0	0	spring; the springtime
+国体	こくたい		5	0	national polity|National Athletic Meet
+白札	しろふだ		0	0	white label; white tag|white card (in karuta); blank card|honour awarded to samurai in Tosa
+国本	こくほん		0	0	foundation of the nation
+国民皆兵	こくみんかいへい		0	0	universal conscription
+命旦夕に迫る	めいたんせきにせまる	5	0	0	to be on the brink of death
+能がない;能が無い	のうがない	i	0	0	incompetent; have no merit
+楽隠居	らくいんきょ		0	0	comfortable retirement
+製紙	せいし		4	0	papermaking; paper-making; paper making; paper manufacture
+製糸	せいし		0	0	spinning; silk reeling; filature
+製造業	せいぞうぎょう		0	0	manufacturing industry
+製造元	せいぞうもと		0	0	manufacturer; maker
+白帆	しらほ		0	0	white sail
+白長須鯨	しろながすくじら;シロナガスクジラ		0	1	blue whale (Balaenoptera musculus)
+楽焼き;楽焼	らくやき		0	0	raku ware; hand-moulded, lead glazed earthenware pottery fired at low temperatures, esp. used in tea ceremony (molded)
+追号	ついごう		0	0	name given to the deceased; posthumous name; posthumous title
+国風;国振り;国ぶり	こくふう=国風;くにぶり		1	0	national customs and manners|provincial song or ballad|waka (classical Japanese poetry, as opposed to Chinese poetry)
+木履	ぽっくり;ぼっくり;ぼくり;ぽくり		0	0	girl's lacquered wooden geta|wooden footwear; clogs; sabots
+白目;白眼	しろめ;はくがん=白眼		0	0	white of the eye|cold, unwelcoming eyes
+白雪	しらゆき;はくせつ		1	0	white snow
+白雲	しらくも;はくうん		1	0	white clouds
+白旗	しらはた;はっき;しろはた		1	0	white flag; truce flag; surrender flag
+白壁	しらかべ;はくへき		1	0	white plaster wall|tofu; bean curd
+白露	しらつゆ;はくろ		0	0	glistening dew|"white dew" solar term (approx. September 8)
+都邑	とゆう		0	0	city; town; village
+都鄙	とひ		0	0	town and country
+国家公務員	こっかこうむいん		5	0	government official
+国家試験	こっかしけん		4	0	state examination
+国学	こくがく		4	0	study of (ancient) Japanese literature and culture
+国軍	こくぐん		5	0	national armed forces
+国権	こっけん		4	0	power of the state; national sovereignty; sovereign rights
+国語辞典	こくごじてん		4	0	Japanese-language dictionary|dictionary of a national language
+国際協力事業団	こくさいきょうりょくじぎょうだん		4	0	Japan International Cooperation Agency (1974); JICA
+国際人	こくさいじん		5	0	internationally-minded person; cosmopolitan; cosmopolite; citizen of the world|international celebrity
+国際連合	こくさいれんごう		4	0	United Nations
+国情	こくじょう		4	0	conditions of a country
+国人	こくじん;くにびと;こくにん;くにうど;くにゅうど		5	0	indigenous person; inhabitant of a country|local; native|local lords and samurai|daimyo who did not leave his domains to meet the shogun in Kyoto (during the Muromachi period)
+国勢調査	こくせいちょうさ		4	0	(national) census
+国対	こくたい		5	0	Committee of the National Diet
+国土庁	こくどちょう		5	0	(Japanese) National Land Agency
+国分寺	こくぶんじ		4	0	state-supported provincial temple (Nara period)
+国文学	こくぶんがく		4	0	Japanese literature
+国柄	くにがら		4	0	national character; regional character
+国民健康保険	こくみんけんこうほけん		4	0	national health insurance
+国民性	こくみんせい		4	0	national traits or character; nationality
+国民生活	こくみんせいかつ		0	0	the life of the people; the people's living
+国民年金	こくみんねんきん		5	0	national pension; government pension system
+国立劇場	こくりつげきじょう		4	0	national theater
+国立博物館	こくりつはくぶつかん		4	0	national museum
+国論	こくろん		4	0	public opinion
+好き好む;好きこのむ	すきこのむ	5	0	0	to do something by choice; to like; to be fond of
+追徴金	ついちょうきん		0	0	additional collection; additional imposition; surcharge; forfeit
+追懐	ついかい		0	0	recollection; remembrance; reminiscence
+追記	ついき		0	0	PS; postscript|appending; addition (esp. of data, information)
+追従	ついしょう		1	0	flattery; sycophancy; adulation
+陽電気	ようでんき		0	0	positive electric charge; positive (static) charge; (sometimes called "positive electricity")
+陽暦	ようれき		0	0	solar calendar
+国府	こくふ;こくぶ;こふ;こう		1	0	Nationalist Government (of China; i.e. under the Kuomintang)|provincial office (under the ritsuryo system); provincial capital
+軽重	けいじゅう;けいちょう		1	0	relative weight; lightness and heaviness|relative importance; gravity
+好事	こうじ;こうず		0	0	fortune; good deed; curious
+白砂;白沙	はくしゃ;はくさ;しらすな=白砂		0	0	white sand
+御言;命	みこと		0	0	the spoken words of the emperor or a noble
+都入り	みやこいり		0	0	arriving in the capital
+都人	みやこびと;とじん		0	0	residents of the capital; townsfolk
+都下	とか		0	0	in the capital; in Tokyo
+都市化	としか		0	0	urbanization; urbanisation
+都市再開発	としさいかいはつ		0	0	urban redevelopment
+都市国家	としこっか		1	0	city-state
+都市計画	としけいかく		5	0	city planning; urban planning; town planning
+都会人	とかいじん		0	0	city dweller
+都忘	みやこわすれ		0	0	China aster
+都政	とせい		4	0	metropolitan government (of Tokyo)
+都育ち	みやこそだち		0	0	city-bred
+都鳥	みやこどり;ミヤコドリ		0	1	Eurasian oystercatcher (Haematopus ostralegus)|Cinnalepeta pulchella (species of spiral-shelled gastropod)
+都営	とえい		4	0	(under) metropolitan government management
+都議会	とぎかい		0	0	Tokyo Metropolitan Assembly
+忽然;こつ然	こつぜん		0	0	sudden; abrupt; unexpected
+牽引療法	けんいんりょうほう		0	0	traction therapy
+牽牛星	けんぎゅうせい		0	0	Altair (star in the constellation Aquila); Alpha Aquilae
+追弔	ついちょう		0	0	mourning
+追分	おいわけ		1	0	forked road
+追分節	おいわけぶし		0	0	horse driver's song
+追手;追い手	おいて		1	0	pursuer; pursuing party; posse
+追加予算	ついかよさん		0	0	supplementary budget
+追い払い	おいばらい		0	0	supplementary payment
+追白	ついはく		0	0	PS; postscript
+追い立て	おいたて		1	0	ejection; eviction; dispossession
+追い羽根;追羽根;追羽子	おいばね		0	0	battledore and shuttlecock game (played at the beginning of the year)
+追尾	ついび		1	0	following; pursuing; tracking; shadowing
+追肥	ついひ		1	0	(adding) extra fertilizer or manure (fertiliser)
+追い肥	おいごえ		0	0	(adding) extra fertilizer or manure (fertiliser)
+追い焚き;追い炊き;追焚き;追炊き	おいだき		0	0	reheating bathwater|cooking additional rice
+追送	ついそう		0	0	sending an additional part later
+追送検	ついそうけん		0	0	forwarding documents regarding an additional charge to the public prosecutor
+追いはぎ;追い剥ぎ;追剥;追剥ぎ;追い剝ぎ;追剝ぎ;追剝	おいはぎ		0	0	highwayman; bandit; brigand; mugger|highway robbery; holdup; mugging
+追って書き;追而書き;追而書	おってがき		0	0	postscript
+追納	ついのう		0	0	(making an) additional payment; supplementary payment; delayed or retroactive payment
+追起訴	ついきそ		0	0	supplementary indictment
+追複曲	ついふくきょく		0	0	(musical) canon
+追善供養	ついぜんくよう		0	0	memorial service
+追訴	ついそ		0	0	supplementary suit; supplementary indictment
+追い腹;追腹	おいばら		0	0	following one's master into death by committing ritual suicide (seppuku)
+追福	ついふく		0	0	memorial service
+追跡者	ついせきしゃ		0	0	pursuer
+追徴税	ついちょうぜい		0	0	tax penalty
+追い銭	おいせん		0	0	money paid in addition
+追撃戦	ついげきせん		0	0	pursuit battle
+追撃機	ついげきき		0	0	pursuit plane; chase plane
+追録	ついろく		0	0	postscript; addendum
+追儺	ついな		0	0	(ceremony of) driving out evil spirits
+災害地	さいがいち		0	0	disaster-stricken area
+災害対策	さいがいたいさく		0	0	disaster response; measures to deal with natural disasters; disaster control; disaster recovery
+災害保険	さいがいほけん		0	0	disaster insurance
+災害救助	さいがいきゅうじょ		0	0	disaster relief
+国土計画	こくどけいかく		1	0	national land planning
+国父	こくふ		0	0	father of one's country; father of the nation
+国内市場	こくないしじょう		0	0	domestic market
+国内消費税	こくないしょうひぜい		0	0	excise tax
+国内産業	こくないさんぎょう		0	0	domestic industry
+国内需要	こくないじゅよう		0	0	domestic demand
+国文学史	こくぶんがくし		0	0	history of Japanese literature
+国文法	こくぶんぽう		0	0	Japanese grammar (esp. traditional)
+国文科	こくぶんか		0	0	department of Japanese literature
+国民主権	こくみんしゅけん		0	0	sovereignty of the people
+国民休暇村	こくみんきゅうかむら		0	0	national vacation village
+国民体育大会	こくみんたいいくたいかい		1	0	National Athletic Meet
+国民服	こくみんふく		0	0	national uniform (such as mandated for Japanese males in 1940)
+国民的	こくみんてき		5	0	national; nationwide; relevant to all citizens
+国民学校	こくみんがっこう		0	0	elementary school (in an educational system operated in Japan between 1941 and 1947)
+国民所得	こくみんしょとく		0	0	national income
+国民軍	こくみんぐん		0	0	national army
+国民総支出	こくみんそうししゅつ		0	0	gross national expenditure; GNE
+国民審査	こくみんしんさ		1	0	national review (referendum on a legal matter)
+国母	こくぼ		0	0	empress; empress dowager
+国号	こくごう		0	0	name of a country
+国主	こくしゅ		0	0	king; sovereign; daimyo
+国立公園	こくりつこうえん		0	0	national park
+国立銀行	こくりつぎんこう		0	0	national bank
+国自慢	くにじまん		0	0	national or local pride; the pride of one's native place
+国字問題	こくじもんだい		0	0	problems pertaining to a nation's script
+国守	こくしゅ		0	0	daimyo
+国光	こっこう		1	0	national glory|Ralls Genet (cultivar of apple); Ralls Janet; Rawls Jennet
+国有化	こくゆうか		1	0	nationalization; nationalisation
+国有地	こくゆうち		0	0	state-owned land
+国有林	こくゆうりん		0	0	national forest
+国有財産	こくゆうざいさん		0	0	national property
+国有鉄道	こくゆうてつどう		0	0	national railway
+国利	こくり		0	0	national interests
+国利民福	こくりみんぷく		0	0	national interests and the people's welfare
+国言葉;国詞	くにことば		0	0	national language; local dialect
+国防会議	こくぼうかいぎ		1	0	(Japanese) National Defense Council (1956-86) (Defence)|National Security Council (USA)
+国防色	こくぼうしょく		0	0	khaki
+国防省	こくぼうしょう		0	0	Department of Defense (USA); the Pentagon; Ministry of Defence (UK, etc.)
+国使	こくし		0	0	envoy
+国典	こくてん		0	0	national law; laws of a nation|national rites and ceremonies|Japanese literature
+国法	こくほう		1	0	national law
+国定公園	こくていこうえん		0	0	quasi-national park
+国学者	こくがくしゃ		0	0	scholar of (ancient) Japanese literature and culture
+国原	くにばら		0	0	spacious country
+国華	こっか		0	0	national pride
+国家公務員法	こっかこうむいんほう		0	0	National Public Service Act
+国家主義	こっかしゅぎ		1	0	nationalism; statism
+国家主義者	こっかしゅぎしゃ		0	0	nationalist
+国家的	こっかてき		0	0	national
+国家経済	こっかけいざい		0	0	the national economy
+国家補償	こっかほしょう		0	0	state reparations
+国家権力	こっかけんりょく		0	0	power of the state; government authority
+国家賠償	こっかばいしょう		0	0	state reparations
+国庫債権	こっこさいけん		0	0	treasury bond
+国恩	こくおん		0	0	one's debt to one's country
+国粋主義者	こくすいしゅぎしゃ		0	0	ultranationalist
+国連分担金	こくれんぶんたんきん		0	0	financial contributions to the UN made by member-nations
+国連軍	こくれんぐん		0	0	UN forces; UN troops
+国連記念日	こくれんきねんび		0	0	United Nations Day
+国連憲章	こくれんけんしょう		0	0	UN Charter; Charter of the United Nations
+国産品	こくさんひん		0	0	domestic goods
+国元;国許;国もと	くにもと		1	0	one's home; hometown; native place; birthplace
+国訛り;国訛	くになまり		0	0	provincial dialect; local accent
+国鳥	こくちょう		0	0	national bird
+国喪	こくそう		0	0	national mourning
+国営化	こくえいか		0	0	nationalization; nationalisation
+国営農場	こくえいのうじょう		0	0	state-run farm
+国運	こくうん		0	0	national fortunes; destiny of a country
+国漢	こっかん		0	0	Japanese and Chinese literature
+国禁	こっきん		0	0	state prohibition
+国境線	こっきょうせん		0	0	border
+国際主義	こくさいしゅぎ		0	0	internationalism
+国際収支	こくさいしゅうし		0	0	international balance of payments
+国際会議	こくさいかいぎ		0	0	international conference
+国際色	こくさいしょく		1	0	international character
+国際見本市	こくさいみほんいち		0	0	international trade fair
+国際放送	こくさいほうそう		0	0	international broadcast(ing)
+国際通貨	こくさいつうか		0	0	international currency
+国際問題	こくさいもんだい		0	0	international problem
+国際結婚	こくさいけっこん		0	0	international marriage
+国際電話	こくさいでんわ		0	0	international phone call
+国際語	こくさいご		0	0	international language; world language; global lingua franca|constructed international auxiliary language (e.g. Esperanto)
+国選弁護人	こくせんべんごにん		0	0	court-appointed attorney
+国憲	こっけん		0	0	national constitution
+国難	こくなん		0	0	national crisis; national disaster
+国璽書	こくじしょ		0	0	(Britain's) Lord Privy Seal
+飽き足らない;飽足らない;慊らない	あきたらない	i	0	0	unsatisfactory; unsatisfying
+飽くまでも;飽く迄も	あくまでも		3	1	to the last; persistency; thoroughness
+飽和化合物	ほうわかごうぶつ		0	0	saturated compound
+飽和点	ほうわてん		0	0	saturation point
+飽和蒸気	ほうわじょうき		0	0	saturation vapor; saturation vapour
+飽和溶液	ほうわようえき		0	0	saturated solution
+浮塵子;白蝋虫	うんか;ふじんし=浮塵子;ウンカ		0	1	plant hopper (any insect of family Delphacidae); leafhopper
+箱柳;白楊	はこやなぎ;はくよう;ハコヤナギ		0	1	Japanese aspen (Populus tremula var. sieboldii)
+泥の木;泥柳;白楊	どろのき=泥の木,白楊;どろやなぎ=泥柳,白楊;ドロノキ;ドロヤナギ		0	1	Japanese poplar (Populus maximowiczii)
+青馬;白馬	あおうま		0	0	dark-colored horse with a lustrous coat (coloured)|white horse
+命名式	めいめいしき		0	0	christening (ceremony)
+国津神;国つ神;地祇	くにつかみ;ちぎ=地祇		0	0	gods of the land; earthly deities
+製氷所	せいひょうじょ		0	0	ice plant
+製氷機;製氷器	せいひょうき		0	0	ice maker; ice machine
+製缶	せいかん		0	0	can manufacturing; boiler manufacturing
+製糸業	せいしぎょう		0	0	silk industry
+製材	せいざい		1	0	sawing
+製材所	せいざいしょ		0	0	sawmill; lumbermill
+製版所	せいはんじょ		0	0	platemaking shop
+製油	せいゆ		1	0	oil refining
+製油所	せいゆじょ		4	0	oil refinery
+製品原価	せいひんげんか		0	0	manufacturing cost
+製革	せいかく		0	0	tanning
+製革業	せいかくぎょう		0	0	the tanning industry
+製茶	せいちゃ		0	0	tea processing
+製茶業	せいちゃぎょう		0	0	tea processing industry
+製炭	せいたん		0	0	charcoal making
+製陶	せいとう		1	0	porcelain manufacturing
+製陶業	せいとうぎょう		0	0	the porcelain or ceramics industry
+製紙業	せいしぎょう		0	0	paper (manufacturing) industry
+製粉業	せいふんぎょう		0	0	the flour(-milling) industry
+製粉機	せいふんき		0	0	milling machine; a mill
+製菓業者	せいかぎょうしゃ		0	0	confectioner
+製塩	せいえん		0	0	salt making
+製塩業	せいえんぎょう		0	0	the salt industry
+製靴業	せいかぎょう		0	0	the shoemaking industry
+製鉄所	せいてつじょ;せいてつしょ		4	0	ironworks; steelworks
+製鉄業	せいてつぎょう		0	0	the iron industry
+製糖所	せいとうじょ		0	0	sugar refinery
+製糖業	せいとうぎょう		0	0	the sugar industry
+汽缶;汽罐;汽鑵	きかん		0	0	boiler
+汽缶室	きかんしつ		0	0	boiler room
+汽艇	きてい		0	0	(steam) launch
+煽り止め;あおり止め	あおりどめ		0	0	doorstop
+煽り足	あおりあし		0	0	scissors kick (swimming)
+偽足;擬足	ぎそく		0	0	pseudopodium; pseudopod (temporary protrusion of an ameboid cell)
+偽造品	ぎぞうひん		0	0	counterfeit goods; fake; (a) forgery
+偽膜	ぎまく		0	0	false membrane
+能力給	のうりょくきゅう		0	0	payment based on ability
+能装束	のうしょうぞく		0	0	noh costume
+能登半島	のとはんとう		0	0	Noto Peninsula (Ishikawa Prefecture)
+賽銭箱;さいせん箱	さいせんばこ		0	0	offertory box
+幽門狭窄	ゆうもんきょうさく		0	0	pyloric stenosis
+幽遠	ゆうえん		0	0	deep and remote
+陽性反応	ようせいはんのう		0	0	positive reaction
+陽動作戦	ようどうさくせん		0	0	diversionary tactics
+陽転	ようてん		0	0	positive reaction (to medical test)
+陽報	ようほう		0	0	open reward (for anonymous act of charity)
+陽極線	ようきょくせん		0	0	anode ray; positive ray; canal ray
+軽口話	かるくちばなし		0	0	light jest or story
+軽水	けいすい		0	0	light water
+軽め;軽目	かるめ		0	0	light (weight)
+軽合金	けいごうきん		0	0	light alloy
+軽舟	けいしゅう		0	0	light boat; skiff
+軽妙洒脱	けいみょうしゃだつ		0	0	witty; smart and polished
+軽佻	けいちょう		0	0	flippant; frivolous; thoughtless; careless
+軽信	けいしん		0	0	gullibility
+軽便鉄道	けいべんてつどう		0	0	narrow-gauge railway; light railway
+軽浮	けいふ		0	0	fickle; frivolous
+軽挙	けいきょ		0	0	hasty act; rash act
+軽捷	けいしょう		0	0	nimble
+軽業師	かるわざし		0	0	acrobat
+軽罪	けいざい		0	0	minor offense; minor offence; misdemeanor; misdemeanour
+軽演劇	けいえんげき		0	0	light comedy
+軽薄短小	けいはくたんしょう		0	0	small, light and thin (of consumer products, esp. electronics)
+軽鴨	かるがも		0	1	spot-billed duck (Anas poecilorhyncha)
+軽爆撃機	けいばくげきき		0	0	light bomber
+軽躁	けいそう		0	0	thoughtless; flighty
+好一対	こういっつい		0	0	well-matched
+いい人;好い人	いいひと		0	0	good-natured person; good person|(one's) lover; boyfriend; girlfriend
+いい子;好い子;良い子;好い児	いいこ;よいこ=好い子,良い子,好い児		0	0	good boy; good girl
+好下物	こうかぶつ		0	0	favorite snack to have with drinks; favourite snack to have with drinks
+好天気	こうてんき		0	0	fine weather
+好古	こうこ		0	0	love of antiquities
+好打	こうだ		1	0	good hit
+好打者	こうだしゃ		0	0	good batter
+好好爺;好々爺	こうこうや		0	0	good-natured old man
+いい気;好い気;良い気	いいき		0	0	easygoing; optimistic; conceited
+いい気味;好い気味	いいきみ;いいきび		0	0	it serves you (him) right; it's what you (he) deserves
+好気性生物	こうきせいせいぶつ		0	0	aerobe
+好気性細菌	こうきせいさいきん		0	0	aerobic bacteria
+いい年;好い年	いいとし		0	0	mature age; advanced age; maturity|age when one is old enough to know better
+いい仲;好い仲	いいなか		0	0	love for one another
+好色文学	こうしょくぶんがく		0	0	erotic or pornographic literature (Edo period)
+好色本	こうしょくぼん		0	0	erotic or pornographic book (Edo period)
+好色家	こうしょくか		0	0	lustful person
+好角家	こうかくか		0	0	sumo fan
+好走;巧走	こうそう		1	0	good run; fine running; running well
+好材料	こうざいりょう		0	0	good material; valuable data|positive factor (for the stock market); good news
+好奇	こうき		1	0	inquisitiveness
+好き放題	すきほうだい		0	0	self-indulgence; doing as one pleases
+好取組	こうとりくみ		0	0	good game or match
+好配	こうはい		0	0	good spouse|good dividend
+好球	こうきゅう		1	0	good pitch (to hit); easy pitch
+好望	こうぼう		0	0	promising future
+好悪	こうお		0	0	likes and dislikes
+好期	こうき		0	0	ideal time
+好結果	こうけっか		0	0	good results or outcome
+好塩菌	こうえんきん		0	0	halobacteria
+好戦	こうせん		1	0	belligerence
+好戦国	こうせんこく		0	0	warlike nation
+好戦的	こうせんてき		0	0	belligerent; warlike
+好意的	こういてき		0	0	favorable; favourable
+好敵手	こうてきしゅ		1	0	worthy opponent; worthy rival; good match
+いい顔;好い顔	いいかお		0	0	big-shot; influential person|happy face; smiling face|sympathetic attitude; getting along with; being all smiles
+白人種	はくじんしゅ		0	0	white race
+白子	しらす;シラス		0	1	whitebait|elver (young eel)
+白子鳩	しらこばと;シラコバト		0	1	Eurasian collared dove (Streptopelia decaocto); collared dove
+白太	しらた		0	0	sapwood
+白内障;白内症	はくないしょう		4	0	cataract
+白文	はくぶん		0	0	unpunctuated Chinese texts
+白水	しろみず		1	0	color of water after washing rice (colour)
+白木蓮	はくもくれん		0	0	white magnolia; Magnolia denudata
+白日夢	はくじつむ		0	0	daydream
+白白	はくはく		0	0	clear
+白々;白白	しらじら;しらしら		0	0	growing light (e.g. at dawn)|pale|appearing dumb; talking in an obvious way
+白玉	しらたま;シラタマ		1	0	white gem (esp. a pearl)|rice flour dumpling|white-flowered camellia
+白玉粉	しらたまこ		0	0	refined rice flour; rice flour for dumplings
+白玉楼	はくぎょくろう		0	0	celestial tower of dead poets, artists, etc.
+白瓜	しろうり		0	0	melon cucumber
+白色人種	はくしょくじんしゅ		0	0	white race; Caucasians
+白地	しろじ;しらじ		4	0	white background|blank|female virgin
+白地図	はくちず		0	0	outline map; blank map; base map
+白光	はっこう		0	0	white light; corona
+白百合	しらゆり		1	0	white lily
+白灯油	はくとうゆ		0	0	kerosene
+白糸	しらいと		1	0	white thread
+白亜館	はくあかん		0	0	The White House
+白兵戦	はくへいせん		0	0	hand-to-hand combat
+白妙;白栲	しろたえ;しらたえ		0	0	white cloth|white
+白波;白浪	しらなみ		0	0	whitecaps; white-crested waves|thief
+白拍子;素拍子	しらびょうし		0	0	prostitute|tempo in gagaku
+白雨	はくう		0	0	rain shower
+白面	はくめん		0	0	fair complexion; face without makeup; inexperience
+白ごま;白ゴマ;白胡麻	しろごま=白ごま,白胡麻;しろゴマ=白ゴマ		0	0	white sesame seeds
+白星	しろぼし		4	0	white circle; white star|victory mark
+白砂青松	はくしゃせいしょう;はくさせいしょう		0	0	beautiful stretch of sandy beach dotted with pine trees; white sand, green pines
+白砂糖	しろざとう		0	0	white sugar
+白眉	はくび		0	0	finest example; the best (of)|white eyebrows
+白酒	しろざけ		0	0	sweet white sake|doburoku (unrefined sake)
+白浜	しらはま		1	0	white sandy beach
+白梅	しらうめ;はくばい		1	0	white plum blossoms; white Japanese apricot; white-blossomed plum
+白馬	はくば;しろうま		4	0	white horse|unrefined sake
+白描	はくびょう		0	0	plain sketch
+白雪姫	しらゆきひめ		0	0	Snow White
+白鳥座;はくちょう座	はくちょうざ		0	0	Cygnus (constellation); the Swan
+白葡萄酒;白ブドウ酒	しろぶどうしゅ=白葡萄酒;しろブドウしゅ=白ブドウ酒		0	0	white wine
+白焼き;白焼	しらやき		0	0	seafood grilled without seasoning|unglazed ceramic ware
+白無垢	しろむく		0	0	white kimono
+白斑	はくはん;しらふ;しろぶち		0	0	white spot|bright spot; facula|vitiligo; leukoderma; leukoma
+白装束	しろしょうぞく		1	0	white clothing
+白雲石	はくうんせき		0	0	dolomite
+白鼠	しろねずみ		0	0	white rat or mouse
+白皙	はくせき		0	0	white
+白詰草;白詰め草	しろつめくさ;シロツメクサ		0	0	white clover (Trifolium repens); Dutch clover
+白話	はくわ		0	0	colloquial Chinese
+白鉄鉱	はくてっこう		0	0	marcasite
+白鉛鉱	はくえんこう		0	0	cerussite; white lead ore
+白髪染め	しらがぞめ		0	0	hair dye (for graying hair)
+白髪頭	しらがあたま		0	0	gray or silver haired (grey)
+白熊	しろくま;シロクマ		0	0	polar bear (Ursus maritimus)
+白磁	はくじ		0	0	white porcelain
+白銀	はくぎん		1	0	silver|snow
+白銅	はくどう		1	0	nickel and copper alloy
+白銅貨	はくどうか		0	0	nickel coin
+白熱灯	はくねつとう		0	0	incandescent lamp
+白熱戦	はくねつせん		0	0	furious fighting
+白濁	はくだく		0	0	cloudiness; turbidity; nebula (medical)
+白魔	はくま		0	0	heavy snowfall; white devil
+白蝋	はくろう		0	0	white wax
+白蝋病	はくろうびょう		0	0	Raynaud's disease
+白鷺	しらさぎ;はくろ		1	0	heron with all-white plumage (incl. egrets); white heron
+鑽孔	さんこう		0	0	boring; punching
+楽土	らくど		0	0	paradise
+楽長	がくちょう		0	0	bandmaster; conductor
+楽屋落ち	がくやおち		0	0	shoptalk; matters incomprehensible to outsiders|inside joke; private joke
+楽屋話	がくやばなし		0	0	inside story; confidential talk
+楽音	がくおん		0	0	musical note
+楽寝	らくね		0	0	comfortable rest or sleep
+楽楽;楽々	らくらく		1	0	comfortably; easily
+楽節	がくせつ		0	0	musical passage or section
+楽器店	がっきてん		0	0	store selling musical instruments
+楽観主義	らっかんしゅぎ		0	0	optimism
+追い上げる	おいあげる	1	4	0	to gain on; to put pressure on; to close in on
+追い求める;追求める	おいもとめる	1	1	0	to pursue
+追いまくる;追い捲る;追い捲くる	おいまくる	5	0	0	to disperse; to chase away|to pursue relentlessly; to be in hot pursuit
+追い落とす	おいおとす	5	1	0	to disperse; to take a castle
+追いすがる;追い縋る	おいすがる	5	0	0	to be hot on a person's heels
+扇ぎ立てる;煽ぎ立てる	あおぎたてる	1	0	0	to fan incessantly; to agitate; to instigate
+追って;逐って;追而	おって		0	0	later on; shortly; presently; afterwards|P.S.
+製織	せいしょく		0	0	weaving
+白い物	しろいもの		0	0	something white; snow; gray hair; grey hair
+追試	ついし		1	0	supplementary examination
+災いする	わざわいする	s	0	0	to be the ruin of (a person)
+いい線を行く;良い線を行く;好い線を行く	いいせんをいく;よいせんをいく=良い線を行く,好い線を行く	5	0	0	to be on the right track; to go well
+命を懸ける;命を賭ける;命をかける	いのちをかける	1	0	0	to put one's life on the line; to risk one's life; to put everything one has into it
+命を保つ	いのちをたもつ	5	0	0	to preserve life
+軽い犯罪	かるいはんざい		0	0	minor offense; minor offence
+楽譜台	がくふだい		0	0	music stand
+汽圧	きあつ		0	0	steam pressure
+汽船積み	きせんずみ		0	0	shipment by steamer
+偽造印	ぎぞういん		0	0	forged seal
+国表	くにおもて		0	0	one's home; one's native province
+国侍	くにざむらい		0	0	provincial samurai
+国尽くし	くにずくし		0	0	enumeration of the names of countries
+国の栄え	くにのさかえ		0	0	prosperity of a country
+国の誉れ	くにのほまれ		0	0	national glory
+国破れて	くにやぶれて		0	0	with one's country in ruins
+国を売る	くにをうる	5	0	0	to betray one's country (to an enemy)
+国を治める	くにをおさめる	1	0	0	to manage a state; to govern a country
+好影響	こうえいきょう		0	0	favorable influence; favourable influence
+好機を逃す	こうきをのがす	5	0	0	to let an opportunity slip
+国司	こくし;くにのつかさ		0	0	provincial governor (under the ritsuryo system, any of a group of officials, esp. the director)
+国政を司る	こくせいをつかさどる	5	0	0	to administer the affairs of state
+国礎	こくそ		0	0	pillar of state
+国防論	こくぼうろん		0	0	the question of national defense (defence)
+国民皆保険	こくみんかいほけん		0	0	medical insurance for the whole nation
+国会対策委員会	こっかいたいさくいいんかい		0	0	committee of the National Diet
+国家の柱石	こっかのちゅうせき		0	0	pillar of state
+国家百年の計	こっかひゃくねんのけい		0	0	permanent national policy
+国境を侵す	こっきょうをおかす	5	0	0	to violate the border; to invade the frontier district
+国境を固める	こっきょうをかためる	1	0	0	to fortify the frontier
+国旗を掲げる	こっきをかかげる	1	0	0	to hoist the national flag
+国慶	こっけい		0	0	National day (of China)
+国交を結ぶ	こっこうをむすぶ	5	0	0	to enter into diplomatic relations
+白髪交じりの髪	しらがまじりのかみ		0	0	grizzled hair
+白だと判る	しろだとわかる	5	0	0	to be found innocent
+白鉢巻	しろはちまき		0	0	white hairband
+命令を下す	めいれいをくだす	5	0	0	to give an order
+製作所	せいさくしょ;せいさくじょ		0	0	works; factory; plant
+製材業	せいざいぎょう		0	0	lumbering (sawing) industry
+製袋	せいたい		0	0	bag manufacturing
+製氷皿	せいひょうざら		0	0	ice tray; ice-cube tray
+製麻	せいま		0	0	flax (hemp) spinning; hemp dressing
+楽しい思い出	たのしいおもいで		0	0	happy memory; sweet memory
+追刊	ついかん		0	0	additional publication
+都会を離れる	とかいをはなれる	1	0	0	to leave town
+都議	とぎ		5	0	Metropolitan assemblyman
+都議選	とぎせん		0	0	Tokyo Assembly elections
+都督	ととく		0	0	governor-general
+能掛かり	のうがかり		0	0	resembling a noh performance
+能を演ずる	のうをえんずる	1	0	0	to play a noh drama
+白頭翁	はくとうおう		0	0	windflower; anemone|white-haired old man|grey starling (gray)
+白兵	はくへい		0	0	unsheathed sword
+白金族	はっきんぞく		0	0	platinum group
+命により;命に依り	めいにより		0	0	under the orders of; by order (command)
+命令を伝える	めいれいをつたえる	1	0	0	to pass on an order; to pass the word
+命を奉じる	めいをほうじる	1	0	0	to obey orders
+いい男;好い男;良い男;よい男	いいおとこ=いい男,好い男,良い男;よいおとこ=好い男,良い男,よい男		0	0	handsome man; looker|good guy; great guy|influential person (esp. in the yakuza)|sumo wrestler
+楽に暮らす	らくにくらす	5	0	0	to live in comfort
+災いを招く	わざわいをまねく	5	0	0	to bring calamity upon oneself; to invite disaster; to court disaster
+ポン柑;椪柑;凸柑	ポンかん;ポンカン		0	1	ponkan orange (Citrus reticulata); tangerine
+白頭鷲;白頭ワシ	はくとうわし=白頭鷲;はくとうワシ=白頭ワシ;ハクトウワシ		0	1	bald eagle (Haliaeetus leucocephalus)
+	ポイントメイク;ポイントメーク;ポイント・メイク;ポイント・メーク		0	0	making up only parts of one's face instead of doing a full make-up job
+	ポケバイ		0	0	pocket bike (very small motorbike)
+	ポケハロ		0	0	"pocket Hello Kitty" that combines a pedometer and a tamagotchi
+	ポケベル		0	0	pager; beeper
+	ポケモン		0	0	Pokémon
+	ポジフィルム;ポジ・フィルム		0	0	positive film; reversal film; slide film
+	ポテチ		0	0	potato chips; potato crisps
+軽トラック	けいトラック		0	0	minitruck; light truck; small truck; light pickup
+軽カー	けいカー;ケイカー		0	0	k-car; kei car; lightweight car with low registration costs
+ポリ公	ポリこう		0	0	police; policeman; police officer
+ポリ袋	ポリぶくろ		0	0	plastic bag; polyethylene bag
+	ポシャる	5	0	0	to break down; to fail; to fizzle; to flop
+	ポッケ		0	0	pocket
+	ポリバケツ;ポリ・バケツ		0	0	polyethylene bucket
+	ポリバス		0	0	polyethylene bathtub
+都市再生	としさいせい		0	0	urban regeneration
+好ゲーム	こうゲーム		0	0	good game
+好プレー;好プレイ	こうプレー=好プレー;こうプレイ=好プレイ		0	0	good play
+	ポルターガイスト		0	0	poltergeist
+軽犯罪法	けいはんざいほう		0	0	Minor Offenses Act
+軽量級	けいりょうきゅう		0	0	lightweight class
+国会議事録	こっかいぎじろく		0	0	Diet Record
+国語学	こくごがく		1	0	Japanese philology; Japanese linguistics
+国語審議会	こくごしんぎかい		0	0	Japanese Language Council
+国際協定	こくさいきょうてい		0	0	international agreement; accord
+国際情勢	こくさいじょうせい		0	0	international situation
+国際条約	こくさいじょうやく		0	0	international treaty
+国際親善	こくさいしんぜん		0	0	international goodwill
+国際政治	こくさいせいじ		0	0	international politics; world politics
+国際線	こくさいせん		0	0	international air route
+国際都市	こくさいとし		0	0	cosmopolitan city
+国際紛争	こくさいふんそう		0	0	international dispute
+国士無双	こくしむそう		0	0	distinguished person|thirteen orphans; winning hand containing one of each terminal and honor tile plus one extra copy of any of them
+国内事情	こくないじじょう		0	0	internal (domestic) affairs
+国内線	こくないせん		0	0	domestic air route; domestic airline (company)
+国内法	こくないほう		0	0	municipal (civic) law; domestic law; national law
+国民経済	こくみんけいざい		0	0	national economy
+	ポプラ		0	0	poplar (esp. Lombardy poplar, Populus nigra var. italica)
+製作費	せいさくひ		4	0	manufacturing cost; production cost
+製紙工場	せいしこうじょう		0	0	paper mill (factory)
+製図板	せいずばん		0	0	drawing board; drafting board
+製造工程	せいぞうこうてい		0	0	manufacturing process
+製造所	せいぞうしょ;せいぞうじょ		0	0	factory; manufactory; works; mill
+製造年月日	せいぞうねんがっぴ		0	0	date of manufacture
+製造番号	せいぞうばんごう		0	0	(manufacturer's) serial number
+製本屋	せいほんや		0	0	bookbinder
+製薬会社	せいやくがいしゃ		0	0	pharmaceutical (drug) company
+追加注文	ついかちゅうもん		0	0	additional order; adding to an existing order
+追跡調査	ついせきちょうさ		0	0	follow-up (tracing) survey
+都市銀行	としぎんこう		0	0	city bank; metropolitan bank
+都市交通	としこうつう		0	0	urban transport; urban transit
+都市部	としぶ		3	0	urban area; urban district
+都立高校	とりつこうこう		0	0	metropolitan high school
+白色光	はくしょくこう		0	0	white light
+白鳥の歌	はくちょうのうた		0	0	swan song
+命題関数	めいだいかんすう		0	0	propositional (sentential) function
+命中率	めいちゅうりつ		0	0	accuracy rate
+命名法	めいめいほう		0	0	nomenclature
+軽電機	けいでんき		0	0	(electrical) appliance
+好んで	このんで		4	0	by (from) choice; by (for) preference; of one's own accord; of one's (own) free will
+製麺	せいめん		0	0	noodle making
+白州;白洲	しらす		1	0	white sandbar; white sandbank|area in a garden or entrance of a house laid with white sand or pebbles|gravel separating a noh stage from the audience
+白味噌	しろみそ		0	0	light-brown miso
+楽句	がっく		0	0	phrase
+軽	けい		4	0	light (e.g. aircraft, truck)|light motor vehicle (up to 660cc and 64bhp); kei car
+国立予防衛生研究所	こくりつよぼうえいせいけんきゅうしょ		1	0	National Institute of Health
+追行	ついこう		0	0	pursuit; carrying out
+追完	ついかん		0	0	subsequent completion
+好選手	こうせんしゅ		0	0	strong or skillful person; good player
+ポピュラー音楽	ポピュラーおんがく		0	0	pop music; pop song
+ポリアミド樹脂	ポリアミドじゅし		0	0	polyamide resin
+ポリアミド繊維	ポリアミドせんい		0	0	polyamide fiber; polyamide fibre
+ポリエステル繊維	ポリエステルせんい		0	0	polyester fiber; polyester fibre
+ポリ酢酸ビニル	ポリさくさんビニル		0	0	polyvinyl acetate; PVAC
+ポリリン酸;ポリ燐酸	ポリリンさん=ポリリン酸;ポリりんさん=ポリ燐酸		0	0	polyphosphoric acid
+ポルノ映画	ポルノえいが		0	0	pornographic film; blue film
+ポンプ水車	ポンプすいしゃ		0	0	reversible pump-turbine
+楽あれば苦あり;楽有れば苦有り	らくあればくあり		0	0	after pleasure comes pain; there is no pleasure without pain; there is no rose without a thorn; take the good with the bad
+	ポッド		0	0	pod
+国土交通省	こくどこうつうしょう		0	0	Ministry of Land, Infrastructure, Transport and Tourism
+国家公安委員会	こっかこうあんいいんかい		1	0	National Public Safety Commission
+国内外	こくないがい		0	0	domestic and foreign; inside and outside the country
+いい加減にする;好い加減にする	いいかげんにする	s	0	0	to put an end to something; to get something over with; to quit something one has been engaged in too long or to an excessive degree
+楽チン;楽ちん	らくチン=楽チン;らくちん=楽ちん;ラクチン		0	0	easy-peasy; easy; simple|pleasant; comfortable; comfy
+国民的基盤	こくみんてききばん		0	0	based on a nation's people; popular base
+	ボコボコ;ぼこぼこ;ポコポコ;ぽこぽこ		0	0	with a burble|hollow (sounding)|holey; full of holes or dents; lumpy; bumpy|viciously beating; hitting and kicking repeatedly|here and there
+	ポータルサイト;ポータル・サイト		0	0	portal site (Internet); portal
+	ポリフェノール		0	0	polyphenol
+	ポルノサイト;ポルノ・サイト		0	0	porn site
+	ポンジー		0	0	Ponzi scheme
+偽造紙幣	ぎぞうしへい		0	0	fake bill
+軽自動車税	けいじどうしゃぜい		0	0	light vehicle tax
+軽水原子炉	けいすいげんしろ		0	0	light-water nuclear reactor
+軽度認識障害	けいどにんしきしょうがい		0	0	mild cognitive impairment; MCI
+国営テレビ局	こくえいテレビきょく		0	0	state-run television station
+国家元首夫人	こっかげんしゅふじん		0	0	first lady
+国家体制	こっかたいせい		0	0	national polity
+国家予算	こっかよさん		0	0	national budget
+国外追放	こくがいついほう		0	0	deportation; expulsion from the country
+国境地帯	くにざかいちたい		0	0	border zone
+国債先物	こくさいさきもの		0	0	government bond futures
+国債発行	こくさいはっこう		0	0	government bond issuance
+国際カルテル	こくさいカルテル		0	0	international cartel
+国際ローミング	こくさいローミング		0	0	global roaming (mobile telephone); international roaming
+国際海事機関	こくさいかいじきかん		0	0	International Maritime Organization (Organisation); IMO
+国際競争	こくさいきょうそう		0	0	global competition
+国際競争力	こくさいきょうそうりょく		0	0	international competitiveness; global competitiveness
+国際金融市場	こくさいきんゆうしじょう		0	0	international financial market
+国際決済銀行	こくさいけっさいぎんこう		0	0	Bank for International Settlements; BIS
+国際原子力機関	こくさいげんしりょくきかん		0	0	International Atomic Energy Agency; IAEA
+国際司法裁判所	こくさいしほうさいばんしょ		0	0	International Court of Justice; ICJ
+国際組織	こくさいそしき		0	0	international organization; international organisation
+国際逮捕状	こくさいたいほじょう		0	0	international arrest warrant
+国際犯罪	こくさいはんざい		0	0	international crime
+国際平和活動	こくさいへいわかつどう		0	0	international peace activity
+国際捕鯨委員会	こくさいほげいいいんかい		0	0	International Whaling Commission; IWC
+国際放射線防護委員会	こくさいほうしゃせんぼうごいいんかい		0	0	International Commission on Radiological Protection; ICRP
+国民健康保険制度	こくみんけんこうほけんせいど		0	0	national health insurance program (programme)
+国有企業	こくゆうきぎょう		0	0	state-owned enterprise; SOE
+国連開発計画	こくれんかいはつけいかく		0	0	United Nations Development Program; UNDP
+国連環境計画	こくれんかんきょうけいかく		0	0	United Nations Environment Programme (Program); UNEP
+国連監視軍	こくれんかんしぐん		0	0	UN observer force
+国連監視検証査察委員会	こくれんかんしけんしょうささついいんかい		0	0	UN Monitoring, Verification and Inspection Commission; UNMOVIC
+国連児童基金	こくれんじどうききん		0	0	United Nations Children's Fund; UNICEF
+国連食糧農業機関	こくれんしょくりょうのうぎょうきかん		0	0	UN Food and Agriculture Organization (Organisation); FAO
+国連人権委員会	こくれんじんけんいいんかい		0	0	United Nations Human Rights Commission
+国連難民高等弁務官事務所	こくれんなんみんこうとうべんむかんじむしょ		0	0	Office of the United Nations High Commissioner for Refugees; UNHCR
+国連平和維持軍	こくれんへいわいじぐん		0	0	UN peacekeeping forces
+製造物責任	せいぞうぶつせきにん		0	0	product liability
+製造物責任法	せいぞうぶつせきにんほう		0	0	product liability law
+製品回収	せいひんかいしゅう		0	0	recall (of goods); product recall
+追徴課税	ついちょうかぜい		0	0	additional tax
+能率給方式	のうりつきゅうほうしき		0	0	merit system
+能力主義制度	のうりょくしゅぎせいど		0	0	meritocratic system
+白熱電球	はくねつでんきゅう		0	0	light bulb; incandescent light bulb
+飽和市場	ほうわいちば		0	0	saturated market
+陽電子放射断層撮影	ようでんしほうしゃだんそうさつえい		0	0	positron emission tomography; PET
+	ポツリポツリ;ぽつりぽつり		0	0	intermittently; bit by bit; little by little; by ones and twos|in drops (e.g. of rain)
+	ポテトサラダ;ポテト・サラダ		0	0	potato salad
+	ポリオワクチン		0	0	polio vaccine; poliomyelitis vaccine
+	ポンコツ;ぽんこつ		0	0	piece of junk; worn-out article|clumsy; useless; no good; unreliable|dismantled car|hitting (with fist); striking
+白鼻心	はくびしん;ハクビシン		0	0	civet (animal)
+国側	くにがわ		0	0	the State
+能わず	あたわず		0	0	unable to do; impossible to do
+好条件	こうじょうけん		0	0	favourable terms; favorable terms; favourable conditions; favorable conditions
+国際連盟	こくさいれんめい		0	0	League of Nations
+国民党	こくみんとう		0	0	Constitutional Nationalist Party (1910-1922)|Guomindang (Chinese Nationalist Party); Kuomintang
+	ぽっかり		0	0	lightly|gaping wide|suddenly; unexpectedly
+	ポツリ;ポツン;ぽつり;ぽつん;ぽっつり;ポッツリ		0	0	isolated; standing alone|falling in drops (e.g. rain)|saying a single word; muttering just a few words
+軽んずる	かろんずる	1	0	0	to despise; to belittle; to look down on
+製する	せいする	s	0	0	to make (something)
+白ワイン	しろワイン		0	0	white wine
+追っかけ;追っ掛け	おっかけ		3	0	chase; pursuit|chase scene (in a movie)|obsessive fan who follows a celebrity around; groupie|in (quick) succession; soon (after)
+都銀	とぎん		0	0	city bank; metropolitan bank
+軽竜騏兵	けいりゅうきへい		0	0	(Royal) light cavalry
+偽小切手	ぎこぎって		0	0	counterfeit check (cheque); bad paper
+	ポリッジ		0	0	porridge
+白髪交じり;白髪混じり;白髪まじり	しらがまじり		0	0	grizzled; (hair) streaked with grey (gray)
+白物家電;シロモノ家電;白モノ家電	しろものかでん=白物家電;シロモノかでん=シロモノ家電;しろモノかでん=白モノ家電		0	0	white goods; large household electrical appliances
+白物;白モノ	しろもの=白物;しろモノ=白モノ;シロモノ		0	0	white goods; large household electrical appliances
+国庫補助	こっこほじょ		0	0	government subsidy; state aid; state assistance
+国試	こくし		0	0	state examination (e.g. medical school)
+国都	こくと		0	0	(national) capital city
+ポイ捨て;ぽい捨て	ポイすて=ポイ捨て;ぽいすて=ぽい捨て		0	0	littering, esp. such things as empty cans, cigarette butts, dog faeces, etc. along roads, in parks, etc.; careless tossing away
+ポンチ絵	ポンチえ		0	0	cartoon; caricature
+国費留学生	こくひりゅうがくせい		0	0	government-financed or sponsored foreign student
+楽日	らくじつ		0	0	last day of a tournament
+白房	しろぶさ		0	0	white tassel hung above the southwest corner of the ring
+飽かぬ	あかぬ		0	0	(something) one never tires of; unwearied; unwearying
+飽き易い	あきやすい	i	0	0	easily bored; quick to lose interest; fickle; capricious
+飽くなき;飽く無き	あくなき		0	0	insatiable; untiring; persistent
+白っぽい	しろっぽい	i	0	0	whitish
+陽忍	ようにん		0	0	ninja working in the open; non-undercover ninja
+陽イオン	ようイオン		0	0	cation; positive ion
+能天気;能転気;脳天気;ノー天気	のうてんき=能天気,能転気,脳天気;ノーてんき=ノー天気		0	0	laid-back; carefree; easygoing; thoughtless
+槽	そう		0	0	body (of a biwa)
+白い目で見る	しろいめでみる	1	0	0	to look coldly at; to turn a cold shoulder
+白板	パイパン		0	0	white dragon tile|shaved pubic area; person with little or no pubic hair
+好機到来	こうきとうらい		0	0	advent of a golden opportunity
+軽鬆土	けいそうど		0	0	loam; humus|soil formed from fine volcanic ash
+鷽	うそ;ウソ		0	1	Eurasian bullfinch (Pyrrhula pyrrhula); Japanese bullfinch
+追い迫る	おいせまる	5	0	0	to gain on (someone); to run (someone) close
+追い出しコンパ	おいだしコンパ		0	0	farewell party; send-off party
+追いつ追われつ	おいつおわれつ		0	0	cat-and-mouse (race); lead changing hands many times
+追い抜き;追抜き	おいぬき		0	0	overtaking; passing|pursuit (event)
+	ポーション		0	0	portion|potion (e.g. magical)
+白血球の数の低下	はっけっきゅうのかずのていか;はっけっきゅうのすうのていか		0	0	agranulocytosis (not enough white blood cells)
+国系	こっけい		0	0	country of origin; ethnicity
+精げる;白げる	しらげる	1	0	0	to polish (rice); to refine; to purify
+好評嘖々;好評嘖嘖	こうひょうさくさく		0	0	enjoying great popularity; receiving widespread high praise; being a great success with the public
+白昼堂々;白昼堂堂	はくちゅうどうどう		0	0	openly (unashamedly) in broad daylight
+偽悪趣味	ぎあくしゅみ		0	0	propensity to put oneself in as bad a light as possible; being prone to act bad
+偽装工作	ぎそうこうさく		0	0	diversionary tactics (maneuvering); disguise; hide by camouflage
+偽装難民	ぎそうなんみん		0	0	fake refugee; phony refugee; illegal migrant disguised as a refugee
+軽薄才子	けいはくさいし		0	0	shallow, glib and obsequious person
+牽制作戦	けんせいさくせん		0	0	diversionary operations
+好事多魔	こうじたま		0	0	Happy events are often accompanied by difficulties; Unsullied joy is rare
+国威発揚	こくいはつよう		0	0	enhancing national prestige; expanding national influence
+国際感覚	こくさいかんかく		0	0	cosmopolitan (international) way of thinking; feeling for the wider world
+国際場裡	こくさいじょうり		0	0	the international arena
+国際力学	こくさいりきがく		0	0	dynamics of international (foreign) relations
+国色無双	こくしょくむそう		0	0	(a woman of) unparalleled beauty; (a woman's beauty being) matchless throughout the land
+国家存亡	こっかそんぼう		0	0	the fate of a nation; life-or-death (situation) for a nation; national crisis
+国家多事	こっかたじ		0	0	eventful times for the nation; the nation being in turmoil; the storm clouds gathering in the land
+白田売買	しろたばいばい		0	0	dealing in rice speculating on the year's harvest while the paddies are still covered with snow
+追善興行	ついぜんこうぎょう		0	0	memorial performance; performance in memory of someone
+都合次第	つごうしだい		0	0	depending on the (one's) situation (circumstances); at one's pleasure
+白紙委任	はくしいにん		0	0	carte blanche; blank check; blank cheque; unconditional authority
+白紙還元	はくしかんげん		0	0	being returned (sent back) to the drawing board
+白紙撤回	はくしてっかい		0	0	complete revocation; total retraction
+白昼公然	はくちゅうこうぜん		0	0	openly and in broad daylight
+白馬非馬	はくばひば		0	0	sophistry; sophism; false syllogism
+白話小説	はくわしょうせつ		0	0	novel written in colloquial Chinese
+剽悍無比	ひょうかんむひ		0	0	as fierce and nimble as any; daring and agile without equal
+飽食暖衣	ほうしょくだんい		0	0	being well fed and warmly clothed
+命令口調	めいれいくちょう		0	0	tone of command; authoritative tone; commanding tone
+幽体離脱	ゆうたいりだつ		0	0	out-of-body experience
+幽霊社員	ゆうれいしゃいん		0	0	bogus (phantom) employee
+	ポキッと;ぽきっと;ぼきっと		0	0	snappingly; with a snap
+	ぽっくり;ポックリ		0	0	(dying) suddenly|(breaking) brittly; with a snap|softly and swellingly
+命名日	めいめいび		0	0	baptism day; name day
+追従外交	ついしょうがいこう		0	0	sycophantic diplomacy; servile diplomacy
+	ポイズンピル;ポイズン・ピル		0	0	poison pill (anti-takeover measure)
+白飯	はくはん;しろめし		0	0	cooked white rice
+袵;衽	おくみ		0	0	gusset (esp. in kimono); gore
+都連	とれん		0	0	(Tokyo) party chapter
+国際緊急援助隊	こくさいきんきゅうえんじょたい		0	0	international disaster relief team; international emergency aid unit
+国緊隊	こくきんたい		0	0	Japan International Cooperation Agency; JICA
+白妙菊	しろたえぎく;シロタエギク		0	0	type of chrysanthemum (white leafed) (senecio cineria)
+	ポマード		0	0	pomade
+白鑞;白目;白め	しろめ;はくろう=白鑞;びゃくろう=白鑞;しろみ=白鑞		0	0	pewter; solder
+おしろい花;白粉花	おしろいばな;オシロイバナ		0	1	marvel-of-Peru (Mirabilis jalapa); four-o'clock plant
+白膠木	ぬるで;ぬりで;ぬで;ヌルデ		0	1	Chinese sumac (Brucea javanica)
+白雲木	はくうんぼく;ハクウンボク		0	0	fragrant styrax; styrax obassia
+白樫	しらかし;シラカシ		0	0	quercus myrsinifolia; bamboo Leaved Oak; quercus myrsinaefolia
+国境警備兵	こっきょうけいびへい		0	0	border guard
+	ポカミス;ぽかミス		0	0	careless mistake
+	ポカ;ぽか		0	0	blunder; (careless) mistake; error
+好印象	こういんしょう		0	0	good impression; favorable impression
+	ポリエチレンテレフタレート;ポリエチレンテレフタラート;ポリエチレン・テレフタレート;ポリエチレン・テレフタラート		0	0	polyethylene terephthalate; PET
+	ポリオレフィン;ポリオーラフィン		0	0	polyolefin
+ポリエチレン樹脂	ポリエチレンじゅし		0	0	polyethylene resin
+	ポロシャツ;ポロ・シャツ		0	0	polo shirt
+	ポートレート;ポートレイト		3	0	portrait
+	ポインセチア		0	0	poinsettia
+ポエニ戦争	ポエニせんそう		0	0	Punic Wars (Rome and Carthage)
+	ポップコーン		0	0	popcorn
+	ポニー		0	0	pony
+ポメラニア犬	ポメラニアけん		0	0	Pomeranian (dog)
+	ポラロイド		0	0	Polaroid (camera)
+	ポリウレタン		0	0	polyurethane
+	ポンチ		0	0	punch (drink)|punch (tool)
+	ポンポンダリア;ポンポン・ダリア		0	0	pompon dahlia
+	ポディウム		0	0	podium
+賽は投げられた;サイは投げられた;さいは投げられた	さいはなげられた=賽は投げられた,さいは投げられた;サイはなげられた=サイは投げられた		0	0	the die is cast; there is no going back; point of no return; alea iacta est
+製販	せいはん		0	0	manufacture and sales|vertical integration
+製造販売	せいぞうはんばい		0	0	manufacture and sales|vertical integration
+製販同盟	せいはんどうめい		0	0	producer-retailer alliance
+製番	せいばん		0	0	product number
+好業績	こうぎょうせき		0	0	good business results
+白兵主義	はくへいしゅぎ		0	0	strategy of close-quarters fighting
+国民純生産	こくみんじゅんせいさん		0	0	net national product; NNP
+飽く;厭く;倦く	あく	5	0	0	to tire of; to lose interest in
+	っぽい;ぽい	i	3	0	-ish; -like
+白豪主義;白濠主義	はくごうしゅぎ		0	0	White Australia Policy (pre-1965 Australian immigration policy)
+男神;陽神;夫神	おがみ;おのかみ=男神;おとこがみ=男神;ようしん=陽神		0	0	male god; male deity
+汽車ポッポ;汽車ぽっぽ	きしゃポッポ=汽車ポッポ;きしゃぽっぽ=汽車ぽっぽ		0	0	choo-choo train
+軽い気持ち	かるいきもち		0	0	casual; doing something without taking it too seriously
+白湯;さ湯;素湯	さゆ;しらゆ=白湯;はくとう=白湯		0	0	(plain) hot water; boiled water
+白雉	はくち		0	0	Hakuchi era (650.2.15-654.10.?)
+ポン酢醤油	ポンずしょうゆ		0	0	ponzu (Japanese sauce made primarily of soy sauce and citrus juice)
+才六;采六;賽六	さいろく		0	0	person from Kansai
+不彀本;不够本;不コ本	ポコペン		0	1	impossible; futile|type of children's game
+命を捨てる;いのちを捨てる	いのちをすてる	1	0	0	to give one's life; to lay down one's life
+国家元首	こっかげんしゅ		0	0	head of a state
+白もつ;白臓	しろもつ		0	0	internal organs such as intestines used as food
+檀尻;楽車;山車;地車	だんじり;だんぢり		0	1	decorative portable shrine; float used in festivals
+製薬業界	せいやくぎょうかい		0	0	pharmaceutical industry
+追ん出す;おん出す	おんだす	5	0	1	to expel; to drive out
+国立国会図書館	こくりつこっかいとしょかん		0	0	National Diet Library
+国土交通大臣	こくどこうつうだいじん		0	0	Minister of Land, Infrastructure and Transport
+白色矮星;白色わい星	はくしょくわいせい		0	0	white dwarf
+国民新党	こくみんしんとう		0	0	Kokumin Shinto; People's New Party (Japanese political party)
+国づくり;国造り	くにづくり		0	0	nation building
+国家間	こっかかん		0	0	cross-national
+軽口を叩く	かるくちをたたく	5	0	0	to crack jokes
+白羽の矢が立つ	しらはのやがたつ	5	0	0	to be selected (from among many people)
+白羽の矢を立てる	しらはのやをたてる	1	0	0	to select someone (out of many people)
+鏨;鑽	たがね		0	1	chisel|burin; graver; engraving tool|gad; jumper; mining tool
+楽しみに待つ;楽しみにまつ	たのしみにまつ	5	0	0	to wait expectantly; to await in anticipation
+好きにする	すきにする	s	0	0	to do as one likes
+好きになる	すきになる	5	0	0	to come to like; to become fond of; to fall in love
+陽極板	ようきょくばん		0	0	positive plate; anode plate
+災害派遣	さいがいはけん		0	0	disaster relief operation; disaster relief mission
+偽果	ぎか		0	0	false fruit; pseudocarp
+国産米	こくさんまい		0	0	domestically produced rice
+災害外科	さいがいげか		0	0	traumatology; accident surgery
+白刃一閃	はくじんいっせん		0	0	(with) a flash of a drawn sword; brandishing a sword
+	ポロリ;ぽろり		0	0	dropping (of tears, dew, etc.)|falling off; dropping off; slipping (e.g. from one's hands)|inadvertently (coming to the surface); letting out (e.g. a secret)
+白ロリ	しろロリ		0	0	white Lolita (fashion style)
+国民新	こくみんしん		0	0	Kokumin Shinto; People's New Party (Japanese political party)
+国際平和協力	こくさいへいわきょうりょく		0	0	international peace cooperation
+国際秩序	こくさいちつじょ		0	0	international order
+国際協調主義	こくさいきょうちょうしゅぎ		0	0	principle (or ideology) of international cooperation
+国家統制主義	こっかとうせいしゅぎ		0	0	statism
+いい子になる;好い子になる	いいこになる	5	0	0	to make oneself popular without any regard to others; to take all the credit to oneself; to turn out well (of a child)
+	ポケットチーフ;ポケット・チーフ		0	0	pocket square; decorative handkerchief used as an accessory to a suit
+ポップアップ絵本	ポップアップえほん		0	0	pop-up book
+都会的	とかいてき		0	0	urban; metropolitan
+飽食時代	ほうしょくじだい		0	0	current era of excessive eating; era in which there is more than enough food; age of plenty; age of plentiful food
+国際テロ	こくさいテロ		0	0	international terrorism
+いい子ぶる;好い子ぶる	いいこぶる	5	0	0	to act the goody-goody; to pretend to be nice
+	ぽうっと		0	0	shrill whistling sound|reddening or brightening slightly|rush of blood to the head
+白タク	しろタク		0	0	unlicensed taxi; unlicensed cab
+好戦的な人	こうせんてきなひと		0	0	(a) militant; (a) belligerent
+白石	しろいし		0	0	white stone|white (go pieces)
+国際裁判管轄	こくさいさいばんかんかつ		0	0	international jurisdiction
+追悼ミサ	ついとうミサ		0	0	(Catholic) memorial mass
+偽商品	にせしょうひん		0	0	fake merchandise
+白海豚	しろいるか;シロイルカ		0	1	beluga (Delphinapterus leucas); white whale; beluga whale
+擽り	くすぐり		0	1	tickling; tickle|joke; gag
+国際政治学	こくさいせいじがく		0	0	international politics (as a field of study)
+	ポグロム		0	0	pogrom
+国際機構	こくさいきこう		0	0	international organization
+国連本部	こくれんほんぶ		0	0	United Nations (UN) Headquarters
+国境越え	こっきょうごえ		0	0	cross-border
+国政調査権	こくせいちょうさけん		0	0	parliamentary investigation rights
+国務院	こくむいん		0	0	State Council (of the People's Republic of China)
+国家神道	こっかしんとう		0	0	State Shintō; nationalistic form of Shinto, formerly the official religion of Japan
+楽天地	らくてんち		0	0	paradise
+白点病	はくてんびょう		0	0	ich (Ichthyophthirius multifiliis) infection; white spot (protozoan infection of freshwater fish)
+好ましからざる人物	このましからざるじんぶつ		0	0	persona non grata; unwelcome person; undesirable person
+白身魚	しろみざかな		0	0	fish having white flesh (e.g. tai, hirame, karei)
+偽善売教	ぎぜんばいきょう		0	0	priestcraft (Book of Mormon)
+白紙に返す	はくしにかえす	5	0	0	to wipe the slate clean; to start anew
+白紙に戻す	はくしにもどす	5	0	0	to wipe the slate clean; to start anew
+白黒テレビ	しろくろテレビ		0	0	black-and-white television
+忽	こつ		0	0	one hundred-thousandth
+白肌;白膚	しらはだ		0	0	white-coloured skin|vitiligo; leucoderma; leukoderma
+好き	ずき		0	0	love of; affection for; enthusiast for; lover of|being attractive to; being liked by
+好み	ごのみ		0	0	being fond of; having a liking for|to the liking of; favored by; popular with
+国内旅行	こくないりょこう		3	0	domestic travel
+国境紛争	こっきょうふんそう		0	0	international border dispute
+国会答弁	こっかいとうべん		0	0	answers in the Diet
+能格動詞	のうかくどうし		0	0	ergative verb
+国土安全保障省	こくどあんぜんほしょうしょう		0	0	Department of Homeland Security; DHS
+楽は苦の種苦は楽の種;楽は苦の種、苦は楽の種	らくはくのたねくはらくのたね		0	0	there's no pain without pleasure, and there's no pleasure without pain
+国籍留保	こくせきりゅうほ		0	0	reservation of Japanese nationality (procedure used with children born outside Japan)
+都知事	とちじ		0	0	metropolitan governor; governor of Tokyo
+都をどり;都踊り	みやこをどり=都をどり;みやこおどり=都踊り		0	0	dance performance held in April by geisha and maiko in Kyoto's Gion district
+偽医者;にせ医者	にせいしゃ		0	0	quack; quack doctor; fake doctor
+	ポリオキシエチレン		0	0	polyoxyethylene
+汽水湖	きすいこ		0	0	brackish lake
+ぽたぽた焼	ぽたぽたやき		0	0	pota pota yaki (var. of senbei (rice cracker) coated with a sweet soy-sauce glaze on top)
+ポツダム宣言	ポツダムせんげん		0	0	Potsdam Declaration (July 26, 1945 statement establishing the terms of a Japanese surrender)
+ポツダム会談	ポツダムかいだん		0	0	Potsdam Conference (July-August 1945; conference regarding the postwar occupation of Germany)
+ポツダム命令	ポツダムめいれい		0	0	Potsdam Orders (commands made after the Japanese surrender based on the demands of the Potsdam Declaration)
+国籍法	こくせきほう		0	0	Japanese Nationality Act
+白衛軍	はくえいぐん		0	0	White Army (any of the armies that opposed the Bolsheviks during the Russian Revolution)
+白軍	はくぐん		0	0	White Army (any of the armies that opposed the Bolsheviks during the Russian Revolution)
+良う;善う;能う	よう;よー		0	1	well; properly; skillfully|often|how (could you); why (would you)
+良いとこ取り;いいとこ取り;良いとこどり;良い所取り;いい所取り;よいとこ取り;よい所取り;好いとこ取り	いいとこどり=良いとこ取り,いいとこ取り,良いとこどり,良い所取り,いい所取り,好いとこ取り;よいとこどり=良いとこ取り,良いとこどり,良い所取り,よいとこ取り,よい所取り,好いとこ取り		0	0	focusing on only the good points or strong points; incorporating the benefits (while ignoring the drawbacks); picking the best of both (everything); cherry-picking (e.g. information)
+	ポッドキャスト		3	0	podcast
+	ポッドキャスティング		0	0	podcasting
+好奇心は猫をも殺す	こうきしんはねこをもころす		0	0	curiosity killed the cat
+国語科	こくごか		0	0	Japanese language (as a school subject in Japan)
+	ポアソン;ポワソン		0	0	fish (in French cuisine)
+国内純生産	こくないじゅんせいさん		0	0	net domestic product; NDP
+国民純福祉	こくみんじゅんふくし		0	0	net national welfare; NNW
+国際流動性	こくさいりゅうどうせい		0	0	international liquidity
+製品差別化	せいひんさべつか		0	0	product differentiation
+災害救助犬	さいがいきゅうじょけん		0	0	rescue dog
+白蟻擬;擬白蟻	しろありもどき;シロアリモドキ		0	1	web-spinner (any insect of order Embioptera, esp. family Oligotomidae)
+白梟	しろふくろう;シロフクロウ		0	1	snowy owl (Bubo scandiacus)
+	ポトス		0	0	pothos; devil's ivy (species of arum, Epipremnum aureum)
+命の洗濯	いのちのせんたく		0	0	casting off the drudgery of everyday life and doing as one pleases; kicking back
+白襟禿鷲	しろえりはげわし;シロエリハゲワシ		0	1	griffon vulture (Gyps fulvus)
+国際宇宙ステーション	こくさいうちゅうステーション		0	0	International Space Station
+白金イリジウム	はっきんイリジウム		0	0	platiniridium (alloy of platinum and iridium)
+白金黒	はっきんこく		0	0	platinum black (black powdered platinum, often used as a catalyst)
+白金族元素	はっきんぞくげんそ		0	0	platinum group metals; platinum group elements
+国交省	こっこうしょう		0	0	Ministry of Land, Infrastructure, Transport and Tourism
+白ねぎ;白葱	しろねぎ		0	0	white spring onion; white scallion
+白色体	はくしょくたい		0	0	leucoplast
+国際警察	こくさいけいさつ		0	0	international police
+繽紛	ひんぷん		0	0	jumbled; in disarray|scattered randomly about (small items)
+国構え;囗	くにがまえ		0	0	kanji "box" or "country" radical (radical 31); radical consisting of an enclosing box
+好逑	こうきゅう		0	0	good spouse
+磽确;墝埆	こうかく;ぎょうかく		0	1	stony, fallow land
+白虎	びゃっこ;はっこ		0	0	White Tiger (god said to rule over the western heavens)|seven mansions (Chinese constellations) of the western heavens
+好奇心旺盛	こうきしんおうせい		0	0	brimming with curiosity
+白犀	しろさい;シロサイ		0	1	white rhinoceros (Ceratotherium simum)
+	ポワレ		0	0	poêlé; poêler; butter roasting
+命を張る;命をはる	いのちをはる	5	0	0	to put one's life on the line
+命張る;命はる	いのちはる	5	0	0	to put one's life on the line
+	ポーン;ぽーん		0	0	pawn (chess piece)|boing; sproing (e.g. sound of releasing a spring); plonk (e.g. sound of hitting a tennis ball); crack (e.g. sound of ice cracking underfoot)|flipping through the air; tossing
+国会図書館	こっかいとしょかん		0	0	National Diet Library; Library of Congress
+国際緊張	こくさいきんちょう		0	0	international tension; international tensions
+白沢;白澤	はくたく		0	0	bai ze (mythical Chinese animal able to understand human speech, having the body of a lion and eight eyes)
+	ポストマン		0	0	postman; mailman
+ポジトロンＣＴ	ポジトロンシーティー		0	0	positron emission tomography; positron computerized tomography; positron CT; PET
+白腹盗賊鴎	しろはらとうぞくかもめ;シロハラトウゾクカモメ		0	1	long-tailed jaeger; long-tailed skua (Stercorarius longicaudus)
+白腹	しろはら;シロハラ		0	1	pale thrush (Turdus pallidus)
+白額尉鶲	しろびたいじょうびたき;シロビタイジョウビタキ		0	1	common redstart (Phoenicurus phoenicurus)
+兜率;都卒	とそつ		0	0	Tusita (heaven, pure land)
+追河	おいかわ;オイカワ		0	1	freshwater minnow; pale chub (Zacco platypus)
+	ポチッ;ぽちっ;ポチっ		0	0	sound of a button or switch being pressed
+ポリ塩化ビニル管	ポリえんかビニルかん		0	0	polyvinyl chloride pipe; PVC pipe
+好きなように	すきなように		0	0	as you want; as you will
+ポンデローサ松	ポンデローサまつ;ポンデローサマツ		0	1	ponderosa pine (Pinus ponderosa)
+国際軍事裁判	こくさいぐんじさいばん		0	0	international military tribunal
+国家社会主義	こっかしゃかいしゅぎ		0	0	state socialism|Nazism; national socialism
+白樅	しろもみ;シロモミ		0	1	white fir (Abies concolor)
+白檜曾	しらびそ;シラビソ		0	1	Veitch's silver fir (Abies veitchii)
+白檜	しらべ;シラベ		0	1	Veitch's silver fir (Abies veitchii)
+国境警備隊	こっきょうけいびたい		0	0	border patrol; border guard; border guards
+白孔雀	しろくじゃく;シロクジャク		0	1	white peafowl (white variety of Indian peafowl)
+白手手長猿	しろててながざる;シロテテナガザル		0	1	white-handed gibbon; lar gibbon (Hylobates lar)
+追加日	ついかび		0	0	date added
+好奇心猫を殺す	こうきしんねこをころす		0	0	curiosity killed the cat
+	ポストモダニスト		0	0	post-modernist
+陽動	ようどう		0	0	diversion (action meant to attract attention away from the real objective); feint
+偽遺伝子	ぎいでんし		0	0	pseudogene
+軽銀	けいぎん		0	0	aluminium; aluminum
+白鳳時代	はくほうじだい		0	0	Hakuho period (esp. used as a period of art history, approx. 645-710 CE)
+白萩	しらはぎ		0	0	white bush clover|Lysimachia fortunei (species of loosestrife)
+命題論理学	めいだいろんりがく		0	0	propositional logic
+命題論理	めいだいろんり		0	0	propositional logic
+ポーツマス条約	ポーツマスじょうやく		0	0	Treaty of Portsmouth (ending the Russo-Japanese War, 1905)
+箱館戦争;函館戦争	はこだてせんそう		0	0	Battle of Hakodate (battle of the Boshin War, 1868-1869)
+国連安全保障理事会	こくれんあんぜんほしょうりじかい		0	0	UN Security Council
+国連海洋法条約	こくれんかいようほうじょうやく		0	0	UN Convention on the Law of the Sea
+国連軍縮特別総会	こくれんぐんしゅくとくべつそうかい		0	0	UN Special Session on Disarmament
+国連経済社会理事会	こくれんけいざいしゃかいりじかい		0	0	UN Economic and Social Council
+国連公用語	こくれんこうようご		0	0	official languages of the UN (Arabic, Chinese, English, French, Russian and Spanish)
+国連信託統治理事会	こくれんしんたくとうちりじかい		0	0	UN Trusteeship Council
+国連人間環境会議	こくれんにんげんかんきょうかいぎ		0	0	United Nations Conference on the Human Environment
+国際連合事務総長	こくさいれんごうじむそうちょう		0	0	United Nations Secretary-General
+白田	しろた;はくでん		0	0	field
+采;賽	さい;さえ		0	0	dice; die|baton (of command)
+白一色	はくいっしょく;しろいっしょく		0	0	bright white (esp. for snow and ice); brilliant white
+幽霊部員	ゆうれいぶいん		0	0	member of a (school) club who does not partake in the club's activities
+軽蔑語	けいべつご		0	0	pejorative term; derogatory word; invective
+	ポリサージュ		0	0	polishing; buffing|make-up with a shiny appearance
+煽り立てる;あおり立てる	あおりたてる	1	0	0	to flap strongly; to stir up fiercely
+国章;國章	こくしょう		0	0	national emblem; (national) coat of arms
+国際連合安全保障理事会	こくさいれんごうあんぜんほしょうりじかい		0	0	United Nations Security Council
+国際連合軍	こくさいれんごうぐん		0	0	United Nations Forces
+国際連合経済社会理事会	こくさいれんごうけいざいしゃかいりじかい		0	0	United Nations Economic and Social Council
+国際連合憲章	こくさいれんごうけんしょう		0	0	United Nations Charter
+国際連合児童基金	こくさいれんごうじどうききん		0	0	United Nations Children's Fund; UNICEF
+国連事務局	こくれんじむきょく		0	0	United Nations Secretariat
+国際連合食糧農業機関	こくさいれんごうしょくりょうのうぎょうきかん		0	0	Food and Agriculture Organization of the United Nations
+白砂	しらす;シラス		0	1	shirasu (white pumiceous soil of southern Kyushu)
+白目をむく;白目を剥く;白目を剝く	しろめをむく	5	0	0	to open one's eyes wide (as in fear or anger)|to faint
+白色テロ;白色テロル	はくしょくテロ=白色テロ;はくしょくテロル=白色テロル		0	0	white terror
+軽粒子	けいりゅうし		0	0	lepton
+偽瓢虫	てんとうむしだまし;テントウムシダマシ		0	1	handsome fungus beetle (any beetle of family Endomychidae)|28-spotted ladybird (Epilachna vigintioctopunctata)
+	ポップミュージック;ポップ・ミュージック		0	0	pop music
+さいの目;賽の目;采の目	さいのめ		0	0	pip (spot on a die)|small cube (esp. of food); die; dice
+白樺油	しらかばゆ		0	0	Japanese white birch oil
+白羊宮	はくようきゅう		0	0	Aries (1st zodiacal sign); the Ram
+白蝶	しろちょう;シロチョウ		0	1	any butterfly of family Pieridae (incl. the white butterflies and the sulfur butterflies)
+陽爻	ようこう		0	0	yang yao (unbroken line composing one third of a trigram)
+巽	そん		1	0	xun (one of the trigrams of the I Ching: wind, southeast)
+	ポテンシャルエネルギー;ポテンシャル・エネルギー		0	0	potential energy
+偽陽性	ぎようせい		0	0	false positive
+偽陰性	ぎいんせい		0	0	false negative
+	ポリペプチド		0	0	polypeptide
+汽水域	きすいいき		0	0	brackish waters (of an estuary)
+国家を挙げて;国家をあげて	こっかをあげて		0	0	as a nation; with the whole country
+	ポリジーン		0	0	polygene
+楽舞	がくぶ		0	0	singing and dancing; song and dance
+能のない	のうのない	i	0	0	incompetent
+陽音階	ようおんかい		0	0	anhemitonic pentatonic scale (pentatonic scale containing no semitones)
+都節音階	みやこぶしおんかい		0	0	miyako-bushi scale (characteristic Japanese hemitonic pentatonic scale: mi, fa, la, ti, do)
+都市伝説	としでんせつ		0	0	urban legend
+国鱒	くにます;クニマス		0	1	Oncorhynchus nerka kawamurae (rare Japanese subspecies of sockeye salmon)
+白し;白芷	びゃくし;ビャクシ		0	1	bai zhi (Chinese name for angelica species Angelica dahurica); traditional Chinese cure made from the root of this plant|Heracleum nipponicum (species of hogweed)
+能無し犬の高吠え;能なし犬の高吠え	のうなしいぬのたかぼえ		0	0	jealous complaint; the loud bark of a talentless dog
+幽霊蜘蛛	ゆうれいぐも;ユウレイグモ		0	1	pholcid spider (any spider of family Pholcidae, esp. species Pholcus crypticolens)|harvestman; daddy longlegs
+能力値	のうりょくち		0	0	ability score (as in RPGs); attribute value
+ポリ塩化ビフェニル	ポリえんかビフェニル		0	0	polychlorinated biphenyl
+	ポリクロロプレン		0	0	polychloroprene
+国民国家	こくみんこっか		0	0	nation-state
+曽祖父母	そうそふぼ		0	0	great-grandparents
+	ボソリ;ぼそり;ポソリ;ぽそり		0	0	whispering; murmuring; subdued
+茅;茅萱;白茅	ちがや;ち=茅;チガヤ		0	1	cogon grass (Imperata cylindrica)
+楽部	がくぶ		0	0	Music Department (part of the Board of Ceremonies of the Imperial Household Agency)
+国常立尊	くにのとこたちのみこと		0	0	Kuninotokotachi no Mikoto (eternal god of the land)
+陽明学	ようめいがく		0	0	neo-Confucianism (based on the teachings of Wang Yangming and his followers)
+国立医薬品食品衛生研究所	こくりついやくひんしょくひんえいせいけんきゅうじょ		0	0	National Institute of Health Sciences; NIHS
+国民総所得	こくみんそうしょとく		0	0	gross national income; GNI
+白酒	パイチュウ		0	0	baijiu (distilled Chinese alcohol, made from fermented grains)
+	ポリスボックス;ポリス・ボックス		0	0	police box
+白魔術	しろまじゅつ		0	0	white magic
+白鳩	しろはと		0	0	dove
+都察院	とさついん		0	0	Censorate (Ming and Qing-dynasty surveillance agency)
+	ぽてぽて;ポテポテ		0	0	plump; fleshy; chubby|(walking) slowly; with soft-footed steps (of toddlers, small animals, etc.)
+白兎	しろうさぎ		0	0	white rabbit
+国郡里制	こくぐんりせい		0	0	province-district-neighbourhood administrative divisions (ritsuryo system)
+能管	のうかん		0	0	noh flute (transverse bamboo flute with seven holes; approx. 39 cm long)
+軽トラ	けいトラ;ケイトラ		0	0	minitruck; light truck; small truck; light pickup
+良くする;善くする;能くする	よくする	s	0	1	to make good; to improve|to do often|to be kind to; to treat well; to do well
+白んぼ;白ん坊	しろんぼ;シロンボ		0	1	white person; whitey; honkie
+	ポセイドーン;ポセイドン		0	0	Poseidon (Greek god)
+漱ぐ;嗽ぐ	くちすすぐ	5	0	0	to gargle; to rinse (the mouth)
+うがい薬;嗽薬	うがいぐすり		0	0	mouthwash
+	ぽっちゃり;ポッチャリ		0	0	to be plump; to be chubby
+国保	こくほ		0	0	national health insurance
+白花蒲公英	しろばなたんぽぽ;シロバナタンポポ		0	1	Taraxacum albidum (species of white dandelion)
+白灯蛾	しろひとり;シロヒトリ		0	1	Chionarctia nivea (species of ermine moth)
+白蛇	しろへび;はくじゃ		0	0	albino Japanese rat snake
+都鱮	みやこたなご;ミヤコタナゴ		0	1	Tokyo bitterling (species of cyprinid fish, Tanakia tanago)
+都合がよろしい	つごうがよろしい	i	0	0	convenient
+	ポリタンク		0	0	plastic container (e.g. gas can, water can or similar)
+国造	くにのみやつこ;くにつこ;こくぞう		0	0	regional administrator (pre-Taika hereditary title)
+都合の良い;都合のよい	つごうのよい	i	0	0	convenient
+都合がいい	つごうがいい	i	0	0	convenient
+都合が悪い;都合がわるい	つごうがわるい	i	0	0	inconvenient
+都合の悪い;都合のわるい	つごうのわるい	i	0	0	inconvenient
+偽造カード	ぎぞうカード		0	0	forged card (e.g. cash card, credit card); counterfeit card
+国家行政組織法	こっかぎょうせいそしきほう		0	0	National Government Organization Act
+国立学校設置法	こくりつがっこうせっちほう		0	0	National School Establishment Law (1949)
+	ポケ;ポキ		0	0	poke (Hawaiian raw-fish salad)
+幽霊の正体見たり枯れ尾花	ゆうれいのしょうたいみたりかれおばな		0	0	fear makes the wolf bigger than he is; things are not as scary as they seem; the ghost, when examined closely, is withered silver grass
+都合のよろしい;都合の宜しい	つごうのよろしい	i	0	0	convenient
+追給	ついきゅう		0	0	supplementary payment
+追及権	ついきゅうけん		0	0	droit de suite (artist's right to receive a royalty on resale)
+国事行為	こくじこうい		0	0	constitutional functions (of the emperor)
+能所	のうじょ		0	0	subject and object; activity and passivity
+	ポカヨケ;ぽかよけ		0	0	fool-proofing; mistake-proofing; error-proofing; fail-safe
+	ポリスルホン		0	0	polysulphone; polysulfone
+国家基幹技術	こっかきかんぎじゅつ		0	0	National Critical Technology
+日が差す;日が射す;陽が差す;陽が射す	ひがさす	5	0	0	to shine (of the Sun)
+追加削除;追加・削除	ついかさくじょ		0	0	additions and deletions; adding and deleting; revisions; revising|to add and to delete; to revise
+軽速歩	けいはやあし		0	0	posting trot (horse gait)
+国民保健サービス	こくみんほけんサービス		0	0	NHS service (UK)
+白毫;白亳	びゃくごう		0	0	whorl of white hair on the forehead of the Buddha, represented by a white precious stone on statues of Buddha; urna
+軽卒	けいそつ		0	0	lightly-armored soldier|soldier of low rank
+製剤	せいざい		0	0	formulation (of pharmaceuticals); preparation; pharmaceutical production
+	ポータブルコンピュータ;ポータブル・コンピュータ		0	0	portable computer
+	ポータル		0	0	portal
+	ポーティング		0	0	porting
+	ポーテジェ		0	0	Portege
+	ポートリプリケータ;ポート・リプリケータ		0	0	port replicator
+	ポートレイトモード;ポートレイト・モード		0	0	portrait mode
+ポート番号	ポートばんごう		0	0	port number
+ポート輻輳	ポートふくそう		0	0	port congestion
+ポーランド記法	ポーランドきほう		0	0	Polish notation
+ポーランド表記法	ポーランドひょうきほう		0	0	prefix notation; Polish notation; parenthesis-free notation; Lukasiewicz notation
+	ポインティングデバイス;ポインティング・デバイス		0	0	pointing device
+	ポインティングデバイスインタフェース;ポインティング・デバイス・インタフェース		0	0	pointing device interface
+	ポイントツウポイント;ポイント・ツウ・ポイント		0	0	point to point
+	ポイントツウマルチポイント;ポイント・ツウ・マルチポイント		0	0	point to multipoint
+	ポイントオブプレザンス		0	0	point of presence; POP
+	ポイントツーポイント		0	0	point-to-point
+	ポイントツーポイントシステム;ポイントツーポイント・システム		0	0	point-to-point system
+	ポイントツーポイントプロトコル;ポイントツーポイント・プロトコル		0	0	point to point protocol; PPP
+ポイントツーポイント接続	ポイントツーポイントせつぞく		0	0	point-to-point connection
+	ポケットモデム;ポケット・モデム		0	0	pocket modem
+ポケット計算器	ポケットけいさんき		0	0	pocket calculator; hand-held calculator
+	ポジックス		0	0	POSIX
+ＰＯＳ	ポス;ピーオーエス		0	0	point of sale; POS
+	ポストアンブル		0	0	postamble
+	ポストグレス		0	0	Postgres
+	ポストピクセルブレンド		0	0	post-pixel blending
+ポストフィックス表記法	ポストフィックスひょうきほう		0	0	suffix notation; postfix notation; reverse Polish notation
+	ポストペット		0	0	Postpet
+	ポップアップアイテム;ポップアップ・アイテム		0	0	pop-up item
+	ポップアップメッセージ;ポップアップ・メッセージ		0	0	pop-up message
+	ポップアップメニュー;ポップアップ・メニュー		0	0	popup menu
+ポップアップ表示	ポップアップひょうじ		0	0	pop-up display
+ＰＯＰ３	ポップスリー		0	0	POP3 (email protocol); Post Office Protocol 3
+	ポップヒント;ポップ・ヒント		0	0	mouse-over explanation; pop-up explanation; what's this tip
+	ポップメイル		0	0	POPmail
+	ポリシング		0	0	policing
+ポリトープ法	ポリトープほう		0	0	polytope method
+ポロジ状態要素	ポロジじょうたいようそ		0	0	topology state element
+ポワッソン分布	ポワッソンぶんぷ		0	0	Poisson distribution
+軽い故障	かるいこしょう		0	0	soft failure
+軽量端末	けいりょうたんまつ		0	0	thin client
+国コード	くにコード		0	0	country code
+国際書誌	こくさいしょし		0	0	international bibliography
+国際単位系	こくさいたんいけい		0	0	International System of Units; SI
+国際逐次刊行物データシステム	こくさいちくじかんこうぶつデータシステム		0	0	International Serials Data System; ISDS
+国際通話	こくさいつうわ		0	0	international call
+国際電気標準会議	こくさいでんきひょうじゅんかいぎ		0	0	International Electrotechnical Commission; IEC
+国際標準化	こくさいひょうじゅんか		0	0	international standardization
+国際標準化機構	こくさいひょうじゅんかきこう		0	0	International Organization for Standardization; ISO
+国際標準逐次刊行物番号	こくさいひょうじゅんちくじかんこうぶつばんごう		0	0	International Standard Serial Number; ISSN
+国際符号化文字集合	こくさいふごうかもじしゅうごう		0	0	Universal Character Set; UCS
+国番号	くにばんごう		0	0	country code
+国別コード	こくべつコード		0	0	country code
+国名コード	こくめいコード		0	0	country code
+製作会社	せいさくがいしゃ		0	0	manufacturing company
+製造施設	せいぞうしせつ		0	0	manufacturing facility
+製造者規定信号	せいぞうしゃきていしんごう		0	0	vender unique
+製造責任	せいぞうせきにん		0	0	PL; Product Liability
+製表機	せいひょうき		0	0	tabulator
+製品ファミリー	せいひんファミリー		0	0	product family
+製品化	せいひんか		0	0	making into a product
+製品版	せいひんばん		0	0	commercial version (e.g. of software); production version; release version
+追加レコード	ついかレコード		0	0	additional record
+追加機能	ついかきのう		0	0	additional function
+追加記号	ついかきごう		0	0	addition sign
+追記型光ディスク	ついきがたひかりディスク		0	0	direct read after write optical disk
+追従保持要素	ついじゅうほじようそ		0	0	track and hold unit; track and store unit
+追跡プログラム	ついせきプログラム		0	0	trace program
+追跡記号	ついせききごう		0	0	tracking symbol
+追補	ついほ		0	0	supplement; appendix; addendum
+能動的脅威	のうどうてききょうい		0	0	active threat
+白黒ディスプレイ	しろくろディスプレイ		0	0	monochrome display
+白黒反転モード	しろくろはんでんモード		0	0	reverse video mode
+白色雑音	はくしょくざつおん		0	0	white noise
+命名機関	めいめいきかん		0	0	naming-authority
+命名規則	めいめいきそく		0	0	naming rule
+命名副領域	めいめいふくりょういき		0	0	naming-subdomain
+命名方法引数	めいめいほうほうひきすう		0	0	naming rules parameter
+命名領域	めいめいりょういき		0	0	naming domain
+命令アドレスレジスタ	めいれいアドレスレジスタ		0	0	instruction address register; program register; instruction pointer register
+命令コード	めいれいコード		0	0	Operation Code; opcode
+命令サイクル	めいれいサイクル		0	0	instruction cycle
+命令セット	めいれいセット		0	0	instruction set
+命令セットアーキテクチャ	めいれいセットアーキテクチャ		0	0	instruction set architecture
+命令ポインタレジスタ	めいれいポインタレジスタ		0	0	instruction address register; program register; instruction pointer register
+命令レジスタ	めいれいレジスタ		0	0	instruction register
+命令形式	めいれいけいしき		0	0	instruction format
+命令再試行	めいれいさいしこう		0	0	instruction execution retry
+命令実行段階	めいれいじっこうだんかい		0	0	execution cycle
+命令取り出しサイクル	めいれいとりだしサイクル		0	0	fetch cycle
+命令取出し段階	めいれいとりだしだんかい		0	0	instruction fetch cycle
+命令制御ユニット	めいれいせいぎょユニット		0	0	instruction control unit
+白鍵	はっけん		0	0	white key (on a piano, organ, etc.)
+白馬の騎士	はくばのきし		0	0	white knight; knight in shining armor
+国際政治経済	こくさいせいじけいざい		0	0	international political economy
+国民保護法	こくみんほごほう		0	0	Civil Protection Law
+国民保護計画	こくみんほごけいかく		0	0	Civil Protection Plan
+白鬼茸	しろおにたけ;シロオニタケ		0	0	false virgin's lepidella (Amanita virgineoides)
+好カード	こうカード		0	0	drawcard; attractive program; good match; good game
+国蝶	こくちょう		0	0	national butterfly
+楽屋口	がくやぐち		0	0	stage door
+白魔法	しろまほう		0	0	white magic
+追走	ついそう		0	0	chasing; chase
+命を落とす	いのちをおとす	5	0	0	to lose one's life
+白木瓜	しろぼけ		0	0	Choenomeles lagenaria; shiroboke flowering quince
+白山石楠花	はくさんしゃくなげ;ハクサンシャクナゲ		0	1	Hakusan rhododendron (Rhododendron metternichii var.)
+白玉椿	しらたまつばき;シラタマツバキ		0	0	white-flowered camellia (Camellia japonica var.)
+都忘れ	みやこわすれ		0	0	Miyamayomena savateri; Gymnaster savatieri
+命を縮める	いのちをちぢめる	1	0	0	to shorten one's life
+命を捧げる	いのちをささげる	1	0	0	to give one's life (e.g. in battle); to devote one's life (e.g. to a cause)
+国土交通相	こくどこうつうしょう		0	0	Minister of Land, Infrastructure and Transportation
+ポリチオフェン誘導体	ポリチオフェンゆうどうたい		0	0	polythiophene derivative
+国境警備	こっきょうけいび		0	0	border security
+	ポリティカルコレクトネス;ポリティカル・コレクトネス		0	0	political correctness
+国際貿易	こくさいぼうえき		0	0	international trade; international trading
+扇動家;煽動家	せんどうか		0	0	demagogue; agitator
+命にかかわる;命に係わる;命に関わる	いのちにかかわる	5	0	0	to be a matter of life or death
+国際共同体	こくさいきょうどうたい		0	0	international community
+国際公法	こくさいこうほう		0	0	public international law
+国際人道法	こくさいじんどうほう		0	0	international humanitarian law; IHL
+国際刑事法	こくさいけいじほう		0	0	international criminal law
+国際協力	こくさいきょうりょく		0	0	international cooperation
+国際金融	こくさいきんゆう		0	0	international finance
+国際契約	こくさいけいやく		0	0	international contract (agreement)
+国際私法	こくさいしほう		0	0	private international law; conflict of laws
+国家主権	こっかしゅけん		0	0	state sovereignty; national sovereignty
+陽に	ように		0	0	visibly; openly; publicly
+白毛	しろげ		0	0	white (horse coat color)
+白栗毛	しらくりげ;しろくりげ		0	0	light chestnut (horse coat color)
+蓮芋;白芋	はすいも;ハスイモ		0	1	giant elephant ear (species of taro, Colocasia gigantea)
+白葦毛	しらあしげ;しろあしげ		0	0	flea-bitten gray (horse coat color); flea-bitten grey
+好き同士	すきどうし		0	0	lover; boyfriend; girlfriend; soul mate
+国民政府	こくみんせいふ		0	0	Nationalist Government (of China; i.e. under the Kuomintang)
+好	こう		0	0	good
+国際標準図書番号	こくさいひょうじゅんとしょばんごう		0	0	International Standard Book Number; ISBN
+好きこそものの上手なれ;好きこそ物の上手なれ	すきこそもののじょうずなれ		0	0	what one likes, one will do well; you become good at what you like doing
+好機逸すべからず;好機逸す可からず	こうきいっすべからず		0	0	make hay while the sun shines
+命長ければ恥多し	いのちながければはじおおし		0	0	to live long is to outlive much; the longer you live, the more shame you suffer
+命あっての物種;命あってのもの種;命有っての物種	いのちあってのものだね		0	0	while there is life, there is hope; without life, there is nothing; don't waste your life
+災害補償	さいがいほしょう		0	0	accident compensation
+飽和炭化水素	ほうわたんかすいそ		0	0	saturated hydrocarbon
+飽和脂肪酸	ほうわしぼうさん		0	0	saturated fatty acid
+	ポルフィリン		0	0	porphyrin
+	ポリメラーゼ		0	0	polymerase
+都市生態学	としせいたいがく		0	0	urban ecology
+偽	ぎ		0	0	falseness (logic); falsehood
+国際協調	こくさいきょうちょう		0	0	international cooperation; international harmony
+好対照	こうたいしょう		0	0	good contrast; marked contrast
+幽霊文字	ゆうれいもじ		0	0	ghost character (apocryphal JIS kanji); phantom character
+軽乗用車	けいじょうようしゃ		0	0	light passenger car; minicar; subcompact
+国連安保理	こくれんあんぽり		0	0	United Nations Security Council
+国際人権規約	こくさいじんけんきやく		0	0	International Covenants on Human Rights; ICCPR|International Covenant on Economic, Social and Cultural Rights; ICESCR
+国連規約人権委員会	こくれんきやくじんけんいいんかい		0	0	United Nations Human Rights Council; UNHRC
+白土	しらつち;はくど		0	0	white clay; white earth; kaolin; mortar
+白粘土	はくねんど		0	0	kaolin; potter's clay
+白蓮教	びゃくれんきょう		0	0	White Lotus Society
+	ポーポー;ポポー;ポポ		0	0	pawpaw (Asimina triloba); paw-paw; common pawpaw; papaw
+能動喫煙	のうどうきつえん		0	0	active smoking; first-hand smoking
+能相	のうそう		0	0	the active; active voice
+能動輸送	のうどうゆそう		0	0	active transport
+能動素子	のうどうそし		0	0	active element; active component
+能動衛星	のうどうえいせい		0	0	active satellite
+牽引役	けんいんやく		0	0	leading force; driving force; leader
+好青年	こうせいねん		0	0	good young man; agreeable youth
+国際刑事裁判所	こくさいけいじさいばんしょ		0	0	International Criminal Court; ICC
+ポルフィリン症	ポルフィリンしょう		0	0	porphyria
+白雲母	しろうんも;はくうんも		0	0	muscovite; white mica; talc
+ポリメラーゼ連鎖反応法	ポリメラーゼれんさはんのうほう		0	0	polymerase chain reaction (PCR)
+命に別状はない;命に別条はない	いのちにべつじょうはない		0	0	(one's) life is not in danger; not life-threatening
+	ポリヌクレオチド		0	0	polynucleotide
+	ポリン		0	0	porin
+国内均衡	こくないきんこう		0	0	domestic equilibrium; internal balance; internal equilibrium
+白鶺鴒	はくせきれい;ハクセキレイ		0	1	black-backed wagtail (Motacilla alba lugens)
+	ポーターハウスステーキ;ポーターハウス・ステーキ		0	0	porterhouse steak
+国際連合大量破壊兵器廃棄特別委員会	こくさいれんごうたいりょうはかいへいきはいきとくべついいんかい		0	0	United Nations Special Commission; UNSCOM
+白芥子	しろがらし;シロガラシ		0	1	white mustard (Sinapis alba)
+楽市楽座	らくいちらくざ		0	0	free markets and open guilds (policy enacted by daimyo in the Azuchimomoyama Period (1573-1598) that weakened the strict regulations surrounding business establishment in market places and important cities, allowing new businesses to open in Joka-machi market places)
+	ポジショントレーダー;ポジション・トレーダー		0	0	position trader
+	ポジショントーク;ポジション・トーク		0	0	spreading baseless information to benefit one's own position in the stock market (etc.)|statement that is beneficial to oneself
+	ポーチュラカ		0	0	Portulaca (plant)
+白炭	しろずみ;しらずみ;はくたん		0	0	white charcoal|charcoal used for tea ceremony
+	ポエマー		0	0	poet
+白竜	はくりょう;はくりゅう		0	0	white dragon
+	ぽにょぽにょ;ポニョポニョ		0	0	to be fat
+	ポニョる	5	0	0	to be fat
+いい鴨;好い鴨	いいかも;いいカモ		0	1	desirable prey; easy game; easy mark; easy prey
+国訓	こっくん		0	0	Japanese reading of a kanji (sometimes esp. in ref. to readings that do not correspond to the orig. Chinese meaning of the kanji)
+	ぽちぽち		0	0	spattering; splotching|step-by-step; little-by-little|soon|dots|ditto mark
+	ぽっちり		0	0	very slightly; a little
+白癬	はくせん		0	0	ringworm; tinea
+都市経済学	としけいざいがく		0	0	urban economics
+追い出し屋	おいだしや		0	0	people or companies that forcefully and illegally expel defaulting tenants from their lodgings
+	ポリロギスム		0	0	polylogism
+	ポルタメント		0	0	portamento
+	ポリビニルアルコール;ポリビニル・アルコール		0	0	polyvinyl alcohol
+白鼬;白イタチ	しろいたち=白鼬;しろイタチ=白イタチ		0	0	ferret; fitch
+剽げる;剽軽る	ひょうげる	1	0	0	to jest; to joke
+白白明け;白々明け	しらしらあけ;しらじらあけ		0	0	dawn; daybreak
+追いつき追い越せ	おいつきおいこせ		0	0	catch up with and overtake; pass after catching up with
+能記	のうき		0	0	signifier
+	ポケットモンキー;ポケット・モンキー		0	0	pocket monkey
+	ポーラーフロント;ポーラー・フロント		0	0	polar front
+	ポールジャンプ;ポール・ジャンプ		0	0	pole jump; pole vault
+	ポリフェニレンオキシド;ポリ・フェニレン・オキシド		0	0	polyphenylene oxide
+	ポリフェニレンスルフィド		0	0	polyphenylene sulfide
+	ポストモダンフェミニズム;ポストモダン・フェミニズム		0	0	postmodern feminism
+	ポテンシオメーター		0	0	potentiometer
+軽しめる	かろしめる	1	0	0	to belittle; to look down on
+国際保護動物	こくさいほごどうぶつ		0	0	internationally protected animal
+国民道徳	こくみんどうとく		0	0	national morality
+	ポーチドエッグ		0	0	poached egg
+	ポケットパーク;ポケット・パーク		0	0	pocket park
+	ポケットブック		0	0	pocketbook
+	ポエット;ポエト		0	0	poet
+	ポアズ		0	0	poise (unit of dynamic viscosity)
+	ポーラーメソッド;ポーラー・メソッド		0	0	polar method
+	ポーラログラフ		0	0	polarograph
+	ポーラログラフィー		0	0	polarography
+	ポールポジション;ポール・ポジション		0	0	pole position
+	ポリシーミックス;ポリシー・ミックス		0	0	policy mix
+	ポールタックス;ポール・タックス		0	0	poll tax
+	ポロコート;ポロ・コート		0	0	polo coat
+	ポリアセタール		0	0	polyacetal
+	ポリアセチレン		0	0	polyacetylene
+	ポリブタジエン		0	0	polybutadiene
+	ポリカーボネート		0	0	polycarbonate
+	ポリクロミー		0	0	polychromy
+	ポリエン		0	0	polyene
+	ポリグロット		0	0	polyglot
+	ポリマーアロイ;ポリマー・アロイ		0	0	polymer alloy
+	ポリメーター		0	0	polymeter
+	ポリノジック		0	0	polynosic
+	ポリオキシメチレン		0	0	polyoxymethylene
+	ポリテトラフルオロエチレン		0	0	polytetrafluoroethylene
+	ポリイン		0	0	polyyne
+	ポープ		0	0	Pope
+	ポピーシード;ポピー・シード		0	0	poppy seed
+	ポルタティブ		0	0	portative organ; portable organ
+	ポートフォリオセレクション;ポートフォリオ・セレクション		0	0	portfolio selection
+	ポジティブリスト;ポジティブ・リスト		0	0	positive list
+	ポジティブオルガン;ポジティブ・オルガン		0	0	positive organ
+	ポジティビズム		0	0	positivism
+	ポシブル		0	0	possible
+	ポストハーベスト		0	0	post-harvest
+	ポストフェミニズム		0	0	postfeminism
+	ポストモダニズム		0	0	postmodernism
+	ポストプロダクション		0	0	postproduction
+	ポタシウム		0	0	potassium
+	ポトラッチ		0	0	potlatch
+	ポンツーン		0	0	pontoon
+	ポストケインジアン		0	0	post-Keynesian
+	ポピュラーソング;ポピュラー・ソング		0	0	popular song
+	ポルトランドセメント;ポルトランド・セメント		0	0	Portland cement
+	ポイントアンドフィギュア;ポイント・アンド・フィギュア		0	0	point and figure
+	ポークチェック;ポーク・チェック		0	0	poke check
+	ポケットバイク;ポケット・バイク		0	0	pocket bike; minibike
+	ポドゾル;ポドソル		0	0	podzol; podsol
+	ポドフィルム		0	0	mayapple (Podophyllum peltatum); May apple
+	ポリアンサス		0	0	polyanthus (Primula x polyantha)
+	ポリティカル		0	0	political
+	ポリミキシン		0	0	polymyxin
+	ポンス		0	0	juice pressed from a bitter orange|punch (drink)
+都草;百脈根	みやこぐさ;ミヤコグサ		0	1	bird's-foot trefoil (Lotus corniculatus, esp. Lotus corniculatus var. japonicus); birdsfoot trefoil
+製材工場	せいざいこうじょう		0	0	saw mill; sawmill; mill
+おしろい焼け;おしろい焼;白粉焼	おしろいやけ		0	0	damage to skin by ceruse
+ポリ塩化ビニル	ポリえんかビニル		0	0	polyvinyl chloride; PVC
+	ポリビニル		0	0	polyvinyl
+飽き足りる;飽足りる;慊りる	あきたりる	1	0	0	to be satisfied
+飽き足る;飽足る;慊る	あきたる;あきだる	5	0	0	to be satisfied
+好まれる	このまれる	1	0	0	to like; to appreciate; to have a preference
+飽かせる	あかせる	1	0	0	to bore; to tire; to weary; to stultify|to use lavishly (and without regret)
+ポスト構造主義	ポストこうぞうしゅぎ		0	0	poststructuralism
+	ポールダンス;ポール・ダンス		0	0	pole dance; pole dancing
+白衣の天使	はくいのてんし		0	0	nurse; angel in white
+楽団員	がくだんいん		0	0	orchestra member; musician
+汽車馬陸	きしゃやすで;キシャヤスデ		0	1	Parafontaria laminata (species of millipede)
+	ぽとり		0	0	with a "plop" (of tears, drop of water, etc.)
+ぽとりと落ちる	ぽとりとおちる	1	0	0	to fall down with a "plop"
+素声;白声	しらごえ;しらこえ		0	0	shrill voice|unaccompanied part of the Heike Monogatari chanting|part of an unaccompanied poem (in noh)
+国定教科書	こくていきょうかしょ		0	0	national textbooks; textbook published by the government
+菠蘿包	ポーローパーウ		0	0	pineapple bun (Chinese sweet pastry similar to the Japanese melonpan)
+	ポラック		0	0	pollack; pollock
+白変種	はくへんしゅ		0	0	leucism; pigmentation loss
+	ポーンショップ		0	0	pawnshop
+塩花;潮花;鹽花	しおばな		0	0	pile of salt placed by the door of a shop or restaurant|whitecap
+能面のような顔	のうめんのようなかお		0	0	deadpan face; expressionless white face; po-faced
+能力開発	のうりょくかいはつ		0	0	development of potential ability; capacity development
+能力開発校	のうりょくかいはつこう		0	0	skill development school
+楽屋裏	がくやうら		0	0	dressing room; green room; backstage|inside story; confidential talk; hidden circumstances
+白絣;白飛白	しろがすり		0	0	white cloth or kimono with black or indigo splash patterns
+国交相	こっこうしょう		0	0	Minister of Land, Infrastructure and Transportation
+国民食	こくみんしょく		0	0	food universally loved by all citizens; comfort food
+追悼演説	ついとうえんぜつ		0	0	funeral oration; funeral speech
+追悼施設	ついとうしせつ		0	0	memorial site
+追悼碑	ついとうひ		0	0	memorial (stone)
+追悼塔	ついとうとう		0	0	(memorial) monument
+国民の祝日	こくみんのしゅくじつ		0	0	public holiday; national holiday
+追加的	ついかてき		0	0	additional
+製膜	せいまく		0	0	film making; membrane production
+追々;追追;追い追い	おいおい		0	0	gradually; by degrees; little by little; step by step
+国家威信	こっかいしん		0	0	national pride; national prestige
+国民可処分所得	こくみんかしょぶんしょとく		0	0	national disposable income
+ポスター発表	ポスターはっぴょう		0	0	poster presentation (at a conference, etc.); poster session
+白足袋	しろたび		0	0	white tabi
+	ポッターズエンジェルフィッシュ		0	0	Potter's angelfish (Centropyge potteri)
+国衙領	こくがりょう		0	0	provincial governorate (beginning in the late Heian period)
+おいちょ株;追丁株	おいちょかぶ;オイチョカブ		0	1	oicho-kabu (traditional Japanese gambling card game)
+軽野砲	けいやほう		0	0	light field gun
+国民議会	こくみんぎかい		0	0	national assembly (esp. France)
+楽箏;楽筝	がくそう		0	0	ancient type of koto with 13 strings used in Gagaku music
+災害割増特約	さいがいわりましとくやく		0	0	accidental death rider (insurance term); AD; accidental death benefit rider
+国粋的	こくすいてき		0	0	nationalistic; ultranationalistic
+国際業務	こくさいぎょうむ		0	0	international service; international affairs
+	ポートジャクソンネコザメ		0	0	Port Jackson shark (Heterodontus portusjacksoni, found in southern Australia and New Zealand)
+	ポルカドットキャットシャーク;ポルカドット・キャットシャーク		0	0	polkadot catshark (Scyliorhinus besnardi, species from northern Uruguay)
+白撞木鮫	しろしゅもくざめ;シロシュモクザメ		0	1	smooth hammerhead (Sphyrna zygaena, species of hammerhead shark)
+追いかけっこ;追い掛けっこ	おいかけっこ		0	0	chasing one another; playing tag
+素魚;白魚	しろうお;シロウオ		0	1	ice goby (Leucopsarion petersii)
+絽	ろ		0	0	silk gauze (esp. used in light clothing for high summer)
+絽縮緬	ろちりめん		0	0	type of crêpe; gauze crêpe
+製造場	せいぞうじょう;せいぞうば		0	0	factory; manufactory; works; mill
+好循環	こうじゅんかん		0	0	virtuous cycle; virtuous circle
+能動光学	のうどうこうがく		0	0	active optics (telescope)
+幽静	ゆうせい		0	0	profoundly quiet; serene
+軽衫;軽袗	カルサン		0	1	hakama fashioned in the style of the pantaloons worn by the Portuguese
+国家地方警察	こっかちほうけいさつ		0	0	national rural police (established in 1947, abolished in 1954)
+国警	こっけい		0	0	national rural police
+楽座	らくざ		0	0	free markets and open guilds|way of sitting on the ground with the sole of both feet pressed together
+国際監視団	こくさいかんしだん		0	0	international monitoring team; IMT; international observers
+飽和攻撃	ほうわこうげき		0	0	saturation attack
+国連決議	こくれんけつぎ		0	0	United Nations resolution; UN resolution
+鷽替	うそかえ		0	0	annual religious ceremony that occurs in Tenmangu where worshippers come to exchange their wooden bullfinch birds
+牽牛子	けんごし		0	0	morning glory seeds (medicinal use)
+忽焉	こつえん		0	0	sudden; unexpected
+白髯	はくぜん		0	0	white beard
+白髭;白ひげ;白鬚	しろひげ		0	0	grey moustache|white beard
+都護府	とごふ		0	0	Protectorate General (Han and Tang-period Chinese office)
+都護	とご		0	0	Protector General (Tang-period Chinese official)|travelling inspector of the provincial governments (Nara and Heian-period position)
+しらす漁;白子漁	しらすりょう		0	0	fishing for young anchovy, sardines, etc.
+白菅	しらすげ;シラスゲ		0	1	Carex alopecuroides var. chlorostachya (species of sedge)
+好味	こうみ		0	0	good taste (food); tasty food
+国際技能競技大会	こくさいぎのうきょうぎたいかい		0	0	WorldSkills Competition
+国際数学オリンピック	こくさいすうがくオリンピック		0	0	International Mathematical Olympiad
+命数法	めいすうほう		0	0	numeration system
+良いこと;良い事;好い事;好いこと	よいこと		0	0	good thing; nice thing|good excuse; good grounds; good opportunity|interjection used to impress an idea or to urge a response
+	ポルティコ;ポーチコ;ポルチコ;ポーティコ		0	0	portico
+白浪物	しらなみもの		0	0	tale featuring robbers; kabuki play featuring robbers
+国防相	こくぼうしょう		0	0	defense minister; defence minister
+国際指標	こくさいしひょう		0	0	international index
+白首	しろくび;しらくび		0	0	woman who puts thick white powder on her neck; low class prostitute
+白板	はくばん		0	0	whiteboard; white board
+都城	とじょう		0	0	castle town
+楽語	がくご		0	0	words used to describe tempo, dynamics, etc. in music; musical terminology
+国衙	こくが		0	0	provincial governorate (beginning in the late Heian period)
+追随性	ついずいせい		0	0	compliance; conformance
+陽刻	ようこく		0	0	relief (carving)
+命を惜しむ	いのちをおしむ	5	0	0	to hold one's life dear; to be reluctant to die
+	ぽちゃり		0	0	splash; splosh
+能太夫	のうだゆう		0	0	high-ranking noh actor; head of a noh school
+楽友協会	がくゆうきょうかい		0	0	philharmonic society; society of the friends of music
+白塗り	しろぬり		0	0	something painted white; white makeup (for an actor)|painted white
+能動性	のうどうせい		0	0	activity; motility
+白靴	しろぐつ		0	0	white shoes (for use during the summer)
+白絹	しらぎぬ;しろぎぬ;しろきぬ		0	0	white silk
+都寺	つうす		0	0	one of the six administrators of a Zen temple
+国家連合	こっかれんごう		0	0	federation of states; confederation of nations
+	ポレンタ		0	0	polenta
+葡	ぽ		0	0	Portugal; Portuguese language
+製図用紙	せいずようし		0	0	drafting paper; drawing paper
+好著	こうちょ		0	0	good book
+白蝶貝	しろちょうがい;シロチョウガイ		0	1	silver-lipped pearl oyster (Pinctada maxima); golden-lipped pearl oyster; white-lipped pearl oyster
+災害対策基本法	さいがいたいさくきほんほう		0	0	Disaster Countermeasures Basic Act (1961)
+国土開発	こくどかいはつ		0	0	national land development (e.g. building infrastructure, roads, etc.)
+国土開発幹線自動車道	こくどかいはつかんせんじどうしゃどう		0	0	national development arterial expressway
+国家財政	こっかざいせい		0	0	national finance; central government finance
+	ポッと;ぽっと		0	0	slightly (blushing)|suddenly (getting bright, flaring up, flashing on, etc.)|distractedly
+白雁	はくがん;ハクガン		0	1	snow goose (Chen caerulescens); blue goose
+白岩山羊	しろいわやぎ;シロイワヤギ		0	1	mountain goat (Oreamnos americanus); Rocky Mountain goat
+	ポライトネス		0	0	politeness
+都会派	とかいは		0	0	urban; yuppy
+国家転覆	こっかてんぷく		0	0	subversion (of the state)
+都人士	とじんし		0	0	city dweller; townspeople
+災害対策本部	さいがいたいさくほんぶ		0	0	disaster countermeasures office (temporary structure in case of emergency); headquarters for disaster control; disaster response headquarters
+軽傷者	けいしょうしゃ		0	0	slightly injured person; slightly wounded person; person with minor injuries
+国際原子力事象評価尺度	こくさいげんしりょくじしょうひょうかしゃくど		0	0	International Nuclear Event Scale; INES
+製造物賠償責任保険	せいぞうぶつばいしょうせきにんほけん		0	0	product liability insurance
+国家総動員法	こっかそうどういんほう		0	0	National Mobilization Law (1938)
+国民徴用令	こくみんちょうようれい		0	0	National Requisition Ordinance (1939)
+白紙状態	はくしじょうたい		0	0	blank slate; tabula rasa
+都市圏	としけん		0	0	urban area; metropolitan area; metropolitan region
+濃餅汁;能平汁	のっぺいじる		0	0	soup with fried tofu, shiitake mushrooms, carrots, sweet potatoes and daikon flavored with salt or soy sauce and thickened with potato starch
+白あん;白餡	しろあん		0	0	white bean jam; sweet white bean paste
+能平;濃餅	のっぺい;のっぺ		0	0	soup with fried tofu, shiitake mushrooms, carrots, sweet potatoes and daikon flavored with salt or soy sauce and thickened with potato starch
+	ぽいする	s	0	0	to toss away; to throw out
+白化	はっか;はくか		0	0	bleaching; whitening; chlorosis|albinism
+白化現象	はっかげんしょう;はくかげんしょう		0	0	albinism; chlorosis; bleaching (of coral)
+白皮症	はくひしょう		0	0	albinism
+都市型	としがた		0	0	urban-type; urban
+国際博覧会	こくさいはくらんかい		0	0	world exposition; international exposition; world fair
+軽減措置	けいげんそち		0	0	relief measure; mitigation measure
+好決算	こうけっさん		0	0	healthy profit; positive earnings
+追加融資	ついかゆうし		0	0	additional finance; additional funding
+軽風	けいふう		0	0	light breeze
+陽極酸化	ようきょくさんか		0	0	anodic oxidation
+白み;白味	しろみ		0	0	whiteness
+白粉中毒	おしろいちゅうどく		0	0	lead poisoning (from old-fashioned white makeup powder)
+偽情報	にせじょうほう		0	0	disinformation; false information
+白舵木	しろかじき;シロカジキ		0	1	black marlin (Makaira indica)
+偽黒筋銀宝	にせくろすじぎんぽ;ニセクロスジギンポ		0	1	sabre-toothed blenny (Aspidontus taeniatus)
+白鰱	はくれん;ハクレン		0	1	silver carp (Hypophthalmichthys molitrix)
+	ポリプテルス		0	0	bichir (Polypteridae spp.)
+国際郵便	こくさいゆうびん		0	0	international mail; overseas mail
+白ロム;白ＲＯＭ	しろロム		0	0	contract-free mobile phone; unprogrammed cellphone; mobile telephone without an assigned number
+軽質油	けいしつゆ		0	0	light crude oil
+軽質	けいしつ		0	0	light (esp. in chemistry)
+国境警察	こっきょうけいさつ		0	0	border police
+ポリサリオ戦線	ポリサリオせんせん		0	0	Polisario Front
+国民感情	こくみんかんじょう		0	0	national mood; national sentiment; national feeling
+追随者	ついずいしゃ		0	0	acolyte; adherent; follower; imitator
+追い落とし;追い落し;追落とし;追落し	おいおとし		0	0	chasing down; pushing down; deposing; ousting|sacrificing to create a shortage of liberties, then capturing (in the game of go)
+追っつく;追っ付く;追っ着く	おっつく	5	0	0	to catch up (with); to draw level; to pull even; to reach|to be compensated; to make up for one's losses
+追従者	ついじゅうしゃ		0	0	follower
+追従者	ついしょうしゃ		0	0	toady; lackey; sycophant; flatterer
+追い出し;追出し	おいだし		0	0	expulsion; dismissal; ejection; eviction|drum beat at the end of a day's performance (in the theatre, sumo, etc.)
+偽造パスポート	ぎぞうパスポート		0	0	fake passport; forged passport
+命令系統	めいれいけいとう		0	0	chain of command; line of command; command structure; command system
+白癜;白瘢	しろなまず		0	0	vitiligo; leucoderma; leukoderma
+戯け;白痴	たわけ		0	1	tomfoolery; foolish act; nonsense|fool; idiot
+軽々;軽軽	けいけい		0	0	indiscreetly; thoughtlessly; carelessly; frivolously
+軽蔑的	けいべつてき		0	0	contemptuous; disdainful; scornful
+軽愚	けいぐ		0	0	moronity; moron
+軽さ	かるさ		0	0	lightness
+	ポイ;ぽい		0	0	paper scoop used in goldfish scooping
+白慈姑	しろぐわい;シログワイ		0	1	Chinese water chestnut (Eleocharis dulcis)
+白鮭	しろざけ;シロザケ		0	1	chum salmon (Oncorhynchus keta)
+ポリ塩化ビニリデン	ポリえんかビニリデン		0	0	polyvinylidene chloride
+白洲梯子	しらすばしご		0	0	stairs at the front of a noh stage, which go over the white gravel separating the audience from the stage
+国営テレビ	こくえいテレビ		0	0	government-run television; public television
+国民全体	こくみんぜんたい		0	0	whole nation; entire nation; all the people
+製造過程	せいぞうかてい		0	0	manufacturing process; production manufacture
+国入り	くにいり		0	0	visiting one's constituency
+国防支出	こくぼうししゅつ		0	0	defense outlay; defense spending
+国会運営	こっかいうんえい		0	0	business in the Diet; managing Diet affairs
+国立大	こくりつだい		0	0	national university
+能力調査	のうりょくちょうさ		0	0	check of someone's ability; test of someone's ability
+都市空間	としくうかん		0	0	urban space
+製造所固有記号	せいぞうしょこゆうきごう		0	0	factory mark; manufacturing plant identification mark (on goods)
+国民不在	こくみんふざい		0	0	out of touch with the voters; indifferent to the concerns of the people
+追加額	ついかがく		0	0	add-on; addition
+白和え;白韲え	しらあえ;しろあえ		0	0	salad dressed with tofu, white sesame, and white miso
+好評を得る	こうひょうをえる	1	0	0	to receive a favorable reputation; to get good reviews; to meet with a favorable reception
+好位	こうい		0	0	favourable position (during a race; e.g. 3rd to 5th place)
+好位置	こういち		0	0	good position; favourable situation
+国際マーケティング	こくさいマーケティング		0	0	international marketing; global marketing
+国際映画祭	こくさいえいがさい		0	0	international film festival
+国内拠点	こくないきょてん		0	0	domestic locations (e.g. of a company); domestic bases
+国際経済	こくさいけいざい		0	0	international economy
+追い打ちをかける;追い打ちを掛ける	おいうちをかける	1	0	0	to attack a routed enemy; to sink the boot into; to pour salt on a wound
+都道府県別	とどうふけんべつ		0	0	by prefecture
+製造国	せいぞうこく		0	0	country of manufacture
+白隼	しろはやぶさ;シロハヤブサ		0	1	gyrfalcon (Falco rusticolus)
+追啓	ついけい		0	0	postscript; P.S.; PS
+国内的	こくないてき		0	0	internal (to a country); interior; home; national
+白犬薺	しろいぬなずな;シロイヌナズナ		0	1	thale cress (Arabidopsis thaliana)
+善げ;良げ;好げ	よげ		0	0	seeming good
+	ぽつねんと		0	0	solitarily; in a lonely fashion; all alone; by oneself
+好むと好まざるとにかかわらず	このむとこのまざるとにかかわらず		0	0	whether one likes it or not
+	ボキボキ;ポキポキ;ぽきぽき;ぼきぼき		0	0	cracking sound (e.g. cracking one's knuckles); crunching sound
+	ポロン;ポロロン;ポロンポロン;ぽろろん		0	0	strumming; thrumming; plunking; plonking
+国公立大学	こっこうりつだいがく		0	0	national, prefectural and other public universities and colleges
+国公立	こっこうりつ		0	0	national and public
+国家語	こっかご		0	0	national language; state language
+好きでも嫌いでも	すきでもきらいでも		0	0	like it or not; like or not like
+ポチ袋;ぽち袋;点袋	ポチぶくろ=ポチ袋;ぽちぶくろ=ぽち袋,点袋		0	0	decorative paper envelope for giving New Year's gifts (usu. money given to children) and congratulatory gifts
+国際貨物	こくさいかもつ		0	0	international cargo
+陽否陰述	ようひいんじゅつ		0	0	apophasis
+白熊	はぐま		0	0	yak tail hair
+追従笑い	ついしょうわらい		0	0	servile smile; sycophantic smile; servile laugh; sycophantic laugh
+軽度懸念	けいどけねん		0	0	least concern (IUCN Red List category)
+追物射;追い物射;御物射	おいものい=追物射,追い物射;おものい=追物射,御物射;おんものい=追物射		0	0	shooting a fleeing target (usu. animal) from horseback
+ＰＯＳ端末	ポスたんまつ		0	0	point-of-sale terminal; POS terminal
+製造業者	せいぞうぎょうしゃ		0	0	manufacturer; maker
+	ポリマーコンクリート;ポリマー・コンクリート		0	0	polymer concrete
+白蝦;白海老	しらえび;シラエビ		0	1	Japanese glass shrimp (Pasiphaea japonica)
+白蝦;白海老	しろえび;シロエビ		0	1	broad velvet shrimp (Metapenaeopsis lata)|shiba shrimp (Metapenaeus joyneri)
+白オリックス	しろオリックス;シロオリックス		0	1	scimitar oryx (Oryx dammah); scimitar-horned oryx
+国際保護鳥	こくさいほごちょう		0	0	internationally protected bird
+	ポットロースト;ポット・ロースト		0	0	pot roast
+	ポンレヴェック;ポン・レヴェック		0	0	Pont l'Évêque (cheese)
+軽車両	けいしゃりょう		0	0	light vehicle lacking a motor (e.g. cart, bicycle)
+ポアソン分布	ポアソンぶんぷ		0	0	Poisson distribution
+ポアソン比	ポアソンひ		0	0	Poisson's ratio
+ポアソン方程式	ポアソンほうていしき		0	0	Poisson's equation
+白木耳	しろきくらげ;シロキクラゲ		0	1	snow fungus (Tremella fuciformis); silver ear fungus
+軽目	カルメ		0	1	honeycomb toffee; sponge toffee; foam candy from heated brown sugar mixed with baking soda
+	ポリニヤ		0	0	polynya; area of open water surrounded by sea ice
+能才	のうさい		0	0	ability; able person
+	ポールバーン;ポール・バーン		0	0	slalom trail
+裏白の木;白梨樹;白綿子樹	うらじろのき;ウラジロノキ		0	1	Japanese mountain ash (Sorbus japonica); Japanese whitebeam
+	ポストペイド		0	0	deferred-payment
+国民気質	こくみんきしつ		0	0	national traits; national character
+	ポトン;ぽとん;ポトっ;ポトッ;ぽとっ;ポテン;ぽてん		0	0	plop; plonk; plunk; flop
+烽煙;烽烟	ほうえん		0	0	smoke signals
+白麹菌	しろこうじきん		0	0	Aspergillus kawachii; Aspergillus awamori var. kawachi; white kōji mould, used in shōchū production
+楽髪	らくがみ		0	0	rapid growth of hair when one is relaxed
+楽毛	らくげ		0	0	rapid growth of hair when one is relaxed
+楽所	がくしょ;がくそ		0	0	gagaku training place (Heian era)|place for playing instruments
+楽事	らくじ		0	0	pleasant circumstances; enjoyable matter
+楽人	らくじん		0	0	carefree person; person living at his ease
+楽地	らくち		0	0	carefree land; paradise
+楽茶碗	らくぢゃわん;らくちゃわん		0	0	hand-moulded earthenware teacup
+楽天観	らくてんかん		0	0	optimistic view of life; optimism
+楽天論	らくてんろん		0	0	optimism
+楽日	らくび		0	0	closing day of a show
+楽変化天	らくへんげてん		0	0	heaven of enjoying emanations; one of the six heavens of the desire realm
+白癬菌	はくせんきん		0	0	Trichophyton fungus (dermatophyte that causes ringworm, etc.)
+白地	はくち		0	0	white cloth|empty land; empty lot
+白地地域	しろじちいき		0	0	area outside an urban planning zone; no land-use zoning area
+	ポリトープ		0	0	polytope
+災い転じて福となす;禍転じて福となす;災い転じて福と為す;禍転じて福と為す	わざわいてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+災いを転じて福となす;禍を転じて福となす;禍を転じて福と為す;災いを転じて福と為す	わざわいをてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+	ポリさん		0	0	policeman; police
+ポリ酸	ポリさん		0	0	polyacid
+好転反応	こうてんはんのう		0	0	healing crisis; cleansing reaction; reaction during the elimination of toxins after antibiotic, etc. treatment
+国内製	こくないせい		0	0	domestic; of domestic manufacture
+	ポッサム		0	0	possum
+白色瞳孔	はくしょくどうこう		0	0	leukocoria; leukokoria; amaurotic cat's eye
+白黒襟巻狐猿	しろくろえりまききつねざる;シロクロエリマキキツネザル		0	1	black-and-white ruffed lemur (Varecia variegata)
+追いコン;追コン	おいコン		0	0	farewell party; send-off party
+	ポリアリレート		0	0	polyarylate
+命名権	めいめいけん		0	0	naming rights
+白カツオドリ;白鰹鳥	しろカツオドリ=白カツオドリ;しろかつおどり=白鰹鳥;シロカツオドリ		0	1	northern gannet (Morus bassanus)
+偽性アルドステロン症	ぎせいアルドステロンしょう		0	0	pseudohyperaldosteronism; pseudoaldosteronism
+国一揆	くにいっき		0	0	province-wide uprising (Muromachi period); provincial revolt
+国民総背番号制	こくみんそうせばんごうせい		0	0	national citizen identification number system
+白馬尖鼠	しろうまとがりねずみ;シロウマトガリネズミ		0	1	Shirouma shrew (Sorex hosonoi shiroumanus)
+都市工学	としこうがく		0	0	urban engineering; municipal engineering
+好発	こうはつ		0	0	occurring frequently (of a disease, condition, etc.); high incidence; being susceptible
+好発年齢	こうはつねんれい		0	0	susceptible age (for a disease, condition, etc.); common age
+白襟マンガベイ	しろえりマンガベイ;シロエリマンガベイ		0	1	collared mangabey (Cercocebus torquatus); red-capped mangabey; white-collared mangabey
+偽り言	いつわりごと		0	0	lie; fabrication
+白粉臭い	おしろいくさい	i	0	0	smelling of face powder|coquettish; resembling the atmosphere of nightlife business
+国際音声記号	こくさいおんせいきごう		0	0	International Phonetic Alphabet; IPA
+国際音声字母	こくさいおんせいじぼ		0	0	International Phonetic Alphabet; IPA
+好塩性	こうえんせい		0	0	halophilic
+良かろう;好かろう;善かろう	よかろう		0	1	that's right; very well; it would be best to ...
+白酢	しろず		0	0	white vinegar; plum vinegar made without perilla|dressing consisting of a dashi-diluted mixture of vinegar, ground sesame, tofu, sugar and salt
+幽艶;幽婉	ゆうえん		0	0	modest and beautiful; profound and elegant
+幽回忌	ゆうかいき		0	0	memorial ceremony held on the 100th day of a person's death
+幽思	ゆうし		0	0	rumination; ruminating; careful pondering
+幽霊烏賊	ゆうれいいか;ユウレイイカ		0	1	Chiroteuthis imperator (species of squid)
+災害関連死	さいがいかんれんし		0	0	disaster-related death; catastrophe-related death
+	ポテトグラタン;ポテト・グラタン		0	0	potatoes au gratin
+国営企業労働関係法	こくえいきぎょうろうどうかんけいほう		0	0	National Enterprise Labor Relations Law (1986)
+国有林野	こくゆうりんや		0	0	state-owned forests and fields
+製品群	せいひんぐん		0	0	family of products; product aggregate; product family; product line
+ポンプ座	ポンプざ		0	0	Antlia (constellation); the Air Pump
+ぽん太郎	ぽんたろう		0	0	idiot; moron
+	ぽんつく		0	0	idiot; stupidity
+	ポンテギ		0	0	boiled silkworm pupae seasoned with soy sauce or salt, etc.
+	ポンデケージョ		0	0	cheese bun; cheese bread
+	ぽんぽこ		0	0	sounding of a drum or hand drum; sound of drums|full (stomach); bursting
+	ポストドクター;ポスト・ドクター		0	0	postdoc; postdoctoral fellow; postdoctoral researcher
+国王印	こくおういん;こくおうのいん		0	0	royal seal
+都民税	とみんぜい		0	0	Tokyo metropolitan residents' tax
+国際分業	こくさいぶんぎょう		0	0	international division of labor; international division of labour; international specialization
+	ポートレット		0	0	portlet
+	ぽくぽく		0	0	rhythmically (beating, e.g. gong)|clip-clopping (e.g. horse)|crumbly|ambling; strolling|dozing
+能力	のうりき		0	0	low-ranking priest who does manual labour at a temple; male temple employee
+白痴美	はくちび		0	0	bimbo; airhead beauty
+製銑	せいせん		0	0	pig iron making; pig iron manufacturing
+追跡番号	ついせきばんごう		0	0	tracking number (e.g. for orders)
+白橡	しらつるばみ		0	0	pale grey; pale gray
+絽織り織;絽織り	ろおり		0	0	gauze (fabric); gauze texture; gauze weave
+白熱的	はくねつてき		0	0	heated; white-hot; zealous; fervid
+ポン中	ポンちゅう		0	0	drug addict (esp. stimulants)
+製板	せいはん		0	0	making planks; making boards
+製板所	せいはんしょ;せいばんじょ		0	0	sawmill
+	ポロっと;ぽろっと		0	0	dropping (of tears, dew, etc.)|falling off; dropping off; slipping (e.g. from one's hands)|inadvertently (coming to the surface); letting out (e.g. a secret)
+	ポーションタイプ;ポーション・タイプ		0	0	single-serving container (coffee capsule, jam, tea, etc.)
+	ポリアミン		0	0	polyamine
+	ポンピング		0	0	pumping
+白鳳	はくほう		0	0	white Chinese phoenix; white Chinese firebird
+白組	しろぐみ		0	0	white team
+軽羹;軽羮	かるかん		0	0	steamed sweet bun made from grated yam and rice flour
+	ぽきり;ぽきん;ぼきり;ぼきん		0	0	snappingly; with a snap
+幽門側胃切除術	ゆうもんそくいせつじょじゅつ		0	0	distal gastrectomy
+国交断絶	こっこうだんぜつ		0	0	breakup of diplomatic relations; diplomatic break
+	ポケモンショック;ポケモン・ショック		0	0	Pokemon seizure incident (December 16, 1997); incident in which flashing lights in a Pokemon episode induced seizures in hundreds of viewers
+軽声	けいせい		0	0	neutral tone (in spoken Chinese)
+国籍喪失	こくせきそうしつ		0	0	loss of citizenship; denaturalization; expatriation
+楽観視	らっかんし		0	0	viewing optimistically; thinking optimistically; taking an optimistic view; looking on the bright side
+楽しませる	たのしませる	1	0	0	to amuse; to delight; to entertain; to please
+	ポイントゲット;ポイント・ゲット		0	0	getting points (e.g. in games, shopping)
+製肉	せいにく		0	0	processed meat
+いい迷惑;良い迷惑;好い迷惑	いいめいわく		0	0	real nuisance; becoming inconvenienced by someone else's problems (through no fault of one's own)
+白燐弾;白リン弾	はくりんだん=白燐弾;はくリンだん=白リン弾		0	0	white phosphorus shell
+白燐;白リン	はくりん=白燐;はくリン=白リン		0	0	white phosphorus
+命令調	めいれいちょう		0	0	commanding attitude; authoritative tone
+白ロシア	はくロシア		0	0	Belarus
+	ポップガード;ポップ・ガード		0	0	pop guard (for microphones); pop filter; pop shield
+白道	はくどう		0	0	moon's path
+国家承認	こっかしょうにん		0	0	diplomatic recognition (of a country)
+	ポップブロッカー;ポップ・ブロッカー		0	0	pop filter; pop shield
+白猫;白ネコ	しろねこ=白猫;しろネコ=白ネコ		0	0	white cat
+飽和色	ほうわしょく		0	0	saturated color (colour)
+白	しら		0	0	white|unseasoned; undyed; unaltered|very much; precisely|playing dumb|unfeigned; honest; diligent
+白	はく		0	0	white|striped mullet fry (Mugil cephalus)|speech; one's lines|white dragon tile|winning hand with a pung (or kong) of white dragon tiles
+国籍選択	こくせきせんたく		0	0	choice of nationality; choice of citizenship
+白千鳥	しろちどり;シロチドリ		0	1	Kentish plover (Charadrius alexandrinus)
+偽面梟	にせめんふくろう;ニセメンフクロウ		0	1	Oriental bay owl (Phodilus badius)
+国際バカロレア	こくさいバカロレア		0	0	International Baccalaureate; IB
+碰	ポン		0	1	forming a pung by picking up a tile discarded by another player
+白黒をつける	しろくろをつける	1	0	0	to determine whether something is right or wrong; to make something clear; to settle a matter
+素面;白面	しらふ;シラフ		0	1	sobriety; soberness|sober face
+製氷室	せいひょうしつ		0	0	ice house; ice compartment; ice-making room
+白球	はっきゅう;はくきゅう		0	0	white ball (baseball, golf ball, etc.)
+都立高等学校	とりつこうとうがっこう		0	0	prefectural senior high school (in Tokyo Metropolitan Area); public senior high school (in Tokyo Metropolitan Area)
+	ポットパイ;ポット・パイ		0	0	pot pie
+好きな時に;好きなときに	すきなときに		0	0	whenever you want; any time you like
+	ぽっち		0	0	a little; paltry; piddling; mere|stud; chad
+点	ぽち;ぽつ		0	1	dot; point; mark|tip; gratuity|a little; paltry; piddling; mere
+製糸工場	せいしこうじょう		0	0	spinning mill; filature; thread-manufacturing plant; silk mill
+白豚	しろぶた		0	0	white pig|white person
+国家軍政省	こっかぐんせいしょう		0	0	National Military Establishment; forerunner to the U.S. Department of Defense (1947-1949)
+白茶	しらちゃ;しろちゃ		0	0	light brown|white tea
+国際免許	こくさいめんきょ		0	0	international driving permit; international drivers' license|international license
+国際運転免許証	こくさいうんてんめんきょしょう		0	0	international driving permit; international driver's license
+偽袋鼯鼠	にせふくろももんが;ニセフクロモモンガ		0	1	feathertail possum (Distoechurus pennatus); feather-tailed possum
+白隠元	しろいんげん		0	0	white kidney bean
+	ぽかり		0	0	with a whack; with a thump|openmouthed; with one's mouth wide-open; gaping; flabbergasted|vacantly; blankly; absentmindedly|gaping (of a hole, etc.); suddenly opening
+押っ;追っ	おっ		0	1	vigorously ...; suddenly ...
+国際映像	こくさいえいぞう		0	0	international video feed
+ぽかぽか陽気	ぽかぽかようき		0	0	nice and warm day; balmy weather
+	ポニテ		0	0	ponytail
+白髪マーモット	しらがマーモット;シラガマーモット		0	1	hoary marmot (Marmota caligata)
+国恥	こくち		0	0	national humiliation; national disgrace
+国恥記念日	こくちきねんび		0	0	day of national humiliation (used in China for certain anniversaries of incidents where Japan humiliated China)
+好きなだけ	すきなだけ		0	0	all you want; as much as one wants
+陽的	ようてき		0	0	explicit
+陽解法	ようかいほう		0	0	explicit method
+飽和蒸気圧	ほうわじょうきあつ		0	0	saturated vapor pressure
+ポン菓子	ポンがし		0	0	puffed cereal
+	ポラ		0	0	Polaroid (camera)
+包子	パオズ;ポーズ		0	0	baozi; Chinese steamed bun
+	ぼんじり;ぽんじり		0	0	pope's nose; parson's nose; meat from around the coccyx of a chicken
+白馬の王子	はくばのおうじ		0	0	knight on a white horse; Prince Charming
+	ポリエーテル		0	0	polyether
+白鰐	しろわに;シロワニ		0	1	sand tiger shark (Carcharias taurus); gray nurse shark
+ポルノ女優	ポルノじょゆう		0	0	adult film actress; pornstar
+国民栄誉賞	こくみんえいよしょう		0	0	People's Honour Award (honor); National Honour Award
+	ポイズ		0	0	poise
+国絵図	くにえず		0	0	provincial maps of Japan (Edo period)
+	ポルチーニ		0	0	porcino (Boletus edulis); penny bun; cep
+命中精度	めいちゅうせいど		0	0	accuracy of fire (gun, missile, etc.)
+ポーランド人	ポーランドじん		0	0	Polander; Pole; Polish
+好ましからざる	このましからざる		0	0	unwelcome; unwanted; undesirable
+製造物	せいぞうぶつ		0	0	product; manufactured material
+能力主義	のうりょくしゅぎ		0	0	meritocracy; merit system
+好試合	こうしあい		0	0	good game; good match
+白花虫除菊	しろばなむしよけぎく;シロバナムシヨケギク		0	1	Dalmatian chrysanthemum (Tanacetum cinerariifolium); Dalmatian pyrethrum; Dalmatian pellitory
+国外駐在	こくがいちゅうざい		0	0	overseas posting; expatriate (employee); expat
+偽経	ぎきょう		0	0	apocryphal sutra (composed in China or Japan)
+国際原子時	こくさいげんしじ		0	0	Temps Atomique International; International Atomic Time; TAI
+追い出し部屋	おいだしべや		0	0	expulsion room; banishment room; boredom room; rooms where employees who cannot be fired are sent to encourage resignation
+ポン酒	ポンしゅ		0	0	sake; Japanese rice wine
+白粥;白がゆ;白かゆ	しらがゆ=白粥,白がゆ;しらかゆ=白粥,白かゆ		0	0	unflavored rice porridge; rice porridge made of only white rice and water
+都市計画税	としけいかくぜい		0	0	city planning tax
+都庁舎	とちょうしゃ		0	0	Tokyo Metropolitan Government Office building
+偽装請負	ぎそううけおい		0	0	disguised contracting; fake subcontract; hiring a temporary employee and paying for the completion of the work rather than the work itself, thereby avoiding have to pay benefits
+都合がつく;都合が付く	つごうがつく	5	0	0	to be possible (in terms of time, money, etc.); to be able (to do); to fit (schedule, budget)
+軽巡洋艦	けいじゅんようかん		0	0	light cruiser
+軽巡	けいじゅん		0	0	light cruiser
+国債費	こくさいひ		0	0	debt-servicing costs; expenditure for servicing government bonds
+ぽちゃ子	ぽちゃこ;ポチャコ		0	1	chubby girl; plump girl
+好塩基球	こうえんききゅう		0	0	basophil
+	ポイントカード;ポイント・カード		0	0	point card; loyalty card; reward card
+好中球	こうちゅうきゅう		0	0	neutrophil; neutrophilic leukocyte
+国選	こくせん		0	0	selection by the state (esp. of a defense lawyer); appointment; assignment
+白蒸し	しらむし		0	0	steamed unflavoured glutinous rice; mochi rice
+白刃取り	しらはどり		0	0	stopping a sword stroke between one's bare hands
+国営部門	こくえいぶもん		0	0	public sector (as opposed to private sector)
+	ポストゲノム		0	0	post-genome; post-genomic
+	ポートマントー		0	0	portmanteau (luggage)|portmanteau (word)
+好かん	すかん		0	0	I don't like it; I hate it
+	ポスティング		0	0	putting flyers into mailboxes|posting (to online message boards, etc.)|posting (accounting transactions)
+好酸球	こうさんきゅう		0	0	eosinophil; eosinophile; acidophil; acidophile
+白帯下	はくたいげ		0	0	leukorrhoea; leucorrhoea; leukorrhea; leucorrhea
+いい事;好い事;善い事	いいこと		0	1	good thing; nice thing|good excuse; good grounds; good opportunity|interjection used to impress an idea or to urge a response
+良い線;よい線;良いせん;好い線	よいせん		0	0	more or less right; you are on the right track; getting warm
+良い線行く;好い線行く	よいせんいく	5	0	0	to be on the right track; to go well
+国家機密	こっかきみつ		0	0	state secrets; secrets of the state
+命の恩人	いのちのおんじん		0	0	lifesaver; person who saved one's life
+軽減税率	けいげんぜいりつ		0	0	reduced tax rate
+白度	はくど		0	0	(degree of) whiteness
+追証拠金	おいしょうこきん		0	0	additional cover; more margin
+追証;追い証	おいしょう		0	0	additional cover; more margin; remargin
+能う;適う	あたう	5	0	0	to be able (to do); to be capable (of doing)
+能う限り;あたう限り	あたうかぎり		0	0	as much as possible; as far as possible; to the best of one's abilities
+白癬;白禿瘡	しらくも;しらくぼ		0	1	ringworm (of the scalp); tinea capitis
+	ポルチオ		0	0	vaginal portion of cervix
+白象	しろぞう;はくぞう;びゃくぞう		0	0	white elephant
+追蹤	ついしょう		0	0	chase; pursuit; tracking; stalking
+ポプラ事件	ポプラじけん		0	0	Korean axe murder incident (August 18, 1976); poplar tree incident; killing of two American army officers by North Korean soldiers in the DMZ
+国共内戦	こっきょうないせん		0	0	Chinese Civil War (1927-1937, 1946-1949)
+国務次官補	こくむじかんほ		0	0	Assistant Secretary of State
+都心部	としんぶ		0	0	inner-city area; city center
+国産化	こくさんか		0	0	transition to domestic production; import substitution
+	ポットラック		0	0	potluck
+命が惜しければ	いのちがおしければ		0	0	if you value your life
+白貂;白テン	しろてん=白貂;しろテン=白テン		0	0	ermine
+波	ぽ		0	0	Poland
+	ポーコ		0	0	poco; a little; somewhat
+	ポワロー;ポワロ		0	0	leek (Allium porrum)
+ポロ葱	ポロねぎ		0	0	leek (Allium porrum)
+	ぽっぽと;ポッポと		0	0	puffing; chugging|steaming|feeling hot
+都合のいい	つごうのいい	i	0	0	convenient
+白粒岩	はくりゅうがん		0	0	granulite
+好評価	こうひょうか		0	0	favorable review; favourable review
+国際列車	こくさいれっしゃ		0	0	international train
+国家機関	こっかきかん		0	0	organs of the state; machinery of the state
+白斑	しろまだら;シロマダラ		0	1	Oriental odd-tooth snake (Dinodon orientale); Japanese odd-tooth snake
+災異	さいい		0	0	natural disaster; calamity
+	ポタモトリゴンモトロ;ポタモトリゴン・モトロ		0	0	ocellate river stingray (Potamotrygon motoro); South American freshwater stingray; peacock-eye stingray; black river stingray
+国忌	こっき		0	0	anniversary of the death of an emperor or empress
+白紬	しろつむぎ		0	0	white pongee
+軽戦車	けいせんしゃ		0	0	light tank; whippet tank
+国際連合総会	こくさいれんごうそうかい		0	0	General Assembly of the United Nations; United Nations General Assembly
+軽忽;軽骨	きょうこつ;けいこつ		0	0	indiscreet; thoughtless|absurd; laughable|disdaining; belittling
+	ぽっぽ;ポッポ		0	0	puffing (e.g. steam train); chugging; cooing (e.g. dove)|steaming|feeling hot
+	ポン		0	0	methamphetamine
+	ポイポイ;ぽいぽい		0	0	tossing
+白山吹	しろやまぶき;シロヤマブキ		0	1	jetbead (Rhodotypos scandens); white kerria
+偽鱗茎;仮鱗茎	ぎりんけい		0	0	pseudobulb
+偽球茎;擬球茎	ぎきゅうけい		0	0	pseudobulb
+	ポリンジャー		0	0	porringer
+偽花	ぎか		0	0	pseudanthium; flower head
+	ポールウェポン;ポール・ウェポン		0	0	pole weapon; polearm
+白文字	しろもじ;シロモジ		0	1	Lindera triloba (species of spicebush)
+	ポリアーキー		0	0	polyarchy
+	ポリティカリーコレクト;ポリティカリー・コレクト		0	0	politically correct; PC
+白張り提灯;白張提灯	しらはりぢょうちん		0	0	white paper lantern used at funerals
+白布	はくふ;しろぬの		0	0	white cloth
+白張;白張り	しらはり		0	0	something pasted with plain white paper (e.g. umbrella, lantern)
+陽関数	ようかんすう		0	0	explicit function
+陽根	ようこん		0	0	penis; phallus
+	ポリトーナル		0	0	polytonal
+	ポリモード		0	0	polymodal
+	ポイントサイト;ポイント・サイト		0	0	points-based reward website; website where users can earn redeemable points by taking part in surveys, etc.
+	ポットホール		0	0	pothole; giant's kettle; giant's cauldron|pothole (road, pavement, etc.)
+白頭	しろがしら		0	0	white wig, worn by an actor playing a demon (noh)
+白頭	はくとう		0	0	head with grey hair (gray); grey head
+	ポリイソプレン		0	0	polyisoprene
+	ポリッシング		0	0	polishing
+	ポージング		0	0	posing; modeling; modelling
+	ポーセリンアート;ポーセレンアート;ポーセリン・アート;ポーセレン・アート		0	0	porcelain art; artwork involving application of decals, etc. to white porcelain
+	ポーセラーツ		0	0	porcelain art; artwork involving application of decals, etc. to white porcelain
+国際文化交流	こくさいぶんかこうりゅう		0	0	international cultural exchange
+好字	こうじ		0	0	auspicious characters (used in people or place names)
+偽典	ぎてん		0	0	pseudepigrapha
+命をつなぐ;命を繋ぐ	いのちをつなぐ	5	0	0	to survive; to continue living; to escape death
+	ポチる	5	0	0	to buy online; to make an online purchase
+軽飛行機	けいひこうき		0	0	light aircraft
+都会生活	とかいせいかつ		0	0	city life; urban living
+白襟鸛	しろえりこう;シロエリコウ		0	1	woolly-necked stork (Ciconia episcopus); whitenecked stork
+白襟	しろえり		0	0	white collar; white lapel
+国際連合教育科学文化機関	こくさいれんごうきょういくかがくぶんかきかん		0	0	United Nations Educational, Scientific and Cultural Organization; UNESCO
+偽薬効果	ぎやくこうか		0	0	placebo effect
+国際信号旗	こくさいしんごうき		0	0	international maritime signal flags; international signal flag
+都大路	みやこおおじ		0	0	avenue in the capital; busy main street of the capital; main thoroughfare
+白髭海栗	しらひげうに;シラヒゲウニ		0	1	collector urchin (Tripneustes gratilla)
+ポリアンナ効果	ポリアンナこうか		0	0	Polyanna principle; Polyanna effect
+	ポートアウト;ポート・アウト		0	0	port-out; port out
+	ポートイン;ポート・イン		0	0	port-in; port in
+白人至上主義	はくじんしじょうしゅぎ		0	0	white supremacy; white supremacism
+白人至上主義者	はくじんしじょうしゅぎしゃ		0	0	white supremacist
+都市鉱山	としこうざん		0	0	urban mine; discarded items which can be used as a source of resources
+	ポピュリスト		0	0	populist
+白丁花	はくちょうげ;ハクチョウゲ		0	1	snowrose (Serissa japonica); tree of a thousand stars; Japanese boxthorn
+国立研究開発法人	こくりつけんきゅうかいはつほうじん		0	0	national research and development agency
+白いんげん豆;白インゲン豆;白隠元豆;白インゲンマメ	しろいんげんまめ=白いんげん豆,白隠元豆;しろインゲンまめ=白インゲン豆;しろインゲンマメ=白インゲンマメ;シロインゲンマメ		0	0	cannellini bean; white kidney bean; navy bean; haricot bean
+製パン	せいパン		0	0	bread making
+軽車	けいしゃ		0	0	quick and lightweight car
+追いかけ回す;追い掛け回す;追いかけまわす;追掛け回す	おいかけまわす	5	0	0	to chase around
+好きすぎる;好き過ぎる	すきすぎる	1	0	0	to like too much; to like to excess; to adore
+白鷴	はっかん;ハッカン		0	1	silver pheasant (Lophura nycthemera)
+	ポルックス		0	0	Pollux (star in the constellation Gemini); Beta Geminorum
+ポートレート写真	ポートレートしゃしん		0	0	portrait (photo)
+国家資格	こっかしかく		0	0	national certification; national qualification; government certification
+製麹	せいきく		0	0	koji production
+竽	う		0	0	yu; free reed wind instrument used in ancient China and Nara period Japan
+国家情報長官	こっかじょうほうちょうかん		0	0	Director of National Intelligence (USA); DNI
+ポンプ車	ポンプしゃ		0	0	fire truck (specifically one equipped with a pump); pumper
+ＰＯＰ広告;ポップ広告	ポップこうこく		0	0	point-of-purchase advertising
+追称	ついしょう		0	0	posthumous name
+白駒の隙を過ぐるが如し	はっくのげきをすぐるがごとし		0	0	time flies; like watching a white horse run by through a gap in the wall (Zhuangzi)
+忽せ	ゆるがせ;いるかせ		0	1	negligent; careless
+忽せにする	ゆるがせにする	s	0	1	to be negligent; to neglect; to slight
+	ポルトギーザー;ポルチュギーザー		0	0	Portugieser (wine grape variety); Blauer Portugieser
+国民革命軍	こくみんかくめいぐん		0	0	National Revolutionary Army (Republic of China, 1925-1947)
+	ポリコレ		0	0	political correctness
+白煮	しらに		0	0	white vegetables or fish simmered without soy sauce
+災害医療	さいがいいりょう		0	0	disaster medicine
+葡語;ポ語	ポご		0	0	Portuguese (language)
+白杖	はくじょう		0	0	white cane (for the blind or visually impaired)
+	ポブラノ;ポブラーノ		0	0	poblano (pepper)
+好気性	こうきせい		0	0	aerotropism|aerobic; aerotropic
+軽四輪	けいよんりん		0	0	four-wheeled light vehicle
+軽四	けいよん		0	0	four-wheeled light vehicle
+白犬	しろいぬ		0	0	white dog
+ニセ十字;にせ十字;偽十字	ニセじゅうじ=ニセ十字;にせじゅうじ=にせ十字,偽十字		0	0	False Cross (asterism)
+陽性的中率	ようせいてきちゅうりつ		0	0	positive predictive value
+	ぽっこり;ポッコリ		0	0	bloated (esp. stomach); bulging; sticking out|gaping wide; caving in
+都有	とゆう		0	0	being owned by the Tokyo metropolitan government
+偽ニュース	にせニュース		0	0	fake news
+ポーランド回廊	ポーランドかいろう		0	0	Polish Corridor
+	ポストトゥルース;ポスト・トゥルース		0	0	post-truth
+ポスト真実	ポストしんじつ		0	0	post-truth
+白血球増加症	はっけっきゅうぞうかしょう		0	0	leukocytosis; hyperleukocytosis
+あおり運転;煽り運転	あおりうんてん		0	0	road rage; tailgating
+ポッと出;ぽっと出	ポッとで=ポッと出;ぽっとで=ぽっと出		0	0	fresh off the farm; inexperienced
+白菜	パクチョイ		0	0	bok choy (Brassica rapa subsp. chinensis; esp. cultivars with white stalks); pak choi; Chinese cabbage
+国際送金	こくさいそうきん		0	0	international money transfer; overseas remittance
+偽装結婚	ぎそうけっこん		0	0	sham marriage; fake marriage
+ポックリ病;ぽっくり病	ポックリびょう=ポックリ病;ぽっくりびょう=ぽっくり病		0	0	sudden death syndrome; pokkuri death syndrome
+	ポップカルチャー;ポップ・カルチャー		0	0	pop culture
+白色申告	しろいろしんこく		0	0	white return; white-paper income-tax return; type of income tax return filing which does not require maintaining accounting books
+国防軍	こくぼうぐん		0	0	national defence forces; national security forces
+白乾児	パイカル		0	1	distilled alcohol made from kaoliang
+国民病	こくみんびょう		0	0	disease affecting an entire nation
+	ポーカーハンド;ポーカー・ハンド		0	0	poker hand
+偽松茸	にせまつたけ;ニセマツタケ		0	1	Tricholoma fulvocastaneum (species of gilled mushroom)
+都合が良い;都合がよい	つごうがよい	i	0	0	convenient
+製造指図書原本	せいぞうさしずしょげんぽん		0	0	master batch record; MBR
+国際女性デー	こくさいじょせいデー		0	0	International Women's Day
+国際婦人デー	こくさいふじんデー		0	0	International Women's Day
+製造日	せいぞうび		0	0	date of manufacture; day of manufacture
+	ポークハム;ポーク・ハム		0	0	ham
+	ポークカレー;ポーク・カレー		0	0	pork curry
+国際水域	こくさいすいいき		0	0	international waters; high seas
+国家非常事態	こっかひじょうじたい		0	0	state of national emergency
+白みがかった;白味がかった	しろみがかった		0	0	whitish
+好きくない	すきくない	i	0	0	disliking; not liking
+追加点	ついかてん		0	0	another point; another goal; another run
+追賜	ついし		0	0	being granted a court rank after death
+国際赤十字	こくさいせきじゅうじ		0	0	International Red Cross
+軽飲食店	けいいんしょくてん		0	0	cafe; eatery
+飽和潜水	ほうわせんすい		0	0	saturation diving
+陽圧	ようあつ		0	0	positive pressure
+ポンポン船;ぽんぽん船	ポンポンせん=ポンポン船;ぽんぽんせん=ぽんぽん船		0	0	pop-pop boat; toy boat with simple steam impeller
+ポンポン蒸気;ぽんぽん蒸気	ポンポンじょうき=ポンポン蒸気;ぽんぽんじょうき=ぽんぽん蒸気		0	0	pop-pop boat; toy boat with simple steam impeller|steam passenger launch
+国分タバコ;国府タバコ;国分煙草;国府煙草	こくぶタバコ		0	0	high-quality tobacco produced in Kokubu (Kagoshima prefecture)
+ニセ科学;偽科学	ニセかがく=ニセ科学;にせかがく=偽科学		0	0	pseudoscience
+楽にする	らくにする	s	0	0	to relax; to make oneself comfortable
+	ポチ		0	0	lackey; minion; sycophant; errand boy
+好感度	こうかんど		3	0	likability; favorability; popularity
+	ポケットティッシュ;ポケット・ティッシュ		0	0	pocket tissue; small package of tissues
+	ポップアップストア;ポップアップ・ストア		0	0	pop-up store
+ポリグルタミン酸	ポリグルタミンさん		0	0	polyglutamic acid
+好熱菌	こうねつきん		0	0	thermophilic bacteria; thermophile
+好熱性細菌	こうねつせいさいきん		0	0	thermophile; thermophilic bacteria
+国別コードトップレベルドメイン;国別コード・トップ・レベル・ドメイン	くにべつコードトップレベルドメイン		0	0	country code top-level domain; ccTLD
+都市油田	としゆでん		0	0	municipal waste from which valuable raw materials can be extracted; urban oil field
+好発部位	こうはつぶい		0	0	frequent site (for a disease, tumour, etc.)
+国際手配	こくさいてはい		0	0	Interpol notice (circulation)
+追っかけリーチ	おっかけリーチ		0	0	rīchi called after another player's rīchi
+好き好み	すきこのみ		0	0	liking; taste; preference
+都合をつける;都合を付ける	つごうをつける	1	0	0	to find a way; to find the time; to try to make oneself available
+宜候;好候;宜う候	ようそろ;ようそろう;よーそろー;ヨーソロー		0	1	keep (it) steady (after a turn)|understood; alright
+ポスト工業化	ポストこうぎょうか		0	0	post-industrialization
+国会会議録	こっかいかいぎろく		0	0	record of Diet proceedings
+国際補助語	こくさいほじょご		0	0	international auxiliary language
+ポジトロン断層法	ポジトロンだんそうほう		0	0	positron emission tomography; PET
+白質	はくしつ		0	0	white matter (e.g. in the brain); substantia alba
+軽量鉄骨	けいりょうてっこつ		0	0	light gauge steel
+軽量形鋼	けいりょうかたこう		0	0	light gauge steel
+軽量鉄骨構造	けいりょうてっこつこうぞう		0	0	light gauge steel construction
+国家戦略特区	こっかせんりゃくとっく		0	0	national strategic special zone
+災害級	さいがいきゅう		0	0	catastrophe-level; catastrophical
+都市名	としめい		0	0	city name; name of city
+国際スピード郵便	こくさいスピードゆうびん		0	0	Express Mail Service (for international mail); EMS
+追突注意	ついとつちゅうい		0	0	keep the distance; beware of the car in front of you
+国語辞書	こくごじしょ		0	0	Japanese-language dictionary|dictionary of a national language
+楽琵琶	がくびわ		0	0	large 4-stringed biwa used in gagaku
+都区	とく		0	0	(the 23) wards of Tokyo
+ポル語	ポルご		0	0	Portuguese language
+ポリフッ化ビニリデン	ポリフッかビニリデン		0	0	polyvinylidene fluoride; polyvinylidene difluoride; PVDF
+	ポップライター;ポップ・ライター		0	0	pop-up ad writer or illustrator
+煽り記事;あおり記事	あおりきじ		0	0	inflammatory (news) article; inflammatory fake news
+	ポイントマン		0	0	pointsman; switchman; rail transport worker who operated railway switches (points)
+	ポジティブシンキング;ポジティブ・シンキング		0	0	positive thinking; optimism
+追い込み漁	おいこみりょう		0	0	drive fishing; drive hunting
+災害情報ハブ	さいがいこうほうハブ		0	0	disaster information hub
+	ポルトープランス		0	0	Port-au-Prince (Haiti)
+	ポートオブスペイン;ポート・オブ・スペイン		0	0	Port of Spain (Trinidad and Tobago)
+	ポドゴリツァ		0	0	Podgorica (Montenegro)
+	ポルトノボ;ポルトノヴォ;ポルト・ノボ;ポルト・ノヴォ		0	0	Porto-Novo (Benin)
+	ポートルイス;ポート・ルイス		0	0	Port Louis (Mauritius)
+命を奪う	いのちをうばう	5	0	0	to take someone's life; to kill someone
+	ポテサラ		0	0	potato salad
+国際キログラム原器	こくさいキログラムげんき		0	0	International Prototype of the Kilogram; IPK
+都市開発	としかいはつ		0	0	urban development
+国際連合条約	こくさいれんごうじょうやく		0	0	United Nations convention
+国際組織犯罪	こくさいそしきはんざい		0	0	transnational organized crime; TOC
+好きぴ;好きピ	すきぴ=好きぴ;すきピ=好きピ;スキピ		0	0	(one's) crush; (one's) love interest; person one is romantically interested in
+追加保証金	ついかほしょうきん		0	0	remargin; remargining
+国王殺害	こくおうさつがい		0	0	regicide
+白ナンバー	しろナンバー		0	0	standard white registration plate with green characters (used for private cars)
+飽きが来る	あきがくる	k	0	0	to get tired of; to lose interest in; to grow bored
+国際手話	こくさいしゅわ		0	0	International Sign (pidgin sign language); IS
+国家公安	こっかこうあん		0	0	National Public Safety Commission
+好気的	こうきてき		0	0	aerobic
+国方	くにがた		0	0	one's hometown; one's birthplace; one's native region
+だんじり祭り;楽車祭り	だんじりまつり		0	0	danjiri festival; cart-pulling festival
+ポリグラフ検査	ポリグラフけんさ		0	0	polygraph test; lie detector test
+命を取り留める;命をとりとめる;命を取りとめる	いのちをとりとめる	1	0	0	to escape death; to be saved from death
+	ポストパンク		0	0	post-punk (genre)
+国破れて山河あり;国破れて山河在り	くにやぶれてさんがあり		0	0	destroy a country, but its mountains and rivers remain; the land outlasts the king
+	ポイ		0	0	poi (Maori style of performance art)|poi (tethered weights used in poi performances)
+	ポイ		0	0	poi
+好晴	こうせい		0	0	clear weather; good weather
+飽き足りない;飽足りない;慊りない	あきたりない	i	0	0	unsatisfactory; unsatisfying
+偽乳	ぎにゅう		0	0	artificial breasts; fake breasts
+偽パイ	にせパイ		0	0	artificial breasts; fake breasts
+白け	しらけ		0	0	disenchantment; apathy; spoiled fun; turn-off
+命に代えても;命にかえても	いのちにかえても		0	0	with one's life (protect, etc.); at the cost of one's life
+製酪	せいらく		0	0	dairy production (butter, cheese, etc.)
+都道府県議会	とどうふけんぎかい		0	0	prefectural assemblies
+製造工場	せいぞうこうじょう		0	0	manufacturing plant; production facility
+追い越し車線;追越車線	おいこししゃせん		0	0	passing lane; outside lane; fast lane
+白人ナショナリズム	はくじんナショナリズム		0	0	white nationalism
+国籍不明	こくせきふめい		0	0	of unknown nationality (of a vessel, plane, etc.); unidentified
+白骨死体	はっこつしたい		0	0	skeletal remains; dry bones of a corpse; human skeleton
+巽位	そんい		0	0	southeast
+陽キャラ	ようキャラ;ヨウキャラ		0	0	cheery person
+陽キャ	ようキャ;ヨウキャ		0	0	cheery person
+	ぽちゃ;ポチャ		0	0	plump; chubby
+偽装表示	ぎそうひょうじ		0	0	false labeling; false advertising
+国民兵	こくみんへい		0	0	militiaman
+白肉	しろにく;はくにく		0	0	tripe; cow rumen|white flesh (of fruit)
+楽	がく		0	0	music|old Japanese court music; gagaku
+国際保健規則	こくさいほけんきそく		0	0	international health regulations
+国連中心主義	こくれんちゅうしんしゅぎ		0	0	policy of alignment with the United Nations; UN-centrism
+製造機	せいぞうき		0	0	manufacturing equipment; production machine; maker
+幽明境を異にする;幽冥境を異にする;幽明界を異にする;幽冥界を異にする	ゆうめいさかいをことにする	s	0	0	to die; to quit this world; to return to the earth; to go the way of all flesh
+	ぽよぽよ;ポヨポヨ		0	0	soft; bouncy
+	びよーん;ビヨーン;ぽよーん;ポヨーン		0	0	sproing; boing
+国政選挙	こくせいせんきょ		0	0	national election
+国内避難民	こくないひなんみん		0	0	internally displaced person
+偽中国語	にせちゅうごくご		0	0	pseudo-Chinese; Japanese written without kana for intelligibility in Chinese
+都電	とでん		0	0	metropolitan tramway; tram operated by the metropolitan government (esp. Tokyo)
+ＰＯＰ体;ポップ体	ポップたい		0	0	Point of Purchase typeface
+好意を持つ	こういをもつ	5	0	0	to feel goodwill (towards); to wish someone well|to have a strong liking (for); to be emotionally involved
+幽霊語	ゆうれいご		0	0	ghost word
+国際恋愛	こくさいれんあい		0	0	international romantic relationship
+製函	せいかん		0	0	(cardboard) box manufacture
+国語仮名遣い;国語仮名遣	こくごかなづかい		0	0	kana orthography (esp. historical) of native Japanese words
+都市封鎖	としふうさ		0	0	(city-wide) lockdown
+軽症者	けいしょうしゃ		0	0	person (patient) with minor illness; person showing only minor symptoms (of a disease)
+国際的に懸念される公衆衛生上の緊急事態	こくさいてきにけねんされるこうしゅうえいせいじょうのきんきゅうじたい		0	0	Public Health Emergency of International Concern (formal WHO declaration); PHEIC
+ポリ乳酸	ポリにゅうさん		0	0	polylactic acid; polylactide
+都道	とどう		0	0	Tokyo municipal road
+飽きもせず	あきもせず		0	0	untiringly; persistently; without losing interest
+命を絶つ	いのちをたつ	5	0	0	to end one's life; to commit suicide|to end a life; to kill
+国名	くにな		0	0	country or region name used for people (in the Heian period court)
+朋友;ポン友	ポンユー		0	0	friend; companion
+国家資本主義	こっかしほんしゅぎ		0	0	state capitalism; national capitalism
+国家独占資本主義	こっかどくせんしほんしゅぎ		0	0	state monopoly capitalism
+ポスト印象派	ポストいんしょうは		0	0	post-impressionism
+	ぽい;ポイ;ぽいっ;ポイっ;ポイッ		0	0	carelessly (throwing, tossing, etc.); nonchalantly; casually
+	ポーラーカーブ;ポーラカーブ;ポーラー・カーブ;ポーラ・カーブ		0	0	polar curve
+楽して楽知らず	らくしてらくしらず		0	0	he who has never toiled, does not know what it is to enjoy repose
+忽せにできない;揺るがせにできない	ゆるがせにできない	i	0	1	cannot be treated lightly; requiring careful attention; cannot be ignored
+白ボール	しろボール		0	0	white-lined chipboard
+能登	のと		0	0	Noto (former province located in the north of present-day Ishikawa Prefecture)|Noto (peninsula)
+函館	はこだて		0	0	Hakodate (city in Hokkaido)
+都する	みやこする	s	0	0	to choose as one's capital; to have as one's capital
+偽ブランド品	にせブランドひん		0	0	counterfeit (branded) product; fake brand-name goods
+追客	ついきゃく		0	0	pursuing a potential customer (esp. in real estate)
+白系ロシア人	はっけいロシアじん		0	0	White Russian emigre; White Russian exile
+白系露人	はっけいろじん		0	0	White Russian emigre; White Russian exile
+都税	とぜい		0	0	metropolitan tax (of Tokyo)
+都市整備	としせいび		0	0	urban development
+国公私立	こっこうしりつ		0	0	national, public, and private
+偽アカウント	にせアカウント		0	0	fake account (e.g. on social media)
+偽アカ	にせアカ		0	0	fake account (e.g. on social media)
+	ポテンシャリティ;ポテンシャリティー		0	0	potentiality
+	ポリッシュ		0	0	polish
+命の水;生命の水	いのちのみず		0	0	water of life; life-giving water|distilled liquor (brandy, whisky, etc.); spirits
+ポイント故障	ポイントこしょう		0	0	points failure (railroad)
+白糖	はくとう		0	0	white sugar
+牽牛	けんぎゅう		0	0	Altair (star in the constellation Aquila); Alpha Aquilae
+国産材	こくさんざい		0	0	domestic timber; domestically-produced lumber
+災害図上訓練	さいがいずじょうくんれん		0	0	disaster simulation exercise; disaster imagination game; DIG
+	ポップアップブロック;ポップアップ・ブロック		0	0	pop-up blocker
+白藍	しらあい;しろあい		0	0	pale cyan; pale azure
+ポップアップ広告	ポップアップこうこく		0	0	pop-up ad
+国土調査法	こくどちょうさほう		0	0	National Land Survey Act (1951)
+ひょうげ者;剽げ者	ひょうげもの		0	1	jocular person
+ポーランド共和国	ポーランドきょうわこく		0	0	Polish Republic (Poland)
+ポルトガル共和国	ポルトガルきょうわこく		0	0	Portuguese Republic
+国家反逆罪	こっかはんぎゃくざい		0	0	(crime of) treason
+製作委員会方式	せいさくいいんかいほうしき		0	0	production committee system (joint financing for a work, e.g. anime, film, game)
+国家安全保障会議	こっかあんぜんほしょうかいぎ		0	0	National Security Council
+国際小包	こくさいこづつみ		0	0	international parcel post (Japan Post international mail service for packages weighing less than 30 kg)
+国際ｅパケット	こくさいイーパケット		0	0	international ePacket (Japan Post international airmail service for packages weighing less than 2kg)
+楽観バイアス	らっかんバイアス		0	0	optimism bias
+白バイ隊員	しろバイたいいん		0	0	motorcycle police
+国際比較	こくさいひかく		0	0	international comparison; country-by-country comparison
+軽トラサウナ	けいトラサウナ		0	0	sauna mounted on a small truck
+国債依存度	こくさいいぞんど		0	0	bond dependency ratio
+ポストモダン建築	ポストモダンけんちく		0	0	postmodern architecture
+	ポリエチレングリコール;ポリエチレン・グリコール		0	0	polyethylene glycol
+	ポートモレスビー;ポート・モレスビー		0	0	Port Moresby (Papua New Guinea)
+国替え;国替	くにがえ		0	0	forced relocation of a daimyo to a different domain (Edo period)|change of constituency (politician); change of district
+軽動詞	けいどうし		0	0	light verb
+都府県	とふけん		0	0	prefectures (of Japan, excl. Hokkaido)
+国外逃亡	こくがいとうぼう		0	0	fleeing the country
+	ポリアクリロニトリル		0	0	polyacrylonitrile
+都道県	とどうけん		0	0	prefectures (of Japan, excl. Osaka and Kyoto)
+都県	とけん		0	0	prefectures (of Japan, excl. Kyoto, Osaka and Hokkaido); Tokyo and other prefectures
+国策会社	こくさくかいしゃ		0	0	government-controlled corporation
+軽印刷	けいいんさつ		0	0	simple printing (e.g. Risograph, mimeograph printing); quick printing; mimeography
+白飛び	しろとび		0	0	whiteout; overexposure
+陽	ひ		0	0	sun; sunshine; sunlight
+追い込み馬;追込み馬	おいこみば		0	0	stretch runner

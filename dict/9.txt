@@ -1,0 +1,3542 @@
+斉魚	えつ;エツ		0	1	Japanese grenadier anchovy (Coilia nasus)
+悉く;尽く	ことごとく		5	1	altogether; entirely
+	らしい	i	5	0	seeming ...; appearing ...|-ish; like a ...; typical of ...; appropriate for ...
+	らっしゃる	5	0	0	to be (doing)
+切支丹;吉利支丹;切死丹;鬼理死丹;鬼利死丹	キリシタン		3	1	early Japanese Christianity (from the later Muromachi period); early Japanese Christian
+狢;貉	むじな;ムジナ		0	1	badger|raccoon dog (Nyctereutes procyonoides)
+	ラーゲ		3	0	sex position
+	ラード		3	0	lard
+	ラーニング		3	0	learning
+	ラーバン		0	0	rurban (area); rural and urban
+拉麺;老麺	ラーメン;らーめん;らあめん		5	1	ramen; Chinese-style noodles
+ラー油;辣油	ラーユ		0	0	(Chinese) chili oil; chile oil; chilli oil
+	ライ		3	0	lie|rye|rai (Algerian music style)
+	ライアビリティー		3	0	liability
+	ライオン		3	0	lion (Panthera leo)
+	ライガー		0	0	liger (offspring of a male lion and a female tiger)
+	ライク		0	0	like
+	ライジングジェネレーション;ライジング・ジェネレーション		3	0	rising generation
+	ライス		3	0	rice (esp. when served on a plate)
+	ライスケイク;ライス・ケイク		0	0	rice cake
+	ライスペーパー;ライス・ペーパー		0	0	rice paper
+	ライセンス		3	0	license; licence
+	ライター;ライタ		5	0	lighter
+	ライダー		3	0	rider
+	ライティング		0	0	lighting|writing
+	ライティングデスク;ライティング・デスク		0	0	writing desk
+	ライティングビューロー;ライティング・ビューロー		0	0	writing bureau
+	ライディング		0	0	riding
+	ライディングブリーチズ;ライディング・ブリーチズ		0	0	riding breeches
+	ライト		3	0	light|right|right field; right fielder
+	ライトインダストリー;ライト・インダストリー		0	0	light industry
+	ライトウイング;ライト・ウイング		0	0	right wing
+	ライトウエート		0	0	lightweight
+	ライトオペラ;ライト・オペラ		0	0	light opera
+	ライトディレクター;ライト・ディレクター		0	0	light director
+	ライトハウス		0	0	lighthouse
+	ライトハンド		0	0	right-hand
+	ライトバン;ライト・バン		3	0	light van
+	ライトブルー;ライト・ブルー		0	0	light blue
+	ライトヘビーウエート;ライト・ヘビー・ウエート		0	0	light heavyweight
+	ライトペン;ライト・ペン		0	0	light pen
+	ライトモチーフ		0	0	leitmotif; leitmotiv; leading motive
+	ライド		3	0	ride
+	ライナー		3	0	liner; line drive|liner; ocean liner|liner (of a coat, etc.); lining
+	ライナーノーツ;ライナー・ノーツ		0	0	liner notes
+	ライニング		0	0	lining
+	ライノタイプ		0	0	linotype
+	ライバル		3	0	rival; competition
+	ライフ		3	0	life
+	ライフサービス		0	0	life-service
+	ライフサイエンス;ライフ・サイエンス		0	0	life science
+	ライフサイクル;ライフ・サイクル		0	0	life cycle
+	ライフサイクルエネルギー;ライフサイクル・エネルギー		0	0	life-cycle energy
+	ライフサイズ		0	0	life-size
+	ライフジャケット;ライフ・ジャケット		0	0	life jacket; life vest
+	ライフスタイル		0	0	lifestyle
+	ライフタイム		0	0	lifetime
+	ライフベスト;ライフ・ベスト		0	0	life vest; life jacket
+	ライフボート		0	0	lifeboat
+	ライフル		3	0	rifle
+	ライフワーク		3	0	lifework; life's work
+	ライブ;ライヴ		3	0	live (esp. concert, show, etc.); live performance|alive
+	ライブショー;ライヴショー;ライブ・ショー;ライヴ・ショー		0	0	live show
+	ライブハウス;ライブ・ハウス		3	0	shop, bar, etc. where live jazz, pop, rock, etc. is performed; live music club
+	ライブラリー;ライブラリ		3	0	library|book series|library (software, modules, images, etc.)
+	ライブラリアン		0	0	librarian
+	ライブレコーディング;ライブ・レコーディング		0	0	live recording
+	ライム		0	0	rhyme|lime (tree, fruit) (Citrus aurantifolia)|lime (mineral)
+	ライムライト		0	0	limelight
+	ライラック		0	0	lilac (Syringa vulgaris)
+	ライン		3	0	line
+	ラインアップ;ラインナップ;ライナップ		3	0	line-up (baseball, product, etc.); lineup
+	ラインオフ;ライン・オフ		0	0	line off
+	ラインストーン		0	0	rhinestone
+	ラインドライブ;ライン・ドライブ		0	0	line drive
+	ラインネットワーク;ライン・ネットワーク		0	0	line network
+	ラインフィード		0	0	line-feed (character)
+ライン川	ラインがわ		0	0	Rhine (river)
+	ライヴァル		0	0	rival
+	ライヴハウス;ライヴ・ハウス		0	0	live house
+	ラウドスピーカー		3	0	loudspeaker
+	ラウドネス		0	0	loudness
+	ラウンジ		3	0	lounge
+	ラウンジウエア		0	0	loungewear
+	ラウンド		3	0	round (esp. in sports, negotiations, etc.); rounds (e.g. nurse, security guard, etc.)
+	ラウンドテーブル;ラウンド・テーブル		0	0	round table
+	ラウンドナンバー;ラウンド・ナンバー		0	0	round number
+	ラウンドロビン;ラウンド・ロビン		0	0	round robin
+羅宇	ラオス		3	1	Laos
+	ラガー		3	0	rugger; rugby; rugby player
+	ラガービール;ラガー・ビール		0	0	lager beer
+	ラクーン		0	0	raccoon
+	ラクトース		0	0	lactose
+	ラクロス		0	0	lacrosse
+	ラグ		3	0	rug|lag (esp. in online gaming)
+	ラグタイム		0	0	ragtime
+	ラグビー		5	0	rugby
+	ラグラン		0	0	raglan
+	ラケット		5	0	racket; paddle (in table-tennis)
+	ラケットボール		0	0	racquetball
+	ラザニア;ラザーニャ;ラザニエ;ラザーニェ;ラサニヤ		0	0	lasagna; lasagne
+	ラショナリスト		0	0	rationalist
+	ラショナリズム		0	0	rationalism
+	ラショナリゼーション		0	0	rationalization; rationalisation
+	ラショナル		0	0	rational
+	ラジアル		3	0	radial
+	ラジアルタイヤ;ラジアル・タイヤ		0	0	radial tire (tyre)
+	ラジアン;ラディアン		0	0	radian
+	ラジウス		0	0	radius
+	ラジウム		3	0	radium (Ra)
+	ラジエーター;ラジエター;ラジエータ;ラジエタ;ラジェーター		3	0	radiator
+	ラジオ;ラヂオ		5	0	radio
+	ラジオアイソトープ		0	0	radioisotope
+	ラジオカー;ラジオ・カー		0	0	radio car
+	ラジオカーボンテスト;ラジオカーボン・テスト		0	0	radiocarbon test
+	ラジオカセット;ラジオ・カセット		0	0	radio-cassette; tape recorder
+	ラジオコントロール;ラジオ・コントロール		0	0	radio control
+	ラジオコンパス;ラジオ・コンパス		0	0	radio compass
+	ラジオゾンデ		0	0	radiosonde
+	ラジオメーター		0	0	radiometer
+	ラジカセ		3	0	radio-cassette player
+	ラジカリスト		0	0	radicalist
+	ラジカル;ラディカル		3	0	radical
+	ラジコン		0	0	radio control
+	ラス		3	0	lath|lass
+	ラスク		0	0	rusk
+	ラスター;ラスタ		0	0	roster|raster|Rastafarian; Rasta
+	ラスターファイル;ラスター・ファイル		0	0	raster file
+	ラスト		3	0	last; final|end; conclusion|rust
+	ラストスパート;ラスト・スパート		3	0	last spurt; final spurt; home stretch
+	ラストヘビー;ラスト・ヘビー		0	0	final effort before the end
+	ラストラップ;ラスト・ラップ		0	0	last lap
+	ラズベリー		0	0	raspberry
+	ラダー		3	0	rudder|ladder (PLC programming paradigm) (programing)
+	ラチチュード		0	0	latitude
+	ラッカー		0	0	lacquer
+	ラッキー;ラッキィ		3	0	lucky|nice!; score!; bingo!
+	ラッキーゾーン;ラッキー・ゾーン		3	0	area between the regular outfield wall and a lower home-run fence set up at a shorter distance from home plate
+	ラック		3	0	rack|ruck (rugby)|lac|luck
+	ラッシュ		5	0	rush|rush hour|rush print (in films, anime, etc.)|lighter aboard ship; LASH
+	ラッシュアワー;ラッシュ・アワー		5	0	rush hour
+	ラッシュプリント;ラッシュ・プリント		0	0	rush print
+	ラッセル		3	0	(Russell) snowplow; track-clearing vehicle|carving a trail through deep snow (by foot when mountaineering)
+	ラッチ		3	0	latch
+	ラッピング		3	0	wrapping|lapping (i.e. grinding, polishing)
+	ラッフル		0	0	ruffle
+	ラップ		3	0	cling film; plastic wrap; cling wrap|wrapping (something up)
+	ラップタイム;ラップ・タイム		0	0	lap time
+	ラップトップ		0	0	laptop
+	ラテックス		3	0	latex
+拉丁;羅甸;羅典	らてん;ラテン		3	1	Latin (language)|Latin-American; Latin; Latino|Latin; Roman; relating to the literature, culture, etc. of ancient Rome
+	ラテンアメリカ;ラテン・アメリカ		3	0	Latin America
+	ラテンリズム;ラテン・リズム		0	0	Latin-American rhythm
+ラテン語;拉丁語;羅甸語;羅典語	ラテンご=ラテン語;らてんご=拉丁語,羅甸語,羅典語		3	0	Latin (language)
+	ラディカルリアリズム;ラディカル・リアリズム		0	0	radical realism
+	ラディッシュ		0	0	radish
+	ラトビア;ラトヴィア		3	0	Latvia
+	ラドン		3	0	radon (Rn)
+	ラバー		3	0	lover|rubber
+	ラバーシルク;ラバー・シルク		0	0	rubber silk
+	ラバーセメント;ラバー・セメント		0	0	rubber cement
+	ラバーソール;ラバー・ソール		0	0	rubber sole
+	ラバータイル;ラバー・タイル		0	0	rubber tile
+	ラバーラケット;ラバー・ラケット		0	0	rubber racket
+	ラバトリー		3	0	lavatory
+	ラビオリ		3	0	ravioli
+	ラビリンス		0	0	labyrinth
+	ラピッドファイア;ラピッド・ファイア		0	0	rapid fire
+	ラフ		3	0	rough|casual (clothing)|rough (of a golf course)|rough sketch; rough draft
+	ラフスケッチ;ラフ・スケッチ		0	0	rough sketch
+	ラフト		3	0	raft
+	ラフプレー;ラフプレイ;ラフ・プレー;ラフ・プレイ		3	0	rough play
+	ラフマニノフ		3	0	Rachmaninoff
+	ラブ;ラヴ		3	0	love
+	ラブアフェア;ラブ・アフェア		0	0	love affair
+	ラブイン		0	0	love-in
+	ラブゲーム;ラブ・ゲーム		0	0	love game (tennis, badminton); game won without the opponent scoring
+	ラブコメ;ラヴコメ		3	0	romantic comedy; rom-com
+	ラブジュース;ラブ・ジュース		0	0	vaginal secretions
+	ラブストーリー;ラブ・ストーリー		0	0	love story
+	ラブソング;ラブ・ソング		3	0	love song
+	ラブチャイルド;ラブ・チャイルド		0	0	love child
+	ラブハント;ラブ・ハント		0	0	love hunt
+	ラブプレー;ラブ・プレー		0	0	love play
+	ラブホテル;ラブ・ホテル		0	0	love hotel; short-stay hotel used primarily for sexual activities
+	ラブレター;ラブ・レター		3	0	love letter
+	ラブロマンス;ラブ・ロマンス		0	0	love story; romance; love affair
+	ラプコン		0	0	RAPCON (Radar Approach Control)
+	ラプソディー		0	0	rhapsody
+	ラベリング		0	0	labeling
+	ラベル;レーベル		3	0	label (i.e. sticker)|label (i.e. record label)
+ラベル付け	ラベルづけ		0	0	labeling
+	ラペル		0	0	lapel
+	ラボ		3	0	lab|language lab
+	ラボラトリー;ラボラトリ		0	0	laboratory
+	ラボラトリーオートメーション;ラボラトリー・オートメーション		0	0	laboratory automation; LA
+	ラボラトリーズ		0	0	laboratories
+	ラマ;リャマ		3	0	llama (Lama glama)
+	ラミネート		3	0	laminate
+	ラム		3	0	lamb|lamb (meat)
+	ラムウール;ラム・ウール		0	0	lamb's wool
+	ラムスキン		0	0	lambskin
+Λ;λ	ラムダ		0	0	lambda
+	ラムダロケット		0	0	Lambda rocket
+	ラメ		3	0	lamé (cloth made from gold or silver thread)
+	ラメネートスキー		0	0	laminated ski
+	ララバイ		3	0	lullaby; cradle song
+	ラリー		3	0	rally
+	ラリアット;ラリアート		0	0	lariat; slip noose; lasso|lariat (wrestling); clothesline
+	ラワン		3	0	lauan
+	ラン		3	0	run
+	ランキング		3	0	ranking|toplist (e.g. of WWW sites)
+	ランク		3	0	rank; standing
+	ラング		3	0	language|lung
+	ランゲージ		0	0	language
+	ランゲージプロセッサー;ランゲージ・プロセッサー		0	0	language processor
+	ランゲージラボラトリー;ランゲージ・ラボラトリー		0	0	language laboratory; LL
+ランゲルハンス島	ランゲルハンスとう		0	0	islets of Langerhans; pancreatic islets
+	ランジェリー		3	0	lingerie
+	ランスル;ランスルー		0	0	run-through
+	ランタイム		0	0	runtime
+	ランタン		0	0	lanthanum (La)|lantern
+	ランダム		3	0	random|random sampling
+	ランダムサンプリング;ランダム・サンプリング		0	0	random sampling
+	ランチ		5	0	lunch|(Western-style) single-plate lunch set; plate lunch; lunch set|launch (boat); motorboat|ranch
+	ランチエ		0	0	pensioner
+	ランチセット;ランチ・セット		0	0	lunch set
+	ランチタイム		0	0	lunchtime
+	ランチョン		0	0	luncheon
+	ランヂングバーン		0	0	landing bahn
+	ランディング		3	0	landing
+	ランデブー;ランデヴー		0	0	meeting; rendezvous|romantic encounter; date
+	ランド		3	0	land
+	ランドサット		3	0	LANDSAT
+	ランドスケープ		0	0	landscape
+	ランドセル		3	0	firm-sided backpack made of leather, etc. (used by Japanese elementary schoolchildren, often red for girls and black for boys)
+	ランドマーク		3	0	landmark
+	ランドリー;ローンドゥリー		3	0	laundry
+	ランナー		3	0	runner
+	ランナーズハイ;ランナーズ・ハイ		0	0	runner's high
+	ランニング		5	0	running|tank top
+	ランニングコスト;ランニング・コスト		0	0	running cost
+	ランニングストック;ランニング・ストック		0	0	running stock
+	ランニングホーマー		0	0	running homer
+	ランニングホームラン		0	0	inside-the-park home run; inside-the-parker
+	ランブルシート;ランブル・シート		0	0	rumble seat
+ランブル鞭毛虫	ランブルべんもうちゅう		0	0	Giardia lamblia; protozoan parasite of the small intestine that causes giardiasis
+ランブル鞭毛虫症	ランブルべんもうちゅうしょう		0	0	giardiasis
+	ランプ		3	0	lamp; light
+	ランプウェー		0	0	rampway
+	ランプステーキ;ランプ・ステーキ		0	0	rump steak
+	ランレングス;ラン・レングス		0	0	run length
+ら行;ラ行;良行	らぎょう=ら行,良行;ラぎょう=ラ行		0	0	the "ra" column of the Japanese syllabary table (ra, ri, ru, re, ro)
+	リボソーム;リボゾーム;ライボゾーム		0	0	ribosome
+羅府	ロサンゼルス;ロサンジェルス;ロスアンゼルス;ロスアンジェルス;らふ		3	1	Los Angeles
+阿片窟;鴉片窟	あへんくつ		0	0	opium den
+安い;廉い	やすい	i	6	0	cheap; inexpensive|calm; peaceful; quiet
+安っぽい	やすっぽい	i	5	0	cheap-looking; tawdry; insignificant
+安らか	やすらか		4	0	peaceful; tranquil; calm; restful
+安らぎ	やすらぎ		4	0	peace (of mind); tranquility; tranquillity; serenity
+安んじる	やすんじる	1	0	0	to be contented; to be at ease
+安易	あんい		7	0	easy; simple|easygoing; lighthearted; simplistic; irresponsible
+安穏	あんのん;あんおん		1	0	peace; quiet; tranquility; tranquillity
+安価	あんか		4	0	low-priced; cheap; inexpensive|shallow (e.g. sympathy); superficial; cheap (e.g. government)
+安臥	あんが		0	0	quiet rest
+安楽	あんらく		1	0	comfort; ease
+安楽死	あんらくし		4	0	euthanasia
+安閑	あんかん		0	0	relaxed; easygoing; leisurely; peaceful|nonchalant (during an emergency); unconcerned; unperturbed; carefree
+安危	あんき		0	0	fate; safety; welfare
+安気	あんき		0	0	ease; comfort; feeling at home
+安居	あんきょ		0	0	easy life
+安産	あんざん		1	0	easy delivery; easy childbirth; safe birth
+安手	やすで		0	0	cheap kind
+安酒	やすざけ		0	0	cheap sake
+安酒場	やすさかば		0	0	cheap saloon
+安住	あんじゅう		4	0	living in peace; living a quiet life|being content with one's present position; being satisfied with one's lot
+安宿	やすやど		0	0	cheap hotel
+安上がり;安上り	やすあがり		4	0	cheap; economical
+安心;安神	あんしん		7	0	relief; peace of mind
+安心立命	あんしんりつめい;あんじんりゅうめい;あんじんりゅうみょう;あんじんりつめい		0	0	spiritual peace and enlightenment; keeping an unperturbed mind through faith
+安静	あんせい		6	0	rest; quiet; repose
+安静時	あんせいじ		0	0	resting; at rest; during rest
+安全	あんぜん;あんせん		7	0	safety; security
+安全域	あんぜんいき		0	0	safety margin
+安全運転	あんぜんうんてん		0	0	safe driving
+安全器	あんぜんき		0	0	safety device
+安全期	あんぜんき		0	0	safe period
+安全教育	あんぜんきょういく		0	0	safety education
+安全性	あんぜんせい		0	0	safety; security
+安全対策	あんぜんたいさく		0	0	safety measure
+安全第一	あんぜんだいいち		0	0	safety first (principle)
+安全地帯	あんぜんちたい		1	0	safety zone|traffic island
+安全保障	あんぜんほしょう		5	0	security guarantee (e.g. military security, network security, etc.)
+安全保障条約	あんぜんほしょうじょうやく		0	0	US-Japan Security Treaty
+安息	あんそく		1	0	rest; repose
+安打	あんだ		5	0	safe hit
+安泰	あんたい		4	0	peace; security; tranquility; tranquillity
+安値	やすね		5	0	low price
+安置	あんち		1	0	enshrinement; installation (of an image)
+安着	あんちゃく		0	0	safe arrival
+安直	あんちょく		1	0	inexpensive; cheap|easy; simple
+安定	あんてい		7	0	stability; steadiness; equilibrium
+安定化	あんていか		0	0	stabilization; stabilisation
+安定器	あんていき		0	0	stabilizer; stabiliser; electrical ballast (e.g. fluorescent light)
+安定性	あんていせい		0	0	stability; security; equilibrium
+安定同位体	あんていどういたい		0	0	stable isotope
+安堵	あんど		1	0	relief; reassurance|recognition of right to land ownership (by the shogunate, a feudal lord, etc.)
+安土桃山時代	あづちももやまじだい		0	0	Azuchi-Momoyama period (approx. 1558-1600 CE)
+安寧	あんねい		0	0	(public) peace; stability; tranquillity
+安寧秩序	あんねいちつじょ		0	0	peace and order; law and order
+安倍川餅;安倍川もち;あべかわ餅	あべかわもち		0	0	abekawa mochi; rice cake with kinako
+安売り	やすうり		7	0	bargain sale; selling cheaply|giving out freely
+安否	あんぴ;あんぷ;あんぶ;あんび		6	0	safety; welfare; well-being
+安普請	やすぶしん		0	0	cheap structure (e.g. of houses)
+安物	やすもの		4	0	cheap article; poor quality article
+安保	あんぽ		5	0	security (e.g. national security)|US-Japan Security Treaty|campaign against the Japan-U.S. Security Treaty (1959-60, 1970)
+安眠	あんみん		4	0	sound sleep; good sleep; quiet sleep
+按手	あんしゅ;あんじゅ		0	0	ordination; laying on of hands
+あん摩;按摩	あんま		3	0	massage (esp. anma, a traditional form of Japanese massage)|masseur; masseuse; massager
+案じる;按じる	あんじる	1	1	0	to be anxious or concerned about; to ponder (anxiously); to fear|to investigate; to consider; to plan|to pat; to rub; to take a sword in one's hand
+尉	じょう		0	0	(noh) old man|white ash (of charcoal)
+尉官	いかん		0	0	officer below the rank of major; company officer
+烏;鴉	からす;カラス		6	1	crow (Corvus spp.); raven
+鴉の濡れ羽色;からすの濡れ羽色;烏の濡れ羽色	からすのぬればいろ		0	0	glossy black (hair); color of a crow with wet feathers
+下り腹;下腹;瀉腹	くだりばら		0	0	diarrhoea; diarrhea; loose bowels
+佳言;嘉言	かげん		0	0	good words; wise saying
+佳肴;嘉肴	かこう		0	0	delicacy; rare treat; good-eating fish
+佳日;嘉日	かじつ		0	0	auspicious day; good day; lucky day; beautiful day
+佳木;嘉木	かぼく		0	0	beautiful trees
+嘉賞;佳賞	かしょう		0	0	approval; praise
+嘉例	かれい		0	0	happy precedent
+楽	らく		6	0	comfort; ease; relief; (at) peace|easy; simple; without trouble; without hardships|(economically) comfortable|raku pottery|sukha (happiness)
+楽しい;愉しい;娯しい	たのしい	i	6	0	enjoyable; fun; pleasant; happy
+楽しみ;愉しみ	たのしみ		7	0	enjoyment; pleasure; diversion; amusement|anticipation; looking forward to
+楽しむ;愉しむ;楽む	たのしむ	5	6	0	to enjoy (oneself)
+楽園	らくえん		4	0	paradise; Eden; Elysium
+楽観	らっかん		5	0	optimism; taking an optimistic view
+楽観的	らっかんてき		7	0	optimistic; hopeful
+楽観論	らっかんろん		0	0	optimism
+楽勝	らくしょう		1	0	easy victory; walkover|easy peasy; child's play; cakewalk; walk in the park
+楽天	らくてん		1	0	optimism
+楽天家	らくてんか		1	0	optimist; easy-going person
+楽天主義	らくてんしゅぎ		0	0	optimism
+楽天主義者	らくてんしゅぎしゃ		0	0	optimist
+楽天的	らくてんてき		6	0	optimistic
+嬉々;嬉嬉;喜々;喜喜	きき		0	0	merry; joyful; gleeful
+嬉しい	うれしい	i	5	0	happy; glad; pleased; delighted|joyful; delightful; gratifying; pleasant
+嬉しがる	うれしがる	5	0	0	to seem glad; to look happy; to be glad
+嬉し涙	うれしなみだ		0	0	happy tears; tears of joy
+嬉笑	きしょう		0	0	happy laughter
+吉凶	きっきょう		0	0	good or bad luck; fortune
+吉祥	きっしょう;きちじょう		0	0	lucky omen; happy; auspicious
+吉兆;吉徴	きっちょう		1	0	lucky omen; good omen
+吉報	きっぽう		1	0	good news
+吉備団子;黍団子	きびだんご		0	0	sweet dumpling made with mochi flour and (sometimes) millet flour (famous product of Okayama)|millet dumplings
+休まる;安まる	やすまる	5	4	0	to be rested; to feel at ease; to repose; to be relieved
+曲げる;枉げる	まげる	1	6	0	to bend; to crook; to bow; to curve|to lean; to tilt; to incline; to slant|to bend (the truth); to distort; to twist; to pervert|to yield (a point); to depart (from a principle); to ignore (what one really thinks)|to pawn
+玉;球;珠;弾	たま		7	0	ball; sphere; globe; orb|bead (of sweat, dew, etc.); drop; droplet|ball (in sports)|pile (of noodles, etc.)|bullet
+玉の輿;玉のこし	たまのこし		0	0	palanquin set with jewels|money and social status gained by marrying a rich and powerful man
+玉の輿に乗る	たまのこしにのる	5	0	0	to marry into a family of rank; to marry money
+玉砂利	たまじゃり		0	0	gravel
+玉砕;玉摧	ぎょくさい		1	0	honourable defeat; honorable defeat; honourable death; honorable death|trying but being utterly beaten; being completely rejected when professing one's love
+玉璽	ぎょくじ		0	0	sovereign's seal
+玉垂れ	たまだれ		0	0	bamboo curtain; palace
+玉石	ぎょくせき		0	0	gems and stones; wheat and chaff; wheat and tares; good and bad
+玉石	たまいし		0	0	pebble; round stone; boulder
+玉石混淆;玉石混交	ぎょくせきこんこう		0	0	mixture of wheat and chaff; mixture of the good and bad; jumble of wheat and tares
+玉虫;吉丁虫	たまむし;タマムシ		0	1	jewel beetle (esp. Chrysochroa fulgidissima); buprestid
+玉虫色	たまむしいろ		4	0	iridescent colour|equivocal (reply, statement, etc.); ambiguous; vague
+玉突き;球撞き;玉つき;玉突	たまつき		1	0	billiards; pool|serial collisions (of cars)
+玉ねぎ;玉葱;葱頭	たまねぎ;タマネギ		5	1	onion (Allium cepa)
+玉門	ぎょくもん		0	0	beautifully decorated gate|female genitalia
+玉露	ぎょくろ		1	0	high-quality green tea|jewel-like dewdrop
+玉蜀黍	とうもろこし;トウモロコシ;トーモロコシ		5	1	corn (Zea mays); maize
+喉が渇く;のどが渇く;喉が乾く;のどが乾く;喉がかわく	のどがかわく	5	0	0	to be thirsty
+喉笛;のど笛	のどぶえ		0	0	windpipe
+喉頭;こう頭	こうとう		0	0	larynx
+漉す;濾す	こす	5	0	0	to filter; to strain
+載貨喫水線;載貨吃水線	さいかきっすいせん		0	0	Plimsoll line; Plimsoll mark; load line
+載貨屯数	さいかとんすう		0	0	deadweight tonnage
+載積	さいせき		0	0	carrying; loading
+載炭	さいたん		0	0	coaling
+有り付く;あり付く;有りつく;在り付く;在りつく	ありつく	5	0	1	to get; to obtain; to come by; to find
+有る;在る	ある	5	7	1	to be; to exist; to live|to have|to be located|to be equipped with|to happen; to come about
+三つ;３つ	みっつ;みつ		7	0	three|three years of age
+三つ角	みつかど		0	0	three corners
+三つ子	みつご		0	0	three-year-old|triplets
+三つ身	みつみ		0	0	toddler clothes (by children after age 3, before age 5); baby clothes
+三つ折り;三つ折	みつおり		1	0	threefold; folded in three
+三つ組	みつぐみ		0	0	set of three
+三つ揃い	みつぞろい		0	0	three-piece suit
+三つ巴	みつどもえ		0	0	3 fat-comma shapes arranged to form a circle|3-way struggle (wrestling, etc.)
+三つ半	みつばん		0	0	three-stroke alarm
+三つ又;三つ叉;三つまた;三つ股;三叉	みつまた;さんさ=三叉		0	0	three-pronged fork; trident|trifurcate; three-pronged; three-way (e.g. outlet)
+三つ紋	みつもん		0	0	triple family crest
+三位一体	さんみいったい		1	0	the Trinity|three parts; three components; three factors; three aspects
+三尉;３尉	さんい		0	0	second lieutenant (JGSDF)
+三育	さんいく		0	0	education of the head and hand and heart
+三羽烏;三羽ガラス;三羽がらす	さんばがらす=三羽烏,三羽がらす;さんばガラス=三羽ガラス		0	0	trio; triumvirate; three famous retainers
+三夏	さんか		0	0	three summer months
+三が日;三箇日	さんがにち		1	0	first three days of the New Year (January 1-3)
+三回;３回	さんかい		3	0	three times
+三界	さんがい		0	0	the three realms of existence|the whole universe (of a billion worlds) that Buddha enlightened|past, present and future existences|far-off ...; distant ...
+三階	さんがい;さんかい		0	0	third floor
+三角	さんかく		6	0	triangle; triangular shape
+三角関係	さんかくかんけい		1	0	love triangle; eternal triangle
+三角関数;三角函数	さんかくかんすう		0	0	trigonometric function
+三角巾;三角布	さんかくきん		0	0	triangular bandage; sling|triangular kerchief; bandana; bandanna
+三角琴	さんかくごと		0	0	trigon (ancient triangular harp); sambuca
+三角筋	さんかくきん		0	0	deltoid (muscle)
+三角系異常	さんかくけいいじょう		0	0	triangle anomaly
+三角錐	さんかくすい		0	0	triangular pyramid
+三角測量	さんかくそくりょう		0	0	triangulation
+三角定規	さんかくじょうぎ		0	0	triangles (used in mechanical drawing); set square
+三角闘争	さんかくとうそう		0	0	three-cornered fight
+三角波	さんかくなみ;さんかくは		0	0	choppy sea; chopping waves|triangle wave
+三角帆	さんかくほ		0	0	jib sail
+三角法	さんかくほう		0	0	trigonometry
+三角帽	さんかくぼう		0	0	three-cornered hat; tricorne
+三寒四温	さんかんしおん		0	0	alternation of three cold and four warm days
+三竿	さんかん		0	0	broad daylight
+三韓	さんかん		0	0	the three Han nations (of ancient Korea)
+三脚	さんきゃく		1	0	tripod; three legs
+三脚架	さんきゃくか		0	0	tripodal frame
+三球三振	さんきゅうさんしん		0	0	fanned on three pitches
+三級	さんきゅう		0	0	third grade; third class; tertiary
+三教	さんきょう;さんぎょう		0	0	Shinto, Buddhism and Confucianism; the three religions|Confucianism, Buddhism and Taoism|Buddhism, Shinto and Christianity
+三業地	さんぎょうち		0	0	licensed red-light quarters
+三曲	さんきょく		1	0	instrumental trio
+三軍	さんぐん		1	0	great army; mighty host; whole army
+三桁	さんけた;みけた		0	0	three-digit number; hundreds column
+３月;三月	さんがつ		5	0	March|third month of the lunar calendar
+三月	みつき		0	0	three months
+三月の節句	さんがつのせっく		0	0	Girls' Festival (March 3); Dolls' Festival
+三権	さんけん		4	0	the three powers of government (legislative, executive and judicial)
+三権分立	さんけんぶんりつ		0	0	separation of powers (legislative, executive and judicial)
+三原色;三元色	さんげんしょく		0	0	three primary colors (colours); trichromatic
+三股	さんまた		0	0	forked stick
+三顧の礼	さんこのれい		0	0	showing special confidence and courtesy (to someone, often to convince them to take a post, etc.)
+三更	さんこう		0	0	third watch of the night (approx. 11pm to 1am)
+三校	さんこう		1	0	third proof
+三校終了	さんこうしゅうりょう		0	0	third and final proof
+三行広告	さんぎょうこうこく		0	0	three-line classified advertisement
+三行広告欄	さんぎょうこうこくらん		0	0	classified ads
+三行半	さんぎょうはん		0	0	three and a half lines
+三行半;三下半;三下り半	みくだりはん		0	0	letter of divorce
+三号雑誌	さんごうざっし		0	0	short-lived magazine
+三国	さんごく		0	0	three countries|Japan, China and India; Japan, Korea and China; all the world|Three Kingdoms (in China, 220 CE-280 CE)|Three Kingdoms (in Korea, 57 BCE-668 CE)
+三国一	さんごくいち		0	0	unparalleled in Japan and China and India
+三国同盟	さんごくどうめい		0	0	triple alliance
+三佐;３佐	さんさ		1	0	major (JGSDF)
+三叉路;三差路	さんさろ		0	0	three-forked road; junction of three roads
+三才	さんさい		0	0	the three powers: heaven, earth and man
+三災	さんさい		0	0	the three calamities: fire, flood and storm
+三思	さんし		0	0	deep reflection
+三死	さんし		0	0	three outs
+３時;三時	さんじ		5	0	3 o'clock|afternoon snack (eaten around 3 o'clock)|three ages of Buddhism (following the death of Gautama Buddha; age of the true law, age of the copied law, and age of the degeneration of the law); three ages of the dharma
+３次元;三次元	さんじげん		4	0	three dimensions; three dimensional; 3D; 3-D|real world; IRL (in real life)
+三者会談	さんしゃかいだん		0	0	three-cornered conversation
+三者対立	さんしゃたいりつ		0	0	three-cornered competition
+三者凡退	さんしゃぼんたい		0	0	out in 1-2-3 order
+三尺	さんじゃく		1	0	3 Japanese feet; waistband; belt; cloth girdle
+三尺の秋水	さんじゃくのしゅうすい		0	0	sharpened sword
+三尺の童子	さんじゃくのどうじ		0	0	mere child
+三尺帯	さんじゃくおび		0	0	waistband; belt; cloth girdle; obi
+三種の神器	さんしゅのじんぎ		0	0	the Three Sacred Treasures (Mirror, Sword and Jewels)|(set of) three status symbols; three necessities
+三秋	さんしゅう		0	0	three autumn months; three fall months; three years
+三秋の思い	さんしゅうのおもい		0	0	longing for loved ones
+三十戸	さんじっこ		0	0	thirty houses
+三十三所	さんじゅうさんしょ		0	0	thirty-three temples sacred to Kannon (Avalokitesvara)
+三十二分音符	さんじゅうにぶおんぷ		0	0	32nd note; demisemiquaver
+三十日;３０日	さんじゅうにち		3	0	thirtieth day of the month|thirty days
+三十年戦争	さんじゅうねんせんそう		0	0	the Thirty Years' War
+三十八度線;３８度線	さんじゅうはちどせん		5	0	the 38th Parallel
+三十路	みそじ		0	0	age thirty; one's thirties
+三十六計	さんじゅうろっけい		0	0	the 36 (ancient Chinese military) strategies (of which the last resort was said to be beating a retreat)
+三重	さんじゅう;みえ		0	0	triple; treble; threefold; three-ply
+三重冠	さんじゅうかん		0	0	(papal) triple tiara
+三重結び	さんじゅうむすび		0	0	magnus hitch
+三重県	みえけん		0	0	Mie prefecture (Kinki area)
+三重殺	さんじゅうさつ		1	0	triple play
+三重唱	さんじゅうしょう		0	0	vocal trio
+三重焦点	さんじゅうしょうてん		0	0	trifocal
+三重奏	さんじゅうそう		1	0	instrumental trio
+三重盗	さんじゅうとう		0	0	triple steal
+三重宝冠	さんじゅうほうかん		0	0	(papal) triple tiara
+三春	さんしゅん		1	0	three spring months
+三助	さんすけ		0	0	male bathhouse attendant
+三女	さんじょ		4	0	third daughter
+三唱	さんしょう		0	0	three cheers; three chants; singing three times
+三省	さんせい		4	0	frequent reflection (meditation)
+三乗	さんじょう		0	0	cube; third power
+三乗根	さんじょうこん		0	0	cube root
+三畳紀	さんじょうき		0	0	Triassic period
+三色	さんしょく		1	0	three colours; three colors|triple run; winning hand containing the same chow in each of the three suits|triple pung; winning hand containing the same pung in each of the three suits
+三色印刷法	さんしょくいんさつほう		0	0	three-color process; three-colour process
+三色旗	さんしょくき;さんしょっき		0	0	tricolour flag; tricolor flag
+三色版	さんしょくばん		0	0	three-color printing (red and yellow and blue); three-colour printing
+三食	さんしょく		1	0	three meals (a day)
+三伸	さんしん		0	0	second postscript
+三振	さんしん		5	0	strikeout; strike out; fanning out
+三人;３人	さんにん;みたり		5	0	three people
+三人寄れば文殊の知恵;三人よれば文殊の知恵	さんにんよればもんじゅのちえ		0	0	three heads are better than two; if three people gather; the wisdom of Manjushri
+三人殺し;３人殺し	さんにんごろし;さんにんころし		0	0	triple murder
+三人称	さんにんしょう		0	0	third person
+三人組;３人組	さんにんぐみ		0	0	trio; gang of three; threesome
+三寸	さんずん		0	0	three sun (ca. 9.1 cm)|something small, short or thin (roughly the size of three sun)|stall-keeper; huckster; hawker
+三寸の舌	さんずんのした		0	0	eloquent tongue
+三世	さんせい		0	0	three generations|third generation (immigrant, monarch, etc.); sansei
+三世	さんぜ;みよ		0	0	three temporal states of existence; past, present and future|three generations
+三世相	さんぜそう		0	0	the Book of Divination
+三仙叉	さんせんさ		0	0	trident dagger
+３０００;三千;３千;三〇〇〇	さんぜん		5	0	3000; three thousand|many
+三千世界	さんぜんせかい		0	0	the whole world; the universe
+三選	さんせん		4	0	third-term election
+三曹;３曹	さんそう		0	0	sergeant (JGSDF)
+三相	さんそう		0	0	three phases
+三相交流	さんそうこうりゅう		0	0	three-phase alternating current
+三体	さんたい		1	0	the three character styles: square and semicursive and grass
+三大国	さんだいこく		0	0	the Big Three (countries)
+三大節	さんだいせつ		0	0	the three grand national holidays (Prayer to the Four Quarters, Empire Day, the Emperor's Birthday; pre-1927)
+三大都市	さんだいとし		0	0	the three most important cities (esp. in ref. to Tokyo, Osaka, Nagoya)
+三段構え	さんだんがまえ;さんだんかまえ		0	0	triple; three-way; threefold
+三段論法	さんだんろんぽう		0	0	syllogism
+三男	さんなん		5	0	three sons|third son
+三直	さんちょく		0	0	out on a third-base liner
+三途の川;三途の河	さんずのかわ		0	0	Sanzu River (Buddhist equivalent of the River Styx)
+三冬	さんとう		0	0	three winter months
+三等;３等	さんとう		1	0	third class
+三等軍曹;３等軍曹	さんとうぐんそう		0	0	sergeant
+三等分;３等分	さんとうぶん		0	0	trisect
+三頭政治	さんとうせいじ		0	0	triumvirate
+三徳	さんとく		0	0	three primary virtues: valour, wisdom and benevolence (valor)
+三日;３日	みっか		5	0	third day of the month|three days
+三日月	みかづき;みかずき		6	0	new moon; crescent moon
+三日三晩	みっかみばん		0	0	three days and three nights
+三日三夜	みっかみよ		0	0	3 days and 3 nights
+三日天下	みっかてんか;みっかでんか		0	0	short-lived rule; being in power only for a brief period; brief championship
+三日坊主;三日ぼうず	みっかぼうず		0	0	person who cannot stick to anything; unsteady worker; monk for three days
+三日路	みっかじ		0	0	three-day journey
+三拝	さんぱい		0	0	adoration which is performed three times or repeatedly; act of worship which is performed three times or repeatedly
+三拝九拝	さんぱいきゅうはい		0	0	kowtowing; bowing repeatedly; three kneelings and nine prostrations
+三倍;３倍	さんばい		0	0	three-fold; three times
+三拍子	さんびょうし		1	0	triple time|three important requisites
+三半規管	さんはんきかん		0	0	semicircular canals
+三板	さんぱん		0	0	sampan
+三番	さんばん		0	0	third; no. three
+三筆	さんぴつ		0	0	three famous ancient calligraphers: Emperor Saga and Tachibana (no) Hayanari and Kooboo Daishi
+３００;三百;３百;三〇〇	さんびゃく		5	0	300; three hundred|300 mon; trifling amount; two-bit item|shyster
+三百諸侯	さんびゃくしょこう		0	0	all the daimyos
+三百代言	さんびゃくだいげん		0	0	pettifogging lawyer; unscrupulous or unethical lawyer; shyster|casuist; sophist
+三部合唱	さんぶがっしょう		0	0	3 part chorus; vocal trio
+三部合奏	さんぶがっそう		0	0	instrumental trio
+三封	さんぷう		0	0	forced out on third
+三幅対	さんぷくつい		0	0	set of three
+三分	さんぶん		0	0	to divide into three (parts); to trisect
+三分搗	さんぶつき		0	0	30% polished rice
+三文	さんもん		1	0	paltry amount of money; cheapness; worthlessness|three one-mon coins
+三文小説	さんもんしょうせつ		0	0	dime novel
+三文判	さんもんばん		0	0	ready-made seal; cheap seal
+三文文士;三文々士	さんもんぶんし		0	0	hack writer
+三本;３本	さんぼん		5	0	three (long cylindrical things)|three-of-a-kind (in a dealt hand)
+三本足	さんぼんあし		0	0	three legs (two legs and a cane)
+三本締め	さんぼんじめ		0	0	threefold repetition of the "ipponjime" 3-3-3-1 hand-clapping pattern to celebrate a conclusion or completion
+三昧	さんまい;ざんまい		1	0	samadhi (state of intense concentration achieved through meditation)|being immersed in; being absorbed in; indulging in; doing to one's heart's content|prone to; apt to
+三枚;３枚	さんまい		4	0	three flat objects (sheets of paper, pieces of cloth, etc.)|cutting a fish into two boneless fillets and a piece with the skeleton
+三枚目	さんまいめ		1	0	comedian; actor who plays comic roles|figure of fun; laughing stock
+三幕物	さんまくもの		0	0	three-act play
+三味	さみ		0	0	three-stringed guitar
+三味線弾;三味線弾き	さみせんひき;しゃみせんひき		0	0	samisen player
+三面	さんめん		1	0	three sides; three faces; page three (of a newspaper)
+三面記事	さんめんきじ		0	0	human-interest article; page-three news; police news
+三面鏡	さんめんきょう		0	0	three-sided mirror
+三面六臂	さんめんろっぴ		0	0	rush of business; versatility; man who can do the work of many
+三毛	みけ;ミケ		0	0	calico (pattern); tortoiseshell-and-white|calico cat; tortoiseshell-and-white cat
+三毛作	さんもうさく		0	0	three crops a year
+三毛猫	みけねこ		0	0	calico cat; tortoiseshell-and-white cat
+三門	さんもん		0	0	large triple gate to temple
+三役	さんやく		5	0	three highest ranks (wrestling, unions, etc.)|three parts; three divisions
+三葉虫	さんようちゅう		0	0	trilobite
+三流	さんりゅう		6	0	third-rate; third-class
+三稜鏡	さんりょうきょう		0	0	prism
+三輪	さんりん		4	0	three wheels
+三輪車	さんりんしゃ		1	0	three wheeled vehicle (tricycle, motorcycle, etc.); three wheeler
+三塁;３塁	さんるい		5	0	third base
+三塁手	さんるいしゅ		4	0	third baseman
+三塁線	さんるいせん		0	0	third-base line
+三塁打	さんるいだ		5	0	three-base hit; triple
+三論	さんろん		0	0	Sanron sect (of Buddhism)
+三椏	みつまた;ミツマタ		0	1	Oriental paper bush (Edgeworthia chrysantha); mitsumata
+珠算;玉算	しゅざん=珠算;たまざん		1	0	calculation on an abacus
+殉教者	じゅんきょうしゃ		0	0	martyr
+殉国	じゅんこく		0	0	dying for one's country
+殉死	じゅんし		0	0	following one's master into the grave; committing suicide after one's lord has died
+殉職	じゅんしょく		1	0	dying at one's post; being killed in the line of duty
+殉難	じゅんなん		1	0	martyrdom
+渉外	しょうがい		4	0	public relations; client liaison; client relations
+渉外部	しょうがいぶ		0	0	liaison department; public relations department
+乗っかる;載っかる	のっかる	5	1	0	to get on; to climb on
+整える;調える;斉える	ととのえる	1	5	0	to put in order; to arrange; to tidy up; to straighten|to get ready; to prepare; to arrange; to supply|to work out (e.g. business deal); to arrange (e.g. marriage); to settle
+斉一	せいいつ		0	0	uniformity; equality
+斉射	せいしゃ		0	0	volley; fusillade
+斉唱	せいしょう		4	0	singing or chanting in unison
+斉備	せいび		0	0	complete equipment; consolidation
+斉列	せいれつ		0	0	array; line-up; parade
+倉荷	くらに		0	0	warehouse goods
+倉庫	そうこ		7	0	storehouse; warehouse; godown
+倉庫に納める	そうこにおさめる	1	0	0	to store in a warehouse
+倉庫会社	そうこがいしゃ		0	0	warehousing company
+倉庫業	そうこぎょう		0	0	warehousing business
+倉皇;蒼惶	そうこう		0	0	hurry; bustle
+蔵造り;蔵づくり;倉造り;倉づくり	くらづくり		0	0	warehouse style; house built like a kura, with the walls covered in mud|building a kura storehouse; someone who builds kura storehouses
+倉主	くらぬし		0	0	warehouse owner
+蔵出し;倉出し;庫出し	くらだし		0	0	releasing stored goods (esp. sake); delivery (of goods from a storehouse)
+倉卒;草卒;怱卒	そうそつ		0	0	sudden; hurried; busy; precipitate
+倉渡し	くらわたし		0	0	ex-warehouse
+倉敷	くらしき		4	0	storage charges
+倉敷料	くらしきりょう		0	0	storage charges; warehouse charges
+倉廩	そうりん		0	0	rice granary
+争い	あらそい		7	0	dispute; strife; quarrel; dissension
+争い好き	あらそいずき		0	0	quarrelsome; contentious
+争いごと;争い事	あらそいごと		0	0	dispute; argument; contention
+争い戦う	あらそいたたかう	5	0	0	to fight with; to contend with
+争い訴える	あらそいうったえる	1	0	0	to accuse; to rise up in judgment against (judgement)
+争い怒る	あらそいいかる	5	0	0	to be angry and quarrelsome
+争う	あらそう	5	7	0	to compete; to contest; to contend|to quarrel; to argue; to dispute; to be at variance|to deny (e.g. evidence)
+争で;如何で	いかで		0	0	how
+争われない	あらそわれない	i	0	0	indisputable; undeniable; unmistakable
+争議	そうぎ		6	0	dispute; quarrel; strike
+争訟	そうしょう		0	0	dispute by legal action; contentious
+争奪	そうだつ		4	0	struggle (for); scramble; contest
+争奪戦	そうだつせん		0	0	contest; competition; struggle; scramble
+争端	そうたん		0	0	beginning of a dispute
+争点	そうてん		5	0	point at issue
+争闘	そうとう		0	0	strife; struggle
+争覇	そうは		0	0	contending for victory; struggling for supremacy
+争覇戦	そうはせん		0	0	struggle for supremacy; championship game
+争乱	そうらん		0	0	conflict; strife
+争論	そうろん		0	0	argument; dispute; controversy
+蔵入れ;倉入れ;庫入れ	くらいれ		0	0	warehousing; storing in a warehouse
+代わり映え;変わり映え;変わりばえ;変わり栄え;代り映え;代わり栄え;代り栄え	かわりばえ		0	0	change for the better; improvement; looking better (than before)
+鰉	ひがい;ヒガイ		0	1	Sarcocheillichthys variegatus (species of minnow)
+閉まる;締まる;緊まる	しまる	5	6	0	to be shut; to close; to be closed|to be firm (of a body, face, etc.); to be well-knit|to be locked|to tighten; to be tightened|to become sober; to become tense
+渡る;亘る;渉る;亙る;弥る	わたる	5	6	0	to cross over; to go across|to extend; to cover; to range; to span
+等しい;均しい;斉しい	ひとしい	i	6	0	equal; identical; the same|no different (to); just like; equivalent
+薙刀;長刀;薙鉈;眉尖刀	なぎなた		0	0	naginata; polearm with a curved single-edged blade (similar to a glaive)|naginata; martial art of wielding the naginata
+肉;宍	にく=肉;しし		7	0	flesh|meat|the physical body (as opposed to the spirit)|thickness|ink pad
+肉じゃが;肉ジャガ	にくじゃが=肉じゃが;にくジャガ=肉ジャガ		0	0	nikujaga; meat and potato stew
+肉屋	にくや		1	0	meat shop; butcher's shop|butcher
+肉塊	にくかい;にっかい		0	0	lump of meat; piece of flesh|human body
+肉眼	にくがん;にくげん		6	0	naked eye|the physical eye
+肉牛	にくぎゅう		1	0	beef cattle
+肉桂	にっけい;にっき;ニッケイ		0	0	cinnamon|cinnamon tree (Cinnamomum sieboldii)
+肉刺;荳	まめ;マメ		0	1	blister; corn
+肉腫	にくしゅ		0	0	sarcoma
+肉汁	にくじゅう;にくじる		0	0	meat soup; bouillon; juices (from grilled meat); gravy
+肉色	にくいろ		0	0	flesh-color; flesh-colour
+肉食	にくしょく;にくじき		6	0	meat eating; eating of meat; meat diet|carnivorous
+肉親	にくしん		7	0	blood relationship; blood relative
+肉体	にくたい		7	0	the body; the flesh; the outer man; one's physique
+肉体労働者	にくたいろうどうしゃ		0	0	manual laborer; manual labourer
+肉薄;肉迫	にくはく		4	0	closing in on (the enemy, first place, etc.); coming close to; pressing hard|pressing hard (e.g. with a question); taking to task; grilling
+肉筆	にくひつ		1	0	one's own handwriting; autograph|as written with a brush
+肉付きの良い;肉付きのよい;肉づきのよい;肉づきの良い	にくづきのよい	i	0	0	stout; well-fleshed; well-built; well-padded
+肉料理	にくりょうり		0	0	meat dish
+肉類	にくるい		1	0	(kinds of) meat
+肉まん;肉饅	にくまん		0	0	manjū (steamed bun) with meat filling
+肉饅頭	にくまんじゅう		0	0	manjū (steamed bun) with meat filling
+眉	まゆ;まみえ		6	0	eyebrow; eyebrows
+眉宇	びう		0	0	brow; brows
+眉間	みけん		0	0	brow; glabella; middle forehead; area between the eyebrows
+眉尻	まゆじり		0	0	end of an eyebrow
+眉雪	びせつ		0	0	snow-white eyebrows
+眉唾物;眉唾もの;眉つばもの	まゆつばもの		0	0	dubious tale; cock-and-bull story; questionable information
+眉毛;まゆ毛	まゆげ		5	0	eyebrow
+眉目	びもく		0	0	face; looks; features
+粉	こな;こ		6	0	flour; meal; powder; dust
+粉ミルク	こなミルク		4	0	milk powder|baby formula
+粉骨砕身;紛骨砕身	ふんこつさいしん		0	0	making one's best exertions
+粉砕	ふんさい		1	0	pulverization; pulverisation; smashing; demolishing
+粉飾;扮飾	ふんしょく		1	0	embellishment (e.g. of a story); ornamentation; decoration
+粉塵;粉じん	ふんじん		0	0	mineral dust; mine dust; fine particles; dust
+粉雪	こなゆき;こゆき		1	0	powder snow; powdery snow
+粉体	ふんたい		0	0	powder
+粉茶	こちゃ;こなちゃ		0	0	powdered (green) tea
+粉乳	ふんにゅう		0	0	powdered milk
+粉米;小米	こごめ		0	0	crushed rice; tiny pieces of rice
+粉末	ふんまつ		6	0	fine powder
+粉薬	こなぐすり;こぐすり		0	0	powdered medicine; powder
+閉ざす;鎖す	とざす;さす=鎖す	5	4	0	to shut; to close; to fasten; to lock|to block (a street, entrance, etc.)|to shut in (with snow, ice, etc.); to shut off; to cut off; to cover (e.g. in darkness)|to consume (with negative feelings); to fill (e.g. with sadness); to bury (e.g. in grief)
+閉じる	とじる	1	6	0	to close (e.g. book, eyes, meeting, etc.); to shut
+閉じ込める;閉じこめる;閉込める	とじこめる	1	3	0	to lock up; to shut up; to imprison
+閉じこもる;閉じ篭る;閉じ籠る;閉じ籠もる;閉じ篭もる;閉じ込もる;閉篭る;閉籠る	とじこもる	5	6	0	to seclude oneself; to shut oneself away
+閉める	しめる	1	6	0	to close; to shut
+閉会	へいかい		7	0	closure (of a ceremony, event, meeting, etc.)
+閉回路	へいかいろ		0	0	closed circuit
+閉館	へいかん		1	0	closing (for the day; of a library, museum, cinema, etc.)|closing down (of a library, museum, cinema, etc.)
+閉経	へいけい		1	0	menopause
+閉経期	へいけいき		0	0	menopause; menopausal
+閉経後	へいけいご		0	0	postmenopausal
+閉口	へいこう		6	0	to be stumped; to be at a loss; to be at one's wits' end; to be nonplussed|to be fed up; to be tired (of); to be unable to bear; to be annoyed
+閉鎖	へいさ		7	0	closing; closure; shutdown; lockout
+閉塞;閉そく	へいそく		4	0	blockage; blockade; blocking up; stoppage
+閉所恐怖症	へいしょきょうふしょう;へいじょきょうふしょう		0	0	claustrophobia
+閉世界	へいせかい		0	0	closed world
+閉端	へいたん		0	0	closed end; bocca chiusa; end of wind instrument
+閉店	へいてん		6	0	closing up shop (for the day)|stopping business; going out of business
+閉幕	へいまく		4	0	falling of the curtain; coming to an end
+変;變	へん		6	0	strange; odd; peculiar; weird|unexpected|change|incident; disturbance; disaster; accident|flat
+変える	かえる	1	4	0	to change; to alter; to transform; to convert|to reform; to revise; to amend
+変じる	へんじる	1	1	0	to change into; to be transformed; to be transfigured; to transform
+変ずる	へんずる	1	0	0	to change into; to be transformed; to be transfigured; to transform
+変に	へんに		0	0	curiously; strangely
+変わった	かわった		5	0	unusual; abnormal; strange; odd
+変わらない	かわらない	i	5	0	constant; invariant
+変わらぬ	かわらぬ		0	0	constant; unchanging; unchanged; same
+変わり;変り	かわり		5	0	change; alteration|difference; distinction|something wrong; abnormality; unusual event; accident
+変わりやすい;変わり易い	かわりやすい	i	0	0	changeable; unsettled; inconstant; fickle (e.g. weather)
+変わり果てる;変り果てる	かわりはてる	1	1	0	to be completely changed
+変わり者;変り者;変りもの	かわりもの		1	0	eccentric; oddball; character; weirdo
+変わり模様	かわりもよう		0	0	fancy pattern
+変わり目;変り目;替わり目;替り目;変目	かわりめ		1	0	turning point; change; transition; turn (of the tide, century, etc.)
+変わる;変る	かわる	5	7	0	to change; to be transformed; to be altered; to vary|to move to|to be different; to be uncommon; to be unusual
+変ロ短調	へんロたんちょう		0	0	B flat minor
+変圧	へんあつ		0	0	transformation (of a current)
+変圧器	へんあつき		0	0	(power) transformer
+変圧所	へんあつじょ		0	0	transformer substation
+変位	へんい		0	0	change of position; displacement
+変異	へんい		1	0	variation; rogue (something)
+変異体	へんいたい		0	0	mutant; variant
+変移	へんい		5	0	change; alteration; transmutation; mutation
+変域	へんいき		0	0	domain; range
+変化	へんか		7	0	change; variation; alteration; mutation|variety; diversity|inflection; declension; conjugation|sidestepping
+変化	へんげ		0	0	shapeshifting (of an animal or spirit); goblin; ghost; apparition|incarnation|transformation
+変化球	へんかきゅう		5	0	breaking ball (pitch); curve ball; screwball
+変改	へんかい		0	0	revise (rules)
+変格	へんかく		0	0	irregularity; irregular conjugation|translative
+変革	へんかく		5	0	change; transformation; innovation; reform|Reformation
+変換	へんかん		6	0	change; conversion; transformation|transformation
+変換器;変換機	へんかんき		0	0	converter
+変換子	へんかんし		0	0	pickup; sensing element
+変形	へんけい		6	0	transformation; variation; metamorphosis; modification
+変形ゴマ	へんけいゴマ		0	0	arbitrary panel layout
+変形虫類	へんけいちゅうるい		0	0	the amoeba
+変幻	へんげん		1	0	transformation
+変幻自在	へんげんじざい		0	0	phantasmagoric; protean; shape-shifting; kaleidoscopic
+変光星	へんこうせい		0	0	variable star
+変更	へんこう		7	0	change; modification; alteration; revision
+変更不能	へんこうふのう		0	0	unchangeable
+変更履歴	へんこうりれき		0	0	change log; revision history
+変災	へんさい		0	0	accident; disaster
+変死	へんし		1	0	unnatural death; accidental death; violent death
+変死者	へんししゃ		0	0	person who has met an unnatural death; person accidentally killed
+変事	へんじ		0	0	accident; emergency; calamity
+変字	へんじ		0	0	conversion; converted character
+変質	へんしつ		4	0	alteration (of character or essence); change in quality; transformation; deterioration
+変質者	へんしつしゃ		0	0	degenerate; pervert; deviant
+変種	へんしゅ		0	0	variant; variation; variety; mutation|(taxonomical) variety
+変症	へんしょう		0	0	taking a turn; developing into
+変色	へんしょく		1	0	change of color; change of colour; fading; discoloration
+変心	へんしん		1	0	change of mind; inconstancy; apostasy
+変身	へんしん		6	0	metamorphosis; disguise; transformation; shapeshifting
+変人;偏人	へんじん		1	0	eccentric; crank; oddball
+変数	へんすう		1	0	variable
+変性	へんせい		1	0	denaturation; degeneration
+変成	へんせい		0	0	metamorphosis
+変成岩	へんせいがん		0	0	metamorphic rock
+変声期	へんせいき		0	0	period when one's voice changes; (age of) puberty
+変節	へんせつ		1	0	betrayal; defection; treachery; apostasy
+変遷	へんせん		4	0	change; transition; vicissitudes
+変奏曲	へんそうきょく		1	0	variation
+変装	へんそう		1	0	disguise; masquerade
+変造	へんぞう		4	0	alteration; defacement; debasement; falsification
+変則	へんそく		4	0	irregularity; anomaly
+変速	へんそく		1	0	shifting gears; changing gears
+変速機	へんそくき		0	0	transmission
+変体	へんたい		0	0	unusual form; different shape; variant (e.g. kanji, kana)
+変体仮名	へんたいがな		0	0	non-standard kana; variant kana forms; hentaigana
+変態	へんたい		1	0	transformation|abnormality|sexual perversion; pervert|metamorphosis|transformation; transition; modification
+変態心理	へんたいしんり		0	0	abnormal mentality
+変態心理学	へんたいしんりがく		0	0	abnormal psychology
+変態性欲	へんたいせいよく		0	0	abnormal sexuality; sexual perversion
+変態的	へんたいてき		0	0	abnormal
+変調	へんちょう		1	0	change of tone; variation (music); irregularity; anomaly|modulation (in radio)
+変調波	へんちょうは		0	0	wave modulation
+変通	へんつう		0	0	resourcefulness; adaptability
+変哲もない;変哲も無い	へんてつもない	i	0	0	ordinary; plain; commonplace; usual
+変電所	へんでんしょ		1	0	transformer substation
+変動	へんどう		7	0	change; fluctuation
+変拍子	へんびょうし		0	0	irregular time; irregular metre
+変物	へんぶつ		0	0	eccentric person
+変分学	へんぶんがく		0	0	calculus of variations
+変法	へんぽう		0	0	law revision; revised law
+変貌;変ぼう	へんぼう		6	0	transfiguration; transformation; change of appearance
+変名	へんめい;へんみょう		0	0	assumed name; alias
+変容	へんよう		6	0	change in appearance; transformation
+変乱	へんらん		0	0	disturbance; uprising; war
+変流器	へんりゅうき		0	0	transformer
+変量	へんりょう		0	0	variable
+変梃;変てこ	へんてこ;ヘンテコ		0	1	strange; weird; odd|strange thing; strange person
+変てこりん;変梃りん	へんてこりん;ヘンテコリン		0	1	strange; weird
+褒めそやす;誉めそやす;褒め称す	ほめそやす	5	0	0	to extol; to laud; to sing the praises of
+褒めちぎる;誉めちぎる	ほめちぎる	5	0	0	to praise (to the skies); to sing the praises (of); to extol
+褒め殺し;ほめ殺し;誉め殺し;ホメ殺し	ほめごろし=褒め殺し,ほめ殺し,誉め殺し;ホメごろし=ホメ殺し		0	0	mockery by means of excessive praise; damning with lavish praise; backhanded compliment
+褒め言葉;ほめ言葉;褒言葉;褒め詞;誉め言葉	ほめことば		0	0	words of praise; eulogy; compliment
+褒め称える;褒めたたえる;誉め称える;誉めたたえる	ほめたたえる	1	0	0	to praise highly; to sing the praises of; to applaud; to acclaim
+褒め上げる;誉め上げる	ほめあげる	1	0	0	to praise to the skies; to extol
+褒め立てる;褒めたてる;誉めたてる;誉め立てる;ほめ立てる	ほめたてる	1	0	0	to praise; to extol; to applaud
+脈;脉	みゃく		6	0	pulse|vein|chain (of mountains, etc.)|hope|thread (of an argument)
+愉快	ゆかい		6	0	pleasant; delightful; enjoyable; joyful
+愉楽	ゆらく		0	0	pleasure
+有	ゆう		5	0	existence|possession; having|limited company
+有する	ゆうする	s	6	0	to have; to possess; to own; to be endowed with
+あらん限り;有らん限り	あらんかぎり		0	0	all; as much as possible
+あり得る;有り得る;有りうる;有りえる	ありうる=あり得る,有り得る,有りうる;ありえる=あり得る,有り得る,有りえる		0	0	possible; likely; probable
+有りそう	ありそう		3	1	probable; likely
+有りのまま;有りの儘	ありのまま		6	1	the truth; fact; as it is; as you are
+有り触れた;有りふれた;あり触れた	ありふれた		5	1	unsurprising; trite; commonplace; mundane
+あり得ないほど;あり得ない程;有り得ない程	ありえないほど		0	1	unbelievable (extent)
+あり得べき;有り得べき	ありうべき		0	1	possible; probable; likely
+有難うございます;有り難うございます;有難う御座います;有り難う御座います	ありがとうございます		3	1	thank you
+有り余る;あり余る;有りあまる;有余る	ありあまる	5	0	0	to be superfluous; to be in excess; to be more than enough
+有様;有り様;あり様;有りさま	ありさま;ありよう=有様,有り様,あり様		6	0	state; condition; circumstances; sight|the way things should be; ideal state|truth
+有意	ゆうい		0	0	significant; meaningful|intentional; volitional
+有意義	ゆういぎ		6	0	significant; useful; meaningful; worthwhile
+有為	ゆうい		0	0	capable; able; talented; promising
+有為転変	ういてんぺん		0	0	mutability (of worldly affairs); fleeting shifts and changes (of human life)
+有益	ゆうえき		6	0	beneficial; profitable; useful; helpful
+有価証券	ゆうかしょうけん		5	0	marketable securities; stocks and bonds
+有害	ゆうがい		7	0	harmful; hazardous
+有害無益	ゆうがいむえき		0	0	more harm than good; harmful and of no use
+有感地震	ゆうかんじしん		1	0	perceptible earthquake
+有閑マダム	ゆうかんマダム		0	0	bourgeoise wife
+有機	ゆうき		5	0	organic
+有機塩溶媒	ゆうきえんようばい		0	0	organochloride solvent
+有給	ゆうきゅう		4	0	salaried; with pay|vacation; (paid) holiday
+有給休暇	ゆうきゅうきゅうか		0	0	paid vacation; leave
+有形	ゆうけい		1	0	material; tangible; concrete
+有形固定資産	ゆうけいこていしさん		0	0	tangible fixed assets; tangible property; property, plant and equipment; PPE
+有権者	ゆうけんしゃ		7	0	(eligible) voter; elector; constituent; the electorate|holder of a right; rightsholder; right holder|bigwig; person with political clout
+有限	ゆうげん		6	0	finite; limited
+有限会社	ゆうげんがいしゃ		1	0	limited company; company structure for small businesses, abolished in 2006 (YK)
+有限個	ゆうげんこ		0	0	countable
+有功	ゆうこう		0	0	merit
+有効	ゆうこう		7	0	valid; effective|yuko (judo)
+有効ポテンシャル	ゆうこうポテンシャル		0	0	effective potential
+有効期限	ゆうこうきげん		0	0	term of validity; expiration date (of medicine, credit card, etc.)
+有効作用	ゆうこうさよう		0	0	effective action
+有効数字	ゆうこうすうじ		0	0	significant figures; significant digits
+有効性	ゆうこうせい		0	0	validity; effectiveness
+有罪	ゆうざい		7	0	guilt; culpability
+有志	ゆうし		5	0	interested person; volunteer; supporter
+有識者	ゆうしきしゃ		5	0	expert; knowledgeable person; authority (on a subject)
+有終	ゆうしゅう		1	0	perfection
+有償	ゆうしょう		4	0	(involving) payment; (involving) compensation; paying a fee
+有神論	ゆうしんろん		0	0	theism; belief in existence of a god or gods
+有人	ゆうじん		4	0	manned; occupied; piloted
+有数	ゆうすう		5	0	prominent; leading; foremost; distinguished
+有声	ゆうせい		0	0	voiced; vocal
+有声音	ゆうせいおん		0	0	voiced sound
+有線	ゆうせん		4	0	wired; cabled|communication by wire
+有線放送	ゆうせんほうそう		0	0	cable broadcast
+有体	ゆうたい		0	0	tangible; corporeal
+有体資産	ゆうたいしさん		0	0	tangible assets
+有体動産	ゆうたいどうさん		0	0	tangible property
+有体物	ゆうたいぶつ		0	0	something material; tangible object
+有袋類	ゆうたいるい		0	0	marsupial
+有段者	ゆうだんしゃ		0	0	person holding a dan rank; black belt (martial arts); dan player (go, shogi)
+有頂天;有頂点	うちょうてん		6	0	ecstasy
+有毒	ゆうどく		6	0	poisonous; toxic
+有難い;有り難い	ありがたい	i	6	1	grateful; thankful; welcome; appreciated
+有能	ゆうのう		6	0	able; capable; competent; talented
+有平糖	あるへいとう		0	0	toffee
+有望	ゆうぼう		7	0	good prospects; full of hope; promising
+有無	うむ;ゆうむ		7	0	existence or nonexistence; presence or absence|consent or refusal; yes or no
+有り無し	ありなし		0	0	existence or nonexistence; presence or absence|consent or refusal; yes or no
+有名	ゆうめい		7	0	famous|fame
+有名人	ゆうめいじん		3	0	celebrity; famous person; public figure; big name
+有名無実	ゆうめいむじつ		1	0	in name but not in reality
+有用	ゆうよう		4	0	useful; helpful
+有用性	ゆうようせい		0	0	usefulness
+有理式	ゆうりしき		0	0	rational expression
+有理数	ゆうりすう		0	0	rational number
+有料	ゆうりょう		7	0	fee-charging; paid; not free|toll road
+有料道路	ゆうりょうどうろ		0	0	toll road
+有力	ゆうりょく		7	0	influential; prominent|strong; likely; plausible; potent
+誉れ	ほまれ		1	0	honour; honor
+羅漢	らかん		1	0	arhat
+羅紗	らしゃ;ラシャ		0	1	felt; woollen cloth
+羅針	らしん		0	0	compass needle
+羅針盤	らしんばん		1	0	compass
+羅列	られつ		1	0	enumeration; citation; listing
+裸眼	らがん		1	0	bare eyes (i.e. without glasses, contact lenses, etc.); uncorrected vision; unaided vision
+裸体	らたい		1	0	naked body; nudity
+裸体画	らたいが		0	0	nude (picture)
+裸婦	らふ		1	0	nude woman; naked woman
+来	らい		6	0	next (year, spring, etc.); coming|since (last month, etc.); for (20 years, etc.)
+来意	らいい		0	0	purpose of a visit
+来院	らいいん		0	0	visit to a hospital, temple, school, etc.
+来援	らいえん		1	0	assistance; support
+来会	らいかい		0	0	attendance
+来会者	らいかいしゃ		0	0	attendance; those present
+来学期	らいがっき		0	0	next semester
+来観	らいかん		0	0	inspection visit
+来観者	らいかんしゃ		0	0	visitor (to an exhibit)
+来季	らいき		0	0	next season (esp. in sports); next year
+来客筋	らいきゃくすじ		0	0	customers; clients
+来客攻め	らいきゃくぜめ		0	0	flood of visitors
+来客芳名録	らいきゃくほうめいろく		0	0	guest book
+来月	らいげつ		7	0	next month
+来光	らいこう		0	0	sunrise viewed from the top of a high mountain
+来攻	らいこう		0	0	invasion
+来航	らいこう		1	0	arrival of ships; arrival by ship
+来貢	らいこう		0	0	coming to pay tribute
+来阪	らいはん		0	0	coming to Osaka
+来社	らいしゃ		0	0	visit to a company
+来車	らいしゃ		0	0	your coming; your visiting me
+来襲	らいしゅう		1	0	raid; attack; invasion
+来週	らいしゅう		7	0	next week
+来書	らいしょ		0	0	letter received
+来場者	らいじょうしゃ		0	0	those attending
+来状	らいじょう		0	0	letter received
+来信	らいしん		0	0	letter received
+来診	らいしん		0	0	doctor's visit
+来世	らいせ;らいせい		1	0	the next world; the hereafter; life after death
+来世紀	らいせいき		0	0	next century
+来鮮	らいせん		0	0	coming to Korea
+来宅	らいたく		0	0	coming of a visitor to one's home
+来談	らいだん		0	0	interview
+来着	らいちゃく		0	0	arrival
+来朝	らいちょう		0	0	arriving in Japan; visiting Japan
+来聴	らいちょう		0	0	attendance; audience; coming to listen
+来邸	らいてい		0	0	visiting someone's residence
+来店	らいてん		4	0	coming to a store (restaurant, bar, shop, etc.)
+来電	らいでん		0	0	incoming telegram
+来日	らいにち		7	0	arrival in Japan; coming to Japan; visit to Japan
+来任	らいにん		0	0	arrival at one's post
+来年	らいねん		7	0	next year
+来賓	らいひん		4	0	guest; visitor; visitor's arrival
+来賓席	らいひんせき		0	0	visitor's seats
+来復	らいふく		0	0	return; coming back
+来訪	らいほう		4	0	visit; call
+来訪者	らいほうしゃ		0	0	visitor; caller
+来遊	らいゆう		0	0	visit
+来遊者	らいゆうしゃ		0	0	visitor; tourist
+来臨	らいりん		0	0	attendance; presence; visit; coming
+来歴	らいれき		1	0	history; career
+来冦	らいこう		0	0	invasion; raid
+頼信紙	らいしんし		0	0	telegram form; telegram blank
+雷雨	らいう		4	0	thunderstorm
+雷管	らいかん		0	0	detonator; percussion cap
+雷光	らいこう		0	0	lightning
+雷鳥	らいちょう;ライチョウ		0	1	ptarmigan (Lagopus muta, esp. the Japanese ptarmigan, Lagopus muta japonica); grouse
+雷電	らいでん		0	0	thunder and lightning
+雷鳴	らいめい		1	0	thunder; thunderclap; crash of thunder
+洛中	らくちゅう		0	0	inside the capital
+落下	らっか		6	0	fall; drop; descent; coming down
+落下傘	らっかさん		1	0	parachute
+落花枝に帰らず破鏡再び照らさず	らっかえだにかえらずはきょうふたたびてらさず		0	0	fallen blossom doesn't return to the branch, a broken mirror can not be made to shine; what's done is done; there's no use crying over spilled milk
+落花狼藉	らっかろうぜき		0	0	running amok (amuck); committing violence on; in utter disorder
+落款	らっかん		0	0	sign and seal; signature
+落伍;落後	らくご		0	0	straggling; falling behind; being left behind; dropping out|falling behind the ranks; falling out of line
+落伍者;落後者	らくごしゃ		0	0	dropout; straggler; outcast; failure
+落語	らくご		7	0	rakugo; traditional Japanese comic storytelling; comic story (told by a professional storyteller)
+落語家	らくごか		4	0	rakugo story teller; comic story teller
+落差	らくさ		5	0	difference in elevation (between two points in a body of water); head; drop (e.g. of a waterfall); fall distance|difference; gap
+落札	らくさつ		7	0	successful bid; winning a tender
+落首	らくしゅ		0	0	lampoon; satirical poem
+落書き;楽書き;落書;楽書	らくがき		4	0	scrawl; scribble; graffiti; doodle
+落成	らくせい		1	0	completion (of a building)
+落成式	らくせいしき		1	0	ceremony to celebrate the completion of a building; inauguration ceremony
+落石	らくせき		1	0	falling rocks; fallen rocks
+落第	らくだい		6	0	failure (in an examination); failing to advance (to the next year)|falling short of the standard; not making the grade
+落胆	らくたん		4	0	discouragement; despondency; dejection; disappointment
+落地	らくち		0	0	falling to the ground
+落丁	らくちょう		0	0	missing page
+落盤;落磐	らくばん		1	0	cave-in
+落雷	らくらい		1	0	lightning strike; thunderbolt; bolt of lightning|to strike (lightning); to be struck by lightning
+落雷にあう	らくらいにあう	5	0	0	to be struck by lightning
+酪製品	らくせいひん		0	0	dairy product
+酪農	らくのう		4	0	dairy farming
+酪農家	らくのうか		0	0	dairy farmer
+酪農場	らくのうじょう		0	0	dairy farm
+酪農製品	らくのうせいひん		0	0	dairy produce
+乱交	らんこう		0	0	promiscuity; group sex
+乱交パーティー	らんこうパーティー		0	0	sexual orgy
+乱高下	らんこうげ		0	0	violent fluctuation
+乱雑	らんざつ		6	0	disorder; confusion; clutter; mess
+乱視	らんし		0	0	astigmatism
+乱射	らんしゃ		1	0	indiscriminate shooting; random shooting; firing blindly
+乱心	らんしん		0	0	mental derangement; madness; insanity
+乱数	らんすう		0	0	random number
+乱丁	らんちょう		0	0	incorrect collating; pages out of order
+乱闘	らんとう		4	0	fray; fighting; brawling; scuffle
+乱入	らんにゅう		1	0	trespassing; intrusion|to barge into; to burst into; to trespass
+乱発;濫発	らんぱつ		4	0	random firing; reckless firing; excessive issue
+乱筆	らんぴつ		0	0	hasty writing; scribble
+乱舞	らんぶ;らっぷ		1	0	boisterous dance
+乱暴;亂暴	らんぼう		6	0	violence; assault; running riot|rough (e.g. handling); reckless; careless; coarse|rape; sexual assault
+乱脈	らんみゃく		1	0	disorder; confusion; chaos
+乱用;濫用;らん用	らんよう		7	0	abuse; misuse; misappropriation; using to excess
+乱立;濫立	らんりつ		4	0	standing together in a disorderly fashion; standing close around; crowding together|flooding in (applicants, election candidates, etc.)
+卵;玉子	たまご		7	0	eggs; egg; spawn; roe|(hen's) egg|(an expert) in the making|beginning; origin; infancy
+卵円	らんえん		0	0	oval
+卵黄	らんおう		1	0	egg yolk
+卵黄嚢	らんおうのう		0	0	yolk sac
+卵殻	らんかく;たまごがら		0	0	eggshell
+卵管	らんかん		1	0	fallopian tube; oviduct
+卵細胞	らんさいぼう		0	0	ovum; egg cell
+卵子	らんし		4	0	ovum; ovule; egg cell
+卵状	らんじょう		0	0	egg-shaped
+卵生	らんせい		0	0	oviparity; produced from eggs
+卵巣	らんそう		4	0	ovary
+卵巣炎	らんそうえん		0	0	ovaritis
+卵塔	らんとう		0	0	oval tombstone
+卵塔場;乱塔場	らんとうば		0	0	cemetery
+卵嚢	らんのう		0	0	egg sac; egg case; ootheca
+卵白	らんぱく		1	0	white of an egg; albumen
+卵胞	らんぽう;らんほう		1	0	(ovarian) follicle
+欄	らん		7	0	section (e.g. in a newspaper); column; page|field (in a form, web page, etc.); blank|handrail; railing; banister; balustrade
+欄外	らんがい		1	0	margin
+欄干;闌干;欄杆;欄檻	らんかん		1	0	railing; guard rail; handrail; banister
+欄参照	らんさんしょう		0	0	column reference; see column below
+藍色;あい色	あいいろ;らんしょく=藍色		0	0	indigo blue
+藍藻	らんそう		0	0	blue-green algae; cyanobacteria
+蘭	らん;ラン		3	0	orchid|Netherlands; Holland
+蘭学	らんがく		1	0	Dutch studies; studies of Western knowledge
+蘭国	らんこく		0	0	Holland
+流石;遉;有繋	さすが		5	1	as one would expect; just as you'd expect (from); just like (someone)|still; all the same; after all|even ... (e.g. "even a genius")
+海獺;猟虎;海猟;獺虎	らっこ;ラッコ		0	1	sea otter (Enhydra lutris)
+瑠璃;琉璃	るり		4	0	lapis lazuli|lapis lazuli (color)|beryl|mall blue passerine bird (esp. the blue-and-white flycatcher and the Siberian blue robin, but also the red-flanked bluetail)
+礼賛;礼讃	らいさん		1	0	praise; worship; adoration; glorification
+礼拝	れいはい;らいはい		4	0	worship (esp. Christian); adoration; divine service|worship (esp. Buddhist and Shinto)
+炉端	ろばた		0	0	fireside; hearth; by the fire
+炉端焼き	ろばたやき		0	0	food cooked on a grill in front of customers
+伉配	こうはい		0	0	spouse; married couple
+喇叭	らっぱ;ラッパ		0	1	trumpet; horn; bugle
+喇叭飲み;らっぱ飲み;ラッパ飲み	らっぱのみ=喇叭飲み,らっぱ飲み;ラッパのみ=ラッパ飲み		0	0	drinking straight from a bottle
+喇叭手	らっぱしゅ		0	0	trumpeter; bugler
+ラッパ水仙;喇叭水仙	ラッパずいせん=ラッパ水仙;らっぱずいせん=喇叭水仙;らっぱすいせん=喇叭水仙;ラッパスイセン;ラッパズイセン		0	1	wild daffodil (Narcissus pseudonarcissus); Lent lily
+喇嘛	らま;ラマ		0	1	lama
+ラマ教;喇嘛教	ラマきょう=ラマ教;らまきょう=喇嘛教		0	0	Lamaism
+屏息;閉息	へいそく		0	0	bated breath; being cowed into silence
+拉致	らち;らっち		0	0	taking captive; carrying away; kidnapping; kidnaping
+烙印;らく印	らくいん		0	0	brand; mark
+爛死	らんし		0	0	burning to death
+爛熟	らんじゅく		0	0	overripeness|full maturity; full development
+爛漫;爛熳	らんまん		0	0	glorious; luxuriant; splendid; in full bloom
+癩病;らい病	らいびょう		0	0	Hansen's disease; leprosy
+癩病患者	らいびょうかんじゃ		0	0	leper
+襤褸	ぼろ;らんる;ボロ		0	1	rag; scrap; tattered clothes|fault (esp. in a pretense, pretence); defect|run-down; shabby; junky
+辣腕	らつわん		0	0	shrewdness; sharpness; astuteness; acumen
+駱駝	らくだ;ラクダ		0	1	camel|camel (cloth); cloth made from camel hair|camel (color); light yellowish brown
+騾馬	らば;ラバ		0	1	mule
+鶉	うずら;ウズラ		0	1	quail|Japanese quail (Coturnix japonica)
+鷦鷯;三十三才	みそさざい;しょうりょう;さざき;ささぎ;さざい;みそさんざい;ミソサザイ		0	1	winter wren (Troglodytes troglodytes)
+吉事	きちじ;きつじ		0	0	auspicious event
+吉祥天	きっしょうてん;きちじょうてん		0	0	Sri-mahadevi (consort of Vaishravana)
+吉日	きちじつ;きちにち;きつじつ		0	0	lucky day|unspecified day of the month (used to obscure the date a letter, invitation, etc. was written)
+三;３;参;弎	さん;み		7	0	three|tri-
+三位	さんみ;さんい		0	0	third rank (in the Japanese court system)|Trinity; the Father, the Son, and the Holy Spirit
+三猿	さんえん;さんざる		0	0	three wise monkeys (who "see no evil, hear no evil, and speak no evil")
+三角形;３角形	さんかくけい;さんかっけい		6	0	triangle
+三業	さんぎょう		0	0	the three entertainment district enterprises: eating houses, geisha houses, meeting places for assignations, etc.
+三七日	みなぬか;みなのか;さんしちにち		0	0	21st day after death; 21st day after birth
+三色スミレ;三色すみれ;三色菫	さんしきスミレ=三色スミレ;さんしょくスミレ=三色スミレ;さんしきすみれ=三色すみれ,三色菫;さんしょくすみれ=三色すみれ,三色菫;サンシキスミレ		0	0	pansy (Viola tricolor var. hortensis); garden pansy|wild pansy (Viola tricolor); heartsease
+三組;３組	さんくみ;みくみ		0	0	set of three; three sets; three classes
+三宝	さんぼう;さんぽう		1	0	the Three Jewels; the Triple Gem; Triratna; the Three Treasures
+三方	さんぼう;さんぽう		4	0	three sides|small offering stand
+三味線	しゃみせん;さみせん		4	0	shamisen; samisen; three-stringed Japanese lute
+兎欠;兎唇;兎脣;兎口;欠唇;三つ口	いぐち=兎欠,兎唇,兎脣,欠唇;としん=兎唇,兎脣;みつくち=兎唇,兎口,三つ口;とけつ=兎欠		0	0	harelip; cleft lip
+粉微塵;粉みじん	こなみじん;こみじん		0	0	in very small pieces
+螺子;捻子;捩子;螺旋	ねじ;らし=螺子;ネジ		3	1	screw|key (of a clock, watch, etc.); spring (of a clock, watch, etc.)
+螺旋	らせん		6	0	spiral; helix|screw
+来客	らいきゃく;らいかく		6	0	visitor; caller
+来春	らいしゅん;らいはる		5	0	next spring
+来場	らいじょう;らいば		1	0	attendance
+雷	かみなり;いかずち;いかづち;らい		7	0	lightning; thunder; thunderbolt|god of thunder; god of lightning|anger; fit of anger
+落ち葉;落葉	おちば;らくよう=落葉		6	0	fallen leaves; leaf litter; falling leaves|leaf fall; dropping leaves; defoliation|deciduous
+卵形;卵型	らんけい=卵形;たまごがた		6	0	oval shape; egg shape
+抉る;刳る;剔る	えぐる;くる=刳る	5	0	1	to gouge; to hollow out; to bore; to excavate|to greatly perturb; to cause emotional pain|to get to the bottom of things; to relentlessly bring the truth to light
+蜉蝣	かげろう;ふゆう;カゲロウ		0	1	mayfly; ephemeropteran|ephemerality (of human life)
+阿片;鴉片;亜片	あへん;アヘン		0	1	opium
+有らゆる;凡ゆる	あらゆる		5	1	all; every
+あり方;在り方;有り方	ありかた		0	0	the way something ought to be|the (current) state of things; how things are
+有り難う;有難う	ありがとう;ありがと		5	1	thank you; thanks
+有田焼;有田焼き	ありたやき		0	0	Arita ware (porcelain)
+案ずる;按ずる	あんずる	1	0	0	to be anxious or concerned about; to ponder (anxiously); to fear|to investigate; to consider; to plan|to pat; to rub; to take a sword in one's hand
+安全弁;安全瓣	あんぜんべん		1	0	safety valve
+塩梅;按排;按配;案配;安排	あんばい		5	0	seasoning; flavour; flavor; taste|condition; state; situation|(state of) health; physical condition|arrangement; assignment; adjustment; handling
+案分;按分;あん分	あんぶん		1	0	proportional division; proportional distribution
+嘉辰;佳辰	かしん		0	0	lucky day; auspicious occasion; happy day
+佳節;嘉節	かせつ		0	0	auspicious occasion
+歌留多;骨牌;加留多;嘉留太;軽板;軽多;賀留多	かるた;カルタ		5	1	karuta; traditional Japanese playing cards
+変わり種;変り種	かわりだね		1	0	something out of the ordinary; variant; variety; exception|person with an unusual character or background; unique figure; exceptional type; eccentric
+綺麗;奇麗;暉麗	きれい;キレイ		5	1	pretty; lovely; beautiful; fair|clean; clear; pure; tidy|completely; entirely
+蔵;倉;庫	くら		7	0	warehouse; storehouse; cellar; magazine
+事々;事事;悉	ことごと		0	0	everything
+粉々;粉粉	こなごな		1	0	in very small pieces
+粉々に砕く;粉粉に砕く	こなごなにくだく	5	0	0	to smash to pieces
+採録;載録	さいろく		1	0	recording; transcription
+三角州;三角洲	さんかくす		0	0	(river) delta
+三景;三軽	さんけい		0	0	three famous beauty spots
+三絃;三弦	さんげん		1	0	shamisen; samisen|sanxian (Chinese lute)|three string instruments (in gagaku; biwa, wagon and sou)|three-stringed instrument
+三々九度;三三九度	さんさんくど		0	0	three-times-three exchange of nuptial cups
+三三五五;三々五々	さんさんごご		1	0	in groups of twos and threes; in small groups
+三嘆;三歎	さんたん		0	0	deep admiration|repeatedly lamenting
+三段跳び;三段跳	さんだんとび		1	0	triple jump; hop, step and jump
+三番鶏;三番鳥	さんばんどり		0	0	third cockcrowing
+締め切り;締切り;締切;〆切;〆切り;乄切り;閉め切り;閉切り	しめきり		7	0	deadline; closing; cut-off; end|cofferdam|closed (door, window, etc.)
+締め切る;閉め切る;〆切る;閉切る;締切る	しめきる	5	6	0	to close up; to shut up (e.g. behind doors)|to cut off (e.g. because a deadline has expired); to close off (e.g. subscription list)
+締め出す;閉め出す	しめだす	5	4	0	to shut out; to bar; to lock out; to exclude
+楽しげ;愉しげ	たのしげ		1	0	happy; cheerful; pleasant
+卵焼き;玉子焼き;たまご焼き;卵焼;玉子焼	たまごやき		1	0	rolled egg; rolled omelette (omelet)|fried egg|frying pan for making rolled eggs
+具に;備に;悉に	つぶさに		0	1	in detail; with great care; completely; fully
+閉じ込む;綴じ込む;綴込む	とじこむ	5	0	0	to (keep on) file
+整う;調う;斉う	ととのう	5	6	0	to be ready; to be prepared; to be arranged|to be in order; to be put in order; to be well-ordered; to be well-proportioned|to be adjusted; to be regulated; to be refined (e.g. of a face)|to be settled (e.g. treaty, contract); to be completed
+乗せる;載せる	のせる	1	7	0	to place on (something)|to give (someone) a ride; to give a lift; to pick up; to help on board|to load (luggage); to carry; to take on board|to send out (on the airwaves, etc.)|to deceive; to take for a ride
+喉;咽;吭	のど;のんど;のみと;のみど;ノド		6	1	throat|singing voice
+褒める;誉める;賞める;称める;讃める	ほめる	1	6	0	to praise; to commend; to compliment; to speak well of
+眉墨;黛	まゆずみ		0	0	eyebrow pencil|blackened eyebrows|(metaphorically) distant mountain range
+三十日;晦日;晦	みそか;つごもり=晦日,晦;みそ=晦;かいじつ=晦日		5	0	last day of the month
+安らう;休らう	やすらう	5	0	0	to rest; to relax
+有利;優利	ゆうり		7	0	advantageous; favourable; better; stronger|profitable; lucrative; gainful; paying
+良い;善い;好い;佳い;吉い;宜い	よい;えい	i	7	0	good; excellent; fine; nice|sufficient; enough; ready; prepared|profitable (deal, business offer, etc.); beneficial|OK; all right; fine; no problem
+来賀;来駕	らいが		0	0	your coming; coming with happy news; your presence
+来々週;来来週	らいらいしゅう		0	0	week after next
+乱獲;濫獲	らんかく		4	0	excessive fishing; overfishing; overhunting; excessive taking
+乱作;濫作	らんさく		0	0	overproduction
+乱伐;濫伐	らんばつ		1	0	reckless deforestation; overcutting of forests
+乱費;濫費	らんぴ		0	0	waste; lavish spending; dissipation
+三味線の駒	しゃみせんのこま		0	0	bridge of shamisen
+安逸;安佚	あんいつ		0	0	(idle) ease; idleness; leisureliness
+蒼惶として;倉皇として	そうこうとして		0	0	in great haste
+玉に瑕;玉にキズ;玉にきず;珠に瑕;玉に疵;珠に疵;珠にきず	たまにきず=玉に瑕,玉にきず,珠に瑕,玉に疵,珠に疵,珠にきず;たまにキズ=玉にキズ		0	0	fly in the ointment; small flaw in otherwise perfect object; only trouble; only fault
+あり合わせ;有り合わせ;あり合せ;有り合せ;有りあわせ	ありあわせ		3	1	on hand; readily available
+有機物	ゆうきぶつ		6	0	organic matter
+有耶無耶	うやむや		5	1	indefinite; hazy; vague; unsettled
+安らぐ	やすらぐ	5	4	0	to feel at ease
+安心感	あんしんかん		4	0	sense of security
+嬉しそう	うれしそう		0	0	delightful; glad-looking
+嘉納	かのう		1	0	accepting with pleasure
+嬉戯	きぎ		0	0	frisking; frolicking; romping; merry play
+落球	らっきゅう		1	0	failing to catch a ball; dropping a ball; flubbing a catch
+落馬	らくば		1	0	falling from a horse
+落着	らくちゃく		1	0	being settled; coming to a conclusion
+落魄	らくはく		0	0	being reduced to poverty; living in poverty; coming down in the world; straitened (reduced) circumstances
+落涙	らくるい		0	0	shedding tears
+安請け合い;安請合い	やすうけあい		0	0	promising without due consideration
+三食賄い付き;三食まかない付き	さんしょくまかないつき		0	0	with three meals served
+按腹	あんぷく		0	0	ventral massage
+安息香	あんそくこう		0	0	benzoin
+裸虫	はだかむし;らちゅう		0	0	caterpillar (esp. hairless)|person with scanty supply of clothes
+閉校	へいこう		1	0	closing a school
+閉山	へいざん		1	0	ending the climbing season; closure of a mountain to climbers|closing a mine; discontinuation of mining
+変転	へんてん		1	0	mutation; change; transition
+有刺鉄線	ゆうしてっせん		0	0	barbed wire
+安芸	あき		4	0	Aki (former province located in the west of present-day Hiroshima Prefecture)
+有機化学	ゆうきかがく		1	0	organic chemistry
+玉座	ぎょくざ		0	0	throne
+有りっ丈;有りったけ	ありったけ		0	1	all that one has; all that there is; the whole
+殉教	じゅんきょう		1	0	martyrdom
+三脚椅子	さんきゃくいす		0	0	three-legged stool
+三頭筋	さんとうきん		0	0	triceps
+	ラングリメン		0	0	wraparound retaining straps worn with the old ski cable bindings
+茉莉花	まつりか		0	0	Arabian jasmine (Jasminum sambac)
+肉離れ	にくばなれ		1	0	pulled or torn muscle
+肉太	にくぶと		0	0	boldface (type)
+肉が付く;肉がつく	ししがつく;にくがつく	5	0	0	to gain (put on) weight
+肉声	にくせい		4	0	natural voice (without a microphone)
+肉体美	にくたいび		0	0	physical beauty
+肉欲;肉慾	にくよく		0	0	lust; lusts of the flesh; animal passions; carnal desires
+雷撃	らいげき		0	0	being struck by lightning; torpedo attack
+雷名	らいめい		0	0	fame; renown; great name
+雷雲	らいうん;かみなりぐも;いかずちぐも		1	0	thundercloud
+落髪	らくはつ		0	0	cutting one's hair before entering a monastery; tonsure
+楽隠居	らくいんきょ		0	0	comfortable retirement
+落日	らくじつ		1	0	setting sun
+落城	らくじょう		0	0	surrender (fall) of a castle
+落命	らくめい		0	0	losing one's life; death
+酪酸	らくさん		0	0	butyric acid
+落選	らくせん		4	0	election loss; rejection
+落飾	らくしょく		0	0	cutting one's hair before entering a monastery; tonsure
+乱行	らんぎょう		0	0	violent conduct; misconduct; dissipation; profligacy
+乱開発	らんかいはつ		0	0	environmentally damaging (indiscriminate) development
+乱気流	らんきりゅう		1	0	(air) turbulence; turbulent air
+乱世	らんせい		1	0	troubled times; turbulent times
+濫造;乱造	らんぞう		1	0	overproduction; careless manufacture; churning out (substandard goods)
+裸出	らしゅつ		0	0	exposure
+炉心	ろしん		4	0	nuclear reactor core
+三親等	さんしんとう		0	0	kinsman of the third degree (of consanguinity)
+楽焼き;楽焼	らくやき		0	0	raku ware; hand-moulded, lead glazed earthenware pottery fired at low temperatures, esp. used in tea ceremony (molded)
+	ランサー		0	0	lancer
+	ランス		3	0	lance
+粉炭	ふんたん;こなずみ;こずみ		0	0	powdered coal; charcoal dust
+吉例	きちれい;きつれい		0	0	festive annual custom
+安息日	あんそくにち;あんそくじつ;あんそくび		1	0	(Judeo-Christian) Sabbath
+唐松;落葉松	からまつ;らくようしょう=落葉松;カラマツ		0	1	(Japanese) larch (Larix leptolepis, Larix kaempferi)
+羅宇	らう;らお		0	0	bamboo pipestem
+恵方;吉方;兄方	えほう;きっぽう=吉方		0	0	favourable direction; favorable direction; lucky direction
+愉悦	ゆえつ		0	0	joy; pleasure; delight
+三次	さんじ		4	0	third|tertiary|cubic (function, equation, etc.); third-order
+三者	さんしゃ		5	0	three persons; three parties
+三種	さんしゅ		4	0	three kinds; three varieties
+三代	さんだい		4	0	three generations; three periods|third generation
+三度;３度;三たび	さんど=三度,３度;みたび=三度,三たび		4	0	three times; thrice|third (musical interval)|many times; over and over again; often; frequently
+三等星;３等星	さんとうせい		0	0	third magnitude star
+三部;３部	さんぶ		4	0	three parts; three copies
+三部作	さんぶさく		4	0	trilogy
+三日月形	みかづきがた		0	0	crescent shape
+	ランチャー		0	0	launcher
+渉猟	しょうりょう		0	0	ranging over or scouting out a territory; searching far and wide (for); reading extensively
+有機体	ゆうきたい		0	0	organic body; organism
+有力者	ゆうりょくしゃ		4	0	influential person; man of importance
+有産階級	ゆうさんかいきゅう		0	0	the propertied class; bourgeoisie
+有徳	うとく;ゆうとく		0	0	virtuous; rich
+有職;有識	ゆうしょく=有職;ゆうそく;ゆうしき=有職;ゆうそこ=有職		1	0	holding a job; being employed
+蘭虫;蘭鋳	らんちゅう;ランチュウ		0	1	ranchu; variety of goldfish
+喉元;のど元	のどもと		0	0	throat
+喉仏;のど仏	のどぼとけ		0	0	laryngeal prominence; Adam's apple
+喉自慢;のど自慢	のどじまん		0	0	singing contest|person proud of their voice
+喉輪	のどわ		0	0	thrust at the opponent's throat
+喉頭炎	こうとうえん		0	0	laryngitis
+喉頭癌	こうとうがん		0	0	cancer of the larynx
+粉本	ふんぽん		0	0	copy; sketch
+粉石鹸	こなせっけん		0	0	soap powder
+粉状	ふんじょう		0	0	pulverized; pulverised; powder(ed)
+粉屋	こなや		0	0	flour dealer|miller|mill
+粉食	ふんしょく		0	0	powdered food|food made from flour
+小糠;粉糠	こぬか		0	0	rice bran
+薄物;羅	うすもの;ら=羅		0	0	lightweight fabric or clothing; silk gauze; thin silk|Latin (language)
+誉望	よぼう		0	0	honor; honour
+瀉血	しゃけつ		0	0	bloodletting; phlebotomy
+黍魚子;吉備奈仔	きびなご;キビナゴ		0	1	silver-stripe round herring (Spratelloides gracilis)
+鶉豆;うずら豆	うずらまめ		0	0	pinto bean; mottled kidney bean
+悉皆	しっかい		0	0	all
+眉目秀麗	びもくしゅうれい		0	0	handsome
+吉相	きっそう		0	0	auspicious appearance; good or lucky omen
+閉止	へいし		0	0	stoppage
+閉廷	へいてい		1	0	adjourning court
+閉居	へいきょ		0	0	shutting oneself up at home
+閉門	へいもん		0	0	closing of a gate|(Edo-period) house confinement
+閉院	へいいん		0	0	adjourning the Diet or an assembly
+閉場	へいじょう		0	0	closing (of a place)
+閉業	へいぎょう		0	0	closing of a business or enterprise
+螺旋階段;らせん階段	らせんかいだん		0	0	spiral staircase
+螺鈿	らでん		0	0	mother-of-pearl
+螺鈿細工	らでんざいく		0	0	mother-of-pearl inlay
+雷火	らいか		0	0	flash of lightning|fire caused by lightning
+雷同	らいどう		0	0	following blindly
+雷神	らいじん		0	0	god of thunder
+雷魚	らいぎょ;ライヒー;ライヒイ		0	0	blotched snakehead (Channa maculata)|northern snakehead (Channa argus)
+雷獣	らいじゅう		0	0	(in Chinese mythology) beast which descends from the sky with a thunderbolt
+磊落;らい落	らいらく		0	0	open-hearted; free and easy; frank; not being bothered by unimportant things
+渉禽類	しょうきんるい		0	0	wading birds
+有孔虫	ゆうこうちゅう		0	0	foraminifer; foraminiferan
+有夫	ゆうふ		0	0	having a husband; being married
+あり切れ;有り切れ;有り布	ありぎれ		0	0	remnants (cloth)
+有心	うしん		0	0	discrimination; historical school of poetic thought|attachment; distractions
+有半	ゆうはん		0	0	half again of a designated unit
+有史	ゆうし		1	0	recorded in history; historical
+有史以来	ゆうしいらい		0	0	since the dawn of history
+有功章	ゆうこうしょう		0	0	medal for merit
+有司	ゆうし		0	0	public servant; government official
+有気音	ゆうきおん		0	0	aspirate; aspirated consonant
+有色	ゆうしょく		0	0	colored; coloured
+有色野菜	ゆうしょくやさい		0	0	brightly colored vegetables; brightly coloured vegetables
+有名税	ゆうめいぜい		0	0	price of fame; penalty of greatness
+有り体;有体	ありてい		0	1	the unvarnished truth
+有余	ゆうよ		0	0	a little more than; a little over; upwards of
+有形文化財	ゆうけいぶんかざい		0	0	tangible cultural properties
+有形財産	ゆうけいざいさん		0	0	tangible assets
+有形無形	ゆうけいむけい		0	0	tangible and intangible; material and spiritual
+有声音化	ゆうせいおんか		0	0	vocalization; vocalisation
+有事	ゆうじ		4	0	emergency
+有事立法	ゆうじりっぽう		0	0	legislation to deal with emergencies
+有価	ゆうか		0	0	valuable (object); negotiable (instrument)
+有効需要	ゆうこうじゅよう		0	0	effective demand
+有卦	うけ		0	0	streak of good luck
+有明;有り明け	ありあけ		0	0	dawn (sometimes esp. in ref. to the 16th day of the lunar month onward)
+有性	ゆうせい		0	0	sexual
+有り金;あり金	ありがね		0	0	money on hand
+ある限り;有る限り	あるかぎり		0	0	all (there is)|as long as there is
+有限花序	ゆうげんかじょ		0	0	definite inflorescence
+有限級数	ゆうげんきゅうすう		0	0	finite series
+有限責任	ゆうげんせきにん		0	0	limited liability
+有り高	ありだか		0	0	amount on hand
+有畜農業	ゆうちくのうぎょう		0	0	farming complemented by raising livestock
+有害食品	ゆうがいしょくひん		0	0	harmful food
+ある時払い;有る時払い;あるとき払い	あるときばらい		0	0	paying loan installments whenever one happens to have money (instalments)
+有配	ゆうはい		0	0	dividend-paying (stock)
+有情	うじょう		0	0	sentient beings|humaneness; compassion
+有視界飛行	ゆうしかいひこう		0	0	visual flight
+有産	ゆうさん		0	0	propertied; monied
+有袋動物	ゆうたいどうぶつ		0	0	a marsupial
+有象無象	うぞうむぞう		0	0	mob; the masses; rabble; riffraff
+有り勝ち;有りがち	ありがち		3	1	frequent; common; usual
+有期	ゆうき		0	0	definite (period or term)
+有期年金	ゆうきねんきん		0	0	fixed-term annuity
+有期刑	ゆうきけい		0	0	definite term (of a prison sentence)
+有るか無きか	あるかなきか		0	1	so slight as to be all but non-existent
+有税	ゆうぜい		1	0	taxable
+有税品	ゆうぜいひん		0	0	taxable goods
+有閑	ゆうかん		0	0	leisured
+有閑階級	ゆうかんかいきゅう		0	0	the leisured class
+有蓋	ゆうがい		0	0	covered; roofed; lidded
+有蓋貨車	ゆうがいかしゃ		0	0	boxcar
+有煙炭	ゆうえんたん		0	0	soft or bituminous coal
+有意的	ゆういてき		0	0	intentional; significant
+有意差	ゆういさ		0	0	significant difference; statistical significance
+有資格者	ゆうしかくしゃ		0	0	licensed or qualified or eligible person
+有鉤条虫	ゆうこうじょうちゅう		0	0	pork tapeworm (Taenia solium)
+有髪	うはつ		0	0	untonsured (monk or priest or nun)
+有線電信	ゆうせんでんしん		0	0	wire telegraph
+有機水銀中毒	ゆうきすいぎんちゅうどく		0	0	organic mercury poisoning
+有機化合物	ゆうきかごうぶつ		1	0	organic compound
+有機的	ゆうきてき		1	0	organic|coordinated; working in a coordinated fashion
+有機農業	ゆうきのうぎょう		0	0	organic farming
+有蹄類	ゆうているい		0	0	ungulates
+有償契約	ゆうしょうけいやく		0	0	an onerous contract; contract made for a consideration
+有職者	ゆうしょくしゃ		0	0	employed person
+有職故実	ゆうそくこじつ		0	0	studies in usages and practices of the ancient court and military households
+有り難み;有り難味;有難み;有難味;ありがた味	ありがたみ		0	1	value; worth; virtue; blessing
+ありがた迷惑;有り難迷惑;有難迷惑	ありがためいわく		0	0	unwelcome favor; unwelcome favour; misplaced kindness
+ありがた涙;有難涙;有り難涙	ありがたなみだ		0	0	tears of gratitude
+有識	ゆうしき		0	0	well-informed; learned
+安山岩	あんざんがん		0	0	andesite
+安心	あんじん		0	0	obtaining peace of mind through faith or ascetic practice
+安死術	あんしじゅつ		0	0	(method of) euthanasia
+安全灯	あんぜんとう		0	0	safety lamp
+安全率	あんぜんりつ		0	0	safety factor
+安全装置	あんぜんそうち		1	0	safety device
+安定成長	あんていせいちょう		0	0	stable growth
+安定板	あんていばん		0	0	stabilizing fin
+安定恐慌	あんていきょうこう		0	0	stabilization crisis; stabilisation crisis
+安定感	あんていかん		0	0	sense of stability
+安定操作	あんていそうさ		0	0	stabilizing (stock) transaction
+安固	あんこ		0	0	secure; solid; stable
+安保条約	あんぽじょうやく		0	0	security treaty (esp. US-Japan Security Treaty)
+安座;安坐	あんざ		0	0	sitting calmly; sitting comfortably; sitting cross-legged|being at ease; being content
+安息香酸	あんそくこうさん		0	0	benzoic acid
+安楽椅子;安楽いす	あんらくいす		0	0	easy chair; armchair
+按手礼	あんしゅれい		0	0	(Protestant) laying on of hands; ordination
+洛内	らくない		0	0	in Kyoto or the capital
+洛外	らくがい		0	0	outside Kyoto or the capital
+落下傘部隊	らっかさんぶたい		0	0	paratroops
+落手	らくしゅ		0	0	receive
+落札値	らくさつね		0	0	contract price
+落体	らくたい		0	0	falling body
+落花	らっか		0	0	falling petals
+落花生	らっかせい;ラッカセイ		1	0	peanut (Arachis hypogaea); groundnut
+落胤	らくいん		0	0	nobleman's illegitimate child
+落莫	らくばく		0	0	desolate; dreary; lonesome
+落第生	らくだいせい		0	0	failed student; student required to repeat a year
+落第点	らくだいてん		0	0	failing mark; failing grade
+落雁	らくがん		0	0	rakugan; dry confection of starch (e.g. rice, soy or barley flour) and sugar, mixed and pressed into a pattern|geese alighting
+落葉樹	らくようじゅ		1	0	deciduous tree
+落掌	らくしょう		0	0	receive
+落陽	らくよう		0	0	setting sun
+落潮	らくちょう		0	0	low tide; decline
+落籍	らくせき		0	0	lack of registration (in the census register)|buying a geisha or prostitute her contractual freedom
+争議行為	そうぎこうい		0	0	direct action; strike
+争議権	そうぎけん		0	0	right to strike
+欄間	らんま		0	0	(in Japanese architecture) transom
+爛熟期	らんじゅくき		0	0	one's full maturity
+爛々;爛爛	らんらん		0	0	glaring; flaming; fiery; blazing
+ラシャ紙;羅紗紙	ラシャがみ=ラシャ紙;らしゃがみ=羅紗紙		0	0	flock paper
+羅針儀	らしんぎ		0	0	compass
+羅針盤座;らしんばん座	らしんばんざ		0	0	Pyxis (constellation); the Compass Box
+球乗り;玉乗り	たまのり		0	0	balancing on a ball
+眉庇;目庇	まびさし		0	0	visor; eyeshade
+三叉神経	さんさしんけい		0	0	trigeminal nerve
+三叉神経痛	さんさしんけいつう		0	0	trigeminal neuralgia
+三下	さんした		0	0	petty underling; small fry
+三下奴	さんしたやっこ		0	0	petty underling; small fry
+三分	さんぷん		0	0	three minutes
+三日間;３日間	みっかかん		0	0	three days
+三民主義	さんみんしゅぎ		0	0	(Sun Yat-sen's) Three Principles of the People
+三年;３年	さんねん		3	0	three years
+三回忌	さんかいき		1	0	second anniversary of a death
+三角比	さんかくひ		0	0	trigonometric ratio
+三角点	さんかくてん		0	0	triangulation point
+三角柱	さんかくちゅう		0	0	triangular prism
+三角座	さんかくざ		0	0	Triangulum (constellation); the Triangle
+三角貿易	さんかくぼうえき		0	0	trilateral trade
+三角旗	さんかくき		0	0	triangular pennant
+三角翼	さんかくよく		0	0	delta wing
+三杯酢	さんばいず		0	0	vinegar, soy sauce and mirin (or sugar) mixed in roughly equal proportions
+三重苦	さんじゅうく		0	0	triple handicap (esp. blindness, deafness and mutism)
+三冠王	さんかんおう		1	0	winner of triple crown
+三冠馬	さんかんば		4	0	winner of Japan's three main horse races
+三段目	さんだんめ		1	0	third lowest division
+三つ指	みつゆび		0	0	bowing while pressing three fingers of each hand on floor
+三指鴎	みつゆびかもめ		0	0	black-legged kittiwake
+三連	さんれん		0	0	three-stranded
+三連符	さんれんぷ		0	0	triplet
+三連勝	さんれんしょう		0	0	three wins in a row
+三つ葉;三葉	みつば;ミツバ		0	1	mitsuba (Cryptotaenia japonica); Japanese honewort; Japanese honeywort; Japanese chervil|three-leaved; trefoil
+三斑鶉;三府鶉	みふうずら;ミフウズラ		0	1	barred button quail (Turnix suscitator)
+三すくみ;三竦み	さんすくみ		0	0	three-way deadlock
+三等賞;３等賞	さんとうしょう		0	0	third prize
+三等親;３等親	さんとうしん		0	0	third degree of kinship
+三つ編み	みつあみ		0	0	braid (hair, cord. etc.); plait
+藍綬褒章	らんじゅほうしょう		1	0	Medal with Blue Ribbon
+濫入	らんにゅう		0	0	enter without permission
+濫觴	らんしょう		0	0	source; beginning; origin
+蔵元;倉本	くらもと		1	0	brewery (sake, soy); brewer
+鸞輿	らんよ		0	0	imperial conveyance
+卵生動物	らんせいどうぶつ		0	0	oviparous animal
+卵胎生	らんたいせい		0	0	ovoviviparity
+卵酒;たまご酒;玉子酒	たまござけ		0	0	eggnog (made with sake)
+卵膜	らんまく		0	0	egg membrane
+乱入者	らんにゅうしゃ		0	0	intruder
+乱切り	らんぎり		0	0	chopping (vegetables) into chunks
+乱反射	らんはんしゃ		0	0	diffuse reflection; diffused reflection; irregular reflection
+乱心者	らんしんもの		0	0	mentally deranged person; lunatic
+乱打	らんだ		1	0	hitting; battering
+乱臣	らんしん		0	0	traitor
+乱売	らんばい		4	0	underselling; panic selling
+乱泥流	らんでいりゅう		0	0	turbidity current
+乱杭;乱杙	らんぐい		0	0	palisade; stakes planted at irregular angles and intervals as a defensive barrier
+乱杭歯	らんぐいば		0	0	uneven teeth
+乱取り;乱捕り;乱取;乱捕	らんどり		1	0	randori (freestyle judo training)
+乱軍	らんぐん		1	0	melee
+乱射乱撃	らんしゃらんげき		0	0	random shooting
+乱倫	らんりん		0	0	immorality
+乱酒	らんしゅ		0	0	drunken spree or frenzy
+乱流	らんりゅう		0	0	(air) turbulence
+乱掘	らんくつ		0	0	over-mining (of coal)
+乱麻	らんま		0	0	anarchy; chaos
+乱酔	らんすい		0	0	dead drunk
+乱診乱療	らんしんらんりょう		0	0	unnecessary medical tests and treatments
+乱雲	らんうん		0	0	rain cloud
+乱数表	らんすうひょう		0	0	table of random numbers
+乱戦	らんせん		1	0	melee
+乱痴気騒ぎ	らんちきさわぎ		0	0	boisterous merrymaking; racket; spree
+乱髪	らんぱつ		0	0	unkempt hair
+乱層雲	らんそううん		0	0	nimbostratus
+乱読;濫読	らんどく		1	0	indiscriminate reading; unsystematic reading; desultory reading; reading at random
+乱撃	らんげき		0	0	random shooting
+乱暴者	らんぼうもの		0	0	thug; hooligan
+乱調	らんちょう		4	0	confusion
+乱調子	らんちょうし		0	0	confusion
+埒外	らちがい		0	0	out of bounds; beyond the pale
+埒内	らちない		0	0	within bounds; within the pale
+裸子植物	らししょくぶつ		0	0	gymnosperm; gymnospermous plant
+裸身	らしん;はだかみ		0	0	naked body|naked sword
+裸体主義	らたいしゅぎ		0	0	nudism
+裸像	らぞう		0	0	nude (figure, painting, statue)
+裸線	はだかせん;らせん		0	0	uninsulated electrical wire; open-wire line; bare wire; bare conductor
+漉し紙;こし紙;漉紙	こしがみ		0	0	filter paper
+肉入れ	にくいれ		0	0	ink-pad case
+肉切り包丁;肉切り庖丁	にくきりぼうちょう		0	0	carving knife; butcher's knife; cleaver; meat chopper
+肉付き;肉づき	にくづき;ししつき=肉付き		0	0	bodily build; degree of fleshiness
+肉付け;肉づけ	にくづけ		1	0	fleshing out; modeling; modelling
+肉用種	にくようしゅ		0	0	animal bred for its meat
+肉池	にくち		0	0	stamp pad holder
+肉体労働	にくたいろうどう		1	0	manual or physical labor; manual or physical labour
+肉体的	にくたいてき		4	0	bodily; physical; corporeal|sexual; sensual; of the flesh
+肉芽	にくが;にくげ		0	0	granulation; granulation tissue; proud flesh|bulbil
+肉的	にくてき		0	0	physical; fleshly; corporal
+肉界	にくかい		0	0	physical or sensual world
+肉食獣	にくしょくじゅう		0	0	carnivore; carnivorous animal
+肉細	にくぼそ		0	0	lightfaced (type)
+肉弾	にくだん		1	0	human bullet
+肉弾戦	にくだんせん		0	0	warfare in which soldiers fling themselves at the enemy; hand-to hand combat
+肉感	にっかん;にくかん		0	0	sexual feeling; carnal desire|physical feeling
+肉感的	にっかんてき;にくかんてき		0	0	sensual; sexy; voluptuous
+肉質	にくしつ		1	0	fleshiness|meat quality
+肉鍋	にくなべ		0	0	meat-based hot pot|pan or pot for cooking meat
+肉襦袢;肉じゅばん;肉ジュバン;肉じばん;肉ジバン	にくじゅばん=肉襦袢,肉じゅばん;にくジュバン=肉ジュバン;にくじばん=肉襦袢,肉じばん;にくジバン=肉ジバン		0	0	flesh-colored leotards; flesh-coloured leotards
+玉子丼;卵丼	たまごどんぶり;たまどん		0	0	bowl of rice topped with egg
+玉手箱;たまて箱	たまてばこ		0	0	Urashima's casket (in the story of Urashima Tarō); Pandora's box|one's closely guarded treasure
+玉の汗	たまのあせ		0	0	beads of sweat
+玉串;玉籤;玉ぐし	たまぐし;たまくし=玉串,玉籤		0	0	branch of a sacred tree (esp. sakaki) with paper or cotton strips attached (used as an offering)|sakaki (species of evergreen sacred to Shinto, Cleyera japonica)
+玉体	ぎょくたい		0	0	the Emperor's person or presence
+玉杯	ぎょくはい		0	0	jade cup
+玉垣	たまがき		0	0	fence around a shrine
+玉屋	たまや		0	0	jeweler
+玉音	ぎょくおん;ぎょくいん		1	0	the Emperor's voice|beautiful voice; beautiful sound
+玉将;玉將	ぎょくしょう		0	0	king (of the junior player)
+玉菜	たまな		0	0	cabbage
+玉軸受け	たまじくうけ		0	0	ball bearings
+玉の緒	たまのお		0	0	bead string; thread of life
+玉鴫	たましぎ;タマシギ		0	1	painted snipe (Rostratula benghalensis)
+玉髄	ぎょくずい		0	0	chalcedony
+玉藻	たまも		0	0	seaweed
+来迎	らいごう		1	0	the coming of Amida Buddha to welcome the spirits of the dead
+来期	らいき		0	0	next term
+来演	らいえん		0	0	coming to perform
+岩魚;嘉魚	いわな;イワナ		0	1	char; charr
+老酒	ろうしゅ;ラオチュー;ラオチュウ		0	0	fermented Chinese alcoholic beverage (esp. Shaoxing wine)|old alcohol
+変曲点	へんきょくてん		0	0	inflection point
+変わり身	かわりみ		1	0	change of attitude (stance, position)|lightness of foot; ability to dodge out of the way of an attack
+変位電流	へんいでんりゅう		0	0	displacement current
+変型	へんけい		0	0	variety; variation
+変哲	へんてつ		1	0	something unusual; something odd; something out of the ordinary
+変速装置	へんそくそうち		0	0	gearbox
+変動為替相場制	へんどうかわせそうばせい		0	0	floating exchange rate system; flexible exchange rate system
+変温動物	へんおんどうぶつ		0	0	poikilotherm
+変説	へんせつ		0	0	change of opinion
+礼拝堂	れいはいどう;らいはいどう		0	0	chapel; place of worship (esp. Christian)|place of worship (esp. Buddhist and Shinto)
+炉辺	ろへん		0	0	fireside
+炉辺談話	ろへんだんわ		0	0	fireside chat
+炉棚	ろだな		0	0	mantelpiece
+楽土	らくど		0	0	paradise
+楽寝	らくね		0	0	comfortable rest or sleep
+楽楽;楽々	らくらく		1	0	comfortably; easily
+楽観主義	らっかんしゅぎ		0	0	optimism
+烏天狗;鴉天狗	からすてんぐ		0	0	small, crow-billed tengu
+有り合う	ありあう	5	0	0	to happen to be present
+有無相通じる	うむあいつうじる	1	0	0	to help each other; to complement
+ライフル銃	ライフルじゅう		0	0	rifle
+ライ麦	ライむぎ;ライムギ		0	0	rye (Secale cereale)
+藍晶石	らんしょうせき		0	0	cyanite; kyanite
+有尾類	ゆうびるい		0	0	urodeles (tailed amphibians)
+有り難く頂く;有り難くいただく	ありがたくいただく	5	0	1	to accept (a thing) with thanks
+安全を図る	あんぜんをはかる	5	0	0	to provide for safety
+安定した	あんていした		0	0	steady; stable; calm; firm
+安保理	あんぽり		0	0	UN Security Council
+按摩膏	あんまこう		0	0	massaging plaster
+有為	うい		1	0	perpetual change caused by karma; vicissitudes of life; that which is made
+変え	かえ		1	0	changing; change
+嘉言善行	かげんぜんこう		0	0	good words and good deeds
+玉瑛	ぎょくえい		0	0	crystal; transparent gem
+玉顔	ぎょくがん		0	0	imperial face
+玉章	ぎょくしょう		0	0	your letter; excellent composition
+玉整理	ぎょくせいり		0	0	liquidation of speculative accounts
+玉代	ぎょくだい		0	0	time charge for a geisha
+玉稿	ぎょっこう		0	0	your manuscript
+粉々になる;粉粉になる	こなごなになる	5	0	0	to break into fragments; to go to pieces
+三悪趣	さんあくしゅ;さんなくしゅ;さんまくしゅ		0	0	the world of hungry spirits and the world of animals; three evil worlds hell
+三岐代表	さんぎだいひょう		0	0	representative of Gifu and Mie prefectures
+三国志	さんごくし		0	0	Records of the Three Kingdoms; Annals of the Three Kingdoms
+三舎を避ける	さんしゃをさける	1	0	0	to keep one's distance from someone (due to fear or because that person is superior)
+三蔵	さんぞう		0	0	three branches of Buddhist sutras
+三尊仏	さんぞんぶつ		0	0	Buddha triad; image of a Buddha attended by two Bodhisattvas
+三度の和音	さんどのわおん		0	0	common chord; triad
+三眠蚕	さんみんかいこ		0	0	three-molt silkworm
+締まり;閉まり;締り	しまり		1	0	closing; shutting|firmness; tightness; discipline; control
+殉難者	じゅんなんしゃ		0	0	victim; martyr
+斉家	せいか		0	0	governing one's family
+肉の厚い	にくのあつい	i	0	0	thick (esp. of muscles, wood, leaves, etc.)
+喉を潤す;のどを潤す;喉をうるおす	のどをうるおす	5	0	0	to appease one's thirst; to wet one's whistle
+粉壁	ふんぺき		0	0	white wall
+閉幕となる	へいまくとなる	5	0	0	to come to a close (end)
+閉路	へいろ		0	0	closed circuit
+変ホ長調	へんホちょうちょう		0	0	E flat major
+茉莉	まつり;マツリ		0	1	Arabian jasmine (Jasminum sambac)
+三柱の神	みはしらのかみ		0	0	the three main gods: Amaterasu Omikami, Tsukuyomi no Mikoto and Susano-o no Mikoto; three precious children
+安く	やすく		0	0	inexpensively
+安く上がる;安くあがる	やすくあがる	5	0	0	to cost little; to come cheap
+安く上げる;安くあげる	やすくあげる	1	0	0	to make it less expensive
+安くつく;安く付く	やすくつく	5	0	0	to be cheap; to be inexpensive
+安く譲る	やすくゆずる	5	0	0	to sell (a thing) cheap
+安月給	やすげっきゅう		0	0	low salary
+有為の材	ゆういのざい		0	0	able person; person of talent
+有衆	ゆうしゅう		0	0	the multitudes; the people
+有力馬	ゆうりょくば		0	0	hopeful (promising or strong) candidate
+愉色	ゆしょく		0	0	cheerful expression; pleased look
+来由	らいゆ		0	0	origin; cause
+楽に暮らす	らくにくらす	5	0	0	to live in comfort
+埒があかない;埒が明かない;らちが明かない	らちがあかない;ラチがあかない	i	0	0	make no progress; remain unsettled
+羅方位	らほうい		0	0	compass bearing
+羅北	らほく		0	0	compass north
+嵐気	らんき		0	0	mountain mist; mountain air
+蘭栽培法	らんさいばいほう		0	0	orchidology
+蘭人	らんじん		0	0	Dutch people
+乱を起こす	らんをおこす	5	0	0	to rise in rebellion
+炉床	ろしょう		0	0	hearth
+炉を囲む	ろをかこむ	5	0	0	to sit around the fire
+三軸	さんじく		0	0	triaxial
+三軸圧縮試験	さんじくあっしゅくしけん		0	0	triaxial compression test
+三軸圧縮試験機	さんじくあっしゅくしけんき		0	0	triaxial compression apparatus
+三軸試験	さんじくしけん		0	0	triaxial test
+三軸室	さんじくしつ		0	0	triaxial cell
+載荷	さいか		0	0	loading; load
+変位制御	へんいせいぎょ		0	0	displacement controlled
+変調器	へんちょうき		0	0	modulator
+裸婦画	らふが		0	0	nude (painting)
+玉音盤	ぎょくおんばん		0	0	recording disc (of the Imperial surrender message)
+	レイピア;レーピア;ラピアー		0	0	rapier
+	ラベンダー		0	0	lavender
+	ライトニング		0	0	lightning
+喉の痛み;のどの痛み	のどのいたみ		0	0	sore throat
+安定状態	あんていじょうたい		0	0	steady state; stable state
+変形規則	へんけいきそく		0	0	transformational rule
+変形生成統語論	へんけいせいせいとうごろん		0	0	transformational generative syntax
+変形部門	へんけいぶもん		0	0	transformational component
+有限状態文法	ゆうげんじょうたいぶんぽう		0	0	finite-state grammar
+玉	ぎょく		0	0	precious stone (esp. jade)|egg (sometimes esp. as a sushi topping)|stock or security being traded; product being bought or sold|position (in finance, the amount of a security either owned or owed by an investor or dealer)|geisha
+３０;三十;三〇;参拾;卅;丗	さんじゅう;みそ		5	0	thirty; 30
+変成器	へんせいき		0	0	(impedance) transformer
+	ランコン		0	0	lunchtime concert
+ラ欄	ラらん		0	0	radio listings
+	ライスカレー;ライス・カレー		0	0	curry and rice
+	ラインダンス;ライン・ダンス		0	0	revue dance performed in a line; line dance
+	ラッキーセブン;ラッキー・セブン		0	0	lucky seventh (inning); seventh-inning stretch
+	ラップスカート		0	0	wraparound skirt
+	ラブチェア;ラブチェアー;ラブ・チェア;ラブ・チェアー		0	0	love seat; love chair
+	ラムネ		0	0	ramune; type of lemon soda sold in a Codd-neck bottle|compressed tablet candy
+	ランニングシャツ;ランニング・シャツ		0	0	athletic-style shirt; running vest
+変換済み	へんかんずみ		0	0	(something) converted
+殉職者	じゅんしょくしゃ		0	0	person who has died at his post (in the performance of his duties)
+倉庫番	そうこばん		0	0	warehouseman; storekeeper
+肉体関係	にくたいかんけい		0	0	sexual relations; physical relations; carnal relations
+肉片	にくへん		0	0	piece of meat; cut of meat
+閉会式	へいかいしき		0	0	closing ceremony
+愉快犯	ゆかいはん		0	0	crime committed for fun; criminal who takes delight in people's reaction to his crimes
+有価物	ゆうかぶつ		0	0	valuables
+有害物質	ゆうがいぶっしつ		0	0	toxic substance
+有機農法	ゆうきのうほう		0	0	organic agriculture (farming)
+有機肥料	ゆうきひりょう		1	0	organic fertilizer; organic fertiliser
+有限集合	ゆうげんしゅうごう		0	0	finite set
+有効期間	ゆうこうきかん		0	0	term of validity; period for which something is valid (e.g. ticket)
+有効打	ゆうこうだ		0	0	telling blow
+有罪判決	ゆうざいはんけつ		0	0	guilty verdict; judgment of guilty (judgement)
+有性生殖	ゆうせいせいしょく		0	0	sexual reproduction; zoogamy
+有声子音	ゆうせいしいん		0	0	voiced consonant
+有線通信	ゆうせんつうしん		0	0	cable communications
+有望株	ゆうぼうかぶ		0	0	hopeful stock (share)
+有名校	ゆうめいこう		0	0	famous school or university
+有理関数	ゆうりかんすう		0	0	rational function
+有料駐車場	ゆうりょうちゅうしゃじょう		0	0	toll parking lot; toll car park
+落選者	らくせんしゃ		0	0	unsuccessful candidate
+三国人	さんごくじん;さんこくじん		0	0	national of a third country|foreigner resident in Japan (esp. Chinese and Korean)
+	ラット		0	0	rat (esp. laboratory or pet)
+三悪道	さんあくどう;さんなくどう;さんまくどう		0	0	the world of hungry spirits and the world of animals; three evil worlds hell
+三分の一;３分の１	さんぶんのいち		0	0	one third; a third part
+安全基準	あんぜんきじゅん		0	0	safety standards
+三和音	さんわおん		0	0	triad
+等しく;斉しく;均しく	ひとしく		0	0	equally; evenly; similarly; alike|just as ...; as soon as ...; the moment (that) ...; immediately upon ...
+変針	へんしん		0	0	veering
+有りとあらゆる;有りと有らゆる	ありとあらゆる		3	1	every conceivable; every single; every possible; all kinds of
+ラスパイレス指数	ラスパイレスしすう		0	0	Laspeyres index
+アヘン戦争;阿片戦争;鴉片戦争	アヘンせんそう=アヘン戦争;あへんせんそう=阿片戦争,鴉片戦争		0	0	Opium War (1840-42)
+ラーメン橋	ラーメンきょう		0	0	rigid-frame bridge
+ラーメン構造	ラーメンこうぞう		0	0	Rahmen; rigid-frame structure
+ライセンス生産	ライセンスせいさん		0	0	license production; licence production
+ライデン瓶	ライデンびん		0	0	Leyden jar
+ライトウエルター級	ライトウエルターきゅう		0	0	light welterweight
+ライトフライ級	ライトフライきゅう		0	0	light flyweight
+ライトヘビー級	ライトヘビーきゅう		0	0	light heavyweight
+ライトミドル級	ライトミドルきゅう		0	0	light middleweight
+ライト級	ライトきゅう		0	0	lightweight (e.g. boxing)
+ライフル射撃競技	ライフルしゃげききょうぎ		0	0	rifle-shooting competition; rifle-shooting contest
+ライラック色	ライラックいろ		0	0	lilac (color, colour)
+ライン組織	ラインそしき		0	0	line organization; line organisation
+ラウリン酸	ラウリンさん		0	0	lauric acid
+ラジウム泉	ラジウムせん		0	0	radium spring
+ラジウム療法	ラジウムりょうほう		0	0	radium therapy
+ラセミ化	ラセミか		0	0	racemization; racemisation
+ラセミ体	ラセミたい		0	0	racemic body
+ラセミ分割	ラセミぶんかつ		0	0	chiral resolution; optical resolution; racemic resolution
+ラタン家具	ラタンかぐ		0	0	rattan furniture
+ラテンアメリカ音楽	ラテンアメリカおんがく		0	0	Latin music
+ラフィア椰子	ラフィアやし;ラフィアヤシ		0	0	raffia palm (Raphia spp.)
+ラベンダー色	ラベンダーいろ		0	0	lavender
+ラマルク説	ラマルクせつ		0	0	Lamarckism
+ラム酒	ラムしゅ		0	0	rum
+安全ガラス	あんぜんガラス		0	0	safety glass
+安全ピン	あんぜんピン		1	0	safety pin
+安全衛生教育	あんぜんえいせいきょういく		0	0	safety education
+安全係数	あんぜんけいすう		0	0	safety factor
+安全剃刀	あんぜんかみそり		0	0	safety razor
+安全標識	あんぜんひょうしき		0	0	safety mark
+安全帽	あんぜんぼう		0	0	safety helmet; crash helmet; hard hat
+安定株主	あんていかぶぬし		0	0	strong stockholder
+安定陸塊	あんていりくかい		0	0	stable land-mass
+楽あれば苦あり;楽有れば苦有り	らくあればくあり		0	0	after pleasure comes pain; there is no pleasure without pain; there is no rose without a thorn; take the good with the bad
+安全保障会議	あんぜんほしょうかいぎ		0	0	Security Council of Japan
+落綿	らくめん		0	0	cotton waste
+落筆	らくひつ		0	0	initial brush stroke in calligraphy
+	ライトビール;ライト・ビール		0	0	light beer
+	ラプチャーディスク		0	0	rupture disk (type of safety valve)
+嬉し泣き;うれし泣き;嬉泣き;嬉泣	うれしなき		0	0	weeping for joy; crying with happiness
+乱菊	らんぎく		0	0	pattern made from chrysanthemums with disordered petals, esp. used on family crests
+三本立て;３本立て	さんぼんだて		0	0	triple feature (e.g. movie)
+楽チン;楽ちん	らくチン=楽チン;らくちん=楽ちん;ラクチン		0	0	easy-peasy; easy; simple|pleasant; comfortable; comfy
+喉ちんこ	のどちんこ;ノドチンコ		0	1	uvula
+玉筋魚	いかなご;イカナゴ		0	1	Japanese sand lance (Ammodytes personatus); Pacific sandeel
+有意義に過ごしてください;有意義に過ごして下さい	ゆういぎにすごしてください		0	0	have a good time!
+変換ミス	へんかんミス		0	0	selecting the wrong kanji (when typing); kanji typo; misconversion
+	ライセンシング		0	0	licensing
+	ライフライン		0	0	(essential) utilities|lifeline
+ライム病	ライムびょう		0	0	Lyme disease
+	ラッゲージ		0	0	luggage; baggage
+安定多数	あんていたすう		0	0	stable majority
+粉飾決算	ふんしょくけっさん		0	0	fraudulent accounting; window-dressing settlement of accounts; creative accounting
+変性疾患	へんせいしっかん		0	0	degenerative disease
+有機ゴミ	ゆうきゴミ		0	0	organic waste
+有機汚染物質	ゆうきおせんぶっしつ		0	0	organic pollutant
+有機水銀	ゆうきすいぎん		0	0	organic mercury
+有権解釈	ゆうけんかいしゃく		0	0	authoritative interpretation (of a law); binding interpretation
+有効成分	ゆうこうせいぶん		0	0	active ingredient
+有罪答弁	ゆうざいとうべん		0	0	guilty plea
+有線テレビ	ゆうせんテレビ		0	0	closed-circuit television|community antenna television; CATV|pay TV
+炉心溶融;炉心熔融	ろしんようゆう		0	0	core meltdown; meltdown; nuclear reactor core meltdown
+抉じ開ける;こじ開ける	こじあける	1	0	0	to wrench open; to prize open; to pick (lock)
+有り有り;在り在り	ありあり		0	1	clearly; distinctly; vividly
+あり触れる;有り触れる;有触れる	ありふれる	1	0	1	to be common
+来年度	らいねんど		0	0	next year; next fiscal year
+埒;埓	らち;らっち		0	0	bounds; limits|boundary fence (esp. of horse-riding ground)
+羅刹	らせつ		0	0	rakshasa; man-eating demon in Hinduism and Buddhism
+渉外係	しょうがいがかり		0	0	liaison officer; public relations man
+三言	みこと		0	0	three words
+殉じる	じゅんじる	1	0	0	to sacrifice oneself; to die a martyr
+	ラブホ		0	0	love hotel
+羅紗綿;羅紗緬	らしゃめん		0	0	foreigner's mistress
+三項演算子	さんこうえんざんし		0	0	ternary operator; conditional operator
+三つ巴の戦い;三つどもえの戦い	みつどもえのたたかい		0	0	playoff for the tournament win with three wrestlers participating
+三つ巴戦	みつどもえせん		0	0	playoff for the tournament win with three wrestlers participating
+三賞	さんしょう		0	0	three special awards for wrestlers at the end of a tournament
+三役格	さんやくかく		0	0	referee officiating bouts of san'yaku ranked wrestlers
+三段目格	さんだんめかく		0	0	referee officiating the third lowest sumo division
+楽日	らくじつ		0	0	last day of a tournament
+三役揃い踏み	さんやくそろいぶみ		0	0	ritual stomping in unison on the final day of a tournament
+三番稽古	さんばんげいこ		0	0	a row of training matches with the same opponent
+三番出世	さんばんしゅっせ		0	0	newly recruited wrestlers in the third round of presentation after mae-zumo
+翌檜;翌桧;羅漢柏	あすなろ;らかんはく=羅漢柏;アスナロ		0	1	hiba false arborvitae (species of cypress, Thujopsis dolabrata)
+眉唾;眉つば	まゆつば		0	0	dubious tale; cock-and-bull story; questionable information|taking care not to be fooled
+	ランファン		0	0	lingerie and foundation
+	ラバーカップ;ラバー・カップ		0	0	plunger (for unblocking sinks, toilets, etc.)|rubber cup
+安本丹	あんぽんたん		0	1	fool; idiot
+礼記	らいき		0	0	The Book of Rites; Liji; Li Chi
+喉から手が出る;のどから手が出る;咽から手が出る	のどからてがでる	1	0	0	to want something desperately; to want something (so badly one can taste it)
+閉園	へいえん		0	0	closing of a park (e.g. theme park, botanical garden, etc.)
+	ラムレーズン;ラム・レーズン		0	0	rum raisin; raisins marinated in rum
+こし器;漉し器	こしき		0	0	filter; strainer; colander
+	ラ		0	0	la; lah; 6th note of a major scale in movable-do solfège|A (note in the fixed-do system)
+吉凶禍福	きっきょうかふく		0	0	good and bad fortune, and weal and woe
+三界流転	さんがいるてん		0	0	endless cycle of rebirth through the three worlds of past, present, and future existences
+肉食妻帯	にくじきさいたい		0	0	meat and matrimony (Buddhism); Buddhist priest eating meat dishes and being married
+閉口頓首	へいこうとんしゅ		0	0	being at a complete loss as to what to do; being at one's wit's end; being at a loss for an answer
+有頂天外	うちょうてんがい		0	0	beside oneself with joy; in raptures; in an ecstasy of delight
+落花流水	らっかりゅうすい		0	0	mutual love; the love one shows to another person being returned
+乱筆乱文	らんぴつらんぶん		0	0	(my) poor writing; scribbling; hasty writing
+乱暴狼藉	らんぼうろうぜき		0	0	running amok (amuck); committing an outrage; rampageous behavior
+三環系抗うつ剤	さんかんけいこううつざい		0	0	tricyclic antidepressant
+三環系抗うつ薬	さんかんけいこううつやく		0	0	tricyclic antidepressant
+有らずもがな	あらずもがな		0	1	uncalled for; unnecessary; gratuitous
+有らぬ;在らぬ	あらぬ		0	1	wrong; groundless; false; improper|different; separate; unrelated|unexpected; surprising
+有り難がる	ありがたがる	5	0	1	to be thankful; to feel grateful; to show one's gratitude
+有りもしない	ありもしない	i	0	0	nonexistent; unreal; imaginary; spurious
+有るまじき	あるまじき		0	1	unworthy; unbecoming; improper
+安全圏	あんぜんけん		0	0	safety zone; buffer (e.g. against defeat)
+嬉しがらせ	うれしがらせ		0	0	flattery; adulation; commendation
+抉れる;刳れる	えぐれる	1	0	1	to be gouged; to be hollowed; to become hollow
+乗す;載す	のす	5	0	0	to place on (something); to take on board; to give a ride to
+有識経験者	ゆうしきけいけんしゃ		0	0	knowledgeable and experienced person
+有用微生物群	ゆうようびせいぶつぐん		0	0	effective microorganisms; EM
+磊々落々;磊磊落落	らいらいらくらく		0	0	openhearted; unaffected; free and easy
+落花紛々;落花紛紛	らっかふんぷん		0	0	blossoms falling in confusion
+安穏無事	あんのんぶじ		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+安否不明	あんぴふめい		0	0	fate (safety) of a person (persons) being unknown
+有情無情	うじょうむじょう		0	0	sentient and nonsentient beings
+有髪俗体	うはつぞくたい		0	0	(a Buddhist monk or priest or nun) without head shaven and not wearing religious garb
+玉砕主義	ぎょくさいしゅぎ		0	0	the principle of honorable death and no surrender
+三者鼎立	さんしゃていりつ		0	0	three parties (forces) opposing one another; three-cornered contest
+三世因果	さんぜいんが		0	0	retribution spanning the three temporal worlds (present, past, future)
+三番勝負	さんばんしょうぶ		0	0	three-game match; three-bout contest; a rubber (in a card game)
+三本勝負	さんぼんしょうぶ		0	0	a set of three bouts; three-game match; three-bout contest
+三文役者	さんもんやくしゃ		0	0	third-rate actor
+閉月羞花	へいげつしゅうか		0	0	charms of a uniquely beautiful woman; great beauty; (so beautiful that) the moon hides and flowers are abashed
+閉門蟄居	へいもんちっきょ		0	0	house arrest; being placed in confinement at home
+変幻出没	へんげんしゅつぼつ		0	0	being protean and elusive; appear and disappear like a phantom
+変身願望	へんしんがんぼう		0	0	obsession with changing one's appearance; desire to change
+変通自在	へんつうじざい		0	0	freely adaptable, very flexible, nimble in adaptation
+三日月眉	みかづきまゆ		0	0	arched eyebrows
+有益無害	ゆうえきむがい		0	0	beneficial and harmless
+有言実行	ゆうげんじっこう		0	0	carrying out one's words; being as good as one's word; making good on one's promise
+有志一同	ゆうしいちどう		0	0	all those interested (in the matter); all those willing; (from) all of us; (from) everyone concerned
+有名無名	ゆうめいむめい		0	0	well-known and unknown; somebodies and nobodies; both famous and humble
+有力候補	ゆうりょくこうほ		0	0	major contender; strong (leading) candidate; front runner
+来世信仰	らいせしんこう		0	0	belief in the next world; belief in the hereafter
+洛中洛外	らくちゅうらくがい		0	0	in and around the city of Kyoto
+落涙滂沱	らくるいぼうだ		0	0	tears streaming down one's cheeks; shedding copious tears
+乱離骨灰;羅利粉灰	らりこっぱい		0	0	being scattered in all directions; being broken up and dispersed
+藍衣社員	らんいしゃいん		0	0	blue-collar; blue-collar worker (employee)
+乱臣賊子	らんしんぞくし		0	0	rebels against one's lord and one's parents; rebellious (treacherous) subject; traitor
+乱脈経営	らんみゃくけいえい		0	0	chaotic (irresponsible) management of a company
+有無を言わせず	うむをいわせず		0	0	peremptorily; willy-nilly; forcibly
+乗っける;載っける	のっける	1	0	0	to place on (something)|to give (someone) a ride; to give a lift; to pick up; to help on board
+閉局	へいきょく		0	0	closing (of a broadcasting station, post office, bureau, etc.)
+	ライフステージ;ライフ・ステージ		0	0	life stage
+三角槭	さんかくかえで		0	0	trident maple (tree) (Acer buergerianum)
+梳く;漉く	すく;とく=梳く	5	0	0	to comb (out); to card; to untangle (hair)
+肉球	にくきゅう		0	0	(sole of the) paw; pad
+三猿主義	さんえんしゅぎ		0	0	the principle of see no evil, hear no evil, speak no evil; the policy of "see-not, hear-not, and speak-not"
+三割自治	さんわりじち		0	0	the "thirty-percent autonomy" of local governments
+三者三様	さんしゃさんよう		0	0	each of the three being different from the other two; each of the three having his (her) own way
+三無主義	さんむしゅぎ		0	0	the "three noes principle" of no drive, no interest, and no sense of responsibility; principle of indolence, indifference, and irresponsibility
+	ラマダン;ラマダーン		0	0	Ramadan (9th month of Muslim calendar); fasting month
+喉越し;のど越し;喉越	のどごし		0	0	feeling of food or drink going down one's throat
+喉越しの良い;喉越しのよい	のどごしのよい	i	0	0	going down smoothly; tasting good going down
+落葉高木	らくようこうぼく		0	0	deciduous tall tree
+落葉喬木	らくようきょうぼく		0	0	deciduous tall tree
+三手楓	みつでかえで;ミツデカエデ		0	1	ivy-leaved maple (Acer cissifolium)
+肉便器	にくべんき		0	0	promiscuous woman
+等	ら		2	1	pluralizing suffix|or so; rough indicator of direction, location, amount, etc.|nominalizing suffix
+変化形	へんかけい		0	0	variation; variant pattern
+変異形	へんいけい		0	0	variation; variant pattern
+肉茎	にっけい;にくけい		0	0	peduncle; pedicle; pedicel|dick; cock
+有道	ゆうどう;ゆうとう		0	0	being good; being virtuous; virtuous person
+ミウラ折り;三浦折り	ミウラおり=ミウラ折り;みうらおり=三浦折り		0	0	Miura map fold; special technique for folding used on some solar panel arrays
+閉架	へいか		0	0	closed-stacks (e.g. in a library); closed shelf system
+三徳包丁	さんとくほうちょう;さんとくぼうちょう		0	0	all-purpose kitchen knife; santoku knife
+眉を開く	まゆをひらく	5	0	0	to feel relieved; to forget about one's troubles; to settle into peace of mind
+安全日	あんぜんび		0	0	safe day (when unprotected sex is less likely to lead to conception)
+ラッセル車	ラッセルしゃ		0	0	(Russell) snowplow; track-clearing vehicle
+	ラノリン		0	0	lanoline; lanolin
+ラマーズ法	ラマーズほう		0	0	Lamaze technique
+ラムサール条約	ラムサールじょうやく		0	0	Ramsar Convention
+	ラルゴ		0	0	largo
+	ランセット		0	0	lancet
+	ランチョンマット;ランチョン・マット		0	0	place mat
+三つどもえの争い;三つ巴の争い	みつどもえのあらそい		0	0	three-cornered battle
+	ラッパー		0	0	wrapper
+辣韮;薤;辣韭	らっきょう;らっきょ;ラッキョウ;ラッキョ		0	1	Japanese leek (Allium chinense); Chinese onion|sour-sweet pickle of Japanese leek
+変動利付債	へんどうりつきさい		0	0	floating rate note
+変わりない;変わり無い	かわりない		0	0	no change; no difference|no unusual events; no accidents; no incidents
+安	やす		0	0	cheap|rash; thoughtless; careless; indiscreet
+	ラリる;らりる	5	0	0	to get high (on drugs); to trip|to slur one's words (as a result of taking sleeping pills, etc.)|to lose one's wits (due to lack of sleep, etc.); to space out; to lose focus
+有機色素	ゆうきしきそ		0	0	organic dye (optical disc media)
+乱	らん		0	0	revolt; rebellion; war
+玉章	たまずさ		0	0	love-letter; precious letter
+肉食鳥	にくしょくちょう		0	0	carnivorous bird
+	ラストシーン;ラスト・シーン		0	0	last scene (e.g. of a movie); closing scene
+ら抜き	らぬき		0	0	'ra'-removed; the practice of dropping the 'ra' in potential forms like 'taberareru'
+ら抜き言葉;ら抜きことば	らぬきことば		0	0	'ra'-removed word (i.e. lacking the 'ra' in potential forms like 'taberareru')
+落下物	らっかぶつ		0	0	falling object; fallen object
+来夏	らいか		0	0	next summer
+安全牌;安全パイ	あんぜんパイ		0	0	safe tile; tile that may be discarded without risking benefiting an opponent|no-risk choice; easily handled person
+嘉祥	かしょう		0	0	Kashō era (848.6.13-851.4.28)
+斉衡	さいこう		0	0	Saikō era (854.11.30-857.2.21)
+安和	あんな;あんわ		0	0	Anna era (968.8.13-970.3.25); Anwa era
+嘉保	かほう		0	0	Kahō era (1094.12.15-1096.12.17)
+嘉承	かしょう		0	0	Kashō era (1106.4.9-1108.8.3)
+嘉応	かおう		0	0	Kaō era (1169.4.8-1171.4.21)
+安元	あんげん		0	0	Angen era (1175.7.28-1177.8.4)
+嘉禄	かろく		0	0	Karoku era (1225.4.20-1227.12.10)
+安貞	あんてい		0	0	Antei era (1227.12.10-1229.3.5)
+嘉禎	かてい		0	0	Katei era (1235.9.19-1238.11.23)
+嘉元	かげん		0	0	Kagen era (1303.8.5-1306.12.14)
+嘉暦	かりゃく		0	0	Karyaku era (1326.4.26-1329.8.29)
+嘉慶	かけい;かきょう		0	0	Kakei era (of the Northern Court) (1387.8.23-1389.2.9); Kakyō era
+嘉吉	かきつ		0	0	Kakitsu era (1441.2.17-1444.2.5)
+安永	あんえい		0	0	An'ei era (1772.11.16-1781.4.2)
+嘉永	かえい		0	0	Kaei era (1848.2.28-1854.11.27)
+安政	あんせい		0	0	Ansei era (1854.11.27-1860.3.18)
+肉食動物	にくしょくどうぶつ		0	0	carnivore
+琉球列島	りゅうきゅうれっとう		0	0	Ryukyu Islands
+琉球諸島	りゅうきゅうしょとう		0	0	Ryukyu Islands; southern chain of the Nansei Islands comprising Okinawa Prefecture
+三光作戦	さんこうさくせん		0	0	Three Alls Strategy; Japanese scorched earth policy during the second Sino-Japanese War
+落慶	らっけい		0	0	celebration of the completion of a temple or shrine's construction
+癩	らい;かったい;かたい		0	1	Hansen's disease; leprosy; leper
+癩菌	らいきん		0	0	Mycobacterium leprae; the bacteria that causes Hansen's disease (leprosy)
+按摩師	あんまし		0	0	masseuse; masseur
+按摩さん	あんまさん		0	0	masseuse; masseur
+らくだ色;駱駝色;ラクダ色	らくだいろ=らくだ色,駱駝色;ラクダいろ=ラクダ色		0	0	camel color
+三重塔	さんじゅうのとう		0	0	three-storied pagoda
+有り丈	ありたけ;ありだけ		0	1	all that one has; all that there is; the whole
+	ライトバース;ライト・バース		0	0	light verse
+	ライトツナ;ライト・ツナ		0	0	light canned tuna
+	ライトツナフレーク		0	0	light flaked canned tuna; light sandwich tuna
+有無を言わさず	うむをいわさず		0	0	peremptorily; willy-nilly; forcibly
+来館	らいかん		0	0	coming to an embassy, theatre, library, etc.
+嬉遊曲	きゆうきょく		0	0	divertimento; divertissement; cassation
+落羽松	らくうしょう		0	1	bald Cypress (Taxodium distichum)
+のど飴;喉飴;ノド飴;喉あめ	のどあめ=のど飴,喉飴,喉あめ;ノドあめ=ノド飴		0	0	throat lozenge; cough drop
+あり得ない;有り得ない;有得ない	ありえない	i	3	1	impossible; unlikely; improbable
+喉元思案	のどもとじあん		0	0	superficial (shortsighted) way of thinking; half-baked (foolish, ill-advised) idea
+	ラップアラウンド		0	0	wrap-around (i.e. sunglasses)
+変態性	へんたいせい		0	0	sexual perversion
+	ラスタファリズム		0	0	Rastafarianism
+	ラスタファリアン		0	0	Rastafarian; Rasta
+有りき	ありき		0	1	based on; originating from
+安可愛;安かわ	やすかわ		0	0	cheap and cute
+三者面談	さんしゃめんだん		0	0	parent and child meeting (with teacher for course, career guidance, etc.)
+	ラブラブ		0	0	lovey-dovey; head-over-heels in love
+三日にあげず;三日に上げず	みっかにあげず		0	0	at very frequent intervals; almost every other day; constantly
+安牌;安パイ	あんパイ;アンパイ		0	0	safe tile; tile that may be discarded without risking benefiting an opponent|no-risk choice; easily handled person
+漉く;抄く	すく	5	0	0	to make something (e.g. paper) from wet, pulpy material by spreading it thin and drying it
+吉牛	よしぎゅう		0	0	Yoshinoya gyudon (beef on rice)
+有志連合	ゆうしれんごう		0	0	Coalition of the Willing (nations who supported America's preemptive strike in Iraq in 2003)
+有志同盟	ゆうしどうめい		0	0	Coalition of the Willing (nations who supported America's preemptive strike in Iraq in 2003)
+閉鎖的	へいさてき		0	0	insular; closed; unsociable; exclusive
+	ラピスラズリ;ラピス・ラズリ		0	0	lapis lazuli
+有りの実	ありのみ		0	0	pear
+ある事ない事;あること無いこと;ある事無い事;有ること無いこと;有る事無い事;あることない事;あること無い事	あることないこと		0	1	mixture of fact and fiction; half-truth
+	ラジャ;ラジャー		0	0	roger; understood; OK
+玉入れ	たまいれ		0	0	ball-toss game, in which balls are thrown into a basket on a high pole (played at sports festivals)
+三度の飯より好き;三度のめしより好き;三度のめしよりすき	さんどのめしよりすき		0	0	very fond of; more fond of than eating; so fond of that someone would rather not eat than go without; more important than three meals a day
+安保理決議	あんぽりけつぎ		0	0	United Nations Security Council Resolution
+三十六計逃げるに如かず;三十六計逃げるにしかず	さんじゅうろっけいにげるにしかず		0	0	the smartest thing in a tight situation is to beat a retreat
+閉塞性動脈硬化症	へいそくせいどうみゃくこうかしょう		0	0	arteriosclerosis obliterans
+安定期	あんていき		0	0	stable period (with ref. to pregnancy, typically from 4th month when the placenta is fully formed, morning sickness usually goes away and risk of miscarriage decreases)
+眉を顰める;眉をひそめる;眉をしかめる	まゆをひそめる=眉を顰める,眉をひそめる;まゆをしかめる=眉を顰める,眉をしかめる	1	0	0	to knit one's brows (in discomfort, unease, disapproval, etc.); to raise one's eyebrows; to frown; to scowl
+琉球音階	りゅうきゅうおんかい		0	0	Okinawan scale (hemitonic pentatonic scale: do, mi, fa, so, ti)
+変異型クロイツフェルトヤコブ病	へんいがたクロイツフェルトヤコブびょう		0	0	variant Creutzfeld-Jakob disease; vCJD|new variant Creutzfeld-Jakob disease; nvCJD
+按針	あんじん		0	0	pilot
+螺旋状;らせん状	らせんじょう		0	0	helical; spiral-shaped
+載	さい		0	0	10^44; hundred tredecillion
+粉末状	ふんまつじょう		0	0	powdered; in powder form
+ラッサ熱	ラッサねつ		0	0	Lassa fever
+変項	へんこう		0	0	variable
+三日ばしか;三日はしか;三日麻疹	みっかばしか=三日ばしか,三日麻疹;みっかはしか=三日はしか,三日麻疹		0	0	rubella; German measles; three day measles
+拉致問題	らちもんだい		3	0	abduction issue (esp. of those Japanese abducted by North Korea)
+ライ症候群	ライしょうこうぐん		0	0	Reye's syndrome
+ラクナ梗塞	ラクナこうそく		0	0	lacunar infarction
+	ラクナ		0	0	lacuna (anatomical cavity or depression)
+ラップ音	ラップおん		0	0	rapping sound (and other sounds when associated with poltergeists)
+有爪動物	ゆうそうどうぶつ		0	0	velvet worm (Onychophora)
+有限責任会社	ゆうげんせきにんがいしゃ;ゆうげんせきにんかいしゃ		0	0	limited liability company (US, Australia, etc.); LLC
+三法印	さんぼういん		0	0	Dharma seals; three marks of existence (suffering, impermanence, non-Self)
+有るべき;在るべき	あるべき		0	1	ideal; desirable; the way something should be; target
+	ラビ		0	0	rabbi
+楽天地	らくてんち		0	0	paradise
+羅鱶	らぶか;ラブカ		0	1	frilled shark (Chlamydoselachus anguineus)
+肉垂れ	にくだれ		0	0	wattle (of a bird's neck)
+三所攻め	みところぜめ		0	0	triple attack force out
+三度目の正直	さんどめのしょうじき		0	0	third time lucky; third time's the charm
+	ラジオグラフィー		0	0	radiography
+有理化;有利化	ゆうりか		0	0	rationalization (modifying part of an irrational expression, esp. denominators, to exclude roots or irrational numbers)
+	ランタナ		0	0	lantana
+閉店時間	へいてんじかん		0	0	closing hours (of a store, restaurant, etc.)
+三角木馬	さんかくもくば		0	0	ridged wooden bench used in SM practices (and in the Edo period for torturing female prisoners)
+三尺下がって師の影を踏まず;三尺さがって師の影を踏まず	さんじゃくさがってしのかげをふまず		0	0	a student must never forget to honor their teacher (honour)
+三尺去って師の影を踏まず	さんじゃくさってしのかげをふまず		0	0	a student must never forget to honor their teacher (honour)
+三歩下がって師の影を踏まず;三歩さがって師の影を踏まず	さんぽさがってしのかげをふまず		0	0	a student must never forget to honor their teacher (honour)
+有毒ガス	ゆうどくガス		0	0	noxious gas; poisonous gas; toxic fumes
+変格活用	へんかくかつよう		0	0	irregular conjugation (declension, inflection); irregular verb
+ラ行変格活用	ラぎょうへんかくかつよう		0	0	irregular conjugation of a limited number of verbs ending in "ru" (in written Japanese)
+ラ変;良変	ラへん		0	0	irregular conjugation of a limited number of verbs ending in "ru" (in written Japanese)
+三日と上げず;三日とあげず	みっかとあげず		0	0	almost every day; constantly
+琉球語	りゅうきゅうご		0	0	Ryukyuan languages
+ラテン文字	ラテンもじ		0	0	Latin alphabet; Latin character
+在り;有り	あり		0	1	existing (at the present moment)|alright; acceptable; passable|to be (usu. of inanimate objects); to have
+	ラバーバンド;ラバー・バンド		0	0	rubber band; rubberband
+	ライセンシー		0	0	licensee
+玉レタス	たまレタス		0	0	iceberg lettuce
+有休	ゆうきゅう		0	0	paid vacation; paid holiday
+三線	さんしん		0	0	sanshin; Okinawan traditional three-stringed instrument; precursor to the shamisen
+卵円窓	らんえんそう		0	0	fenestra ovalis (of the ear)
+卵形嚢	らんけいのう		0	0	utriculus; utricle
+楽は苦の種苦は楽の種;楽は苦の種、苦は楽の種	らくはくのたねくはらくのたね		0	0	there's no pain without pleasure, and there's no pleasure without pain
+安物買いの銭失い	やすものがいのぜにうしない		0	0	you get what you pay for; wasting money on a cheap item
+安全措置	あんぜんそち		0	0	safety measure; safety precaution
+ラッシュ船	ラッシュせん		0	0	lighter aboard ship; LASH
+三人称代名詞	さんにんしょうだいめいし		0	0	third person pronoun
+三日月湖	みかづきこ		0	0	oxbow lake; billabong
+安全情報	あんぜんじょうほう		0	0	safety information; safety bulletin
+三混	さんこん		0	0	combined vaccination for diphtheria, pertussis (whooping cough) and tetanus
+三種混合	さんしゅこんごう		0	0	combined vaccination for diphtheria, pertussis (whooping cough) and tetanus
+三分法	さんぶんほう		0	0	trichotomy
+三大疾病	さんだいしっぺい		0	0	three major diseases (cancer, cerebral stroke, acute myocardial infarction)
+変動費用	へんどうひよう		0	0	variable cost
+トウモロコシ畑;とうもろこし畑;玉蜀黍畑	トウモロコシばたけ=トウモロコシ畑;とうもろこしばたけ=とうもろこし畑,玉蜀黍畑		0	0	corn field; maize field
+三合会	さんごうかい		0	0	Triad (secret Chinese society usually associated with organized crime)
+	ラブバード		0	0	lovebird
+	ラチェット		0	0	ratchet; toothed wheel
+三博士	さんはかせ		0	0	Three Wise Men
+三王礼拝	さんおうれいはい		0	0	Adoration of the Magi
+三重水素	さんじゅうすいそ		0	0	tritium
+	ランタノイド		0	0	lanthanide; lanthanoid
+	ラザホージウム		0	0	rutherfordium (Rf)
+雷酸水銀	らいさんすいぎん		0	0	mercury fulminate
+雷汞;雷こう	らいこう		0	0	mercury fulminate
+閉塞感	へいそくかん		0	0	locked up feeling; cooped up feeling; feeling of entrapment; feeling of hopelessness
+三七人参	さんしちにんじん		0	0	notoginseng (Panax pseudoginseng)
+三酸化クロム	さんさんかクロム		0	0	chromic anhydride (CrO3)
+三酸化硫黄	さんさんかいおう		0	0	sulfur trioxide (SO3)
+有糸分裂	ゆうしぶんれつ		0	0	mitosis
+卵母細胞	らんぼさいぼう		0	0	oocyte
+在るが儘;有るが儘	あるがまま		0	1	in truth; as it is; as you are; in practice
+縉紳;搢紳	しんしん		0	0	person of rank; person of status; ranked official
+三水	さんずい		0	0	kanji "water" radical (radical 85)
+水篶;三篶	みすず		0	1	Sasamorpha borealis (species of bamboo grass unique to Japan)
+懶惰;嬾惰	らんだ;らいだ=懶惰		0	0	lazy; idle|indolence; laziness; sloth; idleness
+三后	さんこう		0	0	Grand Empress Dowager, the Empress Dowager and the Empress Consort
+肉月	にくづき		0	0	kanji "meat" radical at left (looks like "moon" radical, radical 74)
+閉果	へいか		0	0	indehiscent fruit
+襴;裾着	らん=襴;すそつき		0	0	horizontally-wrapped fabric forming the bottom part of some traditional Japanese clothing
+玉偏	たまへん;ぎょくへん		0	0	kanji "jewel" radical at left (radical 96)
+耒	らいすき		0	0	kanji "plow" or "three-branch tree" radical
+安かろう悪かろう	やすかろうわるかろう		0	0	you get what you pay for; cheap and nasty
+閉栓	へいせん		0	0	stopping; corking; capping; closing|disconnecting (e.g. gas supply)
+	ライダースジャケット;ライダース・ジャケット		0	0	racing jacket
+	ラクシュミ		0	0	Lakshmi (consort of Vishnu in Hinduism)
+肉髻	にくけい;にっけい		0	0	ushnisha (protrusion on the top of a buddha's head)
+三毒	さんどく		0	0	the three kleshas that poison the heart of man (desire, ill will and ignorance)
+稲魂;倉稲魂;宇迦魂;宇迦御魂	うかのみたま;うけのみたま;うかたま		0	0	the god of foodstuffs (esp. of rice)
+御食津神;御饌津神;三狐神	みけつかみ;さぐじ		0	0	any god of foodstuffs|Uka-no-Mitama (god of rice)
+三聖	さんせい		0	0	three enlightened men (Buddha, Confucius and Christ; Lao-tzu, Confucius and Buddha; etc.); three sages; three virtuous men|the three most accomplished people (of a particular craft or trade)
+有念	うねん		0	0	contemplation on concrete, tangible things
+	ラムジェット		0	0	ramjet
+	ラムジェットエンジン;ラムジェット・エンジン		0	0	ramjet engine
+三身	さんじん;さんしん		0	0	trikaya (three bodies of the Buddha)
+卵胞刺激ホルモン	らんほうしげきホルモン		0	0	follicle-stimulating hormone; FSH
+眉白	まみじろ;マミジロ		0	1	Siberian thrush (Turdus sibiricus)
+眉白水鶏;眉白秧鶏	まみじろくいな;マミジロクイナ		0	1	white-browed crake (species of rail, Porzana cinerea)
+鶉水鶏;鶉秧鶏	うずらくいな;ウズラクイナ		0	1	corn crake; corncrake; land rail (Crex crex)
+尉鶲;常鶲;上鶲	じょうびたき;ジョウビタキ		0	1	Daurian redstart (Phoenicurus auroreus)
+卵胞期	らんぽうき		0	0	follicular phase; proliferative phase (of the estrous or menstrual cycle)
+喜知次;吉次	きちじ;キチジ		0	1	broadbanded thornyhead (Sebastolobus macrochir); broadfin thornyhead; kichiji rockfish
+喉赤蜂鳥	のどあかはちどり;ノドアカハチドリ		0	1	ruby-throated hummingbird (Archilochus colubris)
+肉団子	にくだんご		0	0	meatball
+肉が減る	にくがへる;ししがへる	5	0	0	to slim down; to lose weight
+肉が落ちる	にくがおちる	1	0	0	to slim down; to lose weight
+肉を付ける	にくをつける	1	0	0	to add meat (or weight); to add substance (to an essay, etc.)
+変形菌	へんけいきん		0	0	myxomycete; slime mold
+卵アルブミン	らんアルブミン		0	0	egg albumin
+粉末冶金	ふんまつやきん		0	0	powder metallurgy
+ＲＡＭ	ラム		0	0	random-access memory; RAM
+洋灯;洋燈	ようとう;ランプ		0	0	lamp
+	ランプシェード		0	0	lampshade
+ランプ芯	ランプしん		0	0	lamp wick
+ＬＡＮ	ラン		0	0	local area network; LAN
+三指樹懶	みゆびなまけもの;ミユビナマケモノ		0	1	three-toed sloth
+	ライソゾーム;リソソーム		0	0	lysosome
+変形文法	へんけいぶんぽう		0	0	transformational grammar
+有色人種	ゆうしょくじんしゅ		0	0	people of color (colour); non-white races
+変形体	へんけいたい		0	0	plasmodium (form within the life cycle of myxomycete slime molds)
+三日熱	みっかねつ		0	0	tertian malaria (causing a fever that recurs every second day)
+三化螟蛾	さんかめいが;サンカメイガ		0	1	yellow stem borer (species of moth, Scirpophaga incertulas)
+三節棍	さんせつこん		0	0	three-section staff
+有櫛動物	ゆうしつどうぶつ		0	0	ctenophore (aquatic invertebrate of the phylum Ctenophora)
+有り気;有りげ	ありげ		0	1	appearing to have; seeming to be
+喉頭蓋	こうとうがい		0	0	epiglottis
+	ライオンタマリン;ライオン・タマリン		0	0	lion tamarin
+ラテン音楽	ラテンおんがく		0	0	Latin-American music
+ラテン帝国	ラテンていこく		0	0	Latin Empire (Constantinople, 1204-1261 CE)
+ラテン文学	ラテンぶんがく		0	0	Latin literature
+ラテン方陣	ラテンほうじん		0	0	Latin square
+ラテン民族	ラテンみんぞく		0	0	Latin peoples; Latin races
+安土時代	あづちじだい		0	0	Azuchi period (first half of the Azuchi-Momoyama period, 1568-1582 CE)
+三国時代	さんごくじだい		0	0	Three Kingdoms period (of Chinese history, 220 CE-280 CE)|Three Kingdoms period (of Korean history, 57 BCE-668 CE)
+３時のおやつ;三時のおやつ;三時のお八つ	さんじのおやつ		0	0	afternoon refreshment; afternoon tea
+三日酔い	みっかよい		0	0	hangover (that still lingers two days after drinking)
+閉殻筋	へいかくきん		0	0	adductor muscle (of a bivalve)
+肉柱	にくちゅう		0	0	adductor muscle (of a bivalve)
+	ランチボックス;ランチ・ボックス		0	0	lunch box
+	ラーメン;ラーマン		0	0	rigid frame
+変性意識状態	へんせいいしきじょうたい		0	0	trance; an altered state of consciousness
+三門徒派	さんもんとは		0	0	Sanmonto sect (of Shin Buddhism)
+閉鎖式	へいさしき		0	0	closed circuit
+閉鎖式リブリーザー	へいさしきリブリーザー		0	0	closed circuit rebreather
+	ライフセーバー		0	0	lifesaver; lifeguard
+粉だに;粉蜱	こなだに;コナダニ		0	0	mold mite (any mite of family Acaridae)
+三国干渉	さんごくかんしょう		0	0	Triple Intervention (diplomatic intervention by Russia, Germany and France over the terms of the Treaty of Shimonoseki)
+安全保障理事会	あんぜんほしょうりじかい		0	0	(UN) Security Council
+三部会	さんぶかい		0	0	Estates General; States-General
+	ラーテル		0	0	ratel (Mellivora capensis)
+	ランクイン;ランク・イン		0	0	placing in a list (top ten, popularity, sales, etc.)
+眉を寄せる	まゆをよせる	1	0	0	to frown; to scowl
+変動費	へんどうひ		0	0	variable cost
+拉致る	らちる;ラチる	5	0	0	to kidnap; to abduct|to force to go to (e.g. an event)
+ラジオ体操	ラジオたいそう		0	0	radio calisthenics
+	ラジオドラマ;ラジオ・ドラマ		0	0	radio drama
+	ラップフィルム;ラップ・フィルム		0	0	cling film; plastic wrap; food wrap
+変異原性	へんいげんせい		0	0	mutagenicity
+肉穂花序	にくすいかじょ		0	0	spadix (inflorescence)
+有翅昆虫類	ゆうしこんちゅうるい		0	0	pterygotes (winged insects)
+有翅類	ゆうしるい		0	0	pterygotes (winged insects)
+有翅昆虫	ゆうしこんちゅう		0	0	pterygote (winged insect)
+斉一説	せいいつせつ		0	0	uniformitarianism
+三平方の定理	さんへいほうのていり		0	0	Pythagorean theorem
+肉蠅	にくばえ;ニクバエ		0	1	flesh fly (any fly of family Sarcophagidae)
+吉	きち;きつ		0	0	good fortune (esp. omikuji fortune-telling result); good luck; auspiciousness|unspecified day of the month (used to obscure the date a letter, invitation, etc. was written)
+粉吹金亀子	こふきこがね;コフキコガネ		0	1	Japanese cockchafer (Melolontha japonica)
+三易	さんえき		0	0	three methods of Chinese divination (Lian Shan of the Xia period, Gui Cang of the Yin period and Zhou Yi of the Zhou period)
+変更届;変更届け	へんこうとどけ		3	0	notification of change; alteration report; registration of modification
+有胞子性乳酸菌	ゆうほうしせいにゅうさんきん		0	0	Bacillus coagulans, species of lactic acid-forming Bacillus bacteria
+	ライトセーバー;ライト・セーバー		0	0	lightsaber; lightsabre; fictional weapon from the Star Wars films
+三倍体	さんばいたい		0	0	triploid
+肉芽腫	にくがしゅ;にくげしゅ		0	0	granuloma
+肉芽組織	にくがそしき;にくげそしき		0	0	granulation tissue; proud flesh
+	ラニーニャ		0	0	La Niña; ocean-atmosphere phenomenon similar to El Niño
+落射照明	らくしゃしょうめい		0	0	epi-illumination; illumination that impinges on the sample from the viewing direction
+変ちくりん	へんちくりん		0	1	strange; weird; queer
+鸞	らん		0	0	luan (mythical Chinese bird)
+鸞鳥	らんちょう		0	0	luan (mythical Chinese bird)
+鸞鏡	らんきょう;らんけい		0	0	mirror with a mythical Chinese bird carved into the back|(in Japan) 9th note of the ancient chromatic scale (approx. A sharp)
+	ラウラミドプロピルベタイン		0	0	lauramidopropyl beitaine (cosmetic ingredient)
+駱駝虫	らくだむし;ラクダムシ		0	1	inocelliid snakefly (any insect of family Inocelliidae)
+	ラバーダック;ラバー・ダック		0	0	rubber duck
+	ライトノベル;ライト・ノベル		0	0	light novel; young-adult illustrated fiction
+	ラノベ;ライノベ		0	0	light novel; young-adult illustrated fiction
+三宝荒神	さんぼうこうじん		0	0	guardian deity of the three jewels (Buddha, Dharma and Sangha)|three-person saddle
+三諦	さんたい;さんだい		0	0	threefold truth (all things are void; all things are temporary; all things are in the middle state between these two) (in Tendai)
+吉田神道	よしだしんとう		0	0	Yoshida Shinto; fusion of Shinto, Buddhism, Confucianism and Taoism stressing traditional Japanese elements
+吉川神道	よしかわしんとう		0	0	Yoshikawa Shinto (Confucianist form of Shinto, stripped of Buddhist influence)
+三重母音	さんじゅうぼいん		0	0	triphthong
+喉	こん;こう		0	0	counter for fish
+三代実録	さんだいじつろく		0	0	Sandai Jitsuroku (sixth of the six classical Japanese history texts)
+三綱	さんごう		0	0	three monastic positions with management roles at a temple
+三綱	さんこう		0	0	three bonds (in Confucianism: master and servant, father and son, husband and wife)
+卵粉	らんぷん		0	0	dried egg powder
+杓れる;決れる;抉れる	しゃくれる	1	0	1	to have an underbite; to have a protruding chin|to be concaved; to have a concave shape
+三革	さんかく		0	0	kakurei, kakuun and kakumei (first, fifth and fifty-eighth years of the sexagenary cycle; times of civil unrest according to Onmyōdō)
+変形生成文法	へんけいせいせいぶんぽう		0	0	transformational generative grammar
+落書き帳;落書帳;落書きちょう	らくがきちょう		0	0	sketchbook
+三人称単数現在	さんにんしょうたんすうげんざい		0	0	third person singular present
+悉曇	しったん		0	0	Siddham (characters)|Siddham studies
+悉曇学	しったんがく		0	0	Siddham studies
+有史以前	ゆうしいぜん		0	0	prehistory
+有利子負債	ゆうりしふさい		0	0	interest-bearing liabilities; interest-bearing debt; debt with interest; liability with interest
+閉体	へいたい		0	0	closed field
+閉区間	へいくかん		0	0	closed interval
+有限生成	ゆうげんせいせい		0	0	finitely generated; of finite type
+有限型	ゆうげんがた		0	0	of finite type
+三焦;三の焦	さんしょう=三焦;みのわた		0	0	san jiao (triple heater; functional metabolic organ in Chinese medicine)
+三光	さんこう		0	0	three non-rain 20-point cards (high-scoring meld)
+三元牌	さんげんパイ;サンユアンパイ		0	0	dragon tiles
+三人称単数	さんにんしょうたんすう		0	0	third person singular
+	ラージサイズ;ラージ・サイズ		0	0	large size (e.g. large portion, etc.)
+三つ子の魂百まで;三つ子の魂百迄	みつごのたましいひゃくまで		0	0	the child is father to the man; the soul of a child of three (is the same) at 100
+三皇五帝	さんこうごてい		0	0	Three Sovereigns and Five Emperors (mythological rulers of ancient China)
+三目並べ	さんもくならべ		0	0	tic-tac-toe; noughts and crosses
+	ライブバンド;ライヴバンド;ライブ・バンド;ライヴ・バンド		0	0	live band
+三省	さんしょう		0	0	three ministries (under the ritsuryo system: Ministries of Civil Services, Health & War)|three departments (in Tang-dynasty China: Secretariat, Chancellory and Dept. of State Affairs)
+三公	さんこう		0	0	three lords (highest ranking officials in the old Imperial Chinese or Japanese governments)
+三礼	さんらい;さんれい;みれい		0	0	adoration which is performed three times or repeatedly; act of worship which is performed three times or repeatedly
+有	う		0	0	bhava (becoming, existence)
+肉付きが良い;肉付きがよい;肉づきがよい;肉づきが良い	にくづきがよい	i	0	0	stout; well-fleshed; well-padded; plump
+裸石	らせき		0	0	loose stone; unset jewel
+	ラバーブ		0	0	rebab (stringed instrument of Arabic origin)
+琉歌	りゅうか		0	0	Okinawan fixed form poetry
+瀉する	しゃする	s	0	0	to vomit
+閉音節	へいおんせつ		0	0	closed syllable
+三光鳥	さんこうちょう;サンコウチョウ		0	1	Japanese paradise flycatcher (Terpsiphone atrocaudata)
+ラジオ局	ラジオきょく		0	0	radio station
+来孫	らいそん		0	0	fifth-generation descendant; great-great-great-grandchild
+争えない	あらそえない	i	0	0	indisputable; undeniable; unmistakable
+抗う;争う;諍う	あらがう	5	0	0	to go against; to fight against; to oppose; to resist
+玉音放送	ぎょくおんほうそう		0	0	radio broadcast announcing acceptance of the Potsdam Declaration and the end of the war (recording of Hirohito; broadcast August 15, 1945)
+決る;抉る;刳る;杓る	しゃくる;さくる=決る,抉る,刳る	5	0	1	to dig out; to gouge out; to hollow out|to scoop; to ladle; to bail|to jerk (one's chin)
+抉る;抉じる	こじる	15	0	1	to pry; to prize; to prise
+抉る	くじる	5	0	1	to stick into and move around; to dig around in; to pick (i.e. one's teeth)
+安定液	あんていえき		0	0	slurry; clay suspension
+安定解析	あんていかいせき		0	0	stability analysis
+有限要素法	ゆうげんようそほう		0	0	finite element method
+三人乗り;３人乗り	さんにんのり		0	0	three people on the same vehicle (usu. bike)
+ライバル会社	ライバルがいしゃ		0	0	rival (company); competitor
+羅漢槙	らかんまき;ラカンマキ		0	1	Podocarpus macrophyllus var. maki (variety of yew plum pine)
+三回生;３回生	さんかいせい		0	0	third year (college) student; junior
+三味線貝	しゃみせんがい;シャミセンガイ		0	1	lingulate brachiopod (esp. species Lingula anatina)
+有鬚動物	ゆうしゅどうぶつ		0	0	pogonophoran (any worm of phylum Pogonophora)
+ＲＡＳ	ラス		0	0	remote access service; RAS|reliability, availability, serviceability; RAS
+ＬＡＰ	ラップ		0	0	link access protocol; LAP
+	ラナイ		0	0	lanai (roofed patio)
+三世諸仏	さんぜしょぶつ		0	0	all Buddhas of past, present and future
+三拍子揃う;三拍子そろう	さんびょうしそろう	5	0	0	to meet all three important conditions; to be a triple threat; to be ideal
+三白眼	さんぱくがん		0	0	sanpaku eyes (eyes with visible white between the iris and the lower eyelid)
+	ランニングシューズ;ランニング・シューズ		0	0	running shoes
+３密;三密	さんみつ		0	0	three Cs; three conditions that facilitate the transmission of infectious diseases (closed spaces, crowds, and close contact)|three mysteries (Buddha's body, speech and mind)
+三業	さんごう		0	0	three activities (action, speech and thought)
+閉会の辞;閉会のことば;閉会の言葉	へいかいのじ=閉会の辞;へいかいのことば		0	0	closing address
+	ライチ;ライチー		0	0	litchi (Nephelium litchi); lychee
+安全保障貿易管理	あんぜんほしょうぼうえきかんり		0	0	Security Export Control
+ＬＡＮエミュレーション	ランエミュレーション		0	0	LAN emulation
+	ラーカー		0	0	lurker
+	ラーク		0	0	lark; skylark
+	ラーンチャ		0	0	launcher
+	ライコス		0	0	Lycos
+	ライザーカード;ライザー・カード		0	0	raiser card
+	ライセンスオーナー;ライセンス・オーナー		0	0	license owner
+	ライセンスストア;ライセンス・ストア		0	0	license store
+	ライセンスセット;ライセンス・セット		0	0	license set
+	ライセンスフリー;ライセンス・フリー		0	0	license free
+ライセンス契約	ライセンスけいやく		0	0	license agreement
+ライセンス文書	ライセンスぶんしょ		0	0	license document
+	ライトウェイトディレクトリアクセスプロトコル;ライトウェイト・ディレクトリ・アクセス・プロトコル		0	0	lightweight directory access protocol; LDAP
+	ライトサイジング		0	0	rightsizing
+	ライトスルー		0	0	write-through
+	ライトスルーキャッシュ;ライトスルー・キャッシュ		0	0	write-through cache
+	ライトバック		0	0	write-back
+	ライトバックキャッシュ;ライトバック・キャッシュ		0	0	write-back cache
+	ライトプロテクト;ライト・プロテクト		0	0	write protect
+	ライトペンヒット;ライトペン・ヒット;ライト・ペン・ヒット		0	0	light-pen detection; light-pen hit
+ライトペン検出	ライトペンけんしゅつ		0	0	light-pen detection; light-pen hit
+	ライトボタン		0	0	virtual push button; light button
+	ライトワンス;ライト・ワンス		0	0	write once
+	ライノトロニック		0	0	Linotronic
+	ライブアイコン;ライブ・アイコン		0	0	live icon
+	ライブウェア		0	0	liveware
+	ライブドア		0	0	livedoor
+ライブラリー関数	ライブラリーかんすう		0	0	library function
+	ライブラリケース;ライブラリ・ケース		0	0	library case
+	ライブラリディレクトリ;ライブラリ・ディレクトリ		0	0	library directory
+	ライブラリファイル;ライブラリ・ファイル		0	0	library file
+	ライブラリルーチン;ライブラリ・ルーチン		0	0	library routine
+ライブ映像	ライブえいぞう		0	0	live video
+	ラインエディタ;ラインエディター;ライン・エディタ;ライン・エディター		0	0	line editor
+	ラインカード;ライン・カード		0	0	line card
+	ラインセグメント;ライン・セグメント		0	0	line segment
+	ラインダール		0	0	Rijndael
+	ラインプリンタ;ラインプリンター;ライン・プリンタ;ライン・プリンター		0	0	line printer
+	ラインモード;ライン・モード		0	0	line mode
+	ラウター		0	0	router
+	ラウンドトリップ;ラウンド・トリップ		0	0	round trip
+ラウンドトリップ時間	ラウンドトリップじかん		0	0	round trip time
+	ラウンドロビンアルゴリズム;ラウンドロビン・アルゴリズム		0	0	round-robin algorithm
+	ラサ		0	0	Lhasa
+	ラジオシティ		0	0	radiosity
+ラジオシティ法	ラジオシティほう		0	0	radiosity method
+	ラジオボタン		0	0	radio button
+	ラスターイメージプロセッサ;ラスター・イメージ・プロセッサ		0	0	raster image processor; RIP
+	ラスターグラフィックス;ラスタグラフィックス;ラスター・グラフィックス;ラスタ・グラフィックス		0	0	raster graphics
+	ラスタースキャン;ラスタスキャン;ラスター・スキャン;ラスタ・スキャン		0	0	raster scan
+	ラスタースキャンディスプレイ;ラスター・スキャン・ディスプレイ		0	0	raster scan display
+	ラスタフォント;ラスタ・フォント		0	0	raster font
+	ラスタプロッタ;ラスタ・プロッタ		0	0	raster plotter
+	ラスタライザ		0	0	rasterizer
+	ラスタライズ		0	0	rasterization; rasterisation
+ラスタ化	ラスタか		0	0	rasterization
+ラスタ作図装置	ラスタさくずそうち		0	0	raster plotter
+ラスタ図形処理	ラスタずけいしょり		0	0	raster graphics
+ラスタ図形要素	ラスタずけいようそ		0	0	raster graphics element
+ラスタ単位	ラスタたんい		0	0	raster unit
+ラスタ表示装置	ラスタひょうじそうち		0	0	raster display device
+ラスタ方式グラフィクス	ラスタほうしきグラフィクス		0	0	raster graphics
+	ラストワンマイル;ラスト・ワン・マイル		0	0	last one mile; last mile
+	ラックマウント		0	0	rack-mounted
+	ラックマウントサーバ;ラック・マウント・サーバ		0	0	rack-mount server
+	ラッド		0	0	common rudd (Scardinius erythrophthalmus)|RAD
+ＬＡＰＭ	ラップエム		0	0	Link Access Procedure for Modems; LAPM
+ラップトップＰＣ	ラップトップピーシー		0	0	laptop PC
+	ラップトップコンピュータ;ラップトップコンピューター;ラップトップ・コンピュータ;ラップトップ・コンピューター		0	0	laptop computer
+ＬａＴｅＸ	ラテック;ラテフ		0	0	LaTeX; document preparation and typesetting system
+	ラバーバンディング		0	0	rubber-banding
+	ラヒックデータ		0	0	traffic data
+	ラビー		0	0	Lavie
+	ラピュータ		0	0	Ruputer
+	ラフィック		0	0	traffic (telecom)
+	ラベルセット;ラベル・セット		0	0	label set
+ラベル識別子	ラベルしきべつし		0	0	label identifier
+ラベル番号	ラベルばんごう		0	0	label number
+	ラボプリントサービス		0	0	photo print service
+ＲＡＭＤＡＣ	ラムダック		0	0	random-access memory digital-to-analog converter; RAMDAC
+	ラムバス		0	0	Rambus
+	ランタイムエラー;ランタイム・エラー		0	0	run-time error
+	ランタイムバージョン;ランタイム・バージョン		0	0	run time version
+	ランタイムホスト;ランタイム・ホスト		0	0	runtime host
+	ランタイムライブラリ;ランタイム・ライブラリ		0	0	run-time library
+	ランタイムルーチン;ランタイム・ルーチン		0	0	run-time routine
+	ランダマイズルーチン		0	0	randomizing routine
+ランダマイズ技法	ランダマイズぎほう		0	0	randomizing technique
+	ランダムアクセス;ランダム・アクセス		0	0	random access
+	ランダムアクセスメモリ;ランダムアクセスメモリー;ランダム・アクセス・メモリ;ランダム・アクセス・メモリー		0	0	random access memory; RAM
+	ランダムアクセスメモリキャッシュ;ランダムアクセスメモリーキャッシュ;ランダム・アクセス・メモリ・キャッシュ		0	0	random access memory cache
+	ランダムジッタ;ランダム・ジッタ		0	0	RJ; random jitter
+	ランダムスキャンディスプレイ		0	0	random scan display
+	ランダムドットステレオグラム;ランダム・ドット・ステレオグラム		0	0	random dot stereogram; RDS
+	ランダムファイル;ランダム・ファイル		0	0	random file
+	ランディングゾーン;ランディング・ゾーン		0	0	landing zone; LZ
+	ランドスケープモード;ランドスケープ・モード		0	0	landscape mode
+	ランニングフット;ランニング・フット		0	0	running foot
+	ランニングヘッド;ランニング・ヘッド		0	0	running head
+ランプ点灯	ランプてんとう		0	0	lighting of a lamp
+	ランマネージャー;ラン・マネージャー		0	0	LAN Manager
+ランレングス法	ランレングスほう		0	0	run length method
+	リナックス;ライナックス;リヌックス;リヌクス;リニクス		0	0	Linux
+安全インターロック	あんぜんインターロック		0	0	safety interlock
+安全設計要件	あんぜんせっけいようけん		0	0	safety design requirement
+安全保護サービス	あんぜんほごサービス		0	0	security service
+安全保護ラベル	あんぜんほごラベル		0	0	security label
+安全保護監査	あんぜんほごかんさ		0	0	security audit
+安全保護監査証跡	あんぜんほごかんさしょうせき		0	0	security audit trail
+安全保護能力	あんぜんほごのうりょく		0	0	security capabilities
+安全保護付きアクセス管理	あんぜんほごつきアクセスかんり		0	0	secure access management; MT
+安全保護方針	あんぜんほごほうしん		0	0	security policy
+三角形集合	さんかくけいしゅうごう		0	0	triangle set
+三次の多項式	さんじのたこうしき		0	0	third order polynomial
+三者通話機能	さんしゃつうわきのう		0	0	three way calling
+閉じたシステム	とじたシステム		0	0	closed system
+閉ループ	へいループ		0	0	closed-loop
+閉域	へいいき		0	0	closed (network, e.g.)
+閉域接続	へいいきせつぞく		0	0	closed user group service
+閉域利用者グループ	へいいきりようしゃグループ		0	0	closed user group
+閉塞ウィンドウ	へいそくウィンドウ		0	0	closed window
+閉塞状態	へいそくじょうたい		0	0	blocked state; closed state
+変換パイプライン	へんかんパイプライン		0	0	transformation pipeline
+変換プログラム	へんかんプログラム		0	0	conversion program
+変換機能	へんかんきのう		0	0	conversion function
+変換禁止	へんかんきんし		0	0	conversion prohibition
+変換済み表示	へんかんずみひょうじ		0	0	converted indication
+変換精度	へんかんせいど		0	0	converted precision
+変形関数	へんけいかんすう		0	0	transformational function
+変形具象構文	へんけいぐしょうこうぶん		0	0	variant concrete syntax
+変形周波数変調記録	へんけいしゅうはすうへんちょうきろく		0	0	modified frequency modulation recording; MFM recording
+変更域ダンプ	へんこういきダンプ		0	0	change dump
+変更可能	へんこうかのう		0	0	modifiable; changeable; updateable
+変数設定	へんすうせってい		0	0	variable initialization
+変数宣言	へんすうせんげん		0	0	variable declaration
+変数置換	へんずうちかん		0	0	variable substitution
+変数名	へんすうめい		0	0	variable name
+変調装置	へんちょうそうち		0	0	modulator
+変調速度	へんちょうそくど		0	0	modulation rate
+変調方式	へんちょうほうしき		0	0	modulation method
+変復調装置	へんふくちょうそうち		0	0	modem
+有意瞬間	ゆういしゅんかん		0	0	significant instant
+有意状態	ゆういじょうたい		0	0	significant condition
+有機ＥＬ	ゆうきイーエル		0	0	organic electroluminescence
+有効ＰＰＤＵ	ゆうこうピーピーディーユー		0	0	valid PPDU
+有効ＳＰＤＵ	ゆうこうエスピーディーユー		0	0	valid SPDU
+有効けた	ゆうこうけた		0	0	significant digit
+有効けた演算	ゆうこうけたえんざん		0	0	significant digit arithmetic
+有効データ転送速度	ゆうこうデータてんそうそくど		0	0	effective data transfer rate
+有効域	ゆうこういき		0	0	scoping unit
+有効化	ゆうこうか		0	0	validation
+有効桁	ゆうこうけた		0	0	significant digit
+有効試験事象	ゆうこうしけんじしょう		0	0	valid test event
+有効状態	ゆうこうじょうたい		0	0	active state
+有効範囲	ゆうこうはんい		0	0	scope; valid range; coverage
+有向ビーム表示装置	ゆうこうビームひょうじそうち		0	0	calligraphic display device; directed beam display device
+有償収集	ゆうしょうしゅうしゅう		0	0	non-gratuitous acquisition
+乱呼出し	らんよびだし		0	0	random access
+乱数生成	らんすうせいせい		0	0	random number generation
+乱数列	らんすうれつ		0	0	random number sequence
+三大	さんだい		0	0	the big three ...
+閉包	へいほう		0	0	closure
+有翼	ゆうよく		0	0	winged
+休らい;安らい	やすらい		0	0	resting; relaxing|hesitating; loitering
+こし餡;漉し餡;漉餡	こしあん		0	1	strained bean paste; smooth anko; fine-grained sweet bean paste
+抉じ入れる	こじいれる	1	0	0	to force something (into); to thrust forcibly (into)
+安全港	あんぜんこう		0	0	safe harbour
+烙印を押される	らくいんをおされる	1	0	0	to be branded a ...; to be labelled a ...
+有機エレクトロニクス	ゆうきエレクトロニクス		0	0	organic electronics
+有難さ;有り難さ	ありがたさ		0	1	value; virtue; blessing
+ラグビー部	ラグビーぶ		0	0	rugby club
+ラジオ番組	ラジオばんぐみ		0	0	radio programme; radio program
+来園	らいえん		0	0	visit to a park (kindergarten, zoo, etc.); coming to a park
+来園者	らいえんしゃ		0	0	park visitor
+肉筆画	にくひつが		0	0	picture painted by hand; painting (as opposed to a woodblock print); original painting; original drawing
+瀉す	しゃす	5	0	0	to vomit
+	らか		0	0	being ...
+炉	ろ		0	0	hearth; fireplace|furnace; kiln
+肉割れ	にくわれ		0	0	stretch mark
+有機リン	ゆうきリン		0	0	organic phosphorus|organophosphorus
+有って無い	あってない		3	1	lacking in some desired property (size, usefulness, etc.)
+玉鋼	たまはがね		0	0	steel made from iron sand or black sand (used in sword blades)
+	ラテルネ		0	0	lantern (for mountaineering)
+喉元過ぎれば熱さを忘れる	のどもとすぎればあつさをわすれる		0	0	danger past and God forgotten; once on shore, we pray no more; once it's past the throat, one forgets the heat (of the swallowed object)
+来年の事を言うと鬼が笑う	らいねんのことをいうとおにがわらう		0	0	nobody knows the morrow; speak of next year and the ogres laugh
+三重結合	さんじゅうけつごう		0	0	triple bond
+	らしくない	i	0	0	unusual; different
+	ランダムウォーク;ランダムウオーク;ランダム・ウォーク;ランダム・ウオーク		0	0	random walk
+有るだけ;在るだけ;有るたけ;在るたけ	あるだけ=有るだけ,在るだけ;あるたけ=有るたけ,在るたけ		0	1	all that one has; all that there is; the whole
+落葉状	らくようじょう		0	0	foliaceous; foliaceus
+吉原言葉	よしわらことば;よしはらことば		0	0	language used by the harlots of the Yoshiwara red light district during the Edo period
+有期間社員	ゆうきかんしゃいん		0	0	worker with a fixed term contract of employment
+玉箒;玉帚;玉ははき;玉ばはき	たまははき=玉箒,玉帚,玉ははき;たまばはき=玉箒,玉帚,玉ばはき		0	0	broom (esp. one for sweeping a silkworm-raising room on the first Day of the Rat of the New Year)|plant used for constructing brooms (e.g. kochia)|liquor; alcohol; sake
+三鳥	さんちょう		0	0	chicken, goose and pheasant
+三鳥派	さんちょうは		0	0	Sanchō Sect (of the Fuji School of Nichiren Buddhism; 1661-1673 CE)
+安全網	あんぜんもう		0	0	safety net; security net
+三尸	さんし		0	0	the three worms (in Taoism, worms that inhabit the human gut and, on the eve of the 57th day of the sexagenary cycle, ascend to heaven during one's sleep to report on one's wrongdoings)
+	ライブレコード;ライブ・レコード		0	0	live record
+	ラインカー;ライン・カー		0	0	machine for making (white) lines (in sport fields, etc.)
+三十番神	さんじゅうばんじん		0	0	the thirty guardian deities (a different one for each day)
+三社祭;三社祭り	さんじゃまつり		0	0	Sanja Festival (Asakusa Shrine in Tokyo, third weekend of May)
+粉コーヒー	こなコーヒー		0	0	ground coffee; coffee grounds; coffee grinds
+	ライノウイルス		0	0	rhinovirus
+えぐり出す;抉り出す	えぐりだす	5	0	0	to gouge out; to cut out; to scoop out|to bring to light; to reveal
+落札者	らくさつしゃ		0	0	tender winner; successful bidder; contract awardee
+螺;辛螺	にし;ら=螺;ニシ		0	1	small spiral-shelled snail; spiral shellfish
+螺旋推進器	らせんすいしんき		0	0	screw propeller
+螺旋水揚げ機	らせんみずあげき		0	0	screw pump
+螺線面	らせんめん		0	0	helicoid
+螺線	らせん		0	0	helix|spiral
+有鱗類	ゆうりんるい		0	0	Squamata (order of scaled reptiles)|Pholidota (order of pangolins)
+卵原細胞	らんげんさいぼう		0	0	oogonium
+三角縁神獣鏡	さんかくぶちしんじゅうきょう		0	0	triangular rimmed ancient mirror decorated with gods and animals
+粉砕機	ふんさいき		0	0	grinder
+	ラクトフラビン		0	0	lactoflavin
+有頭動物	ゆうとうどうぶつ		0	0	craniate
+三つ鼎	みつがなえ		0	0	three people sitting in a triangle
+閉集合	へいしゅうごう		0	0	closed set
+有羊膜類	ゆうようまくるい		0	0	Amniota; amniotes
+のど袋;喉袋	のどぶくろ		0	0	dewlap; gular pouch
+	ラブローション;ラブ・ローション		0	0	sexual lubricant
+ラプラスの魔物	ラプラスのまもの		0	0	Laplace's demon
+喉頭蓋軟骨	こうとうがいなんこつ		0	0	epiglottic cartilage
+玉留め;玉止め;玉どめ	たまどめ		0	0	French knot
+玉結び	たまむすび		0	0	thread knot (end of the thread tied up to a knot)
+有限体	ゆうげんたい		0	0	finite field
+楽市楽座	らくいちらくざ		0	0	free markets and open guilds (policy enacted by daimyo in the Azuchimomoyama Period (1573-1598) that weakened the strict regulations surrounding business establishment in market places and important cities, allowing new businesses to open in Joka-machi market places)
+	ライトアップ;ライト・アップ		0	0	lighting up; illumination; floodlighting
+	ライトダウン;ライト・ダウン		0	0	annual turning off of lights, etc.
+	ローンチ;ロンチ;ラーンチ;ラウンチ;ランチ		0	0	launch
+漉油の木	こしあぶらのき;コシアブラノキ		0	1	Acanthopanax sciadophylloides (species of flowering plant related to the aralias)
+	ラタトゥイユ		0	0	ratatouille
+実栗;三稜草	みくり;ミクリ		0	1	branched bur-reed (Sparganium erectum); simplestem bur-reed
+あらぬ事;有らぬ事	あらぬこと		0	1	the unthinkable
+眉根	まゆね;まよね		0	0	part of the eyebrow closest to the nose
+瀉下	しゃげ;しゃか		0	0	catharsis; purgation; evacuation; purging the bowels|pouring out (water, etc.)
+	ラジコンカー		0	0	radio-controlled car
+安居	あんご		0	0	varsika (meditation retreat; usu. for 90 days starting on the 15th day of the 4th month of the lunisolar calendar)
+三の糸	さんのいと		0	0	third string (of a shamisen, etc.)
+	ライアー		0	0	liar
+あり合わせる;有り合わせる;有り合せる;在り合わせる;在り合せる	ありあわせる	1	0	0	to happen to be available; to have on hand; to have in stock
+三井寺歩行虫;三井寺芥虫	みいでらごみむし;ミイデラゴミムシ		0	1	Pheropsophus jessoensis (species of bombardier beetle)
+	ラングール		0	0	langur
+	ランタニド		0	0	lanthanide
+	ラップジョイント;ラップ・ジョイント		0	0	lap joint (in building)
+	ラティフンディウム		0	0	latifundium
+	ラーニングカーブ;ラーニング・カーブ		0	0	learning curve
+	ラーニングディスアビリティー;ラーニング・ディスアビリティー		0	0	learning disability
+	ライフセービング		0	0	life-saving
+	ライトランチ;ライト・ランチ		0	0	light lunch
+	ライトバリュー;ライト・バリュー		0	0	light value
+	ラインアウト;ライン・アウト		0	0	line-out (rugby); lineout|becoming out by running more than 3 feet outside the base line|line out (signal)
+	ラインシャフト;ライン・シャフト		0	0	line shaft
+	ラインバッカー		0	0	linebacker
+	ランバーサポート;ランバー・サポート		0	0	lumbar support
+	ラグジュアリー;ラクシャリー		0	0	luxury; luxurious
+玉味噌;玉みそ	たまみそ		0	0	miso ball; bean paste ball
+	ラビットパンチ;ラビット・パンチ		0	0	rabbit punch
+	ラフティング		0	0	rafting
+	ラグランスリーブ;ラグラン・スリーブ		0	0	raglan sleeve
+	ランマー		0	0	rammer
+	ランプウエー		0	0	rampway
+	ライディングアーチェリー;ライディング・アーチェリー		0	0	riding archery
+	ランウェイ;ランウエイ;ランウェー;ランウエー		0	0	runway (fashion); catwalk|runway (aircraft)
+肉鰭類	にくきるい		0	0	sarcopterygians (fishes of subclass Sarcopterygii)
+	ラッカークロス;ラッカー・クロス		0	0	lacquer cloth
+	ラクタム		0	0	lactam
+	ラクトン		0	0	lactone
+	ラグーン		0	0	lagoon
+	ラムチョップ;ラム・チョップ		0	0	lamb chop
+	ラムダファージ;ラムダ・ファージ		0	0	lambda phage
+	ラメラ		0	0	lamella
+	ラージボール;ラージ・ボール		0	0	large ball
+	ラージヒル;ラージ・ヒル		0	0	large hill (in ski jumping); LH
+	ラージラケット;ラージ・ラケット		0	0	large racket
+	ラルゲット		0	0	larghetto
+	ラッシー		0	0	lassi
+	ラストリゾート;ラスト・リゾート		0	0	last resort
+	ラテライト		0	0	laterite
+	ラスボード;ラス・ボード		0	0	lath board
+	ライフサイクルアナリシス;ライフサイクル・アナリシス		0	0	life cycle analysis
+	ライフヒストリー;ライフ・ヒストリー		0	0	life history
+	ライフラフト;ライフ・ラフト		0	0	life raft
+	ライナーノート;ライナー・ノート		0	0	liner note
+	ラウジネス		0	0	lousiness
+	ラブオール;ラブ・オール		0	0	love all
+	ラブコール;ラヴコール;ラブ・コール;ラヴ・コール		0	0	calling out to someone with love or good will|phone call to a loved one|fervent request; heartfelt appeal; passionate call to action
+	ラブシーン;ラブ・シーン		0	0	love scene
+	ラブセット;ラブ・セット		0	0	love set; tennis set with a 6-0 result
+	ラブリー		0	0	lovely
+	ラッキーボーイ;ラッキー・ボーイ		0	0	lucky boy
+	ライアテール		0	0	lyretail
+	ラド		0	0	rad
+	ラジエーション;ラディエーション		0	0	radiation
+	ラジカルエコノミックス;ラジカル・エコノミックス		0	0	radical economics
+	ラジカルフェミニズム;ラジカル・フェミニズム		0	0	radical feminism
+	ラジカリズム;ラディカリズム		0	0	radicalism
+	ラジオブイ;ラジオ・ブイ		0	0	radio buoy
+	ラジオカーボン		0	0	radiocarbon
+	ラジオイムノアッセイ		0	0	radioimmunoassay
+	ラーガ		0	0	raga
+	ラポール		0	0	rapport
+	ラタン		0	0	rattan
+	ライスミル;ライス・ミル		0	0	rice mill
+	ラブオブザグリーン;ラブ・オブ・ザ・グリーン		0	0	rub of the green
+	ラッグ		0	0	rug
+	ラガーマン;ラガー・マン		0	0	rugby player
+	ラップコート;ラップ・コート		0	0	wrap coat
+	ランガージュ		0	0	language (as defined by Saussure; langue and parole)
+	ランドスケープアーキテクチュア;ランドスケープ・アーキテクチュア		0	0	landscape architecture
+	ラインマン		0	0	lineman
+	ラインメン		0	0	linemen
+	ラインズマン		0	0	linesman
+	ランブータン;ランブタン		0	0	rambutan (Nephelium lappaceum)
+	ラウンドネックライン;ラウンド・ネックライン		0	0	round neckline
+三月革命	さんがつかくめい		0	0	March Revolution (Austria and Germany, 1848)|February Revolution (Russia, 1917)
+	ラジオカーボンデーティング;ラジオカーボン・デーティング		0	0	radiocarbon dating
+	ランニングキャッチ;ランニング・キャッチ		0	0	running catch
+	ランニングショット;ランニング・ショット		0	0	running shot
+	ランニングステッチ;ランニング・ステッチ		0	0	running stitch
+	ランニングバック;ランニング・バック		0	0	running back
+	ランニングプレー;ランニング・プレー		0	0	running play
+	ランニングマシン;ランニング・マシン		0	0	running machine
+	ラレンタンド		0	0	rallentando
+	ラインアンドスタッフ;ライン・アンド・スタッフ		0	0	line and staff
+有機質肥料	ゆうきしつひりょう		0	0	organic fertilizer
+	ライトショー;ライト・ショー		0	0	light show
+	ライムジュース;ライム・ジュース		0	0	lime juice
+	ラウンジチェア;ラウンジチェアー;ラウンジ・チェア;ラウンジ・チェアー		0	0	lounge chair
+	ラウンドステーキ;ラウンド・ステーキ		0	0	round steak
+	ラクトゲン		0	0	lactogen
+	ラグマット;ラグ・マット		0	0	rug
+	ラジオニュース;ラジオ・ニュース		0	0	radio news
+	ラッシャー		0	0	rusher
+	ラップミュージック		0	0	rap music
+	ラハール		0	0	lahar
+	ラビット		0	0	rabbit
+ラファエル前派	ラファエルぜんぱ		0	0	Pre-Raphaelite Brotherhood
+	ランナウェイ;ランナウエイ;ランナウェー		0	0	runaway
+ラッセル音	ラッセルおん		0	0	rale; rales; crackles; abnormal rattling sound in the lungs
+ラ音;囉音	ラおん=ラ音;らおん=囉音		0	0	rale; rales
+卵胞ホルモン	らんぽうホルモン;らんほうホルモン		0	0	estrogen; oestrogen
+掉尾	ちょうび;とうび;たくび		0	0	final effort; final spurt|end; close; conclusion
+ラッパ吹き;らっぱ吹き;喇叭吹き	ラッパふき=ラッパ吹き;らっぱふき=らっぱ吹き,喇叭吹き		0	0	bugler; trumpeter|blowing one's own horn
+有利と踏む	ゆうりとふむ	5	0	0	to be advantageous; to be a favorite (to win)
+藍銅鉱	らんどうこう		0	0	azurite
+卵管妊娠	らんかんにんしん		0	0	tubal pregnancy
+変化量	へんかりょう		0	0	variation; amount of change
+乱離	らんり		0	0	dispersed (of citizens in a war-torn country, etc.)
+乱離	らり		0	0	being scattered in all directions; being broken up and dispersed
+乱逆	らんぎゃく;らんげき		0	0	rebellion
+落葉剤	らくようざい		0	0	defoliant
+有肺類	ゆうはいるい		0	0	pulmonates
+有色体	ゆうしょくたい		0	0	chromoplast; chromoplastid
+有酸素運動	ゆうさんそうんどう		0	0	aerobic exercise
+有彩色	ゆうさいしょく		0	0	chromatic color; chromatic colour
+有界	うかい;うがい		0	0	realm of existence
+有界	ゆうかい		0	0	bounded
+裸葉	らよう		0	0	sterile frond
+ラッセルアインシュタイン宣言	ラッセルアインシュタインせんげん		0	0	Russell-Einstein Manifesto
+安ぴか	やすぴか		0	0	bauble; trinket; gimcrack; gewgaw
+粉砂糖	こなざとう		0	0	powdered sugar
+変則的	へんそくてき		0	0	irregular; atypical; anomalous; anomalistic
+変成作用	へんせいさよう		0	0	metamorphism
+変性剤	へんせいざい		0	0	denaturant; denaturating agent
+変性アルコール	へんせいアルコール		0	0	denatured alcohol
+閉所	へいしょ		0	0	confined place|closing (an institution, office, clinic, etc.)
+閉曲線	へいきょくせん		0	0	closed curve
+粉白粉	こなおしろい		0	0	face powder
+粉チーズ	こなチーズ		0	0	powdered cheese; cheese powder
+変わっている;変わってる	かわっている=変わっている;かわってる=変わってる	1	0	0	to be unusual (of a person or of a thing); to be uncommon; to be peculiar; to be crazy
+喉頭隆起	こうとうりゅうき		0	0	laryngeal prominence; Adam's Apple
+安んぞ;焉んぞ	いずくんぞ		0	1	how; why
+埒が明く;埓が明く	らちがあく	5	0	0	to come to a settlement
+安堵感	あんどかん		0	0	sense of relief; feeling of relief
+ラッセル鎖蛇	ラッセルくさりへび;ラッセルクサリヘビ		0	1	Russell's viper (Daboia russelii)
+蘭方	らんぽう		0	0	Western medicine (as introduced to Japan by the Dutch during the Edo period)
+閉眼	へいがん		0	0	closing one's eyes|passing away
+肉食性	にくしょくせい		0	0	carnivorousness; carnivorous
+有害植物	ゆうがいしょくぶつ		0	0	noxious plant; harmful plant
+三角帽子	さんかくぼうし		0	0	three-cornered hat; tricorne
+	ライターケース;ライター・ケース		0	0	(cigarette) lighter case
+乱痴気パーティー	らんちきパーティー		0	0	drunken bash; rave party
+三柱門	みはしらもん		0	0	wicket (e.g. in cricket); castle; stumps
+三貴子	みはしらのうずのみこ		0	0	the three main Shinto gods: Amaterasu Omikami, Tsukuyomi no Mikoto and Susano-o no Mikoto; three precious children
+瀉剤	しゃざい		0	0	cathartic; purgative; laxative
+瀉薬	しゃやく		0	0	cathartic; purgative; laxative
+有意水準	ゆういすいじゅん		0	0	significance level; level of significance; critical p-value
+	ラージ		0	0	large
+安全保護	あんぜんほご		0	0	security
+玉繭	たままゆ		0	0	dupion (double cocoon formed jointly by two or more silkworms); dupioni|cocoon
+玉殿	ぎょくでん		0	0	palace decorated with jewels; beautiful palace
+玉殿	たまどの		0	0	alias for fox (from a statue in the Inarimae shrine)
+有要	ゆうよう		0	0	matter (thing, concept) of high (vital, extreme) importance
+三態	さんたい		0	0	the three phases of matter: solid, liquid and gas
+悉無律	しつむりつ		0	0	all-or-none law
+有限性	ゆうげんせい		0	0	finiteness; finitude
+有理	ゆうり		0	0	rational|rational (number or function)
+ラスタファリ運動	ラスタファリうんどう		0	0	Rastafari movement
+埒もない;埒も無い;埓もない;埓も無い	らちもない;らっちもない	i	0	0	incoherent; vague; silly; foolish
+三十六字母	さんじゅうろくじぼ		0	0	36 Initials (system for transcribing initial consonants of Middle Chinese)
+有り体に;有体に	ありていに		0	1	as it is; frankly
+三強	さんきょう		0	0	top three
+有ろう事か;有ろうことか	あろうことか		0	1	of all things
+恵方巻;恵方巻き;吉方巻;吉方巻き	えほうまき		0	0	ehōmaki; uncut sushi roll eaten during setsubun
+三の鼓	さんのつづみ		0	0	hourglass drum used in Nara-period court music
+三度笠	さんどがさ		0	0	type of traditional Japanese conical hat
+有明行灯	ありあけあんどん		0	0	portable paper lantern for walking at night
+三箇年;三カ年;三ヵ年;三ヶ年;三か年;三ケ年;３箇年;３カ年;３ヵ年;３ヶ年;３か年;３ケ年	さんかねん		0	0	triennial
+肉体文学	にくたいぶんがく		0	0	pornographic literature; sensual literature; erotic literature
+洛中洛外図	らくちゅうらくがいず		0	0	views in and around the city of Kyoto (paintings and drawings)
+粉糖	ふんとう		0	0	powdered sugar; icing sugar
+乱文	らんぶん		0	0	poor writing; bad writing; rambling prose
+垜;安土;堋	あずち		0	0	mound on which targets are placed (in archery); firing mound
+檉柳	ぎょりゅう;ギョリュウ		0	1	Tamarix chinensis; Chinese tamarisk
+	ラビリンススパインフット;ラビリンス・スパインフット		0	0	labyrinth spinefoot (Siganus labyrinthodes, species of Western Central Pacific rabbitfish known from Indonesia and thought more widespread)
+安全帯	あんぜんたい		0	0	safety belt (typically used in Japanese construction work); fall-prevention harness
+羅和	らわ		0	0	Latin-Japanese (e.g. dictionary)
+	ラインドクロミス		0	0	lined chromis (Chromis lineata)
+	ラボックスクロミス		0	0	Lubbock's chromis (Chromis lubbocki)
+	ランドールズクロミス		0	0	Randall's chromis (Chromis randalli)
+来校	らいこう		0	0	school visit
+乱数発生ルーチン;乱数発生ルチン	らんすうはっせいルーチン=乱数発生ルーチン;らんすうはっせいルチン=乱数発生ルチン		0	0	random number generator; random number routine
+	ランドールズピグミーゴビー;ランドールズ・ピグミー・ゴビー		0	0	Randall's pygmy goby (Trimma randalli, species in Palau and the Philippines)
+	ラビットフィッシュ;カイブツギンザメ;ラビット・フィッシュ		0	0	rabbit fish (Chimaera monstrosa)
+斉次	せいじ		0	0	homogeneous
+拉致被害者	らちひがいしゃ		0	0	abduction victims; abductees
+ラトビア語	ラトビアご		0	0	Latvian (language)
+三筋琉球雀鯛	みすじりゅうきゅうすずめだい;ミスジリュウキュウスズメダイ		0	1	whitetail dascyllus (Dascyllus aruanus); humbug dascyllus; banded dascyllus; white-tailed damselfish
+ラブカ科	ラブカか		0	0	Chlamydoselachidae; family of frilled sharks
+ラブカ属	ラブカぞく		0	0	Chlamydoselachus (genus containing only the frilled shark and the Southern African frilled shark in the family Chlamydoselachidae)
+三二年テーゼ;３２年テーゼ	さんじゅうにねんテーゼ		0	0	1932 Theses; Comintern policy documents urging overthrow of Japan's imperial and metayage systems
+三日月燕魚	みかづきつばめうお;ミカヅキツバメウオ		0	1	golden spadefish (Platax boersii, species of Indo-West Pacific spadefish found in Indonesia, New Guinea, and the Philippines); Boer's batfish
+有り得;あり得	ありう		0	0	to be possible; to be likely; to be probable
+変わり得る;変わりうる;かわり得る;変わりえる	かわりうる=変わり得る,変わりうる,かわり得る;かわりえる=変わり得る,かわり得る,変わりえる		0	0	able to change
+ラマン効果	ラマンこうか		0	0	Raman effect (of inelastic photon scattering)
+	ラスボス		0	0	last boss (video games); final boss; end-stage enemy
+三酸	さんさん		0	0	triacid
+有機溶剤	ゆうきようざい		0	0	organic solvent
+変わり得ない;変わりえない	かわりえない	i	0	0	not able to change
+安納芋	あんのういも		0	0	orange fleshed yam|sweet potato
+琉球芋	りゅうきゅういも		0	0	sweet potato (Ipomoea batatas)|potato (Solanum tuberosum)
+載せ込む;乗せ込む	のせこむ	5	0	0	to load; to load up (onto, into)|to upload
+載せ込み	のせこみ		0	0	loading; loading up (onto, into)|uploading
+楽座	らくざ		0	0	free markets and open guilds|way of sitting on the ground with the sole of both feet pressed together
+	れる;られる	1	0	0	indicates passive voice (incl. the "suffering passive")|indicates the potential form|indicates spontaneous occurrence|used as an honorific for others' actions
+有らせられる;在らせられる	あらせられる	1	0	1	to be; to exist|to be (honorific copula)
+藍紫色	らんししょく		0	0	violet tinged with indigo
+三碧	さんぺき		0	0	third of nine traditional astrological signs (corresponding to Jupiter and east)
+落下傘候補	らっかさんこうほ		0	0	party appointee in a safe constituency; parachute candidate
+うれしい悲鳴;嬉しい悲鳴	うれしいひめい		0	0	shriek of delight; cry of joy
+洛南	らくなん		0	0	south of the capital|southern part of Kyoto
+玉の肌;玉の膚	たまのはだ		0	0	skin as beautiful as a gem; beautiful skin
+安東都護府	あんとうとごふ		0	0	Protectorate General to Pacify the East; Tang-period Chinese office established in Pyongyang in 668 CE
+安南都護府	アンナンとごふ		0	0	Protectorate General of Annam; Han-period Chinese office established in Hanoi in 622 CE
+安西都護府	あんせいとごふ		0	0	Protectorate General to Pacify the West; Tang-period Chinese office established in Xinjiang in 640 CE
+あり合わす;有り合わす;有り合す;在り合わす;在り合す;有合わす	ありあわす	5	0	0	to happen to be available; to have on hand; to have in stock
+按察使;按察	あぜち;あんさつし=按察使		0	0	travelling inspector of the provincial governments (Nara and Heian-period position)
+斉;齊	せい		0	0	Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warring States); Ch'i
+安泊まり;安泊り	やすどまり		0	0	staying somewhere cheaply|cheap inn
+争うべからざる	あらそうべからざる		0	0	indisputable
+あり得べからざる;有り得べからざる	ありうべからざる		0	0	impossible; unthinkable; unimaginable
+琉球藍	りゅうきゅうあい;リュウキュウアイ		0	1	Assam indigo (Strobilanthes cusia)
+有吻類	ゆうふんるい		0	0	snout beetle
+有機栽培	ゆうきさいばい		0	0	organic farming; organic cultivation
+	ラージプート		0	0	Rajput; member of a Hindu military caste
+三角コーナー	さんかくコーナー		0	0	triangular sink tidy (usu. used to strain waste)
+肉縁	にくえん		0	0	blood relation; blood relative
+有力筋	ゆうりょくすじ		0	0	influential quarters
+三昧耶形;三摩耶形	さんまやぎょう;さまやぎょう		0	0	object or shape that symbolizes the vow of a buddha or bodhisattva to save all life
+三枚肉	さんまいにく		0	0	boneless rib (esp. of pork or beef); boned rib
+三昧耶;三摩耶	さんまや;さまや;さんまいや=三昧耶		0	0	time|meeting; coming together|equality, warning, or riddance of hindrances (esp. in esoteric Buddhism as vows of the buddhas and bodhisattvas)
+三昧耶戒;三摩耶戒	さんまやかい		0	0	precepts given to an adherent prior to being consecrated as an Acharya (in esoteric Buddhism)
+粉種	ふんしゅ		0	0	blend code (metallurgy, manufacturing)
+安宅船;阿武船	あたけぶね		0	0	large warship of the Muromachi and early Edo periods
+肉豆蒄	にくずく;ニクズク		0	1	common nutmeg (tree) (Myristica fragrans)
+玉掛け	たまかけ		0	0	slinging (on cranes, etc.)
+乱鬢	らんびん		0	0	disheveled hair; dishevelled hair; unkempt hair
+来賓講演者	らいひんこうえんしゃ		0	0	guest speaker
+安福殿	あんぷくでん		0	0	physicians' pavilion (in Heian Palace)
+三の丸	さんのまる		0	0	outermost region of the castle
+三族	さんぞく		0	0	three types of relatives (e.g. father, children and grandchildren; parents, siblings, wife and children; etc.)
+三月尽	さんがつじん		0	0	last day of March; last day of the third lunar month (marking the end of spring)
+嘉月	かげつ		0	0	third lunar month
+蘭月	らんげつ		0	0	seventh lunar month
+三具足	みつぐそく		0	0	three implements for worship (incense burner, flower vase and candle-stand)
+落成祝;落成祝い	らくせいいわい		0	0	celebration for the completion of a project
+	ランディングギア;ランディング・ギア		0	0	landing gear
+肉付く;肉づく	にくづく	5	0	0	to put on flesh; to get fat; to gain weight
+三懸;三繋;三鞅;三掛	さんがい		0	0	headstall, martingale, and crupper
+裸芽	らが		0	0	naked bud (of a plant); bud unprotected by bud scales
+	ラミー		0	0	ramie (Boehmeria nivea var. candicans)|rummy
+三部経	さんぶきょう		0	0	three main sutras (of a school of Buddhism)
+三輪神道	みわしんとう		0	0	Miwa Shinto (sect of amalgamated Shinto developed in the Muromachi Period)
+三角貝	さんかくがい;サンカクガイ		0	1	trigoniid (any clam of family Trigoniidae)
+タマガイ科;玉貝科	タマガイか=タマガイ科;たまがいか=玉貝科		0	0	Naticidae; family of molluscs comprising the moon snails
+玉貝;珠貝	たまがい;タマガイ		0	1	moon snail (Naticidae spp.); moon shell|Marten's pearl oyster (Pinctada fucata martensii); Akoya pearl oyster
+泡舟貝;安房船貝	あわぶねがい;アワブネガイ		0	1	Bostrycapulus gravispinosus (species of spiny slipper snail)
+卵割	らんかつ		0	0	cleavage (in embryology); segmentation
+卵割腔	らんかつこう		0	0	cleavage cavity; segmentation cavity
+変成帯	へんせいたい		0	0	metamorphic belt; metamorphic zone
+落雪	らくせつ		0	0	snowslide; small avalanche
+三盆	さんぼん		0	0	fine high-grade Japanese refined sugar
+三盆白	さんぼんじろ		0	0	fine high-grade Japanese refined sugar
+有卦に入る;受けに入る	うけにいる;うけにはいる	5	0	0	to have good luck
+三尖弁	さんせんべん		0	0	tricuspid valve
+有る無し	あるなし		0	1	presence or absence; whether something is there or not; whether something happens or not
+三温糖	さんおんとう		0	0	dark sweet liquid produced after the third heating in a thermal sugar-refining process|brown sugar
+閉講	へいこう		0	0	closing a course (program, etc.); end of a course (program, etc.)
+三年生	さんねんせい		0	0	third-year student
+安史の乱	あんしのらん		0	0	An Lushan Rebellion (in China, 755-763 CE); An-Shi Rebellion
+三角草	みすみそう;ミスミソウ		0	1	hepatica (Hepatica nobilis var. japonica); liverleaf
+邏卒	らそつ		0	0	serviceman on patrol
+来学	らいがく		0	0	coming to school; coming to university
+閉式	へいしき		0	0	closing of a ceremony
+変額保険	へんがくほけん		0	0	variable insurance
+三遷の教え	さんせんのおしえ		0	0	the importance of creating an environment conducive to a child's learning
+三遷	さんせん		0	0	thrice moving from house to house|the importance of creating an environment conducive to a child's learning
+三量体	さんりょうたい		0	0	trimer
+	ラストネーム;ラスト・ネーム		0	0	last name; surname; family name
+安否確認	あんぴかくにん		0	0	confirmation of someone's safety; ascertainment of someone's safety
+変動幅	へんどうはば		0	0	range of fluctuation; fluctuation margin
+変動相場制	へんどうそうばせい		0	0	floating exchange rate system
+締め出し;閉め出し;締出し;閉出し	しめだし		0	0	shutout; shutting out; lock-out; freeze-out
+三家	さんけ		0	0	three noble families (Kan'in, Kazan'in, and Nakanoin or Koga)|three branch Tokugawa families (Owari, Kii, and Mito)
+三卿	さんきょう		0	0	three secondary Tokugawa branch families (Tayasu, Shimizu, and Hitotsubashi)
+三椏紙	みつまたがみ		0	0	mitsumata paper; type of Japanese paper made from the Oriental paper bush
+三悪	さんあく;さんなく;さんまく		0	0	the world of hungry spirits and the world of animals; three evil worlds hell|three evils (prostitution, drugs and venereal diseases)
+吉書	きっしょ		0	0	first calligraphy of the year
+三河万歳;三河萬歳	みかわまんざい		0	0	Mikawa manzai; style of manzai originating in the Mikawa region in Aichi prefecture
+三十日蕎麦;晦日蕎麦;晦日そば	みそかそば		0	0	soba eaten at the end of the month (esp. at the end of the year)
+三平汁	さんぺいじる		0	0	soup with rice bran pickled or salted vegetables (e.g. carrots, daikon or potatoes) and fish (e.g. salmon, gadid or Arabesque greenling) boiled in a salty broth (sake lees is sometimes added) (Hokkaido local specialty dish)
+閉炉	へいろ		0	0	closing of the fireplace in a Zen temple (first day of the 2nd month)
+落下音	らっかおん		0	0	sound of something falling
+三振法	さんしんほう		0	0	three strikes law (US)
+閉創	へいそう		0	0	closing a surgical incision (by suture, etc.)
+安全管理	あんぜんかんり		0	0	safety administration; safety control; safety management
+閉所恐怖	へいしょきょうふ		0	0	claustrophobia; fear of confined spaces
+漉き返す;抄き返す	すきかえす	5	0	0	to remake (paper)
+ライフル射撃	ライフルしゃげき		0	0	rifle shooting
+ラセミ酸	ラセミさん		0	0	racemic acid
+	ラスボラ		0	0	rasbora (small minnow-like fish of genera Boraras, Microrasbora, Rasbora, and Trigonostigma)
+三又槍魚	みつまたやりうお;ミツマタヤリウオ		0	1	Pacific blackdragon (Idiacanthus antrostomus)
+	ラミーノーズテトラ;ラミーノーズ・テトラ		0	0	rummy-nose tetra (Hemigrammus bleheri); firehead tetra
+三名山	さんめいざん		0	0	Japan's Three Famous Mountains (Mt. Fuji, Mt. Tate and Mt. Haku)
+来日	らいじつ		0	0	future day; later date
+三霊山	さんれいざん		0	0	Japan's Three Holy Mountains (Mt. Fuji, Mt. Tate and Mt. Haku)
+閉架式	へいかしき		0	0	closed stack system (e.g. library)
+三審制度	さんしんせいど		0	0	three-tiered court system; principle of a three-instance trial process
+有力新聞	ゆうりょくしんぶん		0	0	leading newspaper; prestigious newspaper
+閉館時間	へいかんじかん		0	0	closing time (library, museum, etc.)
+有力紙	ゆうりょくし		0	0	influential newspaper; leading newspaper
+肉厚	にくあつ		0	0	thick; meaty; fleshy
+琉球古武術	りゅうきゅうこぶじゅつ		0	0	Okinawan kobudo; traditional martial arts of the Ryukyu Islands
+脈診;脉診	みゃくしん		0	0	diagnostic sphygmopalpation (in traditional Chinese medicine); medical diagnosis performed by feeling one's pulse
+眉月	まゆづき		0	0	crescent moon
+三人婚	さんにんこん		0	0	ménage à trois; three-way sexual relationship
+三世十方	さんぜじっぽう		0	0	limitless time and space
+三宝柑	さんぼうかん;さんぽうかん;サンボウカン;サンポウカン		0	0	sanbokan sour orange (Citrus sulcata)
+卵	らん		0	0	ovum; ovule; egg cell
+有機塩素化合物	ゆうきえんそかごうぶつ		0	0	organochlorine compound
+有機塩素系化合物	ゆうきえんそけいかごうぶつ		0	0	organochlorine compound
+三の松	さんのまつ		0	0	furthest pine tree from a noh stage (of the three placed in front of the bridge walkway)
+有機塩基	ゆうきえんき		0	0	organic base
+有機塩素	ゆうきえんそ		0	0	organochlorine
+載る	のる	5	5	0	to be placed on; to be set on; to be piled on; to be loaded on|to appear (in print); to be mentioned; to be recorded; to be reported
+有機塩素系	ゆうきえんそけい		0	0	organochlorine
+閉てる	たてる	1	0	0	to shut; to close
+三つ葉のクローバー	みつばのクローバー		0	0	three-leaf clover
+三段落ち;三段オチ	さんだんおち=三段落ち;さんだんオチ=三段オチ		0	0	three-part joke, where the first two parts are similar and mundane, while the third is the punchline (e.g. How do you get to my place? Go down to the corner, turn left, and get lost.); rule of three (in comedy writing)
+有罪確定	ゆうざいかくてい		0	0	guilty verdict; guilty as charged
+有向グラフ	ゆうこうグラフ		0	0	directed graph; digraph
+有償ボランティア	ゆうしょうボランティア		0	0	volunteer who receives payment (cash, goods, etc.)
+有利不利	ゆうりふり		0	0	advantage or disadvantage
+有利になる	ゆうりになる	5	0	0	to gain an advantage; to enjoy an advantage; to turn the tables (on)
+ラディン語	ラディンご		0	0	Ladin (Rhaeto-Romanic dialect)
+安定志向	あんていしこう		0	0	stability orientation
+有酸素	ゆうさんそ		0	0	aerobic; with oxygen
+有効回答	ゆうこうかいとう		0	0	valid response
+有毒物質	ゆうどくぶっしつ		0	0	poisonous substance; toxic substance
+有毒物	ゆうどくぶつ		0	0	poison; poisonous substance
+安全確保	あんぜんかくほ		0	0	maintenance of safety; safety guarantee; ensuring safety
+変動率	へんどうりつ		0	0	volatility; degree of variability; rate of fluctuation; regulation
+安心安全	あんしんあんぜん		0	0	safe and secure
+三連休	さんれんきゅう		0	0	three-day weekend; long weekend; three holidays in a row
+	ラーゲル;ラーゲリ		0	0	gulag; Soviet internment camp
+嬉しげ	うれしげ		0	0	seeming happy
+眉頭	まゆがしら		0	0	the part of the eyebrows near the middle forehead; inner ends of one's eyebrows
+三葉芹	みつばぜり;ミツバゼリ		0	1	mitsuba (Cryptotaenia japonica); Japanese honewort; Japanese honeywort; Japanese chervil
+玉串料;玉ぐし料	たまぐしりょう		0	0	cash offering made on the occasion of one's visit to a shrine; money offering dedicated to the Shinto gods; fees for offering a branch of the sacred tree to the gods
+三単現	さんたんげん		0	0	third person singular present
+三分の二	さんぶんのに		0	0	two thirds
+三度三度	さんどさんど		0	0	three times a day (of meals)
+変形性股関節症	へんけいせいこかんせつしょう		0	0	coxarthrosis; osteoarthritis of the hip
+眉に唾を塗る;眉に唾をぬる	まゆにつばをぬる	5	0	0	to keep one's wit about one; to be on one's guard; to be wary; to keep on one's toes
+落下傘兵	らっかさんへい		0	0	paratrooper; parachutist; parachute trooper
+眉に唾をつける;眉につばをつける;眉に唾を付ける	まゆにつばをつける	1	0	0	to keep one's wits about one; to be on one's guard; to be wary of trickery
+	ラグー		0	0	ragout
+ラグーン星雲	ラグーンせいうん		0	0	Lagoon Nebula
+漉油;漉し油;金漆	こしあぶら;ごんぜつ=金漆;コシアブラ		0	1	Acanthopanax sciadophylloides (species of flowering plant related to the aralias)
+玉樟	たまぐす;タマグス		0	0	Machilus thunbergii (species of laurel)
+卵とじ;玉子とじ;卵綴じ;玉子綴じ;卵綴	たまごとじ		0	0	soup or stew over which a beaten egg is poured before serving; egg-bound soup
+藍藻植物	らんそうしょくぶつ		0	0	cyanophyte; cyanobacteria; blue-green algae
+落花生油	らっかせいゆ		0	0	peanut oil
+ライ小麦	ライこむぎ;ライコムギ		0	0	triticale
+	ランビック		0	0	lambic
+	ランイチ		0	0	rump and aitchbone meat
+有終の美	ゆうしゅうのび		0	0	crowning glory (e.g. winning the last game of the season, creating a final spectacular art work)
+	ラクレット		0	0	raclette (cheese)
+	ランゴスティーヌ		0	0	langoustine (Nephrops norvegicus)
+玉敷沙蚕	たましきごかい;タマシキゴカイ		0	1	Arenicola brasiliensis (species of lugworm)
+三明	さんみょう		0	0	three kinds of awareness
+三鈷	さんこ;さんご		0	0	trident vajra
+蘭領	らんりょう		0	0	Dutch territory; Dutch possession
+ラージンの乱	ラージンのらん		0	0	Razin's Rebellion (1670-1671); Revolt of Stenka Razin
+辣白菜	ラーパーツァイ;ラーバイサイ;ラーバイツァイ		0	0	hot-and-sour cabbage
+ラーメン店	ラーメンてん		0	0	ramen restaurant
+雷雨細胞	らいうさいぼう		0	0	thunderstorm cell
+雷丸	らいがん;ライガン		0	1	raigan (Omphalia lapidescens); parasitic fungus which grows on bamboo, used in Chinese medicine
+ライカ判	ライカばん		0	0	35-mm film
+来客用	らいきゃくよう		0	0	for visitors or guests
+来局	らいきょく		0	0	coming to a post office, broadcasting station, etc.
+来県	らいけん		0	0	coming to a prefecture
+来月号	らいげつごう		0	0	next month's issue
+来月末	らいげつまつ;らいげつすえ		0	0	end of next month
+雷鈷	らいこ		0	0	ground stone tool from the late Jomon period
+礼讃舞	らいさんまい		0	0	dance recital praising Buddha, which accompanies the recital of a gatha (in the Pure Land Sect of Buddhism)
+来旨	らいし		0	0	gist of what someone else said|purpose of a visit
+櫑子;罍子	らいし		0	0	tall container resembling a serving table (used for serving sake, confectionery, etc.)
+来者	らいしゃ		0	0	visitor|person born later than oneself; one's junior|future
+来秋	らいしゅう		0	0	next autumn; next fall
+来所	らいしょ		0	0	coming to an office, laboratory, etc.
+蕾状期	らいじょうき		0	0	bud stage (tooth)
+雷声	らいせい;かみなりごえ		0	0	sound of thunder|large, thunderous voice
+ライセンス料	ライセンスりょう		0	0	license fee; licensing fee
+雷霆	らいてい		0	0	thunder
+来冬	らいとう		0	0	next winter
+来泊	らいはく		0	0	coming to stay over; coming to spend the night
+雷発	らいはつ		0	0	outbreak of thunder
+礼盤	らいばん		0	0	platform in front of a temple's principal image, from which the officiating monk chants
+礼服	らいふく		0	0	ceremonial clothes formerly worn by nobility
+ライ豆	ライまめ;ライマメ		0	1	lima bean (Phaseolus lunatus); butter bean
+雷除け	かみなりよけ;らいよけ		0	0	lightning rod; lightning conductor; lightning arrester|charm that protects one from lightning
+来命	らいめい		0	0	something somebody said; nature of something somebody said
+	ライブレッド;ライ・ブレッド		0	0	rye bread
+	ライマビーン;ライマ・ビーン		0	0	lima bean
+有機米	ゆうきまい		0	0	organic rice
+変性澱粉;変性デンプン;変性でん粉	へんせいでんぷん=変性澱粉,変性でん粉;へんせいデンプン=変性デンプン		0	0	modified starch
+礼紙	らいし		0	0	paper for wrapping a letter|margin of a letter
+肉挽き機;肉挽き器	にくひきき		0	0	meat grinder; mincing machine; mincer
+有縁	うえん		0	0	related to the teachings of Buddha; able to be saved by Buddha|related; relevant
+有資格	ゆうしかく		0	0	eligibility (e.g. to perform a job); qualification; licence
+安息香酸ナトリウム	あんそくこうさんナトリウム		0	0	sodium benzoate
+安息香酸ソーダ	あんそくこうさんソーダ		0	0	sodium benzoate
+磊塊;磊嵬;磊磈	らいかい		0	0	discontent; being weighed down emotionally; heavy heart
+来行	らいこう		0	0	visiting a bank
+来迎柱	らいごうばしら		0	0	round pillars each side of the wall behind a shumidan dais
+来迎和讃	らいごうわさん		0	0	Japanese hymn praising the coming of the Buddha (thought to be written by Minamoto No Makoto)
+来札	らいさつ		0	0	correspondence; letter received
+来集	らいしゅう		0	0	coming together; gathering and coming
+礼す	らいす	5	0	0	to worship
+来征	らいせい		0	0	coming from far away to participate in a game, war, etc.
+来庁	らいちょう		0	0	coming to a prefectural office, governmental agency, etc.
+擂盆	らいぼん		0	0	mortar (for grinding)|mortar-shaped container
+来訪神	らいほうじん		0	0	joy-bringing spirit from the divine realms
+磊磊;磊々	らいらい		0	0	large pile of rocks|open-heartedness; not being bothered by unimportant things
+籟籟;籟々	らいらい		0	0	faintly heard (sounds)
+来路	らいろ		0	0	traveled road; road somebody came along
+来話	らいわ		0	0	coming to talk; conversation one came (to a place) to have
+	ラインアダプター;ラインアダプタ;ライン・アダプター;ライン・アダプタ		0	0	line adapter
+ラインスタッフ組織	ラインスタッフそしき		0	0	line and staff organization
+ライン同盟	ラインどうめい		0	0	Confederation of the Rhine (1806-1813)
+ラウールの法則	ラウールのほうそく		0	0	Raoult's law
+ラウエ斑点	ラウエはんてん		0	0	Laue spot; Laue pattern
+羅越	らえつ		0	0	Malay peninsula country during the Tang dynasty
+裸花	らか		0	0	achlamydeous flower; naked flower
+臘乾;臈乾	ラカン		0	0	Chinese smoked and salted ham
+羅漢果	らかんか;ラカンカ		0	1	luo han guo (Siraitia grosvenorii); herbaceous perennial vine native to China and Thailand; fruit of the Siraita grosvenorii
+ラカンドン族	ラカンドンぞく		0	0	Lacandon people
+羅漢回し	らかんまわし		0	0	game in which people sit in a circle taking turns to imitate the previous person's humorous facial expression or gesture
+裸眼視力	らがんしりょく		0	0	unaided vision; naked eye; naked eye acuity; uncorrected visual acuity
+裸形	らぎょう		0	0	nakedness; naked body
+絡繹;駱駅	らくえき		0	0	constant stream of traffic; incessant traffic
+洛学	らくがく		0	0	Luo Xue school (neo-Confucianist school)
+楽髪	らくがみ		0	0	rapid growth of hair when one is relaxed
+楽毛	らくげ		0	0	rapid growth of hair when one is relaxed
+落月	らくげつ		0	0	setting moon; moon setting in the West
+酪酸菌	らくさんきん;ラクサンキン		0	1	butyric acid producing bacillus (Clostridium butyricum)
+絡糸嬢	らくしじょう		0	0	cricket; bush-cricket
+落車	らくしゃ		0	0	falling from bicycle, motorcycle, etc. while driving (esp. in a race)
+洛叉;落沙	らくしゃ		0	0	lakh; 100,000 (Indian numbering system)
+落書	らくしょ;おとしがき		0	0	historical graffiti; anonymous satirical graffiti|scrawl; scribble; graffiti
+落照	らくしょう		0	0	light of the evening sun; setting sun
+酪漿	らくしょう		0	0	milk
+楽事	らくじ		0	0	pleasant circumstances; enjoyable matter
+楽人	らくじん		0	0	carefree person; person living at his ease
+落勢	らくせい		0	0	bearish market; declining market
+落成検査	らくせいけんさ		0	0	inspection of a completed facility (esp. of radio stations as required under Japanese law); completion inspection
+酪素	らくそ		0	0	casein
+落想	らくそう		0	0	coming up with an idea; idea
+落帯	らくたい		0	0	skin stretched on the sides of a biwa
+落堕	らくだ		0	0	marrying (of a monk)|returning to secular life (of a monk)
+駱駝炭	らくだずみ		0	0	charcoal burned in an earthen kiln
+落脱	らくだつ		0	0	dropping out; falling behind; falling by the wayside; desertion|omission; being left out; missing part|falling off; coming off; shedding
+楽地	らくち		0	0	carefree land; paradise
+楽茶碗	らくぢゃわん;らくちゃわん		0	0	hand-moulded earthenware teacup
+洛中尽くし	らくちゅうづくし		0	0	comprehensive list of famous places in Kyoto accompanied with pictures and text
+洛中払い	らくちゅうばらい		0	0	exile from Kyoto (Edo-period punishment)
+落鉄	らくてつ		0	0	horseshoe coming off; throwing a shoe
+楽天観	らくてんかん		0	0	optimistic view of life; optimism
+楽天論	らくてんろん		0	0	optimism
+酪農業	らくのうぎょう		0	0	dairy farming industry
+落剥;落剝	らくはく		0	0	peeling off; coming off
+落梅	らくばい		0	0	fallen ume blossoms; fallen ume fruit
+楽日	らくび		0	0	closing day of a show
+楽変化天	らくへんげてん		0	0	heaven of enjoying emanations; one of the six heavens of the desire realm
+有毒菌	ゆうどくきん		0	0	poisonous fungus; poisonous mushroom
+ラーメン屋	ラーメンや		0	0	ramen restaurant; noodle restaurant
+絡車	らくしゃ		0	0	spinning wheel
+三日の餅;三日の餠	みかのもちい		0	0	Heian-period ceremony where a newlywed groom and bride eat a rice-cake on the third night after the wedding ceremony
+三日夜の餅;三日夜の餠	みかよのもち		0	0	Heian-period ceremony where a newlywed groom and bride eat a rice-cake on the third night after the wedding ceremony
+ラインアンドスタッフ組織	ラインアンドスタッフそしき		0	0	line and staff organization
+乱婚	らんこん		0	0	promiscuity; promiscuous sexual relations
+擂潰	らいかい		0	0	grinding
+安全神話	あんぜんしんわ		0	0	safety myth; myth that something is completely safe (e.g. nuclear plant); safety dogma
+玉藍	たまあい		0	0	ball of dried, ground, fermented dyer's knotweed leaves
+三度入り	さんどいり		0	0	medium-sized earthenware sake cup
+肉垂	にくすい		0	0	wattle (of a bird's neck)
+肉叢;臠	ししむら		0	0	piece of meat; lump of meat|the body; the flesh
+有機合成化学	ゆうきごうせいかがく		0	0	synthetic organic chemistry; organic synthetic chemistry
+肉処	にくどころ		0	0	restaurant specializing in meat
+三度豆	さんどまめ		0	0	common bean|pea (Fukushima, Niigata pref.)
+	ラグい	i	0	0	laggy (in an online game)
+左義長;三毬杖	さぎちょう		0	0	burning of New Year's gate decorations (usu. on the 15th day of the New Year)
+三千大千世界	さんぜんだいせんせかい		0	0	the whole universe (of a billion worlds) that Buddha enlightened
+落研;落ち研	おちけん;らっけん=落研		0	0	rakugo research society; rakugo research club
+落語研究会	らくごけんきゅうかい		0	0	rakugo research society; rakugo research club
+有生	うしょう;ゆうせい		0	0	living thing|animate
+三錐歯目	さんすいしもく		0	0	Triconodonta; Eutriconodonta; order of early mammals
+有名ブランド	ゆうめいブランド		0	0	big-name brand; brand-name goods
+三尊	さんぞん;さんそん		0	0	Buddha triad; image of a Buddha attended by two Bodhisattvas|The Three Jewels; Buddha, the teachings of Buddha, and the community of monks and nuns|head and shoulders (stock price, etc. chart pattern)|the three people one must esteem: master, father, teacher
+三尊天井	さんぞんてんじょう		0	0	head and shoulders (chartist pattern)
+有色鉱物	ゆうしょくこうぶつ		0	0	mafic mineral; colored mineral; coloured mineral; dark mineral
+三角部	さんかくぶ		0	0	pars triangularis; triangular area; triangular part of inferior frontal gyrus
+三角座り	さんかくずわり;さんかくすわり		0	1	sitting on the floor grasping one's knees (as in a gym class)
+三題噺;三題咄	さんだいばなし		0	0	performing a rakugo story on the spot based on three topics given by the audience; impromptu rakugo story based on three subjects
+ラッシュ時	ラッシュじ		0	0	rush hour; rush-hour
+	ラグドゥネーム		0	0	lugduname
+変異原	へんいげん		0	0	mutagen
+ラクダ科	ラクダか		0	0	Camelidae; family of camels, llamas, alpacas, etc.
+ラクダ類	ラクダるい		0	0	camelid
+肉歯目	にくしもく		0	0	Creodonta; extinct order of mammals
+三帯アルマジロ	みつおびアルマジロ;ミツオビアルマジロ		0	1	Brazilian three-banded armadillo (Tolypeutes tricinctus)
+裸族	らぞく		0	0	naked tribe; tribe or group that habitually goes naked|nudist; nudism|being habitually undressed at home or in hotel rooms etc. (e.g. dressed in underwear)
+粉味噌;粉みそ	こなみそ		0	0	powdered miso
+肉食系	にくしょくけい		0	0	man's man; man aggressively pursuing sex and riches; carnivore
+卵巣癌	らんそうがん		0	0	ovarian cancer; ovarian carcinoma
+卵巣凍結	らんそうとうけつ		0	0	ovarian tissue freezing; ovarian cryopreservation
+安曇尖鼠	あずみとがりねずみ;アズミトガリネズミ		0	1	Azumi shrew (Sorex hosonoi)
+	ラピッドプロトタイピング;ラピッド・プロトタイピング		0	0	rapid prototyping
+あん摩マッサージ指圧師;按摩マッサージ指圧師	あんまマッサージしあつし		0	0	licensed masseur; licensed masseuse
+有櫛動物門	ゆうしつどうぶつもん		0	0	Ctenophora; phylum comprising the comb jellies
+有鱗目	ゆうりんもく		0	0	Squamata; order of scaled reptiles|Pholidota (order of pangolins)
+落葉低木	らくようていぼく		0	0	deciduous shrub
+漉し袋	こしぶくろ		0	0	sack used to filter liquids (e.g. drinking water, etc.)
+有孔	ゆうこう		0	0	perforated; porous
+卵塊	らんかい		0	0	egg sack (frog, spider, etc.); egg mass
+	ラフテー;らふてえ;ラフティー		0	0	Okinawan-style stewed pork cubes; boned pork rib meat, cut into 5 cm squares, stewed in awamori, soy, dashi broth, and sugar
+安車	あんしゃ		0	0	horse carriage for old people and women in ancient China
+３次元コンピュータグラフィックス;三次元コンピュータグラフィックス	さんじげんコンピュータグラフィックス		0	0	3D computer graphics; 3DCG
+三塩基酸	さんえんきさん		0	0	tribasic acid
+三公社五現業	さんこうしゃごげんぎょう		0	0	three public corporations (Japan National Railways, Japan Monopoly Corporation, and Nippon Telegraph and Telephone) and five government enterprises (postal services, mintage, printing, management of state-owned forests/fields, and monopolization of alcohol)
+変体漢文	へんたいかんぶん		0	0	Japanized version of classical Chinese (used from Heian period onward)
+	ラコリス		0	0	laccolith
+ろ座;炉座	ろざ		0	0	Fornax (constellation); the Furnace
+	ラブコメディー;ラブコメディ;ラブ・コメディー;ラブ・コメディ		0	0	romantic comedy; rom-com
+有尾目	ゆうびもく		0	0	Caudata; Urodela; order comprising the salamanders
+裸鰓類	らさいるい		0	0	nudibranchs
+	ラメキン		0	0	ramekin
+変身ベルト	へんしんベルト		0	0	super hero belt; transformation belt
+三幅一対	さんぷくいっつい		0	0	set of three
+落錘;落鍾	らくすい		0	0	falling weight; drop-weight (e.g. test, impact strength)
+落水	らくすい		0	0	waterpower; running water|falling overboard
+	ライトユーザー;ライト・ユーザー		0	0	light user
+藍鉄鉱	らんてっこう		0	0	vivianite
+閉じ込め症候群;閉じこめ症候群;閉込め症候群	とじこめしょうこうぐん		0	0	locked-in syndrome
+有力視	ゆうりょくし		0	0	regarding as very likely (to win, succeed, etc.)
+琉球王国	りゅうきゅうおうこく		0	0	Ryukyu Kingdom
+	ラテ;ラッテ		0	0	latte; caffè latte|radio and television|rat (esp. laboratory or pet)
+ラテ欄	ラテらん		0	0	TV and radio listings (in newspaper, etc.)
+玉型;玉形	たまがた		0	0	round; spherical; globe type; lens shape
+肉切り	にくきり		0	0	carving knife; butcher's knife; cleaver; meat chopper
+玉形弁;玉型弁	たまがたべん		0	0	globe valve; spherical valve; stop valve
+三陸沖地震	さんりくおきじしん		0	0	Sanriku offshore earthquake (esp. June 15, 1896, March 3, 1933, and March 11, 2011); Sanriku earthquake
+来島	らいとう		0	0	arriving on an island
+	ライトグリーン;ライト・グリーン		0	0	light green
+琉球料理	りゅうきゅうりょうり		0	0	Ryukyuan food; Ryukyuan cuisine
+琉球	りゅうきゅう		3	0	Ryukyu; chain of southwestern Japanese islands comprising Okinawa Prefecture
+琉球鮎	りゅうきゅうあゆ;リュウキュウアユ		0	1	Ryukyu sweetfish (Plecoglossus altivelis ryukyuensis)
+琉球人	りゅうきゅうじん		0	0	Ryukyuan (person)
+	ラクトフェリン		0	0	lactoferrin; lactotransferrin
+	ラティス;ラチス		0	0	lattice
+肉鰭綱	にくきこう		0	0	Sarcopterygii; class comprising the lobe-finned fishes
+行者;安者	あんじゃ		0	0	temple helper
+肉刑	にくけい;にっけい		0	0	corporal punishment|punishment by mutilation
+玉蹴り	たまけり		0	0	football (soccer)|kick to the groin; kneeing in the testicles
+	ラクトアイス;ラクト・アイス		0	0	ice cream with milk-solids content of 3% or greater
+瀉下薬	しゃげやく;しゃかやく		0	0	laxative; cathartic; evacuant; purgative
+三遊間	さんゆうかん		0	0	the hole (between third and short); area between the third baseman and shortstop
+	ラップタオル;ラップ・タオル		0	0	wrap towel; towel wrap; large towel with fasteners (e.g. worn for privacy while changing clothes)
+	ライトニングトーク;ライトニング・トーク		0	0	short talk; lightning talk
+三十一日;３１日	さんじゅういちにち		3	0	thirty-first day of the month|thirty-one days
+落橋	らっきょう		0	0	bridge collapse
+落魄の身	らくはくのみ		0	0	(being in) reduced circumstances; (having) fallen into poverty
+有精卵	ゆうせいらん		0	0	fertilized egg
+三美神	さんびしん		0	0	three Graces; Charites
+雷公	らいこう		0	0	thunder
+粉をかける;粉を掛ける	こなをかける;コナをかける	1	0	0	to make a pass at; to hit on; to call out to (in an attempt to seduce)
+楽観視	らっかんし		0	0	viewing optimistically; thinking optimistically; taking an optimistic view; looking on the bright side
+三ツ星;三つ星;３つ星;三ッ星	みつぼし		0	0	three stars (shape)|three stars (rating)|Orion's belt; Chinese "Three Stars" constellation (one of the 28 mansions)
+肉製品	にくせいひん		0	0	meat product
+肉棒	にくぼう		0	0	dick; cock
+三学	さんがく		0	0	threefold training; three divisions of the noble eightfold path
+	ランチョンミート;ランチョン・ミート		0	0	luncheon meat
+ラグランジュ点	ラグランジュてん		0	0	Lagrangian point; Lagrange point
+裸子植物門	らししょくぶつもん		0	0	Pinophyta; division comprising the conifers
+	ラグランジュポイント;ラグランジュ・ポイント		0	0	Lagrangian point; Lagrange point
+ラグランジェ点	ラグランジェてん		0	0	Lagrangian point; Lagrange point
+	ライトタッチ;ライト・タッチ		0	0	light touch
+有機酸	ゆうきさん		0	0	organic acid
+三	サン		0	0	three
+	ラストイン;ラスト・イン		0	0	last entry time
+三色同順	さんしょくどうじゅん		0	0	triple run; winning hand containing the same chow in each of the three suits
+三色同刻	さんしょくどうこく;さんしょくどうコー		0	0	triple pung; winning hand containing the same pung in each of the three suits
+三倍満	さんばいマン;サンバイマン		0	0	win worth 24000 points (or, if dealer, 36000 points)
+ラマン分光測定	ラマンぶんこうそくてい		0	0	Raman spectroscopy; Raman spectrometry
+ラマン分光法	ラマンぶんこうほう		0	0	Raman spectroscopy
+喉黒千鳥	のどぐろちどり;ノドグロチドリ		0	1	shore dotterel (Thinornis novaeseelandiae); shore plover
+三暗刻	サンアンコー		0	0	three concealed pungs
+老頭牌	ラオトウパイ;ろうとうはい		0	0	terminals; suited tiles numbered 1 or 9
+ＬＡＭＰ	ランプ		0	0	LAMP; solution stack of free, open source software
+三槓子	サンカンツ		0	0	three kongs; winning hand containing three kongs
+	ランチドレッシング;ランチ・ドレッシング		0	0	ranch dressing
+三柱鳥居	みつばしらとりい;みつはしらとりい		0	0	triangular three-pillar torii
+来福	らいふく		0	0	visiting Fukuoka; coming to Fukuoka
+来京	らいきょう		0	0	coming to a capital city (esp. Tokyo or Kyoto)
+ラジオ周波数	ラジオしゅうはすう		0	0	radio frequency; RF
+玉串奉奠	たまぐしほうてん;たまぐしほうでん		0	0	reverentially offering a branch of the sacred tree
+卵巣摘出	らんそうてきしゅつ		0	0	oophorectomy; ovariectomy; ovarian resection; spay surgery
+眉を曇らす	まゆをくもらす	5	0	0	to knit one's brows; to frown
+三人遣い	さんにんづかい		0	0	three-person operation of a puppet (bunraku)
+三枚絵	さんまいえ		0	0	triptych
+三枚続き;三枚続;三枚つづき	さんまいつづき		0	0	triptych
+肉たたき;肉叩き	にくたたき		0	0	meat tenderizer; meat mallet
+三人三様	さんにんさんよう		0	0	each of the three being different from the other two; each of the three having his (her) own way
+三箱	さんはこ;さんぱこ;みはこ;さんばこ		0	0	three boxes; three box-shaped things; three containers
+三度の食事より好き	さんどのしょくじよりすき		0	0	very fond of; more fond of than eating; so fond of that someone would rather not eat than go without; more important than three meals a day
+三度の食事	さんどのしょくじ		0	0	daily meals; three regular meals a day
+玉状	たまじょう		0	0	ball-shaped; spherical
+三因仏性	さんいんぶっしょう		0	0	three causes of Buddha nature
+三因	さんいん		0	0	three causes of Buddha nature
+三惑	さんわく;さんなく		0	0	three mental disturbances
+載架	さいか		0	0	laying across to form a bridge
+卵子提供	らんしていきょう		0	0	egg donation
+卵子提供者	らんしていきょうしゃ		0	0	egg donor
+変分	へんぶん		0	0	variation
+変分原理	へんぶんげんり		0	0	variational principle
+三十三回忌	さんじゅうさんかいき		0	0	32nd anniversary of death
+安全在庫	あんぜんざいこ		0	0	safety stock
+変わりよう;変わり様	かわりよう		0	0	change; alteration; modification
+ラオ語	ラオご		0	0	Lao (language); Laotian
+有効個体数	ゆうこうこたいすう		0	0	effective population size
+有塩	ゆうえん		0	0	salted; with salt
+	ライフプラン;ライフ・プラン		0	0	life plan; life planning
+	ライフデザイン;ライフ・デザイン		0	0	life plan; life planning
+炉火	ろか;ろび		0	0	hearthfire; ingle; open fire in a fireplace
+有らない;在らない	あらない	i	0	1	nonexistent; not being (there)|unpossessed; unowned; not had
+	ラブばな		0	0	love story
+三日月藻	みかづきも		0	0	Closterium (genus of algae)
+炉塞ぎ	ろふさぎ		0	0	closing of the winter hearth
+炉開き	ろびらき		0	0	opening the winter hearth
+三点リーダー;三点リーダ	さんてんリーダー=三点リーダー;さんてんリーダ=三点リーダ		0	0	dotted line (printing); ellipsis (mark)
+	ラグソール		0	0	rugged sole; tire tread-style shoe sole (tyre)
+	ラギッド		0	0	rugged|ragged
+	ラギッドソール;ラギッド・ソール		0	0	rugged sole; tire tread-style shoe sole (tyre)
+争議団	そうぎだん		0	0	strikers; workers on strike
+	ラングドシャ;ラング・ド・シャ		0	0	cat tongue; thin cookie or chocolate shaped like a tongue
+三一侍	さんぴんざむらい		0	0	low-ranking samurai; samurai of the lowest rank
+三一致	さんいっち		0	0	règle des trois unités; the three unities (time, place and action)
+三笠石	みかさせき		0	0	mikasaite
+藍閃石	らんせんせき		0	0	glaucophane
+変形性膝関節症	へんけいせいしつかんせつしょう		0	0	gonarthrosis; osteoarthritis of the knee
+三一	さんぴん		0	0	low-ranking samurai|rolling three and one (in a dice game)
+三一奴	さんぴんやっこ		0	0	low-ranking samurai
+安ピン	あんピン		0	0	safety pin
+三条蝸牛;三条舞舞	みすじまいまい;ミスジマイマイ		0	1	Euhadra peliomphala (species of land snail)
+	ランクダウン;ランク・ダウン		0	0	downgrade; downgrading
+有力説	ゆうりょくせつ		0	0	popular theory; widely-accepted theory
+三山	さんざん		0	0	three mountains|three shrines (of Kumano)|three kingdoms (of 14th and 15th-century Okinawa)
+琉球処分	りゅうきゅうしょぶん		0	0	Disposition of Ryukyu; forced assimilation of Okinawa into Japan, ending its tributary relations with China and abolishing the Ryukyu Kingdom (1872-1879)
+眉根を寄せる	まゆねをよせる	1	0	0	to frown; to squint
+	ラージャ		0	0	raja; rajah
+琉球使節	りゅうきゅうしせつ		0	0	Ryukyuan mission to Edo
+琉球国	りゅうきゅうこく		0	0	Ryukyu Kingdom
+琉球出兵	りゅうきゅうしゅっぺい		0	0	Invasion of Ryukyu (1609)
+琉球列島米国民政府	りゅうきゅうれっとうべいこくみんせいふ		0	0	United States Civil Administration of the Ryukyu Islands (1950-1972); USCAR
+琉球列島米国軍政府	りゅうきゅうれっとうべいこくぐんせいふ		0	0	United States Military Government of the Ryukyu Islands (1945-1950)
+琉球政府	りゅうきゅうせいふ		0	0	Government of the Ryukyu Islands (1952-1972)
+按司	あじ;あんじ;あんず		0	0	chieftain (of the Ryukyu Kingdom)
+安全管理者	あんぜんかんりしゃ		0	0	safety officer; safety administrator
+	ラプラタカワイルカ		0	0	La Plata dolphin (Pontoporia blainvillei); Franciscana
+肉骨粉	にくこっぷん		0	0	meat-and-bone meal; MBM
+有罪証拠	ゆうざいしょうこ		0	0	corpus delicti
+琉球松	りゅうきゅうまつ;リュウキュウマツ		0	0	luchu pine (Pinus luchuensis); Okinawa pine
+争点効	そうてんこう		0	0	collateral estoppel; issue preclusion
+玉飾り	たまかざり		0	0	New Year ornament (usu. of straw, fern leaves, seaweed and bitter orange fruit, and hung at the entrance of a home)
+	ラパロスコピー;ラパロスコピ		0	0	laparoscopy
+卵管炎	らんかんえん		0	0	salpingitis
+喇叭管炎	らっぱかんえん		0	0	salpingitis
+	ライセンサー;ライセンサ		0	0	licenser; licencer
+三三七拍子	さんさんななびょうし		0	0	three-three-seven rhythmic clapping pattern; 3-3-7 beat
+閉店セール	へいてんセール		0	0	going-out-of-business sale
+三論宗	さんろんしゅう		0	0	Sanron sect (of Buddhism)
+	ライズボール		0	0	riseball (softball)
+安楽椅子探偵	あんらくいすたんてい		0	0	armchair detective
+有文	うもん		0	0	patterned (e.g. clothes, pottery); figured
+斎行;斉行	さいこう		0	0	carrying out (a religious festival or ceremony)
+三従兄弟	さんじゅうけいてい		0	0	second cousin
+三従兄弟	みいとこ		0	1	third cousin
+三郎	さぶろう;サブロウ		0	0	third son|Occella iburia (species of poacher)
+三線	さんせん		0	0	shamisen; samisen; three-stringed Japanese lute
+来城	らいじょう		0	0	coming to a castle; visiting a castle
+有職料理	ゆうそくりょうり		0	0	yūsoku cuisine; banquet cuisine based on that of Heian period nobility
+三等航海士	さんとうこうかいし		0	0	third mate; third officer
+三体問題	さんたいもんだい		0	0	the three-body problem
+	ランバダ		0	0	lambada
+３Ｋ;三Ｋ	さんケー		0	0	difficult, dirty, and dangerous (work)|apartment with three bedrooms and a kitchen
+３Ｋ放射;三Ｋ放射	さんケーほうしゃ		0	0	3K radiation; cosmic background radiation
+ライディッヒ細胞	ライディッヒさいぼう		0	0	Leydig cell
+ランタン系列	ランタンけいれつ		0	0	lanthanide series; lanthanoid series
+粉砕骨折	ふんさいこっせつ		0	0	comminuted fracture
+卵豆腐;玉子豆腐	たまごどうふ		0	0	tamago dofu; tamago-dofu; steamed egg custard with soup stock, cooked in a square mould
+卵液	らんえき		0	0	egg mixture; egg wash
+卵子凍結	らんしとうけつ		0	0	oocyte cryopreservation; ovum freezing; egg freezing
+卵子冷凍	らんしれいとう		0	0	oocyte cryopreservation; egg freezing
+変顔;ヘン顔	へんがお=変顔;ヘンがお=ヘン顔		0	0	making a strange face; strange face
+有りける;在りける	ありける		0	1	said; aforementioned
+変量効果	へんりょうこうか		0	0	random effect
+有意性検定	ゆういせいけんてい		0	0	test of significance; significance test
+三角行列	さんかくぎょうれつ		0	0	triangular matrix
+変動係数	へんどうけいすう		0	0	coefficient of variation; variation coefficient
+あんま機;按摩機	あんまき		0	0	massage machine
+肉食系女子	にくしょくけいじょし		0	0	carnivorous female; predatory woman; aggressive woman who takes the initiative in relationships with men
+肉食女子	にくしょくじょし		0	0	carnivorous female; predatory woman; aggressive woman who takes the initiative in relationships with men|woman who likes eating meat
+眉斑	びはん		0	0	superciliary stripe; supercilium
+三辺合計	さんぺんごうけい		0	0	the sum of the length, width, and height of a package; length + width + height
+三辺測量	さんぺんそくりょう		0	0	trilateration
+	ラポルタール		0	0	rapporteur
+来寇	らいこう		0	0	invasion; raid; inroad
+安眠妨害	あんみんぼうがい		0	0	disturbance of sleep; nuisance in the middle of the night
+拉致監禁	らちかんきん		0	0	abduction and confinement (esp. unlawful)
+嘉辰令月	かしんれいげつ		0	0	auspicious date
+	ラウンドアバウト		0	0	roundabout; traffic circle; rotary
+嘉する;善みする	よみする	s	0	0	to praise; to extol; to applaud; to esteem
+安全確認	あんぜんかくにん		0	0	safety confirmation; confirming (something) is safe
+安土桃山	あづちももやま		0	0	Azuchi-Momoyama period (approx. 1558-1600 CE)
+	ラッタル		0	0	metal frame stairs or ladders found on military and commercial ships
+卵管切除	らんかんせつじょ		0	0	salpingectomy
+	ライオット		0	0	riot
+	ライオットシールド;ライオット・シールド		0	0	riot shield
+三八	さんぱち		0	0	three and eight|Arisaka Type 38 rifle
+三八式歩兵銃	さんぱちしきほへいじゅう		0	0	Arisaka Type 38 rifle
+蘭方医	らんぽうい		0	0	doctor practising Western medicine (during the Edo period)
+粉吹き芋;粉吹芋;粉吹きいも	こふきいも		0	0	dish of potatoes first boiled, then spun around while fried in a bowl (making them look as if covered in powder)
+乱波;乱破	らっぱ		0	0	thug; hooligan; ruffian; villain
+伉儷	こうれい		0	0	married couple; spouses; husband and wife
+	ラベルシール;ラベル・シール		0	0	adhesive label
+三筋	みすじ;ミスジ		0	1	misuji (cut of beef, usu. from the chuck)|shamisen; samisen
+悉皆成仏	しっかいじょうぶつ		0	0	all things have the Buddha nature
+炉壁	ろへき		0	0	furnace wall
+	らしき		0	0	-ish; like ...
+粉塵爆発	ふんじんばくはつ		0	0	dust explosion
+喉越しのいい	のどごしのいい	i	0	0	going down smoothly; tasting good going down
+肉付きのいい;肉づきのいい	にくづきのいい	i	0	0	stout; well-fleshed; well-built; well-padded
+肉付きがいい;肉づきがいい	にくづきがいい	i	0	0	stout; well-fleshed; well-padded; plump
+	ラディアンス;ラジアンス		0	0	radiance
+	ラブソファー;ラブ・ソファー		0	0	two-seat sofa; love sofa; loveseat
+三段腹	さんだんばら		0	0	potbelly; beer belly
+三段	さんだん		0	0	third stage; three stages
+安んずる	やすんずる	1	0	0	to be contented; to be at ease
+変位計	へんいけい		0	0	displacement sensor
+変位センサ;変位センサー	へんいセンサ=変位センサ;へんいセンサー=変位センサー		0	0	displacement sensor
+	ラリッた;らりった;ラリッタ		0	0	stoned; shedded; smashed; tanked
+ラップランド戦争	ラップランドせんそう		0	0	The Lapland War (between Finland and Germany 1944-1945)
+嘉平次平	かへいじひら		0	0	hakama fabric made from meisen silk
+乱歩	らんぽ		0	0	random walk
+変わり蝶鮫	かわりちょうざめ;カワリチョウザメ		0	1	sterlet (Acipenser ruthenus)
+玉糸	たまいと		0	0	dupion silk; silk that comes from a double cocoon formed jointly by two or more silkworms
+	ライスヌードル;ライス・ヌードル		0	0	rice noodles
+玉羊歯	たましだ;タマシダ		0	1	tuberous sword fern (Nephrolepis cordifolia)
+玉苗	たまなえ		0	0	rice seedling
+載量	さいりょう		0	0	loading capacity; carrying capacity
+安定大陸	あんていたいりく		0	0	stabilized continent; platform
+乱切法	らんせつほう		0	0	scratch test; scarification
+乱刺法	らんしほう		0	0	prick test; scarification
+琉球鷺草	りゅうきゅうさぎそう;リュウキュウサギソウ		0	1	Habenaria longitentaculata (species of bog orchid)
+	ラフレシア		0	0	rafflesia (Rafflesia arnoldii); monster flower; stinking corpse lily
+落葉性	らくようせい		0	0	deciduous (e.g. tree)
+	ラインロビング;ライン・ロビング		0	0	adding a product line or department to improve a store's performance
+	ラウンドアップ		0	0	Roundup; glyphosate-based herbicide marketed by Monsanto
+三道具;三つ道具	みつどうぐ		0	0	the three weapons for catching criminals (Edo period)
+	ラフランス;ラ・フランス		0	0	La France pear (var. of French pear); Claude Blanchet pear|La France rose
+玉眼	ぎょくがん		0	0	eyes made of crystal, glass, etc. inserted into the head of a Buddhist statue|beautiful female eyes
+三々	さんさん		0	0	3-3 point (in go)
+有責	ゆうせき		0	0	fault; responsibility; culpability
+三手篦羊歯	みつでへらしだ;ミツデヘラシダ		0	1	Java fern (Microsorum pteropus)
+玉緑茶	たまりょくちゃ		0	0	tamaryokucha; Japanese green tea similar to gunpowder tea
+吉祥草	きちじょうそう;キチジョウソウ		0	1	Reineckea carnea (flowering plant in the Asparagaceae family)
+有限状態機械	ゆうげんじょうたいきかい		0	0	finite-state machine; FSM
+有限オートマトン	ゆうげんオートマトン		0	0	finite automaton
+	ラウンダーズ		0	0	rounders
+	ラウンダー		0	0	representative who visits major retailers checking stock levels, etc.
+変額年金	へんがくねんきん		0	0	variable annuity
+安め;安目	やすめ		0	0	on the cheap side; comparatively cheap|wait tile which produces a winning hand with a lower score
+変速比	へんそくひ		0	0	transmission ratio; gear ratio
+変電設備	へんでんせつび		0	0	transforming equipment; transformer; electrical substation
+変電	へんでん		0	0	transformation of electrical energy
+嬉ション;嬉しょん	うれション=嬉ション;うれしょん=嬉しょん;ウレション		0	1	(accidentally) peeing out of excitement; excitement urination
+ラオス岩鼠	ラオスいわねずみ;ラオスイワネズミ		0	1	Laotian rock rat (Laonastes aenigmamus); kha-nyou; rat-squirrel
+	ラストボス;ラスト・ボス		0	0	last boss (video games); final boss; end-stage enemy
+喉を鳴らす;のどを鳴らす;喉をならす	のどをならす	5	0	0	to make a sound with one's throat; to purr (cat)
+喉鳴らし;のど鳴らし;喉ならし	のどならし		0	0	purring (cat)
+喉鳴らす	のどならす	5	0	0	to purr (cat)
+有言不実行	ゆうげんふじっこう		0	0	all talk, no action
+	ラメンタービレ		0	0	lamentabile
+変徴	へんち		0	0	note a semitone below the fourth degree of the Chinese and Japanese pentatonic scale
+三全音	さんぜんおん		0	0	tritone
+三つ鱗	みつうろこ		0	0	mitsuuroko emblem (three triangles in a triangular pattern; Hōjō clan symbol)
+肉食魚	にくしょくぎょ		0	0	carnivorous fish
+卵菌	らんきん		0	0	oomycete; class oomycota; water mold
+三四日	さんよっか		0	0	three or four days
+	ラウリルアルコール;ラウリル・アルコール		0	0	lauryl alcohol
+来署	らいしょ		0	0	coming to a police station, fire station, etc.
+	ライトボックス;ライト・ボックス		0	0	light box
+眉ペンシル	まゆペンシル		0	0	eyebrow pencil
+三枚おろし;三枚下し	さんまいおろし		0	0	filleting a fish (into boneless left and right halves and a piece with the skeleton)
+	ラウリル		0	0	lauryl
+	ラジオネーム;ラジオ・ネーム		0	0	pseudonym used when calling in or writing to a radio program
+ＬＩＤＡＲ	ライダー;ライダ		0	0	lidar; LIDAR; Laser Imaging Detection and Ranging; Light Detection And Ranging
+安定的	あんていてき		0	0	stable
+喉を通る;のどを通る	のどをとおる	5	0	0	to be able to eat; to be able to swallow
+羅ご羅;羅睺羅	らごら;ラーフラ;ラゴーラ		0	1	Rāhula (son of Siddhartha Gautama)
+三方よし;三方良し	さんぽうよし;さんぼうよし		0	0	everybody doing well (e.g. purchaser, buyer and society); three-way satisfaction; all three parties doing well
+	ラフィア		0	0	raffia; raffia palm; raffia fiber; raffia fibre
+	ライクリッキ		0	0	secularism (in Turkey); laïcité
+	ラジメーション		0	0	radio-animation (form of radio voice drama)
+	ラッシュガード;ラッシュ・ガード		0	0	rash guard; rash vest; rashie
+	ラバーダム;ラバー・ダム		0	0	rubber dam; dental dam
+三都	さんと		0	0	three large cities (esp. Edo, Kyoto, and Osaka during the Edo period)
+三国協商	さんごくきょうしょう		0	0	Triple Entente
+	ライフハック;ライフハックス;ライフ・ハック;ライフ・ハックス		0	0	life hack; life hacks
+喉風邪;のど風邪	のどかぜ		0	0	cold in the throat; common cold with a sore throat
+三幕構成	さんまくこうせい		0	0	three-act structure (in screenwriting: setup, confrontation, resolution)
+有毒動物	ゆうどくどうぶつ		0	0	poisonous animal
+	ラトロトキシン		0	0	latrotoxin
+喇叭雲丹	らっぱうに;ラッパウニ		0	1	flower urchin (Toxopneustes pileolus)
+３路スイッチ;三路スイッチ	さんろスイッチ		0	0	two-way switch (UK); three-way switch (US)
+	ラップトップパソコン;ラップトップ・パソコン		0	0	laptop; laptop computer
+	ラビゴットソース;ラヴィゴットソース		0	0	ravigote sauce; sauce ravigote
+卵焼き器;玉子焼き器;たまご焼き器	たまごやきき		0	0	frying pan for making rolled eggs
+有鉤条虫症	ゆうこうじょうちゅうしょう		0	0	taeniasis; cysticercosis
+有機野菜	ゆうきやさい		0	0	organic vegetables; organically grown vegetables
+喉歌;のど歌	のどうた		0	0	overtone singing; throat singing
+三等重役	さんとうじゅうやく		0	0	third-rate company director; executive in name only
+安保闘争	あんぽとうそう		0	0	campaign against the Japan-U.S. Security Treaty (1959-60, 1970)
+	ランパン		0	0	running shorts; running pants
+	ランニングパンツ;ランニング・パンツ		0	0	running shorts; running pants
+安保理事会	あんぽりじかい		0	0	UN Security Council
+閉脚	へいきゃく		0	0	closing the legs; keeping the legs together (in gymnastics)
+ラッピング車両	ラッピングしゃりょう		0	0	railroad car covered in wrap advertising
+	ラッピングフィルム;ラッピング・フィルム		0	0	wrapping film|lapping film
+落葉広葉樹林	らくようこうようじゅりん		0	0	deciduous broad-leaved forest
+玉蕗;球蕗	たまぶき;タマブキ		0	1	Parasenecio farfarifolius var. bulbifer (variety of Indian plantain)
+	ランウェイショー;ランウエイショー;ランウェイ・ショー;ランウエイ・ショー		0	0	fashion show (on a catwalk)
+肉粉	にくふん		0	0	meat meal; meat scrap
+閉鎖血管系	へいさけっかんけい		0	0	closed blood-vascular system
+安南	アンナン		0	0	Annam (old name for Vietnam)
+三次元プリンター;三次元プリンタ	さんじげんプリンター=三次元プリンター;さんじげんプリンタ=三次元プリンタ		0	0	3D printer
+ラジオ星	ラジオせい		0	0	radio star
+三角ベース	さんかくベース		0	0	baseball played without a second base (children's game)
+	ランサムウェア;ランサムウエア		0	0	ransomware
+	ラストオーダー;ラスト・オーダー		0	0	last call (in bar, restaurant, etc.); last order
+変声	へんせい		0	0	voice change; voice break
+三連音符	さんれんおんぷ		0	0	triplet
+	ランブルスコ		0	0	Lambrusco (wine grape variety)
+来住	らいじゅう		0	0	coming to live (at a place)
+嘉肴ありと雖も食らわずんばその旨きを知らず	かこうありといえどもくらわずんばそのうまきをしらず		0	0	one cannot understand even a holy man's teachings without study; one cannot know the abilities of a great man without putting him to use; one cannot know the delicious taste of fine food without eating it
+落下点	らっかてん		0	0	point of fall
+玉羅紗;玉ラシャ	たまらしゃ=玉羅紗;たまラシャ=玉ラシャ		0	0	type of woolen fabric, esp. used for overcoats
+変ニ長調	へんニちょうちょう		0	0	D flat major
+玉浮き;玉ウキ;玉うき;玉浮	たまうき=玉浮き,玉うき,玉浮;たまウキ=玉ウキ		0	0	bubble float (angling); bobber
+肉薄	にくうす		0	0	thin (of meat)
+閉鎖音	へいさおん		0	0	stop; stop consonant; occlusive
+三傑	さんけつ		0	0	three great people (e.g. of the Meiji Restoration)
+	ラクサ		0	0	laksa (Chinese-Malaysian noodle soup)
+	ラプス		0	0	lapse
+三元	さんげん		0	0	15th day of the 1st, 7th and 10th lunar months|heaven, earth and man|January 1; New Year's Day|ternary
+有理型関数	ゆうりけいかんすう;ゆうりがたかんすう		0	0	meromorphic function
+変動所得	へんどうしょとく		0	0	fluctuating income
+有向	ゆうこう		0	0	directed; oriented
+安置所	あんちじょ		0	0	place of enshrinement; morgue; mortuary
+安置室	あんちしつ		0	0	morgue; mortuary
+渉外私法	しょうがいしほう		0	0	private international law; conflict of laws
+三ヶ月コリック;三箇月コリック	さんかげつコリック		0	0	baby colic (in infants around 3 months old)
+争友	そうゆう		0	0	friend who gives advice
+眉毛を読まれる	まゆげをよまれる	1	0	0	to be read like an open book; to be seen through
+蘭貢	ヤンゴン;ラングーン		0	1	Yangon (Myanmar); Rangoon
+ラオス語	ラオスご		0	0	Lao (language); Laotian
+乱訴;濫訴	らんそ		0	0	excessive or unreasonable legal action; vexatious litigation
+肉を切らせて骨を断つ	にくをきらせてほねをたつ	5	0	0	to lose a battle to win the war; to incur damage so as to inflict greater damage on a foe; to allow one's flesh to be cut in order to sever another's bone
+肉を切らせて骨を切る	にくをきらせてほねをきる	5	0	0	to lose a battle to win the war; to incur damage so as to inflict greater damage on a foe; to allow one's flesh to be cut in order to sever another's bone
+安物は高物	やすものはたかもの		0	0	buy nice or buy twice; you get what you pay for; cheap goods are (ultimately) expensive goods
+三昧耶曼荼羅	さんまやまんだら		0	0	samya mandala (in Shingon); mandala where each deity is represented by an object (lotus flower, gem, sword, etc.)
+有印	ゆういん		0	0	signed; sealed; having a signature or seal
+	ラグビーユニオン;ラグビー・ユニオン		0	0	rugby union
+	ラグビーリーグ;ラグビー・リーグ		0	0	rugby league
+安全マッチ	あんぜんマッチ		0	0	safety matches
+安全文化	あんぜんぶんか		0	0	safety culture
+	ラミネーター;ラミネータ		0	0	laminator; laminating machine
+三日コロリ	みっかころり		0	0	cholera
+	ランディングバーン;ランディング・バーン		0	0	landing hill (in ski jumping)
+	ラゲッジ;ラゲージ		0	0	luggage
+辣子鶏	ラーズージー		0	0	laziji; spicy Sichuan chicken dish
+三流	さんる		0	0	three banishment punishments (of different severity; under ritsuryo system)
+安全靴	あんぜんぐつ		0	0	safety boots; safety shoes; steel-toe boots
+落木	らくぼく		0	0	tree that has dropped its leaves; bare tree
+三等兵曹	さんとうへいそう		0	0	petty officer third class (USN)
+落札価格	らくさつかかく		0	0	contract price; successful tender price
+ありがたく思う;有り難く思う	ありがたくおもう	5	0	0	to be grateful; to feel grateful; to be thankful
+	ラッキーカラー;ラッキー・カラー		0	0	lucky color; lucky colour
+	ラッキーナンバー;ラッキー・ナンバー		0	0	lucky number
+	ラッキールーザー;ラッキー・ルーザー		0	0	lucky loser
+	ラッキーガール;ラッキー・ガール		0	0	lucky girl
+	ライドシェア;ライド・シェア		0	0	ride-sharing; lift-sharing; carpooling
+	ラート		0	0	gymnastics wheel; gym wheel; German wheel
+	ラインパウダー;ライン・パウダー		0	0	line-marking powder
+載貨	さいか		0	0	taking on cargo; loading (e.g. a ship); cargo; shipment
+	ラガーシャツ;ラガー・シャツ		0	0	rugger shirt; rugby shirt
+羅盤	らばん		0	0	compass
+ランチメイト症候群	ランチメイトしょうこうぐん		0	0	lunchmate syndrome; mental state of being afraid of being seen eating by oneself
+	ライバルチーム;ライバル・チーム		0	0	rival team; opposing team
+変化記号	へんかきごう		0	0	modulation symbol (flat, sharp, etc.)
+粉飴;粉あめ	こなあめ		0	0	powdered mizuame; corn syrup solids; powdered corn syrup
+	らしからぬ		0	0	uncharacteristic; unbefitting; unworthy (of)
+来店者	らいてんしゃ		0	0	visitor (to a shop or restaurant); customer (visiting a store or restaurant); patron
+	ラジエーションダメージ;ラジエーション・ダメージ		0	0	radiation damage
+眉山	まゆやま		0	0	peak of the arch of an eyebrow
+粉々にする;粉粉にする	こなごなにする	s	0	0	to pulverize; to break into pieces|to beat to a pulp; to defeat completely; to crush; to destroy
+三店方式	さんてんほうしき		0	0	three shop system; system employed by pachinko parlours of using separate shops to exchange prizes for cash as a way of circumventing gambling laws
+三途川;葬頭川	そうずがわ		0	0	Sanzu River (Buddhist equivalent of the River Styx)
+	ラジオジャック;ラジオ・ジャック		0	0	radio hijacking; broadcast signal intrusion
+有訴者	ゆうそしゃ		0	0	person reporting to have symptoms (of a disease, etc.)
+有意性	ゆういせい		0	0	significance (esp. in statistics)
+有病率	ゆうびょうりつ		0	0	prevalence (rate)
+ラーオ語	ラーオご		0	0	Lao (language); Laotian
+	ランシュー		0	0	running shoes
+３高;三高	さんこう		0	0	being highly educated, having a high salary and being tall; three highs|high-valued yen, high stock prices and high land prices (usu. in reference to the Bubble Era)
+楽にする	らくにする	s	0	0	to relax; to make oneself comfortable
+誉れ高い	ほまれたかい	i	0	0	renowned; famous
+大太鼓;鼉太鼓	だだいこ		0	0	dadaiko drum; large drum used for outdoor bugaku and gagaku performances
+	ラウンドカット;ラウンド・カット		0	0	round cut (gemstone shape)
+有線電話	ゆうせんでんわ		0	0	landline telephone; fixed-line telephone
+落屑	らくせつ		0	0	desquamation; skin peeling
+ラップを掛ける	ラップをかける	1	0	1	to cover with plastic wrap (e.g. food)
+有価証券報告書	ゆうかしょうけんほうこくしょ		0	0	annual securities report; asset securities reports
+	ライブストリーミング;ライブ・ストリーミング		0	0	live streaming
+卵サンド;玉子サンド	たまごサンド;タマゴサンド		0	0	egg sandwich
+肉味噌;肉みそ	にくみそ		0	0	meat miso; miso mixed with ground meat
+	ラストダンジョン;ラスト・ダンジョン		0	0	last dungeon (in a video game); final dungeon; last stage
+ラス親	ラスおや		0	0	dealer of the final round
+有効求人倍率	ゆうこうきゅうじんばいりつ		0	0	ratio of job openings to job applicants
+	ラジウムサウナ;ラジウム・サウナ		0	0	radium sauna
+ラドン温泉	ラドンおんせん		0	0	radon hot spring
+ラジウム温泉	ラジウムおんせん		0	0	radium hot spring; radioactive hot spring
+粉もの;粉物;粉もん	こなもの=粉もの,粉物;こなもん=粉物,粉もん		0	0	food made from flour (esp. dishes like okonomiyaki and takoyaki)
+	ラテアート;ラッテアート;ラテ・アート;ラッテ・アート		0	0	latte art
+安徽省	あんきしょう		0	0	Anhui Province (China)
+吉林省	きつりんしょう		0	0	Jilin Province (China)
+有りそうもない	ありそうもない		0	1	improbable; unlikely
+有口湖	ゆうこうこ		0	0	exorheic lake; open lake
+来沖	らいおき		0	0	coming to Okinawa; visiting Okinawa
+変奏	へんそう		0	0	(playing a) variation
+三糖	さんとう		0	0	trisaccharide
+変旋光	へんせんこう		0	0	mutarotation
+安定剤	あんていざい		0	0	stabilizer
+三糖類	さんとうるい		0	0	trisaccharides
+粉鉱	ふんこう		0	0	fine ore; powdered ore
+三斜晶系	さんしゃしょうけい		0	0	triclinic crystal system
+乱パ	らんパ		0	0	sexual orgy
+斉次函数	せいじかんすう		0	0	homogeneous function
+喉頭鏡	こうとうきょう		0	0	laryngoscope
+洛北	らくほく		0	0	north of the capital|northern part of Kyoto
+有蹄動物	ゆうていどうぶつ		0	0	ungulate; hoofed animal
+ライブ配信	ライブはいしん		0	0	live streaming; live broadcasting (over the Internet)
+ＬＩＮＥ	ライン		0	0	LINE (instant messaging software)
+変われば変わる	かわればかわる		0	0	completely changed; totally transformed
+	ラバ		0	0	lava
+ラジコン飛行機	ラジコンひこうき		0	0	radio-controlled aircraft; RC airplane
+三色パン;３色パン	さんしょくパン		0	0	sweet bread with three different fillings
+	ラバト		0	0	Rabat (Morocco)
+	ラマッラー		0	0	Ramallah (Palestine)
+	ライスワーク		0	0	work required to meet one's daily expenses; earning one's daily bread
+	ラグドール		0	0	ragdoll (cat breed)
+安全ベルト	あんぜんベルト		0	0	safety belt; seat belt; seatbelt
+三角カン;三角缶	さんかくカン=三角カン;さんかくかん=三角缶		0	0	triangular tin; triangular can
+三歩下がって	さんぽさがって		0	0	with humility (esp. of women in relation to their partner); humbly; three steps behind
+安定供給	あんていきょうきゅう		0	0	stable supply; reliable supply
+螺旋体;らせん体	らせんたい		0	0	spiral; helicoid; helix
+有効に使う	ゆうこうにつかう	5	0	0	to make good use of; to use to one's advantage
+漉き;抄き	すき		0	0	papermaking
+	ライスプディング;ライス・プディング		0	0	rice pudding
+玉杓子	たまじゃくし		0	0	ladle; scoop
+玉酒	ぎょくしゅ		0	0	high-grade sake
+嬉しいことに;嬉しい事に;うれしい事に	うれしいことに		0	0	to one's delight; to one's joy
+ラッピング広告	ラッピングこうこく		0	0	wrap advertising; vehicle wrap
+	ラッピングバス;ラッピング・バス		0	0	bus wrapped in advertising; bus wrap; wrapped bus
+ラッピング電車	ラッピングでんしゃ		0	0	train covered in wrap advertising
+ライ麦畑	ライむぎばたけ		0	0	rye field
+ライ麦パン	ライむぎパン		0	0	rye bread
+殉ずる	じゅんずる	1	0	0	to sacrifice oneself; to die a martyr
+	ラジオパーソナリティ;ラジオ・パーソナリティ		0	0	radio personality; radio presenter
+ラジオＤＪ	ラジオディージェイ		0	0	radio DJ; radio presenter
+安心毛布	あんしんもうふ		0	0	security blanket; comfort blanket; comfort object
+安心タオル	あんしんタオル		0	0	security blanket; comfort blanket; comfort object
+ライナスの毛布	ライナスのもうふ		0	0	security blanket; comfort blanket; comfort object
+眉茶じない;眉茶𪃹	まみちゃじない;マミチャジナイ		0	1	eyebrowed thrush (Turdus obscurus); gray-headed thrush
+ラップ人	ラップじん		0	0	Lapp people
+	ラップ		0	0	rap; rap music
+	ラップ		0	0	lap (of stadium, pool, etc.)|lap time|lap; finishing tool
+	ラッセラー;らっせーら;らっせらー;らっせーらー;ラッセーラー;らっせらあ		0	0	shouts uttered during the Nebuta Festival
+	ランドピープル;ランド・ピープル		0	0	land people; refugees fleeing overland (esp. Indochinese refugees to Thailand)
+	ラブラドールレトリバー;ラブラドールレトリーバー;ラブラドルレトリバー;ラブラドールリトリバー;ラブラドールリトリーバー;ラブラドール・レトリバー;ラブラドール・レトリーバー;ラブラドル・レトリバー;ラブラドール・リトリバー;ラブラドールリト・リーバー		0	0	labrador retriever (breed of dog); labrador
+	ラブラドゥードル		0	0	labradoodle (crossbreed of dog)
+	ラブラドール;ラブラドル		0	0	labrador (breed of dog); labrador retriever
+	ラッキースケベ		0	0	lucky sukebe; type of fan service in anime where there's accidental nudity, groping, etc.
+安らかに眠れ	やすらかにねむれ		0	0	rest in peace; requiescat in pace; RIP
+炉冷	ろれい		0	0	furnace cooling
+変身譚	へんしんたん		0	0	story featuring metamorphosis
+吉夢	きちむ;きつむ		0	0	auspicious dream; well-boding dream
+安全通行証	あんぜんつうこうしょう		0	0	passport (guaranteeing safe passage)
+安導券	あんどうけん		0	0	safe conduct (document)
+ありがたい事に;有り難いことに;有り難い事に	ありがたいことに		0	1	thankfully; fortunately; luckily; mercifully
+肉置き	ししおき		0	0	fleshiness; plumpness
+肉肉しい;肉々しい	にくにくしい	i	0	0	meaty
+	ラムズイヤー		0	0	lamb's-ear (Stachys byzantina)
+	ラム		3	0	rum
+	ラム		0	0	ram
+	ランプ		0	0	ramp
+	ランプ;ラム		0	0	rump
+三十にして立つ	さんじゅうにしてたつ		0	0	turning thirty and therefore becoming independent; at thirty, one stands on one's own
+有害サイト	ゆうがいサイト		0	0	harmful website; malicious website
+ラムネ玉	ラムネだま		0	0	glass marble; marble stopper in a bottle of lemon soda
+有名店	ゆうめいてん		0	0	famous (commercial) establishment; well-known store (shop, restaurant)
+来伯	らいはく		0	0	coming to Brazil; visit to Brazil; arrival in Brazil
+三姫	さんひめ		0	0	the three princesses; three kabuki roles regarded as some of the hardest to perform
+争点整理	そうてんせいり		0	0	procedures to determine the points at issue; pre-trial mutual disclosure and discussion of the points of contention
+有棘細胞癌	ゆうきょくさいぼうがん		0	0	spinocellular carcinoma; squamous-cell carcinoma; prickle cell carcinoma
+有婦	ゆうふ		0	0	having a wife; being married
+有妻	ゆうさい		0	0	having a wife; being married
+変革期	へんかくき		0	0	time of great change; era of reform
+有料化	ゆうりょうか		0	0	changing from free to paid (e.g. a service); starting to charge
+変易	へんえき;へんやく;へんにゃく		0	0	change; alteration
+三周忌	さんしゅうき		0	0	second anniversary of a death
+三大義務	さんだいぎむ		0	0	The Three Major Duties (education, work and payment of taxes)
+三浦の乱	さんぽのらん;サムポのらん		0	0	Disturbance of the Three Ports (riots in Korea in 1510); Sampo Waeran
+安政の大獄	あんせいのたいごく		0	0	Ansei Purge (1858-1860)
+有声化	ゆうせいか		0	0	vocalization; vocalisation; voicing
+	ランド		0	0	rand (currency of South Africa)
+羅漢斎;羅漢菜;羅漢齋	らかんさい		0	0	Buddha's delight (vegetarian dish)
+在米;有り米;有米	ざいまい=在米;ありまい		0	0	rice stocks
+三厭	さんえん		0	0	red meat, bird and fish flesh; three disagreeable things
+三厭五葷	さんえんごくん		0	0	meat and the five pungent roots (avoided in Buddhist cuisine)
+吉辰	きっしん		0	0	lucky day; auspicious occasion
+	ラストラン;ラスト・ラン		0	0	last run (of a train)|last race; retirement race
+	ライフパートナー;ライフ・パートナー		0	0	life partner
+三国同盟戦争	さんごくどうめいせんそう		0	0	War of the Triple Alliance (1864-1870); Paraguayan War
+三里塚闘争	さんりづかとうそう		0	0	Sanrizuka Struggle; campaign against the construction of Narita airport
+	ラダートレーニング;ラダー・トレーニング		0	0	ladder training
+	ラガー		0	0	lager
+	ラフ		0	0	ruff
+ラミダス猿人;ラミドゥス猿人	ラミダスえんじん=ラミダス猿人;ラミドゥスえんじん=ラミドゥス猿人		0	0	Ardipithecus ramidus (species of hominin)
+ラ米	ラべい		0	0	Latin America
+肉食主義	にくしょくしゅぎ		0	0	creophagism; creophagy; carnism
+羅衣	らい		0	0	thin silk garment
+酪	らく		0	0	acidic drink made from fermented milk (cow, sheep, mare; one of the five flavors in Buddhism)
+	ライター		5	0	writer
+安地;安置	あんち		0	0	safe area (in video games); safe zone; area where the player is safe from enemy attacks
+悉曇文字	しったんもじ		0	0	Siddham script
+琉球燕	りゅうきゅうつばめ;リュウキュウツバメ		0	1	Pacific swallow (Hirundo tahitica)
+吉原細見	よしわらさいけん		0	0	guide to the Yoshiwara red light district
+来店客	らいてんきゃく		0	0	customer (who visits an establishment in person); in-store customer; visitor
+三反主義	さんぱんしゅぎ		0	0	anti-communism, anti-capitalism, anti-fascism (policy of the Socialist Masses Party)
+	ラッキーアイテム;ラッキー・アイテム		0	0	good-luck charm
+三等海佐;３等海佐	さんとうかいさ		0	0	lieutenant-commander (JMSDF)
+三等空曹;３等空曹	さんとうくうそう		0	0	staff sergeant (JASDF)
+三等陸佐;３等陸佐	さんとうりくさ		0	0	major (JGSDF)
+三等陸尉;３等陸尉	さんとうりくい		0	0	second lieutenant (JGSDF)
+三等陸曹;３等陸曹	さんとうりくそう		0	0	sergeant (JGSDF); sergeant second class
+三善根	さんぜんごん;さんぜんこん		0	0	three wholesome roots (no coveting, no anger, no delusion)
+変わり絵;変り絵;替わり絵;替り絵	かわりえ		0	0	picture that changes as one folds or cuts it (e.g. from a picture of a smiling man to a man with a frown)
+安らかにお眠りください;安らかにお眠り下さい	やすらかにおねむりください		0	0	rest in peace; requiescat in pace; RIP
+楽して楽知らず	らくしてらくしらず		0	0	he who has never toiled, does not know what it is to enjoy repose
+粉ふるい	こなふるい		0	0	flour sifter
+三戦神	さんせんじん		0	0	the three guardian deities in time of war (Marici, Mahakala and Vaisravana)
+三天	さんてん;さんでん		0	0	the three deities (Marici, Mahakala, Sarasvati)|the three celestials (Shiva, Vishnu and Brahma)
+三重	みえ		0	0	Mie (prefecture)
+三河	みかわ		0	0	Mikawa (former province located in the east of present-day Aichi Prefecture)
+安房	あわ		0	0	Awa (former province located in the south of present-day Chiba Prefecture)
+	ラブい	i	0	0	lovely; lovable
+三越	さんえつ		0	0	San'etsu (the three former provinces of Echizen, Etchū and Echigo)
+吉備国	きびのくに		0	0	Kibi (former province located in present-day Okayama and parts of Hiroshima, Hyōgo and Kagawa prefectures; later split into Bizen, Bitchu and Bingo provinces)
+三備	さんび		0	0	Sanbi (the three former provinces of Bizen, Bitchū and Bingo)
+三陸	さんりく		0	0	Sanriku (the three former provinces of Rikuzen, Rikuchū and Rikuō)
+有難うございました;有り難うございました	ありがとうございました		3	1	thank you
+	ラッパー		0	0	rapper
+	ラッピングペーパー;ラッピング・ペーパー		0	0	wrapping paper
+変成男子	へんじょうなんし		0	0	a woman being reborn as a man (in order to qualify for Buddhahood)
+安き	やすき		0	0	rest; calm; peace; quiet
+変わり湯	かわりゆ		0	0	unusual onsen bath (e.g. with flowers and fruit placed in the water)
+三色団子	さんしょくだんご		0	0	tricolor dango eaten during cherry blossom viewing (esp. pink, white, and green)
+三和土	たたき		0	0	hard-packed dirt (clay, gravel, etc.) floor; concrete floor
+羅国	らこく		0	0	incense variety used in kōdō (orig. from Thailand)
+	ラーバ		0	0	lava
+	ラーマ		0	0	Rama (Hindu god)
+	ラッキング		0	0	racking
+	ランプーン		0	0	lampoon
+三次会;３次会	さんじかい		0	0	after-afterparty; third party of the night
+欄印	らんいん		0	0	Dutch East Indies
+蘭領印度;蘭領インド	らんりょうインド		0	0	Dutch East Indies
+安息角	あんそくかく		0	0	angle of repose
+乱売合戦	らんばいがっせん		0	0	price war; cutthroat competition
+あらぬ方向;有らぬ方向	あらぬほうこう		0	0	wrong direction; different direction (from what one expected)
+閉扉	へいひ		0	0	closure of a gate or door
+卵片発生	らんぺんはっせい		0	0	merogony
+粉剤	ふんざい		0	0	powdered medicine
+えぐり取る;抉り取る	えぐりとる	5	0	0	to dig out; to hollow out; to cut into
+ラトビア共和国	ラトビアきょうわこく		0	0	Republic of Latvia
+乱積み	らんづみ		0	0	random masonry; uneven stonework; disordered piling
+	ラットレース;ラット・レース		0	0	rat race
+	ライスミルク;ライス・ミルク		0	0	rice milk
+ラオス人民民主共和国	ラオスじんみんみんしゅきょうわこく		0	0	Lao People's Democratic Republic
+ライン引き	ラインひき		0	0	line-marking machine; line marker
+有権	ゆうけん		0	0	holding a right (e.g. to vote, copyright); eligibility|having clout; having (political) power
+三愛	さんあい		0	0	koto, alcohol and poetry; the three loves|the three desires of the realms of existence
+落丁本	らくちょうぼん		0	0	book with missing pages
+乱丁本	らんちょうぼん		0	0	misbound book; incorrectly collated book; book with pages out of order
+	ランニングソックス;ランニング・ソックス		0	0	running socks
+ランチ難民	ランチなんみん		0	0	worker who does not have time to eat lunch
+変異種	へんいしゅ		0	0	mutant strain; mutated variant; mutant species
+楽観バイアス	らっかんバイアス		0	0	optimism bias
+肉壷;肉壺	にくつぼ		0	0	pussy; cunt
+すき入れ;漉き入れ	すきいれ		0	0	(paper) watermarking
+	ラバウル		0	0	Rabaul (Papua New Guinea)
+	ライブコンサート;ライブ・コンサート		0	0	live concert
+肉襞;肉ひだ;肉ヒダ	にくひだ=肉襞,肉ひだ;にくヒダ=肉ヒダ		0	0	pussy
+有責性	ゆうせきせい		0	0	culpability
+変異株	へんいかぶ		0	0	mutant strain; mutation; variant
+三時業	さんじごう		0	0	karmic retribution through the past, present, and future; three types of karma
+肉竿	にくざお		0	0	penis; cock
+	ラクターゼ		0	0	lactase
+	ラクトーゼ		0	0	lactose
+３秒ルール;三秒ルール	さんびょうルール		0	0	three-second rule (food hygiene myth)
+有人探査	ゆうじんたんさ		0	0	manned mission (e.g. space probe)
+ランダム化比較試験	ランダムかひかくしけん		0	0	randomized controlled trial
+安近短;安・近・短	あんきんたん		0	0	cheap, short in duration, and close to home (of a trip, vacation, etc.)
+３つの密;三つの密	みっつのみつ		0	0	three Cs; three conditions that facilitate the transmission of infectious diseases (closed spaces, crowds, and close contact)
+	ラニナミビル		0	0	laninamivir (influenza medication)
+変異ウイルス	へんいウイルス		0	0	virus variant
+	ランパブ		0	0	lingerie pub; bar with lingerie-clad hostesses
+	ランジェリーパブ;ランジェリー・パブ		0	0	lingerie pub; bar with lingerie-clad hostesses
+卵スープ;玉子スープ	たまごスープ		0	0	egg soup; egg drop soup
+喉射;のど射	のどしゃ		0	0	ejaculating in the mouth

@@ -1,0 +1,1875 @@
+直向き;直向	ひたむき		0	1	earnest; single-minded
+	びんた;ぴんた		0	0	slap in the face; slap on the cheek
+	ピカピカ;ぴかぴか;ピッカピカ;ぴっかぴか;ビカビカ;びかびか		5	0	with a glitter; with a sparkle|brand new; shiny and new
+ピカピカ光る;ぴかぴか光る	ピカピカひかる=ピカピカ光る;ぴかぴかひかる=ぴかぴか光る	5	0	0	to sparkle; to glitter; to twinkle
+ピクピク動く;ぴくぴく動く	ピクピクうごく=ピクピク動く;ぴくぴくうごく=ぴくぴく動く	5	0	0	to jerk; to wiggle; to twitch
+	ピクリ;ぴくり		0	0	with a twitch (e.g. an eyebrow); with a dip; with a bob; with a flutter
+	ピシッと;ぴしっと		0	0	with a crack; with a snap; with a slam|firmly; sharply; sternly|precisely; properly; neatly; tidily
+	ぴしゃり;ピシャリ		0	0	slapping; splashing; splatting; banging shut
+	ぴちぴち;ピチピチ		0	0	bursting with youth and energy (esp. young woman); vivaciously young; spunky; energetic|(fish) jumping around energetically (e.g. when caught in a net)|bursting (e.g. seams); tight|splattering (e.g. cooking oil)
+	ぴったり;ピッタリ;ぴたり;ピタリ;ぴったし;ピッタシ		5	0	tightly; closely|exactly; precisely|suddenly (stopping)|perfectly (suited); ideally
+	ぴょんぴょん;ピョンピョン		5	0	hopping; skipping; lightly and repeatedly jumping
+ピヨピヨ鳴く;ぴよぴよ鳴く	ピヨピヨなく=ピヨピヨ鳴く;ぴよぴよなく=ぴよぴよ鳴く	5	0	0	to peep; to cheep
+	ぴりっとくる	k	0	0	pungent; biting; racy; hot
+	ピリピリ;ぴりぴり		5	0	stinging; smarting; tingling; burning|on edge; nervous; tense|ripping; peeling; tearing|shrill sound of a whistle|quivering; trembling
+	ぴんぴん;ピンピン		5	0	lively; energetic; full of life|vigorously (jumping, flopping, etc.)|piercing (e.g. sound); penetrating; grating
+	ぽちゃぽちゃ;ちゃぽちゃぽ;ぼちゃぼちゃ;ぴちゃぴちゃ;パチャパチャ;チャポチャポ;バチャバチャ;ピチャピチャ		0	0	splashing (water)|chubby (and cute); plump
+西貢;柴棍	サイゴン		0	1	Saigon
+巴格達	バグダッド;バグダード		3	1	Baghdad (Iraq)
+巴基斯担	パキスタン		3	1	Pakistan
+巴奈馬	パナマ		3	1	Panama
+巴里	パリ		3	1	Paris (France)
+	ピロシキ;ビロシキ		0	0	piroshki (Russian pierogi; meat and eggs, etc. baked in bread)
+ＰＲ	ピーアール		3	0	PR; public relations
+	ピーク		5	0	peak|peek
+	ピーコート;ピー・コート		0	0	pea coat
+	ピーコック		0	0	peacock
+	ピージャケット;ピー・ジャケット		0	0	pea jacket
+	ピース		3	0	peace|peas|piece|peace sign; V sign
+	ピースワーク		0	0	piecework
+	ピーターパンシンドローム;ピーター・パン・シンドローム		3	0	Peter Pan syndrome
+	ピーチ		3	0	peach
+	ピーナッツ;ピーナツ		3	0	peanut
+	ピーナッツバター;ピーナツバター;ピーナッツ・バター;ピーナツ・バター		0	0	peanut butter
+	ピーピングトム;ピーピング・トム		3	0	Peeping Tom
+	ピープショー;ピープ・ショー		0	0	peep show
+	ピープル		3	0	people
+	ピープルズキャピタリズム;ピープルズ・キャピタリズム		3	0	people's capitalism
+	ピーヘン		0	0	peahen
+	ピーマン;ぴーまん		3	0	bell pepper; green pepper; pimiento; pimento
+	ピアジェ		3	0	Piaget
+	ピアス		3	0	earrings (for pierced ears)|ear piercing; body piercing
+	ピアッツァ		0	0	piazza
+	ピアニカ		0	0	Pianica; melodica
+	ピアニスト		3	0	pianist
+	ピアノ;ピヤノ		5	0	piano
+	ピエロ		3	0	clown
+	ピオニール;ピオネール		0	0	pioneer
+	ピカソ		3	0	Picasso
+	ピカタ		0	0	piccata
+	ピカドール		0	0	picador
+	ピカドン;ぴかどん		0	0	atomic bomb
+	ピカレスク		0	0	picaresque (novel)
+	ピギーバック		0	0	piggyback (system)
+	ピクセル		0	0	pixel; picture element; PEL
+	ピクチャー;ピクチャ		3	0	picture
+	ピクトグラフ		0	0	pictograph
+	ピクニック		5	0	picnic
+	ピクルス;ピックルス		0	0	pickles
+	ピグミー		0	0	pygmy; pigmy
+	ピケ		3	0	pique|picket
+	ピケット		0	0	picket
+	ピコ		2	0	pico-; 10^-12
+	ピコット		0	0	picot
+	ピコファラド		0	0	picofarad; pf
+	ピザ;ピッツァ;ピッツア		3	0	pizza|fat, ugly person
+	ピザパイ;ピザ・パイ		0	0	pizza pie
+	ピジンイングリッシュ;ピジン・イングリッシュ		0	0	pidgin English
+	ピスト		0	0	piste
+	ピストル		5	0	pistol
+	ピストン		3	0	piston; plunger
+	ピチカート;ピッチカート		0	0	pizzicato
+	ピッキング		3	0	order picking (taking goods from a warehouse to fulfil customer orders)|lock picking|picking (a guitar, banjo, etc.)
+	ピック		3	0	pick; plectrum|ice pick|pickaxe|pick (of an ice axe)|pick (tool for picking a lock); lock pick
+	ピックアップサービス;ピックアップ・サービス		3	0	pickup service
+	ピックオフプレー;ピックオフ・プレー		0	0	pickoff play
+	ピッケル		0	0	ice axe
+	ピッコロ		0	0	piccolo
+	ピッチ		3	0	pace; rate; speed|pitch (i.e. angle, space, field, sound, etc.)|pitch (from distilling petroleum, tar, etc.)|pitch (football, rugby); playing field|PHS portable phone
+	ピッチアウト		0	0	pitchout
+	ピッチャー		3	0	pitcher|pitcher (container); jug
+	ピッチング		3	0	pitching
+	ピッチングマシーン;ピッチングマシン;ピッチング・マシーン;ピッチング・マシン		0	0	pitching machine
+	ピット		3	0	pit
+	ピットイン;ピット・イン		0	0	pit stop
+	ピテカントロプスエレクトゥス;ピテカントロプス・エレクトゥス		0	0	Pithecanthropus erectus
+	ピペット		0	0	pipette
+	ピボット;ピヴォット;ピポット		0	0	pivot
+	ピューリタン		0	0	Puritan|puritan
+	ピューリッツァー;ピュリッツァー;ピューリッツアー;ピュリッツアー		0	0	Pulitzer (as in Pulitzer Prize)
+	ピューレ;ピュレ		0	0	puree
+	ピュア;ピュアー		3	0	pure
+	ピュアモルト;ピュア・モルト		0	0	pure malt
+	ピュアリスト		0	0	purist
+	ピラニア		3	0	piranha
+	ピラフ		3	0	pilaf
+	ピラミッド		3	0	pyramid
+	ピラミッドセリング;ピラミッド・セリング		0	0	pyramid selling
+	ピリ		3	0	period; full stop|piri; Korean double reed instrument
+	ピリオディック		0	0	periodic
+	ピリオド		5	0	period; dot character|period (era, amount of time)|period
+	ピリン		0	0	pyrine
+	ピリング		0	0	pilling
+	ピル		3	0	pill|birth-control pill; oral contraceptive; the pill
+	ピルグリムファーザーズ;ピルグリム・ファーザーズ		0	0	Pilgrim Fathers (early Puritan settlers in North America)
+	ピロティ		0	0	pile; stilt; column; pillar|building raised on columns
+	ピン		5	0	pin (e.g. hairpin, bowling pin, golf pin, etc.)|one (on dice, in cards, etc.)|beginning; best|kickback
+ピンと来る;ぴんと来る	ピンとくる=ピンと来る;ぴんとくる=ぴんと来る	k	0	1	to get (a joke or explanation); to strike home; to click; to know intuitively
+ピン撥ね	ピンはね;ピンハネ		3	1	taking a cut (of someone else's money); taking a rake-off; pocketing a kickback; skimming (a percentage of the profits, proceeds, etc.)
+	ピンアップ;ピンナップ		0	0	pinup
+	ピンカール;ピン・カール		0	0	pin curl
+	ピンキー		0	0	pinky
+	ピンキング		0	0	pinking
+	ピンク		5	0	pink|erotic (usually used in relation to the sex industry); blue; pornographic
+	ピンクカラー;ピンク・カラー		0	0	pink-collar (i.e. service-industry worker)|pink colour; pink color
+	ピンクサロン;ピンク・サロン		0	0	nightclub with hostesses; risqué bar; dubious nightclub
+	ピンクノイズ;ピンク・ノイズ		0	0	pink noise
+	ピンクムード;ピンク・ムード		0	0	pink mood; sexually charged atmosphere
+	ピンクレディー;ピンク・レディー		0	0	pink lady
+	ピンセット		3	0	tweezers; forceps
+	ピンタック;ピン・タック		0	0	pin tuck
+	ピンチ		3	0	pinch; crisis; tough spot; predicament|clothespin
+	ピンチヒッター;ピンチ・ヒッター		3	0	pinch hitter
+	ピンチランナー;ピンチ・ランナー		0	0	pinch runner
+	ピント		5	0	focus (of a lens); focal point|point (of a discussion, e.g. on-point, off-point)
+ピントが外れる	ピントがはずれる	1	0	0	to be out of focus|to be off the point; to not have got the point
+	ピンナップガール;ピンナップ・ガール		0	0	pinup girl
+	ピンホール		0	0	pinhole|pinholing (printing defect)
+	ピンポイント		3	0	pinpoint
+	ピンポイントランディング;ピンポイント・ランディング		0	0	pinpoint landing
+	ピンポン;ピンポーン		5	0	ping-pong; table tennis|exactly!; surely!; that's it!|ding dong (sound of door bell, chime, etc.)
+	ピンレバーウォッチ		0	0	pin lever watch
+ｐＨ	ペーハー;ピーエイチ;ピーエッチ;ペー・ハー;ピー・エイチ;ピー・エッチ		0	0	pH
+ＰＯＳシステム	ポスシステム;ピーオーエスシステム		0	0	point of sales system; POS system
+飴	あめ		6	0	(hard) candy; toffee|rice-sugar; sugar made from the starch of rice, potatoes, etc.|amber; yellowish-brown
+飴玉;あめ玉	あめだま		0	0	candy
+庵;菴;廬	いおり;あん=庵,菴;いお		4	0	hermitage; retreat
+烏滸がましい;痴がましい	おこがましい	i	0	1	presumptuous; impertinent; impudent; cheeky|ridiculous; laughable; absurd
+援引	えんいん		0	0	reference
+援軍	えんぐん		1	0	reinforcement
+援助	えんじょ		7	0	assistance; aid; support
+援兵	えんぺい		0	0	reinforcements; relief
+援用	えんよう		1	0	quotation (to support one's argument); citation (e.g. of a precedent); invocation; claim
+牡蠣;牡蛎;蠣;硴	かき;ぼれい=牡蠣,牡蛎;カキ		3	1	oyster; oyster shell
+却って	かえって		5	1	on the contrary; rather; all the more; instead
+却下	きゃっか		1	0	rejection; dismissal
+許す;赦す;聴す	ゆるす	5	7	0	to permit; to allow; to approve; to consent to|to forgive; to pardon; to excuse; to tolerate|to exempt (someone) from; to remit; to release; to let off|to acknowledge; to admit|to trust; to confide in; to let one's guard down
+靴;沓;履;鞋	くつ		7	0	shoe; shoes; boots; footwear
+靴一足;くつ一足	くついっそく		0	0	pair of shoes
+靴屋;くつ屋	くつや		1	0	shoe store; shoe shop; shoemaker
+靴音	くつおと		0	0	walking sound; footsteps
+靴下;くつ下;沓下	くつした		6	0	socks; sock; stockings; stocking
+靴型	くつがた		0	0	shoe last; shoe stretcher
+靴ずれ;靴擦れ	くつずれ		0	0	shoe sore; foot blister (caused by shoes)
+靴直し	くつなおし		0	0	shoe repair
+靴底;沓底	くつぞこ		0	0	sole (of a shoe)|sole (fish)
+靴ひも;靴紐	くつひも		0	0	shoelace; bootlace
+靴べら;靴箆;靴篦	くつべら		0	0	shoehorn
+靴墨	くつずみ		0	0	shoe polish
+靴磨き;靴みがき;靴磨	くつみがき		0	0	shoeshine; shoe polishing
+経る;歴る	へる	1	6	0	to pass; to elapse; to go by|to pass through; to go through|to experience; to go through; to undergo
+穴;孔	あな		7	0	hole; opening; perforation|pit; hollow; hole (in the ground, etc.)|burrow; den; lair; holt|deficit; shortage; missing person (in a team, meeting, etc.)|vacancy; opening
+穴;尻	けつ		0	0	ass; arse; buttocks|rear; end|acupuncture point|hole; notch
+穴だらけにする	あなだらけにする	s	0	0	to fill with holes; to riddle (e.g. with bullets)
+穴ぼこ;穴凹	あなぼこ		0	0	hole; hollow|pothole (road, pavement, etc.)
+穴開け器;穴あけ器	あなあけき		0	0	(hole) punch; stiletto
+穴居	けっきょ		0	0	cave dwelling; troglodytism
+穴居人	けっきょじん		0	0	cave dweller; caveman
+穴熊;貛	あなぐま;あなくま;アナグマ		1	1	badger|Eurasian badger (Meles meles)|defensive opening for shogi
+穴子;海鰻	あなご		0	0	garden eel; conger eel (esp. the common Japanese conger, Conger myriaster)
+穴場	あなば		1	0	little-known good place; good out-of-the-way place; well-kept secret place; hole-in-the-wall
+穴蔵;穴倉;窖;穴ぐら	あなぐら		0	0	cellar; cave; hole in the ground
+穴埋め;穴うめ	あなうめ		4	0	filling (up) a hole|filling in (for a gap, vacancy, etc.); stopgap; filler (e.g. article)|making up (for a loss, damage, etc.); covering (a deficit); compensation|cloze deletion (test format)
+更かす	ふかす	5	0	0	to sit up late
+更ける;深ける	ふける	1	6	0	to get late; to advance; to wear on
+更なり	さらなり		0	0	of course
+更に	さらに		6	1	furthermore; again; after all; more and more
+更位	こうい		0	0	second accession of the same emperor
+更衣室	こういしつ		6	0	locker room; changing room; dressing room
+更改	こうかい		4	0	renewal; extension; revision
+更始	こうし		0	0	renewal; reform
+更紗	サラサ		0	0	cotton print; calico
+更新	こうしん		5	0	renewal; update; innovation; improvement
+更正	こうせい		4	0	correction; revision; rectification
+更生	こうせい		4	0	rehabilitation; remaking one's life; starting life anew|rebirth; regeneration; reorganization; rebuilding|coming back to life; revival; resuscitation
+更生期	こうせいき		0	0	change of life; menopause
+更代	こうたい		0	0	exchange (something)
+更地;さら地;新地	さらち		0	0	empty lot; vacant plot of land
+更迭	こうてつ		4	0	change (of personnel); reshuffle (e.g. of a cabinet); shake-up; dismissal (e.g. of a minister)
+更年期	こうねんき		1	0	menopause; change of life
+蹴る	ける	5	5	0	to kick|to refuse; to reject|to stamp (on the ground); to firmly press one's feet (against something)
+蹴球	しゅうきゅう		0	0	football (incl. soccer, rugby, American football, etc.; esp. used for soccer)
+蹴散らす	けちらす	5	0	0	to kick about; to kick around|to scatter (a crowd, the enemy, etc.); to rout
+蹴上げる	けあげる	1	0	0	to kick up (a ball, dust, etc.); to kick upwards (at)
+蹴飛ばす;蹴とばす	けとばす	5	0	0	to kick away; to kick off; to kick hard|to refuse curtly; to reject outright
+助ける;援ける;救ける;扶ける;佐ける;佑ける;輔ける	たすける	1	6	0	to save; to rescue|to help; to assist|to support (financially); to contribute (to); to provide aid|to facilitate; to stimulate; to promote; to contribute to
+吹き上げる;噴き上げる	ふきあげる	1	0	0	to blow up (i.e. wind); to blow upwards; to spout into the air
+水黽;水馬;飴坊	あめんぼ;あめんぼう;アメンボ;アメンボウ		0	1	pond skater (any insect of family Gerridae); water strider
+整え	ととのえ		0	0	preparation; arrangement; execution
+整える;調える;斉える	ととのえる	1	5	0	to put in order; to arrange; to tidy up; to straighten|to get ready; to prepare; to arrange; to supply|to work out (e.g. business deal); to arrange (e.g. marriage); to settle
+整形	せいけい		1	0	orthopedics; plastic surgery; cosmetic surgery|smoothing (bursty traffic, etc.); shaping; fairing
+整形外科	せいけいげか		4	0	orthopedic surgery; orthopaedic surgery; orthopedics; orthopaedics|plastic surgery; cosmetic surgery
+整合	せいごう		5	0	adjustment; coordination; integration; conformity
+整合性	せいごうせい		0	0	integrity; consistency; conformity; compliance
+整数	せいすう		5	0	integer
+整然;井然	せいぜん		1	0	orderly; regular; systematic; well-organized
+整地	せいち		1	0	levelling of ground (for construction)|preparation of soil (for planting)
+整頓	せいとん		5	0	orderliness; put in order; tidying up; arranging neatly
+整備	せいび		7	0	maintenance; servicing|putting in place; establishment; development; preparation
+整理	せいり		7	0	sorting; arrangement; organization; putting in order|liquidation; settlement; consolidation; clearance (e.g. debt)|retrenchment; curtailment; cutting down; disposal
+整理券	せいりけん		0	0	numbered ticket (e.g. to determine order of service in shop, etc.)|zone ticket; boarding ticket; bus ticket dispensed at boarding, used to show where one boarded
+整理番号	せいりばんごう		0	0	reference number
+整流	せいりゅう		0	0	rectification|commutation
+整流器	せいりゅうき		0	0	rectifier
+整列	せいれつ		6	0	standing in a row; forming a line; alignment
+晴らす;霽らす	はらす	5	1	0	to dispel; to clear away; to refresh (oneself)|to accomplish a goal
+晴れ;晴;霽れ	はれ		6	0	clear weather; fine weather|formal; ceremonial; public|cleared of suspicion
+晴れる;霽れる	はれる	1	6	0	to clear up; to clear away; to be sunny; to stop raining|to refresh (e.g. spirits)|to be cleared (e.g. of a suspicion)|to be dispelled; to be banished
+晴れ間;晴間;霽れ間	はれま		1	0	break (in the weather, esp. rain or snow); interval of clear weather|patch of blue sky
+晴れ上がる	はれあがる	5	0	0	to clear up
+晴れ着姿	はれぎすがた		0	0	dressed up (in fine clothes)
+晴れ舞台;晴舞台	はれぶたい		0	0	big moment (e.g. performance, in the spotlight); gala occasion; (on the) world stage
+晴一時小雨	はれいちじこさめ		0	0	clear, with brief light rain
+晴後雨;晴れ後雨	はれのちあめ		0	0	clear then rain (e.g. weather forecast)
+晴耕雨読	せいこううどく		0	0	working in the field in fine weather and reading at home in rainy weather; living in quiet retirement dividing time between work and intellectual pursuits
+晴天	せいてん;せいでん		6	0	fine weather (i.e. little or no clouds); fair weather; clear weather; clear sky
+晴曇	せいどん		0	0	fine weather and cloudy
+晴夜	せいや		0	0	clear night
+晴朗	せいろう		0	0	clear; fair; fine; serene
+青天の霹靂;晴天の霹靂;青天のへきれき;晴天のへきれき	せいてんのへきれき		0	0	a bolt out of the blue
+側;傍;端	そば=側,傍;そく=側;はた		7	1	near; close; beside; vicinity|third person
+側む	そばむ	5	0	0	to lean to one side; to oppose; to look aside; to regret
+側める	そばめる	1	0	0	to shove to one side; to look at out of the corner of one's eyes
+側圧	そくあつ		0	0	lateral pressure
+側泳	そばえい		0	0	side stroke
+側火山	そっかざん		0	0	parasite volcano
+側近	そっきん		5	0	close associate; close aide; brains-truster
+側近く;そば近く;傍近く	そばちかく		0	0	nearby
+側近者	そっきんしゃ		0	0	close associate
+側溝	そっこう		1	0	gutter; ditch
+側根	そっこん		0	0	lateral root
+側仕え	そばづかえ		0	0	personal attendant; valet; maid
+側室	そくしつ		1	0	concubine (of a noble)
+側射	そくしゃ		0	0	flanking fire
+側車	そくしゃ		0	0	side car
+側線	そくせん		0	0	sidetrack; siding|lateral line (of a fish)
+側背	そくはい		0	0	flank
+側部	そくぶ		0	0	the side
+側壁	そくへき		1	0	side wall
+側辺	そくへん		0	0	corner
+側面	そくめん		7	0	side; flank; profile; sidelight|aspect; dimension
+側面観	そくめんかん		0	0	side view
+側面図	そくめんず		0	0	side view
+側役	そばやく		0	0	personal attendant
+退ける;斥ける;却ける	しりぞける	1	0	0	to repel; to drive away; to repulse; to reject
+値切る;直切る	ねぎる	5	6	0	to drive a bargain; to beat down the price; to haggle
+痴漢	ちかん		4	0	molester; groper; masher; pervert
+痴情	ちじょう		0	0	being struck mad by love; foolish passion; blind love; infatuation
+痴人	ちじん		0	0	dunce; fool; idiot
+痴態	ちたい		0	0	foolishness; silliness
+痴呆;痴ほう	ちほう		5	0	dementia
+致す	いたす	5	6	1	to do
+致死	ちし		4	0	lethal; fatal
+致死量	ちしりょう		1	0	lethal dose
+致命	ちめい		1	0	fatal
+致命傷	ちめいしょう		4	0	fatal wound
+致命的	ちめいてき		6	0	fatal; lethal
+聴き込む;聴きこむ	ききこむ	5	0	0	to listen intently; to focus on (music, speech, etc.)
+聴解	ちょうかい		0	0	listening comprehension
+聴覚	ちょうかく		6	0	the sense of hearing
+聴講	ちょうこう		6	0	lecture attendance; auditing
+聴取	ちょうしゅ		5	0	hearing (of a statement, opinion, explanation, etc.); asking; questioning (e.g. a suspect); enquiry|listening (e.g. to the radio)
+聴衆	ちょうしゅう		7	0	audience; attendance; hearers
+聴診器	ちょうしんき		1	0	stethoscope
+聴導犬	ちょうどうけん		0	0	hearing assistance dog
+聴聞会	ちょうもんかい		1	0	hearing (by a government agency)
+聴力	ちょうりょく		1	0	hearing ability
+直	なお		0	0	ordinary; common|doing nothing
+直	ひた		0	1	earnestly; immediately; exactly
+直き	なおき		0	0	straight; upright
+直ぐ	すぐ		5	1	immediately; at once; right away; directly|soon; before long; shortly|easily; readily; without difficulty|right (near); nearby; just (handy)|honest; upright; frank; straightforward
+直ぐに	すぐに		3	1	immediately; right away; at once; instantly
+すぐ側;直ぐそば;直ぐ側	すぐそば		3	1	right beside; close to; nearby
+直ぐさま;直ぐ様;すぐ様	すぐさま		3	1	immediately; promptly
+直し	なおし		5	0	correction; rectification|mending; repair
+直し物	なおしもの		0	0	mending
+直ちに	ただちに		7	0	at once; immediately; right away; without delay|directly (face, lead to, etc.); automatically (mean, result in, etc.)
+直と;頓と	ひたと		0	1	close to|directly (e.g. staring)|suddenly (e.g. stopping)
+直に	じかに		5	1	directly; in person; firsthand
+直に	じきに		5	0	immediately; right away; at once; soon|easily; readily
+直営	ちょくえい		4	0	direct management
+直映館	ちょくえいかん		0	0	chain movie theaters; chain movie theatres
+直往	ちょくおう		0	0	going unhesitatingly forward
+直往邁進	ちょくおうまいしん		0	0	push boldly forward
+直押しに	ひたおしに		0	0	steadily
+直下	ちょっか		4	0	directly under|falling perpendicularly
+直覚	ちょっかく		0	0	intuition; insight
+直角	ちょっかく		6	0	right angle; perpendicular
+直轄	ちょっかつ		4	0	direct control
+直轄植民地	ちょっかつしょくみんち		0	0	crown colony
+直轄地	ちょっかつち		0	0	area under direct control (of the shogun)
+直巻き	ちょくまき		0	0	series-wound
+直感;直観	ちょっかん		6	0	intuition; instinct; insight; hunch
+直系	ちょっけい		4	0	direct descent; direct line
+直撃	ちょくげき		6	0	direct hit
+直撃弾	ちょくげきだん		0	0	direct hit
+直結	ちょっけつ		1	0	direct connection; direct link
+直言	ちょくげん		1	0	straight talk; plain speaking; speaking frankly
+直後	ちょくご		7	0	immediately following
+直交	ちょっこう		0	0	orthogonal
+直航	ちょっこう		1	0	direct voyage; direct service
+直行	ちょっこう		4	0	through; non-stop; direct; going straight to
+直参	じきさん		0	0	immediate follower (of the shogun)
+直視	ちょくし		6	0	looking someone in the eyes; taking a straight look at something
+直射	ちょくしゃ		1	0	direct fire; frontal fire; direct rays (of sunlight)
+直取引	じきとりひき;じかとりひき		0	0	direct transaction; spot transaction
+直出	ちょくしゅつ		0	0	shooting straight out; growing straight down
+直焼き	じかやき		0	0	broiling over an open fire
+直上	ちょくじょう		0	0	above; going steadily upward
+直情	ちょくじょう		0	0	frankness; impulsiveness
+直情径行	ちょくじょうけいこう		0	0	impulsive and straightforward; guileless
+直進	ちょくしん		6	0	going straight on; going straight ahead
+直垂れ	ひたたれ		0	0	ancient ceremonial court robe
+直税	ちょくぜい		0	0	direct tax
+直積み出し	じきつみだし		0	0	immediate shipment
+直接	ちょくせつ		7	0	direct; immediate; personal; firsthand
+直接会談	ちょくせつかいだん		0	0	direct discussion; direct talks
+直接回答	ちょくせつかいとう		0	0	immediate, direct response
+直接関係	ちょくせつかんけい		0	0	direct relation
+直接競争	ちょくせつきょうそう		0	0	direct competition
+直接協議	ちょくせつきょうぎ		0	0	direct talks; direct discussion; direct discussions
+直接教授法	ちょくせつきょうじゅほう		0	0	direct method
+直接行動	ちょくせつこうどう		1	0	direct action
+直接購入	ちょくせつこうにゅう		0	0	direct purchase
+直接支援	ちょくせつしえん		0	0	direct support
+直接照準射撃	ちょくせつしょうじゅんしゃげき		0	0	direct fire
+直接税	ちょくせつぜい		4	0	direct tax
+直接接触	ちょくせつせっしょく		0	0	direct contact
+直接接続	ちょくせつせつぞく		0	0	making a direct connection
+直接的	ちょくせつてき		4	0	direct
+直接伝染	ちょくせつでんせん		0	0	direct infection
+直接比較	ちょくせつひかく		0	0	direct comparison
+直接費	ちょくせつひ		0	0	direct cost
+直接目的語	ちょくせつもくてきご		0	0	direct object
+直接話法	ちょくせつわほう		0	0	direct quotation
+直線	ちょくせん		7	0	straight line
+直銭形	ちょくせんけい		0	0	rectangular figures
+直前	ちょくぜん		7	0	just before
+直訴	じきそ		1	0	direct appeal
+直奏	じきそう		0	0	direct report to the throne
+ひた走り;直走り	ひたはしり;ひたばしり		0	0	running swiftly; running at full speed
+直送	ちょくそう		1	0	direct delivery
+地下足袋;直足袋	じかたび		1	0	work tabi; split-toed heavy cloth shoes with rubber soles
+直属	ちょくぞく		4	0	direct control; direct supervision
+直達	じきたつ		0	0	direct delivery
+直談判	じかだんぱん;じきだんぱん		1	0	direct talks; direct negotiations; talking to somebody in person
+直中;只中;ただ中	ただなか		0	0	middle
+直腸	ちょくちょう		1	0	rectum
+直通	ちょくつう		6	0	direct line; direct communication; connecting directly; through service
+直弟子	じきでし		0	0	personal pupil
+直伝	じきでん		0	0	direct transmission (of mystery, skill, secret, etc.); initiation
+直渡し	じきわたし		0	0	direct delivery
+直刀	ちょくとう		0	0	straight sword
+直売	ちょくばい		1	0	direct selling; direct sales
+直筆	じきひつ		1	0	one's own handwriting; autograph
+直筆	ちょくひつ		0	0	writing with an upright brush (using just the tip to create a narrower stroke)|frank writing; writing the bare facts
+直払い	じきはらい		0	0	cash payment
+直方体	ちょくほうたい		1	0	right-angled parallelepiped; cuboid; rectangular solid
+直面	ちょくめん		5	0	confrontation|to face; to confront; to encounter
+直訳	ちょくやく		1	0	literal translation; direct translation
+直覧	じきらん		0	0	respectfully looking at (something)
+直立	ちょくりつ		1	0	standing upright; standing straight; standing erect|rising perpendicularly; rising straight up; towering high
+直立茎	ちょくりつけい		0	0	erect stem
+直立不動	ちょくりつふどう		0	0	standing at attention
+直流	ちょくりゅう		1	0	direct current; DC
+直列	ちょくれつ		6	0	series (e.g. electrical)|serial
+直喩	ちょくゆ		0	0	simile
+直截	ちょくせつ;ちょくさい		0	0	direct; frank; straightforward; plain|decisive; prompt
+抵触;觝触;牴触	ていしょく		4	0	infringement (of a law, treaty, etc.); contravention; running afoul|conflict (with a theory, claim, etc.); inconsistency; incompatibility; contradiction
+滴;雫	しずく		6	0	drop (e.g. of water); drip
+滴り	したたり		0	0	dripping; drop; trickle|water trickling from moss, rocks, or cliffs in the summer
+滴る	したたる	5	0	0	to drip; to drop; to trickle|to overflow (with freshness, beauty, etc.)
+滴下	てきか		0	0	drip; drop; distill
+滴定量	てきていりょう		0	0	titer; titre
+胴忘れ;胴忘	どうわすれ		0	0	lapse of memory; forgetting for a moment something one knows well; (something) slipping one's mind
+奴	やっこ		0	0	servant (esp. a samurai's attendant)|chivalrous man (Edo period)|cubed tofu (often served cold)|kite shaped like an Edo-period footman|Edo-period hairstyle worn by samurai's attendants
+奴	やつ;しゃつ		6	1	fellow; guy; chap|thing; object|he; she; him; her
+奴隷	どれい		4	0	slave; servant|slavery
+胴	どう		6	0	trunk; torso; body; abdomen|plastron (in kendo); touching the plastron (kimari-te in kendo)|frame (of a drum, etc.); sound box (of a shamisen, etc.); hull (of a ship)
+胴が長い	どうがながい	i	0	0	having a long body; long-bodied
+胴回り;胴まわり	どうまわり		0	0	waist; girth; measurement around waist
+胴上げ;胴揚げ	どうあげ		6	0	tossing (someone) into the air (in celebration)
+胴体	どうたい		6	0	body; trunk; torso; hull (boat)
+胴乱	どうらん		0	0	vasculum; case for botanical specimens|satchel; small leather bag
+銅像;胴像	どうぞう		6	0	bronze statue
+年;歳	とし		7	0	year|age; years|past one's prime; old age
+年がら年中;年柄年中	ねんがらねんじゅう		0	0	all year round; all the time; year in and year out
+年が寄る	としがよる	5	0	0	to grow old
+年が年	としがとし		0	0	considering this age
+年が年中	ねんがねんじゅう		0	0	all year round; year after year
+年の功	としのこう		0	0	wisdom of age; sagacity of one's years; old-man's wisdom
+年の市;歳の市	としのいち		0	0	year-end fair; year-end market
+年の瀬;歳の瀬	としのせ		1	0	the year end; end of the year; last days of the year
+年の豆	としのまめ		0	0	beans of the bean-scattering ceremony
+年の暮れ;年の暮	としのくれ		1	0	year end
+年ぶり;年振り	ねんぶり		0	0	after an interval of ... years; for the first time in ... years
+年までに	ねんまでに		0	0	before the year ...
+年を越す	としをこす	5	0	0	to enter a New Year
+年をとる;歳をとる;年を取る;歳を取る	としをとる	5	3	0	to grow old; to age
+年を拾う	としをひろう	5	0	0	to grow old
+年益	ねんえき		0	0	annual profit
+年越し;年越	としこし		1	0	New Year's Eve; end of the year
+年下	としした		6	0	younger; junior
+年賀	ねんが		6	0	New Year's greetings; New Year's call; New Year's gift
+年賀状	ねんがじょう		6	0	New Year's card
+年賀郵便	ねんがゆうびん		0	0	New Year's mail
+年賀葉書	ねんがはがき		0	0	New Year's postcard
+年会	ねんかい		4	0	conference; annual convention
+年会費	ねんかいひ		0	0	annual fee
+年回	ねんかい		0	0	death anniversary; Buddhist anniversary service
+年回り	としまわり		0	0	age relationship; luck attending age
+年改まる	としあらたまる	5	0	0	the New Year dawns
+年額	ねんがく		4	0	yearly amount
+年掛け	としがけ		0	0	yearly payment
+年割り	ねんわり		0	0	annual rate
+年刊	ねんかん		4	0	annual publication; year of publication
+年鑑	ねんかん		1	0	yearbook; almanac; annual
+年間	ねんかん		7	0	(period of) a year|during an era
+年間収益	ねんかんしゅうえき		0	0	yearly revenue
+年寄り子	としよりご		0	0	child born of older parents|child raised by grandparents; child spoiled by doting grandparents
+年寄りくさい;年寄り臭い	としよりくさい	i	0	0	in the manner of an old person; like that of an old person; fusty; old-fashioned
+年寄りじみた;年寄り染みた	としよりじみた		0	0	like an old man; like an old woman
+年寄り役	としよりやく		0	0	senior's role
+年寄る	としよる	5	1	0	to grow old
+年忌	ねんき		0	0	death anniversary; Buddhist anniversary service
+年季;年期	ねんき		0	0	period of an apprentice's contract (usu. ten years)|apprenticeship; indentureship; indenture|one-year period
+年期者	ねんきもの		0	0	apprentice
+年季明け;年期明け	ねんきあけ		0	0	expiration of a term of service
+年久しく	としひさしく		0	0	for many years; anciently
+年給	ねんきゅう		0	0	annual salary
+年強い	としづよい		0	0	child born in first half of the year
+年玉	としだま		0	0	New Year's gift
+年金	ねんきん		5	0	annuity; pension
+年月日	ねんがっぴ		6	0	date
+年限	ねんげん		1	0	length of time; term
+年後	ねんご		3	0	years later
+年功	ねんこう		1	0	long service
+年功加俸	ねんこうかほう		0	0	long service allowance; longevity pay
+年功序列	ねんこうじょれつ		4	0	seniority by length of service
+年功制度	ねんこうせいど		0	0	seniority rule
+年甲斐も無い;年甲斐もない;年がいもない	としがいもない	i	0	0	unbecoming; unsuitable; disgraceful; wrong for one's age
+年貢	ねんぐ		0	0	annual tribute; land tax
+年貢米	ねんぐまい		0	0	annual rice tax
+年号	ねんごう		6	0	name of an imperial era (e.g. Heisei, Shōwa); Japanese era name
+年頃;年ごろ	としごろ		5	0	approximate age; apparent age|marriageable age (esp. of a woman); age of maturity; age of adulthood|appropriate age (to ...); old enough (to ...)
+年頃日頃	としごろひごろ		0	0	these days
+年差	ねんさ		0	0	annual variation
+年祭	ねんさい		1	0	anniversary
+年祭り	としまつり		0	0	annual festival
+年産	ねんさん		5	0	annual production
+年産額	ねんさんがく		0	0	annual production
+年始	ねんし		7	0	beginning of the year; new year|New Year's call; New Year's greetings
+年始状	ねんしじょう		0	0	New Year's card
+年子	としご		0	0	child born within a year of another; children born in consecutive years
+年次	ねんじ		5	0	annual; yearly|year (e.g. of graduation); nth year (e.g. student); order by year
+年次報告	ねんじほうこく		0	0	chronological report; chronicle
+年若	としわか		0	0	young; youthful
+年若い	としわかい	i	0	0	young; youthful
+年弱	としよわ		0	0	child born in last half of the year
+年取る;年とる;歳とる;歳取る	としとる	5	0	0	to grow old; to age
+年収	ねんしゅう		7	0	annual income
+年初	ねんしょ		4	0	beginning of the year
+年少	ねんしょう		1	0	young; juvenile
+年少者	ねんしょうしゃ		0	0	youth; minor; young people
+年上	としうえ		6	0	older; senior
+年嵩;年かさ	としかさ		0	0	senior; older; elderly
+年数	ねんすう		4	0	number of years
+年生	ねんせい		4	0	pupil in ... year; student in ... year
+年盛り	としざかり		0	0	prime of life
+年税	ねんぜい		0	0	annual tax
+年租	ねんそ		0	0	annual tax
+年増	としま		0	0	mature woman; middle-aged woman
+年代	ねんだい		7	0	age; era; period; date
+年代記	ねんだいき		0	0	annals; chronicle; chronology
+年代順	ねんだいじゅん		0	0	chronological order
+年端;年歯	としは;ねんし=年歯		0	0	age; years (old)
+年男	としおとこ		4	0	Man of the Year, referring to a man born in a year with the same Chinese zodiac sign as the current year
+年中;年じゅう	ねんじゅう;ねんちゅう=年中;ねんぢゅう=年中		6	0	whole year; all year round; throughout the year|always; all the time; perpetually|during an era|middle class (of a nursery school, etc.)
+年中行事	ねんちゅうぎょうじ;ねんじゅうぎょうじ;ねんぢゅうぎょうじ		1	0	annual function; annual event
+年中失言	ねんじゅうしつげん		0	0	always saying the wrong thing
+年長	ねんちょう		6	0	senior; older
+年長者	ねんちょうしゃ		0	0	senior; elder; person older than oneself
+年度	ねんど		7	0	fiscal year (usu. April 1 to March 31 in Japan); financial year|academic year; school year|product year
+年内	ねんない		5	0	by the end of the year
+年内に	ねんないに		0	0	within the year; before the year is out
+年波	としなみ		0	0	old age; oncoming age
+年配;年輩	ねんぱい		7	0	elderly; age; years
+年百年中	ねんびゃくねんじゅう		0	0	throughout the year; all the year round; always
+年譜	ねんぷ		1	0	chronological record
+年賦	ねんぷ		0	0	annual installment; annual instalment
+年分	ねんぶん		0	0	yearly amount
+年別	ねんべつ		0	0	by years
+年甫	ねんぽ		0	0	beginning of the year
+年暮れる	としくれる	1	0	0	the year ends
+年俸;年棒	ねんぽう		5	0	annual salary
+年報	ねんぽう		1	0	annual report; yearbook
+年忘れ	としわすれ		0	0	forgetting the hardships of the old year|year-end drinking party
+年ごとに;年毎に	としごとに		0	0	annually; every year
+年末	ねんまつ		7	0	end-of-year
+年明け	としあけ		5	0	beginning of the year; early in the New Year
+年明ける	としあける	1	1	0	the New Year dawns
+年来	ねんらい		5	0	for some years
+年利	ねんり		1	0	annual interest rate
+年輪	ねんりん		6	0	annual tree ring; growth ring|experience in life
+年礼	ねんれい		0	0	New Year's greetings
+年齢差	ねんれいさ		0	0	age difference
+年齢層	ねんれいそう		4	0	age range; age-group; age bracket
+年老いる	としおいる	1	1	0	to grow old
+粘土;埴土;埴	ねんど=粘土;ねばつち=粘土;へなつち=粘土,埴土;へな=粘土,埴		6	0	clay
+巴;鞆絵	ともえ		4	0	tomoe; heraldic design composed of two or more interlocked comma-shaped figures
+巴瓦	ともえがわら		0	0	comma-pattern tile
+巴旦杏	はたんきょう		0	0	plum; almond
+巴投げ	ともえなげ		0	0	overhead throw in judo
+杯;盃;坏;巵;卮;盞;觚;觴;酒盃	さかずき;さかづき;うき=盞		6	0	sake cup; cup for alcoholic beverages
+赴く;趣く;趨く	おもむく;おもぶく	5	3	0	to go in the direction of; to proceed toward; to proceed according to; to repair to|to become; to face (facts, circumstances, etc.)
+赴任	ふにん		7	0	moving to a different location to start a new job; (proceeding to) new appointment
+赴任地	ふにんち		0	0	place of (new) post; (new) place of appointment
+噴火	ふんか		7	0	eruption; volcanic eruption
+噴火口;噴火孔	ふんかこう		0	0	(volcanic) crater
+噴火山	ふんかざん		0	0	erupting volcano
+噴射	ふんしゃ		4	0	jet; spray; injection; jet propulsion
+噴出	ふんしゅつ		4	0	spewing; gushing; spouting; eruption
+噴水	ふんすい		6	0	water fountain
+噴霧器;噴霧機	ふんむき		0	0	sprayer; vaporizer; vaporiser; atomizer
+聞き取り;聴き取り;聞取り;聴取り	ききとり		6	0	listening comprehension; aural comprehension|hearing what others say; gathering information, opinions, etc.; public hearing
+聞き取る;聴き取る;聞きとる;聞取る;聴取る	ききとる	5	1	0	to catch (someone's words); to make out; to follow; to understand|to ask about (a situation, circumstances, etc.); to inquire
+聞き手;聞手;聴き手;聴手	ききて		7	0	hearer; listener; audience|interviewer; questioner
+聞き入る;聴き入る;聞きいる;聴きいる;聞入る;聴入る	ききいる	5	1	0	to listen attentively to; to be lost in
+ピン音;拼音;併音	ピンイン		0	1	Pinyin; Chinese romanization system
+鳴き声;啼き声;啼声;鳴声	なきごえ		4	0	cry (esp. animal); roar; chirp; tweet
+鳴く;啼く	なく	5	5	0	to make sound (of an animal); to call; to cry; to whine|to make a meld call (e.g. pung, kong)
+鳴らす	ならす	5	6	0	to ring; to sound; to chime; to beat|to be popular; to be esteemed; to be reputed|to state; to insist; to complain
+鳴り響く;鳴響く;鳴りひびく	なりひびく	5	0	0	to reverberate; to resound; to echo|to have one's fame spread; to be renowned
+鳴り渡る	なりわたる	5	0	0	to resound (echo) far and wide
+鳴る	なる	5	6	0	to sound; to ring; to resound; to echo
+鳴動	めいどう		0	0	rumbling; (ringing) cadence
+鳴門巻;鳴門巻き	なるとまき		0	0	kamaboko with a spiral whirlpool-like pattern
+油蝉;鳴蜩	あぶらぜみ;アブラゼミ		0	1	large brown cicada (Graptopsaltria nigrofuscata); aburazemi
+浴びせる	あびせる	1	6	0	to pour on
+浴びる	あびる	1	7	0	to dash over oneself (e.g. water); to take (e.g. shower); to bask in (e.g. the sun); to bathe in|to suffer (e.g. an attack); to draw (e.g. criticism, attention, praise); to have heaped upon; to be showered with
+浴室	よくしつ		6	0	bathroom
+浴場	よくじょう		4	0	bathhouse; (public) bath|bathroom
+浴槽	よくそう		6	0	bathtub
+歴仕	れきし		0	0	(successive lords) using the same retainers
+歴史	れきし		7	0	history
+歴史家	れきしか		0	0	historian
+歴史画	れきしが		0	0	history painting; painting of a historical, mythological or legendary event or figure
+歴史学	れきしがく		0	0	(study of) history
+歴史学派	れきしがくは		0	0	historical school (of economics)
+歴史観	れきしかん		0	0	historical viewpoint
+歴史劇	れきしげき		0	0	historical drama
+歴史上	れきしじょう		0	0	historic; historical
+歴史地図	れきしちず		0	0	historical map; atlas
+歴史地理	れきしちり		0	0	historical geography
+歴史的	れきしてき		7	0	historic; historical; traditional
+歴史的経緯から	れきしてきけいいから		0	0	for historical reasons
+歴史哲学	れきしてつがく		0	0	historical philosophy
+歴世	れきせい		0	0	successive generations; successive emperors
+歴戦	れきせん		1	0	long military service; having experienced many battles
+歴代	れきだい		5	0	successive generations; successive emperors
+歴代史	れきだいし		0	0	chronicles; annals
+歴朝	れきちょう		0	0	successive reigns; successive emperors; successive dynasties
+歴伝	れきでん		0	0	tradition
+歴日	れきじつ		0	0	the passing of time
+歴任	れきにん		1	0	successive jobs; consecutive jobs
+歴年齢;暦年齢	れきねんれい		0	0	chronological age
+歴法の改正	れきほうのかいせい		0	0	calendar reform
+歴訪	れきほう		5	0	round of calls; tour of visitation
+歴遊	れきゆう		0	0	touring
+歴覧	れきらん		0	0	looking around
+練り合わせる;練りあわせる;練り合せる	ねりあわせる	1	0	0	to knead together
+練り上げる;練りあげる;練上げる;煉り上げる;錬り上げる	ねりあげる	1	1	0	to knead well|to polish; to refine
+練り歩く;ねり歩く;練歩く;邌り歩く	ねりあるく	5	0	0	to parade; to march; to walk in procession
+練る;煉る	ねる	5	6	0	to knead; to thicken into a paste (stirring over a flame)|to polish (a plan, etc.); to refine; to elaborate; to work out|to train; to drill; to exercise|to gloss (silk); to soften; to degum|to tan (leather)
+練功	れんこう		0	0	skills acquired through hard training; feats of practice
+練習	れんしゅう		7	0	practice; training; drill; (an) exercise
+練習場	れんしゅうじょう		0	0	practice ground
+練乳;煉乳;れん乳	れんにゅう		0	0	condensed milk
+錬成;練成	れんせい		0	0	training; drilling
+剴切	がいせつ		0	0	appropriateness; adequacy; aptness; relevance
+嗚咽;鳴咽	おえつ		0	0	sobbing; weeping; fit of crying
+撥;枹;桴	ばち		0	0	plectrum; pick|drumstick for Japanese drums (e.g. taiko)
+じゅん菜;蓴菜	じゅんさい;ジュンサイ		0	1	water shield (Brasenia schreberi)
+胡蝶;蝴蝶	こちょう		0	0	butterfly
+譴責;けん責	けんせき		0	0	reprimand; rebuke; censure; reproof
+黴	かび;カビ		5	1	mold; mould; mildew
+ばい菌;バイ菌;黴菌	ばいきん=ばい菌,黴菌;バイきん=バイ菌		5	0	germ; germs; bacteria; mold|something harmful; vermin
+カビ臭い;かび臭い;黴臭い	かびくさい=かび臭い,黴臭い;カビくさい=カビ臭い	i	0	0	smelling of mold; musty; putrid|old-fashioned; stale; hackneyed; worn-out
+側	がわ;かわ		5	0	side (of something, or taking someone's side); part|(watch) case
+直	じき		7	0	soon; in a moment; before long; shortly|nearby; close|direct|spot transaction; cash transaction
+直	ちょく		5	0	direct; in person; frankness; honesty|night duty; shift (e.g. in a factory)
+直球	ちょっきゅう;ちょくきゅう		5	0	straight ball (pitch)|direct (e.g. question); blunt
+直談	じかだん;じきだん		0	0	personal account (of); direct talks
+直答	じきとう;ちょくとう		0	0	prompt answer; direct personal answer
+直披	じきひ;ちょくひ		0	0	personal; confidential (letter)
+直輸出	じきゆしゅつ;ちょくゆしゅつ		0	0	direct export
+直輸入	じきゆにゅう;ちょくゆにゅう		1	0	direct import
+直路	すぐみち;ちょくろ		0	0	straight road; short cut
+年々;年年	ねんねん;としどし		7	0	year by year; annually; every year; from year to year
+年月	としつき;ねんげつ		6	0	months and years
+年頭	ねんとう;としがしら		6	0	beginning of the year|the oldest person
+年表	ねんぴょう		6	0	chronological table
+梅雨;黴雨	つゆ;ばいう		6	0	rainy season (in Japan usu. from early June to mid-July)|rain during the rainy season
+浴衣	ゆかた;よくい		6	0	yukata (light cotton kimono worn in the summer or used as a bathrobe)
+歴青;瀝青	れきせい;チャン		0	0	asphalt; bitumen
+鮎;香魚;年魚	あゆ;こうぎょ=香魚;ねんぎょ=年魚;あい=鮎;アユ		4	1	sweetfish (Plecoglossus altivelis altivelis); ayu
+援護;掩護	えんご		5	0	covering; protection; backing; relief
+傍ら;側ら;傍;旁;側;脇	かたわら		4	0	side; edge; beside; besides|while (doing); in addition to; at the same time
+聞く;聴く	きく	5	5	0	to hear|to listen (e.g. to music)|to ask; to enquire; to query|to hear about; to hear of; to learn of|to follow (advice, order, etc.); to obey; to listen to; to comply with
+聞こえる;聞える;聴こえる;聴える	きこえる	1	6	0	to be heard; to be audible|to be said to be; to be reputed
+けり込む;蹴り込む	けりこむ	5	0	0	to kick in
+けり殺す;蹴り殺す	けりころす	5	0	0	to kick to death
+更訂;校訂	こうてい		0	0	revision
+交々;交交;交;相;更	こもごも		0	1	alternately; in succession
+衣替え;更衣;衣更え	ころもがえ		4	0	seasonal change of clothing; changing one's dress for the season|renovation; facelift; redesign; redecoration
+更衣	こうい		0	0	changing one's clothes
+更々;更更	さらさら		0	1	(not) at all; (not) in the least; (none) whatsoever
+直々;直直	じきじき		1	0	in person; personally; directly
+清々;清清;晴々;晴晴	せいせい		0	1	feeling refreshed; feeling relieved
+仄聞;側聞	そくぶん		0	0	hearing casually; hearing by chance; learning by hearsay
+側杖;傍杖;そば杖	そばづえ		0	0	blow received by a bystander; getting dragged in to somebody else's fight
+直接簡明;直截簡明	ちょくせつかんめい		0	0	simple and plain; staightforward
+直接法;直説法	ちょくせつほう		0	0	direct method; indicative mood
+直感的;直観的	ちょっかんてき		1	0	intuitive
+直径;直経	ちょっけい		7	0	diameter
+年老;年老い	としおい		1	0	old person
+年寄り;年寄;年より	としより		7	0	old person; elderly person; senior citizen|trustee of the Japan Sumo Association; retired high-ranking wrestler who is licensed to coach and receives retirement pay|senior statesman (of the Tokugawa shogunate)|important local official (under the Tokugawa Shogunate)
+整う;調う;斉う	ととのう	5	6	0	to be ready; to be prepared; to be arranged|to be in order; to be put in order; to be well-ordered; to be well-proportioned|to be adjusted; to be regulated; to be refined (e.g. of a face)|to be settled (e.g. treaty, contract); to be completed
+治す;直す	なおす	5	6	0	to cure; to heal|to fix; to correct; to repair|to do over again|to replace; to put back as it was|to convert (into a different state); to transform
+値段;直段	ねだん		7	0	price; cost
+年年歳歳;年々歳々	ねんねんさいさい		0	0	annually; every year; year in year out; from year to year
+年配者;年輩者	ねんぱいしゃ		0	0	elderly person
+年齢;年令	ねんれい		7	0	age; years
+晴れ着;晴着	はれぎ		1	0	(one's) Sunday best; (one's) best clothes; glad rags
+梅毒;黴毒	ばいどく		1	0	syphilis
+吹き出す;噴き出す;吹きだす;吹出す;噴出す;噴きだす	ふきだす	5	6	0	to spout out; to spurt out; to gush out; to jet out|to sprout; to bud|to burst into laughter|to blow (smoke, etc.)|to send out shoots (of a tree)
+吹き出る;噴き出る;吹出る;噴出る	ふきでる	1	0	0	to blow out; to spout out
+仄か;側か	ほのか		5	1	faint; indistinct; dim
+暦年;歴年	れきねん		1	0	calendar year; civil year; time; year after year
+歴々;歴歴	れきれき		0	0	notables; dignitaries; illustrious families|clear; plain; obvious
+年取った;年とった;歳とった;歳取った	としとった		5	0	old (person); aged
+歴然	れきぜん		4	0	evident; plain; distinct; clear
+直交性	ちょっこうせい		0	0	orthogonal; quadrature component
+聴従	ちょうじゅう		0	0	following advice
+噴飯	ふんぱん		0	0	bursting out laughing
+錬磨;練磨	れんま		0	0	training; practice; practising; cultivation
+整斉	せいせい		0	0	symmetrical
+致仕;致事	ちし;ちじ		0	0	resignation|seventy years of age
+痴話	ちわ		0	0	lovers talk; sweet nothings
+直滑降	ちょっかっこう		0	0	schuss; straight descent
+直円柱	ちょくえんちゅう		0	0	right cylinder
+聴許	ちょうきょ		0	0	permission
+胴衣	どうい		0	0	padded, sleeveless undergarment; vest
+胴元;筒元	どうもと		0	0	banker (gambling); bookmaker; person who runs a gambling den; person who rents out space for gambling and charges commission|manager; boss
+胴欲;胴慾	どうよく		0	0	avarice; heartlessness; greed
+噴門	ふんもん		0	0	cardia
+晴れ渡る;晴渡る;晴れわたる	はれわたる	5	0	0	to clear up; to become cloudless; to be refreshed
+援助交際	えんじょこうさい		3	0	paid dating (esp. with an underage girl; oft. involving selling of sex); compensated dating
+	ぴたっと;ピタッと		0	0	tightly; closely|exactly; precisely|suddenly (stopping)
+	ぴょこん;ピョコン		0	0	quickly, in a bouncing way (e.g. for a bow)
+靴拭き	くつふき		0	0	doormat
+致し方;いたし方	いたしかた		1	0	way; method; means; resource
+黴びる;黴る	かびる;カビる	1	0	1	to get moldy (mouldy); to get musty; to develop mildew
+筏;桴	いかだ;イカダ		0	1	raft|forearm protector|skewered baby-eel kabayaki
+直音	ちょくおん		0	0	single-kana sound
+年度初め	ねんどはじめ		0	0	beginning of the (fiscal) year
+練り;煉り;錬り	ねり		4	0	kneading; gloss; tempering|paste (e.g. bean paste, mustard paste)|parading of portable shrines and floats at festivals
+瀝青炭;歴青炭	れきせいたん		0	0	bituminous coal
+練炭;煉炭	れんたん		0	0	briquette (charcoal or coal)
+練達	れんたつ		1	0	expert(ise); skill; dexterity
+錬鉄;練鉄	れんてつ		0	0	wrought iron
+整風	せいふう		0	0	rectification
+晴雨計	せいうけい		0	0	barometer
+	ぴゅぴゅ		0	0	whistling of wind
+鳴り物;鳴物	なりもの		0	0	musical instrument; music|accompaniment instruments used in kabuki (excluding the shamisen)
+胴巻き	どうまき		0	0	bellyband; money belt
+浴客	よっきゃく;よっかく		1	0	bather; (hot springs resort) guest
+年恰好;年格好	としかっこう		0	0	apparent age (of someone); rough age
+聴音器;聴音機	ちょうおんき		0	0	listening instrument; sound detector; sound locator; acoustic locator
+靴下止め;靴下留め;靴下留	くつしたどめ		0	0	garters; suspenders
+浴用	よくよう		1	0	for bath use
+浴衣がけ;浴衣掛け;ゆかた掛け	ゆかたがけ		0	0	wearing a yukata; (in) one's informal summer kimono
+浴後	よくご		1	0	after bathing
+胴中	どうなか		0	0	trunk; torso
+胴切り	どうぎり		0	0	cutting horizontally into the torso (with a sword)
+胴長	どうなが		0	0	possessing a long torso
+胴着;胴衣	どうぎ		0	0	(sleeveless) undergarment; padded undershirt
+胴間声	どうまごえ		0	0	(vulgar) thick voice
+胴締め	どうじめ		0	0	scissors maneuver (in wrestling, judo, etc.); scissors manoeuvre|belt; waistband
+胴震い;胴顫い	どうぶるい		0	0	shivering
+噴気	ふんき		0	0	gas (fumes)
+噴気孔	ふんきこう		0	0	fumarole|blowhole (of a whale, etc.)
+噴泉	ふんせん		0	0	fountain; spring
+噴流	ふんりゅう		0	0	jet (of water)
+噴煙	ふんえん		4	0	(eruption of) smoke
+巴戦	ともえせん		0	0	dogfight|play-off with 3 wrestlers participating
+吹き上げ;噴き上げ;吹上げ;噴上げ	ふきあげ		0	0	place exposed to winds which blow up from below (usu. a beach); beach exposed to sea winds|fountain
+年中無休	ねんじゅうむきゅう		0	0	open every day of the year
+年末調整	ねんまつちょうせい		1	0	year-end tax adjustment
+年功序列制度	ねんこうじょれつせいど		0	0	the seniority system
+年甲斐	としがい		0	0	one's age
+年ごと;年毎	としごと		0	0	every year; year by year
+年次有給休暇	ねんじゆうきゅうきゅうか		0	0	annual paid vacation
+年式	ねんしき		0	0	model year (of an automobile, etc.)
+年余	ねんよ		1	0	more than a year
+年季奉公;年期奉公	ねんきぼうこう		0	0	apprenticeship; indentureship; indenture
+年始回り	ねんしまわり		0	0	New Year's calls
+年金受給者	ねんきんじゅきゅうしゃ		0	0	pensioner
+年金保険	ねんきんほけん		0	0	annuity insurance
+年金証書	ねんきんしょうしょ		0	0	annuity bond
+年金基金	ねんきんききん		0	0	pension fund
+年率	ねんりつ		5	0	annual rate (of interest)
+年強	としづよ		0	0	being older or a senior; the first half of the year
+年間計画	ねんかんけいかく		0	0	year's plan
+年頭教書	ねんとうきょうしょ		0	0	State of the Union Address (USA)
+年齢給	ねんれいきゅう		0	0	salary based on age
+飴色;あめ色	あめいろ		0	0	amber; yellowish-brown
+飴細工	あめざいく		0	0	candy fashioned in human and animal forms
+飴ん棒	あめんぼう		0	0	stick of candy
+飴煮	あめに		0	0	food boiled in sugared broth
+蹴上がり	けあがり		0	0	a kick; mounting a bar with a kick
+蹴爪;距	けづめ		0	0	fetlock (horse, etc.); spur (chicken, etc.); cockspur; dewclaw (dog, etc.)
+蹴込み	けこみ		0	0	riser; footboard
+蹴合い	けあい		0	0	kicking each other; cockfighting
+晴天乱気流	せいてんらんきりゅう		0	0	clear-air turbulence
+晴雨	せいう		0	0	(clear or rainy) weather
+晴れ姿	はれすがた		1	0	appearing in one's finest clothes; appearing in one's hour of triumph
+晴眼者	せいがんしゃ		0	0	sighted person
+晴れ晴れ;晴晴;晴々;晴ればれ;晴れ晴	はればれ		1	0	bright; cheerful
+晴れ晴れしい;晴々しい	はればれしい	i	0	0	clear; splendid; cheerful; bright (e.g. look)
+平壌	ピョンヤン;へいじょう		5	1	Pyongyang (North Korea)
+鳴子	なるこ		1	0	clapper
+鳴門;鳴戸	なると		4	0	strait with a roaring tidal ebb and flow; whirlpool; maelstrom|kamaboko with a spiral whirlpool-like pattern|cooking technique where ingredients are cut in a spiral pattern|Naruto (city in Tokushima)|Naruto Strait
+鳴禽	めいきん		0	0	songbird; oscine
+鳴禽類	めいきんるい		0	0	oscines (birds of suborder Oscines); songbirds
+歴史小説	れきししょうせつ		0	0	historical novel
+歴史主義	れきししゅぎ		0	0	historicism
+歴程	れきてい		1	0	a route or passage
+奴凧;やっこ凧;奴だこ	やっこだこ		0	0	kite shaped like an Edo-period footman
+奴豆腐	やっこどうふ		0	0	cubed tofu (often served cold)
+奴隷制度	どれいせいど		0	0	slavery
+滴滴	てきてき		0	0	dripping
+整形手術;成形手術	せいけいしゅじゅつ		0	0	orthopedic surgery; plastic surgery
+整式	せいしき		0	0	polynomial|integral expression
+整版	せいはん		0	0	makeup (in printing); justifying
+整容	せいよう		0	0	straighten one's posture
+整流子	せいりゅうし		0	0	commutator
+整骨	せいこつ		0	0	bonesetting
+整除	せいじょ		0	0	exact division
+整理部	せいりぶ		1	0	copyreading department
+整復	せいふく		0	0	reposition
+整腸	せいちょう		0	0	medicine for internal disorders
+整髪	せいはつ		1	0	hairdressing
+整調	せいちょう		0	0	tuning (e.g. instruments)|stroke oar; head oarsman
+痴鈍	ちどん		0	0	dull-witted
+痴愚	ちぐ		0	0	imbecility; idiocy
+痴話喧嘩;痴話げんか;痴話ゲンカ	ちわげんか=痴話喧嘩,痴話げんか;ちわゲンカ=痴話ゲンカ		0	0	lovers' quarrel
+穴じゃくし;穴杓子	あなじゃくし		0	0	perforated ladle; slotted spoon
+穴馬	あなうま		0	0	dark horse (candidate)
+穴釣り	あなづり		0	0	snagging eels; ice fishing
+練り糸;練糸	ねりいと		0	0	glossy silk thread (made from raw silk treated in a solution to dissolve the sericin)
+練兵	れんぺい		0	0	military drill
+練兵場	れんぺいじょう		0	0	parade ground
+練り物;煉り物;練物	ねりもの		0	0	paste products (incl. sweets, fish paste, etc.)|parade float; procession
+練馬大根	ねりまだいこん		0	0	variety of long, columnar daikon; Nerima daikon
+練り菓子	ねりがし		0	0	Japanese sweets made of bean paste
+練習曲	れんしゅうきょく		0	0	etude
+練習帳	れんしゅうちょう		0	0	exercise book; workbook
+練習船	れんしゅうせん		0	0	school or training ship
+練塀;練り塀;煉り塀;煉屏	ねりべい		0	0	mud and tile wall topped with tiles
+練り歯磨き;練歯磨き;練歯磨;煉り歯磨き;煉歯磨	ねりはみがき		0	0	toothpaste
+練絹;練り絹	ねりぎぬ		0	0	glossy silk cloth; degummed silk cloth
+練り製品	ねりせいひん		1	0	boiled fish-paste products
+練り薬	ねりぐすり		0	0	electuary
+直下型地震	ちょっかがたじしん		0	0	near-field earthquake; local earthquake, esp. with a shallow focus directly under a populated area
+直円錐	ちょくえんすい		0	0	a right circular cone
+直立猿人	ちょくりつえんじん		0	0	a pithecanthrope
+直交座標	ちょっこうざひょう		0	0	Cartesian coordinates; rectangular coordinates
+直角三角形	ちょっかくさんかっけい;ちょっかくさんかくけい		0	0	right triangle; right-angled triangle
+直系血族	ちょっけいけつぞく		0	0	lineal relation; direct lineal ancestor; direct lineal descendent
+直系卑属	ちょっけいひぞく		0	0	lineal descendant
+直系尊属	ちょっけいそんぞく		0	0	lineal ascendant
+直走路	ちょくそうろ		0	0	straight course
+直流回路	ちょくりゅうかいろ		0	0	direct-current circuit
+直配	ちょくはい		0	0	direct delivery
+直通列車	ちょくつうれっしゃ		0	0	through train; direct train
+直通電話	ちょくつうでんわ		0	0	direct (telephone) line; direct dialing
+直接民主制	ちょくせつみんしゅせい		0	0	direct democracy
+直接照明	ちょくせつしょうめい		0	0	direct lighting
+直接選挙	ちょくせつせんきょ		4	0	direct election
+直腸癌;直腸がん;直腸ガン	ちょくちょうがん=直腸癌,直腸がん;ちょくちょうガン=直腸ガン		0	0	rectal cancer
+直読	ちょくどく		0	0	reading (Chinese) without syntactical rearrangement into Japanese
+直線運動	ちょくせんうんどう		0	0	linear motion
+直線距離	ちょくせんきょり		0	0	distance in a straight line
+直諫;直諌	ちょっかん		0	0	personal admonition; remonstration
+埴生	はにゅう		0	0	clay soil
+埴輪	はにわ		1	0	haniwa; hollow unglazed terracotta figure from the Kofun period
+聴取者	ちょうしゅしゃ		0	0	radio listener
+聴取料	ちょうしゅりょう		0	0	listener's fee; radio license fee
+聴神経	ちょうしんけい		0	0	auditory nerve
+聴音	ちょうおん		0	0	hearing
+聴視	ちょうし		0	0	listening and watching
+聴視者	ちょうししゃ		0	0	radio and television audience
+聴視率	ちょうしりつ		0	0	(program, programme) ratings
+聴診	ちょうしん		0	0	auscultation; listening to a person's chest with a stethoscope
+聴罪	ちょうざい		0	0	hearing confessions
+聴聞	ちょうもん		4	0	listening; hearing
+聴聞僧	ちょうもんそう		0	0	confessor
+聴講生	ちょうこうせい		0	0	auditor; auditing student
+枝折戸;枝折り戸;柴折戸	しおりど		0	0	garden gate made of branches and twigs; wicket gate
+更生会社	こうせいがいしゃ		0	0	company needing reorganization (reorganisation)
+更生品	こうせいひん		0	0	recycled goods
+更生施設	こうせいしせつ		0	0	rehabilitation facilities; halfway house
+更年期障害	こうねんきしょうがい		1	0	menopausal disorders
+聞き耳;聞耳;聴き耳;聴耳	ききみみ		0	0	straining one's ears
+側頭葉	そくとうよう		0	0	temporal lobe
+靴脱ぎ;沓脱ぎ;沓脱	くつぬぎ		0	0	place where one can remove one's shoes before entering a house
+靴脱ぎ石;沓脱ぎ石	くつぬぎいし		0	0	stepping stone
+年長ける	としたける	1	0	0	to grow old
+蹴出す	けだす	5	0	0	to kick out; to cut back (on spending)
+蹴立てる	けたてる	1	0	0	to kick up
+蹴込む	けこむ	5	0	0	to kick in(to); to sustain a loss
+蹴返す	けかえす	5	0	0	to kick back
+蹴倒す	けたおす	5	0	0	to kick over; to kick down
+蹴破る	けやぶる	5	0	0	to break (by kicking); to kick down (e.g. a door); to kick open; to break down|to smash through (e.g. the enemy); to rout
+蹴落とす;蹴落す	けおとす	5	0	0	to kick down; to defeat
+練り直す;練りなおす;練直す	ねりなおす	5	1	0	to knead again|to rework; to revise; to polish
+練り固める	ねりかためる	1	0	0	to harden by kneading
+ピサの斜塔	ピサのしゃとう		0	0	Leaning Tower of Pisa
+柴犬;しば犬;柴いぬ	しばいぬ;しばけん=柴犬,しば犬		1	0	shiba (Japanese breed of dog); shiba inu; brushwood dog
+痴れ者	しれもの		0	0	fool; dunce; idiot
+側鎖	そくさ		0	0	chemical side chain
+奴さん	やっこさん		0	0	he; she; him; her|samurai's attendant (in a var. of origami)|type of popular song accompanied by dance from the Edo period
+穴あき銭;穴開き銭;穴明き銭	あなあきせん		0	0	perforated coin
+穴が開く;穴が空く;穴があく	あながあく	5	0	0	to have a hole; to be pierced (with a hole)
+穴だらけ	あなだらけ		0	0	hole; aperture; opening; orifice|fault; flaw
+穴を開ける;穴をあける;穴を空ける	あなをあける	1	0	0	to cause a loss|to make a hole (in)
+穴を塞ぐ	あなをふさぐ	5	0	0	to fill a hole with earth
+側の者	がわのもの		0	0	(one's) peers; people around one
+靴を揃える	くつをそろえる	1	0	0	to arrange (one's) shoes (e.g. in a genkan)
+靴ブラシ	くつブラシ		0	0	shoe brush
+穴隙	けつげき		0	0	crevice; aperture
+滴り落ちる;したたり落ちる	したたりおちる	1	0	0	to trickle down
+歴史に名を留める	れきしになをとどめる	1	0	0	to inscribe one's name in history
+柴刈り	しばかり		0	0	firewood gathering
+柴垣	しばがき		0	0	brushwood fence
+整経機	せいけいき		0	0	warping machine
+晴天続き	せいてんつづき		0	0	spell of fine weather
+晴嵐	せいらん		0	0	mountain vapor; mountain vapour
+聴衆を飽かさない	ちょうしゅうをあかさない	i	0	0	holding the attention of the audience
+直射日光	ちょくしゃにっこう		0	0	direct sunlight; direct rays of the sun
+直輸	ちょくゆ		0	0	direct import (export)
+滴水	てきすい		0	0	water dripping
+整った	ととのった		5	0	well-ordered; in good order; well-featured; well-regulated
+奴輩	どはい;しゃつばら;やつばら		0	0	guys; fellows
+直らない	なおらない	i	0	0	beyond repair; irreparable
+鳴き交わす	なきかわす	5	0	0	to exchange wooing cries; to cry (howl) to each other
+鳴り	なり		4	0	ringing; sound
+鳴り物入り;鳴物入り	なりものいり		1	0	flourish of trumpets; fanfare
+年に一度	ねんにいちど		0	0	once a year
+年末まで;年末迄	ねんまつまで		0	0	before the end of this year
+年齢順	ねんれいじゅん		0	0	by priority of age
+巴人	はじん		0	0	uneducated bumpkin; resident of ancient Sichuan
+晴れた空	はれたそら		0	0	clear sky; cloudless sky
+晴れの日	はれのひ		0	0	fine day; clear day|formal occasion
+晴れやかな笑顔	はれやかなえがお		1	0	beaming smile
+噴飯もの;噴飯物	ふんぱんもの		0	0	quite absurd thing; something ridiculous that makes one laugh|extremely irritating thing
+奴ら;奴等;やつ等	やつら		3	0	they; those guys
+煉丹;練丹	れんたん		0	0	elixir of life (prepared from cinnabar in ancient China)
+煉丹術;錬丹術;練丹術	れんたんじゅつ		0	0	alchemy; art of making elixirs
+直接支配	ちょくせつしはい		0	0	immediate dominance; ID
+	ピスコ		0	0	piston corer
+ピンク散し;ピンク散らし	ピンクちらし;ピンクチラシ		0	1	flyer advertising a sex-related business
+歴史を刻む	れきしをきざむ	5	0	0	to let (feel) time pass
+	ピンボケ;ピンぼけ		0	0	out of focus|off the point
+	ピッチャーマウンド;ピッチャー・マウンド		0	0	pitcher's mound
+整骨師	せいこつし		0	0	osteopath
+整数比	せいすうひ		0	0	(expressed as) the ratios of whole numbers
+整数論	せいすうろん		0	0	theory of numbers; number theory
+整髪剤	せいはつざい		0	0	hair styling product (oil, etc.); hairdressing
+整髪料	せいはつりょう		0	0	hairdressing product (creams, gels, etc.)|hairdressing fee; charge for a haircut
+整備工	せいびこう		0	0	(car) mechanic
+整備工場	せいびこうじょう		0	0	repair shop; garage
+聴覚神経	ちょうかくしんけい		0	0	auditory nerve; auditory nerves
+直行便	ちょっこうびん		0	0	direct (nonstop) flight
+直接請求	ちょくせつせいきゅう		0	0	direct claim to a local government
+奴隷解放	どれいかいほう		0	0	emancipation of slaves
+年金制度	ねんきんせいど		0	0	pension system (scheme)
+年次総会	ねんじそうかい		0	0	annual general meeting; AGM
+年代物	ねんだいもの		0	0	antique; vintage item
+年齢制限	ねんれいせいげん		0	0	age limit; age limits
+練習機	れんしゅうき		0	0	trainer aircraft; training plane; trainer
+練習試合	れんしゅうじあい		0	0	practice game; practice match; scrimmage; workout
+練習所	れんしゅうじょ		0	0	training school or institute
+練習生	れんしゅうせい		0	0	student; trainee
+練習不足	れんしゅうぶそく		0	0	lack of training
+練習問題	れんしゅうもんだい		0	0	exercises; practice problem
+晴れて	はれて		0	0	openly; publicly; in public; formally
+直間比率	ちょっかんひりつ		0	0	ratio of direct to indirect taxes
+直話	じきわ;ちょくわ;じきばなし		0	0	one's own account (of something); account one got (heard) from somebody at first hand
+年休	ねんきゅう		1	0	yearly paid vacation (holiday)
+年商	ねんしょう		4	0	yearly (annual) turnover
+浴びせ倒し	あびせたおし		0	0	pushing down (one's opponent) by leaning on (him)
+柴	しば		4	0	brushwood; firewood
+ピアノ線	ピアノせん		0	0	piano wire
+ピギーバック輸送	ピギーバックゆそう		0	0	piggyback system
+ピストン輸送	ピストンゆそう		0	0	shuttle
+ピロリン酸;ピロ燐酸	ピロリンさん=ピロリン酸;ピロりんさん=ピロ燐酸		0	0	pyrophosphoric acid
+	ピンからキリまで;ぴんからきりまで		0	0	from the best to the worst; from top to bottom; of every kind; all sorts
+ピンを撥ねる	ピンをはねる	1	0	1	to get a rakeoff; to get a kickback; to take a kickback
+ピンキング鋏	ピンキングばさみ		0	0	pinking shears
+飴と鞭;飴とムチ	あめとむち=飴と鞭;あめとムチ=飴とムチ;アメとムチ		0	0	carrot and stick; candy and whip
+援交	えんこう		0	0	paid dating (esp. with an underage girl; oft. involving selling of sex); compensated dating
+	ピアッサー;ピアサー		0	0	ear piercer
+整体	せいたい		1	0	seitai; manipulative therapy based on Chinese and Japanese traditions, and encompassing osteopathy, massage and chiropractic
+整体療法	せいたいりょうほう		0	0	chiropractic treatment
+穴窯	あながま		0	0	very old type of kiln made by digging a hole in the side of a hill
+	ピックアップ;ピック・アップ		0	0	choice; selection; picking out (from a larger list)|pickup (phonograph); stylus bar|pickup truck; pickup|pickup (reaction)
+	ピアトゥーピアネットワーク		0	0	peer-to-peer network (P2P network)
+	ピコルナウィルス		0	0	picornavirus
+更正施設	こうせいしせつ		0	0	correctional facility
+整理統合	せいりとうごう		0	0	consolidation
+致死注射	ちしちゅうしゃ		0	0	lethal injection
+直接尋問	ちょくせつじんもん		0	0	direct examination; examination-in-chief
+直接投資	ちょくせつとうし		0	0	direct investment
+直接労務費	ちょくせつろうむひ		0	0	direct labor costs; direct labour costs
+奴隷労働	どれいろうどう		0	0	slave labor; slave labour
+	ピップ		0	0	pip (on a radar screen); blip
+	ピトケアン;ピトケルン		0	0	Pitcairn
+欹てる;攲てる;側てる	そばだてる	1	0	1	to strain (one's ears, eyes); to prick up (one's ears)
+吹きこぼれる;吹き零れる;噴きこぼれる;噴き零れる	ふきこぼれる	1	0	0	to boil over
+歴とした	れっきとした		0	0	accepted; fully-fledged; clear; respectable
+直営店	ちょくえいてん		0	0	directly managed store (as opposed to a distributor)
+年度末	ねんどまつ		0	0	end of the fiscal year; end of the school year
+鳴り分け	なりわけ		0	0	distinctive ring tones
+鳴り出す;鳴りだす	なりだす	5	0	0	to begin making a sound (ringing, singing, crying, etc.)
+浴びせかける;浴びせ掛ける	あびせかける	1	0	0	to throw (liquid) at; to dash|to inundate (with questions); to heap (praise); to hurl (abuse); to level (insults)
+	ビビンバ;ビビンパ;ピビンパ;ピビンパプ;ビビンバップ;ピビムパプ		0	0	bibimbap (Korean rice dish)
+鳴管	めいかん		0	0	syrinx (part of a bird); lower larynx
+更なる	さらなる		0	1	even more; still more; further
+聴牌	テンパイ		0	1	tenpai; fishing (i.e. needing one more tile for completion)
+聞きもしないで;聴きもしないで	ききもしないで		0	0	without even asking; without even listening; without careful inquiry (enquiry)
+噴射式	ふんしゃしき		0	0	injection device; spray
+直帰	ちょっき		0	0	returning home directly
+直近	ちょっきん		0	0	latest; most recent; nearest (in time)
+年寄株	としよりかぶ		0	0	sumo management stock; one of the 105 titled trusteeships in the Japan Sumo Association; tradable share that entitles the holder to take part in the management of sumo
+晴れがましい	はれがましい	i	0	0	grand; formal; ceremonial; showy|(feeling) awkward; self-conscious; embarrassed; uncomfortable
+直接収容	ちょくせつしゅうよう		0	0	dedicated line (e.g. phone service)
+直収	ちょくしゅう		0	0	dedicated line (e.g. phone service)
+	ピークロードプライシング;ピーク・ロード・プライシング		0	0	peak-load pricing
+へな猪口;埴猪口	へなちょこ;ヘナチョコ		0	1	novice; greenhorn; squirt; worthless person
+	ピーラー		0	0	peeler (for peeling a label from its base in a barcode printer)
+靴箱;くつ箱;靴ばこ	くつばこ		0	0	shoe box; shoe shelf
+掩護射撃;援護射撃	えんごしゃげき		0	0	(providing) covering fire|supporting (backing up) someone (in a debate or argument)
+更始一新	こうしいっしん		0	0	undergo a complete change; turn over a new leaf
+整形美人	せいけいびじん		0	0	a plastic-surgery beauty
+晴好雨奇	せいこううき		0	0	the scenery being beautiful in both sunny and rainy weather
+整理整頓	せいりせいとん		0	0	keeping things tidy and in order
+整理淘汰	せいりとうた		0	0	reorganizing an industry or enterprise and weeding out redundant workers; readjustment and retrenchment
+側近政治	そっきんせいじ		0	0	administration by close advisers; kitchen cabinet
+直言直筆	ちょくげんちょくひつ		0	0	speak and write plainly (frankly); speak and write without reserve
+胴長短足	どうながたんそく		0	0	having a long torso and short legs; long-bodied and short-legged
+奴隷根性	どれいこんじょう		0	0	servile character (disposition)
+年少気鋭	ねんしょうきえい		0	0	being young and spirited; being young and full of go
+年末年始	ねんまつねんし		0	0	New Year's holiday; period encompassing the close of the old year and the start of the New Year
+胴差し	どうざし		0	0	(wooden) girder; girt
+しば漬け;しば漬;柴漬け;柴漬	しばづけ		0	0	Kyoto-style chopped vegetables pickled in salt with red shiso leaves
+致傷	ちしょう		0	0	inflicting injury (criminally)
+蹴り上げる;蹴りあげる	けりあげる	1	0	0	to kick into the air; to kick up|to kick from below
+靴摺り;沓摺り	くつずり		0	0	door sill; threshold plate
+	ビュービュー;びゅうびゅう;ヒューヒュー;ひゅうひゅう;ビュウビュウ;ピュウピュウ;ぴゅうぴゅう		0	0	whistling sound; wheezing sound; sound of the wind; wuthering
+年端もいかない;年端も行かない;年端もゆかない	としはもいかない=年端もいかない,年端も行かない;としはもゆかない=年端も行かない,年端もゆかない	i	0	0	of tender years; very young
+年端もいかぬ;年端も行かぬ	としはもいかぬ		0	0	of tender years; very young
+	ピーカン;ぴいかん		0	0	state of fine weather where one is subject to direct sunlight
+側路	そくろ		0	0	access lanes (e.g. on a freeway); service road; bypass
+更紗満天星;更紗灯台	さらさどうだん;サラサドウダン		0	1	redvein enkianthus (Enkianthus campanulatus)
+直販	ちょくはん		0	0	direct selling; direct sales
+ＰＫＦ	ピーケーエフ		0	0	peacekeeping forces; PKF
+ＰＫＯ	ピーケーオー		0	0	peacekeeping operations; PKO
+ＰＴＡ	ピーティーエー		0	0	Parent-Teacher Association; PTA
+	ピート		0	0	peat
+	ピーピーエム		0	0	parts per million; PPM
+	ピアニッシモ		0	0	pianissimo
+	ピスタチオ		0	0	pistachio (Pistacia vera)
+	ピテカントロプス		0	0	pithecanthropus; pithecanthrope
+	ピメント		0	0	pimento
+	ピューマ		0	0	puma (Puma concolor); cougar; mountain lion
+ピューリッツァー賞;ピュリッツァー賞;ピューリッツアー賞;ピュリッツアー賞	ピューリッツァーしょう=ピューリッツァー賞;ピュリッツァーしょう=ピュリッツァー賞;ピューリッツアーしょう=ピューリッツアー賞;ピュリッツアーしょう=ピュリッツアー賞		0	0	Pulitzer prize
+ピリン系	ピリンけい		0	0	pyrine medicine
+年女	としおんな		0	0	Woman of the Year, referring to a woman born in a year with the same Chinese zodiac sign as the current year
+側転	そくてん		0	0	cartwheel
+光一;ピカ一;ぴか一	ぴかいち=光一,ぴか一;ピカいち=ピカ一;ピカイチ		0	0	dealt hand consisting of one 20-point card and six 1-point cards|outstanding; standing out above the rest
+	ピシャッと;ぴしゃっと;ピシャっと		0	0	slapping; splatting
+	ピリッと;ピリっと;ぴりっと		0	0	tingling; stinging; pungently
+整序問題	せいじょもんだい		0	0	question based on rearranging (words) into the correct order
+歴史書	れきししょ		0	0	history book
+練りからし;練りがらし;練り辛子;練り辛し;煉り辛子;煉り芥子	ねりからし=練りからし,練り辛子,練り辛し,煉り辛子,煉り芥子;ねりがらし=練りがらし,練り辛子,練り辛し,煉り辛子,煉り芥子		0	0	mustard paste; English mustard
+年	ねん		3	0	year|counter for years (e.g. of an era), grades (e.g. school)|period of an apprentice's contract (usu. ten years)
+擬き;擬;抵牾;牴牾	もどき		0	1	-like; pseudo-; mock ...; imitation ...|comical character who mocks or apes the main character (in Japanese performing arts)
+蹴上げ;蹴上	けあげ		0	0	riser (in a building); rise
+鳴く猫は鼠を捕らぬ	なくねこはねずみをとらぬ		0	0	empty vessels make the most sound; the meowing cat does not catch the mouse
+蹴り	けり		0	0	kick
+蹴り付ける;蹴りつける	けりつける	1	0	0	to kick (at someone, something)
+蹴り入れる	けりいれる	1	0	0	to kick (into something, e.g. a goal)
+蹴り出す;蹴りだす	けりだす	5	0	0	to kick out (e.g. someone from a house)
+奴	め		0	1	damn; bastard|humble
+直値	ちょくち		0	0	immediate data
+	ピーピー;ぴーぴー;ぴいぴい;ピイピイ		0	0	peep; chirp; beep; whistling, chirping, piping, etc. sound made by birds, insects, pipes, children, etc.|poor; hard up; pinched|the runs; diarrhea; diarrhoea|flute; pipe|beginner; novice
+歴史博物館	れきしはくぶつかん		0	0	history museum
+年払い	ねんばらい		0	0	yearly payment; annual payment
+奴国	なのくに;なこく		0	0	Country of Na (a country that existed within Japan during the Yayoi period)
+ピューリタン革命	ピューリタンかくめい		0	0	Puritan Revolution
+直立歩行	ちょくりつほこう		0	0	walking upright
+聴解力	ちょうかいりょく		0	0	listening comprehension
+ぴんと張る;ピンと張る	ぴんとはる=ぴんと張る;ピンとはる=ピンと張る	5	0	0	to pull tight; to brace; to tighten
+ゆかた地;浴衣地	ゆかたじ		0	0	yukata cloth material; special light woven material 36-40cm wide for making yukata
+年少客気	ねんしょうかっき		0	0	youthful ardor; rash impulse of an inexperienced youth
+	ピアグループ;ピア・グループ		0	0	peer group
+直火	じかび		0	0	open fire; direct heat
+噴水効果	ふんすいこうか		0	0	fountain effect (theory that high sales in the basement of a department store lead to increased sales in the upper levels as well)
+噴出性嘔吐	ふんしゅつせいおうと		0	0	projectile vomiting
+	ピアッシング		0	0	piercing
+	ピンクロリ		0	0	pink Lolita (fashion style)
+練香;練り香;煉香;煉り香	ねりこう		0	0	(incense) pastille; round cake of incense, esp. used in incense ceremony
+滴定	てきてい		0	0	titration
+直謝り;ひた謝り	ひたあやまり		0	0	earnest apology; profuse apology
+年貢の納め時	ねんぐのおさめどき		0	0	time to pay the piper; time to pay the land tax (in kind)
+	ぴしゃぴしゃ;ぴしゃっぴしゃっ		0	0	slap (sound of a flat object continuously striking something)|splash
+年型	ねんがた		0	0	(some year's) model
+	ピーカン;ペカン		0	0	pecan (Carya illinoinensis)
+年暮れ	ねんくれ		0	0	year end
+穴狙い	あなねらい		0	0	aiming for a lucky break (e.g. in horse racing, betting on an unlikely horse)
+練熟	れんじゅく		0	0	proficiency; skill; experience
+年の割に;年のわりに;歳の割に	としのわりに		0	0	for one's age
+年齢相応	ねんれいそうおう		0	0	(appropriate for) one's age
+側から;傍から	そばから		0	1	as soon as; right after
+ぴん札;ピン札	ぴんさつ=ぴん札;ピンさつ=ピン札		0	0	crisp, unwrinkled banknote
+ピロリ菌	ピロリきん		0	0	Helicobacter pylori
+蹴返し	けかえし		0	0	minor inner footsweep
+蹴手繰り	けたぐり		0	0	pulling inside ankle sweep
+直線補間	ちょくせんほかん		0	0	linear interpolation; straight-line interpolation
+年寄名跡	としよりみょうせき;としよりめいせき		0	0	official names associated with coaching licenses (105 permanent and heritable, plus those issued to select yokozuna for a single generation)
+整理ダンス;整理箪笥;整理だんす	せいりダンス=整理ダンス;せいりだんす=整理箪笥,整理だんす		0	0	bureau; chest of drawers; cabinet
+	ピアノリサイタル;ピアノ・リサイタル		0	0	piano recital
+	ピラティス;ピラテス		0	0	Pilates
+穴あきチーズ;穴明きチーズ	あなあきチーズ		0	0	cheese with holes in it (e.g. Swiss, Emmenthal)
+練り返す	ねりかえす	5	0	0	to knead again; to remix
+ピリオドを打つ	ピリオドをうつ	5	0	0	to put an end (to); to close the books (on)
+年齢差別	ねんれいさべつ		0	0	age discrimination; agism
+奴隷制度廃止	どれいせいどはいし		0	0	abolition of slavery
+Ｐ波;ピー波	ピーは		0	0	P-wave (e.g. of earthquake); primary wave
+歴史的現在	れきしてきげんざい		0	0	historical present
+歴史的仮名遣い;歴史的仮名遣	れきしてきかなづかい		0	0	historical kana orthography (used before 1946 reform); old kana orthography
+側頭骨	そくとうこつ		0	0	temporal bone (of the skull)
+年相応;歳相応	としそうおう		0	0	age-appropriate (esp. of clothing, hairstyles)
+痴漢行為	ちかんこうい		0	0	groping; molestation
+歴史認識	れきしにんしき		0	0	historical awareness; understanding of history
+年増美人	としまびじん		0	0	woman of mature beauty
+ＰＤＡ	ピーディーエー		0	0	personal digital assistant; PDA
+直物市場	じきものしじょう		0	0	spot market
+直物相場	じきものそうば		0	0	spot rate (of exchange)
+ピタゴラスの定理	ピタゴラスのていり		0	0	Pythagorean theorem
+ＰＨＳ	ピーエッチエス;ピーエイチエス		0	0	personal handy-phone system; PHS; low-powered mobile network system developed in Japan and once popular in parts of Asia
+奴智鮫	どちざめ;ドチザメ		0	1	banded houndshark (Triakis scyllium, found in the northwest Pacific from southern Siberia to Taiwan)
+年の頃;年のころ	としのころ		0	0	approximate age; age range
+ピルトダウン人	ピルトダウンじん		0	0	Piltdown man (manufactured fossil of a fraudulent ape-human missing link, Eoanthropus dawsoni)
+カビが生える;黴が生える	カビがはえる=カビが生える;かびがはえる=黴が生える	1	0	0	to get moldy; to get mouldy|to get out-of-fashion
+致死遺伝子	ちしいでんし		0	0	lethal gene
+穴燕	あなつばめ;アナツバメ		0	1	swiftlet
+ピジン語	ピジンご		0	0	pidgin language|Pijin (language)
+	ピジン		0	0	pidgin; pidgin language
+廴繞	いんにょう		0	1	kanji "stretch" radical (radical 54)
+襴;裾着	らん=襴;すそつき		0	0	horizontally-wrapped fabric forming the bottom part of some traditional Japanese clothing
+穴冠	あなかんむり		0	0	kanji "hole" radical at top
+	ピンヒール;ピン・ヒール		0	0	stiletto (high heels)
+奴隷道徳	どれいどうとく		0	0	Sklavenmoral (slave morality, as a philosophical concept of Nietzsche)
+靴を磨く	くつをみがく	5	0	0	to polish one's shoes; to clean your shoes
+皮蛋	ピータン		0	0	century egg; thousand-year old egg; hundred-year old egg; preserved egg (Chinese delicacy)
+整合説	せいごうせつ		0	0	coherence theory (theory that a proposition is true if it corresponds with a specified set of other propositions)
+痴;癡	ち		0	0	foolishness; fool|moha (ignorance, folly)
+	ピンクグレープフルーツ;ピンク・グレープフルーツ		0	0	pink grapefruit
+	ピンポンダッシュ;ピンポン・ダッシュ		0	0	ding-dong dash; ding-dong ditch; ringing a doorbell and running away
+ＰＶＣ管	ピーブイシーかん		0	0	polyvinyl chloride pipe; PVC pipe
+	ピューター		0	0	pewter
+噴出岩	ふんしゅつがん		0	0	extrusive rock; effusive rock
+	ピグミーマーモセット;ピグミー・マーモセット		0	0	pygmy marmoset (Cebuella pygmaea)
+	ピカッと;ぴかっと		0	0	with a flash; brightly; dazzlingly; sparklingly
+ピカッと光る	ピカッとひかる	5	0	0	to flash; to be flashing; to be flashy
+歴代誌上	れきだいしじょう		0	0	Chronicles I (book of the Bible)
+歴代誌下	れきだいしか		0	0	Chronicles II (book of the Bible)
+更新世	こうしんせい		0	0	Pleistocene epoch
+穴兎	あなうさぎ;アナウサギ		0	1	European rabbit (Oryctolagus cuniculus)
+啼兎;鳴兎	なきうさぎ;ナキウサギ		0	1	pika (rabbit-like animal of family Ochotonidae)
+側廊	そくろう		0	0	aisle (of a church)
+側生動物	そくせいどうぶつ		0	0	parazoan (member of an ancestral subkingdom of animals whose only surviving members are the sponges)
+	ピークパフォーマンスダイブ;ピーク・パフォーマンス・ダイブ		0	0	peak performance dive
+	ピークパフォーマンスボイヤンシー;ピーク・パフォーマンス・ボイヤンシー		0	0	peak performance buoyancy
+Ｐバルブ	ピーバルブ		0	0	P-valve; urinal built into a diver's dry suit
+カビ臭;黴臭	カビしゅう=カビ臭;かびしゅう=黴臭		0	0	mold smell; mould smell
+歴	れき		0	0	history of; experience of
+晴れやか;晴やか	はれやか		0	0	clear; bright; sunny
+練り粉	ねりこ		0	0	dough
+正身;直身;実	そうじみ;ただみ;むざね		0	0	real thing; genuine article
+	ピッチブレンド		0	0	pitchblende
+筒子;餅子	ピンズ;トンズ=筒子		0	0	dot tiles; circle tiles
+ピンク映画	ピンクえいが		0	0	pink film; Japanese genre of softcore porn movies
+ただごと歌;徒言歌;直言歌	ただごとうた;ただことうた=徒言歌		0	0	plain form (of waka)
+	ピントグラス;ピントガラス;ピント・グラス;ピント・ガラス		0	0	ground glass|focusing screen
+臣;奴;僕	やつこ=臣,奴;つぶね=奴;やつこらま		0	0	retainer; servant|captive|varlet|I; me
+直リン	ちょくリン;じかリン		0	0	direct link; direct linking
+蹴っ飛ばす	けっとばす	5	0	0	to kick hard
+蹴躓く;蹴つまずく;蹴つまづく	けつまずく=蹴躓く,蹴つまずく;けつまづく=蹴躓く,蹴つまづく	5	0	1	to stumble (over); to trip|to fail; to suffer a setback
+穴蜂	あなばち;アナバチ		0	1	digger wasp
+直角座標	ちょっかくざひょう		0	0	rectangular coordinates
+致死突然変異	ちしとつぜんへんい		0	0	lethal mutation
+直示天秤;直示天びん	ちょくじてんびん		0	0	analytical balance; direct reading balance
+直示はかり;直示秤	ちょくじはかり		0	0	direct-reading balance; direct-reading scales
+直示	ちょくじ		0	0	deixis|indicator; pointer
+	ピリミジン		0	0	pyrimidine
+靴跡	くつあと		0	0	shoe mark; shoe print
+	ピンボール		0	0	pinball
+側芽	そくが		0	0	lateral bud
+ＰＴＳＤ	ピーティーエスディー		0	0	post-traumatic stress disorder; PTSD
+ピタゴラス音律	ピタゴラスおんりつ		0	0	Pythagorean temperament; Pythagorean tuning
+	ピッチパイプ;ピッチ・パイプ		0	0	pitch pipe
+胴の長い	どうのながい	i	0	0	long-bodied
+痴女	ちじょ		0	0	female molester
+年がいもなく	としがいもなく		0	0	unbecoming to one's age
+パーリ語;巴利語	パーリご		0	0	Pali (language)
+歴史物語	れきしものがたり		0	0	historical tale
+歴史再審論者	れきしさいしんろんしゃ		0	0	revisionist (person who takes a revisionist view of history)
+蹴鞠	けまり;しゅうきく		0	0	kemari; type of football played by courtiers in ancient Japan
+巴鴨	ともえがも;トモエガモ		0	1	Baikal teal (species of dabbling duck, Anas formosa)
+ＰＬ教団	ピーエルきょうだん		0	0	Church of Perfect Liberty (religious group founded in Japan in 1924)
+年の行った;歳の行った;年のいった	としのいった		0	0	older; elderly
+	ピーナッツアレルギー;ピーナツアレルギー		0	0	peanut allergy
+年央	ねんおう		0	0	mid-year
+浴する	よくする	s	0	0	to bathe|to receive (an honor, etc.)
+穴があったら入りたい	あながあったらはいりたい		0	0	(to be ashamed enough) to wish you could just disappear; wanting to sink into the ground in shame
+更	こう		0	0	one-fifth of the night (approx. 2 hours)
+更け;更;深	ふけ		0	0	growing late; latening
+新;更	さら;あら=新;にい=新		0	1	new; unused|new|obvious; natural
+整流板	せいりゅうばん		0	0	rectifier
+奴頭	やっこあたま		0	0	Edo-period hairstyle worn by samurai's attendants
+直;費;費直	あたい;あたえ=直,費;あたいえ=直		0	0	Atai (post-Taika hereditary title often given to regional administrators)
+沼縄;蓴	ぬなわ		0	0	water shield (Brasenia schreberi)
+ＰＶ	ピーブイ		0	0	promotional video; music video|page view
+直日神;直毘神	なおびのかみ		0	0	gods of restoration (who purify sin, etc.)
+穴あけ;穴開け	あなあけ		0	0	drilling
+晴れの舞台	はれのぶたい		0	0	big moment (e.g. performance, in the spotlight); gala occasion; (on the) world stage
+整備性	せいびせい		0	0	serviceability; maintainability; ease of maintaining
+	ピアッフェ		0	0	piaffe (horse gait)
+	ピルーエット;ピルエット		0	0	pirouette (horse gait)
+鳴かず飛ばず	なかずとばず		0	0	living in obscurity; lying low; remaining unnoticed
+ピルジカイニド塩酸	ピルジカイニドえんさん		0	0	pilsicainide hydrochloride (anti-arrhythmic drug)
+整水器	せいすいき		0	0	water purifier
+	ピーアイオー		0	0	PIO
+	ピーアンピー		0	0	PnP
+	ピーエーリスク		0	0	PA-RISC
+	ピーエスアイネット		0	0	PSINet
+	ピーエスツー		0	0	PS-2
+	ピーエルエスキューエル		0	0	PL-SQL
+	ピーエルワン		0	0	PL-1
+	ピークシフトコントロールプログラム		0	0	peak shift control program
+	ピークセルレート;ピーク・セル・レート		0	0	peak cell rate
+ピークセル速度	ピークセルそくど		0	0	peak cell rate; PCR
+	ピークトラヒック;ピーク・トラヒック		0	0	peak traffic
+	ピークトラフィックコンディション		0	0	peak traffic condition
+	ピークレート;ピーク・レート		0	0	peak rate
+	ピークレベルメータ;ピーク・レベル・メータ		0	0	density meter; peak level meter
+ピーク速度	ピークそくど		0	0	peak speed; peak rate
+ピーク帯域幅	ピークたいいきはば		0	0	peak bandwidth
+	ピーケージップ		0	0	PKZIP
+	ピーゴ		0	0	P5
+ＰＣ	ピーシー		0	0	PC; personal computer|prestressed concrete|precast concrete|polycarbonate|political correctness
+ＰＣＩ	ピーシーアイ		0	0	PCI
+	ピーシーエーティー		0	0	PC-AT
+	ピーシーエックスティー		0	0	PC-XT
+ＰＣＭ	ピーシーエム		0	0	pulse-code modulation; PCM
+	ピーシーエムシーアイエー		0	0	PCMCIA
+	ピーシードス		0	0	PC DOS
+	ピーシーバン		0	0	PC-VAN
+	ピーシーヒャク		0	0	PC100
+	ピーシーピートス		0	0	PC-PTOS
+	ピースリー		0	0	PPP
+	ピーディー		0	0	PD
+	ピーディーエス		0	0	PDS
+	ピーディーエフ		0	0	PDF
+	ピーディーエム		0	0	PDM
+	ピートス		0	0	PTOS
+	ピーニーヨンティー		0	0	P24T
+	ピービーエックス		0	0	PBX
+ＰＰＰ	ピーピーピー		0	0	public-private partnership; PPP|point-to-point protocol; PPP
+	ピープルソフト		0	0	PeopleSoft
+	ピーメイル		0	0	p-mail
+	ピーラム		0	0	PRAM
+	ピーロク		0	0	P6
+	ピーロム		0	0	PROM
+	ピア		0	0	peer
+	ピアアドレシッング		0	0	peer addressing
+	ピアキャッシュ		0	0	peer-caching
+	ピアグループリーダ;ピア・グループ・リーダ		0	0	peer group leader
+	ピアシステム;ピア・システム		0	0	peer system
+	ピアツーピア;ピアトゥーピア;ピア・ツー・ピア;ピア・トゥー・ピア		0	0	peer-to-peer; P2P
+	ピアフ		0	0	PIAFS
+	ピクセルシェーダ		0	0	pixel shader
+	ピクチャーインピクチャー;ピクチャー・イン・ピクチャー		0	0	picture in picture
+	ピクチャインピクチャ		0	0	picture-in-picture
+	ピクト		0	0	PICT
+ピコ秒	ピコびょう		0	0	picosecond
+ピザボックス型	ピザボックスがた		0	0	pizza box type (flat square computer chassis)
+	ピッキングリスト;ピッキング・リスト		0	0	picking list
+	ピッギーバックボード;ピッギー・バック・ボード		0	0	piggyback board
+	ピックアップディレクトリ		0	0	pickup directory
+	ピックスマップ		0	0	pixmap
+	ピックフィルタ;ピック・フィルタ		0	0	pick filter
+ピック経路	ピックけいろ		0	0	pick path
+ピック識別子	ピックしきべつし		0	0	pick identifier
+ピック入力装置	ピックにゅうりょくそうち		0	0	pick device
+	ピッチシフター		0	0	pitch shifter
+	ピピンアットマーク;ピピン・アットマーク		0	0	Pippin ATMARK
+	ピフ		0	0	program information file; PIF
+	ピム		0	0	personal information manager; PIM
+	ピュアテキスト;ピュア・テキスト		0	0	pure text
+	ピュアログバックアップ		0	0	pure log backup
+ｐｉｎｇ	ピング;ピン		0	0	ping
+	ピンコネクタ;ピン・コネクタ		0	0	pin connector
+	ピンジャック;ピン・ジャック		0	0	pin jack
+ピント送り	ピントおくり		0	0	rack focus
+	ピンフィード;ピン・フィード		0	0	pin feed
+ピン互換	ピンごかん		0	0	pin-compatible
+ピン説明	ピンせつめい		0	0	pin-outs
+ＰＯＳ	ポス;ピーオーエス		0	0	point of sale; POS
+整構造プログラミング	せいこうぞうプログラミング		0	0	structured programming
+整合寸法集合体	せいごうすんぽうしゅうごうたい		0	0	adjustable-size aggregate
+整数以外	せいすういがい		0	0	non-integer
+整数型	せいすうがた		0	0	integer type
+整数計画法	せいすうけいかくほう		0	0	integer programming
+整数値	せいすうち		0	0	integer value
+整定時間	せいていじかん		0	0	settling time
+整列併合用ファイル記述項	せいれつへいごうようファイルきじゅつこう		0	0	sort-merge file description entry
+整列用ファイル	せいれつようファイル		0	0	sort file
+致命的エラー	ちめいてきエラー		0	0	fatal error
+致命的誤り	ちめいてきあやまり		0	0	fatal error
+直結形トランジスタ論理回路	ちょっけつけいトランジスタろんりかいろ		0	0	Direct-coupled Transistor Logic; DCTL
+直交系列	ちょっこうけいれつ		0	0	orthogonal sequences
+直交周波数多重	ちょっこうしゅうはすうたじゅう		0	0	OFDM; orthogonal frequency division multiplexing
+直交周波数多重変調	ちょっこうしゅうはすうたじゅうへんちょう		0	0	orthogonal frequency division multiplexing
+直接アクセス	ちょくせつアクセス		0	0	direct access; random access
+直接アクセス記憶装置	ちょくせつアクセスきおくそうち		0	0	Direct Access Storage Device; DASD
+直接アドレス	ちょくせつアドレス		0	0	direct address
+直接アドレスファイル	ちょくせつアドレスファイル		0	0	direct address file
+直接メモリアクセス	ちょくせつメモリアクセス		0	0	Direct Memory Access; DMA
+直接記憶アクセス	ちょくせつきおくアクセス		0	0	direct memory access; DMA
+直接呼出し機能	ちょくせつよびだしきのう		0	0	direct call facility
+直接色指定	ちょくせついろしてい		0	0	direct colour (specification)
+直接入力	ちょくせつにゅうりょく		0	0	direct input
+直接発信	ちょくせつはっしん		0	0	direct submission
+直接百分率機能	ちょくせつひゃくぶんりつきのう		0	0	direct percentage function
+直接編成ファイル	ちょくせつへんせいファイル		0	0	direct file
+直接利用者	ちょくせつりようしゃ		0	0	direct user
+直前指定要素	ちょくぜんしていようそ		0	0	previous specified element
+直定数	ちょくていすう		0	0	literal
+直並列変換器	ちょくへいれつへんかんき		0	0	staticizer; serial-parallel converter
+直列データ回線	ちょくれつデータかいせん		0	0	tandem data circuit
+直列加算	ちょくれつかさん		0	0	serial addition
+直列加算器	ちょくれつかさんき		0	0	serial adder
+直列伝送	ちょくれつでんそう		0	0	serial transmission
+年日付	ねんひづけ		0	0	ordinal date
+年金手帳	ねんきんてちょう		0	0	pension book
+直交振幅変調	ちょっこうしんぷくへんちょう		0	0	Quadrature Amplitude Modulation; QAM
+直観像	ちょっかんぞう		0	0	eidetic imagery
+側坐核;側座核	そくざかく		0	0	nucleus accumbens (part of the forebrain)
+歴代志	れきだいし		0	0	The Chronicles (books of the Bible)
+更新履歴	こうしんりれき		0	0	change log; record of updates; update history
+鳴子百合	なるこゆり;ナルコユリ		0	1	Solomon's seal (Polygonatum falcatum)
+靴の紐;靴のひも	くつのひも		0	0	shoelace; bootlace
+穴を埋める	あなをうめる	1	0	0	to fill in a hole|to plug a gap (money, personnel, etc.); to make up for a deficiency; to cover a deficit
+直	じか		0	0	direct
+直直;直々	なおなお		0	0	ordinary; common|obedient; meek; gentle; calm
+歴史地区	れきしちく		0	0	historic district; historic center of a town
+歴史修正主義	れきししゅうせいしゅぎ		0	0	historical revisionism
+浴す	よくす	5	0	0	to bathe|to receive (an honor, etc.)
+直腸膣瘻	ちょくちょうちつろう		0	0	rectovaginal fistula
+直腸膣	ちょくちょうちつ		0	0	rectovaginal
+更問	さらもん		0	0	further questions
+	ピトン		0	0	piton (metal support peg used when climbing)
+直和	ちょくわ		0	0	direct sum
+年が立つ	としがたつ	5	0	0	the New Year begins
+年は争えない	としはあらそえない		0	0	age will tell
+歴史は繰り返す	れきしはくりかえす		0	0	history repeats itself
+直角プリズム	ちょっかくプリズム		0	0	right-angle prism
+ＰＣＲ法	ピーシーアールほう		0	0	polymerase chain reaction (method) (PCR)
+胴掛け;胴掛	どうかけ;どうがけ		0	0	slip-guard (on one side of the body of a shamisen)
+胴当て;胴当	どうあて		0	0	slip-guard (on one side of the body of a shamisen)
+奴め	やつめ;しゃつめ		0	0	fellow; guy; chap|he; him; she; her
+練習相手	れんしゅうあいて		0	0	sparring partner
+	ぴくっと		0	0	with a twitch (e.g. an eyebrow); with a dip; with a bob; with a flutter
+整備士	せいびし		0	0	mechanic
+整備済製品	せいびさいせいひん		0	0	refurbished item
+ひた隠し;直隠し	ひたかくし		0	0	hiding at all costs; desperate cover-up; doing one's best to keep (something) secret
+	ピロール		0	0	pyrrole
+直線性	ちょくせんせい		0	0	linearity
+ＰＢＸ	ピービーエックス		0	0	Private Branch eXchange; PBX
+穴マンコ;穴まんこ	けつマンコ=穴マンコ;けつまんこ=穴まんこ;ケツマンコ		0	1	anus
+更生保護	こうせいほご		0	0	rehabilitation; social readjustment; aftercare; parole
+更科蕎麦	さらしなそば		0	0	high quality soba
+Ｐタイル	ピータイル		0	0	vinyl floor tile (typically 30 cm square)
+年が越せる	としがこせる	1	0	0	to able to enter the New Year (i.e. have work finished, debts paid, etc.)
+歴史時代	れきしじだい		0	0	historical times; historical period
+	ピペロナール		0	0	piperonal
+ピルビン酸	ピルビンさん		0	0	pyruvic acid; pyruvate
+直積集合	ちょくせきしゅうごう		0	0	direct product
+直和集合	ちょくわしゅうごう		0	0	direct sum
+側系統	そくけいとう		0	0	paraphyletic
+直交化平面波	ちょっこうかへいめんは		0	0	orthogonalized plane wave; OPW
+側湾症;側彎症	そくわんしょう		0	0	scoliosis
+巴丹	ばたん;バタン		0	0	cockatoo
+	ピートポット;ピート・ポット		0	0	peat pot
+	ピートモス;ピート・モス		0	0	peat moss
+奴原;奴ばら;奴儕	やつばら		0	0	they; those guys
+	ピラルクー;ピラルク		0	0	pirarucu (Arapaima gigas); arapaima; paiche
+ＰＶＣ	ピーブイシー		0	0	polyvinyl chloride; PVC
+歴史言語学	れきしげんごがく		0	0	historical linguistics
+歴史人口学	れきしじんこうがく		0	0	historical demography
+	ぴよぴよ;ピヨピヨ;ひよひよ		0	0	cheep cheep; tweet tweet|gently (moving)
+	ぴちっと		0	0	tightly; snugly
+	ぴっちり		0	0	tightly; snugly
+巴豆	はず;ハズ		0	1	purging croton (Croton tiglium)
+	ピパ		0	0	pipa (Pipa pipa); Surinam toad
+	ピケッティング		0	0	picketing
+	ピクチャーウインドウ;ピクチャー・ウインドウ		0	0	picture window
+	ピグメント		0	0	pigment
+	ピンチコック		0	0	pinchcock
+	ピンホールカメラ;ピンホール・カメラ		0	0	pinhole camera
+	ピンホールカラー;ピンホール・カラー		0	0	pinhole collar
+	ピエタ;ビエタ		0	0	Pieta
+	ピラミドン		0	0	Pyramidon (brand-name aminopyrine)
+ピクリン酸	ピクリンさん		0	0	picric acid
+ピストン棒	ピストンぼう		0	0	piston rod
+	ピーコックブルー;ピーコック・ブルー		0	0	peacock blue
+	ピーコックグリーン;ピーコック・グリーン		0	0	peacock green
+	ピークドラペル		0	0	peaked lapel
+	ピアノトリオ;ピアノ・トリオ		0	0	piano trio
+	ピアノフォルテ		0	0	pianoforte
+	ピアノラ		0	0	pianola
+	ピアストル		0	0	piastre
+	ピブロック		0	0	pibroch
+	ピケットライン;ピケット・ライン		0	0	picket line
+	ピックアップトラック;ピックアップ・トラック		0	0	pickup truck
+	ピクトグラム		0	0	pictogram
+	ピクチャーレール;ピクチャー・レール		0	0	picture rail
+	ピクチャレスク		0	0	picturesque
+	ピアー		0	0	pier
+	ピッグスキン		0	0	pigskin
+	ピラスター		0	0	pilaster
+	ピレア		0	0	pilea
+	ピロートーク;ピロー・トーク		0	0	pillow talk
+	ピロー		0	0	pillow
+	ピローケース		0	0	pillowcase
+	ピロカルピン		0	0	pilocarpine
+	ピネン		0	0	pinene
+	ピニオン		0	0	pinion
+	ピナクル		0	0	pinnacle
+	ピペラジン		0	0	piperazine
+	ピペリン		0	0	piperine
+	ピットクルー;ピット・クルー		0	0	pit crew
+	ピッチゲージ;ピッチ・ゲージ		0	0	pitch gauge
+	ピッチショット;ピッチ・ショット		0	0	pitch shot
+	ピッチフォーク		0	0	pitchfork
+	ピジャマ		0	0	pyjamas
+	ピロン		0	0	pylon
+	ピラゾロン		0	0	pyrazolone
+	ピレン		0	0	pyrene
+	ピレノイド		0	0	pyrenoid
+	ピレトリン		0	0	pyrethrin
+	ピリジン		0	0	pyridine
+	ピリドキサル;ピリドキサール		0	0	pyridoxal
+	ピリドキシン		0	0	pyridoxine
+	ピロガロール		0	0	pyrogallol
+直留	ちょくりゅう		0	0	directly distilled; straight
+直留軽油	ちょくりゅうけいゆ		0	0	straight diesel oil
+	ピンクッション		0	0	pincushion
+	ピストンピン;ピストン・ピン		0	0	piston pin
+ピエゾ電気	ピエゾでんき		0	0	piezoelectricity
+	ピストンリング;ピストン・リング		0	0	piston ring
+	ピグミーチンパンジー;ピグミー・チンパンジー		0	0	pygmy chimpanzee (Pan paniscus)
+	ピストンエンジン;ピストン・エンジン		0	0	piston engine
+	ピストンポンプ;ピストン・ポンプ		0	0	piston pump
+ピッグス湾事件	ピッグスわんじけん		0	0	Bay of Pigs Invasion (1961)
+ピラミッド形;ピラミッド型	ピラミッドがた		0	0	pyramid-style; pyramid-shaped
+痴れ言	しれごと		0	0	foolish talk; nonsense; gibberish
+練れる;煉れる;錬れる	ねれる	1	0	0	to be well-kneaded|to be seasoned; to be experienced; to be mature and well-rounded
+	ピーターパンカラー;ピーター・パン・カラー		0	0	Peter Pan collar
+歴史科学	れきしかがく		0	0	historical science
+直接要因	ちょくせつよういん		0	0	direct cause; proximate cause
+	ピクシー;ピグシ;ピスキー		0	0	pixie (mythical creatures from Cornish folklore)
+	ピクピク;ぴくぴく		0	0	twitching
+	ぴくんぴくん		0	0	twitching
+	ぴしり		0	0	with a click; with a snap
+整骨院	せいこついん		0	0	osteopathic clinic
+靴足袋	くつたび		0	0	socks|var. of tabi
+直根	ちょっこん		0	0	taproot
+胴突き;胴突	どうづき		0	0	ramming; rammer
+	ピープルパーソン;ピープル・パーソン		0	0	people person
+	ピープルパワー;ピープル・パワー		0	0	people power
+歴女	れきじょ		0	0	young woman strongly interested in pre-Edo history; young woman making use of speech and mannerisms of pre-industrial Japan; female history buff
+年初来高値	ねんしょらいたかね		0	0	yearly high (stocks)
+直接受身	ちょくせつうけみ		0	0	direct passive
+直叩き	じかたたき		0	0	hitting the hardware directly
+整域	せいいき		0	0	integral domain; ring with no divisors of zero
+聴斑	ちょうはん		0	0	acoustic spot; acoustic spots; maculae acusticae
+直角二等辺三角形	ちょっかくにとうへんさんかくけい;ちょっかくにとうへんさんかっけい		0	0	isosceles right triangle
+練達の士	れんたつのし		0	0	expert; skilled hand
+整理屋	せいりや		0	0	loan shark who specializes in refinancing debts
+聴覚障害者	ちょうかくしょうがいしゃ		0	0	hearing-impaired person; person with hearing difficulties; deaf person
+飴粕	あめかぜ		0	0	residue (e.g. from sugar cane or beets)
+胴付長靴	どうつきながくつ		0	0	waders (waterproof pants often fitted with boots, used mostly by fishermen)
+更新暦	こうしんれき		0	0	change log; record of updates; update history; what's new
+ＰＭ	ピーエム		0	0	private message; PM|post-meridiem; afternoon|project manager|product manager|particulate matter
+痴言;烏滸言	おこごと;ちげん=痴言		0	0	crazy talk
+魴鮄;竹麦魚	ほうぼう;ホウボウ		0	1	red gurnard (Chelidonichthys spinosus); gurnet; sea robin
+年落ち	ねんおち		0	0	years since produced (of cars)
+	ピーコックラス		0	0	ornate wrasse (Thalassoma pavo)
+ピクセルアスペクト比	ピクセルアスペクトひ		0	0	pixel aspect ratio
+穴熊囲い	あなぐまがこい		0	0	defensive opening for shogi ("badger" or "anaguma" castle)
+年輪気候学	ねんりんきこうがく		0	0	dendroclimatology; tree-ring climatology
+	ピローマネー;ピロー・マネー		0	0	pillow money; tip left by the pillow for the room maid
+	ピローグ		0	0	pirogue (dugout canoe)
+鳴き頻る;鳴きしきる	なきしきる	5	0	0	to chirp or buzz constantly (usu. insects or birds)
+	ピクラールエッチング		0	0	picral etching
+飴売り;飴売	あめうり		0	0	candy vendor (esp. an Edo-period candy vendor who sold candy while walking around playing the flute or another musical instrument); candy vender
+	ぴょこぴょこ		0	0	up and down; lightly; nimbly; moving in small leaps as a frog or rabbit|casually; (strolling about) without a care
+	ぴゅう;ぴゅん;ピュウッ;ピュー		0	0	whiz (e.g. projectile through air); swoosh; whoosh; whistling sound
+奴隷制	どれいせい		0	0	slavery
+	ピチャリ		0	0	sound of a small wave hitting the shore; sound of a whip; sound of a slap
+	ぴちゃん		0	0	splash|slam; slap
+飴湯	あめゆ		0	0	thick malt syrup poured into boiling water and sprinkled with cinnamon (used as a refreshing summer drink)
+年末賞与	ねんまつしょうよ		0	0	year-end bonus; bonus salary given at the end of the year
+噴射ノズル	ふんしゃノズル		0	0	injection nozzle; spray nozzle
+牴牾;抵梧	ていご		0	0	crossing each other; running counter to; differing; clashing
+年が明ける	としがあける	1	0	0	the New Year begins; the New Year starts
+年が改まる	としがあらたまる	5	0	0	the New Year begins; the New Year starts
+新湯;更湯	あらゆ=新湯;さらゆ;しんゆ=新湯		0	0	clean, freshly poured bath; hot water just poured into a bath that no one has entered yet
+直面	ひためん		0	0	performing without a mask (noh)
+	ピントがずれる;ピントがズれる	1	0	0	to be out of focus|to be off the point (e.g. of a plan); to have not got the point
+奴隷王朝	どれいおうちょう		0	0	Slave Dynasty (of India, 1206-1290 CE); Mamluk Dynasty
+年平均	ねんへいきん		0	0	annual average; annual mean
+年神;歳神	としがみ		0	0	kami celebrated at the beginning of New Year (usu. to pray for a good harvest)|goddess of (lucky) directions
+蹴子	しゅうし		0	0	ejector (rifle, pistol)
+蹴子覆	しゅうしふく		0	0	ejector housing (rifle, pistol)
+蹴子痕	しゅうしこん		0	0	ejector mark (on a cartridge)
+整備室	せいびしつ		0	0	office (usu. for construction, maintenance, services, etc.)
+直様	じきさま;じきざま		0	0	immediately; promptly
+穴の開くほど;穴のあくほど;穴の空くほど;穴の明くほど	あなのあくほど		0	0	(staring) piercingly; (looking) hard
+	ピーナッツオイル;ピーナツオイル;ピーナッツ・オイル;ピーナツ・オイル		0	0	peanut oil
+	ピースサイン;ピース・サイン		0	0	peace sign; V sign
+練り紅;煉り紅;練紅	ねりべに		0	0	muddy colored lipstick or rouge
+側臥	そくが		0	0	lying down on one's side
+年を追うごとに;歳を追うごとに;年を追う毎に	としをおうごとに		0	0	year after year; as the years go by; with each passing year
+年季が入る;年期が入る	ねんきがはいる	5	0	0	to become experienced (after many years of practice)
+Ｐ;ｐ	ピー		0	0	P; p|producer|parking
+直衣	のうし;なおし;ちょくい		0	0	everyday robes worn by males of the imperial family, nobility, etc. (from the Heian period onward)
+直噴射	ちょくふんしゃ		0	0	direct fuel injection
+直噴エンジン	ちょくふんエンジン		0	0	direct fuel-injection engine
+ピザ屋	ピザや		0	0	pizzeria; pizza parlor (parlour); pizza place
+直噴ディーゼル	ちょくふんディーゼル		0	0	direct-injection diesel engine
+年越しそば;年越し蕎麦;年越蕎麦	としこしそば		0	0	soba noodles eaten at night on New Year's Eve
+同田貫;胴田貫	どうたぬき		0	0	Eiroku-period swordsmithing school, named for a place in the old Higo province|sword of the Dotanuki school, usually thicker and heavier than regular Japanese swords|in fiction, a heavier variant of Japanese sword
+致死傷	ちししょう		0	0	fatal wound
+	ピクル		0	0	picul (Asian unit of weight, approx. 60 kg)
+整序	せいじょ		0	0	arranging in order
+サラサ馬蹄螺;更紗馬蹄螺	サラサばていら;サラサバテイラ		0	1	Tectus maximus (species of top shell)
+鳴き鳥;鳴鳥	なきどり;めいちょう=鳴鳥		0	0	songbird; bird with a beautiful song
+鳴き砂;鳴砂	なきすな;なりすな=鳴砂		0	0	singing sand (which produces sound when stepped on); whistling sand; squeaking sand; barking sand
+直腸脱	ちょくちょうだつ		0	0	rectal prolapse
+年頭の誓い	ねんとうのちかい		0	0	New Year's resolution
+黴止め;かび止め	かびどめ		0	0	fungicide; preservative against mold; antimold agent
+聴覚系	ちょうかくけい		0	0	acoustic system; auditory system; hearing system
+ＰＷＲ	ピーダブリューアール		0	0	pressurized-water reactor; PWR
+ピューレックス法	ピューレックスほう		0	0	PUREX process
+ＰＵＲＥＸ	ピューレックス		0	0	plutonium-uranium extraction; PUREX
+年金生活者	ねんきんせいかつしゃ		0	0	pensioner
+穴掘梟;穴堀梟	あなほりふくろう;アナホリフクロウ		0	1	burrowing owl (Athene cunicularia)
+胴丸;筒丸	どうまる		0	0	light torso armour opening at the right, originally used for infantry combat; dō-maru
+	ピアリング		0	0	peering
+	ピツイトリン		0	0	Pituitrin
+直接対話	ちょくせつたいわ		0	0	face-to-face talk; direct communication; direct dialogue; direct talk
+	ピノノワール;ピノーノワール;ピノ・ノワール;ピノー・ノワール		0	0	Pinot Noir (wine grape variety)
+胴付鋸;胴付きのこぎり	どうつきのこ=胴付鋸;どうづきのこ=胴付鋸;どうつきのこぎり		0	0	saw with a spine; tenon saw; back saw
+年占	としうら		0	0	divination that predicts the events of the whole year (esp. concerning crops)
+穴兄弟	あなきょうだい		0	0	men who have had sex with the same woman; hole brothers
+年見	としみ		0	0	Tōhoku harvest divination event (14th night of the New Year)
+	ピンキリ		0	0	from the best to the worst; from top to bottom; of every kind; all sorts
+整備不良	せいびふりょう		0	0	faulty maintenance; poor maintenance; inadequate maintenance
+年金保険料	ねんきんほけんりょう		0	0	insurance premium; pension contribution
+	ピックテスター		0	0	dial indicator; dial test indicator
+靴革	くつがわ		0	0	shoe leather
+直覚的	ちょっかくてき		0	0	intuitive; intuitional
+ピロリン酸塩;ピロ燐酸塩	ピロリンさんえん=ピロリン酸塩;ピロりんさんえん=ピロ燐酸塩		0	0	pyrophosphate
+年中発情期	ねんちゅうはつじょうき		0	0	year-round mating season
+	ピグミーグラミー;ピグミー・グラミー		0	0	pygmy gourami (Trichopsis pumila)
+歴史資料	れきししりょう		0	0	historical records; historical materials
+飴屋	あめや		0	0	candy shop; candy maker
+直接面接	ちょくせつめんせつ		0	0	personal interview
+	ぴりり		0	0	tingling; stinging; pungently
+	ピルスナー		0	0	Pilsner (beer); Pilsener
+歴史の１ページ;歴史の一ページ	れきしのいちページ		0	0	page in the history books; historical (event); old news
+奴隷貿易	どれいぼうえき		0	0	slave trade
+直鎖	ちょくさ		0	0	straight-chain; open-chain; acyclic; linear
+整理業務	せいりぎょうむ		0	0	processing service; processing work
+年少扶養控除	ねんしょうふようこうじょ		0	0	tax exemption for a child under the age of 16
+	ピンストライプ		0	0	pinstripe (esp. freehand art)
+整備計画	せいびけいかく		0	0	improvement project; construction plan|maintenance plan; maintenance schedule; maintenance program
+年金生活	ねんきんせいかつ		0	0	(living on a) pension; annuity
+垂らし;滴し;滴	たらし		0	0	dripping; drop
+噴霧	ふんむ		0	0	atomizing; spraying
+ひた隠す;直隠す;ヒタ隠す	ひたかくす=ひた隠す,直隠す;ヒタかくす=ヒタ隠す	5	0	0	to cover; to cover up
+歴史資料館	れきししりょうかん		0	0	historical archive; library of historical records
+直線コース	ちょくせんコース		0	0	straight course; straight-way; a straight
+	ピカ		0	0	pica (eating disorder)|atomic bomb
+直長	ちょくちょう		0	0	shift supervisor
+なりを潜める;鳴りを潜める;鳴りをひそめる	なりをひそめる	1	0	0	to quieten down; to fall silent|to cease activities; to become inactive; to lie low; to keep a low profile
+鳴りを静める	なりをしずめる	1	0	0	to quieten down; to fall silent|to cease activities; to become inactive; to lie low; to keep a low profile
+更新料	こうしんりょう		0	0	renewal charge; renewal fee
+ピー柿	ピーかき		0	0	mix of peanuts and spicy baked or fried mochi chips in the shape of kaki (Japanese persimmon) seeds
+ピーピー柿	ピーピーかき		0	0	mix of peanuts and spicy baked or fried mochi chips in the shape of kaki (Japanese persimmon) seeds
+年頭のあいさつ;年頭の挨拶	ねんとうのあいさつ		0	0	New Year's greetings
+年頭挨拶;年頭あいさつ	ねんとうあいさつ		0	0	New Year's greetings
+Ｐ３Ｃ	ピーさんシー		0	0	Lockheed P-3 Orion (anti-submarine and maritime surveillance aircraft); P3C
+晴れ男;晴男	はれおとこ		0	0	man who brings good weather with him wherever he goes; man who is always lucky with the weather
+晴れ女;晴女	はれおんな		0	0	woman who brings good weather with her wherever she goes; woman who is always lucky with the weather
+ひた走る;直走る	ひたはしる;ひたばしる	5	0	0	to run at full speed; to run and run|to try one's hardest
+ピントを合わせる	ピントをあわせる	1	0	0	to focus on; to bring into focus
+致死性	ちしせい		0	0	lethal
+Ｐトロ;Ｐとろ	ピートロ=Ｐトロ;ピーとろ=Ｐとろ		0	0	fatty pork (from cheek, neck or shoulder)
+練り餌;煉り餌	ねりえ;ねりえさ		0	0	paste bird feed|paste fishing bait
+	ピンゴ		0	0	pingo
+ピークを迎える	ピークをむかえる	1	0	0	to peak (at a given time or given group); to approach the peak; to come to a peak
+	ピンと;ぴんと		0	0	tensely; tightly; tautly|erectly|intuitively; instinctively; immediately|with a burst; with a crack
+胴部	どうぶ		0	0	torso; body; trunk
+徒人;直人;只人	ただびと;なおびと=直人;ただうど;ただひと		0	0	ordinary person; untitled individual
+靴裏	くつうら		0	0	sole (of a shoe)
+靴の沓	かのくつ		0	0	black-lacquered cowhide boots with curved toes, metal buckles, and brocade tops (worn with ceremonial dress)
+晴天域	せいてんいき		0	0	area of clear sky
+側所的種分化	そくしょてきしゅぶんか		0	0	parapatric speciation
+	ピコピコ;ぴこぴこ		0	0	blip blop (i.e. video game sounds)
+直鼻猿亜目	ちょくびえんあもく		0	0	Haplorhini (primate suborder)
+	ピッチストーン		0	0	pitchstone
+側頭頭頂接合部	そくとうとうちょうせつごうぶ		0	0	temporoparietal junction; TPJ
+聞き;聴き	きき		0	0	hearing; audible sound|rumour; rumor; hearsay; reputation|tasting (alcohol, tea, etc.)
+直叙	ちょくじょ		0	0	honestly describing (i.e. without sentiment or conjecture)
+	ピチアルマジロ;ピチ・アルマジロ		0	0	pichi (Zaedyus pichiy); dwarf armadillo
+ピン芸人	ピンげいにん		0	0	solo comedian; standup comedian; comedian not part of a duo, trio, etc.
+練り味噌;練味噌;煉り味噌	ねりみそ		0	0	miso mixed with sugar and sake, thickened by stirring over low heat
+側索	そくさく		0	0	lateral funiculus
+鳴嚢	めいのう		0	0	vocal sac (on frog)
+	ピレネーデスマン;ピレネー・デスマン		0	0	Pyrenean desman (Galemys pyrenaicus)
+ピレネーデスマン属	ピレネーデスマンぞく		0	0	Galemys; genus containing the Pyrenean desman
+側面音	そくめんおん		0	0	lateral
+蹴り返す;けり返す	けりかえす	5	0	0	to kick back (ball, person, etc.)
+蹴り飛ばす;けり飛ばす	けりとばす	5	0	0	to kick flying (often a person in sport, martial arts, etc.)
+	ピンサロ		0	0	nightclub with hostesses; risqué bar; dubious nightclub
+直毛	ちょくもう		0	0	straight hair
+直接証拠	ちょくせつしょうこ		0	0	direct evidence
+整理体操	せいりたいそう		0	0	cooling down (exercises)
+ピパ科	ピパか		0	0	Pipidae; family of frogs
+直列配置	ちょくれつはいち		0	0	orthostichy
+腰のくびれ;胴のくびれ;腰の括れ;胴の括れ	こしのくびれ		0	0	waist
+穴門;坅門	あなもん		0	0	small gate in a mud or stone wall
+	ぴったんこ;ぴたんこ		0	0	perfectly matching; totally agreeing; concurring; sticking to
+直線的	ちょくせんてき		0	0	linear; rectilinear; straight-line|straightforward; simple
+直接処分	ちょくせつしょぶん		0	0	direct disposal (of spent nuclear fuel)
+歴史のない;歴史の無い	れきしのない	i	0	0	without a history; historyless; unhistoried; unstoried
+	ピローファイト;ピロー・ファイト		0	0	pillow fight
+直接正犯	ちょくせつせいはん		0	0	direct principal offender; direct perpetrator; principal offender in the first degree
+直穿き;直履き;直ばき;直履	じかばき		0	0	wearing next to the skin (e.g. shoes without socks, trousers without underwear)
+年俸制	ねんぽうせい		0	0	annual salary scheme
+靴紐を結ぶ;靴ひもを結ぶ	くつひもをむすぶ	5	0	0	to do up one's shoelaces; to tie one's shoes; to lace up one's shoes
+	ピラピラ;ぴらぴら		0	0	fluttering (cloth, paper, etc.); waving; small fluttering object
+	ピール		0	0	peel; peeling|candied peel
+	ピエ		0	0	pied; bottom part of a macaron
+練り込む;練込む;練りこむ	ねりこむ	5	0	0	to knead into
+練り消し	ねりけし		0	0	kneaded eraser; putty rubber
+練り消しゴム	ねりけしゴム		0	0	kneaded eraser; putty rubber
+年増女	としまおんな		0	0	woman past her prime
+側板	そくばん		0	0	lateral plate|pleuron
+側板	がわいた;かわいた		0	0	stringer; slanted staircase beam|side plate; side panel; side sheet
+烏滸;痴;尾籠	おこ		0	0	foolish thing; stupid thing; absurdity
+噴水孔	ふんすいこう		0	0	spiracle; blowhole
+巴拉圭;巴羅貝	パラグアイ;パラグァイ;パラグワイ		0	1	Paraguay
+側桁	がわげた;かわげた		0	0	stringer; slanted staircase beam
+泣き別れる;泣別れる;鳴き別れる	なきわかれる	1	0	0	to part in tears
+平和	ピンフ;ピンホー		0	0	concealed winning hand consisting of chows, a pair that isn't a value pair, and an open wait
+	ピントリング;ピント・リング		0	0	focusing ring
+致死性家族性不眠症	ちしせいかぞくせいふみんしょう		0	0	fatal familial insomnia; FFI
+壁牌	ピーパイ		0	0	wall tiles; wall
+ピンポン玉;ピンポン球	ピンポンだま		0	0	ping-pong ball
+晴後曇;晴れ後曇り	はれのちくもり		0	0	cloudy after fine; sunny then cloudy; clear then cloudy
+	ぴんしゃん;ピンシャン;びんしゃん		0	0	vigorous for one's age; active despite one's years; hale and hearty; full of beans
+穴掘り;穴掘;穴ほり	あなほり		0	0	excavation; digging
+聴覚中枢	ちょうかくちゅうすう		0	0	auditory center (of the brain); auditory centre
+聴罪司祭	ちょうざいしさい		0	0	father confessor; confessor
+聴力計	ちょうりょくけい		0	0	audiometer; sonometer
+鳴き出す;鳴きだす;鳴出す	なきだす	5	0	0	to start singing (of birds, etc.)
+側頭部	そくとうぶ		0	0	temporal region; regio temporalis (capitis)
+練習を積む	れんしゅうをつむ	5	0	0	to practice; to practise; to train; to drill
+更紗羽太	さらさはた;サラサハタ		0	1	humpback grouper (Chromileptes altivelis); panther grouper
+年酒	ねんしゅ		0	0	drinks to celebrate the New Year (sake, wine, etc.)
+年の朝	としのあした		0	0	morning of the New Year
+鳴門若布	なるとわかめ		0	0	Naruto wakame; mild-flavoured wakame from Tokushima prefecture
+鳴りはためく	なりはためく	5	0	0	to reverberate; to resound; to echo
+鳴門金時;なると金時	なるときんとき		0	0	Naruto kintoki; sweet potato grown in sandy soil
+ピジョン輝石	ピジョンきせき		0	0	pigeonite
+直閃石	ちょくせんせき		0	0	anthophyllite
+練り染め;練染め;練り染;練染	ねりぞめ		0	0	dyeing of degummed silk; dyeing of raw silk at the same time as degumming
+練習台	れんしゅうだい		0	0	practice kit; practice board|practice partner; training partner
+ピタＴ	ピタティー		0	0	tight-fitting T-shirt
+ピグミー扇歯鯨	ピグミーおうぎはくじら;ピグミーオウギハクジラ		0	1	pygmy beaked whale (Mesoplodon peruvianus); Peruvian beaked whale; lesser beaked whale
+	ピントビーン;ピント・ビーン		0	0	pinto bean
+年を重ねる;歳を重ねる	としをかさねる	1	0	0	to age; to grow old
+側道	そくどう		0	0	service road; frontage road
+整理解雇	せいりかいこ		0	0	restructuring termination (of employment); dismissal due to economic conditions
+直箸	じかばし		0	0	taking food directly from a communal dish with one's own chopsticks
+聴者	ちょうしゃ		0	0	listener|person with normal hearing (i.e. not deaf); hearing person
+蹴放し	けはなし		0	0	threshold (lacking the grooves needed for a sliding door); sill
+胴囲	どうい		0	0	waist; girth; measurement around waist
+直生	ちょくせい		0	0	orthotropous
+穴ぐり	あなぐり		0	0	boring (a hole)
+パリ祭;巴里祭	パリさい		0	0	Bastille Day (July 14)
+練習会	れんしゅうかい		0	0	practice meeting; practice group
+ピリ辛;ぴり辛	ピリから=ピリ辛;ぴりから=ぴり辛		0	0	spicy; piquant
+ピトー管	ピトーかん		0	0	pitot tube; pitot
+ｐ値	ピーち		0	0	p-value
+	ピンクビラ;ピンク・ビラ		0	0	leaflet advertising prostitution, pornography, etc.
+	ピリジニウム		0	0	pyridinium
+浴舎	よくしゃ		0	0	rustic bathhouse (esp. at onsen)
+穴あき;穴開き;穴明き	あなあき		0	0	pierced; drilled; perforated; hollow
+致しかねる;致し兼ねる	いたしかねる	1	0	1	to be unable to do; to find something difficult to do
+	ピパーツ;ピパーチ;ピパーズ;ピィーヤシ		0	0	Javanese long pepper (Piper retrofractum)
+直帰率	ちょっきりつ		0	0	bounce rate
+	ピタ		0	0	pita
+	ピタパン;ピタ・パン		0	0	pita bread
+懾伏;懾服;慴伏	しょうふく		0	0	prostrating oneself in fear; kneeling in fear; crouching in fear; prostration
+側筆	そくひつ		0	0	painting with the body of a brush's bristles (to create a thicker line than possible with the tip)
+	ピンクコンパニオン;ピンク・コンパニオン		0	0	female escort
+更にもっと	さらにもっと		0	1	even further; and then some; even more
+練度	れんど		0	0	skill; proficiency; experience; dexterity
+黴パン	かびパン;カビパン		0	1	mouldy bread
+ピック病	ピックびょう		0	0	Pick's disease
+ＰＭＳ	ピーエムエス		0	0	premenstrual syndrome; PMS|Pantone Matching System; PMS|post-marketing surveillance; PMS|performance management system; PMS
+ＰＭＤＤ	ピーエムディーディー		0	0	premenstrual dysphoric disorder; PMDD
+ピンポン外交	ピンポンがいこう		0	0	ping-pong diplomacy
+ＰＭ２．５	ピーエムにてんご		0	0	PM 2.5; particulate matter 2.5; particles smaller than 2.5 micrometers
+整氷車	せいひょうしゃ		0	0	ice-resurfacing machine; ice resurfacer; Zamboni (trademark)
+整氷	せいひょう		0	0	ice resurfacing; resurfacing a skating rink
+年食う;歳食う;年喰う;歳喰う	としくう	5	0	0	to grow older; to advance in age; to be very aged
+年を食う;歳を食う;年を喰う;歳を喰う	としをくう	5	0	0	to grow older; to advance in age; to be very aged
+整枝	せいし		0	0	training (branches in horticulture)
+	ピーチメルバ;ピーチ・メルバ		0	0	peach Melba; pêche Melba
+	ピロピロ		0	0	party horn; party blower
+ピザの耳	ピザのみみ		0	0	pizza crust
+赴援	ふえん		0	0	going to save; reinforcing (e.g. troops)
+更科粉	さらしなこ		0	0	high-quality buckwheat flour (made only using the center of the grain)
+聴衆を飽きさせない	ちょうしゅうをあきさせない	i	0	0	holding the attention of the audience
+直刃	すぐは		0	0	suguha; straight temper line (on a sword)
+	ぴかり;ピカり		0	0	with a flash; brightly; dazzlingly; sparklingly
+噴石	ふんせき		0	0	material ejected during a volcanic eruption (cinders, scoria, etc.)
+奴隷船	どれいせん		0	0	slave ship
+整流管	せいりゅうかん		0	0	rectifier tube; diode
+側方堆積	そくほうたいせき		0	0	lateral moraine
+側堆石	そくたいせき		0	0	lateral moraine
+年明け	ねんあけ		0	0	expiration of a term of service
+さらに困ったことに;更に困ったことに;さらに困った事に;更に困った事に	さらにこまったことに		0	0	to make matters worse
+ＰＰ	ピーピー;ピー・ピー		0	0	producer's price; PP|polypropylene; PP
+年明き	ねんあき		0	0	expiration of a term of service
+直飲み	じかのみ		0	0	drinking directly (from bottle, can, flask, canteen, etc.)
+直轄市	ちょっかつし		0	0	direct-controlled municipality
+年確	ねんかく		0	0	age verification
+年取り	としとり		0	0	growing older|aging ceremony (on New Year's Eve or the last night of winter)
+年取り魚	としとりざかな		0	0	fish served with white rice on New Year's eve
+	ぴっしゃり;びっしゃり		0	0	slapping together (incl. sound)|fitting tightly (incl. sound)
+晒菜升麻;更科升麻	さらしなしょうま;サラシナショウマ		0	1	bugbane (Cimicifuga simplex)
+掻敷;皆敷;苴;搔敷	かいしき		0	0	leaf, branch with leaves, or paper placed under a serving dish or offering
+	ピーリング		0	0	peeling
+直リンク	じかリンク;ちょくリンク		0	0	direct link (between web pages)
+直球勝負	ちょっきゅうしょうぶ		0	0	straightforward approach; playing it straight; fair deal
+ピッキング盗	ピッキングとう		0	0	burglary by lock picking|lock-picking burglar; lock picker
+	ピンピンコロリ;ぴんぴんころり		0	0	staying healthy until old age, then dying painlessly
+	ピウモッソ;ピウ・モッソ		0	0	piu mosso
+直積	ちょくせき		0	0	direct product; Cartesian product
+年代測定	ねんだいそくてい		0	0	age determination; dating
+年代測定法	ねんだいそくていほう		0	0	age determination method; dating technique
+年長組	ねんちょうぐみ		0	0	senior class (kindergarten, pre-school, etc.)
+側位	そくい		0	0	lateral sexual position; spoons; spooning
+側腹	そくふく;そばはら		0	0	flank; side; loin; latus
+整級数	せいきゅうすう		0	0	power series
+ピグー税	ピグーぜい		0	0	Pigovian tax; Pigouvian tax
+鳴きたてる;鳴き立てる	なきたてる	1	0	0	to chirp loudly (insects, birds, etc.); to sing noisily
+鳴きまね;鳴き真似	なきまね		0	0	mimicking a bird or animal call; imitating a call or a sound
+直流送電	ちょくりゅうそうでん		0	0	direct current power transmission
+	ピラジナミド		0	0	pyrazinamide; pyrazine-carboxamide
+鳴りっぱなし;鳴りっ放し	なりっぱなし		0	1	sounding continuously (phone, alarm, etc.)
+	ピークカット;ピーク・カット		0	0	limit on maximum power consumption
+年をまたぐ;年を跨ぐ	としをまたぐ	5	0	0	to extend from one year to the next; to go to the next year
+直列回路	ちょくれつかいろ		0	0	series circuit
+	ピコメートル		0	0	picometre
+直道	ちょくどう		0	0	straight path (that people should take); straight road
+	ピサラディエール		0	0	pissaladière
+直通運転	ちょくつううんてん		0	0	through train; direct service
+年齢確認	ねんれいかくにん		0	0	age verification
+年輪年代学	ねんりんねんだいがく		0	0	dendrochronology
+ＰＫ	ピーケー		0	0	penalty kick|psychokinesis|parkour
+	ピンズ		0	0	lapel pin; pin badge
+	ピンバッジ;ピンバッチ;ピン・バッジ;ピン・バッチ		0	0	lapel pin; pin badge
+ピンク色	ピンクいろ		0	0	pink
+歴史地理学	れきしちりがく		0	0	historical geography
+	ぴょん;ぴょーん;ピョン;ピョーン		0	0	(jumping) nimbly; light-footed|boing|used at sentence end to affect cuteness
+一揃	ピンぞろ;ピンゾロ		0	0	snake eyes (dice); double ones
+直ぐと	すぐと		0	1	immediately; at once; right away|directly; in person; first hand
+滴	てき		0	0	counter for drops of liquid
+直訳体	ちょくやくたい		0	0	literal style (of translation); metaphrastic style
+靴クリーム	くつクリーム		0	0	shoe polish; boot polish; shoe cream
+	ピノブラン;ピノ・ブラン		0	0	Pinot blanc (wine grape variety)
+	ピノグリ;ピノ・グリ		0	0	Pinot gris (wine grape variety)
+	ピノムニエ;ピノ・ムニエ		0	0	Pinot Meunier (wine grape variety)
+	ピノタージュ		0	0	Pinotage (wine grape variety)
+	ピクプール		0	0	Piquepoul (wine grape variety); Picpoul; Picapoll
+	ピクプールノワール;ピクプール・ノワール		0	0	Piquepoul noir (wine grape variety)
+	ピクプールブラン;ピクプール・ブラン		0	0	Piquepoul blanc (wine grape variety)
+靴新しと雖も首に加えず;沓新しと雖も首に加えず	くつあたらしといえどもくびにくわえず		0	0	there must be a clear distinction between the upper and lower classes; even new shoes must not be worn on the head
+	ピノビアンコ;ピノ・ビアンコ		0	0	Pinot Bianco (wine grape variety)
+	ピノグリージョ;ピノ・グリージョ		0	0	Pinot Grigio (wine grape variety)
+	ピノネロ;ピノネーロ;ピノ・ネロ;ピノ・ネーロ		0	0	Pinot Nero (wine grape variety)
+直接民主主義	ちょくせつみんしゅしゅぎ		0	0	direct democracy
+ピン留め	ピンどめ		0	0	hairpin; bobby pin
+筒	ピン		0	0	counter for dot tiles
+ピーク時	ピークじ		0	0	peak time; peak hours
+靴の木型	くつのきがた		0	0	shoe tree; shoe stretcher; shoemaker's last
+年半;年中	としなか		0	0	middle of a year
+鳴鐘	めいしょう		0	0	bell-ringing (at a temple)
+年輪年代法	ねんりんねんだいほう		0	0	dendrochronology
+	ピンフォール		0	0	pinfall; pinning an opponent's shoulders to the ground (e.g. in wrestling)
+直言居士	ちょくげんこじ		0	0	straight shooter; frank person; person who tells it like it is
+直挿し;直挿	じかざし		0	0	direct planting of a cutting in the ground
+ピアノ三重奏	ピアノさんじゅうそう		0	0	piano trio
+年寄りの冷や水	としよりのひやみず		0	0	an old man's indiscretions
+年寄りっ子	としよりっこ		0	0	child born of older parents|child raised by grandparents; child spoiled by doting grandparents
+晴れマーク;晴マーク	はれマーク		0	0	sun symbol (e.g. in a weather forecast)
+鳴く蝉よりも鳴かぬ蛍が身を焦がす;鳴く蝉よりも鳴かぬ蛍が身をこがす	なくせみよりもなかぬほたるがみをこがす		0	0	empty vessels make the most noise; the silent firefly burns with more passion than the crying cicada
+平昌五輪	ピョンチャンごりん		0	0	Pyeongchang 2018 Olympic Winter Games
+穴持たず	あなもたず		0	0	bear that hasn't entered hibernation
+奴隷商人	どれいしょうにん		0	0	slaver; slave trader
+嬪夫	ピンプ		0	1	pimp; procurer; someone who makes their living selling women into prostitution
+	ピンプラグ;ピン・プラグ		0	0	(single-pin) connector (e.g. RCA, 3.5mm audio); jack plug
+	ピンチョス		0	0	pincho; pintxo
+練り羊羹;練羊羹;練りようかん;煉り羊羹;煉りようかん;ねり羊羹	ねりようかん		0	0	neri yōkan; firm adzuki-bean jelly
+直線型電動機	ちょくせんけいでんどうき;ちょくせんがたでんどうき		0	0	linear motor; linear induction motor
+穴銭	あなせん		0	0	perforated coin
+噴火警戒レベル	ふんかけいかいレベル		0	0	Volcanic Alert Level
+ピント外れ	ピントはずれ		0	0	off-focus (photography); out of focus|off the mark; off the point; irrelevant
+ＰＡ	ピーエー		0	0	rest stop; service area|public address system; PA
+年の差	としのさ		0	0	age difference
+ｐＨ調整剤	ピーエッチちょうせいざい		0	0	pH adjuster
+直接フリーキック	ちょくせつフリーキック		0	0	direct free kick (soccer)
+ＰＫ戦	ピーケーせん		0	0	penalty shoot-out; kicks from the penalty mark
+値;直	ね		0	0	price; cost|value; worth; merit
+噴く	ふく	5	0	0	to emit; to spout; to spurt; to boil over
+	ピニャータ;ピニャタ		0	0	piñata
+蹴爪陸亀	けづめりくがめ;ケヅメリクガメ		0	1	African spurred tortoise (Centrochelys sulcata); sulcata tortoise
+年末商戦	ねんまつしょうせん		0	0	battle for sales at year-end; year-end shopping season
+	ピリナッツ;ピリ・ナッツ		0	0	pili nut
+ピザ饅	ピザまん		0	1	pizza manjū; steamed yeast bun with a cheese and tomato sauce filling
+	ピザハウス;ピザ・ハウス		0	0	pizzeria; pizza parlor; pizza place
+	ピザトースト;ピザ・トースト		0	0	pizza toast
+	ピザパーラー;ピザ・パーラー		0	0	pizza parlor (parlour); pizzeria
+	ピッツェリア;ピッゼリア		0	0	pizzeria
+胴体着陸	どうたいちゃくりく		0	0	belly landing (of an aircraft); gear-up landing
+	ピザデブ		0	0	fatty; fatso
+直営店舗	ちょくえいてんぽ		0	0	directly managed store (as opposed to a distributor)
+噴射管	ふんしゃかん		0	0	injection pipe; jetting tube; injection nozzle
+援助者	えんじょしゃ		0	0	supporter; helper; aid provider; patron
+側	そく		0	0	first principle of the Eight Principles of Yong; tiny dash or speck
+噴霧乾燥	ふんむかんそう		0	0	spray drying
+年周視差	ねんしゅうしさ		0	0	annual parallax; heliocentric parallax; stellar parallax
+側方	そくほう		0	0	lateral; sideways; (from) side to side
+直線偏光	ちょくせんへんこう		0	0	linear polarization; linearly polarized light
+直方晶系	ちょくほうしょうけい		0	0	orthorhombic crystal system
+	ピーブロック		0	0	pibroch
+ＰＳ	ピーエス		0	0	pipe shaft (in a building); riser shaft
+年金額	ねんきんがく		0	0	amount of a pension payment; annuity
+浴仏会	よくぶつえ		0	0	Buddha's Birthday (8th day of the 4th lunar month)
+滴らす	したたらす	5	0	0	to dribble; to drip; to drop
+ＰＣＢ	ピーシービー		0	0	polychlorinated biphenyl; PCB|printed circuit board
+直電	ちょくでん		0	0	calling someone directly (by telephone)|phone number
+ピエゾ素子	ピエゾそし		0	0	piezoelectric element; piezoelectric transducer; piezoelectric device
+	ピエゾ		0	0	piezoelectric; piezo
+Ｐ２Ｐ;ｐ２ｐ	ピーツーピー		0	0	peer-to-peer; P2P
+	ピエスモンテ;ピエス・モンテ		0	0	pièce monteé (decoratively shaped dessert)
+奴隷契約	どれいけいやく		0	0	slave contract (in the entertainment industry); harsh, slave-like long-term contract
+直ぐにでも	すぐにでも		0	1	right away; without delay; as soon as possible; very soon
+致し方ない;致し方無い	いたしかたない	i	0	0	there's no (other) way|cannot be helped; unavoidable; inevitable; (there's) nothing one can do|it's no use (doing); pointless; useless; no good|hopeless (person); annoying; troublesome; awful|cannot stand it; unbearable; cannot help (doing, feeling); dying (to do)
+	ピンクっぽい	i	0	0	pinkish
+穴を穿つ;穴をうがつ	あなをうがつ	5	0	0	to find somebody's weak spot; to drill a hole
+巴蛾	ともえが;トモエガ		0	1	Indian owlet-moth (Spirama retorta)
+巴	パ		0	0	Pali language
+	ぴょいと		0	0	lightly and nimbly; with agility
+ピクリとも動かない;ぴくりとも動かない	ピクリともうごかない=ピクリとも動かない;ぴくりともうごかない=ぴくりとも動かない		0	0	to be completely still
+整理がつく;整理が付く	せいりがつく	5	0	0	to collect (e.g. one's thoughts); to get in order
+	ピアスホール;ピアス・ホール		0	0	piercing (esp. in the ear); piercing hole
+ピアス穴	ピアスあな		0	0	piercing (esp. in the ear); piercing hole
+ピアスを開ける	ピアスをあける	1	0	0	to get a body piercing (earlobe, tongue, etc.)
+年の取り方	としのとりかた		0	0	way one ages; aging (gracefully, etc.)
+	ピーポー		0	0	nee-naw (sound of an emergency vehicle siren); wee-woo
+	ピーポー		0	0	people
+柴胡	さいこ		0	0	Bupleurum root; Radix Bupleuri
+柴扉	さいひ		0	0	brushwood door; brushwood gate|wretched abode; miserable shack
+	ぴえん;ピエン;ぴえーん;ピエーン		0	0	boohoo; boo hoo; sniff sniff; sob sob
+直音表記	ちょくおんひょうき		0	0	writing palatalized sounds with a single kana character
+整置;正置	せいち		0	0	arrangement; leveling up; alignment; adjustment
+側女;側妻;妻	そばめ		0	1	mistress; kept woman; concubine
+側目	そばめ		0	0	outsider's perspective; as seen by an observer
+	ピタピタ;ぴたぴた		0	0	with a patting motion; lightly (tapping)|(sticking) fast; firmly; closely
+	ピラティスメソッド;ピラティス・メソッド		0	0	Pilates method
+側刻	そっこく		0	0	lateral erosion
+ＰＣＲ検査	ピーシーアールけんさ		0	0	PCR test; polymerase chain reaction test
+奴婢	ぬひ;どひ		0	0	slaves (lowest class in the ritsuryō system); bondservants|male and female servants; manservants and maids
+	ピューリタニズム		0	0	Puritanism
+直観主義	ちょっかんしゅぎ		0	0	intuitionism; intuitionalism
+聴取率	ちょうしゅりつ		0	0	listener ratings (radio, etc.); listenership
+整形外科医	せいけいげかい		0	0	orthopaedic surgeon|plastic surgeon
+練炭自殺	れんたんじさつ		0	0	charcoal-burning suicide
+年の差婚	としのさこん		0	0	marriage between partners of very different ages; May-December marriage
+	ピークアウト;ピーク・アウト		0	0	peaking out; peaking; passing the peak; declining (after reaching a peak)
+歴史的背景	れきしてきはいけい		0	0	historical context; historical background
+直通特急	ちょくつうとっきゅう		0	0	direct limited express
+ピントが合う	ピントがあう	5	0	0	to come into focus; to be in focus|to be on the point
+	ピストバイク;ピスト・バイク		0	0	track bicycle; fixed-gear bicycle; fixie; pist bike
+	ピコピコハンマー;ぴこぴこハンマー;ピコピコ・ハンマー;ぴこぴこ・ハンマー		0	0	squeaky toy hammer
+練習あるのみ	れんしゅうあるのみ		0	0	practice, practice, practice; (only) practice makes perfect
+致命率	ちめいりつ		0	0	case fatality rate
+致死率	ちしりつ		0	0	case fatality rate
+	ペコー;ピコー		0	0	pekoe (tea)
+歴史以前	れきしいぜん		0	0	prehistoric
+直裁	ちょくさい;じきさい		0	0	immediate ruling; immediate decision|deciding for oneself; direct ruling; direct judgement
+聴覚障害	ちょうかくしょうがい		0	0	hearing impairment; paracusis; paracusia
+直る	なおる	5	5	0	to get mended; to be repaired; to be fixed|to return to normal; to recover (e.g. one's temper); to be restored; to improve|to be corrected; to get put right; to be rectified|to come right; to cure (itself); to get cured|to sit properly
+柴染;桾染	ふしぞめ		0	0	brushwood color
+胴二;筒二	どうに		0	0	second player (out of three); player that goes after the dealer
+穴が開くほど;穴があくほど;穴が空くほど	あながあくほど		0	0	(staring) piercingly; (looking) hard
+歴史に残る	れきしにのこる	5	0	0	to go down in history; to be recorded in the history books
+	ピッチアクセント;ピッチ・アクセント		0	0	pitch accent
+年間パスポート	ねんかんパスポート		0	0	annual pass
+年間パス	ねんかんパス		0	0	annual pass
+鳴り鏑	なりかぶら		0	0	arrow with a whistle attached; whistling arrow used to signal the start of battle
+ピチＴ	ピチティー		0	0	very tight t-shirt
+聴覚過敏	ちょうかくかびん		0	0	noise sensitivity; hyperacusis
+ピカレスク小説	ピカレスクしょうせつ		0	0	picaresque novel
+	ピンクスライム;ピンク・スライム		0	0	pink slime; lean finely textured beef; LFTB; boneless lean beef trimmings
+	ピリつく	5	0	0	to be on edge; to get nervous; to feel tense
+	ピンマイク;ピン・マイク		0	0	pin mic; pin microphone
+ピザ窯	ピザがま		0	0	pizza oven
+ピックアップ障害	ピックアップしょうがい		0	0	ovum pickup disorder
+ビビン麺;ピビン麺	ビビンめん=ビビン麺;ピビンめん=ピビン麺		0	0	bibim-guksu (Korean spicy noodles)
+	ピコグラム		0	0	picogram
+	ピコキュリー		0	0	picocurie

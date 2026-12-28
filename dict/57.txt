@@ -1,0 +1,1043 @@
+点	ちょぼ;チョボ		0	1	dot; point; mark|gidayū musicians (in kabuki)
+罅;皹;皸	ひび;あかぎれ=皹,皸		5	1	crack; fissure|rift; split|chaps; skin fissure
+吹かす	ふかす	5	1	0	to smoke (a cigarette)|to behave as ...|to accelerate; to rev up
+膨よか;脹よか	ふくよか		0	1	plump; fleshy; well-rounded; full|pleasant (fragrance); rich
+吹っ切れる;吹っきれる	ふっきれる	1	1	0	to break through (e.g. one's doubts); to become unbound by (e.g. the past); to allay (e.g. anger); to put behind one|to burst (e.g. a boil)
+Ｙシャツ	ワイシャツ		5	1	shirt; business shirt; dress shirt
+応える;報える;徹える	こたえる	1	5	0	to respond; to answer; to meet (e.g. demands, expectations)|to affect; to take a toll; to strike home; to have an effect on
+改まる;革まる	あらたまる	5	6	0	to be renewed; to change|to be improved; to be reformed; to be revised; to be corrected|to stand on ceremony; to be formal|to take a turn for the worse (of an illness); to take a serious turn
+改めて;新ためて	あらためて		6	0	another time; again; over again; once again|formally; especially; intentionally; deliberately
+改める;検める;革める	あらためる	1	7	0	to change; to alter; to revise; to replace|to reform; to correct; to mend; to improve|to examine; to check; to inspect|to do properly; to do formally
+改悪	かいあく		1	0	deterioration; changing for the worse
+改印	かいいん		0	0	changing one's registered seal
+改革	かいかく		7	0	reform; reformation; reorganization
+改革案	かいかくあん		0	0	reform proposal
+改革過程	かいかくかてい		0	0	reform process
+改憲	かいけん		5	0	constitutional change; revising the constitution
+改行	かいぎょう		0	0	new line; new paragraph|newline (e.g. LF, CR, CRLF)
+改作	かいさく		1	0	adaptation (of story)
+改札	かいさつ		6	0	examination of tickets|ticket gate; ticket barrier
+改札口	かいさつぐち		5	0	ticket barrier; ticket gate; wicket
+改札鋏	かいさつはさみ		0	0	ticket punch
+改宗	かいしゅう		1	0	religious conversion
+改修	かいしゅう		5	0	repair; improvement
+改称	かいしょう		1	0	renaming; retitling
+改心	かいしん		1	0	conversion; reform; correcting someone's conduct
+改新	かいしん		4	0	reformation
+改姓	かいせい		0	0	change of one's family name|changed family name
+改正	かいせい		7	0	revision; amendment; alteration
+改正案	かいせいあん		0	0	reform bill; reform proposal; amendment
+改選	かいせん		5	0	re-election
+改善	かいぜん		7	0	betterment; improvement|kaizen (Japanese business philosophy of continuous improvement)
+改組	かいそ		4	0	reorganization; reorganisation; reshuffle
+改葬	かいそう		0	0	reburial
+改装	かいそう		4	0	remodelling; remodeling; reorganization; reorganisation
+改造	かいぞう		7	0	remodeling; remodelling; restructuring; reconstruction|modding
+改題	かいだい		1	0	change of title; retitling; changed title
+改築	かいちく		6	0	structural alteration (of a building); reconstruction; rebuilding; remodelling
+改鋳	かいちゅう		0	0	reminting; recasting
+改定	かいてい;かいじょう		5	0	revision (of a rule, price, etc.); alteration; change
+改訂	かいてい		4	0	revision (of text); alteration; change
+改訂版;改定版	かいていばん		1	0	revised edition
+改廃	かいはい		1	0	reform and (or) abolition; alteration or repeal; revision; reorganization
+改版	かいはん		0	0	revision; revised edition
+改変	かいへん		1	0	change; alteration; modification
+改編	かいへん		4	0	reorganization; reorganisation
+改名	かいめい;かいみょう		1	0	name change
+改訳	かいやく		0	0	retranslation; new translation; revised translation
+改良	かいりょう		7	0	improvement; reform
+改良点	かいりょうてん		0	0	point(s) for improvement
+改暦	かいれき		0	0	calendar reform; adoption of a new calendar system|new calendar (for a new year); new year
+改ざん;改竄	かいざん		3	0	alteration; falsification; faking
+攪拌;撹拌	かくはん;こうはん		0	0	agitation; stirring; whipping; beating
+鰹;松魚;堅魚	かつお;しょうぎょ=松魚;カツオ		1	1	skipjack tuna (Katsuwonus pelamis); oceanic bonito; victorfish
+鰹節;かつお節;カツオ節;勝男武士	かつおぶし=鰹節,かつお節,勝男武士;カツオぶし=カツオ節;かつぶし=鰹節		0	0	katsuobushi; small pieces of sliced dried bonito
+器量;縹緻	きりょう		1	0	looks (esp. of a woman); features; facial appearance; facial beauty|ability; capability; capacity; calibre|(public) estimation (esp. of a man); credit; dignity; honour
+気質;形気;容気	きしつ=気質;かたぎ		6	0	disposition; temperament; nature; mentality
+謹んで	つつしんで		0	0	respectfully; humbly; reverently
+謹賀新年	きんがしんねん		5	0	Happy New Year
+謹啓	きんけい		0	0	Dear Sir or Madam; Dear Sirs; Gentlemen
+謹言	きんげん		0	0	Yours Sincerely ...
+謹慎	きんしん		6	0	self restraint; moderating one's behaviour; penitence; discipline|confinement to one's home; house arrest
+謹製	きんせい		0	0	carefully made; carefully produced|quality product; product made with care
+謹聴	きんちょう		0	0	listening attentively
+謹呈	きんてい		0	0	humbly presenting; respectfully presenting
+形;容;貌	かたち;よう=容		7	0	form; shape; figure|visage
+形作る;形づくる;形造る;容作る	かたちづくる	5	1	0	to form; to shape; to make; to mold
+倹	けん		0	0	economizing; thriftiness; prudence; frugality
+倹しい;約しい	つましい	i	0	1	thrifty; frugal; economical
+倹素	けんそ		0	0	economical and simple
+倹約	けんやく		6	0	thrift; economy; frugality
+倹約家	けんやくか		0	0	thrifty person; economist
+効	こう		1	0	efficacy; benefit; efficiency; effect
+効果	こうか		7	0	effect; effectiveness; efficacy; result|effects (e.g. sound effects, visual effects, special effects)
+効果音	こうかおん		0	0	sound effect
+効果的	こうかてき		5	0	effective; successful
+効果覿面;効果てきめん;効果てき面	こうかてきめん		0	0	having an immediate effect; taking immediate effect
+効験	こうけん		0	0	efficacy; effect
+効能;功能	こうのう;くのう=功能		4	0	effect; efficacy; virtue; benefit
+効能書き	こうのうがき		0	0	statement of the efficacy of a medicine
+効用	こうよう		4	0	use; utility; effect; benefit
+効率	こうりつ		7	0	efficiency
+効率化	こうりつか		0	0	making efficient; optimization
+効率向上	こうりつこうじょう		0	0	improvement in efficiency
+効率的	こうりつてき		5	0	efficient
+効力	こうりょく		6	0	effect; efficacy; validity; potency
+甲斐;詮;効	かい		3	0	effect; result; worth; use|Kai (former province located in present-day Yamanashi Prefecture)
+膏薬;脂薬;油薬	こうやく=膏薬;あぶらぐすり		0	0	plaster; patch|ointment; liniment
+麹;糀	こうじ;かむだち=麹		4	0	kōji; malted rice; malt; malt-like material from growing mold on rice, barley, beans, etc. (used as a starter to make sake, miso, soy sauce, etc.)
+麹菌	こうじきん;きくきん		0	0	koji mold (Aspergillus oryzae)
+麹黴	こうじかび		0	0	koji mold (Aspergillus oryzae)
+根	ね		7	0	root (of a plant)|root (of a tooth, hair, etc.); center (of a pimple, etc.)|root (of all evil, etc.); source; origin; cause|one's true nature|(fishing) reef
+根ざす;根差す	ねざす	5	4	0	to come from; to have roots in
+根っから	ねっから		1	0	by nature; from the very beginning; through and through; at heart|absolutely (not); (not) at all
+根に持つ	ねにもつ	5	0	0	to hold a grudge; to hold something against somebody
+根掘り葉掘り;根ほり葉ほり;根堀り葉堀り	ねほりはほり		5	0	inquisitively; pryingly; nosily; thoroughly
+根も葉もない;根も葉も無い	ねもはもない		0	0	unfounded (e.g. rumour); groundless; baseless; completely untrue
+根暗	ねくら;ネクラ		0	0	dark-natured; gloomy; dour; moody
+根回し	ねまわし		7	0	laying the groundwork; behind-the-scenes maneuvering; consensus-building process|digging around the roots of a tree (before transplanting)
+根幹	こんかん		5	0	foundation; root; basis; core|root and trunk
+根気	こんき		6	0	patience; perseverance; persistence; tenacity
+根拠	こんきょ		7	0	basis; foundation; grounds; authority
+根拠のない	こんきょのない	i	0	0	baseless; groundless
+根拠地	こんきょち		1	0	base (of operations)
+根強い	ねづよい	i	1	0	firmly rooted; deep-seated
+根源;根原;根元	こんげん		5	0	root; source; origin; cause
+根号	こんごう		0	0	radical sign; root sign
+根治	こんじ;こんち		1	0	complete cure; radical cure; complete recovery
+根城	ねじろ		1	0	stronghold; citadel; headquarters
+根深い	ねぶかい	i	1	0	deep-rooted; ingrained
+根性	こんじょう		6	0	willpower; guts; determination; grit|character; nature; disposition; personality
+根性のすわった	こんじょうのすわった		0	0	fearless
+根性焼き	こんじょうやき		0	0	cigarette burn
+根絶	こんぜつ		4	0	eradication; extermination; rooting out; stamping out
+根太	ねぶと		0	0	(skin) boil
+根底;根柢	こんてい		5	0	root; basis; foundation
+根負け	こんまけ		1	0	being beaten by one's opponent's persistence; being outlasted; running out of patience; giving in
+根本的	こんぽんてき		5	0	fundamental; basic
+笹舟	ささぶね		0	0	toy bamboo-leaf boat
+脂っこい;油っこい;油っ濃い;脂っ濃い	あぶらっこい	i	1	1	greasy; fatty; oily
+腫れる;脹れる	はれる	1	5	0	to swell (from inflammation); to become swollen
+樹脂	じゅし		5	0	resin; rosin
+樹皮	じゅひ		1	0	bark (of a tree, etc.)
+樹氷	じゅひょう		1	0	frost covered trees
+樹木	じゅもく		7	0	tree; trees and shrubs
+樹立	じゅりつ		5	0	establishment; founding; setting (a record)
+樹齢	じゅれい		4	0	age of a tree
+舟歌;船歌;舟唄	ふなうた		0	0	sailor's song; boat song; sea shanty|barcarolle
+承継;紹継	しょうけい		1	0	succession; accession; inheritance
+紹介	しょうかい		7	0	introduction; presentation; referral; listing
+紹介者	しょうかいしゃ		3	0	person who introduces someone; introducer
+慎み;謹み;慎しみ;虔み;虔しみ	つつしみ		1	0	modesty; self-control; discretion
+吹きかける;吹き掛ける;吹掛ける	ふきかける	1	0	0	to blow upon; to breathe on; to spray|to pick (a fight); to force (unreasonable terms)|to exaggerate; to overcharge
+吹きまくる;吹き捲る;吹き捲くる	ふきまくる	5	0	0	to blow strongly and continuously|to brag endlessly; to boast ceaselessly
+吹き荒れる;吹荒れる	ふきあれる	1	1	0	to blow violently; to sweep over; to devastate
+吹き込む;吹きこむ;吹込む	ふきこむ	5	6	0	to blow into; to breathe into|to inspire; to indoctrinate|to record (music, video, etc.)
+吹き散らす;吹散らす;吹き散す	ふきちらす	5	0	0	to scatter; to blow about
+吹き始める	ふきはじめる	1	0	0	to begin to blow
+吹き消す	ふきけす	5	0	0	to blow out (a flame)
+吹き上げる;噴き上げる	ふきあげる	1	0	0	to blow up (i.e. wind); to blow upwards; to spout into the air
+吹き送る	ふきおくる	5	0	0	to waft; to blow over
+吹き通す	ふきとおす	5	0	0	to blow through; to blow ceaselessly
+吹き倒す	ふきたおす	5	0	0	to blow over
+吹き抜き;吹き抜;吹抜き;吹き貫き;吹き貫;吹貫き	ふきぬき		0	0	stairwell; atrium|streamer; pennant
+吹き抜く	ふきぬく	5	0	0	to blow through; to blow over; to blow itself out
+吹き飛ばす;吹飛ばす	ふきとばす	5	1	0	to blow away; to blow off; to blow up|to dispel; to drive away|to talk big
+吹き飛ぶ;吹飛ぶ	ふきとぶ	5	1	0	to be blown off; to blow off; to blow away|to vanish; to disappear
+吹き頻る;吹きしきる	ふきしきる	5	0	0	to blow violently; to blow incessantly; to blow hard (e.g. the wind)
+吹き払う	ふきはらう	5	0	0	to blow off
+吹き返す	ふきかえす	5	1	0	to blow in the opposite direction; to revive
+吹き募る	ふきつのる	5	0	0	to blow harder and harder
+吹き落とす	ふきおとす	5	0	0	to blow down (fruit)
+吹く	ふく	5	5	0	to blow (of the wind)|to blow (one's breath); to breathe out; to blow on (hot tea, candles, etc.); to puff|to play (a wind instrument); to blow (a whistle, trumpet, etc.); to whistle (a tune)|to emit (smoke, fire, etc.); to spout; to spew; to puff out|to sprout; to put forth (buds)
+吹っ飛ぶ	ふっとぶ	5	1	0	to blow off; to be blown off
+吹雪;乱吹	ふぶき		6	0	snow storm; blizzard
+吹奏	すいそう		0	0	playing (a wind instrument); blowing
+吹奏楽	すいそうがく		1	0	wind music; wind instrument music
+吹奏楽団	すいそうがくだん		0	0	wind instrument orchestra; wind band; brass band
+吹き替え版;吹替版;吹替え版	ふきかえばん		0	0	dubbed version (of a movie)
+推挙;吹挙	すいきょ		1	0	recommendation (of a person for a position); nomination
+赤い;紅い;朱い;緋い;赭い;丹い	あかい	i	6	0	red; crimson; scarlet; vermilion|Red; communist
+船員	せんいん		4	0	sailor
+船室	せんしつ		1	0	stateroom; cabin
+船主	せんしゅ;ふなぬし		4	0	shipowner
+船首	せんしゅ		1	0	bow (of boat); prow; stem
+船酔い	ふなよい		1	0	seasickness
+船隊	せんたい		0	0	fleet
+船団	せんだん		1	0	fleet (fishing, naval, etc.); convoy; group of ships
+船長	せんちょう;ふなおさ		7	0	ship's captain; skipper|length of a ship|boatman
+船灯	せんとう		0	0	ship's lamp
+船舶	せんぱく		7	0	vessel; ship; shipping; seacraft
+船尾	せんび		1	0	stern of a ship
+船便	ふなびん;せんびん		6	0	surface mail (ship); sea mail|ferry service; steamer service
+船旅	ふなたび		1	0	trip by boat; sea trip; voyage; cruise
+丹	に		4	0	red earth (i.e. containing cinnabar or minium); vermilion
+丹砂	たんしゃ		0	0	cinnabar
+丹朱	たんしゅ		0	0	cinnabar; vermilion
+丹色	にいろ		0	0	red
+丹心	たんしん		0	0	sincerity; faithfulness
+丹精;丹誠	たんせい		6	0	working earnestly; sincerity; diligence; effort
+丹青	たんせい;たんぜい		0	0	red and blue|paints; colors|painting; picture
+丹前	たんぜん		0	0	large padded kimono
+丹田	たんでん		0	0	point below the navel (a focus point for internal meditative techniques)
+丹塗り;丹塗	にぬり		0	0	painting red; vermillion lacquering
+丹毒	たんどく		0	0	erysipelas
+丹念	たんねん		4	0	painstaking; careful; meticulous; scrupulous
+丹碧	たんぺき		0	0	red and green
+通す;徹す;透す	とおす	5	6	0	to stick through; to force through|to spread throughout; to thoroughly diffuse|to make a path between two points|to proceed in a logical manner|to let pass; to allow through
+通る;徹る;透る	とおる	5	6	0	to go by; to go past; to go along; to travel along|to run (between; of a rail service, bus route, etc.); to operate (between); to connect|to go indoors; to go into a room; to be admitted; to be shown in|to penetrate; to pierce; to skewer; to go through|to permeate; to soak into; to spread throughout
+徹甲弾	てっこうだん		0	0	armor piercing ammunition; armour piercing ammunition
+徹宵	てっしょう		0	0	all night; without sleep
+徹底	てってい		7	0	thoroughness; completeness; consistency|thorough enforcement; seeing to it that a policy, etc. is carried out without exception
+徹底的	てっていてき		5	0	thorough; exhaustive; complete
+徹頭徹尾;撤頭徹尾	てっとうてつび		0	0	thoroughly; through and through
+徹夜	てつや		7	0	staying up all night
+点	てん		7	0	dot; spot; point; speck|mark (in an exam, etc.); grade; score; points|point (in a game); score; goal; run|point (in geometry)|point; aspect; matter; detail
+点く	つく	5	5	1	to be lit (e.g. electricity comes on); to be lighted|to catch fire
+点じる	てんじる	1	0	0	to drop; to light; to kindle; to make tea
+点ずる	てんずる	1	0	0	to drop; to light; to kindle; to make tea
+点火	てんか		6	0	ignition; lighting; firing; setting off
+点火系	てんかけい		0	0	ignition system
+点火栓	てんかせん		0	0	spark plug
+点火薬	てんかやく		0	0	priming powders
+点画	てんかく		0	0	dots and strokes of a kanji character
+点画	てんが		0	0	stippling
+点眼	てんがん		0	0	dropping medicine in the eyes
+点眼器	てんがんき		0	0	eye dropper
+点眼水	てんがんすい		0	0	eye lotion
+点景;添景	てんけい		1	0	persons or animals added to a picture; incidental details of a picture
+点検	てんけん		7	0	inspection; examination; checking
+点呼	てんこ		1	0	roll-call; muster
+点光	てんこう		0	0	spotlight
+点光源	てんこうげん		0	0	positional light source
+点在	てんざい		4	0	being dotted with; being scattered
+点字	てんじ		5	0	Braille
+点字ブロック	てんじブロック		0	0	tactile paving (for the blind); bumpy tiling; Braille block
+点示	てんじ		0	0	pointing out
+点者	てんじゃ		0	0	critic of haiku poetry
+点取り	てんとり		1	0	competition for school marks; keeping score; score
+点取り虫	てんとりむし		0	0	diligent student; drudge; swot
+点水	てんすい		0	0	water jug; pitcher
+点数	てんすう		7	0	marks; points; score; grade|number of items; number of articles
+点数制	てんすうせい		0	0	points system
+点数切符	てんすうきっぷ		0	0	ration-point coupon; traffic violation ticket (for which penalty points are applied to one's licence)
+点線	てんせん		0	0	dotted line; perforated line
+点茶	てんちゃ;てんさ		0	0	preparing powdered tea (at a tea ceremony)
+点滴	てんてき		4	0	raindrops; falling drop of water|intravenous drip; IV; drip-feed
+点滴器	てんてきき		0	0	dropper
+点灯	てんとう		1	0	lighting (a lamp); turning on a light
+点頭	てんとう		0	0	nodding
+点播	てんぱ		0	0	sowing spaced seeds
+点鼻薬	てんびやく		0	0	nose drops
+点描	てんびょう		0	0	sketching|pointillism; stippling
+点滅	てんめつ		6	0	switching on and off (of a light); flashing; blinking; flickering
+点滅器	てんめつき		0	0	switch (for a light); flasher unit
+点睛	てんせい		0	0	adding eyes and other finishing touches to an animal painting
+入れる;容れる;函れる	いれる	1	5	0	to put in; to let in; to take in; to bring in|to admit; to accept; to employ; to hire|to accept; to comply; to grant; to adopt (a policy, etc.)|to include|to pay (one's rent, etc.)
+俳諧;誹諧	はいかい		1	0	haikai; collective name for haiku, haibun, haiga, senryū, etc.|humorous or vulgar renga poetry
+誹謗	ひぼう		4	0	slander; abuse
+匹敵	ひってき		7	0	to be a match for; to rival; to equal; to compare with
+匹夫	ひっぷ		0	0	(humble) man; coarse man; rustic
+匹夫の勇	ひっぷのゆう		0	0	rash courage
+匹夫匹婦	ひっぷひっぷ		0	0	coarse men and women
+匹婦	ひっぷ		0	0	coarse woman; country woman
+匹儔	ひっちゅう		0	0	equal; match
+方	かた		5	0	direction; way|person; lady; gentleman|method of; manner of; way of|care of ...|person in charge of ...
+方	ほう		7	0	direction; way; side; area (in a particular direction)|side (of an argument, etc.); one's part|type; category|field (of study, etc.)|indicates one side of a comparison
+方位	ほうい		6	0	bearing; heading; point of the compass
+方角	ほうがく		6	0	direction; way|point of the compass; cardinal direction; bearing|method; means; approach
+方形	ほうけい		1	0	square
+方形波	ほうけいは		0	0	square wave
+方言	ほうげん		6	0	dialect; provincialism
+方向	ほうこう		7	0	direction; orientation; bearing; way|course (e.g. of action)
+方向音痴	ほうこうおんち		3	0	(person with) no sense of direction; poor sense of locality
+方向観念	ほうこうかんねん		0	0	sense of direction
+方策	ほうさく		5	0	plan; policy
+方式	ほうしき		5	0	form; method; system; formula
+方針	ほうしん		7	0	policy; course; plan (of action); principle|magnetic needle
+方針決定	ほうしんけってい		0	0	policy decision
+方程式	ほうていしき		6	0	equation; formula|method for solving a problem; set way of achieving a particular result
+方途	ほうと		0	0	way; means
+方便	ほうべん		1	0	expedient; means; instrument|upaya (skillful means, methods of teaching)
+方法	ほうほう		7	0	method; process; manner; way
+方面	ほうめん		7	0	direction; district; area|field (e.g. of study); sphere; quarter; aspect
+方面隊	ほうめんたい		0	0	army
+法則;方則	ほうそく		6	0	law; rule
+ふくらし粉;膨らし粉;脹らし粉	ふくらしこ		0	0	baking powder
+膨らみ;脹らみ	ふくらみ		1	0	swelling; bulge; puff
+膨らむ;脹らむ	ふくらむ	5	6	0	to expand; to swell (out); to get big; to become inflated
+膨れっ面;脹れっ面;ふくれっ面	ふくれっつら		0	0	sulky look; sullen look
+妹	いもうと		7	0	younger sister
+妹さん	いもうとさん		0	0	younger sister
+抹殺	まっさつ		1	0	erasure; denial; obliteration; ignoring (an opinion)
+抹消	まっしょう		6	0	erasure; striking off; crossing out; cancellation
+抹消登録証明書	まっしょうとうろくしょうめいしょ		0	0	proof of vehicle having been registered as disposed of
+抹茶;まっ茶;末茶	まっちゃ		1	0	matcha; powdered green tea
+木;樹	き		7	0	tree; shrub; bush|wood; timber
+木陰;木かげ;木蔭;樹陰;樹蔭	こかげ;じゅいん=樹陰,樹蔭		1	0	shade of tree; bower
+油	あぶら		7	0	oil
+油を絞る;油を搾る;油をしぼる	あぶらをしぼる	5	0	0	to chew out; to reprimand severely; to rake over the coals; to give a sound scolding|to press oil
+油を売る	あぶらをうる	5	0	0	to loaf (particularly on the job); to idle one's time away; to dawdle
+油井	ゆせい		4	0	oil well
+油絵	あぶらえ		6	0	oil painting
+脂汗;膏汗;油汗	あぶらあせ		0	0	cold sweat; greasy sweat
+油気;脂気	あぶらけ		0	0	oiliness; greasiness
+油菜	あぶらな;アブラナ		0	1	rape (seed oil plant, Brassica campestris)
+油脂	ゆし		1	0	fat; fats and oils
+油蝉;鳴蜩	あぶらぜみ;アブラゼミ		0	1	large brown cicada (Graptopsaltria nigrofuscata); aburazemi
+油断	ゆだん		6	0	negligence; carelessness; inattention; unpreparedness
+油断大敵	ゆだんたいてき		0	0	don't let your guard down; carelessness is the great enemy; danger comes soonest when it is despised
+油虫;あぶら虫;蚜虫	あぶらむし;アブラムシ		0	1	aphid; plant louse|cockroach|hanger-on; parasite
+油田	ゆでん		7	0	oil field
+油揚げ;油揚	あぶらあげ;あぶらげ		1	0	aburaage; thin deep-fried slices of tofu|frying in oil; deep-fried food
+容易	ようい		7	0	easy; simple; plain
+容易い;た易い	たやすい	i	5	1	easy; simple; light
+容器	ようき		7	0	container; receptacle; vessel; packaging
+容疑	ようぎ		5	0	suspicion; charge
+容疑者	ようぎしゃ		7	0	suspect (person)
+容姿	ようし		4	0	(physical) appearance (of a person); one's face and figure
+容赦	ようしゃ		6	0	pardon; forgiveness; tolerance; overlooking|leniency; mercy; going easy (on someone)
+容積	ようせき		6	0	capacity; volume
+容態;容体;様体;容體;容躰	ようだい;ようたい		1	0	condition; state (of health); appearance
+容認	ようにん		5	0	approval
+容量	ようりょう		5	0	capacity; volume|capacitance
+様;方;状	さま		4	0	Mr.; Mrs.; Miss; Ms.|makes a word more polite (usu. in fixed expressions)|state; situation; appearance; manner
+様子;容子	ようす		7	0	state; state of affairs; situation; circumstances|appearance; look; aspect|sign; indication
+刹那;殺那	せつな		3	0	moment; instant|kshana; duration of a single mental event (about 1/75 second); shortest possible interval of time
+刹那的	せつなてき		0	0	ephemeral; transitory
+尹	いん		0	0	director (of the ritsuryo-period Imperial Prosecuting and Investigating Office)
+撥;枹;桴	ばち		0	0	plectrum; pick|drumstick for Japanese drums (e.g. taiko)
+椹	さわら;サワラ		0	1	sawara cypress (Chamaecyparis pisifera)
+茹でる;湯でる	ゆでる;うでる	1	5	0	to boil (something in hot water)|to treat with medicinal steam (a swelling, etc.)
+茹蛸;茹でタコ;茹でダコ;茹で蛸;茹だこ;茹ダコ	ゆでだこ=茹蛸,茹で蛸,茹だこ;ゆでタコ=茹でタコ;ゆでダコ=茹でダコ,茹ダコ;ゆでたこ=茹蛸,茹で蛸		0	0	boiled octopus|person as red as a lobster
+鎹	かすがい		0	1	large staple driven into two pieces of wood to hold them together; clamp; cramp (metal)|tie (metaphorical, e.g. something that binds two people together)
+閹人	えんじん		0	0	eunuch
+霹靂	へきれき		0	0	thunder; thunderclap
+頷く;肯く;首肯く;点頭く	うなずく;うなづく	5	5	0	to nod; to bow one's head in assent; to agree
+点穴;點穴	てんけつ		0	0	pressure points (e.g. for application of moxa)|vulnerable body cavities
+船底;舟底	せんてい=船底;ふなぞこ;ふなそこ		1	0	ship's bottom; bilge
+灯す;点す;燈す	ともす;とぼす	5	5	0	to light (a candle, lamp, etc.); to turn on (a light)
+灯る;点る;燈る	ともる;とぼる	5	0	0	to be lit (e.g. candle, lamp, light bulb); to be lighted; to be burning
+点心	てんしん;てんじん		0	0	Zen monk's early morning meal; refreshment; cakes|simple Chinese food; dim sum
+点綴	てんてい;てんてつ		0	0	a line (of mountains, islands, houses, etc.); bound together
+匹;疋	ひき;き		6	0	counter for small animals|counter for rolls of cloth (two han in size)|roll of cloth
+方々;方方;方がた	かたがた		7	0	people; (all) persons; everyone; ladies and gentlemen|you (usu. plural)|various
+方々;方方	ほうぼう		5	0	here and there; this way and that way; everywhere; all over
+刹;檫	さつ;せつ		0	0	temple (Buddhist)|central pillar of a pagoda|kshetra (realm, country); ksetra
+茹だる;茹る	ゆだる;うだる	5	0	1	to boil; to seethe|to be oppressed by heat
+油染みる;脂染みる;油じみる;脂じみる	あぶらじみる	1	0	0	to become greasy; to be oil-stained
+入れ物;容れ物;入物;容物	いれもの		6	0	container; case; receptacle|coffin; casket
+効き目;利き目;きき眼;効目;利目	ききめ		6	0	effect; virtue; efficacy; impression|one's dominant eye
+木々;木木;樹々;樹樹	きぎ		4	0	(many) trees; every tree; all kinds of trees
+効く;利く	きく	5	5	0	to be effective; to take effect; to be good (for)|to work; to function well|to be possible (to do, use, etc.); to be able to|to taste (alcohol); to try
+蛸;章魚;鮹	たこ;タコ		5	1	octopus
+淡々;淡淡;澹々;澹澹	たんたん		4	0	uninterested; unconcerned; indifferent; dispassionate|plain; light; simple; bland|flowing gently
+淡泊;淡白;澹泊	たんぱく		4	0	light (color, colour, taste); simple; plain|frank; candid; ingenuous; indifferent
+慎む;謹む;虔む	つつしむ	5	6	0	to be careful; to be discreet|to do in moderation; to refrain (from overdoing); to abstain|to be reverent|to be purified; to be chaste
+徹する	てっする	s	6	0	to penetrate; to sink in|to devote oneself (to); to do intently and exclusively|to do throughout (e.g. the night)
+点々;点点	てんてん		0	0	here and there; little by little; sporadically; scattered in drops|dots; spots
+箱舟;箱船;方舟	はこぶね		1	0	ark (i.e. Noah's)
+吹き替え;吹替え;吹替	ふきかえ		1	0	dubbing; stand-in; dummy
+吹き出す;噴き出す;吹きだす;吹出す;噴出す;噴きだす	ふきだす	5	6	0	to spout out; to spurt out; to gush out; to jet out|to sprout; to bud|to burst into laughter|to blow (smoke, etc.)|to send out shoots (of a tree)
+吹き付ける;吹きつける;吹付ける;吹き着ける	ふきつける	1	1	0	to blow against; to spray (paint, etc.) (onto a surface)
+吹き出物;吹出物	ふきでもの		5	0	(skin) eruption; rash; pimple; spot
+吹き出る;噴き出る;吹出る;噴出る	ふきでる	1	0	0	to blow out; to spout out
+膨れる;脹れる	ふくれる	1	7	0	to swell (out); to expand; to be inflated; to distend|to get cross; to get sulky; to pout
+船;舟;槽	ふね		7	0	ship; boat; watercraft; vessel|tank; tub; vat; trough|counter for boat-shaped containers (e.g. of sashimi)
+ほら貝;法螺貝;ホラ貝;吹螺;梭尾螺	ほらがい=ほら貝,法螺貝,吹螺,梭尾螺;ホラがい=ホラ貝;ホラガイ		0	0	conch (esp. Charonia tritonis); trumpet shell
+抹香;末香	まっこう		0	0	incense; incense powder
+誹議;非議	ひぎ		0	0	criticism; censure
+注す;点す	さす	5	5	0	to pour; to add (liquid); to serve (drinks)|to put on (lipstick, etc.); to apply; to colour; to dye|to light (a fire); to burn
+点ける	つける	1	5	1	to turn on; to switch on; to light up
+吹き溜まり;吹きだまり;吹き溜り	ふきだまり		5	0	drift (of snow, leaves, etc.)|hangout for social dropouts
+根っこ;根っ子	ねっこ		6	0	root (of a plant)|stump (of a tree)|root (of a problem, etc.); base; foundation; origin
+改良種	かいりょうしゅ		0	0	improved strain; improved breed
+謹厳	きんげん		1	0	stern; grave; solemn; sobersided
+吹聴	ふいちょう		0	0	spreading around (news, rumor, etc.); making widely known; making public; publicizing
+謹告	きんこく		0	0	informing with respect; announcing respectfully
+吹鳴	すいめい		0	0	blowing (a whistle)
+樹枝状	じゅしじょう		0	0	arborescent
+船賃	ふなちん		0	0	passage; fare; shipping charges
+船乗り	ふなのり		1	0	getting on board|sailor; seaman
+船宿;舟宿	ふなやど		0	0	shipping agent; boathouse; inn for sailors
+方眼紙	ほうがんし		0	0	graph paper; section paper
+方術	ほうじゅつ		0	0	means; method; art; magic
+樹海	じゅかい		1	0	sea of trees; broad expanse of dense woodland; abundant leafage
+脹脛;脹ら脛;ふくら脛;膨ら脛	ふくらはぎ		0	1	calf (of leg)
+ひびの切れた;皹の切れた	ひびのきれた		0	0	chapped (hands)
+皸が切れる;皹が切れる;ひびが切れる	ひびがきれる	1	0	0	to be chapped (e.g. skin)
+謗る;誹る;譏る	そしる	5	0	1	to slander; to libel; to criticize; to criticise
+樹幹	じゅかん		0	0	trunk; shaft
+改易	かいえき		0	0	change of rank
+芹;芹子;水芹	せり;セリ		0	1	Java water dropwort (Oenanthe javanica); Japanese parsley
+謗り;誹り;譏り	そしり		0	1	censure; criticism; blame; disparagement
+根切虫;根切り虫	ねきりむし		0	0	cutworm
+利き;効き	きき		1	0	effectiveness; efficacy; efficaciousness|dominance (e.g. of left or right hand)|tasting (alcohol, tea, etc.)
+謹書	きんしょ		0	0	respectfully written
+抹香鯨	まっこうくじら;マッコウクジラ		0	1	sperm whale
+抹香臭い	まっこうくさい	i	0	0	smelling of incense; overly pious
+船腹;舟腹	せんぷく=船腹;ふなばら		1	0	side or bottom of a ship; ship's hold; bottoms; shipping
+船倉;船艙	せんそう		1	0	ship's hold; hatch
+船側	せんそく		0	0	side of a ship
+吹き流し;吹流し	ふきながし		0	0	streamer; pennant; windsock
+油紙	あぶらがみ;ゆし		0	0	oil paper; oiled paper
+船具	せんぐ;ふなぐ		0	0	ship's fittings or rigging
+船橋	ふなばし;せんきょう		5	0	pontoon bridge; temporary bridge made using ships|bridge (of a ship)
+容色	ようしょく		0	0	looks; features; beauty
+容共	ようきょう		0	0	pro-communist
+容貌;容ぼう	ようぼう		0	0	looks; personal appearance; features
+油煙;油烟	ゆえん		0	0	lamp soot (smoke)
+油槽	ゆそう		0	0	oil tank
+船人;舟人	ふなびと		0	0	sailor; boatman; passenger
+方丈	ほうじょう		1	0	square jō (approx. 10 sq feet)|abbot's chamber|chief priest
+方今	ほうこん		0	0	present time; now; nowadays
+方円	ほうえん		0	0	squares and circles; square and round shapes
+船火事	ふなかじ		0	0	fire aboard ship
+船着き場;船着場;舟着場;船つき場;舟着き場;舟つき場	ふなつきば		1	0	harbour; harbor; landing place; wharf
+紹介状	しょうかいじょう		1	0	letter of introduction
+改悛;悔悛	かいしゅん		0	0	repentance; contrition
+容体振る	ようだいぶる	5	0	0	to put on airs
+容姿端麗	ようしたんれい		0	0	attractive face and figure
+容儀	ようぎ		0	0	behavior; behaviour; deportment
+容積率	ようせきりつ		0	0	floor space index; FSI; floor area ratio; FAR
+容顔	ようがん		0	0	features; looks
+樹上	じゅじょう		1	0	up in a tree; in the trees
+樹林	じゅりん		1	0	forest
+樹脂加工	じゅしかこう		1	0	resin treatment
+樹液	じゅえき		1	0	sap
+油圧	ゆあつ		1	0	oil pressure; hydraulics
+油圧器	ゆあつき		0	0	hydraulic equipment
+油状	ゆじょう		0	0	oily
+油性	ゆせい		1	0	oil-based
+油性塗料	ゆせいとりょう		0	0	oil-based paint
+油単	ゆたん		0	0	oilcloth
+油送船;油槽船	ゆそうせん		0	0	an oil tanker
+油送管	ゆそうかん		0	0	oil pipeline
+油剤	ゆざい		0	0	oil-based (or greasy) medicine
+油差し;油注し;油さし	あぶらさし		0	0	oilcan
+油脂工業	ゆしこうぎょう		0	0	the oil and fat industry
+油砥石	あぶらといし		0	0	oilstone
+油彩	ゆさい		4	0	oil painting
+油かす;油粕;油糟;油滓	あぶらかす		0	0	oil cake (fertilizer made of oily vegetable dregs)|deep-fried meat (esp. beef offal) resembling a pork rind
+油壷	あぶらつぼ		0	0	oilcan; oil container
+油然	ゆうぜん		0	0	welling or bubbling up
+油照り;油照	あぶらでり		0	0	sultry weather; slightly overcast, windless, hot and muggy weather
+油層	ゆそう		0	0	an oil stratum
+方寸	ほうすん		0	0	a square sun (i.e. approx 9sq. cm.)|one's mind; space occupied by one's heart
+方正	ほうせい		0	0	rectitude
+方向舵	ほうこうだ		0	0	rudder
+方向探知器;方向探知機	ほうこうたんちき		0	0	direction finder
+方向転換	ほうこうてんかん		0	0	change of course
+方里	ほうり		0	0	a square ri
+方位角	ほういかく		0	0	azimuth
+方図	ほうず		0	0	end; limit; limits
+方法論	ほうほうろん		4	0	methodology
+方陣	ほうじん		0	0	square formation (of troops)|magic square
+方略	ほうりゃく		0	0	plan
+方解石	ほうかいせき		0	0	calcite
+方錐形	ほうすいけい		0	0	regular pyramid
+吹き上げ;噴き上げ;吹上げ;噴上げ	ふきあげ		0	0	place exposed to winds which blow up from below (usu. a beach); beach exposed to sea winds|fountain
+吹き矢;吹矢	ふきや		0	0	blowgun; blowpipe; dart
+吹き回し	ふきまわし		0	0	the direction of the wind; circumstances
+吹き抜け;吹抜け	ふきぬけ		0	0	atrium; well (in building); vault|blow-by; blow-bye; blowout|drafty; draughty
+吹奏者	すいそうしゃ		0	0	player of a wind instrument
+吹奏楽器	すいそうがっき		0	0	wind instrument
+吹き降り;吹降;吹降り	ふきぶり		0	0	driving rain; rainstorm; wind and rain
+吹き寄せ;ふき寄せ;吹寄せ;吹きよせ	ふきよせ		0	0	medley (of food, songs, etc.)|(snow or sand) drift
+吹管	すいかん		0	0	blowpipe
+吹きさらし;吹き曝し;吹き晒し	ふきさらし		0	0	wind-swept; exposed to the wind
+妹婿	いもうとむこ		0	0	the husband of one's younger sister
+鰹木;堅魚木	かつおぎ		0	0	log on the roof of a shrine set perpendicular to the ridgepole
+船大工;舟大工	ふなだいく		0	0	shipwright; boatbuilder
+船小屋	ふなごや		0	0	boathouse
+船中	せんちゅう		0	0	on board a ship
+船方	ふなかた		0	0	boatman
+船出	ふなで		4	0	setting sail; putting out to sea|starting anew; embarking on something new
+船外機	せんがいき		0	0	outboard motor
+船台	せんだい		0	0	(shipbuilding) berth
+船守り	ふなもり		0	0	boat watchman; watching over a boat
+船虫	ふなむし;フナムシ		0	0	wharf roach (species of isopod closely related to the sea slater; Ligia exotica)
+船体	せんたい		4	0	hull
+船医	せんい		0	0	ship's doctor
+船床	ふなどこ		0	0	a boat's floorboards; ship's hold
+船足;船脚;舟足;舟脚	ふなあし;せんきゃく=船脚		0	0	speed of a boat|draft; draught
+船板	ふないた		0	0	(ship or shipbuilding) timber or plank
+船板塀	ふないたべい		0	0	fence made from disused ship planks
+船型	せんけい		0	0	type of vessel; design of a ship
+船待ち	ふなまち		0	0	waiting for a ship to depart
+船客	せんきゃく		0	0	passenger
+船幽霊	ふなゆうれい		0	0	marine spirits
+船級	せんきゅう		0	0	ship's classification
+船荷	ふなに		0	0	cargo; freight
+船荷証券	ふなにしょうけん		0	0	bill of lading; BL
+船留め	ふなどめ		0	0	preventing a ship from passing or from leaving port
+船側渡し	せんそくわたし		0	0	free alongside ship; FAS
+船掛かり	ふながかり		0	0	anchorage; a moorage
+船窓	せんそう		0	0	porthole
+船舶業	せんぱくぎょう		0	0	shipping industry
+船遊び;舟遊び	ふなあそび		0	0	boating; sailing
+船渡し	ふなわたし		0	0	ferry|free on board; FOB
+船幅	せんぷく		0	0	ship's beam
+船渠	せんきょ		0	0	dock
+船路	ふなじ		0	0	sea route; voyage
+船端;舷	ふなばた		0	0	side of a boat; gunwale
+船影	せんえい;ふなかげ		0	0	sign of a ship (e.g. through fog, silhouette, etc.); outline of a ship
+船縁;船べり;舷	ふなべり		0	0	side of a boat; gunwale
+船霊;船玉;船魂	ふなだま		0	0	guardian deity of a ship
+船積み	ふなづみ		1	0	lading; shipment
+船頭	せんどう		1	0	boatman; ferryman
+船齢	せんれい		0	0	age of a vessel
+船籍	せんせき		4	0	ship's nationality; ship's country of registration
+船籍港	せんせきこう		0	0	port of registry
+刹那主義	せつなしゅぎ		0	0	principle of living only for the moment
+ゆで卵;ゆで玉子;茹で卵;茹で玉子	ゆでたまご		0	0	boiled egg
+海気;改機;海黄;甲斐絹	かいき		0	0	sea air; sea breeze|ocean and atmosphere|type of yarn-dyed silk goods
+湯葉;湯波;油皮;豆腐皮	ゆば		0	0	tofu skin; dried beancurd; delicacy made from the skin of gently boiled soybean milk
+謹直	きんちょく		0	0	conscientious; scrupulous
+謹話	きんわ		0	0	respectful comments
+謹選	きんせん		0	0	carefully selected
+謹厳実直	きんげんじっちょく		0	0	sober and honest
+改元	かいげん		0	0	change of era
+改号	かいごう		0	0	change of name or title; change of era
+改良主義	かいりょうしゅぎ		0	0	reformism
+改革者	かいかくしゃ		0	0	reformer
+改訂増補	かいていぞうほ		0	0	revised and enlarged (edition)
+改悟	かいご		0	0	reform; reformation
+改進	かいしん		0	0	bringing up to date; progress
+改進党	かいしんとう		0	0	Constitutional Reform Party (1882-1896)|Reform Party (1952-1954)
+根太	ねだ		0	0	joist
+根毛	こんもう		0	0	root hair
+根切り	ねぎり		0	0	excavation (as preparation for construction)
+根分け	ねわけ		0	0	dividing a plant's roots for transplanting
+根引き	ねびき		0	0	uproot; redeem
+根方	ねかた		0	0	root; lower part
+根本主義	こんぽんしゅぎ		0	0	fundamentalism
+根付;根付け	ねつけ		0	0	netsuke; carved toggle used to tether a small container to the sash of a robe
+根比べ;根競べ;根くらべ	こんくらべ		0	0	endurance contest; test of endurance
+根気仕事	こんきしごと		0	0	laborious task
+根気負け	こんきまけ		0	0	being outpersevered
+根扱ぎ	ねこぎ		0	0	uprooting
+根回り	ねまわり		0	0	root circumference
+根茎	こんけい		0	0	rhizome; rootstalk; rootstock
+根冠	こんかん		0	0	root cap
+根限り	こんかぎり		0	0	with all one's might
+根接ぎ	ねつぎ		0	0	root grafting
+根菜類	こんさいるい		0	0	root crops; root vegetables
+根粒;根瘤	こんりゅう		0	0	root nodule
+根粒菌	こんりゅうきん		0	0	root nodule bacteria
+根雪	ねゆき		0	0	lingering snow
+根無し	ねなし		0	0	rootless; groundless
+根無し草	ねなしぐさ		0	0	duckweed|rootless person; wanderer
+根絶やし	ねだやし		0	0	rooting up (weeds, etc.)|eradication; rooting out; stamping out; getting rid of
+根締め	ねじめ		0	0	pounding down earth around the roots of a tree|adding short branches of flowers to the base of an arrangement in ikebana
+点火器	てんかき		0	0	igniter
+点差	てんさ		4	0	point spread; point difference
+点眼薬	てんがんやく		0	0	eye drops
+点訳	てんやく		4	0	translating into Braille
+点滴注射	てんてきちゅうしゃ		0	0	intravenous drip infusion
+点薬	てんやく		0	0	applying eye drops
+木肌;樹肌;木皮;樸;木膚	きはだ=木肌,樹肌,木膚;こはだ		0	0	bark (of a tree)
+倹吝	けんりん		0	0	miserly, stingy
+丹頂鶴	たんちょうづる;タンチョウヅル		0	1	red-crowned crane (Grus japonensis); Japanese crane
+吹き下ろす	ふきおろす	5	0	0	to blow down upon
+吹き分ける	ふきわける	1	0	0	to blow apart; to winnow; to smelt
+吹き抜ける;吹きぬける;吹抜ける	ふきぬける	1	0	0	to blow through; to blow across
+吹きすさぶ;吹き荒ぶ;吹き遊ぶ	ふきすさぶ	5	0	0	to blow fiercely; to rage
+吹っ掛ける;吹っかける	ふっかける	1	0	0	to blow upon; to breathe on; to spray|to pick (a fight); to force (unreasonable terms)|to exaggerate; to overcharge
+湯がく;湯掻く;茹がく;湯搔く	ゆがく	5	0	0	to parboil; to scald
+油を引く	あぶらをひく	5	0	0	to oil (e.g. a frying pan); to grease
+改まった	あらたまった		1	0	ceremonious; formal
+妹分	いもうとぶん		0	0	protegee; someone who one considers as a younger sister
+妹娘	いもうとむすめ		0	0	younger daughter
+改革を叫ぶ	かいかくをさけぶ	5	0	0	to cry loudly for a reform; to clamour for change
+片が付く;方が付く;片がつく;方がつく	かたがつく	5	0	0	to settle (a problem); to put an end to (a dispute); to be disposed of; to be settled
+効果が上がる	こうかがあがる	5	0	0	to bear fruit; to take effect
+効がある;効が有る	こうがある	5	0	0	to be beneficial to; to be efficacious
+根基	こんき		0	0	radical
+根菜	こんさい		0	0	root vegetable
+根の良い	こんのいい;こんのよい	i	0	0	enduring; persevering
+根を詰める;根をつめる	こんをつめる	1	0	0	to persevere; to keep at something (regardless of one's fatigue)
+笹原	ささはら;ささわら		1	0	field of bamboo grass
+丹花	たんか		0	0	red flower
+脹満;腸満	ちょうまん		0	0	tympanites; abdominal dropsy; bloating of the abdominal region
+点が辛い	てんがからい	i	0	0	severe in marking
+点がいい;点が良い;点がよい	てんがいい=点がいい,点が良い;てんがよい=点が良い,点がよい		0	0	having good marks|good on (a certain) point
+点検済み	てんけんずみ		0	0	checked up; inspection completed
+点数を稼ぐ;点数をかせぐ	てんすうをかせぐ	5	0	0	to score points with (a person)
+点と線	てんとせん		0	0	points and lines
+点を打つ	てんをうつ	5	0	0	to mark with a dot (point)
+根がつく;根が付く	ねがつく	5	0	0	to take root; to strike root
+根付く;根づく	ねづく	5	1	0	to take root; to strike
+根を下ろす	ねをおろす	5	0	0	to take root
+根を生じる	ねをしょうじる	1	0	0	to take root; to put forth roots
+腫れぼったい;脹れぼったい	はれぼったい	i	0	0	puffy; somewhat swollen
+吹き荒む	ふきすさむ	5	0	0	to blow violently
+膨れ上がる;脹れ上がる;膨れ上る;脹れ上る	ふくれあがる	5	0	0	to swell up
+船に乗る	ふねにのる	5	0	0	to board a ship
+船の腹	ふねのはら		0	0	belly of a boat
+方向を指す	ほうこうをさす	5	0	0	to point to a direction
+方程式の一項	ほうていしきのいっこう		0	0	member of an equation
+容積比	ようせきひ		0	0	volume ratio
+容を改む	ようをあらたむ	5	0	0	to change one's appearance
+改札係;改札掛	かいさつがかり		0	0	ticket examiner (collector, inspector) (in a railroad station)
+改宗者	かいしゅうしゃ		0	0	convert (e.g. to Buddhism)
+改修工事	かいしゅうこうじ		0	0	repair work
+改造車	かいぞうしゃ		0	0	remodeled car; remodelled car; hot rod
+改良品	かいりょうひん		0	0	improved product
+根太板	ねだいた		0	0	floorboard
+根本原理	こんぽんげんり		0	0	fundamental (basic) principles; fundamentals; ground rules
+船長室	せんちょうしつ		0	0	captain's cabin
+油圧計	ゆあつけい		0	0	oil pressure gauge
+紹介文	しょうかいぶん		3	0	introductory essay
+腫れ;脹れ	はれ		0	0	swelling; boil
+樹懶	なまけもの;ナマケモノ		0	1	sloth (animal)
+吹き付け	ふきつけ		1	0	spraying
+船会社	ふながいしゃ		1	0	steamship (shipping) company
+油絵の具;油絵具	あぶらえのぐ		1	0	oil paints; oil colors (colours); oils
+笹;篠;小竹	ささ		4	0	bamboo grass; generally smaller species of running bamboo that do not shed their sheaths (e.g. Sasa spp.)
+丹頂	たんちょう;タンチョウ		0	1	red-crowned crane (Grus japonensis); Japanese crane|red-cap oranda (goldfish)|Tanchō (koi variety)|having a red crest or patch on the head (of a bird, fish, etc.)
+樹医	じゅい		0	0	tree surgeon (esp. for famous or old trees)
+改革派教会	かいかくはきょうかい		0	0	Reformed Churches
+鰹の烏帽子	かつおのえぼし;カツオノエボシ		0	1	Portuguese man-of-war (Physalia physalis)
+鰹節虫	かつおぶしむし		0	0	dermestid beetle
+船員労働委員会	せんいんろうどういいんかい		0	0	Labour Relations Commission for Seafarers
+点着	てんちゃく		0	0	spot application; dispensing a drop or spot of something
+改革派	かいかくは		0	0	reformist
+改正法	かいせいほう		0	0	revised law
+油田掘削施設	ゆでんくっさくしせつ		0	0	oil rig
+羹	あつもの		0	0	broth made of fish and vegetables
+利かせる;効かせる	きかせる	1	4	0	to season (with salt, etc.); to bring out taste|to use; to exercise; to display
+樹蜂	きばち		0	0	wood wasp
+樹雨	きさめ		0	0	precipitation resulting from thick fog condensing on leaves in a forest
+欹てる;攲てる;側てる	そばだてる	1	0	1	to strain (one's ears, eyes); to prick up (one's ears)
+吹きこぼれる;吹き零れる;噴きこぼれる;噴き零れる	ふきこぼれる	1	0	0	to boil over
+根こそぎ;根刮ぎ	ねこそぎ		0	0	root and branch; thoroughly; by the roots; completely
+吹雪く;乱吹く	ふぶく	5	0	0	to blow snow violently
+船内	せんない		0	0	on-board ship; inboard
+方がマシ;方がまし;方が増し	ほうがマシ=方がマシ;ほうがまし=方がまし,方が増し		0	0	I would rather; I would as lief do; strong preference
+改	かい		0	0	revision
+根岸流	ねぎしりゅう		0	0	conservative calligraphy style used to write rankings
+吹き針;吹針	ふきばり		0	0	Ninja spitting needles
+徹底抗戦	てっていこうせん		0	0	do-or-die resistance; resistance to the bitter end
+点滴穿石	てんてきせんせき		0	0	constant dripping wears away the stone; little strokes fell great oaks; limited strength, when persistently applied, can accomplish great feats
+容貌魁偉	ようぼうかいい		0	0	(a man) having a commanding face and a powerful physique
+油炒め	あぶらいため		0	0	vegetables cooked in oil; fried vegetables
+改め	あらため		0	0	former (e.g. name); previous; changed|examination; inspection; investigation
+船饅頭	ふなまんじゅう		0	0	low-grade prostitute; prostitute working from boats on the Sumida River
+船舶登録証	せんぱくとうろくしょう		0	0	ship's certificate; ship's registration
+船上	せんじょう		0	0	on board a ship; aboard a ship
+改善点	かいぜんてん		0	0	points of improvement; improved areas|points needing improvement; problem areas
+撹乱戦術;攪乱戦術	かくらんせんじゅつ		0	0	disturbance tactics
+徹底究明	てっていきゅうめい		0	0	thorough investigation; complete inquiry
+点検商法	てんけんしょうほう		0	0	unscrupulous business practice of making sales by posing as an inspector and declaring the need for replacement items
+誹謗中傷;ひぼう中傷	ひぼうちゅうしょう		0	0	slander; calumny; defamation; libel
+容顔美麗	ようがんびれい		0	0	beautiful face; attractive features
+容赦会釈	ようしゃえしゃく		0	0	pardon; forgiveness; mercy; making allowances
+容貌端正	ようぼうたんせい		0	0	having handsome and clean-cut features
+根鉢	ねばち		0	0	root clump
+樹冠	じゅかん		0	0	tree canopy; tree crown
+船外	せんがい		0	0	outside the boat (ship, spaceship, etc.)|outboard; extravehicular
+方立	ほうだて		0	0	mullion
+鞴;吹子;吹革;韛	ふいご;フイゴ		0	1	(pair of) bellows
+撹乱;攪乱;かく乱	かくらん;こうらん=撹乱,攪乱		0	0	disturbance; perturbation; derangement
+改案	かいあん		0	0	revision; modified plan
+功を奏する;効を奏する	こうをそうする	s	0	0	to succeed; to bear fruit
+片を付ける;片をつける;カタを付ける;方を付ける;方をつける	かたをつける=片を付ける,片をつける,方を付ける,方をつける;カタをつける=カタを付ける	1	0	0	to settle (a problem)
+羹に懲りて膾を吹く;羮に懲りて膾を吹く	あつものにこりてなますをふく		0	0	a burnt child dreads the fire; once bitten twice shy; to become overcautious from a bad experience
+脹らせる	ふくらせる	1	0	1	to puff up; to inflate
+油絵タッチ	あぶらえタッチ		0	0	oil painting look (on processed photographs, etc.)
+油分	ゆぶん		0	0	oil content
+あぶらとり紙;油取り紙;脂取り紙	あぶらとりがみ		0	0	blotting sheet (as a cosmetic aid for removing oils and make up); blotting paper; oil absorbing sheet; oil absorbing paper
+効果抜群	こうかばつぐん		0	0	exceptionally effective; overwhelming effectiveness
+舟形;船形	ふながた;せんけい=船形		0	0	navicular; boat-shaped
+油ギッシュ;脂ギッシュ	あぶらギッシュ;アブラギッシュ		0	0	oily (face, hair, food, etc.)|persistent (person, personality, etc.); insistent
+笹がき;笹掻き;笹搔き	ささがき		0	1	cutting (vegetables) into long, thin shavings; shaving into slivers; shavings
+油密	ゆみつ		0	0	oil tight (seal, joint, etc.)
+改良型	かいりょうがた		0	0	improved version|variant (of a pathogen)
+ささ身;笹身	ささみ;ササミ		0	1	chicken tender; chicken tenderloin
+油断も隙もない;油断も隙も無い	ゆだんもすきもない		0	0	one must constantly be on one's guard with ...; one cannot be too careful of ...
+根を張る	ねをはる	5	0	0	to spread one's roots (of a tree, etc.); to take root (of an ideology, etc.)
+閹官;えん官	えんかん		0	0	eunuch
+紹興酒	しょうこうしゅ;シャオシンチュウ;シャオシンチュー		0	0	shaoxingjiu (Chinese alcohol made from rice or glutinous millet)
+根気よく;根気良く	こんきよく		0	0	patiently; with perseverance
+楢;柞;枹	なら		0	1	oak (esp. Quercus serrata)
+縹	はなだ		0	0	light indigo
+縹色	はなだいろ		0	0	light indigo
+効率性	こうりつせい		0	0	efficiency
+方が良い;ほうが良い;方がよい	ほうがよい	i	3	0	had better ...|had better not ...
+効用関数	こうようかんすう		0	0	utility function
+効用最大化	こうようさいだいか		0	0	utility maximization; utility maximisation
+根喰葉虫	ねくいはむし;ネクイハムシ		0	1	leaf beetle (of subfamily Donaciinae)
+油角鮫	あぶらつのざめ;アブラツノザメ		0	1	spiny dogfish (Squalus acanthias)
+油鮫	あぶらざめ;アブラザメ		0	1	spiny dogfish (Squalus acanthias)
+船蛸	ふねだこ;フネダコ		0	1	winged argonaut (species of paper nautilus, Argonauta hians)
+吹き出し;吹出し	ふきだし		0	0	speech balloon (in a comic strip); speech bubble|blowoff; effusion; blowing; venting|blowing (of a seasonal or climatic wind)
+吹き出し口;吹出口;吹出し口	ふきだしぐち		0	0	nozzle; jet
+油切り;油きり	あぶらきり		0	0	oil deflector; shallow tray with rack for draining food after deep frying
+Ι;ι	イオタ		0	0	iota
+謹飭;謹勅	きんちょく		0	0	deep modesty; deep discretion
+縹渺;縹緲;縹眇;瞟眇	ひょうびょう		0	0	boundless; vast; limitless|faint; hazy; dim; indistinct
+笹竹;篠竹	ささたけ		0	0	small bamboo
+樹下	じゅか;じゅげ		0	0	under a tree
+方偏	かたへん;ほうへん		0	0	kanji "direction" radical at left (radical 70)
+方領	ほうりょう		0	0	square-shaped collar (of some traditional Japanese clothing)
+隹	ふるとり		0	0	kanji "old bird" radical
+油頁岩	ゆけつがん		0	0	oil shale
+根	こん		0	0	stick-to-itiveness; perseverance; persistence|radical (esp. one that tends to ionize easily)|root|indriya (faculty of the body having a specific function, i.e. the sensory organs)
+根から	ねから		0	0	since the beginning; natural-born (salesman, etc.)|absolutely (not); (not) at all
+刹帝利	せっていり;クシャトリヤ		0	1	Kshatriya (member of India's military caste)
+ゆで麺;茹で麺;湯で麺	ゆでめん		0	0	boiled noodles
+油女;油魚;油目	あぶらめ;アブラメ		0	1	fat greenling (Hexagrammos otakii)
+油子	あぶらこ;アブラコ		0	1	(as used in Northern Japan) greenling|(as used in Kochi and surrounds) medaka ricefish
+樹状突起	じゅじょうとっき		0	0	dendrite; dendron
+妹背鳥	いもせどり		0	0	lesser cuckoo (Cuculus poliocephalus)
+杜鵑草;時鳥草;油点草	ほととぎす;ほととぎすそう;ホトトギス;ホトトギスソウ		0	1	toad lily (Tricyrtis hirta)
+船乗りになる	ふなのりになる	5	0	0	to go to sea; to become a sailor
+ゆで汁;茹で汁	ゆでじる		0	0	broth left over after boiling meat, fish, vegetables, etc.; stock
+油蝙蝠	あぶらこうもり;アブラコウモリ		0	1	Japanese pipistrelle (Pipistrellus abramus); Japanese house bat
+根深	ねぶか		0	0	Welsh onion (species of scallion, Allium fistulosum)
+油物;油もの	あぶらもの		0	0	fried food; frying food
+根管	こんかん		0	0	root canal
+根管治療	こんかんちりょう		0	0	root canal therapy
+改製	かいせい		0	0	re-drawing up (of family register); re-establishment
+改製原戸籍	かいせいげんこせき		0	0	original source of re-established family register; old family register
+油瀝青	あぶらちゃん;アブラチャン		0	0	Parabenzoin praecox
+根本悪	こんぽんあく		0	0	radical evil (in Kantian philosophy)
+方位測定器	ほういそくていき		0	0	direction finder
+顔;容	かんばせ		0	0	face; honor (honour); dignity
+方鉛鉱	ほうえんこう		0	0	galena
+ひびが入る;罅が入る;皹が入る;皸が入る	ひびがはいる	5	0	0	to get cracked; to develop a crack; to be fissured
+効果の法則	こうかのほうそく		0	0	law of effect
+根音	こんおん		0	0	root (of a chord)
+Ｙ染色体アダム	ワイせんしょくたいアダム		0	0	Y-chromosomal Adam
+Ｙ染色体	ワイせんしょくたい		0	0	Y chromosome
+船舶安全法	せんぱくあんぜんほう		0	0	Ship Safety Law (1933)
+点突然変異	てんとつぜんへんい		0	0	point mutation
+油椰子	あぶらやし;アブラヤシ		0	1	oil palm (esp. the African oil palm, Elaeis guineensis)
+油圧ショベル	ゆあつショベル		0	0	excavator; power shovel; digger
+船頭多くして船山に登る;船頭多くして船山に上る	せんどうおおくしてふねやまにのぼる		0	0	too many cooks spoil the broth; too many captains will steer the ship up a mountain
+改過自新	かいかじしん		0	0	changing one's attitude or conduct and making a new start; turning over a new leaf
+笹蜘蛛	ささぐも;ササグモ		0	1	Oxyopes sertatus (species of lynx spider)
+油をさす;油を差す	あぶらをさす	5	0	0	to oil (e.g. chains, hinges, etc.)
+点鐘	てんしょう		0	0	ships' bell
+倹約令	けんやくれい		0	0	laws regulating expenditures; sumptuary edicts; thrift ordinance
+方	がた		0	0	Sirs; Mesdames|around (the time that, etc.); about
+辺;方	へ;べ;え		0	0	shore (of the sea)|suffix used as a rough indicator of location, direction, time, etc.
+根笹;千里竹	ねざさ		0	0	dwarf bamboo (varieties that thrive in western Japan)
+誹毀;誹譏;非毀	ひき		0	0	defamation; libel; calumny; slander
+油蟹	あぶらがに;アブラガニ		0	1	blue king crab (Paralithodes platypus)|striped shore crab (Pachygrapsus crassipes)
+点耳薬	てんじやく		0	0	ear drops (medicine); eardrops
+容赦なく;容赦無く	ようしゃなく		3	0	mercilessly; relentlessly; unsparingly
+方墳	ほうふん		0	0	flat-topped burial mound
+方程式系	ほうていしきけい		0	0	system of equations
+方がよろしい;方が宜しい	ほうがよろしい		0	0	had better; is advisable
+方がよろしければ;方が宜しければ	ほうがよろしければ		0	0	if you need; if it is necessary
+船を漕ぐ;舟を漕ぐ;船をこぐ;舟をこぐ	ふねをこぐ	5	0	0	to row a boat|to nod off; to doze off
+樹木崇拝	じゅもくすうはい		0	0	dendrolatry (worship of trees)
+吹き流す;吹流す	ふきながす	5	0	0	to blow along (in the wind); to set adrift
+油性ペン	ゆせいペン		0	0	permanent marker
+油性マーカー	ゆせいマーカー		0	0	permanent marker
+油性マジック	ゆせいマジック		0	0	permanent marker
+改ざん検出	かいざんけんしゅつ		0	0	manipulation detection
+改ページ;改頁	かいページ		0	0	repagination; new page; form feed; page break
+改行文字	かいぎょうもじ		0	0	newline character
+改訂履歴	かいていりれき		0	0	revision history
+改版管理	かいはんかんり		0	0	revision management
+改版理由	かいはんりゆう		0	0	reason for revision; reason for modification
+根コンテキスト	ねコンテキスト		0	0	root context
+点オクテット	てんオクテット		0	0	cell octet
+点列入力装置	てんれつにゅうりょくそうち		0	0	stroke device
+方向キー	ほうこうキー		0	0	cursor key
+方向性;方向姓	ほうこうせい		0	0	trend; course of action; direction|directionality; directivity; orientation|directional; vectorial|goal; aim
+方程式を導く	ほうていしきをみちびく	5	0	0	to derive a formula
+容易にする	よういにする	s	0	0	to facilitate; to make easy; to simplify
+容量集合	ようりょうしゅうごう		0	0	capacity set
+方位磁石	ほういじしゃく		0	0	compass
+吹き物;吹物	ふきもの		0	0	wind instrument (esp. in gagaku)
+樹木医	じゅもくい		0	0	tree surgeon; arborist
+点てる	たてる	1	0	0	to make tea (matcha); to perform the tea ceremony
+油樽	あぶらたる;ゆそん		0	0	oil barrel; oil cask
+樹葉	じゅよう		0	0	tree leaf
+根明;根明か	ねあか;ネアカ		0	1	innate cheerfulness|innately cheerful person; happy-go-lucky person; natural optimist
+転手;点手;伝手	てんじゅ		0	0	tuning peg (on a biwa or shamisen)
+根本	ねほん		0	0	illustrated kabuki script
+謹賀	きんが		0	0	wishes of happiness
+吹っ飛ばす;ふっ飛ばす	ふっとばす	5	0	0	to blow off (strongly); to blow away|to drive away (e.g. one's worries); to dispel|to do at great speed (e.g. drive a car); to carry out (a task) very quickly
+改行コード	かいぎょうコード		0	0	newline character (either or both of CR and LF depending on system)
+樹状細胞	じゅじょうさいぼう		0	0	dendritic cell
+銹病	さびびょう;しゅうきん		0	0	(plant) rust; rust fungus
+点集合	てんしゅうごう		0	0	point set
+笹牛の舌	ささうしのした;ササウシノシタ		0	1	bamboo sole (Heteromycteris japonica)
+かくはん機;攪拌機;撹拌機	かくはんき		0	0	mixer; agitator
+油桐	あぶらぎり;アブラギリ		0	1	Japanese tungoil tree (Vernicia cordata)
+アブラナ科;油菜科	アブラナか=アブラナ科;あぶらなか=油菜科		0	0	Brassicaceae; family of flowering plants comprising the mustards
+セリ科;芹科	セリか=セリ科;せりか=芹科		0	0	Apiaceae; parsley family of plants
+方法的懐疑	ほうほうてきかいぎ		0	0	methodic doubt
+方法論的個人主義	ほうほうろんてきこじんしゅぎ		0	0	methodological individualism
+方向角	ほうこうかく		0	0	direction angle
+方向余弦	ほうこうよげん		0	0	direction cosine
+方向付け;方向づけ	ほうこうづけ		0	0	directing; orienting; orientating; guiding
+方向付ける;方向づける	ほうこうづける	1	0	0	to direct; to guide; to orient; to orientate
+方向係数	ほうこうけいすう		0	0	direction coefficient
+方法的	ほうほうてき		0	0	procedural; methodical
+油症	ゆしょう		0	0	yusho (disease caused by PCB ingestion)
+船食虫	ふなくいむし;フナクイムシ		0	1	shipworm (esp. naval shipworm, Teredo navalis); teredo
+根性が曲がる	こんじょうがまがる	5	0	0	to have a perverse character; to have a twisted personality
+容量分析	ようりょうぶんせき		0	0	volumetric analysis
+鈹	かわ		0	1	matte (metallurgical)
+方伯	ほうはく		0	0	landgrave
+根本主義者	こんぽんしゅぎしゃ		0	0	fundamentalist
+樹影	じゅえい		0	0	shadow of a tree
+樹芸	じゅげい		0	0	arboriculture; tree growing
+茹でこぼす;茹で溢す	ゆでこぼす	5	0	0	to boil, then discard the liquid (in order to remove astringency)
+油鮠	あぶらはや;アブラハヤ		0	1	Amur minnow (Phoxinus logowskii steindachneri)
+方向指示器	ほうこうしじき		0	0	direction indicator; traffic indicator; turn signal
+船名	せんめい		0	0	ship's name
+油屋	あぶらや		0	0	oil dealer; oil merchant
+方竹	ほうちく		0	0	type of bamboo
+根保証	ねほしょう		0	0	basic guarantee; initial guarantee; revolving guarantee; revolving credit agreement
+改良半紙	かいりょうばんし		0	0	type of Japanese calligraphy paper
+油火	あぶらび		0	0	flame of an oil lamp
+改心者	かいしんしゃ		0	0	convert; person converted to a religion or belief
+薹が立つ	とうがたつ	5	0	0	to become hard and fibrous; to go to seed; to have passed one's prime; to have lost the first bloom of one's youth
+禹歩	うほ		0	0	ceremony performed by a sorcerer to protect a noble setting out on a trip|walking in large steps|walking with a disabled leg; someone with a disabled leg
+方言学	ほうげんがく		0	0	dialectology
+樹形	じゅけい		0	0	tree form; tree shape; shape of a tree
+根石	ねいし		0	0	base-stone; plinth stone; stone that serves as a pedestal for a pillar
+樹梢;樹杪	じゅしょう		0	0	treetop
+船釣り;船釣	ふなづり;ふねづり		0	0	boat fishing
+方位神	ほういじん		0	0	God of directions (generic terms referring to many different Gods)
+油障子	あぶらしょうじ		0	0	shoji with an oil-treated screen (for increased water resistance)
+吹き寄せる	ふきよせる	1	0	0	to drift; to blow together|to have the wind start to blow; to have the wind spring up
+根来塗り	ねごろぬり		0	0	Negoro lacquerware
+根来	ねごろ		0	0	Negoro lacquerware
+根抜き	ねぬき		0	0	pulling out by the roots; pulling up roots and all|native born; true born
+茹で海老;茹海老	ゆでえび		0	0	boiled red prawn, shrimp, lobster, etc. (sometimes used as a New Year decoration)
+油菊	あぶらぎく;アブラギク		0	1	chrysanthemum (Chrysanthemum indicum)
+船引き網;船曳き網;船びき網;船引網;船曳網	ふなびきあみ		0	0	boat seine
+俳風;誹風	はいふう		0	0	style of a haikai or haiku poem
+根を生やす	ねをはやす	5	0	0	to plant oneself; to settle in|to be well-established (e.g. of a religion in a particular area); to have taken root
+方言周圏論	ほうげんしゅうけんろん		0	0	center versus periphery theory
+方便;活計	たずき;たづき;たつき;たどき=方便		0	0	living; livelihood
+油引き	あぶらひき		0	0	oiling; oiling brush
+吹き渡る;吹渡る	ふきわたる	5	0	0	to blow across
+油漏れ;油もれ	あぶらもれ		0	0	oil leak
+吹きっさらし;吹きっ曝し;吹きっ晒し	ふきっさらし		0	0	wind-swept; exposed to the wind
+丹前風呂	たんぜんぶろ		0	0	famous bathhouse with prostitutes from the early Edo period
+Ｙ;ｙ	ワイ		0	0	Y; y|yellow
+船首像	せんしゅぞう		0	0	figurehead (on a ship)
+吹き替える;吹き変える;吹替える;吹変える	ふきかえる	1	0	0	to dub|to remint
+吹き込み;吹込み	ふきこみ		0	0	blowing in|recording
+吹き通し;吹通し	ふきとおし;ふきどおし		0	0	blowing through; ventilation; draft|blowing relentlessly|blowing hot air; exaggerating; boasting
+点本	てんぽん		0	0	book with reading aids (such as kana or punctuation marks)
+船貝;舟貝	ふねがい;フネガイ		0	1	Arca avellana (species of ark shell)
+根株	ねかぶ		0	0	stump
+船架	せんか		0	0	slipway|cradle used on a slipway for launch or repair of small ships
+油を注ぐ;油をそそぐ	あぶらをそそぐ	5	0	0	to pour oil on (something); to anoint with oil|to turn up; to add fuel (e.g. to a dispute); to rev up; to encourage
+船艇	せんてい		0	0	ship; boat; vessel; craft
+船員保険	せんいんほけん		0	0	seamen's insurance
+船舶保険	せんぱくほけん		0	0	hull insurance
+方杖	ほうづえ		0	0	brace (in construction); angle brace
+方向感覚	ほうこうかんかく		0	0	sense of orientation; sense of direction
+根深汁	ねぶかじる		0	0	Welsh onion miso soup
+脂底鯥;油底鯥	あぶらそこむつ;アブラソコムツ		0	1	escolar (Lepidocybium flavobrunneum); snake mackerel
+脂坊主;油坊主	あぶらぼうず;アブラボウズ		0	1	skilfish (Erilepis zonifer); skil
+金頭;方頭魚;火魚	かながしら;カナガシラ		0	1	redwing searobin (species of gurnard, Lepidotrigla microptera)
+点灯管	てんとうかん		0	0	gas discharge lamp starter; fluorescent lamp starter; glow starter
+油売り	あぶらうり		0	0	oil peddler|lazy person
+根っ木	ねっき		0	0	children's game in which a wooden stick driven into the ground is dislodged by sticks thrown at it
+根っ木打ち	ねっきうち		0	0	children's game in which a wooden stick driven into the ground is dislodged by sticks thrown at it
+ゆで麺機;ゆで麺器;茹で麺機;茹で麺器;湯で麺機;湯で麺器	ゆでめんき		0	0	noodle boiler; noodle boiling machine
+徹見	てっけん		0	0	seeing clearly; seeing without obstruction; looking into every nook and corner
+紹介記事	しょうかいきじ		0	0	introductory article; advertisement
+油粘土	あぶらねんど		0	0	oil-based clay (for modelling, sculpting, etc.)
+根拠に基づいた医療	こんきょにもとづいたいりょう		0	0	evidence-based medicine; EBM
+油っぽい;脂っぽい	あぶらっぽい	i	0	0	greasy; fatty; oily
+謹白	きんぱく		0	0	Dear Sir or Madam; Dear Sirs; Gentlemen
+謹んで申し上げます	つつしんでもうしあげます		0	0	I wish to state respectfully that...
+方針を固める	ほうしんをかためる	1	0	0	to agree on the principle; to firmly establish a policy
+ポチ袋;ぽち袋;点袋	ポチぶくろ=ポチ袋;ぽちぶくろ=ぽち袋,点袋		0	0	decorative paper envelope for giving New Year's gifts (usu. money given to children) and congratulatory gifts
+付けっぱなし;つけっ放し;点けっぱなし;付けっ放し;点けっ放し	つけっぱなし		0	1	leaving a device on (e.g. TV, air conditioner); leaving something engaged (e.g. a key in a lock)
+改編期	かいへんき		0	0	time of year when television and radio replace programs (usu. spring and fall)
+船首楼	せんしゅろう		0	0	forecastle; fo'c's'le
+船軍	ふないくさ;せんぐん		0	0	naval battle
+船舶職員	せんぱくしょくいん		0	0	ship's personnel; ship's officers
+船檣	せんしょう		0	0	mast
+船尾材	せんびざい		0	0	body post; sternpost
+船外モーター	せんがいモーター		0	0	outboard motor
+抹茶アイスクリーム	まっちゃアイスクリーム		0	0	green tea ice cream
+点火プラグ	てんかプラグ		0	0	spark plug
+胆礬;丹礬	たんばん;たんぱん		0	0	blue vitriol; chalcanthite
+吹っ切る	ふっきる	5	0	0	to get over; to forget
+方案	ほうあん		0	0	plan; device; scheme; program|thoughts or suggestions about a law
+方音	ほうおん		0	0	dialectal pronunciation
+銹菌	さびきん;しゅうきん		0	0	rust (fungus)
+Ｙ染色体ハプログループ	ワイせんしょくたいハプログループ		0	0	Y-chromosome haplogroup
+コウジ酸;麹酸	コウジさん=コウジ酸;こうじさん=麹酸		0	0	kojic acid
+茹で	ゆで		0	0	boiling
+樹洞	じゅどう		0	0	tree hollow; hollow in a tree
+樹枝状結晶	じゅしじょうけっしょう		0	0	dendrite crystal; dendrite
+麹漬け;糀漬;麹漬;糀漬け	こうじづけ		0	0	fish, meat, vegetables, etc. pickled in kōji and salt; food pickled in malted rice
+鰹鳥	かつおどり;カツオドリ		0	1	booby (esp. the brown booby, Sula leucogaster); gannet
+かつお味噌;カツオ味噌;鰹味噌	かつおみそ=かつお味噌,鰹味噌;カツオみそ=カツオ味噌		0	0	bonito miso; miso mixed with bonito
+油目鑢	あぶらめやすり		0	0	ultra-fine rasp; ultra-fine file
+鼹鼠	うごろもち		0	1	mole
+改造人間	かいぞうにんげん		0	0	cyborg
+油膜	ゆまく		0	0	oil film; oil slick
+油石	あぶらいし		0	0	stone with oil-like lustre (luster)|coal; charcoal
+油色	あぶらいろ		0	0	color of rapeseed oil; clear yellow with a red tinge
+油色	ゆしょく;ゆうしょく		0	0	coating a painting with a layer of transparent oil
+油圧作動油	ゆあつさどうゆ		0	0	hydraulic oil; hydraulic fluid
+方言量	ほうげんりょう		0	0	number of dialectal versions of a word
+徹マン	てつマン		0	0	playing mahjong all night
+徹カラ	てつカラ		0	0	all-night karaoke
+改質	かいしつ		0	0	reforming (esp. gasoline); reformulation; modifying
+根問い	ねどい		0	0	inquisitiveness; nosiness
+油脂化学	ゆしかがく		0	0	oleochemistry; oil and fat chemistry
+麹塵の袍;麹塵袍	きくじんのほう		0	0	emperor's informal robes
+麹塵	きくじん;きじん		0	0	yellow-green tinged with grey|emperor's informal robes
+油淋鶏	ユーリンチー;ユーリンジー		0	0	Chinese-style fried chicken topped with chopped scallions and sweet vinegar and soy sauce
+油断禁物	ゆだんきんもつ		0	0	be on your guard!; take care!
+抹茶塩	まっちゃじお;まっちゃしお		0	0	matcha salt; salt mixed with powdered green tea
+油断は禁物	ゆだんはきんもつ		0	0	be on your guard!; take care!
+丹波海苔	たんばのり;タンバノリ		0	1	Grateloupia elliptica (species of red alga)
+容喙	ようかい		0	0	interference; meddling
+点出	てんしゅつ		0	0	depiction; including in a picture; delineation
+船だまり;船溜まり	ふなだまり		0	0	harbour; harbor; haven; anchorage
+樹間	じゅかん		0	0	space between trees; gap between trees
+方形骨	ほうけいこつ		0	0	quadrate bone
+方骨	ほうこつ		0	0	quadrate bone
+脂ぎる;油ぎる	あぶらぎる	5	0	0	to become greasy; to become oily|to be loud and garish
+抹茶色	まっちゃいろ		0	0	soft yellow-green; subdued pea green; tea green
+点棒	てんぼう		0	0	scoring stick; counter; chip
+根源的;根元的	こんげんてき		0	0	primordial; fundamental; basic; primitive
+改良版	かいりょうはん		0	0	improved version; revised edition; refinement
+吹き	ふき		0	0	blowing (e.g. of the wind)|playing (a wind instrument); player (e.g. clarinet)|(pair of) bellows|casting; founding; melting
+点	ぽち;ぽつ		0	1	dot; point; mark|tip; gratuity|a little; paltry; piddling; mere
+改良を加える	かいりょうをくわえる	1	0	0	to improve upon; to make improvements to; to refine
+改稿	かいこう		0	0	revising (e.g. manuscript); rewriting|revised manuscript
+方錐	ほうすい		0	0	square drill|regular pyramid
+小鳴き;笹鳴き	ささなき		0	0	twittering of a bush warbler (esp. during winter); tiny twittering
+根性曲がり	こんじょうまがり		0	0	villainous; warped
+根性論	こんじょうろん		0	0	belief that where there's a will, there's a way
+鰹だし;鰹出汁;鰹出し	かつおだし		0	0	(dried) bonito stock
+妹御	いもうとご;いもとご		0	0	(another person's) younger sister
+改良藤田スケール	かいりょうふじたスケール		0	0	Enhanced Fujita scale (of tornado intensity); EF-scale
+根セロリ	ねセロリ		0	0	celeriac (Apium graveolens var. rapaceum)
+油断なく;油断無く	ゆだんなく		0	0	alertly; vigilantly; warily; diligently
+油断させる	ゆだんさせる	1	0	0	to put someone off his guard; to throw someone off his guard
+油団	ゆとん		0	0	oiled multi-layered paper sheet used to sit or sleep on (during the summer); oiled-paper cushion; wax-cloth
+点点点	てんてんてん		0	0	dot dot dot
+船蔵;船倉;船庫	ふなぐら;せんこ=船庫		0	0	boathouse|ship's hold; hatch
+船内通話装置	せんないつうわそうち		0	0	intercom; intercommunication system
+油性ペンキ	ゆせいペンキ		0	0	oil paint; oil-based paint
+舟祭り;船祭り;船祭;舟祭	ふなまつり		0	0	boat festival; festival with portable shrines carried on boats
+根野菜	こんやさい		0	0	root crops
+樹種	じゅしゅ		0	0	tree species
+茹で時間;ゆで時間	ゆでじかん		0	0	boiling time
+油座	あぶらざ		0	0	medieval trade guild specialized in perilla oil
+麹室	こうじむろ		0	0	room for producing kōji
+油砂	ゆさ		0	0	oil sands; tar sands; bituminous sands
+紹介料	しょうかいりょう		0	0	referral fee; introduction fee
+茹で上げる;茹であげる;ゆで上げる	ゆであげる;うであげる=茹で上げる,茹であげる	1	0	0	to boil something until it is done (e.g. vegetables)
+茹で上がる;茹であがる;ゆで上がる;茹で上る	ゆであがる;うであがる=茹で上がる,茹であがる,茹で上る	5	0	0	to be completely boiled; to be boiled to a turn
+丹精を込める	たんせいをこめる	1	0	0	to take pains (doing something); to take great care
+点灯夫	てんとうふ		0	0	lamplighter; town employee who lit oil or gas streetlights
+舟下り;船下り	ふなくだり		0	0	going downstream in a boat
+方がいい	ほうがいい	i	3	0	had better|had better not
+根際	ねき		0	0	(one's) side
+笹葉銀蘭	ささばぎんらん;ササバギンラン		0	1	Cephalanthera longibracteata (species of orchid)
+樹霜	じゅそう		0	0	air hoar; air frost; soft rime
+油柑	ゆかん;ユカン		0	1	emblic myrobalan (Phyllanthus emblica); emblic; myrobalan; Indian gooseberry
+油タレ;油たれ;油垂れ	あぶらタレ=油タレ;あぶらたれ=油たれ,油垂れ		0	0	oil dripping
+宝形造;方形造り;方形造	ほうぎょうづくり		0	0	pyramidal roof; polygonal roof
+根生葉	こんせいよう		0	0	radical leaf; rosette
+根出葉	こんしゅつよう		0	0	radical leaf; rosette; basal leaf
+鰹鯨	かつおくじら;カツオクジラ		0	1	Eden's whale (Balaenoptera edeni); Bryde's whale
+吹きガラス	ふきガラス		0	0	blown glass
+油濃い;油こい;脂濃い;脂こい	あぶらこい	i	0	0	greasy; fatty; oily
+油搾り器	あぶらしぼりき		0	0	oil press
+油鰈	あぶらがれい;アブラガレイ		0	1	Kamchatka flounder (Atheresthes evermanni)
+点電荷	てんでんか		0	0	point charge
+点滴静注	てんてきじょうちゅう		0	0	intravenous drip infusion; intravenous drip; drip infusion
+点滴静脈注射	てんてきじょうみゃくちゅうしゃ		0	0	intravenous drip infusion; intravenous drip; drip infusion
+方向ボタン	ほうこうボタン		0	0	directional button; button with arrow(s) (on keypad, game controller, etc.)
+点検口	てんけんこう		0	0	access hole (usu. floor or ceiling trap); inspection hole
+点を稼ぐ;点をかせぐ	てんをかせぐ	5	0	0	to score points with (a person); to curry favor with (favour)
+根掛かり;根がかり;根掛り	ねがかり		0	0	catching a fishing hook on seaweed, coral, etc. on the seabed or riverbed
+船殻	せんこく		0	0	hull
+船舶工学	せんぱくこうがく		0	0	marine engineering; naval architecture
+油茅;油萱	あぶらがや;アブラガヤ		0	1	abura-gaya (Scirpus wichurai)
+油浸	ゆしん		0	0	oil immersion
+笹藪;笹薮	ささやぶ		0	0	thicket of bamboo grass
+匹夫も志を奪うべからず	ひっぷもこころざしをうばうべからず		0	0	one cannot shake the will of even the lowliest man; a person's will should be respected; even a menial deserves his convictions
+船名録	せんめいろく		0	0	register book (for a ship)
+吹奏楽部	すいそうがくぶ		0	0	concert band (as a school activity); wind ensemble
+吹部	すいぶ		0	0	concert band (at a school); wind ensemble
+油滴	ゆてき		0	0	drop of oil
+油玉;油球	あぶらだま		0	0	droplet of oil floating on water
+船外活動	せんがいかつどう		0	0	extravehicular activity; EVA
+ＹｏｕＴｕｂｅｒ	ユーチューバー		0	1	YouTuber; YouTube celebrity
+樹枝	じゅし		0	0	branch (of a tree)
+油に水	あぶらにみず		0	0	incompatible; (going together) like oil and water
+笹団扇	ささうちわ;ササウチワ		0	1	Spathiphyllum patinii (species of peace lily)
+方位磁針	ほういじしん		0	0	compass
+方書き	ほうがき		0	0	document containing instructions|prescription
+方書;方書き	かたがき		0	0	additional information used to identify an address (e.g. building name, room number)
+樹木園	じゅもくえん		0	0	arboretum
+改氏	かいし		0	0	change of one's surname
+根が深い	ねがふかい	i	0	0	deep-seated; deep-rooted; ingrained
+改善策	かいぜんさく		0	0	reform measures; improvement plan; remedial measures
+方言連続体	ほうげんれんぞくたい		0	0	dialect continuum; dialect chain
+点粒子	てんりゅうし		0	0	point particle; point-like particle
+点描画	てんびょうが		0	0	pointillist painting
+油汚れ	あぶらよごれ		0	0	oil stain; grease stain
+点群	てんぐん		0	0	point group|point cloud
+根本分裂	こんぽんぶんれつ		0	0	fundamental schism (between the early Sthaviravāda and Mahāsāṃghika Buddhist schools)
+樹脂光沢	じゅしこうたく		0	0	resinous lustre; resinous luster
+点対称	てんたいしょう		0	0	point symmetry
+根性なし;根性無し	こんじょうなし		0	0	coward; gutless person; sissy; weakling
+油断ならない	ゆだんならない	i	0	0	treacherous; dangerous; untrustworthy; sneaky
+油断のならない	ゆだんのならない		0	0	treacherous; dangerous; untrustworthy; sneaky
+根矢	ねや		0	0	arrowhead
+根切り	ねきり		0	0	cutting roots|extermination; rooting out
+根魚	ねうお;ねざかな		0	0	non-migratory seabed fish (e.g. rockfish)
+根付き魚;根付魚	ねつきうお		0	0	non-migratory seabed fish (e.g. rockfish)
+点ピン	てんピン;テンピン		0	0	100 yen per 1,000 points (Mahjong parlour rate)
+笹百合	ささゆり;ササユリ		0	1	Japanese lily (Lilium japonicum)
+点眼剤	てんがんざい		0	0	eye drops; eyewash; eye lotion
+油井管	ゆせいかん		0	0	oil well pipe
+油溶性	ゆようせい		0	0	oil solubility
+根性悪	こんじょうわる		0	0	ill-natured; twisted|ill-natured person; twisted person
+根圏	こんけん		0	0	rhizosphere
+改革家	かいかくか		0	0	reformer; reformist
+紹述	しょうじゅつ		0	0	following (works, thoughts, etc. of another); continuing
+謹慎処分	きんしんしょぶん		0	0	suspension (from work or school)
+吹き鳴らす;吹鳴らす	ふきならす	5	0	0	to blow (a horn, etc.); to sound
+点前;点て前;立前;立て前	てまえ=点前;たてまえ		0	0	tea-ceremony procedures
+点数稼ぎ	てんすうかせぎ		0	0	point-scoring; scoring Brownie points
+疹	しん		0	0	rash; eruption; ...id
+暹	せん		0	0	Siam (former name of Thailand)
+妹君	いもうとぎみ;いもぎみ;まいくん		0	0	(younger) sister
+点鬼簿	てんきぼ		0	0	death register; necrology
+樹形図	じゅけいず		0	0	tree diagram
+点描主義	てんびょうしゅぎ		0	0	pointillism
+根上がり;根上り	ねあがり		0	0	having exposed roots
+丹波	たんば		0	0	Tanba (former province located in parts of present-day Kyōto, Hyōgo and Ōsaka prefectures)
+丹後	たんご		0	0	Tango (former province located in the north of present-day Kyōto Prefecture)
+丹州	たんしゅう		0	0	Tanshū (the two former provinces of Tanba and Tango)
+油条	ユウティアオ;ヨウティヤオ		0	0	youtiao; deep-fried dough; Chinese cruller; Chinese fried churro
+笹寿司	ささずし		0	0	sasazushi (sushi wrapped in bamboo leaf)
+樹高	じゅこう		0	0	tree height
+根合わせ;根合せ	ねあわせ		0	0	neawase; Heian period game of pulling out sweet flags and competing over whose plant has the longest roots
+改貫	かいかん		0	0	borrowing new scoring counters during an ongoing game
+改革開放	かいかくかいほう		0	0	Reform and Opening-up (Chinese economic policy)
+紹介所	しょうかいじょ		0	0	agency
+徹夜明け	てつやあけ		0	0	after staying up all night
+吹き止む;吹きやむ	ふきやむ	5	0	0	to stop blowing (of wind); to blow over; to blow itself out; to die down
+吹抜屋台	ふきぬきやたい		0	0	blown-off roof Yamato-e painting technique; depiction of a building without its roof to show the interior
+方眼	ほうがん		0	0	regular square mesh pattern; square lattice; grid
+根元;根本	ねもと		0	0	base (of a plant, tree, pillar, etc.); (part near the) root; roots (of one's hair)|root (e.g. of a problem); source
+根本	こんぽん;こんぼん		7	0	root; source; origin|foundation; basis; essence
+根物	ねもの		0	0	root vegetable
+改装オープン	かいそうオープン		0	0	reopening after renovation (store, restaurant, etc.)

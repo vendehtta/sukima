@@ -1,0 +1,3352 @@
+格好つける;格好付ける;恰好つける;恰好付ける;かっこ付ける	かっこうつける=格好つける,格好付ける,恰好つける,恰好付ける;かっこつける	1	0	1	to affect a stylish air; to try to look good; to show off
+屡々;屡屡;屡;数数;数々;数	しばしば		5	1	often; again and again; frequently; repeatedly
+詰らない;詰まらない	つまらない	i	5	1	dull; uninteresting; boring; tedious|insignificant; unimportant; trifling; trivial|absurd; foolish; silly; stupid|useless; pointless; disappointing
+許り;許	ばかり;ばっかり;ばっか=許		3	1	only; merely; nothing but; no more than|approximately; about|just (finished, etc.)|as if to; (as though) about to|indicates emphasis
+許りに	ばかりに		0	1	(simply) because; on account of|as if to; (as though) about to
+	ばさばさ;バサバサ		0	0	rustling; flapping; fluttering|unkempt (hair, etc.); loose; dishevelled|dry|decisively; with a whack
+	バッチリ;ばっちり		0	0	perfectly; right on the mark; spot on; bang on|enough; sufficiently; thoroughly; completely
+罰一;ばつ一;バツ１	ばついち=罰一,ばつ一;バツいち=バツ１;バツイチ		0	1	being once divorced; one-time divorcee; one x mark (i.e. one name struck from the family register)
+	バテる;ばてる	1	5	0	to be exhausted; to be worn out
+糞;屎	ばば		0	1	shit; crap|pooh-pooh; poop; something dirty
+	バラバラ;ばらばら		5	0	scattered; disperse; loose; disconnected
+ばら荷;散荷	ばらに		0	0	bulk goods; bulk cargo
+	ばりばり;バリバリ		3	0	tearing; ripping; scratching|crunching; munching|stiff; starchy; crisp|(working) hard; actively; vigorously; energetically|making loud noises in succession (firing bullets, vehicle revving up, etc.)
+	ばれる;バレる	1	3	0	to leak out (a secret); to be exposed (a lie, improper behaviour, etc.); to be found out|to get away (of fish)
+	ぽちゃぽちゃ;ちゃぽちゃぽ;ぼちゃぼちゃ;ぴちゃぴちゃ;パチャパチャ;チャポチャポ;バチャバチャ;ピチャピチャ		0	0	splashing (water)|chubby (and cute); plump
+印度	インド		3	1	India
+印度支那	インドシナ		3	1	Indochina
+印度尼西亜	インドネシア		3	1	Indonesia
+	ウォッカ;ウオッカ;ウオツカ;ウォトカ;ヲッカ;ウォツカ;バトカ;ヴォドカ;ボトカ		3	0	vodka
+タイ国;泰国	タイこく		0	0	Thailand
+	バー		3	0	bar|VAR
+	バーガー		3	0	burger
+	バークリウム		0	0	berkelium (Bk)
+	バーゲニングパワー;バーゲニング・パワー		0	0	bargaining power
+	バーゲン		5	0	bargain|bargain sale
+	バーゲンセール;バーゲン・セール		3	0	bargain sale
+	バーコード;バー・コード		3	0	bar code|comb over (on a balding man); combover
+	バージニア		3	0	Virginia
+	バージニティー;バージニティ		0	0	virginity
+	バージョン;ヴァージョン		3	0	version
+	バージョンアップ;ヴァージョンアップ;バージョン・アップ;ヴァージョン・アップ		0	0	updating a software version; version upgrade; upgrading
+	バージン		3	0	virgin
+	バージンロード;バージン・ロード		0	0	(wedding) aisle
+	バース		3	0	berth|verse|birth
+	バースコントロール;バスコントロール;バース・コントロール;バス・コントロール		0	0	birth control
+	バースデー;バースディ;バースデイ		3	0	birthday
+	バースト		3	0	burst
+	バーター		3	0	barter
+	バーチカルマーケティング;バーチカル・マーケティング		0	0	vertical marketing
+	バーチャル;ヴァーチャル;バーチュアル		3	0	virtual
+	バーチャルサーキット;バーチャル・サーキット		0	0	virtual circuit
+	バーチャルリアリティ;バーチャルリアリティー;ヴァーチャルリアリティ;ヴァーチャルリアリティー;バーチャル・リアリティ;バーチャル・リアリティー;ヴァーチャル・リアリティ;ヴァーチャル・リアリティー		0	0	virtual reality
+	バーテン		3	0	bartender
+	バーテンダー		0	0	bartender
+	バーディー		3	0	birdie (golf)
+	バードウォッチング;バードウオッチング;バード・ウォッチング;バード・ウオッチング		0	0	birdwatching; bird watching
+	バートカービング		0	0	bird carving
+	バードコール		3	0	birdcall
+	バードサンクチュアリー;バードサンクチュアリ;バード・サンクチュアリー;バード・サンクチュアリ		0	0	bird sanctuary
+	バーナー		3	0	burner
+	バーバー		3	0	barber; barbershop; barber shop
+	バーバリズム		0	0	barbarism
+	バーベキュー		3	0	barbecue; BBQ
+	バーベル		3	0	barbell
+	バーボン		3	0	bourbon
+	バミューダショーツ;バーミューダショーツ;バミューダ・ショーツ;バーミューダ・ショーツ		0	0	Bermuda shorts
+	バミューダトライアングル;バーミューダトライアングル;バミューダ・トライアングル;バーミューダ・トライアングル		0	0	Bermuda Triangle
+	バーミンガム		3	0	Birmingham
+	バーモント		0	0	Vermont
+	バール		3	0	bar|crowbar
+	バーレスク		3	0	burlesque
+	バレル;バーレル		5	0	barrel
+	バーンアウトシンドローム;バーンアウト・シンドローム		3	0	burn-out syndrome
+	バイ		3	0	by|bye|bisexual
+	バイアス;バイヤス		0	0	bias
+	バイアスロン		3	0	biathlon
+	バイイングパワー		0	0	buying power
+	バイオ		2	0	bio-|biotechnology|VAIO (Sony brand-name)
+	バイオエシックス		0	0	bioethics
+	バイオエレクトロニクス		0	0	bioelectronics
+	バイオガス		0	0	biogas
+	バイオグラフィー		0	0	biography
+	バイオコンバーション		0	0	bioconversion
+	バイオコンピューター		0	0	biocomputer
+	バイオサイエンス		0	0	bioscience
+	バイオセンサー;バイオセンサ		0	0	biosensor
+	バイオチップ		0	0	biochip
+	バイオテクノロジー		3	0	biotechnology
+	バイオテレメトリー		0	0	biotelemetry
+	バイオトロン		0	0	biotron
+	バイオニクス		0	0	bionics
+	バイオハザード		0	0	biohazard
+	バイオフィードバック		0	0	biofeedback
+	バイオプシー		0	0	biopsy
+	バイオホロニクス		0	0	bioholonics
+	バイオマス		0	0	biomass
+	バイオミュージック;バイオ・ミュージック		0	0	bio music
+	バイオリアクター		0	0	bioreactor
+	バイオリズム		0	0	biorhythm
+	バイオリニスト;ヴァイオリニスト		3	0	violinist
+	バイオリン;ヴァイオリン		5	0	violin
+	バイオレーション		0	0	violation
+	バイオレット		0	0	violet
+	バイオレンス;ヴァイオレンス		0	0	violence|violent
+	バイオロジー		0	0	biology
+バイオ素子	バイオそし		0	0	bio-device
+	バイキング;ヴァイキング		3	0	Viking|smorgasbord; buffet|smorgasbord (of things); hodge-podge; wide range of something
+	バイク		5	0	motorcycle; motorbike
+	バイコロジー		0	0	bikecology; bicology
+	バイシクルモトクロス;バイシクル・モトクロス		0	0	bicycle motocross
+	バイセクシャル;バイセクシュアル		0	0	bisexual
+	バイタリティー;バイタリティ		3	0	vitality
+	バイト		5	0	part-time job; side job
+	バイトコード		0	0	byte-code
+	バイトコンパイル		0	0	byte-compile
+	バイトスワップ;バイト・スワップ		0	0	byte swap
+	バイナリ;バイナリー		0	0	binary
+	バイナリダンプ;バイナリ・ダンプ		0	0	binary dump
+	バイナリファイル;バイナリ・ファイル		0	0	binary file
+	バイノーラル		0	0	binaural
+	バイパス		3	0	bypass
+	バイブル		5	0	Bible|bible (authoritative book in a particular sphere)
+	バイブレーション;ヴァイブレーション		0	0	vibration|vibrato; trill
+	バイブレーター;バイブレータ;ヴァイブレータ;ヴァイブレーター;バイブレイター		0	0	vibrator
+	バイプレーヤー;バイプレイヤー		0	0	supporting actor
+	バイポーラ;バイポーラー		0	0	bipolar (in electronics); bi-polar
+	バイポーラデバイス;バイポーラ・デバイス		0	0	bi-polar device
+	バイメタル		0	0	bimetal
+	バイヤー		3	0	buyer
+	バイライン		0	0	by-line
+	バイリンガル		3	0	bilingual
+	バインダー		0	0	binder|clipboard|binding machine (wheat, etc.); binder
+	バインディング		0	0	binding
+	バインド		0	0	bind
+	バウサイド;バウ・サイド		3	0	bow side
+	バウムクーヘン;バームクーヘン		3	0	baumkuchen; spit cake with cross-section resembling tree rings
+	バウンド		3	0	bounce; bound
+	バカロレア		0	0	baccalaureate
+	バカンス		3	0	holidays; vacation
+	バガボンド		3	0	vagabond
+	バキューム		0	0	vacuum
+	バキュームカー;バキューム・カー		0	0	septic tank truck; honey wagon
+	バキュームクリーナー;バキューム・クリーナー		0	0	vacuum cleaner
+	バギー		3	0	all-terrain vehicle; quad bike|dune buggy; beach buggy|buggy; stroller; pushchair
+	ヴァギナ;ワギナ;バギナ		0	0	vagina
+	バクテリオファージ;バクチリオファージ		0	0	bacteriophage
+	バクテリア;バクテリヤ		3	0	bacteria; bacillus; germ
+	バグ		0	0	(computer) bug
+巴格達	バグダッド;バグダード		3	1	Baghdad (Iraq)
+	バグパイプ		0	0	bagpipe
+	バグフィックス;バグ・フィックス		0	0	bug fix
+	バグリスト;バグ・リスト		0	0	bug list
+	バグレポート;バグ・レポート		0	0	bug report
+	バケーション;ヴァケイション;ヴァケーション;バケイション		0	0	vacation
+	バケツ;バケット		5	0	bucket; pail|skip
+	バゲット;バケット		0	0	baguette; baguet
+	バザー;バザール		5	0	bazaar; bazar
+	バジェット		0	0	budget
+	バス		5	0	bus
+	バスーン		0	0	bassoon
+バスに乗る	バスにのる	5	0	0	to take the bus
+	バスク		3	0	Basque|bask
+	バスケット		5	0	basket|basketball|basket cloth
+	バスケットボール		5	0	basketball
+	バスコン		0	0	birth control|bus conversion (to campervan)
+	バスストップ;バス・ストップ		0	0	bus stop
+	バスター		3	0	fake bunt; slash bunt
+	バスタオル;バス・タオル		0	0	bath towel
+	バスタブ		0	0	bathtub
+	バスト		3	0	bust (measurement)|breasts; bosom|bust (sculpture); half-length portrait
+	バストパッド		0	0	bust pad
+	バストライン		0	0	bustline
+	バスブザー		0	0	bath buzzer
+	バスルーム		3	0	bathroom
+	バスレーン;バス・レーン		0	0	bus lane
+	バスローブ		0	0	bathrobe
+バス停	バスてい		5	0	bus stop
+バス発着場	バスはっちゃくじょう		0	0	depot
+	バズ		0	0	buzz
+	バズセッション;バズ・セッション		0	0	buzz session
+	バター		5	0	butter
+	バタークリーム		0	0	buttercream
+	バターソース;バター・ソース		0	0	butter sauce
+	バタードチャイルド;バタード・チャイルド		0	0	battered child (syndrome)
+	バタバタ;ばたばた		3	0	flapping; rattling (sound); noisily; clattering noise|commotion; kerfuffle
+	バタフライ		3	0	butterfly (swimming stroke)|G-string; gee-string
+	バタン;ばたん		3	0	bang; slam; thud; crash
+	バチェラー		0	0	bachelor
+	バチスカーフ		0	0	bathyscaphe
+	バチルス;バシラス		0	0	bacillus|pest (e.g. to society)
+	バックス;バッコス;バッカス		0	0	Bacchus (Roman god)
+	バッキング		0	0	backing
+	バッギング		0	0	bugging
+	バック		5	0	back|backing; going backwards; reversing|background; backdrop; background colour (color)|backhand|backer; supporter
+	バックアップ		3	0	backup
+	バックギャモン		0	0	backgammon
+	バックグラウンド		3	0	background
+	バックグラウンドミュージック;バックグラウンド・ミュージック		0	0	background music
+	バックコーミング;バック・コーミング		0	0	back combing
+	バックス		3	0	backs|bucks
+	バックスイング		0	0	backswing
+	バックスキン		0	0	buckskin
+	バックスクリーン;バック・スクリーン		3	0	back screen (esp. hitter's background in center field)
+	バックストレッチ		0	0	backstretch
+	バックストローク		0	0	backstroke
+	バックスピン		0	0	backspin
+	バックスペース		0	0	backspace (character)
+	バックスラッシュ		0	0	backslash (character)
+	バックチャージ;バック・チャージ		0	0	back charge
+	バックトラッキング		0	0	back-tracking
+	バックトラック		0	0	backtrack
+	バックドロップ;バック・ドロップ		0	0	belly-to-back suplex (pro wrestling move)
+	バックナンバー;バック・ナンバー		0	0	back issue (of a publication); back-number
+	バックネット;バック・ネット		3	0	backstop; back screen
+	バックハンド		3	0	backhand
+	バックバンド;バック・バンド		0	0	backing band (for singer); backup band
+	バックパッキング		0	0	backpacking
+	バックパック		0	0	backpack
+	バックファイア		0	0	backfire
+	バックプロパゲーション		0	0	back-propagation
+	バックボーン		3	0	backbone (e.g. of a network)
+	バックマージン;バック・マージン		0	0	back margin
+	バックミュージック;バック・ミュージック		0	0	background music
+	バックミラー;バック・ミラー		0	0	rearview mirror
+	バックル		0	0	buckle
+	バックレス		0	0	backless
+	バックログ		0	0	backlog
+	バッグ;バック		5	0	bag
+	バッジ;バッチ		5	0	badge
+	バッジシステム;バッジ・システム		0	0	BADGE system
+	バッターインザホール		0	0	batter in the hole
+	バッチ		0	0	batch
+	バッチサイズ;バッチ・サイズ		0	0	batch size
+	バッティング		3	0	batting (baseball, cricket, etc.)
+	バッティングアベレージ;バッティング・アベレージ		0	0	batting average
+	バッティングオーダー;バッティング・オーダー		0	0	batting order
+	バッティングケージ;バッティング・ケージ		0	0	batting cage
+	バッティングセンター;バッテイングセンター;バッティング・センター;バッテイング・センター		0	0	batting practice facility; batting practice center; batting cage
+	バッテリー;バッテリ		3	0	battery|battery; pitcher and catcher
+	バッテラ;バッテーラ;バッテレ		0	0	boat|pressed mackerel sushi
+	バット		5	0	bat (in baseball, cricket, etc.)
+	バットマン		3	0	batman
+	バッドマーク;バッド・マーク		3	0	bad mark
+	バッハ		3	0	Bach (German composer, 1685-1750)
+	バッファ;バッファー		0	0	buffer
+	バッファーストック;バッファー・ストック		0	0	buffer stock
+	バッファード		0	0	buffered
+	バッファリング		0	0	buffering
+	バッファロー		0	0	buffalo
+	バッフィー		0	0	baffy
+	バトン		3	0	baton (relay, orchestral conducting, etc.)
+	バトンガール;バトン・ガール		0	0	(female) baton twirler
+	バトンタッチ;バトン・タッチ		3	0	passing the baton (in a relay race); baton pass; baton handoff|passing the baton; handing over (a job, responsibility over something, etc.)
+	バトントワラー;バトントワーラー;バトン・トワラー;バトン・トワーラー		0	0	baton twirler
+	バトンパス;バトン・パス		0	0	baton pass; baton passing
+	バドミントン;バトミントン		3	0	badminton
+	バナー		0	0	banner|banner (graphic provided to link to site)
+	バナジウム;バナジン		0	0	vanadium (V)
+	バナナ		5	0	banana
+バナナの皮	バナナのかわ		0	0	banana peel; banana skin
+	バニーガール;バニー・ガール		0	0	bunny girl
+	バニシングクリーム;バニシング・クリーム		0	0	vanishing cream
+	バニティーケース;バニティー・ケース		0	0	vanity case
+	バニティーバッグ;バニティー・バッグ		0	0	vanity bag
+	バニラ;ヴァニラ;ワニラ		3	0	vanilla
+発条;撥条;弾機	ばね;ぜんまい=発条,撥条;はつじょう=発条,撥条;だんき=弾機;バネ		5	1	spring (e.g. coil, leaf); mainspring; power spring
+	ババロア		0	0	bavarois
+	バヒタット		0	0	HABITAT (1996 UN conference on Human Settlements)
+	バビーイン		0	0	accommodation for babies
+	バブル		3	0	bubble|bubble economy
+	バプテスト		3	0	Baptist; baptist
+バベルの塔	バベルのとう		3	0	Tower of Babel
+	バムバム		3	0	bawm bawm (phenomenon) (name of Japanese pop song)
+	バラード		3	0	ballade (narrative poetry, musical composition)|ballad (popular song)
+	バラエティ;バラエティー;ヴァラエティ;ヴァラエティー		3	0	variety
+	バラエティーショー;バラエティー・ショー		0	0	variety show
+	バラエティーストア;バラエティー・ストア		0	0	variety store
+	バラス		0	0	ballast; crushed stone, gravel, etc. used on a roadbed or railway track
+	バラスト		0	0	ballast; heavy material placed low to improve a vessel's stability|ballast; crushed stone, gravel, etc. used on a roadbed or railway track
+	バラック		3	0	barracks
+	バラライカ		0	0	balalaika
+	バラン		0	0	balun
+	バランス		5	0	balance
+	バランスオブパワー;バランス・オブ・パワー		0	0	balance of power
+	バランスシート;バランス・シート		3	0	balance sheet
+	バリア;バリアー;バリヤ;バリヤー		3	0	barrier; protective wall; bulwark|obstacle; hindrance|imaginary shield that gives one invincibility or immunity
+	バリアント;ヴァリアント		0	0	variant
+	バリウム		3	0	barium (Ba)|barium sulfate suspension
+	バリエーション;ヴァリエーション		3	0	variation
+	バリカン		3	0	barber's clippers
+	バリケード;バリケイド		3	0	barricade
+	バリスタ;バリスター		0	0	varistor|barista|barrister|ballista
+	バリトン		3	0	baritone
+	バリュー		0	0	value
+	バリューアナリシス;バリュー・アナリシス		0	0	value analysis
+	バリューエンジニアリング;バリュー・エンジニアリング		0	0	value engineering
+	バルーン		3	0	balloon
+	バルカンラバー;バルカン・ラバー		3	0	vulcanized rubber; vulcanised rubber
+	バルキー		0	0	bulky
+	バルキーセーター;バルキー・セーター		0	0	bulky sweater
+	バルクキャリア;バルクキャリアー;バルク・キャリア;バルク・キャリアー		0	0	bulk carrier; bulker
+	バルクライン;バルク・ライン		0	0	bulk line
+	バルコニー		3	0	balcony
+	バルセロナ		3	0	Barcelona (Spain)
+	バルト		3	0	Baltic
+	バルブ;ヴァルヴ		3	0	valve
+	バルブヘッド;バルブ・ヘッド		0	0	valve head
+	バレー		5	0	volleyball|valley|ballet|barré (chord in guitar technique)
+	バレーボール		5	0	volleyball
+	バレエ		5	0	ballet
+	バレリーナ		3	0	ballerina
+	バレンタイン;ヴァレンタイン		3	0	Valentine
+	バレンタインデー;ヴァレンタインデー;バレンタイン・デー;ヴァレンタイン・デー		3	0	Valentine's Day
+	バロース		0	0	browse
+	バロック		3	0	baroque
+	バロメーター;バロメータ		3	0	barometer (instrument)|measure (e.g. of one's health); indicator; index; barometer
+	バロン		0	0	baron
+	バロンデッセ		0	0	trial balloon
+	バン		3	0	bun|van (caravan)|bang|ban (esp. of a player from an online game)
+	バンアレン		0	0	Van Allen (belt)
+	バンカー;バンカ		3	0	banker|bunker
+	バンガロー		0	0	bungalow
+	バンク		3	0	bank
+晩香波;晩香坡	バンクーバー		3	1	Vancouver
+	バンケット		0	0	banquet
+盤谷	バンコク;バンコック		3	1	Bangkok (Thailand)
+	バンジョー		0	0	banjo
+	バンス		3	0	advance
+	バンタム		0	0	bantam (weight)
+	バンダナ		0	0	bandana
+	バンダリズム;ヴァンダリズム		0	0	vandalism
+	バント		3	0	bunt
+	バントアンドラン;バントエンドラン;バント・アンド・ラン;バント・エンド・ラン		0	0	bunt and run
+	バンド		3	0	band|belt
+	バンドカラー;バンド・カラー		0	0	band collar
+	バンドスコア		0	0	band-score
+	バンドネオン		0	0	bandoneon
+	バンドマン;バンド・マン		0	0	band-man (member of a musical band); bandsman
+	バンドル		0	0	bundle (of products); bundling (software with hardware)
+	バンドワゴン		0	0	bandwagon
+	バンパー		3	0	bumper
+	バンブー		0	0	bamboo
+	バンプ;ヴァンプ		0	0	vamp (woman who uses sex appeal to exploit men)|bump
+	ヴァンロゼ;バンロゼ;ヴァン・ロゼ;バン・ロゼ		0	0	rosé wine
+バ行	バぎょう		0	0	classification for Japanese verb with the dictionary form ending in "bu"; "ba" column or row of the kana syllabary
+伴天連;破天連	バテレン		0	0	padre; title for Portuguese Jesuits (in Japan in the 16th century)|Christianity; Christian
+麦酒	ばくしゅ		0	1	beer
+	ビタミン;ヴィタミン;バイタミン		5	0	vitamin
+	ビニール;ビニル;バイナル		5	0	vinyl|vinyl record
+	ビュッフェ;バフェ;バフェイ;バッフェイ		3	0	buffet; self-service meal
+	ボディー;ボディ;ボデー;バディー;バディ		3	0	body|body blow (in boxing)
+	ボランティア;ボランテァ;バランティア		3	0	volunteer
+	ワニス;バニッシュ;バーニッシュ		0	0	varnish
+慰み	なぐさみ		0	0	amusement; diversion (to pass time); pastime; recreation
+慰む	なぐさむ	5	0	0	to feel comforted; to be in good spirits; to feel better; to forget one's worries|to trifle with; to fool around with
+慰め	なぐさめ		0	0	comfort; consolation; diversion
+慰める	なぐさめる	1	5	0	to comfort; to console; to amuse
+慰安	いあん		5	0	solace; relaxation
+慰安婦	いあんふ		0	0	women working in military brothels (esp. those forced into prostitution as a form of sexual slavery by the Japanese military during WWII); comfort women
+慰謝料;慰藉料	いしゃりょう		0	0	consolation money; solatium; reparation; damages
+慰撫	いぶ		0	0	pacification; soothing
+慰問	いもん		1	0	visit to console someone; giving comfort (to the sick, injured, etc.); expressing condolences (sympathy, concern, etc.); sympathy call
+慰留	いりゅう		1	0	dissuasion (from resigning, leaving, etc.); persuading (to stay)
+慰霊祭	いれいさい		4	0	memorial service
+慰労	いろう		1	0	recognition of services
+異なる;異る	ことなる	5	6	0	to differ; to vary; to disagree
+異域	いいき		0	0	foreign lands
+異音	いおん		0	0	allophone|strange noise
+異化	いか		0	0	dissimilation|catabolism|dissimilation (phonology)|defamiliarization (artistic technique); ostranenie; alienation
+異機種	いきしゅ		0	0	heterogenous equipment; dissimilar equipment
+異義	いぎ		0	0	different meaning|different opinion
+異議	いぎ		5	0	objection; dissent; protest
+異議なく	いぎなく		0	0	without demur
+異教	いきょう		0	0	paganism; heathenism
+異郷;異境	いきょう		1	0	foreign country; foreign land; strange land; far-off land
+異形	いぎょう		0	0	fantastic; grotesque; strange-looking; suspicious-looking
+異見	いけん		0	0	different opinion; objection
+異口同音;異句同音	いくどうおん;いこうどうおん=異口同音		4	0	(saying) with one voice; unanimously; in chorus; in unison
+異国	いこく		4	0	foreign country
+異彩	いさい		1	0	conspicuousness (usu. color); prominence; distinctiveness
+異才;偉才	いさい		0	0	genius; prodigy; (person of) great talent; remarkable person
+異質	いしつ		5	0	different (quality, nature); heterogeneous
+異種	いしゅ		1	0	different kind (species, variety); heterologous; heterogenous
+異宗	いしゅう		0	0	different religion or sect
+異臭	いしゅう		1	0	offensive smell; off-flavor; off-flavour
+異称	いしょう		0	0	another name
+異象	いしょう		0	0	vision; strange phenomenon
+異常	いじょう		7	0	strangeness; abnormality; disorder
+異常高温	いじょうこうおん		0	0	abnormally high temperatures
+異常終了	いじょうしゅうりょう		0	0	abnormal termination (e.g. of a program); ABnormal END; ABEND
+異常発生	いじょうはっせい		0	0	plague
+異状	いじょう		4	0	something wrong; accident; change; abnormality
+異色	いしょく		5	0	unique; distinctive; novel; singular|different color (colour)
+異心;違心	いしん;ことごころ=異心		0	0	treachery; treacherous designs
+異人	いじん		0	0	foreigner (esp. one of European ancestry)|different person
+異数	いすう		0	0	unusual; exceptional; phenomenal
+異姓	いせい		0	0	different surname; different family name
+異性	いせい		6	0	the opposite sex|isomerism
+異性体	いせいたい		0	0	isomer; isomeric
+異星人	いせいじん		0	0	alien (from another planet)
+異説	いせつ		1	0	different view; alternative theory; dissenting view
+異存	いぞん		1	0	objection
+異体	いたい		0	0	different body
+異体字	いたいじ		0	0	variant character; variant form of a character (esp. kanji)
+異端	いたん		6	0	heresy
+異端者	いたんしゃ		0	0	heathen; heretic; pagan|nonconformist; freethinker; iconoclast; rebel
+異朝	いちょう		0	0	foreign court; foreign country
+異動	いどう		7	0	change (personnel); transfer; reshuffle
+異同	いどう		0	0	difference
+異父	いふ		0	0	different father
+異風	いふう		0	0	unusual customs
+異腹	いふく		0	0	child of a different mother
+異物	いぶつ		4	0	foreign substance; foreign body; foreign contamination; foreign material|strange object; unusual object
+異分子	いぶんし		0	0	outsider; alien elements
+異変	いへん		5	0	unusual event; strange occurrence; strange phenomenon; something abnormal
+異母	いぼ		1	0	different mother
+異方性	いほうせい		0	0	anisotropy
+異方導電フィルム	いほうどうでんフィルム		0	0	oriented conduction film
+異方導電膜	いほうどうでんまく		0	0	oriented conduction film
+異邦人	いほうじん		1	0	foreigner|stranger|gentile; goy; non-Jew
+異本	いほん		0	0	variant edition (of a book); alternative version; different manuscript|strange book; rare book; unique book
+異名	いみょう;いめい		4	0	another name; nickname; alias|synonym (taxonomy)
+異様	いよう		4	0	bizarre; strange; eccentric; odd
+異類	いるい		0	0	varieties; different kinds
+異例	いれい		5	0	exceptional; unusual; extraordinary; unprecedented
+異論	いろん		5	0	different opinion; objection
+胃洗浄;異洗浄	いせんじょう		0	0	stomach pumping; gastric irrigation; gastric lavage; gastric suction
+違和感;異和感	いわかん		5	0	uncomfortable feeling; feeling out of place; sense of discomfort|malaise; physical unease
+印	いん		0	0	stamp; seal; chop|seal impression; seal; sealing; stamp|mudra (symbolic hand gesture)|ninja hand sign|India
+印;標;証;証し	しるし		7	0	mark; sign|symbol; emblem|badge; crest; flag|evidence; proof|token (of gratitude, affection, etc.)
+印欧語族	いんおうごぞく		0	0	Indo-European languages
+印加電圧	いんかでんあつ		0	0	applied voltage
+印画	いんが		0	0	(photographic) print
+印画紙;陰画紙	いんがし		1	0	(photographic) printing paper
+印環	いんかん		0	0	signet ring (in medical contexts, e.g. signet ring cell)
+印鑑	いんかん		6	0	stamp; seal
+印鑑証明	いんかんしょうめい		0	0	certification of official registration of a seal
+印形	いんぎょう		0	0	seal; signet
+印行	いんこう		0	0	printing; publishing
+印刻	いんこく		0	0	seal engraving
+印刻師	いんこくし		0	0	seal engraver
+印材	いんざい		0	0	seal stock
+印刷	いんさつ		7	0	printing
+印刷機	いんさつき		1	0	printing press
+印刷業	いんさつぎょう		0	0	printing business
+印刷工	いんさつこう		0	0	pressman; printer
+印刷紙	いんさつし		0	0	printing paper
+印刷社	いんさつしゃ		0	0	printing company
+印刷者	いんさつしゃ		0	0	printer
+印刷術	いんさつじゅつ		0	0	printing art
+印刷所	いんさつじょ;いんさつしょ		0	0	press; print shop; printing office
+印刷人	いんさつにん		0	0	printer (person)
+印刷媒体	いんさつばいたい		0	0	print media
+印刷物;印刷もの	いんさつぶつ=印刷物;いんさつもの		0	0	printed matter
+印刷用	いんさつよう		0	0	for printing
+印紙	いんし		6	0	(revenue) stamp
+印字	いんじ		1	0	printing; typing|printed character; typed character|character(s) carved onto a seal
+印字機	いんじき		0	0	typewriter; teletype
+印璽	いんじ		0	0	imperial seal
+印綬	いんじゅ		0	0	(ribbon of) an official seal
+印書	いんしょ		0	0	typewriting
+印章	いんしょう		1	0	stamp; seal
+印象	いんしょう		7	0	impression
+印象主義	いんしょうしゅぎ		0	0	impressionism
+印象的	いんしょうてき		5	0	impressive; striking; memorable; impactful
+印象派	いんしょうは		1	0	Impressionists
+印税	いんぜい		1	0	royalty (on book)
+印相	いんぞう;いんそう		0	0	mudra; hand sign
+印池	いんち		0	0	seal stamp pad
+インド教;印度教	インドきょう		0	0	Hinduism
+インド人;印度人	インドじん		0	0	Indian
+印刀	いんとう		0	0	seal-engraving knife
+印肉	いんにく		0	0	seal stamp pad
+印判師	いんばんし		0	0	seal engraver
+印半纏;印半天	しるしばんてん		0	0	livery coat
+印譜	いんぷ		0	0	book of seals
+印本	いんぽん		0	0	printed book
+印籠;印篭	いんろう;インロー		0	0	inro; seal case; pill box; medicine case
+陰	いん		0	0	(the) negative (e.g. pole)|yin (in Chinese divination)|hidden place; unseen part; private location
+陰萎	いんい		0	0	impotence (sexual); erectile impotence
+陰画	いんが		0	0	(photographic) negative
+陰核	いんかく		0	0	clitoris
+陰気	いんき		6	0	gloomy; dismal; miserable; melancholy|spirit of yin
+陰極	いんきょく		0	0	cathode
+陰極線	いんきょくせん		0	0	cathode ray
+陰極線管	いんきょくせんかん		0	0	cathode-ray tube; CRT
+陰茎	いんけい;いんきょう		0	0	penis
+陰険	いんけん		0	0	crafty; tricky; sly; wily|sinister (look)
+陰口;蔭口;影口	かげぐち		4	0	malicious gossip; backbiting; speaking ill behind someone's back
+陰惨	いんさん		0	0	sadness and gloom
+陰湿	いんしつ		1	0	malicious; spiteful; vicious; wicked|shady and damp
+陰唇	いんしん		0	0	the labium; labia
+陰性	いんせい		1	0	negative
+陰性反応	いんせいはんのう		0	0	negative reaction (in patient)
+陰晴	いんせい		0	0	unsettled (fine and cloudy) weather
+陰膳	かげぜん		0	0	tray for absent one
+陰電気	いんでんき		0	0	negative (static) charge; negative electric charge; (sometimes called "negative electricity")
+陰電子	いんでんし		0	0	electron
+陰徳	いんとく		0	0	secret charity
+陰日向	かげひなた		0	0	double-faced
+陰嚢;陰囊	いんのう;ふぐり		0	0	scrotum; testicles; scrotal
+陰部	いんぶ		0	0	the genital area
+陰文	いんぶん		0	0	lettering of an engraving
+陰弁慶	かげべんけい		0	0	lion at home but weakling elsewhere
+陰謀;隠謀	いんぼう		4	0	plot; intrigue; scheme|conspiracy; agreement between two or more people to commit an unlawful act
+陰毛	いんもう		0	0	pubic hair
+陰門	いんもん		0	0	vulva
+陰陽道	おんみょうどう;おんようどう		0	0	Onmyōdō; way of Yin and Yang; occult divination system based on the Taoist theory of the five elements
+陰暦	いんれき		0	0	lunar calendar
+陰鬱;陰うつ;陰欝	いんうつ		0	0	gloomy; melancholy; dreary; depressed
+隠蔽;隠ぺい;陰蔽	いんぺい		0	0	concealment; suppression; hiding
+化けの皮;化の皮	ばけのかわ		0	0	masking one's true character; disguise; sheep's clothing
+化けの皮を剥ぐ;化けの皮をはぐ	ばけのかわをはぐ	5	0	0	to unmask (someone's true nature)
+化ける	ばける	1	6	0	to take the form of (esp. in ref. to a spirit, fox, raccoon dog, etc.); to assume the shape of; to turn oneself into; to transform oneself into|to disguise oneself as|to change radically; to metamorphose|to improve unexpectedly and dramatically (esp. of an actor, artist, rikishi, etc.)
+化けチェック	ばけチェック		0	0	parity check (data, memory, etc.)
+化学	かがく;ばけがく		7	0	chemistry
+何れにしても;孰れにしても	いずれにしても		0	1	anyhow; at all events; in any case; either way
+何方;孰方	どちら;どっち;いずかた;いずち;どち;いずし;なにざま		5	1	which way; which direction; where|which one (esp. of two alternatives)|who
+壊滅;潰滅	かいめつ		4	0	destruction; annihilation; devastation; catastrophe
+壊乱;潰乱	かいらん		0	0	corruption (of order, customs, etc.)|to fall apart (organization, system, etc.)
+灰	はい		5	0	ash; ashes
+灰になる	はいになる	5	0	0	to be reduced to ashes; to be cremated
+灰の水曜日	はいのすいようび		0	0	Ash Wednesday
+灰押さえ	はいおさえ		0	0	ash leveler (use in a brazier)
+灰押し	はいおし		0	0	ash leveler (use in a brazier)
+灰殻	はいがら		0	0	ashes
+灰均し	はいならし		0	0	ash leveler
+灰皿	はいざら		6	0	ashtray
+灰受け	はいうけ		0	0	ash pan; ash tray
+灰汁	あく;アク		0	1	lye|harsh taste; bitter taste; alkaline taste; astringency|scum (on a soup, broth etc.)|(excessive) self-assertiveness; strong individuality; strong idiosyncrasy
+灰色	はいいろ;かいしょく		6	0	grey; gray; ashen
+灰神楽;灰かぐら	はいかぐら		0	0	cloud of ashes (caused by pouring water on a fire)
+灰塵	かいじん		0	0	ashes and dust
+灰吹き	はいふき		0	0	bamboo (tobacco) ash receptacle
+灰青色	はいせいしょく		0	0	grayish blue; greyish blue
+灰汁洗い;あく洗い;灰洗い	あくあらい		0	0	scouring; washing vegetables in lye
+灰塗れ	はいまみれ		0	0	covered with ashes
+灰土	かいど;はいつち		0	0	ashes and earth; poor volcanic soil
+灰白	かいはく		0	0	gray; grey; griseous
+灰白質	かいはくしつ		0	0	gray matter; grey matter
+灰白色	かいはくしょく		0	0	grayish white; greyish white
+灰分	かいぶん		0	0	ash|(nutritional) mineral content
+灰落とし;灰落し	はいおとし		0	0	ash tray; ash pit
+灰緑色	かいりょくしょく		0	0	greenish gray; greenish grey
+灰燼	かいじん		0	0	ash; embers; complete destruction
+灰篩	はいふるい		0	0	ash strainer
+恰も;宛も	あたかも;あだかも		5	1	as if; as it were; as though|right then; just then; at that moment
+恰も好し;恰もよし;あたかも好し	あたかもよし		0	0	luckily; fortunately
+恰幅;格幅	かっぷく		0	0	physique; bodily build
+痂せる;悴せる;忰せる	かせる	1	0	0	to dry up; to scab; to slough|to be poisoned (with lacquer)
+翰長	かんちょう		0	0	Cabinet (Chief) Secretary
+翰墨	かんぼく		0	0	brush and ink; writing; drawing
+翰林	かんりん		0	0	literary circles
+翰林院	かんりんいん		0	0	academy; institute
+議案	ぎあん		4	0	legislative bill; measure|agenda item
+議員	ぎいん		7	0	member of an assembly; member of the Diet; member of parliament; member of Congress
+議院	ぎいん		5	0	parliament; congress; diet|house (of parliament, etc.); chamber
+議会	ぎかい		7	0	congress; parliament; diet; legislative assembly
+議決	ぎけつ		7	0	resolution; decision; vote
+議決権	ぎけつけん		0	0	voting right
+議士	ぎし		0	0	councillor; councilor; legislator
+議事	ぎじ		4	0	proceedings (e.g. parliament, congress); business (of the day)
+議事堂	ぎじどう		4	0	assembly hall; parliament house; diet building; capitol
+議事録	ぎじろく		4	0	record of proceedings; minutes
+議場	ぎじょう		5	0	assembly hall; the House
+議席	ぎせき		5	0	parliamentary seat
+議題	ぎだい		7	0	topic of discussion; agenda
+議長	ぎちょう		7	0	chair; chairman; chairperson; speaker (of an assembly)
+議定	ぎてい;ぎじょう		0	0	agreement
+議論	ぎろん		7	0	argument; discussion; dispute; controversy
+詰まらせる	つまらせる	1	4	0	to clog; to block; to choke up; to jam
+詰まる	つまる	5	6	0	to be packed (with); to be full (space, schedule, etc.)|to be blocked (road, pipe, nose, etc.); to be clogged; to be plugged up|to shorten (width, interval, etc.); to shrink (shirt, word form, etc.); to narrow|to be at a loss; to be hard pressed|to end up; to be settled
+詰む	つむ	5	1	0	to become fine (of fabric)|to be checkmated|to be hard pressed; to be at a loss; to reach the limits
+詰め;詰	つめ;づめ		0	0	stuffing; packing|end (esp. the foot of a bridge)|lowest-ranking guest at tea ceremony|tea master|endgame (esp. in shogi or used figuratively)
+詰める	つめる	1	5	0	to stuff into; to jam; to cram; to pack|to shorten; to move closer together|to reduce (spending); to conserve|to focus intently on; to strain oneself to do|to go through thoroughly; to work out (details); to bring to a conclusion; to wind up
+詰め掛ける;詰掛ける;詰めかける	つめかける	1	1	0	to crowd (a house); to throng to (a door)
+詰め寄る;詰めよる;詰寄る	つめよる	5	1	0	to draw near; to draw closer|to press (e.g. for an answer); to hound
+詰め合わせる;詰め合せる;詰合わせる;詰合せる	つめあわせる	1	0	0	to pack an assortment of goods, etc.
+詰め込む;つめ込む;詰込む	つめこむ	5	1	0	to cram; to stuff; to jam; to squeeze
+詰る	なじる	5	0	1	to rebuke; to scold; to tell off; to find fault|to question persistently (in order to criticize or find fault with somebody)
+詰問	きつもん		1	0	cross-examination; close questioning; demanding an explanation
+仰ぎ見る;仰見る;あおぎ見る	あおぎみる	1	0	0	to look upwards; to look up
+仰ぎ奉る;仰奉る	あおぎたてまつる	5	0	0	to look up
+仰ぎ望み	あおぎのぞみ		0	0	look to (for help); look up to; reverence
+仰ぐ	あおぐ	5	6	0	to look up (at)|to look up to; to respect; to revere|to ask for (e.g. guidance); to seek; to turn to (someone) for|to depend on; to rely on|to gulp down; to quaff; to drink
+仰け反る;のけ反る;仰けぞる;仰反る	のけぞる	5	0	1	to bend backwards; to bend oneself back|to be taken aback
+仰せ	おおせ		0	0	order (from one's superior); command|what you say; (someone's) words
+仰せられる	おおせられる	1	0	0	to say; to state
+仰せつかる;仰せ付かる	おおせつかる	5	0	0	to be ordered (to do); to be charged with (a duty); to be assigned (a job)
+仰せ付ける;仰せつける	おおせつける	1	0	0	to command; to order; to tell (to do); to appoint (to the post of)
+仰る;仰有る;仰しゃる;仰っしゃる	おっしゃる	5	3	1	to say; to speak; to tell; to talk
+仰のく	あおのく	5	0	0	to look up
+仰のける	あおのける	1	0	0	to turn up (one's face or a card)
+おっしゃる通り;仰るとおり;仰る通り	おっしゃるとおり		0	0	I agree with you; it is as (someone) says
+仰臥	ぎょうが		0	0	lying on one's back; lying face upward; lying supine
+仰角	ぎょうかく		0	0	angle of elevation
+仰向け;あお向け;仰むけ	あおむけ		6	0	facing upward
+仰山	ぎょうさん		0	0	a lot; plenty; abundant; great many|exaggerated; grandiose
+仰視	ぎょうし		0	0	looking up to; revering
+仰天	ぎょうてん		1	0	being amazed; being horrified; being taken aback
+仰望	ぎょうぼう		0	0	look to (for help); look up to; reverence
+仰け様	のけざま;のけさま		0	1	being on one's back
+繰り越す;繰越す	くりこす	5	0	0	to carry forward (i.e. on a balance sheet); to transfer
+繰り延べ;繰延べ	くりのべ		4	0	postponement
+繰り延べる;繰延べる	くりのべる	1	1	0	to postpone; to defer; to reschedule
+繰り下げる;繰下げる	くりさげる	1	1	0	to defer; to postpone; to move down
+繰り広げる;繰広げる;繰り拡げる;繰拡げる	くりひろげる	1	4	0	to unfold; to unroll; to open
+繰り合わす;繰合わす	くりあわす	5	0	0	to make time; to arrange matters
+繰り込み;繰込み	くりこみ		0	1	renormalisation; renormalization
+繰り込み群;繰込み群	くりこみぐん		0	0	renormalisation group; renormalization group
+繰り出す;繰出す;くり出す	くりだす	5	4	0	to draw (a thread); to let out (e.g. a rope)|to head out as a group; to set out in large numbers; to flock; to sally forth|to send out one after another; to dispatch|to lunge; to unleash
+繰り上げる;繰上げる	くりあげる	1	4	0	to move up; to advance
+繰り返し;くり返し;繰返し	くりかえし		5	0	repetition; repeat; reiteration; iteration|repeatedly
+繰り返し符号;繰返し符号	くりかえしふごう		0	0	repetition symbol; repetition of the previous character
+繰り返す;くり返す;繰りかえす;繰返す	くりかえす	5	7	0	to repeat; to do something over again
+繰る	くる	5	1	0	to reel; to wind; to spin (thread)|to turn (pages); to flip through (a book); to leaf through (a book); to consult (a dictionary)|to count (e.g. the days)|to open one-by-one; to close one-by-one (e.g. shutters)
+鍵;鑰	かぎ;カギ		6	0	key|lock|key (to a problem); clue
+腰	こし;コシ		7	0	lower back; waist; hips; lumbar region|body (of hair, noodle, paper, etc.); resilience; spring
+腰掛ける;腰かける;腰掛る	こしかける	1	6	0	to sit (down)
+腰を下ろす;腰をおろす;腰を降ろす;腰を下す	こしをおろす	5	0	0	to sit down
+腰掛け;腰掛;腰かけ	こしかけ		6	0	seat; bench|temporary job while looking for a better job or until one marries
+腰巻き;腰巻	こしまき		0	0	loincloth; waistcloth; kimono underskirt
+腰元	こしもと		0	0	chamber maid; female servant|area around the hips; waist area
+腰骨	こしぼね		0	0	hipbone; innominate bone|fortitude; perseverance; endurance; persistence
+腰折れ;腰折	こしおれ		0	0	bad poem; my humble poem|stooped over (e.g. old people); bowed|stalling; having a relapse
+腰帯	こしおび		0	0	waist band; girdle; sash
+腰痛	ようつう		5	0	lower back (or hip) pain; lumbago
+腰湯	こしゆ		0	0	sitz bath; hip bath
+腰抜け	こしぬけ		0	0	coward
+腰布	こしぬの		0	0	loincloth
+腰部	ようぶ		1	0	loins; hips; pelvic region; waist
+困らせる	こまらせる	1	0	0	to trouble with questions; to embarrass; to put out; to put on the spot
+困り果てる;困りはてる	こまりはてる	1	4	0	to be at a complete loss; to be without recourse; to be completely stymied; to have absolutely no idea what to do
+困り者	こまりもの		0	0	good-for-nothing; scapegrace; nuisance; trouble
+困りきる;困り切る	こまりきる	5	0	0	to be greatly perplexed; to be at a loss; to be sorely troubled; to be greatly embarrassed
+困る	こまる	5	6	0	to be troubled; to have difficulty; to be in a fix; to be at a loss|to be bothered; to be inconvenienced; to be annoyed|to be badly off; to be hard up; to be in straitened circumstances
+困窮	こんきゅう		1	0	poverty; need; destitution|having great difficulty with; struggling greatly with; being in distress
+困苦	こんく		0	0	privation; hardship
+困難	こんなん		7	0	difficulty; hardship; trouble; distress|infeasibility; inability (to carry out)
+困惑	こんわく		6	0	bewilderment; perplexity; embarrassment; discomfiture
+困憊	こんぱい		0	0	exhaustion; fatigue
+散ける	ばらける	1	0	0	to come apart; to unravel; to come loose; to become disarrayed (e.g. hair)
+殊に;異に	ことに		5	0	especially; particularly; unusually; above all
+述べる;宣べる;陳べる	のべる	1	6	0	to state; to express; to mention
+述懐	じゅっかい		1	0	speaking about (one's thoughts, memories, etc.); relating (one's feelings, reminiscences, etc.); recollection; reminiscence
+述語	じゅつご		0	0	predicate
+述部	じゅつぶ		0	0	predicate
+女神;陰神;妻神	めがみ;じょしん=女神;おんながみ=女神;いんしん=陰神		4	0	goddess; female deity
+称	しょう		0	0	name; title; designation|fame; reputation
+称える;讃える;賛える	たたえる	1	0	0	to extol; to give praise
+称える	となえる	1	0	0	to assume the name of
+称する	しょうする	s	6	0	to take the name of; to call oneself|to pretend; to feign; to purport
+称号	しょうごう		4	0	title; name; degree
+冗員;剰員	じょういん		0	0	supernumerary; superfluous staff; excess personnel|useless staff
+剰費	じょうひ		0	0	unnecessary expenses
+剰余	じょうよ		0	0	surplus; balance; remainder|remainder
+剰余金	じょうよきん		1	0	surplus; balance
+場	ば		5	0	place; spot; space|field; discipline; sphere; realm|occasion; situation|scene (of a play, movie, etc.)|session (of the stock market)
+場違い;場ちがい	ばちがい		5	0	out-of-place; inappropriate; sticking out like a sore thumb
+場合	ばあい		7	0	case; situation
+場合によって	ばあいによって		0	0	depending on the situation; should time and circumstances permit
+場合による	ばあいによる	5	0	0	to depend (on the situation); to be handled case by case
+場合を除き	ばあいをのぞき		0	0	excluding the case when; when not
+場所	ばしょ		7	0	place; location; spot; position|room; space|basho; wrestling tournament
+場所柄	ばしょがら		0	0	character of a place; situation; location; occasion
+場所柄弁えず	ばしょがらわきまえず		0	0	not in keeping with the occasion
+場末	ばすえ		1	0	outskirts (of a town); run-down district
+場味	ばあじ		0	0	market sentiment
+場面	ばめん		7	0	scene; setting; place (where something happens); scenario|scene (in a movie, play); shot|state of the market
+衰える	おとろえる	1	6	0	to become weak; to decline; to wear; to abate
+衰え果てる	おとろえはてる	1	0	0	to be utterly spent or crushed
+衰運	すいうん		0	0	declining fortunes
+衰躯	すいく		0	0	emaciated body
+衰残	すいざん		0	0	emaciated; worn-out
+衰死	すいし		0	0	becoming emaciated and die; wither away
+衰弱	すいじゃく		4	0	weakness; debility; breakdown; prostration
+衰色	すいしょく		0	0	fading color; fading colour; fading beauty
+衰世	すいせい		0	0	this decadent world
+衰勢	すいせい		0	0	downward tendency; decay; decline
+衰退;衰頽	すいたい		4	0	decline; degeneration; decay; waning
+衰兆	すいちょう		0	0	signs of decline
+衰微	すいび		0	0	decline; decay; ebb
+衰幣	すいへい		0	0	decline
+衰亡	すいぼう		0	0	decline and fall; ruin; downfall; collapse
+衰耗	すいもう		0	0	weaken and decline
+数える;算える	かぞえる	1	6	0	to count; to enumerate
+数え込む	かぞえこむ	5	0	0	to number among
+数え上げる	かぞえあげる	1	0	0	to count up; to enumerate
+数え切れない;数えきれない	かぞえきれない	i	1	0	countless; incalculable
+数に入れる	かずにいれる	1	0	0	to count; to include in the number
+数の子;鯑;かずの子	かずのこ		0	0	herring roe
+数億年	すうおくねん		4	0	several hundred million years
+数回	すうかい		3	0	several times; a few times
+数学	すうがく		7	0	mathematics; arithmetic
+数学的帰納法	すうがくてききのうほう		0	0	mathematical induction
+数奇	すうき;さっき		1	0	misfortune; adverse fortune; hapless fate|checkered (life, career, etc.); varied; eventful; dramatic
+数寄;数奇	すき		1	0	refined taste; elegant pursuits
+数係数	すうけいすう		0	0	coefficient
+数個	すうこ		4	0	several (objects, usu. from two to six)
+数冊	すうさつ		0	0	several volumes (books)
+数詞	すうし		0	0	numeral
+数字	すうじ		7	0	numeral; figure; digit; numeric character
+数式	すうしき		1	0	numerical formula
+数珠	じゅず;ずず;じゅじゅ		1	0	rosary; string of prayer beads
+数人	すうにん		3	0	several people; a few people
+数隻	すうせき		0	0	several (boats)
+数隻の船	すうせきのふね		0	0	several boats
+数千	すうせん		4	0	thousands; several thousand
+数多	あまた;すうた		0	1	many; a lot; much; multitude
+数多く	かずおおく		5	0	in great numbers
+数値	すうち		7	0	numerical value; numerics|reading (on a meter, etc.)
+数値計算	すうちけいさん		0	0	numeric operation; numeric calculation
+数値制御	すうちせいぎょ		0	0	numerical control; NC
+数値目標	すうちもくひょう		0	0	target value; target amount
+数日	すうじつ		5	0	few days
+数日間	すうじつかん		0	0	several day period
+数日後	すうじつご		0	0	several days later
+数年	すうねん		3	0	several years; a few years
+数匹	すうひき		0	0	several animals
+数百	すうひゃく		5	0	several hundreds
+数表示	すうひょうじ		0	0	numeral
+数秒	すうびょう		0	0	several seconds
+数枚	すうまい		0	0	several sheets (flat objects)
+数名	すうめい		0	0	several people
+数理	すうり		1	0	mathematical principle; mathematics|arithmetic; figures; accounts
+数理論理学	すうりろんりがく		0	0	mathematical logic
+数量	すうりょう		7	0	quantity; volume; amount
+数列	すうれつ		0	0	progression; sequence
+声;聲	こえ		7	0	voice|singing (of a bird); chirping (of an insect); hoot|voice; opinion (as expressed in words); view; wish|sound|sense (of something's arrival); feeling
+声を立てる	こえをたてる	1	0	0	to let out a cry; to shout
+声援	せいえん		5	0	(shout of) encouragement; cheering; rooting; support
+声楽	せいがく		5	0	vocal music
+声楽家	せいがくか		0	0	vocalist
+声高	こわだか		4	0	loud (of a voice)
+声色	こわいろ		1	0	tone of voice|mimicry; imitative voice
+声帯	せいたい		1	0	vocal cords
+声変わり	こえがわり		0	0	change of voice (during puberty); break of voice
+声望	せいぼう		0	0	fame; popularity; reputation
+声明	せいめい		7	0	declaration; statement; proclamation
+声紋	せいもん		1	0	voiceprint
+声門	せいもん		0	0	glottis
+声優	せいゆう		1	0	voice actor or actress (radio, animation, etc.)
+祖母	そぼ;ばば;おおば;おば;うば		7	0	grandmother
+走り	はしり		5	0	running|gliding|first (harvest) of the season|beginning; start|kitchen sink
+走り回る;走りまわる	はしりまわる	5	1	0	to run around
+走り去る	はしりさる	5	1	0	to run away; to run off
+走り高跳び;走高跳	はしりたかとび		4	0	running high jump
+走り込む;走りこむ	はしりこむ	5	0	0	to run into (room, building, etc.)|to go for long training runs
+走り使い	はしりづかい		0	0	errand runner
+走り出す;走りだす	はしりだす	5	4	0	to begin to run; to start running; to break into a run
+走り書き;走書き;走り書	はしりがき		1	0	scribbling; scrawl; hasty writing
+走り続ける	はしりつづける	1	0	0	to keep running
+走り抜く	はしりぬく	5	0	0	to outrun; to run through to the end
+走り抜ける;走りぬける	はしりぬける	1	0	0	to run through; to run past
+走り幅跳び;走幅跳	はしりはばとび		4	0	running long jump
+走る;奔る;趨る	はしる	5	7	0	to run|to run (of a vehicle); to drive; to travel; to move|to rush (to); to dash; to race|to retreat; to flee; to defect (to)|to run away; to abscond; to elope
+走行	そうこう		5	0	running (of a car, bus, etc.); traveling; travelling|running (of a program)
+走行可能	そうこうかのう		0	0	executable; movable
+走行距離	そうこうきょり		0	0	distance travelled; mileage
+走行時間	そうこうじかん		0	0	journey time; travelling time; travel time; transit time
+走査	そうさ		1	0	scanning (e.g. TV); traversal
+走査線	そうさせん		0	0	scan line (e.g. TV)
+走者	そうしゃ		5	0	runner|base runner
+走路	そうろ		0	0	race track; course; express trail
+惰力;堕力	だりょく		0	0	inertia; momentum|force of habit
+惰気	だき		0	0	indolence; listlessness
+惰性	だせい		1	0	inertia|force of habit
+惰眠	だみん		0	0	idle slumber|indolence; inactivity
+泰西	たいせい		0	0	the Occident; the West
+泰西名画	たいせいめいが		0	0	Western painting
+泰然	たいぜん		1	0	calm; composed; self-possessed; firm
+泰然自若	たいぜんじじゃく		0	0	having presence of mind; self-possessed; imperturbable; calm and self-possessed
+台	だい		7	0	stand; rack; table; bench|support; holder; rack|counter for machines, incl. vehicles|setting (e.g. in jewellery)|level (e.g. price level); range (e.g. after physical units); period (of time, e.g. a decade of one's life)
+台下	だいか		0	0	your honor (honour); his (or her) honor (honour)
+台顔	たいがん;だいがん		0	0	your face
+台形	だいけい		1	0	trapezium; trapezoid
+台座	だいざ		1	0	pedestal
+台紙	だいし		1	0	backing paper (for a photo, painting, etc.); mat; mount
+台詞回し;セリフ回し;台詞まわし;せりふ回し	せりふまわし=台詞回し,台詞まわし,せりふ回し;セリフまわし=セリフ回し		0	0	theatrical elocution
+台車	だいしゃ		4	0	platform truck; hand truck; trolley; dolly|(railway) truck; bogie; flatcar; wagon
+台所;臺處	だいどころ;だいどこ		7	0	kitchen|financial situation
+台所道具	だいどころどうぐ		0	0	kitchen utensils
+台所用品	だいどころようひん		0	0	kitchenware
+台場	だいば		1	0	fort; battery
+台尻	だいじり		0	0	butt of a gun
+台数	だいすう		0	0	number of large objects such as cars, computers, etc.
+台石	だいいし		0	0	stone pedestal
+台地	だいち		4	0	plateau; tableland; eminence
+台帳	だいちょう		4	0	account book; ledger; register
+台頭;擡頭	たいとう		5	0	rise (e.g. of a movement); emergence; rearing one's head; gaining prominence
+台ばかり;台秤	だいばかり		0	0	platform scales; weighing platform
+台風眼	たいふうがん		0	0	eye of a typhoon
+台本	だいほん		5	0	script; libretto; scenario
+台無し;台なし;臺なし;臺無し	だいなし		6	0	mess; spoiled; spoilt; (come to) nothing
+台無しにする;台なしにする	だいなしにする	s	0	0	to spoil; to ruin; to destroy; to make a mess of
+台名	たいめい		0	0	command of a shogun or a high official
+台木;砧木	だいぎ		0	0	stock (in grafting)|wood used as a platform (or base, etc.); block (i.e. chopping block); (gun) stock; unworked block of wood
+台覧	たいらん		0	0	inspection by the empress or the crown prince
+台臨	たいりん		0	0	visit by the empress or the crown prince
+台輪	だいわ		0	0	architrave
+台湾;台灣;臺灣	たいわん		5	0	Taiwan
+台湾海峡	たいわんかいきょう		0	0	Straits of Taiwan
+台湾人	たいわんじん		0	0	Taiwanese person; Taiwanese people
+丁度;恰度	ちょうど		5	1	exactly; precisely; just; right|as if; as though; quite
+潰す	つぶす	5	5	0	to smash; to crush; to flatten|to shut down; to put out of business; to force (a company) to close up shop|to wreck; to break; to block; to thwart|to butcher; to slaughter; to kill (livestock, for food)|to kill (time); to while away (the time); to use up (one's time)
+潰れる	つぶれる	1	5	0	to be crushed; to be smashed; to be broken; to collapse|to become useless; to cease functioning; to be wasted (e.g. time)|to go bankrupt; to go out of business; to fail
+唐辛子;唐芥子;蕃椒	とうがらし;とんがらし=唐辛子;ばんしょう=蕃椒;トウガラシ		6	0	capsicum (Capsicum annuum, esp. the cultivated chili peppers); chili pepper (chile, chilli); cayenne; red pepper|shichimi pepper
+尿	にょう;ゆばり;いばり;ゆまり;ばり;しい;しし;しと		4	0	urine
+播州	ばんしゅう		0	0	old name for part of Hyogo prefecture
+婆;婆あ	ばば=婆;ばばあ;ババ;ババア;ばばー;ババー		1	1	old woman|joker (card)|hag; bitch
+ババ抜き;ばば抜き;婆抜き	ババぬき=ババ抜き;ばばぬき=ばば抜き,婆抜き		0	0	old maid (card game)|living without one's mother-in-law
+罵声	ばせい		0	0	shout of abuse; jeers; boos
+罵倒	ばとう		0	0	(verbal) abuse; denunciation; disparagement; vilification
+芭蕉	ばしょう;バショウ		0	1	Japanese fiber banana (Musa basjoo)
+馬脚	ばきゃく		0	0	horse's legs|stage actor who plays the role of a horse's legs
+馬具	ばぐ		1	0	horse tack; horse gear; harness
+馬耳東風	ばじとうふう		0	0	utter indifference; talking to the wall; praying to deaf ears
+馬鹿げた	ばかげた;バカげた		0	0	absurd; foolish
+馬鹿にする	ばかにする;バカにする	s	0	0	to make fun of; to look down on; to make light of
+馬鹿にならない	ばかにならない;バカにならない		0	1	something not insignificant; not to be sneezed at
+馬鹿にできない;馬鹿に出来ない	ばかにできない;バカにできない		0	0	someone (something) not to be trifled with
+馬鹿は死ななきゃ治らない;バカは死ななきゃ治らない	ばかはしななきゃなおらない=馬鹿は死ななきゃ治らない;バカはしななきゃなおらない=バカは死ななきゃ治らない		0	0	once a fool, always a fool; idiots will only be cured when they die
+馬鹿も一芸	ばかもいちげい		0	0	even a fool has one talent
+馬鹿を見る;バカを見る;ばかを見る	ばかをみる=馬鹿を見る,ばかを見る;バカをみる=バカを見る	1	0	0	to feel like an idiot; to make a fool of yourself
+馬鹿者;バカ者;ばか者	ばかもの=馬鹿者,ばか者;バカもの=バカ者;バカモノ		0	0	moron; idiot; stupid person
+バカ受け;馬鹿受け	バカうけ=バカ受け;ばかうけ=馬鹿受け		0	0	ridiculously good reception; being extremely well-received
+バカ正直;馬鹿正直;ばか正直	バカしょうじき=バカ正直;ばかしょうじき=馬鹿正直,ばか正直		0	0	honest to a fault; foolishly honest; naively honest
+馬鹿馬鹿しい	ばかばかしい;バカバカしい	i	0	1	absurd; ridiculous; silly; ludicrous
+馬鹿野郎;バカ野郎;馬鹿やろう;ばか野郎	ばかやろう=馬鹿野郎,馬鹿やろう,ばか野郎;バカやろう=バカ野郎;バカヤロー;バカヤロウ		0	0	goddamn idiot; moron; nitwit
+馬鹿力;バカ力;ばか力	ばかぢから=馬鹿力,ばか力;バカぢから=バカ力		0	0	great physical power; animal strength
+バカ話;馬鹿話;ばか話	バカはなし=バカ話;ばかばなし=馬鹿話,ばか話		0	0	foolish talk
+馬車	ばしゃ;うまぐるま		4	0	coach (horse-drawn); carriage; wagon; cart
+馬術	ばじゅつ		1	0	horsemanship; equestrian art; (art of) riding
+馬丁	ばてい		0	0	stable boy; stable hand; groom
+馬頭	ばとう		1	0	Hayagriva; Horsehead (tantric Buddhist deity)
+馬肉	ばにく		1	0	horsemeat
+馬匹	ばひつ		0	0	horses
+馬面	うまづら;ばめん;うまがお		0	0	long thin face|Black Scraper (fish)
+馬力	ばりき		1	0	horsepower; hp|energy; vitality; vigour
+輩;原;儕	ばら		0	0	suffixed to words indicating a class of people to create a plural (esp. in impolite contexts)
+倍	ばい		7	0	twice; double|times; -fold|1-nth; 1 to n; 1 in n
+倍にする	ばいにする	s	0	0	to double
+倍音	ばいおん		0	0	overtone; harmonic
+倍加	ばいか		1	0	doubling
+倍額	ばいがく		1	0	double amount
+倍旧	ばいきゅう		0	0	redoubled; increased
+倍数	ばいすう		0	0	multiple
+倍精度	ばいせいど		0	0	double-precision
+倍増	ばいぞう		6	0	double
+倍増し	ばいまし		0	0	doubling
+倍大	ばいだい		0	0	double size
+倍率	ばいりつ		7	0	magnification; leverage; amplification; scaling factor|competitiveness rating (e.g. for university entrance); applicant-to-acceptance ratio
+培養	ばいよう		4	0	cultivation; nurture; culture
+培養液	ばいようえき		0	0	culture fluid; culture solution; broth
+媒介	ばいかい		1	0	mediation; agency; serving as a medium; acting as an intermediary|carrying (germs, diseases, etc.); transmission|mediation
+媒介物	ばいかいぶつ		0	0	medium; agency; carrier; vehicle
+媒質	ばいしつ		0	0	medium (for carrying energy waves); transmission medium
+媒酌;媒妁	ばいしゃく		1	0	matchmaking; acting as a go-between
+媒酌人;媒妁人	ばいしゃくにん		0	0	matchmaker; go-between
+媒染剤	ばいせんざい		0	0	mordant
+媒体	ばいたい		6	0	medium; media
+媒体終端	ばいたいしゅうたん		0	0	end of medium; EM
+梅雨期	ばいうき		0	0	rainy season
+梅花	ばいか		1	0	ume (plum) blossoms
+梅林	ばいりん		1	0	ume (plum) grove
+煤煙;ばい煙;煤烟	ばいえん		0	0	dirty smoke; soot and smoke
+買収	ばいしゅう		7	0	acquisition (esp. corporate); buy-out; takeover; purchase|bribery; buying off; corruption
+売却	ばいきゃく		5	0	selling off; disposal by sale; sale
+売国	ばいこく		0	0	selling out one's country; betraying one's country; treason
+売国奴	ばいこくど		1	0	traitor (to one's country); quisling
+売女	ばいた		0	1	prostitute; whore|tramp; floozy; slut
+売笑婦	ばいしょうふ		0	0	prostitute
+売店	ばいてん		6	0	stand; stall; booth; kiosk
+売買	ばいばい		7	0	trade; buying and selling; trafficking (e.g. of humans, arms, drugs); dealing
+売買高	ばいばいだか		1	0	sales amount; sales volume
+売卜	ばいぼく		0	0	fortunetelling (as an occupation)
+売名	ばいめい		1	0	self-advertisement
+売約	ばいやく		0	0	sales contract
+売約済み	ばいやくすみ		0	0	Sold (typically a sign on something that has already been sold)
+賠償	ばいしょう		7	0	compensation; reparations; indemnity; damages
+賠償金	ばいしょうきん		4	0	indemnities; reparations
+賠責	ばいせき		0	0	liability insurance
+陪食	ばいしょく		0	0	dining with one's superior; dining with one's superiors
+陪審	ばいしん		5	0	jury
+陪審員	ばいしんいん		0	0	juror; juryman
+陪席	ばいせき		0	0	sitting with one's superior; in attendance
+博徒	ばくと		1	0	gambler
+博奕宿	ばくちやど		0	0	gambling den
+曝書	ばくしょ		0	0	airing of books
+漠然;ばく然	ばくぜん		6	0	vague; obscure; indistinct; hazy
+爆撃	ばくげき		7	0	bombing (raid)
+爆撃機	ばくげきき		0	0	bomber (aircraft)
+爆砕	ばくさい		0	0	blasting
+爆死	ばくし		1	0	death from explosion; death from bombing|bombing (in sales); flopping
+爆笑	ばくしょう		4	0	roar of laughter (from multiple people); burst of laughter; uproarious laughter|laughing hard (by a single person)
+爆心地	ばくしんち		0	0	centre of explosion; center of explosion; hypocentre; hypocenter
+爆弾	ばくだん;バクダン		7	0	bomb|alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)
+爆竹	ばくちく		4	0	firecracker
+爆沈	ばくちん		0	0	blowing up and sinking
+爆破	ばくは		5	0	destructive blast; blowing up; explosion
+爆発	ばくはつ		7	0	explosion; detonation; eruption|eruption (of discontent, etc.); outburst; outpouring
+爆発管	ばくはつかん		0	0	detonator
+爆発性	ばくはつせい		0	0	explosiveness; explosivity; explosibility
+爆発的	ばくはつてき		0	0	explosive|sudden and dramatic (of an increase in sales, popularity, etc.); explosive; rapid; abrupt
+爆発物	ばくはつぶつ		0	0	explosive (material)
+爆発力	ばくはつりょく		0	0	explosive power
+爆風	ばくふう		1	0	bomb blast; blast (from an explosion); shock wave
+爆薬	ばくやく		1	0	explosive; blasting powder
+爆雷	ばくらい		0	0	depth charge
+爆裂	ばくれつ		0	0	exploding
+莫大;ばく大	ばくだい		5	0	vast; huge; immense; enormous|malva nut (Sterculia lychnophora)
+麦価	ばくか		0	0	price of wheat
+麦芽	ばくが		1	0	malt
+麦芽糖	ばくがとう		0	0	maltose; malt sugar
+麦角	ばっかく		0	0	ergot
+麦粒腫	ばくりゅうしゅ		0	0	sty (on the eyelid); hordeolum
+伐採	ばっさい		5	0	felling timber; cutting down trees; logging; lumbering
+伐倒	ばっとう		0	0	felling
+伐木	ばつぼく		0	0	felling; logging
+罰	ばち		7	0	(divine) punishment; curse; retribution
+罰	ばつ		5	0	punishment; penalty
+罰が当たる	ばちがあたる	5	0	1	to incur divine punishment; to pay for one's sins|you'll pay for that!; what goes around, comes around
+罰する	ばっする	s	6	0	to punish; to penalize; to penalise
+罰金	ばっきん		7	0	fine; penalty
+罰則	ばっそく		7	0	punishment; penalty|penal regulations; penal code
+罰当たり;罰当り	ばちあたり		0	0	damned; cursed; accursed
+抜群	ばつぐん;ばっくん;バツグン		7	0	outstanding; excellent; exceptional; surpassing|preeminence; distinction; extraordinariness
+抜糸	ばっし		0	0	removal of stitches; removal of sutures
+抜歯	ばっし		0	0	tooth extraction
+抜擢;抜てき	ばってき;ばったく=抜擢		1	0	selection (esp. from many people for an important job position); exceptional promotion
+抜刀	ばっとう		0	0	drawing a sword; drawn sword
+抜本的	ばっぽんてき		5	0	drastic; radical
+閥	ばつ		1	0	clique; clan; faction
+閥族	ばつぞく		0	0	clan; clique
+伴食	ばんしょく		0	0	eating with a guest|nominal official (a slighting term)
+伴僧	ばんそう		0	0	priests assisting at a Buddhist service
+伴奏	ばんそう		4	0	(musical) accompaniment
+伴奏部	ばんそうぶ		0	0	accompaniment
+伴侶	はんりょ;ばんりょ		1	0	companion; partner; spouse
+判	はん;ばん		5	0	seal; stamp; monogram signature|judgment; judgement|size (of paper or books)
+板金屋	ばんきんや		0	0	sheet metal worker
+版	はん;ばん		6	0	edition; version; printing; impression|plate; block; cast|editions of a publication
+挽歌	ばんか		1	0	elegy; funeral song
+挽回	ばんかい		0	0	recovery; restoration
+晩	ばん		7	0	evening; night|dinner; evening meal|counter for nights
+晩夏	ばんか		1	0	late summer
+晩学	ばんがく		0	0	late education
+晩婚	ばんこん		4	0	late marriage
+晩餐	ばんさん		1	0	dinner
+晩餐会;晩さん会	ばんさんかい		0	0	banquet; dinner party
+晩酌	ばんしゃく		1	0	drink at home with one's evening meal; dinner-time drink
+晩秋	ばんしゅう		1	0	late autumn (fall)
+晩春	ばんしゅん		1	0	late spring
+晩照	ばんしょう		0	0	sunset; setting sun
+晩鐘	ばんしょう		0	0	evening bell; curfew
+晩年	ばんねん		7	0	one's later years; final years (in life)
+晩飯	ばんめし		0	0	dinner; evening meal
+晩方	ばんがた		0	0	toward evening
+番をする	ばんをする	s	0	0	to keep watch; to stand guard
+番外	ばんがい		1	0	exception; supernumerary; extra (theatrical)|extra (e.g. performance, item, object, etc.); additional|outsize
+番犬	ばんけん		1	0	watchdog
+番号	ばんごう		7	0	number; series of digits
+番号記号	ばんごうきごう		0	0	number sign; hash sign; pound sign
+番傘	ばんがさ		0	0	coarse oilpaper umbrella
+番人	ばんにん		1	0	guard; watchman
+番線	ばんせん		0	0	track number
+番組	ばんぐみ		7	0	program (e.g. TV); programme
+番台	ばんだい		0	0	watch stand; watcher's seat; attendant's booth (e.g. at an onsen)
+番地	ばんち		6	0	house number; address
+番茶	ばんちゃ		1	0	coarse tea
+番頭	ばんとう		1	0	(head) clerk
+番付;番附;番付け	ばんづけ		5	0	ranked list (entertainers, sumo wrestlers, millionaires, etc.)|program (e.g. theatre)
+番目;番め	ばんめ		4	0	indicates position in a sequence|divisions of a kabuki performance
+盤	ばん		4	0	disk; disc; record; clock face|tray; shallow bowl|grid; board (e.g. in shogi)
+盤根	ばんこん		0	0	entwined roots
+蛮夷;蕃夷	ばんい		0	0	savages; barbarians
+蕃社	ばんしゃ		0	0	aborigines village
+蕃境;蛮境	ばんきょう		0	0	land of the barbarians
+蛮カラ;蛮から;蛮襟	ばんカラ=蛮カラ;ばんから=蛮から,蛮襟;バンカラ		0	1	scruffy; unconcerned about one's personal appearance|rough and uncouth vigor (vigour)
+蛮語;蕃語	ばんご		0	0	language spoken by the Emishi|languages spoken by the nanban during the Edo Period (e.g. Spanish, Portuguese, Dutch)|foreign language
+蛮行	ばんこう		1	0	act of barbarity; barbarism; brutality; savagery
+蛮骨	ばんこつ		0	0	brute courage; recklessness
+蛮習	ばんしゅう		0	0	barbarous custom
+蛮声	ばんせい		0	0	rough voice
+蛮的	ばんてき		0	0	savage; barbarous; rustic
+蛮風	ばんぷう		0	0	barbarous customs
+蛮民	ばんみん		0	0	savage people
+蛮勇	ばんゆう		1	0	foolhardiness; recklessness; savage valour; savage valor
+蛮力	ばんりょく		0	0	brute force
+蛮隷	ばんれい		0	0	slaves of the barbarians
+１００;百;陌;佰;一〇〇	ひゃく;もも=百;はく=陌,佰		7	0	100; hundred
+雰囲気;ふんい気;ふん囲気	ふんいき;ふいんき=雰囲気		7	0	atmosphere; mood; ambience; ambiance|a certain air; presence; special aura; something (about someone)
+峰;嶺;峯	みね		6	0	peak; summit; ridge; top|back of a blade
+幕営	ばくえい		0	0	camp; camping
+幕府	ばくふ		4	0	bakufu; shogunate
+幕僚	ばくりょう		4	0	staff; staff officer
+幕僚長	ばくりょうちょう		0	0	chief of staff
+末席を汚す	まっせきをけがす;ばっせきをけがす	5	0	0	to have the honour of being present (at a meeting, etc.); to have the honour of being a member (of a society, etc.); to soil the lowest seat by one's presence
+末男	ばつなん		0	0	youngest son
+末僚	ばつりょう		0	0	low-ranking official
+万	ばん		0	0	completely; absolutely; totally
+万々;万万	まんまん;ばんばん		0	0	very much; fully|never
+万一	まんいち;ばんいち;まんいつ;ばんいつ		6	0	(unlikely event of) emergency; the worst(-case scenario); 10000 to 1|(if) by some chance; by some possibility; in the unlikely event that
+万化	ばんか		0	0	many changes
+万貨	ばんか		0	0	many articles
+万感	ばんかん		1	0	flood of emotions; many thoughts
+万境	ばんきょう		0	0	all places; all circumstances
+万愚節	ばんぐせつ		0	0	April Fools' Day
+万軍	ばんぐん		0	0	hosts; all the armies
+万芸	ばんげい		0	0	versatility
+万古	ばんこ		0	0	perpetuity; eternity
+万戸	ばんこ		0	0	all houses; many houses
+万口	ばんこう		0	0	(mouths of) many people
+万国	ばんこく		4	0	all countries; the whole world; universal; all nations
+万国史	ばんこくし		0	0	world history
+万国標準時	ばんこくひょうじゅんじ		0	0	universal time
+万国民	ばんこくみん		0	0	the people of all nations
+万骨	ばんこつ		0	0	thousands of lives
+万頃	ばんけい		0	0	vast expanse
+万策	ばんさく		1	0	all means
+万止むを得ず	ばんやむをえず		0	0	there is no hope
+万止むを得なければ;万已むを得なければ	ばんやむをえなければ		0	0	if necessary; when unavoidable
+万死	ばんし		0	0	certain death
+万事	ばんじ		6	0	all; everything
+万謝	ばんしゃ		0	0	many thanks; sincere apologies
+万寿	ばんじゅ		0	0	longevity
+万象	ばんしょう		0	0	all creation; all nature; all the universe
+万障	ばんしょう		0	0	all hindrances; all obstacles
+万丈	ばんじょう		0	0	hurrah!; long life; congratulations; full vent
+万乗	ばんじょう		0	0	sovereignty
+万状	ばんじょう		0	0	diversification; multifariousness
+万人向き	まんにんむき;ばんにんむき		0	0	all-purpose; suiting everybody
+万世	ばんせい		1	0	all ages; eternity
+万世一系	ばんせいいっけい		0	0	unbroken imperial line
+万世不易	ばんせいふえき		0	0	eternity; perpetuity
+万千	ばんせん		0	0	tremendous number
+万全の策	ばんぜんのさく		0	0	safe plan; infallible measure
+万卒	ばんそつ		0	0	host of soldiers; many soldiers
+万代不易	ばんだいふえき		0	0	eternity; perpetuity
+万端	ばんたん		1	0	all; everything
+万天	ばんてん		0	0	the whole world
+万難	ばんなん		0	0	many obstacles; innumerable difficulties
+万難を排して	ばんなんをはいして		0	0	at all costs; at any cost; surmounting all difficulties
+万博	ばんぱく		0	0	world fair; international exposition
+万般	ばんぱん		0	0	all things
+万夫	ばんぷ		0	0	many people
+万物の霊長	ばんぶつのれいちょう		0	0	the lord of creation; man; mankind
+万別	ばんべつ		0	0	various differentiations
+万宝	ばんぽう		0	0	many treasures
+万方	ばんぽう		0	0	many lands; many means
+万邦	ばんぽう		0	0	all nations
+万民	ばんみん		0	0	all people; the whole nation
+万目	ばんもく		0	0	many eyes
+万有	ばんゆう		0	0	all things; all creation; universal
+万有引力	ばんゆういんりょく		1	0	universal gravitation
+万有神教	ばんゆうしんきょう		0	0	pantheism
+万来	ばんらい		0	0	many guests
+万雷	ばんらい		0	0	heavy thunder
+万里	ばんり		4	0	thousands of miles
+万里の長城	ばんりのちょうじょう;はおんりのちょうじょう		0	0	Great Wall of China
+万緑	ばんりょく		0	0	myriad green leaves
+万斛	ばんこく		0	0	copious (tears)
+万朶	ばんだ		0	0	many branches
+余す;剰す	あます	5	6	0	to save; to leave over; to spare
+ほの暗い;仄暗い;灰暗い	ほのぐらい	i	0	0	gloomy; obscure
+囮;媒鳥	おとり;ばいちょう=媒鳥		0	1	decoy (for hunting); stool|lure; decoy; stool pigeon; trap
+何れ;孰れ	いずれ;いづれ		5	1	where; which; who|anyway; anyhow; at any rate|sooner or later; eventually; one of these days; at some future date or time|both; either; any; all
+撥;枹;桴	ばち		0	0	plectrum; pick|drumstick for Japanese drums (e.g. taiko)
+曰く	いわく		3	0	pretext; history; past; story|according to ...; ... says
+瀑布	ばくふ		0	0	waterfall; cataract; cascade
+痰	たん		0	1	phlegm; sputum
+絆創膏	ばんそうこう;バンソーコー;バンソーコ		0	0	adhesive plaster; sticking plaster; bandage; band-aid
+薔薇	ばら;しょうび;そうび;バラ		6	1	rose
+薔薇十字団	ばらじゅうじだん		0	0	Rosicrucian; Fellowship of the Rosy Cross
+バラ色;薔薇色;ばら色	バラいろ=バラ色;ばらいろ=薔薇色,ばら色		5	0	rose-colour; rose-color|bright (e.g. life, future, prospects); cheerful; rosy
+跋扈	ばっこ		0	0	rampancy; prevalence; domination
+顰める;蹙める	しかめる	1	0	1	to pull a wry face; to screw one's face up; to pucker one's face; to scowl
+顰蹙	ひんしゅく;ヒンシュク		0	0	frowning on; looking on with scorn; showing disapproval
+顰蹙を買う;ひんしゅくを買う	ひんしゅくをかう	5	0	0	to be frowned on; to invite frowns of disapproval; to displease (people); to disgust
+驀進;ばく進	ばくしん		0	0	dash; rush
+真っしぐら;驀地	まっしぐら;ましぐら=驀地;ましくら=驀地;ばくち=驀地		0	1	at full speed; impetuously; precipitately; headlong
+鯰	なまず;ナマズ		0	1	catfish (esp. the Amur catfish, Silurus asotus)
+ナマズ髭;なまず髭;鯰髭	ナマズひげ=ナマズ髭;なまずひげ=なまず髭,鯰髭		0	0	drooping moustache
+ばい菌;バイ菌;黴菌	ばいきん=ばい菌,黴菌;バイきん=バイ菌		5	0	germ; germs; bacteria; mold|something harmful; vermin
+印判	いんばん;いんぱん		0	0	seal; stamp
+陰陽	いんよう;おんみょう;おんよう		1	0	cosmic dual forces; yin and yang; sun and moon, etc.
+台詞;科白	せりふ;かはく=科白;だいし=台詞;セリフ		1	1	speech; words; one's lines; remarks
+荊棘	けいきょく;ばら		0	0	wild rose; bramble|briar patch|obstacle; source of difficulty; thorn
+剰え;剰	あまつさえ;あまっさえ		0	1	besides; moreover; in addition
+数	かず		7	0	number; amount
+数	すう		4	0	several; a number of|quantity; amount|counting; figures; numbers|number; numeral; figure|grammatical number
+台閣	たいかく;だいかく		0	0	tall building; the cabinet
+梅雨;黴雨	つゆ;ばいう		6	0	rainy season (in Japan usu. from early June to mid-July)|rain during the rainy season
+売春婦	ばいしゅんふ;ばいしゅんぷ		4	0	prostitute
+博	はく;ばく		4	0	doctor; PhD|exposition; fair; exhibition
+博打;博奕	ばくち		0	0	gambling; gaming|speculation; undertaking a risky venture
+麦秋	ばくしゅう;むぎあき		0	0	wheat harvest
+麦飯	むぎめし;ばくはん;むぎいい		0	0	boiled barley and rice
+麦わら;麦藁;麦稈	むぎわら;ばっかん=麦稈		0	0	wheat straw; barley straw
+末席	まっせき;ばっせき		0	0	lowest seat; foot of the table; seat furthest from the seat of honour|lowest rank; bottom (e.g. of the class)
+末弟	ばってい;まってい		1	0	youngest brother|last disciple
+末葉	まつよう;ばつよう		0	0	end (of an era, century); close|descendant
+末流	ばつりゅう;まつりゅう		0	0	descendants
+末路	まつろ;ばつろ		1	0	last days; the end; one's fate
+末裔	まつえい;ばつえい		1	0	descendant
+万華鏡;萬花鏡	まんげきょう;ばんかきょう		1	0	kaleidoscope
+万劫	ばんごう;まんごう		0	0	eternity
+万国旗	ばんこくき;ばんこっき		0	0	flags of all nations
+万人	ばんにん;ばんじん;まんにん		6	0	all people; everybody|ten thousand people
+万全	ばんぜん		5	0	perfection; flawlessness
+万代;万世	ばんだい=万代;まんだい=万代;よろずよ		0	0	thousands of years; eternity; all generations
+万能	ばんのう;まんのう		6	0	all-purpose; utility; universal|all-powerful; almighty; omnipotent; all-round (e.g. athlete)
+万能薬	ばんのうやく		0	0	universal medicine; cure-all; panacea
+万福	ばんぷく;まんぷく		0	0	all health and happiness
+万物	ばんぶつ;ばんもつ		1	0	all things; all creation
+万万一;万々一	ばんばんいち;まんまんいち		0	0	by any chance; ten thousand to one
+揺る;淘る;汰る	ゆる	5	6	0	to shake; to jolt; to rock (cradle); to swing
+獰猛;どう猛	どうもう;ねいもう=獰猛		0	0	ferocious; fierce; truculent; savage
+慰謝;慰藉	いしゃ		5	0	consolation
+異文	いぶん		4	0	variant (in a manuscript or book); part of a text that differs from other versions
+陰影;陰翳	いんえい		1	0	shadow; shade; shading; gloom|nuance; shades of meaning; subtleties
+印象付ける;印象づける	いんしょうづける	1	4	0	to impress (someone)
+印箱;印匣	いんばこ;いんこう=印匣		0	0	seal (stamp) box
+印棉;印綿	いんめん		0	0	Indian cotton (raw)
+陰;蔭;翳	かげ		5	0	shade; shadow|behind (something); other side; back|background; behind the scenes; behind someone's back|gloom (in someone's expression, nature, etc.); darkness
+陰乾し;陰干し;陰干;陰乾	かげぼし		0	0	drying in the shade
+陰武者;影武者	かげむしゃ		1	0	body double; double|wire puller; person behind the scenes; shadow commander
+陰る;翳る	かげる	5	0	0	to darken; to get dark; to be clouded; to be hidden (behind clouds)
+数々;数数	かずかず		5	0	many; numerous; various; large number of
+格好;恰好	かっこう;かっこ;カッコ		7	0	shape; form; figure; posture|appearance|state; situation|suitable; fit; reasonable|about
+仰々しい;仰仰しい	ぎょうぎょうしい	i	0	0	exaggerated; bombastic; highly colored; highly coloured
+繰り越し;繰越し;繰越;繰り越	くりこし		1	0	balance brought forward; transferred amount (of money)
+繰り言;繰言	くりごと		0	0	tedious talk; repetition; complaint
+声をかける;声を掛ける	こえをかける	1	0	0	to greet; to call out (to); to start talking (to)|to invite; to get in touch (with); to give a shout (to); to let (somebody) know (one is in the area or has time to meet, etc.)|to cheer (on); to give vocal support (to)
+賞賛;称賛;賞讃;称讃;賞讚;称讚	しょうさん		4	0	praise; admiration; commendation; approbation
+冗語;剰語	じょうご		0	0	verbiage; wordiness; tautology; blabber
+数ヶ月;数カ月;数ヵ月;数か月;数ケ月;数箇月	すうかげつ		3	0	several months
+数奇屋;数寄屋	すきや		0	0	tea-ceremony arbor; tea-ceremony arbour
+聡明;聰明	そうめい		1	0	wise; sagacious; intelligent; sensible
+台風;颱風	たいふう		7	0	typhoon; hurricane
+太平;泰平	たいへい		1	0	peace; tranquility; tranquillity
+映える;栄える	はえる;ばえる;バエる	1	5	0	to shine; to glow|to look attractive; to look nice; to be set off (by)
+売春	ばいしゅん		7	0	prostitution
+梅毒;黴毒	ばいどく		1	0	syphilis
+馬鹿;莫迦;破家;馬稼	ばか;バカ		6	1	idiot; moron; fool|trivial matter; folly; absurdity|stupid; foolish; dull; absurd|fervent enthusiast; nut; person singularly obsessed with something|Mactra chinensis (species of trough shell)
+化かす;魅す	ばかす	5	0	0	to bewitch; to confuse; to enchant; to delude
+暴露;曝露	ばくろ		6	0	disclosure; exposure; revelation
+伯楽;博労;馬喰	ばくろう;はくらく=伯楽		1	0	cattle or horse trader; good judge of horses or cattle
+化け物;化物	ばけもの;ばけもん;バケモン		6	0	goblin; apparition; monster; ghost
+抜粋;抜萃;抜枠	ばっすい		6	0	extract; excerpt; selection
+ばら撒く;ばら蒔く;散蒔く;散播く	ばらまく	5	3	1	to scatter; to disseminate (e.g. a rumor); to spread (e.g. germs); to broadcast|to distribute widely (e.g. leaflets); to hand out freely; to spend recklessly
+板金;鈑金;板銀	ばんきん=板金,鈑金;いたがね=板金,板銀		1	0	sheet metal; metal plate
+晩御飯;晩ご飯;晩ごはん	ばんごはん		3	0	dinner; evening meal
+万歳;万才	ばんざい;ばんぜい;バンザイ		6	0	crying "banzai" (or raising one's hands in the banzai gesture)|something worthy of celebration|giving up|banzai (a celebratory cheer); hurrah (hooray, hurray)
+万事休す;万事窮す	ばんじきゅうす		0	0	there is nothing more that can be done; it's all over
+盤石;磐石	ばんじゃく		1	0	huge rock|firmness; solidity
+万尋;万仞	ばんじん		0	0	10000 fathoms; great depth; great height
+蛮人;蕃人	ばんじん		0	0	savage; barbarian; aboriginal
+蛮族;蕃族	ばんぞく		0	0	barbarian tribe; savage tribe
+褒める;誉める;賞める;称める;讃める	ほめる	1	6	0	to praise; to commend; to compliment; to speak well of
+峰打ち;刀背打ち	みねうち		0	0	striking with the back of the sword
+羽	わ;ば;ぱ		6	0	counter for birds, rabbits, etc.
+把	わ;ば;ぱ		5	0	counter for bundles
+印象主義音楽	いんしょうしゅぎおんがく		0	0	musical impressionism
+幕末	ばくまつ		4	0	closing days of the Tokugawa shogunate; end of Edo era
+数寄屋造り;数奇屋造り	すきやづくり		0	0	sukiya style of building; style of a tea-ceremony arbor (arbour)
+詰まり;詰り	つまり		6	1	that is to say; that is; in other words; I mean|in short; in brief; to sum up; ultimately|clogging; obstruction; stuffing; (degree of) blockage|shrinkage|end; conclusion
+婆さん;祖母さん	ばあさん;ばーさん		5	1	grandmother|old woman; female senior citizen
+罰点	ばってん;バッテン		5	1	cross mark; demerit mark; an X
+	ばらつき		0	0	scattering (e.g. in statistics); scatter; dispersion; variation
+馬鹿らしい	ばからしい;バカらしい	i	5	0	absurd; foolish; stupid; silly
+バンタム級	バンタムきゅう		3	0	bantam-weight (boxer)
+慰霊	いれい		5	0	consoling the spirits of the dead
+陰関数	いんかんすう		0	0	implicit function
+議院運営委員会	ぎいんうんえいいいんかい		4	0	Committee on Rules and Administration (Diet); House Steering Committee; Standing Committee for House Management
+議会政治	ぎかいせいじ		1	0	parliamentarism; parliamentary government
+議定書	ぎていしょ		4	0	protocol
+陰り;翳り	かげり		4	0	shadow or cloud (e.g. on someone's happiness); shade; gloom
+陪乗	ばいじょう		0	0	riding in the same carriage (car) (with a superior); attending on (one's superior) in the same carriage
+陪従	ばいじゅう;べいじゅう		0	0	waiting upon; attending on; accompanying
+議了	ぎりょう		0	0	finishing discussion; closing a debate
+潰走;壊走	かいそう		0	0	rout; stampede
+賞美;称美	しょうび		0	0	admiration; praise; prizing; appreciation
+彰明	しょうめい		0	0	manifest; exhibiting clearly
+称揚;賞揚	しょうよう		0	0	praise; admiration; exalting; extolling
+走破	そうは		1	0	running the whole distance
+曰く付き;いわく付き	いわくつき		0	0	with an interesting history (story); with a shady history; with circumstances that are difficult to explain
+仰向ける	あおむける	1	0	0	to turn up (one's face)
+培地	ばいち		0	0	culture medium; growth medium
+陪臣	ばいしん		0	0	rear vassal; daimyo's retainer
+培養基	ばいようき		0	0	(culture) medium
+縛につく;縛に就く;縛に付く	ばくにつく	5	0	0	to be arrested; to be put in bonds
+場慣れ;場馴れ;場なれ	ばなれ		0	0	experience; being accustomed (to something); poise in a critical situation
+番狂わせ	ばんくるわせ		1	0	unexpected result; upset; surprise
+婆羅門	ばらもん;バラモン;ブラーマン		0	1	Brahman (priest of Hinduism, members of the highest caste)|Brahmanism; priest of Brahmanism
+馬身	ばしん		1	0	horse's length
+版木;板木	はんぎ;ばんぎ=板木		1	0	(printing) block|woodcut
+陰に陽に	いんにように		0	0	(both) openly and covertly; publicly and privately; implicitly and explicitly
+荊棘線	ばらせん		0	0	barbed wire
+繰り上げ;繰上;繰上げ	くりあげ		5	0	upward move; advance
+繰入;繰り入れ;繰入れ	くりいれ		4	0	inward transfer (of money); carry over (money from previous period)
+許りでなく	ばかりでなく		0	1	not only ... but (also); as well as ...
+	ばさり		0	0	with a thud
+	ばったり;バッタリ;ばたり;バタリ;ばったん;バッタン		0	0	with a clash; with a thud; with a bang; with a flop|unexpectedly (meeting someone)|suddenly (ending); abruptly (coming to a halt)
+曰く言い難し	いわくいいがたし		0	0	It is hard to explain; It is hard to say
+述作	じゅっさく		0	0	writing a book; literary work
+潰瘍	かいよう		1	0	ulcer
+バカ貝;馬鹿貝;馬珂貝	バカがい=バカ貝;ばかがい=馬鹿貝,馬珂貝;バカガイ		0	1	Mactra chinensis (species of trough shell)
+ばらまき政治;散播き政治	ばらまきせいじ		0	0	money politics; pork-barrel politics
+大山鳴動して鼠一匹;泰山鳴動して鼠一匹;大山鳴動してねずみ一匹	たいざんめいどうしてねずみいっぴき		0	0	much ado about nothing; The mountains have brought forth a mouse (Aesop)
+困り抜く	こまりぬく	5	0	0	to be at one's wit's end; to be in great trouble; to be at a loss
+腰が重い	こしがおもい		0	0	slow to act; slow in starting work
+腰が強い	こしがつよい		0	0	firm; flexible and hard to break; persevering
+腰砕け	こしくだけ		1	0	collapsing in the middle of a bout|breaking down (while in the middle of something); faltering halfway
+異にする	ことにする	s	0	0	to make a distinction; to differ; to be different
+慰め顔	なぐさめがお		0	0	consolatory look; comforting look
+慰み半分	なぐさみはんぶん		0	0	partly for fun; capricious
+声調	せいちょう		0	0	tone (of voice)|tone (e.g. in Chinese)
+声価	せいか		0	0	reputation; fame
+	バイパー		0	0	viper
+	ヴァンパイア;バンパイア		3	0	vampire
+馬主	うまぬし;ばしゅ;ばぬし		4	0	owner of a horse (esp. racehorse)|registered owner (of a racehorse)
+馬糞	ばふん;まぐそ		0	0	horse dung
+伴食大臣	ばんしょくだいじん		0	0	nominal (figurehead) minister; titular minister
+称呼	しょうこ		0	0	appellation; designation
+数倍	すうばい		0	0	several times (as large, over)
+走狗	そうく		0	0	hound; hunting dog; running dog; dupe
+詰め合わせ;詰合せ;詰合わせ;詰め合せ	つめあわせ		1	0	combination; assortment (of goods); assorted basket or box (e.g. of chocolates)
+詰め所;詰所	つめしょ		1	0	station; office; guardroom
+詰め将棋;詰将棋	つめしょうぎ		1	0	chess problem; composed shogi problem
+詰襟;詰め襟	つめえり		0	0	stand-up collar
+詰め物;詰物	つめもの		0	0	filling; packing material; stuffing; padding
+	バズーカ		0	0	bazooka
+泰山;岱山;太山	たいざん		0	0	large mountain
+莫逆	ばくぎゃく;ばくげき		0	0	cordial relations
+声音	せいおん;こわね		0	0	vocal sound; tone of voice
+慰み者	なぐさみもの		0	0	(person treated as a) plaything
+慰み物	なぐさみもの		0	0	source of amusement; plaything
+称名;唱名	しょうみょう		0	0	intoning the name of the Buddha; chanting the name of the Buddha
+異材;偉材	いざい		0	0	extraordinary talent; genius; prodigy|contaminant; different material
+困却	こんきゃく		0	0	perplexity; dilemma
+困窮者	こんきゅうしゃ		0	0	the poor; the needy; the destitute
+莫連	ばくれん		0	0	worldly woman
+幕吏	ばくり		0	0	shogunate official
+幕臣	ばくしん		0	0	shogunate retainer; shogunate vassal
+幕舎	ばくしゃ		0	0	camp
+幕軍	ばくぐん		0	0	the shogunate army
+幕政	ばくせい		0	0	the shogunate (administration)
+幕藩体制	ばくはんたいせい		0	0	feudal system of the shogunate and domains
+漠々;漠漠	ばくばく		0	0	vast; boundless|vague; obscure
+馬上	ばじょう		1	0	horseback; riding
+馬券	ばけん		4	0	(horse racing) betting ticket
+馬首	ばしゅ		0	0	neck of a horse
+馬革	ばかく		0	0	horsehide
+馬食	ばしょく		0	0	heavy eating
+馬耕	ばこう		0	0	tilling with horses
+バカ丁寧;馬鹿丁寧;ばか丁寧	バカていねい=バカ丁寧;ばかていねい=馬鹿丁寧,ばか丁寧		0	0	overly polite; excessively polite; polite to a fault
+馬鹿当り	ばかあたり		0	0	great hit
+馬鹿臭い	ばかくさい	i	0	0	absurd
+馬鹿面	ばかづら		0	0	foolish face; stupid look on one's face
+馬鹿笑い;バカ笑い;ばか笑い	ばかわらい=馬鹿笑い,ばか笑い;バカわらい=バカ笑い		0	0	horse laugh; guffaw; wild laughter
+バカ騒ぎ;馬鹿騒ぎ;ばか騒ぎ	バカさわぎ=バカ騒ぎ;ばかさわぎ=馬鹿騒ぎ,ばか騒ぎ		0	0	horseplay; fooling around
+馬場	ばば		5	0	horse-riding ground
+馬そり;馬橇	ばそり		0	0	horse-drawn sleigh
+馬蹄	ばてい		0	0	horse's hooves
+馬蹄形	ばていけい		0	0	horseshoe-shaped
+馬頭観音	ばとうかんのん		0	0	Hayagriva (manifestation of Avalokitesvara with an ornament in the shape of a horse's head)
+馬齢	ばれい		0	0	(one's own) age
+馬糧;馬料	ばりょう		0	0	horse feed
+罵言	ばげん		0	0	(verbal) abuse; abusive language
+罵詈	ばり		0	0	(verbal) abuse; abusive language
+罵詈雑言;ばり雑言	ばりぞうごん		0	0	all manner of (verbal) abuse; all kinds of names; abusive language; torrent of abuse
+伴走	ばんそう		1	0	running alongside; pacesetting; accompanying
+伴星	ばんせい		0	0	companion star
+ぜんまい仕掛け;ばね仕掛け;発条仕掛け	ぜんまいじかけ=ぜんまい仕掛け,発条仕掛け;ばねじかけ=ばね仕掛け,発条仕掛け		0	0	clockwork (motor, etc.); spring action
+抜剣	ばっけん		0	0	drawing one's sword
+抜錨	ばつびょう		0	0	weighing anchor; setting sail
+跋文	ばつぶん		0	0	afterword; epilogue; postscript
+跋渉	ばっしょう		0	0	wandering
+罰杯	ばっぱい		0	0	alcohol which must be drunk as a penalty
+罰俸	ばっぽう		0	0	punitive wage cut
+陰気くさい;陰気臭い	いんきくさい	i	0	0	dismal; gloomy
+陰々滅々;陰陰滅滅	いんいんめつめつ		0	0	gloomy and depressing; mournful
+陰陽師	おんみょうじ;おんようじ;おみょうじ;おんにょうし;いんようし		0	0	diviner; sorcerer; exorcist; medium
+陰謀家	いんぼうか		0	0	conspirator; plotter
+飛蝗;蝗虫;蝗	ばった;バッタ		0	1	grasshopper; locust (of superfamily Acridoidea)
+芭蕉梶木;芭蕉旗魚	ばしょうかじき;バショウカジキ		0	1	Indo-Pacific sailfish (Istiophorus platypterus)
+仰向く;仰むく	あおむく	5	0	0	to look upward
+衰滅	すいめつ		0	0	decline; downfall; ruin(ation)
+惰弱;懦弱;堕弱	だじゃく		0	0	apathetic; lackadaisical; spiritless; gutless|physically weak; feeble; effeminate
+剰余価値	じょうよかち		0	0	surplus value
+数十	すうじゅう		4	0	dozens; scores of; decades
+数万	すうまん		5	0	tens of thousands
+数え年	かぞえどし		0	0	East Asian age reckoning; traditional system of age reckoning whereby newborns are considered one year old and on New Year's Day one year is added to everyone's age
+数次	すうじ		4	0	several times
+数次旅券	すうじりょけん		0	0	passport valid for multiple journeys
+数学的	すうがくてき		0	0	mathematical
+数学者	すうがくしゃ		0	0	mathematician
+数取り	かずとり		0	0	counting; counting game
+数度;數度	すうど		0	0	several times|several degrees
+数珠玉	じゅずだま;ジュズダマ		0	1	Job's tears (Coix lacryma-jobi); coixseed; tear grass; adlay
+数理言語学	すうりげんごがく		0	0	mathematical linguistics
+数等	すうとう		0	0	by far
+数え歌	かぞえうた		0	0	counting song|enumerative form (of waka)
+走法	そうほう		1	0	running style
+走馬灯;走馬燈	そうまとう		0	0	revolving lantern
+走塁	そうるい		4	0	base running
+走り読み	はしりよみ		0	0	skimming through; scanning (reading matter)
+晩冬	ばんとう		0	0	late winter
+晩成	ばんせい		0	0	late completion; a late bloomer
+晩景	ばんけい		0	0	evening scene
+晩期	ばんき		1	0	the last stage
+晩節	ばんせつ		0	0	late in life; one's later years
+晩熟	ばんじゅく		0	0	late ripening; late maturity; developing late
+晩霜	ばんそう		0	0	late frost
+詰め込み主義	つめこみしゅぎ		0	0	(belief in the desirability of) education by rote learning
+詰まるところ;詰まる所;つまる所;詰まる処;つまる処	つまるところ		0	1	in short; in brief; to sum up; ultimately
+詰草	つめくさ		0	0	white Dutch clover
+詰め腹;詰腹	つめばら		0	0	being forced to commit seppuku|to be forced to bear responsibility and resign from one's position
+詰碁;詰め碁	つめご		0	0	composed go problem
+しかめっ面;顰めっ面	しかめっつら		0	0	frown; scowl; grimace
+番小屋	ばんごや		0	0	guard house
+番手	ばんて		5	0	(yarn) count|nth place (in a race); nth position (in a starting lineup)|nth rank (in a battle formation)|castle guard|second-place horse
+番号札	ばんごうふだ		0	0	numbered tag or ticket
+番兵	ばんぺい		0	0	sentry; guard
+番卒	ばんそつ		0	0	sentry; guard
+番所	ばんしょ;ばんどころ		0	0	guardhouse
+番長	ばんちょう		0	0	leader of a group of juvenile delinquents
+番組編成	ばんぐみへんせい		0	0	programming; programing
+蛮地;蕃地	ばんち		0	0	savage land; barbaric region
+蕃書	ばんしょ		0	0	(Edo period) foreign writings
+蕃神;蛮神	ばんしん		0	0	foreign god
+蟠踞;盤踞	ばんきょ		0	0	becoming firmly established; putting down strong roots|exercising authority; being dominant; holding sway|settling in a coiled shape
+板金工	ばんきんこう		0	0	sheet metal worker
+板書	ばんしょ		0	0	(act of) writing on a blackboard
+盤台	ばんだい		0	0	oval tub or tray used in fish shops
+盤面	ばんめん		1	0	surface of a board or record
+盤根錯節	ばんこんさくせつ		0	0	hard to penetrate event or situation
+売人	ばいにん		1	0	trader; smuggler; pusher; drug dealer
+売文	ばいぶん		0	0	hack writer
+売価	ばいか		1	0	selling price
+売品	ばいひん		0	0	articles for sale
+売春防止法	ばいしゅんぼうしほう		0	0	Anti-Prostitution Law
+売淫	ばいいん		0	0	prostitution
+売薬;売り薬	ばいやく=売薬;うりぐすり		0	0	patent medicine; nonprescription drug
+議事妨害	ぎじぼうがい		0	0	obstruction of proceedings; filibuster
+議長職権	ぎちょうしょっけん		0	0	authority of the chair; power of the office of Speaker; power of the office of the President (of the House of Councillors)
+議員立法	ぎいんりっぽう		0	0	private member's bill; legislation introduced by a Diet member
+台布巾	だいぶきん;だいふきん		0	0	table-wiping cloth
+台湾坊主	たいわんぼうず		0	0	atmospheric depression originating in Taiwan
+培養土	ばいようど		0	0	potting soil; planting mix; compost
+陪観	ばいかん		0	0	viewing something in the company of one's superior
+灰貝	はいがい		0	0	ivory shell; cockle
+場代	ばだい		0	0	rent; cover charge
+場外取引	じょうがいとりひき;ばがいとりひき		0	0	over-the-counter trading; OTC trading; off-floor trading
+場立ち	ばたち		0	0	floor broker (stock exchange); floor trader; boardman
+場当たり;場当り	ばあたり		1	0	playing to the gallery; grandstanding; gag; claptrap|ad hoc; haphazard|dress rehearsal
+場所塞ぎ	ばしょふさぎ		0	0	obstruction
+場数	ばかず		1	0	experiences
+慰安会	いあんかい		0	0	recreational get-together
+慰労会	いろうかい		0	0	party given in recognition of a person's services
+慰問品	いもんひん		0	0	comfort article
+慰問袋	いもんぶくろ		0	0	soldier's comfort bag
+慰霊塔	いれいとう		0	0	memorial tower
+潰し値段	つぶしねだん		0	0	scrap value
+潰し値	つぶしね		0	0	scrap value
+梅雨前線	ばいうぜんせん		1	0	seasonal rain front
+梅園	ばいえん;うめぞの		1	0	ume orchard; plum orchard; plum garden
+媒介変数	ばいかいへんすう		0	0	parameter
+媒染	ばいせん		0	0	color fixing; colour fixing; mordantizing
+泰山木;大山木	たいさんぼく;タイサンボク		0	1	evergreen magnolia (Magnolia grandiflora); southern magnolia; loblolly magnolia; bull bay
+泰斗	たいと		0	0	great authority; eminent person; luminary
+爆心	ばくしん		1	0	center of an explosion; centre of an explosion
+爆音	ばくおん		4	0	(sound of an) explosion or detonation; roar (of a machine)
+爆弾声明	ばくだんせいめい		0	0	bombshell announcement
+爆裂弾	ばくれつだん		0	0	bomb; bombshell
+爆傷	ばくしょう		0	0	injuries caused by an explosion; injuries caused by an bombing
+駁論	ばくろん		0	0	refutation; confutation
+バラ園;薔薇園	バラえん=バラ園;ばらえん=薔薇園		0	0	rose garden
+声色	せいしょく		0	0	voice and countenance|song and women
+声明書	せいめいしょ		0	0	statement
+声帯模写	せいたいもしゃ		0	0	vocal mimicry
+声域	せいいき		0	0	range (of voice); vocal range; register
+声がかり;声掛かり;声掛り	こえがかり		0	0	recommendation of an influential person
+声量	せいりょう		1	0	(vocal) volume
+痰壺;痰壷	たんつぼ		0	0	spittoon; cuspidor
+万人向け	ばんにんむけ		0	0	suiting all tastes
+万々歳;万万歳	ばんばんざい		0	0	matter for great congratulation
+万国国際音標文字	ばんこくこくさいおんぴょうもじ		0	0	International Phonetic Alphabet; IPA
+万国著作権条約	ばんこくちょさくけんじょうやく		0	0	Universal Copyright Convention
+万国博覧会	ばんこくはくらんかい		0	0	world fair; international exposition
+万能選手	ばんのうせんしゅ		0	0	all-around athlete
+万機	ばんき		0	0	state affairs; secrets
+繰り入れ金;繰入れ金;繰入金	くりいれきん		0	0	money transferred
+繰り上げ当選;繰上げ当選	くりあげとうせん		0	0	win an election due to another's death or disqualification
+繰り戸;繰戸	くりど		0	0	sliding door
+繰り出し梯子;繰出し梯子;繰り出しはしご;繰り出しばしご	くりだしはしご=繰り出し梯子,繰出し梯子,繰り出しはしご;くりだしばしご=繰り出し梯子,繰出し梯子,繰り出しばしご		4	0	extension ladder; aerial ladder
+繰り込み理論;繰込み理論	くりこみりろん		0	0	renormalization theory; renormalisation theory
+繰越金;繰り越し金;繰越し金	くりこしきん		0	0	balance carried forward
+繰り綿;繰綿	くりわた		0	0	spun cotton
+印紙税	いんしぜい		0	0	stamp duty
+印象批評	いんしょうひひょう		0	0	impressionistic criticism
+印影	いんえい		0	0	impression of a seal
+末孫	まっそん;ばっそん		0	0	descendant
+異文化	いぶんか		0	0	foreign culture; foreign cultures
+異邦	いほう		0	0	foreign country
+異体同心	いたいどうしん		0	0	being of one mind; acting in one accord; behaving in perfect harmony
+異図	いと		0	0	treasonable intent
+異国情緒	いこくじょうちょ;いこくじょうしょ		0	0	exotic mood; exotic atmosphere; exoticism
+異教徒	いきょうと		1	0	pagan; heretic; heathen
+異常性欲	いじょうせいよく		0	0	sexual abnormality
+異端視	いたんし		0	0	heresy
+異種交配	いしゅこうはい		0	0	crossbreeding
+腰刀	こしがたな		0	0	short guardless sword worn on the hip
+腰上げ;腰揚げ	こしあげ		0	0	tuck at the waist
+腰巾着;腰ぎんちゃく	こしぎんちゃく		0	0	hanger-on; follower; flunky; sycophant|purse strapped round one's waist
+腰弁	こしべん		0	0	lunchbox hanging from one's waist; low-paid office worker
+腰弁当	こしべんとう		0	0	lunchbox hanging from one's waist; low-paid office worker
+腰付き	こしつき		0	0	gait; posture
+腰布団	こしぶとん		0	0	cushion worn round the waist for warmth
+帯下;腰気	たいげ=帯下;こしけ		0	0	leukorrhoea; leucorrhoea; leukorrhea; leucorrhea
+腰羽目	こしばめ		0	0	waist-high wainscoting; waist-high wainscotting
+腰あて;腰当て	こしあて		0	0	bustle; crinolette; patch lining the seat (kimono)|hip pad (football)|loin guard (armor); tasse
+腰回り	こしまわり		0	0	measurement round the hips
+腰赤燕	こしあかつばめ		0	0	red-rumped swallow (Hirundo daurica)|striated swallow (Hirundo striolata)
+腰投げ	こしなげ		0	0	hip throw (judo, sumo)
+腰板	こしいた		0	0	wooden paneling
+腰の物	こしのもの		0	0	sword worn on the hip|something worn on the hip (e.g. sword, pill box, money pouch)
+腰垣	こしがき		0	0	waist-high fence
+腰高	こしだか		1	0	overbearing; unstable wrestling stance
+腰高障子	こしだかしょうじ		0	0	tall-paneled sliding door
+腰弱	こしよわ		0	0	bad back; spineless person
+腰紐	こしひも		0	0	cord tied around the waist of a kimono before an obi is tied
+腰張り;腰張	こしばり		0	0	wainscoting; wainscotting|sliding door's decorative paper skirt
+腰椎	ようつい		1	0	lumbar vertebra; lumbar vertebrae
+腰縄	こしなわ		1	0	leash; rope tied round prisoner's waists
+数え立てる	かぞえたてる	1	0	0	to enumerate; to count up
+詰め切る;詰切る	つめきる	5	0	0	to be or remain always on hand
+詰め替える;詰替える;詰め換える;詰換える	つめかえる	1	1	0	to repack; to refill
+繰り入れる;繰入れる	くりいれる	1	1	0	to transfer (esp. money in); to add (esp. money to an account)|to reel in (e.g. net, fishing line)
+繰り上がる;繰上がる;繰り上る;繰上る	くりあがる	5	1	0	to move up (e.g. date, rank, order); to be advanced|to be carried (of a number in addition)
+くり下がる;繰り下がる;繰下がる;繰り下る;繰下る	くりさがる	5	0	0	to be moved back (e.g. date, rank, order); to be postponed|to be borrowed (of a number in subtraction)
+繰り込む;繰込む	くりこむ	5	0	0	to march in; to transfer; to send
+繰り合わせる;繰合わせる;繰り合せる	くりあわせる	1	0	0	to arrange; to manage (to find time)
+繰り回す;繰回す;繰り廻す;繰廻す	くりまわす	5	0	0	to roll over (debt)
+繰り戻す;繰戻す	くりもどす	5	0	0	to put back
+繰り寄せる;繰寄せる	くりよせる	1	0	0	to draw towards
+繰り替える;繰替える	くりかえる	1	0	0	to exchange
+衰え	おとろえ		4	0	weakening; emaciation; decline
+台風の目;台風の眼	たいふうのめ		0	0	eye of a typhoon
+異趣	いしゅ		0	0	extraordinary appearance
+異を立てる	いをたてる	1	0	0	to raise an objection; to voice an opinion different from those of others
+陰刻	いんこく		0	0	hollow relief (carving)|white line (woodcuts)
+印哲	いんてつ		0	0	Indian philosophy
+陰と陽	いんとよう		0	0	the positive and the negative
+陰阜	いんぷ		0	0	mons veneris; mons pubis
+陰謀を企てる	いんぼうをくわだてる	1	0	0	to plot against
+印面	いんめん		0	0	face of a seal
+印を押す	いんをおす	5	0	0	to affix one's seal
+印を結ぶ	いんをむすぶ	5	0	0	to make symbolic signs (gestures) with the fingers
+陰陽の理	おんみょうのり		0	0	principle of duality
+陰で	かげで		0	0	behind one's back
+陰で動く	かげでうごく	5	0	0	to act behind the scenes
+数を揃える	かずをそろえる	1	0	0	to make up the number; to have a complete set of
+詰屈した	きっくつした		0	0	rugged
+議題に上す	ぎだいにのぼす	5	0	0	to bring up for discussion
+議論の末に	ぎろんのすえに		0	0	after a heated discussion
+議論を戦わす	ぎろんをたたかわす	5	0	0	to have a discussion
+繰り取る;繰取る	くりとる	5	0	0	to reel off
+声がかすれる;声が掠れる	こえがかすれる	1	0	0	to become hoarse
+声を上げる;声をあげる	こえをあげる	1	0	0	to raise one's voice; to shout; to yell|to speak up (e.g. in protest); to speak one's mind
+声を忍ばせて	こえをしのばせて		0	0	in a subdued voice
+声を詰まらせて	こえをつまらせて		0	0	in a choked voice
+声を励ます	こえをはげます	5	0	0	to raise one's voice
+腰をかがめる;腰を屈める	こしをかがめる	1	0	0	to bend forward; to stoop; to bow
+腰を掛ける;腰をかける	こしをかける	1	0	0	to sit down; to take a seat
+腰を据える;腰をすえる	こしをすえる	1	0	0	to settle down (and deal with something); to concentrate all one's energy (on something)|to settle oneself (in a place); to settle down (somewhere); to settle in|to take a solid stance; to lower one's center of gravity (centre)
+数珠一連	じゅずいちれん		0	0	a rosary; a string of beads
+数価	すうか		0	0	valence
+数軒	すうけん		0	0	several houses
+数字に弱い	すうじによわい	i	0	0	not good with figures
+数滴	すうてき		0	0	several drops
+数年間	すうねんかん		0	0	several years
+数キロの間	すうキロのあいだ		0	0	for several kilometers; for several kilometres
+声誉	せいよ		0	0	reputation; fame; credit; honor and distinction
+繰糸機	そうしき		0	0	silk reeling machine
+台中関係	たいちゅうかんけい		0	0	relations between Taiwan and China
+台密	たいみつ		0	0	esoteric Buddhism of the Japanese Tendai sect
+台辞	だいじ		0	0	words; one's lines
+台無しになる;台なしになる	だいなしになる	5	0	0	to come to nothing; to be spoiled; to be spoilt
+費え;弊え;潰え	ついえ		0	0	wasteful expenses
+詰み	つみ		1	0	checkmate
+詰めて通う	つめてかよう	5	0	0	to frequent tirelessly
+述べ立てる	のべたてる	1	0	0	to relate at great length; to dwell eloquently (on)
+走り掛ける;走りかける	はしりかける	1	0	0	to start running
+場合に応じて	ばあいにおうじて		0	0	in accordance with the situation
+婆や	ばあや		0	1	elderly housekeeper; elderly maid|wet nurse; nanny
+売却益	ばいきゃくえき		0	0	profit on sales
+貝独楽	べいごま;べえごま;ばいごま;ベーゴマ;べーごま		0	1	spinning top (traditionally made of Japanese babylon shell)
+陪侍	ばいじ		0	0	retainer; attending on the nobility
+倍にして返す	ばいにしてかえす	5	0	0	to repay double the original amount|to repay x times the original amount
+枚を銜む;枚を含む	ばいをふくむ	5	0	0	(of a horse) to be gagged
+馬鹿なことをする;馬鹿な事をする;馬鹿な事を為る	ばかなことをする	s	0	0	to do a silly thing
+化けの皮を現わす;化けの皮を現す	ばけのかわをあらわす	5	0	0	to expose one's true colors (colours); to expose one's true character
+場所を取る;場所をとる	ばしょをとる	5	0	0	to take up space; to occupy space
+場を取る	ばをとる	5	0	0	to occupy much space
+万軍の主	ばんぐんのしゅ		0	0	Lord of hosts
+晩生植物	ばんせいしょくぶつ		0	0	slow grower
+番に当たる	ばんにあたる	5	0	0	to have one's turn; to be on duty; to have one's inning
+峰伝い	みねづたい		0	0	along the ridges
+峰続き	みねつづき		0	0	succession of peaks
+峰々;峰峰	みねみね		0	0	peaks
+腰囲	ようい		0	0	hip measurement
+腰間	ようかん		0	0	hips
+馬刺し;馬刺	ばさし		0	0	horse-meat sashimi
+抜去	ばっきょう		0	0	extraction; withdrawal; evulsion; avulsion
+バッファ確保失敗	バッファかくほしっぱい		0	0	buffer (full) error (i.e. space cannot be reserved as it is full)
+	ベルセルク;バーサーク		0	0	berserk
+	ベルベーヌ;バーベナ		0	0	verbena
+	バイオインフォマティクス		0	0	bioinformatics
+	バイじい		0	0	old man who takes Viagra
+	バストフィット;バスト・フィット		0	0	the way a bra fits
+	バストレ		0	0	bass-treble
+バッタ物;ばった物	バッタもん=バッタ物;ばったもん=ばった物;ばったもの=ばった物;バッタもの=バッタ物;バッタモン;バッタモノ		0	1	goods sold off through irregular channels (usu. at very low prices); merchandise obtained by buying out the inventories of failed retailers instead of going through normal wholesale channels|fake merchandise; unlicensed merchandise; knockoff
+散	ばら;バラ		0	1	loose articles (not packaged with other things); bulk items; individual items|coins; small change
+	バリコン		0	0	variable condensor
+	バルボル		0	0	valve volt; vacuum tube volt meter
+バイフューエル車	バイフューエルしゃ		0	0	dual-fuel vehicle; bi-fuel vehicle
+	バギーカー;バギー・カー		0	0	dune buggy; beach buggy
+	バッティングピッチャー		0	0	batting practice pitcher
+	バテンレース		0	0	Battenberg lace
+	バトルロイヤル;バトルロワイヤル;バトル・ロイヤル;バトル・ロワイヤル		0	0	battle royal (pro wrestling)|battle royale (game genre)
+	バルカンファイバー;バルカン・ファイバー		0	0	vulcanized fiber; vulcanised fiber; vulcanized fibre; vulcanised fibre
+	バルクワイン;バルク・ワイン		0	0	barreled wine
+ばい貝	ばいがい		0	0	whelk; small water snails
+馬脚を現す;馬脚をあらわす;馬脚を露わす;馬脚を露す	ばきゃくをあらわす	5	0	0	to reveal one's true nature; to show one's true colours; to give oneself away; to be exposed (of a lie, etc.)
+	ヴァルキリー;バルキリー		0	0	Valkyrie
+	バシリスク;バジリスク		0	0	basilisk
+	バグベア		0	0	bugbear
+	バンシー		0	0	banshee
+	ばらす	5	3	0	to expose; to lay open (e.g. secret)|to take apart; to disassemble|to kill; to murder|to dress (meat); to butcher|to lose (a fish from the hook)
+慰安旅行	いあんりょこう		0	0	pleasure trip; company (office) trip
+慰労金	いろうきん		0	0	bonus; reward for one's services
+異常気象	いじょうきしょう		0	0	abnormal weather
+異性関係	いせいかんけい		0	0	relationships with the opposite sex
+印刷屋	いんさつや		0	0	printer
+印刷技術	いんさつぎじゅつ		0	0	printing technique
+印刷用紙	いんさつようし		0	0	printing paper
+陰極管	いんきょくかん		0	0	cathode(-ray) tube
+議院内閣制	ぎいんないかくせい		0	0	parliamentary system of government
+議会主義	ぎかいしゅぎ		1	0	parliamentarism
+議決機関	ぎけつきかん		0	0	legislative organ
+数値解析	すうちかいせき		0	0	numerical analysis
+数理哲学	すうりてつがく		0	0	philosophy of mathematics; mathematical philosophy
+売春宿	ばいしゅんやど		0	0	brothel
+走行車線	そうこうしゃせん		0	0	slow (cruising) lane
+売買契約	ばいばいけいやく		0	0	contract for (of) sale
+陪審制度	ばいしんせいど		0	0	jury system
+爆弾発言	ばくだんはつげん		0	0	bombshell announcement (statement)
+伴奏者	ばんそうしゃ		0	0	accompanist
+	バーコードヘア;バーコード・ヘア		0	0	combover; comb-over; hair combed in stripes across a bald pate
+議院運営委員長	ぎいんうんえいいいんちょう		0	0	House Steering Committee Chairman
+異人種	いじんしゅ		0	0	alien (different) race
+異民族	いみんぞく		0	0	different race; different ethnic group; different peoples
+陰金田虫	いんきんたむし		0	0	ringworm (of the groin); jock itch; tinea cruris
+陰金	いんきん		0	0	ringworm (of the groin); jock itch; tinea cruris
+数え方	かぞえかた		0	0	counting system; way (manner) of counting
+数表	すうひょう		0	0	table (of logarithms)
+走禽類	そうきんるい		0	0	cursorial birds; runners
+走力	そうりょく		1	0	running ability
+顰み;顰	ひそみ;ひん=顰		0	0	knitted brows; frown
+バッチ処理	バッチしょり		0	0	batch processing
+	バリアフリー;バリアーフリー;バリア・フリー;バリアー・フリー		0	0	barrier-free; planning or design to facilitate accessibility for the elderly and disabled
+ウイルス病;バイラス病	ウイルスびょう=ウイルス病;バイラスびょう=バイラス病		0	0	virus disease; viral disease
+バブル経済	バブルけいざい		0	0	bubble economy
+バブル経済時代	バブルけいざいじだい		0	0	bubble economy era
+獏;貘	ばく;バク		0	1	tapir (Tapirus spp.)|mo; mythological Chinese chimera similar to a tapir, said to devour bad dreams
+バイキング料理	バイキングりょうり		0	0	smorgasbord; all-you-can-eat buffet
+バイパス手術	バイパスしゅじゅつ		0	0	bypass operation
+バイメタル温度計	バイメタルおんどけい		0	0	bimetal thermometer
+バイヤー法	バイヤーほう		0	0	Bayer process
+バスに乗り遅れる	バスにのりおくれる	1	0	0	to fall behind the times; to miss out (on an opportunity); to miss the boat; to miss the bus
+バズーカ砲	バズーカほう		0	0	bazooka
+バナジウム鋼	バナジウムこう		0	0	vanadium steel
+バフ盤	バフばん		0	0	buffing machine
+バブル現象	バブルげんしょう		0	0	bubble
+バルビツール酸;バルビツル酸	バルビツールさん=バルビツール酸;バルビツルさん=バルビツル酸		0	0	barbituric acid
+バロック音楽	バロックおんがく		0	0	baroque music
+バチカン市国;ヴァチカン市国	バチカンしこく=バチカン市国;ヴァチカンしこく=ヴァチカン市国		0	0	Vatican City; Vatican City State
+異型分裂	いけいぶんれつ		0	0	heterotypic division
+異形配偶子	いけいはいぐうし		0	0	anisogamete
+異系交配	いけいこうはい		0	0	exogamy; outbreeding
+異国情調	いこくじょうちょう		0	0	exoticism
+異常血色素症	いじょうけっしきそしょう		0	0	hemoglobinopathy
+異常心理学	いじょうしんりがく		0	0	abnormal psychology
+異常震域	いじょうしんいき		0	0	region of anomalous seismic intensity
+異常妊娠	いじょうにんしん		0	0	abnormal pregnancy
+異常分娩	いじょうぶんべん		0	0	abnormal delivery
+異食症	いしょくしょう		0	0	allotriophagy; pica
+異数性	いすうせい		0	0	aneuploidy; heteroploidy
+異数体	いすうたい		0	0	heteroploid
+異名同音	いめいどうおん		0	0	enharmonic
+印刷インキ	いんさつインキ		0	0	printing ink
+印刷電信	いんさつでんしん		0	0	printing telegraphy
+印象派美術	いんしょうはびじゅつ		0	0	impressionism
+陰で糸を引く	かげでいとをひく	5	0	0	to pull wires; to pull strings
+陰イオン	いんイオン		1	0	anion
+陰核	へのこ		0	0	testicles|penis
+陰樹	いんじゅ		0	0	shade tree
+灰重石	かいじゅうせき		0	0	scheelite
+灰色雁	はいいろがん		0	0	eastern greylag goose (aquatic bird, Anser anser)
+灰色熊	はいいろぐま;ハイイログマ		0	1	grizzly bear (Ursus arctos horribilis)
+灰吹法	はいふきほう		0	0	cupellation
+	バーゼ		0	0	base
+	バックスタッブ		0	0	backstab
+馬車馬	ばしゃうま		0	0	cart-horse; work-horse|doing something wholeheartedly; doing with one's undivided attention
+張り	ばり		4	0	in the style of (esp. literary, artistic, etc. works); reminiscent of|attached or stretched on
+	バイバイ		0	0	bye-bye; good-bye; see you; so long|saying goodbye; parting
+バチ環	バチかん;バチカン		0	0	clasp or ring for attaching a pendant to a chain
+灰釉	はいぐすり		0	0	ash glaze (type of fundamental glaze used in ancient times made from the ashes of raw materials such as unhulled rice, straw, oak and pine)
+罰を与える	ばつをあたえる	1	0	0	to punish (e.g. a child, etc.)
+バラ肉;ばら肉;肋肉	バラにく=バラ肉;ばらにく=ばら肉,肋肉		0	0	boneless rib (esp. of pork or beef); boned rib
+	バーゲンハンティング;バーゲン・ハンティング		0	0	bargain hunting
+	バーチャルウォレット;バーチャル・ウォレット		0	0	virtual wallet
+	バイオテロリズム		0	0	bioterrorism
+	バイオディーゼル		0	0	biodiesel
+	バスジャック;バス・ジャック		0	0	bus hijacking
+	バックオフィス;バック・オフィス		0	0	back office
+	バッゲージ		0	0	baggage; luggage
+	バンコマイシン;パンコマイシン		0	0	vancomycin
+バンコマイシン耐性腸球菌;パンコマイシン耐性腸球菌	バンコマイシンたいせいちょうきゅうきん=バンコマイシン耐性腸球菌;パンコマイシンたいせいちょうきゅうきん=パンコマイシン耐性腸球菌		0	0	vancomycin resistant enterococci; VRE
+異種移植	いしゅいしょく		0	0	xenotransplant; heterograft; heteroplastic transplantation; heteroplasty
+議員特権	ぎいんとっけん		0	0	parliamentary privilege
+議会制民主主義	ぎかいせいみんしゅしゅぎ		0	0	parliamentary democracy
+繰延税金資産	くりのべぜいきんしさん		0	0	deferred tax asset; DTA
+声道	せいどう		0	0	vocal tract
+潰瘍性大腸炎	かいようせいだいちょうえん		0	0	ulcerative colitis
+馬番連勝	ばばんれんしょう		0	0	post (horse racing)
+陪審制	ばいしんせい		0	0	jury system
+爆破予告	ばくはよこく		0	0	bomb warning
+番号帳	ばんごうちょう		0	0	directory or book of numbers (e.g. telephone nos)
+	バジル		0	0	basil
+	バスガイド;バス・ガイド		0	0	bus tour guide
+	バックライト;バック・ライト		0	0	back light; backlight; backlite; backup light
+	バルボア		0	0	balboa
+	バンドエイド;バンドエード		0	0	band aid; adhesive bandage
+爆	ばく		0	0	burst of laughter; roar of laughter
+バタ足;ばた足;バタ脚;ばた脚	バタあし=バタ足,バタ脚;ばたあし=ばた足,ばた脚;バタアシ		0	0	flutter kick (swimming); the thrash
+爆睡	ばくすい		0	0	sleeping like a log; (being) fast asleep (bombed, crashed)
+	バミューダ;バーミューダ		0	0	Bermuda|Bermuda shorts
+	バハマ		0	0	Bahamas
+泰	タイ		5	1	Thailand
+バントゥ系言語	バントゥけいげんご		0	0	Bantu language (of the Bantu language family)
+	バーニング		0	0	burning
+	バングラデシュ		0	0	Bangladesh
+	バルバドス		0	0	Barbados
+婆ちゃん;祖母ちゃん	ばあちゃん		3	1	granny; grandma; gran|old lady; old woman
+馬鹿げる	ばかげる;バカげる	1	0	0	to look foolish
+数ヶ国;数ケ国;数か国;数カ国;数箇国	すうかこく		0	0	various countries; several countries
+数ヶ所;数ケ所;数か所;数カ所;数箇所	すうかしょ		0	0	various places; several sources
+数件	すうけん		0	0	several items; many items
+数行	すうぎょう		0	0	several lines; many lines
+数社	すうしゃ		0	0	several companies
+数珠繋ぎ;数珠つなぎ	じゅずつなぎ		0	0	linking together; tying in a row
+数少ない	かずすくない	i	3	0	few in number
+数多い	かずおおい	i	0	0	many; a multiplicity of
+走り出る	はしりでる	1	0	0	to run out (e.g. of the room)
+馬鹿な真似	ばかなまね		0	0	tomfoolery; monkey business
+	バーミリオン		0	0	vermilion
+	バシリカ		0	0	basilica (church)
+泰山北斗	たいざんほくと		0	0	great authority; eminent person; luminary; Mount Tai and the Big Dipper
+タイ語;泰語	タイご		0	0	Thai (language)
+	ばやい;バヤイ;ばわい;バワイ		0	0	case; situation
+議論の余地	ぎろんのよち		0	0	room for argument
+	パミストン;パミストーン;バミストン		0	0	pumice stone
+声明文	せいめいぶん		0	0	proclamation; statement
+バカの壁;馬鹿の壁	バカのかべ=バカの壁;ばかのかべ=馬鹿の壁		0	0	stupidity barrier; stupidity as an obstacle to coming to a mutual understanding
+	バグる	5	0	0	to behave buggily (of software); to act up; to behave strangely
+数分後	すうふんご		0	0	a few minutes later; after a few minutes
+番	ばん		3	0	number (in a series)|(one's) turn|watch; guard; lookout|rank; standing; position|bout; match
+番付外	ばんづけがい		0	0	outside the rankings
+台覧相撲	たいらんずもう		0	0	wrestling performed in the presence of the empress or crown prince
+場所入	ばしょいり		0	0	arrival of the wrestlers to the tournament venue
+場所手当	ばしょてあて		0	0	allowance for non-salaried wrestlers during tournaments
+場所布団	ばしょぶとん		0	0	waiting wrestler's sitting cushion
+番付表	ばんづけひょう		0	0	table of rankings
+番付編成会議	ばんづけへんせいかいぎ		0	0	rank-deciding committee
+	バル		0	0	balcony|Spanish bar; Spanish-style restaurant with a counter, serving food, alcoholic drinks, and coffee
+灰汁抜き;あく抜き	あくぬき		0	0	removal of astringent taste (e.g. by cooking)
+あく抜け;灰汁抜け	あくぬけ		0	0	(state of) having got rid of something (e.g. bad taste)
+爆走	ばくそう		0	0	racing noisily (in a car, motorcycle, etc.); roaring (e.g. down the street)
+陰忍	いんにん		0	0	camouflaged ninja
+番代	ばんだい		0	0	taking turns|relieving the guard
+数歩	すうほ		0	0	several steps
+述語動詞	じゅつごどうし		0	0	predicate verb; predicator
+述語論理	じゅつごろんり		0	0	predicate logic; predicate calculus
+	ば		3	0	if ... then; when|and|why don't you...?|the more (one does something)
+バーコード頭	バーコードあたま		0	0	someone with hair combed in stripes across their bald spot
+あくを取る;灰汁を取る	あくをとる	5	0	0	to remove the scum (from a broth or liquid); to skim (a liquid)
+異端邪説	いたんじゃせつ		0	0	heretical doctrine (thought, faith)
+議論百出	ぎろんひゃくしゅつ		0	0	diverse arguments arising in great numbers
+腰掛け仕事;腰掛仕事	こしかけしごと		0	0	temporary employment; a temporary job while looking for a better job; work just to kill time
+困苦欠乏	こんくけつぼう		0	0	hardships and privations
+泰山鳴動;大山鳴動	たいざんめいどう		0	0	big fuss over nothing; much cry and little wool; much ado about nothing
+台風一過	たいふういっか		0	0	clear weather after a typhoon has passed
+罵詈讒謗	ばりざんぼう		0	0	reviling; vilification; abusive language; lashing somebody using abusive language
+馬鹿慇懃	ばかいんぎん		0	0	overdone politeness; polite to a fault; feigned politeness
+伴食宰相	ばんしょくさいしょう		0	0	incompetent cabinet minister; figurehead minister
+万古不易	ばんこふえき		0	0	eternally unchanging
+万死一生	ばんしいっしょう		0	0	advancing in the face of death; having a narrow escape from the jaw of death
+万事万端	ばんじばんたん		0	0	everything; all things; all affairs; all matters
+万物流転	ばんぶつるてん		0	0	all things are in a state of flux; everything is constantly changing
+万緑一紅	ばんりょくいっこう		0	0	one red flower standing out in a sea of green vegetation; one item of quality standing out among many; one woman among many men
+馬勒	ばろく		0	0	bridle
+声を出す;声をだす	こえをだす	5	0	0	to speak; to say; to vocalize
+	バイオメトリクス;バイオメトリックス		0	0	biometrics
+台	うてな		0	0	tower|stand; pedestal|calyx
+	バプテスマ		0	0	baptism
+バイオ技術	バイオぎじゅつ		0	0	biotechnology
+数種	すうしゅ		0	0	several varieties; poly-
+太平無事;泰平無事	たいへいぶじ		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+異国趣味	いこくしゅみ		0	0	taste for the exotic; infatuation with a foreign way of life; exoticism
+異字同訓	いじどうくん		0	0	different kanji with the same Japanese reading (and usu. a similar meaning)
+異聞奇譚	いぶんきたん		0	0	strange stories and curious tales
+異類異形	いるいいぎょう		0	0	strange-looking creatures; spirits and goblins
+陰陽五行	いんようごぎょう;おんようごぎょう		0	0	the cosmic dual forces (yin and yang) and the five elements (metal, wood, water, fire and earth) in Chinese cosmology
+陰陽和合	いんようわごう		0	0	the harmony of yin and yang energies
+議論沸騰	ぎろんふっとう		0	0	discussion (argument) becoming heated; debate being in a ferment
+困苦窮乏	こんくきゅうぼう		0	0	hardships and privations
+数的優勢	すうてきゆうせい		0	0	superiority in number; numerical superiority
+台風銀座	たいふうぎんざ		0	0	the typhoon Ginza; the area (of Japan) where typhoons frequently pass
+灰色高官	はいいろこうかん		0	0	high official suspected of corruption
+買収工作	ばいしゅうこうさく		0	0	bribery scheme; acquisition maneuver
+売名行為	ばいめいこうい		0	0	act of self-advertisement; publicity stunt
+場外市場	ばがいしじょう		0	0	over-the-counter market; OTC market
+馬鹿律儀	ばかりちぎ		0	0	honest and straightforward to a fault
+爆弾宣言	ばくだんせんげん		0	0	bombshell announcement (declaration)
+爆弾発表	ばくだんはっぴょう		0	0	bombshell announcement (statement)
+暴露戦術	ばくろせんじゅつ		0	0	exposure tactics; muckraking tactics
+跋扈跳梁	ばっこちょうりょう		0	0	evildoers being rampant and roaming at will
+抜山蓋世	ばつざんがいせい		0	0	great strength and energy (of a mighty hero); Herculean strength and vitality
+抜本塞源	ばっぽんそくげん		0	0	eradication of (sources of) evil; laying the ax to the root of evil
+万国共通	ばんこくきょうつう		0	0	worldwide; common to the whole world; universal
+万夫不当	ばんぷふとう		0	0	being a match for thousands; being a mighty warrior (combatant)
+バク転;バック転	バクてん=バク転;バックてん=バック転		0	0	backward somersault; back handspring; backflip
+異	い		0	0	difference (of opinion)|strange; odd; unusual|different
+バルサミコ酢	バルサミコす		0	0	balsamic vinegar
+	バッドエンド;バッド・エンド		0	0	bad ending (in a film, novel, etc.); unhappy ending
+詰まらなそう	つまらなそう		0	1	bored; bored-looking; uninterested
+詰まらなさそう	つまらなさそう		0	1	bored; bored-looking; uninterested
+異界	いかい		0	0	spirit world; underworld; the next world
+数独	すうどく;すどく		0	0	sudoku; number puzzle in which digits may only occur once per block
+何れか;孰れか;孰か	いずれか		0	1	any of; either of; (to) any
+灰鉄ザクロ石	はいてつザクロいし		0	0	andradite
+抜染	ぬきぞめ;ばっせん		0	0	discharge printing; discharge style
+灰色狼	はいいろおおかみ		0	0	(European) gray wolf (carnivore, Canis lupus lupus); grey wolf
+	ばたつく;バタつく	5	0	0	to clatter; to flap (noisily); to rattle; to walk around being unable to settle down
+	ばらつく;バラつく	5	0	0	to rain (drops on the large side); to go to pieces; to be taken apart
+場繋ぎ;場つなぎ	ばつなぎ		0	0	filling in (e.g. between speakers at a meeting, acts at a show); material used to fill in (between speeches at a meeting, etc.); anecdote
+バタ臭い	バタくさい	i	0	0	Western-influenced; occidental-looking; exotic; smelling of butter
+バラ目	バラもく		0	0	Rosales (order of plants)
+バラ科	バラか		0	0	Rosaceae (plant family); rose
+異人館	いじんかん		0	0	Western style residences built mostly for early foreign settlers during the end of the Shogunate and the Meiji era
+印加	いんか		0	0	impression; superimposition; application
+焙煎	ばいせん		0	0	roasting (e.g. of coffee)
+	バカップル		0	0	love birds; sickeningly sweet and soppy couple
+爆燃	ばくねん		0	0	deflagration|knocking (e.g. in car engines)
+	ばっちい;ばっちー;ばっちぃ	i	0	0	dirty; unclean
+	バッチグー;ばっちぐー;バッチ・グー		0	0	just right!; excellent!
+	バイアル		0	0	vial
+陰々;陰陰	いんいん		0	0	dark and desolate; forlorn
+バセドー病	バセドーびょう		0	0	Basedow's disease
+	バッター		0	0	batter
+バルトリン腺	バルトリンせん		0	0	Bartholin's glands
+バンアレン帯	バンアレンたい		0	0	the Van Allen (radiation) belt (layer)
+バリオン間相互作用	バリオンかんそうごさよう		0	0	baryon-baryon interaction
+	バリオン		0	0	baryon
+	バイリン		0	0	bilingual; bilingualism
+数え違える	かぞえちがえる	1	0	0	to miscount; to count wrongly (e.g. pages)
+数え直す;数えなおす	かぞえなおす	5	0	0	to count again
+数物科学	すうぶつかがく		0	0	mathematical and physical sciences
+異性化糖	いせいかとう		0	0	isomerized sugar; high-fructose corn syrup; HFCS
+煤塵	ばいじん		0	0	dust and soot; particulate matter
+詰め込み勉強	つめこみべんきょう		0	0	cramming (e.g. for an exam)
+バス賃	バスちん		0	0	bus fare
+	バファリン;バッファリン		3	0	Bufferin (brand of buffered aspirin)
+走り寄る	はしりよる	5	0	0	to run up to
+声母	せいぼ		0	0	initial (part of Chinese syllable)
+万歳三唱	ばんざいさんしょう		0	0	three cheers
+梅肉	ばいにく		0	0	shredded dried plum; plum pulp
+	バイアグラ		0	0	Viagra
+罰ゲーム	ばつゲーム		0	0	batsu game; punishment given to the loser of a game or contest
+バタ屋	バタや		0	0	ragman; garbage man
+馬鹿チョンカメラ	ばかチョンカメラ;バカチョンカメラ		0	1	automatic camera
+馬鹿でもチョンでも	ばかでもチョンでも		0	0	easy; simple; even if you're an idiot or a simpleton
+番太	ばんた		0	0	watchman (implies low rank or burakumin status)
+馬連;馬楝	ばれん		0	0	disk-shaped pad for pressing paper when making a print from a wood block; rubbing pad; baren
+板状	ばんじょう		0	0	board, plank or sheet shaped
+爆発物取締罰則	ばくはつぶつとりしまりばっそく		0	0	Criminal Regulations to Control Explosives
+	バリ;ばり		0	0	burr (e.g. on a machined edge)
+	バウチャー		0	0	voucher
+陰口をたたく;陰口を叩く	かげぐちをたたく	5	0	0	to backbite
+数に物を言わせて	かずにものをいわせて		0	0	on the strength of numbers
+数をこなす;数を熟す	かずをこなす	5	0	0	to deal with a large number
+馬鹿っぽい	ばかっぽい;バカっぽい	i	0	1	stupid; silly
+散播き;ばら撒き	ばらまき		0	1	broadcasting (e.g. seed); disseminating|distributing (e.g. favours); pork barrelling
+陰道	いんどう		0	0	vagina|love-making technique
+異性愛	いせいあい		0	0	heterosexual love; heterosexuality
+発条秤;ばね秤	ばねばかり		0	0	spring balance; spring scale; pull tension gauge
+陰極板	いんきょくばん		0	0	negative plate
+議運委	ぎうんい		0	0	Committee on Rules and Administration (Diet)
+	バイマックルー;バイマクルー		0	0	kaffir lime leaves
+台湾国民党	たいわんこくみんとう		0	0	Kuomintang (Taiwanese Nationalist Party)
+馬鹿穴	ばかあな		0	0	clearance hole (hole for a bolt, screw, etc., which is large enough to allow the thread, etc. to pass through)
+印欧祖語	いんおうそご		0	0	Proto-Indo-European (language)
+印欧基語	いんおうきご		0	0	Proto-Indo-European (language)
+晩白柚	ばんぺいゆ;バンペイユ		0	0	cultivar of pomelo (Citrus maxima, Citrus grandis)
+陰茎包皮	いんけいほうひ		0	0	foreskin
+陰核包皮	いんかくほうひ		0	0	clitoral hood; prepuce of clitoris
+壊滅的;潰滅的	かいめつてき		0	0	devastating; catastrophic; crushing
+台直し鉋;台直しかんな	だいなおしかんな		0	0	plane with a blade at ninety degrees to its base used for maintaining the bases of other wooden planes
+腰穿き;腰ばき	こしばき		0	0	wearing one's pants low (so that they hang from the hip rather than the waist)
+腰パン	こしパン		0	0	wearing one's pants low (so that they hang from the hip rather than the waist); pants worn in such a manner
+印象主義者	いんしょうしゅぎしゃ		0	0	impressionist
+	バンキング		0	0	banking
+爆発音	ばくはつおん		0	0	sound of an explosion
+議する	ぎする	s	0	0	to consult somebody; to talk something over
+声を呑む;声を吞む;声をのむ;声を飲む	こえをのむ	5	0	0	to choke up; to be speechless|to hold one's tongue
+	ばっくれる;バックレる;バックれる	1	0	0	to feign ignorance|to evade one's responsibilities
+	ばっくれ		0	0	feigning ignorance|evading one's responsibilities
+印象深い	いんしょうぶかい	i	0	0	deeply impressive; memorable; striking
+異を唱える	いをとなえる	1	0	0	to raise an objection; to voice an opinion different from those of others
+倍付け	ばいづけ		0	0	paying (or paying out) double; (after number N) paying N times as much
+	ばっと		0	0	suddenly; in a flash; rapidly; nimbly
+	バッシュ;バッシュー		0	0	basketball shoes
+印顆	いんか		0	0	stamp; seal
+万緑叢中紅一点	ばんりょくそうちゅうこういってん		0	0	one red flower standing out in a sea of green vegetation; one item of quality standing out among many; one woman among many men
+異常行動	いじょうこうどう		0	0	abnormal behavior (behaviour)
+つぶしが利く;潰しが利く	つぶしがきく	5	0	0	to be valuable as scrap; to be able to do other work; to have marketable skills
+詰め腹を切らされる	つめばらをきらされる	1	0	0	to be forced to bear the responsibility and resign; to be driven out of office
+ばつを合わせる	ばつをあわせる	1	0	0	to make one's story to seem coherent; to adjust one's story to fit the situation
+	バスターミナル;バス・ターミナル		0	0	bus terminal
+	バイオバンク		0	0	DNA repository
+	バースデーケーキ;バースデー・ケーキ		0	0	birthday cake
+陰乍ら;陰ながら	かげながら		0	1	secretly (cheer, pray, etc. for someone); in secret; from the sidelines; at a distance
+万霊節	ばんれいせつ		0	0	All Souls' Day
+雰囲気を壊す	ふんいきをこわす	5	0	0	to spoil the mood
+	バスオイル;バス・オイル		0	0	bath oil
+数限りない;数かぎりない	かずかぎりない	i	0	0	uncountable; innumerable
+バンド名	バンドめい		0	0	band name
+台風並み	たいふうなみ		0	0	typhoon-strength (winds, etc.)
+	バイラテラリズム		0	0	bilateralism
+議員年金	ぎいんねんきん		0	0	legislators' pension (and retirement benefits)
+バイオ燃料	バイオねんりょう		0	0	biofuel
+陪審裁判	ばいしんさいばん		0	0	trial by jury; jury trial
+印契	いんげい;いんけい		0	0	mudra (symbolic hand gesture)
+売約証書	ばいやくしょうしょ		0	0	deed of sale
+数直線	すうちょくせん		0	0	number line (e.g. on a graph); real number line
+台本作家	だいほんさっか		0	0	scriptwriter
+番町政策研究所	ばんちょうせいさくけんきゅうじょ		0	0	Banchō Seisaku Kenkyūjo (faction of the LDP)
+	バーツ		0	0	baht (Thai monetary unit)
+番記者	ばんきしゃ		0	0	reporter assigned to cover a particular person in order to get the most up-to-date information; beat reporter
+つまらない物ですが;詰まらない物ですが;詰らない物ですが	つまらないものですが		0	1	it's not much, but ...
+馬鹿よけ	ばかよけ;バカよけ		0	0	foolproof
+	バオバブ		0	0	baobab (Adansonia spp.); monkey-bread tree
+バス専用レーン	バスせんようレーン		0	0	bus lane (of a highway)
+馬鹿チョン	ばかチョン;バカチョン		0	1	foolproof; idiot-proof|point-and-shoot (camera)
+陰陽暦	いんようれき		0	0	lunisolar calendar
+議論になる	ぎろんになる	5	0	0	to get into an argument; to come to discuss|to be controversial (usu. as an adjectival phrase); to be contentious
+	バイブ;ヴァイブ		0	0	vibrator|vibe; feeling; atmosphere|vibes; vibraphone|vibration
+	バラッド		0	0	ballad
+	バード		0	0	bird|bard (esp. in RPG games)
+印紙税法	いんしぜいほう		0	0	stamp duty law
+売買一任勘定	ばいばいいちにんかんじょう		0	0	discretionary account (in securities)
+万聖節	ばんせいせつ		0	0	All Saints' Day; All Hallows' Day
+馬鹿松茸	ばかまつたけ;バカマツタケ		0	1	Tricholoma bakamatsutake (mushroom); false matsutake
+ばらばら事件	ばらばらじけん		0	0	murder case in which the victim is chopped into pieces; mutilation murder case
+陰府	いんぷ;よみ		0	0	path to the netherworld (underworld); Hades; Hell
+ＶＡＮ	バン;ヴァン;ブイエーエヌ		0	0	value-added network; VAN
+陰圧	いんあつ		0	0	negative pressure
+蕃茘枝	ばんれいし		0	1	sweetsop (Annona squamosa)
+台湾茶	たいわんちゃ		0	0	Taiwanese tea (i.e. oolong)
+ＶＳ	ブイエス;バーサス		0	0	versus; vs.; v.
+台湾波布;台湾飯匙倩	たいわんはぶ		0	1	Taiwanese habu (Trimeresurus mucrosquamatus)
+バーキットリンパ腫	バーキットリンパしゅ		0	0	Burkitt's lymphoma
+陰茎亀頭	いんけいきとう		0	0	glans penis
+陰核亀頭	いんかくきとう		0	0	glans clitoridis
+陰茎海綿体	いんけいかいめんたい		0	0	corpus cavernosum penis; cavernous body of penis
+陰核海綿体	いんかくかいめんたい		0	0	corpus cavernosum clitoridis (either of two bodies of clitoral erectile tissue)
+印パ	いんパ		0	0	India and Pakistan
+	バトル		0	0	battle
+番茶も出花	ばんちゃもでばな		0	0	even a homely girl looks beautiful at the peak of her youth; even coarse tea tastes good when freshly-brewed
+バラモン教;婆羅門教	バラモンきょう=バラモン教;ばらもんきょう=婆羅門教		0	0	Brahmanism
+万有引力定数	ばんゆういんりょくていすう		0	0	gravitational constant (G)
+半道海豚	ばんどういるか;はんどういるか;バンドウイルカ;ハンドウイルカ		0	1	bottlenose dolphin; bottlenosed dolphin (Tursiops truncatus)
+異形;異型	いけい		0	0	atypical appearance; atypicality; heteromorphy
+アクが強い;あくが強い;灰汁が強い	アクがつよい=アクが強い;あくがつよい=あくが強い,灰汁が強い	i	0	0	having a strong alkaline taste; harsh to the taste|excessively strong-willed; fiercely individualistic; strongly idiosyncratic
+陪都	ばいと		0	0	secondary capital city (of historical China)
+灰色星烏;灰色星鴉	はいいろほしがらす;ハイイロホシガラス		0	1	Clark's nutcracker (Nucifraga columbiana)
+腰壁	こしかべ		0	0	waist-high partition wall; breast wall
+	バンディット;バンデット		0	0	bandit
+	バンデリリェロ		0	0	banderillero
+場の量子論	ばのりょうしろん		0	0	quantum field theory
+場の理論	ばのりろん		0	0	field theory
+場の古典論	ばのこてんろん		0	0	classical field theory
+	バタール		0	0	batard (type of French bread)
+	バンジージャンプ;バンジー・ジャンプ		0	0	bungee-jumping; bungee jump
+異常性	いじょうせい		0	0	abnormality
+バージェス動物群	バージェスどうぶつぐん		0	0	Burgess fauna (animal fossils found in the Burgess Shale)
+台湾金魚	たいわんきんぎょ;タイワンキンギョ		0	1	paradise fish (Macropodus opercularis)
+腰白	こしじろ		0	0	short-sleeved kimono with a plain white backside
+声聞	しょうもん		0	0	sravaka (disciple of Buddha)|adherent of Hinayana Buddhism
+許りか	ばかりか		3	1	not only
+麦隴	ばくろう		0	0	field of grain (not rice)
+抜本	ばっぽん		0	0	eradication|drastic
+	バードウィーク;バード・ウィーク		0	0	Bird Week (starting on May 10 of each year)
+	ばってん		0	0	but; however; although
+	バイオエタノール		0	0	bioethanol
+盤領	まるえり;ばんりょう		0	0	round collar (of traditional Japanese clothing)
+輓近	ばんきん		0	0	lately; recently; in recent times
+走繞	そうにょう		0	0	kanji "run" radical at left
+数時間	すうじかん		3	0	a few hours
+数分	すうふん		3	0	several minutes; a few minutes
+麥繞;麦繞	ばくにょう		0	0	kanji "wheat" radical
+台湾鹿	たいわんじか;タイワンジカ		0	0	Formosan sika; Taiwan sika (Cervus nippon taiouanus)
+	バレエスキー;バレエ・スキー		0	0	ski ballet; acroski
+	ヴァルナ;バルナ		0	0	varna (each of the four Hindu castes)
+吠舎	バイシャ;ヴァイシャ		0	1	Vaishya; Vaisya (member of India's merchant-and-farmer caste)
+腰が低い;腰がひくい	こしがひくい	i	0	0	humble; modest
+棒々鶏;棒棒鶏	バンバンジー		0	0	bang bang chicken (Szechuan dish of chicken in a spicy sauce)
+声明;聲明	しょうみょう		0	0	sabdavidya (ancient Indian linguistic and grammatical studies)|chanting of Buddhist hymns (usu. in Sanskrit or Chinese)
+灰色鰭足鷸	はいいろひれあししぎ;ハイイロヒレアシシギ		0	1	red phalarope; grey phalarope (Phalaropus lobatus)
+	バッターボックス;バッター・ボックス		0	0	batter's box
+坂東三十三所	ばんどうさんじゅうさんしょ		0	0	33 sacred places in the Kanto Region (which was previously known as Bandō)
+馬鈴薯澱粉	ばれいしょでんぷん		0	0	potato starch
+鱰;鱪	しいら;シイラ		0	1	mahi-mahi (Coryphaena hippurus); common dolphinfish; dolphin; dorado
+異言	いげん		0	0	tongues (i.e. utterances or "languages" spoken during instances of glossolalia)
+異言を語る	いげんをかたる	5	0	0	to speak in tongues
+番号継続制	ばんごうけいぞくせい		0	0	(mobile phone) number portability (introduced to Japan in October 2005)
+ｘ	ばつ;バツ		0	1	x (mark); cross|MDMA; ecstasy; molly
+バルト語派	バルトごは		0	0	Baltic (branch of languages)
+バンツー語派	バンツーごは		0	0	Bantu (branch of languages)
+バンツー族	バンツーぞく		0	0	Bantu peoples
+馬鼻疽	ばびそ		0	0	glanders (contagious disease of horses)
+	バド		0	0	badminton
+数発	すうぱつ		0	0	several shots; several blows
+馬鹿たれ;馬鹿垂れ	ばかたれ;バカタレ		0	1	idiot; moron
+	バーサーカー;バーサーカ;ベルセルカー		0	0	berserker
+	バハイ		0	0	Baha'i|the Baha'i faith|a member of the Baha'i faith
+印象を与える;印象をあたえる	いんしょうをあたえる	1	0	0	to give an impression; to make an impression
+印可	いんか		0	0	dharma transmission (formal confirmation of a student's awakening by his master)|certificate of proficiency (in flower arrangement, etc.)
+	バスツアー;バス・ツアー		3	0	bus tour
+薔薇戦争;バラ戦争	ばらせんそう=薔薇戦争;バラせんそう=バラ戦争		0	0	War of the Roses
+	バタートースト;バター・トースト		0	0	buttered toast
+	バディシステム;バディ・システム		0	0	buddy system; the idea that divers always dive with a buddy to assist each other
+	バックフロートタイプ		0	0	type of scuba buoyancy control device with a back-mounted air bladder
+バランス感覚	バランスかんかく		0	0	sense of balance
+バース党;バアス党	バースとう=バース党;バアスとう=バアス党		0	0	Baath Party; Ba'ath Party
+数学的論理学	すうがくてきろんりがく		0	0	mathematical logic
+彰義隊	しょうぎたい		0	0	Shogitai (group of former Tokugawa retainers opposed to the Meiji government who fought in the battle of Ueno)
+バルカン戦争	バルカンせんそう		0	0	Balkan Wars (1912, 1913)
+	バーティゴ		0	0	vertigo
+	バルサム		0	0	balsam (resin)
+バルサム樅	バルサムもみ;バルサムモミ		0	1	balsam fir (Abies balsamea)
+	バレエスクール;バレエ・スクール		0	0	ballet school
+異端児	いたんじ		0	0	nonconformist; dissenter; maverick; enfant terrible
+蟠桃	ばんとう;バントウ		0	1	donut peach (Amygdalus persica var. compressa); UFO peach; flat peach; pan tao peach
+灰色蓬	はいいろよもぎ;ハイイロヨモギ		0	1	Artemisia sieversiana
+数咲き蓬;数咲き艾	かずざきよもぎ;カズザキヨモギ		0	1	Japanese mugwort (Artemisia princeps)
+	バスケットチーム;バスケット・チーム		0	0	basketball team
+麦汁ろ過;麦汁濾過	ばくじゅうろか		0	0	wort filtration; lautering; sparging
+麦汁	ばくじゅう		0	0	wort (beer before yeast is added); sweet wort
+	バスケ		0	0	basketball
+	バニオン		0	0	bunion
+	バスケットシューズ;バスケット・シューズ		0	0	basketball shoes
+買春	ばいしゅん;かいしゅん		0	0	buying sex; hiring a prostitute
+倍数比例の法則	ばいすうひれいのほうそく		0	0	law of multiple proportions
+	バイスプレジデント		0	0	vice-president
+蕃別	ばんべつ		0	0	clans supposedly descended from foreign lineage (i.e. Chinese or Korean)
+馬鹿に	ばかに;バカに		0	0	ridiculously; unusually; exceptionally
+峰桜;嶺桜	みねざくら;ミネザクラ		0	1	Japanese alpine cherry (Prunus nipponica)
+異;殊	こと;け		0	0	unusual; extraordinary
+異な	いな		0	0	strange; odd; unusual
+陰爻	いんこう		0	0	yin yao (broken line composing one third of a trigram)
+走行会	そうこうかい		0	0	track meet (non-competitive driving on a race course); track day; track event
+	ばつ		0	0	one's circumstances or condition, esp. compared to that of another|coherence (e.g. of a conversation)
+ばつが悪い;バツが悪い	ばつがわるい=ばつが悪い;バツがわるい=バツが悪い	i	0	0	awkward; uncomfortable; embarrassing
+陰謀論	いんぼうろん		0	0	conspiracy theory
+陰謀説	いんぼうせつ		0	0	conspiracy theory
+跋	ばつ		0	0	epilogue; postscript; envoi
+	バルバスバウ		0	0	bulbous bow (on a ship to reduce drag)
+貝多羅葉	ばいたらよう;ばいたらば		0	0	pattra (palmyra leaves used in Ancient India for writing upon)
+	バスターズ		0	0	busters (e.g. ghost busters)
+倍数性	ばいすうせい		0	0	polyploidy
+倍数体	ばいすうたい		0	0	polyploid
+アクの強い;あくの強い;灰汁の強い	アクのつよい=アクの強い;あくのつよい=あくの強い,灰汁の強い	i	0	0	harsh tasting; strongly alkaline tasting|excessively strong-willed; fiercely individualistic; strongly idiosyncratic
+バツの悪い;ばつの悪い	バツのわるい=バツの悪い;ばつのわるい=ばつの悪い	i	0	0	awkward; uncomfortable; embarrassing
+腰の強い	こしのつよい	i	0	0	firm; persevering; flexible and hard to break
+腰が軽い	こしがかるい		0	0	cheerfully working|hasty
+腰の軽い	こしのかるい	i	0	0	cheerfully working
+腰の重い	こしのおもい	i	0	0	slow in start work
+腰の低い;腰のひくい	こしのひくい	i	0	0	humble; modest
+腰を上げる	こしをあげる	1	0	0	to get up (from sitting); to stand up|to (finally) start to do something; to get off one's arse; to get off one's ass; to take action
+数段	すうだん		0	0	several (levels, floors)
+盤渉	ばんしき		0	0	(in Japan) 10th note of the ancient chromatic scale (approx. B)
+盤渉調	ばんしきちょう		0	0	banshiki mode (one of the six main gagaku modes)
+陰音階	いんおんかい		0	0	hemitonic pentatonic scale (pentatonic scale containing semitones)
+異性愛者	いせいあいしゃ		0	0	heterosexual
+バンクロフト糸状虫	バンクロフトしじょうちゅう		0	0	Wuchereria bancrofti (species of filaria)
+異翅類	いしるい		0	0	heteropterans (true bugs of suborder Heteroptera)
+板皮類	ばんぴるい		0	0	placoderms (extinct fishes of class Placodermi)
+台湾泥鰌	たいわんどじょう;タイワンドジョウ		0	1	blotched snakehead (Channa maculata)
+薔薇羽太	ばらはた;バラハタ		0	1	yellow-edged lyretail (Variola louti); lyretail grouper; coronation cod
+	バックミンスターフラーレン		0	0	buckminsterfullerene
+	バスケットリング;バスケット・リング		0	0	basketball hoop; basket hoop
+薦;菰	こも		0	0	woven straw mat (orig. made of wild rice leaves)|beggar
+秤量;称量	ひょうりょう;しょうりょう		0	0	measuring weight; weighing|maximum weight (on a scales)
+貝	ばい;バイ		0	1	Japanese babylon (species of shelled mollusk, Babylonia japonica); Japanese ivory shell|spinning top (traditionally made from a Japanese babylon shell)
+バイト代	バイトだい		0	0	earnings from a part-time job
+異字	いじ		0	0	different character; other character|variant character; different written form of a character
+	バースデーカード;バースデイカード;バースデー・カード;バースデイ・カード		0	0	birthday card
+	ばむ	5	0	0	to show signs of; to appear
+張る	ばる	5	0	1	to be prominently ...; to be persistently ...
+述語名詞	じゅつごめいし		0	0	predicate noun; predicate nominative
+述語形容詞	じゅつごけいようし		0	0	predicate adjective
+バタフライ効果	バタフライこうか		0	0	butterfly effect (chaos theory)
+	バタフライバルブ;バタフライ・バルブ		0	0	butterfly valve
+	バタフライナイフ;バタフライ・ナイフ		0	0	butterfly knife
+数牌	シューパイ;すうパイ;シュウパイ		0	0	suited tiles
+獰悪	どうあく		0	0	violent; cruel; fiendish
+倍する	ばいする	s	0	0	to double|to increase
+声が枯れる;声がかれる;声が嗄れる	こえがかれる	1	0	0	to become hoarse
+印する	いんする	s	0	0	to stamp (one's mark, etc.); to seal|to leave (one's footprints, etc.)
+バンドン会議	バンドンかいぎ		0	0	Bandung Conference (1955)
+詰まらぬ;詰らぬ	つまらぬ		0	1	dull; uninteresting; boring; tedious|insignificant; unimportant; trifling; trivial|absurd; foolish; silly|useless; pointless; disappointing
+詰まらん;詰らん	つまらん		0	1	dull; uninteresting; boring; tedious|insignificant; unimportant; trifling; trivial|absurd; foolish; silly|useless; pointless; disappointing
+許し;許	ばかし;ばっかし		0	1	approximately; about|only; nothing but|just (finished, etc.)
+馬頭琴	ばとうきん		0	0	morin khuur (stringed musical instrument of Mongolian origin); matouqin
+バッドキアリー症候群	バッドキアリーしょうこうぐん		0	0	Budd-Chiari syndrome
+ばら寿司;ばら鮨	ばらずし		0	0	type of sushi with a variety of ingredients sprinkled on the rice
+馬賊	ばぞく		0	0	mounted bandit (esp. historically in NE China from the end of the Qing dynasty)
+輓馬	ばんば		0	0	draft horse; cart horse
+台湾出兵	たいわんしゅっぺい		0	0	Taiwan Expedition (punitive expedition by the Japanese military forces; 1874)
+台流	たいりゅう		0	0	influx of Taiwanese pop culture (into Japan)
+走野老	はしりどころ;ハシリドコロ		0	1	Japanese belladonna (Scopolia japonica)
+異方	いほう		0	0	anisotropic
+	バガス		0	0	bagasse
+台湾語	たいわんご		0	0	Taiwanese (language); Taiwanese Hokkien
+バランスを取る	バランスをとる	5	0	0	to keep balance
+大鳥;鳳;鵬;鴻;凰	おおとり		0	0	large bird|peng (in Chinese mythology, giant bird said to transform from a fish)|fenghuang (Chinese phoenix)
+腰細	こしぼそ		0	0	narrow-waisted|red-banded sand wasp (Ammophila sabulosa)
+異次元	いじげん		0	0	different dimension
+万有在神論	ばんゆうざいしんろん		0	0	panentheism
+走査型多光子レーザ顕微鏡	そうさがたたこうしレーザけんびきょう		0	0	multiphoton laser scanning microscope
+異議申立て;異議申し立て;異議申立	いぎもうしたて		0	0	formal objection; opposition (e.g. to a patent)
+議	ぎ		0	0	discussion; deliberation|thought; opinion
+	バトンゾーン		0	0	exchange zone (in a relay race)
+場所もあろうに	ばしょもあろうに		0	0	of all places
+爆乳	ばくにゅう		0	0	enormous breasts
+	バレバレ		0	0	(of a lie, etc.) obvious; transparent
+議会選挙	ぎかいせんきょ		0	0	parliamentary election
+	バーコードリーダー;バーコードリーダ;バーコード・リーダー;バーコード・リーダ		0	0	bar-code reader
+	バージ		0	0	barge|ViRGE
+バージョン管理システム	バージョンかんりシステム		0	0	version control system
+バージョン番号	バージョンばんごう		0	0	version number
+バーストＳＲＡＭ	バーストエスラム		0	0	burst SRAM
+	バーストサイズ;バースト・サイズ		0	0	burst size
+	バーストデータ;バースト・データ		0	0	burst data
+	バーストトラフィック;バーストトラヒック;バースト・トラフィック;バースト・トラヒック		0	0	bursty traffic; burst traffic
+	バーストページ;バースト・ページ		0	0	burst page
+	バーストモード;バースト・モード		0	0	burst mode
+バーストモード転送	バーストモードてんそう		0	0	burst-mode transfer; burst operation
+バースト性	バーストせい		0	0	burstiness
+バースト長	バーストちょう		0	0	burst length
+バースト的	バーストてき		0	0	bursty
+バースト転送	バーストてんそう		0	0	burst transfer
+バースト伝送	バーストでんそう		0	0	burst transmission
+バースト頻度	バーストひんど		0	0	burst frequency
+バーチャルＬＡＮ	バーチャルラン		0	0	virtual Local Area Network; VLAN
+	バーチャルコーポレーション;バーチャル・コーポレーション		0	0	virtual corporation; VC
+	バーチャルコネクション;バーチャル・コネクション		0	0	virtual connection
+バーチャルサーキット識別子	バーチャルサーキットしきべつし		0	0	virtual channel identifier; VCI
+	バーチャルパス;バーチャル・パス		0	0	virtual path
+バーチャルパス識別子	バーチャルパスしきべつし		0	0	virtual path identifier; VPI
+	バーチャルマシン;バーチャル・マシン		0	0	virtual machine; VM
+	バーチャルメモリー;バーチャル・メモリー		0	0	virtual memory
+	バーチャルモール;バーチャル・モール		0	0	virtual mall
+	バーテックスシェーダ		0	0	vertex shader
+	バープリンタ;バー・プリンタ		0	0	bar printer
+	バーン		0	0	barn|road|bang; bam; wham
+	バーンインテスト;バーンイン・テスト		0	0	burn-in test
+バー印字装置	バーいんじそうち		0	0	bar printer
+	バイオコンピュータ		0	0	biocomputer
+	バイオス		0	0	BIOS
+	バイオレンスゲーム;バイオレンス・ゲーム		0	0	violent (computer, video) game
+	バイシーモス		0	0	Bi-CMOS
+	バイシンク		0	0	bisync; binary synchronous
+バイチ図	バイチず		0	0	Veitch diagram
+	バイトオーダー;バイト・オーダー		0	0	byte order
+	バイトコードインタープリタ;バイトコード・インタープリタ		0	0	byte code interpreter
+バイト値	バイトち		0	0	byte value
+	バイナリデータ;バイナリ・データ		0	0	binary data
+	バイナリフォーマット;バイナリ・フォーマット		0	0	binary format
+	バイナリモード;バイナリ・モード		0	0	binary mode
+	バイナリラージオブジェクト;バイナリ・ラージ・オブジェクト		0	0	binary large object; BLOB
+バイナリレベル互換	バイナリレベルごかん		0	0	binary level compatibility
+バイナリ互換	バイナリごかん		0	0	binary compatible
+	バイポータブル		0	0	Biportable
+	バイポーラトランジスタ		0	0	bipolar transistor
+	バイリニアフィルタリング;バイ・リニア・フィルタリング		0	0	bilinear filtering
+	バインドタイム;バインド・タイム		0	0	binding time
+	バインドファイル;バインド・ファイル		0	0	binding file
+	バインヘクス		0	0	BinHex
+	バウ		0	0	bow (of boat)
+	バウンス		0	0	bounce
+	バウンストメイル		0	0	bounced mail
+バウンダリ調整	バウンダリちょうせい		0	0	boundary alignment
+	バウンドトラップ;バウンド・トラップ		0	0	bound trap
+	バキュームカラム;バキューム・カラム		0	0	vacuum column
+バケツリレー素子	バケツリレーそし		0	0	BBD; Bucket Bridge Device
+	バスアービトレーション;バス・アービトレーション		0	0	bus arbitration
+	バスエラー;バス・エラー		0	0	bus error
+	バスクロック;バス・クロック		0	0	bus clock|bath clock; bathroom clock
+	バスドライバ;バス・ドライバ		0	0	bus driver
+	バスネットワーク;バス・ネットワーク		0	0	bus network
+	バスマウス;バス・マウス		0	0	bus mouse
+バスマスタＤＭＡ	バスマスタディーエムエー		0	0	bus master Direct Memory Access
+	バスマスター;バスマスタ;バス・マスター;バス・マスタ		0	0	bus master
+バス型	バスがた		0	0	bus configuration
+バス調停	バスちょうてい		0	0	bus arbitration
+バス幅	バスはば		0	0	bus width
+バッカス記法	バッカスきほう		0	0	Backus-Naur form; BNF; Backus-Naur notation
+	バッキングストア;バッキング・ストア		0	0	backing store
+	バックアップコピー;バックアップ・コピー		0	0	backup copy
+	バックアップスナップショット;バックアップ・スナップショット		0	0	backup snapshot
+	バックアップセットカタログ;バックアップ・セット・カタログ		0	0	backup set catalog
+	バックアップディスケット;バックアップ・ディスケット		0	0	backup diskette
+	バックアップバッテリ;バックアップ・バッテリ		0	0	backup battery
+	バックアップファイル;バックアップ・ファイル		0	0	backup file; job-recovery control file
+	バックアップルート;バックアップ・ルート		0	0	backup route
+バックアップ電源	バックアップでんげん		0	0	backup power supply
+	バックエンド		0	0	back-end
+	バックエンドプロセッサ;バックエンド・プロセッサ		0	0	back-end processor
+バックエンド処理	バックエンドしょり		0	0	back-end processing
+	バッククォート		0	0	backquote (character)
+	バックグラウンドサウンド;バックグラウンド・サウンド		0	0	background sound
+	バックグラウンドジョブ;バックグラウンド・ジョブ		0	0	background job
+バックグラウンド印刷	バックグラウンドいんさつ		0	0	background printing
+	バックグランド		0	0	background
+	バックスクロール		0	0	back-scroll
+	バックドア;バック・ドア		0	0	back door
+バックドア型コンピュータウイルス	バックドアかたコンピュータウイルス		0	0	backdoor computer virus
+	バックバッファ;バック・バッファ		0	0	back buffer
+	バックプレーン		0	0	backplane
+	バックボーンネットワーク;バックボーン・ネットワーク		0	0	backbone network
+	バックライトタイムアウト;バックライト・タイムアウト		0	0	backlight time out
+バックワード回復	バックワードかいふく		0	0	backward recovery
+	バッチジョブ;バッチ・ジョブ		0	0	batch job
+	バッチファイル;バッチ・ファイル		0	0	batch file
+	バッチプログラム;バッチ・プログラム		0	0	batch program
+	バッテリゲージ;バッテリ・ゲージ		0	0	battery gauge
+	バッテリバックアップ;バッテリ・バックアップ		0	0	battery backup
+	バッテリパック;バッテリ・パック		0	0	battery pack
+バッテリ駆動	バッテリくどう		0	0	battery-powered
+	バッファアンダーランエラー;バッファ・アンダー・ラン・エラー		0	0	buffer under-run error
+	バッファオーバーフロー;バッファ・オーバーフロー		0	0	buffer overflow
+バッファオーバーフロー攻撃	バッファオーバーフローこうげき		0	0	buffer overflow attack
+	バッファプール;バッファ・プール		0	0	buffer pool
+	バッファメモリ;バッファ・メモリ		0	0	buffer memory
+	バッファリングレベル;バッファリング・レベル		0	0	buffering level
+バッファ記憶	バッファきおく		0	0	buffer storage; buffer
+バッファ付き	バッファづき		0	0	buffered
+バッファ付き装置	バッファづきそうち		0	0	buffered device
+バナー広告	バナーこうこく		0	0	ad banner
+	バニアン		0	0	Banyan tree (esp. Indian Banyan, Ficus benghalensis)
+	バピ		0	0	Business Application Programming Interface; BAPI
+	バブルジェットプリンタ;バブルジェット・プリンタ		0	0	bubble jet printer
+	バブルソート;バブル・ソート		0	0	bubble sort
+	バブルメモリ;バブルメモリー;バブル・メモリ;バブル・メモリー		0	0	bubble memory
+バブル記憶装置	バブルきおくそうち		0	0	bubble memory
+	バランシング		0	0	balancing
+	バリアブルビットレイト;バリアブル・ビット・レイト		0	0	variable bit rate
+	バリュエータ		0	0	valuator
+	バルーンヘルプ;バルーン・ヘルプ		0	0	balloon help
+	バルアン		0	0	balun
+バルク品	バルクひん		0	0	bulk goods
+	バンクメモリー;バンク・メモリー		0	0	bank memory
+	バンティブ		0	0	Vantive
+	バンドパスフィルタ;バンド・パス・フィルタ		0	0	band-pass filter
+	バンドプリンタ;バンド・プリンタ		0	0	band printer
+バンド印字装置	バンドいんじそうち		0	0	band printer
+バンド幅	バンドはば		0	0	bandwidth
+	バンプマッピング;バンプ・マッピング		0	0	bump mapping
+	バンプマップ;バンプ・マップ		0	0	bump map
+異機種環境	いきしゅかんきょう		0	0	heterogeneous environment
+異種計算機ネットワーク	いしゅけいさんきネットワーク		0	0	heterogeneous computer network
+異常状態	いじょうじょうたい		0	0	anomalous condition
+異常切断	いじょうせつだん		0	0	abnormal termination (of a call, e.g.)
+印刷スケジューラ	いんさつスケジューラ		0	0	print scheduler
+印刷プレビュー	いんさつプレビュー		0	0	print preview
+印刷装置	いんさつそうち		0	0	printer
+印刷方式	いんさつほうしき		0	0	printing method
+印字ドラム	いんじドラム		0	0	print drum
+印字バー	いんじバー		0	0	type bar; printer bar
+印字ホイール	いんじホイール		0	0	print wheel
+印字位置	いんじいち		0	0	column
+印字解像度	いんじかいぞうど		0	0	print resolution
+印字後行送り	いんじごうこうおくり		0	0	after space
+印字項目	いんじこうもく		0	0	printable item
+印字式計算器	いんじしきけいさんき		0	0	printing calculator
+印字集団	いんじしゅうだん		0	0	printable group
+印字出力	いんじしゅつりょく		0	0	hard copy
+印字前行送り	いんじぜんぎょうおくり		0	0	before space
+印字装置	いんじそうち		0	0	printer
+印字抑止機能	いんじよくしきのう		0	0	nonprint function
+印字欄	いんじらん		0	0	print zone
+陰影をつける;陰影を付ける	いんえいをつける	1	0	0	to crosshatch
+陰線処理	いんせんしょり		0	0	hidden line elimination
+陰付け処理	かげつけしょり		0	0	shading
+陰面消去	いんめんしょうきょ		0	0	hidden surface removal
+繰出し孔	くりだしこう		0	0	feed hole; sprocket hole
+繰出し孔トラック	くりだしこうトラック		0	0	feed track; sprocket track
+繰出し孔ピッチ	くりだしこうピッチ		0	0	feed pitch
+繰返し演算	くりかえしえんざん		0	0	repetitive operation
+剰余検査	じょうよけんさ		0	0	modulo N check; residue check
+数学モデル	すうがくモデル		0	0	mathematic model
+数学関数	すうがくかんすう		0	0	mathematical function
+数学的モデル化	すうがくてきモデルか		0	0	mathematic modelling
+数字コード	すうじコード		0	0	numeric code
+数字コード化集合	すうじコードかしゅうごう		0	0	numeric coded set
+数字シフト	すうじシフト		0	0	figure shift
+数字位置	すうじいち		0	0	digit place; digit position
+数字句	すうじく		0	0	number token
+数字項目	すうじこうもく		0	0	numeric item
+数字集合	すうじしゅうごう		0	0	numeric character set
+数字定数	すうじていすう		0	0	numeric literal
+数字表記法	すうじひょうきほう		0	0	numerical notation
+数字利用者識別子	すうじりようしゃしきべつし		0	0	numeric user identifier
+数体系	すうたいけい		0	0	number system
+数値の語	すうちのご		0	0	numeric word
+数値キーパッド	すうちキーパッド		0	0	numeric keypad
+数値データ	すうちデータ		0	0	numeric data
+数値演算コプロセッサ	すうちえんざんコプロセッサ		0	0	math coprocessor
+数値演算プロセッサ	すうちえんざんプロセッサ		0	0	numeric data processor
+数値型	すうちがた		0	0	numeric type
+数値形式	すうちけいしき		0	0	numeric format
+数値語	すうちご		0	0	numeric word
+数値指定文字参照	すうちしていもじさんしょう		0	0	numeric character reference
+数値的	すうちてき		0	0	numeric; numerical
+数値表現	すうちひょうげん		0	0	numeric representation
+数値変数	すうちへんすう		0	0	numeric variable
+数表現	すうひょうげん		0	0	number representation; numeration
+数理計画システム	すうりけいかくシステム		0	0	MPS; Mathematical Programming System
+数量化理論	すうりょうかりろん		0	0	quantification theory
+走行の流れ	そうこうのながれ		0	0	job stream; run stream; input stream
+走査器	そうさき		0	0	scanner
+走査周波数	そうさしゅうはすう		0	0	scanning frequency
+走査状態リスト	そうさじょうたいリスト		0	0	traversal state list
+倍クロック技術	ばいクロックぎじゅつ		0	0	clock-doubling technology
+倍パルス記録	ばいパルスきろく		0	0	double-pulse recording
+倍角	ばいかく		0	0	double size of character
+倍精度浮動小数点	ばいせいどふどうしょうすうてん		0	0	double precision floating point
+倍速	ばいそく		0	0	double-speed (drive, etc.)|speed of CD drive, etc., in multiples of 150 KB/s
+倍長レジスタ	ばいちょうレジスタ		0	0	double length register; double register
+倍長語	ばいちょうご		0	0	doubleword
+倍幅文字	ばいはばもじ		0	0	double width character
+倍密度	ばいみつど		0	0	double density
+倍率付き測定単位	ばいりつつきそくていたんい		0	0	scaled measurement unit; SMU
+媒体アクセス制御	ばいたいアクセスせいぎょ		0	0	MAC; Media Access Control
+媒体アクセス制御プロトコル	ばいたいアクセスせいぎょプロトコル		0	0	MAC Protocol; Media Access Control Protocol
+媒体アクセス制御副層	ばいたいアクセスせいぎょふくそう		0	0	Media Access Control sublayer
+媒体インタフェースコネクタ	ばいたいインタフェースコネクタ		0	0	media interface connector; MIC
+媒体依存インタフェース	ばいたいいぞんインタフェース		0	0	medium-dependent interface
+媒体接続機構	ばいたいせつぞくきこう		0	0	medium attachment unit; MAU
+爆弾マーク	ばくだんマーク		0	0	bomb
+番号案内	ばんごうあんない		0	0	directory assistance
+番号計画	ばんごうけいかく		0	0	numbering plan
+番号通話	ばんごうつうわ		0	0	station-to-station (comms)
+腰を入れる;腰をいれる	こしをいれる	1	0	0	to take a solid stance|to put one's back in it; to exert oneself
+	ばっさり;バッサリ		0	0	(cutting) with a single stroke; lopping off (branches, etc.); (cutting hair) short|drastically (slash a budget, etc.); resolutely; ruthlessly (discard, etc.); completely
+	バッドウェア		0	0	badware
+爆薬庫	ばくやくこ		0	0	munitions bunker
+異世代	いせだい		0	0	intergenerational; of different generations
+異世代間	いせだいかん		0	0	intergenerational
+バーベキュー場	バーベキューじょう		0	0	barbecue site; barbecue area
+梅花空木	ばいかうつぎ;バイカウツギ		0	0	Satsuma mock orange; Philadelphus satsumi
+貝母	ばいも;バイモ		0	1	fritillary; Fritillaria verticillata var. thunbergii
+バトンを渡す	バトンをわたす	5	0	0	to pass the baton (e.g. in a relay race)|to pass the baton; to hand on the torch
+数種類	すうしゅるい		0	0	several types; several kinds; several species
+声を限りに	こえをかぎりに		0	0	at the top of one's voice
+異臭を放つ	いしゅうをはなつ	5	0	0	to give off a stench
+陰で悪口を言う	かげでわるくちをいう	5	0	0	to insult someone behind their back
+腰を落ち着ける;腰を落ちつける	こしをおちつける	1	0	0	to settle down
+声を張り上げる	こえをはりあげる	1	0	0	to raise one's voice; to shout
+バスケットボール部	バスケットボールぶ		0	0	basketball club
+バスケット部	バスケットぶ		0	0	basketball club
+バドミントン部	バドミントンぶ		0	0	badminton club
+潰しにする	つぶしにする	s	0	1	to scrap; to melt down
+バカが移る;馬鹿が移る	バカがうつる=バカが移る;ばかがうつる=馬鹿が移る	5	0	0	to catch 'the stupid' (e.g. from talking to stupid people, watching mindless TV, etc.)
+場面場面	ばめんばめん		0	0	(in) various settings; act to act; place to place
+走らせる	はしらせる	1	0	0	to dispatch (someone); to send; to make run|to make go fast (a car, horse, etc.); to drive; to ride; to sail|to move quickly (one's pen, eyes, etc.); to run (one's eyes over something)|to rout (the enemy); to put to flight|to run (a computer program)
+陰に	いんに		0	0	invisibly; secretly; privately
+売娼;売笑	ばいしょう		0	0	prostitution
+称す	しょうす	5	0	0	to take the name of; to call oneself|to pretend; to feign; to purport
+印す;標す;徴す	しるす	5	0	0	to leave (a mark, trace, etc.); to print; to stamp
+議す	ぎす	5	0	0	to consult (somebody); to talk something over
+	バクバク;ばくばく		0	0	thumping (heart); banging; pounding; racing
+声質	せいしつ		0	0	voice quality; type of voice
+数十年	すうじゅうねん		0	0	few decades; many decades; several decades
+議会下院	ぎかいかいん		0	0	lower house (parliament, congress, diet)
+走行性能	そうこうせいのう		0	0	road holding; roadability; travelling performance; driveability
+化け猫	ばけねこ		0	0	monster cat; cat with magical powers
+幡	ばん		0	0	pataka (banner)
+数年来	すうねんらい		0	0	several years standing; over several years
+ばかりが能ではない;許りが能ではない	ばかりがのうではない		0	0	it is not everything to ...
+声はすれども姿は見えず	こえはすれどもすがたはみえず		0	0	it's audible but invisible; I hear voices but I can't see anybody
+バカとハサミは使いよう;バカとはさみは使いよう;ばかとはさみは使いよう;馬鹿とはさみは使いよう;馬鹿と鋏は使い様	バカとハサミはつかいよう=バカとハサミは使いよう;バカとはさみはつかいよう=バカとはさみは使いよう;ばかとはさみはつかいよう=ばかとはさみは使いよう,馬鹿とはさみは使いよう,馬鹿と鋏は使い様		0	0	everything comes in handy when used correctly; use the right tools for the right job; fools and (blunt) scissors have to be used in the right way
+馬鹿につける薬はない;バカにつける薬はない;バカに付ける薬は無い;馬鹿に付ける薬は無い	ばかにつけるくすりはない=馬鹿につける薬はない,馬鹿に付ける薬は無い;バカにつけるくすりはない=バカにつける薬はない,バカに付ける薬は無い		0	0	a born fool is never cured; there is no medicine for fools
+馬鹿の一つ覚え;バカの一つ覚え;ばかの一つ覚え	ばかのひとつおぼえ=馬鹿の一つ覚え,ばかの一つ覚え;バカのひとつおぼえ=バカの一つ覚え		0	0	one who knows little often repeats it
+万感胸に迫る	ばんかんむねにせまる	5	0	0	to be filled with thousand emotions; to be overwhelmed by a flood of emotions; to be wrought by a thousand emotions
+異国の人	いこくのひと		0	0	foreigner
+異国人	いこくじん		0	0	foreigner; stranger; outsider; alien
+腰を抜かす	こしをぬかす	5	0	0	to dislocate one's back|to be unable to stand up due to fear or surprise
+腰抜かす	こしぬかす	5	0	0	to dislocate one's back|to be unable to stand up due to fear or surprise; to lose one's legs
+撥皮	ばちかわ		0	0	pick-guard (protective patch on a shamisen, etc.)
+撥面	ばちめん		0	0	pick-guard (protective patch on a biwa, etc.)
+馬頭星雲	ばとうせいうん		0	0	Horsehead Nebula
+爆轟;爆ごう	ばくごう		0	0	detonation
+	バットレス		0	0	buttress
+	バットレスダム;バットレス・ダム		0	0	buttress dam
+バイト敬語	バイトけいご		0	0	polite Japanese as used by young part-time employees in restaurants, etc.
+繰出しユニット;繰り出しユニット	くりだしユニット		0	0	feed unit
+	バリン		0	0	valine|(with a) whoomp; smash; crunch
+異世界	いせかい		0	0	parallel universe (e.g. in SF); different-dimension world; alternative world
+	バットジョイント;バット・ジョイント		0	0	butt joint
+異化効果	いかこうか		0	0	alienation effect; Verfremdungseffekt
+陰茎折症	いんけいせっしょう		0	0	penile fracture
+曝気;ばっ気	ばっき		0	0	aeration
+灰匙	はいさじ		0	0	ash scoop (tea ceremony)
+台子	だいす		0	0	large utensil stand (tea ceremony)
+罰せられる	ばっせられる	1	0	0	to be subject to punishment; to be punished
+	バッファオーバラン;バッファ・オーバラン		0	0	buffer overrun
+灰色海豹	はいいろあざらし;ハイイロアザラシ		0	1	gray seal (Halichoerus grypus); grey seal
+盤竜類	ばんりゅうるい		0	0	pelycosaurs
+陪餐	ばいさん		0	0	Lord's Supper (in Protestantism)
+異性化酵素	いせいかこうそ		0	0	isomerase
+バー小体	バーしょうたい		0	0	Barr body
+	バンディクート		0	0	bandicoot
+	バーミセリ;ヴェルミチェッリ;ベルミチェッリ		0	0	vermicelli (pasta)
+	バルミツバー;バルミツヴァー;バル・ミツバー;バル・ミツヴァー		0	0	bar mitzvah
+婆婆鰈	ばばがれい;ババガレイ		0	1	slime flounder (Microstomus achne)
+巴丹	ばたん;バタン		0	0	cockatoo
+	バッシング		0	0	bashing; fierce criticism|busing (catering); bussing; removing dirty plates, cutlery, etc. from a table in a restaurant
+万代草	ばんだいそう;バンダイソウ		0	1	houseleek (any plant species of genus Sempervivum)
+インド哲学;印度哲学;印度哲學	インドてつがく		0	0	Indian philosophy
+繰延税金	くりのべぜいきん		0	0	deferred tax; deferred taxation
+	バスドラム;ベースドラム;バス・ドラム;ベース・ドラム		0	0	bass drum
+	バスクラリネット;バス・クラリネット		0	0	bass clarinet
+	バックビート		0	0	backbeat
+陰に日に;影に日に	かげにひに		0	0	at all times; at any time; in rain or shine; reliably
+	バラマンディ;バラムンディ		0	0	barramundi (Lates calcarifer)
+バナナ共和国	バナナきょうわこく		0	0	banana republic
+癰	よう		0	1	carbuncle
+異言語	いげんご		0	0	another language; different languages
+バルカン砲	バルカンほう		0	0	Vulcan cannon
+ナマズ号;鯰号	ナマズごう=ナマズ号;なまずごう=鯰号		0	0	earthquake simulator
+	バックヤード		0	0	backyard|background|room in a store or restaurant not open to customers (often storage room)
+	バップ		0	0	bop
+	バイオアッセイ;バイオアッセー		0	0	bioassay
+	バイマンスリー		0	0	bimonthly
+バートレット法	バートレットほう		0	0	Bartlett Act (1964)|Bartlett method; technique for estimating power spectra
+	バランサー		0	0	balancer
+	バレエダンサー;バレエ・ダンサー		0	0	ballet dancer
+	バルーンカテーテル;バルーン・カテーテル		0	0	balloon catheter
+	バンドスペクトル;バンド・スペクトル		0	0	band spectrum
+	バンデージ		0	0	bandage
+	バンドリーダー;バンド・リーダー		0	0	bandleader; band leader
+	バンドマスター		0	0	bandmaster
+	バング		0	0	bang
+	バングル		0	0	bangle
+	バンクショット;バンク・ショット		0	0	bank shot (in billiards)
+	バンクシア		0	0	banksia
+	バンケットホール;バンケット・ホール		0	0	banquet hall
+	バーベキューソース;バーベキュー・ソース		0	0	barbecue sauce; BBQ sauce
+	バセットハウンド;バセット・ハウンド		0	0	basset hound
+	バッチャープラント;バッチャー・プラント		0	0	batcher plant
+	バイクパッキング		0	0	bikepacking
+	バイリンガリズム		0	0	bilingualism
+	バイオインダストリー;バイオインダストリ		0	0	bioindustry
+	バイポーラートランジスター;バイポーラー・トランジスター		0	0	bipolar transistor
+	バケットコンベヤー;バケット・コンベヤー		0	0	bucket conveyor; bucket conveyer
+	バンズ		0	0	(hamburger) buns; bun
+	バニラエッセンス;バニラ・エッセンス		0	0	vanilla essence
+	バリエーションルート;バリエーション・ルート		0	0	variation route (esp. in mountain-climbing); alternative route
+	バーミキュライト		0	0	vermiculite
+	ヴァナキュラー;バナキュラー		0	0	vernacular (e.g. architecture)
+	ヴァイオル;バイオール;バイオル		0	0	viol
+	バージンソイル;バージン・ソイル		0	0	virgin soil
+	ヴァルネラビリティ;バルネラビリティ;バルネラビリティー;ヴァルネラビリティー		0	0	vulnerability
+	バージナル;ヴァージナル		0	0	virginal
+	バビットメタル;バビット・メタル		0	0	Babbitt metal
+	バートレット		0	0	Bartlett (pear)
+数分間	すうふんかん		0	0	a few minutes; for a few minutes; for a number of minutes; for a period of a few minutes
+板鰓類	ばんさいるい		0	0	elasmobranchs
+バビンスキー反射	バビンスキーはんしゃ		0	0	Babinski reflex
+	バビルサ		0	0	babirusa (Babyrousa babyrussa)
+	バシトラシン		0	0	bacitracin
+	バックアタック;バック・アタック		0	0	back attack
+	バックギヤ;バック・ギヤ		0	0	back gear
+	バックオーダー;バック・オーダー		0	0	back order
+	バックペイ;バック・ペイ		0	0	back pay
+	バックロー;バック・ロー		0	0	back row
+	バックストレート;バック・ストレート		0	0	back straight
+	バックトス;バック・トス		0	0	back toss
+	バックホー		0	0	backhoe
+	バックパッカー		0	0	backpacker
+	バックプレッシャー;バック・プレッシャー		0	0	back pressure
+	バックソー		0	0	backsaw
+	バックステージ		0	0	backstage
+	バックアップライト;バックアップ・ライト		0	0	backup light
+	バックアップシステム;バックアップ・システム		0	0	backup system
+	バックウォーター;バックウオーター		0	0	backwater
+	バクテロイド		0	0	bacteroid
+	バッド		0	0	bad
+	バッジテスト;バッジ・テスト		0	0	badge test
+	バゲージ;バゲッジ		0	0	baggage
+	バッグパイプ		0	0	bagpipe
+	バラフォン		0	0	balafon
+	バロット		0	0	ballot
+	バルサ		0	0	balsa
+	バニヤン		0	0	banyan
+	バプティズム		0	0	baptism
+	バーコードスキャナー;バーコード・スキャナー		0	0	bar code scanner
+	バルビタール		0	0	barbital
+	バーク		0	0	barque (three-masted sailing ship); bark; barc|bark (of a tree, etc.)
+	バラクーダ		0	0	barracuda
+	バレッタ;バレット		0	0	barrette; hair clasp; hair slide
+	バーターシステム;バーター・システム		0	0	barter system
+	バジリカ		0	0	basilica
+	バスケープ;バス・ケープ		0	0	bath cape
+	バソリス		0	0	batholith
+	バチスト		0	0	batiste
+	バイアステープ;バイヤステープ;バイアス・テープ;バイヤス・テープ		0	0	bias tape
+	バイアスタイヤ;バイアス・タイヤ		0	0	bias tire
+	バイシクルトライアル;バイシクル・トライアル		0	0	bicycle trial
+	バイシクル		0	0	bicycle
+	バイオセラミックス		0	0	bioceramics
+	バイオマテリアル		0	0	biomaterial
+	バイオレメディエーション		0	0	bioremediation
+	バイオセーフティーレベル;バイオセーフティー・レベル		0	0	biosafety level
+	バイオスフィア		0	0	biosphere
+	バイソン		0	0	bison
+	バッカル		0	0	buccal
+	バケットシート;バケット・シート		0	0	bucket seat
+	バクラム		0	0	buckram
+	バックラム		0	0	buckram
+	バッファーゾーン;バッファー・ゾーン		0	0	buffer zone
+	バルジ		0	0	bulge
+	バルクカーゴ;バルク・カーゴ		0	0	bulk cargo
+	バスボーイ		0	0	busboy
+	バトラー		0	0	butler
+	バターケーキ;バター・ケーキ		0	0	butter cake
+	バターナイフ;バター・ナイフ		0	0	butter knife
+	バターミルク		0	0	buttermilk
+	バターロール;バター・ロール		0	0	butter roll
+	バイヤーズクレジット;バイヤーズ・クレジット		0	0	buyer's credit
+	バイアウト		0	0	buyout
+	バニリン;ヴァニリン;ワニリン		0	0	vanillin
+	バニティー		0	0	vanity
+	バソプレシン		0	0	vasopressin
+	バソプレッシン		0	0	vasopressin
+	バーナリゼーション		0	0	vernalization
+	バーニヤキャリパス;バーニヤ・キャリパス		0	0	vernier callipers (calipers)
+	バーニヤ;バーニア		0	0	vernier (scale)
+	ビブラフォン;ヴィブラフォン;ヴァイブラフォン;バイブラフォン;ビブラホン;ヴィブラホン;ヴィブラフォーン;ビブラフォーン;ヴィブラホーン;ヴァイブラホン;ヴァイブラフォーン		0	0	vibraphone; vibes
+	バイス;ヴァイス		0	0	vise; jack; capstan|vice; immorality|vice-
+	バイザー		0	0	visor
+	バイタルサイン;バイタル・サイン		0	0	vital signs
+	バイタル		0	0	vital; lively; energetic|vital signs
+	バイタリズム		0	0	vitalism
+	バウチャーシステム;バウチャー・システム		0	0	voucher system
+バンドワゴン効果	バンドワゴンこうか		0	0	bandwagon effect
+	バンヤン		0	0	banyan
+	バーケンティン;バーケンチン		0	0	barquentine; barkentine; schooner barque
+爆煙	ばくえん		0	0	fumes from an explosion
+万能細胞	ばんのうさいぼう		0	0	pluripotent cell
+板皮魚類	ばんぴぎょるい		0	0	placoderms (extinct fishes of class Placodermi)
+	バンディング		0	0	banding
+	バンドリング		0	0	bundling (of products, esp. software and hardware)
+	バーントシェンナ;バーント・シェンナ		0	0	burnt sienna
+	バーントアンバー;バーント・アンバー		0	0	burnt umber
+	バントゥー;バンツー		0	0	Bantu (people)
+バントゥー諸語;バンツー諸語	バントゥーしょご=バントゥー諸語;バンツーしょご=バンツー諸語		0	0	Bantu languages
+灰色藻	かいしょくそう		0	0	glaucophyte
+声涙	せいるい		0	0	tearful voice
+声涙ともに下る;声涙倶に下る	せいるいともにくだる	5	0	0	to speak through one's tears; to speak with tears in one's eyes
+バビロン捕囚	バビロンほしゅう		0	0	Babylonian Captivity (of the Israelites, 586 BCE-539 BCE)
+倍力	ばいりょく		0	0	servo; booster
+倍力ブレーキ	ばいりょくブレーキ		0	0	servo-brake
+倍力機構	ばいりょくきこう		0	0	lever mechanism (in bicycle brakes, metal shears, etc.)
+倍力装置	ばいりょくそうち		0	0	servo unit
+灰頭蜜吸	はいがしらみつすい;ハイガシラミツスイ		0	1	brush wattlebird (Anthochaera chrysoptera)
+詰め開きで;詰開きで	つめひらきで;つめびらきで		0	0	at close reach (sailing); at close haul
+詰め開き;詰開き	つめひらき;つめびらき		0	0	bargaining; negotiation|turning one's body to the left or right and standing (when leaving the presence of nobility, etc.)|sailing close-hauled; sailing on a close reach
+数値化	すうちか		0	0	quantification; expressing in numerical form; conversion to numerical form
+異能	いのう		0	0	unusual power; superpower; ability beyond that of humans
+鍰	からみ		0	1	slag
+万霊祭	ばんれいさい		0	0	All Souls' Day
+	バルク		0	0	bulk
+バルク化	バルクか		0	0	bulking
+	バレルロール;バレル・ロール		0	0	barrel-roll
+陰にこもる;陰に籠る	いんにこもる	5	0	0	to stay bottled up inside oneself; to be introverted|to have a melancholic appearance, atmosphere (of a person, object, place); to have a gloomy appearance
+	バックラッシュ		0	0	backlash
+万能汚れ落とし	ばんのうよごれおとし		0	0	all-purpose cleaner
+異常光線	いじょうこうせん		0	0	extraordinary ray
+腰を浮かす	こしをうかす	5	0	0	to half-rise to one's feet
+	バリトンサックス;バリトン・サックス		0	0	baritone sax
+	バリトンサクソフォン;バリトンサキソホン;バリトン・サクソフォン;バリトン・サキソホン		0	0	baritone saxophone
+爆殺	ばくさつ		0	0	killing with a bomb; killing in a bombing
+	バレルオルガン;バレル・オルガン		0	0	barrel organ
+異性化	いせいか		0	0	isomerization; isomerisation
+異父兄弟	いふきょうだい		0	0	half-sibling (with a different father)
+異母兄弟	いぼきょうだい		0	0	half-sibling (with a different mother)
+陰裂	いんれつ		0	0	pudendal cleft; rima pudendi
+	バラクラバ		0	0	balaclava
+場を離れる	ばをはなれる	1	0	0	to leave (a scene); to step away
+声楽曲	せいがくきょく		0	0	vocal music piece
+	バンバン;ばんばん		0	0	with a bang bang (sound of a hammer or gunfire)|at a mad pace (spend money, work); with great vigor
+バカ食い	バカぐい;バカくい		0	0	binge eating
+	ばきっと		0	0	snapping (e.g. branch)
+配達日	ばいたつび		0	0	delivery day
+印褥	いんじょく		0	0	pad placed under sheet before using a seal (to make imprint clearer)
+	バキバキ;ばきばき		0	0	with a crack (e.g. branches, knuckles)
+	ばちん;バチン		0	0	(with a) slap; smack; whack; sound of a sharp blow with something flat|wham; sound of striking with something solid|zap; crack; sound of thunder
+弾機孔針;弾機穴針	だんきあなはり;ばねあなはり		0	0	split-eye needle
+	バックシャン;バック・シャン		0	0	woman's fine rear-end; good ass; nice derriere; girl who looks great from behind
+バッタ目;飛蝗目	バッタもく=バッタ目;ばったもく=飛蝗目		0	0	Orthoptera
+繰り返し記号	くりかえしきごう		0	0	symbol indicating a repeated character
+数量的	すうりょうてき		0	0	quantitative
+繰り上がり;繰上がり	くりあがり		0	0	increase in digit (e.g. if we add 2 to the number 9)
+化け	ばけ		0	0	transforming oneself; taking on another form; disguising oneself|artificial fly (for fishing)
+台湾栗鼠	たいわんりす;タイワンリス		0	1	Taiwanese squirrel (subspecies of Pallas's squirrel, Callosciurus erythraeus thaiwanensis)
+走鳥類	そうちょうるい		0	0	ratites
+異なり	けなり;ことなり		0	0	unlike; unique; unusual
+坂東	ばんどう		0	0	Bandō; former name of the Kantō region
+爆縮	ばくしゅく		0	0	implosion
+	バイコレーター		0	0	bicycle escalator (slim conveyor belt beside a flight of stairs)
+慰霊碑	いれいひ		0	0	cenotaph; memorial monument
+灰長石	かいちょうせき		0	0	anorthite
+貝部	ばいぶ		0	0	kanji "shell" radical (154)
+走り屋	はしりや		0	0	street racer
+蕃茄	ばんか		0	0	tomato (Solanum lycopersicum)
+議会上院	ぎかいじょういん		0	0	upper house; senate
+印環細胞	いんかんさいぼう		0	0	signet ring cell
+万遺漏無きを期す	ばんいろうなきをきす	5	0	0	to make absolutely sure that there are no omissions
+	バジリコ		0	0	basil
+	ばっさばっさ		0	0	rapidly; flapping wings
+異体文字	いたいもじ		0	0	variant characters (usu. kanji or kana)
+灰器	はいき		0	0	ash box (used in tea ceremony)
+莫逆の友	ばくぎゃくのとも		0	0	extremely good friends; best friends
+	バーバーフィッシュ		0	0	blacknosed butterflyfish (Johnrandallia nigrirostris); barberfish
+	バンデッドバタフライフィッシュ		0	0	banded butterflyfish (Chaetodon striatus)
+	シガヌスロウスピ;バイカラード・フォックスフェイス;バイカラードフォックスフェイス		0	0	bicolored foxface (Siganus uspi, species of rabbitfish endemic to Fiji sometimes found in New Caledonia)
+	シガヌスドリアータス;バーレッド・スパインフット;バーレッドスパインフット;バードスパインフット;ベアード・スパインフット;ベアードスパインフット		0	0	barred spinefoot (Siganus doliatus, species of Western Pacific rabbitfish); barred rabbitfish
+	バリゲイティッドスパインフィッシュ;ヴァリゲイティッドスパインフット;バリゲイティッド・スパインフィッシュ;ヴァリゲイティッド・スパインフット		0	0	variegated spinefoot (Siganus randalli, species of Western Pacific rabbitfish)
+インド洋;印度洋	インドよう		0	0	Indian Ocean
+	バージェスバタフライフィッシュ		0	0	Burgess' butterflyfish (Chaetodon burgessi)
+	バンクバタフライフィッシュ		0	0	bank butterflyfish (Prognathodes aya, was Chaetodon aya)
+	バンディッドエンジェルフィッシュ;バンディッド・エンジェルフィッシュ		0	0	banded angelfish (Apolemichthys arcuatus, was Holacanthus arcuatus); black-banded angel; bandit angelfish
+	バリナエンジェルフィッシュ		0	0	Ballina angelfish (Chaetodontoplus ballinae)
+	ヘッジホッグバタフライフィッシュ;バイカラーバタフライフィッシュ		0	0	bicolor butterflyfish (Prognathodes dichrous); hedgehog butterflyfish
+番組宣伝	ばんぐみせんでん		0	0	program publicity
+印刷回路板	いんさつかいろばん		0	0	printed circuit board; PCB
+印刷配線板	いんさつはいせんばん		0	0	printed wiring board; PWB
+	バイカラーダムゼルフィッシュ;バイカラー・ダムゼルフィッシュ		0	0	bicolor damselfish (Stegastes partitus)
+	バリアリーフクロミス		0	0	barrier reef chromis (Chromis nitida)
+	バンリュー		0	0	banlieue; French outer suburb (esp. of Paris)
+	バードホッグフィッシュ		0	0	barred hogfish (Bodianus scrofa)
+盤古;盤固	ばんこ		0	0	Pangu; creator of heaven and earth in Chinese mythology
+	バケアオザメ		0	0	longfin mako (species of mackerel shark, Isurus paucus)
+バリオレートテンジクザメ属	バリオレートテンジクザメぞく		0	0	Parascyllium (genus of collared carpet sharks in the family Parascylliidae)
+	バリオレートテンジクザメ		0	0	necklace carpetshark (Parascyllium variolatum, species endemic to Australia)
+	バルーンシャーク;バルーン・シャーク		0	0	balloon shark (Cephaloscyllium sufflans, species of catshark from the western Indian Ocean)
+抜苦与楽	ばっくよらく		0	0	a Buddha or Bodhisattva taking away suffering and conferring peace
+インド撞木鮫;印度撞木鮫	インドしゅもくざめ;インドシュモクザメ		0	1	winghead shark (Eusphyra blochii, species of Indo-West Pacific hammerhead shark)
+	バタピー		0	0	shelled skinless peanuts prepared in butter
+	バターピーナッツ;バター・ピーナッツ		0	0	shelled skinless peanuts prepared in butter
+異常者	いじょうしゃ		0	0	deviant; deviate; pervert; weirdo
+	バルブノーズユニコーンフィッシュ		0	0	bulbnose unicornfish (Naso tonganus, species of Indo-West Pacific tang)
+馬体	ばたい		0	0	body of a horse
+晩食	ばんしょく		0	0	supper; dinner
+腰掛け台;腰掛台;腰かけ台	こしかけだい		0	0	bench (i.e. for bathroom); seat; small piece of furniture upon which one can sit on
+	バンディッドスキャット;シルバー・スキャット;シルバースキャット		0	0	spotbanded scat (Selenotoca multifasciata, species of Indo-West Pacific scat); silver scat
+	ばちゃん;バチャン		0	0	with a splash
+異型接合	いけいせつごう		0	0	heterozygosis|heterogamous; heterozygous
+板金鎧	ばんきんよろい		0	0	plate armor; plate armour
+番重	ばんじゅう		0	0	food tray (used in the food industry)
+凰	おう		0	0	huang (female Chinese firebird)
+困じる	こうじる	1	0	0	to be troubled; to be worried; to be bothered
+困ずる	こうずる	1	0	0	to be troubled; to be worried; to be bothered
+癰疽	ようそ		0	0	any serious skin eruption
+博奕打ち;博打打ち;ばくち打ち;博打打;博奕打	ばくちうち		0	0	professional gambler; gamester
+声を尖らす	こえをとがらす	5	0	0	to speak sharply; to sharpen one's tone; to raise one's voice
+腰蓑;腰簑	こしみの		0	0	straw skirt; grass skirt; traditionally worn by hunters and fishermen
+議席を失う	ぎせきをうしなう	5	0	0	to lose a seat (in an election)
+議席を奪う	ぎせきをうばう	5	0	0	to unseat someone (in an election); to defeat a sitting member
+数字譜	すうじふ		0	0	numerical musical notation
+陰祭り;陰祭	かげまつり		0	0	minor festival (held in place of a larger festival that is not recurring every year)
+罰を受ける	ばつをうける	1	0	0	to receive punishment; to be punished; to pay a penalty
+番屋	ばんや		0	0	sentry box; guardhouse; guard lodge|(Edo period) police box
+述べ合う	のべあう	5	0	0	to compare (e.g. notes); to exchange (e.g. views, opinions)
+異端審問	いたんしんもん		0	0	the Inquisition
+潰し餡;つぶし餡	つぶしあん		0	0	slightly crushed sweetened red-bean paste
+台割表;台割り表	だいわりひょう		0	0	draft of magazine's content (a table showing the allocation of each page)
+台割れ	だいわれ		0	0	a fall below a certain level (of a stock price, etc.)
+台替わり;台替り	だいがわり		0	0	a rise above a certain level (of a stock price, etc.)
+台割り;台割	だいわり		0	0	draft of a magazine's content (usu. a table showing the allocation of each page)
+	ヴァルハラ;バルハラ		0	0	Valhalla
+議員連盟	ぎいんれんめい		0	0	Diet members caucus; caucus of the Diet
+議連	ぎれん		0	0	Diet members' caucus; caucus of the Diet
+議運	ぎうん		0	0	Committee on Rules and Administration (Diet); House Steering Committee; Standing Committee for House Management
+越屋根;越し屋根;腰屋根	こしやね		0	0	roof monitor; monitor roof; lantern (roof)
+馬齢を重ねる	ばれいをかさねる	1	0	0	to have aged without having accomplished anything
+媒介語	ばいかいご		0	0	lingua franca; vehicular language; bridge language; intermediary language
+化け物屋敷;化物屋敷	ばけものやしき		0	0	haunted mansion; haunted house; enchanted house
+痰唾	たんつば		0	0	sputum; phlegm
+馬鹿囃子;馬鹿ばやし;ばか囃子	ばかばやし		0	0	orchestra present at Japanese festival; festival music (may be sung from a festival float)
+剰銭	じょうせん		0	0	remaining money; change
+瀑声	ばくせい		0	0	sound of a waterfall
+馬糞紙	ばふんし		0	0	rough cardboard made from straw
+異装	いそう		0	0	unusual clothing; strange way of dressing up; prohibited form of dress
+	ばりッと		0	0	sound of an object breaking loudly; ripping sound; tearing sound|being stylish
+賞嘆;称嘆;賞歎;称歎	しょうたん		0	0	laudation; acclaim
+数寄者	すきしゃ		0	0	man of refined tastes; refined person; tea ceremony master|lewd man; lecher
+潰し島田;つぶし島田	つぶししまだ		0	0	type of woman's hairdo (Edo period)
+詰め袖;詰袖	つめそで		0	0	kimono with completely attached sleeves (i.e. lacking an opening on the side under the armpit)
+ばね指;発条指	ばねゆび		0	0	trigger finger; flexor tendinitis
+	バードバス;バード・バス		0	0	bird bath; bird-bath
+晩涼	ばんりょう		0	0	evening cool; cool evening air
+異派	いは		0	0	different school (e.g. of ikebana)
+抜刀術	ばっとうじゅつ		0	0	art of sword drawing
+走性	そうせい		0	0	taxis
+異歯性	いしせい		0	0	heterodont
+馬蹄螺	ばていら;バテイラ		0	1	Omphalius pfeifferi pfeifferi (subspecies of top shell)
+盤割	ばんかつ		0	0	discoidal cleavage
+数知れない	かずしれない	i	0	0	countless; innumerable
+バイカル海豹	バイカルあざらし;バイカルアザラシ		0	1	Baikal seal (Phoca sibirica)
+	バードウオッチャー;バードワッチャー		0	0	bird-watcher; birdwatcher
+	バックマーカー		0	0	backmarker (competitor at the tail of the field, likely to be lapped)
+走	そう		0	0	run; race
+馬鹿鳥	ばかどり		0	0	albatross
+末家	まっけ;ばっけ		0	0	branch family
+駁する	ばくする	s	0	0	to oppose someone's opinion; to refute; to contradict
+梅花祭	ばいかさい		0	0	Plum Blossom Festival (Kitano Shrine, February 25)
+焙焼	ばいしょう		0	0	roasting (in metallurgy, etc.); calcination; torrefaction
+バリ３;バリ三	バリさん;バリサン		0	0	full signal strength (on a cellphone); good cellphone reception; three bars
+	バスマティ;バースマティー		0	0	basmati (rice)
+バブル景気	バブルけいき		0	0	bubble economy (of Japan, 1986-1991)
+万全を期す	ばんぜんをきす	5	0	0	to make absolutely sure; to make doubly sure
+馬鹿鮫	ばかざめ;バカザメ		0	1	basking shark (Cetorhinus maximus)
+バックグラウンド放射線	バックグラウンドほうしゃせん		0	0	background radiation
+賠償責任保険	ばいしょうせきにんほけん		0	0	liability insurance
+バナナ等価線量	バナナとうかせんりょう		0	0	banana equivalent dose (of radiation); BED
+	バイクトレール;バイク・トレール		0	0	bike trail; bicycle trail
+バンチ症候群	バンチしょうこうぐん		0	0	Banti's syndrome
+	ヴィルトゥオーソ;ビルトゥオーソ;バーチュオーソ		0	0	virtuoso
+売色	ばいしょく		0	0	prostitution; prostitute
+晩成性	ばんせいせい		0	0	altricial; altricious
+数育	すういく		0	0	mathematics education
+数学教育	すうがくきょういく		0	0	mathematics education
+馬車鉄道	ばしゃてつどう		0	0	horse tramway
+馬上槍試合	ばじょうやりじあい		0	0	jousting match; joust; tournament (medieval)
+バレエ音楽	バレエおんがく		0	0	ballet music
+	パシャッと;バシャッと;ぱしゃっと;ばしゃっと		0	0	with a splash; with a splosh|with a click (of a camera shutter); with a snap
+腰が引ける	こしがひける	1	0	0	to get cold feet; to back away; to withdraw
+陰電荷	いんでんか		0	0	negative charge
+陰謀者	いんぼうしゃ		0	0	plotter; conspirator
+陰謀団	いんぼうだん		0	0	cabal
+陰極線オシロスコープ	いんきょくせんオシロスコープ		0	0	cathode-ray oscilloscope
+バルプロ酸ナトリウム	バルプロさんナトリウム		0	0	sodium valproate
+薔薇鱮;薔薇鰱	ばらたなご;バラタナゴ		0	1	rosy bitterling (Rhodeus ocellatus)
+	バタフライフィッシュ		0	0	freshwater butterflyfish (Pantodon buchholzi); African butterflyfish
+	バルーンモーリー;バルーン・モーリー		0	0	balloon molly (var. of sailfin molly, Poecilia latipinna)
+薔薇笛鯛	ばらふえだい;バラフエダイ		0	1	two-spot red snapper (Lutjanus bohar)
+薔薇鯥	ばらむつ;バラムツ		0	1	oilfish (Ruvettus pretiosus)
+数秘術	すうひじゅつ		0	0	numerology
+印刷標準字体	いんさつひょうじゅんじたい		0	0	standard printed form (of kanji); any of 1,022 non-joyo kanji commonly used in print
+数矢	かずや		0	0	mass-produced arrows; arrows for target practice
+議事日程	ぎじにってい		0	0	agenda; calendar of proceedings; order of the day
+暴露本	ばくろぼん		0	0	tell-all book; revealing book; kiss-and-tell book; scandalous book
+売春街	ばいしゅんがい		0	0	red-light district
+	ばしっと		0	0	whack; smack
+番太郎	ばんたろう		0	0	watchman
+陰霖	いんりん		0	0	long period of rain
+印判屋	いんばんや		0	0	engraver
+走査装置	そうさそうち		0	0	scanning device; scanner
+走時	そうじ		0	0	travel time (esp. of waves, earthquake shocks, etc.)
+走時曲線	そうじきょくせん		0	0	travel-time curve
+走化性	そうかせい		0	0	chemotaxis
+走時表	そうじひょう		0	0	travel-time table
+売春組織	ばいしゅんそしき		0	0	prostitution ring
+バラエティ番組;バラエティー番組;ヴァラエティ番組;ヴァラエティー番組	バラエティばんぐみ=バラエティ番組;バラエティーばんぐみ=バラエティー番組;ヴァラエティばんぐみ=ヴァラエティ番組;ヴァラエティーばんぐみ=ヴァラエティー番組		0	0	variety show (e.g. on TV)
+バス会社	バスかいしゃ		0	0	bus company; bus line
+万能包丁	ばんのうほうちょう		0	0	all-purpose knife
+売却損	ばいきゃくぞん		0	0	loss on sale
+場当たり稽古	ばあたりけいこ		0	0	dress rehearsal
+番外地	ばんがいち		0	0	location without an address; unnumbered plot of land
+声かけ;声掛け	こえかけ		0	0	saying something (to someone); greeting; approaching (someone)
+声かけ運動;声掛け運動	こえかけうんどう		0	0	friendly-greeting campaign; campaign for people to exchange greetings
+売却価格	ばいきゃくかかく		0	0	sale price; selling price; sales value
+数年前	すうねんまえ		3	0	a few years ago; some years back
+数合わせ;数合せ	かずあわせ		0	0	making the numbers balance; fixing the numbers; number-juggling; making up the numbers (e.g. to form a majority)
+異業種	いぎょうしゅ		0	0	different type of business; different occupation
+番組名	ばんぐみめい		0	0	program name (television); program identification
+異文化交流	いぶんかこうりゅう		0	0	cultural exchange; cross-cultural communication; contacts between different cultures
+馬鹿でかい	ばかでかい;バカでかい	i	0	0	enormous; gargantuan; immense; ridiculously large
+声を大にする	こえをだいにする	s	0	0	to emphasize; to state emphatically; to speak loudly about; to raise one's voice
+声を大にして言う;声を大にしていう	こえをだいにしていう	5	0	0	to say it out loud; to yell out; to emphasize
+数え	かぞえ		0	0	East Asian age reckoning; traditional system of age reckoning whereby newborns are considered one year old and on New Year's Day one year is added to everyone's age
+バブル崩壊	バブルほうかい		0	0	collapse of bubble economy; economic bubble burst
+バブル時代	バブルじだい		0	0	bubble era (of Japan, 1986-1991)
+売買注文	ばいばいちゅうもん		0	0	order to buy or sell; buy-sell order
+走攻守	そうこうしゅ		0	0	running, hitting and fielding
+ばったり床几;ばったり床机	ばったりしょうぎ		0	0	folding bench at the front of traditional townhouses
+声を殺す	こえをころす	5	0	0	to muffle one's voice; to speak (or sob, etc.) quietly
+議長国	ぎちょうこく		0	0	host country (e.g. for a meeting); chair country
+印欧語	いんおうご		0	0	Indo-European language(s)
+印欧	いんおう		0	0	India and Europe; Indo-European
+抜本改革	ばっぽんかいかく		0	0	fundamental reform; dramatic overhaul
+馬名	ばめい		0	0	horse's name
+異質性	いしつせい		0	0	heterogeneity; heterogenecity
+	バズワード		0	0	buzzword
+バルジの戦い	バルジのたたかい		0	0	Battle of the Bulge (1944-1945)
+末子相続	まっしそうぞく;ばっしそうぞく		0	0	ultimogeniture; postremogeniture
+衰退期	すいたいき		0	0	phase of decline; ebb; twilight
+	ばしばし		0	0	violently; without holding anything back|firmly; resolutely
+異物肉芽腫	いぶつにくがしゅ;いぶつにくげしゅ		0	0	foreign-body granuloma
+異歯亜綱	いしあこう		0	0	Heterodonta (subclass of bivalve molluscs, including the clams and cockles)
+数字根	すうじこん		0	0	digital root
+	バースプラン;バース・プラン		0	0	birth plan
+	バターボール		0	0	butterscotch (individually wrapped hard candies)
+	バーボンウイスキー;バーボン・ウイスキー		0	0	bourbon whiskey
+	バーレーワイン;バーレイワイン;バーレイ・ワイン		0	0	barley wine
+肋	ばら;バラ		0	1	boneless rib (esp. of pork or beef); boned rib
+	バルカロール		0	0	barcarolle; barcarole
+	バストアップ;バスト・アップ		0	0	breast enlargement; breast enhancement
+	バストショット;バスト・ショット		0	0	bust shot; breast shot
+	バストアップショット;バストアップ・ショット		0	0	bust-up shot; bust shot
+和地関	バチカン;ヴァチカン;ヴァティカン;バティカン		3	1	Vatican
+腰筋	ようきん		0	0	psoas
+腰神経	ようしんけい		0	0	lumbar nerve
+腰椎穿刺	ようついせんし		0	0	lumbar puncture
+腰折れ屋根	こしおれやね		0	0	gambrel roof; mansard roof
+腰仙	ようせん		0	0	lumbosacral
+	バークシャー		0	0	Berkshire pig|Berkshire (former UK county)
+麦角菌	ばっかくきん;バッカクキン		0	1	ergot fungus (Claviceps purpurea)
+繰り返しゲーム	くりかえしゲーム		0	0	repeated game (game theory)
+異形成	いけいせい		0	0	dysplasia
+異所	いしょ		0	0	ectopic site
+異所性	いしょせい		0	0	allopatry; heterotopy; heterotopia; allopatric
+異所的種分化	いしょてきしゅぶんか		0	0	allopatric speciation
+異人種間	いじんしゅかん		0	0	interethnic; interracial; multiracial
+異種族混交	いしゅぞくこんこう		0	0	interracial marriage; miscegenation
+万能供血者	ばんのうきょうけつしゃ		0	0	universal blood donor (i.e. having blood-type O negative); universal donor
+万能ナイフ	ばんのうナイフ		0	0	all-purpose knife (e.g. Swiss Army knife); utility knife
+異所形成	いしょけいせい		0	0	heterotopia; heterotopy
+売却代金	ばいきゃくだいきん		0	0	proceeds from sale; receipts
+数珠藻	じゅずも;ジュズモ		0	1	Chaetomorpha algae; Chaeto|nostoc
+台湾駒繋	たいわんこまつなぎ;タイワンコマツナギ		0	1	true indigo (Indigofera tinctoria)
+陰魔	おんま		0	0	demon of aggregates (who causes many kinds of suffering)
+灰色狐	はいいろぎつね;ハイイロギツネ		0	1	gray fox (Urocyon cinereoargenteus)
+異獣亜綱;異獣亜網	いじゅうあこう		0	0	Allotheria (subclass of Mesozoic mammals)
+盤竜目	ばんりゅうもく		0	0	Pelycosauria (order of primitive synapsids, now considered to be paraphyletic)
+異歯類	いしるい		0	0	anomodonts
+異歯亜目	いしあもく		0	0	Anomodontia (suborder of therapsids)
+異節上目	いせつじょうもく		0	0	Xenarthra (superorder comprising anteaters, tree sloths, and armadillos)
+灰色マングース	はいいろマングース;ハイイロマングース		0	1	Indian gray mongoose (Herpestes edwardsii); common grey mongoose
+	バイオメカニクス		0	0	biomechanics
+数理生物学	すうりせいぶつがく		0	0	mathematical biology; theoretical biology; biomathematics
+バタリー飼育	バタリーしいく		0	0	battery rearing; battery raising; battery farming
+	バタリー		0	0	battery (in poultry farming)
+婆娑羅	ばさら;ばしゃら		0	0	acting without restraint; self-indulgence; wild license; eccentricity|being pretentious; putting on airs; foppery; dandyism
+バルク係数	バルクけいすう		0	0	bulk coefficient (viscosity, heat transfer, etc.)
+	バイコンタ		0	0	bikont; eukaryotic cell with two flagella|Bikonta; unranked clade of bikonts
+台船	だいせん		0	0	barge; pontoon
+バラ売り;ばら売り;散売り	バラうり=バラ売り;ばらうり=ばら売り,散売り		0	0	selling separately; selling individually; selling loosely
+バーチェルサバンナ縞馬	バーチェルサバンナしまうま;バーチェルサバンナシマウマ		0	1	Burchell's zebra (Equus quagga burchellii)
+バク科	バクか		0	0	Tapiridae; tapir family
+顰める;嚬める	ひそめる	1	0	1	to knit (one's eyebrows)
+バイカル尖鼠	バイカルとがりねずみ;バイカルトガリネズミ		0	1	Laxmann's shrew (Sorex caecutiens); Baikal shrew
+	バードストライク;バード・ストライク		0	0	bird strike
+声点	しょうてん		0	0	tone mark; mark placed in one of the four corners of a Chinese character to indicate the tone
+声符	しょうふ		0	0	tone mark; mark placed in one of the four corners of a Chinese character to indicate the tone
+灰色藻綱	かいしょくそうこう		0	0	Glaucophyceae; class of glaucophytes
+灰色植物門	かいしょくしょくぶつもん		0	0	Glaucophyta; phylum comprising the glaucophytes (a group of freshwater microscopic algae)
+バルカン蚯蚓蜥蜴	バルカンみみずとかげ;バルカンミミズトカゲ		0	1	Iberian worm lizard (Blanus cinereus); European worm lizard
+数寄屋足袋	すきやたび		0	0	white tabi made from silk, cotton, etc.
+陰言	かげごと		0	0	malicious gossip; backbiting; speaking ill behind somebody's back
+異周波数	いしゅうはすう		0	0	different frequency; inter-frequency
+万国音標文字	ばんこくおんぴょうもじ		0	0	International Phonetic Alphabet; IPA
+晩稲	ばんとう;おしね		0	0	late-growing rice
+晩生	ばんせい		0	0	slow growth; slow ripening
+	バンテン		0	0	banteng (Bos javanicus); tembadau; scrub bull
+	バーニャカウダ;バーニャ・カウダ		0	0	bagna càuda; dip made from garlic, anchovies, olive oil, etc.
+	ばい		0	0	indicates emphasis
+異状死	いじょうし		0	0	unnatural death
+印刷局	いんさつきょく		0	0	Printing Bureau
+異彩を放つ	いさいをはなつ	5	0	0	to be conspicuous; to stand out
+異彩高	いさいだか		0	0	isolated gain in a slow or declining market (stock, currency, etc.)
+馬房	ばぼう		0	0	stall (i.e. in a stable)
+バートレット検定	バートレットけんてい		0	0	Bartlett's test
+馬鹿も休み休み言え;ばかも休み休み言え	ばかもやすみやすみいえ		0	0	stop talking nonsense; don't be ridiculous; give me a break
+	バヨネット;ベイオネット;ベイオニット		0	0	bayonet
+万国博	ばんこくはく		0	0	international exposition; world expo; world fair
+腰のくびれ;胴のくびれ;腰の括れ;胴の括れ	こしのくびれ		0	0	waist
+バラ銭;ばら銭;散銭	バラせん=バラ銭;ばらせん=ばら銭,散銭		0	0	coins; small change
+馬着	ばちゃく		0	0	horse blanket; horse rug
+数的	すうてき;かずてき		0	0	numerical; quantitative
+買弁;買辦	ばいべん;まいべん		0	0	comprador; compradore|person working for a foreign company to the detriment of their own country
+買弁的;買辦的	ばいべんてき		0	0	comprador-like; being an underling to a foreign company to the detriment of one's own country
+	バスガール;バス・ガール		0	0	female bus driver; female bus conductor
+	バイオニック		0	0	bionic
+印地打ち	いんじうち		0	0	big rock fight for children on the fifth day of the fifth month (adults also participated during the middle ages)
+印地	いんじ		0	0	big rock fight for children on the fifth day of the fifth month (adults also participated during the middle ages)
+陰茎増大	いんけいぞうだい		0	0	penis enlargement
+	バリュート		0	0	ballute; parachute braking device
+異空間	いくうかん		0	0	unusual space; other dimension
+馬場馬術	ばばばじゅつ		0	0	dressage
+爆装	ばくそう		0	0	equipping with bombs (e.g. aircraft)
+潰瘍性病変	かようせいびょうへん		0	0	ulcerative lesion
+困った人;困ったひと;こまった人	こまったひと		0	0	difficult person; good-for-nothing; pain in the ass (arse)
+	バイヨン		0	0	baião (Brazilian music style)
+博打の木	ばくちのき;バクチノキ		0	1	Prunus zippeliana (East Asian species of prunus)
+バク宙;バック宙	バクちゅう=バク宙;バックちゅう=バック宙		0	0	backflip; backward somersault
+	バッフ		0	0	buffing
+バリイング変数	バリイングへんすう		0	0	varying variable
+数学検定	すうがくけんてい		0	0	Global Mathematics Certification; Practical Mathematics Proficiency Test
+数検	すうけん		0	0	Global Mathematics Certification; Practical Mathematics Proficiency Test
+	ヴァンガード;バンガード		0	0	vanguard
+莫大海	ばくだいかい		0	0	malva nut
+バラシンガ鹿	バラシンガじか;バラシンガジカ		0	1	barasingha (Rucervus duvaucelii); swamp deer
+印房	いんぼう		0	0	shop selling name seals and rubber stamps
+晩柑	ばんかん		0	0	late-ripening citrus (e.g. pomelo)
+	バカウヨ		0	0	stupid right-winger
+腰が砕ける	こしがくだける	1	0	0	to collapse; to give up; to lose one's nerve; to have one's knees give way
+灰汁色	あくいろ		0	0	yellow-tinted gray (grey); scum colour (color)
+走光性	そうこうせい		0	0	phototaxis
+バカ女;馬鹿女	ばかおんな=馬鹿女;バカおんな=バカ女;ばかじょ=馬鹿女;バカじょ=バカ女		0	0	stupid girl; stupid woman
+	バルコン		0	0	balcony
+異鰓類	いさいるい		0	0	Heterobranchia; clade of snails and slugs
+蛮触の争い	ばんしょくのあらそい		0	0	fighting over nothing; making a mountain out of a molehill
+	バーチュー;ヴァーチュー;バーチュ;ヴァーチュ		0	0	virtue
+	バタンキュー;ばたんきゅー;ばたんきゅう		0	0	falling asleep immediately; going out like a light
+慰安所	いあんじょ		0	0	comfort women brothel (during World War II); military brothel
+	ババヘラ		0	0	icecream cone popular in Akita Prefecture
+異版;異板	いはん		0	0	different edition (e.g. of a book)
+異聞	いぶん		0	0	strange tale; curious report; strange report
+	バーレーン		0	0	Bahrain
+	バヌアツ;ヴァヌアツ		0	0	Vanuatu
+台	たい		0	0	Taiwan
+台北	タイペイ;たいほく		0	0	Taipei
+灰猫	はいねこ		0	0	gray cat; grey cat|ash-covered cat
+倍満	ばいマン		0	0	win worth 16000 points (or, if dealer, 24000 points)
+数え役満	かぞえやくマン		0	0	yakuman from having at least 13 han
+万人受け;万人うけ	ばんにんうけ		0	0	being universally acceptable; being suitable for all; being popular with many people
+	バリオンステッチ;バリオン・ステッチ		0	0	bullion stitch
+灰色沢鵟	はいいろちゅうひ;ハイイロチュウヒ		0	1	hen harrier (Circus cyaneus); northern harrier
+場風	ばかぜ		0	0	tiles matching the round wind
+場風牌	ばかぜはい		0	0	tiles matching the round wind
+台湾蝤蛑	たいわんがさみ;タイワンガサミ		0	1	blue swimming crab (Portunus pelagicus); flower crab; blue manna crab
+	バシャバシャ;パシャパシャ;バチャバチャ;パチャパチャ;ばしゃばしゃ;ぱしゃぱしゃ;ばちゃばちゃ;ぱちゃぱちゃ		0	0	splish-splash; with a splash|click-click (of a camera shutter); with a click; with a snap
+曝涼	ばくりょう		0	0	airing of clothes, hanging scrolls, etc. (to prevent damage from insects and mould)
+麦粒	むぎつぶ;ばくりゅう		0	0	wheat grain
+	バセンジー		0	0	basenji (dog breed); Congo dog
+	ババガヌーシュ;ババガヌーズ		0	0	baba ghanoush
+末子	ばっし;まっし;すえこ		0	0	youngest child
+買収計画	ばいしゅうけいかく		0	0	purchasing plan; acquisition plan
+困り事	こまりごと		0	0	problem; trouble; worry
+場面転換	ばめんてんかん		0	0	scene change; cutaway; cut
+爆散	ばくさん		0	0	bursting and scattering; popping and being dispersed
+縛する	ばくする	s	0	0	to bind|to restrain
+曰くありげ	いわくありげ		0	1	meaningful; suggestive
+バイオリン奏者;ヴァイオリン奏者	バイオリンそうしゃ=バイオリン奏者;ヴァイオリンそうしゃ=ヴァイオリン奏者		0	0	violinist
+バツ印;ばつ印	バツじるし=バツ印;ばつじるし=ばつ印		0	0	x-mark
+爆弾低気圧	ばくだんていきあつ		0	0	bomb cyclone; explosive low-pressure system
+印刷本紙	いんさつほんし;いんさつぼんし		0	0	actual printing stock; paper stock used for a final print run
+声にならない	こえにならない	i	0	0	soundless; mute
+バター炒め	バターいため		0	0	food fried in butter
+バター醤油	バターじょうゆ;バターしょうゆ		0	0	butter and soy sauce
+	バカラオ		0	0	bacalao; bacalhau; dried and salted cod
+場所代	ばしょだい		0	0	venue cost; venue fee
+腰だめ;腰撓め	こしだめ		0	0	shooting from the hip|starting something without sufficient preparation; acting on a vague estimate (of the situation)
+数刻	すうこく		0	0	a few hours; several hours; about two to six hours
+バター煮	バターに		0	0	food cooked with butter
+陰的	いんてき		0	0	implicit
+数値拡散	すうちかくさん		0	0	false diffusion; numerical diffusion
+	バブルラップ;バブル・ラップ		0	0	bubble wrap
+鳰	にお;ニオ		0	1	little grebe (Tachybaptus ruficollis)|grebe
+霾	ばい		0	0	loess; yellow sand; bai; dust from the Yellow River region (China)
+異型大動脈縮窄症	いけいだいどうみゃくしゅくさくしょう		0	0	atypical coarctation of aorta
+陰陽家	いんようか;おんようけ;おんみょうけ		0	0	diviner (esp. of the Yin and Yang system); sorcerer; exorcist; medium
+異郷人	いきょうじん		0	0	foreigner; expatriate
+台所事情	だいどころじじょう		0	0	financial situation
+泰緬鉄道	たいめんてつどう		0	0	Thai-Burma Railway
+	バックフィット		0	0	backfit; retrofit; backfitting; retrofitting
+異極鉱	いきょくこう		0	0	hemimorphite
+灰簾石	かいれんせき		0	0	zoisite
+灰礬柘榴石	かいばんざくろいし		0	0	grossular; grossularite
+灰鉄柘榴石	かいてつざくろいし		0	0	andradite
+ばら輝石;薔薇輝石	ばらきせき		0	0	rhodonite
+灰鉄輝石	かいてつきせき		0	0	hedenbergite
+	バニング;バンニング		0	0	loading goods on a truck|remodelling a station wagon, light van, etc.
+	バーラト		0	0	India
+異性運	いせいうん		0	0	one's luck with the opposite sex
+腰が抜ける;腰がぬける	こしがぬける	1	0	0	to be unable to stand; to be weak in the knees; to be paralyzed (e.g. with fear) (paralysed); to be dumbfounded
+バハモンド扇歯鯨	バハモンドおうぎはくじら;バハモンドオウギハクジラ		0	1	spade-toothed whale (Mesoplodon traversii); Bahamonde's beaked whale
+数歯巨頭	かずはごんどう;カズハゴンドウ		0	1	melon-headed whale (Peponocephala electra); many-toothed blackfish; electra dolphin
+	ばいなら;バイなら		0	0	good-bye
+灰褐色	はいかっしょく		0	0	grey-brown; gray-brown; dun
+走蜘蛛	はしりぐも;ハシリグモ		0	1	fishing spider (Dolomedes spp.)
+番宣	ばんせん		0	0	promo; advertising for a program (TV, radio, etc.); program publicity
+化け狸	ばけだぬき		0	0	supernatural tanuki (Japanese folklore)
+駁撃	ばくげき		0	0	attacking (someone's argument); arguing against; refuting; taking issue
+	バーニーズマウンテンドッグ;バーニーズ・マウンテン・ドッグ		0	0	Bernese mountain dog
+	バミる	1	0	0	to mark a stage, movie set, etc. with tape to indicate positions of actors, furniture, equipment, etc.; to block a set
+馬疫	ばえき		0	0	horse disease
+異性装	いせいそう		0	0	transvestism; cross-dressing
+数あれど	かずあれど		0	0	although there are many of them
+数ある	かずある		0	0	numerous; many
+	バイビー		0	0	bye-bye; good-bye; see you; so long
+バーナム効果	バーナムこうか		0	0	Barnum effect; Forer effect
+腰強	こしづよ		0	0	strong-backed|stubborn; persevering; tenacious|viscous; elastic and sticky; chewy
+馬乳酒	ばにゅうしゅ		0	0	kumis; kumiss; koumiss; fermented mare's milk
+	ばあば;ばーば;ばぁば		0	0	grandma; grandmother
+倍返し	ばいがえし		0	0	payment of a sum twice the original; giving back a gift double the value of the one received; repaying twofold|inflicting a revenge twice as hurtful (painful, costly, etc.) as the original misdeed
+詰ます	つます	5	0	0	to corner (esp. an opponent's king in shogi); to trap; to checkmate
+場数を踏む	ばかずをふむ	5	0	0	to gain experience; to get accustomed (with something)
+媒介者	ばいかいしゃ		0	0	mediator; middleman; intermediary|carrier (e.g. disease)
+万能ネギ;万能ねぎ;万能葱	ばんのうネギ=万能ネギ;ばんのうねぎ=万能ねぎ,万能葱		0	0	thin green spring onion shoots (esp. minced as a condiment)
+繰り下げ;繰下げ	くりさげ		0	0	postponement; deferment; moving down
+バナメイ海老	バナメイえび;バナメイエビ		0	1	whiteleg shrimp (Litopenaeus vannamei)
+	バッチシ;ばっちし		0	0	perfectly; right on the mark; spot on; bang on|enough; sufficiently; thoroughly; completely
+暴露話	ばくろばなし		0	0	revealing talk; insider talk; inside story
+	バウト		0	0	bout (fight)
+	バイオトイレ		0	0	composting toilet; bio-toilet; biotoilet
+数秒以内	すうびょういない		0	0	within seconds
+腰を折る	こしをおる	5	0	0	to interrupt (a story, etc.)|to bend at the waist
+	バルーンアート;バルーン・アート		0	0	balloon art; balloon modelling; balloon twisting
+異形丸鋼	いけいまるこう		0	0	deformed bar; deformed round bar
+売電	ばいでん		0	0	selling electricity (e.g. domestic solar power to a power company)
+異母妹	いぼまい		0	0	half-sister (younger, different mother)
+異父姉妹	いふしまい		0	0	half-sister (different father); half-sisters
+異星	いせい		0	0	different planet; another planet
+	バラケツ;ばらけつ		0	0	juvenile delinquent
+数分以内	すうふんいない		0	0	within minutes
+バナナ虫	バナナむし;バナナムシ		0	0	Bothrogonia ferruginea (species of leafhopper)
+異議の申立て;異議の申し立て	いぎのもうしたて		0	0	formal complaint (regarding conduct of a criminal case); appeal for reconsideration; protest
+	バリキャリ		0	0	career woman
+ばっちょう笠	ばっちょうがさ;バッチョウガサ		0	0	conical bamboo hat
+番匠笠	ばんじょうがさ;バンジョウガサ		0	0	large primitive bamboo hat
+数理統計学	すうりとうけいがく		0	0	mathematical statistics
+爆破事件	ばくはじけん		0	0	bombing incident
+数学基礎論	すうがくきそろん		0	0	foundations of mathematics
+バターン死の行進	バターンしのこうしん		0	0	Bataan Death March (1942)
+	バレット		0	0	balletto|barret; beret-like hat|Barrett (brand of firearms)
+場合の数	ばあいのかず		0	0	number of possible outcomes; number of ways (e.g. of arranging something)
+	バウンダリー;バウンダリ		0	0	boundary
+台盤	だいばん;だいはん		0	0	oblong stand for trays of food|weighing table
+走りすぎる;走り過ぎる	はしりすぎる	1	0	0	to run past; to run by|to go too far ahead
+ＶＡＸ	バックス		0	0	VAX; obsolete instruction set architecture
+バロック建築	バロックけんちく		0	0	baroque architecture
+腰	ごし		0	0	posture; position; pose; attitude
+	バケットハット;バケツハット;バケット・ハット;バケツ・ハット		0	0	bucket hat
+異曲同工	いきょくどうこう		0	0	different in appearance but essentially the same in content; equal in skills or workmanship but different in style or artistic flavor; the same for all practical purposes
+衰退一途	すいたいいっと		0	0	(falling into a) continuous decline; being on the wane
+万事解決	ばんじかいけつ		0	0	everything turning out fine; the whole thing being settled
+困ったこと;困った事;こまった事	こまったこと		0	0	trouble; problem; mess; difficulty
+困った	こまった		0	0	unmanageable; impossible; hopeless|inopportune; uncomfortable; inconvenient; embarrassing|disturbing; distressing
+困ったちゃん	こまったちゃん		0	0	person oblivious to the fact they are irritating or inconveniencing others; pain in the neck; pest
+板状軟氷	ばんじょうなんぴょう		0	0	young ice
+袴;袴下	パジ=袴;バチ		0	1	traditional Korean pants
+走馬灯のように駆け巡る;走馬灯の様に駆け巡る	そうまとうのようにかけめぐる	5	0	0	to flash before one's eyes (of memories, etc.)
+万尋の谷;万仞の谷	ばんじんのたに		0	0	bottomless ravine; abyss
+	バズる	5	0	0	to go viral; to make a buzz (on the Internet)
+曰わく;宣わく;曰く	のたまわく		0	1	according to ...; ... says
+	バックホーム;バック・ホーム		0	0	throwing a ball to home
+バイオリン虫	バイオリンむし;バイオリンムシ		0	1	ghost walker (beetle) (Mormolyce phyllodes); violin beetle
+散炭	ばらずみ		0	0	charcoal made from thin branches|charcoal sold in bulk (instead of in straw bags)
+	ばこそ		0	0	only because ...|definitely not; certainly not|if actually
+	バケツリレー;バケツ・リレー		0	0	bucket brigade
+陰腹	かげばら		0	0	secretly slitting one's belly (and only eventually revealing one's mortal wound) (in kabuki, bunraku, etc.)
+	バランスボール;バランス・ボール		0	0	balance ball; exercise ball; Swiss ball
+	バスマット;バス・マット		0	0	bath mat
+台湾猿	たいわんざる;タイワンザル		0	1	Formosan rock macaque (Macaca cyclopis); Formosan rock monkey; Taiwanese macaque
+場合が場合だから	ばあいがばあいだから		0	0	given the circumstances; such being the case
+	バディー;バディ		0	0	buddy
+場札	ばふだ		0	0	cards on the board; cards in the field
+バルバロッサ作戦	バルバロッサさくせん		0	0	Operation Barbarossa (1941)
+馬鹿さ加減;バカさ加減;ばかさ加減	ばかさかげん=馬鹿さ加減,ばかさ加減;バカさかげん=バカさ加減		0	0	extent of (one's) foolishness; degree of stupidity
+	バインミー;バイン・ミー		0	0	banh mi (sandwich)
+	バルバロイ		0	0	barbarian
+バカ高い;馬鹿高い;ばか高い	バカたかい=バカ高い;ばかたかい=馬鹿高い,ばか高い;ばかだかい	i	0	0	ridiculously expensive; stupidly expensive
+爆買い;爆買	ばくがい		0	0	binge shopping; shopping spree
+詰めが甘い	つめがあまい	i	0	0	having a poor endgame; missing at the last turn
+晩産	ばんさん		0	0	post-term delivery; postmature delivery|giving birth at an above-average age
+晩産化	ばんさんか		0	0	increase in the average age of childbirth
+晩婚化	ばんこんか		0	0	increase in the average age of marriage
+	バブルガム;バブル・ガム		0	0	bubble gum
+	ヴァリエテ;バリエテ;ヴァリエティ		0	0	variety
+困ったことに;困った事に	こまったことに		0	0	the trouble is that ...; the problem is that ...; unfortunately; annoyingly
+痰切豆	たんきりまめ;タンキリマメ		0	1	Rhynchosia volubilis (species of snoutbean)
+雰囲気美人	ふんいきびじん		0	0	woman who is not traditionally beautiful yet somehow very attractive; woman with an aura of beauty
+化けて出る	ばけてでる	1	0	0	to become a wandering ghost; to appear as a spirit
+爆速	ばくそく		0	0	detonation velocity; velocity of detonation; VOD|extreme speed; explosive speed
+罰酒	ばっしゅ		0	0	alcohol which must be drunk as a punishment (e.g. for losing a contest or arriving late)
+繰糸;繰り糸	そうし=繰糸;くりいと		0	0	reeling (silk)
+	バシロサウルス		0	0	basilosaurus (member of a genus of early whales)
+陰陽寮	おんようりょう;おんようのつかさ;おんみょうりょう;うらのつかさ		0	0	Bureau of Onmyō; government office in charge of astronomical observations, divination and calendar making (under the ritsuryo system)
+走り込み	はしりこみ		0	0	doing long training runs
+インド菩提樹;印度菩提樹	インドぼだいじゅ;インドボダイジュ		0	1	sacred fig (Ficus religiosa); bodhi tree; bo tree; peepal tree
+バンド理論	バンドりろん		0	0	band theory
+バンド構造	バンドこうぞう		0	0	band structure
+	バックストップ		0	0	backstop|protection at the rear|assistant; lieutenant
+	バックコート		0	0	backcourt
+	バックストリート		0	0	backstreet
+	バイセクシュアリティ		0	0	bisexuality
+蕃書調所	ばんしょしらべしょ		0	0	Institute for the Study of Western Books (Edo period); Institute for the Investigation of Foreign Books
+	バリスティック		0	0	ballistic
+	バリスティックナイロン;バリスティック・ナイロン		0	0	ballistic nylon
+数量調整	すうりょうちょうせい		0	0	quantity adjustment
+印僑	いんきょう		0	0	Indian working abroad; overseas Indian
+ばら積み;ばら積;散積;散積み	ばらづみ		0	0	bulk
+	バイリンギャル		0	0	young woman who is proficient in a foreign language
+	バトントワリング;バトン・トワリング		0	0	baton twirling
+数学パズル	すうがくパズル		0	0	mathematical puzzle
+	バイタルエリア;バイタル・エリア		0	0	area of a soccer pitch between the penalty area and the centre ring (of tactical importance)
+	バフ		0	0	buff (color)|buffing
+声々;声声	こえごえ		0	0	voices (of many people)
+バッチ来い;ばっち来い	バッチこい=バッチ来い;ばっちこい=ばっち来い;バッチコイ;バッチコーイ		0	1	I'm ready!; bring it on!
+バナッハ空間	バナッハくうかん		0	0	Banach space
+陰茎骨	いんけいこつ		0	0	baculum; os penis; penis bone
+	ばさま		0	0	granny
+	バニャ;バーニャ		0	0	banya; Russian-style steam bath; Russian sauna
+	バブリー		0	0	extravagant (spending); generous; luxurious; thriving (economically)|bubbly; bubblelike
+	バルサミコ		0	0	balsamic|balsamic vinegar
+	バティック		0	0	batik (cloth)
+馬油	バーユ;マーユ		0	0	horse oil; extract of horse subcutaneous fat, used in cosmetics and traditional medicine
+異物混入	いぶつこんにゅう		0	0	contamination (esp. foreign bodies in food)
+数週間	すうしゅうかん		0	0	several weeks; a few weeks
+数百万	すうひゃくまん		0	0	millions; several million; a few million
+馬鈴薯;馬鈴藷	ばれいしょ		0	0	potato (Solanum tuberosum)
+薔薇のつぼみ;バラの蕾;薔薇の蕾	ばらのつぼみ=薔薇のつぼみ,薔薇の蕾;バラのつぼみ=バラの蕾		0	0	rosebud
+馬糞塚;馬糞塚	ばふんづか		0	0	dunghill
+	バラカ		0	0	barakah (type of spiritual power in Islam); baraka
+バスク語	バスクご		0	0	Basque (language)
+ばら積み貨物;ばら積貨物;散積貨物	ばらづみかもつ		0	0	bulk cargo
+ばら積み貨物船;ばら積貨物船;撒積貨物船	ばらづみかもつせん		0	0	bulk carrier; bulker
+	バルカー		0	0	bulker; bulk carrier
+	バカゲー		0	0	silly video game; nonsensical video game
+異符号	いふごう		0	0	(of) opposite sign; (having an) opposite sign
+泰山圧卵	たいざんあつらん		0	0	the strong overwhelming the weak; completing various things without difficulty; Mt. Tai crushes an egg
+	バルカニゼーション		0	0	Balkanization
+バルカン化	バルカンか		0	0	Balkanization
+爆誕	ばくたん		0	0	sudden emergence; sudden formation; coming out of nowhere; bursting onto the scene
+バビロニア数学	バビロニアすうがく		0	0	Babylonian mathematics
+	バーベット		0	0	barbette|barbet (variety of dog)
+	バウスプリット		0	0	bowsprit
+台の物	だいのもの		0	0	food set out on a stand; gift placed on a stand
+	バカラ		0	0	baccarat (card game)
+灰色後家蜘蛛	はいいろごけぐも;ハイイロゴケグモ		0	0	brown widow (Latrodectus geometricus); brown button; grey widow; brown black widow
+博戯	はくぎ;ばくぎ		0	0	gambling game; game of chance
+	バーバーチェア;バーバー・チェア		0	0	barber chair
+走行中	そうこうちゅう		0	0	while running; while moving; in motion
+バカ安;馬鹿安;ばか安	バカやす=バカ安;ばかやす=馬鹿安,ばか安		0	0	bargain price
+バイト列	バイトれつ		0	0	byte string; byte sequence; sequence of bytes
+	ばばっちい	i	0	0	dirty; unclean
+潰える;弊える	ついえる	1	0	0	to fall apart; to collapse; to become useless|to be completely defeated (in battle); to be wiped out
+困難を極める;困難をきわめる	こんなんをきわめる	1	0	0	to be extremely difficult; to present a major challenge
+	バタービーンズ;バター・ビーンズ		0	0	butter beans; lima beans
+	バミューダパンツ;バーミューダパンツ;バミューダ・パンツ;バーミューダ・パンツ		0	0	Bermuda shorts
+	バッパー		0	0	hostel|backpacker
+	バナバ		0	0	giant crape-myrtle (Lagerstroemia speciosa); Queen's crape-myrtle; banabá; Pride of India
+梅毒腫	ばいどくしゅ		0	0	syphiloma
+	バッセン		0	0	batting practice facility; batting practice center; batting cage
+バランスを失う	バランスをうしなう	5	0	0	to lose balance
+バーナード星	バーナードせい		0	0	Barnard's Star (star in the constellation Ophiuchus)
+罰打	ばつだ		0	0	penalty (golf); penalty stroke
+	バラスター		0	0	baluster; banister
+	バブルバス;バブル・バス		0	0	bubble bath; bubble bath soap|jacuzzi; whirlpool path
+数秘学	すうひがく		0	0	numerology
+	バッフル		0	0	baffle (in a speaker)
+	バルベーラ		0	0	Barbera (wine grape variety)
+莫逆の交わり	ばくぎゃくのまじわり		0	0	getting along extremely well; maintaining a fond friendship
+陰になり日向になり;陰になりひなたになり	かげになりひなたになり		0	0	openly and secretly; helping in all ways
+	バーガンディー		0	0	burgundy (red)|Burgundy (wine); Bourgogne
+	バフース;バッカス		0	0	Bacchus (wine grape variety)
+声符	せいふ		0	0	verbal command (in dog training)|sound part of a semasio-phonetic kanji
+	バブーシュカ;バーブシュカ;バブシカ		0	0	babushka
+	バイオサイバネティクス;バイオサイバネティックス		0	0	biocybernetics
+	バンパーカー;バンパー・カー		0	0	bumper car; dodgem
+バイアス電圧	バイアスでんあつ		0	0	bias voltage
+台襟	だいえり		0	0	neckband (of a shirt)
+バイアス抵抗	バイアスていこう		0	0	bias resistance
+	バノン		0	0	Banon (cheese)
+馬産	ばさん		0	0	breeding horses
+	バーテープ;バー・テープ		0	0	bar tape (for bicycles)
+盤上	ばんじょう		0	0	on the board (shogi, go, etc.)
+異常天候早期警戒情報	いじょうてんこうそうきけいかいじょうほう		0	0	early warning information on extreme weather
+晩節を汚す	ばんせつをけがす	5	0	0	to ruin one's reputation in later life; to tarnish one's twilight years
+数理科学	すうりかがく		0	0	mathematical science
+陰キャラ	いんキャラ;インキャラ		0	0	gloomy person
+晩歳	ばんさい		0	0	one's later years; final years; old age
+声が裏返る	こえがうらがえる	1	0	0	to crack (person's voice); to squeak
+	バシネット		0	0	bassinet (esp. on airplane); bassinette
+馬鹿と天才は紙一重;バカと天才は紙一重	ばかとてんさいはかみひとえ=馬鹿と天才は紙一重;バカとてんさいはかみひとえ		0	0	there's but a fine line between genius and insanity
+台湾元	たいわんげん		0	0	New Taiwan dollar
+腰技	こしわざ		0	0	hip throwing techniques (judo); waist techniques
+数論	すうろん		0	0	number theory; higher arithmetic
+爆上げ	ばくあげ		0	0	explosive increase; rising dramatically; shooting up
+	バックダンサー;バック・ダンサー		0	0	backup dancer; background dancer
+	バックグラウンドプロセス;バックグラウンド・プロセス		0	0	background process
+バックグラウンド処理	バックグラウンドしょり		0	0	background processing
+馬鹿は風邪を引かない;バカは風邪を引かない;ばかは風邪を引かない	ばかはかぜをひかない=馬鹿は風邪を引かない,ばかは風邪を引かない;バカはかぜをひかない=バカは風邪を引かない		0	0	stupid people don't catch colds
+抜毛症	ばつもうしょう		0	0	trichotillomania
+抜毛癖	ばつもうへき		0	0	trichotillomania
+抜毛	ばつもう		0	0	pulling out one's hair; trichotillomania
+つぶれ梅;潰れ梅	つぶれうめ		0	0	crushed umeboshi; crushed pickled plum
+爆管	ばっかん		0	0	igniter (cartridge); primer; detonator
+馬簾	ばれん		0	0	long strips of decorative paper or leather attached to a matoi
+陰陽師身の上知らず	おんようじみのうえしらず		0	0	people don't know themselves as well as they know others; even if you know what will happen to others, you don't know what will happen to yourself; a fortune teller can't tell their own future
+異文化間	いぶんかかん		0	0	cross-cultural; intercultural
+	バンドゥリア		0	0	bandurria
+声の出演	こえのしゅつえん		0	0	voice acting; appearing in a movie, TV show, etc. as a voice actor
+繰延資産	くりのべしさん		0	0	deferred asset
+売買い;売買	ばいかい;バイカイ		0	1	crossing (shares)
+番組表	ばんぐみひょう		0	0	program guide; (TV) channel guide
+数瞬	すうしゅん		0	0	a few moments
+	バブみ		0	0	cuteness; feelings of motherhood
+陰キャ	いんキャ;インキャ		0	0	negative personality; asocial type
+撥音;ばち音	ばちおと		0	0	sound made by a plectrum
+	バラエティーミート;バラエティー・ミート		0	0	variety meat; offal
+爆発的噴火	ばくはつてきふんか		0	0	explosive eruption
+	バカサヨ		0	0	stupid left-winger
+数年後	すうねんご		0	0	a few years later
+異俗	いぞく		0	0	strange custom; quaint custom
+陰梃	いんてい		0	0	clitoris
+	バブルサッカー;バブル・サッカー		0	0	bubble football; bubble soccer
+場所見知り	ばしょみしり		0	0	having a hard time getting used to unfamiliar places (of children)
+バランスが良い	バランスがいい;バランスがよい	i	0	1	well-balanced
+声なき声;声無き声	こえなきこえ		0	0	unvoiced opinion; (opinion of the) silent majority; views which are not expressed
+	バイブス;ヴァイブス		0	0	vibes; feeling; atmosphere
+	バミリ		0	0	mark on a stage, movie set, etc. showing the position of people or props
+万歳事件	ばんざいじけん		0	0	March 1st Movement (Korea); Sam-il Movement
+異物感	いぶつかん		0	0	foreign-body sensation
+馬鹿みたい	ばかみたい;バカみたい		0	1	foolish; idiotic; stupid; ridiculous
+バス路線	バスろせん		0	0	bus route; bus line
+バブル絶頂期	バブルぜっちょうき		0	0	peak of a financial bubble (esp. in Japan around 1990)
+陰生代	いんせいだい		0	0	Cryptozoic (period)
+爆弾を抱える	ばくだんをかかえる	1	0	0	to carry a bomb; to have a bomb about to go off|to have an imminent problem; to be in danger of relapse
+数知れぬ	かずしれぬ		0	0	countless; innumerable
+	バルクセール;バルク・セール		0	0	bulk sale
+声がする	こえがする	s	0	0	to speak|to hear a voice
+ばんえい競馬;輓曳競馬	ばんえいいけいば		0	0	ban'ei; form of horse racing in which draft horses pull heavy sleds up sand ramps
+	バックシート;バック・シート		0	0	back seat; rear seat
+陰唄	かげうた		0	0	song sung behind the scenes (kabuki)
+バカ売れ;馬鹿売れ;ばか売れ	バカうれ=バカ売れ;ばかうれ=馬鹿売れ,ばか売れ		0	0	selling like mad; selling like hotcakes; flying off the shelves
+	バチコーン		0	0	thwap; smack
+走破性	そうはせい		0	0	driving characteristics; road handling ability
+	バルカローラ		0	0	barcarolle; barcarole
+倍角文字	ばいかくもじ		0	0	double-size character; character with a doubled width and/or height
+異常現象	いじょうげんしょう		0	0	abnormal phenomenon; anomaly
+鯰絵;なまず絵	なまずえ		0	0	woodblock print depicting a giant catfish (popular in Edo after the 1855 earthquake)
+バス駐車場	バスちゅうしゃじょう		0	0	bus parking lot
+	バイクライダー;バイク・ライダー		0	0	bike rider; biker
+蛮刀	ばんとう		0	0	barbarian's sword
+	バスチェア;バスチェアー;バス・チェア;バス・チェアー		0	0	bath chair; bath seat
+	バーカウンター;バー・カウンター		0	0	bar counter
+爆発性戦争残存物	ばくはつせいせんそうざんそんぶつ		0	0	explosive remnants of war; ERW
+	バスシェルター;バス・シェルター		0	0	bus shelter
+	バイブラバス;バイブラ・バス		0	0	air bubble bath
+印刷版	いんさつばん		0	0	printing plate
+	バイオテロ		0	0	bioterrorism; biological terrorism
+困り顔	こまりがお		0	0	troubled face; worried expression
+バーチャルＹｏｕＴｕｂｅｒ	バーチャルユーチューバー		0	0	virtual YouTuber; YouTube entertainer represented by an animated avatar
+	ばたっと;バタッと;バタっと		0	0	with a thud; with a flop; with a plop; with a snap|suddenly (stop, come to an end, etc.)
+ババ臭い;婆くさい;婆臭い;ばば臭い	ババくさい=ババ臭い;ばばくさい=婆くさい,婆臭い,ばば臭い	i	0	1	old-maidish (esp. of fashion); old-womanish
+礬土直閃石	ばんどちょくせき		0	0	gedrite
+灰チタン石	かいチタンせき		0	0	perovskite
+剰余類	じょうよるい		0	0	coset; residue class
+声色を使う;声色を遣う	こわいろをつかう	5	0	0	to mimic someone's voice; to impersonate
+	バスステーション;バス・ステーション		0	0	bus station
+バス乗り場	バスのりば		0	0	bus terminal; bus station
+	バストボリューム;バスト・ボリューム		0	0	bust size; breast size
+	バシュー		0	0	basketball shoes
+場所取り;場所とり	ばしょとり		0	0	staking out (in advance; e.g. a seat or a spot); saving a place; reserving a location
+バライタ紙	バライタし		0	0	baryta paper
+	バイタルズ		0	0	vitals; vital organs
+	バライタ;バリタ		0	0	barium hydroxide; baryta (old term)
+	バセテール		0	0	Basseterre (Saint Kitts and Nevis)
+	バンジュール		0	0	Banjul (Gambia)
+	バマコ		0	0	Bamako (Mali)
+	バンギ		0	0	Bangui (Central African Republic)
+撥鏤	ばちる		0	0	engraving of lacquer-stained ivory (popular during the Tang Dynasty)
+	バンダルスリブガワン;バンダル・スリ・ブガワン		0	0	Bandar Seri Begawan (Brunei)
+爆釣	ばくちょう		0	0	big catch (of fish); big haul
+異常値	いじょうち		0	0	outlier; abnormal value
+場面緘黙症	ばめんかんもくしょう		0	0	selective mutism
+場面緘黙	ばめんかんもく		0	0	selective mutism
+万民太平	ばんみんたいへい		0	0	world peace; everyone living peacefully together
+	バターライス;バター・ライス		0	0	butter rice; buttered rice
+馬防柵	ばぼうさく		0	0	anti-cavalry palisade (Sengoku period)
+数札	かずふだ		0	0	pip card; spot card
+印象に残る	いんしょうにのこる	5	0	0	to make a lasting impression
+衰弱死	すいじゃくし		0	0	death from prostration; death from emaciation
+バイト先	バイトさき		0	0	part-time employer; place where one works part-time
+バツ２;バツ二;罰二	バツに=バツ２,バツ二;ばつに=罰二;バツニ		0	0	being twice divorced; two-time divorcee; two x marks (i.e. two names struck from the family register)
+バツ３;バツ三;罰三	バツさん;ばつさん;バツサン		0	0	being thrice divorced; three-time divorcee; three x marks (i.e. three names struck from the family register)
+走り梅雨	はしりづゆ		0	0	unstable weather preceding the rainy season (normally occurring in May)
+バスケ部	バスケぶ		0	0	basketball club
+バター飴	バターあめ		0	0	butter candy (Hokkaido specialty)
+売却基準価額	ばいきゃくきじゅんかがく		0	0	standard sales price; appraised value of a real property subject to compulsory auction (minimum purchase price is usually set at 80% of this price)
+声援を送る	せいえんをおくる	5	0	0	to cheer (for)
+慰め合う	なぐさめあう	5	0	0	to comfort one another; to offer each other consolation
+爆発火災	ばくはつかさい		0	0	fire caused by explosion
+爆発炎上	ばくはつえんじょう		0	0	exploding in flames; erupting in flames
+馬鹿な子ほど可愛い	ばかなこほどかわいい		0	0	a foolish child is more precious
+走向	そうこう		0	0	strike; direction
+台湾犬	たいわんけん;たいわんいぬ		0	0	Taiwan Dog; Formosan Mountain Dog
+台湾犬梨	たいわんいぬなし;タイワンイヌナシ		0	1	evergreen pear (Pyrus kawakamii)
+	バウム		0	0	baumkuchen
+晩菊	ばんぎく		0	0	late-blooming chrysanthemums
+馬鹿舌;バカ舌	ばかじた=馬鹿舌;バカじた=バカ舌		0	0	poor taste (in food); unsophisticated palate
+	バイトテロ;バイト・テロ		0	0	malicious prank by a part-time worker
+こも巻き;菰巻き;薦巻き;菰巻;薦巻	こもまき		0	0	straw belt wrapped around trees to protect against pests|decorative straw wrapped around wine barrels
+	バチバチ;ばちばち		0	0	crackling (of fire, fireworks, etc.); sparking; sputtering; spitting|to fight; to argue
+爆圧	ばくあつ		0	0	pressure from an explosion; blast pressure; shock wave
+爆粉	ばくふん		0	0	detonating powder
+縛帯	ばくたい		0	0	bandage; dressing|(webbed) harness (esp. parachute)
+馬力荷重	ばりきかじゅう		0	0	power loading; weight per horsepower
+	バーチカル;バーティカル		0	0	vertical
+腰鉈	こしなた		0	0	sturdy broad-bladed knife, used in woodcraft and hunting, with a rectangular blade
+宣う;曰う	のたまう;のたもう	5	0	1	to say; to be pleased to say
+声が出る	こえがでる	1	0	0	to emit a voice; to emit a sound|to be able to speak
+	バングラ		0	0	Bangladesh
+	バングラ		0	0	bhangra (genre)
+	ばさっと		0	0	with a flap; with a snap; with a thud; with a crash
+しかめ面;顰め面	しかめづら;しかめつら		0	0	frown; scowl; grimace
+	バロネス		0	0	baroness
+	バウハウス		0	0	Bauhaus (German art movement)
+	バイオマーカー		0	0	biomarker
+	バブー;ばぶう;ばぶー		0	0	waa; waawaa; boohoo
+	バブバブ;ばぶばぶ		0	0	waawaa; boohoo
+抜爪術	ばっそうじゅつ		0	0	declawing; onychectomy
+抜爪	ばっそう		0	0	nail removal; declawing
+バド部	バドぶ		0	0	badminton club
+走らす	はしらす	5	0	0	to dispatch (someone); to send; to make run|to make go fast (a car, horse, etc.); to drive; to ride; to sail|to move quickly (one's pen, eyes, etc.); to run (one's eyes over something)|to rout (the enemy); to put to flight|to run (a computer program)
+バ美肉	バびにく		0	0	creation and use of a virtual female avatar
+培養肉	ばいようにく		0	0	cultured meat; lab-grown meat; in-vitro meat; clean meat
+仰向き	あおむき		0	0	facing upward
+声	しょう		0	0	voice; sound|tone (of Chinese character); tone mark|stress (in pronunciation); intonation; accent
+梅毒疹	ばいどくしん		0	0	syphilid
+バルト三国	バルトさんごく		0	0	(the three) Baltic states; Baltic countries
+述	じゅつ		0	0	dictation; verbal statement
+バハーイー教	バハーイーきょう		0	0	Bahá'í Faith
+異種格闘技戦	いしゅかくとうぎせん		0	0	match between fighters of different sports; battle involving two different disciplines
+	バーム;バルム		0	0	balm
+縛	ばく		0	0	tying up; restraint; restriction; arrest
+漠	ばく		0	0	vague; obscure|vast; boundless
+	バット		0	0	shallow tray (usu. steel or plastic)
+博奕;博弈	ばくえき;ばくよう		0	0	gambling
+バフ研磨	バフけんま		0	0	buffing
+番を張る	ばんをはる	5	0	0	to be the leader of a group of juvenile delinquents
+バス高速輸送システム	バスこうそくゆそうシステム		0	0	bus rapid transit system; BRT
+	バスラピッドトランジット;バス・ラピッド・トランジット		0	0	bus rapid transit; BRT
+ばあちゃん子;婆ちゃん子;祖母ちゃん子	ばあちゃんこ		0	0	child who loves their grandmother|child who is doted on by their grandmother
+	バッティング		0	0	butting (in boxing)|clashing (of schedules, etc.); conflict; colliding; contending
+	バウンサー		0	0	(baby) bouncer
+	バイレファンキ;バイレ・ファンキ		0	0	funk carioca; baile funk
+	バイラス;ヴァイラス		0	0	virus
+伐期	ばっき		0	0	time for harvesting (of trees)
+	バイオプラスチック;バイオ・プラスチック		0	0	bioplastic
+	バイオマスプラスチック;バイオマス・プラスチック		0	0	biomass plastic; organic plastic; vegetable-based plastic
+売女	ばいじょ		0	0	prostitute
+台湾素食	たいわんそしょく		0	0	Taiwanese vegetarian cuisine
+化け札;化札	ばけふだ		0	0	card that can be counted as more than one type of card for scoring combinations (e.g. the sake cup card or the November suit)
+顰みに倣う;顰に倣う;顰みにならう;顰みに習う	ひそみにならう;ひんにならう=顰に倣う	5	0	0	to imitate ridiculously
+末造	ばつぞう;ばっそう		0	0	last days; closing years
+	バレッタ		0	0	Valletta (Malta)
+籰;篗	わく		0	0	spool (of thread); reel
+印鋪	いんぽ;いんほ		0	0	seal shop; stamp maker
+貝葉;唄葉	ばいよう		0	0	palm-leaf manuscript
+台湾小洞燕	たいわんしょうどうつばめ;タイワンショウドウツバメ		0	1	brown-throated martin (Riparia paludicola); brown-throated sand martin
+バター犬	バターけん;バターいぬ		0	0	man who practises cunnilingus|dog who licks butter off a person's body (for sexual arousal)
+陰裏;陰うら	かげうら		0	0	shade
+陰裏の豆もはじけ時;陰うらの豆もはじけ時	かげうらのまめもはじけどき		0	0	all girls eventually awaken to sex; even the seed growing in the shade will burst open
+バイノーラル録音	バイノーラルろくおん		0	0	binaural recording
+	ばあ;ばー		0	0	boo! (as in "peak-a-boo!")
+詰め放題;つめ放題;詰放題	つめほうだい		0	0	stuffing a shopping container for a fixed price
+	バントゥースタン		0	0	Bantustan (former group of racially-separated territories in South Africa)
+	バトロワ		0	0	battle royale (game genre)
+馬盥	ばだらい;うまだらい		0	0	washtub for horses; horse tub
+	バンギャル		0	0	female fan who imitates the make-up and fashion style of visual kei bands
+	バンドギャル;バンド・ギャル		0	0	female fan who imitates the make-up and fashion style of visual kei bands
+	バンギャ		0	0	female fan who imitates the make-up and fashion style of visual kei bands
+ババを引く;婆を引く	ババをひく=ババを引く;ばばをひく=婆を引く	5	0	0	to get the short end of the stick; to get the bad side of a bargain; to draw the joker (i.e. when playing Old Maid)
+	バス		0	0	bath
+	バス		0	0	bass|double bass
+	バス		0	0	bass (fish, e.g. Japanese seabass)
+抜針	ばっしん		0	0	needle removal; needle withdrawal
+	バッカー		0	0	backer; supporter; adherent
+印鑑レス	いんかんレス		0	0	without (the need for using a) personal stamp; stampless
+印圧	いんあつ		0	0	printing pressure
+	バイト		0	0	byte; octet
+	バイト		0	0	cutting tool; bit
+	バリタチ		0	0	dominant partner of a homosexual relationship
+声を潜める;声をひそめる	こえをひそめる	1	0	0	to lower one's voice; to speak with a hushed voice
+	バイオロジカル		0	0	biological
+	バイラテラル		0	0	bilateral
+	バロネット		0	0	baronet
+	バンチ		0	0	bunch; bundle; cluster|bunch; group; crowd
+賠償責任	ばいしょうせきにん		0	0	compensation liability; indemnity liability; obligation to pay reparations
+バビ語	バビご		0	0	babigo; language game of repeating each syllable with an initial "b"
+バイナリー兵器	バイナリーへいき		0	0	binary weapon; binary chemical weapon
+	バーリトゥード;バーリ・トゥード		0	0	vale tudo (Brazilian combat sport)
+爆売れ	ばくうれ		0	0	selling like hotcakes; explosive sales
+馬鹿を言う;バカを言う;ばかを言う	ばかをいう=馬鹿を言う,ばかを言う;バカをいう=バカを言う	5	0	0	to talk nonsense
+腰物	こしもの		0	0	something worn on the hip (e.g. sword, pill box, money pouch)
+罰糞	ばちくそ;バチクソ		0	1	extremely; very much
+馬鹿っ花;ばかっ花;馬鹿花	ばかっぱな		0	0	bakappana (type of hanafuda game)
+バーレーン王国	バーレーンおうこく		0	0	Kingdom of Bahrain
+バヌアツ共和国	バヌアツきょうわこく		0	0	Republic of Vanuatu
+バハマ国	バハマこく		0	0	Commonwealth of The Bahamas
+バングラデシュ人民共和国	バングラデシュじんみんきょうわこく		0	0	People's Republic of Bangladesh
+場役	ばやく		0	0	scoring combination made with captured cards; meld
+	バルブ		0	0	bulb
+番個	ばんこ		0	0	-nth game (of 12 rounds)
+	バラドル		0	0	female TV entertainer who appears mainly on variety shows
+異議あり;異議有り	いぎあり		0	0	objection!; question!
+馬鹿と煙は高い所へ上る;バカと煙は高い所へ上る	ばかとけむりはたかいところへのぼる=馬鹿と煙は高い所へ上る;バカとけむりはたかいところへのぼる=バカと煙は高い所へ上る		0	0	fools fall easily for flattery; fools and smoke rise to great heights
+慰労休暇	いろうきゅうか		0	0	holiday given in recognition of one's service
+馬鹿を言え;バカを言え	ばかをいえ=馬鹿を言え;バカをいえ=バカを言え		0	0	stop talking nonsense; don't be ridiculous; give me a break
+声を落とす	こえをおとす	5	0	0	to lower one's voice; to speak more softly
+バイアスが掛かる	バイアスがかかる	5	0	1	to be biased; to have a bias
+異名をとる;異名を取る	いみょうをとる	5	0	0	to earn the nickname (of); to be dubbed
+バイアル瓶	バイアルびん		0	0	vial
+	バギーパンツ;バギー・パンツ		0	0	baggy pants; baggy trousers
+盤双六;盤すごろく	ばんすごろく		0	0	ban-sugoroku (trad. Japanese board game played with dice)
+印象操作	いんしょうそうさ		0	0	media manipulation
+罰金刑	ばっきんけい		0	0	financial penalty; fine
+詰め込み教育	つめこみきょういく		0	0	rote learning; education that stresses memorization
+数の暴力	かずのぼうりょく		0	0	violence by weight of numbers; tyranny of the majority
+	バーチャルアイドル;バーチャル・アイドル		0	0	virtual idol; virtual star
+	バイセク		0	0	bisexual
+剰余労働	じょうよろうどう		0	0	surplus labor
+台杉	だいすぎ		0	0	coppicing-like technique used with cedar trees
+バス停留所	バスていりゅうじょ;バスていりゅうしょ		0	0	bus stop
+鷭	ばん;バン		0	1	moorhen (Gallinula chloropus); waterhen; gallinule
+	バライト		0	0	barite; barytes
+	ばおわ		0	0	I'm done with part-time work (for the day); I've (just) finished work
+数量限定	すうりょうげんてい		0	0	limited quantity
+ばあちゃんっ子;婆ちゃんっ子;祖母ちゃんっ子	ばあちゃんっこ		0	0	child who loves their grandmother|child who is doted on by their grandmother
+馬群	ばぐん		0	0	herd of horses; pack of horses (in a race)

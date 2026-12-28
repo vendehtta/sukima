@@ -1,0 +1,696 @@
+	ウォッカ;ウオッカ;ウオツカ;ウォトカ;ヲッカ;ウォツカ;バトカ;ヴォドカ;ボトカ		3	0	vodka
+	オタク;おたく;ヲタク		3	0	otaku; geek; nerd; enthusiast
+撒哈拉	サハラ		3	1	Sahara
+窒扶斯	ちふす;ちぶす;チフス;チブス		3	1	typhoid fever; typhus
+Β;β	ベータ;ベーター;ヴィタ		3	0	beta
+飛竜;白竜;剗竜;划竜	ペーロン		0	0	dragon boat (long 22-person canoe used for racing); races with such boats
+芒果	マンゴー;マンゴ		3	1	mango (Mangifera indica)
+いたずら者;悪戯者;徒者	いたずらもの		0	0	mischief-maker; trickster; prankster
+園;苑	その;えん		7	0	garden (esp. man-made); orchard; park; plantation|place; location
+園芸	えんげい		6	0	horticulture; gardening
+園児	えんじ		4	0	kindergarten pupil; kindergartener
+園長	えんちょう		4	0	head of a garden; kindergarten principal; nursery school principal; park director
+園遊会	えんゆうかい		1	0	garden party
+河豚;鰒;鮐;魨;鯸;鯺	ふぐ;ふく=河豚;ふくべ=河豚;かとん=河豚;フグ		0	1	puffer fish; blow fish; fugu; globefish
+戒める;誡める;警める	いましめる	1	6	0	to warn against; to caution against|to admonish; to scold; to rebuke|to prohibit; to forbid; to ban
+戒厳令	かいげんれい		4	0	martial law
+戒護	かいご		0	0	safe custody
+戒告;誡告	かいこく		4	0	admonition; warning; caution
+戒名	かいみょう		1	0	posthumous Buddhist name
+戒律	かいりつ		1	0	(religious) precept; discipline; commandment; mitzvah
+覚ます;醒ます	さます	5	6	0	to awaken; to arouse from sleep|to bring to one's senses; to disabuse (someone of)|to sober up|to dampen; to throw a damper on; to spoil
+覚める;醒める	さめる	1	6	0	to wake; to wake up|to become sober; to sober up; to regain consciousness (e.g. after anaesthesia)|to come to one's senses; to be disillusioned
+逆さ;倒さ	さかさ		6	0	inverted; upside down; reversed; back to front
+剣;劒;劍	けん;つるぎ		5	0	sword (esp. a large, double-edged one); blade|bayonet|swordsmanship|stinger; ovipositor; dart
+ヲコト点;乎古止点;乎己止点;遠古登点	ヲコトてん=ヲコト点;をことてん=乎古止点,乎己止点,遠古登点;おことてん=乎古止点,乎己止点,遠古登点		0	0	marks to aid in reading Chinese classics
+互い	たがい		7	0	each other; one another
+互いに	たがいに		7	0	mutually; with each other; reciprocally; together
+互い違い	たがいちがい		5	0	alternate; alternation
+互い違いに	たがいちがいに		0	0	alternate
+互に	かたみに		0	0	mutually; reciprocally; together
+互角;牛角;互格	ごかく		4	0	equal (in ability); even; evenly matched; well-matched
+互換	ごかん		4	0	interchange|transposition|compatible (e.g. PC)
+互換性	ごかんせい		0	0	compatibility
+互恵	ごけい		0	0	reciprocity; mutual benefit
+互市	ごし		0	0	trade; commerce
+互助	ごじょ		4	0	mutual aid; cooperation; benefit
+互助会	ごじょかい		0	0	benefit society
+互助的	ごじょてき		0	0	friendly
+互譲	ごじょう		0	0	give and take; mutual concession; conciliation; compromise
+互譲的	ごじょうてき		0	0	conciliatory
+互選	ごせん		1	0	election by mutual vote; election from within a committee (party, etc.); internal vote
+互用	ごよう		0	0	using together; using in turn
+撒き散らす;まき散らす	まきちらす	5	0	0	to scatter; to spread
+撒く	まく	5	5	1	to scatter; to sprinkle; to strew|to distribute (handbills, etc.); to spread (rumours, etc.)|to give the slip; to throw off; to shake off; to lose
+散水;撒水	さんすい;さっすい=撒水		1	0	sprinkling water over; irrigating
+散布;撒布	さんぷ;さっぷ=撒布		4	0	dissemination; scattering; sprinkling; spraying
+儒	じゅ		0	0	Confucianism; Confucianist; Chinese scholar
+儒家	じゅか		0	0	Confucianist
+儒学	じゅがく		1	0	Confucianism
+儒学界	じゅがくかい		0	0	Confucian circles
+儒学者	じゅがくしゃ		0	0	Confucian scholar
+儒官	じゅかん		0	0	official Confucian teacher
+儒教	じゅきょう		4	0	Confucianism
+儒教主義	じゅきょうしゅぎ		0	0	Confucianism
+儒教的	じゅきょうてき		0	0	Confucian
+儒者	じゅしゃ		0	0	Confucianist
+儒生	じゅせい		0	0	Confucian scholar
+儒道	じゅどう		0	0	Confucianism
+儒仏	じゅぶつ		0	0	Confucianism and Buddhism
+呪い;詛い;咒い	のろい		5	0	curse; spell; malediction
+呪い;咒い	まじない		0	1	charm; incantation; spell; curse
+叙情詩;抒情詩	じょじょうし		0	0	lyric poetry; lyric poem; ode
+炒りつける;煎りつける;炒り付ける;煎り付ける	いりつける	1	0	0	to parch; to roast; to broil; to scorch
+炒る;煎る;熬る	いる	5	1	0	to roast; to parch; to toast; to boil down
+炒り卵;煎り卵;いり卵;炒り玉子;いり玉子;煎り玉子	いりたまご		0	0	scrambled eggs
+煎り豆腐;炒り豆腐;煎豆腐	いりどうふ		0	0	boiled and seasoned tofu
+騒がしい	さわがしい	i	6	0	noisy; boisterous|turbulent (era, etc.); troubled
+騒がす	さわがす	5	0	0	to annoy; to cause trouble
+騒ぎ	さわぎ		7	0	uproar; disturbance
+騒ぎ立てる;騒ぎたてる	さわぎたてる	1	0	0	to make a great fuss; to raise a hue and cry; to make an uproar; to clamour
+騒ぐ;騷ぐ	さわぐ	5	6	0	to make noise; to make racket; to be noisy|to rustle; to swoosh|to make merry|to clamor; to clamour; to make a fuss; to kick up a fuss|to lose one's cool; to panic; to act flustered
+騒めく	ざわめく	5	5	1	to be noisy; to be astir; to rustle; to murmur
+騒音	そうおん		7	0	noise; din
+騒然	そうぜん		4	0	noisy; confused; uproarious
+騒動	そうどう		7	0	strife; riot; rebellion; turmoil|(media) uproar; brouhaha; (public) outcry; scandal|feud; tussle; quarrel; dispute
+騒乱	そうらん		4	0	disturbance; riot; mayhem
+騒霊	そうれい		0	0	poltergeist
+即ち;則ち;乃ち;輒	すなわち		6	1	that is; namely; i.e.
+窒素	ちっそ		5	0	nitrogen (N)
+窒息	ちっそく		6	0	suffocation; choking; asphyxia
+窒息ガス	ちっそくガス		0	0	choking gas
+窒息死	ちっそくし		0	0	death by suffocation; death by choking
+仲人;媒人;媒	なこうど;ちゅうにん=仲人		6	0	matchmaker|go-between; intermediary; middleman; mediator
+仲立ち;仲立;媒	なかだち		1	0	mediation; agency; agent; mediator
+徒	と		0	0	party; set; gang; company
+徒花;あだ花	あだばな		0	0	non-fruit-bearing flower|something that is flashy with no content
+徒手	としゅ		0	0	being empty-handed; bare hands (in a fight)|being penniless
+徒手空拳	としゅくうけん		0	0	being empty-handed|being penniless; having no capital (for starting a business)
+徒渉	としょう		0	0	wade across
+徒弟	とてい		1	0	apprentice
+徒党	ととう		0	0	conspirators; faction; cabal; clique
+徒歩	とほ		7	0	walking; going on foot
+徒労	とろう		1	0	fruitless effort; wasted effort; abortive scheme; futility
+怒らす;瞋らす	いからす	5	0	0	to anger; to displease; to offend|to square (one's shoulders); to make stern (e.g. eyes); to raise (one's voice) in anger
+怒り	いかり		7	0	anger; rage; fury; wrath
+怒る;瞋る	おこる=怒る;いかる	5	6	0	to get angry; to get mad|to tell someone off; to scold|to be angular; to be square
+怒気	どき		1	0	anger; wrath
+怒号	どごう		1	0	angry roar; bellow
+怒髪天を突く	どはつてんをつく	5	0	0	to boil with rage; to be infuriated
+怒鳴りつける;怒鳴り付ける;呶鳴り付ける	どなりつける	1	0	0	to shout at
+怒鳴る;呶鳴る	どなる	5	6	0	to shout (in anger); to yell
+逆しま;倒	さかしま		4	0	reverse; inversion; upside down|unreasonable; absurd; wrong
+倒す;斃す;殪す;仆す	たおす	5	6	0	to throw down; to bring down; to blow down; to fell|to kill; to defeat; to beat|to overthrow; to trip up; to ruin|to leave unpaid; to cheat
+倒れ	たおれ		4	0	collapse; collapsing; death|bad debt
+倒れる	たおれる	1	7	0	to fall (over, down); to collapse; to take a fall; to topple|to be destroyed (in a collapse); to collapse; to cave in; to crumble|to be confined to bed (with an illness); to come down with; to break down (e.g. from overwork)|to die; to be killed|to go bankrupt (of a company, bank, etc.); to fail; to collapse; to go under
+倒れ掛かる;倒れ掛る	たおれかかる	5	0	0	to topple over and lean at a precarious angle; to fall onto something and lean against it|to be on the point of collapse; to be about to fall; to begin to fall
+倒れ伏す;倒れ臥す;倒れふす	たおれふす	5	0	0	to fall flat; to fall face down
+倒影	とうえい		0	0	reflection
+倒閣	とうかく		4	0	overthrow of government
+倒句	とうく		0	0	reading Chinese in the Japanese order
+倒懸	とうけん		0	0	hanging (someone) upside down
+倒語	とうご		0	0	inverted word; verlan
+倒錯	とうさく		1	0	perversion|inversion
+倒産	とうさん		7	0	(corporate) bankruptcy; insolvency; commercial failure; failed business
+倒死	とうし		0	0	dying by the wayside
+倒像	とうぞう		0	0	inverted image
+倒置	とうち		5	0	turning upside down; placing nonessentials before essentials
+倒置法	とうちほう		0	0	inversion of the word order in a sentence; anastrophe
+倒幕	とうばく		0	0	overthrow of the shogunate
+倒木	とうぼく		1	0	fallen tree
+倒立	とうりつ		0	0	handstand
+二;２;弐;弍;貳;貮	に;ふた;ふ;ふう		7	0	two
+二つ;２つ	ふたつ		7	0	two
+二つとも;二つ共;２つとも	ふたつとも		0	0	both
+二位;２位	にい		0	0	second place
+二尉;２尉	にい		0	0	first lieutenant (JGSDF)
+二箇所;二カ所;二ヶ所;二か所;二ケ所;２箇所;２カ所;２ヶ所;２か所;２ケ所	にかしょ		0	0	two places; two spots; two locations; two parts
+二回;２回	にかい		3	0	twice
+二階;２階	にかい		7	0	second floor; upstairs
+二割;２割	にわり		3	0	20 percent
+二桁;二けた;２桁	ふたけた		0	0	two-digit number; "tens" column; two digits; double figures
+２月;二月	にがつ		5	0	February|second month of the lunar calendar
+二項式;２項式	にこうしき		0	0	binomial
+二国間;２国間	にこくかん		0	0	bilateral
+二佐;２佐	にさ		1	0	lieutenant colonel (JGSDF)
+二士;２士	にし		0	0	private (JGSDF)
+二週間;２週間	にしゅうかん		0	0	fortnight; two weeks
+２０;二十;廿;弐拾;二〇;卄	にじゅう;はた=二十		5	0	twenty; 20
+二十世紀;２０世紀	にじっせいき;にじゅっせいき		5	0	twentieth century
+二進法;２進法	にしんほう		0	0	binary number system; base-2
+二人とも;２人とも;二人共;２人共	ふたりとも		3	0	both (people)
+二人分;２人分	ふたりぶん		0	0	portion for two people
+二曹;２曹	にそう		0	0	sergeant first class (JGSDF)
+二足;２足	にそく		0	0	two legs; two feet|two pairs
+二通;２通	につう		0	0	two copies
+二度;２度	にど		5	0	two times; twice|two degrees
+二等;２等	にとう		0	0	second class
+二等軍曹;２等軍曹	にとうぐんそう		0	0	staff sergeant
+二等賞;２等賞	にとうしょう		0	0	second prize
+二等親;２等親	にとうしん		0	0	second-degree relative
+二等分;２等分	にとうぶん		0	0	bisection
+二等分線;２等分線	にとうぶんせん		0	0	bisector
+二等兵;２等兵	にとうへい		0	0	private (e-1) (US)
+二等辺三角形;２等辺３角形	にとうへんさんかっけい;にとうへんさんかくけい		0	0	isosceles triangle
+二日;２日	ふつか		5	0	second day of the month|two days
+二倍;２倍	にばい		0	0	double; twice; twofold
+二番;２番	にばん		5	0	second; number two; runner-up
+２番線;二番線	にばんせん		0	0	platform no. 2; track 2
+二番目;二番め;２番目	にばんめ		0	0	second (in a series)
+二部;２部	にぶ		5	0	two parts; two copies; the second part
+二方;２方	ふたかた		0	0	both people; two people|two directions; both directions
+二塁;２塁	にるい		5	0	second base
+排液	はいえき		0	0	drainage; sewerage
+排気	はいき		4	0	exhaust; emission (of gas from an engine)|expulsion (of air); ventilation
+排気ガス	はいきガス		5	0	exhaust fumes
+排気量	はいきりょう		0	0	(engine) displacement
+排撃	はいげき		0	0	rejection; denunciation
+排出	はいしゅつ		5	0	evacuation; emission (e.g. of CO2, etc.); ejection
+排除	はいじょ		7	0	exclusion; removal; rejection; elimination
+排水	はいすい		7	0	drainage; draining; pumping out (water); sewerage|displacement
+排水溝	はいすいこう		1	0	drainage; gutter; ditch
+排斥	はいせき		6	0	rejection; expulsion; boycott; ostracism
+排斥運動	はいせきうんどう		0	0	expulsion movement; boycott
+排他	はいた		4	0	exclusion
+排他的	はいたてき		0	0	exclusive; exclusionary; restrictive; clannish
+排他律	はいたりつ		0	0	exclusion principle
+排日	はいにち		5	0	anti-Japanese
+排尿	はいにょう		0	0	urination; micturition
+排便	はいべん		1	0	defecation
+排卵	はいらん		1	0	ovulation
+排泄;排せつ	はいせつ		1	0	excretion
+配列;排列	はいれつ		6	0	arrangement; disposition|array (programming)
+媒介	ばいかい		1	0	mediation; agency; serving as a medium; acting as an intermediary|carrying (germs, diseases, etc.); transmission|mediation
+媒介物	ばいかいぶつ		0	0	medium; agency; carrier; vehicle
+媒質	ばいしつ		0	0	medium (for carrying energy waves); transmission medium
+媒酌;媒妁	ばいしゃく		1	0	matchmaking; acting as a go-between
+媒酌人;媒妁人	ばいしゃくにん		0	0	matchmaker; go-between
+媒染剤	ばいせんざい		0	0	mordant
+媒体	ばいたい		6	0	medium; media
+媒体終端	ばいたいしゅうたん		0	0	end of medium; EM
+薄;芒	すすき;ススキ		1	1	Japanese pampas grass (Miscanthus sinensis); maiden silvergrass; zebra grass
+半白;斑白;頒白	はんぱく		0	0	grayish color; greyish colour|grizzled hair
+頒布	はんぷ		1	0	distribution; circulation
+鮒;鯽	ふな;フナ		0	1	crucian carp (Carassius spp.)
+褒めそやす;誉めそやす;褒め称す	ほめそやす	5	0	0	to extol; to laud; to sing the praises of
+褒めちぎる;誉めちぎる	ほめちぎる	5	0	0	to praise (to the skies); to sing the praises (of); to extol
+褒め歌う	ほめうたう	5	0	0	to sing praises to
+褒め合い	ほめあい		0	0	logrolling tactics
+褒め殺し;ほめ殺し;誉め殺し;ホメ殺し	ほめごろし=褒め殺し,ほめ殺し,誉め殺し;ホメごろし=ホメ殺し		0	0	mockery by means of excessive praise; damning with lavish praise; backhanded compliment
+褒め殺す	ほめごろす	5	0	0	to compliment and criticize lavishly (criticise)
+褒め言葉;ほめ言葉;褒言葉;褒め詞;誉め言葉	ほめことば		0	0	words of praise; eulogy; compliment
+褒め称える;褒めたたえる;誉め称える;誉めたたえる	ほめたたえる	1	0	0	to praise highly; to sing the praises of; to applaud; to acclaim
+褒め上げる;誉め上げる	ほめあげる	1	0	0	to praise to the skies; to extol
+褒め奉る	ほめまつる	5	0	0	to praise; to render homage to
+褒め立てる;褒めたてる;誉めたてる;誉め立てる;ほめ立てる	ほめたてる	1	0	0	to praise; to extol; to applaud
+褒辞	ほうじ		0	0	praise; eulogy
+褒奨	ほうしょう		0	0	compensation
+褒章	ほうしょう		1	0	medal of honour; medal of merit
+褒賞	ほうしょう		1	0	prize; award; reward
+褒状	ほうじょう		0	0	certificate of merit
+褒美	ほうび		6	0	reward; prize
+褒貶	ほうへん		0	0	praise and censure; criticism
+冒す	おかす	5	6	0	to brave; to risk; to face; to venture|to harm; to afflict; to affect|to desecrate; to profane|to assume (someone else's surname); to take
+冒険	ぼうけん		7	0	adventure; venture|venture which is unlikely to succeed; risky attempt; danger; hazard
+冒険者	ぼうけんしゃ		0	0	adventurer
+冒険小説	ぼうけんしょうせつ		0	0	adventure story; novel of adventure
+冒頭	ぼうとう		7	0	beginning; start; outset
+無駄;徒	むだ;ムダ		6	0	futility; waste; uselessness; pointlessness
+無駄遣い;無駄使い;無駄づかい;むだ遣い;むだ使い;徒遣い	むだづかい		6	0	waste (of money, time, etc.); squandering; frittering away
+只;唯;徒;但;常	ただ;タダ		6	1	ordinary; common; usual|free of charge|unaffected; as is; safe|only; merely; just; simply|but; however; nevertheless
+粒	つぶ;りゅう;つび;つぼ		7	0	grain; bead; drop|counter for small round objects including grains, seeds, pills, drops
+粒々辛苦;粒粒辛苦	りゅうりゅうしんく		0	0	toil and moil; working assiduously for; tireless hard work; painstaking labor (labour)
+粒子	りゅうし		5	0	particle; grain
+粒状	りゅうじょう;つぶじょう		1	0	granular; granulated
+労う;犒う	ねぎらう	5	0	1	to show appreciation for (efforts, esp. by someone of equal or lower status); to thank for; to reward for
+徒ならぬ;啻ならぬ;只ならぬ	ただならぬ		0	1	unusual; uncommon; extraordinary; out of the ordinary
+囮;媒鳥	おとり;ばいちょう=媒鳥		0	1	decoy (for hunting); stool|lure; decoy; stool pigeon; trap
+箒;帚	ほうき		5	1	broom
+洒脱	しゃだつ		0	0	sophisticated; refined; witty; urbane
+洒落;灑落	しゃらく		0	0	free and easy; open-hearted; relaxed; not fussy
+洒落	しゃれ;シャレ		6	0	joke; pun; jest; witticism|smartly dressed; stylish; fashion-conscious; refined
+洒落た	しゃれた		0	0	stylish; smart; tasteful; fashionable|witty
+しゃれっ気;洒落っ気	しゃれっけ		0	0	fashion-consciousness; desire to be stylish|humor; humour; wit
+洒落る	しゃれる	1	5	0	to dress stylishly|to joke; to play on words
+洒落込む;しゃれ込む	しゃれこむ	5	0	0	to get dressed up|to treat oneself
+洒落臭い	しゃらくさい;しゃらくくさい	i	0	0	impertinent; impudent; cheeky
+炒める;煠める	いためる	1	6	0	to fry; to saute; to stir-fry
+炒め物	いためもの		0	0	stir-fry; fried food (cooked in wok, frying pan, etc.)
+炒り子;熬り子;煎り子;炒子	いりこ		0	0	small dried sardine
+炒飯	チャーハン;ちゃあはん		3	1	Chinese-style fried rice
+砒素;ヒ素	ひそ=砒素;ヒそ=ヒ素		0	0	arsenic (As)
+よりを戻す;ヨリを戻す;縒りを戻す	よりをもどす=よりを戻す,縒りを戻す;ヨリをもどす=ヨリを戻す	5	0	0	to get back together (with a former partner)
+茫洋;芒洋	ぼうよう		0	0	vast; limitless; boundless
+讒言	ざんげん		0	0	false charge; slander; defamation
+讒臣	ざんしん		0	0	slanderous retainer; libelous vassal
+讒誣	ざんぶ		0	0	slander
+讒謗	ざんぼう		0	0	libel; slander; defamation
+麒麟;騏驎	きりん;キリン		5	1	giraffe (Giraffa camelopardalis)|qilin (Chinese unicorn)|Kirin (brand of beer)
+二人;２人	ふたり;ににん		7	0	two persons; two people; pair; couple
+鮑;鰒;石決明;蚫	あわび;アワビ		1	1	abalone; ear shell
+いたずら書き;悪戯書き;悪戯書;徒書き	いたずらがき		0	0	scribbling; doodling; graffiti
+転ける;倒ける	こける	1	0	1	to fall over; to fall down; to fall; to collapse|to flop (e.g. of a play); to be a flop
+逆さま;逆様;倒	さかさま		0	0	inverted; upside down; reversed; back to front
+儒艮;儒良	じゅごん;ジュゴン		3	1	dugong (Dugong dugon); sea pig
+叙情;抒情	じょじょう		4	0	lyricism; description of one's feelings
+騒々しい;騒騒しい	そうぞうしい	i	6	0	noisy; loud; boisterous; clamorous|turbulent; unsettled; restless
+只者;ただ者;タダ者;徒者	ただもの;タダもの=タダ者		0	0	ordinary person
+どなり立てる;怒鳴り立てる;呶鳴り立てる	どなりたてる	1	0	0	to stand and shout
+二十歳;２０歳;二十;廿	はたち		5	0	20 years old
+二十日;２０日;廿日	はつか		5	0	twentieth day of the month|twenty days
+褒める;誉める;賞める;称める;讃める	ほめる	1	6	0	to praise; to commend; to compliment; to speak well of
+冒涜;冒とく;冒瀆;冒讀	ぼうとく		0	0	blasphemy; curse; profanity; sacrilege
+憂鬱;憂うつ;憂欝;悒鬱;幽鬱;幽欝;悒欝	ゆううつ		5	0	depression; melancholy; dejection; gloom
+郵便;〒	ゆうびん		7	0	mail service; postal service; mail; post|mail; postal matter; postal items
+戒め;誡め;警め	いましめ		6	0	caution; admonition; warning; lesson|prohibition; ban; commandment; precept|punishment
+排他主義	はいたしゅぎ		5	0	exclusivism; exclusionism
+園内	えんない		4	0	inside the garden (park)
+徒	あだ		1	0	vain; futile; transient; frivolous
+窒塞	ちっそく		0	0	blocked
+戒慎	かいしん		0	0	caution; discretion
+粒々;粒粒	つぶつぶ		0	0	grains; lumps|granulated; lumpy; bumpiness
+粒選り;粒より	つぶより		0	0	the pick; the choice
+窒化物	ちっかぶつ		0	0	nitride
+怒張	どちょう		0	0	overswelling (of a blood vessel); engorgement; bulging|squaring one's shoulders; flexing one's muscles
+怒声	どせい		1	0	angry voice
+２０００年問題;二〇〇〇年問題	にせんねんもんだい		0	0	Y2K bug; year 2000 problem
+園丁	えんてい		0	0	gardener
+廃熱;排熱	はいねつ		0	0	remaining heat; waste heat
+二十四日;２４日	にじゅうよっか		3	0	twenty-fourth day of the month|twenty-four days
+怒らせる	おこらせる;いからせる	1	4	0	to anger someone; to provoke; to offend someone; to make somebody's hackles rise|to square one's shoulders
+戒心	かいしん		0	0	caution; precaution; care
+徒然	つれづれ;とぜん		0	0	tedium; boredom; ennui
+徒手体操	としゅたいそう		0	0	free-standing exercises; calisthenics (performed without using any apparatus)
+徒刑	とけい		0	0	penal servitude
+徒食	としょく		0	0	idle life; idleness
+徒桜	あだざくら		0	0	ephemeral cherry blossom; easily scattered cherry blossom; ephemeral thing
+徒輩	とはい		0	0	set; company; companions; fellows
+２００;二百;２百;二〇〇	にひゃく		5	0	200; two hundred
+纏足;纒足	てんそく		0	0	foot-binding
+粒ぞろい;粒揃い	つぶぞろい		0	0	uniform excellence
+まとわり付く;纏わりつく;纏わり付く;まつわり付く;纏り付く;纒り付く;纒わり付く	まとわりつく=まとわり付く,纏わりつく,纏わり付く;まつわりつく=纏わりつく,纏わり付く,まつわり付く	5	0	1	to coil about; to follow about; to surround; to cling to
+園芸用具	えんげいようぐ		0	0	gardening tools
+園芸学	えんげいがく		0	0	horticultural science; horticulture
+園芸家	えんげいか		0	0	horticulturist
+無駄死に;徒死に	むだじに		0	0	dying in vain; useless death; meaningless death
+無駄花;徒花;むだ花	むだばな		0	0	blossom which fails to produce fruit; non-fruit-bearing flower
+無駄食い;徒食い	むだぐい		0	0	eating between meals; wasteful eating habits; waste of resources|living idly; loafing one's way through life
+無駄飯;ムダ飯;むだ飯;徒飯	むだめし=無駄飯,むだ飯,徒飯;ムダめし=ムダ飯;ムダメシ		0	0	living idly
+廃仏毀釈;排仏棄釈	はいぶつきしゃく		0	0	abolish Buddhism, destroy Shākyamuni (slogan of anti-Buddhist movement at the beginning of the Meiji era)
+排水量	はいすいりょう		1	0	displacement (e.g. of a ship)|volume of wastewater
+排水路	はいすいろ		0	0	drainage channel
+排水管	はいすいかん		0	0	drainpipe; drainage pipe
+排出物	はいしゅつぶつ		0	0	discharge; excreta
+排出基準	はいしゅつきじゅん		0	0	effluent standard; effluent standards
+排外	はいがい		1	0	anti-foreign
+排気管	はいきかん		0	0	exhaust pipe
+排卵誘発剤	はいらんゆうはつざい		1	0	ovulation-inducing drug
+排泄物;排せつ物	はいせつぶつ		0	0	excretion; discharge; excrement
+排泄器官	はいせつきかん		0	0	excretory organ
+排雪	はいせつ		0	0	removal of snow
+排煙	はいえん		1	0	smoke (dispersal)
+互恵条約	ごけいじょうやく		0	0	reciprocal treaty; treaty of reciprocity
+互恵貿易	ごけいぼうえき		0	0	reciprocal trade
+互恵関税	ごけいかんぜい		0	0	reciprocal tariff
+徒死	とし		0	0	dying in vain
+徒名;仇名	あだな		0	0	rumor of a romance (rumour)
+徒行	とこう		0	0	walking; going on foot
+徒弟制度	とていせいど		0	0	an apprentice system; apprenticeship
+徒歩競走	とほきょうそう		0	0	footrace
+徒費	とひ		0	0	waste
+窒素固定法	ちっそこていほう		0	0	nitrogen fixation (method)
+窒素固定	ちっそこてい		0	0	nitrogen fixation
+窒素肥料	ちっそひりょう		0	0	nitrogenous fertilizer; nitrogenous fertiliser
+二大政党制;２大政党制	にだいせいとうせい		0	0	two-party system
+二度目;２度目	にどめ		0	0	the second time
+二期;２期	にき		5	0	two periods; two terms
+洒落者	しゃれもの		0	0	dandy; fop
+倒叙	とうじょ		0	0	reverse chronological order
+散水車;撒水車	さんすいしゃ		0	0	water sprinkler truck; street washer
+撒布剤	さっぷざい		0	0	dusting powder
+撒き餌	まきえ		0	0	scattered animal feed; ground bait
+戒壇	かいだん		0	0	ordination platform
+戒厳	かいげん		0	0	martial law
+怒り上戸	おこりじょうご		0	0	quarrelsome drinker
+怒りん坊	おこりんぼう		0	0	short-tempered or irritable person
+怒り肩;いかり肩	いかりがた		0	0	square shoulders
+怒髪天	どはつてん		0	0	furious; infuriated
+媒介変数	ばいかいへんすう		0	0	parameter
+媒染	ばいせん		0	0	color fixing; colour fixing; mordantizing
+冒険談	ぼうけんだん		0	0	tale of adventure
+冒頭陳述	ぼうとうちんじゅつ		0	0	opening statement
+讒訴	ざんそ		0	0	false charges; slander
+報奨金;褒奨金	ほうしょうきん		4	0	cash bonus; reward; bounty
+騒人	そうじん		0	0	poet
+騒乱罪	そうらんざい		0	0	crime of rioting
+騒擾	そうじょう		0	0	riot; disturbance
+騒擾罪	そうじょうざい		0	0	(the crime of) rioting
+粒食	りゅうしょく		0	0	eating rice; (cereal) grains
+粒粒	りゅうりゅう		0	0	bit by bit
+粒銀	つぶぎん		0	0	small silver coin of the Edo period
+簒立	さんりつ		0	0	usurping the throne
+簒奪;さん奪;纂奪	さんだつ		0	0	usurpation
+ただ事;只事;徒事;あだ事;唯事	ただごと=ただ事,只事,徒事,唯事;あだごと=徒事,あだ事		0	0	trivial matter
+冷めやらぬ;覚めやらぬ;醒めやらぬ;冷め遣らぬ;覚め遣らぬ;醒め遣らぬ	さめやらぬ		0	0	lingering (usu. feeling, emotion, etc.); continuing (to); still (...)
+怒鳴り込む;呶鳴り込む	どなりこむ	5	4	0	to storm in with a yell
+粒立つ;粒だつ	つぶだつ	5	0	0	to become grainy
+粒度	りゅうど		0	0	particle size; grain size; granularity
+徒爾	とじ		0	0	uselessness
+徒競走	ときょうそう		0	0	foot race
+怒り狂う	いかりくるう	5	0	0	to be in a fit (of anger); to rage
+怒った顔	おこったかお		0	0	angry face (countenance)
+戒を破る	かいをやぶる	5	0	0	to break the Buddhist commandments
+騒音防止法	そうおんぼうしほう		0	0	Noise Abatement Act
+倒壊;倒潰	とうかい		1	0	destruction; collapse; crumbling
+倒伏	とうふく		0	0	falling down
+怒涛;怒濤	どとう		4	0	surging waves; raging billows|turbulent; tempestuous; tumultuous; chaotic
+排外的	はいがいてき		0	0	exclusive; antiforeign; xenophobic
+排気口	はいきこう		0	0	exhaust port
+排気弁	はいきべん		0	0	exhaust valve
+排障器	はいしょうき		0	0	obstruction guard
+排水孔	はいすいこう		0	0	osculum; scupper (hole)
+頒価	はんか		0	0	distribution price
+粒界	りゅうかい		0	0	grain boundary
+粒径	りゅうけい		0	0	grain diameter; particle diameter
+排水条件	はいすいじょうけん		0	0	drainage conditions
+粒度分布	りゅうどぶんぷ		0	0	particle size distribution
+芒	のぎ		0	0	arista; awn; (grain) beard
+婀娜めく;阿娜めく;徒めく	あだめく	5	0	1	to be bewitching; to look coquettish; to behave in an alluring manner; to behave in a seductive manner
+窒素酸化物	ちっそさんかぶつ		0	0	nitrogen oxide
+倒錯者	とうさくしゃ		0	0	pervert; deviant
+排外運動	はいがいうんどう		0	0	anti-foreign movement
+冒険家	ぼうけんか		0	0	adventurer
+冒険心	ぼうけんしん		0	0	adventurous spirit; sense of adventure
+呪詛;呪咀;咒詛	じゅそ;ずそ=呪詛		0	0	curse; malediction; hex
+二枚;２枚	にまい		5	0	two sheets (pieces) (of paper)
+ヒ酸;砒酸	ヒさん=ヒ酸;ひさん=砒酸		0	0	arsenic acid
+縒り;撚り	より		0	0	twist; ply
+磯;礒	いそ		4	0	(rocky) beach; seashore
+園芸植物	えんげいしょくぶつ		0	0	gardening plant
+園芸農業	えんげいのうぎょう		0	0	horticultural agriculture
+二本立て映画;２本立て映画	にほんたてえいが		0	0	double feature (movie)
+頒布権	はんぷけん		0	0	(movie) distribution rights
+騒音レベル	そうおんレベル		0	0	noise level
+騒音公害	そうおんこうがい		0	0	noise pollution
+騒乱状態	そうらんじょうたい		0	0	state of rebellion
+倒産企業	とうさんきぎょう		0	0	bankrupt company
+二本;２本	にほん		0	0	two (long cylindrical things)
+倒れこむ;倒れ込む	たおれこむ	5	0	0	to collapse into; to flop onto
+二日間;２日間	ふつかかん		0	0	a period of two days
+排する	はいする	s	0	0	to push aside; to overcome (e.g. difficulties); to reject|to align; to put in order
+排ガス	はいガス		0	0	exhaust gas; exhaust fumes
+怒りっぽい	おこりっぽい	i	0	0	hot-tempered; quick to take offense; quick to take offence; irascible
+怒り出す;怒りだす	おこりだす;いかりだす	5	0	0	to fly into a rage; to lose one's temper; to flare up; to break out
+怒鳴り出す;呶鳴り出す	どなりだす	5	0	0	to start shouting; to break out
+撚る;縒る	よる	5	0	0	to twist (yarn); to lay (rope)
+麒麟児	きりんじ		0	0	child prodigy; wonder child
+撒き菱;撒菱	まきびし		0	0	caltrop (spiked device scattered to maim infantry and horses); calthrop; caltrap
+	を		3	0	indicates direct object of action|indicates subject of causative expression|indicates an area traversed|indicates time (period) over which action takes place|indicates point of departure or separation of action
+怒髪衝天	どはつしょうてん		0	0	being in a towering rage; boiling with rage
+洒々落々;洒洒落落	しゃしゃらくらく		0	0	free and easy; frank, easy, and openhearted; sophisticatedly refined
+徒や疎か;仇や疎か;仇やおろそか;徒やおろそか	あだやおろそか		0	1	making light of; disregarding
+煎り豆;炒り豆;炒豆	いりまめ		0	0	parched or roasted beans (or soybeans)
+縒れる	よれる	1	0	0	to get twisted; to get kinked
+二組;２組	ふたくみ		0	0	two classes; double; two sets
+冒険野郎	ぼうけんやろう		0	0	adventure lover
+怒面	どめん		0	0	angry face
+園生	えんせい;そのう		0	0	garden (esp. with trees); park
+戒飭	かいちょく;かいしょく		0	0	admonishment; warning
+だだっ広い;徒広い;だたっ広い	だだっぴろい=だだっ広い,徒広い;だたっぴろい=だたっ広い	i	0	0	excessively spacious; unduly wide; sprawling
+騒つく	ざわつく;ザワつく	5	0	1	to be noisy (e.g. from people talking)|to be discomposed (e.g. feelings)
+ド阿呆;ど阿呆;怒阿呆;度阿呆	ドあほ=ド阿呆;どあほ=ど阿呆,怒阿呆,度阿呆;どあほう=ど阿呆,怒阿呆,度阿呆;ドアホ;どアホ		0	1	total idiot
+雑砕;炒汁砕	ちゃぷすい;チャプスイ		0	1	chop suey
+芒硝	ぼうしょう		0	0	sal mirabilis; mirabilite; sodium sulfate decahydrate; sodium sulphate decahydrate
+二ヶ国語;二カ国語;二か国語;二ヵ国語;二箇国語;２ヶ国語;２カ国語;２か国語;２ヵ国語;２箇国語	にかこくご		0	0	bilingual; in two languages
+二等車;２等車	にとうしゃ		0	0	second class carriage
+を通して	をとおして		0	0	through; throughout; through (the good offices of); by way of
+二度と;２度と;二どと	にどと		3	0	never again
+排卵日	はいらんび		0	0	ovulation day
+互生	ごせい		0	0	alternate (esp. of leaf arrangement)
+徒労に終わる	とろうにおわる	5	0	0	to end in vain; to be wasted effort
+	ヲタ;オタ		0	0	otaku; geek; nerd; enthusiast
+を元にして;を基にして	をもとにして		0	0	based on; built on; made from
+を基として;を元として	をもととして		0	0	based on; built on; made from
+を措いて	をおいて		0	1	other than; excluding; without
+２０００年対応	にせんねんたいおう		0	0	Y2K compliant
+２０００年問題対応	にせんねんもんだいたいおう		0	0	Y2K compliant
+耒偏	すきへん		0	0	kanji "plow" or "three-branch tree" radical
+を巡って;を廻って;を回って	をめぐって		0	0	in regard to; concerning (usu. of disputes)
+を介して	をかいして		0	0	using as an intermediary; through
+排中原理	はいちゅうげんり		0	0	law of excluded middle
+排中律	はいちゅうりつ		0	0	law of excluded middle
+窒素循環	ちっそじゅんかん		0	0	nitrogen cycle
+窒素族元素	ちっそぞくげんそ		0	0	nitrogen group (group 15 of the periodic table)
+窒素代謝	ちっそたいしゃ		0	0	nitrogen metabolism
+砒素剤	ひそざい		0	0	arsenicals (drugs containing arsenic)
+窒化ケイ素;窒化珪素	ちっかケイそ=窒化ケイ素;ちっかけいそ=窒化珪素		0	0	silicon nitride
+怒りを遷す	いかりをうつす	5	0	0	to be so angry that one lashes out at unrelated things; to have an outburst of anger
+芒種	ぼうしゅ		0	0	"grain in ear" solar term (approx. June 6, when awns begin to grow on grains)
+耒	らいすき		0	0	kanji "plow" or "three-branch tree" radical
+排他的経済水域	はいたてきけいざいすいいき		0	0	exclusive economic zone; EEZ
+窒素中毒	ちっそちゅうどく		0	0	nitrogen narcosis
+沒る;没る	いる	5	0	0	to set beyond the Western horizon (i.e. the Sun)
+撒爾沙;撒児沙	さるさ;サルサ		0	1	sarsaparilla (Smilax regelii); sarsa
+を以て;を以って	をもって		0	1	by (means of); with
+仇となる;徒となる	あだとなる	5	0	0	to backfire; to have a harmful result
+二分;２分	にふん		0	0	two minutes
+二度寝;２度寝	にどね		3	0	going back to sleep (e.g. after waking up in the morning)
+２ちゃんねらー;２ちゃんねら	にちゃんねらー=２ちゃんねらー;にちゃんねら=２ちゃんねら		0	0	2channeler; 2chan user
+粒子線	りゅうしせん		0	0	particle beam
+ただごと歌;徒言歌;直言歌	ただごとうた;ただことうた=徒言歌		0	0	plain form (of waka)
+二人乗り;２人乗り	ふたりのり		0	0	two people using the same (vehicle) (often two on a bike)
+排簫	はいしょう		0	0	paixiao (ancient Chinese bamboo panpipes)
+排泄訓練	はいせつくんれん		0	0	toilet training
+怒りを込めて	いかりをこめて		0	0	furiously; passionately; indignantly
+怒鳴り声;どなり声;呶鳴り声	どなりごえ		0	0	angry voice; one's voice when shouting with anger
+勝ち組;勝ち組み;徒組	かちぐみ		0	0	winners (those who have succeeded socially, economically, etc.)
+二人きり;二人切り;２人きり;２人切り	ふたりきり		0	0	just the two of them
+二人っきり;二人っ切り;２人っきり;２人っ切り	ふたりっきり		0	0	just the two of them
+煎れる;炒れる;熬れる	いれる	1	0	0	to be roasted; to be parched
+麒麟竭;麒麟血	きりんけつ;キリンケツ		0	1	dragon's blood palm (Daemonorops draco); bright red resin used in medicine, dyes, etc.
+麒麟草	きりんそう;キリンソウ		0	1	Kamchatka stonecrop (Sedum kamtschaticum)
+麒麟菜	きりんさい;キリンサイ		0	1	Eucheuma muricatum (species of red algae)
+２部上場企業	にぶじょうじょうきぎょう		0	0	Second Section company (on the Tokyo Stock Exchange)
+排尿障害	はいにょうしょうがい		0	0	dysuria; painful urination
+倒産会社	とうさんがいしゃ		0	0	bankrupt company
+薑;椒	はじかみ		0	0	Japanese pepper (Zanthoxylum piperitum)
+二回生;２回生	にかいせい		0	0	second year (college) student; sophomore
+箒虫	ほうきむし;ホウキムシ		0	1	phoronid (any wormlike animal of phylum Phoronida)
+戒	かい;いんごと		0	0	admonition; commandment|sila (precept)
+呪;咒	じゅ		0	0	spell; curse|dharani; mantra
+欒樹;木槵子	もくげんじ;モクゲンジ		0	1	goldenrain tree (Koelreuteria paniculata)
+怒涛の勢い;怒濤の勢い	どとうのいきおい		0	0	with great vigour; in leaps and bounds; with the force of surging waves
+２ルート化	にルートか		0	0	(link, path) redundancy
+２次局	にじきょく		0	0	secondary station
+２進−５進;２進５進	にしんごしん		0	0	biquinary
+２進データ同期通信	にしんデータどうきつうしん		0	0	binary synchronous communication
+２進演算	にしんえんざん		0	0	binary arithmetic operation
+２進化１０進コード;二進化十進コード	にしんかじっしんコード		0	0	binary-coded decimal code
+２進化１０進数;二進化十進数	にしんかじっしんすう		0	0	binary coded decimal; BCD
+２進化１０進表示法;二進化十進表示法	にしんかじっしんひょうじほう		0	0	binary-coded decimal representation
+２進化１０進法;二進化十進法	にしんかじっしんほう		0	0	binary-coded decimal notation
+２進加算器	にしんかさんき		0	0	binary adder
+２進数字	にしんすうじ		0	0	binary digit
+２変量補間	にへんりょうほかん		0	0	bivariable interpolation
+互換テスト	ごかんテスト		0	0	compatibility test; interoperability test
+互換機	ごかんき		0	0	compatible machine
+互換性試験	ごかんせいしけん		0	0	compatibility, interoperability test
+互換製品	ごかんせいひん		0	0	interchangeable product
+排除要素	はいじょようそ		0	0	exclusions
+排他ディスパッチ機構	はいたディスパッチきこう		0	0	EDG; Exclusive Dispatching Group Facility
+排他演算	はいたえんざん		0	0	exclusion; NOT-IF-THEN operation
+排他制御	はいたせいぎょ		0	0	exclusive control
+排他素子	はいたそし		0	0	NOT-IF-THEN gate; NOT-IF-THEN element
+排他的論理和	はいたてきろんりわ		0	0	exclusive OR; XOR
+排他的論理和演算	はいたてきろんりわえんざん		0	0	non-equivalence operation; EXCLUSIVE-OR operation
+排他的論理和素子	はいたてきろんりわそし		0	0	EXCLUSIVE-OR gate; EXCLUSIVE-OR element
+媒体アクセス制御	ばいたいアクセスせいぎょ		0	0	MAC; Media Access Control
+媒体アクセス制御プロトコル	ばいたいアクセスせいぎょプロトコル		0	0	MAC Protocol; Media Access Control Protocol
+媒体アクセス制御副層	ばいたいアクセスせいぎょふくそう		0	0	Media Access Control sublayer
+媒体インタフェースコネクタ	ばいたいインタフェースコネクタ		0	0	media interface connector; MIC
+媒体依存インタフェース	ばいたいいぞんインタフェース		0	0	medium-dependent interface
+媒体接続機構	ばいたいせつぞくきこう		0	0	medium attachment unit; MAU
+二つに一つ;２つに１つ	ふたつにひとつ		0	0	one of two (possibilities, alternatives, etc.)
+排卵痛	はいらんつう		0	0	ovulation pain
+を限りに	をかぎりに		0	0	as of the end of (today, this month, etc.); to make (today, etc.) the last (day)
+園芸品種	えんげいひんしゅ		0	0	cultivar; cultivated variety of a plant
+排す	はいす	5	0	0	to align; to put in order|to push open
+排気音	はいきおん		0	0	exhaust sound; exhaust note
+排除体積効果	はいじょたいせきこうか		0	0	excluded volume effect
+騒がせる	さわがせる	1	0	0	to disturb; to alarm; to agitate; to cause anxiety (to)
+騒がれる	さわがれる	1	0	0	to be made much of; to be lionized; to be sought after
+騒めき	ざわめき		0	1	stir; commotion; noise
+怒鳴り散らす;呶鳴り散らす	どなりちらす	5	0	0	to yell; to rant; to rave
+互いに素	たがいにそ		0	0	coprime; relatively prime|disjoint
+戒行	かいぎょう		0	0	observing the precepts (of Buddhism)
+鮒侍	ふなざむらい		0	0	cowardly, good-for-nothing samurai from the countryside
+粒状斑	りゅうじょうはん		0	0	granule
+樒	しきみ;しきび;シキミ;シキビ		0	1	Japanese star anise (Illicium anisatum)
+園舎	えんしゃ		0	0	building (physical structure) of a kindergarten, preschool, etc.
+より糸;縒り糸;撚り糸;縒糸;撚糸	よりいと		0	0	twisting (thread, etc.); twisted yarn; twisted thread; twine
+讒する	ざんする	s	0	0	to slander
+麒麟座	きりんざ		0	0	Camelopardalis (constellation); the Giraffe
+労い;犒い	ねぎらい		0	0	appreciation; thanks; gratitude
+互先	たがいせん		0	0	even game (esp. in go)
+園地;苑地	えんち		0	0	park; garden
+ド田舎;ど田舎;度田舎;怒田舎	ドいなか=ド田舎;どいなか=ど田舎,度田舎,怒田舎		0	0	remote countryside; boondocks; the sticks
+ヲタ芸;オタ芸	ヲタげい=ヲタ芸;オタげい=オタ芸		0	0	type of dancing and shouting performed by fans at concerts (usu. idol concerts)
+粒子径	りゅうしけい		0	0	particle size; particle diameter
+ヲタ車	ヲタしゃ		0	0	otaku car (painted with anime characters, loaded with figures and stuffed dolls, etc.)
+排熱口;廃熱口	はいねつぐち		0	0	heat vent; exhaust vent
+倒置文	とうちぶん		0	0	inverted sentence
+二の冪;２の冪;２のべき	にのべき		0	0	power of two
+２進数;二進数	にしんすう		0	0	binary digits
+二箇年;二カ年;二ヵ年;二ヶ年;二か年;二ケ年;２箇年;２カ年;２ヵ年;２ヶ年;２か年;２ケ年	にかねん		0	0	biennial
+窒化	ちっか		0	0	nitridization; nitriding|nitride (of)
+二七年テーゼ;２７年テーゼ	にじゅうしちねんテーゼ		0	0	1927 Theses; Comintern policy documents regarding capitalism, imperialism, and a possible revolution in Japan
+洒落本	しゃれぼん		0	0	late Edo-period novelette about life in the red-light districts
+２ちゃんねる	にちゃんねる		0	0	2channel (Japanese online forum)
+園芸用こて;園芸用鏝;園藝用鏝	えんげいようこて		0	0	small shovel or trowel used in gardening
+排莢桿筒	はいきょうかんとう		0	0	ejector tube; ejector housing (revolver)
+媒介語	ばいかいご		0	0	lingua franca; vehicular language; bridge language; intermediary language
+二人暮らし;２人暮らし	ふたりぐらし		0	0	living together (with one more person)
+互酬性	ごしゅうせい		0	0	reciprocity
+互酬	ごしゅう		0	0	reciprocity
+徒侍	かちざむらい		0	0	humble samurai who served as a body guard on foot
+徒士組;徒組	かちぐみ		0	0	bodyguards in service of the shogun who would walk ahead of him on an outing (Edo period)
+徒士衆	かちしゅう		0	0	humble samurai who served as a body guard on foot|bodyguards in service of the shogun who would walk ahead of him on an outing (Edo period)
+縒り合わせる;撚り合わせる;縒り合せる;撚り合せる	よりあわせる	1	0	0	to intertwine; to twist together
+儒家神道	じゅかしんとう		0	0	Confucian Shinto
+つぶ貝;ツブ貝;螺貝;粒貝	ツブがい=ツブ貝;つぶがい=つぶ貝,螺貝,粒貝		0	0	whelk (esp. Neptunea and Buccinum spp.)
+冒険的	ぼうけんてき		0	0	adventurous; risky; hazardous; perilous
+徒;徒士;徒歩;歩;歩行	かち		0	0	foot soldier (Edo period); samurai on foot
+２時;二時	にじ		0	0	two o'clock
+鮒寿司;鮒ずし;鮒鮨;鮒鮓	ふなずし		0	0	funazushi; old-style fermented crucian carp sushi
+２４時間;二十四時間	にじゅうよじかん		0	0	24 hours; twenty-four hours
+排紙	はいし		0	0	paper output (e.g. of printers); paper ejection
+炒り粉;煎り粉;炒粉	いりこ		0	0	parched rice flour
+ヒ酸鉛;砒酸鉛	ヒさんなまり=ヒ酸鉛;ひさんなまり=砒酸鉛		0	0	lead arsenate
+互恵的利他主義	ごけいてきりたしゅぎ		0	0	reciprocal altruism
+園池;苑池	えんち		0	0	garden with a pond
+粒が揃う;粒がそろう	つぶがそろう	5	0	0	to be uniform (in size and quality); to be uniformly good
+排煙口	はいえんこう		0	0	smoke outlet; smoke vent
+縛め;戒め	いましめ		0	0	bonds; bondage; binding
+二重衝突;２重衝突	にじゅうしょうとつ		0	0	double collision
+排出抑制	はいしゅつよくせい		0	0	emission limitation
+怒りを買う	いかりをかう	5	0	0	to rouse anger; to provoke wrath; to offend
+冒険資本	ぼうけんしほん		0	0	venture capital
+排翅	パイチー		0	0	shark fin
+ムダ毛;無駄毛;むだ毛;徒毛	ムダげ=ムダ毛;むだげ=無駄毛,むだ毛,徒毛		0	0	unwanted hair; superfluous hair
+２０１２年人類滅亡説	にせんじゅうにねんじんるいめつぼうせつ		0	0	2012 human extinction beliefs; 2012 doomsday theory
+徒人;直人;只人	ただびと;なおびと=直人;ただうど;ただひと		0	0	ordinary person; untitled individual
+徒;徒ら	いたずら		0	1	useless; vain; aimless; idle
+洒落にならない	しゃれにならない;シャレにならない	i	0	1	not funny; not a laughing matter; not a joke
+冒険旅行	ぼうけんりょこう		0	0	adventure travel; adventuresome trip; safari
+園庭	えんてい		0	0	garden|kindergarten yard; playground
+排骨	パイクー		0	0	Chinese-style spare ribs (esp. pork, also beef and lamb), breaded and fried
+排菌	はいきん		0	0	germ discharge
+芒硝泉	ぼうしょうせん		0	0	hot spring rich in sodium sulfate; sodium sulfate spring
+徒言	いたずらごと		0	0	nonsense; gibberish; meaningless word
+褒称	ほうしょう		0	0	praising; admiring; exalting
+無駄言;徒言	むだごと		0	0	chatter; idle talk
+麒麟羚羊	きりんれいよう;キリンレイヨウ		0	1	gerenuk (Litocranius walleri); Waller's gazelle
+怒り心頭に発する	いかりしんとうにはっする	s	0	0	to become very angry; to be furious; to fly into a rage
+ほうき星;箒星;帚星	ほうきぼし		0	0	comet
+倒立式	とうりつしき		0	0	inverted-type (e.g. shock-absorber)
+倒立振子;倒立振り子	とうりつふりこ		0	0	inverted pendulum
+倒立像	とうりつぞう		0	0	inverted image
+二;２	アル		0	0	two
+こけつ転びつ;倒けつ転びつ	こけつまろびつ		0	1	(hurrying along) falling and stumbling; falling all over oneself
+炒め煮	いために		0	0	stir-frying then boiling in liquid sauce; food that has been stir-fried and boiled in liquid sauce
+洒洒;洒々	しゃしゃ;シャシャ		0	1	quick|simple; neat
+排外思想	はいがいしそう		0	0	anti-foreign sentiment; xenophobia; exclusionism; exclusivism
+二十一日;２１日	にじゅういちにち		3	0	twenty-first day of the month|twenty-one days
+二十二日;２２日	にじゅうににち		3	0	twenty-second day of the month|twenty-two days
+二十三日;２３日	にじゅうさんにち		3	0	twenty-third day of the month|twenty-three days
+二十五日;２５日	にじゅうごにち		3	0	twenty-fifth day of the month|twenty-five days
+二十六日;２６日	にじゅうろくにち		3	0	twenty-sixth day of the month|twenty-six days
+二十七日;２７日	にじゅうしちにち;にじゅうななにち		3	0	twenty-seventh day of the month|twenty-seven days
+二十八日;２８日	にじゅうはちにち		3	0	twenty-eighth day of the month|twenty-eight days
+二十九日;２９日	にじゅうくにち;にじゅうきゅうにち		3	0	twenty-ninth day of the month|twenty-nine days
+頒布会	はんぷかい		0	0	buying club (e.g. fruit-of-the-month)
+炒め飯;いため飯	いためめし		0	0	fried rice
+徒然なるままに	つれづれなるままに		0	0	at a loose end; having nothing to do
+排気筒	はいきとう		0	0	chimney; stack; flue
+窒化ホウ素;窒化硼素	ちっかホウそ=窒化ホウ素;ちっかほうそ=窒化硼素		0	0	boron nitride
+徒卒	とそつ		0	0	foot soldier; footman
+徒疎か	あだおろそか		0	1	making light of; disregarding
+炒め	いため		0	0	fried dish
+炒めご飯;炒め御飯	いためごはん		0	0	fried rice
+炒麺	チャーメン;チャオミエン;チャオミェン		0	1	chow mein; fried noodles
+２価イオン;二価イオン	にかイオン		0	0	divalent ion
+	をも		0	0	even
+無駄金;徒金	むだがね		0	0	wasted money
+騒ぎ出す	さわぎだす	5	0	0	to start making a noise; to start making an uproar; to go berserk
+排水芯	はいすいしん		0	0	toilet drain outlet
+媒介者	ばいかいしゃ		0	0	mediator; middleman; intermediary|carrier (e.g. disease)
+箒草	ほうきぐさ;ホウキグサ		0	1	common kochia (Bassia scoparia); burning bush; summer cypress
+粒あん;粒餡	つぶあん		0	1	coarse anko; coarse sweet red bean paste
+粒子状物質	りゅうしじょうぶっしつ		0	0	particulate matter
+窒息性	ちっそくせい		0	0	suffocating; asphyxiating
+逆;倒	さか		0	0	inverse; reverse
+戒告処分	かいこくしょぶん		0	0	punishment by formal warning; punishing someone by a reprimand
+互角勝負	ごかくしょうぶ		0	0	equal contest; close game; well-matched game; even match
+互恵関係	ごけいかんけい		0	0	reciprocal relationship; mutually beneficial relations; relationship with benefits to both parties
+	をして		0	0	indicates patient of a causative expression
+排	はい		0	0	anti-
+褒詞	ほうし		0	0	praise; eulogy
+洒落のめす	しゃれのめす	5	0	0	to turn everything into a joke; to continue joking to the last
+怒りに震える;怒りにふるえる	いかりにふるえる	1	0	0	to shake with rage
+ばら積み貨物船;ばら積貨物船;撒積貨物船	ばらづみかもつせん		0	0	bulk carrier; bulker
+撒き水	まきみず		0	0	sprinkling water (on the ground); sprinkled water
+徒歩暴走族	とほぼうそうぞく		0	0	pseudo-bike gang which travels on foot
+炒り米;煎り米;炒米;煎米	いりごめ		0	0	parched rice; roasted rice
+炒り湯;煎り湯;炒湯;煎湯	いりゆ		0	0	roasted rice broth; roasted rice broth soup
+二等星;２等星	にとうせい		0	0	second magnitude star
+２ＤＫ	にディーケー		0	0	two rooms and a combination dining-kitchen
+２Ｄ	ツーディー		0	0	2D; two dimensional
+騒く	ぞめく	5	0	0	to frolic; to revel; to make merry
+園路	えんろ		0	0	garden path; path through a park
+炒り豆に花が咲く	いりまめにはながさく	5	0	0	to come alive (once again); to spring back into life; for flowers to blossom out of a fried bean
+縒りをかける;よりを掛ける;縒りを掛ける	よりをかける	1	0	0	to twist a thread|to put all one's skill (into doing something); to do something to the best of one's ability
+倒幕運動	とうばくうんどう		0	0	movement to overthrow the shogunate (mid-19th century Japan)
+騒音性難聴	そうおんせいなんちょう		0	0	noise-induced hearing loss; NIHL
+排他原理	はいたげんり		0	0	exclusion principle
+２５;二十五	にじゅうご		0	0	twenty-five|1am
+窒化ガリウム	ちっかガリウム		0	0	gallium nitride
+２段階認証;二段階認証	にだんかいにんしょう		0	0	two-factor authentication
+粒子ビーム	りゅうしビーム		0	0	particle beam
+二間続き;２間続き	ふたまつづき		0	0	two adjoining rooms (connected by a sliding door)
+排外主義	はいがいしゅぎ		0	0	antiforeignism; exclusionism; exclusivism; chauvinism
+倒錯症	とうさくしょう		0	0	sexual disorder (such as pedophilia, sadism); paraphilia
+２０００円札;二千円札;２千円札	にせんえんさつ		0	0	2,000 yen bill
+２０００円券;二千円券	にせんえんけん		0	0	2,000 yen bill
+冒険団	ぼうけんだん		0	0	team of adventurers; group of adventurers
+褒め上手;ほめ上手	ほめじょうず		0	0	being good at giving compliments; person who is good at giving compliments; charmer
+だだ広い;徒広い	だだびろい	i	0	0	excessively spacious; unduly wide; sprawling
+砒石	ひせき		0	0	arsenic mineral; arsenious anhydride
+排莢	はいきょう		0	0	ejection (of spent shell casings)
+騒ぎ声	さわぎごえ		0	0	noisy voices
+無駄吠え;むだ吠え;徒吠え	むだぼえ		0	0	barking over nothing (of a dog); barking at passers-by or visitors
+倒れ	だおれ		0	0	doing ... until one goes bankrupt; doing ... until one goes broke|falling short of (one's reputation); failing to live up to (one's appearance); falling through (e.g. of a plan)
+讒	ざん		0	0	false charge; slander; defamation
+麒麟も老いぬれば駑馬に劣る;騏驎も老いぬれば駑馬に劣る	きりんもおいぬればどばにおとる		0	0	even an outstanding person becomes inferior when getting old
+配架;排架	はいか		0	0	arrangement (of books in a library)
+２型糖尿病;二型糖尿病;ＩＩ型糖尿病	にがたとうにょうびょう		0	0	type 2 diabetes; adult-onset diabetes
+二等海佐;２等海佐	にとうかいさ		0	0	commander (JMSDF)
+二等空士;２等空士	にとうくうし		0	0	airman third class (JASDF)
+二等空曹;２等空曹	にとうくうそう		0	0	technical sergeant (JASDF)
+二等陸佐;２等陸佐	にとうりくさ		0	0	lieutenant colonel (JGSDF)
+二等陸士;２等陸士	にとうりくし		0	0	private (JGSDF); private second class
+二等陸尉;２等陸尉	にとうりくい		0	0	first lieutenant (JGSDF)
+二等陸曹;２等陸曹	にとうりくそう		0	0	sergeant first class (JGSDF)
+煎り胡麻;炒り胡麻;煎胡麻	いりごま;イリゴマ		0	1	roasted sesame seeds
+２６;二十六	にじゅうろく		0	0	twenty-six|2am
+互換モード	ごかんモード		0	0	compatibility mode
+２液;二液	にえき		0	0	two-part; two-component
+二連球;２連球	にれんきゅう		0	0	bulb with reservoir; double balloon
+炒り煮;煎り煮;いり煮	いりに		0	0	simmering after frying
+２ＷＡＹ;２ウェイ	ツーウェイ		0	0	two-way
+２度刷り;二度刷り	にどずり		0	0	double bump (printing the same colour twice); double hit
+箒木	ほうきぎ;ホウキギ		0	0	common kochia (Bassia scoparia); burning bush; summer cypress
+互角稽古	ごかくけいこ		0	0	training by participants of the same skill level (kendo)
+徒歩軍;歩兵	かちいくさ		0	0	infantry; infantryman; foot soldier|infantry battle; battle between infantry
+徒に;徒らに	いたずらに		0	1	uselessly; pointlessly; in vain; to no purpose
+撒奇莱雅	サキザヤ		0	1	Sakizaya (people)
+２つ星;二つ星;二ツ星	ふたつぼし		0	0	two stars (rating)

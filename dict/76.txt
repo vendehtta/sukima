@@ -1,0 +1,3152 @@
+行けない	いけない		5	1	wrong; not good; of no use|hopeless; past hope|must not do
+嫌に;厭に	いやに		0	1	awfully; terribly
+	ガーッと;がーっと;があっと		0	0	with a grinding noise
+	ガクガク;がくがく		0	0	trembling (with fear, cold, etc.); shaking; chattering (of teeth)|coming loose; wobbling
+	がさがさ;ガサガサ		5	0	rustling|dry; rough feeling; rough to the touch|rough (of a person); course; crude; unrefined|catching fish with a net
+	ガタガタ;がたがた		5	0	rattling; clattering|trembling; shivering; quaking; wobbling|whining; grumbling; griping; bellyaching|rickety; shaky; wobbly; decrepit
+	ガチガチ;がちがち		0	0	chattering (teeth)|(frozen, worried) stiff|rigid (personality, thinking, etc.); inflexible; overly serious|voracious (e.g. work, study); without slack or pause
+	ガチャガチャ;がちゃがちゃ		0	0	clatter; clank; rattling|capsule toy vending machine
+	がちゃりと		0	0	with a clank
+	ガチャン;がちゃん;ガチン;がちん		0	0	(with a) slamming noise (door, telephone receiver); (with a) banging noise; (with a) clash (broken dish); (with a) clank
+	がちんがちん;ガチンガチン		0	0	tick-tock; chipping (sound)
+	がっかり;ガッカリ		5	0	to be disappointed; to be dejected; to be downhearted; to lose heart|to feel exhausted; to feel drained
+	がっくり;ガックリ		3	0	heartbroken; crestfallen; dejected; disappointed
+	がっしり		5	0	firmly; solidly; sturdily; strongly
+	がっちり;ガッチリ		5	0	solid; robust; well-built|tight; taut|shrewd; calculating; astute
+がっちり屋	がっちりや		0	0	tightwad; miser
+	がっぷり		0	0	firmly (grasped); latched onto; locked onto
+	ガツガツ;がつがつ		0	0	hungrily; greedily; voraciously; ravenously
+	がぶがぶ;ガブガブ		5	0	gulping down (a drink); guzzling; chugging|sloshing around (of liquid in one's stomach)
+	ガミガミ;がみがみ		0	0	nagging; griping
+	がやがや;ガヤガヤ;かやかや;カヤカヤ		5	0	noisily (crowd of people talking); clamorously; in a hubbub; jabberingly
+	ガラガラ;がらがら		0	0	with a clatter; with a rattle|empty; bare; uninhabited; vacant|raspy (voice); gravelly; husky|with a gargle|rough (personality, speech, etc.); unreserved; outspoken; boorish
+がらがら蛇	がらがらへび;ガラガラヘビ		0	1	rattlesnake
+	がらんどう		0	0	empty; hollow; bare; vacant
+	がり;ガリ		0	0	sliced ginger prepared in vinegar (served with sushi); pickled ginger|mimeograph|reprimand; rebuke; censure; reproof|overly skinny person
+がり勉;ガリ勉;我利勉	がりべん=がり勉,我利勉;ガリべん=ガリ勉		0	0	someone who studies very hard (at school); grind; swot; drudge|studying hard; cramming; swotting
+沁み沁み;染み染み;沁沁;泌み泌み	しみじみ		0	1	keenly; deeply; fully; heartily|calmly; quietly; softly|fixedly (e.g. gazing, staring)
+遣る;行る	やる	5	5	1	to do; to undertake; to perform; to play (a game)|to send; to dispatch; to despatch|to put; to move; to turn (one's head, glance, etc.)|to give (esp. to someone of equal or lower status); to let have; to present; to bestow|to make (a vehicle) go faster
+蹌踉めく	よろめく	5	5	1	to stagger|to misconduct oneself; to have a love affair; to waver; to feel some inclination
+	ガーゴイル		0	0	gargoyle
+	ガーゼ		3	0	gauze
+	ガーター		0	0	garter
+	ガーデン		3	0	garden
+	ガーデンスモーカー		0	0	garden smoker
+	ガーデンパーティー;ガーデン・パーティー		0	0	garden party
+	ガード		5	0	guard|girder bridge
+	ガードケーブル;ガード・ケーブル		0	0	guard cable
+	ガードバンカー;ガード・バンカー		0	0	guard bunker
+	ガードマン		3	0	security guard
+	ガードル		0	0	girdle
+	ガードレール		3	0	guardrail
+	ガーネット		0	0	garnet
+	ガーベージ		0	0	garbage
+	ガーベラ		0	0	gerbera; African daisy
+	ガーボロジー		0	0	garbology
+	ガーリック		0	0	garlic (edible plant, Allium sativum)
+	ガール		3	0	girl
+	ガールスカウト;ガール・スカウト		0	0	Girl Scouts
+	ガールハント;ガール・ハント		0	0	girl hunt; trying to pick up a girl; looking for a girlfriend
+	ガールフレンド;ガール・フレンド		5	0	girl friend; girlfriend
+	ガイ		3	0	guy
+	ガイガーカウンター;ガイガー・カウンター		0	0	Geiger counter
+	ガイスト		0	0	spirit
+	ガイダンス		3	0	guidance
+	ガイド		5	0	guide; tour guide; conductor; guiding|guidebook
+	ガイドナンバー;ガイド・ナンバー		0	0	guide number
+	ガイドブック		3	0	guidebook
+	ガイドポスト		0	0	guidepost
+	ガイドライン		0	0	guideline
+	ガイル		0	0	guile
+	ガウシアン		3	0	Gaussian
+	ガウス		0	0	gauss
+	ガウチョ		0	0	gaucho
+	ガウチョハット;ガウチョ・ハット		0	0	gaucho hat
+	ガウチョパンツ;ガウチョ・パンツ		0	0	gaucho pants
+	ガウチョルック;ガウチョ・ルック		0	0	gaucho look
+	ガウン		3	0	gown; elegant dress|dressing gown; bathrobe
+	ガクルクス		0	0	Gacrux (aka Gamma Crucis)
+	ガジェット		3	0	gadget
+	ガジェットバッグ;ガジェット・バッグ		0	0	gadget bag
+瓦斯	ガス		5	1	gas (state of matter, e.g. poison gas, natural gas)|gasoline; gas; petrol|dense fog; thick fog|gas stove; gas cooker; gas range|flatulence; gas; wind; fart
+	ガスクロマトグラフィー;ガス・クロマトグラフィー		0	0	gas chromatography
+	ガスケット;ギャスケット		0	0	gasket
+	ガスステーション;ガス・ステーション		0	0	gas station
+	ガスタービン;ガス・タービン		3	0	gas turbine
+	ガストアルバイター		3	0	foreign worker
+	ガストロカメラ		0	0	gastrocamera
+	ガストロノミー		0	0	gastronomy
+	ガストロノミスト		0	0	gastronomist
+	ガストロノミック		0	0	gastronomic
+	ガスボンベ		3	0	gas cylinder
+	ガスマスク;ガス・マスク		3	0	gas mask
+	ガスマット;ガス・マット		0	0	aluminum-foil burner liner
+ガス欠	ガスけつ		0	0	running out of gasoline (petrol)
+ガス栓	ガスせん		0	0	gas tap; gas cock
+	ガゼット		0	0	gadget
+	ガゼットバック;ガゼット・バック		0	0	gadget bag
+	ガソール		3	0	gasohol
+	ガソホール		0	0	gasohol
+	ガソリン		5	0	gasoline; petrol
+	ガソリンスタンド;ガソリン・スタンド		5	0	gas station; petrol station
+	ガッツ		3	0	guts
+	ガッツポーズ;ガッツ・ポーズ		3	0	triumphant pose assumed by an athlete
+	ガット		3	0	gut (used to make tennis rackets, violin strings, etc.); catgut
+	ガトー		0	0	gateau; cake
+	ガドリニウム		0	0	gadolinium (Gd)
+	ガバナビリティー		0	0	governability
+	ガボット		3	0	gavotte
+	ガム		3	0	chewing gum|gum; rubber
+	ガムテープ;ガム・テープ		0	0	packing tape
+	ガメラン;ガムラン		3	0	gamelan (traditional Indonesian music ensemble)
+硝子	ガラス;しょうし		5	1	glass; pane
+	ガラスブロック;ガラス・ブロック		0	0	glass block
+ガラス張り	ガラスばり		3	0	glazing; fitting with glass|transparency; openness; lack of secrecy; openness to scrutiny
+ガラス綿	ガラスめん		0	0	glass wool
+	ガリー;ガリ		0	0	gully
+	ガリア		0	0	Gaul
+	ガリウム		3	0	gallium (Ga)
+	ガリバー		3	0	Gulliver|preeminent example of its kind
+	ガリレオ		3	0	Galileo
+	ガルソンヌ		0	0	boyish girl
+	ガルニ		0	0	garniture
+	ガルニチュール		0	0	garniture
+	ガレー;ガリー		0	0	galley
+	ガレージ;ギャレージ		5	0	garage (at house)
+	ガレージセール;ガレージ・セール		0	0	garage sale
+	ガロン		3	0	gallon
+	ガン		3	0	gun
+	ガンガン;がんがん		5	0	clanging; banging; booming; loudly|throbbing (headache); pounding; splitting|fully; vigorously; hard (e.g. working); flat out
+	ガンショップ		0	0	gun shop
+	ガンディー		0	0	Gandhi
+	ガンファイター		0	0	gunfighter
+	ガンファイト		0	0	gunfight
+	ガンベルト		0	0	gun belt
+	ガンボ		0	0	gumbo; okra
+Γ;γ	ガンマ;ガンマー		3	0	gamma
+	ガンマニア		0	0	gun mania
+	ガンマン		0	0	gunfighter (esp. in the American Old West); gunslinger; gunman
+ガ行	ガぎょう		0	0	classification for Japanese verb with the dictionary form ending in "gu"; "ga" column or row of the kana syllabary
+	ギャルソン;ガルソン		3	0	(male) waiter|bellboy
+	ギャロップ;ガロップ		0	0	gallop|galop (dance)
+瓜姆;瓦無	グアム;グァム;ガム		3	1	Guam
+双節棍	ぬんちゃく;ヌンチャク		0	1	nunchaku (two linked fighting sticks); nunchak; nunchucks
+伽藍	がらん		1	0	temple (esp. large one); monastery|temple building
+伽藍鳥	がらんちょう		0	0	pelican
+架空	かくう;がくう		7	0	fictitious; imaginary; fanciful; fabricated|aerial; overhead
+架線	かせん;がせん		1	0	overhead power line; aerial wiring|overhead line (for trains, trams, etc.); overheard wire
+歌;唄;詩	うた		7	0	song|classical Japanese poetry (esp. tanka)|modern poetry
+歌い合う	うたいあう	5	0	0	to sing responsively
+歌い上げる;歌いあげる	うたいあげる	1	1	0	to sing at the top of one's voice; to belt out a song|to express one's feelings fully in a poem; to praise in poetry
+歌詠み	うたよみ		0	0	tanka composer
+歌会	うたかい;かかい		1	0	poetry party or competition; gathering of tanka poets
+歌格	かかく		0	0	poetry style; poetry rules
+歌学	かがく		0	0	poetry; versification
+歌曲	かきょく		5	0	melody; tune; song
+歌劇	かげき		5	0	opera
+歌稿	かこう		0	0	manuscript of poem
+歌詞	かし		5	0	song lyrics; words of a song; libretto
+歌手	かしゅ		7	0	singer
+歌集	かしゅう		5	0	collection of waka poems; anthology|songbook
+歌書	かしょ		0	0	book of poems
+歌唱	かしょう		4	0	song; singing
+歌心	うたごころ		1	0	(waka) poetic sentiment; waka-composing mood; solid grounding in waka; meaning of a waka poem
+歌人	かじん		5	0	poet (of tanka poems)
+歌聖	かせい		0	0	great poet
+歌仙	かせん		0	0	great (waka) poet; immortal poet
+歌題	かだい		0	0	name of poem
+歌壇	かだん		1	0	poetry circles
+歌道	かどう		0	0	versification; tanka poetry
+歌碑	かひ		0	0	monument (stele, gravestone, etc.) engraved with a waka
+歌姫	うたひめ		1	0	songstress; diva
+歌舞伎;歌舞妓	かぶき		7	0	kabuki; Japanese classical drama
+歌風	かふう		0	0	poetic style
+歌枕	うたまくら		0	0	place that is often written about in waka poetry|oft-repeated descriptive epithets in poetry
+歌謡	かよう		4	0	song; ballad
+歌謡曲	かようきょく		6	0	kayōkyoku; form of Japanese popular music that developed during the Showa era|(Western) pop song
+俄然	がぜん		0	0	suddenly; all of a sudden; abruptly
+我を出す	がをだす	5	0	0	to insist on one's own ideas
+我を折る	がをおる	5	0	0	to concede a point; to yield; to give in
+我を張る	がをはる	5	0	0	to insist on one's own ideas
+我を通す	がをとおす	5	0	0	to insist on one's own ideas; to have one's own way
+我を立てる	がをたてる	1	0	0	to insist on one's own ideas
+我意	がい		0	0	self-will; obstinacy
+我執	がしゅう		0	0	egotism; obstinacy
+我情	がじょう		0	0	selfishness; bias; personal feelings
+我田引水	がでんいんすい		0	0	seeking one's own interests; straining (the interpretation or argument) to suit one's own interests; drawing water for one's own field
+我武者羅	がむしゃら;ガムシャラ		0	1	reckless; daredevil; frantic; foolhardy
+我慢	がまん;ガマン		6	0	endurance; patience; perseverance; bearing (with something)|self-control; self-restraint
+我欲;我慾	がよく		0	0	selfishness
+我利	がり		0	0	self interest
+	がりがり;ガリガリ		0	0	crunching; chewing or crushing something hard; scraping; scratching|hard and crunchy|very skinny; emaciated; all skin and bones
+我流	がりゅう		1	0	self-taught method; one's own way; one's own style
+牙城	がじょう		1	0	stronghold (esp. of an enemy or opponent); inner citadel; bastion
+画意	がい		0	0	meaning of a picture
+画因	がいん		0	0	art motif
+画家	がか		7	0	painter; artist
+画架	がか		0	0	easel
+画会	がかい		0	0	artists' patrons' association
+画学	ががく		0	0	drawing
+画学紙	ががくし		0	0	drawing paper
+画稿	がこう		0	0	sketch
+画才	がさい		0	0	artistic talent
+画材	がざい		1	0	subject matter of a painting|art supplies; art materials
+画紙	がし		0	0	drawing paper
+画室	がしつ		0	0	art studio
+画質	がしつ		0	0	image quality (film, video, etc.)
+画手	がしゅ		0	0	painter; artist
+画集	がしゅう		0	0	book of pictures (paintings, drawings, etc.); collection of pictures
+画匠	がしょう		0	0	painter; artist
+画商	がしょう		4	0	picture dealer; commercial art gallery
+画障	がしょう		0	0	pictured paper doors
+画心	がしん		0	0	artistic instinct
+画人	がじん		0	0	painter; artist
+画聖	がせい		0	0	master painter; great artist
+画仙紙	がせんし		0	0	drawing paper
+画素	がそ		0	0	picture element; image pixel; PEL
+画像	がぞう		7	0	image; picture; portrait
+画像処理	がぞうしょり		0	0	image processing
+画像処理装置	がぞうしょりそうち		0	0	image processing equipment
+画題	がだい		1	0	subject (of a painting); motif; theme|title of a painting
+画壇	がだん		1	0	artists' world; painting circles
+画談	がだん		0	0	discussions on art and painting
+画帖	がじょう		0	0	picture album
+画帳	がちょう		0	0	picture album
+画調	がちょう		0	0	tone of an image
+画道	がどう		0	0	art of painting
+画伯	がはく		1	0	master painter; artist
+画板	がばん		0	0	drawing board; drafting board
+画筆	がひつ		0	0	artist's brush
+画鋲;画びょう	がびょう		0	0	drawing pin; thumb tack
+画布	がふ		1	0	(oil painting) canvas
+画譜	がふ		0	0	picture book or album
+画風	がふう		1	0	style of painting
+画幅	がふく		0	0	picture scroll
+画報	がほう		0	0	illustrated news magazine; pictorial
+画法	がほう		1	0	art of drawing and painting
+画本	がほん		0	0	picture copybook
+画面	がめん		7	0	screen (of a TV, computer, etc.)|image (on a screen); picture; scene|surface of a painting (picture, drawing, etc.)
+画餅	がべい;がへい		0	0	something useless; picture of rice cakes
+画用紙	がようし		6	0	drawing paper
+画廊	がろう		5	0	art gallery (esp. artworks for sale); picture gallery
+画楼	がろう		0	0	high decorated building|picture-perfect mansion; stately home that looks as if it were from a painting
+臥床	がしょう		0	0	confined to bed
+臥薪嘗胆	がしんしょうたん		0	0	going through thick and thin to attain one's objective; enduring unspeakable hardships for the sake of vengeance
+芽胞	がほう		0	0	spore
+蛾	が;ガ		1	0	moth
+賀意	がい		0	0	congratulatory feeling
+賀宴	がえん		0	0	banquet
+賀詞	がし		0	0	congratulations; greetings
+賀状	がじょう		1	0	New Year's card
+賀正	がしょう;がせい		1	0	A Happy New Year!
+雅歌	がか		0	0	Song of Solomon (book of the Bible); Song of Songs; Canticle of Canticles
+雅懐	がかい		0	0	aesthetic sentiment
+雅楽	ががく		1	0	old Japanese court music; gagaku
+雅客	がかく		0	0	man of letters; man of taste; art connoisseur|narcissus
+雅兄	がけい		0	0	you
+雅語	がご		0	0	refined diction; polite expression
+雅号	がごう		1	0	alias; pseudonym; pen name; nom de plume
+雅趣	がしゅ		0	0	elegance
+雅称	がしょう		0	0	elegant name|alias; pseudonym; pen name; nom de plume
+雅俗	がぞく		0	0	refined and vulgar; classical and colloquial
+雅致	がち		5	0	artistry; good taste; elegance; grace
+雅味	がみ		0	0	high class; graceful
+雅量	がりょう		0	0	magnanimity; generosity; tolerance
+餓鬼	がき;ガキ		0	1	brat; kid; urchin; little devil|preta; hungry ghost
+ガキ大将;餓鬼大将	ガキたいしょう=ガキ大将;がきだいしょう=餓鬼大将		0	0	leader of the pack (of a group of kids); neighborhood bully (neighbourhood)
+餓鬼道	がきどう		0	0	hungry ghost (preta) realm
+餓狼	がろう		0	0	hungry wolf
+界隈	かいわい		4	0	neighborhood; neighbourhood; vicinity
+界面	かいめん		0	0	interface
+絵;画	え;が=画		5	0	picture; drawing; painting; sketch|image (TV, film, etc.); picture; footage
+凱歌	がいか		1	0	victory song; victory
+凱旋	がいせん		1	0	triumphal return
+凱旋軍	がいせんぐん		0	0	returning victorious army
+凱旋門	がいせんもん		0	0	arch of triumph; triumphal arch
+劾奏	がいそう		0	0	report of an official's offence to the emperor (offense)
+外圧	がいあつ		4	0	external pressure; outside pressure; foreign pressure
+外為	がいため		0	0	foreign exchange
+外為法	がいためほう		0	0	Foreign Exchange and Foreign Trade Act
+外衣	がいい		0	0	outer garment
+外因	がいいん		0	0	the surface reason
+外陰部	がいいんぶ		0	0	external genitalia (esp. female); vulva
+外貨	がいか		7	0	foreign currency; foreign money; foreign exchange|foreign goods; imported goods
+外角	がいかく		5	0	external angle; exterior angle|outside corner
+外郭;外廓	がいかく		1	0	outer wall (e.g. castle); outer block (enclosure)|outline; contour
+外郭団体	がいかくだんたい		4	0	auxiliary organization (organisation); extra-departmental body; fringe organization
+外観	がいかん		6	0	outward appearance; exterior appearance; outward show; looks
+外気	がいき		6	0	open air
+外局	がいきょく		1	0	external bureau
+外勤	がいきん		1	0	working away from the office
+外形	がいけい		1	0	externals; external form
+外径	がいけい		0	0	outer diameter
+外見	がいけん;そとみ		6	0	outward appearance
+外語	がいご		0	0	foreign language
+外交	がいこう		7	0	diplomacy|selling (e.g. door-to-door); canvassing
+外交委員長	がいこういいんちょう		0	0	head of the Foreign Relations Committee
+外交官	がいこうかん		5	0	diplomat
+外交関係	がいこうかんけい		0	0	diplomatic relations
+外交的	がいこうてき		0	0	diplomatic
+外交問題	がいこうもんだい		0	0	diplomatic issue
+外向	がいこう		0	0	extroversion
+外向性	がいこうせい		0	0	extroversion
+外国	がいこく;そとぐに		7	0	foreign country
+外国為替	がいこくかわせ		0	0	foreign exchange
+外国語	がいこくご		7	0	foreign language
+外国人	がいこくじん		7	0	foreigner; foreign citizen; foreign national; alien
+外国人登録	がいこくじんとうろく		0	0	alien registration
+外国人登録証明書	がいこくじんとうろくしょうめいしょ		0	0	certificate of alien registration; alien registration card
+外国製	がいこくせい		0	0	foreign-made
+外国投資家	がいこくとうしか		0	0	foreign investor
+外国部隊	がいこくぶたい		0	0	overseas (military forces)
+外債	がいさい		1	0	foreign loan; foreign debt; foreign bond
+外紙	がいし		0	0	foreign-language newspaper
+外資	がいし		5	0	foreign capital (e.g. in a company); foreign investment
+外字	がいじ		0	0	external character; user-defined character; character not included in the JIS character set|kanji not included in the jōyō or jinmeiyō list|foreign letters (esp. of a western language); foreign writing
+外耳	がいじ		0	0	external ear; concha
+外車	がいしゃ		6	0	foreign-made car; imported car|paddle wheel
+外需	がいじゅ		4	0	foreign demand
+外周	がいしゅう		1	0	outer circumference
+外柔内剛	がいじゅうないごう		0	0	gentle but firm
+外出	がいしゅつ;そとで		7	0	going out; outing; leaving (one's home, office, etc.)
+外傷	がいしょう		4	0	external wound; (physical) trauma
+外場	がいば		0	0	external field
+外食	がいしょく		7	0	eating out; dining out
+外信	がいしん		5	0	external communication
+外人	がいじん;ほかびと;ガイジン		6	0	foreigner (esp. one of European ancestry); gaijin
+外人向け	がいじんむけ		0	0	for foreigners
+外征	がいせい		0	0	foreign campaign
+外戚	がいせき		0	0	maternal relative
+外接	がいせつ		0	0	circumscription
+外線	がいせん		0	0	outside telephone line; outer circle
+外祖父	がいそふ		0	0	maternal grandfather
+外層	がいそう		0	0	outer layers
+外相	がいしょう		7	0	Foreign Minister
+外注	がいちゅう		1	0	outside order; outsourcing; custom (manufacture)
+外敵	がいてき		1	0	foreign enemy; outside invader
+外的	がいてき		1	0	external; outside
+外典	がいてん;げてん;げでん		0	0	Apocrypha (i.e. as opposed to the Biblical canon)|non-Buddhist writings (esp. Confucian writings)
+外電	がいでん		1	0	foreign telegram
+外灯	がいとう		0	0	outside light
+外泊	がいはく		1	0	staying somewhere else (overnight); spending the night away (e.g. from home); going home (e.g. from hospital) for the night; sleepover
+外皮	がいひ		0	0	skin; outer skin; integument; husk
+外部	がいぶ		7	0	outside (e.g. of a building); exterior|outside (of a group, company, etc.); outside world
+外聞	がいぶん		0	0	reputation; respectability; honour; honor
+外米	がいまい		1	0	foreign rice
+外壁	がいへき;そとかべ		4	0	outer wall
+外務	がいむ		7	0	foreign affairs
+外務省	がいむしょう		7	0	Ministry of Foreign Affairs
+外務大臣	がいむだいじん		0	0	Minister for Foreign Affairs
+外面;外づら	がいめん=外面;そとづら;げめん=外面		6	0	outer surface; outward appearance; outside; exterior|outside; outer; outward; exterior
+外野	がいや		5	0	outfield|outfielder|outfield bleachers|third party; outsider; onlooker; bystander
+外野手	がいやしゅ		5	0	outfielder
+外野席	がいやせき		0	0	outfield bleachers|outsider; onlooker; bystander
+外遊	がいゆう		5	0	foreign travel
+外用	がいよう		1	0	external use
+外用薬	がいようやく		0	0	medicine for external use; external medicine
+外来	がいらい		5	0	foreign; imported|outpatient; outpatient care; outpatient clinic; outpatient ward
+外来患者	がいらいかんじゃ		0	0	outpatients
+外来語	がいらいご		6	0	loanword; foreign-origin word
+外乱	がいらん		0	0	noise (interference)
+咳嗽	がいそう		0	0	cough; coughing
+害	がい		6	0	injury; harm; evil influence; damage
+害悪	がいあく		1	0	harm; injury; evil (influence)
+害虫	がいちゅう		6	0	harmful insect; noxious insect; vermin; pest
+害鳥	がいちょう		0	0	vermin; injurious bird
+害毒	がいどく		0	0	harm; injury; mischief; poison
+崖	がけ		6	0	cliff; precipice|precipice; brink of a dangerous situation
+概して	がいして		1	0	generally; as a rule
+概括	がいかつ		0	0	summary; generalization; generalisation
+概観	がいかん		1	0	general view; outline
+概況	がいきょう		1	0	outlook; general situation
+概算	がいさん		5	0	approximation; rough estimate; ballpark figure
+概数	がいすう		0	0	approximate figure; rough figure; round numbers
+概説	がいせつ		1	0	general statement; outline
+概念	がいねん		7	0	general idea; concept; notion
+概評	がいひょう		0	0	general view; comment
+概要	がいよう		5	0	outline; summary; overview; synopsis
+概略	がいりゃく		1	0	outline; summary; gist; in brief
+概論	がいろん		6	0	introduction; outline; general remarks
+碍子;がい子;礙子	がいし		0	1	insulator
+蓋然性	がいぜんせい		0	0	probability; likelihood
+街	がい		4	0	... street; ... quarter; ... district
+街区	がいく		1	0	block (of land)
+街娼	がいしょう		0	0	prostitute; whore; streetwalker
+街図	がいず		0	0	street map
+街灯;街燈	がいとう		1	0	street light
+街頭	がいとう		7	0	(on the) street
+街路	がいろ		4	0	road; street; avenue
+街路アドレス	がいろアドレス		0	0	street address
+街路樹	がいろじゅ		4	0	roadside trees
+街衢	がいく		0	0	town
+該当	がいとう		6	0	corresponding to; being applicable to; being relevant to; coming under
+該当者	がいとうしゃ		0	0	person concerned; person qualified; person in question; party
+該博	がいはく		0	0	profundity; extensive (knowledge)
+該博な知識	がいはくなちしき		0	0	profound knowledge
+骸骨;がい骨	がいこつ		5	0	skeleton
+学位	がくい		6	0	(academic) degree
+学位論文	がくいろんぶん		0	0	thesis; dissertation
+学院	がくいん		5	0	institute; academy
+学園	がくえん		7	0	educational institution; school; academy; campus
+学園祭	がくえんさい		0	0	school festival; campus festival
+学科	がっか		7	0	study subject; course of study|department (university, etc.)
+学課	がっか		1	0	lesson; school work
+学会	がっかい		7	0	learned society; scientific society; academy; academic meeting
+学界	がっかい		6	0	academic world; academia; academic circles; scientific world
+学割;学割り	がくわり		5	0	student discount
+学監	がっかん		0	0	dean
+学期	がっき		6	0	school term; semester
+学期末	がっきまつ		0	0	end of term; end of semester
+学究	がっきゅう		1	0	scholar; student
+学級	がっきゅう		5	0	(school) class
+学協会	がくきょうかい		0	0	study society; academic society
+学業	がくぎょう		4	0	studies; schoolwork; classwork
+学区	がっく		4	0	school district; school area
+学芸	がくげい		5	0	arts and sciences; liberal arts
+学校;學校	がっこう		7	0	school
+学祭	がくさい		0	0	school festival
+学際的	がくさいてき		0	0	interdisciplinary
+学士	がくし		4	0	university graduate; bachelor|bachelor's degree
+学資	がくし		1	0	school expenses; education fund
+学識	がくしき		5	0	scholarship; scientific attainments
+学舎	がくしゃ		1	0	school (building)
+学者	がくしゃ		7	0	scholar
+学者肌;学者膚	がくしゃはだ		0	0	scholarly bent of mind
+学習	がくしゅう		7	0	study; learning; tutorial
+学習者	がくしゅうしゃ		0	0	learner; student; scholar
+学習塾	がくしゅうじゅく		0	0	cram school; private tutoring school
+学習用	がくしゅうよう		0	0	study (e.g. material); learning; for studying
+学術	がくじゅつ		5	0	science; learning; scholarship; arts and sciences
+学術用語	がくじゅつようご		0	0	technical term
+学殖	がくしょく		0	0	scholarship; learning; knowledge
+学生	がくせい		7	0	student (esp. a university student)
+学生時代	がくせいじだい		3	0	student days
+学生証	がくせいしょう		0	0	student card; student ID
+学生寮	がくせいりょう		0	0	student accommodation; student dormitory
+学籍	がくせき		1	0	school register
+学説	がくせつ		6	0	theory
+学僧	がくそう		0	0	learned priest pursuing his studies
+学則	がくそく		1	0	school regulations
+学卒	がくそつ		4	0	college graduate
+学長	がくちょう		7	0	university president
+学徒	がくと		4	0	student; follower; students and pupils
+学童	がくどう		4	0	school child; pupil
+学内	がくない		4	0	within the school
+学年	がくねん		7	0	academic year; school year|year in school; grade in school
+学派	がくは		1	0	school; sect
+学閥	がくばつ		1	0	alma mater clique; old school tie
+学費	がくひ		6	0	tuition; school expenses
+学府	がくふ		0	0	educational institution; academic centre; academic center
+学部	がくぶ		7	0	department of a university|undergraduate (course, program, etc.)
+学部生	がくぶせい		0	0	undergraduate
+学部長	がくぶちょう		0	0	dean
+学帽	がくぼう		0	0	school cap
+学名	がくめい		1	0	scientific name (of a species); binomial name; Latin name|academic reputation
+学問	がくもん		7	0	scholarship; study; learning|discipline; branch of learning; (a) science
+学問的	がくもんてき		1	0	scholarly
+学友	がくゆう		1	0	school friend
+学理	がくり		1	0	scholarly principle; scientific principle
+学寮	がくりょう		0	0	student hostel; dormitory (e.g. for factory workers)
+学力	がくりょく		7	0	scholarly ability; scholarship; knowledge; literary ability
+学齢	がくれい		1	0	school age
+学歴	がくれき		7	0	academic background
+岳父	がくふ		0	0	(man's) father-in-law; father of one's wife
+楽員	がくいん		0	0	bandsman
+楽屋	がくや		4	0	dressing room; green room; backstage|behind the scenes; the inside; inside affairs
+楽器	がっき		7	0	musical instrument
+楽器演奏者	がっきえんそうしゃ		0	0	(musical) instrumentalist
+楽曲	がっきょく		4	0	musical composition; tune
+楽劇	がくげき		1	0	musical play; opera
+楽士	がくし		0	0	musician; bandsman
+楽章	がくしょう		4	0	(musical) movement
+楽想	がくそう		0	0	melodic subject; theme; motif
+楽隊	がくたい		1	0	band; orchestra
+楽団	がくだん		4	0	orchestra; band
+楽譜	がくふ		6	0	score; sheet music
+額	がく		7	0	(picture) frame; framed picture|amount (esp. of money); sum
+額が少ない	がくがすくない	i	0	0	insufficient (money, etc.)
+額縁;額ぶち	がくぶち		1	0	frame (e.g. picture frame, decorative door frame, etc.)
+額面	がくめん		5	0	face value; par
+額面割れ	がくめんわれ		1	0	drop below par
+顎;頤;腮;顋;齶;腭	あご;がく=顎,腭;アゴ		6	0	jaw; chin|barb (of a fishhook)
+刈除	がいじょ;かいじょ		0	0	removal; cut off; mowing
+瓦解	がかい		1	0	collapse; downfall
+瓦礫	がれき;がりゃく		4	1	rubble; debris; wreckage
+灌漑;潅漑	かんがい		6	0	irrigation
+丸剤	がんざい		0	0	pill
+丸薬	がんやく		0	0	pill
+含意	がんい		0	0	implication; connotation|(logical) implication; material conditional; material consequence
+含塵率	がんじんりつ		0	0	dust content
+含水	がんすい		0	0	hydrated; hydrous
+含水化合物	がんすいかごうぶつ		0	0	hydrate
+含蓄	がんちく		1	0	implication; significance; connotation; depth of meaning
+含糖	がんとう		0	0	sugar content
+含糖量	がんとうりょう		0	0	sugar content
+含味	がんみ		0	0	taste; thinking over carefully
+含油層	がんゆそう		0	0	oil strata
+含有	がんゆう		4	0	containing (an ingredient, mineral, etc.)
+含有量	がんゆうりょう		0	0	content (of a mineral, etc.)
+含量	がんりょう		0	0	content
+含嗽薬	がんそうやく		0	0	gargle medicine; mouthwash
+岸壁	がんぺき		4	0	quay; wharf; jetty|steep cliff; cliff wall
+玩具;翫具	おもちゃ=玩具;がんぐ;オモチャ		6	1	toy; plaything
+玩弄;翫弄	がんろう		0	0	making sport of; making a plaything of; toying with; trifling with
+玩弄物	がんろうぶつ		0	0	plaything
+癌	がん;ガン		6	1	cancer
+癌腫	がんしゅ		0	0	carcinoma
+眼下	がんか		1	0	under one's eyes; below
+眼科	がんか		6	0	ophthalmology
+眼科医	がんかい		1	0	ophthalmologist; eye specialist
+眼界	がんかい		0	0	range of vision; field of vision
+眼球	がんきゅう		1	0	eyeball
+眼光	がんこう		1	0	glint in eye; discernment
+眼識	がんしき		0	0	discrimination; insight
+眼中にない;眼中に無い	がんちゅうにない	i	0	0	taking no notice (of); thinking nothing of; disregarding; not aware of
+眼点	がんてん		0	0	eyespot
+眼軟膏	がんなんこう		0	0	eye ointment
+眼目	がんもく		1	0	main point; main object; chief purpose; core
+眼力	がんりき;がんりょく		1	0	insight; power of observation
+岩;巌;磐;巖	いわ		7	0	rock; boulder|crag; cliff|anchor
+岩塩	がんえん;いわしお		1	0	halite; rock salt
+岩床	がんしょう		0	0	bedrock
+岩礁	がんしょう		1	0	reef
+岩石	がんせき		4	0	rock
+岩石圏	がんせきけん		0	0	lithosphere
+岩盤	がんばん		4	0	bedrock
+贋作	がんさく		1	0	fake (work); counterfeit
+贋造	がんぞう		0	0	counterfeiting; forgery; fabrication
+贋造紙幣	がんぞうしへい		0	0	counterfeit paper money
+雁行	がんこう		0	0	the flight formation of geese; lining up shoulder to shoulder like flying geese; leading out
+雁字搦みに	がんじがらみに		0	0	(bind) firmly
+雁首;がん首	がんくび		0	0	head of a pipe, incl. the bowl and stem attachment|neck; head
+雁書	がんしょ		0	0	letter
+雁爪	がんづめ;がんずめ		0	0	Japanese rake
+雁皮紙	がんぴし		0	0	traditional Japanese paper made from the fibre of plant species Diplomorpha sikokiana (high quality, glossy)
+雁木	がんぎ		0	0	zigzag pattern; zigzag formation|steps down from a pier|pathway covered by extended eaves to protect from snow|large saw used by lumberjacks
+ガンギ車;がんぎ車;雁木車	ガンギぐるま=ガンギ車;がんぎぐるま=がんぎ車,雁木車		0	0	escape wheel (in a timepiece)|pulley
+雁木鑢;雁木やすり	がんぎやすり		0	0	zigzag rasp
+頑強	がんきょう		1	0	stubborn; dogged; persistent; tenacious|tough; sturdy; hardy; strong
+頑健	がんけん		0	0	robust health; able-bodied
+頑固	がんこ		6	0	stubborn; obstinate; pigheaded
+頑丈;岩乗	がんじょう		6	0	solid; firm; stout; burly
+頑張る	がんばる	5	6	0	to persevere; to persist; to keep at it; to hang on|to insist that; to stick to (one's opinion)|to remain in a place; to stick to one's post; to refuse to budge
+頑迷;頑冥	がんめい		0	0	bigoted; obstinate; stubborn; pigheaded
+顔;貌;顏	かお;がん=顔		7	0	face; visage|look; expression; countenance|honor; honour; face|influence; notoriety
+顔かたち;顔貌;顔形;顔容	かおかたち;がんぼう=顔貌;がんよう=顔容		0	0	features; looks
+顔色;顔いろ	かおいろ;がんしょく=顔色		6	0	complexion; one's colour; one's color|countenance; expression; one's face
+顔面	がんめん		4	0	face (of person)
+顔料	がんりょう		1	0	pigment|paint; colour; color
+願意	がんい		0	0	wish; hope; petition; request|intent of a request; purpose of an application; content of a prayer
+願解き	がんほどき		0	0	visiting a shrine or temple to give thanks for the fulfilment of a prayer
+願掛け;願かけ;願掛	がんかけ;がんがけ=願掛け,願掛		0	0	making a prayer (to a god or Buddha)
+願主	がんしゅ		0	0	temple petitioner
+願酒	がんしゅ		0	0	praying at a temple or shrine for help to stop drinking
+願書	がんしょ		6	0	(written) application; written request; petition|written prayer for a shrine or Buddhist temple
+願状	がんじょう		0	0	written request
+願文	がんもん		0	0	written prayer for a shrine or Buddhist temple
+願面	がんめん		0	0	the front page of an application blank
+願立て	がんだて		0	0	Shinto or Buddhist prayer
+願力	がんりき		0	0	the power of prayer (in Buddhism)
+忌まわしい	いまわしい	i	1	0	unpleasant; disagreeable; abominable; disgusting|unlucky; inauspicious; ominous
+忌み;斎み;忌;斎	いみ		0	0	mourning; abstinence|taboo|religious purification|pure; holy
+忌む;斎む;諱む	いむ	5	0	0	to avoid; to refrain from; to shun|to detest
+忌中	きちゅう		0	0	mourning
+忌日	きにち;きじつ		0	0	anniversary of a person's death (on which Buddhist commemorative rites, etc. are performed)|49th day after a person's death, on which Buddhist rituals are performed
+忌避	きひ		1	0	evasion; avoidance; shirking|recusation (of a judge); taking exception (to a judge); challenge
+忌憚	きたん		0	0	reserve; modesty
+忌諱	きき;きい		0	0	displeasure; offense; offence; disliking
+旗;幡;旌	はた		7	0	flag|pataka (banner)|banner (administrative division of Inner Mongolia)
+軌を一にする;揆を一にする	きをいつにする	s	0	0	to concur; to be the same (thought, opinion, etc.); to have the same way of doing
+軌跡	きせき		4	0	tire track|traces of a person or thing; path one has taken|locus
+軌道	きどう		7	0	orbit; trajectory|railroad track|(right) track; proper course
+輝く;耀く;赫く;燿く;煌く	かがやく	5	5	0	to shine; to glitter; to sparkle
+汲み取る;くみ取る;汲みとる;酌み取る;汲取る	くみとる	5	5	0	to draw (water); to scoop up; to dip up; to pump out|to understand (someone's feelings, etc.); to grasp; to surmise; to take into consideration
+境;界	さかい;きょう=境		7	0	border; boundary|turning point; watershed|area; region; spot; space|psychological state; mental state|cognitive object; something perceptible by the sense organs or mind
+菌糸	きんし		0	0	fungal filament; hypha; hyphae
+菌毒	きんどく		0	0	mushroom poison
+菌類	きんるい		1	0	fungus; fungi
+型	かた;がた		7	0	model; type (e.g. of machine, goods, etc.)|type; style; pattern|mold (mould); template; model|kata (standard form of a movement, posture, etc. in martial arts, sport, etc.)|form (i.e. customary procedure)
+経つ	たつ	5	6	0	to pass (of time); to elapse
+経る;歴る	へる	1	6	0	to pass; to elapse; to go by|to pass through; to go through|to experience; to go through; to undergo
+経緯	いきさつ;けいい;たてぬき;たてよこ		5	0	details; particulars; whole story; sequence of events|longitude and latitude|warp and weft; warp and woof
+経営	けいえい		7	0	management; administration; operation; running (business)
+経営グループ	けいえいグループ		0	0	management group
+経営学	けいえいがく		0	0	management studies; business administration (study of)
+経営学修士	けいえいがくしゅうし		0	0	Master of Business Administration; MBA
+経営基盤	けいえいきばん		0	0	management base; business foundation
+経営再建	けいえいさいけん		0	0	management reorganization; management reorganisation
+経営資源	けいえいしげん		0	0	management resource; management resources
+経営者	けいえいしゃ		5	0	manager; proprietor
+経営陣	けいえいじん		0	0	the management ranks
+経営戦略	けいえいせんりゃく		0	0	management strategy
+経営転換	けいえいてんかん		0	0	management reorganization; management reorganisation
+経営破綻	けいえいはたん		0	0	business failure
+経過	けいか		7	0	passage (of time); elapsing; lapse|progress; development; course (of events)|transit
+経企庁	けいきちょう		5	0	Economic Planning Agency (defunct as of 2001)
+経験	けいけん		7	0	experience
+経験が浅い	けいけんがあさい	i	0	0	having little experience
+経験済み	けいけんずみ		0	0	experienced; already had an experience (with something)
+経験者	けいけんしゃ		5	0	experienced person; person who has had a particular experience
+経口	けいこう		1	0	taken by mouth; oral
+経済	けいざい		7	0	economy; economics|finance; (one's) finances; financial circumstances|being economical; economy; thrift
+経済援助	けいざいえんじょ		0	0	economic assistance
+経済回復	けいざいかいふく		0	0	economic recovery
+経済改革	けいざいかいかく		0	0	economic reform
+経済界	けいざいかい		5	0	economic world; financial circles; business community
+経済格差	けいざいかくさ		0	0	economic disparity
+経済学	けいざいがく		3	0	economics
+経済活動	けいざいかつどう		0	0	economic activity
+経済企画庁	けいざいきかくちょう		5	0	Economic Planning Agency (defunct as of 2001)
+経済企画庁長官	けいざいきかくちょうちょうかん		0	0	Director General of Economic Planning Agency
+経済協力	けいざいきょうりょく		0	0	economic cooperation
+経済効果	けいざいこうか		0	0	(positive) economic effect
+経済社会	けいざいしゃかい		0	0	economic system
+経済社会システム	けいざいしゃかいシステム		0	0	socio-economic system
+経済状況	けいざいじょうきょう		0	0	economic conditions
+経済状態	けいざいじょうたい		0	0	economic conditions; economic situation; financial situation; financial circumstances
+経済制裁	けいざいせいさい		0	0	economic sanctions
+経済性	けいざいせい		0	0	economy (saving money)
+経済性向上	けいざいせいこうじょう		0	0	more economical
+経済成長	けいざいせいちょう		0	0	economic growth
+経済発展	けいざいはってん		0	0	economic development
+経済復興	けいざいふっこう		0	0	economic revitalization; economic revitalisation; rebuilding of an economy
+経済力	けいざいりょく		0	0	economic strength
+経常収支	けいじょうしゅうし		0	0	current account balance
+経常費	けいじょうひ		0	0	current expenses; operating costs
+経世	けいせい		0	0	administration; government; conduct of state affairs
+経線	けいせん		0	0	meridian; longitude
+経典	きょうてん;けいてん		1	0	sacred books; sutras; scriptures; Bible
+経度	けいど		6	0	longitude
+経費	けいひ		7	0	expenses; expenditure; outgoings; outlays
+経費削減	けいひさくげん		0	0	cost reduction
+経文;經文	きょうもん		0	0	scriptural text; scriptures; sutras
+経由	けいゆ;けいゆう		7	0	going through; going via; going by way of
+経理	けいり		7	0	accounting; administration (of money)
+経歴	けいれき		7	0	personal history; career
+経路;径路;逕路	けいろ		5	0	course; route; path; channel|process; means
+経路積分	けいろせきぶん		0	0	path integral
+計理士;経理士	けいりし		0	0	public accountant
+嫌い	きらい		7	0	disliked; hated; disagreeable|tendency; smack (of); touch (of)|distinction; discrimination
+嫌う	きらう	5	6	0	to hate; to dislike; to loathe
+嫌がらせ;厭がらせ	いやがらせ		4	0	harassment; pestering
+嫌らしい;厭らしい	いやらしい;やらしい	i	5	1	unpleasant; disagreeable; nasty|lewd; lascivious; obscene; filthy
+嫌悪	けんお		6	0	disgust; hate; repugnance; loathing
+嫌煙	けんえん		0	0	dislike of smoking
+嫌気がさす;嫌気が差す;いや気がさす;嫌けがさす;嫌けが差す;いや気が差す	いやけがさす	5	0	0	to be tired of; to be sick of; to get fed up with
+嫌疑	けんぎ		4	0	suspicion
+元三	がんざん;がんさん		0	0	New Year's period (January 1 to 3)
+元祖	がんそ		4	0	originator; pioneer; inventor; founder|progenitor; primogenitor; founder of a family line
+元旦	がんたん		5	0	New Year's Day|New Year's morning; morning of New Year's Day
+元朝	がんちょう		0	0	New Year's morning
+元日	がんじつ;がんにち		7	0	New Year's Day
+元年	がんねん		5	0	first year (of an imperial era)|year something (important) first happened or began
+元本	がんぽん;げんぽん		4	0	principal (invest.); capital
+元来	がんらい		6	0	originally; essentially; naturally; by nature|in the first place; to begin with
+慌ただしい;慌しい;遽しい	あわただしい	i	6	0	busy; hurried; confused; flurried
+慌てふためく	あわてふためく	5	0	0	to get into a panic; to be flustered; to panic; to get in a flap
+慌てる;周章てる	あわてる	1	6	0	to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic|to hurry; to rush; to hasten
+慌て者	あわてもの		0	0	scatterbrain; absent-minded person; careless person; thoughtless person|rash person; hasty person
+行	ぎょう		7	0	line (of text); row; verse|carya (austerities)|samskara (formations)|semi-cursive style (of writing Chinese characters); running style
+行き交う;行交う;行きかう	ゆきかう;いきかう	5	1	0	to come and go; to go back and forth
+行き合わせる;行き合せる	いきあわせる;ゆきあわせる	1	0	0	to happen upon (someone or something); to happen to meet
+行き先;行先	いきさき;ゆきさき		4	0	destination|whereabouts|future; prospects
+行き着く;行着く	ゆきつく;いきつく	5	0	0	to arrive at; to end up
+行き届く;行きとどく	いきとどく;ゆきとどく	5	5	0	to be scrupulous; to be attentive; to be prudent; to be complete
+行き暮れる;行暮れる	ゆきくれる	1	0	0	to be overtaken by darkness
+行く手	ゆくて		1	0	one's way; one's path
+行ったり来たり;行ったりきたり;行ったり来り	いったりきたり		3	0	going to and fro; back and forth
+行の先頭	ぎょうのせんとう		0	0	beginning of line
+行の末尾	ぎょうのまつび		0	0	end of line
+行ベクトル	ぎょうベクトル		0	0	row vector
+行為	こうい		7	0	act; deed; conduct
+行員	こういん		5	0	bank clerk
+行火	あんか		0	0	bed warmer; foot warmer
+行革	ぎょうかく		5	0	administrative reform
+行楽	こうらく		6	0	outing; excursion; pleasure trip; going on a picnic
+行間	ぎょうかん		1	0	line-spacing in text; between the lines
+行儀	ぎょうぎ		6	0	manners; behavior; behaviour
+行脚	あんぎゃ		4	0	pilgrimage|walking tour; travelling (on foot)
+行使	こうし		7	0	use; exercise (of one's right, authority, power, etc.)
+行司	ぎょうじ		4	0	referee (in sumo)
+行事	ぎょうじ		7	0	event; function
+行者	ぎょうじゃ		1	0	ascetic; pilgrim; devotee
+行殊	ぎょうじょ		0	0	event
+行書	ぎょうしょ		1	0	semi-cursive style (of writing Chinese characters); running style
+行商	ぎょうしょう		1	0	monger; peddling
+行進	こうしん		7	0	march; parade
+行数	ぎょうすう		0	0	number of lines; linage
+行き成り;行成り;行き成;行成	いきなり;ゆきなり		6	1	abruptly; suddenly; all of a sudden; without warning
+行政	ぎょうせい		7	0	administration; governance; the authorities; authority
+行政改革	ぎょうせいかいかく		0	0	administrative reform
+行政官	ぎょうせいかん		1	0	executive officer; administrative official
+行政区	ぎょうせいく		0	0	administrative district; ward
+行政区画	ぎょうせいくかく		0	0	administrative district
+行政府	ぎょうせいふ		0	0	the government; Administration
+行程	こうてい		6	0	journey; course; distance; march|itinerary|stroke (of a piston); throw (of a switch)
+行灯;行燈	あんどん;あんどう		0	0	fixed paper-enclosed lantern; paper-covered wooden stand housing an (oil) lamp
+行頭	ぎょうとう		0	0	beginning of a line (of writing)
+行動	こうどう		7	0	action; conduct; behaviour; behavior
+行動計画	こうどうけいかく		0	0	plan of action
+行動主義	こうどうしゅぎ		0	0	behaviorism; behaviourism|activism
+行動主義心理学	こうどうしゅぎしんりがく		0	0	behavioral psychology
+行動地帯	こうどうちたい		0	0	zone of action
+行動方針	こうどうほうしん		0	0	course of action
+行動命令	こうどうめいれい		0	0	operation order
+行方;行衛	ゆくえ		7	0	(one's) whereabouts|outcome
+行方不明	ゆくえふめい		3	0	missing (of a person); lost; unaccounted for; whereabouts unknown
+行方不明者	ゆくえふめいしゃ		0	0	missing person
+行李;梱	こうり		0	0	wicker trunk; wicker luggage
+行列	ぎょうれつ		7	0	line; queue; procession; parade|matrix
+行列式	ぎょうれつしき		0	0	determinant
+合する	がっする	s	0	0	to join together; to sum up; to combine; to unite
+合作	がっさく		4	0	collaboration; joint work
+合算	がっさん		1	0	adding up; totalling; totaling
+合従連衡	がっしょうれんこう		1	0	alliance (of the Six Kingdoms against the Qin dynasty, and of individual Kingdoms with the Qin dynasty)|(tactic of) making and breaking alliances (to benefit oneself as the occasion demands); resorting to alliances as a diplomatic expedient
+合宿	がっしゅく		7	0	lodging together; training camp; boarding house
+合宿所	がっしゅくじょ;がっしゅくしょ		0	0	boardinghouse
+合唱	がっしょう		7	0	chorus; singing in a chorus
+合唱隊	がっしょうたい		0	0	chorus; choir
+合唱隊員	がっしょうたいいん		0	0	choir member
+合唱隊長	がっしょうたいちょう		0	0	choir leader
+合唱団	がっしょうだん		4	0	chorus group; choir
+合掌	がっしょう		1	0	pressing one's hands together in prayer|triangular frame of a thatched roof|yours sincerely; yours truly; sincerely yours
+合切	がっさい		0	0	all altogether
+合切袋	がっさいぶくろ		0	0	traveling bag; travelling bag
+合奏	がっそう		4	0	ensemble (e.g. orchestra, chamber group, etc.); concert
+合奏調	がっそうちょう		0	0	concert pitch
+合体	がったい		1	0	union; coalescence; amalgamation; combination|copulation; penetration
+合致	がっち		5	0	agreement; concurrence; conformance; compliance
+合点がいく;合点が行く;合点がゆく	がてんがいく=合点がいく,合点が行く;がてんがゆく=合点が行く,合点がゆく	5	0	0	to understand; to make out
+合評	がっぴょう		0	0	joint review; joint criticism
+合併症	がっぺいしょう		4	0	complications (in an illness)
+合壁	がっぺき		0	0	neighbor with just a wall between; neighbour with just a wall between
+合本	がっぽん		0	0	collection in one volume
+忌み日;忌日;斎日	いみび		0	0	unlucky day (according to astrology); (previously a) death anniversary; purification and fast day
+斎垣;忌垣	いがき		0	0	fence around a shrine
+草紙;草子;双紙;冊子	そうし		1	0	written work (esp. a bound text, as opposed to a scroll)|a text written entirely in kana|graphic novel (esp. one created between the 12th and 19th centuries)|notebook (for practicing kana, drawing pictures, etc.)|rough draft
+捌く	さばく	5	0	1	to handle well; to handle deftly|to deal with; to manage; to settle; to sort|to prepare (meat or fish) for cooking; to dress (meat, etc.); to cut and trim (fish)|to sell out (completely); to dispose of (all stock)|to untangle; to disentangle; to part; to arrange (e.g. the hem of a kimono)
+雌;牝;牸	めす;めん;メス		6	1	female (animal, plant)
+雌花	めばな		1	0	female flower
+雌牛;牝牛	めうし;びんぎゅう=牝牛;めうじ;うなめ=牝牛;おなめ=牝牛		0	0	cow; heifer
+メス犬;雌犬;牝犬	メスいぬ=メス犬;めすいぬ=雌犬,牝犬;めいぬ=雌犬,牝犬		0	0	bitch; female dog
+雌性	しせい		0	0	female
+雌伏	しふく		0	0	remaining in obscurity
+雌雄	しゆう		1	0	male and female (animals); the two sexes|victory and defeat; strengths and weaknesses
+雌ねじ;雌螺子;女ねじ;雌捻子	めねじ		0	1	female screw; nut
+酌み交わす;酌みかわす;酌交わす	くみかわす	5	0	0	to drink together
+酌む	くむ	5	0	0	to pour (sake); to serve; to drink together
+酌量	しゃくりょう		0	0	taking into consideration; making allowances
+縦;竪;経	たて;タテ		7	0	the vertical; height|front-to-back; length|north-to-south|vertical (relationship); hierarchy|(weaving) warp
+諸刃;もろ刃;両刃;双刃	もろは;りょうば=両刃		1	0	double-edged|double-edged blade
+	がっこ		0	0	tsukemono; Japanese pickled vegetables
+行き場	ゆきば;いきば		0	0	place to go; destination
+川;河	かわ;がわ		7	0	river; stream|River; the ... river
+染みる;沁みる;滲みる;浸みる;泌みる	しみる	1	6	1	to pierce; to penetrate; to soak in; to permeate|to sting (wound or sensitive area, etc.); to smart; to twinge|to be infected (with vice); to be steeped (with prejudice); to be influenced|to feel keenly; to make a deep impression
+双	そう		5	0	pair
+双暗車	そうあんしゃ		0	0	twin propellers
+双殻類	そうかくるい		0	0	bivalves
+双眼	そうがん		0	0	both eyes; binocular
+双眼鏡	そうがんきょう		1	0	binoculars; field glasses
+双脚	そうきゃく		0	0	both feet
+双曲線	そうきょくせん		0	0	hyperbolic curve; hyperbola
+双肩	そうけん		0	0	shoulders
+双子;二子;ふた子	ふたご;そうし=双子		6	0	twins; twin
+双子座;ふたご座	ふたござ		0	0	Gemini (constellation); the Twins
+双子葉	そうしよう		0	0	dicotyledon
+双子葉植物	そうしようしょくぶつ		0	0	dicotyledon
+双射	そうしゃ		0	0	bijection
+双十節	そうじゅうせつ		0	0	the Double Tenth; October 10th Chinese national holiday
+双生	そうせい		0	0	bearing twins; twins
+双生児	そうせいじ		1	0	twins
+双対	そうつい		0	0	duality
+双蹄	そうてい		0	0	cloven foot
+双蹄獸	そうていじゅう		0	0	cloven-hoofed animal
+双頭	そうとう		1	0	double-headed
+双胴機	そうどうき		0	0	twin-boom aircraft|twin-fuselage aircraft
+双発	そうはつ		1	0	two-motored
+双発機	そうはつき		0	0	two-motored plane
+双幅	そうふく		0	0	pair of hanging scrolls
+双峰駱駝	そうほうらくだ		0	0	two-humped camel; Bactrian camel
+双方	そうほう		5	0	both parties; both sides
+双務契約	そうむけいやく		0	0	bilateral agreement
+双翼	そうよく		0	0	both wings
+双輪	そうりん		0	0	two wheels
+双六;双陸;雙六;壽語録;寿語録	すごろく;すぐろく=双六,雙六		0	0	race game (board game where the object is to reach the goal first)|trad. Japanese board games played with dice, esp. ban-sugoroku
+双璧;双壁	そうへき		0	0	(two) matchless things; (two) matchless people|pair of bright jewels
+双眸	そうぼう		0	0	one's eyes; (pair of) eyes
+叢書;双書	そうしょ		1	0	series (of publications); library (set of books)
+相対;双対	そうたい		3	0	relativity|relative
+替え;換え;代え	かえ;がえ		4	0	change; alteration; substitute; spare|rate of exchange
+題	だい		6	0	title; subject; theme; topic|problem (on a test); question|counter for questions (on a test)
+題材	だいざい		5	0	subject; theme
+題名	だいめい		6	0	title; caption; heading
+題目	だいもく		1	0	book title; heading|topic; subject; theme|Nichiren Buddhist chant
+茸;蕈;菌	きのこ;たけ;キノコ		6	1	mushroom
+牌	パイ		0	0	tile
+背;脊	せい		7	0	height; stature
+背が高い;背がたかい;せが高い	せがたかい	i	0	0	tall (of a person)
+背が低い	せがひくい	i	0	0	short (of a person)
+背く;叛く	そむく	5	5	0	to run counter to; to go against; to disobey; to infringe
+背ける	そむける	1	0	0	to turn (one's face) away; to avert (one's eyes)
+背泳ぎ	せおよぎ		4	0	backstroke (swimming)
+背教	はいきょう		0	0	apostasy; renunciation (e.g. of a religion); defection
+背景	はいけい		7	0	background; scenery; backdrop; setting|background (of an incident, situation, etc.); circumstances; context|backing; support (from behind the scenes)
+背後	はいご		5	0	back; rear|background; behind the scenes
+背広;脊広	せびろ;セビロ		7	0	business suit
+背骨;脊骨;背ぼね	せぼね		6	0	spine; backbone; spinal column
+背丈	せたけ;せいたけ		1	0	stature; height
+背伸び;背のび;背延び	せのび		1	0	standing on tiptoe and stretching one's back to make oneself taller; stretching oneself|overreaching oneself; overstretching oneself; trying to do something beyond one's ability; pushing to the limit
+背信	はいしん		4	0	betrayal; infidelity
+背信者	はいしんしゃ		0	0	traitor
+背中;背なか	せなか		7	0	back (of body)
+背中の痛み	せなかのいたみ		0	0	backache
+背中合わせ;背中あわせ;背中合せ	せなかあわせ		0	0	back to back|discord; feud|opposite sides of the same coin
+背徳;悖徳	はいとく		0	0	corruption; immorality; lapse from virtue; fall from virtue
+背任	はいにん		5	0	breach of trust; malfeasance; malpractice; misappropriation
+背番号	せばんごう		4	0	number on back of player's shirt; uniform number; shirt number
+背負う;脊負う	せおう;しょう	5	6	0	to carry on one's back|to be burdened with; to take responsibility for|to have (something) in the background; to be in front (of something)|to be conceited; to think highly of oneself
+嫌というほど;嫌という程;否という程;否というほど	いやというほど		0	0	(more than) enough; too much|bitterly; extremely; keenly
+泌尿器科	ひにょうきか		0	0	urology
+１００;百;陌;佰;一〇〇	ひゃく;もも=百;はく=陌,佰		7	0	100; hundred
+富;富み	とみ		7	0	riches; wealth; fortune|resources|lottery
+富む	とむ	5	6	0	to be rich in; to abound in; to be abundant in; to be full of|to be rich; to be wealthy
+富栄養化	ふえいようか		0	0	eutrophication
+富貴	ふうき;ふっき		1	0	riches and honours (honors); wealth and rank
+富強	ふきょう;ふうきょう		0	0	wealth and power; rich and powerful
+富豪	ふごう		4	0	wealthy person; millionaire
+富山県	とやまけん		0	0	Toyama prefecture (Hokuriku area)
+富士山;不二山;不尽山	ふじさん;ふじやま		5	0	Mount Fuji; Mt. Fuji; Fujiyama; Fuji-san
+富裕;富祐	ふゆう		4	0	wealth; riches; affluence; opulence
+富力	ふりょく		0	0	wealth; resources
+柄	がら		7	0	pattern; design|body build; figure; physique|essential qualities; character; nature|appropriate to; fitting of; suitable for
+ガラが悪い;柄が悪い;がらが悪い	ガラがわるい=ガラが悪い;がらがわるい=柄が悪い,がらが悪い	i	0	0	ill-bred; vulgar; boorish
+並ぶ;列ぶ;双ぶ	ならぶ	5	6	0	to line up; to stand in a line|to rival; to match; to equal
+並べる;双べる	ならべる	1	5	0	to line up; to set up; to arrange in a line|to enumerate; to itemize|to be equal (to); to compare well (with); to be as good (as)
+謀;籌	はかりごと		1	0	plan; strategy
+明くる;翌る	あくる		5	1	next (day, morning, etc.); following
+目やに;目ヤニ;目脂;眼脂	めやに=目やに,目脂,眼脂;めヤニ=目ヤニ;がんし=目脂,眼脂		0	0	eye mucus; eye discharge; sleep
+翌月	よくげつ		4	0	following month
+翌週	よくしゅう		1	0	the following week; the next week
+翌日	よくじつ		7	0	next day
+翌年	よくねん;よくとし		7	0	following year
+欄干;闌干;欄杆;欄檻	らんかん		1	0	railing; guard rail; handrail; banister
+里;郷	さと		0	0	village; hamlet|countryside; country|home (of one's parents, etc.); hometown|one's origins; one's upbringing; one's past
+里	り		7	0	Japanese league; ri; old Japanese unit of distance, approx. 3.927km or 2.44 miles|neighbourhood (under the ritsuryo system; orig. of 50 homes)|unit of area (approx. 654m by 654m)
+里芋	さといも;サトイモ		0	1	taro (Colocasia esculenta); dasheen; eddo
+里帰り	さとがえり		4	0	returning home; visiting one's parents; new bride's first visit to parents
+里子	さとご		4	0	foster child|adopted animal (e.g. pet)
+里心	さとごころ		0	0	homesickness; nostalgia
+里方	さとかた		0	0	wife's family
+凌ぎ	しのぎ		0	0	tiding over
+凌ぎ場	しのぎば		0	0	shelter
+凌ぐ	しのぐ	5	5	0	to endure; to keep out (e.g. rain); to stave off (e.g. starvation)|to pull through; to get over; to survive|to surpass; to outdo; to excel; to eclipse
+凌雲;陵雲	りょううん		0	0	skyscraping; very high; above the clouds; above this mortal world
+凌波性	りょうはせい		0	0	seaworthiness
+俚言;里言	りげん		0	0	dialect|language of the common people; colloquial language; slang
+俚語;里語	りご		0	0	dialect|language of the common people; colloquial language; slang
+俚謡;里謡	りよう		0	0	ballad; folk song; popular song
+兌	だ		0	0	dui (one of the trigrams of the I Ching: swamp, west)
+兌換	だかん		0	0	conversion (of paper money, esp. into specie)
+兌換銀行	だかんぎんこう		0	0	bank of issue
+兌換券	だかんけん		0	0	convertible banknotes
+剴切	がいせつ		0	0	appropriateness; adequacy; aptness; relevance
+垓	がい		0	0	10^20; 100,000,000,000,000,000,000; hundred quintillion
+嵌める;填める;篏める;塡める	はめる	1	5	1	to insert; to put in (such that there is a snug fit); to button; to put on (something that envelops, e.g. gloves, ring)|to have sex; to fuck|to pigeonhole (into a particular category)|to place a ring-shaped object around something (esp. one that restricts freedom, such as handcuffs)|to entrap; to set someone up (e.g. frame them for a crime, etc.)
+はめ込む;嵌め込む;填め込む;嵌めこむ;填めこむ	はめこむ	5	0	0	to inlay; to insert; to set|to plug in (to a formula); to immerse|to trick; to deceive
+浣腸;潅腸;灌腸	かんちょう;カンチョウ		0	0	(giving an) enema
+煌々;煌煌;晃々;晃晃	こうこう		0	0	brilliant; bright; dazzling
+煌めき	きらめき;キラメキ		0	1	glitter; glimmer; sparkle; twinkle
+煌びやか;綺羅びやか	きらびやか		5	1	gorgeous; gaudy; dazzling; gay
+蟇蛙;蟇;蟾蜍;蝦蟇;蟾;蝦蟆;蟆	ひきがえる=蟇蛙,蟇,蟾蜍;ひき=蟇,蟾,蟆;がまがえる=蟇,蝦蟇;がま=蟇,蝦蟇,蝦蟆;かま=蟇,蝦蟇,蝦蟆;ヒキガエル;ガマガエル		0	1	toad (esp. the Japanese toad, Bufo japonicus)
+諌める;諫める;禁める	いさめる	1	0	0	to remonstrate; to admonish (someone) for; to advise (someone) not to; to warn against
+豌豆	えんどう		0	0	green peas
+橇;轌	そり;ソリ		0	1	sleigh; sled; sledge
+鵞鳥;鵝鳥	がちょう;ガチョウ		0	1	goose
+鵝毛;鵞毛	がもう		0	0	goose down; goose feather
+龕	がん		0	0	niche or alcove for an image|(in Okinawa) portable shrine used to move a deceased from their house to the graveyard
+龕灯;龕燈	がんどう		0	0	Buddhist altar light
+画工	えだくみ;がこう		0	0	painter; artist
+画師;絵師	えし;がし=画師		1	0	painter; artist; painter supported by patron
+臥龍;臥竜	がりゅう;がりょう		0	0	unrecognized genius; exceptional person hidden among the masses|reclining dragon
+外界	がいかい		1	0	outside world; physical world
+外側	そとがわ;がいそく		7	0	exterior; outside; outer; external
+外庭	がいてい;そとにわ		0	0	outer court
+顎骨;あご骨	がっこつ=顎骨;がくこつ=顎骨;あごぼね		0	0	jawbone; mandible
+蒲;香蒲	がま;かば=蒲;こうほ=蒲;かま;ガマ		1	1	common cattail (Typha latifolia); common bulrush; common reedmace
+眼鏡	めがね;がんきょう;メガネ		6	1	glasses; eyeglasses; spectacles|judgment; judgement; discrimination; discernment
+偽札;贋札;にせ札	にせさつ;がんさつ=贋札;ぎさつ=偽札;にせふだ		0	0	counterfeit paper money|forged document
+雁;鴈	がん;かり;ガン;カリ		4	1	wild goose|glans; head of a penis
+願望	がんぼう;がんもう		7	0	desire; wish; aspiration
+偽物;贋物;ニセ物;にせ物	にせもの=偽物,贋物,にせ物;にせもん=偽物,贋物,にせ物;がんぶつ=贋物;ぎぶつ=偽物;ニセもの=ニセ物;ニセもん=ニセ物;ニセモノ;ニセモン		6	0	spurious article; forgery; counterfeit; imitation
+嫌気	いやき;いやけ;けんき		4	0	dislike; disgust; disinclination; tired of
+元凶;元兇	げんきょう;がんきょう		4	0	ringleader; main culprit|main cause; source
+元金	がんきん;もときん		1	0	capital; principal
+元利	がんり;げんり		1	0	principal and interest
+行き;往き	いき;ゆき		7	0	the way there; outbound leg; outbound trip; departing leg|bound for ...|outbound ticket
+行き違い;行違い	いきちがい;ゆきちがい		6	0	crossing without meeting (e.g. letters in the post, people on the road); going astray|difference of opinion; misunderstanding; estrangement; disagreement
+行き詰まり;行き詰り;行詰り;行詰まり	いきづまり;ゆきづまり		4	0	deadlock; stalemate; impasse; dead end
+行き止まり;行止まり;行き止り;行止り	いきどまり;ゆきどまり		5	0	dead end; cul-de-sac; blind alley; no through road (i.e. on signage)|end; end of the road; end point; as far as one can go
+行き方;行方	いきかた;ゆきかた		0	0	way (of going); route|way (of doing); method
+行き来;往き来;行来	ゆきき;いきき		6	0	coming and going; keeping in touch; visiting each other|street traffic; highway
+行く;逝く;往く	いく;ゆく	5	5	0	to go; to move (in a direction or towards a specific location); to head (towards); to be transported (towards)|to proceed; to take place|to pass through; to come and go|to walk|to die; to pass away
+行く末;行末	ゆくすえ		1	0	one's future; one's fate|one's way; one's path
+合冊	がっさつ;ごうさつ		0	0	collection in one volume
+合著	がっちょ;ごうちょ		0	0	joint authorship
+合点	がてん;がってん		1	0	consent; assent; understanding; agreement
+合併	がっぺい		7	0	merger (of companies, towns, etc.); combination; union; amalgamation
+捌ける	さばける	1	0	1	to sell well; to sell out|to be worldly and understanding; to be sensible; to be straightforward; to be frank|to be sorted out; to be put in order; to be resolved; to be dealt with
+はけ口;捌け口;さばけ口	はけぐち=はけ口,捌け口;さばけぐち=捌け口,さばけ口		0	0	outlet (e.g. for water or gas)|market (for something)|outlet (e.g. for excess energy); vent (e.g. for emotions)
+側	がわ;かわ		5	0	side (of something, or taking someone's side); part|(watch) case
+注ぐ;灌ぐ;潅ぐ;濺ぐ;漑ぐ	そそぐ	5	6	0	to pour (into)|to sprinkle on (from above); to water (e.g. plants); to pour onto; to spray|to shed (tears)|to concentrate one's energy (strength, attention, etc.) on; to devote to; to fix (one's eyes) on|to flow into (e.g. of a river); to run into; to drain into
+八;８;捌	はち;や		7	0	eight
+富者	ふしゃ;ふうしゃ		5	0	rich person; millionaire; the wealthy
+翌朝	よくあさ;よくちょう		6	0	next morning
+行き渡る;行きわたる;行渡る	いきわたる;ゆきわたる	5	6	0	to diffuse; to spread throughout; to prevail; to become widespread
+忌々しい;忌忌しい;忌ま忌ましい	いまいましい	i	0	0	annoying; provoking
+忌み言葉;忌言葉;忌み詞;忌詞	いみことば		0	0	taboo word|euphemism (used in place of a taboo word)
+嫌;厭;厭や	いや;や=嫌,厭;イヤ		7	0	disagreeable; detestable; unpleasant; reluctant
+嫌々;嫌嫌;厭々;厭厭	いやいや		0	1	unwillingly; grudgingly; reluctantly|shaking head in refusal (like a child)|no!; no no!; not at all
+嫌味;嫌み;厭味;いや味;厭み	いやみ		0	0	disagreeableness; unpleasantness; nastiness; offensiveness|cutting remark; disagreeable remark; snide comment; sarcastic comment
+餓死	がし;がしん		6	0	(death from) starvation; starving to death
+歌合;歌合わせ;歌合せ	うたあわせ		4	0	poetry contest
+歌う;唄う;謡う;詠う;唱う	うたう	5	6	0	to sing|to sing (one's praises in a poem, etc.); to compose a poem; to recite a poem
+行い;行ない	おこない		4	0	deed; act; action; conduct
+行う;行なう	おこなう	5	7	0	to perform; to do; to conduct oneself; to carry out
+お玉杓子;御玉杓子;蝌蚪	おたまじゃくし;オタマジャクシ		0	0	ladle|tadpole|musical note
+歌留多;骨牌;加留多;嘉留太;軽板;軽多;賀留多	かるた;カルタ		5	1	karuta; traditional Japanese playing cards
+諤々;諤諤	がくがく		0	0	outspoken
+画讃;画賛;画讚	がさん		0	0	legend over a picture; inscription (legend, writing) on a painting
+合衆国;合州国	がっしゅうこく		1	0	federal state|United States of America
+画龍点睛;画竜点睛;画竜天睛;臥龍点睛	がりょうてんせい;がりゅうてんせい		0	0	finishing touch; completing (something) by executing the final, critical step
+規範;軌範	きはん		6	0	model; standard; pattern; norm
+煌めく;煌く	きらめく	5	0	1	to glitter; to glisten; to sparkle; to twinkle
+芥子;罌粟	けし;ケシ		0	1	opium poppy (Papaver somniferum)
+刺激;刺戟;剌激	しげき		7	0	stimulus; impetus; incentive; encouragement
+嵌まる;填まる;嵌る;填る	はまる;ハマる	5	3	1	to fit; to get into; to go into; to be fitted with (e.g. door with a window)|to be fit for (a job, etc.); to be suited for; to satisfy (conditions)|to fall into; to plunge into; to get stuck; to get caught|to be deceived; to be taken in; to fall into a trap|to be addicted to; to be deep into; to be crazy about; to be stuck on
+泌尿器	ひにょうき;ひつにょうき		1	0	urinary organs
+二形;二成;両形;双成り;二成り	ふたなり		0	1	hermaphrodite; androgyny; hermaphroditism
+双葉;二葉;嫩	ふたば		4	0	seed leaves (of a dicot); cotyledons; bud; sprout|early stages; very beginning
+行きずり;行き摺り;行き摩り	ゆきずり		0	0	passing; casual
+翌々;翌翌	よくよく		0	0	the one after next
+翌々日;翌翌日	よくよくじつ		0	0	two days later; day after next; next day but one
+凌駕;陵駕	りょうが		0	0	excelling; surpassing; outdoing
+歌声	うたごえ;かせい		6	0	singing voice; (sound of) singing
+うた沢;歌沢;哥沢	うたざわ		0	0	slow-paced style of shamisen music with vocal accompaniment (popular during the late Edo period)
+楽才	がくさい		0	0	talent for music
+楽人;歌舞人	がくじん=楽人;うたまいのひと		0	0	musician (esp. Gagaku)
+楽師	がくし		0	0	master musician
+楽聖	がくせい		0	0	celebrated musician; master musician
+楽匠	がくしょう		0	0	celebrated musician
+楽壇	がくだん		1	0	musical world
+楽調	がくちょう		0	0	musical tone
+楽典	がくてん		0	0	compositional rules; musical grammar
+楽律	がくりつ		0	0	metre or rhythm in Chinese and Japanese traditional music
+楽界	がっかい		0	0	musical world
+行住坐臥;行住座臥	ぎょうじゅうざが		0	0	daily life; daily routine; while awake or asleep; at all times
+女滝;雌滝	めだき		0	0	smaller waterfall (of the two)
+雌鳥;雌鶏;牝鶏;めん鶏;めん鳥;牝鳥	めんどり;メンドリ		0	1	female bird; hen
+行き過ぎ;行きすぎ	いきすぎ;ゆきすぎ		6	0	going too far; going to extremes
+行き過ぎる;行きすぎる;行過ぎる	いきすぎる;ゆきすぎる	1	4	0	to go too far; to go past|to go to extremes; to overdo it
+嫌がる;厭がる	いやがる	5	6	0	to hate; to dislike
+害する	がいする	s	6	0	to injure; to damage; to harm; to hurt|to kill|to hinder; to obstruct
+月日	がっぴ		5	0	month and day (of the year); (the) date
+経済的	けいざいてき		7	0	economic; economical; financial
+ガラス戸;硝子戸	ガラスど		5	0	glass door
+行けません	いけません		5	1	wrong; not good; of no use|hopeless; past hope|must not do|cannot go
+	がらん		5	0	clanging|empty; deserted
+外苑	がいえん		4	0	outer garden
+外洋	がいよう		4	0	open sea; ocean
+学校法人	がっこうほうじん		4	0	(legally) incorporated educational institution
+学際	がくさい		4	0	interdisciplinary
+学習指導要領	がくしゅうしどうようりょう		4	0	government course (curriculum) guidelines
+頑張り	がんばり		4	0	tenacity; endurance
+慨嘆;慨歎	がいたん		0	0	deploring; lamentation; regret; complaint
+背反;悖反	はいはん		0	0	revolting; rebellion; going against; contradiction
+背戻	はいれい		0	0	disobeying; infringing; running counter to
+背離	はいり		0	0	estrangement; alienation
+嵌入	かんにゅう		0	0	setting in; inlaying; dovetailing
+経略	けいりゃく		0	0	administration; rule
+陵辱;凌辱	りょうじょく		0	0	insult; affront; disgrace; indignity|sexual assault; rape
+ガス状	ガスじょう		0	0	gaseous; gasiform
+えんどう豆;エンドウ豆;豌豆豆	えんどうまめ=えんどう豆,豌豆豆;エンドウまめ=エンドウ豆;エンドウマメ		0	0	pea (Pisum sativum); green pea
+富農	ふのう		0	0	rich farmer
+我が強い	ががつよい	i	0	0	egoistic; selfish; self-willed
+外耳道	がいじどう		0	0	external auditory canal; ear canal; external auditory meatus
+外交団	がいこうだん		1	0	diplomatic corps
+外心	がいしん		0	0	circumcenter; circumcentre; outer center; outer centre
+学がある;学が有る	がくがある	5	0	0	to have learning; to be educated
+行啓	ぎょうけい		0	0	attendance (of the Empress)
+行幸	ぎょうこう;みゆき;ぎょうごう		0	0	imperial visit
+背部	はいぶ		0	0	back
+背泳	はいえい		0	0	backstroke (swimming)
+背面	はいめん		1	0	rear; back; reverse
+背面跳び	はいめんとび		0	0	Fosbury-back flop; backward jump
+嵌め込み;はめ込み	はめこみ		0	0	insertion; inlaying|immersion
+牝馬;雌馬	ひんば=牝馬;めうま;めま=牝馬		1	0	mare; filly
+外輪山	がいりんざん		0	0	outer rim of a crater
+榕樹	がじゅまる;ようじゅ;ガジュマル		0	1	Chinese banyan (Ficus microcarpa); Malayan banyan; Indian laurel
+	がじゃがじゃ		0	0	rummaging (in a drawer)
+経済研究所	けいざいけんきゅうしょ		5	0	economics research centre; economics research center
+経済成長率	けいざいせいちょうりつ		5	0	rate of economic growth
+経済特区	けいざいとっく		0	0	special economic zone
+経済封鎖	けいざいふうさ		4	0	economic blockade; embargo
+経常	けいじょう;けいつね		5	0	ordinary
+経常利益	けいじょうりえき		5	0	current profits; ordinary profit; income before income taxes; ordinary income
+行き詰まる;行き詰る;行きづまる;行詰まる;行詰る	いきづまる;ゆきづまる	5	1	0	to come to a dead end; to come to a standstill; to reach a deadlock; to reach an impasse
+行楽地	こうらくち		4	0	tourist resort; holiday resort
+行進曲	こうしんきょく		1	0	march
+行政機関	ぎょうせいきかん		4	0	administrative organ; administrative body
+行政権	ぎょうせいけん		1	0	executive power; authority
+行政処分	ぎょうせいしょぶん		4	0	administrative measures (disposition)
+行政訴訟	ぎょうせいそしょう		4	0	administrative litigation (action)
+	がたり		0	0	with a bang (clash, bump)
+	がましい	i	0	0	look like; sound like; savor of; smack of
+	がる	5	3	0	to show signs of being; to feel; to think|to behave as if one were; to pretend; to act as if
+外套;外とう	がいとう		0	0	overcoat; greatcoat; cloak; wrap
+頑として	がんとして		1	0	firmly, stubbornly
+経緯儀	けいいぎ		0	0	theodolite
+嫌忌	けんき;けんぎ		0	0	dislike; aversion
+背筋が寒くなる	せすじがさむくなる	5	0	0	to feel a chill run down one's spine
+顔黒;がん黒	がんぐろ;ガングロ		0	1	ganguro; young girl who heavily tans her skin, bleaches her hair and wears heavy make-up
+がに股;ガニ股;蟹股	がにまた=がに股,蟹股;ガニまた=ガニ股		0	0	bowlegs; bandy legs
+嫌な気持ち;厭な気持ち	いやなきもち		0	0	unpleasant feeling
+外タレ	がいタレ		0	0	non-Japanese celebrity; foreigner celebrity
+凌霄花	のうぜんかずら;りょうしょうか;ノウゼンカズラ		0	0	Chinese trumpet creeper (Campsis grandiflora)
+行われる;行なわれる	おこなわれる	1	0	0	to be done; to be practiced; to be practised; to take place
+里程標	りていひょう		0	0	milepost; milestone
+背比べ;背較べ;背競べ	せいくらべ;せくらべ=背比べ		0	0	comparing heights; comparison of statures
+背筋	せすじ		4	0	spine; line of the backbone|seam down the back (of clothing)
+	ガーディアン		3	0	guardian
+雌しべ;雌蕊;雌蘂;雌蕋	めしべ;しずい=雌蕊,雌蘂,雌蕋		0	0	pistil
+４０;四十;四〇;四拾;卌	よんじゅう;しじゅう;よそ		5	0	forty; 40
+外孫	がいそん;そとまご		0	0	grandchild from a daughter married into another family
+外海	がいかい;そとうみ		0	0	ocean; open sea
+外蒙古	がいもうこ;そともうこ		0	0	Outer Mongolia
+行き倒れ	いきだおれ;ゆきだおれ		0	0	person collapsed and dying (dead) in the street
+行き帰り	ゆきかえり;いきかえり		1	0	going and returning (e.g. work, school); both ways
+賀表	がひょう		0	0	congratulatory card or letter sent to the Emperor; congratulatory address
+歌論	かろん		0	0	essay on tanka poetry
+縦糸;経糸;たて糸;経	たていと		1	0	(weaving) warp
+歌い手	うたいて		1	0	singer
+行年	こうねん;ぎょうねん		0	0	age at one's death
+行きがけ;行き掛け;行掛	いきがけ;ゆきがけ		0	0	one's way; one's route
+背負い投げ	せおいなげ;しょいなげ;ぜおいなげ		1	0	seoi nage (judo); shoulder throw; back-carry throw
+外分泌	がいぶんぴつ;がいぶんぴ		0	0	external secretion
+玩味;翫味	がんみ		0	0	tasting; relishing; savouring; savoring|appreciation; enjoyment
+頑是無い;頑是ない	がんぜない	i	0	0	innocent; helpless
+頑愚	がんぐ		0	0	obstinate and foolish
+潅水;かん水;灌水	かんすい		0	0	sprinkling (water); watering (plants)
+灌木;潅木;かん木	かんぼく		0	0	bush; shrub
+灌漑用水;潅漑用水	かんがいようすい		0	0	irrigation water
+瓦全	がぜん		0	0	meaningless existence
+菌類学	きんるいがく		0	0	mycology
+菌類学者	きんるいがくしゃ		0	0	mycologist
+含羞	がんしゅう		0	0	shyness
+汲み分ける;酌み分ける	くみわける	1	0	0	to apportion drawn water; to ladle into separate containers|to show understanding
+合唱曲	がっしょうきょく		0	0	chorus
+合掌造り;合掌造	がっしょうづくり		0	0	traditional style of Japanese architecture with a steep thatched roof
+行人	こうじん		1	0	passer-by; traveler; traveller
+行文	こうぶん		0	0	writing (style)
+行水	ぎょうずい		0	0	tub bath; washing oneself in a tub; taking a bath in a washtub|cleaning oneself for religious purification; ablution
+雪平鍋;行平鍋	ゆきひらなべ		0	0	light-coloured ceramic cooking pan with a lid and short spout|aluminum saucepan with a handle (usu. wooden) and often with snowflake-style embossed pattern (aluminium)
+行く先	ゆくさき;いくさき		1	0	destination|whereabouts|future; prospects
+行在所	あんざいしょ		0	0	temporary lodging built to accommodate an Imperial visit
+行く行く	ゆくゆく		0	1	on the way; someday
+行き当たる;行き当る;行当たる;行当る	ゆきあたる;いきあたる	5	0	0	to hit; to run into; to light on; to strike into
+行状	ぎょうじょう		1	0	behavior; behaviour
+行き戻り	ゆきもどり		0	0	going and returning; divorced woman
+行きつ戻りつ	ゆきつもどりつ;いきつもどりつ		0	0	going up and down; going back and forth
+行金	こうきん		0	0	bank money
+行軍	こうぐん		1	0	march; marching
+行く春	ゆくはる		0	0	the fading of spring
+行政命令	ぎょうせいめいれい		0	0	administrative or executive order
+行政法	ぎょうせいほう		0	0	administrative law
+行宮	あんぐう		0	0	temporary lodging built to accommodate an Imperial visit
+行旅	こうりょ		0	0	traveling; travelling|traveler; traveller
+行き悩む;行悩む	ゆきなやむ;いきなやむ	5	0	0	to reach an impasse or deadlock
+行動半径	こうどうはんけい		0	0	radius of action; sphere of activity
+行きがかり;行き掛かり;行き掛り	いきがかり;ゆきがかり		0	0	(by force of) circumstances
+行雲流水	こううんりゅうすい		0	0	(metaphorically) floating with the tide
+行路	こうろ		0	0	one's course; one's path; one's road
+行路病者	こうろびょうしゃ		0	0	person fallen sick by the wayside
+行跡	ぎょうせき		0	0	behavior; behaviour
+行儀作法	ぎょうぎさほう		0	0	etiquette; good manners
+行賞	こうしょう		0	0	conferring of an award
+雅人	がじん		0	0	individual of taste
+雅文	がぶん		1	0	elegant (literary) style
+雅言	がげん		0	0	elegant words; refined diction
+愕然	がくぜん		0	0	astonished; shocked; amazed; astounded
+界標	かいひょう		0	0	boundary mark (on land or water)
+蝦蟇口;蟇口;がま口	がまぐち		0	0	purse with a metal clasp; handbag (with clasp); pouch (with clasp); coin purse (with clasp)
+幌馬車	ほろばしゃ		0	0	covered wagon; prairie schooner
+雌雄同体	しゆうどうたい		0	0	hermaphroditism
+雌雄同株	しゆうどうしゅ		0	0	monoecy; monoecism
+雌雄異体	しゆういたい		0	0	gonochorism; unisexualism
+雌雄異株	しゆういしゅ		0	0	dioecy; dioecism
+雌雄選択	しゆうせんたく		0	0	sexual selection
+雌雄鑑別	しゆうかんべつ		0	0	sexing (of chickens, silkworms, etc.)
+いやが上にも;弥が上にも;嫌が上にも	いやがうえにも		0	0	all the more
+弥縫策;彌縫策	びほうさく;びぼうさく		0	0	stopgap measure; temporary expedient
+題号	だいごう		0	0	title
+題字	だいじ		4	0	title lettering
+題言	だいげん		0	0	prefatory words; epigraph
+題画	だいが		0	0	poem or writings added to a picture or painting
+題意	だいい		0	0	meaning of a title (of a book, poem, etc.)|point of a question (on an exam, etc.)
+題辞	だいじ		0	0	prefatory words; epigraph
+題簽	だいせん		0	0	slip of paper bearing a book's title (pasted inside the book)
+背文字	せもじ		0	0	lettering on the spine of a book
+背戸	せど		0	0	back door; back entrance
+背日性	はいじつせい		0	0	negative heliotropism
+背任罪	はいにんざい		0	0	breach of trust
+背抜き	せぬき		0	0	unlined in the back
+背走	はいそう		0	0	running backwards|running with the head turned back
+背美鯨	せみくじら;セミクジラ		0	1	North Pacific right whale (Eubalaena japonica)
+背後関係	はいごかんけい		0	0	background (of a case, incident, etc.)
+背革;背皮	せがわ		0	0	back of a leatherbound book
+背約	はいやく		0	0	a broken promise; breaking one's word
+背高	せいたか		0	0	tallness; tall person
+背格好;背恰好	せいかっこう;せかっこう		0	0	stature; height; size; physique
+背教者	はいきょうしゃ		0	0	apostate; renegade
+背理;悖理	はいり		0	0	absurdity; irrationality
+背割;背割り	せわり		0	0	slicing a fish down its back|slit in the back of a garment|split in a piece of lumber (to prevent splitting when drying)
+背筋力	はいきんりょく		0	0	strength of one's back
+背開き	せびらき		0	0	slicing a fish down its back
+背馳	はいち		0	0	inconsistency; contradiction; disobedience
+背縫い	せぬい		0	0	back seam
+背鰭;背びれ	せびれ		0	0	dorsal fin
+背嚢	はいのう		0	0	knapsack
+軌条	きじょう		0	0	rail (of a railroad)
+軌間	きかん		0	0	(railroad) gauge
+双球菌	そうきゅうきん		0	0	diplococcus
+我利我利亡者	がりがりもうじゃ		0	0	greedy or grasping person
+雁字搦め;がんじ搦め;雁字がらめ	がんじがらめ		0	1	bound hand and foot; hedged in (e.g. by restrictions); immobile
+雁擬き	がんもどき;ガンモドキ		0	1	ganmodoki; fried tofu fritter made with vegetables
+岸頭	がんとう		0	0	shore; wharf
+害心	がいしん		0	0	evil intentions; malice
+害意	がいい		0	0	malice; malicious intent; intent to kill
+諫止;諌止	かんし		0	0	dissuasion
+諫死;諌死	かんし		0	0	committing suicide (to remonstrate or dissuade one's lord); preparing to die in an effort to dissuade one's lord
+諫言;諌言	かんげん		0	0	admonition; remonstrance; expostulation
+学才	がくさい		0	0	academic ability
+学士院	がくしいん		1	0	Japan Academy|learned society; academy; institute
+学士院賞	がくしいんしょう		0	0	Japan Academy award
+学友会	がくゆうかい		0	0	students' association; alumni association
+学生服	がくせいふく		0	0	school uniform
+学生割引;学生割引き;学生割り引き	がくせいわりびき		0	0	student discount
+学生帽	がくせいぼう		0	0	school cap
+学生運動	がくせいうんどう		0	0	student movement
+学外	がくがい		1	0	outside the school; outside the university; unaffiliated with the university; off-campus
+学用品	がくようひん		1	0	school supplies
+学芸会	がくげいかい		1	0	school arts festival
+学究的	がっきゅうてき		0	0	scholastic; academic
+学事	がくじ		1	0	educational affairs
+学制	がくせい		1	0	educational or school system
+学風	がくふう		0	0	academic traditions; academic school of thought; method of study
+学修	がくしゅう		0	0	study; learning
+学校医	がっこうい		0	0	school physician
+学校教育	がっこうきょういく		0	0	school education; formal education
+学校教育法	がっこうきょういくほう		0	0	School Education Law
+学校群制度	がっこうぐんせいど		0	0	school grouping system
+学術会議	がくじゅつかいぎ		1	0	Japan Science Council
+学窓	がくそう		0	0	school
+学務	がくむ		1	0	school affairs
+学報	がくほう		0	0	academic bulletin; school gazette
+学童保育	がくどうほいく		0	0	care of schoolchildren outside of school time
+学僕	がくぼく		0	0	working student
+学歴社会	がくれきしゃかい		0	0	academic meritocracy; education-conscious society; society that places (excessive) emphasis on academic records
+学徳	がくとく		0	0	learning and virtue
+学績	がくせき		0	0	school record; achievement
+学齢児童	がくれいじどう		0	0	children of school age
+学識経験者	がくしきけいけんしゃ		0	0	person of learning and experience
+学籍簿	がくせきぼ		0	0	(student's) record card; school register
+酌婦	しゃくふ		0	0	barmaid; waitress
+背黄青鸚哥	せきせいいんこ;セキセイインコ		0	1	budgerigar (Melopsittacus undulatus); common pet parakeet; shell parakeet; budgie
+綺羅星;煌星	きらぼし		0	0	glittering stars
+歌口	うたぐち		0	0	flute mouthpiece|poetic style
+歌会始め;歌会始	うたかいはじめ		1	0	annual New Year's poetry reading
+歌境	かきょう		0	0	mood of a poem; poet's mood when writing
+歌舞	かぶ		1	0	singing and dancing
+歌舞伎十八番	かぶきじゅうはちばん		0	0	repertoire of 18 kabuki plays
+慨世	がいせい		0	0	deploring the course of public events
+慨然	がいぜん		0	0	indignant; sorrowful|steadfast; determined
+概念的	がいねんてき		0	0	general; conceptual
+概念論	がいねんろん		0	0	conceptualism
+概則	がいそく		0	0	general rules or principles
+概算要求	がいさんようきゅう		0	0	request for budgetary appropriations
+凱風	がいふう		0	0	southerly wind
+凱旋将軍	がいせんしょうぐん		0	0	triumphant general
+画架座	がかざ		0	0	Pictor (constellation); the Easel
+画境	がきょう		0	0	feeling of a painting; atmosphere of a painting; mood of a painting|state of mind when painting; mood to paint
+街録	がいろく		0	0	(recorded) man-on-the-street interview
+街頭募金	がいとうぼきん		1	0	streetside fundraising
+街頭演説	がいとうえんぜつ		0	0	street oratory; soapbox speech
+街頭録音	がいとうろくおん		0	0	(recorded) man-on-the-street interview
+忌引き;忌引	きびき		0	0	absence from work (school) due to mourning
+忌み明け;忌明け	いみあけ;きあけ=忌明け		0	0	end of mourning
+里人	さとびと;りじん		0	0	villager; village folk; countryfolk
+里言葉;里ことば;里詞	さとことば		0	0	countryside dialect|sociolect or secret language used by prostitutes in red-light districts during the Edo period
+里神楽	さとかぐら		0	0	kagura performance held somewhere other than the imperial palace
+里程	りてい		0	0	mileage; distance
+里数	りすう		0	0	mileage; distance
+里親	さとおや		4	0	foster parent; foster parents|(pet) caretaker
+眼孔	がんこう		0	0	eye socket
+眼中	がんちゅう		1	0	(one's) consideration; (taking) notice; interest; attention|within the eye
+眼底	がんてい		1	0	fundus of the eye
+眼底出血	がんていしゅっけつ		0	0	hemorrhage in the fundus of the eye; hemorrhage in the eyeground
+眼前	がんぜん		1	0	before one's eyes
+眼高手低	がんこうしゅてい		0	0	able to criticize but not to create (criticise)
+眼帯	がんたい		0	0	eyepatch; eye pad
+眼病	がんびょう		0	0	eye disease
+眼疾	がんしつ		0	0	eye disease
+眼球銀行	がんきゅうぎんこう		0	0	eye bank
+眼窩;眼窠	がんか;がんわ=眼窩		0	0	eye socket; orbit
+眼精疲労	がんせいひろう		0	0	eyestrain
+眼瞼	がんけん		0	0	eyelid; palpebra
+月輪	げつりん;がつりん;がちりん		0	0	(full) moon; moon when it's round
+外人記者	がいじんきしゃ		0	0	foreign correspondent
+外人部隊	がいじんぶたい		0	0	Foreign Legion
+外人選手	がいじんせんしゅ		0	0	foreign athlete
+外力	がいりょく		0	0	external force
+外分	がいぶん		0	0	exterior division
+外出中	がいしゅつちゅう		0	0	while being out of the office or away from home
+外出嫌い	がいしゅつぎらい		0	0	homebody
+外史	がいし		0	0	unofficial history
+外字紙	がいじし		0	0	foreign-language newspaper
+外気圏	がいきけん		0	0	outer atmosphere
+外伝	がいでん		1	0	supplementary biography|anecdote; side story; spin-off
+外交文書	がいこうぶんしょ		0	0	diplomatic papers or documents
+外交員	がいこういん		1	0	canvasser; door-to-door salesman
+外交特権	がいこうとっけん		0	0	diplomatic immunity
+外交辞令	がいこうじれい		1	0	diplomatic turn of phrase; diplomatic language; tactful way of expressing something
+外地	がいち		0	0	overseas territories; outlying areas
+外在	がいざい		0	0	external
+外耳炎	がいじえん		0	0	otitis externa; inflammation of the outer ear
+外来者	がいらいしゃ		0	0	stranger; person from abroad
+外形的	がいけいてき		0	0	external; outward
+外材	がいざい		0	0	foreign or imported timber
+外事	がいじ		0	0	foreign affairs
+外国人登録法	がいこくじんとうろくほう		0	0	Alien Registration Law
+外国航路	がいこくこうろ		0	0	foreign route; ocean route
+外国郵便	がいこくゆうびん		0	0	mail from abroad; foreign mail; overseas mail
+外国債	がいこくさい		0	0	foreign loan; foreign debt; foreign bond
+外物	がいぶつ		0	0	external object; foreign matter
+外延	がいえん		0	0	extension; denotation
+外信部	がいしんぶ		0	0	foreign news desk
+外洋船	がいようせん		0	0	ocean-going ship
+外祖母	がいそぼ		0	0	maternal grandmother
+外食産業	がいしょくさんぎょう		0	0	food service industry
+外商	がいしょう		0	0	foreign merchant; foreign businessman; foreign company; foreign firm|out-of-store sales; calling on customers to take orders
+外商部	がいしょうぶ		0	0	out-of-store sales department
+外接円	がいせつえん		0	0	circumscribed circle
+外殻	がいかく		0	0	shell; crust
+外患	がいかん		0	0	external pressure; foreign threat
+外装	がいそう		1	0	exterior; packaging; cladding; armor (armour)
+外貨債	がいかさい		0	0	foreign currency bonds
+外貨準備高	がいかじゅんびだか		0	0	total amount of foreign currency reserves; foreign exchange reserves
+外貨預金	がいかよきん		0	0	foreign currency deposit
+外貨獲得	がいかかくとく		0	0	acquisition of foreign currency
+外港	がいこう		0	0	outer port for large city
+外資導入	がいしどうにゅう		0	0	introduction of foreign capital
+外構え;外構	そとがまえ;がいこう=外構		0	0	outward appearance (of a house); exterior|external structure (of a building; e.g. gate, fence, garage); exterior structure
+外貌	がいぼう		0	0	outward appearance
+外輪	がいりん;そとわ		0	0	outer ring; external ring|rim (of a wheel)|paddle wheel|out-toe walking; duck-footed walking
+外輪船	がいりんせん		0	0	paddle steamer
+崖崩れ;がけ崩れ	がけくずれ		0	0	landslide; landslip
+饌米	せんまい		0	0	offering of consecrated rice
+富士五湖	ふじごこ		0	0	the Five Lakes of Mt. Fuji
+富士壺;藤壺	ふじつぼ;フジツボ		0	1	acorn barnacle (Balanomorpha spp.)
+富士絹	ふじぎぬ		0	0	Fuji silk
+富士額	ふじびたい		0	0	widow's peak; hairline that grows to a point in the middle of the forehead
+富札	とみふだ		0	0	lottery ticket
+富有;冨有	ふゆう		0	0	rich; wealthy
+富岳;富嶽	ふがく		0	0	Mount Fuji; Mt. Fuji
+富国	ふこく		0	0	rich country; national enrichment
+富国強兵	ふこくきょうへい		1	0	enrich the country, strengthen the army (Meiji era government slogan)
+富家	ふか		0	0	wealthy family
+富裕税	ふゆうぜい		0	0	wealth tax; capital tax; equity tax
+富くじ;富籤	とみくじ		0	0	lottery
+経口避妊薬	けいこうひにんやく		0	0	oral contraceptives; the pill
+経水	けいすい		0	0	menstrual period
+経木	きょうぎ		0	0	paper-thin sheet of wood
+経世家	けいせいか		0	0	statesman
+経穴	けいけつ		0	0	acupuncture point
+経伝	けいでん		0	0	sacred texts
+経学	けいがく		1	0	Confucianism
+経国	けいこく		1	0	government; administration
+経師	きょうじ		0	0	scroll mounter; picture framer
+経師屋	きょうじや		0	0	scroll mounter; picture framer
+経書	けいしょ		0	0	classic Confucian writings
+経済人	けいざいじん		0	0	Homo economicus; economic human|financial expert; businessperson
+経済大国	けいざいたいこく		0	0	economic superpower; economic powerhouse
+経済水域	けいざいすいいき		0	0	economic waters or zone
+経済白書	けいざいはくしょ		0	0	economic white paper
+経済外交	けいざいがいこう		0	0	economic diplomacy
+経済体制	けいざいたいせい		0	0	economic system
+経済社会理事会	けいざいしゃかいりじかい		0	0	UN Economic and Social Council
+経済法	けいざいほう		0	0	economic law
+経済政策	けいざいせいさく		0	0	economic policy
+経済家	けいざいか		0	0	frugal person
+経済観念	けいざいかんねん		0	0	sense of economy
+経済闘争	けいざいとうそう		0	0	economic struggles
+経済欄	けいざいらん		0	0	(newspaper's) financial columns
+経帷子	きょうかたびら		0	0	white kimono in which dead person is dressed
+経堂	きょうどう		1	0	sutra library
+経産婦	けいさんぷ		0	0	woman who has given birth
+経営工学	けいえいこうがく		0	0	industrial engineering
+経営多角化	けいえいたかくか		0	0	diversification
+経営合理化	けいえいごうりか		0	0	streamlining of operations
+経営参加	けいえいさんか		0	0	labor participation in management (labour)
+経営費	けいえいひ		0	0	operating costs
+経営管理	けいえいかんり		0	0	business management
+経営権	けいえいけん		0	0	right of management
+経営難	けいえいなん		0	0	financial difficulties
+経綸	けいりん		0	0	governing; administration; state policy
+経験主義	けいけんしゅぎ		0	0	empiricism|judging things from personal experience
+経験的	けいけんてき		1	0	experiential; empirical; experimental
+経験科学	けいけんかがく		0	0	empirical science
+経験談	けいけんだん		0	0	story of one's experiences
+経験論	けいけんろん		0	0	empiricism
+嫌気生物	けんきせいぶつ		0	0	anaerobe
+嫌煙権	けんえんけん		0	0	non-smokers' rights; right for nonsmokers to not be exposed to smoking in public space
+嫌疑者	けんぎしゃ		0	0	suspect
+嵌め木細工	はめきざいく		0	0	inlaid woodwork
+嵌まり役;填まり役;はまり役;嵌り役;填り役	はまりやく		0	0	well-suited role
+はめ殺し;嵌め殺し	はめごろし;はめころし		0	0	fixed fitting (esp. window)
+翌々年;翌翌年	よくよくねん		0	0	two years later; year after next
+翌晩	よくばん		0	0	the following evening
+岩石学	がんせきがく		0	0	petrology
+岩脈	がんみゃく		0	0	dike
+岩窟;巌窟	がんくつ		0	0	cave; cavern
+岩漿	がんしょう		0	0	magma
+岩壁;巌壁	がんぺき		1	0	wall of rock; rock cliff; rock face
+がん細胞;ガン細胞;癌細胞	がんさいぼう=がん細胞,癌細胞;ガンさいぼう=ガン細胞		0	0	cancer cell
+癌遺伝子	がんいでんし		0	0	oncogene
+楽長	がくちょう		0	0	bandmaster; conductor
+楽屋落ち	がくやおち		0	0	shoptalk; matters incomprehensible to outsiders|inside joke; private joke
+楽屋話	がくやばなし		0	0	inside story; confidential talk
+楽音	がくおん		0	0	musical note
+楽節	がくせつ		0	0	musical passage or section
+楽器店	がっきてん		0	0	store selling musical instruments
+鵞口瘡;鵝口瘡	がこうそう		0	0	thrush (pediatric disease); aphtha; moniliasis
+忌み嫌う;忌嫌う	いみきらう	5	0	0	to detest; to abhor; to loathe
+経上がる	へあがる	5	0	0	to rise
+経巡る	へめぐる	5	0	0	to travel about
+富ます	とます	5	0	0	to enrich; to make wealthy
+翌春	よくしゅん		1	0	next spring
+行かずに済む	いかずにすむ	5	0	0	to need not go
+忌むべき	いむべき		0	0	abominable; detestable
+謡物;謡い物;歌い物	うたいもの		0	0	utai (noh chant) piece for recitation
+歌合戦	うたがっせん		0	0	singing matches
+歌の心	うたのこころ		0	0	spirit of a poem; true meaning of a poem
+歌の道	うたのみち		0	0	art of tanka poetry
+界磁極	かいじきょく		0	0	field pole
+該案	がいあん		0	0	the said proposal
+外囲	がいい		0	0	periphery; surroundings
+外縁	がいえん		0	0	brink; outer edge
+外交官補	がいこうかんほ		0	0	probationary diplomat
+外交の才	がいこうのさい		0	0	diplomatic talent
+外国勢	がいこくぜい		0	0	(group of) foreigners
+外姓	がいせい		0	0	mother's family name
+該問題	がいもんだい		0	0	the matter in question; the said problem
+害を及ぼす	がいをおよぼす	5	0	0	to cause harm (to)
+ガキ共;餓鬼ども;餓鬼共	ガキども=ガキ共;がきども=餓鬼ども,餓鬼共		0	1	damn kids
+学位を授ける	がくいをさずける	1	0	0	to award a degree
+学者ぶる;学者振る	がくしゃぶる	5	0	0	to be pedantic; to assume the air of a scholar
+学生崩れ	がくせいくずれ		0	0	degenerate ex-student
+学の独立	がくのどくりつ		0	0	freedom of learning
+楽譜台	がくふだい		0	0	music stand
+学問の奨め	がくもんのすすめ		0	0	encouragement of learning
+学問の徒	がくもんのと		0	0	scholar; student
+岳友会	がくゆうかい		0	0	mountaineering club
+岳麓	がくろく		0	0	foot of Mt Fuji
+学を修める	がくをおさめる	1	0	0	to pursue knowledge (one's studies)
+学を窮める	がくをきわめる	1	0	0	to study exhaustively
+学兄	がっけい		0	0	my learned friend
+学校用品	がっこうようひん		0	0	school requisites (supplies)
+合従	がっしょう		0	0	alliance (esp. originally of the Six Kingdoms against the Qin dynasty)
+がらくた市;我楽多市	がらくたいち		0	0	rummage sale
+柄にもなく;柄にも無く	がらにもなく		0	0	out of character; unlike one
+ガラの悪い;柄の悪い;がらの悪い	ガラのわるい=ガラの悪い;がらのわるい=柄の悪い,がらの悪い	i	0	0	ill-bred; vulgar; boorish
+柄物	がらもの		0	0	patterned cloth
+側の者	がわのもの		0	0	(one's) peers; people around one
+巌巌とした;巌々とした	がんがんとした		0	0	craggy; steep (as of a mountain)
+癌研	がんけん		0	0	cancer research|cancer research institute; cancer research center (centre)
+岩層	がんそう		0	0	rock formation
+含蓄のある	がんちくのある		0	0	significant; full of meaning; pregnant (with meaning); suggestive
+岩頭;巌頭	がんとう		0	0	top of a massive rock
+願をかける;願を掛ける;願を懸ける	がんをかける	1	0	0	to make a wish (to a god); to pray (for the fulfilment of a wish)
+眼をつける;眼を付ける;ガンを付ける	がんをつける=眼をつける,眼を付ける;ガンをつける=ガンを付ける	1	0	0	to fasten one's eye on (a person); to stare at
+忌が明ける	きがあける	1	0	0	to come out of mourning
+軌道船	きどうせん		0	0	orbiter
+忌服	きぶく;きふく		0	0	mourning
+経史	けいし		0	0	Chinese classics (ethics, politics, and history)
+経蔵	きょうぞう		0	0	scripture house
+経を念じる	きょうをねんじる	1	0	0	to chant a sutra
+行間を詰める	ぎょうかんをつめる	1	0	0	to closely space lines (on a page)
+行儀を直す	ぎょうぎをなおす	5	0	0	to mend one's manners
+行体	ぎょうたい		0	0	semicursive characters
+行中	ぎょうちゅう		0	0	in the middle of a line
+行を改める	ぎょうをあらためる	1	0	0	to start a new paragraph
+経協	けいきょう		0	0	management association; management conference; management institute
+経験を問わず	けいけんをとわず		0	0	no experience necessary
+経済戦	けいざいせん		0	0	economic war
+行務	こうむ		0	0	bank business
+之繞;辶;辵;⻌	しんにょう;しんにゅう		0	0	kanji "road" or "advance" radical (radical 162)
+背中を出す	せなかをだす	5	0	0	to bare one's back
+背中を流す	せなかをながす	5	0	0	to rinse one's back
+背の順	せのじゅん		0	0	order of height
+背を向ける	せをむける	1	0	0	to pretend not to see; to turn one's back on
+双の手	そうのて		0	0	both hands
+題詠	だいえい		0	0	poetry composed on a set theme
+題を付ける	だいをつける	1	0	0	to entitle
+富の分配	とみのぶんぱい		0	0	distribution of wealth
+富鉱	ふこう		0	0	rich ore
+富国強兵策	ふこくきょうへいさく		0	0	policy of increasing national prosperity and military power
+雌の狐;めすの狐	めすのきつね		0	0	bitch fox; vixen
+背圧	はいあつ		0	0	back pressure
+外客	がいきゃく;がいかく		0	0	foreign visitor; foreign guest
+	ガントレット;ゴーントレット		0	0	gauntlet
+外的根拠	がいてきこんきょ		0	0	external ground
+顔着	がんちゃく		0	0	face plant; landing on one's face
+	ガスクロ		0	0	gas chromatography
+	がや;ガヤ		0	0	background chatter on a film, TV show, etc.; walla; rhubard|extras; background actors
+	ガンバリズム		0	0	attitude that one must keep going no matter what
+	ガンプラ		0	0	Gundam plastic models
+	ガソリンカー;ガソリン・カー		0	0	gasoline engine car; petrol engine car
+	ガラスウール;ガラス・ウール		0	0	glass wool
+	がじゃまめ		0	0	peanut brittle
+歌劇場	かげきじょう		0	0	opera house
+歌唱力	かしょうりょく		0	0	one's skill as a singer
+界面活性剤	かいめんかっせいざい		0	0	surfactant
+外交交渉	がいこうこうしょう		0	0	diplomatic negotiations; negotiations through diplomatic channels
+外国旅行	がいこくりょこう		0	0	foreign travel; overseas trip
+学園都市	がくえんとし		0	0	university town; college town
+学園紛争	がくえんふんそう		0	0	campus dispute; campus strife
+学科試験	がっかしけん		0	0	examination in an academic subject
+学級委員	がっきゅういいん		0	0	class representative
+学級閉鎖	がっきゅうへいさ		0	0	temporary closing of classes
+学業成績	がくぎょうせいせき		0	0	school record; scholastic performance
+学芸員	がくげいいん		0	0	curator (e.g. museum)
+学芸大学	がくげいだいがく		0	0	liberal arts college; teachers' college
+学校給食	がっこうきゅうしょく		0	0	school lunch
+学校新聞	がっこうしんぶん		0	0	school paper
+学校生活	がっこうせいかつ		0	0	school life
+学習辞典	がくしゅうじてん		0	0	learner's dictionary
+学習能力	がくしゅうのうりょく		0	0	learning ability
+学習理論	がくしゅうりろん		0	0	learning theory
+学術雑誌	がくじゅつざっし		0	0	learned (scientific) journal
+学術団体	がくじゅつだんたい		0	0	academic society; learned body (society)
+学術論文	がくじゅつろんぶん		0	0	treatise; monograph; study; paper (scientific, technical)
+学生課	がくせいか		0	0	student affairs office
+学生自治会	がくせいじちかい		0	0	student body; student council
+学生生活	がくせいせいかつ		0	0	student (college) life
+学生部長	がくせいぶちょう		0	0	dean of students
+学年末	がくねんまつ		0	0	end of school year
+含有率	がんゆうりつ		0	0	content by percentage
+軌道修正	きどうしゅうせい		0	0	course correction; trajectory change; orbital adjustment
+経口投与	けいこうとうよ		0	0	(doses for) oral administration
+経済原論	けいざいげんろん		0	0	principles of economics
+経済面	けいざいめん		0	0	financial page (of newspaper)|financial aspects; economic front
+経済問題	けいざいもんだい		0	0	economic problem
+経費節約	けいひせつやく		0	0	curtailment of expenditure; financial retrenchment
+嫌煙運動	けんえんうんどう		0	0	anti-smoking campaign
+行為者	こういしゃ		0	0	doer; performer (of a deed); perpetrator
+行楽客	こうらくきゃく		0	0	tourist; vacationer; vacationist; holidaymaker
+行商人	ぎょうしょうにん		0	0	peddler; pedlar; hawker
+行政学	ぎょうせいがく		0	0	public administration
+行政管理庁	ぎょうせいかんりちょう		1	0	Administrative Management Agency
+行政指導	ぎょうせいしどう		0	0	administrative guidance
+行政書士	ぎょうせいしょし		1	0	administrative scrivener; notary public; paralegal qualified to prepare legal documents on administrative matters, e.g. immigration
+行動科学	こうどうかがく		0	0	behavioral science; behavioural science
+合奏団	がっそうだん		0	0	ensemble
+背面飛行	はいめんひこう		0	0	inverted flight
+頑張って	がんばって		5	1	do your best; go for it; hang in there; keep at it
+背黒鰺刺	せぐろあじさし		0	0	sooty tern
+ガリ版;がり版	ガリばん=ガリ版;がりばん=がり版		0	0	mimeograph
+界雷	かいらい		0	0	frontal thunderstorm
+外項	がいこう		0	0	outer term
+外報	がいほう		0	0	foreign news; foreign telegram
+街宣車	がいせんしゃ		4	0	(right-wing) propaganda truck
+捌け	はけ		0	1	drainage; draining|sales
+葉鶏頭;雁来紅	はげいとう;がんらいこう=雁来紅		0	0	tampala; Joseph's coat; Amaranthus tricolor
+学	がく		5	0	learning; scholarship; study; erudition|study of ...; -ology; -ics
+楽句	がっく		0	0	phrase
+願	がん		5	0	prayer; wish; vow
+菌	きん		5	0	fungus|germ; bacterium; bacillus
+経	きょう		5	0	sutra; Buddhist scriptures
+槌	つち		1	0	hammer; mallet; sledge(hammer); gavel
+ガーター編み	ガーターあみ		0	0	garter stitch
+ガザ地区	ガザちく		0	0	Gaza Strip
+ガス液	ガスえき		0	0	gas liquor
+ガス化学工業	ガスかがくこうぎょう		0	0	gas chemical industry
+ガス壊疽	ガスえそ		0	0	gas gangrene
+ガス管	ガスかん		0	0	gas pipe; gas tube
+ガス機関	ガスきかん		0	0	gas engine
+ガス交換	ガスこうかん		0	0	gas exchange
+ガス糸	ガスいと		0	0	gassed yarn
+ガス銃	ガスじゅう		0	0	gas gun; tear gas gun
+ガス状星雲	ガスじょうせいうん		0	0	gaseous nebula
+ガス弾	ガスだん		0	0	gas bomb
+ガス中毒	ガスちゅうどく		0	0	gas poisoning
+ガス田	ガスでん		0	0	gas field
+ガス灯;瓦斯灯;ガス燈;瓦斯燈	ガスとう		0	0	gas light; gas lamp
+ガス突出	ガスとっしゅつ		0	0	outburst of gas
+ガス分析	ガスぶんせき		0	0	gas analysis
+ガス溶接	ガスようせつ		0	0	gas welding
+ガス冷却炉	ガスれいきゃくろ		0	0	gas-cooled reactor
+ガス漏れ警報器	ガスもれけいほうき		0	0	gas leak sensor
+ガス焜炉	ガスこんろ;ガスコンロ		0	1	gas stove; gas cooker; gas range
+ガラス絵	ガラスえ		0	0	picture painted on glass; stained glass
+ガラス工芸	ガラスこうげい		0	0	glasswork
+ガラス細工;硝子細工	ガラスざいく		0	0	glasswork
+ガラス障子	ガラスしょうじ		0	0	glazed sliding door
+ガラス切り	ガラスきり		0	0	glass cutter
+ガラス繊維	ガラスせんい		0	0	glass fiber; glass fibre
+ガラス窓	ガラスまど		0	0	glass window
+ガラパゴス小羽鵜	ガラパゴスこばねう		0	0	flightless cormorant; Galapagos cormorant
+ガリウム砒素半導体;ガリウムひ素半導体	ガリウムひそはんどうたい		0	0	gallium arsenide semiconductor
+ガリレイ衛星;ガリレオ衛星	ガリレイえいせい=ガリレイ衛星;ガリレオえいせい=ガリレオ衛星		0	0	Galilean moons (four largest moons of Jupiter); Galilean satellites
+ガリレイ式望遠鏡	ガリレイしきぼうえんきょう		0	0	Galilean telescope
+ガロア理論	ガロアりろん		0	0	Galois theory
+ゴム靴;ガム靴	ゴムぐつ=ゴム靴;ガムぐつ=ガム靴		0	0	rubber shoes; rubber boots; wellingtons
+我見	がけん		0	0	selfish mind
+牙関緊急	がかんきんきゅう		0	0	trismus; lockjaw
+画学生	ががくせい		0	0	art student
+画業	がぎょう		1	0	painting (as a profession); being a painter|achievements as a painter; one's works
+画趣	がしゅ		0	0	picturesqueness
+画像診断	がぞうしんだん		0	0	image diagnosis
+画眉	がび		0	0	penciling eyebrows
+画法幾何学	がほうきかがく		0	0	descriptive geometry
+芽条変異	がじょうへんい		0	0	bud mutation; bud sport
+賀する	がする	s	0	0	to congratulate
+賀慶	がけい		0	0	congratulation
+界磁石	かいじしゃく		0	0	field magnet
+界面化学	かいめんかがく		0	0	surface chemistry
+界面活性	かいめんかっせい		0	0	surface active
+界面現象	かいめんげんしょう		0	0	interfacial phenomenon; surface phenomenon
+芥子粒;ケシ粒;けし粒;罌粟粒	けしつぶ=芥子粒,けし粒,罌粟粒;ケシつぶ=ケシ粒		0	0	poppy seed|pinhead-like; small as ants
+外陰炎	がいいんえん		0	0	vulvitis
+外貨換算	がいかかんさん		0	0	foreign currency translation
+外貨建て;外貨建	がいかだて		0	0	foreign-currency (denomination, etc.); non-yen
+外気浴	がいきよく		0	0	air bath
+外交使節	がいこうしせつ		0	0	diplomat
+外航船	がいこうせん		0	0	ocean-going ship
+外国為替管理法	がいこくかわせかんりほう		0	0	Foreign Exchange Control Law
+外国為替銀行	がいこくかわせぎんこう		0	0	foreign exchange bank
+外国為替公認銀行	がいこくかわせこうにんぎんこう		0	0	authorized foreign exchange bank; authorised foreign exchange bank
+外国為替市場	がいこくかわせしじょう		0	0	foreign exchange market
+外国為替相場	がいこくかわせそうば		0	0	rate of foreign exchange
+外国税額控除	がいこくぜいがくこうじょ		0	0	foreign tax amount reduction
+外国法	がいこくほう		0	0	foreign law
+外国法人	がいこくほうじん		0	0	foreign corporation
+外国郵便為替	がいこくゆうびんかわせ		0	0	foreign postal money order
+外骨格	がいこっかく		0	0	exoskeleton
+外婚	がいこん		0	0	exogamy
+外車船	がいしゃせん		0	0	paddle steamer
+外出血	がいしゅっけつ		0	0	bleeding
+外書	がいしょ		0	0	foreign book; foreign books|non-Buddhist writings
+外傷神経症	がいしょうしんけいしょう		0	0	neurosis brought about by external trauma; traumatic neurosis; accident neurosis
+外傷性癲癇	がいしょうせいてんかん		0	0	traumatic epilepsy
+外傷的体験	がいしょうてきたいけん		0	0	traumatic experience
+外人記者クラブ	がいじんきしゃクラブ		0	0	foreign correspondents' club
+外陣	げじん;がいじん		0	0	outer sanctum; nave; transept
+外性器	がいせいき		0	0	external genitals
+外套眼	がいとうがん		0	0	mantle eye
+外套膜	がいとうまく		0	0	mantle (of an invertebrate)
+外乳	がいにゅう		0	0	perisperm
+外燃機関	がいねんきかん		0	0	external combustion engine
+外販	がいはん		0	0	outside sales; external sales
+外賓	がいひん		0	0	foreign guest
+外部監査	がいぶかんさ		0	0	external audit
+外部寄生	がいぶきせい		0	0	ectoparasitism
+外部経済	がいぶけいざい		0	0	external economies
+外部労働市場	がいぶろうどうしじょう		0	0	external labor market; external labour market
+外務員	がいむいん		1	0	canvasser
+外憂	がいゆう		0	0	external troubles; foreign threat
+外惑星	がいわくせい		0	0	outer planet
+外胚葉	がいはいよう		0	0	ectoderm
+害獣	がいじゅう		0	0	harmful animal
+崖道	がけみち		0	0	path along a cliff
+概日リズム	がいじつリズム		0	0	circadian rhythm
+蓋果	がいか		0	0	pyxidium
+蓋然	がいぜん		0	0	probability
+学校行事	がっこうぎょうじ		0	0	school event
+学校保健	がっこうほけん		0	0	school health
+学資保険	がくしほけん		0	0	educational endowment insurance
+学習机	がくしゅうづくえ		0	0	writing desk
+岳人	がくじん		0	0	alpinist; mountaineer
+額面株	がくめんかぶ		0	0	par value stock
+顎関節	がくかんせつ		0	0	jaw joint; temporomandibular joint; TMJ
+我楽多;瓦落多	がらくた;ガラクタ		0	1	junk; rubbish; trash; garbage
+	ガンナー		0	0	gunner
+経済産業省	けいざいさんぎょうしょう		0	0	Ministry of Economy, Trade and Industry; METI
+外銀	がいぎん		0	0	foreign bank
+賀春	がしゅん		0	0	New Year greeting
+ガリバー商品	ガリバーしょうひん		0	0	outstanding product; market leader
+題する	だいする	s	4	0	to be titled (e.g. a book); to be named
+	がさつ;ガサツ		0	0	crude; unrefined; coarse; rough|ill-mannered; rude; insensitive; tactless
+我慢強い;がまん強い	がまんづよい	i	0	0	(very) patient; persevering
+	ガスパイプライン;ガス・パイプライン		0	0	gas pipeline
+外交チャンネル	がいこうチャンネル		0	0	diplomatic channel
+外交活動	がいこうかつどう		0	0	diplomatic activity
+外交政策	がいこうせいさく		0	0	foreign policy
+外国人投資家	がいこくじんとうしか		0	0	foreign investor
+外国人労働者	がいこくじんろうどうしゃ		0	0	foreign worker
+概算要求基準	がいさんようきゅうきじゅん		0	0	budgetary request guidelines; ceiling for budget requests
+街頭犯罪	がいとうはんざい		0	0	street crime
+学習障害	がくしゅうしょうがい		0	0	learning disability
+額面超過額	がくめんちょうかがく		0	0	premium
+経営コンサルタント	けいえいコンサルタント		0	0	management consultancy
+経営方針	けいえいほうしん		0	0	management policies
+経済システム	けいざいシステム		0	0	economic system
+経済スパイ	けいざいスパイ		0	0	economic espionage
+経済データ	けいざいデータ		0	0	economic data
+経済バブル	けいざいバブル		0	0	economic bubble
+経済モデル	けいざいモデル		0	0	economy model
+経済運営	けいざいうんえい		0	0	economic management
+経済環境	けいざいかんきょう		0	0	economic environment
+経済危機	けいざいきき		0	0	economic crisis
+経済競争力	けいざいきょうそうりょく		0	0	economic competitiveness
+経済指数	けいざいしすう		0	0	economic index
+経済指標	けいざいしひょう		0	0	economic indicator
+経済情勢	けいざいじょうせい		0	0	economic climate
+経済生産高	けいざいせいさんだか		0	0	economic output
+経済戦略会議	けいざいせんりゃくかいぎ		0	0	Economic Strategy Council
+経済対策	けいざいたいさく		0	0	economic measure
+経済的痛み	けいざいてきいたみ		0	0	economic pain
+経済的要因	けいざいてきよういん		0	0	economic factor
+経済統計	けいざいとうけい		0	0	economic statistics
+経済分析	けいざいぶんせき		0	0	economic assessment
+経済崩壊	けいざいほうかい		0	0	economic collapse; economic meltdown
+経済予測	けいざいよそく		0	0	economic forecast
+経常黒字	けいじょうくろじ		0	0	current account surplus
+嫌煙活動家	けんえんかつどうか		0	0	antismoking activist
+行動障害	こうどうしょうがい		0	0	behavioral disorder; behavioural disorder
+行動療法	こうどうりょうほう		0	0	behavioural therapy (behavioral)
+合併会社	がっぺいかいしゃ		0	0	combined company; merged company
+合併活動	がっぺいかつどう		0	0	merger activity
+合併企業	がっぺいきぎょう		0	0	merged company
+合併比率	がっぺいひりつ		0	0	merger ratio
+双極性障害	そうきょくせいしょうがい		0	0	bipolar disorder
+双方向テレビ	そうほうこうテレビ		0	0	interactive television
+双方向番組	そうほうこうばんぐみ		0	0	interactive program; interactive programme
+	ガシャン;ガッシャン;がしゃん;がっしゃん		0	0	crash; smash; crunch; bang
+	ガスタンク;ガス・タンク		0	0	gas tank; gasholder; gasometer
+	ガター;ガタ		0	0	gutter
+	ガツン;がつん		0	0	klop; klunk; whonk; crash|with a heavy impact; forcibly
+ガーンジー島	ガーンジーとう		0	0	Guernsey (island)
+歌いまくる;歌い捲る	うたいまくる	5	0	0	to sing energetically; to sing with abandon
+崖っぷち;崖っ縁;崖縁	がけっぷち=崖っぷち,崖っ縁;がけぷち=崖縁;がけぶち=崖縁		0	0	cliff edge; edge of a precipice|perilous position; critical moment; brink
+外資系	がいしけい		0	0	foreign capital group; foreign company
+蝤蛑	がざみ;かざみ;がさみ;がざめ;ガザミ		0	1	swimming crab (Portunus trituberculatus)
+	ガーナ		0	0	Ghana
+	がかる	5	0	0	to appear ...; to look like ...; to seem ...|to have a trace of; to be tinged with
+	ガクンと;がくんと		0	0	suddenly; with a jerk
+	がたつく	5	0	0	to rattle; to be bumpy; to be shaky; to be unsteady
+	がぶり		0	0	emphatically (bite, gulp, chew, etc.)
+	がめつい	i	0	0	greedy; grasping; tightfisted; predatory (e.g. business)
+搦み;絡み	がらみ		0	1	about; concerning; related to; -ish
+	がらり;ガラリ		0	0	loudly (flinging open a door); with a clatter; with a rattle|with a crash (e.g. of a falling structure)|completely (change); utterly; totally; suddenly|louvre window (door, vent, etc.)
+学習参考書	がくしゅうさんこうしょ		0	0	study reference; study-aid book
+学参	がくさん		0	0	study reference; study-aid book
+闌;酣	たけなわ		0	1	height (of summer, party, etc.); (in) full swing
+蹌踉ける;蹣跚ける	よろける	1	0	1	to stagger; to stumble
+	ガボン		0	0	Gabon
+ガボン共和国	ガボンきょうわこく		0	0	Gabonese Republic
+	ガイアナ		0	0	Guyana
+ガイアナ協同共和国	ガイアナきょうどうきょうわこく		0	0	Co-operative Republic of Guyana
+ガンビア共和国	ガンビアきょうわこく		0	0	Republic of The Gambia
+ガーナ共和国	ガーナきょうわこく		0	0	Republic of Ghana
+行き違う	ゆきちがう;いきちがう	5	0	0	to cross (each other); to pass (each other)|to misunderstand; to go amiss
+双方向	そうほうこう		0	0	two-way; bidirectional; interactive
+背もたれ;背凭れ	せもたれ		0	0	back (of a chair)
+経伺	けいし		0	0	asking for instructions; consulting and obtaining approval
+	ガシャポン;ガチャポン		0	0	capsule-toy vending machine; machine-vended capsule toy
+経絡	けいらく		0	0	meridian (e.g. in acupuncture); channel; one of the lines connecting vital points in the body|thread of connection; chain of reasoning
+背水の陣	はいすいのじん		0	0	fighting with one's back to the wall; having burnt one's bridges; last stand; from strategy of general Han Xin in the Battle of Jingxing
+凌遅	りょうち		0	0	lingchi; death by a thousand cuts; slow torture by slicing off parts of the body
+行き始める	いきはじめる	1	0	0	to get going; to start off
+勝ち	がち		0	1	apt to (do); liable to; prone to; inclined to|predominantly; mostly; having lots of|... reaps the rewards; ... takes the prize; ... wins
+経たぬうちに;経たぬ内に	たたぬうちに		0	0	before ... days (months, etc.)
+柄にも無い;柄にもない	がらにもない	i	0	0	out of character; unlike one
+が早いか	がはやいか		0	0	no sooner ... than ...; hardly ... when ...; as soon as
+	がてら		0	0	on the same occasion; at the same time; coincidentally; along with
+填まり込む;填り込む;はまり込む;嵌まり込む;嵌り込む;填まりこむ	はまりこむ	5	0	0	to get stuck in; to be mired in|to be addicted to
+里山	さとやま		0	0	undeveloped woodland near populated area|settlement pattern of living in upland valleys and cultivating lower slopes
+外妾	がいしょう		0	0	foreigner's mistress
+経財相	きょうざいそう		0	0	Minister for Economics and Finance
+外適応	がいてきおう		0	0	exaptation
+外積	がいせき		0	0	cross product; vector product; outer product
+行ってきます;行って来ます;いって来ます	いってきます		3	0	I'm off; see you later
+経常収益	けいじょうしゅうえき		0	0	ordinary revenue; recurring income; income before tax
+	ガイドメロディ;ガイド・メロディ		0	0	guide melody (karaoke melody to help the singer hold the tune)
+両差し;双差し;諸差し	もろざし		0	0	deep double underarm grip which prevents the opponent from grabbing the belt
+行司溜;行司溜り	ぎょうじだまり		0	0	referee's waiting place
+学生横綱	がくせいよこづな		0	0	university amateur champion
+がぶり寄り	がぶりより		0	0	pushing the opponent with the torso
+翌檜;翌桧;羅漢柏	あすなろ;らかんはく=羅漢柏;アスナロ		0	1	hiba false arborvitae (species of cypress, Thujopsis dolabrata)
+歌物;唄物	うたもの		0	0	an utai (noh chant) piece for recitation|accompanied singing in which the singing is emphasized over the instrumental part (emphasised)
+	ガバナンス		0	0	governance (esp. corporate)
+がつんと言う	がつんという	5	0	0	to tell a person (something) emphatically; to let a person have it
+牙龍;牙竜	がりゅう		0	0	dragon's fang
+行政紙削減法	ぎょうせいしさくげんほう		0	0	Government Paperwork Elimination Act (USA)
+行動変容	こうどうへんよう		0	0	behavior modification
+	が		3	0	indicates sentence subject (occasionally object)|indicates possessive (esp. in literary expressions)|but; however; still; and|regardless of; whether (or not)
+外端	がいたん		0	0	outer edge; outer end
+外剛内柔	がいごうないじゅう		0	0	being tough on the outside but soft at heart; a faint-hearted person pretending to be brave
+街談巷説	がいだんこうせつ		0	0	street gossips and idle rumors
+鎧袖一触	がいしゅういっしょく		0	0	(beating someone) hands down; with a single blow
+眼光紙背	がんこうしはい		0	0	reading between the lines
+眼光炯々;眼光炯炯	がんこうけいけい		0	0	having piercing eyes; eagle-eyed; having a penetrating insight (into)
+頑固一徹	がんこいってつ		0	0	stubborn; obstinate; sticking to one's views or decisions
+頑迷固陋	がんめいころう		0	0	obstinate; stubborn; hard-headed; being incapable of making sound judgments because of a narrow, inflexible and obstinate mentality
+経世済民	けいせいさいみん		0	0	governing a nation and providing relief to people
+行楽日和	こうらくびより		0	0	ideal weather for an outing
+雌伏雄飛	しふくゆうひ		0	0	biding one's time building up strength till finally grasping an opportunity to launch out and flourish
+	ガーニッシュ		0	0	garnish; (automotive) trim
+掛かり;掛り	がかり		0	0	taking a quantity (of time, people, etc.)|similar to ...|dependent on ...; reliant on ...|while ...; when ...; in the midst of ...
+行き会う;行会う;行き逢う;行き合う;行逢う	いきあう;ゆきあう	5	0	0	to meet somebody by chance; to happen upon
+行き当たりばったり;行きあたりばったり;行き当りばったり	いきあたりばったり;ゆきあたりばったり		0	0	random; by chance; haphazard; hit-or-miss
+行き所;行所	いきどころ;ゆきどころ		0	0	place to go; destination
+諫め;諌め;禁め	いさめ		0	0	remonstrance; remonstration; admonition; protest
+外板	がいはん		0	0	panels, planks or plating on the hull of a ship or aircraft
+経済学者	けいざいがくしゃ		0	0	economist
+外遊中	がいゆうちゅう		0	0	absent overseas
+外交史	がいこうし		0	0	history of diplomacy; history of foreign policy
+外国生活	がいこくせいかつ		0	0	life in a foreign country; living abroad
+	ガオー		0	0	roar; sound made by monsters
+	ガーガー;がーがー;ガアガア;があがあ		0	0	quacking; cackling; gaggling; croaking|loudly (snore, complain, argue, etc.); noisily|with a buzzing sound (e.g. speaker); with a crackling sound
+外交手腕	がいこうしゅわん		0	0	diplomatic finesse; skill(s) in diplomacy
+慨世憂国	がいせいゆうこく		0	0	worrying about the conditions of the country out of sheer patriotism
+凱旋公演	がいせんこうえん		0	0	performance given after a successful tour abroad
+街談巷語	がいだんこうご		0	0	street gossips and idle rumors; hearsay
+該当事項	がいとうじこう		0	0	relevant items; applicable items
+学業不振	がくぎょうふしん		0	0	poor academic performance; underachievement
+学士入学	がくしにゅうがく		0	0	admission of university graduates to an undergraduate program
+学者バカ;学者馬鹿;学者ばか	がくしゃバカ=学者バカ;がくしゃばか=学者馬鹿,学者ばか		0	0	person who is book smart but lacking in common sense; person who is book smart but street dumb
+学生気質	がくせいかたぎ		0	0	student temperament; students' way of thinking
+学閥意識	がくばついしき		0	0	strong feelings of loyalty to one's old school; the old school tie
+学歴詐称	がくれきさしょう		0	0	false statement (misrepresentation) of one's academic career
+学歴偏重	がくれきへんちょう		0	0	overstressing academic background
+餓死寸前	がしすんぜん		0	0	being on the verge of starvation; being about to starve
+雅俗折衷	がぞくせっちゅう		0	0	blending of the classical and colloquial styles
+画蛇添足	がだてんそく		0	0	making an unnecessary addition (to); gilding the lily
+合掌礼拝	がっしょうらいはい		0	0	join one's hands in prayer; pray with (the palms of) one's hands together
+歌舞音曲	かぶおんきょく		0	0	public music and dancing; performance of song and dance entertainment
+歌舞伎者;傾奇者;かぶき者	かぶきもの		0	0	dandy; peacock; early-17th-century equivalent of present-day yakuza; Edo-period eccentric who attracted public attention with their eye-catching clothes, peculiar hairstyle, and weird behavior
+臥竜鳳雛	がりょうほうすう		0	0	gifted young person who shows much promise; unrecognized genius; great person whose talent is hidden under a bushel
+頑健無比	がんけんむひ		0	0	being of very robust health
+頑固親父	がんこおやじ		0	0	stubborn (obstinate) father; pig-headed old man
+玩物喪志	がんぶつそうし		0	0	forgetting one's serious objectives by becoming engrossed in trivial pursuits; being distracted by trivial objects and losing sight of one's original goal
+顔面紅潮	がんめんこうちょう		0	0	one's face turning red; with a flush on one's face
+顔面蒼白	がんめんそうはく		0	0	one's face turning pale (ashen); the color being drained from one's face
+行儀見習い;行儀見習	ぎょうぎみならい		0	0	learning good manners through apprenticeship (to an upper-class family)
+行商稼業	ぎょうしょうかぎょう		0	0	the peddling trade
+行政手腕	ぎょうせいしゅわん		0	0	skill at administration; one's administrative skills
+経国済民	けいこくさいみん		0	0	governing a nation and providing relief to people
+経歴詐称	けいれきさしょう		0	0	misrepresentation (falsification) of one's past record (personal history)
+行動原理	こうどうげんり		0	0	behavioral principle; principle (value) governing one's conduct
+背反行為	はいはんこうい		0	0	act of disobedience (betrayal); violation; breach; infraction
+富貴栄華	ふうきえいが		0	0	wealth, rank, and arrogant splendor
+富貴浮雲	ふうきふうん		0	0	Riches and honors are as fleeting as floating clouds; Fortune and fame are here today, gone tomorrow
+経営面	けいえいめん		0	0	management aspects (of business)
+経産省	けいさんしょう		0	0	Ministry of Economy, Trade and Industry; METI
+題名なし;題名無し	だいめいなし		0	0	untitled
+該氏	がいし		0	0	the said person; the target (person)
+経産	けいさん		0	0	parity; having borne children|parous
+外交術	がいこうじゅつ		0	0	diplomacy; state-craft
+行きつけ;行き付け;行付け	いきつけ;ゆきつけ		0	0	regular; usual; favourite; favorite
+	ガセネタ;がせネタ;がせねた		0	0	faked information; bogus intelligence; disinformation
+背黒ジャッカル	せぐろジャッカル		0	0	black-backed jackal (carnivore, Canis mesomelas)
+顔射;顔謝	がんしゃ		0	0	ejaculation onto partner's face
+長ける;闌ける	たける	1	0	0	to excel at; to be proficient at|to grow old|to ripen|to rise high (e.g. the sun)
+該	がい		0	0	said; matter in question
+翌	よく		0	0	the following; next
+	がせ;ガセ		0	0	fake; something false; sham; deception
+	ガムテ		0	0	packing tape
+外挿;外そう	がいそう		0	0	extrapolation
+莢迷	がまずみ;ガマズミ		0	1	linden arrowwood (Viburnum dilatatum); Japanese bush cranberry
+行動学	こうどうがく		0	0	ethology
+形	かた;がた		0	0	shape; appearance|collateral|obverse of an old "zeni" coin
+学ラン;学らん;学蘭	がくラン=学ラン;がくらん=学らん,学蘭		0	0	school uniform for boys, often with stand-up collar, long jacket and loose trousers
+学務課	がくむか		0	0	school affairs division
+	ガシガシ;がしがし		3	0	boisterously; roughly; briskly
+	がっつく	5	0	0	to be greedy; to devour greedily
+外国産	がいこくさん		0	0	foreign (product, esp. agricultural); of foreign manufacture
+	ガッシュ;グワッシュ		0	0	gash|gush|gouache
+ガンマ線;γ線	ガンマせん		0	0	gamma rays
+概して言えば	がいしていえば		0	0	generally speaking; all in all; in general
+	ガタがくる;がたがくる	k	0	0	to show one's age (e.g. to start creaking at the joints); to wear out (e.g. machinery)
+	がたぴし		0	0	rattle; rattling sound
+眼福	がんぷく		0	0	a sight for sore eyes; seeing something beautiful or precious
+雁首をそろえる;雁首を揃える;がん首をそろえる	がんくびをそろえる	1	0	0	to sit silently at a meeting
+雁首揃える;雁首そろえる;がん首そろえる	がんくびそろえる	1	0	0	to sit silently at a meeting
+岩塊	がんかい		0	0	mass of rock; rock lump; block
+我慢汁;ガマン汁;がまん汁	がまんじる=我慢汁,がまん汁;ガマンじる=ガマン汁		0	0	pre-ejaculate; pre-ejaculatory fluid; Cowper's fluid; pre-cum
+頑張り屋;がんばり屋	がんばりや		0	0	someone who battles on in difficult circumstances
+背に腹はかえられない;背に腹は替えられない;背に腹は代えられない;背に腹は変えられない	せにはらはかえられない		0	0	you can't make an omelet without breaking eggs; you can't solve a problem without making some sacrifice
+	ガタイ;がたい		0	0	body build
+行者忍辱;行者葫	ぎょうじゃにんにく;ギョウジャニンニク		0	1	Alpine leek (Allium victorialis var. platyphyllum)
+外国貿易	がいこくぼうえき		0	0	foreign trade; external trade
+ガタ落ち;がた落ち	ガタおち=ガタ落ち;がたおち=がた落ち		0	0	sharp drop; plunge; nosedive; slump
+富士山頂	ふじさんちょう		0	0	summit of Mt. Fuji; peak of Mt. Fuji
+界	かい		0	0	community; circles; world|kingdom|erathem|field (electrical)|border; boundary; division
+岩盤浴	がんばんよく		0	0	stone sauna; facility where one rests on towels laid on a slab of heated natural rock
+経済通貨同盟	けいざいつうかどうめい		0	0	(European) Economic and Monetary Union; EMU
+経机	きょうづくえ		0	0	sutra-reading desk
+岩板	がんばん		0	0	rock plate
+	ガスストーブ;ガス・ストーブ		0	0	gas heater; gas fire
+	ガスヒーポン;ガス・ヒーポン		0	0	gas heat pump
+行ってらっしゃい	いってらっしゃい		3	1	have a good day; take care; see you
+	がさっ;ガサッ		0	0	with a swoosh; at one fell swoop
+害者	がいしゃ		0	0	victim (of a crime, esp. murder)
+外事課	がいじか		0	0	foreign affairs section
+外字新聞	がいじしんぶん		0	0	foreign-language newspaper
+外挿法	がいそうほう		0	0	extrapolation method
+学債	がくさい		0	0	school bond or debenture
+歌舞伎座	かぶきざ		0	0	kabuki troupe; kabuki theater (theatre)|Kabuki-za (theatre in Tokyo)
+元慶	がんぎょう;げんけい		0	0	Gangyō era (877.4.16-885.2.21); Genkei era
+外宇宙	がいうちゅう		0	0	outer space
+がちゃ目	がちゃめ		0	0	strabismus; squint
+学習困難	がくしゅうこんなん		0	0	learning disability; learning disabled
+学習障害児	がくしゅうしょうがいじ		0	0	learning disabled child
+学習困難児	がくしゅうこんなんじ		0	0	learning disabled child
+	ガサ		0	0	household search (conducted by the police)
+学問所	がくもんじょ		0	0	place of study; school
+経済産業大臣	けいざいさんぎょうだいじん		0	0	Minister of Economy, Trade and Industry
+経済財政政策担当大臣	けいざいざいせいせいさくたんとうだいじん		0	0	State Minister in Charge of Economic and Fiscal Policy
+外光	がいこう		0	0	light from outside; natural light
+ガリ専	ガリせん;ガリセン		0	0	person physically attracted to thin people
+外専	がいせん		0	0	gaijin hunter; person who only dates (non-Asian) foreigners
+	がさごそ		0	0	rustling (sound)
+	ガシャッ;がしゃっ		0	0	(with a) crack
+	ガタゴト;がたごと		0	0	rattling; clattering
+	がたん;ガタン		0	0	with a bang; with a crash; with a bump; with a jolt|suddenly (fall); sharply
+	がったんごっとん		0	0	clickety-clack (e.g. train sound)
+	がっぽがっぽ		0	0	in large quantities
+	ガッポリ;がっぽり		0	0	in large quantities
+我鳴る	がなる	5	0	1	to yell; to shout; to scream; to bawl
+	ガバガバ;がばがば		0	0	oversized (clothing); baggy|rolling in (of money); (profiting) greatly|sloshing (e.g. of water); gushing
+	がばっと;がばと;がはと;かばと;がばりと		0	0	suddenly; all of a sudden; quickly; emphatically
+がぶ飲み;ガブ飲み;がぶ呑み;ガブ呑み	がぶのみ=がぶ飲み,がぶ呑み;ガブのみ=ガブ飲み,ガブ呑み		0	0	swig; gulp
+	がぶる	5	0	0	to pitch (e.g. a boat)|to force out an opponent
+	がぼがぼ;ガボガボ		0	0	squelching; gurgling; bubbling|raking in (money); rolling in; hand over fist
+殻	がら		0	1	chicken bones (e.g. for soup); chicken carcass|poor-quality coke (coal)|left-overs; remnants
+がら空き;がら明き	がらあき;がらすき=がら空き		0	0	virtually empty; quite empty|inadequately defended; defenseless; defenceless
+	がらんがらん		0	0	clanging
+がれ場	がれば		0	0	scree slope
+	がれ		0	0	scree
+鵞ペン	がペン		0	0	quill pen
+行動様式	こうどうようしき		0	0	behavioral pattern
+学校債券	がっこうさいけん		0	0	school bond or debenture
+経営不振	けいえいふしん		0	0	unprofitable business operation
+経理部	けいりぶ		0	0	accounting department
+経理課	けいりか		0	0	accounting section
+がんと一発くらわす	がんといっぱつくらわす	5	0	0	to punch someone; to give someone a belt
+双鉤法	そうこうほう		0	0	in calligraphy, a style of holding the brush between the thumb and the index and middle fingers
+	がん;ガン		0	0	with a thump; with a thud; with a bang|hard (hit, scold, etc.); severely|card marking (on a hanafuda, etc. card); alteration
+菌学	きんがく		0	0	mycology; fungology
+外人登録証	がいじんとうろくしょう		0	0	alien registration card
+学士号	がくしごう		0	0	baccalaureate; bachelor's degree
+	がめる;ガメる	1	0	0	to greedily try to win big (e.g. in mahjong)|to swipe; to nick; to pilfer
+歌かるた;歌がるた;歌カルタ;歌ガルタ;歌加留多	うたかるた=歌かるた,歌加留多;うたがるた=歌がるた,歌加留多;うたカルタ=歌カルタ;うたガルタ=歌ガルタ		0	0	utagaruta; traditional matching game played with cards with stanzas of waka written on them
+頑冥不霊	がんめいふれい		0	0	stubborn and ignorant
+雅俗混交;雅俗混淆	がぞくこんこう		0	0	mixture of both culture and vulgarism; mixture of both literary and colloquial (language)
+ガラス片	ガラスへん		0	0	splinters of glass; glass shards
+萼片	がくへん		0	0	sepal
+外交体制	がいこうたいせい		0	0	diplomatic structure
+	ガスメーター;ガス・メーター		0	0	gas meter
+	ガスレンジ;ガス・レンジ		0	0	gas cooker; gas range
+	ガスライター;ガス・ライター		0	0	gas lighter
+経済的動機	けいざいてきどうき		0	0	economic motive
+学習指導	がくしゅうしどう		0	0	educational guidance
+ガンガン食べる;がんがん食べる	ガンガンたべる=ガンガン食べる;がんがんたべる=がんがん食べる	1	0	0	to pig out; to chow down
+ガン見	ガンみ		0	0	gazing at; staring at fixedly; eyeballing; glaring
+	がっつり;ガッツリ		0	0	firmly; plentifully; with all one's might
+学者貧乏	がくしゃびんぼう		0	0	good scholars are seldom rich
+ガン寝	ガンね		0	0	fast asleep; bombed; crashed
+	がちんこ;ガチンコ		0	0	competing in earnest (esp. in sumo)
+ガン切れ	ガンぎれ;ガンギレ		0	0	losing one's cool; blowing one's top
+学生会	がくせいかい		0	0	student council (details vary widely but a body of students that takes part in overseeing student behaviour or student activities)
+牙保	がほ		0	0	brokerage; mediation; fencing (of stolen goods)
+外国為替レート	がいこくかわせレート		0	0	foreign exchange rate
+経鼻内視鏡	けいびないしきょう		0	0	nasal endoscope
+経口感染	けいこうかんせん		0	0	oral infection; orally transmitted infection
+菌血症	きんけつしょう		0	0	bacteremia; bacteraemia (presence of bacteria in the blood)
+あわてん坊;慌てん坊;慌てんぼう	あわてんぼう		0	1	flustered person; hasty person
+癌診断;がん診断	がんしんだん		0	0	cancer diagnosis
+外頸動脈	がいけいどうみゃく		0	0	external carotid artery
+行動経済学	こうどうけいざいがく		0	0	behavioral economics; behavioural economics
+外呼吸	がいこきゅう		0	0	external respiration
+外来種	がいらいしゅ		0	0	introduced species; non-native species; alien species
+外来魚	がいらいぎょ		0	0	introduced (non-native) fish species
+経験豊富	けいけんほうふ		3	0	experienced; well-versed
+学部学生	がくぶがくせい		0	0	undergraduate student; undergraduate
+合掌捻り	がっしょうひねり		0	0	clasped-hand twist down
+学校名	がっこうめい		3	0	school's name
+我慢比べ;我慢くらべ;ガマン比べ;我慢競べ	がまんくらべ=我慢比べ,我慢くらべ,我慢競べ;ガマンくらべ=ガマン比べ		0	0	test of patience; battle of wills; endurance contest
+歌番組	うたばんぐみ		0	0	popular song program on radio or television
+がめ子	がめこ		0	0	chintzy, money-grubbing girl
+外国人向き	がいこくじんむき		0	0	aimed at foreigners
+経験価値	けいけんかち		0	0	experienced value (marketing term used for valuing products on customer subjective basis)
+酌	しゃく		0	0	pouring alcohol|person pouring alcohol (esp. a woman)
+双線形;双線型	そうせんけい		0	0	bilinear
+学会誌	がっかいし		3	0	academic journal
+行動範囲	こうどうはんい		0	0	field of activities; area of activity; range of behavior (behaviour); habitat
+	がらっと		0	0	to burst open; to open suddenly (of a door)|to change completely; to do a 180
+嫌悪感	けんおかん		3	0	unpleasant feelings (e.g. hatred, disgust, revulsion, fear)
+画角	がかく		0	0	angle of view (photography)
+背;脊	せ		3	0	back; spine|reverse; rear side|height; stature|ridge (of a mountain)
+双児	そうじ		0	0	twins
+掛け;懸け;掛;懸	がけ		0	0	-clad|in the midst of|tenths (e.g. wholesale price, as tenths of retail price)|times (i.e. multiplied by)|able-to-seat (of a chair, etc.)
+行ってまいります;行って参ります;いって参ります	いってまいります		0	0	good bye; I'm off; see you later
+行き方;行方	ゆきがた;いきがた		0	0	(one's) whereabouts
+	がんば		0	0	go for it; keep at it
+雌豚	めぶた		0	0	sow
+軌道に乗せる	きどうにのせる	1	0	0	to put on track; to make go to plan|to put into orbit; to send into orbit
+軌道に乗る	きどうにのる	5	0	0	to be on track; to be going to plan|to enter orbit
+槌骨	つちこつ;ついこつ		0	0	malleus (bone of the ear)
+硝子体;ガラス体	しょうしたい=硝子体;ガラスたい		0	0	vitreous body (of the eye); vitreous humor; vitreous humour; the vitreous
+背の高い	せのたかい	i	0	0	tall (of a person)
+背の低い	せのひくい	i	0	0	short (of a person)
+学級活動	がっきゅうかつどう		0	0	class activities; homeroom activities
+学活	がっかつ		0	0	class activities; homeroom activities
+富栄養湖	ふえいようこ		0	0	nutrient-rich (or eutrophic) lake
+背表紙	せびょうし		0	0	spine (of book); binding (of book)
+	ガビアル		0	0	gharial; gavial (large crocodilian found on the Indian subcontinent)
+	ガチッと;がちっと		0	0	with a clashing or clanging sound
+背理法	はいりほう		0	0	reductio ad absurdum
+学校祭	がっこうさい		0	0	school festival
+外部性	がいぶせい		0	0	externalities
+双方独占	そうほうどくせん		0	0	bilateral monopoly
+ガウス分布	ガウスぶんぷ		0	0	Gaussian distribution; normal distribution
+大蚊	ががんぼ;かがんぼ;ガガンボ		0	1	crane fly; daddy longlegs (insect of family Tipulidae)
+月中	げつちゅう;がつちゅう		0	0	(for the) whole month
+背赤後家蜘蛛	せあかごけぐも;セアカゴケグモ		0	1	redback spider (Latrodectus hasselti)
+学術誌	がくじゅつし		0	0	academic journal; learned journal
+ガス状惑星	ガスじょうわくせい		0	0	gas giant (e.g. Jupiter, Saturn); gas planet
+槌鯨	つちくじら;ツチクジラ		0	1	Baird's beaked whale (Berardius bairdii)
+サトイモ科;里芋科	サトイモか=サトイモ科;さといもか=里芋科		0	0	Araceae; arum family of plants
+ガリウム砒素;ガリウムヒ素	ガリウムひそ=ガリウム砒素;ガリウムヒそ=ガリウムヒ素		0	0	gallium arsenide (GaAs)
+行ってくる;行って来る;いって来る	いってくる	k	0	0	I'm off; see you later|to go (and then come back)
+画僧	がそう		0	0	artist-monk
+幌;母衣	ほろ		0	0	canopy (esp. the cloth or canvas used for it); awning; top (of a convertible); hood|helmet cape; cloth covering one's back to protect against arrows during battle
+牙纛	がとう		0	0	flagstaff decorated with ivory carried by the emperor or a general
+幌蚊帳;母衣蚊帳;母衣蚊屋	ほろがや		0	0	tent-shaped mosquito net (often used to protect infants)
+雁垂れ;厂	がんだれ		0	1	kanji "cliff" radical (radical 27)
+行人偏;彳	ぎょうにんべん		0	0	kanji "going man" radical (radical 60)
+頑是	がんぜ		0	0	distinction between right and wrong
+歹偏	がつへん		0	0	kanji "bare bone" radical at left
+外合	がいごう		0	0	superior conjunction
+背幅	せはば		0	0	breadth of the back
+行程表	こうていひょう		0	0	(printed) itinerary|road map; program (for the solution of a political problem, etc.)
+外果皮	がいかひ		0	0	exocarp
+	がたっと		0	0	with a clunk; with a clank|the sound of a sudden decrease (in profits, vigor, etc.)
+行構え	ゆきがまえ;ぎょうがまえ		0	0	kanji "going" radical
+里偏	さとへん		0	0	kanji "village" radical
+嫌いがある	きらいがある	5	0	1	to have a tendency to; to be liable to; to have a touch of; to have a smack of
+嫌いなく	きらいなく		0	0	without discrimination; indiscriminate; without distinction; without differentiation
+嫌わず	きらわず		0	0	without discrimination; indiscriminate; without distinction; without differentiation
+籌木	ちゅうぎ		0	0	small block of wood used to clean one's buttocks after defecating
+含油頁岩	がんゆけつがん		0	0	oil shale
+含油	がんゆ		0	0	oil impregnation; oil-bearing; oil-containing
+含油軸受け	がんゆじくうけ		0	0	oil-retaining bearing
+経行	きんひん;きょうぎょう		0	0	meditation performed while walking
+外出先	がいしゅつさき		0	0	where one has gone to; place one has gone to; (outing) destination
+	ガーデニング		0	0	gardening
+行き違いになる	いきちがいになる;ゆきちがいになる	5	0	0	to miss each other; to cross (in the post); to go astray; to go wrong
+外面的	がいめんてき		0	0	external; superficial; outward; surface
+眼球振盪	がんきゅうしんとう		0	0	nystagmus (rapid involuntary eye movements)
+眼振	がんしん		0	0	nystagmus (rapid involuntary eye movements)
+背黒鴎	せぐろかもめ;セグロカモメ		0	1	herring gull (Larus argentatus)
+雌性ホルモン	しせいホルモン		0	0	female hormone
+女竹;雌竹	めだけ;メダケ		0	1	Simon bamboo (Pleioblastus simonii)
+経済成長期	けいざいせいちょうき		0	0	period of economic growth
+	ガビーン;がびーん		0	0	oh no!
+外国人登録原票記載事項証明書	がいこくじんとうろくげんぴょうきさいじこうしょうめいしょ		0	0	certification of information recorded on foreign resident registration file
+牝鹿;雌鹿	めじか;めしか;めか;めが		0	0	doe (female deer)
+行政職員	ぎょうせいしょくいん		0	0	administrative officer
+ガラテヤの信徒への手紙	ガラテヤのしんとへのてがみ		0	0	Epistle to the Galatians (book of the Bible)
+ガラテヤ人への手紙	ガラテヤじんへのてがみ		0	0	Epistle to the Galatians (book of the Bible)
+	ガータースネーク;ガーター・スネーク		0	0	garter snake
+外分泌腺	がいぶんぴつせん		0	0	exocrine gland
+眼輪筋	がんりんきん		0	0	orbicularis oculi muscle
+外転筋	がいてんきん		0	0	abductor muscle
+経験を得る	けいけんをえる	1	0	0	to gain experience
+	ガーン;があん;がーん		0	0	boom; bang; wham|Oh my God!; What a shock!
+行儀よくする;行儀良くする	ぎょうぎよくする	s	0	0	to behave well; to mind one's manners
+歌劇団	かげきだん		0	0	opera company; opera troupe; musical revue; operetta company
+	ガンマグロブリン		0	0	gamma globulin
+経口免疫	けいこうめんえき		0	0	oral immunization
+背に腹は替えられぬ;背に腹はかえられぬ;背に腹は代えられぬ;背に腹は変えられぬ	せにはらはかえられぬ		0	0	you can't make an omelet without breaking eggs; you can't solve a problem without making some sacrifice
+背高蓬	せいたかよもぎ;セイタカヨモギ		0	1	Artemisia selengensis
+ガガイモ科	ガガイモか		0	0	Asclepiadaceae; milkweed family
+蘿芋;蘿藷;がが芋;がが藷;蘿藦	ががいも;ガガイモ		0	1	rough potato (Metaplexis japonica)
+	ガレキ		0	0	small scale production model kit (e.g. for figurines)
+	ガレージキット;ガレージ・キット		0	0	small scale production model kit (e.g. for figurines)
+双頭の鷲	そうとうのわし		0	0	double-headed eagle (symbol of heraldry)
+	ガラクトース		0	0	galactose
+該当なし;該当無し	がいとうなし		0	0	not applicable; n/a
+我	が		0	0	obstinacy|atman; the self; the ego
+	がんも		0	0	deep-fried tofu mixed with thinly sliced vegetables
+がなり立てる;我鳴り立てる	がなりたてる	1	0	0	to yell; to shout
+頑癬	がんせん		0	0	ringworm (of the groin); jock itch; tinea cruris
+双極子	そうきょくし		0	0	dipole
+双極子モーメント	そうきょくしモーメント		0	0	dipole moment
+γ崩壊;ガンマ崩壊	ガンマほうかい		0	0	gamma decay
+雅	が		0	0	elegance; grace|festal song (genre of the Shi Jing)
+	ガクリ;ガクッ;カクン		0	0	(sound effect for) collapsing; losing strength; slumping; losing balance
+ガウスの法則	ガウスのほうそく		0	0	Gauss's law
+	ガイヤルド		0	0	galliard
+外	がい		2	0	outside of; not covered by
+経由地	けいゆち		0	0	transit point; transit airport; connection airport
+里桜	さとざくら		0	0	any oriental variety of cherry tree descended from the Oshima cherry
+富士桜	ふじざくら		0	0	Fuji cherry (Prunus incisa)
+	ガゼル		0	0	gazelle
+行けども行けども	いけどもいけども		0	0	as (one) walks on, and on
+双児宮	そうじきゅう		0	0	Gemini (3rd zodiacal sign); the Twins
+双魚宮	そうぎょきゅう		0	0	Pisces (12th zodiacal sign); the Fish; the Fishes
+	ガイア;ゲー		0	0	Gaia (Greek goddess); Gaea
+賀	が		0	0	congratulation; celebration
+賀の祝い;賀の祝	がのいわい		0	0	longevity celebration (of age 42, 61, 70, 77, 80, 88, 90 or 99)
+行儀悪い	ぎょうぎわるい	i	0	0	bad mannered; naughty; misbehaving
+里帰り展	さとがえりてん		0	0	exhibition of returned works (e.g. from overseas)
+	ガナッシュ		0	0	ganache
+	ガングリオン		0	0	ganglion; swelling on a tendon sheath|ganglion; nerve ganglion; nerve knot
+	ガンビール		0	0	gambir (species of climbing plant, Uncaria gambir); gambier
+	ガーメント		0	0	garment
+	ガッと		0	0	vigorously; swiftly
+	ガシッと;がしっと		0	0	firmly; solidly; heartily
+背が立つ	せがたつ	5	0	0	to have one's feet reach the bottom (e.g. when standing in water)
+	ガクンガクン		0	0	jerkingly
+富有柿	ふゆうがき		0	0	fuyu (variety of sweet Japanese persimmon)
+芽鱗	がりん		0	0	bud scale (scaly leaf protecting a bud)
+経済史	けいざいし		0	0	economic history
+嫌韓	けんかん		0	0	dislike of Korea; hatred of Koreans
+経営上	けいえいじょう		0	0	administrative; managerial; operational
+我の強い	がのつよい	i	0	0	egoistic; selfish; self-willed
+経験の浅い	けいけんのあさい	i	0	0	inexperienced
+外国人排斥	がいこくじんはいせき		0	0	xenophobia; exclusion (of foreigners)
+楽舞	がくぶ		0	0	singing and dancing; song and dance
+双調	そうじょう		0	0	(in Japan) 6th note of the ancient chromatic scale (approx. G)|sōjō mode (one of the six main gagaku modes)
+	ガメ;ガメイ		0	0	Gamay (wine grape variety)
+概念化	がいねんか		0	0	conceptualization; conceptualisation
+背が伸びる	せがのびる	1	0	0	to grow taller (of people)
+富魚	とみよ;トミヨ		0	1	Amur stickleback (Pungitius sinensis)
+双胎間輸血症候群	そうたいかんゆけつしょうこうぐん		0	0	Twin-to-twin transfusion syndrome; TTTS
+楽部	がくぶ		0	0	Music Department (part of the Board of Ceremonies of the Imperial Household Agency)
+	がしんたれ		0	0	good-for-nothing; bum; loser; coward
+嫌気性	けんきせい		0	0	anaerobic
+がらがら声	がらがらごえ		0	0	rough voice (e.g. when one has a cold or sore throat)
+学問に王道なし	がくもんにおうどうなし		0	0	there are no shortcuts in learning
+経験値	けいけんち		3	0	amount of experience|experience point (in video games, etc.); exp; XP
+丸	がん		0	0	fishball; meatball|pill
+頭	がしら		0	0	top of ...; head of ...|the moment that ...
+御座んす	ござんす;がんす;ごあんす		0	1	to be; to exist
+方	がた		0	0	Sirs; Mesdames|around (the time that, etc.); about
+ガン告知;癌告知	ガンこくち=ガン告知;がんこくち=癌告知		0	0	cancer notification
+ガス漏れ	ガスもれ		0	0	gas leak
+	ガル		0	0	gal (unit of gravitational acceleration)
+行き遅れる	いきおくれる	1	0	0	to be (too) late getting married|to be (too) late going somewhere
+歌詞カード	かしカード		0	0	lyric sheet; card with the lyrics to a song
+歌詞集	かししゅう		0	0	book of lyrics
+	ガラナ		0	0	guarana (tree); Paullinia cupana|guarana (seed extract as an ingredient used in stamina drinks and foods for restorative and stimulant effect)
+	ガシる	5	0	0	to well up; to be overcome with emotion; to be close to tears
+背筋を伸ばす	せすじをのばす	5	0	0	to straighten up one's back (e.g. stand up straight, sit up straight); to hold one's head high
+含嗽剤	がんそうざい		0	0	mouthwash
+傴僂;背虫;屈背	せむし=傴僂,背虫;くぐせ		0	1	hunchback; humpback; crookback
+行政機関個人情報保護法	ぎょうせいきかんこじんじょうほうほごほう		0	0	Law for the Protection of Personal Data Held by Administrative Organs (2003)
+ＧＡＴＴ	ガット		0	0	General Agreement on Tariffs and Trade; GATT
+萼	がく;うてな		0	0	calyx
+学生食堂	がくせいしょくどう		0	0	school cafeteria
+学食	がくしょく		0	0	school cafeteria
+月光菩薩	がっこうぼさつ		0	0	Candraprabha (bodhisattva)
+学校文法	がっこうぶんぽう		0	0	school grammar|system of Japanese grammar used in Japanese schools and dictionaries
+灌仏会	かんぶつえ		0	0	Buddha's Birthday (8th day of the 4th lunar month)
+	ガンブー		0	0	ugly mug|gambuh (Balinese traditional dance)
+外肛動物	がいこうどうぶつ		0	0	ectoprocta; bryozoa; moss animals
+嵌合;はめ合い;嵌め合い	はめあい;かんごう=嵌合		0	0	fitting together (e.g. nuts and bolts); fit
+経本	きょうほん		0	0	sutra book
+行	こう		0	0	going; travelling; traveling; journey|act; action|bank|counter for banks|counter for groups or parties of people
+ガロン瓶	ガロンびん		0	0	gallon bottle; three litre glass bottle used for pharmaceuticals
+経年	けいねん		0	0	passing of years; lapse of time; aging; ageing
+経年変化	けいねんへんか		0	0	change over the years; aging; ageing; secular change
+経年劣化	けいねんれっか		0	0	degradation over time; time-related deterioration
+経時	けいじ		0	0	passing of time; age|chronological; successive; metachronic; age-related
+経時的	けいじてき		0	0	chronological; over time
+外形標準課税	がいけいひょうじゅんかぜい		0	0	dual corporate tax system
+外反母趾;外反拇趾	がいはんぼし		0	0	hallux valgus; bunion
+ガス抜き	ガスぬき		0	0	degassing; gas drainage; gas venting; punching down (dough)|letting off steam; letting out stress; letting out feelings
+行き道;行道;行き路;行路	ゆきみち		0	0	route (when going somewhere); way (to get somewhere)
+経済成長予測	けいざいせいちょうよそく		0	0	economic growth forecast
+行き出す	いきだす	5	0	0	to go (somewhere) with a purpose
+	ガントチャート;ガント・チャート		0	0	Gantt chart
+	ガードバンド;ガード・バンド		0	0	guard band
+	ガーベッジ		0	0	garbage
+	ガーベッジコレクション		0	0	garbage collection; GC
+	ガイドピン;ガイド・ピン		0	0	guide pin
+	ガイドピンネジ		0	0	guide pin screw
+ガウス消去	ガウスしょうきょ		0	0	Gaussian elimination
+	ガスパネル;ガス・パネル		0	0	plasma panel; gas panel
+ガス放電ディスプレイ	ガスほうでんディスプレイ		0	0	gas-discharge display
+	ガベージインガベージアウト		0	0	garbage in, garbage out
+	ガベジ		0	0	garbage
+	ガベージコレクション;ガーベジコレクション;ガベージ・コレクション;ガーベジ・コレクション		0	0	garbage collection
+ガリウム砒素リン	ガリウムひそリン		0	0	Gallium Arsenide Phosphide; GaAsP
+	ガンマイク		0	0	shotgun microphone
+	ガンマランプ		0	0	gamma ramp
+ガンマ補正	ガンマほせい		0	0	gamma correction
+画素間隔	がそかんかく		0	0	pel spacing
+画素進行方向	がそしんこうほうこう		0	0	pel path
+画素配列	がそはいれつ		0	0	pel array
+画像データ	がぞうデータ		0	0	image data; graphics data; digital image
+画像パターン認識	がぞうパターンにんしき		0	0	pictorial pattern recognition
+画像ファイル	がぞうファイル		0	0	graphics file
+画像圧縮	がぞうあっしゅく		0	0	image compression
+画像圧縮技術	がぞうあっしゅくぎじゅつ		0	0	image compression technology
+画像資料	がぞうしりょう		0	0	image data; documents incorporating images
+画像情報	がぞうじょうほう		0	0	image information; image data
+画像要素	がぞうようそ		0	0	picture element; pel
+画像劣化	がぞうれっか		0	0	image, video degradation
+画面サイズ	がめんサイズ		0	0	screen size
+画面取り込み	がめんとりこみ		0	0	screen capture
+画面上	がめんじょう		0	0	on-screen
+画面分割	がめんぶんかつ		0	0	screen separation
+外因損失時間	がいいんそんしつじかん		0	0	environmental loss time; external loss time
+外形寸法	がいけいすんぽう		0	0	external dimensions
+外字ファイル	がいじファイル		0	0	external character file
+外字番号	がいじばんごう		0	0	external character number
+外字符号	がいじふごう		0	0	external character code
+外寸	がいすん		0	0	external dimensions; outer size
+外部アクセス	がいぶアクセス		0	0	external access
+外部キー	がいぶキー		0	0	external key
+外部キャッシュ	がいぶキャッシュ		0	0	external cache
+外部クロック	がいぶクロック		0	0	external clock
+外部クロック同期	がいぶクロックどうき		0	0	external clocking
+外部ゲートウエイプロトコル	がいぶゲートウエイプロトコル		0	0	Exterior Gateway Protocol; EGP
+外部コマンド	がいぶコマンド		0	0	external command
+外部コンポーネント	がいぶコンポーネント		0	0	external component
+外部スイッチ	がいぶスイッチ		0	0	external switch
+外部データ	がいぶデータ		0	0	external data
+外部データレコード	がいぶデータレコード		0	0	external data record
+外部データ項目	がいぶデータこうもく		0	0	external data item
+外部ファイル	がいぶファイル		0	0	external file
+外部ファイルサービス	がいぶファイルサービス		0	0	external file service
+外部ファイル結合子	がいぶファイルけつごうし		0	0	external file connector
+外部メモリ	がいぶメモリ		0	0	external memory
+外部ラベル	がいぶラベル		0	0	external label
+外部割り込み	がいぶわりこみ		0	0	external interrupt
+外部管理	がいぶかんり		0	0	external management
+外部記憶	がいぶきおく		0	0	external storage; auxiliary storage
+外部記憶装置	がいぶきおくそうち		0	0	external storage (equipment)
+外部型	がいぶがた		0	0	external type
+外部結合	がいぶけつごう		0	0	outer join (e.g. in relational database); left outer join|external coupling; external linkage
+外部試験法	がいぶしけんほう		0	0	external test method
+外部識別子	がいぶしきべつし		0	0	external identifier
+外部実体	がいぶじったい		0	0	external entity
+外部手続	がいぶてつづき		0	0	external procedure
+外部宣言	がいぶせんげん		0	0	external declaration
+外部装置	がいぶそうち		0	0	external unit; external device
+外部副プログラム	がいぶふくプログラム		0	0	external subprogram
+外部文書クラス	がいぶぶんしょクラス		0	0	external document class
+外部変数	がいぶへんすう		0	0	external variable
+外部要素	がいぶようそ		0	0	external elements
+概念スキーマ	がいねんスキーマ		0	0	conceptual scheme
+概念記号	がいねんきごう		0	0	concept symbol
+概念文書	がいねんぶんしょ		0	0	conceptual-document
+学習プログラム	がくしゅうプログラム		0	0	learning program; on-screen tutorial
+学習機械	がくしゅうきかい		0	0	learning machine
+学習機能	がくしゅうきのう		0	0	learning function
+含意素子	がんいそし		0	0	IF-THEN gate; IF THEN element
+経営情報システム	けいえいじょうほうシステム		0	0	Management Information System; MIS
+経過計時機構	けいかけいじきこう		0	0	elapsed timer
+経過時間	けいかじかん		0	0	elapsed time
+経時優先	けいじゆうせん		0	0	elapsed aging
+経路制御	けいろせいぎょ		0	0	routing control
+経路選択	けいろせんたく		0	0	routing
+行の高さ	ぎょうのたかさ		0	0	line height
+行の進む方向	ぎょうのすすむほうこう		0	0	line progression
+行の長さ	ぎょうのながさ		0	0	line length
+行ピッチ	ぎょうピッチ		0	0	line pitch
+行位置	ぎょういち		0	0	line number
+行印字装置	ぎょういんじそうち		0	0	line printer
+行間隔	ぎょうかんかく		0	0	line spacing
+行起点	ぎょうきてん		0	0	line home position
+行始端	ぎょうしたん		0	0	home position of line
+行進行方向	ぎょうしんこうほうこう		0	0	line progression
+行数カウンタ	ぎょうすうカウンタ		0	0	linage-counter
+行先指示コード	いきさきしじコード		0	0	routing code
+行送り幅	ぎょうおくりはば		0	0	line spacing
+行送り	ぎょうおくり		0	0	linefeed
+行揃え	ぎょうそろえ		0	0	justify
+行端揃え	ぎょうたんそろえ		0	0	justification
+行番号	ぎょうばんごう		0	0	line number
+行方向	ぎょうほうこう		0	0	line writing direction
+行方向奇偶検査	ぎょうほうこうきぐうけんさ		0	0	longitudinal parity check
+行列演算	ぎょうれつえんざん		0	0	matrix operation
+行列記法	ぎょうれつきほう		0	0	matrix notation
+行列代数	ぎょうれつだいすう		0	0	linear algebra; matrix algebra
+行列表現	ぎょうれつひょうげん		0	0	matrix representation
+行列要素	ぎょうれつようそ		0	0	matrix element
+行枠	ぎょうわく		0	0	line box
+雌コネクタ	めすコネクタ		0	0	female connector
+双安定	そうあんてい		0	0	bistable
+双安定トリガー回路	そうあんていトリガーかいろ		0	0	bistable trigger circuit
+双安定トリガ回路	そうあんていトリガかいろ		0	0	bistable trigger circuit; flip-flop
+双安定回路	そうあんていかいろ		0	0	bistable (trigger) circuit; flip-flop
+双対演算	そうついえんざん		0	0	dual operation
+双方向ＣＡＴＶ	そうほうこうシーエーティービー;そうほうこうシーエーティーブイ		0	0	bi-directional CATV
+双方向印刷	そうほうこういんさつ		0	0	bidirectional printing
+双方向性	そうほうこうせい		0	0	bidirectionality; interactivity
+双方向通信	そうほうこうつうしん		0	0	bidirectional communication
+背景画像	はいけいがぞう		0	0	background image; static image
+背景反射率	はいけいはんしゃりつ		0	0	background reflectance
+柄様式	がらようしき		0	0	pattern style
+	ガスバーナー;ガス・バーナー		0	0	gas burner; blowtorch; Bunsen burner
+合宿形式	がっしゅくけいしき		0	0	residential; training-camp-style; boarding
+眼筋	がんきん		0	0	ocular muscles; muscles that control eye movement
+外眼筋	がいがんきん		0	0	extraocular muscle; external eye muscle
+眼窩底	がんかてい		0	0	orbital floor (thin bone floor of eye socket)
+学級崩壊	がっきゅうほうかい		0	0	class disruption (e.g. due to discipline problems); classroom chaos
+害魚	がいぎょ		0	0	harmful fish (e.g. non-native and prolific, etc.)
+楽屋口	がくやぐち		0	0	stage door
+背中で教える	せなかでおしえる	1	0	0	to teach by example; to teach by showing; to teach with one's back
+富士薊	ふじあざみ;フジアザミ		0	1	Fuji thistle; Cirsium purpuratum
+額紫陽花	がくあじさい;ガクアジサイ		0	1	lacecap hydrangea (Hydrangea macrophylla f. normalis)
+岩菲	がんぴ;ガンピ		0	1	Lychnis coronata
+雁足	がんそく		0	0	ostrich fern; Onoclea orientalis
+学生同士	がくせいどうし		0	0	fellow students
+行間を読む	ぎょうかんをよむ	5	0	0	to read between the lines
+行政条例	ぎょうせいじょうれい		0	0	executive order
+外国人旅行者	がいこくじんりょこうしゃ		0	0	foreign tourist
+	ガールズラブ;ガールズ・ラブ		0	0	comics or novels about female homosexuality
+ガソリン代	ガソリンだい		0	0	gasoline (money); petrol (cost)
+外国人留学生	がいこくじんりゅうがくせい		0	0	foreign (exchange) student; international student
+学校図書館	がっこうとしょかん		0	0	school library
+学歴難民	がくれきなんみん		0	0	over-qualified person; over-educated person (unable to find a job); educational refugee
+富裕層	ふゆうそう		0	0	wealthy people; the rich
+経験譚	けいけんたん		0	0	story recounting one's personal experience
+菌環	きんかん		0	0	fairy ring; mushroom ring
+菌輪	きんりん		0	0	fairy ring; mushroom ring
+経済自由主義	けいざいじゆうしゅぎ		0	0	economic liberalism
+翌々月;翌翌月	よくよくげつ		0	0	two months later; the month after next
+合す	がっす	5	0	0	to join together; to sum up; to combine; to unite
+害す	がいす	5	0	0	to injure; to damage; to harm; to hurt|to kill|to hinder; to obstruct
+賀す	がす	5	0	0	to congratulate
+経営統合	けいえいとうごう		0	0	business integration; business merger; integration of management
+学年度	がくねんど		0	0	the school year
+旌	せい		0	0	flag (esp. originally a flagpole-topping streamer made of feathers)
+忌	き		0	0	mourning; mourning period|anniversary of one's death
+慌てる乞食はもらいが少ない;慌てる乞食は貰いが少ない	あわてるこじきはもらいがすくない		0	0	slow and steady wins the race; there is luck in the last helping
+含浸	がんしん		0	0	impregnation
+眼科検診	がんかけんしん		0	0	ophthalmological examination; eye check-up; eye examination
+忌引休暇;忌引き休暇	きびききゅうか		0	0	condolence leave
+軌道電子	きどうでんし		0	0	orbital electron
+軌道関数	きどうかんすう		0	0	orbital function
+外来生物法	がいらいせいぶつほう		0	0	Invasive Alien Species Act (2004)
+雁皮	がんぴ;ガンピ		0	1	Diplomorpha sikokiana (species of flowering plant)|paper made from the fibre of this plant
+経済法科大学	けいざいほうかだいがく		0	0	university specializing in economics and law
+槌の子	つちのこ;ツチノコ		0	0	mythical snake-like creature; tsuchinoko
+外出着	がいしゅつぎ		0	0	street clothes
+γアミノ酪酸;ガンマアミノ酪酸	ガンマアミノらくさん		0	0	gamma-aminobutyric acid (GABA)
+顎脚	がっきゃく		0	0	maxilliped; gnathopod
+嫌気性細菌	けんきせいさいきん		0	0	anaerobic bacteria
+癌ウイルス	がんウイルス		0	0	oncovirus
+外発的	がいはつてき		0	0	extrinsic (psychology)
+外套細胞	がいとうさいぼう		0	0	satellite cell (glial); amphicyte
+双弓類	そうきゅうるい		0	0	diapsids
+嫌い箸	きらいばし		0	0	things prohibited by chopstick etiquette
+忌み箸	いみばし		0	0	things prohibited by chopstick etiquette
+合併集合	がっぺいしゅうごう		0	0	union
+外温動物	がいおんどうぶつ		0	0	ectotherm
+背黒鶺鴒	せぐろせきれい;セグロセキレイ		0	1	Japanese wagtail (Motacilla grandis)
+顎下腺	がっかせん		0	0	submandibular gland; submaxillary gland
+顔面骨	がんめんこつ		0	0	facial bone
+雌蛭木	めひるぎ;メヒルギ		0	1	Kandelia obovata (species of mangrove)
+雌の万年草	めのまんねんぐさ;メノマンネングサ		0	1	Sedum rupifragum (species of stonecrop)
+経営倫理	けいえいりんり		0	0	management ethics
+嫌みたらしい;厭みたらしい	いやみたらしい	i	0	0	disagreeable; unpleasant; nasty; detestable
+歌い始める	うたいはじめる	1	0	0	to start singing
+経過措置	けいかそち		0	0	transitional measures
+軌道短半径	きどうたんはんけい		0	0	semi-minor axis (esp. in orbital matters)
+軌道離心率	きどうりしんりつ		0	0	orbital eccentricity
+軌道の離心率	きどうのりしんりつ		0	0	orbital eccentricity
+軌道長半径	きどうちょうはんけい		0	0	semi-major axis (esp. in orbital matters)
+	がちゃつく	5	0	0	to clatter; to rattle|to turn into a ruckus
+	がらっぱち		0	0	rudeness; rude person
+行動生物学	こうどうせいぶつがく		0	0	ethology
+ガウス曲線	ガウスきょくせん		0	0	Gaussian curve
+	ガザニア		0	0	gazania (esp. species Gazania rigens)
+	ガストリン		0	0	gastrin
+	ガスパチョ;ガスパーチョ		0	0	gazpacho
+ガス室	ガスしつ		0	0	gas chamber
+ガス体	ガスたい		0	0	gas
+	ガソリンエンジン;ガソリン・エンジン		0	0	gasoline engine; petrol engine
+ガトリング砲	ガトリングほう		0	0	Gatling gun
+	ガトリングガン		0	0	Gatling gun
+ガトリング銃	ガトリングじゅう		0	0	Gatling gun
+	ガニメデ		0	0	Ganymede (moon of Jupiter)
+	ガムドロップ		0	0	gumdrop
+ガラクトース血症	ガラクトースけっしょう		0	0	galactosemia
+	ガレオン		0	0	galleon
+	ガンボージ		0	0	gamboge
+雌黄	しおう;きに		0	0	orpiment|gamboge|falsification; alteration
+背負い投げを食う;背負投げを食う	せおいなげをくう	5	0	0	to be betrayed unexpectedly; to be stabbed in the back; to be double-crossed
+額付き	がぐつき		0	0	framed (picture, etc.)
+背負い込む;しょい込む	しょいこむ;せおいこむ=背負い込む	5	0	0	to carry on one's back|to burden oneself (e.g. with debts, responsibilities, etc.)
+行き掛かる	ゆきかかる	5	0	0	to be about to go; to start going; to pass by
+慨する	がいする	s	0	0	to regret; to deplore
+	ガー		0	0	gar (any fish of family Lepisosteidae); garfish; garpike
+ガス油	ガスゆ		0	0	gas oil
+	ガラコンサート;ガラ・コンサート		0	0	gala concert
+	ガンマフィールド		0	0	gamma field
+	ガンシクロビル		0	0	ganciclovir
+	ガングリオシド		0	0	ganglioside
+	ガルバンゾ;ガルバンソ		0	0	chickpea
+	ガーデンハウス;ガーデン・ハウス		0	0	garden house
+	ガーデントラクター;ガーデン・トラクター		0	0	garden tractor
+	ガスランプ;ガス・ランプ		0	0	gas lamp
+	ガスマントル;ガス・マントル		0	0	gas mantle
+	ガバメント		0	0	government
+	ガンクラブチェック;ガン・クラブ・チェック		0	0	gun club check (cloth pattern); shepherd's check; shepherd's plaid
+	ガンメタル		0	0	gunmetal
+	ガンニー		0	0	gunny
+ガラス固化	ガラスこか		0	0	vitrification
+捌かす;捌す	はかす	5	0	0	to drain away|to sell off; to dispose of
+肯んずる;肯ずる	がえんずる	1	0	0	to consent; to allow; to accept
+背高鴫;背高鷸	せいたかしぎ;セイタカシギ		0	1	black-winged stilt (Himantopus himantopus)|stilt (any bird of family Recurvirostridae); avocet
+凌霄葉蓮	のうぜんはれん;ノウゼンハレン		0	1	nasturtium (species of Indian cress, Tropaeolum majus)
+二葉柿;双葉柿	ふたばがき;フタバガキ		0	1	dipterocarp (any plant of genus Dipterocarpus)
+	ガバージン		0	0	gaberdine; gabardine
+	ガゼットバッグ;ガゼット・バッグ		0	0	gadget bag
+	ガラゴ		0	0	galago
+	ガレリー		0	0	gallery
+	ガルバノメーター		0	0	galvanometer
+	ガラムマサラ;ガラム・マサラ		0	0	garam masala
+	ガーリックソルト;ガーリック・ソルト		0	0	garlic salt
+	ガーパイク		0	0	garpike (any fish of family Lepisosteidae); garfish; gar
+	ガスボイラー;ガス・ボイラー		0	0	gas boiler
+	ガスカーボン;ガス・カーボン		0	0	gas carbon; retort carbon
+	ガスクロマトグラフ;ガス・クロマトグラフ		0	0	gas chromatograph
+	ガスハイドレート		0	0	gas hydrates
+	ガスパイプ;ガス・パイプ		0	0	gas pipe
+	ガストロノーム		0	0	gastronome
+	ガバナー		0	0	governor
+	ガムシロップ;ガム・シロップ		0	0	gomme syrup; gum syrup
+	ガムボ		0	0	gumbo
+	ガスト		0	0	gust
+	ガットギター;ガット・ギター		0	0	gut guitar
+蝦蟇鮟鱇	がまあんこう;ガマアンコウ		0	1	toadfish (any fish of family Batrachoididae, esp. the Pacuma toadfish, Batrachoides surinamensis)
+	ガランタミン		0	0	galanthamine
+	ガランティーヌ;ガランティン		0	0	galantine
+	ガントリークレーン		0	0	gantry crane
+	ガスエンジン;ガス・エンジン		0	0	gas engine (LPG, etc.)
+願望充足	がんぼうじゅうそく		0	0	wish fulfillment; wish fulfilment
+	ガーンジー;ゲルンジー		0	0	guernsey
+額縁舞台	がくぶちぶたい		0	0	proscenium stage
+経営最高責任者	けいえいさいこうせきにんしゃ		0	0	chief executive officer; CEO
+雁木エイ;雁木えい;雁木鱝;雁木鱏	がんぎエイ=雁木エイ;がんぎえい=雁木えい,雁木鱝,雁木鱏;ガンギエイ		0	1	skate (Rajinidae spp., esp. the Kwangtung skate, Dipturus kwangtungensis)
+強盗返し;龕灯返し;龕燈返し	がんどうがえし;がんとうがえし		0	0	rotating stage machinery, which rolls backwards 90 degrees to reveal the next scene
+瓦灯口	がとうぐち		0	0	low entrance (usually, but not always, to a teahouse) with a tiled archway overhead
+街宣右翼	がいせんうよく		0	0	right wing organization, esp. one using "black van" propaganda trucks
+菌株	きんかぶ		0	0	strain of microorganism
+我慢しないで	がまんしないで		0	0	without restraint; without hesitation; without holding back
+背高泡立草	せいたかあわだちそう;セイタカアワダチソウ		0	1	Canada goldenrod (Solidago canadensis var. scabra)
+楽団員	がくだんいん		0	0	orchestra member; musician
+二葉葵;双葉葵	ふたばあおい;フタバアオイ		0	1	Asarum caulescens (species of wild ginger)
+富饒	ふじょう;ふにょう;ふうじょう		0	0	richness
+ガイガー計数管	ガイガーけいすうかん		0	0	Geiger counter
+ガイガーミュラー計数管	ガイガーミュラーけいすうかん		0	0	Geiger-Mueller counter
+	ガイガーミュラーカウンター;ガイガー・ミュラー・カウンター		0	0	Geiger-Mueller counter
+行き損なう	いきそこなう	5	0	0	to miss (boat, plane, train, etc.)
+ｇｋｂｒ	ガクブル		0	0	trembling with fear
+	ガクガクブルブル		0	0	chattering (of teeth) and trembling (with fear)
+外向的	がいこうてき		0	0	extroverted; outgoing
+行動生態学	こうどうせいたいがく		0	0	behavioral ecology; behavioural ecology
+軌道間隔	きどうかんかく		0	0	railroad track gauge
+楽屋裏	がくやうら		0	0	dressing room; green room; backstage|inside story; confidential talk; hidden circumstances
+学習法	がくしゅうほう		0	0	way of learning; way of studying; way of mastering
+双星	そうせい		0	0	amphiaster; diaster|double star; visual double
+学位記	がくいき		0	0	diploma; testamur; graduation certificate
+学際領域	がくさいりょういき		0	0	inter-disciplinary area (academic)
+蝦蟇腫	がましゅ		0	0	ranula
+雅馴	がじゅん		0	0	refined (prose, etc.)
+界磁巻線	かいじまきせん		0	0	field winding
+界面張力	かいめんちょうりょく		0	0	interfacial tension
+外リンパ	がいリンパ		0	0	perilymph
+外交家	がいこうか		0	0	diplomat; diplomatic person
+外交機関	がいこうきかん		0	0	diplomatic institution
+外斜視	がいしゃし		0	0	exotropia; divergent strabismus
+外転神経	がいてんしんけい		0	0	abducens nerve
+軌陸車	きりくしゃ		0	0	road-rail vehicle (vehicle which can travel both on railroad tracks and normal roads)
+双有理	そうゆうり		0	0	birational
+背の高さ	せのたかさ		0	0	height (e.g. in a form)
+外国人嫌悪	がいこくじんけんお		0	0	xenophobia
+外国人恐怖症	がいこくじんきょうふしょう		0	0	xenophobia
+背負い革	しょいかわ		0	0	sling
+願人坊主	がんにんぼうず		0	0	priest who was also a street performer and performed prayers and other religious duties for the sake of other people
+楽箏;楽筝	がくそう		0	0	ancient type of koto with 13 strings used in Gagaku music
+双極性	そうきょくせい		0	0	bipolar
+画房	がぼう		0	0	artist's studio; workshop; studio; atelier
+峨峨;峨々	がが		0	0	rugged (e.g. mountains)
+菌種	きんしゅ		0	0	bacterial strain
+ＧＵＴ	ジーユーティー;ガット		0	0	grand unified theory; GUT
+	ガードナーズバタフライフィッシュ		0	0	Gardner's butterflyfish (Chaetodon gardineri)
+	ガイアナバタフライフィッシュ;フレンチバタフライフィッシュ;タスキチョウチョウウオ;ギアナバタフライ		0	0	French butterflyfish (Prognathodes guyanensis, was Chaetodon guyanensis); Guyana butterflyfish
+外省人	がいしょうじん		0	0	person from outside one's own province (China)|person who moved to Taiwan from the continent after WWII; mainlander
+外辺	がいへん		0	0	outskirts; periphery; environs
+帳;帷;幄;幌	とばり		0	1	curtain; hanging; bunting
+	ガラパゴスリングテールダムセルフィッシュ		0	0	Southern whitetail major (Stegastes beebei); Galapagos ringtail damselfish
+背筋鼠	せすじねずみ;セスジネズミ		0	1	striped field mouse (Apodemus agrarius)
+双肩に掛かる;双肩にかかる	そうけんにかかる	5	0	0	to fall on one's shoulders (e.g. responsibility, duty)
+	ガラパゴスネコザメ;ガラパゴス・ネコザメ		0	0	Galapagos bullhead shark (Heterodontus quoyi)
+学習リモコン	がくしゅうリモコン		0	0	universal remote
+	ガラパゴスザメ		0	0	Galapagos shark (Carcharhinus galapagensis, species of circumtropical requiem shark found in the reef environments around oceanic islands)
+ガンジスメジロザメ属	ガンジスメジロザメぞく		0	0	Glyphis (genus containing 5 known species of secretive true river sharks in the family Carcharhinidae)
+	ガンジスメジロザメ		0	0	Ganges shark (Glyphis gangeticus, rare species of fresh water requiem shark that dwells in the rivers of India)
+	ガリバルディ		0	0	Garibaldi damselfish (Hypsypops rubicundus, damselfish found from Monterey Bay California to Guadalupe Island Baja California); official state marine fish of California
+忌憚のない	きたんのない	i	0	0	unrestrained; unreserved; candid; frank
+	ガルフサージョンフィッシュ;ガルフサージャンフィッシュ		0	0	Gulf surgeonfish (Acanthurus randalli, species of tang found in Florida and northeastern Gulf of Mexico)
+否が応でも;いやが応でも;嫌が応でも	いやがおうでも		0	0	whether one likes it or not; whether willing or not; willy-nilly
+ガラス玉;硝子球;ガラス球;硝子玉	ガラスだま		0	0	glass sphere; glass bead; glass marble
+行水を使う;行水をつかう	ぎょうずいをつかう	5	0	0	to have a bath in the open air
+経験あり;経験有り;経験有	けいけんあり		0	0	having experienced (something); having had the experience (of)
+ガ目;蛾目	ガもく=ガ目;がもく=蛾目		0	0	Lepidoptera
+歌妓	かぎ		0	0	woman who earns her living by entertaining with song, dance and playing the shamisen; geisha who sings at parties
+歌い女	うたいめ		0	0	woman who entertains customers with song and dance
+うた沢節;歌沢節;哥沢節	うたざわぶし		0	0	slow-paced style of shamisen music with vocal accompaniment (popular during the late Edo period)
+軌道面	きどうめん		0	0	orbital plane
+軌道運動	きどううんどう		0	0	orbital motion
+	ガツ		0	0	stomach (esp. a pig's stomach or a cow's rumen); pork stomach
+瓦当;瓦當	がとう		0	0	decorative cap of an eave-end roof tile
+里村	さとむら		0	0	village
+学のある;学の有る	がくのある		0	0	educated; learned; schooled
+岩陰;巌蔭	いわかげ		0	0	shade of a rock
+弥栄;彌榮	いやさか;やさか		0	0	prosperity; prospering; flourishing|best of luck; all the best; hurray; hoorah
+経営責任	けいえいせきにん		0	0	management responsibility; administrative responsibility
+蹌踉	そうろう		0	0	tottering; staggering; reeling
+経畝織;経畝織り;竪畝織;たてうね織	たてうねおり		0	0	warp rib weave (cloth)
+行徳	ぎょうとく		0	0	virtue gained by practising Buddhism
+外洋性	がいようせい		0	0	pelagic
+γリノレン酸	ガンマリノレンさん		0	0	gamma linolenic acid; GLA
+行政組織	ぎょうせいそしき		0	0	administrative organization
+富本銭	ふほんせん		0	0	Japan's first coinage (dating to 683 CE, but perhaps never in circulation)
+	ガラルファ;ガラ・ルファ		0	0	doctor fish (Garra rufa); nibble fish; kangal fish; reddish log sucker
+経済産業相	けいざいさんぎょうしょう		0	0	Minister of Economy, Trade and Industry
+眼圧	がんあつ		0	0	ocular tension; intraocular pressure; IOP
+学園長	がくえんちょう		0	0	headmaster; principal; dean; provost
+岩石系	がんせきけい		0	0	rock system
+岩石系列	がんせきけいれつ		0	0	rock series; lithosequence
+学匠	がくしょう		0	0	scholar|person studying Buddhism
+画舫	がぼう		0	0	exquisitely decorated pleasure boat
+外教	がいきょう;げきょう		0	0	foreign religion (esp. Christianity)|religion other than Buddhism
+雅楽寮	ががくりょう;うたりょう;うたづかさ;うたつかさ;うたのつかさ		0	0	government office in charge of court music (ritsuryo period)
+歌人	うたびと		0	0	skillful tanka poet|official in charge of court poetry and music (ritsuryo period)|poet
+楽語	がくご		0	0	words used to describe tempo, dynamics, etc. in music; musical terminology
+経脈	けいみゃく		0	0	meridian flow (in traditional Chinese medicine)
+ガラス壺;硝子壺	ガラスつぼ		0	0	glass jar
+ガラス屋;硝子屋	ガラスや		0	0	glazier; glass shop
+街商	がいしょう		0	0	street vendor
+凌虐;陵虐	りょうぎゃく		0	0	humiliation; indignity; affront; assault
+外転	がいてん		0	0	abduction; eversion; exodeviation; exstrophy
+双鬢	そうびん		0	0	side locks
+楽友協会	がくゆうきょうかい		0	0	philharmonic society; society of the friends of music
+里内裏	さとだいり		0	0	imperial palace temporarily built outside of the great imperial palace (Heian period)
+背臨	はいりん		0	0	copying from a model without looking at it (calligraphy)
+菌体	きんたい		0	0	bacterial cell|fungus body
+Ｌ;ｌ	エル		0	0	L; l
+岩綿	がんめん		0	0	rock wool
+岩面	がんめん		0	0	rock face
+学術研究	がくじゅつけんきゅう		0	0	academic study; academic research
+背屈	はいくつ		0	0	dorsiflexion; dorsal flexion
+行脚僧	あんぎゃそう		0	0	itinerant monk; monk on a pilgrimage
+頑陋	がんろう		0	0	stubborn and mean; obstinate and bigoted
+歌い出し	うたいだし		0	0	first line (of a poem); first bars (of a melody)
+行く年	ゆくとし;いくとし		0	0	the passing year; the old year
+行かず後家	いかずごけ		0	0	old maid; spinster
+行き交い;行交い;往き交い	ゆきかい;いきかい		0	0	coming and going; traffic
+	ガーリックトースト;ガーリック・トースト		0	0	garlic toast; toasted garlic bread
+里犬	さといぬ		0	0	pet dog; domesticated dog
+雌日芝;女日芝	めひしば;メヒシバ		0	1	southern crabgrass (Digitaria ciliaris)
+岩盤風呂	がんばんぶろ		0	0	stone sauna; facility where one rests on towels laid on a slab of heated natural rock
+行政手続;行政手続き	ぎょうせいてつづき		0	0	administrative procedure
+行政手続法	ぎょうせいてつづきほう		0	0	Administrative Procedures Act (1993)
+外帯	がいたい		0	0	area on the convex side of a mountain arc or a crescent-shaped archipelago|area of southwestern Japan south of the Median Tectonic Line
+里雪	さとゆき		0	0	snow that falls on villages
+甲斐	がい		0	0	effect; result; worth; use
+代わり;替わり;代り;替り	がわり		0	0	substitute for ...
+いやが上に;弥が上に;嫌が上に	いやがうえに		0	0	even more; all the more
+癌化;がん化;ガン化	がんか=癌化,がん化;ガンか=ガン化		0	0	becoming cancerous; canceration
+癌抑制遺伝子;がん抑制遺伝子	がんよくせいいでんし		0	0	tumour suppressor gene; tumor suppressor gene
+学級委員長	がっきゅういいんちょう		0	0	class president; head class representative
+背越し	せごし		0	0	thinly slicing soft-boned fish for sashimi
+凌霄	りょうしょう		0	0	Chinese trumpet creeper (Campsis grandiflora)
+龕像	がんぞう		0	0	Buddha figure carved into a rock|Buddha figure in a cabinet
+行手;行き手	ゆきて;いきて		0	0	someone who is going
+ガラガラ抽選	ガラガラちゅうせん		0	0	tombola; raffle drum
+外部被曝	がいぶひばく		0	0	external exposure (to radiation)
+外部電源	がいぶでんげん		0	0	external power source; external power supply
+外国語指導助手	がいこくごしどうじょしゅ		0	0	assistant language teacher; ALT; foreign national serving as an assistant teacher of English in a Japanese classroom
+外部環境	がいぶかんきょう		0	0	external environment
+翌日物	よくじつもの		0	0	overnight call; loan repaid the next day
+ガサ入れ;がさ入れ	ガサいれ=ガサ入れ;がさいれ=がさ入れ		0	0	premises search; household search
+行動力	こうどうりょく		0	0	ability to take action; ability to take initiatives; energy; dynamism
+ガラパゴス象亀	ガラパゴスぞうがめ;ガラパゴスゾウガメ		0	1	Galápagos tortoise (Geochelone nigra); Galapagos giant tortoise
+顔面筋	がんめんきん		0	0	facial muscle
+顔面神経	がんめんしんけい		0	0	facial nerve
+顎動脈	がくどうみゃく		0	0	maxillary artery
+額面価格	がくめんかかく		0	0	face value; nominal value; par value
+額角	がっかく		0	0	rostrum (of a crustacean)
+眼瞼下垂	がんけんかすい		0	0	ptosis; blepharoptosis; droopy eyelid
+外国企業	がいこくきぎょう		0	0	foreign business; foreign enterprise; foreign corporation
+学費援助	がくひえんじょ		0	0	student aid; tuition assistance
+雌雄モザイク	しゆうモザイク		0	0	gynandromorph
+雌性配偶体	しせいはいぐうたい		0	0	female gametophyte
+雌性発生	しせいはっせい		0	0	gynogenesis
+経産相	けいさんしょう		0	0	Minister of Economy, Trade and Industry
+	ガストロ		0	0	butterfly kingfish (Gasterochisma melampus); butterfly tuna; bigscale mackerel
+ガソリン車	ガソリンしゃ		0	0	gasoline-powered vehicle; gasoline automobile; gasoline car; gasoline truck
+ガラパゴス陸イグアナ	ガラパゴスりくイグアナ;ガラパゴスリクイグアナ		0	1	Galapagos land iguana (Conolophus subcristatus)
+経済行為	けいざいこうい		0	0	economic behavior; economic activities; economic act
+経済破綻	けいざいはたん		0	0	economic collapse; financial failure; bankruptcy
+ガンマ波	ガンマは		0	0	gamma wave
+学童疎開	がくどうそかい		0	0	evacuation of school children (from major cities to more rural areas, esp. during late World War II)
+背景音楽	はいけいおんがく		0	0	background music
+頑固者	がんこもの		0	0	stubborn person; bonehead; bullethead; pig-headed person
+ガリア人	ガリアじん		0	0	Gaulish people; (a) Gaul
+学生指導	がくせいしどう		0	0	student advising; student guidance
+贋作者	がんさくしゃ		0	0	counterfeiter; faker; appropriationist
+外国製品	がいこくせいひん		0	0	foreign good; foreign product
+ガラス質	ガラスしつ		0	0	glassy; vitreous
+	がさり		0	0	rustling sound
+経て	へて		0	0	through; by way of; after; via
+経営状況	けいえいじょうきょう		0	0	business conditions; trade conditions; financial situation
+経題	きょうだい		0	0	title of a scripture or sacred text (e.g. Buddhist sutra)|title on a scroll or rolled book
+経済統合	けいざいとうごう		0	0	economic integration
+	ガウンテクニック;ガウン・テクニック		0	0	gown technique (i.e. use of gowns in sterile environments)
+額装	がくそう		0	0	framed picture|framing (a picture); putting in a frame
+	がち;ガチ		0	0	serious; earnest; honest; real
+行草	ぎょうそう		0	0	running and cursive scripts
+経緯線網	けいいせんもう		0	0	graticule
+係;掛	がかり		0	0	charge; duty; person in charge; official
+学年暦	がくねんれき		0	0	school year calendar; calendar of school events and dates
+行事予定	ぎょうじよてい		0	0	schedule of events; calendar of events
+行け行け	いけいけ;イケイケ		0	0	excited; pressing forward; go-go; (in) high spirits|Go!; go-man-go!|connecting; separating
+	がしかし		0	0	however; but
+学力低下	がくりょくていか		0	0	decline in academic ability; decline in academic performance
+女木;雌木	めぎ		0	0	female plant (esp. a woody plant); gynoecious plant|indented part of a wooden joint (in construction)
+合掌組;合掌組み	がっしょうぐみ		0	0	triangular frame of a thatched roof
+行使価格	こうしかかく		0	0	exercise price; strike price; practice price
+経済学部	けいざいがくぶ		0	0	economics department; economics school
+行を共にする;行をともにする	こうをともにする	s	0	0	to go on a trip with someone; to accompany on a trip
+概念実証	がいねんじっしょう		0	0	proof of concept
+歌舞伎狂言	かぶききょうげん		0	0	kabuki play; kabuki drama|kabuki script
+歌舞伎劇	かぶきげき		0	0	kabuki play; kabuki drama
+歌舞伎舞踊	かぶきぶよう		0	0	kabuki dance
+歌舞伎踊り;歌舞伎踊	かぶきおどり		0	0	early kabuki dance
+歌舞伎芝居	かぶきしばい		0	0	kabuki play
+外国投資	がいこくとうし		0	0	foreign investment
+経済戦略	けいざいせんりゃく		0	0	economic strategy; business strategy
+ガラス越し	ガラスごし		0	0	through glass
+外相会談	がいしょうかいだん		0	0	foreign ministerial conference; meeting of foreign ministers
+経済単位	けいざいたんい		0	0	economic unit (entity involved in economic activity, e.g. households, businesses, nations)|economic unit (measurement of economic activity)
+経済圏	けいざいけん		0	0	economic bloc
+菌核	きんかく		0	0	sclerotium
+泌尿	ひにょう;ひつにょう		0	0	urination
+画塾	がじゅく		0	0	private painting school
+	ガーデナー;ガードナー		0	0	gardener
+外国映画	がいこくえいが		0	0	foreign cinema; foreign film|a foreign movie
+行政官庁	ぎょうせいかんちょう		0	0	administrative office; government agency
+行き当たり;行き当り;行当たり;行当り	いきあたり;ゆきあたり		0	0	end of a road; end of a street
+行動的	こうどうてき		0	0	active; dynamic|behavioural
+行動指針	こうどうししん		0	0	guidelines for action; personal principles
+行き付ける;行付ける	ゆきつける;いきつける	1	0	0	to visit regularly; to frequent; to haunt
+	ガチで;がちで		0	0	truly; in earnest
+蓋然的	がいぜんてき		0	0	probable; likely
+岩石層	がんせきぞう		0	0	lithologic layer; rock strata
+菌糸体	きんしたい		0	0	mycelium
+芽球	がきゅう		0	0	gemmule|blast (cell)
+芽体	がたい		0	0	blastema
+外環	がいかん		0	0	outer ring; outer loop
+外郭環状道路	がいかくかんじょうどうろ		0	0	outer ring road; orbital road
+外環道	がいかんどう		0	0	outer ring road; orbital road
+ガレオン船	ガレオンせん		0	0	galleon
+行って来い;往って来い	いってこい		0	0	going back and forth; changing scenery (theatre); fluctuation (e.g. in a market)
+岩高蘭	がんこうらん;ガンコウラン		0	1	black crowberry (Empetrum nigrum)
+灌流圧;潅流圧;かん流圧	かんりゅうあつ		0	0	perfusion pressure
+かん流;灌流;潅流	かんりゅう		0	0	perfusion
+藤撫子;富士撫子	ふじなでしこ;フジナデシコ		0	1	Dianthus japonicus (species of pink)
+背甲	はいこう		0	0	carapace
+背板	せいた;はいばん		0	0	backboard|dorsal plate; tergum
+背景幕	はいけいまく		0	0	backdrop
+背信行為	はいしんこうい		0	0	breach of faith; breach of trust; act of disloyalty
+尽れる;末枯れる;闌れる	すがれる	1	0	1	to wither (esp. plants as winter draws near); to fade; to shrivel|to pass one's prime; to start deteriorating; to begin to decline
+γ-オリザノール	ガンマオリザノール		0	0	gamma oryzanol
+	がじがじ;ガジガジ		0	0	biting; gnawing|in constant pain; irritated
+外食事業	がいしょくじぎょう		0	0	restaurant industry; dining-out industry
+灌頂	かんじょう;かんちょう		0	0	baptism-like ceremony performed by the buddhas on a bodhisattva who attains buddhahood|baptism-like ceremony for conferring onto someone precepts, a mystic teaching, etc. (in esoteric Buddhism)|pouring water onto a gravestone|teaching esoteric techniques, compositions, etc. (in Japanese poetry or music)
+楽所	がくしょ;がくそ		0	0	gagaku training place (Heian era)|place for playing instruments
+鵞口瘡菌	がこうそうきん;ガッコウソウキン		0	1	thrush fungus (Candida albicans)
+嫌気性菌	けんきせいきん		0	0	anaerobic bacteria; anaerobe
+外交配	がいこうはい		0	0	outcrossing; outbreeding
+背景放射	はいけいほうしゃ		0	0	background radiation
+学級会	がっきゅうかい		0	0	class meeting; classroom assembly
+外部リンク	がいぶリンク		0	0	external link
+外資系企業	がいしけいきぎょう		0	0	foreign-owned enterprise; company with capital participation by a foreign company; foreign-affiliated firm; alien corporation
+ガラ携	ガラけい;ガラケー;ガラケイ		0	1	(Japanese) feature phone; traditional Japanese-style cell phone (in contrast to smart phones)
+ガラパゴス化	ガラパゴスか		0	0	Galapagosization; phenomenon of companies becoming overly specialized in developing products for the domestic market
+ガラパゴス現象	ガラパゴスげんしょう		0	0	Galapagos phenomenon; Galapagos syndrome; tendency of Japanese products (e.g. cell phones) to be designed specifically for the domestic market, which are therefore unsuccessful overseas and also vulnerable to competition from imports
+含水率	がんすいりつ		0	0	moisture content; water content
+雌刈萱	めがるかや;メガルカヤ		0	1	Themeda triandra var. japonica (variety of kangaroo grass)
+学校裏サイト	がっこううらサイト		0	0	underground website or online message board for a school where students typically exchange information on tests, commit cyberbullying, etc.
+ガンカモ科;雁鴨科	ガンカモか=ガンカモ科;がんかもか=雁鴨科		0	0	Anatidae; family of birds including ducks, geese and swans
+行李柳	こりやなぎ;コリヤナギ		0	1	Salix koriyanagi (species of willow)
+牙虫	がむし;ガムシ		0	1	water scavenger beetles (Hydrophilidae family)
+賀寿	がじゅ		0	0	longevity celebration; old age anniversary
+外接ハロ	がいせつハロ		0	0	circumscribed halo
+ガムシ科	ガムシか		0	0	Hydrophilidae; insect family comprising water scavenger beetles
+背景説明	はいけいせつめい		0	0	background briefing; backgrounder
+火灯;瓦灯;火頭;瓦燈	かとう;がとう		0	0	pottery lantern (curved conical shape)
+双弓亜綱	そうきゅうあこう		0	0	Diapsida (class of amniotes)
+	ガールズバー;ガールズ・バー		0	0	small shot bar with an all-female staff
+ガンビアマングース属	ガンビアマングースぞく		0	0	Mungos; genus of mongooses
+	ガンビアマングース;ガンビア・マングース		0	0	Gambian mongoose (Mungos gambianus)
+背側皮質視覚路	はいそくひしつしかくろ		0	0	dorsal stream; parietal stream
+外側溝	がいそくこう		0	0	lateral sulcus (brain structure); Sylvian fissure; lateral fissure
+菌界	きんかい		0	0	Fungi; fungus kingdom
+諸;両;双	もろ;モロ		0	1	both|many; various; all|together
+経済波及効果	けいざいはきゅうこうか		0	0	economic ripple effect
+行動パターン	こうどうパターン		0	0	behavioral pattern
+嫌煙者	けんえんしゃ		0	0	person who dislikes smoking; anti-smoker
+嫌煙家	けんえんか		0	0	person who dislikes smoking; anti-smoker; militant nonsmoker
+龕屋	がんや		0	0	place to store a body in a coffin before burial (Okinawa)
+双曲面	そうきょくめん		0	0	hyperboloid
+嫌儲	けんちょ;けんもう;いやもう;いやもうけ		0	0	shady online money-making
+双子語	ふたごご		0	0	twin talk; twin speech; cryptophasia; idioglossia
+歌袋	うたぶくろ		0	0	bag for holding waka manuscript paper|vocal sac|pen-name of Fujitani Mitsue (1798-1824)
+経管栄養	けいかんえいよう		0	0	tube feeding; tubal feeding; intubation feeding; gavage
+経管	けいかん		0	0	feeding tube
+概言	がいげん		0	0	summary; summarization; general remarks; abstract
+捌き	さばき		0	1	handling (e.g. knife, reins); control; use; -work (e.g. footwork)|dealing with (e.g. customers); management; disposal (esp. sale of goods)
+経頭蓋磁気刺激	けいとうがいじきしげき		0	0	transcranial magnetic stimulation; TMS
+	ガチャ		0	0	capsule toy; vending machine toy|gacha; loot box; loot crate; system of selling random in-game items in video games (similar to how capsule toys are sold)
+	ガウル		0	0	gaur (Bos gaurus); Indian bison
+	ガトーセック;ガトー・セック		0	0	baked cookie
+外因死	がいいんし		0	0	death by physical trauma; violent death; exogenous death; death by an external cause
+癌死	がんし		0	0	dying of cancer
+経死	けいし		0	0	death by hanging
+蝌蚪文字	かともんじ;かともじ		0	0	ancient seal-script character
+蝌蚪;科斗	かと		0	0	tadpole|ancient seal-script character
+歌詞	うたことば		0	0	words mainly used in songs or poetry
+歌語	かご		0	0	words mainly used in songs or poetry
+学生語	がくせいご		0	0	language used by students; students' slang
+外交販売	がいこうはんばい		0	0	traveling sales
+外交販売員	がいこうはんばいいん		0	0	traveling salesman; field salesperson; trade salesperson
+	がな;がなあ		0	0	particle used to indicate the speaker's hope, desire, wish, etc. (e.g. "it would be nice if ...", "I wish there were ...", etc.)|emphatic particle|particle adding uncertainty
+背側視床	はいそくししょう		0	0	dorsal thalamus
+背側	はいそく		0	0	dorsal
+経済思想	けいざいしそう		0	0	economic ideology; (school of) economic thought
+外官	がいかん		0	0	external sense
+学習漢字	がくしゅうかんじ		0	0	primary school kanji; 1,026 kanji studied in primary school
+害人	がいじん		0	0	foreigner; gaijin
+背脂;背油	せあぶら		0	0	back fat; fatty upper part of roast pork
+合算課税	がっさんかぜい		0	0	unitary tax
+外国籍	がいこくせき		0	0	foreign citizenship; foreign nationality
+	ガルウイング;ガル・ウイング		0	0	gull wing
+眼鏡店;めがね店	がんきょうてん=眼鏡店;めがねてん		0	0	optician; optician's store
+外罰的	がいばつてき		0	0	extrapunitive; tending to blame others
+学的	がくてき		0	0	scholarly; scholastic; academic
+	ガンジャ		0	0	ganja; marijuana; cannabis
+	ガンホー		0	0	gung-ho
+崖上	がいじょう;がけうえ		0	0	cliff top
+双曲放物面	そうきょくほうぶつめん		0	0	hyperbolic paraboloid
+学術評議会	がくじゅつひょうぎかい		0	0	academic council; scientific council
+外大	がいだい		0	0	university of foreign studies; university specializing in foreign languages
+外国語大学	がいこくごだいがく		0	0	university of foreign studies; university specializing in foreign languages
+外群	がいぐん		0	0	outgroup
+額縁ショー	がくぶちショー		0	0	picture-frame show; Shōwa-era stage show in which a woman would stand half-naked in a frame (resembling a Western-style painting)
+行乞	ぎょうこつ		0	0	going on an alms round (for food); going begging (for food); going to ask for alms of food; pindacara
+	ガテン		0	0	job seeker magazine for manual labourers published by Recruit Inc. (1991-2009)|physical work|physical workers; blue-collar workers
+ガテン系	ガテンけい		0	0	physical work|physical worker; blue-collar worker
+菌床	きんしょう		0	0	mushroom bed
+	ガリンペイロ		0	0	prospector
+	ガスレーザー;ガスレーザ;ガス・レーザー;ガス・レーザ		0	0	gas laser
+行者;安者	あんじゃ		0	0	temple helper
+画力	がりょく		0	0	drawing ability; skill at art
+河太郎;川太郎	かわたろう;がわたろう;がたろう;があたろ;がたろ		0	0	kappa (mythical water-dwelling creature)
+行疫神	ぎょうやくじん;ぎょうえきじん		0	0	god of pestilence; god who spreads infectious diseases
+岳神	がくじん		0	0	mountain god
+歌神	かしん;うたがみ		0	0	god of waka; god of song; muse
+行神	こうしん		0	0	god who protects the roads; traveler's guardian deity
+	ガラパゴスペンギン;ガラパゴス・ペンギン		0	0	Galapagos penguin (Spheniscus mendiculus)
+外国株	がいこくかぶ		0	0	foreign stock; foreign equity
+外国米	がいこくまい		0	0	imported rice; foreign rice
+外国為替及び外国貿易管理法	がいこくかわせおよびがいこくぼうえきかんりほう		0	0	Foreign Exchange and Foreign Trade Control Law
+外国使節	がいこくしせつ		0	0	foreign delegation; foreign mission; diplomatic envoy
+外国人持ち株比率;外国人持株比率	がいこくじんもちかぶひりつ		0	0	foreign stock ownership ratio; foreign stockholding ratio
+里帰り出産;里帰出産	さとがえりしゅっさん		0	0	returning to one's parents' house to give birth; giving birth at one's parents' home
+画派	がは		0	0	school of painting
+経膣	けいちつ		0	0	transvaginal
+経膣分娩	けいちつぶんべん		0	0	vaginal delivery
+雌;女;妻;牝	め		0	0	female|smaller (of the two); weaker
+背赤栗鼠猿	せあかりすざる;セアカリスザル		0	1	Central American squirrel monkey (Saimiri oerstedii)
+経験上	けいけんじょう		0	0	empirical; from experience
+側板	がわいた;かわいた		0	0	stringer; slanted staircase beam|side plate; side panel; side sheet
+経皮内視鏡的胃瘻造設術	けいひないしきょうてきいろうぞうせつじゅつ		0	0	percutaneous endoscopic gastrostomy; PEG
+外側毛帯	がいそくもうたい		0	0	lateral lemniscus
+筌	うえ;うけ;せん;あげ		0	0	cylindrical bamboo fishing basket
+ガセリ菌	ガセリきん		0	0	Lactobacillus gasseri (species of bacteria)
+	ガンビア		0	0	The Gambia; Gambia
+経済人類学	けいざいじんるいがく		0	0	economic anthropology
+外臣	がいしん		0	0	foreign retainer
+槌目	つちめ		0	0	hammered mark; hammered pattern
+街頭宣伝	がいとうせんでん		0	0	carrying out (political) propaganda activity on the streets
+街宣	がいせん		0	0	carrying out (political) propaganda activity on the streets
+側桁	がわげた;かわげた		0	0	stringer; slanted staircase beam
+富士講	ふじこう		0	0	Edo-period Shinto sect dedicated to the worship of Mt. Fuji
+ガード下	ガードした		0	0	under the tracks; area under the girders of a railway or highway (often used for shops, bars, etc.)
+牌譜	はいふ;パイふ		0	0	score sheet
+牌	はい		0	0	medal; shield; badge|card on which dharani (etc.) are written|notice board (in a Zen temple)|tile (mahjong, dominos, etc.)
+いける口;行ける口	いけるくち		0	0	drinker; person who can hold their drink
+外交ルート	がいこうルート		0	0	diplomatic channel
+嵌張待ち	カンチャンまち		0	0	wait for the middle tile of a three-in-a-row which will finish one's hand
+嵌張	カンチャン		0	0	wait for the middle tile of a chow
+シャンポン待ち;双碰待ち;双ポン待ち	シャンポンまち		0	0	wait to turn either of two pairs into a pung to finish one's hand
+双ポン;双碰	シャンポン		0	1	wait to turn either of two pairs into a three-of-a-kind to finish one's hand
+外部評価	がいぶひょうか		0	0	external evaluation; third-party evaluation; external review
+牌山	はいやま;パイやま		0	0	wall; wall tiles
+	がしゃがしゃ;ガシャガシャ		0	0	(pieces of metal, etc. hitting each other) noisily|cluttered; disordered; messy
+牌姿	はいし		0	0	tiles in one's hand
+	ガーデンクレス;ガーデン・クレス		0	0	garden cress (Lepidium sativum)
+背中を向ける	せなかをむける	1	0	0	to turn one's back on|to be uninterested in
+	ガビガビ;がびがび		0	0	dried stiff (esp. of something sticky)
+行灯水母	あんどんくらげ;アンドンクラゲ		0	1	jimble (Carybdea rastoni)
+外来生物	がいらいせいぶつ		0	0	adventive species; non-native species; introduced species; alien species
+行為能力	こういのうりょく		0	0	capacity to act; legal capacity
+元本割れ	がんぽんわれ		0	0	falling below par (value); loss of principal
+ガス台	ガスだい		0	0	gas range; gas burner; gas ring; gas cooker
+	ガステーブル;ガス・テーブル		0	0	gas range; gas burner; gas ring; hot plate
+	ガチムチ		0	0	muscular; stocky; beefy
+学生鞄	がくせいかばん		0	0	school bag (usu. handheld or hung from the shoulder); schoolbag
+	ガスる	5	0	0	to get misty; to be covered in mist
+外国人参政権	がいこくじんさんせいけん		0	0	enfranchisement of foreign residents; voting rights for foreign residents
+行動に移る	こうどうにうつる	5	0	0	to take action; to start; to get started; to begin to do
+がみがみ声;ガミガミ声	がみがみこえ=がみがみ声;ガミガミこえ=ガミガミ声		0	0	growling voice; snarling voice
+外人妻	がいじんづま		0	0	foreign wife
+学術書	がくじゅつしょ		0	0	academic book; scholarly book; learned book; tome
+富める	とめる		0	0	rich; wealthy
+経営協議会	けいえいきょうぎかい		0	0	joint management council (labor and management)
+蹌踉つく	よろつく	5	0	1	to stagger; to stumble; to totter
+合焦	がっしょう;ごうしょう		0	0	being in focus (in photography); bringing into focus
+	ガチャック		0	0	gachuck; device for applying small, clip-style paper fasteners
+行政事務	ぎょうせいじむ		0	0	administrative affairs
+鰐魚	がくぎょ		0	0	crocodile; alligator; crocodilian
+双対性	そうついせい		0	0	duality
+経験を積む	けいけんをつむ	5	0	0	to gain experience; to accumulate experiences
+経皮的	けいひてき		0	0	percutaneous; transcutaneous
+経皮	けいひ		0	0	percutaneous
+経皮毒性	けいひどくせい		0	0	dermal toxicity; percutaneous toxicity
+経皮感染	けいひかんせん		0	0	percutaneous infection
+経済地理学	けいざいちりがく		0	0	economic geography
+経常勘定	けいじょうかんじょう		0	0	current account
+経口ブドウ糖負荷試験	けいこうブドウとうふかしけん		0	0	oral glucose tolerance test; OGTT
+行優先	ぎょうゆうせん		0	0	row-major (e.g. vector)
+加油	ジャーユー;ジャーヨウ;ジャヨウ;ガーヤウ		0	0	keep going; hang in there; go for it; add oil
+頑張れ	がんばれ;ガンバレ		0	1	hang in there; go for it; keep at it; do your best
+経塚	きょうづか		0	0	sutra mound
+行く方	ゆくかた		0	0	(one's) destination
+嫌や	いやや;やや		0	1	no; quit it; no way
+外来科	がいらいか		0	0	outpatient department
+学年別漢字配当表	がくねんべつかんじはいとうひょう		0	0	list of kanji by school year
+雌雄を決する	しゆうをけっする	s	0	0	to have a showdown; to settle (e.g. a dispute)
+難い;悪い	にくい;がたい=難い	i	6	1	difficult to ...; hard to ...
+学生会館	がくせいかいかん		0	0	student union; student center; students' hall
+経過観察	けいかかんさつ		0	0	(medical) follow-up; observation
+行水名残	ぎょうずいなごり		0	0	end of outdoor baths (in autumn)
+嫌われ者;嫌われもの	きらわれもの		0	0	hated person; disliked person; unpopular person; person shunned by others
+歌曲集	かきょくしゅう		0	0	song collection; collection of lieder
+行動綱領	こうどうこうりょう		0	0	code of conduct; code of practice|action program; plan of action
+行動をとる;行動を取る	こうどうをとる	5	0	0	to act; to take action
+額入り	がくいり		0	0	framed (e.g. poster, painting)
+頑火輝石	がんかきせき		0	0	enstatite
+がぶり付く	がぶりつく	5	0	1	to bite at; to snap at; to sink one's teeth into
+外交旅券	がいこうりょけん		0	0	diplomatic passport
+臥具	がぐ		0	0	bedding|kasaya; monk's stole
+富士塚	ふじづか		0	0	mound made in the image of Mt. Fuji
+歌唱指導	かしょうしどう		0	0	teaching of singing
+画像認証	がぞうにんしょう		0	0	verification by image (e.g. CAPTCHA); image authentication
+行き掛けの駄賃;行きがけの駄賃;いきがけの駄賃;ゆきがけの駄賃	いきがけのだちん=行き掛けの駄賃,行きがけの駄賃,いきがけの駄賃;ゆきがけのだちん=行き掛けの駄賃,行きがけの駄賃,ゆきがけの駄賃		0	0	taking the opportunity to do something; doing something incidentally; doing something while (you) are at it; doing something on the way
+学生結婚	がくせいけっこん		0	0	student marriage (esp. university, college, etc. students)
+背張海豚	せっぱりいるか;セッパリイルカ		0	1	Hector's dolphin (Cephalorhynchus hectori)
+経済事情	けいざいじじょう		0	0	economic condition; economic circumstances; financial situation
+翌々週	よくよくしゅう		0	0	the week after the following week; two weeks later; two weeks after that
+	ガイドツアー;ガイド・ツアー		0	0	guided tour
+ガイド付きツアー	ガイドつきツアー		0	0	guided tour
+眼球舐め;眼球なめ	がんきゅうなめ		0	0	oculolinctus; worming; eyeball-licking fetishism
+害のない;害の無い	がいのない	i	0	0	harmless; innocuous; safe; benign
+瀬戸茅;背戸茅	せとがや;セトガヤ		0	1	Japanese foxtail (Alopecurus japonicus)
+外出禁止令	がいしゅつきんしれい		0	0	curfew
+	ガールズ		0	0	girls; women
+行動規範	こうどうきはん		0	0	standard of conduct; code of behavior; moral code; culture (of an organization)
+双務	そうむ		0	0	bilaterality (e.g. of a contract); two-sidedness (e.g. of a treaty)
+	ガングリオシドーシス		0	0	gangliosidosis
+賀儀	がぎ		0	0	celebratory ceremony; celebration
+行く先々;行く先先	ゆくさきざき;いくさきざき		0	0	everywhere; everywhere one goes; wherever one goes
+	ガールズトーク;ガールズ・トーク		0	0	girls' talk
+嫌い	ぎらい		0	0	dislike; hatred; fear
+	ガタイがいい;がたいがいい	i	0	0	big and brawny; well built; gigantic
+含嗽;含漱	がんそう;うがい=含嗽		0	0	gargling; rinsing one's mouth
+外政	がいせい		0	0	foreign policy; diplomatic affairs
+学法	がくほう		0	0	(legally) incorporated educational institution
+顔面潮紅	がんめんちょうこう		0	0	hot flush; hot flash
+眼底検査	がんていけんさ		0	0	funduscopy; fundus examination; ophthalmoscopy
+	ガレット		0	0	galette
+歌舞伎症候群	かぶきしょうこうぐん		0	0	Kabuki syndrome; Kabuki makeup syndrome
+岩稜;巌稜	がんりょう		0	0	ridge of a cliff; rock ridge
+巌;巖	いわお		0	0	huge rock; massive boulder
+害虫駆除	がいちゅうくじょ		0	0	pest extermination; pest control
+行きそびれる	いきそびれる	1	0	0	to miss out on going; to fail to go
+崖下	がいか;がけした		0	0	below a cliff
+背わた;背ワタ;背腸	せわた=背わた,背腸;せワタ=背ワタ		0	0	vein of a shrimp (prawn); digestive tract of a shrimp; sand vein
+頑張ろう	がんばろう		0	0	pull together!; give it your best shot!; let's do this!
+嫌になる	いやになる	5	0	0	to get fed up with; to get sick of; to become disgusted with
+外被	がいひ		0	0	(protective) coat; casing; housing; jacket
+外航	がいこう		0	0	foreign voyage; outward voyage
+背黒海蛇	せぐろうみへび;セグロウミヘビ		0	1	yellow-bellied sea snake (Pelamis platura); yellowbelly sea snake; pelagic sea snake
+ガラス化法	ガラスかほう		0	0	vitrification (esp. oocyte cryopreservation)
+ガラス化	ガラスか		0	0	vitrification
+嫌中憎韓	けんちゅうぞうかん		0	0	Dislike China, Hate Korea; publishing genre of anti-Chinese and Korean books and magazines
+嫌な天気	いやなてんき		0	0	bad weather; nasty weather
+学究肌	がっきゅうはだ		0	0	academic type; scholarly turn of mind
+学都	がくと		0	0	university town; college town
+画素密度	がそみつど		0	0	pixel density
+行政不服審査法	ぎょうせいふふくしんさほう		0	0	Administrative Appeal Act (1962); Administrative Complaint Investigation Law
+行動圏	こうどうけん		0	0	home range
+ガンマ分布;γ分布;Γ分布	ガンマぶんぷ		0	0	gamma distribution
+眼光人を射る	がんこうひとをいる	1	0	0	to pierce someone with one's gaze
+画竜	がりょう;がりゅう		0	0	drawn dragon; painted dragon
+芽生	がせい		0	0	gemmation
+行書体	ぎょうしょたい		0	0	semi-cursive style (of writing Chinese characters); running style
+	ガムシロ		0	0	gomme syrup; gum syrup
+合奏協奏曲	がっそうきょうそうきょく		0	0	concerto grosso
+外的生活	がいてきせいかつ		0	0	material life; material aspects of life
+ガタイが良い;がたいが良い	ガタイがよい=ガタイが良い;がたいがよい=がたいが良い	i	0	0	big and brawny; well built; gigantic
+双樹	そうじゅ		0	0	two trees|sal (tree) (Shorea robusta); saul
+富贍	ふせん		0	0	affluence
+	ガラディナー;ガラ・ディナー		0	0	gala dinner
+経てば	たてば		0	0	after; in (an amount of time)
+骸炭	がいたん		0	0	coke (carbon fuel)
+富の再分配	とみのさいぶんぱい		0	0	redistribution of wealth
+酌量減軽	しゃくりょうげんけい		0	0	reduction of punishment in the light of extenuating circumstances
+ガラスの天井	ガラスのてんじょう		0	0	glass ceiling
+ガラス天井	ガラスてんじょう		0	0	glass ceiling
+月天子	がってんし		0	0	Chandra (Hindu moon god also revered as one of the twelve devas in Shingon Buddhism)
+月天	がってん		0	0	Chandra (Hindu moon god also revered as one of the twelve devas in Shingon Buddhism)
+月宮殿	げっきゅうでん;がっくうでん;がっくでん		0	0	moon palace of the Hindu god Chandra|imperial palace
+月宮	げっきゅう;がっくう;がっく		0	0	moon palace of the Hindu god Chandra
+経済的不平等	けいざいてきふびょうどう		0	0	economic inequality
+行政代執行	ぎょうせいだいしっこう		0	0	administrative subrogation
+経	けい		0	0	warp (weaving)|longitude|scripture; sutra|trans-
+経会陰生検	けいえいんせいけん		0	0	transperineal biopsy (esp. of the prostate)
+経営協会	けいえいきょうかい		0	0	management association; management conference; management institute
+	ガトーショコラ;ガトー・ショコラ		0	0	chocolate cake
+がめ煮	がめに		0	0	chicken stew with taro, carrot, burdock, etc.
+	ガーリー		0	0	girly; girlish
+外国為替及び外国貿易法	がいこくかわせおよびがいこくぼうえきほう		0	0	Foreign Exchange and Foreign Control Trade Law
+外国会社	がいこくかいしゃ		0	0	foreign corporation; overseas company
+行列店	ぎょうれつてん		0	0	restaurant with long lines
+行動派	こうどうは		0	0	active people; doers; people who get things done
+里親会	さとおやかい		0	0	adoption event for homeless animals|foster parents association
+経験不足	けいけんぶそく		0	0	lack of experience
+癌研究所	がんけんきゅうしょ		0	0	cancer research institute; cancer research center (centre)
+がん研究;癌研究;ガン研究	がんけんきゅう=がん研究,癌研究;ガンけんきゅう=ガン研究		0	0	cancer research
+メス猫;雌猫;牝猫	メスねこ=メス猫;めすねこ=雌猫,牝猫;めねこ=雌猫,牝猫		0	0	female cat
+双峰	そうほう		0	0	two-humped; two-peaked; bimodal
+学生ローン	がくせいローン		0	0	student loan
+外生的	がいせいてき		0	0	exogenous
+外生性	がいせいせい		0	0	exogeneity
+外生	がいせい		0	0	exogenous; heterogenous; ectotrophic; extraneous
+外生菌根	がいせいきんこん		0	0	ectomycorrhiza
+外生変数	がいせいへんすう		0	0	exogeneous variable
+行くあて;行く当て	いくあて		0	0	somewhere to go; place to go
+	ガラホ		0	0	smartphone with features of a typical Japanese feature phone
+双胴船	そうどうせん		0	0	double-hull boat; catamaran
+塌菜	たあさい;タアサイ;ターサイ		0	1	tatsoi (Brassica rapa); tah tsai; rosette bok choy
+菌根	きんこん		0	0	mycorrhiza
+眼視観測	がんしかんそく		0	0	visual observation
+賀詞交換会	がしこうかんかい		0	0	New Year party where greetings (or business cards, etc.) are exchanged
+軌道共鳴	きどうきょうめい		0	0	orbital resonance
+軌道傾斜角	きどうけいしゃかく		0	0	orbital inclination
+軌道力学	きどうりきがく		0	0	orbital mechanics
+軌道マヌーバ	きどうマヌーバ		0	0	orbital maneuver
+雌松	めまつ;メマツ		0	0	Japanese red pine (Pinus densiflora); Japanese umbrella pine; tanyosho pine
+学習書	がくしゅうしょ		0	0	book for learners; study book
+行政庁	ぎょうせいちょう		0	0	administrative agency; government authorities
+経験則	けいけんそく		0	0	rule of thumb
+学問僧	がくもんそう		0	0	scholar monk
+外交行嚢;外交行のう	がいこうこうのう		0	0	diplomatic bag; diplomatic pouch
+外交封印袋	がいこうふういんぶくろ		0	0	diplomatic bag; diplomatic pouch
+がいし引き工事;碍子引き工事	がいしびきこうじ		0	0	knob-and-tube wiring; insulator wiring; electrical wiring strung on surface-mounted insulators
+ガス代	ガスだい		0	0	gas bill
+学習性無力感	がくしゅうせいむりょくかん		0	0	learned helplessness (psychology)
+経営理念	けいえいりねん		0	0	management philosophy; management principles; managerial creed
+がんばったで賞;頑張ったで賞	がんばったでしょう		0	0	try-hard award; consolation prize
+かごめ昆布;籠目昆布	かごめこんぶ;ガゴメコンブ		0	1	kagome kombu (Saccharina sculpera)
+	ガスライティング		0	0	gaslighting (psychology)
+捌ける	はける	1	0	1	to drain; to flow (unobstructed); to run off|to sell well; to be in good demand|to exit the stage; to remove (a prop) from the stage
+	ガルガネッリ		0	0	garganelli
+里づくり;里作り	さとづくり		0	0	rural community development; rural community activation
+	ガイノイド		0	0	gynoid; fembot; female android (esp. in science fiction)
+経緯度	けいいど		0	0	longitude and latitude
+経緯度原点	けいいどげんてん		0	0	standard datum of geographic coordinates; point of origin of longitude and latitude; geodetic datum
+行動特性	こうどうとくせい		0	0	behavioral characteristic; behavioral trait
+外気冷房	がいきれいぼう		0	0	ambient air cooling; cooling with outside air
+	ガブッと;がぶっと;ガプッと;がぷっと		0	0	chomping; gulping; with a big bite
+行かん	いかん		0	1	wrong; not good; of no use|hopeless; past hope|must not do
+背痛	はいつう		0	0	backache; back pain
+経営努力	けいえいどりょく		0	0	management effort; managerial effort; operation action
+顔面騎乗	がんめんきじょう		0	0	facesitting (sex act)
+顔騎	がんき		0	0	facesitting (sex act)
+灌漑農業;潅漑農業	かんがいのうぎょう		0	0	irrigation farming
+画面共有	がめんきょうゆう		0	0	screen sharing
+行動家	こうどうか		0	0	doer; person of action
+経験的概念	けいけんてきがいねん		0	0	empirical concepts
+経験批判論	けいけんひはんろん		0	0	empiriocriticism
+外務審議官	がいむしんぎかん		0	0	deputy foreign minister
+雌株	めかぶ		0	0	female plant
+学年主任	がくねんしゅにん		0	0	head of year; teacher in charge of all classes for a whole year
+槌音;つち音	つちおと		0	0	hammering sound; hammering
+岩石惑星	がんせきわくせい		0	0	rocky planet; terrestrial planet
+	ガスジャイアント;ガス・ジャイアント		0	0	gas giant
+ガルバニ電池;ガルバーニ電池	ガルバニでんち=ガルバニ電池;ガルバーニでんち=ガルバーニ電池		0	0	galvanic cell; voltaic cell
+	ガルバリウム;ガルバニウム		0	0	Galvalume (brand name); Galvanium; steel with an Al-Zn coating
+軌道上	きどうじょう		0	0	in orbit
+牌九	パイガオ;パイゴウ		0	0	pai gow (Chinese gambling game played with dominoes)
+岩隠子;雁甲蠃	がんがぜ;ガンガゼ		0	0	black longspine urchin (Diadema setosum)
+	ガイジ		0	0	retard; moron; cripple
+双璧をなす;双璧を成す	そうへきをなす	5	0	0	to be a match for; to rival; to be equal to
+行方をくらます;行方を晦ます;行方を暗ます	ゆくえをくらます	5	0	0	to disappear; to vanish; to bolt; to go into hiding
+岩屑	がんせつ		0	0	detritus; debris
+瓦窯	がよう;かわらがま		0	0	tile kiln
+経血	けいけつ		0	0	menstrual blood
+経験を生かす	けいけんをいかす	5	0	0	to draw on one's experience; to make good use of one's experience; to turn one's experience to good account
+画面構成	がめんこうせい		0	0	screen layout (film, television); window layout (computer); photo layout; page layout
+玩具銃	がんぐじゅう		0	0	toy gun
+	ガモット;ガマット		0	0	color gamut; colour gamut
+外傷体験	がいしょうたいけん		0	0	traumatic experience
+背にする	せにする	s	0	0	to turn one's back to
+忌み数;忌数	いみかず		0	0	unlucky number
+歌うたい;歌唄い;歌歌い;歌謡い	うたうたい		0	0	singer; vocalist|nagauta singer (in kabuki)|singer of noh chants
+背負ってる	しょってる		0	1	to be conceited; to be stuck up; to be full of oneself; to be cocky
+眼肉	がんにく		0	0	meat around the eyes of a fish
+ガス入り	ガスいり		0	0	gas-filled (lamp, tube, counter, etc.)|carbonated water
+岳母	がくぼ		0	0	wife's mother; mother-in-law
+双子星	ふたごぼし		0	0	binary star
+ガイア仮説	ガイアかせつ		0	0	Gaia hypothesis; Gaia theory; Gaia principle
+ガイア理論	ガイアりろん		0	0	Gaia theory; Gaia principle; Gaia hypothesis
+街頭アンケート	がいとうアンケート		0	0	street survey; opinion poll performed on street; on-street questionnaire
+街頭インタビュー	がいとうインタビュー		0	0	man-on-the-street interview; vox populi; vox pop; curbside interview
+行きしな	いきしな;ゆきしな		0	0	(on) the way; (on) one's way; (en) route
+経済社会学	けいざいしゃかいがく		0	0	economic sociology
+外光派	がいこうは		0	0	pleinairism; pleinairisme; cult of the open air|painter of pleinairisme; pleinairist
+画餅に帰す	がべいにきす	5	0	0	to come to nothing; to end in failure; to fall through
+外国人タレント	がいこくじんタレント		0	0	non-Japanese celebrity; foreigner celebrity
+壌土	じょうど		0	0	soil|loamy soil; loam; soil with clay content of 25-37.5%
+	ガタガタになる;がたがたになる	5	0	0	to break down; to collapse; to fall apart
+含銅	がんどう		0	0	cupriferous; containing copper
+強盗提灯;龕灯提灯	がんどうちょうちん		0	0	flashlight-like lantern with a freely rotating candle that only directs light forward
+忌み子	いみこ		0	0	unwanted child; shunned child
+瓦石	がせき		0	0	worthless thing; garbage; roof tile and stone|brick
+	ガルナッチャ		0	0	Garnacha (wine grape variety)
+肯んじる;肯じる	がえんじる	1	0	0	to consent; to allow; to accept; to agree
+	ガルガネーガ;ガルガーネガ;ガルガネガ		0	0	Garganega (wine grape variety)
+ガリシア語	ガリシアご		0	0	Galician (language)
+背広組	せびろくみ		0	0	civil servants; bureaucrat
+歌い回し	うたいまわし		0	0	manner of singing
+双葉鈴木竜	ふたばすずきりゅう;フタバスズキリュウ		0	1	Futabasaurus suzukii (species of plesiosaur)
+行動食	こうどうしょく		0	0	high-energy food (climbing, etc.); backpacking food; provisions; rations
+	ガンシップ		0	0	gunship
+眼疾患	がんしっかん		0	0	eye disease
+行政上	ぎょうせいじょう		0	0	administrative
+経済主体	けいざいしゅたい		0	0	economic unit; economic agent; economic entity
+幌向苺	ほろまいいちご;ホロムイイチゴ		0	1	cloudberry (Rubus chamaemorus)
+我利我利	がりがり;ガリガリ		0	1	focusing on only one thing; obsessively; intensely|selfish; self-serving
+背水	はいすい		0	0	backwater
+行末	ぎょうまつ		0	0	end of a line (of writing); line break
+	がし		0	0	as if to say; as though
+歌物語	うたものがたり		0	0	collection of short Heian period tales in the form of poems
+合体字	がったいじ		0	0	ligature (writing, typography)
+外患罪	がいかんざい		0	0	treason; conspiracy against one's country
+外寇	がいこう		0	0	foreign invasion; foreign attack; foreign force
+駕	が		0	0	vehicle; horse-drawn carriage
+イヤイヤ期;いやいや期;嫌々期;嫌嫌期	イヤイヤき=イヤイヤ期;いやいやき=いやいや期,嫌々期,嫌嫌期		0	0	terrible twos (developmental stage in toddlers)
+がったり三両	がったりさんりょう		0	0	even small mistakes can be costly
+外部委託	がいぶいたく		0	0	outsourcing
+	がったり		0	0	suddenly (esp. falling); dramatically
+餓鬼んちょ	がきんちょ;ガキンチョ;ガキんちょ		0	1	brat; kid; urchin; little devil
+	ガラ;ガーラ		0	0	gala
+がら落ち;瓦落落ち	がらおち		0	0	sudden fall in stock prices; stock market crash
+瓦落	がら		0	1	sudden fall in stock prices; stock market crash
+経口補水液	けいこうほすいえき		0	0	oral rehydration solution
+否が応にも;いやが応にも;嫌が応にも	いやがおうにも		0	0	whether one likes it or not; whether willing or not; willy-nilly
+餓虎	がこ		0	0	starving tiger
+	ガストロパブ		0	0	gastropub
+	ガチホモ		0	0	person who is genuinely gay (i.e. not pretending)
+双親	もろおや;そうしん		0	0	both parents
+外陰	がいいん		0	0	vulva; pudenda
+泌尿器科医	ひにょうきかい		0	0	urologist
+ガラス瓶;硝子瓶	ガラスびん;ガラスビン		0	0	glass bottle; glass jar; phial; vial
+嫌中	けんちゅう		0	0	dislike of China; hatred of China
+	ガー;がー;ガ		0	0	(but) what about (the) ...; (but) what about those ...
+外交上	がいこうじょう		0	0	diplomatic; diplomatically
+	がはは;ガハハ		0	0	bahaha; bwahaha
+外国人技能実習制度	がいこくじんぎのうじっしゅうせいど		0	0	foreign trainee system; technical intern training program
+ガラス扉	ガラスとびら		0	0	glass door
+嫌よ嫌よも好きのうち;嫌よ嫌よも好きの内;いやよいやよも好きのうち;いやよいやよも好きの内;イヤよイヤよも好きのうち;イヤよイヤよも好きの内	いやよいやよもすきのうち=嫌よ嫌よも好きのうち,嫌よ嫌よも好きの内,いやよいやよも好きのうち,いやよいやよも好きの内;イヤよイヤよもすきのうち=イヤよイヤよも好きのうち,イヤよイヤよも好きの内		0	0	saying no is also an expression of fondness; no often means yes; the lady doth protest too much
+背丸箱亀	せまるはこがめ;セマルハコガメ		0	1	Chinese box turtle (Cuora flavomarginata)
+背筋	はいきん		0	0	muscles of the back; back muscles
+	ガチる;がちる	5	0	0	to do earnestly; to get serious
+外部委託先	がいぶいたくさき		0	0	subcontractor; outsourcing contractor
+経験者は語る	けいけんしゃはかたる		0	0	take it from me; trust me, I'm talking from experience; word to the wise
+嫌味を言う;嫌みを言う;いやみを言う	いやみをいう	5	0	0	to make snide remarks; to put into bad mood
+行雲	こううん		0	0	drifting clouds
+	ガールズグループ;ガールズ・グループ		0	0	girl group
+	ガールズバンド;ガールズ・バンド		0	0	girl band; all-female band
+岩松;巌松	がんしょう		0	0	pine tree growing on a rock
+がしゃ髑髏	がしゃどくろ		0	1	Gashadokuro; mythical giant skeleton monster
+層倍;相倍;双倍	そうばい		0	0	times
+	ガラガラポン;がらがらぽん		0	0	taking something apart and rebuilding it from scratch; wiping the slate clean; starting anew|lottery wheel
+合筆	がっぴつ;ごうひつ		0	0	consolidation of lots; land consolidation
+外壁材	がいへきざい		0	0	exterior finish material; exterior wall material
+外婚制	がいこんせい		0	0	exogamy
+ガチンコ勝負	ガチンコしょうぶ		0	0	head-on fight; head-to-head contest; serious contest
+外名	がいめい		0	0	exonym; xenonym
+嫌われ役	きらわれやく		0	0	(playing an) unpopular role; (taking on an) unpopular task
+ガチ勢	ガチぜい		0	0	hardcore crowd; people who take their hobby or interest very seriously
+雁首草	がんくびそう;ガンクビソウ		0	1	Carpesium divaricatum (species of flowering plant)
+画面コピー	がめんコピー		0	0	screen capture; screen dump; screen grab
+我慢ならない	がまんならない	i	0	0	unbearable; intolerable; insufferable
+外見上	がいけんじょう		0	0	outward; superficial; external; apparent
+翌日着	よくじつちゃく		0	0	next-day arrival (e.g. overnight flight)
+含蜜糖	がんみつとう		0	0	non-centrifugal sugar; sugar extracted by evaporation
+	ガッチャ		0	0	gotcha; got you
+外毒素	がいどくそ		0	0	exotoxin; extracellular toxin
+幌別鉱	ほろべつこう		0	0	horobetsuite
+はめ殺し窓;嵌め殺し窓	はめごろしまど;はめころしまど		0	0	fixed window; window that doesn't open
+行きがかり上;行き掛かり上;行き掛り上	いきがかりじょう;ゆきがかりじょう		0	0	by force of circumstance; in the circumstances; given the circumstances
+幌満鉱	ほろまんこう		0	0	horomanite
+ガラス光沢	ガラスこうたく		0	0	vitreous lustre (luster); glassy lustre
+がらくたＤＮＡ;ガラクタＤＮＡ	がらくたディーエヌエー=がらくたＤＮＡ;ガラクタディーエヌエー=ガラクタＤＮＡ		0	0	junk DNA
+	ガッデム		0	0	goddamn
+外出禁止	がいしゅつきんし		0	0	curfew; lockdown; grounding
+外核	がいかく		0	0	outer core (of Earth)
+楽琵琶	がくびわ		0	0	large 4-stringed biwa used in gagaku
+嫌な思いをする	いやなおもいをする	s	0	0	to feel uncomfortable; to be offended; to have a bad time
+諸手;もろ手;双手;両手	もろて;もろで;そうしゅ=双手		0	0	both hands
+ガチ恋	ガチこい		0	0	being in love with an idol, actor, etc.; fan who is in love with an idol, actor, etc.
+牝狐;女狐;雌狐	めぎつね		0	0	female fox; vixen; she-fox|woman who deceives men
+願人	がんにん		0	0	petitioner|person who prays|beggar-priest
+行ってき;行って来	いってき		0	1	bye; see ya (afterwards); have fun; get going, now
+外部バス	がいぶバス		0	0	external bus
+ガードが固い;ガードが堅い	ガードがかたい	i	0	0	having one's guard up; not showing weak points|(of women) resisting attempts of being hit on; being distrustful of potential love interests; prudish
+街路灯	がいろとう		0	0	street light; streetlamp
+合点承知之助;合点承知の助;がってん承知之助;がってん承知の助	がってんしょうちのすけ		0	0	got it; roger; leave it to me
+眼症状	がんしょうじょう		0	0	eye symptom; ocular manifestation
+ガス井	ガスせい		0	0	(natural) gas well
+合邦	がっぽう		0	0	merger (of countries); union; confederation
+嫌みったらしい;厭みったらしい	いやみったらしい	i	0	0	disagreeable; unpleasant; nasty; detestable
+ガンを飛ばす	ガンをとばす	5	0	0	to stare (at); to glare
+経営家族主義	けいえいかぞくしゅぎ		0	0	management familism; paternalistic management; family management style organizational philosophy
+歌いだす;歌い出す	うたいだす	5	0	0	to break into song; to burst into song; to begin singing
+泌乳	ひつにゅう;ひにゅう		0	0	lactation
+行動分析学	こうどうぶんせきがく		0	0	behaviour analysis; behavior analysis
+がっぷり四つ	がっぷりよつ		0	0	grappling firmly; being locked together
+双曲幾何学	そうきょくきかがく		0	0	hyperbolic geometry
+薤白	がいはく		0	0	Japanese leek bulb (a traditional medicine)
+経済相	けいざいしょう		0	0	Minister of Finances; Minister for the Economy
+里地里山	さとちさとやま		0	0	mountain villages and neighbouring agricultural, forest, etc. areas
+里地	さとち		0	0	mountain village (region)
+経済進出	けいざいしんしゅつ		0	0	economic invasion; economic operations (in another country)
+ガン無視	ガンむし		0	0	completely disregarding
+背負って立つ	しょってたつ	5	0	0	to work as the backbone (of); to bear responsibility (for); to be the mainstay (of); to be the central part (of)
+	ガチマヤー;がちまやー;ガチマイ		0	0	glutton; gourmand
+経済難民	けいざいなんみん		0	0	economic refugee
+外交努力	がいこうどりょく		0	0	diplomatic efforts
+眼瞼内反	がんけんないはん		0	0	palpebral nerve; palpebral entropion; entropion of the eyelids
+歌意	かい		0	0	meaning of a song|meaning of a tanka
+概	がい		0	0	appearance; look; aspect
+臥位	がい		0	0	lying down (of body); reclining position; decubitus
+楽	がく		0	0	music|old Japanese court music; gagaku
+眼	がん		0	0	eye|insight; vision; power of observation
+軌	き		0	0	rut; wheel track|distance between two wheels; gauge
+双極	そうきょく		0	0	having two poles; bipolar
+害をなす;害を成す	がいをなす	5	0	0	to cause harm (to)
+願を立てる;願をたてる	がんをたてる	1	0	0	to make a wish (to a god); to pray (for the fulfilment of a wish)
+背中を押す	せなかをおす	5	0	0	to push someone (towards); to encourage someone
+行蘊	ぎょううん		0	0	formation of volition; aggregate of volition
+合葬	がっそう;ごうそう		0	0	joint burial; group burial; burying together
+背中を追う	せなかをおう	5	0	0	to walk behind someone|to follow in someone's footsteps
+行き場所	いきばしょ;ゆきばしょ		0	0	place to go; place one can go
+外出自粛	がいしゅつじしゅく		0	0	refraining from going outside; staying indoors
+行動制限	こうどうせいげん		0	0	movement restriction
+画像石	がぞうせき		0	0	stone with a picture carved into it (ancient China)
+画面越し	がめんごし		0	0	through a (computer, etc.) screen
+学習帳	がくしゅうちょう		0	0	workbook; exercise book
+経済ナショナリズム	けいざいナショナリズム		0	0	economic nationalism
+経済動物	けいざいどうぶつ		0	0	livestock; farm animals
+	ガリカニスム		0	0	Gallicanism
+背戸の馬も相口;背戸の馬も合い口	せどのうまもあいくち		0	0	even an unruly horse can be tamed
+	ガラポン;がらぽん		0	0	lottery wheel
+	ガラスペン;ガラス・ペン		0	0	glass pen
+行法	ぎょうほう;ぎょうぼう		0	0	carrying out of rules; enforcing the law; execution|practice of Buddhism; Buddhist training
+概念図	がいねんず		0	0	conceptual diagram; schematic drawing; concept map
+	ガジ;がじ		0	0	short blade used for pickpocketing or to cut oneself loose from police rope
+学齢簿	がくれいぼ		0	0	register of school-age children
+概要欄	がいようらん		0	0	description box (e.g. on a website); summary list
+翌日配達	よくじつはいたつ		0	0	next-day delivery
+ガス自殺	ガスじさつ		0	0	gas suicide; suicide by inhalation of gas
+富山	とやま		0	0	Toyama (city, prefecture)
+経距	けいきょ		0	0	departure (surveying, etc.)
+鵞足炎	がそくえん		0	0	pes anserine bursitis; goosefoot bursitis; knee tendon bursitis
+外来診療	がいらいしんりょう		0	0	outpatient care; ambulatory care
+	がたんごとん;ガタンゴトン		0	0	clickety-clack
+ガンを付ける	ガンをつける	1	0	0	to alter a card so that it can be used for cheating
+外交公電	がいこうこうでん		0	0	diplomatic cable; diplomatic telegram
+	ガントリー		0	0	gantry
+歌人は居ながらにして名所を知る	かじんはいながらにしてめいしょをしる		0	0	poets can stay in one place and still know all the famous sights
+ガス器具	ガスきぐ		0	0	gas appliance
+境界;経界	けいかい		0	0	land boundary; border (between properties)
+外コン	がいコン		0	0	foreign consulting company; foreign consulting business
+背徳感	はいとくかん		0	0	sense of guilty pleasure; feeling of naughtiness
+画展	がてん		0	0	exhibition of pictures; painting exhibition; art exhibition
+画仙	がせん		0	0	master painter
+画論	がろん		0	0	treatise on painting; essay on painting; theory of painting
+行刑	ぎょうけい		0	0	execution of a sentence (esp. imprisonment)
+行嚢	こうのう		0	0	mailbag
+歌誌	かし		0	0	tanka magazine
+ガイアナ共和国	ガイアナきょうわこく		0	0	Co-operative Republic of Guyana
+顔面痙攣;顔面けいれん	がんめんけいれん		0	0	facial spasm; facial tic
+里道	りどう;さとみち		0	0	non-legal public road (sometimes no longer physically existing)
+	ガチオタ;ガチヲタ		0	0	super otaku; super geek
+経済連携協定	けいざいれんけいきょうてい		0	0	economic partnership agreement; EPA
+顎関節症	がくかんせつしょう		0	0	temporomandibular joint disorder; temporomandibular joint dysfunction; TMD; TMJ
+行きはよいよい帰りは怖い;行きは良い良い帰りは怖い;行きはよいよい帰りはこわい	いきはよいよいかえりはこわい;ゆきはよいよいかえりはこわい		0	0	going there is easy but coming back is hard
+行方知れず	ゆくえしれず		0	0	missing (of a person); lost; unaccounted for; whereabouts unknown
+学校帰り	がっこうかえり		0	0	returning from school; going home from school
+経団連	けいだんれん		0	0	Japan Business Federation; Keidanren
+背光性	はいこうせい		0	0	negative heliotropism
+学級担任	がっきゅうたんにん		0	0	homeroom teacher; form teacher
+経費で落とす	けいひでおとす	5	0	0	to charge to the company; to put on an expense account; to write off as an expense
+	ガンギマリ;ガンぎまり		0	0	euphoric face (from taking drugs)
+外皮系	がいひけい		0	0	integumentary system
+双六盤	すごろくばん		0	0	ban-sugoroku board (usu. wooden); sugoroku board
+ギャラン反射;ガラント反射	ギャランはんしゃ=ギャラン反射;ガラントはんしゃ=ガラント反射		0	0	Galant reflex
+外化	がいか		0	0	externalization
+ガラスの崖	ガラスのがけ		0	0	glass cliff (corporate leadership)
+経費支弁者	けいひしべんしゃ		0	0	financial supporter (of a visa applicant); financial sponsor
+岩片	がんぺん		0	0	rock fragment
+学生支援緊急給付金	がくせいしえんきんきゅうきゅうふきん		0	0	Emergency Student Support Handout (during the COVID-19 pandemic)
+合当理	がったり		0	0	banner mounting at the back of samurai armor
+眼軸	がんじく		0	0	geometrical axis (of the eye)
+眼軸長	がんじくちょう		0	0	axial length (of the eye)
+雌豚;メス豚	めすぶた=雌豚;メスぶた=メス豚;メスブタ		0	0	female pig; sow|fat woman; perverted woman

@@ -1,0 +1,621 @@
+漢数字ゼロ	かんすうじゼロ		0	0	"kanji" zero
+溢れる	あぶれる	1	0	1	to fail (in getting a job); to miss out (at fishing, hunting, etc.)|to be left out; to be crowded out
+逢瀬	おうせ		0	0	rendezvous; tryst; (lover's) meeting; (secret) date
+逢着	ほうちゃく		0	0	encounter; face
+溢れ	あふれ		0	1	overflow
+溢れる	あふれる	1	5	1	to overflow; to brim over; to flood
+溢れ出る;あふれ出る;溢れでる	あふれでる	1	0	0	to overflow from something full
+溢水	いっすい		0	0	inundation; overflow
+溢流	いつりゅう		0	0	overflow; spill
+会う;逢う;遭う;遇う	あう	5	6	0	to meet; to encounter; to see|to have an accident; to have a bad experience
+会わせる;遭わせる;逢わせる	あわせる	1	0	0	to make (someone) to meet; to let (someone) meet|to expose to; to subject to
+漢英	かんえい		0	0	Kanji to English (dictionary)
+漢英字典;漢英辞典	かんえいじてん		0	0	kanji dictionary with English definitions
+漢越音	かんえつおん		0	0	Vietnamese reading (of Chinese characters)
+漢音	かんおん		0	0	kan-on; Han reading; on reading of a kanji based on Tang dynasty Chinese
+漢語	かんご		6	0	Japanese word of Chinese origin; Sino-Japanese word|(ancient) Chinese language
+漢詩	かんし;からうた		1	0	Chinese poetry
+漢字	かんじ		7	0	kanji; Chinese characters
+漢字文化	かんじぶんか		0	0	(the so-called) kanji culture
+漢字文化圏	かんじぶんかけん		0	0	kanji cultural sphere; countries where Chinese characters are used or were historically used
+漢字変換	かんじへんかん		0	0	kanji conversion
+漢時代	かんじだい		0	0	Han dynasty (China, 202 BCE-220 CE)
+漢文	かんぶん		6	0	Chinese classical writing; Chinese classics|writing composed entirely of kanji
+漢文訓読	かんぶんくんどく		0	0	reading a classical Chinese text in Japanese
+漢方薬	かんぽうやく		6	0	Chinese herbal medicine
+漢民族	かんみんぞく		0	0	Chinese people; Han race
+漢和	かんわ		5	0	China and Japan|Chinese and Japanese (languages)|dictionary with Japanese definitions of kanji and kanji compounds; kanji dictionary
+関	せき;セキ		5	0	barrier; gate|seki (in go); mutual life
+関する	かんする	s	6	0	to concern; to be related
+関係	かんけい		7	0	relation; relationship; connection|participation; involvement; concern|influence; effect|sexual relations; sexual relationship|related to; connected to
+関係つける	かんけいつける	1	0	0	to relate
+関係会社	かんけいがいしゃ		0	0	affiliated company
+関係強化	かんけいきょうか		0	0	strengthening of relations
+関係者	かんけいしゃ		5	0	person concerned; people involved (in an event); those concerned; staff
+関所	せきしょ		0	0	barrier; checkpoint; checking station
+関心	かんしん		7	0	concern; interest
+関心事;関心ごと	かんしんじ=関心事;かんしんごと		4	0	matter of concern and interest
+関数原型	かんすうげんけい		0	0	function prototype
+関数呼出し	かんすうよびだし		0	0	function call
+関西	かんさい;かんせい;かんぜい		5	0	Kansai; region consisting of Osaka, Kobe, Kyoto and surrounding prefectures|Kansai; south-western half of Japan (during the feudal era)
+関西弁;関西辯	かんさいべん		0	0	Kansai dialect
+関税	かんぜい		7	0	tariff (import tax); duty; customs
+関税回避	かんぜいかいひ		0	0	tariff avoidance
+関税貿易一般協定	かんぜいぼうえきいっぱんきょうてい		0	0	General Agreement on Tariffs and Trade (abolished in 1995); GATT
+関節	かんせつ		6	0	joint (knee, elbow, etc.)
+関節リウマチ;関節リューマチ	かんせつリウマチ=関節リウマチ;かんせつリューマチ=関節リューマチ		0	0	rheumatoid arthritis
+関節炎	かんせつえん		1	0	arthritis
+関節技	かんせつわざ		0	0	locking technique in judo
+関知	かんち		4	0	concern; business
+関東	かんとう		0	0	Kanto; region consisting of Tokyo and surrounding prefectures|Kanto; north-eastern half of Japan (during the feudal era)
+関東弁	かんとうべん		0	0	Kantō dialect
+関白	かんぱく		1	0	chief advisor to the Emperor (adviser)
+関門	かんもん		6	0	barrier; checkpoint; gateway|hurdle; obstacle; trial
+関与;干与	かんよ		5	0	participation; taking part in; participating in; being concerned in
+関連;関聯	かんれん		7	0	relation; connection; relevance
+関連会社	かんれんがいしゃ		0	0	associated company
+関連項目	かんれんこうもく		0	0	related item; related topic
+関連商品	かんれんしょうひん		0	0	related product
+関連性	かんれんせい		0	0	relatedness; associativity; relation; relationship
+関脇	せきわけ		5	0	wrestler of the third highest rank
+客	きゃく;かく		7	0	guest; visitor|customer; client; shopper; spectator|counter for containers used to entertain guests
+客扱い	きゃくあつかい		0	0	hospitality|treating like a guest
+客員	きゃくいん;かくいん		4	0	guest member; associate member; honorary member
+客員研究員	きゃくいんけんきゅういん		0	0	visiting researcher
+客引き	きゃくひき		1	0	touting; tout; barker; pander
+客演	きゃくえん		1	0	guest appearance
+客観	きゃっかん;かっかん;かくかん		7	0	objectivity; objective; object (philosophical)
+客観的	きゃっかんてき;かっかんてき		7	0	objective
+客間	きゃくま		5	0	drawing room; parlor; parlour; guest room
+客止め	きゃくどめ		0	0	draw a full house
+客室	きゃくしつ		6	0	guest room (at a hotel); guest cabin (on a boat); passenger cabin (on a plane)|drawing room
+客車	きゃくしゃ;かくしゃ		6	0	passenger car
+客商売	きゃくしょうばい		0	0	service business (hotel, restaurant, entertainment); service industry
+客席	きゃくせき		7	0	guest seating (e.g. theater, stadium); passenger seat (e.g. taxi)|audience
+客船	きゃくせん		4	0	passenger boat
+客体	きゃくたい;かくたい		0	0	object (philosophical)
+客土	きゃくど;かくど		0	0	land which one visits; alien land; topsoil brought from another place to mix with the soil
+興奮;昂奮;亢奮	こうふん		7	0	excitement; stimulation; agitation; arousal
+蛍;螢	ほたる;ホタル		6	1	firefly (Luciola cruciata); lightning bug; glowworm
+垢	あか		5	0	dirt; filth; grime|account (e.g. online service)
+荒隠元;莢隠元	さやいんげん		0	0	French beans; string beans
+貢ぎ	みつぎ		0	0	tribute
+貢ぐ	みつぐ	5	0	0	to support (someone) financially; to finance; to supply (money); to give (in support)|to present (money or gifts) to a monarch (feudal lord, etc.)
+貢献	こうけん		5	0	contribution (furthering a goal or cause); services (to a cause)
+索	さく		0	0	rope; cord
+索引	さくいん		6	0	index (in a book)
+索具	さくぐ		0	0	rigging; gear; tackle
+索条	さくじょう		0	0	cable; rope
+索条鉄道	さくじょうてつどう		0	0	cable railway
+索然	さくぜん		0	0	dry; desolate
+索敵	さくてき		0	0	searching for the enemy
+索道	さくどう		0	0	cableway; ropeway; aerial lift; cable car
+索莫;索漠;索寞	さくばく		0	0	dreary; bleak; desolate
+肢体	したい		1	0	limbs; arms and legs; body
+梢;杪	こずえ		0	0	treetop; tip of a branch
+嬢;娘	じょう		4	0	unmarried woman|Miss|-ess; -ette
+枢機	すうき		0	0	important point; essential part; vital point|important state matters
+枢機卿	すうききょう;すうきけい		1	0	cardinal (Catholic church)
+枢軸	すうじく		1	0	axle; pivot
+枢密	すうみつ		0	0	state secrets
+枢要	すうよう		0	0	(most) important; principal; pivotal; key
+銭;錢	せん		5	0	sen (hundredth of a yen)|coin made of non-precious materials
+素麺;索麺	そうめん;ソーメン		0	0	fine white noodles
+探し求める;捜し求める;探しもとめる;捜しもとめる	さがしもとめる	1	1	0	to search for; to seek for; to look for
+探し当てる;探しあてる;捜し当てる	さがしあてる	1	0	0	to find out; to discover; to detect
+足;脚;肢	あし		7	0	foot; paw; arm (of an octopus, squid, etc.)|leg|gait|pace|bottom structural component (i.e. radical) of a kanji
+袋;嚢	ふくろ		7	0	bag; sack; pouch|skin of an orange (and other like fruits)|dead end|plot of land surrounded by water
+沢	さわ		5	0	mountain stream; valley; dale|wetlands; swamp; marsh
+沢庵	たくあん;たくわん		1	1	pickled daikon radish
+沢山	たくさん		6	1	a lot; lots; plenty; many|enough; sufficient|enough; too many; too much
+探し出す;捜し出す;探しだす;捜しだす;さがし出す	さがしだす	5	0	0	to track down; to locate; to find out; to smoke out
+探り回る	さぐりまわる	5	0	0	to grope for; to fumble
+探り出す;探りだす	さぐりだす	5	0	0	to spy out; to smell out
+探り当てる	さぐりあてる	1	0	0	to find out
+探る	さぐる	5	6	0	to feel around for; to fumble for; to grope for; to search for|to investigate; to probe into; to spy on; to sound out|to explore (parts unknown); to enjoy (natural beauty)
+探求	たんきゅう		4	0	search; quest; pursuit
+探求者	たんきゅうしゃ		0	0	searcher; pursuer
+探究	たんきゅう		6	0	research; investigation; enquiry; inquiry
+探検隊;探険隊	たんけんたい		3	0	exploration party; expedition team
+探鉱	たんこう		1	0	mineral exploration
+探査	たんさ		4	0	probe; inquiry; enquiry; investigation
+探査機	たんさき		0	0	(space) probe
+探索	たんさく		1	0	search; lookup; hunt; (item of) research
+探索木	たんさくぎ		0	0	search tree; decision tree
+探知	たんち		1	0	detection
+探知機;探知器	たんちき		1	0	detector; locator
+探偵	たんてい		4	0	detective; investigator; sleuth|detective work; secret investigation
+探偵小説	たんていしょうせつ		0	0	detective story
+探訪	たんぼう		1	0	searching; hunting for news story; journalist
+塚;冢	つか		5	0	mound; heap; hillock|burial mound; tomb; tumulus; barrow
+半纏;半纒;袢纏;半天;袢天	はんてん		0	0	traditional short winter coat resembling a haori without gussets|livery coat|half the sky|mid-air; middle of the sky
+磨く;研く;琢く	みがく	5	5	0	to polish; to shine; to brush (e.g. teeth); to grind (e.g. lens)|to refine (e.g. a skill); to improve; to cultivate
+夢	ゆめ		7	0	dream
+夢にも	ゆめにも		1	0	(not) in the slightest; (not) at all
+夢を見る	ゆめをみる	1	0	0	to dream (i.e. while asleep); to have a dream|to dream (of the future)|to have a fleeting experience
+夢見る;夢みる	ゆめみる	1	1	0	to dream (of)
+夢幻	むげん;ゆめまぼろし		1	0	dreams; fantasy; visions
+夢心地	ゆめごこち		0	0	dreamy state of mind; ecstasy; trance
+夢精	むせい		0	0	wet dream; nocturnal emission
+夢想	むそう		6	0	dream; vision; reverie
+夢想家	むそうか		0	0	dreamer
+夢中	むちゅう		6	0	absorbed in; immersed in; crazy about; obsessed with|forgetting oneself; daze; trance; ecstasy|within a dream; while dreaming
+夢遊病	むゆうびょう		0	0	sleepwalking; somnambulism
+零す;溢す;翻す	こぼす	5	5	1	to spill; to drop; to shed (tears)|to grumble; to complain|to let one's feelings show
+零れる;溢れる	こぼれる	1	5	1	to spill; to fall out of; to overflow|to peek through; to become visible (although normally not)|to escape (of a smile, tear, etc.)
+莢	さや		0	0	shell (e.g. of a pea); pod; hull
+莢豌豆	さやえんどう;サヤエンドウ		0	1	peas; garden peas; field peas
+蠢く;動めく;蠕く	うごめく	5	0	1	to wriggle; to squirm; to crawl like a worm
+蠢動;惷動	しゅんどう		0	0	wriggling; squirming; maneuvering; manoeuvering|mischief; despicable acts
+褌;犢鼻褌	ふんどし;ふどし;たふさ;とうさぎ;とくびこん=犢鼻褌		0	1	fundoshi; loincloth; traditional Japanese men's undergarment made from a length of cotton|kimono underskirt|wrestler's ornamental apron
+鬢長	びんなが;びんちょう;ビンナガ;ビンチョウ		0	1	albacore (Thunnus alalunga); germon
+逢引;逢い引き;逢引き;媾曳;媾曳き	あいびき		0	0	(secret) date; clandestine meeting; assignation; tryst
+拘らず;関らず;拘わらず;関わらず	かかわらず		0	1	in spite of; regardless of
+関わり;係わり	かかわり		0	0	relation; connection
+関わる;係わる;拘る;関る;拘わる;係る	かかわる	5	5	0	to be affected; to be influenced|to be concerned with; to have to do with|to stick to (opinions)
+関数;函数	かんすう		0	0	function|function (programming)
+螢火;蛍火	けいか;ほたるび		0	0	light of a firefly
+蛍光;螢光;けい光	けいこう		1	0	fluorescence
+蛍光灯;蛍光燈;螢光灯;螢光燈	けいこうとう		6	0	fluorescent lamp; fluorescent light|person who is slow to react; someone slow on the uptake
+子牛;小牛;仔牛;犢	こうし;こうじ		6	0	calf; small cow
+探し回る;探しまわる;捜し回る;探し廻る;捜し廻る	さがしまわる	5	6	0	to search about for; to hunt around for; to look high and low for; to look everywhere for
+探す;捜す	さがす	5	6	0	to search for; to look for; to hunt for; to seek|to search (a house, pocket, etc.); to search through; to rummage in (e.g. a drawer); to fish around
+探検;探険	たんけん		7	0	exploration; expedition
+稠密;綢密	ちゅうみつ;ちょうみつ=稠密		0	0	dense; populous; crowded; thick
+呑気;暢気;暖気;のん気	のんき;ノンキ		5	1	carefree; optimistic; careless; reckless
+貢ぎ物;貢物	みつぎもの		0	0	tribute
+関係調	かんけいちょう		0	0	relative key
+漢方;漢法	かんぽう		4	0	traditional Chinese medicine
+関取	せきとり		4	0	ranking wrestler in the makuuchi (senior-grade) or juryo (junior-grade) divisions
+客足	きゃくあし		4	0	customer traffic; customers; custom
+亢進;昂進;高進	こうしん		1	0	rising; exacerbated; exasperated; accelerated
+暢達	ちょうたつ		0	0	fluency; facileness
+垢抜ける;あか抜ける	あかぬける	1	0	0	to be refined; to be polished; to be stylish; to be sophisticated
+縢る;縢がる	かがる	5	0	1	to stitch; to hem; to mend; to sew up
+客死	かくし;きゃくし		0	0	dying abroad; dying in a foreign land
+客層	きゃくそう		0	0	clientele; customer stratum
+漢名	かんめい		0	0	Chinese name (often of plants and animals)
+客人	きゃくじん		1	0	caller; visitor; company; guest
+客年	かくねん;きゃくねん		0	0	last year
+客舎	きゃくしゃ;かくしゃ		0	0	hotel; inn; lodging
+枢軸国	すうじくこく		0	0	(World War II) Axis powers
+漢土	かんど		0	0	China
+漢和辞典;漢和字典	かんわじてん		1	0	dictionary with Japanese definitions of kanji and kanji compounds; kanji dictionary
+漢籍	かんせき		1	0	Chinese book; Chinese classics
+探鳥	たんちょう		0	0	bird-watching
+探勝	たんしょう		0	0	sightseeing
+探照灯;探照燈	たんしょうとう		0	0	searchlight
+夢物語	ゆめものがたり		1	0	account of a dream|fantastic story; wild tale; empty dream; pipe dream
+客月	きゃくげつ;かくげつ		0	0	last month
+客語	きゃくご;かくご		0	0	object
+沢蟹	さわがに;サワガニ		0	1	Japanese freshwater crab (Geothelphusa dehaani)
+貢賦	こうふ		0	0	tribute and taxation
+合縁奇縁;愛縁奇縁;合縁機縁;相縁奇縁;愛縁機縁;相縁機縁;逢縁機縁	あいえんきえん		0	0	a couple strangely but happily united; uncanny relationship formed by a quirk of fate
+客分	きゃくぶん		0	0	treatment as a guest; guest
+客用	きゃくよう		1	0	for use of customers or guests
+客受け	きゃくうけ		0	0	enjoying popularity among the customers
+客待ち	きゃくまち		0	0	waiting for customers
+客寄せ	きゃくよせ		0	0	attracting customers
+客筋	きゃくすじ		0	0	clientele
+客僧	きゃくそう		0	0	priest traveling as part of his training (travelling)
+客殿	きゃくでん		0	0	reception hall (in a temple or palace)
+客種	きゃくだね		0	0	clientele
+客膳	きゃくぜん		0	0	low tray of food for guests
+客観主義	きゃっかんしゅぎ		0	0	objectivism
+客観主義者	きゃっかんしゅぎしゃ		0	0	objectivist
+客観性	きゃっかんせい		1	0	objectivity
+枢密院	すうみついん		0	0	(Japanese) Privy Council (abolished in 1947)
+漢人	かんじん		1	0	Chinese person (esp. Han Chinese)
+漢文学	かんぶんがく		0	0	Chinese classical literature; Chinese classics
+漢方医	かんぽうい		0	0	doctor of Chinese (herbal) medicine
+漢字制限	かんじせいげん		0	0	restrictions on the number of kanji recognized for usage (recognised)
+漢学	かんがく		0	0	Sinology; study of China or of the Chinese classics
+漢学者	かんがくしゃ		0	0	Sinologist; scholar of the Chinese classics
+漢書	かんしょ		0	0	Chinese book; book written in Chinese
+漢族	かんぞく		0	0	Han race; Han people
+漢訳	かんやく		0	0	translation into (classical) Chinese; translation into kanbun|kango translation; translation into Japanese using kanji
+漢数字	かんすうじ		0	0	Chinese characters which express numbers
+たくあん漬け;沢庵漬;沢庵漬け;たくあん漬	たくあんづけ		0	0	pickled daikon (radish)
+沢登り	さわのぼり		0	0	ascending a mountain stream (recreational activity)
+探り合い	さぐりあい		0	0	probe each other; sound each other out
+探究心;探求心	たんきゅうしん		0	0	inquisitive mind; spirit of inquiry; spirit of enquiry
+探究者	たんきゅうしゃ		0	0	investigator; researcher
+探り足	さぐりあし		0	0	feel one's way (with one's feet)
+探海灯	たんかいとう		0	0	searchlight
+探検家;探険家	たんけんか		0	0	explorer
+探聞	たんぶん		0	0	inquisitive questioning
+探題	たんだい		0	0	local commissioner (Kamakura or Muromachi eras)|draw to find the theme for poetry session; composing poetry by lot
+夢占い	ゆめうらない		0	0	oneiromancy; dream fortune-telling
+夢合わせ	ゆめあわせ		0	0	dream reading
+夢判断	ゆめはんだん		0	0	interpretation of dreams; dream reading; oneirocriticism; oneiroscopy|The Interpretation of Dreams (book by Sigmund Freud, 1900)
+夢見	ゆめみ		1	0	having a dream
+夢枕	ゆめまくら		0	0	at the bedside where one dreams
+夢遊病者	むゆうびょうしゃ		0	0	sleepwalker; somnambulist
+夢現;夢うつつ	ゆめうつつ		0	0	half asleep and half awake; trance|dream and reality
+夢寐	むび		0	0	asleep; dreaming
+夢解き	ゆめとき		0	0	dream interpretation
+夢路	ゆめじ		0	0	dreamland; land of Nod; realm of dreams
+夢語り	ゆめがたり		0	0	account of a dream|fantastic story; wild tale; empty dream; pipe dream
+夢魔	むま		0	0	nightmare|incubus; succubus; demon appearing in a dream
+蛍石;螢石	ほたるいし;けいせき		0	0	fluorite; fluorspar
+蛍雪;螢雪	けいせつ		0	0	diligence in studying (e.g. continuing to study even in such poor light as offered by a firefly or that reflected by snow); diligent study
+肢体不自由児	したいふじゆうじ		1	0	physically handicapped child
+関ヶ原;関ケ原	せきがはら		0	0	Sekigahara (battle site, 1600)|decisive battle; critical battle
+関の山	せきのやま		0	0	the most one can do; as much as one can; as hard as possible
+関守	せきもり		0	0	barrier keeper
+関東大震災	かんとうだいしんさい		0	0	Great Kanto earthquake of 1923
+関所破り	せきしょやぶり		0	0	breaking through or sneaking past a barrier
+関係代名詞	かんけいだいめいし		0	0	relative pronoun
+関係副詞	かんけいふくし		0	0	relative adverb
+関税自主権	かんぜいじしゅけん		0	0	tariff autonomy
+関税率	かんぜいりつ		0	0	tariff rate
+関税割当制	かんぜいわりあてせい		0	0	tariff quota system
+関税障壁	かんぜいしょうへき		0	0	tariff barrier
+関数空間	かんすうくうかん		0	0	functional space
+関数解析	かんすうかいせき		0	0	functional analysis
+関頭	かんとう		0	0	critical moment; crucial point; crossroads
+探し物;捜し物	さがしもの		3	0	looking for something; searching for something|object being sought
+垢抜け;あか抜け;垢抜	あかぬけ		0	0	refinement; style; sophistication
+垢離	こり		0	0	cold-water ablutions
+嚢中	のうちゅう		0	0	in a bag or one's purse
+溢血	いっけつ		0	0	hemorrhage; haemorrhage
+琢磨	たくま		4	0	polish (jewels); cultivation
+垢染みる	あかじみる	1	0	0	to become grimy or dirty
+探り	さぐり		1	0	sounding; probing; probe; stylet
+関係づける;関係付ける	かんけいづける	1	0	0	to relate to; to connect with
+関西馬	かんさいば		0	0	Kansai horse
+関心が高まる	かんしんがたかまる	5	0	0	to take a growing interest in
+漢字制限論	かんじせいげんろん		0	0	the question of limiting the use of Chinese characters
+関数族	かんすうぞく		0	0	family of functions
+漢蔵語	かんぞうご		0	0	Sino-Tibetan (languages)
+漢朝	かんちょう		0	0	Han dynasty (China, 202 BCE-220 CE)
+関東一円	かんとういちえん		0	0	whole district of Kanto
+漢プリ	かんプリ		0	0	kanji printer
+客を通す	きゃくをとおす	5	0	0	to show a guest in
+貢租	こうそ		0	0	annual tax; tribute
+亢竜	こうりょう		0	0	dragon which has already ascended to the heavens
+沢地	さわち		1	0	marshy land
+沢辺	さわべ		1	0	edge of a swamp
+梢子	しょうし		0	0	boatman
+探測	たんそく		0	0	probing; sounding
+夢を結ぶ	ゆめをむすぶ	5	0	0	to sleep; to fall asleep
+探番	たんばん		0	0	attributing a sequence number (packet, message, etc.)
+関係官庁	かんけいかんちょう		0	0	government agencies concerned with ...
+関係詞	かんけいし		0	0	relative
+関係書類	かんけいしょるい		0	0	relevant documents; (all) the documents related (to the matter)
+関係法規	かんけいほうき		0	0	related laws and regulations
+関数方程式	かんすうほうていしき		0	0	functional equation
+関数論	かんすうろん		0	0	theory of functions
+関連事項	かんれんじこう		0	0	related (relevant) matters; matters relevant to the subject
+関連質問	かんれんしつもん		0	0	follow-up question; related question; interpellation on related matters
+客室乗務員	きゃくしつじょうむいん		0	0	cabin crew
+関税譲許	かんぜいじょうきょ		0	0	tariff binding
+関わり合う;関わりあう;係わり合う;かかわり合う	かかわりあう	5	0	0	to get involved or entangled in; to get mixed up in; to have something to do with; to have dealings with
+瘢痕組織	はんこんそしき		0	0	scar tissue
+関門海峡	かんもんかいきょう		0	0	Kanmon Straits (between Honshu and Kyushu)
+客離れ	きゃくばなれ		0	0	customers losing interest in product or shop
+蠢かす	うごめかす	5	0	1	to wriggle
+関東軍	かんとうぐん		0	0	Kwantung Army (Japanese armed forces in Manchukuo)
+探針	たんしん		0	0	probe
+関	ぜき		0	0	honorific added to names of makuuchi and juryo division wrestlers
+鬢付け	びんつけ		0	0	pomade; pomatum; hair oil
+漢	おとこ		0	0	man among men; man's man
+漢	かん		0	0	China|Han dynasty (China, 202 BCE-220 CE)|Han (majority Chinese ethnic group)|man
+探偵団	たんていだん		0	0	detective team|study group; club
+関係省庁	かんけいしょうちょう		0	0	the concerned government agencies; the ministries and agencies that are relevant to the matter at hand; the relevant authorities
+関係当局	かんけいとうきょく		0	0	the authorities concerned; the competent authorities
+夢幻泡沫	むげんほうまつ		0	0	transient; ephemeral; fleeting; evanescent
+夢か現か	ゆめかうつつか		0	0	feeling as if in a dream
+沢胡桃	さわぐるみ;サワグルミ		0	1	Japanese wing nut (Pterocarya rhoifolia)
+沢柴	さわしば;サワシバ		0	1	heartleaf hornbeam (Carpinus cordata)
+莢迷	がまずみ;ガマズミ		0	1	linden arrowwood (Viburnum dilatatum); Japanese bush cranberry
+関連業者	かんれんぎょうしゃ		0	0	related tradespeople
+漢検	かんけん		0	0	kanji test; test of kanji skills
+漢字試験	かんじしけん		0	0	kanji test; test of kanji skills
+逢魔が時;逢魔が刻;逢魔時;逢魔ヶ刻;逢魔ヶ時;逢う魔が時;逢う魔が刻;逢う魔ヶ時;逢う魔ヶ刻	おうまがとき		0	0	twilight; time for disasters (similar to 'the witching hour' but not midnight)
+ＢＳ	ビーエス		0	0	broadcast(ing) satellite; BS|satellite television
+ＢＣＧ	ビーシージー		0	0	Bacille Calmette-Guerin (tuberculosis vaccine); BCG
+関係がない;関係が無い	かんけいがない		0	0	unrelated; irrelevant; unconcerned; unconnected
+関係ない;関係無い	かんけいない	i	0	0	unrelated; irrelevant; unconcerned; unconnected
+縢り;縢がり	かがり		0	0	sewing up; darning
+客単価	きゃくたんか		0	0	average amount from one customer
+探しに	さがしに		0	0	in search of; in order to look for
+漢字検定	かんじけんてい		0	0	test of kanji skills; kanji test
+関心を高める	かんしんをたかめる	1	0	0	to stimulate interest in; to raise awareness of
+男の中の男;漢の中の漢	おとこのなかのおとこ		0	0	man among men; manly man; alpha male
+漢字音	かんじおん		0	0	Japanese pronunciation of a kanji (based on adopted Chinese pronunciations)
+探偵社	たんていしゃ		0	0	detective agency
+鬢	びん		0	1	sidelocks; hair at the temples
+客好き	きゃくずき		0	0	hospitality
+客気	かっき		0	0	youthful ardor; rashness
+関連語	かんれんご		0	0	related term; associated words
+Ｂ系;ビー系	ビーけい		0	0	hip-hop culture; Black culture (esp. breakdancing culture)
+瘢痕文身	はんこんぶんしん		0	0	creating patterns in human flesh through scarification
+Ｂ専;ビー専	ビーせん		0	0	attraction to ugly people
+関係改善	かんけいかいぜん		0	0	improvement of relations; rapprochement
+夢枕に立つ	ゆめまくらにたつ	5	0	0	to appear in one's dream
+夢のまた夢;夢の又夢	ゆめのまたゆめ		0	0	dream within a dream; (beyond) one's wildest dreams; entirely unrealizable dream; pie in the sky
+努努;夢夢;努々;夢々	ゆめゆめ		0	0	certainly; absolutely|(not even) a little bit|diligently|dreams
+関税局	かんぜいきょく		0	0	customs office
+鬢付け油;鬢付油	びんつけあぶら		0	0	pomade; pomatum; hair oil
+逢うは別れの始め;会うは別れの始め	あうはわかれのはじめ		0	0	we meet only to part; meeting is the first step to parting
+関東炊き;関東煮き;関東煮	かんとうだき;かんとだき;かんとに=関東煮		0	0	oden; dish of various ingredients, e.g. egg, daikon, potato, chikuwa, konnyaku, etc. stewed in soy-flavored dashi
+関係当事者殿	かんけいとうじしゃどの		0	0	to whom it may concern
+関係当事者	かんけいとうじしゃ		0	0	affected party; party concerned
+関係各位殿	かんけいかくいどの		0	0	to whom it may concern
+関係各位	かんけいかくい		0	0	to whom it may concern
+溢れかえる;あふれ返る;溢れ返る;溢れ反る	あふれかえる	5	0	0	to be awash with; to teem with; to be full of
+客室係	きゃくしつがかり		0	0	room clerk (hotel); steward (ship)
+関東地方	かんとうちほう		0	0	Kanto region (incl. Tokyo, Kanagawa, Saitama, Gunma, Tochigi, Ibaraki and Chiba prefectures)
+関係者各位	かんけいしゃかくい		0	0	to whom it may concern; to the involved parties; to all persons concerned
+ＢＤ	ビーディー		0	0	Blu-ray Disc; BD
+ＢＢＳ	ビービーエス		0	0	bulletin board system; BBS
+探り箸	さぐりばし		0	0	using one's chopsticks to find a food one likes by rummaging in one's dish, pot, etc. (a breach of etiquette)
+ＢＬコミック	ビーエルコミック		0	0	comic featuring male homosexuality
+関税同盟	かんぜいどうめい		0	0	customs union
+関税と貿易に関する一般協定	かんぜいとぼうえきにかんするいっぱんきょうてい		0	0	General Agreement on Tariffs and Trade (abolished in 1995); GATT
+沢鵟	ちゅうひ;チュウヒ		0	1	Eastern marsh harrier (Circus spilonotus)
+Ｂリンパ球;Ｂ淋巴球	ビーリンパきゅう		0	0	B lymphocyte; B cell
+Ｂ細胞	ビーさいぼう		0	0	B cell; B lymphocyte
+ＢＤＳＭ	ビーディーエスエム		0	0	bondage, discipline & sadomasochism; BDSM
+綢繆	ちゅうびゅう		0	0	coiled about; entangled; entwined|familiar; harmonious
+縉紳;搢紳	しんしん		0	0	person of rank; person of status; ranked official
+尢	だいのまげあし		0	0	kanji "crooked-leg" dai radical (radical 43)
+嚢胞	のうほう		0	0	cyst
+嚢腫	のうしゅ		0	0	cyst
+唐竹;漢竹	からたけ;かんちく=漢竹		0	0	descending vertical sword attack (in kendo, etc.)
+ＢＣ級戦犯	ビーシーきゅうせんぱん		0	0	class-B and class-C war criminals
+ＢＣ;Ｂ．Ｃ．	ビーシー		0	0	BC; Before Christ
+溢れんばかり	あふれんばかり		0	0	overflowing; effusive; exuberant; bountiful
+嬢さん	とうさん		0	0	daughter (of a good family)
+娘子;嬢子;娘御	じょうし=娘子,嬢子;むすめご		0	0	(grown) woman; lady|(someone else's) wife
+夢見心地	ゆめみごこち		0	0	dreamy state of mind
+関電	かんでん		0	0	electrode
+ＢＧＭ	ビージーエム		3	0	background music; BGM
+索子	ソーズ;ソウズ		0	0	bamboo tiles
+探湯	くかたち;くかだち;くがたち		0	0	trial by ordeal
+枢	くるる;くろろ;くる;くるり		0	0	pivot hinge (using extensions on the top and bottom of a door that fit into cavities in the frame)|sliding wooden bolt (for holding a door or window shut)
+枢木	くるるぎ		0	0	sliding wooden bolt (for holding a door or window shut)
+枢	とぼそ		0	0	cavities in the frame of a door used as part of a pivot hinge|door
+枢;戸まら	とまら		0	1	extensions on the top and bottom of a door that fit into cavities in the frame (as part of a pivot hinge)
+関心を呼ぶ	かんしんをよぶ	5	0	0	to be the subject of attention; to call people's attention; to be the rage; to be of interest
+嬢さん	じょうさん		0	0	(another's) daughter|young lady (esp. of respectable upbringing)
+ＢＯＤ	ビーオーディー		0	0	biochemical oxygen demand; BOD|bandwidth-on-demand
+Ｂ型肝炎	ビーがたかんえん		0	0	hepatitis B
+Ｂ型	ビーがた		0	0	type B (blood, influenza, hepatitis, etc.)
+娘細胞;嬢細胞	じょうさいぼう;むすめさいぼう=娘細胞		0	0	daughter cell
+娘核;嬢核	じょうかく		0	0	daughter nucleus
+関八州	かんはっしゅう		0	0	the eight Edo-period provinces of Kanto (Sagami, Musashi, Awa, Kazusa, Shimousa, Hitachi, Kouzuke and Shimotsuke)
+関東八州	かんとうはっしゅう		0	0	the eight Edo-period provinces of Kanto (Sagami, Musashi, Awa, Kazusa, Shimousa, Hitachi, Kouzuke and Shimotsuke)
+関代	かんだい		0	0	relative pronoun
+関副	かんふく		0	0	relative adverb
+亢	こう		0	0	Chinese "Neck" constellation (one of the 28 mansions)
+溢れ出す;溢れだす;あふれ出す	あふれだす	5	0	0	to begin to overflow; to start overflowing; to pour out
+貢	こう		0	0	tribute
+冢宰	ちょうさい		0	0	Minister of State (Zhou-dynasty China)
+探傷面	たんしょうめん		0	0	scanning surface; test surface
+零し;溢し;翻し;翻	こぼし		0	0	waste-water container (tea ceremony)
+客家	ハッカ		0	0	Hakka; subgroup of Han Chinese living esp. in southeastern China
+客家語;ハッカ語	ハッカご		0	0	Hakka (language)
+垢	く		0	0	klesha (polluting thoughts such as greed, hatred and delusion, which result in suffering)
+ＢＳＥ	ビーエスイー		0	0	bovine spongiform encephalopathy; BSE
+蛍光ペン;螢光ペン	けいこうペン		0	0	highlighter; highlighter pen
+Ｂスプライン関数	ビースプラインかんすう		0	0	B-spline
+ＢＭＰ	ビーエムピー		0	0	BMP (file format); bitmap image file
+ＢＡＳＩＣ	ベイシック		0	0	BASIC (language)
+溢れ検査;あふれ検査	あふれけんさ		0	0	overflow check
+溢れ表示;あふれ表示	あふれひょうじ		0	0	overflow indication
+漢字ＲＯＭ	かんじロム		0	0	kanji ROM
+漢字Ｔａｌｋ	かんじトーク		0	0	KanjiTalk
+漢字ＵＲＬ	かんじユーアールエル		0	0	kanji URL
+漢字コード	かんじコード		0	0	kanji code
+漢字コード化集合	かんじコードかしゅうごう		0	0	kanji coded set
+漢字対応	かんじたいおう		0	0	kanji support
+漢字統合	かんじとうごう		0	0	Han unification
+漢字符号化方式	かんじふごうかほうしき		0	0	kanji encoding method
+関係演算子	かんけいえんざんし		0	0	relational operator
+関係管理	かんけいかんり		0	0	relational management
+関係指示記号	かんけいしじきごう		0	0	relation indicator
+関心領域	かんしんりょういき		0	0	region of interest
+関数ライブラリ	かんすうライブラリ		0	0	function library; FL
+関数型プログラミング	かんすうがたプログラミング		0	0	functional programming; FP
+関数型言語	かんすうがたげんご		0	0	functional language
+関数形プログラミング	かんすうがたプログラミング		0	0	functional programming
+関数形言語	かんすうがたげんご		0	0	functional language
+関数結果	かんすうけっか		0	0	function result
+関数呼び出し	かんすうよびだし		0	0	function call
+関数手続き	かんすうてつづき		0	0	function procedure
+関数発生器	かんすうはっせいき		0	0	function generator
+関数副プログラム	かんすうふくプログラム		0	0	function subprogram
+関数名	かんすうめい		0	0	function name
+関連機器	かんれんきき		0	0	related equipment; related device
+関連技術	かんれんぎじゅつ		0	0	related technology
+関連情報	かんれんじょうほう		0	0	related information
+関連情報速度	かんれんじょうほうそくど		0	0	connection information rate
+関連図	かんれんず		0	0	graphic display
+関連製品	かんれんせいひん		0	0	related product; related products
+関連単語	かんれんたんご		0	0	related word
+関連付け	かんれんづけ		0	0	association
+関連付ける;関連づける	かんれんづける	1	0	0	to connect; to correlate; to associate; to relate
+客先開発プログラム	きゃくさきかいはつプログラム		0	0	field developed program; FDP
+索引トラック	さくいんトラック		0	0	index track
+索引ファイル	さくいんファイル		0	0	indexed file
+索引言語	さくいんげんご		0	0	indexing language
+索引語	さくいんご		0	0	indexing term
+索引作業	さくいんさぎょう		0	0	indexing
+索引順アクセス方式	さくいんじゅんアクセスほうしき		0	0	Indexed Sequential Access Method; ISAM
+索引順次アクセス方式	さくいんじゅんじアクセスほうしき		0	0	Indexed Sequential Access Method; ISAM
+索引順編成データセット	さくいんじゅんへんせいデータセット		0	0	indexed sequential data set
+索引順編成ファイル	さくいんじゅんへんせいファイル		0	0	Indexed Sequential Access Method file; ISAM file
+索引精度	さくいんせいど		0	0	depth of indexing
+索引編成	さくいんへんせい		0	0	indexed organization
+探索かぎ	たんさくかぎ		0	0	search key
+探索サイクル	たんさくサイクル		0	0	search cycle
+客観視	きゃっかんし		0	0	objective point of view
+客観化	きゃっかんか		0	0	objectivization; externalization
+沢瀉;面高	おもだか;オモダカ		0	1	threeleaf arrowhead (Sagittaria trifolia)
+探りを入れる	さぐりをいれる	1	0	0	to probe; to search; to sound out; to investigate
+関わり合い;係わり合い;関り合い	かかわりあい		0	0	relationship; connection; involvement; entanglement
+垢すり;垢擦り	あかすり		0	0	scrubbing; getting grime off
+貢進	こうしん		0	0	paying a tribute; contribution; presentation of something to an aristocrat
+漢才	かんざい;からざえ		0	0	mastery of Chinese literature; Sinology
+客先	きゃくさき		0	0	customer; client
+関して	かんして		0	0	in relation to
+堰を切ったよう;せきを切ったよう;堰を切った様;せきを切った様;関を切ったよう	せきをきったよう		0	0	gushing forth; bursting out; like breaking a dam
+堰を切る;せきを切る;関を切る	せきをきる	5	0	0	to break a dam; to burst out
+関ヶ原の戦い;関ケ原の戦い;関ヶ原の戦	せきがはらのたたかい		0	0	Battle of Sekigahara (1600)
+貢納	こうのう		0	0	paying a tribute
+探餌	たんじ		0	0	(animal's) foraging
+Ｂ５２	ビーごじゅうに		0	0	B-52 Stratofortress; B-52 Bomber
+関連当事者	かんれんとうじしゃ		0	0	connected person; related parties
+索引付け	さくいんつけ		0	0	indexing
+相見る;逢い見る	あいみる	1	0	0	to face
+ＢＳＬ	ビーエスエル		0	0	biosafety level; BSL
+鬢髪	びんぱつ		0	0	hair at the temples; hair at the sides of the head
+漢氏	あやうじ		0	0	Aya clan
+漢人	あやひと		0	0	ancient Chinese immigrant
+零れ;溢れ	こぼれ		0	1	spilling; spill|leavings; leftovers
+夢幻的	むげんてき		0	0	dreamlike; dreamy; phantasmagorical
+客観的観念論	きゃっかんてきかんねんろん		0	0	objective idealism
+関西地方	かんさいちほう		0	0	Kansai region (south-western half of Japan, including Osaka)
+漢字習熟度検定	かんじしゅうじゅくどけんてい		0	0	kanji proficiency test
+漢熟検	かんじゅくけん		0	0	kanji proficiency test
+肢帯	したい		0	0	girdle (e.g. pelvic girdle, pectoral girdle)
+ＢＬ	ビーエル		0	0	male homosexuality|bill of lading; BL
+溢れ	あぶれ		0	1	failing to get a job
+探偵事務所	たんていじむしょ		0	0	detective bureau; detective agency; investigation firm
+客冬	かくとう		0	0	last winter
+客星	かくせい;きゃくせい;きゃくしょう		0	0	celestial body seen only for a short time (e.g. comet)
+ベース６４;Ｂａｓｅ６４	ベースろくじゅうよん		0	0	Base64; binary data/text data encoding conversion defined by MIME
+醢	ひしお		0	0	salted flesh (fish, etc.)
+関心を払う	かんしんをはらう	5	0	0	to show interest in
+漢直	かんちょく		0	0	direct kanji input (as opposed to kana-kanji conversion)
+漢字直接入力	かんじちょくせつにゅうりょく		0	0	direct kanji input (as opposed to kana-kanji conversion)
+関東十八檀林	かんとうじゅうはちだんりん		0	0	eighteen centers of Buddhist learning (of the Pure Land sect in the Kanto region)
+関係団体	かんけいだんたい		0	0	affiliate (company, organization)|concerned bodies; interested organizations
+嚢中の錐	のうちゅうのきり		0	0	cream rises to the top; a drill in a bag (will always poke through)
+漢薬	かんやく		0	0	Chinese medicine; herbal medicine
+鬢切り;鬢きり	びんきり;びんぎり=鬢切り		0	0	hairstyle for men and women from early Edo era to the Genroku era
+垢かき;垢掻き;垢掻;垢搔き	あかかき		0	0	female assistant who scrubbed customers at public baths and also offered sexual services (Edo period)
+Ｂ;ｂ	ビー;ベー		0	0	B; b
+夢違え	ゆめちがえ;ゆめたがえ		0	0	act of praying or performing an incantation so that a bad dream does not come true
+瘢痕	はんこん		0	0	scar; cicatrix
+沢桔梗	さわぎきょう;サワギキョウ		0	1	Lobelia sessilifolia (species of lobelia)
+嚢胞性線維症;嚢胞性繊維症	のうほうせいせんいしょう		0	0	cystic fibrosis; mucoviscidosis
+瘢痕拘縮	はんこんこうしゅく		0	0	scar contracture; cicatricial contraction
+嚢状	のうじょう		0	0	saclike; saccate; saccular
+ＢＷＲ	ビーダブリューアール		0	0	boiling-water reactor; BWR
+塩汁;醢汁	しょっつる		0	0	salted and fermented fish sauce from Akita
+関係を持つ	かんけいをもつ	5	0	0	to have a relationship; to have relations
+関連痛	かんれんつう		0	0	referred pain
+関節鏡検査	かんせつきょうけんさ		0	0	arthroscopy
+関節窩	かんせつか		0	0	glenoid cavity
+関節痛	かんせつつう		0	0	arthralgia; joint pain
+関節形成術	かんせつけいせいじゅつ		0	0	arthroplasty; joint surgery
+関節半月	かんせつはんげつ		0	0	semilunar cartilage
+探偵業	たんていぎょう		0	0	detective work; detective industry
+関係者以外立入禁止;関係者以外立入り禁止	かんけいしゃいがいたちいりきんし		0	0	No Unauthorized Persons; No Unauthorized Entry; Authorized Personnel Only
+探検者;探険者	たんけんしゃ		0	0	explorer
+漢文典	かんぶんてん		0	0	dictionary of kanbun grammar and usage
+漢文法	かんぶんぽう		0	0	kanbun grammar
+鬢とろ	びんとろ		0	0	albacore belly
+関連企業	かんれんきぎょう		0	0	affiliated company; affiliated business
+客員教員	かくいんきょういん		0	0	guest lecturer; guest teacher; visiting lecturer
+関節面	かんせつめん		0	0	articular facet; facies articularis
+ＢＭＤ	ビーエムディー		0	0	ballistic missile defense; BMD
+夢日記	ゆめにっき		0	0	dream journal; dream diary
+肢体不自由者	したいふじゆうしゃ		0	0	physically handicapped person
+Ｂ級グルメ	ビーきゅうグルメ		0	0	cheap everyday food that most people enjoy (e.g. ramen, curry); eating cheap delicious food; person who seeks out cheap delicious food
+漢奸	かんかん		0	0	Chinese traitor (esp. a collaborator with the Japanese)
+客賓;客人;客;賓	まろうど;まろうと		0	0	visitor from afar; guest
+客;賓;客人;稀人	まれびと;マレビト		0	0	visitor from afar|joy-bringing spirit from the divine realms
+関連記事	かんれんきじ		0	0	related article; related story
+関連産業	かんれんさんぎょう		0	0	affiliated industry; allied industry; ancillary industry; associated industry
+索餌	さくじ		0	0	foraging; feeding
+客いじり;客弄り	きゃくいじり		0	0	involving the audience (by talking to them, bringing them on stage, etc.)
+沢紫陽花	さわあじさい;サワアジサイ		0	1	tea-of-heaven (Hydrangea macrophylla subsp. serrata); mountain hydrangea
+夢オチ;夢落ち	ゆめオチ=夢オチ;ゆめおち=夢落ち		0	0	"it was all a dream"-ending
+漢倭奴国王印	かんのわのなのこくおういん;かんのわのなのこくおうのいん		0	0	King of Na gold seal (National Treasure of Japan)
+ビスフェノールＡ;ＢＰＡ	ビスフェノールエー		0	0	bisphenol A; BPA
+客寄せパンダ	きゃくよせパンダ		0	0	star attraction; draw card; crowd puller
+関連法案	かんれんほうあん		0	0	related bill
+Ｂ５判;Ｂ五判	ビーごはん		0	0	B5 paper size (182mm x 257 mm)
+関係筋	かんけいすじ		0	0	relevant source; well-informed source; interested parties
+関西人	かんさいじん		0	0	person from the Kansai region
+Ｂ級	ビーきゅう		0	0	class-B; B class; B grade; second rate
+関節腔	かんせつこう		0	0	articular cavity; cavum articulare
+索梯	さくてい		0	0	rope ladder; jack ladder
+漢字圏	かんじけん		0	0	countries where Chinese characters are used or were historically used
+嚢胞性	のうほうせい		0	0	cystic
+関連度	かんれんど		0	0	degree of association; relevance ratio
+関心を持つ	かんしんをもつ	5	0	0	to be interested in; to take an interest in; to care about
+かん水;梘水;鹹水;乾水;漢水	かんすい		0	0	lye water (for making Chinese noodles)
+探春	たんしゅん		0	0	spring outing
+夢巨頭	ゆめごんどう;ユメゴンドウ		0	1	pygmy killer whale (Feresa attenuata)
+貢献利益	こうけんりえき		0	0	contribution margin; marginal income
+関数電卓	かんすうでんたく		0	0	scientific calculator; scientific electronic calculator
+沢筋	さわすじ		0	0	route beside a mountain stream
+関連グッズ	かんれんグッズ		0	0	spin-off merchandise
+客室稼働率	きゃくしつかどうりつ		0	0	room occupancy ratio; guest room usage rate
+沢山	だくさん		0	1	enough; too many; too much
+溢乳	いつにゅう		0	0	galactorrhea; lactorrhea; regurgitation of milk
+嚢虫症	のうちゅうしょう		0	0	cysticercosis|measles (in cattle, etc.)
+関係性	かんけいせい		0	0	relationship; relation
+Ｂ級映画	ビーきゅうえいが		0	0	B-movie; B-picture; B-film
+関心を引く;関心をひく	かんしんをひく	5	0	0	to attract interest; to get attention to appeal
+男は黙って;漢は黙って;男はだまって	おとこはだまって		0	0	a real man would (shut up and) ...
+沢蘭	さわらん;サワラン		0	1	Eleorchis japonica (species of orchid)
+関係データベース	かんけいデータベース		0	0	relational database
+溢流性尿失禁	いつりゅうせいにょうしっきん		0	0	overflow incontinence
+関手	かんしゅ		0	0	functor
+あぶれ者;溢れ者	あぶれもの		0	0	ruffian; scamp; hooligan|out-of-work person; day laborer without a job
+Ｂスイッチ	ビースイッチ		0	0	simple on-off switch; one-way switch (UK); two-way switch (US)
+関係代数	かんけいだいすう		0	0	relation algebra|relational algebra
+索	ソー;ソウ		0	0	counter for bamboo tiles
+漢字仮名交じり文;漢字かな交じり文	かんじかなまじりぶん		0	0	mixed writing (kanji and kana)
+探掘	たんくつ		0	0	exploratory excavation; prospecting
+関数行列式	かんすうぎょうれつしき		0	0	Jacobian
+夢追い人	ゆめおいびと		0	0	dream chaser; dreamer
+夢の夢	ゆめのゆめ		0	0	dream within a dream; (beyond) one's wildest dreams; entirely unrealizable dream; pie in the sky
+夢を追う	ゆめをおう	5	0	0	to go after one's dreams; to follow one's dreams; to purse one's dreams
+関特演	かんとくえん		0	0	plan for the invasion of the Soviet Far East in July 1941
+漢代	かんだい		0	0	Han dynasty (China, 202 BCE-220 CE)
+関節学	かんせつがく		0	0	arthrology
+嬢ちゃん	じょうちゃん		0	0	young girl
+夢にも思わない	ゆめにもおもわない	i	0	0	not in the slightest; not in one's wildest dreams
+夢にも思う	ゆめにもおもう	5	0	0	to have in one's dreams
+関節肢	かんせつし		0	0	jointed appendage; arthropod leg
+ＢＢ弾	ビービーだん		0	0	airsoft pellet
+莢膜	きょうまく		0	0	(bacterial) capsule|ovarian follicle sheath; theca
+ＢＲ	ビーアール		0	0	bedroom|bills receivable|breeder reactor
+関取鰮;関取鰯	せきとりいわし;セキトリイワシ		0	1	Rouleina watasei (type of slickhead fish)
+ＢＭＸ	ビーエムエックス		0	0	BMX; bicycle motocross; bike motocross
+夢路をたどる;夢路を辿る	ゆめじをたどる	5	0	0	to have a dream; to walk along the road of dreams
+夢を語る	ゆめをかたる	5	0	0	to talk of one's dreams (esp. unrealistic, far-fetched ones); to dream out loud
+漢姓	かんせい		0	0	Chinese surname; Chinese family name
+ＢＴＣ	ビーティーシー		0	0	bitcoin; BTC
+関心を集める	かんしんをあつめる	1	0	0	to garner interest; to attract attention
+ひん岩;玢岩	ひんがん;ヒンガン		0	0	porphyrite
+客あしらい;客遇い	きゃくあしらい		0	0	hospitality; service; entertainment
+客前	きゃくぜん;きゃくまえ		0	0	in front of the customer (guest, visitor, etc.); before the customer
+垢嘗	あかなめ		0	0	akaname; Japanese creature said to lick filth in bathrooms
+関連解析	かんれんかいせき		0	0	association analysis
+関	かん		0	0	barrier; gate
+Ｂ層	ビーそう		0	0	less intelligent individuals who are easily influenced by mass media; sheeple
+漢服	かんふく		0	0	traditional Chinese clothing
+夢見草	ゆめみぐさ		0	0	cherry blossom
+漢儒	かんじゅ		0	0	Han-dynasty Confucian scholar|Chinese Confucian scholar; Japanese Confucianist; Japanese sinologist
+Ｂ面	ビーめん		0	0	B-side (of a record)
+莢豆	さやまめ		0	0	legume; legumen; leguminous plant
+溢るる	あふるる		0	1	overflowing; brimming over; abounding
+客体化	きゃくたいか;かくたいか		0	0	objectification
+客員教授	きゃくいんきょうじゅ		0	0	visiting professor; guest professor
+Ｂ品	ビーひん		0	0	second-rate article; imperfect product (sold at a discounted price)
+Ｂクラス	ビークラス		0	0	B class; B grade; second rate
+漢字辞典;漢字字典	かんじじてん		0	0	kanji dictionary; character dictionary
+夢幻泡影	むげんほうよう		0	0	a dream, an illusion, a bubble, a shadow (metaphor for the transience of life)
+沢水	さわみず		0	0	mountain stream water
+漢越語	かんえつご		0	0	Sino-Vietnamese word; Vietnamese word of Chinese origin
+探索反射	たんさくはんしゃ		0	0	rooting reflex
+ＢＭ	ビーエム		0	0	BMW
+夢の国	ゆめのくに		0	0	dreamworld; dreamland; la-la land

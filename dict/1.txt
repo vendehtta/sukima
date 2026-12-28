@@ -1,0 +1,3145 @@
+明白	めいはく		7	0	obvious; clear; plain; evident
+沁み沁み;染み染み;沁沁;泌み泌み	しみじみ		0	1	keenly; deeply; fully; heartily|calmly; quietly; softly|fixedly (e.g. gazing, staring)
+丁髷	ちょんまげ		0	1	topknot (hair style)
+突んのめる	つんのめる	5	0	1	to pitch forward; to fall forward
+	メキメキ;めきめき		5	0	remarkably; markedly; rapidly|sound of breaking or creaking
+	めく	5	5	0	to show signs of ...; to have the appearance of ...
+	メソメソ;めそめそ		0	0	sobbing; weeping; whimpering
+	めっきり		5	0	remarkably; noticeably; considerably; appreciably
+持て成し;持てなし	もてなし		5	1	hospitality; reception; treatment; service|(light) refreshment; entertaining with food and drink; treat
+縁;所縁	ゆかり;しょえん=所縁		0	1	connection (to a person, place, etc.); relation; affinity
+粁;キロ米	キロメートル;キロメイトル		5	1	kilometer; kilometre
+突尼斯	チュニジア;テュニジア		3	1	Tunisia
+丁抹	デンマーク		0	1	Denmark
+弁柄	べんがら;ベンガラ		0	0	red iron oxide; rouge
+頁	ページ		5	1	page
+	マーキュリー;メルクリウス		0	0	Mercury (Roman god)|Mercury (planet)|mercury (Hg)
+	マネジメント;マネージメント;メネジメント		3	0	management
+	ミディアム;メディウム;ミーディアム;メディアム;メジウム;メジューム		0	0	medium (cooked, roasted, etc.); (of) middle degree|medium; intermediary substance; media; (transparent) base (ink)
+	ミンチ;メンチ		3	0	minced meat; ground meat
+	メーカー;メーカ		5	0	manufacturer (esp. a major company); producer; maker|maker; device for making things|person who creates things
+メーカー希望価格	メーカーきぼうかかく		0	0	manufacturer's recommended price
+	メイクアップ;メークアップ;メーキャップ;メイキャップ		3	0	make-up
+	メイク;メーク		3	0	make-up|making food (in a delivery-only restaurant); cooking
+	メイクオーバー;メークオーバー;メイク・オーバー;メーク・オーバー		0	0	make over
+	メイクラブ;メークラブ;メイク・ラブ;メーク・ラブ		0	0	making love
+	メーター;メータ		5	0	meter; gauge|metre (i.e. 100 cm); meter|animator
+	メータースタンプ;メーター・スタンプ		0	0	meter stamp
+	メーデー;メイデイ;メイデー		3	0	Mayday (call for help)|May Day (May 1)
+	メート;メイト		3	0	mate
+米;米突	メートル		5	1	metre; meter|meter; gauge
+	メイド;メード		3	0	maid
+	メーリング		0	0	mailing
+	メーリングリスト;メイリングリスト;メーリング・リスト;メイリング・リスト		0	0	mailing list
+	メール;メイル;メェル		3	0	email|mail (usu. in compound words); post|message (sent over a chat application); (SMS) text|male
+	メールオーダー;メイルオーダー;メール・オーダー;メイル・オーダー		0	0	mail order
+	メールサーベイ;メール・サーベイ		0	0	mail survey
+	メールシステム		0	0	mail-system
+	メールリーダー		0	0	mail-reader
+メール交換	メールこうかん		0	0	exchange of letters; correspondence
+	メイン;メーン		3	0	main; principal|main dish; main course|main part; principal part
+	メインアンプ;メーンアンプ;メイン・アンプ;メーン・アンプ		0	0	main amp
+	メインイベント;メーンイベント;メインエベント;メーンエベント;メイン・イベント;メーン・イベント;メイン・エベント;メーン・エベント		0	0	main event
+	メインカルチャー;メーンカルチャー;メイン・カルチャー;メーン・カルチャー		0	0	main culture
+	メインゲート;メーンゲート;メイン・ゲート;メーン・ゲート		0	0	main gate
+	メインコース;メーンコース;メイン・コース;メーン・コース		0	0	main course
+	メインスタンド;メーンスタンド;メイン・スタンド;メーン・スタンド		0	0	main stand
+	メインストリート;メーンストリート;メイン・ストリート;メーン・ストリート		3	0	main street
+	メインタイトル;メーンタイトル;メイン・タイトル;メーン・タイトル		0	0	main title
+	メインテーブル;メーンテーブル;メイン・テーブル;メーン・テーブル		0	0	main table
+	メーンバンク;メインバンク;メーン・バンク;メイン・バンク		3	0	(company's) main financing bank; principal bank
+	メインポール;メーンポール;メイン・ポール;メーン・ポール		0	0	main pole
+	メイラー;メイラ		0	0	mailer
+	メイリング		0	0	mailing
+	メインフレーム		0	0	mainframe
+	メインメモリ;メインメモリー;メイン・メモリ;メイン・メモリー		0	0	main memory
+	メカ		3	0	mechanism; mechanics; mechanic; mechanical
+	メカトロニクス		0	0	mechatronics; electromechanics
+	メカニカル		0	0	mechanical
+	メカニカルオートメーション;メカニカル・オートメーション		0	0	mechanical automation
+	メカニズム		5	0	mechanism
+	メカニック		3	0	mechanic
+	メカニクス;メカニックス		0	0	mechanics
+	メガ		3	0	mega-; 10^6
+	メガサイクル		0	0	megacycle
+	メガトレンド;メガ・トレンド		0	0	mega trend
+	メガトン		0	0	megaton; MT
+	メガバイト		0	0	megabyte; MB
+	メガビット		0	0	megabits
+	メガヘルツ		3	0	megahertz; MHz
+	メガホン;メガフォン		3	0	megaphone
+	メガロ		0	0	megalo
+	メガロポリス		0	0	megalopolis
+墨西哥	メキシコ;メヒコ		3	1	Mexico
+	メコンデルタ;メコン・デルタ		3	0	Mekong delta
+	メシア;メサイア;メシヤ		3	0	Messiah
+	メジャー;メージャー;メイジャー		3	0	major; large; important; famous|the Major Leagues; Major League Baseball|major (key, scale, etc.)|(oil) major|major record label
+	メジャーリーグ;メージャーリーグ;メジャー・リーグ;メージャー・リーグ		0	0	the Major Leagues; Major League Baseball; MLB
+	メジャーレーベル;メジャー・レーベル		0	0	major label (recording)
+	メジャリング		0	0	measuring
+	メス		3	0	scalpel; surgical knife
+メスを入れる	メスをいれる	1	0	0	to put the scalpel to; to perform an operation on|to take drastic measures to get to the bottom of something; to make a searching inquiry; to put something under the microscope
+	メソジスト		3	0	Methodist
+	メソッド		0	0	method
+	メソポタミア		3	0	Mesopotamia
+	メゾソプラノ;メッツォソプラノ		3	0	mezzo-soprano
+	メゾネット		0	0	maisonette
+	メゾン		3	0	house
+	メタ		0	0	meta
+	メタセコイア		3	0	metasequoia; dawn redwood (Metasequoia glyptostroboides)
+	メタノール		3	0	methanol; methyl alcohol; methylated spirits
+	メタファー;メタファ;メタフォ;メタフォー		0	0	metaphor
+	メタフィクション		0	0	metafiction
+	メタフィジカル		0	0	metaphysical
+	メタフィジックス		0	0	metaphysics
+	メタフォール		0	0	metaphor
+	メタフォント		0	0	metafont
+	メタモルフォーゼ		0	0	metamorphosis
+	メタリック		3	0	metallic
+	メタリックカラー;メタリック・カラー		0	0	metallic color; metallic colour
+	メタリックスキー;メタリック・スキー		0	0	metallic skis
+	メタル		3	0	metal
+	メタルウッド;メタル・ウッド		0	0	metal wood
+	メタルスキー;メタル・スキー		0	0	metallic skis
+	メタルテープ;メタル・テープ		0	0	metal tape
+	メタルフレーム;メタル・フレーム		0	0	metal frame
+	メタレベル		0	0	meta-level
+	メタン		3	0	methane
+	メタンガス;メタン・ガス		3	0	methane gas
+	メタンフェタミン		0	0	methamphetamine
+	メダリスト		3	0	medalist
+	メダル		3	0	medal
+	メチル;メチール		3	0	methyl-
+	メチルアルコール		0	0	methyl alcohol; methylated spirits; methanol
+	メッカ;マッカ		3	0	Mecca; Makkah|mecca; centre for some field or activity (center)
+	メッシュ;メシュ		3	0	mesh; grid|highlight in the hair; streaked hair
+	メッセ		3	0	trade fair; exhibition center|instant messenger
+	メッセージ;メセージ		5	0	message
+メッセージＩｄ	メッセージアイディー		0	0	message-id
+	メッセージソング;メッセージ・ソング		0	0	message song
+	メッセンジャー		0	0	messenger
+	メッチェン		0	0	girl
+	メディア		5	0	media
+	メディアクラシー		0	0	mediacracy
+	メディアポリシー;メディア・ポリシー		0	0	media policy
+	メディアリサーチ;メディア・リサーチ		0	0	media research
+メディア王	メディアおう		0	0	media mogul
+	メディカルエンジニアリング;メディカル・エンジニアリング		3	0	medical engineering
+	メディカルソーシャルワーカー;メディカル・ソーシャルワーカー		0	0	medical social worker; MSW
+	メディカルテクノロジスト		0	0	medical technologist; MT
+	メディテーション		0	0	meditation
+	メトリック		3	0	metric
+	メトロ		3	0	metro; subway; underground railway
+	メトロノーム		3	0	metronome
+	メトロポリス		0	0	metropolis
+	メトロポリタン		3	0	metropolitan
+	メドレー		3	0	medley
+	メドレーリレー;メドレー・リレー		3	0	medley relay (swimming)
+	メニュー;ムニュ		5	0	menu|schedule; program; programme|(computer) menu
+	メヌエット;ミニュエット		0	0	minuet
+	メビウス;メービウス		0	0	Moebius
+	メモ		5	0	memo; note; memorandum
+	メモランダム		0	0	memorandum
+	メモリー;メモリ		3	0	memory|memory; recollection; remembrance
+	メモリアル		3	0	memorial; testimonial; commemorative
+	メモリアルホール;メモリアル・ホール		3	0	memorial hall
+	メモリカード;メモリーカード;メモリ・カード;メモリー・カード		3	0	memory card
+	メモワール		0	0	memoirs
+	メラニン		3	0	melanin
+	メラミン		0	0	melamine (resin)
+	メランコリー		0	0	melancholy
+	メランコリア		0	0	melancholia
+	メランコリック		0	0	melancholic
+	メリー;メリ		3	0	merry
+	メリークリスマス;メリー・クリスマス		0	0	Merry Christmas
+	メリーゴーランド;メリーゴーラウンド		0	0	merry-go-round; carousel
+	メリーランド		0	0	Maryland
+メリケン粉	メリケンこ		0	0	wheat flour|flour made using wheat imported from America
+	メリット		3	0	advantage; benefit; merit
+	メリトクラシー		0	0	meritocracy
+	メリットシステム;メリット・システム		0	0	merit system
+	メルクマール		3	0	characteristic
+	メルシー		3	0	thank you
+	メルト		0	0	melt
+	メルトダウン		0	0	meltdown
+	メルトン		0	0	melton (type of felt)
+	メルヘン		3	0	fairy tale
+	メルボルン		3	0	Melbourne
+	メレンゲ		3	0	meringue
+	メロディー;メロディ;メロデー		5	0	melody|chime
+	メロディアス		0	0	melodious
+	メロドラマ;メロ・ドラマ		3	0	melodrama; soap opera
+	メロメロ		0	0	madly in love|falling down drunk
+	メロン		3	0	melon (esp. a muskmelon, Cucumis melo)
+	メンシェヴィキ;メンシェビキ		0	0	Menshevik; member of the non-Leninist wing of the Russian Social Democratic Workers' Party
+	メンス		3	0	menses
+	メンズウエア;メンズウェア;メンズ・ウエア;メンズ・ウェア		0	0	menswear; men's wear
+	メンソール		0	0	menthol
+	メンタリスティック		0	0	mentalistic
+	メンタリティー;メンタリテイー		3	0	mentality
+	メンタル		3	0	mental|mental health; mental state; mental resolve; mentality
+	メンタルテスト;メンタル・テスト		0	0	mental test
+	メンタルヘルス;メンタル・ヘルス		3	0	mental health
+	メンチカツ;ミンチカツ		0	0	fried cake of minced meat
+	メンテナンス;メインテナンス		3	0	maintenance
+	メンデレビウム		0	0	mendelevium (Md)
+	メントール		0	0	menthol
+	メンバー;メンバ		5	0	member; participant; attendee; lineup (sport)
+	メンバーシップ;メンバシップ		0	0	membership
+	メンバーズ		0	0	members
+	メンバーズカード;メンバーズ・カード		0	0	member's card
+	メンバーネーム;メンバー・ネーム		0	0	member name
+	メンフィス		3	0	Memphis
+拉麺;老麺	ラーメン;らーめん;らあめん		5	1	ramen; Chinese-style noodles
+愛でる;賞でる	めでる	1	0	0	to love; to cherish|to admire; to appreciate
+威圧	いあつ		1	0	coercion; overpowering|to overpower; to overawe; to daunt
+威嚇	いかく		6	0	threat; intimidation; menace
+威嚇射撃	いかくしゃげき		0	0	warning shot
+威喝	いかつ		0	0	threatening
+威儀	いぎ		0	0	dignity; majesty; dignified manner
+威権	いけん		0	0	authority; power
+威厳	いげん		1	0	dignity; majesty; solemnity; gravity
+威光	いこう		1	0	power; authority; influence
+威信	いしん		4	0	prestige; dignity
+威勢	いせい		6	0	power; might; authority; influence|spirits; vigor; vigour; energy
+威張り散らす	いばりちらす	5	0	0	to domineer
+威張る;意張る	いばる;えばる=威張る	5	6	0	to put on airs; to act big; to throw one's weight about; to be overbearing
+威徳	いとく		0	0	virtue and influence; virtue and authority
+威武	いぶ		0	0	authority and force
+威風	いふう		1	0	majesty; dignity
+威服	いふく		0	0	awe into submission
+威名	いめい		0	0	fame; prestige
+威令	いれい		0	0	authority
+謁する	えっする	s	0	0	to have an audience with
+謁見	えっけん		0	0	audience (with a superior, e.g. nobility)
+縁;江に	えん=縁;えにし=縁;えに;え=縁		0	0	fate; destiny (esp. as a mysterious force that binds two people together)|relationship (e.g. between two people); bond; link; connection|family ties; affinity|opportunity; chance (to meet someone and start a relationship)|pratyaya (indirect conditions, as opposed to direct causes)
+縁	ふち		7	0	rim; brim; edge; brink
+縁の下	えんのした		1	0	out of sight; in the background; unnoticed; under the veranda
+縁遠い	えんどおい	i	1	0	unconnected; weakly related; alien; far beyond (one's means, ability)|having little prospect of marriage
+縁家	えんか		0	0	related family
+縁起	えんぎ;いんえん		6	0	omen; sign of luck|origin; history; causation|dependent arising; doctrine that everything has a cause and there is nothing that arises out of nothing
+縁結び;縁むすび	えんむすび		1	0	marriage; marriage tie; love knot
+縁故	えんこ		1	0	relation; connection; affinity
+縁語	えんご		0	0	associated word
+縁者	えんじゃ		1	0	relative
+縁取り	ふちどり;へりとり		0	0	hemming; bordering
+縁籍	えんせき		0	0	relatives
+縁切り	えんきり		1	0	separation; divorce; severing of connections
+縁先	えんさき		0	0	veranda edge
+縁側;椽側	えんがわ		6	0	veranda; porch; balcony; open corridor|bone at the base of a fin; meat at the base of a fin (esp. of a flatfish)
+縁台	えんだい		1	0	bench
+縁談	えんだん		6	0	marriage proposal; marriage talks
+縁定め	えんさだめ		0	0	marriage contract
+縁日	えんにち		1	0	temple festival; fair; fete day; day related to a particular deity and thought to bring divine blessing to those to celebrate it
+芽	め		7	0	sprout; shoot; bud|germinal disk (in an egg)
+芽ぐむ;萌む	めぐむ	5	0	0	to bud; to sprout
+芽生え	めばえ		1	0	bud; sprout
+芽生える;芽ばえる	めばえる	1	1	0	to bud; to sprout
+企て	くわだて		1	0	plan; attempt; undertaking
+企てる	くわだてる	1	6	0	to plan; to plot; to propose; to design|to attempt (e.g. suicide, murder); to undertake (e.g. business)
+企み	たくらみ		5	0	plot; scheme; trick; design
+企む	たくらむ	5	5	1	to scheme; to plan; to play a trick; to invent
+企画;企劃	きかく		7	0	planning; project; plan; design
+企画書	きかくしょ		0	0	proposal
+企及;跂及	ききゅう		0	0	attempt
+企業	きぎょう		7	0	enterprise; business; company; corporation
+企業プラン	きぎょうプラン		0	0	corporate plan
+企業化	きぎょうか		0	0	commercialization; commercialisation
+企業家	きぎょうか		4	0	industrialist; entrepreneur
+企業合同	きぎょうごうどう		0	0	(a) trust
+企業者	きぎょうしゃ		0	0	industrialist
+企業心	きぎょうしん		0	0	enterprising spirit
+企業整備	きぎょうせいび		0	0	curtailment of business operations
+企業戦略	きぎょうせんりゃく		0	0	corporate strategy
+企業体質	きぎょうたいしつ		0	0	corporate character; corporate culture; corporate philosophy
+企業内	きぎょうない		0	0	company-internal
+企業連合	きぎょうれんごう		0	0	cartel; syndicate
+企図	きと		1	0	plan; project; scheme
+漁り	あさり		0	0	searching; rummaging
+漁る	あさる;すなどる;いさる	5	5	0	to fish|to look for; to search for; to hunt for; to scavenge|to go on a spree (spending, reading, etc.); to binge
+漁獲	ぎょかく		4	0	fishing; catch; haul
+漁業	ぎょぎょう		7	0	fishing (industry)
+漁港	ぎょこう		4	0	fishing harbour; fishing harbor
+漁師	りょうし		6	0	fisherman
+漁師町	りょうしまち		0	0	fishing village
+漁場	ぎょじょう;ぎょば;りょうば		4	0	fishing grounds; permitted fishing zone
+漁色	ぎょしょく		0	0	lechery; debauchery; philandering
+漁船	ぎょせん		7	0	fishing boat
+漁村	ぎょそん		6	0	fishing village
+漁夫;漁父	ぎょふ		0	0	fisherman
+漁網;魚網	ぎょもう		0	0	fishing net
+漁労;漁撈	ぎょろう		1	0	fishing; fishery
+脅す;威す;嚇す	おどす	5	6	0	to threaten; to menace; to frighten (into doing)
+暁;曉	あかつき;あかとき		5	0	dawn; daybreak|event (e.g. "in the event of ..."); occasion; occurrence
+暁の空	あかつきのそら		0	0	dawning sky
+暁星	ぎょうせい		1	0	morning star; Venus; rarity
+暁天	ぎょうてん		0	0	dawn
+禁じる	きんじる	1	6	0	to prohibit
+禁ずる	きんずる	1	6	0	to forbid; to suppress
+禁煙;禁烟	きんえん		7	0	abstaining from smoking; quitting smoking|No Smoking!; Smoking Prohibited!
+禁煙車	きんえんしゃ		0	0	non-smoking car
+禁忌	きんき		1	0	taboo; day, time, direction, words, etc. that must be avoided|contraindication
+禁漁	きんりょう;きんぎょ		0	0	prohibition of fishing
+禁句	きんく		6	0	taboo word
+禁錮;禁固	きんこ		4	0	imprisonment (without forced labour); incarceration; confinement
+禁止	きんし		7	0	prohibition; inhibition; ban
+禁止条約	きんしじょうやく		0	0	ban (treaty)
+禁酒	きんしゅ		6	0	abstinence from alcohol; temperance|prohibition of drinking
+禁所	きんしょ		0	0	place of confinement
+禁書	きんしょ		0	0	banning of books; banned book
+禁制	きんせい		1	0	prohibition; ban; embargo
+禁則	きんそく		0	0	prohibition
+禁足	きんそく		1	0	confinement
+禁断	きんだん		1	0	prohibition; interdiction|forbidden; prohibited
+禁断症状	きんだんしょうじょう		0	0	withdrawal symptoms; abstinence syndrome
+禁反言	きんはんげん		0	0	estoppel
+禁物	きんもつ		6	0	thing that should be (carefully) avoided; no-no; thing to definitely not do; something forbidden
+禁輸	きんゆ		5	0	embargo
+禁欲;禁慾	きんよく		1	0	abstinence; self-control; celibacy; abnegation
+禁猟	きんりょう		0	0	No Hunting!
+禁令	きんれい		0	0	prohibition; ban; embargo
+恵み	めぐみ		4	0	blessing; grace
+恵む;恤む	めぐむ	5	5	0	to bless; to show mercy to|to give (money, etc.)
+捲る	めくる	5	5	1	to turn over; to turn pages of a book|to tear off; to strip off; to tear up
+碁;棊;棋	ご		7	0	go; board game of capturing territory
+碁石	ごいし		0	0	go stone; go piece
+碁盤	ごばん		1	0	Go board
+碁盤の目	ごばんのめ		0	0	intersection on a go board
+妻子	さいし;つまこ;めこ		6	0	wife and children
+雌;牝;牸	めす;めん;メス		6	1	female (animal, plant)
+雌花	めばな		1	0	female flower
+雌牛;牝牛	めうし;びんぎゅう=牝牛;めうじ;うなめ=牝牛;おなめ=牝牛		0	0	cow; heifer
+メス犬;雌犬;牝犬	メスいぬ=メス犬;めすいぬ=雌犬,牝犬;めいぬ=雌犬,牝犬		0	0	bitch; female dog
+雌ねじ;雌螺子;女ねじ;雌捻子	めねじ		0	1	female screw; nut
+持ちが良い;持ちがよい	もちがよい	i	0	0	wear well; keep long; last long
+持ちつ持たれつ	もちつもたれつ		0	0	give-and-take
+持ち運ぶ;持運ぶ	もちはこぶ	5	0	0	to carry; to bring (to a place)
+持ち越す	もちこす	5	5	0	to carry over; to carry forward; to keep (for later); to defer
+持ち回る	もちまわる	5	0	0	to carry about
+持ちかける;持ち掛ける;持掛ける	もちかける	1	1	0	to offer (a suggestion, etc.); to propose (an idea, etc.); to approach with (a proposal, etc.)
+持ち堪える;持堪える;持ちこたえる	もちこたえる	1	5	0	to hold out (e.g. against an attack); to hang on; to withstand; to endure
+持ち寄る	もちよる	5	1	0	to gather (bringing something); to gather (to exchange something)
+持ち去る	もちさる	5	1	0	to take away; to carry away
+持ち古す	もちふるす	5	0	0	to have long in use
+持ち合わせる;持ちあわせる;持ち合せる	もちあわせる	1	1	0	to happen to have on hand or in stock
+持ち込む;持ちこむ;持込む	もちこむ	5	7	0	to take something into ...; to bring in; to carry in|to lodge (a complaint); to file (a plan); to bring (a proposal); to commence negotiations|to bring to (a state: tied game, vote, trial, etc.)
+持ち出す;持出す	もちだす	5	4	0	to take out; to carry out; to bring out from where it belongs|to mention something; to broach a topic; to bring up (a subject); to raise (an issue)
+持ち上げる;持上げる	もちあげる	1	4	0	to elevate; to raise; to lift up|to flatter; to extol; to praise to the sky
+持ち場;持場	もちば		1	0	one's post; one's position; one's station; one's place of duty|one's round; one's beat; one's route
+持ち切り;持ちきり	もちきり		1	0	hot topic; talk of the town
+持ち切る	もちきる	5	0	0	to hold all the while; to talk about nothing but
+持ち前;持前;持ちまえ	もちまえ		4	0	one's nature; characteristic; inherent; natural
+持ち続ける	もちつづける	1	0	0	to continue to hold; to hold on to (for a long period); to maintain; to keep
+持ち直す;持直す;持ちなおす	もちなおす	5	6	0	to recover; to rally; to improve; to pick up
+持ち歩く;持歩く	もちあるく	5	0	0	to carry around; to carry on one's person
+持ち崩す;持崩す	もちくずす	5	0	0	to ruin oneself; to degrade oneself
+持っていく;持って行く;もって行く;持ってゆく	もっていく=持っていく,持って行く,もって行く;もってゆく=持って行く,もって行く,持ってゆく	5	5	0	to take; to carry (something) away; to bear
+持ってくる;持って来る;もって来る	もってくる	k	3	0	to bring; to take (something) along; to fetch; to get
+持つ	もつ	5	7	0	to hold (in one's hand); to take; to carry|to possess; to have; to own|to maintain; to keep|to last; to be durable; to keep; to survive|to take charge of; to be in charge of
+持てる	もてる	1	5	0	to be able to possess (hold, get, etc.)|to be well liked; to be popular; to be pampered (spoiled, doted upon, etc.); to be welcomed|to endure (the tests of time, the elements, etc.); to last|possessed; held|rich; wealthy; affluent
+持て成す;持てなす	もてなす	5	5	1	to entertain; to make welcome
+持て余す;持てあます;もて余す	もてあます	5	1	0	to be too much for one; to find unmanageable; to be beyond one's control; to not know what to do with
+持てはやす;持て囃す;もて囃す;持て栄す;もて栄やす;もて映やす	もてはやす	5	0	1	to praise extravagantly; to lionize; to lionise; to make much of
+持久	じきゅう		4	0	endurance; persistence
+持碁;芇	じご;ジゴ		0	1	jigo; go game resulting in a tie or a draw
+持参	じさん		6	0	bringing; taking; carrying
+持ち上がる;持上がる;持ち上る;持上る	もちあがる	5	1	0	to be lifted; to be raised; to rise; to go up|to happen suddenly; to occur; to come up; to turn up|to be homeroom teacher for the same class multiple years in a row; to move up with one's class
+持続	じぞく		7	0	continuation; persisting; lasting; sustaining
+持続力	じぞくりょく		0	0	durability
+持病	じびょう		4	0	chronic disease
+囚人;召人	しゅうじん=囚人;めしゅうど;めしうど		4	0	prisoner
+愁傷	しゅうしょう		0	0	grief; sorrow
+愁訴	しゅうそ		0	0	complaint
+渋い;澁い	しぶい	i	6	0	astringent; bitter; puckery; rough|austere; elegant (and unobtrusive); refined; quiet (and simple)|sour (look); glum; grim; sullen|stingy; tight-fisted
+俊才;駿才;儁才	しゅんさい		0	0	prodigy; talented person; person of exceptional talent; genius
+めぐり合う;巡り会う;巡り合う;めぐり会う;巡りあう;巡り逢う;廻り合う;回り合う	めぐりあう	5	6	0	to meet fortuitously (e.g. running into an old friend); to meet by chance; to happen across
+めぐり合い;巡り合い;廻り合い;回り合い	めぐりあい		0	1	chance meeting; fortuitous encounter
+巡る;回る;廻る	めぐる	5	6	1	to go around|to return|to surround|to concern (usu. of disputes)
+女神;陰神;妻神	めがみ;じょしん=女神;おんながみ=女神;いんしん=陰神		4	0	goddess; female deity
+召し	めし		0	0	summons; call
+召し寄せる	めしよせる	1	0	0	to call (someone) to you; to call together; to call to come
+召し使う;召使う	めしつかう	5	0	0	to employ; to hire (a servant)
+召し集める	めしあつめる	1	0	0	to call together
+召し出す	めしだす	5	0	0	to call out; to summon
+召し上がり物	めしあがりもの		0	0	food
+召し上がる;召しあがる;召上がる;召し上る	めしあがる	5	6	0	to eat; to drink
+召し上げる;召上げる	めしあげる	1	0	0	to forfeit; to confiscate|to call out; to summon
+召し入れる	めしいれる	1	0	0	to call in
+召し物	めしもの		0	0	clothing
+召し捕る;召捕る;召し取る;召取る	めしとる	5	0	0	to arrest; to apprehend
+召し抱え	めしかかえ		0	0	mercenary troops
+召し抱える	めしかかえる	1	0	0	to employ; to engage
+召し連れる	めしつれる	1	0	0	to bring along; to accompany
+召す	めす	5	1	0	to call; to invite; to send for; to summon|to eat; to drink|to put on; to wear|to ride|to catch (a cold); to take (a bath); to tickle (one's fancy); to put on (years)
+省く	はぶく	5	5	0	to omit; to leave out; to exclude; to eliminate|to curtail; to save; to cut down; to economize
+省エネ	しょうエネ		0	0	energy conservation; economical use of energy
+省営	しょうえい		0	0	operated by the government
+省察	せいさつ;しょうさつ		0	0	reflection; consideration
+省線	しょうせん		0	0	government railway line
+省庁	しょうちょう		5	0	ministries and government offices; the authorities
+省電力	しょうでんりょく		0	0	conservation of electric power
+省略	しょうりゃく		6	0	omission; abbreviation; abridgment; abridgement
+省略記号	しょうりゃくきごう		0	0	ellipsis
+省略時	しょうりゃくじ		0	0	default
+省令	しょうれい		4	0	ministerial ordinance
+目深;眼深;真深	まぶか;めぶか=目深,眼深		0	0	(wearing) low over one's eyes
+親父;親爺;老爺;親仁	おやじ;ろうや=老爺;しんぷ=親父		4	0	one's father; old man; one's boss
+征伐	せいばつ		0	0	conquest; subjugation; overcoming|chastisement; punishment; punitive expedition
+征服	せいふく		6	0	conquest; subjugation; overcoming
+征服者	せいふくしゃ		0	0	conqueror
+染みる;沁みる;滲みる;浸みる;泌みる	しみる	1	6	1	to pierce; to penetrate; to soak in; to permeate|to sting (wound or sensitive area, etc.); to smart; to twinge|to be infected (with vice); to be steeped (with prejudice); to be influenced|to feel keenly; to make a deep impression
+染み込む;しみ込む;染みこむ;沁み込む;染込む;滲み込む	しみこむ	5	1	0	to soak into; to permeate; to penetrate
+染みとおる;染み透る;染み通る;染透る;沁み透る;染通る;沁透る	しみとおる	5	0	0	to soak through|to be deeply impressed
+粗食;麁食	そしょく;そじき		0	0	simple diet; plain food; simple food; frugal meal
+粗品;麁品	そしな=粗品;そひん		3	0	small present; trifling gift|gift given out by companies to customers as a token of gratitude; marketing incentive
+葬送;送葬	そうそう		4	0	funeral; burial rites|attendance at a funeral
+送り	おくり		5	0	seeing off; sending off|funeral|escapement
+送り仮名;送りがな	おくりがな		5	0	kana written after a kanji to complete the full (usually kun) reading of the word; declensional kana ending
+送り火	おくりび		0	0	ceremonial bonfire (seeing off the spirits on the final night of O-Bon)
+送り穴	おくりあな		0	0	perforations (e.g. in film)
+送り込む;送りこむ	おくりこむ	5	4	0	to send in
+送り出す;送りだす	おくりだす	5	1	0	to send out; to forward; to show (a person) out
+送り先	おくりさき		4	0	forwarding address
+送り届ける	おくりとどける	1	1	0	to send to; to deliver; to escort (a person) home
+送り返す	おくりかえす	5	1	0	to send back
+送り狼	おくりおおかみ		0	0	"gentleman" who escorts a woman home, only to make a pass at her
+送る	おくる	5	7	0	to send (a thing); to dispatch; to despatch; to transmit|to take or escort (a person somewhere); to see off (a person)|to bid farewell (to the departed); to bury|to spend (time); to live one's life|to pass (down the line)
+送還	そうかん		4	0	sending home; repatriation; deportation
+送金	そうきん		7	0	remittance; sending money
+送金小切手	そうきんこぎって		0	0	cashier's cheque; cashier's check; demand draft; remittance check
+送迎	そうげい		4	0	seeing off and meeting on return
+送検	そうけん		4	0	sending the person accused to the prosecutor
+送受	そうじゅ		1	0	sending and receiving; transception|to transceive; to send and receive
+送受信	そうじゅしん		0	0	transceiver (send and receive)
+送出	そうしゅつ		0	0	sending
+送信	そうしん		6	0	transmission; sending
+送電	そうでん		4	0	transmission of electricity; electricity supply; power supply
+送付	そうふ		6	0	sending (esp. email attachments); forwarding; remitting
+送別	そうべつ		6	0	farewell; send-off
+送別会	そうべつかい		5	0	farewell party
+送料	そうりょう		4	0	postage; carriage; shipping charge
+丁	ちょう		0	0	counter for leaves in a book (esp. one with traditional Japanese-style binding)|counter for blocks of tofu; counter for servings in a restaurant|counter for long and narrow things such as guns, scissors, spades, hoes, inksticks, palanquins, candles, jinrikishas, shamisen, oars, etc.|even number|109.09 m
+丁子;丁字	ちょうじ;チョウジ		0	0	clove (Syzygium aromaticum)
+丁字	ていじ		0	0	letter "T"|T-shaped
+丁字形	ていじけい		0	0	T-shaped
+丁字形定規	ていじがたじょうぎ		0	0	T square
+丁重;鄭重	ていちょう		4	0	polite; courteous; hospitable
+丁数	ちょうすう		0	0	number of leaves (in a book, esp. one with traditional Japanese-style binding); number of sheets|even number
+丁稚	でっち		0	0	apprentice; shop boy
+丁稚奉公	でっちぼうこう		0	0	apprenticeship
+丁定規	ていじょうぎ		0	0	T square
+丁度;恰度	ちょうど		5	1	exactly; precisely; just; right|as if; as though; quite
+丁寧;叮嚀	ていねい		7	0	polite; courteous; civil|careful; close; thorough; conscientious
+丁寧語	ていねいご		0	0	polite language (e.g. masu, desu)
+丁年	ていねん		0	0	adulthood (i.e. age 20 in Japan); one's majority
+丁年者	ていねんしゃ		0	0	adult
+丁半	ちょうはん		0	0	even and odd numbers (on dice)|chō-han; gambling game in which two dice are thrown and players bet on whether the total is odd or even
+丁付け	ちょうづけ		0	0	paging; pagination; numbering
+丁目	ちょうめ		6	0	district of a town; city block (of irregular size)
+庁	ちょう		7	0	government office; agency; board
+庁舎	ちょうしゃ		5	0	government office building
+蝶番;蝶つがい;丁番;蝶番い	ちょうつがい=蝶番,蝶つがい,蝶番い;ちょうばん=蝶番,丁番		0	0	hinge|joint (esp. an anatomical joint)
+珍しい;珍らしい	めずらしい	i	6	0	unusual; rare; curious|new; novel|fine (e.g. gift)
+凸角;突角	とっかく		0	0	convex angle
+突き	つき		4	0	thrust; stab; lunge; pass (in fencing)|tsuki; thrust to the throat (in kendo)|tsuki; thrust to the chest
+突き掛かる;突き掛る;突掛かる;突掛る	つきかかる	5	0	0	to thrust at (with a knife, sword, etc.)
+突き詰める;突きつめる;突詰める	つきつめる	1	1	0	to investigate thoroughly; to examine closely; to probe into; to get to the bottom of|to be obsessed with a thought; to brood over; to worry about
+突き合わせる;つき合わせる;突き合せる;つき合せる	つきあわせる	1	1	0	to place persons opposite; to come face to face with|to compare (with); to check (against); to match; to tally
+突き殺す	つきころす	5	0	0	to stab to death
+突き刺さる;突刺さる;突きささる	つきささる	5	1	0	to stick into; to pierce; to run into
+突き刺す;突きさす;突刺す;つき刺す	つきさす	5	6	0	to stab; to pierce; to thrust
+突き指;つき指;突指	つきゆび		0	0	jamming a finger; stubbing a toe; spraining a finger (toe)
+突き止める;突きとめる;突止める;突き留める	つきとめる	1	1	0	to determine (esp. a culprit or underlying cause); to pin down; to ascertain; to locate
+突き出す;突出す;つき出す;突きだす;つん出す;突ん出す	つきだす=突き出す,突出す,つき出す,突きだす;つんだす=突出す,つん出す,突ん出す	5	1	0	to push out; to project; to stick out|to hand over (e.g. to the police)
+突き出た	つきでた		0	0	projecting; protruding
+突き出る;突出る;つき出る;突きでる	つきでる	1	1	0	to project; to stick out; to stand out
+突きのける;突き退ける;突き除ける	つきのける	1	0	0	to thrust aside
+突き上げる;突上げる;衝き上げる	つきあげる	1	4	0	to push up; to force up; to toss|to pressure one's superiors|to burst out (of emotions, etc.); to fill one's heart
+突き進む	つきすすむ	5	1	0	to push on; to plunge forward; to push one's way to
+突き通る;突通る	つきとおる	5	0	0	to penetrate
+突き転ばす	つきころばす	5	0	0	to knock (a person) down
+突き倒す;つき倒す	つきたおす	5	0	0	to push down; to knock down
+突き当たり;突き当り;突当り;突きあたり;つき当たり;突当たり	つきあたり		5	0	end (of a street, hallway, etc.)
+突き当たる;突き当る;衝き当たる;衝き当る	つきあたる	5	6	0	to run into; to collide with; to crash into; to bump against|to come to the end of (a street)|to run into (difficulties, problems, etc.); to run up against
+突き動かす;衝き動かす;突動かす	つきうごかす	5	0	0	to stimulate; to stir up; to arouse
+突き破る;突破る	つきやぶる	5	1	0	to break through; to penetrate; to pierce
+突き抜く;突抜く	つきぬく	5	0	0	to pierce; to shoot through; to penetrate
+突き抜ける;突抜ける	つきぬける	1	5	0	to pierce through; to break through
+突き飛ばす;突きとばす	つきとばす	5	1	0	to thrust away; to send flying
+突き付ける;突きつける	つきつける	1	1	0	to thrust before; to thrust at
+突き返す;突返す	つきかえす	5	0	0	to deal a blow in return; to hit back; to punch back|to reject; to send back
+突き落とす;突き落す;突落す;突落とす	つきおとす	5	1	0	to thrust down; to push off
+突き立てる;突立てる	つきたてる	1	0	0	to stab; to thrust (into)|to plant (in the ground); to stick upright
+突く;衝く;撞く;捺く	つく	5	5	0	to prick; to stab|to poke; to prod; to push; to thrust|to use (a cane); to prop oneself up with; to press against (the floor, etc.)|to attack|to brave (the rain, etc.)
+突く;突付く;突つく	つつく	5	5	1	to poke (repeatedly, lightly); to nudge|to peck at (one's food); to pick at|to peck at (someone's faults, etc.)|to egg on; to put up to
+突っ掛かる;突っかかる	つっかかる	5	0	0	to charge; to lunge; to rush|to flare up (at someone); to turn on (someone)|to collide with; to bump into
+突っかける;突っ掛ける;突掛ける	つっかける	1	0	0	to slip on (slippers, sandals, etc.)|to hit (e.g. one's leg) against; to bash into|to push (one's opponent) down before he stands up
+突っ込み;突っこみ;突込み	つっこみ;ツッコミ		1	0	thrust; charge; penetration|digging into (a matter); depth|straight man (of a comedy duo)|quip; jab; dig; retort|putting everything together; including everything
+突っ込む;突っこむ;突込む	つっこむ	5	6	0	to thrust (something) into (something); to cram; to stuff; to shove|to plunge into; to charge into; to rush into; to ram into|to delve into (a matter); to go into depth; to get to the heart (of something)|to press (someone) about; to point out (e.g. an inconsistency); to question sharply; to grill|to get involved with; to meddle in; to poke one's nose into
+突っ走る	つっぱしる	5	1	0	to run swiftly; to dash; to rush; to race
+突っ突く;突っつく	つっつく	5	0	1	to poke (repeatedly, lightly); to nudge|to peck at (one's food); to pick at|to peck at (someone's faults, etc.)|to egg on; to put up to
+突っ立つ;つっ立つ	つったつ	5	1	0	to stick up (hair, etc.); to stand up straight|to stand up abruptly; to jump to one's feet|to stand in one place, doing nothing in particular; to stand around; to stand flat-footed
+突貫	とっかん		1	0	charging (at the enemy) with a shout; rush|rushing (an activity); working at full speed|penetration; piercing
+突起	とっき		4	0	protuberance; projection; prominence; bump
+突撃	とつげき		1	0	charge; rush; dash; assault
+突撃隊員	とつげきたいいん		0	0	storm trooper; Brownshirt
+突出	とっしゅつ		4	0	projection; protrusion
+突進	とっしん		4	0	rush; charge
+突然	とつぜん		7	0	abrupt; sudden; unexpected
+突然死	とつぜんし		0	0	sudden death
+突然変異	とつぜんへんい		1	0	mutation
+突堤	とってい		1	0	breakwater
+突入	とつにゅう		5	0	rushing into; breaking into; storming|plunging into (war, etc.); embarking on (a new venture)
+突如	とつじょ		6	0	suddenly; all of a sudden
+突破	とっぱ		7	0	breaking through; breakthrough; penetration|surmounting; overcoming|exceeding; passing
+突破口	とっぱこう		0	0	breakthrough (research, etc.); breach; opening
+突発	とっぱつ		1	0	outbreak; occurrence
+突発的	とっぱつてき		0	0	sudden; unexpected; unpredictable; unforeseen
+突飛	とっぴ		0	0	erratic; offbeat; wild; extraordinary
+突風	とっぷう		4	0	gust (of wind); blast
+突き崩す;突崩す	つきくずす	5	1	0	to knock down; to tear down; to level; to raze|to crush (e.g. enemy); to throw into confusion|to refute; to pick apart; to undermine
+突立	とったつ		0	0	stand straight up
+入り用;入りよう;入用;要り用;要りよう	いりよう		0	0	need; want; necessity|costs; expenses
+莫大小;目利安	めりやす;メリヤス;メリアス		0	0	knitting; hosiery; knitted goods
+飯	めし		7	0	cooked rice|meal; food|one's living; livelihood
+夫婦連れ	ふうふづれ;めおとづれ;みょうとづれ		0	0	husband and wife travelling together (traveling)
+封	ふう		6	0	seal
+封じ込む	ふうじこむ	5	0	0	to entrap
+封じ込める	ふうじこめる	1	0	0	to shut in; to confine; to contain
+封印	ふういん		1	0	seal|to seal (e.g. a letter); to affix a seal; to seal up
+封建	ほうけん		1	0	feudalistic
+封建時代	ほうけんじだい		0	0	feudal era; feudal times; feudal period; feudal age
+封建制度	ほうけんせいど		0	0	feudal system; feudalism
+封鎖	ふうさ		7	0	blockade; lockdown; sealing off (an area)|freezing (funds)
+封殺	ふうさつ		1	0	suppression (e.g. of free speech)|force-out
+封書	ふうしょ		4	0	sealed letter
+封切り;封切	ふうきり		1	0	premiere; first showing; release (film)
+封筒	ふうとう		7	0	envelope
+封入	ふうにゅう		0	0	enclose (in letter)
+米	こめ;めめ;コメ		5	0	(husked grains of) rice|staple (product, etc.); necessity
+ページ数;頁数	ページすう		0	0	number of pages
+弁;辯;瓣;辨	べん		5	0	speech; tongue; talk; eloquence|dialect; brogue; accent|bento; Japanese box lunch|petal|valve
+弁える;辨える	わきまえる	1	5	1	to discern (e.g. right from wrong); to discriminate; to distinguish|to know (manners, one's place, etc.); to understand; to bear in mind
+弁じる	べんじる	1	0	0	to speak; to talk; to argue; to manage
+弁じ立てる	べんじたてる	1	0	0	to speak eloquently; to talk volubly
+弁ずる	べんずる	1	0	0	to manage; to dispose of; to carry through; to distinguish
+弁解;辯解	べんかい		6	0	explanation (e.g. for one's actions); excuse; justification; defense
+弁慶;辨慶	べんけい		4	0	strong person; person putting on a brave front|bamboo tube with holes drilled in it (used as a stand for kitchen utensils, fans, etc.)|checks; plaid; checked pattern
+弁慶の泣き所	べんけいのなきどころ		0	0	Achilles heel; one's weak point; shin
+弁慶蟹	べんけいがに;ベンケイガニ		0	1	Sesarmops intermedium (species of grapsoid crab)
+弁慶格子	べんけいごうし		0	0	checked pattern; plaid
+弁慶縞	べんけいじま		0	0	checks; plaid; checked pattern
+弁慶草	べんけいそう;ベンケイソウ		0	1	orpine (any plant of family Crassulaceae, esp. the garden stonecrop, Hylotelephium erythrostictum)
+弁護	べんご		7	0	defense; defence; pleading; advocacy
+弁護依頼人	べんごいらいにん		0	0	(lawyer's) client
+弁護士	べんごし		7	0	lawyer; attorney
+弁護士会	べんごしかい		0	0	bar association
+弁護者	べんごしゃ		0	0	proponent; defender; advocate
+弁護人	べんごにん		4	0	counsel; defender; advocate
+弁護団	べんごだん		0	0	team of lawyers; defense team; defence team
+弁護料	べんごりょう		0	0	lawyer's fee
+弁口	べんこう		0	0	speech; manner of speaking
+弁座	べんざ		0	0	valve seat
+弁才	べんさい		0	0	eloquence; oratorical talent
+弁済;辨済	べんさい		6	0	repayment; settlement (of a debt); paying off; reimbursement (of expenses)
+弁財天;弁才天;辨財天;辯才天	べんざいてん;べざいてん=弁財天,弁才天		0	0	Benzaiten; Saraswati; goddess of music, eloquence, also wealth and water
+弁士;辯士	べんし		1	0	lecturer; rhetorician; orator|narrator in Japanese silent cinema; film interpreter
+弁者	べんしゃ		0	0	speaker; orator
+弁償	べんしょう		6	0	reimbursement; compensation; reparation; indemnity
+弁償金	べんしょうきん		0	0	reparation; indemnity; compensation; reimbursement
+弁証	べんしょう		0	0	demonstration; proof
+弁証学	べんしょうがく		0	0	apologetics
+弁証法	べんしょうほう		0	0	dialectic; dialectics
+弁証論	べんしょうろん		0	0	apologetics; dialectics
+弁舌;辯舌	べんぜつ		1	0	speech; eloquence; manner of speaking; manner of expression
+弁疏	べんそ		0	0	excuse; plea; defense; defence
+弁当;辨當;弁當;辨当	べんとう		7	0	bento; Japanese box lunch
+弁当屋	べんとうや		0	0	lunch vendor
+弁当箱	べんとうばこ		0	0	lunch box
+弁難	べんなん		0	0	denunciation; criticism
+弁髪;ベン髪;辮髪	べんぱつ=弁髪,辮髪;ベンぱつ=ベン髪		0	0	pigtail; queue; cue
+弁別	べんべつ		0	0	distinguishing; distinction; discrimination; telling apart
+弁膜	べんまく		0	0	valve (of the heart and the veins)
+弁務官	べんむかん		5	0	commissioner
+弁明;辯明;辨明	べんめい		6	0	explanation; excuse; clarification; vindication
+弁理	べんり		0	0	management
+弁理士	べんりし		1	0	patent attorney; patent agent
+弁論;辯論	べんろん		6	0	discussion; debate; argument
+弁論大会	べんろんたいかい		0	0	speech contest
+持ち合い;保ち合い;保合い;持合;保合	もちあい;たもちあい=保ち合い		4	0	unity; even matching; interdependence|steadiness (of market price); holding; no change
+冥王星	めいおうせい		0	0	Pluto (dwarf planet)
+冥界	めいかい		0	0	hades; realm of the dead
+冥境	めいきょう		0	0	shades of the dead
+冥土;冥途	めいど		0	0	Hades; the underworld; the other world; realm of the dead
+冥罰	めいばつ		0	0	retribution; divine punishment
+冥府	めいふ		0	0	realm of the dead; the other world; underworld|hell
+冥福;めい福	めいふく;みょうふく=冥福		3	0	happiness in the next world
+名案	めいあん		6	0	good idea
+名医	めいい		1	0	noted doctor; excellent physician
+名家	めいか		1	0	distinguished family; noted family; noble family|family status in the Imperial Court|master (of a craft); expert
+名画	めいが		4	0	famous picture; masterpiece (painting)|film classic
+名鑑	めいかん		1	0	directory; list
+名義	めいぎ		7	0	name (esp. on a deed, contract, etc.)|moral duty|justification; pretext
+名義で	めいぎで		0	0	in someone (else's) name
+名曲	めいきょく		4	0	famous piece of music; excellent song; (musical) masterpiece
+名言	めいげん		1	0	wise saying; famous saying
+名工	めいこう		0	0	craftsman; skilled artisan
+名香	めいこう		0	0	fine incense
+名作	めいさく		7	0	masterpiece
+名産	めいさん		1	0	noted product; local specialty
+名刺	めいし		7	0	business card
+名士	めいし		1	0	celebrity; personage
+名詞	めいし;なことば		6	0	noun
+名実	めいじつ		4	0	in name and in reality; nominally and virtually; form and contents
+名手	めいしゅ		4	0	master; expert|expert board game player (chess, go, shogi, etc.)
+名所	めいしょ;などころ		7	0	famous place|name of a part (of an instrument, etc.)|name and address
+名匠	めいしょう		0	0	master craftsman; skillful worker
+名称	めいしょう		7	0	name; title
+名状	めいじょう		0	0	description; describing; depicting
+名人	めいじん		7	0	master; expert
+名声	めいせい		6	0	fame; reputation; renown
+名著	めいちょ		6	0	famous book; masterpiece (literary work)
+名湯	めいとう		0	0	well-known hot spring
+名答	めいとう		0	0	correct answer
+名盤	めいばん		1	0	famous (musical) recording; famous record; excellent record
+名物	めいぶつ		7	0	famous product; special product; speciality; specialty
+名文	めいぶん		1	0	famous literary composition
+名簿	めいぼ		7	0	register of names; list of names; roll; register
+名木;銘木	めいぼく		1	0	old tree of historical interest|excellent wood; precious woods; choice wood
+名目	めいもく;みょうもく		7	0	name; title; appellation; (something) nominal|(under the) pretext (of); pretense
+名門	めいもん		7	0	noted family; noble family|prestigious school, organization, business, etc.
+名誉	めいよ		7	0	honor; honour; credit; prestige
+名誉教授	めいよきょうじゅ		0	0	emeritus professor
+名誉市民	めいよしみん		0	0	honorary citizen
+名誉除隊	めいよじょたい		0	0	honorable discharge; honourable discharge
+名誉職	めいよしょく		1	0	honorary position
+名誉心	めいよしん		0	0	desire for fame
+命じる	めいじる	1	6	0	to order; to command|to appoint
+命じ終わる	めいじおわる	5	0	0	to finish giving orders
+命ずる	めいずる	1	6	0	to order; to command|to appoint
+命運	めいうん		4	0	fate; destiny
+命根	めいこん		0	0	life
+命数	めいすう		0	0	span of life; one's term of existence; one's time (alive); one's days|destiny; fate|assigning a name to a number
+命題	めいだい		4	0	proposition; thesis; notion; theory|problem; issue; challenge
+命中	めいちゅう		6	0	(direct) hit; hitting the mark
+命中数	めいちゅうすう		0	0	number of hits
+命中弾	めいちゅうだん		0	0	(direct) hit; straight shot
+命日	めいにち		6	0	anniversary of a person's death; monthly return of the date of someone's death
+命脈	めいみゃく		1	0	life; thread of life
+命名;銘名	めいめい		4	0	naming; christening
+命令	めいれい		7	0	order; command; decree; directive|(software) instruction; statement
+命令一下	めいれいいっか		0	0	handed-down order; issued instruction; word of command
+命令形	めいれいけい		0	0	imperative form; command
+命令書	めいれいしょ		0	0	decree; directive
+命令文	めいれいぶん		0	0	imperative sentence; imperative statement
+命令法	めいれいほう		0	0	imperative mood
+明暗	めいあん		7	0	light and darkness; light and shade
+明解	めいかい		1	0	clear explanation
+明快	めいかい		5	0	clear; clear-cut; lucid; unequivocal
+明確	めいかく		7	0	clear; precise; definite; distinct
+明記	めいき		6	0	clear writing; specification
+明言	めいげん		4	0	declaration; statement
+明細	めいさい		6	0	details; particulars; specifics|detailed; minute|detailed statement
+明細書	めいさいしょ		0	0	detailed statement; detailed account; minute description; specifications
+明察	めいさつ		0	0	discernment; penetration; insight; intellectual acumen
+明治維新	めいじいしん		0	0	Meiji Restoration
+明治時代	めいじじだい		0	0	Meiji period (1868-1912)
+明示	めいじ		4	0	elucidation; explicit statement; specification
+明澄	めいちょう		0	0	lucid; clear
+明赤色	めいせきしょく		0	0	bright red
+明度	めいど		0	0	brightness; lightness
+明敏	めいびん		0	0	intelligence; discernment
+明文	めいぶん		1	0	explicit statement (e.g. law); express provision
+明瞭;明りょう;明亮;明了	めいりょう		6	0	clear; plain; distinct; obvious
+明瞭度	めいりょうど		0	0	articulation
+明朗	めいろう		6	0	cheerful; bright|clear; clean; honest; fair
+明晰;明晳	めいせき		1	0	clear; distinct
+盟主	めいしゅ		4	0	leader (of an alliance); leading power
+盟約	めいやく		1	0	oath; pledge; pact; covenant
+盟友	めいゆう		4	0	sworn friend
+迷宮	めいきゅう		1	0	labyrinth; maze|mystery
+迷彩	めいさい		1	0	camouflage; disguise
+迷信	めいしん		6	0	superstition; superstitious belief
+迷夢	めいむ		0	0	illusion; fallacy; delusion
+迷妄	めいもう		0	0	illusion; fallacy; delusion
+迷路	めいろ		6	0	maze; labyrinth|inner ear
+迷惑	めいわく		7	0	trouble; bother; annoyance; nuisance|to be troubled (by); to be bothered (by); to be inconvenienced (by)
+銘々;銘銘	めいめい		5	1	each; individual
+銘記	めいき		1	0	keep in mind; take note of; remember
+銘酒;名酒	めいしゅ		0	0	famous brand of sake; choice sake
+銘茶;名茶	めいちゃ		0	0	fine tea; brand-name tea; famous tea; choice tea
+銘柄	めいがら		5	0	brand; make; description|trading name of stocks and securities
+鳴動	めいどう		0	0	rumbling; (ringing) cadence
+姪	めい		6	0	niece
+滅却	めっきゃく		0	0	extinguishment; destruction; effacement
+滅多	めった		6	0	thoughtless; reckless; careless; rash|seldom; rare|ordinary; usual; common
+滅多に無い;滅多にない	めったにない	i	0	1	rare
+目茶苦茶;滅茶苦茶	めちゃくちゃ;メチャクチャ;めっちゃくちゃ		5	1	absurd; unreasonable; nonsensical; preposterous|extreme; senseless; reckless; wanton|disorderly; chaotic; confused; messy|incredibly; really; so; super
+滅入る	めいる	5	0	0	to feel depressed
+滅法	めっぽう		0	1	extraordinarily; astonishingly; extremely; terribly
+滅亡	めつぼう		6	0	downfall; ruin; collapse; destruction
+滅裂	めつれつ		0	0	in chaos; incoherent
+免じて	めんじて		0	0	in consideration of; in deference to; out of respect for; for (someone's) sake
+免じる	めんじる	1	0	0	to dismiss (from a position)|to exempt; to excuse from; to forgive
+免ずる	めんずる	1	0	0	to dismiss (from a position)|to exempt; to excuse from; to forgive
+免疫	めんえき		5	0	immunity; immunization; immunisation|being hardened (to); being unaffected (by); being accustomed (to)
+免疫血清	めんえきけっせい		0	0	immune serum
+免疫性	めんえきせい		0	0	immunity
+免官	めんかん		0	0	dismissal; discharge
+免許	めんきょ		7	0	license; permit; licence; certificate
+免許皆伝	めんきょかいでん		0	0	possessing full mastery of an art (e.g. Judo); initiation into the secrets (e.g. of an art); full mastership
+免許証	めんきょしょう		5	0	licence; license; permit; certificate (of qualification)
+免許状	めんきょじょう		0	0	license; licence; certificate; permit
+免罪	めんざい		1	0	acquittal; pardon; papal indulgence
+免罪符	めんざいふ		0	0	indulgence (esp. in the Catholic Church)|excuse; justification; rationalization
+免囚	めんしゅう		0	0	discharged prisoner; ex-convict
+免除	めんじょ		4	0	exemption; exoneration; discharge
+免状	めんじょう		1	0	diploma; licence; license
+免職	めんしょく		4	0	dismissal; sacking; discharge
+免税	めんぜい		6	0	tax exemption; duty exemption
+免税表	めんぜいひょう		0	0	duty-free list
+免税品	めんぜいひん		0	0	duty-free articles
+免責	めんせき		4	0	exemption from responsibility; disclaimer
+免責条項	めんせきじょうこう		0	0	disclaimer; exemption clause; waiver clause
+免租	めんそ		0	0	tax exemption
+免租地	めんそち		0	0	tax-exempt land
+免訴	めんそ		0	0	acquittal; dismissal (of a case)
+免役	めんえき		0	0	release from office; military service, or prison
+免黜	めんちゅつ		0	0	dismissal
+綿;棉	めん		5	0	cotton
+綿織物	めんおりもの		0	0	cotton fabrics; cotton textiles
+綿布	めんぷ		1	0	cotton cloth; cotton material
+綿密	めんみつ		4	0	minute; detailed; careful; scrupulous
+面する	めんする	s	6	0	to face on; to look out on to
+面画	めんが		0	0	surface-drawing
+面会	めんかい		7	0	meeting (face-to-face); seeing; visit; interview
+面子	めんこ;メンコ		0	1	menko; children's game in which thick circular or rectangular cards are slapped down on the ground to overturn other cards
+面子	メンツ		5	0	face; honour; honor|meld|lineup (of players participating in a mahjong game)|attendees (e.g. at a meeting); members; participants
+面従腹背	めんじゅうふくはい		0	0	pretending to obey but secretly betraying (someone)
+面食い;面喰い	めんくい		0	0	being attracted by physical looks only; person who puts much store by good looks
+面食らう;面くらう;面喰らう	めんくらう	5	1	0	to be confused; to be bewildered; to be taken aback
+面積	めんせき		7	0	square measure; size (e.g. of land); area; surface
+面接	めんせつ		7	0	interview (e.g. for a job)
+面前	めんぜん		1	0	(in the) presence (of); in front (of); before (someone)
+面相	めんそう		1	0	countenance; features; looks
+面相筆	めんそうふで		0	0	fine-point brushes
+面倒	めんどう		7	0	trouble; bother|trouble; difficulty|care; attention
+面倒くさい;面倒臭い	めんどくさい;めんどうくさい	i	5	1	bothersome; tiresome; bother to do
+面目	めんぼく;めんもく;めいぼく		6	0	face; honour; honor; reputation|appearance; look
+面皰	にきび;めんぽう;ニキビ		5	1	pimple; acne
+麺;麪	めん		4	0	noodles
+麺類;麪類;麵類	めんるい		0	0	noodles; vermicelli
+盲撃ち	めくらうち		0	0	random shooting
+盲窓;めくら窓	めくらまど		0	0	false window; blind window
+盲打ち	めくらうち		0	0	punching blindly; random firing
+盲探り	めくらさぐり		0	0	blindly groping
+盲買い	めくらがい		0	0	buying blindly
+盲判;めくら判	めくらばん		0	0	approving a document without adequately reading it; rubber-stamping
+盲壁	めくらかべ		0	0	windowless wall
+盲滅法;めくら滅法	めくらめっぽう		0	0	reckless; blind; without knowing; at random
+盲暦	めくらごよみ		0	0	picture calendar for illiterates
+目から火が出る	めからひがでる	1	0	0	to "see stars" (i.e. after being hit in the head)
+目がない;目が無い	めがない	i	0	0	being extremely fond of; having a weakness for; being a sucker for|having no eye for; being a poor judge of; lacking insight|having no chance (of succeeding)
+目が回る;目がまわる	めがまわる	5	0	0	to be dizzy; to feel faint; to feel giddy
+目が点になる;目が点に成る	めがてんになる	5	0	0	to be stunned; to be surprised; one's eyes turn into dots (like a cartoon character)
+目ざとい;目敏い	めざとい	i	0	0	sharp sighted|easily awakened
+目障り;目ざわり	めざわり		1	0	eyesore; unpleasant sight; obstructing a view
+目に余る;目にあまる	めにあまる	5	0	0	to be intolerable; to be unpardonable
+目まぐるしい	めまぐるしい	i	1	1	hectic; bewildering; bustling; dizzy
+目をつぶる;目をつむる;目を瞑る;眼を瞑る;眼をつぶる;眼をつむる	めをつぶる=目をつぶる,目を瞑る,眼を瞑る,眼をつぶる;めをつむる=目をつむる,目を瞑る,眼を瞑る,眼をつむる	5	0	0	to shut one's eyes|to ignore; to pretend not to know|to die
+目をやる;目を遣る	めをやる	5	0	0	to look towards
+目を覚ます;目をさます	めをさます	5	0	0	to wake up|to sober up; to come to one's senses; to become enlightened
+目を三角にして怒る	めをさんかくにしておこる	5	0	0	to be really angry
+目を三角にする	めをさんかくにする	s	0	0	to look daggers at someone; to be angry
+目を留める;目を止める;目をとめる	めをとめる	1	0	0	to take notice (of); to pay attention (to)
+目を真ん円にする	めをまんまるにする	s	0	0	to be very surprised
+目を通す;目をとおす	めをとおす	5	3	0	to scan; to look over
+目を伏せる	めをふせる	1	0	0	to cast down one's eyes
+目を離す;目をはなす;目を放す	めをはなす	5	0	0	to take one's eyes off
+目安	めやす		7	0	criterion; standard; yardstick; reference|rough estimate; approximation
+目移り	めうつり		0	0	being drawn to many things; distraction; difficulty of choice; difficulty in choosing
+目印;目標;目じるし	めじるし		6	0	mark (for quick identification or recognition); sign|landmark; guide
+目隠し;目かくし	めかくし		1	0	something used to cover the eyes; blindfold; blinder; blinker|concealing one's home such that the interior cannot be seen from outside
+目下	めした		7	0	subordinate; subordinates; inferior; inferiors
+目覚まし;目覚し;目ざまし	めざまし		6	0	alarm clock|waking up; keeping oneself awake|type of candy given to a child after it wakes up from a nap
+目覚める;目ざめる;目醒める	めざめる	1	6	0	to wake up; to awake|to awaken to (instinct, ability, perception, etc.); to become aware of; to become conscious of; to realize|to come to one's senses
+目掛ける;目がける	めがける	1	0	1	to aim at
+目玉	めだま		7	0	eyeball|special feature; centerpiece; showpiece; drawcard|special program; loss leader|sunny-side up fried egg
+目玉焼き;目玉焼	めだまやき		0	0	fried egg; sunny-side up fried egg
+目高	めだか;メダカ		0	1	Japanese rice fish (Oryzias latipes); killifish; Japanese medaka
+目差し;目指し;目差;目指	めざし		0	0	aim; goal; purpose|look; eyes; expression of eyes
+目指す;目差す;目ざす	めざす	5	6	0	to aim at (for, to do, to become); to try for; to have an eye on|to go toward; to head for
+目やに;目ヤニ;目脂;眼脂	めやに=目やに,目脂,眼脂;めヤニ=目ヤニ;がんし=目脂,眼脂		0	0	eye mucus; eye discharge; sleep
+目処;目途	めど;もくと=目途;メド		5	1	aim; goal|prospect; outlook
+目上	めうえ		6	0	superior; superiors; senior
+目尻;目じり;眼尻	めじり		0	0	outer canthus; outer corner of the eye
+目新しい	めあたらしい	i	1	0	original; novel; new
+目星;目ぼし	めぼし		0	0	objective; aim; mark
+目先;目前	めさき		4	0	before one's eyes; under one's nose|immediate (e.g. interests); present; at hand; short-run|foresight; near future|appearance
+目当て;目あて;目当	めあて		6	0	mark; guide; landmark|purpose; aim; goal; intention|sight (on a firearm)
+目白;眼白	めじろ;メジロ		4	1	white-eye family of birds (Zosteropidae)|Japanese white-eye (Zosterops japonicus)
+目抜き通り	めぬきどおり		0	0	principal street; main street; major road; thoroughfare
+目鼻	めはな		1	0	eyes and nose|looks; facial features|shape; form
+目鼻が付く;目鼻がつく	めはながつく	5	0	0	to complete most of something; to take a concrete shape; for the most important parts to be done; the nose and eyes are in place
+目つき;目付き;眼つき;眼付き;眼付	めつき		6	0	look (in someone's eyes); expression (of the eyes); eyes
+目方	めかた		5	0	weight
+目薬	めぐすり		6	0	eye drops; eyewash
+目立つ;目だつ	めだつ	5	6	0	to be conspicuous; to stand out
+目撥	めばち;メバチ		0	0	bigeye tuna (edible fish, Thunnus obesus)
+匁;文目	もんめ		0	0	monme (unit of weight, 3.75 g)|monme; Edo period silver coin worth between 1/50th-1/80th of a ryō
+憂い;愁い;患い	うれい		1	0	sorrow; grief; anguish; distress|trouble; affliction; anxiety; fear
+憂い顔;愁い顔	うれいがお		0	0	sad face; sorrowful face; anxious look; sad countenance
+由;因;縁	よし		7	0	reason; significance; cause|piece of information that one has heard; I hear that ...; it is said that ...
+用心;要心;要慎	ようじん		6	0	care; precaution; guarding; caution
+要する	ようする	s	7	0	to need; to demand; to take; to require
+要するに	ようするに		7	0	in short; in a word; to sum up; to put it simply
+要らぬ	いらぬ		1	1	needless
+要る	いる	5	4	1	to be needed; to be wanted
+要員	よういん		5	0	(necessary) personnel; required person
+要因	よういん		7	0	main cause; primary factor
+要求	ようきゅう		7	0	demand; firm request; requisition; requirement
+要求者	ようきゅうしゃ		0	0	claimant; requester
+要求送信	ようきゅうそうしん		0	0	send a request
+要撃機;邀撃機	ようげきき		0	0	interceptor (aircraft)
+要撃戦闘機	ようげきせんとうき		0	0	fighter interceptor
+要件	ようけん		5	0	important matter|requirement; requisite; necessary condition; sine qua non
+要綱	ようこう		5	0	main principle; gist; general plan; guidelines
+要項	ようこう		7	0	important points; main points
+要塞	ようさい		1	0	fort; stronghold; fortification
+要旨	ようし		7	0	point; essentials; gist; summary
+要請	ようせい		7	0	appeal; call for something; request; claim|axiom
+要石	かなめいし		0	0	keystone
+要素	ようそ		7	0	component; factor; item (e.g. in list)|element (e.g. in array); member (e.g. data structure)
+要頂	ようこう		0	0	main points; list of requirements
+要点	ようてん		6	0	gist; main point
+要望	ようぼう		7	0	demand for; request
+要目	ようもく		0	0	syllabus; main items
+要領	ようりょう		7	0	point; gist; essentials; tenets|knack; trick; the ropes
+老いる	おいる	1	6	0	to age; to grow old
+老け	ふけ		0	0	aging; ageing
+老ける;化ける	ふける	1	5	0	to age; to grow old (esp. in appearance); to show marks of age
+老翁	ろうおう;おじ		0	0	old man
+老朽	ろうきゅう		5	0	decrepitude; senescence; superannuation
+老後	ろうご		7	0	old age
+老巧;老功	ろうこう		0	0	experienced; seasoned; veteran
+老妻	ろうさい		0	0	old woman
+老子	ろうし		1	0	Laozi; Lao Tzu; Lao Tse
+老若男女	ろうにゃくなんにょ;ろうじゃくだんじょ		3	0	men and women of all ages
+老人	ろうじん		7	0	old person; senior citizen; the aged; the elderly
+老人ホーム	ろうじんホーム		5	0	retirement home; old people's home; senior citizens' home
+老人性	ろうじんせい		4	0	senile
+老衰	ろうすい		5	0	senility; senile decay; infirmity (through age)
+老婆	ろうば		1	0	old woman
+老婆心	ろうばしん		0	0	solicitude; consideration; concern; (excessive) kindness
+老齢	ろうれい		4	0	advanced age; senility
+瑪瑙;碼碯	めのう		0	0	agate
+目眩;眩暈;目まい;目眩い	めまい;げんうん=眩暈		5	1	dizziness; giddiness; vertigo
+瞑想;冥想;めい想	めいそう		1	0	meditation; contemplation
+梁;簗	やな		0	0	(fish) weir; fish trap
+舁き上げる	かきあげる	1	0	0	to shoulder (palanquin)
+舁き入れる	かきいれる	1	0	0	to carry in
+蚯蚓	みみず;めめず;きゅういん;ミミズ		0	1	earthworm
+螟蛾	めいが;メイガ		0	1	pyralid (any moth of family Pyralidae, many of which have larvae that devour foodstuffs)
+諌める;諫める;禁める	いさめる	1	0	0	to remonstrate; to admonish (someone) for; to advise (someone) not to; to warn against
+躁病	そうびょう		0	0	mania
+躁鬱;躁うつ	そううつ		0	0	manic depression; mood swing
+躁鬱病;躁うつ病;そううつ病;躁欝病	そううつびょう;そううつやまい		0	0	manic depression; manic-depressive psychosis; bipolar disorder
+邁進;まい進	まいしん		0	0	pushing forward (undaunted, bravely); working vigorously towards an aim; struggling on; striving towards
+酩酊	めいてい		0	0	drunkenness; intoxication
+眼鏡	めがね;がんきょう;メガネ		6	1	glasses; eyeglasses; spectacles|judgment; judgement; discrimination; discernment
+脅かす;嚇かす;威かす	おどかす	5	6	0	to threaten; to menace; to intimidate|to startle; to frighten; to scare
+碁会所	ごかいじょ;ごかいしょ		5	0	commercial go-playing parlour (parlor)
+瞬き	まばたき;またたき;まだたき;めばたき		0	0	blink (of eyes); wink|twinkling (of stars); flicker (of light); blink (of light)
+省筆	しょうひつ;せいひつ		0	0	abbreviation; simplified form of a character; cutting out some strokes in a character; omitting some passages
+丁	てい;ひのと		0	0	fourth rank; fourth class; fourth party (in a contract, etc.)|fourth sign of the Chinese calendar
+鍍金;滅金	めっき;ときん=鍍金;メッキ		0	1	plating (chrome, gold, silver, etc.); coating; gilding; gilt|pretense; pretence; simulation
+突端	とったん;とっぱな		0	0	tip of a headland; point
+乳母	うば;めのと;おんば;にゅうぼ;ちうば;ちおも;ちも;にゅうも;まま		1	0	wet nurse; nursing mother
+夫婦	ふうふ;めおと;みょうと		7	0	married couple; husband and wife; man and wife|his and hers; pair of objects, one larger (for man), one smaller (for woman)
+弁駁;辯駁	べんばく;べんぱく		0	0	refutation; contradiction; rebuttal; disproof
+命	めい		0	0	order; command; decree|life|destiny; fate
+明示的	めいじてき		0	0	explicit
+面	めん		5	0	face|mask; face guard|(in kendo) striking the head|surface (esp. a geometrical surface)|page
+盲;瞽	めくら;めしい=盲		1	0	blindness; blind person|illiteracy; illiterate person|ignorance; ignoramus
+老若	ろうにゃく;ろうじゃく		6	0	young and old; all ages
+老弱	ろうじゃく		0	0	infirmities of old age
+老舗;老鋪	しにせ=老舗;ろうほ		4	0	long-established shop; shop of long standing; old shop
+螟虫;髄虫	ずいむし;めいちゅう=螟虫		0	0	pyralid larva; borer
+威容;偉容	いよう		1	0	dignified appearance; majestic appearance; imposing appearance
+威力;偉力	いりょく		5	0	power; might; authority; influence
+憂える;愁える	うれえる	1	6	0	to worry about; to be anxious about; to be concerned about|to lament; to grieve; to feel sorrow for
+縁組;縁組み	えんぐみ		1	0	betrothal; wedding; marriage into a family; matrimonial alliance|adoption
+俊秀;儁秀	しゅんしゅう		0	0	genius; prodigy; talented person
+丁々;丁丁	ちょうちょう;とうとう		0	0	clashing of swords; felling of trees; ringing of an ax
+突き放す;突放す;突き離す	つきはなす	5	1	0	to push away; to thrust aside|to detach oneself from; to keep away from; to forsake; to abandon|to act coldly; to do without emotion|to extend a wide lead over (an opponent)
+突っ張り;突張り	つっぱり		4	0	prop; strut; support; brace|becoming taut; tightness; stiffness; cramp|thrust; slapping attacks|(juvenile) delinquent; punk
+縁取る;縁どる	ふちどる	5	0	0	to border; to fringe; to hem; to edge
+目;眼	め		6	0	eye; eyeball|eyesight; sight; vision|look; stare; gaze; glance|notice; attention; observation; eyes (of the world, public, etc.)|an experience
+冥暗;冥闇	めいあん		0	0	gloom; shade
+眼医者;目医者	めいしゃ		0	0	eye doctor; oculist; ophthalmologist
+冥々;冥冥;瞑々;瞑瞑	めいめい		0	0	dark; invisible
+目覚ましい;目覚しい;目ざましい;目醒しい	めざましい	i	6	0	remarkable; striking; brilliant; splendid
+目覚まし時計;目覚し時計	めざましどけい;めざましとけい		6	0	alarm clock
+召し換え;召し替え	めしかえ		0	0	change of clothes
+召し使い;召使い;召使	めしつかい		1	0	servant; menial
+目白押し;めじろ押し	めじろおし		4	0	jostling; milling about; crush; being jammed together|packed with (activities, products, etc.); teeming with; chock-full of
+目茶目茶;滅茶滅茶	めちゃめちゃ;メチャメチャ		5	1	disorderly; messy; ruined|absurd; unreasonable; excessive; rash|very; extremely
+目にあう;目に遭う;めに遭う;目に会う;めに会う	めにあう	5	0	0	to go through; to suffer; to experience (something unpleasant)
+目につく;目に付く;眼につく;眼に付く	めにつく	5	0	0	to be noticeable; to notice; to catch one's eye
+目に留まる;目に止まる;目にとまる	めにとまる	5	0	0	to catch one's attention
+女々しい;女女しい	めめしい	i	0	0	effeminate; unmanly; cowardly; sissy
+目盛り;目盛	めもり		6	0	gradations (on a ruler, thermometer, etc.); division; scale
+麺棒;めん棒;麪棒	めんぼう		0	0	rolling pin
+面々;面面	めんめん		4	0	every person; each one; everybody
+持ち込み;持込み;持込	もちこみ		4	0	bring-your-own (e.g. food and drink); carry-on (e.g. luggage)
+持ち主;持主	もちぬし		7	0	owner; proprietor; possessor (e.g. of talent, beauty, etc.)
+持ち物;持物;持ちもの	もちもの		6	0	one's property; personal effects; one's belongings
+要約;要訳	ようやく		6	0	summary; digest
+老師	ろうし		1	0	old priest; sage; (Zen) teacher
+弁天	べんてん		1	0	Benten (goddess of arts and wisdom)
+女滝;雌滝	めだき		0	0	smaller waterfall (of the two)
+目出度い;芽出度い;愛でたい	めでたい	i	5	1	happy; auspicious; propitious; joyous|naive
+雌鳥;雌鶏;牝鶏;めん鶏;めん鳥;牝鳥	めんどり;メンドリ		0	1	female bird; hen
+めん羊;綿羊;緬羊	めんよう		0	0	sheep
+要	かなめ		6	1	pivot|vital point; cornerstone; keystone|Japanese photinia
+禁欲的	きんよくてき		5	0	abstemious; austere
+突っ張る	つっぱる	5	6	0	to cramp up; to tighten; to stiffen|to be insistent; to persist (in one's opinion); to stick to one's guns|to act tough; to bluff; to be defiant; to be unruly|to prop up (e.g. with a post); to support|to push out (one's legs or arms); to stretch (e.g. an arm against the wall); to press
+封建主義	ほうけんしゅぎ		5	0	feudalism
+封建的	ほうけんてき		6	0	feudal; feudalistic
+名月;明月	めいげつ		6	0	harvest moon (trad. 15th day of the 8th lunar month)|bright moon; full moon
+明治	めいじ		7	0	Meiji era (1868.9.8-1912.7.30)
+恵まれる	めぐまれる	1	5	0	to be blessed with; to be rich in; to abound in
+目玉商品	めだましょうひん		6	0	bargain goods; loss leader|eye-catching goods; featured product
+滅多に	めったに		5	0	rarely; seldom
+持ち	もち		7	0	having; holding; possessing; owning|wear; durability; life|charge; expense|draw (in go, poetry contest, etc.); tie
+要所	ようしょ		6	0	important point; important position
+要注意	ようちゅうい		5	0	need for caution; need for care; requiring special attention
+老化	ろうか		6	0	ageing; aging; senile deterioration
+老眼	ろうがん		5	0	presbyopia; age-related longsightedness; farsightedness
+面談	めんだん		6	0	interview
+企画室	きかくしつ		4	0	planning office
+目もあや;目も綾	めもあや		0	0	dazzlingly beautiful; brilliant
+老練	ろうれん		1	0	experienced; veteran; skilled; expert
+明滅	めいめつ		0	0	flickering; blinking
+面詰	めんきつ		0	0	reprimanding (a person) personally; personal reproof
+老成	ろうせい		0	0	mature; becoming precocious
+送呈	そうてい		0	0	sending a book as a present
+縁の下の力持ち	えんのしたのちからもち		0	0	unsung hero; person who does a thankless task
+縁辺	えんぺん		0	0	edge; relative; relations; border
+牝馬;雌馬	ひんば=牝馬;めうま;めま=牝馬		1	0	mare; filly
+封土	ほうど		0	0	feudal estate; daimiate; fief; feoff
+要り	いり		0	0	expense; expenses
+老父	ろうふ		0	0	old father
+老婦	ろうふ		4	0	old woman
+老夫婦	ろうふうふ		4	0	old couple; elderly couple
+老人力	ろうじんりょく		0	0	grey power; gray power
+送稿	そうこう		1	0	document transmission
+	メリヤスシャツ;メリヤス・シャツ		0	0	undershirt
+メリヤス編み	メリヤスあみ		0	0	stockinet; stockinette; plain knitting; stocking stitch
+征矢;征箭	そや		0	0	arrow (for use in battle)
+漁民	ぎょみん		4	0	fishermen
+脅し;嚇し;威し	おどし		4	0	threat|bird-scaring device (scarecrow, gun, etc.)
+禁止法	きんしほう		5	0	negative statute; law against something
+減り張り;乙張り;乙張	めりはり;メリハリ		0	1	modulation (of voice)|variation; variety; balance; pace|liveliness (e.g. of writing style)
+	メリンス;メレンス		0	0	mousseline de laine; light woollen fabric
+捲れる	まくれる;めくれる	1	0	1	to be turned up; to be turned inside out; to ride up; to be lifted (e.g. by wind)
+目抜き	めぬき		4	0	principal; main; important; fashionable
+老いぼれる;老い耄れる	おいぼれる	1	0	0	to become decrepit; to become senile
+突っ切る;突っきる	つっきる	5	0	0	to cross; to go across; to go through; to cut across
+老母	ろうぼ		1	0	old mother; aged mother
+持論;自論	じろん		5	0	one's cherished opinion; pet theory
+持薬	じやく		0	0	one's usual medicine
+明晰夢	めいせきむ		0	0	lucid dream; dream in which the dreamer is aware that they are dreaming
+綿花;棉花	めんか		1	0	raw cotton; cotton wool
+面取り	めんとり		0	0	chamfering; beveling; bevelling|rounding the edges (of a vegetable); trimming the corners
+滅私	めっし		1	0	selflessness; being unselfish
+滅私奉公	めっしほうこう;めっしぼうこう		0	0	selfless devotion
+碁盤縞	ごばんじま		0	0	check; check pattern
+頁岩	けつがん		0	0	shale
+禁断の木の実	きんだんのこのみ		0	0	forbidden fruit
+目減り	めべり		4	0	loss (of weight or volume, e.g. in transit); ullage; outage|decrease (in value); reduction
+芽吹く;芽ぶく	めぶく	5	1	0	to bud
+目が明く	めがあく	5	0	0	to come to see; to come to understand; to regain sight
+目頭;目がしら	めがしら;まがしら		4	0	inner canthus; inner corner of the eye
+巡らす;回らす;廻らす	めぐらす	5	0	0	to enclose (with); to surround (with); to encircle|to turn (one's head, heel, etc.)|to think over; to work out
+銘文	めいぶん		1	0	inscription
+名分	めいぶん		1	0	moral duty; moral obligations|justification; pretext; just cause
+明徴	めいちょう		0	0	clarification
+盟邦	めいほう		0	0	ally; allied powers
+名花	めいか		0	0	celebrated flower; beautiful woman
+銘菓;名菓	めいか		0	0	excellent sweet; confection of an established name
+名君;明君	めいくん		1	0	wise ruler; enlightened monarch; benevolent lord
+名勝	めいしょう		1	0	place of scenic beauty; scenic spot; beauty spot
+明色	めいしょく		0	0	bright (light) colour (color)
+命旦夕に迫る	めいたんせきにせまる	5	0	0	to be on the brink of death
+明哲	めいてつ		0	0	wisdom; sagacity; wise man
+名刀	めいとう		0	0	famous sword; excellent sword
+銘打つ	めいうつ	5	1	0	to engrave an inscription; to call (designate) itself; to mark; to label
+名誉毀損;名誉棄損;名誉き損	めいよきそん		0	0	libel; defamation; slander; character assassination
+名優	めいゆう		4	0	great actor; famous actor; star
+メキシコ湾	メキシコわん		3	0	Gulf of Mexico
+滅菌;減菌	めっきん		0	0	sterilization; sterilisation
+面罵	めんば		0	0	abusing someone to his (her) face
+目に触れる	めにふれる	1	0	0	to catch the eye; to attract attention
+綿糸	めんし		1	0	cotton yarn (thread)
+面識	めんしき		4	0	acquaintance
+飯粒;めし粒	めしつぶ		0	0	grain of boiled rice
+目立て	めたて		0	0	setting (of a saw)
+老い	おい		4	0	old age; old person; the old; the aged
+老い込む	おいこむ	5	0	0	to grow old; to weaken with age; to become senile
+老い先	おいさき		0	0	remaining years (of one's life)
+老木	ろうぼく		1	0	old tree
+老眼鏡	ろうがんきょう		1	0	reading (farsighted) glasses; spectacles for the aged
+老嬢	ろうじょう		0	0	elderly spinster
+老骨	ろうこつ		0	0	one's old bones; old man
+老年	ろうねん		4	0	old age
+征討	せいとう		0	0	subjugation; conquest
+染み付く;染みつく;沁みつく;染み着く;染着く;沁み着く;染付く;沁み付く	しみつく	5	0	0	to be indelibly stained or ingrained; to be dyed in deeply
+梁	はり		4	0	beam; joist
+省字	しょうじ;せいじ		0	0	simplification of a kanji
+	メイス		0	0	mace
+雌しべ;雌蕊;雌蘂;雌蕋	めしべ;しずい=雌蕊,雌蘂,雌蕋		0	0	pistil
+名聞	めいぶん;みょうもん		0	0	reputation
+漁期	ぎょき;りょうき		1	0	fishing season
+妾腹	しょうふく;めかけばら		0	0	illegitimate (e.g. born to a mistress)
+明眸	めいぼう		0	0	bright or beautiful eyes
+禁中	きんちゅう		0	0	court; Imperial Palace or household
+禁裏;禁裡	きんり		0	0	Imperial Palace; Imperial Court
+禁漁区;禁猟区	きんりょうく		0	0	game preserve; wildlife sanctuary
+送致	そうち		1	0	sending; forwarding
+送達	そうたつ		0	0	delivery; dispatch; despatch; conveyance|service of process
+迷鳥	めいちょう		0	0	stray (migratory) bird
+迷答	めいとう		0	0	ridiculous answer; absurd response; boner
+迷論	めいろん		0	0	fallacious argument; fallacy; absurd opinion
+封地	ほうち		0	0	daimiate; fief
+飯炊き	めしたき		0	0	cooking rice; kitchenmaid; cook
+愁眉	しゅうび		0	0	worried look; melancholy air
+征夷大将軍	せいいたいしょうぐん		0	0	commander-in-chief of the expeditionary force against the barbarians; great, unifying leader
+持たせる	もたせる	1	0	0	to have someone hold; to let someone have; to give|to have someone carry; to send with someone|to keep; to preserve|to have someone pay (e.g. the bill); to burden someone with|to raise someone's hopes
+持ち家;持家	もちいえ;もちや		4	0	one's (own) house
+持ち回り;持回り	もちまわり		4	0	rotation (of a post, role, etc.); taking turns
+持ち株;持株	もちかぶ		5	0	stock holdings; one's shares
+持ち帰る;持帰る	もちかえる	5	4	0	to bring back; to carry home; to take out (e.g. food)
+持ち出し;持出し;持出	もちだし		4	0	taking something out; carrying out|providing money oneself; paying with one's own money|corbel|strengthening under a seam (clothing)
+持ち味;持味	もちあじ		5	0	inherent flavor; inherent flavour; natural taste|distinctive characteristic (of a person, work, etc.); peculiar quality; special ability
+省力	しょうりょく		4	0	labor saving; reduction of labor
+省力化	しょうりょくか		0	0	labor saving; labour saving
+粗相;麁相	そそう		0	0	carelessness; careless mistake; blunder|wetting oneself; soiling oneself
+要談	ようだん		0	0	important talk
+要害	ようがい		0	0	stronghold; fortress|strategic position; key position
+要撃	ようげき		0	0	ambush|interception; counter-attack
+要覧	ようらん		1	0	outline; summary; survey; handbook
+要路	ようろ		0	0	main or important road|influential or important position; the authorities
+要略	ようりゃく		0	0	epitome; summary; outline
+要衝	ようしょう		4	0	important point; strategic position; key point
+名利	めいり;みょうり		0	0	fame and fortune
+目八分	めはちぶん;めはちぶ		0	0	below eye level|about eight-tenths full
+禁漁期;禁猟期	きんりょうき		0	0	closed season for fishing or hunting
+盲探し	めくらさがし		0	0	searching blindly
+明文化	めいぶんか		4	0	stipulation; stating clearly; documenting in writing; stating explicitly
+明主	めいしゅ		0	0	wise ruler
+明治神宮	めいじじんぐう		0	0	Meiji Shrine
+明々白々;明明白白	めいめいはくはく		0	0	clearly evident; quite obvious; as clear as day; beyond any doubt
+明けの明星;明の明星;暁の明星	あけのみょうじょう		0	0	morning star; Lucifer; Phosphorus; Venus in the morning sky
+明視	めいし		0	0	clarity of vision
+明断	めいだん		0	0	clear or definite judgement (judgment)
+明媚;明美	めいび		0	0	picturesque (scenery); unspoilt; beautiful
+明答	めいとう		0	0	definite answer
+明達	めいたつ		0	0	wisdom
+明徳	めいとく		0	0	virtue|Meitoku era (of the Northern Court) (1390.3.26-1392.10.5); Meitoku era (of reunified Japan) (1392.10.5-1394.7.5)
+明鏡	めいきょう;みょうきょう;めいけい		0	0	polished mirror; clear mirror
+明鏡止水	めいきょうしすい		0	0	clear and serene (as a polished mirror and still water)
+弁証法的	べんしょうほうてき		0	0	dialectic
+弁証法的唯物論	べんしょうほうてきゆいぶつろん		0	0	dialectical materialism
+弁護士事務所	べんごしじむしょ		0	0	law office; lawyer's office; attorney's office
+めり込む;減り込む;滅り込む	めりこむ	5	0	0	to sink (into); to cave in; to get stuck in
+禁圧	きんあつ		0	0	suppression; prohibition; ban
+禁札	きんさつ		0	0	signboard bearing a prohibition notice
+禁制品	きんせいひん		1	0	contraband (goods); prohibited goods
+禁治産	きんちさん;きんじさん		1	0	incompetency
+禁治産者	きんちさんしゃ		0	0	(legally) incompetent individual
+禁酒法	きんしゅほう		0	0	Prohibition Law
+禁教	きんきょう		0	0	prohibited religion
+禁欲主義	きんよくしゅぎ		0	0	stoicism; asceticism
+禁欲主義者	きんよくしゅぎしゃ		0	0	stoic; ascetic
+禁転載	きんてんさい		0	0	reproduction prohibited
+禁鳥	きんちょう		0	0	legally protected bird
+禁裏様	きんりさま		0	0	the emperor
+禁獄	きんごく		0	0	imprisonment; incarceration
+禁衛	きんえい		0	0	protecting the emperor
+禁衛隊	きんえいたい		0	0	imperial guards
+禁輸品	きんゆひん		0	0	contraband (goods)
+縁切り寺	えんきりでら		0	0	(historic) a temple in which women seeking release from marriage could take refuge
+縁日商人	えんにちしょうにん		0	0	festival vendor
+縁付く;縁づく	えんづく	5	0	0	to marry
+縁付ける	えんづける	1	0	0	to marry off; to give in marriage
+縁起直し	えんぎなおし		0	0	change of fortune; trying to change one's luck
+縁起物;縁起もの	えんぎもの		1	0	talisman; lucky charm
+縁座	えんざ		0	0	(system of) extending complicity for a crime to the criminal's family members
+縁戚	えんせき		0	0	relative
+縁続き	えんつづき		0	0	relative
+縁飾り	ふちかざり		0	0	edging; frill
+送り手	おくりて		1	0	sender
+送水	そうすい		0	0	supply of water
+送水管	そうすいかん		0	0	water pipe; water main
+送気管	そうきかん		0	0	air pipe
+送り状	おくりじょう		0	0	invoice|consignment note; sender's copy; receipt of shipment
+送り迎え	おくりむかえ		1	0	seeing (or dropping) off, then later picking up or going to meet (the same person)
+送油管	そうゆかん		1	0	oil pipeline
+送金受取人	そうきんうけとりにん		0	0	remittee
+送金為替	そうきんかわせ		0	0	remittance bill
+送金額	そうきんがく		0	0	amount of remittance
+送信機	そうしんき		1	0	transmitter (device)
+送風	そうふう		1	0	ventilation
+送風機	そうふうき		0	0	ventilator
+送球	そうきゅう		4	0	throwing a ball|handball
+送辞	そうじ		0	0	farewell address
+送話	そうわ		0	0	(telephonic) transmission
+送話器	そうわき		0	0	(telephone) transmitter; mouthpiece
+送電線	そうでんせん		0	0	power line
+送籍	そうせき		0	0	transfer of legal domicile
+居丈高;威丈高	いたけだか		0	0	high-handed; overbearing
+迷走	めいそう		0	0	straying; wandering off course
+迷走神経	めいそうしんけい		0	0	vagus nerve
+迷信家	めいしんか		0	0	superstitious person
+迷宮入り	めいきゅういり		0	0	going unsolved; remaining unanswered
+封切り館	ふうきりかん		0	0	first-run theater; first-run theatre
+封じ手	ふうじて		4	0	a sealed move
+封じ目	ふうじめ		0	0	seal (of an envelope)
+封じ込め政策	ふうじこめせいさく		0	0	containment policy
+封建社会	ほうけんしゃかい		0	0	feudal society
+封建思想	ほうけんしそう		0	0	feudalistic thought or thinking
+封緘	ふうかん		0	0	seal
+封緘葉書	ふうかんはがき		0	0	lettercard
+封蝋;封ろう	ふうろう		0	0	sealing wax
+飯屋;めし屋;メシ屋	めしや=飯屋,めし屋;メシや=メシ屋		0	0	eating house; restaurant that serves simple food
+飯時	めしどき		0	0	mealtime
+飯盛り	めしもり		0	0	(Edo-period inn) maidservant
+飯櫃	めしびつ;いいびつ		0	0	round, wooden container for cooked rice
+愁色	しゅうしょく		0	0	worried look
+愁然	しゅうぜん		0	0	sorrowfully
+愁嘆;愁歎	しゅうたん		0	0	lamentation; sorrow; grief
+愁嘆場	しゅうたんば		0	0	pathetic scene
+征夷	せいい		0	0	defeating barbarians (esp. the Emishi); conquering barbarians
+征衣	せいい		0	0	traveling clothes; travelling clothes; military uniform
+征服欲	せいふくよく		0	0	the lust for conquest
+征途	せいと		0	0	(military or pleasure) expedition
+征戦	せいせん		0	0	military expedition
+巡り合わせ;めぐり合わせ	めぐりあわせ		0	0	fate; chance
+名人肌	めいじんはだ		0	0	artist's temperament; master's temperament
+名人気質	めいじんかたぎ		0	0	artist's temperament; master's temperament
+名人芸	めいじんげい		1	0	masterful performance; virtuosity
+名山	めいざん		1	0	famous mountain
+名文家	めいぶんか		0	0	fine writer
+名号	みょうごう;めいごう		0	0	Buddha's name (esp. when used in prayer)|fame; renown
+名句	めいく		1	0	famous saying; noted haiku
+名目賃金	めいもくちんぎん		1	0	nominal wages
+名吟	めいぎん		0	0	excellent poem (tanka, haiku, etc.); famous poem|superb rendition of a poem
+名妓	めいぎ		0	0	famous geisha; talented geisha; beautiful geisha
+名刺入れ	めいしいれ		0	0	(business) card case
+名刺判	めいしばん		0	0	8.3 x 5.4 cm photograph (size)
+名刺受け	めいしうけ		0	0	(business) card tray
+名店	めいてん		1	0	well-known store
+名店街	めいてんがい		0	0	street of well-known stores
+名刹	めいさつ		0	0	famous temple
+名所旧跡	めいしょきゅうせき		0	0	scenic and historic places
+名品	めいひん		1	0	fine product; masterpiece
+名将	めいしょう		1	0	great commander; famous commander
+名流	めいりゅう		0	0	celebrities; notables
+名馬	めいば		1	0	fine horse; famous horse
+名望	めいぼう		0	0	reputation; renown
+名望家	めいぼうか		0	0	person of great renown
+名訳	めいやく		1	0	excellent translation; fine translation
+名筆	めいひつ		0	0	outstanding work of calligraphy
+名僧	めいそう		0	0	noted priest; celebrated priest
+名義人	めいぎにん		0	0	holder of a title deed; stock holder; lease holder
+名義書換;名義書き換え	めいぎかきかえ		0	0	registration of transfer of shares; entry of a change of holders in the register of shareholders
+名数	めいすう		0	0	number of people|denominate number|the number at the start of phrases referring to well known 'somethings', equiv. to 'seven' in "the seven wonders of the world"
+名辞	めいじ		0	0	term; name
+名跡;名蹟	めいせき		1	0	famous historic spot|family name; professional name
+名歌	めいか		1	0	excellent poem; famous poem
+名器	めいき		0	0	famous utensil; excellent utensil|famed musical instrument (e.g. a Stradivarius); excellent musical instrument|excellent vagina; formidable vulva
+名論	めいろん		0	0	excellent opinion; sound argument
+名論卓説	めいろんたくせつ		0	0	excellent opinions and theories
+名薬	めいやく		0	0	effective medicine; well-known medicine
+銘刀	めいとう		0	0	sword inscribed with the name of the swordsmith
+銘仙	めいせん		0	0	meisen silk
+銘酒屋	めいしゅや		0	0	seller of high-quality sake; (Meiji or Taisho era) brothel
+銘々皿;銘銘皿	めいめいざら		0	0	small plates for individual helpings of food
+瞑目	めいもく		0	0	closing one's eyes|passing away; dying peacefully
+命名式	めいめいしき		0	0	christening (ceremony)
+鳴禽	めいきん		0	0	songbird; oscine
+鳴禽類	めいきんるい		0	0	oscines (birds of suborder Oscines); songbirds
+碁打ち	ごうち		0	0	go player; playing go
+碁盤割り	ごばんわり		0	0	partitioned into squares
+持久力	じきゅうりょく		0	0	stamina; tenacity
+持久戦	じきゅうせん		0	0	protracted war; war of attrition
+持ち分;持分	もちぶん		1	0	share (of expenses); equity (in company); holdings; interest (in company)
+持って生まれた	もってうまれた		0	0	natural (ability)
+持ち合わせ;持ちあわせ;持ち合せ;持合せ;持合わせ	もちあわせ		1	0	things on hand; things in stock|money on hand; money in one's wallet|on hand; in stock
+持ち回り閣議	もちまわりかくぎ		1	0	round-robin cabinet
+持って来い;持ってこい	もってこい		0	1	just right; ideal; perfectly suitable|fetch!; bring me ...
+持戒	じかい		0	0	strictly adhering to Buddhist precepts
+持ち逃げ;持逃げ;持逃	もちにげ		1	0	making off with (something); absconding|stolen; absconded (with)
+持参人	じさんにん		0	0	bearer
+持参金	じさんきん		0	0	dowry
+持ち帰り;持帰り	もちかえり		4	0	takeout (i.e. food); take-out; takeaway; take-away
+持ち時間	もちじかん		0	0	amount of time one has
+持株会社;持ち株会社	もちかぶがいしゃ		0	0	holding company
+持続的	じぞくてき		4	0	continuous; sustained; sustainable; durable
+持続性	じぞくせい		0	0	durability
+持ち腐れ	もちぐされ		1	0	unused possession
+持説	じせつ		0	0	one's cherished opinion
+持ち歌	もちうた		0	0	one's song repertoire; songs one can sing
+持ち駒;持駒	もちごま		0	0	captured piece that can be reused|person or object held in reserve; available means
+丁子油	ちょうじゆ		0	0	clove oil
+丁字定規	ていじじょうぎ		0	0	T square
+丁字帯	ていじたい		0	0	T bandage
+丁字路	ていじろ		0	0	T junction
+突っかい;突っ支い	つっかい		0	1	prop; support
+つっかい棒;突っかい棒;突っ支い棒	つっかいぼう		0	0	prop; support
+突き出し;突出し;つき出し	つきだし		1	0	protrusion; projection|hors d'oeuvre; appetizer; snack (served with a drink)|frontal thrust out (winning technique); pushing one's opponent out of the ring
+突先	とっさき		0	0	tip
+突拍子もない;突拍子も無い	とっぴょうしもない	i	0	0	astounding; tremendous; crazy; exorbitant
+突っかけ;突っ掛け	つっかけ		0	1	slip-on shoe
+突貫工事	とっかんこうじ		0	0	construction at top speed
+突き落とし	つきおとし		1	0	thrusting down (winning technique)
+突き傷	つききず		0	0	stab wound
+威圧的	いあつてき		0	0	coercive; overbearing
+威風堂堂;威風堂々	いふうどうどう		0	0	being majestic; with great pomp and circumstance; with an imposing air
+威嚇的	いかくてき		0	0	threatening; menacing
+眼鏡屋	めがねや		0	0	optician
+眼鏡猿	めがねざる;メガネザル		0	1	tarsier (Tarsius syrichta); specter lemur; spectre lemur
+眼鏡違い	めがねちがい		0	0	misjudgment; misjudgement
+眼鏡橋	めがねばし		0	0	arched bridge
+目一杯;目いっぱい	めいっぱい		0	0	to the limit; to the full; as much as possible; with all one's might
+目の子勘定	めのこかんじょう		0	0	rough estimate; mental arithmetic
+目の子算	めのこざん		0	0	rough estimate; mental arithmetic
+目元;目もと;目許;眼元;眼許	めもと		0	0	eyes; expression of the eyes|area around the eyes; skin round one's eyes
+目分量	めぶんりょう		0	0	measuring by eye
+目引き袖引き	めひきそでひき		0	0	catching someone's attention by winking and tugging at their sleeve
+目打ち	めうち		0	0	perforation|perforator; prick punch; needle punch
+目の玉	めのたま		0	0	eyeball
+目色	めいろ		0	0	facial expression
+目の色	めのいろ		0	0	eye color; eye colour
+目地	めじ		0	0	joint
+目早い	めばやい	i	0	0	sharp-eyed
+目角	めかど		0	0	corner of one's eye
+目見え;目見得	めみえ		0	0	interview|stage debut; first appearance|meeting|trial for a servant
+目利き	めきき		0	0	judgement; judgment; connoisseur
+目の毒	めのどく		0	0	tempting thing; (too much of a) temptation; something that shouldn't be seen; the last thing one needs to see|thing damaging to the eyes
+目刺し;目刺	めざし		0	0	dried sardines (held together by a bamboo skewer or string piercing the eye sockets)
+目明き	めあき		0	0	one who can see; educated or sensible person
+目明し;目明かし;目明	めあかし		0	0	hired thief taker (Edo-period); private detective; private secret policeman
+目っけ物	めっけもん;めっけもの		0	1	bargain; find|unbelievable good luck; unexpected good fortune
+目の前	めのまえ		5	0	before one's eyes; in front of one; under one's nose|immediate; imminent; around the corner
+目垢	めあか		0	0	eye discharge or mucus
+目茶;滅茶	めちゃ		0	1	absurd; ridiculous; nonsense|excessive; extreme
+目笊	めざる		0	0	openwork bamboo basket
+目通り	めどおり		0	0	audience (with a person of high standing)|eye-level
+目通し	めどおし		0	0	glancing through
+目配せ;目くばせ;眴せ;眴	めくばせ		0	0	signalling with the eyes; exchanging looks; winking
+目配り	めくばり		1	0	being watchful; keeping watch; keeping an eye open
+目釘	めくぎ		0	0	rivet on a sword hilt
+目張り;目貼り	めばり		1	0	weather strip; weather stripping; sealing up (a window)|putting on eyeliner (in theatre)
+目こぼし;目溢し;目溢;目零し;目零	めこぼし		0	0	connivance; overlooking
+目塗り	めぬり		0	0	sealing or plastering up
+目詰まり;目詰り	めづまり		0	0	clogging up
+目違い	めちがい		0	0	error in judgment; error in judgement
+目腐れ	めくされ		0	0	bleary-eyed person
+目腐れ金	めくされがね		0	0	pittance
+目端;目はし	めはし		0	0	quick-wittedness; having tact; being sensible
+目鼻立ち;目鼻だち;目鼻立	めはなだち		0	0	(set of) facial features; looks
+目潰し;目つぶし	めつぶし		0	0	sand, ash, etc., thrown in the eyes to blind someone; throwing something at someone's eyes to blind them|poking someone's eyes during a fight to blind them
+目の敵	めのかたき		0	0	enemy
+目線	めせん		1	0	(one's) gaze; direction in which one is looking|point of view; standpoint|line covering someone's eyes (in an edited photograph)
+目くそ;目糞;目屎	めくそ		0	0	eye discharge; eye mucus; sleep
+目顔	めがお		0	0	signal; look
+目籠	めかご		0	0	openwork bamboo basket
+梁山泊	りょうざんぱく		0	0	place of assemblage for the bold and ambitious
+梁木	りょうぼく		0	0	beam
+漁夫の利;漁父の利	ぎょふのり;ぎょほのり		1	0	profiting while others fight
+漁区	ぎょく		0	0	fishing ground; fishery
+漁火	ぎょか		0	0	fire for luring fish at night
+漁り火;漁火	いさりび		0	0	fire for luring fish at night
+漁色家	ぎょしょくか		0	0	lecher; philanderer
+漁法	ぎょほう		0	0	method of fishing
+漁具	ぎょぐ		1	0	fishing tackle; fishing gear
+漁家	ぎょか		0	0	fishing household
+漁猟	ぎょりょう		0	0	fishing and hunting
+漁業協定	ぎょぎょうきょうてい		0	0	fisheries agreement
+漁業法	ぎょぎょうほう		0	0	Fisheries Act
+漁業専管水域	ぎょぎょうせんかんすいいき		0	0	exclusive fishing zone
+漁業権	ぎょぎょうけん		0	0	fishing rights
+漁獲物	ぎょかくぶつ		0	0	catch of fish
+漁獲高	ぎょかくだか		0	0	catch of fish
+魚礁;漁礁	ぎょしょう		0	0	fish reef; reef where fish live and breed
+面皮	めんぴ		0	0	face
+面目無い;面目ない	めんぼくない	i	0	0	ashamed
+面会人	めんかいにん		0	0	visitor
+面会日	めんかいび		0	0	visiting day
+面会時間	めんかいじかん		0	0	visiting or office hours
+面会謝絶	めんかいしゃぜつ		0	0	No Visitors
+面色	めんしょく		0	0	expression; complexion
+面向不背	めんこうふはい		0	0	flawless
+面体	めんてい		0	0	face; looks
+面妖	めんよう		0	0	weird; strange; mysterious
+面疔	めんちょう		0	0	facial carbuncle; facial furuncle
+面長	おもなが;めんちょう		0	0	oval-faced; long-faced
+面容	めんよう		0	0	looks, features
+面通し	めんとおし		0	0	(police) line-up
+面接試験	めんせつしけん		0	0	interview; oral examination
+面責	めんせき		0	0	personal reproof
+面部	めんぶ		0	0	face
+面貌	めんぼう		0	0	looks
+面罵罵倒	めんばばとう		0	0	abuse
+面壁	めんぺき		0	0	meditation facing a wall
+綿毛	わたげ;めんもう		0	0	down; fuzz; fluff
+綿火薬	めんかやく		0	0	guncotton; cotton powder
+綿実油;棉実油	めんじつゆ		0	0	cottonseed oil
+綿棒;めん棒	めんぼう		1	0	cotton swab
+綿製品	めんせいひん		0	0	made of cotton; cotton goods
+綿々;綿綿	めんめん		0	0	unbroken; endless; continuous
+躁鬱質;躁うつ質	そううつしつ		0	0	cyclothymia
+暁光	ぎょうこう		0	0	the light of dawn
+暁闇	あかつきやみ;あかときやみ		0	0	moonless dawn
+緑内障;縁内障	りょくないしょう		1	0	glaucoma
+免疫不全症	めんえきふぜんしょう		0	0	immunodeficiency disease
+免疫反応	めんえきはんのう		0	0	immunoreaction
+免疫体	めんえきたい		0	0	antibody
+免責特権	めんせきとっけん		0	0	diplomatic immunity
+免税店	めんぜいてん		0	0	duty-free store
+免税所得	めんぜいしょとく		0	0	tax-free income
+免税点	めんぜいてん		0	0	tax exemption limit
+企業内組合	きぎょうないくみあい		0	0	enterprise union; company union; in-house union
+企業年金	きぎょうねんきん		0	0	company pension
+企業合併	きぎょうがっぺい		0	0	merger
+企業別組合	きぎょうべつくみあい		0	0	enterprise union; company union; in-house union
+企業秘密	きぎょうひみつ		0	0	company or industrial secret; trade secret
+企業間信用	きぎょうかんしんよう		0	0	inter-business credit
+メッタ斬り;滅多切り;メッタ切り;滅多斬り;めった斬り;めった切り	メッタぎり=メッタ斬り,メッタ切り;めったぎり=滅多切り,滅多斬り,めった斬り,めった切り		0	0	hacking to pieces
+滅多矢鱈	めったやたら		0	1	reckless; indiscriminate
+めった打ち;滅多打ち	めったうち		0	0	showering with blows
+滅相	めっそう		0	0	extravagant; absurd
+要人	ようじん		5	0	important person
+要用	ようよう		0	0	important matters
+要地	ようち		0	0	important place; strategic point; critical location
+要式	ようしき		0	0	formal
+要図	ようず		0	0	outline; rough sketch
+要注意人物	ようちゅういじんぶつ		0	0	person requiring special attention; person to be wary of; person under (police) surveillance; dangerous person
+要所要所	ようしょようしょ		0	0	every important point
+要具	ようぐ		0	0	necessary tools
+要訣	ようけつ		0	0	main point
+要務	ようむ		0	0	important business
+要港	ようこう		0	0	important port
+要義	ようぎ		0	0	essence
+要諦	ようてい		0	0	important point
+要償	ようしょう		0	0	claim
+要職	ようしょく		4	0	important post; important office; key position
+老いの一徹	おいのいってつ		0	0	obstinacy of old age
+老人性痴呆	ろうじんせいちほう		0	0	senile dementia
+老人病	ろうじんびょう		0	0	geriatric diseases
+老人病院	ろうじんびょういん		0	0	geriatric hospital
+老大国	ろうたいこく		0	0	once-powerful nation now in decline; great nation grown old
+老大家	ろうたいか		0	0	venerable authority; elderly master
+老女	ろうじょ		4	0	elderly woman; senior lady-in-waiting
+老中	ろうじゅう;ろうぢゅう		1	0	member of shogun's council of elders
+老化現象	ろうかげんしょう		0	0	aging process; ageing process
+老公	ろうこう		0	0	elderly nobleman
+老手	ろうしゅ		0	0	veteran; past master
+老少	ろうしょう		0	0	young and old
+老少不定	ろうしょうふてい;ろうしょうふじょう		0	0	Death comes to old and young alike; uncertainty of life
+老い木	おいき		0	0	old tree
+老生	ろうせい		0	0	elderly person|I; me
+老幼	ろうよう		0	0	old and young
+老死	ろうし		0	0	die of old age
+老来	ろうらい		0	0	since growing old
+老体	ろうたい		0	0	old body; aged person|elderly person
+老兵	ろうへい		0	0	old soldier
+老臣	ろうしん		0	0	old or key retainer
+老妓	ろうぎ		0	0	aged geisha
+老け役	ふけやく		1	0	(theatrical) role of old person
+老実	ろうじつ		0	0	loyalty; fidelity
+老い松;老松	おいまつ		0	0	old pine tree
+老松	ろうしょう		1	0	old pine tree
+老荘	ろうそう		0	0	Laozi and Zhuangzi
+老将	ろうしょう		0	0	old or veteran army general
+老いぼれ;老い耄れ	おいぼれ		0	0	dotage|feeble-minded old man; senile old fool; dotard
+老酒	ろうしゅ;ラオチュー;ラオチュウ		0	0	fermented Chinese alcoholic beverage (esp. Shaoxing wine)|old alcohol
+老害	ろうがい		0	0	problems caused by the elderly (esp. gerontocracy, and elderly people's control over the young)
+老病	ろうびょう		0	0	infirmities of old age
+老廃	ろうはい		1	0	superannuation
+老廃物	ろうはいぶつ		0	0	waste products
+老雄	ろうゆう		0	0	aged hero
+老僧	ろうそう		0	0	elderly priest
+老農	ろうのう		0	0	elderly or experienced farmer
+老僕	ろうぼく		0	0	elderly servant
+老境	ろうきょう		1	0	old age
+老熟	ろうじゅく		0	0	maturity
+老練家	ろうれんか		0	0	veteran; expert
+老輩	ろうはい		0	0	the aged
+老儒	ろうじゅ		0	0	elderly Confucian scholar
+老獪	ろうかい		0	0	cunning; crafty; wily; sly
+老樹	ろうじゅ		0	0	old tree
+老優	ろうゆう		0	0	elderly or veteran actor
+老齢年金	ろうれいねんきん		0	0	old-age pension
+老醜	ろうしゅう		0	0	ugliness of old age
+老躯;老軀	ろうく		0	0	one's old bones; aged body
+夫婦茶碗	めおとぢゃわん		0	0	his and her teacups
+送り付ける;送りつける	おくりつける	1	1	0	to send (something unsolicited); to send without the receiver's request
+持って回る;もって回る	もってまわる	5	0	0	to carry around|to be roundabout (speech, actions, etc.); to be indirect
+突っ立てる	つったてる	1	0	0	to stab; to thrust (into)|to plant (in the ground); to stick upright
+突っ伏す	つっぷす	5	0	0	to fall prostrate
+突き戻す	つきもどす	5	0	0	to thrust back; to reject
+突っ放す	つっぱなす	5	0	0	to thrust or cast away; to look upon with detachment
+突き通す	つきとおす	5	0	0	to pierce; to penetrate
+目くるめく;目眩く	めくるめく	5	0	0	to dazzle; to blind
+省資源	しょうしげん		0	0	saving resources
+目を喜ばす;目を悦ばす	めをよろこばす	5	0	0	to feast one's eyes (on)
+威あって猛からず;威有って猛からず	いあってたけからず		0	0	dignified without being overbearing; being dignified, and moreover warm, as such one is gentle
+威張りくさる;威張り腐る	いばりくさる	5	1	0	to throw one's weight around; to be puffed up
+威を振るう	いをふるう	5	0	0	to exercise authority
+謁を賜わる	えつをたまわる	5	0	0	to be granted an audience
+縁が遠い	えんがとおい	i	0	0	distantly related
+縁がない;縁が無い	えんがない	i	0	0	have no relation to; have no luck with; not be fated to
+縁談を調える	えんだんをととのえる	1	0	0	to arrange a marriage
+縁を切る	えんをきる	5	0	0	to sever relations (with somebody; esp. a relative or spouse); to break off (with)
+老いの波	おいのなみ		0	0	wrinkles
+禁を犯す	きんをおかす	5	0	0	to break the prohibition (law); to violate the ban
+禁を解く	きんをとく	5	0	0	to lift (remove) a ban
+碁席	ごせき		0	0	go club
+碁を打つ	ごをうつ	5	0	0	to play (a game of) go
+省エネルギー	しょうエネルギー		4	0	energy conservation; economical use of energy; energy-saving
+命令を下す	めいれいをくだす	5	0	0	to give an order
+征途に上る	せいとにのぼる	5	0	0	to start on a journey; to go on a military expedition
+送料共	そうりょうとも		0	0	including postage
+丁か半か	ちょうかはんか		0	0	even or odd
+丁亥	ていがい		0	0	Fire Boar (24th year of the sexagenary cycle, e.g. 1947, 2007, 2067)
+丁酉	ひのととり;ていゆう		0	0	Fire Rooster (34th year of the sexagenary cycle, e.g. 1957, 2017, 2077)
+要求に添う	ようきゅうにそう	5	0	0	to meet (one's) demands
+封を切る	ふうをきる	5	0	0	to break the seal
+縁裂れ	ふちぎれ		0	0	border strip
+頁付け	ページづけ		0	0	pagination
+封禅	ほうぜん		0	0	ancient Chinese sacrificial ritual
+豆殻;豆がら;豆幹;萁	まめがら		0	0	remnants of a bean plant; beanstalks and pods; bean husk
+名作選	めいさくせん		0	0	selection of masterpieces
+名詞句	めいしく		0	0	noun phrase; NP
+名詞の格	めいしのかく		0	0	case of a noun
+名実ともに;名実共に	めいじつともに		0	0	both in name and reality; both in name and substance
+名声を汚す	めいせいをけがす	5	0	0	to defile one's reputation; to besmirch one's name
+名探偵	めいたんてい		0	0	great detective
+名投手	めいとうしゅ		0	0	star pitcher
+命により;命に依り	めいにより		0	0	under the orders of; by order (command)
+名場面	めいばめん		0	0	famous scene (e.g. in a movie or play)
+銘板;銘盤	めいばん		0	0	nameplate; plaque
+名舗	めいほ		0	0	quality shop; famous store
+明眸皓歯	めいぼうこうし		0	0	starry eyes and beautiful white teeth (said of beautiful women)
+名誉慾	めいよよく		0	0	love of fame
+命令を伝える	めいれいをつたえる	1	0	0	to pass on an order; to pass the word
+迷惑をかける;迷惑を掛ける	めいわくをかける	1	0	0	to cause trouble (for someone); to annoy; to bother; to inconvenience
+明を失う	めいをうしなう	5	0	0	to lose one's eyesight
+銘を刻む	めいをきざむ	5	0	0	to engrave an inscription
+命を奉じる	めいをほうじる	1	0	0	to obey orders
+盟を結ぶ	めいをむすぶ	5	0	0	to form an alliance
+目が利く;目が効く;目がきく	めがきく	5	0	0	to have an eye for
+目が冴える;目がさえる;眼が冴える;眼がさえる	めがさえる	1	0	0	to be wide-awake; to be wakeful; to be unable to sleep
+目が据わる;眼が据わる	めがすわる	5	0	0	to have glazed eyes (when drunk, angry, etc.); to have glassy eyes
+眼鏡をかける;眼鏡を掛ける;メガネを掛ける;めがねを掛ける	メガネをかける=メガネを掛ける;めがねをかける=眼鏡をかける,眼鏡を掛ける,めがねを掛ける	1	0	0	to wear glasses; to put on glasses
+眼鏡を外す	めがねをはずす	5	0	0	to take off one's glasses
+目が悪い;眼が悪い	めがわるい	i	0	0	having bad eyesight
+盲穴	めくらあな		0	0	blind hole
+恵まれた人々;恵まれた人人	めぐまれたひとびと		0	0	blessed people; favored people (favoured); privileged people
+巡り歩く	めぐりあるく	5	0	0	to walk around; to travel around
+飯が食えない	めしがくえない	i	0	0	cannot make a living
+飯を食う;飯を喰う	めしをくう	5	0	0	to have a meal; to eat|to make a living; to earn one's bread
+飯を蒸らす	めしをむらす	5	0	0	to let cooked rice steam after turning off the heat
+雌の狐;めすの狐	めすのきつね		0	0	bitch fox; vixen
+珍しがる	めずらしがる	5	0	0	to think (it) a curiosity
+滅多に見られない;めったに見られない	めったにみられない	i	0	0	rarely seen; uncommon
+滅度	めつど		0	0	extinguishing illusion and passing over to Nirvana
+女波;女浪	めなみ		0	0	smaller waves; lesser waves
+目に悪い	めにわるい	i	0	0	bad for the eyes
+目の粗い	めのあらい	i	0	0	coarse (texture or grain)
+目の細かい	めのこまかい	i	0	0	fine (mesh, fabric texture)
+目の詰んだ	めのつんだ		0	0	close; fine(-grained)
+目の届く限り	めのとどくかぎり		0	0	as far as the eye can reach; as far as the eye can see
+目をくらます;目を眩ます	めをくらます	5	0	0	to deceive; to blind the eyes of
+目を逸らす;目をそらす;目を反らす	めをそらす	5	0	0	to look away; to avert one's eyes
+芽を出す	めをだす	5	0	0	to sprout; to put forth buds
+芽を摘む;芽をつむ	めをつむ	5	0	0	to nip (something) in the bud
+綿実;棉実	めんじつ		0	0	cottonseed
+面倒見が良い;面倒見がよい	めんどうみがよい	i	0	0	very helpful; caring; service-minded
+面倒を掛ける;面倒をかける	めんどうをかける	1	0	0	to put someone to trouble
+綿紡	めんぼう		0	0	cotton spinning
+面目を施す	めんぼくをほどこす	5	0	0	to get credit; to win honor; to win honour
+面頬	めんぽお		0	0	face guard; visor
+面目が立つ;面目がたつ	めんもくがたつ	5	0	0	to save face; to keep face; to not lose face
+面を着ける	めんをつける	1	0	0	to put a mask on
+面を取る	めんをとる	5	0	0	to plane off the corners
+持ち船	もちぶね		0	0	one's own ship
+要確認	ようかくにん		0	0	confirmation required
+要点に触れる	ようてんにふれる	1	0	0	to come to the point; to touch on the point; to address the main points
+要は	ようは		4	0	in short; the point is; the important thing is; in a word
+老境に入る	ろうきょうにいる	5	0	0	to be advanced in age
+老政治家	ろうせいじか		0	0	venerable statesman
+老と病	ろうとびょう		0	0	old age and sickness
+海鞘;老海鼠	ほや;ホヤ		0	1	sea squirt; ascidian
+	メテオ;ミーティア		0	0	meteor
+弁別素性	べんべつそせい		0	0	distinctive feature
+メートル坪量	メートルつぼりょう		0	0	paper weight in gsm
+縁;因;便	よすが;よすか		0	0	something to rely on; aid; clue; way|someone to rely on; relative|reminder; memento
+	メーカーオプション;メーカー・オプション		0	0	factory-installed option; factory option
+	メクラキャップ		0	0	blank plug
+	メモる	5	0	0	to take notes
+	メルアド;メールアド		0	0	e-mail address
+	メルヘンチック;メルヘンティック		0	0	fairy-tale-like
+	メンテ		0	0	maintenance
+メル友;メール友	メルとも=メル友;メールとも=メール友		0	0	email friend; email penpal
+縁石	えんせき;ふちいし;へりいし		0	0	curb (stone); kerb
+企画課	きかくか		0	0	planning section
+企画性	きかくせい		0	0	ability to make plans
+企業内教育	きぎょうないきょういく		0	0	corporate in-service training
+漁獲量	ぎょかくりょう		0	0	haul (catch) (of fish)
+禁煙席	きんえんせき		0	0	non-smoking section
+送付先	そうふさき		0	0	addressee
+弁当代	べんとうだい		0	0	lunch money
+名人戦	めいじんせん		0	0	professional go players' championship series; professional shogi players' championship series
+名誉会員	めいよかいいん		0	0	honorary member
+名誉会長	めいよかいちょう		0	0	honorary president
+命題関数	めいだいかんすう		0	0	propositional (sentential) function
+命中率	めいちゅうりつ		0	0	accuracy rate
+命名法	めいめいほう		0	0	nomenclature
+明細表	めいさいひょう		0	0	itemized account; itemised account
+明治天皇	めいじてんのう		0	0	Emperor Meiji (1852-1912, reigned 1867-1912); Emperor Mutsuhito
+迷彩服	めいさいふく		0	0	camouflaged clothes
+免許制	めんきょせい		0	0	license system; licence system
+面会室	めんかいしつ		0	0	visiting room; visitation room
+老荘思想	ろうそうしそう		0	0	philosophy of Lao-tse and Chuang-tse; Taoism
+要を得る	ようをえる	1	0	0	to be to the point
+碁笥	ごけ		0	0	go-stone container
+持ち点	もちてん		0	0	points (already) allotted to one; points (already) gained (in earlier rounds)
+持ち方;持方	もちかた		0	0	way of holding (a writing brush, chopsticks, etc.); manner of holding|holder; person who holds
+送り出し	おくりだし		4	0	pushing (propelling) (one's opponent) out of the ring from behind
+名文句	めいもんく		0	0	witty (happy, apt) remark; well-worded saying; epigram; aphorism
+目くじら	めくじら		1	0	corner of one's eye
+目覚め;目ざめ;目醒め	めざめ		1	0	waking
+漁	りょう		5	0	fishing; gathering seafood (e.g. clams, seaweed)|catch (e.g. of fish); haul
+禁	きん		1	0	ban (e.g. on smoking); prohibition
+名犬	めいけん		0	0	fine dog
+老	ろう		0	0	old age; age; old people; the old
+	メセナ		0	0	corporate patronage of the arts and culture
+メーカー物	メーカーもの		0	0	name-brand item
+メートル法	メートルほう		0	0	metric system
+メガトン爆弾	メガトンばくだん		0	0	megaton bomb
+メキシコ湾流	メキシコわんりゅう		0	0	Gulf Stream
+メスバウアー効果	メスバウアーこうか		0	0	Mössbauer effect; recoilless nuclear resonance fluorescence
+メソジスト教会	メソジストきょうかい		0	0	Methodist Church
+メタクリル酸	メタクリルさん		0	0	methacrylic acid
+メタクリル樹脂	メタクリルじゅし		0	0	methacrylic resin
+メタン発酵	メタンはっこう		0	0	methane fermentation
+メタ言語	メタげんご		0	0	metalanguage
+メタ数学	メタすうがく		0	0	metamathematics
+メタ燐酸	メタりんさん		0	0	metaphosphoric acid
+メチルアルコール中毒	メチルアルコールちゅうどく		0	0	methyl alcohol intoxication
+メチル基	メチルき		0	0	methyl group
+メッシュ統計	メッシュとうけい		0	0	mesh statistics
+メラミン樹脂	メラミンじゅし		0	0	melamine resin
+メリノ羊毛	メリノようもう		0	0	merino wool
+メルカトル図法	メルカトルずほう		0	0	Mercator's projection
+縁につながる;縁に繋がる	えんにつながる	5	0	0	to be related to someone by blood
+縁結びの神	えんむすびのかみ		0	0	god of marriage; matchmaker
+芽キャベツ	めキャベツ;メキャベツ		0	0	Brussels sprouts (Brassica oleracea var. gemmifera)
+芽接ぎ	めつぎ		0	0	bud grafting
+芽立ち	めだち		0	0	bud; sprout
+	メット		0	0	helmet
+封じる	ふうじる	1	4	0	to seal (letter)|to prevent; to forbid; to block
+老け込む	ふけこむ	5	0	0	to age; to become old
+持て持て	もてもて;モテモテ		0	1	sexy; popular; well-liked
+要否	ようひ		0	0	necessity (or lack thereof)
+	メールサーバー;メール・サーバー		0	0	mail server
+	メールボックス;メール・ボックス		0	0	mailbox; mail box|email box
+	メールマガジン;メール・マガジン		0	0	email newsletter; email magazine; e-zine; e-mag
+	メガバンク		0	0	megabank; major bank
+	メスカリン		0	0	mescaline
+メチシリン耐性黄色ブドウ球菌;メチシリン耐性黄色葡萄球菌	メチシリンたいせいおうしょくブドウきゅうきん=メチシリン耐性黄色ブドウ球菌;メチシリンたいせいおうしょくぶどうきゅうきん=メチシリン耐性黄色葡萄球菌		0	0	methicillin-resistant staphylococcus aureus; MRSA
+	メディアミックス;メディア・ミックス		0	0	media franchising|media mix (advertising strategy); mixed media
+	メラトニン		0	0	melatonin
+	メンタルトレーニング;メンタル・トレーニング		0	0	mental training
+企業イメージ	きぎょうイメージ		0	0	corporate image
+企業会計	きぎょうかいけい		0	0	corporate accounting
+企業会計原則	きぎょうかいけいげんそく		0	0	corporate accounting principles
+企業危機管理	きぎょうききかんり		0	0	corporate risk management
+企業業績	きぎょうぎょうせき		0	0	corporate earnings; corporate performance
+企業行動	きぎょうこうどう		0	0	corporate activity
+企業債務	きぎょうさいむ		0	0	corporate debt
+企業在庫	きぎょうざいこ		0	0	business inventory
+企業収益	きぎょうしゅうえき		0	0	corporate earnings; corporate profits
+企業責任	きぎょうせきにん		0	0	corporate responsibility
+企業倒産	きぎょうとうさん		0	0	corporate bankruptcy
+企業投資	きぎょうとうし		0	0	corporate spending
+企業年金制度	きぎょうねんきんせいど		0	0	corporate pension plan
+企業犯罪	きぎょうはんざい		0	0	corporate crime
+企業風土	きぎょうふうど		0	0	corporate culture
+禁止薬物	きんしやくぶつ		0	0	banned drug
+弁護士費用	べんごしひよう		0	0	legal fee
+名目経済成長率	めいもくけいざいせいちょうりつ		0	0	nominal economic growth rate
+免疫系	めんえきけい		0	0	immune system
+免疫細胞	めんえきさいぼう		0	0	immune cell
+綿パン	めんパン		0	0	cotton pants
+目ぼしい	めぼしい	i	0	1	notable; important; chief; valuable
+要求払い預金	ようきゅうはらいよきん		0	0	demand deposit
+	メインディッシュ;メーンディッシュ;メイン・ディッシュ;メーン・ディッシュ		0	0	main dish; main course
+要領を得る	ようりょうをえる	1	0	0	to be to the point; to hit the mark; to be relevant
+威迫	いはく		0	0	menace; threat; intimidation
+持分法適用会社	もちぶんほうてきようかいしゃ		0	0	affiliated company accounted for by the equity-method
+突慳貪;突っ慳貪	つっけんどん		0	1	blunt; curt; brusque
+めかし込む;粧し込む	めかしこむ	5	0	1	to dress oneself up; to deck oneself out
+	めげる	1	0	0	to be discouraged; to shrink from
+娶る	めとる	5	0	1	to marry (a woman); to take to wife; to take in marriage
+	メラメラ;めらめら		0	0	flaring up; bursting into flames
+持する	じする	s	0	0	to hold; to maintain
+目に浮かぶ	めにうかぶ	5	0	0	to picture; to come into one's mind; to remember
+突っ撥ねる;突っぱねる	つっぱねる	1	0	0	to reject; to spurn; to turn down; to refuse
+封切る	ふうきる;ふうぎる	5	0	0	to release (e.g. a film)
+名演	めいえん		0	0	fine performance; tour de force
+名演技	めいえんぎ		0	0	fine performance; tour de force
+麺麻;麺碼;麺媽	めんま;メンマ		0	1	bamboo shoots boiled, sliced, fermented, dried or preserved in salt, then soaked in hot water and sea salt
+滅殺	めっさつ		0	0	obliteration; annihilation
+鳴管	めいかん		0	0	syrinx (part of a bird); lower larynx
+巡り;廻り	めぐり		0	0	circumference; girth|tour; pilgrimage|circulation (e.g. of blood)
+要介護	ようかいご		0	0	requiring nursing care
+	メアド		0	0	email address
+	メールアドレス;メール・アドレス		3	0	email address
+	メダルゲーム;メダル・ゲーム		0	0	amusement parlour game which uses tokens (parlor)
+目覚ます	めざます	5	0	0	to wake up
+面付け	めんつけ		0	0	pagination (printing)
+目立ちたがる	めだちたがる	5	0	0	to show off
+目立ちたがり屋	めだちたがりや		0	0	show-off; limelighter; attention seeker
+目立ちたがり	めだちたがり		0	0	show-off
+目を見張る;目をみはる;目を瞠る	めをみはる	5	0	0	to open one's eyes wide (in astonishment, wonder, etc.); to be wide-eyed; to be amazed
+	メイジ;メージ;メジ		0	0	mage
+突き押し	つきおし		0	0	pushing and shoving techniques
+禁じ手;禁手	きんじて		0	0	forbidden move (sumo, shogi, go, etc.); prohibited move; foul
+持ち給金	もちきゅうきん		0	0	base for calculating a wrestler's tournament stipend
+送り足	おくりあし		0	0	stepping out of the ring while carrying the opponent over the edge, not considered as a loss|okuriashi; forward or backward foot movement (kendo)|moving in accordance with opponent's footwork (judo)
+明太子	めんたいこ		0	0	walleye pollack roe (generally served salted and spiced with red pepper)
+要説	ようせつ		0	0	outline; summary
+目の不自由	めのふじゆう		0	0	blindness; the blind
+突発性発疹;突発性発しん	とっぱつせいはっしん		0	0	exanthem subitum; Roseola infantum
+企画部	きかくぶ		0	0	planning department
+目に入れても痛くない;目にいれてもいたくない	めにいれてもいたくない		0	0	thinking the sun shines out of someone's eyes; being the apple of one's eye; loving someone dearly
+名詞節	めいしせつ		0	0	noun clause; nominal clause
+老番	おいばん		0	0	higher number; higher numbers
+名詞相当語句	めいしそうとうごく		0	0	noun equivalent (noun, pronoun, gerund, etc.); substantive
+姪御	めいご		0	0	(another person's) niece
+丁々発止;丁丁発止	ちょうちょうはっし		0	0	(sound) of clashing swords; (arguing) as fiercely as clashing and blocking swords
+名誉回復	めいよかいふく		0	0	restoring one's impaired reputation; regaining one's honor; redeeming oneself
+名誉挽回	めいよばんかい		0	0	restoring one's impaired reputation; regaining one's honor; redeeming oneself
+明窓浄机	めいそうじょうき		0	0	dustless desk by a well-lit window; well-lit and clean study conducive to learning
+明朗闊達	めいろうかったつ		0	0	upbeat and freehearted; cheerful and magnanimous
+迷惑千万	めいわくせんばん		0	0	great nuisance; extremely annoying; quite embarrassing
+面従後言	めんじゅうこうげん		0	0	pretending to obey someone to his face but badmouthing him behind his back
+面目一新	めんもくいっしん;めんぼくいっしん		0	0	undergoing a complete change in appearance; changing something out of all recognition; a rise in one's reputation
+面目次第	めんぼくしだい		0	0	face; honour; honor; reputation
+面目躍如	めんもくやくじょ;めんぼくやくじょ		0	0	demonstrative of one's worth; worthy of one's reputation; living up to one's name; characteristically masterful|bolstering one's reputation; enhancing one's prestige; winning one honour; doing one credit
+要害堅固	ようがいけんご		0	0	(a fortress being) impregnable; unassailable
+老婆心切;老婆親切	ろうばしんせつ		0	0	grandmotherly solicitude for another's welfare; excessive solicitude
+諫め;諌め;禁め	いさめ		0	0	remonstrance; remonstration; admonition; protest
+憂うべき;愁うべき	うれうべき		0	0	deplorable; alarming; grievous; lamentable
+老いさらばえる;老い曝える	おいさらばえる	1	0	0	to become decrepit and ugly with age
+老いらく	おいらく		0	0	old age; declining years
+	めちゃぱい		0	0	big breasts
+	メチルフェデート		0	0	methylphenidate
+目もくれない	めもくれない	i	0	0	indifferent; paying no attention; taking no notice
+麺子	めんす		0	0	noodles
+	メーメー;メエメエ		0	0	baa (sound made by sheep); meh
+名声赫々;名声赫赫	めいせいかっかく;めいせいかくかく		0	0	of great renown; highly illustrious; at the zenith of one's fame
+名声嘖々;名声嘖嘖	めいせいさくさく		0	0	highly renowned; on everybody's lips; enjoying a high reputation
+縁故採用	えんこさいよう		0	0	employment of workers through (personal) connections; getting a job through one's personal connection
+縁故政治	えんこせいじ		0	0	crony politics; nepotistic government
+縁故疎開	えんこそかい		0	0	evacuating to the homes of one's relatives in the countryside in wartime
+縁故募集	えんこぼしゅう		0	0	recruiting (inviting application for) through personal connections|private (stock) offering (subscription)
+縁者贔屓;縁者びいき	えんじゃびいき		0	0	nepotism
+禁欲生活	きんよくせいかつ		0	0	an ascetic existence; (leading) a continent life; abstinence
+丁寧懇切	ていねいこんせつ		0	0	(an explanation, advice, etc. being) kind, careful, and thorough; thoughtful and scrupulous
+突貫作業	とっかんさぎょう		0	0	rush work; crash program; working on a crash basis; working at top speed
+突如異変	とつじょいへん		0	0	sudden and dramatic event (incident); sudden and strange phenomenon
+夫婦養子	ふうふようし;めおとようし		0	0	adopting a married couple; married couple adopted into the family
+弁当持参	べんとうじさん		0	0	bringing one's own lunch
+弁明口調	べんめいくちょう		0	0	apologetic (defensive) tone of voice
+明暗両面	めいあんりょうめん		0	0	(both) the bright and dark sides
+名所古跡	めいしょこせき		0	0	scenic sites and historic places; places of natural beauty and historic interest
+瞑想生活	めいそうせいかつ		0	0	life of meditation; contemplative life
+名僧知識	めいそうちしき		0	0	great (learned) priest; celebrated priest who has attained spiritual enlightenment
+酩酊歩行	めいていほこう		0	0	drunken (staggering, tottering) gait; wide-based gait
+明哲保身	めいてつほしん		0	0	wisdom and self-protection; wise and skilled in the art of self-protection
+瞑目合掌	めいもくがっしょう		0	0	closing one's eyes and joining one's hands together in prayer
+命令口調	めいれいくちょう		0	0	tone of command; authoritative tone; commanding tone
+明朗快活	めいろうかいかつ		0	0	cheerful and openhearted
+明朗会計	めいろうかいけい		0	0	clear accounting; honest accounting (billing); transparent billing practices (in restaurant and bar charges, etc.)
+迷惑至極	めいわくしごく		0	0	great nuisance; extremely annoying; quite embarrassing
+目先相場	めさきそうば		0	0	the market trend in the near future
+目元千両;目許千両;眼元千両	めもとせんりょう		0	0	beautiful eyes; bright-eyed; there being a sublime charm about one's eyes
+綿密周到	めんみつしゅうとう		0	0	detailed and careful; scrupulous; meticulous; elaborate
+要点把握	ようてんはあく		0	0	grasping the (main) point; seizing the essence (of a matter)
+粧す	めかす	5	0	1	to adorn oneself; to dress oneself up|to give an air of; to make oneself seem like
+縁	へり		0	1	edge (of a river, woods, etc.); shoulder (of a road)|rim; brim; hem; margin|fabric border (of a tatami mat, etc.); edging
+見える;謁える	まみえる	1	0	0	to have an audience; to meet; to see|to face (an enemy); to confront|to serve (esp. as one's wife)
+	メルマ		0	0	mail magazine
+免震	めんしん		0	0	base isolation; seismic base isolation; base isolating; vibration damping at the base of a building
+免震構造	めんしんこうぞう		0	0	base isolated system; quake-absorbing structure
+命名日	めいめいび		0	0	baptism day; name day
+迷惑メール	めいわくメール		0	0	spam; unsolicited email
+	メークイン;メークイーン;メー・クイン;メー・クイーン		0	0	May Queen (potato variety)
+征く	ゆく	5	0	0	to conquer; to subjugate
+正露丸;征露丸	せいろがん		0	0	seirogan; beechwood extract popular as a herbal treatment for diarrhoea (diarrhea), etc.
+	メガフロート		0	0	mega-float
+	メディアリテラシー;メディア・リテラシー		0	0	media literacy
+送り人	おくりにん		0	0	sender; remitter; consignor
+弁明書	べんめいしょ		0	0	letter of explanation; written explanation
+面ファスナー	めんファスナー		0	0	hook-and-loop fastener (e.g. Velcro)
+弁が立つ	べんがたつ	5	0	0	to be eloquent; to have a way with words
+目から鱗が落ちる;目からウロコが落ちる;目からうろこが落ちる	めからうろこがおちる=目から鱗が落ちる,目からうろこが落ちる;めからウロコがおちる=目からウロコが落ちる	1	0	0	to see the light; to be awakened to the truth; to have the scales fall from one's eyes
+メギ科	メギか		0	0	Berberidaceae (plant family); barberry
+目をつける;目を付ける	めをつける	1	0	0	to have an eye on; to zero in on
+	めんこい;めごい;めんごい	i	0	0	dear; darling; adorable; precious
+省略形	しょうりゃくけい		0	0	abbreviation; abbreviated style
+迷訳	めいやく		0	0	confused translation; puzzling translation
+	メディスン;メディシン		0	0	medicine
+	メディシンボール;メジシンボール;メディシン・ボール		0	0	medicine ball
+企業トップ	きぎょうトップ		0	0	senior executives; corporate management
+	メソン		0	0	meson
+	メーザー		0	0	maser (microwave amplification by stimulated emission of radiation)
+	メゾピアノ		0	0	mezzo piano
+	メゾフォルテ		0	0	mezzo forte
+	メチレン		0	0	methylene
+メニエール病	メニエールびょう		0	0	Meniere's disease
+	メルルーサ		0	0	any fish of family Merlucciidae (which includes the hakes)
+女雛	めびな		0	0	Empress doll (in display with Emperor doll)
+目ん玉	めんたま		0	0	eyeballs
+面倒い	めんどい	i	0	0	troublesome; bothersome
+	メー;メエ		0	0	baa (sound of a sheep); meh
+目じゃない	めじゃない		0	0	no big deal; no match; not worth worrying about
+目くじらを立てる	めくじらをたてる	1	0	0	to find fault (with trivial matters); to scold over minor things; to get angry over trifles; to raise one's eyebrows
+免疫学部	めんえきがくぶ		0	0	Immunology Department; Department of Immunology
+目箒	めぼうき;メボウキ		0	1	sweet basil
+省	しょう		0	0	ministry; department|province (of China)|saving; conserving
+縁起の悪い	えんぎのわるい	i	0	0	ominous; ill-omened; sinister
+老人医療	ろうじんいりょう		0	0	geriatrics
+老人福祉法	ろうじんふくしほう		0	0	elderly welfare law
+老人保健施設	ろうじんほけんしせつ		0	0	rehabilitation facility for the elderly
+老健施設	ろうけんしせつ		0	0	rehabilitation facility for the elderly
+暁闇	ぎょうあん		0	0	dark before dawn
+目を引く;目をひく	めをひく	5	0	0	to attract notice; to catch the eye; to stand out
+	メットイン;メット・イン		0	0	scooter with a compartment under the seat to hold a helmet
+老犬	ろうけん		0	0	old dog
+奴	め		0	1	damn; bastard|humble
+きし麺;棊子麺;碁子麺	きしめん		0	1	noodles made in flat strips
+明応	めいおう		0	0	Meiō era (1492.7.19-1501.2.29)
+明暦	めいれき		0	0	Meireki era (1655.4.13-1658.7.23)
+明和	めいわ		0	0	Meiwa era (1764.6.2-1772.11.16)
+恵み深い	めぐみぶかい	i	0	0	gracious; benign
+禁門の変	きんもんのへん		0	0	Hamaguri Rebellion
+持明院統	じみょういんとう		0	0	imperial lineage from Emperor Gofukakusa to Emperor Gokomatsu
+盲蛇	めくらへび;メクラヘビ		0	1	blind snake (esp. the Brahminy blind snake, Ramphotyphlops braminus); worm snake|fools rush in
+盲虻	めくらあぶ;メクラアブ		0	1	deerfly (Chrysops suavis)
+盲蛇に怖じず	めくらへびにおじず		0	0	fools rush in where angels fear to tread; the blind don't fear snakes
+盲パス	めくらパス;もうパス		0	1	blind pass; passing (a ball) without looking
+漁業者	ぎょぎょうしゃ		0	0	fisherman
+漁船員	ぎょせんいん		0	0	fisherman
+漁船乗組員	ぎょせんのりくみいん		0	0	fisherman
+名門校	めいもんこう		0	0	prestigious school
+銘	めい		0	0	inscription; epitaph|(manufacturer's) engraved signature|motto; maxim; precept
+梁	りょう		0	0	Liang dynasty (China, 502-557)
+	めっ;め;メッ		0	0	no!; don't!; tsk!
+	メンズスーツ;メンズ・スーツ		0	0	suits (for men)
+縁起でもない	えんぎでもない	i	0	0	ill-omened; unlucky
+目出し帽	めだしぼう		0	0	ski mask; balaclava
+目を向ける	めをむける	1	0	0	to shift one's attention to; to shift one's focus on
+封ずる	ふうずる	1	0	0	to seal (letter)|to prevent; to forbid; to block
+明治十四年の政変	めいじじゅうよねんのせいへん		0	0	the failed Meiji-14 coup of 1881
+縁起を担ぐ;縁起をかつぐ	えんぎをかつぐ	5	0	0	to be superstitious; to believe in omens
+持ってけ	もってけ		0	0	Take it!; Take that!
+名詞的形容詞	めいしてきけいようし		0	0	substantive adjective
+	メッセージタイトル;メッセージ・タイトル		0	0	message title
+漁協	ぎょきょう		0	0	fishery cooperative
+征韓論	せいかんろん		0	0	policy of conquering Korea by military force
+名車	めいしゃ		0	0	famous car; excellent car
+面接官	めんせつかん		0	0	interviewer (for job, school, etc. interviews)
+メビウスの帯;メービウスの帯	メビウスのおび=メビウスの帯;メービウスのおび=メービウスの帯		0	0	Möbius strip; Moebius strip
+目隠し葺き	めかくしぶき		0	0	tiles used to cover nail holes in cypress bark roofing for the purpose of waterproofing
+目隠し鬼	めかくしおに		0	0	game of (blindfolded) tag similar to the children's swimming pool game "Marco Polo"
+名目主義	めいもくしゅぎ		0	0	tokenism
+	メルコスール;メルコスル		0	0	Mercosur (South American trade bloc); Mercosul; Southern Common Market
+	メノナイト		0	0	Mennonite
+禁じ得ない;禁じえない	きんじえない	i	0	0	cannot help (feeling); cannot hold back (tears, laughter, etc.)
+送像	そうぞう		0	0	transmission
+縁は異なもの味なもの	えんはいなものあじなもの		0	0	inscrutable and interesting are the ways people are brought together
+縁は異なもの	えんはいなもの		0	0	inscrutable are the ways people are brought together; there is no telling how people are brought together
+企業統治	きぎょうとうち		0	0	corporate governance
+名機	めいき		0	0	excellent machine; excellent device (e.g. camera)|excellent airplane
+目を合わせる	めをあわせる	1	0	0	to make eye contact
+持久走	じきゅうそう		0	0	marathon training in physical education classes in Japanese schools
+目に一丁字もない	めにいっていじもない;めにいっちょうじもない		0	0	completely illiterate
+目に一丁字なし	めにいっていじなし		0	0	completely illiterate
+	メッセージカード;メッセージ・カード		0	0	card (with a message written on it)
+持ち物検査	もちものけんさ		0	0	inspection of personal belongings (e.g. before entering a venue)
+飯の食い上げ	めしのくいあげ		0	0	losing the means of livelihood
+目に物見せる;目にもの見せる	めにものみせる	1	0	0	to teach someone a lesson; to show someone a thing or two; to show someone what one can do
+目先が利く;目先がきく	めさきがきく	5	0	0	to have foresight; to be farsighted; to be nimble-witted
+要介護認定	ようかいごにんてい		0	0	primary nursing care requirement authorization (a 5-level graded system under health insurance)
+要介護度	ようかいごど		0	0	nursing care level (between 1 and 5 based on assessment of care requirements)
+持続感染者	じぞくかんせんしゃ		0	0	carrier of an infection (esp. hepatitis)
+ちょうど今;丁度今	ちょうどいま		0	0	right now; just now
+愁眉を開く	しゅうびをひらく	5	0	0	to feel relieved
+免疫担当細胞	めんえきたんとうさいぼう		0	0	immunocompetent cell
+免疫グロブリン	めんえきグロブリン		0	0	immunoglobulin
+免疫システム	めんえきシステム		0	0	immune system
+持ち替える;持ちかえる;持ち換える;持替える	もちかえる	1	0	0	to change way one holds something; to transfer something from one hand to the other
+老人施設	ろうじんしせつ		0	0	old folks' home
+夫婦気取り;夫婦きどり	ふうふきどり;めおときどり		0	0	behaving (posing) as if they were a married couple
+目が飛び出る;目がとびでる	めがとびでる	1	0	0	to be eye-popping; to be staggering; to be amazing
+目の玉が飛び出る	めのたまがとびでる		0	0	eye-popping; staggering
+目角を立てる	めかどをたてる	1	0	0	to look angrily at; to look with anger in one's eyes
+目に角を立てる	めにかどをたてる	1	0	0	to look angrily at; to look with anger in one's eyes
+目を皿にする	めをさらにする	s	0	0	open one's eyes wide; with eyes open like saucers
+目から鼻へ抜ける	めからはなへぬける	1	0	0	to be very shrewd; to be highly intelligent; to be very smart
+滅相もない;滅相も無い	めっそうもない		0	0	don't be absurd; that's out of the question; nonsense; don't mention it
+持続可能	じぞくかのう		0	0	sustainable
+メタ認知	メタにんち		0	0	metacognition
+目に見える;眼に見える;目にみえる;眼にみえる	めにみえる	1	0	0	to be visible|to be clear; to be evident; to be certain; to be definite
+	メリノ;メリノー		0	0	merino (breed of sheep)
+メフェナム酸	メフェナムさん		0	0	mefenamic acid
+面倒を見る;面倒をみる	めんどうをみる	1	0	0	to care for someone; to look after someone
+名峰	めいほう		0	0	famous mountain; beautiful mountain
+名簿式比例代表制	めいぼしきひれいだいひょうせい		0	0	proportional representation system in which votes are cast for a publicly available list of party members or for individual members of that list
+企業買収	きぎょうばいしゅう		0	0	corporate acquisition (buyout)
+突如として	とつじょとして		0	0	suddenly; all of a sudden
+突き倒し;突倒し	つきたおし		0	0	thrusting down one's opponent either inside or outside the ring
+送り吊り出し	おくりつりだし		0	0	rear lift out
+送り倒し	おくりたおし		0	0	rear push down
+送り投げ	おくりなげ		0	0	rear throw down
+送り掛け	おくりがけ		0	0	rear leg trip
+送り引き落とし;送り引き落し	おくりひきおとし		0	0	rear pull down
+突き膝	つきひざ		0	0	knee touch down|posture with knees and toes on the floor
+禁固刑;禁錮刑	きんこけい		0	0	(penalty of) imprisonment
+面目丸つぶれ;面目丸潰れ	めんぼくまるつぶれ;めんもくまるつぶれ		0	0	complete loss of face
+禁ず	きんず	1	0	0	to forbid; to suppress
+送風口	そうふうぐち;そうふうこう		0	0	ventilation duct; vent
+姪っ子;姪子	めいっこ		0	0	niece
+目が覚める;目がさめる;目が醒める;眼が覚める	めがさめる	1	3	0	to wake up; to awake; to perk up; to snap out (of a day dream, etc.)|to awaken (to the truth, etc.); to come to a realization; to come to one's senses
+女男性寮	めおせいりょう		0	0	co-ed dormitory; mixed student accommodation
+目黒	めぐろ;メグロ		0	1	Bonin white-eye (Apalopteron familiare)
+目を白黒させる;眼を白黒させる;目をしろくろさせる;眼をしろくろさせる	めをしろくろさせる	1	0	0	to dart one's eyes about; to be surprised; to be bewildered; to be confused
+名刺大	めいしだい		0	0	business-card size
+芽が出る;芽がでる	めがでる	1	0	0	to bud; to sprout; to germinate|to have luck on one's side; to get lucky
+老朽化	ろうきゅうか		0	0	aging; wearing out; deterioration
+	メニューボード;メニュー・ボード		0	0	menu board (small blackboard on which the specials of the day, etc., are written)
+憂え;愁え;患え	うれえ		0	0	lamentation|grief; anguish|anxiety|illness|mourning
+目くらまし;目眩まし;目眩し	めくらまし		0	0	smoke screen; dazzler; distraction|camouflage; deceptive means|magic; witchcraft; sleight of hand|shell game
+雌豚	めぶた		0	0	sow
+目を細くする	めをほそくする	s	0	0	to squint
+目を細める	めをほそめる	1	0	0	to close one's eyes partly; to squint|to smile with one's whole face; to look fondly at
+禁煙区域	きんえんくいき		0	0	no smoking area
+梁上の君子	りょうじょうのくんし		0	0	mouse
+持ち金	もちがね		0	0	money possessed
+目は口ほどに物を言う;目は口程に物を言う	めはくちほどにものをいう		0	0	one can say more with a look than with ten thousand words; the eyes cannot belie one's true thoughts; the eyes are the windows to the soul; eyes are as eloquent as the tongue
+目の上のこぶ;目の上の瘤	めのうえのこぶ		0	0	a thorn in one's side; a pain in the butt (often someone higher in rank, ability, etc.); nuisance; something in the way
+目の上のたんこぶ;目の上のたん瘤	めのうえのたんこぶ		0	0	a thorn in one's side; a pain in the butt (often someone higher in rank, ability, etc.); a person standing in one's way; a superior who obstructs one's freedom of action
+目には目を歯には歯を	めにはめをはにははを		0	0	an eye for an eye and a tooth for a tooth
+企業の社会的責任	きぎょうのしゃかいてきせきにん		0	0	corporate social responsibility; CSR
+名	めい		0	0	counter for people (usu. seating, reservations and such)|first name|famous; great|name|noun
+メキシコ人	メキシコじん		0	0	Mexican (person)
+明太	メンタイ;めんたい		0	0	walleye pollack (Theragra chalcogramma); Alaska pollack|walleye pollack roe (generally served salted and spiced with red pepper)
+突兀	とっこつ		0	0	lofty; soaring; towering; precipitous
+眼鏡カイマン	めがねカイマン;メガネカイマン		0	1	spectacled caiman (Caiman sclerops)
+企業戦士	きぎょうせんし		0	0	corporate warrior (exceptionally dedicated and hard-working employee)
+面倒見	めんどうみ		0	0	taking care of someone
+老婦人	ろうふじん		0	0	old woman
+針孔;針眼	めど=針孔;みぞ=針孔;みず;はりめど=針孔;しんこう=針孔		0	0	eye of a needle|hole
+免税率	めんぜいりつ		0	0	tax-free ratio; tax free percentage
+つつき回す;突き回す	つつきまわす	5	0	1	to poke around
+要素比率理論	ようそひりつりろん		0	0	factor proportions theory (of international trade)
+要素集約度	ようそしゅうやくど		0	0	factor intensity
+要素費用	ようそひよう		0	0	factor cost
+要素支払い	ようそしはらい		0	0	factor payment
+要素価格	ようそかかく		0	0	factor price
+要素価格均等化定理	ようそかかくきんとうかていり		0	0	factor price equalization theorem
+名目ＧＤＰ	めいもくジーディーピー		0	0	nominal GDP
+名目利子率	めいもくりしりつ		0	0	nominal rate of interest
+名目国民所得	めいもくこくみんしょとく		0	0	nominal national income
+盲蜘蛛	めくらぐも		0	1	harvestman; daddy longlegs (arachnid of order Opiliones)
+目合い;目合	めあい		0	0	mesh size of a net
+眼仁奈	めじな;メジナ		0	1	largescale blackfish (Girella punctata)
+面梟	めんふくろう;メンフクロウ		0	1	barn owl (Tyto alba)
+眼鏡熊	めがねぐま;メガネグマ		0	1	spectacled bear (Tremarctos ornatus)
+目くそ鼻くそを笑う;目糞鼻糞を笑う;目糞鼻屎を笑う	めくそはなくそをわらう		0	0	the pot calling the kettle black; the goop in the eye laughing at the snot in the nose
+メチル水銀	メチルすいぎん		0	0	methylmercury; methyl mercury
+送信部	そうしんぶ		0	0	transmitter
+	メディアン;メジアン		0	0	median
+名称を付ける	めいしょうをつける	1	0	0	to give a name (to something)
+メッシー君	メッシーくん		0	0	man used by a woman to pay for her meals
+	めっさ		0	0	extremely; very
+目抜	めぬけ;メヌケ		0	1	any large, red, deep-water scorpionfish with big eyes|Matsubara's red rockfish (Sebastes matsubarae)
+赤目魚;眼奈太	めなだ;メナダ		0	1	redlip mullet (Chelon haematocheilus)
+免疫応答遺伝子	めんえきおうとういでんし		0	0	immune response gene; IR gene
+綿蛮;緜蛮	めんばん		0	0	chirping of a small bird
+威ありて猛からず;威有りて猛からず;威有て猛からず	いありてたけからず		0	0	dignified without being overbearing; being dignified, and moreover warm, as such one is gentle
+目が舞う;目が眩う	めがまう	5	0	0	to feel dizzy
+目を見る	めをみる	1	0	0	to experience
+企業舎弟	きぎょうしゃてい		0	0	front company (for an organized crime operation)
+娶わせる;娶せる;妻合わせる;妻合せる;妻せる	めあわせる	1	0	0	to marry off; to espouse to
+滅する	めっする	s	0	0	to be destroyed; to perish; to go out (e.g. fire)|to destroy; to get rid of; to extinguish
+目偏	めへん		0	0	kanji "eye" radical at left (radical 109)
+老冠	おいかんむり		0	0	kanji "old" radical at top
+老頭	おいがしら		0	0	helmet with white hair coming out of the top to make one look like an old person|kanji "old" radical at top
+大貝;頁	おおがい		0	0	kanji "big shell" radical
+目と鼻の先;眼と鼻の先	めとはなのさき		0	0	in front of one's eyes; just nearby; within a stone's throw
+目がくらむ;目が眩む	めがくらむ	5	0	0	to be dizzy; to be disoriented|to be dazzled|to be lost in (greed, lust, etc.)
+冥漠;冥邈	めいばく		0	0	dim and distant
+滅茶	めっちゃ		0	1	very; extremely; excessively
+免停	めんてい		0	0	driving license suspension
+免許停止	めんきょていし		0	0	driving license suspension
+銘醸	めいじょう		0	0	famous winery; famous brewery
+面的	めんてき		0	0	whole area; entire region
+	メンズ		0	0	men's (fashion, wear, etc.)
+	メイ		0	0	May
+	メイフラワー;メーフラワー		0	0	mayflower
+要	よう		0	0	cornerstone; main point; keystone|requirement; need|necessary; required
+米利堅	メリケン		0	1	America; American|fist
+メリケン黄脚鷸	メリケンきあししぎ;メリケンキアシシギ		0	1	wandering tattler (species of sandpiper, Tringa incana)
+持子	もつご;モツゴ		0	1	stone moroko (Pseudorasbora parva); topmouth gudgeon
+盲鰻	めくらうなぎ;メクラウナギ		0	1	hagfish (esp. the species Myxine garmani from Japan)
+女竹;雌竹	めだけ;メダケ		0	1	Simon bamboo (Pleioblastus simonii)
+眼鏡蛇	めがねへび		0	0	spectacled cobra; Indian cobra; Asian cobra (Naja naja)
+	メイキング;メーキング		0	0	making-of; behind-the-scenes|making; creating
+	メニューバー;メニュー・バー		0	0	menu bar
+頁岩油	けつがんゆ		0	0	shale oil
+メンデルの法則	メンデルのほうそく		0	0	Mendel's laws (of genetic inheritance)
+	メンデリズム		0	0	Mendelism
+メッセンジャーＲＮＡ	メッセンジャーアールエヌエー		0	0	messenger RNA; mRNA
+	メレナ;メレーナ		0	0	melena (melaena) (stool containing partially digested blood)
+持ち越し;持越し;持越	もちこし		0	0	work, items, etc. carried over from earlier|hangover; what you ate the day before (and is still being digested)
+嫗;媼;老女	おうな		0	0	elderly woman
+	メスアップ		0	0	diluting in measuring flask
+漁史	ぎょし		0	0	suffix added after a writer's pen name
+目の覚めるよう;目の覚める様	めのさめるよう		0	0	stunning; electrifying; striking; eye-popping
+牝鹿;雌鹿	めじか;めしか;めか;めが		0	0	doe (female deer)
+メシ君	メシくん		0	0	man only used to receive meals from; man who always pays for food
+暁新世	ぎょうしんせい		0	0	Paleocene epoch
+明	めい		0	0	brightness|discernment; insight; an eye (for)|eyesight; vision|nth year in the Meiji era (1868.9.8-1912.7.30)
+	メルゲーズ		0	0	merguez (beef or lamb sausage with chilli)
+	メタルハライドランプ;メタル・ハライド・ランプ		0	0	metal-halide lamp
+免疫学	めんえきがく		0	0	immunology
+免疫抑制剤	めんえきよくせいざい		0	0	immunosuppressant (drug)
+免疫療法	めんえきりょうほう		0	0	immunotherapy
+目の前が暗くなる	めのまえがくらくなる	5	0	0	to lose hope
+目の前が真っ暗になる;目の前がまっくらになる	めのまえがまっくらになる	5	0	0	to lose hope|to be plunged into darkness
+命題論理学	めいだいろんりがく		0	0	propositional logic
+命題論理	めいだいろんり		0	0	propositional logic
+目木;小蘗	めぎ;メギ		0	1	Japanese barberry (Berberis thunbergii)
+要黐	かなめもち;カナメモチ		0	0	Japanese photinia (Photinia glabra)
+持ち合う;保ち合う;保合う;持合う	もちあう	5	0	0	to balance; to counterpoise|to remain unchanged|to share (e.g. the expense); to bear (part of)
+目にかかる;目に掛かる;目に懸かる	めにかかる	5	0	0	to meet (someone of higher status)
+目出度し目出度し;愛でたし愛でたし	めでたしめでたし		0	1	and they all lived happily ever after|having a happy ending; ending without incident
+目の中に入れても痛くない	めのなかにいれてもいたくない		0	0	thinking the sun shines out of someone's eyes; being the apple of one's eye
+迷惑電話	めいわくでんわ		0	0	nuisance phone call; spam phone call
+綿羽	わたばね;めんう		0	0	plumule; down feather
+面積グラフ	めんせきグラフ		0	0	area graph
+面積計	めんせきけい		0	0	planimeter
+面積速度	めんせきそくど		0	0	areal velocity
+禁制原理	きんせいげんり		0	0	Pauli exclusion principle
+突然変異体	とつぜんへんいたい		0	0	mutant
+目を盗む	めをぬすむ	5	0	0	to do without being seen (by); to do behind (someone's) back; to do without the knowledge of (e.g. one's parents)
+婢;女の子奴	ひ=婢;めのこやつこ		0	0	female servant; housemaid
+丁字桜	ちょうじざくら;チョウジザクラ		0	1	clove cherry (Prunus apetala)
+名目上	めいもくじょう		0	0	in name; on paper
+要出典	ようしゅってん		0	0	citation needed
+	メタボリック		3	0	metabolic
+	メドゥーサ;メドゥサ;メデューサ;メデゥーサ;メデゥサ		0	0	Medusa
+蓍萩	めどはぎ;メドハギ		0	1	Chinese lespedeza (species of bush clover, Lespedeza cuneata)
+筮;蓍	めどぎ;めどき		0	0	divination sticks
+蓍	めど		0	0	fortune-telling (using divination sticks)
+突然だけど	とつぜんだけど		0	0	apropos of nothing; to change the subject
+芽株;和布蕪	めかぶ;めかぶら		0	1	thick wakame leaves, from near the stalk
+目耳	めみみ		0	0	(one's own) eyes and ears
+	メダリオン		0	0	medallion
+目玉企画	めだまきかく		0	0	special feature (e.g. in a magazine); special program; special project
+目玉番組	めだまばんぐみ		0	0	special-feature program
+突然変異説	とつぜんへんいせつ		0	0	mutationism
+メタボリック症候群	メタボリックしょうこうぐん		0	0	metabolic syndrome
+	メタンハイドレート		0	0	methane hydrate
+持ちの良い;持ちのよい	もちのよい	i	0	0	long lasting
+面倒見の良い;面倒見のよい	めんどうみのよい	i	0	0	helpful (in terms of taking care of people)
+縁のない;縁の無い	えんのない	i	0	0	unrelated; unconnected
+縁の遠い	えんのとおい	i	0	0	distantly related
+目の悪い	めのわるい	i	0	0	having poor vision; poorly sighted
+眼張;目張	めばる;メバル		0	1	black rockfish (Sebastes inermis); darkbanded rockfish
+	メインページ;メイン・ページ		0	0	main page
+要治療	ようちりょう		0	0	requiring medical treatment
+要求にかなう;要求に適う	ようきゅうにかなう	5	0	0	to meet (one's) demands
+捲り上げる;めくり上げる	めくりあげる	1	0	0	to lift; to turn over; to fold over
+要求事項	ようきゅうじこう		0	0	requirement
+漁する	ぎょする	s	0	0	to lust for a woman
+弁官;辨官	べんかん;おおともいのつかさ		0	0	Oversight Department (division of the daijokan responsible for controlling central and provincial governmental offices)
+眼鏡にかなう;眼鏡に適う;眼鏡に叶う	めがねにかなう	5	0	0	to win the favour of (favor); to be acknowledged (e.g. by a superior); to measure up to
+	メールチェック;メール・チェック		0	0	checking one's e-mail
+老いも若きも	おいもわかきも		0	0	(both) young and old
+目が据わって	めがすわって		0	0	with set eyes
+寐竜	メイロン		0	1	mei long (dinosaur discovered in China)
+持ち馬	もちうま		0	0	horses owned; horse owned
+妾;目掛け;目掛	めかけ;おんなめ=妾		1	0	mistress; kept woman; concubine
+丁と	ちょうと		0	0	with a clang; with a bang; with a crash
+	メルマガ		0	0	email newsletter; email magazine; e-zine; e-mag
+	メンヘル		0	0	mental health|mental illnesses
+威勢よく;威勢良く	いせいよく		0	0	with energy; vigorously; cheerfully; assertively
+威勢が良い;威勢がよい	いせいがよい	i	0	0	vigorous; cheerful; assertive
+威勢の良い;威勢のよい	いせいのよい	i	0	0	high-spirited; cheerful; assertive; vigorous
+目から鱗の落ちる;目からウロコの落ちる;目からうろこの落ちる	めからうろこのおちる=目から鱗の落ちる,目からうろこの落ちる;めからウロコのおちる=目からウロコの落ちる		0	0	revelatory
+目が肥える	めがこえる	1	0	0	to have a good eye (from having seen fine art, etc.); to be a connoisseur
+	メガフェプス		0	0	megafeps (mnemonic for verbs that never precede infinitives, but rather their gerunds); mind, enjoy, give up, avoid, finish, escape, postpone, stop
+明治憲法	めいじけんぽう		0	0	Meiji Constitution (Constitution of the Empire of Japan)
+片目	めっかち		0	1	blindness in one eye; having one eye much bigger than the other; someone blind in one eye; someone with one eye much bigger than the other
+	めんそーれ;めんそーれー;めんそおれ		0	0	welcome
+	メリッサ		0	0	lemon balm (Melissa officinalis); sweet balm
+	めじ		0	0	young tuna (esp. northern bluefin tuna under 1 meter)
+持国天	じこくてん		0	0	Dhrtarastra (Buddhist deity)
+持ちネタ	もちネタ		0	0	trademark gag; trademark routine
+	メタボリズム		0	0	metabolism
+明治節	めいじせつ		0	0	Emperor Meiji's birthday (November 3; national holiday held from 1927 to 1948)
+メガネっ娘;眼鏡っ娘;メガネっ子;眼鏡っ子;めがねっ娘;眼鏡娘	めがねっこ=眼鏡っ娘,眼鏡っ子,めがねっ娘,眼鏡娘;メガネっこ=メガネっ娘,メガネっ子		0	0	girl (usu. attractive) with glasses; glasses-wearing girl
+免責金額	めんせききんがく		0	0	deductible
+免責額	めんせきがく		0	0	deductible
+名詞法	めいしほう		0	0	use of a verb or adjective conjugation (esp. ren'yōkei) as a noun
+老紳士	ろうしんし		0	0	old gentleman; elderly gentleman
+滅諦	めったい		0	0	truth of the cessation of suffering
+省エネタップ	しょうエネタップ		0	0	energy-saving power strip (power board)
+	メーターバイザー;メーター・バイザー		0	0	small shield over motorcycle gauges
+	めばち;めばちこ;メバチコ		0	0	sty (on the eyelid); stye
+	メディアスクラム;メディア・スクラム		0	0	media scrum; impromptu press conference; news gathering by a crowd of reporters
+滅道	めつどう		0	0	truths of the cessation of suffering and of the way to the cessation of suffering
+滅罪	めつざい		0	0	expiation
+弁神論	べんしんろん		0	0	theodicy
+目薬を差す;目薬を点す;目薬を注す	めぐすりをさす	5	0	0	to apply eyedrops
+	めんご		0	0	sorry
+省内	しょうない		0	0	in the ministry; in the department
+突合	とつごう		0	0	matching; checking; comparison (of data)
+	メイクセンス		0	0	makes sense
+突っ張り棒;つっぱり棒	つっぱりぼう		0	0	(spring) tension rod; tension pole
+ちょうど良い;丁度いい;丁度良い;丁度よい	ちょうどいい=ちょうど良い,丁度いい,丁度良い;ちょうどよい=ちょうど良い,丁度良い,丁度よい	i	0	1	just right (time, size, length, etc.)
+	メートルネジ		0	0	metric screw threads
+	メーラ		0	0	mailer
+	メーラー		0	0	e-mail software; mailer
+	メールエージェント;メール・エージェント		0	0	mail agent
+	メールサーバ;メール・サーバ		0	0	mail server
+	メールスプール;メール・スプール		0	0	mail spool
+	メールソフト;メール・ソフト		0	0	email software; email program; mail program
+	メールソフトウェア;メール・ソフトウェア		0	0	mail software
+メール爆弾	メールばくだん		0	0	mail bomb
+メイト系	メイトけい		0	0	mate system; redundant system
+	メイルサーバ;メイル・サーバ		0	0	mail server
+	メイルボックス		0	0	mailbox
+	メインキー;メイン・キー		0	0	main key
+	メインディレクトリ;メイン・ディレクトリ		0	0	main directory
+	メインフレーマ		0	0	mainframer
+	メインフレームコンピュータ;メインフレーム・コンピュータ		0	0	mainframe computer
+	メインボード;メイン・ボード		0	0	main board
+	メインメニュー;メイン・メニュー		0	0	main menu
+	メインルーチン;メイン・ルーチン		0	0	main routine
+	メインループ;メイン・ループ		0	0	main loop
+	メカニカルマウス;メカニカル・マウス		0	0	mechanical mouse
+	メガデモ		0	0	megademo
+	メガフロップス		0	0	MFLOPS
+	メザニンカード;メザニン・カード		0	0	mezzanine card
+	メザニンボード;メザニン・ボード		0	0	mezzanine board
+	メジャーアップグレード;メジャー・アップグレード		0	0	major upgrade
+	メジャードゥーモ		0	0	majordomo
+	メジャーバージョンアップ;メジャー・バージョン・アップ		0	0	major upgrade (esp. software)
+メジャーバージョン番号	メジャーバージョンばんごう		0	0	major version number
+	メスコネクタ		0	0	female connector
+	メタキャラクタ		0	0	metacharacter
+	メタサーチ		0	0	metasearch
+	メタシンタックス		0	0	metasyntax
+	メタタグ;メタ・タグ		0	0	META tag
+	メタデータ		0	0	metadata
+	メタファイル		0	0	metafile
+メタファイル解釈系	メタファイルかいしゃくけい		0	0	metafile interpreter
+メタファイル記述子	メタファイルきじゅつし		0	0	metafile descriptor; MD
+メタファイル生成系	メタファイルせいせいけい		0	0	metafile generator
+メタファイル要素	メタファイルようそ		0	0	metafile element
+	メタボール		0	0	metaball
+	メタメディア		0	0	metamedia
+	メタライズ		0	0	metalize
+	メタリックケーブル;メタリック・ケーブル		0	0	metallic cable
+	メタリックコネクション;メタリック・コネクション		0	0	metallic connection
+メタリック回線	メタリックかいせん		0	0	metallic line; metallic circuit
+メタ文字	メタもじ		0	0	metacharacter
+	メッシュプロット;メッシュ・プロット		0	0	mesh plot
+	メッセージエリア;メッセージ・エリア		0	0	message area
+	メッセージキュー;メッセージ・キュー		0	0	message queue
+	メッセージタイプ;メッセージ・タイプ		0	0	message type
+	メッセージハンドラ;メッセージ・ハンドラ		0	0	message handler
+	メッセージファイル;メッセージ・ファイル		0	0	message file
+	メッセージボックス;メッセージ・ボックス		0	0	message box
+	メッセージング		0	0	messaging
+	メッセージングサービス;メッセージング・サービス		0	0	messaging service
+メッセージ安全保護ラベル	メッセージあんぜんほごラベル		0	0	message security labelling
+メッセージ格納	メッセージかくのう		0	0	Message Store; MS
+メッセージ格納域	メッセージかくのういき		0	0	message storage
+メッセージ交換	メッセージこうかん		0	0	message switching
+メッセージ識別	メッセージしきべつ		0	0	message identification
+メッセージ順序完全性	メッセージじゅんじょかんぜんせい		0	0	message sequence integrity
+メッセージ通信システム	メッセージつうしんシステム		0	0	Message Handling System; MHS
+メッセージ通信処理	メッセージつうしんしょり		0	0	Message Handling; MH
+メッセージ通信処理サービス	メッセージつうしんしょりサービス		0	0	message handling service
+メッセージ通信処理システム	メッセージつうしんしょりシステム		0	0	Message Handling System; MHS
+メッセージ通信処理環境	メッセージつうしんしょりかんきょう		0	0	message handling environment
+メッセージ転送	メッセージてんそう		0	0	Message Transfer; MT
+メッセージ転送サービス	メッセージてんそうサービス		0	0	message transfer service
+メッセージ転送システム	メッセージてんそうシステム		0	0	Message Transfer System; MTS
+メッセージ転送機能体	メッセージてんそうきのうたい		0	0	Message Transfer Agent; MTA
+メッセージ発信抽象操作	メッセージはっしんちゅうしょうそうさ		0	0	message-submission abstract-operation
+メッセージ発生源認証	メッセージはっせいげんにんしょう		0	0	message origin authentication
+メッセージ流れ機密性	メッセージながれきみつせい		0	0	message flow confidentiality
+メッセジ転送	メッセジてんそう		0	0	message forwarding
+メディアアクセス制御	メディアアクセスせいぎょ		0	0	Media Access Control; MAC
+	メディアイレーザ		0	0	media eraser
+	メディアクリップ;メディア・クリップ		0	0	media clip
+	メディアファイル;メディア・ファイル		0	0	media file
+	メディアファミリ;メディア・ファミリ		0	0	media family
+	メディアプロセッサ;メディア・プロセッサ		0	0	media processor
+	メディアラボ;メディア・ラボ		0	0	Media Laboratory
+メディア消磁装置	メディアしょうじそうち		0	0	media eraser
+メディア変換	メディアへんかん		0	0	media conversion
+	メディエイタ		0	0	mediator
+	メトロポリタンエリアネットワーク;メトロポリタン・エリア・ネットワーク		0	0	Metropolitan Area Network; MAN
+	メニューアイテム;メニュー・アイテム		0	0	menu item
+	メニューオプション;メニュー・オプション		0	0	menu option
+	メニュードリブン;メニュー・ドリブン		0	0	menu-driven
+メニュー画面	メニューがめん		0	0	menu screen
+メニュー項目	メニューこうもく		0	0	menu item
+メニュー方式	メニューほうしき		0	0	menu-driven
+メニュー方式のプログラム	メニューほうしきのプログラム		0	0	menu-driven program
+	メムメーカー		0	0	MEMMAKER
+	メモリースイッチ;メモリー・スイッチ		0	0	memory switch
+	メモリーマップ;メモリマップ;メモリー・マップ;メモリ・マップ		0	0	memory map
+メモリー管理	メモリーかんり		0	0	memory management
+メモリー効果	メモリーこうか		0	0	memory effect
+	メモリアドレシング;メモリ・アドレシング		0	0	memory addressing
+	メモリアドレス;メモリ・アドレス		0	0	memory address
+	メモリインターリーブ;メモリ・インターリーブ		0	0	memory interleave
+	メモリキャッシュ;メモリ・キャッシュ		0	0	memory cache
+	メモリコンフィギュレーション;メモリ・コンフィギュレーション		0	0	memory configuration
+	メモリサイクル;メモリ・サイクル		0	0	memory cycle
+	メモリサイクルタイム;メモリ・サイクル・タイム		0	0	memory cycle time
+	メモリダンプ;メモリーダンプ;メモリ・ダンプ;メモリー・ダンプ		0	0	memory dump
+	メモリチップ;メモリ・チップ		0	0	memory chip
+	メモリバンク;メモリ・バンク		0	0	memory bank
+	メモリプロテクト;メモリ・プロテクト		0	0	memory protection
+	メモリマッピング;メモリ・マッピング		0	0	memory mapping
+メモリマップＩＯ;メモリマップドＩＯ	メモリマップアイオー=メモリマップＩＯ;メモリマップドアイオー=メモリマップドＩＯ		0	0	memory-mapped IO; MMIO
+	メモリモジュール;メモリ・モジュール		0	0	memory module
+	メモリリーク;メモリ・リーク		0	0	memory leak
+	メモリリフレッシュ;メモリ・リフレッシュ		0	0	memory refresh
+	メモリロケーション;メモリ・ロケーション		0	0	memory location
+メモリ拡張カード	メモリかくちょうカード		0	0	memory expansion card
+メモリ拡張ボード	メモリかくちょうボード		0	0	memory expansion board
+メモリ割り当て	メモリわりあて		0	0	memory allocation
+メモリ管理ユニット	メモリかんりユニット		0	0	Memory Management Unit; MMU
+メモリ管理装置	メモリかんりそうち		0	0	Memory Management Unit; MMU
+メモリ効果	メモリこうか		0	0	memory effect
+メモリ構成	メモリこうせい		0	0	memory configuration
+メモリ消去機能	メモリしょうきょきのう		0	0	clear memory function
+メモリ常駐	メモリじょうちゅう		0	0	memory-resident
+メモリ表示	メモリひょうじ		0	0	memory indication; storage indication
+メモリ分割	メモリぶんかつ		0	0	memory partitioning; storage partitioning
+メモリ保護	メモリほご		0	0	memory protection
+メモリ容量	メモリようりょう		0	0	memory capacity
+メモリ領域	メモリりょういき		0	0	memory space
+	メンドシーノ		0	0	Mendocino
+	メンバーコード;メンバー・コード		0	0	member code
+メンバー関数	メンバーかんすう		0	0	member function
+	メンバセット;メンバ・セット		0	0	member set
+	メンバプロパティ;メンバ・プロパティ		0	0	member property
+企業ネットワーク	きぎょうネットワーク		0	0	enterprise network
+企業情報ポータル	きぎょうじょうほうポータル		0	0	Enterprise Information Portal
+企業内情報ポータル	きぎょうないじょうほうポータル		0	0	Enterprise Information Portal
+禁則処理	きんそくしょり		0	0	word processor function for handling line breaking rules in Japanese
+雌コネクタ	めすコネクタ		0	0	female connector
+持続可能セルレート	じぞくかのうセルレート		0	0	sustainable cell rate
+持続的な有効性	じぞくてきなゆうこうせい		0	0	persistence
+省電力機能	しょうでんりょくきのう		0	0	power saver (feature)
+省略タグ最小化引数	しょうりゃくタグさいしょうかひきすう		0	0	omitted tag minimization parameter
+省略時コンテキスト	しょうりゃくじコンテキスト		0	0	default context
+省略時実体	しょうりゃくじじったい		0	0	default entity
+省略時値	しょうりゃくじち		0	0	default value
+送りレジスタ	おくりレジスタ		0	0	shift register
+送り孔	おくりこう		0	0	feed hole
+送り込み	おくりこみ		0	0	feed
+送り側ドライブ	おくりがわドライブ		0	0	source drive
+送り点	おくりてん		0	0	escapement point
+送受信装置	そうじゅしんそうち		0	0	transceiver
+送信ウィンドウ	そうしんウィンドウ		0	0	transmit window
+送信レート	そうしんレート		0	0	transmission rate
+送信器	そうしんき		0	0	transmitter
+送信者	そうしんしゃ		0	0	sender
+送信側	そうしんがわ		0	0	sending entity; sender
+送信側ＳＰＭ	そうしんがわエスピーエム		0	0	sending SPM
+送信側ＳＳ利用者	そうしんがわエスエスりようしゃ		0	0	sending SS user
+送信側ＴＳ利用者	そうしんがわティーエスりようしゃ		0	0	sending TS user
+送信側エンティティ	そうしんがわエンティティ		0	0	sending entity; sender
+送信側トランスポートエンティティ	そうしんがわトランスポートエンティティ		0	0	sending transport entity
+送信要求	そうしんようきゅう		0	0	Request-To-Send; RTS
+頁送り	ページおくり		0	0	form feed; FF
+名称集	めいしょうしゅう		0	0	nomenclature
+名称変更	めいしょうへんこう		0	0	name change
+名称領域	めいしょうりょういき		0	0	title-domain
+名称領域名	めいしょうりょういきめい		0	0	title-domain-name
+名目転送速度	めいもくてんそうそくど		0	0	nominal transfer rate
+命名機関	めいめいきかん		0	0	naming-authority
+命名規則	めいめいきそく		0	0	naming rule
+命名副領域	めいめいふくりょういき		0	0	naming-subdomain
+命名方法引数	めいめいほうほうひきすう		0	0	naming rules parameter
+命名領域	めいめいりょういき		0	0	naming domain
+命令アドレスレジスタ	めいれいアドレスレジスタ		0	0	instruction address register; program register; instruction pointer register
+命令コード	めいれいコード		0	0	Operation Code; opcode
+命令サイクル	めいれいサイクル		0	0	instruction cycle
+命令セット	めいれいセット		0	0	instruction set
+命令セットアーキテクチャ	めいれいセットアーキテクチャ		0	0	instruction set architecture
+命令ポインタレジスタ	めいれいポインタレジスタ		0	0	instruction address register; program register; instruction pointer register
+命令レジスタ	めいれいレジスタ		0	0	instruction register
+命令形式	めいれいけいしき		0	0	instruction format
+命令再試行	めいれいさいしこう		0	0	instruction execution retry
+命令実行段階	めいれいじっこうだんかい		0	0	execution cycle
+命令取り出しサイクル	めいれいとりだしサイクル		0	0	fetch cycle
+命令取出し段階	めいれいとりだしだんかい		0	0	instruction fetch cycle
+命令制御ユニット	めいれいせいぎょユニット		0	0	instruction control unit
+明確化	めいかくか		0	0	clarification; definition
+明示アドレシング	めいじアドレシング		0	0	explicit addressing
+明示アドレス指定	めいじアドレスしてい		0	0	explicit addressing
+明示的引用仕様	めいじてきいんようしよう		0	0	explicit interface
+明示的並列命令コンピューティング技術	めいじてきへいれつめいれいコンピューティングぎじゅつ		0	0	Explicitly Parallel Instruction Computing; EPIC
+明示内容参照	めいじないようさんしょう		0	0	explicit content reference
+明示範囲符	めいじはんいふ		0	0	explicit scope terminator
+明示番地指定	めいじばんちしてい		0	0	explicit addressing
+明示表現	めいじひょうげん		0	0	explicit expression
+明示変換	めいじへんかん		0	0	explicit conversion
+明示連結	めいじれんけつ		0	0	explicit link (process definition)
+明示輻輳通知	めいじふくそうつうち		0	0	explicit congestion notification
+面オクテット	めんオクテット		0	0	plane octet
+要求モード	ようきゅうモード		0	0	request mode
+要求時ページング	ようきゅうじページング		0	0	on-demand paging
+要求側	ようきゅうがわ		0	0	requester; requesting SS user
+要求側ＳＳ利用者	ようきゅうがわエスエスりようしゃ		0	0	requester; requesting SS user
+要求側アソシエーション制御プロトコル機械	ようきゅうがわアソシエーションせいぎょプロトコルきかい		0	0	requesting Association Control Protocol Machine
+要求側遠隔操作プロトコル機械	ようきゅうがわえんかくそうさプロトコルきかい		0	0	requesting-remote-operation-protocol-machine
+要求分解	ようきゅうぶんかい		0	0	request decomposition
+要求分析	ようきゅうぶんせき		0	0	requirements analysis
+要素ポインタ	ようそポインタ		0	0	element pointer
+要素位置	ようそいち		0	0	element position
+要素型	ようそがた		0	0	element type
+要素型引数	ようそがたひきすう		0	0	element type parameter
+要素型定義	ようそがたていぎ		0	0	element type definition
+要素構造	ようそこうぞう		0	0	element structure
+要素参照リスト	ようそさんしょうリスト		0	0	element reference list
+要素種別	ようそしゅべつ		0	0	element type
+要素集合	ようそしゅうごう		0	0	element set
+要素数	ようそすう		0	0	number of elements (e.g. in a matrix)
+要素宣言	ようそせんげん		0	0	element declaration
+要素別処理	ようそべつしょり		0	0	elemental
+要望クラス	ようぼうクラス		0	0	preferred class
+免疫源	めんえきげん		0	0	immunogen
+メモリ不足	メモリぶそく		0	0	low memory
+町石;丁石	ちょういし		0	0	roadside stone distance indicators placed at intervals of one chō (approx. 109 meters)
+	メールニュース;メール・ニュース		0	0	email newsletter
+目が黒いうち	めがくろいうち		0	0	while alive (e.g. I won't allow ... while I'm alive)
+	メタボ		0	0	metabolic syndrome|overweight
+	メタボリックシンドローム;メタボリック・シンドローム		0	0	metabolic syndrome
+威張りん坊	いばりんぼう;いばりんぼ;えばりんぼ;えばりんぼう		0	1	boaster; braggart; bossy person; overbearing person
+	メタボゾーン		0	0	danger zone for developing metabolic syndrome
+目に入ってくる;目に入って来る	めにはいってくる	k	0	0	to come into view
+目に入る	めにはいる	5	0	0	to catch sight of; to come into view; to happen to see
+老人性白内障	ろうじんせいはくないしょう		0	0	senile cataract
+目付	めつけ		0	0	censor; overseer; inspector (Edo period)
+メラネシア人	メラネシアじん		0	0	Melanesian (people)
+	メディケイド;メディケード		0	0	Medicaid
+名産地	めいさんち		0	0	location famous for production of something (usually food)
+	メモカ		0	0	memory card
+目にする	めにする	s	0	0	to see; to witness; to observe; to catch sight of
+目が見える	めがみえる	1	0	0	to be able to see (oft. used in the negative)
+突抜忍冬	つきぬきにんどう;ツキヌキニンドウ		0	1	trumpet honeysuckle; Lonicera sempervirens
+皀莢;皁莢	さいかち;サイカチ		0	1	honey locust (Gleditsia japonica)
+面目を失う	めんぼくをうしなう	5	0	0	to lose face; to disgrace oneself
+威信にかかわる;威信に関わる	いしんにかかわる	5	0	0	to affect someone's prestige; to be beneath one's dignity
+面布	めんぷ		0	0	veil (beekeeping, apiculture)
+名門大学	めいもんだいがく		0	0	prestigious university
+送信所	そうしんじょ		0	0	transmitting station (e.g. for TV)
+企業法務部	きぎょうほうむぶ		0	0	corporate legal office; corporate law office; corporate legal department
+送迎デッキ	そうげいデッキ		0	0	observation deck (e.g. at an airport)
+	メリケンサック;メリケン・サック		0	0	knuckle dusters; brass knuckles
+	メリスマ		0	0	melisma
+メリハリの利いた;めりはりの利いた	めりはりのきいた=めりはりの利いた;メリハリのきいた=メリハリの利いた		0	0	explicit; clear; unambiguous; meaningful
+メリハリを利かせた;めりはりを利かせた	メリハリをきかせた=メリハリを利かせた;めりはりをきかせた=めりはりを利かせた		0	0	explicit; clear; unambiguous; meaningful
+女子	めこ;メコ		0	1	girl
+メコ筋	メコすじ;メコスジ		0	1	camel toe (i.e. female genitals visible through tight clothing)
+謁す	えっす	5	0	0	to have an audience with
+要す	ようす	5	0	0	to need; to require; to take; to demand
+綿作	めんさく;わたさく		0	0	cotton production
+漁す	ぎょす	5	0	0	to lust for a woman
+	メープル;メイプル		0	0	maple|maple syrup
+丁寧体	ていねいたい		0	0	polite style; polite Japanese
+	メインシリーズ;メイン・シリーズ		0	0	main series
+目貫;目貫き	めぬき		0	0	sword hilt; decorative hilt
+送付状	そうふじょう		0	0	cover letter; covering letter
+メンチを切る	メンチをきる	5	0	0	to stare at; to glare at
+威圧感	いあつかん		0	0	intimidating air; sense of intimidation
+	メーティングコール		0	0	mating call
+躁状態	そうじょうたい		0	0	manic state
+碁敵	ごがたき		0	0	rival in (the game of) go
+老人福祉施設	ろうじんふくししせつ		0	0	nursing home; welfare facility for the elderly
+目が出る	めがでる	1	0	0	to have luck on one's side; to get lucky|to have one's eyes bulge out of one's head (with surprise)
+目処が立つ;めどが立つ;メドが立つ;目途が立つ;目処がたつ;目途がたつ	めどがたつ=目処が立つ,めどが立つ,目途が立つ,目処がたつ,目途がたつ;メドがたつ=メドが立つ	5	0	0	the prospects look brighter; there is hope of accomplishing (something)
+目明き千人盲千人	めあきせんにんめくらせんにん		0	0	some are wise and some are otherwise; one thousand with their eyes open; one thousand blind
+いらざるお世話;要らざるお世話;要らざる御世話	いらざるおせわ		0	0	that's none of your business
+老いては子に従え	おいてはこにしたがえ		0	0	be guided by your children when you are old
+目を配る	めをくばる	5	0	0	to keep an eye on; to keep a watchful eye on
+目力	めぢから;めじから		0	0	strong impression conveyed by one's eyes; eyes that convey a strong sense of purpose
+銘じる	めいじる	1	0	0	to stamp; to engrave; to inscribe
+銘ずる	めいずる	1	0	0	to stamp; to engrave; to inscribe
+銘する	めいする	s	0	0	to stamp; to engrave; to inscribe
+目を奪われる	めをうばわれる	1	0	0	to be captivated (visually)
+縁がある	えんがある		0	0	to be fated to; be linked by fate
+縁を結ぶ	えんをむすぶ	5	0	0	to become related (through marriage, adoption, etc.)|to form a connection (with Buddha)
+禁欲主義教育	きんよくしゅぎきょういく		0	0	abstinence-only sex education
+目処がつく;目処が付く	めどがつく	5	0	0	to be in sight (e.g. a resolution); to have a clear idea; to have bright prospects
+迷路炎	めいじえん		0	0	labyrinthitis
+	メチオニン		0	0	methionine
+禁煙パイプ	きんえんパイプ		0	0	artificial cigarette used to avoid smoking
+突合せ継手;突き合わせ継手;突き合わせ継ぎ手	つきあわせつぎて		0	0	butt joint
+省あって国なし	しょうあってくになし		0	0	each ministry thinks only of its own good, but not of the good of the country; when there are ministries, there is no country
+メリヤス接ぎ	メリヤスはぎ		0	1	kitchener stitch (knitting)
+迷惑の受身;迷惑の受け身	めいわくのうけみ		0	0	suffering passive
+	メープルシロップ;メープル・シロップ		0	0	maple syrup
+丁合い;丁合	ちょうあい		0	0	collation of sections (bookbinding); gathering
+メタン細菌	メタンさいきん		0	0	methanogen
+送り人	おくりびと		0	0	person who sees someone else off (e.g. at the airport)
+突沸	とっぷつ		0	0	explosive boil (after a liquid has been heated to its boiling point); bumping
+突然目	とつぜんめ		0	0	somewhat sudden
+老化防止剤	ろうかぼうしざい		0	0	age resister; antioxidant
+メモ魔	メモま		0	0	compulsive note-taker
+突厥	とっけつ		0	0	Gokturks; Sky Turks; Tujue; (powerful Turkic confederation from medieval Inner Asia)
+飯椀;飯碗	めしわん		0	0	bowl used for serving rice
+禁じ箸	きんじばし		0	0	things prohibited by chopstick etiquette
+芽茶	めちゃ		0	0	coarse broken tea leaves and buds generated during the sifting process
+雌蛭木	めひるぎ;メヒルギ		0	1	Kandelia obovata (species of mangrove)
+	メディカルチェック;メディカル・チェック		0	0	medical checkup
+	メンター		0	0	mentor|mentoring
+ベンケイソウ科;弁慶草科	ベンケイソウか=ベンケイソウ科;べんけいそうか=弁慶草科		0	0	Crassulaceae (plant family)
+雌の万年草	めのまんねんぐさ;メノマンネングサ		0	1	Sedum rupifragum (species of stonecrop)
+突撃砲	とつげきほう		0	0	assault gun
+メタ倫理学	メタりんりがく		0	0	meta-ethics
+企業倫理	きぎょうりんり		0	0	corporate ethics
+面壁九年	めんぺきくねん		0	0	facing a wall for nine years in meditation (by Bodhidharma at Shaolin Temple)
+	メークドラマ;メーク・ドラマ		0	0	dramatic finish
+巡り巡って	めぐりめぐって		0	0	(after) bouncing around from one place to the next
+目が高い;目がたかい	めがたかい	i	0	0	having an expert eye; having a discerning eye
+目の高い	めのたかい	i	0	0	having an expert eye
+	めためた		0	0	beyond repair
+	メトロセクシャル		0	0	metrosexual
+眼梶木;眼旗魚;目旗魚;目梶木	めかじき;メカジキ		0	1	swordfish (Xiphias gladius); broadbill
+	メールシュート;メール・シュート		0	0	mail chute
+	メーンデッキ;メーン・デッキ		0	0	main deck
+	メーンメモリー;メーン・メモリー		0	0	main memory
+	メーンシャフト;メーン・シャフト		0	0	main shaft
+	メーンスタジアム;メーン・スタジアム		0	0	main stadium
+	メーンフレーム		0	0	mainframe
+	メーンマスト		0	0	mainmast
+	メジャートーナメント;メジャー・トーナメント		0	0	major tournament
+	メアンダー		0	0	meander
+	メガエレクトロンボルト		0	0	megaelectron volt
+	メルティングポット;メルティング・ポット		0	0	melting pot
+	メンヒル		0	0	menhir
+	メンタルリハーサル;メンタル・リハーサル		0	0	mental rehearsal
+	メンタリズム		0	0	mentalism
+	メッシュデータ;メッシュ・データ		0	0	mesh data
+	メッセンジャーボーイ;メッセンジャー・ボーイ		0	0	messenger boy
+	メタセンター		0	0	metacenter (e.g. of a ship); metacentre
+	メチルオレンジ;メチル・オレンジ		0	0	methyl orange
+	メチレンブルー;メチレン・ブルー		0	0	methylene blue
+	メゾチント;メゾティント		0	0	mezzotint
+	ミンチボール;メンチボール;ミンチ・ボール;メンチ・ボール		0	0	meatball
+	メース		0	0	mace
+	メディカルエレクトロニクス;メディカル・エレクトロニクス		0	0	medical electronics
+	メディカル		0	0	medical
+	メガロパ		0	0	megalopa (larval stage); megalops
+	メガストラクチャー		0	0	megastructure
+	メグオーム		0	0	megohm; megaohm
+	メラノサイト		0	0	melanocyte
+	メラノーマ		0	0	melanoma
+	メリライト		0	0	melilite
+	メロー		0	0	mellow
+	メモリアルパーク;メモリアル・パーク		0	0	memorial park
+	メニスカス		0	0	meniscus
+	メルカプタン		0	0	mercaptan
+	メロゴニー		0	0	merogony
+	メゾスコピック		0	0	mesoscopic
+	メスティーソ;メスティソ;メスチゾ;メスティゾ		0	0	mestizo
+	メタルフォーム;メタル・フォーム		0	0	metal form
+	メタルラス;メタル・ラス		0	0	metal lath
+	メタロセン		0	0	metallocene
+	メタゾエア		0	0	metazoea
+	メチシリン		0	0	methicillin
+	メチルエーテル;メチル・エーテル		0	0	methyl ether
+	メゾ		0	0	mezzo
+	メードインジャパン;メード・イン・ジャパン		0	0	made in Japan
+免疫機構	めんえききこう		0	0	immune system
+	メイヤー		0	0	mayor
+	メガロサウルス		0	0	megalosaurus; megalosaur
+	メスカル		0	0	mescal
+	メスシリンダー		0	0	measuring cylinder; graduated cylinder
+	メドック		0	0	Medoc (wine)
+	メプロバメート		0	0	meprobamate
+	メメントモリ;メメント・モリ		0	0	memento mori
+メモ帳	メモちょう		3	0	memo book; memo pad; notebook; notepad
+	メリディアン		0	0	meridian
+	メルバトースト;メルバ・トースト		0	0	Melba toast
+メンデル集団	メンデルしゅうだん		0	0	Mendelian population
+老年期	ろうねんき		0	0	old age
+持たざる	もたざる		0	0	have-not
+持てる者と持たざる者;持てるものと持たざるもの	もてるものともたざるもの		0	0	haves and have-nots
+目板	めいた		0	0	panel strip; butt strap; batten; fishplate
+目溢れ;目こぼれ	めこぼれ		0	0	overlooking; something overlooked
+目に見えて	めにみえて		0	0	visibly; noticeably; remarkably
+面と向かう	めんとむかう	5	1	0	to meet face-to-face
+免疫賦活剤	めんえきふかつざい		0	0	immunostimulant; immunostimulator
+免疫原性	めんえきげんせい		0	0	immunogenicity
+滅失	めっしつ		0	0	destruction; ruination
+迷霧	めいむ		0	0	dense fog
+明証	めいしょう		0	0	proof; evidence; corroboration
+明順応	めいじゅんのう		0	0	light adaptation
+明渠	めいきょ		0	0	open ditch
+企業実体	きぎょうじったい		0	0	business entity; accounting entity
+縁起が悪い	えんぎがわるい		0	0	of bad omen; ill augur; boding evil; bad fortune
+縁起が良い;縁起がよい	えんぎがよい	i	0	0	of good omen; augur well (for); boding well for; good fortune
+名誉革命	めいよかくめい		0	0	Glorious Revolution (1688-1689)
+メガラ学派	メガラがくは		0	0	Megarian school (of philosophy)
+弁え;辨え	わきまえ		0	1	discernment; discretion|knowledge; understanding; sense
+弁事	べんじ		0	0	clerical work
+明治期	めいじき		0	0	Meiji period
+封じ込め	ふうじこめ		0	0	containment
+持続陰性化率	じぞくいんせいかりつ		0	0	sustained virological response; SVR
+縁覚	えんがく		0	0	pratyekabuddha (one who achieves enlightenment without a teacher)
+	メロンパン;メロン・パン		0	0	melon bread; half-melon shaped bun, flavored with artificial melon
+	メープルシュガー;メープル・シュガー		0	0	maple sugar
+	メープルバター;メープル・バター		0	0	maple butter
+	メティス		0	0	Métis
+老鳥	ろうちょう		0	0	old bird
+弁証法神学	べんしょうほうしんがく		0	0	dialectical theology
+老成る	ませる;マセる	1	0	1	to be precocious; to be mature for one's age; to seem grown-up; to seem mature
+弁護士道徳	べんごしどうとく		0	0	legal ethics
+明暗を分ける	めいあんをわける	1	0	0	to decide the outcome (e.g. game)|to be very different; to be sharply contrasted
+漁り猫	すなどりねこ;スナドリネコ		0	1	fishing cat (Prionailurus viverrinus)
+漁り;漁	すなどり		0	0	fishing; collecting shells|fisherman
+見す;看す	めす	5	0	0	to rule; to govern
+召される	めされる	1	0	0	to do|to eat; to drink|to put on; to wear|to buy|to ride
+丁香	ちょうこう		0	0	clove (Syzygium aromaticum)
+省スペース	しょうスペース		0	0	space-saving
+目交ぜ	めまぜ		0	0	winking
+目がとまる;目が留まる	めがとまる	5	0	0	to have one's eye caught on something; to have one's attention drawn to something
+芽出し	めだし		0	0	sprouting; sprout
+送電網	そうでんもう		0	0	electricity supply network; transmission network; power grid
+	メチルアルモキサン		0	0	methyl aluminoxane; MAO
+	メガネゴンベ		0	0	arc-eye hawkfish (Paracirrhites arcatus)
+持将棋	じしょうぎ		0	0	drawn game; impasse
+目のやり場;目の遣り場	めのやりば		0	0	place to look (esp. when averting one's eyes)
+名剣	めいけん		0	0	famous sword; excellent sword
+要督促	ようとくそく		0	0	necessary reminder
+名宝	めいほう		0	0	famous treasure; noted treasure
+	メソード		0	0	method
+封止	ふうし		0	0	sealing; seal
+名詞止め;名詞止	めいしどめ		0	0	ending a sentence with a noun
+	メロンバタフライフィッシュ;レッドフィンバタフライフィッシュ		0	0	Melon butterflyfish (Chaetodon trifasciatus); Redfin butterflyfish; three-banded coralfish; lineated butterflyfish
+	メキシカンホグフィッシュ;メキシカンホッグフィッシュ;メキシカン・ホグフィッシュ;メキシカン・ホッグフィッシュ		0	0	Mexican hogfish (Bodianus diplotaenia)
+持続可能な開発	じぞくかのうなかいはつ		0	0	sustainable development
+	めりめり		0	0	splintering or cracking (e.g. in a strong wind)
+	メガネベニハゼ		0	0	redface dwarfgoby (Trimma benjamini, species found in the Western Pacific); ring-eye pygmy-goby
+	メガマウスザメ		0	0	megamouth shark (Megachasma pelagios)
+	メガネクロハギ		0	0	whitecheek surgeonfish (Acanthurus nigricans, species of tang from the Eastern Indian and Pacific Oceans)
+メクラウナギ科	メクラウナギか		0	0	Myxinidae; family of hagfish
+	メキシコヤツメ		0	0	Mexican lamprey (Lampetra spadicea)
+	メキシコネコザメ		0	0	Mexican hornshark (Heterodontus mexicanus, found in the Eastern Pacific)
+メガマウスザメ属	メガマウスザメぞく		0	0	Megachasma (sole genus of the rare deep water megamouth shark in the family Megachasmidae)
+メガマウス科	メガマウスか		0	0	Megachasmidae; family whose sole member is the rare deep water megamouth shark
+メジロザメ科	メジロザメか		0	0	Carcharhinidae; family of migratory live-bearing requiem sharks
+メジロザメ属	メジロザメぞく		0	0	Carcharhinus (the type genus of the requiem shark family Carcharhinidae)
+目白鮫	めじろざめ;メジロザメ		0	1	sandbar shark (Carcharhinus plumbeus)
+メモ用紙	メモようし		0	0	memo pad
+	メイキュウサザナミハギ		0	0	chevron tang (Ctenochaetus hawaiiensis, species of bristletooth tang from the Pacific); black surgeonfish; Hawaiian kole; Hawaiian surgeonfish
+飯落ち	めしおち		0	0	dropping off-line to eat
+	メイドバイ;メイド・バイ		0	0	made by
+	メジャーリーガー;メジャー・リーガー		0	0	major leaguer; major league player
+	メルテンスオオトカゲ;メルテンスモニター		0	0	Mertens' water monitor (Varanus mertensi, species of carnivorous monitor lizard found in northern Australia)
+綿服	めんぷく		0	0	cotton garment; clothes made out of cotton
+丁卯	ひのとう;ていぼう		0	0	Fire Rabbit (4th year of the sexagenary cycle, e.g. 1927, 1987, 2047)
+丁丑	ひのとのうし;ていちゅう		0	0	Fire Ox (14th year of the sexagenary cycle, e.g. 1937, 1997, 2057)
+丁未	ひのとひつじ;ていび		0	0	Fire Sheep (44th year of the sexagenary cycle, e.g. 1907, 1967, 2027)
+丁巳	ひのとみ;ていし		0	0	Fire Snake (54th year of the sexagenary cycle, e.g. 1917, 1977, 2037)
+面格子	めんごうし		0	0	window grate; window grating
+銘々盆;銘銘盆	めいめいぼん		0	0	type of tray to serve sweets individually
+送迎車	そうげいしゃ		0	0	courtesy car (e.g. at a hotel)
+恵みの雨	めぐみのあめ		0	0	welcome rain; merciful rain; blessed rain; rain after a long dry period
+縁もゆかりもない	えんもゆかりもない		0	0	having no relation with whatsoever; having nothing to do with; alien
+	メテオロイド		0	0	meteoroid
+迷光	めいこう		0	0	stray light
+目を楽しませる	めをたのしませる	1	0	0	to be pleasure to the eye; to delight the eye; to please the eye; to feast one's eyes on
+目を凝らす;目をこらす	めをこらす	5	0	0	to strain one's eyes; to look closely; to stare at
+目の保養	めのほよう		0	0	feast for one's eyes
+目の正月	めのしょうがつ		0	0	feast for one's eyes; sight as pleasing as the New Year
+老婢	ろうひ		0	0	old housemaid; old female servant
+目端が利く;目端がきく	めはしがきく	5	0	0	to be quick-witted; to be tactful; to be sensible
+妾奉公;めかけ奉公	めかけぼうこう		0	0	serving as a concubine
+弁財船;弁才船	べざいせん;べんざいせん		0	0	large Japanese junk
+弁才;弁財	べざい;べんざい		0	0	large Japanese junk
+馬道	めどう;めんどう;めど;うまみち		0	0	long roofed passageway (originally having an earthen floor and used as a bridle path)
+瞑色;冥色	めいしょく		0	0	evening twilight
+瞑する	めいする	s	0	0	to close one's eyes; to sleep|to rest in peace
+目串	めぐし		0	0	suspicions; guess
+女君;妻君	めぎみ		0	0	someone else's daughter|one's wife
+面開発	めんかいはつ		0	0	large-scale housing and lifestyle development project
+面晤	めんご		0	0	face-to-face conversation; interview
+老媼	ろうおう		0	0	old woman
+命数法	めいすうほう		0	0	numeration system
+縅;威	おどし		0	0	leather strap binding the plates of traditional Japanese armor (armour)
+瞑す	めいす		0	0	to close one's eyes; to sleep|to rest in peace
+威	い		0	0	power; authority; might; influence
+飯炊き女	めしたきおんな		0	0	female cook; kitchenmaid
+突き立つ	つきたつ	5	0	0	to pierce through; to stand (of something sharp or pointy); to thrust (up)
+持仏	じぶつ		0	0	one's own Buddha statue
+持佛堂	じぶつどう		0	0	hall or room where a private Buddha statue or ancestor tablets are kept
+メートル馬力	メートルばりき		0	0	metric horsepower (approx. 735W); PS
+飯茶碗	めしぢゃわん		0	0	rice bowl
+飯を盛る	めしをもる	5	0	0	to serve rice in a bowl
+酩酊者	めいていしゃ		0	0	drunkard; reveller
+飯盛女;飯盛り女	めしもりおんな		0	0	maid at an inn who served clients and worked as a prostitute (Edo period)
+飯売女	めしうりおんな		0	0	maid at an inn who served clients and worked as a prostitute (Edo period)
+名実相伴う	めいじつあいともなう	5	0	0	to be true to one's name; to live up to one's reputation
+弁当包み;弁当つつみ;弁当づつみ	べんとうつつみ=弁当包み,弁当つつみ;べんとうづつみ=弁当包み,弁当づつみ		0	0	lunch package
+送配	そうはい		0	0	distribution (e.g. power, water, etc.)
+弁当を使う	べんとうをつかう	5	0	0	to eat a boxed lunch
+面桶	めんつう;めんつ		0	0	round box for apportioning individual rice servings
+持ち運び;持運び	もちはこび		0	0	carrying
+送り犬	おくりいぬ		0	0	dog apparition; fantastic dog-like creature
+素本;麁本	すほん=素本;そほん		0	0	Chinese classic without reading aids; book without reading aids
+	メタドン		0	0	methadone
+雌日芝;女日芝	めひしば;メヒシバ		0	1	southern crabgrass (Digitaria ciliaris)
+目の付け所;目のつけどころ;目の付けどころ	めのつけどころ		0	0	focus of one's attention; what one is looking for; viewpoint; point one is trying to make
+迷走台風	めいそうたいふう		0	0	stray typhoon (i.e. one with an irregular path)
+鳴き鳥;鳴鳥	なきどり;めいちょう=鳴鳥		0	0	songbird; bird with a beautiful song
+目にしみる;目に染みる	めにしみる	1	0	0	to sting one's eyes; to make one's eyes smart
+企業有地	きぎょうゆうち		0	0	commercially owned land
+要約者	ようやくしゃ		0	0	promisee
+目を丸くする;目をまるくする	めをまるくする	s	0	0	to stare in wonder; to be amazed
+面角	めんかく		0	0	face angle
+目鬘	めかずら		0	0	simple paper mask
+弁説	べんぜつ		0	0	dialectic demonstration; display of skill in explanation
+老人福祉	ろうじんふくし		3	0	welfare for the aged
+要塞都市	ようさいとし		0	0	fortified city; bastide
+名物料理	めいぶつりょうり		0	0	local specialty; local special dish
+粗言;麁言	そげん;そごん		0	0	rude word; inappropriate word; coarse language
+老人性痴呆症	ろうじんせいちほうしょう		0	0	senile dementia
+丁幾	チンキ		0	1	tincture
+メソ対流系	メソたいりゅうけい		0	0	mesoscale convective system; MCS
+	メルロー;メルロ		0	0	Merlot (wine grape variety)
+丁銀;挺銀	ちょうぎん		0	0	Edo period silver coin shaped like a sea cucumber
+省略符号	しょうりゃくふごう		0	0	ellipsis points (e.g. ...); suspension points; apostrophe
+目を光らす	めをひからす	5	0	0	to keep a watchful eye on
+目を光らせる	めをひからせる	1	0	0	to keep a watchful eye on
+メスが入る	メスがいる	5	0	0	to operate; to clean up; to inquire (into); to take drastic measures
+企画力	きかくりょく		0	0	ability to make plans; planning ability
+メキシコ革命	メキシコかくめい		0	0	Mexican Revolution (1910)
+企業活動	きぎょうかつどう		0	0	corporate activities; business operations
+企業間	きぎょうかん		0	0	business-to-business; inter-business; inter-enterprise; B2B
+ＭＥＴＩ	メティ		0	0	Ministry of Economy, Trade and Industry; METI
+禁帯出	きんたいしゅつ		0	0	for reference only; in-library use only; not for loan
+眼鏡黐之魚	めがねもちのうお;メガネモチノウオ		0	1	humphead wrasse (Cheilinus undulatus); Napoleon wrasse; Napoleonfish; Maori wrasse
+女鯒	めごち;メゴチ		0	1	big-eyed flathead (Suggrundus meerdervoortii)
+	メガロドン		0	0	megalodon (extinct species of huge shark)
+	メチニス		0	0	silver dollar (Metynnis hypsauchen)
+迷信深い	めいしんぶかい	i	0	0	superstitious
+面接者	めんせつしゃ		0	0	interviewer|interviewee
+面接受験者	めんせつじゅけんしゃ		0	0	interviewee
+面接試験官	めんせつしけんかん		0	0	interviewer
+面接時間	めんせつじかん		0	0	hours for interviews
+名水	めいすい		0	0	famous mineral water; famous spring; famous river
+企業競争	きぎょうきょうそう		0	0	business competition; corporate competition
+企業競争力	きぎょうきょうそうりょく		0	0	business competitiveness; corporate competitiveness
+メソポタミア文明	メソポタミアぶんめい		0	0	Mesopotamian civilization (civilisation)
+目の敵にする;目の仇にする;目のかたきにする	めのかたきにする	s	0	0	to hate the very sight of; to hold a grudge against; to treat like an enemy; to bear constant enmity
+名選手	めいせんしゅ		0	0	great player; star player
+命令系統	めいれいけいとう		0	0	chain of command; line of command; command structure; command system
+冥護	みょうご;めいご		0	0	secret aid by the gods
+躁転	そうてん		0	0	manic switch; entering a manic episode; becoming manic; cycle
+企画者	きかくしゃ		0	0	(event) planner; (event, meeting) organizer; producer
+持ち添える;持添える	もちそえる	1	0	0	to hold an additional item in one's hand|to use an additional hand to hold
+突き棒	つきぼう		0	0	ramrod; rammer; ram; tamping rod|(cattle) prod; goad
+目を輝かす	めをかがやかす	5	0	0	eyes sparkling; with shining eyes; for one's eyes to gleam
+名石	めいせき		0	0	famous jewel; exquisite stone
+舁く	かく	5	0	0	to carry on one's shoulders (esp. of two or more people carrying a palanquin, etc.)
+送水口	そうすいこう		0	0	water supply pipe inlet/outlet (esp. on standpipes and dry risers)
+目付柱	めつけばしら		0	0	downstage right pillar (on a noh stage) used as a positioning guidepost for actors
+老人介護	ろうじんかいご		0	0	care for the aged; elderly care; aged care
+禁煙外来	きんえんがいらい		0	0	smoking cessation clinic; smoking cessation outpatient services
+瞑想法	めいそうほう		0	0	meditation method; contemplation technique
+名物男	めいぶつおとこ		0	0	popular figure; outstanding person; well-known person; lion
+滅菌剤	めっきんざい		0	0	sterilant; sterilizer; sterilizing agent
+突起物	とっきぶつ		0	0	protuberance; protruding object; umbo
+企業マインド	きぎょうマインド		0	0	business confidence; business sentiment; corporate sentiment
+目付ける	めっける	1	0	0	to discover; to find
+めった刺し;滅多刺し	めったざし		0	0	stabbing repeatedly
+名詞抱合	めいしほうごう		0	0	noun incorporation
+メンデル説	メンデルせつ		0	0	Mendelism
+持ち合い株;持合い株	もちあいかぶ		0	0	cross-held shares; cross-holdings
+	メタアナリシス		0	0	meta-analysis
+メタ分析	メタぶんせき		0	0	meta-analysis
+目安箱	めやすばこ		0	0	suggestion box; comment box
+女木;雌木	めぎ		0	0	female plant (esp. a woody plant); gynoecious plant|indented part of a wooden joint (in construction)
+持ち票	もちひょう		0	0	vote-assignment; assigning votes (e.g. to UN member countries)
+冥土の土産;冥途の土産;冥土のみやげ;冥途のみやげ	めいどのみやげ		0	0	pleasant memory to take to the afterlife; good memory; something that makes one feel one can die in peace
+突っ返す	つっかえす	5	0	0	to deal a blow in return; to hit back; to punch back|to reject; to send back
+企業短期経済観測調査	きぎょうたんきけいざいかんそくちょうさ		0	0	the Bank of Japan's quarterly Short-term Economic Survey of Principal Enterprise in Japan; Tankan survey
+丁重語	ていちょうご		0	0	courteous language (i.e. humble language in which an action or object is not directed toward the listener or a third party)
+目をかすめる;目を掠める	めをかすめる	1	0	0	to do in secret
+目の色を変える	めのいろをかえる	1	0	0	to be in a tizzy; to be in a frenzy; to have one's eyes light up; to have a different look in one's eyes
+	メスピペット		0	0	measuring pipette; measuring pipet
+	メスフラスコ		0	0	volumetric flask; measuring flask
+面倒くさがり;面倒臭がり	めんどくさがり;めんどうくさがり		0	0	tending to find things bothersome; person who tends to find things bothersome
+老人性認知症	ろうじんせいにんちしょう		0	0	senile dementia
+メビウスの輪	メビウスのわ		0	0	Möbius strip; Moebius strip
+省エネ対策	しょうエネたいさく		0	0	energy-saving measures; energy-saving strategy
+眼鏡梟	めがねふくろう;メガネフクロウ		0	1	spectacled owl (Pulsatrix perspicillata)
+老人問題	ろうじんもんだい		0	0	problems of the elderly|problems of an aging society
+名橋	めいきょう		0	0	famous bridge; masterpiece of a bridge
+梁成	はりせい		0	0	height of a beam; beam as measured from top to bottom
+目を閉じる;目をとじる	めをとじる	1	0	0	to close one's eyes; to lower one's eyelids; to shut one's eyes|to die; to breathe one's last
+目が三角になる	めがさんかくになる	5	0	0	to look daggers at somebody
+冥々のうち;冥々の裡;冥冥の裡	めいめいのうち		0	0	unawares; before one is aware
+威霊	いれい		0	0	powerful spirit|power of the emperor
+	メタルハイドライド		0	0	metal hydride
+メタン菌	メタンきん		0	0	methanogen
+メタン生成菌	メタンせいせいきん		0	0	methanogen
+送粉者	そうふんしゃ		0	0	pollinator
+名局	めいきょく		0	0	famous game (of go, shogi, etc.)
+めはり寿司;目張り寿司;目張り鮨;目張り鮓	めはりずし		0	0	rice ball wrapped in pickled leaf mustard greens
+碁盤目状	ごばんめじょう		0	0	tessellated; grid-shaped; grid-like
+碁盤目	ごばんめ		0	0	square (on a go board); grid
+要相談	ようそうだん		0	0	negotiable; further discussion needed
+メイド喫茶;メード喫茶	メイドきっさ=メイド喫茶;メードきっさ=メード喫茶		0	0	maid cafe; cafe with waitresses dressed in cute maid costumes
+メビウス芳香族性	メビウスほうこうぞくせい		0	0	Möbius aromaticity
+老梅	ろうばい		0	0	old plum tree
+雌刈萱	めがるかや;メガルカヤ		0	1	Themeda triandra var. japonica (variety of kangaroo grass)
+名誉白人	めいよはくじん		0	0	honorary white (non-white person, including the Japanese, that were given certain privileges during the apartheid regime of South Africa); honorary whites
+目尻を下げる	めじりをさげる	1	0	0	to look happy; to look pleased|to make eyes at (someone); to ogle
+メーキャップ化粧品	メーキャップけしょうひん		0	0	makeup products; cosmetics
+漁業水域	ぎょぎょうすいいき		0	0	fishing zone; fishery waters
+梁歯目	りょうしもく		0	0	Docodonta
+メガネザル下目	メガネザルかもく		0	0	Tarsiiformes; infraorder containing the tarsiers
+メガネザル科	メガネザルか		0	0	Tarsiidae (tarsier family)
+メガネザル属	メガネザルぞく		0	0	Tarsius; genus of tarsiers
+老人斑	ろうじんはん		0	0	senile plaque; neuritic plaque; senile druse
+メラーマングース属	メラーマングースぞく		0	0	Rhynchogale; genus containing Meller's mongoose
+	メラーマングース;メラー・マングース		0	0	Meller's mongoose (Rhynchogale melleri)
+弁護士法	べんごしほう		0	0	Attorneys-at-Law Act; Lawyer Act
+弁蓋部	べんがいぶ		0	0	pars opercularis; orbital part of inferior frontal gyrus
+命名権	めいめいけん		0	0	naming rights
+漁舟	ぎょしゅう		0	0	small fishing boat; fishing smack
+メソニクス目	メソニクスもく		0	0	Mesonychia; extinct order of carnivorous even-toed ungulates
+征する	せいする	s	0	0	to conquer; to subjugate; to overcome
+	メシウマ;めしうま		0	0	schadenfreude; pleasure derived from the misfortunes of others
+禁煙補助薬	きんえんほじょやく		0	0	quit-smoking drug; smoking-cessation aid; stop-smoking medication
+老人語	ろうじんご		0	0	old people's talk; sociolect of the elderly
+鳴嚢	めいのう		0	0	vocal sac (on frog)
+要領がいい	ようりょうがいい	i	0	0	knowing how to swim with the tide; being good at dealing with things
+送迎会	そうげいかい		0	0	welcome and sending off party
+名様	めいさま		0	0	counter for people (usu. seating, reservations and such)
+漁業協同組合	ぎょぎょうきょうどうくみあい		0	0	fishery cooperative association; fisherman's cooperative association
+メトロポリスヘイスティングス法;メトロポリス・ヘイスティングス法	メトロポリスヘイスティングスほう		0	0	Metropolis-Hastings algorithm
+迷言	めいげん		0	0	meaningless or stupid turn of phrase that at first glance resembles a wise saying; silly saying; nonsensical proverb
+メイラード反応	メイラードはんのう		0	0	Maillard reaction
+	メディアプレーヤー;メディア・プレーヤー		0	0	Media Player
+メキシコジムグリガエル科	メキシコジムグリガエルか		0	0	Rhinophrynidae; family of frogs
+要らん	いらん		0	1	I don't need it; I don't want it
+女郎	めろう		0	0	bitch
+目止め	めどめ		0	0	wood filling; filler; filling
+丁髷物	ちょんまげもの		0	0	period play (esp. set in the Edo period); period drama
+老頭児	ロートル		0	1	old person; oldster
+威力業務妨害	いりょくぎょうむぼうがい		0	0	forcible obstruction of business; obstructing business by force
+迷惑防止条例	めいわくぼうしじょうれい		0	0	anti-nuisance ordinance; ordinance against disturbing the peace
+眼鏡店;めがね店	がんきょうてん=眼鏡店;めがねてん		0	0	optician; optician's store
+名目的	めいもくてき		0	0	nominal; in name only; only by terminology
+没法子	メーファーズ;メーファーツ		0	0	it can't be helped; it is what it is; nothing can be done
+綿毛布	めんもうふ		0	0	cotton blanket
+丁種	ていしゅ		0	0	being unfit for duty in the former Japanese military (due to failing the conscription physical); person who is unfit for military duty
+老け顔	ふけがお		0	0	old-looking face
+威部	いび;いべ		0	0	most hallowed grounds (of a sacred site in Okinawa)
+	メルティング		0	0	melting
+目を泳がせる	めをおよがせる	1	0	0	to avoid meeting someone's gaze; to not look someone in the eyes
+禁止令	きんしれい		0	0	ban; prohibition; interdiction; injunction
+老猫	ろうびょう		0	0	old cat
+	メチルアミン		0	0	methylamine
+目の黒いうち;目の黒い内	めのくろいうち		0	0	while alive (e.g. I won't allow ... while I'm alive); as long as one lives
+	メイヤーレモン;メイヤー・レモン		0	0	Meyer lemon (Citrus x meyeri)
+	メジャーカップ;メジャー・カップ		0	0	measuring cup
+珍しもの;珍し物	めずらしもの		0	0	rare item; unusual item
+迷案	めいあん		0	0	seemingly good but ultimately stupid idea
+面蛸	めんだこ;メンダコ		0	1	flapjack octopus (Opisthoteuthis depressa); pancake devilfish
+迷演	めいえん		0	0	dumbfounding performance; queer act; performance so bad it's spellbinding
+迷演技	めいえんぎ		0	0	dumbfounding performance; queer act
+迷界	めいかい		0	0	world of the lost; human realm; this world
+迷曲	めいきょく		0	0	odd but interesting song
+名コンビ	めいコンビ		0	0	great pair; well-oiled two-man team
+迷コンビ	めいコンビ		0	0	odd but funny two-man team
+迷作	めいさく		0	0	odd but somehow interesting work of art
+名調子	めいちょうし		0	0	flowing style (e.g. of narrating a story); eloquence
+名説;銘説	めいせつ		0	0	excellent idea; great suggestion; excellent opinion
+銘柄米	めいがらまい		0	0	brand-name rice
+迷説	めいせつ		0	0	misdirected claim; incomprehensible idea
+銘旗	めいき		0	0	flag used at funerals showing the name and rank of the deceased
+迷想	めいそう		0	0	delusion; misconception; illusion
+送料別	そうりょうべつ		0	0	postage not included; postage excluded
+要解	ようかい		0	0	outlining
+綿モスリン	めんモスリン		0	0	muslin
+免疫力	めんえきりょく		0	0	immune strength; immunity
+雌;女;妻;牝	め		0	0	female|smaller (of the two); weaker
+	メガマウス		0	0	megamouth shark (Megachasma pelagios)
+	メッセージボード;メッセージ・ボード		0	0	message board
+漁業監視船	ぎょぎょうかんしせん		0	0	fishery inspection boat; fishery patrol boat
+命令調	めいれいちょう		0	0	commanding attitude; authoritative tone
+メッキが剥げる;鍍金が剥げる	メッキがはげる=メッキが剥げる;めっきがはげる=鍍金が剥げる	1	0	0	to reveal one's true colors
+目を剥く;目をむく;目を剝く	めをむく	5	0	0	to open one's eyes wide (in anger, surprise, etc.); to goggle at
+目に焼き付ける;目に焼きつける	めにやきつける	1	0	0	to burn into one's memory; to sear an image
+迷探偵	めいたんてい		0	0	inept detective
+目と鼻の間;眼と鼻の間	めとはなのあいだ		0	0	in front of one's eyes; just nearby; within a stone's throw
+名脇役	めいわきやく		0	0	excellent supporting role; outstanding supporting actor
+迷図	メイズ		0	1	maze
+	メンタルクリニック;メンタル・クリニック		0	0	mental health clinic; psychiatry
+目をかける;目を掛ける	めをかける	1	0	0	to look after; to take care (of); to favor; to favour|to gaze at; to stare at; to set one's eyes on
+門前清	メンゼンチン		0	0	one's hand being completely concealed; not having called any tiles
+門前	メンゼン		0	0	one's hand being completely concealed; not having called any tiles
+門前清自摸和	メンゼンチンツモホー		0	0	winning off a self-drawn tile while completely concealed (meld); winning off a self-drawn tile without having called any tiles
+門清	メンチン		0	1	having only tiles of one suit and not having called any tiles (meld); having only tiles of one suit and a concealed hand
+目で物を言う	めでものをいう	5	0	0	to communicate with a look; to talk with one's eyes
+面目を潰す	めんぼくをつぶす	5	0	0	to lose face; to be disgraced
+目大千鳥	めだいちどり;メダイチドリ		0	1	lesser sand plover (Charadrius mongolus)
+門風	メンフォン		0	0	seat wind
+門風牌	メンフォンパイ		0	0	tiles matching one's seat wind
+	メンタンピン		0	0	combination of rīchi, tan'yao, and pinfu (common trio of melds)
+目面	めづら;めつら		0	0	face and eyes; look; expression; features
+目星が付く;目星がつく	めぼしがつく	5	0	0	to figure out; to get an idea
+突出部	とっしゅつぶ		0	0	extrusion; protrusion; bulge; projecting part
+老頭牌	ラオトウパイ;ろうとうはい		0	0	terminals; suited tiles numbered 1 or 9
+名義上	めいぎじょう		0	0	nominal; in name only; titular
+メチルホスホン酸	メチルホスホンさん		0	0	methylphosphonic acid; methylphosphonate
+持ち札;持札	もちふだ		0	0	cards in one's hand; one's hand
+面がね;面金	めんがね		0	0	metal bars of a face guard (kendo)
+目を疑う	めをうたがう	5	0	0	to doubt one's own eyes
+目が離せない	めがはなせない		0	0	unable to take one's eyes off of something; having to keep a watchful eye on
+目を覆う	めをおおう	5	0	0	to avert one's eyes; to avoid looking straight at something; to cover one's eyes
+弁慶の立ち往生;弁慶の立往生	べんけいのたちおうじょう		0	0	situation in which one can move neither forward nor backward; Benkei's last stand
+持ち芸;持芸	もちげい		0	0	one's specialty performance; one's repertoire
+	メッセンジャーバッグ;メッセンジャー・バッグ		0	0	messenger bag
+	メモラブル		0	0	memorable
+持ち手;持手	もちて		0	0	handle; grip|holder; person who holds
+目を走らせる	めをはしらせる	1	0	0	to glance at; to look at; to scan; to run one's eyes over
+禁欲者	きんよくしゃ		0	0	ascetic
+目に映る	めにうつる	5	0	0	to be visible to; to be seen by; to meet one's eyes
+目が霞む;目がかすむ;目が翳む	めがかすむ	5	0	0	to get blurry vision; to get bleary eyes; to get dim eyesight
+突破口を開く	とっぱこうをひらく	5	0	0	to make a breakthrough; to break ground
+送話口	そうわぐち		0	0	(telephone) mouthpiece
+老人学	ろうじんがく		0	0	gerontology
+老人医療保険	ろうじんいりょうほけん		0	0	medical insurance for the elderly
+老人医学	ろうじんいがく		0	0	geriatrics
+明智	めいち		0	0	sagacity; wisdom; intelligence
+明知	めいち		0	0	knowing clearly
+目玉クリップ	めだまクリップ		0	0	bulldog clip
+縁付き	えんづき		0	0	marriage
+縁付き	へりつき		0	0	deckle-edged (e.g. paper)
+綿状沈殿	めんじょうちんでん		0	0	flocculent precipitate
+綿フランネル	めんフランネル		0	0	cotton flannel; flannelette
+綿ネル	めんネル		0	0	cotton flannel; flannelette
+	メンズエステ;メンズ・エステ		0	0	men's beauty treatment
+名詩	めいし		0	0	excellent poem; fine poetry
+名帳	めいちょう		0	0	register of names
+	メインストリーム		0	0	mainstream
+目に涙がたまる;目に涙が溜まる	めになみだがたまる	5	0	0	for tears to gather in one's eyes; for tears to well up in one's eyes
+名城	めいじょう		0	0	fine castle; famous castle
+メリハリを付ける;めりはりを付ける	メリハリをつける=メリハリを付ける;めりはりをつける=めりはりを付ける	1	0	1	to add balance (to one's work, life, etc.); to balance work and play; to pace oneself
+目を回す	めをまわす	5	0	0	to faint; to swoon; to lose consciousness|to be astounded; to astonished|to have a busy time; to be hectic
+	メラノソーム		0	0	melanosome
+目が行く;目がいく	めがゆく=目が行く;めがいく	5	0	0	to look toward; to have one's eyes drawn towards something
+封ずる	ほうずる	1	0	0	to enfeoff
+封じる	ほうじる	1	0	0	to enfeoff
+封爵	ほうしゃく		0	0	enfeoffment (incl. bestowal of government post and court rank)
+名神	めいしん		0	0	area including Nagoya and Kobe
+封状	ふうじょう		0	0	sealed letter
+禁呪	きんじゅ		0	0	charm; incantation; spell; magic formula
+命中精度	めいちゅうせいど		0	0	accuracy of fire (gun, missile, etc.)
+眼鏡海豚	めがねいるか;メガネイルカ		0	1	spectacled porpoise (Phocoena dioptrica)
+目が届く	めがとどく	5	0	0	to keep an eye on; to take care of
+目の届くところに;目の届く所に	めのとどくところに		0	0	within eyeshot; within sight; in view
+目の届かないところに;目の届かない所に	めのとどかないところに		0	0	out of sight; out of eyeshot
+	メナジェリー		0	0	menagerie
+突き出し看板	つきだしかんばん		0	0	projecting signboard; side signboard; signboard projecting from a building
+企業再生	きぎょうさいせい		0	0	corporate reconstruction; corporate rejuvenation; corporate revitalization; corporate revival
+名演説	めいえんぜつ		0	0	excellent speech; masterly speech
+めかし屋;粧し屋	めかしや		0	0	fashionable person; dandy; flashy dresser; fop
+征圧	せいあつ		0	0	conquest; subjugation; overcoming; controlling
+メーリス腺	メーリスせん		0	0	Mehlis' gland
+芽吹き	めぶき		0	0	bud; sprout; shoot|opening of a bud
+弁別閾	べんべついき		0	0	difference threshold; differential limen
+冥王	めいおう		0	0	Hades (Greek god); Pluto (Roman god)
+封建制	ほうけんせい		0	0	feudal system; feudalism
+老舗店	しにせてん		0	0	long-established shop; shop of long standing; old shop
+弁護側	べんごがわ		0	0	the defence; defence side
+夫婦墓	めおとばか;ふうふばか		0	0	husband and wife tomb
+	メインオブジェ;メイン・オブジェ		0	0	artistic centrepiece (centerpiece); main component of a display
+送客	そうきゃく		0	0	sending off a customer (e.g. to the closest train station)|sending customers (somebody's way)
+要冷蔵	ようれいぞう		0	0	requiring refrigeration
+名誉領事	めいよりょうじ		0	0	honorary consul; honourary consul
+目数	めかず		0	0	number of divisions; count
+メラニン細胞刺激ホルモン	メラニンさいぼうしげきホルモン		0	0	melanocyte-stimulating hormone; MSH
+メラニン細胞	メラニンさいぼう		0	0	melanocyte
+	メチルメルカプタン		0	0	methyl mercaptan; methylmercaptan; methanethiol; CH3SH
+	メタンチオール		0	0	methanethiol; methyl mercaptan; methylmercaptan; CH3SH
+突出物	とっしゅつぶつ		0	0	excrescence; projection
+突として	とつとして		0	0	suddenly; all of a sudden
+取っ;突	とっ		0	0	very; much
+とっ外れ;突外れ	とっぱずれ		0	1	very edge; far border
+禁止命令	きんしめいれい		0	0	interdict; prohibition order; writ of prohibition
+要事	ようじ		0	0	important matter; necessary thing; requirement
+威厳のある	いげんのある		0	0	dignified; majestic; stately; lordly
+目元千両口元万両	めもとせんりょうくちもとまんりょう		0	0	(woman with) beautiful eyes and mouth
+明弁;明辨;明辯	めいべん		0	0	discernment; clear analysis|clear expression; distinguished speech
+送信元	そうしんもと		0	0	sender; source (of a transmission, e.g. email)
+要領書	ようりょうしょ		0	0	manual; instruction manual; work procedures documentation; operating instructions
+	メン		0	0	men; man
+飯の種	めしのたね		0	0	means of making a living; source of income; bread and butter; livelihood
+銘々膳;銘銘膳	めいめいぜん		0	0	individual dining table
+	メリンジョ		0	0	melinjo (Gnetum gnemon)
+要素技術	ようそぎじゅつ		0	0	underlying technology; technology behind (a product)
+礁湖	しょうこ		0	0	barrier lagoon; coral-reef lagoon
+要求書	ようきゅうしょ		0	0	written request; requisition
+目っかる;目付かる	めっかる	5	0	1	to be found; to be discovered
+	メンション		0	0	mention; mentioning
+	メノラー;メノーラー		0	0	menorah
+威勢がいい	いせいがいい	i	0	0	vigorous; cheerful; assertive
+威勢のいい	いせいのいい	i	0	0	high-spirited; cheerful; assertive; vigorous
+縁起がいい	えんぎがいい	i	0	0	of good omen; augur well (for); boding well for; good fortune
+面倒見がいい	めんどうみがいい	i	0	0	very helpful; caring; service-minded
+面倒見のいい	めんどうみのいい	i	0	0	helpful (in terms of taking care of people)
+	メタい	i	0	0	meta
+	メカメカしい	i	0	0	mechanical-looking
+封土	ふうど		0	0	tumulus; barrow; grave mound
+縁由	えんゆ;えんゆう		0	0	connection; relationship|origin; reason; cause|motive (e.g. for an act)
+	メンチカツレツ;ミンチカツレツ;メンチ・カツレツ;ミンチ・カツレツ		0	0	fried cake of minced meat
+持ち帰り残業	もちかえりざんぎょう		0	0	at-home overtime; time spent on work one brings home
+メリヤス刺繍	メリヤスししゅう		0	0	embroidery on wool; Swiss darning; duplicate stitch
+免疫不全	めんえきふぜん		0	0	immunodeficiency
+モテ期;もて期;持て期	モテき=モテ期;もてき=もて期,持て期		0	0	period (of life) when one is enjoying more romantic attention than usual
+老働	ろうどう		0	0	work after retirement age; work to supplement an insufficient pension
+要予約	ようよやく		0	0	reservation required; prior booking essential
+突板;突き板	つきいた		0	0	sliced veneer; veneer
+緬甸	めんでん		0	0	Burma
+要援護者	ようえんごしゃ		0	0	person requiring special help (usu. seniors, infants, etc. in disaster scenarios)
+	メンブレン;メンブレイン;メンブレーン		0	0	membrane
+要援護	ようえんご		0	0	requiring special help (usu. seniors, infants, etc. in disaster scenarios)
+企業理念	きぎょうりねん		0	0	corporate vision; corporate philosophy; philosophy of business; corporate ethos
+突き	つつき		0	0	pecking; poking; picking
+メイク落とし	メイクおとし		0	0	makeup remover
+突き込む;突込む;突きこむ	つきこむ	5	0	0	to thrust (something) into (something); to cram; to stuff; to shove|to plunge into; to charge into; to rush into; to ram into|to delve into (a matter); to go into depth; to get to the heart (of something)|to press (someone) about; to point out (e.g. an inconsistency); to question sharply; to grill|to get involved with; to meddle in; to poke one's nose into
+持ちがいい	もちがいい	i	0	0	wear well; keep long; last long
+持ちのいい	もちのいい	i	0	0	long lasting
+要領が良い;要領がよい	ようりょうがよい	i	0	0	knowing how to swim with the tide; being good at dealing with things
+メス猫;雌猫;牝猫	メスねこ=メス猫;めすねこ=雌猫,牝猫;めねこ=雌猫,牝猫		0	0	female cat
+持続勃起症	じぞくぼっきしょう		0	0	priapism
+目寄れ	めよれ		0	0	distortion in the weave of a fabric
+省都	しょうと		0	0	provincial capital (of China)
+	メトトレキサート		0	0	methotrexate
+送料無料	そうりょうむりょう		0	0	free shipping
+突撃隊	とつげきたい		0	0	Sturmabteilung; SA; Storm Troops; Brownshirts|shock troops; storm troops
+名刺交換	めいしこうかん		0	0	exchanging business cards
+名刺交換会	めいしこうかんかい		0	0	business card exchanging party
+雌松	めまつ;メマツ		0	0	Japanese red pine (Pinus densiflora); Japanese umbrella pine; tanyosho pine
+持続可能性	じぞくかのうせい		0	0	sustainability
+冥王代	めいおうだい		0	0	Hadean; Hadean eon
+突上げ窓;突き上げ窓	つきあげまど		0	0	top-hinged swinging window
+突き上げ戸;突上げ戸	つきあげど		0	0	top-hinged window shutter (often held open with a pole)
+麺つゆ;麺汁	めんつゆ		0	1	mentsuyu; noodle soup base; mixture of dashi, soy sauce, mirin and sugar
+明喩	めいゆ		0	0	simile
+目薬の木;目薬木	めぐすりのき;メグスリノキ		0	1	Nikko maple (Acer maximowiczianum)
+メタケイ酸;メタ珪酸	メタケイさん=メタケイ酸;メタけいさん=メタ珪酸		0	0	metasilicic acid
+	メスキート		0	0	mesquite (several species of Prosopis)
+	メゼ		0	0	meze; mezze; Greek or Turkish appetizers
+突き砕く;搗き砕く;突きくだく;舂き砕く	つきくだく	5	0	0	to crush; to mash; to stamp; to pound
+突棒	つくぼう		0	0	barbed T-shaped weapon for catching thieves (Edo period)
+四丁;征	しちょう;シチョウ		0	1	ladder (in go)
+名辞矛盾	めいじむじゅん		0	0	contradiction in terms
+	メタフォリカル		0	0	metaphorical
+	メディカルハーブ;メディカル・ハーブ		0	0	medicinal herbs
+免疫物質	めんえきぶっしつ		0	0	immune substance; immunity substance
+名誉称号	めいよしょうごう		0	0	honorary title
+老丁	ろうてい;ろうちょう		0	0	man between 61 and 65 (ritsuryo system)
+封戸	ふこ;ふご;ほうこ		0	0	household of which half of the taxes were given to a designated person (ritsuryo system); vassal household allotted to a courtier
+面積分	めんせきぶん		0	0	surface integral
+めくれ上がる;まくれ上がる;捲れ上がる;捲れあがる	めくれあがる=めくれ上がる,捲れ上がる,捲れあがる;まくれあがる=まくれ上がる,捲れ上がる,捲れあがる	5	0	0	to be turned up; to be lifted up (e.g. by the wind)
+	メキシカン		0	0	Mexican
+	メノモッソ;メノ・モッソ		0	0	meno mosso
+	メロ		0	0	Patagonian toothfish (Dissostichus eleginoides)|melody|section of a pop song
+	メタプログラミング		0	0	metaprogramming
+	メロディック		0	0	melodic
+	メロディックハードコア;メロディック・ハードコア		0	0	melodic hardcore (subgenre of hardcore punk)
+	メロコア		0	0	melodic hardcore (subgenre of hardcore punk)
+	メモリースティック;メモリー・スティック		0	0	memory stick
+	メディアアート;メディア・アート		0	0	new media art
+企業資源計画	きぎょうしげんけいかく		0	0	enterprise resource planning; ERP
+メンタル面	メンタルめん		0	0	mental aspect; mental side
+	メンタルケア;メンタル・ケア		0	0	mental care
+	メンタルタフネス;メンタル・タフネス		0	0	mental toughness
+	メンタルモデル;メンタル・モデル		0	0	mental model
+面圧	めんあつ		0	0	surface pressure
+禁止事項	きんしじこう		3	0	prohibited item; banned item
+目で追う	めでおう	5	0	0	to follow with one's gaze; to follow with the eyes
+	メキシコサラマンダー;メキシコ・サラマンダー		0	0	Mexican salamander (Ambystoma mexicanum); axolotl; Mexican walking fish
+突き合う;突合う;つき合う	つきあう	5	0	0	to poke each other; to jab each other
+面陳	めんちん		0	0	displaying face out (magazines, books, etc. on a shelf); front facing display; forward facing display
+面出し	めんだし		0	0	displaying books face-outwards
+雌株	めかぶ		0	0	female plant
+封泥	ふうでい		0	0	lute
+禁断の果実	きんだんのかじつ		0	0	forbidden fruit
+	メガシティ		0	0	megacity
+メチレン青	メチレンあお		0	0	methylene blue
+メディア研究	メディアけんきゅう		0	0	media studies
+持ち戻り;持戻り;持戻	もちもどり		0	0	returning of a package to depot after a failed delivery attempt
+突出して	とっしゅつして		0	0	especially; exceptionally; remarkably; conspicuously
+	メインクーン;メイン・クーン		0	0	Maine coon (breed of cat)
+持ち扱う;持扱う	もちあつかう	5	0	0	to hold or operate with one's hands; to handle|to find difficult to manage
+老い先短い	おいさきみじかい	i	0	0	not having long to live
+禁薬;禁ヤク	きんやく=禁薬;きんヤク=禁ヤク		0	0	quitting drugs; going cold turkey; going clean
+メルカリ震度	メルカリしんど		0	0	Mercalli intensity (earthquake)
+威嚇行動	いかくこうどう		0	0	threat behavior; show of force; deimatic behavior
+目には目を	めにはめを		0	0	an eye for an eye
+飯テロ	めしテロ;メシテロ		0	0	food porn (i.e. appetizing pictures of food); terrorizing people by posting food porn
+冥王星型天体	めいおうせいがたてんたい		0	0	plutoid; ice dwarf; trans-Neptunian dwarf planet
+縁故主義	えんこしゅぎ		0	0	nepotism
+面対称	めんたいしょう		0	0	plane symmetry; symmetry with respect to a plane
+メール会員	メールかいいん		0	0	mailing-list member
+目を晒す;目をさらす;目を曝す	めをさらす	5	0	0	to fix one's eyes on; to stare intently at; to study carefully (with the eyes)
+	メンシア		0	0	Mencia (wine grape variety)
+弁膜症	べんまくしょう		0	0	valvular disease; valvular heart disease
+突発性難聴	とっぱつせいなんちょう		0	0	sudden deafness; SD; sudden sensorineural hearing loss; SSHL
+老年学	ろうねんがく		0	0	gerontology
+	メディアイベント;メディア・イベント		0	0	media event
+	メディケア		0	0	Medicare (US)
+威張り屋;威張りや	いばりや		0	0	arrogant person; overbearing person; self-important person; braggart
+鳴鐘	めいしょう		0	0	bell-ringing (at a temple)
+持ち球;持ち玉	もちだま		0	0	one's repertoire of pitches|balls at hand (in pachinko)
+送り主	おくりぬし		0	0	sender; consignor; remitter
+名園	めいえん		0	0	famous garden; fine garden
+持ち高;持高	もちだか		0	0	position
+名馬に癖あり	めいばにくせあり		0	0	great men have eccentricities; fine horses have quirks
+老兵は死なずただ消え去るのみ;老兵は死なず只消え去るのみ	ろうへいはしなずただきえさるのみ		0	0	old soldiers never die; they just fade away
+盲千人目明き千人	めくらせんにんめあきせんにん		0	0	some are wise and some are otherwise; one thousand blind; one thousand with their eyes open
+老老介護;老々介護	ろうろうかいご		0	0	old people providing care for old people (parents, siblings, in-laws, etc.)
+迷路庭園	めいろていえん		0	0	hedge maze; maze garden
+明鏡も裏を照らさず	めいきょうもうらをてらさず		0	0	even Homer nods; even a polished mirror conceals its reverse side
+目に立つ	めにたつ	5	0	0	to be conspicuous; to stand out
+目に留める	めにとどめる	1	0	0	to take notice (of); to pay attention (to)
+縁故資本主義	えんこしほんしゅぎ		0	0	crony capitalism
+捲りカルタ;捲りかるた	めくりカルタ=捲りカルタ;めくりかるた=捲りかるた		0	1	mekuri karuta (card game popular in the late Edo period)|hanafuda; Japanese playing cards (12 suits of 4 cards, each suit representing a month indicated by a flower)
+面子が立つ;面子がたつ	メンツがたつ	5	0	0	to keep face; to save face; to not lose face
+面子が揃う;メンツが揃う;面子がそろう	メンツがそろう	5	0	0	to make a foursome
+目は心の窓	めはこころのまど		0	0	the eyes are the windows to the soul; the eye is the lamp of the body
+目は心の鏡	めはこころのかがみ		0	0	the eyes are the windows to the soul; the eye is the lamp of the body; the eyes are the mirror of the heart
+	メロンソーダ;メロン・ソーダ		0	0	cantaloupe-flavoured soda
+縁の下の舞	えんのしたのまい		0	0	hard work gone unnoticed; thankless task; a dance under a veranda|off-stage dance that used to be performed on the 22th of the 2nd month in the lunar calendar in Osaka's Tennōji temple
+丁度可知差異	ちょうどかちさい		0	0	just-noticeable difference (psychology); JND
+目が死んでいる	めがしんでいる	1	0	0	to look dead on the inside; to have a blank expression
+	メンヘラ;メンヘラー		0	0	nutjob; mental job; lunatic; mentally troubled person
+企業努力	きぎょうどりょく		0	0	business efforts; corporate efforts
+銘柄牛肉	めいがらぎゅうにく		0	0	branded beef
+面が割れる	めんがわれる	1	0	0	to be identified
+名声を得る	めいせいをえる	1	0	0	to become famous; to gain fame
+蠁子	さし;サシ		0	1	blowfly or green bottle fly larva (oft. used as fishing bait)
+名誉刑	めいよけい		0	0	stripping of honours (as a means of punishment); stripping of rights; public humiliation
+目玉が飛び出る	めだまがとびでる		0	0	eye-popping; staggering
+持つべきものは友;持つべき物は友	もつべきものはとも		0	0	a friend is a good thing to have; a good friend is a great blessing
+持つべきものは友人;持つべき物は友人	もつべきものはゆうじん		0	0	a friend is a good thing to have; a good friend is a great blessing
+目に物言わす;目にもの言わす	めにものいわす	5	0	0	to indicate with the eyes; to give a significant look
+送りバント	おくりバント		0	0	sacrifice bunt
+目のクマ;目のくま;目の隈	めのクマ=目のクマ;めのくま=目のくま,目の隈		0	0	dark circles around the eyes; periorbital dark circles
+企画展	きかくてん		0	0	special exhibition; themed exhibition; temporary exhibition
+めどが立たない;目処が立たない;目途が立たない	めどがたたない		0	0	nowhere in sight; seems to be no prospect; up in the air
+めどが立たず;目処が立たず;メドが立たず;目途が立たず;目処がたたず	めどがたたず=めどが立たず,目処が立たず,目途が立たず,目処がたたず;メドがたたず=メドが立たず		0	0	nowhere in sight; seems to be no prospect; up in the air
+省みる	かえりみる	1	6	0	to reflect on (oneself, past conduct, etc.); to contemplate; to examine; to think over
+眼鏡越し;メガネ越し;眼鏡ごし;めがね越し	めがねごし=眼鏡越し,眼鏡ごし,めがね越し;メガネごし=メガネ越し		0	0	(looking) over the top of one's glasses|(looking) through a pair of glasses
+送迎バス	そうげいバス		0	0	shuttle bus; pickup bus; courtesy bus; hotel bus
+免責事項	めんせきじこう		0	0	disclaimer; exemption clause; exclusions (liability, responsibility, etc.)
+	メイドカフェ;メードカフェ;メイド・カフェ;メード・カフェ		0	0	maid cafe; cafe with waitresses dressed in cute maid costumes
+送粉	そうふん		0	0	carrying of pollen (by an insect, bird, etc.); pollination
+省人化	しょうじんか		0	0	manpower reduction; personnel saving
+梁	うつばり;うちばり		0	0	(roof) beam
+牝瓦;女瓦	めがわら		0	0	concave tile
+女豹	めひょう		0	0	leopardess; female leopard
+めくり札;捲り札;メクリ札	めくりふだ=めくり札,捲り札;メクリふだ=メクリ札		0	0	draw pile|mekuri karuta (card game popular in the late Edo period)
+	メディカルツーリズム;メディカル・ツーリズム		0	0	medical tourism
+	メンブレ		0	0	mental breakdown
+	メンタルフレンド;メンタル・フレンド		0	0	student volunteer supporting a truant, unsociable, etc. child
+	メンタルブレイク;メンタルブレーク;メンタル・ブレイク;メンタル・ブレーク		0	0	mental breakdown
+禁煙室	きんえんしつ		0	0	non-smoking room
+禁煙ルーム	きんえんルーム		0	0	non-smoking room
+突き入れる;突入れる	つきいれる	1	0	0	to thrust into; to shove into; to push into; to drive into
+目がいい	めがいい	i	0	0	having good eyesight
+名誉殺人	めいよさつじん		0	0	honor killing; honour killing
+名誉の殺人	めいよのさつじん		0	0	honor killing; honour killing
+要支援	ようしえん		0	0	requiring assistance (categ. of elderly person's support needs)
+面接交渉権	めんせつこうしょけん		0	0	visitation rights; non-custodial parent's right of access
+面会権	めんかいけん		0	0	visitation rights
+	メイクさん;メークさん		0	0	make-up artist
+	メリクリ		0	0	Merry Christmas
+眼鏡レンチ	めがねレンチ;メガネレンチ		0	1	box wrench; ring spanner
+目を背ける	めをそむける	1	0	0	to look away (from); to avert one's gaze|to disregard; to ignore|to escape (from); to turn away (from)
+迷惑料	めいわくりょう		0	0	nuisance money; money paid to make up for inconvenience caused
+面倒がらず	めんどうがらず		0	0	without getting annoyed; without being bothered; diligently; properly
+面倒くさがる;面倒臭がる	めんどうくさがる	5	0	0	to begrudge doing; to find bothersome
+面倒がる	めんどうがる	5	0	0	to begrudge doing; to find bothersome
+面心立方構造	めんしんりっぽうこうぞう		0	0	face-centered cubic structure
+面心立方格子	めんしんりっぽうこうし		0	0	face-centered cubic lattice
+	メーターボックス;メーター・ボックス		0	0	meter box (for gas and electrical meters)
+目も当てられない	めもあてられない		0	0	cannot bear to look at; cannot bear to watch; too terrible to look at
+	メンズブラ;メンズ・ブラ		0	0	male bra; bra for men
+冥王星族	めいおうせいぞく		0	0	plutino
+	メスイキ		0	0	dry orgasm (of a male); reaching orgasm without ejaculating
+老人遺棄	ろうじんいき		0	0	historical practice of abandoning old people in the mountains, etc.
+	メキシコシティ;メキシコシティー;キシコ・シティ;メキシコ・シティー		0	0	Mexico City
+	メソアメリカ		0	0	Mesoamerica
+	メジャーデビュー;メジャー・デビュー		0	0	major label debut (recording)
+要塞島	ようさいとう		0	0	sea fort; island fort
+要領よく;要領良く	ようりょうよく		0	0	quickly and skillfully; to the point; succinctly; concisely
+目が合う;目があう;目が会う	めがあう	5	0	0	for two people's eyes to meet; catching someone's eye; making eye contact; meeting a person's gaze
+冥福を祈る	めいふくをいのる	5	0	0	to pray for the repose of somebody's soul; to pray for the souls of the departed
+企業情報	きぎょうじょうほう		0	0	corporate information
+名台詞;名セリフ;名ゼリフ;名せりふ;名ぜりふ	めいせりふ=名台詞,名せりふ;めいぜりふ=名台詞,名ぜりふ;めいセリフ=名セリフ;めいゼリフ=名ゼリフ		0	0	famous line (from a movie, book, etc.); famous quote
+縁海	えんかい		0	0	inland sea; epicontinental sea; epeiric sea; marginal sea
+	メイズ		0	0	maize (Zea mays); corn
+免許を取る	めんきょをとる	5	0	0	to get a (driver's) license
+牝狐;女狐;雌狐	めぎつね		0	0	female fox; vixen; she-fox|woman who deceives men
+名シーン	めいシーン		0	0	famous scene (in a movie or play)
+持ち寄り	もちより		0	0	potluck
+送り梅雨	おくりづゆ		0	0	last rain of the rainy season (often accompanied by thunderstorms)
+	メディアバッシング;メディア・バッシング		0	0	media bashing; bashing the media|being bashed by the media
+名人上手	めいじんじょうず		0	0	person who is a cut above the rest
+	メルトスルー		0	0	melt-through (of nuclear fuel through the containment vessel of a reactor)
+もてなし上手;持てなし上手;持て成し上手	もてなしじょうず		0	0	being good at hosting; good host; person who knows how to entertain guests
+𩻛	めいただき;メイタダキ		0	1	Japanese rice fish (Oryzias latipes); killifish; Japanese medaka
+名誉博士号	めいよはくしごう		0	0	honorary doctorate
+捲り	めくり		0	0	program board (concert, theatrical production); act-announcement sheets|mekuri karuta
+老い支度	おいじたく		0	0	preparation for retirement; preparation for old age
+メンタル豆腐	めんたるとうふ		0	0	high sensitivity; fragile heart
+明所視	めいしょし		0	0	photopic vision; daylight vision; photopia
+	メンタリング		0	0	mentoring
+面子を立てる;メンツを立てる	メンツをたてる	1	0	0	to save face
+名画座	めいがざ		0	0	revival house; repertory cinema; theater showing classic films
+面謁	めんえつ		0	0	audience with a person of high rank
+目入れ	めいれ		0	0	drawing eyes (esp. on a daruma doll)
+	メタゲノミクス;メタジェノミクス		0	0	metagenomics
+	メタゲノム		0	0	metagenome
+瞑想家	めいそうか		0	0	meditator; meditation practitioner
+謁	えつ		0	0	audience (with a superior, e.g. nobility)|visiting card; name card
+メジナ虫症	メジナちゅうしょう		0	0	dracunculiasis; Guinea worm disease; Medina worm disease
+持	じ		0	0	draw (in go, poetry contest, etc.); tie
+瞑眩	めいけん;めいげん		0	0	temporary side-effects of taking Chinese herbal medicine
+	メジャーセブンス;メジャー・セブンス		0	0	major seventh (chord)
+礁	しょう		0	0	reef
+禁闕;金闕	きんけつ		0	0	palace gate; imperial palace
+老いの繰り言	おいのくりごと		0	0	repetitious harping of the elderly; oft-repeated tales by old folks; tedious and repetitive talk of old people; old man's rambling
+面目次第もない;面目次第も無い	めんぼくしだいもない	i	0	0	truly ashamed
+躁	そう		0	0	mania
+小蒜	こびる;めびる;コビル;メビル		0	1	wild rocambole (Allium grayi)|Alpine leek (Allium victorialis var. platyphyllum)
+	めっぱ		0	0	sty (on the eyelid)
+	めいぼ;めぼ		0	0	sty (on the eyelid)
+	メジャー		0	0	measure; measuring tape; measuring
+目線に立つ	めせんにたつ	5	0	0	to consider another's point of view; to put oneself in someone's shoes
+突顎	とつがく		0	0	prognathism
+	メガクラスター		0	0	very large cluster (of a virus); large (concentrated) outbreak
+	メインキャスター;メイン・キャスター		0	0	main newscaster (of a specific show, etc.); main newsreader
+	メカニカルリサイクル;メカニカル・リサイクル		0	0	mechanical recycling
+盟	めい		0	0	aimag; league; administrative subdivision in Mongolia and Inner Mongolia
+茗	めい		0	0	tea (esp. picked late)
+老耄	ろうもう		0	0	senility; dotage; decrepitude
+持針器	じしんき		0	0	needle holder; needle driver
+面倒くさがり屋;面倒くさがりや;面倒臭がり屋;面倒臭がりや	めんどうくさがりや		0	0	person who tends to find things bothersome; person who doesn't like to make an effort
+老いては益々壮んなるべし;老いてはますます壮んなるべし	おいてはますますさかんなるべし		0	0	man flourishes with age
+粗;麁;麤	そ		0	0	coarse; rough; crude; raw
+	メンタリスト		0	0	mentalist
+送り字;おくり字	おくりじ		0	0	iteration mark (used to represent repetition of the previous character); ditto mark
+迷惑駐車	めいわくちゅうしゃ		0	0	nuisance parking; thoughtless parking
+メチル化	メチルか		0	0	methylation
+持てる者	もてるもの		0	0	(the) haves; those who have
+持たざる者	もたざるもの		0	0	have-nots
+送り吊り落とし	おくりつりおとし		0	0	rear lifting body slam
+名言集	めいげんしゅう		0	0	collection of (famous) quotes; collection of sayings; analects
+要塞化	ようさいか		0	0	fortifying; fortification
+縁と月日	えんとつきひ		0	0	don't try to force good things to happen
+持ち株比率;持株比率	もちかぶひりつ		0	0	shareholding ratio; percentage of stock owned (e.g. by a particular investor); equity share
+	メリージェーン;メリー・ジェーン		0	0	Mary Jane (shoe style)|Mary Jane (adult anime brand)
+目札	めふだ		0	0	mefuda (type of playing cards)
+	メールマーケティング;メール・マーケティング		0	0	email marketing
+免許返納	めんきょへんのう		0	0	voluntarily giving up one's driver's license (e.g. because of old age)
+碁に凝ると親の死に目に逢わぬ;碁に凝ると親の死に目に会わぬ	ごにこるとおやのしにめにあわぬ		0	0	if you get too absorbed when playing go, you will miss your parent's deathbed
+	メン		0	0	member
+	メインアカウント;メイン・アカウント		0	0	main account (on social media, etc.); principal account
+	メインアカ		0	0	main account (on social media, etc.); principal account
+	メールアカウント;メール・アカウント		0	0	email account
+明晰判明	めいせきはんめい		0	0	clear and distinct (e.g. perception, esp. in Cartesianism); having a clear head
+	メガロマニア		0	0	megalomania; delusions of grandeur
+	メスメリズム		0	0	mesmerism; hypnotism
+持ちキャラ	もちキャラ		0	0	character one plays as (in a fighting game)
+名誉賞	めいよしょう		0	0	honorary award
+メガ盛り;メガ盛	メガもり		0	0	mega-sized portion; mega-sized serving; mega meal
+明治の大砲	めいじのたいほう		0	0	poor swing (golf); hanging back during the swing; Meiji-era cannon
+	メルド		0	0	meld (in rummy, etc.)
+目パチ	めパチ		0	0	blinking eyes
+老いたる馬は道を忘れず;老いたる馬は路を忘れず	おいたるうまはみちをわすれず		0	0	trust the judgement of the experienced; an old horse won't forget the way
+老馬	ろうば		0	0	old horse
+名詞化	めいしか		0	0	nominalization
+涅色;皁色	くりいろ		0	0	black; color of sediment in a still pond
+免疫機能	めんえききのう		0	0	immune function
+名人は人を謗らず	めいじんはひとをそしらず		0	0	an accomplished person does not find fault with others; it is petty to criticize; speak ill of no man
+持ちなめ	もちなめ		0	0	having a card in one's hand that matches the bottom card of the draw pile
+	メラネシア		0	0	Melanesia
+メキシコ合衆国	メキシコがっしゅうこく		0	0	United Mexican States (Mexico)
+蘇比;纁	そひ;そい		0	0	brownish red (traditional Japanese color name)
+禁パチ	きんパチ		0	0	abstaining from playing pachinko; quitting pachinko
+丁半博打;丁半ばくち	ちょうはんばくち		0	0	chō-han bakuchi; gambling game in which two dice are thrown and players bet on whether the total is odd or even
+要望書	ようぼうしょ		0	0	written request; written demand
+	メイン		0	0	Maine
+	メガストア		0	0	megastore
+持禁;持ち禁	もちきん		0	0	forbidden to take out (e.g. of a book in a library)
+要約すれば	ようやくすれば		0	0	in a word; in short; in summary; summing up
+持ってけドロボー;持ってけ泥棒	もってけドロボー=持ってけ泥棒;もってけどろぼう=持ってけ泥棒		0	0	it's (so cheap it's) a steal!; take it away, thief
+	メチルバイオレット;メチル・バイオレット		0	0	methyl violet
+銘入り;銘入	めいいり		0	0	engraved with the name of the maker (e.g. on a sword)
+禁帯出本	きんたいしゅつぼん		0	0	book that cannot be taken out (of a library, etc.); restricted book; reference-only book
+つつきの順位;突きの順位	つつきのじゅんい		0	0	pecking order; peck order
+目を落とす	めをおとす	5	0	0	to look downwards; to lower one's eyes
+弁当男子	べんとうだんし		0	0	man who makes his own lunch to take to work
+	めちゃんこ;めっちゃんこ;むちゃんこ		0	0	very; extremely
+持続可能な開発目標	じぞくかのうなかいはつもくひょう		0	0	Sustainable Development Goals; SDGs
+送り合う	おくりあう	5	0	0	to send each other
+老身	ろうしん		0	0	old bones; aged body; advanced age
+老華僑	ろうかきょう		0	0	overseas Chinese (esp. before 1978)
+	メガワット		0	0	megawatt; MW
+	メガボルト		0	0	megavolt; MV
+	メガパーセク		0	0	megaparsec; Mpc
+	メタカロン		0	0	methaqualone
+雌豚;メス豚	めすぶた=雌豚;メスぶた=メス豚;メスブタ		0	0	female pig; sow|fat woman; perverted woman
+	メタネーション		0	0	methanation

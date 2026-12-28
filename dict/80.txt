@@ -1,0 +1,2100 @@
+限り限り	ぎりぎり;ギリギリ		5	1	just barely; only just; at the very limit; at the last moment
+	グダグダ;ぐだぐだ;クタクタ;くたくた;グタグタ;ぐたぐた		5	0	exhausted; tired|withered; worn out|boiling until shapeless or mushy|tediously; repetitively; wordily
+	くねくね;クネクネ;ぐねぐね;グネグネ		0	0	winding; meandering; wriggling; wiggling
+	ぐいぐい;グイグイ		0	0	without hesitation; with great optimism; vigorously; with great vigor|(pushing or pulling) strongly|(drinking) heavily
+	ぐうぐう		0	0	fast (asleep); snoring or grumbling sound
+愚図愚図	ぐずぐず;グズグズ		5	1	slowly; tardily; dawdling; lingering|complaining; grumbling|unsettled (e.g. weather)|loose; slackened
+	ぐちゃぐちゃ;グチャグチャ		0	0	pulpy; soppy|sloppy; untidy; in a disarray; chaotic
+	ぐっすり;グッスリ		5	0	soundly (sleeping); fast (asleep)
+	ぐったり;グッタリ;グタリ;ぐたり		5	0	limply; wearily; listlessly; languidly
+	ぐっと		0	0	suddenly; at once; in one go; with a jerk|considerably; very much; a lot|firmly; with an effort; tightly; exerting pressure|completely (e.g. at a loss)|deeply (e.g. moved)
+	ぐにゃぐにゃ;グニャグニャ		0	0	flabby; limp; soft and pliable
+	ぐぶぐぶ		0	0	gurgling; sound of rinsing one's mouth
+	グラグラ;ぐらぐら		5	0	wobbling; tottering; shaking; unstably|wavering (e.g. over a decision); dithering; indecisively|boiling up|dizzily; giddily
+	ぐらつく;グラつく	5	0	0	to be unsteady; to reel; to shake|to waver; to be unsettled (feelings, thoughts, etc.)
+	ぐる;グル		0	0	accomplice; cohort
+	ぐるぐる;グルグル		5	0	(turning) round and round; in circles|wrapping around; winding around
+	ぐれる;グレる	1	0	0	to stray from the right path; to go wrong; to go off the rails; to turn delinquent
+	ぐんぐん		0	0	rapidly; vigorously; by leaps and bounds; steadily
+	グリセリン		0	0	glycerin; glycerol
+	グー		3	0	good
+	グーテンモルゲン		0	0	good morning
+	グアテマラ;グァテマラ		3	0	Guatemala
+	グアノ		0	0	guano
+	グアバ		0	0	guava
+瓜姆;瓦無	グアム;グァム;ガム		3	1	Guam
+	グッズ;グッツ		3	0	goods; promotional items
+	グッド		3	0	good
+	グッドアイデア;グッドアイディア;グッド・アイデア;グッド・アイディア		0	0	good idea
+	グッドウィル;グッド・ウィル		0	0	good will
+	グッドタイミング;グッド・タイミング		0	0	good timing
+	グッドデザインマーク;グッド・デザイン・マーク		0	0	good design mark
+	グッドラック;グッド・ラック		0	0	Good luck
+	グッドルッキング		0	0	good-looking
+	グッドルックス;グッド・ルックス		0	0	good looks
+	グッピー		0	0	guppy
+	グライコ		3	0	graphic equalizer; graphic equaliser
+	グライダー		3	0	glider
+	グラインダー;グラインダ		0	0	grinder; grinding machine
+	グラインド		0	0	grind
+	グラウト		0	0	grout; grouting (cement between tile squares)
+	グラウンド		5	0	sports ground; sports oval
+	グラウンドキーパー		0	0	groundkeeper
+	グラウンドストローク		0	0	ground stroke
+	グラウンドゼロ		0	0	ground zero
+	グラウンドホステス		0	0	ground hostess
+	グラウンドボーイ		0	0	bat boy; ground boy
+	グラウンドマナー;グラウンド・マナー		0	0	baseball park etiquette; manners on the baseball field
+	グラウンドルール		0	0	ground rule
+	グラジオラス		0	0	gladiolus
+	グラス		5	0	glass (drinking vessel)|glass (material)|glasses (eyewear)
+	グラスウール;グラス・ウール		0	0	glass wool; fiberglass insulation; fibreglass insulation
+	グラスコート;グラス・コート		0	0	grass court
+	グラススキー;グラス・スキー		0	0	glass fiber ski; glass fibre ski|grass ski
+	グラスノスチ		0	0	glasnost; Soviet policy of open discussion of political and social issues in the 1980s
+	グラスファイバー;グラス・ファイバー		3	0	glass fiber; glass fibre
+	グラスファイバーポール		0	0	glass fiber pole; glass fibre pole
+	グラスボート;グラス・ボート		0	0	glass-bottom boat
+	グラスリスト;グラス・リスト		0	0	Generally Recognized as Safe list (Recognised); GRAS list
+	グラスルートデモクラシー;グラス・ルート・デモクラシー		0	0	grassroots democracy
+	グラスロッド;グラス・ロッド		0	0	glass fiber rod; glass fibre rod
+	グラタン		3	0	gratin
+	グラチェ		3	0	thank you
+	グラデーション		3	0	gradation|gradation haircut; taper
+	グラディエント		0	0	gradient
+	グラビア;グラビュール;グラビール		3	0	gravure; photogravure; rotogravure; gravure picture
+	グラビアページ		0	0	gravure page
+	グラフ		5	0	graph
+	グラフィカル;グラフィカ		0	0	graphical
+	グラフィカルインターフェイス;グラフィカル・インターフェイス		0	0	graphical interface
+	グラフィック;グラフイック		3	0	graphics; graphic|graphic magazine; pictorial magazine
+	グラフィックアート;グラフィック・アート		0	0	graphic arts
+	グラフィックイコライザー;グラフィック・イコライザー		0	0	graphic equalizer; graphic equaliser
+	グラフィックス;グラフィクス		3	0	graphics
+	グラフィックディスプレー;グラフィック・ディスプレー		0	0	graphic display; graphics display
+	グラフィックデザイナー;グラフィック・デザイナー		0	0	graphic designer
+	グラフィックデザイン;グラフィック・デザイン		0	0	graphic design
+	グラフィティー;グラフィティ		0	0	graffiti
+	グラフマッチング		0	0	graph-matching
+	グラブ		3	0	glove (esp. sports); mitt|grab
+	グラマー		3	0	voluptuous; full-breasted; buxom; busty|voluptuous woman; big-breasted woman; glamour girl; glamor girl
+	グラマーガール;グラマー・ガール		0	0	glamour girl; glamor girl
+	グラマーストック;グラマー・ストック		0	0	glamour stock; glamor stock
+	グラマラス		0	0	glamorous
+	グラミー		3	0	Grammy (award)
+瓦	グラム		5	1	gram; gramme
+	グランス		3	0	glans
+	グランデ		3	0	grand
+	グランド;グラン		3	0	large|gland|ground (e.g. land, electrical, base material of textiles, etc.)
+	グランドオペラ;グランド・オペラ		0	0	grand opera
+	グランドスタンドプレー;グランドスタンド・プレー		0	0	grandstand play
+	グランドスラム;グランド・スラム		0	0	grand slam
+	グランドセール;グランド・セール		0	0	grand sale
+	グランドピアノ;グランド・ピアノ		3	0	grand piano
+	グランプリ;グラン・プリ		3	0	Grand Prix
+	グランプリレース;グランプリ・レース		0	0	Grand Prix race
+	グリークラブ;グリー・クラブ		3	0	glee club
+	グリース;グリス		0	0	grease
+	グリーティングカード;グリーティング・カード		0	0	greeting card
+	グリーン		5	0	green (colour)|green (energy, car, etc.); environmentally friendly|greenland; green space; lawn|green (on a golf course)
+グリーンＰＣ	グリーンピーシー		0	0	environmentally friendly computer (e.g. low power consumption)
+	グリーンエージ;グリーン・エージ		0	0	young generation; young people; youth
+	グリーンコーディネーター;グリーン・コーディネーター		0	0	interior foliage designer
+	グリーンスクール;グリーン・スクール		3	0	green school
+	グリーンティー;グリーン・ティー		0	0	green tea
+	グリーンハウス		0	0	greenhouse
+	グリーンピース;グリンピース;グリーン・ピース;グリン・ピース		3	0	green peas
+	グリーンフィー;グリーン・フィー		3	0	green fee (golf)
+	グリーンベルト;グリーン・ベルト		0	0	green belt; greenbelt|strip of vegetation (in an urban area); green strip; tree lawn; grass verge
+	グリーンベレー;グリーン・ベレー		0	0	green beret
+	グリーンボーイ;グリーン・ボーイ		0	0	green boy (boxing)
+臥児狼徳	グリーンランド		3	1	Greenland
+	グリーンリーフ;グリーン・リーフ		0	0	green leaf
+	グリーンレート;グリーン・レート		0	0	green rate
+	グリーンレボリューション;グリーン・レボリューション		0	0	green revolution
+グリーン券	グリーンけん		0	0	green (car) ticket
+グリーン車	グリーンしゃ		0	0	green car (Japan Railway's 1st class)
+	ぐりぐり;グリグリ		0	0	hard lump under the skin (e.g. adipous tumor, lymph node tumor, etc.)|grinding against; pressing or rubbing with turning movements (e.g. someone's shoulders with one's elbow)|rolling one's eyes; goggling one's eyes; googly eyes|rattling sound
+	グリコーゲン		3	0	glycogen
+	グリシン		0	0	glycine
+	グリセード		0	0	glissade
+	グリッディング		0	0	gridding
+	グリッド		0	0	grid
+	グリップ		3	0	grip
+	グリニッジ		3	0	Greenwich (Mean Time)
+	グリル		3	0	grill (esp. fish grill); grilled food|grill room; restaurant serving grilled food|(radiator) grille
+	グリンプス		0	0	glimpse
+	グルー		3	0	glue|grue (fictional monster)
+	グルービー;グルーヴィ		0	0	groovy
+	グルーピー		0	0	groupie
+	グルーピング		0	0	grouping
+	グルーピングエフェクト		0	0	grouping-effect
+	グループ		5	0	group (usu. of people)
+	グループインタビュー;グループ・インタビュー		0	0	group interview
+	グループサウンズ;グループ・サウンズ		0	0	rock band
+	グループダイナミックス;グループ・ダイナミックス		0	0	group dynamics
+	グループディスカッション;グループ・ディスカッション		0	0	group discussion
+グループ見出し	グループみだし		0	0	group heading
+グループ分離キャラクタ	グループぶんりキャラクタ		0	0	group separator; GS
+	グルーマー		0	0	groomer
+	グルーミー		0	0	gloomy
+	グルーヴ		0	0	groove
+	グルになる;ぐるになる	5	0	0	to conspire; to act in collusion; to be hand-in-glove
+	グルコース		0	0	glucose
+	グルジア		0	0	Georgia
+	グルタミン		0	0	glutamine
+	グルマン;グールマン		0	0	gourmand
+	グルメ;グールメ		3	0	fine food; high-quality food|gourmet; epicure; gastronome
+	グレー;グレイ		3	0	grey (gray)|gray (SI unit of absorbed dose of radiation)
+	グレーイング		0	0	graying; greying
+	グレーカラー		0	0	gray-collar; grey-collar
+	グレーゾーン;グレー・ゾーン		3	0	gray zone; grey zone; gray area
+	グレート;グレイト		3	0	great|grate
+	グレード;グレイド		3	0	grade
+	グレードアップ;グレード・アップ		0	0	upgrade; update
+	グレーハウンド;グレイハウンド		0	0	greyhound (dog breed)
+	グレービー;グレイビー		0	0	gravy
+	グレープ		0	0	grape
+	グレープジュース;グレープ・ジュース		0	0	grape juice
+	グレープフルーツ		3	0	grapefruit
+	グレコローマンスタイル;グレコローマン・スタイル		3	0	Greco-Roman wrestling; Greco-Roman style; classic wrestling
+	グレゴリオ		3	0	Gregorian (calendar)
+グレゴリオ暦	グレゴリオれき		0	0	Gregorian calendar
+	グレンチェック;グレン・チェック		0	0	glen check
+	グロ		3	0	grotesque
+	グロースターター		0	0	glow starter
+	グローバリスト		0	0	globalist
+	グローバリズム		3	0	globalism
+	グローバル		3	0	global
+	グローバルウォー		0	0	global war
+	グローバルパワー;グローバル・パワー		0	0	global powers
+	グローバルビレッジ;グローバル・ビレッジ		0	0	global village
+	グローバルマーケット;グローバル・マーケット		0	0	global market
+	グローブ		3	0	glove (esp. sports)|globe
+	グローブボックス;グローブ・ボックス		0	0	glove box; glove compartment
+	グローランプ;グロー・ランプ		0	0	glow lamp
+	グローヴ		0	0	glove
+	グロッキー;グロッギー		0	0	groggy
+	グロッサリー;グロサリー		0	0	glossary
+	グロテスク		3	0	grotesque
+	グロリア;グローリア		3	0	Gloria
+	ゴルフバッグ;グルフバッグ;ゴルフ・バッグ		0	0	golf bag
+さ行;サ行;左行;佐行	さぎょう=さ行,左行,佐行;サぎょう=サ行		0	0	the "sa" column of the Japanese syllabary table (sa, shi, su, se, so)
+ｐＨ	ペーハー;ピーエイチ;ピーエッチ;ペー・ハー;ピー・エイチ;ピー・エッチ		0	0	pH
+燐寸	マッチ		5	1	match (to light fire with)
+リン酸;燐酸	リンさん=リン酸;りんさん=燐酸		0	0	phosphoric acid (H3PO4)
+	くらい;ぐらい		3	0	approximately; about; around; or so|to (about) the extent that; (almost) enough that; so ... that ...; at least|as ... as ...; like
+厩;廐;馬屋;廏	うまや;まや=馬屋		1	0	stable; barn
+苛める;虐める	いじめる	1	5	1	to ill-treat; to bully; to torment; to pick on|to be tough on (e.g. one's body); to treat harshly
+懐;懷	ふところ		6	0	inside the breast of one's clothing (esp. kimono); bosom; (breast) pocket|space between one's chest and outstretched arms; (one's) reach|heart (e.g. of a mountain); bosom (e.g. of nature); depths; inner part|mind; heart; inner thoughts|money (one is carrying); purse; pocketbook
+懐かしい	なつかしい	i	6	0	dear (old); fondly-remembered; beloved; missed
+懐かしむ	なつかしむ	5	4	0	to yearn for (someone, something); to miss
+懐く	なつく;なずく;なづく	5	0	1	to become attached (to); to take (to); to become affectionate (with); to be tamed
+懐ける	なつける	1	0	0	to win over; to win another's heart
+懐疑	かいぎ		6	0	doubt; skepticism; scepticism; disbelief
+懐旧	かいきゅう		0	0	reminiscence; nostalgia; thinking fondly of the past; recalling the old days
+懐古	かいこ		1	0	reminiscence; nostalgia; thinking fondly of the past; recalling the old days
+懐柔	かいじゅう		1	0	winning over; placation; gentle persuasion
+懐石料理	かいせきりょうり		1	0	traditional Japanese meal brought in courses|tea-ceremony dishes
+懐胎	かいたい		0	0	conception; becoming pregnant; pregnancy
+懐中	かいちゅう		0	0	one's pocket
+懐中電灯;懐中電燈	かいちゅうでんとう		1	0	(electric) torch; flashlight
+懐中物	かいちゅうもの		0	0	purse; handbag; pocketbook
+懐刀	ふところがたな		1	0	dagger; stiletto|confidant; right-hand man
+懐妊	かいにん		1	0	pregnancy; conception
+懐炉	かいろ;カイロ		0	1	pocket heater; hand warmer; heater pack
+拐帯	かいたい		0	0	absconding with money
+缶;罐;鑵	かん;カン		7	0	can; tin|canned food
+缶詰;缶詰め;罐詰め;罐詰	かんづめ		6	0	canned food; tinned food|confining someone (e.g. so they can concentrate on work)|being stuck in a confined space
+岩;巌;磐;巖	いわ		7	0	rock; boulder|crag; cliff|anchor
+偽り;詐り	いつわり		1	0	lie; falsehood; fiction; fabrication
+偽る;詐る;譃わる	いつわる	5	1	0	to lie; to cheat; to pretend; to feign|to trick; to deceive
+虐げる	しいたげる	1	1	0	to oppress; to persecute; to tyrannize
+虐殺	ぎゃくさつ		7	0	slaughter; massacre
+虐政	ぎゃくせい		0	0	tyranny; despotism
+虐待	ぎゃくたい		5	0	abuse; ill-treatment; maltreatment; mistreatment
+宮司	ぐうじ		1	0	chief priest
+救世	きゅうせい;ぐぜ;くせ		1	0	salvation
+求道	きゅうどう;ぐどう		1	0	seeking after truth
+求法者	ぐほうしゃ		0	0	inquirer
+供祭	ぐさい		0	0	offerings; offerings and worship
+供進	ぐしん		0	0	giving offerings
+供奉	ぐぶ		0	0	accompanying; being in attendance on|inner offerer (any of the 10 high-ranking monks serving at the inner offering hall)
+恐らく	おそらく		6	1	perhaps; likely; probably; I dare say
+恐れ;虞;畏れ;怖れ	おそれ		7	0	fear; horror; anxiety; concern
+恐れおののく;恐れ戦く	おそれおののく	5	0	0	to tremble with fear
+恐れ入る;畏れ入る	おそれいる	5	0	0	to be sorry; to beg pardon; to be much obliged; to feel small|to be grateful|to be amazed; to be filled with awe; to be surprised|to be disconcerted; to be embarrassed
+恐ろしい;怖ろしい	おそろしい	i	6	0	terrible; dreadful; terrifying; frightening|surprising; startling; tremendous; amazing
+恐喝	きょうかつ		5	0	blackmail; extortion; threat (to extort money)
+恐慌	きょうこう		6	0	panic; scare; consternation
+恐妻家	きょうさいか		0	0	hen-pecked husband
+恐妻病	きょうさいびょう		0	0	wife-phobia
+恐縮	きょうしゅく		6	0	feeling obliged; being grateful; being thankful; being sorry
+恐怖	きょうふ;くふ		7	0	fear; dread; dismay; terror
+恐怖症	きょうふしょう		1	0	phobia; morbid fear
+恐怖政治	きょうふせいじ		0	0	politics of fear; terrorism|reign of terror (esp. in the French revolution)
+恐懼	きょうく		0	0	being struck with awe
+桐	きり;キリ		4	0	paulownia (Paulownia tomentosa); empress tree; foxglove tree
+桐油	とうゆ		0	0	tung oil; (Chinese) wood oil
+倶発	ぐはつ		0	0	concurrence
+具	ぐ		4	0	tool; means|ingredients (added to soup, rice, etc.)|counter for sets of armor, utensils, furniture, etc.
+具現	ぐげん		1	0	incarnation; embodiment; realization; giving concrete form (to)
+具象	ぐしょう		4	0	embodying; expressing concretely
+具象的	ぐしょうてき		0	0	concrete; material; definite
+具象美術	ぐしょうびじゅつ		0	0	representational art
+具足	ぐそく		0	0	completeness; being fully equipped|(suit of) armor; armour
+具体	ぐたい		5	0	concrete; tangible; material
+具体化	ぐたいか		5	0	embodiment; materialization; actualization; realization
+具体策	ぐたいさく		0	0	concrete plan
+具体的	ぐたいてき		7	0	concrete; definite; specific; material
+具体例	ぐたいれい		0	0	concrete example
+具陳	ぐちん		0	0	report in detail; formal statement
+具有	ぐゆう		0	0	preparedness; possession
+愚挙	ぐきょ		0	0	foolish undertaking
+愚行	ぐこう		1	0	foolish act; folly
+愚妻	ぐさい		0	0	wife
+愚人	ぐじん		0	0	fool
+愚生	ぐせい		0	0	I; me
+愚痴;愚癡	ぐち		6	0	idle complaint; grumble|moha (ignorance, folly)
+愚直	ぐちょく		1	0	simple honesty; tactless frankness
+愚鈍	ぐどん		0	0	stupidity; silliness; asininity; imbecility
+愚昧	ぐまい		0	0	stupid
+愚民	ぐみん		0	0	ignorant people
+愚問	ぐもん		0	0	foolish question
+愚劣	ぐれつ		0	0	foolishness; stupidity; silliness
+愚連隊;ぐれん隊	ぐれんたい		1	0	gang of young toughs; hooligans; hoodlums; hoods
+愚弄	ぐろう		1	0	mockery; derision; ridicule
+虞美人草	ぐびじんそう;グビジンソウ		0	0	common poppy (Papaver rhoeas); corn poppy; field poppy; red poppy
+偶因	ぐういん		0	0	contingent cause
+偶詠	ぐうえい		0	0	impromptu poem
+偶感	ぐうかん		0	0	random thoughts
+偶吟	ぐうぎん		0	0	impromptu poem
+偶語	ぐうご		0	0	conversation
+偶作	ぐうさく		0	0	something accidentally accomplished; two working together
+偶人	ぐうじん		0	0	puppet; doll
+偶数	ぐうすう		6	0	even number
+偶成	ぐうせい		0	0	impromptu
+偶然	ぐうぜん		6	0	coincidence; chance; accident; fortuity|by chance; unexpectedly; accidentally|contingency (philosophy)
+偶像	ぐうぞう		6	0	image; idol; statue
+偶像化	ぐうぞうか		0	0	idolization; idolisation
+偶像教	ぐうぞうきょう		0	0	idolatry
+偶像教徒的	ぐうぞうきょうとてき		0	0	idolatrous
+偶像視	ぐうぞうし		0	0	idolization; idolisation
+偶像崇拝	ぐうぞうすうはい		0	0	idolatry; idol worship
+偶像破壊	ぐうぞうはかい		0	0	iconoclasm; image breaking
+偶像礼拝	ぐうぞうれいはい		0	0	idolatry
+偶発	ぐうはつ		4	0	sudden outbreak; accidental; incidental
+偶発的	ぐうはつてき		0	0	accidental; incidental; occasional; casual
+偶有	ぐうゆう		0	0	having an accident
+偶力	ぐうりょく		0	0	couple (of forces)
+寓意	ぐうい		1	0	hidden meaning; symbolism; moral
+寓話	ぐうわ		1	0	fable; allegory
+遇する	ぐうする	s	0	0	to entertain; to treat
+群	ぐん		7	0	group; bunch; crowd; throng|group
+群居	ぐんきょ		0	0	gregariousness
+群生	ぐんせい;ぐんじょう		1	0	growing en masse in one location (of plants)|living gregariously (of animals); living in flocks, herds, colonies, etc.|all animate creation
+群像	ぐんぞう		4	0	lively group (usu. young people); dynamic bunch|group (art)
+群体	ぐんたい		0	0	colony
+群島	ぐんとう		4	0	island group; archipelago
+群盗	ぐんとう		0	0	group of robbers; gang of robbers
+群馬県	ぐんまけん		0	0	Gunma prefecture (Kanto area)
+群発地震	ぐんぱつじしん		0	0	swarm earthquakes
+群雄	ぐんゆう		0	0	rival chiefs
+群雄割拠	ぐんゆうかっきょ		1	0	rivalry of local warlords; a number of powerful (talented, influential) persons standing by themselves in a given field
+群落	ぐんらく		1	0	many communities (villages); cluster of plants
+軍	ぐん		7	0	army; armed forces; troops|military authorities|team; group; troupe
+軍衣	ぐんい		0	0	military clothes
+軍医	ぐんい		4	0	military physician or surgeon
+軍医学校	ぐんいがっこう		0	0	military medical college
+軍医監	ぐんいかん		0	0	surgeon major general
+軍医総監	ぐんいそうかん		0	0	surgeon general
+軍営	ぐんえい		0	0	military camp
+軍歌	ぐんか		1	0	war song
+軍拡	ぐんかく		6	0	expansion of armaments
+軍拡競争	ぐんかくきょうそう		0	0	arms race; armaments race
+軍学	ぐんがく		0	0	military science; strategy; tactics
+軍楽	ぐんがく		1	0	military music
+軍楽手	ぐんがくしゅ		0	0	military bandsman
+軍楽隊	ぐんがくたい		0	0	military or naval band
+軍楽長	ぐんがくちょう		0	0	military band master
+軍官憲	ぐんかんけん		0	0	military authorities
+軍管区	ぐんかんく		0	0	military district
+軍艦	ぐんかん		6	0	warship; battleship
+軍器	ぐんき		0	0	implements of war
+軍旗	ぐんき		0	0	battle flag; standard; (regimental) colours; colors
+軍機	ぐんき		5	0	military secret; classified military material
+軍規;軍紀	ぐんき		0	0	military discipline|military regulations; military rules
+軍記	ぐんき		0	0	war chronicle
+軍記物語	ぐんきものがたり		0	0	war chronicle
+軍議	ぐんぎ		0	0	war council
+軍靴	ぐんか		1	0	military shoes; combat boots
+軍鶏	しゃも;ぐんけい;シャモ		0	1	game fowl; gamecock
+軍犬	ぐんけん		0	0	war dog
+軍鼓	ぐんこ		0	0	war drum
+軍功	ぐんこう		0	0	meritorious war service
+軍港	ぐんこう		1	0	naval port; naval station
+軍国	ぐんこく		1	0	nation at war; militant nation
+軍国主義	ぐんこくしゅぎ		6	0	militarism
+軍国色	ぐんこくしょく		0	0	military character
+軍使	ぐんし		0	0	truce bearer
+軍司令官	ぐんしれいかん		0	0	army commander
+軍司令部	ぐんしれいぶ		0	0	military headquarters
+軍士	ぐんし		0	0	soldiers
+軍師	ぐんし		0	0	strategist; tactician; schemer
+軍資	ぐんし		0	0	war materiel; military expenses; war fund; campaign funds
+軍資金	ぐんしきん		1	0	war funds; war chest|funds (for activities); campaign funds
+軍事	ぐんじ		7	0	military affairs
+軍事演習	ぐんじえんしゅう		0	0	military exercise
+軍事会議	ぐんじかいぎ		0	0	council of war
+軍事基地	ぐんじきち		0	0	military base
+軍事協定	ぐんじきょうてい		0	0	military pact
+軍事協力	ぐんじきょうりょく		0	0	military cooperation
+軍事教練	ぐんじきょうれん		0	0	military training
+軍事訓練	ぐんじくんれん		0	0	military exercise; drill
+軍事警察	ぐんじけいさつ		0	0	military police
+軍事顧問	ぐんじこもん		0	0	military adviser; military advisor
+軍事公債	ぐんじこうさい		0	0	war bond; war loan
+軍事工場	ぐんじこうじょう		0	0	war plant
+軍事行動	ぐんじこうどう		0	0	military movements
+軍事裁判	ぐんじさいばん		0	0	court-martial
+軍事裁判所	ぐんじさいばんしょ		0	0	military court
+軍事産業	ぐんじさんぎょう		0	0	defense contractor; defence contractor; defense industry; defence industry
+軍事施設	ぐんじしせつ		0	0	military installations
+軍事上	ぐんじじょう		0	0	military; strategic
+軍事戦略	ぐんじせんりゃく		0	0	military strategy
+軍事通	ぐんじつう		0	0	man versed in military affairs
+軍事通信員	ぐんじつうしんいん		0	0	war correspondent
+軍事的	ぐんじてき		0	0	military
+軍事的侵略	ぐんじてきしんりゃく		0	0	military aggression
+軍事当局者	ぐんじとうきょくしゃ		0	0	military authority
+軍事同盟	ぐんじどうめい		0	0	military alliance
+軍事犯	ぐんじはん		0	0	military offense; military offence
+軍事秘密	ぐんじひみつ		0	0	military secret
+軍事費	ぐんじひ		0	0	war funds; war expenditures; military spending
+軍事面	ぐんじめん		0	0	military aspect
+軍事輸送	ぐんじゆそう		0	0	military transport
+軍事力	ぐんじりょく		0	0	military force; military strength
+軍車	ぐんしゃ		0	0	tank (military vehicle)
+軍手	ぐんて		1	0	cotton gloves; working gloves
+軍需	ぐんじゅ		5	0	munitions; military stores
+軍需景気	ぐんじゅけいき		0	0	war prosperity
+軍需工業	ぐんじゅこうぎょう		0	0	munitions industry
+軍需工場	ぐんじゅこうじょう		0	0	war plant
+軍需産業	ぐんじゅさんぎょう		0	0	munitions industry; war industry
+軍需品	ぐんじゅひん		0	0	munitions; military stores
+軍縮	ぐんしゅく		7	0	reduction of armaments; disarmament
+軍縮協定	ぐんしゅくきょうてい		0	0	disarmament agreement
+軍書	ぐんしょ		0	0	military book; war history
+軍将	ぐんしょう		0	0	army commander
+軍情	ぐんじょう		0	0	military situation
+軍職	ぐんしょく		0	0	military profession; military post
+軍神	ぐんしん;いくさがみ;ぐんじん		0	0	god of war|war hero
+軍人	ぐんじん		7	0	military personnel; soldier
+軍人生活	ぐんじんせいかつ		0	0	military life
+軍陣	ぐんじん		0	0	camp; battlefield
+軍陣医学	ぐんじんいがく		0	0	military medicine
+軍制	ぐんせい		0	0	military system; military organization; military organisation
+軍勢	ぐんぜい		1	0	military forces; hosts; troops
+軍政	ぐんせい		4	0	military administration; military government; military junta|government affairs relating to the military
+軍政府	ぐんせいふ		0	0	military government
+軍政部	ぐんせいぶ		0	0	military government
+軍籍	ぐんせき		0	0	military or naval register; muster roll
+軍扇	ぐんせん		0	0	war fan; commander's war fan
+軍船	ぐんせん;いくさぶね		0	0	(wind or human-powered) warship
+軍僧	ぐんそう		0	0	chaplain
+軍曹	ぐんそう		1	0	sergeant
+軍装	ぐんそう		0	0	soldier's equipment
+軍属	ぐんぞく		4	0	civilian in military employ
+軍卒	ぐんそつ		0	0	soldier
+軍隊	ぐんたい		7	0	armed forces; military; troops
+軍隊化	ぐんたいか		0	0	militarization; militarisation
+軍隊行進曲	ぐんたいこうしんきょく		0	0	military march
+軍隊式	ぐんたいしき		0	0	military style; army style
+軍隊生活	ぐんたいせいかつ		0	0	army life
+軍隊葬	ぐんたいそう		0	0	military funeral
+軍団	ぐんだん		4	0	army corps; corps
+軍団長	ぐんだんちょう		0	0	corps commander
+軍談	ぐんだん		0	0	war story
+軍長	ぐんちょう		0	0	combat commander
+軍刀	ぐんとう		0	0	military sword; saber; sabre
+軍道	ぐんどう		0	0	military road
+軍馬	ぐんば		1	0	warhorse; army horse
+軍配	ぐんばい		4	0	gourd-shaped war fan|referee's fan|stratagem; tactics
+軍閥	ぐんばつ		0	0	military clique or party
+軍費	ぐんぴ		0	0	war funds; war expenditures
+軍備	ぐんび		7	0	armaments; military preparations
+軍備拡張	ぐんびかくちょう		0	0	expansion of armaments
+軍備管理	ぐんびかんり		0	0	arms control
+軍備縮小	ぐんびしゅくしょう		0	0	reduction of armaments; disarmament
+軍備制限	ぐんびせいげん		0	0	limitation of armaments
+軍備撤廃	ぐんびてっぱい		0	0	complete disarmament
+軍票	ぐんぴょう		1	0	military scrip
+軍夫	ぐんぷ		0	0	military porter
+軍部	ぐんぶ		5	0	military authorities; army circles
+軍部独裁	ぐんぶどくさい		0	0	military dictatorship
+軍服	ぐんぷく		4	0	military uniform
+軍放送	ぐんほうそう		0	0	military broadcast
+軍法	ぐんぽう		0	0	military law; martial law; tactics; strategy
+軍法会議	ぐんぽうかいぎ		1	0	court-martial
+軍帽	ぐんぼう		0	0	military cap
+軍民	ぐんみん		0	0	the military and civilians
+軍務	ぐんむ		1	0	military and naval affairs; military service
+軍門	ぐんもん		0	0	camp gate; general
+軍容	ぐんよう		0	0	military accouterments; military accoutrements; troop formation
+軍用	ぐんよう		5	0	for military use
+軍用艦	ぐんようかん		0	0	military ship
+軍用機	ぐんようき		0	0	military aircraft
+軍用金	ぐんようきん		0	0	war funds; war chest; campaign fund
+軍用犬	ぐんようけん		0	0	war dog
+軍用地図	ぐんようちず		0	0	army (topographic) map
+軍用鳩	ぐんようばと		0	0	carrier pigeon
+軍用品	ぐんようひん		0	0	military stores; munitions of war
+軍用輸送機	ぐんようゆそうき		0	0	military transport aircraft; military cargo aircraft
+軍律	ぐんりつ		0	0	martial law; articles of war; military disciple; military law
+軍略	ぐんりゃく		0	0	strategy; tactics
+軍旅	ぐんりょ		0	0	army; soldiers; war
+軍令	ぐんれい		0	0	military command
+軍令部	ぐんれいぶ		0	0	Naval General Staff
+軍礼	ぐんれい		0	0	military honors; military honours
+軍路	ぐんろ		0	0	military road
+軍荼利	ぐんだり		0	0	Kundali (tantric Buddhist deity)
+郡	ぐん;こおり		6	0	district; county|district (of 2-20 50-home neighbourhoods or townships, in the ritsuryo period)
+郡県	ぐんけん		0	0	counties and prefectures
+郡部	ぐんぶ		4	0	rural districts; counties
+結う	ゆう;いう	5	5	0	to do up (hair); to dress; to arrange|to tie; to bind; to fasten; to make (a fence)
+結び	むすび		7	0	ending; conclusion|join; union; connecting|knot; knotting|rice ball
+結び合わせる;結び合せる	むすびあわせる	1	0	0	to tie; to link; to connect; to correlate
+結びつき;結び付き	むすびつき		4	0	connection; relation
+結びつく;結び付く	むすびつく	5	4	0	to be related; to be connected; to be joined together|to result in; to lead to; to bring about
+結び付ける;結びつける	むすびつける	1	1	0	to combine; to join; to tie on; to attach with a knot
+結び目	むすびめ		0	0	knot
+結ぶ	むすぶ	5	7	0	to tie; to bind; to link|to bear (fruit)|to close (e.g. deal); to confirm; to conclude|to connect (two distant places)|to close tightly; to purse (e.g. lips)
+結わえる	ゆわえる	1	0	0	to bind; to fasten; to tie up
+結果	けっか		7	0	result; consequence; outcome; effect|coming to fruition; bearing fruit|as a result; consequently; therefore
+結果論	けっかろん		1	0	hindsight-based opinion
+結核	けっかく		7	0	tuberculosis; tubercule
+結球	けっきゅう		0	0	head (of cabbage, lettuce, etc.)|forming a head; coming to a head
+結局	けっきょく		7	0	after all; in the end; ultimately; eventually|conclusion; end|end of a game of go, shogi, etc.
+結言	けつげん		0	0	summary; wrap-up
+結語	けつご		0	0	conclusion; concluding remarks
+結構	けっこう		7	0	splendid; nice; wonderful; delicious|sufficient; fine (in the sense of "I'm fine"); (by implication) no thank you|well enough; OK; tolerable|quite; reasonably; fairly; tolerably
+結合	けつごう		6	0	combination; union; binding; catenation|bond
+結合子	けつごうし		0	0	association; connector
+結婚	けっこん		7	0	marriage
+結婚指輪	けっこんゆびわ		0	0	wedding ring; wedding band
+結婚式	けっこんしき		5	0	marriage ceremony; wedding; nuptials
+結婚祝い;結婚祝	けっこんいわい		0	0	wedding present
+結婚披露宴	けっこんひろうえん		0	0	wedding reception banquet
+結社	けっしゃ		4	0	association; society
+結社の自由	けっしゃのじゆう		0	0	freedom of association
+結集	けっしゅう		5	0	concentration (of efforts, forces, etc.); gathering together; regimentation; marshalling
+結晶	けっしょう		6	0	crystal; crystallization; crystallisation|fruits (of labor, union, etc.)
+結晶系	けっしょうけい		0	0	system of crystallization; system of crystallisation
+結審	けっしん		1	0	conclusion of trial (hearing)
+結成	けっせい		7	0	formation; combination
+結石	けっせき		1	0	calculus (concretion of minerals formed inside the body)
+結節	けっせつ		1	0	knot; nodule; tubercule; node
+結束	けっそく		5	0	union; unity; solidarity|bundling; binding; tying
+結託;結托	けったく		1	0	conspiracy; collusion
+結腸	けっちょう		1	0	colon
+結党	けっとう		4	0	formation of a party
+結納	ゆいのう		1	0	engagement gift; (ceremonial) exchange of engagement gifts
+結髪	けっぱつ		0	0	hairdressing; hairdo
+結膜	けつまく		0	0	conjunctiva (eye)
+結膜炎	けつまくえん		0	0	conjunctivitis
+結末	けつまつ		6	0	end; conclusion
+結論	けつろん		7	0	conclusion
+結紮	けっさつ		0	0	ligation; ligature
+結紮糸	けっさつし		0	0	ligature
+結紮術	けっさつじゅつ		0	0	ligature
+限り	かぎり		7	0	limit; limits; bounds|degree; extent; scope|the end; the last|as long as ...; as far as ...; as much as ...; to the limits of ...|unless ...
+限りない;限り無い	かぎりない	i	4	0	eternal; unlimited; endless
+限り無く;限りなく	かぎりなく		0	0	without end; exceedingly
+限る	かぎる	5	7	0	to restrict; to limit; to confine|to be restricted to; to be limited to; to be confined to|to be best (for); to be the best plan; to be the only way (to)
+限界	げんかい		7	0	limit; bound
+限界点	げんかいてん		0	0	threshold; breaking point
+限定	げんてい		7	0	limit; restriction
+限定的	げんていてき		0	0	limited; limiting; restrictive
+限度	げんど		7	0	limit; bounds
+限度額	げんどがく		5	0	limit (amount, e.g. on credit card, loan, expenditure)
+狐	きつね;けつね;きつ;キツネ		6	1	fox (esp. the red fox, Vulpes vulpes)|fox (i.e. a sly person)|soba or udon topped with deep-fried tofu|light brown; golden brown
+狐火	きつねび		0	0	St. Elmo's fire; will-o'-the-wisp
+狐格子	きつねごうし		0	0	lattice work
+狐疑逡巡	こぎしゅんじゅん		0	0	being in doubt and unable to decide; hesitation and indecision
+狐狸	こり		0	0	foxes and tanuki|sly fellow; deceiver
+狐うどん;狐饂飩	きつねうどん;けつねうどん;キツネうどん		0	1	udon with deep-fried tofu
+工面	くめん;ぐめん		1	0	contrivance; managing (to raise money)|one's financial condition
+佐賀県	さがけん		0	0	Saga prefecture (Kyushu)
+佐官	さかん		0	0	field officer
+佐幕	さばく		0	0	adherence to the shogunate
+詐欺	さぎ		7	0	fraud; swindle; graft; cheating
+詐欺師	さぎし		1	0	swindler; imposter; crook; cheater
+詐取	さしゅ		1	0	defrauding; swindle
+詐称	さしょう		1	0	misrepresentation; false statement
+座り込む;座りこむ;坐り込む;坐りこむ	すわりこむ	5	1	0	to sit down (and refuse to move); to sit-in (in protest)
+座る;坐る;据わる;据る	すわる	5	6	0	to sit; to squat|to assume (a position)|to hold steady; to hold still
+座高;坐高	ざこう		0	0	one's sitting height
+座禅;坐禅	ざぜん		6	0	zazen (seated Zen meditation, usu. in a cross-legged position)
+座布団;座ぶとん;座蒲団;坐蒲団	ざぶとん		6	0	zabuton (flat floor cushion used when sitting or kneeling; usu. rectangular)
+座敷;坐敷	ざしき		6	0	tatami room; tatami mat room; formal Japanese room|dinner party in a tatami room (esp. when a geisha or maiko attends)
+座薬;坐薬	ざやく		0	0	suppository
+才器;材器	さいき		0	0	talent; ability
+材質	ざいしつ		4	0	material|material properties; quality of material
+材木	ざいもく		6	0	lumber; timber
+材料	ざいりょう		7	0	ingredients; material|material (for a novel, experiment, etc.); subject matter; data|basis (for a decision); grounds; evidence|(market) factor
+姉;姐	あね		7	0	older sister; elder sister
+姉さん;姐さん	ねえさん;あねさん		6	0	older sister; elder sister|young lady|miss|ma'am
+姉御;姐御	あねご		0	0	elder sister
+子;児	こ		7	0	child|young (animal)|young woman; young geisha|offshoot|interest
+子	ね		3	0	the Rat (first sign of the Chinese zodiac)
+子育て	こそだて		3	0	child rearing; child raising; raising children; parenting
+子音	しいん;しおん		1	0	consonant
+子画面	こがめん		0	0	subsidiary screen; sub-screen; pop-up window
+子会社	こがいしゃ		5	0	subsidiary (company)
+子宮	しきゅう		4	0	womb; uterus
+子宮頸;子宮頚	しきゅうけい		0	0	uterine cervix
+子供;子ども;小供	こども		7	0	child
+こどもの日;子供の日	こどものひ		0	0	Children's Day (national holiday; May 5)
+子供たち;子どもたち;子供達;子ども達	こどもたち		3	0	children
+子供用	こどもよう		3	0	for use by children; for children
+子局	こきょく		0	0	(computer) slave station
+子細に見る	しさいにみる	1	0	0	to look closely
+子殺し	こごろし		0	0	infanticide; filicide
+子飼い	こがい		1	0	rearing from infancy|training from an early age (e.g. an apprentice); teaching from an early stage (e.g. a subordinate)
+子持ち;子持	こもち		1	0	parenthood; parent or someone with children on the way (esp. an expecting mother)|(of a fish) containing roe (eggs)
+子守;子守り	こもり		1	0	nursemaid; nanny; babysitter|child-minding; babysitting
+子守唄;子守歌	こもりうた		1	0	lullaby
+子種;子胤	こだね		0	0	child; offspring; issue|sperm; (one's) seed
+子女	しじょ		4	0	sons and daughters; children|girl
+子息	しそく		4	0	son
+子孫	しそん		7	0	descendant; posterity; offspring
+子弟	してい		4	0	children; sons; children and younger brothers|young people
+子ら;子等	こら		0	0	children
+ねずみ年;子年;ネズミ年	ねずみどし=ねずみ年,子年;ねどし=子年;ネズミどし=ネズミ年		0	0	year of the Rat
+子馬;小馬;仔馬	こうま		0	0	small horse; pony|foal; colt; filly
+子煩悩	こぼんのう		0	0	cherishing one's children; doting; adoring parent
+子分;乾児;乾分	こぶん		1	0	henchman; follower
+止まる;留まる;停まる;駐まる;止る;留る	とまる	5	6	0	to stop (moving); to come to a stop|to stop (doing, working, being supplied); to come to a halt; to cease; to be stopped|to alight; to perch on
+児	じ		0	0	child; boy
+児戯	じぎ		0	0	mere child's play
+児女	じじょ		0	0	boys and girls
+児曹	じそう		0	0	children
+児孫	じそん		0	0	children and grandchildren; descendants
+児童	じどう		7	0	children; juvenile
+児童画	じどうが		0	0	pictures drawn by a child
+児童劇	じどうげき		0	0	juvenile play
+児童心理学	じどうしんりがく		0	0	child psychology
+児童福祉	じどうふくし		0	0	child welfare
+児童文学	じどうぶんがく		0	0	juvenile literature
+実;子	み		5	0	fruit; nut|seed|(in broth) pieces of meat, vegetable, etc.|content; substance
+	ぐるり		6	0	surroundings; circumference
+助ける;援ける;救ける;扶ける;佐ける;佑ける;輔ける	たすける	1	6	0	to save; to rescue|to help; to assist|to support (financially); to contribute (to); to provide aid|to facilitate; to stimulate; to promote; to contribute to
+小指;子指	こゆび		6	0	little finger; pinky|little toe
+床しい;懐しい	ゆかしい	i	0	0	admirable; charming; refined|nostalgic|curious; eager to know (or see, experience, etc.)
+寝る;寐る	ねる	1	6	0	to sleep (lying down)|to go to bed; to lie in bed|to lie down|to sleep (with someone, i.e. have intercourse)|to lie flat (e.g. of hair)
+寝坊;寐坊	ねぼう		5	0	sleeping in late; oversleeping|late riser; sleepyhead
+切り;限り;切;限	きり		7	0	end; finish; stop|bounds; limits|delivery date (of a futures contract)|finale (of a noh song); end of an act (in jōruri or kabuki); final performance of the day (in vaudeville)|counter for slices (esp. thick slices); counter for cuts (e.g. fish, meat)
+限り無し;限無し	きりなし		0	0	boundlessness; endlessness; infinity|incessantness; continuousness
+駐在	ちゅうざい		5	0	residence; stay; (job) posting; being stationed (overseas, etc.)|residential police box; residential police box officer
+駐在員	ちゅうざいいん		0	0	resident employee; local staff; representative of a local office; employee assigned to an office
+駐車	ちゅうしゃ		7	0	parking (e.g. car)
+駐車場	ちゅうしゃじょう		7	0	parking lot; car park; carpark; parking garage
+駐停車	ちゅうていしゃ		0	0	stopping or parking a vehicle
+駐屯	ちゅうとん		4	0	stationing (troops); occupancy
+駐屯所	ちゅうとんじょ		0	0	military station; post
+駐屯地	ちゅうとんち		0	0	garrison; military base
+駐日	ちゅうにち		5	0	resident in Japan
+駐留	ちゅうりゅう		5	0	stationing (e.g. of troops); garrison
+駐留部隊	ちゅうりゅうぶたい		0	0	garrisoned forces
+駐輪場	ちゅうりんじょう		0	0	parking area for bicycles
+潮;汐	しお;うしお=潮		7	0	tide; current|sea water|opportunity; chance|thin soup of fish or shellfish boiled in seawater
+提げる	さげる	1	1	0	to take along; to hold in the hand|to hang (e.g. from the shoulder or waist)
+提案	ていあん		7	0	proposal; proposition; suggestion
+提案者	ていあんしゃ		0	0	proponent
+提起	ていき		6	0	raising (a question); bringing up (a problem); instituting (a lawsuit); filing (a claim)
+提議	ていぎ		0	0	proposal; motion
+提供	ていきょう		7	0	offer; tender; providing; supplying|sponsoring (a TV program)
+提供側	ていきょうがわ		0	0	sender (side of transaction)
+提携	ていけい		7	0	cooperation; tie-up; joint business; partnership
+提言	ていげん		5	0	proposal; motion; recommendation
+提示	ていじ		5	0	presentation; exhibit; suggest; citation
+提出;堤出	ていしゅつ		7	0	presentation (of documents); submission (of an application, report, etc.); production (e.g. of evidence); introduction (e.g. of a bill)
+提唱	ていしょう		4	0	advocacy; proposal
+提唱者	ていしょうしゃ		0	0	proponent; exponent; advocate
+提訴	ていそ		5	0	presenting a case; suing
+提灯;提燈	ちょうちん;ていとう		1	0	paper lantern; Chinese lantern; Japanese lantern
+提督	ていとく		1	0	admiral; commodore
+時鳥;子規;不如帰;杜鵑;霍公鳥;蜀魂;沓手鳥;杜宇;田鵑;沓直鳥;郭公	ほととぎす;しき=子規;ふじょき=不如帰;とけん=杜鵑;しょっこん=蜀魂;くつてどり=沓手鳥,沓直鳥;とう=杜宇;ホトトギス		0	1	lesser cuckoo (Cuculus poliocephalus)
+怖がる;恐がる	こわがる	5	6	0	to be afraid of; to fear; to dread; to be nervous (about)
+腐す	くさす	5	0	0	to speak ill of
+腐らす	くさらす	5	0	0	to let spoil; to leave to rot; to cause to rot; to corrode|to discourage; to dishearten
+腐り果てる	くさりはてる	1	0	0	to be corrupt
+腐る	くさる	5	6	0	to rot; to go bad; to decay; to spoil|to corrode; to weather; to crumble|to become useless; to blunt; to weaken (from lack of practice)|to become depraved; to be degenerate; to be morally bankrupt; to be corrupt|to be depressed; to be dispirited; to feel discouraged; to feel down
+腐れる	くされる	1	0	0	to spoil; to rot; to corrode
+腐れ縁;くされ縁	くされえん		0	0	(undesirable but) inseparable relationship
+腐朽	ふきゅう		0	0	deterioration; rot
+腐食;腐蝕	ふしょく		1	0	corrosion; etching; action of acid; rot|saprophagy
+腐心	ふしん		4	0	taking great pains (to do); making every effort; having a lot of trouble (doing); racking one's brains
+腐肉	ふにく		0	0	carrion; decaying flesh; tainted meat
+腐敗	ふはい		7	0	decomposition; putrefaction; putrescence; spoilage|corruption; degeneracy; decay; depravity
+某	ぼう		3	0	certain; one
+某国	ぼうこく		0	0	certain country
+某氏	ぼうし		0	0	a certain person; unnamed person; Mr. So-and-so; a certain someone who shall remain unnamed
+某所	ぼうしょ		0	0	certain place
+某日	ぼうじつ		0	0	certain day
+嵐	あらし		7	0	storm; tempest|uproar; hullabaloo; storm (e.g. of protest); winds (e.g. of change)
+利口;俐巧;悧巧;利巧	りこう		6	0	clever; intelligent; wise; bright|well-behaved (esp. children and pets); obedient; good
+厘;釐	りん=厘;り		5	0	one-hundredth; 0.3 mm (one-hundredth of a sun); 0.1 percent (one-hundredth of a wari); 0.0375 grams (one-hundredth of a monme)|rin (monetary unit; 0.001 yen)
+燐	りん;リン		0	1	phosphorus (P)
+燐灰石;リン灰石	りんかいせき=燐灰石;リンかいせき=リン灰石		0	0	apatite
+俐発	りはつ		0	0	cleverness; wisdom; intelligence
+厩肥;廐肥;廏肥	きゅうひ;うまやごえ		0	0	manure
+槐樹	かいじゅ		0	0	Japanese pagoda tree (Sophora japonica)
+筐体;筺体;きょう体	きょうたい		3	0	case (of a machine, computer, etc.); casing; housing; enclosure
+腋臭;狐臭;胡臭	わきが;えきしゅう=腋臭;わきくさ=腋臭;わきくそ=腋臭;ワキガ		0	1	body odor (odour); abnormal underarm odor
+褥瘡;蓐瘡	じょくそう		0	0	bedsore
+颶風	ぐふう		0	0	tornado; hurricane; typhoon
+饐える	すえる	1	0	1	to go bad; to turn sour
+黐	もち;モチ		0	0	birdlime|Nepal holly (Ilex integra)
+黐竿	もちざお		0	0	lime stick for catching insects
+何がし;何某;某	なにがし;なにぼう=何某		0	1	certain amount; some|certain person; Mr So-and-so; a certain ...
+供御	くご;ぐご;くぎょ		0	0	emperor's meal
+軍艦鳥	ぐんかんちょう;ぐんかんどり		0	0	frigate (bird) (Fregata spp.)
+軍兵	ぐんぴょう;ぐんぺい;ぐんびょう		5	0	armed forces; battle troops
+軍役	ぐんえき;ぐんやく		0	0	military service
+抱く;懐く	いだく	5	5	0	to hold in one's arms (e.g. a baby); to embrace; to hug|to have (a thought or feeling); to hold; to harbour (suspicion, doubt, etc.); to harbor
+箱;函;匣;筥;筐;凾	はこ;ハコ		7	0	box; case; chest; package|car (of a train, etc.)|shamisen case; shamisen|public building; community building|counter for boxes (or boxed objects)
+蟷螂;螳螂;鎌切;蟐螂	かまきり;とうろう=蟷螂,螳螂;いもじり=蟷螂;いいぼむしり=蟷螂;カマキリ		0	1	praying mantis (esp. the narrow-winged mantis, Tenodera angustipennis)
+恐れる;怖れる;畏れる;懼れる;惧れる	おそれる	1	6	0	to fear; to be afraid of
+思う;想う;念う;憶う;懐う;惟う	おもう	5	7	0	to think; to consider; to believe; to reckon|to think (of doing); to plan (to do)|to judge; to assess; to regard|to imagine; to suppose; to dream|to expect; to look forward to
+拐かす;勾引かす;勾かす	かどわかす	5	0	1	to kidnap
+狐付き;狐憑き	きつねつき		0	0	possession by a fox spirit; person possessed by a fox spirit
+厩舎;廐舎;廏舎;きゅう舎	きゅうしゃ		0	0	barn; stable
+恐竜;恐龍	きょうりゅう		5	0	dinosaur
+具合;工合;具合い;工合い	ぐあい=具合,工合;ぐわい		7	0	condition; state|health; state (of health)|way; manner|circumstance; luck|face; dignity; decency; propriety
+群衆	ぐんしゅう;ぐんしゅ;ぐんじゅ		6	0	group (of people); crowd; horde; throng
+群集;群聚	ぐんしゅう		5	0	crowd; community; group; herd
+決着;結着	けっちゃく		5	0	conclusion; decision; end; settlement
+子犬;仔犬;小犬	こいぬ		3	0	puppy|small dog
+子牛;小牛;仔牛;犢	こうし;こうじ		6	0	calf; small cow
+子供じみた;子供染みた	こどもじみた		0	0	childish; child-like; immature; infantile
+子猫;仔猫;子ネコ;小猫;子ねこ;仔ネコ	こねこ=子猫,仔猫,小猫,子ねこ;こネコ=子ネコ,仔ネコ;コネコ		4	0	kitten|small cat
+子羊;仔羊;小羊;羔	こひつじ		5	0	lamb
+怖い;恐い	こわい	i	6	0	scary; frightening; eerie; dreadful
+攫う;掠う;拐う	さらう	5	0	1	to carry off; to run away with; to sweep away; to snatch|to take entirely for oneself; to monopolize
+潮干狩り;潮干狩;汐干狩り;汐干狩	しおひがり		1	0	shell gathering (at low tide); clamming
+子細;仔細	しさい		1	0	reasons; circumstances; significance; particulars|hindrance; obstruction; interference
+盤石;磐石	ばんじゃく		1	0	huge rock|firmness; solidity
+某々;某某	ぼうぼう		0	0	so-and-so
+具備	ぐび		0	0	possessing (what is required); having; fulfilling (conditions); satisfying (requisites)
+虐め;苛め	いじめ;イジメ		5	1	bullying; teasing
+恐る恐る	おそるおそる		6	0	fearfully; timidly; nervously; cautiously
+恐るべき;畏るべき	おそるべき		5	0	dreadful; terrible; horrible; deplorable|fearsome; formidable; awesome; redoubtable
+座礁;坐礁	ざしょう		1	0	running aground; being stranded; grounding; beaching
+座乗;坐乗	ざじょう		0	0	(commander, visiting dignitary) going on board (warship, plane)
+座視;坐視	ざし		1	0	remaining an idle spectator; looking on unconcernedly (doing nothing)
+愚	ぐ		5	0	foolishness; silliness; stupidity; folly
+拐取	かいしゅ		0	0	abducting (legal term)
+結団	けつだん		1	0	forming into an organization; forming into an organisation; setting up a group
+結実	けつじつ		1	0	fruition; fructification; bearing fruit|bearing fruit (of efforts, plans, etc.); coming to fruition; yielding success; paying off
+駐支	ちゅうし		0	0	resident in China
+軍人風	ぐんじんふう		0	0	of military bearing
+嵐の前の静けさ	あらしのまえのしずけさ		0	0	calm before a storm; lull before the storm
+腐乱;腐爛	ふらん		1	0	decomposition; ulceration
+グラム当量	グラムとうりょう		0	0	gram equivalent
+結露	けつろ		1	0	condensation; formation of dew
+愚図る	ぐずる	5	0	1	to grumble; to be unsettled; to grizzle
+	グチャ;ぐちゃ		0	0	splat!
+	グラッと;グラっと;ぐらっと		0	0	shaking violently
+	ぐんと;グンと		0	0	remarkably; noticeably
+	ぐんにゃり;ぐんなり		0	0	limp; listless; enervated; having no energy|flaccid; wilting; soft; having no shape
+子持昆布	こもちこんぶ		0	0	kelp with herring roe (sushi type)
+懐紙	かいし;ふところがみ		0	0	paper folded and tucked inside the front of one's kimono (esp. for use at the tea ceremony)|paper used for writing tanka
+子を見ること親に如かず;子を見る事親に如かず	こをみることおやにしかず		0	0	the parent is the best judge of the child
+結縄	けつじょう		0	0	knotted cord or rope|quipu; quippu
+子宝	こだから		1	0	the treasure that is children; children
+子供だまし;子供騙し	こどもだまし		0	0	trick that may deceive a child; transparent ploy; mere child's play; kid stuff
+子供心	こどもごころ		1	0	childlike mind; judgment as a child (judgement)
+腐り	くさり		1	0	rottenness; decay; corruption
+子房	しぼう		0	0	ovary
+子午線	しごせん		1	0	meridian; meridian line
+子爵	ししゃく		0	0	viscount
+子葉	しよう		0	0	cotyledon; seed leaf
+	グール		3	0	ghoul
+	グラディウス		0	0	gladius
+	グリフォン		0	0	griffon; gryphon
+	グレムリン		0	0	gremlin
+愚息	ぐそく		0	0	(one's) son
+懐郷	かいきょう		0	0	nostalgia; homesickness; longing for home
+恐水病	きょうすいびょう		0	0	hydrophobia
+駐英	ちゅうえい		0	0	stationed in the United Kingdom; resident in the United Kingdom
+結願	けちがん		0	0	expiration of term of a vow
+腐儒	ふじゅ		0	0	pedant; worthless scholar
+提要	ていよう		0	0	summary; outline; compendium
+提琴	ていきん		0	0	tiqin (2 or 4-stringed Chinese instrument played with a bow)|violin
+座り;坐り	すわり		4	0	sitting|stability
+子役	こやく		4	0	dramatic role for child; child actor
+	グレネード		0	0	grenade
+愚案	ぐあん		0	0	foolish idea|(one's own) idea; my humble opinion
+軍人恩給	ぐんじんおんきゅう		0	0	military pension
+軍足	ぐんそく		0	0	soldier's socks
+軍事政権	ぐんじせいけん		0	0	military regime
+軍事封鎖	ぐんじふうさ		0	0	military blockade
+軍事援助	ぐんじえんじょ		0	0	military assistance
+軍事境界線	ぐんじきょうかいせん		0	0	military demarcation line
+軍事衛星	ぐんじえいせい		0	0	military satellite
+軍事顧問団	ぐんじこもんだん		0	0	military assistance advisory group
+軍国主義者	ぐんこくしゅぎしゃ		0	0	militarist
+軍産複合体	ぐんさんふくごうたい		0	0	military-industrial complex
+軍略家	ぐんりゃくか		0	0	strategist
+軍備削減	ぐんびさくげん		0	0	arms reduction
+軍備競争	ぐんびきょうそう		0	0	arms race
+軍葬	ぐんそう		0	0	military funeral
+軍隊教育	ぐんたいきょういく		0	0	military training
+軍艦旗	ぐんかんき		0	0	naval ensign
+郡役所	ぐんやくしょ		0	0	county offices
+郡県制度	ぐんけんせいど		0	0	county and prefecture system
+群小	ぐんしょう		0	0	trifling; minor; petty
+群羊	ぐんよう		0	0	flock of sheep; collection of weaklings
+群臣	ぐんしん		0	0	a crowd or large number of one's retainers or subjects
+群盲	ぐんもう		0	0	the blind masses; the ignorant masses; the unenlightened masses|many blind people
+群青	ぐんじょう		1	0	ultramarine
+群発	ぐんぱつ		0	0	repeated occurrence
+群峰	ぐんぽう		0	0	(the many peaks of a) mountain range
+群棲	ぐんせい		0	0	living gregariously (of animals); living in flocks, herds, colonies, etc.
+群集心理	ぐんしゅうしんり		0	0	mass psychology; mob psychology; crowd psychology|herd mentality; group mind
+群集行動	ぐんしゅうこうどう		0	0	crowd behavior; crowd behaviour
+群舞	ぐんぶ		1	0	group dancing
+群議	ぐんぎ		0	0	multitude of opinions
+拐引	かいいん		0	0	carrying off by deception; kidnap
+懐中鏡	かいちゅうかがみ		0	0	pocket mirror
+懐手;ふところ手	ふところで		0	0	with hands in pockets; idleness
+懐旧談	かいきゅうだん		0	0	reminiscences; talking about old times
+懐炉灰	かいろばい		0	0	fuel source for a (pocket) body warmer
+懐具合;ふところ具合;懐工合	ふところぐあい		0	0	one's financial standing
+懐抱	かいほう;かいぼう		0	0	bearing in mind (a thought, feeling, etc.)
+懐郷病	かいきょうびょう		0	0	homesickness
+懐剣	かいけん		0	0	dagger
+懐勘定	ふところかんじょう		0	0	one's financial standing
+懐疑心	かいぎしん		0	0	skepticism; scepticism; doubt
+懐疑主義	かいぎしゅぎ		0	0	skepticism; scepticism
+懐疑主義者	かいぎしゅぎしゃ		0	0	skeptic; sceptic
+懐疑論	かいぎろん		0	0	skepticism; scepticism
+恐れ気;恐気	おそれげ		0	0	fear; dread; fright
+恐れ多い;畏れ多い;おそれ多い	おそれおおい	i	0	0	awesome; awe-inspiring; august|discourteous (to a superior); lacking due respect
+恐怖心	きょうふしん		0	0	fear; terror
+強持て;恐持て	こわもて		0	0	deferential treatment (out of fear)
+恐恐;恐々	きょうきょう		0	0	respect (epistolary usage)
+恐々;怖々;恐恐;怖怖	こわごわ		0	0	fearfully; timidly; cautiously; nervously
+恐悦;恭悦	きょうえつ		0	0	delight
+恐喝罪	きょうかつざい		0	0	(the crime of) extortion
+恐察	きょうさつ		0	0	taking another's opinion into consideration
+桐一葉	きりひとは		0	0	falling paulownia leaf signaling the beginning of autumn (fall)
+駐在所	ちゅうざいしょ		1	0	police substation; residential police box
+駐米	ちゅうべい		0	0	stationed in the United States; resident in the United States
+駐兵	ちゅうへい		0	0	stationing of troops
+駐車違反	ちゅうしゃいはん		0	0	parking violation
+駐車禁止	ちゅうしゃきんし		0	0	No Parking; Parking Prohibited|prohibition of parking; parking ban
+駐留軍	ちゅうりゅうぐん		0	0	stationed troops
+潮合;潮合い;汐合;汐合い	しおあい		0	0	tidal hour|right time; favourable opportunity (favorable)
+潮汲み;汐汲み	しおくみ		0	0	drawing seawater to make salt; person who draws water from the sea
+偶蹄類	ぐうているい		0	0	artiodactyls; even-toed ungulates
+寓目	ぐうもく		0	0	fastening one's eyes upon
+寓言	ぐうげん		0	0	allegory; fable
+寓居	ぐうきょ		0	0	temporary abode; staying on a temporary basis
+寓意小説	ぐういしょうせつ		0	0	allegory; allegorical tale
+具申	ぐしん		1	0	offering a full report to a superior
+具体性	ぐたいせい		0	0	concreteness; feasibility
+具案	ぐあん		0	0	drafting a plan; draft plan|concrete plan
+具眼	ぐがん		0	0	discerning
+具眼の士	ぐがんのし		0	0	discerning man
+居ながら;居乍ら;坐ら	いながら		0	0	from where one sits; while sitting by
+結了	けつりょう		0	0	completion
+結氷	けっぴょう		0	0	freezing (over); ice; frost
+結氷期	けっぴょうき		0	0	freezing or frost season
+結句	けっく		0	0	last line of a poem|finally
+結合組織	けつごうそしき		0	0	connective tissue
+結団式	けつだんしき		0	0	ceremony celebrating the formation of an organization (organisation)
+結尾	けつび		0	0	end; close; conclusion
+結びの神	むすびのかみ		0	0	Cupid
+結核菌	けっかくきん		0	0	tubercle bacillus; tuberculosis germ
+結納金	ゆいのうきん		0	0	betrothal money
+結婚行進曲	けっこんこうしんきょく		0	0	wedding march
+結婚記念日	けっこんきねんび		0	0	wedding anniversary
+結晶学	けっしょうがく		0	0	crystallography
+結滞	けったい		0	0	arrhythmia; intermittent pulse
+結盟	けつめい		0	0	concluding an alliance; making a pledge
+結い綿	ゆいわた		0	0	traditional hairstyle worn by unmarried women
+腐葉土	ふようど		1	0	humus; leaf mold; leaf mould; mulch
+腐植土	ふしょくど		0	0	humus (soil); mold
+提出者	ていしゅつしゃ		0	0	presenter; submitter; proposer
+提示部	ていじぶ		0	0	(musical) exposition
+提灯行列	ちょうちんぎょうれつ		0	0	lantern procession
+提灯持ち;提灯持	ちょうちんもち		0	0	lantern bearer|flatterer; booster; brown-noser
+材木屋	ざいもくや		0	0	lumber dealer
+材木商	ざいもくしょう		0	0	lumber dealer
+燐火	りんか		0	0	phosphorous light; ignis fatuus; will-o'-the-wisp
+燐光;リン光	りんこう=燐光;リンこう=リン光		1	0	phosphorescence
+燐鉱;リン鉱	りんこう=燐鉱;リンこう=リン鉱		0	0	phosphoric ore
+リン酸肥料;燐酸肥料	リンさんひりょう=リン酸肥料;りんさんひりょう=燐酸肥料		0	0	phosphate fertilizer; phosphate fertiliser
+某月	ぼうげつ		0	0	a certain month
+某誌	ぼうし		0	0	a certain publication
+左様;然様;佐様	さよう		0	1	so; like that|that's right; indeed|let me see...
+詐術	さじゅつ		0	0	swindling
+詐欺罪	さぎざい		0	0	fraud
+限外	げんがい		0	0	excess; extra
+限定版	げんていばん		0	0	limited edition
+限定戦争	げんていせんそう		0	0	limited war
+限界状況	げんかいじょうきょう		0	0	critical situation
+限界効用	げんかいこうよう		0	0	marginal utility
+限界顕微鏡	げんかいけんびきょう		0	0	high magnification microscope
+虐使	ぎゃくし		0	0	driving someone too hard
+子子孫孫;子々孫々	ししそんそん		0	0	one's descendants; one's offspring; posterity
+子午環	しごかん		0	0	meridian circle
+子方	こかた		0	0	child's role in noh dance; child actor (in noh)|henchman; follower
+子沢山;子だくさん	こだくさん		0	0	many children; large family
+子供扱い	こどもあつかい		0	0	treating someone like a child
+子供服	こどもふく		0	0	children's clothing
+子捕り	ことり		0	0	(game of) catch-the-child
+子宮外妊娠	しきゅうがいにんしん		0	0	ectopic pregnancy
+子宮後屈	しきゅうこうくつ		0	0	retroversion of the uterus; tipped uterus
+子宮筋腫	しきゅうきんしゅ		0	0	fibroid; uterine myoma
+子宮癌;子宮がん	しきゅうがん		0	0	uterine cancer
+子株	こかぶ		0	0	(plant's) new bulb|new stocks; new shares
+子連れ	こづれ		0	0	taking one's children along (to an event, into a new marriage, etc.)|parent with child
+子福者	こぶくしゃ		0	0	person blessed with many children
+子癇	しかん		0	0	eclampsia
+子嚢	しのう		0	0	ascus; seed pod
+愚民政策	ぐみんせいさく		0	0	policy of keeping the people ignorant and easily subjugated
+愚兄	ぐけい		0	0	foolish older brother|older brother
+愚考	ぐこう		0	0	foolish thought|(one's own) thought; (one's own) idea
+愚作	ぐさく		0	0	poor piece of work; rubbish|one of my works
+愚弟	ぐてい		0	0	younger brother|stupid younger brother
+愚図	ぐず		0	0	dullard; indecisive person
+愚見	ぐけん		0	0	one's humble opinion
+愚者	ぐしゃ		0	0	fool; nitwit|The Fool (Tarot card)
+愚物	ぐぶつ		0	0	fool
+愚策	ぐさく		0	0	stupid plan; inane way of doing something|(one's own) plan or project
+愚僧	ぐそう		0	0	silly monk; foolish monk|I; me
+愚意	ぐい		0	0	one's humble opinion
+愚説	ぐせつ		0	0	foolish opinion; one's opinion
+愚論	ぐろん		0	0	foolish argument or view
+紅蓮	ぐれん		0	0	bright red|crimson lotus flower
+座食;坐食	ざしょく		0	0	living in idleness
+坐骨神経痛;座骨神経痛	ざこつしんけいつう		0	0	sciatica; sciatic neuralgia; ischiodynia; ischias
+坐像;座像	ざぞう		0	0	seated figure (e.g. of Buddha); sedentary statue; sedentary image
+座職;坐職	ざしょく		0	0	sedentary work
+きつね色;キツネ色;狐色	きつねいろ=きつね色,狐色;キツネいろ=キツネ色		0	0	light brown; golden brown
+狐の嫁入り;きつねの嫁入り;キツネの嫁入り	きつねのよめいり=狐の嫁入り,きつねの嫁入り;キツネのよめいり=キツネの嫁入り		0	0	rain shower while the sun shines; sun shower
+狐猿	きつねざる;キツネザル		0	1	lemur
+狐疑	こぎ		0	0	indecision
+結い上げる;結上げる	ゆいあげる	1	0	0	to wear one's hair up; to arrange one's hair
+愚図つく	ぐずつく	5	0	1	to dawdle; to waste time doing nothing in particular|to fret; to sulk; to complain|to rain on and off
+愚痴る	ぐちる;グチる	5	0	0	to grumble; to gripe; to complain
+恐がり;怖がり	こわがり		0	0	coward; timid person
+懐が寂しい;懐が淋しい	ふところがさびしい	i	0	0	strapped for cash; hard up
+右筆;祐筆	ゆうひつ		0	0	private secretary; amanuensis
+恐るるなかれ;恐るる勿れ	おそるるなかれ		0	0	Be not afraid
+恐れ多くも;畏れ多くも;おそれ多くも	おそれおおくも		0	0	graciously
+限りある;限り有る	かぎりある		0	0	finite; limited; restricted
+罐焚き	かまたき		0	0	stoker; fireman
+狐に化かされる	きつねにばかされる	1	0	0	to be deceived by a fox
+狐を落とす	きつねをおとす	5	0	0	to exorcise a fox spirit (from a person)
+恐悦がる	きょうえつがる	5	0	0	to chuckle with delight; to congratulate oneself
+桐材	きりざい		0	0	paulownia wood
+腐れ金	くされがね		0	0	paltry sum (of money)
+遇不遇	ぐうふぐう		0	0	happiness and sorrows
+具申書	ぐしんしょ		0	0	full (detailed) report
+弘誓	ぐぜい		0	0	Buddha's great vows
+具体案	ぐたいあん		0	0	concrete proposal
+弘法	ぐほう		0	0	spreading Buddhist teachings
+軍国調	ぐんこくちょう		0	0	wartime atmosphere
+郡制	ぐんせい		0	0	county system
+郡長	ぐんちょう		0	0	district headman; head county official
+軍当局	ぐんとうきょく		0	0	military authorities
+軍門に下る;軍門に降る;軍門にくだる	ぐんもんにくだる	5	0	0	to capitulate; to surrender; to submit to; to concede
+軍を進める	ぐんをすすめる	1	0	0	to move troops forward
+群をなして;群を成して	ぐんをなして		0	0	in crowds; in a group; in swarms
+結縁	けちえん		1	0	making a connection (with Buddha)
+結婚を許す	けっこんをゆるす	5	0	0	to give permission to marry
+結締組織	けっていそしき		0	0	connective tissue
+結論を下す	けつろんをくだす	5	0	0	to draw a conclusion
+限度を超える	げんどをこえる	1	0	0	to go beyond the limit; to pass the limit
+子供連れ	こどもづれ		0	0	accompanied by children
+子供に甘い	こどもにあまい	i	0	0	indulgent to (one's) children
+子供に掛かる	こどもにかかる	5	0	0	to depend on one's children
+子供を妊む	こどもをはらむ	5	0	0	to conceive; to become pregnant
+子豚;仔豚	こぶた		0	0	piglet
+子を宿す	こをやどす	5	0	0	to be pregnant; to be with child
+佐幕派	さばくは		0	0	supporters of the shogun
+虐げられた人々;虐げられた人人	しいたげられたひとびと		0	0	the oppressed; downtrodden people
+子音群	しいんぐん		0	0	consonant cluster
+駐伊	ちゅうい		0	0	stationed in Italy
+駐独	ちゅうどく		0	0	stationed in Germany; resident in Germany
+駐日大使	ちゅうにちたいし		0	0	ambassador to Japan
+子の時	ねのとき		0	0	midnight
+腐刑	ふけい		0	0	castration
+懐が痛む	ふところがいたむ	5	0	0	to make a dent in one's purse; to have to pay out of one's own pocket
+懐銭	ふところぜに		0	0	pocket money
+某高校	ぼうこうこう		0	0	a certain high school
+某の仕業	ぼうのしわざ		0	0	the work (doings) of so-and-so
+結び目を解く	むすびめをほどく	5	0	0	to undo a knot
+嵐気	らんき		0	0	mountain mist; mountain air
+子ども部屋;子供部屋;こども部屋	こどもべや		0	0	child's room; nursery
+籐製	とうせい		0	0	rattan
+	グレイブ		0	0	grave
+	グーングニル		0	0	Gungnir (spear of Odin)
+子音性	しいんせい		0	0	consonantal
+群伝搬時間	ぐんでんぱんじかん		0	0	group delay (in fibre optics, fiber optics)
+群速度	ぐんそくど		0	0	group velocity (in fibre optics, fiber optics)
+	グルイン		0	0	group interview
+子ギャル	こギャル;コギャル		0	1	obsessively trend-conscious teenage girl
+懐メロ	なつメロ;ナツメロ		0	0	nostalgic song; golden oldie
+小マダム;子マダム	こマダム;コマダム		0	1	little madam; young and fashion-conscious woman married to a high-earning man
+軍艦巻き;軍艦巻	ぐんかんまき		0	0	battleship sushi; gunkan maki; sushi made by wrapping a strip of nori around a rice ball with a topping
+懐疑派	かいぎは		0	0	the skeptics (in philosophy) (sceptics)
+懐柔策	かいじゅうさく		0	0	measure to win somebody over to one's side
+恐怖映画	きょうふえいが		0	0	horror film
+群論	ぐんろん		0	0	group theory; theory of groups
+軍事介入	ぐんじかいにゅう		0	0	armed intervention; military intervention
+結婚適齢期	けっこんてきれいき		0	0	marriageable age
+結婚費用	けっこんひよう		0	0	wedding expenses
+限定詞	げんていし		0	0	determiner; qualifier; determinative
+材料費	ざいりょうひ		0	0	cost of materials
+駐車料金	ちゅうしゃりょうきん		0	0	parking fee
+提供者	ていきょうしゃ		5	0	donor; contributor; provider
+提出期限	ていしゅつきげん		0	0	(submission) deadline
+提出物	ていしゅつぶつ		0	0	documents to be presented; work to be submitted; submitted document; submitted work
+籐椅子;籐いす	とういす		0	0	wicker(work) (cane, rattan) chair
+子安貝;小安貝	こやすがい;コヤスガイ		0	1	cowrie (esp. the chocolate cowrie, Mauritia mauritiana); cowry
+小鹿;子鹿	こじか		0	0	fawn
+子嚢菌;子のう菌	しのうきん		0	0	ascomycete; sac fungus
+腐臭	ふしゅう		1	0	smell of something rotten; rotten smell
+茱萸;胡頽子	ぐみ;グミ		0	1	oleaster (any plant of genus Elaeagnus); silverberry (US)
+グアニル酸	グアニルさん		0	0	guanylic acid
+グアノシン三リン酸;グアノシン三燐酸	グアノシンさんリンさん=グアノシン三リン酸;グアノシンさんりんさん=グアノシン三燐酸		0	0	guanosine triphosphate; GTP
+グノーシス主義	グノーシスしゅぎ		0	0	gnosis; Gnosticism
+グラニュー糖	グラニューとう		0	0	granulated sugar
+グラビア印刷	グラビアいんさつ		0	0	photogravure
+グラフ理論	グラフりろん		0	0	graph theory
+グラム陰性菌	グラムいんせいきん		0	0	gram-negative bacteria
+グラム原子	グラムげんし		0	0	gram atom
+グラム重	グラムじゅう		0	0	gram-weight
+グラム染色	グラムせんしょく		0	0	gram stain
+グラム分子	グラムぶんし		0	0	gram molecule
+グラム陽性菌	グラムようせいきん		0	0	gram-positive bacteria
+グリオキシル酸回路	グリオキシルさんかいろ		0	0	glyoxylate cycle
+グリニッジ標準時	グリニッジひょうじゅんじ		0	0	Greenwich mean time
+グルクロン酸	グルクロンさん		0	0	glucuronic acid
+グルタミン酸	グルタミンさん		0	0	glutamic acid
+グルタミン酸ナトリウム	グルタミンさんナトリウム		0	0	monosodium glutamate; MSG; sodium glutamate
+グレゴリオ聖歌	グレゴリオせいか		0	0	Gregorian chant
+グロー放電	グローほうでん		0	0	glow discharge
+懐が深い	ふところがふかい	i	0	0	broad-minded|(of a rikishi) tall, with long reach, making it harder for their opponent to get a grip on their mawashi
+懐を痛める	ふところをいためる	1	0	0	to pay out of one's own pocket
+懐を肥やす	ふところをこやす	5	0	0	to feather one's own nest
+寓意劇	ぐういげき		0	0	morality play; allegorical play
+籐	とう		1	0	rattan; (rattan) cane (e.g. used in wicker furniture)
+	ぐすく;ぐしく;グスク;グシク		0	0	Okinawan fortress
+子機	こき		0	0	(telephone) extension; additional telephone handset|portable handset; cordless telephone
+	ぐるみ		0	0	(together) with; -wide; including
+	グリーンアーキテクチャー;グリーン・アーキテクチャー		0	0	green architecture
+	グリーンテクノロジー;グリーン・テクノロジー		0	0	green technology
+	グローバルサプライチェーン;グローバル・サプライチェーン		0	0	global supply-chain
+	グローバルスタンダード;グローバル・スタンダード		0	0	global standard; global standards
+	グローバルデフレ;グローバル・デフレ		0	0	global deflation
+軍事アナリスト	ぐんじアナリスト		0	0	military analyst
+軍事バランス	ぐんじバランス		0	0	military balance
+軍事拡大	ぐんじかくだい		0	0	military expansion
+軍事学校	ぐんじがっこう		0	0	military school
+軍事機密	ぐんじきみつ		0	0	military secret
+軍事技術	ぐんじぎじゅつ		0	0	military technology
+軍事交流	ぐんじこうりゅう		0	0	military exchange
+軍事攻撃	ぐんじこうげき		0	0	military attack; military strike
+軍事攻勢	ぐんじこうせい		0	0	military offensive
+軍事支配	ぐんじしはい		0	0	military rule
+軍事侵略	ぐんじしんりゃく		0	0	military aggression; military invasion
+軍事制裁	ぐんじせいさい		0	0	military sanction
+軍事占領	ぐんじせんりょう		0	0	military occupation
+軍事増強	ぐんじぞうきょう		0	0	military build-up
+軍事対決	ぐんじたいけつ		0	0	military confrontation
+軍事的脅威	ぐんじてききょうい		0	0	military threat
+軍事的勝利	ぐんじてきしょうり		0	0	military victory
+軍事動員	ぐんじどういん		0	0	military mobilization; military mobilisation
+軍事独裁政権	ぐんじどくさいせいけん		0	0	military dictatorship
+軍事任務	ぐんじにんむ		0	0	military mission
+軍事能力	ぐんじのうりょく		0	0	military capability
+軍事配備	ぐんじはいび		0	0	military deployment
+軍事法廷	ぐんじほうてい		0	0	military tribunal
+軍人予備裁判所	ぐんじんよびさいばんしょ		0	0	court of inquiry; court of enquiry
+結合双生児	けつごうそうせいじ		0	0	conjoined twins
+限局性回腸炎	げんきょくせいかいちょうえん		0	0	localized ileitis; regional ileitis
+子宮摘出	しきゅうてきしゅつ		0	0	hysterectomy
+児童虐待	じどうぎゃくたい		0	0	child abuse
+児童手当	じどうてあて		0	0	child-rearing assistance; support for young parents; child-care allowance
+児童相談所	じどうそうだんじょ;じどうそうだんしょ		0	0	child consultation center; children's welfare center
+児童売春	じどうばいしゅん		0	0	child prostitution
+	グラント		0	0	grant|grunt
+	グレイス		0	0	grace
+寓意的	ぐういてき		0	0	allegorical; emblematic
+グアドループ島	グアドループとう		0	0	Guadeloupe (island)
+グアム島	グアムとう		0	0	Guam (island)
+	ぐいっと;グイッと;ぐいと;グイと		0	0	suddenly and forcefully (e.g. jerk, poke, shove)|in a single gulp; in one go
+	ぐうたら;グータラ		0	0	lazybones; good-for-nothing; idler; slacker
+	グサリと;ぐさりと		0	0	deeply (stab, thrust, etc.); hard
+具する;倶する	ぐする	s	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+	ぐつぐつ;グツグツ		0	0	simmering; (boiling) gently
+	ぐでんぐでん;ぐでぐで		0	0	dead drunk
+	ぐるっと;ぐるりと		3	0	turning round; going around; turning about; rotating|surrounding; encircling
+	グランドデザイン;グランド・デザイン		0	0	grand design
+	グローバリゼーション;グローバライゼーション;グローバリゼイション;グロバリゼーション;グローバライゼイション;グロバリゼイション;グロバライゼーション		0	0	globalization; globalisation
+グアテマラ共和国	グアテマラきょうわこく		5	0	Republic of Guatemala
+	グレナダ		0	0	Grenada
+グレナダ島	グレナダとう		0	0	Grenada (island of)
+グリーンランド島	グリーンランドとう		0	0	Greenland
+グルジアソビエト社会主義共和国	グルジアソビエトしゃかいしゅぎきょうわこく		0	0	(former) Georgian Soviet Socialist Republic; Georgian SSR; GSSR
+結び方	むすびかた		0	0	way of tying a knot
+結論づける;結論付ける	けつろんづける	1	0	0	to reason; to sum up; to conclude
+駐禁	ちゅうきん		0	0	no parking
+子離れ	こばなれ		0	0	parents' ability (or inability) to let go of their children
+	グラビアアイドル;グラビア・アイドル		0	0	bikini model (usually teenage); pin-up girl
+懐が暖かい	ふところがあったかい;ふところがあたたかい	i	0	0	flush with money; having a full purse; having a full handbag
+	グロメット		0	0	grommet
+Ｇｏｏｇｌｅ	グーグル		0	0	Google
+	ググる;ぐぐる;グーグる	5	0	0	to Google; to search for information on the WWW
+結界	けっかい		0	0	(fixing) boundaries for religious practices|prohibition (of items, people, spirits, etc. that would hinder Buddhist practice)|fence between inner and outer sanctums in a temple|barrier; dimensional barrier; containment zone; containment barrier
+	グラディエーター		0	0	gladiator
+子作り	こづくり		0	0	having children|attempting to conceive
+結びの一番	むすびのいちばん		0	0	final bout of the tournament day
+結びの前	むすびのまえ		0	0	penultimate bout of the tournament day
+結びの三番	むすびのさんばん		0	0	final three bouts of the tournament day
+軍配通り	ぐんばいどおり		0	0	confirmation of the referee's decision of the bout outcome
+子供相撲	こどもずもう		0	0	children's sumo
+軍配を返す	ぐんばいをかえす	5	0	0	to start a bout with the turn of a referee's fan
+結構大変;けっこう大変	けっこうたいへん		0	0	quite a chore; not that easy; fairly difficult
+恐れがある	おそれがある	5	0	0	to be in danger of; to be liable to
+結婚手当	けっこんてあて		0	0	marriage allowance
+懐古趣味	かいこしゅみ		0	0	nostalgia for the good old days; taste for the past; retro tastes
+恐悦至極	きょうえつしごく		0	0	extremely delighted
+恐懼感激	きょうくかんげき		0	0	being struck with awe; deeply moved with awe
+愚問愚答	ぐもんぐとう		0	0	silly questions and silly answers; a silly dialogue
+結跏趺坐;結跏趺座	けっかふざ		0	0	lotus position (meditation and yoga posture); padmasana; sitting with legs crossed and feet placed on opposing thighs
+狐狸妖怪	こりようかい		0	0	tricksters; deceivers; fey creatures; monsters
+居ながらにして;居乍らにして;坐らにして	いながらにして		0	0	from one's seat; without stirring
+恐惶謹言	きょうこうきんげん		0	0	Very truly yours (a complimentary close used in a letter written in an old epistolary style)
+恐惶敬白	きょうこうけいはく		0	0	Very truly yours (a complimentary close used in a letter written in an old epistolary style)
+愚兄賢弟	ぐけいけんてい		0	0	a foolish older brother and a smart younger
+愚者一得	ぐしゃいっとく		0	0	Even a fool may sometimes give good counsel
+軍紀弛緩	ぐんきちかん		0	0	lack of (slackness in) military discipline; demoralization
+軍機漏洩;軍機漏えい	ぐんきろうえい		0	0	disclosure (leakage, betrayal) of military secrets
+腐敗堕落	ふはいだらく		0	0	debasement; corruption; degradation
+	グロい;ぐろい	i	0	0	grotesque; disgusting; gross
+軍歴	ぐんれき		0	0	(one's) military service record
+モチノキ科;黐木科;黐の木科	もちのきか=黐木科,黐の木科;モチノキか=モチノキ科		0	0	Aquifoliaceae (plant family); holly
+槐	えんじゅ;エンジュ		0	1	Japanese pagoda tree (Sophora japonica)
+	ガッシュ;グワッシュ		0	0	gash|gush|gouache
+愚純	ぐじゅん		0	0	stupid; dumb
+	グーズベリー;グースベリー;グスベリー		0	0	gooseberry
+	グルテン		0	0	gluten
+	グレートデン;グレート・デン		0	0	Great Dane (type of dog)
+	グレコローマン		0	0	Greco-Roman (style of wrestling)
+	グロス;グロース		0	0	gross (i.e. 12 dozen)|gross (i.e. not net); total; sum|gross score (in golf)
+グロー放電発光分光法	グローほうでんはっこうぶんこうほう		0	0	glow discharge optical emission spectrometry
+恐れ気もなく	おそれげもなく		0	0	courageously; fearlessly; defiantly; boldly
+怖気;怖じけ;怖じ気;恐気	おぞけ=怖気;おじけ		0	0	fear; dread; fright; willies
+	グリット		0	0	grit|grid
+腐敗分子	ふはいぶんし		0	0	corrupt elements
+子宮旁結合織	しきゅうぼうけつごうしき		0	0	parametrium
+小熊;子熊	こぐま		0	0	small bear; bear cub
+材	ざい		0	0	wood; lumber; timber|(raw) material; stuff; ingredients|talent; ability; capable person
+結晶性	けっしょうせい		0	0	crystalline
+缶;罐	かま		0	0	boiler
+提;提子	ひさげ		0	1	ceremonial sake decanter with a spout and semicircular handle
+結納式	ゆいのうしき		0	0	traditional Japanese engagement ceremony; engagement party
+駐仏	ちゅうふつ		0	0	stationed in France; resident in France (of ambassadors, etc.)
+結び切り;結びきり	むすびきり		0	0	type of ribbon fastening used on wedding gifts, get-well gifts, etc.
+腐植	ふしょく		0	0	humus
+群盲象を撫でる	ぐんもうぞうをなでる		0	0	the mediocre have no right to criticize the great
+群盲象を評す	ぐんもうぞうをひょうす		0	0	the mediocre cannot understand the great
+	グリーンツーリズム;グリーン・ツーリズム		0	0	taking a relaxed holiday in a rural area
+	ぐしゃぐしゃ;グシャグシャ		0	0	soggy; mushy; crumpled
+座繰り;座ぐり;座刳り;坐繰り;座繰;坐繰	ざぐり		0	0	reeling by hand (esp. silk); hand filature|counter sinking (making conical depression so screw-heads don't protrude above surface); spot facing (machining a flat space for bolt head, etc.); spotfacing|hollowing out (e.g. wooden chair seat, scallop pattern on roof, etc.)
+子供っぽい;子どもっぽい;子共っぽい	こどもっぽい	i	0	0	childish; child-like; immature; infantile
+群青色	ぐんじょういろ		0	0	ultramarine colour (color)
+駐車監視員	ちゅうしゃかんしいん;ちゅうしゃかんとくいん		0	0	parking inspector; parking police
+腐女子	ふじょし		0	0	woman who likes comics depicting male homosexual love
+	グラサン		0	0	sunglasses
+引っさげる;引っ提げる;提げる;引っ下げる	ひっさげる	1	0	0	to carry in one's hand; to have in one's hand; to take with one|to lead (e.g. troops)|to present (an issue, policy, artistic work, etc.); to take up; to bring to the fore
+恐妻	きょうさい		0	0	submission to one's wife
+結果発表	けっかはっぴょう		0	0	publication of results; announcement of results
+愚痴聞き地蔵	ぐちききじぞう		0	0	Ksitigarbha (jizo) who listens to people's complaints (statue at the Keihou Temple at Nagoya)
+	グーラグ;グラグ		0	0	Gulag; Soviet Union labor camps, 1930-1955
+恐恐謹言;恐々謹言	きょうきょうきんげん		0	0	Very truly yours (a complimentary close used in a letter written in an old epistolary style)
+Ｇｏｏｇｌｅ八分;グーグル八分	グーグルはちぶ		0	0	(of a website) being delisted or censored by the Google search engine
+具格	ぐかく		0	0	instrumental (case)
+腐っても鯛	くさってもたい		0	0	a diamond on a dunghill is still a diamond; quality is quality; an old eagle is better than a young crow; even if it's rotten, it's still sea bream
+軍事的優位	ぐんじてきゆうい		0	0	military superiority; military supremacy
+結納品	ゆいのうひん		0	0	betrothal gift
+	ぐじぐじ		0	0	mumblingly; grumblingly|tardily; slowly
+	グランドメニュー;グランド・メニュー		0	0	main menu in a restaurant, as opposed to the lunchtime menu
+ぐうの音も出ない	ぐうのねもでない	i	0	0	being lost for words
+愚にもつかない;愚にも付かない	ぐにもつかない	i	0	0	foolish; nonsensical; absurd; ridiculous
+愚の骨頂	ぐのこっちょう		0	0	the height of folly; sheer stupidity
+	グロブリン		0	0	globulin
+克鯨;児童鯨	こくくじら;コククジラ		0	1	gray whale (Eschrichtius robustus)
+子鯨;子クジラ;仔鯨;仔クジラ	こくじら=子鯨,仔鯨;こクジラ=子クジラ,仔クジラ		0	0	whale calf
+	くすん;ぐすん		0	0	sniff; sniffle; snuffle
+軍隊蟻	ぐんたいあり		0	0	army ant; driver ant
+軍備拡大	ぐんびかくだい		0	0	expansion of armaments
+グローバル化	グローバルか		3	0	globalization; globalisation
+	グループホーム;グループ・ホーム		3	0	group home
+懐かし	なつかし		0	0	dear; desired; missed; longed-for
+結婚生活	けっこんせいかつ		0	0	wedded life; married life
+結婚運	けっこんうん		0	0	one's fate (fortune) as concerns marriage
+	ぐう;グー		0	0	rock (in rock-paper-scissors); stone; fist|ungh; gulp|rumbling (of an empty stomach); growling; gurgling
+	グリモワール;グリモア		0	0	grimoire; manual of black magic; book of magic and spells
+グレシャムの法則	グレシャムのほうそく		0	0	Gresham's Law ("when there is a legal tender currency, bad money drives good money out of circulation")
+懐石	かいせき		0	0	kaiseki; sophisticated traditional Japanese cuisine brought in courses|simple meal eaten before tea is served
+	グラフィッカー		0	0	graphic artist; CGI artist; video game artist
+グラミー賞	グラミーしょう		0	0	Grammy Awards; Grammy Award
+結婚相手	けっこんあいて		3	0	marriage partner; spouse|wife-to-be; husband-to-be; future spouse
+限度枠	げんどわく		0	0	allowable range; bound; limit
+	グリコール		0	0	glycol
+	グロースティック		0	0	glowstick; neon light stick
+強面;怖面;恐面	こわもて;こわおもて;コワモテ;コワオモテ		0	0	fierce look; frightening look; tough look|aggressive attitude; coercive attitude; taking a hard line
+サ変;左変;佐変	サへん		0	0	irregular conjugation of s-stem verbs; conjugation of the verb "suru"
+結果責任	けっかせきにん		0	0	responsibility for the consequences; absolute liability; moral responsibility; answerability
+	グランジ		0	0	grunge
+	グラゴル		0	0	Glagolitic
+結果的	けっかてき		0	0	concerning the result (as opposed to the means used to achieve this result or the original goal)
+子宝に恵まれる	こだからにめぐまれる	1	0	0	to be blessed with children
+具象名詞	ぐしょうめいし		0	0	concrete noun
+児童心理学者	じどうしんりがくしゃ		0	0	child psychologist
+腐植栄養湖	ふしょくえいようこ		0	0	dystrophic lake
+ＧＵＩ	ジーユーアイ;グイ;グーイ		3	0	graphical user interface; GUI
+限界効用逓減の法則	げんかいこうようていげんのほうそく		0	0	law of diminishing marginal utility
+限界効用均等の法則	げんかいこうようきんとうのほうそく		0	0	law of equimarginal utility
+限界費用	げんかいひよう		0	0	marginal cost
+限界利潤	げんかいりじゅん		0	0	marginal profit
+限界利益	げんかいりえき		0	0	marginal profit; marginal income
+限界消費性向	げんかいしょうひせいこう		0	0	marginal propensity to consume
+限界貯蓄性向	げんかいちょちくせいこう		0	0	marginal propensity to save
+限界収入	げんかいしゅうにゅう		0	0	marginal revenue
+限界生産物逓減の法則	げんかいせいさんぶつていげんのほうそく		0	0	law of diminishing marginal product
+	グリンゴ		0	0	gringo
+子たち;子達	こたち		0	0	children
+	グリーンカード;グリーン・カード		0	0	green card (United States Permanent Resident Card)|green card (international insurance certificate for United Kingdom motorists)
+子宮内	しきゅうない		0	0	intrauterine
+子宮内胎児死亡	しきゅうないたいじしぼう		0	0	intrauterine fetal death (foetal); IUFD
+子宮内膜	しきゅうないまく		0	0	endometrium; uterine mucosa
+駐機場	ちゅうきじょう		0	0	aircraft parking apron
+	グリズリー		0	0	grizzly (bear)
+	グリズリーベア;グリズリー・ベア		0	0	grizzly bear (Ursus arctos horribilis)
+軍荼利明王	ぐんだりみょうおう		0	0	Kundali
+子守鮫	こもりざめ;コモリザメ		0	1	nurse shark (Ginglymostoma cirratum)
+	グルーオン;グルオン		0	0	gluon
+	ぐうっと		0	0	heartily (drinking)
+	ぐしゃっと;くしゃっと		0	0	crushed flat; squashed to a pulp; squished; crumpled
+ぐしょ濡れ	ぐしょぬれ		0	0	sopping wet; dripping wet; sodden; drenched
+	ぐっしょり		0	0	soaking (wet); wringing; dripping; drenched
+群部	ぐんぶ		0	0	suburban districts
+グレービー縞馬;グレービー斑馬	グレービーしまうま;グレービーシマウマ		0	1	Grevy's zebra (Equus grevyi)
+リン酸カルシウム;燐酸カルシウム	リンさんカルシウム=リン酸カルシウム;りんさんカルシウム=燐酸カルシウム		0	0	calcium phosphate (Ca3(PO4)2)
+	グーラミー;グーラミ		0	0	gourami
+Ξ;ξ	クサイ;クシー;グザイ		0	0	xi
+子偏	こへん		0	0	kanji "child" radical at left
+結合犯	けつごうはん		0	0	single crime consisting of multiple independent crimes (i.e. robbery, which consists of theft and threats or use of violence)
+子の日	ねのひ;ねのび		0	0	day of the Rat (esp. the first day of the Rat in the New Year)
+子の日の遊び	ねのひのあそび		0	0	ne-no-hi-no-asobi; collecting herbs and pulling out young pine trees by the roots (annual event held on the first day of the Rat of the New Year)
+子の日の松	ねのひのまつ		0	0	pine shoot pulled out during ne-no-hi-no-asobi
+恐らくは	おそらくは		0	1	I fear that it's likely that|with all due respect
+褥傷;蓐傷	じょくしょう		0	0	bedsore
+茵;褥;蓐	しとね=茵,褥;じょく=褥,蓐		0	0	cushion; pillow; mattress
+	グッジョブ;グッドジョブ;グッ・ジョブ;グッド・ジョブ		0	0	good job
+グレビー縞馬	グレビーしまうま;グレビーシマウマ		0	1	Grevy's zebra (Equus grevyi)
+児童ポルノ	じどうポルノ		0	0	child pornography
+愚痴の闇	ぐちのやみ		0	0	the darkness of ignorance
+グラーフ卵胞	グラーフらんぽう		0	0	Graafian follicle
+恐れ入りますが	おそれいりますが		0	0	Sorry to impose but ...; Excuse me but ...
+リン脂質;燐脂質	りんししつ=燐脂質;リンししつ=リン脂質		0	0	phospholipid
+	グーグー;ぐーぐー		0	0	snoring|growling (low rumbling sound)
+	グランドフィナーレ;グランド・フィナーレ		0	0	grand finale
+	グラニット		0	0	granite
+	グロッソラリア		0	0	glossolalia (the phenomenon of speaking in tongues)
+	グースカ;ぐーすか;ぐうすか		0	0	soundly (of sleeping); (sleeping) like a log
+	グリルドチーズサンドイッチ;グリルドチーズサンド;グリルド・チーズ・サンドイッチ;グリルド・チーズ・サンド		0	0	grilled cheese sandwich; grilled cheese
+	グエノン;ゲノン;グェノン		0	0	guenon (any Old World monkey of genus Cercopithecus)
+子は鎹;子はかすがい	こはかすがい		0	0	children are a bond between husband and wife; children hold marriages together
+子細ありげ;仔細ありげ	しさいありげ		0	0	seeming to be for a certain reason; seeming to indicate there are special circumstances; seeming to indicate there is more than meets the eye
+狐と狸の化かし合い	きつねとたぬきのばかしあい		0	0	two sly characters outfoxing each other
+	グリーク		0	0	Greek
+	グルカゴン		0	0	glucagon
+偶然論	ぐうぜんろん		0	0	(philosophical) casualism
+	グーラッシュ;グヤーシュ		0	0	goulash
+偶関数	ぐうかんすう		0	0	even function
+子	し		0	0	child (esp. a boy)|viscount|founder of a school of thought (esp. Confucius); master|masters and philosophers (categorization of Chinese classical literature)|-er (i.e. man who spends all his time doing...)
+愚女	ぐじょ		0	0	daughter
+子ガモ;子鴨	こガモ=子ガモ;こがも=子鴨		0	0	duckling; baby duck
+愚妹	ぐまい		0	0	younger sister
+愚姉	ぐし		0	0	older sister
+愚夫	ぐふ		0	0	foolish man|husband
+恐鳥	きょうちょう		0	0	moa (extinct, flightless bird formerly found in New Zealand)
+座する;坐する	ざする	s	0	0	to sit; to squat|to be implicated
+座す;坐す	ざす	5	0	0	to sit; to squat|to be implicated
+限月	げんげつ;きりげつ		0	0	contract month; delivery month (of a futures contract)
+提案書	ていあんしょ		0	0	(written) proposal
+	グラムカロリー		0	0	gram-calorie
+	グリーンアノール;グリーン・アノール		0	0	green anole (Anolis carolinensis)
+	グリーンタフ;グリーン・タフ		0	0	green tuff
+結果オーライ	けっかオーライ		0	0	(turned out) all right in the end
+児童会	じどうかい		0	0	elementary school student council
+グリムの法則	グリムのほうそく		0	0	Grimm's law
+怖いもの見たさ;恐いもの見たさ;怖い物見たさ;恐い物見たさ	こわいものみたさ		0	0	curiosity of fear; urge to look at something frightening; wanting to take a peek at something unpleasant
+	グラスハーモニカ;グラス・ハーモニカ		0	0	glass harmonica
+	グラスハープ;グラス・ハープ		0	0	glass harp
+	グロリオーサ		0	0	gloriosa (flower)
+	グアニン		0	0	guanine
+	ワカモレ;ワカモーレ;グワカモーレ;グワカモレ		0	0	guacamole
+桐花大綬章	とうかだいじゅしょう		0	0	Grand Cordon of the Order of the Paulownia Flowers
+桐花大綬章	きりはなだいじゅしょう		0	0	Grand Cordon of the Order of the Paulownia Flowers
+懐の深い	ふところのふかい	i	0	0	broad-minded
+	グラドル		0	0	bikini model (usually teenage); pin-up girl
+子守蜘蛛	こもりぐも;コモリグモ		0	1	wolf spider (any spider of family Lycosidae)
+軍配虫	ぐんばいむし;グンバイムシ		0	1	lace bug (any insect of family Tingidae)
+結局のところ;結局の所	けっきょくのところ		0	0	in the end; at the end of the day
+群書	ぐんしょ		0	0	many books; many writings
+群前置詞	ぐんぜんちし		0	0	group preposition
+子ぎつね;子狐;子ギツネ;小狐;小ギツネ	こぎつね=子ぎつね,子狐,小狐;こギツネ=子ギツネ,小ギツネ;コギツネ		0	0	fox cub; little fox; small fox; juvenile fox
+寐竜	メイロン		0	1	mei long (dinosaur discovered in China)
+	グキグキ;ぐきぐき		0	0	throbbing pain|jerkily; awkwardly
+	グチョグチョ;ぐしょぐしょ;グショグショ;ぐちょぐちょ		0	0	sopping; soaking
+限定用法	げんていようほう		0	0	restrictive (use)
+怖;恐	こわ		0	1	frightening; terrifying
+畏;賢;恐;可祝	かしこ=畏,賢,恐;かしく=畏,恐,可祝		0	1	yours sincerely; respectfully yours
+結晶粒	けっしょうりゅう		0	0	crystal grain; individual unit cell of a crystal
+	グリッドバイアス;グリッド・バイアス		0	0	grid bias
+	ぐにゃっと;くにゃっと		0	0	flabbily; softly; limply; easily (bend)
+	グラマースクール;グラマー・スクール		0	0	grammar school
+黐の木;もちの木	もちのき;モチノキ		0	1	Nepal holly (Ilex integra)
+軍配昼顔	ぐんばいひるがお;グンバイヒルガオ		0	1	beach morning glory (Ipomoea pes-caprae)
+	グラベル		0	0	gravel
+限目	げんめ		0	0	nth period (e.g. nth class in school day)
+求不得苦	ぐふとくく		0	0	the pain of not getting what one seeks
+結経	けっきょう		0	0	sutra read in conclusion
+	グローリー		0	0	glory (i.e. an anticorona)
+弘通	ぐずう;ぐつう		0	0	spread (of Buddhist teachings)
+結合確率	けつごうかくりつ		0	0	joint probability
+	グレートブリテン;グレート・ブリテン		0	0	Great Britain (island)
+グルタミン酸ソーダ	グルタミンさんソーダ		0	0	monosodium glutamate; MSG
+結像	けつぞう		0	0	imaging; image formation
+	グーローシェーディング;グーロー・シェーディング		0	0	Gouraud shading
+ＧＮＵ	グヌー;グニュー		0	0	GNU (computer OS, project, etc.)
+	グラニュラリティ		0	0	granularity
+	グラバーハンド;グラバー・ハンド		0	0	grabber hand
+	グラフィカルカーネルシステム;グラフィカル・カーネル・システム		0	0	Graphical Kernel System; GKS
+	グラフィカルユーザインタフェース;グラフィカルユーザーインターフェース;グラフィカルユーザーインターフェイス;グラフィカル・ユーザ・インタフェース;グラフィカル・ユーザー・インターフェース;グラフィカル・ユーザー・インターフェイス		0	0	graphical user interface; GUI
+グラフィクス装置	グラフィクスそうち		0	0	graphics device
+グラフィクス中核系	グラフィクスちゅうかくけい		0	0	GKS; graphical kernel system
+	グラフィックアクセラレータ;グラフィック・アクセラレータ		0	0	graphics accelerator
+	グラフィックエンジン;グラフィック・エンジン		0	0	graphic engine
+	グラフィックスアクセラレータ;グラフィックス・アクセラレータ		0	0	graphics accelerator
+	グラフィックスアダプタ;グラフィックス・アダプタ		0	0	graphics adapter
+	グラフィックカード;グラフィックスカード;グラフィック・カード;グラフィックス・カード		0	0	graphics card; video card
+	グラフィックスコプロセッサ;グラフィックス・コプロセッサ		0	0	graphics coprocessor
+	グラフィックスコントローラ;グラフィックス・コントローラ		0	0	Graphics Controller
+	グラフィックスサブシステム;グラフィックス・サブシステム		0	0	graphics subsystem
+	グラフィックスターミナル;グラフィックス・ターミナル		0	0	graphics terminal
+	グラフィックスタブレット;グラフィックス・タブレット		0	0	graphics tablet
+	グラフィックスチップ;グラフィックス・チップ		0	0	graphics chip
+	グラフィックスフォーマット;グラフィックス・フォーマット		0	0	graphics format
+	グラフィックスプリンタ;グラフィックス・プリンタ		0	0	graphics printer
+	グラフィックスプロセシングユニット;グラフィックス・プロセシング・ユニット		0	0	graphics processing unit; GPU
+	グラフィックスボード;グラフィックス・ボード		0	0	graphics board; video card; graphics card
+	グラフィックスワークステーション;グラフィックス・ワークステーション		0	0	graphics workstation; GWS
+	グラフィックソフトウェア;グラフィックソフト;グラフィック・ソフトウェア;グラフィック・ソフト		0	0	graphics software; software for graphics
+	グラフィックタブレット;グラフィック・タブレット		0	0	graphic tablet
+	グラフィックツール;グラフィック・ツール		0	0	graphic(al) tool
+	グラフィックディスプレイ;グラフィック・ディスプレイ		0	0	graphic display
+	グラフィックフィルタ;グラフィック・フィルタ		0	0	graphic filter; graphics filter
+	グラフィックモード;グラフィック・モード		0	0	graphics mode
+グラフィック基本要素	グラフィックきほんようそ		0	0	graphical primitive elements
+グラフィック文字	グラフィックもじ		0	0	graphics character
+	グラフエリア;グラフ・エリア		0	0	chart area
+	グラフスライド;グラフ・スライド		0	0	chart slide
+グラフ領域	グラフりょういき		0	0	graph area
+	グリーキング		0	0	greeking
+	グリーンブック;グリーン・ブック		0	0	Green Book
+	グリッチ		0	0	glitch
+	グリッドコンピューティング;グリッド・コンピューティング		0	0	grid computing
+	グリッドパターン;グリッド・パターン		0	0	grid pattern
+	グリフ		0	0	glyph
+グリフ形状	グリフけいじょう		0	0	glyph shape
+グリフ座標系	グリフざひょうけい		0	0	glyph coordinate system
+グリフ手続き	グリフてつづき		0	0	glyph procedure
+グリフ集合	グリフしゅうごう		0	0	glyph collection
+グリフ像	グリフぞう		0	0	glyph image
+グリフ配置量	グリフはいちりょう		0	0	glyph metrics
+グリフ表現	グリフひょうげん		0	0	glyph representation
+	グリルカバー;グリル・カバー		0	0	grill cover
+	グリルコネクタ;グリル・コネクタ		0	0	grill-mounted connector; grill-mounting connector
+グループＩＤ	グループアイディー		0	0	group identifier; GID
+	グループアドレス;グループ・アドレス		0	0	group address
+	グループウィンドウ;グループ・ウィンドウ		0	0	group box; group window
+	グループウェア		0	0	groupware
+	グループコミット;グループ・コミット		0	0	group commit
+	グループボックス;グループ・ボックス		0	0	group box; group window
+グループ化	グループか		0	0	grouping
+グループ絶縁	グループぜつえん		0	0	grouping isolation
+グループ同報	グループどうほう		0	0	group broadcast
+グループ料金制	グループりょうきんせい		0	0	group rate system
+	グレーコード;グレー・コード		0	0	gray code
+	グレースケール;グレー・スケール		0	0	grayscale; greyscale
+	グレア		0	0	glare
+	グレアフィルタ;グレア・フィルタ		0	0	glare filter
+	グレップ		0	0	grep
+グローバルＩＰアドレス	グローバルアイピーアドレス		0	0	global IP address
+	グローバルアドレス;グローバル・アドレス		0	0	global address
+	グローバルグループ;グローバル・グループ		0	0	global group
+	グローバルデータ;グローバル・データ		0	0	global data
+	グローバルトランザクション;グローバル・トランザクション		0	0	global transaction
+グローバルネットワークアドレス領域	グローバルネットワークアドレスりょういき		0	0	global network addressing domain
+	グローバルメモリプール;グローバル・メモリ・プール		0	0	global memory pool
+	グローバルローミング;グローバル・ローミング		0	0	global roaming
+グローバル形式	グローバルけいしき		0	0	global format
+グローバル検索	グローバルけんさく		0	0	global search
+グローバル宣言	グローバルせんげん		0	0	global declaration
+グローバル変数	グローバルへんすう		0	0	global variable
+グローバル名称	グローバルめいしょう		0	0	global-title
+	グロスオプティマイザ;グロス・オプティマイザ		0	0	gloss optimizer
+ｐｉｎｇ	ピング;ピン		0	0	ping
+懐古的	かいこてき		0	0	nostalgic; old-fashioned
+具象構文	ぐしょうこうぶん		0	0	concrete syntax (of SGML)
+具象構文引数	ぐしょうこうぶんひきすう		0	0	concrete syntax parameter
+偶数パリティ	ぐうすうパリティ		0	0	even parity
+偶発時用手続き	ぐうはつじようてつづき		0	0	contingency procedure
+群オクテット	ぐんオクテット		0	0	group octet
+結果の一意名	けっかのいちいめい		0	0	resultant identifier
+結果出力拡張機能	けっかしゅつりょくかくちょうきのう		0	0	extended result output function
+結果文書型	けっかぶんしょがた		0	0	result document type (of a link)
+結果要素型	けっかようそがた		0	0	result element type (of a link)
+結合システム	けつごうシステム		0	0	coupled system
+結合記法名	けつごうきほうめい		0	0	associated notation name
+結合試験	けつごうしけん		0	0	integration test
+結合情報量	けつごうじょうほうりょう		0	0	joint information content
+結合性	けつごうせい		0	0	associativity; connectivity
+結合法則	けつごうほうそく		0	0	associative law
+結合要素型	けつごうようそがた		0	0	associated element type
+結線	けっせん		0	0	hard wiring
+限界検査	げんかいけんさ		0	0	marginal test; marginal check
+限界試験	げんかいしけん		0	0	marginal test; marginal check
+限定子	げんていし		0	0	qualifier
+限定保証	げんていほしょう		0	0	limited warranties
+限度検査	げんどけんさ		0	0	limit check
+子エントリ	こエントリ		0	0	child-entry
+子プロセス	こプロセス		0	0	child process
+子構造体	ここうぞうたい		0	0	child structure
+子順序番号	こじゅんじょばんごう		0	0	child-sequence-number
+子操作	こそうさ		0	0	child-operation
+子孫構造体	しそんこうぞうたい		0	0	descendant structure
+提案クラス	ていあんクラス		0	0	proposed class
+子宮内避妊器具	しきゅうないひにんきぐ		0	0	intrauterine device; IUD
+子安	こやす		0	0	safe, easy childbirth|guardian bodhisattva, buddha or deity of children or childbirth (esp. Ksitigarbha or Avalokitesvara)
+子安地蔵	こやすじぞう		0	0	guardian Ksitigarbha of childbirth (bodhisattva)
+子安観音	こやすかんのん		0	0	guardian Avalokitesvara of children and childbirth (bodhisattva)
+子見出し	こみだし		0	0	subentry (in dictionary)
+子宮内膜炎	しきゅうないまくえん		0	0	endometritis
+	グッモーニン;グッモーニング		0	0	g'morning; good morning
+群を抜く	ぐんをぬく	5	0	0	to surpass the rest (e.g. of a large group); to stand out from the crowd; to be the best by far
+群をなす;群を成す	ぐんをなす	5	0	0	to swarm; to crowd; to flock together
+恐れをなす;恐れを成す	おそれをなす	5	0	0	to be scared
+	グラスワイン;グラス・ワイン		0	0	glass of wine
+某省	ぼうしょう		0	0	a certain ministry; an unspecified ministry
+遇す	ぐうす	5	0	0	to entertain; to treat
+具す;倶す	ぐす	5	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+座蒲;坐蒲	ざふ		0	0	round cushion used for Zen meditation (traditionally made of woven bulrush leaves)
+	ぐちぐち;グチグチ		0	0	mumbling; muttering|complaining (continuously) about something
+小山羊;子山羊	こやぎ		0	0	kid; young goat; goatling
+結合エネルギー	けつごうエネルギー		0	0	binding energy
+材料力学	ざいりょうりきがく		0	0	mechanics of materials; material mechanics
+具材	ぐざい		0	0	material; ingredient
+具だくさん;具沢山	ぐだくさん		0	0	full of ingredients; hearty; substantial
+	グリーニズム		0	0	greenism; environmentalism
+駐退機	ちゅうたいき		0	0	recoil brake
+群羊を駆って猛虎を攻む	ぐんようをかってもうこをせむ	5	0	0	to group together against a stronger enemy
+子は三界の首枷	こはさんがいのくびかせ		0	0	a child is an everlasting responsibility
+子を持って知る親の恩	こをもってしるおやのおん		0	0	he that has no child knows not what love is
+結合半径	けつごうはんけい		0	0	bond radius
+	グロビン		0	0	globin
+群集生態学	ぐんしゅうせいたいがく		0	0	synecology; community ecology
+下げ;提げ;垂げ	さげ		0	0	lowering; sinking; bringing down; letting down|depreciation; price fall|punch line (of a rakugo story)
+坐骨;座骨	ざこつ		0	0	ischium; ischial bone
+狐狗狸さん;狐狗狸様	こっくりさん;コックリさん		0	1	kokkuri; divination technique similar to table turning and planchette
+	グレーン;ゲレイン;ゲレーン;グレイン		0	0	grain (1-7000 of a pound, approx. 64.80 mg)|grain (wheat, etc.)
+懐が寒い	ふところがさむい	i	0	0	strapped for cash
+子泣き爺;子啼爺;子なき爺;子泣きじじい	こなきじじい		0	0	Konaki Jijii (a ghost in Japanese folklore with the shape of a small old man and having a baby's cry)
+結腸吸収	けっちょうきゅうしゅう		0	0	colon absorption
+坐剤;座剤	ざざい		0	0	suppository
+燐蛋白質;リンタンパク質	りんたんぱくしつ=燐蛋白質;リンタンパクしつ=リンタンパク質		0	0	phosphoprotein
+提案依頼書	ていあんいらいしょ		0	0	request for proposals; RFP; invitation for bids
+提案要請書	ていあんようせいしょ		0	0	request for proposals; RFP; invitation for bids
+提携先	ていけいさき		0	0	business partner
+ぐい呑;ぐい呑み;ぐい飲み	ぐいのみ		0	0	large sake cup|gulping down a drink; taking a swig at something
+グリア細胞	グリアさいぼう		0	0	glial cell; glia; neuroglia
+提説	ていせつ		0	0	proposed theory; proposition
+	グリーンイグアナ;グリーン・イグアナ		0	0	green iguana (Iguana iguana)
+	グラスホッパー		0	0	grasshopper
+子持万年草	こもちまんねんぐさ;コモチマンネングサ		0	1	Sedum bulbiferum (species of stonecrop)
+結縄文字	けつじょうもじ		0	0	knotted cords used to record figures, facts, etc.; quipu
+グループ作業	グループさぎょう		0	0	group interaction
+	グリーンアスパラガス;グリーン・アスパラガス		0	0	green asparagus
+腐生	ふせい		0	0	saprophagy
+腐生植物	ふせいしょくぶつ		0	0	saprophytic plant
+腐生菌	ふせいきん		0	0	saprophytic fungus; saprophytic bacteria
+	ぐじゃぐじゃ		0	0	soggy; soaking; drenched|incessantly (complaining)
+姉や;姐や	ねえや		0	1	young lady (in ref. to a maid, etc.)
+リン青銅;燐青銅	リンせいどう=リン青銅;りんせいどう=燐青銅		0	0	phosphor bronze
+	グアーガム;グアー・ガム		0	0	guar gum
+	グアナコ		0	0	guanaco (Lama guanicoe)
+	グライドパス;グライド・パス		0	0	glide path
+	グラウンドシーツ		0	0	groundsheet
+	グラッパ		0	0	grappa
+	グラノーラ		0	0	granola
+	グラファイト		0	0	graphite
+	グリーンメーラー		0	0	greenmailer
+	グリセオフルビン		0	0	griseofulvin
+	グリセリド		0	0	glyceride
+	グリセルアルデヒド		0	0	glyceraldehyde
+	グリセロール		0	0	glycerol
+	グリッサンド		0	0	glissando
+	グリッシーニ		0	0	grissini
+	グルカ		0	0	Gurkha
+	グルコサミン		0	0	glucosamine
+	グルコシド		0	0	glucoside
+	グルテリン		0	0	glutelin
+	グログラン		0	0	grosgrain (silk or silk-like fabric)
+	グロッグ		0	0	grog
+	グッドモーニング;グッドモーニン;グッド・モーニング;グッド・モーニン		0	0	good morning
+子守蛙	こもりがえる;コモリガエル		0	1	Surinam toad (Pipa pipa); pipa
+	グラスワーク;グラス・ワーク		0	0	glass work
+	グライディング		0	0	gliding
+	グロビュール		0	0	globule
+	グレーンウイスキー;グレインウイスキー;グレーン・ウイスキー		0	0	grain whisky; grain whiskey
+	グランドファイナル;グランド・ファイナル		0	0	grand final
+	グラニュライト		0	0	granulite
+	グリーンサラダ;グリーン・サラダ		0	0	green salad
+	グリーンバック		0	0	green screen (for chroma keying)|greenback; dollar bill
+	グリーンメール		0	0	greenmail
+	グレナデンシロップ;グレナデン・シロップ;グレナディンシロップ;グレナディン・シロップ		0	0	grenadine syrup
+	グリッドプラニング;グリッド・プラニング		0	0	grid planning
+	グルーミング		0	0	grooming
+	グラウンドパルプ		0	0	ground pulp
+	グラウンダー		0	0	grounder
+	グループワーク;グループ・ワーク		0	0	group work
+	グラウチング		0	0	grouting
+	グリュイエール		0	0	Gruyère
+	グリオ;グリオー		0	0	griot; jeli; West African bard
+結わえ付ける	ゆわえつける	1	0	0	to tie; to bind; to fasten
+	グラッセ		0	0	glacé
+	グレーシャー		0	0	glacier
+	グラッシ;グラシ		0	0	glacis
+	グラスゲージ;グラス・ゲージ		0	0	glass gauge
+	グラスステージ;グラス・ステージ		0	0	glass stage
+	グラウコーマ		0	0	glaucoma
+	グリー		0	0	glee
+	グロッシー		0	0	glossy
+	グロキシニア		0	0	gloxinia
+	グルココルチコイド		0	0	glucocorticoid
+	グルタチオン		0	0	glutathione
+	グリコシダーゼ		0	0	glycosidase
+	グリコシド		0	0	glycoside
+	グリオキシソーム		0	0	glyoxysome
+	グノーシス		0	0	gnosis
+	グッドアフターヌーン;グッド・アフターヌーン		0	0	good afternoon
+	グッドデザイン;グッド・デザイン		0	0	good design
+	グッドナイト;グッド・ナイト		0	0	good night
+	グッドバイ;グッバイ		0	0	goodbye; goodby; good-by
+	グラブバケット;グラブ・バケット		0	0	grab bucket
+	グレーダー		0	0	grader
+	グラハムブレッド;グラハム・ブレッド		0	0	graham bread
+	グラムイオン;グラム・イオン		0	0	gram ion
+	グラムトン		0	0	gram-ton
+	グレーバー		0	0	graver
+	グラビトン		0	0	graviton (hypothetical elementary particle)
+	グリースカップ;グリース・カップ		0	0	grease cup
+	グリースガン		0	0	grease gun
+	グリッドプラン;グリッド・プラン		0	0	grid plan
+	グローサリー;グロサリー		0	0	grocery
+	グロストン;グロス・トン		0	0	gross ton
+	グループケア;グループ・ケア		0	0	group care
+	グループウエア		0	0	groupware
+	グロースリセッション		0	0	growth recession
+	グアヤコール		0	0	guaiacol
+	グアヤク		0	0	guaiacum
+	グアニジン		0	0	guanidine
+	グアノシン		0	0	guanosine
+	グルデン;ギュルデン		0	0	gulden; guilder
+	グッタペルカ		0	0	guttapercha
+	グラウンドスマッシュ		0	0	ground smash (tennis)
+	グラウンドワーク		0	0	groundwork
+	グラウンドレスリング		0	0	ground wrestling
+	グランドツーリングカー;グランド・ツーリング・カー		0	0	grand touring car
+	グラントエレメント;グラント・エレメント		0	0	grant element
+	グランドスタンド		0	0	grandstand
+提灯鮟鱇	ちょうちんあんこう;チョウチンアンコウ		0	1	football fish (any fish of family Himantolophidae, esp. the Atlantic footballfish, Himantolophus groenlandicus)
+リン化水素;燐化水素	リンかすいそ=リン化水素;りんかすいそ=燐化水素		0	0	phosphine; phosphane; PH3; hydrogen phosphide|diphosphine; diphosphane; P2H4|solid hydrogen phosphides (a yellow powder)
+リン酸アンモニウム;燐酸アンモニウム	リンさんアンモニウム=リン酸アンモニウム;りんさんアンモニウム=燐酸アンモニウム		0	0	ammonium phosphate
+リン酸塩;燐酸塩	リンさんえん=リン酸塩;りんさんえん=燐酸塩		0	0	phosphate
+リン酸コデイン;燐酸コデイン	リンさんコデイン=リン酸コデイン;りんさんコデイン=燐酸コデイン		0	0	codeine phosphate
+結婚活動	けっこんかつどう		0	0	searching for a marriage partner; marriage hunting; activities leading to marriage (e.g. dating, courtship)
+駐輪	ちゅうりん		0	0	parking one's bicycle
+	グビグビ;ぐびぐび;グビリグビリ;ぐびりぐびり		0	0	in loud gulps (esp. of alcohol)
+	グランドホステス;グランド・ホステス		0	0	female airline staff working at airports
+子音動詞	しいんどうし		0	0	consonant stem verb; godan verb
+腐食銅版;腐食銅板	ふしょくどうばん		0	0	copperplate etching
+腐食剤	ふしょくざい		0	0	corrosive agent
+腐れ	くされ		0	0	rotting; spoiling; decaying; corroding|rotten; worthless; paltry; contemptible
+腐らせる	くさらせる	1	0	0	to let spoil; to leave to rot; to cause to rot; to corrode|to discourage; to dishearten
+阮朝;グエン朝	げんちょう=阮朝;グエンちょう=グエン朝		0	0	Nguyen Dynasty (Vietnam; 1802-1945)
+グリグリ目玉	グリグリめだま		0	0	big and round eyes; googly eyes
+軍人勅諭	ぐんじんちょくゆ		0	0	Imperial Rescript to Soldiers and Sailors (1882)
+	ぐにゃり;くにゃり		0	0	flabbily; softly; limply; easily (bend)
+	グミベア		0	0	gummi bear; gummy bear
+	グミ		0	0	gummi; gummi candy; gummi drop
+寓する	ぐうする	s	0	0	to reside temporarily|to imply
+子宮腔	しきゅうくう		0	0	cavitas uteri; cavity of uterus; cavum uteri
+児童館	じどうかん		0	0	children's house; child welfare residential facility
+	グルテンミール;グルテン・ミール		0	0	gluten meal
+懐こい	なつこい	i	0	0	amiable; affable; likable
+懐っこい	なつっこい	i	0	0	amiable; affable; likable
+	グリーンカール;グリーン・カール		0	0	var. of lettuce with curled leaves
+	グランゼコール		0	0	grandes ecoles (French elite tertiary education institutions)
+恐ろしい思いをする	おそろしいおもいをする	s	0	0	to find oneself fearful; to have an awful time
+児童書	じどうしょ		0	0	children's book
+限外濾過	げんがいろか		0	0	ultrafiltration
+座法;坐法	ざほう		0	0	(formal) ways of sitting
+桐畑	きりばたけ		0	0	field of paulownia trees
+恐れながら;恐れ乍ら;畏れながら	おそれながら		0	0	let me humbly say; most humbly; with all due respect
+群棲地	ぐんせいち		0	0	rookery; breeding grounds; nesting place
+	グレーエンジェルフィッシュ;ネズミヤッコ;グレー・エンジェルフィッシュ		0	0	Gray angelfish (Pomacanthus arcuatus)
+	グレイテールエンジェルフィッシュ		0	0	Chaetodontoplus poliourus (species for marine angelfish)
+	グリフィスエンジェルフィッシュ		0	0	Griffis angelfish (Apolemichthys griffisi)
+	グリーンバードマウスラス		0	0	green birdmouth wrasse (Gomphosus caeruleus); checkerboard wrasse; Indian Ocean bird wrasse
+	グリーンクロミス		0	0	green chromis (Chromis caerulea); blue-green chromis
+狐鯛	きつねだい;キツネダイ		0	1	sharphead hogfish (Bodianus oxycephalus)
+	グラウンドホッグ		0	0	groundhog
+子海豹;子アザラシ	こあざらし=子海豹;こアザラシ=子アザラシ		0	0	baby seal
+郡保安官	ぐんほあんかん		0	0	county sheriff
+共	ごと;ぐち		0	1	including...; with ...; inclusive of; ...and all
+	グレーユニコーンフィッシュ		0	0	gray unicornfish (Naso caesius, species of Pacific tang)
+恐喝未遂	きょうかつみすい		0	0	attempted extortion; extortion attempt
+	グレイオオトカゲ		0	0	Gray's monitor (Varanus olivaceus, species of carnivorous monitor lizard from Luzon and the Catanduanes Islands in the Philippines)
+	グラスジョー;グラス・ジョー		0	0	glass jaw
+恐怖物語	きょうふものがたり		0	0	scary story; horror story
+小	ぐゎー		0	0	small; little; dear
+響銅;胡銅器;砂張;佐波理	さはり		0	0	copper alloy with traces of silver, lead, or tin
+狐茄子	きつねなす;キツネナス		0	1	nipplefruit (Solanum mammosum); apple of Sodom; titty fruit; cow's udder
+限量子	げんりょうし		0	0	quantifier
+子鳩;仔鳩	こばと		0	0	squab; young pigeon|pigeon meat
+愚者も千慮に一得	ぐしゃもせんりょにいっとく		0	0	even fools can give good counsel
+佐保姫	さほひめ;さおひめ		0	0	Saohime; goddess of Spring
+佐保神	さほがみ		0	0	Saohime; goddess of Spring
+狐が落ちる	きつねがおちる	1	0	0	to cease being possessed (by the spirit of a fox); to be released from the grasp of the fox spirit; to be exorcised from the fox spirit
+某社	ぼうしゃ		0	0	certain company; unnamed company
+小猿;子猿;子ザル;子ざる;仔猿	こざる=小猿,子猿,子ざる,仔猿;こザル=子ザル		0	0	baby monkey|small monkey
+懐都合;ふところ都合	ふところつごう		0	0	financial situation; financial standing
+	グリーンスキャット;グリーン・スキャット		0	0	green scat (green morph of the spotted scat, Scatophagus argus)
+詐害	さがい		0	0	fraud; defrauding; fraudulent injury
+結城紬;結城つむぎ	ゆうきつむぎ		0	0	silk products produced near Yūki (using natural indigo dye); Yūki pongee
+	グプタ		0	0	Gupta (dynasty of India, approx. 320-600 CE)
+グプタ朝	グプタちょう		0	0	Gupta dynasty (of India, approx. 320-600 CE)
+ゴール朝;グール朝	ゴールちょう=ゴール朝;グールちょう=グール朝		0	0	Ghurid Dynasty (of south Asia, approx. 1148-1215 CE)
+	ぐむ	5	0	0	to appear; to start to appear; to show signs of appearing
+子規忌	しきき		0	0	anniversary of Shiki Masaoka's death (September 19)
+懐い	なつい	i	0	1	dear (old); fondly-remembered; beloved; missed
+狐につままれる;狐に抓まれる;狐に摘まれる	きつねにつままれる	1	0	0	to be bewitched by a fox; to be confused
+狐に小豆飯	きつねにあずきめし		0	0	risky thing to do (like feeding a fox)
+狐窓	きつねまど		0	0	small (latticework) window placed up high
+狐の窓	きつねのまど		0	0	way of entangling one's hands together to leave a small opening between the middle and ring fingers; fox's window
+狐日和	きつねびより		0	0	changing weather; fickle weather
+結婚式場	けっこんしきじょう		0	0	wedding hall; marriage hall; wedding place; wedding location
+結晶水	けっしょうすい		0	0	water of crystallization; crystallization water
+結晶構造	けっしょうこうぞう		0	0	crystal structure; crystalline structure
+結晶格子	けっしょうこうし		0	0	crystal lattice
+結晶片岩	けっしょうへんがん		0	0	crystalline schist
+結晶面	けっしょうめん		0	0	crystal plane; crystalline plane; crystal face
+結晶分化作用	けっしょうぶんかさよう		0	0	crystallization differentiation
+結晶性知能	けっしょうせいちのう		0	0	crystallized intelligence
+結晶質	けっしょうしつ		0	0	crystalline material; crystalline substance
+結晶軸	けっしょうじく		0	0	crystal axis
+結晶光学	けっしょうこうがく		0	0	crystal optics
+結晶化学	けっしょうかがく		0	0	crystal chemistry
+	グレーズ		0	0	glaze|graze
+結構人	けっこうじん		0	0	nice person; good-natured person
+Ｐ;ｐ	ピー		0	0	P; p|producer|parking
+結い方	ゆいかた		0	0	hair style; way of dressing hair
+提灯お化け	ちょうちんおばけ		0	0	lantern ghost; demonic lantern
+	ぐらり		0	0	shaking violently
+提げ重箱;提重箱	さげじゅうばこ		0	0	multi-tiered food boxes that can be carried by hand
+提げ重	さげじゅう		0	0	multi-tiered food boxes that can be carried by hand
+子宮口	しきゅうこう		0	0	os uteri; cervical os; orifice of the uterus
+子宮頸管	しきゅうけいかん		0	0	cervical canal; uterine cervix
+子宮体部	しきゅうたいぶ		0	0	corpus uteri; uterine body; body of the uterus
+子宮頸部	しきゅうけいぶ		0	0	cervix uteri; uterine cervix; neck of the uterus
+子宮頸癌;子宮頚癌	しきゅうけいがん		0	0	cervical cancer
+子宮体癌	しきゅうたいがん		0	0	cancer of the uterine body
+子宮内膜症	しきゅうないまくしょう		0	0	endometriosis
+子宮内膜癌	しきゅうないまくがん		0	0	endometrial cancer
+子宮脱	しきゅうだつ		0	0	uterine prolapse
+結腸癌	けっちょうがん		0	0	colon cancer
+ぐし縫	ぐしぬい		0	0	running stitch
+子袋	こぶくろ;コブクロ		0	0	womb; uterus|pork or beef uterus, eaten grilled or raw
+	グラマトロジー		0	0	grammatology
+郡庁所在地	ぐんちょうしょざいち		0	0	county seat; parish seat; borough seat; county town
+軍事支出	ぐんじししゅつ		0	0	military spending; military expenditure
+寐語	びご		0	0	sleep-talking; nonsense
+虐遇	ぎゃくぐう		0	0	ill-treatment; abuse
+	グレイリーフシャーク;グレイ・リーフ・シャーク		0	0	grey reef shark (Carcharhinus amblyrhynchos, species of Indo-Pacific requiem shark)
+筐底;篋底	きょうてい		0	0	bottom of a box
+黐躑躅;餅躑躅	もちつつじ;モチツツジ		0	1	Rhododendron macrosepalum
+提喩	ていゆ		0	0	synecdoche
+愚暗;愚闇	ぐあん		0	0	imbecility
+結び髪;結び髮	むすびがみ		0	0	female hairstyle
+子供保険	こどもほけん		0	0	juvenile insurance
+	グレートハンマーヘッド;グレート・ハンマーヘッド		0	0	great hammerhead (Sphyrna mokarran, the largest species of hammerhead shark)
+供奉僧	ぐぶそう		0	0	monk who attends to the principal image of a temple|Buddhist monk serving at an attached Shinto shrine
+供僧	ぐそう		0	0	monk who attends to the principal image of a temple|Buddhist monk serving at an attached Shinto shrine
+子供の使い	こどものつかい		0	0	useless messenger; doing only as one is told; fool's errand
+桐紋	きりもん		0	0	paulownia crest
+虞犯少年	ぐはんしょうねん		0	0	juvenile likely to commit a crime; juvenile with a criminal bent; pre-delinquent juvenile; status offender
+虞犯	ぐはん		0	0	likelihood of committing a crime; pre-delinquent
+	グラーヴェ;グラーベ		0	0	grave (tempo indication)|grave (accent in French, etc.)
+提灯袖	ちょうちんそで		0	0	puffed-up sleeves
+狐霊	これい		0	0	fox spirit
+腐肉食	ふにくしょく		0	0	scavenging
+恐怖感	きょうふかん		0	0	feeling of dread; awful feeling; sense of fear
+児童福祉施設	じどうふくししせつ		0	0	child welfare facility
+児童福祉法	じどうふくしほう		0	0	Child Welfare Act
+群山	ぐんざん;むらやま		0	0	mountain range; cluster of mountains; mountainous region
+愚弱	ぐじゃく		0	0	stupid and weak
+限性遺伝	げんせいいでん		0	0	sex-limited inheritance
+限局	げんきょく		0	0	restriction; localization
+限定出版	げんていしゅっぱん		0	0	limited publication
+限外顕微鏡	げんがいけんびきょう		0	0	ultramicroscope
+リン酸ナトリウム;燐酸ナトリウム	リンさんナトリウム=リン酸ナトリウム;りんさんナトリウム=燐酸ナトリウム		0	0	sodium phosphate
+リン酸エステル;燐酸エステル	リンさんエステル=リン酸エステル;りんさんエステル=燐酸エステル		0	0	phosphate ester
+グリセリン酸	グリセリンさん		0	0	glyceric acid
+グリコール酸	グリコールさん		0	0	glycolic acid
+軍縮会談	ぐんしゅくかいだん		0	0	disarmament conference; disarmament talks; arms reduction talks
+	グローライトテトラ;グローライト・テトラ		0	0	glowlight tetra (Hemigrammus erythrozonus)
+	グルクマ		0	0	Indian mackerel (Rastrelliger kanagurta)
+	グリーンファイヤーテトラ;グリーン・ファイヤー・テトラ		0	0	green fire tetra (Aphyocharax rathbuni); redflank bloodfin
+	グリーンネオンテトラ;グリーン・ネオン・テトラ		0	0	green neon tetra (Paracheirodon simulans)
+	グラスフィッシュ		0	0	Asiatic glassfish (e.g. the Indian glassy fish, Parambassis ranga)
+結婚願望	けっこんがんぼう		0	0	desire for marriage; marriage aspiration; yearning for marriage
+結婚年齢	けっこんねんれい		0	0	age at marriage; age at which one marries
+キツネ狩り;狐狩り	キツネかり=キツネ狩り;きつねかり=狐狩り		0	0	fox hunt; fox hunting
+群発頭痛	ぐんぱつずつう		0	0	cluster headache
+軍事化	ぐんじか		0	0	militarization; militarisation
+子芋;小芋	こいも		0	0	secondary taro corm; daughter taro corm; taro cormel; taro bud
+結節点	けっせつてん		0	0	focal point; nodal point; node
+材料不足	ざいりょうふそく		0	0	materials shortage
+提携交渉	ていけいこうしょう		0	0	tie-up negotiations; tie-up talks
+子骨	こぼね		0	0	thin inner ribs of a folding fan
+腐敗防止	ふはいぼうし		0	0	corruption prevention|antisepsis; antiseptic
+軍高官	ぐんこうかん		0	0	senior military official
+児相	じそう		0	0	child consultation center; child consultation centre
+	グルシトール		0	0	glucitol
+止まる;留まる;停まる;駐まる	とどまる	5	5	1	to remain; to abide; to stay (in the one place)|to be limited to; to be confined to; to only account for
+結婚観	けっこんかん		0	0	view of marriage; outlook on marriage; attitude towards marriage
+腐りかけた	くさりかけた		0	0	spoiled; half-rotten; decaying
+腐るほど;腐る程	くさるほど		0	0	more than one can possibly use; countless (e.g. examples); (money) to burn; rolling in (cash)
+軍備管理交渉	ぐんびかんりこうしょう		0	0	arms control negotiations
+提供価値	ていきょうかち		0	0	value provided (by product, service, etc.)
+結婚相談	けっこんそうだん		0	0	marriage counseling; marital counseling
+子供を抱く	こどもをだく	5	0	0	to hold a child in one's arms; to embrace a child|to provide for a child (children)
+恐怖にとらわれる;恐怖に囚われる;恐怖に捕らわれる;恐怖に捉われる;恐怖に捕われる	きょうふにとらわれる	1	0	0	to be seized with fear; to be seized with panic
+救済	くさい;ぐさい		0	0	salvation (from suffering based on Buddha's teachings)
+	グレイビーソース;グレイビー・ソース		0	0	gravy
+	グレービーボート;グレービー・ボート		0	0	gravy boat
+	グリュイエールチーズ;グリュイエール・チーズ		0	0	Gruyère cheese
+群に分ける	ぐんにわける	1	0	0	to divide into groups
+腐食性	ふしょくせい		0	0	causticity; corrosiveness
+腐敗性	ふはいせい		0	0	septic; putrefactive
+限定形容詞	げんていけいようし		0	0	attributive adjective
+提灯記事	ちょうちんきじ		0	0	puff piece (in a newspaper, etc.); flatteringly exaggerated article; sycophantic article
+軍持	ぐんじ		0	0	water bottle (of a monk, nun, etc.); flask
+	グラウンドグラス		0	0	ground glass
+グラム陰性桿菌	グラムいんせいかんきん		0	0	Gram-negative bacillus
+腐敗菌	ふはいきん		0	0	putrefactive bacteria; putrefying bacteria; putrid bacteria; saprogen
+腐敗細菌	ふはいさいきん		0	0	putrefactive bacteria; putrefying bacteria; putrid bacteria; saprogen
+児童養護施設	じどうようごしせつ		0	0	orphanage; children's home; foster home
+軍備増強	ぐんびぞうきょう		0	0	arms buildup; military expansion
+群選択	ぐんせんたく		0	0	group selection
+結合角	けつごうかく		0	0	bond angle
+	ぐしぐし		0	0	grumbling; complaining; muttering|crumpling (e.g. paper)
+	グリーンフラッシュ;グリーン・フラッシュ		0	0	green flash (optical phenomenon occurring shortly after sunset or before sunrise)
+グッと来る;ぐっと来る	グッとくる=グッと来る;ぐっとくる=ぐっと来る	k	0	1	to touch emotionally; to feel something; to strike home
+	ギャン;グォン		0	0	cry of a goose
+グリチルリチン酸二カリウム	グリチルリチンさんにカリウム		0	0	dipotassium glycyrrhizate; dipotassium glycyrrhizinate
+	グリチルリチン		0	0	glycyrrhizin; glycyrrhizic acid; glycyrrhizinic acid
+子嚢菌門;子のう菌門	しのうきんもん		0	0	Ascomycota; phylum comprising the sac fungi
+子癇前症	しかんぜんしょう		0	0	preeclampsia
+恐角目	きょうかくもく		0	0	Dinocerata; extinct order of hoofed mammals
+グロ可愛い	グロかわいい;グロカワイイ	i	0	0	grotesque but cute
+腐男子	ふだんし		0	0	male who likes comics depicting male homosexual love (usually targeted to women)
+腐兄	ふけい		0	0	male who likes comics depicting male homosexual love (usually targeted to women)
+群婚	ぐんこん		0	0	group marriage
+狐の手袋	きつねのてぶくろ		0	0	digitalis; foxglove
+佐渡土竜	さどもぐら;サドモグラ		0	1	Sado mole (Mogera tokudae); Tokuda's mole
+結願祭	きつがんさい		0	0	festival for requests and expressions of thanks to the gods (Okinawa)
+	グリコサミノグリカン		0	0	glycosaminoglycan; GAG
+	グリスボック		0	0	Cape grysbok (Raphicerus melanotis); southern grysbok
+子供騒げば雨が降る	こどもさわげばあめがふる		0	0	if the kids make a racket outside, there will be rain
+グラタン皿	グラタンざら		0	0	gratin dish
+恐悚	きょうしょう		0	0	feeling obliged; being grateful; being thankful; being sorry
+	グアイアコール		0	0	guaiacol
+子供の喧嘩に親が出る	こどものけんかにおやがでる		0	0	when kids get in a fight, their parents come to their aid; yelping curs will raise mastiffs
+子供顔	こどもがお		0	0	child's face; child-like face; baby face
+子どもらしい;子供らしい	こどもらしい	i	0	0	childish; child-like; innocent; naive
+	グラ		0	0	graphics (in a video game)
+いじめ自殺;虐め自殺;苛め自殺	いじめじさつ		0	0	suicide caused by bullying or harassment; bullying-related suicide
+	グリーンマン;グリーン・マン		0	0	green man; representation of a face surrounded by or made from leaves
+子祭り;子祭	ねまつり		0	0	festival in honor of Daikokuten
+具慈	ぐじ;グジ		0	1	tilefish (Branchiostegus spp.); blanquillo; horse-head fish
+	ぐない;グナイ		0	0	good night
+	グラミン		0	0	gramine
+駐留軍用地特別措置法	ちゅうりゅうぐんようちとくべつそちほう		0	0	Special Measures Law for USFJ Land Release (1952); Special Measures Law for US Military Bases (in Okinawa)
+	グリーンジョブ;グリーン・ジョブ		0	0	green job; green collar job
+	グリコカリックス		0	0	glycocalyx
+	グサッと;ぐさっと		0	0	deeply (stab, thrust, etc.); hard
+	グランクリュ;グラン・クリュ		0	0	grand cru (wine classification)
+軍配が上がる	ぐんばいがあがる	5	0	0	to be indicated as the winner of a bout by the raising of the referee's fan|to be declared the winner
+群俗	ぐんぞく		0	0	the masses; the people; populace
+懐かしのメロディ	なつかしのメロディ		0	0	nostalgic song; golden oldie
+グライ層	グライそう		0	0	gley; gley soil; glei
+	グラシアス		0	0	thanks
+在す;坐す	まします	5	0	0	to be
+グルコン酸カルシウム	グルコンさんカルシウム		0	0	calcium gluconate
+グルコン酸	グルコンさん		0	0	gluconic acid
+グルジア語	グルジアご		0	0	Georgian (language)
+偶蹄目	ぐうていもく		0	0	Artiodactyla; order comprising the even-toed ungulates
+提題	ていだい		0	0	thesis (of an argument); claim; assertion
+嵐の大洋	あらしのたいよう		0	0	Oceanus Procellarum (lunar mare); Ocean of Storms
+結晶化	けっしょうか		0	0	crystallization
+恐るるに足りない;恐るるにたりない	おそるるにたりない	i	0	0	not worth fearing
+具現化	ぐげんか		0	0	embodiment; realization; materialization
+子孫繁栄	しそんはんえい		0	0	perpetuation of one's descendants
+嵐を呼ぶ	あらしをよぶ	5	0	0	to cause a commotion; to create a big stir; to invoke a storm
+軍事プレゼンス	ぐんじプレゼンス		0	0	military presence
+	グロッケンシュピール		0	0	glockenspiel
+子宮破裂	しきゅうはれつ		0	0	uterine rupture; hysterorrhexis; metrorrhexis
+子項目	ここうもく		0	0	subentry (in dictionary)
+恐るべし	おそるべし		0	0	awesome; incredible
+懐にする	ふところにする	s	0	0	to carry in one's pocket; to own|to take; to carry about
+懐に入る	ふところにはいる	5	0	0	to get in someone's pocket; to help oneself to someone's wallet|to curry favour (favor); to butter up; to make up to; to gain someone's trust|to get in close to one's opponent
+グループ会社	グループがいしゃ		0	0	corporate group; group businesses; group company; affiliated company
+	グーゴル		0	0	10^100; googol
+	グーゴルプレックス		0	0	10^100^100; googolplex
+	グラブラックス;グラブラクス;グラヴラクス		0	0	gravlax; cured raw salmon
+藤四郎;籐四郎	とうしろ;とうしろう;トーシロー		0	0	amateur; novice; layman
+結ぶ便	むすぶびん		0	0	connecting flight; connecting service
+	グリューワイン;グリューヴァイン;グリューバイン		0	0	spiced mulled wine (Germany, Austria, etc.)
+狐拳	きつねけん		0	0	game similar to rock, paper, scissors, with the hand gestures fox, hunter and village headman
+子ども会;子供会	こどもかい		0	0	organization for local children (for growth via sports, study, service, etc.)
+子供時代	こどもじだい		0	0	childhood
+子牛肉;仔牛肉	こうしにく		0	0	veal
+駐める	とめる	1	0	0	to park
+群発性頭痛	ぐんぱつせいずつう		0	0	cluster headache
+	ぐすぐす;グスグス		0	0	snuffling; sniffling
+グネツム科	グネツムか		0	0	Gnetaceae; family of gymnosperms
+グネツム綱	グネツムこう		0	0	Gnetopsida; class of gymnosperms
+グジャラート語	グジャラートご		0	0	Gujarati (language); Gujerati
+結節状	けっせつじょう		0	0	tuberous; nodular
+結節性紅斑	けっせつせいこうはん		0	0	erythema nodosum
+結節性多発動脈炎	けっせつせいたはつどうみゃくえん		0	0	polyarteritis nodosa
+結い目;結目	ゆいめ		0	0	knot
+結核症	けっかくしょう		0	0	tuberculosis
+結核性	けっかくせい		0	0	tubercular; tuberculous
+結合組織炎	けつごうそしきえん		0	0	fibrositis
+結合剤	けつごうざい		0	0	binding agent; binder
+結合価	けつごうか		0	0	valence; valency
+結い付ける;結付ける	ゆいつける	1	0	0	to tie together|to wear habitually (a hairstyle)
+結ばれる	むすばれる	1	0	0	to be tied together; to be fastened|to be wedded; to be joined in marriage; to be united in marriage
+狐塚	きつねづか		0	0	foxhole; fox mound; fox earth
+稚;児;稚児	やや;ややこ=稚児		0	0	baby; child
+	グリッフィン;グリフィン		0	0	griffin
+姐御肌;姉御肌	あねごはだ		0	0	a woman's natural inclination to care for others; big-sisterly disposition
+	グルル		0	0	grrr; growl
+	グーパン		0	0	punch (with a fist)
+詐偽	さぎ		0	0	lie; untruth; prevarication
+グリセミック指数	グリセミックしすう		0	0	glycemic index
+偶然の一致	ぐうぜんのいっち		0	0	coincidence
+	グロッシュラー		0	0	grossular; grossularite
+宮寺	ぐうじ;みやでら;みやてら		0	0	Buddhist temple within a Shinto shrine
+グル音	グルおん		0	0	gurgle; sound of peristaltic activity
+	ノモン;グノモン		0	0	gnomon; stationary arm of sundial
+ノモン投影;グノモン投影	ノモンとうえい=ノモン投影;グノモンとうえい=グノモン投影		0	0	gnomonic projection (in mapping)
+児童買春	じどうかいしゅん		0	0	child prostitution
+愚痴話;ぐち話	ぐちばなし		0	0	tedious complaints; continual moaning
+狐薊	きつねあざみ;キツネアザミ		0	1	Hemisteptia lyrata
+恐れ入谷の鬼子母神	おそれいりやのきしぼじん;おそれいりやのきしもじん		0	0	sorry; beg pardon; much obliged
+	ギロ;グィロ;グイロ		0	0	güiro
+	グレージュ		0	0	greige; colour between grey and beige
+愚痴をこぼす;愚痴を零す;愚痴を溢す	ぐちをこぼす	5	0	0	to whinge; to kvetch; to gripe; to complain
+結婚詐欺	けっこんさぎ		0	0	marriage fraud; fake marriage
+群行	ぐんこう		0	0	carrying out in a large group
+軍配団扇;軍配うちわ	ぐんばいうちわ		0	0	gourd-shaped war fan|referee's fan; umpire's fan|fan-shaped emblem
+軍配者	ぐんばいしゃ		0	0	commander (during the Sengoku period); military leader; general; admiral
+	グラビティ;グラビティー		0	0	gravity
+限界ゲージ	げんかいゲージ		0	0	limit gauge; limit gage
+	グレナディン;グレナデン		0	0	grenadine
+限外ろ過膜	げんがいろかまく		0	0	ultrafiltration membrane
+恐縮至極	きょうしゅくしごく		0	0	extremely grateful
+愚蒙	ぐもう		0	0	stupid; foolish
+子ども手当;子供手当;子供手当て;子ども手当て	こどもてあて		0	0	child benefit; child allowance
+子供好き;子ども好き;こども好き	こどもずき		0	0	being fond of children; person fond of children
+Ｇｏｏｇｌｅ力;グーグル力	グーグルりょく		0	0	Google-fu; search engine skills
+ｇｇｒｋｓ	ググれかす		0	0	google it, scum; just fucking google it; JFGI
+ｐ値	ピーち		0	0	p-value
+限界集落	げんかいしゅうらく		0	0	marginal village; depopulated village where most inhabitants are senior citizens
+郡内織	ぐんないおり		0	0	Gunnai silk weaving
+	グラート		0	0	knife ridge; arête
+限流	げんりゅう		0	0	current-limiting
+懐柔作戦	かいじゅうさくせん		0	0	operation to win over someone by using a tactic of gentle persuasion
+坐作進退;座作進退	ざさしんたい		0	0	deportment; behavior; carriage
+	グリースアイス;グリース・アイス		0	0	grease ice
+結び紐;結びひも	むすびひも		0	0	knotted cord|cord for fastening clothes, etc.
+佐川急便事件	さがわきゅうびんじけん		0	0	Sagawa Express Scandal (1992)
+限局性	げんきょくせい		0	0	localized; circumscribed
+限局性腸炎	げんきょくせいちょうえん		0	0	regional enteritis
+	グリアジン		0	0	gliadin; protein found in grain gluten
+結節腫	けっせつしゅ		0	0	ganglion
+結腸炎	けっちょうえん		0	0	colitis
+児童性的虐待	じどうせいてきぎゃくたい		0	0	child sexual abuse; child molestation
+	グリーフケア;グリーフ・ケア		0	0	grief care
+	グリーフ		0	0	grief
+	グラントゥーリズモ;グラントゥリズモ;グラン・トゥーリズモ;グラン・トゥリズモ		0	0	gran turismo; GT; high performance car(s)
+	グリザイユ		0	0	grisaille
+	グルニエ		0	0	attic; garret
+	グローカル		0	0	glocal
+	グロッケ		0	0	bell jar; bell glass
+提案箱	ていあんばこ		0	0	suggestion box
+桐箱	きりばこ;きりはこ		0	0	box made of paulownia wood; paulownia box
+駐輪所	ちゅうりんじょ		0	0	bicycle parking place
+群系	ぐんけい		0	0	formation; classification of plant communities
+軍基地	ぐんきち		0	0	military base
+	グーン;ぐーん		0	0	remarkably; noticeably
+児童遊園地	じどうゆうえんち		0	0	children's playground; amusement park for children
+結合分布	けつごうぶんぷ		0	0	joint distribution
+子供の頃;子供のころ;子どもの頃;子どものころ	こどものころ		3	0	as a child; when one was a child; childhood
+腐乱死体	ふらんしたい		0	0	decomposed body; decomposing corpse
+結婚相談所	けっこんそうだんしょ		0	0	marriage agency; matrimonial agency; matchmaking service
+	グレートデーン;グレート・デーン		0	0	Great Dane (breed of dog)
+	グループルビ;グループ・ルビ		0	0	furigana where kana is associated a whole compound
+軍配を上げる	ぐんばいをあげる	1	0	0	to signal the winner of a match (by the referee raising his fan towards the winner)|to declare someone the winner (of a competition)
+子持ち羊歯	こもちしだ;コモチシダ		0	1	crested Oriental chain fern (Woodwardia orientalis)
+	グルコシル		0	0	glucosyl
+結晶化ガラス	けっしょうかガラス		0	0	crystallized glass; vitroceramics; glass-ceramic
+寓喩	ぐうゆ		0	0	allegory
+	ぐしゃり		0	0	squashed; crushed
+腐食薬	ふしょくやく		0	0	caustic; corrosive agent; etching reagent; escharotic
+恐ロシア	おそロシア		0	1	scary Russia; menacing Russia; dangerous Russia
+ぐり茶	ぐりちゃ		0	0	guricha; Japanese green tea similar to gunpowder tea
+限定販売	げんていはんばい		0	0	limited edition sale; limited sale
+提案営業	ていあんえいぎょう		0	0	proposal-based selling
+提案型営業	ていあんがたえいぎょう		0	0	proposal-based selling
+郡司;郡の司	ぐんじ=郡司;こおりのつかさ		0	0	district governor (Ritsuryo period)
+	グラツィオーソ		0	0	grazioso
+	グランディオーソ		0	0	grandioso
+子授け	こさずけ		0	0	conception after shrine visit, prayer, etc.
+腐生動物	ふせいどうぶつ		0	0	saprozoa
+腐食動物	ふしょくどうぶつ		0	0	saprovore; saprozoic organism; saprophagous animal; scavenger
+児童公園	じどうこうえん		0	0	children's park; children's playground
+児童遊園	じどうゆうえん		0	0	playground; children's park
+子供椅子;子供いす;こども椅子	こどもいす		0	0	small chair for children|high chair
+子育て支援	こそだてしえん		0	0	child-rearing assistance; support for young parents; child-care allowance
+限定品	げんていひん		0	0	limited stocks; limited lines; limited supplies
+	グルメサイト;グルメ・サイト		0	0	fine food guide website
+駐車スペース	ちゅうしゃスペース		0	0	parking space
+	グループセックス;グループ・セックス		0	0	group sex
+子孫代々;子孫代代	しそんだいだい		0	0	generation after generation; (for) generations to come
+	グラニテ		0	0	granité (frozen dessert)
+	グリビッシュソース;グリビッシュ・ソース		0	0	gribiche sauce; sauce gribiche
+愚才	ぐさい		0	0	(one's own) abilities and intelligence
+	グラウンディング		0	0	grounding
+	グースネックマイク;グースネック・マイク		0	0	gooseneck microphone
+軍事地理学	ぐんじちりがく		0	0	military geography
+軍事衝突	ぐんじしょうとつ		0	0	military clash; military conflict; military confrontation
+児童婚	じどうこん		0	0	child marriage
+偶有性	ぐうゆうせい		0	0	accidental quality (philosophy, logic); accidence
+偶発性	ぐうはつせい		0	0	contingency; eventuality
+子守熊	こもりぐま;コモリグマ		0	0	koala (Phascolarctos cinereus)
+	グラニュール		0	0	granule
+	グルナッシュ		0	0	Grenache (wine grape variety)
+	グルナッシュノワール;グルナッシュ・ノワール		0	0	Grenache noir (wine grape variety)
+	グルナッシュブラン;グルナッシュ・ブラン		0	0	Grenache blanc (wine grape variety)
+	グルナッシュグリ;グルナッシュ・グリ		0	0	Grenache gris (wine grape variety)
+	グロマンサン;グロ・マンサン		0	0	Gros Manseng (wine grape variety)
+軍事学	ぐんじがく		0	0	military science; military studies
+	グリューナーフェルトリーナー;グリューナーフェルトリナー;グリューナー・フェルトリーナー;グリューナー・フェルトリナー		0	0	Grüner Veltliner (wine grape variety)
+	グラウブルグンダー		0	0	Grauburgunder (wine grape variety)
+	グラウアーブルグンダー;グラウアー・ブルグンダー		0	0	Grauer Burgunder (wine grape variety)
+	グートエーデル;グーテデル		0	0	Gutedel (wine grape variety)
+	グレーラ;グレラ		0	0	Glera (wine grape variety)
+	グリッロ		0	0	Grillo (wine grape variety)
+	グランピング		0	0	glamping
+偶奇性	ぐうきせい		0	0	parity
+	グレーマーケット;グレー・マーケット		0	0	grey market; gray market
+	グレーエリア;グレイエリア;グレー・エリア;グレイ・エリア		0	0	gray area; grey area
+子家	こチャ		0	0	non-dealer player
+結束バンド	けっそくバンド		0	0	cable tie; zip tie
+	グル		0	0	guru
+	グルイーノ		0	0	gluino (hypothetical elementary particle)
+	グラビティーノ;グラヴィティーノ		0	0	gravitino (hypothetical elementary particle)
+	グルテンミート;グルテン・ミート		0	0	wheat gluten; seitan; wheat meat
+グラスホフ数	グラスホフすう		0	0	Grashof number
+児の手柏;児手柏	このてがしわ;コノテガシワ		0	1	oriental arbor-vita (Platycladus orientalis); oriental thuja
+児童自立支援施設	じどうじりつしえんしせつ		0	0	children's self-reliance support facility
+児ポ	じポ		0	0	child pornography
+偶因論	ぐういんろん		0	0	occasionalism
+	グラップリング		0	0	grappling
+結く	すく	5	0	0	to make a net; to knit a net
+子実体	しじつたい		0	0	fruiting body; sporocarp
+	グリーンカレー;グリーン・カレー		0	0	(Thai) green curry
+群盲象を撫ず	ぐんもうぞうをなず		0	0	the mediocre have no right to criticize the great
+駐車ブレーキ	ちゅうしゃブレーキ		0	0	parking break; handbrake
+軍事転用	ぐんじてんよう		0	0	diversion to military use
+詐欺アプリ	さぎアプリ		0	0	smartphone app malware; Trojan horse app
+	グラフェン		0	0	graphene
+結晶度	けっしょうど		0	0	crystallinity; degree of crystallization
+愚計	ぐけい		0	0	foolish plan|(one's own) plan; one's modest proposal
+愚公山を移す	ぐこうやまをうつす		0	0	where there's a will, there's a way
+子犬工場	こいぬこうじょう		0	0	puppy mill; puppy farm
+	グリッドガール;グリッド・ガール		0	0	grid girl
+結着肉	けっちゃくにく		0	0	restructured meat; restructured steak
+腐敗臭	ふはいしゅう		0	0	rotten smell; putrid odor
+結跏	けっか		0	0	lotus position (meditation and yoga posture); padmasana; sitting with legs crossed and feet placed on opposing thighs
+	グルテンフリー;グルテン・フリー		0	0	gluten-free; gluten free
+結果がすべて;結果が全て	けっかがすべて		0	0	only the results matter; it's all about the results
+こども園;子ども園;子供園	こどもえん		0	0	certified center for early childhood education and care; ECEC; certified child center; type of combined day-care center and kindergarten
+ｐＨ調整剤	ピーエッチちょうせいざい		0	0	pH adjuster
+軍事学者	ぐんじがくしゃ		0	0	military scholar; military writer
+	グアユール		0	0	guayule (Parthenium argentatum)
+	グアユールゴム;グアユール・ゴム		0	0	guayule rubber
+	グラウンドゴルフ;グラウンド・ゴルフ		0	0	ground golf
+限度見本	げんどみほん		0	0	boundary sample; limit sample; minimum acceptance sample
+ぐずり泣き;愚図り泣き	ぐずりなき		0	0	crying (of a peevish baby)
+グリーンランド語	グリーンランドご		0	0	Greenlandic (language)
+結果から言うと	けっかからいうと		0	0	to go straight to the point; to cut it short
+材料科学	ざいりょうかがく		0	0	materials science
+材料工学	ざいりょうこうがく		0	0	materials science and engineering
+燐鉱石	りんこうせき		0	0	phosphorite; rock phosphate; phosphate rock
+駐韓	ちゅうかん		0	0	stationed in South Korea; resident in South Korea
+群知能	ぐんちのう		0	0	herd intelligence; collective intelligence
+グリーン席	グリーンせき		0	0	first class seat (on a JR train); seat in the first class compartment
+子どもシェルター;子供シェルター	こどもシェルター		0	0	children's shelter; shelter for abused and neglected children
+	グニュッと;ぐにゅっと		0	0	gooily; with a squeeze; squishily; with a squish
+	グルチャ		0	0	group chat
+	グループチャット;グループ・チャット		0	0	group chat; system for chatting with multiple people simultaneously (e.g. on a messaging application)
+	グラフィックボード;グラフィック・ボード		0	0	video card; graphics card
+	グラボ		0	0	graphics card; video card
+群像劇	ぐんぞうげき		0	0	dramatic production with parallel storylines focusing on different characters; multiprotagonist story, film, etc.
+群集劇	ぐんしゅうげき		0	0	dramatic production with parallel storylines focusing on different characters; multiprotagonist story, film, etc.
+提灯を持つ;ちょうちんを持つ	ちょうちんをもつ	5	0	0	to sing someone's praises; to give someone a boost; to carry a lantern
+	グランドオープン;グランド・オープン		0	0	grand opening
+虐待死	ぎゃくたいし		0	0	death by (child) abuse; (child) abuse resulting in death
+群作用	ぐんさよう		0	0	group action
+子供室	こどもしつ		0	0	child's room; nursery
+愚図ら愚図ら	ぐずらぐずら		0	1	very slowly; sluggishly|with a grumble; while complaining
+	グレイヘア;グレーヘアー;グレイヘアー;グレーヘア;グレイ・ヘア;グレー・ヘアー;グレイ・ヘアー;グレー・ヘア		0	0	gray hair; grey hair
+詐略	さりゃく		0	0	plan of fraud; scheme of deception
+グループ解除	グループかいじょ		0	0	ungroup; ungrouping; group cancellation
+具合が悪い	ぐあいがわるい	i	0	0	unwell; in a bad state; out of sorts; in a bad way|not working properly; out of order|inconvenient; troublesome|uncomfortable; awkward|indecent; obscene
+駐車券	ちゅうしゃけん		0	0	parking stub; parking ticket
+子育てアドバイザー	こそだてアドバイザー		0	0	child-rearing adviser; childcare consultant
+Ｐ２Ｐ;ｐ２ｐ	ピーツーピー		0	0	peer-to-peer; P2P
+軍警察	ぐんけいさつ		0	0	military police
+	グアテマラシティ;グアテマラシティー;グアテマラ・シティ;グアテマラ・シティー		0	0	Guatemala City
+偶然にも	ぐうぜんにも		0	0	by chance; coincidentally; as it happens
+グリンパティック系	グリンパティックけい		0	0	glymphatic system; paravascular system
+愚痴っぽい;愚癡っぽい	ぐちっぽい;グチっぽい	i	0	0	prone to complaining; petulant; querulous; grumpy
+郡境	ぐんきょう		0	0	county boundary; district border
+児童買春禁止法	じどうかいしゅんきんしほう		0	0	Act on Punishment of Activities Relating to Child Prostitution and Child Pornography, and the Protection of Children
+子持ち様	こもちさま		0	0	parent who behaves like everyone owes them
+	グラデーションカット;グラデーション・カット		0	0	gradation haircut; gradation cut
+	グルメバーガー;グルメ・バーガー		0	0	gourmet burger; gourmet hamburger
+グローカル化	グローカルか		0	0	glocalization
+結婚退社	けっこんたいしゃ		0	0	resigning because of marriage
+結婚を前提に	けっこんをぜんていに		0	0	with a view to marriage; with marriage in mind
+	グローカリゼーション		0	0	glocalization
+結論を出す	けつろんをだす	5	0	0	to draw a conclusion; to conclude; to settle on
+虐待者	ぎゃくたいしゃ		0	0	abuser (of a person or animal)
+	グラスボトムボート;グラス・ボトム・ボート		0	0	glass-bottom boat
+駐箚	ちゅうさつ		0	0	residing (abroad; of a diplomat, etc.)
+	グラムメタル;グラム・メタル		0	0	glam metal (heavy-metal sub-genre)
+	グラデーションカラー;グラデーション・カラー		0	0	gradation (hair) color; ombré hair
+駐屯軍	ちゅうとんぐん		0	0	garrison; occupation forces
+燐灰岩	りんかいがん		0	0	phosphate rock; phosphorite
+燐肥;リン肥	りんぴ=燐肥;リンぴ=リン肥		0	0	phosphate fertilizer; phosphate fertiliser
+子ども兵;子供兵	こどもへい		0	0	child soldier
+	グリーンカーテン;グリーンン・カーテン		0	0	green wall; living wall; vertical garden
+結び合わす;結び合す	むすびあわす	5	0	0	to tie; to link; to connect; to correlate
+	グレーター;グレイター		0	0	grater
+腐乳	ふにゅう;フールー;フウルウ		0	0	fermented tofu; furu
+限界分析	げんかいぶんせき		0	0	marginal analysis
+子供部屋おじさん;子ども部屋おじさん	こどもべやおじさん		0	0	parasite single male
+駐在武官	ちゅうざいぶかん		0	0	military attaché
+懐古厨	かいこちゅう		0	0	nostalgic person; person who prefers the good old days; fuddy-duddy
+	グレーター		0	0	greater
+軍種	ぐんしゅ		0	0	military branch
+軍警	ぐんけい		0	0	military police
+	グンマー		0	0	Gunma prefecture
+結核疹	けっかくしん		0	0	tuberculid
+群遊;群游	ぐんゆう		0	0	having fun in groups|swimming in groups; shoaling; forming a shoal
+愚禿	ぐとく		0	0	I; me
+	ぐぐっと		0	0	with a burst of strength; rapidly; in one go
+燐票	りんぴょう		0	0	matchbox label
+腐熟	ふじゅく		0	0	composting
+グレイシー柔術	グレイシーじゅうじゅつ		0	0	Brazilian jiu-jitsu; Gracie-style jiu-jitsu
+	グリーンプラ;グリーン・プラ		0	0	biodegradable plastic
+材料リサイクル	ざいりょうリサイクル		0	0	material recycling
+子ども食堂	こどもしょくどう		0	0	Kodomo Shokudō; project to provide free or inexpensive meals to impoverished Japanese children
+具体詩	ぐたいし		0	0	concrete poetry
+	グリルパン;グリル・パン		0	0	grill pan
+	グラマー		0	0	grammar
+子供遊び;子ども遊び;こども遊び	こどもあそび		0	0	child's play
+佐渡	さど		0	0	Sado (former province located on Sado Island in present-day Niigata Prefecture)|Sado (island, Niigata Prefecture)
+佐賀	さが		0	0	Saga (city, prefecture)
+群馬	ぐんま		0	0	Gunma (prefecture)
+磐城	いわき		0	0	Iwaki (former province located in the central and eastern parts of present-day Fukushima and southern Miyagi prefectures)
+	グロス		0	0	(lip) gloss|gloss; shine; lustre
+	グロスフィニッシュ;グロス・フィニッシュ		0	0	gloss finish
+結果を出す	けっかをだす	5	0	0	to achieve results; to be successful (in a venture, etc.)
+恐れを知らない	おそれをしらない	i	0	0	fearless; daring; knowing no fear
+グラシン紙	グラシンし		0	0	glassine; glassine paper
+	グラシン		0	0	glassine; glassine paper
+ぐるぐる巻き;グルグル巻き	ぐるぐるまき=ぐるぐる巻き;グルグルまき=グルグル巻き		0	0	rolling (something) up by spinning it around; coiling
+結論から言うと	けつろんからいうと		0	0	going straight to the point; cutting it short; as it turns out
+郡民	ぐんみん		0	0	district resident; inhabitant of a county
+狐狗狸	こっくり;こくり;コックリ		0	1	kokkuri; divination technique similar to table turning and planchette
+	グラニータ;グラニタ		0	0	granita (frozen dessert)
+	グライム		0	0	glyme; dimethoxyethane
+	グラスルーツ;グラス・ルーツ		0	0	grass roots (of society); grassroots
+	グライム		0	0	grime (music genre)
+懐中時計	かいちゅうどけい		1	0	pocket watch
+佐曾羅;左尊羅;採蘇羅;佐曽羅	さそら		0	0	incense variety used in kōdō (orig. from India)
+子生婦;幸運夫	こんぶ		0	0	konbu as a betrothal gift (representing fertility and having healthy children)
+狐臭	こしゅう		0	0	foxy odor (of wine)
+子宮姦	しきゅうかん		0	0	intrauterine penetration; cervical penetration
+	グレイッシュ;グレーイッシュ		0	0	grayish
+子供番組;子ども番組;こども番組	こどもばんぐみ		0	0	children's (TV) show; children's program
+グレートブリテン及び北アイルランド連合王国;グレートブリテン及北アイルランド連合王国	グレートブリテンおよびきたアイルランドれんごうおうこく		0	0	United Kingdom of Great Britain and Northern Ireland
+	グラス		0	0	grass
+詐病	さびょう		0	0	feigned illness
+	グチャリ;ぐちゃり		0	0	with a squish; with a splat
+提出日	ていしゅつび		0	0	submission date; filing date; due date (e.g. for homework)
+軍事作戦	ぐんじさくせん		0	0	military operation|military tactics; military strategy
+	グータッチ;ぐうタッチ		0	0	fist bump
+啐啄;そっ啄	そったく		0	0	once-in-a-lifetime opportunity; golden opportunity|being completely in sync (of a Zen master and apprentice)
+啐啄同時;そっ啄同時	そったくどうじ		0	0	timing is everything; don't jump the gun
+グリセリン脂肪酸エステル	グリセリンしぼうさんエステル		0	0	glycerine fatty acid ester

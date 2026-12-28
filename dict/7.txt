@@ -1,0 +1,1642 @@
+○;〇	まる		0	0	circle (sometimes used for zero)|'correct' (when marking)|symbol used as a placeholder (either because a number of other words could be used in that position, or because of censorship)|period; full stop|maru mark; semivoiced sound; p-sound
+犇犇;犇々;緊緊;緊々	ひしひし		5	1	acutely (feel); keenly; severely|tightly; hard
+犇めき	ひしめき		0	1	clamour; crowd; jostle
+宇柳貝;宇柳具	ウルグアイ;ウルグァイ		3	1	Uruguay
+切支丹;吉利支丹;切死丹;鬼理死丹;鬼利死丹	キリシタン		3	1	early Japanese Christianity (from the later Muromachi period); early Japanese Christian
+蘇格蘭	スコットランド		0	1	Scotland
+蘇維埃	ソビエト		3	1	soviet|Soviet Union
+ソ連;蘇連	ソれん=ソ連;それん=蘇連		3	0	Soviet Union; Union of Soviet Socialist Republics; USSR
+宇宙	うちゅう		7	0	universe; cosmos; space
+宇宙ステーション	うちゅうステーション		0	0	space station
+宇宙学	うちゅうがく		0	0	cosmology
+宇宙基地	うちゅうきち		0	0	space station
+宇宙空間	うちゅうくうかん		4	0	outer space; void of space
+宇宙食	うちゅうしょく		0	0	space food
+宇宙人	うちゅうじん		0	0	space alien; alien; extraterrestrial being
+宇宙線	うちゅうせん		0	0	cosmic ray
+宇宙船	うちゅうせん		0	0	spaceship
+宇宙大爆発	うちゅうだいばくはつ		0	0	Big Bang (theory)
+宇宙飛行士	うちゅうひこうし		5	0	astronaut
+宇宙服	うちゅうふく		0	0	space suit
+宇宙帽	うちゅうぼう		0	0	space helmet
+宇宙旅行	うちゅうりょこう		0	0	space travel
+宇内	うだい		0	0	the whole world
+暇な時;暇なとき	ひまなとき		0	0	leisure time; idle moment
+暇取る	ひまどる	5	0	0	to take time
+暇人;閑人;ひま人;隙人	ひまじん;かんじん=閑人		0	0	person with a lot of free time on their hands; person of leisure; idler; loafer
+暇つぶし;暇潰し	ひまつぶし		5	0	waste of time; killing time
+ヶ月;ヵ月;カ月;か月;箇月;ケ月	かげつ		2	0	months (period of)
+箇条;個条	かじょう		0	0	item; article; clause; section
+渇き	かわき		6	0	thirst|craving; thirst (for love, knowledge, etc.); hunger
+渇く	かわく	5	5	0	to be thirsty; to feel thirsty|to thirst for; to crave
+渇水	かっすい		4	0	water shortage
+渇望	かつぼう		1	0	craving; longing; thirsting
+渇望者	かつぼうしゃ		0	0	desiring person; luster
+脅しつける;脅し付ける;嚇しつける;嚇し付ける	おどしつける	1	0	0	to threaten; to terrify; to frighten
+脅す;威す;嚇す	おどす	5	6	0	to threaten; to menace; to frighten (into doing)
+群がる;叢がる;簇がる	むらがる	5	6	0	to swarm; to gather
+劇	げき		7	0	drama; play|powerful drug
+劇映画	げきえいが		1	0	film drama
+劇化	げきか		1	0	dramatization; dramatisation
+劇界	げきかい		0	0	the stage; theatrical world
+劇剤	げきざい		0	0	powerful medicine; violent poison
+劇作	げきさく		4	0	play writing
+劇作家	げきさっか		0	0	playwright; dramatist
+劇詩	げきし		0	0	dramatic poetry
+激臭;劇臭	げきしゅう		0	0	pungent smell; sharp smell; strong odor (odour)
+劇暑;激暑	げきしょ		0	0	severe heat; intense heat; oppressive heat
+劇場	げきじょう		7	0	theatre; theater; playhouse
+劇場通い	げきじょうがよい		0	0	attending shows
+劇団	げきだん		5	0	troupe; theatrical company
+劇壇	げきだん		0	0	the stage; the theatrical world
+劇談	げきだん		0	0	talk on drama
+劇通	げきつう		0	0	dramatic expert
+劇的;激的	げきてき		7	0	dramatic; exciting; touching|extreme
+劇道	げきどう		0	0	drama; dramatic art
+劇毒	げきどく		0	0	deadly poison
+劇評	げきひょう		1	0	drama criticism
+劇文学	げきぶんがく		0	0	dramatic literature
+劇薬	げきやく		1	0	powerful medicine; strong poison
+激戦;劇戦	げきせん		5	0	fierce battle; hard-fought battle; hot contest; severe fight
+激烈;劇烈	げきれつ		1	0	violence; vehemence; fury; fervour
+軒;簷;檐;宇	のき		6	0	eaves|narrow aisle surrounding the core of a temple building
+個;箇	こ;コ		4	0	counter for articles|counter for military units|individual
+個別;箇別	こべつ		5	0	individual; separate; personal; case-by-case
+誇らしい	ほこらしい	i	1	0	proud; haughty; arrogant
+誇り	ほこり		7	0	pride; boast; credit (to)
+誇り高い	ほこりたかい	i	0	0	proud; lordly
+誇る	ほこる	5	6	0	to boast of; to be proud of; to take pride in
+誇示	こじ		1	0	ostentation; display
+誇称	こしょう		0	0	boasting; exaggeration
+誇大	こだい		1	0	exaggeration; hyperbole
+誇大妄想	こだいもうそう		0	0	megalomania; delusions of grandeur
+誇大妄想狂	こだいもうそうきょう		0	0	megalomania
+誇張	こちょう		6	0	exaggeration
+皇位	こうい		1	0	imperial throne
+皇紀	こうき		0	0	Imperial era; system of counting years from the start of Emperor Jinmu's reign in 660 BC
+皇居	こうきょ;こうぎょ		5	0	Imperial Palace (of Japan); imperial residence
+皇后	こうごう		7	0	(Japanese) empress; queen
+皇后陛下	こうごうへいか		0	0	Her Majesty the Empress (of Japan)
+皇子	おうじ		1	0	imperial prince
+皇室	こうしつ		5	0	Imperial household
+皇女	こうじょ;おうじょ		1	0	imperial princess
+皇族	こうぞく		4	0	imperial family; royalty
+皇太后	こうたいごう;こうたいこう		4	0	Queen Mother; Empress Dowager
+皇太子	こうたいし		5	0	crown prince
+皇太子殿下	こうたいしでんか		0	0	the Crown Prince
+皇太子妃	こうたいしひ		4	0	crown princess
+皇帝	こうてい;おうだい		5	0	emperor
+皇道	こうどう		0	0	the benevolent Imperial rule; the Imperial Way
+使嗾;指嗾	しそう;しぞく		0	0	instigation
+刺股;刺叉;指叉;刺又	さすまた;サスマタ		0	1	sasumata; man catcher; two-pronged weapon for catching criminals
+指	ゆび;および;おゆび		7	0	finger; toe; digit
+指し示す;指示す	さししめす	5	4	0	to indicate; to show; to point to
+指す	さす	5	6	0	to point|to nominate; to select someone; to specify some person|to identify; to indicate; to point out|to play (a game of shogi); to move (a piece)|to extend one's arm straight ahead (in dance)
+指圧	しあつ		1	0	shiatsu; acupressure; form of Japanese finger-pressure therapy
+指貫;指ぬき;指貫き	ゆびぬき		0	0	thimble
+指揮;指麾	しき		7	0	command; direction
+指揮官	しきかん		0	0	commander; commanding officer; CO
+指揮者	しきしゃ		5	0	(musical) conductor|commander; leader; director
+指揮所	しきじょ		0	0	command post
+指揮所演習	しきじょえんしゅう		0	0	command post exercise
+指揮棒	しきぼう		1	0	conductor's stick; conductor's baton
+指結び	ゆびむすび		0	0	possum; phalanger
+指向	しこう		1	0	being orientated (towards); pointing (towards); directing (towards)|directional (e.g. microphone)|-oriented
+指向性爆薬	しこうせいばくやく		0	0	shaped charge
+指差す;指さす	ゆびさす	5	5	0	to point at
+指示	しじ;しし		7	0	indication; denotation; designation|instructions; directions
+指示詞	しじし		0	0	demonstrative
+指示先	しじさき		0	0	target
+指示装置	しじそうち		0	0	pointing device
+指針	ししん		5	0	needle (compass, gauge, etc.); hand (clock); indicator; pointer|guiding principle; guideline; guide
+指図;指し図	さしず		6	0	directions; instructions; orders; command
+指数	しすう		5	0	index; index number; exponent (e.g. in floating-point representation); characteristic
+指数関数	しすうかんすう		0	0	exponential function
+指数部	しすうぶ		0	0	exponent portion; characteristic (e.g. in floating-point representation)
+指先	ゆびさき		4	0	fingertip; finger|toe tip; toe
+指弾	しだん		0	0	criticism; blame; rejection; disdain|flick (of the finger)
+指定	してい		7	0	designation; specification; assignment; appointment
+指定券	していけん		0	0	ticket (reserved seat)
+指定席	していせき		0	0	reserved seat
+指摘	してき		7	0	pointing out; identification
+指導	しどう		7	0	guidance; leadership; instruction; direction|shido (disciplinary action for a minor infringement of the rules of judo)
+指導者	しどうしゃ		3	0	leader; guide; mentor; coach
+指導部	しどうぶ		0	0	leadership
+指南	しなん		1	0	instruction (in martial arts, performance, etc.); teaching; coaching
+指標	しひょう		5	0	index; indices; indicator
+指名	しめい		5	0	naming; nominating; designating|calling on; asking for; requesting
+指名試合	しめいじあい		0	0	title match
+指名手配	しめいてはい		4	0	(the police) wanting (someone) for questioning; having (someone) on the wanted list
+指名手配人	しめいてはいじん		0	0	wanted criminal
+指紋	しもん		6	0	fingerprint
+指輪;指環	ゆびわ		6	0	(finger) ring
+指令	しれい		5	0	orders; instructions; directive; command
+指話法	しわほう		0	0	finger language; signing; sign language
+字典;文字典	じてん=字典;もじてん		0	0	dictionary of Chinese characters; kanji dictionary
+持碁;芇	じご;ジゴ		0	1	jigo; go game resulting in a tie or a draw
+純正;醇正	じゅんせい		1	0	genuine; pure; perfect
+醇風美俗;淳風美俗	じゅんぷうびぞく		0	0	good morals and manners; genial manners and laudable customs; pristine way of life
+将校;將校	しょうこう		5	0	commissioned officer
+昇格	しょうかく		5	0	promotion; raising of status
+昇級	しょうきゅう		1	0	promotion; advancement
+昇給	しょうきゅう		4	0	salary raise
+昇順	しょうじゅん		0	0	ascending order
+昇進;陞進	しょうしん;しょうじん		7	0	promotion; advancement; rising in rank
+昇天	しょうてん		0	0	ascension (into heaven); the Ascension|death
+昇任;陞任	しょうにん		1	0	promotion; advancement
+上り;登り;昇り	のぼり		7	0	ascent; climbing; ascending (path); climb|up-train; train heading toward the starting point of its route|upbound (esp. toward Tokyo)|upstream; uphill
+上り下り;昇り降り;登り下り;登り降り;上り降り;昇り下り	のぼりくだり;のぼりおり		1	0	going up and down; ascent and descent; climb and descent
+登り口;上り口;のぼり口;昇り口	のぼりぐち;のぼりくち		0	0	starting point for an ascent (mountain, stairs, etc.); base (of mountain, etc.)
+上り坂;登り坂;のぼり坂;昇り坂	のぼりざか		1	0	ascent; uphill; upward slope|(gradual) upturn; increase
+上る;登る;昇る;陞る	のぼる	5	6	0	to ascend; to go up; to climb|to ascend (as a natural process, e.g. the Sun); to rise|to go to (the capital)|to be promoted|to add up to
+唇;脣	くちびる		6	0	lips
+唇音	しんおん		0	0	labial sound
+振れる;震れる;偏れる	ふれる	1	0	0	to swing; to shake; to wave|to veer; to deflect; to lean towards
+震盪;振盪;震蕩;振とう;震とう	しんとう		0	0	shock; shaking; concussion
+震う	ふるう	5	0	0	to shake; to tremble; to vibrate
+震え	ふるえ		0	0	shivering; trembling
+震える;顫える	ふるえる	1	5	0	to shiver; to shake; to quake; to tremble
+震え上がる;震えあがる	ふるえあがる	5	1	0	to tremble violently; to shudder up; to shake
+震わせる	ふるわせる	1	0	0	to (make something) quiver; to shake; to tremble; to vibrate
+震央	しんおう		0	0	epicentre (of an earthquake); epicenter
+震源	しんげん		5	0	hypocentre (of an earthquake); hypocenter
+震災	しんさい		1	0	earthquake disaster|Great Kanto Earthquake (1923)
+震災地	しんさいち		0	0	area of an earthquake disaster
+震度	しんど		6	0	seismic intensity
+震動	しんどう		4	0	shock; tremor; impact; vibration
+震駭	しんがい		0	0	terror; shock
+崇める	あがめる	1	0	0	to revere; to respect; to worship
+崇敬	すうけい		0	0	reverence
+崇高	すうこう		1	0	lofty; sublime; noble|the sublime (aesthetics)
+崇拝	すうはい		6	0	worship; adoration; admiration; cult
+切	せつ		1	0	eager; earnest; ardent; kind|OFF (on switch)
+切っての	きっての		0	1	the most ... of all (in team, department, class, etc.); the greatest ... in
+切ない	せつない	i	5	0	painful; heartrending; trying|oppressive; suffocating; miserable
+切らす	きらす	5	5	0	to run out of; to be short of; to be out of stock|to be out of (e.g. breath); to lose (one's patience, concentration, etc.)
+切ら無い;切らない	きらない	i	0	0	not through; not finished; not done
+切り;限り;切;限	きり		7	0	end; finish; stop|bounds; limits|delivery date (of a futures contract)|finale (of a noh song); end of an act (in jōruri or kabuki); final performance of the day (in vaudeville)|counter for slices (esp. thick slices); counter for cuts (e.g. fish, meat)
+切りがない;切りが無い	きりがない;キリがない	i	3	1	endless; boundless; innumerable|endless; never-ending; going on forever
+切りがいい;切りが良い;切りがよい	きりがいい=切りがいい,切りが良い;きりがよい=切りが良い,切りがよい;キリがいい;キリがよい	i	0	1	good place (to leave off)
+切りっ端;切りっぱし	きりっぱし		0	0	scraps; cut end; cut-off piece
+切りのない;切りの無い	きりのない;キリのない	i	0	1	endless; boundless
+切り下げる;きり下げる;切りさげる	きりさげる	1	1	0	to cut down; to prune; to reduce; to cut and hang down|to round down (e.g. fraction)
+切り下ろす	きりおろす	5	0	0	to slash downward; to cut down
+切火;鑽火;切り火;鑽り火;鑚火;鑚り火	きりび		0	0	striking sparks with flint and steel or by rubbing sticks together (usu. to start a fire); fire lit by sparks from flint and steel, etc.|purification ceremony in which sparks are struck in the direction of someone (oft. for good luck)
+切り花;切花	きりばな		1	0	cut flowers
+切り解く;斬り解く;切解く;斬解く	きりほどく	5	0	0	to cut open (a tied bundle); to release (prisoners)
+切り回す;切りまわす;切回す	きりまわす	5	0	0	to manage; to control; to run; to handle|to cut carelessly (of a cook, surgeon, etc.); to slash about
+切り開き	きりひらき		1	0	clearing (land); excavating
+切り開く;切り拓く;切開く;切り墾く	きりひらく	5	0	0	to clear (land); to open up; to cut through
+切り外す;切りはずす	きりはずす	5	0	0	to miss in attempting to kill
+切り拡げる	きりひろげる	1	0	0	to cut and enlarge
+切り割る;切割る	きりわる	5	0	0	to cut (into two or more pieces)
+切り干し;切干;切干し;切り乾し	きりぼし		1	0	dried daikon strips
+切り岸	きりぎし		0	0	steep bank; cliff
+切り起こす	きりおこす	5	0	0	to open up waste land for cultivation
+切り詰め	きりつめ		1	0	retrenchment; curtailment
+切り詰める;切りつめる;切詰める	きりつめる	1	1	0	to shorten; to cut short; to trim|to cut down on; to reduce; to scrimp on; to economize
+切り去る	きりさる	5	0	0	to cut off
+切狂言;切り狂言	きりきょうげん		0	0	last piece in a kabuki programme
+切りくず;切り屑	きりくず		0	0	scraps; chips
+切り継ぎ;切り接ぎ;切継ぎ;切接ぎ	きりつぎ		0	0	cutting and patching; splicing|grafting
+切り結ぶ	きりむすぶ	5	0	0	to cross swords with
+切りまくる;切り捲る	きりまくる	5	0	0	to attack and scatter; to argue vehemently
+切り戸	きりど		0	0	low gate; side gate
+切り枯らす	きりからす	5	0	0	to destroy; to kill off (trees)
+切り口;切口;截り口	きりくち		4	0	cut end; section; opening; slit|point of view; (different) perspective; new approach
+切り口上	きりこうじょう		0	0	stiff formality; set terms
+切り杭	きりくい		0	0	stump
+斬り合い;切り合い;切合い;斬合い	きりあい		0	0	crossing swords; fighting with swords; cutting each other (in fighting)
+切り刻む;斬り刻む;斬刻む	きりきざむ	5	0	0	to hew; to chop up; to mangle; to mince
+切り込み炭	きりこみたん		0	0	run-of-the-mine coal
+切り込む;斬り込む;切込む;斬込む	きりこむ	5	1	0	to cut deep into|to cut one's way into (an enemy position); to rush on; to raid; to attack|to press someone hard (e.g. with questions); to get to the heart of (a matter)
+切り細裂く	きりこまざく	5	0	0	to cut up small
+切り殺す;斬り殺す;切殺す;斬殺す	きりころす	5	0	0	to kill with a sword (knife, dagger, etc.); to slay; to put to the sword
+切り散らす;斬り散らす;切散らす	きりちらす	5	0	0	to cut down all; to slash promiscuously
+切り子;切子;切り籠;切籠	きりこ		0	0	facet; facetted object
+切り枝	きりえだ		0	0	cuttings; lop; spray; set
+切り死に;斬り死に	きりじに		0	0	fighting to the death (with swords)
+切り紙;切紙	きりかみ;きりがみ		0	0	cut paper; paper cut in half; paper scrap; the art of cutting paper (in contrast to origami)
+切り取り強盗	きりとりごうとう		0	0	violent robbery or burglary; killing and robbing (someone)
+切り取り線;キリトリ線;切取線;切取り線;きりとり線	きりとりせん=切り取り線,切取線,切取り線,きりとり線;キリトリせん=キリトリ線		0	0	line along which to cut something off; perforated line; dotted line
+切り取る;切りとる;切取る	きりとる	5	1	0	to cut off; to excise; to tear off; to cut out
+切り手	きりて		0	0	cutter; certificate
+切り出し	きりだし		1	0	pointed knife|logging; cutting|(beef) scraps|starting to speak|extraction (of a portion of a media file); splicing out
+切り除ける	きりのける	1	0	0	to cut off; to cut out
+切り上げる;切上げる	きりあげる	1	1	0	to close (at a certain point); to cut short; to stop early; to finish (at a convenient spot)|to round up (number)|to revalue (currency)
+切り場	きりば		0	0	coal face; working face
+切り据える	きりすえる	1	0	0	to cut down an enemy
+切り整える	きりととのえる	1	0	0	to cut and prepare (stones)
+切り盛り;切盛り	きりもり		1	0	management; administration|cutting up and serving food|cut and fill (e.g. earthwork)
+切り石;切石	きりいし		0	0	hewn stone; quarried stone; ashlar; flagstone
+切り組む	きりくむ	5	0	0	to piece together; to mortise; to miter; to dovetail
+切り窓	きりまど		0	0	windows cut out of a wall
+切り揃える;切りそろえる	きりそろえる	1	0	0	to cut and even up; to cut several pieces to the same size
+切り替え時;切り換え時	きりかえとき;きりかえどき		0	0	time to switch over|response time
+切り替わる	きりかわる	5	1	0	to change completely; to switch (to); to shift (to another mode)
+切炭;切り炭	きりずみ		0	0	cut-up charcoal
+切り端	きりはし		0	0	scraps; cut end; cut-off piece
+切り暖簾	きりのれん		0	0	short split entrance curtain
+切り調える	きりととのえる	1	0	0	to trim (hedges)
+切り直す;切りなおす	きりなおす	5	0	0	to correct cutting; to reshuffle (playing cards)
+切り賃	きりちん		0	0	brokerage; exchange commission
+切り通す	きりとおす	5	0	0	to cut through (with a road, tunnel, or canal)
+切り釘	きりくぎ		0	0	brad; double-pointed nail
+切り貼り;切り張り;切貼り;切張り;切貼	きりばり		1	0	patching (up); cutting a part and pasting a new one (e.g. a shoji door)|cut and paste
+切り倒す;斬り倒す;切倒す	きりたおす	5	1	0	to cut down; to chop down; to fell
+切り得	きりどく		0	0	no retribution for a samurai killing a commoner
+切り縄	きりなわ		0	0	piece of rope cut for a certain purpose
+切り入る	きりいる	5	0	0	to cut into; to raid
+切り入れる	きりいれる	1	0	0	to cut and insert
+切り破る;斬り破る;切破る	きりやぶる	5	0	0	to cut to pieces
+切り売り	きりうり		1	0	selling by the piece
+切り売り主義	きりうりしゅぎ		0	0	prostitution
+切り髪	きりがみ		0	0	bobbed hair
+切り抜く;切りぬく;切抜く	きりぬく	5	0	0	to cut out; to clip from; to extract
+切り抜ける;切抜ける	きりぬける	1	0	0	to cut one's way through; to tide over; to struggle through; to get over
+切り伏せる;斬り伏せる	きりふせる	1	0	0	to slay; to cut down (a foe)
+切り払う;斬り払う;切払う	きりはらう	5	0	0	to clear away; to clear land; to prune; to lop off
+切り分かつ	きりわかつ	5	0	0	to cut up
+切り分ける	きりわける	1	0	0	to cut up; to cut and discard; to eliminate systematically (in fault-finding); to isolate
+切り幣	きりぬさ		0	0	paper and sacred sakaki branches cut and mixed with rice to scatter before the gods
+切り返し	きりかえし		1	0	railway switchback|twisting backward knee trip
+切り崩す	きりくずす	5	1	0	to level (earth); to cut through (a mountain)|to split (the opposition); to break (strike)
+切り放つ	きりはなつ	5	0	0	to cut loose; to let loose; to cut off; to detach|to separate in thought; to consider as independent
+切り方	きりかた		0	0	way of cutting; how to cut or slice
+切り落とす;切り落す;切落す;切落とす	きりおとす	5	1	0	to cut off; to lop off; to prune
+切り離す;切り放す	きりはなす	5	1	0	to detach; to decapitate; to cut loose; to let loose
+切り離れる	きりはなれる	1	0	0	to cut off and separate
+切り立った	きりたった		1	0	steep; precipitous
+切り立つ;切立つ;切りたつ;きり立つ	きりたつ	5	1	0	to rise perpendicularly; to tower steeply
+切り立て;切立て;切立	きりたて		0	0	freshly cut|freshly tailored|tree cut to specified length, especially for corners of a kemari court
+切り立てる	きりたてる	1	0	0	to cut; to slash; to slay all
+切り裂く;切裂く;切り割く	きりさく	5	0	0	to cut off; to cut up; to tear to pieces
+切る	きる	5	7	0	to cut; to cut through; to perform (surgery)|to sever (connections, ties)|to turn off (e.g. the light)|to terminate (e.g. a conversation); to hang up (the phone); to disconnect|to punch (a ticket); to tear off (a stub)
+切れ	きれ		5	0	piece; slice; strip; scrap|cloth|sharpness|agility|counter for scraps, pieces, etc.
+切れっ端	きれっぱし		0	0	scraps; cut end; cut-off piece
+切れる	きれる	1	5	0	to break; to snap; to be cut; to split|to be injured|to wear out; to be worn out|to break; to burst; to collapse|to wear off; to stop working; to go dead
+切れ屋	きれや		0	0	dry-goods store
+切れ間	きれま		0	0	interval; break; rift (in clouds)
+切れ屑	きれくず		0	0	cloth scraps
+切れ込み	きれこみ		1	0	cut; notch; incision
+切れ込む	きれこむ	5	0	0	to cut into
+切れ切れ	きれぎれ		0	0	pieces; scraps|disconnected
+切れ端;切れはし	きれはし		1	0	fragment; scrap; cut end; cut-off piece
+切れない;切れ無い	きれない	i	0	1	cannot completely ... (because it is excessive)
+切愛	せつあい		0	0	deep love
+切り羽;切羽;切り端;切端	きりは		1	0	face (of a wall of coal or ore, etc.); working face (of a mine)
+切羽詰まる;せっぱ詰まる;切羽つまる	せっぱつまる	5	1	0	to be at one's wits' end; to be cornered; to be packed to the hilt
+切開	せっかい		1	0	incision; operation; section
+切諌	せっかん		0	0	admonition; expostulation
+切願	せつがん		0	0	entreaty; supplication
+切言	せつげん		0	0	urging; persuasion; declaration
+切歯	せっし		0	0	incisor (esp. in humans)|grinding one's teeth; bruxism; gnashing of teeth
+切歯扼腕	せっしやくわん		0	0	being enraged (indignant, impatient); gnashing the teeth and clenching the arms on the breast (in anger or regret)
+切実	せつじつ		7	0	earnest; sincere; acute; keen|pressing; urgent; serious; severe|pertinent; appropriate
+切実に	せつじつに		0	0	strongly; keenly; vividly; sincerely
+切手	きって		7	0	stamp (postage); merchandise certificate
+切除	せつじょ		1	0	cut off; cut out; ablation; resection
+切情	せつじょう		0	0	ardent love
+接線;切線	せっせん		0	0	tangent line; tangential line
+切断;截断;接断	せつだん;さいだん=截断		6	0	cutting; severance; section; amputation
+切断患者	せつだんかんじゃ		0	0	amputee
+切断図	せつだんず		0	0	sectional drawing
+切断面	せつだんめん		0	0	(cross) section (e.g. in a drawing); cutting plane
+切迫	せっぱく		1	0	pressure; urgency; tension; imminence
+切符	きっぷ		7	0	ticket
+切符切り	きっぷきり		0	0	ticket punch; ticket puncher
+切符売り	きっぷうり		0	0	ticket seller
+切腹	せっぷく		1	0	seppuku; harakiri; ritual suicide by disembowelment|seppuku as a death penalty (where the convict is decapitated by a second as they make the motions to disembowel themself; Edo period)
+切片	せっぺん		0	0	segment; slice; section; fragment|intercept
+切望	せつぼう		4	0	earnest desire; eager hope; longing; yearning
+切論	せつろん		0	0	persistent argument
+切磋;切瑳	せっさ		0	0	working hard; applying oneself; cultivating one's character (through hard work or study)
+切磋琢磨;切瑳琢磨	せっさたくま		1	0	diligent application (to work or study); cultivating one's character by studying hard|mutual encouragement (to improve); working hard together; friendly rivalry
+接点;切点	せってん		5	0	tangent point; point of contact|contact (electrical, etc.)|point of agreement; common ground; interaction
+雪花菜;御殻;切らず	おから=雪花菜,御殻;きらず=雪花菜,切らず;せっかさい=雪花菜		0	1	okara; soy pulp; tofu dregs; edible pulp separated from soybean milk in the production of tofu
+覇王樹;仙人掌	さぼてん;はおうじゅ=覇王樹;サボテン;シャボテン		0	1	cactus
+蘇り	よみがえり		0	0	resurrection; reviving; resuscitation; rehabilitation
+停泊;碇泊	ていはく		4	0	anchorage; anchoring; mooring
+覇気	はき		1	0	spirit; drive; vigour; vigor|ambition; aspiration
+覇権	はけん		4	0	hegemony
+覇者	はしゃ		4	0	supreme ruler; conqueror|champion; winner; titleholder
+肇国	ちょうこく		0	0	founding of a state
+蛤;文蛤;蚌	はまぐり;ハマグリ		0	1	common orient clam (Meretrix lusoria)
+庇う	かばう	5	5	1	to protect (someone); to look after (e.g. an injured leg); to defend; to cover for
+枇杷	びわ;ビワ		0	1	loquat (Eriobotrya japonica); Japanese medlar
+副本;複本	ふくほん		0	0	duplicate; copy
+復刻;覆刻;複刻	ふっこく		4	0	republication; reissue; reprinting; reproduction
+複眼	ふくがん		1	0	compound eyes
+複合	ふくごう		7	0	composite; combined; complex
+複合語	ふくごうご		0	0	compound word; compound term
+複合媒体	ふくごうばいたい		0	0	multimedia
+複雑	ふくざつ		7	0	complex; complicated; intricate; mixed (feelings)
+複雑さ	ふくざつさ		4	0	complexity
+複雑化	ふくざつか		0	0	complication
+複式	ふくしき		1	0	double-entry (e.g. bookkeeping)
+複写	ふくしゃ		6	0	copying; duplication; reproduction; copy
+複数;復数	ふくすう		7	0	plural; multiple; several
+複数回	ふくすうかい		0	0	several times
+複数個	ふくすうこ		0	0	multitude
+複製	ふくせい		4	0	reproduction; duplication; reprinting
+複素数	ふくそすう		0	0	complex number
+複葉機	ふくようき		0	0	biplane
+複利	ふくり		4	0	compound interest
+文;書	ふみ		5	0	letter; writings
+文	ぶん		5	0	sentence|composition; text; writings|the literary arts (as opposed to the military arts); academia; literature|statement
+文案	ぶんあん		1	0	draft (of a document)
+文意	ぶんい		0	0	meaning of a sentence
+文化	ぶんか		7	0	culture; civilization; civilisation|Bunka era (1804.2.11-1818.4.22)
+文化の日	ぶんかのひ		0	0	Culture Day (national holiday; November 3)
+文化祭	ぶんかさい		0	0	school festival; cultural festival; annual open day school event showcasing student talent
+文化財	ぶんかざい		7	0	cultural assets; cultural property
+文化的	ぶんかてき		7	0	cultural
+文科	ぶんか		6	0	humanities; liberal arts; social science|literary course; department of literature
+文科系	ぶんかけい		0	0	liberal arts; humanities
+文学	ぶんがく		7	0	literature
+文学作品	ぶんがくさくひん		0	0	literary work
+文学史	ぶんがくし		0	0	literary history; history of literature
+文学者	ぶんがくしゃ		6	0	scholar of literature; literary person; man of letters|writer
+文学賞	ぶんがくしょう		0	0	literary prize
+文楽	ぶんらく		4	0	Japanese puppet theatre (theater); bunraku
+文官	ぶんかん		1	0	civil official
+文句	もんく		7	0	complaint; grumbling; objection|phrase; words; expression
+文型	ぶんけい		0	0	sentence pattern
+文系	ぶんけい		5	0	humanities, social sciences, and fine arts; liberal arts
+文芸;文藝	ぶんげい		7	0	literature|the arts; art and literature; liberal arts
+文芸批評	ぶんげいひひょう		0	0	literary criticism; book review
+文芸復興	ぶんげいふっこう		0	0	Renaissance
+文献	ぶんけん		7	0	literature; books (reference); document
+文庫	ぶんこ		7	0	library; book collection|paperback book
+文庫化	ぶんこか		0	0	publish in paperback
+文庫本	ぶんこぼん		0	0	small-format paperback book; pocket paperback
+文語	ぶんご		6	0	written language; literary language|classical (or formal) written style based on Heian-period Japanese
+文豪	ぶんごう		1	0	literary master
+文字	もじ;もんじ		7	0	letter (of alphabet); character|writing
+文字化け	もじばけ		0	0	corruption (of text, e.g. in email, due to improper encoding); garbling; illegal character; corrupted text
+文字情報	もじじょうほう		0	0	character information; character data; textual data
+文字通り;文字どおり	もじどおり		7	0	literal|literally
+文字読取り装置	もじよみとりそうち		0	0	character reader
+文字列	もじれつ		0	0	character string
+文殊;文珠	もんじゅ		0	0	Manjushri; Manjusri; Bodhisattva that represents transcendent wisdom
+文殊様	もんじゅさま		0	0	Manjusri (bodhisattva)
+文章	ぶんしょう;もんじょう;もんぞう		7	0	writing; composition; essay; article|sentence
+文責	ぶんせき		0	0	responsibility for wording of an article
+文節	ぶんせつ		0	0	phrase; clause; basic linguistic unit in Japanese grammar
+文節数	ぶんせつすう		0	0	number of phrases
+文体	ぶんたい		6	0	literary style|form of (written) language (e.g. classical, modern)
+文壇	ぶんだん		4	0	literary world; literary circles
+文中	ぶんちゅう		4	0	in the sentence; in the text|Bunchū era (of the Southern Court) (1372.4.?-1375.5.27)
+文調	ぶんちょう		0	0	writing style
+文通	ぶんつう		6	0	correspondence; exchange of letters
+文筆	ぶんぴつ		1	0	literary art; literary activity; writing
+文部	もんぶ		5	0	Ministry of Education, Science and Culture (1871-2001)
+文部省	もんぶしょう		7	0	Ministry of Education, Science and Culture (1871-2001)
+文部大臣	もんぶだいじん		0	0	Minister of Education
+文法	ぶんぽう		6	0	grammar
+文法的	ぶんぽうてき		0	0	grammatical
+文房具	ぶんぼうぐ		6	0	stationery
+文脈	ぶんみゃく		6	0	context (of a passage); line of thought|context; environment; circumstances
+文民	ぶんみん		5	0	civilian
+文明	ぶんめい		7	0	civilization; civilisation; culture|Bunmei era (1469.4.28-1487.7.20)
+文明社会	ぶんめいしゃかい		0	0	civilized society; civilised society
+文面	ぶんめん		4	0	content of a letter
+文盲	もんもう		0	0	illiteracy|illiterate person; an illiterate
+文例	ぶんれい		1	0	sample sentence
+脇見;わき見;傍視	わきみ;ぼうし=傍視		5	0	looking from the side|looking aside
+万	ばん		0	0	completely; absolutely; totally
+万々;万万	まんまん;ばんばん		0	0	very much; fully|never
+万が一	まんがいち;まんがいつ		4	0	(if) by some chance; by some possibility; in the unlikely event that; 10000 to 1|(unlikely event of) emergency; the worst(-case scenario)
+万一	まんいち;ばんいち;まんいつ;ばんいつ		6	0	(unlikely event of) emergency; the worst(-case scenario); 10000 to 1|(if) by some chance; by some possibility; in the unlikely event that
+万一に備える	まんいちにそなえる	1	0	0	to provide against contingencies; to prepare for the worst
+万引き;万引	まんびき		6	0	shoplifting; shoplifter
+万屋;よろず屋	よろずや		0	0	general merchant|Jack of all trades
+万化	ばんか		0	0	many changes
+万貨	ばんか		0	0	many articles
+万巻	まんがん		0	0	many scrolls; many books
+万感	ばんかん		1	0	flood of emotions; many thoughts
+万境	ばんきょう		0	0	all places; all circumstances
+万金	まんきん		0	0	immense sum (of money); ten thousand yen
+万愚節	ばんぐせつ		0	0	April Fools' Day
+万軍	ばんぐん		0	0	hosts; all the armies
+万芸	ばんげい		0	0	versatility
+万言	まんげん		0	0	many words
+万古	ばんこ		0	0	perpetuity; eternity
+万戸	ばんこ		0	0	all houses; many houses
+万口	ばんこう		0	0	(mouths of) many people
+万国	ばんこく		4	0	all countries; the whole world; universal; all nations
+万国史	ばんこくし		0	0	world history
+万国標準時	ばんこくひょうじゅんじ		0	0	universal time
+万国民	ばんこくみん		0	0	the people of all nations
+万骨	ばんこつ		0	0	thousands of lives
+万頃	ばんけい		0	0	vast expanse
+万歳;萬歳	まんざい		0	0	door-to-door manzai; form of comedy originally performed at people's homes by entertainers during the New Year festivities; precursor to modern day manzai
+満作;万作	まんさく;マンサク		0	1	Japanese witch-hazel (Hamamelis japonica)|bumper crop; abundant harvest
+万策	ばんさく		1	0	all means
+万止むを得ず	ばんやむをえず		0	0	there is no hope
+万止むを得なければ;万已むを得なければ	ばんやむをえなければ		0	0	if necessary; when unavoidable
+万死	ばんし		0	0	certain death
+万事	ばんじ		6	0	all; everything
+万謝	ばんしゃ		0	0	many thanks; sincere apologies
+万寿	ばんじゅ		0	0	longevity
+万象	ばんしょう		0	0	all creation; all nature; all the universe
+万障	ばんしょう		0	0	all hindrances; all obstacles
+万丈	ばんじょう		0	0	hurrah!; long life; congratulations; full vent
+万乗	ばんじょう		0	0	sovereignty
+万場	まんじょう		0	0	all (present)
+万場一致で	まんじょういっちで		0	0	unanimously
+万状	ばんじょう		0	0	diversification; multifariousness
+万人向き	まんにんむき;ばんにんむき		0	0	all-purpose; suiting everybody
+万世	ばんせい		1	0	all ages; eternity
+万世一系	ばんせいいっけい		0	0	unbroken imperial line
+万世不易	ばんせいふえき		0	0	eternity; perpetuity
+万千	ばんせん		0	0	tremendous number
+万全の策	ばんぜんのさく		0	0	safe plan; infallible measure
+万卒	ばんそつ		0	0	host of soldiers; many soldiers
+万代不易	ばんだいふえき		0	0	eternity; perpetuity
+万端	ばんたん		1	0	all; everything
+万天	ばんてん		0	0	the whole world
+万灯	まんどう		0	0	Buddhist lantern festival
+万難	ばんなん		0	0	many obstacles; innumerable difficulties
+万難を排して	ばんなんをはいして		0	0	at all costs; at any cost; surmounting all difficulties
+万年;万歳	まんねん=万年;よろずとせ		4	0	ten thousand years; eternity|perennial; perpetual
+万年候補	まんねんこうほ		0	0	ever unsuccessful candidate; persistent candidate
+万年床	まんねんどこ		0	0	bedding that is never put away during the day; permanently laid-out futon
+万年新造	まんねんしんぞ;まんねんしんぞう		0	0	woman of perennial youth
+万年雪	まんねんゆき		0	0	perpetual snow
+万年筆	まんねんひつ;まんねんぴつ;まんねんふで		6	0	fountain pen
+万博	ばんぱく		0	0	world fair; international exposition
+万般	ばんぱん		0	0	all things
+万病	まんびょう		0	0	all kinds of sicknesses
+万夫	ばんぷ		0	0	many people
+万物の霊長	ばんぶつのれいちょう		0	0	the lord of creation; man; mankind
+万分の一	まんぶんのいち		0	0	one ten-thousandth
+万別	ばんべつ		0	0	various differentiations
+万歩計	まんぽけい		0	0	pedometer
+万宝	ばんぽう		0	0	many treasures
+万方	ばんぽう		0	0	many lands; many means
+万邦	ばんぽう		0	0	all nations
+万民	ばんみん		0	0	all people; the whole nation
+万目	ばんもく		0	0	many eyes
+万有	ばんゆう		0	0	all things; all creation; universal
+万有引力	ばんゆういんりょく		1	0	universal gravitation
+万有神教	ばんゆうしんきょう		0	0	pantheism
+万葉仮名	まんようがな		0	0	man'yōgana; early Japanese syllabary composed of Chinese characters used phonetically
+万葉集;萬葉集	まんようしゅう		0	0	Man'yōshū (8th century anthology of Japanese poetry)
+万来	ばんらい		0	0	many guests
+万雷	ばんらい		0	0	heavy thunder
+万里	ばんり		4	0	thousands of miles
+万里の長城	ばんりのちょうじょう;はおんりのちょうじょう		0	0	Great Wall of China
+万力	まんりき		0	0	vise; jack; capstan
+万緑	ばんりょく		0	0	myriad green leaves
+万斛	ばんこく		0	0	copious (tears)
+万朶	ばんだ		0	0	many branches
+匁;文目	もんめ		0	0	monme (unit of weight, 3.75 g)|monme; Edo period silver coin worth between 1/50th-1/80th of a ryō
+率	りつ		5	0	rate; ratio; proportion; percentage
+率いる	ひきいる	1	6	0	to lead; to spearhead (a group); to command (troops)
+率先躬行	そっせんきゅうこう		0	0	taking a lead in (doing); setting an example of (doing)
+率土	そっと		0	0	face of the earth
+零;０;〇	れい		6	0	zero; nought
+裂れ痔;裂痔;切れ痔;切痔	きれじ		0	0	anal fistula; bleeding hemorrhoids
+脇;腋;掖	わき		6	0	armpit; under one's arm; side; flank|beside; close to; near; by|aside; to the side; away; out of the way|off-track; off-topic|deuteragonist; supporting role
+脇差;脇指;脇差し	わきざし		0	0	wakizashi; short sword worn by samurai
+脇腹;わき腹	わきばら		0	0	side (of the torso); flank|illegitimate child; child born by someone other than one's wife
+脇役;傍役;わき役	わきやく		6	0	supporting role (actor); minor role
+卍;卍字;万字	まんじ		0	0	swastika (esp. counterclockwise form as a Buddhist symbol); fylfot; gammadion|swastika-shaped family crest|wow; yeah; ugh; yuck
+喇叭	らっぱ;ラッパ		0	1	trumpet; horn; bugle
+喇叭飲み;らっぱ飲み;ラッパ飲み	らっぱのみ=喇叭飲み,らっぱ飲み;ラッパのみ=ラッパ飲み		0	0	drinking straight from a bottle
+喇叭手	らっぱしゅ		0	0	trumpeter; bugler
+ラッパ水仙;喇叭水仙	ラッパずいせん=ラッパ水仙;らっぱずいせん=喇叭水仙;らっぱすいせん=喇叭水仙;ラッパスイセン;ラッパズイセン		0	1	wild daffodil (Narcissus pseudonarcissus); Lent lily
+喇嘛	らま;ラマ		0	1	lama
+ラマ教;喇嘛教	ラマきょう=ラマ教;らまきょう=喇嘛教		0	0	Lamaism
+腋毛;脇毛	わきげ		0	0	underarm hair; armpit hair
+薇	ぜんまい;ゼンマイ		0	1	royal fern (Osmunda japonica); flowering fern; osmund; fiddlehead fern
+暇;閑;遑	ひま=暇,閑;いとま=暇,遑;ヒマ		6	0	spare time; free time; leisure|time (e.g. time it takes to do something)|time off; day off; vacation; holiday|quitting (one's job); firing someone; divorcing (one's spouse)|(being) inactive; (of one's business) slow
+脅かす;嚇かす;威かす	おどかす	5	6	0	to threaten; to menace; to intimidate|to startle; to frighten; to scare
+切り出す;切りだす;切出す;伐り出す;伐りだす;鑽り出す	きりだす	5	1	0	to quarry; to cut (timber); to cut and carry off|to begin to talk; to break the ice; to broach|to start a fire (with flint, by rubbing sticks together, etc.)|to select and extract (from a media file); to splice out
+切り畑;切畑	きりはた		0	0	hillside farm; fallow ground
+文書	ぶんしょ;もんじょ;ぶんじょ		7	0	document; writing; letter; papers|document addressed to someone
+万;萬	まん;よろず		5	0	10,000; ten thousand|myriad|everything; all
+万華鏡;萬花鏡	まんげきょう;ばんかきょう		1	0	kaleidoscope
+万劫	ばんごう;まんごう		0	0	eternity
+万国旗	ばんこくき;ばんこっき		0	0	flags of all nations
+万人	ばんにん;ばんじん;まんにん		6	0	all people; everybody|ten thousand people
+万全	ばんぜん		5	0	perfection; flawlessness
+万善	まんぜん		0	0	all good works; all good deeds
+万代;万世	ばんだい=万代;まんだい=万代;よろずよ		0	0	thousands of years; eternity; all generations
+万能	ばんのう;まんのう		6	0	all-purpose; utility; universal|all-powerful; almighty; omnipotent; all-round (e.g. athlete)
+万能薬	ばんのうやく		0	0	universal medicine; cure-all; panacea
+万福	ばんぷく;まんぷく		0	0	all health and happiness
+万物	ばんぶつ;ばんもつ		1	0	all things; all creation
+万万一;万々一	ばんばんいち;まんまんいち		0	0	by any chance; ten thousand to one
+赫々;赫赫;嚇嚇;嚇々	かくかく;かっかく		0	0	brilliant; bright; glorious
+箇所;個所;カ所;ヶ所;か所;ヵ所;ケ所	かしょ		6	0	place; point; part; spot|counter for places, parts, passages, etc.
+箇条書き;個条書き;箇条書	かじょうがき		0	0	itemized form; itemised form; itemization; itemisation
+傍ら;側ら;傍;旁;側;脇	かたわら		4	0	side; edge; beside; besides|while (doing); in addition to; at the same time
+切っ掛け;切掛け;切っかけ;切掛;切っ掛;切かけ	きっかけ;キッカケ		7	1	chance; start; cue; excuse
+切っ先;鋒;切尖;切先	きっさき;ほう=鋒		0	0	point (of a sword, etc.)|pointed verbal attack
+切符売り場;切符売場	きっぷうりば		0	0	ticket window; box office; ticket
+切り上げ;切上げ;切りあげ	きりあげ		1	0	end; conclusion|rounding up|revaluation
+切り替え;切り換え;切替え;切換え;切替;切換	きりかえ		5	0	exchange; conversion; replacement; switching (to)
+切り替える;切替える;切り換える;切りかえる;切換える;切り変える	きりかえる	1	4	0	to change; to exchange; to convert; to renew
+切り株;切株	きりかぶ		1	0	stump; stubble
+切り傷;切り創;切り疵;切傷	きりきず		1	0	cut; gash; incision
+切り捨てる;切捨てる;斬り捨てる	きりすてる	1	6	0	to cut down; to slay|to truncate; to round down; to round off|to omit; to discard; to cast away
+切りつける;斬りつける;切り付ける;斬り付ける;切付ける	きりつける	1	0	0	to cut at; to slash at
+切り取り;切取り;斬り取り;斬取り	きりとり;きりどり		1	0	cutting; tearing off; cutting off; clipping|cutting (for a railroad, highway, etc.); cut|robbery with assault; burglary
+切通し;切り通し;切通	きりどおし;きりとおし		0	0	road (or railway) cut through hilly terrain; cutting
+切り抜き;切抜き	きりぬき		4	0	clipping (of newspaper article, etc.); cutting; scrap (for a scrapbook)|cut-out (picture, coloured paper, etc.)
+切り札;切札	きりふだ		5	0	trump card|ace up one's sleeve; secret weapon
+切り身;切身	きりみ		1	0	cut; slice (meat, fish); fillet
+切れ味;斬れ味;切味;斬味	きれあじ		4	0	sharpness; cutting ability|quickness (of wit); incisiveness; technical proficiency; skill|peppiness (of a ball)
+布地;切れ地;切地;裂地	ぬのじ=布地;きれじ		4	0	cloth; fabric
+切れ手;切手	きれて		0	0	man of ability
+切れ目	きれめ		4	0	gap; break; rift|pause; interval; interruption|cut; incision; notch; score|end
+切れ物;切物	きれもの		0	0	edged tool; cutlery; shrewd businessman
+切れ者;切者	きれもの		0	0	sharp and able person
+激震;劇震	げきしん		1	0	severe earthquake; violent tremor
+激甚;劇甚	げきじん		1	0	intenseness; violence; severity; vehemence
+激痛;劇痛	げきつう		1	0	sharp pain; acute pain; intense pain
+劇務;激務	げきむ		1	0	exhausting work; hard work; severe duty
+激論;劇論	げきろん		4	0	heated argument; heated discussion; heated debate
+個々;個個;箇々;箇箇	ここ		7	0	individual; one by one; separate; each
+個数;箇数	こすう		1	0	number of articles; quantity
+淳朴;純朴;醇朴	じゅんぼく		1	0	rustic simplicity; homeliness; unsophisticated; naive
+切々;切切	せつせつ		0	0	passionate; fervent|affecting; moving; touching
+切断機;截断機	せつだんき		0	0	cutter; cutting machine; guillotine
+蘇生;甦生	そせい;こうせい=甦生		1	0	revival; resuscitation|revitalization; rejuvenation; regeneration
+率先;帥先;卒先	そっせん		6	0	taking the initiative
+率直;卒直	そっちょく		7	0	frank; candid; straightforward; openhearted
+卒倒;率倒;卆倒	そっとう		0	0	fainting; swooning
+卒爾;率爾	そつじ		0	0	abrupt; sudden
+卒然;率然	そつぜん		0	0	sudden; unexpected; unannounced; abrupt
+卒都婆;卒塔婆;率塔婆	そとば;そとうば=卒塔婆,率塔婆		0	0	stupa; dagoba|wooden grave tablet
+激しい;劇しい;烈しい	はげしい	i	6	0	violent; furious; tempestuous|extreme; intense; fierce; strong|fervent; vehement|incessant; relentless
+万歳;万才	ばんざい;ばんぜい;バンザイ		6	0	crying "banzai" (or raising one's hands in the banzai gesture)|something worthy of celebration|giving up|banzai (a celebratory cheer); hurrah (hooray, hurray)
+万事休す;万事窮す	ばんじきゅうす		0	0	there is nothing more that can be done; it's all over
+万尋;万仞	ばんじん		0	0	10000 fathoms; great depth; great height
+漫才;万才	まんざい		4	0	manzai; comic dialogue; two-person comedy act (usu. presented as a fast-paced dialogue, occ. presented as a skit)
+満遍なく;万遍無く;万遍なく;満遍無く	まんべんなく		0	0	equally; thoroughly; all over; uniformly
+与太者;與太者	よたもの;よたもん		0	1	hooligan; layabout; good-for-nothing; gangster
+蘇る;甦る;蘇える;甦える	よみがえる	5	6	0	to be resurrected; to be resuscitated; to be rehabilitated; to be revived|to be recalled (e.g. memories); to be brought back
+激変;劇変	げきへん		5	0	sudden change; upheaval
+錨;碇	いかり		5	0	anchor
+満更;万更	まんざら		5	1	(not) altogether; (not) wholly
+指切り;指きり	ゆびきり		5	0	pinky swear; pinky promise; hooking each other's little fingers to confirm a promise
+宇宙開発	うちゅうかいはつ		4	0	space development; space exploration
+宇宙開発事業団	うちゅうかいはつじぎょうだん		4	0	National Space Development Agency; NASDA
+嚇怒;赫怒	かくど		0	0	greatly enraged; furious
+族生;簇生	ぞくせい		0	0	(of plants) growing in clusters; growing gregariously
+指呼	しこ		0	0	beckoning
+昇降	しょうこう		1	0	ascending and descending; going up and down
+文無し;文なし	もんなし		0	0	penniless; broke
+文武	ぶんぶ		1	0	literary and military arts; the pen and the sword
+文鎮	ぶんちん		0	0	paperweight
+文化交流	ぶんかこうりゅう		0	0	cultural exchange
+文教	ぶんきょう		4	0	education; culture
+文教の府	ぶんきょうのふ		0	0	fountainhead of culture; Ministry of Education
+文筆業	ぶんぴつぎょう		0	0	literary profession; writing
+文質彬彬	ぶんしつひんぴん		0	0	refined; handsome and solid in character
+複視	ふくし		0	0	double vision; polyopia
+震い	ふるい		0	0	shaking; ague; trembling; shivering
+誇り顔	ほこりがお		0	0	triumphant look
+切欠く	きりかく	5	0	0	to (cut a) notch (in)
+指の節	ゆびのふし		0	0	knuckle
+蘇芳;蘇方;蘇枋	すおう		0	1	sappanwood (Caesalpinia sappan)|sappanwood dye (red in colour)|layered colour (light brown on the front, dark red beneath)
+文旦;文橙	ぶんたん=文旦;ぼんたん;ブンタン;ボンタン		0	1	pomelo (Citrus maxima); shaddock
+脅し;嚇し;威し	おどし		4	0	threat|bird-scaring device (scarecrow, gun, etc.)
+劇画	げきが		4	0	comic strip with dramatic story
+皇民党	こうみんとう		5	0	Imperialist Party
+震えだす;震え出す	ふるえだす	5	0	0	to begin to tremble
+暇乞い;暇乞	いとまごい		0	0	leave-taking; offering one's resignation; farewell visit
+渇仰;渇ごう	かつごう;かつぎょう=渇仰		0	0	adoration; reverence; esteem
+複数形	ふくすうけい		0	0	plural form
+皇宮警察	こうぐうけいさつ		1	0	the Imperial Guards
+切削	せっさく		0	0	cutting (e.g. metal)
+文箱;文筥	ふばこ;ふみばこ		0	0	box for letters and papers|box used to carry or deliver letters
+万年青	まんねんせい;おもと		0	0	Japanese rhodea (plant of the lily family); Rhodea japonica
+昇降口	しょうこうぐち		0	0	entrance; hatch(way)
+皇妃;后妃	こうひ		0	0	empress; queen
+皇国	こうこく		0	0	Japan; the (Japanese) empire
+皇孫	こうそん		0	0	imperial grandchild or descendant
+文学士	ぶんがくし		0	0	Bachelor of Arts; BA; B.A.
+文学部	ぶんがくぶ		0	0	department (faculty) of literature
+文治	ぶんち;ぶんじ		1	0	civil administration|Bunji era (1185.8.14-1190.4.11)
+文相	ぶんしょう		5	0	Minister of Education, Science and Culture
+文藻	ぶんそう		0	0	literary talent
+指導要領	しどうようりょう		1	0	government-approved curriculums; (educational) guidelines
+文治主義	ぶんじしゅぎ;ぶんちしゅぎ		0	0	governing by law and reason rather than by military force
+宇宙化学;宇宙科学	うちゅうかがく		0	0	cosmo-chemistry; space science
+御子;皇子;皇女;み子	みこ		0	0	Son of God|child of an emperor
+昇汞	しょうこう		0	0	mercury chloride; corrosive sublimate
+昇汞水	しょうこうすい		0	0	solution of corrosive sublimate
+昇段	しょうだん		0	0	promotion
+昇華	しょうか		1	0	sublimation|sublimating (an emotion, impulse, etc.); channelling; diverting; converting
+昇降機	しょうこうき		0	0	elevator
+昇殿	しょうでん		0	0	entry into the sanctum of a shrine or temple; access to the imperial court
+崇拝者	すうはいしゃ		0	0	worshipper; admirer
+醇化	じゅんか		0	0	persuading by heavy-handed methods|(in aesthetics) refinement; purification; elimination of non-essential elements
+暇暇;暇々	ひまひま		0	0	one's leisure hours
+皇考	こうこう		0	0	the (deceased) father of the current emperor
+皇宗	こうそう		0	0	imperial ancestors
+皇軍	こうぐん		1	0	(Japanese) Imperial Army
+皇室典範	こうしつてんぱん		0	0	Imperial Household Law
+皇室費	こうしつひ		0	0	the Imperial Household expenses
+皇祖	こうそ		0	0	(divine, historical or legendary) founder of an empire
+皇宮	こうぐう		0	0	the Imperial Palace
+皇統	こうとう		0	0	the imperial line
+皇霊殿	こうれいでん		0	0	shrine of imperial ancestors
+切り下げ	きりさげ		4	0	devaluation (e.g. of currency); markdown; write-down; undercutting
+切分法	せつぶんほう		0	0	syncopation
+切り目;切目	きりめ		0	0	cut; notch|end; conclusion
+切り込み;斬り込み;切込み	きりこみ		1	0	cut; notch|raid; attack
+切り抜き帳;切り抜き帖	きりぬきちょう		0	0	scrapbook
+切要	せつよう		0	0	essential; vital
+切り紙細工	きりがみざいく		0	0	paper cutouts
+切り捨て;切捨て;斬り捨て;斬捨て	きりすて		4	0	cutting a person down (without a second thought); sacrificing; throwing to the wolves; treating as sword fodder|omission; rounding down (e.g. fractions); truncation
+切開手術	せっかいしゅじゅつ		0	0	surgical operation
+文人	ぶんじん		1	0	person of letters; literary person
+文人画	ぶんじんが		0	0	style of Southern Chinese painting
+文才	ぶんさい		0	0	literary talent
+文士	ぶんし		1	0	man of letters; literary man
+文化人	ぶんかじん		4	0	person of culture; cultured person
+文化人類学	ぶんかじんるいがく		0	0	cultural anthropology
+文化大革命	ぶんかだいかくめい		0	0	(China's) Cultural Revolution (1966-76)
+文化史	ぶんかし		0	0	cultural history
+文化功労者	ぶんかこうろうしゃ		0	0	person who has made outstanding cultural contributions
+文化地理学	ぶんかちりがく		0	0	cultural geography
+文化庁	ぶんかちょう		5	0	(Japanese) Agency for Cultural Affairs
+文化国家	ぶんかこっか		0	0	country with a high level of culture
+文化映画	ぶんかえいが		1	0	cultural film
+文化圏	ぶんかけん		0	0	cultural sphere
+文化勲章	ぶんかくんしょう		4	0	Order of Culture; Order of Cultural Merit
+文民統制	ぶんみんとうせい		0	0	civilian control (of the military)
+文字多重放送	もじたじゅうほうそう		0	0	teletext
+文字盤	もじばん		1	0	dial (on timepiece, meter, etc.)|letter board (e.g. on typewriter, writing aide for the disabled, etc.); character board
+文末	ぶんまつ		0	0	end of a sentence
+文目	あやめ		0	0	pattern; design; distinction
+文名	ぶんめい		0	0	literary fame
+文体論	ぶんたいろん		0	0	stylistics
+文芸学	ぶんげいがく		0	0	study or science of literature; a liberal arts department
+文芸欄	ぶんげいらん		0	0	literary (and the arts) column
+文学的	ぶんがくてき		1	0	literary
+文学界	ぶんがくかい		0	0	the literary world; literary circles
+文学博士	ぶんがくはくし		0	0	Doctor of Literature
+文学論	ぶんがくろん		0	0	literary criticism or theory
+文事	ぶんじ		0	0	literary matters
+文典	ぶんてん		1	0	grammar
+文明国	ぶんめいこく		0	0	civilized nation; civilised nation
+文明開化	ぶんめいかいか		1	0	civilization and enlightenment; Japan's Westernization movement during the Meiji era (Westernisation)
+文物	ぶんぶつ		1	0	(the products of) culture or civilization (civilisation)
+文房具屋	ぶんぼうぐや		0	0	stationery shop; a stationer
+文武両道	ぶんぶりょうどう		0	0	being accomplished in both the literary and military arts|doing well in both school and sports
+文政	ぶんせい		0	0	educational policies or administration|Bunsei era (1818.4.22-1830.12.10)
+文弱	ぶんじゃく		0	0	(enervating) attraction to books or learning
+文書偽造	ぶんしょぎぞう		0	0	forgery of documents
+文教地区	ぶんきょうちく		0	0	school zone
+文理	ぶんり		1	0	literature and science; context; (line of) reasoning
+文章語	ぶんしょうご		0	0	word used mainly in writing; literary language
+文章論	ぶんしょうろん		0	0	syntax
+文鳥	ぶんちょう		0	0	Java sparrow; Java rice finch (Lonchura oryzivora, Padda oryzivora)
+文筆家	ぶんぴつか		0	0	writer; author; literary person; one who lives from writing
+文集	ぶんしゅう		1	0	anthology
+文運	ぶんうん		0	0	cultural progress; advance of the arts
+文勢	ぶんせい		0	0	force of a literary style
+文献学	ぶんけんがく		0	0	philology
+文飾	ぶんしょく		0	0	literary embellishments
+文雅	ぶんが		0	0	elegant or refined style
+文様;紋様	もんよう		4	0	pattern; design
+文語文	ぶんごぶん		0	0	text written in literary style
+文語体	ぶんごたい		0	0	literary style; classical style
+文範	ぶんぱん		0	0	model composition
+文選	ぶんせん		0	0	type picking|anthology; selection of literary works
+文選工	ぶんせんこう		0	0	type picker
+文題	ぶんだい		0	0	subject; theme
+庇護	ひご		1	0	patronage; protection
+蘇鉄	そてつ;ソテツ		0	1	sago cycad (Cycas revoluta); king sago palm; sago palm; Japanese sago palm
+指人形	ゆびにんぎょう		0	0	hand puppet; glove puppet
+指し手	さして		1	0	move (in shogi, chess, etc.)
+指圧療法	しあつりょうほう		0	0	acupressure therapy
+指示代名詞	しじだいめいし		0	0	demonstrative pronoun
+指示板	しじばん		0	0	signboard; notice board
+指示薬	しじやく		0	0	indicator
+指向性	しこうせい		0	0	directionality; directivity
+指名投票	しめいとうひょう		0	0	roll call vote
+指折り;指折	ゆびおり		1	0	leading; prominent; eminent; foremost|counting on one's fingers
+指定銘柄	していめいがら		0	0	specified stock
+指物;指し物;差物;差し物;挿物;挿し物	さしもの		0	0	cabinetwork; joinery|hair ornament; hairpin
+指し物師	さしものし		0	0	cabinetmaker
+指南役	しなんやく		0	0	instructor
+指南車	しなんしゃ		0	0	ancient Chinese vehicle with a compass whose needle always pointed south
+指南番	しなんばん		0	0	instructor
+指相撲	ゆびずもう		0	0	thumb wrestling
+指し値;指値	さしね		0	0	limit price (e.g. on a stock transaction); price limit
+指し掛け	さしかけ		0	0	unfinished game of shogi
+指貫	さしぬき		0	0	type of hakama worn in ancient times
+指導主事	しどうしゅじ		1	0	(governmental) supervisor of teachers
+指導原理	しどうげんり		0	0	guiding principle
+指頭	しとう		0	0	fingertip
+渇水期	かっすいき		0	0	dry season
+差し金;差金;指矩;指金	さしがね		0	0	carpenter's square|instigation; suggestion
+誇張法	こちょうほう		0	0	hyperbole
+万人向け	ばんにんむけ		0	0	suiting all tastes
+万々歳;万万歳	ばんばんざい		0	0	matter for great congratulation
+万灯会	まんどうえ		0	0	Buddhist lantern festival
+万国国際音標文字	ばんこくこくさいおんぴょうもじ		0	0	International Phonetic Alphabet; IPA
+万国著作権条約	ばんこくちょさくけんじょうやく		0	0	Universal Copyright Convention
+万国博覧会	ばんこくはくらんかい		0	0	world fair; international exposition
+万能選手	ばんのうせんしゅ		0	0	all-around athlete
+万機	ばんき		0	0	state affairs; secrets
+宇宙工学	うちゅうこうがく		0	0	space engineering
+宇宙中継	うちゅうちゅうけい		0	0	satellite relay
+宇宙兵器	うちゅうへいき		0	0	space weaponry
+宇宙医学	うちゅういがく		0	0	space medicine
+宇宙飛行	うちゅうひこう		0	0	space flight; spaceflight
+宇宙速度	うちゅうそくど		0	0	escape velocity; orbital velocity; cosmic speed; space velocity
+宇宙通信	うちゅうつうしん		1	0	space communication
+宇宙遊泳	うちゅうゆうえい		0	0	space walk
+宇宙塵	うちゅうじん		0	0	space dust; cosmic dust; interstellar dust
+宇宙論	うちゅうろん		0	0	cosmology
+宇宙観	うちゅうかん		0	0	one's outlook on the universe
+激職;劇職	げきしょく		0	0	busy job; exhausting work
+劇中	げきちゅう		1	0	during a play
+劇中劇	げきちゅうげき		1	0	play within a play
+劇症肝炎	げきしょうかんえん		0	0	acute hepatitis
+脇戸	わきど		0	0	side door
+脇目;わき目	わきめ		0	0	looking aside; (from the) eyes of an onlooker
+脇息	きょうそく		0	0	armrest
+脇道;わき道;脇路;傍道	わきみち		0	0	side road; byroad|digression (e.g. from argument)
+複十字	ふくじゅうじ		0	0	double-crosspiece cross (symbol for tuberculosis prevention)
+複文	ふくぶん		0	0	complex sentence; sentence with an independent clause and at least one dependent clause
+複方	ふくほう		0	0	compound drug
+複本位	ふくほんい		0	0	double standard
+複本位制	ふくほんいせい		0	0	bimetallism
+複写紙	ふくしゃし		0	0	copying paper
+複写機	ふくしゃき		1	0	photocopier; photocopying machine
+複比例	ふくひれい		0	0	compound proportion
+複合企業	ふくごうきぎょう		0	0	conglomerate; group of companies run as a single organization
+複合汚染	ふくごうおせん		0	0	multiple contamination
+複式火山	ふくしきかざん		0	0	composite volcano
+複式学級	ふくしきがっきゅう		0	0	combined class
+複式簿記	ふくしきぼき		0	0	double-entry bookkeeping
+複利法	ふくりほう		0	0	compound interest method
+複音	ふくおん		0	0	compound note (on a harmonica)
+複座;複坐	ふくざ		0	0	two-seater (e.g. aircraft)
+複座機	ふくざき		0	0	two-seater aeroplane; two-seater airplane
+複葉	ふくよう		0	0	compound leaf; biplane
+複勝	ふくしょう		0	0	placing bets
+複々線;複複線	ふくふくせん		0	0	four-track rail line (two in each direction); quadruple railway track
+複雑怪奇	ふくざつかいき		0	0	complicated and mysterious
+複雑骨折	ふくざつこっせつ		0	0	compound fracture
+複線	ふくせん		1	0	double track; two-track line
+震天動地	しんてんどうち		0	0	earth-shaking
+震え声	ふるえごえ		0	0	trembling or quavering voice
+震災記念日	しんさいきねんび		0	0	anniversary of the Great Kanto earthquake
+震幅	しんぷく		0	0	seismic amplitude
+震源地	しんげんち		0	0	epicenter; epicentre
+震撼	しんかん		1	0	shake; shock
+覇道	はどう		0	0	military rule
+覇業	はぎょう		0	0	domination; supremacy
+切り合う;斬り合う	きりあう	5	0	0	to fight with swords; to cross swords
+切り返す;切返す;斬り返す	きりかえす	5	1	0	to slash back|to strike back; to counterattack; to retort|to cut the wheel|to perform a twisting backward knee trip
+切り苛む	きりさいなむ	5	0	0	to cut to pieces; to torment
+指折り数える	ゆびおりかぞえる	1	0	0	to count on one's fingers|to count down the days (in anticipation); to look forward to
+震い付く;震いつく	ふるいつく	5	0	0	to hug
+指呼の間	しこのかん		0	0	hailing distance
+震旦;振旦;真旦;真丹	しんたん;しんだん		0	0	(ancient) China
+昇叙;陞叙	しょうじょ		0	0	promotion; advancement
+碇綱;錨綱	いかりづな		0	0	anchor cable
+暇もなく;暇も無く	いとまもなく		0	0	without losing time (e.g. to do); without even time for (doing something)
+宇宙博	うちゅうはく		0	0	Space Expo
+渇を癒やす	かつをいやす	5	0	0	to quench one's thirst
+切手集め	きってあつめ		0	0	stamp collecting
+切手を溜める	きってをためる	1	0	0	to collect stamps
+切符を改める	きっぷをあらためる	1	0	0	to examine tickets
+切符を切る	きっぷをきる	5	0	0	to rip off a coupon; to punch a ticket
+斬りかかる;切りかかる;斬り掛かる;切り掛かる;斬り掛る;切り掛る;斬掛かる;切掛かる;斬掛る;切掛る	きりかかる	5	0	0	to assault with a sword; to stab at; to slash at
+切妻;切り妻	きりづま;きりずま		0	0	gable|gabled roof; building with a gabled roof; gabled roof construction
+切れが悪い	きれがわるい	i	0	0	thick; dull (blunt); viscous
+切れの帽子	きれのぼうし		0	0	cloth hat
+劇を演じる	げきをえんじる	1	0	0	to perform a play
+皇嗣	こうし		0	0	Imperial heir; Crown Prince
+皇帝の嗣	こうていのし		0	0	Emperor's heir
+皇典	こうてん		0	0	Japanese classics
+皇天	こうてん		0	0	providence; heaven
+皇統譜	こうとうふ		0	0	Imperial family record
+皇陵	こうりょう		0	0	imperial mausoleum
+誇色	こしょく		0	0	proud countenance
+指掌紋	ししょうもん		0	0	hand print
+指了図	しりょうず		0	0	end game position
+震撼させる	しんかんさせる	1	0	0	to shake (e.g. the world); to shock
+震駭させる	しんがいさせる	1	0	0	to frighten; to terrify; to shock
+唇歯輔車	しんしほしゃ		0	0	mutual dependence
+醇乎;純乎	じゅんこ		0	0	pure; sheer
+切に勧める	せつにすすめる	1	0	0	to urge strongly
+切入	せつにゅう		0	0	OFF-ON (marking on switches)
+肇歳	ちょうさい		0	0	beginning of the year
+碇置	ていち		0	0	anchorage
+昇り藤;昇藤;上り藤	のぼりふじ		0	0	lupine
+覇を唱える	はをとなえる	1	0	0	to reign supreme; to assume the leadership (hegemony); to dominate
+万軍の主	ばんぐんのしゅ		0	0	Lord of hosts
+暇がない;暇が無い	ひまがない	i	3	0	busy; having no (free) time
+暇な商売	ひまなしょうばい		0	0	dull business
+複衣	ふくい		0	0	lined garment
+複星	ふくせい		0	0	multiple star
+文苑	ぶんえん		0	0	anthology; literary world; collection of literary masterpieces
+文革	ぶんかく		0	0	(China's) Cultural Revolution (1966-76)
+文化事業部	ぶんかじぎょうぶ		0	0	Cultural Affairs Department
+文学の味	ぶんがくのあじ		0	0	the pleasures of literature
+文語調	ぶんごちょう		0	0	flavor of literary style; flavour of literary style
+文士の卵	ぶんしのたまご		0	0	hatching writer
+文士連	ぶんしれん		0	0	the literary set
+文博	ぶんはく		1	0	doctor of literature
+文明館	ぶんめいかん		0	0	the Bunmeikan Theater
+文を組み立てる	ぶんをくみたてる	1	0	0	to construct a sentence
+文を以て立つ	ぶんをもってたつ	5	0	0	to live by the pen
+文字合わせ錠	もじあわせじょう		0	0	combination lock
+指を詰める	ゆびをつめる	1	0	0	to cut off a finger (as an act of apology)|to catch one's finger (in a door, etc.)
+率を定める	りつをさだめる	1	0	0	to fix the rate
+脇に置く;傍に置く;脇におく;わきに置く	わきにおく	5	0	0	to lay aside; to set aside
+脇による;脇に寄る;わきに寄る	わきによる	5	0	0	to stand aside; to step to the side; to move aside
+脇能	わきのう		0	0	minor piece in noh plays
+切り戻す	きりもどす	5	0	0	to prune back (plant, shrub, etc.)
+切戻	せつらい		0	0	switch-back (reversal of redundancy switching following repair)
+文法規則	ぶんぽうきそく		0	0	grammar rule
+文法性	ぶんぽうせい		0	0	grammaticality
+文字符号化法	もじふごうかほう		0	0	character encoding scheme
+文字符号系	もじふごうけい		0	0	character coding system
+文字コード	もじコード		0	0	character encoding (e.g. JIS, Unicode, etc.); character code
+文部科学省	もんぶかがくしょう		3	0	Ministry of Education, Culture, Sports, Science and Technology; MEXT
+宇宙開発計画	うちゅうかいはつけいかく		0	0	space development project (program, programme)
+宇宙探査	うちゅうたんさ		0	0	space exploration
+宇宙物理	うちゅうぶつり		0	0	space physics
+劇場街	げきじょうがい		0	0	theater district (quarter); theatre district
+誇大広告	こだいこうこく		0	0	deceptive advertising; misleading advertisement (presenting one's product as being better or cheaper than it really is)
+指揮権	しきけん		0	0	(exercising) the right to command
+指使い;指遣い	ゆびづかい		0	0	fingering (of a musical instrument)
+指導員	しどういん		0	0	instructor; advisor; adviser
+指導力	しどうりょく		0	0	leadership skill; leadership ability
+指名打者	しめいだしゃ		0	0	designated hitter; DH
+指名通話	しめいつうわ		0	0	person-to-person call; personal call
+昇降舵	しょうこうだ		0	0	elevator (aviation)
+切り込み隊	きりこみたい		0	0	shock corps
+切迫感	せっぱくかん		0	0	sense of urgency
+鴇;朱鷺;桃花鳥	とき;しゅろ=朱鷺;つき=鴇;トキ		0	1	Japanese crested ibis (Nipponia nippon); crested ibis
+鴇色	ときいろ		0	0	pink (wing colour of crested ibis) (color)
+復刻版;覆刻版;複刻版;復刻板	ふっこくばん		1	0	facsimile edition; reprint
+複製品	ふくせいひん		0	0	copy; reproduction; replica; facsimile
+文化遺産	ぶんかいさん		4	0	cultural heritage
+文学青年	ぶんがくせいねん		0	0	young literary enthusiast
+文教族	ぶんきょうぞく		0	0	Diet members with a special interest in education
+文芸作品	ぶんげいさくひん		0	0	literary work
+文章題	ぶんしょうだい		0	0	story (verbal) problem|problem expressed in words
+文人墨客	ぶんじんぼっかく;ぶんじんぼっきゃく		0	0	writers and artists; persons who take delight in such refined pursuits as poetry, literature, painting and calligraphy
+文法書	ぶんぽうしょ		0	0	grammar (book)
+切に	せつに		0	0	eagerly; earnestly; ardently
+文言	もんごん;ぶんげん		0	0	wording (esp. of written text)|classical Chinese literary style; traditional written Chinese
+渇	かつ		1	0	thirst
+複	ふく		0	0	compound; composite; multiple; re-|doubles (tennis, badminton, etc.)|place bet (in horse racing, etc.); show bet; bet that predicts a top 2 or top 3 finish (depending on number of horses, etc. in race)
+紋;文	もん		4	0	(family) crest; coat of arms|pattern; figure
+鶫;鶇	つぐみ;ツグミ		0	1	thrush (esp. the dusky thrush, Turdus naumanni)
+宇宙研	うちゅうけん		0	0	space research
+宇宙ロケット	うちゅうロケット		0	0	space rocket
+宇宙原理	うちゅうげんり		0	0	cosmological principle
+宇宙公害	うちゅうこうがい		0	0	space environmental pollution
+宇宙産業	うちゅうさんぎょう		0	0	space industry
+宇宙進化論	うちゅうしんかろん		0	0	cosmogony
+宇宙線嵐	うちゅうせんあらし		0	0	cosmic ray storm
+宇宙船地球号	うちゅうせんちきゅうごう		0	0	Spaceship Earth
+宇宙電波	うちゅうでんぱ		0	0	cosmic radio waves
+宇宙背景放射	うちゅうはいけいほうしゃ		0	0	cosmic background radiation
+宇宙発生論	うちゅうはっせいろん		0	0	cosmogony
+宇宙病	うちゅうびょう		0	0	space nausea
+宇宙物理学	うちゅうぶつりがく		0	0	astrophysics
+宇宙法	うちゅうほう		0	0	space law
+宇宙論的証明	うちゅうろんてきしょうめい		0	0	cosmological argument
+脇の下;わきの下;腋の下	わきのした		0	0	armpit; axilla
+文化観光省	ぶんかかんこうしょう		0	0	Minister for Culture and Tourism
+複合抗生物質製剤	ふくごうこうせいぶっしつせいざい		0	0	mixed antibiotic preparations
+指名手配者リスト	しめいてはいものリスト		0	0	wanted list
+指名受諾演説	しめいじゅだくえんぜつ		0	0	acceptance speech
+複製防止技術	ふくせいぼうしぎじゅつ		0	0	anticopying technology
+複占	ふくせん		0	0	duopoly
+文具	ぶんぐ		4	0	stationery
+文明諸国	ぶんめいしょこく		0	0	civilized world; civilised world
+文明世界	ぶんめいせかい		0	0	civilized world; civilised world
+犇めき合う;ひしめき合う	ひしめきあう	5	0	0	to crowd together in a confined space; to gather and make a commotion
+指導の下に	しどうのもとに		0	0	under the guidance of; under the leadership of
+渇する	かっする	s	0	0	to be thirsty; to be dry
+文句をつける;文句を付ける	もんくをつける	1	0	0	to complain; to lodge a complaint
+誇らしげ;誇らし気	ほこらしげ		0	0	proud; triumphant; boastful
+切れ口	きれくち		0	0	cut end; section; opening; slit
+文句なし;文句無し	もんくなし		3	0	undisputed; entirely; perfect
+万券	まんけん		0	0	ten-thousand yen note
+文臣	ぶんしん		0	0	civil official (esp. dealing with literary matters)
+指示子	しじし		0	0	indicator; specifier; designator
+庇い手	かばいて		0	0	rule allowing the clear winner of a bout to touch down first to avoid injury
+万力鎖	まんりきぐさり		0	0	Ninja weighted chain weapon
+眇める	すがめる	1	0	0	to scrutinize; to scrutinise
+文頭	ぶんとう		0	0	start of a sentence, phrase, etc.
+切りすぎる;切り過ぎる	きりすぎる	1	0	0	to overcut
+指定詞	していし		0	0	copula
+複雑多岐	ふくざつたき		0	0	complex and wide-ranging; labyrinthine
+複雑多様	ふくざつたよう		0	0	complex and multifarious
+万古不易	ばんこふえき		0	0	eternally unchanging
+万死一生	ばんしいっしょう		0	0	advancing in the face of death; having a narrow escape from the jaw of death
+万事万端	ばんじばんたん		0	0	everything; all things; all affairs; all matters
+万物流転	ばんぶつるてん		0	0	all things are in a state of flux; everything is constantly changing
+万緑一紅	ばんりょくいっこう		0	0	one red flower standing out in a sea of green vegetation; one item of quality standing out among many; one woman among many men
+率先垂範	そっせんすいはん		0	0	set an example worth following; take the initiative in doing something thereby setting an example for others to follow
+昇圧機	しょうあつき		0	0	booster (e.g. of current)
+劇場版	げきじょうばん		0	0	movie version (based on TV series, anime, etc.); the movie
+宇牟須牟骨牌	うんすんかるた;ウンスンカルタ;うんすんカルタ		0	1	unsun karuta (card game popular in the Muromachi and early Edo periods)
+万年茸	まんねんたけ;マンネンタケ		0	1	bracket fungus (Ganoderma lucidum); reishi mushroom
+切っ掛けに	きっかけに		0	1	with ... as a start; taking advantage of; inspired by
+綾;文	あや		0	1	figure; design|twill weave; pattern of diagonal stripes|style (of writing); figure (of speech)|design; plot; plan|minor market fluctuation; technical correction
+卯建;宇立;梲	うだつ		0	1	short pillar set on a beam to support a ridgepole
+宇宙開闢	うちゅうかいびゃく		0	0	(since) the beginning of the universe; (since) the dawn of time
+万国共通	ばんこくきょうつう		0	0	worldwide; common to the whole world; universal
+万夫不当	ばんぷふとう		0	0	being a match for thousands; being a mighty warrior (combatant)
+複雑奇怪	ふくざつきかい		0	0	complex and mysterious (bizarre); complicated and inscrutable
+複雑微妙	ふくざつびみょう		0	0	complex and subtle (delicate)
+文章作法	ぶんしょうさほう		0	0	methods of writing; rules of good writing; writing style guide
+文武兼備	ぶんぶけんび		0	0	well up in both literary and military (martial) arts; well skilled in wielding both the sword and the pen
+文武百官	ぶんぶひゃっかん		0	0	all the officials, both military and civil
+万劫末代	まんごうまつだい		0	0	eternity; through all eternity; for evermore; for many generations to come
+万年青年	まんねんせいねん		0	0	man of perennial youth; man who never loses his youthful vigor
+脇見運転;わき見運転	わきみうんてん		0	0	looking aside while driving; taking one's eyes off the road ahead while driving
+切子ガラス;切り子ガラス	きりこガラス		0	0	cut glass; faceted glass
+文科省	もんかしょう;ぶんかしょう		0	0	Ministry of Education, Culture, Sports, Science and Technology; MEXT
+文化省	ぶんかしょう		0	0	Ministry of Culture (e.g. in China)
+庇;廂	ひさし		0	1	awning (over window, doorway); eaves (of roof)|narrow aisle surrounding the core of a temple building|visor (of a cap); brim; peak|classic Japanese women's low pompadour hairstyle
+切り粉	きりこ		0	0	chips or shavings left after cutting wood or metal with a saw, etc.
+複合機	ふくごうき		0	0	multifunction machine|combination printer-copier-scanner-fax
+上溝桜;上不見桜;宇和水桜	うわみずざくら;うわみぞざくら=上溝桜;ウワミズザクラ		0	1	Japanese bird cherry (Prunus grayana); Gray's bird cherry; Gray's chokecherry
+犇めく;犇く	ひしめく	5	0	1	to clamour; to crowd; to jostle
+宇宙像	うちゅうぞう		0	0	cosmology
+複合核	ふくごうかく		0	0	compound nucleus
+庇い立て	かばいだて;かばいたて		0	0	protecting (someone); defending; standing up for
+劇物	げきぶつ		0	0	deleterious substance; toxic substance
+渇しても盗泉の水を飲まず	かっしてもとうせんのみずをのまず		0	0	better starve than fatten on ill-gotten wealth; don't lower yourself to unjust acts, no matter how desperate you are; refraining to drink from a spring called Robber's Spring even if thirsty
+複合核過程	ふくごうかくかてい		0	0	compound nuclear process
+崇めたてる;崇め立てる	あがめたてる	1	0	0	to respect; to revere
+暇を出す	ひまをだす	5	0	0	to dismiss (an employee); to discharge; to let go; to fire|to divorce one's wife|to give a holiday; to give vacation time
+カ国;ヶ国;か国;ヵ国;ケ国;箇国	かこく		2	0	counter for countries
+切韻	せついん		0	0	qieyun (ancient Chinese dictionary arranged by rhyme, displaying characters' meanings and representing their pronunciation with fanqie)
+ヶ国語;カ国語;か国語;ヵ国語;ケ国語;箇国語	かこくご		0	0	counter for languages
+万歳三唱	ばんざいさんしょう		0	0	three cheers
+切れ字;切字	きれじ		0	0	punctuation words in haiku, renga, etc. such as "ya", "kana", "keri", etc.
+万寿	まんじゅ		0	0	Manju era (1024.7.13-1028.7.25)
+文暦	ぶんりゃく		0	0	Bunryaku era (1234.11.5-1235.9.19)
+文応	ぶんおう		0	0	Bun'ō era (1260.4.13-1261.2.20)
+文永	ぶんえい		0	0	Bun'ei era (1264.2.28-1275.4.25)
+文保	ぶんぽう		0	0	Bunpō era (1317.2.3-1319.4.28)
+文和	ぶんな;ぶんわ		0	0	Bunna era (of the Northern Court) (1352.9.27-1356.3.28); Bunwa era
+文安	ぶんあん;ぶんなん		0	0	Bun'an era (1444.2.5-1449.7.28); Bunnan era
+文正	ぶんしょう		0	0	Bunshō era (1466.2.28-1467.3.5)
+文亀	ぶんき		0	0	Bunki era (1501.2.29-1504.2.30)
+文禄	ぶんろく		0	0	Bunroku era (1592.12.8-1596.10.27)
+万治	まんじ		0	0	Manji era (1658.7.23-1661.4.25)
+万延	まんえん		0	0	Man'en era (1860.3.18-1861.2.19)
+文久	ぶんきゅう		0	0	Bunkyū era (1861.2.19-1864.2.20)
+指詰め	ゆびつめ		0	0	getting one's finger caught (e.g. in a door); getting one's finger pinched; jamming one's finger in a door|yakuza finger-cutting ritual
+文禄慶長の役	ぶんろくけいちょうのえき		0	0	Imjin War (1592-1597); Hideyoshi's invasions of Korea
+脇侍;脇士;夾侍;挟侍	わきじ=脇侍,脇士;きょうじ		0	0	flanking image (e.g. in a Buddha triad)
+脇寺	わきでら		0	0	sub-temple; affiliated temple
+文福茶釜	ぶんぶくちゃがま		0	0	bunbuku chagama (a mythical raccoon dog transformed into a teapot)
+文部科学大臣	もんぶかがくだいじん		0	0	Minister of Education, Culture, Sports, Science and Technology
+皇籍	こうせき		0	0	membership of the Imperial family
+文字装飾	もじそうしょく		0	0	text decoration (e.g. character and font effects, underline, etc.)
+切れ長	きれなが		0	0	long slits (esp. the eyes)
+切れ長の目	きれながのめ		0	0	almond eyes; slit eyes
+文房四宝	ぶんぼうしほう		0	0	in calligraphy, the four important tools of brush, ink stone, ink stick, and paper
+文章体	ぶんしょうたい		0	0	literary style
+万葉調	まんようちょう		0	0	poetic style typical of Man'yōshū
+切っても切れない	きってもきれない	i	0	0	inseparable (esp. bond, relationship); inextricable; joined at the hip; integral
+万一のため	まんいちのため		0	0	just in case
+万緑叢中紅一点	ばんりょくそうちゅうこういってん		0	0	one red flower standing out in a sea of green vegetation; one item of quality standing out among many; one woman among many men
+複合科学	ふくごうかがく		0	0	multidisciplinary science
+万霊節	ばんれいせつ		0	0	All Souls' Day
+皇帝ペンギン	こうていペンギン;コウテイペンギン		0	1	emperor penguin (Aptenodytes forsteri)
+文化心理学	ぶんかしんりがく		0	0	cultural psychology
+皇位継承	こういけいしょう		0	0	(Japanese) imperial succession
+皇族費	こうぞくひ		0	0	allowance allotted to the Imperial family
+文明の衝突	ぶんめいのしょうとつ		0	0	clash of civilizations
+覇権安定論	はけんあんていろん		0	0	hegemonic stability theory
+指名運転者	しめいうんてんしゃ		0	0	designated driver (to prevent drunk driving)
+指名ドライバー	しめいドライバー		0	0	designated driver (to prevent drunk driving)
+文化施設	ぶんかしせつ		0	0	cultural facilities (art galleries, tea rooms, etc.)
+文	もん		0	0	mon; one-thousandth of a kan (unit of currency 1336-1870)|2.4 cm (traditional unit used to measure shoe sizes)|letter; character; sentence|scripture; incantation
+〇〇;○○	まるまる		0	0	symbol used as a placeholder (either because a number of other words could be used in that position, or because of censorship)|certain; unnamed; undisclosed; unidentified
+宇宙生物学	うちゅうせいぶつがく		0	0	astrobiology; exobiology
+指事	しじ		0	0	indicative (kanji whose shape is based on logical representation of an abstract idea)
+指小辞	ししょうじ		0	0	diminutive
+切なる	せつなる		0	0	eager; earnest; ardent
+万聖節	ばんせいせつ		0	0	All Saints' Day; All Hallows' Day
+文字放送	もじほうそう		0	0	teletext broadcasting
+切り絵細工	きりえざいく		0	0	paper cutouts
+指数化方式	しすうかほうしき		0	0	indexation
+万有引力定数	ばんゆういんりょくていすう		0	0	gravitational constant (G)
+宇宙定数	うちゅうていすう		0	0	cosmological constant
+複婚	ふくこん		0	0	polygamy
+文繞	ぶんにょう		0	1	kanji "literature" radical (radical 67)
+切符をとる;切符を取る	きっぷをとる	5	0	0	to buy an advance sales ticket (for a reserved seat)
+眇眇;眇々	びょうびょう		0	0	slight; trifling
+稲魂;倉稲魂;宇迦魂;宇迦御魂	うかのみたま;うけのみたま;うかたま		0	0	the god of foodstuffs (esp. of rice)
+宇賀神	うがじん;うかじん		0	0	god of harvests and wealth (syncretized with Saraswati, and often taking the form of a heavenly woman, a white snake or a fox)
+複合タンパク質;複合蛋白質	ふくごうタンパクしつ=複合タンパク質;ふくごうたんぱくしつ=複合蛋白質		0	0	conjugated protein
+切手帳	きってちょう		0	0	stamp album; stamp booklet
+びわ酒;枇杷酒	びわしゅ		0	0	loquat wine
+指骨	しこつ		0	0	phalanx (phalange) of the hand|phalanx (phalange) of the foot
+指猿	ゆびざる;ユビザル		0	1	aye-aye (Daubentonia madagascariensis)
+切り干し大根;切干大根;切干し大根	きりぼしだいこん		0	0	thinly sliced and dried strips of daikon
+牟尼;文尼	むに		0	0	muni (Indian ascetic or sage)|Buddha
+複雑訴訟形態	ふくざつそしょうけいたい		0	0	class action lawsuit; class action
+文化文政時代	ぶんかぶんせいじだい		0	0	Bunka-Bunsei period (approx. 1804-1830 CE)
+キリ番;切り番	キリばん=キリ番;きりばん=切り番		0	0	good turning point number (10000, 12345 etc., often referring to web site visit counts)
+指し値注文	さしねちゅうもん		0	0	limit order
+文字言語	もじげんご		0	0	written language; literary language
+万病の元;万病のもと	まんびょうのもと		0	0	source of all kinds of diseases
+犇と;緊と	ひしと		0	1	tightly; firmly; fast|sharply; keenly
+指燃草	さしもぐさ		0	0	Japanese mugwort (Artemisia princeps)
+複成火山	ふくせいかざん		0	0	polygenetic volcano
+昇華熱	しょうかねつ		0	0	heat of sublimation
+複塩	ふくえん		0	0	double salt
+宇	う		0	0	counter for buildings, etc.
+切れっ処;切れっ戸;切処;切戸	きれっと;キレット		0	1	gap (in a mountain ridge)
+箇;個;个	か;カ		0	0	counter for the ichi-ni-san counting system (usu. directly preceding the item being counted); a noun read using its on-yomi
+箇;個	つ;ち;ぢ;じ=箇		0	1	counter for the hito-futa-mi counting system (forming hitotsu, futatsu, mitsu, and misoji, yasoji, etc.)
+万子;萬子	ワンズ;マンズ;ワンツ		0	1	character tiles
+文芸部	ぶんげいぶ		0	0	literary club (e.g. at school); literary section (e.g. newspaper)
+文字詞;文字言葉	もじことば		0	0	word created by retaining the first syllable (or two) of a word and suffixing it with the word "moji"
+複散形花序	ふくさんけいかじょ		0	0	compound umbellate inflorescence; compound umbel
+複総状花序	ふくそうじょうかじょ		0	0	compound raceme
+趾行性;指行性	しこうせい		0	0	digitigrade (walking on the toes)
+皇別	こうべつ		0	0	clans supposedly descended from the imperial family
+脇付	わきづけ		0	0	any of a number of respectful terms written after the addressee's name in a formal letter
+震	しん		0	0	zhen (one of the trigrams of the I Ching: thunder, east)
+複相	ふくそう		0	0	diploid phase
+腋芽;脇芽;わき芽	えきが=腋芽;わきめ		0	0	axillary bud; lateral bud
+切りのいい	きりのいい;キリのいい	i	0	1	good place (to leave off); convenient
+皇御孫;皇孫;天孫	すめみま		0	0	descendant of Amaterasu; person of imperial lineage; emperor
+複峰性	ふくほうせい		0	0	bimodal
+皇大神宮	こうたいじんぐう		0	0	Kōtai Shrine (main shrine of the Inner Ise Shrine)
+皇室神道	こうしつしんとう		0	0	Imperial Household Shinto
+皇祚	こうそ		0	0	rank of emperor; the imperial throne
+文徳実録	もんとくじつろく		0	0	Montoku Jitsuroku (fifth of the six classical Japanese history texts)
+指揮を執る;指揮を取る;指揮をとる	しきをとる	5	0	0	to take command; to give direction
+文法解釈	ぶんぽうかいしゃく		0	0	grammatical analysis
+複勝式	ふくしょうしき		0	0	place bet (in horse racing, etc.); show bet; bet that predicts a top 2 or top 3 finish (depending on number of horses, etc. in race)
+文否定	ぶんひてい		0	0	sentential negation; sentence negation; statement negation
+文明史	ぶんめいし		0	0	history of civilization
+文学修士	ぶんがくしゅうし		0	0	Master of Arts; MA
+翳;刺羽;指羽	さしは;さしば;えい=翳;は=翳		0	0	large fan-shaped object held by an attendant and used to conceal the face of a noble, etc.
+文字間	もじかん		0	0	letter spacing; tracking
+文化財保護法	ぶんかざいほごほう		0	0	Law for the Protection of Cultural Properties (1950)
+震害	しんがい		0	0	earthquake damage
+文殊菩薩	もんじゅぼさつ		0	0	Manjusri (Bodhisattva); Monju; Monjushuri; Wenshu
+皇霊	こうれい		0	0	spirits of past emperors
+文句なく	もんくなく		0	0	undisputedly; perfectly
+複合動詞	ふくごうどうし		0	0	compound verb
+万有在神論	ばんゆうざいしんろん		0	0	panentheism
+眇たる	びょうたる		0	0	small; minute; tiny; little
+復電;複電	ふくでん		0	0	restoration of power (e.g. after power failure)
+脇机	わきづくえ		0	0	drawer unit (next to a desk); return
+簇出	そうしゅつ;ぞくしゅつ		0	0	springing up (in clusters); mushrooming
+宇宙局	うちゅうきょく		0	0	space agency
+指示抄録	しじしょうろく		0	0	indicative abstract
+指示状態	しじじょうたい		0	0	pointer associated
+指数演算子	しすうえんざんし		0	0	exponential operator
+指数的	しすうてき		0	0	exponential
+指数的成長	しすうてきせいちょう		0	0	exponential growth
+指数分布	しすうぶんぷ		0	0	exponential distribution
+指定可能点	していかのうてん		0	0	addressable point
+指定子	していし		0	0	descriptor; designator
+指定文字そろえ	していもじそろえ		0	0	aligned around
+指動輪	しどうりん		0	0	thumb wheel
+指標データ項目	しひょうデータこうもく		0	0	index data item
+指標レジスタ	しひょうレジスタ		0	0	index register
+指標付きアドレス	しひょうつきアドレス		0	0	indexed address
+指標付き色指定	しひょうつきいろしてい		0	0	indexed colour
+指標名	しひょうめい		0	0	index-name
+指令言語	しれいげんご		0	0	command language; control language
+昇華型プリンタ	しょうかがたプリンタ		0	0	dye sublimation printer
+昇華型熱転写方式	しょうかがたねつてんしゃほうしき		0	0	thermal wax transfer
+昇順キー	しょうじゅんキー		0	0	ascending key
+昇順整列	しょうじゅんせいれつ		0	0	sort (in ascending order)
+切りばり法	きりばりほう		0	0	gestalt method; a priori method
+切り捨てられる	きりすてられる	1	0	0	can be discarded; can be cut down
+切り落とし;切り落し;切落し;切落とし	きりおとし		0	0	leftover pieces (when slicing meat, fish, cake, etc.); shaved meat; end pieces|clipping
+切捨て機能	きりすてきのう		0	0	round-down function
+切取り画素配列	きりとりがそはいれつ		0	0	clipped pel array
+切取り指示子	きりとりしじし		0	0	clip indicator
+切取り枠	きりとりわく		0	0	clip rectangle
+切上げ機能	きりあげきのう		0	0	round-up function; rounding
+切替えシステム	きりかえシステム		0	0	change-over system
+切り戻し;切戻し	きりもどし		0	0	cutting back; pruning
+切戻しなし	きりもどしなし		0	0	non-revertive
+復号化;複号化	ふくごうか		0	0	decryption; decipherment; decoding
+複合割付け対象体	ふくごうわりつけたいしょうたい		0	0	composite layout object
+複合局	ふくごうきょく		0	0	combined station
+複合構成部品	ふくごうこうせいぶひん		0	0	composite component
+複合式	ふくごうしき		0	0	compound expression
+複合条件	ふくごうじょうけん		0	0	complex condition; compound condition
+複合表記法	ふくごうひょうきほう		0	0	mixed notation
+複合文	ふくごうぶん		0	0	compound statement
+複合法	ふくごうほう		0	0	composite algorithm
+複合命令セットコンピューター	ふくごうめいれいセットコンピューター		0	0	CISC; Composite Instruction Set Computer
+複合論理対象体	ふくごうろんりたいしょうたい		0	0	composite logical object
+複雑命令セットコンピュータ	ふくざつめいれいセットコンピュータ		0	0	Complex Instruction Set Computer; CISC
+複式本体	ふくしきほんたい		0	0	multi-part body
+複数バイト文字	ふくすうバイトもじ		0	0	multi-byte character
+複数行	ふくすうぎょう		0	0	multiple lines (of text, code, etc.)
+複数地点	ふくすうちてん		0	0	multiple locations
+複数文字	ふくすうもじ		0	0	multicharacter
+複素定数	ふくそていすう		0	0	complex constant
+文キーワード	ぶんキーワード		0	0	statement keyword
+文ラベル	ぶんラベル		0	0	statement label
+文化圏固有動作	ぶんかけんこゆうどうさ		0	0	locale-specific behavior
+文関数	ぶんかんすう		0	0	statement function
+文献の選択	ぶんけんのせんたく		0	0	selection of documents
+文献検索	ぶんけんけんさく		0	0	document retrieval
+文献集	ぶんけんしゅう		0	0	documentation
+文字の高さ	もじのたかさ		0	0	height of character
+文字の大きさ	もじのおおきさ		0	0	graphic size
+文字の大小順序	もじのだいしょうじゅんじょ		0	0	collating sequence
+文字の幅	もじのはば		0	0	width of character
+文字クラス	もじクラス		0	0	character class
+文字セット	もじセット		0	0	character set
+文字テキスト	もじテキスト		0	0	character text
+文字データ	もじデータ		0	0	character data
+文字データ実体	もじデータじったい		0	0	character data entity
+文字ピッチ	もじピッチ		0	0	character pitch
+文字レパートリ	もじレパートリ		0	0	character repertoire
+文字位置	もじいち		0	0	character position
+文字回転	もじかいてん		0	0	character rotation
+文字回転角	もじかいてんかく		0	0	character orientation
+文字間隔	もじかんかく		0	0	character spacing
+文字基準線	もじきじゅんせん		0	0	character base line
+文字基準方向	もじきじゅんほうこう		0	0	character base vector
+文字記憶単位	もじきおくたんい		0	0	character storage unit
+文字境界	もじきょうかい		0	0	character boundary
+文字型特殊ファイル	もじがたとくしゅファイル		0	0	character special file
+文字項目	もじこうもく		0	0	nonnumeric item
+文字高さ	もじたかさ		0	0	character height
+文字参照	もじさんしょう		0	0	character reference
+文字実体集合	もじじったいしゅうごう		0	0	character entity set
+文字種別	もじしゅべつ		0	0	character class
+文字修飾	もじしゅうしょく		0	0	character decoration
+文字集合	もじしゅうごう		0	0	character set
+文字順列	もじじゅんれつ		0	0	character sequence
+文字食込み	もじくいこみ		0	0	pairwise kerning
+文字進行方向	もじしんこうほうこう		0	0	character path
+文字数／インチ	もじすうインチ		0	0	characters per inch; CPI
+文字操作	もじそうさ		0	0	character manipulation
+文字像	もじぞう		0	0	character image
+文字定数	もじていすう		0	0	nonnumeric literal
+文字認識	もじにんしき		0	0	character recognition
+文字発生器	もじはっせいき		0	0	character generator
+文字番号	もじばんごう		0	0	character number
+文字表示装置	もじひょうじそうち		0	0	character display (device); character-imaging device
+文字符号データ要素	もじふごうデータようそ		0	0	character-coded-data-element; CC data element
+文字幅	もじはば		0	0	character width
+文字幅拡大率	もじはばかくだいりつ		0	0	character expansion factor
+文字落ち	もじおち		0	0	missing character
+文字立ち上がり方向	もじたちあがりほうこう		0	0	character up vector
+文字列の長さ	もじれつのながさ		0	0	length of a character string
+文字列型	もじれつがた		0	0	character string type
+文字列束表	もじれつたばひょう		0	0	text bundle table
+文字列入力装置	もじれつにゅうりょくそうち		0	0	string device
+文字枠	もじわく		0	0	character body
+文識別子	ぶんしきべつし		0	0	text identifier
+文書アイコン	ぶんしょアイコン		0	0	document icon
+文書クラス	ぶんしょクラス		0	0	document class
+文書クラス記述部	ぶんしょクラスきじゅつぶ		0	0	document class description
+文書ファイル	ぶんしょファイル		0	0	document file
+文書応用仕様	ぶんしょおうようしよう		0	0	document application profile
+文書化	ぶんしょか		0	0	documentation
+文書概要	ぶんしょがいよう		0	0	document profile
+文書概要水準	ぶんしょがいようすいじゅん		0	0	document profile level
+文書割付け根	ぶんしょわりつけこん		0	0	document layout root
+文書割付け処理	ぶんしょわりつけしょり		0	0	document layout process
+文書館	もんじょかん		0	0	archive; archives
+文書館学	もんじょかんがく		0	0	archive science
+文書型	ぶんしょがた		0	0	document type
+文書型指定	ぶんしょがたしてい		0	0	document type specification
+文書型宣言	ぶんしょがたせんげん		0	0	document type declaration
+文書型宣言部分集合	ぶんしょがたせんげんぶぶんしゅうごう		0	0	document type declaration subset
+文書型定義	ぶんしょがたていぎ		0	0	document type definition; DTD
+文書実現値	ぶんしょじつげんち		0	0	document instance
+文書実現値集合	ぶんしょじつげんちしゅうごう		0	0	document instance set
+文書処理応用	ぶんしょしょりおうよう		0	0	text processing application
+文書体系	ぶんしょたいけい		0	0	document architecture; document body
+文書体系クラス	ぶんしょたいけいクラス		0	0	document architecture class
+文書体系水準	ぶんしょたいけいすいじゅん		0	0	document architecture level
+文書読取り装置	ぶんしょよみとりそうち		0	0	document reader
+文書文字集合	ぶんしょもじしゅうごう		0	0	document character set
+文書要素	ぶんしょようそ		0	0	document element
+文書論理根	ぶんしょろんりこん		0	0	document logical root
+文章処理	ぶんしょうしょり		0	0	text processing
+文章単位	ぶんしょうたんい		0	0	text unit
+文内要素	ぶんないようそ		0	0	statement entity
+文番号	ぶんばんごう		0	0	statement label
+文法エラー	ぶんぽうエラー		0	0	grammar error; syntax error
+文法チェッカ	ぶんぽうチェッカ		0	0	grammar checker
+文脈に敏感	ぶんみゃくにびんかん		0	0	context sensitive
+文脈依存文法	ぶんみゃくいぞんぶんぽう		0	0	context-sensitive grammar
+文脈自由	ぶんみゃくじゆう		0	0	context-free
+文脈自由文法	ぶんみゃくじゆうぶんぽう		0	0	context-free grammar
+文脈上の区切り子	ぶんみゃくじょうのくぎりし		0	0	delimiter-in-context
+文脈上の選択字句	ぶんみゃくじょうのせんたくじく		0	0	contextually optional token
+文脈上の選択要素	ぶんみゃくじょうのせんたくようそ		0	0	contextually optional element
+文脈上の必す字句	ぶんみゃくじょうのひっすじく		0	0	contextually required token
+文脈上の必す要素	ぶんみゃくじょうのひっすようそ		0	0	contextually required element
+文脈宣言	ぶんみゃくせんげん		0	0	contextual declaration
+文脈列	ぶんみゃくれつ		0	0	contextual sequence
+指紋押捺	しもんおうなつ		0	0	fingerprinting
+切手収集家	きってしゅうしゅうか		0	0	stamp collector; philatelist
+切手収集;切手蒐集	きってしゅうしゅう		0	0	stamp collecting; philately
+複合体	ふくごうたい		0	0	complex
+複合名詞	ふくごうめいし		0	0	compound noun
+文法形式	ぶんぽうけいしき		0	0	grammatical form
+暇を潰す;暇をつぶす	ひまをつぶす	5	0	0	to waste time; to kill time
+万両	まんりょう		0	0	Ardisia crenata; coralberry
+皇民化	こうみんか		0	0	making people subjects of the emperor; imperialisation; imperialization
+皇民化政策	こうみんかせいさく		0	0	imperialisation policy (esp. on Korea during Japan's colonial rule) (imperialization); policy of imperialisation
+文芸評論家	ぶんげいひょうろんか		0	0	literary critic
+文芸批評家	ぶんげいひひょうか		0	0	literary critic
+文化摩擦	ぶんかまさつ		0	0	cultural friction
+率直に言って	そっちょくにいって		0	0	frankly speaking
+渇す	かっす	5	0	0	to be thirsty; to be dry
+皇霊祭	こうれいさい		0	0	equinoctial ceremony held by the emperor at the shrine of imperial ancestors
+文芸家	ぶんげいか		0	0	man of letters; writer
+庇を貸して母屋を取られる	ひさしをかしておもやをとられる		0	0	give him an inch and he'll take an ell; give him an inch and he'll take a yard
+文は人なり	ぶんはひとなり		0	0	the style is the man; the style is the man himself
+万感胸に迫る	ばんかんむねにせまる	5	0	0	to be filled with thousand emotions; to be overwhelmed by a flood of emotions; to be wrought by a thousand emotions
+差し;指し;差;指	さし;サシ		0	0	between (e.g. two people); face to face|hindrance; impediment|arrhythmic section of recitative in noh music|playing with only 2 players|prefix used for stress or emphasis
+切り欠き	きりかき		0	0	cutout; notch
+複母音	ふくぼいん		0	0	diphthong
+指定解除	していかいじょ		0	0	delisting; removal of a designation
+指文字	しもんじ;ゆびもじ		0	0	fingerspelling (in sign language for the deaf); finger alphabet
+指向性アンテナ	しこうせいアンテナ		0	0	directional antenna
+文書印紙税	ぶんしょいんしぜい		0	0	document duty stamp
+複合脂質	ふくごうししつ		0	0	complex lipid
+文脈自由言語	ぶんみゃくじゆうげんご		0	0	context-free language
+唇腺	しんせん		0	0	labial gland
+万年草	まんねんぐさ;マンネングサ		0	1	stonecrop (Sedum spp.)
+万代草	ばんだいそう;バンダイソウ		0	1	houseleek (any plant species of genus Sempervivum)
+文化哲学	ぶんかてつがく		0	0	philosophy of culture
+皇漢医学	こうかんいがく		0	0	traditional Chinese medicine
+ふるえ音;震え音	ふるえおん		0	0	trill (consonant sound)
+誇り高き	ほこりたかき		0	0	proud
+碇草;錨草	いかりそう;イカリソウ		0	1	horny goat weed (Epimedium grandiflorum var. thunbergianum)
+文語文法	ぶんごぶんぽう		0	0	grammar of the classical literature; classical grammar
+文化相対主義	ぶんかそうたいしゅぎ		0	0	cultural relativism
+万寿菊	まんじゅぎく;マンジュギク		0	1	French marigold (Tagetes patula)
+皇道派	こうどうは		0	0	Imperial Way Faction (of the Imperial Japanese Army)
+皇寿	こうじゅ		0	0	111th birthday
+文化闘争	ぶんかとうそう		0	0	Kulturkampf (1872-1887)
+万能細胞	ばんのうさいぼう		0	0	pluripotent cell
+ラッパ吹き;らっぱ吹き;喇叭吹き	ラッパふき=ラッパ吹き;らっぱふき=らっぱ吹き,喇叭吹き		0	0	bugler; trumpeter|blowing one's own horn
+万霊祭	ばんれいさい		0	0	All Souls' Day
+万年暦	まんねんごよみ		0	0	perpetual calendar (for reckoning lucky and unlucky days)
+脇目も振らず;脇目もふらず;わき目もふらず;わき目も振らず	わきめもふらず		0	0	without looking aside; looking neither right nor left; wholeheartedly; single-mindedly
+文化科学	ぶんかかがく		0	0	cultural science (Rickert's "Kulturwissenschaft")
+暇にあかす;暇に飽かす	ひまにあかす	5	0	0	to spend all of one's free time; to spend one's time without constraint
+文章法	ぶんしょうほう		0	0	method of writing|syntax
+万能汚れ落とし	ばんのうよごれおとし		0	0	all-purpose cleaner
+複素環式化合物	ふくそかんしきかごうぶつ		0	0	heterocyclic compound
+複合材料	ふくごうざいりょう		0	0	composite material
+複屈折	ふくくっせつ		0	0	double refraction; birefringence
+切れ	ぎれ		0	0	completely using up ...; running out of ...; exhausting ...
+文芸評論	ぶんげいひょうろん		0	0	literary criticism
+切創	せっそう		0	0	cut wound; incised wound; knife wound
+文庫版	ぶんこばん		0	0	paperback edition
+宇宙探査機	うちゅうたんさき		0	0	space probe
+複合添加	ふくごうてんか		0	0	compound addition; multiple addition
+野雁;鴇	のがん;ノガン		0	1	bustard (esp. the great bustard, Otis tarda)
+〇×テスト;○×テスト	まるばつテスト		0	0	true-false test; yes-no test
+暇を見て	ひまをみて		0	0	at odd moments
+複素	ふくそ		0	0	complex|complex (number)
+複素解析	ふくそかいせき		0	0	complex analysis
+複素数体	ふくそすうたい		0	0	field of complex numbers
+文化帝国主義	ぶんかていこくしゅぎ		0	0	cultural imperialism
+文尾	ぶんび		0	0	end of a sentence; sentence final
+切り進む	きりすすむ	5	0	0	to cleave; to saw through; to hack apart
+万遺漏無きを期す	ばんいろうなきをきす	5	0	0	to make absolutely sure that there are no omissions
+指笛	ゆびぶえ		0	0	whistling through one's fingers; whistle made by sticking one's fingers in one's mouth and blowing
+眇	すがめ		0	0	squint eye; cross-eye; strabismus
+指導標	しどうひょう		0	0	signpost; regulation sign
+文彩;文采	ぶんさい		0	0	figure of speech
+複号	ふくごう		0	0	double sign; plus-minus sign; plus or minus sign
+宇宙探査船	うちゅうたんさせん		0	0	space probe
+指示を出す	しじをだす	5	0	0	to give directions; to issue instructions
+渇愛	かつあい		0	0	thirst; craving; desire
+文言葉	ふみことば		0	0	language used when writing letters
+宇宙望遠鏡	うちゅうぼうえんきょう		0	0	space telescope
+指金	ゆびがね		0	0	(finger) ring|metal thimble
+文学書	ぶんがくしょ		0	0	book; literary work
+切れ上がる;切れ上る	きれあがる	5	0	0	to turn upwards|to leave a clean aftertaste
+脇が甘い;わきが甘い;ワキが甘い	わきがあまい=脇が甘い,わきが甘い;ワキがあまい=ワキが甘い	i	0	0	poor at preventing one's opponent from getting an underarm grip|having weak defenses; off one's guard; vulnerable (to attack)
+蘇悉地経	そしつじきょう		0	0	Susiddhikara Sutra
+震わす	ふるわす	5	0	0	to (make something) quiver; to shake; to tremble; to vibrate
+皇朝十二銭	こうちょうじゅうにせん		0	0	twelve coinages minted in Japan during the Nara and Heian periods
+万年通宝	まんねんつうほう		0	0	ancient Japanese coinage first minted in 760 CE
+震度階級	しんどかいきゅう		0	0	seismic intensity scale
+文部科学相	もんぶかがくしょう		0	0	Minister of Education, Culture, Sports, Science and Technology
+切妻造り;切妻造	きりづまづくり		0	0	gabled roof; building with a gabled roof; gabled roof construction
+切妻屋根;切り妻屋根	きりづまやね		0	0	gabled roof
+切っては切れない	きってはきれない	i	0	0	inseparable
+誇らか	ほこらか		0	0	proud
+複合免疫不全	ふくごうめんえきふぜん		0	0	combined immunodeficiency
+皇位継承者	こういけいしょうしゃ		0	0	heir to the throne; successor to the throne
+複層ガラス	ふくそうガラス		0	0	multi-layered glass (e.g. double or triple glazing); insulated glazing
+切端し	きりはし		0	0	remains after cutting something
+切っ端	きっぱし		0	0	remains; fragment; remains after having cut something
+文展	ぶんてん		0	0	Bunten exhibition; art exhibition sponsored by the Ministry of Education (antecedent of the Nitten exhibition)
+文部省美術展覧会	もんぶしょうびじゅつてんらんかい		0	0	Bunten exhibition; annual art exhibition sponsored by the Ministry of Education (antecedent of the Nitten exhibition)
+脇明け;腋明け	わきあけ		0	0	robe worn by military officials with a round collar, unstitched open sides, and no wrapped fabric along the bottom|small opening in the side of traditional Japanese clothing (where the sleeve meets the bodice, below the armpit); clothing with such an opening (usu. worn by women or children)
+振戦;震顫;振顫	しんせん		0	0	tremor (muscular); trembling; shaking
+皇后宮	こうごうぐう		0	0	empress's residence|empress
+庇護者	ひごしゃ		0	0	guardian; mentor; protector
+文披月	ふみひらきづき;ふみひろげづき		0	0	seventh lunar month
+皇婿	こうせい		0	0	prince consort
+皇配	こうはい		0	0	prince consort
+文脈化	ぶんみゃくか		0	0	contextualization
+文芸誌	ぶんげいし		0	0	literary magazine
+文芸雑誌	ぶんげいざっし		0	0	literary magazine
+指示語	しじご		0	0	demonstrative
+震源断層	しんげんだんそう		0	0	earthquake source fault
+震央距離	しんおうきょり		0	0	epicentral distance
+震源域	しんげんいき		0	0	hypocentral region
+震源距離	しんげんきょり		0	0	hypocentral distance
+震源時	しんげんじ		0	0	origin time (of an earthquake)
+複合火山	ふくごうかざん		0	0	complex volcano; compound volcano
+文学理論	ぶんがくりろん		0	0	literary theory
+指板	しばん;ゆびいた		0	0	fingerboard; fretboard|finger plate
+文科大学	ぶんかだいがく		0	0	liberal arts college
+指定単	していたん		0	0	designated money trust
+蘇張	そちょう		0	0	good debater
+蘇張の弁	そちょうのべん		0	0	skilful debate; well-constructed debate
+指導監督	しどうかんとく		0	0	guidance and supervision
+切り裂きジャック	きりさきジャック		0	0	Jack the Ripper
+切迫流産	せっぱくりゅうざん		0	0	threatened abortion; imminent abortion; threatened miscarriage; imminent miscarriage
+万全を期す	ばんぜんをきす	5	0	0	to make absolutely sure; to make doubly sure
+複合競技	ふくごうきょうぎ		0	0	combined competition (usu. in skiing)
+覇権主義	はけんしゅぎ		0	0	hegemonism
+切山椒;切り山椒	きりざんしょう		0	0	sweetened mochi flavoured with Japanese pepper
+皇太孫	こうたいそん		0	0	eldest grandson of an Emperor in the line of descent
+斬り捨て御免;切り捨て御免;斬捨て御免;切捨て御免;斬捨御免;切捨御免	きりすてごめん		0	0	right of samurai to kill commoners for perceived affronts (Edo period)
+覇王	はおう		0	0	supreme ruler; autocrat; dynast; high king
+文具店	ぶんぐてん		0	0	stationery store; stationery shop; stationer's
+文部科学省検定済教科書;文部科学省検定済み教科書	もんぶかがくしょうけんていずみきょうかしょ		0	0	textbook approved by the Ministry of Education, Culture, Sports, Science and Technology; government-approved textbook
+文化博物館	ぶんかはくぶつかん		0	0	cultural museum; museum of culture
+昇竜	しょうりゅう		0	0	rising dragon; great dash
+昇り龍;昇り竜;登り龍;登り竜	のぼりりゅう;ノボリリュウ		0	0	rising dragon|white saddle (Helvella crispa); elfin saddle; common helvel
+文化革命	ぶんかかくめい		0	0	cultural revolution
+指揮系統	しきけいとう		0	0	chain of command
+文明人	ぶんめいじん		0	0	civilized person; civilized people
+切符代	きっぷだい		0	0	ticket price
+脇柱	わきばしら		0	0	downstage left pillar (on a noh stage), by which the supporting actor introduces himself|doorjamb; jambe; jamb
+脇句	わきく		0	0	second verse (in a linked series of poems)
+切戸口;切り戸口	きりどぐち		0	0	small wooden door at the rear of a noh stage|small garden gate
+脇座;ワキ座	わきざ=脇座;ワキざ=ワキ座		0	0	downstage left (in noh), where the secondary actor is often seated
+脇正面;ワキ正面	わきじょうめん=脇正面;ワキしょうめん=ワキ正面		0	0	side seating (to stage right in noh)|centerstage right (noh)
+切り幕;切幕	きりまく		0	0	entrance curtain (noh)
+複数税率	ふくすうぜいりつ		0	0	multiple tax rate
+万能包丁	ばんのうほうちょう		0	0	all-purpose knife
+文化包丁	ぶんかぼうちょう		0	0	all-purpose knife
+文化系	ぶんかけい		0	0	cultural
+文学雑誌	ぶんがくざっし		0	0	literary magazine
+文字入力	もじにゅうりょく		0	0	text entry; character entry
+皇祖皇宗	こうそこうそう		0	0	ancestors of the Imperial Family
+指数化	しすうか		0	0	indexation
+誇大宣伝	こだいせんでん		0	0	exaggerated advertisement; overblown advertising; hype
+文章力	ぶんしょうりょく		0	0	writing ability
+切り抜き絵;切抜き絵	きりぬきえ		0	0	cutout picture
+切り抜き細工;切抜き細工	きりぬきざいく		0	0	cutouts (of coloured paper)
+切り抜き人形;切抜き人形	きりぬきにんぎょう		0	0	cutout (paper) doll
+切タイマー;切りタイマー	きりタイマー		0	0	off timer (i.e. to automatically turn an electrical device off at a certain time)
+指パッチン;指ぱっちん	ゆびパッチン=指パッチン;ゆびぱっちん=指ぱっちん		0	0	snapping one's fingers; finger-snap
+麕;麞;麇	のろ;ノロ		0	1	European roe deer (Capreolus capreolus)
+指導力不足	しどうりょくぶそく		0	0	lack of leadership (esp. of a teacher)
+指をくわえる;指を咥える;指を銜える	ゆびをくわえる	1	0	0	to look on enviously while doing nothing; to hold a finger in one's mouth
+文机	ふづくえ;ふみづくえ;ふんづくえ		0	0	Japanese-style writing desk
+複雑性	ふくざつせい		0	0	complexity
+複製権	ふくせいけん		0	0	reproduction right; right of reproduction; right to make copies
+複分解	ふくぶんかい		0	0	double decomposition; metathesis
+複プリズム	ふくプリズム		0	0	biprism
+切羽;切刃	せっぱ		0	0	thin washer on either side of the guard (tsuba) of a sword|(up to) the hilt; wits' end
+指差呼称	しさこしょう		0	0	pointing and calling (occupational safety method)
+指差し確認;指さし確認;指差確認	ゆびさしかくにん		0	0	pointing and calling (occupational safety method)
+指差し;指差;指さし	ゆびさし;ゆびざし=指差し,指差		0	0	pointing at
+酥;蘇	そ		0	0	condensed milk|Soviet Union
+指示変数	しじへんすう		0	0	indicator variable
+切りたんぽ	きりたんぽ		0	1	mashed rice pressed on a cryptomeria skewer and toasted (used as dumplings in soups)
+群;叢;簇	むら		0	0	gathering
+蔟;蚕簿;簇	まぶし=蔟,蚕簿;ぞく=蔟,簇		0	0	cocoon holders
+瓊瓊杵尊;瓊瓊杵命;邇邇芸命	ににぎのみこと		0	0	Ninigi no Mikoto (Japanese deity, grandson of Amaterasu)
+万能供血者	ばんのうきょうけつしゃ		0	0	universal blood donor (i.e. having blood-type O negative); universal donor
+万能ナイフ	ばんのうナイフ		0	0	all-purpose knife (e.g. Swiss Army knife); utility knife
+宇宙マイクロ波背景放射	うちゅうマイクロははいけいほうしゃ		0	0	cosmic microwave background radiation
+指を鳴らす	ゆびをならす	5	0	0	to snap one's fingers|to pop one's fingers; to crack one's knuckles
+劇画調	げきがちょう		0	0	exaggerated; dramatized
+文香	ふみこう		0	0	scented insert (to enclose with a letter); perfumed insert
+複層	ふくそう		0	0	multi-layered; multi-tiered; multi-storied
+宇宙の距離梯子;宇宙の距離はしご	うちゅうのきょりはしご		0	0	cosmic distance ladder; cosmological distance ladder
+万国音標文字	ばんこくおんぴょうもじ		0	0	International Phonetic Alphabet; IPA
+唇歯音	しんしおん		0	0	labiodental; labiodental consonant
+尺;差し;指し	さし		0	0	ruler; measure
+切り絵;切絵	きりえ		0	0	cutout; cutout picture; papercut art
+切り紙絵;切紙絵	きりかみえ		0	0	cutout; cutout picture; collage
+震災関連死	しんさいかんれんし		0	0	earthquake-related death
+指背歩行	しはいほこう		0	0	knuckle-walking (e.g. by chimpanzees, etc.)
+万馬券	まんばけん		0	0	betting ticket with a payout of at least 100 times (horse racing)
+宇宙の地平線	うちゅうのちへいせん		0	0	particle horizon of the observable universe
+宇宙線シャワー	うちゅうせんシャワー		0	0	cosmic-ray shower; cosmic ray air shower; air shower
+指定暴力団	していぼうりょくだん		0	0	designated organized crime group; designated criminal organisation; designated bōryokudan; designated yakuza group
+指導要録	しどうようろく		0	0	cumulative guidance record
+万国博	ばんこくはく		0	0	international exposition; world expo; world fair
+暇ネタ;暇ねた	ひまネタ=暇ネタ;ひまねた=暇ねた;ヒマネタ		0	0	unimportant piece of news; news unrelated to major events or pressing social conditions
+複眼的	ふくがんてき		0	0	multifaceted
+指点字	ゆびてんじ		0	0	finger Braille; system of communicating with the deaf-blind in which the receiver's fingers are tapped like a Braille typewriter
+文語形	ぶんごけい		0	0	word form used in literary language
+宇宙の終焉	うちゅうのしゅうえん		0	0	ultimate fate of the universe; end of the universe
+〇×;○×	まるばつ		0	0	circle and cross; right and wrong (answers); true-false
+指切りげんまん;指きりげんまん;指切拳万	ゆびきりげんまん		0	0	pinky swear; pinky promise; making a pledge by hooking each other's little fingers
+宇宙条約	うちゅうじょうやく		0	0	Outer Space Treaty
+蘇丹	スーダン		0	1	Sudan
+覇	は		0	0	supremacy (over a nation); hegemony; domination; leadership|championship; victory
+万人受け;万人うけ	ばんにんうけ		0	0	being universally acceptable; being suitable for all; being popular with many people
+切り餅;切餅;切りもち	きりもち		0	0	rice cakes cut into rectangles (esp. eaten on New Year's Day)
+皇都	こうと		0	0	imperial capital
+文字数	もじすう;もじかず		0	0	number of characters; number of letters; word count
+文字式	もじしき		0	0	algebraic equation; polynomial|character expression; literal expression
+万病薬	まんびょうやく		0	0	cure-all; panacea; heal-all
+群がり;叢がり;簇がり;叢り;簇り	むらがり		0	0	crowding together; grouping together; swarming; crowd
+皇親	こうしん		0	0	imperial family; relatives of the Emperor
+指導的	しどうてき		0	0	leading (e.g. role); instructive; guiding
+切り金;截り金;切金;截金	きりかね		0	0	metallic foil cut into strips or other shapes to form decorative motifs|cutting a thin sheet of metal into shapes and affixing it with lacquer forming natural features (e.g. clouds)
+指し箸;指箸	さしばし		0	0	pointing towards somebody or something with one's chopsticks (a breach of etiquette)
+昇竜拳;昇龍拳	しょうりゅうけん		0	0	shoryuken; uppercut move in the Street Fighter video game series
+指を折る	ゆびをおる	5	0	0	to count on one's fingers
+指を離す	ゆびをはなす	5	0	0	to let go
+皇城	こうじょう		0	0	imperial palace
+庇護欲	ひごよく		0	0	desire to protect
+文化鍋	ぶんかなべ		0	0	heavy double-handled pot used for making rice
+切った張った	きったはった		0	0	violent (fight); slashing and striking; hand-to-hand
+文字読み	もじよみ		0	0	reading classical Chinese aloud without trying to understand the meaning|reading a kanji compound using the Japanese pronunciation of each of its characters
+指導方針	しどうほうしん		0	0	guidelines; guiding principle; dictates
+文字る	もじる	5	0	0	to distort; to parody; to make a pun
+喇叭管炎	らっぱかんえん		0	0	salpingitis
+文法上	ぶんぽうじょう		0	0	grammatical
+複合形容詞	ふくごうけいようし		0	0	compound adjective
+万能ネギ;万能ねぎ;万能葱	ばんのうネギ=万能ネギ;ばんのうねぎ=万能ねぎ,万能葱		0	0	thin green spring onion shoots (esp. minced as a condiment)
+切削工具	せっさくこうぐ		0	0	cutting tool
+切換スイッチ;切換えスイッチ	きりかえスイッチ		0	0	change-over switch; circuit changing switch; transfer switch
+指の腹	ゆびのはら		0	0	ball of a finger; finger cushion; pulp of the finger; pad of the finger
+崇高美	すうこうび		0	0	sublime beauty
+複合カフェ	ふくごうカフェ		0	0	cafe providing Internet, manga browsing, etc.; combined cafe
+文化住宅	ぶんかじゅうたく		0	0	semi-European-style house; type of Japanese house incorporating Western elements that was made popular in the 1920s and 1930s
+宇治茶	うじちゃ		0	0	Uji-cha; prized Japanese green tea cultivated around Uji, Kyoto
+劇場型勧誘	げきじょうがたかんゆう		0	0	advertising fraudulent investment schemes with glossy brochures, phone calls, etc.
+文科相	もんかしょう;ぶんかしょう		0	0	Minister of Education, Culture, Sports, Science and Technology
+指マン;指まん	ゆびマン=指マン;ゆびまん=指まん		0	0	finger-banging (manual stimulation of female genital organs)
+複素環	ふくそかん		0	0	heterocycle
+複素環基	ふくそかんき		0	0	heterocyclic group
+震慄	しんりつ		0	0	tremble; shudder; quiver
+昇格人事	しょうかくじんじ		0	0	promotion; appointment to a more senior position
+昇進人事	しょうしんじんじ		0	0	promotion; appointment to a more senior position
+万事解決	ばんじかいけつ		0	0	everything turning out fine; the whole thing being settled
+切断厨	せつだんちゅう		0	0	ragequitter; person who disconnects from an online game (when losing)
+万尋の谷;万仞の谷	ばんじんのたに		0	0	bottomless ravine; abyss
+日計;熇尾蛇;竹根蛇	ひばかり;ヒバカリ		0	1	Asian keelback (Amphiesma vibakari)
+渇筆	かっぴつ		0	0	drybrush; brush which gives a blurred effect in writing or painting
+庇護権	ひごけん		0	0	right of asylum
+切りの良い;切りのよい	きりのよい;キリのよい	i	0	0	good place (to leave off); convenient
+万に一つ;万にひとつ	まんにひとつ		0	0	one in a million (chance, etc.); one in ten thousand; in the unlikely event that
+誇りに思う	ほこりにおもう	5	0	0	to take pride in; to pride oneself; to be proud of
+指揮命令系統	しきめいれいけいとう		0	0	chain of command
+宇宙機	うちゅうき		0	0	spacecraft
+指導教官	しどうきょうかん		0	0	academic advisor (e.g. at a university research lab)
+指定廃棄物	していはいきぶつ		0	0	designated waste; agricultural, sewage, etc. radioactive waste requiring special disposal methods
+朱鷺草;鴇草	ときそう;トキソウ		0	1	pogonia (Pogonia japonica) (species of orchid)
+宇宙機関	うちゅうきかん		0	0	space agency
+切迫性尿失禁	せっぱくせいにょうしっきん		0	0	urinary urge incontinence
+蘇民将来;蘇民將來	そみんしょうらい		0	0	tower-shaped wooden talisman|apron-shaped straw deity to ward off disease
+複雑系	ふくざつけい		0	0	complex system
+指芸	ゆびげい		0	0	posing and moving the fingers as an art form; finger-tutting
+文脈依存	ぶんみゃくいぞん		0	0	context sensitivity
+複体	ふくたい		0	0	complex
+切土;切り土	きりど;きりつち		0	0	earth cut; cutting
+切れ目のない	きれめのない		0	0	seamless; contiguous; unbroken; non-stop
+文学運動	ぶんがくうんどう		0	0	literary movement
+宇宙斥力	うちゅうせきりょく		0	0	dark energy
+宇宙項	うちゅうこう		0	0	cosmological term
+喇叭雲丹	らっぱうに;ラッパウニ		0	1	flower urchin (Toxopneustes pileolus)
+劇伴	げきばん		0	0	background music (in a movie, television drama, etc.)
+文句を言う;文句をいう	もんくをいう	5	0	0	to complain; to make a complaint
+指甲花	しこうか		0	0	henna
+脇へそれる;脇へ逸れる	わきへそれる	1	0	0	to digress; to stray from the subject|to miss the target; to fly wide of the mark
+指差喚呼;指差し喚呼	しさかんこ=指差喚呼;ゆびさしかんこ		0	0	pointing and calling (occupational safety method)
+指し棒	さしぼう		0	0	pointer; pointing stick
+截枝;切枝	せっし		0	0	pruning tree branches to encourage new growth
+截頭;切頭	せっとう		0	0	cutting off the head|shaping the flowers and leaves of a plant
+唇音化	しんおんか		0	0	labialization
+指サック	ゆびサック		0	0	finger stall; fingerstall; finger cot; rubber finger tip
+肇造	ちょうぞう		0	0	establishment; creation (e.g. of a country); foundation
+文武不岐	ぶんぶふき		0	0	scholarship and swordsmanship are one and the same; the literary and the military are the same path
+誇示的消費	こじてきしょうひ		0	0	conspicuous consumption
+文法学者	ぶんぽうがくしゃ		0	0	grammarian
+切れ目を入れる	きれめをいれる	1	0	0	to make a cut; to make an incision; to score (food)
+文章家	ぶんしょうか		0	0	(skilled) writer; essayist
+指切拳万、嘘ついたら針千本呑ます	ゆびきりげんまんうそついたらはりせんぼんのます		0	0	Finger cut-off, ten thousand fist-punches, whoever lies has to swallow a thousand needles; words said when making a pinky swear
+蘇門答剌	スマトラ		0	1	Sumatra
+宇宙ゴミ;宇宙ごみ;宇宙塵	うちゅうゴミ=宇宙ゴミ;うちゅうごみ=宇宙ごみ,宇宙塵		0	0	space debris; orbital debris
+指示棒	しじぼう		0	0	pointer; pointing stick
+指汚しとて、切られもせず;指汚しとて切られもせず	ゆびきたなしとてきられもせず		0	0	it's hard to cut one's ties to close relatives even if they are wicked; you don't cut your finger off just because it's dirty
+指定避難所	していひなんじょ		0	0	designated evacuation shelter
+指定緊急避難場所	していきんきゅうひなんばしょ		0	0	designated evacuation shelter
+劇症;激症	げきしょう		0	0	acute and serious; hyperacute; fulminant
+文句のつけようがない;文句の付けようがない;文句の付けようが無い	もんくのつけようがない	i	0	0	blameless; above reproach; beyond reproach; faultless
+万歳事件	ばんざいじけん		0	0	March 1st Movement (Korea); Sam-il Movement
+唇歯	しんし		0	0	lips and teeth|mutually dependent relation
+昇天祭	しょうてんさい		0	0	Ascension Day; Feast of the Ascension
+文字絵	もじえ		0	0	picture formed from letters|painting representing reeds around water with rocks, grass or birds made using characters (Heian period)
+震音	しんおん		0	0	tremolo|trill|vibratory sound; warble tone
+文字起こし	もじおこし		0	0	tape transcription; transcribing from recorded tape; audio-typing
+指小旗	さしこばた		0	0	small standard worn on the back of armour during battle
+文化の違い	ぶんかのちがい		0	0	cultural differences
+複数回答	ふくすうかいとう		0	0	check all that apply (question format); multiple answers allowed; CATA
+覇権争い	はけんあらそい		0	0	leadership competition; power struggle
+文は武に勝る	ぶんはぶにまさる		0	0	the pen is mightier than the sword
+薩婆訶;娑婆訶;蘇婆訶	そわか;そばか		0	0	svāhā; well said; so be it
+複数都市	ふくすうとし		0	0	multi-city (flight)
+昇交点黄経	しょうこうてんこうけい		0	0	longitude of the ascending node
+万次郎鉱;萬次郎鉱	まんじろうこう		0	0	manjiroite
+指導医	しどうい		0	0	preceptor
+文様群	もんようぐん		0	0	wallpaper group
+文化面	ぶんかめん		0	0	cultural aspect
+複合性局所疼痛症候群	ふくごうせいきょくしょとうつうしょうこうぐん		0	0	complex regional pain syndrome; CRPS
+指し直し局	さしなおしきょく		0	0	replayed game after a draw (in shogi)
+指揮車	しきしゃ		0	0	fire chief's car; command vehicle
+宇宙天気	うちゅうてんき		0	0	space weather
+文化の盗用	ぶんかのとうよう		0	0	cultural appropriation
+万民太平	ばんみんたいへい		0	0	world peace; everyone living peacefully together
+０;〇;零	ゼロ		3	0	zero; nought; nil|nothing; zilch
+万札	まんさつ		0	0	10,000 yen bill
+唇形	しんけい		0	0	labiate; lip-like; lip-shaped
+唇形花冠	しんけいかかん		0	0	labiate corolla
+唇形花	しんけいか		0	0	labiate flower
+指南書	しなんしょ		0	0	handbook; instruction book; manual
+文殊の知恵	もんじゅのちえ		0	0	the wisdom of Manjushri
+指しゃぶり;指シャブリ	ゆびしゃぶり=指しゃぶり;ゆびシャブリ=指シャブリ		0	0	thumb-sucking
+率由	そつゆう		0	0	following (a precedent, former example, etc.)
+文武官	ぶんぶかん		0	0	civil and military officers
+文禄の役	ぶんろくのえき		0	0	first Japanese invasion of Korea (1592-93)
+純美;醇美	じゅんび		0	0	absolute beauty; classical beauty
+劇場型犯罪	げきじょうがたはんざい		0	0	sensational crime that becomes a media event; theatrical crime
+震災刈り;しんさい刈り	しんさいかり		0	0	undercut (hairstyle)
+切痕	せっこん		0	0	notch; indentation; crena; incisure
+宇宙軍	うちゅうぐん		0	0	space force
+文協	ぶんきょう		0	0	cultural association
+文化協会	ぶんかきょうかい		0	0	cultural association
+文学革命	ぶんがくかくめい		0	0	literary revolution (of China); post-1917 emphasis on vernacular forms
+渇に臨みて井を穿つ	かつにのぞみてせいをうがつ;かつにのぞみていをうがつ	5	0	0	to fail to make timely preparations; to not dig a well until one is thirsty
+渇に臨みて井を掘る	かつにのぞみていをほる	5	0	0	to fail to make timely preparations; to not dig a well until one is thirsty
+皇国史観	こうこくしかん		0	0	emperor-centered historiography (of Japan)
+指関節	しかんせつ		0	0	interphalangeal joint; knuckle joint
+指定感染症	していかんせんしょう		0	0	designated infectious disease
+万年娘	まんねんむすめ		0	0	woman of perennial youth
+文身	ぶんしん;いれずみ		0	0	tattoo (esp. a traditional Japanese one); tattooing
+蘇合香	そごうこう		0	0	storax (resin); styrax|storax (Liquidambar orientalis); styrax
+酥油;蘇油	そゆ		0	0	butter from cow's milk|storax (resin); styrax|toad venom
+文法範疇	ぶんぽうはんちゅう		0	0	grammatical category
+文法カテゴリー;文法カテゴリ	ぶんぽうカテゴリー=文法カテゴリー;ぶんぽうカテゴリ=文法カテゴリ		0	0	grammatical category
+暇をやる;暇を遣る	ひまをやる	5	0	0	to dismiss (an employee); to discharge; to let go; to fire|to divorce one's wife|to give a holiday; to give vacation time
+文明の利器	ぶんめいのりき		0	0	modern convenience; convenience of civilized life; blessings of civilization
+皇祖考	こうそこう		0	0	deceased grandfather of the emperor
+皇祖妣	こうそひ		0	0	deceased grandmother of the emperor
+文化的多元主義	ぶんかてきたげんしゅぎ		0	0	cultural pluralism
+皇帝教皇主義	こうていきょうこうしゅぎ		0	0	Caesaropapism
+文字コラ	もじこら		0	0	image overlaid with text
+宇都宮	うつのみや		0	0	Utsunomiya (city in Tochigi)
+文はやりたし書く手は持たぬ;文は遣りたし書く手は持たぬ	ふみはやりたしかくてはもたぬ		0	0	I want to send a (love) letter but I cannot write
+切りっぱなし	きりっぱなし		0	0	only cut (otherwise left as-is, e.g. hair)
+万葉	まんよう;まんにょう		0	0	Man'yōshū (8th century anthology of Japanese poetry)
+万年塀	まんねんべい		0	0	precast concrete fence
+宇宙検閲官仮説	うちゅうけんえつかんかせつ		0	0	cosmic censorship hypothesis; cosmic censorship conjecture
+宇宙検閲仮説	うちゅうけんえつかせつ		0	0	cosmic censorship hypothesis; cosmic censorship conjecture
+指示厨	しじちゅう		0	0	person who posts unwanted advice in the comments section or chat of an online video or live stream (esp. Let's Play videos)
+宇良す;裏す	うらす		0	1	scoring combination consisting of the January, February and March 5-point cards
+唇を奪う	くちびるをうばう	5	0	0	to steal a kiss; to snatch a kiss
+蘇比;纁	そひ;そい		0	0	brownish red (traditional Japanese color name)
+指定校推薦	していこうすいせん		0	0	designated school recommendation; recommendation for admission from a school designated by the university
+指定学校	していがっこう		0	0	designated school; priority admission school (for a university)
+指定校	していこう		0	0	designated school; priority admission school (for a university)
+宇宙港	うちゅうこう		0	0	spaceport
+複姓	ふくせい		0	0	two-character surname (in China); compound surname|family name consisting of two combined names (in ancient Japan)
+唇を引き結ぶ	くちびるをひきむすぶ	5	0	0	to purse one's lips
+複合商業施設	ふくごうしょうぎょうしせつ		0	0	commercial complex
+切迫屠殺	せっぱくとさつ		0	0	immediate sacrifice (esp. laboratory animals); emergency slaughter
+文春砲	ぶんしゅんほう		0	0	damaging article published by the Shūkan Bunshun weekly

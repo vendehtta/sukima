@@ -1,0 +1,2148 @@
+鯔背	いなせ		0	1	gallant; dashing; smart
+比べ;較べ;競べ	くらべ		4	1	contest; comparison; competition
+	こら;コラ;ゴルァ		0	0	hey!|hey!
+	ごそごそ;ゴソゴソ		0	0	with a rustling sound; (rummaging) around
+	ゴタゴタ;ごたごた		0	0	trouble; difficulties; dispute; quarrel|confusion; disorder; mess; muddle
+	ごちゃごちゃ;ごちゃ;ごっちゃ;ごちゃくちゃ;ゴチャゴチャ;ゴチャ;ゴッチャ;ゴチャクチャ		0	0	messy; confused; chaotic; disorderly|complaining about various things
+	ごっこ		0	0	playing at (something); game of make-believe; something done together
+	ごった		0	0	confusion; mess; mix; huddle
+ごった返す;ごった返えす	ごったがえす	5	0	0	to be in confusion or commotion; to be in a turmoil; to be crowded or jammed with people
+	ごぼごぼ		0	0	gurgling; burbling; bubbling; sound of water mixing with air (e.g. water welling up, pouring water, drain pipe, gushing forth)
+誤魔化し;胡麻化し	ごまかし		0	1	hanky-panky; juggling; cheating; deception
+ゴミ入れ;ごみ入れ;塵入れ;ゴミ入;ごみ入;塵入	ゴミいれ=ゴミ入れ,ゴミ入;ごみいれ=ごみ入れ,塵入れ,ごみ入,塵入		0	0	trashcan; rubbish bin; dustbin; ashcan
+ゴミ箱;ごみ箱;護美箱;塵箱;芥箱	ゴミばこ=ゴミ箱;ごみばこ=ごみ箱,護美箱,塵箱,芥箱		3	0	garbage can; rubbish bin; trash can; dustbin
+	ゴロゴロ;ごろごろ;ゴロンゴロン;ごろんごろん		5	0	thundering; purring; grumbling (e.g. stomach)|something large and heavy starting to roll|scattered about; common; commonplace; all over|idleness; idling about|having a foreign substance in (e.g. one's eye or stomach)
+ご苦労様;ご苦労さま;御苦労様;御苦労さま	ごくろうさま		6	0	thank you for your hard work; I appreciate your efforts
+ご苦労さん;御苦労さん	ごくろうさん		0	0	I appreciate your efforts
+ご兄弟;御兄弟	ごきょうだい		0	0	siblings; brothers and sisters
+ご心配なく;御心配なく	ごしんぱいなく		0	0	don't worry; no worries; never mind
+ご馳走様でした;ご馳走さまでした;御馳走様でした	ごちそうさまでした		0	1	thank you for the meal; that was a delicious meal; what a wonderful meal
+ご注意;御注意	ごちゅうい		0	0	caution; being careful; attention (heed); warning
+ご覧ください;御覧ください;ご覧下さい;御覧下さい	ごらんください		0	1	please look at it
+和やか;柔やか	にこやか		5	1	smiling; beaming; radiant; bright
+	ゴーカート		3	0	go-cart
+	ゴーグル		3	0	goggles
+	ゴーゴー		0	0	go-go
+	ゴーゴーダンス;ゴーゴー・ダンス		0	0	go-go dance
+ＧＯサイン	ゴーサイン;ゴー・サイン		3	1	green light; (giving) permission; OK
+	ゴージャス		3	0	gorgeous; sumptuous; extravagant; luxurious
+	ゴーステディー;ゴー・ステディー		0	0	go steady
+	ゴースト		3	0	ghost
+	ゴーストタウン;ゴースト・タウン		3	0	ghost town
+	ゴーストップ;ゴー・ストップ		0	0	traffic light
+	ゴーストライター;ゴースト・ライター		0	0	ghost writer
+	ゴータビリティー		0	0	goatability; uneven tendency for Japan to be scapegoated for trade friction
+	ゴール		5	0	goal; basket (basketball); finishing line; winning post|Gaul
+	ゴールイン;ゴール・イン		3	0	reaching the winning post; reaching the finish; making the goal|getting married
+	ゴールキーパー		3	0	goalkeeper
+	ゴールキック;ゴール・キック		0	0	goal kick
+	ゴールゲッター;ゴール・ゲッター		0	0	goal getter
+	ゴールデン		3	0	golden
+	ゴールデンアワー;ゴールデン・アワー		3	0	prime time television
+	ゴールデンウィーク;ゴールデンウイーク;ゴールデン・ウィーク;ゴールデン・ウイーク		5	0	Golden Week (early-May holiday season in Japan)
+	ゴールデンエージ;ゴールデン・エージ		0	0	golden age
+	ゴールデンタイム;ゴールデン・タイム		3	0	prime-time television
+	ゴールデンディスク;ゴールデン・ディスク		0	0	golden disk
+	ゴールド		3	0	gold
+	ゴールドメダリスト;ゴールド・メダリスト		0	0	gold medalist
+	ゴールドラッシュ;ゴールド・ラッシュ		0	0	gold rush
+	ゴールポスト;ゴール・ポスト		0	0	goal post
+	ゴールライン;ゴール・ライン		3	0	goal line
+蜚蠊;蜚ぶり	ごきぶり;ゴキブリ		3	1	cockroach
+	ゴシック;ゴチック;ゴジック		3	0	Gothic (style)|Gothic (typeface)
+	ゴシップ		3	0	gossip|government OSI procurement; GOSIP
+	ゴシップメーカー		0	0	gossip maker
+	ゴスバンク		0	0	Gosbank; central bank of the Soviet Union
+	ゴスプラン		0	0	Gosplan; State Planning Committee (Soviet Union)
+	ゴスペル		3	0	gospel (of Jesus)|the Gospels|gospel (music)
+	ゴスペルソング;ゴスペル・ソング		0	0	gospel music; gospel song
+	ゴッドファーザー		3	0	godfather
+	ゴツン;ごつん		0	0	thud; thump; bang
+	ゴブラン		0	0	Gobelins
+	ゴブレット		0	0	goblet
+ゴミ集積場	ゴミしゅうせきじょう		0	0	village garbage collection point
+護謨	ゴム;ごむ		5	1	gum; rubber|eraser|condom
+ゴムの木;ごむの木;護謨の木	ゴムのき=ゴムの木;ごむのき=ごむの木,護謨の木;ゴムノキ		0	0	rubber tree
+	ゴリラ		3	0	gorilla (Gorilla spp., esp. western gorilla, Gorilla gorilla)
+	ゴルジュ;ゴージ		3	0	gorge; canyon
+	ゴルフ		5	0	golf
+	ゴルファー		3	0	golfer
+	ゴルフウイドー;ゴルフ・ウイドー		0	0	golf widow
+	ゴルフウエア;ゴルフ・ウエア		0	0	golf wear
+	ゴルフクラブ;ゴルフ・クラブ		0	0	golf club
+	ゴルフスウィング;ゴルフ・スウィング		0	0	golf swing
+	ゴルフバッグ;グルフバッグ;ゴルフ・バッグ		0	0	golf bag
+	ゴルフリンク;ゴルフ・リンク		0	0	golf links
+ゴルフ場	ゴルフじょう		0	0	golf course; golf links
+	ゴロ		3	0	grounder
+	ゴロワーズ		0	0	Gauloise
+	ゴング		3	0	gong (instrument)|gong (sound at the end of round, etc.)
+	ゴンドラ		3	0	gondola (boat, esp. in Venice)|gondola (hot-air balloon, airship, etc.); basket; cabin (cable car, ski lift, etc.); car (elevator)|scaffold (building); display shelf (shop)
+達頼喇嘛	ダライラマ;ダライ・ラマ		3	1	Dalai Lama
+比律賓	フィリピン;フィリッピン;フイリピン		3	1	Philippines
+委ねる	ゆだねる	1	5	0	to entrust (a matter) to; to leave to|to abandon oneself to (e.g. pleasure); to yield to (e.g. anger); to devote oneself to
+委員	いいん		7	0	committee member
+委員会	いいんかい		7	0	committee; commission; board; panel
+委員長	いいんちょう		5	0	(committee) chairman; president
+委曲	いきょく		0	0	details; circumstances
+委細	いさい		0	0	details; particulars
+委細面談	いさいめんだん		0	0	details when I see you
+委託;委托	いたく		5	0	entrusting (something to a person); consignment (of goods); putting in someone's charge; trust
+委託生	いたくせい		0	0	scholarship student sent by government office or business
+委任	いにん		6	0	entrusting; charge; delegation; authorization
+委任状	いにんじょう		1	0	commission; proxy; power of attorney; authorization
+委付	いふ		0	0	abandonment (rights, property)
+仮殿;権殿	かりどの;ごんでん=権殿		0	0	temporary shrine (houses the object in which the deity resides when main shrine is under repairs)
+回虫;蛔虫	かいちゅう;カイチュウ		0	0	roundworm (Ascaris lumbricoides); mawworm; intestinal worm
+顔;貌;顏	かお;がん=顔		7	0	face; visage|look; expression; countenance|honor; honour; face|influence; notoriety
+顔から火が出る	かおからひがでる	1	0	0	to be extremely embarrassed; to burn with shame
+顔をしかめる;顔を顰める	かおをしかめる	1	0	0	to grimace; to frown
+顔を潰す;顔をつぶす	かおをつぶす	5	3	0	to make somebody lose face; to embarrass someone; to make someone look foolish
+顔を合わせる	かおをあわせる	1	0	0	to meet; to face someone|to co-star; to appear together|to be matched; to face against
+顔を立てる;顔をたてる	かおをたてる	1	0	0	to save face; to show deference; to make someone look good
+顔かたち;顔貌;顔形;顔容	かおかたち;がんぼう=顔貌;がんよう=顔容		0	0	features; looks
+顔写真	かおじゃしん;かおしゃしん		0	0	portrait photo; mug shot; face shot; photograph of a person's face
+顔色;顔いろ	かおいろ;がんしょく=顔色		6	0	complexion; one's colour; one's color|countenance; expression; one's face
+顔ぶれ;顔触れ	かおぶれ		7	0	personnel; members; lineup (of a team); roster|announcement of next day's match-ups
+顔つき;顔付き;顔付	かおつき		6	0	(outward) looks; features; face; countenance
+顔面	がんめん		4	0	face (of person)
+顔役	かおやく		1	0	influential man; boss
+顔立ち;顔だち;顔立	かおだち		6	0	looks; features
+顔料	がんりょう		1	0	pigment|paint; colour; color
+期日	きじつ;きにち;ごじつ		7	0	fixed date; settlement date
+桔梗	ききょう		0	0	Chinese bellflower (Platycodon grandiflorus)
+牛蒡	ごぼう;ごんぼ;うまふぶき;ゴボウ		0	1	great burdock (Arctium lappa); gobo
+共同戦線;協同戦線	きょうどうせんせん		0	0	common front; united front
+共同体;協同体	きょうどうたい		5	0	cooperative body; cooperative system; collective; community
+協会	きょうかい		5	0	association; society; organization; organisation
+協議	きょうぎ		7	0	conference; consultation; discussion; negotiation
+協議員	きょうぎいん		0	0	delegate
+協議会	きょうぎかい		0	0	conference; council; convention
+協議会員	きょうぎかいいん		0	0	conferees
+協議官	きょうぎかん		0	0	conferees
+協議事項	きょうぎじこう		0	0	agenda
+協議所	きょうぎしょ		0	0	conference site
+協業	きょうぎょう		0	0	cooperative industry
+協賛	きょうさん		5	0	support; mutual aid; cooperation; approval
+協商	きょうしょう		1	0	negotiation; agreement
+協商国	きょうしょうこく		0	0	party to an entente; ally
+協心	きょうしん		0	0	unison; accord
+協奏曲	きょうそうきょく		5	0	concerto
+協調	きょうちょう		5	0	cooperation; conciliation; harmony; coordination
+協調作業	きょうちょうさぎょう		0	0	interworking
+協調主義	きょうちょうしゅぎ		0	0	collaboration
+協定	きょうてい		5	0	arrangement; pact; agreement
+協定案	きょうていあん		0	0	agreement; proposal
+協定書	きょうていしょ		0	0	agreement; protocol
+協定世界時	きょうていせかいじ		0	0	Coordinated Universal Time; UTC
+協同組合;共同組合	きょうどうくみあい		5	0	cooperative; association; partnership
+協同動作	きょうどうどうさ		0	0	concerted action
+協約	きょうやく		1	0	pact; convention; agreement
+協約国	きょうやくこく		0	0	high contracting powers; signatories
+協約書	きょうやくしょ		0	0	written agreement
+協力鋼	きょうりょくこう		0	0	high-tension steel
+協力者	きょうりょくしゃ		0	0	collaborator; cooperator; coworker; ally
+協和	きょうわ		5	0	concord; harmony; concert
+強引	ごういん		7	0	overbearing; coercive; pushy; forcible
+強姦	ごうかん		1	0	rape; sexual assault
+強奪	ごうだつ		1	0	pillage; seizure; hijacking; plunder
+強盗	ごうとう		7	0	robber; mugger|robbery; burglary
+強盗に入る;強盗にはいる	ごうとうにはいる	5	0	0	to commit a robbery; to burgle
+強欲;強慾	ごうよく		0	0	greedy; avaricious; rapacious; insatiable
+郷に入っては郷に従え	ごうにいってはごうにしたがえ		0	0	when in Rome, do as the Romans do
+郷軍	ごうぐん		0	0	veteran; reservist; ex-soldier
+業	ごう		0	0	karma|result of one's karma; fate; destiny|uncontrollable temper
+業因	ごういん		0	0	karma
+業果	ごうか		0	0	effects of karma
+業火	ごうか		0	0	hellfire; flames of hell|raging fire; large fire|fire that consumes an evildoer
+業突く張り;業突張り;強突張り;強突く張り	ごうつくばり		0	0	stubbornness; pigheaded person|miser
+業病	ごうびょう		0	0	incurable disease
+業腹	ごうはら		0	0	spite; resentment
+業報	ごうほう		0	0	karma effects; fate; inevitable retribution
+極;極く	ごく		6	1	quite; very|10^48; quindecillion
+極悪	ごくあく		1	0	heinous
+極意	ごくい		1	0	innermost secrets (of an art or skill); mysteries; essence; heart
+極印	ごくいん		0	0	seal; hallmark; stamp die
+極楽	ごくらく		6	0	Sukhavati (Amitabha's Pure Land)|paradise; heaven on earth
+極楽鳥	ごくらくちょう		0	0	bird of paradise (Paradisaeidae family)
+極寒	ごっかん;ごくかん		1	0	extreme cold; intense cold; coldest season; midwinter
+極小	きょくしょう;ごくしょう		1	0	minimum; minuscule|local minimum
+極上	ごくじょう		1	0	first-rate; finest quality; the best
+極秘	ごくひ		7	0	absolute secrecy
+極微	きょくび;ごくび		0	0	microscopic; infinitesimal
+極貧	ごくひん		1	0	destitution
+勤求	ごんぐ		0	0	inquiring the Buddha way
+勤行	ごんぎょう		0	0	religious service
+畦;畔	あぜ;くろ=畔		1	1	ridge of earth between rice fields|ridge between grooves in threshold or lintel|footpath between rice fields; causeway
+潔い;潔よい;いさぎ良い	いさぎよい	i	6	0	manly; sportsmanlike; gracious; gallant|pure (heart, actions, etc.); upright; blameless
+潔白	けっぱく		6	0	innocence; guiltlessness; purity; uprightness
+潔癖	けっぺき		1	0	fastidiousness; love of cleanliness
+穴;孔	あな		7	0	hole; opening; perforation|pit; hollow; hole (in the ground, etc.)|burrow; den; lair; holt|deficit; shortage; missing person (in a team, meeting, etc.)|vacancy; opening
+権化	ごんげ		1	0	incarnation (of Buddha or bodhisattva); avatar|embodiment (as in "embodiment of evil"); incarnation; personification
+言語	げんご;ごんご;げんきょ		7	0	language
+言語道断;言語道斷;言語同断	ごんごどうだん		1	0	outrageous; preposterous; scandalous; inexcusable
+胡麻	ごま;ゴマ		3	1	sesame seeds|sesame (Sesamum indicum)
+ごま塩;ゴマ塩;胡麻塩	ごましお=ごま塩,胡麻塩;ゴマしお=ゴマ塩		0	0	gomasio; gomashio; roasted sesame seed and salt mixture|salt-and-pepper hair; dark hair streaked with gray
+ごま油;ゴマ油;胡麻油	ごまあぶら=ごま油,胡麻油;ゴマあぶら=ゴマ油		0	0	sesame oil
+五;５;伍	ご;いつ;い		7	0	five
+五悪	ごあく		0	0	the five sins in Buddhism (murder, theft, adultery, falsehood and drink)
+五音音階	ごおんおんかい		0	0	pentatonic scale
+五戒	ごかい		0	0	the five precepts (prohibitions against killing, theft, sexual misconduct, lying and intemperance)
+五官	ごかん		0	0	the five sense organs
+五感	ごかん		1	0	the five senses
+五畿内	ごきない		0	0	the Five Home Provinces (Yamato, Yamashiro, Settsu, Kawachi, and Izumi)
+五経	ごきょう		0	0	The Five Classics (of Confucianism)
+五桁	ごけた		0	0	five-digit number; "ten thousands" column
+５月;五月	ごがつ		5	0	May|fifth month of the lunar calendar
+五月の節句	ごがつのせっく		0	0	Boy's Festival
+五月人形	ごがつにんぎょう		0	0	Boys' May Festival dolls
+五絃	ごげん		0	0	five strings; five-stringed instrument
+五行	ごぎょう		0	0	the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing|five practices of the Bodhisattvas|the five pillars of Islam
+五穀	ごこく		0	0	the five grains (wheat, rice, beans, millet (awa and kibi))
+五彩	ごさい		0	0	the five colours: green, yellow, red, white and black; the five colors; five-coloured porcelain; five-colored porcelain
+五指	ごし		0	0	the five fingers|leading five; top five
+五種競技	ごしゅきょうぎ		0	0	pentathlon
+五十音	ごじゅうおん		6	0	the Japanese syllabary
+五十音順	ごじゅうおんじゅん		0	0	standard gojūon syllabary order (aiueo, etc.)
+五十三次	ごじゅうさんつぎ		5	0	fifty-three stations on the Tōkaidō (Edo-Kyoto highway in Edo-period Japan)
+五十年祭	ごじゅうねんさい		0	0	jubilee; semicentennial
+五十歩百歩	ごじっぽひゃっぽ		0	0	six of one, half a dozen of the other; scant difference
+五旬節	ごじゅんせつ		0	0	Shavuot; Feast of Weeks; (Jewish) Pentecost|Pentecost; Whitsunday
+五書	ごしょ		0	0	Pentateuch
+五常	ごじょう		0	0	the five cardinal Confucian virtues (justice, politeness, wisdom, fidelity and benevolence)
+五情	ごじょう		0	0	the five passions (anger, joy, hatred, desire and grief)
+五人組	ごにんぐみ		1	0	five-family unit; five-man group; quintet
+五人囃子	ごにんばやし		0	0	five court-musician dolls at the Girl's Festival (in March)
+五寸釘;五寸くぎ	ごすんくぎ		0	0	long nail; spike
+五節	ごせつ		0	0	the five festivals (January 7, March 3, May 5, July 7 and September 9)
+五節句	ごせっく		0	0	the five festivals (January 7, March 3, May 5, July 7 and September 9)
+五線	ごせん		1	0	staff; stave
+五線紙	ごせんし		0	0	music paper
+五線譜	ごせんふ		1	0	staff notation
+五臓;五蔵	ごぞう		0	0	the five viscera (liver, lungs, heart, kidney and spleen)
+五臓六腑	ごぞうろっぷ		0	0	the internal organs
+五体	ごたい		1	0	the whole body|the five styles of writing Chinese characters|the five parts of the body (head, two hands and two feet; or head, neck, chest, hands and feet)
+五大国	ごだいこく		0	0	the Five Powers
+五大洋	ごたいよう;ごだいよう		0	0	the five oceans (Pacific, Atlantic, Indian, Southern, and Arctic)
+五段	ごだん		0	0	godan (verb, verb conjugation)|fifth rank (in martial arts, go, etc.)
+五段動詞	ごだんどうし		0	0	godan verb; type 1 verb; consonant-stem verb; u-verb
+五斗米	ごとべい		0	0	small salary
+五徳	ごとく		0	0	the five virtues|tripod; three or four-legged kettle stand|family crest in the shape of such an object
+五倍;５倍	ごばい		0	0	five times
+五分	ごぶ		7	0	half; 50%; tie; evenness|5 parts; 5%
+五分刈り	ごぶがり		0	0	close haircut
+五分五分;５分５分	ごぶごぶ		1	0	as likely as not; 50-50; even match; tie
+五分試し	ごぶだめし		0	0	killing by inches
+五辺形	ごへんけい		0	0	pentagon
+五目	ごもく		1	0	mixture of ingredients (originally five)|mixture of minced vegetables, fish, and meat, mixed in a starch (rice, noodles)|gomoku (game); five in a row; go-bang
+五目飯;五目めし	ごもくめし		0	0	casserole of rice, fish or meat, and vegetables
+五目寿司;五目ずし;五目鮨	ごもくずし		0	0	sushi rice mixed with various ingredients (vegetables, fish, etc.)
+五里霧中;五里夢中	ごりむちゅう		0	0	totally at a loss; lose one's bearings; in a maze; in a fog
+五稜郭	ごりょうかく		0	0	five-sided fortification
+五稜堡	ごりょうほ		0	0	five-sided fort|Pentagon
+五倫の道	ごりんのみち		0	0	the five Confucian filial-piety relationships
+五輪の塔	ごりんのとう		0	0	five-story pagoda
+五輪旗	ごりんき		0	0	Olympic Flag
+五輪聖火	ごりんせいか		0	0	Olympic torch
+五輪大会	ごりんたいかい		0	0	Olympic Games
+五芒	ごぼう		0	0	pentagram
+互角;牛角;互格	ごかく		4	0	equal (in ability); even; evenly matched; well-matched
+互換	ごかん		4	0	interchange|transposition|compatible (e.g. PC)
+互換性	ごかんせい		0	0	compatibility
+互恵	ごけい		0	0	reciprocity; mutual benefit
+互市	ごし		0	0	trade; commerce
+互助	ごじょ		4	0	mutual aid; cooperation; benefit
+互助会	ごじょかい		0	0	benefit society
+互助的	ごじょてき		0	0	friendly
+互譲	ごじょう		0	0	give and take; mutual concession; conciliation; compromise
+互譲的	ごじょうてき		0	0	conciliatory
+互選	ごせん		1	0	election by mutual vote; election from within a committee (party, etc.); internal vote
+互用	ごよう		0	0	using together; using in turn
+伍長	ごちょう		1	0	corporal
+午後;午后	ごご		7	0	afternoon; p.m.
+午後中	ごごじゅう		0	0	throughout the afternoon
+午刻	ごこく		0	0	noon
+午餐	ごさん		0	0	lunch; dinner
+午餐会	ごさんかい		0	0	luncheon party
+午睡	ごすい		0	0	nap; siesta
+午前	ごぜん		7	0	morning; a.m.
+午前中	ごぜんちゅう		3	0	in the morning; during the morning
+午前様	ごぜんさま		0	0	coming home after midnight; person who comes home after midnight
+午砲	ごほう		0	0	noon gun; noonday gun
+呉越	ごえつ		0	0	Wu and Yue (two rival states in ancient China)
+呉越同舟	ごえつどうしゅう		1	0	bitter enemies in the same boat; rivals finding themselves together by chance
+呉音	ごおん		0	0	go-on; Wu reading; on reading of a kanji based on 5th and 6th century Chinese
+呉服	ごふく		4	0	cloth (for Japanese clothes); kimono fabrics; textile; drapery|silk fabrics
+呉服屋	ごふくや		0	0	kimono fabrics shop; draper
+呉服商	ごふくしょう		0	0	dry-goods dealer
+呉服店	ごふくてん		0	0	kimono fabrics store; draper
+呉服物	ごふくもの		0	0	piece; dry-goods; piece goods
+娯楽	ごらく		7	0	pleasure; amusement
+娯楽室	ごらくしつ		0	0	recreation room
+娯楽番組	ごらくばんぐみ		0	0	amusement program; amusement programme
+後家	ごけ		0	0	widow
+後妻	ごさい;こうさい		1	0	second wife
+後手	ごて		4	0	losing initiative; being forestalled|second move (in go or shogi); moving second; person with the second move|rear guard
+後場	ごば		0	0	afternoon session (stock exchange); afternoon trading
+後生	ごしょう		0	0	afterlife
+後生大事	ごしょうだいじ		1	0	with religious zeal; with utmost devotion; take great care of
+後日	ごじつ;ごにち		4	0	in the future; another day; later
+後払い	あとばらい;ごばらい		1	0	deferred payment
+御	ご		4	1	honorific/polite/humble prefix|honorific suffix
+ご機嫌;御機嫌	ごきげん		0	0	humour; humor; temper; mood|safety; health; well-being; one's situation|in a good mood; in high spirits; happy; cheery
+ご協力;御協力	ごきょうりょく		0	0	cooperation; collaboration
+ご苦労;御苦労	ごくろう		0	0	trouble (I have put you through); (your) hard work|thank you for your hard work; I appreciate your efforts
+御降誕;ご降誕	ごこうたん		0	0	birth (regal); nativity
+ご主人;御主人	ごしゅじん		5	0	your husband; her husband
+御所;ご所	ごしょ		4	0	imperial palace (esp. Kyoto Imperial Palace); imperial residence; residence of a shogun, minister, etc.|emperor; ex-emperor; empress; imperial prince
+ご多忙中;御多忙中	ごたぼうちゅう		0	0	excuse me for interrupting you when you are so busy
+御託;ご託	ごたく		0	0	tedious talk; impertinent talk; repetitious talk; saucy speech
+ご馳走様;ご馳走さま;御馳走様	ごちそうさま		5	1	thank you (for the meal); that was a delicious meal|thank you (for displaying lovey-dovey behaviour)
+御殿;ご殿	ごてん		1	0	palace; court
+ご飯;御飯	ごはん		6	0	cooked rice|meal
+御幣;ご幣	ごへい;おんべい=御幣;おんべ=御幣		0	0	staff with plaited paper streamers
+ご鞭撻;御鞭撻	ごべんたつ		0	0	encouragement; urging; spurring on
+御本尊;ご本尊	ごほんぞん		0	0	principal object of worship at a temple (usu. a buddha or bodhisattva); principal image; idol|the man himself; the person at the heart of the matter
+ご無沙汰;御無沙汰;ご不沙汰;御不沙汰	ごぶさた		5	0	not writing or contacting for a while; neglecting (failing) to write (call, visit, etc.); long silence
+ご迷惑;御迷惑	ごめいわく		0	0	trouble; bother; annoyance
+御免;ご免	ごめん;ゴメン		5	1	I'm sorry; my apologies; excuse me; pardon me|may I come in?|permission; leave; license|dismissal; discharge|not wanting; objecting to; being fed up with; wishing to avoid
+御免なさい;ご免なさい	ごめんなさい		0	1	I'm sorry; my apologies; excuse me; pardon me
+ご免ください;御免下さい;ご免下さい;御免ください	ごめんください		5	1	may I come in?|please forgive me; I'm sorry
+御用;ご用	ごよう		1	0	(your) business; (your) concern; (your) need|(customer's) order|official business (of the government, Imperial Court, etc.)|arrest; capture|subservient to an authority (esp. the government); pro-government
+御用の方;ご用の方	ごようのかた		0	0	customer; guest
+御用始め;ご用始め	ごようはじめ		0	0	re-opening of offices in New Year (usu. January 4)
+御用納め;ご用納め	ごようおさめ		0	0	year-end office closing (usu. Dec. 28)
+ご覧;御覧	ごらん		4	1	(please) try to|(please) look|seeing; looking; watching
+ご覧なさい;御覧なさい	ごらんなさい		0	0	(please) look|see|(please) try to do
+御了承;ご了承	ごりょうしょう		0	0	acknowledgement; acknowledgment; understanding (e.g. "please be understanding of the mess during our renovation"); noting
+御陵;ご陵	ごりょう		0	0	imperial tomb
+御令嬢;ご令嬢	ごれいじょう		0	0	(your) daughter; young woman
+ご連絡;御連絡	ごれんらく		3	0	contacting; getting in touch; communication; call
+悟性	ごせい		0	0	wisdom; understanding
+碁;棊;棋	ご		7	0	go; board game of capturing territory
+碁石	ごいし		0	0	go stone; go piece
+碁盤	ごばん		1	0	Go board
+碁盤の目	ごばんのめ		0	0	intersection on a go board
+語	ご		6	0	language|word
+語意	ごい		0	0	meaning of a word
+語学	ごがく		7	0	study of foreign languages|linguistics
+語幹	ごかん		0	0	stem; root of a word
+語感	ごかん		1	0	sense of language|feeling of a word; impression a word makes; nuance
+語気	ごき		4	0	tone; manner of speaking
+語義	ごぎ		0	0	meaning of a word
+語句	ごく		1	0	words; phrases
+語形	ごけい		0	0	word form
+語形変化	ごけいへんか		0	0	inflection of words (e.g. declension of nouns and conjugation of verbs)
+語源;語原	ごげん		6	0	origin of a word; derivation of a word; etymology
+語根	ごこん		0	0	root (origin) of a word
+語釈	ごしゃく		0	0	explanation of a word (phrase, term, etc.); interpretation of a word
+語順	ごじゅん		0	0	word order
+語数	ごすう		1	0	number of words
+語族	ごぞく		0	0	language family; family of languages
+語調	ごちょう		0	0	tone (of voice); parlance; style|intonation; accent
+語長	ごちょう		0	0	word-length; word size
+語頭	ごとう		0	0	first part of a word
+語尾	ごび		1	0	(inflected) end of a word; end of a sentence
+語弊	ごへい		0	0	faulty statement; misleading statement; misunderstanding caused by a misleading statement
+語法	ごほう		1	0	diction; grammar; syntax; usage
+語末	ごまつ		0	0	end of a word; suffix
+語類	ごるい		0	0	parts of speech
+語呂;語路	ごろ		0	0	sound (of a sentence); euphony
+語呂合わせ;ゴロ合わせ;語呂合せ;ごろ合わせ;語呂あわせ;語路合せ;語路合わせ	ごろあわせ=語呂合わせ,語呂合せ,ごろ合わせ,語呂あわせ,語路合せ,語路合わせ;ゴロあわせ=ゴロ合わせ		0	0	rhyming game; play on words; pun
+語録	ごろく		1	0	analects; sayings
+語彙;語い	ごい		6	0	vocabulary; lexicon; lexis; terminology
+誤解	ごかい		7	0	misunderstanding
+誤差	ごさ		6	0	measurement error; calculation error
+誤作動	ごさどう		0	0	malfunction; failure
+誤算	ごさん		4	0	miscalculation
+誤字	ごじ		6	0	misprint; misspelling; typo; typographical error
+誤写	ごしゃ		0	0	error in copying
+誤植	ごしょく		1	0	misprint; typographical error; typo
+誤信	ごしん		0	0	misbelief; fallacy
+誤審	ごしん		0	0	misjudgment; misjudgement
+誤診	ごしん		1	0	wrong diagnosis; misdiagnosis
+誤動作	ごどうさ		0	0	malfunction
+誤読	ごどく		0	0	misreading; misinterpreting
+誤認	ごにん		4	0	misrecognition; mistaking (x for y)
+誤謬	ごびゅう		0	0	mistake; error|fallacy
+誤聞	ごぶん		0	0	misunderstanding; misinformation
+誤変換	ごへんかん		0	0	misconversion
+誤報	ごほう		1	0	false report; incorrect report; misinformation; false alarm
+誤魔化す;誤摩化す;胡麻化す;誤魔かす;胡魔化す	ごまかす	5	5	1	to deceive; to falsify; to misrepresent; to cheat|to dodge; to beg the question (issue, difficulties)|to varnish over; to gloss over
+誤訳	ごやく		1	0	mistranslation
+誤用	ごよう		1	0	misuse; incorrect use; abuse; malapropism
+護衛	ごえい		4	0	guard; convoy; escort
+護衛艦	ごえいかん		0	0	escort vessel; destroyer (Japan Maritime Self-Defense Force)
+護岸	ごがん		4	0	river dike
+護憲	ごけん		5	0	protecting the constitution
+護持	ごじ		1	0	defend and maintain; support; protection
+護身	ごしん		1	0	self-protection
+護送	ごそう		4	0	escort (e.g. under guard); convoy
+護符;御符;御封	ごふ;ごふう		0	0	talisman; amulet; charm
+護摩	ごま		0	0	homa; Buddhist rite of burning wooden sticks to ask a deity for blessings
+孔子	こうし;くじ		1	0	Confucius
+孔雀	くじゃく;くざく;クジャク		1	1	peafowl (incl. the male peacock, female peahen, and young peachick)
+孔雀石	くじゃくせき		0	0	malachite
+江湖	こうこ;ごうこ		0	0	the public; the world|rivers and lakes
+降三世明王	ごうざんぜみょうおう		0	0	Trailokyavijaya Vidya-raja; conqueror of the three worlds
+降臨	こうりん;ごうりん		0	0	descent (to earth, esp. of a god); advent; epiphany|arrival (of an important person); appearance
+剛の者;豪の者;強の者	ごうのもの;こうのもの		0	0	very strong person; brave warrior; veteran
+剛臆	ごうおく		0	0	bravery and cowardice
+剛果	ごうか		0	0	valor and decisiveness (valour)
+剛毅;豪毅	ごうき		1	0	fortitude; firmness of character; hardihood; manliness
+剛球;豪球	ごうきゅう		0	0	fast, heavy ball; fastball
+剛強	ごうきょう		0	0	strength; firmness
+剛健	ごうけん		1	0	vigour; vigor; virility; health
+剛性	ごうせい		0	0	hardness; rigidity
+剛体	ごうたい		0	0	rigid body
+剛直	ごうちょく		0	0	integrity; moral courage; rigidity
+剛毛	ごうもう		0	0	bristle
+剛力;強力	ごうりき		0	0	herculean strength; mountain carrier-guide
+劫火	ごうか;こうか		0	0	world-destroying conflagration
+劫罰	ごうばつ		0	0	eternal punishment
+号;號	ごう		7	0	number; edition; make; model|sobriquet; pen-name|size (of printing types, canvases, knitting needles, etc.)|suffix attached to names of ships, trains, airplanes, etc.
+号外	ごうがい		1	0	newspaper extra
+号館	ごうかん		0	0	suffix for building numbers
+号泣	ごうきゅう		1	0	crying loudly; bawling; wailing; lamentation|crying one's eyes out (without making noise); breaking into a flood of tears; crying buckets; weeping
+号室	ごうしつ		0	0	suffix for room numbers; suffix for apartment numbers
+号車	ごうしゃ		3	0	suffix for train car numbers
+号数	ごうすう		1	0	number or size of periodicals or pictures; type size
+号俸	ごうほう		0	0	gradational salary
+号砲	ごうほう		1	0	signal gun; starting gun
+号令	ごうれい		4	0	order (esp. to a number of people); command|ritual of bowing at start and end of school class
+合意	ごうい		7	0	(coming to an) agreement; consent; mutual understanding; accord
+合意情死	ごういじょうし		0	0	double suicide
+合意心中	ごういしんじゅう		0	0	double suicide
+合一	ごういつ		0	0	unification; union; oneness
+合格	ごうかく		7	0	success; passing (e.g. exam); eligibility
+合格祈願	ごうかくきがん		0	0	prayer for school success
+合格者	ごうかくしゃ		0	0	successful applicant
+合格者名	ごうかくしゃめい		0	0	names of successful candidates
+合歓	ごうかん		0	0	enjoying pleasure together
+合議	ごうぎ		4	0	consultation; conference
+合議制	ごうぎせい		0	0	parliamentary system
+合議制度	ごうぎせいど		0	0	parliamentary system
+合金	ごうきん		4	0	alloy
+合計	ごうけい		7	0	sum total; total amount
+合憲	ごうけん		5	0	constitutionality
+合憲性	ごうけんせい		0	0	constitutionality
+合祭	ごうさい		0	0	enshrining together
+合剤	ごうざい		0	0	medical compound
+合資	ごうし		0	0	joint stocks; entering into partnership
+合資会社	ごうしがいしゃ		0	0	limited partnership
+合式	ごうしき		0	0	formal; regular; valid; categorical
+合成	ごうせい		7	0	composition; synthesis|composite; compound; synthetic; mixed|(function) composition
+合成化学	ごうせいかがく		0	0	synthetic chemistry
+合成化学工業	ごうせいかがくこうぎょう		0	0	synthetic chemical industry
+合成語	ごうせいご		1	0	compound word
+合成酒	ごうせいしゅ		0	0	synthetic sake
+合成樹脂	ごうせいじゅし		1	0	plastics; synthetic resins
+合成繊維	ごうせいせんい		1	0	synthetic fibre; synthetic fiber
+合成物	ごうせいぶつ		0	0	compound; composite
+合成宝石	ごうせいほうせき		0	0	synthetic gems
+合成力	ごうせいりょく		0	0	resultant force
+合調	ごうちょう		0	0	tuning
+合同	ごうどう		7	0	combination; union; incorporation; amalgamation|congruence
+合同慰霊祭	ごうどういれいさい		0	0	joint service for the war dead
+合同会議	ごうどうかいぎ		0	0	joint session
+合同会合	ごうどうかいごう		0	0	joint meeting
+合同技術委員会	ごうどうぎじゅついいんかい		0	0	joint technical committee
+合同軍	ごうどうぐん		0	0	combined armies
+合否	ごうひ		4	0	success or failure; result
+合弁;合辦;合瓣	ごうべん		5	0	joint management; pool|gamopetalous; sympetalous
+合抱	ごうほう		0	0	armful
+合法	ごうほう		7	0	legal; lawful; legitimate
+合法化	ごうほうか		0	0	legalization; legalisation
+合法性	ごうほうせい		0	0	lawfulness; legality; validity; legitimacy
+合法的	ごうほうてき		4	0	legal; lawful; legitimate; law-abiding
+合名会社	ごうめいがいしゃ		0	0	unlimited company; unlimited partnership
+合理	ごうり		7	0	rationality
+合理化	ごうりか		7	0	rationalization; rationalisation; rationalize; rationalise
+合理主義	ごうりしゅぎ		0	0	rationalism
+合理主義者	ごうりしゅぎしゃ		0	0	pragmatist
+合理性	ごうりせい		0	0	rationality; reasonableness
+合理的	ごうりてき		7	0	rational; reasonable; logical
+合流	ごうりゅう		4	0	confluence (of rivers); merge (of traffic); conflux; junction|union (e.g. of forces); linking up; merging; coming together
+合力	ごうりょく;ごうりき;こうりょく		4	0	resultant force|assistance; help|donation; alms; almsgiving
+合祀;合祠	ごうし		1	0	enshrining together
+合衾	ごうきん		0	0	sleeping together
+拷問	ごうもん		4	0	torture
+拷問具	ごうもんぐ		0	0	torture device; instrument of torture
+豪飲	ごういん		0	0	heavy drinking; carousing
+豪雨	ごうう		4	0	torrential rain; heavy rain; cloudburst; downpour
+豪雨禍	ごううか		0	0	flood devastation
+豪家	ごうか		0	0	wealthy and powerful family
+豪華	ごうか		7	0	extravagant; lavish; opulent; luxurious
+豪華版	ごうかばん		1	0	deluxe edition
+豪快	ごうかい		4	0	hearty; tremendous; magnificent; glorious
+豪気;剛気	ごうき		0	0	sturdy spirit; bold; daring; brave
+豪傑	ごうけつ		1	0	hero; great man
+豪語	ごうご		1	0	boasting; big talk; bombast
+豪州;濠州;濠洲	ごうしゅう		0	0	Australia
+豪商	ごうしょう		1	0	wealthy merchant
+豪商層	ごうしょうそう		0	0	wealthy merchant class
+豪雪	ごうせつ		1	0	tremendous snowfall; heavy snow
+豪壮	ごうそう		0	0	splendour; splendor; magnificence; grandeur
+豪爽	ごうそう		0	0	fine disposition
+豪族	ごうぞく		1	0	powerful family; powerful clan
+豪日;濠日	ごうにち		0	0	Australia-Japan
+豪農	ごうのう		0	0	wealthy farmer
+豪放	ごうほう		1	0	largehearted; frank; unaffected
+豪遊	ごうゆう		0	0	extravagant spree; wild merrymaking; living it up
+豪奢	ごうしゃ		0	0	luxurious; magnificent; extravagant; sumptuous
+豪邁	ごうまい		0	0	intrepidity; indomitableness
+轟然	ごうぜん		0	0	roaring
+獄衣	ごくい		0	0	prison uniform
+獄死	ごくし		0	0	death in jail; death in prison
+獄舎	ごくしゃ		0	0	prison (building); jail
+獄中	ごくちゅう		4	0	during imprisonment; while in jail
+獄吏	ごくり		0	0	jailer; gaoler
+仔虫	しちゅう		0	0	larva
+子馬;小馬;仔馬	こうま		0	0	small horse; pony|foal; colt; filly
+痔核	じかく		0	0	hemorrhoid
+痔ろう;痔瘻	じろう		0	0	anal fistula
+お酒;御酒	おさけ;ごしゅ=御酒		0	0	alcohol; sake
+柔弱	にゅうじゃく		0	0	weakness; effeminacy; enervation
+柔術	じゅうじゅつ		0	0	jujitsu (classical Japanese martial art, usually referring to fighting without a weapon); jiujitsu; jujutsu
+柔道	じゅうどう		7	0	judo
+柔道家	じゅうどうか		0	0	judo practitioner
+柔道場	じゅうどうじょう		0	0	judo hall
+柔道着	じゅうどうぎ		0	0	judo gi; judo uniform
+柔軟	じゅうなん		7	0	flexible; lithe; soft; pliable
+柔軟仕上げ剤	じゅうなんしあげざい		0	0	fabric softener
+柔軟性	じゅうなんせい		0	0	flexibility; pliability; softness; elasticity
+柔和	にゅうわ		1	0	gentle; mild; meek; tender
+宿借り;寄居虫;宿借	やどかり;ごうな=寄居虫;かみな=寄居虫;ヤドカリ		0	1	hermit crab|renting a house|tenant
+詔書	しょうしょ		1	0	imperial edict; decree
+詔勅	しょうちょく		0	0	imperial edict; decree
+詳しい;精しい;委しい	くわしい	i	7	0	detailed; full; minute|knowing very well; knowledgeable (about); well-acquainted (with); well-informed (about)
+織り込む;織込む	おりこむ	5	1	0	to weave into; to interweave; to be incorporated in; to be factored in
+織り糸	おりいと		0	0	strand
+織る	おる	5	6	0	to weave
+織機;織り機	しょっき=織機;おりき		1	0	loom; weaving machine
+織工	しょっこう		0	0	weaver
+織物	おりもの		6	0	textile; fabric
+織物業	おりものぎょう		0	0	textile manufacturing
+織目;織り目	おりめ		0	0	texture; space between threads (i.e. in cloth)
+慎み;謹み;慎しみ;虔み;虔しみ	つつしみ		1	0	modesty; self-control; discretion
+慎み深い;虔み深い	つつしみぶかい	i	0	0	discreet; modest; cautious
+塵;芥	ごみ;ゴミ;あくた=芥		6	1	rubbish; trash; garbage; refuse
+塵芥	じんかい;ちりあくた;ごみあくた		0	0	rubbish; trash; garbage; refuse|worthless thing
+酔う	よう;えう	5	6	0	to get drunk; to become intoxicated|to feel sick (e.g. in a vehicle); to become nauseated|to be elated; to be exalted; to be spellbound; to be in raptures
+酔っ払い;酔っぱらい;酔払い	よっぱらい		6	0	drunkard
+酔っ払う;酔っぱらう;酔払う	よっぱらう	5	6	0	to get drunk
+酔生夢死	すいせいむし		0	0	idling one's life away
+誠に;真に;寔に;洵に	まことに;しんに=真に		7	0	indeed; really; absolutely; truly
+走る;奔る;趨る	はしる	5	7	0	to run|to run (of a vehicle); to drive; to travel; to move|to rush (to); to dash; to race|to retreat; to flee; to defect (to)|to run away; to abscond; to elope
+苔;蘚;蘿	こけ;コケ		4	1	moss|short plants resembling moss (incl. other bryophytes, lichens, very small spermatophytes, etc.)
+苔状	たいじょう		0	0	mossy
+苔類	こけるい		0	0	bryophyte (any of three groups of non-vascular land plants, incl. mosses, hornworts and liverworts)
+苔癬	たいせん		0	0	lichen
+達	たち		4	1	pluralizing suffix (esp. for people and animals; formerly honorific)
+達する	たっする	s	6	0	to reach; to get to; to arrive at
+達者	たっしゃ		4	0	in good health; healthy; well; fit|skilled; proficient; adept|master; expert
+達人	たつじん		4	0	master; expert
+達成;たっ成	たっせい		7	0	achievement; attainment; accomplishment; realization
+達成度	たっせいど		0	0	level of achievement
+達磨	だるま;ダルマ		1	1	daruma; tumbling doll; round, red-painted good-luck doll in the shape of Bodhidharma, with a blank eye to be completed when a person's wish is granted|Bodhidharma|prostitute
+飛ぶ;跳ぶ;翔ぶ	とぶ	5	6	0	to fly; to soar|to jump; to leap; to spring; to bound|to spatter; to scatter; to splash; to fly (e.g. of sparks)|to hurry; to rush|to flee; to run off; to escape
+鍔;鐔	つば		0	0	guard on sword, polearms, etc.; flange|brim; visor (e.g. of a hat)
+つばぜり合い;鍔迫り合い;鍔ぜり合い;つば迫り合い;鍔競合い	つばぜりあい		0	0	locking sword to sword (in a duel) and pushing|fierce, close-fought competition
+帝;御門	みかど;ごもん=御門		5	0	emperor (of Japan); mikado|(the gates of an) imperial residence
+兎;兔;菟	うさぎ;う=兎;ウサギ		6	1	rabbit; hare; coney; cony
+塔	とう		7	0	tower; steeple; spire|stupa; pagoda; dagoba
+塔婆	とうば		0	0	stupa; pagoda|wooden grave tablet
+答え;答;応え;報え	こたえ;いらえ=答え,応え		7	0	answer; reply; response; solution
+答える	こたえる	1	4	0	to answer; to reply
+答案	とうあん		6	0	examination paper; examination script; answer sheet|answer (to an exam question)
+答申	とうしん		7	0	report; reply; findings
+答弁	とうべん		7	0	response; reply; answer; defence
+答弁者	とうべんしゃ		0	0	respondent
+柔らか;軟らか	やわらか		6	0	soft; tender; limp; subdued (colour or light) (color)
+如く	ごとく		0	1	like; as if; the same as
+如し;若し	ごとし		5	0	like; as if; the same as
+任せる;委せる	まかせる	1	5	0	to entrust (e.g. a task) to another; to leave to|to passively leave to someone else's facilities|to leave to take its natural course|to continue (something) in a natural fashion (without particular aim)|to rely fully on one's (full strength, great ability, long time taken) to get something done
+破落戸;無頼	ごろつき;ゴロツキ		0	1	rogue; thug; hoodlum; punk
+あぜ道;畦道;畔道	あぜみち		0	0	(raised) footpath between rice fields; ridge between rice fields
+扉;闔	とびら		7	0	door; gate; opening|title page
+比	ひ		4	0	ratio; proportion|match; equal|explicit comparison (style of the Shi Jing)|Philippines|in comparison with ...
+比する	ひする	s	1	0	to compare
+比べる;較べる;競べる	くらべる	1	7	0	to compare; to make a comparison|to compete; to vie
+比叡山	ひえいざん		1	0	Mt. Hiei (in Kyoto)
+比較	ひかく		7	0	comparison
+比較級	ひかくきゅう		0	0	comparative; comparative degree
+比較言語学	ひかくげんごがく		0	0	comparative linguistics
+比較対照	ひかくたいしょう		0	0	comparison and contrast
+比較的	ひかくてき		6	0	comparatively; relatively
+比較文学	ひかくぶんがく		0	0	comparative literature
+比肩	ひけん		0	0	ranking equal with; comparing favourably with; comparing favorably with
+比重	ひじゅう		5	0	specific gravity; relative density|relative importance; weight
+比熱	ひねつ		0	0	specific heat
+比翼の鳥	ひよくのとり		0	0	happily married couple
+比率	ひりつ		7	0	ratio; proportion; percentage
+比類のない	ひるいのない	i	0	0	peerless; unique; unparalleled; unchallenged
+比例	ひれい		7	0	proportion
+返す;反す	かえす	5	6	0	to return (something); to restore; to put back|to turn over; to turn upside down; to overturn|to pay back; to retaliate; to reciprocate|to respond (with); to retort; to reply; to say back|to do ... back (e.g. speak back, throw back)
+返り咲く	かえりざく	5	0	0	to come back; to bloom a second time
+返る;反る	かえる	5	6	0	to return; to come back; to go back|to turn over|to become extremely; to become completely
+返歌	へんか		0	0	ode in reply
+返還	へんかん		7	0	return; restoration
+返却	へんきゃく		6	0	return of something; repayment
+返却値	へんきゃくち		0	0	return value
+返金	へんきん		4	0	repayment
+返済	へんさい		7	0	repayment; reimbursement; refund; redemption
+返事;返辞	へんじ		7	0	reply; answer; response
+返上	へんじょう		6	0	give up; relinquish; serve up; let loose
+返信	へんしん		6	0	reply (e.g. email, fax, letter); answer
+返信用の封筒	へんしんようのふうとう		0	0	self-addressed stamped envelope; SASE
+返信用封筒	へんしんようふうとう		0	0	self-addressed stamped envelope; SASE
+返信用葉書	へんしんようはがき		0	0	(postal) reply card; international reply coupon
+返送	へんそう		4	0	sending back; return to sender
+返答	へんとう		6	0	reply; answer
+返品	へんぴん		4	0	returned goods; returning purchased goods
+返報	へんぽう		0	0	requital; return; repayment|revenge; retaliation|reply
+返礼	へんれい		1	0	return present; return gift; something done in return (as way of thanks)|retaliation; revenge
+奔走	ほんそう;ほんそ		1	0	running about; making every effort; being busily engaged (in something); good offices
+奔馬	ほんば		0	0	runaway horse; galloping horse
+奔放	ほんぽう		4	0	wild; uninhibited; extravagant; rampant
+奔放不羈	ほんぽうふき		0	0	free-spirited and uninhibited
+奔流	ほんりゅう		1	0	torrent; rapid stream; violently rushing stream
+魔王	まおう		0	0	Satan; the Devil; the Prince of Darkness|king of the demons who try to prevent people from doing good
+魔界	まかい		0	0	world of spirits; hell
+魔街	まがい		0	0	den of thieves; brothel; red-light district
+魔球	まきゅう		0	0	miracle ball; magic ball
+魔境	まきょう		0	0	demon-infested place|ominous place; mysterious, unfrequented area|den of iniquity
+魔窟	まくつ		0	0	den of vice; rogue's den|brothel; red-light district|cluttered room
+魔手	ましゅ		0	0	evil influence
+魔術	まじゅつ		6	0	black magic; sorcery|magic tricks; juggling
+魔術師	まじゅつし		0	0	magician; conjurer
+魔女	まじょ		4	0	witch
+魔除け;魔よけ	まよけ		0	0	charm against evil spirits; talisman; amulet
+魔神	まじん;ましん		0	0	devil; evil spirit; genie
+魔性	ましょう		0	0	devilishness
+魔弾	まだん		0	0	magic bullet; magic bullets
+魔道;魔導	まどう		0	0	heresy; evil ways; path of evil|sorcery; black magic|netherworld; world outside the six realms where evil spirits roam
+魔風	まかぜ;まふう		0	0	storm caused by the devil; evil wind; eerie wind
+魔物	まもの		1	0	demon; devil; evil spirit; monster
+魔法	まほう		6	0	magic; witchcraft; sorcery; spell
+魔法使い;魔法遣い;魔法つかい;魔法使	まほうつかい		1	0	magician; wizard; sorcerer; witch
+魔法的	まほうてき		0	0	magic
+魔法瓶;魔法びん	まほうびん;マホービン		1	0	thermos bottle; vacuum flask
+魔魅	まみ		0	0	deceiving spirit
+魔力	まりょく		4	0	magical powers; supernatural powers; spell; charm
+毎	ごと		5	1	each; every
+毎に	ごとに		5	1	one by one; each; every; at intervals of
+網羅;罔羅	もうら		6	0	encompassing; covering (exhaustively); including (all of); comprising
+傲岸;倣岸	ごうがん		0	0	haughty; arrogant; supercilious
+傲然;慠然	ごうぜん		0	0	proud; arrogant; haughty
+傲慢;ごう慢;強慢	ごうまん		4	0	haughty; arrogant; insolent; proud
+傲慢不遜	ごうまんふそん		0	0	haughty; arrogant; overbearing
+傲倨	ごうきょ		0	0	arrogance
+剔	てき		0	0	cutting
+剔出	てきしゅつ		0	0	extraction; removal; excision
+剔除	てきじょ		0	0	removal (in surgery)
+剔抉	てっけつ		0	0	gouging out|exposing (a scandal, fraud, etc.)
+幔幕	まんまく		0	0	curtain; drapery
+楔;轄	くさび		0	1	wedge; chock; linchpin; lynchpin|tie; bond
+くさび形;楔形	くさびがた;けっけい=楔形;せっけい=楔形		0	0	wedge shape
+楔形文字;くさび形文字	くさびがたもじ;せっけいもじ=楔形文字;けっけいもじ=楔形文字		0	0	cuneiform (writing)
+歔欷	きょき		0	0	sobbing; weeping
+毫も	ごうも		0	0	(not) in the least; (not) at all
+毫釐;毫厘	ごうり;ごうりん=毫釐		0	0	very small quantity
+瞽女	ごぜ		1	0	blind female beggar who sings or plays shamisen
+磔刑	たっけい;たくけい		0	0	crucifixion
+翔る;駆ける;翔ける	かける	5	4	0	to soar; to fly|to run; to dash
+茣蓙;蓙;呉蓙	ござ		5	1	rush mat; matting; mat
+鯔;鰡;鮱	ぼら;ボラ		0	1	striped mullet (Mugil cephalus)
+とどの詰まり;鯔のつまり;鯔の詰まり	とどのつまり		0	1	in the end; after all is said and done; when the striped mullet is fully grown
+強請	きょうせい;ごうせい		0	0	blackmail; extortion; persistent demand
+五角形	ごかくけい;ごかっけい		0	0	pentagon
+五月幟	ごがつのぼり;さつきのぼり		0	0	Boys' Festival paper-carp streamers
+五重	いつえ;ごじゅう		1	0	five-storied; quintuplicate; fivefold
+五色	ごしき;ごしょく		1	0	five colors (usu. red, blue, yellow, white and black); five colours|many kinds; varied|melon; gourd
+五倍子;付子;附子	ふし;ごばいし=五倍子		0	0	sumac gallnut
+碁会所	ごかいじょ;ごかいしょ		5	0	commercial go-playing parlour (parlor)
+劫	こう;ごう;コウ		0	0	kalpa (eon, aeon)|ko (in go); position that allows for eternal capture and recapture of the same stones
+劫掠;劫略	きょうりゃく;ごうりゃく		0	0	pillage; plunder
+合冊	がっさつ;ごうさつ		0	0	collection in one volume
+合著	がっちょ;ごうちょ		0	0	joint authorship
+合板	ごうはん;ごうばん		6	0	veneer board; plywood|joint publication
+頃;比	ころ;ごろ		5	1	(approximate) time; around; about; toward|suitable time (or condition)|time of year; season
+七夕;棚機;織女;棚幡	たなばた;しちせき=七夕		6	0	Star Festival (held in July or August); Tanabata; Festival of the Weaver
+抉る;刳る;剔る	えぐる;くる=刳る	5	0	1	to gouge; to hollow out; to bore; to excavate|to greatly perturb; to cause emotional pain|to get to the bottom of things; to relentlessly bring the truth to light
+梧桐;青桐	あおぎり;ごとう;アオギリ		0	1	Chinese parasol-tree (Firmiana simplex); Chinese-bottletree; Japanese varnishtree; phoenix-tree
+萎縮;委縮	いしゅく		4	0	withering; shrivelling; shrinking; atrophy
+委嘱;依嘱	いしょく		4	0	commissioning; entrusting (with); request; appointment (to a position)
+移譲;委譲	いじょう		5	0	transfer; assignment
+織り姫;織姫	おりひめ		0	0	woman textile worker|Vega (star in the constellation Lyra); Alpha Lyrae
+返り咲き;返咲き	かえりざき		4	0	comeback (e.g. in business); reinstatement|second blooming (in a season); reflowering; reflorescence
+顔合わせ;顔合せ	かおあわせ		4	0	meeting together; introduction|costarring; appearing together|being matched; facing off
+顔なじみ;顔馴染み;顔馴染	かおなじみ		5	0	acquaintance; friend; familiar face
+共同;協同	きょうどう		7	0	doing together (as equals); sharing; common (land, etc.); joint (statement, etc.)
+協力;共力	きょうりょく		7	0	cooperation; collaboration
+子犬;仔犬;小犬	こいぬ		3	0	puppy|small dog
+子牛;小牛;仔牛;犢	こうし;こうじ		6	0	calf; small cow
+子猫;仔猫;子ネコ;小猫;子ねこ;仔ネコ	こねこ=子猫,仔猫,小猫,子ねこ;こネコ=子ネコ,仔ネコ;コネコ		4	0	kitten|small cat
+子羊;仔羊;小羊;羔	こひつじ		5	0	lamb
+轟々;轟轟	ごうごう;とどろとどろ;ゴーゴー;ごーごー		0	0	thunderous; rumbling|thunderously; rumblingly
+強情;剛情	ごうじょう		6	0	obstinate; stubborn; headstrong
+豪勢;豪盛;強勢	ごうせい;こうせい=強勢		1	0	grand; luxurious; lavish; sumptuous|great; large; big (e.g. storm)
+豪胆;剛胆	ごうたん		0	0	bold; daring; dauntless; intrepid
+剛腹;豪腹	ごうふく		0	0	obstinacy; stubbornness
+剛勇;豪勇	ごうゆう		0	0	bravery; prowess
+五重の塔;五重塔	ごじゅうのとう		0	0	five-storied pagoda
+ご存じ;ご存知;御存じ;御存知	ごぞんじ		6	0	knowing|(an) acquaintance
+五大州;五大洲	ごだいしゅう		0	0	the five continents; Asia, Africa, Europe, America and Australia; Asia, Africa, Europe, North America and South America
+ご馳走;御馳走	ごちそう		5	0	feast; treating (someone)|to treat (someone, e.g. to a meal)
+胡麻すり;胡麻擂り	ごますり;ゴマすり;ゴマスリ		0	1	sycophant; apple-polisher; flatterer; brown-noser|sesame seed grinding
+五倫	ごりん		0	0	the five Confucian filial-piety relationships
+五輪	ごりん		5	0	Olympic rings; Olympics
+子細;仔細	しさい		1	0	reasons; circumstances; significance; particulars|hindrance; obstruction; interference
+従順;柔順	じゅうじゅん		1	0	obedient; gentle; meek; submissive
+粋狂;酔狂;酔興	すいきょう		0	0	whim; vagary; capriciousness; eccentricity
+類い;比い;類;比	たぐい		0	1	kind; sort; type|equal; match; peer
+慎む;謹む;虔む	つつしむ	5	6	0	to be careful; to be discreet|to do in moderation; to refrain (from overdoing); to abstain|to be reverent|to be purified; to be chaste
+比喩;譬喩;比ゆ;比諭;譬諭	ひゆ;けいゆ=譬喩,譬諭		6	0	simile; metaphor; allegory; parable
+平目;鮃;比目魚	ひらめ;ヒラメ		0	1	flounder (esp. the large-tooth flounders of family Paralichthyidae, but also lefteye flounders of family Bothidae)|bastard halibut; olive flounder (Paralichthys olivaceus)
+詔;勅;御言宣	みことのり;ちょく=勅;しょう=詔		6	0	imperial decree; imperial edict
+柔らかい;軟らかい;柔かい	やわらかい	i	6	0	soft; tender; pliant; supple|gentle; mild; mellow|informal; light; flexible (e.g. thinking)
+伯父;叔父	おじ;はくふ=伯父;しゅくふ=叔父		6	0	uncle
+叔母;伯母	おば;はくぼ=伯母;しゅくぼ=叔母		6	0	aunt
+達筆	たっぴつ		5	0	good handwriting; skillful penmanship|speedy writing; vigorous writing
+御座います;ご座います	ございます		3	1	to be; to exist
+顔見知り	かおみしり		4	0	acquaintance
+顔負け	かおまけ		4	0	being put to shame; being outshone; being eclipsed; feeling embarrassed
+ごく稀;極まれ;極稀;ごく希;極希	ごくまれ		0	0	extremely rare
+悟入	ごにゅう		0	0	entering enlightenment
+返納	へんのう		1	0	returning (to the authorities); restoring
+返戻	へんれい		0	0	returning; giving back
+翔破	しょうは		0	0	completing a flight
+ゴム引き	ゴムびき		0	0	rubber-coated
+比丘	びく		0	0	bhikkhu (fully ordained Buddhist monk)
+極超短波	ごくちょうたんぱ;きょくちょうたんぱ		0	0	ultrahigh frequency; UHF; ultrashort waves
+御尤も;ご尤も	ごもっとも		0	1	you are quite right|reasonable; natural; just
+強訴	ごうそ		0	0	direct petition
+格天井	ごうてんじょう		0	0	coffered ceiling
+御前	ごぜん;ごぜ;みまえ		0	0	presence (of a nobleman, the emperor, etc.)|outrider (person riding horseback in the lead position of a cavalcade)|My Lord; My Lady
+返電	へんでん		0	0	reply telegram
+返照	へんしょう		0	0	reflection of light (sunlight)
+比電荷	ひでんか		0	0	specific charge
+比類	ひるい		1	0	parallel; equal; match
+比翼	ひよく		0	0	wings abreast; single garment made to look double
+奔騰	ほんとう		0	0	soar (e.g. in price); jump; boom; sudden ride
+豪傑笑い	ごうけつわらい		0	0	loud laugh
+沙蚕;砂蚕	ごかい		0	1	ragworm; sandworm; clam worm (Hediste)
+極楽鳥花	ごくらくちょうか		0	0	bird of paradise flower; Strelitzia reginae
+御三家;ご三家	ごさんけ		1	0	three branch Tokugawa families (Owari, Kii, and Mito)|big three; top three
+御坊	ごぼう		0	0	temple; monk's quarters|monk
+御用邸	ごようてい		4	0	imperial villa
+護国	ごこく		4	0	defense of one's country; defence of one's country
+	ゴツゴツ;ごつごつ		0	0	rugged; scraggy; angular; gnarled
+御免被る;御免こうむる;御免蒙る;ご免こうむる;ご免被る;ご免蒙る	ごめんこうむる	5	0	0	to receive permission|to leave (with someone's permission); to retire|to refuse; to beg off doing
+強強;強々	ごわごわ;ゴワゴワ		0	1	stiff; starchy
+越し	ごし		3	0	across; over; beyond; through|throughout (a period of time); for
+如き	ごとき		0	1	like; as if; the same as
+魔	ま		4	0	demon; devil; evil spirit; evil influence|-crazed person; -obsessed person; fiend
+恒河沙	ごうがしゃ;こうがしゃ		0	0	10^52 (or 10^56)|innumerable
+顔黒;がん黒	がんぐろ;ガングロ		0	1	ganguro; young girl who heavily tans her skin, bleaches her hair and wears heavy make-up
+古女;鱓;五万米;五真米	ごまめ		0	1	dried young anchovies (or sardines)
+ご愁傷様でございます;御愁傷様でございます	ごしゅうしょうさまでございます		0	0	my condolences
+	ゴブリン		0	0	goblin
+ご法度;御法度	ごはっと		0	0	contraband; taboo; strictly forbidden
+五重唱	ごじゅうしょう		0	0	vocal quintet; five-part chorus
+五重奏	ごじゅうそう		1	0	instrumental quintet
+碁盤縞	ごばんじま		0	0	check; check pattern
+五十音図	ごじゅうおんず		0	0	the Japanese syllabary table
+潔斎	けっさい		0	0	religious abstinence; purification
+比べ物にならない;比べものにならない;較べものにならない;較べ物にならない	くらべものにならない	i	0	0	cannot be compared with; no match for
+魔が差す;魔がさす	まがさす	5	0	0	to be possessed by an evil spirit; to be tempted; to give in to an urge; to succumb to temptation
+魔笛	まてき		0	0	magic flute; The Magic Flute (by Mozart)
+御霊前;ご霊前	ごれいぜん		0	0	before the spirit of the deceased
+語源学	ごげんがく		0	0	(study of) etymology
+	ゴーレム		0	0	golem
+御幸	ぎょうき;みゆき;ごうき;ごこう		1	0	imperial visit; imperial outing
+孔門	こうもん		0	0	disciple of Confucius; Confucian school
+五目並べ	ごもくならべ		0	0	gobang (game played on go board involving lining up stones); gomoku; Five in a Row
+悟道	ごどう		0	0	(the path of spiritual) enlightenment
+娯楽街	ごらくがい		0	0	amusement quarter
+酔い覚め;酔い醒め	よいざめ		0	0	recovering from intoxication; sobering up
+酔漢	すいかん		0	0	drunkard; drunken fellow
+酔いしれる;酔い痴れる	よいしれる	1	0	0	to be befuddled (with drink); to be intoxicated|to be infatuated; to be entranced; to be carried away
+酔態	すいたい		0	0	drunkenness; intoxication
+比況	ひきょう		0	0	comparison; similitude
+比倫	ひりん		0	0	peer; match; equal
+合成洗剤	ごうせいせんざい		4	0	synthetic detergent
+合繊	ごうせん		4	0	synthetic fiber; synthetic fibre
+豪邸	ごうてい		1	0	palatial residence; stately mansion
+達観;たっ観	たっかん		1	0	taking a philosophic view|looking at the long term; farsightedness
+達意	たつい		0	0	lucidity; intelligibility; perspicuity
+答礼	とうれい		1	0	return of a courtesy; returning one's thanks; return salute; return call
+柔肌	やわはだ		0	0	soft fair skin
+御新造;ご新造	ごしんぞう;ごしんぞ		0	0	wife (esp. of a prominent, recently married man)
+委員付託	いいんふたく		0	0	referral to a committee
+摩羅;魔羅	まら		0	0	obstacle to Buddhist practice|penis
+魔女狩り;魔女狩	まじょがり		1	0	witch hunt
+魔方陣	まほうじん		0	0	magic square
+魔障	ましょう		0	0	obstacle to Buddhist practice
+江湖	ごうこ		0	0	Zen disciples
+孔孟	こうもう		0	0	Confucius and Mencius
+孔版	こうはん		0	0	mimeograph
+後日談;後日譚	ごじつだん		0	0	sequel; later development
+後生一生の頼み	ごしょういっしょうのたのみ		0	0	extremely important or once in a lifetime request
+後光;御光	ごこう		0	0	halo; aureole; aureola; nimbus|halo (optical phenomenon); glory
+後刻	ごこく		0	0	later on; afterwards
+後報	こうほう;ごほう		0	0	later report; further information; further news|later retribution (for one's deed); later compensation
+後詰め	ごづめ		0	0	rear guard
+返本	へんぽん		0	0	books returned unsold; books returned to the library
+返付	へんぷ		0	0	return
+返り血	かえりち		0	0	spurt of blood (from one's victim)
+返す返す	かえすがえす		0	0	repeatedly; to a tremendous extent
+返杯;返盃	へんぱい		0	0	offering a cup (of sake) in return
+返り忠	かえりちゅう		0	0	act of betrayal
+返信料	へんしんりょう		0	0	return postage
+返信料封筒	へんしんりょうふうとう		0	0	return, postage-paid envelope
+返信料葉書	へんしんりょうはがき		0	0	return, postage-paid postcard
+返り点	かえりてん		1	0	marks written alongside characters in a classical Chinese text to indicate their ordering when read in Japanese
+返書	へんしょ		1	0	reply (to a letter); response; answer
+返球	へんきゅう		0	0	return toss (e.g. from a catcher to a pitcher)
+返り討ち	かえりうち		0	0	killing a would-be avenger|having the tables turned on someone (e.g. by a challenger); being beaten at one's own game
+返し縫い	かえしぬい		0	0	backstitch
+合弁会社	ごうべんがいしゃ		0	0	joint venture or concern
+合目的	ごうもくてき		0	0	purposive; appropriate
+合目的性	ごうもくてきせい		0	0	appropriateness; finality (philosophy); purposiveness
+合同行為	ごうどうこうい		0	0	(formal act of) agreement
+合同労組	ごうどうろうそ		0	0	joint labor union; joint labour union
+合同事業	ごうどうじぎょう		0	0	joint undertaking
+合同委員会	ごうどういいんかい		0	0	joint committee
+合成皮革	ごうせいひかく		0	0	synthetic leather; artificial leather; leatherette
+合成写真	ごうせいしゃしん		0	0	composite or montage photograph
+合成紙	ごうせいし		0	0	synthetic paper
+剛愎	ごうふく		0	0	obstinacy
+奔出	ほんしゅつ		0	0	gushing out
+奔命	ほんめい		0	0	wearing oneself out with work
+５０;五十;五〇	ごじゅう;いそ;い		5	0	fifty; 50
+五十肩	ごじゅうかた		0	0	stiff shoulders (usu. owing to age); frozen shoulder
+五月病;５月病	ごがつびょう		0	0	blues experienced by college freshmen or workplace recruits shortly after beginning school or work; the May blues
+五色揚げ;五色揚	ごしきあげ		0	0	mixed fried vegetables
+語学者	ごがくしゃ		0	0	linguist; language expert
+語尾変化	ごびへんか		0	0	inflection; conjugation; declension
+語音	ごおん		0	0	sound of a word; sounds of speech; phoneme
+語脈	ごみゃく		0	0	word linkage
+語勢	ごせい		0	0	emphasis (e.g. placed on a word); stress; tone (of voice)
+語彙力;語い力	ごいりょく		0	0	(the extent of) one's vocabulary
+語史;語誌;語志	ごし		0	0	etymological dictionary; glossary; thesaurus|history of words
+娯楽場	ごらくじょう		0	0	amusement spot
+誤伝	ごでん		0	0	misinformation
+誤判	ごはん		1	0	misjudgement; misjudgment; erroneous judgement; miscarriage of justice
+誤記	ごき		0	0	erroneous entry; misentry; slip of the pen; writing down wrongly (a sum, etc.)
+誤射	ごしゃ		1	0	accidental shooting
+誤配	ごはい		0	0	misdelivery
+誤脱	ごだつ		0	0	errors and omissions
+誤答	ごとう		0	0	mistaken answer or response
+ご大層;御大層	ごたいそう		0	0	exaggerated; extravagant; overdone
+御下問;ご下問	ごかもん		0	0	a question from the emperor
+ご不浄;御不浄	ごふじょう		0	0	bathroom
+御用学者	ごようがくしゃ		0	0	scholar beholden to the government; self-serving academic; scholar who toadies up to government authorities
+御用商人	ごようしょうにん		0	0	purveyor (to the government or Imperial Household)
+御用達;ご用達	ごようたし;ごようたつ;ごようだつ;ごようだち		0	0	purveyor (to the Imperial Household, etc.)|company (or restaurant, place, etc.) that caters to or is popular with a specific clientele
+御用組合;ご用組合	ごようくみあい		0	0	a company union
+御用新聞	ごようしんぶん		0	0	pro-government newspaper; newspaper that curries favour with the government
+御用聞き;ご用聞き	ごようきき		0	0	the rounds of tradesmen going door to door|route man; door-to-door tradesman; order taker; order-taking|thief taker; secret policeman
+御朱印;ご朱印	ごしゅいん		0	0	letter bearing the shogun's scarlet seal|seal stamp given to worshippers and visitors to shrines and temples
+御朱印船;ご朱印船	ごしゅいんせん		0	0	shogun-authorized trading vessel (authorised)
+御多分;ご多分	ごたぶん		0	0	common; in the usual course
+御来光;ご来光	ごらいこう		0	0	sunrise viewed from the top of a high mountain; the rising sun
+御沙汰;ご沙汰	ごさた		0	0	(imperial) words
+ご足労;御足労	ごそくろう		0	0	inviting another to one's home, office, etc.; the trouble of coming (going)
+御念;ご念	ごねん		0	0	worry; care; consideration
+御所車;ご所車	ごしょぐるま		0	0	ox-drawn coach
+御前会議;ご前会議	ごぜんかいぎ		0	0	Imperial Council
+御面相;ご面相	ごめんそう		0	0	frightful face
+御神火;ご神火	ごじんか		0	0	deified volcano or volcanic eruption
+御真影;ご真影	ごしんえい		0	0	imperial portrait; photograph of the incumbent Emperor and Empress distributed to schools between 1890 and the end of the Second World War|portrait or photo of a person of high rank
+御家人;ご家人	ごけにん		0	0	lower-ranking vassal in the Kamakura and Edo periods
+御座所;ご座所	ござしょ;おましどころ=御座所;おわしどころ=御座所;おわしましどころ=御座所		0	0	abode (of a nobleman or emperor); Imperial chamber
+ご破算;御破算	ごはさん;ごわさん		1	0	starting afresh; going back to square one; abandoning (e.g. a plan); calling off|clearing an abacus
+御料	ごりょう		0	0	imperial property
+御料地	ごりょうち		0	0	imperial estate
+御都合主義;ご都合主義	ごつごうしゅぎ		0	0	opportunism; double standards; timeserving; expediency
+ご無理ごもっとも;御無理御尤も;ご無理ご尤も	ごむりごもっとも		0	0	you are unquestionably right
+御詠歌;ご詠歌	ごえいか		0	0	pilgrim's song; pilgrim's hymn; song in praise of the Buddha
+御飯時;ご飯時	ごはんどき		0	0	mealtime
+御飯蒸し;ご飯蒸し	ごはんむし		0	0	a rice steamer
+御殿女中;ご殿女中	ごてんじょちゅう		0	0	waiting woman in a shogun or daimyo's palace
+御幣担ぎ;ご幣担ぎ	ごへいかつぎ		0	0	superstition; superstitious person
+ご影;御影	ごえい;みえい=御影;ぎょえい=御影		0	0	image (esp. of a deity, buddha, royal, noble, etc.)
+御霊;御魂	みたま;ごりょう=御霊		1	0	spirit of a deceased person|the Holy Ghost; the Holy Spirit
+御難;ご難	ごなん		0	0	misfortune; calamity
+互恵条約	ごけいじょうやく		0	0	reciprocal treaty; treaty of reciprocity
+互恵貿易	ごけいぼうえき		0	0	reciprocal trade
+互恵関税	ごけいかんぜい		0	0	reciprocal tariff
+酔い心地	よいごこち		0	0	(pleasantly) intoxicated
+酔っ払い運転	よっぱらいうんてん		0	0	drunk driving
+酔余	すいよ		0	0	drunken (e.g. brawl); under the influence of alcohol
+酔歩	すいほ		0	0	drunken stagger; tottering gait|drunkard's walk; random walk
+酔眼	すいがん		0	0	bleary or drunken eyes
+酔いつぶれる;酔い潰れる	よいつぶれる	1	0	0	to drink oneself dead drunk; to drink oneself unconscious
+酔顔	すいがん		0	0	drunken face; drunken expression
+ゴミ溜め;ごみ溜;ごみ溜め;ゴミ溜;塵溜め;芥溜め	ゴミため=ゴミ溜め,ゴミ溜;ごみため=ごみ溜,ごみ溜め,塵溜め,芥溜め;ゴミタメ		0	0	garbage dump; scrap heap; rubbish dump; dump
+滔々;滔滔;濤々;濤濤	とうとう		0	0	torrentially; swiftly flowing (water, esp. river); voluminously flowing|(speak) eloquently; fluently; spout forth (a torrent of speech)|flood of the times (moving strongly in one direction); current of the times
+比丘尼	びくに		0	0	bhikkhuni (fully ordained Buddhist nun)|travelling female entertainer dressed as a nun (Kamakura, Muromachi periods)|lowly prostitute dressed as a nun (Edo period)|female servant hired to take the blame for a noblewoman's farts
+比価	ひか		0	0	parity
+比例代表制	ひれいだいひょうせい		0	0	proportional representation
+比例式	ひれいしき		0	0	proportional expression
+比例配分	ひれいはいぶん		1	0	proportional distribution
+比べ物;比べもの;較べもの;較べ物	くらべもの		0	0	something worthy of comparison; something being compared
+比重計	ひじゅうけい		0	0	densimeter; hydrometer
+比喩的	ひゆてき		0	0	figurative
+比隣	ひりん		0	0	nearby; vicinity
+比翼連理	ひよくれんり		0	0	marital vows
+比翼塚	ひよくづか		0	0	double grave of lovers who died together
+号音	ごうおん		0	0	signal (sound); starting gun signal
+号笛	ごうてき		0	0	siren; whistle
+拷問台	ごうもんだい		0	0	rack (torture device)
+囂々;囂囂	ごうごう		0	0	noise; boisterousness
+傲岸不遜	ごうがんふそん		0	0	arrogance
+傲岸無礼	ごうがんぶれい		0	0	arrogance
+傲慢無礼	ごうまんぶれい		0	0	(arrogance and) insolence
+ご笑納;御笑納	ごしょうのう		0	0	please accept (this)
+答申書	とうしんしょ		0	0	a report (of one's findings)
+答辞	とうじ		1	0	address in reply (e.g. at a ceremony); formal reply
+顔出し	かおだし		0	0	putting in an appearance; visiting; attending a meeting|coming to the surface; appearing; showing|showing one's face (in TV, social media, etc.)
+顔汚し	かおよごし		0	0	a disgrace or dishonor (dishonour)
+顔向け	かおむけ		1	0	showing one's face in public; facing another person
+顔見せ;顔見世	かおみせ		0	0	making one's debut; making one's first appearance|(just) showing one's face; showing up|introductory kabuki performance (to introduce the actors)|December kabuki performance at Kyoto's Minamiza Theater in which all famous actors perform
+顔繋ぎ;顔つなぎ	かおつなぎ		0	0	getting or keeping acquainted with; keeping or establishing useful contacts
+言上	ごんじょう		0	0	telling; stating
+言下	げんか;ごんか		1	0	promptly
+碁打ち	ごうち		0	0	go player; playing go
+碁盤割り	ごばんわり		0	0	partitioned into squares
+極内	ごくない		0	0	highly confidential, top secret
+極月	ごくげつ		0	0	last month of the year; December
+極彩色	ごくさいしき;ごくさいしょく		1	0	richly colored; richly coloured
+極悪人	ごくあくにん		0	0	utter villain; atrocious fiend; devil
+極細	ごくぼそ		1	0	superfine; extra-fine; extremely thin|extra-fine woollen yarn
+極道;獄道	ごくどう		1	0	wicked; evil; profligate; immoral|wastrel; scoundrel; villain|organized crime; yakuza; underworld
+極道者;獄道者	ごくどうもの		0	0	scoundrel; rake
+極暑	ごくしょ		0	0	intense heat; hottest season; peak of summer's heat
+極々;極極	ごくごく		0	1	extremely; highly
+極楽往生	ごくらくおうじょう		0	0	rebirth in paradise; peaceful death
+極楽浄土	ごくらくじょうど		0	0	Amitabha's Pure Land; Sukhavati
+極熱	ごくねつ;ごくねち		0	0	extreme heat
+痔疾	じしつ		0	0	hemorrhoids
+権現	ごんげん		0	0	temporary manifestation of a Buddha (or bodhisattva, etc.) in the form of a Shinto kami
+達文	たつぶん		0	0	skilled writing
+達弁	たつべん		0	0	eloquence
+達見	たっけん		0	0	farsightedness; insight
+達磨忌	だるまき		0	0	ceremony held in honor (honour) of Bodhidharma (October 5)
+達磨船	だるません		0	0	barge; lighter
+達識	たっしき		0	0	farsightedness; insight
+強力犯	ごうりきはん		0	0	violent crime
+強弓	ごうきゅう;つよゆみ;きょうきゅう;こわゆみ		0	0	bow with a heavy draw weight; someone who wields a heavy-draw-weight bow
+豪儀;豪気;強気	ごうぎ;ごうき		0	0	great; grand
+強奪者	ごうだつしゃ		0	0	robber; plunderer
+強奪物	ごうだつぶつ		0	0	plunder; spoils
+強談	ごうだん		0	0	tough negotiations
+毫末	ごうまつ		0	0	minute amount
+豪放磊落	ごうほうらいらく		0	0	broadminded
+豪華絢爛	ごうかけんらん		0	0	luxurious and gorgeous; magnificent
+協和音	きょうわおん		0	0	consonance
+協調性	きょうちょうせい		0	0	cooperativeness; spirit of cooperation
+協議離婚	きょうぎりこん		0	0	divorce by consent
+郷士	ごうし		0	0	country samurai
+柔軟体操	じゅうなんたいそう		1	0	calisthenics
+獄中日記	ごくちゅうにっき		0	0	prison diary
+獄卒	ごくそつ		0	0	low-ranking prison guard|hell's tormenting devils
+獄門	ごくもん		0	0	prison gate
+獄屋	ごくや		0	0	prison
+獄窓	ごくそう		0	0	prison window; (behind) prison bars
+護身術	ごしんじゅつ		0	0	art of self-defense (defence)
+護法	ごほう		0	0	defence of Buddhist doctrines; god who defends Buddhist doctrines|defence of the constitution|religious power to dispel demons and diseases
+護岸工事	ごがんこうじ		0	0	levee protection works
+護国神社	ごこくじんじゃ		0	0	shrine honoring war dead; shrine honouring war dead
+護送車	ごそうしゃ		0	0	police van; paddy wagon; prisoner transport vehicle
+護送船	ごそうせん		0	0	ship's convoy
+護摩の灰;胡麻の蝿	ごまのはい;ごまのはえ=胡麻の蝿		0	0	thief posing as fellow traveller (traveler)
+護衛兵	ごえいへい		0	0	body guard; military escort
+護憲運動	ごけんうんどう		0	0	movement to defend the Constitution
+織り子	おりこ		0	0	weaver
+織女;織り女	しょくじょ=織女;おりめ		0	0	female weaver|Vega (star in the constellation Lyra); Alpha Lyrae
+織り元;織元	おりもと		0	0	textile manufacturer
+織り色	おりいろ		0	0	color of woven fabric; colour of woven fabric
+織り地;織地	おりじ		0	0	texture|fabric
+織物商	おりものしょう		0	0	draper
+織り模様	おりもよう		0	0	woven pattern or design
+穀潰し;穀つぶし;ごく潰し;穀潰;ゴク潰し	ごくつぶし=穀潰し,穀つぶし,ごく潰し,穀潰;ゴクつぶし=ゴク潰し		0	1	good-for-nothing; parasite; deadbeat; loafer
+業苦	ごうく		0	0	karmic suffering
+轟沈	ごうちん		0	0	sinking a ship instantly
+轟音;ごう音	ごうおん		0	0	thunderous roar; roaring sound
+織り出す	おりだす	5	0	0	to weave a pattern; to begin to weave
+織り成す;織りなす;織成す	おりなす	5	1	0	to interweave
+織女星	しょくじょせい		0	0	Vega (star in the constellation Lyra); Alpha Lyrae
+酔いが回る	よいがまわる	5	0	0	to get drunk; to become tipsy
+柔らかい文章;軟らかい文章	やわらかいぶんしょう		0	0	informal style
+柔らかな光;軟らかな光	やわらかなひかり		0	0	soft light
+委員会に諮る	いいんかいにはかる	5	0	0	to submit (a plan) to a committee for deliberation
+委員会を置く	いいんかいをおく	5	0	0	to form a committee
+潔しとしない;屑しとしない	いさぎよしとしない	i	0	0	find it against one's conscience (to do); too proud (to do)
+顔が立つ	かおがたつ	5	0	0	to save one's face; to maintain one's status
+顔に泥を塗る	かおにどろをぬる	5	0	0	to bring disgrace (dishonor, dishonour) on; to fling mud at; to put to shame
+顔の作り	かおのつくり		0	0	features of the face
+顔の広い;顔のひろい	かおのひろい	i	0	0	well known; well connected
+顔を赤らめる	かおをあからめる	1	0	0	to blush; to go red in the face; to change color; to change colour
+顔を上げる	かおをあげる	1	0	0	to raise one's face; to lift one's head; to raise one's eyes
+顔を覆う;顔を掩う	かおをおおう	5	0	0	to cover one's face
+顔を背ける;顔をそむける	かおをそむける	1	0	0	to turn one's face away
+顔を潰される	かおをつぶされる	1	0	0	to lose face; to be put out of countenance
+協働	きょうどう		0	0	cooperation
+孔孟の教え	こうもうのおしえ		0	0	the teachings of Confucius and Mencius
+孔を穿つ	こうをうがつ	5	0	0	to pierce a hole
+答えにくい質問;答え難い質問	こたえにくいしつもん		0	0	awkward (difficult) question
+答えを渋る	こたえをしぶる	5	0	0	to be reluctant to answer; to hesitate to answer
+子豚;仔豚	こぶた		0	0	piglet
+ご意見を伺う;御意見を伺う	ごいけんをうかがう	5	0	0	to ask the opinion of (a superior)
+業が深い	ごうがふかい	i	0	0	past redemption; sinful
+合憲的	ごうけんてき		0	0	constitutional
+郷村	ごうそん		0	0	villages
+剛と柔	ごうとじゅう		0	0	hardness and softness
+降魔	ごうま		0	0	conquering the devil
+業を煮やす;業をにやす	ごうをにやす	5	0	0	to lose one's temper; to lose patience; to have enough; to be exasperated
+護衛を付ける	ごえいをつける	1	0	0	to provide (a person) with a bodyguard
+語格	ごかく		0	0	usage; rules of grammar
+ご機嫌麗しい;御機嫌麗しい	ごきげんうるわしい	i	0	0	in good humor (humour)
+ご機嫌斜め;ご機嫌ななめ;御機嫌斜め	ごきげんななめ		0	0	in a bad temper; cranky; crabby
+ご希望の向きは;御希望の向きは	ごきぼうのむきは		0	0	those who want it
+語気を弱める	ごきをよわめる	1	0	0	to soften one's voice
+ごく小さい;極小さい	ごくちいさい	i	0	0	very small
+獄中記	ごくちゅうき		0	0	prison diary; diary written in prison
+護身の術	ごしんのじゅつ		0	0	art of self-defense; art of self-defence
+御自身;ご自身	ごじしん		0	0	himself; yourself; herself
+後日に譲る	ごじつにゆずる	5	0	0	to keep (the matter) for another occasion
+御仁;ご仁;御人	ごじん		0	0	personage; person (deserving of respect)
+呉須	ごす		0	0	gosu porcelain; asbolite
+御成功;ご成功	ごせいこう		0	0	your success
+碁席	ごせき		0	0	go club
+御前を退く;ご前を退く	ごぜんをのく	5	0	0	to withdraw from the presence (of the Emperor)
+御存じの方;ご存じの方	ごぞんじのかた		0	0	your acquaintance|people who know
+誤投下	ごとうか		0	0	accidental bombing
+後鳥羽院	ごとばいん		0	0	ex-Emperor Gotoba
+語の意味	ごのいみ		0	0	meaning of a word
+五分咲き	ごぶざき		0	0	half-florescent; half-bloomed
+胡麻ダレ;胡麻だれ;胡麻タレ;胡麻たれ;胡麻垂れ	ごまダレ=胡麻ダレ;ごまだれ=胡麻だれ,胡麻垂れ;ごまタレ=胡麻タレ;ごまたれ=胡麻たれ,胡麻垂れ;ゴマダレ;ゴマタレ		0	1	sesame sauce
+御利益;ご利益	ごりやく		1	0	grace (of God); divine favour; blessing; miracle|benefit|efficacy
+悟了	ごりょう		0	0	complete comprehension
+ご両親;御両親	ごりょうしん		0	0	(somebody else's) parents; both parents
+御寮人;ご寮人	ごりょうにん		0	0	mistress; madam
+五輪マーク	ごりんマーク		0	0	five-ring Olympic emblem
+碁を打つ	ごをうつ	5	0	0	to play (a game of) go
+伍を重ねる	ごをかさねる	1	0	0	to double the ranks
+語を強める	ごをつよめる	1	0	0	to put stress on a word
+語を結ぶ	ごをむすぶ	5	0	0	to conclude one's speech
+艮下艮上	ごんかごんしょう		0	0	one of the 64 trigrams
+欣求浄土	ごんぐじょうど		0	0	seeking rebirth in the Pure Land
+叔世	しゅくせい		0	0	age of decline (of a nation)
+詔令	しょうれい		0	0	imperial edict
+織布	しょくふ		1	0	woven fabric
+柔毛	じゅうもう		0	0	soft hair|villus (intestinal)
+翔んでる	とんでる		0	0	far-out; groovy; flipped out
+比島	ひとう		0	0	the Philippines
+比日	ひにち		0	0	the Philippines and Japan
+比を見ない	ひをみない	i	0	0	unique; unrivaled; unrivalled; without parallel
+比を求める	ひをもとめる	1	0	0	to obtain the ratio
+返信用	へんしんよう		0	0	for reply
+返事を延ばす	へんじをのばす	5	0	0	to delay one's answer
+返答に詰まる	へんとうにつまる	5	0	0	to be embarrassed for a reply
+魔の海峡	まのかいきょう		0	0	dangerous strait
+柔らかみ	やわらかみ		0	0	(touch of) softness
+誤挿入	ごそうにゅう		0	0	incorrect insertion (of equipment, unit, part)
+	ガントレット;ゴーントレット		0	0	gauntlet
+	ゴッド		0	0	god (esp. the Christian God)
+語彙機能文法	ごいきのうぶんぽう		0	0	lexical-functional grammar; LFG
+語彙規則	ごいきそく		0	0	lexical rule
+語彙的	ごいてき		0	0	lexical
+語彙的コントロールの原理	ごいてきコントロールのげんり		0	0	principle of lexical control; PLC
+合理論	ごうりろん		0	0	rationalism
+顔着	がんちゃく		0	0	face plant; landing on one's face
+顔アップ	かおアップ		0	0	close-up of a face
+合同コンパ	ごうどうコンパ		0	0	joint party (e.g. by students from several colleges); combined party; mixer; two or more groups, esp. female and male students, combining for a party
+	ゴムテープ;ゴム・テープ		0	0	elastic; elastic band; insulating tape; rubberized tape
+	ゴムライニング;ゴム・ライニング		0	0	rubber lining
+織り;織	おり		4	0	weave; weaving; woven item
+ご注文	ごちゅうもん		0	0	order; request
+委託研究	いたくけんきゅう		0	0	contract research
+委託販売	いたくはんばい		0	0	consignment sale
+強姦罪	ごうかんざい		0	0	(crime of) rape; criminal assault
+極秘情報	ごくひじょうほう		0	0	classified information; top secret
+五月祭	ごがつさい		0	0	May Day; May Festival
+娯楽施設	ごらくしせつ		0	0	amusement (recreational) facilities
+語学力	ごがくりょく		1	0	language learning ability; foreign language skills; linguistic ability
+護送船団	ごそうせんだん		0	0	(armed) convoy
+合格点	ごうかくてん		0	0	passing mark; qualifying marks (score)
+合格率	ごうかくりつ		0	0	ratio of successful applicants; (examination) pass rate
+合成音	ごうせいおん		0	0	synthetic sound
+豪華船	ごうかせん		0	0	luxury liner
+豪雪地帯	ごうせつちたい		0	0	area of heavy snowfall
+達し;達示	たっし		1	0	official notice; notification
+合議体	ごうぎたい		0	0	collegiate body; collegial body; judicial panel
+欣求	ごんぐ		0	0	earnest aspiration (to go to paradise)
+五位鷺	ごいさぎ;ゴイサギ		0	1	black-crowned night heron (Nycticorax nycticorax); night heron
+御神体;ご神体	ごしんたい		0	0	shintai; object of worship believed to contain the spirit of a deity, typically housed in a shrine
+碁笥	ごけ		0	0	go-stone container
+誤爆	ごばく		1	0	bombing (shelling) the wrong target; (be killed by) friendly fire
+腔腸動物	こうちょうどうぶつ;くうちょうどうぶつ		0	0	coelenterate
+合コン	ごうコン		0	0	joint party (e.g. by students from several colleges); combined party; mixer; two or more groups, esp. female and male students, combining for a party
+酔い	よい;えい		4	0	drunkenness; intoxication|motion sickness; travel sickness
+すすり泣き;啜り泣き;歔欷き	すすりなき		0	0	sobbing; sob; weeping
+合	ごう		5	0	gō; traditional unit of volume, approx. 0.1804 litres|gō; traditional unit of area, approx 0.33 metres square|one-tenth of the way from the base to the summit of a mountain|conjunction|sum; total
+壕;濠	ごう		4	0	moat; fosse; trench; ditch|underground air-raid shelter; dugout
+痔	じ;ぢ		4	0	hemorrhoids; piles
+顔文字	かおもじ		0	0	emoticon; smiley; kaomoji
+ゴシック建築	ゴシックけんちく		0	0	Gothic architecture
+ゴム靴;ガム靴	ゴムぐつ=ゴム靴;ガムぐつ=ガム靴		0	0	rubber shoes; rubber boots; wellingtons
+ゴム糊	ゴムのり		0	0	mucilage
+ゴム植物	ゴムしょくぶつ		0	0	rubber plant; gum plant
+ゴム長	ゴムなが		0	0	rubber boots
+ゴム風船	ゴムふうせん		0	0	rubber balloon
+ゴム編み	ゴムあみ		0	0	rib stitch; ribbing (in knitting)
+ゴム輪	ゴムわ		0	0	rubber tire (tyre)
+ゴム鞠;ゴム毬	ゴムまり		0	1	rubber ball
+委託売買	いたくばいばい		0	0	consignment sales and purchase
+委託保証金	いたくほしょうきん		0	0	margin money
+委任統治	いにんとうち		1	0	mandate
+委任立法	いにんりっぽう		0	0	delegated legislation
+五女	ごじょ		0	0	fifth daughter
+五男	ごなん		0	0	fifth son
+極太	ごくぶと		0	0	very thick; something extremely thick|thick, heavy thread
+五明後日	ごあさって		0	0	four days from now (five days in some places)
+ゴミ捨て場;ごみ捨て場;塵捨て場	ゴミすてば=ゴミ捨て場;ごみすてば=ごみ捨て場,塵捨て場		0	0	garbage dump; dump site
+合弁事業	ごうべんじぎょう		0	0	joint venture
+合法政府	ごうほうせいふ		0	0	legitimate government
+魔術的経済学	まじゅつてきけいざいがく		0	0	voodoo economics
+	ゴムバンド;ゴム・バンド		0	0	elastic band; rubber band
+委内瑞拉	ベネズエラ;ヴェネズエラ		0	1	Venezuela
+五本	ごほん		0	0	five (long cylindrical things)
+御都合主義者;ご都合主義者	ごつごうしゅぎしゃ		0	0	opportunist
+	こってり;ごってり		0	0	thickly; heavily; richly|severely; strongly
+ご機嫌よう;御機嫌よう	ごきげんよう		0	1	how do you do?; nice to meet you|adieu; farewell; bon voyage
+	ゴシゴシ;ごしごし		0	0	scrubbing hard; scrubbing clean
+	ごみごみ		0	0	squalid; messy
+慎ましい;虔しい	つつましい	i	0	1	modest; reserved; quiet; humble
+伍する	ごする	s	1	0	to rank with; to rank among
+織り上げる;織りあげる	おりあげる	1	0	0	to weave up into fabric
+苔生す;苔むす	こけむす	5	0	0	to become covered in moss; to be moss-covered; to have moss growing on itself; to become aged (e.g. building, stone)
+五形拳	ごけいけん		0	0	Wu Xing Fist; Five Form Fist (Dragon, Snake, Tiger, Crane, Leopard)
+	ごわす;ごわんす		0	0	(Satsuma) to be
+酔拳	すいけん		0	0	drunken boxing; styles of Chinese martial arts that imitate the movements of a drunk person
+五分の一;５分の１	ごぶんのいち		0	0	one fifth part
+協議書	きょうぎしょ		0	0	memorandum of agreement; agreement; memorandum of understanding; MOU
+体術;體術	たいじゅつ		0	0	classical form of martial art
+	ゴート		0	0	goat|Goth
+返り大関	かえりおおぜき		0	0	former ozeki-ranked wrestler returning to that rank
+返り三役	かえりさんやく		0	0	former san'yaku-ranked wrestler returning to that rank
+協会旅費	きょうかいりょひ		0	0	travel allowance paid to salaried wrestlers for tournaments held outside Tokyo
+御前掛かり	ごぜんがかり		0	0	ring entering ceremony in presence of the emperor or crown prince
+御当地相撲	ごとうちずもう		0	0	local wrestler; crowd favorite (favourite)
+五面体	ごめんたい		0	0	pentahedron
+顔がきく;顔が利く	かおがきく	5	0	0	to have a lot of influence; to have clout; to be well known
+豪腕;剛腕	ごうわん		0	0	strong arm; stout arm|ability to carry out a difficult job; capable person
+ごろりと横になる	ごろりとよこになる	5	0	0	to throw oneself down; to lie down
+	ごろっと;ごろりと		0	0	slumping; flopping down|heavily rotating
+ごみ屋;塵屋	ごみや		0	0	ragman; garbage man; garbage collector
+強情頑固	ごうじょうがんこ		0	0	headstrong; obstinate; bullheaded
+極悪非道	ごくあくひどう		0	0	inhuman; heinous; atrocious
+極楽蜻蛉	ごくらくとんぼ		0	0	happy-go-lucky fellow; an easygoing and indifferent person; a pococurante
+五風十雨	ごふうじゅうう		0	0	seasonable rains and winds; halcyon weather; halcyon times of peace
+酔眼朦朧;酔眼もうろう	すいがんもうろう		0	0	(with) one's eyes blurred from drinking; with drunken eyes; dazed by wine
+潔し	いさぎよし		0	0	pride; disdain
+返読点	へんどくてん		0	0	word-order marks used to assist reading of Chinese classics
+答弁書	とうべんしょ		0	0	written response; reply
+ごろ新聞;ゴロ新聞	ごろしんぶん=ごろ新聞;ゴロしんぶん=ゴロ新聞		0	0	racketeering newspaper; journal that demands money in return for favourable articles
+五分	ごぶん		0	0	to divide into five parts
+五分	ごふん		0	0	five minutes
+柔;和	やわ;ヤワ		0	1	soft; fragile; weak; poorly built
+顔面紅潮	がんめんこうちょう		0	0	one's face turning red; with a flush on one's face
+顔面蒼白	がんめんそうはく		0	0	one's face turning pale (ashen); the color being drained from one's face
+協心戮力	きょうしんりくりょく		0	0	combined (concerted) efforts; solidarity; joining forces (with)
+協力一致	きょうりょくいっち		0	0	combined (concerted) efforts; solidarity; joining forces (with)
+協力態勢	きょうりょくたいせい		0	0	readiness to cooperate; framework for cooperation
+豪快奔放	ごうかいほんぽう		0	0	big-hearted and free-spirited; daring and uninhibited
+剛毅果断	ごうきかだん		0	0	dauntless and decisive; with fortitude and resolution
+強情我慢	ごうじょうがまん		0	0	obstinate and self-assertive
+豪放粗野	ごうほうそや		0	0	bold and boorish
+剛勇無比	ごうゆうむひ		0	0	unparalleled for valor; unmatched for bravery
+強欲非道	ごうよくひどう		0	0	abnormally and inhumanly greedy; cruel and rapacious
+極楽極楽	ごくらくごくらく		0	0	It's absolute heaven; It's sheer bliss
+五穀豊穣;五穀豊饒	ごこくほうじょう		0	0	huge harvest (of the five grains); bumper crop; abundant crop
+五言絶句	ごごんぜっく		0	0	poem of four lines, each of five (Chinese) characters
+五言律詩	ごごんりっし		0	0	poem of eight lines, each of five (Chinese) characters
+五十知命	ごじゅうちめい		0	0	at age fifty, one comes to know the will of Heaven
+後生一生	ごしょういっしょう		0	0	extremely important or once in a lifetime (request); only once in one's lifetime
+牛頭馬頭	ごずめず		0	0	horse-headed and ox-headed demons in the Buddhist hell
+御前試合	ごぜんじあい		0	0	game (contest) held in the presence of a lord (daimyo, shogun)
+五体満足	ごたいまんぞく		0	0	with no physical defects; in perfectly good health; sound in wind and limb
+後手後手	ごてごて		0	0	behind with everything; too late; reactive
+後手必敗	ごてひっぱい		0	0	Defeat is inevitable for one who goes second; Being slow to take action inevitably leads to defeat
+ごま塩頭;胡麻塩頭;ゴマ塩頭;ごましお頭	ごましおあたま=ごま塩頭,胡麻塩頭,ごましお頭;ゴマしおあたま=ゴマ塩頭		0	0	salt and pepper hair; dark hair streaked with gray
+柔軟思考	じゅうなんしこう		0	0	a flexible way of thinking
+柔軟路線	じゅうなんろせん		0	0	(taking) a flexible approach (to)
+酔歩蹣跚	すいほまんさん		0	0	tipsy lurch; reeling (staggering) gait
+達成可能	たっせいかのう		0	0	achievable; attainable
+奔放自在	ほんぽうじざい		0	0	free and uncontrolled; behaving with abandon; freewheeling; totally uninhibited
+	ごっそり		0	0	completely; entirely; all|in large amounts; a lot
+返答次第	へんとうしだい		0	0	depending on the answer; hinging on the reply
+	ゴスロリ		0	0	Gothic Lolita (type of fashion style)
+魔女っ子;魔女子	まじょっこ=魔女っ子;まじょこ=魔女子		0	0	magical girl; young witch
+返戻金	へんれいきん		0	0	terminal bonus; lump sum when policy matures|payout on cancellation of contract
+顔射;顔謝	がんしゃ		0	0	ejaculation onto partner's face
+	ごつい;ごっつい	i	0	0	large and rough; big and tough; rugged (hands, features, etc.); hard|unrefined; rustic; boorish|extreme; excessive; tremendous; terrible
+後生だから	ごしょうだから		0	0	for mercy's sake; for the love of God; for goodness' sake
+御用繁多	ごようはんた		0	0	being busy with many things; extreme busyness due to pressure of business
+艮	ごん;こん;え		0	0	gen (one of the trigrams of the I Ching: mountain, northeast)
+	ごろつく	5	0	0	to rumble; to thunder; to roll about (people, large objects)|to wander about without a fixed workplace, home, etc.; to hang around; to loiter
+強つく	ごわつく;ゴワつく	5	0	1	to be stiff; to be starchy
+期する	きする;ごする	s	0	0	to fix (a time, date, etc.); to set|to expect; to hope for; to look forward to; to foresee|to resolve (to do); to decide upon; to prepare for; to promise
+ゴマノハグサ目	ゴマノハグサもく		0	0	Scrophulariales (order of plants)
+胡麻木	ごまぎ;ごまき;ゴマギ;ゴマキ		0	1	Siebold's arrowwood (Viburnum sieboldii)
+語例	ごれい		0	0	example of a word or phrase
+孔版印刷	こうはんいんさつ		0	0	stencil printing; mimeographic printing
+ゴブラン織り;ゴブラン織	ゴブランおり		0	0	Gobelins tapestry
+	ごにょごにょ		0	0	mumblingly; mutteringly; unintelligibly
+	ごねる	1	0	0	to grumble; to make difficulties
+御親拝;ご親拝	ごしんぱい		0	0	worship by the emperor at a shrine
+	ゴーっ		0	0	roaringly; rumblingly
+	ゴー		0	0	go (somewhere); go (signal)
+剛速球;豪速球	ごうそっきゅう		0	0	blazing fastball
+剛;豪	ごう		0	0	strong; hard; manly
+郷に入らば郷に従え	ごうにいらばごうにしたがえ		0	0	When in Rome, do as the Romans do
+御貸人	ごしにん		0	0	exported teachers during Meiji period
+誤認識	ごにんしき		0	0	misrecognition; mistaking (x for y)
+	ゴーフル		0	0	confection comprising two thin waffle-like biscuits with cream between them
+	ゴーフレット		0	0	small confection comprising two thin waffle-like biscuits with cream between them
+顔パス	かおパス		0	0	getting free admission on the strength of one's name; being let in somewhere because one is recognized
+五芒星;五紡星	ごぼうせい		0	0	pentagram (as used in divination, etc.)
+	ゴールデントライアングル;ゴールデン・トライアングル		0	0	Golden Triangle (area near the borders of Burma, Thailand and Laos)
+五音	ごいん;ごおん		0	0	pentatonic scale
+苔庭	こけにわ		0	0	moss garden
+五葉松	ごようまつ		0	0	Japanese white pine (favored for gardens and bonsai)
+五葉	ごよう		0	0	Japanese white pine (favored for gardens and bonsai); goyoumatsu
+胡麻をする;ゴマを擂る;胡麻を擂る	ごまをする=胡麻をする,胡麻を擂る;ゴマをする=ゴマを擂る	5	0	1	to butter up; to try to get on the good side of
+塔頭;塔中	たっちゅう		0	0	small Zen temple built to commemorate the death of a high priest|minor temple in the grounds of a head temple
+ごね得;ゴネ得	ごねどく=ごね得;ゴネどく=ゴネ得		0	0	getting what one wants by complaining or grumbling; profiting by holding out or taking a hard line; getting more by raising a ruckus
+御領	ごりょう		0	0	land under the control of the imperial household or the shogunate
+魔法のキノコ	まほうのキノコ		0	0	magic mushrooms
+合成加速度	ごうせいかそくど		0	0	resultant acceleration
+塵バケツ	ごみバケツ		0	0	garbage can; rubbish bucket
+答唱詩編	とうしょうしへん		0	0	responsorial psalm
+後漢	ごかん;こうかん		0	0	Later Han dynasty (China, 25-220 CE); Eastern Han dynasty|Later Han dynasty (China, 947-950 CE)
+御成敗式目	ごせいばいしきもく		0	0	Formulary of Adjudications (51-article Joei legal code)
+顔を出す;顔をだす	かおをだす	5	3	0	to turn up; to make an appearance; to put in an appearance; to drop by
+顔を売る	かおをうる	5	0	0	to make oneself known to the public; to become popular; to gain influence
+顔を貸す	かおをかす	5	0	0	to grant a person a moment
+顔を利かす	かおをきかす	5	0	0	to use one's influence
+顔を付き合わせる;顔を突き合わせる;顔をつき合わせる	かおをつきあわせる	1	0	0	to meet face to face
+顔をつなぐ;顔を繋ぐ	かおをつなぐ	5	0	0	to keep up acquaintance
+顔を直す;顔をなおす	かおをなおす	5	0	0	to touch up one's makeup
+顔を見せる	かおをみせる	1	0	0	to make an appearance
+毫光	ごうこう		0	0	light that is said to be emitted from some hair or tuft in Buddha's forehead; ray of light from the tuft of white hair (between the eyebrows)
+比較文化	ひかくぶんか		0	0	cross-cultural; comparative culture
+ゴミ袋;ごみ袋;塵袋;芥袋	ゴミぶくろ=ゴミ袋;ごみぶくろ=ごみ袋,塵袋,芥袋		0	0	garbage bag
+合字	ごうじ		0	0	ligature (writing, typography)
+織物の耳	おりもののみみ		0	0	selvedge (non-fray machined edge of fabrics); selvage
+ご令息;御令息	ごれいそく		0	0	son
+合計数	ごうけいすう		0	0	total number
+拷問等禁止条約	ごうもんとうきんしじょうやく		0	0	Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment
+魔道士;魔導師;魔導士;魔道師	まどうし		0	0	sorcerer; wizard; mage
+五本指	ごほんゆび		0	0	five-toed (socks)|top 5 (counting with fingers)
+五本指靴下	ごほんゆびくつした		0	0	five-toed socks
+五本指ソックス	ごほんゆびソックス		0	0	five-toed socks
+ゴミ分別;塵分別	ゴミぶんべつ=ゴミ分別;ごみぶんべつ=塵分別		0	0	separating rubbish (for recycling, etc.)
+奔逸	ほんいつ		0	0	running quickly; fleeing|doing as one likes
+号口	ごうぐち		0	0	regular production; present model
+互生	ごせい		0	0	alternate (esp. of leaf arrangement)
+協調関係	きょうちょうかんけい		0	0	cooperative relationship; partnership
+合意覚書	ごういおぼえがき		0	0	memorandum of agreement; memorandum of understanding; letter of intent
+返信葉書;返信はがき	へんしんはがき		0	0	return postcard
+協力合意	きょうりょくごうい		0	0	agreement to cooperate
+合理的疑い	ごうりてきうたがい		0	0	reasonable doubt
+	ゴチ;ごち		0	0	treat; banquet; feast; entertainment|thank you (for the meal); that was a delicious meal
+	ゴチる	5	0	0	to treat someone; to entertain someone
+郷鎮企業	ごうちんきぎょう		0	0	township and village enterprises (in China); TVE
+委曲を尽くす	いきょくをつくす	5	0	0	to explain or describe a situation or matter in greatest details
+ごっつん盗	ごっつんとう		0	0	stealing a car by rear-ending it lightly and having a friend jump in and drive off after the driver gets out
+顔に紅葉を散らす	かおにもみじをちらす	5	0	0	(for a woman) to blush
+御仏前	ごぶつぜん		0	0	before a Buddha or a mortuary tablet|offerings made to Buddha or placed on a mortuary tablet
+後家を立てる	ごけをたてる	1	0	0	to remain faithful to the memory of one's husband and never remarry
+ご多分にもれず;ご多分に漏れず;御多分に漏れず;ご多分に洩れず;御多分に洩れず;御多分にもれず	ごたぶんにもれず		0	0	as is usual with; in common with
+誤嚥;誤えん	ごえん		0	0	breathing in (of a foreign body, food, etc.); pulmonary aspiration; mis-swallowing; swallowing down the wrong pipe
+立て引く;達引く;立引く	たてひく	5	0	0	to compete with each other (e.g. out of pride, obstinacy, etc.)
+子鯨;子クジラ;仔鯨;仔クジラ	こくじら=子鯨,仔鯨;こクジラ=子クジラ,仔クジラ		0	0	whale calf
+ゴールデングローブ賞	ゴールデングローブしょう		0	0	Golden Globe Award; Golden Globe Awards
+比例区	ひれいく		0	0	proportionally represented constituency
+ゴミ置き場;ゴミ置場	ゴミおきば		0	0	garbage (rubbish) collection point
+強盗犯	ごうとうはん		0	0	robber
+	コテコテ;ゴテゴテ;こてこて;ごてごて		0	0	over the top|thickly; heavily; richly
+	ごっつぁん;ごっつあん		0	0	thanks
+五十日	ごとおび		0	0	days of the month ending in 5 or 0 (when payments are often due)
+ゴカイ類	ゴカイるい		0	0	bristle worm; polychaete
+顔が広い;顔がひろい	かおがひろい		0	0	well connected; well known; having a large, diverse circle of acquaintances
+返り値;返値	かえりち		0	0	return value
+委託者	いたくしゃ		0	0	consignor
+伍す	ごす	5	0	0	to rank with; to rank among
+五段活用	ごだんかつよう		0	0	godan verb conjugation
+好み	ごのみ		0	0	being fond of; having a liking for|to the liking of; favored by; popular with
+潔癖性	けっぺきしょう		0	0	obsession with cleanliness; fastidiousness
+後;后	ご		0	0	after
+極製	ごくせい		0	0	finest quality; specially made
+合口音	ごうこうおん		0	0	(of Chinese) pronunciation of kanji with a medial between the initial consonant and center vowel|(of Japanese) the long "o" vowel arising from combination of the "o" and "u" or "e" and "u" sounds
+合音	ごうおん		0	0	long "o" vowel arising from combination of the "o" and "u" or "e" and "u" sounds
+	ゴシックロリータ;ゴシック・ロリータ		0	0	Gothic Lolita (type of teenage fashion)
+	ゴシックロック;ゴシック・ロック		0	0	Gothic rock
+五夜	ごや		0	0	the fifth of these periods (approx. 3am to 5am)
+委任代理人	いにんだいりにん		0	0	authorized agent
+委付通知書	いふつうちしょ		0	0	notice of abandonment (of securities, etc.)
+委付者	いふしゃ		0	0	abandoner (in securities, etc.)
+返答書	へんとうしょ		0	0	reply letter
+合計額	ごうけいがく		0	0	total amount; aggregate sum
+達て;強って	たって		0	1	strongly hoping or requesting (of something that is difficult to be brought to fruition)
+語学学習	ごがくがくしゅう		0	0	language study; language learning
+叔父貴	おじき		0	0	uncle (younger than one's parent)
+ご恩;御恩	ごおん		0	0	(received) favor, kindness or blessing (favour)
+胡麻斑海豹	ごまふあざらし		0	1	spotted seal (Phoca largha)
+胡麻斑	ごまふ		0	0	black speckles; small black spots (like sprinkled sesame)
+柔軟剤;柔軟材	じゅうなんざい		0	0	fabric softener; fabric conditioner
+委託契約書	いたくけいやくしょ		0	0	outsourcing contract
+胡粉	ごふん		0	0	artists' chalk; white pigment; powdered calcium carbonate
+語用論	ごようろん		0	0	pragmatics
+比例税	ひれいぜい		0	0	proportional tax
+合理的期待仮説	ごうりてききたいかせつ		0	0	rational expectations hypothesis
+合理的期待形成仮説	ごうりてききたいけいせいかせつ		0	0	rational expectations hypothesis
+合成の誤謬	ごうせいのごびゅう		0	0	fallacy of composition
+強姦犯	ごうかんはん		0	0	rapist
+権兵衛	ごんべえ;ごんべい		0	0	John Doe; person of unknown name
+五色青海鸚哥	ごしきぜいがいいんこ;ごしきせいがいいんこ;ゴシキセイガイインコ		0	1	rainbow lorikeet (Trichoglossus haematodus); rainbow lory
+後家蜘蛛	ごけぐも		0	1	widow spider (of genus Latrodectus)
+芥虫;塵芥虫;歩行虫	ごみむし;ゴミムシ		0	1	ground beetle; carabid (esp. of superfamily Caraboidea, but excluding subfamily Carabinae)|Anisodactylus signatus (species of ground beetle)
+巨頭鯨	ごんどうくじら;ゴンドウクジラ		0	1	larger whales of family Delphinidae (esp. the pilot whales or blackfish)
+五大明王	ごだいみょうおう		0	0	five great wisdom kings (Acala, Kundali, Trilokavijaya, Vajrayaksa, Yamantaka)
+酔い止め	よいどめ		0	0	anti-travel sickness (medicine)
+ゴルジ装置	ゴルジそうち		0	0	Golgi apparatus; Golgi body
+ゴルジ体	ゴルジたい		0	0	Golgi body; Golgi apparatus
+	ごっくん		0	0	gulp|semen-swallowing
+非売知;比売知	ひめじ;ヒメジ		0	1	Bensasi goatfish (Upeneus japonicus)
+豪然	ごうぜん		0	0	full of strength; haughty; pompous
+五色鳥	ごしきどり;ゴシキドリ		0	1	barbet (any bird of family Capitonidae)
+腔線;腔綫	こうせん		0	0	gun rifling
+黔首	けんしゅ		0	0	the people; the masses; the public; the great unwashed
+強盗罪	ごうとうざい		0	0	(crime of) robbery
+	ゴクリ;ごくり;ごっくり;ゴックリ		0	0	gulpingly; in one gulp
+	ごくごく;ゴクゴク		0	0	in big gulps
+語素	ごそ		0	0	word root (the smallest portion of a larger word that holds meaning)
+	ゴーン		0	0	dong (of a bell or gong)
+言偏	ごんべん		0	0	kanji "word" radical at left
+委員会制度	いいんかいせいど		0	0	committee system; commission system
+	ゴーヤ;ゴーヤー;ごおや;ごおやあ		0	0	bitter melon (Momordica charantia); bitter gourd
+瞋恚;嗔恚	しんい;しんに;しんね		0	0	dosa (ill will, antipathy)|irateness; anger
+瞋;嗔	しん		0	0	dosa (ill will, antipathy)
+達磨宗	だるましゅう		0	0	confusing style of middle-age Japanese poetry
+御方便;ご方便	ごほうべん		0	0	upaya (skillful means, methods of teaching)|convenience; suitability; availability
+五明	ごみょう		0	0	the five sciences of ancient India (grammar and composition, arts and mathematics, medicine, logic, and philosophy)
+ごま豆腐;ゴマ豆腐;胡麻豆腐	ごまどうふ=ごま豆腐,胡麻豆腐;ゴマどうふ=ゴマ豆腐		0	0	crushed sesame seeds boiled in water and chilled like tofu
+	ゴルゴンゾーラ;ゴルゴンゾラ		0	0	Gorgonzola (cheese)
+	ゴナドトロピン		0	0	gonadotropin (gonadotrophin)
+胡麻鯖	ごまさば;ゴマサバ		0	1	blue mackerel (Scomber australasicus)
+五角	ごかく		0	0	pentagon
+五角錐	ごかくすい		0	0	pentagonal pyramid
+五角柱	ごかくちゅう		0	0	pentagonal prism
+ｔＲＮＡ	ティーアールエヌエー		0	0	transfer RNA; tRNA
+語群	ごぐん		0	0	group of languages (i.e. the Romance languages, considered as a subset of the Italic languages)|group of words
+語派	ごは		0	0	branch of languages (i.e. Italic languages as a subset of Indo-European languages)
+五色野路子	ごしきのじこ;ゴシキノジコ		0	1	painted bunting (Passerina ciris)
+五色鶸	ごしきひわ;ゴシキヒワ		0	1	European goldfinch (Carduelis carduelis)
+五十雀	ごじゅうから;ゴジュウカラ		0	1	Eurasian nuthatch (Sitta europaea)
+コケ植物;苔植物	コケしょくぶつ=コケ植物;こけしょくぶつ=苔植物		0	0	bryophyte (any of three groups of non-vascular land plants, incl. mosses, hornworts and liverworts)
+苔類	たいるい		0	0	liverworts; hepatics (non-vascular plants of order Marchantiophyta)
+子細ありげ;仔細ありげ	しさいありげ		0	0	seeming to be for a certain reason; seeming to indicate there are special circumstances; seeming to indicate there is more than meets the eye
+返し;反し	かえし		0	0	reversal; return|return gift; return favour (favor)|barb (on a fishing hook)|mixture of soy sauce, sugar and mirin
+ご覧の通り;ご覧のとおり	ごらんのとおり		0	0	as you see; as you can see
+	ゴールデンライオンタマリン;ゴールデン・ライオン・タマリン		0	0	golden lion tamarin (Leontopithecus rosalia)
+ゴート語	ゴートご		0	0	Gothic (language)
+	ゴートスキン		0	0	goatskin
+ゴート族	ゴートぞく		0	0	Goths; Gothic peoples
+ゴシック式	ゴシックしき		0	0	Gothic style (of art)
+ゴシック小説	ゴシックしょうせつ		0	0	gothic novel
+織豊時代	しょくほうじだい		0	0	Shokuho period (i.e. the Azuchi-Momoyama period, approx. 1568-1600 CE)
+ヒラメ筋;平目筋;比目魚筋	ヒラメきん=ヒラメ筋;ひらめきん=平目筋,比目魚筋		0	0	soleus muscle
+五蘊	ごうん		0	0	the five skandhas (the five aggregates: matter, sensation, perception, mental formations and consciousness)
+五眼	ごげん		0	0	the five eyes (physical eye, heavenly eye, wisdom eye, dharma eye and Buddha eye)
+護摩壇	ごまだん		0	0	homa-mandala (fire altar)
+遍;返	へん		0	0	number of times
+五奉行	ごぶぎょう		0	0	the five commissioners (administrative organ of feudal Japan established by Toyotomi Hideyoshi)
+五大老	ごたいろう		0	0	Council of Five Elders (committee of daimyo formed by Toyotomi Hideyoshi to rule Japan until his son Hideyori came of age)
+魔法少女	まほうしょうじょ		0	0	magical girl
+ご遠慮ください;ご遠慮下さい;御遠慮下さい;御遠慮ください	ごえんりょください		3	0	please refrain (from)
+ご褒美	ごほうび		3	0	reward; prize
+苔桃	こけもも;コケモモ		0	1	lingonberry (Vaccinium vitis-idaea); cowberry
+ごく一部;極一部	ごくいちぶ		0	0	small fraction; small proportion
+ご覧なさる;御覧なさる	ごらんなさる	5	0	0	to see; to look; to watch
+ご覧に入れる;御覧に入れる	ごらんにいれる	1	0	0	to show; to display
+ご覧になる;御覧になる;ご覧に成る;御覧に成る	ごらんになる	5	3	0	to see; to look; to watch|to try to
+委任状による代理人	いにんじょうによるだいりにん		0	0	attorney-in-fact
+孔隙率	こうげきりつ		0	0	porosity
+５００;五百;５百;五〇〇	ごひゃく;いお=五百		0	0	500; five hundred|many
+５００万;五百万;５００００００;五〇〇〇〇〇〇	ごひゃくまん;いおよろず=五百万		0	0	5,000,000; five million
+顔;容	かんばせ		0	0	face; honor (honour); dignity
+寄える;比える	よそえる	1	0	1	to compare; to liken|to use as a pretext
+類える;比える	たぐえる	1	0	0	to make (someone) accompany
+比例中項	ひれいちゅうこう		0	0	mean proportional (i.e. geometric mean)
+ゴリ押し;ごり押し	ゴリおし=ゴリ押し;ごりおし=ごり押し		0	0	pushing though; bulldozing; doing something by force; arm twisting
+五右衛門風呂	ごえもんぶろ		0	0	bath heated directly from beneath, with a floating wooden lid on which the bather sits causing it to sink
+裔	えい;こはな		0	0	descendant; scion; lineage
+ゴム手	ゴムて		0	0	rubber gloves
+五胡	ごこ		0	0	Wu Hu (five tribes that migrated into China in 300-500 CE: Xiongnu, Jie, Xianbei, Di, Qiang)
+五胡十六国	ごこじゅうろっこく		0	0	Sixteen Kingdoms (collection of sovereign states in and around China from 304 to 439 CE); Sixteen Kingdoms period
+	ゴンドワナ		0	0	Gondwana
+ゴンドワナ大陸	ゴンドワナたいりく		0	0	Gondwanaland
+	ゴルゴン;ゴルゴー		0	0	Gorgon
+孔雀鳩	くじゃくばと;クジャクバト		0	1	fantail pigeon
+五大	ごだい		0	0	the five elements (in Japanese philosophy: earth, water, fire, wind and void)|five great wisdom kings
+ご連絡申し上げます	ごれんらくもうしあげます		0	0	I am writing to you; I am (taking the liberty of) getting in touch with you
+魔族	まぞく		0	0	class of demons; demonic race; family of demons
+磔;磔刑	はりつけ;はっつけ=磔		0	0	execution by tying a victim to a post and stabbing with spears|crucifixion
+午後一;午後イチ	ごごいち=午後一;ごごイチ=午後イチ		0	0	first thing in the afternoon
+護教論	ごきょうろん		0	0	apologetics
+五等爵	ごとうしゃく		0	0	five ranks of nobility (in Japan, 1868-1946)
+五爵	ごしゃく		0	0	five ranks of nobility (in Japan, 1868-1946)
+合成ゴム	ごうせいゴム		0	0	synthetic rubber
+権現造り;権現造	ごんげんづくり		0	0	style of Shinto architecture in which the main hall and worship hall share one roof, and are connected via an intermediate passageway
+牛頭天王	ごずてんのう		0	0	Gozu Tenno (deity said to be the Indian god Gavagriva)
+五刑	ごけい		0	0	five punishments (of the ritsuryo system: light caning, severe caning, imprisonment, exile, death)
+五罪	ござい		0	0	five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)
+ご免あそばせ;御免あそばせ;ご免遊ばせ	ごめんあそばせ		0	1	I beg your pardon
+魔道書;魔導書	まどうしょ		0	0	grimoire; book of magic; book of sorcery
+魔導騎士;魔道騎士	まどうきし		0	0	knight wizard; mage knight
+五光	ごこう		0	0	the five 20-point cards (high-scoring meld)
+	ゴルフコース;ゴルフ・コース		0	0	golf course
+御座んす	ござんす;がんす;ごあんす		0	1	to be; to exist
+五代十国	ごだいじっこく		0	0	Five Dynasties and Ten Kingdoms period (China, 907-979)
+五文型	ごぶんけい		0	0	the five sentence structures (SV, SVC, SVO, SVOO, SVOC)
+ご満悦の体;ご満悦の態	ごまんえつのてい		0	0	looking satisfied; looking very pleased
+比喩表現	ひゆひょうげん		0	0	figurative expression; metaphorical expression
+語否定	ごひてい		0	0	constituent negation; word negation
+ご挨拶;御挨拶	ごあいさつ		0	0	greeting|a fine thing to say
+郷里制	ごうりせい		0	0	township-neighbourhood system (redefining the province-district-neighbourhood system, establishing 50-home townships of 2-3 neighbourhoods each; 715-740 CE)
+ご来店	ごらいてん		0	0	coming to the store
+返答に窮する	へんとうにきゅうする	s	0	0	to be embarrassed for a reply; to be at a loss for a reply
+郷	ごう		0	0	countryside; country|50-home township (comprised of 2-3 neighbourhoods)
+ｔｏ不定詞	ツーふていし		0	0	to-infinitive; full infinitive
+顔色が悪い;顔色がわるい	かおいろがわるい	i	0	0	looking pale; looking unwell
+魔睡	ますい		0	0	deep slumber (as if under a spell)
+伯父さん;叔父さん;小父さん	おじさん;オジサン;オジさん		0	1	uncle|old man; mister|manybar goatfish (Parupeneus multifasciatus)
+伯母さん;叔母さん	おばさん		0	1	aunt
+燔祭	はんさい		0	0	burnt offering (i.e. religious animal sacrifice)
+ゴミの日;ごみの日	ゴミのひ=ゴミの日;ごみのひ=ごみの日		0	0	garbage day; rubbish collection day
+苔虫	こけむし;コケムシ		0	1	moss animal (any animal of phylum Bryozoa)
+苔虫類	こけむしるい		0	1	bryozoans (animals of phylum Bryozoa)
+五智如来	ごちにょらい		0	0	five dhyani buddhas; five wisdom buddhas
+孔雀明王	くじゃくみょうおう		0	0	Mahamayuri (deity usu. depicted riding a peacock)
+ご意見箱	ごいけんばこ		0	0	suggestion box; opinion box|advisor; sounding board
+顔合わせる	かおあわせる	1	0	0	to meet; to face someone|to co-star; to appear together|to be matched; to face against
+ご立派;御立派	ごりっぱ		0	0	splendid; fine; handsome; elegant
+	ゴトゴト;ごとごと		0	0	clop clop; rumble rumble|sound of something being boiled
+五香粉	ごこうふん;ウーシャンフェン;ウーシャンフン		0	0	five-spice powder
+御前様	ごぜんさま		0	0	wife of a nobleman
+五陰盛苦	ごおんじょうく		0	0	the pain brought on by the five skandha
+比較発生学	ひかくはっせいがく		0	0	comparative embryology
+頃おい;比おい;頃;比	ころおい		0	0	time; period; days
+磔刑像	たくけいぞう;たっけいぞう		0	0	crucifix
+後七日の御修法	ごしちにちのみしほ;ごしちにちのみずほう		0	0	annual Shingon prayer ritual (January 8-14)
+後七日	ごしちにち		0	0	January 8-14
+合同会社	ごうどうかいしゃ		0	0	limited liability company; LLC; GK; company structure for small businesses, established in 2005
+	ゴーファ		0	0	gopher
+	ゴーファー		0	0	Gopher
+	ゴーペケハチロク		0	0	5x86
+ゴシック体	ゴシックたい		0	0	Gothic typeface
+協調試験法	きょうちょうしけんほう		0	0	coordinated test method
+協調的マルチタスク	きょうちょうてきマルチタスク		0	0	cooperative multitasking
+協同収集	きょうどうしゅうしゅう		0	0	co-operative acquisition
+互換テスト	ごかんテスト		0	0	compatibility test; interoperability test
+互換機	ごかんき		0	0	compatible machine
+互換性試験	ごかんせいしけん		0	0	compatibility, interoperability test
+互換製品	ごかんせいひん		0	0	interchangeable product
+語構成記憶装置	ごこうせいきおくそうち		0	0	word organized storage
+誤差拡散法	ごさかくさんほう		0	0	random dither
+誤差範囲	ごさはんい		0	0	error range
+誤差幅	ごさはば		0	0	error span
+孔パターン	こうパターン		0	0	hole pattern
+合計カウンタ	ごうけいカウンタ		0	0	sum counter
+合計機能	ごうけいきのう		0	0	total function
+合計検査	ごうけいけんさ		0	0	summation check; sum check
+合計穿孔機	ごうけいせんこうき		0	0	summary punch
+合計容量	ごうけいようりょう		0	0	total capacity
+合成モデリング変換	ごうせいモデリングへんかん		0	0	composite modelling transformation
+合成形分類体系	ごうせいがたぶんるいたいけい		0	0	synthetic classification system
+合理性検査	ごうりせいけんさ		0	0	reasonableness check
+達成のレベル	たっせいのレベル		0	0	level of performance
+比較演算子	ひかくえんざんし		0	0	relational operator; relation
+比較関係	ひかくかんけい		0	0	comparative relation
+比較器	ひかくき		0	0	comparator
+比較式	ひかくしき		0	0	comparison expression
+比較条件	ひかくじょうけん		0	0	relation condition
+比較文字	ひかくもじ		0	0	relation character
+比例に応じて	ひれいにおうじて		0	0	proportional
+返信ＩＰメッセージ表示	へんしんアイピーメッセージひょうじ		0	0	replying IP-message indication
+返信要求表示	へんしんようきゅうひょうじ		0	0	reply request indication
+返送照合	へんそうしょうごう		0	0	echo check
+返送内容エントリ	へんそうないようエントリ		0	0	returned-content entry
+魔方陣行列	まほうじんぎょうれつ		0	0	magic square (matrix)
+５００円玉;五百円玉;５百円玉	ごひゃくえんだま		0	0	500 yen coin
+号する	ごうする	s	0	0	to name; to take a second name or alias|to announce; to boast; to declare
+柔剣棒	じゅうけんぼう		0	0	jūkenbō; "body, sword and staff" techniques in martial arts
+ごく最近;極最近	ごくさいきん		0	0	very recently; in the very recent past
+誤表記	ごひょうき		0	0	mistaken way of writing something; mistaken spelling; wrong way of writing something; wrong spelling
+ご愁傷様;ご愁傷さま;御愁傷様	ごしゅうしょうさま		0	0	my condolences
+合流渠	ごうりゅうきょ		0	0	combined sewer
+委嘱状	いしょくじょう		0	0	letter of appointment (to a position)
+達す	たっす	5	0	0	to reach; to get to
+語種	ごしゅ		0	0	classification of Japanese words by their origin as Japanese, Chinese or Western
+合意年齢	ごういねんれい		0	0	age of consent
+返還義務	へんかんぎむ		0	0	obligation of restitution
+ゴミ収集車;ごみ収集車	ゴミしゅうしゅうしゃ=ゴミ収集車;ごみしゅうしゅうしゃ=ごみ収集車		0	0	waste collection vehicle; dustcart; garbage truck
+	ゴムパッキン;ゴム・パッキン		0	0	rubber seal
+合接	ごうせつ		0	0	conjunction; joint
+語間	ごかん		0	0	spacing between words
+碁敵	ごがたき		0	0	rival in (the game of) go
+御託宣	ごたくせん		0	0	oracle
+	ごたつく	5	0	0	to be confused; to be in disorder; to be chaotic; to be crowded|to have troubles; to be in a dispute; to argue; to be entangled (in a situation)
+ごった煮	ごったに		0	0	various foods cooked together; hodgepodge; hotchpotch; mulligan stew
+ご当地;御当地	ごとうち		0	0	this place; where one comes from; here
+誤文	ごぶん		0	0	ungrammatical sentence
+勤行時報係	ごんぎょうじほうがかり		0	0	muezzin
+剛体力学	ごうたいりきがく		0	0	rigid body dynamics
+後座	ござ		0	0	main performance; headliner|latter half of a formal tea ceremony (in which the tea is actually consumed)
+酔芙蓉	すいふよう		0	0	cotton rosemallow (Hibiscus mutabilis cv. Versicolor); Confederate rose
+	ごぼっ		0	0	gurgling down; being sucked into; caving in suddenly
+	ごまんと		0	0	in a great quantity; plentifully; greatly
+酔客	すいきゃく;すいかく		0	0	drunken person
+五斗米道	ごとべいどう		0	0	Way of the Five Pecks of Rice (ancient Chinese Daoist movement later known as The Way of the Celestial Masters)
+協和語	きょうわご		0	0	Manchukuo dialect
+五葷	ごくん		0	0	five pungent roots (in Buddhism or Taoism)
+五辛	ごしん		0	0	five pungent roots (in Buddhism or Taoism)
+協調介入	きょうちょうかいにゅう		0	0	coordinated intervention; joint intervention
+酔いを覚ます	よいをさます	5	0	0	to sober up
+酔いが覚める	よいがさめる	1	0	0	to sober up
+潔癖症	けっぺきしょう		0	0	fastidiousness; fussiness about cleanliness, etc.|clean-freak
+ごみ焼き炉	ごみやきろ		0	0	incinerator; refuse furnace
+比誘電率	ひゆうでんりつ		0	0	dielectric constant; relative permittivity; specific inductive capacity
+比抵抗	ひていこう		0	0	resistivity; specific resistance
+比抵抗計	ひていこうけい		0	0	resistivity meter
+ごた混ぜ	ごたまぜ		0	0	jumble; hodgepodge
+ごちゃ混ぜ	ごちゃまぜ		0	0	mess; jumble; muddle; chaos
+達率	たつりつ		0	0	coefficient; rate
+後炭	ごずみ;のちすみ		0	0	second adding of charcoal to the fire (in tea ceremony)
+柔細胞	じゅうさいぼう		0	0	parenchymal cell
+比較生理学	ひかくせいりがく		0	0	comparative physiology
+誤謬推理	ごびゅうすいり		0	0	fallacy (sometimes esp. a paralogism)
+合成酵素	ごうせいこうそ		0	0	ligase; synthase; synthetase
+柔道整復	じゅうどうせいふく		0	0	judo therapy; traditional non-surgical osteopathic tissue and bone manipulation therapy
+柔道整復術	じゅうどうせいふくじゅつ		0	0	judo therapy
+柔道整復師;柔道征服師	じゅうどうせいふくし		0	0	judo therapist
+ごみ音;ゴミ音	ごみおん=ごみ音;ゴミおん=ゴミ音		0	0	contamination noise; noise from contamination
+	ゴーダチーズ;ゴーダ・チーズ		0	0	Gouda cheese
+	ゴーダ		0	0	Gouda
+合理主義哲学	ごうりしゅぎてつがく		0	0	rationalistic philosophy
+合成数	ごうせいすう		0	0	composite number; composite quantity
+顔面骨	がんめんこつ		0	0	facial bone
+織り込み;織込み	おりこみ		0	0	weaving into; incorporation; factoring in
+織り込み済み	おりこみずみ		0	0	taking something into consideration; making allowances; discounting
+魔法のじゅうたん;魔法の絨毯	まほうのじゅうたん		0	0	magic carpet; flying carpet
+顔認証	かおにんしょう		0	0	authentication by facial recognition
+豪ドル	ごうドル		0	0	Australian dollar
+剛柔	ごうじゅう		0	0	hardness and softness
+語幹形成母音	ごかんけいせいぼおん		0	0	thematic; thematic vowel
+語幹形成	ごかんけいせい		0	0	formed from a stem
+五加;五加木	うこぎ;ごか;ウコギ		0	1	fiveleaf aralia (Acanthopanax sieboldianus)
+後梁	こうりょう;ごりょう		0	0	Later Liang Dynasty (China, 907-923)
+五代	ごだい		0	0	Five Dynasties (China, 907-979)
+後唐	こうとう;ごとう		0	0	Later Tang dynasty (China, 923-937); Later T'ang dynasty
+後晋	こうしん;ごしん		0	0	Later Jin dynasty (China, 936-947); Later Chin dynasty
+後周	こうしゅう;ごしゅう		0	0	Later Zhou dynasty (China, 951-960); Later Chou dynasty
+拷問禁止条約	ごうもんきんしじょうやく		0	0	United Nations Convention Against Torture (1987)
+磔柱	はりつけばしら;はっつけばしら;たくちゅう;はりき		0	0	cross (used in a crucifixion)
+	ごしゃごしゃ		0	0	jumbled; disarrayed; messy
+	ゴリゴリ;ごりごり		0	0	with a scraping sound; with a grating sound; with a scratching sound|with force; hard; vigorously|forcibly (carry out); forcefully; in a pushy manner|hard (e.g. food); stiff (e.g. clothing)|inflexible; uncompromising; dyed-in-the-wool
+ご一緒;御一緒	ごいっしょ		0	0	going together
+くさび石;楔石	くさびいし		0	0	keystone|sphene
+楔状	けつじょう		0	0	wedge-shaped; cuneate; cuneiform
+楔状骨	けつじょうこつ;せつじょうこつ		0	0	cuneiform (bones)|sphenoid (bone)
+比較行動学	ひかくこうどうがく		0	0	ethology
+合皮	ごうひ		0	0	synthetic leather
+孔雀羊歯	くじゃくしだ;クジャクシダ		0	1	northern maidenhair (Adiantum pedatum)
+孔雀草	くじゃくそう;クジャクソウ		0	1	marigold (esp. the French marigold, Tagetes patula)|plains coreopsis (Coreopsis tinctoria)|northern maidenhair (Adiantum pedatum)
+孔雀蝶	くじゃくちょう;クジャクチョウ		0	1	peacock butterfly (Inachis io); European peacock
+ゴム紐	ゴムひも		0	1	elastic; elastic cord; elastic band
+塔屋	とうや;とうおく		0	0	rooftop structure, e.g. tower, elevator machine room, etc.
+	ゴールデンレトリバー;ゴールデンレトリーバー;ゴールデン・レトリバー;ゴールデン・レトリーバー		0	0	golden retriever
+	ゴルフカート;ゴルフ・カート		0	0	golf cart
+	ゴルフボール;ゴルフ・ボール		0	0	golf ball
+達	だち;ダチ		0	1	friend
+語学的	ごがくてき		0	0	linguistic
+五月革命	ごがつかくめい		0	0	events of May 1968 (strikes, protests and riots in France)
+	ゴーストダンス;ゴースト・ダンス		0	0	ghost dance
+	ゴールデンルール;ゴールデン・ルール		0	0	golden rule
+	ゴルフパンツ;ゴルフ・パンツ		0	0	golf pants
+織り交ぜる;織交ぜる	おりまぜる	1	0	0	to weave together; to interweave; to intermingle
+	ゴーズ;ゴース		0	0	gauze
+	ゴールエリア;ゴール・エリア		0	0	goal area
+	ゴールドディスク;ゴールド・ディスク		0	0	gold disc (awarded to a musician); gold record
+	ゴアードスカート;ゴアスカート;ゴアード・スカート;ゴア・スカート		0	0	gored skirt
+	ゴージ		0	0	gouge (tool)
+	ゴールデンモンキー;ゴールデン・モンキー		0	0	golden monkey
+	ゴーイングマイウェイ;ゴーイングマイウエー;ゴーイング・マイ・ウェイ;ゴーイング・マイ・ウエー		0	0	going my way
+	ゴーイングコンサーン;ゴーイング・コンサーン		0	0	going concern
+柔組織	じゅうそしき		0	0	parenchyma
+比較法学	ひかくほうがく		0	0	comparative law
+語彙論	ごいろん		0	0	lexicology
+	ごんごん		0	0	bang; clang
+御霊会	ごりょうえ		0	0	ceremony to appease evil gods and the spirits of the dead
+午前零時	ごぜんれいじ		0	0	midnight; 12am
+魔乳	まにゅう		0	0	witch's milk (milk secreted by some neonates)
+後世方	ごせいほう;こうせいほう;ごせほう		0	0	Edo-period school of Chinese medicine based on post-Jin and Yuan teachings
+御明かし;御灯;御灯明	みあかし;ごとう=御灯;みとう=御灯		0	0	lighted lamp (or candle, etc.) provided as a religious offering
+	ゴンパ		0	0	gompa (Tibetan Buddhist ecclesiastical building)
+御形;五形	ごぎょう;おぎょう=御形;ゴギョウ;オギョウ		0	1	Jersey cudweed (species of cottonweed, Gnaphalium affine)
+合巻	ごうかん		0	0	type of picture book popular in the late Edo period
+強盗幇助;強盗ほう助	ごうとうほうじょ		0	0	aiding and abetting a robbery
+	ゴツンゴツン;ごつんごつん		0	0	thumping; banging
+後手に回る;後手にまわる	ごてにまわる	5	0	0	to be forestalled; to fall behind; to be one step behind
+郷に入れば郷に従え	ごうにいればごうにしたがえ		0	0	when in Rome, do as the Romans do
+五叉路;５叉路	ごさろ		0	0	five-forked road; five-road junction
+返金口	へんきんぐち		0	0	coin return slot; change slot
+強姦魔	ごうかんま		0	0	rapist; rape fiend
+酔いつぶす;酔い潰す	よいつぶす	5	0	0	to drink someone down; to drink someone under the table
+委員会設置会社	いいんかいせっちかいしゃ		0	0	company with a committee governance structure (e.g. auditing, appointment, compensation)
+極秘任務	ごくひにんむ		0	0	top secret mission
+語彙素	ごいそ		0	0	lexeme
+	キンリンサザナミハギ;ゴールドリングサージョンフィッシュ;ゴールドリング・ブリストルトゥース;ゴールドリングブリストルトゥース		0	0	spotted surgeonfish (Ctenochaetus strigosus, species of bristletooth tang found in Hawaii, Johnston Island, and Australia); goldring surgeonfish; goldring bristletooth
+	ハワイアンクリーナーラス;レインボークリーナーラス;ゴールデンクリーナーラス;ハワイクリーナーラス		0	0	Hawaiian cleaner wrasse (Labroides phthirophagus); rainbow cleaner wrasse; golden cleaner wrasse
+達士	たっし		0	0	expert; skilled hand; master
+酔象	すいぞう		0	0	drunken elephant piece, used in some variants of shogi
+魔剣	まけん		0	0	magic sword; cursed sword
+五箇年;五カ年;五ヵ年;五ヶ年;五か年;五ケ年;５箇年;５カ年;５ヵ年;５ヶ年;５か年;５ケ年	ごかねん		0	0	quinquennial; recurring every five years
+ご機嫌いかがですか	ごきげんいかがですか		0	1	How are you?
+協治	きょうち		0	0	participatory government; participatory management; collaborative governance
+ご参考まで	ごさんこうまで		0	0	for your reference; FYR; for your information; FYI
+御来迎	ごらいごう		0	0	Brocken spectre; Brocken bow
+御紋	ごもん		0	0	crest of a noble family
+	ゴマウツボ		0	0	yellow margin moray eel (Gymnothorax flavimarginatus)
+胡麻蝶蝶魚;胡麻蝶々魚	ごまちょうちょううお;ゴマチョウチョウウオ		0	1	speckled butterflyfish (Chaetodon citrinellus, species of the Indo-Pacific); citron butterflyfish
+	ゴールデンバタフライフィッシュ;ブラックチークバタフライフィッシュ		0	0	bluecheek butterflyfish (Chaetodon semilarvatus); addis butterflyfish; golden butterflyfish; redlined butterflyfish
+	ゴマアイゴ;オレンジスポッティド・スパインフット;オレンジスポッティドスパインフット		0	0	goldlined spinefoot (Siganus guttatus, species of Eastern Indian Ocean and Western Pacific rabbitfish); orange-spotted spinefoot
+	ブチアイゴ;ゴールドスポッティド・スパインフット;ゴールドスポッティドスパインフット		0	0	goldspotted spinefoot (Siganus punctatus, species of Western Pacific rabbitfish); gold-spotted rabbitfish
+	ゴールデンラインドスパインフット;ゴールデンラインドラビットフィッシュ;ゴールデンラインド・スパインフット;ゴールデンラインド・ラビットフィッシュ		0	0	golden-lined spinefoot (Siganus lineatus, species of Indo-West Pacific rabbitfish); goldlined rabbitfish
+	ゴールデンストライプトバタフライフィッシュ;サンバーストバタフライフィッシュ		0	0	golden butterflyfish (Chaetodon aureofasciatus)
+	ゴマフキンチャクフグ		0	0	spider-eye puffer (Canthigaster amboinensis); ambon toby
+	ゴールドテールエンジェルフィッシュ;イアースポットエンジェルフィッシュ;クリスルス		0	0	goldtail angelfish (Pomacanthus chrysurus); earspot angelfish
+	ゴールデンスポッティドエンジェルフィッシュ;ゴールドフレークエンジェルフィッシュ		0	0	goldspotted angelfish (Apolemichthys xanthopunctatus)
+反閇;返閉;反陪	へんばい		0	0	ceremony performed by a sorcerer to protect a noble setting out on a trip|dance steps inspired by this ceremony
+詔命	しょうめい		0	0	imperial command
+	ゴールデングレゴリー;ゴールデン・グレゴリー		0	0	golden gregory (Stegastes aureus)
+極超音速	ごくちょうおんそく		0	0	hypersonic (speed)
+顔認識	かおにんしき		0	0	facial recognition
+顔画像	かおがぞう		0	0	facial image
+	ゴマハギ		0	0	twotone tang (Zebrasoma scopas, species of Indo-Pacific tang)
+	ゴマニザ		0	0	whitespotted surgeonfish (Acanthurus guttatus, Indo-Pacific species of tang)
+	ゴーリー		0	0	goalie; goalkeeper
+	ゴマフトラザメ		0	0	boa catshark (Scyliorhinus boa, species from the Caribbean and Gulf of Mexico)
+共	ごと;ぐち		0	1	including...; with ...; inclusive of; ...and all
+ゴミ漁り	ゴミあさり		0	0	picking through garbage; dumpster diving; scavenging rubbish
+	ゴマテングハギモドキ		0	0	spotted unicornfish (Naso maculatus, species of Pacific tang found from Japan and Lord Howe Island to Hawaii)
+後日物語	ごじつものがたり		0	0	sequel
+鮴	ごり;ゴリ		0	1	fish of the genus Rhinogobius|dusky tripletooth goby (Tridentiger obscurus)|common freshwater goby (Gymnogobius urotaenia)|Japanese fluvial sculpin (fish, Cottus pollux)
+５０円玉;五十円玉	ごじゅうえんだま		0	0	50 yen coin
+比較解剖学	ひかくかいぼうがく		0	0	comparative anatomy
+	ゴライアスバードイーター;ゴライアス・バード・イーター		0	0	Goliath birdeater (Theraphosa blondi, a large species of tarantula)
+御神燈;御神灯;ご神灯;ご神燈	ごしんとう;ごじんとう		0	0	light used as a religious offering|paper lantern (hung up near the door of performers and geishas)
+護身刀	ごしんとう		0	0	sword used for self-defense
+ゴム弾	ゴムだん		0	0	rubber bullet
+ゴム状	ゴムじょう		0	0	elastomer|gummy; rubbery; elastomeric
+ゴム腫	ゴムしゅ		0	0	gumma
+魔器	まき		0	0	magical focus; magical foci
+楔子	けっし		0	0	wedge; lynchpin; cotter
+娯楽雑誌	ごらくざっし		0	0	magazine for amusement; entertainment magazine
+	ごとり		0	0	thump; clang; clank
+五黄	ごおう		0	0	fifth of nine traditional astrological signs (corresponding to Saturn and central)
+子鳩;仔鳩	こばと		0	0	squab; young pigeon|pigeon meat
+強盗団	ごうとうだん		0	0	band of robbers; gang of thieves
+獄;人屋;囚獄	ごく=獄;ひとや		0	0	jail; gaol; prison
+比定	ひてい		0	0	hypothesis (formed by comparison with other similar objects); identification
+小猿;子猿;子ザル;子ざる;仔猿	こざる=小猿,子猿,子ざる,仔猿;こザル=子ザル		0	0	baby monkey|small monkey
+五線記譜法	ごせんきふほう		0	0	five-line musical notation; Western musical notation based on the five-line staff
+五時教	ごじきょう		0	0	division of the Buddha's 50-year teachings into five periods (theory of the Tendai sect)
+五時八教	ごじはっきょう		0	0	division of the Buddha's 50-year teachings into five time periods and eight categories (theory of the Tendai sect)
+五味	ごみ		0	0	five flavors (sweet, salty, spicy, sour, bitter); five palates; five tastes|five flavors (milk at various stages of making ghee: fresh milk, cream, curdled milk, butter, and ghee); the five periods of the Buddha's teachings
+語呂のよさ;語呂の良さ	ごろのよさ		0	0	euphony
+顔を曇らす	かおをくもらす	5	0	0	to darken one's face; to assume a gloomy look
+強情を張る	ごうじょうをはる	5	0	0	to insist on; to persist in; to be obstinate
+御用部屋	ごようべや		0	0	room in Edo castle where the shogun's council of elders attended to governmental affairs
+強情っ張り;強情っぱり;強情張;剛情張	ごうじょうっぱり		0	0	stubborn person; obstinate person; stubbornness; obstinacy
+	ゴールデンハムスター;ゴールデン・ハムスター		0	0	golden hamster (Mesocricetus auratus); Syrian hamster
+午飯	ごはん		0	0	lunch
+御免を蒙る	ごめんをこうむる	5	0	0	to receive permission|to leave (with someone's permission); to retire|to refuse; to beg off doing
+御膳;ご膳	ごぜん		0	0	meal|Emperor's meal; meal of a noble|high-quality (of a food or drink); premium
+五摂家	ごせっけ		0	0	the five regent houses; five families of the Fujiwara clan (Konoe, Kujo, Nijo, Ichijo, and Takatsukasa) entrusted as imperial regents and advisors starting in the Kamakura period
+ゴール朝;グール朝	ゴールちょう=ゴール朝;グールちょう=グール朝		0	0	Ghurid Dynasty (of south Asia, approx. 1148-1215 CE)
+	ゴホン;ごほん;コホン;こほん		0	0	cough; ahem
+ご本;御本	ごほん		0	0	book
+潔しとせず	いさぎよしとせず		0	0	find it against one's conscience (to do); too proud (to do)
+後夜	ごや		0	0	period from midnight until the early morning|around 4am
+ゴム草履	ゴムぞうり		0	1	rubber thongs; rubber flip-flops
+如;若	ごと=如;こと=如;もころ		0	0	like; similar to; same as
+向拝;御拝	ごはい;こうはい=向拝		0	0	pent roof built atop the stairs of a shrine or temple
+返し針	かえしばり		0	0	back stitch; backstitch
+五次方程式	ごじほうていしき		0	0	quintic equation
+語中音	ごちゅうおん		0	0	medial (in phonics)
+牛黄	ごおう		0	0	calculus bovis; ox bezoar; cattle gallstone
+鍔音	つばおと		0	0	sound when stopping the blade of a sword with the guard
+魔術団	まじゅつだん		0	0	troupe of magicians
+顔立て	かおだて		0	0	looks; features
+御斎会	ごさいえ;みさいえ		0	0	imperial event at which high monks recited the Golden Light Sutra to pray for national security and good harvests (held annually at the palace from the 8th to the 14th of the first lunar month, between the Nara and Muromachi periods)
+Ｔ;ｔ	ティー		0	0	T; t|ton; tonne|(airport) terminal|nth year in the Taishō era (1912.7.30-1926.12.25)
+五舎	ごしゃ		0	0	five residences for court ladies (in the inner Heian Palace)
+顔を揃える;顔をそろえる	かおをそろえる	1	0	0	to be in complete attendance
+合成者	ごうせいしゃ		0	0	synthesist
+互酬性	ごしゅうせい		0	0	reciprocity
+互酬	ごしゅう		0	0	reciprocity
+腔腸	こうちょう		0	0	coelenteron
+柔い	やわい;やっこい	i	0	0	soft|weak
+語源説	ごげんせつ		0	0	etymological theory; etymology
+後仏	ごぶつ		0	0	Maitreya (buddha appearing 5.67 billion years after the death of Gautama)
+御用人	ごようにん		0	0	manager; steward; person next in rank to the chief retainer and in charge of general management and accounting in a samurai family (Edo period)
+孔夫子	こうふうし		0	0	Confucius
+御流神道	ごりゅうしんとう		0	0	Goryū Shinto (sect of amalgamated Shinto)
+極微小地震	ごくびしょうじしん		0	0	ultra-microearthquake
+胡麻斑玉貝	ごまふたまがい;ゴマフタマガイ		0	1	tiger moon shell (Natica tigrina)
+魔法杖	まほうづえ		0	0	magic wand
+魔法の杖	まほうのつえ		0	0	magic wand
+事	ごと		0	0	nominalizing suffix|pretending to ...; playing make-believe ...
+返詞	へんし		0	0	reply
+ごく僅か;極僅か	ごくわずか		0	1	derisory; negligible; minimal; nominal
+答案用紙	とうあんようし		0	0	answer sheet; blank answer paper; examination paper; test paper
+五七日	ごしちにち		0	0	35th day after a person's death
+五七	ごしち		0	0	five and seven|35th day after a person's death
+五七桐;五七の桐	ごしちのきり		0	0	paulownia crest (three leaves with seven blossoms on the center lead and five blossoms on each side leaf)
+五七調	ごしちちょう		0	0	five and seven-syllable meter
+御三卿;ご三卿	ごさんきょう		0	0	three secondary Tokugawa branch families (Tayasu, Shimizu, and Hitotsubashi)
+畔唐菜;畔冬菜	あぜとうな;アゼトウナ		0	1	Crepidiastrum keiskeanum (species of plant in the daisy family)
+魔法円	まほうえん		0	0	magic circle
+比良おろし;比良颪	ひらおろし		0	0	strong local wind blowing around the Hira mountains in Shiga prefecture (sinks boats on the lake and stops trains of the Kosei Line)
+顔面筋	がんめんきん		0	0	facial muscle
+顔面神経	がんめんしんけい		0	0	facial nerve
+	ゴムホース;ゴム・ホース		0	0	rubber hose
+酔わせる	よわせる	1	0	0	to get (someone) drunk; to inebriate; to intoxicate|to charm; to enchant
+酔わす	よわす	5	0	0	to get (someone) drunk; to inebriate; to intoxicate|to charm; to enchant
+返り;反り	かえり		0	0	turning over; flipping over|reply; response|marks written alongside characters in a classical Chinese text to indicate their ordering when read in Japanese|lapel
+胡麻紋殻	ごまもんがら;ゴマモンガラ		0	1	titan triggerfish (Balistoides viridescens); giant triggerfish; moustache triggerfish
+胡麻笛鯛	ごまふえだい;ゴマフエダイ		0	1	mangrove jack (Lutjanus argentimaculatus); mangrove red snapper
+極楽鯊	ごくらくはぜ;ゴクラクハゼ		0	1	barcheek goby (Rhinogobius giurinus)
+権瑞	ごんずい;ゴンズイ		0	0	striped eel catfish (Plotosus lineatus)
+権萃	ごんずい;ゴンズイ		0	1	Euscaphis japonica (species of tree)
+達磨鮫	だるまざめ;ダルマザメ		0	1	cookie-cutter shark (Isistius brasiliensis); cigar shark
+柔よく剛を制す;柔能く剛を制す	じゅうよくごうをせいす		0	0	soft and fair goes far; willows are weak, yet they bind other wood
+柔婉	じゅうえん		0	0	simple; plain; honest; unaffected
+達成感	たっせいかん		0	0	sense of accomplishment
+互恵的利他主義	ごけいてきりたしゅぎ		0	0	reciprocal altruism
+強飯	ごうはん		0	0	event in which someone is forced to eat a large quantity of rice (e.g. the April 2 Shugendō ceremony at Nikko's Rinnōji temple)
+魔女裁判	まじょさいばん		0	0	witch trial
+ゴム箆	ゴムべら;ゴムベラ		0	1	rubber spatula
+牛蒡薊	ごぼうあざみ;ゴボウアザミ		0	1	Cirsium dipsacolepis (perennial plant of the thistle family)
+ごみ処理;ゴミ処理	ごみしょり=ごみ処理;ゴミしょり=ゴミ処理		0	0	garbage disposal; refuse disposal; waste treatment
+極秘事項	ごくひじこう		0	0	closely-guarded secret; top secret
+比例代表	ひれいだいひょう		0	0	proportional representation
+	ゴシックホラー;ゴシック・ホラー		0	0	gothic horror
+護民官	ごみんかん		0	0	tribune
+誤飲	ごいん		0	0	accidental ingestion; swallowing something by mistake
+鯔;名吉	いな=鯔;なよし		0	0	young striped mullet
+鯔;鮱	とど		0	1	adult striped mullet|in the end; after all is said and done
+柔らかさ;軟らかさ	やわらかさ		0	0	softness; tenderness
+返し技	かえしわざ		0	0	counterattack (kendo, judo, etc.); reversal technique
+胡麻和え;ごま和え;ゴマ和え;胡麻あえ;胡麻韲え	ごまあえ=胡麻和え,ごま和え,胡麻あえ,胡麻韲え;ゴマあえ=ゴマ和え		0	0	dish dressed with sesame sauce
+	ごそり		0	0	rustling sound; rummaging sound
+返却口	へんきゃくぐち		0	0	return slot (for coins in a vending machine); drop-off point (for dirty dishes at a restaurant)
+五門禅;五門禪	ごもんぜん		0	0	five approaches to meditation; five objects of meditation
+伯父御;叔父御	おじご		0	0	uncle
+護衛駆逐艦	ごえいくちくかん		0	0	destroyer escort
+委託生産	いたくせいさん		0	0	consignment production
+強盗事件	ごうとうじけん		0	0	robbery; robbery case; burglary
+	ゴムマスク;ゴム・マスク		0	0	rubber mask
+御飯粒;ご飯粒	ごはんつぶ		0	0	grain of boiled rice
+ご愛嬌;ご愛敬;御愛嬌;御愛敬;ご愛きょう	ごあいきょう		0	0	entertainment; amusement; fun
+五目そば;五目蕎麦	ごもくそば		0	0	soba with various vegetables, seafood, and meat
+語序	ごじょ		0	0	word order
+答えを出す	こたえをだす	5	0	0	to give an answer; to find an answer to a question; to work out a solution
+誤称	ごしょう		0	0	misnomer; misnaming
+語彙統計学	ごいとうけいがく		0	0	lexicostatistics
+魔法薬	まほうやく		0	0	magic potion
+顔見世狂言	かおみせきょうげん		0	0	December kabuki performance at Kyoto's Minamiza Theater in which all famous actors perform
+比良八講	ひらはっこう		0	0	Buddhist service centred around the Lotus Sutra held over four days in Shiga Prefecture, starting from the 24th day of the second month of the lunisolar calendar
+比良八荒	ひらはっこう		0	0	cold wind blowing at Lake Biwa around the 24th day of the second month of the lunisolar calendar
+協力関係	きょうりょくかんけい		0	0	cooperative relation; cooperative relationship; collaborative relationships; cooperative structure
+護法善神	ごほうぜんじん		0	0	benevolent deities who protect the dharma
+合成石油	ごうせいせきゆ		0	0	synthetic petroleum
+獄囚	ごくしゅう		0	0	prisoner
+獄所	ごくしょ;ごくそ		0	0	prison
+漉油;漉し油;金漆	こしあぶら;ごんぜつ=金漆;コシアブラ		0	1	Acanthopanax sciadophylloides (species of flowering plant related to the aralias)
+腔	こう		0	0	cavity
+語彙表	ごいひょう		0	0	vocabulary list
+碁盤目状	ごばんめじょう		0	0	tessellated; grid-shaped; grid-like
+碁盤目	ごばんめ		0	0	square (on a go board); grid
+極味	ごくみ		0	0	great flavor; great taste
+	ごてごてしい	i	0	0	over-the-top; thick; rich; heavy
+５５年体制	ごじゅうごねんたいせい		0	0	1955 System; Japanese political alignment with the LDP in government and the JSP in opposition, which lasted until 1993
+合判;合い判;相判	あいはん;ごうはん=合判;あいばん		0	0	official seal; verification seal; affixing a seal to an official document|making a joint signature or seal
+合成戦略	ごうせいせんりゃく		0	0	synthesis strategy
+合器蔓;合子草;御器蔓	ごきづる;ゴキヅル		0	1	Actinostemma lobatum (plant of the family Cucurbitaceae)
+誤食	ごしょく		0	0	accidental ingestion
+５秒ルール	ごびょうルール		0	0	five-second rule
+ごみ処理施設	ごみしょりしせつ		0	0	garbage disposal plant; refuse disposal facility; waste treatment plant
+比内鶏;比内鳥	ひないどり		0	0	breed of chicken native to Akita Prefecture
+比内地鳥;比内地鶏	ひないじどり		0	0	cross between Hinai-dori and Rhode Island Red chickens
+織り交ざる;織り混ざる	おりまざる	5	0	0	to interlace; to interweave
+五念門	ごねんもん		0	0	five gates of mindfulness: worship, praise, vows, observation, prayers for the dead
+答え合わせ	こたえあわせ		0	0	checking answers (e.g. to homework problems); verifying one's answers
+午蹄中目	ごていちゅうもく		0	0	Meridiungulata; extinct clade of South American ungulates
+胡麻味噌;ごま味噌;ゴマ味噌;胡麻みそ	ごまみそ=胡麻味噌,ごま味噌,胡麻みそ;ゴマみそ=ゴマ味噌		0	0	paste of miso, ground toasted sesame seeds, mirin, etc.
+だるまさんが転んだ;達磨さんがころんだ;達磨さんが転んだ	だるまさんがころんだ		0	1	children's game similar to Statues or Red Light Green Light; Bodhidharma fell down
+五族協和;五族共和	ごぞくきょうわ		0	0	five races under one union; founding principle of the Republic of China (Han, Manchurians, Mongolians, Hui, Tibetans)|harmony of the five races; official policy of Manchukuo (Manchurians, Han, Mongolians, Koreans, Japanese)
+	ゴールデンマンガベイ;ゴールデン・マンガベイ		0	0	golden-bellied mangabey (Cercocebus chrysogaster)
+柔らない;軟らない	やわらない	i	0	1	soft; tender; limp
+柔ら;軟ら;和ら;柔	やわら		0	0	judo; jujutsu
+誤使用	ごしよう		0	0	improper use; wrong use; misuse; mishandling
+胡麻酢	ごまず		0	0	sesame vinegar
+ゴム印	ゴムいん		0	0	rubber stamp
+権兵衛が種蒔きゃ烏がほじくる;権兵衛が種まきゃ烏がほじくる;権兵衛が種まきゃカラスがほじくる	ごんべえがたねまきゃからすがほじくる=権兵衛が種蒔きゃ烏がほじくる,権兵衛が種まきゃ烏がほじくる;ごんべえがたねまきゃカラスがほじくる=権兵衛が種まきゃカラスがほじくる		0	0	spoiling someone's work; useless effort; labouring in vain; if a peasant sows seeds, the crows will dig them up
+五文字	ごもじ		0	0	five letters; five signs|first five syllables of a waka or haiku
+顔変わり;顔変り	かおがわり		0	0	change of facial appearance; change of face
+ｔ検定	ティーけんてい		0	0	t-test
+語形成	ごけいせい		0	0	word formation
+五体投地	ごたいとうち		0	0	prostration; placing knees, hands and forehead on the ground to show utmost respect
+くじゃく座;孔雀座	くじゃくざ		0	0	Pavo (constellation); the Peacock
+比較優位	ひかくゆうい		0	0	comparative advantage
+五具足	ごぐそく		0	0	five implements placed in front of a Buddhist altar: two candlesticks, two vases (usu. containing flowers made of gilded copper) and one incense burner
+護身用	ごしんよう		0	0	(for) self-defense; (for) self-protection
+合目的的	ごうもくてきてき		0	0	pertinent; appropriate; congruent; apt
+比量	ひりょう		0	0	comparison|Pramana; epistemology
+比量的	ひりょうてき		0	0	demonstrative; ratiocinative; based on exact thinking
+魔所;魔処	ましょ		0	0	location where a magical being resides|cursed place where disaster after disaster occurs
+護摩木	ごまぎ		0	0	homa stick; stick on which prayers are written, then ritually burnt before an idol to ask for blessings
+	ごろん		0	0	flopping (e.g. on a bed); scattering (e.g. limbs horizontally)
+御廟;ご廟	ごびょう		0	0	mausoleum|shrine|the (imperial) court
+	ゴーヤチャンプルー;ゴーヤーチャンプルー;ごおやちゃんぷるう;ごおやあちゃんぷるう		0	0	bitter melon stir-fried with pork, tofu and other vegetables
+ご意見番;御意見番	ごいけんばん		0	0	advisor; adviser (to a lord, etc.); wise counselor allowed to speak to a lord without restraint
+５Ｗ１Ｈ	ごダブリューいちエッチ		0	0	the five Ws and one H (who, what, when, where, why and how); 5W1H
+顔中;顔じゅう	かおじゅう		0	0	whole face; all over one's face
+枝神;裔神	えだがみ		0	0	enshrined deity of a subordinate shrine
+塵屑;ごみ屑	ごみくず;ゴミくず;ゴミクズ		0	1	trash; garbage; junk
+ゴキブリ目	ゴキブリもく		0	0	Blattodea; order comprising the cockroaches
+ごろごろ様;ゴロゴロ様	ごろごろさま=ごろごろ様;ゴロゴロさま=ゴロゴロ様		0	0	thunder
+姫神;比売神	ひめがみ;ひめかみ		0	0	goddess
+豪;濠	ごう		0	0	Australia
+酔いどれ	よいどれ		0	0	drunkard; drunk
+誤認逮捕	ごにんたいほ		0	0	mistaken arrest; arrest based on misidentification
+合意点	ごういてん		0	0	point of agreement; common ground; meeting ground
+塔子	ターツ		0	0	chow missing one tile
+ゴミ屋敷;ごみ屋敷	ゴミやしき=ゴミ屋敷;ごみやしき=ごみ屋敷		0	0	trash house; house overflowing with garbage from hoarding
+	ごっつ		0	0	very much; extremely; greatly
+誤	ご		0	0	mistake; error
+顔をゆがめる;顔を歪める	かおをゆがめる	1	0	0	to grimace; to make a wry face
+５円玉;五円玉	ごえんだま		0	0	5 yen coin
+	ごほごほ;ゴホゴホ		0	0	coughing; hacking cough
+合成ガス	ごうせいガス		0	0	syngas; synthesis gas
+五果;五菓	ごか		0	0	five fruits (peach, Japanese plum, apricot, jujube, Japanese chestnut)|five types of effect in cause-and-effect relationships|five effects of ignorance and formations on one's current life
+柔	じゅう		0	0	softness; gentleness; weakness
+子牛肉;仔牛肉	こうしにく		0	0	veal
+顔がほころぶ;顔が綻ぶ	かおがほころぶ	5	0	0	to break into a smile; to smile broadly; to beam
+柔らかめ;柔らか目	やわらかめ		0	0	softness; comparatively soft
+合焦	がっしょう;ごうしょう		0	0	being in focus (in photography); bringing into focus
+織り合わせる	おりあわせる	1	0	0	to interweave
+顔の道具	かおのどうぐ		0	0	facial features
+棚機つ女;棚機津女;織女	たなばたつめ		0	0	female weaver|Vega (star in the constellation Lyra); Alpha Lyrae
+比例定数	ひれいていすう		0	0	factor of proportionality; constant of proportionality
+ご親切に;御親切に	ごしんせつに		0	0	how kind of you; that's very nice of you|kindly
+	ゴッドハンド;ゴットハンド;ゴッド・ハンド;ゴット・ハンド		0	0	(person who has the) hands of God; master; virtuoso
+比較広告	ひかくこうこく		0	0	comparative advertising; advertising that compares products with those of other companies
+叔父ちゃん;伯父ちゃん;小父ちゃん	おじちゃん;おっちゃん=小父ちゃん		0	1	middle-aged man; uncle
+帰り花;返り花	かえりばな		0	0	second blooming (in a season); reflowering; reflorescence
+呉茱萸;唐薑	ごしゅゆ=呉茱萸;からはじかみ;ゴシュユ		0	1	Tetradium ruticarpum (species of deciduous trees)
+ゴム栓	ゴムせん;ゴムセン		0	0	rubber stopper; rubber plug
+	ごくっ;ゴクッ		0	0	gulp; gulping
+ゴム銃	ゴムじゅう		0	0	rubber band gun
+ゴム跳び;ゴム飛び	ゴムとび		0	0	(Chinese) jump rope; jumping over a fixed elastic rope
+ゴム段	ゴムだん		0	0	(Chinese) jump rope; jumping over a fixed elastic rope
+ご承知のように	ごしょうちのように		0	0	as you know; as you are aware
+ご承知のとおり;ご承知の通り	ごしょうちのとおり		0	0	as you are aware; as you know
+五番目物	ごばんめもの		0	0	last of the traditional set of five noh plays
+比放射能	ひほうしゃのう		0	0	specific radioactivity
+	ゴクン;ごくん		0	0	with a gulp
+ご機嫌伺い;御機嫌伺い;ご機嫌伺;御機嫌伺	ごきげんうかがい		0	0	courtesy call; courtesy visit
+	ゴミステーション;ごみステーション;ゴミ・ステーション		0	0	garbage collection point
+	ゴア		0	0	gore; triangular piece of fabric, used for making skirts, umbrellas, etc.
+語気を強める	ごきをつよめる	1	0	0	to raise one's voice; to lift one's voice; to speak emphatically
+	ゴホウラ		0	0	Sinustrombus latissimus (species of sea snail)
+伯母ちゃん;叔母ちゃん;小母ちゃん	おばちゃん		0	0	auntie; older woman
+五畿	ごき		0	0	the Five Home Provinces (Yamato, Yamashiro, Settsu, Kawachi, and Izumi)
+五畿七道	ごきしちどう		0	0	the five home provinces and seven districts of ancient Japan
+仔	こ		0	0	young (animal)
+委託料金	いたくりょうきん		0	0	commission; commission payment
+強取	ごうしゅ;きょうしゅ		0	0	seizure; plunder; robbery; taking something by force
+ご新規;御新規	ごしんき		0	0	new customer
+ご主人様;御主人様;ご主人さま	ごしゅじんさま		0	0	master|Your lordship; My lord|husband
+郷学	ごうがく;きょうがく		0	0	village school (esp. in Edo-era Japan, and ancient Korea and China)
+御前橘	ごぜんたちばな;ゴゼンタチバナ		0	1	Canadian dwarf cornel (Cornus canadensis); bunchberry dogwood; crackerberry
+五街道	ごかいどう		0	0	the Five Highways (radiating from Edo)
+	ごそっと		0	0	completely; entirely; wholly
+号令一下	ごうれいいっか		0	0	handed-down order; issued instruction; word of command
+委棄	いき		0	0	waiving (a right); waiver; renunciation|abandonment; desertion
+	ゴールデンゴール;ゴールデン・ゴール		0	0	golden goal; sudden death playoff
+顔面潮紅	がんめんちょうこう		0	0	hot flush; hot flash
+ご覧のように;ご覧の様に	ごらんのように		0	0	as you can see
+ごっこ遊び	ごっこあそび		0	0	game of make-believe; child's play; pretend play
+ご縁;御縁	ごえん		0	0	fate; chance|relationship; tie
+ごぼう抜き;牛蒡抜き	ごぼうぬき		0	0	pulling something out (in a stroke); plucking out|forcibly removing one after another (e.g. demonstrators)|overtaking multiple people (in a spurt); pulling ahead
+合胞体	ごうほうたい		0	0	syncytium; syncytia
+合意形成	ごういけいせい		0	0	consensus building
+	ゴムボート;ゴム・ボート		0	0	rubber raft; inflatable boat
+五位	ごい		0	0	fifth court rank|black-crowned night heron (Nycticorax nycticorax); night heron|five ranks; five stages
+顔が見える	かおがみえる		0	0	identifiable; personalized
+ご自愛ください;ご自愛下さい;御自愛下さい	ごじあいください		0	0	please take care of yourself; please be careful not to... (concerning one's health or well-being)
+強盗容疑者	ごうとうようぎしゃ		0	0	robbery suspect
+豆汁;豆油;呉	ご		0	0	go; soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)
+孔門の十哲	こうもんのじってつ		0	0	ten disciples of Confucius
+比較ゲノミクス	ひかくゲノミクス		0	0	comparative genomics
+誤達	ごたつ		0	0	delivery to the wrong house or person (email, postal items, etc.); false notification; mistaken notification; notifying somebody incorrectly
+応え	ごたえ		0	0	response; feeling|worth ...ing; worthwhile ...ing; satisfying to ...
+瓔珞	ようらく		0	0	personal ornament (adorned with gemstones, and usu. worn by the nobility in ancient India or adorning Buddhist statues); necklace; diadem|moulded decoration hanging from the edges of a Buddhist canopy, gables, etc.
+腰	ごし		0	0	posture; position; pose; attitude
+胡麻リグナン	ごまリグナン;ゴマリグナン		0	1	sesame lignan
+護憲派	ごけんは		0	0	advocates of protection of the Constitution; supporter of the current Constitution
+魔法数	まほうすう		0	0	magic number
+委細承知	いさいしょうち		0	0	total situation fully understood; understood; agreed
+互角勝負	ごかくしょうぶ		0	0	equal contest; close game; well-matched game; even match
+合成麻薬	ごうせいまやく		0	0	synthetic drug; synthetic narcotic; designer drug
+合成薬	ごうせいやく		0	0	synthetic drug
+後世	ごせ		0	0	the next world; afterlife; life after death
+ご当地キャラ;御当地キャラ	ごとうちキャラ		0	0	local costumed mascot character
+互恵関係	ごけいかんけい		0	0	reciprocal relationship; mutually beneficial relations; relationship with benefits to both parties
+協定憲法	きょうていけんぽう		0	0	agreed constitution (e.g. French Constitution of 1830)
+協約憲法	きょうやくけんぽう		0	0	agreed constitution (e.g. French Constitution of 1830)
+比例税率	ひれいぜいりつ		0	0	proportional tax rate
+極密	ごくみつ		0	0	absolute secrecy
+壕跡	ごうあと;ほりあと		0	0	remains of a dugout (usu. military)
+五七五	ごしちご		0	0	five-seven-five syllable verse (haiku, senryu, etc.)
+ご当地電力;御当地電力	ごとうじでんりょく		0	0	locally produced electricity
+強塩	ごうじお;ごうしお		0	0	covering in salt
+	ゴールデンルート;ゴールデン・ルート		0	0	golden route (tour)
+顔芸	かおげい		0	0	(skill of) making funny faces; facial performance
+芥	ごもく;ゴモク		0	1	trash; rubbish; garbage
+護衛空母	ごえいくうぼ		0	0	escort carrier; jeep carrier
+ご当地グルメ	ごとうちグルメ		0	0	local cuisine; local delicacy; popular food from a particular area
+	ごゆっくり		0	0	slowly; unhurriedly; without haste; leisurely
+	ゴールテンダー		0	0	goaltender (ice hockey)
+誤差分布	ごさぶんぷ		0	0	error distribution
+ｔ分布	ティーぶんぷ		0	0	t-distribution
+仔魚	しぎょ		0	0	larva of fish; larval fish
+五平餅;御幣餅;御幣餠;五平餠	ごへいもち		0	0	skewered sweet rice cakes served with soy sauce and miso
+比推力	ひすいりょく		0	0	specific impulse; specific thrust
+瓔珞蘭	ようらくらん;ヨウラクラン		0	1	Oberonia japonica (species of fairy orchid)
+合法ドラッグ	ごうほうドラッグ		0	0	legal drug; unregulated drug
+顔面騎乗	がんめんきじょう		0	0	facesitting (sex act)
+顔騎	がんき		0	0	facesitting (sex act)
+合成関数	ごうせいかんすう		0	0	composite function
+号令をかける;号令を掛ける	ごうれいをかける	1	0	0	to give a command (e.g. in a loud voice); to give an order
+顔を覗く	かおをのぞく	5	0	0	to examine someone's expression
+合格ライン	ごうかくライン		0	0	passing mark (examination); passing grade
+	ゴンベ		0	0	hawkfish (any fish of family Cirrhitidae)
+五行六信	ごぎょうろくしん		0	0	the five pillars of Islam and six articles of faith
+苔玉	こけだま		0	0	kokedama; moss ball; plant grown in a ball of soil covered in moss, held together with string
+強姦致死傷罪	ごうかんちししょうざい		0	0	(crime of) rape (or attempted rape) resulting in death or injury
+五四運動;五・四運動	ごしうんどう		0	0	May Fourth Movement (anti-imperialist student demonstration in Beijing on May 4, 1919)
+語弊がある	ごへいがある	5	0	0	to be misleading
+極たまに;極偶に;ごく偶に	ごくたまに		0	1	on rare occasions; once in a blue moon
+豪猛;剛猛	ごうもう		0	0	strongly ferocious
+呉語	ごご		0	0	Wu Chinese (language)
+御典医;御殿医	ごてんい		0	0	doctor to a shogun or daimyo (Edo period)
+魔の手	まのて		0	0	evil influence; (evil) clutches; tentacles of evil
+護拳	ごけん		0	0	guard (of a sword)
+合成生物学	ごうせいせいぶつがく		0	0	synthetic biology
+郷鎮	ごうちん		0	0	township and village enterprises (in China); TVE
+後光効果	ごこうこうか		0	0	halo effect
+	ごてつく	5	0	0	to be confused; to be in disorder; to be chaotic|to have troubles; to be in a dispute|to complain vigorously; to complain persistently
+	ごてる	1	0	0	to grumble; to complain
+達磨ストーブ	だるまストーブ;ダルマストーブ		0	0	potbelly stove
+ご案内;御案内	ごあんない		0	0	guidance; leading (the way); showing around|information; notice; notification|announcement (of one's arrival)|invitation|acquaintance; knowledge
+合計特殊出生率	ごうけいとくしゅしゅっしょうりつ		0	0	total fertility rate; TFR
+合金鉄	ごうきんてつ		0	0	ferroalloy
+合金鋼	ごうきんこう		0	0	alloy steel
+織物組織	おりものそしき		0	0	textile weave
+語中	ごちゅう		0	0	middle of a word|within a word
+返礼品	へんれいひん		0	0	thank you gift; gift given as thanks for a favor or for attending a funeral, etc.|gift sent from a locality to a tax payer as part of the "hometown tax" program
+娯遊	ごゆう		0	0	amusement; pleasure; recreation; leisure
+五本の指に入る;５本の指に入る	ごほんのゆびにはいる	5	0	0	to be among the top five; to be one of the five best
+極重悪人	ごくじゅうあくにん		0	0	utter villain; atrocious fiend; devil
+くさびを打ち込む;楔を打ち込む	くさびをうちこむ	5	0	0	to drive a wedge into (e.g. enemy defences); to wedge apart
+くさびを刺す;楔を刺す	くさびをさす	5	0	0	to make sure of
+ご馳走さん	ごちそうさん		0	1	thank you (for the meal); that was a delicious meal
+ご馳走攻め;御馳走攻め;ごちそう攻め	ごちそうぜめ		0	0	treating somebody to one delicious meal after the other
+魔の２歳児;魔の二歳児	まのにさいじ		0	0	(child in the) terrible twos
+誤警報	ごけいほう		0	0	false alarm; accidental alarm
+語彙制限本	ごいせいげんぼん		0	0	graded reader; limited-vocabulary reader
+顔バレ	かおバレ		0	0	having one's face revealed; having one's face seen
+	ゴールドファーミング;ゴールド・ファーミング		0	0	gold farming
+孔子の倒れ	くじのたおれ		0	0	even Homer nods
+合成音声	ごうせいおんせい		0	0	synthesized voice; synthesized speech
+呉牛月に喘ぐ	ごぎゅうつきにあえぐ	5	0	0	to be overanxious; to worry needlessly
+ごまめの歯軋り;鱓の歯軋り	ごまめのはぎしり		0	0	feeble anger (that one cannot act on because one is powerless); the clenching teeth of a dried sardine
+	ゴーゴーバー;ゴーゴー・バー		0	0	go-go bar
+誤送	ごそう		0	0	misdelivery; sending to the wrong place
+	ゴーラル		0	0	goral (Naemorhedus spp.)
+ゴマ粒;ごま粒;胡麻粒	ゴマつぶ=ゴマ粒;ごまつぶ=ごま粒,胡麻粒		0	0	sesame seed
+豪華客船	ごうかきゃくせん		0	0	luxury cruise ship; luxury liner
+ゴールド免許	ゴールドめんきょ		0	0	gold driver's license; driver's license awarded to drivers who haven't been in an accident in the past 5 years
+	ゴートチーズ;ゴート・チーズ		0	0	goat cheese
+魔獣	まじゅう		0	0	legendary beast; magical beast
+ごろ寝;転寝	ごろね		0	0	falling asleep (in one's clothes); lying down to nap; crashing out
+５１％攻撃;５１パーセント攻撃	ごじゅういちパーセントこうげき		0	0	51% attack (e.g. on a cryptocurrency); disruptive attack on a blockchain by majority holders of computing power
+	ゴト;ごと		0	0	cheating at pachinko (for monetary gain; through illegal tampering with the machines, etc.); scamming a pachinko parlor
+ゴト行為;ごと行為	ゴトこうい=ゴト行為;ごとこうい=ごと行為		0	0	cheating at pachinko (for monetary gain; through illegal tampering with the machines, etc.); scamming a pachinko parlor
+ゴト師;ごと師	ゴトし=ゴト師;ごとし=ごと師		0	0	pachinko swindler; pachinko scammer
+ご当地ソング	ごとうちソング		0	0	popular song containing local references (people, attractions, etc.)
+誤嚥性肺炎;誤えん性肺炎	ごえんせいはいえん		0	0	aspiration pneumonia
+呉	ご		0	0	Wu; region in China, south of the lower Yangtze|Wu; Southern Wu; kingdom in China during the Five Dynasties and Ten Kingdoms era (902 CE-937 CE)|Wu; Eastern Wu; Sun Wu; kingdom in China during the Three Kingdoms era (222 CE-280 CE)|Wu; kingdom in China during the Spring and Autumn era (11th C-473 BCE)
+	ゴムボール;ゴム・ボール		0	0	rubber ball
+ご馳走になる;御馳走になる	ごちそうになる	5	0	0	to be treated to a meal; to be given a meal
+ごみ収集;ゴミ収集	ごみしゅうしゅう=ごみ収集;ゴミしゅうしゅう=ゴミ収集		0	0	garbage collection; waste collection; rubbish collection
+期す	ごす		0	0	to expect; to hope for; to look forward to; to foresee|to resolve (to do); to decide upon; to prepare for; to promise
+魔法陣	まほうじん		0	0	summoning circle; magic circle (esp. in fictional settings)|magic square
+だるま落とし;ダルマ落とし;達磨落とし;だるま落し;ダルマ落し;達磨落し	だるまおとし=だるま落とし,達磨落とし,だるま落し,達磨落し;ダルマおとし=ダルマ落とし,ダルマ落し		0	0	daruma otoshi; toy consisting of vertically stacked wooden blocks that must be knocked away without letting the daruma doll on top fall to the ground
+ごく弱火;極弱火	ごくよわび		0	0	very low flame (cooking); lowest heat
+合弁花	ごうべんか		0	0	gamopetalous flower
+合弁花冠	ごうべんかかん		0	0	gamopetalous corolla; sympetalous corolla
+合計金額	ごうけいきんがく		0	0	total amount (of money); total sum; final sum
+強盗殺人	ごうとうさつじん		0	0	robbery and murder; murder during robbery
+強殺	ごうさつ		0	0	robbery and murder; murder during robbery
+五目ごはん;五目ご飯;五目御飯	ごもくごはん		0	0	casserole of rice, fish or meat, and vegetables
+獄則	ごくそく		0	0	prison regulations; prison rules
+ごく当たり前;極当たり前	ごくあたりまえ		0	0	absolutely normal; perfectly commonplace; taken for granted
+合筆	がっぴつ;ごうひつ		0	0	consolidation of lots; land consolidation
+ご飯論法	ごはんろんぽう		0	0	giving evasive answers by arguing over the definition of a word
+	ゴキ;ごき		0	0	cockroach
+五賢帝	ごけんてい		0	0	the Five Good Emperors (of the Roman Empire; Nerva, Trajan, Hadrian, Antoninus Pius, and Marcus Aurelius)
+磔	たく		0	0	eighth principle of the Eight Principles of Yong; stroke that falls rightwards and fattens at the bottom
+顔ファン	かおファン		0	0	(being a) fan of a person because of their looks; fan of a (person's) face
+五箇条の御誓文	ごかじょうのごせいもん		0	0	Charter Oath (of the Meiji Emperor); Five-Point Imperial Covenant; Imperial Oath of Five Articles
+比々;比比	ひひ		0	0	all; one and all; each and every one
+伯父者人;叔父者人	おじじゃひと		0	0	uncle
+午後零時	ごごれいじ		0	0	noon; 12pm
+降誕会	ごうたんえ		0	0	Buddha's Birthday (8th day of the 4th lunar month)|service (held on April 8) celebrating the birth of the Buddha.
+ご冥福をお祈りします	ごめいふくをおいのりします		0	0	may their soul rest in peace
+合成酢	ごうせいす		0	0	synthetic vinegar
+返送品	へんそうひん		0	0	returned goods
+合流注意	ごうりゅうちゅうい		0	0	(beware of) merging traffic
+合流車	ごうりゅうしゃ		0	0	merging car; car merging into a lane
+合意の上;合意のうえ	ごういのうえ		0	0	by mutual agreement; by mutual consent
+五指に入る	ごしにはいる	5	0	0	to be among the top five; to be one of the five best
+顔が売れる	かおがうれる	1	0	0	to be widely recognized; to be famous
+顔利き;顔きき	かおきき		0	0	well-known face (esp. in a particular area or among a specific group); influential person; big wheel
+５０００円券;五千円券	ごせんえんけん		0	0	5,000 yen bill
+５０００円札;五千円札	ごせんえんさつ		0	0	5,000 yen bill
+	ゴミカス		0	0	trash; piece of shit
+ゴミ処理場;ごみ処理場	ゴミしょりば=ゴミ処理場;ごみしょりば=ごみ処理場		0	0	waste-disposal facility; landfill; garbage dump
+御免被りたい;御免こうむりたい;御免蒙りたい;ご免こうむりたい;ご免被りたい;ご免蒙りたい	ごめんこうむりたい		0	0	I'm good, thanks; I'll stay out of this one
+五大陸	ごたいりく		0	0	the five continents; Asia, Africa, Europe, America and Australia; Asia, Africa, Europe, North America and South America
+ご丁寧;御丁寧	ごていねい		0	0	polite; courteous; civil|careful; close; thorough; conscientious|overly courteous; overly careful; overly thorough
+五度圏	ごどけん		0	0	circle of fifths
+五度	ごど		0	0	fifth (interval)
+	ごかし		0	0	(under the) pretense (of); (under the) guise (of)
+合同葬	ごうどうそう		0	0	group funeral; mass funeral; single funeral service held for several people
+呉汁	ごじる		0	0	gojiru; miso soup with ground soybeans
+	ごちょごちょ		0	0	(going) on and on (about trivial matters); (complaining about) this and that; trivially (chatting)
+酔い覚まし;酔い醒まし;酔いざまし	よいざまし		0	0	sobering up; method of sobering up
+酔夢	すいむ		0	0	drunken dream|relaxed contentment
+合営	ごうえい		0	0	joint ownership; joint operation
+	ゴロ;ごろ		0	0	racketeer; thug; rogue; bully
+辺;畔;辺り	ほとり		0	1	side (esp. of a waterbody); edge; bank; shore
+タオ族;達悟族	タオぞく		0	0	Yami people; Tao people
+誤字る	ごじる	5	0	0	to make a typo; to type the wrong character
+返報性の原理	へんぽうせいのげんり		0	0	norm of reciprocity
+極振り	きょくふり;きょくぶり;ごくふり;ごくぶり		0	0	min-maxing; concentrating points on a specific ability (in a video game)
+娯楽映画	ごらくえいが		0	0	entertaining movie; entertaining film
+誤導	ごどう		0	0	misleading; misdirecting; leading astray
+伍	ご		0	0	company; group; class|troop; rank; file
+期	ご		0	0	time; moment; limit|time of death; last moment
+御諚;ご諚;御定	ごじょう		0	0	lord's command
+顔出し看板	かおだしかんばん		0	0	photo stand-in; face in the hole board; face cutout stand
+顔ハメ看板	かおハメかんばん		0	0	photo stand-in; face in the hole board; face cutout stand
+顔ハメ	かおハメ		0	0	photo stand-in; face in the hole board; face cutout stand
+	ゴッドマザー		0	0	godmother
+ゴルファー保険	ゴルファーホケン		0	0	golfer insurance
+比容	ひよう		0	0	specific volume
+比体積	ひたいせき		0	0	specific volume
+合葬	がっそう;ごうそう		0	0	joint burial; group burial; burying together
+返	へん		0	0	reply; answer
+五輪塔	ごりんとう		0	0	five-part gravestone representing earth, water, fire, wind and heaven
+五衰	ごすい		0	0	five signs of the impending death of a heavenly being
+比較可能	ひかくかのう		0	0	comparable
+ゴールを決める	ゴールをきめる	1	0	0	to score a goal
+ゴルディアスの結び目;ゴルディオスの結び目	ゴルディアスのむすびめ=ゴルディアスの結び目;ゴルディオスのむすびめ=ゴルディオスの結び目		0	0	Gordian knot
+合紙	ごうし		0	0	adhering (printed) paper to a thicker paper (e.g. cardboard)
+互換モード	ごかんモード		0	0	compatibility mode
+返す刀	かえすかたな		0	0	attacking one opponent then immediately attacking another
+比較にならない	ひかくにならない	i	0	0	incomparable; cannot compare (with); beyond comparison; in another league
+返り血を浴びる;返り血をあびる	かえりちをあびる	1	0	0	to be spattered by blood from one's victim|to suffer a reaction; to receive a backlash
+酔い醒めの水下戸知らず	よいさめのみずげこしらず;えいさめのみずげこしらず		0	0	a teetotaler doesn't know (how tasty) water is when waking up after having been drunk
+楔河豚	くさびふぐ;クサビフグ		0	1	slender sunfish (Ranzania laevis); oblong sunfish
+	ごとん;ゴトン		0	0	thump; clang; clank
+５時;五時	ごじ		0	0	five o'clock
+返り梅雨	かえりづゆ		0	0	return of the rainy season; rainy season returning after a period of clear weather
+５Ｓ	ごエス		0	0	5S (workplace organization system); Sort, Set in order, Shine, Standardize, and Sustain
+五星紅旗	ごせいこうき		0	0	Five-starred Red Flag; flag of China
+極似	ごくに;ごくじ		0	0	resembling closely; being strikingly similar; bearing a strong likeness
+答電	とうでん		0	0	reply telegram; answer to a telegram|(electronic) reply message (sent by a government, head of state, etc.)
+五障	ごしょう		0	0	five hindrances (that prevent a woman from becoming a Buddha, a Brahmā, a Shakra, a devil king, or a wheel-turning king); five obstructions to women's attainment|five hindrances (that impede ascetic practices; sensory desire, ill-will, sloth and torpor, restlessness and worry, doubt)
+ご想像の通り;ご想像のとおり	ごそうぞうのとおり		0	0	as you can imagine; as you might guess
+碁に凝ると親の死に目に逢わぬ;碁に凝ると親の死に目に会わぬ	ごにこるとおやのしにめにあわぬ		0	0	if you get too absorbed when playing go, you will miss your parent's deathbed
+協賛金	きょうさんきん		0	0	financial assistance; monetary contribution; sponsorship money
+顔本	かおぼん		0	0	Facebook
+ＧｏＴｏトラベル	ゴートゥートラベル;ゴーツートラベル		0	0	Go To Travel (government subsidy encouraging domestic travel during the COVID-19 pandemic)
+五言	ごごん		0	0	Chinese poem with five characters per line
+魔鏡	まきょう		0	0	makyō; Chinese magic mirror; bronze mirror that projects a hidden sacred image when reflecting a beam of light
+語基	ごき		0	0	base
+	ゴンドラリフト;ゴンドラ・リフト		0	0	gondola lift; cable car
+合同式	ごうどうしき		0	0	congruence equation
+ＧｏＴｏイート	ゴートゥーイート;ゴーツーイート		0	0	Go To Eat (government scheme encouraging people to eat out during the COVID-19 pandemic)
+	ゴリウォーグ;ゴリウォグ		0	0	golliwog (doll)
+牛蒡積み	ごぼうづみ		0	0	stone wall construction technique, with smallest stone surfaces facing outwards; burdock piling
+顔面痙攣;顔面けいれん	がんめんけいれん		0	0	facial spasm; facial tic
+五菜	ごさい		0	0	the five vegetables (garlic chive, Japanese leek, green onion, wasabi and mame)|(meal of) five dishes
+織部焼;織部焼き	おりべやき		0	0	Oribe ware (style of Japanese pottery)
+比較宗教学	ひかくしゅうきょうがく		0	0	comparative religion
+比較神話学	ひかくしんわがく		0	0	comparative mythology
+ゴルフ場利用税	ゴルフじょうりようぜい		0	0	golf course utilization tax; golf tax
+ＧｏＴｏ	ゴートゥー;ゴーツー		0	0	Go To Travel (government subsidy encouraging domestic travel during the COVID-19 pandemic)
+御膳そば;御膳蕎麦	ごぜんそば		0	0	high-quality soba
+御膳汁粉	ごぜんじるこ		0	0	shiruko made with strained red bean paste
+魔改造	まかいぞう		0	0	extreme modification (esp. of cars or toy figurines)
+号棟	ごうとう		0	0	suffix for building numbers
+互角稽古	ごかくけいこ		0	0	training by participants of the same skill level (kendo)
+後の先	ごのせん		0	0	counterattack; striking one's opponent immediately after defending an incoming attack
+比類ない	ひるいない	i	0	0	peerless; unique; unparalleled; unchallenged
+ごみ集積所;ゴミ集積所	ごみしゅうせきじょ=ごみ集積所;ゴミしゅうせきじょ=ゴミ集積所		0	0	garbage collection site; trash disposal area
+極貧層	ごくひんそう		0	0	destitute poor class; the extremely poor; people below the poverty line
+極美品	ごくびひん		0	0	(used) item in great condition
+五逆罪	ごぎゃくざい		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)
+五逆	ごぎゃく		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)|crime of killing one's master, father, grandfather, mother, or grandmother
+五無間業	ごむけんごう		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)
+柔肉	やわにく		0	0	soft flesh (esp. in a sexual context)
+合成速度	ごうせいそくど		0	0	synthesis rate; synthetic rate
+悟達	ごたつ		0	0	attaining enlightenment
+ご機嫌取り	ごきげんとり		0	0	currying favour; being anxious to please|bootlicker
+誤入札	ごにゅうさつ		0	0	accidental bid; bid made in mistake

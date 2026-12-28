@@ -1,0 +1,776 @@
+引ったくり;引っ手繰り	ひったくり		0	1	purse snatching; handbag snatching; purse snatcher; handbag snatcher
+蔕	へた;ほぞ		0	1	calyx
+鈕;釦	ボタン		5	1	button (clothing)|push-button
+井の中の蛙大海を知らず	いのなかのかわずたいかいをしらず		0	0	the frog in the well knows nothing of the great ocean
+井桁	いげた		0	0	well curb consisting of wooden beams crossed at the ends|pattern resembling the symbol #; parallel crosses|number sign; hash
+井戸	いど		7	0	water well
+井戸屋形	いどやかた		0	0	well roof
+井戸掘り	いどほり		1	0	well digging; well digger
+井戸綱	いどづな		0	0	well rope
+井戸車	いどぐるま		0	0	well pulley
+井戸水	いどみず		1	0	well water
+井戸側	いどがわ		0	0	well curb
+井戸替え	いどがえ		0	0	well cleaning
+井戸端	いどばた		0	0	side of well
+井戸端会議	いどばたかいぎ		1	0	content-free chat; idle gossip
+井戸浚え	いどさらえ		0	0	well cleaning
+井綱	いづな		0	0	well rope
+井守;蠑螈	いもり;イモリ		0	1	newt (esp. the Japanese fire belly newt, Cynops pyrrhogaster)
+井泉	せいせん		0	0	(water) well
+井底	せいてい		0	0	well bottom; narrow place
+井筒	いづつ		1	0	well curb; well kerb|family crest design based on a square wooden well curb
+惹かれる;引かれる;魅かれる	ひかれる	1	3	0	to be charmed by; to be attracted to; to be taken with; to be drawn to
+引きちぎる;引き千切る	ひきちぎる	5	0	0	to tear off
+引き下がる;引きさがる;引下る;引き下る;引下がる	ひきさがる	5	1	0	to withdraw; to leave; to retire|to back down; to give up
+引き下げ;引下げ	ひきさげ		5	0	reduction; cut
+引き下ろす;引下ろす;引きおろす;引き降ろす	ひきおろす	5	0	0	to haul down; to drag down; to pull down; to tow off
+引き回す;引きまわす;引き廻す;引回す;引廻す	ひきまわす	5	0	0	to draw around (e.g. a curtain); to drag around|to take (someone) around; to parade around|to order about; to lead; to guide
+引き寄せる;引寄せる;引きよせる	ひきよせる	1	1	0	to draw or pull something towards oneself (e.g. chair)
+引き起こす;引きおこす;ひき起こす;引き起す;引起す;引起こす;ひき起す;惹き起こす;惹き起す	ひきおこす	5	6	0	to cause; to induce; to bring about; to provoke|to pull upright; to help up (e.g. a fallen person)
+引き去る;引去る;引きさる	ひきさる	5	0	0	to retreat; to withdraw; to deduct
+引き金を引く	ひきがねをひく	5	0	0	to pull the trigger; to squeeze the trigger
+引き継ぐ;引継ぐ;引きつぐ	ひきつぐ	5	6	0	to take over; to hand over
+引き絞る;引きしぼる;引絞る	ひきしぼる	5	0	0	to draw (a bow) to the limit|to pull tight; to squeeze tight; to clasp|to strain (voice)
+引き合う;引合う;引きあう	ひきあう	5	0	0	to pay; to be profitable|to pull against each other
+引き合わせ	ひきあわせ		0	0	introduction; meeting
+引き込む;引きこむ;ひき込む;引込む	ひきこむ	5	1	0	to pull into; to draw in; to bring in|to win over
+引き取る;引取る;引きとる	ひきとる	5	6	0	to take into one's possession; to receive; to accept; to collect|to take into one's care (e.g. person, pet); to take custody of; to adopt|to leave; to go away; to withdraw; to get out
+引きずり;引き摺り;引摺り	ひきずり		0	0	train of dress; trailing skirt|woman who doesn't work and only thinks about fashion
+引き摺り込む;引き摺りこむ;引きずり込む;引摺り込む	ひきずりこむ	5	0	0	to drag in; to pull in
+引きずる;引ずる;引き摺る;引摺る	ひきずる	5	6	0	to drag along; to pull|to force someone along|to prolong; to drag out|to influence strongly; to seduce
+引き値	ひきね		0	0	reduced price
+引き締まる;引き締る;引きしまる;引締まる	ひきしまる	5	6	0	to become tense; to be tightened; to become firm (e.g. body)
+引き当て;引当て;引当	ひきあて		1	0	mortgage; security
+引き入れる;引きいれる;引入れる	ひきいれる	1	0	0	to drag into; to pull into; to draw into|to lure inside|to win over; to entice into
+引き剥がす;引きはがす;引き剝がす	ひきはがす	5	0	0	to tear off; to rip off
+引き剥し強度	ひきはがしきょうど		0	0	peel strength (conductor from substrate)
+引き抜き;引抜き	ひきぬき		1	0	hiring from another company; recruitment; scouting; headhunting|quick costume change in kabuki (taking off outer costume)|drawing (wire, pipes, metal plate)
+引き抜く;引抜く;引きぬく	ひきぬく	5	5	0	to extract; to pull out; to draw out; to uproot|to headhunt; to lure away; to poach; to entice
+引き眉;引眉	ひきまゆ		0	0	painted eyebrows
+引き払う;引きはらう;引払う	ひきはらう	5	1	0	to vacate; to move out
+引き分け;引分け	ひきわけ		7	0	draw (in competition); tie game
+引き分ける;引分ける;引きわける	ひきわける	1	1	0	to pull apart; to separate|to draw; to tie (a game)
+引き返す;引返す;引きかえす	ひきかえす	5	6	0	to turn back; to go back; to come back; to return
+引き放つ;引きはなつ	ひきはなつ	5	0	0	to pull apart
+引き幕;引幕	ひきまく		0	0	draw curtain; stage curtain
+引き綿	ひきわた		0	0	floss silk
+引き戻す;引戻す;引きもどす	ひきもどす	5	6	0	to bring back; to restore
+引き離す;引離す;引きはなす	ひきはなす	5	6	0	to pull apart; to separate|to have a lead over; to pull ahead of; to outdistance
+引き立つ;引立つ;引きたつ	ひきたつ	5	0	0	to cheer up; to liven up; to become active|to look better; to improve (in appearance); to stand out
+引き裂く;引裂く;引きさく	ひきさく	5	5	0	to tear up; to tear off; to rip up|to separate (e.g. a couple); to disrupt (a relationship)
+引き連れる;引連れる;引きつれる	ひきつれる	1	1	0	to take someone along; to be accompanied (by)
+引きこもる;引き篭もる;引き籠もる;引き篭る;引篭もる;引き籠る;引篭る;引籠る;引籠もる	ひきこもる	5	0	0	to stay indoors; to be confined indoors
+引きつり;引き攣り;引き吊り;引攣り	ひきつり		0	0	scar|spasm; twitch; cramp
+引く;曳く;牽く	ひく	5	5	0	to pull; to tug; to lead (e.g. a horse)|to draw (attention, sympathy, etc.); to attract (e.g. interest)|to draw back (e.g. one's hand); to draw in (one's chin, stomach, etc.); to pull in|to draw (a card, mahjong tile, etc.)|to draw (a line, plan, etc.)
+引く手	ひくて		0	0	admirer; inducer
+引く手あまた;引く手数多	ひくてあまた		0	0	being very popular; being in great demand
+引ける	ひける	1	0	0	to close; to be over; to break up (e.g. school)|to lose one's nerve; to feel daunted
+引け時	ひけどき		0	0	closing time
+引け値	ひけね		1	0	closing quotations
+引け目;ひけ目	ひけめ		6	0	sense of inferiority; one's weak point
+ひっくり返る;引っくり返る;引っ繰り返る;引繰り返る	ひっくりかえる	5	3	0	to be overturned; to be reversed; to turn over; to capsize|to fall down; to tumble down; to topple over; to lie on one's back
+引っ越す;引越す;引き越す;引っこす	ひっこす=引っ越す,引っこす;ひきこす=引越す,引き越す	5	6	0	to move (house); to change residence
+引っかかる;引っ掛かる;引っ掛る	ひっかかる	5	6	0	to be caught in; to be stuck in|to stop by; to drop in for a short visit; to be delayed; to take time|to get mixed up in (trouble); to get entangled in (a problem); to be involved with|to fall for (a trick); to be deceived; to be cheated|to be on one's mind; to worry one; to be bothered by; to feel uneasy
+引っ掛ける;引っかける;引っ懸ける	ひっかける	1	6	0	to hang (something) on (something); to throw on (clothes)|to hook; to catch; to trap; to ensnare|to cheat; to evade payment; to jump a bill|to drink (alcohol)|to splash someone (with)
+引っ込み	ひっこみ		1	0	retreat; retirement; depression (hole)
+引っ込み思案;引込思案	ひっこみじあん		1	0	reserved; introverted; reticent; shy
+引っ込む;引っこむ	ひっこむ	5	6	0	to draw back; to sink; to cave in|to be set back (e.g. from a road)|to withdraw (e.g. from the public eye); to retire to (somewhere); to stay indoors; to butt out
+引っ込める;引っこめる	ひっこめる	1	0	0	to draw in; to take in; to retract|to withdraw; to take back (e.g. words)
+引ったくる;引っ手繰る	ひったくる	5	0	1	to snatch from; to steal from
+引っ切り無し;引っ切りなし;ひっきり無し;引っきりなし	ひっきりなし		0	1	continually; continuously; incessantly; without interruption
+引っかく;引っ掻く;引掻く;引っ搔く	ひっかく	5	0	0	to scratch; to claw
+引っ叩く;引っぱたく;引っ張たく	ひっぱたく	5	0	1	to slap; to strike; to spank
+引っ張り出す;引っ張りだす;引っぱり出す;ひっぱり出す;引っぱりだす	ひっぱりだす	5	0	0	to take out; to drag out
+引っ張りだこ;引っ張りダコ;引っ張り凧;引っ張り蛸	ひっぱりだこ=引っ張りだこ,引っ張り凧,引っ張り蛸;ひっぱりダコ=引っ張りダコ		0	0	being very popular; being in great demand|octopus dried on skewers
+引っ張り剪断強度	ひっぱりせんだんきょうど		0	0	peel strength (e.g. conductor from substrate)
+引火	いんか		1	0	ignition; catching fire
+引火温度	いんかおんど		0	0	flash temperature
+引火点	いんかてん		0	0	flash point; flashing point
+引き換えて;引換えて;引換て	ひきかえて		0	0	on the contrary
+引見	いんけん		0	0	audience; interview
+引取り人;引き取り人;引取人	ひきとりにん		0	0	caretaker; claimer; guarantor
+引照	いんしょう		0	0	reference; quotation
+引証	いんしょう		0	0	quotation; citation
+引数;引き数	ひきすう		0	0	argument (e.g. function, program, programme)
+引責	いんせき		4	0	taking responsibility
+引責辞任	いんせきじにん		0	0	taking responsibility upon oneself (and resigning)
+引接	いんせつ		0	0	interview
+引退	いんたい		7	0	retirement
+引致	いんち		0	0	arrest; custody
+引当金	ひきあてきん		0	0	reserves; provisions
+引導	いんどう		1	0	last words recited to the newly departed; requiem|converting people to Buddhism
+引用	いんよう		6	0	quotation; citation; reference
+引用句	いんようく		0	0	quotation
+引用終わり	いんようおわり		0	0	end of quote
+引用符	いんようふ		0	0	quotation marks; quote marks
+引用文	いんようぶん		0	0	quotation
+引率;引卒	いんそつ		1	0	leading; guiding; commanding
+引力	いんりょく		6	0	attraction (e.g. magnetic, gravitation); affinity; gravitational pull|attractiveness; magnetism
+引例	いんれい		0	0	quotation; referring to precedent
+ヶ月;ヵ月;カ月;か月;箇月;ケ月	かげつ		2	0	months (period of)
+驚く;愕く;駭く	おどろく	5	5	0	to be surprised; to be astonished
+経路;径路;逕路	けいろ		5	0	course; route; path; channel|process; means
+五;５;伍	ご;いつ;い		7	0	five
+五つ;５つ;伍つ	いつつ		7	0	five|five years of age|eight o'clock (old time system)
+５月;五月	ごがつ		5	0	May|fifth month of the lunar calendar
+五日;５日	いつか		5	0	fifth day of the month|five days
+五倍;５倍	ごばい		0	0	five times
+五分五分;５分５分	ごぶごぶ		1	0	as likely as not; 50-50; even match; tie
+耕す	たがやす	5	6	0	to till; to plow; to plough; to cultivate
+耕具	こうぐ		0	0	farm tools; farm implements
+耕作	こうさく		4	0	cultivation; farming
+耕作者	こうさくしゃ		0	0	cultivator
+耕地	こうち		1	0	arable land
+砕く;摧く	くだく	5	5	0	to break; to smash
+砕け	くだけ		0	0	breaking (into pieces); shattering|something that has been broken into pieces|conclusion; course of events; situation
+砕ける;摧ける	くだける	1	5	0	to break (into pieces); to be broken; to be smashed|to collapse; to crumble; to decline; to cool (e.g. enthusiasm)|to become less formal; to throw off reserve; to become affable|to become easy to understand (e.g. a story)|to be worried
+砕け散る	くだけちる	5	0	0	to be smashed up
+砕石	さいせき		1	0	crushed stone; macadam|crushing (rock)
+砕氷船	さいひょうせん		0	0	ice breaker
+砕片	さいへん		0	0	debris
+崎;岬;埼;碕;﨑	さき		5	0	small peninsula; cape; promontory; headland
+削る;斫る;砕る	はつる	5	0	1	to shave off (esp. concrete)|to take a percentage; to take a cut
+蚕;蠶	かいこ;カイコ		1	0	silkworm (Bombyx mori)
+蚕業	さんぎょう		0	0	sericulture
+蚕具	さんぐ		0	0	sericultural equipment
+蚕座	さんざ		0	0	silkworm basket
+蚕糸	さんし		1	0	silk thread; silk yarn
+蚕糸業	さんしぎょう		0	0	sericulture industry
+蚕糸試験所	さんししけんじょ		0	0	silk experiment station
+蚕紙	さんし		0	0	silkworm-egg paper
+蚕児	さんじ		0	0	silkworm
+蚕室	さんしつ		0	0	silkworm-raising room
+蚕種	さんしゅ		0	0	silkworm-egg card
+蚕食	さんしょく		0	0	encroachment; making inroads (into); (slow but steady) invasion
+蚕卵	さんらん		0	0	silkworm egg
+蚕卵紙	さんらんし		0	0	silkworm-egg paper
+勺;夕	しゃく;せき=勺		0	0	shaku; traditional unit of volume, approx. 18 ml|shaku; traditional unit of area, approx. 0.033 meters square
+整然;井然	せいぜん		1	0	orderly; regular; systematic; well-organized
+こぎ着ける;漕ぎ着ける;漕ぎつける	こぎつける	1	0	0	to row (a boat) to (a pier, shore, etc.)|to reach (a goal after considerable effort); to arrive at; to (finally) manage to do
+漕ぐ	こぐ	5	5	1	to row; to scull; to paddle|to pedal (e.g. bicycle)|to swing (on a swing)|to operate a hand pump|to push through (deep snow, the jungle, etc.)
+漕艇	そうてい		1	0	rowing; boating
+堕する	だする	s	0	0	to degenerate; to lapse into
+堕胎	だたい		1	0	abortion; feticide
+堕胎医	だたいい		0	0	abortionist
+堕落	だらく		6	0	depravity; corruption; degradation
+堕落坊主	だらくぼうず		0	0	apostate priest
+惰力;堕力	だりょく		0	0	inertia; momentum|force of habit
+誕生	たんじょう		7	0	birth; creation; formation
+誕生祝い	たんじょういわい		0	0	birthday celebration
+誕生石	たんじょうせき		0	0	birthstone
+誕生日	たんじょうび		5	0	birthday
+朕	ちん		0	0	We
+底	そこ		7	0	bottom; sole
+底値	そこね		4	0	bottom price
+底知れぬ	そこしれぬ		0	0	bottomless; unlimited; immeasurable; inexhaustible
+底豆	そこまめ		0	0	blister (on the sole of the foot); corn
+底抜け;底ぬけ	そこぬけ		1	0	bottomless (bucket, etc.)|unbounded (good nature, optimism, etc.); boundless; extreme; uninhibited|imprudent; indiscreet; undisciplined; careless|extremely heavy drinker|freefall (of a market)
+底本	ていほん;そこほん;そこぼん		0	0	original text; source book|draft
+底なし;底無し	そこなし		0	0	bottomless; endlessly deep; infinite
+底力	そこぢから		4	0	hidden reserves of strength; latent energy; potentiality; real strength
+投げる	なげる	1	6	0	to throw; to hurl; to fling; to toss|to give up; to abandon; to throw away|to cast (a glance, shadow, doubt, etc.)
+投げかける;投げ掛ける	なげかける	1	1	0	to throw at; to turn; to raise
+投げ込む;投げこむ	なげこむ	5	4	0	to throw into
+投げ捨てる;投げ棄てる;投捨てる	なげすてる	1	1	0	to throw away
+投げ出す	なげだす	5	4	0	to throw down; to throw out; to stretch out (one's legs)|to abandon; to resign|to give freely; to give generously; to sacrifice (e.g. one's life)|to start to throw
+投げ上げる	なげあげる	1	0	0	to throw up (in the air)
+投げ入れる	なげいれる	1	1	0	to throw into; to dump in together
+投げ飛ばす	なげとばす	5	0	0	to fling (away); to hurl
+投げ返す	なげかえす	5	0	0	to throw back
+投げ落とす	なげおとす	5	0	0	to throw down
+投じる	とうじる	1	6	0	to throw; to cast (e.g. vote, light, shadow)|to devote oneself (e.g. to a cause)|to invest; to put in|to administer (medicine); to give|to surrender
+投影	とうえい		6	0	projection
+投機	とうき		5	0	speculation; venture; stockjobbing; gambling (on stocks)
+投球	とうきゅう		5	0	pitching; throwing a ball; bowling (in cricket); pitched ball
+投光器	とうこうき		0	0	floodlight; floodlight projector
+投光照明	とうこうしょうめい		0	0	floodlighting
+投光照明器	とうこうしょうめいき		0	0	floodlight; floodlight projector
+投稿	とうこう		5	0	contribution (to a newspaper, magazine, etc.); submission; post (on a blog, social media, etc.)
+投稿者	とうこうしゃ		0	0	contributor (of written material)
+投降	とうこう		4	0	surrender
+投降者	とうこうしゃ		0	0	surrenderer; person who surrenders
+投獄	とうごく		1	0	imprisonment; incarceration
+投資	とうし		7	0	investment
+投資家	とうしか		0	0	investor
+投資有価証券	とうしゆうかしょうけん		0	0	investments in securities
+投手	とうしゅ		5	0	pitcher
+投書	とうしょ		7	0	letter (e.g. of complaint); letter to the editor; letter from a reader|contribution (to a newspaper, magazine, etc.)
+投書欄	とうしょらん		0	0	readers' column; letters to the editor section
+投石	とうせき		4	0	stone throwing
+投入	とうにゅう		5	0	throwing in; inserting; depositing (e.g. a ballot)|investment; commitment (of funds, personnel, etc.); injection; infusion|launching (a product into the market); introduction|submitting (a job to a computer); issuing (a command)
+投函;投かん	とうかん		3	0	mailing; posting
+投票	とうひょう		7	0	voting; poll
+投票結果	とうひょうけっか		0	0	results of a vote; voting results
+投票権	とうひょうけん		0	0	voting right
+投げつける;投げ付ける;投付ける	なげつける	1	1	0	to throw at; to throw something at a person; to throw a person down
+投網;投げ網	とあみ=投網;なげあみ		1	0	cast net; casting net
+投薬	とうやく		4	0	administration; medication; dosage
+投与量	とうよりょう		0	0	dose; dosage
+輩;儕	ともがら		0	0	comrade; fellow
+輩;原;儕	ばら		0	0	suffixed to words indicating a class of people to create a plural (esp. in impolite contexts)
+瀕死;ひん死	ひんし		1	0	(on the) verge of death
+甕;瓶	かめ		1	0	earthenware pot
+淵;潭;渊;渕	ふち		4	0	deep pool; deep water; abyss|depths (e.g. of despair, etc.); grip (e.g. of death)
+枕	まくら		6	0	pillow; bolster|introduction (e.g. to a rakugo story); lead-in
+枕辺	まくらべ		0	0	bedside
+迷う;紕う	まよう	5	6	0	to lose one's way; to get lost|to waver; to hesitate; to be of two minds over; to be puzzled|to give into temptation; to lose control of oneself|to be charmed; to be infatuated; to be captivated; to be smitten|to turn in one's grave
+夕べ;昨夜	ゆうべ;さくや=昨夜;ゆんべ=昨夜		6	0	evening|last night; yesterday evening
+夕まぐれ;夕間暮れ	ゆうまぐれ		0	0	evening twilight
+夕闇;夕やみ	ゆうやみ		0	0	dusk; twilight
+夕映え	ゆうばえ		0	0	sunset glow
+夕刊	ゆうかん		7	0	evening paper
+夕顔	ゆうがお		0	0	bottle gourd (Lagenaria siceraria, esp. Lagenaria siceraria var. hispida)|moonflower (Ipomoea alba)
+夕刻	ゆうこく		4	0	evening; evening hour
+夕焼け;夕焼	ゆうやけ		6	0	evening glow; red sunset; afterglow (of sunset)
+夕食	ゆうしょく		7	0	evening meal; dinner
+夕食後	ゆうしょくご		0	0	after dinner
+夕日;夕陽	ゆうひ;せきじつ=夕日;せきよう=夕陽		6	0	evening sun; setting sun
+夕風	ゆうかぜ		0	0	evening breeze
+夕暮れ;夕暮;夕ぐれ	ゆうぐれ		6	0	evening; dusk; twilight
+夕暮れ族	ゆうぐれぞく		0	0	couple with older man and younger woman; May-December romance
+夕方;夕がた	ゆうがた		7	0	evening; dusk
+夕霧	ゆうぎり;せきむ		1	0	evening mist
+夕立;夕立ち	ゆうだち		6	0	(sudden) evening shower (rain)
+夕立にあう;夕立に遭う;夕立ちにあう	ゆうだちにあう	5	0	0	to be caught in an evening shower
+夕涼み;夕涼;夕凉	ゆうすずみ		0	0	evening cool; cool of the evening
+落ちる;堕ちる;墜ちる;落る	おちる	1	7	0	to fall down; to drop; to fall (e.g. rain); to sink (e.g. sun or moon)|to be omitted; to be missing|to decrease; to sink|to fail (e.g. exam or class); to lose (contest, election, etc.)|to crash; to degenerate; to degrade; to fall behind
+涙;泪;涕	なみだ;なだ=涙;なんだ=涙		7	0	tear; tears; lachrymal secretion|sympathy
+儕輩	さいはい		0	0	colleagues; fellows
+冕	べん		0	0	benkan (type of square ceremonial crown)
+冕冠	べんかん		0	0	benkan; square-topped ceremonial crown with jeweled tassels
+滓;粕;糟	かす;カス		0	1	dregs; sediment; grounds; meal|lees (esp. sake)|leftovers; by-product|worthless item; junk|dregs (e.g. of society); scum; dross
+蠢く;動めく;蠕く	うごめく	5	0	1	to wriggle; to squirm; to crawl like a worm
+蠕動	ぜんどう		0	0	vermiculation; peristalsis; crawling like a worm
+隕星	いんせい		0	0	meteor; falling star
+隕石;いん石	いんせき		1	0	meteorite
+龕	がん		0	0	niche or alcove for an image|(in Okinawa) portable shrine used to move a deceased from their house to the graveyard
+龕灯;龕燈	がんどう		0	0	Buddhist altar light
+曳船;引船;引き船;曳き船;引き舟;引舟	えいせん=曳船;ひきふね		0	0	tugboat; tug; towboat|tugging (a boat); towing; towage
+蒸籠;蒸篭;井籠;井篭	せいろ;せいろう		0	1	bamboo steamer; steaming basket; wooden frame holder with reed base used to steam food over a pot|soba served on a small wickerwork tray; wickerwork tray (for serving soba)
+夕飯	ゆうはん;ゆうめし		6	0	evening meal
+匙;匕	さじ;しゃじ;かい		6	1	spoon
+匕首	あいくち;ひしゅ		0	0	dagger; dirk
+海老;蝦;蛯;鰕	えび;エビ		4	0	prawn; shrimp; lobster; crayfish
+箇所;個所;カ所;ヶ所;か所;ヵ所;ケ所	かしょ		6	0	place; point; part; spot|counter for places, parts, passages, etc.
+耕運機;耕耘機;耕うん機	こううんき		0	0	cultivator; farm tractor; tiller
+そら豆;空豆;蚕豆	そらまめ;ソラマメ		0	1	broad bean (Vicia faba); horse bean; fava bean
+駝鳥;鴕鳥	だちょう;ダチョウ		0	1	ostrich (Struthio camelus)
+投げ物;投物	なげもの		0	0	sacrifice goods; liquidation (shares); things thrown (out)
+引き合い;引合い;引合	ひきあい		4	0	reference; example; instance|inquiry (about a product, business deal, etc.); enquiry|being summoned to appear to court; witness|pulling against each other; pulling from both ends
+引き上げる;引上げる;引き揚げる;引きあげる;引揚げる;ひき上げる	ひきあげる	1	6	0	to pull up; to drag up; to lift up|to increase; to raise (e.g. taxes)|to withdraw; to leave; to pull out; to retire|to promote (someone to a higher position)|to return home
+引き当てる;引当てる;引当る	ひきあてる	1	1	0	to draw (the winning ticket)|to apply; to compare; to put (oneself in someone's position)
+引き網;引網;曳き網;曳網	ひきあみ		0	0	dragnet; seine
+引き合わせる;引合せる;引き合せる;引合わせる	ひきあわせる	1	0	0	to introduce|to compare; to check|to adjust; to pull into place
+引き受ける;引受ける;引きうける;引受る	ひきうける	1	6	0	to take on; to undertake; to accept; to take charge of|to take over; to inherit|to guarantee; to vouch for|to contract (a disease)
+引き馬;引馬	ひきうま		0	0	ornately decorated horse used in processions of dignitaries|horse led by a rope
+引き落す;引き落とす;引落す;引落とす	ひきおとす	5	0	0	to pull down; to automatically debit (from a bank account)
+引き換え;引換え;引き替え;引替え;引換;引替	ひきかえ		7	0	exchange; conversion
+引き換える;引き替える;引換える;引替える	ひきかえる	1	1	0	to exchange (things); to convert (currency)|to be in contrast (to); to contrast (with)
+引き金;引金;引き鉄;引鉄	ひきがね		7	0	trigger (of a gun, etc.)|trigger (for something); immediate cause
+引き込み線;引込み線;引込線	ひきこみせん		1	0	(railway) siding; service line; service wire
+引き下げる;引下げる	ひきさげる	1	6	0	to pull down; to lower; to reduce; to withdraw
+引き算;引算	ひきざん		5	0	subtraction
+引き潮;引潮;引き汐;引汐	ひきしお		0	0	ebb tide
+引き締める;引きしめる;引締める	ひきしめる	1	6	0	to tighten; to stiffen; to brace; to strain
+引き立てる;引立てる	ひきたてる	1	0	0	to set off to advantage; to bring into prominence; to enhance|to support; to favor; to favour; to promote|to rouse (spirits)|to march (a prisoner) off; to haul somebody off|to slide (a door) shut
+引き出し;引出し;抽き出し;抽出し;抽斗;抽匣	ひきだし		7	0	drawer|withdrawal (of money from an account)|variety of knowledge and experience useful for handling things impromptu
+引き出す;引出す;引きだす	ひきだす	5	6	0	to pull out; to take out; to draw out|to lead out (e.g. a horse from a stable); to summon (e.g. to court); to bring (e.g. someone to the negotiating table); to drag|to withdraw (money); to draw|to bring out (talent, potential, beauty, flavour, etc.); to extract (information, the truth, etc.); to get (e.g. an answer out of someone); to obtain (e.g. a result)|to get (money) out of someone; to coax out of someone; to get someone to pay; to make someone produce (funds)
+引き継ぎ;引継ぎ;引継	ひきつぎ		6	0	taking over; handing over; transfer of control; inheriting
+引きつける;引き付ける;ひき付ける;引付ける	ひきつける	1	6	0	to attract; to draw near|to charm; to attract; to fascinate; to entice|to have a convulsion
+引き続き;引続き	ひきつづき		7	0	continuously; continually; without a break|next; then; after that
+引き続く;引続く;ひき続く;引きつづく	ひきつづく	5	0	0	to continue (for a long time); to occur in succession; to come next (e.g. on TV)
+引きつる;引き攣る	ひきつる	5	5	0	to have a cramp; to twitch; to spasm|to stiffen (of a face, expression); to freeze; to grow tight (e.g. of a voice)|to shrink (of skin, due to a scar); to tauten
+引き綱;引綱	ひきづな		0	0	tow rope; bell rope; dog lead; lanyard
+引き手;引手	ひきて		0	0	knob; handle; catch; patron
+引き出物;引出物	ひきでもの		1	0	gift; souvenir
+引き止める;引止める;引き留める	ひきとめる	1	5	0	to detain; to check; to restrain
+引き戸;引戸	ひきど;ひきと		1	0	sliding door
+引き延ばす;引き延す;引延ばす;引延す;引き伸ばす;引き伸す;引伸ばす;引伸す;引きのばす	ひきのばす	5	6	0	to stretch larger|to enlarge (photos)|to delay (e.g. the end of a meeting)
+引き窓;引窓	ひきまど		0	0	skylight; trap door
+引き渡す;引渡す;引きわたす	ひきわたす	5	4	0	to deliver; to extradite; to stretch across; to hand over
+ひっくり返す;引っくり返す;引っ繰り返す;引繰り返す	ひっくりかえす;ひっくりがえす	5	0	0	to turn over; to turn upside down; to turn up; to turn inside out|to knock over; to tip over|to overturn (e.g. a decision); to upset; to reverse
+引っ越し;引越;引越し	ひっこし		7	0	moving (dwelling, office, etc.); changing residence
+引っ張る;引っぱる;引張る	ひっぱる	5	6	0	to pull; to draw; to pull tight|to string (lines); to run (cable); to stretch|to pull towards oneself (e.g. someone's sleeve)|to drag; to haul; to tow|to lead (e.g. one's followers)
+投射	とうしゃ		6	0	projection
+引っ付く;引っつく	ひっつく	5	5	0	to stick to; to cling to; to adhere to|to become intimate (of a man and woman); to get close; to get married
+引き締め;引締め	ひきしめ		7	0	tightening
+引き取り;引取り;引取	ひきとり		4	0	leaving; accepting
+引き取り手;引取り手	ひきとりて		0	0	claimant; caretaker
+引き受け;引受け;引受	ひきうけ		5	0	undertaking; underwriting; acceptance
+引き渡し;引渡し;引渡	ひきわたし		5	0	delivery; handing over; turning over; extradition
+引受人;引き受け人;引受け人	ひきうけにん		0	0	guarantor; acceptor (e.g. promissory note); underwriter (e.g. stock issue)
+引き上げ;引き揚げ;引上げ;引揚げ;引揚	ひきあげ		5	0	pulling up; drawing up; salvage; re-flotation|raising; increase; upward revision|repatriation; evacuation
+引航	いんこう		0	0	tugging; towing
+投下	とうか		5	0	throwing down; dropping; airdrop|investment
+投棄	とうき		5	0	abandonment; giving up; throwing away; disposal
+投宿	とうしゅく		0	0	lodging; putting up at a hotel
+投擲	とうてき		0	0	throw; throwing|throwing event
+投与	とうよ		5	0	administration (of medicine)
+引け	ひけ;ヒケ		0	0	close (e.g. of business); leaving (e.g. school); retiring|being outdone; compare unfavourably (with)|closing price (stockmarket)|sink mark (casting, moulding); shrink mark
+引っ被る;引っかぶる	ひっかぶる	5	0	0	to take upon oneself; to pull (a thing) over one's head
+引っ括る	ひっくくる	5	0	0	to bundle; to tie up
+瀕する	ひんする	s	0	0	to be on the verge of; to be about to; to be on the point of
+榕樹	がじゅまる;ようじゅ;ガジュマル		0	1	Chinese banyan (Ficus microcarpa); Malayan banyan; Indian laurel
+投げ	なげ		4	0	a throw; a fall
+星目;井目;聖目	せいもく		0	0	the nine principal points in a game of go
+引っ掻き回す;引っかき回す;ひっかき回す;引っ搔き回す	ひっかきまわす	5	0	0	to rummage through; to ransack (e.g. a drawer)|to throw into confusion; to disrupt; to upset; to meddle in
+迷い;紕い;紕	まよい		4	0	hesitation; bewilderment; perplexity; doubt|illusion; delusion|inability to reach enlightenment
+引きこもり;引き篭もり;引き篭り;引き籠もり;引き籠り;引篭もり;引篭り;引籠もり;引籠り	ひきこもり;ヒキコモリ		3	0	shut-in; stay-at-home; hikikomori; person who has withdrawn from society|social withdrawal; shunning other people
+底上げ	そこあげ		0	0	raising (the standard)
+投打	とうだ		0	0	pitching and batting
+投合	とうごう		0	0	agreement; coincidence; congeniality
+投げ売り;投売り	なげうり		1	0	sacrifice sale; selling at a loss; dumping; clearance sale
+投身	とうしん		0	0	throwing oneself to one's death; precipitating oneself to one's death; leaping to one's death
+底堅い	そこがたい	i	1	0	stable (market) after having bottomed out
+底辺;低辺	ていへん		4	0	base (e.g. of a triangle)|low class; low in social standing; low level; of poor reputation|base (e.g. of support); foundation; basis
+底角	ていかく		0	0	base angle
+底流	ていりゅう		4	0	bottom current; undercurrent
+夕月夜	ゆうづきよ;ゆうづくよ		0	0	evening moon; moonlit evening; moonlight evening
+枕捜し;枕探し	まくらさがし		0	0	bedroom theft or thief
+糟汁;粕汁;かす汁	かすじる		0	0	soup made with sake lees
+音物;引物	いんもつ=音物;いんぶつ		0	0	present (to build up a "friendship" with someone); bribe
+粕取り;糟取り	かすとり		0	0	shōchū made from sake lees|low-quality moonshine (esp. post-WWII); hooch (hootch)
+粕漬け;糟漬	かすづけ		0	0	(fish or vegetables) pickled in sake lees
+投げ入れ;投入れ;抛げ入れ;抛入れ	なげいれ		1	0	nageire; free-style flower arrangement
+投下資本	とうかしほん		0	0	invested capital
+投げ与える	なげあたえる	1	0	0	to give by tossing or throwing
+投げ文	なげぶみ		0	0	(love) letter tossed into a home
+投石機;投石器	とうせきき		0	0	catapult; ballista; mangonel; onager|sling; slingshot
+投げ売り品	なげうりひん		0	0	distressed goods
+投げ技;投技;投げ業	なげわざ		1	0	throw or throwing technique (sumo, judo)
+投げ首	なげくび		0	0	being at a loss
+投射角	とうしゃかく		0	0	angle of projection or incidence
+投げ倒す	なげたおす	5	0	0	to throw a person down
+投げ荷	なげに		0	0	jetsam; jettisoned cargo
+投書家	とうしょか		0	0	contributor (e.g. to a newspaper); correspondent
+投宿者	とうしゅくしゃ		0	0	hotel guest
+投票区	とうひょうく		0	0	polling or voting district
+投票日	とうひょうび		0	0	election day
+投票用紙	とうひょうようし		0	0	ballot paper; voting paper
+投票者	とうひょうしゃ		0	0	voter
+投票所	とうひょうしょ;とうひょうじょ		5	0	polling place
+投票率	とうひょうりつ		0	0	voter turnout; (polling) turnout
+投票箱	とうひょうばこ		4	0	ballot box
+投資信託	とうししんたく		4	0	investment trust
+投げやり;投げ遣り;投げ槍	なげやり		0	0	negligent; careless; slipshod; slovenly
+投げ槍	なげやり		0	0	javelin; lance
+投影図	とうえいず		0	0	a projection drawing
+投影図法	とうえいずほう		0	0	(method of) projection
+投影法	とうえいほう		0	0	projective technique
+投影機	とうえいき		0	0	projector
+投稿欄	とうこうらん		0	0	reader's column; letters-to-the-editor column
+投げ縄;投縄	なげなわ		0	0	lasso; lariat
+投融資	とうゆうし		4	0	investment and lending
+投機心	とうきしん		0	0	a speculative spirit
+投機的	とうきてき		0	0	speculative
+投錨	とうびょう		0	0	dropping anchor
+投擲競技	とうてききょうぎ		0	0	throwing event (javelin, discus, shot put, etc.)
+５０;五十;五〇	ごじゅう;いそ;い		5	0	fifty; 50
+五月病;５月病	ごがつびょう		0	0	blues experienced by college freshmen or workplace recruits shortly after beginning school or work; the May blues
+愕然	がくぜん		0	0	astonished; shocked; amazed; astounded
+砕氷	さいひょう		0	0	ice breaking
+砕鉱	さいこう		0	0	crushing ore
+堕胎罪	だたいざい		0	0	illegal abortion
+惰弱;懦弱;堕弱	だじゃく		0	0	apathetic; lackadaisical; spiritless; gutless|physically weak; feeble; effeminate
+夕化粧	ゆうげしょう		0	0	evening makeup
+夕月	ゆうづき		0	0	the evening moon
+夕凪	ゆうなぎ		0	0	evening calm
+夕明り	ゆうあかり		0	0	lingering light of evening
+夕菅	ゆうすげ		0	0	daily lily
+夕晴れ	ゆうばれ		0	0	a clear evening
+夕餉	ゆうげ		0	0	evening meal; supper; dinner
+夕靄	ゆうもや		0	0	evening haze or mist
+底入れ	そこいれ		4	0	bottoming out (of prices)
+底土	そこつち		0	0	subsoil
+底止	ていし		0	0	cessation
+底引き網;底曳き網;底引網;底曳網	そこびきあみ		1	0	trawl (net)
+底気味悪い;底気味わるい	そこきみわるい	i	0	0	strange; eerie; ominous
+底光り	そこびかり		0	0	inner glow or light; deep gloss or luster (lustre)
+底冷え	そこびえ		1	0	penetrating cold
+底面	ていめん		0	0	bottom; underside; base
+底荷	そこに		0	0	ballast
+底魚	そこうお		0	0	bottom-dwelling fish; demersal fish
+底割れ	そこわれ		0	0	situation where the bottom has dropped out
+底意	そこい		0	0	true intention; underlying motive
+底意地悪い	そこいじわるい	i	0	0	malicious (at heart); spiteful; wicked
+底積み	そこづみ		0	0	stowage at the bottom; goods stowed at the bottom
+引き写し;引写し	ひきうつし		0	0	a copy; tracing
+引札;引き札	ひきふだ		0	0	announcement flier (e.g. sale at a shop)|raffle ticket; lottery ticket|hikifuda (type of playing cards numbered 1-6, used by the bank in tehonbiki); kurifuda
+引き立て;引立て	ひきたて		0	0	favor; favour; patronage|support; backing; recommendation
+引き立て役;引立て役;引立役	ひきたてやく		0	0	person who makes someone else appear better; foil
+引き物	ひきもの		0	0	gift; souvenir; present|curtain|handle (on a fusuma or shoji door)
+引退興行	いんたいこうぎょう		0	0	farewell performance
+引率者	いんそつしゃ		0	0	leader
+引き菓子	ひきがし		0	0	ornamental gift cakes
+引揚者;引き揚げ者	ひきあげしゃ		1	0	returnee; repatriate
+引き換え券;引換券;引替え券	ひきかえけん		1	0	exchange ticket; claim tag; coupon
+引っ越し先	ひっこしさき		0	0	destination of a move
+引っ詰め	ひっつめ		0	0	hair pulled tightly back in a bun
+引け際	ひけぎわ		0	0	closing time
+枕元;枕もと;枕許	まくらもと		0	0	bedside; near one's pillow
+枕木	まくらぎ		0	0	sleeper; railroad tie
+枕屏風	まくらびょうぶ		0	0	bed(side) screen
+枕席	ちんせき		0	0	bedding; bed
+枕絵	まくらえ		1	0	erotic picture
+枕詞;枕言葉	まくらことば		1	0	pillow word; decorative word used prefixally in classical Japanese literature|preface; introduction
+枕頭	ちんとう		0	0	bedside
+漕ぎ手	こぎて		0	0	rower; oarsman
+耕土	こうど		0	0	arable soil
+耕地整理	こうちせいり		0	0	redeployment of arable land
+耕作地	こうさくち		0	0	cultivated land
+耕作物	こうさくぶつ		0	0	farm produce
+耕種	こうしゅ		0	0	tilling and sowing
+径庭;逕庭	けいてい		0	0	great difference
+引き直す;引直す;引きなおす	ひきなおす	5	0	0	to redraw (a line)|to catch (a cold) again|to consult (a reference) again
+引っくるめる;引っ括める	ひっくるめる	1	0	1	to take all things together; to include everything; to take account of everything
+引き倒す	ひきたおす	5	0	0	to pull down
+引き剥ぐ;引き剝ぐ	ひきはぐ	5	0	0	to tear off
+引っ剥ぐ;引剥ぐ	ひっぱぐ	5	0	0	to tear off
+引き摺り出す;引きずり出す;引摺り出す	ひきずりだす	5	0	0	to drag out
+引き摺り回す;引きずり回す;引摺り回す	ひきずりまわす	5	0	0	to drag around; to pull about; to lead around (by the nose)
+漕ぎ出す;こぎ出す	こぎだす	5	0	0	to start rowing; to begin to row|to row out (e.g. to sea); to pull out; to set off|to start pedaling; to begin to pedal
+底数	ていすう		0	0	base; radix
+投手板	とうしゅばん		0	0	pitchers plate
+引喩	いんゆ		0	0	allusion
+砕岩機	さいがんき		0	0	rock crusher
+底革	そこがわ		0	0	sole leather; sole
+誕辰	たんしん		0	0	birthday
+堕罪	だざい		0	0	sinking into sin
+投機熱	とうきねつ		0	0	speculation fever
+投信	とうしん		5	0	investment trust
+投	とう		0	0	pitching ability|counter for pitches
+投飛	とうひ		0	0	pitchers fly
+投げ打つ;擲つ;抛つ;投打つ	なげうつ	5	0	0	to throw away; to abandon; to give up; to relinquish
+引け目を感じる	ひけめをかんじる	1	0	0	to feel inferior; to feel small
+匕箸	ひちょ		0	0	spoon and chopsticks
+ひっ捕らえる;引っ捕らえる;ひっ捕える;引っ捕える	ひっとらえる	1	0	0	to arrest; to capture; to seize
+ひん剥く;引ん剥く;ひん剝く;引ん剝く	ひんむく	5	0	0	to strip; to peel; to tear off
+夕食抜き	ゆうしょくぬき		0	0	without having supper
+投射原理	とうしゃげんり		0	0	projection principle
+引力圏	いんりょくけん		0	0	gravitational field (of a celestial body); sphere of gravitation; gravisphere
+投球動作	とうきゅうどうさ		0	0	windup
+投手陣	とうしゅじん		0	0	pitching staff
+投手戦	とうしゅせん		4	0	pitching duel; pitchers' battle
+投手力	とうしゅりょく		0	0	pitching strength (of a team)
+投書箱	とうしょばこ		0	0	suggestion box; complaints box
+投票数	とうひょうすう		0	0	votes cast
+投票総数	とうひょうそうすう		0	0	total number of votes cast
+引き延ばし;引き伸ばし;引伸ばし;引延ばし	ひきのばし		4	0	extension; prolongation|enlargement
+引き落とし;引き落し;引落とし;引落	ひきおとし		1	0	debit; withdrawal|pulling (one's opponent) down; frontal pull-down; hiki-otoshi
+夕景色	ゆうげしき		0	0	evening scene; evening landscape
+井	い		2	0	well
+堰;井堰	せき=堰;いせき;い=堰		5	0	dam; weir; barrier; sluice
+投了	とうりょう		1	0	resignation; giving up the game for lost
+引張試験;引張り試験;引っ張り試験	ひっぱりしけん		0	0	tension test
+引違い戸	ひきちがいど		0	0	double sliding door
+引用書	いんようしょ		0	0	reference book
+底打ち	そこうち		4	0	bottoming out
+投資計画	とうしけいかく		0	0	investment plan
+投資資金	とうししきん		0	0	investment capital
+投資損失	とうしそんしつ		0	0	investment loss
+投票制度	とうひょうせいど		0	0	voting system
+投票締め切り	とうひょうしめきり		0	0	poll closing
+落籍す;引かす	ひかす	5	1	0	to redeem debts (e.g. of a geisha)
+夕空	ゆうぞら		0	0	evening sky; twilight sky
+夕ご飯;夕御飯;夕ごはん	ゆうごはん		0	0	evening meal; dinner; supper
+五分の一;５分の１	ごぶんのいち		0	0	one fifth part
+底意地	そこいじ		0	0	latent disposition; inner feelings
+引き付け;引付け	ひきつけ		0	0	convulsions
+枕投げ	まくらなげ		0	0	pillow fight
+投げ下ろす;投下ろす	なげおろす	5	0	0	to dump (a load of something)|to throw from a height; to throw downwards
+夕礼	ゆうれい		0	0	evening assembly (company)
+引き技	ひきわざ		0	0	pulling techniques
+引退相撲	いんたいずもう		0	0	exhibition match held at a wrestler's retirement ceremony
+引き	ひき		0	0	pull; patronage; influence|tug|discount
+堕ろす	おろす	5	0	0	to abort (a fetus)
+枕流漱石	ちんりゅうそうせき		0	0	sore loser who stubbornly refuses to admit being wrong
+隕鉄	いんてつ		0	0	meteoric iron
+投機師	とうきし		0	0	adventurer; speculator
+堕落腐敗	だらくふはい		0	0	debasement; corruption; degradation
+引換証;引き換え証	ひきかえしょう		0	0	receipt; coupon; bond; check
+投薬量	とうやくりょう		0	0	dosage; dose
+投開票	とうかいひょう		0	0	casting and counting votes
+堕天使	だてんし		0	0	fallen angel; Lucifer; demon; Satan
+引っ張り応力	ひっぱりおうりょく		0	0	tensile strain; tensile stress
+引っ張り上げる;引っ張りあげる;引っぱり上げる;ひっぱり上げる;引っぱりあげる	ひっぱりあげる	1	0	0	to pull up; to haul up
+夕冷え	ゆうびえ		0	0	evening chill; cool of the evening
+カ国;ヶ国;か国;ヵ国;ケ国;箇国	かこく		2	0	counter for countries
+ヶ国語;カ国語;か国語;ヵ国語;ケ国語;箇国語	かこくご		0	0	counter for languages
+引かされる	ひかされる	1	0	0	to be moved; to be drawn
+底をつく;底を突く	そこをつく	5	0	0	to run out of; to dry up; to be depleted|to hit the bottom; to bottom out
+枕草子;枕の草子;枕草紙	まくらのそうし		0	0	The Pillow Book (by Sei Shonagon)
+引導を渡す	いんどうをわたす	5	0	0	to perform the last rites over the deceased|to give someone their final notice (e.g. when firing them); to give someone the final word
+ひっつき虫;引っ付き虫	ひっつきむし		0	0	bur (prickly seeds or seedheads that stick to fur and clothes); burr
+引っさげる;引っ提げる;提げる;引っ下げる	ひっさげる	1	0	0	to carry in one's hand; to have in one's hand; to take with one|to lead (e.g. troops)|to present (an issue, policy, artistic work, etc.); to take up; to bring to the fore
+引っ張り気味	ひっぱりぎみ		0	0	taut (condition); taken up slack; removed slack
+引けを取る;引けをとる;ひけを取る	ひけをとる	5	0	0	to be outdone (by); to be in inferior (to); to compare unfavorably (with); to be behind
+引きも切らず	ひきもきらず		0	0	incessantly; continuously; continually; unceasingly
+引っ込みが付かない;引っ込みがつかない	ひっこみがつかない		0	0	there being no backing out; gone too far to retreat
+砕けた	くだけた		0	1	easy (e.g. explanation, description); plain; familiar|informal (e.g. greeting, expression); friendly; affable (e.g. person)
+投げキス	なげキス		0	0	thrown kiss; blown kiss; air kiss
+誕生日パーティー	たんじょうびパーティー		0	0	birthday party
+引っ掛け;引っかけ;引掛;引掛け;引っ懸け	ひっかけ		0	0	hook; gab|snare; trap; trick (question)|arm-grabbing force out
+引き	びき		0	0	-off (price reduction)
+引き据える;引据える	ひきすえる	1	0	0	to (physically) force someone to sit down
+投資関数	とうしかんすう		0	0	investment function
+投資支出	とうしししゅつ		0	0	investment spending; investment expenditure
+投資の限界効率	とうしのげんかいこうりつ		0	0	marginal efficiency of investment
+投入産出表	とうにゅうさんしゅつひょう		0	0	input-output table; IO table
+蚕蛾	かいこが		0	1	silkworm moth; silk moth (Bombyx mori)
+箕作鮫	みつくりざめ;ミツクリザメ		0	1	goblin shark (Mitsukurina owstoni)
+投稿文	とうこうぶん		0	0	written contribution; submission (to a newspaper, online forum, etc.)
+Ε;ε	イプシロン;エプシロン		0	0	epsilon|Epsilon rocket
+鼕々;鼕鼕;とう鞳;鞺鞳	とうとう		0	1	sound of bells or drums reverberating|sound of water or waves resounding
+箕	き		0	0	Chinese "winnowing basket" constellation (one of the 28 mansions)
+箕宿;箕星	みぼし		0	0	Chinese "winnowing basket" constellation (one of the 28 mansions)
+夕雲	ゆうぐも		0	0	early evening cloud; clouds at sunset
+内障;底翳	ないしょう=内障;そこひ		0	0	internal hindrance|any visual disorder caused by a problem within the eye (i.e. glaucoma, amaurosis, etc.)
+粕取り焼酎	かすとりしょうちゅう		0	0	shōchū made from sake lees
+引きずられる;引き摺られる	ひきずられる	1	0	0	to let oneself be persuaded; to be influenced
+投機筋	とうきすじ		0	0	speculator
+引きストローク	ひきストローク		0	0	draw stroke (canoeing)
+雍菜;甕菜	ようさい;ヨウサイ		0	1	swamp morning glory (Ipomoea aquatica); water spinach; river spinach; kangkong
+砕屑岩	さいせつがん		0	0	clastic rock
+砕屑物	さいせつぶつ		0	0	detritus; clastic material
+５００;五百;５百;五〇〇	ごひゃく;いお=五百		0	0	500; five hundred|many
+５００万;五百万;５００００００;五〇〇〇〇〇〇	ごひゃくまん;いおよろず=五百万		0	0	5,000,000; five million
+誕生日おめでとうございます	たんじょうびおめでとうございます		0	0	Happy Birthday
+投稿一覧	とうこういちらん		0	0	posts list; (summary) list of all messages (threads)
+底層水	ていそうすい		0	0	bottom water (depth: 4000+ meters)
+底	てい		0	0	base (logarithmic, exponential, number system); radix|base (triangle, cone, cylinder, etc.)|type; kind; extent; degree
+井	せい		0	0	Chinese "Well" constellation (one of the 28 mansions)
+ちちり星;井宿	ちちりぼし		0	0	Chinese "Well" constellation (one of the 28 mansions)
+井の中の蛙	いのなかのかわず		0	0	person who is ignorant of the real world; frog in a well
+誕生会	たんじょうかい		0	0	birthday party
+引き抜き編み目	ひきぬきあみめ		0	0	slip stitch (crochet)
+赤秀;雀榕;榕	あこう;アコウ		0	1	Japanese sea fig (Ficus superba var. japonica)
+引受時刻	ひきうけじこく		0	0	time of receipt (of a package, etc. by the post office)
+引き込みケーブル	ひきこみケーブル		0	0	drop cable
+引込みケーブル	ひきこみケーブル		0	0	drop cable
+引数キーワード	ひきすうキーワード		0	0	argument keyword
+引数リスト	ひきすうリスト		0	0	argument list
+引数結合	ひきすうけつごう		0	0	argument association
+引数実体	ひきすうじったい		0	0	parameter entity
+引数実体参照	ひきすうじったいさんしょう		0	0	parameter entity reference
+引数表記	ひきすうひょうき		0	0	parameter literal
+引数分離子	ひきすうぶんりし		0	0	parameter separator
+引数領域	ひきすうりょういき		0	0	argument range
+引用索引	いんようさくいん		0	0	citation index
+引用仕様	いんようしよう		0	0	interface
+引用仕様宣言	いんようしようせんげん		0	0	interface block
+引用仕様本体	いんようしようほんたい		0	0	interface body
+引用文字列	いんようもじれつ		0	0	quoted (character) string
+投影ビューポート	とうえいビューポート		0	0	projection viewport
+投影基準点	とうえいきじゅんてん		0	0	projection reference point; PRP
+投影線	とうえいせん		0	0	projector
+投影方法	とうえいほうほう		0	0	projection type
+投資利益率	とうしりえきりつ		0	0	return of investment
+５００円玉;五百円玉;５百円玉	ごひゃくえんだま		0	0	500 yen coin
+瀕死状態	ひんしじょうたい		0	0	moribund state; near-death; barely alive condition
+底生生物	ていせいせいぶつ		0	0	benthic organism; sea-bottom fauna; benthos
+底生	ていせい		0	0	benthic; sea-bottom
+夕景	ゆうけい;せっけい;せきけい		0	0	evening; dusk|evening scene; evening landscape
+堕す	だす	5	0	0	to degenerate; to lapse into
+引込管	ひきこみかん		0	0	leading-in tube; supply conduit
+夕焼けは晴れ朝焼けは雨	ゆうやけははれあさやけはあめ		0	0	red sky at night, shepherd's delight; red sky in the morning, shepherd's warning
+投資銀行	とうしぎんこう		0	0	investment bank
+引っこ抜く	ひっこぬく	5	0	0	to extract; to pull out; to draw out; to uproot|to headhunt; to lure away; to poach; to entice
+蠕虫	ぜんちゅう		0	0	worm; helminth
+夕張メロン	ゆうばりメロン		0	0	Yūbari melon (sweet orange melon grown in Yūbari City, Hokkaido)
+引き紐;引きひも	ひきひも		0	0	drawstring; release cord|lead (e.g. for a dog)
+ひん抜く;引ん抜く	ひんぬく	5	0	0	to uproot; to pull out
+枕草紙	まくらぞうし;まくらそうし		0	0	book of erotic pictures
+引っ掴む;引っつかむ	ひっつかむ	5	0	0	to snatch (at); to grab
+引っぺがす;引っ剥がす;引っぱがす;引っ剝がす	ひっぱがす=引っ剥がす,引っぱがす,引っ剝がす;ひっぺがす=引っぺがす,引っ剥がす,引っ剝がす	5	0	0	to tear off; to rip off; to peel off
+引っ立てる	ひったてる	1	0	0	to walk someone off (e.g. to the police station)
+引きつれる;引き攣れる;引攣れる	ひきつれる	1	0	0	to have a cramp
+隕石孔	いんせきこう		0	0	meteorite crater
+強盗返し;龕灯返し;龕燈返し	がんどうがえし;がんとうがえし		0	0	rotating stage machinery, which rolls backwards 90 degrees to reveal the next scene
+底意地が悪い	そこいじがわるい	i	0	0	malicious (at heart); spiteful; wicked
+引き返し;引返し	ひきかえし		0	0	turning back
+引っ掛かり;引っ掛り;引っ懸かり;引っ懸り;引っかかり	ひっかかり		0	0	hold; catch|connection; relationship|unease; discomfort
+引っ込ます	ひっこます	5	0	0	to pull in
+引っ付ける	ひっつける	1	0	0	to stick; to affix
+引っ攣り;引っ釣り	ひっつり		0	0	spasm; twitch; cramp
+引火性液体	いんかせいえきたい		0	0	inflammable liquid; inflammable fluid
+引き伸ばし写真;引伸ばし写真;引伸写真	ひきのばししゃしん		0	0	enlarged photo; enlarged photograph
+引伸機	ひきのばしき		0	0	enlarger
+引っ張り;引張り;引張	ひっぱり		0	0	pulling; stretching; tension
+引明け;引き明け	ひきあけ		0	0	dawn
+引き開ける;引開ける	ひきあける	1	0	0	to pull open
+枕カバー	まくらカバー		0	0	pillowcase
+蟇目;引目	ひきめ		0	0	large, perforated, turnip-shaped arrowhead cover made of Japanese bigleaf magnolia or paulownia; harmless arrow affixed with such a cover (that whistles when shot and is used to drive off evil spirits)
+引き手	ひきで		0	0	right hand
+五叉路;５叉路	ごさろ		0	0	five-forked road; five-road junction
+夕霞	ゆうがすみ		0	0	evening breeze; evening mist
+耕作放棄	こうさくほうき		0	0	abandonment of cultivation
+耕作放棄地	こうさくほうきち		0	0	fields and rice paddies that have been abandoned and are no longer cultivated
+引目鉤鼻;引目鈎鼻	ひきめかぎばな;ひきめかぎはな		0	0	style of drawing the human face, popular in the Heian period
+五箇年;五カ年;五ヵ年;五ヶ年;五か年;五ケ年;５箇年;５カ年;５ヵ年;５ヶ年;５か年;５ケ年	ごかねん		0	0	quinquennial; recurring every five years
+引っ攫う;引っ浚う;引っ掠う;引っさらう	ひっさらう	5	0	0	to kidnap; to abduct; to snatch; to carry people away
+堕獄	だごく		0	0	going to hell; falling into hell
+５０円玉;五十円玉	ごじゅうえんだま		0	0	50 yen coin
+枕銭	まくらぜに;まくらせん		0	0	pillow money; pillow tip; tip left by the pillow for the room maid
+夕潮;夕汐	ゆうしお		0	0	evening tide
+底深い	そこふかい;そこぶかい	i	0	0	very deep
+投擲槍	とうてきそう		0	0	throwing spear; javelin
+引っ抱える	ひっかかえる	1	0	0	to hold tightly; to hold firmly
+引っ	ひっ		0	0	goes before a verb to strengthen its meaning or to add emphasis
+引き揚げ船;引揚船	ひきあげふね;ひきあげぶね		0	0	evacuation boat; repatriation ship
+投弾	とうだん		0	0	dropping a bomb; bomb drop|slingstone
+漕ぎ寄せる;漕寄せる	こぎよせる	1	0	0	to row up to (e.g. a ship)
+投出	とうしゅつ		0	0	projection; ejection
+投ずる	とうずる	1	0	0	to throw; to cast (e.g. vote, light, shadow)|to devote oneself (e.g. to a cause)|to invest; to put in|to administer (medicine); to give|to surrender
+甕棺	かめかん		0	0	burial urn (often two-storey); funerary urn
+底質	ていしつ		0	0	bottom material; bed material; sludge; sediment
+引き移る;引移る	ひきうつる	5	0	0	to move; to move to a new location
+枕芸者;枕藝者	まくらげいしゃ		0	0	(untalented) geisha who sells sex|geisha who steals money from sleeping travellers
+底屈	そこくつ		0	0	plantar flexion
+枕経	まくらぎょう		0	0	sutra recitation at the bedside of a deceased person; pillow sutra
+引越し屋;引っ越し屋	ひっこしや		0	0	removalist; mover
+引っ返す	ひっかえす	5	0	0	to turn back; to go back; to repeat; to send back
+砕屑丘	さいせつきゅう		0	0	pyroclastic cone
+投資者	とうししゃ		0	0	investor
+投機家	とうきか		0	0	speculator; venturer
+投資業界	とうしぎょうかい		0	0	investment industry
+龕像	がんぞう		0	0	Buddha figure carved into a rock|Buddha figure in a cabinet
+引き波;引波	ひきなみ		0	0	backwash; rip current; undertow|stern wave|drawback (of a tsunami, i.e. when a wave trough reaches land before a crest)
+引き返し編み	ひきかえしあみ		0	0	short rows (in knitting); short row shaping; knitting in short rows
+箕借り婆	みかりばば		0	0	old woman ghost from the Kanto region
+箕作柄長提灯鮟鱇	みつくりえながちょうちんあんこう;ミツクリエナガチョウチンアンコウ		0	1	triplewart seadevil (Cryptopsaras couesii)
+井蛙	せいあ		0	0	frog in a well; someone with a narrow perspective
+井蛙の見	せいあのけん		0	0	narrow perspective
+井水	せいすい		0	0	well water
+枕を高くして眠る	まくらをたかくしてねむる	5	0	0	to sleep in peace; to sleep without fear
+投石紐	とうせきひも		0	0	sling (weapon)
+投槍器	とうそうき		0	0	atlatl; woomera; spear thrower
+引き染め;引染め;引き染;引染	ひきぞめ		0	0	brush dyeing
+底寒い	そこさむい	i	0	0	bitterly cold
+投入口	とうにゅうぐち;とうにゅうこう		0	0	insertion slot (e.g. coins, tickets); input port
+蠕虫病	ぜんちゅうびょう		0	0	helminthiasis
+底を打つ	そこをうつ	5	0	0	to hit the bottom; to bottom out
+漕艇場	そうていじょう		0	0	rowing course; rowing centre (center)
+夕座	ゆうざ		0	0	evening service
+麕;麞;麇	のろ;ノロ		0	1	European roe deer (Capreolus capreolus)
+投資拡大	とうしかくだい		0	0	increased investment
+砕氷艦	さいひょうかん		0	0	naval ice-breaker
+誕生パーティー	たんじょうパーティー		0	0	birthday party
+蔟;蚕簿;簇	まぶし=蔟,蚕簿;ぞく=蔟,簇		0	0	cocoon holders
+耕田	こうでん		0	0	cultivated field (for rice, etc.)
+５５年体制	ごじゅうごねんたいせい		0	0	1955 System; Japanese political alignment with the LDP in government and the JSP in opposition, which lasted until 1993
+５秒ルール	ごびょうルール		0	0	five-second rule
+糟酢;滓酢;粕酢	かすず		0	0	vinegar made from sake lees
+龕屋	がんや		0	0	place to store a body in a coffin before burial (Okinawa)
+蚕糞	こくそ;こぐそ		0	0	silkworm droppings
+投身自殺	とうしんじさつ		0	0	suicide by throwing oneself to one's death; leaping to one's death
+引張接着強さ	ひっぱりせっちゃくつよさ		0	0	tensile bond strength; adhesive strength under tension; pull strength
+底知れず	そこしれず		0	0	bottomless; unlimited; immeasurable; inexhaustible
+枕叩き;まくら叩き;枕たたき	まくらたたき		0	0	pillow fight
+投げ合い	なげあい		0	0	fight in which things are thrown at each other (e.g. pie fight)|pitching duel
+誕生仏	たんじょうぶつ		0	0	statue of the birth of Buddha (right hand pointing at the heavens, left hand pointing at the earth)
+５Ｗ１Ｈ	ごダブリューいちエッチ		0	0	the five Ws and one H (who, what, when, where, why and how); 5W1H
+投資顧問	とうしこもん		0	0	investment advisor; financial adviser
+箕	み		0	0	winnow; winnowing basket; winnowing fan
+投句	とうく		0	0	submitting a haiku (for publication)
+誕生地	たんじょうち		0	0	one's birthplace; one's native place
+５円玉;五円玉	ごえんだま		0	0	5 yen coin
+ひっかけ鉤;引っ掛け鉤	ひっかけかぎ		0	0	grappling hook; grappling iron
+引っ張り合う;引っ張りあう;引っぱり合う;ひっぱり合う;引っぱりあう	ひっぱりあう	5	0	0	to pull from both ends; to pull from both sides; to play tug of war
+引き破る;引破る	ひきやぶる	5	0	0	to tear; to rip; to rend
+引っ詰める	ひっつめる	1	0	0	to pull one's hair back into a bun
+夕食時	ゆうしょくじ		0	0	dinnertime; suppertime
+引っ張り込む;引っ張りこむ;ひっぱり込む;引っぱり込む;引っぱりこむ	ひっぱりこむ	5	0	0	to drag in; to pull in
+投げ合う;投合う	なげあう	5	0	0	to throw something to each other; to pass something back and forth; to bandy something around|to take part in a pitching duel
+誕生日会	たんじょうびかい		0	0	birthday party; birthday meet-up
+砕波	さいは		0	0	breaker; breaking wave; spilling breaker; surging breaker
+砕け波;くだけ波	くだけなみ		0	0	breaker; breaking wave; broken sea
+投写	とうしゃ		0	0	projection (of images)
+引き切る;引切る;挽き切る	ひききる	5	0	0	to saw off|to interrupt; to suspend; to discontinue
+膕;引屈	ひかがみ;ひっかがみ;よほろ=膕;よぼろ=膕		0	1	popliteal fossa; popliteal space; area behind the knee
+引っかき傷;ひっかき傷;引っ掻き傷;引っ掻き疵;引っかき疵;引っ掻ききず;ひっ掻き傷;ひっかき疵;引っ搔き傷;引っ搔き疵;引っ搔ききず	ひっかききず		0	0	scratch; scratch mark
+蠕動運動	ぜんどううんどう		0	0	peristalsis; peristaltic movement; vermiculation
+枕を交わす	まくらをかわす	5	0	0	to sleep together (for a man and a woman); to make love
+投げ銭;投銭	なげせん;なげぜに		0	0	tossed coin (to a street performer or beggar)
+引き締まった	ひきしまった		0	0	lean; firm; toned (body, muscles); compact
+引越し蕎麦	ひっこしそば		0	0	soba given to one's new neighbors after moving in
+枕営業	まくらえいぎょう		0	0	trading sexual favours (for career advancement, etc.)
+引き釣り;引釣り;引釣;引き釣	ひきづり		0	0	trolling (fishing)
+投扇興	とうせんきょう		0	0	fan tossing game
+引っ張り強さ	ひっぱりづよさ		0	0	tensile strength
+底部	ていぶ		0	0	base; bottom
+引き際	ひきぎわ		0	0	moment to quit; way to quit
+井楼	せいろう		0	0	wooden watchtower; battlefield watchtower
+誕プレ	たんプレ		0	0	birthday present
+誕生日プレゼント	たんじょうびプレゼント		0	0	birthday present
+投資環境	とうしかんきょう		0	0	investment climate; investment environment
+引け相場	ひけそうば		0	0	closing price (stock-market); closing quotation
+底堆石	ていたいせき		0	0	ground moraine
+投影面積	とうえいめんせき		0	0	projected area
+投資戦略	とうしせんりゃく		0	0	investment strategy
+投戦	とうせん		0	0	investment strategy
+引掛シーリング;引っ掛けシーリング;引掛けシーリング	ひっかけシーリング		0	0	ceiling rosette; electrical outlet attached to the ceiling for suspending electrical light fixtures
+引っ張り下ろす;引っ張り降ろす	ひっぱりおろす	5	0	0	to pull down; to haul down
+引っ張り回す;引っ張りまわす;引っぱり回す;ひっぱり回す;引っぱりまわす	ひっぱりまわす	5	0	0	to pull around; to drag around; to take around; to show around
+引っ捕まえる	ひっつかまえる	1	0	0	to seize; to grab; to collar
+引きずり降ろす;引き摺り下ろす;引きずり下ろす;引きずりおろす;引き摺り降ろす;引き摺りおろす	ひきずりおろす	5	0	0	to drag down; to pull down|to force out (of power, office, role, etc.)
+夕蝉;夕ぜみ;夕蟬	ゆうぜみ		0	0	cicada singing at dusk
+底が割れる	そこがわれる	1	0	0	to be found out; to be seen through; to be exposed; to come to light
+引き比べる	ひきくらべる	1	0	0	to compare
+投球当時	とうきゅうとうじ		0	0	time of pitch
+投げナイフ	なげナイフ		0	0	throwing knife
+引き回し;引き廻し;引廻し;引回し	ひきまわし		0	0	taking someone around|guidance
+強盗提灯;龕灯提灯	がんどうちょうちん		0	0	flashlight-like lantern with a freely rotating candle that only directs light forward
+井蛙は以って海を語る可からず	せいあはもってうみをかたるべからず		0	0	a narrow-minded person cannot understand the ways of the world; a frog in the well cannot understand the ocean even if it is explained to it
+投法	とうほう		0	0	way of throwing (esp. in baseball); throwing technique; pitching technique
+引火源	いんかげん		0	0	ignition source
+引っ張りタイヤ	ひっぱりタイヤ		0	0	stretched tire (tyre); narrow tire mounted on a wide rim to achieve a low-profile look
+引っ掻き反射;ひっかき反射	ひっかきはんしゃ		0	0	scratch reflex
+ひっかき硬さ;引っかき硬さ;引っ掻き硬さ	ひっかきかたさ		0	0	scratch hardness
+五本の指に入る;５本の指に入る	ごほんのゆびにはいる	5	0	0	to be among the top five; to be one of the five best
+夕暮れ泣き;夕暮泣き	ゆうぐれなき		0	0	baby colic
+引っつれる	ひっつれる	1	0	0	to get hitched; to marry
+夕	ゆう		5	0	evening
+底生動物	ていせいどうぶつ		0	0	benthic animal; benthonic animal; zoobenthos
+５１％攻撃;５１パーセント攻撃	ごじゅういちパーセントこうげき		0	0	51% attack (e.g. on a cryptocurrency); disruptive attack on a blockchain by majority holders of computing power
+夕暮れ時	ゆうぐれどき		0	0	time around sunset; early evening
+投げキッス	なげキッス		0	0	thrown kiss; blown kiss; air kiss
+蚕玉;蚕霊	こだま		0	0	guardian deity of silkworms
+引かれ者	ひかれもの		0	0	convict on their way to prison
+引かれ者の小唄	ひかれものこうた		0	0	putting on a brave front; pretending one doesn't care; song of a convict on their way to prison
+引き込み式	ひきこみしき		0	0	retractable (e.g. tape measure, landing gear)
+引用元	いんようもと		0	0	quotation source; citation source; reference source
+誕生月	たんじょうづき		0	0	month of birth; birthday month
+蚕繭	さんけん		0	0	silkworm cocoon
+５０００円券;五千円券	ごせんえんけん		0	0	5,000 yen bill
+５０００円札;五千円札	ごせんえんさつ		0	0	5,000 yen bill
+投資法人	とうしほうじん		0	0	investment corporation
+底知れない	そこしれない	i	0	0	bottomless; unlimited; immeasurable; inexhaustible
+引違い窓	ひきちがいまど		0	0	double sliding window
+引き揃え;引きそろえ	ひきそろえ		0	0	knitting using multiple strands of yarn as one
+丕業	ひぎょう		0	0	great deed; great undertaking
+引っ越し貧乏;引越し貧乏	ひっこしびんぼう		0	0	poverty caused by the high costs of (repetitive) moving
+耕耘;耕うん;耕芸	こううん		0	0	plowing and weeding; farming; cultivation; tillage
+夕虹	ゆうにじ		0	0	evening rainbow
+投企	とうき		0	0	projection; project; philosophical concept introduced by Heidegger (Entwurf)
+夕影	ゆうかげ		0	0	light of the setting sun|figure lit by the evening sun
+枕飯	まくらめし		0	0	cooked rice placed at the bedside or grave of the deceased
+枕団子	まくらだんご		0	0	small sweet rice cakes placed at the bedside of the deceased
+枕飾り	まくらかざり		0	0	temporary altar at the bedside of a deceased person
+砕屑	さいせつ		0	0	clastic
+底辺層	ていへんそう		0	0	lower classes; proletariat; underclass
+引き合いに出す	ひきあいにだす	5	0	0	to cite as an example; to refer to; to quote
+蚕棚	かいこだな		0	0	silkworm growing-bed; rack of shelves for rearing silkworms; silkworm shelf|bunk; one of a tier of bunks; cramped bedroom
+枕返し	まくらがえし		0	0	makuragaeshi; monster that flips pillows over at night|changing a pillow position (esp. for a dead body)|acrobatic routine involving multiple wooden pillows
+５時;五時	ごじ		0	0	five o'clock
+引越し祝い;引っ越し祝い	ひっこしいわい		0	0	housewarming gift; housewarming
+５Ｓ	ごエス		0	0	5S (workplace organization system); Sort, Set in order, Shine, Standardize, and Sustain
+曳家;曳き家;曳き屋;曳屋;引き家;引家	ひきや		0	0	building relocation (without disassembly); house relocation
+引きも切らない	ひきもきらない	i	0	0	incessant; uninterrupted; continuous
+底盤	ていばん		0	0	base slab|batholith
+投げ込み;投込み	なげこみ		0	0	throwing in; tossing in|insert (in a newspaper, book, etc.)|free-style flower arrangement
+引けを取らない;引けをとらない;ひけを取らない	ひけをとらない	i	0	0	not losing out (to); holding one's own (against); comparing favorably (with); being a fair match (for)
+枕状溶岩	ちんじょうようがん		0	0	pillow lava
+５つの小;五つの小	いつつのこ		0	0	five small things to keep in mind when holding or attending a party during the COVID-19 pandemic (to gather in small numbers, to break it up after about an hour, to talk quietly, to use small dishes for sharing food, to be careful to wear a mask, to ventilate the space, and to wash one's hands); the five smalls
+引き結ぶ	ひきむすぶ	5	0	0	to connect; to link together; to pull together; to draw together|to close tightly; to purse (e.g. lips)
+投壺;投壷	とうこ		0	0	pitch-pot (stick-throwing game)
+５つ星;五つ星;五ツ星	いつつぼし		0	0	five stars (rating)

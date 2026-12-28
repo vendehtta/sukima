@@ -1,0 +1,1106 @@
+発条;撥条;弾機	ばね;ぜんまい=発条,撥条;はつじょう=発条,撥条;だんき=弾機;バネ		5	1	spring (e.g. coil, leaf); mainspring; power spring
+綾錦	あやにしき		0	0	twill damask and brocade
+綾糸	あやいと		0	0	colored thread; coloured thread; thread of cat's cradle; heddle thread
+綾織り;綾織;あや織り	あやおり		0	0	twill (fabric)
+綾布	あやぬの		0	0	twill damask and brocade
+我;吾;吾れ;我れ	われ;わ=我,吾;あれ;あ=我,吾;わぬ=我,吾;わろ=我		4	0	I; me|oneself
+劾奏	がいそう		0	0	report of an official's offence to the emperor (offense)
+歓待;款待	かんたい		1	0	warm welcome; friendly reception; hospitality; entertainment
+弾傷;丸傷	たまきず		0	0	bullet wound; gunshot wound
+挟撃;挾撃	きょうげき		0	0	pincer movement; pincer attack
+玉;球;珠;弾	たま		7	0	ball; sphere; globe; orb|bead (of sweat, dew, etc.); drop; droplet|ball (in sports)|pile (of noodles, etc.)|bullet
+傾き	かたむき		1	0	slope; inclination; list|tendency; trend; bent; disposition|slope (of a linear function)
+傾ける	かたむける	1	5	0	to incline; to lean; to tip; to tilt|to devote oneself to; to concentrate on; to pour one's energy into|to ruin; to squander; to empty|to drink (alcohol)
+雪崩れる;傾れる	なだれる	1	0	0	to slope; to descend|to slide (snow, etc.)
+なだれ落ちる;雪崩落ちる;傾れ落ちる	なだれおちる	1	0	0	to slide down (snow, etc.)
+傾角	けいかく		0	0	inclination
+傾向	けいこう		7	0	tendency; trend; inclination
+傾国	けいこく		0	0	beauty; siren|courtesan; prostitute
+傾差	けいさ		0	0	dip (of the compass)
+傾斜	けいしゃ		7	0	inclination; slant; slope; bevel
+傾斜角	けいしゃかく		0	0	angle of inclination
+傾斜度	けいしゃど		0	0	gradient
+傾斜面	けいしゃめん		0	0	inclined plane; slope
+傾城;契情	けいせい		1	0	beauty; siren|courtesan; prostitute
+傾注	けいちゅう		4	0	devotion; concentration
+傾聴;傾聽	けいちょう		1	0	listening closely
+傾度	けいど		0	0	inclination
+傾倒	けいとう		1	0	devoting oneself to; concentrating on; being an ardent admirer of; having great esteem for
+傾覆	けいふく		0	0	turning upside down
+傾瀉	けいしゃ		0	0	decanting
+吾子	あこ;わこ		0	0	my child
+吾木香;吾亦紅	われもこう		0	0	burnet
+交合;媾合	こうごう		0	0	sexual union; congress
+絞り;搾り	しぼり		4	0	tie-dye; tie-dyeing|aperture (e.g. camera, iris of the eye); aperture stop; stop|contraction; squeezing; choke
+恨み;憾み;怨み	うらみ		6	0	resentment; grudge; malice; bitterness|matter for regret; regret
+混交;混淆;渾淆	こんこう		0	0	mixture; intermixture; mixing up; jumbling together|contamination; creation of unorthodox words or phrases by combining terms of similar form or meaning
+混沌;渾沌	こんとん		1	0	chaos; confusion; disorder|chaotic; confused; uncertain; disarrayed
+搾り取る;絞り取る;絞りとる;しぼり取る;搾りとる	しぼりとる	5	0	0	to exploit; to extort; to squeeze (someone)|to squeeze (e.g. oil, juice); to wring out; to press out
+搾取	さくしゅ		6	0	exploitation; bleeding dry; squeezing dry|milking (e.g. a cow's teat); extracting (a liquid) through squeezing
+搾乳	さくにゅう		1	0	milking (a cow)
+搾油	さくゆ		0	0	oil expression (extraction)
+爾後;而後	じご		0	0	thereafter
+爾来;而来	じらい		0	0	since then; after that
+疾っくに	とっくに		5	1	long ago; already; a long time ago
+疾患	しっかん		5	0	disease; ailment; illness
+疾走	しっそう		1	0	sprint; dash; scampering
+疾病	しっぺい		4	0	illness; disease
+疾風;早手	しっぷう=疾風;はやて		1	0	gale; strong wind; swift wind; fresh breeze (Beaufort scale)
+疾風迅雷	しっぷうじんらい		0	0	with lightning speed
+疾風怒濤;疾風怒涛	しっぷうどとう		0	0	storm and stress; Sturm und Drang
+斜め;斜;傾	ななめ;なのめ		6	0	slanting; tilted; sloping; diagonal|distorted (feeling); slanted (e.g. view of the world); bad (mood); amiss
+社	やしろ		0	0	(Shinto) shrine
+社員	しゃいん		7	0	company employee|member of a corporation; company stockholder (esp. in legal contexts)
+社員教育	しゃいんきょういく		0	0	employee training; employee education
+社員寮	しゃいんりょう		0	0	company dormitory
+社会	しゃかい		7	0	society; public; community; the world|social studies
+社会悪	しゃかいあく		0	0	social ills
+社会科学	しゃかいかがく		6	0	social science
+社会学	しゃかいがく		5	0	sociology
+社会主義	しゃかいしゅぎ		5	0	socialism
+社会主義者	しゃかいしゅぎしゃ		0	0	socialist (person)
+社会諸科学	しゃかいしょかがく		0	0	social sciences
+社会人	しゃかいじん		7	0	working adult; full-fledged member of society
+社会人枠	しゃかいじんわく		0	0	special consideration for non-traditional (older) students
+社会生物学	しゃかいせいぶつがく		0	0	sociobiology
+社会党	しゃかいとう		5	0	Socialist Party
+社会福祉	しゃかいふくし		5	0	social welfare
+社会面	しゃかいめん		5	0	social page (of newspaper); local news page
+社外	しゃがい		4	0	outside the company
+社外発信	しゃがいはっしん		0	0	external (to a company) communications
+社外秘	しゃがいひ		0	0	company secret
+社交	しゃこう		6	0	social life; social intercourse
+社交的	しゃこうてき		5	0	sociable
+社債	しゃさい		5	0	corporate bond; corporate debenture
+社説	しゃせつ		7	0	editorial; leading article; leader
+社宅	しゃたく		4	0	company housing; housing provided by one's company
+社団法人	しゃだんほうじん		5	0	corporate juridical person; incorporated body; corporation
+社長	しゃちょう		7	0	company president; manager; director
+社内	しゃない		5	0	within a company; in-house|within a shrine; shrine precincts
+社内情報	しゃないじょうほう		0	0	company-internal information
+社名	しゃめい		5	0	company name; name of a company
+社用	しゃよう		1	0	company business
+社用車	しゃようしゃ		0	0	company car
+社用族	しゃようぞく		0	0	expense-account spenders
+詳しい;精しい;委しい	くわしい	i	7	0	detailed; full; minute|knowing very well; knowledgeable (about); well-acquainted (with); well-informed (about)
+弾車;弾み車;勢車;勢み車	はずみぐるま		0	0	flywheel
+精	せい		5	0	spirit; sprite; nymph|energy; vigor (vigour); strength|fine details|semen
+精一	せいいつ		0	0	purity
+精一杯;精いっぱい	せいいっぱい		5	0	the best one can do; one's best effort|with all one's might; to the best of one's ability
+精鋭	せいえい		4	0	elite; best; pick; cream of the crop
+精液	せいえき		1	0	semen
+精巧	せいこう		4	0	elaborate; delicate; exquisite
+精査	せいさ		1	0	close investigation; careful examination; scrutiny
+精細	せいさい		1	0	fine; minute; detailed; meticulous
+精算	せいさん		6	0	exact calculation; squaring of accounts; adjustment
+精子	せいし		5	0	sperm
+精神	せいしん		7	0	mind; spirit; soul; heart|attitude; mentality; will; intention|spirit (of a matter); essence; fundamental significance
+精神異常者	せいしんいじょうしゃ		0	0	psychotic
+精神医学者	せいしんいがくしゃ		0	0	psychiatrist
+精神衛生	せいしんえいせい		1	0	mental health; mental hygiene
+精神科	せいしんか		4	0	psychiatry
+精神的苦痛	せいしんてきくつう		0	0	mental anguish
+精神的指導者	せいしんてきしどうしゃ		0	0	spiritual leader
+精神薄弱	せいしんはくじゃく		4	0	mental retardation; mentally retarded
+精進	しょうじん;そうじん;しょうじ;そうじ		1	0	concentration; diligence; devotion|asceticism; zeal in one's quest for enlightenment|adherence to a vegetarian diet
+精粋	せいすい		0	0	purity; unselfishness
+精髄	せいずい		0	0	essence; kernel; spirit; pith
+精製	せいせい		4	0	refining; purification
+精選	せいせん		1	0	careful selection
+精巣	せいそう		0	0	testicle
+精通	せいつう		6	0	having deep knowledge of; being expert in; being well versed in; being conversant with|(a boy's) first ejaculation; semenarche
+精度	せいど		4	0	precision; accuracy
+精読	せいどく		0	0	intensive reading; conning
+精肉	せいにく		1	0	(good quality) meat; processed meat; small goods
+精嚢	せいのう		0	0	seminal vesicle
+精白率	せいはくりつ		0	0	degree of milling (of rice)
+精薄	せいはく		0	0	mental retardation (pejorative); mentally retarded
+精米	せいまい		4	0	rice polishing; polished rice
+精密	せいみつ		7	0	precise; exact; detailed; accurate
+精密誘導ミサイル	せいみつゆうどうミサイル		0	0	precision guided missile
+精力	せいりょく		4	0	energy; vigor; vigour; vitality
+精励	せいれい		0	0	diligence; industry; assiduity; hard work
+精霊	せいれい		0	0	spirit; soul; ghost
+精霊信仰	せいれいしんこう		0	0	animism
+精錬;製錬;精煉	せいれん		1	0	refining; refinement; smelting|training
+精錬所	せいれんしょ;せいれんじょ		0	0	refinery; smelting works
+精緻	せいち		1	0	delicate; minute; fine; detailed
+早い;速い;疾い;捷い	はやい	i	6	0	fast; quick; hasty; brisk|early (in the day, etc.); premature|(too) soon; not yet; (too) early|easy; simple; quick
+唾;唾き	つば=唾;つばき;つわき;つわ=唾;つ=唾;つわっぱ=唾		6	0	saliva; spit; sputum
+唾液	だえき		0	0	saliva; sputum
+弾き玉	はじきだま		0	0	marbles
+はじき出す;弾き出す;弾きだす	はじきだす	5	0	0	to flick out; to spring out; to repel|to calculate; to work out|to expel (from a group); to drive out; to ostracize|to raise funds
+弾く	はじく	5	5	1	to flip; to snap; to flick|to repel|to use (an abacus); to calculate|to strum; to pluck the strings (of a guitar, etc.)
+弾く	ひく	5	5	0	to play (a stringed or keyboard instrument)
+弾ける	はじける	1	0	0	to burst open; to split open; to pop|to be bursting with (e.g. youth, laughter, flavor)|to bounce; to bound
+弾み;勢み	はずみ		5	0	bounce; spring; rebound|momentum; impetus; impulse; stimulus|moment; instant; impulse; chance
+弾む;勢む	はずむ	5	6	0	to spring; to bound; to bounce|to be stimulated; to be encouraged; to get lively|to pay handsomely; to splurge; to part eagerly with (money, etc.)|to breathe hard; to pant; to be out of breath
+弾圧	だんあつ		7	0	oppression; suppression; pressure
+弾雨	だんう		0	0	hail of bullets
+弾劾	だんがい		4	0	impeachment|denunciation; accusation; censure; arraignment
+弾丸	だんがん		4	0	bullet; shot; shell
+弾痕	だんこん		1	0	bullet hole; bullet mark
+弾性	だんせい		1	0	elasticity
+弾頭	だんとう		5	0	warhead
+弾道	だんどう		5	0	trajectory; line of fire|ballistic
+弾道弾	だんどうだん		0	0	(ballistic) missile
+弾道弾迎撃ミサイル	だんどうだんげいげきミサイル		0	0	anti-ballistic missile; ABM
+弾幕	だんまく		0	0	(artillery) barrage|bullet hell; curtain fire; screen-filling barrage of (usu. slow-moving) enemy bullets|barrage of scrolling comments (overlaid on an online video)
+弾薬	だんやく		5	0	ammunition; ammo
+弾力	だんりょく		5	0	elasticity; flexibility
+東;吾妻;吾嬬	あずま;あづま		0	0	wagon; yamatogoto; six-stringed native Japanese zither|my spouse
+派	は		5	0	clique; group; coterie|(political) faction; wing; party; camp|school|sect; denomination
+派遣	はけん		7	0	dispatch; despatch; deployment|temporary employee (esp. from an agency); temporary worker; agency temp
+派手	はで		7	0	showy; loud; gay; flashy
+派生	はせい		6	0	derivation
+派生語	はせいご		0	0	derivative (word)
+派生的	はせいてき		0	0	derivative; secondary
+派閥	はばつ		7	0	clique; faction
+氾濫;汎濫;はん濫;氾らん	はんらん;ハンラン		6	0	overflowing; flood; inundation; deluge|oversupply; plethora
+挽く;碾く	ひく	5	0	0	to saw|to grind (e.g. coffee beans); to mill
+尾	お		7	0	tail (animal, kite, comet, etc.); tail end|slope at the foot of a mountain
+尾を引く	おをひく	5	0	0	to leave a trail; to leave traces; to have a lasting effect
+尾行	びこう		1	0	shadow; tail; following
+尾根	おね		4	0	(mountain) ridge
+尾状	びじょう		0	0	tail; caudal
+尾状花	びじょうか		0	0	catkin
+尾長	おなが;オナガ		0	1	azure-winged magpie (Cyanopica cyana)|long-tailed
+尾部	びぶ		0	0	tail; caudal
+尾翼	びよく		1	0	tail (of an aircraft); empennage; tail assembly
+敷居;閾	しきい;しきみ=閾;しき=閾		6	0	threshold (esp. one with grooves for sliding doors); sill
+蕗;苳;款冬;菜蕗	ふき;ふふき=蕗;フキ		1	1	giant butterbur (Petasites japonicus); Japanese sweet coltsfoot
+放す	はなす	5	6	0	to release; to let go; to free; to set free|to add (pieces of eggplant, potato, etc.) to water, broth, etc.
+放っとく	ほっとく	5	0	1	to leave alone; to leave as is; to ignore; to neglect
+放つ	はなつ	5	6	0	to fire (gun, arrow, questions, etc.); to shoot; to hit (e.g. baseball); to break wind|to set free; to release; to let loose|to emit (e.g. light); to give off (e.g. a scent)|to send out (a person to carry out a duty)|to set fire to
+放り込む;ほうり込む	ほうりこむ	5	0	0	to throw into; to toss into
+放り出す;ほうり出す	ほうりだす	5	0	0	to throw out|to drop; to toss; to dump|to abandon; to neglect; to leave behind; to give up|to dismiss; to fire; to expel
+放り上げる	ほうりあげる	1	0	0	to hurl up
+放る;抛る	ほうる;ほる	5	7	0	to throw; to fling; to hurl; to toss|to neglect; to abandon; to leave alone; to give up on
+放れる	はなれる	1	5	0	to get free (from); to be freed; to be released
+放映	ほうえい		5	0	televising; broadcasting; airing
+放火	ほうか		7	0	arson; setting fire
+放課後	ほうかご		4	0	after school (at the end of the day)
+放棄;抛棄	ほうき		7	0	abandonment; renunciation; resignation; abdication (responsibility, right)
+放言	ほうげん		1	0	careless remark
+放射	ほうしゃ		4	0	radiation; emission
+放射性	ほうしゃせい		5	0	radioactive
+放射性廃棄物	ほうしゃせいはいきぶつ		0	0	radioactive waste
+放射線	ほうしゃせん		5	0	radiation
+放射線科	ほうしゃせんか		0	0	radiology department
+放射線科医	ほうしゃせんかい		0	0	radiologist
+放射線学	ほうしゃせんがく		0	0	radiology
+放射線感受性	ほうしゃせんかんじゅせい		0	0	radiosensitivity; radiosensitive
+放射線技師	ほうしゃせんぎし		0	0	radiology technician; radiographer
+放射能	ほうしゃのう		7	0	radioactivity
+放縦	ほうじゅう;ほうしょう		0	0	self-indulgence; looseness; dissolution; licence
+放出	ほうしゅつ		4	0	release; emission; ejection
+放心	ほうしん		1	0	absentmindedness; peace of mind
+放水	ほうすい		4	0	hosing down; drainage; discharge of water; spraying with water
+放水路	ほうすいろ		0	0	flood bypass; floodway; discharge channel; diversion channel
+放送	ほうそう		7	0	broadcast; broadcasting
+放送局	ほうそうきょく		0	0	broadcasting station; broadcaster
+放題	ほうだい		5	0	(doing) as one pleases; to one's heart's content; letting (something) go unchecked; leaving uncontrolled
+放置	ほうち		6	0	leaving as is; leaving alone; leaving to chance; neglecting
+放逐	ほうちく		1	0	expulsion; ousting; ejection; dismissal
+放電	ほうでん		1	0	electrical discharge
+放蕩	ほうとう		1	0	dissipation; prodigality; debauchery
+放尿	ほうにょう		0	0	urination
+放任	ほうにん		6	0	noninterference; leaving something to take its own course; giving someone a free hand with something
+放任主義	ほうにんしゅぎ		0	0	principle of laissez-faire
+放熱	ほうねつ		1	0	radiant heat; heat radiation; heat dissipation; thermolysis
+放念	ほうねん		0	0	setting one's mind at ease; not feeling that one need be concerned (about something); feeling free to disregard (something)
+放物線;抛物線	ほうぶつせん		0	0	parabola
+放牧	ほうぼく		1	0	pasturage; grazing
+放免	ほうめん;ほうべん		1	0	release (from custody); discharge; liberation; setting free
+放浪	ほうろう		4	0	wandering
+放浪者	ほうろうしゃ		0	0	vagrant; vagabond; drifter
+簾;簀垂れ	すだれ;す=簾		0	1	bamboo screen; rattan blind|bamboo mat (for rolling sushi)
+夾雑物	きょうざつぶつ		0	0	foreign element; impurity; admixture
+夾竹桃	きょうちくとう		0	0	oleander; Nerium oleander var. indicum; rosebay
+麾下;旗下	きか		0	0	under the command (of); under the banner (of); influenced (by)
+渾然;混然	こんぜん		1	0	whole; entire; harmonious; well-rounded
+熾す	おこす	5	0	0	to build (a fire); to make; to start; to light
+熾烈;し烈	しれつ;しきれつ=熾烈		0	0	fierce (fight, competition, etc.); severe; hot; hard
+燠;熾	おき		0	0	embers; live charcoal
+熾火;おき火;燠火	おきび		0	0	glowing ember (either red hot charcoal or the glowing remains of burnt firewood); live charcoal
+脾腫	ひしゅ		0	0	splenomegaly; enlarged spleen
+脾臓	ひぞう		0	0	spleen
+膾炙	かいしゃ		0	0	becoming well-known; becoming common knowledge
+躾	しつけ		5	1	discipline; training; teaching manners
+躾ける;躾る	しつける	1	0	1	to train; to discipline; to teach manners
+しつけ方;躾け方;躾方;仕付け方;仕付方	しつけかた		0	0	way of training; method of bringing up children
+軋る;轢る;輾る	きしる	5	0	1	to creak; to squeak; to grate; to grind
+騾馬	らば;ラバ		0	1	mule
+髀肉;脾肉	ひにく		0	0	round meat; meat from a pig's thigh (from which ham is made)
+鼾	いびき;イビキ		5	1	snoring; snore
+鼾睡	かんすい		0	0	sleeping while snoring; snoring sleep
+鼾声	かんせい		0	0	snoring sound
+傾く	かたむく;かたぶく	5	5	0	to incline toward; to slant; to lurch; to heel over|to go down (sun); to wane; to sink; to decline
+傾ぐ	かしぐ;かたぐ	5	0	0	to incline toward; to slant; to lurch; to heel over|to go down (sun); to wane; to sink; to decline
+傾げる	かしげる;かたげる	1	5	0	to tilt (esp. head); to lean; to incline; to slant
+精兵	せいびょう;せいへい		0	0	picked troops; elite soldiers; crack troops
+派出所	はしゅつじょ;はしゅつしょ		6	0	branch office|police box; local police station
+逢引;逢い引き;逢引き;媾曳;媾曳き	あいびき		0	0	(secret) date; clandestine meeting; assignation; tryst
+あだ名;渾名;綽名;諢名;仇名	あだな;こんめい=渾名,諢名		5	0	nickname
+綾取り;あや取り;綾取	あやとり		0	1	cat's cradle
+滾々;滾滾;渾渾;渾々;混混;混々	こんこん		0	0	copious (flowing)
+閾値;しきい値;いき値	いきち=閾値,いき値;しきいち=閾値,しきい値		3	0	threshold (amount, dose, etc.)
+絞る;搾る	しぼる	5	7	0	to wring (towel, rag); to squeeze|to squeeze (fruit to extract juice); to press; to extract; to milk|to rack (one's brains); to strain (one's voice)|to extort; to exploit|to chew out; to reprimand severely; to rake over the coals; to give a sound scolding
+全て;総て;凡て;惣て;渾て;総べて	すべて		5	1	everything; all; the whole|entirely; completely; wholly; all
+精々;精精	せいぜい		5	1	at the most; at best; to the utmost; as much (far) as possible
+なだれ込む;雪崩れ込む;雪崩込む;傾れ込む	なだれこむ	5	0	0	to rush into; to surge into; to crowd into
+挟む;挿む;挾む	はさむ	5	6	0	to hold between (e.g. one's fingers, chopsticks); to grip (from both sides)|to put between; to sandwich between; to insert; to interpose|to catch (e.g. a finger in a door); to trap; to pinch|to insert (e.g. a break into proceedings); to interpose (e.g. an objection); to interject; to throw in (e.g. a joke)|to be on either side of (a road, table, etc.); to have between each other; to be across (a street, river, etc.)
+尾灯;尾燈	びとう		0	0	tail-light (taillight); tail lamp (taillamp); rear light
+我が;我;吾が	わが		7	0	my; our; one's own
+我輩;吾輩;我が輩;吾が輩;わが輩	わがはい		1	0	I; me; myself
+我ら;我等;吾等;吾ら	われら		4	0	we; us
+我々;吾々;我我;吾吾	われわれ		7	0	we
+社歌	しゃか		0	0	company song
+精気	せいき		0	0	(mind and) spirit; life energy; vitality; essence
+抛擲;放擲	ほうてき		0	0	abandoning; giving up; quitting
+精到	せいとう		0	0	meticulous
+派米	はべい		0	0	dispatching to the US; despatching to the US
+派出	はしゅつ		0	0	sending out; dispatching; despatching
+放流	ほうりゅう		4	0	discharge (e.g. of water from a dam)|release (of young fish into a river, pond, etc.); stocking (a river, etc. with fish)
+疾駆	しっく		1	0	riding fast; driving a horse fast
+唾液腺	だえきせん		0	0	salivary gland
+弾力性	だんりょくせい		0	0	elasticity; resilience; flexibility; adaptability
+弾性率	だんせいりつ		0	0	modulus of elasticity
+弾奏	だんそう		0	0	performance; playing on stringed instruments
+弾倉	だんそう		0	0	magazine (of a firearm)
+派兵	はへい		5	0	dispatch of troops; despatch of troops
+放し飼い	はなしがい		1	0	free range breeding; pasturing; grazing|letting run free (dog, child, etc.)
+放談	ほうだん		0	0	free talk; irresponsible talk
+放屁	ほうひ		0	0	breaking wind; fart
+放逸;放佚	ほういつ		0	0	self-indulgence; looseness; dissoluteness
+放校	ほうこう		0	0	expulsion from school
+放漫	ほうまん		1	0	whimsy; looseness; indiscretion; laxity
+精華	せいか		1	0	essence; quintessence; flower; glory
+傾らか	なだらか		0	1	gently sloping; gentle; easy|smooth
+尾てい骨;尾骶骨	びていこつ;ビテイコツ		0	0	coccyx; tailbone
+疾うに	とうに		0	1	long ago; a long time ago; already
+自今;爾今;而今	じこん		0	0	from now on; hereafter
+疚しい;疾しい	やましい	i	0	1	feeling guilty; having a guilty conscience; having qualms about
+精神薄弱児	せいしんはくじゃくじ		0	0	mentally-handicapped (retarded) child; weak-minded child
+精神薄弱者	せいしんはくじゃくしゃ		0	0	feeble-minded (weak-minded) person; mentally deficient person
+精薄児	せいはくじ		0	0	mentally-handicapped (retarded) child (pejorative); weak-minded child
+渾身	こんしん		0	0	one's whole body; all of one's might
+尾鰭;尾ひれ	おひれ		0	0	tail and fins|embellishment (of a story, rumor, etc.); exaggeration
+尾鰭;尾びれ	おびれ		0	0	caudal fin; tail fin
+尾長猿	おながざる;オナガザル		0	1	cercopithecoid (any Old World monkey of family Cercopithecidae, esp. the guenons of genus Cercopithecus)
+精麦	せいばく		0	0	polished barley or wheat
+精白	せいはく		0	0	refining; polishing (of rice)
+精勤	せいきん		0	0	diligence; good attendance
+精根	せいこん		0	0	energy; vitality; mental determination
+精魂	せいこん		1	0	soul; spirit
+精練	せいれん		0	0	scouring; degumming|training|refining; refinement; smelting
+精粗	せいそ		0	0	fineness or coarseness; minuteness or roughness
+精糖	せいとう		0	0	refined sugar; sugar refining
+精油	せいゆ		0	0	essential oil; volatile oil|refined oil
+社団	しゃだん		1	0	corporation; association
+社屋	しゃおく		4	0	company office building
+社運	しゃうん		1	0	company fortunes; future of a company
+社是	しゃぜ		0	0	company policy
+妾腹	しょうふく;めかけばら		0	0	illegitimate (e.g. born to a mistress)
+社会科	しゃかいか		4	0	social studies
+社寺	しゃじ		1	0	shrines and temples
+社殿	しゃでん		1	0	(main building of a) Shinto shrine
+放牧地	ほうぼくち		0	0	grazing land; pasture
+放浪癖	ほうろうへき		0	0	vagrant habits; vagabondism; wanderlust
+尾頭付き;尾頭付;御頭付き	おかしらつき		0	0	fish served whole (complete with head and tail)
+社会運動	しゃかいうんどう		4	0	social movement
+社会教育	しゃかいきょういく		4	0	social education
+社会資本	しゃかいしほん		5	0	social capital; SOC
+社会事業	しゃかいじぎょう		4	0	social work; social project; social enterprise; social welfare service
+社会性	しゃかいせい		4	0	sociality
+社会復帰	しゃかいふっき		4	0	rehabilitation (in society)
+社会保険	しゃかいほけん		5	0	social insurance
+社会保険庁	しゃかいほけんちょう		4	0	Social Insurance Agency
+社会保障	しゃかいほしょう		5	0	social security
+社会問題	しゃかいもんだい		5	0	social problem
+社告	しゃこく		4	0	(company) announcement
+社葬	しゃそう		5	0	company funeral
+弾除け;弾よけ	たまよけ		0	0	bulletproof; protection (or charm) against bullets
+渾然一体;混然一体	こんぜんいったい		0	0	in complete harmony
+手掛け;手懸け;手掛;手懸;妾	てかけ		0	0	handle|mistress; kept woman; concubine
+社内報	しゃないほう		1	0	company newsletter
+社中	しゃちゅう		1	0	in a company; troupe
+社友	しゃゆう		0	0	colleague; company friend
+社史	しゃし		1	0	history of a company
+社主	しゃしゅ		1	0	owner of a company; head of a company
+社会化	しゃかいか		0	0	socialization; socialisation
+社会心理学	しゃかいしんりがく		0	0	social psychology
+社会民主主義	しゃかいみんしゅしゅぎ		0	0	social democracy
+社会制度	しゃかいせいど		0	0	social system
+社会的	しゃかいてき		5	0	social; societal; societary
+社会政策	しゃかいせいさく		1	0	social policy
+社会部	しゃかいぶ		0	0	local news section; the city desk
+社会意識	しゃかいいしき		0	0	social consciousness
+社会鍋	しゃかいなべ		0	0	charity pot
+社印	しゃいん		0	0	official seal of a company
+社交性	しゃこうせい		1	0	sociability
+社交界	しゃこうかい		1	0	high society
+社交家	しゃこうか		0	0	sociable person
+社交辞令	しゃこうじれい		0	0	something said for politeness' sake; diplomatic language; honeyed words; lip service
+社命	しゃめい		0	0	company orders
+社風	しゃふう		1	0	corporate culture; company climate or spirit; the way a company does things
+社則	しゃそく		0	0	company regulations
+社家	しゃけ		0	0	family of Shinto priests serving a shrine on a hereditary basis
+社務	しゃむ		1	0	business affairs of a company|clerical business of a Shinto shrine
+社務所	しゃむしょ		0	0	shrine office; office of a Shinto shrine
+社章	しゃしょう		1	0	company badge
+社費	しゃひ		0	0	company expenses; at company expense
+社業	しゃぎょう		1	0	company's business
+社僧	しゃそう		0	0	priest attached to a shrine
+社歴	しゃれき		0	0	history of a company
+社線	しゃせん		0	0	private railway or bus line
+社賓	しゃひん		0	0	company guest
+社頭	しゃとう		0	0	front of (the main building of) a shrine
+唾棄	だき		0	0	disdain; contempt; scorn; abhorrence
+放水管	ほうすいかん		0	0	drainpipe
+放火狂	ほうかきょう		0	0	pyromania; a pyromaniac
+放火罪	ほうかざい		0	0	(the crime of) arson
+放出物資	ほうしゅつぶっし		0	0	released goods
+放列;砲列	ほうれつ		1	0	battery (of artillery, cameras, etc.); barrage
+放胆	ほうたん		0	0	boldness; fearlessness
+放送大学	ほうそうだいがく		0	0	continuing education courses offered via radio or television; open university
+放送法	ほうそうほう		0	0	(Japanese) Broadcast Act
+放送劇	ほうそうげき		1	0	radio drama
+放送衛星	ほうそうえいせい		0	0	broadcasting satellite
+放射性元素	ほうしゃせいげんそ		0	0	radioelement; radioactive element
+放射性同位体	ほうしゃせいどういたい		0	0	radioisotope
+放射性物質	ほうしゃせいぶっしつ		0	0	radioactive material
+放射能汚染	ほうしゃのうおせん		0	0	radioactive contamination
+放射能雨	ほうしゃのうう		0	0	radioactive rain
+放射能雲	ほうしゃのうぐも		0	0	radioactive cloud
+放射線療法	ほうしゃせんりょうほう		0	0	radiation therapy
+放埓;放埒	ほうらつ		0	0	licentious; profligate; dissipated; riotous
+放恣;放肆	ほうし		0	0	licentious; self-indulgent
+放鳥	ほうちょう		0	0	setting free a bird; bird to be set free
+放散	ほうさん		0	0	radiation; diffusion
+放電管	ほうでんかん		0	0	discharge tube
+放歌	ほうか		0	0	loud singing
+放歌高吟	ほうかこうぎん		0	0	loud singing
+放蕩息子	ほうとうむすこ		0	0	prodigal son; profligate son
+放熱器	ほうねつき		0	0	radiator
+尾羽	おは		0	0	tail and feathers
+尾花	おばな;オバナ		0	0	(ear of) Japanese pampas grass
+尾長鶏;尾長鳥	おながどり;オナガドリ		0	0	long-tailed cock; long-tailed fowl (variety of chicken)
+尾骨	びこつ		0	0	coccyx; tailbone
+尾錠	びじょう		0	0	buckle
+尾籠	びろう		0	0	indecent; indelicate
+自余;爾余	じよ		0	0	the others; the remainder
+綸子;綾子	りんず		0	0	figured satin
+派出婦	はしゅつふ		0	0	maid or housekeeper (in a visiting arrangement)
+派遣軍	はけんぐん		0	0	expeditionary force
+派遣隊	はけんたい		0	0	contingent; detachment
+精白米	せいはくまい		0	0	polished rice; uncooked white rice
+精白糖	せいはくとう		0	0	refined sugar
+精虫	せいちゅう		0	0	spermatozoon; sperm
+精妙	せいみょう		1	0	exquisite
+精舎;精舍	しょうじゃ		0	0	temple; monastery; convent
+精油所	せいゆしょ		0	0	oil refinery
+精神力	せいしんりょく		0	0	emotional strength; force of will
+精神分析	せいしんぶんせき		1	0	psychoanalysis
+精神年齢	せいしんねんれい		0	0	mental age
+精神安定剤	せいしんあんていざい		1	0	tranquilizer; tranquiliser
+精神医学	せいしんいがく		0	0	psychiatry
+精神労働	せいしんろうどう		0	0	brainwork
+精神的	せいしんてき		5	0	mental; spiritual; emotional
+精神病	せいしんびょう		1	0	mental illness; psychosis
+精神障害	せいしんしょうがい		4	0	mental disorder; mental disability; mental illness
+精神療法	せいしんりょうほう		0	0	psychotherapy
+精神鑑定	せいしんかんてい		1	0	psychiatric examination
+精悍	せいかん		0	0	virile; tough; masculine; intense
+精強	せいきょう		0	0	powerful
+精彩;生彩	せいさい		4	0	brilliance; luster; lustre; colorfulness|vividness; life
+精密科学	せいみつかがく		0	0	the exact sciences
+精密機械	せいみつきかい		0	0	precision instrument or machine
+精密機械工業	せいみつきかいこうぎょう		0	0	precision machinery industry
+精進日	しょうじんび		0	0	day of abstinence
+精進料理	しょうじんりょうり		0	0	vegetarian cuisine originally derived from the dietary restrictions of Buddhist monks
+精進揚げ	しょうじんあげ		0	0	vegetable tempura
+精進落ち	しょうじんおち		0	0	first meal (including meat or fish) taken after a period of abstinence
+精勤賞	せいきんしょう		0	0	prize for diligence or good attendance
+精義	せいぎ		0	0	detailed exposition
+精農	せいのう		0	0	hard-working farmer or agriculturalist
+精製法	せいせいほう		0	0	refining process
+精製品	せいせいひん		0	0	refined or finished goods
+精製糖	せいせいとう		0	0	refined sugar
+精管	せいかん		0	0	seminal duct
+精銅	せいどう		0	0	refined copper
+精確	せいかく		0	0	detailed and accurate; exhaustive and precise; meticulous; finely detailed
+精霊;聖霊	しょうりょう		1	0	spirit of the deceased
+精霊流し	しょうりょうながし		0	0	floating lanterns or offerings for the spirits of the deceased
+脾臟	ひぞう		0	0	spleen
+山吹;款冬;棣棠	やまぶき;ヤマブキ		1	0	kerria (Kerria japonica); Japanese yellow rose|bright golden yellow|gold coin (formerly used in Japan)
+綾絹	あやぎぬ		0	0	twilled silk fabric
+弾丸道路	だんがんどうろ		0	0	long, straight, wide-open highway
+弾片	だんぺん		0	0	shrapnel; shell or bullet fragment
+弾き手	ひきて		0	0	performer or player (of an instrument)
+弾き初め	ひきぞめ		0	0	initial playing of an instrument in the New Year
+弾劾裁判所	だんがいさいばんしょ		0	0	(Japanese) Court of Impeachment
+弾着	だんちゃく		0	0	hit (of a bullet, shell, etc.); impact
+弾着点	だんちゃくてん		0	0	point of impact
+弾着距離	だんちゃくきょり		0	0	range (of a gun)|distance travelled by a bullet (shell, etc.)
+弾き語り;弾語り	ひきがたり		1	0	singing to one's own accompaniment; reciting while playing the shamisen, biwa, etc.
+弾薬庫	だんやくこ		0	0	ammunition depot; ammunition dump; powder magazine
+疾呼	しっこ		0	0	shout
+妾出	しょうしゅつ		0	0	illegitimate (e.g. born to a mistress)
+妾宅	しょうたく		0	0	house in which a mistress is kept
+傾斜生産	けいしゃせいさん		0	0	priority production
+傾斜計	けいしゃけい		0	0	angle meter
+傾斜家賃	けいしゃやちん		0	0	progressive increase in rent
+挽き茶;挽茶;碾茶;碾き茶	ひきちゃ;てんちゃ=碾茶		0	0	powdered green tea (steamed and dried before being stone-ground)
+精出す	せいだす	5	0	0	to exert oneself
+絞り上げる;搾り上げる;しぼり上げる	しぼりあげる	1	0	0	to squeeze (to the utmost); to wring out|to squeeze (money) out of someone; to wring (money) from|to scold; to criticize severely; to lay into|to train ruthlessly; to give punishing training|to strain (one's voice)
+絞り出す;搾り出す	しぼりだす	5	0	0	to squeeze out; to wring out
+混然一体となる;渾然一体となる	こんぜんいったいとなる	5	0	0	to form a complete whole; to be joined together
+綾をなして;綾を成して	あやをなして		0	0	in beautiful patterns
+款を通ずる	かんをつうずる	1	0	0	to communicate secretly; to form a close friendship
+講和;媾和	こうわ		6	0	reconciliation (between warring nations); (making of) peace
+墾田	こんでん		0	0	new rice field
+疾苦	しっく		0	0	affliction; suffering
+疾視	しっし		0	0	spiteful gaze
+絞りかす;搾りかす;絞り粕;搾り粕;しぼり粕;絞り滓;搾り滓;しぼり滓	しぼりかす		0	0	strained lees (e.g. sake, tofu); draff
+社会層	しゃかいそう		0	0	stratum of society
+社共	しゃきょう		0	0	Socialist and Communist Parties
+社公連合	しゃこうれんごう		0	0	coalition of the Socialist Party and the Komeito
+社稷	しゃしょく;すめらおおもとお		0	0	state; country; nation|tutelary deity; god of grain
+社の方針	しゃのほうしん		0	0	company policy
+爾汝	じじょ		0	0	you; thou
+精が尽きる	せいがつきる	1	0	0	to be exhausted; to be out of energy
+精神の美	せいしんのび		0	0	mental charm; moral beauty
+精粉	せいふん		0	0	fine powder
+精を出す	せいをだす	5	0	0	to work hard; to work diligently
+精を漏らす	せいをもらす	5	0	0	to have an involuntary emission of semen
+弾琴	だんきん		0	0	playing on the koto
+弾き	はじき;ハジキ		1	1	gun; pistol|tiddlywinks; marbles|repellence
+弾き返す	はじきかえす	5	0	0	to reject; to repel
+弾け豆	はじけまめ		0	0	pop beans
+挽き臼;碾き臼;挽臼;碾臼	ひきうす		0	0	quern; hand mill
+放火魔	ほうかま		0	0	pyromaniac
+放光	ほうこう		0	0	emission of light
+放生会	ほうじょうえ		0	0	life release; ceremony of releasing captive animals
+放送網	ほうそうもう		0	0	broadcasting network
+放っておく;放って置く	ほうっておく;ほっておく;ほおっておく	5	0	0	to leave alone; to leave as is; to ignore; to neglect
+放鷹	ほうよう		0	0	falconry; hawking
+放ったらかす	ほったらかす	5	0	1	to neglect; to leave undone; to lay aside
+綾羅	りょうら		0	0	elaborated cloth; figured silk and thin silk
+社会経済	しゃかいけいざい		0	0	socio-economics; social economy
+社員食堂	しゃいんしょくどう		0	0	staff canteen
+社会現象	しゃかいげんしょう		0	0	social phenomenon
+社会人野球	しゃかいじんやきゅう		0	0	baseball tournament between non-professional teams sponsored by corporations
+社会生活	しゃかいせいかつ		0	0	social life
+社会秩序	しゃかいちつじょ		0	0	(maintain, observe) social (public) order
+社会通念	しゃかいつうねん		0	0	idea commonly (generally) accepted in the world
+社会奉仕	しゃかいほうし		0	0	voluntary social service
+社長室	しゃちょうしつ		0	0	president's office; director's office
+社会民主党	しゃかいみんしゅとう		0	0	Social Democratic Party
+社民党	しゃみんとう		4	0	Social Democratic Party
+精算所	せいさんじょ		0	0	fare adjustment office
+精算書	せいさんしょ		0	0	statement of accounts; bill
+精神構造	せいしんこうぞう		0	0	one's mental make-up (structure)
+精神主義	せいしんしゅぎ		1	0	spiritualism; idealism
+精神状態	せいしんじょうたい		0	0	mental condition; state of mind; mentality
+精肉店	せいにくてん		0	0	meat shop; butcher's shop
+精米所	せいまいじょ		0	0	rice(-cleaning) mill
+弾丸列車	だんがんれっしゃ		0	0	very fast train; bullet train
+弾性体	だんせいたい		0	0	elastic body
+派閥争い	はばつあらそい		0	0	factional dispute; factional strife; rivalry between factions
+放映権	ほうえいけん		0	0	televising right
+放射性降下物	ほうしゃせいこうかぶつ		0	0	radioactive fallout
+放水車	ほうすいしゃ		0	0	water truck
+放送禁止用語	ほうそうきんしようご		0	0	words you can't say on TV or radio; taboo words banned from broadcasts
+放送時間	ほうそうじかん		0	0	time (for a program, programme); broadcasting hours; air time
+放送番組	ほうそうばんぐみ		0	0	broadcast program; broadcast programme
+社訓	しゃくん		0	0	guiding precepts of a company; company credo; corporate philosophy
+膾;鱠	なます		0	1	namasu; dish of raw fish and vegetables seasoned in vinegar
+精算人	せいさんにん		0	0	liquidator (e.g. of a corporation)
+綾織物	あやおりもの		0	0	figured cloth; twill fabric
+禾穀類	かこくるい		0	0	cereal crops
+社内外	しゃないがい		0	0	inside and outside the company
+絞り込む;絞込む;絞りこむ;しぼり込む;搾り込む;搾りこむ;搾込む	しぼりこむ	5	3	0	to squeeze; to wring out|to narrow down; to refine
+搾取工場	さくしゅこうじょう		0	0	sweatshop
+疾病対策センター	しっぺいたいさくセンター		0	0	Centers for Disease Control and Prevention; CDC
+社会基金	しゃかいききん		0	0	social fund
+社会恐怖症	しゃかいきょうふしょう		0	0	social phobias
+社会契約論	しゃかいけいやくろん		0	0	social contract theory (e.g. Rousseau's)
+社会貢献	しゃかいこうけん		0	0	contribution to society
+社会不安障害	しゃかいふあんしょうがい		0	0	social-anxiety disorder
+社債権者	しゃさいけんしゃ		0	0	bondholder
+社長命令	しゃちょうめいれい		0	0	order from the company president
+社内弁護士	しゃないべんごし		0	0	in-house lawyer
+精神錯乱	せいしんさくらん		0	0	mental derangement; mental confusion; alienation
+精神遅滞	せいしんちたい		0	0	mental retardation
+弾圧政治	だんあつせいじ		0	0	(political) coercion
+弾道弾迎撃ミサイル制限条約	だんどうだんげいげきミサイルせいげんじょうやく		0	0	antiballistic missile treaty
+派遣社員	はけんしゃいん		0	0	temporary employee (esp. from an agency); temporary worker; agency temp
+派閥主義	はばつしゅぎ		0	0	factionalism
+派閥政治	はばつせいじ		0	0	faction-based politics
+放火殺人	ほうかさつじん		0	0	murder-arson
+放射線医学	ほうしゃせんいがく		0	0	radiology
+放射線治療	ほうしゃせんちりょう		0	0	radiation therapy
+放射線被曝	ほうしゃせんひばく		0	0	radiation exposure
+放射能攻撃	ほうしゃのうこうげき		0	0	radiological attack
+放射能漏れ	ほうしゃのうもれ		0	0	radiation leakage
+放送権	ほうそうけん		0	0	broadcasting rights
+放送免許	ほうそうめんきょ		0	0	broadcast license; broadcast licence
+社会言語学	しゃかいげんごがく		0	0	sociolinguistics
+放りっぱなし	ほうりっぱなし		0	0	untouched; unrestrained; unscathed
+ホルモン焼き;ホルモン焼;放物焼き	ホルモンやき=ホルモン焼き,ホルモン焼;ほるもんやき=放物焼き		0	1	fried beef or pork offal (entrails)
+社	しゃ		0	0	company; association; society|regional Chinese god of the earth (or a village built in its honour)|counter for companies, shrines, etc.
+放く	こく	5	0	1	to let loose (e.g. a fart)|to utter (e.g. a lie)|to do
+傾国傾城	けいこくけいせい		0	0	woman so glamorous as to bring ruin to a country (castle) as its king (lord) is captivated by her beauty; femme fatale
+傾城傾国	けいせいけいこく		0	0	woman so glamorous as to bring ruin to a country (castle) as its king (lord) is captivated by her beauty; femme fatale
+精神一到	せいしんいっとう		0	0	concentration of mind; mental concentration (on some task)
+精神統一	せいしんとういつ		0	0	concentration of mind; mental concentration (on some task)
+精進潔斎	しょうじんけっさい		0	0	purifying oneself (religiously) by abstaining from eating meat
+精力絶倫	せいりょくぜつりん		0	0	being of unbounded energy; being with matchless vigor; having endless sexual stamina
+精励恪勤	せいれいかっきん		0	0	assiduousness; attending diligently to one's study or duties
+放蕩三昧	ほうとうざんまい		0	0	being absorbed in self-indulgent pleasures; giving oneself up to debauchery and dissipation
+放蕩無頼	ほうとうぶらい		0	0	being dissolute and unruly; ruining oneself by leading a fast life
+輾転反側;展転反側	てんてんはんそく		0	0	tossing and turning in bed; turning over in bed worrying over something
+精神神経	せいしんしんけい		0	0	psychoneuro; psychoneurotic
+綾;文	あや		0	1	figure; design|twill weave; pattern of diagonal stripes|style (of writing); figure (of speech)|design; plot; plan|minor market fluctuation; technical correction
+彩なす;綾なす;操す	あやなす	5	0	0	to decorate with many bright colours (colors); to create a beautiful variegated pattern|to manipulate skillfully
+然り;爾り	しかり		0	1	yes; yea; aye; affirmative
+精薄者	せいはくしゃ		0	0	mentally-handicapped person (pejorative); retarded person
+精げる;白げる	しらげる	1	0	0	to polish (rice); to refine; to purify
+歌舞伎者;傾奇者;かぶき者	かぶきもの		0	0	dandy; peacock; early-17th-century equivalent of present-day yakuza; Edo-period eccentric who attracted public attention with their eye-catching clothes, peculiar hairstyle, and weird behavior
+社交上手	しゃこうじょうず		0	0	social ease (facility, skills); being a good mixer
+社内不倫	しゃないふりん		0	0	adulterous love affair with someone at work
+精神作用	せいしんさよう		0	0	operation (working) of the mind
+精神修養	せいしんしゅうよう		0	0	moral (spiritual) improvement; practice mental training; cultivate one's mind (soul)
+精神風土	せいしんふうど		0	0	the spiritual climate
+精妙巧緻	せいみょうこうち		0	0	exquisite and elaborate
+弾丸飛雨	だんがんひう		0	0	hail of bullets; heavy bombardment
+派閥均衡	はばつきんこう		0	0	balance of power among factions (within a political party); factional balance
+派閥抗争	はばつこうそう		0	0	factional infighting (conflict); antagonism between factions
+派閥人事	はばつじんじ		0	0	faction-based personnel appointment
+派閥力学	はばつりきがく		0	0	factional dynamics; power relationships among factions; factional power politics
+放心状態	ほうしんじょうたい		0	0	being in abstraction; being dazed; being absentminded; stargazing
+放蕩生活	ほうとうせいかつ		0	0	fast living; dissipated life; riotous life
+放浪生活	ほうろうせいかつ		0	0	(leading) a vagabond life; (leading) a wandering existence
+吾唯足知	われただたるをしる		0	0	I am content with what I am (have); Rich is the person who is content with what he is
+〆粕;搾滓;搾め糟;搾めかす;搾め滓;乄粕	しめかす		0	0	oil cake; scrap cake
+熾きる	おきる	1	0	0	to be kindled (fire); to be made
+弾発	だんぱつ		0	0	elasticity; elastic material (spring, etc.)
+放射角	ほうしゃかく		0	0	radiation angle
+放射光	ほうしゃこう		0	0	synchrotron radiation
+尾羽;尾羽根	おばね		0	0	tail feathers
+精密化学品	せいみつかがくひん		0	0	fine chemical (high precision chemicals, typically used in pharmaceutical products)
+精神一到何事か成らざらん	せいしんいっとうなにごとかならざらん		0	0	where there is a will, there is a way
+尾羽打ち枯らす;尾羽うち枯らす	おはうちからす	5	0	0	to be in a miserable state; to be down and out
+精機	せいき		0	0	precision machinery; precision machine; precision tool; precision tools
+月毛;鴾毛	つきげ		0	0	palomino
+脾腹	ひばら		0	0	one's side; spleen
+脇侍;脇士;夾侍;挟侍	わきじ=脇侍,脇士;きょうじ		0	0	flanking image (e.g. in a Buddha triad)
+精神障害者	せいしんしょうがいしゃ		0	0	person with a mental disorder; person with a mental illness
+尾ける	つける	1	0	0	to hunt a spy; to put a tail on someone; to stalk
+社会福祉法人	しゃかいふくしほうじん		0	0	social welfare service corporation
+社会保障費	しゃかいほしょうひ		0	0	cost of social security; social welfare spending
+尾ひれをつける;尾鰭を付ける;尾ひれを付ける	おひれをつける	1	0	0	to exaggerate; to embellish (a story, rumor, etc.)
+社員同士	しゃいんどうし		0	0	one's fellow workers; fellow employees
+吾妻しい	あずましい	i	0	1	feeling good; feeling comfortable
+夾角	きょうかく		0	0	contained angle; included angle
+尾高型	おだかがた		0	0	pattern of Japanese accent with the last mora high and the succeeding particle low
+精霊飛蝗	しょうりょうばった;ショウリョウバッタ		0	1	Oriental longheaded locust (Acrida cinerea)
+社民	しゃみん		0	0	Social Democratic Party
+精力的	せいりょくてき		0	0	energetic; vigorous
+弾力的	だんりょくてき		0	0	elastic; flexible
+放ったらかし	ほったらかし		0	1	neglecting; leaving alone
+放ったらかしにする	ほったらかしにする	s	0	1	to neglect; to let alone
+搾菜;榨菜	ザーサイ;ザーツァイ		0	1	Szechuan pickles; Sichuan vegetables; zha cai; pickled mustard plant stem
+精も根も尽き果てる;精も魂も尽き果てる	せいもこんもつきはてる	1	0	0	to use up all of one's energy and willpower; to be exhausted (and have no will to go on)
+精魂を込める;精根を込める	せいこんをこめる	1	0	0	to pour one's heart and soul into
+精神的ストレス	せいしんてきストレス		0	0	psychological stress
+𥝱;杼;禾予	じょ		0	0	10^24
+精進落とし;精進落し	しょうじんおとし		0	0	allowing oneself meat, fish or alcohol after a period of abstaining
+閾下	いきか		0	0	subliminal
+尾白鷲	おじろわし;オジロワシ		0	1	white-tailed eagle (Haliaeetus albicilla)
+社畜	しゃちく		0	0	corporate drone; corporate slave
+社員旅行	しゃいんりょこう		0	0	company outing; company retreat
+社内結婚	しゃないけっこん		0	0	marriage between coworkers
+社会進出	しゃかいしんしゅつ		0	0	social progress; getting ahead in society; moving up in the world
+社説面	しゃせつめん		0	0	editorial page
+弾音	だんおん		0	0	(alveolar) flap
+社会的間接資本	しゃかいてきかんせつしほん		0	0	social overhead capital
+派生需要	はせいじゅよう		0	0	derived demand
+精霊飛蝗擬;精霊飛蝗擬き	しょうりょうばったもどき;ショウリョウバッタモドキ		0	1	Gonista bicolor (species of grasshopper resembling the Oriental longheaded locust)
+尾長鮫	おながざめ;オナガザメ		0	1	thresher shark (esp. the common thresher shark, Alopias vulpinus)
+放射性炭素年代測定	ほうしゃせいたんそねんだいそくてい		0	0	radiocarbon dating; carbon-14 dating
+放射性炭素	ほうしゃせいたんそ		0	0	radiocarbon (i.e. carbon-14)
+放射エネルギー	ほうしゃエネルギー		0	0	radiant energy
+精神波	せいしんは		0	0	psychic waves
+精母細胞	せいぼさいぼう		0	0	spermatocyte
+Ξ;ξ	クサイ;クシー;グザイ		0	0	xi
+然;爾	しか		0	0	yeah; uh-huh
+懶惰;嬾惰	らんだ;らいだ=懶惰		0	0	lazy; idle|indolence; laziness; sloth; idleness
+恨むらくは;憾むらくは	うらむらくは		0	0	I regret that; I feel terrible but; I'm sorry but
+社日	しゃにち;しゃじつ		0	0	"tsuchinoe" day that falls closest to the vernal or autumnal equinox (a day of religious significance for harvests)
+弾	だん		0	0	counter for parts, stages, installments, etc. (of a story, series, project, campaign, etc.)|counter for bullets
+ノ木偏;禾偏	のぎへん		0	0	grain stalk radical at left (radical 115); two-branch tree radical at left
+唾壷	だこ		0	0	spittoon
+精根尽き果てる	せいこんつきはてる	1	0	0	to use up all of one's energy and willpower; to be exhausted (and have no will to go on)
+精魂を傾ける	せいこんをかたむける	1	0	0	to put one's heart and soul into something
+絞り汁;しぼり汁;搾り汁	しぼりじる		0	0	squeezed juice (e.g. of a lemon)
+尾黒鷸	おぐろしぎ;オグロシギ		0	1	black-tailed godwit (species of sandpiper, Limosa limosa)
+精進物;精進もの	しょうじんもの;そうじもの		0	0	vegetable-based food (incl. nuts, berries, etc., but excl. all meat and fish)
+趾骨	しこつ		0	0	phalanx (phalange) of the foot
+放線菌	ほうせんきん		0	0	actinomycete; actinomycetes; ray fungus
+精密機器	せいみつきき		0	0	precision equipment; delicate equipment
+精密加工	せいみつかこう		0	0	precision machining; precision cutting
+社会ダーウィニズム	しゃかいダーウィニズム		0	0	social Darwinism
+社会淘汰	しゃかいとうた		0	0	social selection
+社会進化論	しゃかいしんかろん		0	0	social Darwinism
+放射線遺伝学	ほうしゃせんいでんがく		0	0	radiation genetics; study of the effects of radiation on genes
+尾巻猿	おまきざる;オマキザル		0	1	any monkey of family Cebidae (esp. the capuchin monkeys of genus Cebus, but also including marmosets, tamarins and squirrel monkeys)
+社会進化	しゃかいしんか		0	0	social evolution
+社会分化	しゃかいぶんか		0	0	social differentiation
+東琴;吾妻琴	あずまごと		0	0	wagon; yamatogoto; six-stringed native Japanese zither
+放射年代	ほうしゃねんだい		0	0	radiometric age
+社会保険事務所	しゃかいほけんじむしょ		0	0	social insurance office
+とうの昔;疾うの昔;当の昔;唐の昔;遠の昔	とうのむかし		0	0	a long time ago
+とっくの昔;疾っくの昔	とっくのむかし		0	0	a long time ago
+疾う	とう		0	0	quickly; swiftly|a long time ago
+疾く	とく		0	0	quickly; swiftly|already; before|long time ago
+疾っく	とっく		0	0	a long time ago|quickly; swiftly
+精神的外傷	せいしんてきがいしょう		0	0	psychological trauma
+社会の窓	しゃかいのまど		0	0	trouser zipper (mainly for males); fly
+鼾をかく;いびきを掻く;イビキを掻く;鼾を掻く	いびきをかく=鼾をかく,いびきを掻く,鼾を掻く;イビキをかく=イビキを掻く	5	0	1	to snore
+放射性崩壊	ほうしゃせいほうかい		0	0	radioactive decay
+趾行性;指行性	しこうせい		0	0	digitigrade (walking on the toes)
+蜾蠃	すがる;スガル		0	0	deer
+弾き	ひき		0	0	player (of music, instrument, etc.)
+社会主義リアリズム	しゃかいしゅぎリアリズム		0	0	socialist realism
+唾腺染色体	だせんせんしょくたい		0	0	salivary-gland chromosome
+唾液腺染色体	だえきせんせんしょくたい		0	0	salivary-gland chromosome
+社会性昆虫	しゃかいせいこんちゅう		0	0	social insect
+精米機	せいまいき		0	0	rice huller; rice polishing machine; rice pearling machine; rice sweeper
+派遣職員	はけんしょくいん		0	0	temporary staff; loaned staff (e.g. from a parent or related organization)
+夾鐘	きょうしょう		0	0	(in China) 4th note of the ancient chromatic scale (approx. F)|second lunar month
+社格	しゃかく		0	0	company ranking
+社会構築主義	しゃかいこうちくしゅぎ		0	0	social constructionism; social constructivism
+尾の身	おのみ		0	0	whale tail
+尾肉	おにく		0	0	whale tail
+尾	び		0	0	Chinese "Tail" constellation (one of the 28 mansions)|counter for fish, shrimp, etc.
+鰾	ふえ;うきぶくろ;ひょう;ほばら;ほはら		0	0	swim bladder; air bladder
+精米歩合	せいまいぶあい		0	0	ratio indicating the quantity of polished rice gained from a given quantity of brown rice (nowadays usually expressed as a percent)
+脾	ひ;よこし		0	0	spleen
+妾;目掛け;目掛	めかけ;おんなめ=妾		1	0	mistress; kept woman; concubine
+弾正台	だんじょうだい;ただすつかさ		0	0	Imperial Prosecuting and Investigating Office (1869-1871 CE)|Imperial Prosecuting and Investigating Office (under the ritsuryo system)
+疾病保険	しっぺいほけん		0	0	sickness insurance
+放射相称	ほうしゃそうしょう		0	0	radial symmetry
+唾する	つばする	s	0	0	to spit
+精神科病院	せいしんかびょういん		0	0	psychiatric hospital
+派遣労働者	はけんろうどうしゃ		0	0	temporary worker (dispatched from an agency); dispatched worker
+精神生物学	せいしんせいぶつがく		0	0	psychobiology
+精通者	せいつうしゃ		0	0	expert (person); someone in the know
+精密分類体系	せいみつぶんるいたいけい		0	0	close classification system; depth classification system
+派生文献	はせいぶんけん		0	0	derivative document
+放棄シーケンス	ほうきシーケンス		0	0	abort sequence
+放送テレビ	ほうそうテレビ		0	0	broadcast (as opposed to cable) television
+放送業界	ほうそうぎょうかい		0	0	broadcasting industry
+放送形式	ほうそうけいしき		0	0	broadcast format (TV)
+放送用人工衛星	ほうそうようじんこうえいせい		0	0	CS; Communication Satellite
+放熱板	ほうねつばん		0	0	heat sink
+弾き物;弾物	ひきもの		0	0	string instrument (esp. in gagaku); stringed instrument
+精神疾患	せいしんしっかん		0	0	mental disorder; mental disease
+放射線発生装置	ほうしゃせんはっせいそうち		0	0	radiation generator
+放射能マーク	ほうしゃのうマーク		0	0	radiation symbol; trefoil; radiation warning symbol
+放射能標識	ほうしゃのうひょうしき		0	0	radiation warning sign; trefoil; radiation warning symbol
+派手婚;ハデ婚	はでこん=派手婚;ハデこん=ハデ婚		0	0	flashy wedding; showy wedding
+社会保険労務士	しゃかいほけんろうむし		0	0	licensed social insurance consultant; labor and social security attorney
+吾妻山薊	あずまやまあざみ;アズマヤマアザミ		0	1	Azumayama thistle; Cirsiummicrospicatum
+社会福祉事業	しゃかいふくしじぎょう		0	0	social welfare service; social services; social work
+社会保障制度	しゃかいほしょうせいど		0	0	social security system
+精算機	せいさんき		0	0	fare adjustment machine; ticket adjustment machine
+社会奉仕家	しゃかいほうしか		0	0	social worker
+社会自由主義	しゃかいじゆうしゅぎ		0	0	social liberalism
+社会契約説	しゃかいけいやくせつ		0	0	social contract theory (e.g. Rousseau's)
+社会契約	しゃかいけいやく		0	0	social contract; social compact; FIS xref
+精霊崇拝	せいれいすうはい		0	0	spiritism; worship of the dead
+精神発達	せいしんはったつ		0	0	psychogenesis
+精神発達学	せいしんはったつがく		0	0	psychogenetics
+精神発達遅滞	せいしんはったつちたい		0	0	mental retardation
+社会権	しゃかいけん		0	0	social right; economic right
+放る	ひる	5	0	1	to expel (from the body); to excrete; to defecate; to give birth
+派遣会社	はけんかいしゃ;はけんがいしゃ		0	0	temporary staff recruitment agency; employment agency
+放課	ほうか		0	0	dismissal of class (at the end of the day)|recess (at school); break
+派遣従業員	はけんじゅうぎょういん		0	0	temporary worker
+閾	いき		0	0	threshold; limen
+閾刺激	いきしげき		0	0	threshold stimulus; liminal stimulus
+尾肢	びし		0	0	uropod
+尾扇	びせん		0	0	tail fan
+尾節	びせつ		0	0	telson
+社大	しゃだい		0	0	Socialist Masses Party
+社会大衆党	しゃかいたいしゅうとう		0	0	Socialist Masses Party (pre-war political party; established in 1932, eliminated by the government in 1940)
+精細胞	せいさいぼう		0	0	spermatid
+精原細胞	せいげんさいぼう		0	0	spermatogonium
+社会技能	しゃかいぎのう		0	0	social skills
+精飲	せいいん		0	0	semen-drinking
+社会学者	しゃかいがくしゃ		0	0	sociologist
+唾腺	だせん		0	0	salivary gland
+尾椎	びつい		0	0	caudal vertebra
+社会倫理	しゃかいりんり		0	0	social ethics
+精神身体医学	せいしんしんたいいがく		0	0	psychosomatic medicine
+社会医学	しゃかいいがく		0	0	social medicine
+精神病医	せいしんびょうい		0	0	psychiatrist; mental specialist; alienist
+放射状	ほうしゃじょう		0	0	radial; radiating
+社会活動	しゃかいかつどう		0	0	social activity
+尾長鴨	おなががも;オナガガモ		0	1	northern pintail (Anas acuta)
+放屁虫;屁ひり虫;屁放虫	へひりむし;ヘヒリムシ		0	0	stink bug
+尾索類	びさくるい		0	0	urochordates
+弾ずる	だんずる	1	0	0	to play (a stringed instrument)
+弾じる	だんじる	1	0	0	to play (a stringed instrument)
+放り投げる;ほうり投げる	ほうりなげる	1	0	0	to throw; to fling; to heave; to toss
+放電灯	ほうでんとう		0	0	discharge lamp
+放線菌症	ほうせんきんしょう		0	0	actinomycosis
+放出音	ほうしゅつおん		0	0	ejective consonant
+放射組織	ほうしゃそしき		0	0	ray tissue
+放射線分解	ほうしゃせんぶんかい		0	0	radiolysis
+放射線生物学	ほうしゃせんせいぶつがく		0	0	radiobiology
+放射圧	ほうしゃあつ		0	0	radiation pressure
+放散虫	ほうさんちゅう		0	0	radiolarian
+放散虫軟泥	ほうさんちゅうなんでい		0	0	radiolarian ooze
+唾く;唾吐く	つばく;つはく	5	0	0	to spit
+社会適応	しゃかいてきおう		0	0	social adjustment
+放下	ほうか;ほうげ		0	0	variety of street performance from the Middle Ages|casting off one's attachments (in Zen)
+弾き飛ばす;はじき飛ばす	はじきとばす	5	0	0	to flick off; to give (someone) the flick; to send (something) flying; to hit (a person)
+放流水	ほうりゅうすい		0	0	discharged water; final effluent
+渾天儀	こんてんぎ		0	0	armillary sphere
+弾機孔針;弾機穴針	だんきあなはり;ばねあなはり		0	0	split-eye needle
+綾杉状	あやすぎじょう		0	0	zigzag, dogtooth pattern
+輾転;展転;転輾	てんてん		0	0	rolling about|tossing and turning (in bed); jactitation; jactation
+派遣切り	はけんきり		0	0	downsizing by laying off part-time and temp. workers
+放射線技工士	ほうしゃせんぎこうし;ほうしゃせんぎくし		0	0	mould room technician (radiology)
+社交服	しゃこうふく		0	0	party clothes; evening clothes
+社交場	しゃこうば;しゃこうじょう		0	0	social meeting place; watering hole
+精留	せいりゅう		0	0	refinement (e.g. of alcohol); rectification
+綾藺笠	あやいがさ		0	0	type of traditional Japanese conical hat
+放送問題用語	ほうそうもんだいようご		0	0	words you can't say on TV or radio; taboo words banned from broadcasts
+吾妻鏡;東鑑	あずまかがみ;あづまかがみ		0	0	Japanese medieval text that chronicles events of the Kamakura Shogunate
+搾乳器;さく乳器;搾乳機	さくにゅうき		0	0	breast pump|milking device; milking machine
+社会人類学	しゃかいじんるいがく		0	0	social anthropology
+疾雷	しつらい		0	0	sudden and violent thunder
+放し	はなし;ぱなし		0	1	keep ...-ing; have been ...-ing; leaving (something) on; leaving (something) still in use
+尾黒目白鮫	おぐろめじろざめ;オグロメジロザメ		0	1	blacktail reef shark (Carcharhinus amblyrhynchos, species of Indo-Pacific requiem shark); grey reef shark
+弾力的運用	だんりょくてきうんよう		0	0	elastic operation; flexible management
+社交ダンス	しゃこうダンス		0	0	social dance; ballroom dancing
+吾妻下駄;東下駄	あずまげた		0	0	Azuma geta; type of geta for women with a tatami mat insole
+吾妻コート;東コート	あずまコート;あづまコート		0	0	Azuma coat; type of coat worn over a kimono; popular in the middle of the Meiji era
+尾っぽ	おっぽ		0	0	tail
+社債償還	しゃさいしょうかん		0	0	bond redemption; debenture redemption
+簾戸;簀戸	すど		0	0	bamboo door; door or screen made of fine bamboo strips, allowing air to pass through
+霾る;土降る	つちふる	5	0	0	to rain dust; to have a dust storm
+妾奉公;めかけ奉公	めかけぼうこう		0	0	serving as a concubine
+放物面;抛物面	ほうぶつめん		0	0	paraboloid
+社会統合	しゃかいとうごう		0	0	social integration
+弾道学	だんどうがく		0	0	ballistics
+弾道ミサイル	だんどうミサイル		0	0	ballistic missile
+弾道ミサイル防衛	だんどうミサイルぼうえい		0	0	ballistic missile defence; ballistic missile defense
+弾道トランジスタ	だんどうトランジスタ		0	0	ballistic transistor
+弾道ミサイル破壊措置命令	だんどうミサイルはかいそちめいれい		0	0	ballistic-missile shoot-down order; order to shoot down a ballistic missile
+社交クラブ	しゃこうクラブ		0	0	social club
+精神界	せいしんかい		0	0	spiritual world; mental world
+傾城買い	けいせいかい		0	0	buying the services of a prostitute
+社交界の花	しゃこうかいのはな		0	0	belle of society; queen of high society
+綾綺殿	りょうきでん		0	0	pavilion housing the emperor's bathing quarters and dressing chamber (in Heian Palace)
+傾性	けいせい		0	0	nasty (i.e. nastic movement of a plant)
+弾性振動	だんせいしんどう		0	0	elastic vibration
+弾性波	だんせいは		0	0	elastic wave
+簾貝	すだれがい;スダレガイ		0	1	Paphia euglypta (species of Venus clam)
+社会形態	しゃかいけいたい		0	0	social form
+傾動地塊	けいどうちかい		0	0	tilt block; tilted fault block
+傾動	けいどう		0	0	tilting (of a geological block)
+尾白鹿	おじろじか;オジロジカ		0	1	white-tailed deer (Odocoileus virginianus); whitetail deer
+精巣上体	せいそうじょうたい		0	0	epididymis
+精神科学	せいしんかがく		0	0	Geisteswissenschaften (i.e. the humanities, excluding the arts); mental science
+放漫経営	ほうまんけいえい		0	0	irresponsible management; loose management; sloppy management
+社会起業家	しゃかいきぎょか		0	0	social entrepreneur
+社会的企業	しゃかいてききぎょう		0	0	social business; social enterprise
+唾を付ける	つばをつける	1	0	0	to call dibs; to establish a claim; to spit on something (thus preventing others from taking it)
+弾け飛ぶ;はじけ飛ぶ	はじけとぶ	5	0	0	to pop off; to pop out; to fly off; to shoot off
+放火犯人	ほうかはんにん		0	0	arsonist
+精神世界	せいしんせかい		0	0	inner psychological world; mental world; spiritual world
+放射線量	ほうしゃせんりょう		0	0	radiation dose
+放射化学	ほうしゃかがく		0	0	radiochemistry
+放射霧	ほうしゃぎり		0	0	radiation fog
+放射計	ほうしゃけい		0	0	radiometer
+放射性核種	ほうしゃせいかくしゅ		0	0	radionuclide
+放射性鉱物	ほうしゃせいこうぶつ		0	0	radioactive mineral
+放射性炭素年代測定法	ほうしゃせいたんそねんだいそくていほう		0	0	radiocarbon dating
+放射線化学	ほうしゃせんかがく		0	0	radiation chemistry
+放射線重合	ほうしゃせんじゅうごう		0	0	radiation-induced polymerization; radiation polymerization
+放射線障害	ほうしゃせんしょうがい		0	0	radiation damage; radiation injury; radiation hazard
+放射線帯	ほうしゃせんたい		0	0	radiation belt
+放射熱	ほうしゃねつ		0	0	radiant heat
+放射冷却	ほうしゃれいきゃく		0	0	radiative cooling; radiational cooling
+放射性指示薬	ほうしゃせいしじやく		0	0	radioactive indicator
+放射性同位元素	ほうしゃせいどういげんそ		0	0	radioisotope
+放射性肺炎	ほうしゃせいはいえん		0	0	radiation pneumonitis
+放射性崩壊系列	ほうしゃせいほうかいけいれつ		0	0	radioactive decay series
+放射能量	ほうしゃのうりょう		0	0	amount of radioactivity
+放射線量計	ほうしゃせんりょうけい		0	0	radiation dosimeter
+放射線物理学	ほうしゃせんぶつりがく		0	0	radiation physics
+放射線取扱主任者	ほうしゃせんとりあつかいしゅにんしゃ		0	0	radiation protection supervisor
+放射線検出器	ほうしゃせんけんしゅつき		0	0	radiation detector
+放射線病	ほうしゃせんびょう		0	0	radiation sickness; radiation disease
+放線	ほうせん		0	0	radiatio; radial structure; radiation (in anatomy, etc.)
+弾き応え	ひきごたえ		0	0	worthiness as an opponent or challenge
+精上皮腫	せいじょうひしゅ		0	0	seminoma
+精子形成	せいしけいせい		0	0	spermatogenesis
+精霊会;聖霊会	しょうりょうえ		0	0	Bon Festival|Buddhist service for the anniversary of the death of Prince Shōtoku (orig. the 22nd day of the 2nd month of the lunar calendar)
+精霊舟;精霊船	しょうりょうぶね		0	0	straw boat for one's ancestral spirits to sail in
+社会福祉施設	しゃかいふくししせつ		0	0	social welfare facility
+疾強風	しっきょうふう		0	0	fresh gale
+閾値下	いきちか		0	0	subliminal
+精製塩	せいせいえん		0	0	refined salt
+社大党	しゃだいとう		0	0	Socialist Masses Party
+社会情勢	しゃかいじょうせい		0	0	social conditions; social situation; state of society; social landscape
+精原	せいげん		0	0	spermatogonial
+社会部記者	しゃかいぶきしゃ		0	0	local-news reporter; police reporter; city news reporter
+派遣団	はけんだん		0	0	delegation; contingent
+派遣記者	はけんきしゃ		0	0	reporter posted to another location (city, country, etc.); reporter on assignment
+精神分析医	せいしんぶんせきい		0	0	psychiatrist; medically-qualified psychoanalyst
+搾取階級	さくしゅかいきゅう		0	0	exploiting class; exploiting classes
+精神主義者	せいしんしゅぎしゃ		0	0	spiritualist
+足指;趾	あしゆび		0	0	toe
+精鋭軍	せいえいぐん		0	0	elite force; elite troops
+精神性	せいしんせい		0	0	spirituality; spiritual nature
+精神科医	せいしんかい		0	0	psychiatrist
+社会正義	しゃかいせいぎ		0	0	social justice
+放水口	ほうすいこう		0	0	waste-water port (of a dam, sewer, etc.); freeing port (on a ship)|water hose outlet (for firefighting)
+すだれ頭;簾頭	すだれあたま		0	0	combover; comb-over; bamboo screen head (due to looking like the slats of a bamboo screen)
+簾コリメーター	すだれコリメーター		0	1	modulation collimator
+傾れ;頽れ	なだれ		0	0	sloping; slope|rundown of glaze on a piece of china
+社会体験	しゃかいたいけん		0	0	work experience; practical study in the real world
+精神面	せいしんめん		0	0	spiritual plane; spiritual aspect; mental level
+社員証	しゃいんしょう		0	0	staff identity card; employee ID card
+社内体制	しゃないたいせい		0	0	corporate structure; company structure
+放出基準	ほうしゅつきじゅん		0	0	emission standard; effluent standard; release criteria
+社会教育施設	しゃかいきょういくしせつ		0	0	social educational facilities; community center
+放送作家	ほうそうさっか		0	0	broadcast writer (TV and radio)
+傾斜生産方式	けいしゃせいさんほうしき		0	0	priority production system
+絞り器;しぼり器;絞り機;搾り器;搾り機	しぼりき		0	0	wringer (clothes); squeezer (fruit, etc.); press (grapes, etc.)
+社会変動	しゃかいへんどう		0	0	social change
+尾長梟	おながふくろう;オナガフクロウ		0	1	northern hawk owl (Surnia ulula)
+精を出して働く	せいをだしてはたらく	5	0	0	to toil; to labor industriously
+款冬	かんとう;かんどう		0	0	giant butterbur (Petasites japonicus)|Japanese silverleaf (Farfugium japonicum)|kerria (Kerria japonica)
+社内恋愛	しゃないれんあい		0	0	office romance; office love affair
+脾臓摘出	ひぞうてきしゅつ		0	0	splenectomy
+脾脱疽	ひだっそ		0	0	anthrax
+脾動脈	ひどうみゃく		0	0	splenic artery; lienal artery
+放冷	ほうれい		0	0	allow to cool; cooling
+放映権料	ほうえいけんりょう		0	0	broadcasting rights fee
+放射菌	ほうしゃきん		0	0	actinomyces; actinomycetes; ray fungus
+放射線滅菌	ほうしゃせんめっきん		0	0	radiation sterilization
+放射年代測定	ほうしゃねんだいそくてい		0	0	radiometric dating
+放射壊変	ほうしゃかいへん		0	0	radioactive decay
+ひきわり納豆;碾き割り納豆	ひきわりなっとう		0	0	natto made from ground soybeans
+碾き割り;碾き割;碾割り	ひきわり		0	0	grinding; cracking (e.g. wheat, barley)|ground barley; cracked barley
+碾き割り麦;碾き割麦;碾割り麦	ひきわりむぎ		0	0	ground barley; cracked barley
+精巣炎	せいそうえん		0	0	orchitis; inflammation of the testes
+精巣上体炎	せいそうじょうたいえん		0	0	epididymitis; inflammation of the epididymis
+社会方言	しゃかいほうげん		0	0	sociolect; social dialect
+精巣捻転症	せいそうねんてんしょう		0	0	testicular torsion
+精が出る	せいがでる	1	0	0	to work hard; to make an effort
+社会不安	しゃかいふあん		0	0	social unrest; public anxiety
+放送開始	ほうそうかいし		0	0	start of broadcast; commencement of transmission; sign-on
+放送終了	ほうそうしゅうりょう		0	0	end of broadcast; sign-off
+社内便	しゃないびん		0	0	interoffice mail; in-house mail
+傾眠	けいみん		0	0	drowsiness; somnolence; somnolentia; fatigue
+傾度風	けいどふう		0	0	gradient wind
+唾を吐く;つばを吐く	つばをはく	5	0	0	to spit
+放屁;屁放り	へひり		0	0	farting; farter
+社会構造	しゃかいこうぞう		0	0	social structure
+社協	しゃきょう		0	0	Council of Social Welfare
+社食	しゃしょく		0	0	staff canteen
+弾丸ツアー	だんがんツアー		0	0	whirlwind tour; one-day trip
+放射線測定器	ほうしゃせんそくていき		0	0	radiation meter (e.g. Geiger counter); particle detector; radiation detector
+派手好き	はでずき		0	0	flamboyant; extravagant; showy; attention-seeking
+派手好み	はでごのみ		0	0	flamboyant; extravagant; showy; attention-seeking
+精神外科	せいしんげか		0	0	psychosurgery
+烏滸;痴;尾籠	おこ		0	0	foolish thing; stupid thing; absurdity
+放蕩者	ほうとうもの		0	0	debauchee; fast liver; libertine; hell-raiser
+熾天使	してんし		0	0	seraph
+精神論	せいしんろん		0	0	spiritualism; idealism
+精子バンク	せいしバンク		0	0	sperm bank; semen bank; cryobank
+放銃	ほうじゅう;ホーチャン		0	0	discarding a tile that becomes another player's winning tile
+傾斜地	けいしゃち		0	0	slope; sloping ground; sloping lot
+社内ニート;社内ＮＥＥＴ	しゃないニート		0	0	person who is employed but has nothing to do at their company
+精子提供	せいしていきょう		0	0	sperm donation
+絞りたて;搾りたて;搾り立て;絞り立て;しぼり立て	しぼりたて		0	0	freshly squeezed (juice); freshly milked
+放送分	ほうそうぶん		0	0	(daily) segment of a radio or TV program
+精巣腫瘍	せいそうしゅよう		0	0	testicular cancer; testicular tumor (tumour); orchioncus
+唾棄すべき	だきすべき		0	0	detestable; despicable; abhorrent
+尾太袋鼯鼠	おぶとふくろももんが;オブトフクロモモンガ		0	1	squirrel glider (Petaurus norfolcensis)
+我らが;我等が;吾らが;吾等が	われらが		0	0	our
+社内メール	しゃないメール		0	0	inter-office mail; intra-company mail
+精索	せいさく		0	0	spermatic cord
+精索静脈瘤	せいさくじょうみゃくりゅう		0	0	varicocele
+精索静脈瘤切除	せいさくじょうみゃくりゅうせつじょ		0	0	varicocelectomy
+精索静脈瘤手術	せいさくじょうみゃくりゅうしゅじゅつ		0	0	varicocelectomy; varicocele surgery
+精子数	せいしすう		0	0	sperm count
+精子運動率	せいしうんどうりつ		0	0	sperm motility (ratio)
+霾	ばい		0	0	loess; yellow sand; bai; dust from the Yellow River region (China)
+尾去沢石	おさりざわせき		0	0	osarizawaite
+社会派	しゃかいは		0	0	social awareness (e.g. in fiction)
+社領	しゃりょう		0	0	land owned by a Shinto shrine
+社地	しゃち		0	0	land owned by a Shinto shrine|land owned by a company
+社有地	しゃゆうち		0	0	company-owned land
+弾正	だんじょう		0	0	judge (of the Imperial Prosecuting and Investigating Office); judicial officer; minister of justice|Imperial Prosecuting and Investigating Office
+款	かん		0	0	title; heading; article|benevolence; friendly feeling
+放牧場	ほうぼくじょう		0	0	pasture; grazing land
+放水砲	ほうすいほう		0	0	water cannon
+放水銃	ほうすいじゅう		0	0	water cannon
+精神文化	せいしんぶんか		0	0	moral culture; spiritual culture; culture born through the workings of the human mind (science, religion, philosophy, religion, art, etc.)
+精神物理学	せいしんぶつりがく		0	0	psychophysics
+精密工具	せいみつこうぐ		0	0	precision tool
+社会的弱者	しゃかいてきじゃくしゃ		0	0	the socially vulnerable; the weak of society; socially disadvantaged people
+精製所	せいせいじょ		0	0	refinery
+精緻化	せいちか		0	0	refinement; elaboration
+精細管	せいさいかん		0	0	seminiferous tubule
+精神運動	せいしんうんどう		0	0	psychomotor
+精神運動性	せいしんうんどうせい		0	0	psychomobility
+精神衛生学	せいしんえいせいがく		0	0	mental hygiene
+精神薬理学	せいしんやくりがく		0	0	psychopharmacology
+精神神経症患者	せいしんしんけいしょうかんじゃ		0	0	psychoneurotic
+精神神経症	せいしんしんけいしょう		0	0	psychoneurosis
+精神病理学	せいしんびょうりがく		0	0	psychopathology
+精神測定学	せいしんそくていがく		0	0	psychometrics; psychometry
+精神安定薬	せいしんあんていやく		0	0	tranquilizer
+精神分裂病患者	せいしんぶんれつびょうかんじゃ		0	0	schizophrenic
+精神分析学者	せいしんぶんせきがくしゃ		0	0	psychoanalyst
+精神保健	せいしんほけん		0	0	mental health
+精子細胞	せいしさいぼう		0	0	spermatid; sperm cell
+精神感応	せいしんかんのう		0	0	telepathy
+社会的ネットワーク	しゃかいてきネットワーク		0	0	social network
+精霊棚	しょうりょうだな		0	0	shelf with offerings for welcoming the spirits of one's ancestors during the Bon Festival
+尾根筋	おねすじ		0	0	ridge line; ridge trail
+精神生活	せいしんせいかつ		0	0	spiritual life; inner life; mental life
+社債券	しゃさいけん		0	0	debenture; bond
+社会集団	しゃかいしゅうだん		0	0	social group
+社会階層	しゃかいかいそう		0	0	social class; social strata; social scale
+社会統制	しゃかいとうせい		0	0	social control
+社会組織	しゃかいそしき		0	0	social structure; social organization; fabric of society
+社会扶助	しゃかいふじょ		0	0	social assistance
+社会体制	しゃかいたいせい		0	0	social system
+社会主義経済	しゃかいしゅぎけいざい		0	0	socialist economy
+社会システム	しゃかいシステム		0	0	social system
+社会人サークル	しゃかいじんサークル		0	0	club (for adults, as opposed to for university students)
+精霊送り	しょうりょうおくり		0	0	sending off the spirits of the dead
+社紋	しゃもん		0	0	shrine crest; crest representing a Shinto shrine
+精管結紮術	せいかんけっさつじゅつ		0	0	vasoligation; vasectomy
+放射率	ほうしゃりつ		0	0	emissivity
+猾知;猾智	かっち		0	0	cunning; wiliness; craftiness
+社論	しゃろん		0	0	official editorial viewpoint of a newspaper
+弾みがつく;弾みが付く	はずみがつく	5	0	0	to gain traction; to develop momentum; to get a boost; to pick up steam
+弾みをつける;弾みを付ける	はずみをつける	1	0	0	to provide momentum; to give a boost to; to encourage; to spur
+綾竹	あやだけ		0	0	lease rod (in a loom)
+弾き鳴らす;弾鳴らす	ひきならす	5	0	0	to pluck the strings of an instrument; to strum
+精度管理	せいどかんり		0	0	quality control; QC
+社号	しゃごう		0	0	denomination of a Shinto shrine|company name
+社号標	しゃごうひょう		0	0	name post outside a shrine (usu. a stone pillar)
+熾盛	しじょう;しせい		0	0	vigor (like leaping flames); liveliness
+精密検査	せいみつけんさ		0	0	thorough checkup; complete examination; complete physical; detailed testing
+社会的地位	しゃかいてきちい		0	0	social status; social position
+社会階級	しゃかいかいきゅう		0	0	social class
+精神衰弱	せいしんすいじゃく		0	0	psychasthenia
+放射強制力	ほうしゃきょうせいりょく		0	0	radiative forcing
+放射脳	ほうしゃのう		0	0	obsession with radiation effects (esp. after the 2011 tsunami and Fukushima reactor problems); person obsessed with radiation; radiation brain
+締木;締め木;搾木;搾め木	しめぎ		0	0	(oil) press
+社会科見学	しゃかいかけんがく		0	0	educational visit (e.g. by a class); educational field trip
+ひり出す;放り出す	ひりだす	5	0	0	to expel; to eject; to push out; to force out
+疾病構造	しっぺいこうぞう		0	0	disease pattern
+派手やか	はでやか		0	0	showy; flashy; flamboyant
+精神的ショック	せいしんてきショック		0	0	acute stress reaction; acute stress disorder; psychological shock; mental shock
+派手派手しい	はではでしい	i	0	0	flashy; gaudy; flamboyant
+精密工学	せいみつこうがく		0	0	precision engineering
+社会基盤	しゃかいきばん		0	0	social infrastructure
+爾汝の交わり	じじょのまじわり		0	0	close acquaintance; relationship where two people are close enough to use familiar language
+社名版	しゃめいばん		0	0	fascia signage; company nameplate
+精神分析学	せいしんぶんせきがく		0	0	(study of) psychoanalysis
+社会環境	しゃかいかんきょう		0	0	social environment; social conditions
+尾輪	びりん		0	0	tail wheel (aircraft)
+憾む;恨む	うらむ	5	0	1	to regret
+弾性ゴム	だんせいゴム		0	0	gum elastic; elastic gum; rubber
+尾ひれがつく;尾鰭が付く;尾ひれが付く	おひれがつく	5	0	0	to become exaggerated (of rumours, etc.); to become embellished
+放課後学習	ほうかごがくしゅう		0	0	after-school education; cram school education
+社内調達化	しゃないちょうたつか		0	0	insourcing
+傾向文学	けいこうぶんがく		0	0	ideological literature (esp. left-wing)
+精神病者	せいしんびょうしゃ		0	0	mentally deranged person; lunatic; mental patient
+傾慕	けいぼ		0	0	yearning; wholehearted long; deep adoration
+精留塔	せいりゅうとう		0	0	rectifying tower; rectifying column
+社会不適応者	しゃかいふてきおうしゃ		0	0	person unfit for society; misfit
+社会不適合者	しゃかいふてきごうしゃ		0	0	person unfit for society; misfit
+放学	ほうがく		0	0	expulsion from school|dismissal of class (at the end of the day)
+社会的背景	しゃかいてきはいけい		0	0	societal mood; social context
+社長兼最高経営責任者	しゃちょうけんさいこうけいえいせきにんしゃ		0	0	president and chief executive officer; president and CEO
+社保	しゃほ		0	0	social insurance
+精選版	せいせんばん		0	0	carefully selected edition
+社会哲学	しゃかいてつがく		0	0	social philosophy
+社会的必要労働時間	しゃかいてきひつようろうどうじかん		0	0	socially necessary labour time
+社会事情	しゃかいじじょう		0	0	social conditions; social circumstances
+尾鉱ダム	びこうだむ		0	0	tailing dam
+尾鉱	びこう		0	0	tailing
+放置自転車	ほうちじてんしゃ		0	0	illegally-parked bicycle; abandoned bicycle; discarded bicycle
+社会勉強	しゃかいべんきょう		0	0	learning about the world; preparation for life in the community; work experience
+精鉱	せいこう		0	0	refined ore; (ore) concentrate; dressed ore
+社会的少数者	しゃかいてきしょうすうしゃ		0	0	minority group
+吾が仏尊し	あがほとけとうとし		0	0	putting one's own beliefs on a pedestal; being narrow-minded
+吾が仏;あが仏	あがほとけ		0	0	my dear; my Buddha
+放電加工	ほうでんかこう		0	0	electrical discharge machining; electro-discharge machining; EDM
+放熱ファン	ほうねつファン		0	0	cooling fan; heat exhaust fan
+放送コード	ほうそうコード		0	0	broadcasting code; television code; code of practices for television broadcasters
+尾瀬草	おぜそう;オゼソウ		0	1	Japonolirion osense (species of flowering plant)
+弾帯	だんたい		0	0	bandolier; bandoleer; ammo belt|driving band (of a shell or bullet); rotating band
+社会人デビュー	しゃかいじんデビュー		0	0	attempting to change one's image when one starts working
+放っぽる	ほっぽる	5	0	1	to fling; to toss; to throw|to abandon; to leave behind
+放熱性	ほうねつせい		0	0	heat dissipation
+社会的ステータス	しゃかいてきステータス		0	0	social status
+放生	ほうじょう		0	0	release of captive animals (birds, fish, etc.)
+社内政治	しゃないせいじ		0	0	office politics
+放送枠	ほうそうわく		0	0	time slot (on TV, radio, etc.)
+社長業	しゃちょうぎょう		0	0	role of a company president
+派遣労働	はけんろうどう		0	0	temporary labor; dispatch work
+熾る	おこる	5	0	1	to catch fire (of charcoal); to start burning; to burn away; to burn merrily
+放れ	はなれ		0	0	getting free; being released
+社有	しゃゆう		0	0	company-owned
+派川	はせん		0	0	distributary; branch
+氾濫原	はんらんげん		0	0	flood plain
+尾筒	びとう		0	0	tail coverts (birds)|tail pipe (turbine)|receiver (rifle)
+尾橇	びそり		0	0	tail skid (aircraft)
+社割	しゃわり		0	0	employee discount; corporate discount; company discount
+社員割引	しゃいんわりびき		0	0	employee discount; corporate discount; company discount
+社会脳	しゃかいのう		0	0	social brain; social brains
+綾戻し;あや戻し;アヤ戻し	あやもどし=綾戻し,あや戻し;アヤもどし=アヤ戻し		0	0	technical rally; retracement
+精を励ます	せいをはげます	5	0	0	to make a great effort; to exert oneself
+妾	しょう		0	0	mistress; kept woman; concubine
+尾季	びき;ビキ		0	1	last player
+精進うなぎ;精進鰻;精進ウナギ	しょうじんうなぎ=精進うなぎ,精進鰻;しょうじんウナギ=精進ウナギ		0	0	tofu-based mock eel dish
+社会的関係	しゃかいてきかんけい		0	0	social relationship; social context
+社会距離戦略	しゃかいきょりせんりゃく		0	0	social distancing
+社会的距離	しゃかいてききょり		0	0	social distance
+社会距離	しゃかいきょり		0	0	social distance
+社会福祉士	しゃかいふくしし		0	0	licensed social worker; certified social worker
+尾状核	びじょうかく		0	0	caudate nucleus
+精力剤	せいりょくざい		0	0	aphrodisiac
+精液検査	せいえきけんさ		0	0	sperm test; semen analysis; seminogram
+精子正常形態率	せいしせいじょうけいたいりつ		0	0	sperm morphology (ratio)
+精子濃度	せいしのうど		0	0	sperm concentration
+精液量	せいえきりょう		0	0	ejaculate volume; semen volume
+尾張	おわり		0	0	Owari (former province located in the west of present-day Aichi Prefecture)
+仕付銀;躾銀;仕付け銀;躾け銀	しつけぎん		0	0	educational costs (e.g. when raising children)
+弾丸ライナー	だんがんライナー		0	0	line drive shot; line-drive bullet; scorcher
+傾心	けいしん		0	0	metacenter (e.g. of a ship); metacentre
+精美	せいび		0	0	supreme beauty; exquisiteness
+精解	せいかい		0	0	detailed explanation
+精肉商	せいにくしょう		0	0	butcher
+放送事故	ほうそうじこ		0	0	TV blooper; broadcasting blunder
+精鋭部隊	せいえいぶたい		0	0	elite unit; elite troop
+精神異常	せいしんいじょう		0	0	mental derangement; insanity; psychosis
+社会的責任	しゃかいてきせきにん		0	0	social responsibility; social accountability
+弾幕シューティング	だんまくシューティング		0	0	bullet hell (genre of shoot 'em ups)
+弾き歌い;弾き唄い	ひきうたい		0	0	singing while playing (the guitar, piano, etc.); singing to one's own accompaniment

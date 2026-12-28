@@ -1,0 +1,332 @@
+刻刻;段段	ぎざぎざ;ギザギザ		5	1	notches; serration; indentation; jaggies (stair-step artifacts in computer images)|notched; serrated; jagged; corrugated
+Ｕターン	ユーターン		0	0	U-turn|returning home (after a vacation)|returning to one's (rural) hometown (after having lived in a big city)
+ＵＦＯ	ユーフォー;ユーエフオー;ユーフオー;ユー・エフ・オー		0	0	unidentified flying object; UFO
+Ｕボート	ユーボート		0	0	U-boat; submarine
+ＵＮＩＣＥＦ	ユニセフ		3	0	United Nations Children's Fund (formerly Children's Emergency Fund); UNICEF
+庵;菴;廬	いおり;あん=庵,菴;いお		4	0	hermitage; retreat
+庵室	あんしつ;あんじつ		0	0	hermit's cell; retreat
+庵主	あんじゅ;あんしゅ		0	0	owner of a hermitage; abbess; prioress; nun in charge of a Buddhist convent
+嫁;娵;婦;媳	よめ		7	0	wife; bride|(one's) daughter-in-law
+嫁入り;嫁入;娵入り	よめいり		1	0	marriage; wedding
+債	さい		5	0	debt; loan
+債鬼	さいき		0	0	cruel creditor; bill collector
+債券	さいけん		5	0	bond; debenture
+債権	さいけん		5	0	credit; claim
+債権者	さいけんしゃ		0	0	creditor
+債主	さいしゅ		0	0	creditor
+債務	さいむ		5	0	debt; liabilities; obligation to a person or party (usu. legal or contractual)
+債務者	さいむしゃ		0	0	debtor
+仕舞う;終う;了う;蔵う	しまう	5	5	1	to finish; to stop; to end; to put an end to|to close (a business, etc.); to close down; to shut down; to shut up|to put away; to put back; to keep; to store|to do completely; to finish|to do accidentally; to do without meaning to; to happen to do
+爵位	しゃくい		0	0	peerage; court rank
+傷口;疵口	きずぐち		4	0	(opening of) a wound; (mouth of a) wound; cut
+傷つける;傷付ける;疵付ける;疵つける	きずつける	1	6	0	to wound; to injure|to hurt someone's feelings (pride, etc.)|to damage; to chip; to scratch
+傷物;疵物;傷もの	きずもの		0	0	defective article; damaged goods|deflowered girl; unvirtuous girl
+傷薬;疵薬	きずぐすり		0	0	salve; ointment; potion
+宵	よい		1	0	evening; early night hours
+宵の口	よいのくち		0	0	nightfall; early evening
+宵越し	よいごし		0	0	(kept) overnight
+木こり;樵;木樵;樵夫	きこり;しょうふ=樵夫		0	0	woodcutter; lumberjack; logger
+侵す	おかす	5	6	0	to invade; to raid; to violate (airspace, etc.); to intrude|to infringe; to encroach|to harm; to afflict; to affect
+侵害	しんがい		5	0	infringement; violation; invasion; encroachment
+侵害者	しんがいしゃ		0	0	invader; trespasser
+侵撃	しんげき		0	0	invading and attacking
+侵食;侵蝕	しんしょく		1	0	encroachment|erosion; corrosion
+侵入	しんにゅう		7	0	invasion; incursion; raid; aggression
+侵入軍	しんにゅうぐん		0	0	invading army
+侵入者	しんにゅうしゃ		0	0	intruder; invader; trespasser; raider
+侵犯	しんぱん		4	0	violation (of foreign territory, rights, etc.); invasion; infringement
+侵略軍	しんりゃくぐん		0	0	invading army
+侵略国	しんりゃくこく		0	0	aggressor nation
+侵略者	しんりゃくしゃ		0	0	aggressor; invader
+侵略戦争	しんりゃくせんそう		0	0	aggressive war
+侵略的	しんりゃくてき		0	0	aggressive
+誠に;真に;寔に;洵に	まことに;しんに=真に		7	0	indeed; really; absolutely; truly
+蔵造り;蔵づくり;倉造り;倉づくり	くらづくり		0	0	warehouse style; house built like a kura, with the walls covered in mud|building a kura storehouse; someone who builds kura storehouses
+蔵出し;倉出し;庫出し	くらだし		0	0	releasing stored goods (esp. sake); delivery (of goods from a storehouse)
+蔵書	ぞうしょ		4	0	collection of books; (personal) library
+蔵相	ぞうしょう		5	0	Minister of Finance
+蔵入れ;倉入れ;庫入れ	くらいれ		0	0	warehousing; storing in a warehouse
+舵;梶;楫;檝	かじ		6	0	rudder; helm
+段ボール	だんボール;ダンボール		5	1	(corrugated) cardboard
+段違い	だんちがい		1	0	wildly different (in ability, strength, etc.); on another level; in a different league; a world apart|of different heights; uneven
+段階	だんかい		7	0	grade; level; stage; class
+段差	だんさ		0	0	difference in grades (e.g. in go, shoji, etc.)|difference in level (e.g. road, footpath); ramp; steps; bump (in road)
+段取り;段どり	だんどり		6	0	programme; program; plans; arrangements
+段落	だんらく		5	0	paragraph|end; stopping place; conclusion
+張り	はり		0	0	stretch; tension|resilience; springiness; tone|will-power; pluck; pride
+張り詰める;張りつめる	はりつめる	1	1	0	to strain; to stretch; to string up; to make tense|to cover over (e.g. with tiles, ice, etc.)
+張り合う;張合う	はりあう	5	1	0	to compete (with each other); to contend for; to vie for; to rival
+張り込み;張込み	はりこみ		1	0	stakeout; ambush; cordon|lookout; watch|paste-up; collage
+張り込む	はりこむ	5	1	0	to be on the lookout; to lie in wait
+張り子の虎;張子の虎	はりこのとら		0	0	papier-mâché tiger (toy with a loose, wobbly head)|paper tiger; someone (or something) who is all bark and no bite; man of straw
+張り紙;貼り紙;はり紙;張紙;貼紙	はりがみ		4	0	paper patch; paper backing; poster; sticker
+張り出し;張出し;張り出;張出	はりだし		1	0	overhang|poster; placard; notice|extra third or fourth wrestler of certain rank
+張り出す;張出す;貼り出す	はりだす	5	6	0	to project; to overhang; to stick out; to jut out|to put up (a notice); to post
+張り巡らす;張りめぐらす	はりめぐらす	5	1	0	to stretch around (e.g. a fence, dragnet, etc.); to lay out (e.g. a wiring system, network, etc.); to string up (e.g. an antenna, ship's rigging, etc.)
+張り上げる;張りあげる	はりあげる	1	1	0	to raise (one's voice)
+張り切る	はりきる	5	6	0	to be in high spirits; to be full of vigor (vigour); to be enthusiastic; to be eager
+張り倒す;はり倒す;張りたおす;張倒す;撲り倒す	はりたおす	5	0	0	to knock down; to slap down; to floor
+張り裂ける;張裂ける	はりさける	1	0	0	to burst (open); to break; to split
+張る;貼る	はる	5	6	0	to stick; to paste; to affix|to stretch; to spread; to strain; to tighten|to form (e.g. ice on a pond)|to fill; to swell|to stick out; to put; to slap
+抵抗	ていこう		7	0	resistance; opposition; standing up to|reluctance; repulsion; repugnance|resistance; drag; friction|electrical resistance|resistor
+抵抗器	ていこうき		0	0	electrical resistor
+抵触;觝触;牴触	ていしょく		4	0	infringement (of a law, treaty, etc.); contravention; running afoul|conflict (with a theory, claim, etc.); inconsistency; incompatibility; contradiction
+抵当	ていとう		1	0	mortgage; security; hypothec; pledge
+抵当権	ていとうけん		4	0	mortgage; right of pledge; lien
+鉄;鐵	てつ		7	0	iron (Fe)|strong and hard (as iron)|railway|railway enthusiast
+鉄工所;鐵工所	てっこうじょ		0	0	ironworks
+貼り付け;張り付け;貼付け;はり付け;張付け	はりつけ		0	0	affixing; pasting; sticking
+屠殺;と殺;堵殺	とさつ		0	0	slaughter (of animals for meat); butchery
+反;段	たん		0	0	variable measure of fabric (28.8 cm in width); for kimonos: at least 10 m in length; for haori: at least 7.27 m in length; for other clothes: at least 6.06 m in length|300 tsubo (991.74 meters square, 0.24506 acres)|six ken (10.91 m)
+反収;段収	たんしゅう		0	0	production per tan
+反物;段物	たんもの		1	0	fabric; cloth; textiles; drapery|measure of kimono material
+反別;段別	たんべつ		0	0	acreage; land area|marking off fields in units of tan
+反歩;段歩	たんぶ		0	0	unit of land area (approx. one-tenth hectare)
+琵琶	びわ		5	0	biwa (Japanese lute)
+琵琶行	びわこう		0	0	biwa song
+麺類;麪類;麵類	めんるい		0	0	noodles; vermicelli
+夜宮;宵宮	よみや		0	0	festival-eve vigil; eve of a festival vigil
+昵懇;入魂	じっこん;じゅこん=入魂;じゅっこん=入魂		0	0	intimacy; familiarity; closeness
+梵語	ぼんご		0	0	Sanskrit
+梵妻	ぼんさい		0	0	Buddhist priest's wife
+梵字	ぼんじ		0	0	script used to write Sanskrit (esp. Siddham)
+梵鐘	ぼんしょう		0	0	bonshō; Buddhist temple bell
+梵天王	ぼんてんおう		0	0	Brahma (Hindu creator god)
+梵和辞典	ぼんわじてん		0	0	Sanskrit-Japanese dictionary
+涵養;かん養	かんよう		0	0	cultivation (esp. character, virtue, moral sentiment); fostering; training|penetration (e.g. surface water into an aquifer); recharging (of groundwater)
+膵臓;すい臓	すいぞう		0	0	pancreas
+踵	かかと;きびす;くびす;あくと		5	1	heel (of foot, shoe, stocking, etc.)
+傷;疵;瑕;創	きず;キズ		7	0	wound; injury; cut; gash|chip; crack; scratch; nick|flaw; defect; weakness; weak point|stain (on one's reputation); disgrace; dishonor; dishonour|(emotional) hurt; hurt feelings
+梵刹	ぼんさつ;ぼんせつ		0	0	temple
+傷跡;傷痕;傷あと;疵痕	きずあと;しょうこん=傷痕		4	0	scar
+傷つく;傷付く;疵つく;疵付く	きずつく	5	4	0	to be wounded; to get injured|to get hurt feelings|to get damaged; to get chipped; to get scratched
+蔵;倉;庫	くら		7	0	warehouse; storehouse; cellar; magazine
+侵攻;侵冦	しんこう		5	0	invasion
+侵略;侵掠	しんりゃく		7	0	aggression; invasion; raid
+段々;段段	だんだん		6	1	gradually; by degrees; little by little; more and more|steps; stairs; staircase; terrace
+段々畑;だんだん畑;段段畑;段々畠;段段畠	だんだんばたけ		0	0	terraced fields; terraced farm
+張り子;張子	はりこ		1	0	papier mâché|player who is not a dealer (in cards)
+貼り付ける;貼付ける;貼りつける;張り付ける;張りつける;張付ける	はりつける	1	3	0	to paste; to stick; to affix|to station; to post
+宵っぱり;宵っ張り	よいっぱり		0	0	night owl; nighthawk; late bird|to stay up late; to keep late hours
+張本人;帳本人	ちょうほんにん		6	0	originator; ringleader; perpetrator; main culprit
+琵琶湖;びわ湖	びわこ		3	0	Lake Biwa
+張力	ちょうりょく		0	0	tension; tensile strength
+段丘	だんきゅう		0	0	terrace; bench (in geography)
+拠出;醵出	きょしゅつ		5	0	donation; contribution
+段	だん		4	0	step; stair; (flight of) steps; (row of) stitches|grade; rank; level|counter for breaks in written language (or speech, etc.)|dan; senior rank in martial arts, go, shogi, etc.
+宵積み	よいづみ		0	0	goods loaded in the afternoon for delivery the following morning
+蔵人;藏人	くろうど;くらんど;くらびと		0	0	keeper of imperial archives|worker skilled in the brewing of sake or soy sauce
+段物	だんもの		0	0	musical (dramatic) piece in several acts; type of koto solo; lively type of shamisen song
+宵の明星	よいのみょうじょう		0	0	evening star; Vesper; Hesperus; Venus in the evening sky
+蔵本	ぞうほん		1	0	one's library
+張り付く;貼り付く;張りつく;貼りつく;張付く;貼付く	はりつく	5	0	0	to stick (to); to cling (to)|to stay (e.g. in the office)
+段平	だんびら		0	0	broadsword; sword
+段袋;駄袋	だんぶくろ		0	0	large cloth sack|baggy trousers (worn in the late-Edo and early-Meiji periods by samurai while practising)
+段違い平行棒	だんちがいへいこうぼう		0	0	(gymnastics) uneven parallel bars
+梶棒;舵棒	かじぼう		0	0	shafts (of rickshaws or similar vehicles); thills|tiller; yoke
+宵祭り;宵祭	よいまつり		0	0	small festival held the night before the main festival; eve of a festival
+宵寝	よいね		0	0	going to bed early
+宵闇	よいやみ		0	0	dusk; twilight
+舵手	だしゅ		0	0	helmsman; coxswain
+舵取り;かじ取り;楫取り	かじとり		0	0	steering; helmsman; coxswain|guidance; leadership; leader
+抵当流れ	ていとうながれ		0	0	foreclosure
+抵抗力	ていこうりょく		0	0	(power of) resistance
+抵抗運動	ていこううんどう		0	0	resistance movement
+債務不履行	さいむふりこう		0	0	default on a debt
+侵奪	しんだつ		0	0	usurpation
+はり札;貼り札;張り札;張札	はりふだ		0	0	poster; notice|harifuda (type of playing cards numbered 1-6; used for playing tehonbiki)
+張り合い;張合い	はりあい		1	0	competition; rivalry; something worth doing
+張り抜き	はりぬき		0	0	papier mâché
+張り番;張番	はりばん		0	0	lookout; watch
+蔵元;倉本	くらもと		1	0	brewery (sake, soy); brewer
+蔵払い	くらばらい		0	0	clearance
+蔵米	くらまい		0	0	stored rice
+蔵版	ぞうはん		0	0	copyright
+蔵屋敷	くらやしき		0	0	daimyo's city storehouse
+蔵浚	くらざらえ		0	0	clearance sale
+蔵書家	ぞうしょか		0	0	book collector
+蔵書票	ぞうしょひょう		0	0	bookplate; ex libris
+蔵開き	くらびらき		0	0	first opening of warehouse after New Year
+張り飛ばす	はりとばす	5	0	0	to knock down; to send flying
+張り替える;貼り替える;張替える;貼替える	はりかえる	1	1	0	to re-cover; to reupholster; to repaper
+庵を結ぶ	いおりをむすぶ	5	0	0	to build oneself a hermitage
+拠金;醵金	きょきん		0	0	subscription; contribution
+疵瑕	しか		0	0	blemish; flaw; defect
+之繞;辶;辵;⻌	しんにょう;しんにゅう		0	0	kanji "road" or "advance" radical (radical 162)
+段を取る	だんをとる	5	0	0	to get a black belt; to obtain a degree (in judo)
+抵抗を試みる	ていこうをこころみる	1	0	0	to offer (put up) resistance
+貼り合わせる;はり合わせる;張り合わせる	はりあわせる	1	1	0	to paste together
+梵天	ぼんてん;ぼんでん		0	0	Brahma (Hindu god)|large staff with plaited paper streamers (used at religious festivals or as a sign)|buoy (used in longline fishing, gillnetting, etc.)|down puff (on the end of an ear pick)
+梵唄	ぼんばい		0	0	song in praise of Buddhas virtues
+庵点	いおりてん		0	0	part alternation mark (symbol indicating the following words are taken from a song or that the person saying the words is singing); Unicode U+303D symbol
+侵略行為	しんりゃくこうい		0	0	act of aggression
+宵待草	よいまちぐさ		0	0	evening primrose
+段位	だんい		1	0	dan rank (in martial arts, go, etc.); advanced rank; grade of black belt
+抵抗体	ていこうたい		0	0	resistive element (in circuit, etc.)
+張り	ばり		4	0	in the style of (esp. literary, artistic, etc. works); reminiscent of|attached or stretched on
+張形;張り形	はりかた;はりがた		0	0	penis-shaped device, traditionally made of horn, shell or papier mache; dildo
+債券格付け	さいけんかくづけ		0	0	bond rating
+債券発行	さいけんはっこう		0	0	debt issuance; bond issuance
+債権所有者	さいけんしょゆうしゃ		0	0	bondholder
+債権放棄	さいけんほうき		0	0	debt forgiveness; debt waiver
+債権利回り	さいけんりまわり		0	0	bond yield
+債務救済	さいむきゅうさい		0	0	debt relief
+債務交換	さいむこうかん		0	0	debt swap
+債務削減	さいむさくげん		0	0	debt reduction
+債務帳消し	さいむちょうけし		0	0	debt forgiveness
+債務超過	さいむちょうか		0	0	insolvency
+債務負担	さいむふたん		0	0	debt load
+債務保証	さいむほしょう		0	0	loan guarantee
+抵当貸付け	ていとうかしつけ		0	0	mortgage loan
+膵炎;すい炎	すいえん		0	0	pancreatitis
+張りぼて	はりぼて;ハリボテ		0	0	papier mâché|something that looks good superficially
+せせり蝶;挵蝶	せせりちょう;セセリチョウ		0	1	skipper butterfly
+張り手;張手	はりて		0	0	slapping the opponent with the open hand
+蔵書印	ぞうしょいん		0	0	ownership mark or stamp; bookplate
+琵琶笛;口琴	びやぼん		0	0	Edo-period mouth harp (with a hairpin-like frame and a long straight tongue)
+況んや;況や;况や	いわんや		0	1	much more; not to mention; not to speak of; to say nothing of
+袵;衽	おくみ		0	0	gusset (esp. in kimono); gore
+張り扇;張扇	はりせん;はりおうぎ		0	0	paper-covered folded fan used in noh and storytelling|paper fan used in slapstick comedy
+膵島	すいとう		0	0	pancreatic islets; islets of Langerhans
+擬き;擬;抵牾;牴牾	もどき		0	1	-like; pseudo-; mock ...; imitation ...|comical character who mocks or apes the main character (in Japanese performing arts)
+蔵する	ぞうする	s	0	0	to store; to contain
+舵を取る;舵をとる;かじを取る	かじをとる	5	0	0	to steer a ship|to manage; to take command; to take the helm
+踵を返す;きびすを返す;くびすを返す	きびすをかえす=踵を返す,きびすを返す;くびすをかえす=踵を返す,くびすを返す	5	0	0	to turn on one's heel; to turn back; to return
+張三李四	ちょうさんりし		0	0	the common run of men; the average Joe; good-for-nothing (person)
+抵当権設定者	ていとうけんせっていしゃ		0	0	mortgage debtor; mortgager; mortgagor
+抵当権者	ていとうけんしゃ		0	0	mortgagee; loan holder
+抵当流れの品	ていとうながれのひん		0	0	unredeemed article
+蔵骨器	ぞうこつき		0	0	funerary urn; cinerary urn
+挵る	せせる	5	0	1	to perform a small motion repetitively (e.g. picking or poking something)
+抵当権成立	ていとうけんせいりつ		0	0	mortgage arrangements
+ダンボール箱;段ボール箱	ダンボールばこ=ダンボール箱;だんボールばこ=段ボール箱		0	0	cardboard box; carton; corrugated box
+ＵＳＢ	ユーエスビー		0	0	universal serial bus; USB
+ＵＳＢメモリー	ユーエスビーメモリー		0	0	USB flash drive; USB memory stick; thumb drive
+ＵＲＬ	ユーアールエル		0	0	uniform resource locator; URL
+せせり箸;挵り箸	せせりばし		0	0	poking one's food around using one's chopsticks; playing with one's food with one's chopsticks (a breach of etiquette)
+ＵＨＦ	ユーエイチエフ;ユーエッチエフ		0	0	ultrahigh frequency; UHF
+抵抗率	ていこうりつ		0	0	resistivity
+Ε;ε	イプシロン;エプシロン		0	0	epsilon|Epsilon rocket
+攴繞;攵繞	ぼくにょう		0	1	kanji "strike" radical at right (radical 66)
+攵	のぶん;ぼくづくり		0	0	kanji "strike" radical at right (radical 66)
+茵;褥;蓐	しとね=茵,褥;じょく=褥,蓐		0	0	cushion; pillow; mattress
+膵液	すいえき		0	0	pancreatic juice
+ＵＭＡ	ユーマ		0	0	unidentified mysterious animal
+張力計	ちょうりょくけい		0	0	tensiometer; tensimeter
+ＵＮＥＰ	ユネップ		0	0	United Nations Environment Program; UNEP
+段階評価	だんかいひょうか		0	0	graded on N steps; scored out of N
+蔵	ぞう		0	0	possession; ownership|Tibet; Tibetan people
+爵	しゃく;さく		0	0	jue (ancient 3-legged Chinese wine pitcher, usu. made of bronze)|peerage (hereditary title bestowed by the emperor)
+琵琶鱒	びわます;ビワマス		0	1	biwa trout (Oncorhynchus masou rhodurus); biwa salmon
+張	ちょう		0	0	counter for objects with stretched strings (i.e. bows, kotos), curtains, papers, etc.
+ちりこ星;張星;張宿	ちりこぼし		0	0	Chinese "Extended Net" constellation (one of the 28 mansions)
+張る	ばる	5	0	1	to be prominently ...; to be persistently ...
+侵襲	しんしゅう		0	0	invasion; infestation
+侵襲的	しんしゅうてき		0	0	invasive
+ＵＳＢハブ	ユーエスビーハブ		0	0	USB hub
+債務国	さいむこく		0	0	debtor nation; debt-laden country; debtor country
+ＵＡ能力の登録	ユーエーのうりょくのとうろく		0	0	UA capabilities registration
+ＵＭＡ	ユーエムエー		0	0	Unlicensed Mobile Access; UMA
+侵入テスト	しんにゅうテスト		0	0	penetration test
+侵入検知システム	しんにゅうけんちシステム		0	0	Intrusion Detection System
+段シフト	だんシフト		0	0	case shift
+段階的詳細化	だんかいてきしょうさいか		0	0	stepwise refinement
+段組み;段組	だんぐみ		0	0	multicolumn layout; column setting
+張り渡す;張渡す	はりわたす	5	0	0	to string along (of rope, etc.)
+張り替え;張替え;張替	はりかえ		0	0	re-upholstering; re-covering; repapering
+ＵＮ	ユーエン		0	0	United Nations; UN
+抵抗精神	ていこうせいしん		0	0	spirit of resistance
+かじ付きフォア;舵付きフォア	かじつきフォア		0	0	coxed-four (rowing)
+舵付き;かじ付き	かじつき		0	0	coxed (rowing); having a coxswain
+舵無し;かじ無し;舵なし	かじなし		0	0	coxless (rowing)
+侵害刺激	しんがいしげき		0	0	noxious stimulus; NS; noxious stimuli; nociceptive stimulus
+段幕	だんまく		0	0	curtain with horizontal stripes
+梵僧	ぼんそう		0	0	monk (esp. one who maintains his purity)
+踵骨	しょうこつ		0	0	calcaneus; calcaneum; heel bone
+Ｕ字溝	ユーじこう		0	0	U-shaped gutter
+張り見世;張見世;張り店;張店	はりみせ		0	0	displaying prostitutes behind a grille
+舵を切る;かじを切る	かじをきる	5	0	0	to turn the rudder of a ship; to change direction (of policy, etc.)
+債務整理	さいむせいり		0	0	adjustment of debts; debt-workout; consolidation of debts; settlement of debts
+段級制	だんきゅうせい		0	0	ranking system based on dan and kyū (in martial arts, go, shogi, etc.)
+段級位制	だんきゅういせい		0	0	ranking system based on dan and kyū (in martial arts, go, shogi, etc.)
+債務担保証券	さいむたんぽしょうけん		0	0	collateralized debt obligation; CDO
+階;段階	きざはし;きだはし;はし=階		0	0	stairs|stairs at the front of a noh stage
+張り合いのない	はりあいのない	i	0	0	discouraging; disappointing; lacking in thrill
+債権保全	さいけんほぜん		0	0	credit protection (by seizing assets in anticipation of a default); preventive attachment
+張板	はりいた		0	0	plank used to dry wet clothes or paper
+蔵面;造面;雑面	ぞうめん		0	0	rectangular bugaku mask made of thick paper and white silk with facial features drawn on it
+牴牾;抵梧	ていご		0	0	crossing each other; running counter to; differing; clashing
+舵柄	かじづか;だへい		0	0	helm; yoke
+ＵＳＢバスパワー	ユーエスビーバスパワー		0	0	USB bus power
+抵抗感	ていこうかん		0	0	antipathy; reluctance; resistance
+膵臓がん;すい臓がん;膵臓癌;すい臓癌;膵臓ガン;すい臓ガン	すいぞうがん=膵臓がん,すい臓がん,膵臓癌,すい臓癌;すいぞうガン=膵臓ガン,すい臓ガン		0	0	pancreatic cancer
+昵近	じっきん		0	0	familiarity; closeness
+舵面	だめん		0	0	control surface
+Ｕ;ｕ	ユー		0	0	U; u
+宵山	よいやま		0	0	small festival on the eve of the main festival (esp. of the Gion festival)
+膵管	すいかん		0	0	pancreatic duct
+宵月	よいづき		0	0	evening moon; moon that can only be seen in the early hours of the night (esp. from the 2nd to the 7th of the eight month)
+抵当保険	ていとうほけん		0	0	mortgage insurance
+琵琶湖大鯰	びわこおおなまず;ビワコオオナマズ		0	1	Lake Biwa catfish (Silurus biwaensis)
+琵琶鰉	びわひがい;ビワヒガイ		0	1	Biwa oily gudgeon (Sarcocheilichthys variegatus microoculus)
+造精器;蔵精器	ぞうせいき		0	0	antheridium
+造卵器;蔵卵器	ぞうらんき		0	0	archegonium
+抵抗勢力	ていこうせいりょく		0	0	forces of reaction; forces of resistance; opposition forces; opposition elements
+膵臓痛	すいぞうつう		0	0	pancreatic pain; pancrealgia; pancreatalgia
+債務問題	さいむもんだい		0	0	debt problem
+ＵＳＳＲ	ユーエスエスアール		0	0	Union of Soviet Socialist Republics; USSR; Soviet Union
+ＵＳＡ	ユーエスエー		3	0	United States of America; USA|United States Army; U.S. Army; USA
+膵臓炎	すいぞうえん		0	0	pancreatitis
+膵臓壊死	すいぞうえし		0	0	pancreatic necrosis
+膵壊死	すいえし		0	0	pancreatic necrosis
+膵癌;膵がん	すいがん		0	0	pancreatic cancer
+段間	だんかん		0	0	interstage; inter-section|column space
+梵	ぼん		0	0	Brahman; Brahma; ultimate reality of the universe (in Hinduism)|Brahma; Hindu creator god|Sanskrit
+ＵＦＯキャッチャー	ユーフォーキャッチャー		0	0	claw crane; toy crane; crane game; arcade game where the player captures stuffed animals, etc. with a UFO-like crane
+梵学	ぼんがく		0	0	study of Sanskrit|study of Buddhism
+段鼻	だんばな		0	0	stair nosing; nosing|aquiline nose; Roman nose; hook nose
+債券市場	さいけんしじょう		0	0	bond market
+梵天丸もかくありたい	ぼんてんまるもかくありたい		0	0	I wish the same for myself
+段飛ばし	だんとばし		0	0	leaping over multiple steps in stairs (e.g. when in a hurry)
+宵越しの銭は持たない	よいごしのぜにはもたない		0	0	spending a day's revenue within the day; being liberal with one's money
+債権国	さいけんこく		0	0	creditor country; creditor nation
+段葛	だんかずら		0	0	raised path leading to a shrine
+かかと落とし;踵落とし	かかとおとし		0	0	axe kick; ax kick
+ＵＳＣＡＲ	ユースカー		0	0	United States Civil Administration of the Ryukyu Islands (1950-1972); USCAR
+債権勘定	さいけんかんじょう		0	0	accounts receivable
+段戸襤褸菊	だんどぼろぎく;ダンドボロギク		0	1	fireweed (Erechtites hieracifolia); burnweed; pilewort
+はっ倒す;張っ倒す;ハッ倒す	はったおす=はっ倒す,張っ倒す;ハッたおす=ハッ倒す	5	0	0	to knock down
+債務償還	さいむしょうかん		0	0	debt redemption
+段腹	だんばら		0	0	potbelly; beer belly
+段だら	だんだら		0	1	(with) broad horizontal stripes of different colors|unevenness
+浸食輪廻;侵食輪廻	しんしょくりんね		0	0	erosion cycle
+債権法	さいけんほう		0	0	the law of obligations
+債権譲渡	さいけんじょうと		0	0	cession of an obligation; assignment of an obligation; transfer of an obligation
+緞通;段通	だんつう		0	0	cotton carpet; jute rug
+ＵＴＦ８;ＵＴＦ-８	ユーティーエフはち;ユーティーエフエイト		0	0	Unicode 8-bit UCS Transformation Format; UTF-8
+うｐ乙;ＵＰおつ;うｐおつ	うぷおつ;うぽつ		0	1	thanks for uploading
+ＵＨＴ	ユーエイチティー;ユーエッチティー		0	0	ultrahigh temperature (e.g. pasteurization); UHT
+段プラ	だんプラ;ダンプラ		0	1	corrugated plastic; corriboard; corflute
+侵出	しんしゅつ		0	0	intrusion
+萵苣	ちしゃ;ちさ;チシャ		0	1	lettuce
+侵寇	しんこう		0	0	harmful military conquest; occupation of other countries
+侵入種	しんにゅうしゅ		0	0	invasive species
+発;發;𤼵	ハツ		0	0	green dragon tile|winning hand with a pung (or kong) of green dragon tiles
+Ｕ字ロック	ユーじロック		0	0	U-lock; D-lock
+蔵入り	くらいり		0	0	being postponed; being shelved; being put on hold|putting in storage; thing put in storage
+舵輪	だりん		0	0	helm; (ship's) steering wheel
+ＵＢ	ユービー		0	0	modular bath; prefabricated bath
+ＵＰ	ユーピー;アップ		0	0	upstairs
+ＵＨＤＴＶ	ユーエッチディーティーブイ		0	0	ultra high-definition television; UHDTV
+ＵＭＬ	ユーエムエル		0	0	Unified Modeling Language; UML
+堵列	とれつ		0	0	row of people lined up
+琵琶法師	びわほうし		0	0	lute priest; biwa-playing minstrel; travelling pre-Meiji musical performer (usu. blind and dressed like a Buddhist monk)
+Ｕターンラッシュ	ユーターンラッシュ		0	0	traffic jams at the end of a (multi-day) holiday caused by returning vacation-goers
+ＵＳＭＣＡ	ユーエスエムシーエー		0	0	United States-Mexico-Canada Agreement; Agreement between the United States of America, the United Mexican States, and Canada; USMCA
+梵本	ぼんぽん;ぼんぼん		0	0	book in Sanskrit characters (e.g. scripture); book from India
+梵文	ぼんぶん		0	0	Sanskrit writing; Sanskrit text|Sanskrit scripture; scripture in Sanskrit characters
+Ｕｎｉｘ系;ユニックス系	ユニックスけい		0	0	Unix-derived (e.g. Linux, BSD, AIX); Unix family (of operating systems); Unix-like
+段落記号	だんらくきごう		0	0	pilcrow; paragraph mark; paragraph sign
+段階的	だんかいてき		0	0	incremental; step-by-step; gradual; stepwise
+唵	おん		0	0	aum (ritual chant in Hinduism, etc.); om
+張出し窓	はりだしまど		0	0	bay window

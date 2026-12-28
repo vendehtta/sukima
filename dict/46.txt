@@ -1,0 +1,658 @@
+Ｎ響	エヌきょう		0	0	NHK Symphony Orchestra
+そよ風;微風	そよかぜ;びふう=微風		6	0	gentle breeze; soft wind; breath of air; zephyr
+ＮＧ	エヌジー;エヌジ		0	0	no good; not allowed; not acceptable|outtake; blooper; retake
+ＮＡＳＡ	ナサ		0	0	National Aeronautics and Space Administration; NASA
+ＮＡＴＯ	ナトー		0	0	North Atlantic Treaty Organization (Organisation); NATO
+ＮＡＦＴＡ	ナフタ		0	0	North American Free Trade Agreement; NAFTA
+ＮＯＲ	ノア		3	0	NOR (boolean operator)
+種違い;胤違い;たね違い	たねちがい		0	0	half-sibling (by a different father); uterine sibling; maternal half-sibling; half-brother
+温い;緩い;微温い	ぬるい;ぬくい=温い	i	5	1	lukewarm; tepid|lenient
+革靴;皮靴;革沓	かわぐつ		1	0	leather shoes; leather boots
+宮崎県	みやざきけん		0	0	Miyazaki prefecture (Kyushu)
+宮参り	みやまいり		0	0	miyamairi; newborn child's first visit to a shrine (within about 30 days of being born)|visiting a shrine
+宮司	ぐうじ		1	0	chief priest
+宮城県	みやぎけん		0	0	Miyagi prefecture (Tōhoku area)
+宮中	きゅうちゅう		4	0	imperial court
+宮廷	きゅうてい		4	0	imperial court; royal court
+宮殿	きゅうでん		5	0	palace
+宮内庁	くないちょう		5	0	Imperial Household Agency
+究極;窮極	きゅうきょく		7	0	ultimate; final; last; eventual
+窮境	きゅうきょう		0	0	predicament
+究極目的;窮極目的	きゅうきょくもくてき		0	0	final aim; final end; supreme end
+窮屈	きゅうくつ		6	0	narrow; tight; cramped|formal; stiff; strict; ceremonious|constrained; uncomfortable|tight (e.g. finances)
+窮状	きゅうじょう		4	0	distress; wretched condition
+窮地	きゅうち		4	0	dilemma; predicament
+窮迫	きゅうはく		0	0	financial difficulty; distress
+窮乏	きゅうぼう		1	0	poverty; destitution; privation; indigence
+窮民	きゅうみん		0	0	poor people; the poor
+極み;窮み	きわみ		1	0	height; acme; extremity; peak|end; limit
+献金	けんきん		5	0	donation; contribution; offering
+献血	けんけつ		6	0	blood donation
+献上	けんじょう		4	0	presenting to
+献身	けんしん		1	0	devotion; dedication; self-sacrifice
+献体	けんたい		1	0	body donation
+献呈	けんてい		0	0	presentation; dedication
+献呈本	けんていぼん		0	0	presentation book
+献納	けんのう		0	0	offering; presentation; donation
+献立	こんだて		6	0	menu; bill of fare|program; programme; schedule
+険しい;嶮しい	けわしい	i	6	0	precipitous; rugged; inaccessible; impregnable|grim; severe; stern
+険阻;嶮岨	けんそ		0	0	precipice; steep (e.g. mountain pass)
+険路;嶮路	けんろ		0	0	steep path
+向後;嚮後	こうご;きょうこう;きょうご		1	0	hereafter
+撮り直し	とりなおし		0	0	a retaken photograph
+撮り直す;撮りなおす	とりなおす	5	0	0	to retake (a photograph)
+撮る;録る	とる	5	6	0	to take (a photo)|to record (video, audio, etc.); to make (a film)
+撮影	さつえい		7	0	photography (still or motion); photographing; filming; shooting
+撮影者	さつえいしゃ		0	0	photographer; photograph-taker; filmer; recorder
+撮影所	さつえいじょ		0	0	film studio
+撮影隊	さつえいたい		0	0	film unit
+撮要	さつよう		0	0	outline; summary; compendium
+種	しゅ		0	0	kind; variety|(biological) species|(logical) species
+種	たね		5	0	seed (e.g. of a plant); pip; kind; variety|material (e.g. for an article); matter (e.g. of a story); subject; theme|ingredient; leaven (bread); main ingredient of a sushi|cause; source|trick; secret; magician's trick; inside story
+種子	しゅし		5	0	seed; pit
+種族	しゅぞく		4	0	race; tribe; ethnic group|species; genus; family|stellar population (i.e. population I, II and III)
+種痘	しゅとう		1	0	smallpox vaccination; inoculation against smallpox
+種苗	しゅびょう		1	0	seeds and seedlings|eggs and hatchlings; (fish) eggs and fry
+種別	しゅべつ		4	0	classification; assortment
+種目	しゅもく		7	0	item; event
+種類	しゅるい		7	0	variety; kind; type; category|counter for kinds, species, etc.
+縮まる	ちぢまる	5	6	0	to shorten; to narrow; to close; to shrink
+縮み上がる;縮みあがる	ちぢみあがる	5	0	0	to freeze (in fear, surprise, etc.); to cower; to flinch|to shrink up; to shrink; to shrivel up
+縮む	ちぢむ;ちじむ	5	6	0	to shrink; to contract; to diminish (in size)
+縮める	ちぢめる	1	5	0	to shorten; to reduce; to condense; to shrink|to crumple (fabric); to wrinkle|to make (one's body) smaller; to draw in (one's legs); to duck (one's head)
+縮らす	ちぢらす	5	0	0	to curl; to crimp
+縮れる	ちぢれる	1	5	0	to be wavy; to be curled; to be frizzled
+縮刷	しゅくさつ		0	0	reduced-size printing; printing in a compact format
+縮刷版	しゅくさつばん		1	0	reduced-size edition (e.g. of a book); pocket edition; compact edition
+縮尺	しゅくしゃく		1	0	reduced scale; scaling down
+縮小	しゅくしょう		7	0	reduction; curtailment
+縮図	しゅくず		1	0	reduced drawing; miniature copy|microcosm; microcosmos
+縮緬	ちりめん		0	0	(silk) crepe
+縮緬紙	ちりめんし;ちりめんがみ		0	0	crepe paper
+縮緬皺	ちりめんじわ		0	1	fine wrinkles
+縮約	しゅくやく		0	0	abridgment; abridgement; condensation|contraction
+千木;知木;鎮木	ちぎ		0	0	ornamental crossed rafter ends on shrine gables
+鮮やか;鮮か;彩やか	あざやか		7	0	vivid; bright; brilliant; clear|skillful; skilful; adept; adroit
+鮮魚	せんぎょ		4	0	fresh fish
+鮮紅色	せんこうしょく		0	0	florid
+鮮度	せんど		4	0	(degree of) freshness
+鮮明	せんめい		5	0	vivid; clear; distinct
+鮮烈	せんれつ		4	0	vivid; striking
+素性;素姓;種姓;素生	すじょう;そせい=素性,素生;しゅせい=種姓;すぞう=素姓;しゅしょう=種姓		1	0	birth; lineage; parentage; origin|identity; background; history; past|provenance; origin
+阻む;沮む	はばむ	5	6	0	to keep someone from doing; to stop; to prevent; to check
+阻止;沮止	そし		5	0	obstruction; check; hindrance; prevention
+逮捕	たいほ		7	0	arrest; apprehension; capture
+逮捕許諾	たいほきょだく		0	0	stripping a Diet member of arrest immunity
+逮捕者	たいほしゃ		0	0	arrestee; person arrested
+逮捕状	たいほじょう		0	0	arrest warrant
+単細胞;單細胞	たんさいぼう		0	0	single cell|simple-minded person; one-track-minded person
+鎮圧	ちんあつ		4	0	suppression; subjugation
+鎮火	ちんか		1	0	extinguishing; dying out (of a fire); putting out
+鎮魂	ちんこん;たましずめ		4	0	repose of a soul|ceremony for the repose of a departed soul
+鎮魂ミサ曲	ちんこんミサきょく		0	0	Requiem Mass
+鎮魂帰神	ちんこんきしん		0	0	return to the divine through spiritual quietude
+鎮魂曲	ちんこんきょく		0	0	requiem
+鎮座	ちんざ		1	0	enshrinement
+鎮守;鎮主	ちんじゅ		1	0	local Shinto deity; tutelary god
+鎮静	ちんせい		1	0	calm; quiet; tranquility; tranquillity
+鎮静剤	ちんせいざい		0	0	sedative; tranquilizer; tranquiliser
+鎮痛剤	ちんつうざい		1	0	analgesic; painkiller; sedative; tranquilizer
+鎮痛性	ちんつうせい		0	0	analgesic
+鎮痛薬	ちんつうやく		0	0	analgesic
+摘み;摘まみ;撮み;抓み	つまみ		3	1	knob; handle; button|snack (to have with a drink); side dish|a pinch (e.g. of salt)|(file) handle|picking; harvesting
+つまみ出す;摘み出す;摘まみ出す;撮み出す	つまみだす	5	0	0	to pick out (with the fingers); to pull out|to throw out (e.g. of a bar); to drag out; to chuck out
+摘み物;摘まみ物;撮み物	つまみもの		0	1	snack (to have with a drink); side dish
+二;２;弐;弍;貳;貮	に;ふた;ふ;ふう		7	0	two
+皮	かわ		7	0	skin; hide; pelt; fur|rind; peel; husk; bark|shell; sheath; wrapping|mask (hiding one's true nature); seeming
+皮をはぐ;皮を剥ぐ;皮を剝ぐ	かわをはぐ	5	0	0	to skin; to peel
+皮下	ひか		1	0	subcutaneous
+皮下脂肪	ひかしぼう		0	0	subcutaneous fat
+皮下注射	ひかちゅうしゃ		0	0	hypodermic injection
+皮革	ひかく		4	0	leather; hide
+皮質	ひしつ		1	0	cortex
+皮切り	かわきり		5	0	beginning; start
+皮相	ひそう		0	0	superficial
+皮肉	ひにく		6	0	irony; sarcasm; cynicism; satire|unexpected; different from what one expected; not as one had planned|(only) surface; something superficial
+皮剥ぎ;皮剥;皮剝ぎ;皮剝	かわはぎ;カワハギ		0	1	thread-sail filefish (Stephanolepis cirrhifer)|skinning (an animal); stripping (a tree of its bark); barking; skinner
+皮膚;皮フ	ひふ=皮膚;ひフ=皮フ		7	0	skin
+皮膚移植	ひふいしょく		0	0	skin graft; skin transplant
+皮膚科;皮フ科;皮ふ科;ヒフ科	ひふか=皮膚科,皮ふ科;ひフか=皮フ科;ヒフか=ヒフ科		4	0	dermatology
+皮膚病	ひふびょう		1	0	skin disease
+微意	びい		0	0	small token (of gratitude); my (humble) feelings
+微温	びおん		0	0	lukewarmness; tepidity
+微系数	びけいすう		0	0	differential coefficient
+微光	びこう		0	0	faint light
+微行	びこう		0	0	traveling incognito; travelling incognito
+微細	びさい		4	0	minute; micro; detailed; delicate
+微罪	びざい		0	0	minor offense; minor offence; misdemeanor; misdemeanour
+微視的	びしてき		0	0	microscopic
+微弱	びじゃく		1	0	feeble; faint; weak
+微小	びしょう		4	0	microscopic
+微少	びしょう		0	0	infinitesimal
+微笑	びしょう		6	0	smile
+微笑ましい	ほほえましい	i	0	0	pleasant; charming
+微笑み;頬笑み;ほほ笑み	ほほえみ;ほおえみ=微笑み,頬笑み		0	0	smile
+微笑みかける;微笑み掛ける	ほほえみかける	1	0	0	to smile (at someone)
+微笑む;ほほ笑む;頬笑む	ほほえむ	5	5	0	to smile
+微震	びしん		4	0	slight earthquake
+微塵	みじん;びじん		3	0	particle; atom; little piece|not at all; not the slightest
+微塵子;水蚤	みじんこ;ミジンコ		0	1	water flea (Daphnia spp.)
+みじん切り;微塵切り	みじんぎり		3	0	finely chopped (cooking)
+微睡む	まどろむ	5	0	1	to doze (off)
+微生物	びせいぶつ		4	0	microbe; germ
+微生物学	びせいぶつがく		0	0	microbiology
+微衷	びちゅう		0	0	one's innermost thoughts (feelings)
+微調整	びちょうせい		0	0	minute adjustment; fine tuning
+微熱	びねつ		1	0	slight fever
+微分	びぶん		0	0	differentiation|differential; derivative
+微分断面積	びぶんだんめんせき		0	0	differential cross-section
+微分方程式	びぶんほうていしき		0	0	differential equation
+微妙	びみょう;ビミョー		7	0	subtle; delicate; fine|difficult; complex; tricky; delicate (situation, position, etc.)|doubtful; questionable; dicey|not great; iffy
+微粒子	びりゅうし		1	0	corpuscle; minute particle; particulate
+微量	びりょう		4	0	minuscule amount; extremely small quantity
+微力	びりょく		1	0	little power; little influence|(one's) poor ability; limited ability; what little one can do
+微禄	びろく		0	0	small stipend
+微賤;微賎	びせん		0	0	low rank; humble station; obscurity
+侮	ぶ		0	0	(something) despised; (something) made light of
+侮り	あなどり		0	0	contempt; scorn
+侮言	ぶげん		0	0	insult
+侮辱	ぶじょく		6	0	insult; affront; slight; contempt (e.g. of court)
+侮蔑	ぶべつ		5	0	scorn; disdain; contempt; slight
+侮慢	ぶまん		0	0	contempt; insult; offense; offence
+弁髪;ベン髪;辮髪	べんぱつ=弁髪,辮髪;ベンぱつ=ベン髪		0	0	pigtail; queue; cue
+暮らし;暮し	くらし		7	0	life; living; livelihood; life circumstances
+暮らす;暮す	くらす	5	6	0	to live; to get along|to spend (time)
+暮れ;暮	くれ		7	0	sunset; sundown; nightfall; dusk|end; close|year-end; end of the year
+暮れる;眩れる;暗れる;昏れる	くれる	1	7	0	to get dark; to grow dark|to end (of a day, year, season, etc.); to come to an end; to close|to be sunk in (e.g. despair); to be lost in (e.g. thought); to be overcome with
+暮春	ぼしゅん		0	0	late spring
+暮色	ぼしょく		0	0	dusk; twilight scene
+捧げる;献げる	ささげる	1	6	0	to lift up; to hold up; to hold above eye level|to give; to offer; to consecrate|to devote; to sacrifice; to dedicate
+藪をつついて蛇を出す;薮をつついて蛇を出す;藪を突いて蛇を出す;薮を突いて蛇を出す	やぶをつついてへびをだす	5	0	0	to stir up trouble for oneself; to scare out a snake by poking at the brush
+やぶ蛇;薮蛇;藪蛇	やぶへび		0	0	unnecessary trouble brought upon oneself; stirring up a hornet's nest
+薮蛇になる;薮蛇に成る	やぶへびになる	5	0	0	to only make work for oneself; to stir up a hornet's nest; to put one's foot in one's mouth
+憮然;ぶ然	ぶぜん		0	0	disappointed; dejected; disheartened; glum|indignant; angry
+焙烙;炮烙	ほうろく;ほうらく		0	0	earthenware baking pan; parching pan|form of punishment in which a person is forced to walk on an oiled pipe over a charcoal fire (ancient China)
+籤;鬮;籖	くじ;クジ		5	1	lottery; lot; raffle; draw
+侮る	あなどる;あなずる	5	5	0	to disdain; to look down on; to make light of; to hold in contempt
+奉る;献る	たてまつる=奉る;まつる	5	0	0	to offer; to present|to set someone up in a high position; to revere at a distance|to do respectfully
+鰯;鰮	いわし;イワシ		5	1	pilchard (esp. Japanese pilchard, Sardinops melanostictus); sardine
+微か;幽か	かすか		5	1	faint; dim; weak; slight|poor; wretched; meagre; meager
+極まる;窮まる;谷まる	きわまる	5	6	0	to reach an extreme; to reach a limit; to terminate; to come to an end|extremely|to be stuck; to be in a dilemma; to be at a loss|to be decided; to be settled
+極める;究める;窮める	きわめる	1	6	0	to carry to extremes; to go to the end of something|to investigate thoroughly; to master
+建言;献言	けんげん		0	0	offering an opinion (to a superior, the government, etc.); proposal; suggestion; advice
+静まる;鎮まる	しずまる	5	6	0	to become quiet; to quiet down; to quieten down|to calm down; to die down; to subside; to abate
+静める;鎮める	しずめる	1	6	0	to appease; to suppress; to calm
+種々;種種	しゅじゅ;くさぐさ		6	0	various; a variety of; all kinds of; many
+兆候;徴候;微候	ちょうこう		7	0	sign; indication; omen; symptom
+摘む;摘まむ;撮む;抓む	つまむ	5	6	1	to pinch; to hold (between one's fingers); to pick up (with chopsticks, tweezers, etc.)|to pick up and eat; to snack on|to pick out (the main point); to summarize; to sum up|to bewitch; to possess; to fascinate
+宮廷音楽	きゅうていおんがく		0	0	court music
+鎮守の杜;鎮守の森	ちんじゅのもり		0	0	grove of the village shrine
+阻喪;沮喪	そそう		0	0	loss of spirit; dejection
+縮み	ちぢみ		6	0	shrinkage|cotton crepe
+諒察;亮察;了察	りょうさつ		0	0	consideration; taking into account; sympathy with
+鮮麗	せんれい		0	0	vivid; gorgeous; resplendent beauty; bright
+鮮少	せんしょう		0	0	very little; quite few
+嚮導	きょうどう		0	0	guidance; conduct; lead
+縮減	しゅくげん		1	0	reduction; diminishment; contraction
+鎮定	ちんてい		1	0	suppression
+鎮魂曲歌	ちんこんきょくか		0	0	(sung) requiem
+微乳	びにゅう		0	0	small breasts
+献花;献華	けんか		4	0	flower offering; floral tribute; laying flowers
+種切れになる	たねぎれになる	5	0	0	to be out of resources; to run out of stock
+縮こまる	ちぢこまる	5	0	0	to curl oneself up; to squeeze oneself in; to be huddled
+暮らし向き;暮し向き;暮らしむき;暮しむき	くらしむき		1	0	life circumstances; lifestyle; (family) finances
+微醺	びくん		0	0	slight intoxication
+藪;薮	やぶ;ヤブ		0	0	thicket; bush; grove; scrub|(medical) quack
+献酬	けんしゅう		0	0	exchange of sake cups
+極まりない;窮まりない;極まり無い;窮まり無い	きわまりない	i	1	0	extremely; in the extreme; knows no bounds (e.g. rudeness); unparalleled|boundless (e.g. universe, ocean); limitless
+窮すれば通ず	きゅうすればつうず		0	0	necessity is the mother of invention; there is always some way out of a difficulty if you really look for one
+鮮紅	せんこう		0	0	scarlet; bright red
+皮衣;裘	かわごろも;かわぎぬ=皮衣		0	0	fur coat
+暮夜	ぼや		0	0	night; evening
+種皮	しゅひ		0	0	seed coat; testa
+種明かし;タネ明かし;種あかし	たねあかし=種明かし,種あかし;タネあかし=タネ明かし		0	0	reveal of how a trick is done|disclosure of a secret (cause, source, etc.); exposure; explanation
+種畜	しゅちく		0	0	breeding stock
+種馬	たねうま		1	0	studhorse; stallion; breeding horse
+鎮台	ちんだい		0	0	garrison (in Meiji era)
+逮夜	たいや		0	0	eve of the anniversary of a person's death
+暮れ方;暮方	くれがた		0	0	evening; sunset; nightfall
+暮らし方	くらしかた		0	0	way of living
+暮れゆく;暮れ行く	くれゆく	5	0	0	to darken; to wane
+暮れ泥む;暮れなずむ	くれなずむ	5	0	0	to grow dark slowly
+暮れ果てる;暮果てる	くれはてる	1	0	0	to fall completely dark
+暮秋	ぼしゅう		0	0	late autumn (fall)
+暮れ残る	くれのこる	5	0	0	to linger (faint light of twilight); to remain lit in the lingering twilight
+暮雪	ぼせつ		0	0	twilight snowfall
+暮雲	ぼうん		0	0	twilight clouds
+暮鐘	ぼしょう		0	0	twilight tolling of a bell
+種子植物	しゅししょくぶつ		0	0	spermatophyte
+種下ろし	たねおろし		0	0	sowing
+種切れ	たねぎれ		0	0	run out of
+種火	たねび		0	0	pilot light; spark|live coals (for firelighting)
+種牛	たねうし		0	0	(breeding) bull
+種本	たねほん		0	0	source book
+種付け	たねつけ		1	0	mating
+種名	しゅめい		0	0	name of a species
+種芋	たねいも		0	0	seed potato
+種油	たねあぶら		0	0	rapeseed oil; canola oil
+種板	たねいた		0	0	(photographic) negative
+種物	たねもの		0	0	seed; type of noodle dish; shaved ice with fruit syrup
+種取り	たねとり		0	0	seed-raising; breeding; gathering news
+種変わり	たねがわり		0	0	half-sibling; half-brother or sister|different strain; hybrid; new variety
+種紙	たねがみ		0	0	silkworm egg card
+種蒔き;種まき;種蒔	たねまき		0	0	sowing seeds; planting seeds; scattering seeds
+種種相;種々相	しゅじゅそう		0	0	various phases
+種々様々;種種様様	しゅじゅさまざま		0	0	a great variety of; all sorts or kinds of; multifarious
+種々雑多;種種雑多	しゅじゅざった		0	0	all sorts of; various; miscellaneous; motley
+鎮守府	ちんじゅふ		0	0	(historical) army base; navy base
+鎮魂祭;鎮魂の祭り	ちんこんさい=鎮魂祭;たましずめのまつり		0	0	ceremony for the repose of a soul|ceremony to pray for the long life of the emperor, empress, crown prince, etc.
+鎮撫	ちんぶ		0	0	pacification; placating
+鎮護	ちんご		0	0	guarding; protecting
+藪にらみ;藪睨み;薮睨み;薮にらみ	やぶにらみ		0	1	squint; cross-eyed|mistaken view
+献本	けんぽん		0	0	complimentary copy of a book
+献立表	こんだてひょう		0	0	menu; list of meals (e.g. for the week)
+献灯	けんとう		0	0	votive lantern in a shrine or temple
+献血運動	けんけつうんどう		0	0	a blood drive
+献身的	けんしんてき		1	0	devoted; self-sacrificing
+献杯;献盃	けんぱい		0	0	offering a drink
+献物	けんもつ		0	0	offering (to a shogun, emperor, daimyo, kami or Buddha)
+献金箱	けんきんばこ		0	0	contribution or donation box
+献茶	けんちゃ		0	0	tea offering to the gods
+献納者	けんのうしゃ		0	0	donor; contributor
+献納品	けんのうひん		0	0	donation; contribution; an offering
+献策	けんさく		0	0	suggestion; proposal
+献詠	けんえい		0	0	poem offering
+献饌	けんせん		0	0	food offering to the gods
+鮮肉	せんにく		0	0	fresh meat
+鮮血	せんけつ		0	0	fresh blood
+鮮鋭	せんえい		0	0	sharp; clear
+撮み洗い;摘み洗い	つまみあらい		1	0	washing only the soiled part (of a garment)
+つまみ食い;摘まみ食い;摘み食い;撮み食い	つまみぐい		0	0	eating with one's fingers|snitching food; snatched food; secret eating; food snatched and eaten without the meal starting|embezzlement; misappropriation; exploiting something|flirting
+撮影機	さつえいき		0	0	movie camera; motion picture camera; cinecamera
+微分学	びぶんがく		0	0	differential calculus
+微分法	びぶんほう		0	0	differentiation
+微生物学者	びせいぶつがくしゃ		0	0	microbiologist
+微苦笑	びくしょう		0	0	faint, ironic or bittersweet smile
+微服	びふく		0	0	clothing designed not to attract attention
+微雨	びう		0	0	light rain; a drizzle
+微動	びどう		4	0	slight movement; slight tremor; quiver
+微量元素	びりょうげんそ		0	0	trace element|micronutrient
+微量分析	びりょうぶんせき		0	0	microanalysis
+微傷	びしょう		0	0	slight wound
+微微;微々	びび		0	0	slight; insignificant; small
+微積分	びせきぶん		0	0	infinitesimal calculus; (differential and integral) calculus
+縮れ毛;ちぢれ毛	ちぢれげ		0	0	curly hair; kinky hair; frizzy hair
+縮写	しゅくしゃ		0	0	reduced copy; reproduction in miniature
+縮み織り	ちぢみおり		0	0	cotton crepe; preshrunk cloth
+宮人	みやびと		0	0	(noble) courtier
+宮仕え	みやづかえ		0	0	court service
+宮守	みやもり		0	0	court or shrine guard
+宮居	みやい		0	0	shrine; imperial palace
+宮室	きゅうしつ		0	0	palace; imperial family
+宮家	みやけ		1	0	house of a prince of the blood
+宮様	みやさま		0	0	prince; princess
+窮死	きゅうし		0	0	dying in miserable circumstances
+窮余	きゅうよ		1	0	extremity; desperation
+窮追	きゅうつい		0	0	cornered; driven to the wall
+窮鳥	きゅうちょう		0	0	cornered bird
+窮策	きゅうさく		0	0	desperate measure; expedient of last resort
+窮鼠	きゅうそ		0	0	cornered animal; cornered rat
+皮具;革具	かわぐ		0	0	leather goods
+革袋;皮袋;革嚢	かわぶくろ		0	0	leather bag
+革張り;皮張り	かわばり		0	0	leather-covered
+革細工;皮細工	かわざいく		0	0	leathercraft; leatherwork
+皮下組織	ひかそしき		0	0	hypodermis
+皮作り	かわづくり		0	0	sashimi with skin still attached
+皮層	ひそう		0	0	cortex
+皮膜	ひまく		0	0	film; membrane
+皮算用	かわざんよう		1	0	over-optimistic calculation; counting one's chickens before they're hatched
+皮膚呼吸	ひふこきゅう		0	0	cutaneous respiration
+皮膚感覚	ひふかんかく		0	0	cutaneous sensation
+栄耀栄華;榮耀榮華	えいようえいが;えようえいが		0	0	wealth, prosperity, and arrogant splendor (splendour); (living sumptuously) intoxicated by wealth and power; luxury
+刮目	かつもく		0	0	careful observation; close attention
+険峻;嶮峻;剣峻	けんしゅん		0	0	steep; precipitous
+険難;嶮難	けんなん		0	0	steep; dangerous
+種概念	しゅがいねん		0	0	logic species
+侮りがたい;侮り難い	あなどりがたい	i	0	0	formidable; not to be sneered at; not to be made light of
+皮財布	かわざいふ		0	0	leather wallet
+窮措大	きゅうそだい		0	0	poor student (scholar)
+窮余の策	きゅうよのさく		0	0	desperate measure
+窮理;究理	きゅうり		0	0	study of natural laws|branch of neo-Confusianist scholarship
+窮みなき;窮み無き	きわみなき		0	0	without limit; endless
+暮らしに響く	くらしにひびく	5	0	0	to affect the cost of living
+献酌	けんしゃく		0	0	offering a drink
+献木	けんぼく		0	0	donating lumber to a shrine
+撮像管	さつぞうかん		0	0	image pick up tube; camera tube
+撮土	さつど		0	0	small area; a pinch of earth
+種の起源;種の起原	しゅのきげん		0	0	On the Origin of Species (Charles Darwin, 1859); origin of species
+沮害	そがい		0	0	check; obstruction; hindrance; impediment
+逮捕歴	たいほれき		0	0	criminal record
+鎮守の神	ちんじゅのかみ		0	0	local deity; guardian god
+皮相の見	ひそうのけん		0	0	shallow view
+微笑を浮かべて	びしょうをうかべて		0	0	with a smile
+微に入り細を穿つ;微に入り細をうがつ	びにいりさいをうがつ	5	0	0	to go into the minutest details
+微分商	びぶんしょう		0	0	differential quotient
+宮様お二所	みやさまおふたところ		0	0	two Imperial princes
+ヤブ蚊;やぶ蚊;薮蚊;豹脚蚊	ヤブか=ヤブ蚊;やぶか=やぶ蚊,薮蚊,豹脚蚊;ヤブカ		0	0	Aedes (genus of mosquitoes); striped mosquito
+諒闇;諒陰;亮闇	りょうあん		0	0	court mourning (for the late emperor or empress); national mourning
+亮月	りょうげつ		0	0	bright moonlight
+亮然	りょうぜん		0	0	clear; obvious
+亮直	りょうちょく		0	0	rightfulness
+ＮＡＳＤＡＱ	ナスダック		0	0	National Association of Securities Dealers Automated Quotations; NASDAQ
+皮肉る	ひにくる	5	1	0	to make a cynical remark (about); to make a sarcastic remark (about); to satirize; to mock
+宮廷画家	きゅうていがか		0	0	court painter
+献血車	けんけつしゃ		0	0	mobile van where blood is collected from donors; bloodmobile
+皮脂腺	ひしせん		0	0	sebaceous gland
+皮膚科医	ひふかい		0	0	dermatologist
+皮膚科学	ひふかがく		0	0	dermatology
+ぬるま湯;微温湯	ぬるまゆ;びおんとう=微温湯;ぬるゆ=微温湯		0	0	tepid water; lukewarm water|comfortable; easy; relaxed; complacent
+献辞	けんじ		0	0	dedication
+種籾;種もみ	たねもみ		0	0	seed rice
+皮脂	ひし		1	0	sebum; sebaceous matter
+微速度	びそくど		0	0	very slow speed
+微速	びそく		0	0	very slow speed
+皮籠;革籠	かわご		0	0	baskets wrapped in paper, bark or skin
+逮捕記録	たいほきろく		0	0	arrest record
+皮膚炭疽	ひふたんそ		0	0	cutaneous anthrax
+皮膚潰瘍	ひふかいよう		0	0	skin ulcer
+微生物分解	びせいぶつぶんかい		0	0	biodegradation
+取り方;撮り方;採り方;取方;撮方	とりかた		3	0	way of taking (e.g. photographs); manner of taking; how to take
+ほろ酔い;微酔い	ほろよい		0	0	slight intoxication; being tipsy
+暮利比亜;玻里非	ボリビア;ボリヴィア		0	1	Bolivia
+献じる	けんじる	1	0	0	to present; to offer; to dedicate
+刮げる	こそげる	1	0	0	to scrape off; to shave off
+糧;粮	かて;りょう;かりて		0	0	food; provisions|nourishment (mental, spiritual, etc.); sustenance (e.g. of one's life); source of encouragement
+縮絨	しゅくじゅう		0	0	fulling (cloth); milling
+縮絨工	しゅくじゅうこう		0	0	fuller (of cloth)
+微増	びぞう		0	0	slight increase; marginal rise
+鎮め物	しずめもの		0	0	sacred items buried in the ring during its ritual purification
+鮮血淋漓	せんけつりんり		0	0	dripping with fresh blood
+暮色蒼然	ぼしょくそうぜん		0	0	dusky; somber light of a gathering dusk
+温める;微温める	ぬるめる	1	0	1	to cool something down (e.g. by adding water)
+窮鼠噛猫	きゅうそごうびょう		0	0	a cornered rat will bite the cat; one who is cornered will fight like a devil
+皮相浅薄	ひそうせんぱく		0	0	shallow and unwise; superficial and thoughtless
+戮力協心	りくりょくきょうしん		0	0	combined (concerted) efforts; solidarity; joining forces (with)
+皮膚癌;皮膚がん;皮膚ガン	ひふがん=皮膚癌,皮膚がん;ひふガン=皮膚ガン		0	0	skin cancer
+皮癬ダニ	ひぜんダニ;ヒゼンダニ		0	1	itch mite (Sarcoptes scabiei)
+摘み捻子;撮み捻子	つまみねじ		0	1	thumbscrew
+窮する	きゅうする	s	0	0	to be hard pressed; to be at a loss|to become poor; to be reduced to poverty
+微糖	びとう		0	0	very low in sugar content
+宮	みや		0	0	shrine|palace; imperial residence|Imperial prince; Imperial princess|headboard with built-in shelves, drawers, etc.
+宮	きゅう		0	0	palace|tonic (of the Japanese and Chinese pentatonic scale)|ancient Chinese punishment (castration for men, or confinement for women)|zodiacal sign
+皮膚炎	ひふえん		0	0	dermatitis
+羹に懲りて膾を吹く;羮に懲りて膾を吹く	あつものにこりてなますをふく		0	0	a burnt child dreads the fire; once bitten twice shy; to become overcautious from a bad experience
+絡げる;紮げる	からげる	1	0	0	to tie up; to bind|to tuck up (clothes, etc.)
+皮なめし;皮鞣し	かわなめし		0	0	tanning
+革紐;革ひも;皮ひも;皮紐	かわひも		0	0	leather strap; thong; leash
+革表紙;皮表紙	かわびょうし		0	0	leather cover; leather binding
+皮かぶり;皮被り	かわかぶり		0	0	phimosis; tightening of the foreskin
+鮮人	せんじん		0	0	Korean person
+鎮守社	ちんじゅしゃ		0	0	Shinto shrine on Buddhist temple grounds dedicated to the tutelary deity of the area
+微吟	びぎん		0	0	reciting poetry or singing in a soft voice
+窮鼠猫を噛む	きゅうそねこをかむ		0	0	a cornered rat will bite a cat; despair turns cowards courageous
+窮鳥懐に入れば猟師もこれを殺さず	きゅうちょうふところにいればりょうしもこれをころさず		0	0	even the hunter will refrain from killing the bird that has flown to him for shelter
+窮鳥懐に入れば猟師も殺さず	きゅうちょうふところにいればりょうしもころさず		0	0	even the hunter will refrain from killing the bird that has flown to him for shelter
+種をまく;種を蒔く;種を撒く;種を播く	たねをまく	5	0	0	to sow seeds|to sow the seeds of ... (e.g. conflict)
+種牡馬	しゅぼば		0	0	stallion (e.g. in horse breeding)
+窮余の一策	きゅうよのいっさく		0	0	desperate measure; last-ditch effort
+献金額	けんきんがく		0	0	amount of a donation
+献花台	けんかだい		0	0	stand, table or altar on which one places donated flowers
+皮疹	ひしん		0	0	rash; eruption
+暮らし振り;暮らしぶり	くらしぶり		0	0	lifestyle; way of life
+宮中三殿	きゅうちゅうさんでん		0	0	the palace sanctuary, shrine of imperial ancestors and temple inside the Japanese imperial palace
+献血者	けんけつしゃ		0	0	blood donor
+皮膚粘膜眼症候群	ひふねんまくがんしょうこうぐん		0	0	Stevens-Johnson syndrome
+逮捕許諾請求	たいほきょだくせいきゅう		0	0	request to arrest a member of parliament while still in session
+種類豊富	しゅるいほうふ		3	0	rich in variety; diverse; wide-ranging; multifarious
+藪柑子;薮柑子	やぶこうじ;ヤブコウジ		0	1	spearflower (Ardisia japonica)
+藪ワラビー;薮ワラビー	やぶワラビー		0	1	pademelon; paddymelon
+種差	しゅさ		0	0	specific difference; difference between species (i.e. logical species, biological species, etc.)
+ＮＨＫ受信料	エヌエイチケーじゅしんりょう		0	0	NHK licence fee
+鎮祭	ちんさい		0	0	religious ceremony (to appease the gods)
+侮辱罪	ぶじょくざい		0	0	(crime of) defamation (i.e. slander, libel)
+皮の皮	ひのかわ		0	0	kanji "fur" radical
+鎮子	ちんし;ちんす;ちんじ		0	0	ornamental weights used to keep curtains and the like from blowing around in the wind
+皮蛋	ピータン		0	0	century egg; thousand-year old egg; hundred-year old egg; preserved egg (Chinese delicacy)
+ＮＭＲ	エヌエムアール		0	0	nuclear magnetic resonance; NMR
+宮古蟇	みやこひきがえる;ミヤコヒキガエル		0	1	Miyako toad (Bufo gargarizans miyakonis, a subspecies of the Asiatic toad endemic to the Ryukyu Islands)
+撮り溜め;録り溜め;取り溜め	とりだめ		0	0	video taping (and storing)
+微減	びげん		0	0	slight reduction; small decrease
+鮮新世	せんしんせい		0	0	Pliocene epoch
+宮城野萩	みやぎのはぎ;ミヤギノハギ		0	1	Thunberg's lespedeza (species of bush clover, Lespedeza thunbergii)
+鎮西派	ちんぜいは		0	0	Chinzei sect (of Pure Land Buddhism)
+微小管	びしょうかん		0	0	microtubule
+朮	おけら;うけら		0	0	Atractylodes japonica
+ＮＡＰＳ	ナプス		0	0	Numerical Analysis and Prediction System; NAPS
+革ジャン;皮ジャン	かわジャン		0	0	leather jacket
+微粒子病	びりゅうしびょう		0	0	pebrine (disease of silkworms)
+微粒子病原体	びりゅうしびょうげんたい		0	0	Nosema bombycis (microsporidian parasite responsible for pebrine)
+微粒子現像	びりゅうしげんぞう		0	0	fine-grain development
+撮れる	とれる	1	0	0	to be photographed|to be able to photograph
+阮咸	げんかん		0	0	ruanxian (4 or 5-stringed Chinese lute); ruan
+鮮卑	せんぴ		0	0	Xianbei (ancient nomadic tribe of northern Asia)
+種なし;種無し	たねなし		0	0	seedlessness; seedless fruit|lacking the material needed to do something
+種なし西瓜;種なしスイカ;種無しスイカ;種無し西瓜	たねなしすいか=種なし西瓜,種無し西瓜;たねなしスイカ=種なしスイカ,種無しスイカ		0	0	seedless watermelon
+縮緬雑魚;縮緬じゃこ	ちりめんじゃこ;ちりめんざこ=縮緬雑魚		0	1	dried young sardines
+鎮痛	ちんつう		0	0	pain relief; killing pain
+ＮＩＭＢＹ	ニンビー		0	0	NIMBY (not in my back yard); Nimby
+微	び		0	0	minuteness|one millionth
+鎮	ちん;しず		0	0	temple supervisor|town (of China)
+央	おう		0	0	middle; centre; center
+献ずる	けんずる	1	0	0	to present; to offer; to dedicate
+宮座	みやざ		0	0	organization of shrine parishioners in a hamlet; parish guild
+縮毛矯正	しゅくもうきょうせい		0	0	hair straightening
+微化石	びかせき		0	0	microfossil
+ＮＯＳ	ノス		0	0	network operating system; NOS
+ＮＡＫ	ナック		0	0	negative acknowledgement; NAK
+ＮｕｍＬｏｃｋ	ナムロック		0	0	NumLock
+縮小命令セットコンピュータ	しゅくしょうめいれいセットコンピュータ		0	0	Reduced Instruction Set Computer (or Computing); RISC
+縮退	しゅくたい		0	0	degeneracy; degeneration|degradation (CPU, memory, etc.)
+ＮＨＫ教育テレビ;エヌエッチケー教育テレビ	エヌエイチケーきょういくテレビ=ＮＨＫ教育テレビ;エヌエッチケーきょういくテレビ		0	0	NHK Educational TV
+ＮＨＫ教育テレビジョン;エヌエッチケー教育テレビジョン	エヌエイチケーきょういくテレビジョン=ＮＨＫ教育テレビジョン;エヌエッチケーきょういくテレビジョン		0	0	NHK Educational TV
+微睡	まどろみ;びすい		0	1	doze; nap; slumber
+こそげ取る;刮げ取る	こそげとる	5	0	0	to scrape off
+宮大工	みやだいく		0	0	carpenter specializing in temple, shrine, etc. construction
+窮す	きゅうす	5	0	0	to be hard pressed; to be at a loss|to become poor; to be reduced to poverty
+撮像	さつぞう		0	0	taking a picture; taking an image; imaging
+険;嶮	けん		0	0	steepness; steep place|harsh (look); sharp (tongue)
+縮かむ	ちぢかむ	5	0	0	to be benumbed (e.g. with cold)|to shrink; to contract; to diminish (in size)
+縮	しゅく		0	0	wearing armour (armor)|counter for suits of armour
+微弱電波	びじゃくでんぱ		0	0	low-power transmission; weak signals
+ＮＡＤ	エヌエーディー;ナッド		0	0	nicotinamide adenine dinucleotide (NAD)
+皮膚腺	ひふせん		0	0	dermal gland
+暮らし始める	くらしはじめる	1	0	0	to begin some form of lifestyle
+鎮護国家	ちんごこっか		0	0	spiritual protection of the state
+薮茗荷;藪茗荷	やぶみょうが;ヤブミョウガ		0	1	East Asian pollia (Pollia japonica) (species of spiderwort)
+鎮魂歌	ちんこんか		0	0	requiem
+皮をむく;皮を剥く;皮を剝く	かわをむく	5	0	0	to peel; to skin; to pare
+種漬花;種付花;種漬け花	たねつけばな;タネツケバナ		0	1	woodland bittercress (Cardamine flexuosa); wavy bittercress
+侮蔑語	ぶべつご		0	0	degrading language (language used to lower the position of the listener)
+暮れ暮れ	くれぐれ		0	0	nightfall
+微笑み返す;ほほえみ返す	ほほえみかえす	5	0	0	to smile back (at a person); to answer someone's smile
+阮朝;グエン朝	げんちょう=阮朝;グエンちょう=グエン朝		0	0	Nguyen Dynasty (Vietnam; 1802-1945)
+種芸	しゅげい		0	0	arboriculture; tree growing
+皮むき機;皮むき器	かわむきき		0	0	peeler (kitchen utensil); barker
+鮮緑	せんりょく		0	0	bright green
+種ばさみ	たねばさみ		0	0	attaching (of seaweed or seed oysters) to nets for the purpose of cultivation
+撮像機	さつぞうき		0	0	camera (photo, optical)
+ＮＡＮＤ回路;ナンド回路	ナンドかいろ		0	0	NAND circuit
+ＮＡＮＤ	ナンド		0	0	NAND (boolean operator)
+革製;皮製	かわせい		0	0	leather; leather-bound; leathern
+撮影会	さつえいかい		0	0	photography event; photo session; photo shoot
+微分積分学	びぶんせきぶんがく		0	0	calculus
+宮門	きゅうもん		0	0	gate of a palace
+皮目	ひもく		0	0	lenticel
+革細工師;皮細工師	かわざいくし		0	0	leatherworker; leathercrafter
+ＮＤフィルター	エヌディーフィルター		0	0	neutral-density filter; ND filter
+種菌	たねきん;しゅきん		0	0	mother (fungal colony used to start fermentation); starter culture; seed fungus
+微地形	びちけい		0	0	microtopography; microrelief
+暮の春	くれのはる		0	0	end of spring
+縮瞳	しゅくどう		0	0	miosis; myosis; (excessive) constriction of the pupil
+つまみ菜;摘み菜;摘まみ菜;撮み菜	つまみな		0	0	rape seedlings; pinched-off vegetable seedlings; young edible greens
+宮地	みやち;みやじ		0	0	grounds of a Shinto shrine
+献進	けんしん		0	0	offering a gift (to a superior)
+Ｎ;ｎ	エヌ		0	0	N; n
+ＮａＮ	ナン;エヌエーエヌ		0	0	not a number; NaN
+鎮め	しずめ		0	0	controlling; suppressing; quelling
+種子骨	しゅしこつ		0	0	sesamoid bone
+撮り下ろし;撮下ろし	とりおろし		0	0	photographing or filming new content (for a DVD, magazine, etc.)
+微小地震	びしょうじしん		0	0	microearthquake
+宮古上布	みやこじょうふ		0	0	high quality hemp cloth from Miyakojima (Okinawa prefecture)
+ＮａＫ	ナック;ナク		0	0	NaK (sodium-potassium alloy)
+ＮＲＣ	エヌアールシー		0	0	Nuclear Regulatory Commission; NRC|National Research Council; NRC
+ＮＰＳ	エヌピーエス		0	0	nuclear power station; NPS
+ＮＥＥＴ	ニート		3	1	NEET (young person not in education, employment or training)
+ＮＰＯ	エヌピーオー		0	0	nonprofit organization; Not-for-Profit Organization
+ＮＰＯ法人	エヌピーオーほうじん		0	0	incorporated nonprofit organization
+ＮＰＯ法	エヌピーオーほう		0	0	the NPO Law (1998); Law Concerning the Promotion of Specific Non-Profit Organization Activities
+微塵粉;みじん粉	みじんこ		0	0	rice granules; coarse glutinous rice flour (often used in candy production)
+鮮魚店	せんぎょてん		0	0	fish dealer; fresh fish retailer; fishmonger
+種を宿す	たねをやどす	5	0	0	to be the mother of someone's child
+逮捕権	たいほけん		0	0	right to arrest; power of arrest
+ＮＯｘ	エヌオーエックス;ノックス		0	0	nitrogen oxide; NOx
+鎮静化;沈静化	ちんせいか		0	0	calming down; quieting down
+鎮痙薬	ちんけいやく		0	0	antispasmodic drug; spasmolytic drug; anticonvulsant drug
+鎮痙剤	ちんけいざい		0	0	antispasmodic drug; spasmolytic drug; anticonvulsant drug
+鎮痙	ちんけい		0	0	spasmolysis|spasmolytic; antispasmodic; anticonvulsive
+宮部岩魚	みやべいわな;ミヤベイワナ		0	1	Miyabe charr (Salvelinus malma miyabei)
+撮影台本	さつえいだいほん		0	0	shooting script (film, television); continuity
+撮り溜める;録り溜める	とりだめる	1	0	0	to take photographs for later use; to shoot video for archiving
+皮目	かわめ		0	0	skin-side (of a fillet of fish)
+撮影現場	さつえいげんば		0	0	movie set; filming location
+鎮星	ちんせい		0	0	Saturn (planet)
+宮内官	くないかん		0	0	court officer (from the Imperial Household Department)
+皮を被る;皮をかぶる	かわをかぶる	5	0	0	to conceal one's true nature or feelings; to feign friendliness; to play the hypocrite
+逮捕監禁致傷罪	たいほかんきんちしょうざい		0	0	crimes of abduction, confinement and bodily injury
+逮捕監禁罪	たいほかんきんざい		0	0	false arrest and imprisonment; illegal arrest and confinement
+逮捕及び監禁罪	たいほおよびかんきんざい		0	0	false arrest and imprisonment; illegal arrest and confinement
+逮捕監禁致死傷罪	たいほかんきんちししょうざい		0	0	illegal arrest and imprisonment resulting in death or bodily injury
+種分化	しゅぶんか		0	0	speciation
+種形成	しゅけいせい		0	0	speciation
+種間	しゅかん		0	0	interspecific; interspecies
+皮膚筋炎	ひふきんえん		0	0	dermatomyositis
+種間雑種	しゅかんざっしゅ		0	0	interspecific hybrid
+皮膚分節	ひふぶんせつ		0	0	dermatome
+微細構造	びさいこうぞう		0	0	ultrastructure; ultra-structure; microstructure; fine structure
+皮弁	ひべん		0	0	skin flap; flap
+皮膚弁	ひふべん		0	0	flap; skin flap
+微物	びぶつ		0	0	micro evidence; trace elements; small things
+皮膚紋理	ひふもんり		0	0	dermatoglyphic pattern; dermatoglyphics
+微分係数	びぶんけいすう		0	0	derivative; differential coefficient
+微温的	びおんてき		0	0	lukewarm; tepid; indifferent; halfhearted
+縮毛	しゅくもう		0	0	frizzled hair; curly hair
+侮日	ぶにち		0	0	contempt for Japan; anti-Japanese sentiment
+種	くさ		0	0	cause; seed; origin|variety; kind|counter for varieties
+微弱陣痛	びじゃくじんつう		0	0	hypotonic contractions (during labor (labour)); uterine inertia; weak labor; weak labour
+皮剥ぎ機;皮剥機;皮剝ぎ機;皮剝機	かわはぎき		0	0	debarker
+撮り	どり		0	0	takes (e.g. of photographs); exposures
+侮辱的	ぶじょくてき		0	0	insulting; offensive
+種豚	しゅとん;たねぶた		0	0	sire pig; boar|brood sow
+刮ぐ	こそぐ	5	0	1	to scrape off; to shave off
+縮らせる	ちぢらせる	1	0	0	to curl; to crimp
+種まき機;種播き機	たねまきき		0	0	planter; seeder; sower; seed drill
+撮像素子	さつぞうそし		0	0	image sensor
+撮り鉄	とりてつ		0	0	railway enthusiast who enjoys taking pictures of trains
+微斜長石	びしゃちょうせき		0	0	microcline
+宮寺	ぐうじ;みやでら;みやてら		0	0	Buddhist temple within a Shinto shrine
+種床	たねどこ		0	0	container for growing seedlings; seedbed; sowing bed
+皮付き	かわつき		0	0	unskinned; unhusked; in the skin
+宮号	みやごう		0	0	Imperial surname; title borne by a prince of the blood as a head of a house
+皮相的	ひそうてき		0	0	superficial; shallow
+ＮＧワード	エヌジワード;エヌジーワード		0	0	swearword; profanity
+微粉	びふん		0	0	powder; finely-crushed substance; fines
+極まり;窮まり	きわまり		0	0	extremity; end; bound; limit
+種間托卵	しゅかんたくらん		0	0	interspecific brood parasitism
+種内托卵	しゅないたくらん		0	0	intraspecific brood parasitism
+皮肉屋	ひにくや		0	0	ironist; sarcastic person; sharp tongue; satirist
+微生物遺伝学	びせいぶついでんがく		0	0	microbial genetics
+侮蔑的	ぶべつてき		0	0	insulting; derogatory
+皮ごと	かわごと		0	0	with the skin on; skin and all (fruit, potato, etc.)
+縮重	しゅくじゅう		0	0	degeneracy
+縮退故障	しゅくたいこしょう		0	0	stuck-at fault (chip, circuit); stack fault
+窮地に陥る	きゅうちにおちいる	5	0	0	to be caught in a dilemma; to get into a scrape
+縮原発	しゅくげんぱつ		0	0	reducing dependence on nuclear energy
+縮れ	ちぢれ		0	0	frizz; kink; crimp; curls (hair, noodles, leaves, etc.)
+皮かむり;皮冠	かわかむり		0	0	phimosis
+ぬるま湯につかる;微温湯に浸かる;微温湯につかる	ぬるまゆにつかる	5	0	0	to be comfortable; to be easy; to be relaxed; to be cosseted
+種鶏	しゅけい		0	0	parent stock (for chickens); breeder
+逮捕令状	たいほれいじょう		0	0	arrest warrant
+鎮壇具	ちんだんぐ		0	0	goods buried during the ground-breaking ceremony for a temple
+宮付き	みやつき		0	0	(bed) having a headboard with built-in shelves, drawers, etc.
+撮り枠	とりわく		0	0	plate holder (photography); cassette; dark slide
+宮古島花蕨	もやこじまはなわらび;ミヤコジマハナワラビ		0	1	kamraj (Helminthostachys zeylanica); tunjuk-langit; di wu gong
+宮入貝	みやいりがい;ミヤイリガイ		0	1	miyairigai (Oncomelania hupensis nosophora); freshwater snail that acts as an intermediate host of the Japanese blood fluke
+逮捕術	たいほじゅつ		0	0	techniques for arresting criminals; arrest technique
+縮帆	しゅくほ		0	0	reefing a sail; bringing in a sail
+皮田;皮多;川田;革多;革田;河田	かわた		0	1	lowly people (Edo period); eta
+暮れかかる;暮れ掛かる;暮れ懸る	くれかかる	5	0	0	to begin to get dark; to begin to set (the Sun)
+暮れかける;暮れ掛ける	くれかける	1	0	0	to begin to get dark; to begin to set (the Sun)
+微分可能	びぶんかのう		0	0	differentiable
+皮肉にも	ひにくにも		0	0	ironically enough; as irony would have it; in a nice little twist
+皮溝	ひこう		0	0	epidermal depression; skin depression
+焮衝;きん衝	きんしょう		0	0	inflammation; irritation
+撮影モード	さつえいモード		0	0	image shooting mode (digital camera)
+單槍匹馬;単槍匹馬	たんそうひつば		0	0	doing something on one's own without another's help
+微量要素;微量養素	びりょうようそ		0	0	micronutrient
+種子銀行	しゅしぎんこう		0	0	seed bank
+種麹	たねこうじ		0	0	fermentation starter; yeast starter; seed malt
+薮野兎;藪野兎	やぶのうさぎ;ヤブノウサギ		0	1	European hare (Lepus europaeus); brown hare
+鎮咳	ちんがい		0	0	cough suppression|antitussive
+鎮咳剤	ちんがいざい		0	0	cough suppressant; antitussive drug; cough medicine
+鎮咳薬	ちんがいやく		0	0	cough suppressant; antitussive drug; cough medicine
+藪沢;薮沢	そうたく		0	0	wetland with abundant vegetation|place where things are gathered
+微レ存	びレぞん;びレそん		0	0	not completely unthinkable; not impossible
+種牝馬	しゅひんば		0	0	mare used for breeding; brood mare
+微速度撮影	びそくどさつえい		0	0	time-lapse photography
+微気象	びきしょう		0	0	micrometeorogical phenomenon
+種数	しゅすう		0	0	genus
+鮮鋭度	せんえいど		0	0	sharpness (e.g. of a photo); definition
+撮れ高;とれ高	とれだか		0	0	useable footage ratio; proportion of footage that can be used for the final cut
+微々たるもの;微々たる物	びびたるもの		0	0	very small amount; insignificant thing; negligible amount
+ＮＹダウ	エヌワイダウ		0	0	Dow-Jones average (New York Stock Exchange)
+微笑外交;微笑み外交	ほほえみがいこう		0	0	smile diplomacy
+涮羊肉;シャン羊肉	シャンヤンロー		0	0	instant-boiled mutton
+ＮＣＮＲ	エヌシーエヌアール		0	0	no complaints and no returns
+宮内大臣	くないだいじん		0	0	Minister of the Imperial Household
+宮内	くない		0	0	inside the Imperial Palace|Department of the Imperial Household
+ＮＺ	エヌゼット		0	0	New Zealand
+微積分学	びせきぶんがく		0	0	infinitesimal calculus; (differential and integral) calculus
+ＮＯＲ回路;ノア回路	ノアかいろ		0	0	NOR circuit
+ＮＯＴ回路;ノット回路	ノットかいろ		0	0	NOT circuit
+献名	けんめい		0	0	patronym; scientific name in honor of a person or persons
+宮女	きゅうじょ;みやおんな		0	0	female court attendant; court lady
+種実類	しゅじつるい		0	0	nuts
+献残	けんざん		0	0	left-overs from gifts received by samurai or feudal lords (Edo period)
+献上物	けんじょうもの		0	0	gifts given to or received by a shogun or daimyo (Edo period)
+献残屋	けんざんや		0	0	person who sells left-over gifts received by the shogun or daimyo, etc. (Edo period)
+微気候	びきこう		0	0	microclimate
+ＮＰＣ	エヌピーシー		0	0	non-player character; NPC
+微絨毛	びじゅうもう		0	0	microvillus
+ＮＴ	エヌティー		0	0	Near Threatened (conservation status); NT|New Testament|nuchal translucency
+微力ながら	びりょくながら		0	0	to the best of one's meager ability; the little help one can be; though my help might not be worth much
+ＮＫ細胞	エヌケーさいぼう		0	0	natural killer cell; NK cell
+ＮＨＫから国民を守る党	エヌエイチケーからこくみんをまもるとう		0	0	NHK Kara Kokumin wo Mamoru Tō (political party)
+Ｎ国	エヌこく		0	0	NHK Kara Kokumin wo Mamoru Tō (political party)
+ＮＨＫ	エヌエイチケー		0	0	NHK; Japan Broadcasting Corporation
+種差別	しゅさべつ		0	0	speciesism
+種井	たねい;たない		0	0	pool for soaking seed rice before planting
+微圧計	びあつけい		0	0	micromanometer; tasimeter
+種石	たねいし		0	0	small pieces of stone used to make terrazzo, etc.|seed stone (othello)
+逮捕理由	たいほりゆう		0	0	reason for arrest
+暮らしを立てる	くらしをたてる	1	0	0	to make a living
+撮影監督	さつえいかんとく		0	0	director of photography; cinematographer
+微恙	びよう		0	0	indisposition; ailment; slight illness
+戮する	りくする	s	0	0	to murder; to kill
+微塵子浮草	みじんこうきくさ;ミジンコウキクサ		0	1	Asian watermeal (Wolffia globosa)
+縮約版	しゅくやくばん		0	0	abridged edition; abridged version; abridgement
+皮屑	ひせつ		0	0	dander; skin flakes; dead skin cells
+宮崎	みやざき		0	0	Miyazaki (city, prefecture)
+宮城	みやぎ		0	0	Miyagi (prefecture)
+種子	しゅうじ;しゅじ		0	0	seed; bija|seed syllable (Sanskrit character representing a Buddha or Bodhisattva)
+ネオワイズ彗星;ＮＥＯＷＩＳＥ彗星	ネオワイズすいせい		0	0	Comet NEOWISE
+種も仕掛けもない;タネも仕掛けもない	たねもしかけもない=種も仕掛けもない;タネもしかけもない=タネも仕掛けもない		0	0	there are no tricks or gimmicks (phrase used at magic shows); perfectly ordinary (e.g. mirror, pack of cards)
+ＮＫＴ細胞	エヌケーティーさいぼう		0	0	natural killer T-cell; NKT cell
+微生物燃料電池	びせいぶつねんりょうでんち		0	0	microbial fuel cell; MFC
+微生物叢	びせいぶつそう		0	0	microbiota; bacterial flora; microbial flora
+微小重力	びしょうじゅうりょく		0	0	microgravity
+種雄牛	しゅゆうぎゅう		0	0	bull (breeding); sire
+種雄	たねお		0	0	sire (animal breeding)

@@ -1,0 +1,977 @@
+漫ろに	そぞろに		0	1	in spite of oneself; somehow; without knowing why; vaguely
+そぞろ歩き;漫ろ歩き	そぞろあるき		0	0	slow, relaxed walk; stroll
+はにかみ屋;含羞屋	はにかみや		0	0	bashful person; very shy person
+含羞む	はにかむ	5	0	1	to be shy; to be bashful; to look shy
+ま行;マ行;末行;麻行	まぎょう=ま行,末行,麻行;マぎょう=マ行		0	0	the "ma" column of the Japanese syllabary table (ma, mi, mu, me, mo)
+莫斯科	モスクワ		3	1	Moscow (Russia)
+倫敦	ロンドン		3	1	London (UK)
+哀れ;憐れ;憫れ	あわれ;あはれ		6	0	pity; sorrow; grief; misery|pitiable; pitiful; pathetic; miserable|alack; alas
+疫学	えきがく		0	0	epidemiology; the study of epidemics
+疫病神	やくびょうがみ;えきびょうがみ		0	0	god of pestilence; god who spreads infectious diseases|jinx; hoodoo; pest; odious person
+疫痢	えきり		0	0	children's dysentery
+疫癘	えきれい		0	0	epidemic; plague; pestilence
+樫;橿;櫧;檍	かし;かしい=樫;カシ		1	1	evergreen oak
+貫き通す;つらぬき通す	つらぬきとおす;ぬきとおす=貫き通す	5	1	0	to go through; to pierce; to penetrate|to stick to (opinion, principles, etc.); to carry out; to persist with; to keep (e.g. faith)
+貫く	つらぬく	5	5	0	to go through; to pierce; to penetrate|to run through (e.g. a river through a city); to pass through|to stick to (opinion, principles, etc.); to carry out; to persist with; to keep (e.g. faith)
+貫通	かんつう		1	0	piercing; penetrating; perforating; passing through
+貫徹	かんてつ		1	0	accomplishment; realization; realisation; penetration
+貫流	かんりゅう		0	0	flowing through; conduction
+貫禄;貫録	かんろく		0	0	presence; dignity
+含ます	ふくます	5	0	0	to soak; to saturate; to suckle; to make one hold something in the mouth
+含ませる	ふくませる	1	1	0	to soak; to saturate; to suckle; to make one hold something in the mouth
+含まれない	ふくまれない	i	0	0	not to be included
+含まれる	ふくまれる	1	0	0	to be included; to be composed of; to be comprised of
+含み	ふくみ		5	0	implication; hidden meaning; latitude; atmosphere
+含み笑い	ふくみわらい		0	0	suppressed laugh; smile; giggle; chuckle
+含み声	ふくみごえ		0	0	muffled voice
+含む;銜む	ふくむ;くくむ	5	6	0	to contain; to comprise; to have; to hold|to hold in the mouth|to bear in mind; to understand; to harbor (grudge, etc.); to harbour|to express (emotion, etc.); to imply
+含める	ふくめる	1	5	0	to include (in a group or scope)|to instruct; to make one understand|to include (a nuance); to put in (an implication)|to put in (someone's) mouth|to permeate with flavor
+含意	がんい		0	0	implication; connotation|(logical) implication; material conditional; material consequence
+含塵率	がんじんりつ		0	0	dust content
+含水	がんすい		0	0	hydrated; hydrous
+含水化合物	がんすいかごうぶつ		0	0	hydrate
+含蓄	がんちく		1	0	implication; significance; connotation; depth of meaning
+含糖	がんとう		0	0	sugar content
+含糖量	がんとうりょう		0	0	sugar content
+含味	がんみ		0	0	taste; thinking over carefully
+含油層	がんゆそう		0	0	oil strata
+含有	がんゆう		4	0	containing (an ingredient, mineral, etc.)
+含有量	がんゆうりょう		0	0	content (of a mineral, etc.)
+含量	がんりょう		0	0	content
+含嗽薬	がんそうやく		0	0	gargle medicine; mouthwash
+吃驚;喫驚	びっくり;ビックリ		3	1	to be surprised; to be amazed; to be frightened; to be astonished|surprise (e.g. surprise party)
+喫する	きっする	s	4	0	to eat; to drink; to smoke; to take|to suffer (e.g. defeat); to receive a blow
+喫煙;喫烟	きつえん		7	0	smoking
+喫煙者	きつえんしゃ		0	0	smoker
+喫水線;吃水線	きっすいせん		0	0	waterline (ship)
+喫茶	きっさ		4	0	tea drinking|teahouse; tearoom; coffee lounge; coffee shop
+喫茶店	きっさてん;きっちゃてん		7	0	coffee shop; tearoom; coffee lounge; coffeehouse
+吸う;喫う	すう	5	6	0	to smoke; to breathe in; to inhale|to suck; to sip; to slurp|to absorb; to soak up|to kiss
+享楽	きょうらく		0	0	enjoyment; pleasure
+享楽主義	きょうらくしゅぎ		0	0	epicureanism; hedonism
+享楽生活	きょうらくせいかつ		0	0	life of pleasure
+享楽的	きょうらくてき		0	0	pleasure-seeking
+享持	きょうじ		0	0	securing rights and profits
+享受	きょうじゅ		4	0	reception; acceptance; enjoyment; being given
+享受者	きょうじゅしゃ		0	0	recipient
+享年	きょうねん		1	0	one's age at death
+享有	きょうゆう		0	0	possession; enjoyment
+饗宴;供宴;享宴	きょうえん		1	0	feast; banquet
+薫香	くんこう		0	0	incense; fragrance
+薫蒸消毒	くんじょうしょうどく		0	1	fumigation
+薫製;燻製;熏製;くん製	くんせい		0	0	smoked food; smoking (fish, meat, etc.)|smoked
+薫陶	くんとう		0	0	education; training; discipline
+薫風	くんぷう		0	0	balmy breeze; summer breeze
+庫裏;庫裡	くり		0	0	temple kitchen; monastery kitchen|quarters of a head priest (and his family)
+劫火	ごうか;こうか		0	0	world-destroying conflagration
+劫罰	ごうばつ		0	0	eternal punishment
+挫く	くじく	5	0	1	to sprain; to twist|to dampen (enthusiasm); to discourage; to dishearten; to dispirit
+挫ける	くじける	1	0	1	to be disheartened; to lose heart; to be dispirited; to be crushed (emotionally)|to be sprained|to be snapped; to be broken
+挫傷	ざしょう		1	0	sprain; wrench; bruise; contusion
+挫折	ざせつ		4	0	setback; failure (e.g. plans, business); frustration; discouragement
+妻;夫;具	つま		7	0	wife|garnish (esp. one served with sashimi)|embellishment
+削る;斫る;砕る	はつる	5	0	1	to shave off (esp. concrete)|to take a percentage; to take a cut
+鮫	さめ;サメ		4	1	shark
+暫く;姑く;暫らく;須臾	しばらく		5	1	for a moment; for a minute|for a while; for some time|for the time being; for now|it's been a long time; long time no see
+暫くすると	しばらくすると		0	1	after a short time; in a short while; a short time later
+暫時	ざんじ		0	0	short while
+暫定	ざんてい		7	0	provisional; temporary; tentative
+暫定協定	ざんていきょうてい		0	0	provisional agreement
+暫定政府	ざんていせいふ		0	0	interim government
+師恩	しおん		0	0	the kindness of a teacher
+師家	しか		0	0	the teacher's home
+師訓	しくん		0	0	the instruction of a teacher
+師事	しじ		4	0	studying under; looking up to; apprenticing oneself to
+師儒	しじゅ		0	0	teacher; scholar
+師匠	ししょう		5	0	master; teacher|stable master
+師説	しせつ		0	0	teacher's theory
+師僧	しそう		0	0	priestly teacher
+師団	しだん		5	0	(army) division
+師団長	しだんちょう		0	0	division commander
+師長	しちょう		0	0	teachers, superiors, and men of prominence
+師弟	してい		1	0	teacher and student
+師伝	しでん		0	0	instruction from a master
+師道	しどう		0	0	duty of a teacher
+師範	しはん		4	0	instructor; (fencing) teacher; model
+師範学校	しはんがっこう		1	0	normal school (pre-war Japan); teachers' training college
+師表	しひょう		0	0	model; pattern; paragon; leader
+師父	しふ		0	0	fatherly master
+師門	しもん		0	0	tutelage
+師友	しゆう		0	0	teachers and friends|greatly respected friend (with much to teach one); friend who is greatly respected (as one's teacher)
+獅子;師子	しし		5	0	lion|left-hand guardian dog at a Shinto shrine
+紫	むらさき		7	0	purple; violet|Lithospermum erythrorhizon (species of gromwell)|type of soy sauce
+紫雲	しうん		0	0	purple clouds; clouds on which Amida Buddha rides to welcome the spirits of the dead
+紫煙	しえん		0	0	purple smoke; tobacco smoke
+紫外	しがい		0	0	ultraviolet; UV
+紫外線	しがいせん		5	0	ultraviolet rays; ultraviolet radiation
+紫紺	しこん		1	0	bluish purple
+紫色	むらさきいろ;ししょく		4	0	purple; violet
+紫水晶	むらさきずいしょう;むらさきすいしょう		0	0	amethyst
+紫蘇	しそ;ちそ;シソ		0	1	shiso (Perilla frutescens var. crispa); perilla; beefsteak plant
+紫陽花	あじさい;アジサイ		0	1	bigleaf hydrangea (Hydrangea macrophylla); French hydrangea
+錫	すず;スズ		4	1	tin (Sn)
+錫杖	しゃくじょう;さくじょう		0	0	bishop's staff; khakkhara
+受ける;請ける;承ける;享ける	うける;ウケる	1	6	0	to receive; to get|to catch (e.g. a ball)|to be struck by (wind, waves, sunlight, etc.)|to sustain (damage); to incur (a loss); to suffer (an injury); to feel (influence)|to undergo (e.g. surgery); to take (a test); to accept (a challenge)
+初めて;始めて;甫めて	はじめて		5	0	for the first time|only after ... is it ...; only when ... do you ...
+小石;礫	こいし		1	0	pebble
+心身;身心;神身;身神	しんしん;しんじん		7	0	mind and body
+身	み		7	0	body|oneself|one's place; one's position|main part; meat (as opposed to bone, skin, etc.); wood (as opposed to bark); blade (as opposed to its handle)
+身から出た錆	みからでたさび		0	0	paying for one's mistakes; getting one's just deserts; suffering the consequences (of one's own actions); reaping what you sow
+身じろぎもしない	みじろぎもしない	i	0	0	didn't stir an inch; not stirring a muscle
+身じろぐ;身動ぐ	みじろぐ	5	0	0	to stir; to move
+身繕い;身づくろい	みづくろい		0	0	dressing oneself; personal grooming
+身なり;身形	みなり		6	0	dress; attire; clothing; getup
+身にしみる;身に染みる;身に沁みる	みにしみる	1	0	0	to sink deeply into one's mind; to come home to; to go to one's heart|to pierce one's body (e.g. of wind, cold, etc.)
+身の回り;身のまわり;身の廻り	みのまわり		6	0	one's personal belongings; one's vicinity; one's daily life; everyday necessities
+身の上	みのうえ		6	0	one's station in life; one's personal history; one's circumstances|one's lot; one's destiny; one's future
+身の代金;身代金	みのしろきん		0	0	ransom
+身をかがめる;身を屈める	みをかがめる	1	0	0	to stoop; to bend over
+身を投じる	みをとうじる	1	0	0	to throw oneself (into an activity)
+身寄り;身より	みより		6	0	relative; relation
+身近	みぢか		6	0	near oneself; close to one; familiar
+身空	みそら		0	0	body; one's fortune
+身元;身許;身もと	みもと		7	0	person's identity; ID; past; background
+身元確認	みもとかくにん		0	0	identification; background check; identity confirmation
+身構え;身がまえ	みがまえ		1	0	posture; attitude
+身上	しんじょう		4	0	one's background; one's history; one's circumstances|one's merit; asset; strong point
+身丈	みたけ		0	0	length (of clothing)
+身振り;身ぶり;身振	みぶり		6	0	gesture; gesticulation; motion
+身震い;身振い;身ぶるい	みぶるい		1	0	shivering (with cold); trembling (with fear); shuddering
+身体障害者;身体障がい者	しんたいしょうがいしゃ		4	0	(physically) disabled person; person with a physical disability
+身代わり;身代り;身替わり;身替り	みがわり		4	0	substitution (for someone else); substitute; stand-in; scapegoat
+身長	しんちょう		7	0	height (of body); stature
+身投げ	みなげ		5	0	throwing oneself (e.g. into the water to commit suicide)
+身内;身うち	みうち		7	0	relatives; one's family|friends; members of the same organization|followers; henchmen|one's whole body
+身分	みぶん		7	0	(social) standing; status; position; rank|identity; birth; origin|one's circumstances; one's means
+身分証明書	みぶんしょうめいしょ		4	0	identification papers; ID; piece of identification; identity document
+身柄	みがら		7	0	one's person
+身辺	しんぺん		4	0	one's person; around one's person
+蔵出し;倉出し;庫出し	くらだし		0	0	releasing stored goods (esp. sake); delivery (of goods from a storehouse)
+蔵入れ;倉入れ;庫入れ	くらいれ		0	0	warehousing; storing in a warehouse
+体;身体;躰;躯	からだ		7	0	body|torso; trunk|build; physique; frame; figure|health; constitution
+体つき;体付き;身体つき;身体付き	からだつき		5	0	body build; figure
+淡雪;泡雪;沫雪	あわゆき		0	0	light snowfall
+彫る;雕る;鐫る	ほる;える=雕る,鐫る	5	6	0	to carve; to engrave; to sculpt; to chisel|to tattoo
+掴む;摑む;攫む;把む;捉む	つかむ	5	5	1	to seize; to catch; to grasp; to grip|to obtain; to acquire; to get; to win|to understand; to grasp; to comprehend
+猫	ねこ;ネコ		7	0	cat (esp. the domestic cat, Felis catus)|shamisen|geisha|wheelbarrow|clay bed-warmer
+猫に小判	ねこにこばん		0	0	pearls cast before swine; great waste
+猫の額のような	ねこのひたいのような		0	0	very small (particularly of a room or flat)
+猫舌	ねこじた		5	0	dislike of very hot food or drink; inability to take hot food; cat tongue
+猫背	ねこぜ		5	0	bent back; hunchback; stoop
+猫かぶり;猫被り	ねこかぶり		0	0	feigned innocence or naivete; beguiling innocence; wolf in sheep's clothing
+猫目石;猫眼石	ねこめいし		0	0	cat's-eye (semiprecious stone)
+莫大;ばく大	ばくだい		5	0	vast; huge; immense; enormous|malva nut (Sterculia lychnophora)
+莫大小;目利安	めりやす;メリヤス;メリアス		0	0	knitting; hosiery; knitted goods
+披見	ひけん		0	0	reading; perusing
+披瀝;披歴	ひれき		1	0	expressing one's opinion; speaking one's mind; making known; revealing
+披露	ひろう		5	0	announcement; presentation; demonstration; displaying
+披露宴	ひろうえん		5	0	reception (e.g. wedding); banquet; celebration; party
+披露目;広め;弘め;広目	ひろめ		0	0	making something widely known; introduction; debut; announcement
+被せる	かぶせる	1	5	1	to cover (with something); to put on (e.g. on someone else's head); to plate something (with a metal); to pour or dash a liquid (on something)
+被る;冠る	かぶる;かむる	5	6	1	to put on (one's head); to wear; to have on; to pull over (one's head)|to be covered with (dust, snow, etc.); to pour (water, etc.) on oneself; to dash on oneself; to ship water|to bear (e.g. someone's debts, faults, etc.); to take (blame); to assume (responsibility); to shoulder (burden)|to overlap (e.g. sound or color)|to be similar; to be redundant
+被る;蒙る	こうむる	5	0	0	to suffer; to receive (kindness, rebuke, support); to sustain (damage)
+被害	ひがい		7	0	(suffering) damage; injury; harm
+被害を受ける	ひがいをうける	1	0	0	to be damaged; to receive damage
+被害者	ひがいしゃ		5	0	victim; injured party; sufferer
+被害妄想	ひがいもうそう		0	0	persecution complex; paranoia
+被験者;被検者	ひけんしゃ		1	0	subject (of a medical experiment, etc.); test subject; trial subject; testee|examinee (of a full-body scan, etc.)
+被減数	ひげんすう		0	0	minuend
+被告	ひこく		7	0	defendant; the accused
+被告人	ひこくにん		5	0	accused; defendant; prisoner at the bar
+被差別	ひさべつ		0	0	discrimination
+被災	ひさい		5	0	being a victim of (some disaster); suffering from
+被災者	ひさいしゃ		3	0	victim of (a disaster)
+被災地	ひさいち		0	0	area struck (by some disaster); location of a disaster
+被写体	ひしゃたい		1	0	(photographic) subject
+被除数	ひじょすう		0	0	dividend
+被乗数	ひじょうすう		0	0	multiplicand
+被選挙権	ひせんきょけん		1	0	eligibility for election; suffrage
+被選挙資格	ひせんきょしかく		0	0	electoral eligibility
+被担保債権額	ひたんぽさいけんがく		0	0	secured claims
+被曝;被ばく	ひばく		1	0	being exposed to radiation; radiation exposure
+被爆	ひばく		5	0	being bombed|being A-bombed; being nuked; being exposed to radiation (from an atomic blast)
+被爆者	ひばくしゃ		0	0	atomic bomb victim (esp. of Hiroshima and Nagasaki); hibakusha
+被服	ひふく		1	0	clothing
+被覆	ひふく		1	0	coating; covering|cover
+夫;良人	おっと		7	0	husband
+夫の君	せのきみ		0	0	one's husband
+夫君	ふくん		1	0	(another's) husband
+夫権	ふけん		0	0	husband's marital rights
+夫妻	ふさい		7	0	husband and wife; married couple
+夫子	ふうし		0	0	teacher; wise man; sage; master|Confucius|the person concerned; you; he; she
+夫人	ふじん;ぶにん;はしかし		7	0	wife; Mrs; madam
+夫婦の道	ふうふのみち		0	0	marital virtues
+夫婦共稼ぎ	ふうふともかせぎ		0	0	dual income; husband and wife both working
+夫婦喧嘩;夫婦げんか;夫婦ゲンカ	ふうふげんか=夫婦喧嘩,夫婦げんか;ふうふゲンカ=夫婦ゲンカ		0	0	marital quarrel; argument between husband and wife
+夫婦生活	ふうふせいかつ		0	0	married life
+夫婦仲	ふうふなか		0	0	conjugal relations; conjugal affection
+夫婦別れ	ふうふわかれ		0	0	divorce; separation
+夫婦約束	ふうふやくそく		0	0	engagement; betrothal; marriage contract
+夫婦連れ	ふうふづれ;めおとづれ;みょうとづれ		0	0	husband and wife travelling together (traveling)
+賦役;夫役	ふえき=賦役;ぶえき=夫役;ぶやく		0	0	slave labour; slave labor; compulsory service; forced labour
+撫でる	なでる	1	5	0	to stroke; to caress; to brush gently; to pat|to comb (hair); to smooth down
+撫で下ろす;撫で下す	なでおろす	5	0	0	to stroke down; to smooth down
+撫で回す;なで回す	なでまわす	5	0	0	to pat (e.g. dog); to rub; to stroke; to fondle
+撫で上げる	なであげる	1	0	0	to comb back
+撫で付け;撫でつけ	なでつけ		0	0	hair that is smoothed down
+撫で付ける;撫でつける	なでつける	1	0	0	to comb down; to smooth down
+撫育	ぶいく		0	0	care; tending
+覆い;被い;蔽い;掩い	おおい		1	0	cover; mantle; shroud; hood
+呆然;茫然;ぼう然;惘然	ぼうぜん;もうぜん=惘然;ボーゼン		0	0	dumbfounded; overcome with surprise; in blank amazement; in a daze
+泡;沫	あわ;あぶく=泡		6	0	bubble; foam; froth; head on beer
+縫い	ぬい		1	0	embroidery; sewing
+縫い合わせる;縫い合せる;縫合わせる;縫合せる	ぬいあわせる	1	0	0	to sew up; to sew together
+縫い込む	ぬいこむ	5	0	0	to sew in
+縫い付ける;縫いつける	ぬいつける	1	1	0	to sew on
+縫いぐるみ;縫い包み	ぬいぐるみ;ヌイグルミ		1	1	stuffed toy; stuffed animal; plush toy; soft toy
+縫う	ぬう	5	6	0	to sew; to stitch|to weave one's way (e.g. through a crowd)
+縫合	ほうごう		0	0	sewing together; stitching up (a wound); suture
+縫い物;縫物;縫いもの	ぬいもの		0	0	sewing; needlework; embroidery
+抹茶;まっ茶;末茶	まっちゃ		1	0	matcha; powdered green tea
+末	すえ		7	0	end; tip; top|end (of the year, month, etc.); close|youngest child|descendants; offspring; posterity|future
+末	まつ		5	0	the end (of)|powder
+末つ方	すえつかた		0	0	end of a period; end of the world
+末に	すえに		3	0	finally; after; following|at the end (of)
+末の世	すえのよ		0	0	last days
+末の末	すえのすえ		0	0	the last
+末期	まつご		0	0	deathbed; hour of death
+末技	まつぎ		0	0	poor workmanship
+末恐ろしい	すえおそろしい	i	0	0	frightening (of the future); worrying; scary; ominous
+末枯れ	うらがれ		0	0	dying of the little twigs and branches
+末広	すえひろ		4	0	spreading out like an open fan|becoming prosperous|folding fan; ceremonial folding fan
+末広がり	すえひろがり		0	0	spreading out like an open fan|becoming prosperous|folding fan; ceremonial folding fan
+末項	まっこう		0	0	the last paragraph
+末座	まつざ		0	0	lowest seat
+末始終	すえしじゅう		0	0	forever; for life
+末寺	まつじ		1	0	branch temple
+末社	まっしゃ		0	0	subordinate shrine|professional entertainer
+うら若い;末若い;裏若い	うらわかい	i	0	0	young; youthful
+末女	まつじょ		0	0	youngest daughter
+末梢	まっしょう		1	0	tip of a twig|tip; end|trifles; trivial matters; minor details
+末梢神経	まっしょうしんけい		0	0	peripheral nerves
+末梢的	まっしょうてき		0	0	trivial; minor; insignificant; peripheral
+末世	まっせ;まっせい		0	0	degenerate age; corrupt word|age of the decline of Buddhism; latter days of the law
+末生り;末成り;末成	うらなり		0	0	fruit grown near the tip of the vine (hence stunted and unripe)|weak-looking fellow; pale-faced man; pasty-faced man; pallid man
+末生	すえなり		0	0	fruit near end of the vine; weak-looking fellow
+末席を汚す	まっせきをけがす;ばっせきをけがす	5	0	0	to have the honour of being present (at a meeting, etc.); to have the honour of being a member (of a society, etc.); to soil the lowest seat by one's presence
+末節	まっせつ		0	0	minor details; nonessentials
+末代	まつだい		0	0	forever; in perpetuity
+末端	まったん		7	0	end; tip; extremities; terminal
+末男	ばつなん		0	0	youngest son
+末日	まつじつ		6	0	last day (of a month)
+末年	まつねん		0	0	the last days; the final years; the last generation
+末派	まっぱ		0	0	sect; underling
+末輩	まっぱい		0	0	underling; rank and file
+末尾	まつび		1	0	end (e.g. of report, document, paragraph, etc.)
+末筆ながら;末筆乍ら	まっぴつながら		0	0	last but not least; finally
+末法	まっぽう		0	0	latter days of the law (one of the three ages of Buddhism); age of the degeneration of the law
+末法思想	まっぽうしそう		0	0	pessimism due to decadent-age theory
+末頼もしい	すえたのもしい	i	0	0	promising (future)
+末僚	ばつりょう		0	0	low-ranking official
+漫画	まんが;マンガ		7	0	cartoon; comic; comic strip; manga
+漫然	まんぜん		0	0	aimless; rambling; desultory; casual
+漫談	まんだん		1	0	chat; desultory conversation
+味方;身方;御方	みかた		7	0	friend; ally; supporter|taking sides with; supporting; standing by; backing up
+勿れ;莫れ;毋れ;无れ	なかれ		0	1	must not; do not
+倫理	りんり		7	0	ethics; morals
+倫理学	りんりがく		1	0	ethics; moral philosophy
+倫理的	りんりてき		4	0	ethical
+咫尺	しせき		0	0	very short distance
+燻らす;薫らす	くゆらす	5	0	1	to smoke (e.g. pipe); to puff (cigarette)
+燻蒸;熏蒸;薫蒸;くん蒸	くんじょう		1	0	fumigation; smoking (out)
+礫;飛礫	つぶて		1	1	stone (used for throwing)
+礫岩	れきがん		0	0	conglomerate stone
+茫洋;芒洋	ぼうよう		0	0	vast; limitless; boundless
+茫然自失;呆然自失;ぼうぜん自失	ぼうぜんじしつ		0	0	stupor; stupefaction; trance; (being) dumbfounded
+疫病	えきびょう;やくびょう		1	0	epidemic; plague; pestilence
+脅かす;脅やかす;劫かす	おびやかす	5	5	0	to intimidate; to frighten; to scare|to threaten (e.g. peace); to jeopardize; to endanger; to imperil
+劫	こう;ごう;コウ		0	0	kalpa (eon, aeon)|ko (in go); position that allows for eternal capture and recapture of the same stones
+劫掠;劫略	きょうりゃく;ごうりゃく		0	0	pillage; plunder
+師走	しわす;しはす		6	0	twelfth month (esp. of the lunar calendar); December
+夫婦	ふうふ;めおと;みょうと		7	0	married couple; husband and wife; man and wife|his and hers; pair of objects, one larger (for man), one smaller (for woman)
+末っ子	すえっこ		6	0	youngest child
+末席	まっせき;ばっせき		0	0	lowest seat; foot of the table; seat furthest from the seat of honour|lowest rank; bottom (e.g. of the class)
+末弟	ばってい;まってい		1	0	youngest brother|last disciple
+末葉	まつよう;ばつよう		0	0	end (of an era, century); close|descendant
+末流	ばつりゅう;まつりゅう		0	0	descendants
+末路	まつろ;ばつろ		1	0	last days; the end; one's fate
+末裔	まつえい;ばつえい		1	0	descendant
+刹;檫	さつ;せつ		0	0	temple (Buddhist)|central pillar of a pagoda|kshetra (realm, country); ksetra
+鮑;鰒;石決明;蚫	あわび;アワビ		1	1	abalone; ear shell
+覆う;被う;掩う;蔽う;蓋う	おおう	5	7	0	to cover; to hide; to conceal; to wrap
+香り;薫り;馨り;香;薫	かおり		7	0	aroma; fragrance; scent; smell
+香る;薫る;馨る	かおる	5	6	0	to smell sweet; to be fragrant
+蔵;倉;庫	くら		7	0	warehouse; storehouse; cellar; magazine
+浚う;渫う	さらう	5	5	1	to sweep away; to wash away; to dredge
+攫う;掠う;拐う	さらう	5	0	1	to carry off; to run away with; to sweep away; to snatch|to take entirely for oneself; to monopolize
+末々;末末	すえずえ		0	0	distant future|descendants|lower classes; common people
+夫れ夫れ;其れ其れ;夫々;夫夫;其々;其其	それぞれ		5	1	each; respectively
+撫で斬り;撫で切り;撫斬り;撫切り	なでぎり		0	0	clean sweep; killing several with one sword sweep
+縫い針;縫針	ぬいばり		1	0	sewing needle
+縫い目;縫目	ぬいめ		6	0	seam; stitch; suture
+猫撫で声;猫なで声	ねこなでごえ		0	0	soft, coaxing voice; wheedling voice; ingratiating voice
+猫ばば;猫糞	ねこばば;ネコババ		0	1	embezzlement; misappropriation; pocketing; stealing
+馬鹿;莫迦;破家;馬稼	ばか;バカ		6	1	idiot; moron; fool|trivial matter; folly; absurdity|stupid; foolish; dull; absurd|fervent enthusiast; nut; person singularly obsessed with something|Mactra chinensis (species of trough shell)
+末期;末季	まっき		7	0	closing years (period, days); last stage; end stage; end-of-life (care, decision making, etc.)|terminal (e.g. cancer, disease, etc.); final
+抹香;末香	まっこう		0	0	incense; incense powder
+漫才;万才	まんざい		4	0	manzai; comic dialogue; two-person comedy act (usu. presented as a fast-paced dialogue, occ. presented as a skit)
+身巾;身幅	みはば		0	0	width of a garment
+被傭者;被用者	ひようしゃ		0	0	employee
+貫主;貫首	かんじゅ;かんしゅ		0	0	chief abbot (of a Buddhist temple)
+末期的	まっきてき		5	0	terminal; final
+身軽;身がる	みがる		6	0	agile; nimble; light (of foot)|casual (clothing); light (e.g. luggage)|carefree; with limited responsibility
+漫歩	まんぽ		0	0	rambling; sauntering; strolling
+被弾	ひだん		0	0	being shot; being bombed
+被保険者	ひほけんしゃ		4	0	insured person
+披講	ひこう		0	0	introduction of poems at a poetry party
+被膜	ひまく		1	0	coating; film; membrane|tunic (plants); capsule
+貫入	かんにゅう		0	0	penetration
+喫煙席	きつえんせき		0	0	smoking seat
+身勝手	みがって		1	0	selfish; self-centred; egotistical
+身頃;裑	みごろ		0	0	body of a garment; bodice
+身の程;身のほど	みのほど		0	0	one's social position; one's place; one's standing
+身銭	みぜに		1	0	one's own money
+身代	しんだい		1	0	fortune; property
+身上	しんしょう		0	0	fortune; property|life circumstances; finances; housekeeping|one's worth; one's merit; asset; strong point
+ネコ科;猫科	ネコか=ネコ科;ねこか=猫科		0	0	Felidae; family comprising the cats
+師範代	しはんだい		0	0	assistant instructor
+莫逆	ばくぎゃく;ばくげき		0	0	cordial relations
+鮫肌;鮫膚	さめはだ		0	0	rough skin (like that of a shark)
+莫連	ばくれん		0	0	worldly woman
+撫子;瞿麦	なでしこ;ナデシコ		0	1	pink (any flower of genus Dianthus, esp. the fringed pink, Dianthus superbus)
+なで肩;撫で肩;撫肩	なでがた		0	0	sloping shoulders
+含羞	がんしゅう		0	0	shyness
+含み資産	ふくみしさん		1	0	hidden assets
+身一つ	みひとつ		0	0	one's body alone; having nothing except one's body; just oneself (with no belongings)
+身上持ち;身上持	しんしょうもち		0	0	rich person; wealthy person|housekeeping
+身元保証	みもとほしょう		0	0	personal reference
+身中	しんちゅう		0	0	within one's body
+身支度;身仕度;身じたく	みじたく		1	0	dress; outfit; getup|to dress oneself; to outfit oneself
+身欠き鰊	みかきにしん		0	0	dried, sliced herring
+身じまい;身仕舞い;身仕舞	みじまい		0	0	dressing oneself (e.g. to go out); outfitting oneself
+身代限り	しんだいかぎり		0	0	going bankrupt
+身売り	みうり		1	0	selling oneself (into bondage) (esp. for prostitutes)
+身命	しんめい		0	0	one's life
+身奇麗;身綺麗	みぎれい		0	0	neat personal appearance
+身知らず	みしらず		0	0	self-conceit; neglecting one's health
+身重	みおも		1	0	pregnant
+身持ち;身持	みもち		0	0	conduct; behavior; behaviour|being pregnant
+身動き	みうごき		4	0	moving about; stirring about
+身過ぎ;身すぎ	みすぎ		0	0	one's living; one's livelihood
+身悶え;身もだえ	みもだえ		0	0	writhing (in agony)
+身罷る	みまかる	5	0	0	to pass away; to die
+身請け;身受け;身請	みうけ		0	0	paying to get someone (esp. a geisha, prostitute, etc.) out of bondage
+身贔屓;身びいき	みびいき		0	0	favoritism (towards relatives); favouritism; nepotism
+身ごもる;身籠る;身篭る;身籠もる;身篭もる;妊る;孕る;姙る	みごもる	5	0	0	to become pregnant
+喫煙車	きつえんしゃ		0	0	smoking car; smoking carriage
+喫煙室	きつえんしつ		0	0	smoking room; smoking compartment
+喫緊;吃緊	きっきん		1	0	urgent; pressing; exigent
+紫斑	しはん		0	0	purple spot
+紫雲英	げんげ		0	0	Chinese milk vetch
+紫電	しでん		0	0	purple lightning; flash; swordflash
+紫檀	したん		0	0	rosewood; red sandalwood
+紫蘭	しらん		0	0	Bletilla striata (purple variety of orchid)
+紫露草	むらさきつゆくさ;ムラサキツユクサ		0	1	Ohio spiderwort (Tradescantia ohiensis)
+縫い方	ぬいかた		0	0	sewing method; sewer
+縫い代;縫代	ぬいしろ		0	0	margin for a seam; seam allowance
+縫い糸;縫糸	ぬいいと		0	0	sewing thread; suture
+縫い取り;縫取り	ぬいとり		0	0	embroidery
+縫い紋	ぬいもん		0	0	embroidered crest
+縫い揚げ	ぬいあげ		0	0	a tuck
+縫い模様	ぬいもよう		0	0	embroidered design
+縫製;縫成	ほうせい		4	0	sewing (by machine)
+縫箔;繍箔;縫い箔;繡箔	ぬいはく		0	0	embroidery and foiling; traditional Japanese embroidery and impressed gold or silver foil
+鮫皮;沙皮	さめがわ		0	0	shagreen (from a shark or stingray); sharkskin; shark leather
+錫製品	すずせいひん		0	0	tinware
+被子植物	ひししょくぶつ		0	0	angiosperm; flowering plants
+被告席	ひこくせき		0	0	defendant's seat; the dock
+被治者	ひちしゃ		0	0	the ruled; the governed
+被り物;かぶり物;被りもの;被物;冠り物;冠物	かぶりもの		1	0	headgear; headdress|(novelty) mask; head mask
+被保険物	ひほけんぶつ		0	0	insured item
+被害地	ひがいち		0	0	the stricken area; damaged area
+被疑者	ひぎしゃ		4	0	suspect (person)
+被選挙人	ひせんきょにん		0	0	person eligible for elective office
+貫目	かんめ		0	0	unit of weight, approx. 3.75 kg
+貫通銃創	かんつうじゅうそう		0	0	piercing bullet wound
+漫文	まんぶん		0	0	random jottings; rambling essays
+漫言	まんげん		0	0	rambling talk
+漫画家;マンガ家;まんが家	まんがか=漫画家,まんが家;マンガか=マンガ家		5	0	cartoonist; comic book artist; manga artist; manga author
+漫遊	まんゆう		0	0	pleasure trip; tour
+漫遊客	まんゆうきゃく		0	0	sightseer; tourist
+漫筆	まんぴつ		0	0	random jottings
+漫評	まんぴょう		0	0	rambling criticism
+漫漫;漫々	まんまん		0	0	vast; boundless
+漫読	まんどく		0	0	browsing
+漫罵	まんば		0	0	revilement; derision
+漫談家	まんだんか		0	0	comic storyteller
+漫録	まんろく		0	0	random comments
+暫定予算	ざんていよさん		0	0	provisional budget
+暫定的	ざんていてき		0	0	temporary; provisional; interim
+憫然;愍然	びんぜん		0	0	pitiable; pitiful; piteous; sorry
+憫察	びんさつ		0	0	taking pity upon; sympathy; compassion
+末代物	まつだいもの		0	0	durable article
+末孫	まっそん;ばっそん		0	0	descendant
+末期の水	まつごのみず		0	0	attend a dying person
+末筆	まっぴつ		0	0	part of end phrase in a letter
+末端価格	まったんかかく		0	0	retail price; street price
+薫育	くんいく		0	0	moral influence; moral education
+薫染	くんせん		0	0	good influence
+夫唱婦随	ふしょうふずい		1	0	a wife should do her husband's bidding
+夫婦茶碗	めおとぢゃわん		0	0	his and her teacups
+猫の子一匹いない;猫の子一匹居ない	ねこのこいっぴきいない	i	0	0	completely deserted
+猫の手も借りたい	ねこのてもかりたい	i	0	0	extremely busy; wanting even the help of a cat
+猫可愛がり	ねこかわいがり		0	0	(endlessly) doting (on someone); (constantly) petting (somebody) as if they were a pet
+猫の目	ねこのめ		0	0	(something) fickle; (something) very changeable
+猫車	ねこぐるま		0	0	wheelbarrow
+猫足;猫脚	ねこあし		0	0	cabriole leg (of a table, chair, etc.)|stealthy footsteps; walking silently
+猫板	ねこいた		0	0	fireside board
+猫柳	ねこやなぎ;ネコヤナギ		0	1	rosegold pussy willow (Salix gracilistyla)
+猫の額	ねこのひたい		0	0	tiny area; tiny surface; cat's forehead
+猫額大	びょうがくだい		0	0	tiny
+縫い上げる	ぬいあげる	1	0	0	to finish sewing
+縫い返す	ぬいかえす	5	0	0	to resew
+縫い直す;縫いなおす	ぬいなおす	5	0	0	to resew; to remake
+末枯れる;うら枯れる	うらがれる	1	0	0	to die (esp. foliage as winter approaches)
+猫要らず	ねこいらず		0	0	rat poison
+紫斑病	しはんびょう		0	0	purpura
+身を守る;身を護る	みをまもる	5	0	0	to defend oneself; to protect oneself
+夫を立てる	おっとをたてる	1	0	0	to treat one's husband with due respect
+身持ちの堅い女	みもちのかたいおんな		0	0	chaste woman; virtuous woman
+含蓄のある	がんちくのある		0	0	significant; full of meaning; pregnant (with meaning); suggestive
+吃水;喫水	きっすい		0	0	sea gauge; draft; draught
+薫煙	くんえん		0	0	fragrant smoke; aromatic smoke
+薫化	くんか		0	0	influencing people by one's virtue
+暫定案	ざんていあん		0	0	provisional plan
+師資	しし		0	0	relying on someone as one's teacher
+紫宸殿;紫震殿	ししんでん;ししいでん		0	0	Hall for State Ceremonies (in Heian Palace, Kyoto Imperial Palace, etc.)
+師と仰ぐ	しとあおぐ	5	0	0	to look up to (a person) as one's preceptor
+師の坊	しのぼう		0	0	master priest
+身障者	しんしょうしゃ		4	0	(physically) disabled person; person with a physical disability
+身代を傾ける	しんだいをかたむける	1	0	0	to squander one's fortunes
+末永く;末長く	すえながく		1	0	forever; everlastingly; for many years to come; ever
+末の問題	すえのもんだい		0	0	a mere trifle
+ネコ属;猫族	ネコぞく=ネコ属;ねこぞく=猫族		0	0	Felis; genus containing the domestic cat
+被害届;被害届け	ひがいとどけ		0	0	filing a (criminal) complaint; reporting a crime
+猫額大の土地	びょうがくだいのとち		0	0	narrow strip of land
+夫婦の和	ふうふのわ		0	0	conjugal harmony; concord between husband and wife
+含め煮	ふくめに		0	0	food boiled in sugar syrup
+縫工	ほうこう		0	0	tailor; seamstress
+茫漠	ぼうばく		0	0	vast; boundless|vague; obscure
+漫楽	まんがく		0	0	manzai (comic dialogue) accompanied by music
+身が細る	みがほそる	5	0	0	to lose weight; to become thin
+身に余る光栄;身にあまる光栄	みにあまるこうえい		0	0	undeserved honor (honour); too great an honour
+身の証を立てる;身の証しを立てる	みのあかしをたてる	1	0	0	to establish one's innocence; to prove oneself right|to prove one's identity
+身分柄	みぶんがら		0	0	status; social standing
+身分の高い	みぶんのたかい	i	0	0	important; having a high status; having standing; exalted
+身を厭う	みをいとう	5	0	0	to take good care of oneself
+身を入れる	みをいれる	1	0	0	to exert oneself; to devote oneself to
+身を修める	みをおさめる	1	0	0	to order one's life
+身を清める	みをきよめる	1	0	0	to cleanse oneself
+身を殺して仁をなす;身を殺して仁を為す	みをころしてじんをなす	5	0	0	to do an act of benevolence at the sacrifice of oneself
+身を捨てる	みをすてる	1	0	0	to throw away one's life
+身を立てる	みをたてる	1	0	0	to make a success in life
+身を翻す	みをひるがえす	5	0	0	to turn aside adroitly; to dodge
+身を伏せる	みをふせる	1	0	0	to lie face-down
+身を持ち崩す	みをもちくずす	5	0	0	to ruin oneself
+身を寄せる	みをよせる	1	0	0	to live under another's roof; to become a dependent on|to flatten oneself (against); to lean in close to
+倫社	りんしゃ		0	0	ethics and civics
+含有率	がんゆうりつ		0	0	content by percentage
+喫煙所	きつえんじょ;きつえんしょ		0	0	smoking area; smoking corner
+挫折感	ざせつかん		0	0	feeling of frustration; sense of failure
+暫定措置	ざんていそち		0	0	temporary step; stopgap measure
+紫外線療法	しがいせんりょうほう		0	0	ultraviolet treatment; ultraviolet light therapy
+被害額	ひがいがく		0	0	cost of damage
+夫婦関係	ふうふかんけい		0	0	marital relationship
+夫婦別姓	ふうふべっせい		0	0	married couple retaining separate surnames
+末期症状	まっきしょうじょう		0	0	terminal symptoms; sign of the approaching end
+漫画雑誌	まんがざっし		0	0	comic book
+漫画本	まんがぼん;まんがほん		0	0	comic book
+漫才師	まんざいし		0	0	(one of) a comic duo
+被保佐人	ひほさにん		0	0	person subject to a conservatorship or curatorship
+被補助人	ひほじょにん		0	0	person subject to a limited guardianship
+紫綬褒章;紫綬褒賞	しじゅほうしょう		1	0	Medal of Honor with Purple Ribbon (awarded for scholarly or artistic achievement)
+被相続人	ひそうぞくにん		0	0	decedent; deceased; inheritee
+縫い込み	ぬいこみ		0	0	tuck
+貫	かん		4	0	kan (obs. unit of weight, approx. 3.75 kg, 8.3 lb)|kan (obs. unit of currency, equiv. to 1000 mon in the Edo period; col. 10 mon in the Meiji period)|counter for pieces of sushi|10 points|12 points
+躯;骸;身	むくろ		1	0	(dead) body; corpse
+師	し		0	0	teacher; master; one's mentor|religious leader|specialist
+鷸;鴫	しぎ;シギ		0	1	sandpiper (any bird of family Scolopacidae, incl. the curlews, godwits, phalaropes, redshanks, ruff, snipes, turnstones, and woodcocks)
+鶫;鶇	つぐみ;ツグミ		0	1	thrush (esp. the dusky thrush, Turdus naumanni)
+マニ教;摩尼教;末尼教	マニきょう		0	0	Manichaeism
+身につける;身に付ける;身に着ける	みにつける	1	3	0	to learn; to acquire knowledge|to carry; to wear (clothes, etc.); to put on
+被申立人	ひもうしたてにん		0	0	respondent
+身柄拘束	みがらこうそく		0	0	physical restraint (e.g. by police); (taking into) custody; detention
+被造物	ひぞうぶつ		0	0	something created (e.g. by the gods); creature
+疫学者	えきがくしゃ		0	0	epidemiologist
+暫定内閣	ざんていないかく		0	0	caretaker government
+身体傷害	からだしょうがい		0	0	bodily injury; personal injury; actual bodily harm; mayhem
+身代金要求	みのしろきんようきゅう		5	0	ransom demand
+倫理的投資	りんりてきとうし		0	0	ethical investment
+閂;貫木	かんぬき;かんのき		0	1	bar; bolt (e.g. on door); latch|double-arm lock (wrestling)
+暫し	しばし		0	1	for a short while; for a brief period; soon; in a short while
+身の毛	みのけ		0	0	body hair
+身構える	みがまえる	1	0	0	to put oneself on guard; to stand ready; to square off
+被虜人	ひりょにん		0	0	slave
+末尾再帰	まつびさいき		0	0	tail recursion
+猫騙し	ねこだまし		0	0	slapping hands in front of the opponent's face to confuse him
+身を引く	みをひく	5	0	0	to resign; to abandon; to step aside; to back out of
+身体髪膚	しんたいはっぷ		0	0	entire human body; every inch of one's body
+漫言放語	まんげんほうご		0	0	saying whatever one feels; speaking at random; making careless remarks; rambling talk
+身を寄せ合う	みをよせあう	5	0	0	to go into a huddle
+身につく;身に付く	みにつく	5	0	0	to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)|to retain
+被す	かぶす	5	0	0	to cover (with something)
+身振り手振り;身ぶり手ぶり	みぶりてぶり		0	0	gestures; gesturing
+身の回り品;身のまわり品	みのまわりひん		0	0	personal effects
+心身一如;身心一如	しんしんいちにょ;しんじんいちにょ		0	0	body and mind as one; mind-body unity
+貫禄十分	かんろくじゅうぶん		0	0	having great (impressive, commanding) presence; having an air of importance; having enough gravity for (a position)
+貫禄不足	かんろくぶそく		0	0	lacking enough gravity for (a position, task); being an insignificant figure for (a position)
+享楽気分	きょうらくきぶん		0	0	enjoyable (pleasant) feeling (atmosphere)
+師資相承	ししそうしょう		0	0	generation-to-generation instruction from master to disciple
+紫電一閃	しでんいっせん		0	0	flash of lightning; flash of a sword; brandishing a sword
+夫婦養子	ふうふようし;めおとようし		0	0	adopting a married couple; married couple adopted into the family
+末期養子	まつごようし		0	0	deathbed adoption of a successor (to prevent extinction of the family line); person adopted by someone on his deathbed
+身柄送検	みがらそうけん		0	0	turning a suspect over to the public prosecutor's office; committing a suspect to trial
+身分意識	みぶんいしき		0	0	status consciousness; perception of one's social status
+身分詐称	みぶんさしょう		0	0	false personation; misrepresentation of one's social position
+身分相応	みぶんそうおう		0	0	appropriate to one's lot in life; within one's means; fitting to one's position; suitable to one's social status
+身元不明	みもとふめい		0	0	(a person or body being) unidentifiable (unidentified)
+舫う	もやう	5	0	0	to moor (a boat)
+舫い;舫	もやい		0	0	painter; mooring rope
+茫々;茫茫	ぼうぼう		0	1	vast (ocean, desert, etc.); boundless; extensive|vague (e.g. memories); unclear; fuzzy; hazy|rampant (weeds, etc.); running wild; overgrown|unkempt (hair, beard, etc.); shaggy; scraggly
+漫ろ言	そぞろごと		0	0	rambling talk; vague remarks
+身を乗り出す	みをのりだす	5	0	0	to bend oneself forward (esp. in curiosity or excitement); to hang out (e.g. over a balcony)
+被修飾語	ひしゅうしょくご		0	0	modified word
+被修飾名詞	ひしゅうしょくめいし		0	0	modified noun
+身をやつす;身を窶す	みをやつす	5	0	0	to be enthralled by|to be disguised as
+身上調査	しんじょうちょうさ		0	0	examine (investigate into) a person's history
+身上調書	しんじょうちょうしょ		0	0	personal information form; dossier on an individual
+猫又;猫また;猫股	ねこまた		0	0	mythical two-tailed monster cat
+被子植物門	ひししょくぶつもん		0	0	Magnoliophyta; Angiospermae; phylum of flowering plants
+アジサイ科;紫陽花科	アジサイか=アジサイ科;あじさいか=紫陽花科		0	0	Hydrangeaceae; family comprising the hortensias (hydrangeas)
+含羞草;お辞儀草;御辞儀草	おじぎそう;おじぎぐさ;オジギソウ		0	1	mimosa (Mimosa pudica); sensitive plant; touch-me-not
+紫木蓮;紫木蘭	しもくれん;シモクレン		0	1	alternative name for lily magnolia (Magnolia quinquepeta, Magnolia liliiflora)
+紫紺野牡丹	しこんのぼたん;シコンノボタン		0	0	princess-flower (Tibouchina urvilleana)
+紫式部	むらさきしきぶ;ムラサキシキブ		0	1	Japanese beautyberry (Callicarpa japonica)
+末永い;末長い	すえながい	i	0	0	permanent; everlasting; lasting; very long
+被写界深度	ひしゃかいしんど		0	0	depth of field (photography)
+夫婦円満	ふうふえんまん		0	0	matrimonial happiness; happy marriage
+漫画研究会	まんがけんきゅうかい		0	0	society for the study of manga|manga club
+漫研	まんけん		0	0	society for the study of manga|manga club
+男神;陽神;夫神	おがみ;おのかみ=男神;おとこがみ=男神;ようしん=陽神		0	0	male god; male deity
+被さる	かぶさる	5	0	1	to hang over; to cover; to lie over; to overlap|to fall on one's shoulders; to become one's responsibility; to become a burden
+樫粉	かしご;かしこ;カシゴ;カシコ		0	0	oak flour (esp. as animal food); acorn flour
+身の毛がよだつ;身の毛が弥立つ	みのけがよだつ	5	0	0	to have one's hair stand on end
+末子音	まつしいん		0	0	final consonant
+末文	まつぶん		0	0	phrases, etc. at the ends of letters, etc.
+暫くぶり;しばらく振り;暫く振り	しばらくぶり		0	1	a long time (since the last time)
+身に覚えがある;身に覚えが有る	みにおぼえがある	5	0	0	to have the memory of having done something oneself
+身に覚えのある	みにおぼえのある		0	0	having the memory of having done something oneself; familiar (to one); guilty (look, expression, etc.)
+被葬者	ひそうしゃ		0	0	the entombed; the person buried (usually in burial mounds, etc.)
+享徳	きょうとく		0	0	Kyōtoku era (1452.7.25-1455.7.25)
+享禄	きょうろく		0	0	Kyōroku era (1528.8.20-1532.7.29)
+享保	きょうほう		0	0	Kyōhō era (1716.6.22-1736.4.28)
+享和	きょうわ		0	0	Kyōwa era (1801.2.5-1804.2.11)
+身障児	しんしょうじ		0	0	disabled child; physically handicapped child
+被差別部落	ひさべつぶらく		0	0	burakumin area
+身障児学級	しんしょうじがっきゅう		0	0	special class for handicapped children
+身元調査	みもとちょうさ		0	0	identity or background check (often to see if someone is a burakumin)
+螫す	さす	5	0	0	to sting (i.e. bee, wasp, etc.)
+鮫鞘	さめざや		0	0	sharkskin scabbard
+身を固める	みをかためる	1	0	0	to settle down; to get a steady job; to marry and raise a family|to attire oneself; to outfit oneself
+享保の改革	きょうほうのかいかく		0	0	the Kyōhō Reforms (1736 economic reforms)
+猫も杓子も;猫もしゃくしも	ねこもしゃくしも		0	0	every Tom, Dick and Harry; any one or thing; even a cat and a ladle
+身の丈	みのたけ		0	0	stature; body height
+被せ	きせ		0	0	not folding on a stitch but placing the fold (2mm) deeper past the stitch, folding the excess back to cover the stitch
+きせ分;被せ分	きせぶん		0	0	excess of fold beyond the stitching seam
+縫い代を割る	ぬいしろをわる	5	0	0	to stop an inside seam rolling about; to press open a seam (and open the left and right sides out)
+身八つ	みやつ		0	0	small opening in the side of some traditional Japanese clothing (located where the sleeve meets the bodice, below the armpit)
+身八つ口;身八口	みやつぐち		0	0	small opening in the side of some traditional Japanese clothing for women and children (e.g. kimono, yukata) (located where the sleeve meets the bodice, below the armpit)
+身請け金;身請金;身請銀	みうけがね;みうけきん=身請け金,身請金		0	0	money needed to buy a geisha or prostitute out of bondage
+被く	かずく;かづく	5	0	0	to have cloth, clothing, etc. bestowed upon one by their lord or master; to wear such cloth on the left shoulder|to be injured
+被ける	かずける;かづける	1	0	0	to award clothing to someone as a reward or a souvenir|to place the blame or burden of responsibility on someone else|to use something as an excuse or a pretext
+舫結び;舫い結び;もやい結び	もやいむすび		0	0	bowline (knot)
+身体改造	しんたいかいぞう		0	0	body modification
+身だしなみ;身嗜み	みだしなみ		0	0	(personal) appearance; (personal) grooming|essential skill; required knowledge
+身体変工	しんたいへんこう		0	0	body modification
+身元照会先	みもとしょうかいさき		0	0	reference (e.g. on CV, resume)
+薫物;薫き物	たきもの		0	0	incense|mixture of fragrant woods, etc. used for making incense
+身元不明者	みもとふめいしゃ		0	0	John Doe; Jane Doe; person unknown
+身二つになる;身ふたつになる	みふたつになる	5	0	0	to give birth
+身も蓋もない;身も蓋も無い;身もふたもない;実も蓋もない;実も蓋も無い	みもふたもない	i	0	0	blunt; to the point; direct; outspoken
+身過ぎ世過ぎ;身すぎ世すぎ	みすぎよすぎ		0	0	one's living; one's livelihood
+ＫＧＢ	カーゲーベー;ケージービー		0	0	KGB (former Soviet Union intelligence agency)
+含むところがある;含む所がある	ふくむところがある	5	0	0	to harbor ill feeling
+身の置き所がない;身の置き所が無い	みのおきどころがない	i	0	0	(so ashamed or embarrassed that) one does not know where to put oneself; feeling out of place
+夫婦気取り;夫婦きどり	ふうふきどり;めおときどり		0	0	behaving (posing) as if they were a married couple
+身分証	みぶんしょう		0	0	identification papers; ID
+含羞	はにかみ		0	1	bashfulness; shyness; (showing) signs of embarrassment
+夫婦間	ふうふかん		0	0	within a marriage; between husband and wife; conjugal
+体で覚える;身体で覚える;躯で覚える	からだでおぼえる	1	0	0	to master something (through personal experience)
+被害者意識	ひがいしゃいしき		0	0	sense of being victimized; aggrieved feelings; victim mentality; victim's mind
+被リンク	ひリンク		0	0	link to (a site, as used in page ranking that site)
+末吉	すえきち		0	0	good luck to come (omikuji fortune-telling result); future good luck
+被差別部落民	ひさべつぶらくみん		0	0	Burakumin (modern-day descendants of Japan's feudal outcast group)
+被	ひ		0	0	indicates the target of an activity; -ee (e.g. employee, examinee, trustee)
+身悶える;身もだえる	みもだえる	1	0	0	to writhe (in agony)
+漫喫	まんきつ		0	0	manga cafe; coffee shop with a manga library (usu. has Internet facilities and charges by the hour)
+まんが喫茶;漫画喫茶;マンガ喫茶	まんがきっさ=まんが喫茶,漫画喫茶;マンガきっさ=マンガ喫茶		0	0	manga cafe; coffee shop with a manga library (usu. has Internet facilities and charges by the hour)
+末木	うらき		0	0	treetop
+挫き	くじき		0	1	sprain
+紫燕	むらさきつばめ;ムラサキツバメ		0	1	powdered oakblue (butterfly) (Narathura bazalus)|purple martin (bird) (Progne subis)
+漫ろ	そぞろ;すずろ;すぞろ		0	1	restless; on edge (and unable to concentrate); distracted|for some reason
+芫菁	げんせい		0	0	cantharides
+猫鮫	ねこざめ;ネコザメ		0	1	bullhead shark (esp. the Japanese bullhead shark, Heterodontus japonicus)
+被昇天	ひしょうてん		0	0	Assumption (of the body and soul of Mary into heaven)
+錫石	すずいし		0	0	cassiterite
+猫額	びょうがく;ねこびたい		0	0	(as small as a) cat's forehead
+謫所	たくしょ		0	0	exile for crime
+漫符	まんぷ		0	0	signs, symbols and characters used in manga to represent actions, emotions, etc.
+紫闥	したつ		0	0	gate of the imperial palace; imperial court; imperial palace
+縫腋の袍	ほうえきのほう		0	0	robe with a round collar, stitched sides and a ran, worn by the emperor and high-ranking officials
+縫腋	ほうえき		0	0	stitched side of some traditional Japanese clothing; clothing with such a stitched side|robe with a round collar, stitched sides and a ran, worn by the emperor and high-ranking officials
+身偏	みへん		0	0	kanji "body" radical at left
+含油頁岩	がんゆけつがん		0	0	oil shale
+含油	がんゆ		0	0	oil impregnation; oil-bearing; oil-containing
+含油軸受け	がんゆじくうけ		0	0	oil-retaining bearing
+身分不相応	みぶんふそうおう		0	0	beyond one's means or position; inappropriate to one's lot in life
+しばらくの間;暫くの間	しばらくのあいだ		0	0	for a short while; for a while; for some time; for the time being
+身の回りの世話をする	みのまわりのせわをする	s	0	0	to wait on someone hand and foot; to take personal care of someone
+鮫肌井守	さめはだいもり;サメハダイモリ		0	1	rough-skinned newt (Taricha granulosa)
+末端肥大症	まったんひだいしょう		0	0	acromegaly
+紫鷺苔	むらさきさぎごけ;ムラサキサギゴケ		0	1	Miquel's mazus (species of small flowering plant, Mazus miquelii)
+身廊	しんろう		0	0	nave (of a church)
+縫工筋	ほうこうきん		0	0	sartorius muscle
+身辺調査	しんぺんちょうさ		0	0	(personal) background check
+被雇用者	ひこようしゃ		0	0	employee; employed person
+被虐待児症候群	ひぎゃくたいじしょうこうぐん		0	0	battered child syndrome
+憫笑;愍笑	びんしょう		0	0	smiling with pity
+身分事項	みぶんじこう		0	0	matters for identification; documentation
+猫ひっかき病	ねこひっかきびょう		0	0	cat scratch fever
+身を起こす	みをおこす	5	0	0	to get up (e.g. from bed)|to make one's way in the world; to achieve in life
+身につまされる	みにつまされる	1	0	0	to sympathize deeply with; to strike a chord of sympathy
+かぶり笠;被り笠	かぶりがさ		0	0	conical hat; coolie hat
+Ｋ粒子	ケーりゅうし		0	0	K-meson; kaon
+末那識	まなしき		0	0	manas-vijnana (defiled mental consciousness, which gives rise to the perception of self)
+簫	しょう		0	0	xiao (vertical Chinese bamboo flute)
+猫蚤	ねこのみ;ネコノミ		0	1	cat flea (Ctenocephalides felis)
+末那	まな		0	0	manas (defiled mental consciousness, which gives rise to the perception of self)
+被食者	ひしょくしゃ		0	0	prey
+Ｋ−Ｔ境界;ＫＴ境界	ケイーティーきょうかい=Ｋ−Ｔ境界;ケイティーきょうかい=ＫＴ境界		0	0	K-T boundary (between the Cretaceous Period and the Tertiary Period)
+紫貝	むらさきがい;ムラサキガイ		0	1	Soletellina diphos (species of clam)
+紫貽貝	むらさきいがい;ムラサキイガイ		0	1	blue mussel (Mytilus galloprovincialis); Mediterranean mussel
+紫根	しこん		0	0	gromwell root (of species Lithospermum erythrorhizon)
+紫微	しび		0	0	Purple Forbidden Enclosure (group of constellations in the northern sky associated with the emperor)
+紫微垣	しびえん		0	0	Purple Forbidden Enclosure (group of constellations in the northern sky associated with the emperor)
+紫苑;紫菀	しおん;シオン		0	1	aster (Aster tataricus); Tartarian aster; Michaelmas daisy
+末期がん;末期癌	まっきがん		0	0	terminal cancer
+猫じゃらし	ねこじゃらし;ネコジャラシ		0	0	green foxtail (Setaria viridis); green bristlegrass|cat teaser (cat toy); kitty teaser
+猫嫌い	ねこぎらい		0	0	cat hater; dislike of cats
+猫好き	ねこずき		0	0	cat lover; ailurophile; love of cats
+被約	ひやく		0	0	reduced
+身をひそめる;身を潜める	みをひそめる	1	0	0	to hide oneself
+含嗽剤	がんそうざい		0	0	mouthwash
+身が入る	みがはいる	5	0	0	to give one's everything; to make one's best effort; to be enthused; to put your back into it
+猫義義	ねこぎぎ;ネコギギ		0	1	Pseudobagrus ichikawai (species of catfish)
+身を任せる	みをまかせる	1	0	0	to give oneself to (esp. of a woman to a man); to surrender oneself to
+被爆者援護法	ひばくしゃえんごほう		0	0	Atomic Bomb Victims' Relief Law (1995)
+身を焼く	みをやく	5	0	0	to burn (with jealousy, desire, etc.)
+身光	しんこう		0	0	aureole (of a Buddhist statue; surrounding the body but not the head); aureola
+身口意	しんくい		0	0	action, speech and thought
+師部;篩部	しぶ		0	0	phloem; inner bark
+猫をかぶる;猫を被る	ねこをかぶる	5	0	0	to feign friendliness; to play the hypocrite
+身を委ねる;身をゆだねる	みをゆだねる	1	0	0	to yield oneself (to something); to devote oneself (to something); to surrender oneself (to something)
+身包みはがれる;身ぐるみはがれる	みぐるみはがれる	1	0	0	to be stripped of all one has
+身ぐるみ;身包み	みぐるみ		0	0	all one has; all one's possessions
+含意素子	がんいそし		0	0	IF-THEN gate; IF THEN element
+紫外線消去型ＥＰＲＯＭ	しがいせんしょうきょかたイープロム		0	0	ultraviolet erasable programmable ROM
+被加数	ひかすう		0	0	augend; summand
+被管理システム	ひかんりシステム		0	0	managed (open) system
+被管理開放型システム	ひかんりかいほうがたシステム		0	0	managed open system
+末そろえ	まつそろえ		0	0	end-aligned
+末端成分	まったんせいぶん		0	0	ultimate component
+末尾方式コード	まつびほうしきコード		0	0	final digit code
+被告側	ひこくがわ		0	0	(the) defense
+薫く;炷く	たく	5	0	0	to burn (usu. incense)
+被り	かぶり		0	0	headdress; crown; covering; fogging (photography)
+身をかわす;身を躱す	みをかわす	5	0	0	to dodge; to evade
+庫内	こない		0	0	inside (refrigerator, warehouse, etc.)
+身のこなし;身の熟し	みのこなし		0	0	carriage; poise; bearing; demeanor
+身を切るよう;身を切る様	みをきるよう		0	0	piercing (cold); biting (wind)
+身銭を切る	みぜにをきる	5	0	0	to use one's own money; to pay for from one's own pocket
+被保護国	ひほごこく		0	0	protectorate (country); dependency; dependent state
+身を隠す	みをかくす	5	0	0	to hide oneself
+身を投げる	みをなげる	1	0	0	to throw oneself (e.g. off a cliff, etc.)
+喫煙コーナー	きつえんコーナー		0	0	smoking corner
+被占領国	ひせんりょうこく		0	0	occupied country
+夫婦の所有財産	ふうふのしょゆうざいさん		0	0	conjugal property; joint ownership property of husband and wife
+身分制	みぶんせい		0	0	class system
+身分制度	みぶんせいど		0	0	class system
+身を粉にする	みをこにする	s	0	0	to work assiduously; to give one's all; to make the utmost effort; to make (grind) one's body into dust
+被占領期	ひせんりょうき		0	0	occupation period (e.g. post-WWII period during which the Allies occupied Japan)
+喫す	きっす	5	0	0	to eat; to drink; to smoke|to suffer (e.g. defeat); to receive (e.g. a blow)
+暫くして	しばらくして		0	1	after a short time; presently
+身を捨ててこそ浮かぶ瀬もあれ;身を捨ててこそ浮かぶ瀬も有れ	みをすててこそうかぶせもあれ		0	0	nothing ventured, nothing gained
+猫に鰹節	ねこにかつおぶし		0	0	temptation one can't resist; setting a wolf to mind the sheep; trusting a cat with milk
+夫婦喧嘩は犬も食わない;夫婦げんかは犬も食わない	ふうふげんかはいぬもくわない		0	0	one should not get involved in a marital quarrel
+含浸	がんしん		0	0	impregnation
+錫婚式	すずこんしき		0	0	tin wedding (anniversary)
+ＫＹ	ケーワイ;ケイーワイ;ケイワイ		0	0	being unable to read the situation; being unable to pick up on the mood of a conversation
+身をもって;身を以て	みをもって		0	0	with one's own body; by one's own action; through one's own experience; firsthand
+庫院	くいん		0	0	kitchen-cum-office of a Zen temple or monastery, where meals are prepared and senior priests have their offices
+身の毛のよだつ;身の毛の弥立つ	みのけのよだつ	5	0	0	hair-raising; bloodcurdling; horrible; shocking
+身体装飾	しんたいそうしょく		0	0	body ornamentation (adornment, tattoos, etc.)
+猫火鉢	ねこひばち		0	0	clay bed-warmer (cylindrical with holes in the sides, containing a brazier)
+紫弁慶草	むらさきべんけいそう;ムラサキベンケイソウ		0	1	orpine (Hylotelephium telephium)
+倫理委員会	りんりいいんかい		0	0	ethics committee
+倫理神学	りんりしんがく		0	0	moral theology
+倫理的宗教	りんりてきしゅうきょう		0	0	ethical religion
+紫君子蘭	むらさきくんしらん;ムラサキクンシラン		0	1	African lily (Agapanthus africanus)
+猫耳	ねこみみ		0	0	cat ears
+錫ペスト	すずペスト		0	0	tin pest
+被嚢類	ひのうるい		0	0	tunicates
+錫杖草	しゃくじょうそう;シャクジョウソウ		0	1	yellow bird's-nest (Monotropa hypopitys); pinesap; false beechdrops
+末端消費者	まったんしょうひしゃ		0	0	end user
+薫ずる	くんずる	1	0	0	to be fragrant
+貫頭衣	かんとうい		0	0	simple type of clothing consisting of a large piece of cloth with a hole in the middle for the head
+挫滅症候群	ざめつしょうこうぐん		0	0	crush syndrome
+挫滅	ざめつ		0	0	crushing (injury)
+末梢神経系	まっしょうしんけいけい		0	0	peripheral nervous system
+猫っ毛	ねこっけ		0	0	fine, soft hair
+疫神;厄神	えきじん=疫神;やくじん		0	0	god who spreads infectious diseases; god of pestilence
+撫する	ぶする	s	0	0	to stroke; to caress
+挫創	ざそう		0	0	contusion; bruise
+末頃	すえごろ		0	0	around the end of (a period of time)
+身体装検器	しんたいそうけんき		0	0	type of detector used at airports
+猫草	ねこくさ;ネコクサ		0	1	cat grass (often Avena sativa); catgrass
+身が持たない;身がもたない	みがもたない	i	0	0	unable to stay healthy; ruining one's health; exceeding the limits of one's body|unable to maintain one's fortune
+身元保証人	みもとほしょうにん		0	0	(personal) guarantor; (personal) surety; person providing a character reference
+身体障害者手帳	しんたいしょうがいしゃてちょう		0	0	physical disability certificate
+倫理観	りんりかん		0	0	ethics; ethical viewpoint; moral value; sense of duty
+身体障害	しんたいしょうがい		0	0	(physical) handicap
+被虐	ひぎゃく		0	0	suffering (as a result of maltreatment)
+被虐性欲	ひぎゃくせいよく		0	0	masochism
+被虐性愛者	ひぎゃくせいあいしゃ		0	0	masochist
+被虐性愛	ひぎゃくせいあい		0	0	(sexual) masochism
+莫逆の友	ばくぎゃくのとも		0	0	extremely good friends; best friends
+猫飯;猫まんま	ねこまんま;ねこめし=猫飯		0	1	dish of rice and miso soup or dried bonito flakes; cat food
+身熟し;身ごなし	みごなし		0	0	one's carriage; one's demeanor; agility; body movements
+被引用回数	ひいんようかいすう		0	0	number of times cited; number of citations; citation number
+Ｋ−１	ケイワン		0	0	K-1 (Japanese kick-boxing promotion)
+被爆国	ひばくこく		0	0	country that has been a victim of nuclear bombing
+末段	まつだん		0	0	final paragraph; final paragraphs; the end of a story of block of text
+鐺;璫;木尻;小尻	こじり		0	0	(ornamental) tip of a scabbard|bottom of a bargeboard or cantilever
+紫芋	むらさきいも;ムラサキイモ		0	0	purple fleshed sweet potato (any one of several different such)
+貫	ぬき		0	0	crosspiece (between pillars, etc.); penetrating tie beam
+身の置き所もない	みのおきどころもない	i	0	0	(so ashamed or embarrassed that) one does not know where to put oneself; feeling out of place
+挫骨	ざこつ		0	0	spraining of a bone joint
+末娘	すえむすめ		0	0	youngest daughter
+喫む	のむ	5	0	0	to smoke (tobacco)
+母屋;身屋;身舎	もや;むや=母屋,身屋		0	0	purlin (structural beam in a roof); purline|main building (of a manor)|central room (in traditional palatial-style architecture)
+被官;被管	ひかん		0	0	lower government office (ritsuryo system)|servant of a higher ranking person (during the middle ages); retainer|servant of an urban family|serf
+末日聖徒	まつじつせいと		0	0	Latter-day Saints
+身を誤る	みをあやまる	5	0	0	to err; to take the wrong path; to go astray
+Ｋ;ｋ	ケー;ケイ		0	0	K; k|kilo-|kelvin|karat (measure of purity of gold); carat|potassium (K)
+身を焦がす	みをこがす	5	0	0	to burn with love
+身の上話	みのうえばなし		0	0	life story; personal narrative; story of one's life
+紫猿子	むらさきましこ;ムラサキマシコ		0	1	purple finch (Carpodacus purpureus)
+身近い	みぢかい	i	0	0	near oneself; close to one; familiar
+身軽い	みがるい	i	0	0	nimble; light
+身じろぎ;身動ぎ	みじろぎ		0	0	stirring; slight movement
+猫娘	ねこむすめ		0	0	catgirl; character who looks, acts, etc. like a cat
+身の処し方	みのしょしかた		0	0	what action to take; what to do with oneself
+身上がり;身揚がり;身上り;身揚り	みあがり		0	0	taking a day off by paying one's own fee to one's master (of a prostitute; often in order to see her lover)
+貫入岩	かんにゅうがん		0	0	intrusive rock
+莫臥児;莫臥爾	もうる;モール		0	1	lace; lacing braid|chenille yarn|tinsel|pipe cleaner; fibre, paper, etc. twisted between a pair of wires
+馬尾藻;神馬藻;莫告藻	ほんだわら=馬尾藻,神馬藻;なのりそ=神馬藻,莫告藻;なのりそも=莫告藻;ホンダワラ		0	1	Sargassum fulvellum (species of edible brown alga)
+末家	まっけ;ばっけ		0	0	branch family
+被用者保険	ひようしゃほけん		0	0	employee insurance
+夫婦保険	ふうふほけん		0	0	married couple's insurance (i.e. life-insurance policy covering husband and wife)
+被害総額	ひがいそうがく		0	0	total amount of damage
+吃驚;喫驚	きっきょう		0	0	surprise
+疫鬼	えきき		0	0	gods or demons that cause epidemics
+鞠問;鞫問	きくもん		0	0	examination; interrogation; questioning
+被搾取階級	ひさくしゅかいきゅう		0	0	exploited classes
+身の振り方	みのふりかた		0	0	one's future course
+身を落とす	みをおとす	5	0	0	to descend; to stoop; to degrade oneself; to be reduced to
+身ごしらえ;身拵え	みごしらえ		0	0	dress; outfit; equipment
+身体能力	しんたいのうりょく		0	0	physical ability
+身体検査	しんたいけんさ		0	0	physical examination; medical checkup|frisking; pat-down; search
+貫生葉	かんせいよう		0	0	perfoliate leaf
+被災地区	ひさいちく		0	0	stricken area; affected district
+薫	くん		0	0	pleasant smell; aroma; fragrance; scent|pleasant-smelling vegetation
+暫定値	ざんていち		0	0	provisional figure
+含みを持たせる	ふくみをもたせる	1	0	0	to hint at something
+倫理性	りんりせい		0	0	morality
+被服費	ひふくひ		0	0	clothing expenses
+倫理規定	りんりきてい		0	0	code of ethics; ethical code; ethical consideration; ethical provision
+被扶養者	ひふようしゃ		0	0	dependent; person receiving support; person being supported
+漫画化	まんがか		0	0	caricaturing|turning a movie, novel, etc. into a manga; making a comic version of something
+末子相続	まっしそうぞく;ばっしそうぞく		0	0	ultimogeniture; postremogeniture
+被覆作物	ひふくさくもつ		0	0	cover crop
+被後見人	ひこうけんにん		0	0	ward (of the court)
+被刺激性	ひしげきせい		0	0	irritability
+被験薬	ひけんやく		0	0	test drug
+被任命者	ひにんめいしゃ		0	0	appointee; nominee
+師傅	しふ		0	0	guardian and tutor of a nobleman's child
+猫砂	ねこすな;ねこずな		0	0	cat litter; kitty litter
+紫湿地;紫占地	むらさきしめじ;ムラサキシメジ		0	1	wood blewit (Lepista nuda)
+尽れる;末枯れる;闌れる	すがれる	1	0	1	to wither (esp. plants as winter draws near); to fade; to shrivel|to pass one's prime; to start deteriorating; to begin to decline
+含水率	がんすいりつ		0	0	moisture content; water content
+紫苑色	しおんいろ		0	0	light purple (similar to that of the flowers of the Tartarian aster)
+縫い留める	ぬいとめる	1	0	0	to sew together
+猫缶	ねこかん		0	0	canned cat food; tin of cat food
+末日聖徒イエスキリスト教会	まつじつせいとイエスキリストきょうかい		0	0	The Church of Jesus Christ of Latter-day Saints
+漫画映画	まんがえいが		0	0	animated film; cartoon
+猫カフェ	ねこカフェ		0	0	cat café; themed café where patrons can pet cats
+猫が顔を洗うと雨が降る	ねこがかおをあらうとあめがふる		0	0	if a cat washes its face, rain is coming
+漫画字	まんがじ		0	0	comic font; rounded handwriting
+撫ぜる	なぜる	1	0	0	to brush gently; to stroke; to caress
+慢慢的;漫々的	マンマンデ;マンマンデー		0	0	slow; at ease
+身分証明	みぶんしょうめい		0	0	identification
+身になる;実になる	みになる	5	0	0	to do one good; to be beneficial; to be good for the body; to be helpful|to stand in someone else's shoes
+猫派	ねこは		0	0	cat person
+憫諒;愍諒	びんりょう		0	0	pity; compassion; sympathizing
+莫大海	ばくだいかい		0	0	malva nut
+疫病みの神;疫病の神	えやみのかみ=疫病みの神;やくびょうのかみ=疫病の神		0	0	god of pestilence; god who spreads infectious diseases
+身に余る;身にあまる	みにあまる	5	0	0	to be undeserved; to be more than one deserves|to be more than one can handle
+雄;男;夫;牡	お		0	0	male|manly; brave; heroic|larger (of the two); greater
+錫蘭	セイロン		0	1	Ceylon
+猫踏んじゃった	ねこふんじゃった		0	0	The Flea Waltz (piano piece); Der Flohwalzer; Chopsticks (UK)
+身を置く	みをおく	5	0	0	to put oneself in (situation, environment, etc.); to surround oneself with
+身を削る	みをけずる	5	0	0	to undergo great hardships; to waste away from great effort and worry
+縫い取る	ぬいとる	5	0	0	to embroider
+末子	ばっし;まっし;すえこ		0	0	youngest child
+被害者面;被害者ヅラ	ひがいしゃづら=被害者面;ひがいしゃヅラ=被害者ヅラ		0	0	playing the victim; playing the victim card
+身のため;身の為	みのため		0	0	one's best interests; one's own good
+身体上	しんたいじょう		0	0	physical; bodily; corporeal
+披く;展く	ひらく	5	0	0	to open; to unfold; to spread out
+縫線核	ほうせんかく		0	0	raphe nuclei
+礫土	れきど		0	0	gravelly soil
+庫堂	くどう		0	0	temple kitchen
+喫食	きっしょく		0	0	having a meal; eating something
+末妹	まつまい		0	0	youngest sister
+身をよじる;身を捩る	みをよじる	5	0	0	to twist; to turn; to writhe (e.g. in pain); to twist around
+被虐待児	ひぎゃくたいじ		0	0	physically abused child; battered child
+鴫鰻	しぎうなぎ;シギウナギ		0	1	slender snipe eel (Nemichthys scolopaceus)
+身辺整理	しんぺんせいり		0	0	putting one's affairs in order; ordering one's affairs; tidying up
+身の置き場がない;身の置き場が無い	みのおきばがない	i	0	0	feeling out of place; feeling that one doesn't belong; feeling at a loss in the situation
+紫がかる;紫掛かる	むらさきがかる	5	0	0	to be purplish; to be tinged purple
+身土不二	しんどふじ		0	0	you are what you eat; slogan encouraging consumption of local seasonal foods for one's health; indivisibility of the body and the land (because the body is made from food and food is made from the land)
+紫がかった	むらさきがかった		0	0	purplish; purply; tinged with purple
+身土不二	しんどふに		0	0	inseparability of body/mind and geographical circumstances
+夫選び	おっとえらび		0	0	choosing a husband
+貫手	ぬきて		0	0	spear hand
+紫片喰;紫酢漿草	むらさきかたばみ;ムラサキカタバミ		0	1	pink woodsorrel (Oxalis corymbosa)
+猫用トイレ	ねこようトイレ		0	0	(cat's) litter box; litterbox; kitty litter
+猫トイレ	ねこトイレ;ネコトイレ		0	0	(cat's) litter box; litterbox; kitty litter
+撫で付け髪;撫でつけ髪	なでつけがみ		0	0	hair that is smoothed down
+身も世もない;身も世も無い	みもよもない	i	0	0	heartrending; desperate; hopeless; full of grief
+身も世もあらぬ;身も世も在らぬ	みもよもあらぬ		0	0	heartrending; desperate; hopeless; full of grief
+猫喫茶	ねこきっさ		0	0	cat café; themed café where patrons can pet cats
+身に覚えの無い;身に覚えのない	みにおぼえのない		0	0	having no memory of (having done something); having nothing to do with; having no knowledge of; knowing nothing about
+身体障害者補助犬	しんたいしょうがいしゃほじょけん		0	0	assistance dog; helper dog
+含嗽;含漱	がんそう;うがい=含嗽		0	0	gargling; rinsing one's mouth
+身の程知らず	みのほどしらず		0	0	not knowing one's social position; overweening; overreaching; forgetting who one is
+身位	しんい		0	0	rank and social status (e.g. in the imperial family)
+薫じる	くんじる	1	0	0	to be fragrant
+紫馬簾菊	むらさきばれんぎく;ムラサキバレンギク		0	1	eastern purple coneflower (Echinacea purpurea); purple coneflower
+身元保証書	みもとほしょうしょ		0	0	personal reference letter; personal reference guarantee
+夫婦墓	めおとばか;ふうふばか		0	0	husband and wife tomb
+喫茶室	きっさしつ		0	0	coffee room (hotel, office building, etc.); tea room
+篩管;師管	しかん;ふるいかん=篩管		0	0	sieve tube
+紫衣	しえ;しい		0	0	purple vestment (traditionally awarded by the imperial household); high-ranking priest's purple robe
+末等	まっとう		0	0	last place (game, race, lottery, etc.)
+紫馬肥	むらさきうまごやし;ムラサキウマゴヤシ		0	0	alfalfa (Medicago sativa); alphalpha; lucerne
+削り;斫り	はつり		0	1	shaving (usu. concrete, paintwork, etc.); chipping
+身も心も	みもこころも		0	0	body and soul; mind and body
+怫然	ふつぜん		0	0	indignant; wrathful
+被圧迫民族	ひあっぱくみんぞく		0	0	oppressed peoples; discriminated ethnicity
+末客	まっきゃく		0	0	last guest (tea ceremony); third guest of honour (honor); guest who sits in the seat furthest from the host and assists in various ways
+撫で撫で	なでなで;ナデナデ		0	1	patting; stroking; caressing
+身の危険	みのきけん		0	0	danger to oneself; (fear of) one's physical safety
+身の安全	みのあんぜん		0	0	one's physical safety; personal security
+身を挺する;身をていする;身を呈する	みをていする	s	0	0	to risk one's life (to do); to put one's life on the line|to step forward (to do); to give one's all
+劫臈;劫﨟;劫臘	こうろう		0	0	long time; long years of service
+劫臈を経る;劫﨟を経る	こうろうをへる	1	0	0	to become skilled through years of experience
+師家	しけ		0	0	Zen master
+被圧地下水	ひあつちかすい		0	0	confined groundwater; artesian groundwater
+燻肉;薫肉	くんにく		0	0	smoked meat (e.g. bacon)
+被投性	ひとうせい		0	0	thrownness; philosophical concept (Geworfenheit in German) introduced by Heidegger
+紫丁香花;紫はしどい	むらさきはしどい;ムラサキハシドイ		0	0	lilac (Syringa vulgaris)
+身体刑	しんたいけい		0	0	corporal punishment; physical punishment
+紫御殿	むらさきごてん;ムラサキゴテン		0	0	wandering jew (Tradescantia pallida 'Purpurea'); purple secretia; purple-heart; purple queen
+ゆかりご飯;紫ご飯;紫御飯	ゆかりごはん		0	0	rice sprinkled with red perilla
+もやい綱;舫い綱	もやいづな		0	0	mooring line; mooring rope; painter
+身体性	しんたいせい		0	0	embodiment; physicality
+被差別民	ひさべつみん		0	0	discriminated-against people; group of people suffering discrimination
+身を包む	みをつつむ	5	0	0	to wear; to be dressed in; to be adorned in; to clad oneself with
+身をさらす;身を晒す;身を曝す	みをさらす	5	0	0	to expose oneself (e.g. to danger)
+被覆空間	ひふくくうかん		0	0	covering space
+被毛	ひもう		0	0	hair coat (of an animal)
+被爆地	ひばくち		0	0	atomic-bombed land; bomb site
+身体中;身体じゅう	しんたいじゅう		0	0	throughout the body
+身体	しんたい;しんだい;しんてい		5	0	body; physical system; (the) person
+身動きが取れない;身動きがとれない	みうごきがとれない	i	0	0	unable to move; dead in the water; completely helpless
+鮫肌手長蛸	さめはだてながだこ;サメハダテナガダコ		0	1	starry night octopus (Octopus luteus)
+身辺警護	しんぺんけいご		0	0	personal security; personal protection; provision of a bodyguard
+身柄を拘束する	みがらをこうそくする	s	0	0	to detain; to take into custody
+身を案じる	みをあんじる	1	0	0	to be worried about; to be concerned for someone's welfare
+紫花菜	むらさきはなな;ムラサキハナナ		0	1	Chinese violet cress (Orychophragmus violaceus)
+紫花豆	むらさきはなまめ;ムラサキハナマメ		0	0	scarlet runner bean
+撫でさする;撫で摩る	なでさする	5	0	1	to caress; to stroke
+身が引き締まる;身が引締まる	みがひきしまる	5	0	0	to become tense; to become serious; to become sober|sobering; bracing
+すずの兵隊;スズの兵隊;錫の兵隊	すずのへいたい=すずの兵隊,錫の兵隊;スズのへいたい=スズの兵隊		0	0	tin soldier
+貫板	ぬきいた		0	0	rough-cut board; construction lumber|batten; tie beam
+含銅	がんどう		0	0	cupriferous; containing copper
+莫逆の交わり	ばくぎゃくのまじわり		0	0	getting along extremely well; maintaining a fond friendship
+身体髪膚これを父母に受くあえて毀傷せざるは孝の始めなり;身体髪膚これを父母に受くあえて毀傷せざるは孝の始なり	しんたいはっぷこれをふぼにうくあえてきしょうせざるはこうのはじめなり		0	0	filial piety begins with not harming one's own body (as one's entire body was given by one's parents)
+含み置く;含みおく	ふくみおく	5	0	0	to understand; to keep in mind
+含み綿	ふくみわた		0	0	wad of cotton (esp. used in dentistry)
+被殻	ひかく		0	0	putamen (part of brain)|frustule; silicified cell wall of a diatom
+Ｋ点	ケーてん		0	0	construction point (in ski jumping); K-point
+茫然;ぼう然	ぼうぜん		0	0	vague
+錫箔	すずはく		0	0	tin foil; tinfoil
+被害者が出る	ひがいしゃがでる	1	0	0	to claim victims; to leave casualties
+被蓋	ひがい		0	0	tegmentum
+しばらく前;暫く前	しばらくまえ		0	0	a short time ago; a while ago; for some time
+身バレ;身ばれ	みバレ=身バレ;みばれ=身ばれ		0	0	being doxxed; being doxed; having one's personal information revealed online (against one's will)
+喫煙ルーム	きつえんルーム		0	0	smoking room
+被収容者	ひしゅうようしゃ		0	0	(prison) inmate; detainee; prisoner
+喫煙具	きつえんぐ		0	0	smoking implement; smoking device
+含蜜糖	がんみつとう		0	0	non-centrifugal sugar; sugar extracted by evaporation
+猫タワー	ねこタワー;ネコタワー		0	0	cat tree; cat tower; cat condo
+ＫＧＤ	ケージーディー		0	0	known good die; fully-tested chip; KGD
+被後見者	ひこうけんしゃ		0	0	ward (of a guardian); pupil
+紫っぽい	むらさきっぽい	i	0	0	purplish
+身体測定	しんたいそくてい		0	0	body measurements
+Ｋ国	ケイこく		0	0	South Korea
+Ｋ-ＰＯＰ;ＫＰＯＰ;Ｋポップ	ケイポップ		0	0	K-pop; Korean pop
+身元引受人	みもとひきうけにん		0	0	guarantor; surety; person responsible for another's behavior
+体は正直;身体は正直	からだはしょうじき		0	0	the body is honest; your body reveals what you really think (or want)
+ＫＰ	ケーピー		0	0	cheers
+夫婦間レイプ	ふうふかんレイプ		0	0	marital rape; spousal rape
+漫語	まんご		0	0	rambling talk
+身にまとう;身に纏う	みにまとう	5	0	0	to wear; to be dressed in; to have on
+褫奪	ちだつ		0	0	stripping (of clothes, office, etc.); deprivation
+錫	しゃく		0	0	bishop's staff; khakkhara
+末造	ばつぞう;ばっそう		0	0	last days; closing years
+礫石器	れきせっき		0	0	chopping tool; chopping stoneware
+礫器	れっき;れきき		0	0	chopping tool; chopping stoneware
+身体の自由	しんたいのじゆう		0	0	freedom of the person; personal freedom; personal liberty
+猫肉	ねこにく		0	0	cat meat; cat flesh
+縫合糸	ほうごうし		0	0	suture (thread)
+ＫＳＫ	ケーエスケー		0	0	(please) marry me
+身を沈める	みをしずめる	1	0	0	to sink (into one's seat, etc.)|to leap to one's death (by drowning)|to be reduced to (esp. working as a prostitute)
+末葉;杪葉	うらば=末葉;うれは		0	0	end leaves; top leaves; last leaves
+身を躍らせる	みをおどらせる	1	0	0	to jump; to leap; to throw oneself
+猫に木天蓼お女郎に小判;猫にまたたびお女郎に小判	ねこにまたたびおじょろうにこばん		0	0	everyone has their favorite; pick the right thing to please someone; catnip for cats, gold coins for prostitutes
+身体言語	しんたいげんご		0	0	body language
+身振り言語	みぶりげんご		0	0	body language
+貫木	かんぎ		0	0	score counter (for multiples of kan)
+身を尽くす	みをつくす	5	0	0	to give one's everything; to do one's best
+紫ウニ;紫海胆	むらさきウニ=紫ウニ;むらさきうに=紫海胆;ムラサキウニ		0	1	Heliocidaris crassispina (species of sea urchin); Anthocidaris crassispina
+疫学調査	えきがくちょうさ		0	0	epidemiological investigation; epidemiological survey
+被災者支援	ひさいしゃしえん		0	0	disaster relief; monetary assistance to disaster victims
+体目当て;身体目当て	からだめあて		0	0	being interested in somebody (only) for sex
+かぶせ蓋;被せ蓋	かぶせぶた		0	0	slip-on lid; lid going over the edges
+マンガ肉;まんが肉;漫画肉	マンガにく=マンガ肉;まんがにく=まんが肉,漫画肉		0	0	cylindrical slab of meat on a single bone (oft. depicted in manga, anime, etc.); cartoon meat

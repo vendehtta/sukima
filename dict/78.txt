@@ -1,0 +1,2384 @@
+	ギクシャク;ぎくしゃく		0	0	awkward (movements, speech, etc.); jerky; stiff; stilted|strained (relations); sour
+	ぎこちない;ぎごちない	i	5	0	awkward; clumsy; stiff; crude
+刻刻;段段	ぎざぎざ;ギザギザ		5	1	notches; serration; indentation; jaggies (stair-step artifacts in computer images)|notched; serrated; jagged; corrugated
+	ギスギス;ぎすぎす		0	0	stiff (atmosphere, manner, etc.); cold; unfriendly; unsociable|thin and bony; scrawny
+ぎっくり腰;ギックリ腰	ぎっくりごし=ぎっくり腰;ギックリごし=ギックリ腰		0	0	strained back; slipped disk; lumbosacral strain
+	ぎっしり;ギッシリ;ぎっちり;ギッチリ		5	0	tightly (packed); densely; closely; crammed
+	ぎゅうぎゅう		5	0	creaking; squeaking|packing in tightly; cramming; squeezing|hard (pressing, tying, twisting, etc.); tightly; with force|going hard (on someone); tormenting (e.g. with questions)
+	ぎゅぎゅ		0	0	snoringly
+	ぎゅっと;ギュッと;ギュっと;ギュって;ギュッて;ぎゅって		3	0	tightly (hold, squeeze, etc.); firmly; forcefully (e.g. push); hard
+	ぎょっと;ギョッと		5	0	being startled
+	ぎょろぎょろ		0	0	goggling; rolling (one's eyes)
+	ギラギラ;ぎらぎら		5	0	glaringly; dazzlingly; blazingly
+限り限り	ぎりぎり;ギリギリ		5	1	just barely; only just; at the very limit; at the last moment
+とやかく言う;兎や角言う	とやかくいう	5	0	0	to say all kinds of things; to complain; to find fault (with)
+糞;屎	ばば		0	1	shit; crap|pooh-pooh; poop; something dirty
+鼯鼠;野衾	ももんが;ももんがあ=鼯鼠;モモンガ		0	1	Japanese flying squirrel (Pteromys momonga); small Japanese flying squirrel; Japanese dwarf flying squirrel
+	ガスケット;ギャスケット		0	0	gasket
+	ガレージ;ギャレージ		5	0	garage (at house)
+	ギア;ギヤ;ギイア;ギアー		3	0	gear
+	ギアシフト		0	0	gearshift
+	ギアチェンジ;ギア・チェンジ		0	0	gear change
+	ギガ		3	0	giga-; 10^9|gigabyte; GB|data traffic (esp. on mobile phone)
+	ギガトン		0	0	gigaton
+	ギター		5	0	guitar
+ギター弦	ギターげん		0	0	guitar string
+	ギターアンプ;ギター・アンプ		0	0	guitar amplifier
+	ギターシンセ;ギター・シンセ		0	0	guitar synthesizer; guitar synthesiser
+	ギタリスト;ギターリスト		3	0	guitarist
+	ギニョール;ギニョル		0	0	hand puppet
+	ギフト		3	0	gift
+	ギフトカード;ギフト・カード		0	0	gift card; gift certificate
+	ギフトクーポン;ギフト・クーポン		0	0	gift coupon
+	ギフトショップ;ギフト・ショップ		0	0	gift shop
+	ギフトチェック;ギフト・チェック		0	0	gift check; gift cheque
+	ギフトパッケージ;ギフト・パッケージ		0	0	gift package
+	ギブアップ;ギブ・アップ		3	0	give up
+	ギブアンドテーク;ギブアンドテイク;ギブ・アンド・テーク;ギブ・アンド・テイク		0	0	give-and-take; give and take
+	ギプス;ギブス		3	0	plaster cast; cast|gypsum; plaster-of-paris
+	ジベレリン;ギベレリン		0	0	gibberellin (plant hormone)
+	ギミック		0	0	gimmick
+	ギムネマ		0	0	gymnema (Indian herb)
+	ギャグ		3	0	joke; gag
+	ギャザー		0	0	gather (dressmaking)
+	ギャザースカート;ギャザー・スカート		0	0	gathered skirt
+	ギャゼットバッグ;ギャゼット・バッグ		0	0	gadget bag
+	ギャップ		3	0	gap|difference; disparity; discrepancy; disconnect
+	ギャモン		0	0	gammon
+	ギャラ		3	0	fee paid to performing artists, etc.; appearance fee
+	ギャラリー		3	0	gallery; corridor|art gallery|upper gallery (in a theatre)|spectators (esp. at a golf tournament)
+	ギャル		3	0	gyaru; (young) woman adhering to a fashion trend usually marked by brown or blond-dyed hair, gaudy clothes and accessories|gal
+	ギャルソン;ガルソン		3	0	(male) waiter|bellboy
+	ギャロッピングインフレ;ギャロッピング・インフレ		3	0	galloping inflation
+	ギャロップ;ガロップ		0	0	gallop|galop (dance)
+	ギャング		3	0	gang|gangster
+	ギャンブラー		3	0	gambler
+	ギャンブル		3	0	gambling
+希臘	ギリシャ;ギリシア;ギリシヤ		3	1	Greece
+ギリシャ神話;ギリシア神話	ギリシャしんわ=ギリシャ神話;ギリシアしんわ=ギリシア神話		0	0	Greek mythology
+ギリシャ文字;ギリシア文字	ギリシャもじ=ギリシャ文字;ギリシアもじ=ギリシア文字		0	0	Greek character; Greek characters
+	ギルド		3	0	guild
+	ギロチン;ギヨチン		3	0	guillotine
+	ギンガム		0	0	gingham
+黎巴嫩	レバノン		3	1	Lebanon
+穎悟	えいご		0	0	intelligent; shrewd
+過ぎ	すぎ		7	0	past; after|too (much); over- (e.g. eating)
+過ぎる	すぎる	1	6	0	to pass through; to pass by; to go beyond|to pass (of time); to elapse|to have expired; to have ended; to be over|to exceed; to surpass; to be above|to be no more than ...
+過ぎ去る;過去る	すぎさる	5	1	0	to pass; to pass by
+過ごす;過す	すごす	5	6	0	to pass (time); to spend|to overdo (esp. of one's alcohol consumption); to drink (alcohol)|to overdo; to do too much|to ... without acting on it
+過ち;誤ち	あやまち		6	0	fault; error; indiscretion; faux pas
+過つ;誤つ	あやまつ	5	0	0	to err
+過去	かこ		7	0	the past; bygone days|one's past (that one would prefer remained secret)|past (tense); preterit; preterite|previous life
+過去形	かこけい		0	0	past tense
+過勤	かきん		0	0	overtime work
+過激	かげき		5	0	extreme; radical
+過激派	かげきは		0	0	radical party; extremists
+過言	かごん;かげん		4	0	exaggeration; overstatement; saying too much|misstatement; slip of the tongue; gaffe
+過誤	かご		1	0	mistake; fault
+過酸化水素	かさんかすいそ		0	0	H2O2; hydrogen peroxide
+過酸化物	かさんかぶつ		0	0	peroxide
+過失	かしつ		7	0	accident (caused by negligence); error; blunder|fault; defect
+過重	かじゅう		1	0	overweight; too heavy (burden, workload, etc.); too severe
+過小	かしょう		0	0	too small
+過小評価	かしょうひょうか		4	0	underestimation; undervaluation
+過少	かしょう		1	0	too few; too little; insufficient
+過剰	かじょう		7	0	excess; surplus; superabundance; overabundance
+過剰利益	かじょうりえき		0	0	excess profit
+過食	かしょく		1	0	overeating
+過食症	かしょくしょう		0	0	binge eating; bulimarexia
+過信	かしん		1	0	trusting too much; overestimating ability
+過疎	かそ		7	0	depopulation
+過多	かた		4	0	excess; surplus; superabundance
+過怠	かたい		0	0	negligence; carelessness; mistake
+過大	かだい		4	0	excessive; too much; unreasonable
+過大評価	かだいひょうか		0	0	overestimation; overvaluing
+過程	かてい		7	0	process; course; mechanism
+過渡	かと		4	0	crossing; ferry|transient|changing old to new
+過渡期	かとき		6	0	transition period
+過渡的	かとてき		0	0	transitional
+過度	かど		5	0	excessive; immoderate
+過度の弁解	かどのべんかい		0	0	profuse apology
+過当	かとう		4	0	excessive; exorbitant
+過日	かじつ		1	0	the other day; some days ago; recently|a day in the past
+過熱	かねつ		4	0	superheating; overheating
+過年度	かねんど		0	0	past financial year
+過半	かはん		1	0	the greater part
+過半数	かはんすう		7	0	majority
+過般	かはん		0	0	some time ago; recently
+過敏	かびん		4	0	nervousness; oversensitivity
+過敏症	かびんしょう		0	0	hypersensitivity; oversensitivity; erethism
+過不足	かふそく;かぶそく		1	0	excess or deficiency; too much or too little
+過分	かぶん		0	0	excessive; unmerited; generous|past participle
+過保護	かほご		1	0	overprotective; excessive care; overprotection; overprotectiveness
+過褒	かほう		0	0	excessive praise; overpraise
+過密	かみつ		4	0	overcrowding; crowded; congestion
+過料	かりょう;あやまちりょう		0	0	administrative fine; correctional fine; nonpenal fine
+過量	かりょう		0	0	overdose; overdosage
+過労	かろう		7	0	overwork; strain
+過労死	かろうし		0	0	karoshi; death from overwork
+海参;煎海鼠;熬海鼠	いりこ		0	0	dried sea slug
+顎;頤;腮;顋;齶;腭	あご;がく=顎,腭;アゴ		6	0	jaw; chin|barb (of a fishhook)
+伎楽	ぎがく		0	0	ancient music
+伎女;妓女	ぎじょ		0	0	woman entertainer; prostitute
+岐阜県	ぎふけん		0	0	Gifu prefecture (Chūbu area)
+偽悪	ぎあく		0	0	pretense of evil; pretence of evil
+偽印;贋印	ぎいん=偽印;にせいん		0	0	forged seal
+偽学	ぎがく		0	0	false science; science out of line with the world of thought
+偽計	ぎけい		0	0	deceptive plan
+偽言	ぎげん		0	0	falsehood
+偽作	ぎさく		0	0	apocryphal work; forgery; spurious article
+偽史	ぎし		0	0	falsified history
+疑似症;偽似症	ぎじしょう		0	0	suspected case (disease)
+偽書	ぎしょ		0	0	spurious letter; apocryphal book; forgery
+偽称	ぎしょう		0	0	assuming a false name
+偽証	ぎしょう		4	0	false evidence; perjury; false testimony
+偽証罪	ぎしょうざい		0	0	crime of perjury
+偽証者	ぎしょうしゃ		0	0	perjurer; false witness
+偽性;偽製	ぎせい		0	0	pseudo; fake; imitation
+偽誓	ぎせい		0	0	perjury; false oath
+偽善	ぎぜん		1	0	hypocrisy
+偽善者	ぎぜんしゃ		0	0	hypocrite; dissembler; wolf in sheep's clothing; fox in a lamb's skin
+偽造	ぎぞう		7	0	forgery; falsification; fabrication; counterfeiting
+偽造罪	ぎぞうざい		0	0	forgery
+偽電	ぎでん		0	0	false telegram
+偽妊娠	ぎにんしん		0	0	false pregnancy; phantom pregnancy; pseudopregnancy
+偽版	ぎはん		0	0	pirated edition
+偽筆	ぎひつ		0	0	forged handwriting; plagiarism
+偽報	ぎほう		0	0	false report
+偽本	ぎほん		0	0	spurious book; forgery
+偽名	ぎめい		1	0	false name; alias; assumed name; pseudonym
+偽薬;擬薬	ぎやく		0	0	inactive placebo; placebo
+儀	ぎ		5	0	ceremony|matter; affair|with regard to; as for; as concerns
+儀式	ぎしき		7	0	ceremony; rite; ritual; service
+儀式主義	ぎしきしゅぎ		0	0	ritualism; ceremonialism
+儀式張る	ぎしきばる	5	0	0	to formalize; to formalise; to stick to formality; to be ceremonious
+儀式用	ぎしきよう		0	0	for ceremonial use
+儀装	ぎそう		0	0	ceremonial equipment
+儀装馬車	ぎそうばしゃ		0	0	state carriage
+儀典	ぎてん		1	0	ceremony; rite; ritual; service
+儀典長	ぎてんちょう		0	0	chief of protocol
+儀刀	ぎとう		0	0	ceremonial sword
+儀範	ぎはん		0	0	precedent; model
+儀表	ぎひょう		0	0	(a) model
+儀容	ぎよう		0	0	bearing; manners
+儀礼	ぎれい		6	0	etiquette; courtesy
+儀礼的	ぎれいてき		1	0	formal; courteous; ritual; ritualistic
+儀礼兵	ぎれいへい		0	0	guard of honor; guard of honour
+儀仗	ぎじょう		0	0	cortege; guard
+儀仗兵	ぎじょうへい		0	0	guard of honor; guard of honour
+儀宸	ぎしん		0	0	empress dowager's home
+戯画	ぎが		1	0	caricature; cartoon; comics
+戯曲	ぎきょく		7	0	drama; play|Chinese opera
+戯書	ぎしょ		0	0	rambling writings
+戯笑	ぎしょう		0	0	playful laughter
+戯評	ぎひょう		0	0	humorous comments; sarcastic remarks; cartoon; caricature
+戯文	ぎぶん		0	0	humorous writing
+技;伎	わざ;ぎ		7	0	technique; art; skill; move
+技巧	ぎこう		4	0	technique; finesse
+技師	ぎし		7	0	engineer; technician
+技手	ぎしゅ;ぎて		0	0	assistant engineer; (telegraph) operator
+技術	ぎじゅつ		7	0	technology; engineering|technique; skill|art; craft
+技術移転	ぎじゅついてん		0	0	technology transfer
+技術援助	ぎじゅつえんじょ		0	0	technological assistance
+技術革新	ぎじゅつかくしん		0	0	technological innovation
+技術者	ぎじゅつしゃ		5	0	engineer; technical expert; technician; craftsperson
+技術水準	ぎじゅつすいじゅん		0	0	state-of-the-art
+技術提携	ぎじゅつていけい		0	0	technical cooperation
+技術的	ぎじゅつてき		5	0	technical; practical
+技術同士	ぎじゅつどうし		0	0	technical works
+技術力	ぎじゅつりょく		3	0	technical prowess; technical ability; technical finesse|technological prowess; technological capabilities
+技能;伎能	ぎのう		7	0	technical skill; ability; capacity
+技法	ぎほう		5	0	technique
+技量;技倆;伎倆	ぎりょう		1	0	ability; competency; talent; skill
+擬音	ぎおん		0	0	imitative sound (in film, theatre, etc.); sound effect
+擬革	ぎかく		0	0	imitation leather
+擬革紙	ぎかくし		0	0	imitation leather
+擬古	ぎこ		0	0	imitation of classical styles
+擬古文	ぎこぶん		0	0	classical style
+擬死	ぎし		0	0	feigning death; playing possum; tonic immobility; thanatosis
+擬人	ぎじん		0	0	simulation of a person
+擬人化	ぎじんか		0	0	personification; anthropomorphization
+擬制	ぎせい		0	0	legal fiction
+擬勢	ぎせい		0	0	bluff; deceiving an enemy
+擬声語	ぎせいご		0	0	onomatope (i.e. word formed by onomatopoeia)
+擬製	ぎせい		0	0	imitation; forgery; copy
+擬態語	ぎたいご		0	0	phenomime; mimetic word; word that mimics an action, condition, or manner that does not make a sound (e.g. "damp", "calmly")
+擬宝珠	ぎぼし;ぎぼうし;ぎぼうしゅ;ギボウシ;ギボシ		0	0	ornamental railing top; bridge railing-post knob|Welsh onion flower; leek flower|hosta; plantain lily
+欺瞞;欺まん	ぎまん		1	0	deception; deceit
+欺騙	きへん;ぎへん		0	0	deception; deceit; cheating|military deception
+犠牲	ぎせい		7	0	sacrifice; victim; scapegoat|sacrifice (to the gods)
+犠牲者	ぎせいしゃ		5	0	victim
+犠打	ぎだ		4	0	sacrifice fly; bunt
+疑	ぎ		1	0	doubt; distrust; suspicion (of)
+疑雲	ぎうん		0	0	cloud of suspicion
+疑義	ぎぎ		4	0	doubt
+疑獄	ぎごく		4	0	bribery scandal; graft case
+疑字	ぎじ		0	0	character of questionable form
+疑辞	ぎじ		0	0	questionable word
+疑心	ぎしん		4	0	doubt; suspicion; fear; apprehension
+疑心暗鬼	ぎしんあんき		1	0	suspicion will raise bogies; once you suspect something, everything else will look suspicious; jumping at shadows
+疑点	ぎてん		0	0	doubtful point
+疑念	ぎねん		5	0	doubt; suspicion; misgivings; scruples
+疑問	ぎもん		7	0	doubt; question; suspicion; dubiousness
+疑問詞	ぎもんし		0	0	interrogative
+疑問代名詞	ぎもんだいめいし		0	0	interrogative pronoun
+疑問符	ぎもんふ		4	0	question mark
+疑問文	ぎもんぶん		0	0	interrogative sentence
+疑惑	ぎわく		5	0	doubt; misgivings; distrust; suspicion
+祇園祭;祇園祭り	ぎおんまつり		0	0	Gion Festival (in Kyoto during the month of July, with high point on the 17th)
+義援金;義捐金	ぎえんきん		4	0	donation money (esp. disaster relief or charity); contribution
+義眼	ぎがん		0	0	artificial eye
+義気	ぎき		0	0	chivalry; heroism
+義侠	ぎきょう		0	0	chivalry; generosity
+義侠心;義俠心	ぎきょうしん		0	0	chivalrous spirit
+義訓	ぎくん		0	0	reading of a kanji by meaning
+義兄	ぎけい;あに		1	0	brother-in-law (spouse's older brother or older sister's husband)|older stepbrother
+義姉	ぎし;あね		1	0	sister-in-law (spouse's older sister or older brother's wife)|older stepsister; older adopted sister; non-blood-related older sister
+義歯	ぎし		1	0	artificial tooth
+義手	ぎしゅ		0	0	artificial arm (hand)
+義塾	ぎじゅく		4	0	private school
+義足	ぎそく		1	0	artificial leg
+義弟	ぎてい;おとうと		1	0	brother-in-law (spouse's younger brother or younger sister's husband)
+義父	ぎふ		7	0	father-in-law|foster father|stepfather
+義憤	ぎふん		0	0	righteous indignation
+義母	ぎぼ		6	0	mother-in-law|foster mother|step mother
+義妹	ぎまい;いもうと		1	0	sister-in-law (spouse's younger sister or younger brother's wife)|younger stepsister; younger adopted sister; non-blood-related younger sister
+義務	ぎむ		7	0	duty; obligation; responsibility
+義務教育	ぎむきょういく		4	0	compulsory education
+義理	ぎり		6	0	duty; sense of duty; honor; honour|in-law; relation by marriage
+義理チョコ	ぎりチョコ		0	0	obligation chocolate; chocolate given by women to male colleagues, etc. out of obligation on Valentine's day
+蟻酸;ギ酸	ぎさん=蟻酸;ギさん=ギ酸		0	0	formic acid|formic
+議案	ぎあん		4	0	legislative bill; measure|agenda item
+議員	ぎいん		7	0	member of an assembly; member of the Diet; member of parliament; member of Congress
+議院	ぎいん		5	0	parliament; congress; diet|house (of parliament, etc.); chamber
+議会	ぎかい		7	0	congress; parliament; diet; legislative assembly
+議決	ぎけつ		7	0	resolution; decision; vote
+議決権	ぎけつけん		0	0	voting right
+議士	ぎし		0	0	councillor; councilor; legislator
+議事	ぎじ		4	0	proceedings (e.g. parliament, congress); business (of the day)
+議事堂	ぎじどう		4	0	assembly hall; parliament house; diet building; capitol
+議事録	ぎじろく		4	0	record of proceedings; minutes
+議場	ぎじょう		5	0	assembly hall; the House
+議席	ぎせき		5	0	parliamentary seat
+議題	ぎだい		7	0	topic of discussion; agenda
+議長	ぎちょう		7	0	chair; chairman; chairperson; speaker (of an assembly)
+議定	ぎてい;ぎじょう		0	0	agreement
+議論	ぎろん		7	0	argument; discussion; dispute; controversy
+虐殺	ぎゃくさつ		7	0	slaughter; massacre
+虐政	ぎゃくせい		0	0	tyranny; despotism
+虐待	ぎゃくたい		5	0	abuse; ill-treatment; maltreatment; mistreatment
+逆	ぎゃく		7	0	reverse; opposite|converse (of a hypothesis, etc.)|inverse (function)
+逆に	ぎゃくに		0	0	conversely; on the contrary
+逆ポーランド式	ぎゃくポーランドしき		0	0	reverse Polish notation; RPN
+逆境	ぎゃっきょう		6	0	adverse circumstances; adversity
+逆効果	ぎゃくこうか;ぎゃっこうか		6	0	opposite effect; adverse effect; backfiring
+逆行	ぎゃっこう;ぎゃくこう		1	0	reverse movement; retrogression; going backwards; moving in the wrong direction|retrogradation; retrogression
+逆行列	ぎゃくぎょうれつ		0	0	inverse matrix
+逆算	ぎゃくさん		1	0	counting backwards; calculating backwards|inverse operation; reverse operation
+逆襲	ぎゃくしゅう		4	0	counterattack
+逆上	ぎゃくじょう		0	0	going into a frenzy; flying into a rage
+逆数	ぎゃくすう		0	0	reciprocal; inverse number; multiplicative inverse
+逆接	ぎゃくせつ		0	0	contrastive conjunction (but, however, etc.); contradictory conjunction
+逆説	ぎゃくせつ		1	0	paradox
+逆探知	ぎゃくたんち		1	0	phone trace; detecting the source of a telephone call
+逆提案	ぎゃくていあん		0	0	counter-proposal
+逆転;逆点	ぎゃくてん		5	0	(sudden) change; reversal; turn-around; coming from behind (baseball)
+逆撫で;逆なで	さかなで;ぎゃくなで		1	0	rubbing the wrong way (e.g. a cat); irritating
+逆風	ぎゃくふう		5	0	headwind; adverse wind
+逆噴射	ぎゃくふんしゃ		0	0	reverse thrust; retrofiring
+逆戻り	ぎゃくもどり		1	0	retrogression; reversal; relapse; doubling back
+逆輸入	ぎゃくゆにゅう		4	0	reimportation; reimport; reverse import; importing back|(cultural, etc.) reverse import (e.g. California rolls being introduced in Japan)
+逆用	ぎゃくよう		0	0	abuse; misuse; taking advantage of
+逆流	ぎゃくりゅう		1	0	counter-current; adverse tide; regurgitation (of blood)
+牛	うし;ぎゅう;ウシ		7	0	cattle (Bos taurus); cow; bull; ox|beef|Chinese "Ox" constellation (one of the 28 mansions)
+牛脂	ぎゅうし		0	0	beef tallow
+牛耳る	ぎゅうじる	5	1	0	to control; to take the lead in; to have under one's thumb
+牛舎	ぎゅうしゃ		1	0	cow shed; cattle barn
+牛車	ぎゅうしゃ;ぎっしゃ;うしぐるま		1	0	ox carriage (for Heian era nobles); oxcart
+牛痘	ぎゅうとう		0	0	cow pox; vaccinia
+牛肉	ぎゅうにく		7	0	beef
+牛乳	ぎゅうにゅう		7	0	(cow's) milk
+牛乳屋	ぎゅうにゅうや		0	0	dairy; milkman
+牛馬	ぎゅうば		1	0	horses and cattle
+牛皮;牛革	ぎゅうかわ;ぎゅうひ=牛皮;うしがわ		0	0	cowhide; oxhide
+牛歩戦術	ぎゅうほせんじゅつ		0	0	snail's pace tactics; walking extremely slowly when voting in the Diet to delay proceedings; ox walk tactic
+漁獲	ぎょかく		4	0	fishing; catch; haul
+漁業	ぎょぎょう		7	0	fishing (industry)
+漁港	ぎょこう		4	0	fishing harbour; fishing harbor
+漁場	ぎょじょう;ぎょば;りょうば		4	0	fishing grounds; permitted fishing zone
+漁色	ぎょしょく		0	0	lechery; debauchery; philandering
+漁船	ぎょせん		7	0	fishing boat
+漁村	ぎょそん		6	0	fishing village
+漁夫;漁父	ぎょふ		0	0	fisherman
+漁網;魚網	ぎょもう		0	0	fishing net
+漁労;漁撈	ぎょろう		1	0	fishing; fishery
+魚介;魚貝	ぎょかい		1	0	marine products; seafood; fish and shellfish
+魚介類;魚貝類	ぎょかいるい		4	0	marine products; seafood; fish and shellfish
+魚群	ぎょぐん		1	0	school of fish
+魚精	ぎょせい		0	0	milt; fish semen
+魚拓	ぎょたく		0	0	fish print|snapshot of a web page (to preserve its contents)
+魚肉	ぎょにく		1	0	fish meat
+魚雷	ぎょらい		1	0	torpedo
+魚雷艇	ぎょらいてい		0	0	torpedo boat
+魚類	ぎょるい		4	0	fish; fishes
+蕎麦	そば;そばむぎ;そまむぎ		6	1	buckwheat (Fagopyrum esculentum)|soba; Japanese buckwheat noodles
+蕎麦殻;そば殻	そばがら		0	1	buckwheat chaff
+仰臥	ぎょうが		0	0	lying on one's back; lying face upward; lying supine
+仰角	ぎょうかく		0	0	angle of elevation
+仰山	ぎょうさん		0	0	a lot; plenty; abundant; great many|exaggerated; grandiose
+仰視	ぎょうし		0	0	looking up to; revering
+仰天	ぎょうてん		1	0	being amazed; being horrified; being taken aback
+仰望	ぎょうぼう		0	0	look to (for help); look up to; reverence
+凝塊	ぎょうかい		0	0	clot
+凝議	ぎょうぎ		0	0	deliberation; consultation
+凝結	ぎょうけつ		0	0	coagulation; freezing; solidification; curdling
+凝血	ぎょうけつ		0	0	blood clot; curdle
+凝固	ぎょうこ		4	0	coagulation; freezing; solidification
+凝固点	ぎょうこてん		0	0	hardening point; freezing point; congealing point
+凝脂	ぎょうし		0	0	solidified oil
+凝視	ぎょうし		1	0	stare; gaze; fixation
+凝集;凝聚	ぎょうしゅう		1	0	agglomeration; clumping together|cohesion (of ions, etc.)|flocculation (of colloidal particles)|agglutination
+凝集力	ぎょうしゅうりょく		0	0	cohesive power
+凝縮	ぎょうしゅく		4	0	condensation (of ideas, emotions, etc.)|condensation (of a vapour or gas)
+凝然として	ぎょうぜんとして		0	0	quietly; without the slightest movement
+凝滞	ぎょうたい		0	0	delay
+凝着	ぎょうちゃく		0	0	adhesion
+凝着力	ぎょうちゃくりょく		0	0	adhesion
+凝乳	ぎょうにゅう		0	0	curd; curds; curdled milk
+凝念	ぎょうねん		0	0	concentration of thought
+凝望	ぎょうぼう		0	0	looking intently
+凝立	ぎょうりつ		0	0	standing absolutely still
+暁星	ぎょうせい		1	0	morning star; Venus; rarity
+暁天	ぎょうてん		0	0	dawn
+業界	ぎょうかい		7	0	business world; business circles; (the) industry
+業界アナリスト	ぎょうかいアナリスト		0	0	industry analyst
+業界紙	ぎょうかいし		1	0	trade journal
+業界初	ぎょうかいはつ		0	0	the industry's first ...
+業界団体	ぎょうかいだんたい		0	0	industry group
+業界動向	ぎょうかいどうこう		0	0	industry trend
+業者	ぎょうしゃ		7	0	trader; dealer; businessman; vendor|fellow trader; people in the same trade
+業種	ぎょうしゅ		5	0	type of industry
+業績	ぎょうせき		7	0	achievement; performance; results; work
+業績悪化	ぎょうせきあっか		0	0	downturn
+業態	ぎょうたい		0	0	business conditions|business category; line of business
+業務	ぎょうむ		5	0	business; affairs; duties; work
+業務提携	ぎょうむていけい		0	0	business partnership
+玉砕;玉摧	ぎょくさい		1	0	honourable defeat; honorable defeat; honourable death; honorable death|trying but being utterly beaten; being completely rejected when professing one's love
+玉璽	ぎょくじ		0	0	sovereign's seal
+玉石	ぎょくせき		0	0	gems and stones; wheat and chaff; wheat and tares; good and bad
+玉石混淆;玉石混交	ぎょくせきこんこう		0	0	mixture of wheat and chaff; mixture of the good and bad; jumble of wheat and tares
+玉門	ぎょくもん		0	0	beautifully decorated gate|female genitalia
+玉露	ぎょくろ		1	0	high-quality green tea|jewel-like dewdrop
+吟詠	ぎんえい		0	0	recitation (of a Chinese or Japanese poem); chanting; singing|composition (of a Chinese or Japanese poem); composed poem
+吟唱;吟誦	ぎんしょう		0	0	recital; recitation; chant(ing)
+吟味	ぎんみ		6	0	close examination; careful investigation; close inspection; careful selection|investigation of a crime; inquiry into someone's guilt|winner (of the most rounds, i.e. a full game)
+吟遊詩人	ぎんゆうしじん		1	0	troubadour; minstrel
+銀メダル	ぎんメダル		0	0	silver medal
+銀河	ぎんが		6	0	Milky Way|galaxy
+銀貨	ぎんか		1	0	silver coin
+銀漢	ぎんかん		0	0	Milky Way
+銀器	ぎんき		0	0	silver utensil; silverware
+銀狐	ぎんぎつね		0	0	silver fox
+銀行	ぎんこう		7	0	bank; banking institution
+銀行員	ぎんこういん		0	0	bank employee; bank staff member; bank clerk
+銀行系カード	ぎんこうけいカード		0	0	bank issued credit card
+銀婚式	ぎんこんしき		0	0	silver wedding (anniversary)
+銀座	ぎんざ		5	0	Ginza (shopping district in Tokyo)|(Edo period) silver mint
+銀山	ぎんざん		0	0	silver mine
+銀紙	ぎんがみ		5	0	aluminum foil; aluminium foil; tinfoil; silver paper|silver-colored paper
+銀色	ぎんいろ		4	0	silver (color, colour)
+銀杯;銀盃	ぎんぱい		1	0	silver cup
+銀盤	ぎんばん		1	0	skating rink; ice surface|silver plate
+銀幕	ぎんまく		1	0	(projection) screen|the silver screen; the film world; movies
+形相	ぎょうそう		1	0	look (esp. an angry or upset look); expression
+迎え	むかえ		6	0	meeting; greeting; welcome
+迎える;邀える	むかえる	1	6	0	to go out to meet|to receive; to welcome; to greet; to salute|to accept (e.g. as a member of a group or family)|to call for; to summon; to invite|to approach (a certain time, a point in one's life, etc.)
+迎え撃つ;邀え撃つ	むかえうつ	5	1	0	to meet (the enemy) and attack; to engage (the approaching enemy); to confront; to intercept
+迎え酒	むかえざけ		0	0	hair of the dog; morning drink to get rid of a hangover
+迎え入れる	むかえいれる	1	1	0	to show in; to usher in
+迎撃	げいげき		4	0	intercept; interception; counter-attack
+迎撃機	げいげきき		0	0	interceptor; interceptor aircraft
+迎合	げいごう		1	0	ingratiation; pandering; catering (to); going along with (someone or something)
+迎賓館	げいひんかん		5	0	reception hall (esp. for visiting state dignitaries); guest house|State Guest House (esp. Akasaka palace, also guest house in Kyoto)
+ヲコト点;乎古止点;乎己止点;遠古登点	ヲコトてん=ヲコト点;をことてん=乎古止点,乎己止点,遠古登点;おことてん=乎古止点,乎己止点,遠古登点		0	0	marks to aid in reading Chinese classics
+虎	とら;トラ		7	0	tiger (Panthera tigris)|drunkard; drunk; sot
+虎の巻	とらのまき		0	0	book of (trade) secrets; secrets|study guide (to supplement a textbook); crib; key
+虎燕拳	こえんけん		0	0	Tiger Swallow Fist
+虎刈り;虎刈;とら刈り;虎苅り;虎苅	とらがり		0	0	unevenly cropped (hair); badly cropped
+虎巻	とらかん		0	0	crib notes; key (to a diagram)
+虎魚;鰧	おこぜ		0	0	stingfish; scorpion fish; stonefish
+虎穴	こけつ		0	0	jaws of death; dangerous place; tiger's den
+虎口	ここう		0	0	tiger's den; jaws of death; dangerous place
+虎狩り;虎狩	とらがり		0	0	tiger hunt
+トラ猫;虎猫;とら猫	トラねこ=トラ猫;とらねこ=虎猫,とら猫;トラネコ		0	0	tabby cat; tiger cat; striped cat
+虎斑	とらふ		0	0	tiger stripes
+御意	ぎょい		0	0	your will; your pleasure; your wish|certainly; as you say; you are quite right
+御苑	ぎょえん		4	0	imperial garden
+御璽	ぎょじ		0	0	imperial seal; privy seal
+御物	ぎょぶつ		0	0	Imperial treasures
+行	ぎょう		7	0	line (of text); row; verse|carya (austerities)|samskara (formations)|semi-cursive style (of writing Chinese characters); running style
+行の先頭	ぎょうのせんとう		0	0	beginning of line
+行の末尾	ぎょうのまつび		0	0	end of line
+行ベクトル	ぎょうベクトル		0	0	row vector
+行革	ぎょうかく		5	0	administrative reform
+行間	ぎょうかん		1	0	line-spacing in text; between the lines
+行儀	ぎょうぎ		6	0	manners; behavior; behaviour
+行司	ぎょうじ		4	0	referee (in sumo)
+行事	ぎょうじ		7	0	event; function
+行者	ぎょうじゃ		1	0	ascetic; pilgrim; devotee
+行殊	ぎょうじょ		0	0	event
+行書	ぎょうしょ		1	0	semi-cursive style (of writing Chinese characters); running style
+行商	ぎょうしょう		1	0	monger; peddling
+行数	ぎょうすう		0	0	number of lines; linage
+行政	ぎょうせい		7	0	administration; governance; the authorities; authority
+行政改革	ぎょうせいかいかく		0	0	administrative reform
+行政官	ぎょうせいかん		1	0	executive officer; administrative official
+行政区	ぎょうせいく		0	0	administrative district; ward
+行政区画	ぎょうせいくかく		0	0	administrative district
+行政府	ぎょうせいふ		0	0	the government; Administration
+行頭	ぎょうとう		0	0	beginning of a line (of writing)
+行列	ぎょうれつ		7	0	line; queue; procession; parade|matrix
+行列式	ぎょうれつしき		0	0	determinant
+際	きわ;ぎわ		0	0	edge; brink; verge; side|time; moment of
+山羊;野羊	やぎ;ヤギ		0	1	goat
+収まる;納まる	おさまる	5	6	0	to fit into (a box, frame, category, etc.); to be contained within; to fall within (e.g. a budget)|to settle down (into); to be installed (in one's rightful place); to be returned (to one's original position)|to settle into (one's position); to take up (a post); to occupy (a role)|to be delivered; to be paid (e.g. taxes)|to be settled (dispute, conflict, etc.); to be sorted; to subside (e.g. wind); to calm down
+収益	しゅうえき		5	0	earnings; proceeds; returns; revenue
+収穫	しゅうかく		7	0	harvest; crop; ingathering|fruits (of one's labors); gain; result; returns
+収穫感謝祭	しゅうかくかんしゃさい		0	0	Thanksgiving Day; harvest festival
+収穫期	しゅうかくき		0	0	harvest time
+収穫高	しゅうかくだか		0	0	crop; income
+収穫時	しゅうかくじ		0	0	time of harvest
+収穫物	しゅうかくぶつ		0	0	harvest; crop; yield
+収穫予想	しゅうかくよそう		0	0	crop estimate
+収監	しゅうかん		1	0	imprisonment
+収監状	しゅうかんじょう		0	0	commitment warrant
+収監力	しゅうかんりょく		0	0	cell capacity
+収金	しゅうきん		0	0	collecting; collections
+収差	しゅうさ		0	0	aberration
+収載	しゅうさい		0	0	listing
+収支	しゅうし		7	0	income and expenditure
+収受	しゅうじゅ		1	0	reception; receiving
+収拾	しゅうしゅう		7	0	control; bringing under control; settling (a matter); putting in order
+収縮	しゅうしゅく		4	0	deflation; contraction; shrinking; constriction
+収縮期血圧	しゅうしゅくきけつあつ		0	0	systolic blood pressure
+収税	しゅうぜい		0	0	tax collection; taxation
+収税官	しゅうぜいかん		0	0	revenue officer
+収税所	しゅうぜいしょ		0	0	tax-collection office
+収税人	しゅうぜいにん		0	0	tax collector
+収税吏	しゅうぜいり		0	0	tax collector
+収蔵	しゅうぞう		1	0	garnering; collection
+収束	しゅうそく		1	0	conclusion; resolution; firming up (plans, etc.); coming together|gathering and bundling|convergence|focusing (e.g. light); convergence
+収奪	しゅうだつ		1	0	plundering; exploitation
+収着	しゅうちゃく		0	0	sorption
+収得	しゅうとく		1	0	acquiring; obtaining; receiving
+収入	しゅうにゅう		7	0	income; receipts; revenue
+収入印紙	しゅうにゅういんし		1	0	revenue stamp
+収入源	しゅうにゅうげん		0	0	source of income
+収入役	しゅうにゅうやく		1	0	government treasurer
+収納	しゅうのう		4	0	storage; putting or stowing away|receipt (of funds, payment, etc.)|harvesting
+収納額	しゅうのうがく		0	0	amount received
+収納係り	しゅうのうかかり		0	0	receiving teller
+収没	しゅうぼつ		0	0	confiscation of possessions
+収繭	しゅうけん		0	0	cocoon crop
+収容	しゅうよう		7	0	accommodation; reception; housing|seating|custody (e.g. awaiting deportation); internment|admission; hospitalization|entering (e.g. in dictionary)
+収容患者	しゅうようかんじゃ		0	0	in-patients
+収容者	しゅうようしゃ		0	0	(prison) inmate; detainee; internee|in-patient (hospital); resident (institution)
+収容所	しゅうようじょ		5	0	internment camp; detention facility; POW camp; refugee camp
+収容設備	しゅうようせつび		0	0	accommodations
+収容能力	しゅうようのうりょく		0	0	capacity; accommodation
+収容力	しゅうようりょく		0	0	capacity; accommodation
+収用	しゅうよう		4	0	expropriation; seizure
+収率	しゅうりつ		0	0	yield
+収量	しゅうりょう		4	0	yield; size of harvest
+収録;集録;輯録	しゅうろく		5	0	compilation; editing|recording
+収賄	しゅうわい		5	0	accepting bribes; corruption; graft
+収斂;収れん	しゅうれん		1	0	astringency; constriction; contraction|collecting (e.g. opinions); putting together; summarizing|extraction (of taxes)|convergence (of light)|convergence
+冗談;戯談;串戯;串戲	じょうだん;ぎだん=戯談;げだん=戯談		7	0	jest; joke; funny story
+城	しろ		7	0	castle
+城下	じょうか		1	0	land near a castle|castle town
+城下町	じょうかまち		1	0	castle town; city in Japan that developed around the castle of a feudal lord
+城郭;城廓	じょうかく		1	0	fortress; castle; citadel; enclosure
+城主	じょうしゅ		1	0	lord of a castle
+城代	じょうだい		0	0	chamberlain; castle keeper
+城壁	じょうへき		1	0	rampart; castle walls
+城門	じょうもん		0	0	castle gate
+慎み;謹み;慎しみ;虔み;虔しみ	つつしみ		1	0	modesty; self-control; discretion
+慎み深い;虔み深い	つつしみぶかい	i	0	0	discreet; modest; cautious
+慎重	しんちょう		7	0	careful; cautious; prudent; discreet
+腎臓	じんぞう		4	0	kidney
+腎不全	じんふぜん		1	0	kidney failure; renal failure
+雀斑;蕎麦滓	そばかす;ソバカス		0	1	freckles|buckwheat chaff
+石斑魚;鯎	うぐい;ウグイ		0	1	Japanese dace (Tribolodon hakonensis)
+煎	せん		0	0	infusing (tea); infusion
+煎じる	せんじる	1	0	0	to boil; to decoct; to infuse
+煎じ詰める	せんじつめる	1	0	0	to boil down; to condense
+煎じ詰めると	せんじつめると		0	0	after all; in the end; in short
+煎じ出す	せんじだす	5	0	0	to extract by broiling; to prepare an infusion of; to decoct
+煎じ薬	せんじぐすり		0	0	(medical) decoction; infusion
+煎じ立て	せんじたて		0	0	freshly-drawn (tea)
+煎りつく	いりつく	5	0	0	to be scorched; to boil down
+炒りつける;煎りつける;炒り付ける;煎り付ける	いりつける	1	0	0	to parch; to roast; to broil; to scorch
+煎り立て	いりたて		0	0	freshly parched
+炒る;煎る;熬る	いる	5	1	0	to roast; to parch; to toast; to boil down
+炒り卵;煎り卵;いり卵;炒り玉子;いり玉子;煎り玉子	いりたまご		0	0	scrambled eggs
+煎剤	せんざい		0	0	decoction
+煎茶	せんちゃ		1	0	green tea; green leaf tea; non-powdered tea (as opposed to matcha)|medium-grade green tea
+煎り豆腐;炒り豆腐;煎豆腐	いりどうふ		0	0	boiled and seasoned tofu
+煎鍋	いりなべ		0	0	roasting pan
+煎餅	せんべい		5	1	rice cracker; senbei; Japanese cracker; rice cookie
+煎餅布団;煎餅蒲団	せんべいぶとん		0	0	thin bedding; hard bed; bedding worn flat and hard by usage
+煎薬	せんやく		0	0	(medical) decoction; infusion
+糎;珊	サンチ		0	1	centimeter (esp. of cannon caliber, etc.)
+胎教	たいきょう		1	0	prenatal care; antenatal training
+胎児;胎仔	たいじ		5	0	fetus; foetus; embryo; unborn child
+胎生	たいせい		0	0	viviparity|viviparous; zoogonous; live-bearing
+胎動	たいどう		1	0	quickening; foetal (fetal) movement; fomenting (trouble)
+胎内	たいない		1	0	interior of the womb (of a pregnant woman); interior of the uterus|interior of a Buddhistic statue
+胎盤	たいばん		1	0	placenta; afterbirth
+嘆き;歎き	なげき		6	0	grief; lamentation
+嘆く;歎く	なげく	5	5	0	to lament; to grieve; to regret|to deplore
+嘆願;歎願	たんがん		1	0	entreaty; appeal; petition
+嘆声;歎声	たんせい		0	0	sigh (of admiration or lamentation)
+嘆息;歎息	たんそく		1	0	sigh (of grief, disappointment, etc.); grieving; lamenting; deploring
+酎	ちゅう		0	0	shōchū
+酎ハイ	ちゅうハイ;チューハイ;チュウハイ		3	1	shōchū highball; cocktail of shōchū with tonic water
+低い	ひくい	i	6	0	low (rank, degree, value, content, quality, etc.)|low (position); close to the ground|short (height)|deep (voice); in a low key; low (volume)
+低まる	ひくまる	5	0	0	to lower; to be lowered
+低める	ひくめる	1	5	0	to lower; to be lowered
+低圧	ていあつ		1	0	low pressure; low voltage
+低位	ていい		1	0	lower position
+低雲	ていうん		0	0	low-hanging clouds
+低音部記号	ていおんぶきごう		0	0	bass clef
+低下	ていか		7	0	fall; decline; lowering; deterioration
+低価	ていか		0	0	low price
+低価格	ていかかく		5	0	low price
+低価格化	ていかかくか		0	0	price reduction
+低回;低徊	ていかい		0	0	going about immersed or absorbed; pacing back and forth meditatively; being deep in thought
+低開発国	ていかいはつこく		0	0	undeveloped country; third world country
+低学年	ていがくねん		4	0	lower grades of primary school (first, second, and sometimes third grades)
+低額	ていがく		1	0	small amount (of money); small sum
+低気圧	ていきあつ		6	0	low (atmospheric) pressure; low-pressure system; depression; cyclone|bad temper; foul mood; tense situation
+低丘陵	ていきゅうりょう		0	0	low hills
+低級	ていきゅう		0	0	low grade; vulgar; low class; cheap
+低教会	ていきょうかい		0	0	the Low Church
+低金利	ていきんり		0	0	low interest
+低吟	ていぎん		0	0	hum; singing in a low voice
+低空	ていくう		1	0	low altitude; low sky
+低空飛行	ていくうひこう		1	0	low-altitude flying
+低血圧	ていけつあつ		1	0	low blood pressure
+低減	ていげん		4	0	decrease; reduction; fall; depreciation
+低語	ていご		0	0	whispering; murmuring; talking in a low voice
+低資	ていし		0	0	low-interest funds
+低湿	ていしつ		0	0	low and damp
+低周波	ていしゅうは		1	0	low frequency
+低順位	ていじゅんい		0	0	low priority
+低所得	ていしょとく		0	0	low income
+低唱	ていしょう		0	0	hum; singing softly
+低障碍	ていしょうがい		0	0	low hurdles
+低水準	ていすいじゅん		4	0	substandard; low-level
+低性能	ていせいのう		0	0	low efficiency
+低成長	ていせいちょう		0	0	low (economic) growth
+低声	ていせい		0	0	low voice; whisper
+低層	ていそう		0	0	low-rise (architecture)|low-level; low-class
+低速	ていそく		1	0	low speed; slow speed
+低俗	ていぞく		1	0	vulgar; lowbrow; coarse
+低地	ていち		1	0	depression; lowlands; low ground; bottom land
+低置	ていち		0	0	low (toilet tank)
+低潮	ていちょう		0	0	low tide; low water
+低調	ていちょう		4	0	inactive; slow; sluggish; slack
+低賃金	ていちんぎん		0	0	low wages
+低電位	ていでんい		0	0	low voltage
+低度	ていど		0	0	low degree; low grade; low class
+低頭	ていとう		0	0	low bow
+低頭平身	ていとうへいしん		0	0	prostrating oneself
+低能;低脳	ていのう		0	0	low intelligence; feeble-mindedness; imbecility
+低能児;低脳児	ていのうじ		0	0	feeble-minded child; poor scholar
+低能者;低脳者	ていのうしゃ		0	0	imbecile; moron
+低頻度	ていひんど		0	0	low frequency
+低物価	ていぶっか		0	0	low prices
+低密	ていみつ		0	0	low density
+低迷	ていめい		5	0	hanging low (over); hovering around (price level); low hanging (e.g. clouds); sluggish (e.g. economy)
+低木	ていぼく		1	0	shrub; shrubbery
+低目	ひくめ		0	0	low ball
+低翼	ていよく		0	0	low-wing
+低落	ていらく		4	0	fall; decline; slump
+低利	ていり		4	0	low interest rate
+低利金	ていりきん		0	0	low-interest money
+低利金融	ていりきんゆう		0	0	low-interest credit
+低利資金	ていりしきん		0	0	low-interest funds
+低率	ていりつ		1	0	low rate
+低劣	ていれつ		0	0	low grade; inferiority; coarseness; vulgarity
+低廉	ていれん		1	0	cheap; inexpensive
+兎;兔;菟	うさぎ;う=兎;ウサギ		6	1	rabbit; hare; coney; cony
+兎にも角にも	とにもかくにも		0	1	anyhow; anyway; somehow or other; generally speaking
+兎に角	とにかく		5	1	anyhow; at any rate; anyway; somehow or other
+兎の毛	うのけ		0	0	just a hair
+兎も角	ともかく		5	1	anyhow; anyway; somehow or other; generally speaking|apart from ...; setting ... aside
+兎も角も	ともかくも		0	1	anyhow; anyway; somehow or other; generally speaking
+兎もあれ;とも有れ;兎も有れ	ともあれ		3	1	anyhow; in any case
+兎や角	とやかく		0	1	anyhow; anyway; somehow or other; generally speaking
+兎角;左右	とかく		5	1	(doing) various things; (doing) this and that|being apt to; being prone to; tending to|at any rate; anyhow; anyway|all sorts of (negative things); various|things that do not exist; rabbit horns
+兎結び	うさぎむすび		0	0	loop knot
+兎耳	うさぎみみ		0	0	long ears; gossiper
+兎狩り	うさぎがり		0	0	rabbit hunting
+兎肉	とにく		0	0	rabbit meat
+兎馬;驢	うさぎうま;ろ=驢		0	0	donkey
+兎網	うさぎあみ		0	0	rabbit-catching net
+鈍間;野呂間;野呂松	のろま;ノロマ		5	1	blockhead; dunce; dimwit; dolt
+反比;逆比	はんぴ=反比;ぎゃくひ=逆比		0	0	inverse ratio
+氾濫;汎濫;はん濫;氾らん	はんらん;ハンラン		6	0	overflowing; flood; inundation; deluge|oversupply; plethora
+汎関数	はんかんすう		0	0	functional
+汎神論	はんしんろん		0	0	pantheism
+汎用	はんよう		4	0	generic; general purpose; all-purpose
+汎用機	はんようき		0	0	general-purpose machine|general-purpose computer
+瓶;壜;罎	びん;ビン		7	0	bottle; jar; decanter; flagon
+糞;屎	くそ;クソ		3	1	damn; damn it; shit; crap|feces; excrement; dung|damn; damned; blasted; stupid|very; extremely; really|terrible; awful; shit; crap
+壁蝨;蜱;蟎	だに;ダニ		0	1	tick (Acari spp.); mite
+毎	ごと		5	1	each; every
+毎	まい		4	0	every (usu. with events, e.g. every weekend); each
+毎に	ごとに		5	1	one by one; each; every; at intervals of
+毎回	まいかい		5	0	every time; each round
+毎時	まいじ		1	0	every hour; hourly
+毎週	まいしゅう		7	0	every week
+毎朝	まいあさ;まいちょう		7	0	every morning
+毎度	まいど		6	0	each time; always; often|thank you for your continued patronage
+毎日	まいにち		7	0	every day
+毎晩	まいばん		6	0	every night
+毎秒	まいびょう		1	0	every second
+野;埜	の;や;ぬ		7	0	plain; field|hidden (structural) member|wild|lacking a political post
+野猿	やえん		0	0	wild monkey
+野外	やがい		7	0	outdoors; outside; open air|fields; outskirts; suburbs
+野外劇	やがいげき		1	0	pageant
+野外撮影	やがいさつえい		0	0	outdoor photography
+野球	やきゅう		7	0	baseball
+野球場	やきゅうじょう		0	0	baseball ground; baseball stadium
+野球部	やきゅうぶ		3	0	baseball club (at a university, corporation, etc.); baseball team
+野牛	やぎゅう		0	0	buffalo
+野鶏	やけい		0	0	fowl
+野犬	やけん		1	0	stray dog; ownerless dog
+野原	のはら		6	0	field; plain; prairie; moor
+野菜	やさい		7	0	vegetable
+野菜畑	やさいばたけ		0	0	field of vegetables; market garden; truck garden; vegetable garden
+野次;弥次	やじ;ヤジ		0	1	hooting; jeering; heckling
+野次る;弥次る	やじる;ヤジる	5	0	0	to jeer (at); to hoot; to boo; to catcall
+野趣	やしゅ		0	0	rural beauty; rusticity; rustic beauty
+野獣	やじゅう		1	0	wild beast; wild animal; brute
+野心	やしん		6	0	ambition; aspiration|sinister designs; treachery
+野心家	やしんか		0	0	ambitious person
+野人	やじん		1	0	rustic; country bumpkin; countryfolk|ruffian; unrefined person|non-politician; non-government person; civilian|Yeren; legendary mountain-dwelling hominid (similar to a sasquatch, yeti, etc.) of China's Hubei province
+野性	やせい		6	0	wildness (plants, animals, etc.); uncouth; rough; unpolished
+野生	やせい		5	0	wild; growing wild; living in the wild
+野生動物	やせいどうぶつ		0	0	wild animal
+野生動物保護団体	やせいどうぶつほごだんたい		0	0	wildlife protection organization (organisation)
+野戦	やせん		1	0	field battle; field operations; open battle|battlefield; battlefront
+野戦特科	やせんとっか		0	0	field artillery
+野戦病院	やせんびょういん		0	0	field hospital
+野戦砲兵	やせんほうへい		0	0	field artillery
+野ねずみ;野鼠	のねずみ;ノネズミ		0	1	field mouse; meadow mouse
+野草	のぐさ;やそう		1	0	wild grasses; field grass; wildflowers
+野鳥	やちょう		5	0	wild bird
+野党	やとう		7	0	opposition party; political opposition; opposition
+野蛮	やばん		6	0	savage; barbarous; barbaric; uncivilized
+野蛮人	やばんじん		0	0	barbarian; savage
+野卑;野鄙	やひ		0	0	vulgar; mean; base; coarse
+野暮	やぼ;ヤボ		5	0	boorish; unsophisticated; unrefined; uncouth
+野放し	のばなし		4	0	pasturing; letting (an animal) run loose|letting (someone) do as they please; leaving (something) to take its own course; letting (an issue) go unchecked; leaving uncontrolled
+野放図;野放途	のほうず		1	0	unregulated; unruly; wild; unbridled
+野望	やぼう		4	0	ambition; aspiration
+野良	のら		1	0	field; farm|rural; agricultural|stray (e.g. dog, cat)|unauthorised (esp. smartphone application)
+野良犬	のらいぬ		1	0	stray dog
+野良仕事	のらしごと		0	0	farm work; field labour; field labor
+野良猫;のら猫	のらねこ		1	0	stray cat; alley cat
+野郎	やろう		1	0	guy; fellow; chap; buddy|bastard; asshole; arsehole; son of a bitch
+野ばら;野バラ;野薔薇	のばら=野ばら,野薔薇;のバラ=野バラ;ノバラ		0	1	wild rose; briar|multiflora rose (Rosa multiflora); baby rose; Japanese rose
+李;酸桃	すもも;スモモ		0	1	Japanese plum (Prunus salicina); Chinese plum
+李下に冠を正さず;李下に冠を整さず	りかにかんむりをたださず		0	0	leave no room for scandal; don't do anything that can be misinterpreted; don't straighten your cap under a plum tree (because when you raise your hands it might look as if you're trying to steal the plums)
+郎党;郎等	ろうどう;ろうとう		0	0	vassals; retainers; followers
+湾曲;彎曲;弯曲;わん曲	わんきょく		1	0	curve; bend; crook
+湾入;彎入	わんにゅう		0	0	embayment; gulf; indentation
+俎	そ		0	0	altar of sacrifice
+俎上	そじょう		0	0	on the chopping board
+僥倖	ぎょうこう		0	0	fortuitous; luck; windfall; godsend
+噎せる;咽せる	むせる	1	0	1	to choke; to be choked by; to be stifled by
+むせ返る;噎せ返る;咽せ返る	むせかえる	5	0	0	to choke; to be choked (by)|to sob convulsively
+し尿;屎尿	しにょう		0	0	excreta; raw sewage; human waste; night soil
+彎月	わんげつ		0	0	crescent
+彎月状	わんげつじょう		0	0	crescent shape
+桎梏	しっこく		0	0	bonds; fetters
+炒り子;熬り子;煎り子;炒子	いりこ		0	0	small dried sardine
+艤装	ぎそう		0	0	outfitting (of a ship); rigging; (ship's) outfit; fittings
+蒟蒻;菎蒻	こんにゃく;コンニャク		0	1	konnyaku (Amorphophallus konjac); konjac; devil's tongue|konnyaku jelly; konjac jelly; devil's tongue jelly
+ぎょう虫;蟯虫;ギョウ虫	ぎょうちゅう=ぎょう虫,蟯虫;ギョウちゅう=ギョウ虫;ギョウチュウ		0	0	pinworm (Enterobius vermicularis); threadworm
+さそり座;蠍座;サソリ座;蝎座	さそりざ=さそり座,蠍座,蝎座;サソリざ=サソリ座		0	0	Scorpio (constellation); the Scorpion
+譎詐	きっさ;けっさ		0	0	falsehood; fabrication; dissimulation
+豎子;孺子;竪子	じゅし		0	0	child; young lad|stripling; greenhorn; inexperienced person
+齎す;齎らす	もたらす	5	5	1	to bring; to take; to bring about
+轗軻;坎軻;坎坷	かんか		0	0	separation from the world
+餃子	ギョーザ;ぎょうざ;ギョウザ;チャオズ		6	0	gyoza; pot sticker; crescent-shaped pan-fried dumplings stuffed with minced pork and vegetables
+驍将	ぎょうしょう		0	0	veteran general; leader
+黎明	れいめい		1	0	daybreak; dawn; gray of the morning (grey)|dawn (of a new age)
+過ぎ行く;過ぎゆく;過行く	すぎゆく;すぎいく=過ぎ行く,過行く	5	0	0	to pass; to go past
+顎骨;あご骨	がっこつ=顎骨;がくこつ=顎骨;あごぼね		0	0	jawbone; mandible
+偽札;贋札;にせ札	にせさつ;がんさつ=贋札;ぎさつ=偽札;にせふだ		0	0	counterfeit paper money|forged document
+偽君子	ぎくんし;にせくんし		0	0	hypocrite; snob
+偽物;贋物;ニセ物;にせ物	にせもの=偽物,贋物,にせ物;にせもん=偽物,贋物,にせ物;がんぶつ=贋物;ぎぶつ=偽物;ニセもの=ニセ物;ニセもん=ニセ物;ニセモノ;ニセモン		6	0	spurious article; forgery; counterfeit; imitation
+戯作	げさく;ぎさく		0	0	cheap literature; writing for amusement|light literature popular in the late Edo period
+逆三角形	ぎゃくさんかくけい;ぎゃくさんかっけい		0	0	inverted triangle
+兎欠;兎唇;兎脣;兎口;欠唇;三つ口	いぐち=兎欠,兎唇,兎脣,欠唇;としん=兎唇,兎脣;みつくち=兎唇,兎口,三つ口;とけつ=兎欠		0	0	harelip; cleft lip
+毎月	まいつき;まいげつ		7	0	every month; each month; monthly
+毎年	まいとし;まいねん		7	0	every year; yearly; annually
+英才;穎才;鋭才	えいさい		1	0	genius; brilliance; unusual talent|gifted person; person of unusual talent
+収める;納める	おさめる	1	6	0	to dedicate; to make an offering; to pay (fees)|to supply|to store|to finish; to bring to a close|to restore (something to its place)
+貝割;貝割り;卵割り;卵割;穎割り;穎割	かいわり		0	0	radish sprout
+過酷;苛酷	かこく		5	0	severe; harsh; hard; cruel
+儀刑;儀型;儀形	ぎけい		0	0	model; pattern; copy
+技芸	ぎげい		0	0	arts; crafts; handicrafts
+伎芸	ぎげい		0	0	performing art; technique (in a performing art)
+疑似;擬似	ぎじ		4	0	pseudo; quasi; false; para-|suspected (case, e.g. of disease)
+偽装;擬装	ぎそう		6	0	camouflage; disguise|pretense; feigning; masquerade
+仰々しい;仰仰しい	ぎょうぎょうしい	i	0	0	exaggerated; bombastic; highly colored; highly coloured
+御者;馭者	ぎょしゃ		1	0	coachman; driver; cabman; postilion
+虎視眈々;虎視眈眈	こしたんたん		0	0	(watching) vigilantly for an opportunity to prey upon; with an eagle eye
+収集;蒐集;拾集;蒐輯	しゅうしゅう		7	0	collecting; accumulating; gathering|collection (of art, stamps, insects, etc.)|garbage collection; waste collection
+収覧;収攬	しゅうらん		0	0	grasping; winning over
+銀;白銀;白金	ぎん=銀;しろがね;しろかね		7	0	silver (Ag)|silver coin; money|silver medal|silver colour; silver color|bank
+慎む;謹む;虔む	つつしむ	5	6	0	to be careful; to be discreet|to do in moderation; to refrain (from overdoing); to abstain|to be reverent|to be purified; to be chaste
+毎々;毎毎	まいまい		0	0	each time; frequently; always
+まな板;俎板;真魚板;俎;爼	まないた		5	0	chopping board; cutting board
+低温	ていおん		6	0	low temperature
+低音	ていおん		6	0	low tone; bass; low voice
+義太夫節	ぎだゆうぶし		0	0	gidayū ballad drama (narrative accompanied by a shamisen used in the bunraku puppet theater)
+御遊	ぎょゆう		0	0	music playing in imperial court
+行住坐臥;行住座臥	ぎょうじゅうざが		0	0	daily life; daily routine; while awake or asleep; at all times
+嘆じる;歎じる	たんじる	1	0	0	to grieve; to lament; to deplore|to admire; to sigh in admiration
+嘆ずる;歎ずる	たんずる	1	0	0	to grieve; to lament; to deplore|to admire; to sigh in admiration
+誼;誼み;好;好み	よしみ;ぎ=誼;よしび=誼,好		0	1	friendship; friendly relations; connection; relation
+蕎麦屋;そば屋	そばや		5	0	soba restaurant
+技官	ぎかん		1	0	technical official; technical officer
+犠飛	ぎひ		5	0	sacrifice fly
+義太夫	ぎだゆう		4	0	gidayū (type of reciting used in the puppet theater)
+義務付け	ぎむづけ		4	0	obligation
+義務付ける;義務づける	ぎむづける	1	1	0	to obligate; to make compulsory; to require; to mandate
+義勇	ぎゆう		4	0	heroism; loyalty and courage
+議院運営委員会	ぎいんうんえいいいんかい		4	0	Committee on Rules and Administration (Diet); House Steering Committee; Standing Committee for House Management
+議会政治	ぎかいせいじ		1	0	parliamentarism; parliamentary government
+議定書	ぎていしょ		4	0	protocol
+逆転勝ち	ぎゃくてんがち		5	0	winning after defeat seems certain; coming from behind to win
+牛歩	ぎゅうほ		5	0	snail's pace; slow progress
+	ぎっちょ		0	0	left-handed
+城塞;城砦	じょうさい		0	0	fortress; stronghold; citadel
+擬古典的	ぎこてんてき		0	0	pseudoclassic
+穎脱	えいだつ		0	0	gaining recognition; rising above one's fellows
+議了	ぎりょう		0	0	finishing discussion; closing a debate
+牛飲馬食	ぎゅういんばしょく		0	0	heavy eating and drinking; gorging and swilling; drinking like a cow and eating like a horse
+嘆美;歎美	たんび		0	0	admiration; adoration; extolling
+銀着せ	ぎんきせ		0	0	silver-plated
+穎果	えいか		0	0	caryopsis
+岐阜	ぎふ		5	0	Gifu (city, prefecture)
+義人	ぎじん		0	0	selfless (pious, righteous) man
+銀鼠;銀ねず	ぎんねず		0	0	silver gray; silver grey
+銀髪	ぎんぱつ		0	0	silver hair; gray hair; grey hair
+銀鈴	ぎんれい		0	0	silver bell
+逆徒	ぎゃくと		0	0	rebel; traitor
+行啓	ぎょうけい		0	0	attendance (of the Empress)
+行幸	ぎょうこう;みゆき;ぎょうごう		0	0	imperial visit
+魚竜	ぎょりゅう		0	0	ichthyosaur
+汎論	はんろん		0	0	general remarks; outline
+玉座	ぎょくざ		0	0	throne
+漁民	ぎょみん		4	0	fishermen
+行政機関	ぎょうせいきかん		4	0	administrative organ; administrative body
+行政権	ぎょうせいけん		1	0	executive power; authority
+行政処分	ぎょうせいしょぶん		4	0	administrative measures (disposition)
+行政訴訟	ぎょうせいそしょう		4	0	administrative litigation (action)
+ぎゅう詰め	ぎゅうづめ		0	0	jam-packed; packed; packed like sardines
+野宿	のじゅく		1	0	sleeping outdoors; sleeping out in the open air; camping
+技監	ぎかん		1	0	engineer-in-chief; chief engineer; chief scientist
+城市	じょうし		0	0	castle town; fortified town
+毎分	まいふん		1	0	every minute; per minute
+迎え角	むかえかく		0	0	angle of attack
+野ぶどう;野葡萄	のぶどう		0	0	wild grape; wild grapevine; ampelopsis
+野菊	のぎく		1	0	wild chrysanthemum; aster
+野ウサギ;野兎	のウサギ=野ウサギ;のうさぎ=野兎;やと=野兎;ノウサギ		0	0	Japanese hare (Lepus brachyurus)|wild rabbit
+城跡;城址;城趾;城蹟	しろあと=城跡,城址;じょうせき=城跡,城蹟;じょうし=城跡,城址,城趾		1	0	castle site; ruins of a castle
+御名	ぎょめい		0	0	name of the emperor
+	ギャルママ		0	0	teenage mother|young mother who wears "gal" styles
+逆潮	ぎゃくちょう;さかしお		0	0	weather tide; adverse current
+御幸	ぎょうき;みゆき;ごうき;ごこう		1	0	imperial visit; imperial outing
+漁期	ぎょき;りょうき		1	0	fishing season
+迎春	げいしゅん		0	0	New Year's greetings
+牛酪	ぎゅうらく		0	0	butter
+逆比例	ぎゃくひれい		0	0	inverse proportion
+逆賊	ぎゃくぞく		0	0	rebel; traitor; insurgent
+御宇	ぎょう		0	0	Imperial reign
+御製	ぎょせい		0	0	poem or song written by the emperor
+野点;野点て;野立て	のだて		0	0	open-air tea ceremony|aristocrat taking a break during a trip in a palanquin|something standing in the open
+野球熱	やきゅうねつ		0	0	baseball fever; enthusiasm for baseball
+野営	やえい		1	0	camping; campground; making camp
+野選	やせん		0	0	fielder's choice
+底辺;低辺	ていへん		4	0	base (e.g. of a triangle)|low class; low in social standing; low level; of poor reputation|base (e.g. of support); foundation; basis
+行年	こうねん;ぎょうねん		0	0	age at one's death
+嘆賞;嘆称;歎賞;歎称	たんしょう		0	0	admiration; praise
+銀坑;銀鉱	ぎんこう		0	0	silver mine; ore
+行水	ぎょうずい		0	0	tub bath; washing oneself in a tub; taking a bath in a washtub|cleaning oneself for religious purification; ablution
+行状	ぎょうじょう		1	0	behavior; behaviour
+行政命令	ぎょうせいめいれい		0	0	administrative or executive order
+行政法	ぎょうせいほう		0	0	administrative law
+行跡	ぎょうせき		0	0	behavior; behaviour
+行儀作法	ぎょうぎさほう		0	0	etiquette; good manners
+顎紐	あごひも		0	0	chin strap
+顎髭;顎鬚;顎ひげ	あごひげ;アゴヒゲ		0	1	beard (esp. on the chin); goatee
+逆手	ぎゃくて;さかて		4	0	underhand grip; backhand grip (e.g. in tennis)|unexpected twist; turning the tables (on an opponent)
+逆心	ぎゃくしん		0	0	treachery
+逆光	ぎゃっこう		0	0	backlight (in photography, etc.); illumination (of the subject) from behind
+逆光線	ぎゃっこうせん;ぎゃくこうせん		0	0	backlight (in photography, etc.); illumination (of the subject) from behind
+逆作用	ぎゃくさよう		0	0	reaction; adverse effect
+逆臣	ぎゃくしん		0	0	treacherous retainer
+逆命題	ぎゃくめいだい		0	0	converse proposition
+逆波;逆浪	さかなみ;ぎゃくろう=逆浪;げきろう=逆浪		0	0	choppy seas; head sea
+逆性石鹸	ぎゃくせいせっけん		0	0	positive or antiseptic soap
+逆宣伝	ぎゃくせんでん		0	0	counterpropaganda
+逆修	ぎゃくしゅ		0	0	holding a memorial service for oneself|an older person conducting a memorial service for a deceased, younger person
+逆産	ぎゃくざん		0	0	baby born feet (or buttocks) first; breech birth
+逆運	ぎゃくうん		0	0	bad luck; reverse of fortune
+逆順	ぎゃくじゅん		0	0	reverse order; following a contrary path
+逆説的	ぎゃくせつてき		0	0	paradoxical
+逆関数;逆函数	ぎゃくかんすう		0	0	inverse function
+逆縁	ぎゃくえん		0	0	bad deed which ultimately results in the creation of a good Buddhist|older person conducting a funeral service for a younger relative, in particular, a parent for a child
+逆ざや;逆鞘;逆ザヤ	ぎゃくざや=逆ざや,逆鞘;ぎゃくザヤ=逆ザヤ		0	0	(discount rate) negative spread; loss margin; back spread; downturn
+逆輸出	ぎゃくゆしゅつ		0	0	reexportation
+迎え火	むかえび		0	0	welcoming fire for returning spirits (on the first night of the Bon festival)
+御名御璽	ぎょめいぎょじ		0	0	privy seal; imperial seal
+御衣	ぎょい		0	0	imperial garments
+御宴	ぎょえん		0	0	court banquet
+御詠	ぎょえい		0	0	poem written by the Emperor or a member of the imperial family
+ご影;御影	ごえい;みえい=御影;ぎょえい=御影		0	0	image (esp. of a deity, buddha, royal, noble, etc.)
+御慶	ぎょけい		0	0	(New Year's) greetings
+御題	ぎょだい		0	0	theme chosen for an imperial poetry contest
+御簾	みす;ぎょれん		0	0	bamboo blind
+収納家具	しゅうのうかぐ		0	0	closet; cabinet
+収賄罪	しゅうわいざい		0	0	(the crime of) bribery
+収斂剤;収れん剤	しゅうれんざい		0	0	astringent
+収穫祭	しゅうかくさい		0	0	harvest festival
+野天	のてん		0	0	in the open; the open air
+野天風呂	のてんぶろ		0	0	open-air bath
+野中	のなか		4	0	in the middle of a field
+野分き;野分	のわき		0	0	late autumn (fall) windstorm in the countryside; typhoon, esp. one that blows from the 210th to the 220th day of the year|name of the 28th roll of the Genji monogatari
+野手	やしゅ		4	0	fielder
+野太い;篦太い;箆太い	のぶとい	i	0	0	audacious; daring; bold; impudent|throaty (voice); rough; deep; hoarse
+野犬狩り	やけんがり		0	0	rounding up stray dogs
+野火	のび		0	0	fires set off in early spring to burn off dead grass|bush fire; field fire; grass fire
+野末	のずえ		4	0	corners of a field
+野史	やし		0	0	non-official history; privately composed history
+野辺;野べ	のべ		1	0	field
+野辺送り	のべおくり		0	0	funeral; burial (service); funeral procession
+野合	やごう		4	0	illicit union; collusion
+野次馬;やじ馬;ヤジ馬;弥次馬	やじうま=野次馬,やじ馬,弥次馬;ヤジうま=ヤジ馬		0	0	curious onlookers; rubbernecks
+野次馬根性;弥次馬根性	やじうまこんじょう		0	0	the spirit of curiosity
+野良着	のらぎ		0	0	clothes for doing farm work or working in fields
+野垂れ死に;のたれ死に	のたれじに		0	0	dying by the roadside; dying a dog's death
+野育ち	のそだち		0	0	untutored; wild
+香具師;野師;弥四	やし		0	0	stall-keeper (esp. at a festival); street vendor; hawker; seller of unreliable merchandise
+野ざらし;野晒し	のざらし		0	0	weather-beaten
+野砲	やほう		0	0	field gun; field artillery
+野馬	のうま		0	0	wild horse
+野遊び	のあそび		0	0	outing; picnic; excursion
+野営地	やえいち		0	0	camp site; campground
+野焼き;野焼	のやき		0	0	burning off a field (in early spring)
+野道	のみち		1	0	path in a field
+野禽	やきん		0	0	wild birds
+野蒜	のびる;ノビル		0	1	wild rocambole (edible plant, Allium grayi)
+野路	のじ;やろ		0	0	path in a field
+野路子;野鵐	のじこ;ノジコ		0	1	Japanese yellow bunting (Emberiza sulphurata)
+野暮天	やぼてん		0	0	boorishness; coarseness; stupidity
+野暮用;ヤボ用;やぼ用	やぼよう=野暮用,やぼ用;ヤボよう=ヤボ用		0	0	minor business
+野駒	のごま;ノゴマ		0	1	Siberian rubythroat (Luscinia calliope)
+野獣派	やじゅうは		0	0	Fauvism; the Fauvists
+野積み	のづみ		0	0	piled out in the open
+野鶲	のびたき;ノビタキ		0	1	common stonechat (Saxicola torquata)
+うさぎ小屋;兎小屋	うさぎごや		0	0	rabbit hutch|small Japanese houses; cramped Japanese housing
+腎石	じんせき		0	0	kidney stone; renal calculus
+腎炎	じんえん		1	0	kidney inflammation; nephritis
+腎臓炎	じんぞうえん		0	0	kidney inflammation; nephritis
+腎臓病	じんぞうびょう		0	0	kidney trouble or disease
+腎臓結石	じんぞうけっせき		0	0	kidney stone; renal calculus
+胎生動物	たいせいどうぶつ		0	0	viviparous animal
+胎毒	たいどく		0	0	congenital eczema
+過大視	かだいし		0	0	overestimation
+過不及	かふきゅう		0	0	excess or deficiency
+過失致死罪	かしつちしざい		0	0	involuntary manslaughter; accidental homicide
+過失致死	かしつちし		4	0	involuntary manslaughter; accidental homicide; negligent homicide
+過失傷害罪	かしつしょうがいざい		0	0	accidental infliction of injury
+過失傷害	かしつしょうがい		0	0	accidental infliction of injury
+過去完了	かこかんりょう		0	0	past perfect tense
+過去帳	かこちょう		0	0	(family) death register
+過客	かかく		0	0	traveller (passing through); traveler
+過振り	かぶり		0	0	overdraft
+過般来	かはんらい		0	0	for some time
+過剰防衛	かじょうぼうえい		0	0	excessive or unjustifiable self-defense (defence)
+過飽和	かほうわ		0	0	supersaturation
+賤民;賎民	せんみん		0	0	lowly people (esp. as a caste); humble people
+賎業	せんぎょう		0	0	low or mean occupation
+義子	ぎし		0	0	adopted child
+義士	ぎし		1	0	loyal retainer
+義心	ぎしん		0	0	chivalrous spirit
+義民	ぎみん		0	0	public-spirited or self-sacrificing individual
+義兄弟	ぎきょうだい		0	0	brother-in-law; stepbrother; sworn brother
+義兵	ぎへい		0	0	righteous army (esp. in Korea); member of a righteous army; irregular militia
+義肢	ぎし		0	0	artificial limb
+義和団	ぎわだん		0	0	the Boxers (China)
+義金	ぎきん		0	0	contribution
+義勇兵	ぎゆうへい		0	0	volunteer soldier
+義勇軍	ぎゆうぐん		0	0	volunteer army
+義軍	ぎぐん		0	0	righteous army
+義捐;義援	ぎえん		1	0	alms; donation (esp. disaster relief or charity); contribution
+義挙	ぎきょ		0	0	noble undertaking; heroic deed
+義烈	ぎれつ		0	0	heroism
+義理立て	ぎりだて		0	0	doing one's duty
+義理合い	ぎりあい		0	0	social relationship; friendship
+義理堅い	ぎりがたい	i	0	0	possessed of a strong sense of duty
+義務的	ぎむてき		1	0	compulsory; obligatory; mandatory
+義絶	ぎぜつ		0	0	disownment
+義戦	ぎせん		0	0	a crusade; holy war
+義賊	ぎぞく		0	0	chivalrous thief
+義旗	ぎき		0	0	flag of righteousness
+犠牲的	ぎせいてき		0	0	self-sacrificing
+議事妨害	ぎじぼうがい		0	0	obstruction of proceedings; filibuster
+議長職権	ぎちょうしょっけん		0	0	authority of the chair; power of the office of Speaker; power of the office of the President (of the House of Councillors)
+議員立法	ぎいんりっぽう		0	0	private member's bill; legislation introduced by a Diet member
+欺瞞的	ぎまんてき		0	0	deceptive; fraudulent
+欺瞞者	ぎまんしゃ		0	0	deceiver; a fraud
+低山帯	ていざんたい		0	0	mountainous zone
+低血圧症	ていけつあつしょう		0	0	hypotension; hypoglycemia
+低次元	ていじげん		0	0	low-level; trivial; coarse; vulgar|low-dimension
+低金利政策	ていきんりせいさく		0	0	cheap money policy
+低姿勢	ていしせい		1	0	(keeping a) low profile
+低徊趣味;低回趣味	ていかいしゅみ		0	0	disposition toward rejecting mundane affairs and enjoying nature and art
+低温殺菌	ていおんさっきん		0	0	pasteurization (at a low temperature); pasteurisation
+低温輸送	ていおんゆそう		0	0	refrigerated transport
+屎尿処理	しにょうしょり		0	0	sewage disposal
+凝灰岩	ぎょうかいがん		0	0	tuff
+擬人法	ぎしんほう;ぎじんほう		0	0	personification
+擬古主義	ぎこしゅぎ		0	0	archaism; pseudoclassicism
+擬態	ぎたい		0	0	mimesis; mimicry; camouflage
+城内	じょうない		4	0	inside of a castle|area surrounded by castle walls
+城外	じょうがい		0	0	outside a castle
+城池	じょうち		0	0	castle moat
+城兵	じょうへい		0	0	castle garrison
+城府	じょうふ		0	0	town; town walls
+城塁	じょうるい		0	0	fortress
+毎夕	まいゆう		0	0	every evening
+毎号	まいごう		0	0	every issue or number
+毎次	まいじ		0	0	every time
+毎夜	まいよ;まいや		0	0	every evening; every night
+気味	ぎみ		2	0	-like; -looking; -looked; tending to ...
+妓楼	ぎろう		0	0	brothel
+技工	ぎこう		0	0	craft; craftsman
+技巧的	ぎこうてき		0	0	technically accomplished; technical; polished
+技倒	ぎとう		0	0	technical knockout (boxing); TKO
+技能賞	ぎのうしょう		0	0	Technique Prize; Technique Award
+技術士	ぎじゅつし		0	0	consulting engineer
+技術協力	ぎじゅつきょうりょく		0	0	technical cooperation
+偽足;擬足	ぎそく		0	0	pseudopodium; pseudopod (temporary protrusion of an ameboid cell)
+偽造品	ぎぞうひん		0	0	counterfeit goods; fake; (a) forgery
+偽膜	ぎまく		0	0	false membrane
+銀本位	ぎんほんい		0	0	silver standard
+銀本位制	ぎんほんいせい		0	0	silver standard system
+銀世界	ぎんせかい		1	0	snowscape
+銀白色	ぎんはくしょく		0	0	silvery-white
+銀地	ぎんじ		0	0	silvery background
+銀行券	ぎんこうけん		0	0	banknote; bill; note; paper money
+銀行界	ぎんこうかい		0	0	banking world
+銀行家	ぎんこうか		0	0	banker; bank proprietor; bank manager
+銀行強盗	ぎんこうごうとう		0	0	bank robbery|bank robber
+銀行業	ぎんこうぎょう		0	0	banking
+銀糸	ぎんし		0	0	silver thread
+銀位	ぎんい		0	0	silver quality
+銀波	ぎんぱ		0	0	silvery waves
+銀泥	ぎんでい		0	0	silver paint
+銀河系	ぎんがけい		1	0	Milky Way galaxy; Milky Way; the Galaxy|galactic system; galaxy
+銀砂子	ぎんすなご		0	0	silver powder
+銀扇	ぎんせん		0	0	silver-colored folding fan (coloured)
+銀粉	ぎんぷん		0	0	silver powder; powdered silver
+銀側	ぎんがわ		0	0	silver case
+銀細工	ぎんざいく		0	0	silverwork
+銀牌	ぎんぱい		0	0	silver medal; silver badge
+銀塊	ぎんかい		0	0	silver nugget; silver ingot; silver bullion
+銀製	ぎんせい		1	0	made of silver
+銀箔	ぎんぱく;ぎんばく		0	0	silver foil; silver leaf; beaten silver
+銀縁	ぎんぶち		0	0	silver-rimmed
+銀輪	ぎんりん		0	0	silver ring|bicycle wheel; bicycle
+銀翼	ぎんよく		0	0	silvery wings
+銀嶺	ぎんれい		0	0	silvery, snow-capped mountain
+銀鱗	ぎんりん		0	0	silvery scale; fish
+汎心論	はんしんろん		0	0	panpsychism
+そば粉;蕎麦粉	そばこ		0	0	buckwheat flour
+魚灯	ぎょとう		0	0	lights to lure fish
+魚油	ぎょゆ		0	0	fish oil
+魚板	ぎょばん		0	0	large flat wooden plank shaped like a fish, struck like a gong at temple to indicate time of day
+魚肥	ぎょひ		0	0	fertilizer made from fish parts (fertiliser)
+魚信	ぎょしん		0	0	bite (of a fish on a hook); strike
+魚粉	ぎょふん		0	0	fish meal
+魚道	ぎょどう		0	0	path taken by school of fish; fish ladder; fishway
+魚梯	ぎょてい		0	0	fish ladder
+魚族	ぎょぞく		0	0	fish
+魚眼レンズ	ぎょがんレンズ		0	0	fisheye lens
+魚群探知機	ぎょぐんたんちき		0	0	fishfinder
+魚腹	ぎょふく		0	0	fish entrails
+魚類学	ぎょるいがく		0	0	study of fish; ichthyology
+魚鱗	ぎょりん		0	0	fish scales
+漁夫の利;漁父の利	ぎょふのり;ぎょほのり		1	0	profiting while others fight
+漁区	ぎょく		0	0	fishing ground; fishery
+漁火	ぎょか		0	0	fire for luring fish at night
+漁色家	ぎょしょくか		0	0	lecher; philanderer
+漁法	ぎょほう		0	0	method of fishing
+漁具	ぎょぐ		1	0	fishing tackle; fishing gear
+漁家	ぎょか		0	0	fishing household
+漁猟	ぎょりょう		0	0	fishing and hunting
+漁業協定	ぎょぎょうきょうてい		0	0	fisheries agreement
+漁業法	ぎょぎょうほう		0	0	Fisheries Act
+漁業専管水域	ぎょぎょうせんかんすいいき		0	0	exclusive fishing zone
+漁業権	ぎょぎょうけん		0	0	fishing rights
+漁獲物	ぎょかくぶつ		0	0	catch of fish
+漁獲高	ぎょかくだか		0	0	catch of fish
+魚礁;漁礁	ぎょしょう		0	0	fish reef; reef where fish live and breed
+虐使	ぎゃくし		0	0	driving someone too hard
+暁光	ぎょうこう		0	0	the light of dawn
+玉体	ぎょくたい		0	0	the Emperor's person or presence
+玉杯	ぎょくはい		0	0	jade cup
+玉音	ぎょくおん;ぎょくいん		1	0	the Emperor's voice|beautiful voice; beautiful sound
+玉将;玉將	ぎょくしょう		0	0	king (of the junior player)
+玉髄	ぎょくずい		0	0	chalcedony
+煎じ茶	せんじちゃ		0	0	decoction of tea
+黎明期;繁明期	れいめいき		0	0	dawning (of a new era); dawn
+牛刀	ぎゅうとう		0	0	butcher's knife; chef's knife
+牛丼	ぎゅうどん		3	0	gyudon; rice covered with sliced beef, usu. with vegetables
+牛缶	ぎゅうかん		0	0	canned beef
+牛疫	ぎゅうえき;うしやみ		0	0	cattle plague; rinderpest
+牛鍋	ぎゅうなべ		0	0	thin slices of beef, cooked with various vegetables in a table-top cast-iron pan; sukiyaki
+虎の子;トラの子;とらの子;トラの仔;虎の仔	とらのこ=虎の子,とらの子,虎の仔;トラのこ=トラの子,トラの仔		0	0	tiger cub|one's treasure; precious savings
+虎河豚	とらふぐ;トラフグ		0	1	Japanese pufferfish (Takifugu rubripes); Japanese puffer; tiger puffer
+虎狼	ころう		0	0	tigers and wolves|cruel and greedy brute
+虎落	もがり		0	0	bamboo fence; extortion
+虎落笛	もがりぶえ		0	0	winter wind whistling through a bamboo fence
+虎髭;虎髯;虎鬚	とらひげ;こしゅ=虎鬚;こぜん=虎髯		0	1	bristly beard; bristly mustache|tiger whiskers
+虎の尾を踏む;トラの尾を踏む;とらの尾を踏む	とらのおをふむ=虎の尾を踏む,とらの尾を踏む;トラのおをふむ=トラの尾を踏む	5	0	0	to play with fire; to do something very dangerous; to take a great risk; to step on a tiger's tail
+収まり;納まり;治まり	おさまり		4	0	conclusion; end; settlement|balance; harmony; fitting (in)
+野に下る	やにくだる	5	0	0	to leave the government service
+過ちを改める	あやまちをあらためる	1	0	0	to correct a fault
+誤って;過って	あやまって		5	0	in error; by mistake; by accident; accidentally
+穎	えい		0	0	awn; glume
+過現未;過・現・未	かげんみ		0	0	past, present and future; three states of existence
+過失犯	かしつはん		0	0	crime of negligence; careless offense; careless offence
+過失を許す	かしつをゆるす	5	0	0	to forgive a person for their error; to forgive someone for their mistake
+過硫酸	かりゅうさん		0	0	persulphuric acid; persulfuric acid
+犠牛	ぎぎゅう		0	0	sacrificial bullock
+技研	ぎけん		1	0	technical research institute
+義臣	ぎしん		0	0	loyal retainer
+技術畑の人	ぎじゅつばたけのひと		0	0	career technician; man in the technical line
+技術面	ぎじゅつめん		0	0	technical side
+疑似コレラ	ぎじコレラ		0	0	para-cholera; suspected case of cholera
+偽造印	ぎぞういん		0	0	forged seal
+議題に上す	ぎだいにのぼす	5	0	0	to bring up for discussion
+義太夫語り	ぎだゆうかたり		0	0	gidayū reciter
+擬爆弾	ぎばくだん		0	0	dummy bomb
+擬毛	ぎもう		0	0	imitation wool
+牛刺	ぎゅうさし		0	0	sliced raw beef
+行間を詰める	ぎょうかんをつめる	1	0	0	to closely space lines (on a page)
+尭尭;尭々	ぎょうぎょう		0	0	high (as of a mountain)
+行儀を直す	ぎょうぎをなおす	5	0	0	to mend one's manners
+行体	ぎょうたい		0	0	semicursive characters
+行中	ぎょうちゅう		0	0	in the middle of a line
+行を改める	ぎょうをあらためる	1	0	0	to start a new paragraph
+玉瑛	ぎょくえい		0	0	crystal; transparent gem
+玉顔	ぎょくがん		0	0	imperial face
+玉章	ぎょくしょう		0	0	your letter; excellent composition
+玉整理	ぎょくせいり		0	0	liquidation of speculative accounts
+玉代	ぎょくだい		0	0	time charge for a geisha
+玉稿	ぎょっこう		0	0	your manuscript
+義理を欠く	ぎりをかく	5	0	0	to fail in one's social duties
+義理を立てる	ぎりをたてる	1	0	0	to be faithful; to do one's duty
+議論の末に	ぎろんのすえに		0	0	after a heated discussion
+議論を戦わす	ぎろんをたたかわす	5	0	0	to have a discussion
+義を破る	ぎをやぶる	5	0	0	to break faith with
+銀経	ぎんけい		0	0	galactic longitude
+銀交換	ぎんこうかん		0	0	exchange of silver generals
+銀将;銀將	ぎんしょう		0	0	silver general
+銀笛	ぎんてき		0	0	flageolet
+銀を取る	ぎんをとる	5	0	0	to capture a silver general|to desilverize; to desilverise
+迎賓	げいひん		0	0	welcoming honored guests (esp. from overseas)
+逆になる	ぎゃくになる	5	0	0	to become inverted; to become reversed
+収獲	しゅうかく		0	0	catch (fishing); bag (hunting); haul
+収集魔	しゅうしゅうま		0	0	collecting maniac
+過ぎたこと;過ぎた事	すぎたこと		0	0	bygones; the past; past event
+賎業婦;賤業婦	せんぎょうふ		0	0	prostitute
+俎豆	そとう		0	0	ancient altar of sacrifice
+嘆;歎	たん		0	0	sigh|grief; lamentation
+虎を野に放つ	とらをのにはなつ	5	0	0	to let loose something dangerous; to let loose a tiger in the field
+野の花	ののはな		0	0	wild flowers
+汎愛	はんあい		0	0	philanthropy
+汎用型コンピュータ	はんようがたコンピュータ		0	0	mainframe computer
+汎アメリカ主義	はんアメリカしゅぎ		0	0	Pan-Americanism
+野菜汁	やさいじる		0	0	vegetable soup
+野猪	やちょ		0	0	wild boar
+野にある;野に在る	やにある	5	0	0	to be in opposition; to be in private life
+李花	りか		0	0	plum blossoms
+過圧密比	かあつみつひ		0	0	overconsolidation ratio
+逆転分布係数	ぎゃくてんぶんぷけいすう		0	0	population inversion factor
+玉音盤	ぎょくおんばん		0	0	recording disc (of the Imperial surrender message)
+疑似直接目的語	ぎじちょくせつもくてきご		0	0	pseudo-direct object
+玉	ぎょく		0	0	precious stone (esp. jade)|egg (sometimes esp. as a sushi topping)|stock or security being traded; product being bought or sold|position (in finance, the amount of a security either owned or owed by an investor or dealer)|geisha
+ギャル男	ギャルお		0	0	(young) man adhering to a masculine version of gyaru fashion (usually marked by hair dyed brown or blond, gaudy clothes and accessories)
+	ギヤマン		0	0	glass; glassware
+過去分詞	かこぶんし		0	0	past participle
+過剰人口	かじょうじんこう		0	0	surplus population
+過剰投資	かじょうとうし		0	0	overinvestment
+過剰投与	かじょうとうよ		0	0	overdosage
+過当競争	かとうきょうそう		0	0	excessive competition
+技術料	ぎじゅつりょう		0	0	technical fee
+技能者	ぎのうしゃ		0	0	technician
+義務感	ぎむかん		0	0	sense of duty (obligation)
+議院内閣制	ぎいんないかくせい		0	0	parliamentary system of government
+議会主義	ぎかいしゅぎ		1	0	parliamentarism
+議決機関	ぎけつきかん		0	0	legislative organ
+逆転層	ぎゃくてんそう		0	0	inversion layer
+漁獲量	ぎょかくりょう		0	0	haul (catch) (of fish)
+魚雷発射管	ぎょらいはっしゃかん		0	0	torpedo tube
+業務上過失	ぎょうむじょうかしつ		0	0	(professional) negligence
+業務妨害	ぎょうむぼうがい		0	0	obstruction of business; interference with business; interference with somebody's duties
+銀行業務	ぎんこうぎょうむ		0	0	banking services
+銀行口座	ぎんこうこうざ		0	0	bank account
+銀時計	ぎんどけい		0	0	silver watch
+行商人	ぎょうしょうにん		0	0	peddler; pedlar; hawker
+行政学	ぎょうせいがく		0	0	public administration
+行政管理庁	ぎょうせいかんりちょう		1	0	Administrative Management Agency
+行政指導	ぎょうせいしどう		0	0	administrative guidance
+行政書士	ぎょうせいしょし		1	0	administrative scrivener; notary public; paralegal qualified to prepare legal documents on administrative matters, e.g. immigration
+収益金	しゅうえききん		0	0	proceeds; earnings
+収益率	しゅうえきりつ		0	0	earning rate; rate of return; price-earnings ratio; profitability
+収集家;蒐集家	しゅうしゅうか		0	0	collector
+低音部	ていおんぶ		0	0	bass register
+二重丸;◎	にじゅうまる		0	0	double circle (indicating "very good" on a piece of school work)
+野球選手	やきゅうせんしゅ		0	0	baseball player; ballplayer
+野菜炒め	やさいいため		0	0	stir-fried vegetables
+議院運営委員長	ぎいんうんえいいいんちょう		0	0	House Steering Committee Chairman
+逆回転	ぎゃくかいてん		0	0	spinning the opposite way; backspin (tennis, baseball); counter
+銀灰色	ぎんかいしょく		0	0	silver gray; silver grey
+腎盂	じんう		0	0	renal pelvis
+毎期	まいき		0	0	every term
+毎食	まいしょく		0	0	every meal
+義	ぎ		2	0	morality; righteousness; justice; honour (honor)|meaning|teachings; doctrine|nonconsanguineous relationship (i.e. of in-laws)|prosthesis
+汎	はん		4	0	pan-
+野山	のやま		4	0	hills and fields; hill and dale
+ギャング映画	ギャングえいが		0	0	gangster film
+ギリシャ語;ギリシア語	ギリシャご=ギリシャ語;ギリシアご=ギリシア語		0	0	Greek (language)
+ギリシャ正教;ギリシア正教	ギリシャせいきょう=ギリシャ正教;ギリシアせいきょう=ギリシア正教		0	0	Greek Orthodox Church
+ギリシャ正教会;ギリシア正教会	ギリシャせいきょうかい=ギリシャ正教会;ギリシアせいきょうかい=ギリシア正教会		0	0	Greek Orthodox Church
+ギリシャ彫刻;ギリシア彫刻	ギリシャちょうこく=ギリシャ彫刻;ギリシアちょうこく=ギリシア彫刻		0	0	Greek sculpture
+ギリシャ哲学;ギリシア哲学	ギリシャてつがく=ギリシャ哲学;ギリシアてつがく=ギリシア哲学		0	0	Greek philosophy
+ギリシャ美術;ギリシア美術	ギリシャびじゅつ=ギリシャ美術;ギリシアびじゅつ=ギリシア美術		0	0	Greek art
+ギルド社会主義	ギルドしゃかいしゅぎ		0	0	guild socialism
+過マンガン酸カリウム	かマンガンさんカリウム		0	0	potassium permanganate
+過越の祭;過越祭;過ぎ越しの祭;過越しの祭	すぎこしのまつり;すぎこしまつり=過越祭		0	0	Passover
+過換気症候群	かかんきしょうこうぐん		0	0	hyperventilation syndrome
+過給機	かきゅうき		0	0	supercharger
+過酸化ナトリウム	かさんかナトリウム		0	0	sodium peroxide
+過酸化バリウム	かさんかバリウム		0	0	barium peroxide
+過酸化ベンゾイル	かさんかベンゾイル		0	0	benzoyl peroxide
+過酸化脂質	かさんかししつ		0	0	fatty acid peroxides
+過酸症	かさんしょう		0	0	hyperacidity
+過熟児	かじゅくじ		0	0	postmature infant
+過剰流動性	かじょうりゅうどうせい		0	0	excess liquidity
+過渡現象	かとげんしょう		0	0	transient
+過熱器	かねつき		0	0	superheater
+過熱蒸気	かねつじょうき		0	0	superheated vapor; superheated vapour
+過敏性大腸症候群	かびんせいだいちょうしょうこうぐん		0	0	irritable colon syndrome
+過払い;過払	かばらい;かはらい		0	0	overpayment; paying too much
+過飽和蒸気	かほうわじょうき		0	0	supersaturated vapor; supersaturated vapour
+過飽和溶液	かほうわようえき		0	0	supersaturated solution
+過燐酸石灰;過リン酸石灰	かりんさんせっかい=過燐酸石灰;かリンさんせっかい=過リン酸石灰		0	0	superphosphate of lime; calcium superphosphate
+過冷却	かれいきゃく		0	0	excessive cooling; supercooling
+顎関節	がくかんせつ		0	0	jaw joint; temporomandibular joint; TMJ
+過少申告	かしょうしんこく		1	0	under-reporting (e.g. income on a tax return)
+牛後	ぎゅうご		0	0	rump of a cow
+まな板の鯉;俎板の鯉;まないたの鯉;真魚板の鯉	まないたのこい		0	0	someone doomed to their fate; fish on the chopping board
+野猫	のねこ		0	0	stray cat
+擬音語	ぎおんご		0	0	onomatopoeic word
+吟醸酒	ぎんじょうしゅ		1	0	ginjō sake; high-quality sake brewed by low temperature fermentation from white rice milled to 60%
+過失殺人	かしつさつじん		0	0	negligent homicide
+過剰消費	かじょうしょうひ		0	0	over-consumption
+過剰生産	かじょうせいさん		0	0	overproduction
+偽造紙幣	ぎぞうしへい		0	0	fake bill
+犠牲フライ	ぎせいフライ		0	0	sacrifice fly
+疑似体験療法	ぎじたいけんりょうほう		0	0	exposure therapy
+疑問票	ぎもんひょう		0	0	disputed ballot
+議員特権	ぎいんとっけん		0	0	parliamentary privilege
+議会制民主主義	ぎかいせいみんしゅしゅぎ		0	0	parliamentary democracy
+業界標準	ぎょうかいひょうじゅん		0	0	industry-wide standard
+業績下方修正	ぎょうせきかほうしゅうせい		0	0	profit warning
+業績見通し	ぎょうせきみとおし		0	0	earnings estimates (forecast, outlook, projection)
+業績賞与	ぎょうせきしょうよ		0	0	performance bonus
+業績予想	ぎょうせきよそう		0	0	earnings forecast (outlook, projection)
+業務の外部委託	ぎょうむのがいぶいたく		0	0	outsourcing
+業務改善命令	ぎょうむかいぜんめいれい		0	0	business improvement order
+業務上過失致死	ぎょうむじょうかしつちし		0	0	professional negligence resulting in death
+銀行システム	ぎんこうシステム		0	0	banking system
+銀行改革	ぎんこうかいかく		0	0	banking reform
+銀行監督	ぎんこうかんとく		0	0	bank supervision
+銀行貸出	ぎんこうかしだし		0	0	bank lending
+銀行融資	ぎんこうゆうし		0	0	bank loan
+銀行預金	ぎんこうよきん		0	0	bank deposit
+収益基盤	しゅうえききばん		0	0	revenue base
+収益性	しゅうえきせい		0	0	profitability
+収益成長率	しゅうえきせいちょうりつ		0	0	revenue growth rate
+収益報告	しゅうえきほうこく		0	0	earnings report
+収支報告	しゅうしほうこく		0	0	earnings call
+収入機会	しゅうにゅうきかい		0	0	revenue opportunity
+低体温	ていたいおん		0	0	hypothermia
+低賃金産業	ていちんぎんさんぎょう		0	0	low wage industry
+低利得アンテナ	ていりとくアンテナ		0	0	low-gain antenna
+野党指導者	やとうしどうしゃ		0	0	opposition leader
+野党連合	やとうれんごう		0	0	opposition alliance
+野太刀	のだち		0	0	extra-long sword
+	ギガバイト		0	0	gigabyte; GB
+	ギブ		0	0	give|I give up; uncle!
+	ギョッ		0	0	shock
+	ギアナ		0	0	Guiana
+	ぎゃあぎゃあ;ギャーギャー		0	0	screaming; squawking; squealing|loud complaining; noisy conversation
+絎ける	くける	1	0	0	to blindstitch
+慎ましい;虔しい	つつましい	i	0	1	modest; reserved; quiet; humble
+咽ぶ;噎ぶ	むせぶ	5	0	1	to be choked; to be stifled; to be smothered
+幾内亜;銀名	ギニア		0	1	Guinea
+ギニア共和国	ギニアきょうわこく		0	0	Republic of Guinea
+	ギニアビサウ		0	0	Guinea-Bissau
+ギニアビサウ共和国	ギニアビサウきょうわこく		0	0	Republic of Guinea-Bissau
+ギリシャ共和国;ギリシア共和国	ギリシャきょうわこく=ギリシャ共和国;ギリシアきょうわこく=ギリシア共和国		0	0	Hellenic Republic (Greece)
+義理のお兄さん	ぎりのおにいさん		0	0	one's brother-in-law
+義理の兄	ぎりのあに		0	0	one's brother-in-law; stepbrother (elder)
+義理の姉	ぎりのあね		0	0	one's sister-in-law; stepsister (elder)
+義理の父	ぎりのちち		0	0	father-in-law; foster father; stepfather
+義理の母	ぎりのはは		0	0	mother-in-law; foster mother; stepmother
+野暮ったい	やぼったい	i	0	0	unfashionable; uncouth; unrefined; unpolished
+	ギムナジウム;ジムナジウム		0	0	gymnasium
+野盗	やとう		0	0	brigand; bandit
+偽小切手	ぎこぎって		0	0	counterfeit check (cheque); bad paper
+魚体	ぎょたい		0	0	fish body
+擬餌	ぎじ		0	0	artificial bait
+銀鱈	ぎんだら;ギンダラ		0	0	sablefish (Anoplopoma fimbria); black cod; Japanese bluefish; North Pacific bluefish
+逆相	ぎゃくそう		0	0	antiphase; reverse phase
+議論の余地	ぎろんのよち		0	0	room for argument
+業とする	ぎょうとする	s	0	0	to work as; to pursue as a vocation
+銀行印	ぎんこういん		0	0	seal used for bank transactions
+馭者座;御者座	ぎょしゃざ		0	0	Auriga (constellation); the Charioteer
+行司溜;行司溜り	ぎょうじだまり		0	0	referee's waiting place
+ギ神	ギかみ		0	0	Greek mythology
+疑陽性	ぎようせい		0	0	pseudo-positive
+逆玉	ぎゃくたま		0	0	man who marries a wealthy or upwardly-mobile woman; (male) gold digger
+行政紙削減法	ぎょうせいしさくげんほう		0	0	Government Paperwork Elimination Act (USA)
+業況判断指数	ぎょうきょうはんだんしすう		0	0	diffusion index; DI; business sentiment index
+業況	ぎょうきょう		0	0	condition of industry, enterprise, etc.
+議論百出	ぎろんひゃくしゅつ		0	0	diverse arguments arising in great numbers
+慎重居士	しんちょうこじ		0	0	very cautious person; very prudent person; very discreet person
+野心満々;野心満満	やしんまんまん		0	0	burning with ambition; highly ambitious
+業務用	ぎょうむよう		0	0	business use; business purposes
+煎り豆;炒り豆;炒豆	いりまめ		0	0	parched or roasted beans (or soybeans)
+野球拳	やきゅうけん		0	0	yakyūken; strip version of rock, paper, scissors (similar to strip poker)
+	ギンッ		0	0	sharply (glare, stare, etc.); piercingly; stinging|clashing (of swords, etc.)
+迎えに行く	むかえにいく	5	0	0	to go to meet somebody
+迎えに来る;迎えにくる	むかえにくる	k	0	0	to call for somebody; to come for someone; to pick someone up
+腎臓内科	じんぞうないか		0	0	nephrology
+業務課長	ぎょうむかちょう		0	0	head of business department
+毎日毎日	まいにちまいにち		0	0	day after day; day by day
+偽悪趣味	ぎあくしゅみ		0	0	propensity to put oneself in as bad a light as possible; being prone to act bad
+疑獄事件	ぎごくじけん		0	0	bribery scandal
+疑似恋愛	ぎじれんあい		0	0	pseudo-romance; pseudo (mock) love affair
+偽装工作	ぎそうこうさく		0	0	diversionary tactics (maneuvering); disguise; hide by camouflage
+偽装難民	ぎそうなんみん		0	0	fake refugee; phony refugee; illegal migrant disguised as a refugee
+疑問氷解	ぎもんひょうかい		0	0	one's doubts being cleared away (dispelled, resolved)
+逆転優勝	ぎゃくてんゆうしょう		0	0	upset victory; come-from-behind victory
+牛鬼蛇神	ぎゅうきだしん		0	0	wicked and perverse; weird and incoherent
+行儀見習い;行儀見習	ぎょうぎみならい		0	0	learning good manners through apprenticeship (to an upper-class family)
+行商稼業	ぎょうしょうかぎょう		0	0	the peddling trade
+行政手腕	ぎょうせいしゅわん		0	0	skill at administration; one's administrative skills
+玉砕主義	ぎょくさいしゅぎ		0	0	the principle of honorable death and no surrender
+義理一遍	ぎりいっぺん		0	0	perfunctory; going-through-the-motions-sort of (invitation, gift, etc.)
+義理人情	ぎりにんじょう		0	0	duty and humanity; (a sense of) moral obligation and humane feelings
+議論沸騰	ぎろんふっとう		0	0	discussion (argument) becoming heated; debate being in a ferment
+慎重吟味	しんちょうぎんみ		0	0	scrutiny; careful (close) examination (investigation); careful inquiry; careful selection
+野合政権	やごうせいけん		0	0	administration established through an unprincipled political coalition; government of convenience; cabinet created through an unholy alliance
+李下瓜田	りかかでん		0	0	Be careful not to invite the least suspicion; Leave no room for scandal
+牛糞;牛ふん	ぎゅうふん		0	0	cattle manure; cow dung; cowpat; bullshit
+低床	ていしょう		0	0	low floor (platform, vehicle, etc.)
+納め;収め	おさめ		0	0	the end (of); last time (doing); finishing up; closing
+野生犬	やせいいぬ		0	0	wild dog; Asiatic jackal (Canis aureus ssp.); golden jackal|side-striped jackal (carnivore, Canis adustus)
+過電圧	かでんあつ		0	0	overpotential; over-voltage
+収入金額	しゅうにゅうきんがく		0	0	total receipts; income amount
+虎鶫;虎鶇	とらつぐみ;トラツグミ		0	1	White's thrush (Zoothera dauma); scaly thrush
+	ぎらつく;ギラつく	5	0	0	to glare; to dazzle|to glitter
+銀木犀	ぎんもくせい;ギンモクセイ		0	1	tea olive (Osmanthus fragrans); fragrant olive; sweet olive
+野牡丹	のぼたん;ノボタン		0	0	Asian melastome; Melastoma candidum
+野茉莉	えごのき;エゴノキ		0	0	Japanese snowbell; styrax japonica
+ぎゃふんと言う	ぎゃふんという	5	0	0	to be beaten hollow; to be argued into silence
+	ぎゃふん		0	0	speechlessness; state of being unable to argue
+銀塩	ぎんえん		0	0	silver halide; silver salt
+妓生	キーセン;キーサン;ぎせい		0	0	kisaeng (Korean female entertainer)
+	ギャバジン		0	0	gabardine
+穎割れ大根;貝割れ大根	かいわれだいこん		0	0	(white) radish sprouts
+行者忍辱;行者葫	ぎょうじゃにんにく;ギョウジャニンニク		0	1	Alpine leek (Allium victorialis var. platyphyllum)
+低脂肪	ていしぼう		0	0	low-fat
+低脂肪乳	ていしぼうにゅう		0	0	low-fat milk
+	ギラッと;ギラっと;ぎらっと		0	0	dazzlingly
+低燃費	ていねんぴ		0	0	low fuel consumption
+疑問視	ぎもんし		0	0	doubting; questioning; being skeptical (of)
+虎子	まる;こし		0	0	bedpan; chamber pot; potty
+逆手打ち	ぎゃくてうち		0	0	backhand (tennis, etc.)
+虎穴に入らずんば虎子を得ず;虎穴に入らずんば虎児を得ず	こけつにいらずんばこじをえず;こけつにいらずんばこしをえず=虎穴に入らずんば虎子を得ず		0	0	nothing ventured, nothing gained; you will not get the tiger cub without entering the tiger's den
+逆三角関数	ぎゃくさんかくかんすう		0	0	inverse trigonometric function; cyclometric function
+野伏せり;野臥せり	のぶせり		0	0	mountain-dwelling robber; brigand
+野伏;野臥	のぶし		0	0	hermit; mountain ascetic; itinerant priest|mountain-dwelling robber; brigand
+逆引き;逆引	ぎゃくびき		0	0	reverse lookup (e.g. dictionary, address resolution, etc.)
+妓夫	ぎゅう;ぎふ		0	0	pimp; brothel tout
+暁闇	ぎょうあん		0	0	dark before dawn
+過燐酸;過リン酸	かりんさん=過燐酸;かリンさん=過リン酸		0	0	superphosphate
+城	じょう		0	0	castle (in place names)
+疑団	ぎだん		0	0	a doubt that lurks in one's soul and that cannot be resolved
+あごで使う;アゴで使う;顎で使う	あごでつかう=あごで使う,顎で使う;アゴでつかう=アゴで使う	5	0	0	to set somebody to work in an arrogant fashion; to push somebody around; to indicate by pointing one's chin|to chatter; to jaw; to jabber
+義侠の士	ぎきょうのし		0	0	paladin
+擬する	ぎする	s	0	0	to imitate; to copy; to mimic|to enter someone as a candidate|to press (e.g. a weapon against someone's back)|to compare; to liken
+着	ぎ		0	0	clothes; outfit; uniform
+李氏朝鮮	りしちょうせん		0	0	Joseon Dynasty (Korea, 1392-1910); Yi Dynasty
+李朝	りちょう		0	0	Joseon Dynasty (Korea, 1392-1910); Yi Dynasty|Ly Dynasty (Vietnam, 1009-1225)
+漁業者	ぎょぎょうしゃ		0	0	fisherman
+漁船員	ぎょせんいん		0	0	fisherman
+漁船乗組員	ぎょせんのりくみいん		0	0	fisherman
+業務上横領	ぎょうむじょうおうりょう		0	0	corporate embezzlement
+野犬捕獲員	やけんほかくいん		0	0	dogcatcher; dog warden
+収蔵庫	しゅうぞうこ		0	0	storage room
+胎蔵界	たいぞうかい		0	0	Garbhadhatu; Womb Realm; Matrix Realm|Garbhadhatu Mandala; Womb Realm Mandala; Matrix Realm Mandala
+胎蔵界曼荼羅	たいぞうかいまんだら		0	0	Garbhadhatu Mandala; Womb Realm Mandala; Matrix Realm Mandala
+胎蔵	たいぞう		0	0	Garbhadhatu; Womb Realm; Matrix Realm
+低カロリー	ていカロリー		0	0	low-calorie
+	ぎいぎい;ぎーぎー		0	0	creak; squeak; rasping sound
+野戦砲	やせんほう		0	0	field gun
+低公害車	ていこうがいしゃ		0	0	low-emission vehicle
+魏	ぎ		0	0	Wei; Cao Wei; kingdom in China during the Three Kingdoms period (220-266)|Wei; kingdom in China during the Warring States period (403-225 BCE)
+過ちを犯す	あやまちをおかす	5	0	0	to make an error
+技能検定	ぎのうけんてい		0	0	technical skills test; trade skill test
+収納室	しゅうのうしつ		0	0	storage room; closet
+収納庫	しゅうのうこ		0	0	closet; (storage) shed
+銀賞	ぎんしょう		0	0	silver (second-place) prize
+過ぎる;過る	よぎる	5	0	1	to go by; to cross; to pass by; to flash across
+業務課	ぎょうむか		0	0	general affairs section (e.g. in a company); operations division
+業務部	ぎょうむぶ		0	0	general affairs department (e.g. in a company); operations department
+業務上	ぎょうむじょう		0	0	job-related; in the course of one's work
+漁協	ぎょきょう		0	0	fishery cooperative
+	キャンキャン;ギャンギャン;きゃんきゃん;ぎゃんぎゃん		0	0	yelp; yap
+議運委	ぎうんい		0	0	Committee on Rules and Administration (Diet)
+過ちては則ち改むるに憚ること勿れ	あやまちてはすなわちあらたむるにはばかることなかれ		0	0	do not delay in making amends for your wrongs
+偽果	ぎか		0	0	false fruit; pseudocarp
+	ギャグる	5	0	0	to joke; to say something funny
+虎杖	いたどり;イタドリ		0	1	Japanese knotweed (Reynoutria japonica); flowering bamboo
+収集品	しゅうしゅうひん		0	0	collectibles
+胎児性別の判定法	たいじせいべつのはんていほう		0	0	determination of a child's sex before birth (e.g. by ultrasound)
+業革	ぎょうかく		0	0	business restructuring; business reformation; business revolution
+魚醤	ぎょしょう		0	0	fish sauce (made from fermented salted fish)
+	ギクリ;ぎくり		0	0	(with a) start; fright; alarm
+	ぎしぎし;ギシギシ		0	0	creak; squeak; creaking sound
+擬餌鉤;擬餌針	ぎじばり		0	0	artificial fly (fishing); lure; spinner
+儀杖兵	ぎじょうへい		0	0	guard of honour
+議する	ぎする	s	0	0	to consult somebody; to talk something over
+蟻走感	ぎそうかん		0	0	formication; crawling sensation; crispation
+逆推進ロケット	ぎゃくすいしんロケット		0	0	retrorocket
+逆調	ぎゃくちょう		0	0	unfavourable condition; adverse position
+逆コース	ぎゃくコース		0	0	reverse course; reversion
+求肥飴	ぎゅうひあめ		0	0	type of soft Japanese confectionery made with rice flour (somewhat similar to Turkish delight)
+求肥	ぎゅうひ		0	0	type of soft Japanese confectionery made with rice flour (somewhat similar to Turkish delight)
+御する;馭する	ぎょする	s	0	0	to drive (e.g. horse, carriage)|to control; to manage
+吟じる	ぎんじる	1	0	0	to chant; to sing; to recite|to write (a poem); to compose
+ギャル文字	ギャルもじ		0	0	writing system using unconventional characters and symbols, esp. used by young women in texting
+	ギャランドゥー;ギャランドゥ		0	0	happy trail (line of hair from the navel to the genitals); pubic hair
+逆ナン	ぎゃくナン		0	0	women picking up men
+ギフト券	ギフトけん		0	0	gift certificate; gift voucher
+逆ギレ;逆切れ;逆ぎれ	ぎゃくギレ=逆ギレ;ぎゃくぎれ=逆切れ,逆ぎれ		0	0	snapping back (at someone); lashing out (despite being in the wrong); counterblast; counteroffensive
+野心的	やしんてき		0	0	ambitious; enterprising
+野性的	やせいてき		0	0	wild (plants, animals, etc.); uncouth; rough; unpolished
+逆援	ぎゃくえん		0	0	women paying boys for sex
+	ギャルゲ;ギャルゲー		0	0	computer game for men featuring beautiful women characters (usu. adult game)
+ギャル車	ギャルしゃ		0	0	girly car (often full of plastic flowers, stuffed animals, etc.)
+過去問題集	かこもんだいしゅう		0	0	past (exam) question collection
+過去問	かこもん		0	0	past (exam) question collection
+収まりがつかない	おさまりがつかない		0	0	getting nowhere; becoming uncontrollable; getting out of hand; remaining unsatisfied
+逆流性食道炎	ぎゃくりゅうせいしょくどうえん		0	0	reflux esophagitis
+汎発	はんぱつ		0	0	pandemic; widespread
+過ぎ来し方;過ぎこし方;過ぎこしかた	すぎこしかた		0	0	the past; bygone days (years, age, etc.)|the course (route) one has come by; the direction one came from
+慎重論	しんちょうろん		0	0	cautious theory; conservative theory
+野生生物	やせいせいぶつ		0	0	wildlife
+業績不振	ぎょうせきふしん		0	0	poor business performance; economic slump
+過密都市	かみつとし		0	0	overcrowded city
+収縮期	しゅうしゅくき		0	0	systole
+銀ぶら;銀ブラ	ぎんぶら=銀ぶら;ぎんブラ=銀ブラ		0	0	strolling in Ginza
+銀めっき;銀鍍金	ぎんめっき		0	0	silvering; silver-plating
+銀モール	ぎんモール		0	0	silver lace; silver braid
+絎縫い	くけぬい		0	0	blind stitch
+絎針	くけばり		0	0	needle for the blind stitch
+技術点	ぎじゅつてん		0	0	technical score (in figure skating, etc.)
+疑似体験	ぎじたいけん		0	0	simulated experience; simulation
+毎度ありがとうございます;毎度有難うございます;毎度有り難うございます	まいどありがとうございます		0	0	thank you for your continued patronage
+毎度あり	まいどあり		0	0	thank you for your continued patronage
+業績主義	ぎょうせきしゅぎ		0	0	meritocracy; performance-based system; achievement-based system
+議員年金	ぎいんねんきん		0	0	legislators' pension (and retirement benefits)
+腎機能	じんきのう		0	0	kidney function
+腎障害	じんしょうがい		0	0	renal impairment; kidney damage
+低髄液圧症候群	ていずいえきあつしょうこうぐん		0	0	cerebrospinal fluid hypovolemia; CSF hypovolemia; intracranial hypotension syndrome
+過去七仏	かこしちぶつ		0	0	the seven previous incarnations of Buddha
+腎盂炎	じんうえん		0	0	inflammation of the renal pelvis
+疑似科学;擬似科学	ぎじかがく		0	0	pseudoscience
+逆方向	ぎゃくほうこう		0	0	the opposite direction; the other way
+低酸素脳症	ていさんそのうしょう		0	0	hypoxic encephalopathy (brain damage from lack of oxygen)
+そば湯;蕎麦湯	そばゆ		0	0	soba water; water left in the pot after one has boiled soba
+	ギムレット		0	0	gimlet (cocktail)
+偽善売教	ぎぜんばいきょう		0	0	priestcraft (Book of Mormon)
+低所得者	ていしょとくしゃ		0	0	low-income earner
+技師長	ぎしちょう		0	0	chief engineer
+瑠璃虎の尾;兎児尾苗	るりとらのお		0	0	beach speedwell; Veronica Longifolia
+収支決算	しゅうしけっさん		0	0	settling a balance
+過	か		0	0	surplus-; excess-; over-|per- (chemical with more of a certain element than found in other compounds of the same constituents)
+議論になる	ぎろんになる	5	0	0	to get into an argument; to come to discuss|to be controversial (usu. as an adjectival phrase); to be contentious
+野面	のづら		0	0	(surface of) field; plain|unworked surface of (quarried) stone; (rough) surface of plank
+ギリシャ人;ギリシア人	ギリシャじん=ギリシャ人;ギリシアじん=ギリシア人		0	0	Greek (person)
+疑問点	ぎもんてん		3	0	point of uncertainty; unclarified issue; doubt
+業務執行	ぎょうむしっこう		0	0	management (of corporate affairs); business execution; administration of business matters
+虎列剌茸	これらたけ;コレラタケ		0	1	Galerina fasciculata (poisonous mushroom)
+業	ぎょう		5	0	work; business; company; agency|study
+野菜くず;野菜屑	やさいくず		0	0	vegetable scraps
+虎列剌	コレラ		5	1	cholera
+業務支援委託契約書	ぎょうむしえんいたくけいやくしょ		0	0	support services agreement contract
+業務委託個別契約書	ぎょうむいたくこべつけいやくしょ		0	0	individual outsourcing agreement
+葎	むぐら;もぐら;うぐら		0	0	creepers; trailing plants
+逆換	ぎゃっかん;ぎゃくかん		0	0	(logical) inversion
+収穫逓減の法則	しゅうかくていげんのほうそく		0	0	law of diminishing returns; law of diminishing marginal returns
+収入関税	しゅうにゅうかんぜい		0	0	revenue tariff
+技術屋	ぎじゅつや		0	0	engineer; technician
+牛屋	うしや;ぎゅうや		0	0	cowshed|cow farmer|restaurant specializing in beef dishes|store (butcher, etc.) that sells beef
+逆進税	ぎゃくしんぜい		0	0	regressive tax
+胎児死亡	たいじしぼう		0	0	fetal death (foetal); embryonic demise
+	ギニーピッグ;ギニー・ピッグ		0	0	guinea pig
+野蚕	やさん		0	0	wild silkworm
+桑蚕;野蚕	くわこ;くわご		0	1	wild silkworm moth (Bombyx mandarina)
+顎鬚海豹	あごひげあざらし;アゴヒゲアザラシ		0	1	bearded seal (Erignathus barbatus)
+胎生学	たいせいがく		0	0	embryology
+胎児切迫仮死	たいじせっぱくかし		0	0	fetal death due to distress
+ギリシャ陸亀;希臘陸亀	ギリシャりくがめ;ギリシャリクガメ		0	1	European tortoise; Greek tortoise (Testudo graeca)
+銀鮫	ぎんざめ;ギンザメ		0	1	silver chimaera (Chimaera phantasma, species of deep water cartilaginous ghost shark from the Western Pacific)
+収容所群島	しゅうようじょぐんとう		0	0	Gulag Archipelago (Aleksandr Solzhenitsyn)
+逆２乗の法則;逆二乗の法則	ぎゃくにじょうのほうそく		0	0	inverse square law
+	ギャラクシー		0	0	galaxy
+魚影	ぎょえい		0	0	outline of a solitary fish (as seen through the water when fishing, etc.)
+凝然	ぎょうぜん		0	0	stock-still; motionless; frozen in place
+技癢;伎癢	ぎよう		0	0	itching to show off one's abilities
+銀宝	ぎんぽ;ギンポ		0	1	tidepool gunnel (Pholis nebulosa)
+行人偏;彳	ぎょうにんべん		0	0	kanji "going man" radical (radical 60)
+過ちて改めざるこれを過ちという;過ちて改めざる是を過ちという;過ちて改めざる是を過ちと謂う	あやまちてあらためざるこれをあやまちという		0	0	to err and not change one's ways, this is what it is to err
+過ちを文る	あやまちをかざる	5	0	0	to not try to fix an error but rather make it look good on the surface only
+過ちを観て斯に仁を知る	あやまちをみてここにじんをしる	5	0	0	to observe the reasons and types of faults a person makes is to come to know whether they are virtuous or not
+磽确;墝埆	こうかく;ぎょうかく		0	1	stony, fallow land
+燎原	りょうげん		0	0	agricultural burning; setting a field ablaze
+	ぎゅう		0	0	squeezing something tightly; sound made by someone (or something) being squeezed|criticizing someone severely; sound made by someone being criticized|hug
+兎角亀毛	とかくきもう		0	0	things that do not exist; horns on rabbits, fur on turtles
+玉偏	たまへん;ぎょくへん		0	0	kanji "jewel" radical at left (radical 96)
+虎冠	とらかんむり		0	0	kanji "tiger" radical
+虎頭	とらがしら		0	0	kanji "tiger" radical
+行構え	ゆきがまえ;ぎょうがまえ		0	0	kanji "going" radical
+魚田	ぎょでん		0	0	skewered fish, coated with miso and cooked
+胎児認知	たいじにんち		0	0	recognition of an unborn child (for the purposes of claiming nationality)
+羊蹄	ぎしぎし;ようてい;しのね;し;ギシギシ		0	1	Japanese dock (plant) (Rumex japonicus)
+擬似乱数生成器	ぎじらんすうせいせいき		0	0	pseudo-random number generator
+汎称;泛称	はんしょう		0	0	lumping similar things together and giving the group a collective name; collective name; generic term
+逆断層	ぎゃくだんそう		0	0	reverse fault
+そば切り;蕎麦切り;蕎麦切;そば切	そばきり		0	0	soba; Japanese buckwheat noodles
+野兎病	やとびょう		0	0	rabbit fever; tularemia (tularaemia)
+義蜂;鱨	ぎばち;ギバチ		0	1	cut-tailed bullhead (species of catfish, Pseudobagrus aurantiacus)
+野球帽	やきゅうぼう		0	0	baseball cap
+野球チーム	やきゅうチーム		0	0	baseball team
+魚鳥	ぎょちょう		0	0	fishes and birds
+	ギボン		0	0	gibbon
+漁史	ぎょし		0	0	suffix added after a writer's pen name
+慎ましやか	つつましやか		0	0	modest; reserved
+射干玉;野干玉;烏玉;烏珠	ぬばたま		0	0	pitch-black; darkness
+	ギリギリセーフ;ぎりぎりセーフ		0	0	just safe (e.g. just avoiding being late, failing an exam, etc.); only just OK; barely acceptable
+	ギリセーフ		0	0	just safe (e.g. just avoiding being late, failing an exam, etc.); only just OK; barely acceptable
+偽遺伝子	ぎいでんし		0	0	pseudogene
+逆輸入車	ぎゃくゆにゅうしゃ		0	0	reverse-imported vehicle (esp. high-displacement motorcycles meant for sale outside Japan)
+行政職員	ぎょうせいしょくいん		0	0	administrative officer
+魏晋南北朝時代	ぎしんなんぼくちょうじだい		0	0	Wei, Jin, and Southern and Northern Dynasties period (China, 220-589 CE)
+暁新世	ぎょうしんせい		0	0	Paleocene epoch
+逆走	ぎゃくそう		0	0	going in the opposite direction|going against the wind|running or operating a machine in reverse (such as an electric motor)
+凝集素	ぎょうしゅうそ		0	0	agglutinin
+凝集反応	ぎょうしゅうはんのう		0	0	agglutination reaction
+凝集原	ぎょうしゅうげん		0	0	agglutinogen
+腎細胞癌	じんさいぼうがん		0	0	renal cell carcinoma; cancerous kidney tumor
+虎の尾羊歯	とらのおしだ;トラノオシダ		0	1	Asplenium incisum (species of spleenwort)
+虎の尾	とらのお		0	0	tiger's tail|gooseneck loosestrife (species of flowering plant, Lysimachia clethroides)|Asplenium incisum (species of spleenwort)
+擬似乱数;疑似乱数	ぎじらんすう		0	0	pseudorandom number
+行儀よくする;行儀良くする	ぎょうぎよくする	s	0	0	to behave well; to mind one's manners
+黎族;リー族	リーぞく		0	0	Li (people)
+妓	ぎ		0	0	geisha
+義義	ぎぎ;ギギ		0	1	forktail bullhead (species of catfish, Pelteobagrus nudiceps)
+技術用語	ぎじゅつようご		0	0	technical term; technical terminology
+柵;城	き		0	0	fortress (surrounded by a wall, moat, etc.)
+迎撃ミサイル	げいげきミサイル		0	0	interceptor missile
+牛乳計	ぎゅうにゅうけい		0	0	milk meter
+ギャンブル運	ギャンブルうん		0	0	luck in gambling
+過去最高	かこさいこう		0	0	highest ever; record-high; highest on record
+銀蝿;銀蠅	ぎんばえ		0	0	large silvery fly
+銀蜻蜓	ぎんやんま;ギンヤンマ		0	1	lesser emperor (species of dragonfly, Anax parthenope)
+銀河座標	ぎんがざひょう		0	0	galactic coordinates
+銀河群	ぎんがぐん		0	0	group of galaxies
+銀河団	ぎんがだん		0	0	cluster of galaxies
+銀河赤道	ぎんがせきどう		0	0	galactic equator
+坎	かん		0	0	kan (one of the trigrams of the I Ching: water, north)
+行儀悪い	ぎょうぎわるい	i	0	0	bad mannered; naughty; misbehaving
+気	ぎ		0	0	-like nature; -like disposition; -ish temperament
+偽陽性	ぎようせい		0	0	false positive
+偽陰性	ぎいんせい		0	0	false negative
+腎小体	じんしょうたい		0	0	renal corpuscle
+過剰摂取	かじょうせっしゅ		0	0	overdose; excessive consumption
+	ギクッと;ぎくっと;ギクっと		0	0	(with a) start; fright; alarm|creaking; cracking; snapping; popping
+業の深い	ぎょうのふかい	i	0	0	sinful
+のっぺら坊;野箆坊	のっぺらぼう;のっぺらぽう;ぬっぺらぼう=野箆坊		0	1	smooth; flat; lacking bumps and dents|featureless; uneventful|noppera-bō; mythical being with flat featureless face
+低木層	ていぼくそう		0	0	understory (understorey)
+犠牲打	ぎせいだ		0	0	sacrifice hit
+犠牲バント	ぎせいバント		0	0	sacrifice bunt
+低タール	ていタール		0	0	low tar (e.g. of cigarettes)
+低ニコチン	ていニコチン		0	0	low nicotine (e.g. of cigarettes)
+谷地鼠;野地鼠	やちねずみ;ヤチネズミ		0	1	Japanese red-backed vole (Myodes andersoni)|red-backed vole (any rodent of genus Myodes)
+祇園会	ぎおんえ		0	0	Gion Festival (in Kyoto during the month of July, with high point on the 17th)
+過去の再審	かこのさいしん		0	0	historical revisionism
+低料金	ていりょうきん		3	0	low rates
+奎	けい		0	0	Chinese "Legs" constellation (one of the 28 mansions)
+奎宿;斗掻き星;斗搔き星	とかきぼし;けいしゅく=奎宿		0	0	Chinese "Legs" constellation (one of the 28 mansions)
+あごが干上がる;顎が干上がる	あごがひあがる	5	0	0	to lose one's means of livelihood; to become unable to earn a living
+顎のしゃくれた	あごのしゃくれた		0	0	(person) with a turned-up chin
+顎がしゃくれる	あごがしゃくれる	1	0	0	to have a protruding chin; to have a turned-up chin
+漁する	ぎょする	s	0	0	to lust for a woman
+過去進行形	かこしんこうけい		0	0	past progressive tense
+過去完了形	かこかんりょうけい		0	0	past perfect tense
+吏部;李部	りぶ;りほう		0	0	Ministry of Personnel (Tang-dynasty China)
+御史台	ぎょしだい		0	0	Censorate (Later Han and Song-dynasty surveillance agency)
+むせび泣き;咽び泣き;噎び泣き	むせびなき		0	0	sobbing
+胎	たい;はら		0	0	womb
+刑部省	ぎょうぶしょう;うたえただすつかさ;うたえのつかさ		0	0	Ministry of Justice (1869-1871 CE)|Ministry of Justice (under the ritsuryo system)
+煎れる;炒れる;熬れる	いれる	1	0	0	to be roasted; to be parched
+野衾;野臥間	のぶすま		0	0	legendary monster resembling a flying squirrel|Japanese giant flying squirrel (Petaurista leucogenys)|Japanese dish prepared with cooked fish and chicken
+野口啄木鳥	のぐちげら;ノグチゲラ		0	1	Okinawa woodpecker (Sapheopipo noguchii)
+御	ぎょ		0	0	honorific affix|honorific prefix
+虎ノ門事件;虎の門事件	とらのもんじけん		0	0	Toranomon Incident; assassination attempt on Prince Regent Hirohito, Dec. 27, 1923
+	ギラリ;ぎらり;ギョロリ;ぎょろり;ギロリ;ぎろり;ギロッ;ぎろっ		0	0	staring (e.g. eyes); goggling; glaring
+玉音放送	ぎょくおんほうそう		0	0	radio broadcast announcing acceptance of the Potsdam Declaration and the end of the war (recording of Hirohito; broadcast August 15, 1945)
+行政機関個人情報保護法	ぎょうせいきかんこじんじょうほうほごほう		0	0	Law for the Protection of Personal Data Held by Administrative Organs (2003)
+野老	ところ;やろう;トコロ		0	1	Dioscorea tokoro (species of wild yam)|old man living in the countryside
+擬宝珠虫	ぎぼしむし;ギボシムシ		0	1	acorn worm (any hemichordate of class Enteropneusta)
+	ギリギリアウト;ぎりぎりアウト		0	0	just failed (by a small margin); not quite acceptable; just a bit too late
+偽造カード	ぎぞうカード		0	0	forged card (e.g. cash card, credit card); counterfeit card
+虎児	こじ		0	0	tiger cub
+鶚;雎鳩	みさご;しょきゅう=雎鳩;ミサゴ		0	1	osprey (Pandion haliaetus); fish hawk
+野薊	のあざみ;ノアザミ		0	1	Japanese thistle (Cirsium japonicum)
+議	ぎ		0	0	discussion; deliberation|thought; opinion
+腎結石	じんけっせき		0	0	kidney stone; kidney stones; renal calculus
+収骨	しゅうこつ		0	0	collecting bones and remains (e.g. on a battlefield)|putting cremated remains in an urn
+	ギトギト;ぎとぎと;ギタギタ;ぎたぎた		0	0	oily; greasy; sticky
+技術員	ぎじゅついん		0	0	technical assistant; technician
+議会選挙	ぎかいせんきょ		0	0	parliamentary election
+野党党首	やとうとうしゅ		0	0	opposition leader
+	ギーク		0	0	geek
+	ギガビット		0	0	gigabit
+	ギガビットイーサネット;ギガビット・イーサネット		0	0	Gigabit Ethernet
+	ギガヘルツ		0	0	gigahertz
+	ギガモ		0	0	GIGAMO
+ギャランティ型	ギャランティかた		0	0	guarantee type
+過剰規制	かじょうきせい		0	0	overregulation
+過負荷	かふか		0	0	overload
+技術コスト	ぎじゅつコスト		0	0	technology cost
+技術委員会	ぎじゅついいんかい		0	0	technical committee
+技術革命	ぎじゅつかくめい		0	0	technology revolution
+技術検討	ぎじゅつけんとう		0	0	technical investigation
+技術原稿	ぎじゅつげんこう		0	0	technical paper; technical manuscript
+技術交換	ぎじゅつこうかん		0	0	technology exchange
+技術講習	ぎじゅつこうしゅう		0	0	technical course; technical training
+技術仕様書	ぎじゅつしようしょ		0	0	technical specification
+技術支援	ぎじゅつしえん		0	0	technical support
+技術調査	ぎじゅつちょうさ		0	0	technical investigation
+技術的限界	ぎじゅつてきげんかい		0	0	technical limitations; limits of technology
+技術的名称	ぎじゅつてきめいしょう		0	0	technical name
+技術的問題	ぎじゅつてきもんだい		0	0	technical problem, issue
+技術標準	ぎじゅつひょうじゅん		0	0	technology standardization
+技術面で	ぎじゅつめんで		0	0	on a technical level
+技術要件	ぎじゅつようけん		0	0	technical requirement
+擬似乱数列	ぎじらんすうれつ		0	0	pseudo-random number sequence
+擬寸法集合体	ぎすんぽうしゅうごうたい		0	0	assumed-size aggregate
+疑似ＳＲＡＭ	ぎじエスラム		0	0	pseudo static Random Access Memory; PSRAM
+疑似カラー	ぎじカラー		0	0	pseudo color
+疑似コード	ぎじコード		0	0	pseudo code
+疑似マルチタスク	ぎじマルチタスク		0	0	non-preemptive multitasking
+疑似リエントラントプログラム	ぎじリエントラントプログラム		0	0	pseudo reentrant program
+疑似命令	ぎじめいれい		0	0	pseudo instruction
+逆アセンブラ	ぎゃくアセンブラ		0	0	disassembler
+逆アセンブル	ぎゃくアセンブル		0	0	disassembly
+逆クリッピング	ぎゃくクリッピング		0	0	shielding; reverse clipping
+逆フーリエ変換;逆フーリェ変換	ぎゃくフーリエへんかん=逆フーリエ変換;ぎゃくフーリェへんかん=逆フーリェ変換		0	0	inverse Fourier transform
+逆ポーランド記法	ぎゃくポーランドきほう		0	0	reverse Polish notation; RPN
+逆ポーランド表記式計算器	ぎゃくポーランドひょうきしきけいさんき		0	0	calculator with postfix notation logic; calculator with suffix notation logic; calculator with reverse-Polish notation logic
+逆ポーランド表記法	ぎゃくポーランドひょうきほう		0	0	suffix notation; postfix notation; reverse Polish notation
+逆高速フーリエ変換	ぎゃくこうそくフーリエへんかん		0	0	inverse fast Fourier transform
+逆切り落し	ぎゃくきりおとし		0	0	shielding; reverse clipping
+逆多重化	ぎゃくたじゅうか		0	0	demultiplexing
+逆読み	ぎゃくよみ		0	0	backward reading
+逆符号化	ぎゃくふごうか		0	0	decode
+逆編集	ぎゃくへんしゅう		0	0	de-edit
+逆方向ＬＡＮチャネル	ぎゃくほうこうランチャネル		0	0	backward LAN channel
+逆方向通信路	ぎゃくほうこうつうしんろ		0	0	backward channel
+逆方向読取り	ぎゃくほうこうよみとり		0	0	backward reading
+業界規範	ぎょうかいきはん		0	0	industry standard; industry norm
+業界精通者	ぎょうかいせいつうしゃ		0	0	industry expert
+業界標準アーキテクチャ	ぎょうかいひょうじゅんアーキテクチャ		0	0	Industry Standard Architecture; ISA
+業界標準化	ぎょうかいひょうじゅんか		0	0	industry standardization
+業務のカテゴリィ	ぎょうむのカテゴリィ		0	0	functional category
+業務アプリケーション	ぎょうむアプリケーション		0	0	business application; business-oriented software
+業務スケジュール	ぎょうむスケジュール		0	0	task schedule
+業務概要	ぎょうむがいよう		0	0	task overview
+銀行ＡＮＳＥＲ	ぎんこうアンサー		0	0	Automatic answer Network System for Electrical Request
+行の高さ	ぎょうのたかさ		0	0	line height
+行の進む方向	ぎょうのすすむほうこう		0	0	line progression
+行の長さ	ぎょうのながさ		0	0	line length
+行ピッチ	ぎょうピッチ		0	0	line pitch
+行位置	ぎょういち		0	0	line number
+行印字装置	ぎょういんじそうち		0	0	line printer
+行間隔	ぎょうかんかく		0	0	line spacing
+行起点	ぎょうきてん		0	0	line home position
+行始端	ぎょうしたん		0	0	home position of line
+行進行方向	ぎょうしんこうほうこう		0	0	line progression
+行数カウンタ	ぎょうすうカウンタ		0	0	linage-counter
+行送り幅	ぎょうおくりはば		0	0	line spacing
+行送り	ぎょうおくり		0	0	linefeed
+行揃え	ぎょうそろえ		0	0	justify
+行端揃え	ぎょうたんそろえ		0	0	justification
+行番号	ぎょうばんごう		0	0	line number
+行方向	ぎょうほうこう		0	0	line writing direction
+行方向奇偶検査	ぎょうほうこうきぐうけんさ		0	0	longitudinal parity check
+行列演算	ぎょうれつえんざん		0	0	matrix operation
+行列記法	ぎょうれつきほう		0	0	matrix notation
+行列代数	ぎょうれつだいすう		0	0	linear algebra; matrix algebra
+行列表現	ぎょうれつひょうげん		0	0	matrix representation
+行列要素	ぎょうれつようそ		0	0	matrix element
+行枠	ぎょうわく		0	0	line box
+低い優先順位	ひくいゆうせんじゅんい		0	0	low priority (e.g. cell)
+低コスト	ていコスト		0	0	low cost
+低ビットレート	ていビットレート		0	0	low bit rate
+低プライオリティ	ていプライオリティ		0	0	low priority
+低レベル	ていレベル		0	0	low-level
+低域通過フィルタ	ていいきつうかフィルタ		0	0	low pass filter; LPF
+低解像度	ていかいぞうど		0	0	low resolution
+低級言語	ていきゅうげんご		0	0	low-level language
+低周波発振器	ていしゅうははっしんき		0	0	Low Frequency Oscillator; LFO
+低消費電力	ていしょうひでんりょく		0	0	low power consumption
+低消費電力状態	ていしょうひでんりょくじょうたい		0	0	reduced power state
+低水準言語	ていすいじゅんげんご		0	0	low-level language
+低速通信	ていそくつうしん		0	0	low speed communication
+低損失	ていそんしつ		0	0	low loss
+低遅延	ていちえん		0	0	low delay; low latency
+低電圧版Ｘｅｏｎ	ていでんあつばんジーオン		0	0	low voltage xeon
+低電圧版モバイル	ていでんあつばんモバイル		0	0	low voltage mobile (processor)
+低電力	ていでんりょく		0	0	low power (electrical)
+低密度ディスケット	ていみつどディスケット		0	0	low-density diskette
+低容量	ていようりょう		0	0	low capacity
+汎欧州	はんおうしゅう		0	0	pan-European
+汎用ＪＰドメイン名	はんようジェーピードメインめい		0	0	General-use JP Domain Names
+汎用コンピュータ;汎用コンピューター	はんようコンピュータ=汎用コンピュータ;はんようコンピューター=汎用コンピューター		0	0	general purpose computer
+汎用レジスタ;はん用レジスタ	はんようレジスタ		0	0	general purpose register
+汎用階層ファイルモデル;はん用階層ファイルモデル	はんようかいそうファイルモデル		0	0	general hierarchical model
+汎用体;はん用体	はんようたい		0	0	generic unit
+汎用定義;はん用定義	はんようていぎ		0	0	generic definitions
+汎用的試験項目;はん用的試験項目	はんようてきしけんこうもく		0	0	generic test case
+汎用的試験項目群;はん用的試験項目群	はんようてきしけんこうもくぐん		0	0	generic test suite
+汎用入出力制御装置	はんようにゅうしゅつりょくせいぎょそうち		0	0	UIOC; Universal I; O Control unit
+汎用名前付け規則	はんようなまえつけきそく		0	0	Universal Naming Convention
+毎正時データ	まいしょうじデータ		0	0	hourly data
+低血糖症	ていけっとうしょう		0	0	hypoglycaemia; hypoglycemia; glucopenia
+低血糖	ていけっとう		0	0	low blood sugar; hypoglycemia
+過ぎたるは及ばざるがごとし;過ぎたるは及ばざるが如し	すぎたるはおよばざるがごとし		0	0	the last drop makes the cup run over; too much of a good thing; less is more
+過ぎたるは猶及ばざるが如し;過ぎたるはなお及ばざるが如し;過ぎたるはなお及ばざるがごとし	すぎたるはなおおよばざるがごとし		0	0	the last drop makes the cup run over; too much of a good thing; less is more
+迎車	げいしゃ		0	0	taxi en route to a customer
+野球人	やきゅうじん		0	0	baseball player
+胎嚢	たいのう		0	0	fetal sac; foetal sac; gestation sac; gestational sac
+野梅	やばい		0	0	wild Japanese apricot
+銀葉	ぎんよう		0	0	thin sheet of silver; silver foil; silverleaf|censer; incense burner made of a sheet of mica hemmed by silver and placed on charcoal embers, used in incense-smelling ceremony|Japanese mountain ash (Sorbus japonica); Japanese whitebeam
+行間を読む	ぎょうかんをよむ	5	0	0	to read between the lines
+野菜を作る	やさいをつくる	5	0	0	to grow vegetables
+行政条例	ぎょうせいじょうれい		0	0	executive order
+ぎゅうぎゅう詰め	ぎゅうぎゅうづめ		0	0	jam-packed; packed; packed like sardines
+過去の遺産	かこのいさん		0	0	legacy of the past
+技術的解決策	ぎじゅつてきかいけつさく		0	0	technological solution; technical answer
+胎便	たいべん		0	0	first stools passed by a newborn baby; meconium
+城郭都市	じょうかくとし		0	0	fortified city; walled city
+低学歴	ていがくれき		0	0	low-level education; inferior education
+低学歴者	ていがくれきしゃ		0	0	someone with inferior education
+義理マン;義理まん	ぎりマン=義理マン;ぎりまん=義理まん		0	0	sexual intercourse permitted (by a woman) due to a sense of obligation (rather than desire)
+擬す	ぎす	5	0	0	to imitate; to copy; to mimic|to enter someone as a candidate|to press (e.g. a weapon against someone's back)|to compare; to liken
+議す	ぎす	5	0	0	to consult (somebody); to talk something over
+御す	ぎょす	5	0	0	to drive (e.g. horse, carriage)|to control; to manage
+御しやすい;御し易い	ぎょしやすい	i	0	0	easy to deal with; easily manageable; tractable; malleable
+漁す	ぎょす	5	0	0	to lust for a woman
+城隍	じょうこう		0	0	City God (Taoist guardian god of a city)
+議会下院	ぎかいかいん		0	0	lower house (parliament, congress, diet)
+収蔵品	しゅうぞうひん		0	0	collected item; artifact (in museum, etc.)
+銀行間取引	ぎんこうかんとりひき		0	0	interbank transactions
+擬人観	ぎじんかん		0	0	anthropomorphism
+疑問が残る	ぎもんがのこる	5	0	0	for (some) doubtful points to remain
+偽	ぎ		0	0	falseness (logic); falsehood
+野鴨	のがも		0	0	wild duck
+技術審査	ぎじゅつしんさ		0	0	technical review
+牛耳を執る	ぎゅうじをとる	5	0	0	to take the lead in; to control; to be the leader
+牛耳	ぎゅうじ		0	0	ears of an ox
+低糖	ていとう		0	0	low-sugar
+迎合	あど;アド		0	1	deuteragonist; secondary or supporting actor in a noh or kyogen play (possibly multiple actors)
+技術基準適合	ぎじゅつきじゅんてきごう		0	0	technical standards compliance
+技適	ぎてき		0	0	technical standards compliance
+技術基準	ぎじゅつきじゅん		0	0	technical standards
+ＧＡＢＡ	ギャバ		0	0	gamma-aminobutyric acid (GABA)
+逆遺伝学	ぎゃくいでんがく		0	0	reverse genetics
+低価率	ていかりつ		0	0	price reduction rate
+技神に入る	ぎしんにいる	5	0	0	to be divinely skilled
+顎脚	がっきゃく		0	0	maxilliped; gnathopod
+迎え人	むかえびと		0	0	person who goes to greet someone (e.g. at the airport)
+野糞;野ぐそ;野グソ	のぐそ=野糞,野ぐそ;のグソ=野グソ;ノグソ		0	0	defecating outdoors; faeces lying on the ground (feces)
+	ギャーザー		0	0	gather (e.g. in cloth)
+業績連動払い	ぎょうせきれんどうはらい		0	0	performance-based pay; achievement-based pay; payment linked to performance
+魏志	ぎし		0	0	the history of Wei
+収斂進化	しゅうれんしんか		0	0	convergent evolution
+魚食動物	ぎょしょくどうぶつ		0	0	piscivore
+顎下腺	がっかせん		0	0	submandibular gland; submaxillary gland
+金葎;葎草	かなむぐら;カナムグラ		0	1	Japanese hop (Humulus japonicus)
+収縮胞	しゅうしゅくほう		0	0	contractile vacuole
+技術者倫理	ぎじゅつしゃりんり		0	0	engineering ethics
+汎理論	はんりろん		0	0	panlogism
+汎論理主義	はんろんりしゅぎ		0	0	panlogism
+腎臓学	じんぞうがく		0	0	nephrology
+技術的課題	ぎじゅつてきかだい		0	0	technical problem
+技術的な課題	ぎじゅつてきなかだい		0	0	technological task; potential feature; technical problem
+技術開発	ぎじゅつかいはつ		0	0	technological development
+収納代行サービス	しゅうのうだいこうサービス		0	0	receiving agent services; over the counter payment accepted through convenience stores
+収納代行	しゅうのうだいこう		0	0	receiving agent
+	ぎんた		0	0	in case of
+野いちご;野苺	のいちご;ノイチゴ		0	1	wild strawberry (Fragaria vesca)
+銀竜草	ぎんりょうそう;ギンリョウソウ		0	1	Monotropastrum humile (species of saprophytic plant)
+銀竜草擬	ぎんりょうそうもどき;ギンリョウソウモドキ		0	1	Indian pipe (Monotropa uniflora)
+銀鮭	ぎんざけ;ギンザケ		0	1	coho salmon (Oncorhynchus kisutsh); silver salmon
+	ぎくぎく		0	0	jerkily
+	ギチギチ;ぎちぎち		0	0	creakily|close (i.e. with no room to spare)
+	ぎろぎろ;ギロギロ		0	0	glaringly (staring)
+銀目鯛;銀眼鯛	ぎんめだい;ギンメダイ		0	1	silver eye (species of beardfish, Polymixia japonica)
+銀目;銀眼	ぎんめ		0	0	Edo-period unit of silver coinage|steel-blue eyes (e.g. of a cat)|silver eye (species of beardfish, Polymixia japonica)
+翹望	ぎょうぼう		0	0	looking forward (to something); awaiting
+過疎る	かそる	5	0	0	to lose population (e.g. of active forum members, etc.)
+牛ロースステーキ	ぎゅうロースステーキ		0	0	beef loin steak
+ギプス包帯	ギプスほうたい		0	0	plaster cast
+	ギャグマン;ギャグ・マン		0	0	gagman; gag man
+ギャラップ調査	ギャラップちょうさ		0	0	Gallup poll
+銀山猿子	ぎんざんましこ;ギンザンマシコ		0	1	pine grosbeak (Pinicola enucleator)
+擬ポテンシャル	ぎポテンシャル		0	0	pseudopotential
+疑感	ぎかん		0	0	(feelings of) doubt; misgivings; suspicion; qualms
+野襤褸菊	のぼろぎく;ノボロギク		0	1	common groundsel (Senecio vulgaris)
+虎斑木菟;虎斑木兎	とらふずく;トラフズク		0	1	long-eared owl (Asio otus); northern long-eared owl
+	ギャングエイジ;ギャングエージ;ギャング・エイジ;ギャング・エージ		0	0	gang age; preadolescence
+	ギャランティー;ギャランティ;ギャラティー		0	0	guaranty; guarantee|fee paid to performing artists, etc.
+	ギュヨー		0	0	guyot
+擬	ぎ		0	0	pseudo-; quasi-
+野薔薇;野茨;野いばら	のいばら;ノイバラ		0	1	multiflora rose (Rosa multiflora); baby rose; Japanese rose
+	ギャフ		0	0	gaff
+	ギャレー		0	0	galley
+	ギャップレース;ギャップ・レース		0	0	gap lathe
+	ギー		0	0	ghee
+	ギグ		0	0	gig
+	ギルトトップ		0	0	gilt-top
+	ギルト		0	0	gilt|guilt|gilt-edged security; gilt
+	ギルダー		0	0	guilder (former Dutch currency)
+	ギニー		0	0	guinea
+	グルデン;ギュルデン		0	0	gulden; guilder
+	ギヨー		0	0	guyot
+吟ずる	ぎんずる	1	0	0	to chant; to recite; to sing|to write (a poem); to compose
+銀泥	ぎんどろ;ギンドロ		0	1	white poplar (Populus alba)
+銀板写真	ぎんばんしゃしん		0	0	daguerreotype; daguerrotype
+逆カルチャーショック	ぎゃくカルチャーショック		0	0	reverse culture shock
+銀頬蜜吸	ぎんほおみつすい;ギンホオミツスイ		0	1	little wattlebird (Anthochaera lunulata)
+顎沙魚;顎鯊	あごはぜ;アゴハゼ		0	1	forktongue goby (Chaenogobius annularis); chestnut goby
+低所得層	ていしょとくそう		0	0	low income group; low income class
+切れ	ぎれ		0	0	completely using up ...; running out of ...; exhausting ...
+過電流	かでんりゅう		0	0	excess current; over current
+希	ぎ		0	0	Greece; Greek; Greco-
+義を見てせざるは勇なきなり	ぎをみてせざるはゆうなきなり		0	0	knowing what is right and not doing it is a want of courage
+ウサギ跳び;兎跳び;うさぎ跳び	ウサギとび=ウサギ跳び;うさぎとび=兎跳び,うさぎ跳び		0	0	jumping along in a squatting position; bunny-hopping
+過去最悪	かこさいあく		0	0	record low; worst ever
+	ぎこぎこ		0	0	squeak squeak; squeaking
+業界人	ぎょうかいじん		0	0	person in the business (entertainment, music, film, etc.)
+義親	ぎしん		0	0	non-biological parents (step-parents, parents-in-law, etc.)
+蟻蚕	ぎさん		0	0	silkworm (in the first or second instar)
+	ギンギン		0	0	ecstatic; ecstatically|splitting headache
+過疎化	かそか		0	0	depopulation; declining population
+毎冬	まいふゆ		0	0	every winter
+過呼吸	かこきゅう		0	0	hyperventilation; overbreathing; hyperpnea; overventilation
+野萱草	のかんぞう;ノカンゾウ		0	1	day lily (Hemerocallis fulva var. distiche)
+野雁;鴇	のがん;ノガン		0	1	bustard (esp. the great bustard, Otis tarda)
+玉殿	ぎょくでん		0	0	palace decorated with jewels; beautiful palace
+義認	ぎにん		0	0	justification (by faith)
+過激思想	かげきしそう		0	0	extremism; radical belief
+過敏性腸症候群	かびんせいちょうしょうこうぐん		0	0	irritable bowel syndrome; IBS
+義体	ぎたい		0	0	artificial body; cyborg
+擬射影	ぎしゃえい		0	0	quasiprojective
+擬有効	ぎゆうこう		0	0	pseudoeffective
+収容施設	しゅうようしせつ		0	0	reception center (e.g. for refugees) (centre)
+虎柄	とらがら		0	0	tiger pattern; striped (like a tiger)
+虎柄パンツ	とらがらパンツ		0	0	tiger-striped pants
+虎パン	とらパン		0	0	tiger-striped pants|cakes or bread with a tiger pattern or face
+議会上院	ぎかいじょういん		0	0	upper house; senate
+	ぎりぎりまで;ギリギリまで		0	0	until something reaches the very limit; until the very last minute; up to the breaking point
+	ギャッベ		0	0	gabbeh (type of Persian carpet); gabbe; gava; khersak
+逆チョコ	ぎゃくチョコ		0	0	chocolate given by a boy to a girl on Valentine's day (the other way around is the norm in Japan)
+	ギアボックス		0	0	gearbox; gear box
+低浸透圧	ていしんとうあつ		0	0	hypoosmolality; hyposmosis
+低浸襲	ていしんしゅう		0	0	non-invasive approach
+野沢菜	のざわな;ノザワナ		0	1	rape (Brassica rapa); common rape; cole; coleseed
+檉柳	ぎょりゅう;ギョリュウ		0	1	Tamarix chinensis; Chinese tamarisk
+	ガイアナバタフライフィッシュ;フレンチバタフライフィッシュ;タスキチョウチョウウオ;ギアナバタフライ		0	0	French butterflyfish (Prognathodes guyanensis, was Chaetodon guyanensis); Guyana butterflyfish
+	ギニアンエンジェルフィッシュ;アフリカンエンジェル;アフリカン・エンジェル		0	0	Guinean angelfish (Holacanthus africanus); West African angelfish
+過去の物になる;過去のものになる	かこのものになる	5	0	0	to become a thing of the past
+	ギンザメダマシ		0	0	Hydrolagus ogilbyi (species of cartilaginous fish endemic to Australia); Ogilbys ghostshark
+虎斑鮫	とらふざめ;トラフザメ		0	1	zebra shark (Stegostoma fasciatum)
+ギンザメ科	ギンザメか		0	0	Chimaeridae; family of shortnose chimaeras, cartilaginous fish with short round snouts
+ギンザメ属	ギンザメぞく		0	0	Chimaera; genus of cartilaginous fish in the family Chimaeridae
+牛製品	ぎゅうせいひん		0	0	beef products
+銀杏	ぎんなん;ギンナン		0	0	ginkgo nut; gingko nut
+逆転写	ぎゃくてんしゃ		0	0	reverse transcription
+逆転写酵素	ぎゃくてんしゃこうそ		0	0	reverse transcriptase
+行水を使う;行水をつかう	ぎょうずいをつかう	5	0	0	to have a bath in the open air
+迎い	むかい		0	0	meeting; greeting; welcome
+逆性	ぎゃくせい		0	0	inverse; reverse; retro-; contra-
+兎座;うさぎ座	うさぎざ		0	0	Lepus (constellation); the Hare
+野となれ山となれ	のとなれやまとなれ		0	0	I don't care what happens (after this)
+	ギブスサンプリング		0	0	Gibbs sampling
+胎膜	たいまく		0	0	embryonic membrane; fetal membrane; foetal membrane
+議席を失う	ぎせきをうしなう	5	0	0	to lose a seat (in an election)
+議席を奪う	ぎせきをうばう	5	0	0	to unseat someone (in an election); to defeat a sitting member
+低軌道	ていきどう		0	0	low orbit; low earth orbit; LEO
+城楼	じょうろう		0	0	watchtower of a castle
+過疎地域	かそちいき		0	0	underpopulated area; lightly-populated area
+低重力	ていじゅうりょく		0	0	low gravity; subgravity
+過ぎ者;過ぎ物;過者;過物	すぎもの		0	0	someone (e.g. a woman) who is out of one's league; something beyond one's means
+義理が悪い	ぎりがわるい	i	0	0	failing in one's duty (e.g. to someone)
+行徳	ぎょうとく		0	0	virtue gained by practising Buddhism
+胎蔵曼荼羅	たいぞうまんだら		0	0	Garbhadhatu Mandala; Womb Realm Mandala; Matrix Realm Mandala
+技能オリンピック	ぎのうオリンピック		0	0	Skill Olympics; WorldSkills Competition
+行政組織	ぎょうせいそしき		0	0	administrative organization
+銀銭	ぎんせん		0	0	silver coin
+澆季	ぎょうき		0	0	frivolous age; degenerate period in history; decadent age
+議員連盟	ぎいんれんめい		0	0	Diet members caucus; caucus of the Diet
+議連	ぎれん		0	0	Diet members' caucus; caucus of the Diet
+議運	ぎうん		0	0	Committee on Rules and Administration (Diet); House Steering Committee; Standing Committee for House Management
+ギャンブレル屋根	ギャンブレルやね		0	0	gambrel roof
+銀流し	ぎんながし		0	0	silvering; silvered item|person who is all style and no substance; poser
+虎の威を借る狐	とらのいをかるきつね		0	0	person who swaggers about under borrowed authority; small man acting arrogantly through borrowed authority; a fox that borrows the authority of a tiger
+逆向抑制	ぎゃっこうよくせい		0	0	retroactive inhibition
+過去時制	かこじせい		0	0	past tense; preterit tense
+過去最多	かこさいた		0	0	highest ever (number of); record-high; most on record
+収束級数	しゅうそくきゅうすう		0	0	convergent series
+迎い酒	むかいざけ		0	0	morning drink to get rid of a hangover
+牛タン	ぎゅうタン		0	0	beef tongue (a specialty of Sendai); ox tongue
+技術的に困難	ぎじゅつてきにこんなん		0	0	technically difficult
+技術協会	ぎじゅつきょうかい		0	0	technology association; technology institute
+技協	ぎきょう		0	0	technology association; technology institute|technical cooperation
+Ｎ;ｎ	エヌ		0	0	N; n
+宜陽殿;儀陽殿	ぎようでん		0	0	pavilion housing imperial treasures and historical artifacts (in Heian Palace)
+凝華舎;凝花舎	ぎょうかしゃ		0	0	court ladies' residence (in the inner Heian Palace)
+擬斗	ぎとう		0	0	fight scene; stage combat; staged sword fight
+過疎地	かそち		0	0	underpopulated area; lightly-populated area
+銀面	ぎんめん		0	0	silver-plated champron
+儀礼刀	ぎれいとう		0	0	ceremonial sword
+	ギアラ		0	0	reed tripe; beef abomasum
+行政手続;行政手続き	ぎょうせいてつづき		0	0	administrative procedure
+行政手続法	ぎょうせいてつづきほう		0	0	Administrative Procedures Act (1993)
+過去最大	かこさいだい		0	0	largest ever; biggest; record
+低所;低処	ていしょ		0	0	low ground
+銀食器	ぎんしょっき		0	0	silverware; silver tableware
+毎夏	まいなつ		0	0	every summer
+	ぎいとん		0	0	squeaking or creaking (followed by a thump)
+牛肉屋	ぎゅうにくや		0	0	butcher specializing in beef; dealer in beef|beef-hotpot restaurant
+虐遇	ぎゃくぐう		0	0	ill-treatment; abuse
+牛鍋屋	ぎゅうなべや		0	0	beef-hotpot restaurant
+蕎麦がき;蕎麦掻き;蕎麦掻;蕎麦搔き	そばがき		0	0	buckwheat dumpling; buckwheat mash; buckwheat dough ball
+極め;決め	ぎめ		0	1	contracted regular payment, e.g. monthly, weekly, etc.; by the (month, week, etc.)
+収去	しゅうきょ		0	0	removal
+過雁	かがん		0	0	flying goose
+欺罔	きもう;きぼう;ぎもう		0	0	deception; defrauding someone; fooling someone; swindling
+過酷事故	かこくじこ		0	0	severe accident (esp. relating to a nuclear reactor)
+低体温症	ていたいおんしょう		0	0	hypothermia
+低体温麻酔	ていたいおんますい		0	0	hypothermic anesthesia; hypothermic anaesthesia
+低体温法	ていたいおんほう		0	0	therapeutic hypothermia; induced hypothermia
+ギロチン破断	ギロチンはだん		0	0	guillotine break; guillotine rupture
+低速中性子	ていそくちゅうせいし		0	0	slow neutron
+低レベル放射性廃棄物	ていレベルほうしゃせいはいきぶつ		0	0	low-level radioactive waste
+過失責任主義	かしつせきにんしゅぎ		0	0	fault liability principle
+腎症	じんしょう		0	0	nephropathy
+ギランバレー症候群	ギランバレーしょうこうぐん		0	0	Guillain-Barre syndrome
+汎適応症候群	はんてきおうしょうこうぐん		0	0	general adaptation syndrome
+	ギャングスター		0	0	gangster
+技術導入	ぎじゅつどうにゅう		0	0	technology import; introduction of foreign technology
+野狐	のぎつね;やこ		0	0	wild fox
+野狐禅	やこぜん		0	0	self-styled Zen philosophy; sciolism; dabbling in Zen
+低濃度	ていのうど		0	0	low concentration
+蕎麦ボーロ	そばボーロ		0	1	buckwheat cookie
+魚鱗癬	ぎょりんせん		0	0	ichthyosis
+技術科学大学	ぎじゅつかがくだいがく		0	0	university of technology; science and technology college
+技科大	ぎかだい		0	0	university of technology; science and technology college
+技術科	ぎじゅつか		0	0	vocational-technical
+魚種	ぎょしゅ		0	0	fish species
+顎動脈	がくどうみゃく		0	0	maxillary artery
+炒り粉;煎り粉;炒粉	いりこ		0	0	parched rice flour
+煎ずる	せんずる	1	0	0	to boil; to decoct; to infuse
+銀鑞	ぎんろう		0	0	hard solder; silver solder
+銀行割引	ぎんこうわりびき		0	0	banker's discount; bank discount
+銀鮒	ぎんぶな;ギンブナ		0	1	Carassius langsdorfii
+銀紙鯵;銀亀鯵;銀河目鯵	ぎんがめあじ;ギンガメアジ		0	1	bigeye trevally (Caranx sexfasciatus); bigeye jack; great trevally; six-banded trevally
+過剰反応	かじょうはんのう		0	0	overreaction
+虎鱚	とらぎす;トラギス		0	1	harlequin sandsmelt (Parapercis pulchella)
+過マンガン酸塩	かマンガンさんえん		0	0	permanganate
+過誤腫	かごしゅ		0	0	hamartoma; benign malformation resembling a neoplasm
+過ヨウ素酸;過沃素酸	かヨウそさん=過ヨウ素酸;かようそさん=過沃素酸		0	0	periodic acid
+過眠症	かみんしょう		0	0	hypersomnia
+過形成	かけいせい		0	0	hyperplasia
+過塩素酸塩	かえんそさんえん		0	0	perchlorate
+過塩素酸	かえんそさん		0	0	perchloric acid
+過塩化物	かえんかぶつ		0	0	perchloride
+汎化;般化	はんか		0	0	generalization (psychology, linguistics, etc.)
+そば飯;蕎麦飯	そばめし		0	1	soba and rice cooked together along with meat, vegetables, etc. on a metal plate
+議事日程	ぎじにってい		0	0	agenda; calendar of proceedings; order of the day
+過激主義	かげきしゅぎ		0	0	extremism; radicalism
+義理にも	ぎりにも		0	0	in all conscience; in honour; in duty bound
+収集癖;蒐集癖	しゅうしゅうへき		0	0	collecting mania; mania for collecting; collectionism
+野球評論家	やきゅうひょうろんか		0	0	baseball commentator
+逆行性健忘症	ぎゃっこうせいけんぼうしょう		0	0	retrograde amnesia
+逆浸透膜	ぎゃくしんとうまく		0	0	reverse osmosis membrane
+業務委託	ぎょうむいたく		0	0	outsourcing; subcontracting
+偽造パスポート	ぎぞうパスポート		0	0	fake passport; forged passport
+収賄事件	しゅうわいじけん		0	0	bribery case; bribery scandal; graft case
+収集日	しゅうしゅうび		0	0	collection day (for rubbish)
+業務上過失致死傷	ぎょうむじょうかしつちししょう		0	0	professional negligence resulting in injury or death
+収容作業	しゅうようさぎょう		0	0	collecting bodies (of casualties, etc.); recovering bodies
+野締め	のじめ		0	0	killing one's catch on the spot (e.g. a bird)|killing a fish immediately to preserve its freshness
+過熱気味	かねつぎみ		0	0	overheated; hyper-; overearnest
+行草	ぎょうそう		0	0	running and cursive scripts
+犠牲になる	ぎせいになる	5	0	0	to be sacrificed; to fall victim to; to fall prey to
+技術格差	ぎじゅつかくさ		0	0	disparity in technology; technological gap; technology gap
+過去最低	かこさいてい		0	0	lowest ever; record-low; lowest on record
+過剰融資	かじょうゆうし		0	0	excessive lending; excessive loan; over-financing
+行事予定	ぎょうじよてい		0	0	schedule of events; calendar of events
+業務純益	ぎょうむじゅんえき		0	0	net business profits
+過少資本	かしょうしほん		0	0	inadequate capital; undercapitalization
+収支計画	しゅうしけいかく		0	0	income and expenditure plan
+野巫	やぶ		0	0	rural female shaman|unlearned Zen practitioner
+技術顧問	ぎじゅつこもん		0	0	technical advisor; expert advisor
+業種別	ぎょうしゅべつ		0	0	industry-classified
+野芥子;野罌粟;苦菜	のげし;ノゲシ		0	1	sow thistle (Sonchus oleraceus); milk thistle
+議長国	ぎちょうこく		0	0	host country (e.g. for a meeting); chair country
+技術陣	ぎじゅつじん		0	0	engineering staff
+	ギモーヴ;ギモーブ		0	0	marshmallow
+野蛮国	やばんこく		0	0	uncivilized country; savage land
+野生絶滅	やせいぜつめつ		0	0	Extinct in the Wild (conservation status); EW
+魚翅	ユイチー;イウチー;ぎょし		0	0	shark fin
+過剰行動	かじょうこうどう		0	0	hyperactivity; excess activity
+義務を課す	ぎむをかす	5	0	0	to place an obligation; to impose a duty; to obligate
+行政官庁	ぎょうせいかんちょう		0	0	administrative office; government agency
+牛飯	ぎゅうめし		0	0	rice covered with beef and vegetables
+腎静脈	じんじょうみゃく		0	0	renal vein
+腎盂腎炎	じんうじんえん		0	0	pyelonephritis
+腎;村戸	じん=腎;むらと;むらど		0	0	kidney
+胎齢	たいれい		0	0	embryonic age; fetal age; foetal age
+胎脂	たいし		0	0	vernix; vernix caseosa
+胎芽	たいが		0	0	embryo|bulbil
+胎盤早期剥離	たいばんそうきはくり		0	0	premature separation of the placenta
+胎盤形成	たいばんけいせい		0	0	placentation
+胎座	たいざ		0	0	placenta
+胎児性癌	たいじせいがん		0	0	embryonal carcinoma
+胎児仮死	たいじかし		0	0	fetal distress; foetal distress
+胎位	たいい		0	0	presentation (of a fetus)
+胎位異常	たいいいじょう		0	0	malpresentation
+魚粕;魚かす;魚滓	ぎょかす;うおかす		0	0	fish meal
+野生児	やせいじ		0	0	feral child
+野鳥観察	やちょうかんさつ		0	0	birdwatching; birding
+漁業水域	ぎょぎょうすいいき		0	0	fishing zone; fishery waters
+過剰虹	かじょうにじ		0	0	supernumerary rainbow
+君	ぎみ		0	0	suffix appended to somebody else's family members
+収納箱	しゅうのうばこ		0	0	storage box; chest
+ギャン泣き;ぎゃん泣き	ギャンなき=ギャン泣き;ぎゃんなき=ぎゃん泣き		0	0	screaming fit; tantrum; (baby) crying hysterically
+	ギャン;グォン		0	0	cry of a goose
+偽性アルドステロン症	ぎせいアルドステロンしょう		0	0	pseudohyperaldosteronism; pseudoaldosteronism
+過酸化アセトン	かさんかアセトン		0	0	acetone peroxide; triacetone triperoxide; peroxyacetone; TATP
+漁舟	ぎょしゅう		0	0	small fishing boat; fishing smack
+欺詐	ぎさ		0	0	fraud; fraudulence; dupery; hoax
+逆オークション	ぎゃくオークション		0	0	reverse auction; name-your-price auction
+虎嘯	こしょう		0	0	tiger's howling|being out and active in the world (of a hero, etc.)
+過疎スレ	かそスレ		0	0	dead thread (e.g. in forum); inactive thread
+ギャル語	ギャルご		0	0	sociolect spoken in the Tokyo area by gyaru
+虎皮	こひ		0	0	tiger fur
+低年齢	ていねんれい		0	0	young (e.g. young children); of few years
+ギニア狒狒	ギニアひひ;ギニアヒヒ		0	1	Guinea baboon (Papio papio)
+戯称	ぎしょう		0	0	jocular name; jocular term; humorous nickname
+逆写像	ぎゃくしゃぞう		0	0	inverse mapping
+戯弄	ぎろう		0	0	teasing; toying with somebody's emotions
+疑心暗鬼を生ず	ぎしんあんきをしょうず		0	0	suspicion begets monsters
+低線量被曝;低線量被ばく	ていせんりょうひばく		0	0	low level radiation; low dose irradiation; low dose exposure
+低線量	ていせんりょう		0	0	low dose (e.g. radiation)
+汎用品	はんようひん		0	0	general-purpose item; multi-purpose thing; generic product
+煎茶道	せんちゃどう		0	0	sencha tea ceremony; Way of Sencha Tea; Chinese-influenced Japanese tea ceremony using leaf tea rather than powdered tea, assoc. with the Ōbaku school of zen
+過量服用	かりょうふくよう		0	0	drug overdose
+漁業協同組合	ぎょぎょうきょうどうくみあい		0	0	fishery cooperative association; fisherman's cooperative association
+低密度リポ蛋白質	ていみつどリポたんぱくしつ		0	0	low-density lipoprotein; LDL
+低密度リポ蛋白;低密度リポタンパク	ていみつどリポたんぱく=低密度リポ蛋白;ていみつどリポタンパク=低密度リポタンパク		0	0	low-density lipoprotein; LDL
+野面石	のづらいし		0	0	quarry stone; unprocessed stone
+銀文字	ぎんもじ		0	0	silver-gilt letters; silvery letters
+逆セクハラ	ぎゃくセクハラ		0	0	reverse sexual harassment; sexual harassment of males by females
+	ギアトレーン;ギヤトレイン;ギアトレイン;ギヤトレーン;ギア・トレーン;ギヤ・トレイン;ギア・トレイン;ギヤ・トレーン		0	0	gear train
+逆元	ぎゃくげん		0	0	inverse element
+過酸化カルシウム	かさんかカルシウム		0	0	calcium peroxide
+義務的経費	ぎむてきけいひ		0	0	mandatory expense; required expenses
+技術書	ぎじゅつしょ		0	0	technical book
+行乞	ぎょうこつ		0	0	going on an alms round (for food); going begging (for food); going to ask for alms of food; pindacara
+野壺;野壷	のつぼ		0	0	night-soil reservoir dug in the field; field latrine
+	きゃっ;キャー;ぎゃあ;キャッ;きゃあ;ギャー;ぎゃっ;ギャッ		0	0	yikes!; eek!; ouch!; blech|ook; eek|customer
+野生種	やせいしゅ		0	0	wild species (as opposed to domesticated species)
+過越;過ぎ越し;過越し	すぎこし		0	0	Passover; Pesach|Easter
+行疫神	ぎょうやくじん;ぎょうえきじん		0	0	god of pestilence; god who spreads infectious diseases
+低湿地	ていしつち		0	0	slough; swampy lowland; moor; marsh
+銀行振込;銀行振込み;銀行振り込み	ぎんこうふりこみ		0	0	bank transfer
+凝固剤	ぎょうこざい		0	0	coagulant; coagulating agent
+	ギガワロス		0	0	LMAO; ROFL; ROFLMAO; hahahaha
+低カリウム血症	ていカリウムけつしょう		0	0	hypokalemia; hypokalaemia
+漁業監視船	ぎょぎょうかんしせん		0	0	fishery inspection boat; fishery patrol boat
+野海棠	のかいとう;ノカイトウ		0	1	Malus spontanea (species of apple tree)
+野風増	のふうぞう;のふうぞ;ノフウゾ		0	0	rascal
+過疎債	かそさい		0	0	depopulation bond; funding measure for depopulated areas
+銀行レース	ぎんこうレース		0	0	safe bet (in horse racing); sure thing
+魚眼	ぎょがん		0	0	fish eye
+牛ロース	ぎゅうロース		0	0	beef roast; beef sirloin
+胎児性アルコール症候群	たいじせいアルコールしょうこうぐん		0	0	fetal alcohol syndrome; FAS
+業務発明	ぎょうむはつめい		0	0	invention developed as a result of one's work
+野生化	やせいか		0	0	going feral (of a species); reverting to wild; escape
+ギプスを嵌める;ギブスを嵌める	ギプスをはめる=ギプスを嵌める;ギブスをはめる=ギブスを嵌める	1	0	1	to put in a (plaster) cast
+逆差別	ぎゃくさべつ		0	0	reverse discrimination
+行政事務	ぎょうせいじむ		0	0	administrative affairs
+野田藤	のだふじ;のだのふじ;ノダフジ		0	0	Japanese wisteria (Wisteria floribunda)
+銀雪	ぎんせつ		0	0	silver-glittering snow
+行優先	ぎょうゆうせん		0	0	row-major (e.g. vector)
+業法	ぎょうほう		0	0	industry law; law regulating a certain industry
+逆位置	ぎゃくいち		0	0	inverted position (tarot card, etc.); reversed position
+慎重を期する	しんちょうをきする	s	0	0	to be careful; to take the utmost care
+兎汁	うさぎじる		0	0	rabbit soup
+郁子;野木瓜	むべ;うべ=郁子;ムベ		0	1	Japanese staunton-vine (Stauntonia hexaphylla)
+野遊山	のゆさん		0	0	outing to the fields and mountains
+野遊	やゆう		0	0	outing (e.g. flower watching, hunting, picking wildflowers); excursion
+行水名残	ぎょうずいなごり		0	0	end of outdoor baths (in autumn)
+犠牲を払う	ぎせいをはらう	5	0	0	to make sacrifices for; to pay dearly for
+ギョロ目;ぎょろ目	ギョロめ=ギョロ目;ぎょろめ=ぎょろ目		0	0	bulging eyes; goggle eyes; saucer eyes
+虎ばさみ;虎挟み	とらばさみ;トラバサミ		0	1	steel trap; foothold trap; bear trap
+低炭水化物ダイエット	ていたんすいかぶつダイエット		0	0	low-carbohydrate diet; low-carb diet
+牛串	ぎゅうくし		0	0	skewered beef
+魚眼石	ぎょがんせき		0	0	apophyllite; fish-eye stone
+毎日更新	まいにちこうしん		0	0	daily update; updating daily
+	ギシアン		0	0	sex; sexual intercourse
+	ギシギシアンアン		0	0	sex; sexual intercourse; sound of bed creaking and woman moaning
+狎れる	なれる	1	0	0	to get too familiar with; to become too familiar with
+銀シャリ;銀舎利	ぎんシャリ=銀シャリ;ぎんしゃり=銀舎利		0	0	cooked white rice
+虎に翼	とらにつばさ		0	0	making the strong even stronger
+	ギャップイヤー;ギャップ・イヤー		0	0	gap year; yearlong break taken between high school and university
+あご割れ;顎割れ;アゴ割れ	あごわれ=あご割れ,顎割れ;アゴわれ=アゴ割れ		0	0	cleft chin
+	ギロ;グィロ;グイロ		0	0	güiro
+業界用語	ぎょうかいようご		0	0	industry terminology; professional jargon; buzzword
+嫌い	ぎらい		0	0	dislike; hatred; fear
+偽経	ぎきょう		0	0	apocryphal sutra (composed in China or Japan)
+低栄養	ていえいよう		0	0	undernutrition; undernourishment; malnutrition; poor nutrition
+毎正時	まいしょうじ		0	0	every hour on the hour
+兎蝙蝠	うさぎこうもり;ウサギコウモリ		0	1	brown long-eared bat (Plecotus auritus); common long-eared bat; brown big-eared bat
+野外フェスティバル	やがいフェスティバル		0	0	(outdoor) music festival
+野外フェス	やがいフェス		0	0	(outdoor) music festival
+偽装請負	ぎそううけおい		0	0	disguised contracting; fake subcontract; hiring a temporary employee and paying for the completion of the work rather than the work itself, thereby avoiding have to pay benefits
+魚形	ぎょけい		0	0	fish-shaped; fish-like; pisciform
+低騒音	ていそうおん		0	0	low-noise; quiet
+トラ箱;虎箱	トラばこ=トラ箱;とらばこ=虎箱		0	0	drunk tank; cell for holding drunks
+低評価	ていひょうか		0	0	low rating; bad reputation
+牛脂注入肉	ぎゅうしちゅうにゅうにく		0	0	processed meat injected with a beef tallow mixture
+牛脂脂肪酸	ぎゅうししぼうさん		0	0	tallow acid; tallowate
+迎恩	げいおん		0	0	welcoming reception
+牛すじ;牛スジ;牛筋	ぎゅうすじ=牛すじ,牛筋;ぎゅうスジ=牛スジ		0	0	beef sinew; beef tendon
+義父母	ぎふぼ		0	0	parents-in-law
+義理の親	ぎりのおや		0	0	parent-in-law; parents-in-law
+低位株	ていいかぶ		0	0	low-priced stock; low-level stock
+野菜工場	やさいこうじょう		0	0	vegetable plant; vegetable factory; closed growing system for year-round production of vegetables
+吟行	ぎんこう		0	0	going to famous sightseeing spots, ruins, etc. seeking inspiration for waka or haiku|reciting or composing poetry while strolling
+行政不服審査法	ぎょうせいふふくしんさほう		0	0	Administrative Appeal Act (1962); Administrative Complaint Investigation Law
+	ギープ		0	0	geep; goat-sheep chimera or hybrid
+逆転写ポリメラーゼ連鎖反応	ぎゃくてんしゃポリメラーゼれんさはんのう		0	0	reverse transcription polymerase chain reaction; RT-PCR
+低品質	ていひんしつ		0	0	low quality; poor quality
+収益管理	しゅうえきかんり		0	0	increase in profit; increase in profitability; augmentation of earnings; revenue management
+野試合	のじあい		0	0	outdoor kendo match|casual match; non-competitive match
+野音	やおん		0	0	outdoor concert hall; band shell; bandstand
+野外音楽堂	やがいおんがくどう		0	0	outdoor concert hall; band shell; bandstand
+行書体	ぎょうしょたい		0	0	semi-cursive style (of writing Chinese characters); running style
+義肢装具士	ぎしそうぐし		0	0	prosthetist and orthotist
+低温やけど;低温火傷	ていおんやけど		0	0	moderate-temperature burn; cold burn
+業務上過失傷害罪	ぎょうむじょうかしつしょうがいざい		0	0	bodily injury caused by negligence in the conduct of business; accidental infliction of injury in the conduct of business
+胎内くぐり;胎内潜り	たいないくぐり		0	0	going through a cave, grass ring or the interior of a large Buddhistic statue, etc. (symbolizing rebirth)|narrow grotto (into which a person can barely fit)
+胎内仏;胎内佛	たいないぶつ		0	0	small Buddhist image inside another Buddhist image
+銀あん;銀餡	ぎんあん		0	0	thin starchy sauce
+収益化	しゅうえきか		0	0	monetization; monetizing
+毎日のように	まいにちのように		0	0	almost every day; almost daily
+銀鏡	ぎんきょう		0	0	silver mirror
+銀鏡反応	ぎんきょうはんのう		0	0	silver mirror reaction
+李下	りか		0	0	underneath a Japanese plum tree
+	ギタギタ;ギッタギタ;ギタンギタン;ギッタンギッタン		0	0	severely beaten up; thoroughly defeated; completely destroyed|severely damaged; battered; beat-up; tattered
+	ぎったんばっこん;ぎったんばっこ		0	0	seesaw; teeter-totter
+行政代執行	ぎょうせいだいしっこう		0	0	administrative subrogation
+過酷尋問	かこくじんもん		0	0	harsh interrogation; enhanced interrogation
+顎クイ	あごクイ;アゴクイ		0	0	suddenly lifting somebody's face by their chin (in a domineering yet romantic fashion)
+御しがたい;御し難い	ぎょしがたい	i	0	0	hard to control; unmanageable
+	ギガンテス		0	0	Gigantes (Greek mythology); Giants
+	ギガース		0	0	Giant
+擬似外国会社	ぎじがいこくがいしゃ		0	0	pseudo-foreign company; company based abroad but whose main country of business is Japan
+行列店	ぎょうれつてん		0	0	restaurant with long lines
+野風	のかぜ		0	0	wind in the fields
+野萵苣	のぢしゃ;のぢさ;ノヂシャ		0	1	corn salad (Valerianella olitoria); lamb's lettuce
+虎目石;虎眼石	とらめいし;とらのめいし;こがんせき=虎眼石		0	0	tigereye; tiger's-eye
+擬情語	ぎじょうご		0	0	psychomime; ideophone depicting mental state or sensation
+魚卵	ぎょらん		0	0	fish eggs; roe; hard roe
+銀歯	ぎんば		0	0	silver-capped tooth
+過期産	かきさん		0	0	post-term delivery; postmature delivery
+業務日誌	ぎょうむにっし		0	0	business diary; job sheet; operational record; logbook
+義和団の乱	ぎわだんのらん		0	0	Boxer Rebellion; Boxer Uprising; Yihetuan Movement
+	ギュメ;ギユメ		0	0	angle bracket; guillemet
+野次を飛ばす;ヤジを飛ばす;やじを飛ばす	やじをとばす=野次を飛ばす,やじを飛ばす;ヤジをとばす=ヤジを飛ばす	5	0	0	to heckle; to jeer
+虎斑蛙	とらふがえる;トラフガエル		0	1	Indian bullfrog (Hoplobatrachus tigerinus); bull frog; golden frog
+銀湯鯉	ぎんゆごい;ギンユゴイ		0	1	barred flagtail (Kuhlia mugil); five-bar flagtail
+銀行法	ぎんこうほう		0	0	Banking Law|Bank of Japan Act (1981)
+行政庁	ぎょうせいちょう		0	0	administrative agency; government authorities
+過干渉	かかんしょう		0	0	excessive meddling (esp. by parents); excessive interference
+ギロチン窓	ギロチンまど		0	0	double-hung window; sash window
+逆格子	ぎゃくこうし		0	0	reciprocal lattice (crystallography)
+城山薇	しろやまぜんまい;シロヤマゼンマイ		0	1	Osmunda banksiifolia (species of fern)
+偽鱗茎;仮鱗茎	ぎりんけい		0	0	pseudobulb
+偽球茎;擬球茎	ぎきゅうけい		0	0	pseudobulb
+野冊	やさつ		0	0	plant press; field press
+偽花	ぎか		0	0	pseudanthium; flower head
+玉眼	ぎょくがん		0	0	eyes made of crystal, glass, etc. inserted into the head of a Buddhist statue|beautiful female eyes
+銀葉金雀枝	ぎんようえにしだ;ギンヨウエニシダ		0	1	Atlas broom (Argyrocytisus battandieri)
+野飼い	のがい		0	0	pasturing (e.g. cattle); turning loose (to graze)
+低年齢化	ていねんれいか		0	0	age lowering; reduction in age
+業販	ぎょうはん		0	0	selling to traders; wholesaling; trade sales
+業者販売	ぎょうしゃはんばい		0	0	selling to traders; wholesaling; trade sales
+収取	しゅうしゅ		0	0	collection; acquisition
+銀むつ;銀ムツ;銀鯥	ぎんむつ=銀むつ,銀鯥;ぎんムツ=銀ムツ;ギンムツ		0	0	Patagonian toothfish (Dissostichus eleginoides)
+牛肺疫;ウシ肺疫	ぎゅうはいえき=牛肺疫;うしはいえき=牛肺疫;ウシはいえき=ウシ肺疫		0	0	contagious bovine pleuropneumonia; CBPP
+ギリシア火薬	ギリシアかやく		0	0	Greek fire
+過剰適応	かじょうてきおう		0	0	overfitting
+腎砂	じんさ		0	0	renal sand; kidney sand; gravel
+犠牲者を出す	ぎせいしゃをだす	5	0	0	to claim victims; to cause casualties
+犠牲者が出る	ぎせいしゃがでる	1	0	0	to claim victims; to leave casualties
+腎虚	じんきょ		0	0	(male) emaciation due to sexual overindulgence
+儀礼的無関心	ぎれいてきむかんしん		0	0	civil inattention; civil indifference
+偽典	ぎてん		0	0	pseudepigrapha
+	ぎる	5	0	0	to swipe; to nick; to pilfer; to steal
+魚目燕石	ぎょもくえんせき		0	0	imitation that looks identical to the original; fake causing the original to lose value
+逆レイプ	ぎゃくレイプ		0	0	reverse rape; sexual assault by a female of a male
+偽薬効果	ぎやくこうか		0	0	placebo effect
+過多月経	かたげっけい		0	0	hypermenorrhea; menorrhagia
+過労自死	かろうじし		0	0	suicide brought on by excessive overwork
+過労自殺	かろうじさつ		0	0	suicide brought on by excessive overwork
+野外活動	やがいかつどう		0	0	outdoor activity
+顎をしゃくる	あごをしゃくる	5	0	0	to jerk one's chin; to nod toward; to point one's chin at
+顎の骨;あごの骨	あごのほね		0	0	jawbone; mandible
+銀玉	ぎんだま		0	0	silver ball
+逆電	ぎゃくでん		0	0	(TV or radio host) calling a listener
+逆電圧	ぎゃくでんあつ		0	0	reverse voltage
+	ギロピタ		0	0	gyros; doner kebab
+	ギロス		0	0	gyros; doner kebab
+炒り米;煎り米;炒米;煎米	いりごめ		0	0	parched rice; roasted rice
+炒り湯;煎り湯;炒湯;煎湯	いりゆ		0	0	roasted rice broth; roasted rice broth soup
+業務支援	ぎょうむしえん		0	0	business support
+城将	じょうしょう		0	0	commander of a castle
+牛すね;牛スネ;牛脛	ぎゅうすね=牛すね,牛脛;ぎゅうスネ=牛スネ		0	0	beef shin; beef shank; gravy beef
+低予算	ていよさん		0	0	low budget; low-budget
+	ギルティ;ギルティー		0	0	guilty
+汎アジア主義	はんアジアしゅぎ		0	0	Pan-Asianism
+虎豹	こひょう		0	0	tigers and leopards|daring person (animal, etc.); ferocious (person)
+逆位	ぎゃくい		0	0	(chromosomal) inversion
+汎用性	はんようせい		0	0	versatility; multiplicity of use
+	ぎりぎり;ギリギリ		5	0	grinding (sound); grating; gnashing|forcefully; strongly; with effort; (binding) tightly
+低酸素症	ていさんそしょう		0	0	hypoxia
+城館	じょうかん		0	0	fortified mansion
+低温生物学	ていおんせいぶつがく		0	0	cryobiology; low-temperature biology
+低温物理学	ていおんぶつりがく		0	0	cryogenics; cryophysics
+ギルト債	ギルトさい		0	0	gilt-edged security; gilt-edged bond
+野戦食	やせんしょく		0	0	field ration
+行政上	ぎょうせいじょう		0	0	administrative
+戯言;戲言	ぎげん		0	0	joke; jest
+低速ギヤ	ていそくギヤ		0	0	low gear; low-speed gear
+低周波公害	ていしゅうはこうがい		0	0	low-frequency noise pollution; low-frequency pollution
+低周波地震	ていしゅうはじしん		0	0	low-frequency earthquake
+行末	ぎょうまつ		0	0	end of a line (of writing); line break
+低緊張乳児	ていきんちょうにゅうじ		0	0	floppy infant
+虎は死して皮を留め人は死して名を残す	とらはししてかわをとどめひとはししてなをのこす		0	0	he has not lived that lives not after death; the great use of life is to spend it for something that will outlast it; tigers leave their hide when they die; men leave their name
+業務委託契約	ぎょうむいたくけいやく		0	0	outsourcing agreement; operating agreement; subcontracting arrangement
+低炭素鋼	ていたんそこう		0	0	low-carbon steel
+低炭素	ていたんそ		0	0	low-carbon
+集束レンズ;収束レンズ	しゅうそくレンズ		0	0	condenser lens; converging lens
+	ギターシンセサイザー;ギター・シンセサイザー		0	0	guitar synthesizer; guitar synthesiser
+技術的特異点	ぎじゅつてきとくいてん		0	0	technological singularity; singularity
+低塩	ていえん		0	0	low-salt; low-sodium
+低塩醤油;低塩醬油	ていえんしょうゆ		0	0	low-salt soy sauce (containing around 13% salt)
+俎上の魚	そじょうのうお		0	0	being in a helpless situation; (like a) fish on a chopping board
+偽装結婚	ぎそうけっこん		0	0	sham marriage; fake marriage
+野良アプリ	のらアプリ		0	0	non-store app; smartphone app not distributed through the official smartphone stores
+虎狼痢	コロリ		0	1	cholera
+虎口を逃れて竜穴に入る	ここうをのがれてりゅうけつにいる		0	0	out of the frying pan into the fire; out of the tiger's mouth into the dragon's den
+虎海老	とらえび;トラエビ		0	1	tora velvet shrimp (Metapenaeopsis acclivis)
+虎蛾	とらが;トラガ		0	1	Chelonomorpha japona (species of owlet moth)
+擬音係	ぎおんがかり		0	0	foley artist; sound effects person
+ギャラ飲み	ギャラのみ		0	0	getting paid to go out drinking (usu. a set amount to cover the taxi fare home)
+虎天牛	とらかみきり;トラカミキリ		0	1	wasp beetle (Cerambycidae)
+城下かれい;城下鰈	しろしたがれい;シロシタガレイ		0	0	marbled sole (Pleuronectes yokohamae) (esp. caught in Beppu bay)
+吟醸	ぎんじょう		0	0	ginjō sake; high-quality sake brewed by low temperature fermentation from white rice milled to 60%
+牛脂注入加工肉	ぎゅうしちゅうにゅうかこうにく		0	0	processed meat injected with a beef tallow mixture
+ギャンブル依存症	ギャンブルいぞんしょう;ギャンブルいそんしょう		0	0	gambling addiction; compulsive gambling
+過労死ライン	かろうしライン		0	0	karoshi line (official measure of excessive hours of overtime per month)
+	ギリー		0	0	gillie (shoe); ghillie
+	ギリースーツ;ギリー・スーツ		0	0	ghillie suit
+疑問に思う	ぎもんにおもう	5	0	0	to doubt; to think (something is) doubtful; to wonder; to be suspicious
+魚肉ソーセージ	ぎょにくソーセージ		0	0	fish sausage
+銀古美	ぎんふるび		0	0	antique silver finish
+野戦糧食	やせんりょうしょく		0	0	field ration; combat ration
+ＧＩＦ	ジフ;ギフ		0	0	GIF; graphics interchange format
+蟯虫症;ぎょう虫症	ぎょうちゅうしょう		0	0	pinworm infection; enterobiasis
+燎原の火	りょうげんのひ		0	0	wildfire
+収拾がつかない;収拾が付かない	しゅうしゅうがつかない	i	0	0	out of hand; uncontrollable; out of control; messy
+収拾がつかなくなる;収拾が付かなくなる	しゅうしゅうがつかなくなる	5	0	0	to get out of hand; to become uncontrollable; to boil over
+凝華	ぎょうか		0	0	deposition (phase transition); desublimation
+牛ミンチ	ぎゅうミンチ		0	0	minced beef; ground beef
+野菜室	やさいしつ		0	0	crisper (e.g. in refrigerator); vegetable drawer; produce compartment
+	ぎっくり;ギックリ		0	0	with surprise; with a start|fiercely (glare; in kabuki)
+低反発枕;低反発まくら	ていはんぱつまくら		0	0	memory foam pillow
+低反発マットレス	ていはんぱつマットレス		0	0	memory foam mattress
+収納スペース	しゅうのうスペース		0	0	storage space (esp. in a home)
+過去世	かこぜ		0	0	one's previous life
+過去生	かこせい		0	0	one's previous life
+逆卍	ぎゃくまんじ		0	0	right-facing swastika; clockwise swastika
+顎足付き;あご足付き	あごあしつき		0	1	paid expenses (meals and transport)
+過塩素酸アンモニウム	かえんそさんアンモニウム		0	0	ammonium perchlorate
+銀砂	ぎんしゃ;ぎんさ		0	0	silver powder|white sand
+虐待死	ぎゃくたいし		0	0	death by (child) abuse; (child) abuse resulting in death
+凝結核	ぎょうけつかく		0	0	condensation nucleus
+銀行丸め	ぎんこうまるめ		0	0	bankers' rounding
+義務化	ぎむか		0	0	making obligatory; making compulsory
+低家賃	ていやちん		0	0	low rent; peppercorn rent
+牛肉麺	ぎゅうにくめん;ニョウロウミェン;ニョウローメン		0	0	beef noodle soup
+牛タン戦術	ぎゅうタンせんじゅつ		0	0	filibustering
+野外露出	やがいろしゅつ		0	0	public exhibitionism
+逆に言えば;逆にいえば	ぎゃくにいえば		0	0	if anything; conversely; putting it the other way around; coming at it from the opposite angle
+逆に言うと;逆にいうと	ぎゃくにいうと		0	0	if anything; conversely; putting it the other way around; coming at it from the opposite angle
+噎せっぽい;咽せっぽい	むせっぽい	i	0	1	choking; stifling; suffocating
+低み	ひくみ		0	0	low place; low-lying area; flat
+過橋米線	かきょうべいせん		0	0	rice noodle soup (Yunnan cuisine); crossing-the-bridge noodles
+業務命令	ぎょうむめいれい		0	0	order (to an employee from management)
+玉酒	ぎょくしゅ		0	0	high-grade sake
+技能実習生	ぎのうじっしゅうせい		0	0	technical intern trainee; foreign trainee in Japan on a technical intern training visa
+技能実習制度	ぎのうじっしゅせいど		0	0	technical intern training program (for foreigners)
+兎眼	とがん		0	0	lagophthalmos; hare's eye
+虐待者	ぎゃくたいしゃ		0	0	abuser (of a person or animal)
+牛骨	ぎゅうこつ		0	0	beef bone (used to make stock); cattle bone; bovine bone
+あごを出す;顎を出す	あごをだす	5	0	0	to be exhausted; to be worn out; to be done in
+逆向き	ぎゃくむき		0	0	opposite direction; reverse|retrorse
+汎米	はんべい		0	0	Pan-American
+汎米主義	はんべいしゅぎ		0	0	Pan-Americanism
+野球肘	やきゅうひじ		0	0	Little League elbow; pitcher's elbow; baseball elbow
+	ギャザリング		0	0	gathering
+毎度のごとく;毎度の如く	まいどのごとく		0	0	as always; as usual
+偽乳	ぎにゅう		0	0	artificial breasts; fake breasts
+業容	ぎょうよう		0	0	nature of business; business operations
+業務分掌	ぎょうむぶんしょう		0	0	division of administrative responsibilities
+低糖質	ていとうしつ		0	0	low-carb; low sugar
+低炭水化物	ていたんすいかぶつ		0	0	low-carbohydrate; low-carb
+野合戦	のがっせん;のあわせいくさ		0	0	battle in the open; battle on an open field
+蕎麦つゆ;そば汁;蕎麦汁	そばつゆ		0	1	soba dipping sauce
+	ギターソロ;ギター・ソロ		0	0	guitar solo
+業績給	ぎょうせききゅう		0	0	performance-based pay; payment by results
+偽装表示	ぎそうひょうじ		0	0	false labeling; false advertising
+逆玉の輿	ぎゃくたまのこし		0	0	man marrying into wealth and power
+ギニア虫症	ギニアちゅうしょう		0	0	Guinea worm disease; dracunculiasis
+ギニアワーム症	ギニアワームしょう		0	0	Guinea worm disease; dracunculiasis
+吟	ぎん		0	0	recitation (of a poem); chanting; singing|composition (of a poem); composed poem|classical Chinese poetry form|stress of sound in noh song
+過酢酸	かさくさん		0	0	peracetic acid; peroxyacetic acid
+野菜類	やさいるい		0	0	(edible) greens; leafy greens; vegetables
+	ギグエコノミー;ギグ・エコノミー		0	0	gig economy
+煎	ジョン;チョン		0	1	jeon; Korean dish of meat, vegetables, etc. coated in flour and egg and fried
+行蘊	ぎょううん		0	0	formation of volition; aggregate of volition
+汎スラブ主義	はんスラブしゅぎ		0	0	pan-Slavism
+汎ゲルマン主義	はんゲルマンしゅぎ		0	0	pan-Germanism
+汎愛主義	はんあいしゅぎ		0	0	philanthropinism; educational system established by J. B. Basedow
+汎アフリカ主義	はんアフリカしゅぎ		0	0	Pan-Africanism
+汎神教	はんしんきょう		0	0	pantheism
+汎イスラム主義	はんイスラムしゅぎ		0	0	Pan-Islamism
+銀朱	ぎんしゅ		0	0	vermilion; scarlet
+魚菜	ぎょさい		0	0	fish and vegetables; side dishes (e.g. with rice)
+低地帯	ていちたい		0	0	low-lying region; lowland; basal zone
+城下の盟;城下の盟い	じょうかのちかい;じょうかのめい=城下の盟		0	0	capitulation; surrender; treaty signed under coercion
+郎	ろう		0	0	nth son|lang; official title in ancient China
+銀行主義	ぎんこうしゅぎ		0	0	banking principle; banking doctrine
+行法	ぎょうほう;ぎょうぼう		0	0	carrying out of rules; enforcing the law; execution|practice of Buddhism; Buddhist training
+煎り胡麻;炒り胡麻;煎胡麻	いりごま;イリゴマ		0	1	roasted sesame seeds
+低スペック	ていスペック		0	0	low-spec|having nothing to compete with (on the dating scene); having nothing going for one; being a lost cause
+過渡特性	かととくせい		0	0	transient characteristics
+過重労働	かじゅうろうどう		0	0	overwork; working too hard
+低リスク	ていリスク		0	0	low-risk
+逆転ホームラン	ぎゃくてんホームラン		0	0	unexpected comeback
+野生豚;野生ブタ	やせいぶた=野生豚;やせいブタ=野生ブタ		0	0	feral pig
+野菜庫	やさいこ		0	0	crisper (e.g. in refrigerator); vegetable drawer; produce compartment
+逆もまた然り;逆もまたしかり	ぎゃくもまたしかり		0	0	vice versa; also the converse; reverse is true
+逆も然り;逆もしかり	ぎゃくもしかり		0	0	vice versa; also the converse; reverse is true
+低懸念	ていけねん		0	0	Least Concern (conservation status); LC
+逆３Ｐ	ぎゃくさんピー		0	0	reverse threesome (e.g. with two men and a woman instead of two women and one man)
+炒り煮;煎り煮;いり煮	いりに		0	0	simmering after frying
+野宿者	のじゅくしゃ		0	0	outdoor sleeper; rough sleeper; homeless person
+蟻浴	ぎよく		0	0	anting (bird activity)
+野手選択	やしゅせんたく		0	0	fielder's choice
+	ギフテッド		0	0	gifted (person); intellectual giftedness
+銀皮症	ぎんぴしょう		0	0	argyria; argyrosis
+行刑	ぎょうけい		0	0	execution of a sentence (esp. imprisonment)
+毎度毎度	まいどまいど		0	0	all the time; every single time|thank you (for your continued patronage)
+業務用スーパー	ぎょうむようスーパー		0	0	wholesale supermarket
+吟味役	ぎんみやく		0	0	auditor (Edo period); examiner; inquisitor; investigator|winner (of the most rounds, i.e. a full game)
+虎は千里往って千里還る;虎は千里行って千里帰る	とらはせんりいってせんりかえる		0	0	a parent will do anything for their child; a tiger will walk a thousand leagues and a thousand leagues back (for its cub)
+低	てい		0	0	low (level, value, price, etc.)
+技術的負債	ぎじゅつてきふさい		0	0	technical debt (implied cost of additional rework caused by choosing an initial limited solution); design debt; code debt
+儀式的	ぎしきてき		0	0	ceremonial; ritual; ritualistic; formal
+過去最少	かこさいしょう		0	0	fewest ever; fewest on record; record-low
+顎マスク	あごマスク		0	1	wearing a face mask over one's chin
+顎関節症	がくかんせつしょう		0	0	temporomandibular joint disorder; temporomandibular joint dysfunction; TMD; TMJ
+過充電	かじゅうでん		0	0	overcharging (e.g. a battery); overcharge
+迎え舌	むかえした		0	0	sticking out one's tongue when putting food in one's mouth
+逆側	ぎゃくがわ		0	0	opposite side; other side
+野辺の送り	のべのおくり		0	0	funeral; burial (service); funeral procession
+逆罪	ぎゃくざい		0	0	crime of killing one's master or parent (Edo period)|very grave sin
+義実家	ぎじっか		0	0	spouse's parents' home; in-law's home
+ギャラン反射;ガラント反射	ギャランはんしゃ=ギャラン反射;ガラントはんしゃ=ガラント反射		0	0	Galant reflex
+逆向性健忘	ぎゃっこうせいけんぼう		0	0	retrograde amnesia
+虎豆;とら豆	とらまめ		0	0	tiger bean; tiger's eye bean
+業務スーパー	ぎょうむスーパー		0	0	wholesale supermarket; supermarket catering to businesses
+疑問符がつく;疑問符が付く	ぎもんふがつく	5	0	0	the question remains; it comes into question
+低層住居専用地域	ていそうじゅうきょせんようちいき		0	0	low-rise residential zone
+過失相殺	かしつそうさつ		0	0	comparative negligence
+逆質問	ぎゃくしつもん		0	0	asking a question back (e.g. to an interviewer)
+野郎ども;野郎共	やろうども		0	0	bastards; guys; lads

@@ -1,0 +1,1550 @@
+為せる	させる	1	3	1	to make (someone) do|to allow (someone) to
+ねじ回し;ネジ回し;螺子回し	ねじまわし=ねじ回し,螺子回し;ネジまわし=ネジ回し		0	0	screwdriver
+鼯鼠;鼺鼠	むささび;むざさび;ムササビ		0	1	Japanese giant flying squirrel (Petaurista leucogenys)
+墺太利	オーストリア		0	1	Austria
+為;爲;為め	ため		7	1	good; advantage; benefit; welfare|sake; purpose; objective; aim|consequence; result; effect|affecting; regarding; concerning
+為さる	なさる	5	5	1	to do
+なし終える;為し終える;為しおえる	なしおえる	1	0	0	to accomplish; to finish
+なし終わる;為し終わる;為しおわる	なしおわる	5	0	0	to finish
+為す;成す	なす	5	6	1	to build up; to establish|to form; to become (a state)|to accomplish; to achieve; to succeed in|to change into|to do; to perform
+して遣る;為て遣る;為てやる	してやる	5	0	1	to do for (someone)|to take in; to deceive; to hoodwink
+為に;爲に	ために		3	1	for; for the sake of; to one's advantage; in favor of|because of; as a result of
+なり手;成り手;成手;為り手;為手	なりて		0	0	person willing to take on a role; willing candidate
+為る	する	s	5	1	to do; to carry out; to perform|to cause to become; to make (into); to turn (into)|to serve as; to act as; to work as|to wear (clothes, a facial expression, etc.)|to judge as being; to view as being; to think of as; to treat as
+為ん術;詮術	せんすべ		0	0	(proper) methods
+為悪い;為難い;し難い	しにくい;しがたい=為難い,し難い	i	0	1	hard to do
+為果せる	しおおせる	1	0	0	to accomplish
+し過ぎる;為過ぎる	しすぎる	1	3	1	to overdo; to do too much
+し合う;為合う	しあう	5	0	1	to do together
+し残す;為残す	しのこす	5	0	0	to leave unfinished
+為初め	しそめ		0	0	outset; beginning
+為初める	しそめる	1	0	0	to begin to do
+人となり;為人	ひととなり		0	0	hereditary disposition; temperament; nature
+し尽くす;し尽す;為尽くす;為尽す	しつくす	5	0	0	to leave nothing undone; to do all in one's might; to do everything possible
+為政家	いせいか		0	0	politician
+為政者	いせいしゃ		1	0	statesman; administrator; politician; policymaker
+し続ける;為続ける	しつづける	1	3	0	to continue to do; to persist in doing
+体たらく;為体	ていたらく;テイタラク		0	0	(unpleasant) state of affairs; predicament; mess
+為替	かわせ;かわし		7	0	money order; draft|exchange (e.g. foreign)
+為替レート	かわせレート		0	0	exchange rate
+為替管理	かわせかんり		1	0	exchange control
+為替銀行	かわせぎんこう		1	0	exchange bank
+為替手形	かわせてがた		0	0	bill of exchange; draft; draught
+為替尻	かわせじり		0	0	balance of exchange
+為替相場	かわせそうば		5	0	exchange rates
+為落し	しおとし		0	0	omission; oversight
+為落ち	しおち		0	0	omission; oversight
+為落とす;為落す	しおとす	5	0	0	to fail to do; to make light of; to neglect
+人生の真っ盛り	じんせいのまっさかり		0	0	prime of life; noontide of life
+挺;梃	ちょう		0	0	counter for long and narrow things such as guns, scissors, spades, hoes, inksticks, palanquins, candles, jinrikishas, shamisen, oars, etc.
+一肌脱ぐ;ひと肌脱ぐ;人肌脱ぐ	ひとはだぬぐ	5	0	0	to pitch in and help; to give someone a hand
+うかがい知る;窺い知る;伺い知る;窺いしる	うかがいしる	5	0	0	to perceive; to understand
+窺う;覗う	うかがう	5	0	1	to peep (through); to peek; to examine (esp. covertly)|to await (one's chance)|to guess; to infer; to gather; to surmise
+窺知	きち		0	0	perception; understanding
+街角;町角	まちかど		6	0	street corner
+確かに;慥かに	たしかに		0	0	surely; certainly
+確かめる;慥かめる	たしかめる	1	6	0	to ascertain; to check; to make sure
+確言	かくげん		0	0	assertion; confirmation
+確固;確乎	かっこ		4	0	firm; unshakeable; resolute
+確執	かくしつ		5	0	discord; antagonism
+確実	かくじつ		7	0	certain; sure; definite; reliable
+確実性	かくじつせい		0	0	certainty
+確実度	かくじつど		0	0	certainty
+確証	かくしょう		1	0	conclusive evidence; positive proof; definite proof; confirmation
+確信	かくしん		7	0	conviction; belief; confidence
+確定	かくてい		7	0	decision; settlement|definition
+確答	かくとう		0	0	definite answer
+確認	かくにん		7	0	confirmation; verification; validation; review
+確認書	かくにんしょ		0	0	certificate
+確保	かくほ		7	0	securing; obtaining; ensuring; guarantee|belay; belaying
+確報	かくほう		1	0	definite report; confirmed data
+確約	かくやく		4	0	firm promise; definite promise
+確率	かくりつ		7	0	probability; likelihood; chances
+確率モデル	かくりつモデル		0	0	stochastic model
+確率過程	かくりつかてい		0	0	stochastic process
+確率誤差	かくりつごさ		0	0	random error
+確率標本	かくりつひょうほん		0	0	random sample
+確率変数	かくりつへんすう		0	0	stochastic variable; random variable
+確率密度関数	かくりつみつどかんすう		0	0	probability density function
+確率論	かくりつろん		0	0	probability theory
+確立	かくりつ		7	0	establishment; settlement
+樺;桜皮	かば=樺;かんば=樺;かにわ;カバ		1	1	birch (esp. Japanese white birch)
+樺色;蒲色	かばいろ		0	0	reddish yellow
+危める;殺める	あやめる	1	0	0	to wound; to murder
+机;案	つくえ;つき=机		7	0	desk
+机上;几上	きじょう		4	0	on the desk|theoretical; academic; armchair (e.g. plan); desktop
+机上の空論	きじょうのくうろん		0	0	armchair theory; impracticable theory
+欺き惑わす	あざむきまどわす	5	0	0	to deceive and lead astray
+欺く	あざむく	5	5	0	to deceive; to delude; to trick; to fool|to be as ... as ... (e.g. "as bright as day", "as beautiful as a rose")
+欺瞞;欺まん	ぎまん		1	0	deception; deceit
+欺騙	きへん;ぎへん		0	0	deception; deceit; cheating|military deception
+区	く		7	0	ward; borough; city (in Tokyo)|district (e.g. electoral); section; zone (e.g. postal)
+区域	くいき		7	0	limits; boundary; domain; zone|area (e.g. in programming languages)
+区会	くかい		0	0	ward assembly
+区会議員	くかいぎいん		0	0	ward assemblyman
+区間	くかん		7	0	section (of track, etc.); segment; dimension|interval
+区間列車	くかんれっしゃ		0	0	local train
+区議	くぎ		4	0	ward assemblyman
+区検	くけん		1	0	local prosecutor
+区裁判所	くさいばんしょ		0	0	local court
+区処	くしょ		0	0	dividing for administrative purposes; partition; division
+区切り;句切り	くぎり		5	0	punctuation; pause; juncture|end; (place to) stop
+区長	くちょう		5	0	head of a ward; mayor of a ward; chief administrator of a ward
+区点	くてん		0	0	Japanese character set row and column index ('separator' encoding)
+区内	くない		5	0	in the ward or borough
+区費	くひ		0	0	ward expenses
+区分	くぶん		7	0	division; section; demarcation; partition
+区分け	くわけ		1	0	division; section; demarcation; (traffic) lane
+区別;區別	くべつ		7	0	distinction; differentiation; classification
+区民	くみん		5	0	ward residents
+区役所	くやくしょ		6	0	ward office; council (regional)
+携える	たずさえる	1	6	0	to carry in one's hand; to carry with one; to have on one's person; to bear|to take along (someone); to take (someone) with one; to be accompanied by
+携わる	たずさわる	5	6	0	to engage in; to participate in; to take part in; to be involved in
+携行	けいこう		1	0	carrying (on one's person); taking with one
+携帯	けいたい;ケータイ;ケイタイ		7	0	carrying (on one's person or in the hand)|mobile phone; cell phone
+携帯電話	けいたいでんわ		3	0	mobile telephone; cellular telephone
+欠け;闕け;缺け	かけ		0	0	fragment; splinter|wane (of the Moon)
+欠ける;缺ける;闕ける	かける	1	5	0	to be chipped; to be damaged; to be broken|to be lacking; to be missing|to be insufficient; to be short; to be deficient; to be negligent toward|to wane (e.g. moon); to go into eclipse
+紺	こん		7	0	navy blue; deep blue
+紺色	こんいろ		0	0	deep blue; navy blue
+紺青	こんじょう		0	0	Prussian blue; deep blue; dark blue; ultramarine
+紺地	こんじ		0	0	dark blue ground|dark blue cloth
+紺碧	こんぺき		1	0	deep blue; azure
+削ぐ;殺ぐ	そぐ	5	0	0	to chip (off); to shave (off); to slice (off); to sharpen|to dampen (e.g. enthusiasm); to discourage; to weaken; to reduce
+殺し	ころし		5	0	murder; killing; murderer
+殺し屋	ころしや		1	0	professional killer; hit man
+殺し文句	ころしもんく		1	0	clincher; pick-up line; honeyed phrase; telling phrase
+殺す	ころす	5	7	0	to kill; to slay; to murder; to slaughter|to suppress; to block; to hamper; to destroy (e.g. talent)|to suppress (a voice, feelings, etc.); to hold back; to stifle (a yawn, laugh, etc.); to hold (one's breath)|to put out (a runner)|to pawn; to put in hock
+殺意	さつい		4	0	intent to kill; intent to murder; urge to kill; murderous impulse
+殺害	さつがい;せつがい;せちがい		5	0	killing; murder
+殺気	さっき		5	0	thirst for blood; bloodlust; determination to kill
+殺菌	さっきん		4	0	sterilization; sterilisation; disinfection
+殺傷	さっしょう		4	0	killing and wounding; bloodshed
+殺真菌薬	さつしんきんやく		0	0	fungicide
+殺人	さつじん		7	0	murder; homicide; manslaughter
+殺人鬼	さつじんき		0	0	bloodthirsty killer; cold-blooded murderer; homicidal maniac
+殺人者	さつじんしゃ		0	0	killer; murderer
+殺人的	さつじんてき		0	0	horrible; deadly; punishing; murderous
+殺人未遂	さつじんみすい		0	0	attempted murder
+殺陣	たて;さつじん		1	0	sword battle (staged for television, etc.); sword fight
+殺生	せっしょう		1	0	killing; destruction of life|cruel; heartless; callous; brutal
+殺虫	さっちゅう		1	0	killing insects or pests
+殺虫剤	さっちゅうざい		4	0	insecticide; pesticide
+殺到	さっとう		6	0	rush; flood; deluge
+殺伐	さつばつ		0	0	brutal (atmosphere, society, etc.); savage; fierce; violent
+殺風景	さっぷうけい		1	0	dreary; bleak; monotonous; barren|tasteless; unrefined
+仕業;為業	しわざ		4	0	deed (esp. negative); act; action; one's doing
+仕済ます;為済ます	しすます	5	0	1	to succeed as planned; to carry through; to accomplish
+し始める;為始める;仕始める	しはじめる	1	0	0	to begin (doing); to start (doing)
+仕手;為手	して		5	0	doer; performer|protagonist (in noh or kyogen); hero; leading part; main character|speculator (in trading)
+仕草;仕種;為種	しぐさ		4	0	gesture; movement; action; behavior|acting; performance
+仕送り;為送り	しおくり		6	0	allowance; remittance; sending (someone) an allowance
+し直す;仕直す;為直す;仕なおす	しなおす	5	0	0	to do over; to remake; to resume
+仕付ける;為付ける	しつける	1	0	1	to be used to; to get accustomed to; to be in the habit of doing|to train; to discipline; to teach manners|to tack (in needlework); to baste|to plant (esp. rice seedlings)
+仕留める;為留める	しとめる	1	1	0	to bring down (an animal, opponent, etc.); to kill; to shoot dead; to shoot down
+伺い事	うかがいごと		0	0	inquiry; enquiry
+窺い探る;伺い探る	うかがいさぐる	5	0	0	to spy out
+伺う	うかがう	5	6	0	to ask; to inquire; to hear; to be told|to implore (a god for an oracle); to seek direction (from your superior)|to visit|to speak to (a large crowd at a theatre, etc.)
+伺候	しこう		0	0	waiting upon (someone)
+刺	し		0	0	calling card
+刺さる	ささる	5	6	0	to stick into (of something with a sharp point); to prick; to pierce; to get stuck (in)|to resonate emotionally; to move
+刺し	さし		4	0	grain thief; sharpened tube for testing rice in bags|sashimi (sliced raw fish)|stabbing; piercing; pricking
+刺し貫く	さしつらぬく	5	0	0	to pierce
+刺し殺す	さしころす	5	1	0	to stab to death
+刺し傷;刺傷	さしきず		0	0	stab wound; puncture wound; bite (e.g. from a insect); sting
+刺し通す;刺通す	さしとおす	5	0	0	to stab; to pierce; to run through (e.g. with a sword)
+刺し網	さしあみ		1	0	gill net
+刺す	さす	5	6	0	to pierce; to stab; to prick; to stick|to sting; to bite|to sew; to stitch; to embroider|to pole (a boat)|to catch (with a limed pole)
+刺客	しかく;しきゃく		0	0	assassin|to assassinate
+刺股;刺叉;指叉;刺又	さすまた;サスマタ		0	1	sasumata; man catcher; two-pronged weapon for catching criminals
+刺殺	しさつ		1	0	stabbing to death|putting out
+刺繍;刺しゅう;刺繡	ししゅう		4	0	embroidery
+刺傷	ししょう		0	0	stab; puncture wound
+刺衝	ししょう		0	0	stabbing; stimulation
+刺身;刺し身	さしみ		6	0	sashimi (raw sliced fish, shellfish or crustaceans)
+刺身包丁;刺身庖丁;刺し身包丁	さしみぼうちょう		0	0	sashimi knife
+刺草;蕁麻	いらくさ;イラクサ;じんま=蕁麻;おいら=蕁麻		0	1	Urtica thunbergiana (species of stinging nettle)
+とげ抜き;刺抜き	とげぬき		0	0	tweezers; forceps
+刺絡	しらく		0	0	bloodletting
+示し合わせる;示し合せる	しめしあわせる	1	1	0	to arrange beforehand; to make a sign to each other; to conspire
+示す	しめす	5	7	0	to (take out and) show; to demonstrate; to tell; to exemplify|to point out (finger, clock hand, needle, etc.)|to indicate; to show; to represent; to signify
+示唆	しさ		6	0	suggestion; hint; implication
+示談	じだん		4	0	settlement out of court; private settlement
+示力図	じりょくず		0	0	force diagram
+尺	しゃく		1	0	shaku (unit of distance approximately equal to 30.3 cm)|rule; measure; scale|length
+尺貫法	しゃっかんほう		0	0	old Japanese system of weights and measures
+尺度	しゃくど		4	0	gauge; standard; measure; criterion|length; size|(measuring) rule; scale
+尺八	しゃくはち		1	0	shakuhachi; end-blown fippleless bamboo flute|blow job; fellatio
+飾る;餝る;錺る;荘る	かざる	5	7	0	to decorate; to ornament; to adorn|to display; to exhibit; to put on show; to arrange|to mark (e.g. the day with a victory); to adorn (e.g. the front page); to grace (e.g. the cover)|to affect (a manner); to keep up (appearances); to embellish; to dress up
+診る	みる	1	6	0	to examine (medically)
+診察	しんさつ		6	0	medical examination
+診察台	しんさつだい		0	0	examination table (at a doctor's office)
+診断	しんだん		7	0	diagnosis; medical examination
+診断書	しんだんしょ		0	0	medical certificate
+診療	しんりょう		7	0	diagnosis and treatment; medical care
+診療支援	しんりょうしえん		0	0	diagnostic aid
+人	じん		4	0	-ian (e.g. Italian); -ite (e.g. Tokyoite)|-er (e.g. performer, etc.); person working with ...|man; person; people
+人	と		0	0	person
+人でなし;人で無し	ひとでなし		0	0	brute; beast; monster; inhuman person
+人の子	ひとのこ		0	0	(somebody's) child; person with parents; (also) human; born human|other people's children|the Son of Man; Christ
+人のいい;人の良い;人のよい	ひとのいい=人のいい,人の良い;ひとのよい=人の良い,人のよい	i	0	0	of good character; kindhearted; good-natured
+人らしい	ひとらしい		0	0	like a decent person; human
+人位	じんい		0	0	person's rank
+人為	じんい		4	0	human work; human agency; art; artificiality
+人為的	じんいてき		4	0	artificial; unnatural; human-caused (e.g. mistake, error, disaster); man-made
+人為淘汰	じんいとうた		0	0	artificial selection
+人違い	ひとちがい		6	0	mistaking one person for another; (case of) mistaken identity
+人違え	ひとちがえ		0	0	mistaken identity; person so changed that it's hard to recognize him (recognise)
+人一倍	ひといちばい		4	0	(much) more than others; exceedingly; extremely; unusually
+人員	じんいん		5	0	number of persons; personnel
+人員削減	じんいんさくげん		0	0	personnel reduction
+人員縮少	じんいんしゅくしょう		0	0	personnel reduction
+人員整理	じんいんせいり		0	0	workforce reduction; personnel cut
+人員淘汰	じんいんとうた		0	0	personnel reduction
+人煙	じんえん		0	0	smoke from human habitations
+人猿同祖説	じんえんどうそせつ		0	0	monkey-ancestry theory
+人家	じんか		1	0	house; dwelling; human habitation
+人懐かしい	ひとなつかしい	i	0	0	lonesome for
+人懐っこい;人なつっこい;人懐こい;人なつこい	ひとなつっこい=人懐っこい,人なつっこい;ひとなつこい=人懐こい,人なつこい	i	0	0	friendly; affable; amiable; sociable
+人海戦術	じんかいせんじゅつ		0	0	human-wave tactics|throwing people at a problem
+人外	じんがい;にんがい		0	0	uninhabited area|acting inhumanly; inhuman person|nonhuman life (usu. sentient)
+人垣	ひとがき		1	0	wall of people; crowd of people lined up (e.g. spectators); throng of people
+人格	じんかく		7	0	personality; character; individuality; personhood
+人格化	じんかくか		0	0	impersonation; personification
+人格権	じんかくけん		0	0	personal rights
+人格者	じんかくしゃ		1	0	person of character; man of character
+人間	にんげん		7	0	human being; human; person; man|character (of a person)
+人間の思考	にんげんのしこう		0	0	human thought
+人間の堕落	にんげんのだらく		0	0	the Fall of Man; the Fall
+人間愛	にんげんあい		0	0	humanity; human love
+人間以前	にんげんいぜん		0	0	prehuman
+人間界	にんげんかい		0	0	human realm; world of humans; terrestrial world
+人間学	にんげんがく		0	0	philosophical anthropology; humanics
+人間関係	にんげんかんけい		5	0	human relations; personal relationships
+人間業;人間技	にんげんわざ		0	0	the work of man; human feat; something humanly possible
+人間苦	にんげんく		0	0	human suffering
+人間嫌い	にんげんぎらい		0	0	misanthropy; misanthropist
+人間工学	にんげんこうがく		1	0	ergonomics; human factors; human engineering
+人間社会	にんげんしゃかい		0	0	human society
+人間性	にんげんせい		6	0	humanity; human nature
+人間的	にんげんてき		4	0	human; human-like; as a person
+人間同士	にんげんどうし		0	0	mankind; the human creature; fellow creatures
+人間爆弾	にんげんばくだん		0	0	human bomb
+人間並み	にんげんなみ		0	0	the common run of people
+人間万事塞翁が馬	にんげんばんじさいおうがうま;じんかんばんじさいおうがうま		0	0	inscrutable are the ways of heaven; fortune is unpredictable and changeable
+人間味	にんげんみ		1	0	human kindness; human weakness
+人間離れ	にんげんばなれ		0	0	being unhuman; being removed from humanity; being unworldly
+人寄せ	ひとよせ		0	0	gathering of people
+人気	にんき		7	0	popularity; public favor|condition (e.g. market); tone; character; nature
+人気;ひと気;人け	ひとけ;ひとげ=人気,ひと気		0	0	sign of life; human presence|humanity; humaneness
+人気者	にんきもの		4	0	popular person; favorite; favourite
+人気取り	にんきとり		1	0	bid for popularity; publicity stunt
+人気商売	にんきしょうばい		0	0	occupations dependent on public favor (favour)
+人気投票	にんきとうひょう		0	0	popularity contest
+人気役者	にんきやくしゃ		0	0	stage favorite; stage favourite; star
+人泣かせ	ひとなかせ		0	0	annoyance; nuisance
+人魚	にんぎょ		1	0	mermaid; merman
+人境	じんきょう		0	0	human habitation
+人君	じんくん		0	0	sovereign; ruler
+人形	にんぎょう		7	0	doll; puppet; figure
+人形回し	にんぎょうまわし		0	0	puppet operator
+人形使い;人形遣い	にんぎょうつかい;にんぎょうづかい		1	0	puppet operator; puppet manipulator; puppeteer
+人形師	にんぎょうし		0	0	doll maker
+人形芝居	にんぎょうしばい		0	0	puppet show
+人傑	じんけつ		0	0	great person; outstanding talent; hero
+人件費	じんけんひ		5	0	personnel expenses; labor cost; labour cost|indirect labour costs; indirect labor costs
+人嫌い	ひとぎらい		0	0	misanthropy; misanthrope
+人権	じんけん		7	0	human rights; civil liberties
+人権侵害	じんけんしんがい		0	0	human rights violation
+人権団体	じんけんだんたい		0	0	human rights organization; human rights organisation
+人権問題	じんけんもんだい		0	0	human rights issue
+人権蹂躙;人権蹂躪	じんけんじゅうりん		0	0	human rights violation; trampling on human rights
+人絹	じんけん		0	0	rayon; artificial silk
+人見知り	ひとみしり		6	0	shyness; fear of strangers; stranger anxiety
+人後	じんご		0	0	behind others; losing out to others
+人語	じんご		0	0	human speech
+人交り	ひとまじわり		0	0	association with people
+人口	じんこう		7	0	population|common talk
+人口に膾炙する	じんこうにかいしゃする	s	0	0	to become well-known; to become common knowledge; to become famous; to be on everyone's lips
+人口学	じんこうがく		0	0	demography
+人口調査	じんこうちょうさ		0	0	census
+人口動態統計	じんこうどうたいとうけい		0	0	demographic statistics
+人口密集率	じんこうみっしゅうりつ		0	0	population density
+人口密度	じんこうみつど		0	0	population density
+人好き	ひとずき		0	0	attractiveness; charm; amiability
+人工	じんこう		7	0	artificial; man-made; human work; human skill
+人工ニューラルネットワーク	じんこうニューラルネットワーク		0	0	artificial neural network
+人工雨	じんこうう		0	0	artificial rain
+人工栄養	じんこうえいよう		0	0	bottle feeding|artificial nourishment
+人工栄養児	じんこうえいようじ		0	0	bottle-fed child
+人工衛星	じんこうえいせい		4	0	artificial satellite; man-made satellite
+人工気胸療法	じんこうききょうりょうほう		0	0	artificial respiration
+人工呼吸	じんこうこきゅう		4	0	artificial respiration
+人工呼吸法	じんこうこきゅうほう		0	0	artificial respiration technique
+人工港	じんこうこう		0	0	artificial harbor; artificial harbour
+人工降雨	じんこうこうう		0	0	artificial rain; rainmaking; cloud seeding
+人工芝	じんこうしば		0	0	artificial grass (lawn)
+人工授精;人工受精	じんこうじゅせい		0	0	artificial insemination; intrauterine insemination; IUI
+人工受胎	じんこうじゅたい		0	0	artificial insemination
+人工授粉;人工受紛	じんこうじゅふん		0	0	artificial pollination; hand pollination; mechanical pollination
+人工真珠	じんこうしんじゅ		0	0	artificial pearls
+人工生命	じんこうせいめい		0	0	artificial life
+人工雪	じんこうゆき		0	0	artificial snow
+人工知能	じんこうちのう		0	0	artificial intelligence; AI
+人工地震	じんこうじしん		0	0	artificial earthquake
+人工池	じんこういけ		0	0	artificial pool
+人工的	じんこうてき		4	0	artificial; unnatural
+人工頭脳	じんこうずのう		0	0	mechanical brain; computer
+人工避妊法	じんこうひにんほう		0	0	contraception
+人工雷	じんこうらい		0	0	artificial lightning
+人工流産	じんこうりゅうざん		0	0	abortion
+人工林	じんこうりん		0	0	planted forest
+人工孵化法;人工ふ化法	じんこうふかほう		0	0	artificial incubation (method)
+人皇	にんのう;じんのう;じんこう		0	0	emperor
+人骨	じんこつ		4	0	human bones
+人ごみ;人込み;人混み;人込	ひとごみ		4	0	crowd of people
+人魂	ひとだま		0	0	disembodied soul; supernatural fiery ball
+人差し	ひとさし		0	0	index finger; forefinger
+人妻	ひとづま		4	0	married woman|another's wife
+人材登用;人財登用;人才登用	じんざいとうよう		0	0	selection for high office; selecting of fit (talented) persons for higher positions
+人災	じんさい		1	0	man-made calamity
+人材;人財	じんざい		7	0	capable person; talented person|human resources; personnel
+人材開発;人財開発;人才開発	じんざいかいはつ		0	0	human resources development; personnel development; career development; HRD
+人ずれ;人擦れ;人摺れ	ひとずれ		0	0	becoming worldly-wise (through one's interactions with other people); becoming sophisticated; losing one's innocence; losing one's naivety
+人殺し	ひとごろし		6	0	murder; murderer
+人参	にんじん;ニンジン		5	1	carrot (Daucus carota)|Asian ginseng (Panax ginseng)
+人山	ひとやま		0	0	crowd of people
+人斬り	ひときり		0	0	assassination
+人使い	ひとづかい		0	0	handling one's workmen
+人士	じんし		0	0	gentleman; well-bred man; well-educated man|people
+人死に	ひとじに		0	0	accidental death; casualty
+人事	じんじ		7	0	personnel affairs; human affairs; human resources; HR
+人事;他人事;人ごと;他人ごと;ひと事	ひとごと;たにんごと=他人事,他人ごと		3	0	other people's affairs; somebody else's problem
+人事異動	じんじいどう		4	0	personnel change; personnel shift; reshuffle; (annual) staff reassignment
+人事院	じんじいん		5	0	National Personnel Authority
+人事課	じんじか		0	0	personnel section
+人事行政	じんじぎょうせい		0	0	personnel administration
+人事不省	じんじふせい		0	0	unconsciousness
+人事欄	じんじらん		0	0	personal column
+人時	にんじ		0	0	man-hour
+人質	ひとじち		7	0	hostage
+人車	じんしゃ		0	0	rickshaw; jinrikisha
+人爵	じんしゃく		0	0	worldly honors; worldly honours
+人取り;人捕り	ひととり		0	0	prisoner's base (children's game)
+人手不足	ひとでぶそく		0	0	labour shortage; labor shortage; shortage of workers; shortage of hands
+人種	じんしゅ		7	0	race (of people)|type of person
+人種改良	じんしゅかいりょう		0	0	racial eugenics
+人種学	じんしゅがく		0	0	ethnology
+人種差別	じんしゅさべつ		0	0	racial discrimination; racism
+人種差別主義者	じんしゅさべつしゅぎしゃ		0	0	racist
+人種的	じんしゅてき		0	0	racial
+人受け	ひとうけ		0	0	popularity
+人寿	じんじゅ		0	0	human life span; human lifespan
+人だかり;人集り	ひとだかり		6	0	crowd; throng
+人出	ひとで		6	0	crowd; turnout
+人助け	ひとだすけ		0	0	act of mercy; helping another person
+人称	にんしょう		0	0	person; personal
+人笑い	ひとわらい		0	0	something people would laugh at
+人笑え	ひとわらえ		0	0	something people would laugh at
+人笑わせ	ひとわらわせ		0	0	ridiculous; laughable
+人笑われ	ひとわらわれ		0	0	laughingstock
+人情	にんじょう		6	0	humanity; empathy; kindness; sympathy|human nature; common sense; customs and manners
+人情劇	にんじょうげき		0	0	human-interest play
+人情負け	にんじょうまけ		0	0	overcome by sympathy
+人情本	にんじょうぼん		0	0	novel from the late Edo period focused on the love stories of ordinary townsfolk
+人情味	にんじょうみ		1	0	human interest; kindness
+人食い;人喰い;人喰	ひとくい		1	0	cannibalism; biting (someone)|man-eating (e.g. tiger); cannibalistic
+人食い人種	ひとくいじんしゅ		0	0	cannibals
+人心地;一心地	ひとごこち		0	0	consciousness; awareness|relief; calm
+人まね;人真似;人マネ	ひとまね=人まね,人真似;ひとマネ=人マネ		0	0	mimicry; imitation
+人臣	じんしん		0	0	subjects; retainers
+人身御供	ひとみごくう		0	0	human sacrifice; victim
+人身攻撃	じんしんこうげき		0	0	personal attack; ad hominem attack
+人身事故	じんしんじこ		1	0	accident resulting in personal injury or death (esp. traffic, rail, etc.)
+人身売買	じんしんばいばい		1	0	slave trade; white-slave trade; human trafficking
+人身保護	じんしんほご		0	0	habeas corpus
+人身保護令状	じんしんほごれいじょう		0	0	writ of habeas corpus
+人世	じんせい		0	0	this world; life
+人性	じんせい		0	0	human nature; instinct; humanity; humanism
+人生	じんせい		7	0	(human) life (i.e. conception to death)
+人生案内欄	じんせいあんないらん		0	0	personal-question column
+人生観	じんせいかん		4	0	view of life
+人生記録	じんせいきろく		0	0	human document
+人生最悪	じんせいさいあく		0	0	worst ... of one's life
+人生哲学	じんせいてつがく		0	0	philosophy of life
+人生派	じんせいは		0	0	humanists
+人声	ひとごえ		0	0	human voice; cry
+人雪崩	ひとなだれ		0	0	surging crowd
+人選	じんせん		5	0	personnel selection
+人前	にんまえ		5	0	portion of food
+人前;人まえ	ひとまえ		6	0	presence of other people; (in) public; (in) front of others
+人前で	ひとまえで		0	0	in public; in company
+人祖	じんそ		0	0	progenitor
+人相	にんそう		6	0	looks; countenance; facial features|physiognomy
+人相見	にんそうみ		0	0	physiognomist
+人相書き;人相書	にんそうがき		0	0	personal description
+人相占い	にんそううらない		0	0	physiognomy; divination by facial features
+人騒がせ	ひとさわがせ		0	0	person that annoys or causes trouble; false alarm
+人造	じんぞう		6	0	artificial; man-made; imitation; synthetic
+人造湖	じんぞうこ		0	0	artificial lake; man-made lake; reservoir
+人造真珠	じんぞうしんじゅ		0	0	artificial pearls
+人造人間	じんぞうにんげん		0	0	android; artificial human; robot
+人造石油	じんぞうせきゆ		0	0	synthetic oil
+人造米	じんぞうまい		0	0	imitation rice
+人造宝石	じんぞうほうせき		0	0	artificial jewels
+人足	にんそく		0	0	coolie; laborer; labourer; carrier
+人足	ひとあし		0	0	pedestrian traffic|kanji "legs radical" (radical 10)
+人体	じんたい		7	0	human body
+人体	じんてい;にんてい		0	0	personal appearance; looks
+人体学	じんたいがく		0	0	somatology
+人体実験	じんたいじっけん		0	0	human experiment; human experimentation; experiment on a living person
+人体模型	じんたいもけい		0	0	anatomical model of the human body
+人待ち顔	ひとまちがお		0	0	looking like one is waiting for someone
+人代名詞	じんだいめいし		0	0	personal pronoun
+人たち;人達	ひとたち		3	0	people
+人探し;人捜し	ひとさがし		0	0	searching for someone; search for a missing person|searching for a (job) candidate; recruitment; scouting
+人知れず	ひとしれず		1	0	secretly; in secret; unseen; unobserved
+人知れぬ	ひとしれぬ		0	0	secret; hidden; unseen; inward
+人地名	じんちめい		0	0	person and place name
+人畜	じんちく		1	0	men and animals
+人中	ひとなか		4	0	society; company; the public; the world
+人柱	ひとばしら		0	0	human pillar; human sacrifice
+人通り	ひとどおり		6	0	pedestrian traffic
+人的	じんてき		5	0	human; personal
+人的ミス	じんてきミス		0	0	human error
+人的資源	じんてきしげん		0	0	human resources; man-power resources
+人づて;人伝;人伝て	ひとづて		0	0	hearsay
+人当たり	ひとあたり		1	0	one's manners; one's attitude
+人頭	じんとう;にんとう		0	0	number of people; population|human head
+人道	じんどう;にんどう		5	0	humanity|sidewalk; footpath|human realm
+人道に対する罪	じんどうにたいするつみ		0	0	crime against humanity
+人道支援	じんどうしえん		0	0	humanitarian aid
+人道主義	じんどうしゅぎ		6	0	humanism; humanitarianism
+人道的	じんどうてき		7	0	humane
+人道的援助	じんどうてきえんじょ		0	0	humanitarian aid
+人慣れ;人馴れ;人なれ	ひとなれ		0	0	being used to people (e.g. of a young child); being sociable|being used to humans (esp. animals); being tame
+人肉	じんにく		0	0	human flesh
+人任せ;人まかせ	ひとまかせ		0	0	leaving (it) to others
+人波	ひとなみ		1	0	surging crowd; wave of humanity; stampede
+人馬	じんば		0	0	man and horse; rider and horse|centaur
+人買い	ひとかい		0	0	slave traffic; slave dealer
+人非人	にんぴにん		0	0	inhuman person; fiend; beast; brute
+人品	じんぴん		0	0	personal appearance; character; personality
+人付	ひとづき		0	0	reputation
+人付き合い	ひとづきあい		1	0	social disposition
+人夫	にんぷ		0	0	laborer (labourer); construction worker; coolie
+人払い	ひとばらい		0	0	clearing out people (from room, etc.); ordering people to leave
+人物	じんぶつ		7	0	person; character; figure; personage|one's character; one's personality|able person; talented person
+人物画	じんぶつが		0	0	portrait painting
+人物経済	じんぶつけいざい		0	0	human engineering
+人物寸描	じんぶつすんびょう		0	0	thumb-nail sketch
+人物像	じんぶつぞう		0	0	statue; picture; picture revealing character
+人物評	じんぶつひょう		0	0	personal criticism; character sketch
+人糞	じんぷん		0	0	human excrement; night soil
+人文科学	じんぶんかがく		6	0	humanities; social sciences; liberal arts
+人文学派	じんぶんがくは		0	0	humanists
+人文史	じんぶんし		0	0	history of civilization; history of civilisation
+人文主義	じんぶんしゅぎ		0	0	humanism
+人文地理	じんぶんちり;じんもんちり		0	0	human geography
+人聞き	ひとぎき		0	0	reputation; respectability
+人柄	ひとがら		7	0	personality; character; personal appearance; gentility
+人並みに;人並に	ひとなみに		0	0	like everyone else; like most people; like an ordinary person; as much as anyone else
+人並み外れた	ひとなみはずれた		0	0	uncommon; extraordinary (in relation to human characteristics)
+人別	にんべつ		0	0	census-taking
+人望	じんぼう		1	0	popularity
+人望家	じんぼうか		0	0	popular character
+人本主義	じんぽんしゅぎ		0	0	humanism; humanitarianism
+人脈	じんみゃく		5	0	personal connections
+人民	じんみん		7	0	the people; citizens; the populace
+人民解放軍	じんみんかいほうぐん		0	0	People's Liberation Army
+人民軍	じんみんぐん		0	0	People's Army
+人民所有	じんみんしょゆう		0	0	people's ownership; publicly owned
+人民戦線	じんみんせんせん		4	0	popular front
+人民投票	じんみんとうひょう		0	0	plebiscite; referendum
+人名	じんめい		6	0	person's name
+人名辞書	じんめいじしょ		0	0	biographical dictionary
+人名辞典;人名事典	じんめいじてん		0	0	biographical dictionary
+人名簿	じんめいぼ		0	0	directory; name list
+人名用漢字	じんめいようかんじ		0	0	kanji officially for use in names
+人名録	じんめいろく		0	0	directory; name list
+人命	じんめい		4	0	(human) life
+人命救助	じんめいきゅうじょ		0	0	lifesaving
+人面	じんめん		1	0	human face
+人目に余る	ひとめにあまる	5	0	0	to be too prominent
+人欲	じんよく		0	0	human desires; human passions
+人頼み	ひとだのみ		0	0	reliance on others
+人頼り	ひとだより		0	0	reliance on others
+人里	ひとざと		1	0	human habitation
+人里離れた;人里はなれた	ひとざとはなれた		0	0	lonely (place); remote; in the middle of nowhere
+人立ち	ひとだち		0	0	crowd of people
+人力車	じんりきしゃ		1	0	rickshaw; jinrikisha
+人倫	じんりん		0	0	human relations; humanity
+人類	じんるい		7	0	mankind; humanity
+人類愛	じんるいあい		0	0	humanism; love for humanity
+人類猿	じんるいえん		0	0	anthropoid ape
+人類学	じんるいがく		4	0	anthropology
+人類学者	じんるいがくしゃ		0	0	anthropologist; ethnologist
+人類史	じんるいし		0	0	human history
+人さらい;人攫い	ひとさらい		0	0	kidnapping; kidnaping; abduction|kidnapper; kidnaper; abductor
+人籟	じんらい		0	0	sound of a wind instrument
+人虱	ひとじらみ;ヒトジラミ		0	1	Pediculus humanus (species of louse that infests humans); body louse; body lice; head louse
+成し遂げる;成しとげる;為し遂げる	なしとげる	1	6	0	to accomplish; to finish; to fulfill
+成る;為る	なる	5	6	1	to become; to get; to grow; to be|to result in; to prove to be|to consist of; to be composed of|to succeed; to be complete|to change into; to be exchanged for
+町家;町屋	まちや;ちょうか=町家		1	0	townhouse (i.e. house in the middle of a town); traditional townhouse|tradesman's house (esp. a home with a shop in front); merchant's house; merchant's family
+町会	ちょうかい		1	0	town council
+町外れ;街外れ;町はずれ;街はずれ	まちはずれ		6	0	outskirts (of a town); edge (of a town); just outside the city limits
+町人	ちょうにん;まちにん		1	0	chōnin (Edo-period social class of town-dwelling commoners, esp. landowning merchants); townspeople; townsfolk; tradespeople
+町村	ちょうそん		5	0	towns and villages
+町長	ちょうちょう		5	0	town mayor
+町内	ちょうない		5	0	neighborhood; neighbourhood; street; block
+町歩	ちょうぶ		0	0	hectare (2.471 acres)
+町民	ちょうみん		5	0	townspeople
+眺める	ながめる	1	6	0	to look at; to gaze at; to watch; to stare at|to look out over; to get a view of; to admire (e.g. the scenery)|to look on (from the sidelines); to stand by and watch; to observe
+眺望	ちょうぼう		1	0	prospect; view; outlook
+溺れる	おぼれる	1	5	0	to struggle in the water; to sink below the surface and become unable to breathe; to (nearly) drown|to indulge in; to lose one's head over something; to be addicted; to wallow in
+溺れ込む	おぼれこむ	5	0	0	to drown; to get addicted; to become infatuated
+溺愛	できあい		0	0	infatuation; adoration; blind love; doting (on a child)
+溺死	できし		0	0	death by drowning
+溺水	できすい		0	0	drowning
+覗く;覘く;窺く;臨く	のぞく	5	5	0	to peek (through a keyhole, gap, etc.)|to look down into (a ravine, etc.)|to peek into (a shop, bookstore, etc.)|to sneak a look at; to take a quick look at|to peep (through a telescope, microscope, etc.)
+肺	はい		7	0	lung
+肺炎	はいえん		7	0	pneumonia
+肺活量	はいかつりょう		0	0	lung capacity
+肺肝	はいかん		0	0	lungs and livers; depths of one's heart; innermost heart
+肺結核	はいけっかく		1	0	pulmonary tuberculosis; consumption
+肺臓	はいぞう		0	0	lungs
+肺病	はいびょう		0	0	lung disease; chest trouble; pulmonary tuberculosis
+肺胞	はいほう		0	0	pulmonary alveolus; alveoli; lung cavity; air cell
+肺葉	はいよう		0	0	pulmonary lobe; lobe of the lung
+辺	へん		7	0	area; vicinity; region|side; edge|circumstances
+辺り	あたり		6	0	(in the) neighbourhood; neighborhood; vicinity; nearby|around; about; or thereabouts|for instance; say; such as
+辺境;辺疆	へんきょう		4	0	remote region; frontier (district); border(land)
+辺地	へんち		1	0	remote place
+辺鄙;辺ぴ	へんぴ		0	0	hard to reach place; remote place
+峰;嶺;峯	みね		6	0	peak; summit; ridge; top|back of a blade
+麺;麪	めん		4	0	noodles
+麺類;麪類;麵類	めんるい		0	0	noodles; vermicelli
+ネジ山;ねじ山;螺子山	ネジやま=ネジ山;ねじやま=ねじ山,螺子山		0	0	screw thread; ridge
+刹那;殺那	せつな		3	0	moment; instant|kshana; duration of a single mental event (about 1/75 second); shortest possible interval of time
+琺瑯	ほうろう;ホーロー;ホウロウ		0	1	enamel; enamelled metalware (sinks, pots, etc.)
+皺;皴	しわ;シワ		6	1	wrinkle; crease|ripple
+皺くちゃ;皺苦茶;皺クチャ	しわくちゃ=皺くちゃ,皺苦茶;しわクチャ=皺クチャ;シワクチャ		0	1	crumpled; wrinkled; crinkled; creased
+綺羅	きら		0	0	fine clothes
+煌びやか;綺羅びやか	きらびやか		5	1	gorgeous; gaudy; dazzling; gay
+膺懲	ようちょう		0	0	punishment (of an enemy); chastisement
+褶曲;皺曲	しゅうきょく		0	0	bend; geologic fold
+褶襞;皺襞	しゅうへき		0	0	folds (e.g. on a mountain)
+鶺鴒	せきれい;まなばしら;にわくなぶり;にわくなぎ;つつ;セキレイ		0	1	any bird of family Motacillidae (excluding the pipits); wagtail; longclaw
+紺屋	こうや;こんや		6	0	dyer
+殺戮;殺りく	さつりく		1	0	slaughter; massacre
+人	ひと;ヒト		5	0	man; person|human being; mankind; people|human (Homo sapiens); humans as a species|character; personality|man of talent; true man
+人々;人びと;人人	ひとびと		7	0	people; men and women|each person; everybody
+人影;人かげ	ひとかげ;じんえい=人影		6	0	figure of a person; figures of people|shadow of a person
+人証	じんしょう;にんしょう		0	0	testimony of a witness
+人心	じんしん;ひとごころ		4	0	human nature; human heart; human spirit; kindness|public feeling; people's sentiments|consciousness; awareness
+人身	じんしん;ひとみ		1	0	the human body; one's person
+人数	にんずう;ひとかず;にんず;にんじゅ		7	0	the number of people|many people; a large number of people|(counted as an) adult
+人跡	じんせき;ひとあと		0	0	signs of human habitation
+人頭税	じんとうぜい;にんとうぜい		1	0	poll tax
+人徳	じんとく;にんとく		0	0	natural virtue; personal virtue
+人文	じんぶん;じんもん		4	0	humanity; civilization; civilisation; culture
+人面獣心	じんめんじゅうしん;にんめんじゅうしん		0	0	beast in human form
+人目;人眼	ひとめ;じんもく=人目		6	0	(public) notice; attention; public eye; public gaze
+人力	じんりき;じんりょく		1	0	human power; human strength; human effort; human agency
+爺	じじ;じじい;じい;ジジイ;ジジ		1	1	old man|old geezer
+螺子;捻子;捩子;螺旋	ねじ;らし=螺子;ネジ		3	1	screw|key (of a clock, watch, etc.); spring (of a clock, watch, etc.)
+螺旋	らせん		6	0	spiral; helix|screw
+鯵;鰺	あじ;アジ		5	1	horse mackerel (Carangidae spp., esp. the Japanese horse mackerel, Trachurus japonicus); jack mackerel; pompano; scad
+苛々;苛苛;刺々;刺刺	いらいら;イライラ		5	1	to get irritated; to get annoyed; to be on the edge; to fret
+綺麗;奇麗;暉麗	きれい;キレイ		5	1	pretty; lovely; beautiful; fair|clean; clear; pure; tidy|completely; entirely
+区画;区劃;區劃	くかく		7	0	division; section; compartment; block
+区画整理;区劃整理	くかくせいり		0	0	land readjustment; town planning
+区切る;句切る	くぎる	5	6	0	to demarcate; to delimit; to divide (an area); to mark off|to punctuate; to put an end to (e.g. a sentence); to insert pauses or breaks (e.g. when reading aloud)
+区々;区区	くく		0	0	petty; trivial; insignificant; trifling
+為納め;仕納め	しおさめ		0	0	finishing up
+仕着せ;為着;仕着;四季施	しきせ		0	0	livery; servant's clothes provided by employers
+仕来り;仕来たり;為来り;為来たり	しきたり		0	1	custom; convention; tradition; mores
+刺激;刺戟;剌激	しげき		7	0	stimulus; impetus; incentive; encouragement
+刺戟剤;刺激剤	しげきざい		0	0	stimulant
+刺戟性;刺激性	しげきせい		0	0	stimulative; incentive; irritative
+刺戟的;刺激的	しげきてき		0	0	stimulating; exciting; provocative
+刺激物;刺戟物	しげきぶつ		0	0	stimulant; stimulative; excitant
+し損なう;仕損なう;為損なう	しそこなう;しぞこなう	5	0	1	to blunder; to fail; to make a mistake; to miss
+仕損じる;し損じる;為損じる	しそんじる	1	0	0	to blunder; to fail; to make a mistake
+確り;聢り	しっかり		5	1	tightly (holding on); firmly; securely|strongly (built); solidly; sturdily; steadily|properly; well; sufficiently; hard (working, etc.)|reliably; dependably; levelheadedly; shrewdly
+仕出かす;仕出来す;為出かす;為出来す	しでかす	5	0	1	to make a mess; to perpetrate; to do; to finish up
+し遂げる;仕遂げる;為遂げる	しとげる	1	0	0	to accomplish; to finish; to fulfill
+し放題;仕放題;為放題	しほうだい		0	0	having one's own way; giving free rein to one's desires; acting as one pleases
+人跡未到;人跡未踏	じんせきみとう		0	0	unexplored
+人知;人智	じんち		0	0	human intellect; knowledge
+確か;確;慥か	たしか		7	0	sure; certain; positive; definite|reliable; trustworthy; safe; sound|If I'm not mistaken; If I remember correctly; If I remember rightly
+刺;棘	とげ;トゲ		6	0	thorn; spine; prickle|splinter (esp. lodged in one's flesh); hard sharp item (esp. lodged in one's throat, e.g. fish bone)|biting words
+刺々しい;刺刺しい	とげとげしい	i	0	0	sharp; harsh; stinging; thorny
+肺がん;肺癌;肺ガン	はいがん=肺がん,肺癌;はいガン=肺ガン		0	0	lung cancer
+人差し指;人差指;人指し指;人さし指	ひとさしゆび		5	0	index finger; forefinger
+人並み;人並	ひとなみ		6	0	ordinary; average; common; normal
+人肌;人膚;ひと肌	ひとはだ		0	0	the skin (of a human being)|warmth of the skin; body warmth
+町;街	まち;ちょう=町		7	0	town; block; neighbourhood; neighborhood|downtown; main street|street; road|109.09 m|0.99 hectares
+町並み;町並;街並み;街並	まちなみ		6	0	townscape; street (of stores and houses); (look of) stores and houses on street
+区々;区区	まちまち		5	1	several; various; divergent; conflicting
+麺棒;めん棒;麪棒	めんぼう		0	0	rolling pin
+挺する	ていする	s	0	0	to put (oneself) forward; to risk (one's life); to volunteer (bravely)
+挺す	ていす	5	0	0	to put (oneself) forward; to risk (one's life); to volunteer (bravely)
+机下;几下	きか		0	0	word of respect added to the addressee's name on a letter|under the desk
+診療所	しんりょうしょ;しんりょうじょ		5	0	clinic; medical office; infirmary
+眺め	ながめ		6	0	scene; view; prospect; outlook
+麓;梺	ふもと		6	1	foot (of a mountain or hill); bottom; base
+町中;街中	まちなか		6	0	downtown
+縺れる	もつれる	1	5	1	to get entangled; to get tangled; to tangle|to have poor control over (one's tongue, feet, etc.); to trip over|to become complicated
+確かめ	たしかめ		1	0	confirmation; certification; ascertainment
+人畜無害	じんちくむがい		0	0	harmless to humans and animals|having no influence; unimportant; insignificant; harmless
+挺進	ていしん		0	0	go ahead of
+揚言;颺言	ようげん		0	0	opening declaration; profession; declaration in public; proclamation
+町立	ちょうりつ		0	0	established by the town
+区立	くりつ		5	0	established by the ward
+肺腑	はいふ		0	0	lungs; bottom of one's heart; vital point
+肺尖	はいせん		0	0	pulmonary apex; apex of a lung
+肺浸潤	はいしんじゅん		0	0	pulmonary infiltration; infiltration of the lungs
+辺幅	へんぷく		0	0	edge; surface appearance; outer appearance
+人減らし	ひとべらし		1	0	personnel cut; labor cut; labour cut
+示威	じい;しい		1	0	demonstration; show of force
+示達	じたつ;したつ		0	0	instructions; directions
+薺	なずな;ナズナ		0	1	shepherd's purse (Capsella bursa-pastoris)
+人形浄瑠璃	にんぎょうじょうるり		1	0	Japanese puppet theatre in which recited narrative and dialog is accompanied by a shamisen (forerunner of bunraku)
+人間ドック;人間ドッグ	にんげんドック=人間ドック;にんげんドッグ=人間ドッグ		4	0	comprehensive medical check-up; thorough physical examination
+奇談;綺談	きだん		0	0	romantic story; colorful story; colourful story; highly embellished story
+町工場	まちこうば;まちこうじょう		1	0	small factory in town; backstreet (small) workshop
+町筋	まちすじ		0	0	street
+人偏;人べん	にんべん		0	0	kanji "person radical" (radical 9)
+刺繍糸	ししゅういと		0	0	embroidery thread
+しわ寄せ;皺寄せ	しわよせ		0	0	shifting (the burden) onto|ill effects; negative consequences; burden; strain
+尺寸	しゃくすん;せきすん		0	0	(something) tiny; trifle
+診察料	しんさつりょう		0	0	consultation fee; doctor's fee
+挺身	ていしん		1	0	volunteer; volunteering
+人慣れる;人馴れる	ひとなれる	1	0	0	to become accustomed to people
+町制;町政	ちょうせい		1	0	town organization; town organisation; town administration
+敗血症;肺血症	はいけつしょう		1	0	blood poisoning; septicemia; sepsis
+肺水腫	はいすいしゅ		0	0	pulmonary edema; pulmonary oedema
+肺門	はいもん		0	0	pulmonary hilum
+肺魚	はいぎょ		0	0	lungfish
+辺土	へんど		0	0	remote region
+辺陬	へんすう		0	0	remote region
+診察日	しんさつび		0	0	consultation day
+診察券	しんさつけん		0	0	patient's registration ticket
+診察室	しんさつしつ		1	0	examining room
+シワ伸ばし;しわ伸ばし;皺伸ばし	シワのばし=シワ伸ばし;しわのばし=しわ伸ばし,皺伸ばし		0	0	smoothing out wrinkles|recreation (esp. for the elderly)
+区民税	くみんぜい		0	0	ward tax
+区検察庁	くけんさつちょう		0	0	local public prosecutor's office; subdistrict public prosecutor's office
+人工心肺	じんこうしんぱい		0	0	heart-lung machine
+人工心臓	じんこうしんぞう		0	0	artificial heart
+人工甘味料	じんこうかんみりょう		0	0	artificial sweetener
+人工透析	じんこうとうせき		1	0	(artificial) dialysis
+人工語	じんこうご		0	0	artificial language
+人口動態	じんこうどうたい		0	0	changes in demographics; movements in population characteristics
+人口問題	じんこうもんだい		0	0	population problem
+人口静態	じんこうせいたい		0	0	static population
+人口統計	じんこうとうけい		0	0	population statistics; demographics
+人っ子	ひとっこ		0	0	person; man
+人文字	ひともじ		1	0	arranging a group of people so as to form a character or spell out a message
+人民公社	じんみんこうしゃ		0	0	people's commune
+人民主義	じんみんしゅぎ		0	0	populism
+人民委員	じんみんいいん		0	0	(early Soviet era) People's Commissar
+人生航路	じんせいこうろ		0	0	the path of one's life
+人気株	にんきかぶ		0	0	popular stock; popular share; active stock; favourite stock
+人材銀行;人財銀行;人才銀行	じんざいぎんこう		0	0	job bank; talent pool
+人身保護法	じんしんほごほう		0	0	(Japanese) Protection of Personal Liberty Law (1948)
+人国記	じんこくき;じんこっき		0	0	biographical notes and character sketches of prominent individuals, arranged according to place of birth or origin
+人定尋問	じんていじんもん		0	0	establishing the identity of a witness
+人定質問	じんていしつもん		0	0	establishing the identity of a defendant
+人的証拠	じんてきしょうこ		0	0	testimony of a witness
+人怖じ	ひとおじ		0	0	bashfulness before strangers
+人相学	にんそうがく		0	0	physiognomy
+人格主義	じんかくしゅぎ		0	0	personalism
+人恋しい	ひとこいしい	i	0	0	longing for others; wanting company
+人称代名詞	にんしょうだいめいし		0	0	personal pronoun
+人造肥料	じんぞうひりょう		0	0	chemical fertilizer; chemical fertiliser
+人造絹糸	じんぞうけんし		0	0	rayon
+人造繊維	じんぞうせんい		0	0	synthetic fiber; synthetic fibre
+人道主義者	じんどうしゅぎしゃ		0	0	humanitarian
+人間国宝	にんげんこくほう		4	0	living national treasure
+人間疎外	にんげんそがい		0	0	dehumanization; dehumanisation
+人間像	にんげんぞう		4	0	image of (an ideal) person
+人間環境宣言	にんげんかんきょうせんげん		0	0	Declaration of the United Nations Conference on the Human Environment (Stockholm, 1972)
+人種問題	じんしゅもんだい		0	0	race issue; problem of race
+人権宣言	じんけんせんげん		0	0	(France's revolutionary era) Declaration of the Rights of Man
+人権擁護	じんけんようご		3	0	protection of human rights
+飾り職;かざり職;錺り職;錺職;飾職	かざりしょく		0	0	maker of metallic ornaments
+ねじ切り;螺子切り	ねじきり		0	0	screw cutter; thread cutting
+螺子釘;ねじ釘	ねじくぎ		0	0	screw; screw spike
+螺旋階段;らせん階段	らせんかいだん		0	0	spiral staircase
+螺鈿	らでん		0	0	mother-of-pearl
+螺鈿細工	らでんざいく		0	0	mother-of-pearl inlay
+尺取り虫;尺取虫	しゃくとりむし		0	0	inchworm; measuring worm; looper (caterpillar)
+尺骨	しゃっこつ		0	0	the ulna
+殺人罪	さつじんざい		0	0	(the crime of) murder
+殺生禁断	せっしょうきんだん		0	0	prohibition against hunting and fishing
+殺害者	さつがいしゃ		0	0	murderer; killer
+殺菌力	さっきんりょく		0	0	sterilizing properties; germicidal properties; bactericidal power
+殺菌剤	さっきんざい		0	0	disinfectant; germicide
+欺瞞的	ぎまんてき		0	0	deceptive; fraudulent
+欺瞞者	ぎまんしゃ		0	0	deceiver; a fraud
+示度	しど		0	0	indication; (thermometer) reading
+示威運動	じいうんどう		0	0	demonstration; parade; show of strength
+示現	じげん		0	0	manifestation (of a celestial being)
+机辺	きへん		0	0	near a desk
+覚束ない;覚束無い;覺束ない	おぼつかない;かくそくない	i	0	1	uncertain; doubtful; unpromising|unreliable; unsteady; insecure; shaky|unclear; vague; hazy; indistinct
+挺身隊	ていしんたい		1	0	volunteer corps
+挺進隊	ていしんたい		0	0	group that goes ahead of the main body
+携帯品	けいたいひん		0	0	personal effects; hand baggage
+町人物	ちょうにんもの		0	0	novels or plays about the merchant class
+町内会	ちょうないかい		0	0	neighborhood association; neighbourhood association
+町方	まちかた		0	0	town
+町名	ちょうめい		1	0	name of a town; name of a street; name of a neighborhood
+町医者	まちいしゃ		0	0	physician in private practice
+町役人	まちやくにん;ちょうやくにん		0	0	Edo-period official of the chōnin social class; town official
+町役場	まちやくば		4	0	town hall
+町村合併	ちょうそんがっぺい		0	0	merger of towns and villages
+町村制	ちょうそんせい		0	0	municipal system
+町奉行	まちぶぎょう		1	0	(Edo-period) town magistrate
+町道場	まちどうじょう		0	0	martial arts school situated in a town
+町議会	ちょうぎかい		4	0	town council
+刺し子;刺子	さしこ		0	0	quilting; quilted coat; quilted clothes
+刺し縫い	さしぬい		0	0	quilting
+綺麗事;奇麗事;きれい事;綺麗ごと;奇麗ごと	きれいごと		0	1	whitewashing; glossing over; lip service|deftly finishing up; putting on the final touches
+綺麗どころ;綺麗所;奇麗どころ;奇麗所	きれいどころ;きれいどこ=綺麗所,奇麗所		0	0	geisha; Japanese singing and dancing girl|dressed-up beautiful woman
+綺羅星;煌星	きらぼし		0	0	glittering stars
+為政	いせい		0	0	governing; administering
+為替投機	かわせとうき		0	0	currency speculation
+為替差益	かわせさえき		0	0	profit on currency exchange
+為替裁定	かわせさいてい		0	0	exchange arbitration
+木霊;木魂;谺	こだま		0	1	echo; reverberation|spirit of a tree; tree spirit
+眺望権	ちょうぼうけん		0	0	right to a view
+確守	かくしゅ		0	0	strict adherence; sticking to; steadfast defence
+確定申告	かくていしんこく		0	0	final income tax return; final declaration; final report
+確定判決	かくていはんけつ		0	0	final decision
+確固不動;確乎不動	かっこふどう		0	0	unshakeable (e.g. belief); invincible; steadfastness; firmness
+確度	かくど		1	0	degree of accuracy
+確然	かくぜん		0	0	definite; positive
+確説	かくせつ		0	0	established theory
+確聞	かくぶん		0	0	learn from reliable sources
+詮方;せん方;為ん方	せんかた		0	0	way; method; means; resource
+溺死体	できしたい		0	0	drowned body
+溺死者	できししゃ		0	0	drowned person
+殺気立つ;殺気だつ	さっきだつ	5	1	0	to be seething (with anger); to be frenzied; to be menacing; to be murderous
+もつれ込む;縺れ込む	もつれこむ	5	0	0	to proceed though deadlocked; to be carried over (e.g. to next meeting); to go into a shootout (e.g. sport)
+渺々;渺渺	びょうびょう		0	0	boundless; limitless; vast; broad
+殺鼠剤	さっそざい		0	0	rat poison
+示し	しめし		4	0	lesson; discipline; example (e.g. set a bad example)|revelation
+伺い;伺	うかがい		1	0	call; visit|inquiry; enquiry; question
+伺いを立てる	うかがいをたてる	1	0	0	to ask for instructions; to ask for someone's opinion; to inquire of|to invoke an oracle; to consult an oracle
+溺れ損なう	おぼれそこなう	5	0	0	to come near being drowned
+確たる証拠	かくたるしょうこ		1	0	certain evidence; definite evidence
+区の財政	くのざいせい		0	0	ward finances
+携帯カメラ	けいたいカメラ		0	0	hand camera
+殺人狂	さつじんきょう		0	0	homicidal maniac
+殺人犯	さつじんはん		0	0	murderer
+刺激臭	しげきしゅう		0	0	irritant odor; irritant odour; irritating smell (odor, odour)
+刺状突起	しじょうとっき		0	0	prickle (of plants)
+示し合わす	しめしあわす	5	0	0	to conspire (with); to prearrange
+尺地	しゃくち		0	0	small plot of land
+尺を当てる	しゃくをあてる	1	0	0	to measure with a rule
+尺を取る	しゃくをとる	5	0	0	to measure (the length)
+しわが寄る;皺が寄る	しわがよる	5	0	0	to wrinkle; to crinkle; to shrivel
+人我	じんが		0	0	oneself and others
+人生の春	じんせいのはる		0	0	the flower (prime) of youth; the spring of life
+人造藍	じんぞうあい		0	0	synthetic indigo
+人知を超えた	じんちをこえた		0	0	beyond human understanding
+確かな事実	たしかなじじつ		0	0	established (certain) fact
+確かな筋	たしかなすじ		0	0	reliable source
+為銀	ためぎん		0	0	exchange bank
+町段畝歩	ちょうたんせぶ		0	0	units of square measure (for rice fields, forests, etc.)
+町の方針	ちょうのほうしん		0	0	town policies
+机の足	つくえのあし		0	0	legs of a table
+刺のある言葉;刺の有る言葉	とげのあることば		0	0	stinging (barbed) words; harsh language
+人形を使う;人形を遣う	にんぎょうをつかう	5	0	0	to manipulate puppets; to pull wires
+人間臭い;人間くさい	にんげんくさい	i	0	0	human-like; quite human
+人間の肉	にんげんのにく		0	0	human flesh
+肺が弱い	はいがよわい		0	0	having a weak chest
+肺病病み	はいびょうやみ		0	0	patient with pulmonary tuberculosis
+肺を病む	はいをやむ	5	0	0	to suffer from tuberculosis
+人当たりがいい;人当たりが良い;人当たりがよい	ひとあたりがいい=人当たりがいい,人当たりが良い;ひとあたりがよい=人当たりが良い,人当たりがよい	i	0	0	having sociable manners; sociable
+人が群れる	ひとがむれる	1	0	0	to be crowded with people
+人手に渡る	ひとでにわたる	5	0	0	to fall into another's hands
+人手を増やす	ひとでをふやす	5	0	0	to add to the staff; to increase the staff
+人波を泳ぐ	ひとなみをおよぐ	5	0	0	to wade through a crowd
+人の頭に立つ	ひとのかしらにたつ	5	0	0	to stand at the head of others
+人の金	ひとのかね		0	0	other people's money
+人を得る	ひとをえる	1	0	0	to employ the right person; to choose somebody with the right qualities
+人を陥れる	ひとをおとしいれる	1	0	0	to entrap a person
+町を通る	まちをとおる	5	0	0	to pass through town
+刺激の貧困	しげきのひんこん		0	0	poverty of stimulus
+鰺のたたき	あじのたたき		0	0	fresh scad
+奇想曲;綺想曲	きそうきょく		0	0	capriccio
+殺害事件	さつがいじけん		0	0	murder case
+殺人事件	さつじんじけん		3	0	murder case
+殺陣師;立師	たてし		0	0	sword fight scene choreographer
+診断学	しんだんがく		0	0	diagnostics
+人格形成	じんかくけいせい		0	0	character building; formation of character; personality development
+人気作家	にんきさっか		0	0	popular writer
+人気番組	にんきばんぐみ		0	0	popular (hit) program (programme)
+人形劇	にんぎょうげき		0	0	puppet show
+人口増加	じんこうぞうか		0	0	increase in population; population growth
+人口爆発	じんこうばくはつ		0	0	population explosion
+人口抑制	じんこうよくせい		0	0	population control
+人工血液	じんこうけつえき		0	0	artificial blood
+人工臓器	じんこうぞうき		0	0	artificial internal organ
+人事部	じんじぶ		0	0	personnel department
+人情話;人情噺;人情咄	にんじょうばなし		0	0	story about human nature or emotions (esp. rakugo); emotional rakugo story lacking a punch line
+人民裁判	じんみんさいばん		0	0	people's trial (court)
+溺らす	おぼらす	5	0	0	to drown|to cause to be indulged or addicted
+鰺刺	あじさし;アジサシ		0	1	tern (esp. the common tern, Sterna hirundo)
+区割り	くわり		0	0	demarcation; marking of boundaries
+紺絣;紺飛白	こんがすり		0	0	dark blue cloth with white splash patterns
+尺取	しゃくとり		0	0	measuring worm; inchworm; looper (caterpillar)
+人定	じんてい		0	0	confirmation of somebody's identity|enactment; establishment; creation
+他人様;人様;人さま	ひとさま		1	0	other people; others
+縺れ	もつれ		0	1	tangle; entanglement; snarl|complication; difficulties; trouble; troubles
+欠;缺	けつ		1	0	lack; deficiency; vacancy|absence; non-attendance
+為替ダンピング	かわせダンピング		0	0	exchange dumping
+為替マリー	かわせマリー		0	0	exchange marry
+為替市場	かわせしじょう		0	0	exchange market
+為替平価	かわせへいか		0	0	par value; exchange parity
+為替予約	かわせよやく		0	0	exchange contract
+為様	しざま		0	0	way of doing
+しっかり者;確り者	しっかりもの		0	0	person of firm character; stable person; gutsy person
+確信犯	かくしんはん		0	0	crime of conscience|premeditated crime; act carried out while knowing that it should not be
+確定的	かくていてき		0	0	definite
+確定日付	かくていひづけ		0	0	fixed date
+確定利付証券	かくていりつきしょうけん		0	0	fixed interest-bearing securities
+確率分布	かくりつぶんぷ		0	0	probability distribution
+樺太鱒	からふとます;カラフトマス		0	1	pink salmon (Oncorhynchus gorbuscha); humpback salmon
+町中;街中;町じゅう;街じゅう	まちじゅう		0	0	the whole town; all over the town; throughout the town
+人事訴訟事件	じんじそしょうじけん		0	0	litigation related to personal status (e.g. divorce actions, etc.)
+人事訴訟	じんじそしょう		0	0	litigation related to personal status (e.g. divorce actions, etc.)
+診断薬	しんだんやく		0	0	diagnostic drug; diagnostic pharmaceutical
+人事訴訟手続き法	じんじそしょうてつづきほう		0	0	Personal Status Actions Procedure Law (e.g. divorce actions, etc.)
+確定拠出年金	かくていきょしゅつねんきん		0	0	defined contribution pension plan
+人民元	じんみんげん		0	0	renminbi; Chinese yuan
+殺人現場	さつじんげんば		0	0	murder scene
+人権保護団体	じんけんほごだんたい		0	0	human rights organization; human rights organisation
+人工呼吸器	じんこうこきゅうき		0	0	artificial respirator; ventilator
+人工妊娠中絶	じんこうにんしんちゅうぜつ		0	0	induced abortion
+人食いバクテリア	ひとくいバクテリア		0	0	flesh-eating bacteria
+人道作戦	じんどうさくせん		0	0	humanitarian operation
+人道犯罪	じんどうはんざい		0	0	crime against humanity
+肺気腫	はいきしゅ		0	0	pulmonary emphysema
+肺塞栓症	はいそくせんしょう		0	0	pulmonary embolism
+肺炭疽	はいたんそ		0	0	inhalation anthrax
+人民共和国	じんみんきょうわこく		0	0	people's republic
+人民社会主義共和国	じんみんしゃかいしゅぎきょうわこく		0	0	people's socialist republic
+人民民主共和国	じんみんみんしゅきょうわこく		0	0	people's democratic republic
+殺る	やる	5	0	0	to do someone in; to bump someone off
+人間らしい	にんげんらしい	i	0	0	human; humane
+人種隔離	じんしゅかくり		0	0	racial segregation; apartheid
+溺れ死ぬ;おぼれ死ぬ	おぼれじぬ	5	0	0	to die by drowning; to drown
+仕損ずる;為損ずる;し損ずる	しそんずる	1	0	0	to blunder; to fail; to make a mistake
+人間魚雷回天	にんげんぎょらいかいてん		0	0	kaiten; human torpedo in WW2
+麺麻;麺碼;麺媽	めんま;メンマ		0	1	bamboo shoots boiled, sliced, fermented, dried or preserved in salt, then soaked in hot water and sea salt
+確固不抜;確乎不抜	かっこふばつ		0	0	determined; steadfast; unswerving; unshakable
+人心一新	じんしんいっしん		0	0	complete change in public sentiment; leading the thought of the people to an entirely different channel
+人心収攬	じんしんしゅうらん		0	0	winning the hearts of the people; capturing public sentiment
+人生行路	じんせいこうろ		0	0	journey of life
+人品骨柄	じんぴんこつがら		0	0	personal appearance and physique; person's appearance and physique giving a feeling of respectable character
+人前結婚式	じんぜんけっこんしき		0	0	nonreligious wedding ceremony; civil wedding ceremony
+麺子	めんす		0	0	noodles
+肺実質	はいじっしつ		0	0	lung substance; lung parenchyma
+為せば成る;なせば成る	なせばなる		0	1	if you have a mind to do something, you can do it
+人ごと;人毎	ひとごと		0	0	with each person; with everyone
+人倫退廃;人倫頽廃	じんりんたいはい		0	0	decline (decay, corruption) of ethical standards
+人相風体	にんそうふうてい;にんそうふうたい		0	0	someone's looks and personal appearance
+机上空論	きじょうくうろん		0	0	impractical desktop theory (proposition); unworkable idea; an idea that isn't worth the paper it's written on
+人事考課	じんじこうか		0	0	merit (ability, efficiency) rating; employee performance evaluation
+人心安定	じんしんあんてい		0	0	stabilizing the feelings of the people; inspiring confidence among the people
+人心刷新	じんしんさっしん		0	0	radically change public sentiment; leading the thought of the people to an entirely different channel
+人生朝露	じんせいちょうろ		0	0	Man's life vanishes like a dew; A person's life is as fleeting as a morning dew
+人生模様	じんせいもよう		0	0	facets (aspects) of (human) life; the pattern of (one's) life
+人道蹂躙	じんどうじゅうりん		0	0	outrage against humanity
+人馬一体	じんばいったい		0	0	unity of rider and horse
+人物月旦	じんぶつげったん		0	0	character sketch; comments on personalities
+人物本位	じんぶつほんい		0	0	chiefly on the basis of someone's personal character
+人倫道徳	じんりんどうとく		0	0	ethics and morality
+町人気質	ちょうにんかたぎ		0	0	townsman's (independent) spirit; mercantile spirit
+町人根性	ちょうにんこんじょう		0	0	townsman's (independent) spirit; mercantile spirit
+町人風情	ちょうにんふぜい		0	0	(the likes of) a mere tradesman
+人気稼業	にんきかぎょう		0	0	popular occupation; occupation largely dependent on public favor
+人気失墜	にんきしっつい		0	0	decline in public favor; fall in popularity
+人気絶頂	にんきぜっちょう		0	0	at the height (peak) of one's popularity
+人気抜群	にんきばつぐん		0	0	outstanding popularity
+人気沸騰	にんきふっとう		0	0	(enjoy) tumultuous (tremendous, overwhelming) popularity
+人間不在	にんげんふざい		0	0	being devoid of consideration for human beings
+人間不信	にんげんふしん		0	0	distrust of (other) human beings
+人間模様	にんげんもよう		0	0	fabric (pattern) of human relationships
+人情風俗	にんじょうふうぞく		0	0	manners, customs and popular sentiments
+確認の上	かくにんのうえ		0	0	after checking; after verification
+人馬往来	じんばおうらい		0	0	the passage of people and horses; coming and going of people and horses
+削げる;殺げる	そげる	1	0	0	to split; to be split; to splinter
+人間	じんかん		0	0	the world
+カバノキ科;樺木科;樺の木科	カバノキか=カバノキ科;かばのきか=樺木科,樺の木科		0	0	Betulaceae; birch family
+溺れ死に	おぼれじに		0	0	death by drowning
+確	かく		0	0	certain; definite
+確と;聢と	しかと;しっかと		0	1	certainly; for sure|distinctly; clearly; exactly|firmly; tightly
+為替相場メカニズム	かわせそうばメカニズム		0	0	Exchange Rate Mechanism; ERM
+診療報酬	しんりょうほうしゅう		0	0	payment (system) for medical services
+人目を引く;人目をひく	ひとめをひく	5	0	0	to grab attention; to attract notice; to be eye-catching
+殺処分	さつしょぶん;さっしょぶん		0	0	culling; putting down; slaughtering; killing
+町興し;町おこし;町起こし	まちおこし		0	0	revitalization of a town; town renewal (project)
+膝皿貝;火皿貝;石鼈;爺が背	ひざらがい=膝皿貝,火皿貝,石鼈;じいがせ=石鼈,爺が背;ヒザラガイ		0	1	chiton (any marine mollusk of the class Polyplacophora); sea cradle|Japanese chiton (Acanthopleura japonica)
+人事課長	じんじかちょう		0	0	head of personnel department
+人事を尽くして天命を待つ	じんじをつくしててんめいをまつ		0	0	man proposes, God disposes; man does what man can do then awaits the verdict of heaven (or fate)
+人事記録	じんじきろく		0	0	personnel record
+為にする	ためにする	s	0	1	to have an ulterior motive; to have an axe to grind
+紺屋の白袴	こうやのしろばかま		0	0	the shoemaker's children go barefoot; the dyer wears white; specialists often fail to apply their skills to themselves
+人中	じんちゅう;にんちゅう		0	0	in company; among people|philtrum; vertical groove between the nose and the upper lip
+刺激薬	しげきやく		0	0	stimulant; irritant
+示準化石	じじゅんかせき		0	0	index fossil (fossil which suggests a date of the formation of a rock stratum); key fossil; leading fossil
+おぼれる者はわらをもつかむ;おぼれる者は藁をもつかむ;溺れる者は藁をも掴む	おぼれるものはわらをもつかむ		0	0	a drowning man will catch at a straw
+為になる;為に成る	ためになる	5	0	1	to be of benefit; to be useful; to be good for you
+人日	にんにち;にんび		0	0	man-day; person-day
+人日	じんじつ		0	0	seventh of January (lunar calendar) (one of the five annual festivals)
+殺人課	さつじんか		0	0	homicide department (of a police force)
+携帯型	けいたいがた		0	0	portable (style)
+紺ソ	こんソ		0	0	navy-blue socks
+紺ハイソ	こんハイソ		0	0	navy-blue knee socks
+紺ソク	こんソク		0	0	navy-blue socks
+携番;ケー番	けいばん=携番;ケーばん=ケー番;ケーバン;ケイバン		0	0	mobile phone number
+人のことを言う;人のことをいう;人の事を言う;人の事をいう	ひとのことをいう	5	0	0	to find fault with other people rather than oneself; (for the pot) to call the kettle black
+人工弁	じんこうべん		0	0	artificial valve; artificial heart valve
+人畜共通感染症	じんちくきょうつうかんせんしょう		0	0	zoonosis (disease transmissible from animals to humans or vice versa)
+人獣共通感染症	じんじゅうきょうつうかんせんしょう		0	0	zoonosis (disease transmissible from animals to humans or vice versa)
+尺が伸びる	しゃくがのびる	1	0	0	to extend in length (esp. parts of television programs)
+肺動脈	はいどうみゃく		0	0	pulmonary artery
+示しがつかない	しめしがつかない		0	0	setting a bad example to others
+ヒト白血球抗原;人白血球抗原	ヒトはっけっきゅうこうげん=ヒト白血球抗原;ひとはっけっきゅうこうげん=人白血球抗原		0	0	human leukocyte antigen; HLA
+診断法	しんだんほう		0	0	means of diagnosis
+人目に立つ	ひとめにたつ	5	0	0	to be conspicuous; to attract public attention
+人目を忍ぶ	ひとめをしのぶ	5	0	0	to avoid being seen; to be clandestine
+人を食った	ひとをくった		0	0	arrogant; insolent; disdainful
+人を人とも思わない	ひとをひとともおもわない		0	0	disdaining everybody; not caring an ounce about other people's feelings
+螺旋状;らせん状	らせんじょう		0	0	helical; spiral-shaped
+確たる	かくたる		0	0	certain; definite; clear; credible
+人間到る処青山あり;人間到る処青山有り;人間至る処青山あり;人間至る所青山有り;人間いたるところ青山あり	にんげんいたるところせいざんあり;じんかんいたるところせいざんあり		0	0	home is wherever one lays one's hat; you can make your living anywhere in this world; there's room for us all in the world; wherever there are humans, there are burial places
+肺呼吸	はいこきゅう		0	0	pulmonary respiration
+人間心理	にんげんしんり		0	0	human psychology
+人間の鎖	にんげんのくさり		0	0	human chain (chain of people holding hands, usually in protest)
+人権抑圧	じんけんよくあつ		0	0	suppression of human rights
+人種主義	じんしゅしゅぎ		0	0	racism
+人質事件	ひとじちじけん		0	0	incident involving the taking of hostages; hostage situation
+樺太柳葉魚;樺太シシャモ	からふとししゃも=樺太柳葉魚;からふとシシャモ=樺太シシャモ		0	1	capelin; caplin (Mallotus villosus)
+町村派	まちむらは		0	0	Machimura Faction (of the LDP)
+為公会	いこうかい		0	0	Iko-kai (faction of the LDP)
+樺太	からふと		0	0	Karafuto (Japanese name for Sakhalin)
+確認者	かくにんしゃ		0	0	verifier; identifier; confirmor; confirming party
+人工中絶	じんこうちゅうぜつ		0	0	induced abortion
+診療科	しんりょうか		0	0	hospital department; department in the field of medical care
+人	にん		4	0	counter for people
+皺烏帽子	さびえぼし		0	0	creased eboshi hat
+皺	しぼ;さび		0	0	bumpy texture of a material (esp. woven fabric)|creases in an eboshi hat
+なす術もない;為す術もない;成す術もない;なすすべも無い;為す術も無い;為すすべもない;成す術も無い;成すすべもない	なすすべもない	i	0	1	having no choice; at a loss for what to do; at one's wits' end
+刺客候補	しきゃくこうほ		0	0	candidate for assassination
+刺客戦術	しきゃくせんじゅつ		0	0	assassination tactics
+診療放射線技師	しんりょうほうしゃせんぎし		0	0	medical radiographer; radiological technologist
+示談交渉	じだんこうしょう		0	0	settlement negotiation (insurance)
+携帯番号	けいたいばんごう		0	0	mobile phone number
+人気	じんき		0	0	prevailing mood of a locality; emotional climate of a district
+人の口	ひとのくち		0	0	what people say; rumours; public opinion
+人の口には戸が立てられない	ひとのくちにはとがたてられない		0	0	you can't control what people say; you can't stop rumours (rumors)
+尺蛾	しゃくが		0	1	geometer moth; geometrid
+携帯情報端末	けいたいじょうほうたんまつ		0	0	personal digital assistant; PDA
+人間型	にんげんがた		0	0	humanoid
+刺し箸	さしばし		0	0	skewering one's food with a chopstick in order to pick it up (a breach of etiquette)
+人的資本	じんてきしほん		0	0	human capital
+人面魚	じんめんぎょ		0	0	fish with a human-looking face
+樺太犬	からふとけん;からふといぬ		0	0	Sakhalin husky (dog breed)
+樺太梟	からふとふくろう;カラフトフクロウ		0	1	great grey owl (Strix nebulosa)
+人工肺	じんこうはい		0	0	artificial lung
+人工元素	じんこうげんそ		0	0	synthetic element; artificial element (i.e. technetium)
+示性値	しせいち		0	0	characteristic value; physical or chemical properties; figure of merit
+人ゲノム	ひとゲノム;ヒトゲノム		0	1	human genome
+醺然	くんぜん		0	0	appearing drunk and cheerful
+Κ;κ	カッパ;カッパー		0	0	kappa
+診断検査	しんだんけんさ		0	0	diagnostic examination; diagnostic assay
+人屋根	ひとやね		0	0	kanji "person" radical at top
+人頭	ひとがしら		0	0	skull; cranium|kanji "person" radical at top
+鼕々;鼕鼕;とう鞳;鞺鞳	とうとう		0	1	sound of bells or drums reverberating|sound of water or waves resounding
+見てもらう;見て貰う;診てもらう;診て貰う	みてもらう	5	0	0	to see (a doctor, etc.)|to consult (someone)
+人間道	にんげんどう		0	0	humaneness|human realm
+人界	にんがい		0	0	spiritual realm of humanity
+人界	じんかい		0	0	world of man
+人格神	じんかくしん		0	0	personal god (i.e. a god who has human form, emotions, etc.)
+人間の盾	にんげんのたて		0	0	human shield
+示偏	しめすへん		0	0	kanji "show" radical at left (radical 113)
+人参エキス	にんじんエキス		0	0	extract of ginseng
+きれい好き;綺麗好き;奇麗好き	きれいずき		0	0	love of cleanliness; liking to keep things clean; tidiness (of people); neatness
+人為選択	じんいせんたく		0	0	artificial selection
+為さい	なさい		3	1	do ...
+確定事項	かくていじこう		0	0	fixed content; settled matter; done deal
+樺太雷鳥	からふとらいちょう;カラフトライチョウ		0	1	willow ptarmigan (Lagopus lagopus); red grouse
+人手にかかる;人手に掛かる	ひとでにかかる	5	0	0	to be murdered|to be aided by someone else; to be raised by someone else
+海星;人手;海盤車	ひとで;ヒトデ		0	1	starfish; sea star; asteroid; any echinoderm of the class Asteroidea|northern Pacific seastar (Asterias amurensis)
+ヒト免疫不全ウイルス;人免疫不全ウイルス	ヒトめんえきふぜんウイルス=ヒト免疫不全ウイルス;ひとめんえきふぜんウイルス=人免疫不全ウイルス		0	0	human immunodeficiency virus; HIV
+刺身のつま;刺し身のつま;刺身の妻;刺し身の妻	さしみのつま		0	0	sashimi garnish|something of no significance; something that can easily be done without
+刺胞動物	しほうどうぶつ		0	0	cnidarian (aquatic invertebrate of the phylum Cnidaria)
+人民元建て	じんみんげんだて		0	0	denominated in Chinese Yuan; denominated in renminbi
+人口動態調査	じんこうどうたいちょうさ		0	0	demographic survey
+人間開発指数	にんげんかいはつしすう		0	0	human development index
+区別がつく;区別が付く	くべつがつく	5	0	0	to tell X from Y; to distinguish; to know (one thing) from (another)
+区別がつかない;区別が付かない	くべつがつかない		0	0	unable to tell apart
+区系	くけい		0	0	ecozone (biogeographical realm)
+為	す		0	1	to do
+刺椿象;刺亀虫	さしがめ;サシガメ		0	1	assassin bug (any insect of family Reduviidae)
+人物写真	じんぶつじゃしん		0	0	portrait photograph
+樺の木	かばのき;カバノキ		0	1	birch tree (esp. the Japanese white birch, Betula platyphylla var. japonica)
+樺桜;蒲桜	かばざくら;かにわざくら		0	1	ornamental variety of double weeping rosebud cherry|any cherry tree with birch-like bark
+峰桜;嶺桜	みねざくら;ミネザクラ		0	1	Japanese alpine cherry (Prunus nipponica)
+人馬宮	じんばきゅう		0	0	Sagittarius (9th zodiacal sign); the Archer
+爺さん;祖父さん	じいさん		5	1	grandfather (may be used after name as honorific)|male senior-citizen (may be used after name as honorific)
+人型ロボット;ヒト型ロボット;人形ロボット	ひとがたロボット=人型ロボット,人形ロボット;ヒトがたロボット=ヒト型ロボット		0	0	humanoid robot; android
+人為突然変異	じんいとつぜんへんい		0	0	artificial mutation
+紺綬褒章	こんじゅほうしょう		0	0	Medal with Dark Blue Ribbon
+人生相談	じんせいそうだん		0	0	counselling service (counseling); life matters advice service
+人生相談欄	じんせいそうだんらん		0	0	advice column; agony aunt column
+人当たりの良い;人当たりのいい;人当たりのよい	ひとあたりのよい=人当たりの良い,人当たりのよい;ひとあたりのいい=人当たりのいい	i	0	0	sociable
+携帯ストラップ	けいたいストラップ		3	0	straps for mobile phone
+刺蝿;刺蠅	さしばえ;サシバエ		0	1	stable fly (Stomoxys calcitrans)
+樺黄小町蜘蛛	かばきこまちぐも;カバキコマチグモ		0	1	Japanese foliage spider (Chiracanthium japonicum)
+棘魚;刺魚	とげうお;トゲウオ		0	1	stickleback (Gasterosteidae spp.)
+肺吸虫	はいきゅうちゅう		0	0	lung fluke (Paragonimus westermani)
+棘鼠;刺鼠	とげねずみ;トゲネズミ		0	1	Ryukyu spiny rat (Tokudaia osimensis)
+人がいい;人が良い;人がよい;人が好い	ひとがいい=人がいい,人が良い;ひとがよい=人が良い,人がよい,人が好い	i	0	0	generous; soft-hearted; having a good personality
+携帯小説;ケータイ小説;ケイタイ小説	けいたいしょうせつ=携帯小説;ケータイしょうせつ=ケータイ小説;ケイタイしょうせつ=ケイタイ小説		0	0	cellphone novel
+辺;方	へ;べ;え		0	0	shore (of the sea)|suffix used as a rough indicator of location, direction, time, etc.
+人っ子ひとり;人っ子一人;人っ子１人	ひとっこひとり		0	0	(not) a soul; (not) a single person
+翳;刺羽;指羽	さしは;さしば;えい=翳;は=翳		0	0	large fan-shaped object held by an attendant and used to conceal the face of a noble, etc.
+確認証	かくにんしょう		0	0	(proof of) confirmation
+人間宣言	にんげんせんげん		0	0	Declaration of Humanity (wherein Hirohito renounced the imperial claim to divinity; January 1, 1946)
+刺毛	しもう		0	0	stinging hair (of a nettle, caterpillar, etc.)
+為れる	される	1	3	1	to be done (to someone)|to do; to be doing
+人為分類	じんいぶんるい		0	0	artificial classification
+人クローン	ひとクローン;ヒトクローン		0	1	human clone
+確とした	かくとした		0	0	certain; definite
+人もあろうに	ひともあろうに		0	0	of all people
+確定可能	かくていかのう		0	0	definable
+確定的過程	かくていてきかてい		0	0	deterministic process
+確認試験	かくにんしけん		0	0	validation test
+確率密度	かくりつみつど		0	0	probability density
+確率理論	かくりつりろん		0	0	probability theory
+机上チェック	きじょうチェック		0	0	desk checking
+机上検査	きじょうけんさ		0	0	desk checking
+区きり子	くきりし		0	0	delimiter
+区オクテット	くオクテット		0	0	row octet
+区切り記号	くぎりきごう		0	0	delimiter; separator
+区切り子機能	くぎりしきのう		0	0	delimiter role
+区切り子集合	くぎりししゅうごう		0	0	delimiter set
+区切り子集合引数	くぎりししゅうごうひきすう		0	0	delimiter set parameter
+区切り子文字	くぎりしもじ		0	0	delimiter characters
+区切り子文字列	くぎりしもじれつ		0	0	delimiter string
+区切り点	くぎりてん		0	0	breakpoint
+区切り文字	くぎりもじ		0	0	delimiter
+区点コード	くてんコード		0	0	KuTen code; matrix code system used in JIS character standards
+区分データセット	くぶんデータセット		0	0	partitioned data set
+区分ファイル	くぶんファイル		0	0	partitioned file
+区分番号	くぶんばんごう		0	0	segment-number
+区分編成法	くぶんへんせいほう		0	0	BPAM; Basic Partitioned Access Method
+区分編成データセット	くぶんへんせいデータセット		0	0	partitioned organization data set
+区分編成ファイル	くぶんへんせいファイル		0	0	partitioned file
+携帯可能	けいたいかのう		0	0	portable
+携帯端末	けいたいたんまつ		0	0	portable terminal
+携帯用	けいたいよう		0	0	portable; mobile use
+診断プログラム	しんだんプログラム		0	0	diagnostic program
+診断メッセージ	しんだんメッセージ		0	0	diagnostic message
+診断ユーティリティ	しんだんユーティリティ		0	0	diagnostics utilities
+診断機能	しんだんきのう		0	0	diagnostic function
+診断出力	しんだんしゅつりょく		0	0	diagnostic output
+人工環境	じんこうかんきょう		0	0	artificial environment
+人工現実感	じんこうげんじつかん		0	0	artificial reality
+人工言語	じんこうげんご		0	0	artificial language (e.g. Esperanto); constructed language; conlang|language for defining structures, logic, etc. (e.g. XML, HTML, etc.)
+辺フラグ	へんフラグ		0	0	edge flag
+辺可視フラグ	へんかしフラグ		0	0	edge visibility flag
+辺線種	へんせんしゅ		0	0	edgetype
+辺線幅倍率	へんせんぷくばいりつ		0	0	edgewidth scale factor
+町石;丁石	ちょういし		0	0	roadside stone distance indicators placed at intervals of one chō (approx. 109 meters)
+町石卒塔婆	ちょうせきそとば		0	0	stupa-shaped stone distance indicators placed at intervals of one chō (approx. 109 meters) on a temple approach
+人工乳	じんこうにゅう		0	0	formula (milk)
+人工内耳	じんこうないじ		0	0	cochlea implant
+人を見る目	ひとをみるめ		0	0	an eye for people; the ability to judge character
+人後に落ちない	じんごにおちない		0	0	to be second to none (in)
+爺ちゃん;祖父ちゃん	じいちゃん		0	1	grandfather (may be used after name as honorific)|male senior-citizen (may be used after name as honorific)
+為れつつある	されつつある		0	1	to be in the process of doing
+人いきれ;人熱れ	ひといきれ		0	0	body heat from several people in close quarters; stuffy air
+人体解剖学	じんたいかいぼうがく		0	0	human anatomy
+伺い書	うかがいしょ		0	0	request form
+笏拍子;尺拍子	しゃくびょうし;さくほうし		0	0	clapper (two long pieces of wood that are clapped together; used in gagaku, etc.)
+人間中心的	にんげんちゅうしんてき		0	0	anthropocentric
+人間学的証明	にんげんがくてきしょうめい		0	0	anthropological argument (one of Descartes' ontological arguments for the existence of God)
+殺人光線	さつじんこうせん		0	0	death ray
+殺しても死なない	ころしてもしなない		0	0	(you) couldn't kill (him) if you tried
+人の噂も七十五日;人の噂も７５日	ひとのうわさもしちじゅうごにち;ひとのうわさもななじゅうごにち		0	0	a wonder lasts but nine days; gossip lasts just 75 days
+人の口に戸は立てられず	ひとのくちにとはたてられず		0	0	people will talk
+人のふり見てわがふり直せ;人の振り見て我が振り直せ;人のふり見て我がふり直せ	ひとのふりみてわがふりなおせ		0	0	one man's fault is another's lesson
+人の蠅を追うより己の蠅を追え	ひとのはえをおうよりおのれのはえをおえ		0	0	take care of yourself before you take care of others; wave off your own flies before you wave off somebody else's flies
+人はパンのみにて生くる者に非ず;人はパンのみにて生くるものに非ず	ひとはパンのみにていくるものにあらず		0	0	man shall not live by bread alone
+人は一代名は末代	ひとはいちだいなはまつだい		0	0	the worthy will be remembered; humans (last) one generation; names (last) forever
+人は見かけによらぬもの;人は見掛けに依らぬもの	ひとはみかけによらぬもの		0	0	appearances can be deceiving; don't judge a book by its cover
+人は情け	ひとはなさけ		0	0	be kind to others; one good turn deserves another
+人を怨むより身を怨め	ひとをうらむよりみをうらめ		0	0	it is easier to blame than do better; instead of resenting others, resent yourself
+人を見たら泥棒と思え	ひとをみたらどろぼうとおもえ		0	0	don't trust strangers; always assume the worst (of people)
+人を見て法を説く	ひとをみてほうをとく;にんをみてほうをとく	5	0	0	to suit one's speech to the audience
+人を呪わば穴二つ	ひとをのろわばあなふたつ		0	0	if you curse someone, dig two graves
+人間は万物の霊長	にんげんはばんぶつのれいちょう		0	0	man is the crown of creation
+人間万事金の世の中	にんげんばんじかねのよのなか		0	0	money talks
+人生意気に感ず	じんせいいきにかんず		0	0	heart is won by heart
+人生僅か五十年	じんせいわずかごじゅうねん		0	0	life is short; life is just fifty years
+人生行路難し	じんせいこうろかたし		0	0	life is not easy; life is hard
+人木石に非ず;人木石にあらず	ひとぼくせきにあらず		0	0	man is not made of stone; man is made of flesh and blood
+綺麗な薔薇には棘がある;綺麗な薔薇には刺がある	きれいなばらにはとげがある		0	0	there is no rose without a thorn; every rose has its thorn
+人間生態学	にんげんせいたいがく		0	0	human ecology
+人工湖;人口湖	じんこうこ		0	0	artificial lake; man-made lake; reservoir
+人には添うてみよ馬には乗ってみよ;人には添うて見よ馬には乗って見よ	ひとにはそうてみようまにはのってみよ		0	0	you can't judge someone until you've spent time with them; you can't judge something until you've tried it; judge a man by living with him, and try a horse by riding him
+町全体	まちぜんたい		0	0	the whole town
+人身取引	じんしんとりひき		0	0	human trafficking
+人権救済機関	じんけんきゅうさいきかん		0	0	organization to monitor human rights
+示差	しさ		0	0	differential
+皺を寄せる;皴を寄せる;しわを寄せる	しわをよせる	1	0	0	to wrinkle up (one's eyebrows, one's nose); to furrow; to crimple
+人為ミス	じんいミス		0	0	human error
+診療費	しんりょうひ		0	0	medical consultation fee
+診断医	しんだんい		0	0	diagnostician
+螺;辛螺	にし;ら=螺;ニシ		0	1	small spiral-shelled snail; spiral shellfish
+螺子プロペラ	ねじプロペラ		0	0	screw propeller
+螺旋推進器	らせんすいしんき		0	0	screw propeller
+螺子ポンプ	ねじポンプ		0	1	screw pump
+螺旋水揚げ機	らせんみずあげき		0	0	screw pump
+螺線面	らせんめん		0	0	helicoid
+螺線	らせん		0	0	helix|spiral
+刺細胞	しさいぼう		0	0	cnidoblast; nematocyte
+人文知識;人文知職	じんぶんちしき		0	0	Specialist in Humanities (Japanese visa category)
+人工無脳	じんこうむのう		0	0	chatterbot; chatbot
+為替差損益	かわせさそんえき		0	0	foreign exchange profit or loss; foreign exchange gain or loss
+綺麗さっぱり;奇麗さっぱり	きれいさっぱり		0	1	once and for all; completely|spotlessly
+皺ばむ	しわばむ	5	0	0	to get wrinkled
+人月	にんげつ		0	0	man month; man-month
+診療看護師	しんりょうかんごし		0	0	nurse practitioner
+人格障害	じんかくしょうがい		0	0	personality disorder
+人工機械	じんこうきかい		0	0	artificial machine
+示相化石	しそうかせき		0	0	facies fossil
+人間科学	にんげんかがく		0	0	human science
+人間中心主義	にんげんちゅうしんしゅぎ		0	0	anthropocentrism
+人気をさらう;人気を掠う;人気を攫う	にんきをさらう	5	0	0	to capture all the popularity; to steal the show; to upstage
+皺皺;皺々	しわしわ;シワシワ		0	1	crumpled; wrinkled
+し終える;為終える	しおえる	1	0	0	to finish
+為熟す	しこなす	5	0	1	to handle (skilfully)
+刺創	しそう		0	0	stab wound; puncture wound
+確かめ算	たしかめざん		0	0	checking (e.g. result of calculation)
+人集め	ひとあつめ		0	0	throng; gathering of people
+ため書き;為書き;為書	ためがき		0	0	dedication (e.g. in books); inscription
+確認写真	かくにんしゃしん		0	0	portal film (e.g. in radiotherapy)
+人類最古	じんるいさいこ		0	0	oldest mankind (e.g. evidence of)
+人パピローマウイルス	ひとパピローマウイルス;ヒトパピローマウイルス		0	1	human papillomavirus; HPV
+ヒト乳頭腫ウイルス;人乳頭腫ウイルス	ヒトにゅうとうしゅウイルス=ヒト乳頭腫ウイルス;ひとにゅうとうしゅウイルス=人乳頭腫ウイルス		0	0	human papilloma virus; HPV
+人口分布	じんこうぶんぷ		0	0	population distribution
+携帯電郵	けいたいでんゆう		0	0	email from a cell phone or mobile phone
+為腐る	しくさる	5	0	1	to do (indicating contempt for other person's actions)
+示寂	じじゃく		0	0	death of a high-ranking priest
+鎺	はばき		0	0	metal collar mounted between a sword blade and the hand guard
+区政	くせい		0	0	ward management; ward administration
+示談金	じだんきん		0	0	settlement money; compensation to settle a case out of court
+人文学部	じんぶんがくぶ		0	0	faculty of humanities
+区別せずに	くべつせずに		0	0	without distinction; with no distinction
+人工香料	じんこうこうりょう		0	0	artificial flavoring|synthetic perfume
+人材派遣;人財派遣;人才派遣	じんざいはけん		0	0	temporary employee placement
+詮方ない;詮方無い;為ん方ない;為ん方無い	せんかたない	i	0	0	it cannot be helped; there is no way
+人材派遣会社;人財派遣会社;人才派遣会社	じんざいはけんかいしゃ;じんざいはけんがいしゃ		0	0	temporary employment agency; personnel placement agency; staffing agency; temp agency
+殺し場	ころしば		0	0	murder scene (in kabuki, etc.)
+確証バイアス	かくしょうバイアス		0	0	confirmation bias; confirmatory bias
+人崩れ	ひとくずれ		0	0	surging crowd
+刺突	しとつ		0	0	thrusting (a spear, etc.)
+肺尖カタル;肺尖加答児	はいせんカタル		0	0	catarrh of the pulmonary apex; pulmonary apicitis; inflammation of the mucous of the upper lung
+人工物	じんこうぶつ		0	0	artificial object; man-made object; artifact; artefact
+肺静脈	はいじょうみゃく		0	0	pulmonary vein
+鐺;璫;木尻;小尻	こじり		0	0	(ornamental) tip of a scabbard|bottom of a bargeboard or cantilever
+机に向かう	つくえにむかう	5	0	0	to sit at a desk (to study); to set to work on revision, homework, etc.
+肺血流	はいけつりゅう		0	0	pulmonary blood flow
+渺茫	びょうぼう		0	0	vast; boundless
+人も無げ;人もなげ	ひともなげ		0	0	arrogant; insolent; overbearing
+仕初め;仕初;為初め;為初	しぞめ		0	0	outset; beginning; starting (things)|resuming work after the New Year's vacation
+獄;人屋;囚獄	ごく=獄;ひとや		0	0	jail; gaol; prison
+町育ち	まちそだち		0	0	being raised in a town
+樺太千島交換条約;樺太・千島交換条約	からふとちしまこうかんじょうやく		0	0	Treaty of Saint Petersburg (1875); Russo-Japanese treaty in which Japan exchanged Sakhalin for the Kuril Islands
+人を見て法を説け	ひとをみてほうをとけ;にんをみてほうをとけ		0	0	suit your speech to the audience
+尺縑;尺けん	せっけん		0	0	small amount of silk (i.e. only one foot of cloth)|unimportant painting; trivial work of art
+人権状況	じんけんじょうきょう		0	0	human rights situation; human rights condition
+人力車夫	じんりきしゃふ		0	0	rickshaw man
+人口減少	じんこうげんしょう		0	0	depopulation; falling population; decrease in population; population decline
+町奴	まちやっこ		0	0	persons organized into gangs and wearing flashy clothes, who styled themselves as "chivalrous men" (Edo period)
+Ｚ;ｚ	ゼット;ゼッド		0	0	Z; z
+尺牘	せきとく;しゃくどく		0	0	letter; epistle
+肺患	はいかん		0	0	lung disease; pulmonary illness
+もつれ合う;縺れ合う	もつれあう	5	0	0	to get entangled (with each other)|to get muddled together
+眺め回す	ながめまわす	5	0	0	to look around; to take a view of
+人外境	じんがいきょう		0	0	uninhabited area
+つぶ貝;ツブ貝;螺貝;粒貝	ツブがい=ツブ貝;つぶがい=つぶ貝,螺貝,粒貝		0	0	whelk (esp. Neptunea and Buccinum spp.)
+螺;海螺	つぶ;つび;つみ;ツブ		0	1	whelk (esp. Neptunea and Buccinum spp.)|small spiral-shelled snail (esp. a pond snail)
+人工歯	じんこうし		0	0	artificial tooth; fake teeth
+肺循環	はいじゅんかん		0	0	pulmonary circulation
+刺激伝導系	しげきでんどうけい		0	0	impulse conduction system (of the heart)
+爺むさい;爺穢い	じじむさい	i	0	1	like an old man; doddering; wizened; frowzy
+成り;為り	なり		0	0	being promoted
+人間活動	にんげんかつどう		0	0	human activity
+人気度	にんきど		0	0	popularity stakes; rating
+町湯	まちゆ		0	0	public bath located in a city or town
+紺珠	かんじゅ		0	0	dark blue gem allowing one to recall memories when stroked with one's hand (allegedly possessed by Zhang Yue)
+皺だらけ	しわだらけ		0	0	wrinkled
+為替取引	かわせとりひき		0	0	currency trading (usu. foreign); exchange dealing; exchange transaction
+刺蛾	いらが;イラガ		0	1	Monema flavescens (species of slug moth)
+欺罔	きもう;きぼう;ぎもう		0	0	deception; defrauding someone; fooling someone; swindling
+人工放射能	じんこうほうしゃのう		0	0	artificial radioactivity
+人工放射性元素	じんこうほうしゃせいげんそ		0	0	artificial radio-element
+携帯電話ゲーム	けいたいでんわゲーム		0	0	mobile game
+人工放射性核種	じんこうほうしゃせいかくしゅ		0	0	artificial radionuclide
+人工放射性同位体	じんこうほうしゃせいどういたい		0	0	artificial radioisotope
+確定給付型年金	かくていきゅうふがたねんきん		0	0	defined-benefit pension
+確定拠出型年金	かくていきょしゅつがたねんきん		0	0	defined-contribution pension
+人種的偏見	じんしゅてきへんけん		0	0	race prejudice; racial prejudice
+人事管理	じんじかんり		0	0	personnel management; personnel administration
+ヒト癌細胞;ヒトがん細胞;人癌細胞	ヒトがんさいぼう=ヒト癌細胞,ヒトがん細胞;ひとがんさいぼう=人癌細胞		0	0	human cancer cell
+人別帳	にんべつちょう		0	0	family registry (of the district) (Edo period); population registry; records of an Edo period census
+丁銀;挺銀	ちょうぎん		0	0	Edo period silver coin shaped like a sea cucumber
+人材紹介会社;人財紹介会社;人才紹介会社	じんざいしょうかいがいしゃ		0	0	employment agency; staffing agency; personnel placement agency
+人生最良	じんせいさいりょう		0	0	best ... of one's life
+人足寄場;人足寄せ場	にんそくよせば		0	0	labour camp for drifters, criminals, etc. (Edo period)
+人間動物園	にんげんどうぶつえん		0	0	human zoo
+示導動機	しどうどうき		0	0	leitmotif; leitmotiv; leading motive
+刺青蒟蒻鯵	いれずみこんにゃくあじ;イレズミコンニャクアジ		0	1	ragfish (Icosteus aenigmaticus)
+携挙	けいきょ		0	0	rapture
+辺防	へんぼう		0	0	frontier defences; frontier defenses
+人間改造学	にんげんかいぞうがく		0	0	euphenics
+殺し合う;殺しあう	ころしあう	5	0	0	to kill each other
+人質救出作戦	ひとじちきゅうしゅつさくせん		0	0	hostage rescue operation
+人生設計	じんせいせっけい		0	0	life plan; plan for one's life; planning one's life
+辺縁系	へんえんけい		0	0	limbic system
+区議会議員	くぎかいぎいん		0	0	ward assemblyman; ward councillor
+区議会議員選挙	くぎかいぎいんせんきょ		0	0	ward assembly election; local council election
+人材不足;人財不足;人才不足	じんざいぶそく		0	0	shortage of talented people; shortfall in human resources
+殺菌消毒	さっきんしょうどく		0	0	sterilizing
+殺菌消毒剤	さっきんしょうどくざい		0	0	disinfectant
+殺菌消毒器	さっきんしょうどくき		0	0	sterilizer
+殺菌作用	さっきんさよう		0	0	bactericidal action; germicidal action
+人情家	にんじょうか		0	0	kind person; warmhearted person; sympathetic person
+診査	しんさ		0	0	diagnostic examination; exploration
+人工孵化;人工ふ化	じんこうふか		0	0	artificial incubation; artificial hatching
+確かなものにする;確かな物にする	たしかなものにする	s	0	0	to strengthen; to beef up; to put on a firm basis; to ensure
+し所;為所;仕所	しどころ		0	1	appropriate time to do (something); occasion when (something) must be done
+ヒトゲノム解析計画;人ゲノム解析計画	ヒトゲノムかいせきけいかく=ヒトゲノム解析計画;ひとゲノムかいせきけいかく=人ゲノム解析計画		0	0	Human Genome Project
+人車軌道	じんしゃきどう		0	0	handcar railroad; handcar railway
+辺り一面;あたり一面	あたりいちめん		0	0	all around; as far as the eye can see
+辺り一帯;あたり一帯	あたりいったい		0	0	all around; as far as the eye can see
+人名索引	じんめいさくいん		0	0	name index; index of persons
+人気校	にんきこう		0	0	popular school
+人生論	じんせいろん		0	0	one's world view; one's view of life; essay on life
+区間賞	くかんしょう		0	0	prize for a single stage of a relay race
+しわ加工;皺加工	しわかこう		0	0	crease effect (textiles); crease process; wrinkle effect
+人物評価	じんぶつひょうか		0	0	character evaluation; profile
+人類共通	じんるいきょうつう		0	0	common humanity; shared humanity; shared by humanity
+人種上	じんしゅじょう		0	0	racial
+人間力	にんげんりょく		0	0	resourcefulness; social grace; confidence; life experience
+人頭幢	にんずどう		0	0	Yama's pole (with a human head on the top)
+人間ドラマ	にんげんドラマ		0	0	human drama
+人工股関節手術	じんこうこかんせつしゅじゅつ		0	0	artificial hip replacement surgery
+人工股関節	じんこうこかんせつ		0	0	artificial hip; hip prosthesis
+人造石	じんぞうせき		0	0	artificial stone; fake rock
+人孔	じんこう		0	0	manhole
+人穴	ひとあな		0	0	volcanic cave traditionally said to be inhabited
+人工ミルク	じんこうミルク		0	0	baby formula|bottle-feeding
+嶺颪	ねおろし		0	0	wind coming from the top of a mountain
+人材交流;人財交流;人才交流	じんざいこうりゅう		0	0	personnel exchange; people-to-people exchange
+眺めやる;眺め遣る	ながめやる	5	0	0	to gaze out at; to look out over
+人呼んで	ひとよんで		0	0	known as ...; also known as ...; called ...; AKA
+肺切除	はいせつじょ		0	0	pneumonectomy
+肺切除術	はいせつじょじゅつ		0	0	pneumonectomy
+肺動脈弁	はいどうみゃくべん		0	0	pulmonary valve
+肺動脈弁狭窄症	はいどうみゃくべんきょうさくしょう		0	0	pulmonary valve stenosis
+肺性心	はいせいしん		0	0	cor pulmonale
+肺炎球菌	はいえんきゅうきん		0	0	pneumococcus (Streptococcus pneumoniae)
+肺炎双球菌	はいえんそうきゅうきん		0	0	pneumococcus (Streptococcus pneumoniae)
+肺胞性肺炎	はいほうせいはいえん		0	0	alveolar pneumonia; alveolar pneumonitis
+肺胞炎	はいほうえん		0	0	alveolitis
+肺葉切除術	はいようせつじょじゅつ		0	0	lung lobectomy
+肺うっ血;肺鬱血	はいうっけつ		0	0	pulmonary congestion; lung congestion
+街歩き;町歩き	まちあるき		0	0	walking about town; stroll around town; walking the streets (e.g. for exercise)
+人肌燗	ひとはだかん		0	0	sake warmed to human body temperature (approx. 37 degrees C)
+人より	ひとより		0	0	more than most people; more than other people; compared with other people; more than others
+携帯型ゲーム	けいたいがたゲーム		0	0	handheld game console; portable game console|game software for a handheld game console
+携帯型ゲーム機	けいたいがたゲームき		0	0	handheld game console; portable game console
+人権無視	じんけんむし		0	0	disregard for human rights
+携帯ゲーム機	けいたいゲームき		0	0	handheld game console; portable game console
+人聞きの悪い	ひとぎきのわるい	i	0	0	disreputable; scandalous; disgraceful
+町域	ちょういき		0	0	most specific part of an address (postal term); neighbourhood
+欺詐	ぎさ		0	0	fraud; fraudulence; dupery; hoax
+刺胞動物門	しほうどうぶつもん		0	0	Cnidaria; phylum of marine animals
+刺胞	しほう		0	0	cnidocyte; cnida; nematocyst
+刺胞嚢	しほうのう		0	0	cnidosac; cnidocystic sac
+刺糸	さしいと		0	0	nettling thread; stinging filament
+桜皮細工;樺細工	かばざいく		0	0	cherry bark work; cherry bark art
+しわ胃;皺胃	しわい;しゅうい=皺胃;すうい=皺胃		0	0	abomasum
+尺;差し;指し	さし		0	0	ruler; measure
+人形アニメ	にんぎょうアニメ		0	0	puppetoon; stop-motion animation with puppets
+人形アニメーション	にんぎょうアニメーション		0	0	puppetoon; stop-motion animation with puppets
+Ｚ検定	ゼットけんてい		0	0	Z-test
+町営	ちょうえい		0	0	town management; municipal management
+人寄せパンダ	ひとよせパンダ		0	0	star attraction; draw card; crowd puller
+為される	なされる	1	0	1	to do
+人材派遣業	じんざいはけんぎょう		0	0	temporary personnel business; temporary personnel agency; temporary help business
+町議会議員	ちょうぎかいぎいん		0	0	town councillor; town council member
+町議	ちょうぎ		0	0	town councillor; town council member
+人的同君連合	じんてきどうくんれんごう		0	0	personal union (between two or more states)
+肺尖部	はいせんぶ		0	0	pulmonary apex region; apical pulmonary region
+人それぞれ;人其々;人夫々	ひとそれぞれ		0	0	to each his own; people differ; different people (have different likes)
+区間快速	くかんかいそく		0	0	Regional Rapid Service (JR West); Section Rapid Service; RRS; SRS
+区快	くかい		0	0	Regional Rapid Service (JR West); Section Rapid Service; RRS; SRS
+辺材	へんざい		0	0	sapwood; alburnum
+人参しりしり;人参シリシリ;人参しりしりー;人参シリシリー	にんじんしりしり=人参しりしり;にんじんシリシリ=人参シリシリ;にんじんしりしりー=人参しりしりー;にんじんシリシリー=人参シリシリー		0	0	Okinawan dish of grated carrot stir-fried with egg and sometimes meat or fish
+辺り構わず;あたり構わず	あたりかまわず		0	0	indiscriminately; without consideration; irrespective of the occasion; paying no attention to the feelings or expectations of those nearby
+人工知能言語	じんこうちのうげんご		0	0	artificial intelligence language; AI language
+殺法	さっぽう		0	0	way of murdering; killing method; way of using a sword
+人たらし;人誑し	ひとたらし		0	0	scam; con trick|con-man; fraudster; swindler|flirt; player
+人工多能性幹細胞	じんこうたのうせいかんさいぼう		0	0	induced pluripotent stem cell; iPS cell
+嶺上牌	リンシャンパイ		0	0	replacement tile drawn after declaring a kong
+嶺上開花	リンシャンカイホウ		0	0	winning hand formed by drawing a replacement tile after declaring a kong
+刺繍枠	ししゅうわく		0	0	embroidery frame; embroidery hoop; tabouret; taboret
+樺太鷲	からふとわし;カラフトワシ		0	1	greater spotted eagle (Aquila clanga)
+辺張待ち	ペンチャンまち		0	0	one-sided wait for the end tile of a three-in-a-row which will finish one's hand (i.e. for a 3 while holding 1-2, or for a 7 while holding 8-9)
+辺張	ペンチャン		0	0	one-sided wait for the end tile of a three-in-a-row which will finish one's hand (i.e. for a 3 while holding 1-2, or for a 7 while holding 8-9)
+確定裁判	かくていさいばん		0	0	final decision
+人和	レンホー;リェンホー		0	0	blessing of man; winning with a discard in the first turn
+人工島	じんこうとう		0	0	artificial island; man-made island
+人疲れ	ひとづかれ		0	0	getting tired from dealing with people; getting tired of being around people
+人酔い	ひとよい		0	0	anthropophobia; dizziness experienced in crowded places
+人繞	にんにょう		0	0	kanji "legs radical" (radical 10)
+携帯電話不正利用防止法	けいたいでんわふせいりようぼうしほう		0	0	Act for Identification, etc. by Mobile Voice Communications Carriers of Their Subscribers, etc. and for Prevention of Improper Use of Mobile Voice Communications Services; Mobile Phone Improper Use Prevention Act
+人物考査	じんぶつこうさ		0	0	personality test; personality assessment; personality inventory
+区別をつける;区別を付ける	くべつをつける	1	0	0	to distinguish between; to tell the difference between
+人擬き	ひともどき;ヒトモドキ		0	1	pseudo-human
+人形焼;人形焼き	にんぎょうやき		0	0	doll cake; sponge cake in various shapes filled with red bean paste
+人造バター	じんぞうバター		0	0	artificial butter; margarine
+人脳	じんのう		0	0	human brain
+殺人剣	さつじんけん		0	0	life-taking sword; sword used to kill
+殺人刀	さつじんとう		0	0	(killing) sword; blade; steel
+人工葉	じんこうは		0	0	artificial leaf
+皺を伸ばす	しわをのばす	5	0	0	to smooth out; to straighten; to relax
+人作り	ひとづくり;ひとつくり		0	0	personnel training; human resources development; character building
+人肉食	じんにくしょく		0	0	cannibalism
+人のふんどしで相撲を取る;人の褌で相撲を取る;ひとのふんどしで相撲を取る	ひとのふんどしですもうをとる	5	0	0	to profit at someone else's expense; to rob Peter to pay Paul; to take risks with other people's money
+皺歯海豚	しわはいるか;シワハイルカ		0	1	rough-toothed dolphin (Steno bredanensis)
+確定力	かくていりょく		0	0	power of finality (of a legal decision, e.g. when a case is dismissed with prejudice)
+辺塞	へんさい		0	0	frontier fort|remote area; frontier
+人狼	じんろう		0	0	werewolf
+確りしろ	しっかりしろ		0	1	pull yourself together; get a grip; get a hold of yourself; come on
+人面瘡	じんめんそう;にんめんそう		0	0	mythological growth (tumour) that takes the shape of a human face
+携帯メール	けいたいメール		0	0	cellphone email
+人工排熱	じんこうはいねつ		0	0	artificial exhaust heat
+祖父祖母;爺婆	じじばば;ジジババ		0	1	old people|grandparents
+紺青色	こんじょういろ		0	0	Prussian blue; deep blue; dark blue; ultramarine
+確変	かくへん		0	0	stochastic variable; random variable
+刺激閾	しげきいき		0	0	stimulus threshold; stimulus limen
+人工皮革	じんこうひかく		0	0	artificial leather
+人生初	じんせいはつ		0	0	(for the) first time in one's life
+街づくり;町づくり;街作り;町作り;街造り;町造り	まちづくり		3	1	town planning; urban development; community development; creating a community
+人獣	じんじゅう		0	0	humans and animals; humans and beasts|beast in human form
+町バル;街バル	まちバル		0	0	street festival; street fair
+人似猿	ひとにざる;ヒトニザル		0	1	anthropoid ape; anthropoid; pongid; ape
+Ｚ染色体	ゼットせんしょくたい		0	0	Z chromosome
+人類遺伝学	じんるいいでんがく		0	0	human genetics
+人造語	じんぞうご		0	0	artificial language
+人口減	じんこうげん		0	0	population decrease
+人外魔境	じんがいまきょう		0	0	ominous place outside the human world; mysterious place where no human being lives; uninhabited area
+示指	じし		0	0	index finger; forefinger
+示唆的	しさてき		0	0	suggestive; pregnant (e.g. pregnant pause)
+人工光	じんこうこう		0	0	artificial light
+町触れ;町触	まちふれ		0	0	town order (Edo period); order issued by a shogun or daimyo affecting a whole town, and passed on by town officials
+人材活用;人財活用;人才活用	じんざいかつよう		0	0	appropriate use of human resources; personnel utilization
+人材育成;人財育成;人才育成	じんざいいくせい		0	0	cultivation of human resources; development of human resources; fostering of human resources; human resource cultivation
+人才	じんさい		0	0	capable person; talented person
+人手	ひとで		0	0	someone else's hands; someone else's possession|hand (worker); aide|labor; labour; work; manpower|help; assistance|(human) hand; human act
+殺精子剤	さつせいしざい		0	0	spermicide; spermatocide
+殺精子薬	さつせいしやく		0	0	spermicide; spermatocide
+人種暴動	じんしゅぼうどう		0	0	race riot; ethnic riot
+殺がれる;削がれる	そがれる	1	0	1	to be dampened; to be discouraged; to be weakened; to be reduced
+墺	おう		0	0	Austria
+確率的	かくりつてき		0	0	stochastic; probabilistic
+確からしさ	たしからしさ		0	0	probability; likelihood; chances
+確からしい	たしからしい	i	0	0	probable; likely
+人定法	じんていほう		0	0	man-made law
+刺々;刺刺	とげとげ;トゲトゲ		0	0	sharply; harshly; stingingly
+人口ボーナス	じんこうボーナス		0	0	population bonus; demographic dividend; demographic bonus
+人間のクズ;人間の屑;人間のくず	にんげんのクズ=人間のクズ;にんげんのくず=人間の屑,人間のくず		0	0	scum of society; good-for-nothing; vermin
+人脈作り;人脈づくり;人脈つくり	じんみゃくづくり=人脈作り,人脈づくり;じんみゃくつくり=人脈作り,人脈つくり		0	0	networking; making contacts
+人心地がつく;人心地が付く	ひとごこちがつく	5	0	0	to come to one's senses; to recover consciousness; to feel relieved; to feel relaxed
+堪える;怺える	こらえる;こたえる=堪える	1	0	1	to bear; to stand; to endure; to put up with|to restrain; to control; to keep a check on|to forgive; to put up with; to pardon
+人目につく;人目に付く	ひとめにつく	5	0	0	to be within others' sight; to be visible; to be conspicuous; to attract public attention
+人目につかない;人目に付かない	ひとめにつかない	i	0	0	unperceived; unnoticed; unnoted; out-of-the-way
+刺身盛り合わせ	さしみもりあわせ		0	0	plate of assorted sashimi; selection of sashimi
+町年寄	まちどしより		0	0	town elder (Edo period); town leader; alderman
+町名主	まちなぬし		0	0	senior town administrator (Edo period)
+町代	ちょうだい;まちだい		0	0	assisting town official (Edo period)
+人民服	じんみんふく		0	0	Mao jacket; Mao suit
+人造皮革	じんぞうひかく		0	0	artificial leather; synthetic leather; faux leather
+麺つゆ;麺汁	めんつゆ		0	1	mentsuyu; noodle soup base; mixture of dashi, soy sauce, mirin and sugar
+携帯式防空ミサイルシステム	けいたいしきぼうくうミサイルシステム		0	0	man-portable air-defense system; MANPADS
+肺浮腫	はいふしゅ		0	0	pulmonary edema
+確率場	かくりつば		0	0	random field
+確診	かくしん		0	0	certain diagnosis; clear diagnosis; definitive diagnosis
+為替操作	かわせそうさ		0	0	currency intervention; foreign exchange market intervention; currency manipulation
+樺のあな茸	かばのあなたけ;カバノアナタケ		0	1	chaga mushroom (Inonotus obliquus)
+机上デバッグ	きじょうデバッグ		0	0	desk debugging; desk debug; desk checking
+人事制度	じんじせいど		0	0	personnel system
+しわ取り;シワ取り;皺取り	しわとり=しわ取り,皺取り;シワとり=シワ取り;シワトリ		0	0	wrinkle reduction; rhytidoplasty
+人虎	じんこ		0	0	werecat
+確率積分	かくりつせきぶん		0	0	stochastic integral
+肺疫	はいえき		0	0	contagious bovine pleuropneumonia; CBPP
+人感センサー;人感センサ	じんかんセンサー=人感センサー;じんかんセンサ=人感センサ		0	0	human sensor; motion detector
+肺壊疽	はいえそ		0	0	pulmonary gangrene; gangrenous pneumonia
+区分的	くぶんてき		0	0	piecewise
+人権外交	じんけんがいこう		0	0	human rights diplomacy
+人気を集める	にんきをあつめる	1	0	0	to gain popularity
+辺獄	へんごく		0	0	limbo
+示威行為	しいこうい		0	0	demonstration; manifestation; protest
+示威行進	じいこうしん		0	0	demonstration parade
+ＺＩＰドライブ	ジップドライブ		0	0	Zip drive
+人待ち	ひとまち		0	0	waiting for someone to arrive
+人文学	じんぶんがく		0	0	humanities; arts
+確率微分方程式	かくりつびぶんほうていしき		0	0	stochastic differential equation
+挺幹	ていかん		0	0	caudex (of a plant)
+殺菌灯	さっきんとう		0	0	germicidal lamp
+携帯電話会社	けいたいでんわがいしゃ		0	0	mobile phone operator; mobile network carrier; cellular company
+人文地理学	じんぶんちりがく;じんもんちりがく		0	0	human geography
+殺屋;殺ぎ屋;削屋	そぎや		0	0	clearance store
+人気を呼ぶ	にんきをよぶ	5	0	0	to capture public interest; to enjoy popularity
+人工頭脳学	じんこうずのうがく		0	0	cybernetics
+琺瑯質;ほうろう質	ほうろうしつ		0	0	(tooth) enamel
+人工心臓弁	じんこうしんぞうべん		0	0	artificial heart valve
+人体冷凍保存	じんたいれいとうほぞん		0	0	cryonics
+殺虫灯	さっちゅうとう		0	0	light trap; electric insect killer; bug zapper
+人工冬眠	じんこうとうみん		0	0	artificial hibernation; induced hibernation
+人年	じんねん		0	0	person-year; man-year
+螺子を巻く;ねじを巻く;ネジを巻く	ねじをまく=螺子を巻く,ねじを巻く;ネジをまく=ネジを巻く	5	0	0	to wind (e.g. a watch)|to give (somebody) a good prodding; to make (somebody) shape up
+人間は万物の尺度である	にんげんはばんぶつのしゃくどである		0	0	man is the measure of all things
+人は死して名を留む	ひとはししてなをとどむ		0	0	he has not lived that lives not after death; the great use of life is to spend it for something that will outlast it
+人の花は赤い	ひとのはなはあかい		0	0	the grass is always greener on the other side of the fence; other people's flowers are redder
+人工肉	じんこうにく		0	0	meat analogue; meat substitute|cultured meat; lab-grown meat
+人食いザメ;人食い鮫	ひとぐいザメ=人食いザメ;ひとぐいざめ=人食い鮫		0	0	man-eating shark (esp. great white shark)
+示性式	しせいしき		0	0	rational formula
+診療時間	しんりょうじかん		0	0	consultation hours; surgery hours
+刺し違える;刺しちがえる;刺違える	さしちがえる	1	0	0	to stab each other|to sacrifice oneself in order to harm someone else
+人造氷	じんぞうこおり		0	0	artificial ice
+人工魚礁	じんこうぎょしょう		0	0	artificial fish reef
+人工筋肉	じんこうきんにく		0	0	artificial muscle; synthetic muscle
+刺青師	いれずみし		0	0	tattooist; tattoo artist; tattooer
+人工ヌクレアーゼ	じんこうヌクレアーゼ		0	0	artificial nuclease
+人間ピラミッド	にんげんピラミッド		0	0	human pyramid
+人間タワー	にんげんタワー		0	0	human tower (gymnastics)
+人間円塔	にんげんえんとう		0	0	human tower (gymnastics)
+人目もはばからず	ひとめもはばからず		0	0	openly; in public; without caring what others think
+携行食	けいこうしょく		0	0	packed meal; packed food; packed lunch; bag lunch
+人工肛門	じんこうこうもん		0	0	artificial anus
+人の道	ひとのみち		0	0	moral way of life; correct path
+人的被害	じんてきひがい		0	0	casualties; killed and wounded; human damage
+殺人予備罪	さつじんよびざい		0	0	crime of preparing to commit homicide
+町道	ちょうどう		0	0	town road
+肺腺癌;肺腺がん;肺腺ガン	はいせんがん=肺腺癌,肺腺がん;はいせんガン=肺腺ガン		0	0	lung cancer; pulmonary adenocarcinoma
+人格攻撃	じんかくこうげき		0	0	personal attack; ad hominem
+人間ができている;人間が出来ている	にんげんができている	1	0	0	to be mature and kind; to be well-balanced; to be a good person
+診察所	しんさつしょ		0	0	medical office; (out-patient) clinic
+肺気胸	はいききょう		0	0	pneumothorax
+殺傷力	さっしょうりょく		0	0	lethality; killing effectiveness
+人生オワタ	じんせいオワタ		0	0	(my) life is over
+人口増加率	じんこうぞうかりつ		0	0	population growth rate
+人口革命	じんこうかくめい		0	0	demographic revolution
+人口転換	じんこうてんかん		0	0	demographic transition
+区分所有建物	くぶんしょゆうたてもの		0	0	building consisting of individually owned units, shops, etc.; strata title building; sectional title complex; condominium
+区分建物	くぶんたてもの		0	0	building consisting of individually owned units, shops, etc.; strata title building; sectional title complex; condominium
+区分所有権	くぶんしょゆうけん		0	0	unit ownership (in a condominium or other multi-unit building); unit ownership rights
+区分所有者	くぶんしょゆうしゃ		0	0	unit owner (in a condominium or other multi-unit building)
+確定死刑囚	かくていしけいしゅう		0	0	criminal condemned to death; convict on death row
+区議会	くぎかい		0	0	ward council
+人使いが荒い	ひとづかいがあらい	i	0	0	working one's employees hard; being a slave-driver
+綺譚	きたん		0	0	beautiful story
+人に歴史あり	ひとにれきしあり		0	0	everyone has a past; every person has their own history
+肺炎桿菌	はいえんかんきん		0	0	Klebsiella pneumoniae
+ジジ臭い;爺臭い;爺くさい;じじ臭い	ジジくさい=ジジ臭い;じじくさい=爺臭い,爺くさい,じじ臭い	i	0	1	old-mannish
+人用	じんよう		0	0	human usage; (for) use by people
+綺麗かった	きれいかった;キレイかった		0	1	was pretty; was beautiful; was clean
+区切り子	くぎりし		0	0	delimiter
+人が悪い	ひとがわるい	i	0	0	ill-natured; mean; mischievous; nasty
+区市町村	くしちょうそん		0	0	local governments; municipalities
+町芸者;町藝者	まちげいしゃ		0	0	town geisha; geisha not working in a red-light district
+人名反応	じんめいはんのう		0	0	name reaction
+螺旋体;らせん体	らせんたい		0	0	spiral; helicoid; helix
+確認メール	かくにんメール		0	0	confirmation e-mail
+携行缶	けいこうかん		0	0	portable gasoline can; gas can
+綺語	きご;きぎょ		0	0	embellishing one's words (one of the ten evil deeds)|embellished language; flowery language
+人のこと言えない;人の事言えない;人のこといえない;人の事いえない	ひとのこといえない		0	0	not one to talk; who are you to say; look who's talking
+人新世	じんしんせい		0	0	Anthropocene
+人売り	ひとうり		0	0	slave trade; human trafficking|slave trader
+眺め渡す;眺めわたす	ながめわたす	5	0	0	to gaze out over
+人数分	にんずうぶん		0	0	per-capita division; division according to the number of people
+区画線	くがせん		0	0	carriageway marking; lane marker; compartment line; division line
+確定石	かくていせき		0	0	stable disc (othello)
+区民館	くみんかん		0	0	municipal community centre; ward residents hall
+辺;畔;辺り	ほとり		0	1	side (esp. of a waterbody); edge; bank; shore
+人気が出る;人気がでる	にんきがでる	1	0	0	to become popular; to grow in popularity; to catch on
+人が変わる	ひとがかわる	5	0	0	to become like a different person; to have a change in personality
+人口構造	じんこうこうぞう		0	0	population structure; demographic structure; age-sex structure
+人質司法	ひとじちしほう		0	0	hostage justice; practice of keeping a suspect in police custody in an attempt to force a confession
+肺胞低換気	はいほうていかんき		0	0	alveolar hypoventilation
+人生一度きり;人生一度切り	じんせいいちどきり		0	0	you only live once; you only have one life
+人工妊娠	じんこうにんしん		0	0	pregnancy resulting from artificial insemination, in-vitro fertilization, etc. (esp. of animals)
+刺青	しせい;いれずみ		0	0	tattoo (esp. a traditional Japanese one); tattooing
+為す術;為すすべ;為術	なすすべ		0	1	means; method; way
+人天	にんでん;じんてん;にんてん		0	0	earth and heaven; human and heavenly beings
+人工鼻	じんこうばな		0	0	heat and moisture exchanger; HME
+人工膀胱	じんこうぼうこう		0	0	artificial bladder; artificial urinary bladder
+人道援助	じんどうえんじょ		0	0	humanitarian aid; humanitarian assistance; humanitarian relief
+ひと思い;人思い	ひとおもい		0	0	consideration for others; thinking about others
+確実視	かくじつし		0	0	being regarded as a sure thing; being seen as a certainty
+辺上	へんじょう		0	0	side; edge
+人気スポット	にんきスポット		0	0	popular spot; popular place; popular location
+人海	じんかい		0	0	sea of people; (very large) crowd of people
+町丁	ちょうちょう		0	0	towns and villages (official urban area classification)
+人身の自由	じんしんのじゆう		0	0	freedom of the person; personal freedom; personal liberty
+人民民主主義	じんみんみんしゅしゅぎ		0	0	people's democracy
+人生のための芸術	じんせいのためのげいじゅつ		0	0	art for life's sake; l'art pour la vie
+町中華	まちちゅうか		0	0	basic Chinese restaurant; hole-in-the-wall Chinese restaurant
+人造大理石	じんぞうだいりせき		0	0	terrazzo
+爺や	じいや		0	0	elderly handyman; elderly manservant
+区間特急	くかんとっきゅう		0	0	regional express
+区間急行	くかんきゅうこう		0	0	semi-express (train service); express service for part of a route
+人々;人人	にんにん		0	0	each person; everybody
+し残し;為残し	しのこし		0	0	unfinished work; thing left undone
+人は人、我は我;人は人我は我	ひとはひとわれはわれ		0	0	live and let live; you do you and I'll do me; people are people; I am myself
+人は見目よりただ心	ひとはみためよりただこころ		0	0	a gentle spirit is more important than looks; handsome is as handsome does
+人に善言を与うるは布帛よりも煖かなり	ひとにぜんげんをあたうるはふはくよりもあたたかなり		0	0	words provide more warmth than cloth
+人我に辛ければ我また人に辛し	ひとわれにつらければわれまたひとにつらし		0	0	be mean to me and I'll be mean in return; I'll treat them as badly as they treat me
+人事を尽くす	じんじをつくす	5	0	0	to do as much as is humanly possible; to try every possible means
+人間原理	にんげんげんり		0	0	anthropic principle
+人民憲章	じんみんけんしょう		0	0	People's Charter (UK)
+人民主権	じんみんしゅけん		0	0	sovereignty of the people
+人痘接種法	じんとうせっしゅほう		0	0	variolation; variolization
+人痘種痘法	じんとうしゅとうほう		0	0	variolation; variolization
+示範	しはん		0	0	setting an example
+殺人ロボット	さつじんロボット		0	0	killer robot; lethal autonomous weapon; LAWS
+人別改	にんべつあらため		0	0	census (Edo period)
+人生の先輩	じんせいのせんぱい		0	0	older person with more life experience
+人気がある	にんきがある	5	0	0	to be popular
+為い為い	しいしい		0	1	while doing over and over; repeatedly
+人事評価	じんじひょうか		0	0	performance appraisal; performance review
+人気のある	にんきのある		3	0	popular
+人口カバー率	じんこうカバーりつ		0	0	population coverage rate; service coverage ratio
+Ｚ世代	ゼットせだい		0	0	generation Z
+人離れ	ひとばなれ		0	0	decline in attendance (shopping district, workplace, etc.)|differing from a typical person; atypical person
+皺っぽい	しわっぽい;シワっぽい	i	0	1	wrinkled; rumpled
+肺塞栓	はいそくせん		0	0	pulmonary embolism; pulmonary thromboembolism
+人間工学的	にんげんこうがくてき		0	0	ergonomic

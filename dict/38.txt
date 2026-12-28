@@ -1,0 +1,774 @@
+否々;否否	いやいや;いえいえ		5	1	no!; no no!; no, not at all
+焦らす	じらす	5	1	1	to tease; to irritate; to tantalize; to keep (someone) in suspense
+焦れったい	じれったい	i	0	1	vexing; irritating; impatient
+度に	たびに;たんびに		3	1	each time; every time; whenever (something happens); on the occasion of
+縦しんば;縦んば	よしんば		0	1	even if; even though; if
+ＦＭ	エフエム		3	0	FM; frequency modulation
+ＦＭチューナー	エフエムチューナー		0	0	FM tuner
+ＦＢＩ	エフビーアイ		0	0	Federal Bureau of Investigation; FBI
+麦酒	ばくしゅ		0	1	beer
+ＦＡＸ	ファックス;ファクス		5	0	fax; facsimile|fax machine
+ＦＯＲＴＲＡＮ;Ｆｏｒｔｒａｎ	フォートラン		3	0	Fortran (programming language)
+葦;蘆;葭;芦	あし;よし;アシ;ヨシ		1	1	common reed (Phragmites australis)
+葦笛;蘆笛;芦笛;笳	あしぶえ;よしぶえ=葦笛,蘆笛,芦笛;ろてき=蘆笛,芦笛		0	0	reed pipe; reed flute
+芦毛;葦毛;あし毛;蘆毛	あしげ		0	0	dapple-grey (gray) (horse coat colour)
+渦	うず		4	0	whirlpool; swirl; eddy; vortex
+渦巻き;渦巻	うずまき		6	0	whirlpool; maelstrom; vortex; eddy|spiral (shape, pattern)
+渦巻く;うず巻く	うずまく	5	1	0	to whirl; to eddy; to swirl; to curl (smoke)|to be all jumbled together (feelings, thoughts, etc.)|to surge; to sweep
+渦状	かじょう		0	0	spiral
+渦中	かちゅう		4	0	vortex; maelstrom; whirlpool|(in the middle of a) scandal; controversy; quarrel; turmoil
+渦潮	うずしお		0	0	whirling tides
+渦動	かどう		0	0	vortex
+渦紋	かもん		0	0	whirlpool design
+渦流;か流	かりゅう		0	0	swirling current; eddy; whirlpool; vortex|eddy current
+悦に入る	えつにいる	5	0	0	to be pleased; to gloat; to glow with self-satisfaction
+悦楽	えつらく		0	0	enjoyment; pleasure
+勧め;薦め;奨め	すすめ		4	0	recommendation; advice; suggestion; encouragement
+喜ぶ;悦ぶ;歓ぶ;慶ぶ;欣ぶ	よろこぶ	5	6	0	to be delighted; to be glad; to be pleased|to congratulate|to gratefully accept
+喜んで;悦んで	よろこんで		5	0	with pleasure ...
+錦	にしき		5	0	brocade|fine dress; fine clothes
+錦絵	にしきえ		1	0	nishiki-e; multi-colour woodblock print
+錦鯉	にしきごい		0	0	coloured carp; colored carp
+錦蛇	にしきへび;ニシキヘビ		0	1	python; rock snake
+倦み疲れる	うみつかれる	1	0	0	to grow weary; to get tired of
+倦厭	けんえん		0	0	weariness
+倦怠	けんたい		1	0	weariness; fatigue; languor; boredom
+倦怠感;けん怠感	けんたいかん		0	0	physical weariness; sense of fatigue; washed-out feeling
+倦怠期	けんたいき		0	0	stage of ennui (esp. in one's married life); period of lassitude; lethargic period; rut
+倦憊	けんぱい		0	0	extreme fatigue
+弦音	つるおと;つるね		0	0	sound of vibrating bowstring
+弦楽;絃楽	げんがく		4	0	music for strings; string music
+弦楽器;絃楽器	げんがっき		1	0	string instrument; stringed instrument
+弦楽五重奏曲	げんがくごじゅうそうきょく		0	0	string quintet
+弦楽四重奏曲	げんがくしじゅうそうきょく		0	0	string quartet
+弦月	げんげつ		0	0	crescent moon
+弦線;絃線	げんせん		0	0	catgut
+鉱業;礦業	こうぎょう		6	0	mining industry
+鉱石;礦石	こうせき		1	0	ore; mineral; crystal
+砦;塁;寨	とりで		1	0	fort; fortress; stronghold; fortification
+縦;竪;経	たて;タテ		7	0	the vertical; height|front-to-back; length|north-to-south|vertical (relationship); hierarchy|(weaving) warp
+縦横無尽	じゅうおうむじん		1	0	freely; right and left; as one pleases
+縦貫	じゅうかん		1	0	running through; traversal
+縦縞;縦じま;竪縞;立縞	たてじま		0	0	vertical stripes; striped fabric
+縦書き;縦書	たてがき		6	0	writing vertically; vertical writing
+縦旋盤	たてせんばん		0	0	vertical turning lathe; VTL
+縦線	じゅうせん;たてせん		0	0	vertical line|bar line (e.g. in music)
+縦断	じゅうだん		4	0	running through (north-south); cutting across; travelling across|cutting vertically; sectioning longitudinally
+縦覧	じゅうらん		0	0	inspection
+焦がす	こがす	5	1	0	to burn; to scorch; to singe; to char
+焦がれる	こがれる	1	0	0	to yearn for; to be in love with
+焦げる	こげる	1	6	0	to burn; to scorch; to char; to singe
+焦げ臭い;焦臭い;焦げくさい;こげ臭い	こげくさい	i	0	0	smelling burnt; tasting burnt; having a burnt smell
+こげ茶;焦げ茶;焦茶	こげちゃ		0	0	dark brown; olive brown
+焦げ付く;焦げつく	こげつく	5	0	0	to get burned and stuck on (e.g. rice in a pan)|to become uncollectable (e.g. debt or loan); to become irrecoverable|to remain unchanged (e.g. stock market)
+焦り	あせり		4	0	impatience
+焦る	あせる	5	6	0	to be in a hurry; to be impatient; to be anxious (to do); to fret|to get a fright; to panic; to get flustered; to be startled
+焦れる	じれる	1	0	0	to get impatient; to become irritated; to fret; to chafe
+焦燥;焦躁	しょうそう		1	0	impatience; uneasiness; irritation; fretfulness
+焦点	しょうてん		7	0	focus (e.g. photographic); focal point
+焦熱地獄	しょうねつじごく		0	0	burning hell; inferno
+焦慮	しょうりょ		0	0	impatience; worry
+仙骨;薦骨	せんこつ		0	0	sacrum; sacral bone|hermitry; appearance of a hermit; unworldliness; unusual physique
+戦く;慄く	おののく	5	0	1	to shake (from fear, cold, excitement, etc.); to shudder; to tremble
+戦域	せんいき		4	0	war area; battlefield; theater; theatre
+戦火	せんか		5	0	wartime fire|war; wartime destruction; horrors of war
+戦禍	せんか		1	0	war damage; ravages of war; horrors of war
+戦艦	せんかん		4	0	battleship
+戦記	せんき		1	0	record of war; war chronicle; commentaries of war; military history
+戦局	せんきょく		1	0	state of the war; war situation
+戦後欧州	せんごおうしゅう		0	0	post-war Europe
+戦国	せんごく		4	0	country in civil war; country disarrayed by war|Warring States period (Japan, China)|competiton in which there are several evenly-matched participants; hotly-contested game (match, market, etc.); anybody's game
+戦国時代	せんごくじだい		0	0	Warring States period (of Japanese history, approx. 1467-1568 CE); Sengoku period|Warring States period (of Chinese history, 403-221 BCE)|era of vicious competition
+戦災	せんさい		6	0	war damage
+戦士	せんし		4	0	soldier; combatant; warrior
+戦死	せんし		6	0	death in battle
+戦時	せんじ		5	0	wartime
+戦車	せんしゃ		7	0	tank (military vehicle)|chariot
+戦術	せんじゅつ		5	0	tactics
+戦術航空統制班	せんじゅつこうくうとうせいはん		0	0	tactical air control party
+戦術航空統制本部	せんじゅつこうくうとうせいほんぶ		0	0	tactical air control center (centre)
+戦勝;戦捷	せんしょう		4	0	winning a war; victory
+戦場	せんじょう;いくさば		7	0	battlefield; battleground
+戦場航空阻止	せんじょうこうくうそし		0	0	battlefield air interdiction
+戦線	せんせん		5	0	(war) front
+戦前	せんぜん		7	0	pre-war days; before the war
+戦争	せんそう		7	0	war|fighting; fierce competition
+戦争後	せんそうご		0	0	post war; after the war
+戦争犯罪	せんそうはんざい		0	0	war crime
+戦争犯罪法廷	せんそうはんざいほうてい		0	0	war crimes tribunal
+戦争未亡人	せんそうみぼうじん		0	0	war widow
+戦隊;戰隊	せんたい		0	0	squadron
+戦闘	せんとう		7	0	battle; fight; combat
+戦闘機	せんとうき		3	0	fighter (aircraft)
+戦闘犠牲者	せんとうぎせいしゃ		0	0	casualty
+戦闘支援	せんとうしえん		0	0	combat support
+戦闘支援計画	せんとうしえんけいかく		0	0	combat support plan
+戦闘陣地	せんとうじんち		0	0	battle position
+戦闘陣地の前縁	せんとうじんちのぜんえん		0	0	forward edge of the battle area
+戦闘正面幅	せんとうしょうめんはば		0	0	frontage
+戦闘前哨	せんとうぜんしょう		0	0	combat outpost
+戦闘電子戦情報	せんとうでんしせんじょうほう		0	0	combat electronic warfare intelligence
+戦闘爆撃機	せんとうばくげきき		0	0	fighter bomber
+戦闘服	せんとうふく		0	0	(combat) uniform
+戦犯	せんぱん		4	0	war criminal
+戦没;戦歿	せんぼつ		5	0	death in battle; killed in action
+戦没者	せんぼつしゃ		0	0	persons who have fallen in battle
+戦没者追悼記念日	せんぼつしゃついとうきねんび		0	0	Memorial Day (US)
+戦務	せんむ		0	0	service
+戦乱	せんらん		1	0	wars; disturbances
+戦略	せんりゃく		5	0	strategy; tactics
+戦略核兵器	せんりゃくかくへいき		0	0	strategic nuclear weapon
+戦略的パートナーシップ	せんりゃくてきパートナーシップ		0	0	strategic partnership
+戦略的提携	せんりゃくてきていけい		0	0	strategic partnership
+戦略兵器	せんりゃくへいき		0	0	strategic arms
+戦略兵器削減条約	せんりゃくへいきさくげんじょうやく		0	0	Strategic Arms Reduction Treaty; START
+戦力	せんりょく		5	0	war potential; military strength; fighting power|ability (to compete); capabilities; valuable asset
+戦力組成	せんりょくそせい		0	0	order of battle
+戦列	せんれつ		4	0	line of battle
+戦慄	せんりつ		1	0	shudder; shiver; trembling with fear
+戦慄く;戦く	わななく	5	0	1	to tremble; to shiver; to shake
+蔦	つた;ツタ		1	1	ivy (esp. Boston ivy, Parthenocissus tricuspidata)
+度	たび;たんび		5	0	time (three times, each time, etc.); times
+度	ど		5	0	degree (angle, temperature, scale, etc.)|counter for occurrences|strength (of glasses); glasses prescription|alcohol content (percentage); alcohol by volume|extent; degree; limit
+度を越す	どをこす	5	0	0	to go too far
+度を過ごす	どをすごす	5	0	0	to go too far; to go to excess
+度胸	どきょう		4	0	courage; bravery; pluck; nerve
+度合い;度合	どあい		7	0	degree; extent
+度数	どすう;たびかず		4	0	frequency; number of times; incidence|degree (e.g. temperature); strength (e.g. alcohol, lens, etc.)
+度数分布図	どすうぶんぷず		0	0	histogram
+度肝を抜く;度胆を抜く;ド肝を抜く	どぎもをぬく=度肝を抜く,度胆を抜く;ドぎもをぬく=ド肝を抜く	5	0	0	to astonish; to astound; to stupefy; to flabbergast
+ど忘れ;ド忘れ;度忘れ	どわすれ=ど忘れ,度忘れ;ドわすれ=ド忘れ		0	0	lapse of memory; (something) slipping one's mind; forgetting for a moment something one knows well
+度量の広さ	どりょうのひろさ		0	0	broad-mindedness
+度量衡	どりょうこう		0	0	weights and measures
+麦	むぎ		7	0	wheat; barley; oat (oats)
+麦の秋	むぎのあき		0	0	wheat harvest
+麦扱き	むぎこき		0	0	wheat threshing
+麦価	ばくか		0	0	price of wheat
+麦芽	ばくが		1	0	malt
+麦芽糖	ばくがとう		0	0	maltose; malt sugar
+麦角	ばっかく		0	0	ergot
+麦刈り	むぎかり		0	0	wheat harvest
+麦作	むぎさく		0	0	wheat raising
+麦蒔	むぎまき		0	0	wheat planting
+麦焦がし;麦焦し;麦こがし	むぎこがし		0	0	parched-barley flour; ground-barley flour
+麦束	むぎたば		0	0	wheat sheaf; stacked wheat
+麦打ち	むぎうち		0	0	wheat threshing
+麦茶	むぎちゃ		1	0	barley tea
+麦笛	むぎぶえ		0	0	wheat-straw whistle
+麦田	むぎた		0	0	rice field used to grow wheat
+麦湯	むぎゆ		0	0	parched-barley tea
+麦踏み	むぎふみ		0	0	treading wheat plants
+麦畑	むぎばたけ		1	0	wheat field; barley field; cornfield
+麦粉	むぎこ		0	0	wheat flour
+麦粒腫	ばくりゅうしゅ		0	0	sty (on the eyelid); hordeolum
+麦搗き	むぎつき		0	0	polishing wheat
+否	ひ		5	0	no; the noes
+否か応か	ひかおうか		0	0	yes or no
+否でも応でも	いやでもおうでも		0	0	whether one likes it or not; whether willing or not; willy-nilly
+嫌というほど;嫌という程;否という程;否というほど	いやというほど		0	0	(more than) enough; too much|bitterly; extremely; keenly
+否む;辞む	いなむ	5	0	0	to refuse; to decline|to deny
+否む	いやむ	5	0	0	to detest; to dislike
+否めない	いなめない	i	0	0	cannot deny; undeniable; incontrovertible
+否や	いなや		0	0	as soon as; no sooner than; one way or another|objection
+否運;非運	ひうん		0	0	bad fortune; misfortune
+否応	いやおう		1	0	answer respectively agreement or disagreement
+否応なしに;否応無しに;いや応なしに	いやおうなしに		0	0	whether one likes it or not; inevitably; unavoidably; compulsorily
+否決	ひけつ		6	0	rejection; negation; voting down
+否定	ひてい		7	0	denial; negation; repudiation; disavowal|negation (logic)|NOT operation
+否定応答	ひていおうとう		0	0	negative acknowledge; NAK
+否定語	ひていご		0	0	negative word
+否定的	ひていてき		0	0	negative; contradictory
+否定文	ひていぶん		0	0	negative sentence
+否認	ひにん		6	0	denial; negation; repudiation; disapproval
+符号	ふごう		6	0	sign; mark; symbol; code|sign (e.g. positive, negative)
+符号化	ふごうか		0	0	encoding; coding
+符号器	ふごうき		0	0	encoder
+符号無し	ふごうなし		0	0	unsigned
+符合	ふごう		1	0	agreement; coincidence; correspondence; conformity
+符丁;符帳;符牒	ふちょう		0	0	symbol; sign; mark|(secret) price mark|secret language; code; cipher; argot
+並行線;併行線	へいこうせん		0	0	parallel railways
+併称;並称	へいしょう		0	0	classifying together
+併用;並用	へいよう		5	0	using together (jointly); used at the same time
+並び	ならび		7	0	line; row; rank; list
+並びに;並に	ならびに		6	0	and (also); both ... and; as well as
+並び無い;並びない	ならびない	i	0	0	unparalleled; unparallelled; unequaled; unequalled
+並びなき;並び無き	ならびなき		0	0	unparalleled; unparallelled; unequaled; unequalled
+並ぶ;列ぶ;双ぶ	ならぶ	5	6	0	to line up; to stand in a line|to rival; to match; to equal
+並べる;双べる	ならべる	1	5	0	to line up; to set up; to arrange in a line|to enumerate; to itemize|to be equal (to); to compare well (with); to be as good (as)
+並べ方	ならべかた		0	0	arrangement
+並べ立てる	ならべたてる	1	0	0	to place in a row; to line up|to list; to enumerate|to talk a lot of nonsense; to tell a lot of lies
+並み外れ;並外れ	なみはずれ		1	0	out of the common; far above the average; extraordinary; abnormal
+並み居る;並居る;並みいる;並いる	なみいる	1	1	0	to sit in a row; to be present (and lined up)
+並大抵;並み大抵;並たいてい	なみたいてい		1	0	ordinary; average; run-of-the-mill
+並み幅;並幅;並巾	なみはば		0	0	standard-width cloth (approx. 36 cm)
+並めて	なめて		0	0	all
+並行;併行	へいこう		6	0	going side-by-side; going abreast|running concurrently; occurring at the same time; keeping pace with
+並進;併進	へいしん		0	0	keeping pace with; keeping abreast of; advancing together|translation
+並製	なみせい		0	0	ordinary make
+並立;併立	へいりつ		5	0	standing abreast
+並列	へいれつ		6	0	arranging in a line; standing in a row|parallel (electronics, computing, etc.)
+邦貨	ほうか		0	0	Japanese money
+邦画	ほうが		4	0	Japanese film|Japanese painting
+邦楽	ほうがく		4	0	Japanese music (esp. traditional Japanese music)
+邦字新聞	ほうじしんぶん		0	0	Japanese-language newspaper (printed outside Japan)
+邦人	ほうじん		7	0	Japanese national (esp. abroad)|fellow countryman
+邦題	ほうだい		1	0	Japanese (translation) title given to foreign work
+邦訳	ほうやく		1	0	translation into Japanese
+防ぐ;禦ぐ;拒ぐ	ふせぐ	5	6	0	to defend against; to protect against|to prevent; to avert; to avoid
+又;亦;復	また		6	1	again; once more; once again; another time|also; too; as well; likewise|on the other hand; while|and; in addition; besides; moreover|or; otherwise
+絡み合う;搦み合う;からみ合う	からみあう	5	1	0	to be(come) intertwined; to be entangled
+絡む;搦む	からむ	5	6	0	to entangle; to entwine|to pick a quarrel; to find fault|to be involved with; to be influenced by; to develop a connection with
+暦	こよみ;れき		6	0	calendar; almanac
+暦改正	こよみかいせい		0	0	calendar reform
+暦学	れきがく		0	0	the study of the calendar
+暦月	れきげつ		0	0	calendar month
+暦術	れきじゅつ		0	0	calendar-construction rules
+暦数	れきすう		0	0	calendar making; number of years; one's fate; the year
+暦日	れきじつ		0	0	calendar day; time
+暦年度	れきねんど		0	0	calendar year
+暦法	れきほう		0	0	calendar making
+歴年齢;暦年齢	れきねんれい		0	0	chronological age
+宦官	かんがん		0	0	eunuch
+絡め取る;絡めとる;からめ取る;搦め捕る;からめ捕る;搦め取る;搦めとる	からめとる	5	0	0	to catch and tie up; to apprehend; to arrest; to capture|to entangle; to trap; to get (something) stuck; to trip up|to brush out (e.g. dust, fur, plaque); to extract; to remove
+搦め手;からめ手;搦手;絡め手	からめて;からめで		0	0	rear gate (esp. of castle); back entrance|one who arrests|force attacking the rear of a castle|(opponent's) weak point
+朦朧	もうろう		0	0	dim; hazy; vague; indistinct
+甦	よみがえ		1	0	resurrection
+誦経	じゅきょう;ずきょう		0	0	chanting or reading the sutras
+誦習	しょうしゅう		0	0	learning by memorization; learning by memorisation
+謦咳	けいがい		0	0	cough; hawking|laughing and talking at the same time; speak laughing
+鞦韆	ぶらんこ;ブランコ		5	1	swing; trapeze
+倦む;厭む	あぐむ;うむ=倦む	5	0	0	to get tired of (doing); to lose interest in
+弦;絃;鉉	つる		4	0	bowstring|string (of shamisen, guitar, violin, etc.)|bail (arched pot handle)|diagonal levelling wire across the top of a masu
+縦横	じゅうおう;たてよこ		6	0	length and width; length and breadth; lengthwise and crosswise; longitude and latitude|four cardinal points; every direction|as one wishes; as one pleases; at will|warp and weft; warp and woof
+麦秋	ばくしゅう;むぎあき		0	0	wheat harvest
+麦飯	むぎめし;ばくはん;むぎいい		0	0	boiled barley and rice
+麦わら;麦藁;麦稈	むぎわら;ばっかん=麦稈		0	0	wheat straw; barley straw
+否	いいえ;いいや;いえ;いな;いや		7	1	no; nay|well; er; why|you're welcome; not at all; don't mention it
+飽きる;厭きる;倦きる;倦る	あきる	1	6	0	to get tired of; to lose interest in; to be fed up with; to have enough
+戦;軍;兵	いくさ		4	0	war; battle; campaign; fight
+否々乍ら;否否乍ら	いやいやながら		0	1	reluctantly
+否応なし;否応無し;いや応なし	いやおうなし		0	0	compulsory; unavoidable; necessary
+国;邦;國	くに		7	0	country; state|region|national government; central government|home (i.e. hometown, home country)
+勧める;薦める;奨める	すすめる	1	6	0	to recommend (someone to do); to advise; to encourage; to urge|to recommend (a book, someone for a position, etc.); to suggest|to offer (a drink, cigarette, seat, etc.)
+戦々恐々;戦戦恐恐;戦々兢々;戦戦兢兢	せんせんきょうきょう		1	0	trembling with fear; filled with trepidation
+蘇生;甦生	そせい;こうせい=甦生		1	0	revival; resuscitation|revitalization; rejuvenation; regeneration
+戦い;闘い	たたかい		7	0	battle; fight; struggle; conflict
+戦う;闘う	たたかう	5	6	0	to make war (on); to wage war (against); to go to war (with); to fight (with)|to compete (against)|to struggle (against adversities, etc.); to fight; to contend; to resist
+縦社会;立て社会	たてしゃかい		0	0	vertically structured society
+仮令;縦え;縦令	たとえ;たとい=仮令,縦令		6	1	even if; no matter (what); if; though
+度々;度度	たびたび		6	1	often; again and again; over and over again; repeatedly
+並;並み	なみ		7	0	average; medium; common; ordinary|mid-grade (item); regular grade|same level as; equal to; equivalent to; on par with|each (e.g. month); every|row of (teeth, houses, etc.); line of
+並み足;並足;並み歩	なみあし		0	0	walking pace; slow march
+並木;並樹;並み木	なみき		6	0	roadside tree; row of trees
+並々;並並;並み並み	なみなみ		1	0	ordinary
+並々ならぬ;並並ならぬ;並み並みならぬ	なみなみならぬ		0	0	extraordinary; uncommon
+並外れる;並はずれる;並みはずれる;並み外れる	なみはずれる	1	1	0	to be uncommon
+併置;並置	へいち		0	0	placing side by side; running simultaneously (e.g. classes); juxtaposition
+又々;又又;復々;復復;亦々;亦亦	またまた		0	1	again (and again); once again; yet again; (there you go) again
+麦わら帽子;麦藁帽子;麦わらぼうし;麦稈帽子	むぎわらぼうし		0	0	straw hat
+濛々;濛濛;朦朦;朦々	もうもう		0	1	dense (e.g. fog, dust, etc.); thick|vague (as in being unable to think clearly); dim
+痩せる;痩る;瘠せる;瘠る;瘦せる	やせる	1	5	0	to become thin; to lose weight; to reduce (one's) weight; to slim|to be barren; to be infertile; to be sterile
+蘇る;甦る;蘇える;甦える	よみがえる	5	6	0	to be resurrected; to be resuscitated; to be rehabilitated; to be revived|to be recalled (e.g. memories); to be brought back
+喜び;歓び;慶び;悦び	よろこび		7	0	joy; delight; rapture; pleasure
+暦年;歴年	れきねん		1	0	calendar year; civil year; time; year after year
+戦後	せんご		7	0	postwar period; period after Second World War
+縦長	たてなが		0	0	oblong; vertical writing style (e.g. on envelopes); portrait orientation
+喜ばす;悦ばす	よろこばす	5	6	0	to delight; to give pleasure
+喜ばしい;悦ばしい	よろこばしい	i	4	0	delightful; joyous; joyful; happy
+度外視	どがいし		1	0	disregarding; taking no account of; ignoring; overlooking
+度が過ぎる;度がすぎる;ドが過ぎる	どがすぎる=度が過ぎる,度がすぎる;ドがすぎる=ドが過ぎる	1	0	0	to go too far; to go to excess; to carry too far
+度量	どりょう		1	0	generosity; magnanimity; tolerance|length and capacity; measures
+邦土	ほうど		0	0	realm; country
+戦車揚陸艦	せんしゃようりくかん		0	0	landing ship, tank; tank landing ship; LST
+戦地	せんち		4	0	front (in battle)
+縦隔	じゅうかく		0	0	mediastinum
+縦走	じゅうそう		1	0	traversing|walking along the ridge of a mountain range|longitudinal
+絡み;搦み	からみ		5	0	linkage; entanglement; involvement; relationship
+こげ茶色;焦げ茶色	こげちゃいろ		0	0	dark brown; olive brown
+戦果	せんか		1	0	military gains; war results; fruit of battle
+戦功	せんこう		0	0	distinguished war service; merit of war
+戦況	せんきょう		4	0	war situation; progress of a battle
+戦績	せんせき		4	0	war or military record; score; military achievements; results
+符節	ふせつ		0	0	tally; check
+邦家	ほうか		0	0	country; one's own country
+焦土	しょうど		1	0	scorched earth
+焦心	しょうしん		0	0	impatience; anxiety
+焦眉	しょうび		1	0	emergency; urgency; imminence
+焦熱	しょうねつ		0	0	scorching heat
+縦割り	たてわり		1	0	dividing vertically; vertical split; top-to-bottom sectioning; division into sections
+縦糸;経糸;たて糸;経	たていと		1	0	(weaving) warp
+併存;並存	へいぞん;へいそん		1	0	coexistence
+渦巻き形;渦巻形	うずまきがた		0	0	spiral (shape); swirl
+渦巻き模様;うずまき模様;渦巻模様	うずまきもよう		0	0	spiral pattern
+錦上	きんじょう		0	0	crowning beauty with even greater glory
+竪穴;縦穴;たて穴	たてあな		0	0	pit; shaft
+縦列	じゅうれつ		0	0	column; file; (vertical) line
+縦波	たてなみ;じゅうは		0	0	longitudinal wave
+縦陣	じゅうじん		0	0	column
+縦笛;竪笛	たてぶえ		0	0	end-blown flute (esp. the recorder)
+縦組み	たてぐみ		0	0	vertical typesetting
+縦揺れ	たてゆれ		0	0	vertical shaking (of an earthquake)|pitching (of a boat, aircraft, etc.)
+縦結び	たてむすび		0	0	granny knot
+縦軸	たてじく;じゅうじく		1	0	vertical axis; vertical line|vertical shaft; spindle|connection between past and present
+縦隊	じゅうたい		0	0	column
+並木道;並木路	なみきみち;なみきじ=並木路		1	0	avenue; boulevard; tree-lined street
+並行輸入	へいこうゆにゅう		0	0	parallel importing; grey importing; gray importing
+邦文	ほうぶん		0	0	Japanese (language)
+邦字	ほうじ		1	0	Japanese characters; kanji and kana
+邦語	ほうご		0	0	one's native language; Japanese
+焦げ付き	こげつき		1	0	a bad debt
+焦げ付き融資	こげつきゆうし		0	0	uncollectible loan
+焦げ目	こげめ		0	0	burn mark; grilled surface (e.g. on a steak)
+焦がれ死に	こがれじに		0	0	pining away; dying from love
+度外れ	どはずれ		0	0	extraordinary; excessive
+度胸試し	どきょうだめし		0	0	putting one's courage to the test
+度盛り	どもり		0	0	gradation
+度し難い;度しがたい	どしがたい	i	0	0	beyond help; past salvation; incorrigible; irredeemable
+弦楽四重奏	げんがくしじゅうそう		0	0	string quartet
+蔦蔓;蔦蘿;蔦葛	つたかずら		0	0	ivy and vines; creepers
+戦中	せんちゅう		4	0	during the war
+戦中派	せんちゅうは		1	0	the war generation
+戦友	せんゆう		4	0	comrade in arms; war buddy; fellow soldier
+戦史	せんし		1	0	military history; military annals
+戦死者	せんししゃ		0	0	person killed in action; the war dead
+戦争文学	せんそうぶんがく		0	0	war literature
+戦争犯罪人	せんそうはんざいにん		1	0	war criminal
+戦争映画	せんそうえいが		0	0	war movie
+戦役	せんえき		0	0	military campaign; battle; war
+戦災地区	せんさいちく		0	0	war-devastated area
+戦災孤児	せんさいこじ		0	0	war orphan
+戦災者	せんさいしゃ		0	0	war victims
+戦利品	せんりひん		0	0	spoils of war; booty
+戦車隊	せんしゃたい		0	0	tank corps
+戦法	せんぽう		4	0	tactics; strategy
+戦前派	せんぜんは		0	0	prewar generation
+戦後派	せんごは		0	0	postwar generation
+戦時中	せんじちゅう		0	0	during the war
+戦時公債	せんじこうさい		0	0	war loan
+戦時色	せんじしょく		0	0	wartime appearance
+戦時体制	せんじたいせい		0	0	wartime regime; war footing
+戦時国際法	せんじこくさいほう		0	0	international law in time of war
+戦時産業	せんじさんぎょう		0	0	wartime industry
+戦病死	せんびょうし		0	0	death from disease contracted at the front
+戦陣	せんじん		0	0	battle array; battle formation; battlefield
+戦術家	せんじゅつか		0	0	tactician; strategist
+戦術核兵器	せんじゅつかくへいき		0	0	tactical nuclear weapon
+戦略上	せんりゃくじょう		0	0	strategic
+戦略物質	せんりゃくぶっしつ		0	0	strategic materials
+戦略家	せんりゃくか		0	0	strategist
+戦略爆撃	せんりゃくばくげき		0	0	strategic bombing
+戦敗	せんぱい		1	0	defeat in war
+戦備	せんび		0	0	preparations for war
+戦勝国	せんしょうこく		0	0	victorious nation
+戦費	せんぴ		4	0	war expenditures
+戦雲	せんうん		0	0	war clouds; threat of war
+戦傷	せんしょう		1	0	war wound
+戦意	せんい		1	0	fighting spirit
+戦跡	せんせき		1	0	old battlefield
+戦歴	せんれき		1	0	military service; combat experience
+戦塵	せんじん		0	0	battle dust; the tumult of war
+戦旗	せんき		0	0	battle flag
+戦端	せんたん		1	0	opening of hostilities
+戦機	せんき		0	0	time for battle; military secrets; strategy
+戦闘力	せんとうりょく		0	0	fighting strength
+戦闘的	せんとうてき		0	0	militant; aggressive
+戦闘員	せんとういん		1	0	combatant; fighter
+戦闘帽	せんとうぼう		0	0	field cap (used by Japanese troops in WWII)
+麦蒔き	むぎまき		0	0	sowing wheat or barley
+麦わら細工;麦藁細工;麦稈細工	むぎわらざいく		0	0	straw work
+麦藁蜻蛉	むぎわらとんぼ		0	0	dragonfly
+薦被り	こもかぶり		0	0	cask wrapped in straw matting|beggar
+立坑;竪坑;縦坑;立て坑;たて坑;立抗	たてこう		0	0	shaft (e.g. in a mine); pit
+度重なる;たび重なる	たびかさなる	5	1	0	to repeat; to be frequent
+戦い抜く	たたかいぬく	5	0	0	to fight to the bitter end
+謦咳に接する	けいがいにせっする	s	0	0	to meet someone in person; to have the pleasure of meeting
+焦眉の急	しょうびのきゅう		0	0	urgent need
+誦する;唱する	しょうする;じゅする=誦する;ずする=誦する	s	0	0	to recite; to chant; to read aloud
+渦状文	かじょうもん		0	0	spiral pattern
+渦線	かせん		0	0	spiral line; line vortex; vortex line; circumvolution
+錦旗	きんき		0	0	pennant; gold-brocade flag
+錦地	きんち		0	0	your place of residence
+弦歌;絃歌	げんか		0	0	singing and (string) music
+弦材	げんざい		0	0	civil engineering chord member
+焦性硫酸	しょうせいりゅうさん		0	0	pyrosulphuric acid; pyrosulfuric acid
+焦電気	しょうでんき		0	0	pyroelectricity
+薦挙	せんきょ		0	0	recommendation
+戦時下	せんじか		0	0	in times of war
+戦戦栗栗	せんせんりつりつ		0	0	trembling with fear
+戦端を開く	せんたんをひらく	5	0	0	to open hostilities; to take up arms (against)
+戦いの庭	たたかいのにわ		0	0	battlefield
+戦いを挑む	たたかいをいどむ	5	0	0	to challenge (a person) to a fight
+縦型ピアノ;竪型ピアノ;立型ピアノ	たてがたピアノ		0	0	upright piano
+蔦紅葉	つたもみじ		0	0	maple; scarlet-tinged ivy
+砦を落とす	とりでをおとす	5	0	0	to capture a fort
+度の強い眼鏡	どのつよいめがね		0	0	powerful spectacles; strong glasses
+度を失う;度をうしなう	どをうしなう	5	0	0	to lose one's presence of mind; be flummoxed; to get flustered
+度を重ねる	どをかさねる	1	0	0	to repeat
+並製品	なみせいひん		0	0	article of average quality; common article
+並肉;並み肉	なみにく		0	0	meat of medium quality
+並外れて;並はずれて	なみはずれて		0	0	uncommonly; extraordinary
+並べて見ると	ならべてみると		0	0	in comparison
+恣;擅;縦;肆	ほしいまま		0	1	selfish; self-indulgent; arbitrary
+符号変換器	ふごうへんかんき		0	0	signal converter; inverter
+符号解読	ふごうかいどく		0	0	decoding
+符号ひずみ	ふごうひずみ		0	0	signal distortion
+符号づけ	ふごうづけ		0	0	encoding (act of encoding a signal)
+符号化文字集合	ふごうかもじしゅうごう		0	0	coded character set; code
+弦楽四重奏団	げんがくしじゅうそうだん		0	0	string quartet
+焦点距離	しょうてんきょり		0	0	focal length
+焦点深度	しょうてんしんど		0	0	depth of focus
+焦土戦術	しょうどせんじゅつ		0	0	scorched-earth strategy (tactics)
+戦車兵	せんしゃへい		0	0	tankman
+戦争状態	せんそうじょうたい		0	0	(enter into, be in) a state of war
+戦略空軍	せんりゃくくうぐん		0	0	strategic air force
+度数分布	どすうぶんぷ		0	0	frequency distribution
+絡める;搦める	からめる	1	0	0	to entwine; to twine around; to mix together|to coordinate (with)|to arrest
+錦鶏	きんけい		0	0	golden pheasant
+金紗;錦紗	きんしゃ		0	0	silk crepe
+渦巻きポンプ	うずまきポンプ		0	0	centrifugal pump
+渦雷	からい		0	0	cyclonic thunder-storm
+戦没者追悼式	せんぼつしゃついとうしき		0	0	memorial service for the war dead
+眦;眥	まなじり		0	0	corner of the eye
+戦域ミサイル防衛	せんいきミサイルぼうえい		0	0	theater missile defense (defence); TMD
+戦争計画	せんそうけいかく		0	0	war plan
+戦争準備	せんそうじゅんび		0	0	war preparation
+戦争責任	せんそうせきにん		0	0	war responsibility
+戦争戦略	せんそうせんりゃく		0	0	war strategy
+戦争挑戦国	せんそうちょうせんくに		0	0	warmonger
+戦争賠償金	せんそうばいしょうきん		0	0	war reparation
+戦争被害	せんそうひがい		0	0	war damage
+戦略的投票	せんりゃくてきとうひょう		0	0	strategic voting
+符号分割多元接続	ふごうぶんかつたげんせつぞく		0	0	code division multiple access; CDMA
+縦続接続	じゅうぞくせつぞく		0	0	cascade (connection) (electronics)
+縦続	じゅうぞく		0	0	concatenation; cascade (connection)
+搦み;絡み	がらみ		0	1	about; concerning; related to; -ish
+戦ぐ	そよぐ	5	0	1	to rustle; to sway; to stir; to flutter
+度ごと;度毎	たびごと		0	0	each time; every time
+麦球	むぎきゅう		0	0	wheat bulb; wheat grain light bulb
+麦類	むぎるい		0	0	wheat variety
+悦	えつ		0	0	self-satisfaction; rejoicing
+倦ねる	あぐねる	1	0	1	to tire of; to lose interest in; to be too much for one; to find unmanageable
+否でも	いやでも		0	1	whether one likes it or not; willy-nilly
+縦横比	じゅうおうひ;たてよこひ		0	0	aspect ratio
+焦心苦慮	しょうしんくりょ		0	0	worrying oneself (about); being anxious (about); fidgeting (about)
+縦割行政;縦割り行政	たてわりぎょうせい		0	0	vertically segmented administrative system; overcompartmentalized bureaucracy; system in which interministerial rivalry diminishes overall efficiency; (bureaucratic) sectionalism
+錦上添花	きんじょうてんか		0	0	adding a crowning touch of beauty (to); giving added luster (to); crowning beauty (honor, grace) with even greater glory
+縦横自在	じゅうおうじざい		0	0	freely; right and left; active without any restraint; with unrestricted energy in all directions
+縦横無礙	じゅうおうむげ		0	0	being as free as the air; active without any restraint
+戦意喪失	せんいそうしつ		0	0	losing one's fighting spirit; losing the will to fight; losing heart
+戦国大名	せんごくだいみょう		0	0	daimyo in the Warring States period
+戦国乱世	せんごくらんせい		0	0	turbulent (troubled) times; turbulent war period
+戦力拮抗	せんりょくきっこう		0	0	struggle for supremacy between evenly-matched armies (teams)
+戦列復帰	せんれつふっき		0	0	return to the battle line; come back to the game (on to the field); a comeback
+縦列駐車	じゅうれつちゅうしゃ		0	0	parallel parking
+符号語	ふごうご		0	0	codeword
+度胸千両	どきょうせんりょう		0	0	being bold; daring; plucky; having a lot of guts
+錦木	にしきぎ;ニシキギ		0	1	winged spindle-tree (Euonymus alatus); burning bush; winged euonymus
+蔦漆	つたうるし;ツタウルシ		0	1	Asian poison ivy (Rhus ambigua)
+弦鋸;つる鋸	つるのこ		0	0	traditional Japanese woodworking saw; bow saw
+度を越した;度を超した	どをこした		0	0	extravagant; extreme; hyper
+度肝;度胆;ド肝	どぎも=度肝,度胆;ドぎも=ド肝		0	0	guts; pluck; nerve; spirit
+ド阿呆;ど阿呆;怒阿呆;度阿呆	ドあほ=ド阿呆;どあほ=ど阿呆,怒阿呆,度阿呆;どあほう=ど阿呆,怒阿呆,度阿呆;ドアホ;どアホ		0	1	total idiot
+縦型	たてがた		0	0	vertical; portrait style; longitudinal
+弦理論	げんりろん		0	0	string theory
+焦らずに	あせらずに		0	0	stay calm; don't be rushed; don't be flustered
+戦き	おののき		0	0	shudder; shiver; agitation
+戦没者追悼	せんぼつしゃついとう		0	0	war memorial; memorial (monument) to war dead
+戦	せん		0	0	war; battle|match; game; competition
+飽く;厭く;倦く	あく	5	0	0	to tire of; to lose interest in
+暦仁	りゃくにん		0	0	Ryakunin era (1238.11.23-1239.2.7)
+暦応	りゃくおう;れきおう		0	0	Ryakuō era (of the Northern Court) (1338.8.28-1342.4.27); Rekiō era
+錦上花を添える	きんじょうはなをそえる	1	0	0	to crown beauty with even greater glory
+戦意高揚	せんいこうよう		0	0	increasing one's fighting spirit
+度目	どめ		0	0	the Nth time
+縦の物を横にもしない	たてのものをよこにもしない		0	0	too lazy to do anything
+まなじりを決して;眦を決して	まなじりをけっして		0	0	with one's eyes flashing
+縦挽き鋸;縦ひき鋸;縦びきのこ;たてびき鋸	たてびきのこ=縦挽き鋸,縦びきのこ,たてびき鋸;たてひきのこ=縦挽き鋸,縦ひき鋸		0	0	ripsaw
+縦挽き;縦ひき;縦びき	たてびき=縦挽き,縦びき;たてひき=縦挽き,縦ひき		0	0	ripsaw
+戦争挑発	せんそうちょうはつ		0	0	aggression; warmongering
+並立助詞	へいりつじょし		0	0	parallel marker; particle used to list items (e.g. "to", "ya", "yara")
+並列助詞	へいれつじょし		0	0	parallel marker; particle used to list items (e.g. "to", "ya", "yara")
+戦闘ロボ	せんとうロボ		0	0	battle robot; war robot
+戦術計画	せんじゅつけいかく		0	0	tactical plan
+ＦＴＴＨ	エフティーティーエッチ		0	0	fiber to the home (fibre); FTTH; home fiber optic cable installation
+ＦＴＴｘ	エフティーティーエックス		0	0	fiber to the x (generic term for any network architecture that uses optical fiber) (fibre); FTTx
+ＦＧＭ	エフジーエム		0	0	female genital mutilation; FGM; female circumcision; female genital cutting
+Φ;φ;ϕ	ファイ;フィー		0	0	phi|diameter (units assumed, esp. mm)
+錦上に花を敷く	きんじょうにはなをしく	5	0	0	to crown beauty with even greater beauty
+麦隴	ばくろう		0	0	field of grain (not rice)
+暦本	れきほん		0	0	books related to the calendar; the calendar; the almanac
+暦注	れきちゅう		0	0	various information recorded in the almanac (as regards astronomy, astrology, etc.)
+麥繞;麦繞	ばくにょう		0	0	kanji "wheat" radical
+ＦＳＨ	エフエスエッチ		0	0	follicle-stimulating hormone; FSH
+縦ずれ断層	たてずれだんそう		0	0	dip-slip fault
+並揚羽	なみあげは;ナミアゲハ		0	1	citrus swallowtail (species of butterfly, Papilio xuthus)
+戦争犠牲者	せんそうぎせいしゃ		0	0	war victim
+度量の狭い	どりょうのせまい		0	0	parochial; narrow-minded; prejudiced
+麦汁ろ過;麦汁濾過	ばくじゅうろか		0	0	wort filtration; lautering; sparging
+麦汁	ばくじゅう		0	0	wort (beer before yeast is added); sweet wort
+悦哉;雀𪀚	えっさい		0	0	musket (male Japanese sparrowhawk)
+並行論	へいこうろん		0	0	parallelism
+縦読み	たてよみ		0	0	reading vertically down horizontal text (e.g. as a simple code)
+縦座標	たてざひょう		0	0	ordinate
+錦華鳥;錦花鳥	きんかちょう;キンカチョウ		0	1	zebra finch (Taeniopygia guttata)
+薦;菰	こも		0	0	woven straw mat (orig. made of wild rice leaves)|beggar
+符呪	ふじゅ		0	0	incantation
+否定回路	ひていかいろ		0	0	NOT circuit
+弦鳴楽器	げんめいがっき		0	0	chordophone
+並べ替え	ならべかえ		0	0	sort; sorting
+否定形	ひていけい		0	0	negative form
+つる鍋;弦鍋;鉉鍋	つるなべ		0	0	pot with a bail for a handle
+弦	げん		0	0	bowstring|string (of a shamisen, etc.); stringed instrument|chord
+邦船	ほうせん		0	0	Japanese ship
+貯留;瀦溜	ちょりゅう		0	0	accumulation; retention; collection; sequestration (as in carbon dioxide sequestration)
+ＦＴＰ	エフティーピー		0	0	file transfer protocol; FTP
+ＦＤ	エフディー		0	0	floppy disk; FD
+ＦＡＸモデム	ファックスモデム;ファックス・モデム		0	0	fax modem
+縦視野移動	たてしやいどう		0	0	rolling
+戦略情報システム	せんりゃくじょうほうシステム		0	0	strategic information system; SIS
+戦略的	せんりゃくてき		0	0	strategic
+否定積	ひていせき		0	0	non-conjunction; NAND operation; NOT-BOTH operation
+否定素子	ひていそし		0	0	NOT gate; NOT element
+否定組合せ条件	ひていくみあわせじょうけん		0	0	negated combined condition
+否定単純条件	ひていたんじゅんじょうけん		0	0	negated simple condition
+否定論理積	ひていろんりせき		0	0	non-conjunction; NAND operation; NOT-BOTH operation
+否定論理積演算	ひていろんりせきえんざん		0	0	Negative AND operation
+否定論理積素子	ひていろんりせきそし		0	0	NAND gate; NAND element
+否定論理和	ひていろんりわ		0	0	non-disjunction; NOR operation; NEITHER-NOR operation
+否定論理和演算	ひていろんりわえんざん		0	0	Negative OR operation
+否定論理和素子	ひていろんりわそし		0	0	NOR gate; NOR element
+否定和	ひていわ		0	0	non-disjunction; NOR operation; NEITHER-NOR operation
+符号ビット	ふごうビット		0	0	sign bit
+符号フラグ	ふごうフラグ		0	0	sign flag
+符号位置	ふごういち		0	0	sign position
+符号化１０進;符号化十進	ふごうかじっしん		0	0	coded decimal
+符号化１０進法;符号化十進法	ふごうかじっしんほう		0	0	coded decimal notation
+符号化画像	ふごうかがぞう		0	0	coded image
+符号化形式	ふごうかけいしき		0	0	coded form
+符号化情報種別	ふごうかじょうほうしゅべつ		0	0	Encoded Information Type; EIT
+符号化表現	ふごうかひょうげん		0	0	coded representation
+符号化方式	ふごうかほうしき		0	0	encoding method
+符号拡張	ふごうかくちょう		0	0	code extension
+符号間干渉	ふごうかんかんしょう		0	0	ISI; intersymbol interference
+符号系名	ふごうけいめい		0	0	alphabet-name
+符号誤り率	ふごうあやまりりつ		0	0	(code) error rate
+符号集合	ふごうしゅうごう		0	0	code set
+符号集合位置	ふごうしゅうごういち		0	0	code set position
+符号数字	ふごうすうじ		0	0	sign digit
+符号体系	ふごうたいけい		0	0	code; coding scheme
+符号短縮法	ふごうたんしゅくほう		0	0	compaction method
+符号反転機能	ふごうはんてんきのう		0	0	sign change function
+符号表	ふごうひょう		0	0	code table
+符号分割多元接続方式	ふごうぶんかつたげんせつぞくほうしき		0	0	CDMA; code division multiple access
+符号分割多重	ふごうぶんかつたじゅう		0	0	CDMA; Code Division Multiple Access
+符号文字	ふごうもじ		0	0	sign character
+符号理論	ふごうりろん		0	0	coding theory
+並び線	ならびせん		0	0	alignment line
+並べ替える	ならべかえる	1	0	0	to rearrange; to reorder; to move around; to sort
+並行処理	へいこうしょり		0	0	concurrent processing
+並行注記	へいこうちゅうき		0	0	parallel annotation
+並行的	へいこうてき		0	0	parallel
+並直列変換器	へいちょくれつへんかんき		0	0	serializer; parallel-serial converter; dynamicizer
+並列運転	へいれつうんてん		0	0	parallel run
+並列加算	へいれつかさん		0	0	parallel addition
+並列加算器	へいれつかさんき		0	0	parallel adder
+並列処理	へいれつしょり		0	0	parallel processing; array processing
+並列転送	へいれつてんそう		0	0	parallel transfer
+並列伝送	へいれつでんそう		0	0	parallel transmission
+暦週	れきしゅう		0	0	calendar week
+暦日付	れきひづけ		0	0	calendar date
+並び替える;並びかえる;並び変える;並替える;並変える	ならびかえる	1	3	0	to reorganize; to rearrange; to put (things) in order
+戦略的撤退	せんりゃくてきてったい		0	0	strategic withdrawal; strategic retreat
+縦樋;竪樋	たてどい		0	0	downpipe; drainspout; water pipe
+誦す	じゅす;ずす	5	0	0	to recite; to chant; to read aloud
+渦巻き線;渦巻線;うずまき線	うずまきせん		0	0	spiral
+うず形式;渦形式	うずけいしき		0	0	vortex design
+渦流ファン;か流ファン	かりゅうファン		0	0	regenerative fan; vortex flow fan
+か流ブロワ;渦流ブロワ	かりゅうブロワ		0	0	regenerative blower; vortex flow blower
+か流形センサ;渦流形センサ	かりゅうがたセンサ		0	0	vortex sensor
+か流形素子;渦流形素子	かりゅうけいそし		0	0	vortex device
+ＦＦＴ	エフエフティー		0	0	fast Fourier transform; FFT
+Ｆナンバー	エフナンバー		0	0	f-number (photography)
+符号付き;符号付	ふごうつき		0	0	signed
+弦巻	つるまき		0	0	reel for a spare bowstring
+戦斧	せんぷ;いくさおの		0	0	battleaxe
+仙椎;薦椎	せんつい		0	0	sacral vertebra
+Ｆ層	エフそう		0	0	F layer (of the ionosphere)
+渦鞭毛藻類	うずべんもうそうるい		0	0	dinoflagellates
+渦巻銀河;渦巻き銀河	うずまきぎんが		0	0	spiral galaxy
+渦状銀河	かじょうぎんが;うずじょうぎんが		0	0	spiral galaxy
+防ぎ;禦ぎ;拒ぎ	ふせぎ		0	0	defense; defence; protecting; preventing
+戦時保険	せんじほけん		0	0	war-risk insurance; war insurance
+戦争保険	せんそうほけん		0	0	war-risk insurance; war insurance
+渦虫類	うずむしるい;かちゅうるい		0	0	turbellarians
+否定神学	ひていしんがく		0	0	negative theology
+ド田舎;ど田舎;度田舎;怒田舎	ドいなか=ド田舎;どいなか=ど田舎,度田舎,怒田舎		0	0	remote countryside; boondocks; the sticks
+倦まず弛まず;倦まずたゆまず	うまずたゆまず		0	0	tirelessly; perseveringly; without letting up
+並穴針;ナミ穴針;並孔針;ナミ孔針	なみあなはり=並穴針,並孔針;ナミあなはり=ナミ穴針,ナミ孔針		0	0	needle with a normal eye
+縦断的データ	じゅうだんてきデータ		0	0	longitudinal data
+戦没者慰霊碑	せんぼつしゃいれいひ		0	0	war memorial
+並走;併走	へいそう		0	0	running parallel (to); running side-by-side; keeping pace (with)
+輦車	れんしゃ		0	0	wheeled palanquin (with a castle-shaped box)
+縦断的研究	じゅうだんてきけんきゅう		0	0	longitudinal study
+縦断的	じゅうだんてき		0	0	longitudinal
+縦縞巾着鯛	たてじまきんちゃくだい;タテジマキンチャクダイ		0	1	emperor angelfish (Pomacanthus imperator)
+Ｆａｃｅｂｏｏｋ	フェイスブック		0	0	Facebook
+否が応でも;いやが応でも;嫌が応でも	いやがおうでも		0	0	whether one likes it or not; whether willing or not; willy-nilly
+縦棒	たてぼう		0	0	vertical line; vertical bar; upright; note stem (music)
+戦化粧	いくさげしょう;いくさけしょう		0	0	warpaint
+縦しや	よしや		0	1	supposing that; even if
+縦框;竪框	たてがまち		0	0	stile; doorjamb; doorpost; vertical frame element on the left or right of a door or window
+縦格子;竪格子	たてごうし		0	0	vertical bars; vertical lattice
+渦鞭毛虫	うずべんもうちゅう		0	0	dinoflagellate
+渦鞭毛藻	うずべんもうそう		0	0	dinoflagellate
+度胸が据わる;度胸がすわる	どきょうがすわる	5	0	0	to have nerves of steel
+並べて;並て	なべて		0	1	in general; generally; usually
+戦闘任務	せんとうにんむ		0	0	combat mission
+縦ロール	たてロール		0	0	ringlets; ringlet curls; sausage curls
+ＦＴＡ	エフティーエー		0	0	Free Trade Agreement|free-trade area
+並び大名	ならびだいみょう		0	0	someone who has a title but no real duty; useless person|actor playing a daimyo who merely sets the scene as part of the background (in kabuki)
+戦略物資	せんりゃくぶっし		0	0	strategic resources; strategic materials
+渦巻き状;渦巻状	うずまきじょう		0	0	spiral; helical
+焦がし	こがし		0	0	flour made from parched rice or barley (can be mixed in hot water and drunk)
+Ｆ;ｆ	エフ		0	0	F; f
+錦秋	きんしゅう		0	0	autumn where the foliage is as beautiful as brocade; autumn with beautiful leaves
+錦繍;錦綉	きんしゅう		0	0	fabric with a brocade and embroidery; beautiful fabric; beautiful clothes|beautiful poem; beautiful wording|beautiful autumn leaves; beautiful flowers
+鞦;尻繋	しりがい		0	0	crupper
+錦渦貝	にしきうずがい;ニシキウズガイ		0	1	maculated top shell (Trochus maculatus)
+縦し;縦	よし		0	1	even if
+戦後恐慌	せんごきょうこう		0	0	post World War I depression; depression of 1920-1921
+邦銀	ほうぎん		0	0	overseas Japanese bank
+麦突	むぎつく;ムギツク		0	1	Pungtungia herzi (species of cyprinid)
+Ｆクレフ	エフクレフ		0	0	F clef; bass clef
+戦時経済	せんじけいざい		0	0	wartime economy
+戦争体験	せんそうたいけん		0	0	war experience; experience of war; memories of war
+戦勝者	せんしょうしゃ		0	0	victor; victor troops; conqueror
+否定疑問文	ひていぎもんぶん		0	0	negative question; question asked in the negative (e.g. "Can't you read Japanese?")
+戦後復興	せんごふっこう		0	0	post-war recovery; post-war reconstruction
+縦方向	たてほうこう		0	0	longitudinal; longitudinally
+戦わす;闘わす	たたかわす	5	0	0	to compete; to vie; to contend|to make fight against another (person, animal); to pit against; to set against|to debate; to argue
+竪堀;縦堀	たてぼり		0	0	ascending trench or pathway cut into a naturally-occurring slope
+渦巻形ガスケット;うず巻形ガスケット;渦巻き形ガスケット;うず巻き形ガスケット	うずまきがたガスケット		0	0	spiral-wound gasket; spiral gasket
+麦ご飯;麦ごはん;麦御飯	むぎごはん		0	0	boiled barley and rice
+否定命題	ひていめいだい		0	0	negative proposition
+焦点ガラス	しょうてんガラス		0	0	focusing screen
+麦角菌	ばっかくきん;バッカクキン		0	1	ergot fungus (Claviceps purpurea)
+度する	どする	s	0	0	to redeem (from sin); to save
+麦味噌;麦みそ	むぎみそ		0	0	barley miso
+麦麹	むぎこうじ		0	0	barley kōji
+符	ふ		0	0	charm; talisman; amulet|tally|sign; mark; note|fu; unit used in calculation of a hand's score
+並び立つ;並びたつ	ならびたつ	5	0	0	to stand in a line; to stand in a row|to be equal
+戦場カメラマン	せんじょうカメラマン		0	0	war photographer; combat cameraman
+Ｆ検定	エフけんてい		0	0	F-test
+否定の否定	ひていのひてい		0	0	negation of the negation (in the Hegelian dialectic)
+戦闘艦	せんとうかん		0	0	combat ship; combat vessel
+否応なく;否応無く;いや応なく	いやおうなく		0	0	whether one wants to or not; without choice
+度を超える	どをこえる	1	0	0	to overstep the mark; to go too far; to overdo it
+弦管打	げんかんだ		0	0	wind, string and percussion instruments
+麦粒	むぎつぶ;ばくりゅう		0	0	wheat grain
+並んで	ならんで		0	0	alongside; side-by-side; abreast
+縦射	じゅうしゃ		0	0	enfilade
+縦向き	たてむき		0	0	portrait orientation; vertical orientation
+戦国七雄	せんごくしちゆう		0	0	Seven Warring States (Chinese history); Seven Kingdoms
+戦渦	せんか		0	0	chaos of war; war turmoil
+焦点を絞る	しょうてんをしぼる	5	0	0	to narrow the focus; to focus attention (on); to concentrate (on); to zero in
+縦四方固め;縦四方固	たてしほうがため		0	0	tate-shiho-gatame (judo); vertical four-quarter hold
+金紗縮緬;錦紗縮緬	きんしゃちりめん		0	0	silk crepe
+焦点が合う	しょうてんがあう	5	0	0	to be in focus; to come into focus
+度なし;度無し	どなし		0	0	without optical correction (glasses, contact lens, etc.)
+焦げ	こげ		0	0	scorch; burn; scorching|burnt rice|part of ceramic glaze that has become dark or darkish-brown during firing
+うずまき管;渦巻き管;渦巻管	うずまきかん		0	0	cochlear duct
+度々すみません	たびたびすみません		0	1	Sorry to bother you again
+縦乗り	たてのり;タテノリ		0	0	pogo; dance in which one jumps up and down to the beat of the music
+戦闘配置	せんとうはいち		0	0	battle station; action stations
+並べ直す	ならべなおす	5	0	0	to rearrange; to resequence
+麦焼酎	むぎしょうちゅう		0	0	shōchū distilled from barley
+並進運動	へいしんうんどう		0	0	translational motion; translation
+焦点を当てる;焦点をあてる	しょうてんをあてる	1	0	0	to focus (on)
+恣にする;縦にする;擅にする	ほしいままにする	s	0	1	to abuse; to exploit to the full; to give free rein to
+戦争行為	せんそうこうい		0	0	act of war; hostile act
+ＦＬＩＲ	フリア;フリアー		0	0	forward-looking infrared; FLIR
+渦電流	うずでんりゅう		0	0	eddy current (elec.)
+戦闘序列	せんとうじょれつ		0	0	order of battle
+焦げ焦げ	こげこげ		0	0	burnt to a crisp
+渦糸	うずいと		0	0	vortex filament; vortex line
+ＦＰ	エフピー		0	0	financial planner|feature phone
+戦争屋	せんそうや		0	0	warmonger; warmaker
+戦区	せんく		0	0	theater of war (theatre); sector
+並盛;並盛り	なみもり		0	0	normal serving; medium-sized portion
+Ｆ分布	エフぶんぷ		0	0	F-distribution
+ＦＥＣ療法	フェックりょうほう		0	0	FEC chemotherapy
+錦穴子	にしきあなご;ニシキアナゴ		0	0	splendid garden eel (Gorgasia preclara); orange-barred garden eel
+錦糸卵;錦糸玉子;金糸卵	きんしたまご		0	0	thin omelette cut into strips
+麦欄	むぎらん;ムギラン		0	1	Bulbophyllum inconspicuum (species of orchid)
+金糸瓜;錦糸瓜	きんしうり;キンシウリ		0	0	spaghetti squash (group of cultivars of Cucurbita pepo)
+戦闘態勢	せんとうたいせい		0	0	combat readiness; battle readiness; fighting trim
+戦争ごっこ	せんそうごっこ		0	0	playing soldiers
+錦織;錦織り;錦おり	にしきおり		0	0	brocade
+戦時犯罪	せんじはんざい		0	0	war crime
+並列回路	へいれつかいろ		0	0	parallel circuit
+戦列艦	せんれつかん		0	0	ship of the line
+蔦葉貝;蔦の葉貝	つたのはがい;ツタノハガイ		0	1	Penepatella stellaeformis (species of limpet)
+悦に浸る	えつにひたる	5	0	0	to be pleased; to gloat; to glow with self-satisfaction
+並行複発酵	へいこうふくはっこう		0	0	multiple parallel fermentation (esp. in sake brewing)
+縦断面	じゅうだんめん		0	0	longitudinal section
+並行コーパス;平行コーパス	へいこうコーパス		0	0	parallel corpora
+平行調;並行調	へいこうちょう		0	0	relative key
+戦力外	せんりょくがい		0	0	noninclusion in a team; not being chosen to play
+度を過ぎる	どをすぎる	1	0	0	to go too far; to go to excess
+戦時内閣	せんじないかく		0	0	war cabinet
+否も応もなく;いやも応もなく;否も応も無く	いやもおうもなく		0	0	willy-nilly; whether willing or not
+否が応にも;いやが応にも;嫌が応にも	いやがおうにも		0	0	whether one likes it or not; whether willing or not; willy-nilly
+並木通り	なみきどおり		0	0	avenue; boulevard; tree-lined street
+縦中横	たてちゅうよこ		0	0	using horizontal characters in vertical writing
+縦横家	じゅうおうか;しょうおうか		0	0	School of Diplomacy; one of the Schools of Thought during the Warring States period in China
+縦帆	じゅうはん		0	0	fore-and-aft sail
+並進路線	へいしんろせん		0	0	byungjin line; North Korean policy of simultaneous development of its economy and nuclear weapons program
+錦玉子;錦卵;二色卵;二色玉子	にしきたまご		0	0	silk brocade eggs; nishiki tamago; sweet steamed layered egg cake
+ＦＯＢ	エフオービー;フォブ		0	0	free on board; FOB
+Ｆ値	エフち		0	0	f-number; focal ratio; f-stop
+縦パス	たてパス		0	0	forward pass (soccer); vertical pass
+Ｆ外失	エフがいしつ		0	0	apologies for writing to you without either of us following the other
+ＦＦ外失;ｆｆ外失	エフエフがいしつ		0	0	apologies for tweeting to you without either of us following the other
+ＦＡＸジャック	ファックスジャック;ファクスジャック		0	0	fax prank (e.g. black fax)
+縦倍角	たてばいかく		0	0	double-height size (of text)
+戦いごっこ	たたかいごっこ		0	0	play-fighting
+錦の御旗	にしきのみはた		0	0	Imperial standard|worthy cause
+並行世界	へいこうせかい		0	0	parallel world; parallel universe
+鉱酸;礦酸	こうさん		0	0	mineral acid; inorganic acid
+並列化	へいれつか		0	0	parallelization
+ＦＩＸ	フィックス		0	0	fixed window
+ＦＡＸ番号;ファックス番号	ファックスばんごう		0	0	fax number
+ＦＡＸ機;ファックス機	ファックスき		0	0	fax machine
+Ｆ１層	エフワンそう		0	0	20-to-34 female demographic (target audience)
+Ｆ２層	エフツーそう		0	0	35-to-49 female demographic (target audience)
+Ｆ３層	エフスリーそう		0	0	50 and older female demographic (target audience)
+ＦＦ外;ｆｆ外	エフエフがい		0	0	(writing to someone on Twitter) without either person following the other
+ＦＩＧＳ	フィグス		0	0	French, Italian, German, Spanish; FIGS
+邦文タイプライター	ほうぶんタイプライター		0	0	Japanese typewriter; typewriter that can type using Japanese characters
+弦楽合奏	げんがくがっそう		0	0	string ensemble
+戦上手	いくさじょうず		0	0	being battlewise; being skilled in battle; experienced warrior
+ＦＥＮ	エフイーエヌ;フェン		0	0	Far East Network; network of American military radio and television stations in East Asia
+符籙	ふろく		0	0	fulu; protective talisman used historically by Taoist pilgrims in China
+蘆荻;芦荻	ろてき		0	0	reeds; reed and silver grass
+ＦＢ	エフビー		0	0	Facebook|financing bill|fullback|firm banking
+縦巻きロール	たてまきロール		0	0	ringlets; ringlet curls; sausage curls
+縦巻き	たてまき		0	0	longitudinal winding; curling (e.g. hair)
+焦げ跡	こげあと		0	0	burn mark; singe
+戦闘不能	せんとうふのう		0	0	unable to fight (esp. in video games); unconscious; knocked out; dead
+こも巻き;菰巻き;薦巻き;菰巻;薦巻	こもまき		0	0	straw belt wrapped around trees to protect against pests|decorative straw wrapped around wine barrels
+邦字紙	ほうじし		0	0	Japanese-language newspaper (printed outside Japan)
+戦間期	せんかんき		0	0	interwar period (1918-1939)
+度数分布表	どすうぶんぷひょう		0	0	frequency table; frequency distribution table
+戦時共産主義	せんじきょうさんしゅぎ		0	0	war communism (Russia, 1918-1921); military communism
+併載;並載	へいさい		0	0	carrying a related article (e.g. magazine); publishing a related article
+焦燥感	しょうそうかん		0	0	irritability; feeling of impatience; sense of uneasiness
+縦と横	たてとよこ;タテとヨコ		0	0	vertical and horizontal|warp and weft (weaving); warp and woof
+縦目;タテ目	たてめ=縦目;タテめ=タテ目		0	0	long grain (paper)
+戦略爆撃機	せんりゃくばくげきき		0	0	strategic bomber
+戦線離脱	せんせんりだつ		0	0	leaving the front line; retiring from the game; deserting the battle
+並品	なみひん		0	0	(used) item of average quality
+ＦＡＴ	ファット		0	0	file access table; FAT
+並天道;並瓢虫	なみてんとう;ナミテントウ		0	1	Asian lady beetle (Harmonia axyridis); Halloween beetle; harlequin ladybird
+Ｆ１	エフワン		0	0	Formula One (form of motor racing); F1
+度日	どにち		0	0	degree day

@@ -1,0 +1,2884 @@
+揶揄い	からかい		0	1	banter; teasing; persiflage
+比べ;較べ;競べ	くらべ		4	1	contest; comparison; competition
+こぼし話;零し話	こぼしばなし		0	0	complaining
+其奴	そいつ;そやつ;すやつ		5	1	he; she; that person; that guy|that; that one; that thing
+其処;其所	そこ		3	1	there (place relatively near listener)|there (place just mentioned); that place|then (of some incident just spoken of); that (of point just raised)
+其処いら	そこいら		0	1	that area
+其処ら	そこら		0	1	everywhere; somewhere; approximately; that area
+其方	そちら;そっち;そなた;そち		5	1	that way; that direction|there|that (one)|you; your family; your company|that person
+其の	その;そん		3	1	that; the|part (as in "part two")|um ...; er ...; uh ...
+その上で;其の上で	そのうえで		0	0	moreover; in addition
+その為;其の為;其のため	そのため		0	1	hence; for that reason
+その後;其の後;其後	そのあと;そのご;そののち		0	0	after that; afterwards; thereafter
+その実;其の実	そのじつ		0	0	in fact
+その上;其の上	そのうえ		5	0	in addition; furthermore|above (which); on top of (which)
+その他;その外;其の他;其の外	そのほか;そのた		5	0	the rest; the others|in addition (to that); besides that; other than that; and other ...|and so forth; and the like; and what have you; et cetera
+その内;其の内	そのうち		5	1	before very long; soon; someday; one of these days|of the previously mentioned; of that number; among them; among others
+その反面;其の反面	そのはんめん		0	0	on the other hand
+其れ;其	それ		5	1	that; it|then; that point (in time); that time
+其れから	それから		5	1	and then; after that
+其れ丈;其れだけ	それだけ		0	1	that much; as much; to that extent; only that
+其れで	それで		5	1	and; thereupon; because of that
+其れ共	それとも		5	1	or; or else
+それ処か;其れ処か;其れどころか;其れ所か	それどころか		0	1	on the contrary; far from it; if anything; in fact
+其れなり;其れ形	それなり		0	1	in itself; as it is; in its own way; as suits the occasion|within its capacity; within limitations
+其れに	それに		5	1	besides; in addition; also; moreover
+それ程;其れ程;其程	それほど		5	1	to that degree; to that extent; that much
+それ等;其れ等;其等	それら		3	1	those (near the second person)
+それ故に;其れ故に	それゆえに		0	1	and so; therefore; for that reason
+鳶;鴟;鵄	とび;とんび;トビ;トンビ		0	1	black kite (Milvus migrans)|construction worker; scaffold erector; firefighter|fire hook|reddish brown|Inverness cape
+延いては	ひいては		0	1	not only ... but also; in addition to; consequently
+	ブウブウ;ブーブー;ぶうぶう		0	0	bugling (sound); honking; oinking; vibrating (e.g. phone)|grumbling; complaining|car; automobile
+	ぶかぶか;ブカブカ		5	0	too large (clothing); baggy; loose-fitting|bulging; warping|parp; toot; blast
+	ぶくぶく;ブクブク		0	0	bulging; swelling (e.g. with water); loose-fitting or baggy (clothing)|bubbling; foaming
+打ちまける;ぶち撒ける;打ち撒ける	ぶちまける	1	0	1	to dump (e.g. onto the floor); to empty by overturning; to throw out (contents)|to tell everything; to reveal everything; to open one's heart; to spill out
+ぶっきら棒	ぶっきらぼう		5	1	curt; blunt; brusque
+ぶっ通し;打っ通し	ぶっとおし		0	0	continuous; nonstop; consecutive; ceaseless
+打つかる	ぶつかる	5	5	1	to strike against; to collide with; to bump into; to conflict|to encounter; to meet|to clash
+	ぶつぶつ;ブツブツ		5	0	grunt; grumble; complaint; mutter|pimples; spots; eruption; rash|cutting into small pieces|simmering
+	ブヨブヨ;ぶよぶよ		0	0	soft and flabby
+	ぶらつく;ブラつく	5	0	0	to stroll about; to saunter; to wander; to ramble|to dangle; to swing
+	ぶらぶら;ブラブラ		5	0	dangling heavily; swaying to and fro; swinging|strolling; rambling; roaming; wandering|idly; lazily; leisurely; aimlessly|persisting (of an illness)
+ぶら下がる	ぶらさがる	5	5	0	to hang from; to dangle; to swing
+ぶら下げる	ぶらさげる	1	5	0	to hang; to suspend; to dangle; to swing
+	ぶるぶる;ブルブル		5	0	trembling (with fear, anger, etc.); shivering (with cold); shaking; quivering
+	ぶれ;ブレ		0	0	camera shake; picture blur|deviation; slight shifting
+	ぶれる;ブレる	1	0	0	to be blurred (due to motion; of a photo, video, etc.); to be shaken (of a camera)|to waver (in one's beliefs, policy, etc.)|to shift (position); to be slightly off
+ＶＩＰ	ブイアイピー;ビップ;ヴィップ		0	0	very important person; VIP
+	ビュー;ブュー		3	0	view
+	ビューポイント;ブューポイント		0	0	viewpoint
+	ブーイング		3	0	booing
+	ブーケ		3	0	bouquet
+	ブース		3	0	booth
+	ブースター;ブースタ		0	0	booster
+	ブーツ		3	0	boots
+	ブート		0	0	boot|bootload; bootstrap
+	ブービー		0	0	booby prize; prize for coming second-last
+	ブーム		5	0	boom; rage; fad|boom; cross-arm
+	ブーメラン		3	0	boomerang|swim briefs; Speedos
+	ブーリアン		0	0	Boolean
+ブーリアン関数	ブーリアンかんすう		0	0	Boolean function
+	ブール;ボーア		3	0	boule (round loaf of white bread)|Boer
+	ブールバード;ブールバール;ブールヴァール		0	0	boulevard
+	ブイ		3	0	buoy|lifebuoy
+	ブイターン		0	0	V-turn
+ＶＴＯＬ	ブイトール		0	0	vertical take-off and landing; VTOL
+Ｖネック	ブイネック		0	0	V-neck
+	ブイヤベース		0	0	bouillabaisse
+	ブイヨン		0	0	bouillon
+	ブギー		0	0	boogie
+	ブギウギ		0	0	boogie-woogie
+	ブザー		3	0	buzzer; personal alarm (loud buzzer to attract attention in case of attack)
+	ブタジエン		0	0	butadiene
+	ブタペスト		0	0	Budapest
+	ブタン		3	0	butane
+ぶち殺す;打ち殺す;ブチ殺す	ぶちころす=ぶち殺す,打ち殺す;ブチころす=ブチ殺す	5	0	0	to kill by hitting; to beat to death; to slaughter
+	ブッカー		3	0	booker
+	ブッキー		0	0	bookie
+	ブッキッシュ		0	0	bookish
+	ブッキング		0	0	booking; reservation; making a booking
+	ブック		3	0	book
+	ブックエンド		0	0	bookend
+	ブックカバー;ブック・カバー		0	0	dust jacket; book jacket; dust wrapper; dust cover
+	ブックバンド		0	0	book-band
+	ブックマート;ブック・マート		0	0	book mart
+	ブックメーカー		3	0	bookmaker
+	ブックレット		3	0	booklet
+	ブックレビュー;ブック・レビュー		0	0	book review
+	ブッシュ		3	0	bush
+	ブッシュマン		0	0	bushman
+	ブティック		3	0	boutique
+	ブライダル		3	0	bridal; nuptial|wedding; wedding planning
+	ブライダルブーケ;ブライダル・ブーケ		0	0	bridal bouquet
+	ブライダルマーケット;ブライダル・マーケット		0	0	bridal market
+	ブライヤー;ブライアー		0	0	brier (Erica arborea); briar
+	ブラインド		3	0	window blind; blinds
+	ブラインドサイド;ブラインド・サイド		0	0	blind side
+	ブラインドタッチ;ブラインド・タッチ		0	0	touch typing
+	ブラインドテスト;ブラインド・テスト		0	0	blind test
+	ブラインドデート;ブラインド・デート		0	0	blind date
+	ブラウザ;ブラウザー		0	0	(web) browser
+	ブラウジング		0	0	browsing
+	ブラウジングツール;ブラウジング・ツール		0	0	browsing tool
+	ブラウス;ブルーズ		5	0	blouse
+	ブラウズ		0	0	browse; browsing
+	ブラウン		0	0	brown
+ブラウン管	ブラウンかん		3	0	cathode-ray tube; CRT; Braun tube
+	ブラカップ;ブラ・カップ		0	0	bra cup
+	ブラケット		0	0	bracket
+	ブラザーズ		0	0	brothers (usu. in company, etc. names)
+	ブラジャー		3	0	bra; brassiere
+伯剌西爾	ブラジル		3	1	Brazil
+	ブラス		0	0	brass
+	ブラスバンド;ブラス・バンド		3	0	brass band
+	ブラッスリー;ブラスリー		0	0	brasserie; western-style tavern
+	ブラチスラバ		3	0	Bratislava (Slovakia)
+	ブラック		3	0	black|black (coffee); without cream or milk|exploitative (of one's employees); immoral; corrupt|boldface; blackface; heavy-faced type
+	ブラックアウト		0	0	blackout
+	ブラックアフリカ;ブラック・アフリカ		0	0	Black Africa
+	ブラックゲットー;ブラック・ゲットー		0	0	black ghetto
+	ブラックコーヒー;ブラック・コーヒー		0	0	black coffee
+	ブラックコメディ;ブラック・コメディ;ブラックコメディー;ブラック・コメディー		0	0	black comedy; dark comedy
+	ブラックシャフト;ブラック・シャフト		0	0	golf club with a graphite shaft
+	ブラックジャーナリズム;ブラック・ジャーナリズム		0	0	black journalism
+	ブラックジャック		0	0	blackjack
+	ブラックタイ;ブラック・タイ		0	0	black tie
+	ブラックチェンバー;ブラック・チェンバー		0	0	black chamber
+	ブラックパワー;ブラック・パワー		0	0	Black Power
+	ブラックパンサー;ブラック・パンサー		0	0	Black Panther
+	ブラックペッパー;ブラック・ペッパー		0	0	black pepper
+	ブラックホール;ブラック・ホール		0	0	black hole
+	ブラックボックス;ブラック・ボックス		0	0	black box
+	ブラックマーケット;ブラック・マーケット		0	0	black market
+	ブラックマジック;ブラック・マジック		0	0	black magic
+	ブラックマネー;ブラック・マネー		0	0	black money
+	ブラックユーモア;ブラック・ユーモア		0	0	black humor (humour); dark humor; gallows humor
+	ブラックリスト		0	0	blacklist
+	ブラッシー		3	0	brassie (type of golf club); brassy; brassey|brushy
+	ブラッセル		0	0	Brussels
+	ブラッドバンク;ブラッド・バンク		0	0	blood bank
+	ブラボー;ブラヴォー		3	0	bravo
+	ブランク		3	0	blank; blank space|gap; time spent not doing something (e.g. working, practicing)
+	ブランケット		0	0	blanket
+	ブランケットエリア;ブランケット・エリア		0	0	blanket area
+	ブランチ		3	0	branch|brunch
+	ブランデー;ブランディ;ブランディー;ブランデ		3	0	brandy
+	ブランド		3	0	brand|bland
+	ブランドイメージ;ブランド・イメージ		0	0	brand image
+	ブランドロイヤリティー;ブランド・ロイヤリティー		0	0	brand loyalty
+	ブランニュー;ブラン・ニュー		0	0	brand new
+	ブリージング		3	0	breathing
+	ブリーチ		0	0	bleach
+	ブリーチャーズ		0	0	bleachers
+	ブリーフ		3	0	briefs
+	ブリーフケース		0	0	briefcase
+	ブリオッシュ;ブリオシュ		0	0	brioche
+	ブリザード		0	0	blizzard
+	ブリスベン		3	0	Brisbane
+	ブリタニア		3	0	Britannia
+	ブリッジ		3	0	bridge
+	ブリティッシュコロンビア;ブリティッシュ・コロンビア		0	0	British Columbia
+	ブリュッセル		3	0	Brussels (Belgium)
+	ブリリアント		0	0	brilliant
+	ブル		5	0	bull|bulldog|bulldozer|bourgeois; bourgeoisie
+	ブルー		3	0	blue (colour, color)|sad; down (in the dumps)
+	ブルーカラー;ブルー・カラー		3	0	blue-collar worker
+	ブルーグラス		0	0	blueglass
+	ブルース;ブルーズ		3	0	blues
+	ブルーセッカス		0	0	homosexual
+	ブルーチップ		0	0	blue-chip
+	ブルーデー;ブルー・デー		0	0	days of one's menstrual period
+	ブルートレイン;ブルートレーン;ブルー・トレイン;ブルー・トレーン		0	0	night express with sleeper cars (from the original color of the trains) (colour)
+	ブルーバード		3	0	bluebird
+	ブルーフィルム;ブルー・フィルム		0	0	blue movie; blue film; pornographic movie (esp. one screened secretly)
+	ブルーブック;ブルー・ブック		0	0	blue book
+	ブルーブラック		0	0	blue-black
+	ブルーベリー;ブルーベリィ		0	0	blueberry
+	ブルーボーイ;ブルー・ボーイ		0	0	homosexual
+	ブルーマンデー;ブルー・マンデー		0	0	blue Monday
+	ブルーリボン;ブルー・リボン		0	0	Blue Ribbon (Prize)
+勃牙利	ブルガリア		3	1	Bulgaria
+	ブルキナファソ		0	0	Burkina Faso
+	ブルジョワジー;ブルジョアジー		0	0	bourgeoisie
+	ブルジョワ;ブルジョア;ブルヂヨア		3	0	bourgeois
+	ブルセラ;ブラセラ		3	0	used women's clothing such as bloomers and high-school sailor-suit uniforms (esp. as a source of sexual arousal)
+	ブルゾン		3	0	blouson; jacket gathered at the waist
+	ブルトレ		0	0	blue train; sleeping train
+	ブルドーザー		0	0	bulldozer
+	ブルドッグ;ブルドック		0	0	bulldog
+	ブルネット;ブルーネット		3	0	brunette|woman or girl with brown skin or eyes
+	ブルペン;ブル・ペン		3	0	bull pen
+	ブレーカー;ブレーカ		3	0	(circuit) breaker
+	ブレーキ		5	0	brake
+	ブレーキオイル;ブレーキ・オイル		0	0	brake oil
+	ブレイクダウン;ブレークダウン		0	0	breakdown
+	ブレイクダンス;ブレークダンス;ブレイク・ダンス;ブレーク・ダンス		0	0	breakdance; breakdancing
+ブレーク信号	ブレークしんごう		0	0	break signal
+	ブレード;ブレイド		3	0	blade|braid
+	ブレーン;ブレイン		3	0	brains (of an operation); advisor; brain trust|brain (organ)
+	ブレーンストーミング;ブレインストーミング		0	0	brainstorming
+	ブレーントラスト;ブレイントラスト;ブレーン・トラスト;ブレイン・トラスト		0	0	brain trust; team of advisors; member of a team of advisors
+	ブレイク;ブレーク		3	0	break (rest)|break (tennis, boxing, snooker, etc.)|suddenly becoming popular; becoming a hit
+	ブレオマイシン		0	0	bleomycin
+	ブレザー		3	0	blazer
+	ブレザーコート;ブレザー・コート		0	0	blazer coat
+	ブレスト		3	0	breast|breaststroke|brainstorming
+	ブレストストローク		0	0	breaststroke
+	ブレスレット		3	0	bracelet
+	ブレッド		3	0	bread
+	ブレンド		3	0	blend
+	ブレンドウイスキー;ブレンドウィスキー;ブレンド・ウイスキー;ブレンド・ウィスキー		0	0	blended whiskey; blended whisky
+	ブロー		3	0	blow-drying|blow; punch|brow|blow; playing an instrument (esp. in jazz)
+	ブローカー;ブローカ		3	0	broker
+	ブロークン		0	0	broken
+	ブロークンイングリッシュ;ブロークン・イングリッシュ		0	0	broken English
+	ブロークンハート;ブロークン・ハート		0	0	broken heart
+	ブローチ		3	0	brooch
+	ブロード		3	0	broadcloth
+	ブロードキャスト		0	0	broadcast
+	ブロイラー		3	0	broiler
+	ブロケード		0	0	brocade
+	ブロッカー		3	0	blocker
+	ブロッキング		0	0	blocking
+	ブロック		3	0	blocking (e.g. the way); obstructing|block (lump of something (usu. square), area of town, etc.)|block; physical record (e.g. on magnetic tape)|concrete block|blocking (from view, esp. of websites, on social media, etc.)
+	ブロックサイン;ブロック・サイン		0	0	signal; sign
+	ブロックバスター		0	0	blockbuster
+ブロック番号	ブロックばんごう		0	0	block number
+	ブロマイド		3	0	bromide|publicity photograph of a movie star, entertainer, etc.
+	ブロンズ		3	0	bronze
+	ブロンド		0	0	blonde
+	ブンド		3	0	bond
+	プリプリ;ぷりぷり;ぶりぶり		0	0	angrily; in a huff; in anger|high on marijuana|tender (to chew)
+	ブリリアントカット;ブリリアント・カット		0	0	brilliant cut
+延び延び	のびのび		0	0	being postponed; being repeatedly put off; being delayed
+延び延びになる	のびのびになる	5	0	0	to be delayed
+延べ	のべ		6	0	futures|credit (buying)|stretching|total (preceding counter, unit, etc.); aggregate; gross
+延べる;伸べる;展べる	のべる	1	0	0	to lay out (a futon); to make (bed); to spread out; to stretch|to postpone; to extend
+延べ坪数	のべつぼすう		0	0	total floor space
+延引	えんいん		0	0	delay; procrastination
+延会	えんかい		0	0	postponement (adjournment) of meeting
+延期	えんき		7	0	postponement; deferment; adjournment
+延期になる	えんきになる	5	0	0	to be postponed; to be deferred; to be delayed
+延焼	えんしょう		1	0	spread of fire
+延伸	えんしん		0	0	stretching; extension; elongation
+延髄	えんずい		0	0	medulla oblongata
+延性	えんせい		0	0	ductility; malleability
+延滞	えんたい		6	0	arrears; (being) overdue; delay (e.g. in payment); procrastination
+延着	えんちゃく		0	0	delayed arrival
+延長	えんちょう		7	0	extension; elongation; prolongation; lengthening|Enchō era (923.4.11-931.4.26)
+延年	えんねん		0	0	longevity
+延納	えんのう		1	0	deferred payment
+延命	えんめい;えんみょう		4	0	keeping alive longer; prolonging life; life extension; life-support
+演歌;艶歌	えんか		5	0	enka; traditional-style Japanese popular ballad|troubadour
+艶	つや		6	0	gloss; luster; lustre; shine|mellowness (of a voice); youthfulness (e.g. of skin)|interest; appeal; charm; color|romance; love; sexiness
+艶かしい;艶めかしい;生めかしい;媚かしい	なまめかしい	i	0	0	charming; captivating; bewitching; seductive
+艶めく	つやめく	5	0	0	(for an object) to be shiny; to be glossy|(for a woman) to be alluring; to look sexy
+艶やか;艷やか	あでやか		0	1	glamorous; charming; beguiling; bewitching
+艶事	つやごと		0	0	love affair; romance
+艶種	つやだね		0	0	love affair; love rumour; love rumor
+艶出し;つや出し	つやだし		0	0	burnishing; glazing; polishing
+艶書	えんしょ;えんじょ;えんぞ		0	0	love letter; billet-doux
+つや消し;艶消し	つやけし		0	0	frosted (glass); matted|disillusionment; letdown
+桶	おけ		6	0	bucket; pail; tub
+顎;頤;腮;顋;齶;腭	あご;がく=顎,腭;アゴ		6	0	jaw; chin|barb (of a fishhook)
+叶う;適う;敵う	かなう	5	5	0	to come true (of a wish, prayer, etc.); to be realized; to be fulfilled|to suit (e.g. a purpose); to meet (wishes, ideals, etc.); to conform to (standards, rules, etc.); to be consistent with|to match (implies competition); to rival; to bear (e.g. the heat)
+叶える;適える	かなえる	1	5	0	to grant (request, wish); to answer (prayer)|to fulfill (conditions); to meet (requirements)
+喜ぶ;悦ぶ;歓ぶ;慶ぶ;欣ぶ	よろこぶ	5	6	0	to be delighted; to be glad; to be pleased|to congratulate|to gratefully accept
+究極;窮極	きゅうきょく		7	0	ultimate; final; last; eventual
+究明	きゅうめい		7	0	investigation (esp. in academic and scientific contexts)
+究極目的;窮極目的	きゅうきょくもくてき		0	0	final aim; final end; supreme end
+競う	きそう	5	6	0	to compete; to contend; to vie; to contest
+競る;糶る	せる	5	5	0	to compete|to bid|to sell at auction
+競泳	きょうえい		4	0	competitive swimming; swimming race
+競演	きょうえん		4	0	contest (between performers); competitive performance|competition between theatres putting on the same show
+競技	きょうぎ		7	0	game; match; contest
+競技者	きょうぎしゃ		0	0	competitor; contestant; player; athlete
+競合	きょうごう		4	0	contention; competition; rivalry; quarrel
+競合者	きょうごうしゃ		0	0	competitor
+競作	きょうさく		1	0	competition for better work
+競漕	きょうそう		0	0	regatta; boat race
+競争	きょうそう		7	0	competition; contest; rivalry; race|competition (between organisms or species)
+競争関係	きょうそうかんけい		0	0	competitive relationship
+競争市場	きょうそうしじょう		0	0	competitive market
+競争売買	きょうそうばいばい		0	0	auction
+競争力	きょうそうりょく		3	0	competitiveness; competitive edge; competitive power
+競走	きょうそう		4	0	race
+競艇	きょうてい		4	0	kyōtei; boat race; hydroplane racing event and gambling sport in Japan
+競馬	けいば		7	0	horse racing
+競売	きょうばい;けいばい		4	0	auction
+競歩	きょうほ		4	0	racewalking; race walking; walking race
+競輪	けいりん;ケイリン		4	0	keirin; cycle racing event, usu. 2km with a paced start and sprint finish
+凶;兇	きょう		1	0	bad luck; bad fortune|evil; wickedness
+凶音	きょういん		0	0	bad news; news of a death
+凶荒	きょうこう		0	0	poor crops; famine
+凶歳	きょうさい		0	0	poor crop year
+凶作	きょうさく		4	0	bad harvest; poor crop
+凶事	きょうじ		0	0	calamity; misfortune
+凶宅	きょうたく		0	0	unlucky house
+凶兆	きょうちょう		0	0	evil omen
+凶党	きょうとう		0	0	gang; gangsters
+凶日	きょうじつ		0	0	unlucky day
+凶年	きょうねん		0	0	bad year; bad harvest
+凶聞	きょうぶん		0	0	bad news
+凶報	きょうほう		0	0	bad news|news of a death; death notice
+凶夢	きょうむ		0	0	inauspicious dream; bad dream
+偶さか	たまさか		0	1	coincidentally; by chance; unexpectedly; accidentally|rarely; unusually; seldom; once in a while
+偶因	ぐういん		0	0	contingent cause
+偶詠	ぐうえい		0	0	impromptu poem
+偶感	ぐうかん		0	0	random thoughts
+偶吟	ぐうぎん		0	0	impromptu poem
+偶語	ぐうご		0	0	conversation
+偶作	ぐうさく		0	0	something accidentally accomplished; two working together
+偶人	ぐうじん		0	0	puppet; doll
+偶数	ぐうすう		6	0	even number
+偶成	ぐうせい		0	0	impromptu
+偶然	ぐうぜん		6	0	coincidence; chance; accident; fortuity|by chance; unexpectedly; accidentally|contingency (philosophy)
+偶像	ぐうぞう		6	0	image; idol; statue
+偶像化	ぐうぞうか		0	0	idolization; idolisation
+偶像教	ぐうぞうきょう		0	0	idolatry
+偶像教徒的	ぐうぞうきょうとてき		0	0	idolatrous
+偶像視	ぐうぞうし		0	0	idolization; idolisation
+偶像崇拝	ぐうぞうすうはい		0	0	idolatry; idol worship
+偶像破壊	ぐうぞうはかい		0	0	iconoclasm; image breaking
+偶像礼拝	ぐうぞうれいはい		0	0	idolatry
+偶発	ぐうはつ		4	0	sudden outbreak; accidental; incidental
+偶発的	ぐうはつてき		0	0	accidental; incidental; occasional; casual
+偶有	ぐうゆう		0	0	having an accident
+偶力	ぐうりょく		0	0	couple (of forces)
+慶賀	けいが		0	0	congratulation
+慶事	けいじ		1	0	happy event; auspicious event; matter for congratulation
+慶祝	けいしゅく		1	0	congratulation|celebration
+慶弔	けいちょう		1	0	congratulations and condolences
+桂庵;慶庵;慶安	けいあん		0	0	agency for employing servants and arranging marriages (Edo period); mediator; go-between|flattery; flatterer|Keian era (1648.2.15-1652.9.18)
+件	くだん		0	1	the aforementioned; the said; (man, incident, etc.) in question; the above-mentioned|the usual
+件	けん		5	0	matter; affair; case; item|counter for (received) emails, text messages, voicemail messages, etc.|counter for accounts (on a website, email service, etc.)
+件数	けんすう		5	0	number of events (e.g. accidents, crimes, meetings, housing starts, hits on a web page)
+件名	けんめい		0	0	subject; title|subject (of an email); subject line
+ブ男;醜男	ブおとこ=ブ男;ぶおとこ=醜男;しこお=醜男		0	0	ugly man
+助ける;援ける;救ける;扶ける;佐ける;佑ける;輔ける	たすける	1	6	0	to save; to rescue|to help; to assist|to support (financially); to contribute (to); to provide aid|to facilitate; to stimulate; to promote; to contribute to
+晶化	しょうか		0	0	crystallization; crystallisation
+伸びる;延びる	のびる	1	6	0	to stretch; to extend; to lengthen; to grow (of hair, height, grass, etc.)|to straighten out; to be flattened; to become smooth|to spread (of paint, cream, etc.)|to stretch out (e.g. of a hand); to extend|to lose elasticity; to become slack; to become soggy (e.g. noodles)
+伸び率;延び率	のびりつ		5	0	growth rate; coefficient of extension
+振り	ぶり		4	1	style; manner; way|after (period of time) again (e.g. meeting again after a year); for the first time in (period of time)
+節	ぶし		0	0	characteristic way of speaking
+絶えず	たえず		5	0	constantly; always; continually; steadily
+絶える;断える	たえる	1	6	0	to die out; to peter out; to become extinct|to cease; to be stopped; to be discontinued; to be cut off
+絶え果てる;絶果てる	たえはてる	1	0	0	to be extinguished; to be exterminated; to cease completely
+絶え間なく;絶え間無く;絶間なく;絶間無く	たえまなく		5	0	incessantly; without a pause
+絶え入る;絶入る	たえいる	5	0	0	to expire
+絶やす	たやす	5	1	0	to exterminate; to eradicate; to wipe out; to put an end to|to let (fire) go out; to let die (e.g. flowers); to run out of
+絶縁	ぜつえん		4	0	breaking off relations; disconnection|insulation (esp. electrical); isolation
+絶縁抵抗	ぜつえんていこう		0	0	insulation resistance
+絶叫	ぜっきょう		1	0	scream; shriek; shout; exclamation
+絶句	ぜっく;ぜく		4	0	being lost for words; becoming speechless|jueju (Chinese quatrain with lines of either five or seven syllables)
+絶交	ぜっこう		6	0	breaking off a relationship; permanent breach of friendship; rupture
+絶好	ぜっこう		7	0	best; ideal; perfect
+絶体絶命;絶対絶命	ぜったいぜつめい		0	0	desperate situation with no escape; being driven into a corner; being cornered; last extremity
+絶対	ぜったい		7	0	definitely; absolutely; unconditionally|absolute; unconditional; unmistakable|absoluteness
+絶対アドレス	ぜったいアドレス		0	0	absolute address
+絶対位置	ぜったいいち		0	0	absolute (as opposed to relative) position
+絶対誤差	ぜったいごさ		0	0	absolute error
+絶対湿度	ぜったいしつど		0	0	absolute humidity
+絶対値	ぜったいち		0	0	absolute value
+絶対必要	ぜったいひつよう		0	0	absolutely necessary
+絶対論	ぜったいろん		0	0	absolutism (phil.)
+絶大	ぜつだい		4	0	tremendous; immense
+絶頂	ぜっちょう		4	0	top (of a mountain); summit|peak; height; zenith; climax|orgasm; climax
+絶版	ぜっぱん		1	0	out of print
+絶壁	ぜっぺき		1	0	precipice; cliff|flat head
+絶望	ぜつぼう		7	0	despair; hopelessness
+絶妙	ぜつみょう		4	0	exquisite; superb; perfect; miraculous
+絶命	ぜつめい		0	0	end of life; death; annihilation
+絶滅	ぜつめつ		5	0	extinction; extermination|eradication; stamping out; wiping out
+絶倫	ぜつりん		0	0	matchless; peerless; unequaled; unequalled
+其のまま;その儘;其の儘;其儘	そのまま;そのまんま=その儘,其の儘,其儘		5	1	without change; as is|just like; extremely similar|immediately; just after; without a pause
+其れでこそ	それでこそ		0	1	just what you'd expect from ...; that's just like (him, her, etc.); that's (exactly) why ...; that's (precisely) the reason ...
+其れでは;其れじゃ;其じゃあ	それでは=其れでは;それじゃ=其れじゃ;それじゃあ=其じゃあ		5	1	well then ...|in that situation; in which case
+其れでも	それでも		5	1	but (still); and yet; nevertheless; even so
+其れなら	それなら		5	1	if that's the case ...; if so ...; that being the case ...
+それ故;其れ故	それゆえ		0	1	therefore; for that reason; so; because of that
+其処で	そこで		5	1	so; accordingly; now; then
+ぶち壊す;打ち壊す;ブチ壊す;打ちこわす;打壊す;打ち毀す	ぶちこわす=ぶち壊す,打ち壊す,打壊す,打ち毀す;うちこわす=打ち壊す,打ちこわす,打壊す,打ち毀す;ブチこわす=ブチ壊す	5	0	0	to destroy; to crush; to break by striking; to wreck|to spoil; to ruin
+打ち噛ます	ぶちかます	5	0	1	to ram one's opponent head-first in the initial charge|to punch hard; to hit hard
+打ち砕く;ぶち砕く	うちくだく=打ち砕く;ぶちくだく	5	0	0	to smash; to crush
+打ち抜く;打抜く;打ち貫く;ぶち抜く;うち抜く	うちぬく=打ち抜く,打抜く,打ち貫く,うち抜く;ぶちぬく=打ち抜く,打抜く,ぶち抜く	5	0	0	to punch; to hit and hit; to stamp out|to pierce; to bore into; to knock down walls
+ぶっ飛ばす;打っ飛ばす	ぶっとばす	5	0	0	to knock (someone) to their feet; to knock down|to send flying; to strike; to fling; to fire|to drive away (one's sorrows, worries, etc.); to dispel|to drive at terrific speed; to barrel along
+打つ;撃つ;撲つ	ぶつ	5	5	1	to hit (a person); to strike; to beat|to deliver (a speech); to give (an address)
+ぶん殴る;打ん殴る	ぶんなぐる	5	0	0	to knock; to hit hard; to give a hard blow; to wallop
+怠ける;懶ける	なまける	1	5	0	to be idle; to slacken|to neglect (e.g. one's work)
+怠け者;なまけ者;怠けもの;懶け者	なまけもの		1	0	lazy person; lazy fellow; slothful person
+断ち切る;断切る;截ち切る;裁ち切る;絶ちきる	たちきる	5	1	0	to cut apart (cloth, paper, etc.)|to sever (ties); to break off (relationship); to overcome (habit, addiction)|to cut off (enemy's retreat); to block (road, etc.); to disconnect
+蝶	ちょう;チョウ		6	0	butterfly
+蝶鮫;鱘魚	ちょうざめ;チョウザメ		0	1	sturgeon (esp. the green sturgeon, Acipenser medirostris)
+蝶番;蝶つがい;丁番;蝶番い	ちょうつがい=蝶番,蝶つがい,蝶番い;ちょうばん=蝶番,丁番		0	0	hinge|joint (esp. an anatomical joint)
+怒鳴りつける;怒鳴り付ける;呶鳴り付ける	どなりつける	1	0	0	to shout at
+怒鳴る;呶鳴る	どなる	5	6	0	to shout (in anger); to yell
+島;嶋	しま		7	0	island|one's territory (e.g. of a sex worker, organized crime gang); one's turf
+島育ち	しまそだち		0	0	brought up on an island
+島陰	しまかげ		0	0	lee of an island; area hidden by an island
+島影	しまかげ		0	0	faint outlines of an island; vague shape of an island; silhouette of an island
+島国根性	しまぐにこんじょう		0	0	island country mentality; insular spirit; insularism; insularity
+島根	しまね		5	0	Shimane (prefecture)
+島根県	しまねけん		0	0	Shimane prefecture (Chūgoku area)
+島山	しまやま		0	0	island mountain
+島司	とうし		0	0	island governor
+島巡り	しまめぐり		0	0	island tour
+島人	とうじん		0	0	islanders
+島台	しまだい		0	0	ornament representing the Isle of Eternal Youth
+島中	しまじゅう		0	0	all over the island; throughout the island; on the island
+島庁	とうちょう		0	0	island government office
+島伝い	しまづたい		0	0	from island to island; island-hopping
+島内	とうない		4	0	on an island; on-island
+島破り	しまやぶり		0	0	escaping from an island exile
+島風	しまかぜ		0	0	island wind
+島民	とうみん		0	0	islander
+島流し	しまながし		0	0	exile; banishment
+島嶼;島しょ	とうしょ		0	0	islands
+陶器	とうき		6	0	porcelain (esp. soft-paste porcelain); china; chinaware; earthenware
+陶芸	とうげい		5	0	ceramic art; ceramics
+陶芸家	とうげいか		0	0	potter
+陶工	とうこう		1	0	potter
+陶磁	とうじ		1	0	clay
+陶磁器	とうじき		4	0	porcelain; china; chinaware; ceramics
+陶磁器店	とうじきてん		0	0	ceramic stores
+陶酔	とうすい		6	0	intoxication|being carried away by; being enraptured by
+鳶が鷹を生む	とんびがたかをうむ;とびがたかをうむ	5	0	0	to have a talented child despite being untalented oneself; for a kite to give birth to a hawk
+とび職人;鳶職人	とびしょくにん		0	0	scaffold constructor; steeplejack
+豚;豕	ぶた;ブタ		6	0	pig (Sus scrofa domesticus)|pork|fatso; fatty
+豚に真珠	ぶたにしんじゅ		0	0	(cast) pearls before swine
+豚小屋	ぶたごや		0	0	pigsty
+豚肉;ぶた肉	ぶたにく;とんにく=豚肉		6	0	pork
+ブタ箱;豚箱	ブタばこ=ブタ箱;ぶたばこ=豚箱		0	0	police cell; lockup
+這う;匍う;延う;爬う	はう	5	5	0	to creep; to crawl
+比べる;較べる;競べる	くらべる	1	7	0	to compare; to make a comparison|to compete; to vie
+甕;瓶	かめ		1	0	earthenware pot
+瓶;壜;罎	びん;ビン		7	0	bottle; jar; decanter; flagon
+瓶詰め;瓶詰;壜詰め;壜詰	びんづめ		6	0	bottling; bottled
+不意気;無意気;不粋;無粋	ぶいき		0	0	vulgar; unrefined
+不格好;不恰好;無格好	ぶかっこう;ふかっこう=不格好,不恰好		0	0	unshapely; ill-formed; misshapen|awkward; clumsy
+不間	ぶま		0	0	clumsiness; stupidity; blunder
+不器用;無器用	ぶきよう		6	0	clumsy; awkward; unskillfulness; lack of ability|tactless; awkward (e.g. socially); gauche
+不気味;無気味	ぶきみ		6	0	weird; ominous; eerie; uncanny
+不好き	ぶすき		0	0	no liking for; no interest in
+不細工	ぶさいく;ブサイク		0	0	clumsy (work)|plain (e.g. looks); ugly; homely; unattractive
+不祝儀	ぶしゅうぎ		0	0	sad occasion (esp. a funeral)
+不勢	ぶぜい		0	0	few; numerical inferiority
+不精者;無精者	ぶしょうもの		0	0	slouch; lazybones
+無精ひげ;無精髭;不精髭;不精ひげ	ぶしょうひげ		0	0	stubble; unshaven face; beard one has because one is too lazy to shave; 5-o'clock shadow
+無風流;不風流	ぶふうりゅう		0	0	unrefined; tasteless; inelegant; prosaic
+不嗜	ぶたしなみ		0	0	poor preparation
+不躾;不仕付け;無躾	ぶしつけ		0	0	ill-bred; impolite; rude; impudent
+夫人	ふじん;ぶにん;はしかし		7	0	wife; Mrs; madam
+扶持	ふち		0	0	ration; stipend; allowance
+扶助	ふじょ		6	0	aid; help; assistance; support
+扶養	ふよう		6	0	support (e.g. of one's dependents); maintenance
+扶養義務	ふようぎむ		0	0	duty to support (a person)
+扶養料	ふようりょう		0	0	alimony; spousal support; maintenance
+父母	ふぼ;ちちはは;ててはは;かぞいろは;ぶも;かぞいろ		7	0	father and mother; parents
+賦役;夫役	ふえき=賦役;ぶえき=夫役;ぶやく		0	0	slave labour; slave labor; compulsory service; forced labour
+侮	ぶ		0	0	(something) despised; (something) made light of
+侮言	ぶげん		0	0	insult
+侮辱	ぶじょく		6	0	insult; affront; slight; contempt (e.g. of court)
+侮蔑	ぶべつ		5	0	scorn; disdain; contempt; slight
+侮慢	ぶまん		0	0	contempt; insult; offense; offence
+撫育	ぶいく		0	0	care; tending
+武威	ぶい		0	0	military power
+武運	ぶうん		0	0	fortunes of war
+武家	ぶけ		1	0	samurai; warrior; military family
+武家時代	ぶけじだい		0	0	feudal period (characterized by the rule of the shogunate, 1185-1867); age of militarist government
+武家政治	ぶけせいじ		0	0	feudal government
+武家物	ぶけもの		0	0	samurai romance
+武学	ぶがく		0	0	military science
+武官	ぶかん		1	0	military or naval officer
+武漢三鎮	ぶかんさんちん		0	0	the three Wuhan Cities
+武鑑	ぶかん		0	0	book of heraldry
+武器	ぶき		7	0	weapon; arms; ordnance|weapon (something used to gain an advantage); asset
+武器庫	ぶきこ		0	0	armory; armoury; ordnance department
+武器倉	ぶきぐら		0	0	armory; armoury; arsenal
+武器貸与	ぶきたいよ		0	0	lend-lease
+武技	ぶぎ		0	0	martial arts
+武侠	ぶきょう		0	0	chivalry; gallantry; heroism
+武侠小説	ぶきょうしょうせつ		0	0	swashbuckling stories; martial arts fiction; chivalric knight novels; wuxia xiaoshuo
+武教	ぶきょう		0	0	the teachings of Bushido
+武具	ぶぐ		0	0	arms; weapons (of war); armor; armour
+武勲	ぶくん		0	0	deeds of arms
+武芸	ぶげい		0	0	martial arts
+武庫	ぶこ		0	0	armory; armoury
+武功	ぶこう		1	0	military exploits
+無骨者;武骨者	ぶこつもの		0	0	boor; rustic; country bumpkin; lout
+武士階級	ぶしかいきゅう		0	0	warrior class
+武士道	ぶしどう		1	0	Bushido; samurai code of chivalry
+武事	ぶじ		0	0	military affairs; martial arts
+武術	ぶじゅつ		1	0	martial arts; military arts|wushu; modern sport derived from traditional Chinese martial arts
+武将	ぶしょう		4	0	military commander
+武神	ぶしん		0	0	god of military arts
+武臣	ぶしん		0	0	military retainer
+武人	ぶじん		1	0	military man
+武装	ぶそう		7	0	arms; armament
+武装解除	ぶそうかいじょ		0	0	disarmament
+武装具	ぶそうぐ		0	0	accoutrements
+武装警官	ぶそうけいかん		0	0	armed police
+武装集団	ぶそうしゅうだん		0	0	armed group
+武装船	ぶそうせん		0	0	armed ship
+武装中立	ぶそうちゅうりつ		0	0	armed neutrality
+武装都市	ぶそうとし		0	0	fortified city
+武装平和	ぶそうへいわ		0	0	armed peace
+武断	ぶだん		0	0	militarism
+武断主義	ぶだんしゅぎ		0	0	militarism
+武断政治	ぶだんせいじ		0	0	military government
+武断的	ぶだんてき		0	0	militaristic
+武張る	ぶばる	5	0	0	to be soldierly; to be martial
+武道	ぶどう		5	0	martial arts; military arts; Bushido
+武徳	ぶとく		0	0	martial arts
+武備	ぶび		0	0	military preparation; armaments; defenses; defences
+武辺	ぶへん		0	0	military affairs; military people
+武弁	ぶべん		0	0	soldier
+武名	ぶめい		0	0	military fame
+武問	ぶもん		0	0	samurai's lineage
+武門	ぶもん		0	0	military family; warrior class
+武勇	ぶゆう		1	0	bravery; military prowess; valour; valor
+武勇伝	ぶゆうでん		0	0	biography of a brave fighter; heroic saga; chivalric romance|tale of one's heroism; episode of bravery; acts of violence
+武略	ぶりゃく		0	0	strategy; military tactics
+武陵桃源	ぶりょうとうげん		0	0	Utopia
+武力	ぶりょく		7	0	armed might; military power; the sword; force
+武力外交	ぶりょくがいこう		0	0	armed diplomacy
+武力行使	ぶりょくこうし		0	0	use of (military) force
+武力衝突	ぶりょくしょうとつ		0	0	military conflict; armed conflict
+武力政治	ぶりょくせいじ		0	0	power politics
+武力戦	ぶりょくせん		0	0	armed conflict
+武烈	ぶれつ		0	0	military merit
+舞楽	ぶがく		1	0	court dance and music
+舞曲	ぶきょく		1	0	musical dance; music and dancing
+舞子;舞妓	まいこ;ぶぎ=舞妓		1	0	maiko; apprentice geisha|dancing girl
+舞台	ぶたい		7	0	stage (theatre, theater)|scene or setting (e.g. of novel, play, etc.)
+舞台裏	ぶたいうら		4	0	offstage; backstage; behind the scenes
+舞踏	ぶとう		6	0	dance (esp. Western style); dancing
+舞踏会;舞踏會	ぶとうかい		0	0	ball; dance
+舞踏曲	ぶとうきょく		0	0	dance music
+舞姫	まいひめ;ぶき		1	0	female dancer; dancing girl; danseuse
+舞踊	ぶよう		5	0	dancing; dance
+葡萄	ぶどう;ブドウ;えび		6	1	grape; grapevine
+ぶどう酒;葡萄酒;ブドウ酒	ぶどうしゅ=ぶどう酒,葡萄酒;ブドウしゅ=ブドウ酒		0	0	(grape) wine
+葡萄棚	ぶどうだな		0	0	grapevine trellis
+ブドウ糖;ぶどう糖;葡萄糖	ブドウとう=ブドウ糖;ぶどうとう=ぶどう糖,葡萄糖		0	0	grape sugar; glucose; dextrose
+部	ぶ		5	0	department (in an organization); division; bureau|club|part; component; element|category|counter for copies of a newspaper or magazine
+部位	ぶい		4	0	part (esp. of the body); region; site; cut (of meat)
+部員	ぶいん		5	0	staff; member (club, society, etc.)
+部下	ぶか		7	0	subordinate person
+部外	ぶがい		1	0	outside the department
+部外者	ぶがいしゃ		0	0	outsider; someone outside of a group
+部外秘	ぶがいひ		0	0	restricted to the department
+部材	ぶざい		0	0	component; part; material; member
+部首	ぶしゅ		1	0	radical (of a kanji character)
+部数	ぶすう		5	0	number of copies; circulation
+部族	ぶぞく		5	0	tribe; clan; house
+部隊	ぶたい		5	0	force; unit; corps; squad
+部隊区分	ぶたいくぶん		0	0	task organization; task organisation
+部隊撤退	ぶたいてったい		0	0	troop withdrawal
+部長	ぶちょう		7	0	head (chief, director) of a section or department|head of a (school) club; head of a (school) team
+部内	ぶない		5	0	the staff; inside the department
+部品	ぶひん		7	0	parts; accessories; components
+部分	ぶぶん		7	0	portion; section; part
+部分集合	ぶぶんしゅうごう		0	0	subset
+部分的	ぶぶんてき		4	0	partial
+部分麻酔	ぶぶんますい		0	0	local anesthetic; local anaesthetic
+部面	ぶめん		0	0	phase; aspect; field; side
+部門	ぶもん		7	0	division (of a larger group); branch; field; class (subclass)
+部落	ぶらく		4	0	hamlet; subunit of village|burakumin area
+部落民	ぶらくみん		0	0	Burakumin (modern-day descendants of Japan's feudal outcast group)
+部類	ぶるい		1	0	class; heading; group; category
+仏	ぶつ		0	0	Buddha|Buddhism
+仏縁	ぶつえん		0	0	Buddha's providence
+仏恩	ぶつおん		0	0	grace of Buddha; indebtedness to Buddha
+仏家	ぶっけ		0	0	Buddhist priest
+仏果	ぶっか		0	0	Buddhahood; Nirvana
+仏画	ぶつが		1	0	Buddhist picture
+仏会	ぶつえ		0	0	Buddhist memorial service
+仏閣	ぶっかく		1	0	Buddhist temple
+仏学	ぶつがく		1	0	Buddhist studies; Buddhology
+仏間	ぶつま		1	0	Buddhist family chapel; altar room
+仏器	ぶっき		0	0	Buddhist altar fittings
+仏教;佛教	ぶっきょう		7	0	Buddhism
+仏教徒	ぶっきょうと		0	0	Buddhist
+仏具	ぶつぐ;ぶぐ		1	0	Buddhist ritual implements (esp. altar fittings)
+仏経	ぶっきょう		0	0	Buddhist sutras
+仏語	ぶつご		0	0	Buddhist term|teaching of the Buddha; saying of the Buddha; words of the Buddha
+仏工	ぶっこう		0	0	maker of Buddhist images and altar fittings
+仏座	ぶつざ		0	0	Buddhist image seat; temple pulpit
+仏参	ぶっさん		0	0	visit to a Buddhist temple
+仏師	ぶっし		1	0	Buddhist image maker
+仏事	ぶつじ		0	0	Buddhist memorial service
+仏寺	ぶつじ		0	0	Buddhist temple
+仏式	ぶっしき		0	0	Buddhist ritual
+仏舎利	ぶっしゃり		0	0	Buddha's ashes
+仏者	ぶっしゃ		0	0	Buddhist; Buddhist priest
+仏書	ぶっしょ		0	0	Buddhist scriptures
+仏生会	ぶっしょうえ		0	0	Buddha's birthday celebration
+仏跡	ぶっせき		0	0	place sacred to Buddhism
+仏説	ぶっせつ		0	0	Buddha's teaching
+仏前	ぶつぜん		1	0	(before a) Buddhist altar; before the Buddha|offering placed on a Buddhist altar; incense money; condolatory offering
+仏祖	ぶっそ		0	0	Founder of Buddhism
+仏僧	ぶっそう		0	0	Buddhist priest
+仏葬	ぶっそう		0	0	Buddhist funeral
+仏像;佛像	ぶつぞう		6	0	statue of Buddha; image of Buddha; Buddhist statue; Buddhist image
+仏壇	ぶつだん		4	0	Buddhist (household) altar
+仏頂尊勝	ぶちょうそんしょう		0	0	Usnisavijaya; Victorious Goddess of the Chignon
+仏頂面	ぶっちょうづら		1	0	sour look; surly face; pout
+仏典	ぶってん		1	0	Buddhist scriptures; sutras
+仏殿	ぶつでん		1	0	Buddhist temple
+仏徒	ぶっと		0	0	Buddhist
+仏塔	ぶっとう		1	0	stupa; pagoda
+仏堂	ぶつどう		0	0	Buddhist temple
+仏道	ぶつどう		0	0	Buddhism; Buddhist teachings
+仏法	ぶっぽう		1	0	Buddhist teachings; Buddhism
+仏法僧	ぶっぽうそう;ブッポウソウ		0	0	Buddha, Dharma, Sangha; The Three Jewels; Buddha, the teachings of Buddha, and the community of monks and nuns|Oriental dollarbird (Eurystomus orientalis)|roller (any bird of family Coraciidae)|Eurasian scops owl (Otus scops)
+仏名	ぶつみょう		0	0	Buddha's name|annual ceremony of reciting the names of the Buddhas
+仏滅	ぶつめつ		0	0	Buddha's death|very unlucky day (according to old almanacs)
+仏門	ぶつもん		1	0	Buddhism; priesthood
+仏力	ぶつりき		0	0	the power of Buddha
+物価	ぶっか		7	0	prices of commodities; prices (in general); cost-of-living
+物価騰貴	ぶっかとうき		0	0	price rise
+物議	ぶつぎ		4	0	public discussion; public criticism; controversy
+物件	ぶっけん		5	0	article; thing; object; property (real estate)
+物産	ぶっさん		4	0	product
+物資	ぶっし		7	0	goods; materials; commodities; resources
+物質	ぶっしつ		7	0	material; substance|matter
+物証	ぶっしょう		4	0	evidence; exhibit
+物情騒然	ぶつじょうそうぜん		0	0	unrest prevailing; turmoil reigning
+物色	ぶっしょく		1	0	looking for a particular person or thing; searching high and low; hunting for; rummaging|picking out; singling out
+物騒	ぶっそう		6	0	dangerous; unsettled; troubled; disturbed
+物損	ぶっそん		0	0	property damage (i.e. as from an accident)
+物損事故	ぶっそんじこ		0	0	traffic accident resulting in property damage
+物体	ぶったい		6	0	object; body; solid
+物的	ぶってき		4	0	material; physical
+物品	ぶっぴん		4	0	goods; articles
+物品税	ぶっぴんぜい		0	0	excise
+物憂い;もの憂い;懶い	ものうい	i	0	0	languid; weary; listless; melancholy
+物欲;物慾	ぶつよく		1	0	greed; worldly or materialistic desires
+物理	ぶつり		7	0	physics; law of nature
+物理学	ぶつりがく		5	0	physics
+物理学者	ぶつりがくしゃ		0	0	physicist
+物理的	ぶつりてき		3	0	physical
+分	ぶ		0	0	one-tenth; one percent (one-tenth of a wari); 3 mm (one-tenth of a sun); 2.4 mm (one-tenth of a mon, a traditional unit used to measure shoe sizes)|one-quarter of a ryō (obsolete unit of currency)|thickness|advantageous circumstances|one-tenth of a monme of silver
+分	ぶん		5	0	part; portion; share|amount; worth (as in "two days' worth"); enough (for)|one's means; one's place; one's lot; one's social position|one's duty; one's part|condition; state (of affairs); extent; rate (as in "at this rate")
+分院	ぶんいん		1	0	branch (of an institution); branch temple; detached building
+分営	ぶんえい		0	0	outpost; detached garrison
+分液漏斗;分液ロート;分液ろうと	ぶんえきろうと=分液漏斗,分液ろうと;ぶんえきロート=分液ロート		0	0	separatory funnel; separating funnel
+分煙	ぶんえん		0	0	separation of smoking and non-smoking areas
+分化	ぶんか		4	0	specialization; specialisation; differentiation
+分家	ぶんけ		1	0	branch family; cadet family; establishing a branch family
+分科	ぶんか		1	0	department; section; branch; course
+分科会	ぶんかかい		5	0	subcommittee; subworking group; breakout session
+分課	ぶんか		0	0	subdivision; section; branch
+分会	ぶんかい		1	0	branch; chapter
+分解	ぶんかい		6	0	disassembly; dismantling; disaggregating; analysis|factorization|decomposition; resolution|deblocking
+分解蒸溜法	ぶんかいじょうりゅうほう		0	0	cracking
+分解的	ぶんかいてき		0	0	analytical
+分解能	ぶんかいのう		0	0	resolution; resolving power
+分界	ぶんかい		0	0	demarcation
+分界線	ぶんかいせん		0	0	line of demarcation
+分外	ぶんがい		0	0	not within proper limits; excessive; unmerited; special
+分割	ぶんかつ		7	0	partition; division; separation; segmenting
+分割ウィンドウ	ぶんかつウィンドウ		0	0	split window
+分割払い	ぶんかつばらい		1	0	payment by installments; payment by instalments; hire-purchase
+分轄	ぶんかつ		0	0	separate jurisdiction
+分巻	ぶんまき		0	0	alternating-current winding
+分館	ぶんかん		0	0	annex (of a library, museum, etc.)
+分岐	ぶんき		6	0	divergence; ramification; bifurcation; branching off
+分岐駅	ぶんきえき		0	0	junction
+分岐線	ぶんきせん		0	0	branch line; spur
+分岐点	ぶんきてん		4	0	junction; crossroads; division point; parting of ways
+分教場	ぶんきょうじょう		0	0	detached classroom; small branch school
+分業	ぶんぎょう		6	0	division of labor; division of labour; specialization; specialisation
+分局	ぶんきょく		0	0	branch office; local office
+分極	ぶんきょく		0	0	polarization (light, radio waves); polarisation
+分極化	ぶんきょくか		0	0	polarization; polarisation; lining up with
+分区	ぶんく		0	0	subdistrict
+分権	ぶんけん		4	0	decentralization of authority; decentralisation of authority
+分県地図	ぶんけんちず		0	0	prefecture-by-prefecture map; atlas of Japan divided by prefecture; map of a single prefecture
+分遣	ぶんけん		0	0	detachment; detail
+分限者	ぶげんじゃ;ぶげんしゃ		0	0	rich man; man of wealth
+分光	ぶんこう		0	0	spectrum
+分光学	ぶんこうがく		0	0	spectroscopy
+分光器	ぶんこうき		0	0	spectroscope; spectrograph
+分厚い;ぶ厚い;ブ厚い;部厚い	ぶあつい=分厚い,ぶ厚い,部厚い;ブあつい=ブ厚い	i	1	0	bulky; massive; thick; heavy
+分工場	ぶんこうじょう		0	0	branch factory
+分校	ぶんこう		4	0	branch school
+分骨	ぶんこつ		0	0	part of a person's ashes
+分載	ぶんさい		0	0	publishing part by part (e.g. in a magazine)
+分際	ぶんざい		0	0	social standing
+分冊	ぶんさつ		1	0	separate volume; fascicle; fascicule
+分散	ぶんさん		7	0	dispersion; breakup; scattering; decentralization|variance|dispersion
+分散型	ぶんさんがた		0	0	distribution; dispersion
+分散処理	ぶんさんしょり		0	0	distributed processing; decentralized processing
+分散投資	ぶんさんとうし		0	0	diversified investment
+分餐	ぶんさん		0	0	distribution (of bread and wine during Communion)
+分子	ぶんし		7	0	numerator|molecule|member; element
+分子間力	ぶんしかんりょく		0	0	intermolecular forces
+分子説	ぶんしせつ		0	0	molecular theory
+分子量	ぶんしりょう		0	0	molecular weight
+分詞	ぶんし		0	0	participle
+分室	ぶんしつ		1	0	detached office; annex
+分社	ぶんしゃ		0	0	branch shrine|corporate spin-off; split-off business
+分周	ぶんしゅう		0	0	division
+分周回路	ぶんしゅうかいろ		0	0	clock division circuit
+分宿	ぶんしゅく		0	0	billeting
+分署	ぶんしょ		0	0	substation; branch office
+分掌	ぶんしょう		0	0	division of duties
+分乗	ぶんじょう		4	0	riding separately
+分譲	ぶんじょう		5	0	selling (real-estate) lots
+分譲地	ぶんじょうち		0	0	lots for sale
+分蝕	ぶんしょく		0	0	partial eclipse
+分身	ぶんしん;ぶんじん		4	0	other self; alter ego; part of oneself (in someone or something else); representation of oneself|incarnations of Buddha
+分進	ぶんしん		0	0	dividing and advancing
+分水界	ぶんすいかい		0	0	watershed; divide
+分水山脈	ぶんすいさんみゃく		0	0	watershed; divide
+分水線	ぶんすいせん		0	0	watershed; divide
+分水嶺	ぶんすいれい		1	0	watershed; divide
+分数	ぶんすう		5	0	fraction
+分析	ぶんせき		7	0	analysis
+分析化学	ぶんせきかがく		0	0	analytical chemistry
+分析試験	ぶんせきしけん		0	0	assaying
+分析表	ぶんせきひょう		0	0	analysis table
+分析学	ぶんせきがく		0	0	analytics
+分節	ぶんせつ		0	0	articulation
+分体	ぶんたい		0	0	fission
+分隊	ぶんたい		0	0	squad; team
+分担	ぶんたん		7	0	taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment; allotment
+分担額	ぶんたんがく		0	0	amount allotted; contribution
+分担金	ぶんたんきん		0	0	share of expenses; contribution
+分団	ぶんだん		0	0	branch (of a larger organization); local chapter
+分地	ぶんち		0	0	parceling out an estate
+分注	ぶんちゅう		0	0	dispensing (e.g. reagent from a pipette); dispensation
+分店	ぶんてん		0	0	branch store; branch of a firm
+分点	ぶんてん		0	0	equinoctal point; equinoctial point|division points (along lines)
+分度器	ぶんどき		0	0	protractor
+分党	ぶんとう		0	0	secession from a party
+分銅	ふんどう;ぶんどう;ふんどん		0	0	weight (for scales); counterweight
+分納	ぶんのう		0	0	installment payment or delivery; instalment payment or delivery
+分派	ぶんぱ		1	0	faction; branch; sect; denomination
+分派主義	ぶんぱしゅぎ		0	0	sectarianism; sectionalism
+分配	ぶんぱい		7	0	division; splitting; sharing; distribution
+分配金	ぶんぱいきん		0	0	dividend (on shares)
+分配者	ぶんぱいしゃ		0	0	dispenser
+分売	ぶんばい		1	0	selling separately
+分泌液	ぶんぴつえき		0	0	secretion
+分泌物	ぶんぴつぶつ;ぶんぴぶつ		0	0	secretion
+分布	ぶんぷ		6	0	distribution; allocation
+分賦	ぶんぷ		0	0	assignment; allocation
+分封	ぶんぽう		0	0	hiving off; swarming; dividing a fief
+分別	ぶんべつ		6	0	separation (e.g. of rubbish when recycling); classification; discrimination; division
+分娩;分べん	ぶんべん		1	0	childbirth; delivery; confinement
+分娩臥床	ぶんべんがしょう		0	0	lying-in bed
+分娩期	ぶんべんき		0	0	time of delivery (of a child)
+分娩作用	ぶんべんさよう		0	0	delivery; parturition
+分娩時	ぶんべんじ		0	0	time of delivery (of a child)
+分捕り品	ぶんどりひん		1	0	loot; booty; plunder
+分捕り物	ぶんどりもの		0	0	loot; booty; plunder
+分捕る	ぶんどる	5	1	0	to capture; to seize; to plunder
+分母	ぶんぼ		6	0	denominator
+分木	ぶんぎ		0	0	-ary tree
+分野	ぶんや		7	0	field; sphere; realm; division
+分与	ぶんよ		1	0	distribution; allocation; dispensation; impartation
+分与税	ぶんよぜい		0	0	tax allotment (to local government)
+分利	ぶんり		0	0	crisis (in an illness)
+分離	ぶんり		7	0	separation; partition; detachment; segregation
+分離主義者	ぶんりしゅぎしゃ		0	0	separatists; schismatics
+分立	ぶんりつ		6	0	segregation; separation; independence
+分流	ぶんりゅう		1	0	distributary; tributary; branched flow (river, current, etc.)
+分留;分溜	ぶんりゅう		0	0	fractional distillation; fractionation
+分量	ぶんりょう		6	0	amount; quantity
+分力	ぶんりょく		0	0	component of force
+分類	ぶんるい		6	0	classification; categorization; sorting
+分類学	ぶんるいがく		0	0	taxonomy; science of classification
+分類表	ぶんるいひょう		0	0	classified table; classification table
+分列	ぶんれつ		0	0	filing off (in a parade)
+分列式	ぶんれつしき		0	0	military review
+分裂	ぶんれつ		7	0	split; division; break up
+分裂性	ぶんれつせい		0	0	fissionable
+分裂物質	ぶんれつぶっしつ		0	0	fissionable materials
+分袂	ぶんべい		0	0	parting (from someone)
+文	ぶん		5	0	sentence|composition; text; writings|the literary arts (as opposed to the military arts); academia; literature|statement
+文案	ぶんあん		1	0	draft (of a document)
+文意	ぶんい		0	0	meaning of a sentence
+文化	ぶんか		7	0	culture; civilization; civilisation|Bunka era (1804.2.11-1818.4.22)
+文化の日	ぶんかのひ		0	0	Culture Day (national holiday; November 3)
+文化祭	ぶんかさい		0	0	school festival; cultural festival; annual open day school event showcasing student talent
+文化財	ぶんかざい		7	0	cultural assets; cultural property
+文化的	ぶんかてき		7	0	cultural
+文科	ぶんか		6	0	humanities; liberal arts; social science|literary course; department of literature
+文科系	ぶんかけい		0	0	liberal arts; humanities
+文学	ぶんがく		7	0	literature
+文学作品	ぶんがくさくひん		0	0	literary work
+文学史	ぶんがくし		0	0	literary history; history of literature
+文学者	ぶんがくしゃ		6	0	scholar of literature; literary person; man of letters|writer
+文学賞	ぶんがくしょう		0	0	literary prize
+文楽	ぶんらく		4	0	Japanese puppet theatre (theater); bunraku
+文官	ぶんかん		1	0	civil official
+文型	ぶんけい		0	0	sentence pattern
+文系	ぶんけい		5	0	humanities, social sciences, and fine arts; liberal arts
+文芸;文藝	ぶんげい		7	0	literature|the arts; art and literature; liberal arts
+文芸批評	ぶんげいひひょう		0	0	literary criticism; book review
+文芸復興	ぶんげいふっこう		0	0	Renaissance
+文献	ぶんけん		7	0	literature; books (reference); document
+文庫	ぶんこ		7	0	library; book collection|paperback book
+文庫化	ぶんこか		0	0	publish in paperback
+文庫本	ぶんこぼん		0	0	small-format paperback book; pocket paperback
+文語	ぶんご		6	0	written language; literary language|classical (or formal) written style based on Heian-period Japanese
+文豪	ぶんごう		1	0	literary master
+文章	ぶんしょう;もんじょう;もんぞう		7	0	writing; composition; essay; article|sentence
+文責	ぶんせき		0	0	responsibility for wording of an article
+文節	ぶんせつ		0	0	phrase; clause; basic linguistic unit in Japanese grammar
+文節数	ぶんせつすう		0	0	number of phrases
+文体	ぶんたい		6	0	literary style|form of (written) language (e.g. classical, modern)
+文壇	ぶんだん		4	0	literary world; literary circles
+文中	ぶんちゅう		4	0	in the sentence; in the text|Bunchū era (of the Southern Court) (1372.4.?-1375.5.27)
+文調	ぶんちょう		0	0	writing style
+文通	ぶんつう		6	0	correspondence; exchange of letters
+文筆	ぶんぴつ		1	0	literary art; literary activity; writing
+文法	ぶんぽう		6	0	grammar
+文法的	ぶんぽうてき		0	0	grammatical
+文房具	ぶんぼうぐ		6	0	stationery
+文脈	ぶんみゃく		6	0	context (of a passage); line of thought|context; environment; circumstances
+文民	ぶんみん		5	0	civilian
+文明	ぶんめい		7	0	civilization; civilisation; culture|Bunmei era (1469.4.28-1487.7.20)
+文明社会	ぶんめいしゃかい		0	0	civilized society; civilised society
+文面	ぶんめん		4	0	content of a letter
+文例	ぶんれい		1	0	sample sentence
+歩合	ぶあい		6	0	rate; ratio; percentage|commission; poundage; percentage
+奉行	ぶぎょう		4	0	magistrate; shogunate administrator
+宝;財;貨;寳;寶	たから		7	0	treasure
+無愛想;不愛想	ぶあいそう		1	0	unsociable; unfriendly; blunt; surly
+無遠慮;不遠慮	ぶえんりょ		0	0	rude; outspoken; presumptuous; cheeky
+無塩	むえん;ぶえん		0	0	salt free; no-salt; unsalted|raw fish; fresh fish|purity; naive person|ugly woman
+無作法;不作法	ぶさほう		1	0	ill-mannered; rude
+無事	ぶじ		7	0	safety; security; peace; quiet|safely; without incident; successfully|good health
+無事に	ぶじに		0	0	safely; without incident; without mishap; successfully|in peace; peacefully; quietly
+無事息災	ぶじそくさい		0	0	safe and healthy; health and longevity
+無人	むじん;ぶにん;むにん		7	0	unmanned; uninhabited; unattended; deserted|shorthandedness; lack of help
+無粋;不粋	ぶすい		1	0	boorish; inelegant; unpolished; unromantic
+無双	むそう;ぶそう		0	0	peerless; unparalleled; unparallelled; matchless|mowing down the enemy (in a video game)
+無難	ぶなん		6	0	safe (e.g. choice); secure; innocuous; inoffensive|acceptable; passable; satisfactory; adequate
+無礼	ぶれい		6	0	rudeness; impoliteness; discourtesy; insolence
+無礼講	ぶれいこう		0	0	no-holds-barred party; free and easy gathering
+夜鷹;蚊母鳥;怪鴟	よたか;ぶんぼちょう=蚊母鳥;ヨタカ		0	1	grey nightjar (Caprimulgus indicus)|nightjar (any bird of family Caprimulgidae); goatsucker|streetwalker; low class prostitute (Edo period)|soba vendors who walk around at night; soba sold by these vendors
+落ちぶれる;零落れる;落魄れる	おちぶれる	1	1	0	to be ruined (reduced to poverty); to fall low; to go under; to come to ruin
+零;０;〇	れい		6	0	zero; nought
+零す;溢す;翻す	こぼす	5	5	1	to spill; to drop; to shed (tears)|to grumble; to complain|to let one's feelings show
+零れる;溢れる	こぼれる	1	5	1	to spill; to fall out of; to overflow|to peek through; to become visible (although normally not)|to escape (of a smile, tear, etc.)
+零下	れいか		6	0	below zero; sub-zero
+零行列	れいぎょうれつ		0	0	zero matrix; null matrix
+零細	れいさい		4	0	insignificant; trifling; paltry; cottage (industry)
+零時	れいじ		5	0	twelve o'clock; midnight; noon
+零戦;ゼロ戦	ゼロせん;れいせん=零戦		0	0	Zero fighter plane
+零点	れいてん		1	0	zero (points, marks); no marks|zero (of a function); root|zero degrees (Celsius); freezing point
+零度	れいど		0	0	zero degrees (Celsius); freezing point|zero (on a scale)
+憮然;ぶ然	ぶぜん		0	0	disappointed; dejected; disheartened; glum|indignant; angry
+揶揄	やゆ		1	0	banter; raillery; ridicule; teasing
+揶揄う	からかう	5	5	1	to ridicule; to tease; to mock; to chaff
+蚋;蟆子;蟆	ぶゆ=蚋,蟆子;ぶよ=蚋,蟆子;ぶと;ブユ		0	1	black fly (any insect of family Simuliidae); gnat
+馬刀貝;馬蛤貝;蟶貝;マテ貝	まてがい=馬刀貝,馬蛤貝,蟶貝;マテがい=マテ貝		0	0	razor clam
+鞦韆	ぶらんこ;ブランコ		5	1	swing; trapeze
+鰤	ぶり;ブリ		0	1	Japanese amberjack (species of yellowtail, Seriola quinqueradiata)
+ぶりっ子;振りっ子;鰤っ子;鰤子	ぶりっこ;ブリッコ		0	0	woman or girl who acts cute by playing innocent and helpless
+鱶	ふか;フカ		0	1	(large) shark
+醜女	しゅうじょ;しこめ;ぶおんな		5	0	homely woman; plain-looking woman|female demon
+打ちのめす	うちのめす;ぶちのめす	5	1	0	to knock down; to beat (someone) up|to injure (someone) so badly they cannot recover (esp. emotionally); to overwhelm (with mental anguish, etc.)
+島国	しまぐに;とうごく		4	0	island country
+斑;駁;駮	ぶち;はん=斑;ふ=斑;ふち		0	1	spots; speckles; mottles
+不器用者	ぶきようもの		0	0	bungler
+不器量;不縹緻	ふきりょう;ぶきりょう		0	0	ugliness; homeliness|lack of ability; incompetence
+不用心;無用心	ふようじん=不用心;ぶようじん		0	0	insecurity; carelessness
+武士;武夫	ぶし=武士;ぶふ=武夫;もののふ=武士		6	0	warrior; samurai
+武士気質	ぶしかたぎ;ぶしきしつ		0	0	samurai spirit
+仏心	ぶっしん		0	0	Buddha's heart; Buddha's mercy
+仏性	ぶっしょう		0	0	Buddha-nature
+仏陀	ぶっだ;ぶつだ;ブッダ		0	0	Buddha
+仏刹	ぶっさつ;ぶっせつ		0	0	Buddhist temple
+分限	ぶげん;ぶんげん		0	0	social standing; wealth
+分泌	ぶんぴつ;ぶんぴ		6	0	secretion
+分明	ふんみょう;ぶんみょう;ぶんめい		0	0	clearness; clear understanding
+文書	ぶんしょ;もんじょ;ぶんじょ		7	0	document; writing; letter; papers|document addressed to someone
+痣;黶	あざ;アザ		5	1	birthmark; nevus|bruise
+延々;延延;蜿蜒;蜿蜿;蜿々	えんえん		4	0	forever; endlessly; on and on|meandering; wandering; winding; sinuous
+蚊帳;蚊屋	かや;かちょう=蚊帳;ぶんちょう=蚊帳		6	0	mosquito net
+凶悪;兇悪	きょうあく		4	0	atrocious; fiendish; brutal; villainous
+凶漢;兇漢	きょうかん		0	0	villain; outlaw; assassin
+凶器;兇器	きょうき		4	0	dangerous weapon; lethal weapon; deadly weapon; murder weapon
+凶具;兇具	きょうぐ		0	0	dangerous weapon
+凶行;兇行	きょうこう		0	0	violence; murder; crime
+凶手;兇手	きょうしゅ		0	0	assassin
+凶状;兇状	きょうじょう		0	0	crime; offense; offence
+凶状持ち;兇状持ち	きょうじょうもち		0	0	person with a criminal record; violent criminal
+凶刃;兇刃	きょうじん		0	0	assassin's dagger
+凶賊;兇賊	きょうぞく		0	0	villain
+凶弾;兇弾	きょうだん		1	0	assassin's bullet
+凶徒;兇徒	きょうと		0	0	outlaw; rebel; rioter
+凶変;兇変	きょうへん		0	0	catastrophe; assassination; calamity; disaster
+凶暴;兇暴	きょうぼう		1	0	ferocious; brutal; atrocious; savage
+凶猛;兇猛;梟猛	きょうもう		0	0	fierce
+凶類;兇類	きょうるい		0	0	wicked gang
+極める;究める;窮める	きわめる	1	6	0	to carry to extremes; to go to the end of something|to investigate thoroughly; to master
+決起;蹶起	けっき		4	0	rising to action; standing up against; jumping to one's feet
+島々;島島;島じま	しまじま		4	0	islands
+夫れ夫れ;其れ其れ;夫々;夫夫;其々;其其	それぞれ		5	1	each; respectively
+断つ;絶つ;斷つ	たつ	5	6	0	to sever; to cut off|to suppress; to eradicate; to exterminate|to abstain (from); to give up
+偶々;偶偶;偶;適	たまたま		5	1	occasionally; once in a while; seldom|casually; unexpectedly; accidentally; by chance
+蝶々;蝶蝶	ちょうちょう;ちょうちょ;チョウチョウ;チョウチョ		6	0	butterfly
+艶々;艶艶	つやつや;ツヤツヤ		5	1	glossy; bright; slick
+島主;島守	とうしゅ;しまもり=島守		0	0	island chief
+どなり立てる;怒鳴り立てる;呶鳴り立てる	どなりたてる	1	0	0	to stand and shout
+伸ばす;延ばす	のばす	5	6	0	to grow long (e.g. hair, nails)|to lengthen; to extend; to stretch|to reach out; to hold out|to straighten; to smooth out|to spread evenly (dough, cream, etc.)
+伸び;延び	のび;ノビ		7	0	growth; development|stretching (one's body, e.g. when waking up)|(ability to) spread (of paint, cream, etc.)|elongation; extension; carry (e.g. of sound); sustain
+延べ板;延板	のべいた		0	0	hammered-out plates
+延べ金;延金	のべがね		0	0	sheet metal; dagger; sword
+延べ人員;延人員	のべじんいん		0	0	total number of man-days|total number of people (personnel, passengers, etc.)
+延べ坪;延坪	のべつぼ		0	0	total floor space (incl. all floors)
+延べ日数;延日数;のべ日数	のべにっすう		0	0	total days
+延べ払い;延払い	のべばらい		0	0	deferred payment
+延べ棒;延棒	のべぼう		0	0	(metal) bar|(wooden) rolling pin
+無様;不様	ぶざま		0	0	unshapely; unsightly; clumsy; unpresentable
+部署;部所	ぶしょ		4	0	one's post; one's station; department; bureau
+無精;不精	ぶしょう		6	0	indolence; laziness; sloth
+不調法;無調法	ぶちょうほう		0	0	impoliteness; carelessness; misconduct; clumsiness
+ぶっ殺す;打っ殺す;打殺す	ぶっころす	5	0	0	to beat to death; to kill
+併呑;并呑;併吞	へいどん		0	0	annexation; merger; swallowing up
+喜び;歓び;慶び;悦び	よろこび		7	0	joy; delight; rapture; pleasure
+絶対に	ぜったいに		5	0	absolutely; unconditionally; never (with neg. verb)
+	ブラシ;ブラッシュ;ブラッシ;ブラシュ		5	0	brush|brushy|blush
+その物;其の物	そのもの		5	1	the very thing; itself
+それと無く;其れと無く;其れとなく	それとなく		0	1	indirectly; obliquely
+艶姿;あで姿	あですがた;えんし=艶姿		0	0	charming figure; alluring figure
+艶	えん		0	0	charming; fascinating; voluptuous
+闊達;豁達;濶達	かったつ;かつだつ		1	0	openhearted; frank; broad-minded
+物故	ぶっこ		1	0	death (of a person)
+補任	ほにん;ぶにん;ふにん		0	0	appointment to office
+闊歩;濶歩	かっぽ		0	0	striding; swaggering; strutting|lording it over others; acting as though one owns the place; throwing one's weight around
+絶息	ぜっそく		0	0	expiry; dying; death
+究竟	くっきょう;きゅうきょう		0	0	after all; in the end; finally|excellent; superb; handy; appropriate|robust; brawny; muscular; strong
+絶佳	ぜっか		0	0	superb (view, landscape)
+絶世	ぜっせい		0	0	peerless; matchless; unrivaled; unrivalled
+婆羅門	ばらもん;バラモン;ブラーマン		0	1	Brahman (priest of Hinduism, members of the highest caste)|Brahmanism; priest of Brahmanism
+分が悪い	ぶがわるい	i	0	0	at a disadvantage; in an unfavourable position; having poor prospects; standing little chance
+部会	ぶかい		5	0	section meeting
+部活	ぶかつ		3	0	club activities; extracurricular activities
+誣告	ぶこく		0	0	false accusation; slander; calumny
+部局	ぶきょく		4	0	department; bureau; section; part
+文武	ぶんぶ		1	0	literary and military arts; the pen and the sword
+文鎮	ぶんちん		0	0	paperweight
+文化交流	ぶんかこうりゅう		0	0	cultural exchange
+分遣隊	ぶんけんたい		0	0	detachment
+文教	ぶんきょう		4	0	education; culture
+文教の府	ぶんきょうのふ		0	0	fountainhead of culture; Ministry of Education
+分筆	ぶんぴつ		0	0	subdivision of a lot
+文筆業	ぶんぴつぎょう		0	0	literary profession; writing
+文質彬彬	ぶんしつひんぴん		0	0	refined; handsome and solid in character
+無頼漢	ぶらいかん;ならずもの		0	0	ruffian; villain; scoundrel
+ブロック塀	ブロックべい		0	0	concrete-block wall
+物象	ぶっしょう		0	0	object; natural phenomenon; science of inanimate nature
+物情	ぶつじょう		0	0	public feeling; state of things
+部属	ぶぞく		0	0	assign to sections; division
+艶美;婉美	えんび		0	0	beauty; charm
+艶聞	えんぶん		0	0	rumour of a love affair; talk of a romance
+延発	えんぱつ		0	0	postponement of departure; delayed departure
+扶育	ふいく		0	0	bringing up (children)
+豊饒;豊穰	ほうじょう;ほうにょう;ぶにょう;ふにょう		1	0	fertile; productive; fruitful
+その場逃れ;其の場逃れ	そのばのがれ		0	0	makeshift; stopgap
+錻力;鉄葉;錻	ブリキ		3	1	tin plate
+物流	ぶつりゅう		5	0	physical distribution; distribution of goods; logistics
+其れまで;それ迄;其れ迄;其迄	それまで		0	1	until then; till then; up to that time|to that extent|the end of it; all there is to it
+文旦;文橙	ぶんたん=文旦;ぼんたん;ブンタン;ボンタン		0	1	pomelo (Citrus maxima); shaddock
+競い合う;競いあう	きそいあう	5	1	0	to compete with; to vie for
+競り合い;競合い	せりあい		4	0	competition
+競り合う;競合う	せりあう	5	5	0	to struggle for; to compete with; to vie with
+競走馬	きょうそうば		4	0	racehorse
+競馬場	けいばじょう		5	0	racecourse; race track
+	ぶきっちょ		0	0	awkward
+打っ欠く	ぶっかく	5	0	1	to break into pieces; to chip off
+ぶっ掛ける;打っ掛ける;打っかける	ぶっかける	1	0	1	to dash (e.g. liquid on someone's face); to slosh; to splash; to souse
+ぶなの木;椈の木;橅の木	ぶなのき		0	0	Japanese beech (Fagus crenata); Siebold's beech
+鞭;笞;韃;策	むち;ぶち=鞭;ムチ		0	0	whip; lash; scourge|stick; cane; rod; pointer
+偶に;適に	たまに		5	1	occasionally; once in a while; now and then; rarely
+舞台装置	ぶたいそうち		1	0	stage setting
+歩留まり;歩留り;歩留;歩止まり;歩止り	ぶどまり		1	0	yield; yield rate
+零敗	れいはい		1	0	going undefeated; losing without scoring a point; whitewash; being shut out
+零落	れいらく		0	0	falling into straitened circumstances; downfall; ruin
+	ブレス		0	0	breath; breathing|bless|bracelet
+その場限り;其の場限り	そのばかぎり		0	0	temporary; ad hoc
+賦払い	ぶばらい		0	0	payment on an installment system; payment on an instalment system; easy payment plan
+陶冶	とうや		0	0	training; education; cultivation|making pottery and casting metal
+絶海	ぜっかい		0	0	distant seas
+絶食	ぜっしょく		0	0	fasting
+絶島	ぜっとう		0	0	lonely (isolated) island
+絶唱	ぜっしょう		1	0	superb poem or song
+絶景	ぜっけい		0	0	superb view; picturesque scenery
+絶無	ぜつむ		0	0	nothing; nil; naught; nought
+絶え間;絶えま	たえま		1	0	interval; break; pause; intermission|gap (e.g. in the clouds); rift; cleft
+物忌み;物忌	ものいみ;ものいまい=物忌;ぶっき=物忌		0	0	fasting; abstinence; confinement to one's house on an unlucky day
+文学士	ぶんがくし		0	0	Bachelor of Arts; BA; B.A.
+文学部	ぶんがくぶ		0	0	department (faculty) of literature
+文治	ぶんち;ぶんじ		1	0	civil administration|Bunji era (1185.8.14-1190.4.11)
+文相	ぶんしょう		5	0	Minister of Education, Science and Culture
+文藻	ぶんそう		0	0	literary talent
+	ブラームス		0	0	Brahms
+文治主義	ぶんじしゅぎ;ぶんちしゅぎ		0	0	governing by law and reason rather than by military force
+紊乱;びん乱	びんらん;ぶんらん=紊乱		0	0	disorder; confusion; disturbance (of order, peace, etc.); corruption (e.g. of public morals)
+無沙汰;不沙汰	ぶさた		0	0	not writing or contacting for a while; neglecting to write (call, visit, etc.); failing to write (call, visit, etc.); long silence
+無音	ぶいん		0	0	long silence; not making contact for a long time
+無骨;武骨	ぶこつ		1	0	boorish; unrefined; rustic; uncouth
+無聊	ぶりょう		0	0	boredom; ennui
+無道	むどう;ぶどう;ぶとう		0	0	inhuman; immoral; unreasonable; outrageous
+無勢	ぶぜい;むぜい;ぶせい		1	0	numerical inferiority; being outnumbered
+無頼	ぶらい;むらい		1	0	villainous; rascally; knavish
+蕪辞	ぶじ		0	0	coarse speech or writing; humble reference to one's own words
+蕪雑	ぶざつ		0	0	unpolished; unrefined
+舞台中継	ぶたいちゅうけい		0	0	televised broadcast of a stage performance
+舞台生活	ぶたいせいかつ		0	0	stage career
+舞台衣装	ぶたいいしょう		0	0	(theatrical) costumes
+舞台芸術	ぶたいげいじゅつ		0	0	performing arts
+舞台効果	ぶたいこうか		0	0	stage effects
+舞台係り	ぶたいがかり		0	0	stagehand
+舞台度胸	ぶたいどきょう		0	0	on-stage composure
+舞台負け	ぶたいまけ		0	0	stage fright
+舞台俳優	ぶたいはいゆう		0	0	stage actor; stage actress
+舞台開き	ぶたいびらき		0	0	formal opening of a new theater (theatre)
+舞台道具	ぶたいどうぐ		0	0	set piece
+舞台照明	ぶたいしょうめい		0	0	stage lighting
+舞台劇	ぶたいげき		1	0	stage play
+舞台監督	ぶたいかんとく		1	0	stage director
+舞台稽古	ぶたいげいこ		0	0	dress rehearsal
+舞踊劇	ぶようげき		0	0	dance drama
+舞踏室	ぶとうしつ		0	0	ball room; dance room
+舞踏服	ぶとうふく		0	0	ball dress; dancing clothes
+舞踏病	ぶとうびょう		0	0	chorea; St. Vitus's dance
+舞踏靴	ぶとうぐつ		0	0	dancing shoes
+舞踏教師	ぶとうきょうし		0	0	dance instructor
+武力干渉	ぶりょくかんしょう		0	0	armed intervention
+武家屋敷	ぶけやしき		0	0	samurai residence
+武家政権	ぶけせいけん		0	0	samurai government
+武装蜂起	ぶそうほうき		0	0	armed uprising
+凶悪犯罪	きょうあくはんざい		0	0	atrocious crime; heinous crime
+慶兆	けいちょう		0	0	sign of happiness; good omen
+慶福	けいふく		0	0	happy event; happiness
+分子式	ぶんししき		0	0	molecular formula
+分光分析	ぶんこうぶんせき		0	0	spectroscopic analysis
+分析心理学	ぶんせきしんりがく		0	0	analytical psychology
+分相応	ぶんそうおう		0	0	within one's means
+分脈	ぶんみゃく		0	0	branch; offshoot; tributary; fork
+分割統治	ぶんかつとうち		0	0	divide and rule; divide and conquer
+分数式	ぶんすうしき		0	0	fractional expression
+分離課税	ぶんりかぜい		0	0	separate taxation
+分類目録	ぶんるいもくろく		0	0	classified catalog; classified catalogue
+分類法	ぶんるいほう		0	0	classification system; classification method
+分蘖;分けつ;分げつ;分糵	ぶんけつ=分蘖,分けつ,分糵;ぶんげつ=分蘖,分げつ,分糵		0	0	tiller; offshoot
+扶助料	ふじょりょう		0	0	aid or relief allowance; subsidy
+扶持米	ふちまい		0	0	stipend in rice
+扶桑	ふそう		1	0	land east of China; Japan
+扶植	ふしょく		0	0	implantation|support; establishment
+扶養者	ふようしゃ		0	0	supporter; breadwinner
+扶養家族	ふようかぞく		0	0	one's dependents
+扶養控除	ふようこうじょ		0	0	tax exemption for dependents
+扶翼	ふよく		0	0	help; aid; support; assistance
+歩引き;分引き	ぶびき		0	0	discount
+歩合制	ぶあいせい		0	0	commission system
+歩合算	ぶあいざん		0	0	percentage calculation
+偶蹄類	ぐうているい		0	0	artiodactyls; even-toed ungulates
+豚草	ぶたくさ;ブタクサ		0	1	ragweed (Ambrosia artemisiifolia)
+陶土	とうど		0	0	potter's clay; kaolin; kaoline
+陶酔境	とうすいきょう		0	0	intoxication (by liquor, music, etc.); rapture; fascination
+陶然	とうぜん		0	0	intoxicated (by liquor or music); entranced; enraptured
+陶製	とうせい		0	0	ceramics
+陶器商	とうきしょう		0	0	crockery dealer; china shop
+絶交状	ぜっこうじょう		0	0	letter breaking off relations; Dear John letter
+絶対主義	ぜったいしゅぎ		0	0	absolutism
+絶対主義者	ぜったいしゅぎしゃ		0	0	an absolutist
+絶対多数	ぜったいたすう		1	0	absolute majority
+絶対的	ぜったいてき		4	0	absolute
+絶対者	ぜったいしゃ		0	0	the Absolute
+絶対音感	ぜったいおんかん		0	0	absolute pitch; perfect pitch
+絶対温度	ぜったいおんど		1	0	absolute temperature; measure of temperature from absolute zero (-273C)
+絶対量	ぜったいりょう		1	0	absolute amount; absolute quantity
+絶対評価	ぜったいひょうか		0	0	evaluation on an absolute scale
+絶対零度	ぜったいれいど		0	0	absolute zero
+絶品	ぜっぴん		1	0	superb piece of work; masterpiece; exquisite item; perfection
+絶後	ぜつご		0	0	(of a kind) never to be seen again
+絶倒	ぜっとう		0	0	extreme excitement; sidesplitting laughter
+絶家	ぜっけ		0	0	extinct family
+絶望的	ぜつぼうてき		0	0	desperate; hopeless
+絶勝	ぜっしょう		0	0	splendor; splendour; superb view
+絶え絶え	たえだえ		0	0	feeble; faint
+絶筆	ぜっぴつ		1	0	one's last writing; ceasing to write
+絶縁体	ぜつえんたい		0	0	insulator
+絶縁線	ぜつえんせん		0	0	insulated wire
+絶賛;絶讃	ぜっさん		1	0	high praise; great admiration; rave reviews
+物心	ぶっしん		0	0	matter and mind
+物件費	ぶっけんひ		0	0	cost of equipment
+物価水準	ぶっかすいじゅん		0	0	price level
+物価変動	ぶっかへんどう		0	0	price fluctuation
+物価指数	ぶっかしすう		4	0	a price index
+物価統制	ぶっかとうせい		0	0	price control
+物々交換;物物交換	ぶつぶつこうかん		0	0	bartering
+物的流通	ぶつてきりゅうつう		0	0	physical distribution
+物的証拠	ぶってきしょうこ		0	0	material or physical evidence
+物的損害	ぶってきそんがい		0	0	physical damage
+物的資源	ぶつてきしげん		0	0	material resources
+物性	ぶっせい		1	0	physical properties; properties of matter; physicality
+物故者	ぶっこしゃ		0	0	dead person; the deceased
+物臭;懶	ものぐさ		0	0	laziness; lazy person
+物納	ぶつのう		1	0	payment in kind
+物納税	ぶつのうぜい		0	0	a tax in kind
+物理化学	ぶつりかがく		0	0	physical chemistry
+物理療法	ぶつりりょうほう		0	0	physiotherapy; physical therapy
+物量	ぶつりょう		1	0	amount of material resources
+物税	ぶつぜい		0	0	tax on goods and personal possessions
+物権	ぶっけん		0	0	(legal terminology) real rights
+物質文明	ぶっしつぶんめい		0	0	material civilization; material civilisation
+物質主義	ぶっしつしゅぎ		0	0	materialism
+物質主義者	ぶっしつしゅぎしゃ		0	0	a materialist
+物質名詞	ぶっしつめいし		0	0	material noun
+物質的	ぶっしつてき		4	0	material; physical
+文人	ぶんじん		1	0	person of letters; literary person
+文人画	ぶんじんが		0	0	style of Southern Chinese painting
+文才	ぶんさい		0	0	literary talent
+文士	ぶんし		1	0	man of letters; literary man
+文化人	ぶんかじん		4	0	person of culture; cultured person
+文化人類学	ぶんかじんるいがく		0	0	cultural anthropology
+文化大革命	ぶんかだいかくめい		0	0	(China's) Cultural Revolution (1966-76)
+文化史	ぶんかし		0	0	cultural history
+文化功労者	ぶんかこうろうしゃ		0	0	person who has made outstanding cultural contributions
+文化地理学	ぶんかちりがく		0	0	cultural geography
+文化庁	ぶんかちょう		5	0	(Japanese) Agency for Cultural Affairs
+文化国家	ぶんかこっか		0	0	country with a high level of culture
+文化映画	ぶんかえいが		1	0	cultural film
+文化圏	ぶんかけん		0	0	cultural sphere
+文化勲章	ぶんかくんしょう		4	0	Order of Culture; Order of Cultural Merit
+文民統制	ぶんみんとうせい		0	0	civilian control (of the military)
+文末	ぶんまつ		0	0	end of a sentence
+文名	ぶんめい		0	0	literary fame
+文体論	ぶんたいろん		0	0	stylistics
+文芸学	ぶんげいがく		0	0	study or science of literature; a liberal arts department
+文芸欄	ぶんげいらん		0	0	literary (and the arts) column
+文学的	ぶんがくてき		1	0	literary
+文学界	ぶんがくかい		0	0	the literary world; literary circles
+文学博士	ぶんがくはくし		0	0	Doctor of Literature
+文学論	ぶんがくろん		0	0	literary criticism or theory
+文事	ぶんじ		0	0	literary matters
+文典	ぶんてん		1	0	grammar
+文明国	ぶんめいこく		0	0	civilized nation; civilised nation
+文明開化	ぶんめいかいか		1	0	civilization and enlightenment; Japan's Westernization movement during the Meiji era (Westernisation)
+文物	ぶんぶつ		1	0	(the products of) culture or civilization (civilisation)
+文房具屋	ぶんぼうぐや		0	0	stationery shop; a stationer
+文武両道	ぶんぶりょうどう		0	0	being accomplished in both the literary and military arts|doing well in both school and sports
+文政	ぶんせい		0	0	educational policies or administration|Bunsei era (1818.4.22-1830.12.10)
+文弱	ぶんじゃく		0	0	(enervating) attraction to books or learning
+文書偽造	ぶんしょぎぞう		0	0	forgery of documents
+文教地区	ぶんきょうちく		0	0	school zone
+文理	ぶんり		1	0	literature and science; context; (line of) reasoning
+文章語	ぶんしょうご		0	0	word used mainly in writing; literary language
+文章論	ぶんしょうろん		0	0	syntax
+文鳥	ぶんちょう		0	0	Java sparrow; Java rice finch (Lonchura oryzivora, Padda oryzivora)
+文筆家	ぶんぴつか		0	0	writer; author; literary person; one who lives from writing
+文集	ぶんしゅう		1	0	anthology
+文運	ぶんうん		0	0	cultural progress; advance of the arts
+文勢	ぶんせい		0	0	force of a literary style
+文献学	ぶんけんがく		0	0	philology
+文飾	ぶんしょく		0	0	literary embellishments
+文雅	ぶんが		0	0	elegant or refined style
+文語文	ぶんごぶん		0	0	text written in literary style
+文語体	ぶんごたい		0	0	literary style; classical style
+文範	ぶんぱん		0	0	model composition
+文選	ぶんせん		0	0	type picking|anthology; selection of literary works
+文選工	ぶんせんこう		0	0	type picker
+文題	ぶんだい		0	0	subject; theme
+奉行所	ぶぎょうしょ		0	0	magistrate's office
+鳶口;とび口;トビ口	とびぐち=鳶口,とび口;トビぐち=トビ口;トビグチ		0	0	fire hook; firefighter's hook
+鳶色;とび色	とびいろ		0	0	reddish brown
+とび職;鳶職	とびしょく		0	0	construction worker (who works at heights); scaffolding builder|firefighter (Edo period)
+部分け	ぶわけ		0	0	classification
+部分品	ぶぶんひん		0	0	part; parts
+部分食	ぶぶんしょく		0	0	partial eclipse
+部将	ぶしょう		0	0	commanding officer
+部隊長	ぶたいちょう		0	0	commanding officer
+延べ払い輸出	のべばらいゆしゅつ		0	0	exporting on a deferred-payment basis
+延寿	えんじゅ		0	0	longevity; prolongation of life
+延長戦	えんちょうせん		0	0	extended game; overtime; extra innings (baseball)
+延べ紙;延紙	のべがみ		0	0	high-quality Edo-period tissue paper (21 cm by 27 cm)
+延滞利子	えんたいりし		0	0	interest in arrears
+延滞利息	えんたいりそく		0	0	default interest
+延滞金	えんたいきん		0	0	arrears; late fee; delinquent account charge
+延滞税	えんたいぜい		0	0	taxes in arrears; delinquent tax; overdue tax
+零細企業	れいさいきぎょう		0	0	small business; micro-enterprise; microenterprise
+零細農	れいさいのう		0	0	subsistence farming
+艶出し加工	つやだしかこう		0	0	polishing process; glazing process
+艶物	つやもの		0	0	love story
+艶笑	えんしょう		0	0	seductive smile|erotic humor
+艶笑小話	えんしょうこばなし		0	0	amorous anecdote
+艶然;嫣然	えんぜん		0	0	sweetly smiling; like the smiling of a beauty; gracious
+艶福	えんぷく		0	0	success in love
+艶福家	えんぷくか		0	0	ladies' man
+艶麗	えんれい		0	0	dazzling (beauty)
+競り市;競市;糶り市;糶市	せりいち		0	0	auction market
+競合脱線	きょうごうだっせん		0	0	train derailment due to a concurrence of causes
+競争心	きょうそうしん		0	0	competitive spirit
+競争者	きょうそうしゃ		0	0	competitor; rival
+競争価格	きょうそうかかく		0	0	competitive price
+競争相手	きょうそうあいて		0	0	competitor; rival
+競い肌	きおいはだ		0	0	manliness; gallantry
+競技会	きょうぎかい		0	0	athletic meet
+競技場	きょうぎじょう		3	0	field; sports stadium; arena
+競り売り;競売り	せりうり		0	0	auctioning; selling at an auction
+競売人	きょうばいにん		0	0	auctioneer
+競映	きょうえい		0	0	competitive showing of films
+競馬馬;競馬々	けいばうま		0	0	racehorse
+縞物;島物	しまもの		0	0	striped cloth
+聞知	ぶんち		0	0	learn of
+蝶貝	ちょうがい		0	0	silver-lipped pearl oyster (Pinctada maxima); golden-lipped pearl oyster; white-lipped pearl oyster
+蝶結び	ちょうむすび		0	0	bow; bowknot
+ぶどう色;葡萄色	ぶどういろ		0	0	dark purple; grape (colour)
+葡萄状球菌	ぶどうじょうきゅうきん		0	0	staphylococcus
+ブドウ畑;ぶどう畑;葡萄畑	ブドウばたけ=ブドウ畑;ぶどうばたけ=ぶどう畑,葡萄畑		0	0	vineyard; vinery; grape plantation
+ぶどう園;葡萄園;ブドウ園	ぶどうえん=ぶどう園,葡萄園;ブドウえん=ブドウ園		0	0	vineyard
+怒鳴り込む;呶鳴り込む	どなりこむ	5	4	0	to storm in with a yell
+打ち割る	うちわる;ぶちわる	5	0	0	to split (by striking)|to disclose
+競り上げる;競上げる	せりあげる	1	0	0	to bid up the price of
+競り勝つ;競勝つ	せりかつ	5	0	0	to win after tough bidding
+競り落とす;競り落す	せりおとす	5	0	0	to knock down the price of|to make a successful bid (for an article); to buy at auction
+艶っぽい	つやっぽい	i	0	0	romantic; spicy; coquettish
+艶容	えんよう		0	0	charming look; fascinating figure
+窮理;究理	きゅうり		0	0	study of natural laws|branch of neo-Confusianist scholarship
+競翔	きょうしょう		0	0	flying race (between pigeons)
+凶事の兆し	きょうじのきざし		0	0	omen of disaster
+凶弾に倒れる;凶弾に斃れる	きょうだんにたおれる	1	0	0	to be shot to death by an assassin
+競輪場	けいりんじょう		0	0	cycle racing track, esp. for keirin (course)
+蹶然	けつぜん		0	0	with a spring; with alacrity; resolutely
+晶光	しょうこう		0	0	brilliant light
+晶子	しょうし		0	0	crystallite
+その儀;其の儀	そのぎ		0	0	that matter; those matters
+扶け起こす	たすけおこす	5	0	0	to help a person to his (her) feet
+陶の人形	とうのにんぎょう		0	0	ceramic figurine
+延べ時間	のべじかん		0	0	total man-hours; total hours
+延縄漁	はえなわりょう		0	0	longline fishing
+瓶に詰める	びんにつめる	1	0	0	to fill a bottle
+瓶の栓	びんのせん		0	0	bottle stopper
+分が薄い	ぶがうすい		0	0	thin
+舞楽面	ぶがくめん		0	0	mask worn by a bugaku dancer
+武士道の華	ぶしどうのはな		0	0	flower of chivalry (Bushido)
+武士の鑑	ぶしのかがみ		0	0	paragon of knighthood
+舞台に掛ける;舞台にかける	ぶたいにかける	1	0	0	to put on stage
+部長閲	ぶちょうえつ		0	0	revised by section chief
+物価高	ぶっかだか		0	0	high prices of commodities
+仏教を広める	ぶっきょうをひろめる	1	0	0	to propagate Buddhism
+物議を醸す	ぶつぎをかもす	5	0	0	to arouse criticism; to provoke; to cause a controversy; to give rise to hostile comment
+仏像二座	ぶつぞうにざ		0	0	two images of Buddha
+仏像二体	ぶつぞうにたい		0	0	two images of Buddha
+物療	ぶつりょう		0	0	physical treatment; physiotherapy
+舞蹈	ぶとう		0	0	dancing
+ぶどう狩り;ブドウ狩り;葡萄狩り	ぶどうがり=ぶどう狩り,葡萄狩り;ブドウがり=ブドウ狩り		0	0	grape picking
+文苑	ぶんえん		0	0	anthology; literary world; collection of literary masterpieces
+無頼の徒	ぶらいのと		0	0	gang of rowdies
+文革	ぶんかく		0	0	(China's) Cultural Revolution (1966-76)
+文化事業部	ぶんかじぎょうぶ		0	0	Cultural Affairs Department
+文学の味	ぶんがくのあじ		0	0	the pleasures of literature
+文語調	ぶんごちょう		0	0	flavor of literary style; flavour of literary style
+文士の卵	ぶんしのたまご		0	0	hatching writer
+文士連	ぶんしれん		0	0	the literary set
+分相機	ぶんそうき		0	0	phase splitter
+分に過ぎた;分にすぎた	ぶんにすぎた		0	0	above one's means (station); undue
+文博	ぶんはく		1	0	doctor of literature
+文明館	ぶんめいかん		0	0	the Bunmeikan Theater
+文を組み立てる	ぶんをくみたてる	1	0	0	to construct a sentence
+文を以て立つ	ぶんをもってたつ	5	0	0	to live by the pen
+瑶緘	ようかん		0	0	your letter
+瑶顔	ようがん		0	0	beautiful face; exquisite countenance
+瑶台	ようだい		0	0	fairyland; beautiful building ornamented with gems
+瑶池	ようち		0	0	beautiful pond; place where immortals live
+零露	れいろ		0	0	dripping dew
+分散補償量計算シート	ぶんさんほしょうりょうけいさんシート		0	0	dispersion compensation calculation sheet
+絶叫マシン;絶叫マシーン	ぜっきょうマシン=絶叫マシン;ぜっきょうマシーン=絶叫マシーン		0	0	thrill ride (at an amusement park)
+	ブルーム		0	0	broom|bloom
+島の制約	しまのせいやく		0	0	island constraint
+部分情報構造	ぶぶんじょうほうこうぞう		0	0	partial information structure
+文法規則	ぶんぽうきそく		0	0	grammar rule
+文法性	ぶんぽうせい		0	0	grammaticality
+絶対敬語	ぜったいけいご		0	0	absolute respectful speech; absolute honorifics
+	ブラッシュボール;ブラッシュ・ボール		0	0	brushback (pitch)
+競争馬	きょうそうば		0	0	racehorse
+競争率	きょうそうりつ		0	0	competition rate; success rate; ratio of successful (applicants) to total applicants
+競馬新聞	けいばしんぶん		0	0	racing form; racing (news)paper
+競輪選手	けいりんせんしゅ		0	0	(professional) keirin cyclist
+絶対君主制	ぜったいくんしゅせい		0	0	absolute monarchy
+絶対権力	ぜったいけんりょく		0	0	absolute authority or power (over someone or something)
+武芸者;武藝者	ぶげいしゃ		0	0	master of martial arts|practitioner of martial arts
+武力介入	ぶりょくかいにゅう		0	0	armed intervention
+舞踊家	ぶようか		0	0	dancer; dancing master; dancing mistress
+舞踊団	ぶようだん		0	0	dance troupe
+部分否定	ぶぶんひてい		0	0	partial negation
+物質代謝	ぶっしつたいしゃ		0	0	metabolism
+物理現象	ぶつりげんしょう		0	0	physical phenomenon
+物理的現象	ぶつりてきげんしょう		0	0	physical phenomenon
+分解写真	ぶんかいしゃしん		0	0	photographic playback
+分解修理	ぶんかいしゅうり		0	0	(complete) overhaul
+分子生物学	ぶんしせいぶつがく		0	0	molecular biology
+分隊長	ぶんたいちょう		0	0	squad leader; divisional officer
+分布図	ぶんぷず		0	0	distribution map; distribution diagram
+分離派	ぶんりは		0	0	separatists; secessionists
+分類基準	ぶんるいきじゅん		0	0	classificatory criterion
+分列行進	ぶんれつこうしん		0	0	marching in file
+文化遺産	ぶんかいさん		4	0	cultural heritage
+文学青年	ぶんがくせいねん		0	0	young literary enthusiast
+文教族	ぶんきょうぞく		0	0	Diet members with a special interest in education
+文芸作品	ぶんげいさくひん		0	0	literary work
+文章題	ぶんしょうだい		0	0	story (verbal) problem|problem expressed in words
+文人墨客	ぶんじんぼっかく;ぶんじんぼっきゃく		0	0	writers and artists; persons who take delight in such refined pursuits as poetry, literature, painting and calligraphy
+文法書	ぶんぽうしょ		0	0	grammar (book)
+歩合給	ぶあいきゅう		0	0	percentage pay
+無礼者	ぶれいもの		0	0	insolent fellow; rude fellow
+延縄;はえ縄	はえなわ		0	0	longline
+豚汁;とん汁;ぶた汁	とんじる=豚汁,とん汁;ぶたじる=豚汁,ぶた汁		0	0	pork miso soup; miso soup with pork and vegetables
+瓶子	へいじ;へいし		0	0	earthenware pot (used as a decanter); jar; jug
+部室	ぶしつ		0	0	clubroom
+分断	ぶんだん		0	0	dividing into parts
+文言	もんごん;ぶんげん		0	0	wording (esp. of written text)|classical Chinese literary style; traditional written Chinese
+	ブラックマンデー;ブラック・マンデー		0	0	black Monday
+０歳;０才;ゼロ歳;零歳;ゼロ才;零才	ゼロさい;れいさい=０歳,０才,零歳,零才		0	0	under 1 year old (of a baby); 0 years old
+ブースター局	ブースターきょく		0	0	booster station
+ブードゥー教	ブードゥーきょう		0	0	voodooism
+ブーメラン効果	ブーメランこうか		0	0	boomerang effect
+ブチル基	ブチルき		0	0	butyl group
+ブライダル産業	ブライダルさんぎょう		0	0	wedding industry
+ブラウン運動	ブラウンうんどう		0	0	Brownian motion
+ブランド商品	ブランドしょうひん		0	0	brand items
+ブリッジ回路	ブリッジかいろ		0	0	bridge circuit
+ブルセラ病	ブルセラびょう		0	0	brucellosis
+ブレーキを掛ける	ブレーキをかける	1	0	1	to put on the brakes; to put a stop to
+ブローチ盤	ブローチばん		0	0	broaching machine
+ブロック建築	ブロックけんちく		0	0	concrete-block building
+延床面積	のべゆかめんせき		0	0	total floor space
+艶文	えんぶん;つやぶみ		0	0	love-letter
+	ブロッブ		0	0	blob
+文化観光省	ぶんかかんこうしょう		0	0	Minister for Culture and Tourism
+	ブローシャ		0	0	brochure
+其れこそ	それこそ		0	1	especially; particularly|surely; clearly; unmistakably|as if; as though; just like
+其れはそうと	それはそうと		0	1	anyway; by the way; incidentally; well
+須恵器;陶器	すえき		0	0	Sue ware (type of unglazed pottery made from the middle of the Kofun era through the Heian era)
+	ブロードバンド		0	0	broadband
+	ブロックトレーディング;ブロック・トレーディング		0	0	block trading
+延命治療	えんめいちりょう		0	0	life-prolonging treatment
+競技会場	きょうぎかいじょう		0	0	sporting venue; grounds; stadium; competition venue
+絶対過半数	ぜったいかはんすう		0	0	absolute majority
+絶滅危惧種	ぜつめつきぐしゅ		0	0	endangered species
+武器査察	ぶきささつ		0	0	weapons inspection
+武器輸出禁止	ぶきゆしゅつきんし		0	0	arms embargo
+武力攻撃	ぶりょくこうげき		0	0	armed attack
+分だけ	ぶんだけ		0	0	in proportion to; just as much as
+文具	ぶんぐ		4	0	stationery
+文明諸国	ぶんめいしょこく		0	0	civilized world; civilised world
+文明世界	ぶんめいせかい		0	0	civilized world; civilised world
+こぼれ落ちる;零れ落ちる	こぼれおちる	1	0	0	to spill over and fall; to scatter (petals, leaves, etc.)
+その時;其の時	そのとき		0	0	at that time; at that moment; then; on that occasion
+その道;其の道	そのみち		0	0	that road (path, street, way, etc.)|that line (of business); that profession; that trade|love affairs; romance
+その日;其の日	そのひ		0	0	that day; the very same day
+	ブルック		0	0	brook
+豚まん;豚饅	ぶたまん		0	0	steamed bun with minced pork filling
+ぶっ千切る;打っ千切る	ぶっちぎる	5	0	1	to beat by a wide margin (in a race)|to tear (off) roughly
+打っ千切り;ぶっち切り;仏恥義理	ぶっちぎり		0	1	establishing a large lead over one's competitors; breaking away (from the field)
+	ブルマ;ブルマー;ブルーマー;ブルーマーズ;ブルマーズ		0	0	bloomers|(girls') gym shorts
+	ブロコリ;ブロッコリー;ブロッコリ		0	0	broccoli
+ぶっ続け;打っ続け	ぶっつづけ		0	1	continuously; throughout|in succession
+ぶり返す	ぶりかえす	5	0	0	to come back; to return; to recur
+不丹	ブータン		0	1	Bhutan
+	ぶつくさ		0	0	moaning; muttering; complaining
+	ぶらり		0	0	dangling|aimlessly; casually; idly|unexpectedly
+	ぶんぶん;ブンブン		0	0	buzz; hum|shake (with vigor); shaking
+其処此処	そこここ		0	1	here and there; in places
+助く;輔く;扶く	たすく	5	0	0	to help; to save; to rescue
+絶する	ぜっする	s	0	0	to be unspeakable; to be unimaginable
+武家諸法度	ぶけしょはっと		0	0	law decreeing rules for daimyo during Tokugawa shogunate
+ＶＴＲ	ブイティーアール;ブイティアール		0	0	videotape recorder; VTR|video recording; pre-recorded video shown during a television programme
+	ブロントザウルス		0	0	Brontosaurus; Apatosaurus
+怒鳴り出す;呶鳴り出す	どなりだす	5	0	0	to start shouting; to break out
+	ブレインストーム;ブレーンストーム		0	0	brainstorm
+晶析	しょうせき		0	0	crystallization; crystallisation
+分荷	ぶんか		0	0	divided delivery of cargo, etc. (to different places)
+部単位	ぶたんい		0	0	collating (printing)
+文臣	ぶんしん		0	0	civil official (esp. dealing with literary matters)
+絶滅種	ぜつめつしゅ		0	0	extinct species
+	ブッチャー		0	0	butcher
+打つかり	ぶつかり		0	1	collision; bumping into|head-to-head training; drill consisting of pushing and being pushed; battering practice
+ぶつかり稽古;打つかり稽古	ぶつかりげいこ		0	0	head-to-head training; drill consisting of pushing and being pushed; battering practice
+こぼし屋;零し屋	こぼしや		0	0	grump; heat merchant
+零し合い;こぼし合い	こぼしあい		0	0	gripe session; grievance session
+	ブライトネス		0	0	brightness
+	ブロッサム		0	0	blossom
+	ブロッス		0	0	broth
+	ブレークスルー;ブレイクスルー		0	0	breakthrough
+その場しのぎ;その場凌ぎ;其の場凌ぎ	そのばしのぎ		0	0	stopgap; makeshift; temporary measure
+文頭	ぶんとう		0	0	start of a sentence, phrase, etc.
+分不相応	ぶんふそうおう		0	0	beyond one's means or position
+	ブラクラ		0	0	browser crasher
+鱶鰭	ふかひれ;フカヒレ		0	1	shark fin
+武運長久	ぶうんちょうきゅう		0	0	continued luck in the fortunes of war
+物議騒然	ぶつぎそうぜん		0	0	tumultuous public discussion; noisy public criticism
+部長代理	ぶちょうだいり		0	0	deputy section or department manager
+部長付	ぶちょうづき		0	0	assistant (to general manager)
+仏花	ぶっか;ぶつか;ぶつばな		0	0	flowers or flower arrangements for a butsudan (household Buddhist altar)
+鳶尾;一八	いちはつ		0	0	wall iris; roof iris; Iris tectorum; fleur-de-lis
+	ぶっとい	i	0	0	fat; thick
+	ブログ;ヴログ		3	0	blog; weblog
+武装勢力	ぶそうせいりょく		0	0	armed group; armed insurgents
+振る	ぶる	5	0	1	to assume the air of ...; to behave like ...|to put on airs; to be self-important
+	ブロワー		0	0	blower
+無骨一徹;武骨一徹	ぶこついってつ		0	0	rustic; boorish; uncouth; adamantly sticking to being boorish
+延長線上	えんちょうせんじょう		0	0	extension of a straight line; (conclusion) following as an extension of (an argument)
+延長保育	えんちょうほいく		0	0	extended-hours childcare (in day-care centers for parents working into the night)
+競合関係	きょうごうかんけい		0	0	competitive relationship; rivalry
+競争場裡	きょうそうじょうり		0	0	arena of competition
+絶対安静	ぜったいあんせい		0	0	complete bed rest; complete rest and quiet
+絶対服従	ぜったいふくじゅう		0	0	absolute obedience; complete submission
+絶滅寸前	ぜつめつすんぜん		0	0	Critically Endangered (conservation status); CE
+武芸百般	ぶげいひゃっぱん		0	0	every martial art; all the martial arts
+武家伝奏	ぶけでんそう		0	0	Imperial official in charge of communication between the shogunate and the court (during the Muromachi and Edo periods)
+武家奉公	ぶけぼうこう		0	0	service with a samurai family; serving in a samurai household (as a valet, chambermaid, etc.)
+無事終了	ぶじしゅうりょう		0	0	ending without incident; being successfully brought to completion; finishing something without a hitch
+無事太平	ぶじたいへい		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+無事平穏	ぶじへいおん		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+武人気質	ぶじんかたぎ		0	0	martial spirit; military spirit; the spirit of true warriors
+不調法者	ぶちょうほうもの		0	0	clumsy person; bungler; person with no particular talents (in performing arts); nondrinker
+物心一如	ぶっしんいちにょ		0	0	Matter and mind are one; body and mind as one
+物心両面	ぶっしんりょうめん		0	0	both material and moral; both physically and psychologically (spiritually)
+武勇絶倫	ぶゆうぜつりん		0	0	peerless bravery; matchless valor (in arms)
+無礼千万	ぶれいせんばん		0	0	extremely rude (impertinent, impolite)
+文章作法	ぶんしょうさほう		0	0	methods of writing; rules of good writing; writing style guide
+文武兼備	ぶんぶけんび		0	0	well up in both literary and military (martial) arts; well skilled in wielding both the sword and the pen
+文武百官	ぶんぶひゃっかん		0	0	all the officials, both military and civil
+揶揄嘲笑	やゆちょうしょう		0	0	ridicule and sneering; (casting) ridicule and scorn (upon)
+蝶ネクタイ	ちょうネクタイ;チョウネクタイ		0	0	bow tie
+文科省	もんかしょう;ぶんかしょう		0	0	Ministry of Education, Culture, Sports, Science and Technology; MEXT
+文化省	ぶんかしょう		0	0	Ministry of Culture (e.g. in China)
+分祀;分祠	ぶんし		0	0	separation of worship; movement of an enshrined deity to another shrine
+その通り;其の通り	そのとおり		0	0	just like that; quite so; I agree|that street
+其処彼処;其所彼所	そこかしこ		0	1	here and there; everywhere
+分社化	ぶんしゃか		0	0	company split-up; spinning off of a separate company
+	ぶっちゃける	1	0	0	to speak frankly; to put things bluntly
+打ち開ける;打ち明ける;ぶち開ける;ぶち明ける	ぶちあける	1	0	0	to forcefully open up a hole (in a wall, etc.)|to speak frankly, holding nothing back|to throw out (everything inside)
+ブナ科	ブナか		0	0	Fagaceae (plant family); beech
+分岐進化	ぶんきしんか		0	0	cladogenesis
+椈;山毛欅;橅	ぶな;ブナ		0	1	Japanese beech (Fagus crenata); Siebold's beech
+偶;適	たま		0	1	occasional; infrequent; rare
+凶相	きょうそう		0	0	bad luck (result from fortune telling)|evil countenance
+そこら辺;其処等辺	そこらへん		3	1	hereabouts; around there; that area
+物性物理学	ぶっせいぶつりがく		0	0	condensed matter physics
+物性学	ぶっせいがく		0	0	materials science
+	ブーゲンビリア;ブーゲンビレア		0	0	bougainvillea
+	ブンゼンバーナー;ブンゼン・バーナー		0	0	Bunsen burner
+分散図	ぶんさんず		0	0	dispersion diagram
+ぶち当たる;打ち当たる	ぶちあたる	5	0	0	to slam into; to crash into; to run into; to hit (against)|to face (trouble, difficulties, etc.); to confront
+	ブリューパブ		0	0	microbrewery
+	ブラックバード		0	0	blackbird
+	ブルカ		0	0	burka; burqa; burkha; bourkha
+	ブリンカー		0	0	blinker(s) (e.g. on a horse)
+	ブルージーンズ;ブルー・ジーンズ		0	0	blue jeans
+その節;其の節	そのせつ		0	0	at that time; that time
+延泊	えんぱく		0	0	extending stay (somewhere)
+部分肺静脈還流異常	ぶぶんはいじょうみゃくかんりゅういじょう		0	0	partial anomalous pulmonary venous connection; PAPVC; partial anomalous pulmonary venous drainage; PAPVD
+部分的肺静脈還流異常	ぶぶんてきはいじょうみゃくかんりゅういじょう		0	0	partial anomalous pulmonary venous connection; PAPVC; partial anomalous pulmonary venous drainage; PAPVD
+部分肺静脈還流異常症	ぶぶんはいじょうみゃくかんりゅういじょうしょう		0	0	partial anomalous pulmonary venous connection; PAPVC; partial anomalous pulmonary venous drainage; PAPVD
+武	ぶ		0	0	military force; the sword|valor; bravery|military officer; military man
+	ブルーベル		0	0	bluebell
+分教会	ぶんきょうかい		0	0	branch temple or church
+島	とう		0	0	Island|insula; island; islet
+件;条	くだり		0	1	passage; paragraph
+絶好調	ぜっこうちょう		3	0	in perfect form; going swimmingly
+	ブルーシート;ブルー・シート		0	0	blue tarpaulin; blue plastic waterproof sheeting
+	ブロガー		0	0	blogger (writer of a weblog)
+其方退け;そっち退け;そち退け	そっちのけ=其方退け,そっち退け;そちのけ=其方退け,そち退け		0	1	ignoring (one thing) for (another)
+それ計り;其許り;其れ許り	そればかり		0	1	that much; as much; to that extent; only that
+慶雲;景雲;卿雲	けいうん;きょううん=慶雲		0	0	auspicious cloud|Keiun era (704.5.10-708.1.11); Kyōun era
+延暦	えんりゃく		0	0	Enryaku era (782.8.19-806.5.18)
+延喜	えんぎ		0	0	Engi era (901.7.15-923.4.11)
+延久	えんきゅう		0	0	Enkyū era (1069.4.13-1074.8.23)
+文暦	ぶんりゃく		0	0	Bunryaku era (1234.11.5-1235.9.19)
+延応	えんおう		0	0	En'ō era (1239.2.7-1240.7.16)
+文応	ぶんおう		0	0	Bun'ō era (1260.4.13-1261.2.20)
+文永	ぶんえい		0	0	Bun'ei era (1264.2.28-1275.4.25)
+延慶	えんぎょう;えんけい		0	0	Engyō era (1308.10.9-1311.4.28); Enkei era
+文保	ぶんぽう		0	0	Bunpō era (1317.2.3-1319.4.28)
+延元	えんげん		0	0	Engen era (of the Southern Court) (1336.2.29-1340.4.28)
+文和	ぶんな;ぶんわ		0	0	Bunna era (of the Northern Court) (1352.9.27-1356.3.28); Bunwa era
+延文	えんぶん		0	0	Enbun era (of the Northern Court) (1356.3.28-1361.3.29)
+文安	ぶんあん;ぶんなん		0	0	Bun'an era (1444.2.5-1449.7.28); Bunnan era
+文正	ぶんしょう		0	0	Bunshō era (1466.2.28-1467.3.5)
+延徳	えんとく		0	0	Entoku era (1489.8.21-1492.7.19)
+文亀	ぶんき		0	0	Bunki era (1501.2.29-1504.2.30)
+文禄	ぶんろく		0	0	Bunroku era (1592.12.8-1596.10.27)
+慶長	けいちょう		0	0	Keichō era (1596.10.27-1615.7.13)
+延宝;延寶	えんぽう		0	0	Enpō era (1673.9.21-1681.9.29)
+延享	えんきょう		0	0	Enkyō era (1744.2.21-1748.7.12)
+文久	ぶんきゅう		0	0	Bunkyū era (1861.2.19-1864.2.20)
+慶応	けいおう		0	0	Keiō era (1865.4.7-1868.9.8)
+分子線エピタキシー	ぶんしせんエピタキシー		0	0	molecular beam epitaxy; MBE
+文禄慶長の役	ぶんろくけいちょうのえき		0	0	Imjin War (1592-1597); Hideyoshi's invasions of Korea
+豚丼	ぶたどん;とんどん		0	0	rice covered with pork and vegetables
+物	ぶつ;ブツ		0	0	stock; products|stolen goods; loot; spoils
+	ぶくり		0	0	sound of something floating or sinking in water
+その癖;其の癖	そのくせ		0	1	and yet; even so; nonetheless; for all that
+文福茶釜	ぶんぶくちゃがま		0	0	bunbuku chagama (a mythical raccoon dog transformed into a teapot)
+物理工学	ぶつりこうがく		0	0	physical engineering
+それ切り;其れ切り	それきり;それぎり		0	1	with that; on that note; altogether; ending at that point
+	ブレーキジャダー;ブレーキ・ジャダー		0	0	brake judder
+延喜式	えんぎしき		0	0	Engi-Shiki (set of ancient Japanese governmental regulations)
+ブチ切れ;ぶち切れ	ブチきれ=ブチ切れ;ブチぎれ=ブチ切れ;ぶちきれ=ぶち切れ;ぶちぎれ=ぶち切れ;ブチキレ;ブチギレ		3	0	livid
+	ブッククラブ;ブック・クラブ		0	0	book club
+絶対運動	ぜったいうんどう		0	0	absolute (as opposed to relative) motion
+島唄	しまうた		0	0	traditional Okinawan folk music
+その様;其の様	そのよう		3	1	that kind of; of the sort; of the kind; such
+	ブックマーク		0	0	bookmark
+	ブルートゥース		0	0	Bluetooth (variety of short-range wireless LAN)
+文房四宝	ぶんぼうしほう		0	0	in calligraphy, the four important tools of brush, ink stone, ink stick, and paper
+	ブサキモ		0	0	ugly and creepy (combination of the words busaiku and kimoi)
+物産会社	ぶっさんがいしゃ;ぶっさんかいしゃ		0	0	products trading company
+文章体	ぶんしょうたい		0	0	literary style
+分娩室;分べん室	ぶんべんしつ		0	0	maternity room; delivery room
+武勇談	ぶゆうだん		0	0	tale of heroism
+競争優位	きょうそうゆうい		0	0	competitive edge
+鳶ズボン	とびズボン		0	0	construction worker's baggy trousers
+	ブラもの		0	0	brand-name product
+喜び事;慶び事	よろこびごと		0	0	auspicious event; celebration
+ブス専	ブスせん		0	0	attraction to ugly people
+分格	ぶんかく		0	0	partitive
+	ブッシュドクトリン;ブッシュ・ドクトリン		0	0	Bush Doctrine (American foreign policy guidelines allowing preemptive war, unilateral action, etc.)
+ブチ切れる;ぶち切れる	ブチきれる=ブチ切れる;ブチぎれる=ブチ切れる;ぶちきれる=ぶち切れる;ぶちぎれる=ぶち切れる	1	0	0	to be enraged; to flip out
+	ブラッドストーン		0	0	bloodstone
+	ぶっちゃけ		0	0	frankly; honestly speaking; to tell the truth; to put it bluntly|speaking one's mind and holding nothing back|really; extremely; super
+分散恋愛	ぶんさんれんあい		0	0	(gen. of a woman) loving two or more partners without favour
+ぶっつけ本番	ぶっつけほんばん		0	0	performing without rehearsal
+打っ付け;ぶっ付け;打っつけ	ぶっつけ		0	1	without preparation; off the cuff; abrupt; without warning|unreserved; without restraint; frank; blunt|beginning; start; outset
+	ぶすっと;ブスッと;ブスっと		0	0	with a plunge (of something sharp into something soft); with a thrust; with a stab|sullenly; sulkily; glumly; sourly
+ＶＲＥ	ブイアールイー		0	0	vancomycin-resistant enterococcus; VRE
+	ブティックホテル;ブティック・ホテル		0	0	love hotel
+ブランド品	ブランドひん		0	0	brand items; brand-name goods
+その手は食わない;その手はくわない;其の手は食わない	そのてはくわない		0	0	I am not going to fall for that trick; that trick won't work on me
+	ブラッディーマリー		0	0	Bloody Mary (cocktail of vodka and tomato juice)
+ブルガダ症候群	ブルガダしょうこうぐん		0	0	Brugada syndrome (genetic condition resulting in increased risk of sudden cardiac arrest)
+文化心理学	ぶんかしんりがく		0	0	cultural psychology
+打っ掛け	ぶっかけ		0	1	splashing on; splashing at|dish made by pouring broth over something (esp. bukkakesoba)|bukkake; ejaculation onto someone's face
+	ブラックバス;ブラック・バス		0	0	black bass
+	ブルーギル		0	0	bluegill
+文明の衝突	ぶんめいのしょうとつ		0	0	clash of civilizations
+武器商人	ぶきしょうにん		0	0	arms dealer
+絶対安定多数	ぜったいあんていたすう		0	0	overwhelming majority (number of parliamentary seats required in order for the ruling coalition to chair all standing committees and pass bills without the support of other parties)
+部派仏教	ぶはぶっきょう		0	0	Nikaya (early sectarian) Buddhism
+絶え間ない;絶え間無い	たえまない	i	0	0	incessant; constant; continuous; perpetual
+ぶっかけ蕎麦;ぶっ掛け蕎麦;ぶっ掛けそば;打っ掛け蕎麦	ぶっかけそば;ぶっかけソバ		0	1	soba with broth poured over it
+打ち噛まし	ぶちかまし		0	1	striking the face
+絶対菜食主義者	ぜったいさいしょくしゅぎしゃ		0	0	vegan
+仏幕	ぶつまく		0	0	coloured curtains hanging from the eaves of a Buddhist temple
+	ブッセ		0	0	confectionary of jam, cream, etc. sandwiched between two soft buns
+	ブルグル;ブルグア		0	0	bulgur
+文化施設	ぶんかしせつ		0	0	cultural facilities (art galleries, tea rooms, etc.)
+歩	ぶ		0	0	bu; traditional unit of area, approx. 3.31 square metres|commission; percentage|exactly; precisely
+分の	ぶんの		0	0	-th (e.g. one fifth)
+競争入札	きょうそうにゅうさつ		3	0	competitive bidding (esp. for government contracts)
+物活論	ぶっかつろん		0	0	animism; hylozoism
+	ブリットポップ		0	0	Britpop
+蝶形骨;ちょう形骨	ちょうけいこつ		0	0	sphenoid bone (of the skull)
+ブロック操作	ブロックそうさ		0	0	block operation
+	ブライズメイド		0	0	bridesmaid
+武装組織	ぶそうそしき		0	0	armed organization
+ＶＡＮ	バン;ヴァン;ブイエーエヌ		0	0	value-added network; VAN
+葡萄ジュース	ぶどうジュース;ブドウジュース		0	1	grape juice
+	ブレイブ;ブレイヴ;ブレーブ;ブレーヴ		0	0	brave
+	ブルテリア;ブル・テリア		0	0	bull terrier
+Ｖサイン	ブイサイン		0	0	V-sign; hand gesture similar to the peace sign, representing victory or happiness
+ＶＳ	ブイエス;バーサス		0	0	versus; vs.; v.
+ＶＤＳＬ	ブイディーエスエル		0	0	very-high-bit-rate digital subscriber line; VDSL
+分波器	ぶんぱき		0	0	splitter (device that splits and reassembles signals from different frequencies)
+	ブルーレイディスク;ブルーレイ・ディスク		0	0	Blu-ray Disc; BD
+	ブルーレイ		0	0	Blu-ray Disc; BD
+	ブーショッファン;ブーッショファン		0	0	boue chauffante (self-heating mud-pack for cosmetic purposes)
+	ブロゴスフィア		0	0	blogosphere (the world of blogs and bloggers)
+部分均衡	ぶぶんきんこう		0	0	partial equilibrium
+	ブサメン		0	0	unattractive, uncouth man
+零和ゲーム	れいわゲーム		0	0	zero-sum game
+その日暮らし;その日暮し;其の日暮らし;其の日暮し	そのひぐらし		0	0	financially scraping by; meagre existence (meager); hand to mouth existence|living one's life without plan; living life day-by-day; taking life one day at a time
+	ブラフマン		0	0	Brahman; Brahma; ultimate reality of the universe (in Hinduism)
+	ブローホール		0	0	blowhole (cavity in a metal casing)
+懶熊	なまけぐま;ナマケグマ		0	1	sloth bear (Melursus ursinus)
+島梟	しまふくろう;シマフクロウ		0	1	Blakiston's fish owl (Bubo blakistoni)
+ＶＨＦ	ブイエッチエフ		0	0	very high frequency; VHF
+ブロマイド紙	ブロマイドし		0	0	bromide paper
+延繞	えんにょう		0	1	kanji "stretch" radical (radical 54)
+仏界	ぶっかい		0	0	pure land|spiritual realm of Buddhahood
+懶惰;嬾惰	らんだ;らいだ=懶惰		0	0	lazy; idle|indolence; laziness; sloth; idleness
+分霊	ぶんれい		0	0	division of a shrine's tutelary deity, in order to share it with another shrine; spirit divided in such a manner
+文繞	ぶんにょう		0	1	kanji "literature" radical (radical 67)
+侮辱罪	ぶじょくざい		0	0	(crime of) defamation (i.e. slander, libel)
+部落解放運動	ぶらくかいほううんどう		0	0	Buraku Liberation Movement
+発頭;癶	はつがしら		0	0	kanji "dotted tent" radical (radical 105)
+晶洞	しょうどう		0	0	druse; globular calcium oxalate crystals, often lining a rock cavity
+	ブレゼ		0	0	braising
+	ブレックファースト;ブレックファスト;ブレークファスト		0	0	breakfast
+ブルータスお前もか	ブルータスおまえもか		0	0	et tu, Brute?; even you, Brutus?
+慶良間鹿	けらまじか;ケラマジカ		0	1	Kerama deer; Ryukyu sika (Cervus nippon keramae)
+	ブラックベリー		0	0	blackberry (esp. the common blackberry, Rubus fruticosus)|BlackBerry (mobile device)
+	ブラコン		0	0	brother complex; excessive attachment to one's brother|black contemporary (music)
+	ブルセラショップ		0	0	used women's clothing store (catering to male clientele who purchase panties, high-school uniforms, etc. for sexual arousal)
+仏頂	ぶっちょう		0	0	crown of a buddha's head|brusqueness; grumpiness
+	ブラッドオレンジ;ブラッド・オレンジ		0	0	blood orange
+	ブラッドハウンド		0	0	bloodhound
+	ブラッドスポーツ;ブラッド・スポーツ		0	0	horse racing
+仏手柑	ぶっしゅかん;ぶしゅかん;ブッシュカン;ブシュカン		0	0	Buddha's hand (Citrus medica sarcodactylus); fingered citron
+斑山椒魚	ぶちさんしょううお;ブチサンショウウオ		0	1	buchi salamander (Hynobius naevius)
+	ブルーチーズ;ブルー・チーズ		0	0	blue cheese
+	ブラウンソース;ブラウン・ソース		0	0	brown sauce
+	ブラジルナッツ;ブラジル・ナッツ		0	0	Brazil nut (Bertholletia excelsa)
+物化	ぶっか		0	0	changing; becoming|death
+	ブラウントラウト;ブラウン・トラウト		0	0	brown trout (Salmo trutta, esp. Salmo trutta fario)
+	ブラックマンバ;ブラック・マンバ		0	0	black mamba (Dendroaspis polylepis)
+	ブルワリー;ブリュワリー		0	0	brewery (esp. of beer)
+	ブラックタイガー;ブラック・タイガー		0	0	black tiger prawn (Penaeus monodon); giant tiger prawn
+	ブッフェ		0	0	buffet
+分離の法則	ぶんりのほうそく		0	0	(Mendel's) law of segregation
+分子遺伝学	ぶんしいでんがく		0	0	molecular genetics
+ブライト運動	ブライトうんどう		0	0	Bright's movement (movement comprised of naturalists, atheists, agnostics, etc.)
+	ぶほっ		0	0	boohoo (crying)
+分子進化	ぶんししんか		0	0	molecular evolution
+分子進化学	ぶんししんかがく		0	0	(study of) molecular evolution
+ＶＸガス	ブイエックスガス;ブイエックス・ガス		0	0	VX (nerve agent)
+	ブッブー		0	0	buh-boo (from sound of 'wrong' buzzer in quiz shows, used when somebody says an incorrect answer)
+仏教書	ぶっきょうしょ		0	0	Buddhist writings
+仏教音楽	ぶっきょうおんがく		0	0	Buddhist music
+仏教家	ぶっきょうか		0	0	Buddhist; researcher of Buddhism
+仏教絵画	ぶっきょうかいが		0	0	Buddhist painting
+仏教美術	ぶっきょうびじゅつ		0	0	Buddhist art
+その場;其の場	そのば		0	0	there; that situation; that occasion|the spot (i.e. "on the spot"); immediately; then and there
+文化文政時代	ぶんかぶんせいじだい		0	0	Bunka-Bunsei period (approx. 1804-1830 CE)
+絶対年代	ぜったいねんだい		0	0	absolute age
+偶然論	ぐうぜんろん		0	0	(philosophical) casualism
+ブリトン人	ブリトンじん		0	0	Briton (celtic inhabitant of historical Britain)
+仏眼	ぶつげん		0	0	the Buddha eye
+ぶち破る	ぶちやぶる	5	0	0	to smash down; to beat in
+それっ切り;其れっ切り	それっきり		0	1	no more than that; with that; on that note; altogether|since then; ending there
+仏光寺派	ぶっこうじは		0	0	Bukkōji sect (of Shin Buddhism)
+ブランド名	ブランドめい		0	0	brand name
+茯苓	ぶくりょう		0	0	Poria cocos (species of basidiomycete used in Chinese medicine)
+	ブールギニョン		0	0	Bourguignon (i.e. from Burgundy)
+ブール代数	ブールだいすう		0	0	Boolean algebra
+ボーア人;ブーア人;ブール人	ボーアじん=ボーア人;ブーアじん=ブーア人;ブールじん=ブール人		0	0	Boer
+ボーア戦争;ブーア戦争;ブール戦争	ボーアせんそう=ボーア戦争;ブーアせんそう=ブーア戦争;ブールせんそう=ブール戦争		0	0	(second) Boer War (1899-1902)
+偶関数	ぐうかんすう		0	0	even function
+その分;其の分	そのぶん		0	0	to that extent|accordingly; that being the case; because of that; this means that ...|that state; that condition
+ブギス族	ブギスぞく		0	0	Bugis (people)
+ぶっ壊す;打っ壊す;打っ毀す	ぶっこわす	5	0	0	to destroy; to crush; to break by striking; to wreck|to spoil; to ruin
+舞台背景	ぶたいはいけい		0	0	stage scenery; set; backdrop
+ブルカノ式噴火	ブルカノしきふんか		0	0	Vulcanian eruption
+仏身	ぶっしん		0	0	buddhakaya (the body of Buddha)
+競合他社	きょうごうたしゃ		3	0	competing companies; rival companies
+絶対等級	ぜったいとうきゅう		0	0	absolute magnitude
+文芸部	ぶんげいぶ		0	0	literary club (e.g. at school); literary section (e.g. newspaper)
+ブドウ膜;葡萄膜	ぶどうまく=葡萄膜;ブドウまく=ブドウ膜		0	0	uvea
+	ブームスラング		0	0	boomslang (species of venomous snake, Dispholidus typus)
+	ブループリント		0	0	blueprint
+	ブルーマウンテン;ブルー・マウンテン		0	0	Blue Mountain (coffee)
+	ブラウンスイス;ブラウン・スイス		0	0	Brown Swiss (variety of dairy cattle)
+	ブログる	5	0	0	to blog
+絶対音楽	ぜったいおんがく		0	0	absolute music
+	ブーレ		0	0	bourrée (dance)
+ブルジョア革命	ブルジョアかくめい		0	0	bourgeois revolution
+ブルジョア社会	ブルジョアしゃかい		0	0	bourgeois society
+その方;其の方	そのかた		0	0	that person
+ぶち抜き;打ち抜き	ぶちぬき		0	0	removing a partition (wall)|straight through without interruption
+チョウ目;蝶目	チョウもく=チョウ目;ちょうもく=蝶目;チョウモク		0	0	Lepidoptera
+物質波	ぶっしつは		0	0	matter wave
+物質量	ぶっしつりょう		0	0	amount of substance
+	ブヒブヒ		0	0	squealing (e.g. of small pigs); oinking
+分析的言語	ぶんせきてきげんご		0	0	analytic language
+零余子蕁麻	むかごいらくさ;ムカゴイラクサ		0	1	Laportea bulbifera (species of nettle-like plant)
+分析哲学	ぶんせきてつがく		0	0	analytical philosophy; analytic philosophy
+無射	ぶえき;むえき		0	0	(in China) 11th note of the ancient chromatic scale (approx. C)|ninth month of the lunar calendar
+	ブレーキフルード;ブレーキ・フルード		0	0	brake fluid
+分の悪い	ぶのわるい	i	0	0	disadvantageous; long (odds)
+	ブタジエンゴム;ブタジエン・ゴム		0	0	butadiene rubber; polybutadiene; BR
+服	ぶく		0	0	mourning; period of mourning
+扶桑教	ふそうきょう		0	0	Fuso-kyo (sect of Shinto)
+	ブログコメント;ブログ・コメント		0	0	blog comment
+	ブラックライト;ブラック・ライト		0	0	black light; ultraviolet light; UV light
+怒鳴り声;どなり声;呶鳴り声	どなりごえ		0	0	angry voice; one's voice when shouting with anger
+蝶蝶魚;蝶々魚	ちょうちょううお;チョウチョウウオ		0	1	Oriental butterflyfish (Chaetodon auripes, species found mostly from Japan to Taiwan)
+ブラーフミー文字	ブラーフミーもじ		0	0	Brahmi script
+分別蒸留	ぶんべつじょうりゅう		0	0	fractional distillation
+零因子	ぜろいんし;れいいんし		0	0	zero divisor; null factor; nil factor
+文法解釈	ぶんぽうかいしゃく		0	0	grammatical analysis
+	ぶらっと		0	0	limply|idly|aimlessly
+ぶっ倒れる;打っ倒れる	ぶったおれる	1	0	0	to fall flat; to collapse in a heap
+分詞構文	ぶんしこうぶん		0	0	participial construction; participle construction
+凶器準備集合罪	きょうきじゅんびしゅうごうざい		0	0	(crime of) assembling with dangerous weapons
+文否定	ぶんひてい		0	0	sentential negation; sentence negation; statement negation
+分光光度計	ぶんこうこうどけい		0	0	spectrophotometer
+篶;篠	すず		0	0	shoots of this plant
+文明史	ぶんめいし		0	0	history of civilization
+部分冠詞	ぶぶんかんし		0	0	partitive article (e.g. "du" in French)
+鳶に油揚げをさらわれる;鳶に油揚げを攫われる;鳶に油揚を攫われる	とんびにあぶらあげをさらわれる;とびにあぶらあげをさらわれる	1	0	0	to be robbed of one's due; to have one's fried tofu snatched by a black kite
+文学修士	ぶんがくしゅうし		0	0	Master of Arts; MA
+分類学者	ぶんるいがくしゃ		0	0	taxonomist
+零し;溢し;翻し;翻	こぼし		0	0	waste-water container (tea ceremony)
+文化財保護法	ぶんかざいほごほう		0	0	Law for the Protection of Cultural Properties (1950)
+	ブリヌイ;ブリニ		0	0	blini; bliny; buckwheat flour pancakes (usu. served with sour cream)
+	ブリンツ		0	0	blintz; blintze
+絶えることなく	たえることなく		0	0	unceasing; relentless
+分の一;分の１	ぶんのいち		0	0	one Nth part (e.g. one fifth, one tenth); one out of N
+島四国	しましこく		0	0	small-scale version of the 88 temples of Shikoku (Awaji Island, Shōdoshima, etc.)
+分類群	ぶんるいぐん		0	0	taxon
+ブロッケン現象	ブロッケンげんしょう		0	0	Brocken spectre; Brocken bow
+絶対領域	ぜったいりょういき		0	0	exposed skin between top of knee-high socks and hemline of skirt
+豊山派	ぶざんは		0	0	Buzan sect (of Shingi Shingon Buddhism)
+縞鰺;縞鯵;島鯵	しまあじ;シマアジ		0	1	striped jack (Pseudocaranx dentex); white trevally
+物神論	ぶっしんろん		0	0	hylotheism (pantheism identifying god with matter)
+ぶっ叩く;打っ叩く	ぶったたく	5	0	0	to beat vigorously; to rain strikes upon someone; to tan someone's hide; to mercilessly pummel
+瓶ビール	びんビール		0	0	bottled beer; bottle beer
+ブロック図	ブロックず		0	0	block diagram
+物流販売	ぶつりゅうはんばい		0	0	sale of goods (as opposed to services)
+物販	ぶっぱん		3	0	sale of goods (as opposed to services)
+武道家	ぶどうか		0	0	martial artist
+鳶子	とびこ		0	1	crane chaser; dogman
+物質特許	ぶっしつとっきょ		0	0	substance patent
+	ブラッシュアップ;ブラッシュ・アップ		0	0	brush up (i.e. fine tune, polish up, revise)
+ぶら下がりインデント	ぶらさがりインデント		0	0	hanging indent
+ブータブルＣＤ	ブータブルシーディー		0	0	bootable CDROM
+ブータブルＣＤＲＯＭ	ブータブルシーディーロム		0	0	bootable CD; bootable CDROM
+	ブートストラップ		0	0	bootstrap
+	ブートストラッププログラム;ブートストラップ・プログラム		0	0	bootstrap program
+	ブートセクター;ブートセクタ;ブート・セクター;ブート・セクタ		0	0	boot sector
+	ブートディスク;ブート・ディスク		0	0	boot disk
+	ブートドライブ;ブート・ドライブ		0	0	boot drive
+	ブートピー		0	0	BOOTP
+	ブートファイル;ブート・ファイル		0	0	boot file
+	ブートプログラム;ブート・プログラム		0	0	boot(strap) program
+	ブートレコード;ブート・レコード		0	0	boot record; BR
+ブート可能ディスケット	ブートかのうディスケット		0	0	bootable diskette
+ブート時に	ブートときに		0	0	at boot time
+ブート不可能ディスケット	ブートふかのうディスケット		0	0	nonbootable diskette
+	ブードゥー		0	0	voodoo
+ブール演算	ブールえんざん		0	0	Boolean operation
+ブール演算子	ブールえんざんし		0	0	Boolean operator
+ブール演算表	ブールえんざんひょう		0	0	Boolean operation table
+ブール関数	ブールかんすう		0	0	Boolean function
+ブール式	ブールしき		0	0	Boolean datatype; logical datatype|Boolean expression
+ブール値	ブールち		0	0	Boolean value
+	ブイアール		0	0	VR
+	ブイアールエムエル		0	0	VRML
+	ブイアイ		0	0	VI
+	ブイアイエム		0	0	VIM
+	ブイエフシー		0	0	V.FC
+	ブイエフダブリュー		0	0	VFW
+	ブイエム		0	0	VM
+	ブイエムエス		0	0	VMS
+	ブイエルエスアイ		0	0	VLSI
+	ブイエルエム		0	0	VLM
+	ブイエルバス		0	0	VL-bus
+	ブイオーディー		0	0	VOD
+	ブイサンジュー		0	0	V30
+	ブイサンジューヨン		0	0	V.34
+	ブイシーシーアイ		0	0	VCCI
+	ブイシーピーアイ		0	0	VCPI
+	ブイジーエー		0	0	VGA
+	ブイチャット		0	0	V-Chat
+	ブイティーヒャク		0	0	VT-100
+	ブイテキスト		0	0	V-Text
+	ブイディーティー		0	0	VDT
+	ブイビー		0	0	VB
+	ブイビーエー		0	0	VBA
+	ブイビーエックス		0	0	VBX
+	ブイファスト		0	0	V.fast
+	ブイヨンジューニ		0	0	V.42
+	ブイヨンジューニビアイエス		0	0	V.42bis
+	ブイラム		0	0	VRAM
+	ブックモビル;ブック・モビル		0	0	mobile library; bookmobile (USA)
+	ブックリスト		0	0	booklist; bookmark file
+ブラインド入力	ブラインドにゅうりょく		0	0	blind input
+	ブラウザクラッシャー;ブラウザ・クラッシャー		0	0	browser crasher; browser crusher
+	ブラウザヘルパーオブジェクト;ブラウザ・ヘルパー・オブジェクト		0	0	browser helper object
+ブラウザ戦争	ブラウザせんそう		0	0	browser war
+	ブラックバースト;ブラック・バースト		0	0	black burst
+	ブランキング		0	0	blanking
+	ブランクディスク;ブランク・ディスク		0	0	blank disk
+	ブランドウィンドウ;ブランド・ウィンドウ		0	0	branding pane
+	ブリーフケースコンピュータ;ブリーフケース・コンピュータ		0	0	briefcase computer
+	ブリオクエリー		0	0	BrioQuery
+	ブリキング		0	0	blinking
+	ブリッジング		0	0	bridging
+	ブリティッシュテレコム;ブリティッシュ・テレコム		0	0	British Telecom; BT
+	ブリンク		0	0	blink
+	ブルータ		0	0	brouter (bridge router)
+ブルートフォース攻撃	ブルートフォースこうげき		0	0	brute force attack
+ブルックの法則	ブルックのほうそく		0	0	Brooks's Law
+ブレーカーが壊れる	ブレーカーがこわれる	1	0	0	to trip a circuit breaker
+	ブレークポイント		0	0	breakpoint
+	ブレードサーバ;ブレード・サーバ		0	0	blade server
+	ブレッドボード		0	0	breadboard
+	ブロードキャストアドレス;ブロードキャスト・アドレス		0	0	broadcast address
+	ブロードキャストストーム;ブロードキャスト・ストーム		0	0	broadcast storm
+ブロードバンドＬＡＮ	ブロードバンドラン		0	0	broadband LAN
+	ブロードバンドルータ;ブロードバンド・ルータ		0	0	broadband router
+ブロッキング系数	ブロッキングけいすう		0	0	blocking factor
+	ブロックサイズ;ブロック・サイズ		0	0	block size
+	ブロックソフト;ブロック・ソフト		0	0	blocking software
+	ブロックチェック;ブロック・チェック		0	0	block check
+ブロックチェック文字	ブロックチェックもじ		0	0	block check character; BCC
+	ブロックデバイス;ブロック・デバイス		0	0	block device
+	ブロックバッファリング;ブロック・バッファリング		0	0	block buffering
+	ブロックレベルバックアップ;ブロック・レベル・バックアップ		0	0	block level backup
+ブロック化	ブロックか		0	0	blocking
+ブロック化因数	ブロックかいんすう		0	0	blocking factor
+ブロック間ギャップ	ブロックかんギャップ		0	0	interblock gap
+ブロック間隔	ブロックかんかく		0	0	interblock gap; IBG
+ブロック型特殊ファイル	ブロックがたとくしゅファイル		0	0	block special file
+ブロック検査	ブロックけんさ		0	0	block check
+ブロック長	ブロックちょう		0	0	block size; block length
+ブロック転送	ブロックてんそう		0	0	block transfer
+ブロック符号	ブロックふごう		0	0	block code
+ブロック連鎖	ブロックれんさ		0	0	block chaining
+競合アクセス業者	きょうごうアクセスぎょうしゃ		0	0	CAP; Competitive Access Provider
+競合整理処理	きょうごうせいりしょり		0	0	competitive control processing
+偶数パリティ	ぐうすうパリティ		0	0	even parity
+偶発時用手続き	ぐうはつじようてつづき		0	0	contingency procedure
+絶縁増幅器	ぜつえんぞうふくき		0	0	isolated amplifier
+絶対トラックアドレス	ぜったいトラックアドレス		0	0	absolute track address
+絶対パス名	ぜったいパスめい		0	0	absolute pathname
+絶対ベクトル	ぜったいベクトル		0	0	absolute vector
+絶対座標	ぜったいざひょう		0	0	absolute coordinate; absolute address
+絶対座標指令	ぜったいざひょうしれい		0	0	absolute command; absolute instruction
+絶対座標命令	ぜったいざひょうめいれい		0	0	absolute command; absolute instruction
+絶対番地	ぜったいばんち		0	0	absolute address
+部の見出し	ぶのみだし		0	0	division header
+部品表	ぶひんひょう		0	0	bill of material
+部分けた上げ	ぶぶんけたあげ		0	0	partial carry
+部分回復	ぶぶんかいふく		0	0	partial recovery
+部分語	ぶぶんご		0	0	partitive term
+部分参照子	ぶぶんさんしょうし		0	0	reference modifier
+部分実装	ぶぶんじっそう		0	0	partially populated
+部分実体	ぶぶんじったい		0	0	subobject
+部分全体関係	ぶぶんぜんたいかんけい		0	0	part-whole relation; partitive relation
+部分属性要求	ぶぶんぞくせいようきゅう		0	0	partial-attribute-request
+部分配列	ぶぶんはいれつ		0	0	array section
+部分配列添字	ぶぶんはいれつそえじ		0	0	section subscript
+部分文字列	ぶぶんもじれつ		0	0	partial (character) string; substring
+部分木	ぶぶんもく		0	0	subtree
+部分要素	ぶぶんようそ		0	0	subelement
+部分領域	ぶぶんりょういき		0	0	portion
+部分列	ぶぶんれつ		0	0	substring|subsequence
+部門名	ぶもんめい		0	0	organizational unit name
+物理アドレス	ぶつりアドレス		0	0	physical address
+物理アドレス拡張	ぶつりアドレスかくちょう		0	0	Physical Address Extension
+物理インタフェース	ぶつりインタフェース		0	0	physical interface
+物理エラー	ぶつりエラー		0	0	physical error
+物理コネクション	ぶつりコネクション		0	0	physical connection
+物理ノード	ぶつりノード		0	0	physical node
+物理フォーマット	ぶつりフォーマット		0	0	physical format
+物理ページ	ぶつりページ		0	0	physical page
+物理メッセージ	ぶつりメッセージ		0	0	physical message
+物理メディア	ぶつりメディア		0	0	physical media
+物理メモリ	ぶつりメモリ		0	0	physical memory
+物理リンク	ぶつりリンク		0	0	physical link
+物理レイヤ	ぶつりレイヤ		0	0	physical layer
+物理レコード	ぶつりレコード		0	0	physical record
+物理レコードアドレス	ぶつりレコードアドレス		0	0	physical record address
+物理記録密度	ぶつりきろくみつど		0	0	physical recording density
+物理構成	ぶつりこうせい		0	0	physical layout, organization
+物理信号制御副層	ぶつりしんごうせいぎょふくそう		0	0	physical communication control sublayer
+物理層	ぶつりそう		0	0	physical layer; PHY
+物理層媒体依存部	ぶつりそうばいたいいぞんぶ		0	0	physical medium dependent
+物理的安全保護	ぶつりてきあんぜんほご		0	0	physical security
+物理的回線	ぶつりてきかいせん		0	0	physical line; physical circuit
+物理的回送許可	ぶつりてきかいそうきょか		0	0	physical forwarding allowed; PD PR
+物理的回送禁止	ぶつりてきかいそうきんし		0	0	physical forwarding prohibited; PD PR
+物理的配達	ぶつりてきはいたつ		0	0	Physical Delivery; PD
+物理的配達アクセス単位	ぶつりてきはいたつアクセスたんい		0	0	Physical Delivery Access Unit; PDAU
+物理的配達アドレス構成要素	ぶつりてきはいたつアドレスこうせいようそ		0	0	physical delivery address components
+物理的配達サービス	ぶつりてきはいたつサービス		0	0	physical delivery service
+物理的配達サービス名	ぶつりてきはいたつサービスめい		0	0	physical delivery service name
+物理的配達システム	ぶつりてきはいたつシステム		0	0	Physical Delivery System; PDS
+物理的配達個人名	ぶつりてきはいたつこじんめい		0	0	physical delivery personal name
+物理的配達国名	ぶつりてきはいたつこくめい		0	0	physical delivery country name
+物理的配達組織名	ぶつりてきはいたつそしきめい		0	0	physical delivery organization name
+物理的配達郵便局アドレス構成要素	ぶつりてきはいたつゆうびんきょくアドレスこうせいようそ		0	0	physical delivery office address components
+物理的配達郵便局番号	ぶつりてきはいたつゆうびんきょくばんごう		0	0	physical delivery office number
+物理的配達郵便局名	ぶつりてきはいたつゆうびんきょくめい		0	0	physical delivery office name
+物理的配達領域	ぶつりてきはいたつりょういき		0	0	physical delivery domain
+物理的媒体	ぶつりてきばいたい		0	0	physical medium
+物理伝送路	ぶつりでんそうろ		0	0	physical link
+物理入力装置	ぶつりにゅうりょくそうち		0	0	physical input device
+物理番地	ぶつりばんち		0	0	physical address
+物理表現	ぶつりひょうげん		0	0	physical rendition
+分割バー	ぶんかつバー		0	0	division bar
+分割プロット	ぶんかつプロット		0	0	subplot
+分岐構成体	ぶんぎこうせいたい		0	0	branch construct
+分岐接続	ぶんきせつぞく		0	0	multipoint connection
+分岐予測	ぶんきよそく		0	0	branch prediction
+分散ＣＯＭ	ぶんさんシーオーエム		0	0	Distributed Component Object Model
+分散ＤｏＳ攻撃	ぶんさんディーオーエスこうげき		0	0	Distributed Denial of Service attacks
+分散コンピューティング	ぶんさんコンピューティング		0	0	distributed computing
+分散コンピューティング環境	ぶんさんコンピューティングかんきょう		0	0	Distributed Computing Environment; DCE
+分散データベース	ぶんさんデータベース		0	0	distributed data base
+分散データ処理	ぶんさんデータしょり		0	0	distributed data processing; DDP
+分散化	ぶんさんか		0	0	decentralization
+分散協調処理	ぶんさんきょうちょうしょり		0	0	distributed cooperative processing
+分散型データベース	ぶんさんがたデータベース		0	0	distributed database
+分散型データベース管理システム	ぶんさんがたデータベースかんりシステム		0	0	Distributed DataBase Management System; DDBMS
+分散型トランザクション	ぶんさんがたトランザクション		0	0	distributed transaction
+分散試験法	ぶんさんしけんほう		0	0	distributed test method
+分散処理システム	ぶんさんしょりシステム		0	0	distributed processing system
+分散処理環境	ぶんさんしょりかんきょう		0	0	DCE; Distributed Computing Environment
+分散制御	ぶんさんせいぎょ		0	0	decentralized control
+分散配置	ぶんさんはいち		0	0	distributed, decentralized arrangement
+分散分析法	ぶんさんぶんせきほう		0	0	analysis of variance
+分散名前解析	ぶんさんなまえかいせき		0	0	distributed name resolution
+分周器	ぶんしゅうき		0	0	frequency demultiplier; frequency divider
+分析形分類体系	ぶんせきがたぶんるいたいけい		0	0	analytical classification system
+分析合成形分類体系	ぶんせきごうせいがたぶんるいたいけい		0	0	analytico-synthetic classification system
+分析手法	ぶんせきしゅほう		0	0	analytical method
+分配法則	ぶんぱいほうそく		0	0	distributive law
+分離記号	ぶんりきごう		0	0	separator
+分離子	ぶんりし		0	0	separator
+分離子文字	ぶんりしもじ		0	0	separator character
+分離符	ぶんりふ		0	0	separator
+分類記号	ぶんるいきごう		0	0	class symbol; class mark
+分類作業	ぶんるいさぎょう		0	0	classifying
+分類体系	ぶんるいたいけい		0	0	classification system
+分類番号	ぶんるいばんごう		0	0	class number
+文キーワード	ぶんキーワード		0	0	statement keyword
+文ラベル	ぶんラベル		0	0	statement label
+文化圏固有動作	ぶんかけんこゆうどうさ		0	0	locale-specific behavior
+文関数	ぶんかんすう		0	0	statement function
+文献の選択	ぶんけんのせんたく		0	0	selection of documents
+文献検索	ぶんけんけんさく		0	0	document retrieval
+文献集	ぶんけんしゅう		0	0	documentation
+文識別子	ぶんしきべつし		0	0	text identifier
+文書アイコン	ぶんしょアイコン		0	0	document icon
+文書クラス	ぶんしょクラス		0	0	document class
+文書クラス記述部	ぶんしょクラスきじゅつぶ		0	0	document class description
+文書ファイル	ぶんしょファイル		0	0	document file
+文書応用仕様	ぶんしょおうようしよう		0	0	document application profile
+文書化	ぶんしょか		0	0	documentation
+文書概要	ぶんしょがいよう		0	0	document profile
+文書概要水準	ぶんしょがいようすいじゅん		0	0	document profile level
+文書割付け根	ぶんしょわりつけこん		0	0	document layout root
+文書割付け処理	ぶんしょわりつけしょり		0	0	document layout process
+文書型	ぶんしょがた		0	0	document type
+文書型指定	ぶんしょがたしてい		0	0	document type specification
+文書型宣言	ぶんしょがたせんげん		0	0	document type declaration
+文書型宣言部分集合	ぶんしょがたせんげんぶぶんしゅうごう		0	0	document type declaration subset
+文書型定義	ぶんしょがたていぎ		0	0	document type definition; DTD
+文書実現値	ぶんしょじつげんち		0	0	document instance
+文書実現値集合	ぶんしょじつげんちしゅうごう		0	0	document instance set
+文書処理応用	ぶんしょしょりおうよう		0	0	text processing application
+文書体系	ぶんしょたいけい		0	0	document architecture; document body
+文書体系クラス	ぶんしょたいけいクラス		0	0	document architecture class
+文書体系水準	ぶんしょたいけいすいじゅん		0	0	document architecture level
+文書読取り装置	ぶんしょよみとりそうち		0	0	document reader
+文書文字集合	ぶんしょもじしゅうごう		0	0	document character set
+文書要素	ぶんしょようそ		0	0	document element
+文書論理根	ぶんしょろんりこん		0	0	document logical root
+文章処理	ぶんしょうしょり		0	0	text processing
+文章単位	ぶんしょうたんい		0	0	text unit
+文内要素	ぶんないようそ		0	0	statement entity
+文番号	ぶんばんごう		0	0	statement label
+文法エラー	ぶんぽうエラー		0	0	grammar error; syntax error
+文法チェッカ	ぶんぽうチェッカ		0	0	grammar checker
+文脈に敏感	ぶんみゃくにびんかん		0	0	context sensitive
+文脈依存文法	ぶんみゃくいぞんぶんぽう		0	0	context-sensitive grammar
+文脈自由	ぶんみゃくじゆう		0	0	context-free
+文脈自由文法	ぶんみゃくじゆうぶんぽう		0	0	context-free grammar
+文脈上の区切り子	ぶんみゃくじょうのくぎりし		0	0	delimiter-in-context
+文脈上の選択字句	ぶんみゃくじょうのせんたくじく		0	0	contextually optional token
+文脈上の選択要素	ぶんみゃくじょうのせんたくようそ		0	0	contextually optional element
+文脈上の必す字句	ぶんみゃくじょうのひっすじく		0	0	contextually required token
+文脈上の必す要素	ぶんみゃくじょうのひっすようそ		0	0	contextually required element
+文脈宣言	ぶんみゃくせんげん		0	0	contextual declaration
+文脈列	ぶんみゃくれつ		0	0	contextual sequence
+其れと	それと		0	1	and then; in addition to that; also; even so
+そこら中;其処ら中	そこらじゅう		0	0	everywhere; all over the place
+	ブラザー		0	0	brother (usu. in names of films, companies, etc.)
+物価上昇率	ぶっかじょうしょうりつ		0	0	price escalation rate; price increase rate; inflation
+物価上昇	ぶっかじょうしょう		0	0	price increase; prise rise
+文法形式	ぶんぽうけいしき		0	0	grammatical form
+絶対静止	ぜったいせいし		0	0	absolute rest
+豚めし;豚飯	ぶためし		0	0	pork with rice
+豊後梅	ぶんごうめ;ブンゴウメ		0	0	Bungo Japanese apricot; Prunus mume var. bungo
+文芸評論家	ぶんげいひょうろんか		0	0	literary critic
+文芸批評家	ぶんげいひひょうか		0	0	literary critic
+分注器	ぶんちゅうき		0	0	dispensing burette
+ブロンズ色	ブロンズいろ		0	0	bronze (coloured)
+そちら様;其方様	そちらさま		0	0	you
+文化摩擦	ぶんかまさつ		0	0	cultural friction
+分離主義	ぶんりしゅぎ		0	0	separatism; secessionism
+分離論	ぶんりろん		0	0	separatism; secessionism
+延命草	えんめいそう		0	0	plectranthus
+斑毛;駁毛	ぶちげ		0	0	leopard (horse coat pattern)
+延べ受講者数	のべじゅこうしゃすう		0	0	total number of trainees
+それ自身;其れ自身	それじしん		0	0	itself; himself; herself
+究竟	くきょう		0	0	culmination; conclusion
+文芸家	ぶんげいか		0	0	man of letters; writer
+豚菜	ぶたな;ブタナ		0	0	cat's-ear (Hypochoeris radicata); false dandelion
+叶わぬ時の神頼み	かなわぬときのかみだのみ		0	0	turning to God only in one's trouble
+その時はその時;其の時は其の時	そのときはそのとき		0	0	we'll cross that bridge when we get there; we'll think about it when the time comes
+文は人なり	ぶんはひとなり		0	0	the style is the man; the style is the man himself
+分子軌道	ぶんしきどう		0	0	molecular orbital; MO
+	ブチレン		0	0	butylene
+物理法則	ぶつりほうそく		0	0	physical law; laws of physics
+零余子	むかご;ぬかご;れいよし;ムカゴ		0	1	bulbil (esp. of a Japanese yam); propagule; brood bud
+無;不	ぶ		0	0	un-; non-|bad ...; poor ...
+付子;附子	ぶし;ぶす		0	0	dried aconite root
+其れなればこそ	それなればこそ		0	1	for that very reason
+其れなし	それなし		0	1	without that
+怒鳴り散らす;呶鳴り散らす	どなりちらす	5	0	0	to yell; to rant; to rave
+武闘	ぶとう		0	0	armed struggle
+絶技	ぜつぎ		0	0	special move (e.g. in martial arts)
+ブレンステッド酸塩基	ブレンステッドさんえんき		0	0	Bronsted acids and bases
+	ブリックパック;ブリック・パック		0	0	(juice) carton
+ぶっ飛び	ぶっとび		0	0	flying far; blasting (e.g. into the sky); powerful jump; leap
+ぶっ飛ぶ;打っ飛ぶ	ぶっとぶ	5	0	0	to fly (with great force); to blast (e.g. into the sky)|to lack common sense|to be extremely surprised (by)
+不気味の谷	ぶきみのたに		0	0	uncanny valley (hypothesis about humanoid robots)
+ぶっ込み釣り;ぶっこみ釣り;打っ込み釣り;ブッコミ釣り	ぶっこみづり=ぶっ込み釣り,ぶっこみ釣り,打っ込み釣り;ブッコミづり=ブッコミ釣り		0	0	bottom fishing; legering
+打っ込み	ぶっこみ;ブッコミ		0	1	hitting; striking|throwing; tossing|mixing|wearing|bottom fishing; legering
+其れ処;其処	それどころ		0	1	(not) so much; (not) that much
+物質交代	ぶっしつこうたい		0	0	substance metabolism
+ぶっ込む;打っ込む	ぶっこむ	5	0	1	to hit; to strike; to smash; to hammer in|to throw; to toss; to cast|to mix|to wear (sword, etc.); to carry
+文書印紙税	ぶんしょいんしぜい		0	0	document duty stamp
+ブーイングの手紙	ブーイングのてがみ		0	0	letter of protest
+島人参	ちでーくに;チデークニ		0	0	type of yellow carrot grown in Okinawa
+	ブギーマン		0	0	bogeyman; boogeyman; bogyman; boogieman
+分岐学	ぶんきがく		0	0	cladistics
+豚インフルエンザ	ぶたインフルエンザ		0	0	swine influenza
+	ブリー		0	0	Brie
+	ブカティーニ		0	0	bucatini
+	ブリスケット		0	0	brisket
+	ブリスケ		0	0	brisket
+文脈自由言語	ぶんみゃくじゆうげんご		0	0	context-free language
+	ブラックミュージック;ブラック・ミュージック		0	0	African-American music
+	ブラインシュリンプ;ブライン・シュリンプ		0	0	brine shrimp (Artemia salina)
+	ブッディスト		0	0	Buddhist
+仏詣;物詣	ぶっけい		0	0	act of visiting a Shinto shrine or Buddhist temple
+分泌腺	ぶんぴつせん		0	0	secretory gland
+文化哲学	ぶんかてつがく		0	0	philosophy of culture
+Ｖシネマ	ブイシネマ		0	0	film released direct-to-video (trademark of Toei Company)
+	ブラキオサウルス		0	0	brachiosaurus; brachiosaur
+その筋;其の筋	そのすじ		0	0	that field|the authorities (esp. the police)
+その折り;其の折	そのおり		0	0	on that occasion; at that time
+それにも拘わらず;其れにもかかわらず;其れにも拘わらず	それにもかかわらず		0	1	nonetheless; nevertheless
+それ自体;其れ自体	それじたい		0	0	in itself; the thing itself; this itself; for its own sake
+それ相応;其れ相応	それそうおう		0	0	appropriate; suitable; proper; fitting
+ぶった切る;打った切る;打っ手切る	ぶったぎる	5	0	0	to chop (a branch, etc.)
+ぶん投げる;打ん投げる	ぶんなげる	1	0	0	to throw (strongly, violently, etc.)
+文語文法	ぶんごぶんぽう		0	0	grammar of the classical literature; classical grammar
+文化相対主義	ぶんかそうたいしゅぎ		0	0	cultural relativism
+延齢草	えんれいそう;エンレイソウ		0	1	Trillium smallii (species of trillium)
+	ブチルアルコール;ブチル・アルコール		0	0	butyl alcohol
+ビン底メガネ;瓶底メガネ;瓶底眼鏡	ビンぞこメガネ=ビン底メガネ;びんぞこメガネ=瓶底メガネ;びんぞこめがね=瓶底眼鏡		0	0	thick glasses; bottle bottom glasses
+	ブロム		0	0	bromine
+	ブッドレア		0	0	buddleia (esp. the butterfly bush, Buddleja davidii)
+絶待	ぜつだい;ぜったい		0	0	absoluteness; incomparability; supremacy
+蝶豆	ちょうまめ;チョウマメ		0	1	butterfly pea (Clitoria ternatea); Asian pigeonwings
+ブラシの木	ブラシのき;ブラシノキ		0	1	gray bottlebrush (Callistemon speciosus); grey bottlebrush
+ブフナー漏斗	ブフナーろうと		0	0	Buchner funnel
+競り手	せりて		0	0	bidder (e.g. in an auction)
+	ブラックスピリチュアルズ		0	0	black spirituals
+	ブランケットステッチ;ブランケット・ステッチ		0	0	blanket stitch
+	ブレンダー		0	0	blender
+	ブロックブッキング;ブロック・ブッキング		0	0	block booking; system where distributors sell multiple films to cinemas as a unit
+	ブロックポイント;ブロック・ポイント		0	0	block point
+	ブロッティングペーパー		0	0	blotting-paper
+	ブローランプ		0	0	blowlamp
+	ブリュー		0	0	blue
+	ブックディテクションシステム;ブック・ディテクション・システム		0	0	book detection system
+	ブックキーピング		0	0	bookkeeping
+	ブレーキシュー;ブレーキ・シュー		0	0	brake shoe
+	ブランデーグラス;ブランデー・グラス		0	0	brandy glass
+	ブリーフィング		0	0	briefing
+	ブロードキャスティング		0	0	broadcasting
+	ブラッシング		0	0	brushing|blushing (blotchiness or milkiness in paint applied to a surface)
+	ブッシュベビー;ブッシュ・ベビー		0	0	bush baby
+	ブッシング		0	0	bushing
+鳶鱝;鳶鱏;鳶エイ;鳶えい	とびえい=鳶鱝,鳶鱏,鳶えい;とびエイ=鳶エイ;トビエイ		0	1	Japanese eagle ray (Myliobatis tobijei)
+武闘家	ぶとうか		0	0	martial artist
+	ブラックティー;ブラック・ティー		0	0	black tea
+	ブラックボード		0	0	blackboard
+	ブリスターパック;ブリスター・パック		0	0	blister pack
+	ブリスター		0	0	blister
+	ブロックゲージ;ブロックゲジ;ブロック・ゲージ;ブロック・ゲジ		0	0	block gauge
+	ブロックプラン;ブロック・プラン		0	0	block plan
+	ブルーデージー;ブルー・デージー		0	0	blue daisy
+	ブルーノート;ブルー・ノート		0	0	blue note
+	ブギ		0	0	boogie-woogie
+	ブックケース		0	0	bookcase
+	ブートレグ		0	0	bootleg
+	ブーケガルニ;ブーケガルニー;ブーケ・ガルニ;ブーケ・ガルニー		0	0	bouquet garni
+	ブズーキ;ブズキ		0	0	bouzouki (instrument); bousouki
+	ブラ		0	0	bra
+	ブレース		0	0	brace
+	ブレーサー		0	0	bracer
+	ブラケットクリープ;ブラケット・クリープ		0	0	bracket creep
+	ブレーキドラム;ブレーキ・ドラム		0	0	brake drum
+	ブラスロック;ブラス・ロック		0	0	brass rock
+	ブリーダー		0	0	breeder
+	ブリックチーズ;ブリック・チーズ		0	0	brick cheese
+	ブライダルベール;ブライダル・ベール		0	0	bridal veil
+	ブライド		0	0	bride
+	ブリッグ		0	0	brig (ship)
+	ブリム		0	0	brim
+	ブロードクロス		0	0	broadcloth
+	ブロメライン		0	0	bromelain
+	ブロス		0	0	broth
+	ブルシン		0	0	brucine
+	ブイロボット		0	0	buoy robot
+	ブッシェル		0	0	bushel
+	ブタノール		0	0	butanol
+	ブラウンシュガー;ブラウン・シュガー		0	0	brown sugar
+武器輸出三原則	ぶきゆしゅつさんげんそく		0	0	Three Principles on arms exports
+ブドウ球菌;葡萄球菌	ブドウきゅうきん=ブドウ球菌;ぶどうきゅうきん=葡萄球菌		0	0	staphylococcus
+	ブリガンチン		0	0	brigantine
+	ブリリアンティン		0	0	brilliantine
+	ブーン;ぶーん;ぶうん		0	0	whirr; hum; buzz|whoosh; woosh; whiz
+ブレーキ片	ブレーキへん		0	0	brake shoe
+文化闘争	ぶんかとうそう		0	0	Kulturkampf (1872-1887)
+	ブレーンウォッシング		0	0	brainwashing
+	ブラックコンテンポラリー;ブラック・コンテンポラリー		0	0	black contemporary (music); contemporary soul music
+	ブラマンジェ;ブランマンジェ		0	0	blancmange
+瓶子草	へいしそう;ヘイシソウ		0	1	sarracenia
+	ブラックスプロイテーション		0	0	blaxploitation
+分留塔	ぶんりゅうとう		0	0	fractionating column
+分解者	ぶんかいしゃ		0	0	decomposer
+分解性プラスチック	ぶんかいせいプラスチック		0	0	degradable plastic
+分解電圧	ぶんかいでんあつ		0	0	decomposition voltage
+分解蒸留	ぶんかいじょうりゅう		0	0	cracking (in petroleum refining)
+延齢	えんれい		0	0	longevity; prolonging one's life
+島原の乱	しまばらのらん		0	0	Shimabara Rebellion (1637-1638)
+零れ幸い;こぼれ幸い	こぼれざいわい		0	0	unexpected piece of good luck; windfall
+零れ;溢れ	こぼれ		0	1	spilling; spill|leavings; leftovers
+	ブックストア		0	0	bookstore
+	ブックストラップ;ブック・ストラップ		0	0	book strap
+侮蔑語	ぶべつご		0	0	degrading language (language used to lower the position of the listener)
+ぶち上げる;打ち上げる;打上げる;打ち挙げる	ぶちあげる	1	0	0	to make a bold speech; to make a bold statement
+文化科学	ぶんかかがく		0	0	cultural science (Rickert's "Kulturwissenschaft")
+文章法	ぶんしょうほう		0	0	method of writing|syntax
+分粒	ぶんりゅう		0	0	sizing; grading
+分離器;分離機	ぶんりき		0	0	separator; extractor
+分捕り	ぶんどり		0	0	snatching; snatched item
+分析的	ぶんせきてき		0	0	analytical; analytic
+究極要因	きゅうきょくよういん		0	0	final cause
+仏教思想	ぶっきょうしそ		0	0	Buddhist thought; Buddhist concept
+零式艦上戦闘機	れいしきかんじょうせんとうき		0	0	A6M Zero fighter
+部別	ぶべつ		0	0	sorting
+撫する	ぶする	s	0	0	to stroke; to caress
+文芸評論	ぶんげいひょうろん		0	0	literary criticism
+文庫版	ぶんこばん		0	0	paperback edition
+	ブスブス;プスプス;ぷすぷす;ぶすぶす		0	0	sputtering; smoldering|repeated thrusting into something (sword, needle, etc.); pricking repeatedly|mutterings of discontent; faint sounds of complaint
+艶々しい;艶艶しい	つやつやしい	i	0	0	glossy
+	ブリックス		0	0	BRIC, BRICs (Brazil, Russia, India, China), referring especially to the fast-growing economies of these countries
+絶えざる	たえざる		0	0	constant; incessant; without break; continuous
+ぶっ放す;ブッ放す;打っ放す	ぶっぱなす=ぶっ放す,打っ放す;ブッぱなす=ブッ放す	5	0	0	to fire a gun; to let off a gun; to loose off a shell
+打ち放す	ぶちはなす	5	0	0	to unsheath a sword; to slay
+	ぷっつり;ぶっつり;ふっつり;ぷつん;ふつり;ぷつり		0	0	breaking off; snapping off|suddenly stopping
+陶片	とうへん		0	0	potsherd; shard; fragment of pottery
+仏牙	ぶつげ		0	0	tooth of Buddha recovered from his cremated ashes
+陶片追放	とうへんついほう		0	0	ostracism
+零元	れいげん		0	0	zero element
+部活動	ぶかつどう		0	0	club activities; extracurricular activities
+文化帝国主義	ぶんかていこくしゅぎ		0	0	cultural imperialism
+蝶斑	ちょうはん;チョウハン		0	1	raccoon butterflyfish (Chaetodon lunula); moon butterflyfish
+文尾	ぶんび		0	0	end of a sentence; sentence final
+延べ語数	のべごすう		0	0	total number of words used (in a text)
+當十錢	とうじゅうぜん		0	0	type of bronze Chinese coin first issued under Emperor Yuan of the Southern Liang dynasty worth the value of ten iron coins
+瓶掛	びんかけ		0	0	instrument used in tea ceremony
+分蜜糖	ぶんみつとう		0	0	centrifugal sugar; sugar freed from liquid by a centrifuge
+無事か	ぶじか		0	0	(are you) alright?; (are you) OK?
+	ナガニザ;ブラウンサージャンフィッシュ;ブラウンサージョンフィッシュ		0	0	brown surgeonfish (Acanthurus nigrofuscus, species of Indo-Pacific tang)
+ぶら下がり	ぶらさがり		0	0	cornering someone by lying in wait, e.g. for an unexpected interview or photograph; doorstepping|hanging; dangling
+文彩;文采	ぶんさい		0	0	figure of speech
+	ブラックピラミッドバタフライフィッシュ		0	0	brown-and-white butterflyfish (Hemitaurichthys zoster); black pyramid butterflyfish
+	ゴールデンバタフライフィッシュ;ブラックチークバタフライフィッシュ		0	0	bluecheek butterflyfish (Chaetodon semilarvatus); addis butterflyfish; golden butterflyfish; redlined butterflyfish
+	サンゴアイゴ;ブルースポッティド・スパインフト;ブルースポッティドスパインフト		0	0	blue-spotted spinefoot (Siganus corallinus, species of Indo-West Pacific rabbitfish); coral rabbitfish; orange spinefoot
+	ブラックアイラビットフィッシュ;ブラックアイ・ラビットフィッシュ		0	0	blackeye rabbitfish (Siganus puelloides, species of rabbitfish found in the Maldives and the Similan Islands)
+	ブチアイゴ;ゴールドスポッティド・スパインフット;ゴールドスポッティドスパインフット		0	0	goldspotted spinefoot (Siganus punctatus, species of Western Pacific rabbitfish); gold-spotted rabbitfish
+部分加群	ぶぶんかぐん		0	0	submodule
+	ブラックフォックスフェイス;ブラック・フォックスフェイス		0	0	black foxface (Siganus niger); species of rabbitfish endemic to Tonga
+	ブルーエンゼル;ブルー・エンゼル		0	0	blue angelfish (Holacanthus isabelita)
+	ブラックスポッティドバタフライフィッシュ;ブラックスポッティド・バタフライフィッシュ		0	0	black-spotted butterflyfish (Chaetodon nigropunctatus); mystery butterflyfish
+	ブラックバーンズバタフライフィッシュ		0	0	brownburnie (Chaetodon blackburnii); Blackburn's butterflyfish
+	ブルーリングエンジェルフィッシュ;ブルー・リング・エンジェルフィッシュ		0	0	bluering angelfish (Pomacanthus annularis)
+	ブルースポッティドエンジェルフィッシュ;ホシゾラヤッコ		0	0	bluespotted angelfish (Chaetodontoplus caeruleopunctatus)
+	ブルーフェイスエンジェルフィッシュ;ブルー・フェイス・エンジェルフィッシュ		0	0	blueface angelfish (Chaetodontoplus personifer); Personifer angelfish
+	ブラックフィンコーラルフィッシュ		0	0	blackfin coralfish (Chelmon muelleri); Muller's coralfish; Müller's coralfish
+	ブラジリアンロングスナウトバタフライフィッシュ		0	0	Brazilian butterflyfish (Prognathodes brasiliensis)
+	ブラックテールラス		0	0	blacktail wrasse (Thalassoma ballieui); Ballieu's wrasse
+	ブルーヘッド		0	0	bluehead (Thalassoma bifasciatum); bluehead wrasse
+分譲マンション	ぶんじょうマンション		0	0	condo; condominium; condominium apartment
+	ブルーアンドイエロークロミス		0	0	Limbaugh's damselfish (Chromis limbaughi); blue-and-yellow chromis
+	ブルースポッティドサージャント		0	0	pearly sergeant (Abudefduf margariteus)
+	インディアンクロミス;ブラックテールクロミス		0	0	blacktail chromis (Chromis nigrura)
+	サウスアフリカンクロミス;ブルースポッティドクロミス		0	0	blue-spotted chromis (Chromis dasygenys)
+	ブラウンクロミス		0	0	brown chromis (Chromis multilineata); yellow-edge chromis
+	ブラウンプラー		0	0	brown puller (Chromis hypsilepis); one-spot chromis
+	ブラックスミス		0	0	blacksmith (Chromis punctipinnis); blacksmith chromis
+	ブルーアクシルクロミス		0	0	blue-axil chromis (Chromis caudalis); dusky puller
+	ブルークロミス		0	0	blue chromis (Chromis cyanea)
+	ブラックスポットホッグフィッシュ		0	0	blackspot hogfish (Bodianus opercularis); candystripe hogfish
+	ブラックバーホッグフィッシュ		0	0	blackbar hogfish (Bodianus speciosus)
+	ブラックバンディッドホッグフィッシュ		0	0	black-banded hogfish (Bodianus macrourus, formerly Bodianus hirsutus)
+	ブルズアイピグミーゴビー;ブルズアイ・ピグミー・ゴビー		0	0	bullseye pygmy goby (Trimma tauroculum, found in Palau)
+	カンランハギ;ブラックスポットサージャンフィッシュ;ブラックスポットサージョンフィッシュ		0	0	black-spot surgeonfish (Acanthurus bariene, species of tang found from Mozambique and Maldives to the western Pacific); roundspot surgeonfish; bariene surgeonfish; eye-spot surgeon
+	ナンヨウハギ;ドリー;パレット・サージャン;パレット・サージョン;パレットサージョン;パレットサージャンフィッシュ;パレットサージョンフィッシュ;ブルー・タン;ブルータン		0	0	palette surgeonfish (Paracanthurus hepatus, species of Indo-Pacific tang); palette surgeon; blue surgeonfish; blue tang
+	ブラックマウスドッグフィッシュ		0	0	blackmouth catshark (Galeus melastomus, found in the Northeast Atlantic and Mediterranean)
+	ブブゼラ		0	0	vuvuzela (South African plastic blowing horn)
+ブルガリア語	ブルガリアご		0	0	Bulgarian (language); Bulgar
+分有	ぶんゆう		0	0	partial ownership; possession in portions
+	ブラジルヒラガシラ		0	0	Brazilian sharpnose shark (Rhizoprionodon lalandii, species of requiem shark found in the western Atlantic Ocean)
+	ブロードノーズセブンギルシャーク;ブロードノーズ・セブンギル・シャーク		0	0	broadnose sevengill shark (Notorynchus cepedianus, species of circumglobal cow shark with 7 gill slits)
+	ブラックジョーク;ブラック・ジョーク		0	0	black joke; black comedy; morbid humor
+ぶっ倒す;打っ倒す	ぶったおす	5	0	0	to knock down
+仏種;佛種	ぶっしゅ		0	0	seed of Buddhahood|something that makes it possible to attain Buddhahood|teaching of Buddha which make it possible to be enlightened
+ぶら下がり取材	ぶらさがりしゅざい		0	0	doorstop interview; doorstep interview; on-the-move interview; informal interview in which reporters surround a public figure and prod him for an off-the-cuff response
+	ブルーラインドサージョンフィッシュ;ブルーラインドサージャンフィッシュ		0	0	bluelined surgeonfish (Acanthurus nigroris, species of Indo-Pacific tang)
+	ブルーラインドサージョン;ブルーラインドサージャン;ブルーラインドシャージャン		0	0	bluelined surgeon (Acanthurus nubilus, species of Indo-West Pacific tang)
+	ブルータンサージョンフィッシュ;ブルータンサージャンフィッシュ		0	0	blue tang surgeonfish (Acanthurus coeruleus, species of Atlantic tang)
+	ブラックバーレッドサージョンフィッシュ;ブラックバーレッドサージャンフィッシュ		0	0	black-barred surgeonfish (Acanthurus polyzona, species of tang known only from Mauritius, Réunion, Madagascar, and the Comoro Islands)
+	ブラックサージョンフィッシュ;ブラックサージャンフィッシュ;ブラック・サージャンフィッシュ		0	0	black surgeonfish (Acanthurus gahhm, species of tang endemic to the Red Sea and the Gulf of Aden in the western Indian Ocean)
+艶消しガラス;つや消しガラス;艶消し硝子	つやけしガラス		0	0	frosted glass
+分枝	ぶんし		0	0	bifurcation; branch; branching; branched chain|branched|rami-
+分生子	ぶんせいし		0	0	conidia; conidiospore; conidium; conidio-|conidial
+分離片	ぶんりへん		0	0	sequestrum; discerption|sequestral|sequestro-
+仏所	ぶっしょ		0	0	place containing a Buddhist image|place containing a Buddha; pure land|independent workshop of Buddhist sculptors (from the Heian period onward)
+零本	れいほん		0	0	fragmentary remains of a large set of writings; the odd volume; a few pages
+鳶足	とんびあし		0	0	sitting position similar to seiza (but with both legs splayed out slightly and one's backside resting directly on the ground)
+文学書	ぶんがくしょ		0	0	book; literary work
+仏桑花;仏桑華	ぶっそうげ;ブッソウゲ		0	1	Chinese hibiscus (Hibiscus rosa-sinensis)
+	ブレーキライト;ブレーキ・ライト		0	0	brake light; brakelight
+分光計	ぶんこうけい		0	0	spectrometer
+桶屋	おけや		0	0	bucket maker; well maker; cooper; hooper
+島寒菊	しまかんぎく;シマカンギク		0	1	chrysanthemum (Chrysanthemum indicum)
+物外	ぶつがい		0	0	transcendent world; world outside of the material world; somewhere removed from the world
+	ブナ		0	0	Buna; brand-name synthetic rubber
+	ブラックティップリーフシャーク;ブラックティップ・リーフ・シャーク		0	0	blacktip reef shark (Carcharhinus melanopterus, species of requiem shark mostly found in the Indo-Pacific)
+競	くら		0	0	contest; match
+仏足石	ぶっそくせき		0	0	footprint of the Buddha carved in stone
+	ぶりこ		0	0	sailfin sandfish eggs
+分国法	ぶんこくほう		0	0	laws established by daimyo applicable only in their own domain (during the Warring States period)
+延いて;延て	ひいて		0	1	not only ... but also; in addition to; consequently
+分裂選挙	ぶんれつせんきょ		0	0	split election (where two or more candidates from the same party stand)
+分子イメージング	ぶんしイメージング		0	0	molecular imaging
+分解検査	ぶんかいけんさ		0	0	overhaul; check-up; inspection
+打裂羽織;打裂き羽織;打割羽織	ぶっさきばおり		0	0	haori coat used by soldiers
+武徳殿	ぶとくでん		0	0	building on the greater palace grounds used by the emperor for viewing horse racing, horseback archery, etc.|martial arts practice hall at Heian Shrine (est. in 1895 by the Dai Nippon Butoku Kai, now defunct)
+武家造り;武家造	ぶけづくり		0	0	samurai-house style (Kamakura period)
+部誌	ぶし		0	0	club journal; club notebook
+惶懼	こうく		0	0	being struck with awe
+	ブラバン		0	0	brass band
+物質界	ぶっしつかい		0	0	material world
+歩掛り	ぶがかり		0	0	labor productivity unit; productivity; production rate; man hours
+文展	ぶんてん		0	0	Bunten exhibition; art exhibition sponsored by the Ministry of Education (antecedent of the Nitten exhibition)
+分取	ぶんしゅ		0	0	fractionation; batching; isolation
+島田髷	しまだまげ;しまだわげ		0	0	pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure
+島田	しまだ		0	0	pompadour-like hair style, popular for unmarried women in the Edo period; shimada coiffure
+無愛嬌;無愛敬	ぶあいきょう		0	0	unamiability|brusque; unfriendly; unsociable; curt
+蝶よ花よ	ちょうよはなよ		0	0	bringing up (one's daughter) like a princess
+絶好機	ぜっこうき		0	0	golden opportunity
+物憂げ;もの憂げ;物うげ;懶げ	ものうげ		0	0	languorous; weary; listless|somber; sombre; gloomy; despondent
+分裂症	ぶんれつしょう		0	0	schizophrenia
+もの臭い;物臭い;懶い	ものぐさい	i	0	0	troublesome; bothersome; burdensome
+其れはそうとして	それはそうとして		0	1	anyway; by the way; incidentally; well
+Ｖ;ｖ	ブイ;ヴィー		0	0	V; v|victory
+仏土	ぶつど		0	0	realm of a Buddha; Pure Land; paradise|Buddhist country; land where Buddha has appeared to spread his teachings
+慶春	けいしゅん		0	0	Happy New Year
+ブン屋;ぶん屋	ブンや=ブン屋;ぶんや=ぶん屋		0	0	newspaper reporter
+分屯基地	ぶんとんきち		0	0	sub base; sub-base; minor base
+分屯地	ぶんとんち		0	0	vice-camp; sub-camp
+分屯	ぶんとん		0	0	vice-; sub-
+競り;糶り;競;糶	せり		0	0	competing; competition|auction
+その昔;其の昔	そのむかし		0	0	a long time ago; in those days
+その辺;其の辺	そのへん		3	0	around there; near there|or thereabouts; or so|such a matter; such a thing
+其れ者;其者	それしゃ		0	0	expert|geisha; prostitute
+其れと無しに	それとなしに		0	1	indirectly
+其とはなしに	それとはなしに		0	1	indirectly
+ブラジリアン柔術	ブラジリアンじゅうじゅつ		0	0	Brazilian jiu-jitsu
+文脈化	ぶんみゃくか		0	0	contextualization
+	ブリート;ブリトー		0	0	burrito
+	ブルスケッタ		0	0	bruschetta
+部分一致	ぶぶんいっち		0	0	partial match; matching a search term with sub-string within a field
+その先;其の先	そのさき		0	0	beyond that point; after that
+	ブテン		0	0	butene
+ぶつかり合う;打つかり合う	ぶつかりあう	5	0	0	to collide; to clash
+ぶつかり合い	ぶつかりあい		0	0	collision; clashing
+文芸誌	ぶんげいし		0	0	literary magazine
+文芸雑誌	ぶんげいざっし		0	0	literary magazine
+仏智	ぶっち		0	0	omniscience (of a buddha)
+部分割	ぶぶんかつ		0	0	meroblastic cleavage; partial cleavage
+ブアン固定	ブアンこてい		0	0	Bouin fixation
+ブアン固定液	ブアンこていえき		0	0	Bouin's solution; Bouin's fluid; Bouin's fixative
+ブアン液	ブアンえき		0	0	Bouin's fluid
+	ぶるん;ぶるり		0	0	with a vroom; with a sudden shaking
+文学理論	ぶんがくりろん		0	0	literary theory
+部費	ぶひ		0	0	club budget; club expense
+延滞料	えんたいりょう		0	0	arrears; late fee; delinquent account charge
+文科大学	ぶんかだいがく		0	0	liberal arts college
+ブランド化	ブランドか		0	0	branding
+分離可能	ぶんりかのう		0	0	separable; detachable
+絶対的観念論	ぜったいてきかんねんろん		0	0	absolute idealism
+部分溶融	ぶぶんようゆう		0	0	partial fusion; partial melting
+	ブルシャーク;ブル・シャーク		0	0	bull shark (Carcharhinus leucas)
+	ブロッチドフォックスフェイス;ブロッチド・フォックスフェイス		0	0	blotched foxface (Siganus unimaculatus, species of Western Pacific rabbitfish)
+	ブラックバックバタフライフィッシュ;ブラックバック・バタフライフィッシュ		0	0	blackback butterflyfish (Chaetodon melannotus, species found in the Indo-Pacific)
+分子ガストロノミー	ぶんしガストロノミー		0	0	molecular gastronomy
+	ぶらりぶらり		0	0	dangling heavily; swaying to and fro; swinging
+仏位	ぶつい		0	0	buddha state (ultimate level of Buddhist enlightenment); buddhahood
+零半	ゼロはん;ゼロハン		0	1	50cc motorbike
+部民	べみん;ぶみん		0	0	people belonging to a hereditary occupation group (Yamato period)
+	ブラックツリーモニター;ブラック・ツリー・モニター		0	0	black tree monitor (Varanus beccarii, species of monitor lizard from the Aru Islands of eastern Indonesia); Beccari's monitor
+物神性	ぶっしんせい		0	0	fetish character (in Marx's commodity fetishism)
+ぶつ切り;打つ切り	ぶつぎり		0	0	chunk; lump; thick slice; cutting into chunks
+陶板;陶盤	とうばん		0	0	ceramic tile; ceramic panel; porcelain tile
+島嶼国;島しょ国	とうしょこく		0	0	island country
+武器輸出	ぶきゆしゅつ		0	0	arms exports
+零空間;ゼロ空間	ぜろくうかん=零空間;れいくうかん=零空間;ゼロくうかん=ゼロ空間		0	0	null space
+礬水;礬砂;陶砂	どうさ;ドーサ		0	1	dōsa; sizing solution made of alum and glue for treating washi
+陶物	すえもの		0	0	earthenware; pottery; china
+零点振動	れいてんしんどう		0	0	zero-point vibration; zero-point motion
+部分群	ぶぶんぐん		0	0	subgroup
+鯯;拶双魚	さっぱ;サッパ		0	1	Japanese sardinella (Sardinella zunasi)
+鰤擬	ぶりもどき;ブリモドキ		0	1	pilot fish (Naucrates ductor)
+武鯛;不鯛	ぶだい;ブダイ		0	1	Japanese parrotfish (Calotomus japonicus)
+	ブラックアロワナ;ブラック・アロワナ		0	0	black arowana (Osteoglossum ferreirai)
+ぶっ違い;打っ違い	ぶっちがい		0	0	diagonal cross; x-shaped cross
+分裂症患者	ぶんれつしょうかんじゃ		0	0	schizophrenic
+部分入れ歯	ぶぶんいれば		0	0	partial denture
+文具店	ぶんぐてん		0	0	stationery store; stationery shop; stationer's
+絶対悪	ぜったいあく		0	0	absolute evil
+ブランド志向	ブランドしこう		0	0	brand loyalty; brand-orientation; brand consciousness; infatuation with big-name brands
+文化博物館	ぶんかはくぶつかん		0	0	cultural museum; museum of culture
+絶縁抵抗計	ぜつえんていこうけい		0	0	insulation resistance tester
+武器取引	ぶきとりひき		0	0	arms business; arms dealing; weapons trade; weapons dealing
+文化革命	ぶんかかくめい		0	0	cultural revolution
+仏教国	ぶっきょうこく		0	0	Buddhist country
+凶悪犯人	きょうあくはんにん		0	0	heinous criminal; vicious criminal
+絶飲食	ぜついんしょく		0	0	fasting
+文明人	ぶんめいじん		0	0	civilized person; civilized people
+部長刑事	ぶちょうけいじ		0	0	detective-sergeant
+武器弾薬	ぶきだんやく		0	0	arms and ammunition; weapons and ammunition
+	ブラキカム		0	0	Brachycome (genus of asters, esp. the swan river daisy, Brachycome iberidifolia); Brachyscome
+豚コレラ	とんコレラ;ぶたコレラ		0	0	hog cholera; swine fever
+文化包丁	ぶんかぼうちょう		0	0	all-purpose knife
+文化系	ぶんかけい		0	0	cultural
+	ブロージョブ;ブロウジョブ;ブロー・ジョブ		0	0	blow job; BJ
+文学雑誌	ぶんがくざっし		0	0	literary magazine
+凶悪性	きょうあくせい		0	0	extreme brutality; atrocity; heinousness; heinous nature
+物価下降	ぶっかかこう		0	0	price fall; fall in prices
+文章力	ぶんしょうりょく		0	0	writing ability
+	ブッシュドノエル;ビュッシュドノエル;ブッシュ・ド・ノエル;ビュッシュ・ド・ノエル		0	0	bûche de Noël; Yule log (cake)
+武力行使容認決議	ぶりょくこうしようにんけつぎ		0	0	resolution authorizing the use of force
+仏足石の歌	ぶっそくせきのうた		0	0	poems inscribed beside the stone Buddha Foot monument at Yakushi Temple in Nara
+仏足石歌	ぶっそくせきか		0	0	poems inscribed beside the stone Buddha Foot monument at Yakushi Temple in Nara
+仏足石歌体	ぶっそくせきかたい		0	0	form of poetry found on the stone Buddha Foot monument at Yakushi Temple in Nara (following a 5-7-5-7-7-7 moraic pattern)
+こぼれ種;零れ種	こぼれだね;こぼれダネ		0	0	self-sown seed; self-sown seedling|illegitimate child (e.g. of one's servant)
+仏涅槃	ぶつねはん		0	0	the death of Shakyamuni Buddha|Buddhist service held on the day of Buddha's death (orig. 15th of the 2nd month, now 15th of the 3rd month)
+仏涅槃忌	ぶつねはんき		0	0	Buddhist service held on the day of Buddha's death (orig. 15th of the 2nd month, now 15th of the 3rd month)
+武道館	ぶどうかん		0	0	martial arts stadium
+舞台に立つ	ぶたいにたつ	5	0	0	to appear on the stage
+ブドウ搾り器;ブドウ搾り機;葡萄絞り機;葡萄搾り機;葡萄絞り器;葡萄搾り器	ブドウしぼりき=ブドウ搾り器,ブドウ搾り機;ぶどうしぼりき=葡萄絞り機,葡萄搾り機,葡萄絞り器,葡萄搾り器		0	0	winepress; wine-press
+その事;其の事;其事	そのこと		0	1	that; the matter in question
+分権化	ぶんけんか		0	0	decentralization (of power); decentralisation
+ぶつけ合う	ぶつけあう	5	0	0	to knock (ideas) against each other; to present competing ideas; to have a lively exchange of ideas|to smash together; to crash into each other; to throw at each other
+Ｖリーグ	ブイリーグ		0	0	V-League (Japanese volleyball league)
+絶滅危機	ぜつめつきき		0	0	endangerment (of a species)
+絶滅危惧	ぜつめつきぐ		0	0	threatened (species); endangered
+絶滅危険種	ぜつめつきけんしゅ		0	0	endangered species
+鱶の鰭	ふかのひれ		0	0	shark fin
+鱶鰭スープ	ふかひれスープ		0	1	shark fin soup
+競馬予想	けいばよそう		0	0	racing tip; racing prediction
+分子状窒素	ぶんしじょうちっそ		0	0	molecular nitrogen
+分裂組織	ぶんれつそしき		0	0	meristematic tissue; meristem
+	ブールマニエ;ブール・マニエ		0	0	beurre manié
+ブール型	ブールがた		0	0	Boolean datatype
+ブーリアン演算	ブーリアンえんざん		0	0	Boolean operation
+	ヴルーテソース;ブルーテソース;ブルテーソース;ヴルーテ・ソース;ブルーテ・ソース;ブルテー・ソース		0	0	velouté sauce
+	ブラウンエール;ブラウン・エール		0	0	brown ale
+	ブラマ		0	0	Brahma (chicken breed)
+	ブリーチーズ;ブリー・チーズ		0	0	Brie cheese
+ＶＥデー	ブイイーデー		0	0	V-E Day (May 8)
+ＶＪデー	ブイジェーデー		0	0	V-J Day (August 15 or September 2)
+	ブレイズ		0	0	braising
+ぶどう膜炎;葡萄膜炎	ぶどうまくえん		0	0	uveitis
+其れも其のはず	それもそのはず		0	1	no wonder; little wonder; after all; as expected
+橅湿地;橅占地	ぶなしめじ;ブナシメジ		0	1	brown beech mushroom (Hypsizygus marmoreus); brown clamshell mushroom
+	ブナピー		0	0	white beech mushroom; white clamshell mushroom
+葡萄の木;ブドウの木	ぶどうのき=葡萄の木;ブドウのき=ブドウの木		0	0	grapevine
+艶やか;艷やか	つややか		0	0	glossy (e.g. hair); sleek; shiny; lustrous
+葺き;葺	ぶき		0	0	roofing; roofed with; thatching; thatched with
+	ぶるっと		0	0	shiveringly
+	ブルルン;ぶるるん		0	0	va-va-vroom (esp. fast cars or bikes, sexy women or men); va-voom; vrrrm|sound of animal shaking its fur to dry off after getting wet (esp. dogs)
+絶縁フィルム	ぜつえんフィルム		0	0	insulator film; insulator tape; electrical film
+分子系統学	ぶんしけいとうがく		0	0	molecular phylogenetics; molecular phylogeny
+ブーリアン型	ブーリアンがた		0	0	Boolean datatype
+	ブルバレン		0	0	bullvalene
+	ブランフォードギツネ		0	0	Blanford's fox (Vulpes cana)
+	ブタアシバンディクート		0	0	pig-footed bandicoot (Chaeropus ecaudatus)
+	ブラントハリネズミ		0	0	Brandt's hedgehog (Paraechinus hypomelas)
+ぶっ切れる;打っ切れる	ぶっきれる	1	0	0	to suddenly break with a snap; to suddenly get cut off|to snap; to become furious
+ぶっ切る;打っ切る	ぶっきる	5	0	0	to violently cut something apart; to hack down; to chop; to cut off
+打っ	ぶっ;ブッ		0	1	strongly; violently; quickly; suddenly
+島皮質	とうひしつ		0	0	insular cortex; insula
+仏徳	ぶっとく		0	0	virtues of Buddha
+分断選択	ぶんだんせんたく		0	0	disruptive selection
+ぶっかけ飯;打っ掛け飯	ぶっかけめし		0	0	rice with other ingredients poured on top
+物性値	ぶっせいち		0	0	physical property
+ブレーキ痕	ブレーキこん		0	0	brake marks; skid marks
+節祭	ぶしまつり		0	0	traditional festival in Kiryū City, Saitama
+	ブラフマー		0	0	Brahma (Hindu creator god)
+	ブラックマンガベイ;ブラック・マンガベイ		0	0	black mangabey (Cercocebus aterrimus)
+島豚	しまぶた;シマウヮー		0	0	Okinawan pig breed
+艶めく;艶く;生めく	なまめく	5	0	0	to brim over with feminine charm; to look captivating (of a woman); to be sexy; to be seductive|to look young and fresh|to be elegant; to look refined|to have a calm and composed appearance
+艶言	えんげん		0	0	flirtation; seductive talk; erotic talk
+醜女	ぶす;ブス		0	1	extremely ugly woman
+Ｖ系	ブイけい		0	0	fashion style heavy on make-up and elaborate hairstyles, used among Japanese rock bands, musicians, etc.
+競べ馬;くらべ馬;競馬	くらべうま		0	0	traditional horse-racing; originally two horses head-to-head or ten at a time, esp. May 5 event at Kamigamo shrine
+絶対真空	ぜったいしんくう		0	0	perfect vacuum; absolute vacuum
+	ブラックバック		0	0	blackbuck (Antilope cervicapra)
+ブラック企業	ブラックきぎょう		0	0	business that exploits its employees (e.g. through unpaid overtime)
+ブラック会社	ブラックがいしゃ		0	0	company that exploits its employees (e.g. through unpaid overtime)
+分布域	ぶんぷいき		0	0	area of distribution; distribution range; distribution region
+その足で;其の足で	そのあしで		0	0	straight (from one place to another); going right onto; on the way; simultaneously
+その罪を憎んでその人を憎まず;其の罪を憎んで其の人を憎まず	そのつみをにくんでそのひとをにくまず		0	0	condemn the offense, but not the offender; detest the sin, but weep for the sinner
+その間;其の間	そのあいだ;そのかん		0	0	in the meanwhile; during the time
+其の筈;その筈	そのはず		0	1	only natural; no wonder; as expected; of course
+ぶち込む;打ち込む;打ちこむ	ぶちこむ	5	0	0	to throw; to toss; to cast|to hit; to strike; to smash; to hammer in|to fire into (e.g. a crowd); to launch (e.g. missiles); to lob (e.g. grenades)|to wear (sword, etc.); to carry
+その上;其の上	そのかみ		0	0	a long time ago; in those days; once upon a time
+無信心	むしんじん;ぶしんじん		0	0	irreligion; unbelief; atheism; atheist
+その晩;其の晩	そのばん		0	0	that night; that evening|over the course of the evening
+分散分析	ぶんさんぶんせき		0	0	analysis of variance; ANOVA
+分割表	ぶんかつひょう		0	0	contingency table
+ブートストラップ法	ブートストラップほう		0	0	bootstrap method (of resampling); bootstrapping
+それ式;其れしき;其式;其れ式	それしき		0	1	trivial; insignificant; meager; meagre
+ブサ可愛い	ブサかわいい	i	0	0	ugly but cute; adorably ugly
+	ブックマークレット		0	0	bookmarklet
+ＶＳＯＰ	ブイエスオーピー		0	0	very superior old pale (cognac); VSOP|one-track mind; person who always acts the same or says the same thing (esp. person who always cracks the same kind of jokes)|VLBI Space Observatory Programme; Very Long Baseline Interferometry Space Observatory Programme
+	ブラウンスポッティドスパインフィッシュ;ブラウン・スポッティド・スパインフィッシュ;ブラウンスポッティドスパインフット;ブラウン・スポッティド・スパイン・フット		0	0	brown-spotted spinefoot (Siganus stellatus, species of rabbitfish from the Indian Ocean); starspotted spinefoot; tellate rabbitfish; yellow-tail starry rabbitfish
+分椎目	ぶんついもく		0	0	Temnospondyli; extinct order of tetrapods
+絶対優位	ぜったいゆうい		0	0	absolute advantage
+	ブサカワ;ブスカワ;ブスかわ;ブサかわ		0	0	ugly but cute; adorably ugly
+	ブチル		0	0	butyl
+	ブラザーコンプレックス;ブラザー・コンプレックス		0	0	brother complex; unnatural attachment to one's brother (esp. by his sister)
+	ブルキニ		0	0	burkini; burqini
+	ブラキシズム		0	0	bruxism
+	ブー;ブーッ		0	0	beep; honk (car horn); buzz (buzzer); boo (wrong answer, like buzzer on quiz shows)
+陶枕	とうちん		0	0	porcelain pillow (used in summer)
+物的同君連合	ぶってきどうくんれんごう		0	0	real union (between two or more states)
+ぶつ切りにする	ぶつぎりにする	s	0	0	to cut into chunks; to chop into lumps
+島豆腐	しまどうふ		0	0	Okinawan-style tofu
+分綴	ぶんてつ		0	0	syllabication; hyphenation
+文語形	ぶんごけい		0	0	word form used in literary language
+侮日	ぶにち		0	0	contempt for Japan; anti-Japanese sentiment
+豚しゃぶ	ぶたしゃぶ		0	0	pork shabu-shabu
+武装を解く	ぶそうをとく	5	0	0	to lay down one's arms; to disarm; to demilitarize
+分離肺換気	ぶんりはいかんき		0	0	differential lung ventilation; differential pulmonary ventilation
+打ったくり;打っ手繰り	ぶったくり		0	1	robbery|overcharging; rip-off; highway robbery
+聞香	ぶんこう;もんこう		0	0	smelling incense; savoring incense; distinguishing incense by smell; incense-smelling party
+打ったくる;打っ手繰る	ぶったくる	5	0	1	to overcharge; to rip off; to rob; to soak
+分子雲	ぶんしうん		0	0	molecular cloud
+Ｖゴール	ブイゴール		0	0	golden goal
+こぼれ球;零れ球	こぼれだま		0	0	loose ball; rebound
+ブレトンウッズ体制;ブレトン・ウッズ体制	ブレトンウッズたいせい		0	0	Bretton Woods System
+ブレトンウッズ協定;ブレトン・ウッズ協定	ブレトンウッズきょうてい		0	0	Bretton Woods Agreement (1944)
+分娩台	ぶんべんだい		0	0	(childbirth) delivery table; birthing table
+打付ける;打っ付ける	ぶつける=打付ける;ぶっつける=打っ付ける;ぶちつける=打付ける	1	5	1	to hit (e.g. one's head); to strike; to crash into|to throw (e.g. a ball, a question, a demand)|to express; to vent (e.g. one's anger)
+分級	ぶんきゅう		0	0	classification (of particles, using fluid resistance)
+打っ付かる	ぶっつかる	5	0	1	to strike against; to collide with; to bump into; to conflict|to encounter; to meet|to clash
+	ぶらんぶらん;ブランブラン		0	0	dangling
+偶蹄目	ぐうていもく		0	0	Artiodactyla; order comprising the even-toed ungulates
+ブローカ野	ブローカや		0	0	Broca's area
+	ブックポスト;ブック・ポスト		0	0	book drop
+	ブルネイ		0	0	Brunei
+	ブルンジ		0	0	Burundi
+	ブランディング		0	0	branding
+分化能	ぶんかのう		0	0	cell potency; differentiation potency
+分光測定	ぶんこうそくてい		0	0	spectrometry; spectroscopy
+分光法	ぶんこうほう		0	0	spectroscopy
+	ブラジルクイ;ブラジル・クイ		0	0	yellow-toothed cavy (Galea flavidens)
+豚ロース	ぶたロース		0	0	pork loin; pork roast
+絶念	ぜつねん		0	0	giving up; abandoning (hope, plans)
+仏教語	ぶっきょうご		0	0	Buddhist terminology; word related to Buddhism
+舞台美術	ぶたいびじゅつ		0	0	scenography; scenic design; set design; stage design
+分解掃除	ぶんかいそうじ		0	0	overhaul; taking apart and cleaning
+鳶工;とび工	とびこう		0	0	construction worker employed on scaffolding; fitter; rigger
+絶対数	ぜったいすう		0	0	number (on its own, without considering its proportion to the whole); overall number
+侮辱的	ぶじょくてき		0	0	insulting; offensive
+豚尾猿	ぶたおざる;ブタオザル		0	1	pig-tailed macaque (Macaca nemestrina)
+	ブルースハープ;ブルース・ハープ		0	0	blues harp; Richter-tuned harmonica; 10-hole harmonica
+	ブルーエンジェルフィッシュ;ブルー・エンジェルフィッシュ		0	0	Bermuda blue angelfish (Holacanthus bermudensis)
+そこいら中;其処いら中	そこいらじゅう		0	0	everywhere; all over the place
+競技かるた;競技カルタ	きょうぎかるた=競技かるた;きょうぎカルタ=競技カルタ		0	0	competitive karuta
+武士団	ぶしだん		0	0	band of warriors (often formed from related or dependent families); group of samurai
+	ブートキャンプ;ブート・キャンプ		0	0	boot camp
+そこ退け;其処退け	そこのけ		0	1	superior to (e.g. professional, etc. in ability or achievement)|ignoring (one thing) for (another)
+豚鼻;ブタ鼻	ぶたばな=豚鼻;ブタばな=ブタ鼻		0	0	pig's snout; nose resembling a pig's snout|snorting like a pig (while laughing)
+豚鼻蝙蝠	ぶたばなこうもり;ブタバナコウモリ		0	1	Kitti's hog-nosed bat (Craseonycteris thonglongyai); bumblebee bat; Old World hog-nosed bat
+	ブントケーキ;ブント・ケーキ		0	0	Bundt cake
+	ブラックフライデー;ブラック・フライデー		0	0	Black Friday
+絶縁材料	ぜつえんざいりょう		0	0	insulating material
+絶縁テープ	ぜつえんテープ		0	0	electrical tape; insulating tape; friction tape
+絶対空間	ぜったいくうかん		0	0	absolute space
+絶対奪格	ぜったいだつかく		0	0	ablative absolute
+絶対上昇限度	ぜったいじょうしょうげんど		0	0	absolute ceiling
+延坪島砲撃事件	ヨンピョンドほうげきじけん		0	0	Bombardment of Yeonpyeong (November 23, 2010)
+	ブラウンストーン		0	0	brownstone
+	ブサヨ		0	0	leftist; left wing
+競り場;競場;糶り場	せりば		0	0	auction hall; auction site; place where auctions take place
+むかご飯;零余子飯	むかごめし;ぬかごめし=零余子飯		0	0	cooked rice with yam bulblets
+物価安定	ぶっかあんてい		0	0	price stability; price stabilization
+仏菩薩	ぶつぼさつ		0	0	buddhas and bodhisattvas
+分画;分劃	ぶんかく		0	0	demarcation; graduation|fractionation; fraction
+ぶっかき氷;打っ欠き氷	ぶっかきごおり		0	0	chipped ice; ice chips
+文化鍋	ぶんかなべ		0	0	heavy double-handled pot used for making rice
+偶然の一致	ぐうぜんのいっち		0	0	coincidence
+こぼれ話;零れ話	こぼればなし		0	0	tidbit; titbit; digression; sidebar
+分析者	ぶんせきしゃ		0	0	analyst; assayer
+分析官	ぶんせきかん		0	0	analyst; assayer
+ＶＥＧＦ	ブイイージーエフ		0	0	vascular endothelial growth factor; VEGF
+無事通過	ぶじつうか		0	0	passing successfully (inspection, examination, etc.); passing through with no problems
+	ぶわぶわ		0	0	spongy
+葡萄鼠	ぶどうねずみ		0	0	reddish grey (colour)
+葡萄根油虫	ぶどうねあぶらむし;ブドウネアブラムシ		0	1	phylloxera (Daktulosphaira vitifoliae)
+慶賀使	けいがし		0	0	Ryukyuan mission to Edo upon the change of the shogun
+島津侵入事件	しまづしんにゅうじけん		0	0	Invasion of Ryukyu (1609)
+分離果	ぶんりか		0	0	schizocarp
+	ブラトップ;ブラ・トップ		0	0	bra top
+	ブルナンイルカ		0	0	Burrunan dolphin (Tursiops australis)
+豚もおだてりゃ木に登る;ブタもおだてりゃ木に登る;豚も煽てりゃ木に登る	ぶたもおだてりゃきにのぼる=豚もおだてりゃ木に登る,豚も煽てりゃ木に登る;ブタもおだてりゃきにのぼる=ブタもおだてりゃ木に登る		0	0	flattery will motivate anyone; flattery can do wonders; even a pig will climb up a tree if flattered
+島外	とうがい		0	0	off an island; away from an island; off-island
+仏罰	ぶつばち;ぶつばつ		0	0	punishment by Buddha; divine retribution
+	ブラッド		0	0	blood|brad (nail)
+島宇宙	しまうちゅう		0	0	galaxy; island universe
+文法上	ぶんぽうじょう		0	0	grammatical
+凶歉	きょうけん		0	0	poor crops; famine
+	ブルームーン;ブルー・ムーン		0	0	blue moon
+絶対圧力	ぜったいあつりょく		0	0	absolute pressure
+絶対王政;絶対王制	ぜったいおうせい		0	0	absolute monarchy
+絶対視	ぜったいし		0	0	taking something as absolute truth; regarding something as absolute
+絶対知	ぜったいち		0	0	absolute knowledge
+絶対貧困	ぜったいひんこん		0	0	absolute poverty
+絶対的貧困	ぜったいてきひんこん		0	0	absolute poverty
+物質文化	ぶっしつぶんか		0	0	material culture
+	ブックスタンド;ブック・スタンド		0	0	book stand
+ブナ材;橅材;椈材	ブナざい=ブナ材;ぶなざい=橅材,椈材		0	0	beechwood; beech
+	ブルターニュ		0	0	Brittany
+	ブーメランパンツ;ブーメラン・パンツ		0	0	swim briefs; Speedos
+ぶっ潰す;打っ潰す	ぶっつぶす	5	0	0	to smash violently; to crush
+分電盤	ぶんでんばん		0	0	distribution board; panelboard; circuit breaker panel; fusebox
+艶小蜂	つやこばち;ツヤコバチ		0	1	aphelinid wasp (Encarsia formosa)
+凶人;兇人	きょうじん		0	0	scoundrel; ruffian; villain
+	ブーツサンダル;ブーツ・サンダル		0	0	boot sandals; sandal boots
+	ブーサン		0	0	boot sandals; sandal boots
+部分音	ぶぶんおん		0	0	partial tone
+競走場	きょうそうじょう		0	0	race track
+競り売買;競売買;糶り売買;糶糴売買	せりばいばい		0	0	auction
+競売買	きょうばいばい;けいばいばい		0	0	buying and selling at auction; auction
+競い	きそい		0	0	competition; contention; rivalry
+究極的	きゅうきょくてき		0	0	ultimate
+文化住宅	ぶんかじゅうたく		0	0	semi-European-style house; type of Japanese house incorporating Western elements that was made popular in the 1920s and 1930s
+絶対安全	ぜったいあんぜん		0	0	fail-safe; foolproof; totally safe
+分離不安	ぶんりふあん		0	0	separation anxiety
+部番	ぶばん		0	0	part number; PN
+部品番号	ぶひんばんごう		0	0	part number; PN
+武術太極拳	ぶじゅつたいきょくけん		0	0	wushu; modern sport derived from traditional Chinese martial arts
+それに引き替えて;其れに引き替えて	それにひきかえて		0	0	in contrast; on the contrary; on the other hand
+物理的地図	ぶつりてきちず		0	0	physical map
+分散性	ぶんさんせい		0	0	dispersiveness
+分子生態学	ぶんしせいたいがく		0	0	molecular ecology
+部分行列	ぶぶんぎょうれつ		0	0	submatrix
+ブロック行列	ブロックぎょうれつ		0	0	block matrix
+分布関数	ぶんぷかんすう		0	0	distribution function
+文科相	もんかしょう;ぶんかしょう		0	0	Minister of Education, Culture, Sports, Science and Technology
+侮蔑的	ぶべつてき		0	0	insulting; derogatory
+其れ其れ	それそれ		0	1	come on; hurry up; chop chop|yeah; that's right; exactly
+武士の情け	ぶしのなさけ		0	0	samurai's compassion; samurai-like mercy
+仏具店	ぶつぐてん		0	0	shop selling Buddhist articles
+絶縁塗料	ぜつえんとりょう		0	0	(electrical) insulating coating; insulating varnish
+	ぶるう	5	0	0	to cower in fear; to be scared; to be nervous
+その際;其の際	そのさい		0	0	in so doing; when you do so; in this regard; on this occasion
+島ぞうり;島草履	しまぞうり		0	0	decorated flip-flops (esp. in Okinawa)
+	ブク		0	0	Buk (missile system)
+分類辞	ぶんるいじ		0	0	classifier (in Japanese and Chinese linguistics)
+武家衆	ぶけしゅう		0	0	samurai for the shogunate
+豚っ鼻	ぶたっぱな		0	0	pig's snout; nose resembling a pig's snout
+舞文	ぶぶん		0	0	clever use of words to advance an argument; tricky manipulation of law
+舞文曲筆	ぶぶんきょくひつ		0	0	twisting of the truth in one's writing; playing with text to distort the truth
+	ブレンデッドファミリー;ブレンデッド・ファミリー		0	0	blended family; stepfamily
+分籍	ぶんせき		0	0	establishment of a family registry (separate from one's parents')
+分籍届	ぶんせきとどけ		0	0	notification of separation from family register; notification of creation of a new family register
+ＶＤ	ブイディー		0	0	videodisc; videodisk|venereal disease; VD
+ブレント原油	ブレントげんゆ		0	0	Brent crude
+ブランド米	ブランドまい		0	0	brand-name rice
+	ブルーオーシャン;ブルー・オーシャン		0	0	blue ocean (strategy)
+葡萄パン	ぶどうパン;ブドウパン		0	1	raisin bread
+ぶどう豆;葡萄豆	ぶどうまめ		0	0	black soybean|soybeans boiled in sugary water
+絶対君主	ぜったいくんしゅ		0	0	absolute monarch
+分散和音	ぶんさんわおん		0	0	broken chord|arpeggio
+	ブラックバイト		0	0	forced unpaid part-time work (e.g. must work until sales quota is reached)
+分合	ぶんごう		0	0	dividing and uniting
+父王	ちちおう;ふおう;ぶおう		0	0	king who is a father
+Ｖゾーン	ブイゾーン		0	0	V-zone; female genital area
+	ブヒる	5	0	0	to squeal (from infatuation)
+	ブルーバック;ブルー・バック		0	0	blue screen (for chroma keying)|Blue Screen of Death (Windows error screen)|blaubok (extinct antelope); bluebuck; blue antelope
+	ブラウニー		0	0	brownie
+分布曲線	ぶんぷきょくせん		0	0	distribution curve
+分布係数	ぶんぷけいすう		0	0	distribution factor
+分布荷重	ぶんぷかじゅう		0	0	distributed load
+拭き	ふき;ぶき		0	0	cleaner; wiper; eraser; cloth|cleaning; wiping; polishing
+ブリッジ全波整流回路	ブリッジぜんはせいりゅうかいろ		0	0	bridge-type full-wave rectifier
+叶うことなら;叶う事なら;かなう事なら	かなうことなら		0	0	if possible; if it is in my power; if it was realistic
+ブリ大根;ぶり大根;鰤大根	ブリだいこん=ブリ大根;ぶりだいこん=ぶり大根,鰤大根		0	0	yellowtail and daikon cooked with soy sauce
+部分日食	ぶぶんにっしょく		0	0	partial solar eclipse
+物理定数	ぶつりていすう		0	0	physical constant
+分置	ぶんち		0	0	division (of an organization); branch
+	ぶりしゃり;ぷりしゃり		0	0	becoming angry and sulky
+蝶形;蝶型	ちょうがた;ちょうけい		0	0	papilionaceous; butterfly-shaped
+	ブロマンス		0	0	bromance; close relationship between men
+ブサ男	ブサお		0	0	ugly man
+	ブローグ		0	0	brogue (shoe type)
+仏女	ぶつじょ		0	0	woman interested in Buddhism and Buddhist images
+	ブリックアンドクリック;ブリック・アンド・クリック		0	0	bricks and clicks; brick and click; business with both physical and online presence
+部分積分	ぶぶんせきぶん		0	0	integration by parts; partial integration
+	ブリッランテ		0	0	brillante
+	ブリコラージュ		0	0	bricolage
+	ブレイクアウト;ブレクアウト		0	0	breakout (e.g. from prison)
+分母を払う;分母をはらう	ぶんぼをはらう	5	0	0	to cancel a denominator; to clear an equation of fractions
+	ブレグジット;ブレクジット;ブレクシット		0	0	Brexit; withdrawal of the United Kingdom from the European Union
+その手;其の手	そのて		0	0	that kind of; that way|that move; that trick; that game
+文脈依存	ぶんみゃくいぞん		0	0	context sensitivity
+	ブログパーツ;ブログ・パーツ		0	0	blog widget
+部分積分法	ぶぶんせきぶんほう		0	0	integration by parts
+部分分数分解	ぶぶんぶんすうぶんかい		0	0	partial fraction decomposition; decomposition into partial fractions
+絶対収束	ぜったいしゅうそく		0	0	absolute convergence
+部分和	ぶぶんわ		0	0	partial sum (of a sequence)
+分割統治法	ぶんかつとうちほう		0	0	divide and conquer
+絶縁状	ぜつえんじょう		0	0	letter breaking off with someone; Dear John letter
+	ブリード		0	0	bleeding (e.g. dyes); seepage|breeding; lineage; pedigree|breeding; raising livestock, etc.|bleeding; losing blood
+ＶＶＦケーブル	ブイブイエフケーブル		0	0	vinyl-sheathed vinyl-insulated flat cable (type of solid-core copper cable)
+ブルトン語	ブルトンご		0	0	Breton (language)
+文学運動	ぶんがくうんどう		0	0	literary movement
+ブラウザ拡張機能;ブラウザー拡張機能	ブラウザかくちょうきのう=ブラウザ拡張機能;ブラウザーかくちょうきのう=ブラウザー拡張機能		0	0	(web) browser extension
+分岐器	ぶんきき;ぶんぎき		0	0	railroad switch; turnout
+延頸挙踵	えんけいきょしょう		0	0	longing for someone or something; waiting for someone of great talent to arrive; stretching one's neck and standing on tiptoes
+	ブラキセラピー		0	0	brachytherapy
+叶わぬ夢;かなわぬ夢;適わぬ夢	かなわぬゆめ		0	0	impossible dream
+叶わぬ;適わぬ	かなわぬ		0	0	impossible (dream, etc.)
+陶盤;陶皿	すえざら		0	0	ceramic plate
+陶	すえ		0	0	ceramics; pottery; porcelain
+	ブルータリズム		0	0	brutalism (architecture)
+陶歯	とうし		0	0	porcelain tooth
+仏餉;仏聖	ぶっしょう		0	0	rice offered to Buddha
+仏供	ぶっく		0	0	offering to the Buddha (often rice)
+物質科学	ぶっしつかがく		0	0	materials science
+	ブロックチェーン;ブロックチェイン		0	0	blockchain
+分散型台帳	ぶんさんがただいちょう		0	0	blockchain
+ＶＸ	ブイエックス;ブイ・エックス		0	0	VX (nerve agent)
+	ブライダルインナー;ブライダル・インナー		0	0	bridal undergarments
+凶運	きょううん		0	0	doom; fate; misfortune; disaster
+競り負ける;せり負ける	せりまける	1	0	0	to lose a closely fought contest
+零余子虎の尾	むかごとらのお;ムカゴトラノオ		0	1	alpine bistort (Bistorta vivipara)
+物理量	ぶつりりょう		0	0	physical quantity
+武士の商法	ぶしのしょうほう		0	0	amateurish business methods; bad business sense
+零集合	れいしゅうごう		0	0	null set; set of measure zero
+	ブーブークッション;ブーブー・クッション		0	0	whoopee cushion; poo-poo cushion; farting bag
+ぶどう飴	ぶどうあめ		0	0	candy-coated grapes on a stick
+のし棒;延し棒;伸し棒	のしぼう		0	0	rolling pin
+伸ばし棒;のばし棒;延ばし棒	のばしぼう		0	0	rolling pin|extension bar|katakana-hiragana prolonged sound mark
+歩割;分割	ぶわり		0	0	rate; ratio; percentage|commission; poundage; percentage
+偶有性	ぐうゆうせい		0	0	accidental quality (philosophy, logic); accidence
+偶発性	ぐうはつせい		0	0	contingency; eventuality
+	ブルゴーニュ		0	0	Burgundy (wine); Bourgogne
+	ブールブラン		0	0	Bourboulenc (wine grape variety)
+	ブラウブルグンダー		0	0	Blauburgunder (wine grape variety)
+	ブラウフレンキッシュ		0	0	Blaufränkisch (wine grape variety)
+	ブラウアーポルトギーザー;ブラウアーポルチュギーザー;ブラウアー・ポルトギーザー;ブラウアー・ポルチュギーザー		0	0	Blauer Portugieser (wine grape variety)
+	ブラフ		0	0	bluff
+文武不岐	ぶんぶふき		0	0	scholarship and swordsmanship are one and the same; the literary and the military are the same path
+その人;其の人	そのひと		0	0	the person in question|prominent figure; distinguished person|that person
+文法学者	ぶんぽうがくしゃ		0	0	grammarian
+偶奇性	ぐうきせい		0	0	parity
+分子エレクトロニクス	ぶんしエレクトロニクス		0	0	molecular electronics
+物標	ぶっぴょう		0	0	target (e.g. to aid navigation); landmark
+仏暦	ぶつれき		0	0	Buddhist calendar
+文章家	ぶんしょうか		0	0	(skilled) writer; essayist
+仏滅紀元	ぶつめつきげん		0	0	Buddhist calendar
+部分浴	ぶんぶよく		0	0	partial bath; submerging only part of the body in water
+魚子;斜子;魶子;七子;魚々子;七々子	ななこ		0	0	decorating a metal surface with small dots resembling fish eggs|twill weave; basket weave
+島弧	とうこ		0	0	island arc; crescent-shaped archipelago
+ブロック紙	ブロックし		0	0	large regional newspaper (usu. sold in more than one prefecture)
+偶因論	ぐういんろん		0	0	occasionalism
+絶縁変圧器	ぜつえんへんあつき		0	0	isolation transformer; isolating transformer; insulating transformer
+物質論	ぶっしつろん		0	0	materialism (philosophy)
+	ブラウザバック;ブラウザ・バック		0	0	returning to the previous page (in an internet browser)
+	ブダペスト;ブダペシュト		0	0	Budapest (Hungary)
+	ブカレスト;ブクレシュティ;ブクレシュチ		0	0	Bucharest (Romania); București
+武士は食わねど高楊枝	ぶしはくわねどたかようじ		0	0	the samurai glories in honourable poverty; keep a stiff upper lip!
+武士に二言なし	ぶしににごんなし		0	0	a samurai never goes back on his word
+豚を盗んで骨を施す	ぶたをぬすんでほねをほどこす		0	0	you cannot excuse a bad deed with a petty act of benevolence; steal a pig and give the feet for alms
+ブス可愛い	ブスかわいい	i	0	0	ugly but cute; adorably ugly
+舞台化	ぶたいか		0	0	adopting (novel, etc.) for the theatre (theater)
+ブロムワレリル尿素	ブロムワレリルにょうそ		0	0	bromovalerylurea; bromisoval
+絶起	ぜっき		0	0	oversleeping and hence feeling despair
+ブランド牛肉	ブランドぎゅうにく		0	0	branded beef
+部分肉	ぶぶんにく		0	0	cut meat; meat parts
+分譲住宅	ぶんじょうじゅうたく		0	0	built-for-sale house; ready-made home
+	ブラックフェイス		0	0	blackface
+	ブリティッシュ		0	0	British
+ぶどう糖果糖液糖;ブドウ糖果糖液糖;葡萄糖果糖液糖	ぶどうとうかとうえきとう		0	0	high-fructose corn syrup; HFCS
+絶頂期	ぜっちょうき		0	0	peak period; pinnacle; prime; zenith
+分断線	ぶんだんせん		0	0	dividing line; demarcation line
+	ブレーザー		0	0	blazar
+	ブックカフェ;ブック・カフェ		0	0	book café; bookshop with in-house café
+ブービー賞	ブービーしょう		0	0	booby prize; prize for coming second-last
+	ブービーメーカー;ブービー・メーカー		0	0	(person in) last place
+	ブチアゲ;ぶちあげ;ブチあげ		0	0	elated mood; (in) high spirits
+ブール論理	ブールろんり		0	0	Boolean logic
+分益小作	ぶんえきこさく		0	0	tenant farming; sharecropping
+物理主義	ぶつりしゅぎ		0	0	physicalism
+ブルータスよ、お前もか;ブルータスよお前もか	ブルータスよおまえもか		0	0	et tu, Brute?; even you, Brutus?
+豚ミンチ	ぶたミンチ		0	0	minced pork; ground pork
+ブッカー賞	ブッカーしょう		0	0	Booker Prize
+Ｖ字回復	ブイじかいふく		0	0	V-shaped recovery; sharp recovery
+物撮り;ブツ撮り	ぶつどり=物撮り;ブツどり=ブツ撮り		0	0	taking photos of objects (for advertisements, product listings, etc.); promotional photography
+豚バラ;豚ばら;豚肋	ぶたバラ=豚バラ;ぶたばら=豚ばら,豚肋		0	0	boneless pork rib; boned pork rib
+豚バラ肉;豚ばら肉;豚肋肉	ぶたバラにく=豚バラ肉;ぶたばらにく=豚ばら肉,豚肋肉		0	0	boneless pork rib; boned pork rib
+豚味噌;豚みそ	ぶたみそ		0	0	miso mixed with pork; pork miso
+文化の違い	ぶんかのちがい		0	0	cultural differences
+	ブックシェルフ		0	0	bookshelf
+仏子	ぶっし		0	0	follower of the Buddha; Buddhist|all Buddha's children; mankind; all living things|Bodhisattva
+仏弟子	ぶつでし		0	0	Buddhist|disciple of Buddha
+仏教学	ぶっきょうがく		0	0	Buddhist studies; Buddhology
+仏教学者	ぶっきょうがくしゃ		0	0	Buddhist scholar; Buddhologist
+分析器	ぶんせきき		0	0	analyzer (device)
+文は武に勝る	ぶんはぶにまさる		0	0	the pen is mightier than the sword
+仏敵	ぶってき		0	0	enemy of Buddhism
+分離不定詞	ぶんりふていし		0	0	split infinitive
+分散系	ぶんさんけい		0	0	disperse system; dispersoid
+分散媒	ぶんさんばい		0	0	dispersion medium
+ＶＴｕｂｅｒ	ブイチューバー		0	0	virtual YouTuber; YouTube entertainer represented by an animated avatar
+分散相	ぶんさんそう		0	0	dispersed phase
+ブラジルポルトガル語;ブラジル・ポルトガル語	ブラジルポルトガルご		0	0	Brazilian Portuguese; form of Portuguese spoken in Brazil
+分散質	ぶんさんしつ		0	0	dispersed phase
+分岐群	ぶんきぐん		0	0	clade
+分子線	ぶんしせん		0	0	molecular beam
+絶対菜食主義	ぜったいさいしょくしゅぎ		0	0	veganism
+晶癖	しょうへき		0	0	crystal habit
+ブラジル木;伯剌西爾木	ブラジルぼく;ブラジルボク		0	1	Brazilwood (Paubrasilia echinata, formerly Caesalpinia echinata); pernambuco wood
+ブラシ掛け	ブラシがけ		0	1	brushing
+	ブランドカフェ;ブランド・カフェ		0	0	café inside a famous-brand design or fashion shop
+絶望視	ぜつぼうし		0	0	viewing as hopeless; feeling that all is lost
+	ブラックカラント;ブラック・カラント		0	0	blackcurrant; black currant
+	ブルースクリーン;ブルー・スクリーン		0	0	Blue Screen of Death (Windows error screen); BSoD
+鳶の者	とびのもの		0	0	firefighter (Edo period)|construction worker; scaffolding builder
+	ブラスト		0	0	blast (wind)|blast (explosion)
+	ブラストラップ;ブラ・ストラップ		0	0	bra strap
+	ブラキャミ		0	0	bra cami; bra camisole; camisole with built-in bra
+	ブラキャミソール;ブラ・キャミソール		0	0	bra camisole; bra cami; camisole with built-in bra
+文化面	ぶんかめん		0	0	cultural aspect
+凶悪犯	きょうあくはん		0	0	heinous criminal; vicious criminal
+陶板焼き	とうばんやき		0	0	tōbanyaki; meat, seafood, etc. roasted on a ceramic plate
+ぶどう果汁;ブドウ果汁;葡萄果汁	ぶどうかじゅう=ぶどう果汁,葡萄果汁;ブドウかじゅう=ブドウ果汁		0	0	grape juice
+物理行	ぶつりぎょう		0	0	physical line (of code)
+	ブリッツ		0	0	blitz
+	ブレンドコーヒー;ブレンド・コーヒー		0	0	blended coffee
+ブロ解	ブロかい		0	0	soft block (on Twitter); blocking and then immediately unblocking someone to remove them as a follower
+	ブロンドヘア;ブロンド・ヘア		0	0	blond hair; blonde hair
+	ブラジリア		0	0	Brasilia (Brazil)
+	ブリッジタウン		0	0	Bridgetown (Barbados)
+	ブエノスアイレス;ブエノス・アイレス		0	0	Buenos Aires (Argentina)
+	ブラザビル;ブラザヴィル		0	0	Brazzaville (Republic of the Congo)
+	ブルームフォンテーン;ブルームフォンテイン		0	0	Bloemfontein (South Africa)
+ブルネイ・ダルサラーム国;ブルネイダルサラーム国	ブルネイダルサラームこく		0	0	Brunei Dassalam
+偶然にも	ぐうぜんにも		0	0	by chance; coincidentally; as it happens
+文化の盗用	ぶんかのとうよう		0	0	cultural appropriation
+ブリキ缶	ブリキかん		0	0	tin can
+０;〇;零	ゼロ		3	0	zero; nought; nil|nothing; zilch
+競売品	きょうばいひん		0	0	article for sale at auction; lot
+	ブロシェット;ブロセット		0	0	brochette; skewer
+	ブロンザー		0	0	bronzer
+分割線	ぶんかつせん		0	0	dividing line; parting line; separation line
+仏格	ぶっかく		0	0	buddhahood
+仏頂尊	ぶっちょうそん		0	0	Butchōson (type of Buddha representing omniscience in Mikkyō Buddhism); Butchō
+ＶＵＩ	ブイユーアイ		0	0	voice user interface; VUI
+晶洞石	しょうどうせき		0	0	geode
+ＶＥ	ブイイー		0	0	value engineering
+ＶＡ	ブイエー		0	0	value analysis|volt-ampere|visual aid
+仏名会	ぶつみょうえ		0	0	annual ceremony of reciting the names of the Buddhas
+武道場	ぶどうじょう		0	0	martial arts area (within a school, gym, etc.)
+ブロンズ像	ブロンズぞう		0	0	bronze statue; bronze sculpture
+Ｖライン	ブイライン		0	0	bikini line; area of skin around the edge of the bottom half of a bikini
+	ブリーズ		0	0	breeze
+扶壁	ふへき		0	0	parapet|buttress
+ブラック国	ブラックこく		0	0	black-listed country (e.g. trade)
+ぶん回す	ぶんまわす	5	0	0	to spin vigorously; to wave around (e.g. sword, bat)
+ぶん回し	ぶんまわし		0	0	(pair of) compasses; dividers|revolving stage
+その他もろもろ;その他諸々;其の他諸々;その他諸諸	そのたもろもろ		0	0	and various other things; and many others; and all the rest; and so on and so forth
+文武官	ぶんぶかん		0	0	civil and military officers
+	ブリーチング		0	0	(whale) breaching
+	ブリーチング		0	0	bleaching
+文禄の役	ぶんろくのえき		0	0	first Japanese invasion of Korea (1592-93)
+慶長の役	けいちょうのえき		0	0	second Japanese invasion of Korea (1597); Keichō campaign (1597-98)
+延長コード	えんちょうコード		0	0	extension cord
+島言葉;島ことば	しまことば		0	0	island language; island dialect
+島言葉;島くとぅば;島クトゥバ	しまくとぅば=島言葉,島くとぅば;しまクトゥバ=島クトゥバ;シマクトゥバ		0	1	mother tongue (from the island where one was raised)|Okinawan neologism (developed by the language revival movement)
+	ブッチ		0	0	to skip (a class, responsibility, etc.); to shirk; to dodge; to avoid|to break (a promise); to ignore
+	ブラックライン		0	0	h1-a8 diagonal (othello)
+凶星	きょうせい		0	0	star of bad omen
+	ブリュット		0	0	brut; sweetness designation of a dry sparkling wine
+島嶼町村制	とうしょちょうそんせい		0	0	former municipal system used for some islands in Japan
+分子マーカー	ぶんしマーカー		0	0	molecular marker
+延滞料金	えんたいりょうきん		0	0	late fee; arrears; detention charge; fine
+	ぶた;ブタ		0	0	hand with a total value of 10 or 20 points (in oicho-kabu; results in a loss)
+物産館	ぶっさんかん		0	0	produce museum; commercial museum
+文協	ぶんきょう		0	0	cultural association
+文化協会	ぶんかきょうかい		0	0	cultural association
+文学革命	ぶんがくかくめい		0	0	literary revolution (of China); post-1917 emphasis on vernacular forms
+ブラジル人	ブラジルじん		0	0	Brazilian person
+文身	ぶんしん;いれずみ		0	0	tattoo (esp. a traditional Japanese one); tattooing
+文法範疇	ぶんぽうはんちゅう		0	0	grammatical category
+文法カテゴリー;文法カテゴリ	ぶんぽうカテゴリー=文法カテゴリー;ぶんぽうカテゴリ=文法カテゴリ		0	0	grammatical category
+仏国	ぶっこく		0	0	Buddhist country|the land of Buddha; Buddhist paradise
+	ブッダボウル;ブッダボール		0	0	Buddha bowl
+物名歌	ぶつめいか		0	0	acrostic poem in which consecutive morae form the disguised name of an animal, plant, place, etc.
+物名;物の名	ぶつめい=物名;もののな		0	0	name of a thing|acrostic poem in which consecutive morae form the disguised name of an animal, plant, place, etc.
+豚フル	ぶたフル		0	0	swine flu; swine influenza
+文明の利器	ぶんめいのりき		0	0	modern convenience; convenience of civilized life; blessings of civilization
+	ブチる;ぶちる	5	0	0	to break (a promise); to ignore (a call, text message, etc.)
+分子シャペロン	ぶんしシャペロン		0	0	molecular chaperone
+文化的多元主義	ぶんかてきたげんしゅぎ		0	0	cultural pluralism
+無精者の一時働き	ぶしょうもののいっときばたらき		0	0	the ambition of the lazy does not last
+絶体	ぜったい		0	0	desperate situation with no escape; being driven into a corner; being cornered; last extremity
+艶ぼくろ;艶黒子	つやぼくろ		0	0	mole near the mouth; beauty mark
+豊後	ぶんご		0	0	Bungo (former province located in present-day Ōita Prefecture)
+豊前	ぶぜん		0	0	Buzen (former province located in the east of present-day Fukuoka and the north of Ōita prefectures)
+慶尚北道	キョンサンプクト;けいしょうほくどう		0	0	Gyeongsangbuk-do (South Korea); North Gyeongsang Province
+慶尚南道	キョンサンナムド;けいしょうなんどう		0	0	Gyeongsangnam-do (South Korea); South Gyeongsang Province
+	ブロック		0	0	bloc; association; group; region
+物流センター	ぶつりゅうセンター		0	0	distribution center
+蝶道	ちょうどう		0	0	flight path of a butterfly
+	ブロッター		0	0	(rocker-style) blotter
+	ブラックシード;ブラック・シード		0	0	black seed (Nigella sativa); black cumin
+	ブラッククミン;ブラック・クミン		0	0	black cumin (Nigella sativa); black seed
+	ブライン		0	0	brine
+	ブルーミング		0	0	blooming
+	ブロアー		0	0	blower
+	ブルートフォースアタック;ブルートフォース・アタック		0	0	brute-force attack
+絶不調	ぜつふちょう;ぜっふちょう		0	0	very bad condition; (in) terrible form; serious slump
+	ブラインドカーボンコピー;ブラインド・カーボン・コピー		0	0	blind carbon copy (email); bcc
+不列顛;不列顚	ブリテン		0	1	Britain (island); Great Britain
+絶場	ぜつば		0	0	starting field which contains the November and/or December 20-point card
+艶女	えんじょ		0	0	glamorous woman; seductive woman
+ブータン王国	ブータンおうこく		0	0	Kingdom of Bhutan
+ブラジル連邦共和国	ブラジルれんぽうきょうわこく		0	0	Federative Republic of Brazil
+ブルガリア共和国	ブルガリアきょうわこく		0	0	Republic of Bulgaria
+ブルンジ共和国	ブルンジきょうわこく		0	0	Republic of Burundi
+豚熱	ぶたねつ		0	0	hog cholera; swine fever
+絶	ぜつ		0	0	starting field which contains the November and/or December 20-point card
+瓶覗	かめのぞき		0	0	faint indigo blue (traditional Japanese color name)
+桶側胴	おけがわどう		0	0	tub-sided samurai cuirass
+	ブレーヴェ;ブリーヴ		0	0	breve (diacritic mark)
+島嶼部;島しょ部	とうしょぶ		0	0	island area; insular region
+	ブルーライト;ブルー・ライト		0	0	blue light
+	ブクマ		0	0	bookmark
+	ブレーキペダル;ブレーキ・ペダル		0	0	brake pedal
+	ブレーキランプ;ブレーキ・ランプ		0	0	brake light
+分解図	ぶんかいず		0	0	exploded view (drawing); illustrated parts breakdown
+ぶぶ漬け;ぶぶ漬	ぶぶづけ		0	0	ochazuke; cooked rice with green tea poured on it
+扶養親族	ふようしんぞく		0	0	dependent relative; dependent family member
+絶対命令	ぜったいめいれい		0	0	peremptory command; must-obey order; absolute instruction|categorical imperative
+競泳水着	きょうえいみずぎ		0	0	competition swimsuit; competition swimwear
+延べ人数;のべ人数	のべにんずう		0	0	total number of man-days|total number of people (personnel, passengers, etc.)
+島名	とうめい		0	0	name of an island
+それは無い;其れは無い;其れはない	それはない		0	1	you must be kidding; hey, come on!; surely not!
+舞台袖	ぶたいそで		0	0	wings of a stage; side stage; coulisse
+	ぶすくれる;ブスくれる	1	0	0	to sulk; to pout
+	ブッラータ;ブラータ		0	0	burrata
+のべ竿;延べ竿	のべざお		0	0	fishing rod with the line connected to the tip (i.e. without a reel or guides)|fishing rod made of a single piece of bamboo|one-piece shamisen neck
+文春砲	ぶんしゅんほう		0	0	damaging article published by the Shūkan Bunshun weekly
+桶柑;短柑	たんかん;タンカン		0	1	tankan orange (Citrus tankan); tankan mandarin

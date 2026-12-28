@@ -1,0 +1,1454 @@
+嫌に;厭に	いやに		0	1	awfully; terribly
+儘ならぬ;侭ならぬ	ままならぬ		0	1	unable to do (as one wishes); able to do only with great effort; almost impossible to do; beyond one's control
+儘ならない;侭ならない	ままならない	i	0	1	unable to do (as one wishes); able to do only with great effort; almost impossible to do; beyond one's control
+Ｍサイズ	エムサイズ;エム・サイズ		0	0	M size; medium size
+断トツ	だんトツ;ダントツ		3	1	far and away the best; the very best; cream of the crop; crème de la crème
+ＭｉＧ	ミグ		3	1	Mig (Russian aeroplane, airplane); MIG
+維持	いじ		7	0	maintenance; preservation; improvement
+維持費	いじひ		0	0	maintenance costs
+維新	いしん		7	0	reformation; revolution; renewal|Meiji Restoration
+陰口;蔭口;影口	かげぐち		4	0	malicious gossip; backbiting; speaking ill behind someone's back
+厭う	いとう	5	0	0	to be loath to; to balk at (doing); to grudge (doing); to spare (oneself)|to take (good) care of
+厭き性;飽き性	あきしょう		0	0	fickle nature; flighty temperament; inconstant person
+厭わしい	いとわしい	i	0	0	detestable; disagreeable
+厭悪	えんお		0	0	dislike; detestation
+厭人	えんじん		0	0	misanthropy
+厭人者	えんじんしゃ		0	0	misanthrope
+厭世	えんせい		0	0	pessimism; weariness with life
+厭世家	えんせいか		0	0	pessimist
+厭世観	えんせいかん		0	0	pessimistic view of life; pessimism
+厭世主義	えんせいしゅぎ		0	0	pessimism
+厭世的	えんせいてき		0	0	pessimistic
+厭世悲観者	えんせいひかんしゃ		0	0	pessimist
+厭戦	えんせん		0	0	war weariness
+嫌がらせ;厭がらせ	いやがらせ		4	0	harassment; pestering
+嫌らしい;厭らしい	いやらしい;やらしい	i	5	1	unpleasant; disagreeable; nasty|lewd; lascivious; obscene; filthy
+断ち割る;裁ち割る;截ち割る	たちわる	5	0	0	to cut open; to cut apart; to divide; to split
+札	さつ		5	0	banknote; bill; note; paper money
+札;簡	ふだ;ふみた;ふんだ		7	0	ticket; token; check; receipt|label; tag|sign; card; plate|playing card|charm; talisman
+札束	さつたば		4	0	roll of banknotes
+昭和	しょうわ		7	0	Shōwa era (1926.12.25-1989.1.7)|reminiscent of the Shōwa era; Shōwa-nostalgic; old-fashioned; quaint
+昭和時代	しょうわじだい		0	0	Shōwa period (1926-1989); Showa period
+席	せき		7	0	seat|location (of a gathering, etc.); place|position; post
+席に着く;席につく	せきにつく	5	0	0	to sit on a seat
+席上	せきじょう		7	0	at the meeting; on the occasion
+設える	しつらえる	1	0	1	to provide; to arrange; to install
+設ける	もうける	1	6	0	to prepare; to provide|to set up; to establish; to organize; to lay down (rules)
+設営	せつえい		1	0	setting up (a structure, building, camp, etc.); construction; preparation (e.g. of a venue); arrangement (of an event)
+設計	せっけい		7	0	plan; design; layout
+設計者	せっけいしゃ		0	0	designer
+設計図	せっけいず		0	0	plan; blueprint
+設置	せっち		7	0	establishment; institution|installation (of a machine or equipment)
+設定	せってい		7	0	establishment; creation; posing (a problem); setting (movie, novel, etc.)|options setting; preference settings; configuration; setup
+設備	せつび		7	0	equipment; facilities; installation; accommodations
+設問	せつもん		4	0	posing a question|question
+設立	せつりつ		7	0	establishment; founding|incorporation (of a business)
+絶える;断える	たえる	1	6	0	to die out; to peter out; to become extinct|to cease; to be stopped; to be discontinued; to be cut off
+銭;錢	せん		5	0	sen (hundredth of a yen)|coin made of non-precious materials
+銭湯;洗湯	せんとう		6	0	public bath; bathhouse
+銭箱	ぜにばこ		0	0	cash box
+大和絵;やまと絵;倭絵	やまとえ		0	0	Yamato-e (classical Japan decorative paintings)
+炭	すみ		6	0	charcoal
+炭化	たんか		1	0	carbonization; carbonisation
+炭化水素	たんかすいそ		0	0	hydrocarbon
+炭化物	たんかぶつ		0	0	carbide
+炭鉱労働者	たんこうろうどうしゃ		0	0	coal miner
+炭酸	たんさん;タンサン		6	0	carbonic acid|carbonated water|baking soda; sodium carbonate
+炭酸塩	たんさんえん		0	0	carbonate
+炭酸水	たんさんすい		0	0	carbonated water
+炭水化物	たんすいかぶつ		1	0	carbohydrate
+炭素	たんそ		5	0	carbon (C)
+炭素鋼	たんそこう		0	0	carbon steel
+炭素繊維	たんそせんい		0	0	carbon fiber; carbon fibre
+炭層	たんそう		0	0	coal seam; coal bed
+炭俵	すみだわら		0	0	sack for charcoal
+断じて	だんじて		6	0	absolutely; positively; decidedly
+断ち切る;断切る;截ち切る;裁ち切る;絶ちきる	たちきる	5	1	0	to cut apart (cloth, paper, etc.)|to sever (ties); to break off (relationship); to overcome (habit, addiction)|to cut off (enemy's retreat); to block (road, etc.); to disconnect
+断る;断わる	ことわる	5	7	0	to refuse; to reject; to dismiss; to turn down|to inform; to give notice; to tell in advance|to ask leave; to excuse oneself (from)
+断崖	だんがい		1	0	precipice; cliff; bluff
+断言	だんげん		5	0	assertion; declaration; affirmation
+断固;断乎	だんこ		5	0	firm; determined; resolute; conclusive
+断固抗議	だんここうぎ		0	0	firm opposition
+断行	だんこう		4	0	decisive action; carrying out; resolute enforcement; execution
+断罪	だんざい		1	0	judgment (of a crime); conviction; condemnation|beheading; decapitation
+断種	だんしゅ		0	0	sterilization; sterilisation; castration
+断食	だんじき		4	0	fasting; fast
+断水	だんすい		6	0	suspension of water supply; water outage
+断絶	だんぜつ		6	0	extinction; discontinuation; interruption|severance; rupture|to become extinct; to cease to exist|to sever; to break off; to divide (between two things)
+断線	だんせん		0	0	disconnection; interruption; burn-out
+断然	だんぜん		6	0	firmly; absolutely; flatly; resolutely|by far; far and away; by a long shot; hands down
+断層	だんそう		4	0	fault; dislocation|gap; discrepancy
+断続	だんぞく		5	0	intermittence; being intermittent; occurring intermittently
+断腸	だんちょう		1	0	heartbreak; grief; sorrow
+断腸の思い	だんちょうのおもい		0	0	heartbroken thoughts; heartrending grief; overwhelming sorrow
+断定	だんてい		6	0	conclusion; decision; judgement; declaration|affirmative
+断頭台	だんとうだい		0	0	(beheading) block; guillotine; scaffold
+断熱材	だんねつざい		0	0	heat insulating material
+断熱的	だんねつてき		0	0	adiabatic
+断念	だんねん		7	0	abandoning (hope, plans); giving up
+断片	だんぺん		6	0	fragment; scrap; piece; shred
+断末魔;断末摩;断末間	だんまつま		1	0	one's last moments; death throes; agony of death
+断面	だんめん		4	0	section; cross section; profile
+中	なか		5	0	inside; interior; in|among; within|middle; center; centre|during; while; middle; midst|interval; gap
+中には	なかには		0	0	among (them); of (them)
+中を取る	なかをとる	5	0	0	to work out a compromise
+中ロ	ちゅうロ		0	0	Sino-Russian
+中位	ちゅうい		1	0	medium; mediocrity; average
+中位数	ちゅういすう		0	0	median
+中尉	ちゅうい		4	0	first lieutenant; lieutenant junior grade
+中衣くし;中衣嚢	なかがくし		0	0	inside pocket
+中医	ちゅうい		0	0	Chinese medicine
+中医学	ちゅういがく		0	0	Chinese medicine
+中陰	ちゅういん		0	0	bardo; state (or period) of intermediate existence between one's death and rebirth (in Japan, 49 days)
+中越	ちゅうごし		4	0	over center field (centre)
+中央	ちゅうおう		7	0	centre; center; middle; heart|metropolis; capital city; central government
+中央アジア	ちゅうおうアジア		0	0	central Asia
+中央委員会	ちゅうおういいんかい		0	0	central committee
+中央計画	ちゅうおうけいかく		0	0	centralized planning; centralised planning
+中央口	ちゅうおうぐち		0	0	central entrance
+中央集権	ちゅうおうしゅうけん		4	0	centralized authoritarian rule; centralised authoritarian rule
+中央集権化	ちゅうおうしゅうけんか		0	0	centralization of power; centralisation of power
+中央処理装置	ちゅうおうしょりそうち		0	0	central processing unit; CPU
+中央政府	ちゅうおうせいふ		0	0	central government
+中央突破	ちゅうおうとっぱ		0	0	central breakthrough
+中央部	ちゅうおうぶ		0	0	centre; center; middle
+中央労働	ちゅうおうろうどう		0	0	Central Labor Relations Committee
+中欧	ちゅうおう		4	0	Central Europe
+中華	ちゅうか		7	0	Chinese food
+中華街	ちゅうかがい		3	0	Chinatown
+中華人民共和国	ちゅうかじんみんきょうわこく		1	0	People's Republic of China
+中華民国	ちゅうかみんこく		1	0	Republic of China (Taiwan); ROC
+中華料理	ちゅうかりょうり		3	0	Chinese cooking; Chinese food
+中外	ちゅうがい		0	0	home and abroad; domestic and foreign|inside and outside; interior and exterior
+中垣	なかがき		1	0	middle fence
+中隔	ちゅうかく		0	0	septum
+中学	ちゅうがく		7	0	junior high school; middle school; lower secondary school
+中学校	ちゅうがっこう		7	0	junior high school; middle school; lower secondary school
+中学生	ちゅうがくせい		7	0	junior high school student; middle school pupil
+中巻	ちゅうかん		0	0	middle volume (in set); volume two (of three)
+中間	ちゅうかん		7	0	middle; midway; halfway; centre|middle position; moderate position; neutral position; middle-of-the-road position|interim; intermediary; intermediate; midterm
+中間駅	ちゅうかんえき		0	0	way station
+中間景気	ちゅうかんけいき		0	0	temporary boom
+中間国	ちゅうかんこく		0	0	buffer state
+中間搾取	ちゅうかんさくしゅ		0	0	kickback
+中間子	ちゅうかんし		0	0	meson
+中間商人	ちゅうかんしょうにん		0	0	middleman; broker
+中間小説	ちゅうかんしょうせつ		0	0	middle-brow novel
+中間選挙	ちゅうかんせんきょ		0	0	midterm election; interim election
+中間層	ちゅうかんそう		0	0	the middle class
+中間体	ちゅうかんたい		0	0	intermediate
+中間内閣	ちゅうかんないかく		0	0	interim cabinet
+中間派	ちゅうかんは		0	0	middle-of-the-roaders; neutralists; independents
+中間配当額	ちゅうかんはいとうがく		1	0	interim dividends
+中期	ちゅうき		5	0	middle period|medium-term
+中気	ちゅうき		0	0	palsy; paralysis|every second solar term (occurring in the latter half of each month)
+中規模	ちゅうきぼ		1	0	mid-range; mid-scale; mid-size
+中休み	なかやすみ		0	0	rest; recess
+中宮	ちゅうぐう		0	0	the empress, the empress dowager and the grand empress dowager|emperor's second consort|empress; palace of the empress|building of a Shinto shrine built on middle ground|demesne of the imperial palace
+中級	ちゅうきゅう		6	0	intermediate level
+中級品	ちゅうきゅうひん		0	0	fair average quality
+中距離	ちゅうきょり		1	0	middle-distance (races)|intermediate-range (missile)
+中距離競走	ちゅうきょりきょうそう		0	0	middle-distance race
+中京	ちゅうきょう		5	0	Nagoya
+中共	ちゅうきょう		1	0	Chinese Communist Party; Chinese Communists|Communist China
+中共軍	ちゅうきょうぐん		0	0	Chinese Communist Army
+中興	ちゅうこう		1	0	restoration; revival; resurgence
+中興の祖	ちゅうこうのそ		0	0	ancestor who rejuvenated a dynasty or a family
+中近東	ちゅうきんとう		0	0	Near and Middle East
+中句	ちゅうく		0	0	middle part of the verse
+中空	ちゅうくう;なかぞら		1	0	hollow|mid-air; air; sky
+中空壁	ちゅうくうかべ		0	0	hollow walls
+中型;中形	ちゅうがた		4	0	medium size
+中景	ちゅうけい		0	0	middle distance
+中継	ちゅうけい		7	0	relay; hook-up|relay broadcasting
+中継ぎ;中次ぎ;中継;中次	なかつぎ		6	0	joining; joint|intermediation; acting as an intermediary|relaying; taking over|middle relief pitcher; middle reliever|pole-shaped item with a join in the middle
+中継所	ちゅうけいじょ		0	0	relay station
+中継放送	ちゅうけいほうそう		0	0	relay broadcasting
+中堅	ちゅうけん		7	0	nucleus; backbone; mainstay; key figure|medium-level; mid-level; middle-ranking; midsize|main body (of troops); crack troops; select troops|center field; centre field; center fielder; centre fielder|athlete competing in the middle-number match in a team competition, i.e. second in 3-on-3, third in 5-on-5 (kendo, judo, etc.)
+中堅手	ちゅうけんしゅ		0	0	center fielder; centre fielder
+中元	ちゅうげん		4	0	15th day of the 7th lunar month; (last day of) Bon lantern festival|mid-year gift; summer gift; Bon Festival gifts
+中原	ちゅうげん		5	0	middle of a field; middle of a country; field of contest
+中原の鹿	ちゅうげんのしか		0	0	the aim (in a campaign)
+中限	なかぎり		0	0	next-month delivery
+中古	ちゅうこ;ちゅうぶる		7	0	used; second-hand; old|Middle Ages (in Japan esp. Heian period)
+中古車	ちゅうこしゃ		4	0	used car; secondhand car
+中古品	ちゅうこひん		1	0	secondhand article; secondhand goods; used item
+中口	なかぐち		0	0	central entrance|slander
+中更	ちゅうこう		0	0	middle watch; 12 midnight-2am
+中甲板	ちゅうかんぱん		0	0	main deck
+中耕機	ちゅうこうき		0	0	cultivator
+中項	ちゅうこう		0	0	the mean
+中高	なかだか		0	0	convex
+中高音部	ちゅうこうおんぶ		0	0	mezzo-soprano
+中国	ちゅうごく;ちゅうこく		5	0	China|Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori and Yamaguchi prefectures)|central part of a country; main region|province of the second lowest rank (ritsuryo system)
+中国拳法	ちゅうごくけんぽう		0	0	Chinese martial art
+中国語	ちゅうごくご		3	0	Chinese (language)
+中国人	ちゅうごくじん		5	0	Chinese person
+中黒	なかぐろ		0	0	middle dot; centred period; full-stop mark at mid-character height; interpoint
+中腰	ちゅうごし		0	0	half-sitting posture; half-standing posture; half-rising posture; stooping position
+中頃;中ごろ	なかごろ		0	0	about the middle
+中佐	ちゅうさ		4	0	lieutenant colonel; commander (navy)
+中座;中坐	ちゅうざ		1	0	leaving one's seat (before an event is over); excusing oneself (from a meeting, conversation, etc.)
+中皿	ちゅうざら		0	0	medium-sized dish
+中産階級	ちゅうさんかいきゅう		6	0	middle class; bourgeoisie
+中仕切;中仕切り	なかじきり		0	0	partition; divider
+中支	ちゅうし		0	0	Central China
+中支那	なかしな		0	0	Central China
+中止	ちゅうし		7	0	suspension; stoppage; discontinuance; interruption
+中糸	ちゅういと		0	0	medium-sized thread
+中耳	ちゅうじ		1	0	middle ear; tympanum
+中耳炎	ちゅうじえん		1	0	otitis media; inflammation of the middle ear
+中軸	ちゅうじく		4	0	axis; pivot; central figure; key man
+中手;中生;中稲	なかて		0	0	mid-season crops; mid-season rice; mid-season vegetables|metacarpus
+中州;中洲	なかす		0	0	sandbank (in a river); sandbar
+中秋の名月	ちゅうしゅうのめいげつ		0	0	harvest moon
+中旬	ちゅうじゅん		7	0	middle of a month; second third of a month; 11th to 20th day of a month
+中傷	ちゅうしょう		6	0	slander; libel; defamation; calumny
+中将	ちゅうじょう		4	0	lieutenant general; vice-admiral
+中小	ちゅうしょう		5	0	small and medium
+中小企業	ちゅうしょうきぎょう		5	0	small and medium-sized enterprises; small and medium-sized businesses
+中小諸国家	ちゅうしょうしょこっか		0	0	medium and small nations
+中心	ちゅうしん		7	0	center; centre; middle; heart|-centered; -centred; -focused; -oriented
+中心とする	ちゅうしんとする	s	0	0	to play a leading role; to play a central part
+中心思想	ちゅうしんしそう		0	0	central idea
+中心人物	ちゅうしんじんぶつ		0	0	leader; central personage
+中心地	ちゅうしんち		0	0	center; centre; metropolis
+中心的	ちゅうしんてき		0	0	central; mainline
+中心的役割	ちゅうしんてきやくわり		0	0	central role
+中心点	ちゅうしんてん		0	0	center; centre
+中震	ちゅうしん		1	0	moderate earthquake
+中水道	ちゅうすいどう		0	0	gray-water system; grey-water system; recycled waste-water
+中数	ちゅうすう		0	0	mean; average|middle-school arithmetic
+中枢	ちゅうすう		5	0	centre; center; pivot; mainstay
+中枢神経系統	ちゅうすうしんけいけいとう		0	0	central nervous system
+中枢性	ちゅうすうせい		0	0	central (nervous system)
+中世	ちゅうせい		7	0	Middle Ages (in Japan esp. the Kamakura and Muromachi periods); medieval times; mediaeval times
+中世史	ちゅうせいし		0	0	mediaeval history
+中性	ちゅうせい		6	0	neutrality (incl. chemical, electrical, etc.); indifference|sexlessness; androgyny; androgyne; neuter|neuter gender
+中性子	ちゅうせいし		4	0	neutron
+中性洗剤	ちゅうせいせんざい		0	0	neutral detergent
+中正	ちゅうせい		0	0	impartiality; fairness
+中西部	ちゅうせいぶ		0	0	middle west|Midwest (United States)
+中積み	なかづみ		0	0	loading in the middle
+中折り	なかおり		0	0	folded in the middle
+中折れ	なかおれ		0	0	felt hat; fedora; trilby|stopping in the middle; being interrupted in the middle; being broken in the middle|prematurely going soft during intercourse
+中折れ帽;中折帽	なかおれぼう		0	0	felt hat; fedora; trilby
+中折れ帽子;中折帽子	なかおれぼうし		0	0	felt hat; fedora; trilby
+中絶	ちゅうぜつ		7	0	abortion|to be interrupted; to be discontinued; to be suspended; to fall into abeyance
+中前	ちゅうぜん		5	0	front of center field; front of centre field
+中ソ;中蘇	ちゅうソ=中ソ;ちゅうそ=中蘇		0	0	China and the Soviet Union|Sino-Soviet; Soviet-Chinese
+中速	ちゅうそく		0	0	intermediate gear
+中尊	ちゅうぞん		0	0	central image (e.g. in a Buddha triad)
+中退	ちゅうたい		7	0	leaving school during a term
+中隊	ちゅうたい		4	0	company, battery, troop
+中断;仲断	ちゅうだん		7	0	interruption; suspension; break
+中段	ちゅうだん		1	0	half-way up a slope or stairway; landing; center of three (horizontal) columns (of print) (centre)
+中だるみ;中弛み	なかだるみ;なかだゆみ=中弛み		0	0	slump
+中柱	なかばしら		0	0	middle pillar
+中長期	ちゅうちょうき		0	0	mid-to-long term; medium and long term
+中通り	ちゅうどおり		0	0	medium quality
+中通り	なかどおり		0	0	intermediate street
+中低	なかびく		0	0	hollow; concave
+中庭	なかにわ		6	0	courtyard; quadrangle; middle court
+中ほど;中程	なかほど		0	0	(about) middle; midway
+中天	ちゅうてん		0	0	mid-air; mid-heaven; zenith
+中点;中テン	ちゅうてん=中点;なかてん=中点;ちゅうテン=中テン;なかテン=中テン		0	0	middle point; median point|middle dot (typographical symbol used between parallel terms, names in katakana, etc.); full-stop mark at mid-character height; interpoint (interword separation)
+中塗り;中塗	なかぬり		0	0	intermediate coat of paint or lacquer; second coat
+中途	ちゅうと		7	0	halfway; midway; partway; mid-course
+中途退学	ちゅうとたいがく		0	0	leaving school during a term
+中途半端	ちゅうとはんぱ		4	0	halfway; half measures; unfinished; incomplete
+中砥	なかと		0	0	medium-grade millstone
+中島	なかじま		5	0	island in a pond or river
+中東	ちゅうとう		5	0	Middle East
+中等	ちゅうとう		4	0	second grade; medium quality; average; middle class
+中等学校	ちゅうとうがっこう		0	0	secondary school
+中等教育	ちゅうとうきょういく		0	0	secondary education
+中等教員	ちゅうとうきょういん		0	0	secondary teachers
+中堂	ちゅうどう		0	0	main temple building
+中道	ちゅうどう		7	0	middle of the road; centrism; moderation; golden mean|the middle (of what one is doing); half-way|middle way; middle path
+中道派	ちゅうどうは		0	0	middle-of-the-roaders; neutrals
+中毒	ちゅうどく		7	0	poisoning|addiction
+中南米	ちゅうなんべい		5	0	Central and South America
+中二階	ちゅうにかい		1	0	mezzanine floor
+中肉	ちゅうにく		1	0	medium build|meat of medium quality
+中肉中背	ちゅうにくちゅうぜい		0	0	medium build
+中日	ちゅうにち		5	0	China and Japan|the middle day|the equinoctial day
+中日	なかび		0	0	middle day (e.g. sumo tournament, run of theatrical performances, etc.)
+中入り;中入	なかいり		0	0	intermission during a performance (e.g. variety show, play, sumo, etc.)|temporary departure of an actor (between the first and second halves of a noh or kyogen performance, during which time they change costumes, etc.)
+中年	ちゅうねん		7	0	middle-age; middle age; midlife; one's middle years
+中年者	ちゅうねんもの		0	0	middle-aged person; person who changes his line in middle of life
+中年増	ちゅうどしま		0	0	woman approaching middle age
+中脳	ちゅうのう		0	0	midbrain; mesencephalon
+中農	ちゅうのう		0	0	middle-class farmer
+中波	ちゅうは		1	0	medium wave
+中波長	ちゅうはちょう		0	0	medium wave
+中破	ちゅうは		0	0	half damage
+中背	ちゅうぜい		0	0	average height
+中判	ちゅうばん		0	0	medium size; cabinet size (in photography)
+中半	ちゅうはん		0	0	middle; half-finished
+中飯	ちゅうはん		0	0	the noonday meal
+中盤	ちゅうばん		5	0	middle stage; middle phase; middle game; midfield
+中盤戦	ちゅうばんせん		0	0	the midst of a campaign
+中瓶	ちゅうびん		0	0	medium-sized bottle (of beer)
+中部	ちゅうぶ		5	0	center; centre; middle; heart|Chūbu region (incl. Aichi, Nagano, Shizuoka, Niigata, Toyama, Ishikawa, Fukui, Yamanashi and Gifu prefectures)
+中部アフリカ	ちゅうぶアフリカ		0	0	Central Africa
+中部太平洋	ちゅうぶたいへいよう		0	0	Central Pacific
+中幅	ちゅうはば		0	0	medium-width cloth (approx. 45 cm wide)|medium-width kimono sash (approx. 26 cm); medium-width obi
+中っ腹	ちゅうっぱら;ちゅっぱら		0	0	anger (held in check); irritation; rage
+中腹	ちゅうふく		4	0	halfway up (down) a mountain; mountainside
+中分	ちゅうぶん		0	0	half
+中柄	ちゅうがら		0	0	medium size; medium pattern; medium stature
+中米	ちゅうべい		0	0	Central America
+中保	ちゅうほ		0	0	mediation
+中帽	ちゅうぼう		0	0	helmet liner
+中幕	なかまく		1	0	middle act
+中庸	ちゅうよう		0	0	middle way; (golden) mean; moderation; middle path|the Doctrine of the Mean (one of the Four Books)
+中葉	ちゅうよう		1	0	about the middle (of an era)|middle lobe (right lung); median lobe (prostate)
+中立	ちゅうりつ		7	0	neutrality
+中立国	ちゅうりつこく		0	0	neutral power
+中立性	ちゅうりつせい		0	0	neutrality
+中立地帯	ちゅうりつちたい		0	0	neutral zone|demilitarized zone
+中立面	ちゅうりつめん		0	0	neutral plane
+中略	ちゅうりゃく		4	0	omission (of middle part of a text); ellipsis
+中流	ちゅうりゅう		6	0	mid-stream; middle course; middle class
+中流社会	ちゅうりゅうしゃかい		0	0	middle class
+中力粉	ちゅうりきこ		0	0	all-purpose flour
+中労委	ちゅうろうい		0	0	Central Labor Relations Committee
+中老	ちゅうろう		0	0	middle age
+中和	ちゅうわ		6	0	neutralization; neutralisation; counteraction
+中刳り	なかぐり		0	0	boring
+中刳り盤	なかぐりばん		0	0	boring machine
+中夭	ちゅうよう		0	0	dying young
+中間;仲間	ちゅうげん		0	0	samurai's attendant; footman
+仲居;中居	なかい		1	0	waitress (in a ryokan or traditional restaurant); hostess
+中値;仲値	なかね		1	0	medium or average price
+丁重;鄭重	ていちょう		4	0	polite; courteous; hospitable
+亭午	ていご		0	0	noon
+亭主	ていしゅ		6	0	household head; master; host (e.g. of a tea gathering); innkeeper|husband
+亭主関白	ていしゅかんぱく		0	0	domineering husband; hectoring husband; husband who rules the roost
+庭	にわ		7	0	garden; yard; courtyard|field (of action); area
+庭園	ていえん		7	0	garden; park
+庭球	ていきゅう		1	0	tennis
+庭仕事	にわしごと		0	0	gardening
+庭番	にわばん		0	0	garden watchman; garden keeper|guard of the inner garden
+庭木	にわき		4	0	garden tree
+搭載	とうさい		5	0	loading (on board); equipping|equipped (with); built-in
+搭乗	とうじょう		6	0	embarkation; boarding (an aeroplane, airplane)
+搭乗案内	とうじょうあんない		0	0	boarding announcement
+搭乗券	とうじょうけん		0	0	boarding passes; boarding tickets
+当たり;当り;中り;中たり	あたり		7	0	hit|success|guess; prediction|affability; friendliness|sensation; touch
+当たる;当る;中る;中たる	あたる	5	6	0	to be hit; to strike|to touch; to be in contact; to be affixed|to be equivalent to; to be applicable; to apply to|to be right on the money (of a prediction, criticism, etc.)|to be selected (in a lottery, etc.); to win
+当て身;中身;当身	あてみ		0	0	blow to a vital point of a person's body; striking techniques (judo)
+頭	とう		4	0	counter for large animals (e.g. head of cattle); counter for insects in a collection; counter for helmets, masks, etc.
+頭がおかしい;頭が可笑しい	あたまがおかしい	i	0	0	insane; crazy; nuts; out of one's mind
+頭突きをする	ずつきをする	s	0	0	to butt heads; to head-butt
+頭に来る;頭にくる	あたまにくる	k	0	0	to get mad; to be highly offended; to get pissed off; to get angry
+頭を痛める	あたまをいためる	1	0	0	to be concerned about
+頭を悩ます	あたまをなやます	5	0	0	to rack one's brains
+頭を冷やす	あたまをひやす	5	0	0	to cool down one's anger
+頭隠して尻隠さず	あたまかくしてしりかくさず		0	0	burying one's head in the sand (while leaving other parts of one's body exposed); exposing one's weak point while attempting to protect oneself; hiding one's head without hiding one's bottom
+頭韻	とういん		0	0	alliteration
+頭蓋骨;頭がい骨;頭骸骨	ずがいこつ;とうがいこつ		0	0	skull; cranium
+頭角	とうかく		4	0	top of the head
+頭角を現す;頭角を現わす;頭角を表す;頭角を表わす;頭角をあらわす	とうかくをあらわす	5	0	0	to distinguish oneself; to stand out
+頭割り;頭割	あたまわり		0	0	sharing equally (costs, profits, etc.); splitting equally
+頭株	あたまかぶ		0	0	chief; leader; head; executive
+頭巾	ずきん		1	0	hood; kerchief
+頭金	あたまきん		4	0	down payment; deposit
+頭骨	とうこつ;かしらぼね;ずこつ		1	0	skull
+頭取	とうどり		5	0	(bank) president|greenroom manager (in a theater)
+頭上	ずじょう		4	0	overhead; above one's head; high in the sky
+頭頂部	とうちょうぶ		0	0	calvaria; area at top of head; parietal
+頭痛	ずつう		7	0	headache
+頭脳	ずのう		6	0	head; brains|intellect; understanding
+頭髪	とうはつ		4	0	hair (on the head)
+頭皮	とうひ		0	0	scalp
+頭部	とうぶ		5	0	head; cranium|cephalic
+頭文字	かしらもじ		4	0	first letter of a word; capital letter (at the start of a word or sentence)|initials (of one's name)
+頭目	とうもく		0	0	chief; head; leader
+頭虱;頭じらみ	あたまじらみ;アタマジラミ		0	1	head louse (Pediculus humanus capitis); head lice
+読み	よみ		7	0	reading|reading (of a kanji, esp. kun reading)|reading (e.g. of a situation); insight; judgment; interpretation
+読みやすい;読み易い	よみやすい	i	0	0	easy to read; legible; clear
+読みやすさ	よみやすさ		0	0	ease of reading; legibility
+読み下す	よみくだす	5	0	0	to transliterate classical Chinese into Japanese
+読みすぎる;読み過ぎる	よみすぎる	1	0	0	to read too much
+読み誤る;読誤る	よみあやまる	5	0	0	to misread (a name, kanji, etc.); to read incorrectly; to mispronounce (when reading)|to misread (a situation, trend, etc.); to misinterpret; to misjudge
+読み込む;読みこむ;読込む	よみこむ	5	0	0	to read thoroughly; to read repeatedly|to express (e.g. emotion in poetry)|to read (extra meaning) into (something)|to fetch (e.g. CPU inst.); to read (data into a system); to load
+読み取る;読みとる;読取る	よみとる	5	1	0	to read and understand; to take in|to sense from external cues; to read (someone's) mind|to read (calibration, tape, etc.); to scan (bar code); to read (out)
+読み手;読手	よみて		1	0	reader (person)|person who reads the cards (in karuta games)|composer (of a poem)
+読み出す	よみだす	5	0	0	to read out (e.g. data from a computer or process); to retrieve
+読み書き	よみかき		6	0	reading and writing
+読み上げる;読上げる	よみあげる	1	4	0	to read out; to read aloud; to call out|to finish reading; to read through
+読みきる;読み切る	よみきる	5	1	0	to finish reading; to read through
+読み損なう;読みそこなう;読み損う	よみそこなう	5	0	0	to misread; to mispronounce
+読み直す;読みなおす	よみなおす	5	1	0	to read (a book, etc.) over again
+読み聞かす	よみきかす	5	0	0	to read to (for) someone
+読み返す;読みかえす;読返す	よみかえす	5	1	0	to reread; to read again
+読み方	よみかた		6	0	pronunciation; reading (e.g. of a kanji)|way of reading (out loud)|interpretation (e.g. of a text); reading
+読み落とす	よみおとす	5	0	0	to overlook in reading
+読み流す	よみながす	5	0	0	to read smoothly; to skim
+読む	よむ	5	7	0	to read|to count|to guess; to predict; to read (someone's thoughts); to see (e.g. into someone's heart)
+読解	どっかい		1	0	reading comprehension
+読響	よみきょう		0	0	Yomiuri Symphony
+読経	どきょう;どっきょう		1	0	sutra chanting
+読者	どくしゃ		7	0	reader
+読者層	どくしゃそう		0	0	readership; target audience (of a magazine)
+読書	どくしょ;とくしょ		7	0	reading (books)
+読唇術	どくしんじゅつ		0	0	lip reading
+読心術	どくしんじゅつ		0	0	mind reading
+読点	とうてん		0	0	comma
+読破	どくは		1	0	reading through (a book); finishing (a book)
+内;中	うち		7	0	inside; within|while (e.g. one is young); during; within (e.g. a day); in the course of|among; amongst; (out) of; between|in (secret, chaos, poverty, etc.); amidst; with (e.g. success)|within oneself; one's feelings; inner thoughts
+播州	ばんしゅう		0	0	old name for part of Hyogo prefecture
+芭蕉	ばしょう;バショウ		0	1	Japanese fiber banana (Musa basjoo)
+筈;弭	はず		6	1	should (be); bound (to be); expected (to be); must (be)|nock (of a bow)|nock (of an arrow)|nock-shaped grip (between thumb and forefinger)|wooden frame on the tip of the mast of a Japanese ship that prevents the hawser from falling out
+半ば;中ば	なかば		7	0	middle; halfway; midway|half (of); one half|half (e.g. done, jokingly); partly; in part; partially|mostly; almost; nearly
+鰭	ひれ;はた		0	1	fin (e.g. of a fish)
+鰭脚類	ききゃくるい;ひれあしるい		0	0	pinnipeds (seals and walruses)
+鞭撻	べんたつ		0	0	encouragement; urging; spurring on|chastising by whipping
+飽かす;厭かす	あかす	5	0	0	to bore; to tire; to weary; to stultify|to use lavishly (and without regret)
+飽き飽き;厭き厭き	あきあき		0	0	getting tired of; getting sick of; getting bored with; getting fed up with
+矢;箭	や;さ		7	0	arrow|wedge; chock
+傭い兵	やといへい		0	0	mercenary soldier
+傭人	ようにん		0	0	employee
+用船;傭船	ようせん		1	0	chartered ship; chartering or hiring a vessel
+傭船契約	ようせんけいやく		0	0	chartering ships
+傭兵	ようへい		1	0	mercenary (soldier)
+傭聘	ようへい		0	0	employing; employment
+蘭	らん;ラン		3	0	orchid|Netherlands; Holland
+蘭学	らんがく		1	0	Dutch studies; studies of Western knowledge
+蘭国	らんこく		0	0	Holland
+倭寇;和寇;倭冦;和冦	わこう		0	0	wokou; wakou; Japanese pirates of the Middle Ages
+和;倭	わ		5	0	sum|harmony; peace|Japan; Japanese-style
+和歌;倭歌	わか		6	0	waka; classic Japanese poem, esp. a tanka, often 31 morae
+和語;倭語	わご		5	0	Japanese language|native Japanese words (as opposed to Chinese-derived words and other foreign loanwords)
+僵屍;殭屍	キョンシー		0	1	jiangshi; Chinese hopping vampire; reanimated corpse in Chinese legends and folklore
+夭死	ようし		0	0	premature death
+夭逝	ようせい		0	0	premature death
+夭折	ようせつ		1	0	premature death
+梭子魚;梭魚;魳;魣	かます;カマス		0	1	barracuda (Sphyraena spp.)
+倦む;厭む	あぐむ;うむ=倦む	5	0	0	to get tired of (doing); to lose interest in
+鮭	さけ;しゃけ;サケ		4	0	salmon (Salmonidae spp.)|chum salmon (Oncorhynchus keta)
+中位;中くらい;中ぐらい	ちゅうくらい=中位,中くらい;ちゅうぐらい=中位,中ぐらい		0	0	about medium
+中指	なかゆび;ちゅうし		6	0	middle finger; long finger; second finger; tall finger|middle toe; third toe
+中風	ちゅうふう;ちゅうぶ;ちゅうぶう;ちゅうふ		0	0	palsy; paralysis
+頭	あたま;かしら		5	0	head|hair (on one's head)|mind; brains; intellect|leader; chief; boss; captain|top; tip
+頭数	あたまかず		1	0	number of persons; numerical strength; head count
+頭打ち	あたまうち;ずうち		4	0	reaching a peak; reaching the limit; plateauing; maxing out
+読本	とくほん;どくほん		1	0	reading-book; reader; guidebook; manual|textbook (esp. a pre-war elementary school Japanese language textbook)
+大和;倭	やまと		5	0	(ancient) Japan|Yamato (former province located in present-day Nara Prefecture)
+儘;侭	まま;まんま;ママ		5	1	as it is; as one likes; because; as|condition; state|sic; sic erat scriptum; the quoted matter has been transcribed exactly as found in the source text
+飽きる;厭きる;倦きる;倦る	あきる	1	6	0	to get tired of; to lose interest in; to be fed up with; to have enough
+嫌;厭;厭や	いや;や=嫌,厭;イヤ		7	0	disagreeable; detestable; unpleasant; reluctant
+嫌々;嫌嫌;厭々;厭厭	いやいや		0	1	unwillingly; grudgingly; reluctantly|shaking head in refusal (like a child)|no!; no no!; not at all
+嫌味;嫌み;厭味;いや味;厭み	いやみ		0	0	disagreeableness; unpleasantness; nastiness; offensiveness|cutting remark; disagreeable remark; snide comment; sarcastic comment
+陰;蔭;翳	かげ		5	0	shade; shadow|behind (something); other side; back|background; behind the scenes; behind someone's back|gloom (in someone's expression, nature, etc.); darkness
+御者;馭者	ぎょしゃ		1	0	coachman; driver; cabman; postilion
+鮭茶づけ;鮭茶漬け	さけちゃづけ		0	0	chazuke with salmon powder
+辞典;辭典;ことば典;言葉典	じてん=辞典,辭典;ことばてん		7	0	dictionary; lexicon
+席巻;席捲	せっけん		4	0	sweeping conquest; sweeping over; conquering; invading
+雪駄;雪踏;席駄	せった=雪駄,雪踏;せきだ=雪駄,席駄;せちだ=雪駄		0	0	leather-soled sandals (geta)
+断つ;絶つ;斷つ	たつ	5	6	0	to sever; to cut off|to suppress; to eradicate; to exterminate|to abstain (from); to give up
+炭鉱;炭坑;炭礦	たんこう		5	0	coal mine; coal pit
+中核;仲核	ちゅうかく		7	0	kernel; core; nucleus; center
+中秋;仲秋	ちゅうしゅう;ちゅうじゅう;なかあき=仲秋		1	0	15th day of the 8th lunar month
+中編;中篇	ちゅうへん		0	0	second part (of three); second volume; middle part|novelette; novella; short novel; long short story
+中保者;仲保者	ちゅうほしゃ		0	0	mediator; intercessor
+中仕;仲仕	なかし		0	0	longshoreman; baggageman
+中々;仲々;中中	なかなか		5	1	very; considerably; easily; readily|by no means; not readily|middle; half-way point|excellent; wonderful; very good
+中身;中味	なかみ		7	0	contents; interior; substance; filling
+喉;咽;吭	のど;のんど;のみと;のみど;ノド		6	1	throat|singing voice
+昼食;中食;昼餉	ちゅうしょく=昼食;ちゅうじき=昼食,中食;ひるげ=昼食,昼餉		7	0	lunch; midday meal|food served at a tea party (tea ceremony)
+頭垢;雲脂	ふけ;フケ		0	1	dandruff
+ほら貝;法螺貝;ホラ貝;吹螺;梭尾螺	ほらがい=ほら貝,法螺貝,吹螺,梭尾螺;ホラがい=ホラ貝;ホラガイ		0	0	conch (esp. Charonia tritonis); trumpet shell
+筵;蓆;莚;席	むしろ;えん=筵		0	0	woven mat (esp. one made of straw)
+雇う;傭う	やとう	5	6	0	to employ|to hire; to charter
+読み出し;読出し	よみだし		0	0	reading; readout (computer)
+読み取り;読取り;読取;読み取	よみとり		4	0	reading (e.g. by a scanner)
+読み物;読物;読みもの	よみもの		4	0	reading matter; reading material
+頭声	とうせい		0	0	head voice (singing)
+嫌がる;厭がる	いやがる	5	6	0	to hate; to dislike
+読誦	どくじゅ;どくしょう		0	0	reading aloud; recitation; intoning
+中細	ちゅうぼそ		0	0	medium-fine (thickness of string, noodles, pencil lead, etc.); medium pointed (e.g. pen)
+中国伝来	ちゅうごくでんらい		0	0	imported (transmitted) from China
+中	ちゅう		3	0	medium; average; middle|moderation|middle school|China|volume two (of three)
+飽きっぽい;厭きっぽい	あきっぽい	i	0	0	easily bored; quick to lose interest; fickle; capricious
+頭が痛い;頭がいたい	あたまがいたい	i	0	0	having a headache|racking one's brains; troubling over something
+頭から	あたまから		0	0	from the beginning; without hesitation; flatly (e.g. refusing)|entirely; completely
+中生代	ちゅうせいだい		1	0	Mesozoic era
+中性塩	ちゅうせいえん		0	0	neutral salt
+中石器時代	ちゅうせっきじだい		0	0	Mesolithic; Middle Stone Age
+断交	だんこう		1	0	breaking off relations (esp. between countries)
+断裁機;断裁器	だんさいき;ダンサイキ		0	0	cutting machine; paper cutter; guillotine
+播種;は種	はしゅ		0	0	sowing; seeding; planting
+維管束	いかんそく		0	0	fibrovascular bundle
+此れ;是;是れ;之;之れ;維;惟;此	これ		5	1	this; this one|this person|now; this point (in time)|here|used to stress the subject of a sentence
+炭酸飲料	たんさんいんりょう		0	0	carbonated drinks
+庭漆	にわうるし		0	0	tree of heaven (Ailanthus altissima)
+鞭;笞;韃;策	むち;ぶち=鞭;ムチ		0	0	whip; lash; scourge|stick; cane; rod; pointer
+断り;断わり	ことわり		4	0	notice; notification; warning|permission; consent|rejection; refusal; nonacceptance; declination|excuse; plea
+中高生	ちゅうこうせい		0	0	middle and high-school students
+搭乗員	とうじょういん		0	0	crew member
+嫌な気持ち;厭な気持ち	いやなきもち		0	0	unpleasant feeling
+頭字語	とうじご		0	0	acronym; initialism
+設け	もうけ		1	0	preparation; provision; establishment
+鞭打つ;むち打つ	むちうつ	5	0	0	to whip; to lash; to give the rod; to spur on
+庭師	にわし		1	0	gardener
+札入れ	さついれ		0	0	wallet; billfold
+席次	せきじ		0	0	order of seats; seating precedence; class standing
+中押し;中押	ちゅうおし;なかおし		0	0	winning by opponent's resignation (in the game of go)
+接骨木;庭常	にわとこ;せっこつぼく=接骨木;ニワトコ		0	1	red-berried elder (Sambucus racemosa subsp. sieboldiana); Japanese elderberry
+頭注;頭註	とうちゅう		0	0	headnote
+頭頂	とうちょう		1	0	top of the head; vertex; parietal
+頭領	とうりょう		0	0	head; chief; boss
+中卒	ちゅうそつ		4	0	junior high school graduate; middle school graduate
+中衛	ちゅうえい		0	0	middle guard; halfback (e.g. football); center forward (e.g. volleyball); centre forward
+炭田	たんでん		4	0	coalfield; coal field
+蘭虫;蘭鋳	らんちゅう;ランチュウ		0	1	ranchu; variety of goldfish
+断断固;断断乎	だんだんこ		0	0	firm; resolute; absolutely
+和字;倭字	わじ		0	0	native Japanese characters (i.e. hiragana and katakana); kana|kanji that originated in Japan (as opposed to China)
+読了	どくりょう		0	0	finishing reading
+読み人;詠み人	よみびと		0	0	(poetic) author
+詠み人知らず;読み人知らず;よみ人しらず;読人知らず;詠人知らず	よみびとしらず		1	0	author unknown; anonymous
+読み切り;読切り;読切	よみきり		0	0	finishing reading|non-serialised story (e.g. in a magazine); complete story|breaks and pauses (in a sentence)
+読みさす;読み止す	よみさす	5	0	0	to leave half-read; to leave unfinished
+読み合わせる;読み合せる	よみあわせる	1	0	0	to read out and compare (e.g. proofs against a manuscript); to check (accounts, etc.) by reading aloud
+読会	どっかい		0	0	reading (of a bill)
+読図	どくず		0	0	reading a map
+読み応え;読みごたえ	よみごたえ		1	0	worthwhile reading; substantial reading
+読者欄	どくしゃらん		0	0	reader's column
+読後	どくご		0	0	after reading a book
+読後感	どくごかん		0	0	one's impressions after reading a book
+読み振り	よみぶり		0	0	manner of reading
+読書人	どくしょじん		0	0	avid reader
+読書力	どくしょりょく		0	0	reading ability
+読書三昧	どくしょざんまい		0	0	being absorbed in reading
+読書会	どくしょかい		0	0	reading circle; reading group; book club
+読書室	どくしょしつ		0	0	a reading room
+読書界	どくしょかい		0	0	the reading public
+読書家	どくしょか		0	0	avid reader; bookworm
+読み破る	よみやぶる	5	0	0	to read through (difficult passage or particularly long book)
+読みふける;読み耽る;読み耽ける	よみふける	5	0	0	to be absorbed in reading
+読み進む	よみすすむ	5	0	0	to go on reading
+読み替える;読替える	よみかえる	1	0	0	to read a kanji with a different pronunciation|to load (e.g. data on a computer); to read|to change the language or wording (of a provision, etc.); to apply a different term
+読過	どっか		0	0	finish reading; skim (over)
+読み過ごす;読み過す	よみすごす	5	0	0	to skip over; to miss reading
+読み聞かせる	よみきかせる	1	1	0	to read aloud to another
+読み癖	よみくせ		0	0	idiomatic pronunciation or peculiar reading of a kanji or compound
+読みにくい;読み悪い;読み難い	よみにくい	i	3	0	hard to read; illegible
+芭蕉梶木;芭蕉旗魚	ばしょうかじき;バショウカジキ		0	1	Indo-Pacific sailfish (Istiophorus platypterus)
+頭分	かしらぶん		0	0	boss; leader
+頭字	かしらじ		0	0	first letter; first letters; initial
+図抜ける;頭抜ける	ずぬける	1	0	0	to tower above; to stand out
+頭足類	とうそくるい		0	0	cephalopod
+頭突き	ずつき		0	0	head-butting; head-butt
+頭陀袋;ずだ袋;ずた袋	ずだぶくろ=頭陀袋,ずだ袋;ずたぶくろ=頭陀袋,ずた袋		0	0	sack; carry-all bag
+頭重	ずおも		0	0	heavy-headed; haughty
+頭書;頭書き	とうしょ=頭書;かしらがき		0	0	headnote; heading; superscription; recitals|above-mentioned; referred to above
+頭脳流出	ずのうりゅうしゅつ		0	0	brain drain; outflow of talent
+頭頂骨	とうちょうこつ		0	0	the parietal bone
+頭寒足熱	ずかんそくねつ		0	0	keeping the head cool and feet warm
+頭蓋	ずがい;とうがい		0	0	cranium; skull
+中子;中心;茎	なかご		0	0	core|tang (of a sword, etc.)|middle of a nest of boxes
+中火	ちゅうび		1	0	medium flame (cooking); medium heat; medium fire
+中心角	ちゅうしんかく		0	0	central angle
+中央分離帯	ちゅうおうぶんりたい		0	0	(highway) median; median strip; central reservation
+中央行政官庁	ちゅうおうぎょうせいかんちょう		0	0	agencies of a central government
+中央放送局	ちゅうおうほうそうきょく		0	0	central broadcasting station; central radio station; central television station
+中央銀行	ちゅうおうぎんこう		0	0	(a) central bank
+中央標準時	ちゅうおうひょうじゅんじ		0	0	Central Standard Time
+中立主義	ちゅうりつしゅぎ		0	0	neutralism
+中吊り;中づり	なかづり		0	0	advertisement hanging in a train
+中売り	なかうり		0	0	ambulatory vending of snacks in a theater or stadium (theatre)
+中表	なかおもて		0	0	cloth folded inside out
+中国地方	ちゅうごくちほう		0	0	Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori and Yamaguchi prefectures)
+中国服	ちゅうごくふく		0	0	Chinese dress
+中枢神経	ちゅうすうしんけい		1	0	central nerves
+中性子星	ちゅうせいしせい		0	0	neutron star
+中性子爆弾	ちゅうせいしばくだん		0	0	neutron bomb
+中性紙	ちゅうせいし		0	0	neutral paper; acid-free paper; alkaline paper; archival paper
+中和熱	ちゅうわねつ		0	0	heat of neutralization (neutralisation)
+中限り	なかかぎり		0	0	next-month delivery
+中音	ちゅうおん		0	0	mediant|baritone; contralto|medium tone; medium pitch
+中流意識	ちゅうりゅういしき		0	0	identifying (oneself) with the middle class
+中華思想	ちゅうかしそう		0	0	Sinocentrism
+中華鍋	ちゅうかなべ		1	0	wok; Chinese frying pan
+中席	なかせき		0	0	the mid-month's slate of entertainment in a variety hall
+中距離核兵器	ちゅうきょりかくへいき		0	0	intermediate-range nuclear forces
+中距離核戦力	ちゅうきょりかくせんりょく		1	0	intermediate-range nuclear forces
+中距離競争	ちゅうきょりきょうそう		0	0	middle-distance race
+中間色	ちゅうかんしょく		1	0	intermediate color; intermediate colour; neutral color or tint; neutral colour
+中継局	ちゅうけいきょく		1	0	relay station; translator station
+中継貿易;中継ぎ貿易;仲継貿易	なかつぎぼうえき;ちゅうけいぼうえき=中継貿易		0	0	transit trade; entrepôt trade
+中敷;中敷き	なかじき		0	0	insole; (shoe) insert; intermediate layer|rug; carpet
+席画	せきが		0	0	impromptu drawing composed at a gathering
+席料	せきりょう		0	0	cover charge; admission fee; room rental (fee)
+席順	せきじゅん		1	0	seating order
+断片的	だんぺんてき		1	0	fragmentary
+断ち物	たちもの		0	0	foods abstained from in hopes of having one's desire granted
+断金	だんきん		0	0	close friendship (i.e. strong enough to cut metal)
+断面図	だんめんず		0	0	cross-section view
+断郊競走;断郊競争	だんこうきょうそう		0	0	cross-country race
+断案	だんあん		0	0	conclusion; decision
+断り書き	ことわりがき		0	0	explanatory note
+断裁	だんさい		0	0	cutting; cutting off
+断続的	だんぞくてき		0	0	intermittent
+断髪	だんぱつ		1	0	cutting of hair (to a short length); haircutting|bobbed hair; bob
+断熱	だんねつ		4	0	insulation
+札止め	ふだどめ		0	0	full house; sell-out|putting up a sign forbidding entry, passage, etc.
+札付き;札付	ふだつき		0	0	tagged (esp. with a price)|notorious; infamous; double-dyed; hardened
+札所	ふだしょ		0	0	temple which issues amulets
+搭乗橋	とうじょうきょう		0	0	gangway; boarding bridge
+銭苔	ぜにごけ		0	0	liverwort
+銭金	ぜにかね		0	0	money
+銭亀	ぜにがめ;ゼニガメ		0	1	baby spotted turtle; immature Japanese pond turtle; young Japanese terrapin
+庭下駄	にわげた		0	0	garden clogs
+庭木戸	にわきど		0	0	garden gate
+庭石	にわいし		0	0	garden stone
+庭先	にわさき		1	0	part of the garden close to the house; nearby garden
+庭先相場	にわさきそうば		0	0	spot-sale price
+亭々;亭亭	ていてい		0	0	lofty (tree)
+設立者	せつりつしゃ		0	0	founder
+設備投資	せつびとうし		0	0	capital investment; capital expenditure; investment in plant and equipment
+大和歌;倭歌	やまとうた		0	0	Japanese poem; waka; tanka
+瞭然	りょうぜん		0	0	obvious; evident; clear
+炭火	すみび		1	0	charcoal fire
+炭団	たどん		0	0	charcoal briquette
+炭肺	たんはい		0	0	black lung
+炭疽病;炭そ病	たんそびょう		0	0	anthrax|anthracnose
+炭素化合物	たんそかごうぶつ		0	0	carbon compounds
+炭焼き;炭焼	すみやき		1	0	charcoal making; charcoal maker|charcoal-roasted; charcoal-grilled
+炭塵	たんじん		0	0	coal dust
+炭塵爆発	たんじんばくはつ		0	0	explosion of coal dust
+炭酸紙	たんさんし		0	0	carbon paper
+炭酸同化作用	たんさんどうかさよう		0	0	carbon assimilation; carbon fixation
+炭窯	すみがま		0	0	charcoal kiln; charcoal pile
+炭質	たんしつ		0	0	coal quality
+鞭打ち症;むち打ち症	むちうちしょう		0	0	whiplash
+庭前	ていぜん		0	0	garden
+雇い;傭い;雇;傭	やとい		1	0	employee; employment
+銭葵	ぜにあおい;ゼニアオイ		0	1	common mallow (Malva sylvestris var. mauritiana)
+図に乗る;頭に乗る	ずにのる	5	0	0	to get carried away; to become over-excited; to push one's luck; to push a good thing too far
+頭が固い;頭が硬い;頭がかたい	あたまがかたい	i	0	0	thickheaded; obstinate; inflexible; stubborn
+頭が悪い;頭がわるい	あたまがわるい	i	0	0	slow; weak-headed; dumb
+頭に入れる;頭にいれる	あたまにいれる	1	0	0	to keep in mind; to memorize
+頭の良い;頭のよい	あたまのよい	i	0	0	bright; intelligent
+頭の冴え	あたまのさえ		0	0	bright intelligence
+頭を刈る	あたまをかる	5	0	0	to have one's hair cut; to cut one's hair
+頭を下げる	あたまをさげる	1	0	0	to bow; to bow one's head|to apologize; to apologise|to bow to; to yield to; to admire
+厭離	おんり;えんり		0	0	departing from this world in disdain
+頭遣い	かしらつかい		0	0	puppeteer for the head
+頭を振る;かぶりを振る	かぶりをふる	5	0	0	to shake one's head (in denial)
+尭尭;尭々	ぎょうぎょう		0	0	high (as of a mountain)
+断らず	ことわらず		5	0	without permission
+断るまでもなく;断るまでも無く	ことわるまでもなく		0	0	needless to say
+鮭漁	さけりょう		0	0	salmon fishing
+昭然	しょうぜん		0	0	manifest; clear; evident; obvious
+昭代	しょうだい		0	0	glorious reign; enlightened era
+頭が高い	ずがたかい		0	0	haughty; holding one's head high
+席を外す	せきをはずす	5	0	0	to leave one's seat; to temporarily excuse oneself (from a meeting, etc.); to step outside; to be away (from one's desk, etc.)
+席を譲る	せきをゆずる	5	0	0	to give one's seat to someone; to offer one's seat
+銭入れ	ぜにいれ		0	0	till; purse; handbag
+銭の取れる	ぜにのとれる	1	0	0	to be worth the money
+炭酸で割る	たんさんでわる	5	0	0	to dilute with soda
+炭柱	たんちゅう		0	0	coal pillar
+断路	だんろ		0	0	disconnection (of a wire)
+断を下す	だんをくだす	5	0	0	to pass judgment (judgement); to make a decision
+中以上	ちゅういじょう		0	0	above average
+中越紛争	ちゅうえつふんそう		0	0	dispute between China and Vietnam
+中啓	ちゅうけい		0	0	ceremonial folding fan
+中国人街	ちゅうごくじんがい		0	0	Chinatown
+中執	ちゅうしつ		4	0	Central Executive Committee
+中止の体	ちゅうしのてい		0	0	state of standstill
+中辞典	ちゅうじてん		0	0	medium-sized dictionary
+中性子束	ちゅうせいしそく		0	0	neutron flux
+中哲	ちゅうてつ		0	0	Chinese philosophy
+中毒死	ちゅうどくし		0	0	death from poisoning
+中２;中二	ちゅうに		0	0	second year of junior high school; second-year junior high school student
+中日辞典	ちゅうにちじてん		0	0	Chinese-Japanese dictionary
+中飛	ちゅうひ		1	0	center fly; centre fly
+中ヒール	ちゅうヒール		0	0	medium-high heel
+鄭声	ていせい		0	0	(decadent) music of the state of Zheng
+鄭箋	ていせん		0	0	commentary on the Book of Odes by Zheng Xuan
+頭囲	とうい		0	0	head measurement
+読者の声	どくしゃのこえ		0	0	readers voice
+読解力	どっかいりょく		0	0	reading comprehension; ability to read and understand
+中へ入る	なかへはいる	5	0	0	to go (come) inside; to step into; to enter
+中の兄	なかのあに		0	0	middle brother
+札を付ける	ふだをつける	1	0	0	to label; to put a tag on
+読み上げ算	よみあげざん		1	0	having the figures read aloud by another person; calculation by abacus
+読み終わる;読み終る	よみおわる	5	0	0	to finish reading; to read through
+読みづらい;読み辛い	よみづらい	i	0	0	hard to read
+読み損じる	よみそんじる	1	0	0	to fail to read correctly
+読み良い;読みいい;読みよい	よみよい=読み良い,読みよい;よみいい=読み良い,読みいい	i	0	0	easy to read
+蘭栽培法	らんさいばいほう		0	0	orchidology
+蘭人	らんじん		0	0	Dutch people
+和訓;倭訓	わくん		0	0	Japanese reading of a Chinese character
+断	だん		5	0	decision; judgment; resolution
+中央アメリカ	ちゅうおうアメリカ		0	0	Central America
+中部アメリカ	ちゅうぶアメリカ		0	0	central America
+中間テスト	ちゅうかんテスト		0	0	midterm (mid-semester) test or exam
+設計変更	せっけいへんこう		0	0	design change; engineering change
+設備費	せつびひ		0	0	cost of equipment
+設立趣意書	せつりつしゅいしょ		0	0	prospectus
+炭取り;炭取	すみとり		0	0	charcoal scuttle
+断崖絶壁	だんがいぜっぺき		0	0	precipitous cliff; sheer precipice|critical situation
+断層写真	だんそうしゃしん		0	0	tomogram; tomograph
+中央競馬	ちゅうおうけいば		0	0	horse racing operated by the Japan Racing Association
+中華丼	ちゅうかどんぶり;ちゅうかどん		0	0	bowl of rice with a chop-suey-like mixture on it
+中間試験	ちゅうかんしけん		0	0	midterm examination
+中間報告	ちゅうかんほうこく		0	0	interim report
+中国共産党	ちゅうごくきょうさんとう		0	0	Chinese Communist Party
+中国大陸	ちゅうごくたいりく		0	0	mainland China
+中心部	ちゅうしんぶ		3	0	central part; heart (of a city)
+中枢神経系	ちゅうすうしんけいけい		0	0	central nervous system; CNS
+中隊長	ちゅうたいちょう		0	0	company commander
+中和剤	ちゅうわざい		0	0	neutralizer; neutraliser; counteractive; antidote
+搭乗者	とうじょうしゃ		0	0	passenger
+読み取り機;読取機;読み取り器;読取り機;読取器;読取り器	よみとりき		0	0	(computer) reader; reading device
+鞭毛	べんもう		0	0	flagellum
+維管束植物	いかんそくしょくぶつ		0	0	vascular plant
+中落ち	なかおち		0	0	left-over flesh on the spine of a fish (esp. tuna) or beef
+中高	ちゅうこう		4	0	middle and high school|medium and high (level)
+設備過剰	せつびかじょう		0	0	overcapacity
+炭素クレジット	たんそクレジット		0	0	carbon credit
+炭疽菌;炭そ菌	たんそきん		0	0	Bacillus anthracis (anthrax bacteria)
+中核事業	ちゅうかくじぎょう		0	0	core business
+中間管理職	ちゅうかんかんりしょく		0	0	middle management
+中間決算発表	ちゅうかんけっさんはっぴょう		0	0	midterm earnings announcement
+中緯度	ちゅういど		0	0	mid-latitudes
+中でも	なかでも		5	0	among (other things); especially; particularly; inter alia
+庭付き	にわつき		0	0	having a garden
+読み掛ける;読掛ける;読みかける	よみかける	1	0	0	to begin to read; to leaf through a book
+中高年	ちゅうこうねん		0	0	middle and old age
+読み仮名;読みがな	よみがな		0	1	kana indicating the pronunciation of kanji; furigana
+維吾爾	ういぐる;ウイグル		0	1	Uighur (Turkic people and language in China); Uygur
+頭記	とうき		0	0	abovementioned item; description at beginning of (this) text or document
+馭者座;御者座	ぎょしゃざ		0	0	Auriga (constellation); the Charioteer
+断髪式	だんぱつしき		0	0	retirement ceremony of a wrestler where his top-knot is cut
+頭を付ける	あたまをつける	1	0	0	to stop the opponent by pressing one's head into his chest
+炭カル	たんカル		0	0	calcium carbonate
+中忍	ちゅうにん		0	0	ninja commander
+中潮	なかしお		0	0	half tide (e.g. midway between spring and neap tides)
+中心となる	ちゅうしんとなる	5	0	0	to play a central role; to take a leading part
+中出し;中だし	なかだし		0	0	intravaginal (anal, etc.) ejaculation; creampie
+頭ごなし	あたまごなし		0	0	unsparingly; without listening to the other party; without giving the other party a chance to explain
+頭でっかち	あたまでっかち		0	0	top-heavy|big-headed|overly-theoretical
+読み下し文	よみくだしぶん		0	0	transcription of Chinese classics into Japanese
+中継網	ちゅうけいもう		0	0	transit network (telecommunications, networking); relay network
+中屋敷	なかやしき		0	0	daimyo's spare residence or emergency refuge|residence of a daimyo's successor
+頭が変	あたまがへん		0	0	crazy; disturbed; mad
+頭が変になる	あたまがへんになる	5	0	0	to go crazy; to go off one's head
+厭離穢土	えんりえど;おんりえど		0	0	abhorrence of (living in) this impure world
+厭世自殺	えんせいじさつ		0	0	killing oneself out of despair (for life)
+厭戦気分	えんせんきぶん		0	0	feeling of war-weariness
+昭和一桁	しょうわひとけた		0	0	(generation born in) the first nine years of the Shōwa period (1926-1934)
+頭脳明晰	ずのうめいせき		0	0	being clearheaded; having a keen (sharp, brilliant) mind
+断章取義	だんしょうしゅぎ		0	0	interpreting (and using) a passage without regard to its context
+中道右派	ちゅうどううは		0	0	right-of-center faction (group); center-right (centre)
+中道左派	ちゅうどうさは		0	0	left-of-center faction (group)
+中道路線	ちゅうどうろせん		0	0	moderate line; middle-of-the-road policy line
+読書三到	どくしょさんとう		0	0	using mind, mouth and eyes to understand a book fully
+読書三余	どくしょさんよ		0	0	winter, night, and rainy weather; the ideal conditions for reading
+読書百遍	どくしょひゃっぺん		0	0	repeated reading (makes the meaning clear); reading something again and again (will lead one to realize its meaning)
+庭いじり;庭弄り	にわいじり		0	0	gardening; puttering around in the garden
+頭を垂れる;頭をたれる;こうべを垂れる;首を垂れる;首をたれる	こうべをたれる	1	0	0	to droop (e.g. ears of grain)|to bow one's head; to hang one's head
+中抜き	なかぬき		0	0	outlined; lacking content|getting rid of the middleman
+中途採用	ちゅうとさいよう		0	0	mid-career recruitment
+中人	ちゅうにん;ちゅうじん		0	0	child in elementary or middle school|go-between; intermediary; middleman; mediator
+中韓	ちゅうかん		0	0	China and Korea
+中皮腫	ちゅうひしゅ		0	0	mesothelioma; mesothelial tumor (tumour)
+中皮	ちゅうひ		0	0	mesothelium; mesothelial
+中継地	ちゅうけいじ		0	0	stopping point; stopover
+中性子線回折	ちゅうせいしせんかいせつ		0	0	neutron diffraction
+鞭打ち;むち打ち;鞭ち	むちうち		0	0	whipping; beating with a whip|whiplash
+飽く;厭く;倦く	あく	5	0	0	to tire of; to lose interest in
+中	じゅう;ぢゅう		2	0	through; throughout; in the course of|all over or throughout (e.g. a place)
+中央アフリカ	ちゅうおうアフリカ		0	0	Central African Republic
+頭身	とうしん		0	0	head and body|heads tall (ratio of total height to length of the head); heads long
+頭子音	とうしいん		0	0	initial consonant; syllable onset
+維摩経	ゆいまきょう		0	0	Vimalakirti Sutra
+中心街	ちゅうしんがい		0	0	high street; town centre (center)
+読み札;読札	よみふだ		0	0	cards with words or phrases written on them, used in Japanese karuta games
+中国銀行	ちゅうごくぎんこう		0	0	Bank of China
+頭語	とうご		0	0	the opening greeting on letters
+和名抄;倭名鈔	わみょうしょう		0	0	Wamyōruijushō (famous Heian-period Japanese dictionary)
+倭名類聚鈔	わみょうるいじゅしょう		0	0	Wamyōruijushō (famous Heian-period Japanese dictionary)
+中国料理	ちゅうごくりょうり		0	0	Chinese food
+中華そば;中華蕎麦	ちゅうかそば		0	0	Chinese noodles (esp. ramen)
+中華まんじゅう;中華饅頭	ちゅうかまんじゅう		0	0	sweet crescent-shaped confection of pancake-like sponge cake filled with adzuki paste|Chinese dumpling; Chinese steamed bun
+中日戦争	ちゅうにちせんそう		0	0	Second Sino-Japanese War (1937-1945)
+中間とりまとめ	ちゅうかんとりまとめ		0	0	interim guidelines
+中台	ちゅうだい		0	0	platform upon which the fire is lit in a stone lantern
+断じる	だんじる	1	0	0	to draw the conclusion that ...; to conclude
+中へ中へ	なかへなかへ		0	0	(to be pushed) toward the middle (of a crowd) (usually against your will)
+中央労働委員会	ちゅうおうろうどういいんかい		0	0	Central Labor Relations Commission
+断尾	だんび		0	0	cropping a tail
+中吊り広告;中づり広告	なかづりこうこく		0	0	advertising poster hanging over the centre aisle of a train, bus, etc.
+設計書	せっけいしょ		0	0	design specifications
+中年症候群	ちゅうねんしょうこうぐん		0	0	mid-life crisis
+断碑	だんぴ		0	0	broken stone monument
+中高型	なかだかがた		0	0	one of the accent patterns of Japanese words, with a rising and then falling pitch
+頭高型	あたまだかがた		0	0	pattern of Japanese accent with the first mora high and the following ones low
+中国国民党	ちゅうごくこくみんとう		0	0	Kuomintang (Chinese Nationalist Party)
+中間考査	ちゅうかんこうさ		0	0	midterm examination
+Ｍ字開脚	エムじかいきゃく		0	0	pornographic pose (spreading one's legs open wide with knees bent, creating the shape of the letter 'M')
+頭越し;頭ごし	あたまごし		0	0	ignoring; bypassing; doing something without consultation; going over someone's head
+中止法	ちゅうしほう		0	0	grammatical rule allowing the usage of the continuative form as a conjunction
+中止形	ちゅうしけい		0	0	the continuative form when used as a conjunction
+昭和元禄	しょうわげんろく		0	0	the flourishing mid-Shōwa period (1960s and early 1970s) of peace, rapid economic growth, and life of ease
+御する;馭する	ぎょする	s	0	0	to drive (e.g. horse, carriage)|to control; to manage
+中央アジア諸国	ちゅうおうアジアしょこく		0	0	Central Asian countries
+席を立つ	せきをたつ	5	0	0	to leave one's seat
+中央官庁	ちゅうおうかんちょう		0	0	central government agencies; central bureaucracy
+ＭＲＳＡ	エムアールエスエー		0	0	methicillin-resistant staphylococcus aureus; MRSA
+頭部外傷	とうぶがいしょう		0	0	head injury
+当たらずといえども遠からず;中らずと雖も遠からず;中らずといえども遠からず	あたらずといえどもとおからず		0	0	not exactly correct, but pretty close to it; not far off the mark
+中１;中一	ちゅういち		0	0	first year of junior high school; first-year junior high school student
+断層像	だんそうぞう		0	0	tomographic image
+中大脳動脈	ちゅうだいのうどうみゃく		0	0	middle cerebral artery
+中心静脈	ちゅうしんじょうみゃく		0	0	central vein
+中性脂肪	ちゅうせいしぼう		0	0	neutral fat; neutral lipid; triglyceride
+設定可能	せっていかのう		3	0	configurable
+中央省庁再編	ちゅうおうしょうちょうさいへん		0	0	Japan's 2001 central government restructuring
+中毒性表皮壊死症	ちゅうどくせいひょうひえししょう		0	0	toxic epidermal necrosis
+中トロ;中とろ	ちゅうトロ=中トロ;ちゅうとろ=中とろ		0	0	medium-fatty tuna
+中選挙区制	ちゅうせんきょくせい		0	0	(Japanese) electoral system allowing for the election of from 3 to 5 candidates from one district
+頭捻り	ずぶねり		0	0	head pivot throw
+中剃り	なかぞり;なかずり;ちゅうぞり		0	0	shaving the very top of the head
+中骨	なかぼね		0	0	backbone (of a fish)
+頭の上の蠅も追えない;頭の蠅も追えない	あたまのうえのはえもおえない=頭の上の蠅も追えない;あたまのはえもおえない=頭の蠅も追えない	i	0	0	completely helpless; unable even to drive away the flies on one's own head
+中国茶	ちゅうごくちゃ		0	0	Chinese tea
+中国酒	ちゅうごくしゅ		0	0	Chinese alcohol; Chinese spirits
+中高年者	ちゅうこうねんしゃ		0	0	the middle-aged and the elderly
+昭和史	しょうわし		0	0	history of the Shōwa period (1926-1989)
+杼;梭	ひ		0	0	shuttle (of a loom)
+炭素税	たんそぜい		0	0	carbon tax
+中刻	ちゅうこく		0	0	middle third of a two-hour period
+炭酸ガス	たんさんガス		0	0	carbon dioxide (gas)
+頭が良い;頭がよい	あたまがよい	i	0	0	bright; intelligent
+中鷺	ちゅうさぎ		0	0	intermediate heron (Mesophoyx intermedia)
+中有	ちゅうう		0	0	bardo; state (or period) of intermediate existence between one's death and rebirth (in Japan, 49 days)
+亭主の好きな赤烏帽子	ていしゅのすきなあかえぼし		0	0	even an eccentric head of family must be obeyed
+中堅企業	ちゅうけんきぎょう		0	0	medium-sized enterprise (business, firm)
+中部地方	ちゅうぶちほう		0	0	Chūbu region (incl. Aichi, Nagano, Shizuoka, Niigata, Toyama, Ishikawa, Fukui, Yamanashi and Gifu prefectures)
+搭乗手続きカウンター	とうじょうてつづきカウンター		0	0	check-in counter
+頭頂葉	とうちょうよう		0	0	parietal lobe
+頭を使う	あたまをつかう	5	0	0	to use one's head
+搭乗手続き	とうじょうてつづき		0	0	boarding; check-in
+中ボス	ちゅうボス		0	0	mid-boss (of a video game, etc.); underboss (of a criminal organization)
+中国史	ちゅうごくし		0	0	Chinese history
+銭形海豹	ぜにがたあざらし;ゼニガタアザラシ		0	1	harbor seal (Phoca vitulina); harbour seal; common seal
+ＭＮＰ	エムエヌピー		0	0	mobile number portability; MNP
+中間財	ちゅうかんざい		0	0	intermediate goods
+Ｍ理論	エムりろん		0	0	M-theory ("master theory" that unifies the five superstring theories)
+札幌	さっぽろ		3	0	Sapporo (city in Hokkaido)
+鰭長巨頭	ひれながごんどう;ヒレナガゴンドウ		0	1	long-finned pilot whale (Globicephala melas)
+中東諸国	ちゅうとうしょこく		0	0	Middle East countries
+断続平衡説	だんぞくへいこうせつ		0	0	punctuated equilibrium (theory of evolutionary biology)
+頭だし;頭出し	あたまだし		0	0	cueing (e.g. a magnetic tape, recording) (cuing); cue; feeding (e.g. paper under a print head); feed
+炭素１４法;炭素一四法;炭素十四法	たんそじゅうしほう		0	0	carbon-14 dating; radiocarbon dating
+炭素１４;炭素一四;炭素十四	たんそじゅうし		0	0	carbon-14
+中間値	ちゅうかんち		0	0	intermediate value
+中央値	ちゅうおうち		0	0	median
+中間値の定理	ちゅうかんちのていり		0	0	intermediate value theorem
+炭化カルシウム	たんかカルシウム		0	0	calcium carbide (CaC2)
+炭酸カルシウム	たんさんカルシウム		0	0	calcium carbonate (CaCO3)
+炭酸カリウム	たんさんカリウム		0	0	potassium carbonate (K2CO3)
+炭化ケイ素;炭化珪素	たんかケイそ=炭化ケイ素;たんかけいそ=炭化珪素		0	0	silicon carbide (SiC)
+炭酸マグネシウム	たんさんマグネシウム		0	0	magnesium carbonate (MgCO3)
+炭酸水素ナトリウム	たんさんすいそナトリウム		0	0	sodium bicarbonate (NaHCO3)
+炭酸ナトリウム	たんさんナトリウム		0	0	sodium carbonate (Na2CO3)
+頭に浮かぶ	あたまにうかぶ	5	0	0	to come to mind; to pop into one's head
+銭	ぜに		0	0	round coin with a (square) hole in the center|coin made of non-precious materials|money
+閭門	りょもん		0	0	gate of a village
+中果皮	ちゅうかひ		0	0	mesocarp; pith
+頭が上がらない;頭があがらない	あたまがあがらない	i	0	0	to be no match for (e.g. outclassed in authority, strength or in debt to); to be unable to act on an equal basis with
+読者数	どくしゃすう		0	0	reader numbers; number of subscribers (e.g. to a magazine); readership
+頭痛の種	ずつうのたね		0	0	cause for headaches; pain in the neck; source of worry
+ＭＲＩ	エムアールアイ		0	0	magnetic resonance imaging; MRI
+中心窩	ちゅうしんか		0	0	fovea centralis
+中杓鷸	ちゅうしゃくしぎ;チュウシャクシギ		0	1	whimbrel (species of curlew, Numenius phaeopus)
+鰭足鷸	ひれあししぎ;ヒレアシシギ		0	1	phalarope (any sandpiper of family Phalaropodidae)
+断ち切り;断切り	たちきり		0	0	cutting apart; something that has been cut apart
+鰭条	きじょう		0	0	fin ray
+中足骨	ちゅうそっこつ;ちゅうそくこつ		0	0	metatarsal
+中手骨	ちゅうしゅこつ		0	0	metacarpal
+銭貨;泉貨	せんか		0	0	coin (esp. an east Asian coin, many of which have a hole in the center)
+中央海嶺	ちゅうおうかいれい		0	0	mid-ocean ridge; midocean ridge
+中立説	ちゅうりつせつ		0	0	neutral theory (of molecular evolution)
+ＭＮ式血液型	エムエヌしきけつえきがた		0	0	MN blood type
+頭青花鶏	ずあおあとり;ズアオアトリ		0	1	chaffinch (Fringilla coelebs)
+中食	なかしょく;ちゅうしょく		0	0	ready-made meal, usually purchased in store and taken home; home meal replacement; HMR
+中てる	あてる	1	0	0	to hit something aimed at (maliciously); to hit a prize (lottery, etc.)
+中新世	ちゅうしんせい		0	0	Miocene epoch
+中性浮力	ちゅうせいふりょく		0	0	neutral buoyancy
+Ｍ;ｍ	エム		0	0	M; m|metre; meter|masochist; masochistic|male; man|medium
+ＭＭＲワクチン	エムエムアールワクチン		0	0	MMR vaccine (for measles, mumps and rubella)
+断言的	だんげんてき		0	0	categorical
+中越戦争	ちゅうえつせんそう		0	0	Sino-Vietnamese War (1979)
+中東戦争	ちゅうとうせんそう		0	0	Arab-Israeli Wars (1948, 1956, 1967, 1973)
+中称	ちゅうしょう		0	0	mesioproximal pronoun (indicating proximity to the listener, i.e. sore, soko, sochira)
+中間視的	ちゅうかんしてき		0	0	mesoscopic
+庭づくり;庭造り;庭作り;庭つくり	にわづくり=庭づくり,庭造り,庭作り;にわつくり=庭造り,庭作り,庭つくり		0	0	gardening|gardener
+ＭＰ３	エムピースリー		3	0	MP3
+ＭＰ３プレーヤー	エムピースリープレーヤー		0	0	MP3 player
+中編小説;中篇小説	ちゅうへんしょうせつ		0	0	novelette; novella; short novel; long short story
+中坊	ちゅうぼう		0	0	middle-school student
+中性微子	ちゅうせいびし		0	0	neutrino
+頭花	とうか		0	0	flower head; flowerhead
+頭状花	とうじょうか		0	0	flower head; flowerhead
+頭状花序	とうじょうかじょ		0	0	capitulum (inflorescence)
+中肋	ちゅうろく		0	0	midrib; rachis
+ＭＩＤＩ	ミディ;ミディー		0	0	musical instrument digital interface; MIDI
+頭におく	あたまにおく	5	0	0	to take into consideration
+頭が柔らかい	あたまがやわらかい	i	0	0	flexible (person); open-minded
+中毒者	ちゅうどくしゃ		0	0	addict; junkie; substance abuser
+頭が下がる	あたまがさがる	5	0	0	to admire greatly; to salute (in admiration); to take one's hat off to
+中層水	ちゅうそうすい		0	0	intermediate water (depth: 200-2000 meters)
+ＭＯＸ燃料	モックスねんりょう		0	0	mixed oxide fuel; MOX fuel
+中全音律	ちゅうぜんおんりつ		0	0	meantone temperament
+頭のおかしい;頭の可笑しい	あたまのおかしい		0	0	insane; crazy; nuts; out of one's mind
+頭の悪い	あたまのわるい	i	0	0	slow; weak-headed
+頭の固い;頭のかたい	あたまのかたい	i	0	0	obstinate; inflexible; thickheaded
+頭の高い	あたまのたかい	i	0	0	haughty
+頭の柔らかい	あたまのやわらかい	i	0	0	flexible (of people); open-minded
+頭の痛い;頭のいたい	あたまのいたい	i	0	0	headache inducing; vexing
+仲呂;中呂	ちゅうりょ;ちゅうろ		0	0	(in China) 6th note of the ancient chromatic scale (approx. G)|fourth lunar month
+断金;断吟	たんぎん		0	0	(in Japan) 2nd note of the ancient chromatic scale (approx. D sharp)
+頭胸部	とうきょうぶ		0	0	cephalothorax
+中間圏	ちゅうかんけん		0	0	mesosphere
+中諦	ちゅうたい		0	0	truth of the middle (all things are in a middle state, being void yet having temporary existence)
+中子星;心宿	なかごぼし		0	0	Chinese "Heart" constellation (one of the 28 mansions)
+中核市	ちゅうかくし		0	0	core city
+頭	がしら		0	0	top of ...; head of ...|the moment that ...
+ど頭;頭	どたま		0	1	head; dome; bean; nob
+読み書きそろばん;読み書き算盤	よみかきそろばん		0	0	the three Rs; reading, writing and arithmetic
+席を蹴る	せきをける	5	0	0	to stomp out (of a room, etc.); to storm out
+中書省	ちゅうしょしょう		0	0	Secretariat (Tang-dynasty China)
+矢竹;箭竹	やだけ		0	0	bamboo arrow shaft|arrow bamboo (Pseudosasa japonica)
+中英語	ちゅうえいご		0	0	Middle English
+庭景	ていけい		0	0	(beautiful) scenery of a garden; gardenscape
+中務省	なかつかさしょう;ちゅうむしょう;なかのまつりごとのつかさ;なかのつかさ		0	0	Ministry of Central Affairs (under the ritsuryo system)
+頭に血が上る;頭に血がのぼる	あたまにちがのぼる	5	0	0	to lose one's cool; to blow one's top; to flip one's lid; to get angry
+昭和の日	しょうわのひ		0	0	Shōwa Day (national holiday; April 29); Showa Day
+頭悪い	あたまわるい	i	0	0	slow; dim
+頭いい	あたまいい	i	0	0	bright; intelligent
+昭和恐慌	しょうわきょうこう		0	0	Shōwa Depression (Japanese part of the Great Depression); Showa Depression
+中夏	ちゅうか		0	0	China; Chinese|capital (city, town)
+中絶性交	ちゅうぜつせいこう		0	0	coitus interruptus; withdrawal before ejaculation
+頭絡	とうらく		0	0	bridle; halter
+中国語の部屋	ちゅうごくごのへや		0	0	Chinese room (artificial intelligence thought experiment)
+中道	なかみち		0	0	road through the middle; middle road
+頭光	ずこう		0	0	halo (of a Buddhist statue); nimbus
+ＭＩＭＥ	マイム		0	0	Multipurpose Internet Mail Extension; MIME
+宙ぶらりん;中ぶらりん	ちゅうぶらりん		0	0	dangling; hanging; suspended|pending; half done; in limbo; indecisive
+維管束形成層	いかんそくけいせいそう		0	0	vascular cambium; wood cambium
+中銀	ちゅうぎん		0	0	central bank
+中央銀行総裁	ちゅうおうぎんこうそうさい		0	0	governor of a central bank
+中銀総裁	ちゅうぎんそうさい		0	0	governor of a central bank
+頭をかかえる;頭を抱える	あたまをかかえる	1	0	0	to be at wits' end; to be greatly perplexed; to be troubled
+ＭＯ	エムオー		0	0	magneto-optical (disk, etc.); MO
+ＭＤ	エムディー		0	0	minidisc; MD|missile defense; MD|magnetic disk; MD|merchandising
+Ｍａｃ版;マック版	マックばん		0	0	Mac version (of software, etc.)
+維持可能スループット	いじかのうスループット		0	0	sustainable throughput
+維持可能セル速度	いじかのうセルそくど		0	0	sustainable cell rate; SCR
+設置条件	せっちじょうけん		0	0	installation requirement
+設定ファイル	せっていファイル		0	0	setup file
+設定時	せっていじ		0	0	initialization time
+設定範囲	せっていはんい		0	0	range of values
+断片化	だんぺんか		0	0	fragmentation
+断面プロット	だんめんプロット		0	0	slice plot
+中括弧;中かっこ;中カッコ	ちゅうかっこ=中括弧,中かっこ;ちゅうカッコ=中カッコ		0	0	curly braces; curly brackets
+中央そろえ	ちゅうおうそろえ		0	0	centred
+中央演算処理装置	ちゅうおうえんざんしょりそうち		0	0	central processing unit; CPU
+中央揃え	ちゅうおうぞろえ		0	0	centering
+中核文書	ちゅうかくぶんしょ		0	0	hub document
+中間コード	ちゅうかんコード		0	0	intermediate code
+中間システム	ちゅうかんシステム		0	0	intermediate system; IS
+中間ノード	ちゅうかんノード		0	0	intermediate node
+中間バイト	ちゅうかんバイト		0	0	intermediate byte
+中間言語	ちゅうかんげんご		0	0	intermediate language|interlanguage
+中間言語レベル	ちゅうかんげんごレベル		0	0	intermediate language level
+中間節点	ちゅうかんせってん		0	0	intermediate node
+中間装置	ちゅうかんそうち		0	0	intermediate equipment
+中間速度	ちゅうかんそくど		0	0	middle speed (vs. low or high speed)
+中間配線盤	ちゅうかんはいせんばん		0	0	IDF; Intermediate Division Frame
+中間文字	ちゅうかんもじ		0	0	intermediate character
+中軌道	ちゅうきどう		0	0	ICO; Intermediate Circular Orbit
+中継器	ちゅうけいき		0	0	repeater; relay
+中継交換機	ちゅうけいこうかんき		0	0	toll switch; TS; trunk exchange
+中継線交換機	ちゅうけいせんこうかんき		0	0	toll switch; TS; trunk exchange
+中継装置	ちゅうけいそうち		0	0	relay
+中心極限定理	ちゅうしんきょくげんていり		0	0	central limit theorem
+中心波長	ちゅうしんはちょう		0	0	centre wavelength
+中断点	ちゅうだんてん		0	0	breakpoint
+中置表記法	ちゅうちひょうきほう		0	0	infix notation
+頭そろえ	あたまそろえ		0	0	start-aligned
+頭切れ	とうきれ		0	0	clipping off the beginning of a speech transmission
+頭文字語	かしらもじご		0	0	acronym
+頭末そろえ	とうまつそろえ		0	0	justified
+読み込み	よみこみ		0	0	reading; loading
+読み込み許可	よみこみきょか		0	0	read permission
+読み取り専用;読取り専用;読取専用	よみとりせんよう		0	0	read-only
+読み取り専用メモリ	よみとりせんようメモリ		0	0	read-only memory; ROM
+読み取り専用モード	よみとりせんようモード		0	0	read only mode
+読み出し専用メモリ	よみだしせんようメモリ		0	0	read-only memory; ROM
+読み出し端末	よみだしたんまつ		0	0	readout terminal
+読み出し保護	よみだしほご		0	0	read protection
+読取りサイクル時間	よみとりサイクルじかん		0	0	read cycle time
+読取りヘッド	よみとりヘッド		0	0	read head
+読取り書込みサイクル時間	よみとりかきこみサイクルじかん		0	0	read-write cycle time
+読取り書込みスロット	よみとりかきこみスロット		0	0	read-write slot; read-write opening
+読取り書込みヘッド	よみとりかきこみヘッド		0	0	read-write head
+読取り書込み開口部	よみとりかきこみかいこうぶ		0	0	read-write slot; read-write opening
+読取り書込み記憶装置	よみとりかきこみきおくそうち		0	0	RAM
+読取り専用ファイルシステム	よみとりせんようファイルシステム		0	0	read-only file system
+読取り専用記憶装置	よみとりせんようきおくそうち		0	0	read-only memory; ROM
+読取り通路	よみとりつうろ		0	0	read path
+読取り部	よみとりぶ		0	0	read station
+読み解く	よみとく	5	0	0	to read and understand; to subject to close analysis; to read deeply; to read carefully (esp. a difficult text)|to decipher; to decode
+読み飛ばす;読みとばす;読飛ばす	よみとばす	5	0	0	to skip over (while reading); to skim
+頭首	とうしゅ		0	0	boss; chief; manager
+頭首工	とうしゅこう		0	0	weir (usu. for irrigation)
+中部時間	ちゅうぶじかん		0	0	Central Time (US time zone)
+中心核	ちゅうしんかく		0	0	core (of planets, stars, galaxies, etc.); nucleus (of comets, galaxies, etc.)
+断裂	だんれつ		0	0	snapping apart
+中ジョッキ	ちゅうジョッキ		0	0	medium beer mug
+庭梅	にわうめ;ニワウメ		0	1	Chinese bushberry (Prunus japonica); bush cherry
+設変	せっぺん		0	0	design change; engineering change
+中継車	ちゅうけいしゃ		0	0	outside broadcasting van; OB van; mobile unit; outdoor broadcasting van
+頭が切れる;頭がきれる	あたまがきれる	1	0	0	to be sharp; to be keen; to be on the ball; to have a mind like a steel trap
+中型犬	ちゅうがたけん		0	0	medium-size dog
+頭が真っ白になる	あたまがまっしろになる	5	0	0	to blank out; to panic
+中長編み	ちゅうながあみ		0	0	half double crochet; HDC
+席外	せきがい		0	0	leaving one's seat
+中国将棋;中国象棋	ちゅうごくしょうぎ		0	0	Chinese chess; xiangqi
+炭手前;炭点前	すみてまえ		0	0	charcoal setting procedure (tea ceremony)
+中立ち;中立	なかだち		0	0	break between the light meal and the actual serving of tea (during a formal tea ceremony)
+断じて行えば鬼神も之を避く	だんじておこなえばきしんもこれをさく		0	0	where there's a will, there's a way
+読みで;読み出	よみで		0	0	huge amount of material (worth reading); richness of content (of a book)
+頭をもたげる;頭を擡げる	あたまをもたげる	1	0	0	to raise one's head; to come to the fore; to rise into importance; to gain strength
+中栓	なかせん		0	0	inner plug (bottle, etc.)
+中二病;厨二病	ちゅうにびょう		0	0	behaving in a way characteristic of teenagers going through puberty, esp. by being overly self-conscious; 2nd year of junior high sickness
+読話	どくわ		0	0	lip reading (esp. in context of deaf people); lipreading; speech reading; speechreading
+断層撮影	だんそうさつえい		0	0	tomography
+断獄	だんごく		0	0	condemnation to death by beheading
+大和鞍;倭鞍;和鞍	やまとぐら;わぐら		0	0	Japanese-style ritual saddle
+設計明細書	せっけいめいさいしょ		0	0	project specifications; specs
+席替え;席がえ	せきがえ		0	0	moving to new seats; moving to new desks
+倭国;和国	わこく		0	0	Japan; name for Japan used in ancient China
+頭巾海豹	ずきんあざらし;ズキンアザラシ		0	1	hooded seal (Cystophora cristata)
+蘭	あららぎ;アララギ		0	1	Japanese yew (Taxus cuspidata)
+炭素循環	たんそじゅんかん		0	0	carbon cycle
+中国哲学	ちゅうごくてつがく		0	0	Chinese philosophy
+嫌みたらしい;厭みたらしい	いやみたらしい	i	0	0	disagreeable; unpleasant; nasty; detestable
+中国医学	ちゅうごくいがく		0	0	Chinese medicine
+ＭＩＳ	ミス;エムアイエス		0	0	management information system (MIS)
+中高一貫校	ちゅうこういっかんこう		0	0	combined junior high and high school
+頭を捻る;頭をひねる	あたまをひねる	5	0	0	to puzzle over; to think deeply about; to rack one's brains over (wrack)
+ひょう疽;瘭疽	ひょうそ		0	0	whitlow
+中小企業診断士	ちゅうしょうきぎょうしんだんし		0	0	Small and Medium Enterprise Management Consultant
+中生動物	ちゅうせいどうぶつ		0	0	mesozoan
+藤五郎鰯;頭五郎鰯	とうごろういわし;トウゴロウイワシ		0	1	flathead silverside (Hypoatherina valenciennei)
+東漢氏;倭漢氏	やまとのあやうじ		0	0	Yamato no Aya clan
+鞭毛藻類	べんもうそうるい		0	0	phytoflagellates
+庭柳	にわやなぎ;ニワヤナギ		0	1	knotgrass (Polygonum aviculare)
+蘭方	らんぽう		0	0	Western medicine (as introduced to Japan by the Dutch during the Edo period)
+中毒性	ちゅうどくせい		0	0	poisonous; toxic; addictive
+ＭＯＤチップ	モッドチップ		0	0	mod chip
+断酒	だんしゅ		0	0	abstinence from alcohol
+中間地点	ちゅうかんちてん		0	0	halfway point
+頭紐;頭ひも	あたまひも		0	0	head harness; strap
+中ぽつ;中ポツ	なかぽつ=中ぽつ;なかポツ=中ポツ		0	0	middle dot; centred period; full-stop mark at mid-character height; interpoint
+設え	しつらえ		0	1	equipment; installation; facilities; arrangements
+頭部穿孔	とうぶせんこう		0	0	trepanation
+頭蓋穿孔	ずがいせんこう		0	0	trepanation
+中廊下	なかろうか		0	0	central corridor; middle corridor
+頭を丸める	あたまをまるめる	1	0	0	to be tonsured; to have one's head shaved|to become a monk
+炭酸脱水酵素阻害薬	たんさんだっすいこうそそがいやく		0	0	carbonate dehydratase inhibitor
+大和琴;倭琴	やまとごと		0	0	yamatogoto; wagon; six or seven-stringed native Japanese zither
+ＭＢＥ	エムビーイー		0	0	molecular beam epitaxy; MBE
+炭素相殺	たんそそうさい		0	0	carbon offset
+庭石菖	にわぜきしょう;ニワゼキショウ		0	1	blue-eyed grass (Sisyrinchium rosulatum)
+銭勘定	ぜにかんじょう		0	0	counting the revenues and expenditures; counting the gains and losses
+天一神;中神	てんいちじん=天一神;なかがみ		0	0	Ten'ichijin; Nakagami; god of fortune in Onmyōdō who descends to the northeast on the 46th day of the sexagenary cycle and completes a clockwise circuit, spending five days on each cardinal point and six days on each ordinal point, returning to heaven from the north on the 30th day of the next sexagenary cycle; travelling in the direction of Ten'ichijin is considered unlucky
+頭の鈍い	あたまのにぶい	i	0	0	dim-witted; airheaded; bird-brained; dim
+頭の足りない	あたまのたりない	i	0	0	half-baked; dim-witted; meatheaded
+頭の弱い	あたまのよわい	i	0	0	dim witted; bird-brained; dullard
+庭土	にわど		0	0	garden soil; soil used in a garden
+庭園様式	ていえんようしき		0	0	garden style
+ひれ酒;ヒレ酒;鰭酒	ひれざけ=ひれ酒,鰭酒;ヒレざけ=ヒレ酒		0	0	hot sake with grilled fish fins (esp. fugu or sea bream)
+中高齢	ちゅうこうれい		0	0	middle and advanced age
+頭付き;頭つき	かしらつき;あたまつき		0	0	hairstyle; shape of one's head|fish served whole
+庭口	にわぐち		0	0	garden entrance
+銭遣い	ぜにづかい		0	0	(way of) spending money
+和鏡;倭鏡	わきょう		0	0	Japanese-style mirror
+中距離弾道ミサイル	ちゅうきょりだんどうミサイル		0	0	intermediate-range ballistic missile; IRBM
+中東欧;中・東欧	ちゅうとうおう		0	0	Central and Eastern Europe
+中間線	ちゅうかんせん		0	0	dividing line; intermediate line|intermediate rays
+中央省庁	ちゅうおうしょうちょう		0	0	central government ministries and agencies
+中日本	なかにっぽん;なかにほん		0	0	central Japan
+読み慣れる;読慣れる;読み馴れる;読みなれる	よみなれる	1	0	0	to be accustomed to reading
+中夜	ちゅうや		0	0	midnight period; midnight service
+中門	ちゅうもん		0	0	gate in the middle of the corridor connecting an annex to a pond-side building (in traditional palatial-style architecture)|central gate (between the main gate and main hall of a temple)|central gate (separating the inner and outer gardens of a teahouse)
+中門廊	ちゅうもんろう		0	0	corridor connecting an annex to a pond-side building (in traditional palatial-style architecture)
+亭	てい;ちん		0	0	arbor; arbour; bower; pavilion|suffix forming the final part of the pseudonyms of some writers and performers|suffix forming the final part of the name of a restaurant
+読本	よみほん		0	0	type of popular literature from the late Edo period
+昼三;中三	ちゅうさん		0	0	highest ranking prostitute in Yoshiwara (from the Houreki era onward)
+中奥	なかおく		0	0	area of the Edo castle where the shogun would work and spend his daily life
+中臈;中﨟	ちゅうろう		0	0	court ladies of the middle rank serving in the inner palace (Heian period)|female servant for a samurai family|lady-in-waiting working in the inner palace of the Edo castle (Edo period)
+昭陽舎	しょうようしゃ		0	0	court ladies' residence (in the inner Heian Palace)
+蘭月	らんげつ		0	0	seventh lunar month
+庭詰	にわづめ		0	0	waiting in front of a temple to be accepted for training (in Zen Buddhism)
+維那	いな;いの		0	0	one of the six administrators of a Zen temple (in charge of general affairs)
+中小姓;中小性	ちゅうごしょう		0	0	low class samurai, who guarded the shogun on outings (Edo period)
+断層地震	だんそうじしん		0	0	dislocation earthquake; fault earthquake
+中地震	ちゅうじしん		0	0	moderate earthquake
+中黄卵	ちゅうおうらん		0	0	centrolecithal egg; mesolecithal egg
+中心小体	ちゅうしんしょうたい		0	0	centriole
+中心体	ちゅうしんたい		0	0	centrosome
+中央構造線	ちゅうおうこうぞうせん		0	0	Median Tectonic Line
+断層帯	だんそうたい		0	0	fault zone; fault belt
+断層線	だんそうせん		0	0	fault line
+断層面	だんそうめん		0	0	fault plane; fault surface
+断層山地	だんそうさんち		0	0	fault-block mountains
+断層運動	だんそううんどう		0	0	fault movement; fault motion; faulting
+断層湖	だんそうこ		0	0	fault lake
+断層山脈	だんそうさんみゃく		0	0	fault-block mountains
+断層地形	だんそうちけい		0	0	fault topography
+断層谷	だんそうこく		0	0	fault valley
+断層崖	だんそうがい		0	0	fault scarp; fault escarpment
+断層盆地	だんそうぼんち		0	0	fault basin
+断層海岸	だんそうかいがん		0	0	fault coast
+断層粘土	だんそうねんど		0	0	fault gouge; fault clay
+中度	ちゅうど		0	0	moderate
+頭頸部癌;頭頸部がん	とうけいぶがん		0	0	head and neck carcinoma; cancer of the head and neck
+中墨	なかずみ		0	0	centre line (usu. in buildings, joinery, etc.); center line
+中心線	ちゅうしんせん		0	0	centre line; center line; central line
+断章	だんしょう		0	0	literary fragment|interpreting (and using) a passage without regard to its context
+蒔く;播く	まく	5	5	1	to sow; to plant; to seed|to sow (the seeds of; e.g. conflict)|to sprinkle (gold or silver powder on lacquerware)
+中納言	ちゅうなごん;なかのものもうすつかさ;すけのものもうすつかさ		0	0	medium-ranked councillor in the Department of State
+中店	ちゅうみせ		0	0	mid-sized store|middle-class brothel (in a red-light district)
+中蓋	なかぶた		0	0	inner lid|medium sized lid
+中央制御室	ちゅうおうせいぎょしつ		0	0	central control room; main control room
+中層	ちゅうそう		0	0	middle part; medium depth (water); medium layer; middle lamella|medium-size; mid-level; medium-rise (building)
+ＭＴＲ	エムティーアール		0	0	material testing reactor; MTR
+中性子回折	ちゅうせいしかいせつ		0	0	neutron diffraction
+中間期	ちゅうかんき		0	0	interphase; interkinesis; midcycle
+頭の雪	かしらのゆき		0	0	white hair; snow of the head
+中流階級	ちゅうりゅうかいきゅう		0	0	middle class
+中山道;中仙道	なかせんどう		0	0	Nakasendo (Edo-period Edo-Kyoto highway)
+頭血腫	とうけっしゅ;ずけっしゅ		0	0	cephalhematoma
+頭脳集団	ずのうしゅうだん		0	0	think tank
+頭索類	とうさくるい		0	0	cephalochordates
+鞭毛虫	べんもうちゅう		0	0	flagellate; mastigophoran
+鞭毛虫類	べんもうちゅうるい		0	0	flagellates; mastigophorans
+中心静脈栄養	ちゅうしんじょうみゃくえいよう		0	0	central venous hyperalimentation; intravenous hyperalimentation
+中焦	ちゅうしょう		0	0	middle jiao (in traditional Chinese medicine); middle burner
+中頭	ちゅうとう		0	0	mesocephaly
+ＭＥＴＩ	メティ		0	0	Ministry of Economy, Trade and Industry; METI
+炭車	たんしゃ		0	0	coal wagon
+読影	どくえい		0	0	interpretation of radiograms; radiographic image interpretation
+梭子魚鰆;かます鰆;叺鰆;魳鰆	かますさわら;カマスサワラ		0	1	wahoo (species of fish, Acanthocybium solandri)
+銭鱮	ぜにたなご;ゼニタナゴ		0	1	Acheilognathus typus (species of bitterling-like cyprinid)
+厭魅;魘魅	えんみ		0	0	killing someone with a magical curse
+中学年	ちゅうがくねん		0	0	middle grades of primary school (third and fourth grades)
+中の下	ちゅうのげ		0	0	lower-middle (e.g. in class rank)
+中央駅	ちゅうおうえき		0	0	central station
+庭掃除	にわそうじ		0	0	tidying a garden; sweeping the yard; garden work
+中ソ国境紛争	ちゅうソこっきょうふんそう		0	0	Sino-Soviet Border Conflict (1969)
+中焙り	ちゅうあぶり		0	0	medium roast (coffee)
+中間集計	ちゅうかんしゅうけい		0	0	preliminary results; intermediate results; in-progress total
+中正面	なかじょうめん		0	0	corner seating (noh), facing the corner pillar
+中台	ちゅうたい		0	0	China and Taiwan
+訓み下し;読み下し	よみくだし		0	0	reading a text from start to finish|transliterating classical Chinese into Japanese
+断筆	だんぴつ		0	0	ceasing to write; ceasing one's writing activities; retiring as a writer; putting down one's pen
+読み違える;読違える	よみちがえる	1	0	0	to misread; to read wrongly; to misinterpret
+中辛	ちゅうから;ちゅうがら		0	0	medium-spicy
+読み継ぐ;読みつぐ	よみつぐ	5	0	0	to read in succession (e.g. by many readers)
+中学受験	ちゅうがくじゅけん		0	0	taking a junior high-school entrance examination
+中期国債ファンド	ちゅうきこくさいファンド		0	0	medium-term government securities fund; middle term national bond fund
+読み漁る;読みあさる	よみあさる	5	0	0	to read a large number (of); to read widely; to read everything that one can lay one's hands on (usu. of specific type, genre)
+中幅帯	ちゅうはばおび		0	0	medium-width kimono sash (approx. 26 cm); medium-width obi
+中継ぎ人;仲継人	なかつぎにん		0	0	agent; intermediary
+中間製品	ちゅうかんせいひん		0	0	intermediate product; partly finished product
+中止命令	ちゅうしめいれい		0	0	cease and desist order; stay order; discontinuance order; suspension order
+席入り	せきいり		0	0	entering a tea room
+設備工事	せつびこうじ		0	0	equipment installation; installation work
+断頭	だんとう		0	0	beheading; decapitation
+札片	さつびら		0	0	money; cash
+札片を切る	さつびらをきる	5	0	0	to spend money freely; to blow one's money
+中紅	なかくれない		0	0	medium crimson
+頭がさえる;頭が冴える	あたまがさえる	1	0	0	to be clear-headed
+頭のさえる;頭の冴える	あたまのさえる	1	0	0	to be clear-headed; to be brainy
+蘭領	らんりょう		0	0	Dutch territory; Dutch possession
+炭疽;炭そ	たんそ		0	0	anthrax
+中太	なかぶと;ちゅうぶと		0	0	medium thickness; medium width
+中国名	ちゅうごくめい		0	0	Chinese name
+中立進化説	ちゅうりつしんかせつ		0	0	neutral theory of molecular evolution
+設い	しつらい		0	1	equipment; installation; facilities; arrangements
+中傷合戦	ちゅうしょうかっせん		0	0	mud-slinging (e.g. in a political campaign); mud-slinging match; smear campaign; mud wrestle
+中間圏発光現象	ちゅうかんけんはっこうげんしょう		0	0	transient luminous event
+中層建築物	ちゅうそうけんちくぶつ		0	0	medium-rise building
+頭蓋内損傷	ずがいないそんしょう		0	0	intracranial injury
+頭蓋内	ずがいない		0	0	intracranial; endocranial
+中国系	ちゅうごくけい		0	0	Chinese (lineage, ancestry, ethnicity, etc.); Sino-
+断口	だんこう		0	0	fracture
+中前頭回	ちゅうぜんとうかい		0	0	middle frontal gyrus
+読みが甘い;読みがあまい;ヨミが甘い	よみがあまい=読みが甘い,読みがあまい;ヨミがあまい=ヨミが甘い	i	0	0	overly optimistic; misjudged; underestimated
+頭蓋外	ずがいがい		0	0	extracranial
+断岩	だんがん		0	0	precipice; cliff
+鞭入れ	むちいれ		0	0	whipping (horse racing); using the whip
+頭職	かしらしょく		0	0	appointed official sent to administer a certain region (in the Ryukyu Kingdom)
+断固反対	だんこはんたい		0	0	violently disagreeing; strongly opposing; setting one's heart against
+和物;倭物	わもの		0	0	Japanese-made thing; Japanese goods; Japanese style thing
+中物	ちゅうもの		0	0	thing of medium quality|Koya paper
+読書尚友	どくしょしょうゆう		0	0	by reading books you can count the wise philosophers of the past as friends
+中の人	なかのひと		0	0	person inside a cartoon body suit; voice actor|insider
+稭	しべ		0	0	central stalk of a dried rice plant
+頭が古い	あたまがふるい	i	0	0	old-fashioned (in one's way of thinking)
+中期経営計画	ちゅうきけいえいけいかく		0	0	medium-term management plan; mid-term business plan
+読者モデル	どくしゃモデル		0	0	reader model; amateur model who appears in fashion magazines
+読モ	どくモ		0	0	reader model; amateur model who appears in fashion magazines
+中京間	ちゅうきょうま		0	0	Nagoya-size tatami mat (approx. 182 cm by 91 cm)
+銭失い	ぜにうしない		0	0	waste of money
+中国娘	ちゅうごくじょう		0	0	Chinese girl
+読書感想文	どくしょかんそうぶん		0	0	book report
+中華料理店	ちゅうかりょうりてん		0	0	Chinese restaurant
+中華料理店症候群	ちゅうかりょうりてんしょうこうぐん		0	0	Chinese restaurant syndrome; CRS
+中心市街地	ちゅうしんしがいち		0	0	city centre (center); inner city; town centre
+頭数	とうすう		0	0	number of (large) animals
+頭の皿	あたまのさら		0	0	flat part of the top of the cranium|plate-like depression on the top of a kappa's head
+頭の鉢	あたまのはち		0	0	flat part on the top of the cranium
+中間貯蔵	ちゅうかんちょぞう		0	0	interim storage (of radioactive waste); temporary storage
+読書灯	どくしょとう		0	0	reading light; reading lamp
+庭内	ていない		0	0	inside the garden
+中胚葉	ちゅうはいよう		0	0	mesoderm
+中国学	ちゅうごくがく		0	0	sinology; Chinese studies
+読字障害	どくじしょうがい		0	0	dyslexia; paralexia; reading disorder
+中年男	ちゅうねんおとこ		0	0	middle-aged man
+中年女	ちゅうねんおんな		0	0	middle-aged woman
+断ヤオ九;断公九;断幺九;断么九	タンヤオチュー		0	0	all simples; winning hand containing no terminal tiles or honor tiles
+頭黒鶏冠鳧	ずぐろとさかげり;ズグロトサカゲリ		0	1	masked lapwing (Vanellus miles); masked plover; spur-winged plover
+断ヤオ;断么	タンヤオ		0	1	all simples; winning hand containing no terminal tiles or honor tiles
+中級者	ちゅうきゅうしゃ		0	0	intermediate student; intermediate learner; intermediate practitioner
+中	チュン		0	0	red dragon tile|winning hand with a pung (or kong) of red dragon tiles
+炭焼き窯;炭焼窯	すみやきがま		0	0	charcoal kiln
+中北部	ちゅうほくぶ		0	0	north central region
+中間法人	ちゅうかんほうじん		0	0	intermediate corporation (abolished in 2008); semicommercial corporation; seminonprofit corporation
+中底	なかぞこ		0	0	insole|perforated divider in a food steamer
+頭の回転	あたまのかいてん		0	0	thoughts; thinking
+頭の回転の速い;頭の回転の早い	あたまのかいてんのはやい	i	0	0	quick-witted; bright; rapid thinking
+頭の回転が遅い;頭の回転が鈍い	あたまのかいてんがおそい	i	0	0	slow-witted; dull; slow on the uptake
+頭の回転が速い;頭の回転が早い	あたまのかいてんがはやい	i	0	0	quick-witted; bright; rapid thinking
+断捨離;断捨利	だんしゃり		0	0	decluttering; clearing out past accumulation; minimalism
+読んで字のごとく;読んで字の如く	よんでじのごとく		0	0	literally; self-explanatorily
+読譜	どくふ		0	0	reading music
+頭がどうかしている	あたまがどうかしている	1	0	0	to be crazy; to be mad; to have a screw loose
+断乳	だんにゅう		0	0	weaning
+頭を働かせる	あたまをはたらかせる	1	0	0	to think; to use one's head; to exercise one's brains
+中核派	ちゅうかくは		0	0	Japan Revolutionary Communist League-National Committee; JRCL; Middle Core Faction; Japanese far-left revolutionary group
+中華炒め	ちゅうかいため		0	0	Chinese-style fried dish
+中国民主化運動	ちゅうごくみんしゅかうんどう		0	0	pro-democracy movement in China
+中点連結定理	ちゅうてんれんけつていり		0	0	mid-point theorem
+ＭＨＣ	エムエッチシー		0	0	major histocompatibility complex; MHC
+中世語	ちゅうせいご		0	0	Late Middle Japanese; medieval Japanese; mediaeval Japanese
+ＭＲＥ	エムアールイー		0	0	MRE; meal ready to eat
+中華まん;中華饅	ちゅうかまん		0	0	Chinese dumpling; Chinese steamed bun
+断ずる	だんずる	1	0	0	to decide; to determine|to judge
+中等部	ちゅうとうぶ		0	0	middle school (esp. the middle school section of a school that also encompasses other grades); junior high school
+昭和維新	しょうわいしん		0	0	Shōwa restoration; Showa restoration; call for Imperial restoration by militarists in the 1930s
+搭乗口	とうじょうぐち		0	0	boarding gate (airport); aircraft door
+頭;首	こうべ;かぶり=頭;ず=頭;つむり=頭;つむ=頭;つぶり=頭;かぶ=頭		0	0	head
+札	さね		0	0	armor platelet
+中都市	ちゅうとし		0	0	medium-sized city; mid-size city
+頭が低い	あたまがひくい	i	0	0	humble; modest; unassuming
+は種床;播種床	はしゅどこ		0	0	container for growing seedlings; seedbed; sowing bed
+中量	ちゅうりょう		0	0	medium volume; medium scale; moderate size; mid-size
+中綿	なかわた		0	0	padding (clothing or bedding); insulation; cotton wadding; stuffing (furniture)
+中石	なかいし		0	0	horse; block of rock completely separated from the surrounding rock either by mineral veins or fault planes
+中華麺;中華麵	ちゅうかめん		0	0	Chinese noodles
+炭火焼き;炭火焼	すみびやき		0	0	charcoal grilling; char-grilling
+頭が回らない;頭がまわらない	あたまがまわらない	i	0	0	muddleheaded; knowing no better; not thinking about
+頭が回る;頭がまわる	あたまがまわる	5	0	0	to get one's head around; to think about
+席次表	せきじひょう		0	0	seating plan (e.g. banquet); seating chart
+炭火焼肉;炭火焼き肉	すみびやきにく		0	0	charcoal-grilled yakiniku
+ＭＥＲＳ	マーズ		0	0	Middle East respiratory syndrome; MERS
+ＭＥＲＳコロナウイルス	マーズコロナウイルス		0	0	MERS coronavirus; Middle East respiratory syndrome coronavirus
+蛟;虬;虯;螭	みずち;みつち		0	0	mizuchi; mythical dragon-like beast
+雨竜;螭竜	あまりょう;あまりゅう		0	0	rain dragon; mythical beast with yellowish green skin and red tail
+搭乗率	とうじょうりつ		0	0	(passenger) load factor; seat occupancy
+頭立つ	かしらだつ	5	0	0	to become the head (of a group, organization, etc.); to rise to the top
+中にも	なかにも		3	0	among (other things); especially; particularly; inter alia|at the same time; simultaneously; at once; both
+断れない;断われない	ことわれない	i	0	0	unrefusable; undeclinable
+中間者攻撃	ちゅうかんしゃこうげき		0	0	man-in-the-middle attack
+中輪	ちゅうりん		0	0	medium-sized (of a flower, esp. a chrysanthemum)
+中菊	ちゅうぎく		0	0	medium-sized chrysanthemum
+維納	ウィーン		0	1	Vienna
+中山間地域	ちゅうさんかんちいき		0	0	low uplands; intermediary area between plains and mountains
+蘭方医	らんぽうい		0	0	doctor practising Western medicine (during the Edo period)
+中国暦	ちゅうごくれき		0	0	Chinese calendar
+席取り;席とり	せきとり		0	0	saving a seat (e.g. by leaving something on it); holding a seat (for a friend, etc.); reserving a place
+頭くだし;頭下し	あたまくだし		0	0	unsparingly; without listening to the other party; without giving the other party a chance to explain
+維新の党	いしんのとう		0	0	Japan Innovation Party
+頭脳労働者	ずのうろうどうしゃ		0	0	brain worker; brain-worker; white-collar worker; mental worker
+頭脳労働	ずのうろうどう		0	0	brain work; mental work; nonmanual labor
+頭がいい	あたまがいい	i	0	0	bright; intelligent
+頭のいい	あたまのいい	i	0	0	bright; intelligent
+頭良い;頭よい	あたまよい	i	0	0	bright; intelligent
+頭くる;頭来る;あたま来る	あたまくる	k	0	0	to get mad; to be highly offended; to get pissed off; to get angry
+中等教育学校	ちゅうとうきょういくがっこう		0	0	six-year secondary school (type of school introduced in the 1998 revision of the Japanese School Education Law)
+中堆石	ちゅうたいせき		0	0	medial moraine
+中文	ちゅうぶん		0	0	Chinese language (written)|Chinese literature
+中国文学	ちゅうごくぶんがく		0	0	Chinese literature
+頭飾り	あたまかざり		0	0	hair ornament; headdress
+中戦車	ちゅうせんしゃ		0	0	medium tank
+断熱近似	だんねつきんじ		0	0	adiabatic approximation
+炭酸バリウム	たんさんバリウム		0	0	barium carbonate
+中和反応	ちゅうわはんのう		0	0	neutralization reaction
+庭藤	にわふじ;ニワフジ		0	1	Chinese indigo (Indigofera decora); summer wisteria
+中国梨	ちゅうごくなし;チュウゴクナシ		0	0	Chinese white pear (Pyrus x bretschneideri); ya pear; pearple
+中男	ちゅうなん		0	0	one's second son
+断固阻止	だんこそし		0	0	standing firmly against
+中濃ソース	ちゅうのうソース		0	0	chūnō sauce; semi-sweet sauce made from fruit and vegetables
+設定画	せっていが		0	0	(annotated) model sheet; character sheet
+頭をよぎる;頭を過ぎる	あたまをよぎる	5	0	0	to cross one's mind; to be reminded
+中央情報局	ちゅうおうじょうほうきょく		0	0	Central Intelligence Agency (US); CIA
+頭の黒いネズミ;頭の黒い鼠;頭の黒いねずみ	あたまのくろいネズミ=頭の黒いネズミ;あたまのくろいねずみ=頭の黒い鼠,頭の黒いねずみ		0	0	person who steals money from the workplace; embezzler; untrustworthy person
+頭黒禿鸛	すぐろはげこう;ズグロハゲコウ		0	1	jabiru (Jabiru mycteria)
+中部標準時	ちゅうぶひょうじゅんじ		0	0	Central Standard Time; CST
+中央操作室	ちゅうおうそうさしつ		0	0	central control room; main control room
+中央機関	ちゅうおうきかん		0	0	central organization; central authority|central government agency
+中心力	ちゅうしんりょく		0	0	central force
+中毒学	ちゅうどくがく		0	0	toxicology
+中子押さえ;中子押え	なかごおさえ		0	0	chaplet (metallurgy)
+裁ち落とし;裁ち落し;裁落とし;断ち落とし	たちおとし		0	0	cutting off the edges (printing, sewing, cooking, etc.)|snippets; trimmings; cuttings
+断截;断切	だんせつ		0	0	cutting; cutting off; severing
+中煎り	なかいり		0	0	medium roast (coffee)
+中高層	ちゅうこうそう		0	0	medium and high-rise (buildings, apartments, etc.)
+読み通す;読通す	よみとおす	5	0	0	to read to the end; to read through; to read from cover to cover
+頭襟;兜巾;頭巾	ときん		0	0	black headgear worn by yamabushi
+断機	だんき		0	0	cutting the threads on a loom
+維新の三傑	いしんのさんけつ		0	0	three great nobles of the Restoration (Okubo Toshimichi, Saigo Takamori and Kido Takayoshi); three statesmen who played an important role during the Meiji Restoration
+庭場	にわば		0	0	territory of a stall vendor
+中締め	なかじめ		0	0	closing mid-way|taking a break mid-way through an event, sometimes with ceremonial hand-clapping
+昭和基地	しょうわきち		0	0	Shōwa Station (Antarctica); Showa Station; Syowa Station
+昭和天皇	しょうわてんのう		0	0	Emperor Shōwa (1901-1989, reigned 1926-1989); Emperor Showa; Emperor Hirohito
+中蘊	ちゅううん		0	0	bardo; state (or period) of intermediate existence between one's death and rebirth (in Japan, 49 days)
+ＭＶＮＯ	エムブイエヌオー;エム・ブイ・エヌ・オー		0	0	mobile virtual network operator; MVNO
+炭化タングステン	たんかタングステン		0	0	tungsten carbide
+炭化チタン	たんかチタン		0	0	titanium carbide; TiC
+中流に舟を失えば一壺も千金;中流に船を失えば一壺も千金	ちゅうりゅうにふねをうしなえばいっこもせんきん		0	0	any port will do in a storm; when you've lost your boat midstream, even a pot is worth a fortune
+中太り	ちゅうぶとり		0	0	chubby; slightly overweight
+蘭貢	ヤンゴン;ラングーン		0	1	Yangon (Myanmar); Rangoon
+頭からつま先まで;頭から爪先まで	あたまからつまさきまで		0	0	from head to toe
+中流	ちゅうる		0	0	banishment (to a somewhat distant province); middle-degree punishment of the three banishment punishments under the ritsuryo system
+読み上げ;読上げ	よみあげ		0	0	reading aloud; recitation
+中距離走	ちゅうきょりそう		0	0	middle-distance running
+中朝	ちゅうちょう		0	0	China and North Korea; Chinese-North Korean|imperial court|Imperial Court (of Japan)|middle ages
+ＭＢＡ	エムビーエー		0	0	master of business administration; MBA|military base agreement
+頭が重い	あたまがおもい	i	0	0	feeling heavy in the head; heavy-headed|sick with worry
+炭酸鉛	たんさんなまり		0	0	lead carbonate
+中央アフリカ共和国	ちゅうおうアフリカきょうわこく		0	0	Central African Republic
+中抜け	なかぬけ		0	0	leaving temporarily; stepping out; going away for a while|camera focusing error (on a space between two objects)
+断熱過程	だんねんかてい		0	0	adiabatic process
+中継ぎ投手;中継投手	なかつぎとうしゅ		0	0	middle relief pitcher; middle reliever
+中軍	ちゅうぐん		0	0	centrally placed troops (usu. under general's direct command)
+中途入社	ちゅうとにゅうしゃ		0	0	joining a company as a mid-career hire
+厭忌	えんき		0	0	hatred; dislike; abhorrence; detestation
+中計	ちゅうけい		0	0	mid-term business plan
+中塗り土	なかぬりつち		0	0	clay, straw, etc. mix used for intermediary wall coating
+中綴じ	なかとじ		0	0	saddle stitch
+席亭	せきてい		0	0	entertainment hall (for rakugo, manzai, magic, music, etc.); vaudeville theater (theatre); music hall|vaudeville theater manager; music hall proprietor
+席割り;席割	せきわり		0	0	seat allocation|fee paid to an performer (at a vaudeville hall); appearance fee
+中古物件	ちゅうこぶっけん		0	0	pre-owned (real estate) property; used property; existing home
+中古住宅	ちゅうこじゅうたく		0	0	pre-owned home; previously owned home; existing home
+炭酸泉	たんさんせん		0	0	carbonated spring; soda spring
+中間省略登記	ちゅうかんしょうりゃくとうき		0	0	registration (of change in real estate rights) with all right holders but the initial and final omitted; middle omission registration
+中緯度高圧帯	ちゅういどこうあつたい		0	0	subtropical high-pressure belt; subtropical ridge; subtropical high; horse latitudes
+搭乗ブリッジ	とうじょうブリッジ		0	0	gangway; boarding bridge
+庭中	ていちゅう		0	0	in the garden
+庭桜	にわざくら;ニワザクラ		0	0	Chinese bush cherry (Prunus glandulosa); Chinese plum; dwarf flowering almond
+中性子線	ちゅうせいしせん		0	0	neutron beam
+中瀬鉱	なかせこう		0	0	nakaseite
+ＭＢ	エムビー		0	0	megabyte; MB|meter box
+断面積	だんめんせき		0	0	cross-sectional area
+Ｍ１層	エムワンそう		0	0	20-to-34 male demographic (target audience)
+Ｍ３層	エムスリーそう		0	0	50 and older male demographic (target audience)
+Ｍ２層	エムツーそう		0	0	35-to-49 male demographic (target audience)
+昭	しょう		0	0	nth year in the Shōwa era (1926.12.25-1989.1.7)
+ＭＤＭＡ	エムディーエムエー		0	0	methylenedioxymethamphetamine; MDMA; ecstasy
+中学校区	ちゅうがっこうく		0	0	junior high school district
+中型トラック	ちゅうがたトラック		0	0	medium-sized truck
+断食月	だんじきづき		0	0	month of fasting; Ramadan
+断りを入れる	ことわりをいれる	1	0	0	to ask for permission (before doing something); to ask first
+鮭缶;サケ缶;さけ缶	さけかん=鮭缶,さけ缶;サケかん=サケ缶		0	0	canned salmon; tinned salmon
+中華圏	ちゅうかけん		0	0	Greater China (incl. Hong Kong, Macao, Taiwan and sometimes Singapore)
+中国語圏	ちゅうごくごけん		0	0	sinophone world; Chinese-speaking world
+中秋節	ちゅうしゅうせつ		0	0	mid-autumn festival (in China and Vietnam)
+中イキ	なかイキ		0	0	vaginal orgasm
+中３;中三	ちゅうさん		0	0	third year of junior high school; third-year junior high school student
+読み間違える	よみまちがえる	1	0	0	to misread; to misinterpret; to misunderstand
+読書の秋	どくしょのあき		0	0	autumn, the best season for reading
+中東呼吸器症候群	ちゅうとうこきゅうきしょうこうぐん		0	0	Middle East Respiratory Syndrome; MERS
+嫌みったらしい;厭みったらしい	いやみったらしい	i	0	0	disagreeable; unpleasant; nasty; detestable
+中国本土	ちゅうごくほんど		0	0	mainland China; China proper
+設計思想	せっけいしそう		0	0	design concept; design philosophy; basic ideas behind a design
+頭脳線	ずのうせん		0	0	head line (in palm reading)
+中四国	ちゅうしこく		0	0	Chūgoku and Shikoku
+ＭＬＳ	エムエルエス		0	0	microwave landing system; MLS
+昭示	しょうじ		0	0	elucidation; explicit statement
+圭角	けいかく		0	0	rough edges (of one's character, words, etc.); abrasiveness; harshness; sharpness|edges (of a gem)
+頭を切り替える;頭を切り換える	あたまをきりかえる	1	0	0	to change one's way of thinking; to switch the direction of one's thoughts; to put one's focus on a new subject; to adopt a new frame of mind
+読み違う;読違う	よみちがう	5	0	0	to misread; to read wrongly; to misinterpret
+読み違え;読違え	よみちがえ		0	0	misreading
+読み違い;読違い	よみちがい		0	0	misreading
+中小河川	ちゅうしょうかせん		0	0	small and medium-sized rivers
+中割り;中割	なかわり		0	0	inbetween (in animation); inbetweening; tween; tweening|quiet move (othello)
+中辺	ちゅうへん		0	0	moderate; middle-of-the-road|inner edge (othello)
+中折れハット	なかおれハット		0	0	felt hat; fedora; trilby
+頭一つ	あたまひとつ		0	0	a head (e.g. taller or shorter)|noticeable difference (in competitors' results)
+読みさし;読み止し	よみさし		0	0	leaving half-read (book, etc.); leaving unfinished
+中間宿主	ちゅうかんしゅくしゅ		0	0	intermediate host
+中衣	ちゅうい		0	0	inner layer of clothing; inner garment (other than underwear)
+頭を回らす	こうべをめぐらす	5	0	0	to turn one's head; to look over one's shoulder; to turn around; to look back|to think back (on); to reminisce; to look back (on); to reflect (on)
+中間生産物	ちゅうかんせいさんぶつ		0	0	intermediate goods
+頭	ず		0	0	head
+銭	ぜぜ		0	0	money
+ＭＩＬＦ	ミルフ		0	0	MILF
+銭太鼓	ぜにだいこ		0	0	zenidaiko; hollow bamboo baton with coins strung on the inside, used as a folk percussion instrument
+チ吻;螭吻	チふん=チ吻;ちふん=螭吻		0	0	Chiwen (Chinese dragon)
+中古語	ちゅうこご		0	0	Early Middle Japanese
+中古文	ちゅうこぶん		0	0	Heian-period kana writing
+中ロット	ちゅうロット		0	0	medium lot (manufacture)
+播磨	はりま		0	0	Harima (former province located in the southwestern part of present-day Hyōgo Prefecture)
+炭殻	たんがら		0	0	(coal) cinders
+中扉	なかとびら		0	0	chapter title page; divisional title
+蘭領印度;蘭領インド	らんりょうインド		0	0	Dutch East Indies
+中盛り;中盛	ちゅうもり		0	0	medium-sized portion; normal serving
+断想	だんそう		0	0	fragmentary thoughts; random thoughts
+中世日本語	ちゅうせいにほんご		0	0	Late Middle Japanese
+中古日本語	ちゅうこにほんご		0	0	Early Middle Japanese
+頭がいっぱい;頭が一杯	あたまがいっぱい		0	0	being preoccupied with; being obsessed; only thinking of; having only ... on one's mind
+中なめ	なかなめ		0	0	second card from the bottom of the draw pile
+中古音	ちゅうこおん		0	0	Middle Chinese
+読み合わせ;読み合せ	よみあわせ		0	0	reading out and comparing (e.g. proofs against a manuscript)|read-through (of a script)
+中止犯	ちゅうしはん		0	0	would-be crime abandoned before being carried out
+鄭氏政権	ていしせいけん		0	0	Kingdom of Tungning (Taiwan, 1661-1683); Koxinga dynasty
+中央卸売市場	ちゅうおうおろしうりしじょう		0	0	central wholesale market
+中和抗体	ちゅうわこうたい		0	0	neutralizing antibody
+中古良品	ちゅうこりょうひん		0	0	used item in good condition
+炭素固定	たんそこてい		0	0	carbon fixation; carbon assimilation
+炭酸同化	たんさんどうか		0	0	carbon assimilation; carbon fixation
+炭素同化	たんそどうか		0	0	carbon assimilation; carbon fixation
+炭酸固定	たんさんこてい		0	0	carbon fixation; carbon assimilation
+炭素同化作用	たんそどうかさよう		0	0	carbon assimilation; carbon fixation
+中国大返し	ちゅうごくおおがえし		0	0	Chūgoku Retaliation (military maneuver by Hideyoshi Hashiba in 1582)
+中国残留孤児	ちゅうごくざんりゅうこじ		0	0	Japanese orphans left behind in China (after WWII); war-displaced Japanese in China
+頭蓋内圧	とうがいないあつ		0	0	intracranial pressure
+中高層住居専用地域	ちゅうこうそうじゅうきょせんようちいき		0	0	medium and high-rise residential zone
+読書百遍意自ずから通ず	どくしょひゃっぺんいおのずからつうず		0	0	repeated reading makes the meaning clear; read a difficult book a hundred times
+中国脅威論	ちゅうごくきょういろん		0	0	China threat theory
+中所得国	ちゅうしょとくこく		0	0	middle-income country
+中団	ちゅうだん		0	0	midfield (in a horse race or motor race); middle of the pack

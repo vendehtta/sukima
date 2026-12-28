@@ -1,0 +1,945 @@
+掻っ攫う;かっ攫う;掻っさらう;掻攫う;搔っ攫う	かっさらう	5	0	1	to snatch (and run); to carry off; to swipe; to nab|to scoop up (and remove; sand, earth, etc.)
+嚏;嚔	くしゃみ;くさめ;くっさめ;クシャミ		5	1	sneeze|spoken twice in response to someone sneezing as a charm against an early death
+梔子;巵子;山梔子;梔	くちなし;クチナシ;しし=梔子,巵子;さんしし=山梔子		0	1	Cape jasmine (Gardenia jasminoides); Cape jessamine; gardenia
+涔々;涔涔	しんしん		0	1	falling heavily (of rain, snow, etc.)
+途轍もない;途轍も無い	とてつもない	i	0	1	extravagant; absurd; unbelievable; preposterous|enormous; tremendous; extraordinary; monumental
+	ウォッカ;ウオッカ;ウオツカ;ウォトカ;ヲッカ;ウォツカ;バトカ;ヴォドカ;ボトカ		3	0	vodka
+Δ;δ	デルタ		3	0	delta
+	バージョン;ヴァージョン		3	0	version
+	バージョンアップ;ヴァージョンアップ;バージョン・アップ;ヴァージョン・アップ		0	0	updating a software version; version upgrade; upgrading
+	バーチャル;ヴァーチャル;バーチュアル		3	0	virtual
+	バーチャルリアリティ;バーチャルリアリティー;ヴァーチャルリアリティ;ヴァーチャルリアリティー;バーチャル・リアリティ;バーチャル・リアリティー;ヴァーチャル・リアリティ;ヴァーチャル・リアリティー		0	0	virtual reality
+	バイオリニスト;ヴァイオリニスト		3	0	violinist
+	バイオリン;ヴァイオリン		5	0	violin
+	バイオレンス;ヴァイオレンス		0	0	violence|violent
+	バイキング;ヴァイキング		3	0	Viking|smorgasbord; buffet|smorgasbord (of things); hodge-podge; wide range of something
+	バイブレーション;ヴァイブレーション		0	0	vibration|vibrato; trill
+	バイブレーター;バイブレータ;ヴァイブレータ;ヴァイブレーター;バイブレイター		0	0	vibrator
+	ヴァギナ;ワギナ;バギナ		0	0	vagina
+	バケーション;ヴァケイション;ヴァケーション;バケイション		0	0	vacation
+	バニラ;ヴァニラ;ワニラ		3	0	vanilla
+	バラエティ;バラエティー;ヴァラエティ;ヴァラエティー		3	0	variety
+	バリアント;ヴァリアント		0	0	variant
+	バリエーション;ヴァリエーション		3	0	variation
+	バルブ;ヴァルヴ		3	0	valve
+	バレンタイン;ヴァレンタイン		3	0	Valentine
+	バレンタインデー;ヴァレンタインデー;バレンタイン・デー;ヴァレンタイン・デー		3	0	Valentine's Day
+	バンダリズム;ヴァンダリズム		0	0	vandalism
+	バンプ;ヴァンプ		0	0	vamp (woman who uses sex appeal to exploit men)|bump
+	ヴァンロゼ;バンロゼ;ヴァン・ロゼ;バン・ロゼ		0	0	rosé wine
+	ビーグル;ヴィーグル		3	0	beagle
+	ビーナス;ヴィーナス;ウェヌス		0	0	Venus (Roman goddess)|Venus (planet)
+	ビオラ;ヴィオラ;ヴィオーラ		3	0	viola
+	ビクトリー;ヴィクトリー		3	0	victory
+	ビクトリア;ヴィクトリア		3	0	Victoria (Seychelles)|Victoria (Australia)
+	ビジュアライゼーション;ビジュアライゼイション;ヴィジュアライゼイション;ビシュアライゼイション		0	0	visualization; visualisation
+	ビジュアル;ヴィジュアル		3	0	visual
+	ビジョン;ヴィジョン		3	0	vision
+	ビタミン;ヴィタミン;バイタミン		5	0	vitamin
+ＶＩＰ	ブイアイピー;ビップ;ヴィップ		0	0	very important person; VIP
+	ビデオ;ヴィデオ;ビディオウ;ヴデオ		5	0	video
+	ビデオテープ;ヴィデオテープ;ヴデオテープ;ビデオ・テープ;ヴィデオ・テープ;ヴデオ・テープ		5	0	video tape
+	ビネガー;ヴィネガー		0	0	vinegar
+	ビビッド;ヴィヴィッド		3	0	vivid
+	ビブラート;ヴィブラート		0	0	vibrato
+	ビラ;ヴィラ		5	0	holiday house; villa
+	ビレッジ;ヴィレッジ		3	0	village
+	ヴィンテージ;ビンテージ;ビンテイジ		0	0	vintage
+	ヴィンテージイヤー;ビンテージイヤー;ヴィンテージ・イヤー;ビンテージ・イヤー		0	0	vintage year
+Β;β	ベータ;ベーター;ヴィタ		3	0	beta
+	ベートーヴェン;ベートーベン;ヴェートーベン		3	0	Beethoven
+	ベール;ヴェール		3	0	veil
+	ベガ;ヴェガ		0	0	Vega (star in the constellation Lyra); Alpha Lyrae
+	ベジタリアン;ヴェジタリアン		0	0	vegetarian
+	ベスト;ヴェスト		5	0	best|vest
+	ベテラン;ベデラン;ヴェテラン		5	0	person with a lot of experience; old hand; veteran (in a particular field)
+	ベネチアングラス;ヴェネツィアングラス;ベネチアン・グラス;ヴェネツィアン・グラス		3	0	Venetian glass
+	ベルベット;ヴェルヴェット		0	0	velvet
+	ベルモット;ヴェルモット		3	0	vermouth
+	ベンチャー;ベンチャ;ヴェンチャー		3	0	venture
+	ボーカリスト;ヴォーカリスト		3	0	vocalist
+	ボーカル;ヴォーカル		3	0	vocal (performance); vocals; singing|vocalist; singer
+	ボルト;ヴォルト		3	0	volt|bolt
+	ヴァイタリティ		0	0	vitality
+	ヴァリアブル		0	0	variable
+	ヴァリッド		0	0	valid
+	ヴェロシティ;ベロシティー		0	0	velocity
+	ヴェンダー		0	0	vendor
+	ヴォイシング		0	0	voicing
+	ヴォリューム		0	0	volume
+哀れむ;憐れむ;閔れむ	あわれむ	5	5	0	to pity; to feel sympathy for; to sympathize with; to sympathise with
+演じる	えんじる	1	6	0	to perform (a play); to play (a part); to act (a part); to commit (a blunder)
+演ずる	えんずる	1	6	0	to perform; to play
+演歌;艶歌	えんか		5	0	enka; traditional-style Japanese popular ballad|troubadour
+演戯	えんぎ		0	0	drama; play
+演技	えんぎ		7	0	acting; performance
+演義	えんぎ		0	0	popularization; simplification; explaining in simple language|adaptation of history for popular reading (esp. Chinese); historical novel writing
+演曲	えんきょく		0	0	musical program; musical programme
+演芸	えんげい		4	0	entertainment; performance
+演劇	えんげき		7	0	drama; theatre; theater; play
+演算	えんざん		4	0	operation; calculation
+演算子	えんざんし		0	0	operator
+演算手順	えんざんてじゅん		0	0	algorithm
+演算精度	えんざんせいど		0	0	operational precision
+演者	えんじゃ		1	0	presenter; speaker|performer; actor; participant (in a TV show or TV panel)
+演習	えんしゅう		7	0	practice; practising|exercises; manoeuvres; maneuvers|seminar (student debates, presentations, etc.); practicum
+演習問題	えんしゅうもんだい		0	0	practice problem
+演出	えんしゅつ		7	0	production (e.g. play); direction
+演説	えんぜつ		7	0	speech; address
+演奏会	えんそうかい		3	0	concert; recital
+演奏曲目	えんそうきょくもく		0	0	musical program; musical programme
+演奏練習	えんそうれんしゅう		0	0	musical rehearsal
+演題	えんだい		1	0	subject of an address
+演壇	えんだん		4	0	rostrum; platform
+演武	えんぶ		0	0	martial arts demonstration|martial arts training
+演舞場	えんぶじょう		0	0	theatre; theater; playhouse
+演目	えんもく		4	0	program (musical, concert, theatrical, etc.); programme
+演繹	えんえき		0	0	deductive reasoning; deduction
+演繹法	えんえきほう		0	0	(method of) deduction
+炎;焔	ほのお;ほむら		7	0	flame; blaze|flames (of intense emotion, e.g. love, jealousy, anger); passion
+炎色;焔色	えんしょく		0	0	flame (color, colour); flame scarlet; bright reddish; orange
+悔い	くい		6	0	regret; repentance
+悔いる	くいる	1	1	0	to regret
+悔い改める;悔改める	くいあらためる	1	0	0	to repent; to be penitent
+悔しさ	くやしさ		0	0	chagrin; bitterness; frustration; vexation
+悔し泣き;悔泣	くやしなき		5	0	crying from vexation; tears of regret
+悔やみ状;悔み状	くやみじょう		0	0	letter of condolence; condolence message
+悔やむ;悔む	くやむ	5	1	0	to mourn; to lament|to be sorry; to regret; to repent
+悔悟	かいご		0	0	remorse; repentance
+悔恨	かいこん		0	0	regret; remorse; repentance; contrition
+隔たり	へだたり		5	0	distance; interval; gap; difference
+隔たる;距たる	へだたる	5	1	0	to be distant
+隔て	へだて		4	0	partition; distinction
+隔てる;距てる	へだてる	1	6	0	to separate (by distance, time, etc.); to isolate; to partition; to divide|to interpose; to have between|to alienate; to estrange
+隔靴掻痒;隔靴搔痒	かっかそうよう;かくかそうよう		0	0	being frustrated because something is not quite as hoped (just as one cannot scratch an itch from outside a shoe); having an itch that one cannot scratch
+隔月	かくげつ		4	0	every second month; every other month
+隔絶	かくぜつ		1	0	isolation; separation; remoteness; seclusion
+隔日	かくじつ;かくにち		1	0	every other day; every second day
+隔年	かくねん		1	0	biennially; every second year; every other year
+隔壁	かくへき		1	0	barrier wall; bulkhead; partition; septum
+隔膜	かくまく		0	0	partition; diaphragm
+隔離	かくり		5	0	isolation; segregation; separation; quarantine
+且つ;且	かつ		3	1	and; moreover; besides; as well as
+僅か;纔か	わずか		5	1	(a) little; (a) few; slight; small (amount)|only; just; merely
+研学	けんがく		0	0	study
+研究	けんきゅう		7	0	study; research; investigation
+研究チーム	けんきゅうチーム		0	0	research team
+研究員	けんきゅういん		5	0	researcher; lab worker
+研究会	けんきゅうかい		0	0	research society|study class (e.g. religious)|seminar (e.g. presentation of research)
+研究開発	けんきゅうかいはつ		0	0	research and development; R&D
+研究室	けんきゅうしつ		5	0	laboratory|seminar room|professor's office
+研究者	けんきゅうしゃ		5	0	researcher
+研究生	けんきゅうせい		0	0	research student
+研究発表	けんきゅうはっぴょう		0	0	research publication; scholarly publication
+研究分野	けんきゅうぶんや		0	0	research area; field of research
+研究論文	けんきゅうろんぶん		0	0	research thesis; treatise
+研削	けんさく		0	0	grinding
+研削盤	けんさくばん		0	0	grinder; grinding machine
+研修	けんしゅう		5	0	training (esp. in-service); induction course
+研修員	けんしゅういん		1	0	trainee
+研修課	けんしゅうか		0	0	training section
+研修生	けんしゅうせい		0	0	trainee
+研鑽;研鑚;研さん;研讃	けんさん		1	0	diligent study; devoting oneself to one's studies
+五;５;伍	ご;いつ;い		7	0	five
+五つ;５つ;伍つ	いつつ		7	0	five|five years of age|eight o'clock (old time system)
+五つ子	いつつご		0	0	quintuplets
+五悪	ごあく		0	0	the five sins in Buddhism (murder, theft, adultery, falsehood and drink)
+五音音階	ごおんおんかい		0	0	pentatonic scale
+五戒	ごかい		0	0	the five precepts (prohibitions against killing, theft, sexual misconduct, lying and intemperance)
+五官	ごかん		0	0	the five sense organs
+五感	ごかん		1	0	the five senses
+五畿内	ごきない		0	0	the Five Home Provinces (Yamato, Yamashiro, Settsu, Kawachi, and Izumi)
+五経	ごきょう		0	0	The Five Classics (of Confucianism)
+五桁	ごけた		0	0	five-digit number; "ten thousands" column
+５月;五月	ごがつ		5	0	May|fifth month of the lunar calendar
+五月の節句	ごがつのせっく		0	0	Boy's Festival
+五月闇	さつきやみ		0	0	dark night in the rainy season
+五月人形	ごがつにんぎょう		0	0	Boys' May Festival dolls
+五月晴れ;五月晴;皐月晴れ;さつき晴れ	さつきばれ		1	0	fine weather during the rainy season
+五絃	ごげん		0	0	five strings; five-stringed instrument
+五行	ごぎょう		0	0	the five elements (in Chinese philosophy: wood, fire, earth, metal and water); the five phases; wu xing|five practices of the Bodhisattvas|the five pillars of Islam
+五穀	ごこく		0	0	the five grains (wheat, rice, beans, millet (awa and kibi))
+五彩	ごさい		0	0	the five colours: green, yellow, red, white and black; the five colors; five-coloured porcelain; five-colored porcelain
+五指	ごし		0	0	the five fingers|leading five; top five
+五種競技	ごしゅきょうぎ		0	0	pentathlon
+五十音	ごじゅうおん		6	0	the Japanese syllabary
+五十音順	ごじゅうおんじゅん		0	0	standard gojūon syllabary order (aiueo, etc.)
+五十三次	ごじゅうさんつぎ		5	0	fifty-three stations on the Tōkaidō (Edo-Kyoto highway in Edo-period Japan)
+五十年祭	ごじゅうねんさい		0	0	jubilee; semicentennial
+五十歩百歩	ごじっぽひゃっぽ		0	0	six of one, half a dozen of the other; scant difference
+五十路	いそじ		0	0	age fifty; one's fifties
+五旬節	ごじゅんせつ		0	0	Shavuot; Feast of Weeks; (Jewish) Pentecost|Pentecost; Whitsunday
+五書	ごしょ		0	0	Pentateuch
+五常	ごじょう		0	0	the five cardinal Confucian virtues (justice, politeness, wisdom, fidelity and benevolence)
+五情	ごじょう		0	0	the five passions (anger, joy, hatred, desire and grief)
+五人組	ごにんぐみ		1	0	five-family unit; five-man group; quintet
+五人囃子	ごにんばやし		0	0	five court-musician dolls at the Girl's Festival (in March)
+五寸釘;五寸くぎ	ごすんくぎ		0	0	long nail; spike
+五節	ごせつ		0	0	the five festivals (January 7, March 3, May 5, July 7 and September 9)
+五節句	ごせっく		0	0	the five festivals (January 7, March 3, May 5, July 7 and September 9)
+五線	ごせん		1	0	staff; stave
+五線紙	ごせんし		0	0	music paper
+五線譜	ごせんふ		1	0	staff notation
+五臓;五蔵	ごぞう		0	0	the five viscera (liver, lungs, heart, kidney and spleen)
+五臓六腑	ごぞうろっぷ		0	0	the internal organs
+五体	ごたい		1	0	the whole body|the five styles of writing Chinese characters|the five parts of the body (head, two hands and two feet; or head, neck, chest, hands and feet)
+五大国	ごだいこく		0	0	the Five Powers
+五大洋	ごたいよう;ごだいよう		0	0	the five oceans (Pacific, Atlantic, Indian, Southern, and Arctic)
+五段	ごだん		0	0	godan (verb, verb conjugation)|fifth rank (in martial arts, go, etc.)
+五段動詞	ごだんどうし		0	0	godan verb; type 1 verb; consonant-stem verb; u-verb
+五斗米	ごとべい		0	0	small salary
+五徳	ごとく		0	0	the five virtues|tripod; three or four-legged kettle stand|family crest in the shape of such an object
+五日;５日	いつか		5	0	fifth day of the month|five days
+五倍;５倍	ごばい		0	0	five times
+五分	ごぶ		7	0	half; 50%; tie; evenness|5 parts; 5%
+五分刈り	ごぶがり		0	0	close haircut
+五分五分;５分５分	ごぶごぶ		1	0	as likely as not; 50-50; even match; tie
+五分試し	ごぶだめし		0	0	killing by inches
+五辺形	ごへんけい		0	0	pentagon
+五目	ごもく		1	0	mixture of ingredients (originally five)|mixture of minced vegetables, fish, and meat, mixed in a starch (rice, noodles)|gomoku (game); five in a row; go-bang
+五目飯;五目めし	ごもくめし		0	0	casserole of rice, fish or meat, and vegetables
+五目寿司;五目ずし;五目鮨	ごもくずし		0	0	sushi rice mixed with various ingredients (vegetables, fish, etc.)
+五里霧中;五里夢中	ごりむちゅう		0	0	totally at a loss; lose one's bearings; in a maze; in a fog
+五稜郭	ごりょうかく		0	0	five-sided fortification
+五稜堡	ごりょうほ		0	0	five-sided fort|Pentagon
+五倫の道	ごりんのみち		0	0	the five Confucian filial-piety relationships
+五輪の塔	ごりんのとう		0	0	five-story pagoda
+五輪旗	ごりんき		0	0	Olympic Flag
+五輪聖火	ごりんせいか		0	0	Olympic torch
+五輪大会	ごりんたいかい		0	0	Olympic Games
+五芒	ごぼう		0	0	pentagram
+五月;皐月	さつき		0	1	satsuki azalea (Rhododendron indicum)
+四つ;４つ	よっつ;よつ		7	0	four|four years of age|ten o'clock (old time system)|cross grips
+４月;四月	しがつ		5	0	April|fourth month in the lunar calendar
+四字熟語;４字熟語	よじじゅくご		0	0	four-character compound word (esp. idiomatic)
+４時;四時	よじ		3	0	four o'clock
+四日;４日	よっか		5	0	fourth day of the month|four days
+蒔絵	まきえ		1	0	gold or silver lacquer; lacquer decoration sprinkled with metal powder
+実り;稔り	みのり		4	0	ripening (of a crop)|crop; harvest
+実る;稔る	みのる	5	6	0	to bear fruit; to ripen
+出し物;演し物;出物	だしもの		1	0	program (e.g. theatre, theater); programme|(theatrical) piece; number; performance; feature
+純愛	じゅんあい		1	0	pure love
+純益	じゅんえき		4	0	clear profit; net income; net profit
+純化	じゅんか		1	0	purification; refining|simplification
+純金	じゅんきん		4	0	pure gold; solid gold; fine gold
+純潔	じゅんけつ		0	0	purity; chastity
+純血	じゅんけつ		0	0	pure-bred (usu. animal); pure-blooded; thoroughbred
+純情	じゅんじょう		6	0	pure heart; naivete; innocence
+純真;純心	じゅんしん		1	0	pure; innocent; naive; unspoilt
+純粋	じゅんすい		7	0	pure; true; genuine; unmixed
+純粋培養	じゅんすいばいよう		0	0	clean (pure) culture
+純正;醇正	じゅんせい		1	0	genuine; pure; perfect
+純正数学	じゅんせいすうがく		0	0	pure mathematics
+純然	じゅんぜん		1	0	absolute; complete; utter; pure
+純度	じゅんど		4	0	purity (of a substance)
+純日本風	じゅんにほんふう		0	0	classical Japanese style
+純文学	じゅんぶんがく		1	0	pure literature; belles-lettres
+純米酒	じゅんまいしゅ		0	0	sake made without added alcohol or sugar
+純毛	じゅんもう		0	0	all-wool
+助ける;援ける;救ける;扶ける;佐ける;佑ける;輔ける	たすける	1	6	0	to save; to rescue|to help; to assist|to support (financially); to contribute (to); to provide aid|to facilitate; to stimulate; to promote; to contribute to
+抄本;鈔本	しょうほん		1	0	excerpt; abridgment; abridgement; book of selections
+昔	むかし		7	0	olden days; former
+昔式	むかししき		0	0	old fashioned; in ancient style
+昔日	せきじつ		0	0	old days
+昔風	むかしふう		1	0	old fashioned
+昔話	むかしばなし		6	0	old tale; folk tale; legend|reminiscence
+かき回す;掻き回す;掻きまわす;搔き回す	かきまわす	5	0	0	to stir; to churn; to poke (a fire); to disturb (water)|to rummage around|to throw into confusion; to throw into chaos; to disturb
+かき合わせる;掻き合わせる;かき合せる;掻き合せる;搔き合わせる;搔き合せる	かきあわせる	1	0	0	to pull together with the hands; to adjust (e.g. one's collar); to arrange
+かき込む;掻き込む;掻きこむ;搔き込む	かきこむ	5	0	0	to bolt down (food); to gulp down; to shovel (into one's mouth)|to carry under the arm|to rake in; to rake towards one
+かき集める;掻き集める;搔き集める	かきあつめる	1	0	0	to gather up; to scrape up together; to rake
+かき鳴らす;掻き鳴らす;搔き鳴らす	かきならす	5	0	0	to strum (an instrument); to thrum; to pluck
+かき乱す;掻き乱す;搔き乱す	かきみだす	5	0	0	to disturb; to upset; to ruffle; to stir up
+掻き立てる;かき立てる;掻きたてる;搔き立てる	かきたてる	1	0	0	to stir up; to poke (the fire); to beat (an egg)|to arouse (interest, feelings, etc.); to stir; to stoke; to whip up
+掻き毟る;掻きむしる;搔き毟る	かきむしる	5	0	1	to tear off; to pluck; to scratch off
+掻く;搔く	かく	5	5	1	to scratch|to perspire|to shovel; to paddle
+掻痒;そう痒;瘙痒;掻癢;搔痒	そうよう		0	0	itch; pruritus|amyctic; pruritic; itchy; irritating
+鱈;大口魚;鰔	たら;タラ		0	0	gadid (any fish of the family Gadidae, incl. cod, haddock, whiting and pollack)|Pacific cod (Gadus macrocephalus)
+弔する	ちょうする	s	0	0	to mourn; to condole
+弔い合戦	とむらいがっせん		1	0	battle of revenge
+弔慰金	ちょういきん		0	0	condolence money
+弔歌	ちょうか		0	0	elegy; dirge
+弔旗	ちょうき		0	0	flag at half-mast
+弔祭	ちょうさい		0	0	memorial service
+弔祭料	ちょうさいりょう		0	0	gift at a memorial service
+弔詞	ちょうし		0	0	message of condolence; memorial address
+弔辞	ちょうじ		4	0	message of condolence; memorial address
+弔銃	ちょうじゅう		0	0	volley of rifles at a funeral
+弔鐘	ちょうしょう		0	0	funeral bell
+弔電	ちょうでん		1	0	telegram of condolence
+弔文	ちょうぶん		0	0	funeral address
+弔砲	ちょうほう		0	0	artillery funeral salute
+弔問	ちょうもん		4	0	condolence call
+鍔;鐔	つば		0	0	guard on sword, polearms, etc.; flange|brim; visor (e.g. of a hat)
+吐き気;吐気;吐きけ;嘔き気	はきけ		4	0	nausea; sickness in the stomach
+途上	とじょう		6	0	on the way; en route|in the process of (development, construction, etc.); in the middle of
+途上国	とじょうこく		5	0	developing country
+途切れ途切れ	とぎれとぎれ		0	0	broken; intermittent; disconnected
+途絶える;跡絶える	とだえる	1	6	0	to stop; to cease; to come to an end; to cut off
+途端に	とたんに		3	0	just as; in the act of; as soon as; at the moment that
+途中下車	とちゅうげしゃ		0	0	stopover (during a train or bus journey)
+途方	とほう		4	0	way; destination; reason
+途方もない;途方も無い	とほうもない	i	0	0	extraordinary; preposterous; outrageous; absurd
+道;途;路;径	みち		7	0	road; path; street; lane|route; way|distance; journey|road (e.g. to victory); course|way (of living, proper conduct, etc.); moral principles
+反吐;嘔吐	へど;ヘド		0	0	vomit; vomiting
+煩い;五月蝿い;五月蠅い;煩さい	うるさい;ウルサイ;うっさい	i	5	1	noisy; loud|annoying; troublesome; tiresome; persistent|fussy; finicky; picky; particular|shut up!; be quiet!
+沸かす;鎔かす	わかす	5	6	0	to boil; to heat|to excite
+補導;輔導	ほどう		1	0	guidance; protective custody
+輔弼;補弼	ほひつ		0	0	giving the Emperor advice on affairs of state; assistance; counsel
+輔翼;補翼	ほよく		0	0	aid; assistance
+磨く;研く;琢く	みがく	5	5	0	to polish; to shine; to brush (e.g. teeth); to grind (e.g. lens)|to refine (e.g. a skill); to improve; to cultivate
+溶かす;解かす;融かす;熔かす;鎔かす	とかす	5	6	0	to dissolve|to melt
+溶く;融く;鎔く;熔く	とく	5	5	0	to dissolve (paint); to scramble (eggs); to melt (metal, etc.); to mix (water with flour, etc.)
+溶ける;融ける;解ける;熔ける;鎔ける	とける	1	5	0	to melt; to thaw; to fuse|to dissolve
+溶解;熔解;鎔解	ようかい		1	0	dissolution; dissolving; solution (e.g. chemical)|melting; liquefying; fusion
+溶岩;熔岩	ようがん		5	0	lava
+溶鉱炉;熔鉱炉;鎔鉱炉	ようこうろ		1	0	smelting furnace; blast furnace
+溶剤;溶材;熔剤	ようざい		1	0	solvent; solution; flux|hot charge
+溶接;熔接;鎔接	ようせつ		4	0	weld; welding
+溶融;熔融	ようゆう		1	0	melting; fusion
+嘔吐;おう吐	おうと		4	0	vomiting; emesis
+嘔吐く;噦く;嘔く	えずく;えづく	5	0	1	to vomit; to throw up; to feel nauseated; to feel sick
+憔悴;顦顇	しょうすい		0	0	haggardness; emaciation; wasting away; being tired out
+薔薇	ばら;しょうび;そうび;バラ		6	1	rose
+薔薇十字団	ばらじゅうじだん		0	0	Rosicrucian; Fellowship of the Rosy Cross
+バラ色;薔薇色;ばら色	バラいろ=バラ色;ばらいろ=薔薇色,ばら色		5	0	rose-colour; rose-color|bright (e.g. life, future, prospects); cheerful; rosy
+貔貅;豼貅	ひきゅう		0	0	ferocious leopard-like beast (Chinese legendary animal)|brave warrior
+贔屓;贔負	ひいき		5	0	favour; favor; patronage; favouritism|favourite; favorite|patron; supporter; backer
+贔屓にする	ひいきにする	s	0	0	to favor; to favour; to show favor to; to show favour to
+贔屓目;ひいき目	ひいきめ		0	0	seeing things in a favourable light (favorable)
+研究所	けんきゅうしょ;けんきゅうじょ		5	0	research establishment; research institute; laboratory
+五角形	ごかくけい;ごかっけい		0	0	pentagon
+五月雨	さみだれ;さつきあめ		1	0	early-summer rain
+五月幟	ごがつのぼり;さつきのぼり		0	0	Boys' Festival paper-carp streamers
+五重	いつえ;ごじゅう		1	0	five-storied; quintuplicate; fivefold
+五色	ごしき;ごしょく		1	0	five colors (usu. red, blue, yellow, white and black); five colours|many kinds; varied|melon; gourd
+五倍子;付子;附子	ふし;ごばいし=五倍子		0	0	sumac gallnut
+四;４;肆	し;よん=四;よ=四		7	0	four
+弔い	とむらい;とぶらい;ともらい		0	0	funeral; burial; condolence
+弔う	とむらう;とぶらう	5	1	0	to mourn for; to grieve for; to condole with (the bereaved family, etc.)|to hold a memorial service for; to hold a funeral service for
+弔客	ちょうかく;ちょうきゃく		0	0	people attending a funeral or offering condolences
+途中	とちゅう		7	0	on the way; en route; halfway|in the middle of; midway
+等;抔	など		3	1	et cetera; etc.; and the like; and so forth|or something|the likes of|for example; for instance; for one
+かき混ぜる;掻き混ぜる;掻き交ぜる;掻き雑ぜる;掻きまぜる;かき交ぜる;搔き混ぜる;搔き交ぜる;搔き雑ぜる;搔きまぜる	かきまぜる	1	0	0	to mix; to stir; to scramble; to churn
+且つ又;且又	かつまた		0	1	besides; furthermore; moreover
+屈強;倔強	くっきょう		1	0	robust; brawny; muscular; strong
+悔しい;口惜しい;悔やしい	くやしい;くちおしい=口惜しい	i	6	0	vexing; annoying; frustrating; regrettable
+悔し涙;悔やし涙	くやしなみだ		1	0	tears of regret; bitter tears; vexation; chagrin
+悔み;悔やみ	くやみ		1	0	condolence; condolences
+研磨;研摩	けんま		1	0	grinding; polishing|refining (skill, knowledge, etc.); striving to master something
+子羊;仔羊;小羊;羔	こひつじ		5	0	lamb
+五重の塔;五重塔	ごじゅうのとう		0	0	five-storied pagoda
+五大州;五大洲	ごだいしゅう		0	0	the five continents; Asia, Africa, Europe, America and Australia; Asia, Africa, Europe, North America and South America
+五倫	ごりん		0	0	the five Confucian filial-piety relationships
+五輪	ごりん		5	0	Olympic rings; Olympics
+淳朴;純朴;醇朴	じゅんぼく		1	0	rustic simplicity; homeliness; unsophisticated; naive
+弔意;弔慰	ちょうい		1	0	condolence; sympathy; mourning
+途切れる;跡切れる	とぎれる	1	6	0	to break off; to come to an end; to be interrupted; to be cut short
+研ぐ;磨ぐ;砥ぐ	とぐ	5	6	0	to sharpen; to hone; to whet; to grind|to wash (rice)|to scour; to polish; to burnish
+杜絶;途絶	とぜつ		1	0	stoppage; interruption; cessation; suspension
+補佐;輔佐	ほさ		7	0	aid; help; assistance; assistant
+昔々;昔昔	むかしむかし		0	0	long ago; once upon a time
+隔週	かくしゅう		4	0	every other week; every two weeks
+演奏	えんそう		7	0	musical performance
+途端	とたん		6	0	just (now, at the moment, etc.); just as; in the act of; as soon as
+演出家	えんしゅつか		5	0	producer; director
+演舞	えんぶ		4	0	dance performance
+純	じゅん		5	0	innocent; chaste; naive|pure; unmixed; genuine; unalloyed
+純良	じゅんりょう		0	0	pure and good; unmixed and of high quality|good-natured; genuine; wholesome
+研究官	けんきゅうかん		4	0	research officer
+掻い摘む;かい摘む;かい摘まむ;掻い摘まむ;搔い摘む;搔い摘まむ	かいつまむ	5	0	1	to sum up; to summarize; to summarise
+純銀	じゅんぎん		1	0	pure silver
+純増	じゅんぞう		1	0	net increase
+掻い繰る;搔い繰る	かいくる;かいぐる	5	0	1	to haul in hand over hand
+掻っ払い;掻払い;かっ払い;搔っ払い	かっぱらい		0	1	pilfering; snatching; swiping; filching|pilferer; (petty) thief; (bag) snatcher
+古女;鱓;五万米;五真米	ごまめ		0	1	dried young anchovies (or sardines)
+五重唱	ごじゅうしょう		0	0	vocal quintet; five-part chorus
+五重奏	ごじゅうそう		1	0	instrumental quintet
+五十音図	ごじゅうおんず		0	0	the Japanese syllabary table
+磨き;研き	みがき		4	0	polish; improvement; burnishing
+昔年	せきねん		0	0	old times; antiquity; former years
+	ヴァンパイア;バンパイア		3	0	vampire
+４０;四十;四〇;四拾;卌	よんじゅう;しじゅう;よそ		5	0	forty; 40
+四拍子;４拍子	よんびょうし;しびょうし		0	0	quadruple time; four-four time; common time|the four instruments in the accompanying orchestra in noh, etc. (flute, floor drum, small hand drum, large hand drum)
+五目並べ	ごもくならべ		0	0	gobang (game played on go board involving lining up stones); gomoku; Five in a Row
+研ぎ澄ます;研ぎすます;研澄ます	とぎすます	5	1	0	to sharpen; to grind; to whet; to hone
+改悛;悔悛	かいしゅん		0	0	repentance; contrition
+箔押し	はくおし		0	0	gold tooling; gilt tooling
+５０;五十;五〇	ごじゅう;いそ;い		5	0	fifty; 50
+五十肩	ごじゅうかた		0	0	stiff shoulders (usu. owing to age); frozen shoulder
+五月病;５月病	ごがつびょう		0	0	blues experienced by college freshmen or workplace recruits shortly after beginning school or work; the May blues
+五色揚げ;五色揚	ごしきあげ		0	0	mixed fried vegetables
+昔気質;昔かたぎ;昔堅気	むかしかたぎ		0	0	old-fashioned way of thinking; old-fashioned spirit|old-fashioned
+昔なじみ;昔馴染み;昔馴染	むかしなじみ		0	0	old friend; familiar face
+昔語り	むかしがたり		0	0	old story; reminiscence
+途中計時	とちゅうけいじ		0	0	one's time at a certain point (at various points) of a race
+途次	とじ		0	0	on one's way
+純一	じゅんいつ		0	0	purity; homogeneity; unadorned
+純分	じゅんぶん		0	0	fineness or purity (of gold)
+純水	じゅんすい		0	0	pure water
+純正科学	じゅんせいかがく		0	0	pure science
+純白	じゅんぱく		1	0	pure white; snow white
+純利	じゅんり		0	0	net profit
+純系	じゅんけい		0	0	pure line; pure strain
+純真無垢	じゅんしんむく		0	0	pure; purity
+純理	じゅんり		0	0	pure reason; pure logic
+純情可憐	じゅんじょうかれん		0	0	pure of heart and pretty
+純量	じゅんりょう		0	0	net weight
+純絹	じゅんけん		0	0	pure silk
+純種	じゅんしゅ		0	0	purebred; thoroughbred
+純綿	じゅんめん		0	0	pure cotton; all-cotton
+純潔教育	じゅんけつきょういく		0	0	education in sexual morality
+研ぎたて;研ぎ立て	とぎたて		0	0	just sharpened
+研究家	けんきゅうか		5	0	researcher; student (of)
+研ぎ物	とぎもの		0	0	sharpening
+研ぎ物師	とぎものし		0	0	sharpener (of swords) and polisher (of mirrors)
+研修所	けんしゅうじょ		0	0	training institute
+研ぎ師	とぎし		0	0	sharpener (of swords) and polisher (of mirrors)
+研磨材	けんまざい		0	0	abrasives
+研磨紙	けんまし		0	0	sandpaper
+黄櫨;櫨;櫨の木;梔	はぜのき;はぜ=黄櫨,櫨;はじ=黄櫨,櫨;こうろ=黄櫨;はにし=黄櫨;ハゼノキ;ハゼ		0	1	wax tree (Toxicodendron succedaneum); Japanese wax tree
+演芸会	えんげいかい		0	0	an entertainment; a show
+演習林	えんしゅうりん		0	0	forest used for research
+演説家	えんぜつか		0	0	speaker; orator
+演劇的	えんげきてき		0	0	dramatic; theatrical
+演劇界	えんげきかい		0	0	world of the theater (theatre)
+４０００;四千;４千;四〇〇〇	よんせん;しせん		5	0	four thousand; 4,000
+四六判;四六版;４／６判	しろくばん		0	0	shirokuban (paper size of 127x188mm); duodecimo
+四月馬鹿;４月馬鹿	しがつばか		0	0	April fool
+４００;四百;４百;四〇〇	よんひゃく		5	0	400; four hundred
+悔い改め;悔改め	くいあらため		0	0	repentance
+悔し紛れ;悔しまぎれ	くやしまぎれ		0	0	spite; frustration; vexation
+蒔き付け	まきつけ		0	0	sowing (seeds)
+弔問客	ちょうもんきゃく		0	0	condolence caller
+バラ園;薔薇園	バラえん=バラ園;ばらえん=薔薇園		0	0	rose garden
+隔世	かくせい		1	0	separation of ages; being of a different age
+隔世遺伝	かくせいいでん		0	0	atavism; throwback; reappearance of an earlier characteristic; skipping a generation
+隔意	かくい		0	0	reserve; reticence; unfriendliness; estrangement
+隔離病棟	かくりびょうとう		0	0	isolation ward
+煙硝;焔硝	えんしょう		0	0	gunpowder
+掻爬;搔爬	そうは		0	0	curettage
+かい巻き;掻巻;掻い巻き;かい巻;掻巻き;掻い巻;搔巻;搔い巻き	かいまき		0	1	sleeved quilt; futon with sleeves; cotton padded nightwear
+掻い掘り;かい掘り;掻掘;搔い掘り	かいぼり		0	1	draining a pond, lake, or ditch (esp. to remove fish, purify water, etc.)|cleaning a well
+かき揚げ;掻き揚げ;掻揚げ;掻き上げ;掻揚;掻上;掻上げ;搔き揚げ	かきあげ		0	0	mixed vegetable and seafood tempura|something pulled upwards|small castle with a simple earthen-walled moat|turning up a lamp wick
+掻い撫で;かい撫で;搔い撫で	かいなで		0	1	superficial (knowledge, learning, etc.); shallow
+かき上げる;掻き上げる;掻き揚げる;かき揚げる;搔き上げる;搔き揚げる	かきあげる	1	0	0	to comb upwards; to brush up (a loose strand of hair)|to turn up a lamp wick
+かき口説く;掻き口説く;掻きくどく;搔き口説く	かきくどく	5	0	0	to complain; to pester; to plead; to beg
+掻き切る;かき切る;搔き切る	かききる	5	0	0	to cut; to slit
+掻き分ける;かき分ける;搔き分ける	かきわける	1	0	0	to push aside; to push one's way through
+かい出す;掻い出す;掻出す;搔い出す	かいだす	5	0	0	to bail out (water); to scoop out
+かき出す;掻き出す;掻きだす;搔き出す;搔きだす	かきだす	5	0	0	to scrape out; to rake out (e.g. ashes); to bail out (e.g. water)
+掻っ払う;掻払う;かっ払う;搔っ払う	かっぱらう	5	0	1	to swipe; to filch; to pilfer; to snatch
+掻い込む;かい込む;搔い込む;掻込む	かいこむ	5	0	0	to carry under the arm|to scoop up (liquid)
+掻き均す;掻き平す;搔き均す	かきならす	5	0	0	to smooth out; to rake
+掻き退ける;掻きのける;かき退ける;搔き退ける	かきのける	1	0	1	to push aside; to shove aside; to rake away (leaves)
+かき消す;掻き消す;搔き消す	かきけす	5	0	0	to erase; to drown out (e.g. a voice); to make disappear
+掻き消える;かき消える;搔き消える	かききえる	1	0	0	to disappear; to vanish into thin air
+かき起こす;掻き起こす;掻起す;かき起す;掻き起す;搔き起こす;搔き起す	かきおこす	5	0	0	to stir up (e.g. a fire)
+かき寄せる;掻き寄せる;搔き寄せる	かきよせる	1	0	0	to sweep together; to rake up; to gather up|to drag towards oneself; to pull nearer
+掻き落とす;かき落とす;掻き落す;かき落す;掻落す;搔き落す	かきおとす	5	0	0	to scrape off; to scrape away
+かき暮れる;掻き暮れる;掻き暗れる;搔き暮れる;搔き暗れる	かきくれる	1	0	1	to weep bitterly|to suddenly grow dark
+掻い潜る;かい潜る;掻いくぐる;搔い潜る	かいくぐる	5	0	1	to slip through; to slip past; to evade
+かき曇る;掻き曇る;搔き曇る	かきくもる	5	0	0	to become overcast
+途方に暮れる;途方にくれる	とほうにくれる	1	0	0	to be at a loss; to be puzzled
+溶銑;熔銑;鎔銑	ようせん		0	0	molten iron
+演劇付く;演劇づく	えんげきづく	5	0	0	to be absorbed in a play
+演壇に登る	えんだんにのぼる	5	0	0	to mount the platform
+隔月刊	かくげつかん		0	0	published bimonthly
+隔世の感	かくせいのかん		0	0	feeling that one is living in a completely different age; feeling that something belongs to a different age; feeling that the world has changed dramatically
+研究室棟	けんきゅうしつとう		0	0	laboratory block; research laboratory building
+研究所報	けんきゅうしょほう		0	0	research institute bulletin
+研究の料	けんきゅうのりょう		0	0	research materials
+研削代	けんさくしろ		0	0	grinding allowance
+研米機	けんまいき		0	0	rice polisher
+五分咲き	ごぶざき		0	0	half-florescent; half-bloomed
+五輪マーク	ごりんマーク		0	0	five-ring Olympic emblem
+醇乎;純乎	じゅんこ		0	0	pure; sheer
+純収入	じゅんしゅうにゅう		0	0	net revenue
+純な少女	じゅんなしょうじょ		0	0	virgin; maiden pure in heart
+純日本式	じゅんにほんしき		0	0	purely Japanese style
+純良品	じゅんりょうひん		0	0	genuine article
+純トン数	じゅんトンすう		0	0	net tonnage
+昔時	せきじ		0	0	old times; former times
+研ぎ	とぎ		1	0	polish; grinding; sharpening
+研ぎ石	とぎいし		0	0	knife sharpener; whetstone
+稔実不良	ねんじつふりょう		0	0	poor crop (of rice)
+昔を想う	むかしをおもう	5	0	0	to recall the old days
+昔を懐かしむ	むかしをなつかしむ	5	0	0	to view the past with nostalgia
+	ヴォーパル		0	0	vorpal
+演繹的説明法	えんえきてきせつめいほう		0	0	deductive method
+朔風	さくふう		0	0	north wind
+	ヴァルキリー;バルキリー		0	0	Valkyrie
+演習場	えんしゅうじょう		0	0	maneuvering ground; manoeuvering ground
+演奏家	えんそうか		0	0	performing musician
+演奏者	えんそうしゃ		0	0	performer; player
+演奏旅行	えんそうりょこう		0	0	concert (playing) tour
+研究科	けんきゅうか		0	0	postgraduate course; graduate course
+研究課題	けんきゅうかだい		0	0	research task
+研究活動	けんきゅうかつどう		0	0	research activities
+研究資料	けんきゅうしりょう		0	0	material (data) for one's research; research material
+研究心	けんきゅうしん		0	0	spirit of study (inquiry, enquiry); (having) an inquiring mind
+研究題目	けんきゅうだいもく		0	0	subject for study (inquiry, enquiry); laboratory subject
+研究発表会	けんきゅうはっぴょうかい		0	0	meeting for reading research papers
+研究費	けんきゅうひ		0	0	research funds (expenses)
+研究報告	けんきゅうほうこく		0	0	report of (one's) research; research paper
+研究方法	けんきゅうほうほう		0	0	research methods; method of study (research)
+研究領域	けんきゅうりょういき		0	0	area of study (investigation); research area
+研磨機	けんまき		0	0	grinder; grinding machine; polisher
+五月祭	ごがつさい		0	0	May Day; May Festival
+五位鷺	ごいさぎ;ゴイサギ		0	1	black-crowned night heron (Nycticorax nycticorax); night heron
+蓑虫;簔虫	みのむし;ミノムシ		0	1	bagworm; bagworm moth
+途	と;ど		4	0	way; route
+バチカン市国;ヴァチカン市国	バチカンしこく=バチカン市国;ヴァチカンしこく=ヴァチカン市国		0	0	Vatican City; Vatican City State
+演算回路	えんざんかいろ		0	0	operation circuit
+演算素子	えんざんそし		0	0	logic element
+演算装置	えんざんそうち		0	0	arithmetic unit
+演述	えんじゅつ		0	0	lecture
+隔膜法	かくまくほう		0	0	diaphragm process
+隔離説	かくりせつ		0	0	isolation theory
+隔離病舎	かくりびょうしゃ		0	0	isolation ward
+五女	ごじょ		0	0	fifth daughter
+五男	ごなん		0	0	fifth son
+五明後日	ごあさって		0	0	four days from now (five days in some places)
+四人;４人	よにん;よったり;よたり		3	0	four people
+隔離命令	かくりめいれい		0	0	isolation order
+純生産量	じゅんせいさんりょう		0	0	net product; net production
+純利益	じゅんりえき		0	0	net income; net profit
+四当五落;４当５落	よんとうごらく		0	0	sleep four hours and pass, sleep five hours and fail (when cramming for university entrance exams)
+委内瑞拉	ベネズエラ;ヴェネズエラ		0	1	Venezuela
+五本	ごほん		0	0	five (long cylindrical things)
+昔取った杵柄;昔とった杵柄	むかしとったきねづか		0	0	skill learned in one's former days; using one's experience from the past
+助く;輔く;扶く	たすく	5	0	0	to help; to save; to rescue
+五形拳	ごけいけん		0	0	Wu Xing Fist; Five Form Fist (Dragon, Snake, Tiger, Crane, Leopard)
+五分の一;５分の１	ごぶんのいち		0	0	one fifth part
+研修会	けんしゅうかい		0	0	workshop; training course
+箔が付く;箔がつく	はくがつく	5	0	0	to increase in value; to gain prestige
+箔	はく		0	0	foil; (gold, etc.) leaf|prestige
+悔しん坊	くやしんぼう		0	0	spiteful person
+途中休場	とちゅうきゅうじょう		0	0	quitting the tournament in progress due mostly to injury
+溶滓;熔滓	ようさい;ようし		0	0	slag; molten slug (of metal)
+五面体	ごめんたい		0	0	pentahedron
+	ヴェロキラプトル		0	0	velociraptor (dinosaur)
+五風十雨	ごふうじゅうう		0	0	seasonable rains and winds; halcyon weather; halcyon times of peace
+	ブログ;ヴログ		3	0	blog; weblog
+五分	ごぶん		0	0	to divide into five parts
+五分	ごふん		0	0	five minutes
+演説口調	えんぜつくちょう		0	0	oratorical tone
+五穀豊穣;五穀豊饒	ごこくほうじょう		0	0	huge harvest (of the five grains); bumper crop; abundant crop
+五言絶句	ごごんぜっく		0	0	poem of four lines, each of five (Chinese) characters
+五言律詩	ごごんりっし		0	0	poem of eight lines, each of five (Chinese) characters
+五十知命	ごじゅうちめい		0	0	at age fifty, one comes to know the will of Heaven
+五体満足	ごたいまんぞく		0	0	with no physical defects; in perfectly good health; sound in wind and limb
+純愛路線	じゅんあいろせん		0	0	(going) the pure love stories route (in movie making)
+純一無雑	じゅんいつむざつ		0	0	pure and unadulterated; pure in heart; simplehearted
+純真一途	じゅんしんいちず		0	0	pure and innocent through and through
+純真可憐	じゅんしんかれん		0	0	pure of heart and beautiful; innocent and beautiful
+純粋無垢	じゅんすいむく		0	0	pure and innocent; immaculate
+贔屓贔屓	ひいきびいき		0	0	each person supporting (patronizing) his (her) own favorite
+途中降機	とちゅうこうき		0	0	stopover (between flights)
+五月雨式;さみだれ式	さみだれしき		0	0	off and on manner; intermittent style; dragging on and on
+かき抱く;掻き抱く;搔き抱く	かきいだく	5	0	0	to hug; to clasp to one's breast
+かき傷;掻き傷;掻き疵;搔き傷;搔き疵	かききず		0	0	scratch; scrape; abrasion
+研修期間	けんしゅうきかん		0	0	training period; residency (esp. medical); internship
+かき玉;かき卵;掻き玉;掻き卵;掻玉;掻卵;搔き玉;搔き卵	かきたま		0	1	egg soup
+隔	かく		0	0	every other; second; alternate
+かっ込む;掻っ込む;掻込む;搔っ込む;搔込む	かっこむ	5	0	0	to bolt down (food); to gulp down; to shovel (into one's mouth)
+掻っ穿る;かっ穿じる;かっ穿る;掻っぽじる;掻っ穿じる;搔っ穿じる	かっぽじる	5	0	1	to dig up; to dig out; to pick (nose, teeth); to clean out (ears)
+蒔き付ける;蒔きつける	まきつける	1	0	0	to sow (seeds)
+五芒星;五紡星	ごぼうせい		0	0	pentagram (as used in divination, etc.)
+興し;興;粔籹	おこし		0	1	millet or rice cake, roasted and hardened with starch syrup and sugar (sometimes including peanuts, etc.)
+４ＷＤ	よんダブリューディー		0	0	four-wheel drive (vehicle)
+五音	ごいん;ごおん		0	0	pentatonic scale
+五葉松	ごようまつ		0	0	Japanese white pine (favored for gardens and bonsai)
+五葉	ごよう		0	0	Japanese white pine (favored for gardens and bonsai); goyoumatsu
+昔ながら	むかしながら		0	0	the same as it was long ago; unchanged; traditional
+演能	えんのう		0	0	performance of a noh play; performing a noh play
+研究教育拠点	けんきゅうきょういくきょてん		0	0	center of excellence; COE
+五本指	ごほんゆび		0	0	five-toed (socks)|top 5 (counting with fingers)
+五本指靴下	ごほんゆびくつした		0	0	five-toed socks
+五本指ソックス	ごほんゆびソックス		0	0	five-toed socks
+	ビシソワーズ;ヴィシソワーズ		0	0	vichyssoise
+弔事	ちょうじ		0	0	unhappy event (e.g. death); funeral
+純資産倍率	じゅんしさんばいりつ		0	0	price book-value ratio
+ヴィジュアル系;ビジュアル系	ヴィジュアルけい=ヴィジュアル系;ビジュアルけい=ビジュアル系		0	0	visual kei; fashion style heavy on make-up and elaborate hairstyles, used among Japanese rock bands and musicians|attractive person
+純減	じゅんげん		0	0	net reduction; net decrease
+研修医	けんしゅうい		0	0	medical intern; resident
+研究結果	けんきゅうけっか		3	0	results of a scientific investigation; findings
+悔しがる	くやしがる	5	0	0	to feel bitter; to be vexed; to resent; to regret
+演技力	えんぎりょく		3	0	acting ability; talent as a performer
+演歌歌手	えんかかしゅ		0	0	enka singer; singer of Japanese traditional ballads
+	ヴィーガン;ビーガン		0	0	vegan
+五十日	ごとおび		0	0	days of the month ending in 5 or 0 (when payments are often due)
+五段活用	ごだんかつよう		0	0	godan verb conjugation
+研修旅行	けんしゅうりょこう		0	0	study tour
+	バイブ;ヴァイブ		0	0	vibrator|vibe; feeling; atmosphere|vibes; vibraphone|vibration
+研修医制度	けんしゅういせいど		0	0	clinical internship system
+五夜	ごや		0	0	the fifth of these periods (approx. 3am to 5am)
+研究熱心	けんきゅうねっしん		0	0	of inquiring mind; eager to study; enthusiastic in studying
+ＶＡＮ	バン;ヴァン;ブイエーエヌ		0	0	value-added network; VAN
+	ヴァンデュペイ;ヴァンドペイ		0	0	vin du pays; vin de pays
+	ヴァンドパイユ		0	0	vin de paille
+	ヴィオール;ビオール;ヴィオル;ビオル		0	0	viol
+	ヴィジランス;ビジランス		0	0	vigilance
+	ヴィジラント;ビジラント		0	0	vigilant
+昔蜥蜴	むかしとかげ;ムカシトカゲ		0	1	tuatara (primitive lizardlike reptile endemic to New Zealand)
+研究機関	けんきゅうきかん		0	0	research institution
+研究費用	けんきゅうひよう		0	0	research expenses; research costs
+研究委託契約書	けんきゅういたくけいやくしょ		0	0	research outsourcing contract
+五色青海鸚哥	ごしきぜいがいいんこ;ごしきせいがいいんこ;ゴシキセイガイインコ		0	1	rainbow lorikeet (Trichoglossus haematodus); rainbow lory
+五大明王	ごだいみょうおう		0	0	five great wisdom kings (Acala, Kundali, Trilokavijaya, Vajrayaksa, Yamantaka)
+五色鳥	ごしきどり;ゴシキドリ		0	1	barbet (any bird of family Capitonidae)
+朔望	さくぼう		0	0	first and fifteenth days of the lunar month (corresponding to new moon and full moon)
+朔望月	さくぼうげつ		0	0	synodic month
+	ヴァルナ;バルナ		0	0	varna (each of the four Hindu castes)
+吠舎	バイシャ;ヴァイシャ		0	1	Vaishya; Vaisya (member of India's merchant-and-farmer caste)
+	ボイストレーナー;ヴォイストレーナー;ボイス・トレーナー;ヴォイス・トレーナー		0	0	vocal coach
+五明	ごみょう		0	0	the five sciences of ancient India (grammar and composition, arts and mathematics, medicine, logic, and philosophy)
+五角	ごかく		0	0	pentagon
+五角錐	ごかくすい		0	0	pentagonal pyramid
+五角柱	ごかくちゅう		0	0	pentagonal prism
+五色野路子	ごしきのじこ;ゴシキノジコ		0	1	painted bunting (Passerina ciris)
+演説者	えんぜつしゃ		0	0	speaker
+五色鶸	ごしきひわ;ゴシキヒワ		0	1	European goldfinch (Carduelis carduelis)
+五十雀	ごじゅうから;ゴジュウカラ		0	1	Eurasian nuthatch (Sitta europaea)
+おこし種;粔籹種	おこしだね		0	0	roasted millet or rice cake used to make okoshi
+溶着;熔着	ようちゃく		0	0	weld; welding|deposition
+五蘊	ごうん		0	0	the five skandhas (the five aggregates: matter, sensation, perception, mental formations and consciousness)
+五眼	ごげん		0	0	the five eyes (physical eye, heavenly eye, wisdom eye, dharma eye and Buddha eye)
+薔薇戦争;バラ戦争	ばらせんそう=薔薇戦争;バラせんそう=バラ戦争		0	0	War of the Roses
+五奉行	ごぶぎょう		0	0	the five commissioners (administrative organ of feudal Japan established by Toyotomi Hideyoshi)
+五大老	ごたいろう		0	0	Council of Five Elders (committee of daimyo formed by Toyotomi Hideyoshi to rule Japan until his son Hideyori came of age)
+	ワルキューレ;ヴァルキューレ;ヴァルキュリヤ;ワルキュリエ		0	0	Valkyrie
+途切らせる	とぎらせる	1	0	0	to stop midway; to interrupt
+途切らす	とぎらす	5	0	0	to stop midway; to interrupt
+５００;五百;５百;五〇〇	ごひゃく;いお=五百		0	0	500; five hundred|many
+５００万;五百万;５００００００;五〇〇〇〇〇〇	ごひゃくまん;いおよろず=五百万		0	0	5,000,000; five million
+	ヴァリエーションドリル;ヴァリエーション・ドリル		0	0	variation drill
+朔	さく		0	0	new moon|first day of the lunar month|(in ancient China) next year's calendar and decrees (distributed by the Emperor at year's end)
+月立ち;月立;朔;一日	つきたち		0	0	first ten days of the lunar month
+一日;１日;朔日;朔	ついたち;さくじつ=朔日;いっぴ=一日		5	0	first day of the month
+五右衛門風呂	ごえもんぶろ		0	0	bath heated directly from beneath, with a floating wooden lid on which the bather sits causing it to sink
+純粋理性	じゅんすいりせい		0	0	(Kantian) pure reason
+五胡	ごこ		0	0	Wu Hu (five tribes that migrated into China in 300-500 CE: Xiongnu, Jie, Xianbei, Di, Qiang)
+五胡十六国	ごこじゅうろっこく		0	0	Sixteen Kingdoms (collection of sovereign states in and around China from 304 to 439 CE); Sixteen Kingdoms period
+五大	ごだい		0	0	the five elements (in Japanese philosophy: earth, water, fire, wind and void)|five great wisdom kings
+	ベジマイト;ヴェジマイト		0	0	Vegemite (spread made from yeast extract)
+五等爵	ごとうしゃく		0	0	five ranks of nobility (in Japan, 1868-1946)
+五爵	ごしゃく		0	0	five ranks of nobility (in Japan, 1868-1946)
+純正律	じゅんせいりつ		0	0	just temperament; pure temperament
+純正調	じゅんせいちょう		0	0	just intonation
+薔薇羽太	ばらはた;バラハタ		0	1	yellow-edged lyretail (Variola louti); lyretail grouper; coronation cod
+五刑	ごけい		0	0	five punishments (of the ritsuryo system: light caning, severe caning, imprisonment, exile, death)
+五罪	ござい		0	0	five punishments (of ancient China: tattooing, cutting off the nose, cutting off a leg, castration or confinement, death)
+抄;鈔	しょう		0	0	excerpt; extract|annotation|shō (unit of volume, approx. 1.8 ml)
+演技者	えんぎしゃ;えんぎもの		0	0	performer; actor
+五光	ごこう		0	0	the five 20-point cards (high-scoring meld)
+五代十国	ごだいじっこく		0	0	Five Dynasties and Ten Kingdoms period (China, 907-979)
+五文型	ごぶんけい		0	0	the five sentence structures (SV, SVC, SVO, SVOO, SVOC)
+研究分担者	けんきゅうぶんたんしゃ		0	0	member (of a research project)
+四回生;４回生	よんかいせい		0	0	fourth year (college) student; senior
+五智如来	ごちにょらい		0	0	five dhyani buddhas; five wisdom buddhas
+五香粉	ごこうふん;ウーシャンフェン;ウーシャンフン		0	0	five-spice powder
+五陰盛苦	ごおんじょうく		0	0	the pain brought on by the five skandha
+	ヴルガータ;ウルガタ;ウルガータ;ヴルガタ		0	0	Vulgate (Catholic Latin bible)
+	ヴィム		0	0	VIM (text editor)
+	ベーパーウェア;ヴェーパーウェア		0	0	vaporware
+演算コード	えんざんコード		0	0	operation code
+演算モード	えんざんモード		0	0	compute mode; operate mode
+演算器	えんざんき		0	0	functional unit (e.g. in analog computing)
+演算記号省略	えんざんきごうしょうりゃく		0	0	asyndetic
+演算時間	えんざんじかん		0	0	operation time
+演算処理ユニット	えんざんしょりユニット		0	0	Arithmetic and Logic Unit; ALU
+演算数	えんざんすう		0	0	operand
+演算制御装置	えんざんせいぎょそうち		0	0	arithmetic and control unit; ACU
+演算増幅器	えんざんぞうふくき		0	0	operational amplifier
+演算対象	えんざんたいしょう		0	0	operand
+演算表	えんざんひょう		0	0	operation table
+演算符号	えんざんふごう		0	0	operational sign
+演算部	えんざんぶ		0	0	operation part
+演算方式	えんざんほうしき		0	0	arithmetic equation
+演算論理装置	えんざんろんりそうち		0	0	arithmetic and logic unit; ALU
+研究グループ	けんきゅうグループ		0	0	research group
+研究図書館	けんきゅうとしょかん		0	0	research library
+研究展望報告書	けんきゅうてんぼうほうこくしょ		0	0	state of the art report
+研究報告書	けんきゅうほうこくしょ		0	0	research report
+純正品	じゅんせいひん		0	0	genuine product; official product; accessory product from the manufacturer of the main product
+５００円玉;五百円玉;５百円玉	ごひゃくえんだま		0	0	500 yen coin
+途に就く;途につく	とにつく	5	0	0	to set out (on a journey); to start (a task)
+純資産価値	じゅんしさんかち		0	0	net asset value
+	ヴェポライザー		0	0	vaporiser
+	ヴォールト;ボールト		0	0	vault
+蒔かぬ種は生えぬ;まかぬ種は生えぬ	まかぬたねははえぬ		0	0	nothing comes of nothing; don't expect things to happen on their own; the seed you don't plant doesn't grow
+昔は昔今は今	むかしはむかしいまはいま		0	0	let bygones be bygones; the past is the past, the present is the present
+研究成果	けんきゅうせいか		0	0	research results
+五斗米道	ごとべいどう		0	0	Way of the Five Pecks of Rice (ancient Chinese Daoist movement later known as The Way of the Celestial Masters)
+五葷	ごくん		0	0	five pungent roots (in Buddhism or Taoism)
+五辛	ごしん		0	0	five pungent roots (in Buddhism or Taoism)
+五月躑躅	さつきつつじ;サツキツツジ		0	1	satsuki azalea (Rhododendron indicum)
+昔蜻蛉	むかしとんぼ;ムカシトンボ		0	1	Epiophlebia superstes (species of living-fossil dragonfly endemic to Japan)
+	バーミセリ;ヴェルミチェッリ;ベルミチェッリ		0	0	vermicelli (pasta)
+演算子法	えんざんしほう		0	0	operator method
+演る	やる	5	0	0	to perform; to play; to act
+演繹的	えんえきてき		0	0	deductive
+	ヴァージンロード;ヴァージン・ロード		0	0	aisle (in wedding ceremony)
+五加;五加木	うこぎ;ごか;ウコギ		0	1	fiveleaf aralia (Acanthopanax sieboldianus)
+五代	ごだい		0	0	Five Dynasties (China, 907-979)
+嘔	むかつき		0	1	getting nauseated; getting angry
+五月革命	ごがつかくめい		0	0	events of May 1968 (strikes, protests and riots in France)
+	ヴァナキュラー;バナキュラー		0	0	vernacular (e.g. architecture)
+	ヴァイオル;バイオール;バイオル		0	0	viol
+	ヴィオラダガンバ;ビオラダガンバ;ヴィオラ・ダ・ガンバ;ビオラ・ダ・ガンバ		0	0	viola da gamba
+	ヴァルネラビリティ;バルネラビリティ;バルネラビリティー;ヴァルネラビリティー		0	0	vulnerability
+	バージナル;ヴァージナル		0	0	virginal
+	バニリン;ヴァニリン;ワニリン		0	0	vanillin
+	ビブラフォン;ヴィブラフォン;ヴァイブラフォン;バイブラフォン;ビブラホン;ヴィブラホン;ヴィブラフォーン;ビブラフォーン;ヴィブラホーン;ヴァイブラホン;ヴァイブラフォーン		0	0	vibraphone; vibes
+	バイス;ヴァイス		0	0	vise; jack; capstan|vice; immorality|vice-
+	ヴィオラダモーレ;ビオラダモーレ;ヴィオラ・ダモーレ;ビオラ・ダモーレ		0	0	viola d'amore
+	ヴィオロン;ビオロン		0	0	violin
+僅かに;纔かに	わずかに		0	1	slightly; a little|barely; narrowly|only; just; merely
+	ヴィヴァーチェ;ビバーチェ;ヴィバーチェ		0	0	vivace
+吠陀;韋陀	ヴェーダ;ベーダ;いだ=韋陀		0	1	Veda
+嘔気	おうき		0	0	nausea
+掻っ切る;かっ切る;搔っ切る	かっきる	5	0	0	to cut; to slit; to slash
+稔性	ねんせい		0	0	fertility (esp. of plants)
+補佐人;輔佐人	ほさにん		0	0	assistant; aide; curator
+御形;五形	ごぎょう;おぎょう=御形;ゴギョウ;オギョウ		0	1	Jersey cudweed (species of cottonweed, Gnaphalium affine)
+四大;４大	よんだい		0	0	university or college offering four-year programs|the big four ...; the four major ...
+五叉路;５叉路	ごさろ		0	0	five-forked road; five-road junction
+途中棄権	とちゅうきけん		0	0	did not finish (sporting term); DNF
+研究教育センター	けんきゅうきょういくセンター		0	0	research and teaching centre (center)
+四箇年;四カ年;四ヵ年;四ヶ年;四か年;四ケ年;４箇年;４カ年;４ヵ年;４ヶ年;４か年;４ケ年	よんかねん		0	0	quadrennial; recurring every four years
+五箇年;五カ年;五ヵ年;五ヶ年;五か年;五ケ年;５箇年;５カ年;５ヵ年;５ヶ年;５か年;５ケ年	ごかねん		0	0	quinquennial; recurring every five years
+演色評価数	えんしょくひょうかすう		0	0	colour rendering index (color)
+演色性	えんしょくせい		0	0	colour rendering property (color)
+４元材料	よんげんざいりょう		0	0	quaternary material (e.g. semiconductor)
+掻灯;掻い灯し;搔い灯し;搔い灯	かいともし		0	0	lantern hanging from the eaves of a temple or shrine
+嘔吐反射	おうとはんしゃ		0	0	vomiting reflex; retching reflex
+ＶＰＥ	ヴイピーイー		0	0	vapor-phase epitaxy; VPE
+	バリゲイティッドスパインフィッシュ;ヴァリゲイティッドスパインフット;バリゲイティッド・スパインフィッシュ;ヴァリゲイティッド・スパインフット		0	0	variegated spinefoot (Siganus randalli, species of Western Pacific rabbitfish)
+贔屓	びいき		0	0	liking something; being partial to something; -phile
+研究部	けんきゅうぶ		0	0	research division; research club (e.g. at school, university)
+	ヴォイス		0	0	(human) voice
+弔花	ちょうか		0	0	funeral flowers
+５０円玉;五十円玉	ごじゅうえんだま		0	0	50 yen coin
+	ヴルスト		0	0	wurst; sausage
+四月テーゼ;４月テーゼ	しがつテーゼ		0	0	April Theses; series of directives issued by Lenin after his return from exile
+途上与信	とじょうよしん		0	0	credit monitoring; credit limit monitoring
+昔者	むかしもの		0	0	old person; old-fashioned person
+純米	じゅんまい		0	0	sake made without added alcohol or sugar
+純米吟醸酒	じゅんまいぎんじょうしゅ		0	0	ginjō sake with no added alcohol
+演芸場	えんげいじょう		0	0	entertainment hall
+演芸館	えんげいかん		0	0	music hall; entertainment hall
+五黄	ごおう		0	0	fifth of nine traditional astrological signs (corresponding to Saturn and central)
+五線記譜法	ごせんきふほう		0	0	five-line musical notation; Western musical notation based on the five-line staff
+五時教	ごじきょう		0	0	division of the Buddha's 50-year teachings into five periods (theory of the Tendai sect)
+五時八教	ごじはっきょう		0	0	division of the Buddha's 50-year teachings into five time periods and eight categories (theory of the Tendai sect)
+五味	ごみ		0	0	five flavors (sweet, salty, spicy, sour, bitter); five palates; five tastes|five flavors (milk at various stages of making ghee: fresh milk, cream, curdled milk, butter, and ghee); the five periods of the Buddha's teachings
+演説会	えんぜつかい		0	0	speech meeting; oratorical meeting; meeting to hear a speech
+掻き壊す;かき壊す;掻きこわす;搔き壊す	かきこわす	5	0	0	to scratch open (a wound); to scratch off (a scab)
+五摂家	ごせっけ		0	0	the five regent houses; five families of the Fujiwara clan (Konoe, Kujo, Nijo, Ichijo, and Takatsukasa) entrusted as imperial regents and advisors starting in the Kamakura period
+ヴァルダナ朝	ヴァルダナちょう		0	0	Vardhana dynasty (of India, 606-647 CE); Vardhan dynasty
+ヴィジャヤナガル朝	ヴィジャヤナガルちょう		0	0	Vijayanagar Dynasty (of India, 1336-1649 CE)
+	ヴァルハラ;バルハラ		0	0	Valhalla
+研究責任者	けんきゅうせきにんしゃ		0	0	principal investigator; PI
+五次方程式	ごじほうていしき		0	0	quintic equation
+Ｖ;ｖ	ブイ;ヴィー		0	0	V; v|victory
+五舎	ごしゃ		0	0	five residences for court ladies (in the inner Heian Palace)
+４強;四強	よんきょう		0	0	semifinalists; final four (in a tournament)
+箔を付ける	はくをつける	1	0	0	to give something weight; to give something dignity
+研究休暇	けんきゅうきゅうか		0	0	sabbatical; sabbatical leave
+	ボンゴレ;ヴォンゴレ		0	0	clam sauce pasta; vongole (e.g. spaghetti alle vongole)
+純粋想起	じゅんすいそうき		0	0	unaided recall
+	ビジュアルノベル;ヴィジュアルノベル;ビジュアル・ノベル;ヴィジュアル・ノベル		0	0	visual novel (genre of computer games)
+蒔く;播く	まく	5	5	1	to sow; to plant; to seed|to sow (the seeds of; e.g. conflict)|to sprinkle (gold or silver powder on lacquerware)
+五七日	ごしちにち		0	0	35th day after a person's death
+五七	ごしち		0	0	five and seven|35th day after a person's death
+五七桐;五七の桐	ごしちのきり		0	0	paulownia crest (three leaves with seven blossoms on the center lead and five blossoms on each side leaf)
+五七調	ごしちちょう		0	0	five and seven-syllable meter
+	ヴィルトゥオーソ;ビルトゥオーソ;バーチュオーソ		0	0	virtuoso
+演技性人格障害	えんぎせいじんかくしょうがい		0	0	histrionic personality disorder
+純額	じゅんがく		0	0	net amount; net price
+	ヴァリアタス		0	0	variegated platy (Xiphophorus variatus)
+薔薇鱮;薔薇鰱	ばらたなご;バラタナゴ		0	1	rosy bitterling (Rhodeus ocellatus)
+薔薇笛鯛	ばらふえだい;バラフエダイ		0	1	two-spot red snapper (Lutjanus bohar)
+薔薇鯥	ばらむつ;バラムツ		0	1	oilfish (Ruvettus pretiosus)
+研究書	けんきゅうしょ		0	0	monograph; study
+途絶え;跡絶え	とだえ		0	0	pause; intermission; break; interruption
+途切れ;跡切れ	とぎれ		0	0	break; pause; interruption; intermission
+研究材料	けんきゅうざいりょう		0	0	research material; experimental material
+研究対象者	けんきゅうたいしょうしゃ		0	0	human research subject; person who is being studied
+ヴィクトリア朝;ビクトリア朝	ヴィクトリアちょう=ヴィクトリア朝;ビクトリアちょう=ビクトリア朝		0	0	Victorian era
+研究対象	けんきゅうたいしょう		0	0	subject of research
+演習室	えんしゅうしつ		0	0	seminar room
+五門禅;五門禪	ごもんぜん		0	0	five approaches to meditation; five objects of meditation
+バラエティ番組;バラエティー番組;ヴァラエティ番組;ヴァラエティー番組	バラエティばんぐみ=バラエティ番組;バラエティーばんぐみ=バラエティー番組;ヴァラエティばんぐみ=ヴァラエティ番組;ヴァラエティーばんぐみ=ヴァラエティー番組		0	0	variety show (e.g. on TV)
+五目そば;五目蕎麦	ごもくそば		0	0	soba with various vegetables, seafood, and meat
+蒔き灰	まきばい		0	0	ash for spreading (tea ceremony)
+純漢文	じゅんかんぶん		0	0	regular kanbun (following the rules of classical Chinese grammar)
+昔兎	むかしうさぎ;ムカシウサギ		0	1	paleolagine lagomorph (Paleolaginae spp., incl. the Amami rabbit and the red rock hares)
+演芸人	えんげいじん		0	0	entertainer
+昔のまま	むかしのまま		3	0	the way it was; the way it used be; as of old; in former times
+閻魔天;焔摩天	えんまてん		0	0	Yama (as protector deity of the south in esoteric Buddhism)
+演奏に合わせる	えんそうにあわせる	1	0	0	to join in a (musical) performance
+演劇活動	えんげきかつどう		0	0	theatrical activities; theatre work
+	ヴルーテソース;ブルーテソース;ブルテーソース;ヴルーテ・ソース;ブルーテ・ソース;ブルテー・ソース		0	0	velouté sauce
+ベルサイユ条約;ヴェルサイユ条約	ベルサイユじょうやく=ベルサイユ条約;ヴェルサイユじょうやく=ヴェルサイユ条約		0	0	Treaty of Versailles (1919)
+和地関	バチカン;ヴァチカン;ヴァティカン;バティカン		3	1	Vatican
+純資産	じゅんしさん		0	0	net worth; net assets; total equity
+研究調査	けんきゅうちょうさ		0	0	research investigation; research survey
+研磨面	けんまめん		0	0	polished surface; ground surface
+隔離分布	かくりぶんぷ		0	0	disjunct distribution
+嘔吐中枢	おうとちゅうすう		0	0	vomiting center; area postrema; part of the brain that controls vomiting
+五念門	ごねんもん		0	0	five gates of mindfulness: worship, praise, vows, observation, prayers for the dead
+	ヴィクーニャ		0	0	vicuña (Vicugna vicugna); vicugna
+五族協和;五族共和	ごぞくきょうわ		0	0	five races under one union; founding principle of the Republic of China (Han, Manchurians, Mongolians, Hui, Tibetans)|harmony of the five races; official policy of Manchukuo (Manchurians, Han, Mongolians, Koreans, Japanese)
+五文字	ごもじ		0	0	five letters; five signs|first five syllables of a waka or haiku
+五体投地	ごたいとうち		0	0	prostration; placing knees, hands and forehead on the ground to show utmost respect
+五具足	ごぐそく		0	0	five implements placed in front of a Buddhist altar: two candlesticks, two vases (usu. containing flowers made of gilded copper) and one incense burner
+純日本人	じゅんにほんじん		0	0	(racially) pure Japanese
+掻っ捌く;かっ捌く;搔っ捌く	かっさばく	5	0	1	to cut; to slit; to cut open
+	ヴァンガード;バンガード		0	0	vanguard
+	バーチュー;ヴァーチュー;バーチュ;ヴァーチュ		0	0	virtue
+昔沙蚕	むかしごかい;ムカシゴカイ		0	1	archiannelids of the genus Saccocirrus (esp. Saccocirrus major)
+	バヌアツ;ヴァヌアツ		0	0	Vanuatu
+五	ウー		0	0	five
+５円玉;五円玉	ごえんだま		0	0	5 yen coin
+五果;五菓	ごか		0	0	five fruits (peach, Japanese plum, apricot, jujube, Japanese chestnut)|five types of effect in cause-and-effect relationships|five effects of ignorance and formations on one's current life
+嘔吐物	おうとぶつ		0	0	vomit; vomitus; vomited matter
+バイオリン奏者;ヴァイオリン奏者	バイオリンそうしゃ=バイオリン奏者;ヴァイオリンそうしゃ=ヴァイオリン奏者		0	0	violinist
+弔い上げ;問い上げ	とむらいあげ=弔い上げ;といあげ;とぶらいあげ=弔い上げ		0	0	last death anniversary for which there is a memorial service held (usu. the 32nd or 49th)
+蓑笠;簑笠;簔笠	みのかさ;さりつ;さりゅう		0	0	sedge hat and straw rain cape
+五番目物	ごばんめもの		0	0	last of the traditional set of five noh plays
+	ヴィーガニズム;ビーガニズム		0	0	veganism
+ばら輝石;薔薇輝石	ばらきせき		0	0	rhodonite
+純白色	じゅんぱくいろ;じゅんぱくしょく		0	0	pure white; snow white
+五畿	ごき		0	0	the Five Home Provinces (Yamato, Yamashiro, Settsu, Kawachi, and Izumi)
+五畿七道	ごきしちどう		0	0	the five home provinces and seven districts of ancient Japan
+演技派	えんぎは		0	0	(actor) relying on acting skills (rather than good looks, etc.)
+研磨仕上げ	けんましあげ		0	0	polishing; polished finish; burnished finish
+研究業績	けんきゅうぎょうせき		0	0	research results; research record; research achievement
+	ヴォカリーズ;ヴォーカリーズ;ボカリーズ;ボーカリーズ		0	0	vocalise; singing exercise
+五街道	ごかいどう		0	0	the Five Highways (radiating from Edo)
+昔人間	むかしにんげん		0	0	old-fashioned person; old-timer; old fogey
+四つ打ち;４つ打ち	よつうち		0	0	four-on-the-floor; four-to-the-floor
+演武場	えんぶじょう		0	0	dojo (hall used for martial arts training)
+純音	じゅんおん		0	0	pure tone
+純収益	じゅんしゅうえき		0	0	net earnings; net return; net income; net profit
+五位	ごい		0	0	fifth court rank|black-crowned night heron (Nycticorax nycticorax); night heron|five ranks; five stages
+純喫茶	じゅんきっさ		0	0	coffee shop that does not serve alcohol
+４Ｋテレビ	よんケーテレビ;フォーケーテレビ		0	0	4K TV; ultra high definition television
+ワイマール憲法;ヴァイマル憲法	ワイマールけんぽう=ワイマール憲法;ヴァイマルけんぽう=ヴァイマル憲法		0	0	Weimar Constitution (Germany, 1919-1945)
+溶銑炉;熔銑炉	ようせんろ		0	0	cupola furnace; cupola
+五七五	ごしちご		0	0	five-seven-five syllable verse (haiku, senryu, etc.)
+研ぎ器	とぎき		0	0	tool sharpener (esp. knives)
+	ビーボ;ヴィーヴォ		0	0	vivo
+	ヴェリズモ;ベリズモ		0	0	realism (art, music, etc.); verism; verismo (esp. opera)
+	ヴァリエテ;バリエテ;ヴァリエティ		0	0	variety
+かき撫でる;掻き撫でる;搔き撫でる	かきなでる	1	0	0	to smooth with the hand; to stroke; to comb (down)|to strum (a stringed instrument); to pluck
+五平餅;御幣餅;御幣餠;五平餠	ごへいもち		0	0	skewered sweet rice cakes served with soy sauce and miso
+	ヴィシュヌ;ビシュヌ		0	0	Vishnu (Hindu god)
+炎色反応;焔色反応	えんしょくはんのう		0	0	flame reaction; flame test; flame coloration test
+隔離室	かくりしつ		0	0	isolation room; quarantine room; isolation ward
+	ベジタリアニズム;ヴェジタリアニズム		0	0	vegetarianism
+掻敷;皆敷;苴;搔敷	かいしき		0	0	leaf, branch with leaves, or paper placed under a serving dish or offering
+演奏記号	えんそうきごう		0	0	musical symbols; musical symbol; musical notation
+	ベトナム;ヴェトナム		0	0	Vietnam
+四つの力;４つの力	よっつのちから		0	0	fundamental interactions; four fundamental forces of nature
+	ビエンチャン;ヴィエンチャン		0	0	Vientiane (Laos)
+純粋経験	じゅんすいけいけん		0	0	pure experience
+薔薇のつぼみ;バラの蕾;薔薇の蕾	ばらのつぼみ=薔薇のつぼみ,薔薇の蕾;バラのつぼみ=バラの蕾		0	0	rosebud
+五行六信	ごぎょうろくしん		0	0	the five pillars of Islam and six articles of faith
+五四運動;五・四運動	ごしうんどう		0	0	May Fourth Movement (anti-imperialist student demonstration in Beijing on May 4, 1919)
+	ヴォータン;ウォーダン;ウォータン		0	0	Wotan (god in German and Anglo-Saxon mythology); Wodan
+	ヴィラネル		0	0	villanelle (nineteen-line poetic form)
+４路スイッチ;四路スイッチ	よんろスイッチ		0	0	intermediate switch (UK); crossover switch (UK); four-way switch (US)
+	ヴェイパーウェイヴ		0	0	vaporwave (music genre)
+	ヴェリーヌ;ベリーヌ;ヴェリーン;ベリーン		0	0	verrine
+	ヴィエノワズリー;ビエノワズリー		0	0	viennoiserie
+四大大会;４大大会	よんだいたいかい		0	0	the four most important tournaments in a particular sport; grand slam tournaments; majors
+	ベルデホ;ヴェルデホ		0	0	Verdejo (wine grape variety)
+	ヴェルディッキオ		0	0	Verdicchio (wine grape variety)
+	ヴィオニエ		0	0	Viogner (wine grape variety)
+	ヴァルディギエ		0	0	Valdiguié (wine grape variety)
+	ヴェルメンティーノ		0	0	Vermentino (wine grape variety)
+	ヴェルシュリースリング;ウェルシュリースリング		0	0	Welschriesling (wine grape variety)
+	ヴァイスブルグンダー		0	0	Weissburgunder (wine grape variety)
+	ヴァイサーブルグンダー;ヴァイサー・ブルグンダー		0	0	Weisser Burgunder (wine grape variety)
+掻き;搔き	かき		0	0	stroke (swimming); arm stroke|adds strength or emphasis to verbs
+純全帯公九;純全帯ヤオ九;純全帯么九	ジュンチャンタイヤオチュウ		0	0	winning hand with at least one terminal tile in each set and no honor tiles
+純チャン	ジュンチャン		0	1	winning hand with at least one terminal tile in each set and no honor tiles
+演台	えんだい		0	0	desk for a speaker; lectern|rostrum; platform
+純色	じゅんしょく		0	0	pure color (colour); saturated color
+五本の指に入る;５本の指に入る	ごほんのゆびにはいる	5	0	0	to be among the top five; to be one of the five best
+	ビリニュス;ヴィリニュス;ビルニュス		0	0	Vilnius (Lithuania)
+五十日の祝	いかのいわい		0	0	celebration held 50 days after the birth of a child
+五十日の餅	いかのもちい		0	0	mochi used for the celebration of a child's fiftieth day
+五十日	いか		0	0	fiftieth day after the birth of a child|fifty days
+掻い暮れ;搔い暮れ	かいくれ		0	1	(not) at all; wholly; entirely; completely
+純豆腐	スンドゥブ		0	1	sundubu; sundubu jjigae; soft tofu stew
+	バイブス;ヴァイブス		0	0	vibes; feeling; atmosphere
+サヴァン症候群	ヴァンしょうこうぐん		0	0	savant syndrome
+純氷	じゅんぴょう		0	0	pure ice; factory-made ice without impurities
+贔屓目に見る;ひいき目に見る	ひいきめにみる	1	0	0	to view in a favourable light; to look favourably on
+４低男子;四低男子	よんていだんし		0	0	ideal husband who is not overbearing, is not dependent on his wife, has a stable job and does not spend a lot of money
+４度;４°;四度	しど;よんど		0	0	four times|four colour process printing (color); CMYK printing
+五目ごはん;五目ご飯;五目御飯	ごもくごはん		0	0	casserole of rice, fish or meat, and vegetables
+五賢帝	ごけんてい		0	0	the Five Good Emperors (of the Roman Empire; Nerva, Trajan, Hadrian, Antoninus Pius, and Marcus Aurelius)
+途中待機	とちゅうたいき		0	0	(short) layover; transit
+	ヴォラピューク		0	0	Volapük (constructed language)
+五箇条の御誓文	ごかじょうのごせいもん		0	0	Charter Oath (of the Meiji Emperor); Five-Point Imperial Covenant; Imperial Oath of Five Articles
+純粋菜食主義	じゅんすいさいしょくしゅぎ		0	0	pure vegetarianism; veganism
+３／４カップ;４分の３カップ	よんぶんのさんカップ		0	0	3/4 cup (bra)
+３／４カップブラ;４分の３カップブラ;３／４カップ・ブラ;４分の３カップ・ブラ	よんぶんのさんカップブラ		0	0	3/4 cup bra
+途切れがち	とぎれがち		0	0	disjointed; frequently interrupted; in fits and starts
+４の字固め	よんのじがため		0	0	figure-four (pro wrestling move); figure-four leg lock
+４Ｋ	よんケー		0	0	4K (resolution)
+五指に入る	ごしにはいる	5	0	0	to be among the top five; to be one of the five best
+純ジャパ	じゅんジャパ		0	0	Japanese person who has never lived or studied abroad
+	ヴィオローネ;ビオローネ		0	0	violone (musical instrument)
+演奏会形式	えんそうかいけいしき		0	0	concert version (of an opera or musical); concert staging
+５０００円券;五千円券	ごせんえんけん		0	0	5,000 yen bill
+５０００円札;五千円札	ごせんえんさつ		0	0	5,000 yen bill
+贔屓	ひき;びし		0	0	bixi; dragon with the shell of a turtle (Chinese mythology)
+純菜食主義	じゅんさいしょくしゅぎ		0	0	veganism
+純菜食主義者	じゅんさいしょくしゅぎしゃ		0	0	vegan; strict vegetarian
+悔いなし;悔い無し	くいなし		0	0	no regrets; without regrets
+演技過剰	えんぎかじょう		0	0	overacting; hamming
+四年;４年	よねん		0	0	four years
+五大陸	ごたいりく		0	0	the five continents; Asia, Africa, Europe, America and Australia; Asia, Africa, Europe, North America and South America
+五度圏	ごどけん		0	0	circle of fifths
+五度	ごど		0	0	fifth (interval)
+実りの秋;稔りの秋	みのりのあき		0	0	autumn, the harvest season
+純美;醇美	じゅんび		0	0	absolute beauty; classical beauty
+演練	えんれん		0	0	drill; practice
+４色ベタ;四色ベタ	よんしょくベタ		0	0	registration black (in printing)
+演技性パーソナリティ障害	えんぎせいパーソナリティしょうがい		0	0	histrionic personality disorder
+演劇部	えんげきぶ		0	0	drama club (e.g. at school); dramatic society
+贔屓の引き倒し;ひいきの引き倒し	ひいきのひきたおし;ひいきのひきだおし		0	0	doing someone a disservice by showing too much partiality; overly favouring someone to their detriment
+隔心	かくしん;きゃくしん		0	0	reserve; alienation; estrangement
+疔	ちょう		0	0	furuncle; carbuncle
+研磨剤	けんまざい		0	0	abrasive compound; abrading agent; abradant; polishing agent
+五輪塔	ごりんとう		0	0	five-part gravestone representing earth, water, fire, wind and heaven
+	ビールス;ヴィールス		0	0	virus
+	バイラス;ヴァイラス		0	0	virus
+五衰	ごすい		0	0	five signs of the impending death of a heavenly being
+純損失	じゅんそんしつ		0	0	net loss
+５時;五時	ごじ		0	0	five o'clock
+五星紅旗	ごせいこうき		0	0	Five-starred Red Flag; flag of China
+五障	ごしょう		0	0	five hindrances (that prevent a woman from becoming a Buddha, a Brahmā, a Shakra, a devil king, or a wheel-turning king); five obstructions to women's attainment|five hindrances (that impede ascetic practices; sensory desire, ill-will, sloth and torpor, restlessness and worry, doubt)
+	ボランタリー;ヴォランタリー		0	0	voluntary
+４６４９	よろしく		0	0	best regards; pleased to meet you; please remember me; please treat me favorably (favourably)
+五言	ごごん		0	0	Chinese poem with five characters per line
+五菜	ごさい		0	0	the five vegetables (garlic chive, Japanese leek, green onion, wasabi and mame)|(meal of) five dishes
+	ヴィンヤード		0	0	vineyard
+５つの小;五つの小	いつつのこ		0	0	five small things to keep in mind when holding or attending a party during the COVID-19 pandemic (to gather in small numbers, to break it up after about an hour, to talk quietly, to use small dishes for sharing food, to be careful to wear a mask, to ventilate the space, and to wash one's hands); the five smalls
+研ぎ上げ;とぎ上げ	とぎあげ		0	0	honing
+五逆罪	ごぎゃくざい		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)
+五逆	ごぎゃく		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)|crime of killing one's master, father, grandfather, mother, or grandmother
+五無間業	ごむけんごう		0	0	five cardinal sins (killing one's father, killing one's mother, killing an arhat, shedding the blood of a Buddha, causing a schism within the sangha)
+純小数	じゅんしょうすう		0	0	pure decimal; decimal whose whole number part is zero
+ベロ細胞;ヴェーロ細胞	ベロさいぼう=ベロ細胞;ヴェーロさいぼう=ヴェーロ細胞		0	0	vero cell
+	ヴォラピュク		0	0	Volapük (constructed language)
+掻器;搔器	そうき		0	0	(stone) scraper
+研究大学	けんきゅうだいがく		0	0	research university
+	ベルスタ;ヴェルスタ		0	0	verst (obsolete Russian unit of length)
+５つ星;五つ星;五ツ星	いつつぼし		0	0	five stars (rating)
+４つ星;四つ星;四ツ星	よっつぼし		0	0	four stars (rating)

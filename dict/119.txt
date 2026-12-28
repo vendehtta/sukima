@@ -1,0 +1,2409 @@
+鱝;鱏;海鷂魚	えい;エイ		0	1	ray (any fish of superorder Batoidea)
+ゴミ箱;ごみ箱;護美箱;塵箱;芥箱	ゴミばこ=ゴミ箱;ごみばこ=ごみ箱,護美箱,塵箱,芥箱		3	0	garbage can; rubbish bin; trash can; dustbin
+執拗い	しつこい;しつっこい	i	5	1	insistent; obstinate; persistent; tenacious|too rich (taste, etc.); fatty; heavy; greasy
+プリプリ怒る;ぷりぷり怒る	プリプリおこる=プリプリ怒る;ぷりぷりおこる=ぷりぷり怒る	5	0	0	to be in a huff
+混凝土	コンクリート		5	1	concrete
+護謨	ゴム;ごむ		5	1	gum; rubber|eraser|condom
+ゴムの木;ごむの木;護謨の木	ゴムのき=ゴムの木;ごむのき=ごむの木,護謨の木;ゴムノキ		0	0	rubber tree
+	プレゼンテーション		3	0	presentation
+プー太郎;ぷー太郎;風太郎	ぷうたろう=風太郎;プーたろう=プー太郎;ふうたろう=風太郎;ぷーたろう=ぷー太郎;プータロー		3	0	unemployed person; vagabond; floater; vagrant|day labourer (esp. on the docks)
+	プードル		0	0	powder|flour
+	プーマ		0	0	puma
+	プール		5	0	(swimming) pool|pool (billiards)|pool (together)
+	プールバー;プール・バー		0	0	pool bar
+	プア;プアー;プーア		0	0	poor
+	プアルック;プア・ルック		0	0	poor look
+	ぷかぷか;プカプカ		0	0	lightly (floating); buoyantly|puffing (on a pipe, cigarette, etc.)|tooting (a trumpet, horn, etc.); blowing (a flute, whistle)
+	プチ		2	0	small
+	プチブル		0	0	petit bourgeois
+	プチブルジョア;プチ・ブルジョア		0	0	petit bourgeois
+	プッシー		0	0	pussy; kitten|pussy; female pudenda; vulva
+	プッシュ		3	0	push
+	プッシュカート;プッシュ・カート		0	0	push cart
+	プッシュホン		3	0	push-button telephone
+	プッシュロック;プッシュ・ロック		0	0	push lock
+	プッシング		0	0	pushing
+	プット		0	0	put (i.e. a put option)
+	プディング		0	0	pudding
+	プラーグ		0	0	Prague (Czech Republic)
+	プライウッド		0	0	plywood
+	プライオリ		0	0	priori
+	プライオリティ;プライオリティー		0	0	priority
+	プライス		3	0	price
+	プライスリーダーシップ;プライス・リーダーシップ		0	0	price leadership
+	プライズマネー;プライズ・マネー		0	0	prize money
+	プライド		5	0	pride
+	プライバシー;プライバシ;プライバシイ;プライヴァシー		3	0	privacy
+	プライベート		3	0	private|personal life; (one's) privacy
+	プライベートブランド;プライベート・ブランド		0	0	private brand
+	プライベートルーム;プライベート・ルーム		0	0	private room
+	プライマリ;プライマリー		0	0	primary
+	プライマリーケア;プライマリー・ケア		0	0	primary care
+	プライマリーヘルスケア;プライマリー・ヘルス・ケア		0	0	primary health care
+	プライムタイム;プライム・タイム		3	0	prime time
+	プライムレート;プライム・レート		3	0	prime (lending) rate
+	プラカード		3	0	placard
+	プラクティカル		0	0	practical
+	プラクティス		0	0	practice
+	プラグ		3	0	plug; connector
+	プラグコンパチブル;プラグ・コンパチブル		0	0	plug compatible
+	プラグマティズム;プラグマチズム		3	0	pragmatism
+	プラコン		0	0	plug compatible
+	プラザ;プラーザ		3	0	plaza
+	プラス		5	0	plus; addition|positive number|gain; advantage; asset; positive feature|anode; plus terminal; positive pole|+ shape
+プラスα;＋α	プラスアルファ		0	0	a little more than usual; bribe money added to a regular fee; and then some
+	プラスター;プラスタ		0	0	plaster
+	プラスターボード		0	0	plasterboard
+	プラスチック;プラスティック;プラッチック;プラチック		5	0	plastic
+	プラスチックマネー;プラスチック・マネー		0	0	plastic money
+	プラスチックモデル;プラスチック・モデル		0	0	plastic model
+プラスチック爆弾	プラスチックばくだん		0	0	plastic explosive
+	プラスドライバー;プラスドライバ;プラス・ドライバー;プラス・ドライバ		0	0	Phillips head screwdriver
+	プラスマイナス;プラス・マイナス		0	0	plus-minus; +-
+	プラスミド		0	0	plasmid
+	プラズマ		3	0	plasma
+	プラズマディスプレイ;プラズマ・ディスプレイ		0	0	plasma display
+	プラセオジム;プラセオジウム		0	0	praseodymium (Pr)
+	プラセボ;プラシーボ		0	0	placebo
+	プラタナス		0	0	plane tree (any tree of genus Platanus)
+	プラチナ		3	0	platinum (Pt)
+	プラチナペーパー;プラチナ・ペーパー		0	0	platina paper
+	プラットホーム;プラットフォーム		5	0	platform
+	プラトー		0	0	plateau
+	プラトニック		0	0	platonic
+	プラトニックラブ;プラトニック・ラブ		0	0	Platonic love
+	プラネタリウム		3	0	planetarium
+	プラハ		3	0	Prague (Czech Republic)
+	プラム		0	0	plum
+	プラモデル;プラモ		3	0	plastic model
+	プラン		5	0	plan; scheme|(payment) plan; package; deal; offer
+	プランクトン		3	0	plankton
+	プランター		3	0	planter
+	プランタン;プリンタン		3	0	springtime; spring
+	プランテーション		0	0	plantation
+	プラント		3	0	plant (i.e. equipment, machinery, etc.)|plant; vegetation
+	プラントリノベーション;プラント・リノベーション		0	0	plant renovation
+	プラントレイアウト;プラント・レイアウト		0	0	plant layout
+	プランナー		3	0	planner|game designer
+	プランニング		3	0	planning
+	プリ		3	0	pre-
+	プリーツ		3	0	pleat; pleats; plait; plaits
+	プリーツスカート;プリーツ・スカート		0	0	pleated skirt
+	プリアンプ		0	0	pre-amplifier
+	プリズム		3	0	prism
+	プリセット		0	0	preset
+	プリティ;プリティー		3	0	pretty
+	プリティプリント		0	0	pretty-print
+	プリファレンス		0	0	preference
+	プリフィクス		0	0	prefix
+	プリプリ;ぷりぷり;ぶりぶり		0	0	angrily; in a huff; in anger|high on marijuana|tender (to chew)
+	プリプロセッサ;プリプロセッサー		0	0	preprocessor
+	プリマ		0	0	prima donna
+	プリマドンナ;プリマ・ドンナ		0	0	prima donna
+	プリマバレリーナ		0	0	prima ballerina
+	プリミティブ;プリミチブ;プリミティヴ		0	0	primitive; crude; archaic
+	プリミティブアート;プリミティブ・アート		0	0	primitive art
+	プリレコーディング		0	0	prerecording
+	プリン		3	0	pudding (esp. custard)|black hair dyed blond but where the roots have again turned black
+	プリンシプル		0	0	principle
+	プリンス		3	0	prince
+	プリンスメロン;プリンス・メロン		0	0	prince melon
+	プリンセス		3	0	princess
+	プリンセスコート;プリンセス・コート		0	0	princess coat
+	プリンタ;プリンター		3	0	printer
+プリンター設定	プリンターせってい		0	0	printer setup
+	プリント		5	0	print; printing; (printed) copy|handout; flyer
+	プリントアウト		0	0	printout; (computer) printing
+プリント基板;プリント基盤	プリントきばん		0	0	printed wiring board; printed circuit board; PCB
+	プル		0	0	pull
+	プルートー		0	0	Pluto (Roman god)|Pluto (dwarf planet)
+	プルーフ		0	0	proof (measure of alcohol content)|-proof (e.g. waterproof)|proof|proof; evidence
+	プルオーバー		0	0	pullover
+	プルス		0	0	pulse; heartbeat
+	プルダウン		0	0	pull-down
+	プルトニウム		3	0	plutonium (Pu)
+	プレイ;プレー		3	0	play; recreation|play (theatre)|performance; staging|praying|play ball; starting a match
+	プレーオフ;プレイオフ		3	0	play-off; playoff
+	プレーガイド;プレイガイド;プレー・ガイド;プレイ・ガイド		0	0	ticket agency
+	プレース;プレイス		0	0	place|European plaice (Pleuronectes platessa); plaice
+	プレースキック		0	0	placekick
+	プレースポット;プレー・スポット		0	0	play spot
+	プレート		3	0	plate (often as in "tectonic plate")
+	プレートテクトニクス;プレート・テクトニクス		0	0	plate tectonics
+	プレーニング		0	0	planing
+	プレーバック		0	0	playback
+	プレーボール;プレイボール;プレー・ボール;プレイ・ボール		3	0	play ball!|starting a match (of baseball, tennis, etc.)
+	プレイヤー;プレーヤー;プレイヤ;プレーヤ		3	0	player
+	プレーン;プレイン		3	0	plain|plane
+	プレーンソーダ;プレーン・ソーダ		0	0	plain soda
+	プレーンヨーグルト;プレーン・ヨーグルト		0	0	plain yogurt; plain yoghurt
+	プレイガール;プレーガール		3	0	playgirl
+	プレイグラウンド;プレーグラウンド;プレイグランド;プレーグランド		0	0	playground
+	プレイスメントテスト;プレイスメント・テスト		0	0	placement test
+	プレイボーイ;プレーボーイ		3	0	playboy
+	プレイモード		0	0	play-mode
+	プレインキュベーション		0	0	pre-incubation
+	プレオリンプック;プレオリンピック;プレ・オリンピック		0	0	pre-Olympic (trials); pre-Olympics
+	プレグレッシブ		0	0	progressive
+	プレシャス		0	0	precious
+	プレジデント;プレズィデント		3	0	president
+	プレス		3	0	pressing; stamping; printing|press (machine)|the press; news media|military press (weight lifting)
+	プレスカンファレンス;プレス・カンファレンス		0	0	press conference
+	プレスキャンペーン;プレス・キャンペーン		0	0	press campaign
+	プレスクール		0	0	preschool
+	プレスクラブ;プレス・クラブ		3	0	press club
+	プレスセンター;プレス・センター		3	0	press center; press centre
+	プレスト		0	0	presto
+	プレスハム;プレス・ハム		0	0	pressed ham
+	プレスリリース;プレス・リリース		3	0	press release
+	プレスルルース		0	0	press release
+	プレゼント		5	0	present; gift|to give a present or gift
+	プレタポルテ		3	0	ready-made clothing; ready-to-wear clothing
+	プレッシャー		3	0	pressure
+	プレッシャーグループ;プレッシャー・グループ		0	0	pressure group
+	プレッピー		0	0	preppie
+	プレッピールック;プレッピー・ルック		0	0	preppie look
+	プレトリア		3	0	Pretoria
+	プレハブ		3	0	prefab; prefabrication; prefabricated building
+	プレパラート		0	0	specimen prepared on a glass slide for use with a microscope
+	プレビュー		0	0	preview
+	プレビューア		0	0	previewer
+	プレビュアー		0	0	previewer
+	プレフィクス		0	0	prefix
+	プレミア		0	0	premium|premiere
+	プレミアショー;プレミア・ショー		0	0	premiere (film, etc.)
+	プレミアム		3	0	premium
+	プレミアムセール;プレミアム・セール		0	0	premium sale
+	プレリュード		3	0	prelude
+	プレリリース		0	0	prerelease
+	プロ		5	0	professional
+	プローブ		0	0	probe
+	プログラマー;プログラマ		0	0	programmer
+	プログラミング		0	0	programming; programing
+	プログラム		5	0	program (of events, music, etc.); programme|program (booklet); brochure; pamphlet|(computer) program; programming
+	プログラムアナライザー;プログラム・アナライザー		0	0	program analyzer; programme analyzer
+	プログラムディレクター;プログラム・ディレクター		0	0	program director; programme director; PD
+プログラム言語	プログラムげんご		0	0	programming language; programing language
+	プログレス		0	0	progress
+	プログレッシブ		0	0	progressive
+	プログレッシブロック;プログレッシブ・ロック		0	0	progressive rock
+	プロシージャ;プロシージャー;プロシジャ		0	0	procedure
+	プロシーズ		0	0	proceeds
+	プロシジャコール;プロシジャ・コール		0	0	procedure call
+	プロジェクター;プロジェクタ		3	0	projector
+	プロジェクト		3	0	project
+	プロジェクトチーム;プロジェクト・チーム		0	0	project team
+	プロジェクトメソッド;プロジェクト・メソッド		0	0	project method
+	プロジェステロン;プロゲステロン		0	0	progesterone
+	プロシーディング;プロスィーディング;プロシーデング		0	0	proceeding
+	プロスタグランディン		0	0	prostaglandin
+	プロスティテュート		0	0	prostitute
+	プロスペクティブ		0	0	prospective
+	プロスペクト		0	0	prospect
+	プロセシング		0	0	processing
+	プロセス		3	0	process
+	プロセスコントロール;プロセス・コントロール		0	0	process control
+	プロセスチーズ;プロセス・チーズ		0	0	processed cheese
+プロセス制御	プロセスせいぎょ		0	0	process control
+	プロセッサー;プロセッサ		3	0	processor
+	プロセッシング		0	0	processing
+	プロダクション		3	0	production
+	プロダクションコントロール;プロダクション・コントロール		0	0	production control
+	プロダクションチーム;プロダクション・チーム		0	0	production team
+	プロダクツ		0	0	products
+	プロダクト		3	0	product
+	プロダクトアド;プロダクト・アド		0	0	product ad
+	プロダクトデザイン;プロダクト・デザイン		0	0	product design
+	プロダクトプランニング;プロダクト・プランニング		0	0	product planning
+	プロダクトプロテクション;プロダクト・プロテクション		0	0	product protection
+	プロダクトマネージャー;プロダクト・マネージャー		0	0	product manager
+	プロダクトライフサイクル;プロダクト・ライフ・サイクル		0	0	product life cycle
+	プロッタ;プロッター		0	0	plotter
+	プロット		0	0	plot (of a story)|plotting (a graph)
+	プロップジェット		3	0	propjet
+	プロテイン		0	0	protein|protein powder; protein supplement
+	プロテクション		0	0	protection
+	プロテクター		0	0	protector
+	プロテクテッド		0	0	protected
+	プロテクト		0	0	protect
+	プロテスタンティズム		0	0	Protestantism
+	プロテスタント		5	0	protestant
+	プロテスト		0	0	protest
+	プロテストソング;プロテスト・ソング		0	0	protest song
+	プロデューサー;プロデューサ		3	0	producer (film, TV, etc.)
+	プロデューサーシステム;プロデューサー・システム		0	0	producer system
+	プロデュース		3	0	to produce (e.g. movie, play, show, event, musical recording, etc.); to design (e.g. new commercial product, restaurant concept, etc.); to create|production; creation; design
+	プロトアクチニウム		0	0	protactinium (Pa); protoactinium
+	プロトコル;プロトコール		0	0	protocol (in communications)|protocol (diplomatic document)|protocol (system of rules)|protocol (of a scientific experiment or course of medical treatment)
+	プロトタイピング		0	0	prototyping
+	プロトタイプ		0	0	prototype
+	プロトプラスト		0	0	protoplast
+	プロトン		0	0	proton
+	プロバビリティー;プロバビリティ		0	0	probability
+	プロパー		3	0	proper|propagandist; propaganda|full time (staff); career (job title) (e.g. someone who has worked in the same area from the start)|regular price; net price
+	プロパガンダ		3	0	propaganda
+	プロパゲーション		0	0	propagation
+	プロパティ;プロパティー		0	0	property
+	プロパン		3	0	propane
+	プロパンガス;プロパン・ガス		0	0	propane gas
+	プロピレン		0	0	propylene
+	プロファイラ;プロファイラー		0	0	profiler
+	プロフィール;プロフィル		3	0	profile
+	プロフィット		0	0	profit
+	プロフェッサー		0	0	professor
+	プロフェッショナル		3	0	professional
+	プロペラ		3	0	propeller
+プロペラ機	プロペラき		0	0	propeller-driven aircraft; prop plane
+	プロポーザル		3	0	proposal
+	プロポーション		0	0	proportions (esp. body proportions)|proportionate width; ratio
+	プロポーズ		5	0	(marriage) proposal
+	プロミネンス		0	0	prominence|prominence
+	プロムナード		0	0	promenade
+	プロモーションビデオ;プロモーション・ビデオ		0	0	promotional video; music video
+	プロメチウム		0	0	promethium (Pm)
+	プロメテウス		0	0	Prometheus
+	プロモーション		3	0	promotion
+	プロモーター		3	0	promoter
+	プロモート;プロモウト		3	0	promote; promotion
+	プロレス		3	0	pro wrestling; professional wrestling
+	プロレスリング;プロ・レスリング		0	0	pro wrestling; professional wrestling
+	プロレタリア		3	0	proletarian
+	プロレタリアート		0	0	proletariat
+	プロローグ;プロログ		3	0	prologue; prolog|Prolog (Programming in Logic)
+	プロンプター		3	0	teleprompter; autocue|prompter (theater and opera)
+	プロンプト		0	0	(computer) prompt
+	プンプン;ぷんぷん		5	0	(smelling) strongly; pungently|furiously; indignantly; fuming; in a huff
+移す;遷す	うつす	5	6	0	to change; to swap; to substitute; to transfer|to change the object of one's interest or focus|to spend or take time|to infect|to permeate something with the smell or colour of something
+移る;遷る	うつる	5	6	0	to move (house); to transfer (department)|to change the target of interest or concern|to elapse (passage of time)|to be permeated by a colour or scent|to be infected; to be contagious; to spread (as in fire)
+芋;薯;藷	いも;イモ		6	0	tuber; taro; potato; yam|yokel; bumpkin|dud; worthless thing
+芋掘り;藷掘り;芋堀り	いもほり		0	0	digging for sweet potatoes (esp. as an outing)|sweet potato digger
+艶やか;艷やか	あでやか		0	1	glamorous; charming; beguiling; bewitching
+荷	に		6	0	load; baggage; cargo; freight|burden; responsibility
+荷為替	にがわせ		0	0	documentary bill; bill of exchange
+荷造り;荷作り;荷づくり	にづくり		6	0	packing; baling; crating
+荷札	にふだ		5	0	label; tag
+荷車	にぐるま		0	0	cart; wagon
+荷主	にぬし		1	0	shipper
+荷受け;荷受	にうけ		0	0	receipt of goods
+荷重	かじゅう		0	0	load; loading; weight (of a load)
+荷船	にぶね		0	0	freighter; lighter
+荷足	にあし		0	0	sale; ballast; lading
+似たり;荷足り	にたり		0	0	fake; copy|barge; lighter
+荷駄	にだ		0	0	pack; horseload
+荷台	にだい		4	0	(truck) load-carrying tray; (bicycle) luggage carrier; roof rack
+荷電	かでん		0	0	electric charge
+荷動き	にうごき		1	0	movement of goods
+荷縄	になわ		0	0	packing cord
+荷馬	にうま		0	0	pack horse
+荷馬車	にばしゃ		0	0	wagon; dray; cart
+荷物	にもつ		7	0	luggage; baggage; package|burden|payload (of a packet, cell, etc.)
+荷物を詰める	にもつをつめる	1	0	0	to pack one's things
+荷崩れ	にくずれ		0	0	collapsing load (as on lorries, trucks)
+荷厄介	にやっかい		0	0	encumbrance; burden; drag
+荷揚げ	にあげ		1	0	unloading; landing
+懐;懷	ふところ		6	0	inside the breast of one's clothing (esp. kimono); bosom; (breast) pocket|space between one's chest and outstretched arms; (one's) reach|heart (e.g. of a mountain); bosom (e.g. of nature); depths; inner part|mind; heart; inner thoughts|money (one is carrying); purse; pocketbook
+海	うみ;み;わた;わだ		7	0	sea; ocean; waters
+海の幸	うみのさち		0	0	seafood; products of the sea; marine products; fruits of the sea
+海域	かいいき		5	0	area of ocean
+海員	かいいん		0	0	sailor; seaman
+海運	かいうん		4	0	maritime; marine transportation
+海沿い	うみぞい		0	0	seaside; seashore; coast; coastland
+海王星	かいおうせい		3	0	Neptune (planet)
+海外	かいがい		7	0	foreign; abroad; overseas
+海外投資	かいがいとうし		0	0	overseas investment
+海岸	かいがん		7	0	coast; beach
+海岸線	かいがんせん		4	0	coastline; shoreline|coastal railway
+海岸通り	かいがんどおり		0	0	sea-front street
+海がめ;海亀;海ガメ	うみがめ=海がめ,海亀;うみガメ=海ガメ;ウミガメ		1	1	sea turtle
+海峡	かいきょう		7	0	channel (e.g. between two land masses); strait
+海軍	かいぐん		7	0	navy
+海原	うなばら		1	0	ocean; sea; the deep
+海港	かいこう		1	0	port; seaport
+海溝	かいこう		1	0	ocean trench; deep
+海国	かいこく		0	0	maritime nation
+海参;煎海鼠;熬海鼠	いりこ		0	0	dried sea slug
+海産業	かいさんぎょう		0	0	marine industries; maritime industry
+海産物	かいさんぶつ		6	0	marine products
+海事	かいじ		1	0	maritime affairs
+海女	あま;あまめ		1	0	ama; female diver (who collects shells, seaweed, etc.)
+海商法	かいしょうほう		0	0	maritime law
+海将	かいしょう		0	0	Vice-Admiral (Maritime Self-Defence Force of Japan) (defense)
+海象;海馬	せいうち;かいぞう=海象;セイウチ		0	1	walrus (Odobenus rosmarus)|elephant seal (Mirounga spp.)
+海上	かいじょう;かいしょう		7	0	on the sea; surface of the sea
+海食;海蝕	かいしょく		0	0	marine erosion
+海深	かいしん		0	0	depth of the sea
+海水	かいすい		7	0	seawater; saltwater
+海水パンツ	かいすいパンツ		0	0	swim trunks
+海水着	かいすいぎ		0	0	bathing suit; swimsuit
+海水浴	かいすいよく		6	0	swimming in the ocean; sea bathing; seawater bath; going for a dip in the ocean
+海水浴場	かいすいよくじょう		4	0	swimming area (in the ocean); swimming beach; seawater baths
+海生動物	かいせいどうぶつ		0	0	sea animal
+海千山千	うみせんやません		0	0	sly old dog; old fox
+海鼠	なまこ;かいそ;こ;ナマコ		0	1	sea cucumber (Holothuroidea spp.)
+海草	かいそう;うみくさ;うみぐさ		1	0	marine plant; seagrass|seaweed
+海藻	かいそう		6	0	seaweed
+海賊	かいぞく		4	0	pirate; sea robber; buccaneer; freebooter
+海苔	のり;ノリ		6	1	nori; laver; edible seaweed, usu. Porphyra yezoensis or P. tenera, usu. dried and pressed into sheets
+海狸	かいり;うみだぬき		0	0	beaver
+海中	かいちゅう		4	0	in the sea
+海底	かいてい;うなぞこ		7	0	bottom of the ocean; seafloor; seabed|undersea; submarine
+海底ケーブル	かいていケーブル		0	0	undersea cable; submarine cable
+海豚	いるか;イルカ		0	1	dolphin (or other small toothed whales, such as porpoises, belugas, etc.)
+海難	かいなん		4	0	accident at sea; sea disaster; shipwreck
+海馬;胡獱;魹	とど;トド		0	1	Steller sea lion (Eumetopias jubatus); northern sea lion
+海抜	かいばつ		6	0	height above sea level
+海豹	あざらし;かいひょう;アザラシ		0	1	true seal (animal); earless seal
+海浜	かいひん		4	0	seashore; seaside; beach
+海兵	かいへい		1	0	sailor; marine
+海兵隊	かいへいたい		5	0	Marine Corps; Royal Marines
+海辺;海べ;海邊	うみべ;かいへん=海辺,海邊		6	0	beach; seashore; seaside; coast
+海鳴り	うみなり		0	0	oceanic noise; rumbling of the sea; mistpouffer
+海綿	かいめん;うみわた		0	0	sponge
+海面	かいめん		6	0	sea level; (surface of) sea
+海洋	かいよう		7	0	ocean
+海洋科学	かいようかがく		0	0	marine science
+海陸	かいりく		0	0	land and sea
+海流	かいりゅう		6	0	ocean current
+海路	かいろ;うみじ;うなじ		1	0	sea route
+海驢;葦鹿;海馬	あしか;みち=海驢;アシカ		0	1	eared seal (esp. the California sea lion, Zalophus californianus); sea lion
+祈り;祷り	いのり		7	0	prayer; supplication
+祈る;祷る	いのる	5	6	0	to pray; to wish
+起きる	おきる	1	6	0	to get up; to rise; to blaze up (fire)|to wake up; to be awake; to stay awake|to occur (usu. of unfavourable incidents); to happen; to take place
+起き上がる;起きあがる;起き上る;起上がる;起上る	おきあがる	5	6	0	to rise; to erect; to get up
+起こす;起す	おこす	5	6	0	to raise; to raise up; to set up; to pick up|to wake; to wake up; to waken; to awaken|to cause; to bring about; to lead to; to trigger|to start; to begin; to launch; to establish|to plough; to plow; to till
+起こりうる;起こり得る	おこりうる		0	0	to be possible to occur
+起こる;起る	おこる	5	6	0	to occur; to happen
+起つ	たつ	5	0	0	to rise up; to initiate (political) action
+起案	きあん		0	0	drafting (a plan, contract, etc.); drawing up
+起因;基因	きいん		4	0	cause; origin
+起臥	きが		0	0	daily life; daily living; waking up and going to sleep
+起居	ききょ		0	0	one's daily life|condition; well-being; state of one's health|standing and sitting; movements
+起業	きぎょう		1	0	starting a business; promotion of enterprise
+起工	きこう		4	0	setting to work
+起稿	きこう		0	0	beginning writing (a draft); drafting
+起債	きさい		4	0	issuing of bonds
+起算	きさん		1	0	reckoning from some position (e.g. point, date, etc.)
+起死回生	きしかいせい		4	0	revival from the brink of death; recovering from a hopeless situation; resuscitation; revitalization
+起重機	きじゅうき		0	0	crane; derrick
+起床	きしょう		6	0	rising (from one's bed); getting up; getting out of bed
+起請	きしょう		0	0	vow
+起訴	きそ		7	0	prosecution; indictment
+起草	きそう		4	0	drafting (e.g. a bill); drawing up
+起点	きてん		4	0	starting point; origin
+起電	きでん		0	0	generation of electricity
+起動	きどう		4	0	startup; booting up; activation; starting (e.g. engine, computer)
+起動時	きどうじ		0	0	startup (point in) time
+起動時間	きどうじかん		0	0	startup (interval of) time
+起爆	きばく		4	0	ignition; detonation; triggering; explosion
+起爆装置	きばくそうち		0	0	detonator
+起伏	きふく		4	0	undulation|ups and downs; highs and lows
+起用	きよう		5	0	appointment (to a position, job, etc.); being used for a role; promotion
+起立	きりつ		6	0	standing up
+郷に入っては郷に従え	ごうにいってはごうにしたがえ		0	0	when in Rome, do as the Romans do
+郷軍	ごうぐん		0	0	veteran; reservist; ex-soldier
+郷愁	きょうしゅう		6	0	nostalgia; homesickness
+郷土	きょうど		5	0	native place; birth-place; one's old home|province; region; locality
+郷土小説	きょうどしょうせつ		0	0	local story
+郷土料理	きょうどりょうり		0	0	regional cuisine; local cuisine
+郷里	きょうり		6	0	birth-place; home town
+具	ぐ		4	0	tool; means|ingredients (added to soup, rice, etc.)|counter for sets of armor, utensils, furniture, etc.
+備える;具える	そなえる	1	7	0	to furnish with; to equip with; to provide; to install|to prepare for; to make preparations for; to make provision for|to possess (all that is needed); to be endowed with; to be equipped with|to be born with; to have since birth
+具現	ぐげん		1	0	incarnation; embodiment; realization; giving concrete form (to)
+具象	ぐしょう		4	0	embodying; expressing concretely
+具象的	ぐしょうてき		0	0	concrete; material; definite
+具象美術	ぐしょうびじゅつ		0	0	representational art
+具足	ぐそく		0	0	completeness; being fully equipped|(suit of) armor; armour
+具体	ぐたい		5	0	concrete; tangible; material
+具体化	ぐたいか		5	0	embodiment; materialization; actualization; realization
+具体策	ぐたいさく		0	0	concrete plan
+具体的	ぐたいてき		7	0	concrete; definite; specific; material
+具体例	ぐたいれい		0	0	concrete example
+具陳	ぐちん		0	0	report in detail; formal statement
+具有	ぐゆう		0	0	preparedness; possession
+穴子;海鰻	あなご		0	0	garden eel; conger eel (esp. the common Japanese conger, Conger myriaster)
+厳しい;酷しい	きびしい	i	6	0	severe; strict; rigid; unsparing|hard (to do); difficult; tricky|intense (e.g. cold); harsh (weather); inclement
+護衛	ごえい		4	0	guard; convoy; escort
+護衛艦	ごえいかん		0	0	escort vessel; destroyer (Japan Maritime Self-Defense Force)
+護岸	ごがん		4	0	river dike
+護憲	ごけん		5	0	protecting the constitution
+護持	ごじ		1	0	defend and maintain; support; protection
+護身	ごしん		1	0	self-protection
+護送	ごそう		4	0	escort (e.g. under guard); convoy
+護符;御符;御封	ごふ;ごふう		0	0	talisman; amulet; charm
+護摩	ごま		0	0	homa; Buddhist rite of burning wooden sticks to ask a deity for blessings
+交える;混える;雑える	まじえる	1	4	0	to mix; to combine; to include|to exchange (words, fire, etc.)|to cross (e.g. swords); to join together
+巷;岐;衢	ちまた		4	0	the public; the street (e.g. "word on the street")|street; district; quarters|location (e.g. of a battle); scene (e.g. of carnage)|divide (e.g. between life and death)|fork (in a road); crossroads
+巷談	こうだん		0	0	rumour; rumor; gossip
+号;號	ごう		7	0	number; edition; make; model|sobriquet; pen-name|size (of printing types, canvases, knitting needles, etc.)|suffix attached to names of ships, trains, airplanes, etc.
+号外	ごうがい		1	0	newspaper extra
+号館	ごうかん		0	0	suffix for building numbers
+号泣	ごうきゅう		1	0	crying loudly; bawling; wailing; lamentation|crying one's eyes out (without making noise); breaking into a flood of tears; crying buckets; weeping
+号室	ごうしつ		0	0	suffix for room numbers; suffix for apartment numbers
+号車	ごうしゃ		3	0	suffix for train car numbers
+号数	ごうすう		1	0	number or size of periodicals or pictures; type size
+号俸	ごうほう		0	0	gradational salary
+号砲	ごうほう		1	0	signal gun; starting gun
+号令	ごうれい		4	0	order (esp. to a number of people); command|ritual of bowing at start and end of school class
+拷問	ごうもん		4	0	torture
+拷問具	ごうもんぐ		0	0	torture device; instrument of torture
+酷寒	こっかん;こくかん		1	0	severe cold; intense cold; bitter cold
+酷刑	こっけい		0	0	severe punishment
+酷使	こくし		1	0	exploitation; overuse; abuse
+酷似	こくじ		4	0	resembling closely; being strikingly similar; bearing a strong likeness
+酷暑	こくしょ		1	0	intense heat; severe heat
+酷税	こくぜい		0	0	heavy taxation
+酷評	こくひょう		1	0	severe criticism; damnation
+酷烈	こくれつ		0	0	severity
+混み合う;込み合う;混みあう;込みあう;混合う;込合う;こみ合う	こみあう	5	1	0	to be crowded; to be packed; to be jammed
+混ぜる;交ぜる;雑ぜる	まぜる	1	6	0	to mix; to stir; to blend
+混ぜ物;まぜ物	まぜもの		1	0	mixture; adulteration
+混血	こんけつ		6	0	mixed race; mixed parentage
+混交;混淆;渾淆	こんこう		0	0	mixture; intermixture; mixing up; jumbling together|contamination; creation of unorthodox words or phrases by combining terms of similar form or meaning
+混合	こんごう		5	0	mixing; mixture; meld|miscegenation
+混載	こんさい		0	0	mixed loading; consolidation
+混在	こんざい		1	0	existing alongside (each other); mixture; intermingling
+混雑	こんざつ		7	0	congestion; crush; crowding; jam|confusion; disorder
+混信	こんしん		1	0	jamming; interference; cross talk
+混成	こんせい		4	0	mixed (e.g. team, chorus)
+混成語	こんせいご		0	0	hybrid language; pidgin|hybrid word; portmanteau word
+混成団	こんせいだん		0	0	composite brigade
+混声	こんせい		1	0	mixed voices
+混声合唱	こんせいがっしょう		0	0	mixed chorus
+混戦	こんせん		5	0	confused fight; free-for-all; melee|close contest; close match
+混濁;溷濁	こんだく		0	0	turbidity; cloudiness (of a liquid); opacity; muddiness (e.g. water, mind, consciousness)|disorder; chaos
+混同	こんどう		6	0	confusion; mixing; merger
+混沌;渾沌	こんとん		1	0	chaos; confusion; disorder|chaotic; confused; uncertain; disarrayed
+混入	こんにゅう		4	0	mixing; blending; adding; adulteration
+混分数	こんぶんすう		0	0	mixed fraction|compound number
+混紡	こんぼう		1	0	mixed yarn; mixed spinning
+混迷	こんめい		7	0	turmoil; chaos; confusion
+混浴	こんよく		0	0	mixed bathing
+混乱	こんらん		7	0	disorder; chaos; confusion; mayhem
+混和	こんわ		0	0	mixture; mingling
+妻;夫;具	つま		7	0	wife|garnish (esp. one served with sashimi)|embellishment
+惨い;酷い	むごい;ムゴい	i	0	1	cruel; merciless; pitiless; brutal|tragic; horrible; terrible; dreadful
+止む;已む;罷む	やむ	5	5	0	to cease; to stop; to be over
+辞める;罷める;退める	やめる	1	6	0	to resign; to retire; to quit; to leave (one's job, etc.)
+識別;職別	しきべつ		6	0	discrimination; discernment; identification
+執り行う	とりおこなう	5	0	0	to hold a ceremony
+執権	しっけん		0	0	regent to the shogunate
+執行	しっこう;しゅぎょう;しゅうぎょう;しぎょう		7	0	execution; carrying out; performance; enforcement|lead monk performing various tasks in a temple
+執行猶予	しっこうゆうよ		5	0	stay of execution; suspended sentence
+執事	しつじ		1	0	steward; butler|court official|deacon (Anglican, Lutheran, etc.)
+執心	しゅうしん		0	0	devotion; attachment; infatuation
+執達吏	しったつり		0	0	bailiff
+執刀	しっとう		1	0	performing a surgical operation
+執念	しゅうねん		7	0	tenacity; persistence; obsession; implacability
+執念深い	しゅうねんぶかい	i	0	0	vindictive; tenacious; persistent; spiteful
+執筆	しっぴつ		7	0	writing (e.g. as a profession)
+執筆者	しっぴつしゃ		0	0	author
+執務	しつむ		5	0	performance of one's official duties
+執拗;執よう	しつよう;しつおう=執拗		1	0	persistent; obstinate; tenacious; relentless
+取り持つ;取持つ;執り持つ;執持つ	とりもつ	5	1	0	to act as a go-between (for); to mediate; to arrange|to entertain (guests); to treat; to receive
+守り;護り;守	まもり		5	0	protection; defense; defence|providence|amulet; charm; talisman
+守る;護る;戍る	まもる	5	7	0	to protect; to guard; to defend|to keep (i.e. a promise); to abide (by the rules); to observe; to obey
+勝利;捷利	しょうり		7	0	victory; triumph; conquest; success
+捷径	しょうけい		0	0	shortcut; expedient
+捷報;勝報	しょうほう		0	0	news of a victory
+丈;長	たけ;たき		5	0	height; stature|length (esp. of clothing)|all (one has); everything|magnificence (of a waka poem, etc.)
+職	しょく;そく		5	0	job; work; employment; occupation|duties|trade; skill
+職員	しょくいん		7	0	staff member; personnel
+職員室	しょくいんしつ		0	0	staff room
+職業	しょくぎょう		7	0	occupation; profession; job; vocation
+職権	しょっけん		4	0	one's (official) authority; power
+職工	しょっこう		0	0	factory worker|craftsman; artisan
+職場	しょくば		7	0	one's post; place of work; workplace
+職人	しょくにん		7	0	craftsman; artisan; tradesman; worker
+職能	しょくのう		4	0	occupational ability|function; role
+職能給	しょくのうきゅう		0	0	salary based on work evaluation
+職務	しょくむ		7	0	professional duties
+職歴	しょくれき		5	0	work experience; work history
+遷移	せんい		0	0	transition (esp. in scientific contexts)
+早い;速い;疾い;捷い	はやい	i	6	0	fast; quick; hasty; brisk|early (in the day, etc.); premature|(too) soon; not yet; (too) early|easy; simple; quick
+衷情	ちゅうじょう		0	0	true heart; inner feelings
+衷心	ちゅうしん		1	0	innermost feelings
+長	ちょう		5	0	head; chief; leader; elder|merit; strong point|superiority|major
+長い;永い	ながい	i	6	0	long (distance, length)|long (time); protracted; prolonged
+長い間;長いあいだ;ながい間	ながいあいだ		3	0	long time; long interval; for quite some time
+長さ	ながさ		7	0	length
+長椅子;長いす	ながいす		1	0	couch; bench; ottoman
+長音階	ちょうおんかい		0	0	major scale
+長すぎる;長過ぎる	ながすぎる	1	0	0	to be too long
+長官	ちょうかん		5	0	secretary (government); director; chief
+長患い;長煩い	ながわずらい		0	0	long illness; protracted illness
+長閑	のどか		5	1	tranquil; calm; quiet; peaceful
+長期	ちょうき		7	0	long-term
+長期金利	ちょうききんり		0	0	long-term interest rate
+長期計画	ちょうきけいかく		0	0	long-range plan
+長期借款	ちょうきしゃっかん		0	0	long-term loan
+長期貸付金	ちょうきかしつけきん		0	0	long-term loans
+長期的	ちょうきてき		5	0	long-term
+長久	ちょうきゅう		1	0	permanence; perpetuity|Chōkyū era (1040.11.10-1044.11.24)
+長居	ながい		1	0	long visit; overstaying
+長距離	ちょうきょり		5	0	long distance; long haul
+長距離打者	ちょうきょりだしゃ		0	0	slugger; heavy hitter
+長駆	ちょうく		0	0	a long march
+長月	ながつき;ながづき		0	0	September
+長崎県	ながさきけん		0	0	Nagasaki prefecture (Kyushu)
+長持ち;長もち;長持	ながもち		6	0	long-lasting; long-wearing; wears well|nagamochi; large oblong chest (for clothing, personal effects, etc.)
+長時間	ちょうじかん		5	0	long time
+長者	ちょうじゃ;ちょうしゃ;ちょうざ		4	0	millionaire|one's superior; one's elder; one's senior
+長蛇の列	ちょうだのれつ		1	0	long line; long queue
+長寿	ちょうじゅ		5	0	long life; longevity
+長所	ちょうしょ		6	0	strong point; merit; virtue; advantage
+長女	ちょうじょ		7	0	eldest daughter; first-born daughter
+長続き;永続き	ながつづき		6	0	lasting long; continuation; keeping at (something); sticking to (something)
+長袖;長そで	ながそで		5	0	long sleeves
+長短	ちょうたん		5	0	(relative) length|advantages and disadvantages; pluses and minuses; strong and weak points; merits and demerits
+長男	ちょうなん		7	0	eldest son (may be the only son); first-born son
+長調	ちょうちょう		4	0	major key
+長年;永年	ながねん;えいねん=永年		7	0	long time; many years
+長編;長篇	ちょうへん		4	0	long (e.g. novel, film)
+長辺	ちょうへん		0	0	long boundary
+長方形	ちょうほうけい		6	0	rectangle; oblong
+長方体	ちょうほうたい		0	0	right-angled parallelepiped; cuboid; rectangular solid
+長野県	ながのけん		0	0	Nagano prefecture (Chūbu area)
+長粒米	ちょうりゅうまい		0	0	long grain rice
+長旅	ながたび;ちょうりょ		0	0	long trip
+長老	ちょうろう		5	0	elder; senior|senior monk|dean; presbyter; patriarch
+長話	ながばなし		5	0	long talk
+津波;津浪;海嘯	つなみ		7	0	tsunami; tidal wave
+壺;壷;壼	つぼ;ツボ;つほ;つふ		4	0	pot; jar; vase|dice cup|depression; basin (e.g. of a waterfall)|aim; what one wants; the mark|key point (of a conversation, etc.); essence
+廷臣	ていしん		0	0	courtier
+薙刀;長刀;薙鉈;眉尖刀	なぎなた		0	0	naginata; polearm with a curved single-edged blade (similar to a glaive)|naginata; martial art of wielding the naginata
+帆立貝;ほたて貝;海扇	ほたてがい;ホタテガイ		0	1	Japanese scallop (Patinopecten yessoensis); Yesso scallop
+辞めさせる;罷めさせる	やめさせる	1	0	0	to fire (from job); to discharge
+罷り	まかり		0	0	emphatic verbal prefix
+罷業	ひぎょう		0	0	strike; walkout
+罷免	ひめん		4	0	dismissal (from a position); discharge
+敷く;布く	しく	5	5	0	to spread out; to lay out|to take a position|to impose widely (e.g. over a city)
+敷居;閾	しきい;しきみ=閾;しき=閾		6	0	threshold (esp. one with grooves for sliding doors); sill
+敷金	しききん		6	0	(security) deposit; caution money
+敷設;布設	ふせつ		4	0	laying (a railroad, pipes, naval mines, etc.); construction
+敷地	しきち		7	0	site; plot; lot; grounds
+敷布	しきふ		0	0	sheet; sheeting
+風刺;諷刺	ふうし		6	0	satire; irony; sarcasm
+迷い込む	まよいこむ	5	0	0	to stray into; to lose one's way (and enter); to wander into
+迷い子	まよいご		0	0	lost child; stray child
+迷う;紕う	まよう	5	6	0	to lose one's way; to get lost|to waver; to hesitate; to be of two minds over; to be puzzled|to give into temptation; to lose control of oneself|to be charmed; to be infatuated; to be captivated; to be smitten|to turn in one's grave
+迷わす	まよわす	5	1	0	to puzzle; to perplex; to bewilder; to delude
+迷宮	めいきゅう		1	0	labyrinth; maze|mystery
+迷彩	めいさい		1	0	camouflage; disguise
+迷子	まいご		6	0	lost child; lost person; stray child; missing child
+迷信	めいしん		6	0	superstition; superstitious belief
+迷夢	めいむ		0	0	illusion; fallacy; delusion
+迷妄	めいもう		0	0	illusion; fallacy; delusion
+迷路	めいろ		6	0	maze; labyrinth|inner ear
+迷惑	めいわく		7	0	trouble; bother; annoyance; nuisance|to be troubled (by); to be bothered (by); to be inconvenienced (by)
+雷雨	らいう		4	0	thunderstorm
+雷管	らいかん		0	0	detonator; percussion cap
+雷光	らいこう		0	0	lightning
+雷鳥	らいちょう;ライチョウ		0	1	ptarmigan (Lagopus muta, esp. the Japanese ptarmigan, Lagopus muta japonica); grouse
+雷電	らいでん		0	0	thunder and lightning
+雷鳴	らいめい		1	0	thunder; thunderclap; crash of thunder
+里;郷	さと		0	0	village; hamlet|countryside; country|home (of one's parents, etc.); hometown|one's origins; one's upbringing; one's past
+立ち上がる;立上がる;起ち上がる;立ちあがる	たちあがる	5	6	0	to stand up; to get up|to rise|to recover|to take action; to start|to make the initial charge
+海獺;猟虎;海猟;獺虎	らっこ;ラッコ		0	1	sea otter (Enhydra lutris)
+彷彿;髣髴	ほうふつ		1	0	(bearing a) close resemblance; vivid reminder (e.g. of the past)|dim; faint; vague; blurred
+彷徨	ほうこう		0	0	wandering; rambling; roaming
+彷徨う;さ迷う	さまよう	5	5	1	to loiter; to putter; to prowl; to wander about
+彷徨く	うろつく;ウロつく	5	5	1	to loiter; to putter; to prowl; to wander aimlessly|to be confused from not knowing what to do
+楷書	かいしょ		6	0	printed style (of writing Chinese characters); square style; block style; standard style
+渾然;混然	こんぜん		1	0	whole; entire; harmonious; well-rounded
+葷酒	くんしゅ		0	0	pungent vegetables (e.g. garlic or Chinese chives) and wine
+螳螂拳;蟷螂拳	とうろうけん		0	0	praying mantis style
+蠢動;惷動	しゅんどう		0	0	wriggling; squirming; maneuvering; manoeuvering|mischief; despicable acts
+諷諫;諷諌	ふうかん		0	0	indirect remonstrance; exhortation by insinuation
+髷	まげ		0	0	bun (hairstyle); chignon; topknot
+鰰;燭魚;雷魚	はたはた;かみなりうお=雷魚;ハタハタ		0	1	sailfin sandfish (Arctoscopus japonicus); Japanese sandfish
+齷齪;あく促;偓促	あくせく;あくさく		0	1	busily; sedulously; laboriously; feverishly
+永久;常;長しえ;常しえ;永え;永	えいきゅう=永久;とこしえ=永久,長しえ,常しえ,永え,永;とわ=永久,常		7	0	eternity; permanence; perpetuity|Eikyū era (1113.7.13-1118.4.3)
+荷役	にえき;にやく		1	0	handling cargo; loading and unloading
+海神;綿津見	かいじん;かいしん=海神;わたつみ;わだつみ		1	0	sea god; Poseidon; Neptune|sea; ocean
+海鳥	うみどり;かいちょう		1	0	sea bird
+雷	かみなり;いかずち;いかづち;らい		7	0	lightning; thunder; thunderbolt|god of thunder; god of lightning|anger; fit of anger
+蟷螂;螳螂;鎌切;蟐螂	かまきり;とうろう=蟷螂,螳螂;いもじり=蟷螂;いいぼむしり=蟷螂;カマキリ		0	1	praying mantis (esp. the narrow-winged mantis, Tenodera angustipennis)
+海胆;海栗;雲丹	うに;ウニ		0	1	sea urchin|seasoned sea urchin eggs
+海老;蝦;蛯;鰕	えび;エビ		4	0	prawn; shrimp; lobster; crayfish
+海里;浬	かいり;カイリ		0	0	nautical mile
+加担;荷担	かたん		4	0	support; participation; assistance; complicity
+起源;起原	きげん		6	0	origin; beginning; source; rise
+海月;水母	くらげ;すいぼ=水母;クラゲ		0	1	jellyfish|medusa
+具合;工合;具合い;工合い	ぐあい=具合,工合;ぐわい		7	0	condition; state|health; state (of health)|way; manner|circumstance; luck|face; dignity; decency; propriety
+酷薄;刻薄	こくはく		0	0	cruel; inhumane; callous; brutal
+込む;混む;籠む;篭む	こむ	5	6	0	to be crowded; to be packed|to be complex|to go into; to put into; to remain (seated); to be plunged into (silence)|to do intently|to continue in the same state
+滾々;滾滾;渾渾;渾々;混混;混々	こんこん		0	0	copious (flowing)
+敷き布団;敷布団;敷き蒲団;敷蒲団;敷ぶとん	しきぶとん		6	0	futon (laid on the floor); (Japanese) mattress; underquilt; sleeping mat
+執着;執著	しゅうちゃく;しゅうじゃく		6	0	attachment; adhesion; tenacity; fixation
+備わる;具わる	そなわる	5	6	0	to be furnished with; to be provided with; to be equipped with|to be possessed of; to be endowed with; to be gifted with|to be among; to be one of
+具に;備に;悉に	つぶさに		0	1	in detail; with great care; completely; fully
+取りなす;取り成す;執り成す;取成す;執成す;執りなす	とりなす	5	0	1	to mediate; to intervene; to smooth
+執る	とる	5	6	0	to take (trouble); to attend (to business); to command (army)
+長々;長長;永永;永々	ながなが		1	0	long; drawn-out; very long
+長らく;永らく	ながらく		6	0	long; (for a) long time
+荷送;荷送り	におくり		0	0	consignment
+荷さばき;荷捌き;荷捌	にさばき		0	0	freight handling; cargo sorting; disposal of goods|sale
+荷積;荷積み	にづみ		0	0	loading
+担う;荷う;荷なう	になう	5	6	0	to carry on one's shoulder; to shoulder; to bear|to bear (burden, responsibility, etc.); to take upon oneself
+酷い;非道い	ひどい	i	5	1	cruel; heartless; hard; harsh|violent; intense; strong; heavy|very bad; terrible; awful|excessive; exorbitant; unreasonable; outrageous
+混ざる;交ざる;雑ざる	まざる	5	6	0	to be mixed; to be blended with; to associate with; to mingle with
+混じる;交じる;雑じる;交る	まじる	5	6	0	to be mixed; to be blended with; to be combined|to associate with; to mingle with; to interest; to join
+混ぜ合わせる;混ぜ合せる;交ぜ合わせる;交ぜ合せる	まぜあわせる	1	0	0	to mix; to blend; to combine
+長音	ちょうおん		0	0	long sound
+長唄	ながうた		4	0	long epic song with shamisen accompaniment (developed in Edo in the early 17th century)
+具備	ぐび		0	0	possessing (what is required); having; fulfilling (conditions); satisfying (requisites)
+	プロキシ;プロクシ;プロキシー;プロクシー		0	0	proxy
+ひどい目にあう;ひどい目に遭う;酷い目に遭う;酷い目にあう;ひどい目に会う;酷い目に会う;酷い目に合う;ひどい目に合う;酷い目に遇う	ひどいめにあう	5	0	0	to have a bad time; to go through a bitter experience; to get into trouble; to get hurt
+苦汁;滷汁;苦塩	にがり;にがしお=苦塩		0	0	bittern; concentrated solution of salts (esp. magnesium chloride) left over after the crystallization of seawater or brine
+長大	ちょうだい		6	0	long and large; tall and large; grand; huge
+長生き	ながいき		6	0	longevity; long life
+長引く;長びく	ながびく	5	6	0	to be prolonged; to drag on
+プロ野球	プロやきゅう		5	0	professional baseball
+海上自衛隊	かいじょうじえいたい		5	0	Maritime Self Defense Forces (Defence)
+海戦	かいせん		4	0	naval battle
+海道	かいどう		4	0	sea route
+起訴猶予	きそゆうよ		4	0	suspension of indictment; leaving charge on the file
+酷	こく		4	0	severe; harsh; stringent; rigorous
+長物	ちょうぶつ;ながもの		0	0	something long|useless things; white elephant; boondoggle
+長打	ちょうだ		5	0	long hit; slugging; extra-base hit
+長兄	ちょうけい		1	0	eldest brother
+長江	ちょうこう		1	0	Yangtze River; Changjiang River
+長命	ちょうめい		1	0	long life
+長逝	ちょうせい		0	0	death; passing
+長針	ちょうしん		0	0	long hand; minute hand
+長身	ちょうしん		4	0	tall figure; high stature
+長幼	ちょうよう		1	0	young and old
+敷衍;布衍;敷延	ふえん		0	0	expatiation; enlargement (e.g. on a point); elaboration; amplification|clear explanation; paraphrasing
+諷する	ふうする	s	0	0	to hint; to insinuate; to satirize; to satirise
+諷喩;風諭;風喩	ふうゆ		0	0	hint; insinuation; indirect suggestion; allegory
+呷る	あおる	5	0	1	to gulp down (a drink); to slurp
+護国	ごこく		4	0	defense of one's country; defence of one's country
+交じり;混じり	まじり		4	0	mixed; mingled
+	ぷりぷりして		0	0	in an angry mood; in anger; angrily; in a huff
+	ぷんぷんして		0	0	in an angry mood; in anger; angrily; in a huff
+起き直る	おきなおる	5	0	0	to sit up
+長め;長目	ながめ		0	0	longish; moderately long; somewhat long; fairly long
+敷き詰める;敷きつめる;敷詰める	しきつめる	1	1	0	to cover a surface; to spread all over; to blanket; to lay
+敷き物;敷物	しきもの		1	0	carpet; rug; matting; carpeting|mat, mattress, quilt etc. spread out on the floor (or ground) and used to sit or sleep on|spread; (cloth) cover; coaster
+長石	ちょうせき		0	0	feldspar
+海嶺	かいれい		0	0	(submarine) ridge
+雷親父	かみなりおやじ		0	0	snarling old man; irascible old man
+荷葉	かよう		0	0	lotus leaf
+海砂	かいさ		0	0	sea sand (sand collected from the ocean floor, as opposed to that which is used as an ingredient in concrete)
+海松貝;水松貝;みる貝	みるがい;ミルガイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+海獣	かいじゅう		0	0	marine mammal
+	プルークボーゲン		3	0	snowplow turn; snowplough turn; double-stem turn
+起磁力	きじりょく		0	0	magnetomotive force
+慷慨	こうがい		0	0	righteous indignation; patriotic lamentation; deploration
+混じりけ;混じり気;雑じり気;交じり気	まじりけ		0	0	mixture; impurities
+迷い;紕い;紕	まよい		4	0	hesitation; bewilderment; perplexity; doubt|illusion; delusion|inability to reach enlightenment
+混ぜ返す;雑ぜ返す	まぜかえす	5	0	0	to stir; to mix|to banter; to make fun of (what a person says); to stir up; to jeer at
+長柄	ながえ		1	0	long handle; long-handled spear; long shaft
+荷が勝つ	にがかつ	5	0	0	to be unequal to the burden (job); to be too heavy a load for
+雷撃	らいげき		0	0	being struck by lightning; torpedo attack
+雷名	らいめい		0	0	fame; renown; great name
+雷雲	らいうん;かみなりぐも;いかずちぐも		1	0	thundercloud
+遷宮	せんぐう		1	0	installation of a deity in a new shrine; transfer of a shrine
+遷都	せんと		4	0	relocation of the capital; transfer of the capital
+遷座	せんざ		0	0	relocation of a shrine; transfer of an object of worship
+敷石;敷き石;甃石;鋪石	しきいし		1	0	paving stone; pavement
+	プリースト		0	0	priest
+巷間	こうかん		0	0	on the street; around town; the world; the public
+海風	かいふう;うみかぜ		1	0	sea breeze
+迷鳥	めいちょう		0	0	stray (migratory) bird
+迷答	めいとう		0	0	ridiculous answer; absurd response; boner
+迷論	めいろん		0	0	fallacious argument; fallacy; absurd opinion
+混ぜ合わす	まぜあわす	5	4	0	to mix together; to blend; to compound
+執行委員	しっこういいん		5	0	executive committee
+	プッチーニ		0	0	Puccini
+職分	しょくぶん		0	0	one's duty; vocation
+職域	しょくいき		1	0	range of one's work (occupation)
+職責	しょくせき		1	0	one's duty; responsibilities pertaining to one's work
+職掌	しょくしょう		0	0	official duties; office; function
+職種	しょくしゅ		5	0	type of occupation; occupational category
+長夜	ちょうや;じょうや;ながよ		0	0	long night|all night
+渾然一体;混然一体	こんぜんいったい		0	0	in complete harmony
+混入物	こんにゅうぶつ		0	0	object which is mixed in
+混用	こんよう		0	0	using together; mixing (usage)
+混色	こんしょく		0	0	mixed colour (color); compound colour (color)
+混合火薬	こんごうかやく		0	0	explosive mixture
+混合林	こんごうりん		0	0	mixed forest
+混合物	こんごうぶつ		0	0	mixture; amalgam
+混合酒	こんごうしゅ		0	0	cocktail; mixed drink; blended liquor
+混合経済	こんごうけいざい		0	0	mixed economy
+混合農業	こんごうのうぎょう		0	0	mixed farming
+混合語	こんごうご		0	0	pidgin; creole; new language created by blending two or more existing languages (e.g. Afrikaans)|contamination; creation of unorthodox words or phrases by combining terms of similar form or meaning
+混合機	こんごうき		0	0	mixer; blender
+混交林	こんこうりん		0	0	mixed forest
+混ぜっ返す;雑ぜっ返す	まぜっかえす	5	0	0	to stir; to mix|to banter; to make fun of (what a person says); to stir up; to jeer at
+混成岩	こんせいがん		0	0	hybrid rock
+混成物	こんせいぶつ		0	0	mixture; compound; hybrid
+混成品	こんせいひん		0	0	composite goods
+混成酒	こんせいしゅ		0	0	alcohol combined with sugar, spices, fruit, etc.
+混成競技	こんせいきょうぎ		0	0	combined competitions
+混血児	こんけつじ		1	0	child of mixed parentage; mixed-race child
+混作	こんさく		0	0	mixed cultivation
+混じり物	まじりもの		0	0	mixture; impurity; adulteration
+混和物	こんわぶつ		0	0	mixture
+混和性	こんわせい		0	0	miscibility
+混種語	こんしゅご		0	0	hybrid term combining elements drawn from different languages
+混載貨物	こんさいかもつ		0	0	consolidated shipment; mixed cargo
+混線	こんせん		0	0	crossed wires or lines (of communication); confusion
+巷説	こうせつ		0	0	gossip; talk about town
+捉え所;捕らえ所;捕え所;捕らえ処;捕え処;執え所	とらえどころ		0	1	key (to understanding); point (e.g. of an argument)
+敷き皮;敷き革;敷皮;敷革	しきがわ		0	0	fur rug; fur cushion|insole; inner sole
+敷き写し	しきうつし		0	0	a tracing
+敷板	しきいた		0	0	floorboard; plank
+敷き紙;敷紙	しきがみ		0	0	paper mat
+敷き藁	しきわら		0	0	(animal's) litter
+布海苔;鹿角菜;海蘿	ふのり;フノリ		0	0	funori; glue plant; marine alga of the genus Gloiopeltis|funori; glue used as sizing for textiles
+取り成し;執成し	とりなし		0	0	mediation; intercession; smoothing over
+具申	ぐしん		1	0	offering a full report to a superior
+具体性	ぐたいせい		0	0	concreteness; feasibility
+具案	ぐあん		0	0	drafting a plan; draft plan|concrete plan
+具眼	ぐがん		0	0	discerning
+具眼の士	ぐがんのし		0	0	discerning man
+荷扱い	にあつかい		0	0	handling of freight
+荷足り船	にたりぶね		0	0	a barge; a lighter
+荷受人;荷受け人	にうけにん		0	0	consignee
+荷拵え	にごしらえ		0	0	packing
+荷送り人;荷送人	におくりにん		0	0	consignor
+荷渡し	にわたし		0	0	delivery of freight or goods
+荷揚げ料	にあげりょう		0	0	landing charges
+荷揚げ場	にあげば		0	0	landing place
+荷電粒子	かでんりゅうし		0	0	charged particle
+荷鞍	にぐら		0	0	packsaddle
+蝦腰;海老腰	えびごし		0	0	being bent (with age); being stooped over
+迷走	めいそう		0	0	straying; wandering off course
+迷走神経	めいそうしんけい		0	0	vagus nerve
+迷信家	めいしんか		0	0	superstitious person
+迷宮入り	めいきゅういり		0	0	going unsolved; remaining unanswered
+雷火	らいか		0	0	flash of lightning|fire caused by lightning
+雷同	らいどう		0	0	following blindly
+雷神	らいじん		0	0	god of thunder
+雷魚	らいぎょ;ライヒー;ライヒイ		0	0	blotched snakehead (Channa maculata)|northern snakehead (Channa argus)
+雷獣	らいじゅう		0	0	(in Chinese mythology) beast which descends from the sky with a thunderbolt
+号音	ごうおん		0	0	signal (sound); starting gun signal
+号笛	ごうてき		0	0	siren; whistle
+拷問台	ごうもんだい		0	0	rack (torture device)
+執行吏	しっこうり		0	0	bailiff
+執行機関	しっこうきかん		1	0	executive committee or organ
+執政	しっせい		0	0	administration; government; administrator; governor
+執政官	しっせいかん		0	0	consul
+執務中	しつむちゅう		0	0	at work
+廷丁	ていてい		0	0	court attendant
+廷内	ていない		0	0	inside the court
+廷吏	ていり		0	0	court attendant; court clerk; bailiff; usher
+遷化	せんげ		0	0	death (of a high priest)
+遷延	せんえん		0	0	delay; procrastination
+遷幸	せんこう		0	0	departure of the emperor from the capital
+罷免権	ひめんけん		0	0	authority to dismiss someone (from a position)
+海人;海士;蜑	あま		0	0	male diver (who collects shells, seaweed, etc.)|fisherman
+海上法	かいじょうほう		0	0	maritime law
+海上保険	かいじょうほけん		0	0	maritime insurance
+海上保安庁	かいじょうほあんちょう		4	0	Japan Coast Guard (formerly Maritime Safety Agency)
+海上封鎖	かいじょうふうさ		0	0	sea blockade
+海上権	かいじょうけん		0	0	maritime authority
+海山	うみやま		1	0	sea and mountains
+海区	かいく		0	0	ocean sector
+海内	かいだい		0	0	the whole country
+海中公園	かいちゅうこうえん		0	0	underwater park
+海水魚	かいすいぎょ		0	0	saltwater fish
+海水帽	かいすいぼう		0	0	bathing cap; swimcap
+海牛	かいぎゅう;カイギュウ		0	1	sirenian (any aquatic mammal of order Sirenia, incl. manatees, and dugongs); sea cow
+海牛	うみうし;ウミウシ		0	1	sea slug (various orthogastropod species, esp. of order Nudibranchia); nudibranch
+海外旅行	かいがいりょこう		3	0	trip abroad; overseas travel
+海外派兵	かいがいはへい		0	0	troops overseas
+海外経済協力基金	かいがいけいざいきょうりょくききん		1	0	Overseas Economic Cooperation Fund
+海気;改機;海黄;甲斐絹	かいき		0	0	sea air; sea breeze|ocean and atmosphere|type of yarn-dyed silk goods
+海芋	かいう;カイウ		0	1	calla (Zantedcschia aethiopica)
+海老茶;えび茶;葡萄茶	えびちゃ		0	0	maroon; reddish-brown
+海老錠;蝦錠	えびじょう		0	0	padlock
+海坊主	うみぼうず		0	0	sea monster|green turtle
+海図	かいず		1	0	sea chart
+海防	かいぼう		0	0	coastal defense; coastal defence
+海事衛星	かいじえいせい		0	0	a maritime satellite
+海苔巻き;海苔巻;のり巻き	のりまき		0	0	vinegared rice rolled in nori (laver)
+海底火山	かいていかざん		0	0	submarine volcano
+海底地震	かいていじしん		0	0	submarine earthquake
+海底油田	かいていゆでん		0	0	offshore oil field
+海底電信	かいていでんしん		0	0	submarine telegraphy
+海松;水松	みる;すいしょう=水松;ミル		0	1	stag seaweed (Codium fragile); green sea fingers; dead man's fingers; felty fingers
+海門	かいもん		0	0	strait; channel
+海軍大臣	かいぐんだいじん		0	0	Minister of the Navy
+海軍兵学校	かいぐんへいがっこう		0	0	naval academy
+海軍省	かいぐんしょう		0	0	Department of the Navy
+海洋気象台	かいようきしょうだい		1	0	marine meteorological observatory
+海洋投棄	かいようとうき		0	0	dumping at sea
+海洋投棄規制条約	かいようとうききせいじょうやく		0	0	Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matters
+海洋性気候	かいようせいきこう		0	0	oceanic climate
+海洋学	かいようがく		0	0	oceanography; oceanology
+海洋開発	かいようかいはつ		0	0	ocean development
+海食台	かいしょくだい		0	0	abrasion platform
+海食洞	かいしょくどう		0	0	sea cave; marine cave
+海食崖	かいしょくがい		0	0	sea cliff
+海流瓶	かいりゅうびん		0	0	drift bottle
+海員組合	かいいんくみあい		0	0	seamen's union
+海容	かいよう		0	0	forgiveness
+海馬	かいば;うみうま		0	0	seahorse; sea horse|hippocampus|walrus
+海運同盟	かいうんどうめい		0	0	shipping conference
+海運業	かいうんぎょう		1	0	shipping industry; marine transport
+海猫	うみねこ		0	0	black-tailed gull (Larus crassirostris)
+海豚座;いるか座	いるかざ		0	0	Delphinus (constellation); the Dolphin
+海産	かいさん		0	0	marine product|marine (e.g. product, animal etc.)
+海蛇	うみへび;ウミヘビ		0	1	sea snake|worm eel (Ophichthidae spp.); snake eel
+海蛇座;うみへび座	うみへびざ		0	0	Hydra (constellation); the Sea Serpent
+海魚	かいぎょ		0	0	ocean fish; saltwater fish
+海淵	かいえん		0	0	(ocean) deep; deepest part of a trench
+海棠	かいどう;カイドウ		0	0	flowering crab apple (Malus halliana)|Kaido crab apple (Malus micromalus)|Chinese flowering apple (Malus spectabilis)|Siberian crab apple (Malus baccata)|aronia (flower)
+海開き	うみびらき		0	0	opening of the beachgoing season
+海損	かいそん		0	0	sea damage; average loss
+海賊版	かいぞくばん		1	0	pirated edition; pirated version; bootleg copy
+海髪	おご;うご;おごのり		0	0	ogo (seaweed)
+海綿動物	かいめんどうぶつ		0	0	(sea) sponges
+海ほおずき;海酸漿	うみほおずき;ウミホオズキ		0	0	whelk egg case; egg capsule of a gastropod
+海関	かいかん		0	0	maritime customs taxes
+海潮音	かいちょうおん		0	0	sound of the sea; sound of the waves|sound of massed chanting of sutras, etc.
+海燕	うみつばめ;ウミツバメ		0	1	storm petrel (any bird of family Hydrobatidae)
+海難審判	かいなんしんぱん		0	0	marine accident inquiry; marine accident enquiry
+海難審判庁	かいなんしんぱんちょう		0	0	Marine Accidents Inquiry Agency
+海霧	かいむ;うみぎり		0	0	sea fog
+酷吏	こくり		0	0	unsparing official; unmerciful administrator
+酷遇	こくぐう		0	0	maltreatment
+酷熱	こくねつ		0	0	intense heat
+蟷螂の斧	とうろうのおの		0	0	courageous but doomed resistance
+起工式	きこうしき		0	0	groundbreaking or cornerstone-laying ceremony
+起き上がりこぼし;起き上がり小法師;起き上り小法師;起上小法師	おきあがりこぼし		1	0	tumbler; self-righting doll
+起毛	きもう		0	0	nap raising
+起句	きく		0	0	opening line; opening line of a (Chinese) poem
+起死	きし		0	0	saving from the brink of death
+起き伏し;起伏し;起き臥し	おきふし		0	0	rising and going to bed; daily life|all the time; constantly; whether awake or asleep
+起承転結	きしょうてんけつ		0	0	introduction, development, turn and conclusion (quadripartite structure of certain Chinese poetry)|story composition and development
+起き抜け;起きぬけ;起抜け	おきぬけ		0	0	first thing after rising; as soon as getting up
+起動機	きどうき		0	0	starter
+起きがけ;起き掛け;起掛け	おきがけ		0	0	first thing after rising
+起結	きけつ		0	0	beginning and end
+起筆	きひつ		0	0	beginning to write; beginning of a brush-stroke
+起訴状	きそじょう		0	0	(written) indictment
+起電力	きでんりょく		0	0	electromotive force
+起電機	きでんき		0	0	electric generator
+起請文	きしょうもん		0	0	religious oath in writing; written vow to the gods
+起爆剤	きばくざい		0	0	detonator; priming; primer|trigger; impetus; spark
+起爆薬	きばくやく		0	0	triggering explosive
+長丁場;長町場	ながちょうば		1	0	long stretch; long haul; marathon; time-consuming work|long scene (in a play); long act
+長大息	ちょうたいそく		0	0	deep sigh
+長上	ちょうじょう		0	0	one's elders or superiors
+長子	ちょうし;えこ		1	0	eldest child; oldest child; first child|eldest son; oldest son
+長文	ちょうぶん		1	0	long sentence|long piece of writing (e.g. passage, letter, article, telegram)
+長円	ちょうえん		0	0	ellipse; oval
+長火鉢	ながひばち		0	0	oblong brazier
+長日植物	ちょうじつしょくぶつ		0	0	long-day plant
+長水路	ちょうすいろ		0	0	swimming pool lane which is longer than 50 meters
+長四角	ながしかく		0	0	rectangle
+長生	ちょうせい		1	0	longevity
+長広舌	ちょうこうぜつ		0	0	long talk; long-winded speech
+長尻	ながじり		0	0	long stay; overstaying one's welcome
+長考	ちょうこう		0	0	thinking (about a matter) for a long time; contemplating for a long time; lengthy consideration; pondering
+長老教会	ちょうろうきょうかい		0	0	the Presbyterian Church
+長芋;長薯	ながいも;ナガイモ		0	1	Chinese yam (Dioscorea batatas)
+長足	ちょうそく		0	0	rapid progress; great strides
+長長しい;長々しい	ながながしい	i	0	0	long, drawn-out; tedious
+長波	ちょうは		0	0	long wave
+長征	ちょうせい		1	0	lengthy military expedition|the Long March (China, 1934-1936)|Long March (series of Chinese launch vehicles)
+長径	ちょうけい		1	0	major axis
+長雨;霖	ながあめ;ながめ		4	0	long spell of rain
+長屋;長家	ながや		4	0	tenement house; row house
+長音符	ちょうおんぷ		0	0	katakana-hiragana prolonged sound mark; macron (indicating a long vowel); circumflex (indicating a long vowel); modifier letter triangular colon (IPA diacritical)
+長追い	ながおい		0	0	long pursuit
+長剣	ちょうけん		0	0	long sword|minute hand (of a clock)
+長座	ちょうざ		0	0	long stay
+長途	ちょうと		0	0	long way
+長蛇	ちょうだ;ちょうじゃ		0	0	long snake|long line (of people, etc.)
+長湯	ながゆ		0	0	long, leisurely bath
+長須鯨;長簀鯨	ながすくじら;ナガスクジラ		0	1	fin whale; finback (whale); razorback whale (Balaenoptera physalus)
+長期手形	ちょうきてがた		0	0	long-term bill
+長期国債	ちょうきこくさい		0	0	long-term national bond
+長期戦	ちょうきせん		0	0	drawn-out (protracted) war or contest
+長軸	ちょうじく		0	0	major axis
+長嘆;長歎	ちょうたん		0	0	deep sigh
+長靴;長ぐつ	ながぐつ;ちょうか=長靴		1	0	leather boots; rubber boots; wellingtons; wellies
+長髪	ちょうはつ		1	0	long hair
+長談義;長談議	ながだんぎ		0	0	long-winded speech
+長講	ちょうこう		0	0	lengthy lecture
+長躯	ちょうく		0	0	tall figure
+つぼ焼き;壺焼き;壷焼き;壺焼;壷焼	つぼやき		0	0	shellfish cooked in its own shell (esp. turban shell)|food cooked in a crockpot
+郷士	ごうし		0	0	country samurai
+郷土文学	きょうどぶんがく		0	0	folk literature
+郷土史	きょうどし		0	0	local history
+郷土色	きょうどしょく		1	0	local color; local colour
+郷土芸能	きょうどげいのう		0	0	folk entertainment
+郷土愛	きょうどあい		0	0	love for one's hometown
+郷国	きょうこく		0	0	one's native land
+郷党	きょうとう		0	0	people from one's hometown
+郷関	きょうかん		0	0	one's hometown
+護身術	ごしんじゅつ		0	0	art of self-defense (defence)
+護法	ごほう		0	0	defence of Buddhist doctrines; god who defends Buddhist doctrines|defence of the constitution|religious power to dispel demons and diseases
+護岸工事	ごがんこうじ		0	0	levee protection works
+護国神社	ごこくじんじゃ		0	0	shrine honoring war dead; shrine honouring war dead
+護送車	ごそうしゃ		0	0	police van; paddy wagon; prisoner transport vehicle
+護送船	ごそうせん		0	0	ship's convoy
+護摩の灰;胡麻の蝿	ごまのはい;ごまのはえ=胡麻の蝿		0	0	thief posing as fellow traveller (traveler)
+護衛兵	ごえいへい		0	0	body guard; military escort
+護憲運動	ごけんうんどう		0	0	movement to defend the Constitution
+職人気質	しょくにんかたぎ;しょくにんきしつ		0	0	spirit of a true artisan; (a craftsman's) pride in one's work
+職印	しょくいん		0	0	official seal
+職名	しょくめい		0	0	official title; name of one's job
+職安	しょくあん		1	0	Public Employment Security Office
+職長	しょくちょう		0	0	foreman
+職制	しょくせい		1	0	office organization; office organisation|management; managerial post
+職員会議	しょくいんかいぎ		0	0	staff meeting
+職員録	しょくいんろく		0	0	list of personnel
+職能代表制	しょくのうだいひょうせい		0	0	vocational representation system
+職階	しょっかい		0	0	job ranking
+職階制	しょっかいせい		0	0	job ranking system
+職務給	しょくむきゅう		0	0	wages based on job evaluation
+職務質問	しょくむしつもん		1	0	police questioning
+職場結婚	しょくばけっこん		0	0	marriage between co-workers
+職場闘争	しょくばとうそう		0	0	labor unrest; labour unrest
+職業安定所	しょくぎょうあんていじょ		1	0	Public Employment Security Office
+職業的	しょくぎょうてき		0	0	professional
+職業軍人	しょくぎょうぐんじん		0	0	career soldier
+職業病	しょくぎょうびょう		1	0	occupational disease
+職業婦人	しょくぎょうふじん		0	0	career woman
+職業意識	しょくぎょういしき		1	0	professional sense
+立ち居;起ち居;立居;起居	たちい		0	0	movements; sitting and standing
+立ち居振る舞い;立ち居振舞い;立居振舞;立居振舞い;立居振る舞い;立ち居振舞;立ち居振る舞;起ち居振る舞い;起ち居振舞い;起居振舞	たちいふるまい		1	0	movements; behavior; behaviour; bearing
+まかり出る;罷り出る	まかりでる	1	0	0	to leave; to withdraw|to appear before; to present oneself
+まかり通る;罷り通る	まかりとおる	5	0	0	to go unpunished; to be tolerated; to be allowed; to be overlooked
+まかり越す;罷り越す	まかりこす	5	0	0	to go to; to visit; to call on
+まかり間違う;罷り間違う	まかりまちがう	5	0	0	to go wrong; to turn for the worse
+混然一体となる;渾然一体となる	こんぜんいったいとなる	5	0	0	to form a complete whole; to be joined together
+起こり;起り;起	おこり		1	0	source; origin; cause; beginning
+海岸伝い	かいがんづたい		0	0	along the coast
+海岸端	かいがんばた		0	0	seaside
+海景	かいけい		0	0	seascape
+海相	かいしょう		0	0	Navy Minister
+海水温	かいすいおん		0	0	seawater temperature
+海曹	かいそう		0	0	petty officer (navy)
+海賊王	かいぞくおう		0	0	pirate king
+海馬回	かいばかい		0	0	hippocampal gyrus
+海堡	かいほう		0	0	breakwater; coast battery
+郷俗	きょうぞく		0	0	village customs
+郷邑	きょうゆう		0	0	hamlet; village
+具申書	ぐしんしょ		0	0	full (detailed) report
+具体案	ぐたいあん		0	0	concrete proposal
+郷村	ごうそん		0	0	villages
+護衛を付ける	ごえいをつける	1	0	0	to provide (a person) with a bodyguard
+護身の術	ごしんのじゅつ		0	0	art of self-defense; art of self-defence
+執金鋼	しっこんごう		0	0	Diamond Holder (name of a Buddhist celestial being)
+職業別電話帳	しょくぎょうべつでんわちょう		0	0	classified telephone directory
+職探し	しょくさがし		0	0	job hunting; job searching
+職組	しょくそ		0	0	employees' union
+職に就く;職につく	しょくにつく	5	0	0	to take up employment
+職人体の男	しょくにんていのおとこ		0	0	man dressed like an artisan; man of workmanlike appearance
+職を探す	しょくをさがす	5	0	0	to hunt for a job; to seek employment
+職を退く	しょくをしりぞく	5	0	0	to resign from one's post
+遷客	せんかく		0	0	exiled person
+長足の進歩	ちょうそくのしんぽ		0	0	rapid progress (strides)
+長刀一枝	ちょうとういっし		0	0	one long sword
+長鳴き	ながなき		0	0	long crowing (warbling)
+荷を下ろす	にをおろす	5	0	0	to take a load off
+ひどい仕打ち;酷い仕打ち	ひどいしうち		0	0	cruel treatment; raw deal; kick in the pants
+諷誦	ふうじゅ;ふうしょう;ふじゅ		0	0	reciting
+罷り成らぬ;罷りならぬ	まかりならぬ		0	1	not be allowed; must not
+まかり間違えば;罷り間違えば	まかりまちがえば		0	0	if things go wrong; if the worst happens
+混ざり物	まざりもの		0	0	impurity
+混じり合う;交じり合う	まじりあう	5	0	0	to be mixed together; to be blended; to intermingle; to commingle
+迷惑をかける;迷惑を掛ける	めいわくをかける	1	0	0	to cause trouble (for someone); to annoy; to bother; to inconvenience
+混合器	こんごうき		0	0	(frequency) mixer|mixer (ingredients, etc.); blender
+海鞘;老海鼠	ほや;ホヤ		0	1	sea squirt; ascidian
+長距離依存	ちょうきょりいぞん		0	0	long-distance dependency (dependencies)
+プラトンの問題	プラトンのもんだい		0	0	Plato's problem
+	プラボトル		0	0	plastic bottle
+	プリクラ		0	0	photo booth that prints out cards and stickers of the resulting photograph, which are then traded among friends
+	プレスコ		0	0	prescoring (recording the music or sound effects before filming a scene)
+	プレゾンエイド		0	0	presentation aid
+	プログレ		0	0	progressive rock
+	プロマネ		0	0	project manager
+	プルトップ;プル・トップ		0	0	pull-top; pop-top; pop top; pull tab
+	プロショップ;プロ・ショップ		0	0	speciality shop; specialty shop; pro shop
+	プロスポーツ;プロ・スポーツ		0	0	professional sports
+長打コース	ちょうだコース		0	0	ball hit toward the gap between outfielders
+	プライマル		0	0	primal
+海外市場	かいがいしじょう		0	0	overseas (a foreign) market
+海外進出	かいがいしんしゅつ		0	0	advance (e.g. of Japanese exports) into overseas markets
+海外版	かいがいばん		0	0	overseas edition
+海軍基地	かいぐんきち		0	0	naval base
+海上輸送路	かいじょうゆそうろ		0	0	marine transportation routes
+海鼠板;なまこ板	なまこいた;なまこばん		0	0	corrugated iron sheet
+海賊船	かいぞくせん		0	0	pirate ship
+海難救助	かいなんきゅうじょ		0	0	sea rescue; air-sea rescue; ASR
+海洋物理学	かいようぶつりがく		0	0	physical oceanography
+海老フライ	えびフライ;エビフライ		0	1	fried prawns; fried shrimp
+護送船団	ごそうせんだん		0	0	(armed) convoy
+混乱状態	こんらんじょうたい		0	0	state of confusion
+執行部	しっこうぶ		5	0	(the) executive; administration; leadership
+執着心	しゅうちゃくしん		0	0	attachment (to); tenacity of purpose
+執務室	しつむしつ		0	0	office (e.g. the Oval Office)
+職業訓練	しょくぎょうくんれん		0	0	job (work) training (for the unskilled)
+職権乱用;職権濫用	しょっけんらんよう		0	0	abuse of authority; abuse of public office; misfeasance
+職場環境	しょくばかんきょう		0	0	one's work environment
+長距離電話	ちょうきょりでんわ		0	0	long-distance call; trunk call
+長距離飛行	ちょうきょりひこう		0	0	long(-range) flight
+長距離輸送	ちょうきょりゆそう		0	0	long-distance transportation (transport, haulage)
+長距離列車	ちょうきょりれっしゃ		0	0	long-distance train
+迷彩服	めいさいふく		0	0	camouflaged clothes
+荷為替手形	にがわせてがた		0	0	documentary draft; documentary bill
+海鼠腸	このわた		0	0	salted entrails of a sea cucumber; salted entrails of a trepang
+長の;永の	ながの		0	0	long; eternal
+長母音	ちょうぼいん		0	0	long vowel
+狷介	けんかい		0	0	obstinate; stubborn; headstrong; self-centred
+プラザ合意	プラザごうい		0	0	Plaza agreement (1985 agreement of G5 nations)
+プラント輸出	プラントゆしゅつ		0	0	export of manufacturing plant
+プログラム売買	プログラムばいばい		0	0	program trading; programme trading
+プール制	プールせい		0	0	pool system
+プール熱	プールねつ		0	0	pharyngoconjunctival fever
+プシバルスキー馬	プシバルスキーうま		0	0	Przewalski's horse
+プッシュプル増幅器	プッシュプルぞうふくき		0	0	push-pull amplifier
+プランク定数	プランクていすう		0	0	Planck's constant
+プリント合板	プリントごうはん		0	0	printed plywood
+プリント配線	プリントはいせん		0	0	printed circuit; printed wiring
+プルトニウム爆弾	プルトニウムばくだん		0	0	plutonium bomb
+プレート電流	プレートでんりゅう		0	0	plate current
+プレス加工	プレスかこう		0	0	presswork; press working; pressing; press forging
+プレハブ住宅	プレハブじゅうたく		0	0	prefabricated house
+プログラム学習	プログラムがくしゅう		0	0	programmed learning
+プログラム誘導	プログラムゆうどう		0	0	program guidance; programme guidance
+プロテスタント教会	プロテスタントきょうかい		0	0	Protestant Church
+プロトン磁力計	プロトンじりょくけい		0	0	proton magnetometer
+プロペラ水車	プロペラすいしゃ		0	0	propeller water turbine
+プロペラ船	プロペラせん		0	0	air propeller boat
+プロレタリア革命	プロレタリアかくめい		0	0	proletarian revolution
+プロレタリア国際主義	プロレタリアこくさいしゅぎ		0	0	proletarian internationalism
+プロレタリア独裁	プロレタリアどくさい		0	0	dictatorship of the proletariat
+荷が下りる	にがおりる	1	0	0	to feel relieved; to feel happy after having been relieved of a responsibility; to be relieved from a duty
+荷重	におも		0	0	heavy load|burden of responsibility; heavy duty
+荷渡指図書;荷渡し指図書	にわたしさしずしょ		0	0	delivery order
+荷抜き	にぬき		0	0	pilferage
+海の家	うみのいえ		0	0	beach hut; beachside clubhouse
+海の物とも山の物とも判らない	うみのものともやまのものともわからない	i	0	0	neither fish nor fowl; hard-to-predict
+海イグアナ	うみイグアナ;ウミイグアナ		0	1	marine iguana (Amblyrhynchus cristatus)
+海浦	かいほ		0	0	seaside
+海外旅行生命保険	かいがいりょこうせいめいほけん		0	0	overseas travel life insurance
+海岸気候	かいがんきこう		0	0	coastal climate; littoral climate
+海岸植物	かいがんしょくぶつ		0	0	beach plant
+海岸侵食;海岸浸食	かいがんしんしょく		0	0	coastal erosion
+海岸段丘	かいがんだんきゅう		0	0	coastal terrace
+海岸地形	かいがんちけい		0	0	coastal land form
+海岸平野	かいがんへいや		0	0	coastal plain
+海技免状	かいぎめんじょう		0	0	seamen's competency certificate
+海幸	うみさち		0	0	seafood; products of the sea; marine products; fruits of the sea
+海秋沙	うみあいさ		0	0	red-breasted merganser
+海上空港	かいじょうくうこう		0	0	seadrome
+海進	かいしん		0	0	coastline transgression
+海震	かいしん		0	0	seaquake
+海人酸	かいにんさん		0	0	kainic acid
+海成層	かいせいそう		0	0	marine deposit
+海跡湖	かいせきこ		0	0	lagoon
+海雪	かいせつ		0	0	marine snow
+海鮮料理	かいせんりょうり		0	0	cuisine with fresh seafoods
+海退	かいたい		0	0	coastline regression
+海台	かいだい		0	0	plateau
+海蜘蛛	うみぐも		0	0	sea spider
+海釣り;海釣	うみづり		0	0	sea fishing
+海底トンネル	かいていトンネル		0	0	undersea tunnel
+海底谷	かいていこく;かいていだに		0	0	submarine valley; submarine canyon
+海底炭田	かいていたんでん		0	0	submarine coal field
+海底地形	かいていちけい		0	0	submarine topography
+海底電線敷設船	かいていでんせんふせつせん		0	0	cable layer
+海鳩	うみばと;ウミバト		0	1	pigeon guillemot (Cepphus columba)
+海豹肢症;アザラシ肢症	あざらしししょう=海豹肢症;アザラシししょう=アザラシ肢症		0	0	phocomelia
+海浜植物	かいひんしょくぶつ		0	0	beach plant
+海泡石	かいほうせき		0	0	sepiolite; meerschaum
+海膨	かいぼう		0	0	rise
+海盆	かいぼん		0	0	ocean basin
+海綿状組織	かいめんじょうそしき		0	0	spongy tissue
+海面更正;海面校正	かいめんこうせい		0	0	reduction (of pressure) to mean sea level
+海面変動	かいめんへんどう		0	0	sea level change
+海洋プレート	かいようプレート		0	0	oceanic plate
+海洋リモートセンシング	かいようリモートセンシング		0	0	ocean remote sensing
+海洋温度差発電	かいようおんどさはつでん		0	0	ocean thermal energy conversion
+海洋監視衛星	かいようかんしえいせい		0	0	ocean surveillance satellite
+海洋観測	かいようかんそく		0	0	oceanographic observation
+海洋気象	かいようきしょう		0	0	oceanic climate
+海洋構造物	かいようこうぞうぶつ		0	0	offshore structure
+海洋自由	かいようじゆう		0	0	freedom of the sea
+海洋哨戒機	かいようしょうかいき		0	0	maritime patrol aircraft; MPA
+海洋生物地理区	かいようせいぶつちりく		0	0	marine biogeographic region
+海洋地質学	かいようちしつがく		0	0	submarine geology
+海洋調査船	かいようちょうさせん		0	0	ocean investigation ship
+海洋法	かいようほう		0	0	law of the sea; maritime law
+海洋牧場	かいようぼくじょう		0	0	marine ranch; marifarm
+海陸風	かいりくふう		0	0	land and sea breeze
+海老で鯛を釣る	えびでたいをつる	5	0	0	to throw in a shrimp and pull out a whale; to use a sprat to catch a mackerel; to get big returns on a small investment
+長電話	ながでんわ		0	0	long telephone conversation; being on the phone for a long time
+起票	きひょう		0	0	issue of a voucher
+	プレゼンツ		0	0	presence|presents
+	プレゼン		0	0	presentation
+職住	しょくじゅう		0	0	workplace and residence
+艷冶	えんや		0	0	charming; bewitching; coquettish
+	プソイドエフェドリン		0	0	pseudoephidrene
+	プライマリーバランス;プライマリー・バランス		0	0	primary balance; PB
+	プリペイドカード;プリペイド・カード		0	0	prepaid card
+	プロキシサーバー;プロキシサーバ;プロキシーサーバー;プロクシサーバ;プロキシ・サーバー;プロキシ・サーバ;プロキシー・サーバー;プロクシ・サーバ		0	0	proxy server
+	プロゲスチン		0	0	progestin
+プロテアーゼ阻害剤	プロテアーゼそがいざい		0	0	protease inhibitor
+	プロデビュー;プロ・デビュー		0	0	professional debut
+	プロバイダー;プロバイダ		0	0	Internet service provider; ISP
+	プロバスケットボールリーグ;プロ・バスケットボール・リーグ		0	0	professional basketball league
+海外直接投資	かいがいちょくせつとうし		0	0	foreign direct investment; FDI; direct overseas investment
+海外投資家	かいがいとうしか		0	0	overseas investor
+海軍特殊部隊	かいぐんとくしゅぶたい		0	0	SEAL (US)
+海馬状隆起	かいばじょうりゅうき		0	0	hippocampus
+海兵遠征軍	かいへいえんせいいくさ		0	0	Marine Expeditionary Force (US)
+海洋警察	かいようけいさつ		0	0	maritime police
+起業家精神	きぎょうかせいしん		0	0	entrepreneurial spirit
+混合酸化物燃料	こんごうさんかぶつねんりょう		0	0	mixed plutonium and uranium oxides fuel; MOX
+混合燃料	こんごうねんりょう		0	0	blended fuel
+執行役員	しっこうやくいん		0	0	operating officer; company executive
+長期信用銀行	ちょうきしんようぎんこう		0	0	long-term credit bank; LTCB
+長期低利貸付	ちょうきていりかしつけ		0	0	soft loan
+長距離電話会社	ちょうきょりでんわがいしゃ		0	0	long-distance telephone company
+長巻	ながまき		0	0	sword with a very long grip
+長柄刀	ながえがたな		0	0	long, two-handed sword
+長太刀;長剣	ながだち		0	0	ancient longsword
+薙刀術;長刀術	なぎなたじゅつ		0	0	art of using a naginata
+	プレ		0	0	pre-
+プレ印刷用紙	プレいんさつようし		0	0	pre-printed forms
+海の藻屑;海の藻くず	うみのもくず		0	0	watery grave (metaphor)
+	プエルトリコ;プエルト・リコ		0	0	Puerto Rico
+永らえる;長らえる;存える	ながらえる	1	0	0	to have a long life; to live a long time
+具する;倶する	ぐする	s	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+捷い;敏捷い	はしっこい;はしこい	i	0	1	smart; clever|agile; nimble; quick
+	ぷんと		0	0	crossly; angrily|strongly smelling; reeking
+海地	ハイチ		0	1	Haiti
+長たらしい;長ったらしい	ながたらしい=長たらしい;ながったらしい=長ったらしい	i	0	0	tedious; lengthy; overlong; long-winded
+長期間	ちょうきかん		0	0	long period (of time)
+長年の夢	ながねんのゆめ		0	0	long-cherished dream
+襷;繦;手繦	たすき		0	0	cord used to tuck up the sleeves of a kimono|sash (worn across chest, e.g. by election candidate or relay runners)|wrapper band on books, CDs, etc.
+	ぷにぷに;プニプニ		0	0	squishy; springy; bouncy
+長尺	ちょうじゃく;ちょうしゃく		0	0	long (esp. of photographic film); lengthy
+	プテラノドン		0	0	Pteranodon
+	プレシオザウルス		0	0	Plesiosaurus
+職位	しょくい		0	0	employment position or rank
+起震車	きしんしゃ		0	0	earthquake simulation vehicle
+	プロポーショナルコントロールシステム		0	0	proportional control system
+	プロポ		0	0	transmitter for radio-controlled toys, etc.
+プトレマイオス星座	プトレマイオスせいざ		0	0	Ptolemaic constellations
+髷結い	まげゆい		0	0	hairdressing of a wrestler's top-knot
+	プレゼンス		0	0	presence
+長虫	ながむし		0	0	snake
+	プリペイド;プリペード		0	0	prepaid (phone, card, etc.)
+	プリザーブドフラワー;プリザーブド・フラワー		0	0	preserved flower
+	プリザーブド		0	0	preserved (e.g. flower)
+職人根性	しょくにんこんじょう		0	0	spirit of true craftsman; (craftsman's) pride in his work
+海内無双	かいだいむそう		0	0	unparalleled in the whole country
+起居動作	ききょどうさ		0	0	behavior; bearing; demeanor; one's daily life
+長身痩躯	ちょうしんそうく		0	0	tall and lean figure
+迷惑千万	めいわくせんばん		0	0	great nuisance; extremely annoying; quite embarrassing
+狷介固陋	けんかいころう		0	0	stubbornly sticking to old ways; narrow-mindedly rejecting other people's views
+狷介不羈	けんかいふき		0	0	stubbornly sticking to one's own convictions; being stubbornly independent
+起き出す	おきだす	5	0	0	to get out of bed; to show a leg
+式神;識神;職神	しきがみ		0	0	form of magic or divination (e.g. animating objects to act as the sorcerer's agent)
+長いこと;長い事;永いこと;永い事	ながいこと		0	0	for a long time
+酷がある;濃がある	こくがある;コクがある	5	0	1	to be full-bodied (e.g. wine, sake); to be rich; to be robust (in flavor); to be full-flavored
+酷のある;濃のある	こくのある;コクのある		0	1	full-bodied (e.g. wine, sake); rich; robust (flavor); full-flavored
+海底撈月	かいていろうげつ		0	0	totally useless (fruitless) effort; wasting time on an impossible task (like trying to scoop up a reflected moon from the bottom of the sea)
+起居挙動	ききょきょどう		0	0	behavior; bearing; deportment; manners
+狷介孤高	けんかいここう		0	0	stubborn and aloof
+酷寒猛暑	こっかんもうしょ		0	0	bitter cold and fierce heat
+混雑具合	こんざつぐあい		0	0	the state (degree) of congestion; how bad traffic jams are
+混迷状態	こんめいじょうたい		0	0	chaotic state; turmoil; disarray; labyrinth
+執務心得	しつむこころえ		0	0	guide to office routine; guide to the performance of official duties
+職住一体	しょくじゅういったい		0	0	having one's workplace at home; living and working at the same location (independent farmers, home workers, storekeepers, etc.)
+職住近接	しょくじゅうきんせつ		0	0	having one's workplace near one's home
+職務尋問	しょくむじんもん		0	0	ex-officio questioning; police questioning (of a suspicious person); a police checkup
+職務怠慢	しょくむたいまん		0	0	neglect (dereliction) of duty; negligence
+長講一席	ちょうこういっせき		0	0	(make) a long talk (discourse, lecture)
+長尺映画	ちょうじゃくえいが		0	0	long film (movie)
+長者番付;長者番付け	ちょうじゃばんづけ		0	0	list of the richest people; billionaires list
+長汀曲浦	ちょうていきょくほ		0	0	long stretch of winding beach
+長居無用	ながいむよう		0	0	There's no point in staying (here) any longer; There's no point in prolonging a (the) visit; There's no point in extending one's stay
+迷惑至極	めいわくしごく		0	0	great nuisance; extremely annoying; quite embarrassing
+迷惑メール	めいわくメール		0	0	spam; unsolicited email
+長ねぎ;長葱	ながねぎ		0	0	scallion; shallot; green onion; spring onion
+	プルサーマル		0	0	plutonium-thermal (type of nuclear reactor)
+職質	しょくしつ		0	0	questioning (e.g. by police)
+長ける;闌ける	たける	1	0	0	to excel at; to be proficient at|to grow old|to ripen|to rise high (e.g. the sun)
+プーアル茶;普アル茶;普洱茶	プーアルちゃ		0	0	Pu'er tea; Pu-erh tea
+長い目	ながいめ		0	0	long-term view
+敷居が高い	しきいがたかい	i	0	0	having a high threshold (for entry); difficult to approach; feeling awkward to go to (of someone's home)
+迷訳	めいやく		0	0	confused translation; puzzling translation
+	プトマイン		0	0	ptomaine
+長角牛	ちょうかくぎゅう		0	0	longhorn; long-horned cattle
+	プロダクションシステム;プロダクション・システム		0	0	production system
+長じる	ちょうじる	1	0	0	to grow; to grow up|to be good at; to excel in
+迷迭香	まんねんろう;マンネンロウ		0	1	rosemary
+郷に入らば郷に従え	ごうにいらばごうにしたがえ		0	0	When in Rome, do as the Romans do
+	プチフール;プチ・フール		0	0	petit four
+起こし;起し;興し	おこし		0	0	development; revitalization|standing (something) up|waking up|tilling a rice field|drawing a card from the draw pile
+	プレーリードッグ;プレーリー・ドッグ		0	0	prairie dog (Cynomys sp.)
+	プチトマト;プチ・トマト		0	0	cherry tomato
+長徳	ちょうとく		0	0	Chōtoku era (995.2.22-999.1.13)
+長保	ちょうほう		0	0	Chōhō era (999.1.13-1004.7.20)
+長和	ちょうわ		0	0	Chōwa era (1012.12.25-1017.4.23)
+長元	ちょうげん		0	0	Chōgen era (1028.7.25-1037.4.21)
+長暦	ちょうりゃく		0	0	Chōryaku era (1037.4.21-1040.11.10)
+長治	ちょうじ		0	0	Chōji era (1104.2.10-1106.4.9)
+長承	ちょうしょう		0	0	Chōshō era (1132.8.11-1135.4.27)
+長寛	ちょうかん		0	0	Chōkan era (1163.3.29-1165.6.5)
+長禄	ちょうろく		0	0	Chōroku era (1457.9.28-1460.12.21)
+長享	ちょうきょう		0	0	Chōkyō era (1487.7.20-1489.8.21)
+長槍	ながやり		0	0	long spear; pike
+諷詠	ふうえい		0	0	poetic composition
+海外移住者	かいがいいじゅうしゃ		0	0	immigrant; emigrant
+	ぷいと;ぷいっと		0	0	suddenly in a bad mood; in a huff|abruptly; suddenly; unexpectedly
+郷土博物館	きょうどはくぶつかん		0	0	folk museum
+長篠の戦い	ながしののたたかい		0	0	Battle of Nagashino
+プラズマ発光分光法	プラズマはっこうぶんこうほう		0	0	plasma emission spectrography
+混合薬	こんごうやく		0	0	drug combination; drug cocktail
+海外在留邦人	かいがいざいりゅうほうじん		0	0	Japanese living overseas
+酷薄無情	こくはくむじょう		0	0	cold-hearted; merciless; ruthless
+拷問等禁止条約	ごうもんとうきんしじょうやく		0	0	Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment
+	プロレスラー;プロ・レスラー		0	0	pro wrestler
+号口	ごうぐち		0	0	regular production; present model
+具格	ぐかく		0	0	instrumental (case)
+水雲;藻付;海蘊;海雲	もずく;モズク		0	1	mozuku (Cladosiphon okamuranus and Sphaerotrichia divaricata, types of edible seaweed)
+	プクイチ;プクいち		0	0	one hit; one drink; one toke
+長ズボン	ながズボン		0	0	long (i.e. full-length) pants (as opposed to shorts)
+郷鎮企業	ごうちんきぎょう		0	0	township and village enterprises (in China); TVE
+プチ切れ	プチぎれ;プチきれ;プチギレ;プチキレ		0	0	getting irked; getting slightly ticked off
+海パン	かいパン		0	0	trunks; shorts (e.g. seaside use)
+長熨斗	ながのし		0	0	stretched dried abalone (used as a betrothal gift)
+	プリオン		0	0	prion
+	プロジェリア		0	0	progeria (disease characterized by symptoms suggestive of premature aging)
+長方向	ちょうほうこう		0	0	longitudinal direction
+プライバシー保護	プライバシーほご		0	0	privacy protection
+海綿状	かいめんじょう		0	0	spongiform; spongelike; spongy
+プリン体	プリンたい		0	0	purine body; purine
+プリン塩基	プリンえんき		0	0	purine base
+プロスペクト理論	プロスペクトりろん		0	0	prospect theory
+長期記憶	ちょうききおく		0	0	long-term memory
+海外活動	かいがいかつどう		0	0	overseas activities
+荷が重い	にがおもい	i	0	0	to have a lot on one's shoulders; to bear a lot of responsibility
+海洋学者	かいようがくしゃ		0	0	oceanographer
+長打率	ちょうだりつ		0	0	slugging percentage
+惨たらしい;酷たらしい	むごたらしい	i	0	1	incredibly brutal; gory; gruesome
+起業家	きぎょうか		0	0	entrepreneur; person who starts a new business
+襷反り	たすきぞり		0	0	reverse backwards body drop
+海洋生物学	かいようせいぶつがく		0	0	marine biology
+海外出張	かいがいしゅっちょう		3	0	overseas business trip
+長篇小説;長編小説	ちょうへんしょうせつ		0	0	full-length novel
+	プレカット		0	0	pre-cut (e.g. of timber before taken to building site)
+海賊旗	かいぞくき		0	0	pirate flag; black flag; Jolly Roger
+郷	きょう		0	0	hometown|rural township (of China)
+混炭	こんたん		0	0	coal blending; coal mixing
+海浜公園	かいひんこうえん		0	0	beachfront park; park by the sea
+海葱	うみねぎ		0	0	white squill (Urginea maritima); sea onion
+具象名詞	ぐしょうめいし		0	0	concrete noun
+海自	かいじ		0	0	Maritime Self-Defense Force
+海鰻	うみうなぎ		0	0	eel-like sea creature (i.e. saltwater eels, sea snakes, etc.)
+長黄金蜘蛛	ながこがねぐも		0	1	wasp spider (Argiope bruennichi)
+	プラウ		0	0	plough; plow
+迷い箸	まよいばし		0	0	hovering one's chopsticks back and forth over side dishes, when trying to choose which one to take (a breach of etiquette)
+海綿体	かいめんたい		0	0	body of (genital) erectile tissue (incl. corpus cavernosum and corpus spongiosum)
+	プリンキピア		0	0	Philosophiae Naturalis Principia Mathematica (physical science treatise by Sir Isaac Newton, 1687)
+海烏;海鴉	うみがらす;ウミガラス		0	1	common murre; common guillemot (Uria aalge)
+	プロトケラトプス		0	0	protoceratops
+	プリンシパル		0	0	principal
+遷移元素	せんいげんそ		0	0	transition element; transition metal
+雷酸水銀	らいさんすいぎん		0	0	mercury fulminate
+雷汞;雷こう	らいこう		0	0	mercury fulminate
+長元坊	ちょうげんぼう;チョウゲンボウ		0	1	common kestrel (Falco tinnunculus)
+	プレーンテキスト;プレーン・テキスト		0	0	plain text
+	プラスチド		0	0	plastid
+Ψ;ψ	プサイ;プシー		0	0	psi
+混ずる	こんずる	1	0	0	to be mixed in with; to blend with
+混じる	こんじる	1	0	0	to be mixed in with; to blend with
+長襦袢;長ジバン;長ジュバン	ながじゅばん=長襦袢;ながじばん=長襦袢;ながジバン=長ジバン;ながジュバン=長ジュバン		0	0	long, kimono-like garment, made of light fabric and worn under the kimono; under-kimono
+	プロシュート;プロシュット		0	0	prosciutto (Italian ham)
+	プルコギ		0	0	bulgogi (Korean dish of grilled beef)
+	プロマイド		0	0	Promide (product name for bromides released by Marubell); bromide (publicity photograph of a movie star, entertainer, etc.)
+	プロラクチン		0	0	prolactin
+山の芋;薯蕷;藷蕷	やまのいも=山の芋,薯蕷;しょよ=薯蕷,藷蕷;じょよ=薯蕷,藷蕷;じょうよ=薯蕷,藷蕷;ヤマノイモ		0	1	Japanese yam (Dioscorea japonica)
+	プロテアーゼ		0	0	protease
+海星;人手;海盤車	ひとで;ヒトデ		0	1	starfish; sea star; asteroid; any echinoderm of the class Asteroidea|northern Pacific seastar (Asterias amurensis)
+長押し	ながおし		0	0	long press (of a button)
+長鼻類	ちょうびるい		0	0	proboscideans; proboscidians
+	プラマイ		0	0	plus-minus
+海葡萄;海ぶどう;うみ葡萄	うみぶどう		0	0	sea grapes (Caulerpa lentillifera)
+擬螳螂;蟷螂擬	かまきりもどき;カマキリモドキ		0	1	mantidfly (any insect of the family Mantispidae)
+	プレースメント		0	0	placement
+長寿命	ちょうじゅみょう		0	0	long operating life; long service life; long life
+	プチッ;プチっ		0	0	with a snap; with a click (beep)|shortly; briefly; small
+荷解き;荷ほどき	にほどき		0	0	unpacking (esp. after moving house)
+	プロジェクトリーダー;プロジェクト・リーダー		0	0	project leader
+	プロテイナーゼ		0	0	proteinase
+海綿質	かいめんしつ		0	0	spongin
+海綿鉄	かいめんてつ		0	0	sponge iron
+護摩壇	ごまだん		0	0	homa-mandala (fire altar)
+	プリムラ		0	0	primula (any flower of genus Primula, which includes primroses, cowslips and cyclamens)
+	プリムローズ		0	0	primrose
+	プールサイド		0	0	poolside
+職務経歴書	しょくむけいれきしょ		0	0	resume showing career and job history; curriculum vitae
+	プレイリスト		3	0	playlist
+混合ワクチン	こんごうワクチン		0	0	combination vaccine; combined vaccine; mixed vaccine
+壺;壷	こ		0	0	hu (ancient Chinese vessel shaped like a vase, usually used to store alcohol)
+	プロバレエダンサー;プロ・バレエ・ダンサー		0	0	professional ballet dancer
+海老殻苺	えびがらいちご;エビガライチゴ		0	1	Japanese wineberry (Rubus phoenicolasius); wine raspberry; wineberry
+海事裁判所	かいじさいばんしょ		0	0	admiralty court
+	プレーイングマネージャー;プレーイング・マネージャー		0	0	playing manager (player-manager of a sports team)
+	プレーヤーピアノ;プレーヤー・ピアノ		0	0	player piano
+長机	ながづくえ		0	0	long desk; long table
+職務経験	しょくむけいけん		0	0	work experience
+迷惑電話	めいわくでんわ		0	0	nuisance phone call; spam phone call
+長球	ちょうきゅう		0	0	prolate spheroid
+	プレジャー;プレジャ		0	0	pleasure
+プランクの量子仮説	プランクのりょうしかせつ		0	0	Planck's quantum hypothesis
+諷歌	そえうた		0	0	allegorical form (of waka)
+	プレッツェル		0	0	pretzel
+プロレタリア文学	プロレタリアぶんがく		0	0	proletarian literature
+	プルシャン		0	0	Prussian
+遷音速	せんおんそく		0	0	transonic speed
+海鵜	うみう;ウミウ		0	1	Japanese cormorant (Phalacrocorax capillatus); Temminck's cormorant
+	ぷっと		0	0	puffing motion (when blowing, spitting, etc.)|pouting (with displeasure)
+海氷	かいひょう		0	0	sea ice
+	プラントオパール;プラント・オパール		0	0	plant opal (opal phytolith)
+壷黴;壺黴	つぼかび;ツボカビ		0	1	chytrid (any simple, algaelike fungi of order Chytridiales)
+護教論	ごきょうろん		0	0	apologetics
+混ぜこぜ	まぜこぜ		0	1	jumble (of two or several things); mix
+	プレブス		0	0	plebs (ancient Roman commonalty)
+敷居の高い	しきいのたかい		0	0	having a high threshold (for entry); difficult to approach; feeling awkward to go to (of someone's home)
+吊虻;釣虻;長吻虻	つりあぶ;ツリアブ		0	1	bee fly (any insect of family Bombyliidae)
+	プッシュバント;プッシュ・バント		0	0	push bunt
+遷宮祭	せんぐうさい		0	0	transfer ceremony (wherein a shrine's sacred object is moved from one building to another)
+襷星;翼宿	たすきぼし		0	0	Chinese "Wings" constellation (one of the 28 mansions)
+プレアデス星団;プレヤデス星団	プレアデスせいだん=プレアデス星団;プレヤデスせいだん=プレヤデス星団		0	0	Pleiades star cluster
+	プレオープン		0	0	pre-opening (party or showing)
+	プロフ		0	0	profile
+	プロサッカー;プロ・サッカー		0	0	professional soccer
+官;司;寮;首;長	つかさ		0	0	chief; head|(Yaeyama Islands in Okinawa) person (usually a woman) whose duty it is to officiate at religions ceremonies
+職	しき		0	0	agency (government department between a ministry and a bureau under the ritsuryo system)
+	プッツン;ぷっつん		0	0	going crazy; losing one's temper; snapping|sound of a stretched string snapping
+プッツン女優	プッツンじょゆう		0	0	actress that frequently does bizarre things
+プラス思考	プラスしこう		0	0	positive thinking
+海雀	うみすずめ;ウミスズメ		0	1	murrelet (esp. the ancient murrelet, Synthliboramphus antiquus)|roundbelly cowfish (Lactoria diaphana)
+海を渡る	うみをわたる	5	0	0	to cross the ocean (i.e. to go to or come from overseas)
+郷里制	ごうりせい		0	0	township-neighbourhood system (redefining the province-district-neighbourhood system, establishing 50-home townships of 2-3 neighbourhoods each; 715-740 CE)
+プラズモン共鳴	プラズモンきょうめい		0	0	plasmon resonance
+	プラズモン		0	0	plasmon (quasiparticle resulting from the quantization of plasma oscillations)
+長きに渡る;長きにわたる;長きに亘る	ながきにわたる	5	0	0	long (time); longstanding; for a long time
+	プルシアンブルー;プルシャンブルー;プルシャン・ブルー		0	0	Prussian blue
+プール開き	プールびらき		0	0	opening of a pool (e.g. for the summer season)
+海老蟹;蝦蟹	えびがに;エビガニ		0	1	crayfish (esp. red swamp crayfish, Procambarus clarkii)
+長銀	ちょうぎん		0	0	long-term credit bank; LTCB
+郷	ごう		0	0	countryside; country|50-home township (comprised of 2-3 neighbourhoods)
+海の日	うみのひ		0	0	Marine Day (national holiday; 3rd Monday of July)
+苫;篷	とま		0	0	woven mat (of sedge, hay, etc.)
+	プラムプディング;プラム・プディング		0	0	Christmas pudding; plum pudding
+	プラナリア		0	0	planarian (any flatworm of family Planaria)
+	プルアップ;プル・アップ		0	0	pull-up (exercise); chin-up|pull-up (e.g. resistor); hauling up; pulling up|stopping; pulling up (a vehicle)|pulling up (an aircraft); increasing altitude
+プルアップ抵抗	プルアップていこう		0	0	pull-up resistor
+執金剛神	しゅこんごうじん;しゅうこんごうじん;しっこんごうじん		0	0	Vajradhara (vajra-wielding gods)
+	プッシュテクノロジー;プッシュ・テクノロジー		0	0	push technology
+プッシュ技術	プッシュぎじゅつ		0	0	push technology
+	プライオリティキューシステム		0	0	priority queue system
+プライバシ保護	プライバシほご		0	0	privacy protection
+プライベートＩＰアドレス	プライベートアイピーアドレス		0	0	private IP address
+	プライベートアドレス;プライベート・アドレス		0	0	private address
+プライマリＤＮＳサーバ	プライマリディーエンエスサーバ		0	0	primary DNS server
+	プライマリキャッシュ;プライマリ・キャッシュ		0	0	primary cache
+	プライマリサイト;プライマリ・サイト		0	0	primary site
+	プライマリディスク;プライマリ・ディスク		0	0	primary disk
+	プライマリマスタ;プライマリ・マスタ		0	0	primary master
+	プライマリリング;プライマリ・リング		0	0	primary ring
+プラグ＆プレー	プラグアンドプレー		0	0	plug and play
+	プラグアンドプレイ;プラグ・アンド・プレイ		0	0	plug and play
+プラグアンドプレイＢＩＯＳ	プラグアンドプレイバイオス		0	0	plug and play BIOS
+	プラグイン		0	0	plug-in (software); plugin
+プラグ互換	プラグごかん		0	0	plug-compatible
+プラスチック光ファイバ	プラスチックひかりファイバ		0	0	plastic optical fiber
+	プラズマディスプレイパネル;プラズマ・ディスプレイ・パネル		0	0	plasma display panel; PDP
+	プラズマパネル;プラズマ・パネル		0	0	plasma panel; gas panel
+	プラター;プラッター;プラタ;プラッタ		0	0	platter
+プラットフォーム特有	プラットフォームとくゆう		0	0	platform specific
+	プラテン		0	0	platen
+	プリアンブル		0	0	preamble
+	プリインストール;プレインストール		0	0	preinstallation; preloading
+	プリインストールソフトウェア;プリインストール・ソフトウェア		0	0	preinstalled software
+	プリエンプティブ		0	0	preemptive
+	プリエンプティブなマルチタスク		0	0	preemptive multitasking
+	プリエンプティブマルチタスク;プリエンプティブ・マルチタスク		0	0	preemptive multitasking
+プリエンプティブ式のマルチタスキング	プリエンプティブしきのマルチタスキング		0	0	preemptive multitasking
+プリセット値	プリセットち		0	0	preset value
+	プリチャージ		0	0	precharge
+	プリフェッチ		0	0	prefetch
+	プリベータ		0	0	pre-beta
+	プリペイドテレフォンカード;プリペイド・テレフォン・カード		0	0	prepaid telephone card
+	プリンタウィンドウ;プリンタ・ウィンドウ		0	0	printer window
+	プリンタエンジン;プリンタ・エンジン		0	0	printer engine
+	プリンタケーブル;プリンタ・ケーブル		0	0	printer cable
+	プリンタコネクタ;プリンタ・コネクタ		0	0	printer connector
+	プリンタセッション;プリンタ・セッション		0	0	printer session
+	プリンタドライバ;プリンタ・ドライバ		0	0	printer driver
+	プリンタバッファ;プリンタ・バッファ		0	0	printer buffer
+	プリンタフォント;プリンタ・フォント		0	0	printer font
+	プリンタポート;プリンタ・ポート		0	0	printer port
+プリンタ指定	プリンタしてい		0	0	printer designation
+プリンタ制御コード	プリンタせいぎょコード		0	0	printer control code
+	プリントキュー;プリント・キュー		0	0	print queue
+	プリントサーバー;プリント・サーバー		0	0	print server
+	プリントスプーラ;プリント・スプーラ		0	0	print spooler
+	プリントスプール;プリント・スプール		0	0	print spooling
+	プリントスルー;プリント・スルー		0	0	print through
+	プリントプレビュー;プリント・プレビュー		0	0	print preview
+	プリントプロセッサ;プリント・プロセッサ		0	0	print processor
+	プリントマネージャ;プリント・マネージャ		0	0	Print Manager
+プリント回路	プリントかいろ		0	0	printed circuit
+プリント配線盤	プリントはいせんばん		0	0	printed circuit board
+プリント板	プリントばん		0	0	printed circuit board; PC board; PCB
+	プルアップメニュー;プルアップ・メニュー		0	0	pull-up menu
+	プルダウンメニュー;プルダウン・メニュー		0	0	pulldown menu
+プレーンテキスト版	プレーンテキストはん		0	0	plain text version
+	プレシャットダウン		0	0	preshutdown
+	プレシャットダウンタイムアウト		0	0	preshutdown time-out
+	プレゼンテーションコンテキスト;プレゼンテーション・コンテキスト		0	0	presentation context
+プレゼンテーションコンテキスト識別	プレゼンテーションコンテキストしきべつ		0	0	presentation context identification
+プレゼンテーションコンテキスト識別子	プレゼンテーションコンテキストしきべつし		0	0	presentation context identifier
+	プレゼンテーションソフト;プレゼンテーション・ソフト		0	0	presentation software
+	プレゼンテーションソフトウェア;プレゼンテーション・ソフトウェア		0	0	presentation software
+プレゼンテーションデータ値	プレゼンテーションデータち		0	0	presentation data value
+	プレゼンテーションマネージャ;プレゼンテーション・マネージャ		0	0	presentation manager; PM
+プレゼンテーション層	プレゼンテーションそう		0	0	presentation layer
+	プレップ		0	0	PReP
+	プレビューリリース;プレビュー・リリース		0	0	preview release
+	プレフィックス		0	0	prefix
+プレフィックス形シフトキー	プレフィックスがたシフトキー		0	0	prefix-type shift key
+プレフィックス表記法	プレフィックスひょうきほう		0	0	prefix notation; Polish notation; parenthesis-free notation; Lukasiewicz notation
+	プレマスタリング		0	0	premastering
+	プロアクティブ		0	0	ProActive
+	プロアクティブキャッシュ;プロアクティブ・キャッシュ		0	0	proactive caching
+	プログラマブル		0	0	programmable
+	プログラミングインターフェイス;プログラミング・インターフェイス		0	0	programming interface
+	プログラミングシステム;プログラミング・システム		0	0	programming system
+プログラミング可能	プログラミングかのう		0	0	programmable
+プログラミング環境	プログラミングかんきょう		0	0	programming environment
+プログラミング言語	プログラミングげんご		0	0	programming language
+プログラムＩＯ	プログラムアイオー		0	0	Programmed Input-Output
+	プログラムエリア;プログラム・エリア		0	0	program area
+	プログラムカウンタ;プログラム・カウンタ		0	0	program counter
+	プログラムデータ;プログラム・データ		0	0	program data
+	プログラムファンクションキー;プログラム・ファンクション・キー		0	0	program function key; PF key
+	プログラムマネージャ;プログラム・マネージャ		0	0	program manager
+	プログラムライブラリ;プログラム・ライブラリ		0	0	program library
+	プログラムレジスタ;プログラム・レジスタ		0	0	instruction address register; program register; instruction pointer register
+プログラム依存形障害	プログラムいぞんがたしょうがい		0	0	program-sensitive fault
+プログラム可能	プログラムかのう		0	0	programmable
+プログラム可能読取り専用記憶装置	プログラムかのうよみとりせんようきおくそうち		0	0	programmable read-only memory; PROM
+プログラム固定式計算器	プログラムこていしきけいさんき		0	0	nonprogrammable calculator
+プログラム仕様	プログラムしよう		0	0	program specification
+プログラム試験時間	プログラムしけんじかん		0	0	program test time
+プログラム式計算器	プログラムしきけいさんき		0	0	programmable calculator
+プログラム実動時間	プログラムじつどうじかん		0	0	program production time
+プログラム終わり見出し	プログラムおわりみだし		0	0	end program header
+プログラム状態語	プログラムじょうたいご		0	0	program status word; PSW
+プログラム単位	プログラムたんい		0	0	module; program unit
+プログラム保守マニュアル	プログラムほしゅマニュアル		0	0	program maintenance manual
+プログラム保守説明書	プログラムほしゅせつめいしょ		0	0	program maintenance manual
+プログラム名	プログラムめい		0	0	program-name
+プログラム名記述項	プログラムめいきじゅつこう		0	0	program identification entry
+プログレッシブＪＰＥＧ	プログレッシブジェーペッグ		0	0	progressive Joint Photographic Expert Group
+	プロジェクトグループ;プロジェクト・グループ		0	0	project group
+	プロジェクトタイプ;プロジェクト・タイプ		0	0	project type
+	プロジェクトタスク;プロジェクト・タスク		0	0	project tasks
+	プロジェクトデザイナ;プロジェクト・デザイナ		0	0	project designer
+	プロジェクトファイル;プロジェクト・ファイル		0	0	project file
+プロジェクト管理	プロジェクトかんり		0	0	project management
+プロジェクト管理ソフト	プロジェクトかんりソフト		0	0	project management software
+プロジェクト計画	プロジェクトけいかく		0	0	project planning
+プロジェクト仕様書	プロジェクトしようしょ		0	0	project specification
+プロジェクト制御	プロジェクトせいぎょ		0	0	project control
+プロジェクト統制	プロジェクトとうせい		0	0	project control
+プロジェクト立案	プロジェクトりつあん		0	0	project planning
+プロセスＩＤ	プロセスアイディー		0	0	process ID
+プロセスの生存期間	プロセスのせいぞんきかん		0	0	process lifetime
+	プロセスアカウンティング;プロセス・アカウンティング		0	0	process accounting
+	プロセスインタフェースシステム;プロセス・インタフェース・システム		0	0	process interface system
+	プロセスカラー;プロセス・カラー		0	0	process color
+	プロセスグループ;プロセス・グループ		0	0	process group
+プロセスグループＩＤ	プロセスグループアイディー		0	0	process group ID
+	プロセスグループリーダ;プロセス・グループ・リーダ		0	0	process group leader
+プロセス割込み信号	プロセスわりこみしんごう		0	0	process interrupt signal
+プロセス間通信	プロセスかんつうしん		0	0	InterProcess Communication
+プロセス制御装置	プロセスせいぎょそうち		0	0	process control equipment
+プロセス番号	プロセスばんごう		0	0	process number
+	プロセッサカード;プロセッサ・カード		0	0	processor card
+	プロセッサバウンド;プロセッサ・バウンド		0	0	processor bound
+	プロセッサバス;プロセッサ・バス		0	0	processor bus
+	プロセッサボード;プロセッサ・ボード		0	0	processor board
+	プロダクションルール;プロダクション・ルール		0	0	production rule
+	プロッタフォント;プロッタ・フォント		0	0	plotter font
+プロッタ増分量	プロッタぞうぶんりょう		0	0	plotter step size
+	プロッティングヘッド;プロッティング・ヘッド		0	0	plotting head
+	プロットエリア;プロット・エリア		0	0	plot area
+プロテクティブＭＢＲ	プロテクティブエムビーアー		0	0	protective MBR
+	プロテクトメモリー;プロテクト・メモリー		0	0	protected memory
+	プロテクトモード;プロテクト・モード		0	0	protected mode
+	プロディジー		0	0	Prodigy
+	プロトコルアナライザ;プロトコル・アナライザ		0	0	protocol analyzer
+	プロトコルスイート;プロトコル・スイート		0	0	protocol suite
+	プロトコルスタック;プロトコル・スタック		0	0	protocol stack
+プロトコルデータ単位	プロトコルデータたんい		0	0	PDU; Protocol Data Unit
+プロトコル階層	プロトコルかいそう		0	0	protocol hierarchy
+プロトコル機械	プロトコルきかい		0	0	Protocol Machine; PM
+プロトコル群	プロトコルぐん		0	0	protocol suite; protocol set
+プロトコル誤り	プロトコルあやまり		0	0	protocol error
+プロトコル実装適合性宣言	プロトコルじっそうてきごうせいせんげん		0	0	protocol implementation conformance statement; PICS
+プロトコル適合性試験報告書	プロトコルてきごうせいしけんほうこくしょ		0	0	protocol conformance test report; PCTR
+プロトコル変換	プロトコルへんかん		0	0	protocol conversion
+	プロトタイプシステム;プロトタイプ・システム		0	0	prototype system
+	プロパティエディタ;プロパティ・エディタ		0	0	property editor
+	プロパティキャッシュ;プロパティ・キャッシュ		0	0	property cache
+	プロパティセット;プロパティ・セット		0	0	property set
+	プロパティバッグ;プロパティ・バッグ		0	0	property bag
+	プロパティマッピング;プロパティ・マッピング		0	0	property mapping
+	プロビジョニング;プロビショニング		0	0	provisioning
+	プロファイル		0	0	profile
+	プロファイルエディタ;プロファイル・エディタ;プロ・ファイル・エディタ		0	0	profile editor
+	プロファイルチケット;プロファイル・チケット		0	0	profile ticket
+	プロファイルプロパティ;プロファイル・プロパティ		0	0	profile property
+	プロフェショナル		0	0	professional
+	プロプライエタリ		0	0	proprietary
+	プロポーショナルスペーシング		0	0	proportional spacing
+	プロポーショナルフォント		0	0	proportional font
+	プロミスキャスモード;プロミスキャス・モード		0	0	promiscuous mode
+	プロリニア		0	0	PROLINEA
+プロンプトに対して	プロンプトにたいして		0	0	at the prompt
+プロ版	プロはん		0	0	professional version
+海賊版ソフトウェア	かいぞくはんソフトウェア		0	0	piracy; pirated software
+起点シソーラス	きてんシソーラス		0	0	source thesaurus
+起点デスクリプタ	きてんデスクリプタ		0	0	source descriptor
+起動ディスク	きどうディスク		0	0	startup disk
+起動画面	きどうがめん		0	0	startup screen
+起動項目	きどうこうもく		0	0	startup items
+起動者	きどうしゃ		0	0	invoker
+起動側	きどうがわ		0	0	initiator
+具象構文	ぐしょうこうぶん		0	0	concrete syntax (of SGML)
+具象構文引数	ぐしょうこうぶんひきすう		0	0	concrete syntax parameter
+混合基数記数法	こんごうきすうきすうほう		0	0	mixed radix (numeration) system; mixed radix notation
+混合基数表記法	こんごうきすうひょうきほう		0	0	mixed radix (numeration) system; mixed radix notation
+混合基底記数法	こんごうきていきすうほう		0	0	mixed base (numeration) system; mixed base notation
+混合基底表記法	こんごうきていひょうきほう		0	0	mixed base (numeration) system; mixed base notation
+混合指定表	こんごうしていひょう		0	0	mixed entry table
+遷移確率	せんいかくりつ		0	0	transition probability
+遷移関数	せんいかんすう		0	0	transfer function
+遷移図	せんいず		0	0	transition diagram
+長いファイル名	ながいファイルめい		0	0	long file name
+長さオクテット	ながさオクテット		0	0	length indicator octets
+長さ指示子	ながさしじし		0	0	length indicator; LI
+長距離キャリア	ちょうきょりキャリア		0	0	long distance carrier
+長距離会社	ちょうきょりがいしゃ		0	0	long distance company
+長距離電話事業	ちょうきょりでんわじぎょう		0	0	long distance telephone company
+長弧	ちょうこ		0	0	long arc
+長精度浮動小数点数	ちょうせいどふどうしょうすうてんすう		0	0	long precision floating point number
+敷居値ゲート	しきいちゲート		0	0	threshold gate; threshold element
+敷居値演算	しきいちえんざん		0	0	threshold operation
+敷居値関数	しきいちかんすう		0	0	threshold function
+敷居値素子	しきいちそし		0	0	threshold gate; threshold element
+	プロイセン		0	0	Prussia
+	プリナップ;プレナップ		0	0	prenuptial agreement; prenup
+長着	ながぎ		0	0	long kimono; ankle-length traditional Japanese garment
+	プレハブコンクリート;プレハブ・コンクリート		0	0	prefabricated concrete
+号する	ごうする	s	0	0	to name; to take a second name or alias|to announce; to boast; to declare
+長音符号	ちょうおんぶごう		0	0	long vowel symbol
+長広舌を振るう	ちょうこうぜつをふるう	5	0	0	to make a long-winded speech; to give a long talk
+プラスチック製	プラスチックせい		0	0	(made of) plastic
+プレハブ小屋	プレハブごや		0	0	prefab hut
+長い目で見る	ながいめでみる	1	0	0	to look at the long term
+プチプチ潰し	プチプチつぶし		0	0	popping bubble-wrap (e.g. for fun or as a stress relief technique)
+	ぷちぷち;プチプチ		0	0	sound of bubbles (or other small objects) being popped|lumpy sensation (e.g. of food)|little bits; small grains|bubble wrap (trademark of Kawakami Sangyo Co.)
+職責手当	しょくせきてあて		0	0	salary supplement, usu. paid for higher ranking employees
+職務手当	しょくむてあて		0	0	salary supplement, usu. paid for mid-ranking employees
+	プロビンス		0	0	province
+荷姿	にすがた		0	0	packing; packaging
+遷流	せんる		0	0	transient
+長ずる	ちょうずる	1	0	0	to grow; to grow up|to be good at; to excel in
+海外領土	かいがいりょうど		0	0	overseas territory; overseas possession
+長姉	ちょうし		0	0	eldest sister; oldest sister
+壷洗い;壺洗い	つぼあらい		0	0	individually "washing" a partner's fingers or toes in one's vagina (esp. as a service at a soapland)
+具す;倶す	ぐす	5	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+長編み	ながあみ		0	0	double crochet; DC
+長々編み	ながながあみ		0	0	triple crochet; treble crochet; TR
+混文	こんぶん		0	0	compound-complex sentence
+具材	ぐざい		0	0	material; ingredient
+具だくさん;具沢山	ぐだくさん		0	0	full of ingredients; hearty; substantial
+プロ選手	プロせんしゅ		0	0	professional player (sports); pro
+長所は短所	ちょうしょはたんしょ		0	0	if you rely too much on your greatest strength, it will be your greatest weakness
+長昆布	ながこんぶ;ナガコンブ		0	1	Laminaria longissima (species of kelp)
+	プロビタミン		0	0	provitamin
+	プロテオーム		0	0	proteome
+海洋生態学	かいようせいたいがく		0	0	marine ecology
+	プロム		0	0	prom
+荷	か		0	0	counter for loads (that can be carried on one's shoulders)
+海鮮	かいせん		0	0	seafood
+海老尾;蝦尾	えびお;かいろうび=海老尾		0	0	goldfish with a shrimp-like tail|head of a shamisen or lute (bent back like a shrimp's tail)
+迷路炎	めいじえん		0	0	labyrinthitis
+	プロリン		0	0	proline
+職務上	しょくむじょう		0	0	in the course of one's duties
+混載業者	こんさいぎょうしゃ		0	0	consolidator (shipping, freight, etc.)
+プロ意識	プロいしき		0	0	professionalism; professional awareness
+迷惑の受身;迷惑の受け身	めいわくのうけみ		0	0	suffering passive
+海上自衛隊警務隊	かいじょうじえいたいけいむたい		0	0	military police brigade (navy)
+起座呼吸;起坐呼吸	きざこきゅう		0	0	orthopnoea; orthopnea
+プリン頭	プリンあたま		0	0	black hair that has been dyed blond after the roots begin to grow in at the top giving an appearance much like custard pudding; pudding head
+	プラスオン;プラス・オン		0	0	extras; addition; supplement
+プルキニエ細胞	プルキニエさいぼう		0	0	Purkinje cell
+	プライマー		0	0	primer; introductory book|primer (painting); undercoat|primer (cosmetics)|primer (molecule)
+	プロテインキナーゼ;プロテイン・キナーゼ		0	0	protein kinase
+プロピオン酸	プロピオンさん		0	0	propionic acid; propanoic acid
+	プルームテクトニクス;プルーム・テクトニクス		0	0	plume tectonics
+	プルーム		0	0	plume
+プランクの法則	プランクのほうそく		0	0	Planck's law
+海上都市	かいじょうとし		0	0	artificial island city; floating city
+	プロヴォローネ		0	0	provolone
+	プランジャー;プランジャ		0	0	plunger
+	プランジャーポンプ;プランジャー・ポンプ		0	0	plunger pump
+交ぜ書き;混ぜ書き;まぜ書き	まぜがき		0	0	writing some characters (esp. complex kanji) of a compound as kana instead of kanji
+海軍将官	かいぐんしょうかん		0	0	admiral; flag officer
+	プレイバック		0	0	playback
+	プレイリーダー		0	0	playreader
+	プロスタグランジン		0	0	prostaglandin
+	プルレス;プル・レス		0	0	remote-controlled lighting equipment
+混獲	こんかく		0	0	by-catch; bycatch
+芋焼酎;藷焼酎;薯焼酎	いもじょうちゅう		0	0	sweet potato shōchū
+海老責め;蝦責め	えびぜめ		0	0	Japanese bondage torture (bound victim sits cross-legged with their arms tied behind them, and the rope is tightened until their ankles touch their neck)
+拷問禁止条約	ごうもんきんしじょうやく		0	0	United Nations Convention Against Torture (1987)
+さまよえるユダヤ人;さ迷えるユダヤ人;彷徨えるユダヤ人	さまよえるユダヤじん		0	0	Wandering Jew
+さ迷える;彷徨える	さまよえる	1	0	1	to wander
+海鰓	うみえら;ウミエラ		0	1	sea pen (any coelenterate of the family Pennatulidae or related families); sea feather
+海毛虫	うみけむし;ウミケムシ		0	1	Chloeia flava (species of bristle worm)
+海蠍	うみさそり;ウミサソリ		0	1	eurypterid
+海百合	うみゆり;ウミユリ		0	1	sea lily; crinoid
+起き返る	おきかえる	5	0	0	to rise; to erect; to get up
+	プロトアネモニン		0	0	protoanemonin
+	プーリー;プーリ		0	0	pulley|puli
+	プレーンノット;プレーン・ノット		0	0	plain knot
+	プレーンオムレツ;プレーン・オムレツ		0	0	plain omelet
+	プレーントー;プレーン・トー		0	0	plain toe
+	プラニング		0	0	planning
+	プレートアンパイア;プレート・アンパイア		0	0	plate umpire
+	プレーイングマネジャー;プレーイング・マネジャー		0	0	player-manager; playing manager
+	プリューム		0	0	plume
+	プアーホワイト;プアー・ホワイト		0	0	poor white
+	プレキャストコンクリート;プレキャスト・コンクリート;プレ・キャスト・コンクリート		0	0	precast concrete
+	プレッシング		0	0	pressing
+	プレストレストコンクリート;プレストレスト・コンクリート		0	0	prestressed concrete
+	プライミング		0	0	priming
+	プロペラポンプ;プロペラ・ポンプ		0	0	propeller pump
+	プロピレングリコール;プロピレン・グリコール		0	0	propylene glycol
+	プロスティチュート;プロスチチュート;プロスチチュウト		0	0	prostitute
+	プッシュプル		0	0	push-pull
+	プッシュアップ		0	0	push-up
+	プッシュロッド		0	0	pushrod
+	プエブロ		0	0	Pueblo
+杖鼓;長鼓	じょうこ=杖鼓;チャンゴ;チャング		0	0	janggu (Korean hourglass drum); janggo; changgo
+	ぷよぷよ		0	0	jelly-like
+	プラージュ		0	0	plage (bright region on the sun)
+	プレーナー		0	0	planer
+	プラネット		0	0	planet
+	プラヌラ		0	0	planula
+	プラズマディスプレー;プラズマ・ディスプレー		0	0	plasma display
+	プラズマフェレーシス		0	0	plasmapheresis
+	プラスチックタイル;プラスチック・タイル		0	0	plastic tile
+	プラスティシティ		0	0	plasticity
+	プラストマー		0	0	plastomer
+	プレーセラピー;プレー・セラピー		0	0	play therapy
+	プリーズ		0	0	please
+	プレクトラム		0	0	plectrum
+	プライヤー;プライヤ		0	0	pliers
+	プラムケーキ;プラム・ケーキ		0	0	plum cake
+	プラッシュ		0	0	plush
+	プラグマティック;プラグマチック		0	0	pragmatic
+	プラグマティックス		0	0	pragmatics
+	プレーリー		0	0	prairie
+	プローン		0	0	prawn
+	プレファブ		0	0	prefab
+	プレパラトリースクール;プレ・パラ・トリー・スクール		0	0	preparatory school
+	プリペアードピアノ;プリペアード・ピアノ		0	0	prepared piano
+	プレスカード;プレス・カード		0	0	press card; press pass
+	プレスコード;プレス・コード		0	0	press code
+	プレスティージ;プレステージ		0	0	prestige
+	プライスリーダー;プライス・リーダー		0	0	price leader
+	プライスメーカー;プライス・メーカー		0	0	price maker
+	プライステーカー;プライス・テーカー		0	0	price taker
+	プライマリースクール;プライマリー・スクール		0	0	primary school
+	プライム		0	0	prime-|prime symbol (')
+	プロバブル		0	0	probable
+	プロブレムメソッド;プロブレム・メソッド		0	0	problem method
+	プロブレム		0	0	problem
+	プロカイン		0	0	procaine
+	プロセスチャート;プロセス・チャート		0	0	process chart
+	プロドラッグ		0	0	prodrug
+	プロダクトミックス;プロダクト・ミックス		0	0	product mix
+	プロフェッション		0	0	profession
+	プログラムピクチャー;プログラム・ピクチャー		0	0	program picture (i.e. film cheaply and quickly produced as a lesser attraction in a double bill); programme picture; B-movie
+	プログラムシャッター;プログラム・シャッター		0	0	programmed shutter
+	プロジェクション		0	0	projection
+	プロミン		0	0	promin
+	プロミックス		0	0	promix (semi-synthetic fiber)
+	プロナーゼ		0	0	pronase (protease)
+	プルーフコイン;プルーフ・コイン		0	0	proof coin
+	プロップ		0	0	prop
+	プロセニアムアーチ;プロセニアム・アーチ		0	0	proscenium arch
+	プロセニアム		0	0	proscenium
+	プロソディー		0	0	prosody
+	プロタミン		0	0	protamine
+	プロテオース		0	0	proteose
+	プルーン		0	0	prune
+	プチアリン		0	0	ptyalin
+	プルタブ;プル・タブ		0	0	pull tab; pull-tab; ring pull
+	プルケ		0	0	pulque
+	プットオプション;プット・オプション		0	0	put option
+	プエブロインディアン;プエブロ・インディアン		0	0	Pueblo Indian
+	プリンセスライン;プリンセス・ライン		0	0	princess line
+	プロトロンビン		0	0	prothrombin
+	プシロフィトン		0	0	psilophyte (in palaeobotany)
+	プッシュボタン		0	0	push button
+プトレマイオス朝	プトレマイオスちょう		0	0	Ptolemaic Dynasty
+ＰＲＩＣＥＤＯＷＮ	プライスダウン;プライス・ダウン		0	0	reduction in price; discount
+	プラグマティスト;プラグマチスト		0	0	pragmatist
+	プラケット		0	0	placket
+	プラスティネーション		0	0	plastination
+	プラスミン		0	0	plasmin
+プラトン主義	プラトンしゅぎ		0	0	Platonism
+	プルテウス		0	0	pluteus
+	プルマンカー;プルマン・カー		0	0	Pullman car
+	プルメリア		0	0	plumeria
+プログラム細胞死	プログラムさいぼうし		0	0	programmed cell death
+プロセス印刷	プロセスいんさつ		0	0	process printing
+プロテスタント監督教会	プロテスタントかんとくきょうかい		0	0	Protestant Episcopal Church
+	プロパノール		0	0	propanol
+	プロピル		0	0	propyl
+	プロボクシング;プロ・ボクシング		0	0	pro boxing; professional boxing
+	プロムナードデッキ;プロムナード・デッキ		0	0	promenade deck
+	プロングホーン		0	0	pronghorn (Antilocapra americana); pronghorn antelope
+海松菜	みるな;ミルナ		0	1	Salsola komarovii (species of saltwort)
+長押	なげし		0	0	beam running between columns in traditional Japanese architecture, esp. within Japanese-style rooms
+迷霧	めいむ		0	0	dense fog
+長期化	ちょうきか		0	0	lengthening
+敷き;敷	しき		0	0	spreading; laying out; covering|security deposit|Japanese mattress
+敷き;敷	じき		0	0	suffix indicating room size (following a number of tatami mats and a counter)
+海の藻屑となる;海の藻くずとなる	うみのもくずとなる	5	0	0	to be drowned at sea
+海の藻屑と消える;海の藻くずと消える	うみのもくずときえる	1	0	0	to be drowned at sea
+職場を離れる	しょくばをはなれる	1	0	0	to leave one's post; to walk out on one's job
+長風呂	ながぶろ		0	0	long bath; staying in the bath for a long time
+うろつき回る;彷徨き回る	うろつきまわる	5	0	0	to rove; to prowl; to go cruising
+	ブスブス;プスプス;ぷすぷす;ぶすぶす		0	0	sputtering; smoldering|repeated thrusting into something (sword, needle, etc.); pricking repeatedly|mutterings of discontent; faint sounds of complaint
+	プラチナブロンド;プラチナ・ブロンド		0	0	platinum blonde
+楷書体	かいしょたい		0	0	square (block) style of printed typeface
+長翅目	ちょうしもく		0	0	Mecoptera
+職業能力開発学校	しょくぎょうのうりょくかいはつがっこう		0	0	business development skills school
+	プチプライス;プチ・プライス		0	0	low price; affordable price
+	プチプラ		0	0	low price; affordable price
+畷	なわて		0	0	footpath between rice fields
+	ぷっつり;ぶっつり;ふっつり;ぷつん;ふつり;ぷつり		0	0	breaking off; snapping off|suddenly stopping
+海底電線	かいていでんせん		0	0	undersea cable (communications, power); submarine cable
+長亀;革亀	おさがめ;かわがめ=革亀;オサガメ		0	1	leatherback turtle (Dermochelys coriacea)
+郷に入れば郷に従え	ごうにいればごうにしたがえ		0	0	when in Rome, do as the Romans do
+荷下ろし;荷卸し;荷卸;荷おろし;荷降ろし	におろし		0	0	unloading (cargo, etc.); discharge
+海軍工廠	かいぐんこうしょう		0	0	naval arsenal; naval shipyard
+海壁	かいへき		0	0	sea wall
+海洋底	かいようてい		0	0	ocean floor; sea floor; seabed
+海緑石	かいりょくせき		0	0	glauconite
+ウミグモ類;海蜘蛛類	ウミグモるい=ウミグモ類;うみぐもるい=海蜘蛛類		0	0	sea spiders (Pycnogonida spp.)
+混	こん		0	0	(traffic) congestion
+職層	しょくそう		0	0	management level; job level
+職業柄	しょくぎょうがら		0	0	due to the nature of one's job; because of one's line of work
+長半径	ちょうはんけい		0	0	semimajor axis
+たすき掛け;襷がけ;襷掛け;襷掛	たすきがけ		0	0	tucking up the sleeves of a kimono with a tasuki
+長跪	ちょうき		0	0	way of sitting by placing both knees on the ground and standing upright
+プリペイド式携帯電話	プリペイドしきけいたいでんわ		0	0	prepaid cellphone
+	プリレンダ		0	0	pre-render; pre-rendering
+長板	ながいた		0	0	wooden board on which utensils for a tea ceremony are displayed
+海外貿易	かいがいぼうえき		0	0	international trade; foreign trade; overseas trade
+郷土玩具	きょうどがんぐ		0	0	folk toy; traditional toy
+	プライベートメッセージ;プライベート・メッセージ		0	0	private message; PM
+混ぜ込む	まぜこむ	5	0	0	to use (in cooking); to mix (in)
+長細い	ながほそい	i	0	0	long and thin
+プログナトデス属	プログナトデスぞく		0	0	Prognathodes (genus of tropical fish in the family Chaetodontidae)
+長毛	ちょうもう		0	0	longhair (e.g. cat)
+	ぷるぷる;プルプル		0	0	trembling; shivering|jiggling; wobbling; bouncing
+プリント回路板	プリントかいろばん		0	0	printed circuit board; PCB
+プリント配線板	プリントはいせんばん		0	0	printed wiring board; PWB
+海底撈月	ハイテイラオユエ		0	0	haitei winning hand; winning on the last tile drawn from the wall
+諷経	ふぎん		0	0	chanting of the sutras
+	プレスタオル		0	0	compressed towel; compress towel
+	プロチーム;プロ・チーム		0	0	professional team (usu. in sport); pro team
+長手	ながて		0	0	longish; moderately long; fairly long|long side (of timber, etc.)
+荷重減衰	かじゅうげんすい		0	0	weight decay
+長煙管	ながぎせる		0	0	long kiseru (type of tobacco pipe)
+護身刀	ごしんとう		0	0	sword used for self-defense
+	プロボノ		0	0	pro bono
+ひどい目にあわせる;ひどい目に遭わせる;酷い目にあわせる;酷い目に遭わせる	ひどいめにあわせる	1	0	0	to bring someone to grief; to give someone hell
+海藻類	かいそうるい		0	0	seaweed; sea vegetable
+桷;棠梨;酸実	ずみ;ズミ		0	1	Toringo crabapple (Malus sieboldii)
+海軟風	かいなんぷう		0	0	sea breeze
+長汀	ちょうてい		0	0	long shore
+迷光	めいこう		0	0	stray light
+海上衝突予防法	かいじょうしょうとつよぼうほう		0	0	Act on Preventing Collisions at Sea (1892)
+海上交通安全法	かいじょうこうつうあんぜんほう		0	0	Maritime Traffic Safety Act (1973)
+海鼠子	このこ		0	0	dried sea-cucumber ovaries
+海洋性	かいようせい		0	0	marine; maritime; oceanic|oceanity
+敷島の道	しきしまのみち		0	0	the art of classical Japanese poetry
+敷島;磯城島	しきしま		0	0	Yamato (province)|Japan|the art of classical Japanese poetry
+起り	むくり		0	1	camber
+起立性低血圧	きりつせいていけつあつ		0	0	orthostatic hypotension; dizziness experienced when standing up
+海象	かいしょう		0	0	marine phenomenon
+長詩	ちょうし		0	0	long poem
+長三度;長３度	ちょうさんど		0	0	major third
+郷友会	きょうゆうかい		0	0	social organisation for people originating from the same town, village, or island who live in an urban center far from home (predominantly used by people from Okinawa)
+郷友	きょうゆう		0	0	friends from the same hometown
+長岡京	ながおかきょう;ながおかのみやこ		0	0	Nagaoka-kyō (capital of Japan 784-794)
+職業教育	しょくぎょうきょういく		0	0	professional education; vocational training
+海兵団	かいへいだん		0	0	marines (former Japanese Navy)
+起龕	きがん		0	0	ceremonial removal of the coffin from the house (lay person) or temple (priest) (Zen Buddhism)
+海側	うみがわ		0	0	seaward side
+海遊び	うみあそび		0	0	playing in the sea
+起源説	きげんせつ		0	0	theory of origins; origin hypothesis
+	プシュケー;プシケ		0	0	psyche|Psyche
+海松食;水松食	みるくい;ミルクイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+海松食貝;水松食貝	みるくいがい;ミルクイガイ		0	1	mirugai clam (Tresus keenae, species of gaper clam)
+海茸貝;海筍貝;海笋貝	うみたけがい;ウミタケガイ		0	1	dilate piddock (Barnea dilatata)
+蜑小舟貝;海人小舟貝	あまおぶねがい;アマオブネガイ		0	1	ox-palate nerite (Nerita albicilla); blotched nerite
+海中火山	かいちゅうかざん		0	0	submarine volcano
+迷走台風	めいそうたいふう		0	0	stray typhoon (i.e. one with an irregular path)
+長螺;長辛螺	ながにし;ナガニシ		0	1	perplexed spindle (species of sea snail, Fusinus perplexus)
+螺;海螺	つぶ;つび;つみ;ツブ		0	1	whelk (esp. Neptunea and Buccinum spp.)|small spiral-shelled snail (esp. a pond snail)
+海蜷	うみにな;ウミニナ		0	1	many-formed cerith (Batillaria multiformis)
+海産巻き貝;海産巻貝	かいさんまきがい		0	0	sea snail
+プルキニエ線維	プルキニエせんい		0	0	Purkinje fibre; Purkinje fiber
+プルキニエ現象	プルキニエげんしょう		0	0	Purkinje effect
+長距離競走	ちょうきょりきょうそう		0	0	long-distance race
+	プロトサイエンス		0	0	protoscience
+鑷子	せっし;ちょうし;ぢょうし;セッシ		0	0	tweezers (esp. in a medical or laboratory setting); forceps
+起首	きしゅ		0	0	start; beginning; origin
+海手	うみて		0	0	place by the sea
+長信銀	ちょうしんぎん		0	0	long-term credit bank; LTCB
+カミナリ族;雷族	カミナリぞく=カミナリ族;かみなりぞく=雷族		0	0	vrooming motorcycle gangs; noisy biker gangs; reckless motorcycle riders; thunder tribe
+	プルプリン		0	0	purpurin; 1,2,4-Trihydroxyanthraquinone
+海嘯	かいしょう		0	0	tidal bore; eagre|rumbling noise that accompanies a tidal bore
+海士	かいし		0	0	seaman
+プルトニウム２３９	プルトニウムにひゃくさんじゅうきゅう		0	0	plutonium-239
+プルサーマル計画	プルサーマルけいかく		0	0	plutonium-thermal project
+混合保険	こんごうほけん		0	0	mixed insurance
+長距離走	ちょうきょりそう		0	0	long-distance race
+長距離走者	ちょうきょりそうしゃ		0	0	long-distance runner
+海外遠征	かいがいえんせい		0	0	overseas trip
+海難事故	かいなんじこ		0	0	accident at sea; maritime accident
+	プラエトル		0	0	praetor (Roman magistrate)
+	プラセンタ		0	0	placenta
+敷地面積	しきちめんせき		0	0	lot area; site area; plottage; lot size
+職業集団	しょくぎょうしゅうだん		0	0	occupational group; professional group; occupational cohort
+海保	かいほ		0	0	Japan Coast Guard; JCG
+竹杷;杷	さらい;さらえ		0	0	farmer's rake
+	プレアデス;プレイアデス;プレヤデス;プレイアディ		0	0	Pleiades (in Greek mythology)|Pleiades; the Seven Sisters
+	プレカリアート		0	0	precariat; class of workers with no stable jobs
+長骨	ちょうこつ		0	0	long bone
+長頭	ちょうとう		0	0	dolichocephaly
+長鎖脂肪酸	ちょうさしぼうさん		0	0	long-chain fatty acid
+長角果	ちょうかくか		0	0	siliqua; silique
+長角	ちょうかく		0	0	longhorn; longicorn
+長老派教会	ちょうろうはきょうかい		0	0	Presbyterian Church
+長編映画	ちょうへんえいが		0	0	feature film
+長日月	ちょうじつげつ		0	0	long period of time
+長老派	ちょうろうは		0	0	Presbyterian Church; Presbyterians
+プロ野球チーム	プロやきゅうチーム		0	0	pro baseball team; professional baseball team
+	プレコ		0	0	plecostomus (algae-sucker fish); pleco; plec
+海天狗	うみてんぐ;ウミテング		0	1	short dragonfish (Eurypegasus draconis)
+海鱮	うみたなご;ウミタナゴ		0	1	sea chub (Ditrema temminckii temminckii)
+海菴	はいれん;ハイレン		0	1	Indo-Pacific tarpon (Megalops cyprinoides)
+海面上昇	かいめんじょうしょう		0	0	sea level rise; rise in sea level
+	プリステラ		0	0	pristella tetra (Pristella maxillaris); X-ray tetra
+	プラティ		0	0	common platy (Xiphophorus maculatus); southern platyfish; moonfish
+長袴	ながばかま;ちょうこ		0	0	long hakama; trailing hakama
+混植	こんしょく		0	0	mixed planting|mixed typesetting
+遷車台	せんしゃだい		0	0	traverse table; transfer table; car transfer
+荷物電車	にもつでんしゃ		0	0	baggage car; luggage van
+迷信深い	めいしんぶかい	i	0	0	superstitious
+執筆生活	しっぴつせいかつ		0	0	writing life; period of life spent writing
+護民官	ごみんかん		0	0	tribune
+職杖	しょくじょう		0	0	mace; (ceremonial) staff
+長期休暇	ちょうききゅうか		0	0	extended leave; long vacation
+海外視察	かいがいしさつ		0	0	overseas inspection; tour of inspection abroad
+	ぷるんぷるん;プルンプルン		0	0	shaking like a jelly; jellylike
+	プルンバン		0	0	plumbane
+起立性	きりつせい		0	0	orthostatic
+起動力	きどうりょく		0	0	motive power; impetus
+	ぷるん;プルン		0	0	shaking like a jelly; jellylike
+海老チリ	えびチリ;エビチリ		0	1	stir-fried shrimp in chili sauce
+海鼠売り;海鼠売	なまこうり		0	0	selling sea cucumbers; sea cucumber vendor
+長	おさ		0	0	head; chief; leader; elder|the greatest of all; the most excellent
+長;永	なが		0	0	long
+	ぷよぷよすくい		0	0	jelly ball scooping (festival game)
+護衛駆逐艦	ごえいくちくかん		0	0	destroyer escort
+海外企業	かいがいきぎょう		0	0	foreign company; overseas enterprise; overseas firm
+長呼	ちょうこ		0	0	lengthening a vowel (e.g. as in Kansai dialect)|long sound (esp. long vowel)
+	ペティナイフ;プチナイフ;プチ・ナイフ		0	0	petit knife; small knife
+職員不足	しょくいんふそく		0	0	staff shortage
+海底探査	かいていたんさ		0	0	seabed probe; probe of the ocean floor; submarine prospecting
+海上輸送	かいじょうゆそう		0	0	marine transport; carriage by sea
+楷行草	かいぎょうそう		0	0	printed, semi-cursive, and cursive scripts
+	ぷつぷつ		0	0	bumpy (e.g. of a rash); knobbly; pimply|easily cut
+長期入院	ちょうきにゅういん		0	0	long-term hospitalization
+長期不況	ちょうきふきょう		0	0	prolonged recession; depression; protracted economic slump
+長歌	ちょうか;ながうた		0	0	traditional Japanese poem with verses of five and seven morae repeated at least three times, usu. ending with a verse of seven|long epic song with shamisen accompaniment (developed in Kyoto in the late 16th century)
+	プロテーゼ		0	0	prosthesis
+職業人	しょくぎょうじん		0	0	professional; careerman; worker
+長距離電車	ちょうきょりでんしゃ		0	0	long-distance train; long-haul train
+護法善神	ごほうぜんじん		0	0	benevolent deities who protect the dharma
+職人技	しょくにんわざ		0	0	craftsmanship|artisanal
+長き;永き	ながき		0	0	long distance; long time
+海面下	かいめんか		0	0	below sea level; undersea; beneath the waves
+海外危険情報	かいがいきけんじょうほう		0	0	overseas risk information; overseas danger warning
+	プロフィトロール		0	0	profiterole
+海茸	うみたけ;ウミタケ		0	1	Barnea dilatata (species of piddock)
+	プンタレッラ		0	0	puntarelle (variety of common chicory)
+	プリマスロック;プリマス・ロック		0	0	Plymouth Rock (breed of chicken)
+荷物車	にもつしゃ		0	0	baggage car (of a train); luggage van
+荷印	にじるし		0	0	cargo mark; shipping mark
+担い;荷い;荷ない	にない		0	0	carrying (on one's shoulder); bearing; shouldering; taking responsibility for|bucket carried on either end of a pole
+	プッタネスカ		0	0	puttanesca
+	プーティン		0	0	poutine; French fries topped with cheese curds and gravy
+長春花	ちょうしゅんか;チョウシュンカ		0	1	China rose (Rosa chinensis)
+混雑度	こんざつど		0	0	degree of congestion (e.g. traffic, Internet); congestion factor
+艶やか;艷やか	つややか		0	0	glossy (e.g. hair); sleek; shiny; lustrous
+海洋深層水	かいようしんそうすい		0	0	deep ocean water; deep-sea water
+雷雨細胞	らいうさいぼう		0	0	thunderstorm cell
+雷丸	らいがん;ライガン		0	1	raigan (Omphalia lapidescens); parasitic fungus which grows on bamboo, used in Chinese medicine
+雷鈷	らいこ		0	0	ground stone tool from the late Jomon period
+雷声	らいせい;かみなりごえ		0	0	sound of thunder|large, thunderous voice
+雷霆	らいてい		0	0	thunder
+雷発	らいはつ		0	0	outbreak of thunder
+雷除け	かみなりよけ;らいよけ		0	0	lightning rod; lightning conductor; lightning arrester|charm that protects one from lightning
+荷物室	にもつしつ		0	0	luggage compartment; cargo bay (aircraft); baggage compartment
+彷徊	ほうかい		0	0	walking around aimlessly
+プラス螺子	プラスねじ		0	1	cross-head screw; Phillips-head screw; Phillips screw
+長っ細い	ながっぽそい	i	0	0	long and thin
+海水面	かいすいめん		0	0	sea level
+海緑	うみみどり;ウミミドリ		0	1	pink sea milkwort (Glaux maritima var. obtusifolia)
+海松色;水松色	みるいろ		0	0	dark yellowish green (similar to olive green)
+海松茶;水松茶	みるちゃ		0	0	brown tinged with olive green
+	プロリーグ;プロ・リーグ		0	0	professional league (sport)
+長寿番組	ちょうじゅばんぐみ		0	0	long-lived program (on TV, radio, etc.); long runner
+プウサルグマングース属	プウサルグマングースぞく		0	0	Dologale; genus containing Pousargues's mongoose
+	プウサルグマングース;プウサルグ・マングース		0	0	Pousargues's mongoose (Dologale dybowskii); African tropical savannah mongoose
+	ぷくぷく		0	0	bubblingly; foamingly; sinking or rising while giving off bubbles|cute and chubby; pudgy; puffed up
+	プチュッ		0	0	kissing loudly; smooching|squirting; gushing
+プルキンエ細胞	プルキンエさいぼう		0	0	Purkinje cell; Purkinje neuron
+プシェバルスキー馬	プシェバルスキーうま		0	0	Przewalski's horse (Equus ferus przewalskii); Dzungarian horse
+	プレースホルダー;プレースホルダ		0	0	placeholder
+長引かせる	ながびかせる	1	0	0	to prolong; to protract; to draw out
+酷道	こくどう		0	0	(national) road in poor condition
+酷く;非道く	ひどく		3	1	very much; terribly; badly; awfully
+海老反り;えび反り	えびぞり		0	0	holding out one or both hands and arching one's body backward like a shrimp (in kabuki, represents being overwhelmed by someone's power)
+混酸	こんさん		0	0	mixed acid (esp. of sulphuric acid and nitric acid)
+	プライズゲーム;プライズ・ゲーム		0	0	arcade game where one can win a prize
+	プロビット		0	0	probit
+	プロボクサー;プロ・ボクサー		0	0	prizefighter; pro boxer; professional boxer; pugilist
+迷言	めいげん		0	0	meaningless or stupid turn of phrase that at first glance resembles a wise saying; silly saying; nonsensical proverb
+髷物	まげもの		0	0	period play (esp. set in the Edo period); period drama
+海洋生物	かいようせいぶつ		0	0	marine life; marine organism
+	プロファイリング		0	0	profiling
+迷惑防止条例	めいわくぼうしじょうれい		0	0	anti-nuisance ordinance; ordinance against disturbing the peace
+海鮮鍋	かいせんなべ		0	0	seafood hot pot; seafood stew
+護身用	ごしんよう		0	0	(for) self-defense; (for) self-protection
+郷土食	きょうどしょく		0	0	local cuisine; regional cuisine
+海外移転	かいがいいてん		0	0	offshoring; overseas transfer (esp. of production)
+混合体	こんごうたい		0	0	mixture; alloy
+	プリプロダクション;プリ・プロダクション		0	0	pre-production (film)
+海外強化	かいがいきょうか		0	0	expanding abroad; tapping overseas markets
+	プンスカ		0	0	sound expressing anger
+	ぷくっと		0	0	puffed up
+具慈	ぐじ;グジ		0	1	tilefish (Branchiostegus spp.); blanquillo; horse-head fish
+護摩木	ごまぎ		0	0	homa stick; stick on which prayers are written, then ritually burnt before an idol to ask for blessings
+	プロポリス		0	0	propolis
+	プルダック		0	0	buldak; fire chicken; very spicy Korean chicken dish
+	プレゼンテーター		0	0	presenter
+	プリズン		0	0	prison
+迷子犬	まいごけん;まいごいぬ		0	0	lost dog; missing dog
+迷子札	まいごふだ		0	0	child's identification tag
+海神祭	うんじゃみまつり		0	0	Okinawan festival held in the honour of the sea gods (honor)
+海鸚鵡	うみおうむ;ウミオウム		0	1	parakeet auklet (Aethia psittacula)
+	プルミエクリュ;プルミエ・クリュ		0	0	premier cru (wine classification)
+	ぷくり		0	0	partly puffed up|bubblingly
+海軍中将	かいぐんちゅうじょう		0	0	vice-admiral
+混播	こんぱ		0	0	mixed seeding
+海外取材	かいがいしゅざい		0	0	overseas reporting; covering a story abroad
+迷案	めいあん		0	0	seemingly good but ultimately stupid idea
+迷い星	まよいぼし		0	0	planet
+迷える羊	まよえるひつじ		0	0	stray sheep
+迷演	めいえん		0	0	dumbfounding performance; queer act; performance so bad it's spellbinding
+迷演技	めいえんぎ		0	0	dumbfounding performance; queer act
+迷界	めいかい		0	0	world of the lost; human realm; this world
+迷曲	めいきょく		0	0	odd but interesting song
+迷コンビ	めいコンビ		0	0	odd but funny two-man team
+迷作	めいさく		0	0	odd but somehow interesting work of art
+迷説	めいせつ		0	0	misdirected claim; incomprehensible idea
+迷想	めいそう		0	0	delusion; misconception; illusion
+雷公	らいこう		0	0	thunder
+雷様;雷さま	かみなりさま		0	0	thunder; god of thunder
+海角	かいかく		0	0	cape; headland; promontory
+長手方向	ながてほうこう		0	0	longer direction; longitudinal direction
+長路;長道	ながみち;ながち;ながぢ;ながじ;ながうじ=長道;ちょうろ=長路		0	0	long road; far journey
+海外渡航	かいがいとこう		0	0	foreign voyage; travelling overseas; travelling abroad
+	プレイヤード		0	0	baby's play pen; play yard|Pleiad; La Pléiade; one of a group of seven 16th century French poets
+海鳴	かいめい		0	0	oceanic noise; rumbling of the sea; mistpouffer
+海浜流	かいひんりゅう		0	0	nearshore currents
+迷探偵	めいたんてい		0	0	inept detective
+海外暮らし	かいがいぐらし;かいがいくらし		0	0	living abroad; life overseas
+	プレイヤーキャラクター;プレイヤー・キャラクター;プレーヤーキャラクター;プレーヤー・キャラクター		0	0	player character; PC
+普魯西	プロシア;プロシャ		0	1	Prussia
+迷図	メイズ		0	1	maze
+具現化	ぐげんか		0	0	embodiment; realization; materialization
+混一色	ホンイーソー		0	0	half flush; winning hand containing one suit and honor tiles|heterogeneity (e.g. manuf. using products from several sources)
+混一	ホンイツ;ホンイチ		0	1	half flush; winning hand containing one suit and honor tiles
+海事代理士	かいじだいりし		0	0	maritime judicial scrivener; marine procedure commission agent
+起家	チーチャ		0	0	first dealer
+プリオン病	プリオンびょう		0	0	prion disease
+執筆時点	しっぴつじてん		0	0	at the time of writing
+プラハの春	プラハのはる		0	0	Prague Spring (1968 reform movement in Czechoslovakia)
+混血人	こんけつじん		0	0	person of mixed race; mestizo
+職務発明	しょくむはつめい		0	0	invention by an employee; employee invention; service invention
+海外展開	かいがいてんかい		0	0	overseas deployment (e.g. military forces); overseas expansion (e.g. business operations)
+プログラム化	プログラムか		0	0	programming
+迷子になる	まいごになる	5	0	0	to get lost; to become lost; to go astray
+長財布	ながざいふ		0	0	long wallet
+長鼻	ちょうび		0	0	proboscis; long nose
+職業紹介所	しょくぎょうしょうかいじょ		0	0	employment agency; placement agency; labour exchange; labor exchange
+職業性難聴	しょくぎょうせいなんちょう		0	0	occupational hearing loss; occupational deafness
+職業学校	しょくぎょうがっこう		0	0	vocational school
+職業団体	しょくぎょうだんたい		0	0	trade association
+職業別組合	しょくぎょうべつくみあい		0	0	craft union; horizontal union
+酷すぎる;酷過ぎる;ひど過ぎる;非道すぎる;非道過ぎる	ひどすぎる		0	1	egregious; outrageous; too much; over the top
+海老マヨ	えびマヨ;エビマヨ		0	1	shrimp with mayonnaise
+プロデュース料	プロデュースりょう		0	0	production fee
+海岸砲	かいがんほう		0	0	seacoast artillery
+海老芋;蝦芋;えび芋	えびいも;エビイモ		0	1	shrimp-shaped taro variety
+長崎	ながさき;ナガサキ		3	0	Nagasaki (city, prefecture)
+長崎揚羽;長崎揚羽蝶	ながさきあげは;ナガサキアゲハ		0	0	Great Mormon (species of swallowtail butterfly, Papilio memnon)
+長崎型原爆	ながさきがたげんばく		0	0	Nagasaki-type A-bomb
+長崎奉行	ながさきぶぎょう		0	0	magistrate of Nagasaki (Edo period)
+海禁	かいきん		0	0	ban on maritime activities during China's Ming and Qing dynasties
+雷が落ちる	かみなりがおちる	1	0	0	to be struck by lightning|to be yelled at (by someone of higher status); to be scolded harshly
+プラークリット語	プラークリットご		0	0	Prakrit (language)
+起因性	きいんせい		0	0	-induced
+	プレセール;プリセール		0	0	presale; pre-sale; advance sale
+	プロージット		0	0	prosit; cheers; to your health
+	プロジェクトマネージャー;プロジェクトマネージャ;プロジェクト・マネージャー;プロジェクト・マネージャ		0	0	project manager
+遷座祭	せんざさい		0	0	ceremony for moving a deity to a new site
+長脇差	ながわきざし		0	0	longer type of wakizashi (short sword)|gambler
+	プレゼンター		0	0	presenter
+職務内容	しょくむないよう		0	0	job description; job specification; job content
+雷に打たれた	かみなりにうたれた		0	0	thunderstruck; hit by a thunderbolt; struck by lightning
+長っ尻	ながっちり		0	0	long stay; overstaying one's welcome
+	ぷっくり		0	0	puffed up; plump
+郷学	ごうがく;きょうがく		0	0	village school (esp. in Edo-era Japan, and ancient Korea and China)
+	プロアマ		0	0	pro-am; combination of professional and amateur players
+起きて半畳寝て一畳	おきてはんじょうねていちじょう		0	0	one should be satisfied without desiring more wealth and rank than necessary; waking, half a tatami mat; sleeping, a single tatami mat
+迷子センター	まいごセンター		0	0	lost child department; place to bring lost children to
+海蘭	うんらん;ウンラン		0	1	Linaria japonica (species of toadflax)
+職場復帰	しょくばふっき		0	0	return to work; going back to work
+雷が鳴る	かみなりがなる	5	0	0	to thunder
+ＰＲＩＳＭ	プリズム		0	0	PRISM; mass electronic surveillance program operated by the United States National Security Agency
+荷室	にしつ		0	0	trunk (of a car); boot; luggage space; cargo compartment
+号令一下	ごうれいいっか		0	0	handed-down order; issued instruction; word of command
+長傘	なががさ		0	0	long-ribbed umbrella (i.e. not folding)
+敷設船	ふせつせん		0	0	cable layer; cable ship
+職人肌	しょくにんはだ		0	0	artisan's temperament; character of a complete artisan
+海中展望塔	かいちゅうてんぼうとう		0	0	underwater observation tower
+海中展望台	かいちゅうてんぼうだい		0	0	undersea observatory
+海中水族館	かいちゅうすいぞくかん		0	0	underwater aquarium
+長城	ちょうじょう		0	0	great wall (of China); long wall
+海蛍	うみほたる;ウミホタル		0	1	sea firefly (Vargula hilgendorfii); seed shrimp
+海洋汚染	かいようおせん		0	0	marine pollution; oceanic pollution; sea pollution
+魯肉飯;滷肉飯	ルーローハン;ルーローファン		0	0	minced pork rice; Taiwanese dish of pork stewed in soy, served on rice
+長点	ちょうてん		0	0	dash (in Morse code)
+	プロシューマー		0	0	prosumer
+	ぷかり;ぷかりぷかり		0	0	puffing (e.g. cigarette smoke)|bobbing (to the surface); floating lightly
+海賊放送	かいぞくほうそう		0	0	pirate radio
+職業倫理	しょくぎょうりんり		0	0	professional ethics
+ぷに子	ぷにこ;プニコ		0	0	chubby girl
+荷詰め;荷づめ	にづめ		0	0	packing
+混ぜご飯;混ぜごはん;混ぜ御飯	まぜごはん		0	0	cooked rice with added ingredients (meat, vegetables, etc.)
+プレミアム感	プレミアムかん		0	0	sense of enhanced value of a commodity or service (e.g. from quality, scarcity, etc.)
+雷烏賊	かみなりいか;カミナリイカ		0	1	kisslip cuttlefish (Sepia lycidas)
+混合モデル	こんごうモデル		0	0	mixed model
+混合効果	こんごうこうか		0	0	mixed effects
+プログラム電卓	プログラムでんたく		0	0	programmable calculator
+	プライバシーセパレータ;プライバシー・セパレータ		0	0	client separation; block relay; facility to stop intercommunication between devices sharing a router
+長胡椒	ながこしょう;ナガコショウ		0	1	Indian long pepper (Piper longum); longpepper
+プロ中のプロ	プロちゅうのプロ		0	0	pro among pros; best of the best; top tier; ultimate professional
+護憲派	ごけんは		0	0	advocates of protection of the Constitution; supporter of the current Constitution
+職務明細書	しょくむめいさいしょ		0	0	job description; job specification
+荷物番	にもつばん		0	0	keeping an eye on people's belongings (so they don't get stolen)
+海総	かいそう		0	0	imperial navy order
+	プロラミン		0	0	prolamin; member of a class of proteins found in grains
+混合栄養	こんごうえいよう		0	0	mixotrophism|mixed feeding; mixotrophy
+職業裁判官	しょくぎょうさいばんかん		0	0	professional judge
+海口	かいこう		0	0	harbor; entrance to a harbor
+海南	かいなん		0	0	island in the southern sea (esp. Shikoku)
+プラスチック片	プラスチックへん		0	0	piece of plastic
+	プー;ぷー;ぷう;プーッ;ぷーっ;プーっ;ぷうっ		0	0	toot (e.g. of trumpet)|honk (e.g. of klaxon); beep|farting sound|sound of something being inflated; puff; poof; phoo
+迷子郵便	まいごゆうびん		0	0	lost mail; undeliverable mail
+	プロポフォール		0	0	propofol
+	プルーク		0	0	snowplow; snowplough; double stem
+	プレスティッシモ		0	0	prestissimo
+	プルークファーレン		0	0	snowplow; double stem
+	プライベートブラウジング;プライベート・ブラウジング		0	0	private browsing
+	プレパパ		0	0	father-to-be; partner of a pregnant woman
+護衛空母	ごえいくうぼ		0	0	escort carrier; jeep carrier
+プリムソル標	プリムソルひょう		0	0	Plimsoll mark
+ひどい風邪;酷い風邪	ひどいかぜ		0	0	bad cold
+混乗	こんじょう		0	0	mixed boarding; multiple groups using the same bus, etc.
+海上交通	かいじょうこうつう		0	0	marine traffic; sea traffic
+	プルドポーク;プルド・ポーク		0	0	pulled pork
+プラス面	プラスめん		0	0	advantage; upside; plus side; positive aspect
+海洋国家	かいようこっか		0	0	maritime nation
+	プリプロ		0	0	pre-production (film)
+葷酒山門に入るを許さず	くんしゅさんもんにいるをゆるさず		0	0	bringing pungent vegetables or liquor inside the temple is prohibited
+長衫	ちょうさん;チョンサン;チョーサン;チャンサン		0	1	cheongsam; mandarin gown; mandarin dress
+	ぶりしゃり;ぷりしゃり		0	0	becoming angry and sulky
+海老根;蝦根	えびね;エビネ		0	1	Calanthe discolor (species of orchid)
+海人	うみんちゅ		0	0	fisherman
+壺草;壷草	つぼくさ;ツボクサ		0	1	Asiatic pennywort (Centella asiatica); centella; gotu kola; Indian pennywort
+プチ家出	プチいえで		0	0	running away from home for a very short time
+長老政治	ちょうろうせいじ		0	0	gerontocracy
+	プロサーパインイワワラビー		0	0	Proserpine rock-wallaby (Petrogale persephone)
+	プヤライモンディ;プヤ・ライモンディ		0	0	queen of the Andes (Puya raimondii); titanka; puya de Raimondi
+プチ整形	プチせいけい		0	0	minor cosmetic surgery; nip and tuck
+	エンプロイアビリティ;エンプロイヤビリティ;エンプロイアビリティー;プロイヤビリティー		0	0	employability
+	プロダクティブ;プロダクティヴ		0	0	productive
+長吏	ちょうり		0	0	eta (Edo period)|administrator of a temple
+職分田	しきぶんでん;しょくぶんでん		0	0	non-taxable land given to high-ranking government officials (ritsuryo system)
+職田	しょくでん;しきでん		0	0	land given to high-ranking government officials (ritsuryo system)
+長三和音	ちょうさんわおん		0	0	major chord; major triad
+	プリケツ		0	0	rounded backside; jutting-out buttocks; bubble butt; badunkadunk
+プチ断食	プチだんじき		0	0	mini-fast; mini fast
+	プチデブ;プチでぶ;ぷちでぶ		0	0	chubby; small and plump
+号令をかける;号令を掛ける	ごうれいをかける	1	0	0	to give a command (e.g. in a loud voice); to give an order
+長之助草	ちょうのすけそう;チョウノスケソウ		0	1	mountain avens (Dryas octopetala); eightpetal mountain-avens; white dryas; white dryad
+海洋無酸素事変	かいようむさんそじへん		0	0	Oceanic Anoxic Event; Ocean Anoxic Event; OAE
+海洋療法	かいようりょうほう		0	0	thalassotherapy
+	プラリネ;プラリーヌ;プラリーネ;プラリヌ;プララン		0	0	praline
+	プレシジョン;プリシジョン		0	0	precision
+	プロバイオティクス;プロバイオティックス		0	0	probiotics
+	プライズ		0	0	prize
+	プラネタリーバウンダリー;プラネタリー・バウンダリー		0	0	planetary boundaries
+海洋秩序	かいようちつじょ		0	0	international order of the seas; public order at sea
+楷の木;楷樹	かいのき;カイノキ		0	0	Chinese pistache (Pistacia chinensis)
+プラットフォーム補給船	プラットフォームほきゅうせん		0	0	platform supply vessel
+ウミシダ目;海羊歯目	ウミシダもく=ウミシダ目;うみしだもく=海羊歯目		0	0	Comatulida (order of crinoids); feather stars
+海羊歯	うみしだ;ウミシダ		0	1	feather star (Comatulida spp.); comatulid|Comanthus japonica (species of feather star)
+職場いじめ	しょくばいじめ		0	0	workplace bullying
+プラシーボ効果;プラセボ効果	プラシーボこうか=プラシーボ効果;プラセボこうか=プラセボ効果		0	0	placebo effect
+	プッシュバック		0	0	pushback (e.g. aircraft); push-back|resistance; objection
+	プンシュ		0	0	punsch; traditional Swedish arrack liqueur
+職人芸	しょくにんげい		0	0	craftsmanship; artisanship
+海食棚	かいしょくだな		0	0	wave-cut platform; abrasion platform; coastal bench
+	プレミアムフライデー;プレミアム・フライデー		0	0	Premium Friday; government-backed campaign to allow workers to go home early the last Friday of the month
+長整数	ちょうせいすう		0	0	long integer
+プラ段	プラだん;プラダン		0	1	corrugated plastic; corriboard; corflute
+プラスチック段ボール	プラスチックだんボール;プラスチックダンボール		0	1	corrugated plastic; corriboard; corflute
+彷徨変異	ほうこうへんい		0	0	fluctuation; environmental variation
+護拳	ごけん		0	0	guard (of a sword)
+海洋化学	かいようかがく		0	0	chemical oceanography; marine chemistry
+海洋工学	かいようこうがく		0	0	ocean engineering
+執刀医	しっとうい		0	0	surgeon
+	プロジェクションマッピング;プロジェクション・マッピング		0	0	projection mapping
+	プロキオン		0	0	Procyon (star in the constellation Canis Minor); Alpha Canis Minoris
+海王星外天体	かいおうせいがいてんたい		0	0	trans-Neptunian object; transneptunian object; TNO
+	プロセルピナ		0	0	Proserpina (Roman goddess); Proserpine
+海外駐在員	かいがいちゅうざいいん		0	0	overseas representative; expatriate employee; expatriate staff
+プランＢ	プランビー		0	0	plan B
+迷子石	まいごいし		0	0	glacial erratic; erratic boulder
+	プリミティーヴォ		0	0	Primitivo (wine grape variety)
+	プティヴェルド;プティ・ヴェルド		0	0	Petit Verdot (wine grape variety)
+	プロダクトプレイスメント;プロダクトプレースメント;プロダクト・プレイスメント;プロダクト・プレースメント		0	0	product placement
+	プティマンサン;プティ・マンサン		0	0	Petit Manseng (wine grape variety)
+	プルサール		0	0	Poulsard (wine grape variety)
+	プロセッコ		0	0	Prosecco (wine)|Prosecco (wine grape variety)
+壺中;壷中	こちゅう		0	0	inside a jar|coward; timid person
+壺中の天地;壷中の天地	こちゅうのてんち		0	0	another world; enchanted land; joy from drinking and forgetting about the workaday world
+郷鎮	ごうちん		0	0	township and village enterprises (in China); TVE
+混全帯公九;混全帯ヤオ九;混全帯么九	ホンチャンタイヤオチュウ		0	0	winning hand with at least one terminal or honor tile in each set
+混老頭	ホンロウトウ		0	0	winning hand consisting only of terminal and honor tiles
+	プラッツ		0	0	laboratory bench|fume hood
+	プルマンベッド;プルマン・ベッド		0	0	Pullman bed; raised pull-down bed (in a train, ship, etc.)
+	プラスマイナスゼロ;プラス・マイナス・ゼロ		0	0	no loss or gain; coming out even
+海軍陸戦隊	かいぐんりくせんたい		0	0	naval brigade; naval land forces
+プラントル数	プラントルすう		0	0	Prandtl number
+長い物には巻かれろ	ながいものにはまかれろ		0	0	if you can't beat them; join them; you can't fight city hall; if your adversaries are stronger than you, it is better to join their side than to fight them
+長い物には巻かれよ	ながいものにはまかれよ		0	0	if you can't beat them; join them; you can't fight city hall; if your adversaries are stronger than you, it is better to join their side than to fight them
+長ナス;長なす;長茄子	ながナス=長ナス;ながなす=長なす,長茄子		0	0	long, slender eggplant
+迷路庭園	めいろていえん		0	0	hedge maze; maze garden
+海外送金	かいがいそうきん		0	0	overseas remittance
+	プロってる;プロっている	5	0	0	to be really good (at something); to be as good as a professional
+海の物とも山の物ともつかない	うみのものともやまのものともつかない	i	0	0	neither fish nor fowl; hard-to-predict
+荷棚	にだな		0	0	luggage rack; baggage rack
+	プロトプテルス		0	0	Protopterus (genus of lungfish)
+	プレミス		0	0	premise
+	プレイミス		0	0	making a mistake (in a game)
+	プルリング		0	0	pull tab; pull-tab; ring pull
+	プラケース		0	0	plastic case
+	プラーク		0	0	(dental) plaque|(atheromatous) plaque
+	プラ		0	0	plastic|pula (currency of Botswana)
+	プルブイ		0	0	pull buoy; leg float
+敷かれたレール	しかれたレール		0	0	path staked out for one (by somebody else)
+海洋考古学	かいようこうこがく		0	0	marine archaeology; underwater archaeology
+職員組合	しょくいんくみあい		0	0	(white-collar) worker's union; faculty union
+長時間露光	ちょうじかんろこう		0	0	long exposure (photography)
+	プライベートゾーン;プライベート・ゾーン		0	0	private parts; intimate parts
+混走	こんそう		0	0	mixed race (of different vehicle classes)
+	プロゲーマー;プロ・ゲーマー		0	0	pro gamer; professional gamer
+	プライスレス		0	0	priceless
+プレ金	プレきん		0	0	Premium Friday; government-backed campaign to allow workers to go home early the last Friday of the month
+	プライバシーポリシー;プライバシー・ポリシー		0	0	privacy policy
+雷を落とす	かみなりをおとす		0	0	to scold severely; to thunder against; to give someone hell
+敷桁	しきげた		0	0	partition cap; upper plate; wall girder
+海境;海界;海坂	うなさか		0	0	boundary between the world of men and the world of the sea god
+混合気	こんごうき		0	0	air-fuel mixture
+混合診療	こんごうしんりょう		0	0	mixed medical care; use of both insured and uninsured medical treatments
+混合医療	こんごういりょう		0	0	mixed medical care; use of both insured and uninsured medical treatments
+海底堆積物	かいていたいせきぶつ		0	0	marine sediment
+	プレーラブ;プレイラブ;プレー・ラブ;プレイ・ラブ		0	0	playful romance; non-serious love affair
+迷いの世界	まよいのせかい		0	0	world of the lost; human realm; this world
+つぼ湯;壺湯;壷湯	つぼゆ		0	0	small (usu. round) bathtub for a single person (in a bathhouse or hot spring)
+プレミアム商品券	プレミアムしょうひんけん		0	0	premium voucher (issued as a political tool to increase consumer demand); shopping coupon
+プレミアム付き商品券;プレミアムつき商品券	プレミアムつきしょうひんけん		0	0	premium voucher (issued as a political tool to increase consumer demand); shopping coupon
+海外厨	かいがいちゅう		0	0	person who argues that everything is better abroad (esp. football); self-hating Japanese
+海外赴任	かいがいふにん		0	0	overseas assignment; overseas posting
+	プリントシール;プリント・シール		0	0	photo sticker
+海南省	かいなんしょう		0	0	Hainan Province (China)
+捷運	しょううん		0	0	rapid transit (in Taiwan)
+	プラゴミ;プラごみ		0	0	plastic waste; plastic pollution
+プラスチック塵	プラスチックごみ;プラスチックゴミ;プラスチック・ゴミ		0	1	plastic waste; plastic refuse
+起始	きし		0	0	start; beginning
+起始点	きしてん		0	0	origin (of an artery, nerve, etc.); starting point
+迷惑料	めいわくりょう		0	0	nuisance money; money paid to make up for inconvenience caused
+	プルアップレザー;プルアップ・レザー		0	0	pull up leather; oil and wax-rich leather that changes colour when flexed
+プロフィール写真	プロフィールしゃしん		0	0	profile picture (photograph); profile pic
+プロフィール画像	プロフィールがぞう		3	0	profile picture; profile pic
+のり弁;海苔弁	のりべん		0	0	nori bento
+	プチリュクス;プチ・リュクス		0	0	small luxury space (in a home)
+	プチバスト;プチ・バスト		0	0	small bust; small breasts
+長期戦略	ちょうきせんりゃく		0	0	long-term (business) strategy
+敷きパッド	しきパッド		0	0	quilted pad for beds, etc.
+	プログラムリスト;プログラム・リスト		0	0	source code listing
+	プライベートエクイティ;プライベートエクイティー;プライベート・エクイティ;プライベート・エクイティー		0	0	private equity
+混み混み;混混	こみこみ;コミコミ		0	0	crowded
+具合が悪い	ぐあいがわるい	i	0	0	unwell; in a bad state; out of sorts; in a bad way|not working properly; out of order|inconvenient; troublesome|uncomfortable; awkward|indecent; obscene
+長期滞在	ちょうきたいざい		0	0	long-term stay
+長期滞在者	ちょうきたいざいしゃ		0	0	long-stay visitor; long-term resident
+イルカ漁;いるか漁;海豚漁	イルカりょう=イルカ漁;いるかりょう=いるか漁,海豚漁		0	0	dolphin hunting; dolphin fishing
+海外留学	かいがいりゅうがく		0	0	studying abroad; studying overseas
+長いナイフの夜	ながいナイフのよる		0	0	Night of the Long Knives (1934 SA purge in Germany); Röhm Purge
+迷える子羊	まよえるこひつじ		0	0	stray sheep; lost lamb; person at a loss for what to do
+海外県	かいがいけん		0	0	overseas department (administrative division of France)
+	プリシュティナ		0	0	Pristina (Kosovo); Prishtina
+	プライア		0	0	Praia (Cape Verde)
+	プライムミニスター;プライム・ミニスター		0	0	prime minister
+	プノンペン;プノン・ペン		0	0	Phnom Penh (Cambodia)
+	プリテンショナー		0	0	(seatbelt) pretensioner
+長靴下;長くつ下	ながくつした		0	0	long socks; long sox; stockings; hose
+海南鶏飯	かいなんけいはん;ハイナンジーファン		0	0	Hainanese chicken rice
+プラスに転じる	プラスにてんじる	1	0	0	to turn into an increase; to turn into a plus; to change to an advantage
+長弓	ちょうきゅう		0	0	longbow
+	プレホスピタルケア;プレホスピタル・ケア		0	0	prehospital care (e.g. first-aid)
+プレッシャーを掛ける	プレッシャーをかける	1	0	1	to pressure; to put pressure (on); to press
+海賊党	かいぞくとう		0	0	Pirate Party (political)
+	プルポ		0	0	pulled pork
+	プレイマット;プレイ・マット		0	0	play mat; playmat
+	プロポーショナル		0	0	proportional
+長刀	ちょうとう		0	0	long sword
+長春	ちょうしゅん		0	0	everlasting spring|China rose (Rosa chinensis)
+	プロミス		0	0	promise
+	プラントベース		0	0	plant-based
+起立性調節障害	きりつせいちょうせつしょうがい		0	0	orthostatic intolerance; orthostatic dysregulation; orthostatic disturbance
+海鱒	うみます;ウミマス		0	1	sea trout; salmon trout
+鯷鰯	しこいわし;シコイワシ		0	1	Japanese anchovy (Engraulis japonica)
+鯷;鯷魚	ひしこいわし;ヒシコイワシ		0	1	Japanese anchovy (Engraulis japonica)
+鯷;鯷魚	ひしこ;ヒシコ		0	1	Japanese anchovy (Engraulis japonica)
+鯷	しこ;シコ		0	1	Japanese anchovy (Engraulis japonica)
+	プルバック		0	0	pull-back spring (toy cars, etc.)|restoration (to previous state); return|retreat; withdrawal
+	プライベートジェット;プライベート・ジェット		0	0	private jet
+	プレミアムエコノミー;プレミアム・エコノミー		0	0	premium economy
+プライベート機	プライベートき		0	0	private jet
+	プリエ		0	0	plié (ballet movement)
+担い太鼓;荷い太鼓	にないだいこ		0	0	ninaidaiko; drum carried on a pole, used in bugaku and gagaku performances
+プレソーラー粒子	プレソーラーりゅうし		0	0	presolar grain
+海なし県;海無し県	うみなしけん		0	0	land-locked prefecture
+楷	かい		0	0	regular script (of Chinese characters); square style; block style; standard style|Chinese pistache (Pistacia chinensis)
+	プラーナ		0	0	prana
+	プラーナ		0	0	Purana (Hindu sacred writings); Puranas
+海恕	かいじょ		0	0	magnanimity; forgiveness; generosity
+海帰派;海亀派	かいきは		0	0	Chinese national who returned after study or work abroad
+プロ級	プロきゅう		0	0	professional-level
+長蛇を逸す	ちょうだをいっす	5	0	0	to miss a big chance; to miss a good opportunity; to let one's enemy slip away
+	プラマイゼロ		0	0	no loss or gain; coming out even
+混ざり合う;まざり合う	まざりあう	5	0	0	to be mixed together; to be blended; to intermingle; to commingle
+	プリン		0	0	purine
+海っぺり;海っ縁	うみっぺり		0	0	seaside; by the sea
+海賊盤	かいぞくばん		0	0	pirated CD, DVD, etc.; bootleg (recording)
+海佐	かいさ		0	0	higher-grade officer rank (JMSDF)
+	プライバシーステートメント;プライバシー・ステートメント		0	0	privacy statement; privacy policy
+プロレタリアート独裁	プロレタリアートどくさい		0	0	dictatorship of the proletariat
+海尉	かいい		0	0	lower-grade officer rank (JMSDF)
+	プネウマ		0	0	pneuma (in philosophy); spirit; soul
+海将補	かいしょうほ		0	0	rear admiral (JMSDF)
+具体詩	ぐたいし		0	0	concrete poetry
+迷惑駐車	めいわくちゅうしゃ		0	0	nuisance parking; thoughtless parking
+釜山	プサン;ふざん		0	0	Busan (South Korea); Pusan
+長野	ながの		0	0	Nagano (city, prefecture)
+長門	ながと		0	0	Nagato (former province located in the west of present-day Yamaguchi Prefecture)
+	プレスコート;プレス・コート		0	0	resin-based pressed paper coating
+	プレイングカード;プレイング・カード		0	0	playing cards
+プッシュ通知	プッシュつうち		0	0	push notification
+長崎絵	ながさきえ		0	0	Nagasaki-e; print produced in Nagasaki during the Edo period
+敷引;敷引き;敷き引き	しきびき		0	0	non-refundable restoration fee (when moving out of a property); money withheld from a deposit
+長声	ちょうせい		0	0	long blast of a ship's horn
+	プラントハンガー;プラント・ハンガー		0	0	plant hanger; hanging basket
+酷暑日	こくしょび		0	0	extremely hot day
+	プッシャー		0	0	pusher; person who pushes something; thing that pushes|pusher; drug dealer|pushy person; go-getter
+	プリザーブ;プレザーブ		0	0	preserves (esp. fruit); preserve
+	プレイフル		0	0	playful
+	プロコンスル		0	0	Proconsul (extinct genus of primates)
+	プロダクティビティ;プロダクティビティー		0	0	productivity
+	プロヴィデンス;プロビデンス		0	0	providence
+	プレジャーボート;プレジャー・ボート		0	0	pleasure boat; pleasure craft
+	プレママ		0	0	mother-to-be
+海葬	かいそう		0	0	burial at sea
+長回し	ながまわし		0	0	long take (film-making); continuous shot
+	プロテインパウダー;プロテイン・パウダー		0	0	protein powder
+	プリ		0	0	print; printing
+	プードル		0	0	poodle
+長期予報	ちょうきよほう		0	0	long-range forecast (usu. weather)
+	プレフラ		0	0	Premium Friday; government-backed campaign to allow workers to go home early the last Friday of the month
+職能団体	しょくのうだんたい		0	0	professional association; professional body; professional organization; professional society
+号棟	ごうとう		0	0	suffix for building numbers
+海警	かいけい		0	0	China Coast Guard|maritime security; coast guard
+海岸堡	かいがんほ		0	0	beachhead
+長時間労働	ちょうじかんろうどう		0	0	long working hours
+海外子女	かいがいしじょ		0	0	(Japanese) children living overseas
+プリント地	プリントじ		0	0	print (fabric)
+職業観	しょくぎょうかん		0	0	one's views on occupations (careers, jobs, etc.)
+プラス成長	プラスせいちょう		0	0	positive growth
+長期債	ちょうきさい		0	0	long-term bond
+巷で話題;ちまたで話題	ちまたでわだい		0	0	much-talked-about; recently popular; in vogue
+	プレッジ		0	0	pledge
+	プロモ		0	0	promo; promotion
+プライベート出産	プライベートしゅっさん		0	0	giving birth at home; home delivery; home birth

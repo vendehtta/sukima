@@ -1,0 +1,3445 @@
+然して;而して	そして;しかして		5	1	and; and then; thus; and now
+和やか;柔やか	にこやか		5	1	smiling; beaming; radiant; bright
+列記	れっき		1	0	list; enumeration
+碌;陸	ろく		0	1	satisfactory; decent; good; proper
+阿蘭陀;和蘭;和蘭陀	オランダ		3	1	Netherlands; Holland
+希臘	ギリシャ;ギリシア;ギリシヤ		3	1	Greece
+	ラベル;レーベル		3	0	label (i.e. sticker)|label (i.e. record label)
+	レコーダー;リコーダー;レコーダ;リコーダ		3	0	recorder (e.g. tape recorder, time recorder); recording device|recorder (musical instrument); English flute
+	リノベーション;リノヴェーション;レノベーション;レノヴェーション		0	0	renovation
+	リハビリ;レハビリ		3	0	rehabilitation
+	リバース;レバース		0	0	reverse|rebirth|vomit
+	リファレンスガイド;レファレンスガイド;リファレンス・ガイド;レファレンス・ガイド		0	0	reference guide
+	リリーフ;レリーフ		3	0	relief (e.g. pitcher)|relief (e.g. bas relief)
+	レーキ		0	0	rake|lake (insoluble pigment)
+	レーク;レイク		3	0	lake
+	レーサー		3	0	racer
+	レーザー;レーザ		3	0	laser; Light Amplification by Stimulated Emission of Radiation
+	レーザーディスク;レーザー・ディスク		3	0	laser disk; LD
+	レーザープリンタ;レーザープリンター;レーザー・プリンタ;レーザー・プリンター		0	0	laser printer
+	レーザーメス		0	0	laser scalpel
+	レーシングカー;レーシング・カー		3	0	racing car
+	レース		3	0	race
+	レーゾンデートル;レゾンデートル;レーゾン・デートル;レゾン・デートル		0	0	raison d'être; reason for being; reason for someone or something's existence
+	レーダー;レーダ		3	0	radar
+	レーダーガン		0	0	radar gun
+	レート;レイト		3	0	rate|late|rating; ranking
+	レーニニズム		0	0	Leninism
+	レーバーユニオン;レイバーユニオン;レーバー・ユニオン;レイバー・ユニオン		0	0	labor union; labour union
+	レーベンスフィロゾフィー		0	0	philosophy of life
+	レーヨン;レイヨン		3	0	rayon
+	レール		3	0	rail (track)|curtain rail|groundwork; spadework; preparations; arrangements
+	レーン;レイン		3	0	lane|rain|reinforcement
+	レア;レアー;レイアー;レイア		3	0	rare; uncommon; unusual|rare; lightly cooked|rhea (bird of family Rheidae)|Rhea (Greek goddess)|Rhea (moon of Saturn)
+	レアメタル;レア・メタル		0	0	rare metal; minor metal
+	レイ		0	0	lei (garland of flowers)|lei (plural of leu; currency of Rumania and Moldova)
+	レイアウト		3	0	layout
+	レイアウトシステム		0	0	layout-system
+	レイオフ		3	0	(temporary) layoff
+	レイシズム		0	0	racism
+	レイシャリズム		0	0	racialism
+	レイズ		0	0	raising (bet)|raising (object); lifting|raising (topic); bringing up|raising (children); rearing|raising (building); erecting
+	レイトレーシング		0	0	ray-tracing
+	レイニー		0	0	rainy
+	レイプ		3	0	rape; sexual assault
+	レイマン		0	0	layman
+	レイヤー;レイヤ		0	0	layer|cosplayer (someone who participates in cosplay); cosplayers
+	レイヤードカット;レイヤード・カット		0	0	layered cut
+	レイヤードルック;レイヤード・ルック		0	0	layered look
+	レインコート;レーンコート;レインコウト;レインコト;レーン・コート		5	0	raincoat; mackintosh; macintosh; trench coat
+	レインジ		0	0	range
+	レインボーフィッシュ;レインボー・フィッシュ		3	0	rainbow fish
+	レオタード		3	0	leotard
+	レオポン		0	0	leopon (offspring born of a male leopard and a female lion)
+	レガーズ;レガース		3	0	leg guards; shin guard; leg pad
+	レガッタ		3	0	regatta
+	レキシコン		0	0	lexicon (of a person, branch of knowledge, etc.); vocabulary|lexicon; dictionary (esp. of ancient Greek, Latin, Hebrew, etc.)
+	レギュラー		5	0	regular|regular member (e.g. of football team, etc.)|regular (petrol, gasoline)
+	レギュラーチェーン;レギュラー・チェーン		0	0	regular chain store
+	レギュラーメンバー;レギュラー・メンバー		0	0	regular member
+	レギュレーション;レギュラシオン		0	0	regulation
+	レギンス		0	0	leggings
+	レクイエム		3	0	requiem
+	レクチャー;レクチャ		3	0	lecture
+	レクリエーション;レクリェーション;リクリエーション;リクリェーション		5	0	recreation|re-creation
+	レグホン;レグホーン		0	0	Leghorn (var. of chicken)
+	レグルス		0	0	Regulus (star in the constellation Leo); Alpha Leonis
+	レゲエ		3	0	reggae
+	レコーディング		3	0	recording
+	レコード		5	0	record (e.g. LP)|record (e.g. in sports)|record (data structure)
+レコードの溝	レコードのみぞ		0	0	record groove
+	レコードプレーヤー;レコード・プレーヤー		0	0	record player
+	レコードホルダー;レコード・ホルダー		0	0	record holder
+レコード屋	レコードや		0	0	record shop
+レコード分離キャラクタ	レコードぶんりキャラクタ		0	0	record separator; RS
+	レコメンデーション		0	0	recommendation
+	レザー;レーザー		3	0	leather|razor
+	レザーウエア;レザー・ウエア		0	0	leather wear
+	レザーカット;レザー・カット		0	0	razor cut
+	レザークラフト;レザー・クラフト		0	0	leather craft
+	レザークロス		0	0	leathercloth
+	レシート		5	0	receipt; cash-register slip
+	レシーバー;レシーバ		3	0	receiver
+	レシーブ		3	0	receiving (a ball)
+	レシオ		0	0	ratio
+	レシチン		0	0	lecithin
+	レシテーション		0	0	recitation
+	レジ		3	0	(cash) register|cashier
+レジオネラ菌	レジオネラきん		0	0	Legionella pneumophila (bacteria that causes Legionnaires' disease)
+レジオネラ症	レジオネラしょう		0	0	Legionnaires' disease
+	レジオンドヌール;レジオン・ドヌール		0	0	Legion of Honour; highest order of merit in France
+	レジスター;レジスタ		3	0	register|resistor
+	レジスタンス		3	0	resistance (movement)|popular resistance against a military invasion (esp. of that by the French against the Nazis in World War II)
+	レジデンス		3	0	residence
+	レジュメ;レジメ		0	0	summary; digest; outline; abstract
+	レジャー		5	0	leisure
+	レジャーウエア;レジャー・ウエア		0	0	leisure wear
+	レジャーマーケット;レジャー・マーケット		0	0	leisure market
+	レジョナリズム		0	0	regionalism
+	レス		3	0	response|less|-less|loess|wrestling
+	レスキュー		3	0	rescue
+	レスト		3	0	rest
+	レストハウス;レスト・ハウス		0	0	rest house
+	レストラン;レストラント		5	0	restaurant (esp. Western-style)
+	レストランシアター;レストラン・シアター		0	0	dinner theater; dinner theatre; supper club
+	レストルーム;レスト・ルーム		0	0	rest room
+	レズビアン;レスビアン		0	0	lesbian
+	レスピレーター		0	0	respirator
+	レスポンス;リスポンス		0	0	response
+	レスリング		3	0	wrestling
+	レズ		3	0	lesbian; dyke; lesbo
+	レセプション;リセプション		3	0	reception
+	レセプト		0	0	medical prescription|medical practitioners' receipt for health insurance claim
+	レゾナンス		0	0	resonance
+	レゾリューション		0	0	resolution
+	レター		3	0	letter
+	レターヘッド		0	0	letterhead
+	レタス		3	0	lettuce (Lactuca sativa)
+	レタッチ;リタッチ		0	0	retouch; retouching; touch-up|tagging up
+	レタリング		3	0	lettering
+	レッカー		3	0	tow truck; wrecker
+	レッグウォーマー;レッグウオーマー;レッグ・ウォーマー;レッグ・ウオーマー		0	0	leg warmers
+	レッサーパンダ;レッサー・パンダ		0	0	red panda (Ailurus fulgens); lesser panda
+	レッスン		3	0	lesson
+	レッセフェール;レッセ・フェール;レセフェール;レセ・フェール		0	0	laissez-faire
+	レッテル		3	0	label; sticker
+	レッド		3	0	red
+	レッドテープ;レッド・テープ		0	0	red tape
+	レッドパージ;レッド・パージ		3	0	red purge
+	レディー;レディ		3	0	lady|ready
+	レディース;レディス;レディーズ;レディズ;レーディス;レーディース		0	0	ladies' (fashion, etc.)|female bōsōzoku gang
+	レディーズファースト;レディファースト;レディーファースト;レディ・ファスト		0	0	ladies first
+	レディーメイド;レディーメード		0	0	ready-made
+	レトリック		3	0	rhetoric
+	レトルト		3	0	retort; sealed plastic pouch typically containing ready-made sauce or stew; boil-in-the-bag|retort; glass vessel used for distillation (now largely obs.)
+レトルト食品	レトルトしょくひん		0	0	packed and sterilised food; retort pack
+	レトロ		3	0	retro; nostalgic; old-fashioned
+	レトロウイルス		0	0	retrovirus
+	レナンバ		0	0	renumber
+	レニウム		0	0	rhenium (Re)
+	レバー		3	0	lever; joystick|liver
+黎巴嫩	レバノン		3	1	Lebanon
+	レパートリー;レパートリ;レペルトワール		3	0	repertoire; repertory
+	レパートリーシステム;レパートリー・システム		0	0	repertory system
+	レビュー;レヴュー		3	0	review
+	レビュアー;レビューワー;レビューアー		0	0	reviewer
+	レフ		3	0	reflex camera|reflector|lev (Bulgarian currency)
+	レファレンス;リファレンス		0	0	reference
+	レファレンスサービス;レファレンス・サービス;リファレンスサービス;リファレンス・サービス		0	0	reference service
+	リファレンスブック;リファレンス・ブック;レファレンスブック;レファレンス・ブック		0	0	reference book
+	レフェリー;レフリー		3	0	referee
+	レフェリーポジション;レフェリー・ポジション		0	0	referee's position
+	レフト		3	0	left
+	レフトウイング;レフト・ウイング		0	0	left wing
+	リフレクター;レフレクター;リフレクタ;レフレクタ		0	0	reflector
+	レフレックスカメラ;レフレックス・カメラ		0	0	reflex camera
+	レプラ		3	0	leprosy
+	レプリカ		3	0	replica
+	レベル;レヴェル		5	0	level; standard; amount; degree|level (plane); floor; storey (story); layer|spirit level; (surveyor's) level|minor release sequence number (software versioning)|rebel
+	レベルアップ;レベル・アップ		0	0	leveling up; raising the level (of); boosting; improving
+	レベルダウン;レベル・ダウン		0	0	lowering the level
+	レボリューション		0	0	revolution
+	レボルト		0	0	revolt
+	レボルバー		0	0	revolver
+	レポ		0	0	report; paper|reportage
+	リポーター;レポーター		3	0	reporter
+	レポート;リポート		5	0	report; paper|reportage
+	レモネード		0	0	lemonade
+檸檬	レモン;れもん		5	1	lemon
+	レモンイエロー;レモン・イエロー		0	0	lemon yellow
+	レモンスカッシュ;レモン・スカッシュ		0	0	lemon squash
+	レモンティー;レモン・ティー		0	0	lemon tea
+	レヤーケーキ		0	0	layer cake
+	レリーズ		0	0	remote shutter release; cable release
+	レールバス;レール・バス		0	0	rail bus
+	レングス		3	0	length
+	レンジ		3	0	range; stove; cooker|microwave oven
+	レンジフード;レンジ・フード		0	0	range hood; exhaust hood
+	レンジャー;レインジャー;レーンジャー		3	0	ranger
+	レンズ		5	0	lens
+	レンズフード;レンズ・フード		0	0	lens hood
+	レンタカー		3	0	rental car; rent-a-car; hired auto|car rental agency; car hire agency; hire car agency
+	レンタサイクル		0	0	bicycle rental; bike rental|rental bicycle
+	レンタル		5	0	rental
+	レンタルシステム;レンタル・システム		0	0	rental system
+	レンタルビデオ;レンタル・ビデオ		3	0	rental video|video rental shop
+	レンタルルーム;レンタル・ルーム		0	0	rental room
+	レンダリング		0	0	rendering
+	レントゲン		5	0	X-ray|roentgen (unit of ionizing radiation)
+	レンマ		0	0	lemma
+一;１;壱;弌;壹	いち		6	0	one|best|first; foremost|beginning; start|a (single); one (of many)
+餌	えさ;え;エサ		6	0	(animal) feed; fodder; pet food|bait; lure; enticement
+餌食	えじき		0	0	prey; victim
+宴;讌	うたげ;えん		5	0	party; banquet; feast
+芽ぐむ;萌む	めぐむ	5	0	0	to bud; to sprout
+格闘;挌闘	かくとう		6	0	hand-to-hand fighting; grappling; scuffling
+鎌止め	かまどめ		0	0	cutting grass and trees is prohibited
+鎌首	かまくび		0	0	sickle-shaped neck (e.g. snake, praying mantis); crooked neck; gooseneck
+鎌倉時代	かまくらじだい		0	0	Kamakura period (1185-1333 CE)
+鎌足	かまあし		0	0	legs bowed in; sitting with heels spread apart
+鎌鼬	かまいたち;カマイタチ		0	0	cut in the skin caused by a vacuum formed by a whirlwind|mythical weasel-like creatures riding on whirlwinds and inflicting sharp, painless wounds
+完結	かんけつ		4	0	conclusion; completion
+完結文	かんけつぶん		0	0	sentence
+完済	かんさい		1	0	full payment; liquidation
+完熟	かんじゅく		1	0	full ripeness; full maturity
+完遂	かんすい;かんつい		1	0	successful execution; accomplishment; completion; fulfillment
+完成	かんせい		7	0	complete; completion|perfection; accomplishment
+完成品	かんせいひん		0	0	finished product; finished goods; completed article
+完全	かんぜん		7	0	perfect; complete
+完全コピー	かんぜんコピー		0	0	exact copy
+完全主義者	かんぜんしゅぎしゃ		0	0	perfectionist
+完走	かんそう		4	0	finishing (a race); running the whole distance; reaching the goal; staying the course
+完敗	かんぱい		4	0	complete defeat; utter defeat; annihilation|to be completely defeated; to be beaten hollow
+完備	かんび		1	0	(being) fully equipped; (being) fully furnished|completeness
+完膚なきまで;完膚無きまで;完膚無き迄	かんぷなきまで		0	0	completely; thoroughly; horribly; without exception
+完封	かんぷう		5	0	complete blockade (seal); baseball shutout
+完訳	かんやく		1	0	complete translation
+完了	かんりょう		6	0	completion; conclusion|perfect (tense, form, aspect)
+顔;貌;顏	かお;がん=顔		7	0	face; visage|look; expression; countenance|honor; honour; face|influence; notoriety
+願わくは;希わくは	ねがわくは		5	0	I pray; I wish
+希求;冀求	ききゅう		1	0	longing; great desire; aspiration
+希元素;稀元素	きげんそ		0	0	rare element
+希釈;稀釈	きしゃく		0	0	dilution
+希釈液	きしゃくえき		0	0	diluted solution
+希少価値;稀少価値	きしょうかち		0	0	scarcity value; rarity value; preciousness
+希土類;稀土類	きどるい		0	0	rare earth
+希望;冀望	きぼう		7	0	hope; wish; aspiration
+希望価格	きぼうかかく		0	0	asking price
+希望者	きぼうしゃ		0	0	applicant; candidate; person interested in doing something; person wanting to do something
+希硫酸;稀硫酸	きりゅうさん		0	0	dilute sulfuric acid; dilute sulphuric acid
+希少;稀少	きしょう		4	0	scarce; rare
+希世;稀世	きせい		0	0	rare; uncommon
+記す;誌す;識す	しるす;きす=記す	5	7	0	to write down; to note; to jot down|to remember
+形;容;貌	かたち;よう=容		7	0	form; shape; figure|visage
+県;縣	けん		5	0	prefecture (Japan); county (China, Taiwan, Norway, etc.); department (France); province (Italy, Spain, etc.)
+県営	けんえい		4	0	(under) prefectural management
+県下	けんか		4	0	in the prefecture; prefectural
+県会	けんかい		1	0	prefectural assembly
+県議	けんぎ		5	0	prefectural assembly member
+県警	けんけい		5	0	prefectural police
+県知事	けんちじ		5	0	prefectural governor
+県庁	けんちょう		7	0	prefectural office
+県庁所在地	けんちょうしょざいち		0	0	prefectural capital
+県道	けんどう		4	0	prefectural road
+県内	けんない		5	0	within the prefecture
+県民	けんみん		5	0	citizen of a prefecture; prefectural citizen
+県民会館	けんみんかいかん		0	0	prefectural meeting hall; civic center; community hall
+県立	けんりつ		7	0	prefectural; managed by a prefectural government
+後	あと		7	0	behind; rear|after; later|remainder; the rest|more (e.g. five more minutes); left|also; in addition
+後	のち		5	1	later; afterwards|future|after one's death
+後から後から	あとからあとから		0	0	one after another; in rapid succession
+後で	あとで		0	1	afterwards
+後の方	あとのほう		0	0	later
+遅れを取る;遅れをとる;後れを取る;後れをとる	おくれをとる	5	1	0	to fall behind; to lag behind
+後れ毛;おくれ毛	おくれげ		0	0	straggling hair
+後ろ;後	うしろ		7	0	back; behind; rear
+後ろ姿;後姿	うしろすがた		4	0	retreating figure; appearance from behind
+後ろ盾;後ろだて;後ろ楯	うしろだて		4	0	backing; support; backer; supporter|shield that protects one's back
+後ろ足	うしろあし		0	0	hind foot; hind-legs
+後遺症	こういしょう		5	0	prognostic symptoms; after-effect
+後胤	こういん		0	0	descendant; scion
+後援	こうえん		7	0	support; backing
+後押し	あとおし		4	0	pushing; backing; boosting; supporting|pushing from behind (a cart, etc.); pusher
+後家	ごけ		0	0	widow
+後回し	あとまわし		6	0	putting off; postponing
+後悔	こうかい		6	0	regret; repentance; remorse
+後学	こうがく		0	0	younger scholar|future reference
+後釜	あとがま		0	0	successor; replacement|second wife
+後期	こうき		7	0	latter period; second half; late stage; third trimester
+後期印象派	こうきいんしょうは		0	0	post-impressionism; postimpressionism
+後記	こうき		1	0	postscript|undermentioned; described below
+後技	うしろわざ		0	0	Aikido rear defence (defense)
+後金	あときん		0	0	rest of the payment
+後継	こうけい		5	0	succession|successor
+後継者	こうけいしゃ		0	0	successor
+後件	こうけん		0	0	consequent (in logic)
+後見	こうけん		4	0	guardianship; guardian|(theatrical) assistant; prompter
+後顧	こうこ		0	0	looking back; worry; anxiety
+後ろ向き;後向き	うしろむき		6	0	back-facing; backwards|backward-looking; retrogressive; reactionary; retrospective
+後妻	ごさい;こうさい		1	0	second wife
+後作	あとさく		0	0	second crop
+後産	あとざん;のちざん		0	0	placenta; afterbirth; secundina
+後嗣	こうし		0	0	heir; successor
+後始末;跡始末	あとしまつ		6	0	settlement (of affairs); remedial measures; cleaning up afterwards
+後事	こうじ		0	0	future affairs; affairs after one's death
+後室	こうしつ		0	0	dowager; widow
+後者	こうしゃ		7	0	the latter
+後手	ごて		4	0	losing initiative; being forestalled|second move (in go or shogi); moving second; person with the second move|rear guard
+後述	こうじゅつ		0	0	mentioning later; discussing below
+後書き;後書	あとがき		6	0	afterword; postscript
+後場	ごば		0	0	afternoon session (stock exchange); afternoon trading
+後進国	こうしんこく		1	0	undeveloped country; third world country
+後塵	こうじん		0	0	trailing dust; dust left by someone running ahead
+後世	こうせい		4	0	posterity; future life; life to come
+後生	こうせい		0	0	younger people; future generations
+後生	ごしょう		0	0	afterlife
+後生大事	ごしょうだいじ		1	0	with religious zeal; with utmost devotion; take great care of
+後先	あとさき		0	0	front and rear; before and after; both ends; beginning and end|order; sequence|consequences|context
+後続	こうぞく		5	0	succeeding; following; trailing; next
+後退	こうたい		5	0	retreat; falling back; moving backwards; reversing|recession; waning|backspace (key)
+後退文字	こうたいもじ		0	0	backspace character; BS
+後端	こうたん		0	0	(tail) end
+後置	こうち		0	0	back-end|postposition
+後追い;跡追い	あとおい		1	0	trailing; chasing after|imitation; copy
+後追い自殺	あとおいじさつ		0	0	following someone's example, and committing suicide
+後ほど;後程	のちほど		0	0	later on; eventually; afterwards
+後天的	こうてんてき		5	0	a posteriori; acquired
+後添い	のちぞい		0	0	one's second wife
+後頭部	こうとうぶ		0	0	back of head
+後日	ごじつ;ごにち		4	0	in the future; another day; later
+後任	こうにん		5	0	successor
+後年	こうねん		1	0	future years; in (one's) later years
+後輩	こうはい		7	0	junior (at work, school, etc.); younger people; younger student
+後発	こうはつ		4	0	starting late; late departure
+後発品	こうはつひん		0	0	generic (drug); me-too (drug)
+後半	こうはん		7	0	second half; latter half
+後半生	こうはんせい		1	0	latter half of one's life
+後部	こうぶ		5	0	rear; stern
+後払い	あとばらい;ごばらい		1	0	deferred payment
+後片付け;後かたづけ;後片づけ;跡片付け;跡片づけ;跡かたづけ	あとかたづけ		6	0	tidying up; clearing up; cleaning up; clearing away
+後編;後篇	こうへん		1	0	latter part (of book, etc.); sequel; concluding part
+後方	こうほう		7	0	behind; in the rear; in back
+後方地域	こうほうちいき		0	0	rear area
+後方地域警備	こうほうちいきけいび		0	0	rear area security
+後方連絡線	こうほうれんらくせん		0	0	lines of communication
+後味	あとあじ		1	0	aftertaste
+後戻り	あともどり		6	0	going backward; turning back; backtracking; doubling back|retrogression; relapse; returning to a bad state
+後略	こうりゃく		0	0	omitting the rest
+後列	こうれつ		1	0	rear; back row
+後裔	こうえい		0	0	descendant; scion
+再び;二度	ふたたび		7	0	again; once more; a second time
+山葵;和佐比	わさび;ワサビ		5	1	wasabi (Wasabia japonica); Japanese horseradish
+司る;掌る;司どる	つかさどる	5	3	0	to rule; to govern; to administer
+誌	し		4	0	magazine
+誌上	しじょう		1	0	in a magazine
+誌等で	しとうで		0	0	in magazines like ...
+誌面	しめん		1	0	page of a magazine
+次男;二男	じなん		6	0	second son
+爾後;而後	じご		0	0	thereafter
+爾来;而来	じらい		0	0	since then; after that
+而立	じりつ		0	0	age 30
+若布;和布;稚海藻;裙蔕菜	わかめ;ワカメ		5	1	wakame (species of edible brown seaweed, Undaria pinnatifida)
+掌握	しょうあく		4	0	grasping; seizing; holding; commanding
+掌中	しょうちゅう		1	0	in the hand; (something) easily manipulated
+掌中の玉	しょうちゅうのたま		0	0	apple of one's eye
+掌紋	しょうもん		0	0	palm print
+掌理	しょうり		0	0	rule of law; administration of justice
+昌平	しょうへい		0	0	peace; tranquility; tranquillity
+尻;臀;後	しり		6	0	buttocks; behind; rump; bottom|undersurface; bottom|last place; end|consequence
+仁王門;二王門	におうもん		0	0	Deva gate; temple gate guarded by fierce Deva Kings; temple gate of the Nio
+跡継ぎ;後継ぎ;跡継;後継	あとつぎ		1	0	heir; inheritor|successor
+舌	した		7	0	tongue|tongue-like object; clapper (of a bell); talon (of a lock)
+舌禍	ぜっか		0	0	careless remark; incriminating remark; unfortunate statement; slip of the tongue
+舌鼓を打つ	したつづみをうつ	5	0	0	to smack one's lips at; to eat with relish
+舌先	したさき		0	0	tip of tongue
+舌戦	ぜっせん		1	0	war of words
+舌足らず;舌たらず;舌っ足らず	したたらず=舌足らず,舌たらず;したったらず=舌っ足らず		1	0	lisping|poorly expressed; unclear (wording); imprecise (expression); inadequate (explanation)
+舌打ち;舌うち	したうち		1	0	smacking lips; clicking tongue; tut-tut
+然るに;而るに	しかるに		0	1	however; nevertheless; but; and yet
+双子;二子;ふた子	ふたご;そうし=双子		6	0	twins; twin
+遅らす;後らす;遅す	おくらす	5	5	0	to delay; to postpone; to slow down; to retard
+遅らせる;後らせる	おくらせる	1	1	0	to delay; to postpone; to put off; to slow down
+遅れ;後れ	おくれ		7	0	delay; lag; postponement; falling behind
+兆す;萌す	きざす	5	0	0	to show signs; to have symptoms; to give indications (of)|to bud; to germinate; to sprout
+同	どう		5	0	the same; the said|likewise
+同い年	おないどし		1	0	the same age
+同じ	おなじ;おんなじ		6	0	same; identical; equal; uniform|anyway; anyhow; in either case
+同じく	おなじく		4	0	similarly; same (idea); same (name)
+同じよう;同じ様	おなじよう		0	0	similar
+同じる	どうじる	1	1	0	to agree
+同じ年	おなじとし;おなじどし		0	0	same age
+同ずる	どうずる	1	0	0	to agree
+同位	どうい		1	0	the same rank; the same digit
+同位元素	どういげんそ		0	0	isotope
+同位体	どういたい		0	0	isotope
+同意	どうい		7	0	agreement; consent; approval; assent|same opinion; same view|same meaning
+同意義	どういぎ		0	0	the same meaning
+同意見	どういけん		0	0	the same opinion
+同意語	どういご		0	0	synonym
+同異	どうい		0	0	similarities and differences
+同一	どういつ		7	0	identical; same; one and the same; equal|fair; equal treatment; without discrimination
+同一視	どういつし		0	0	viewing and treating as one; regarding as the same; equating one thing with another; identification
+同一人	どういつにん		0	0	the same person
+同音	どうおん		5	0	homophony; same pronunciation; same sound|unison; same pitch|(in) one voice; (speaking in) unison
+同音異義語	どうおんいぎご		0	0	homophone; homonym
+同音語	どうおんご		0	0	homophone
+同化	どうか		6	0	assimilation; absorption|adaptation|assimilation; anabolism|assimilation (phonology)
+同化作用	どうかさよう		0	0	assimilation; metabolism; anabolism
+同価	どうか		0	0	equivalent
+同家	どうけ		0	0	the said family; the same family
+同格	どうかく		1	0	the same rank; equality|apposition
+同学年	どうがくねん		0	0	same year in school
+同感	どうかん		6	0	same feeling; same sentiment; same opinion; sympathy
+同期	どうき		7	0	same period; corresponding period|same year (of graduation, entering a company, etc.); contemporary; classmate|synchronization; synchronism
+同期式	どうきしき		0	0	synchronization; synchronisation
+同期信号	どうきしんごう		0	0	synchronous idle; SYN
+同期生	どうきせい		0	0	classmate; graduates in the same class|wrestlers who began their professional careers in the same tournament
+同期通信	どうきつうしん		0	0	synchronous communication
+同気	どうき		0	0	same temperament; same turn of mind
+同義	どうぎ		1	0	same meaning; synonymy
+同義語	どうぎご		1	0	synonym
+同級	どうきゅう		4	0	the same grade; same class
+同級生	どうきゅうせい		7	0	classmate
+同居	どうきょ		7	0	coexistence; living together
+同居人	どうきょにん		0	0	person living with a family; lodger|housemate; flatmate; roommate
+同郷	どうきょう		4	0	same village; same town; same province
+同業	どうぎょう		4	0	same trade; same business; same profession
+同業者	どうぎょうしゃ		0	0	person in the same line of business; people in the same trade; the trade; the profession
+同業組合	どうぎょうくみあい		0	0	trade association; craft; guild
+同局	どうきょく		5	0	the said bureau; the same bureau
+同訓	どうくん		0	0	kun homophone
+同慶	どうけい		0	0	matter for mutual congratulation
+同系	どうけい		1	0	affiliated; akin
+同穴	どうけつ		0	0	being buried in the same grave
+同月	どうげつ		5	0	the same month
+同権	どうけん		0	0	the same rights; equal rights
+同県	どうけん		5	0	the same prefecture
+同語反復;同語反覆	どうごはんぷく		0	0	tautology
+同好	どうこう		4	0	similar tastes
+同好会	どうこうかい		0	0	association of like-minded people
+同好者	どうこうしゃ		0	0	people of similar tastes
+同工異曲	どうこういきょく		0	0	equal workmanship but different style
+同校	どうこう		5	0	same school
+同行	どうぎょう		0	0	fellow pilgrim; fellow practicer of austerities
+同行	どうこう		5	0	accompanying; travelling together; traveling together|same bank
+同行者	どうこうしゃ		0	0	companion; comrade; escort; member of a party
+同国	どうこく		5	0	the same country; the same province; the said country
+同国民	どうこくみん		0	0	fellow countrymen
+同根	どうこん		1	0	same root; same origin
+同罪	どうざい		1	0	same crime; being equally guilty
+同士	どうし;どし		7	0	fellow; mutual; companion; comrade
+同志	どうし		7	0	like-mindedness; (being of the) same mind; shared sentiment|comrade; fellow; kindred soul
+同志会	どうしかい		0	0	association of kindred spirits
+同志的	どうしてき		0	0	companionable
+同氏	どうし		5	0	the said person; he; she|same surname
+同紙	どうし		0	0	the same newspaper
+同視	どうし		0	0	treating alike
+同誌	どうし		0	0	same magazine
+同事	どうじ		0	0	the same event; no change (on the stock market)
+同字	どうじ		0	0	the same character
+同時	どうじ		7	0	simultaneous; concurrent; same time; synchronous
+同時に	どうじに		3	0	coincident with; while; simultaneously
+同時代	どうじだい		4	0	the same age; same period
+同軸ケーブル	どうじくケーブル		0	0	coaxial cable
+同室	どうしつ		4	0	same room|sharing a room; occupying the same room
+同質	どうしつ		1	0	same quality; same nature; homogeneous
+同質的	どうしつてき		0	0	homogeneous
+同社	どうしゃ		5	0	the same firm
+同車	どうしゃ		0	0	riding in the same car|same car
+同種	どうしゅ		5	0	same kind (race); homogeneousness
+同種同文	どうしゅどうぶん		0	0	same race and same language
+同種類	どうしゅるい		0	0	the same kind
+同趣味	どうしゅみ		0	0	the same interests
+同宗	どうしゅう		0	0	the same sect
+同舟	どうしゅう		0	0	shipmates; fellow passengers
+同宿	どうしゅく;どうじゅく		0	0	lodging in the same place
+同所;同処	どうしょ		0	0	the same place; the same address; the said place
+同書	どうしょ		0	0	the same book; the said book; ibid.
+同省	どうしょう		5	0	the said ministry; the same ministry
+同上	どうじょう		6	0	same as above; ditto; ibid.
+同乗	どうじょう		4	0	riding together; riding with
+同情	どうじょう		7	0	sympathy; compassion; pity
+同情者	どうじょうしゃ		0	0	sympathizer; sympathiser
+同情心	どうじょうしん		0	0	sympathy; compassion
+同職	どうしょく		0	0	the same occupation; the said occupation
+同色	どうしょく		1	0	same color; same colour
+同信	どうしん		0	0	the same faith
+同心	どうしん		1	0	concentricity|same mind; unanimity|policeman; constable in the Edo period
+同心円	どうしんえん		1	0	concentric circles
+同人雑誌	どうじんざっし;どうにんざっし		0	0	magazine published by like-minded people; fanzine; zine
+同人種	どうじんしゅ		0	0	racial identity; same race
+同仁	どうじん		0	0	universal benevolence
+同仁教会	どうじんきょうかい		0	0	Universalist Church
+同数	どうすう		4	0	same number
+同勢	どうぜい		0	0	party; company
+同姓	どうせい		6	0	same surname
+同性	どうせい		6	0	same sex
+同性愛	どうせいあい		5	0	homosexual love
+同棲;同せい	どうせい		6	0	cohabitation (usu. of a romantically involved couple); living together
+同席	どうせき		5	0	presence; sitting with; being with
+同説	どうせつ		0	0	the same opinion
+同船	どうせん		4	0	the same ship; taking the same ship
+同前	どうぜん		0	0	same as above; ditto; ibid.
+同然	どうぜん		4	0	similar to; same; right; proper
+同祖	どうそ		0	0	common ancestor
+同素体	どうそたい		0	0	allotrope
+同相	どうそう		0	0	the said (cabinet) minister|in-phase (component of a wave)|homeomorphism
+同窓	どうそう		4	0	being a graduate of the same school; person who went to the same school; fellow alumnus
+同窓会	どうそうかい		6	0	alumni association; graduates' association; alumni meeting; class reunion
+同窓生	どうそうせい		0	0	graduate of the same school; fellow alumnus; (former) schoolmate
+同族	どうぞく		1	0	same family (race, tribe)
+同族会	どうぞくかい		0	0	family council; family company
+同族会社	どうぞくがいしゃ;どうぞくかいしゃ		0	0	family corporation; family company; affiliated concern
+同村	どうそん		0	0	same village; that village
+同体に	どうたいに		0	0	as one; together
+同断	どうだん		0	0	the same; ditto
+同値	どうち		0	0	(logical) equivalence
+同値性	どうちせい		0	0	equivalency; equivalency property
+同地	どうち		5	0	the same place; that place
+同町	どうちょう		5	0	the same town; that town
+同調	どうちょう		4	0	sympathy; agreement with; alignment; conformity
+同調者	どうちょうしゃ		0	0	fellow traveler; fellow traveller; sympathizer; sympathiser
+同定	どうてい		1	0	identification
+同程度	どうていど		0	0	same level; same extent
+同店	どうてん		5	0	the same store; the same shop
+同点	どうてん		5	0	same score; deadlock; tie; draw
+同党	どうとう		5	0	the same political party
+同等	どうとう		6	0	equality; equal; same rights; same rank
+同道	どうどう		0	0	going with; accompanying
+同日	どうじつ		5	0	the same day
+同年	どうねん		5	0	that year; same year; same age
+同年輩	どうねんぱい		0	0	persons of the same age
+同派	どうは		0	0	same sect|same faction
+同輩	どうはい		0	0	fellows; comrade; colleague; one's equal
+同伴	どうはん		6	0	accompanying; being accompanied by; going with
+同伴者	どうはんしゃ		1	0	companion
+同藩	どうはん		0	0	the same clan
+同筆	どうひつ		0	0	the same handwriting
+同病	どうびょう		4	0	the same sickness
+同病相憐れむ;同病相哀れむ	どうびょうあいあわれむ		0	0	fellow sufferers pity each other
+同父母	どうふぼ		0	0	the same parents
+同封	どうふう		6	0	enclosing (e.g. with a letter)
+同腹	どうふく		0	0	born of the same mother; kindred spirits
+同腹仔	どうふくし		0	0	litter
+同分母	どうぶんぼ		0	0	common denominator
+同文	どうぶん		1	0	same text; same wording|same script; same language
+同文通達	どうぶんつうたつ		0	0	(Papal) encyclical
+同文同種	どうぶんどうしゅ		0	0	same race and same script
+同朋	どうぼう;どうほう		1	0	companions; fellows
+同胞愛	どうほうあい		0	0	brotherly love
+同邦	どうほう		0	0	the same country
+同房	どうぼう		0	0	same room; sharing a room; sharers of a room|same prison cell; sharing a cell
+同名異人	どうめいいじん		0	0	namesake; person with the same name
+同盟休校	どうめいきゅうこう		0	0	student strike
+同盟軍	どうめいぐん		0	0	allied armies
+同盟国	どうめいこく		0	0	ally (of another nation)
+同盟条約	どうめいじょうやく		1	0	treaty of alliance
+同盟怠業	どうめいたいぎょう		0	0	go-slow strike
+同盟罷業	どうめいひぎょう		0	0	strike
+同門	どうもん		1	0	fellow student
+同夜	どうや		5	0	the same night; that night
+同役	どうやく		0	0	colleague
+同様	どうよう		7	0	same; similar; (just) like; equal
+同様に	どうように		0	0	identically; in the (exact) same way; similarly
+同流	どうりゅう		0	0	the same style; same school; common origin
+同僚	どうりょう		5	0	coworker; co-worker; colleague; associate
+同類	どうるい		6	0	the same kind; accomplice; partner
+同列	どうれつ		6	0	same row; same line; same file|same rank; same level; same category; same treatment
+同労	どうろう		0	0	working together
+同労者	どうろうしゃ		0	0	fellow worker
+同衾	どうきん		0	0	sleeping together; sleeping with; sharing a bed
+凪;和ぎ;和	なぎ		0	0	calm (at sea); lull
+二;２;弐;弍;貳;貮	に;ふた;ふ;ふう		7	0	two
+二つ;２つ	ふたつ		7	0	two
+二つ割り	ふたつわり		0	0	half; cutting in two
+二つとも;二つ共;２つとも	ふたつとも		0	0	both
+二つ置き	ふたつおき		0	0	every third
+二つながら;二つ乍ら	ふたつながら		0	1	both
+二つ返事;二返事	ふたつへんじ		1	0	immediate reply; quick answer; ready agreement
+二つ繭	ふたつまゆ		0	0	double cocoon
+二の丸	にのまる		0	0	outer citadel
+二の句	にのく		0	0	next (spoken) word
+二の句が継げない;二の句がつげない	にのくがつげない	i	0	0	to be at a loss for words; to be speechless; to be dumbfounded; to be struck dumb
+二の次	にのつぎ		4	0	secondary; subordinate
+二の膳	にのぜん		0	0	side dish
+二の足	にのあし		1	0	second step|hesitation
+二の足を踏む	にのあしをふむ	5	0	0	to hesitate; to think twice; to flinch; to get cold feet
+二の町	にのまち		0	0	inferior; second-rate
+二の舞	にのまい		0	0	... all over again (repeating the same failure)
+二の矢	にのや		0	0	second arrow|second move; second step
+二位;２位	にい		0	0	second place
+二尉;２尉	にい		0	0	first lieutenant (JGSDF)
+二院	にいん		4	0	the two houses of legislature
+二院制	にいんせい		0	0	bicameral system
+二院制度	にいんせいど		0	0	bicameral system
+二箇所;二カ所;二ヶ所;二か所;二ケ所;２箇所;２カ所;２ヶ所;２か所;２ケ所	にかしょ		0	0	two places; two spots; two locations; two parts
+二回;２回	にかい		3	0	twice
+二階;２階	にかい		7	0	second floor; upstairs
+二階家;二階屋	にかいや		0	0	two-storey house; two-story house
+二核	にかく		0	0	binuclear
+二割;２割	にわり		3	0	20 percent
+二宮	にぐう		4	0	the Two Ise Shrines
+二級	にきゅう		0	0	second grade; second class; secondary
+二業地	にぎょうち		0	0	entertainment quarters (food and geisha)
+二筋道	ふたすじみち		0	0	branch roads; crossroads
+二君	にくん		0	0	two masters
+二軍	にぐん		4	0	second string players
+二桁;二けた;２桁	ふたけた		0	0	two-digit number; "tens" column; two digits; double figures
+二結び	ふたむすび		0	0	two half hitches
+２月;二月	にがつ		5	0	February|second month of the lunar calendar
+二月	ふたつき		0	0	two months
+二見	ふたみ		4	0	forked (road, river)
+二軒建て	にけんだて		0	0	duplex (house)
+二元的	にげんてき		0	0	dual
+二元放送	にげんほうそう		0	0	broadcast in which participants speak from different stations
+二元論	にげんろん		1	0	dualism
+二原子	にげんし		0	0	diatomic
+二原子分子	にげんしぶんし		0	0	diatomic molecule
+二言	にごん;にげん		1	0	double-dealing; double tongue; going back on what one has said|repeating oneself
+二言	ふたこと		0	0	two words|repetition
+二言目	ふたことめ		0	0	favorite phrase; favourite phrase; byword; something one always talks about
+二股;二俣;二また;二叉;二又	ふたまた		0	0	seeing two people (i.e. romantically) at the same time; two-timing|bifurcation; fork; branch; dichotomy|fence-sitting; playing it both ways; parting of the ways
+二股膏薬	ふたまたこうやく;ふたまたごうやく		0	0	double-dealer; timeserver; moving back and forth between two sides in a conflict
+二交替制労働	にこうたいせいろうどう		0	0	two-shift work program (programme)
+二項式;２項式	にこうしき		0	0	binomial
+二項分布	にこうぶんぷ		0	0	binomial distribution
+二号	にごう		4	0	number two|mistress; concubine
+二号さん	にごうさん		0	0	mistress; kept woman; No. 2
+二国間;２国間	にこくかん		0	0	bilateral
+二佐;２佐	にさ		1	0	lieutenant colonel (JGSDF)
+二三	にさん		1	0	two or three
+二酸化硫黄;二酸化イオウ;二酸化いおう	にさんかいおう=二酸化硫黄,二酸化いおう;にさんかイオウ=二酸化イオウ		0	0	sulfur dioxide; sulphur dioxide
+二酸化ケイ素;二酸化珪素	にさんかケイそ=二酸化ケイ素;にさんかけいそ=二酸化珪素		0	0	silicon dioxide (SiO2); silica
+二酸化炭素	にさんかたんそ		3	0	carbon dioxide
+二士;２士	にし		0	0	private (JGSDF)
+二死	にし		5	0	two out; two down (and one to go)
+二死後	にしご		0	0	after two outs
+二字	にじ		0	0	two characters; name
+二次	にじ		5	0	second|secondary|quadratic (function, equation, etc.); second-order
+二次会	にじかい		1	0	after-party; second party (of the night)|second meeting
+二次記憶	にじきおく		0	0	secondary memory
+二次元	にじげん		1	0	two dimensions|fictional world of anime, manga, video games, etc.
+二次的	にじてき		1	0	secondary
+二次方程式	にじほうていしき		0	0	quadratic equation
+二者	にしゃ		1	0	two things; two persons
+二者選一	にしゃせんいつ		0	0	choosing between two things; two choices
+二者択一	にしゃたくいつ		4	0	choosing between two things; two choices
+二手;ふた手	ふたて		1	0	two groups; two bands
+二種	にしゅ		0	0	two kinds|second-class (e.g. mail)
+二週間;２週間	にしゅうかん		0	0	fortnight; two weeks
+２０;二十;廿;弐拾;二〇;卄	にじゅう;はた=二十		5	0	twenty; 20
+二十四時間制	にじゅうよじかんせい		5	0	around-the-clock system
+二十四節気	にじゅうしせっき		0	0	24 divisions of the solar year; 24 terms used to denote the changing of the seasons
+二十重	はたえ		0	0	many-fold
+二十世紀;２０世紀	にじっせいき;にじゅっせいき		5	0	twentieth century
+二十代	にじゅうだい		0	0	one's twenties
+二十日鼠;廿日鼠	はつかねずみ;ハツカネズミ		0	1	house mouse (Mus musculus)
+二十日大根;廿日大根	はつかだいこん;ハツカダイコン		0	1	radish (Raphanus sativus var. sativus)
+二重	にじゅう;ふたえ		7	0	double; two-fold; two layers; duplex|diplo-; dipl-|double-edged eyelid; double eyelid; creased eyelid
+二重外交	にじゅうがいこう		0	0	dual diplomacy
+二重顎;二重あご	にじゅうあご;ふたえあご		0	0	double chin
+二重釜	にじゅうがま		0	0	jacketed kettle; double boiler
+二重結婚	にじゅうけっこん		0	0	bigamy
+二重国籍	にじゅうこくせき		0	0	dual nationality; dual citizenship
+二重撮影	にじゅうさつえい		0	0	double exposure
+二重写し	にじゅううつし		1	0	double exposure
+二重唱	にじゅうしょう		0	0	vocal duet
+二重焼き付け	にじゅうやきつけ		0	0	double printing
+二重焦点	にじゅうしょうてん		0	0	bifocal
+二重織り;二重織	にじゅうおり		0	0	double weave; double cloth
+二重身	にじゅうしん		0	0	doppelganger
+二重人格	にじゅうじんかく		0	0	dual personality; split personality
+二重星	にじゅうせい		0	0	double star; visual double
+二重生活	にじゅうせいかつ		0	0	double life
+二重税	にじゅうぜい		0	0	double duty
+二重奏	にじゅうそう		1	0	instrumental duet; instrumental duo
+二重窓	にじゅうまど		0	0	double-glazed window; double window; storm window
+二重底	にじゅうぞこ		0	0	bottom; double sole
+二重抵当	にじゅうていとう		0	0	second mortgage
+二重道徳	にじゅうどうとく		0	0	double standard of morality
+二重否定	にじゅうひてい		0	0	double negative
+二重母音	にじゅうぼいん		0	0	diphthong
+二重盲検法	にじゅうもうけんほう		0	0	double blind trial; double blind test
+二重螺旋;二重らせん	にじゅうらせん		0	0	double helix (structure of DNA)
+二重露出	にじゅうろしゅつ		0	0	double exposure
+二乗;自乗	にじょう=二乗;じじょう		0	0	squaring; multiplying (a number) by itself; second power
+二乗根	にじょうこん		0	0	square root
+二色	にしょく		1	0	two-color; two-colour; dichromatic
+二色刷り	にしょくずり		0	0	two-color printing; two-colour printing
+二伸	にしん		0	0	postscript; PS
+二進	にしん		0	0	binary
+二進も三進も	にっちもさっちも		0	1	in no way
+にっちもさっちも行かない;二進も三進もいかない;二進も三進も行かない	にっちもさっちもいかない	i	0	1	being driven into a corner; having no way out; being caught between a rock and a hard place
+二進法;２進法	にしんほう		0	0	binary number system; base-2
+二進木	にしんぎ		0	0	binary tree
+二人とも;２人とも;二人共;２人共	ふたりとも		3	0	both (people)
+二人殺し	ふたりごろし		0	0	double murder
+二人三脚	ににんさんきゃく		4	0	three-legged race|cooperation with singleness of purpose (e.g. between companies); operating in tandem
+二人称	ににんしょう		0	0	second person
+二人組	ににんぐみ;ふたりぐみ		0	0	twosome; duo|pair (of criminals)
+二人分;２人分	ふたりぶん		0	0	portion for two people
+二人目	ふたりめ		0	0	second person
+二人連れ	ふたりづれ		1	0	party of two
+二世	にせい		5	0	nisei; second-generation Japanese (or Korean, etc.); foreigner of Japanese parentage|the Second (king, etc. of the same name); second generation; junior|son
+二世の契り	にせのちぎり		0	0	marriage vows
+二世の固め	にせのかため		0	0	marriage vows
+二世の約束	にせのやくそく		0	0	marriage vows
+二線式	にせんしき		0	0	two-wire-system
+二曹;２曹	にそう		0	0	sergeant first class (JGSDF)
+二槽式	にそうしき		0	0	two-part washing machine
+二相	にそう		0	0	two-phase
+二足;２足	にそく		0	0	two legs; two feet|two pairs
+二足のわらじ;二足の草鞋;二束の草鞋	にそくのわらじ		0	0	many irons in the fire; engaged in two trades at the same time; wearing two hats
+二足動物	にそくどうぶつ		0	0	biped
+二大政党主義	にだいせいとうしゅぎ		0	0	two-party system
+二段見出し	にだんみだし		0	0	two-line heading
+二着	にちゃく		0	0	runner-up; second (in a race)
+二直	にちょく		0	0	lining out to second base
+二直角	にちょっかく		0	0	straight angle
+二通;２通	につう		0	0	two copies
+二通り	ふたとおり		1	0	pair; two kinds; two ways
+二度;２度	にど		5	0	two times; twice|two degrees
+二度刈り	にどがり		0	0	getting two crops a year
+二度咲き	にどざき		0	0	second blooming
+二度三度	にどさんど		0	0	again and again
+二度添い	にどぞい		0	0	second wife
+二等;２等	にとう		0	0	second class
+二等軍曹;２等軍曹	にとうぐんそう		0	0	staff sergeant
+二等賞;２等賞	にとうしょう		0	0	second prize
+二等親;２等親	にとうしん		0	0	second-degree relative
+二等分;２等分	にとうぶん		0	0	bisection
+二等分線;２等分線	にとうぶんせん		0	0	bisector
+二等兵;２等兵	にとうへい		0	0	private (e-1) (US)
+二等辺三角形;２等辺３角形	にとうへんさんかっけい;にとうへんさんかくけい		0	0	isosceles triangle
+二頭筋	にとうきん		0	0	biceps
+二頭挽き	にとうびき		0	0	two-horse cart
+二頭立て	にとうだて		0	0	two-horse cart
+二道	ふたみち		0	0	branch roads; forked roads; crossroads; two ways (of proceeding)
+二日;２日	ふつか		5	0	second day of the month|two days
+二念	にねん		0	0	two ideas
+二倍;２倍	にばい		0	0	double; twice; twofold
+二拍子	にびょうし		0	0	duple meter; duple metre; duple time
+二番;２番	にばん		5	0	second; number two; runner-up
+二番刈り	にばんかり		0	0	second crop; aftermath
+二番作	にばんさく		0	0	second crop
+二番星	にばんぼし		0	0	second star of the evening
+二番煎じ	にばんせんじ		0	0	rehash; (boring) rerun|second brew of tea
+２番線;二番線	にばんせん		0	0	platform no. 2; track 2
+二番抵当	にばんていとう		0	0	second mortgage
+二番目;二番め;２番目	にばんめ		0	0	second (in a series)
+二百十日	にひゃくとおか		4	0	210th day (from the first day of spring according to the lunar calendar); the storm day
+二百二十日	にひゃくはつか		4	0	220th day; end of the storm period
+二部;２部	にぶ		5	0	two parts; two copies; the second part
+二部教授	にぶきょうじゅ		0	0	two-session system
+二部合唱	にぶがっしょう		0	0	two-part chorus; vocal duet
+二部合奏	にぶがっそう		0	0	instrumental duet; two-part ensemble
+二封	にふう		0	0	forced out on second
+二分	にぶん		4	0	halving; dividing (into two parts); bisection|the two equinoxes (vernal and autumnal)
+二分音符	にぶおんぷ;にぶんおんぷ		0	0	half note; minim
+二分木	にぶんぎ		0	0	binary tree
+二方;２方	ふたかた		0	0	both people; two people|two directions; both directions
+二本建て	にほんだて		0	0	dual system; double standard
+二本差し;二本差	にほんざし		0	0	two-sworded (samurai)
+二本棒	にほんぼう		0	0	simpleton; henpecked husband; sniveler; sniveller
+二本立て	にほんだて		4	0	double feature (movie)
+二枚貝	にまいがい		0	0	bivalve
+二枚折り	にまいおり		0	0	folio
+二枚舌	にまいじた		1	0	double-dealing; duplicity; equivocation; double-tongued
+二枚目	にまいめ		4	0	handsome man|actor in a love scene
+二毛作	にもうさく		0	0	two crops a year
+二目	ふため		1	0	for a second time
+二役	ふたやく		0	0	double role
+二様	によう		0	0	two ways (e.g. of interpreting a word); two kinds; two types
+二葉	によう		1	0	two flat things
+二律背反	にりつはいはん		1	0	antinomy; self-contradiction; either-or situation; choice between mutually exclusive alternatives
+二流	にりゅう		6	0	second-rate; inferior
+二輪	にりん		0	0	two wheels; two flowers
+二輪車	にりんしゃ		4	0	two-wheeled vehicle (bicycle, motorcycle, etc.)
+二塁;２塁	にるい		5	0	second base
+二塁手	にるいしゅ		4	0	second baseman
+二塁打	にるいだ		5	0	two-base hit; double
+二列	にれつ		0	0	two rows; double file
+二連式	にれんしき		0	0	duplex
+二連銃	にれんじゅう		0	0	double-barreled gun
+二連発	にれんぱつ		0	0	double-barreled gun
+二六時中	にろくじちゅう		0	0	night and day; all the time
+肌;膚	はだ;はだえ		7	0	skin|body (in the context of intimate bodily contact)|surface; grain (e.g. of wood); texture|disposition; temperament; character; type
+肌で感じる	はだでかんじる	1	0	0	to understand from experience
+肌合い;肌合	はだあい		1	0	disposition; temperament; turn of mind; atmosphere
+肌色;はだ色;膚色	はだいろ		6	0	(one's) skin colour; skin color; skin tone|flesh colour (of a Japanese person); flesh color; pale orange
+肌身離さず	はだみはなさず		0	0	(carrying) close to one's person; next to the skin
+肌着;膚着;肌衣	はだぎ;はだぎぬ=肌衣		6	0	underwear; underclothes; lingerie; chemise
+木目;肌理	きめ;きり=肌理		0	1	texture (e.g. skin, fabric)|grain (e.g. wood)|detail
+蛤;文蛤;蚌	はまぐり;ハマグリ		0	1	common orient clam (Meretrix lusoria)
+湧き出す;わき出す;沸き出す;涌き出す	わきだす	5	0	0	to gush out
+湧き上がる;沸き上がる;わき上がる;湧きあがる;沸きあがる;湧き上る;沸き上る;涌き上る;沸上がる	わきあがる	5	0	0	to boil up; to come to the boil; to seethe|to arise; to break out|to get excited; to be in uproar
+然も;而も;併も	しかも		5	1	moreover; furthermore|nevertheless; and yet
+萌え出る	もえでる	1	0	0	to sprout; to bud
+萌やし;萌し;糵;蘖	もやし;モヤシ		0	1	bean sprouts
+萌え木;萌木	もえぎ		0	0	young tree sprouts; young tree buds
+令	れい		5	0	command; order; dictation|nth year in the Reiwa era (May 1, 2019-)
+令兄	れいけい		0	0	your elder brother
+令姉	れいし		0	0	your elder sister
+令室	れいしつ		0	0	your wife
+令嬢	れいじょう		1	0	(your) daughter; young woman
+令状	れいじょう		4	0	warrant; summons; written order
+令色	れいしょく		0	0	fawning look (on one's face); servile look
+令息	れいそく		0	0	son
+令孫	れいそん		0	0	your grandchild
+令弟	れいてい		0	0	your younger brother
+令堂	れいどう		0	0	home; mother
+令夫人	れいふじん		0	0	Mrs; Lady; Madam; your wife
+令聞	れいぶん		0	0	good reputation; fame
+令望	れいぼう		0	0	good reputation
+令妹	れいまい		0	0	your younger sister
+令婿	れいせい		0	0	your son-in-law
+令娘	れいじょう		0	0	your daughter; young lady
+令名	れいめい		0	0	good reputation; fame
+令姪	れいてつ		0	0	your niece
+令閨	れいけい		0	0	your wife; his wife; Mrs
+伶人	れいじん		0	0	court musician; minstrel
+例によって	れいによって		0	0	as usual; as is one's habit
+例会	れいかい		4	0	regular meeting
+例解	れいかい		0	0	illustration; example
+例外	れいがい		7	0	exception
+例外処理	れいがいしょり		0	0	exception handling
+例外的	れいがいてき		4	0	exceptional
+例外無く;例外なく	れいがいなく		0	0	without exception
+例規	れいき		0	0	established rule; statute
+例月	れいげつ		0	0	every month
+例言	れいげん		0	0	preface; foreword
+例刻	れいこく		0	0	the regular time
+例祭	れいさい		0	0	regular festival; annual festival
+例時	れいじ		0	0	the usual time
+例示	れいじ		1	0	exemplification; illustrating by example
+例式	れいしき		0	0	regular ceremony; established form
+例証;例證	れいしょう		1	0	exemplification; illustration; example
+例数	れいすう		0	0	number of cases
+例題	れいだい		5	0	example; exercise (for the reader)
+例日	れいじつ		0	0	week day; ordinary day; appointed day
+例年	れいねん		7	0	average (normal, ordinary) year|every year; annually
+例年祭	れいねんさい		0	0	annual festival
+例文	れいぶん		6	0	example sentence; illustrative sentence; model sentence
+例話	れいわ		0	0	illustration
+冷	れい		0	0	refrigerator
+冷や飯;冷飯	ひやめし;れいはん=冷飯;ひえめし=冷飯;つめためし=冷飯		1	0	cold rice|hanger-on; dependent|disgraced former actor
+冷雨	れいう		0	0	chilly rain
+冷害	れいがい		4	0	cold-weather damage (to crops)
+冷覚	れいかく		0	0	sensation of cold
+冷眼	れいがん		0	0	cold look
+冷気	れいき		1	0	cold; chill; cold weather; cold wave
+冷却	れいきゃく		5	0	cooling; refrigeration
+冷却器	れいきゃくき		0	0	refrigerator; cooler; freezer; radiator (of a car)
+冷却期間	れいきゃくきかん		1	0	cooling-off period
+冷遇	れいぐう		1	0	cold reception; inhospitality
+冷血	れいけつ		0	0	cold-bloodedness; coldheartedness
+冷血漢	れいけつかん		0	0	cold-blooded person; heartless; coldhearted person
+冷血動物	れいけつどうぶつ		0	0	cold-blooded animal
+冷厳	れいげん		1	0	grim; stern; stark; heartless
+冷語	れいご		0	0	hard words
+冷光	れいこう		0	0	cold light; luminescence
+冷剛	れいごう		0	0	chilling (steel)
+冷酷	れいこく		6	0	cruelty; coldheartedness; relentless; ruthless
+冷湿布	れいしっぷ		0	0	cold compress
+冷笑	れいしょう		1	0	sneer; derision; scornful laugh; cold smile
+冷笑的	れいしょうてき		0	0	sarcastic; derisive
+冷水	れいすい		6	0	cold water
+冷水摩擦	れいすいまさつ		0	0	rubdown with a wet towel; cold-water rubbing
+冷水浴	れいすいよく		0	0	cold bath; cold shower
+冷静	れいせい		7	0	calmness; composure; coolness; serenity
+冷戦	れいせん		7	0	cold war
+冷戦型思考	れいせんがたしこう		0	0	Cold War mentality
+冷泉	れいせん		0	0	cold mineral spring
+冷然	れいぜん		0	0	indifference; coolness; lukewarmness; cold-heartedness
+冷蔵	れいぞう		6	0	cold storage; refrigeration
+冷蔵庫	れいぞうこ		7	0	refrigerator; fridge
+冷蔵車	れいぞうしゃ		0	0	refrigerator car
+冷蔵船	れいぞうせん		0	0	refrigerator ship
+冷蔵法	れいぞうほう		0	0	refrigeration
+冷淡	れいたん		6	0	cool; indifferent; apathetic; half-hearted|cold; cold-hearted; heartless; unkind
+冷徹	れいてつ		1	0	cool-headed; level-headed; hard-headed
+冷凍	れいとう		7	0	freezing; cold storage; refrigeration
+冷凍魚	れいとうぎょ		0	0	refrigerated fish
+冷凍業	れいとうぎょう		0	0	cold-storage business
+冷凍庫	れいとうこ		3	0	freezer
+冷凍剤	れいとうざい		0	0	refrigerant
+冷凍車	れいとうしゃ		0	0	refrigerator car; refrigerator truck
+冷凍食品	れいとうしょくひん		3	0	frozen food
+冷凍船	れいとうせん		0	0	refrigerator ship
+冷肉	れいにく		0	0	cold meat
+冷罵	れいば		0	0	sneer; scoffing; abuse
+冷評	れいひょう		0	0	sarcasm; sneer; jeer
+冷房	れいぼう		7	0	air conditioning; air cooling
+冷房完備	れいぼうかんび		0	0	air-conditioned
+冷房車	れいぼうしゃ		0	0	air-conditioned car
+冷房装置	れいぼうそうち		0	0	air-conditioning; air-cooling apparatus
+冷罨法	れいあんぽう		0	0	cold compress; cold pack
+励起	れいき		0	0	(electrical) excitation
+励行;厲行	れいこう		0	0	strict observance (of rules, regulations, etc.); strict adherence; conscientious practice (of good habits, etc.); diligent execution (e.g. of duties)
+励磁	れいじ		0	0	excitation
+励精;厲精	れいせい		0	0	diligence; assiduity; industry
+励声	れいせい		0	0	shouts of encouragement
+礼	れい		7	0	thanks; gratitude|manners; etiquette|bow|reward; gift|ceremony; ritual
+礼を言う	れいをいう	5	0	0	to thank
+礼儀	れいぎ		6	0	manners; courtesy; etiquette
+礼儀作法	れいぎさほう		0	0	etiquette; courtesy
+礼儀正しい	れいぎただしい	i	0	0	courteous; decorous; polite
+礼金	れいきん		6	0	money (given as thanks); reward money; fee; recompense|key money; fee paid for rental rights
+礼式	れいしき		0	0	etiquette; manners
+礼状	れいじょう		6	0	acknowledgment; acknowledgement; letter of thanks
+礼節	れいせつ		1	0	decorum; propriety; politeness
+礼拝	れいはい;らいはい		4	0	worship (esp. Christian); adoration; divine service|worship (esp. Buddhist and Shinto)
+礼服	れいふく		6	0	formal dress; ceremonial dress; morning dress; evening dress
+鈴	すず;りん;れい		6	0	bell (often globular)
+隷従	れいじゅう		0	0	slavery
+隷属	れいぞく		0	0	subordination; servitude; servility; vassalage|subordinate; underling
+零;０;〇	れい		6	0	zero; nought
+零下	れいか		6	0	below zero; sub-zero
+零行列	れいぎょうれつ		0	0	zero matrix; null matrix
+零細	れいさい		4	0	insignificant; trifling; paltry; cottage (industry)
+零時	れいじ		5	0	twelve o'clock; midnight; noon
+零戦;ゼロ戦	ゼロせん;れいせん=零戦		0	0	Zero fighter plane
+零点	れいてん		1	0	zero (points, marks); no marks|zero (of a function); root|zero degrees (Celsius); freezing point
+零度	れいど		0	0	zero degrees (Celsius); freezing point|zero (on a scale)
+霊	れい		5	0	soul; spirit; departed soul; ghost
+霊安室	れいあんしつ		1	0	morgue; mortuary
+霊園;霊苑	れいえん		4	0	(garden) cemetery; park-style cemetery; memorial park
+霊界	れいかい		1	0	the spiritual world
+霊感	れいかん		1	0	inspiration; afflatus|ability to sense the supernatural (esp. ghosts, etc.)
+霊気	れいき		0	0	mysterious presence; mysterious atmosphere; aura of mystery
+霊魂	れいこん		1	0	soul; spirit
+霊魂消滅	れいこんしょうめつ		0	0	annihilation
+霊性	れいせい		0	0	divine nature; spirituality
+霊長	れいちょう		1	0	crown (of creation); apex; the best
+霊長類	れいちょうるい		0	0	primates
+霊的	れいてき		0	0	spiritual; incorporeal
+霊肉	れいにく		0	0	body and soul
+霊能	れいのう		0	0	spiritual ability
+霊媒	れいばい		0	0	spirit medium
+霊峰	れいほう		0	0	sacred mountain
+霊薬	れいやく		0	0	miraculous medicine; miracle drug; wonder drug
+霊柩	れいきゅう		0	0	coffin; casket
+霊柩車	れいきゅうしゃ		0	0	hearse
+麗人	れいじん		0	0	beautiful woman; beauty; belle
+暦	こよみ;れき		6	0	calendar; almanac
+暦学	れきがく		0	0	the study of the calendar
+暦月	れきげつ		0	0	calendar month
+暦術	れきじゅつ		0	0	calendar-construction rules
+暦数	れきすう		0	0	calendar making; number of years; one's fate; the year
+暦日	れきじつ		0	0	calendar day; time
+暦年度	れきねんど		0	0	calendar year
+暦法	れきほう		0	0	calendar making
+歴仕	れきし		0	0	(successive lords) using the same retainers
+歴史	れきし		7	0	history
+歴史家	れきしか		0	0	historian
+歴史画	れきしが		0	0	history painting; painting of a historical, mythological or legendary event or figure
+歴史学	れきしがく		0	0	(study of) history
+歴史学派	れきしがくは		0	0	historical school (of economics)
+歴史観	れきしかん		0	0	historical viewpoint
+歴史劇	れきしげき		0	0	historical drama
+歴史上	れきしじょう		0	0	historic; historical
+歴史地図	れきしちず		0	0	historical map; atlas
+歴史地理	れきしちり		0	0	historical geography
+歴史的	れきしてき		7	0	historic; historical; traditional
+歴史的経緯から	れきしてきけいいから		0	0	for historical reasons
+歴史哲学	れきしてつがく		0	0	historical philosophy
+歴世	れきせい		0	0	successive generations; successive emperors
+歴戦	れきせん		1	0	long military service; having experienced many battles
+歴代	れきだい		5	0	successive generations; successive emperors
+歴代史	れきだいし		0	0	chronicles; annals
+歴朝	れきちょう		0	0	successive reigns; successive emperors; successive dynasties
+歴伝	れきでん		0	0	tradition
+歴日	れきじつ		0	0	the passing of time
+歴任	れきにん		1	0	successive jobs; consecutive jobs
+歴年齢;暦年齢	れきねんれい		0	0	chronological age
+歴法の改正	れきほうのかいせい		0	0	calendar reform
+歴訪	れきほう		5	0	round of calls; tour of visitation
+歴遊	れきゆう		0	0	touring
+歴覧	れきらん		0	0	looking around
+列	れつ		7	0	row; line; file; column|company (of someone); group; ranks|sequence|counter for rows
+列挙	れっきょ		4	0	enumeration; list
+列見出し	れつみだし		0	0	column heading
+列国	れっこく		1	0	nations; states
+列車	れっしゃ		7	0	train; railway train
+列席	れっせき		1	0	attendance
+列島	れっとう		7	0	archipelago; chain of islands
+劣悪	れつあく		4	0	inferior; coarse; poor quality; inadequate
+劣化	れっか		4	0	deterioration; degradation; drop in quality|becoming unattractive (because of aging)
+劣才	れっさい		0	0	inferior talents
+劣者	れっしゃ		0	0	an inferior
+劣弱	れつじゃく		0	0	inferiority
+劣弱意識	れつじゃくいしき		0	0	inferiority complex
+劣情	れつじょう		0	0	animal passions; carnal desire; lust
+劣勢	れっせい		4	0	inferiority (e.g. numerical); inferior position; disadvantage; unfavorable situation
+劣勢感	れっせいかん		0	0	inferiority complex
+劣性	れっせい		0	0	inferiority; recessiveness|recessive
+劣等	れっとう		0	0	inferiority; low grade
+劣等感	れっとうかん		6	0	inferiority complex
+劣等複合	れっとうふくごう		0	0	inferiority complex
+劣敗	れっぱい		0	0	defeat of the weaker
+烈火	れっか		0	0	raging fire; conflagration
+烈女	れつじょ		0	0	heroine
+烈震	れっしん		1	0	disastrous earthquake
+烈風	れっぷう		0	0	gale; violent (strong) wind
+裂傷	れっしょう		0	0	laceration
+廉価	れんか		1	0	low price; moderate price
+廉売	れんばい		1	0	bargain sale
+恋愛	れんあい		7	0	love; love-making; passion; emotion
+恋愛観	れんあいかん		0	0	one's view on love; one's philosophy of love
+恋愛関係	れんあいかんけい		0	0	love affair; love relationship
+恋愛結婚	れんあいけっこん		0	0	love marriage
+恋愛至上主義	れんあいしじょうしゅぎ		0	0	love for love's sake
+恋愛遊戯	れんあいゆうぎ		0	0	trifling with love
+恋情	れんじょう;こいなさけ		0	0	love; attachment|lovesickness
+恋着	れんちゃく		0	0	attachment; love
+恋慕	れんぼ		0	0	love; attachment; tender emotions; falling in love
+煉瓦	れんが;レンガ		5	1	brick
+練り歩く;ねり歩く;練歩く;邌り歩く	ねりあるく	5	0	0	to parade; to march; to walk in procession
+練功	れんこう		0	0	skills acquired through hard training; feats of practice
+練習	れんしゅう		7	0	practice; training; drill; (an) exercise
+練習場	れんしゅうじょう		0	0	practice ground
+練乳;煉乳;れん乳	れんにゅう		0	0	condensed milk
+蓮華;蓮花	れんげ;レンゲ		1	1	lotus flower|Chinese milk vetch (Astragalus sinicus)|china spoon|lotus-shaped pedestal for a gravestone
+蓮根	れんこん;はすね;レンコン		0	1	lotus root
+連	れん		0	0	two reams (of paper); 1000 sheets (of paper)|stanza; verse|tribe (in taxonomy)|forecast (bet); bet which predicts the top 2 finishers (i.e. quinella or perfecta bet)|party; company; group; set
+連歌	れんが		1	0	early Japanese poetry form; poetic dialogue
+連休	れんきゅう		7	0	consecutive holidays
+連係;連繋;聯繋	れんけい		1	0	connection; linking; linkage; link
+連携	れんけい		5	0	cooperation; coordination; link
+連結	れんけつ		4	0	concatenation; coupling; connection; linking
+連結決算	れんけつけっさん		0	0	consolidated balance sheet
+連語	れんご		0	0	compound word; phrase; collocation|copula
+連行	れんこう		5	0	taking (a suspect to the police); dragging (someone) away
+連合;聯合	れんごう		7	0	union; alliance; combination|RENGO (Japanese Trade Union Confederation)
+連合王国	れんごうおうこく		0	0	the United Kingdom
+連合会	れんごうかい		5	0	association; federation
+連合作戦	れんごうさくせん		0	0	combined operation
+連鎖	れんさ		4	0	chain; chaining; connection|(genetic) linkage
+連座;連坐	れんざ		4	0	implication (in a crime); involvement
+連載	れんさい		5	0	serialization; serialisation; serial story
+連載小説	れんさいしょうせつ		0	0	serial; serialized novel; serialised novel
+連射	れんしゃ		0	0	rapid-fire
+連署	れんしょ		0	0	joint signature
+連勝	れんしょう		5	0	consecutive victories; series of victories
+連戦	れんせん		5	0	series of battles; successive battles
+連戦連勝	れんせんれんしょう		0	0	succession of victories
+連戦連敗	れんせんれんぱい		0	0	succession of defeats
+連想;聯想	れんそう		6	0	association (of ideas); being reminded (of something); suggestion
+連続	れんぞく		7	0	continuation; succession; series
+連続殺人	れんぞくさつじん		0	0	serial murders
+連打	れんだ		5	0	repeated blows; striking repeatedly; barrage|consecutive hits (e.g. boxing, baseball)
+連体形	れんたいけい		0	0	attributive form (of a Japanese verb or adjective)
+連体詞	れんたいし		0	0	pre-noun adjectival; adnominal adjective
+連帯	れんたい		7	0	solidarity|joint; collective
+連帯感	れんたいかん		0	0	feeling of solidarity
+連隊;聯隊	れんたい		4	0	regiment
+連濁	れんだく		0	0	euphonic change of unvoiced to voiced sound (on the first consonant of the non-initial mora of a compound)
+連中	れんちゅう;れんじゅう;れんぢゅう		7	0	company; lot; bunch; gang|troupe; company (of musicians)
+連動	れんどう		4	0	operating together; working together; being linked (to); being tied (to)
+連日	れんじつ		7	0	day after day; every day
+連日連夜	れんじつれんや		0	0	every day and every night
+連覇	れんぱ		5	0	successive championships
+連敗	れんぱい		5	0	consecutive defeats; series of defeats
+連発;連ぱつ	れんぱつ		4	0	running continuously; firing in rapid succession
+連番	れんばん		0	0	consecutive number; serial number
+連峰;連峯	れんぽう		4	0	mountain range
+連邦;聯邦	れんぽう		7	0	commonwealth; federation of states; confederation; union
+連邦議会	れんぽうぎかい		0	0	federal parliament; federal congress
+連邦取引委員会	れんぽうとりひきいいんかい		0	0	Federal Trade Commission (USA); FTC
+連邦首相	れんぽうしゅしょう		0	0	federal chancellor
+連邦制度	れんぽうせいど		0	0	federalism
+連邦当局	れんぽうとうきょく		0	0	federal authorities
+連邦予算	れんぽうよさん		0	0	federal budget
+連盟;聯盟	れんめい		5	0	league; federation; union; alliance
+連用	れんよう		5	0	continuous use
+連用形	れんようけい		0	0	conjunctive form; continuative form; -masu stem of a Japanese verb
+連絡;聯絡	れんらく		7	0	contacting; (making) contact; getting in touch; communication|connection (with a train, bus, etc.); joining (a railway line, etc.); meeting|connection (between matters, incidents, etc.); relation; link
+連絡駅	れんらくえき		0	0	connecting station; station where you change
+連絡会	れんらくかい		0	0	liaison group; liaison committee; liaison council
+連絡先	れんらくさき		3	0	contact address
+連絡線	れんらくせん		0	0	connecting line
+連絡船	れんらくせん		0	0	ferry; ferryboat
+連立;聯立	れんりつ		5	0	coalition; alliance; union|standing side-by-side
+錬金術	れんきんじゅつ		1	0	alchemy|way of making money; moneymaker; money-spinner
+錬成;練成	れんせい		0	0	training; drilling
+倭寇;和寇;倭冦;和冦	わこう		0	0	wokou; wakou; Japanese pirates of the Middle Ages
+和;倭	わ		5	0	sum|harmony; peace|Japan; Japanese-style
+和む	なごむ	5	6	0	to be softened; to calm down
+和やか	なごやか		6	0	mild; calm; gentle; quiet
+和らぐ	やわらぐ	5	6	0	to soften; to calm down; to be eased; to be mitigated
+和らげる	やわらげる	1	6	0	to soften; to moderate; to relieve
+和英	わえい		6	0	Japanese-English|Japanese-English dictionary
+和英辞典	わえいじてん		0	0	Japanese-English dictionary
+和音	わおん		1	0	chord|"on" reading of a kanji
+和歌;倭歌	わか		6	0	waka; classic Japanese poem, esp. a tanka, often 31 morae
+和歌山県	わかやまけん		0	0	Wakayama prefecture (Kinki area)
+和菓子	わがし		4	0	wagashi; traditional Japanese confectionery
+和解	わかい;わげ		7	0	reconciliation; amicable settlement; accommodation; compromise|court-mediated settlement
+和楽	わがく		0	0	Japanese music
+和気あいあい;和気藹々;和気藹藹;和気靄々;和気靄靄	わきあいあい		0	0	harmonious; peaceful; congenial; friendly
+和牛	わぎゅう		4	0	Wagyu beef; Japanese beef
+和金	わきん		0	0	Japanese wakin goldfish variety
+和語;倭語	わご		5	0	Japanese language|native Japanese words (as opposed to Chinese-derived words and other foreign loanwords)
+和魂洋才	わこんようさい		0	0	Japanese spirit with Western learning
+和紙	わし;わがみ		5	0	washi; Japanese paper
+和室	わしつ		6	0	Japanese-style room
+和尚;和上	おしょう=和尚;かしょう;わじょう		1	0	preceptor or high priest (esp. in Zen or Pure Land Buddhism)|preceptor or high priest (in Tendai or Kegon Buddhism)|preceptor or high priest (in Shingon, Hosso, Ritsu or Shin Buddhism)|second highest priestly rank in Buddhism|monk (esp. the head monk of a temple)
+和食	わしょく		6	0	Japanese food; Japanese-style meal; Japanese cuisine
+和製	わせい		1	0	Japanese-made
+和装	わそう		1	0	Japanese clothing; being dressed in a kimono|Japanese-style bookbinding
+和綴じ;和とじ	わとじ		0	0	Japanese-style bookbinding
+和独	わどく		0	0	Japanese-German (e.g. dictionary)
+和風	わふう		6	0	Japanese style|light wind; moderate breeze
+和服	わふく		6	0	Japanese clothes
+和文	わぶん		1	0	Japanese text; sentence in Japanese
+和平	わへい		7	0	peace
+和平プロセス	わへいプロセス		0	0	peace process
+和平協定	わへいきょうてい		0	0	peace agreement; peace accord
+和平交渉	わへいこうしょう		0	0	peace talks; peace negotiations
+和睦	わぼく		0	0	reconciliation; peace; rapprochement
+和本	わほん		0	0	book bound in Japanese style
+和訳	わやく		1	0	Japanese translation
+和洋	わよう		1	0	Japan and Europe
+和洋折衷	わようせっちゅう		1	0	blending of Japanese and Western styles
+嬌姿	きょうし		0	0	lovely figure
+嬌笑	きょうしょう		0	0	charming smile
+嬌声	きょうせい		0	0	coquettish voice; flirtatious voice
+嬌名	きょうめい		0	0	reputation for beauty
+嬌羞	きょうしゅう		0	0	charming and coy
+戌	いぬ		3	0	the Dog (eleventh sign of the Chinese zodiac)
+戌年;いぬ年;イヌ年	いぬどし=戌年,いぬ年;イヌどし=イヌ年		0	0	year of the Dog
+碌でなし;陸でなし;碌で無し;ろくで無し	ろくでなし;ロクデナシ		0	1	bum; good-for-nothing; ne'er-do-well
+碌に;陸に	ろくに		5	1	(not) well; (not) enough; (im)properly; (in)sufficiently
+礫岩	れきがん		0	0	conglomerate stone
+羚羊	れいよう;レイヨウ		0	1	antelope
+茘枝	れいし;レイシ		0	0	litchi (Nephelium litchi); lychee; lichee; litchi nut|bitter melon (Momordica charantia); bitter gourd|Thais bronni (species of muricid gastropod)
+褌;犢鼻褌	ふんどし;ふどし;たふさ;とうさぎ;とくびこん=犢鼻褌		0	1	fundoshi; loincloth; traditional Japanese men's undergarment made from a length of cotton|kimono underskirt|wrestler's ornamental apron
+訌争	こうそう		0	0	internal discord; internal dissension
+轢死	れきし		0	0	death by being run over
+	レイキ		0	0	Reiki (pseudoscientific healing method)
+和える;韲える;合える	あえる	1	0	0	to dress (vegetables, salad, etc.)
+頌栄	しょうえい		0	0	doxology
+黎明	れいめい		1	0	daybreak; dawn; gray of the morning (grey)|dawn (of a new age)
+後々;後後;跡々;跡跡	あとあと		1	0	future; distant future
+手のひら;掌;手の平	てのひら;たなごころ=掌;しょう=掌		6	0	palm (of one's hand)
+同人	どうじん;どうにん		5	0	same person|said person; the person in question|coterie; clique; fraternity; kindred spirits|dōjin; doujin; Japanese fans or hobbyists who produce their owns magazines, manga, software, etc.
+同胞	どうほう;どうぼう;はらから		5	0	brethren; brothers; fellow countrymen; fellowman
+同侶	どうりょ;どうりょう		0	0	companion
+二七日	ふたなぬか;ふたなのか		5	0	second week's memorial services
+二食	にしょく;にじき		1	0	two meals; (eating) two meals a day
+二人;２人	ふたり;ににん		7	0	two persons; two people; pair; couple
+二人前	ふたりまえ;ににんまえ		5	0	for two people; (work) of two; (meals) for two
+二度手間	にどてま;にどでま		0	0	double effort
+肌寒い;膚寒い	はださむい;はだざむい	i	1	0	chilly; unpleasantly cold
+令旨	りょうじ;れいし		0	0	prince's message; command of a prince
+例	れい		7	0	custom; practice; habit; usual|said; aforementioned|instance; example; case; illustration|precedent
+冷酒;冷や酒	ひやざけ;れいしゅ=冷酒		0	0	cold sake
+恋歌	こいうた;れんか;こいか		1	0	love song; love poem
+和太鼓	わだいこ;わたいこ		0	0	Japanese drum
+和名	わみょう;わめい		1	0	Japanese name (often of plants and animals, and written in kana)
+嬌態	きょうたい		0	0	coquetry
+歴青;瀝青	れきせい;チャン		0	0	asphalt; bitumen
+蟷螂;螳螂;鎌切;蟐螂	かまきり;とうろう=蟷螂,螳螂;いもじり=蟷螂;いいぼむしり=蟷螂;カマキリ		0	1	praying mantis (esp. the narrow-winged mantis, Tenodera angustipennis)
+後へ引く;後へ退く	あとへひく	5	0	0	to retreat; to recede
+遅れる;後れる	おくれる	1	6	0	to be late; to be delayed; to fall behind schedule; to be overdue|to fall behind (in a race, one's studies, etc.); to lag behind; to be behind (the times)|to be bereaved of; to be preceded by (someone) in death|to be slow (of a clock or watch)
+完璧;完ぺき;完壁	かんぺき;かんべき=完壁		6	0	perfect; complete; flawless
+完ぺきさ;完璧さ	かんぺきさ		0	0	perfection; completeness; flawlessness
+兆し;萌し	きざし		7	0	signs; omen; symptoms
+希書;稀書	きしょ		0	0	rare book
+希図;冀図	きと		0	0	hopefully planning
+希薄;稀薄	きはく		4	0	thin (e.g. air); diluted; sparse; lean|lacking (e.g. empathy); deficient; insufficient (e.g. zeal)
+同形;同型	どうけい		0	0	isomorphism; same shape; same type; same pattern
+同坐;同座	どうざ		1	0	sitting together; the same theater (theatre); involvement; entanglement
+同士打ち;同士討ち;同士打;同士討	どうしうち;どしうち		1	0	friendly fire; killing each other by mistake|internecine strife
+同盟	どうめい		7	0	alliance; union; league
+同名	どうめい;どうみょう		4	0	same name|homonym
+泥鰌;鰌	どじょう;どんじょう=泥鰌;どんじょ=泥鰌;ドジョウ		0	1	loach (any fish of family Cobitidae)|weather loach (Misgurnus anguillicaudatus); pond loach
+仁王;二王	におう		1	0	two Deva kings; guardian gods of Buddhism who stand at the entrance of a Buddhist temple
+二階建て;二階建	にかいだて		5	0	two-storied building
+二心;弐心	ふたごころ;にしん;じしん		0	0	duplicity; treachery; double-dealing
+二足三文;二束三文	にそくさんもん		0	0	dirt cheap; very cheap
+二十歳;２０歳;二十;廿	はたち		5	0	20 years old
+肌触り;肌ざわり;膚触り;肌触わり;膚触わり	はだざわり		1	0	the touch of; feel of; texture
+二十日;２０日;廿日	はつか		5	0	twentieth day of the month|twenty days
+冷や汗;冷汗	ひやあせ;れいかん=冷汗		6	0	cold sweat
+二形;二成;両形;双成り;二成り	ふたなり		0	1	hermaphrodite; androgyny; hermaphroditism
+双葉;二葉;嫩	ふたば		4	0	seed leaves (of a dicot); cotyledons; bud; sprout|early stages; very beginning
+二日酔い;二日酔	ふつかよい		1	0	hangover
+萌芽;萠芽	ほうが		4	0	germination; germ; sprout; bud
+稀;希	まれ		6	1	rare; seldom
+萌黄色;萌葱色;萠黄色;萌木色;萌え黄色	もえぎいろ		0	0	light green; yellowish-green
+麗々しい;麗麗しい	れいれいしい	i	0	0	ostentatious; gaudy; showy
+暦年;歴年	れきねん		1	0	calendar year; civil year; time; year after year
+歴々;歴歴	れきれき		0	0	notables; dignitaries; illustrious families|clear; plain; obvious
+冽々;冽冽	れつれつ		0	0	extremely cold
+沸き起こる;湧き起こる;わき起こる;涌き起こる;沸き起る;湧き起る;涌き起る	わきおこる	5	1	0	to well up; to burst; to arise
+湧き出る;わき出る;涌き出る;沸き出る	わきでる	1	0	0	to gush forth
+湧く;涌く	わく	5	5	0	to well (up); to gush forth (of water); to spring out; to surge|to appear (esp. suddenly) (sweat, tears, etc.)|to feel emotions from (joy, bravery, etc.)|to hatch (esp. of parasitic insects, etc.)
+同額	どうがく		0	0	the same amount
+同学	どうがく		0	0	the same school
+和楽	わらく		0	0	peace and harmony
+怜悧;伶俐	れいり		0	0	clever; bright; sharp; wise
+憐憫;憐愍	れんびん		0	0	pity; compassion; mercy
+賞詞;頌詞	しょうし		0	0	(words of) praise; eulogy
+歴然	れきぜん		4	0	evident; plain; distinct; clear
+碌な;陸な	ろくな		5	1	satisfactory; decent
+和式	わしき		5	0	Japanese-style (esp. in reference to squat toilets)
+完工	かんこう		4	0	completion of construction work
+完治	かんち;かんじ		4	0	complete recovery
+完勝	かんしょう		1	0	complete victory; total victory
+完全試合	かんぜんしあい;かんぜんじあい		4	0	perfect game
+完投	かんとう		5	0	going the whole distance; pitching a whole game
+完売	かんばい		4	0	selling out; being sold out
+霊妙	れいみょう		0	0	miraculous; wonderful
+廉潔	れんけつ		1	0	honest; incorruptible; integrity
+後逸	こういつ		0	0	letting (a ball) pass; missing (a grounder); error
+二課勉強	にかべんきょう		0	0	studying two lessons
+二点先取	にてんせんしゅ		0	0	taking (score) the first two points of the game
+轢断	れきだん		0	0	cutting in two under train wheels
+錬磨;練磨	れんま		0	0	training; practice; practising; cultivation
+連破	れんぱ		1	0	winning successively; defeating one's enemy in succession
+尻込み;後込み;尻ごみ	しりごみ		0	0	recoil; hesitation; flinching; shrinking back
+鎌形	かまがた		0	0	sickle-shaped; falciform
+二価	にか		0	0	divalent
+遅ればせ;後ればせ;遅れ馳せ;後れ馳せ	おくればせ		0	0	belated; eleventh-hour
+同類項	どうるいこう		0	0	like terms; similar terms; same kind; same class
+２０００年問題;二〇〇〇年問題	にせんねんもんだい		0	0	Y2K bug; year 2000 problem
+二つ目	ふたつめ		4	0	one after next; second
+肌身;膚身	はだみ		1	0	body
+隷書	れいしょ		1	0	clerical script (ancient, highly angular style of kanji)
+二十四日;２４日	にじゅうよっか		3	0	twenty-fourth day of the month|twenty-four days
+県外	けんがい		4	0	outside the prefecture
+県勢	けんせい		1	0	prefectural strengths (conditions, resources)
+後進	こうしん		4	0	one's junior; younger generation; next generation|moving backwards; backing up; reversing
+後半戦	こうはんせん		4	0	second half
+鎌	かま		4	0	sickle|leading question; trick question|sickle-and-chain (weapon)|spear with curved cross-blades|gooseneck tenon and mortise joint
+自今;爾今;而今	じこん		0	0	from now on; hereafter
+連理の松	れんりのまつ		0	0	pines with entwined branches
+連理	れんり		1	0	trees with entwined branches|intimate male and female relationship
+連綿	れんめん		0	0	unbroken; uninterrupted; on and on; continuous
+和合	わごう		1	0	harmony; concord; agreement; unity
+和製英語	わせいえいご		1	0	Japanese word constructed of elements from one or more English terms; pseudo-English word or phrase coined in Japan; wasei eigo
+後配株	こうはいかぶ		0	0	deferred stock
+二段ベッド;二段ベット	にだんベッド=二段ベッド;にだんベット=二段ベット		0	0	bunk beds; double bunk
+二段構え	にだんがまえ		1	0	keeping an alternative up one's sleeve; two-stage preparation
+後の世	のちのよ		0	0	after ages; posterity; future life; the next world
+霊験	れいげん;れいけん		1	0	miraculous efficacy; miracle; miraculous virtue
+礼遇	れいぐう		0	0	courteous reception; honorable treatment; honourable treatment
+零敗	れいはい		1	0	going undefeated; losing without scoring a point; whitewash; being shut out
+礼法	れいほう		0	0	etiquette; courtesy; manners
+礼砲	れいほう		0	0	salute (gun)
+冷菓	れいか		0	0	chilled sweets; ices; ice cream
+零落	れいらく		0	0	falling into straitened circumstances; downfall; ruin
+麗質	れいしつ		0	0	genius; beauty; charm
+霊水	れいすい		0	0	miraculous (miracle-working) water
+瀝青炭;歴青炭	れきせいたん		0	0	bituminous coal
+列強	れっきょう		1	0	major powers of the world; great powers
+廉直	れんちょく		0	0	integrity; uprightness
+連弾	れんだん		0	0	four handed performance (on the piano)
+連合軍	れんごうぐん		0	0	allied forces; the Allies (e.g. in WWII)
+煉獄	れんごく		0	0	purgatory
+連累	れんるい		0	0	complicity; implication; involvement
+連作	れんさく		4	0	planting a field with the same crop each year; repeated cultivation; monocropping|collaborative literary work; story made up by several writers working on it in turn|series (of novels); cycle (of poems, songs); sequence
+練炭;煉炭	れんたん		0	0	briquette (charcoal or coal)
+練達	れんたつ		1	0	expert(ise); skill; dexterity
+錬鉄;練鉄	れんてつ		0	0	wrought iron
+連山	れんざん		1	0	mountain range|Lian Shan (Xia period method of Chinese divination)
+烈婦	れっぷ		0	0	chaste, strong-minded woman; virtuous woman; heroine
+烈士	れっし		0	0	upright man; patriot; hero
+列伝	れつでん		1	0	series of biographies
+烈日	れつじつ		0	0	blazing sun; scorching sun; hot day
+和楽器	わがっき		0	0	traditional Japanese musical instrument
+同源;同原	どうげん		0	0	same origin
+後宮	こうきゅう		1	0	inner palace (reserved for women); harem; seraglio|consort of the emperor
+レジ袋	レジぶくろ		0	0	(disposable) shopping bag; carrier bag
+二重関節	にじゅうかんせつ		0	0	double-jointed
+後輪;尻輪	こうりん=後輪;あとわ=後輪;しずわ=後輪;しりわ		1	0	rear wheel|cantle
+舌代	ぜつだい;しただい		0	0	a notice
+完全無欠	かんぜんむけつ		0	0	flawless; absolute perfection
+和声	わせい;かせい		1	0	harmony; concord; consonance
+和裁	わさい		1	0	Japanese dressmaking; kimono making
+後患	こうかん		0	0	future trouble; future problems
+後顧の憂い	こうこのうれい		0	0	anxiety (about the future)
+湧出;涌出	ゆうしゅつ;ようしゅつ		1	0	gushing out; welling up; springing up
+２００;二百;２百;二〇〇	にひゃく		5	0	200; two hundred
+舌鋒	ぜっぽう		0	0	sharp tongue; eloquence
+舌癌	ぜつがん		0	0	cancer of the tongue
+舌音	ぜつおん		0	0	lingual sound
+舌端	ぜったん		0	0	tip of the tongue; speech; way of talking
+舌頭	ぜっとう		0	0	tip of the tongue; speech; way of talking
+二つずつ;二つづつ;二つ宛;二つあて	ふたつずつ=二つずつ,二つ宛;ふたつづつ=二つづつ,二つ宛;ふたつあて=二つ宛,二つあて		0	0	two at a time; two by two; in twos
+希代;稀代	きたい;きだい		1	0	uncommon; rare; extraordinary; matchless
+連判	れんばん;れんぱん		0	0	joint seal; joint signatures
+掌編;掌篇;小編;小篇	しょうへん		0	0	(very) short story or article; short short story; conté
+完了時制	かんりょうじせい		0	0	perfect tense
+完本	かんぽん		0	0	complete set (of books)
+完全主義	かんぜんしゅぎ		0	0	perfectionism
+完全雇用	かんぜんこよう		1	0	full employment
+完納	かんのう		0	0	full payment or delivery
+完結編	かんけつへん		0	0	concluding episode of a series; concluding volume (part) (e.g. of novel)
+和平工作	わへいこうさく		0	0	peace initiative; peace overture
+和平会議	わへいかいぎ		0	0	peace conference
+和字;倭字	わじ		0	0	native Japanese characters (i.e. hiragana and katakana); kana|kanji that originated in Japan (as opposed to China)
+和姦	わかん		0	0	(consensual) sexual intercourse
+和書	わしょ		0	0	book in Japanese|book bound in the Japanese style
+和船	わせん		0	0	Japanese-style ship
+和漢	わかん		0	0	Japanese-Chinese; Japan and China
+和戦	わせん		0	0	war and peace; peace
+和魂漢才	わこんかんさい		0	0	the Japanese spirit imbued with Chinese learning
+和親	わしん		0	0	friendship
+和議	わぎ		4	0	peace conference; peace negotiations
+後人	こうじん		0	0	posterity; future generations
+後口;あと口	あとくち		0	0	aftertaste|later (in line or in turn, etc.)
+後天	こうてん		0	0	a posteriori; posteriority
+後天性	こうてんせい		1	0	acquired; a posteriori
+後厄	あとやく		0	0	the year following an inauspicious year
+後引き上戸	あとひきじょうご		0	0	insatiable drinker
+後ろ手;うしろ手	うしろで		1	0	hands behind one's back; hands tied behind one's back|behind (e.g. someone); rear; back|appearance from behind
+後日談;後日譚	ごじつだん		0	0	sequel; later development
+後出	こうしゅつ		0	0	later; following
+後生一生の頼み	ごしょういっしょうのたのみ		0	0	extremely important or once in a lifetime request
+後仕舞	あとじまい		0	0	settlement; winding or straightening up
+後代	こうだい		1	0	posterity; future generations
+後付け	あとづけ		0	0	appendix; postscript; back matter|retrofit; post-installation; custom installation|giving a reason afterwards; making an excuse after the event
+後光;御光	ごこう		0	0	halo; aureole; aureola; nimbus|halo (optical phenomenon); glory
+後尾	こうび		0	0	the rear
+後攻	こうこう		0	0	taking the field first, thus batting second
+後見人	こうけんにん		0	0	guardian
+後車	こうしゃ		0	0	rear car
+後刻	ごこく		0	0	later on; afterwards
+後知恵	あとぢえ		0	0	hindsight
+後肢	こうし		0	0	hindlimb; hindlimbs; hind leg; hind legs
+後門	こうもん		0	0	back gate
+後発発展途上国;後発々展途上国	こうはつはってんとじょうこく		0	0	least developed among developing nations
+後便	こうびん		0	0	later mail; next letter
+後軍	こうぐん		0	0	rear guard
+後ろ前	うしろまえ		0	0	backwards
+後段	こうだん		1	0	latter or second part
+後ろ指;後指	うしろゆび		1	0	talking about (behind one's back); backbiting
+後架	こうか		0	0	toilet
+後送	こうそう		0	0	sending to the rear (esp. a soldier); evacuation from the front|sending later
+後流	こうりゅう		0	0	slipstream
+後陣	こうじん		0	0	rear guard; reserve troops
+後足;後脚	あとあし;こうきゃく=後脚		0	0	hind legs; rear legs
+後の祭り;後の祭	あとのまつり		1	0	a day after the fair; (at a) stage when it's too late
+後備	こうび		0	0	rear guard; second reserve
+後報	こうほう;ごほう		0	0	later report; further information; further news|later retribution (for one's deed); later compensation
+後援会	こうえんかい		0	0	support group; fan club; (election) committee
+後援者	こうえんしゃ		0	0	supporter; sponsor; patron; backer
+後葉	こうよう		0	0	posterity; future generations; descendant|posterior pituitary; neurohypophysis
+後景	こうけい		0	0	background; setting
+後項	こうこう		0	0	latter clause|consequent (of a ratio); latter term
+後腹	あとばら;あとはら		0	0	afterbirth pains; afterpains|repercussions; consequences|child from a later wife
+後ろ暗い;後ろぐらい;うしろ暗い	うしろぐらい	i	0	0	shady; underhanded; questionable
+後詰め	ごづめ		0	0	rear guard
+後ろ鉢巻	うしろはちまき		0	0	hachimaki tied in the back
+後腐れ	あとくされ;あとぐされ		0	0	future trouble
+後ろ髪	うしろがみ		1	0	hair on the back of one's head
+後衛	こうえい		0	0	rear guard
+後難	こうなん		0	0	future problems; consequences
+溌剌;溌溂;潑剌;潑溂;発剌	はつらつ;ハツラツ		0	1	lively; vigorous; sprightly; animated
+格闘技;挌闘技	かくとうぎ		0	0	martial arts which involve fighting without weapons; combat sport; one-on-one fighting sport
+湧き水;涌き水;わき水	わきみず		0	0	spring water
+同一人物	どういつじんぶつ		0	0	the very same person
+同位角	どういかく		0	0	corresponding angles
+同体	どうたい		0	0	as one flesh or body; simultaneously
+同床異夢	どうしょういむ		0	0	cohabiting but living in different worlds
+同音異義	どうおんいぎ		0	0	homonymy; (two words) having the same pronunciation but bearing different meanings
+同時通訳	どうじつうやく		1	0	simultaneous interpretation; simultaneous interpreting
+同時録音	どうじろくおん		0	0	simultaneous recording; synchronous recording
+同率	どうりつ		4	0	the same ratio or percentage
+同着	どうちゃく		0	0	arriving at the same moment
+同量	どうりょう		1	0	same amount
+同憂	どうゆう		0	0	sharing the same concern
+肌脱ぎ	はだぬぎ		0	0	naked to the waist
+肌襦袢	はだじゅばん		0	0	(Japanese-style) undershirt worn under nagajuban
+二刀流	にとうりゅう		0	0	two-sword school; style of fencing with one sword in each hand|liking both alcohol and sweets; person who likes both liquor and sweets|bisexuality|player who can play as both pitcher and fielder
+二大政党制;２大政党制	にだいせいとうせい		0	0	two-party system
+二元方程式	にげんほうていしき		0	0	equation with two unknowns
+二年生植物	にねんせいしょくぶつ		0	0	biennial plant
+二年草	にねんそう		0	0	biennial plant
+二卵性双生児	にらんせいそうせいじ		0	0	fraternal twins
+二弦琴	にげんきん		0	0	two-stringed koto
+二枚腰	にまいごし		0	0	posture in which the legs are firmly planted (in sumo and judo)
+二重価格制	にじゅうかかくせい		1	0	dual price system
+二重結合	にじゅうけつごう		0	0	double bond
+二重課税	にじゅうかぜい		0	0	double taxation
+二度目;２度目	にどめ		0	0	the second time
+二部作	にぶさく		0	0	two-part work
+二部授業	にぶじゅぎょう		0	0	double (school) sessions
+二硫化炭素	にりゅうかたんそ		0	0	carbon disulfide
+二期;２期	にき		5	0	two periods; two terms
+二期作	にきさく		0	0	semiannual crop; two crops per year
+二期制	にきせい		0	0	two-term system
+二項定理	にこうていり		0	0	binomial theorem
+二項係数	にこうけいすう		0	0	binomial coefficient
+二義的	にぎてき		0	0	secondary
+二極真空管	にきょくしんくうかん		0	0	diode
+二親等	にしんとう		0	0	relation in the second degree
+尻目;後目	しりめ		0	0	backward glance; sidelong glance|faceless ghost with an eye in its rump
+冷水塊	れいすいかい		0	0	cold water mass
+冷却剤	れいきゃくざい		0	0	coolant; refrigerant
+冷夏	れいか		5	0	cool summer; cold summer; cooler-than-normal summer
+玲瓏	れいろう		0	0	clear; translucent; brilliant; sweetly ringing (as the tinklings of jade)
+零細企業	れいさいきぎょう		0	0	small business; micro-enterprise; microenterprise
+零細農	れいさいのう		0	0	subsistence farming
+歴史小説	れきししょうせつ		0	0	historical novel
+歴史主義	れきししゅぎ		0	0	historicism
+歴程	れきてい		1	0	a route or passage
+霊山	れいざん		1	0	sacred mountain
+霊木	れいぼく		0	0	sacred tree
+霊肉一致	れいにくいっち		0	0	unity of body and spirit
+霊地	れいち		0	0	sacred ground
+霊位	れいい		0	0	memorial tablet
+霊知;霊智	れいち		0	0	mystic wisdom
+霊宝	れいほう		0	0	sacred treasure
+霊前	れいぜん		1	0	before the spirit of the deceased
+霊泉	れいせん		1	0	miraculous spring or fountain
+霊剣	れいけん		0	0	sword possessing mystical powers; virtuous sword
+霊域	れいいき		0	0	sacred ground; sacred precincts
+霊異	れいい;りょうい		0	0	miracle; wonder; wondrous thing
+霊鳥	れいちょう		0	0	sacred bird
+霊場	れいじょう		1	0	sacred ground
+霊夢	れいむ		0	0	revelatory dream; revelation; a vision
+霊殿	れいでん		0	0	shrine; mausoleum
+霊魂不滅	れいこんふめつ		0	0	immortality of the soul
+霊廟	れいびょう		0	0	mausoleum
+霊獣	れいじゅう		0	0	sacred beast
+麗句	れいく		0	0	elegant phrase
+麗姿	れいし		0	0	beautiful figure
+麗容	れいよう		0	0	beautiful shape or form
+麗筆	れいひつ		0	0	beautiful brushwork or writing
+祝い歌;祝歌;祝い唄;祝唄;頌	いわいうた		0	0	festive poem or song|congratulatory form (of waka)
+希土;稀土	きど		0	0	rare earth
+希土類元素;稀土類元素	きどるいげんそ		0	0	rare-earth element; rare-earth metal
+希有;稀有	けう;きゆう		0	0	rare; uncommon
+希望的	きぼうてき		1	0	wishful
+希望的観測	きぼうてきかんそく		0	0	wishful thinking
+希釈熱	きしゃくねつ		0	0	heat of dilution
+レンガ造り;煉瓦造り	レンガづくり=レンガ造り;れんがづくり=煉瓦造り		0	0	brickwork
+練兵	れんぺい		0	0	military drill
+練兵場	れんぺいじょう		0	0	parade ground
+練習曲	れんしゅうきょく		0	0	etude
+練習帳	れんしゅうちょう		0	0	exercise book; workbook
+練習船	れんしゅうせん		0	0	school or training ship
+連子;櫺子	れんじ		0	0	latticework
+連子窓	れんじまど		0	0	lattice window
+連句;聯句	れんく		1	0	linked verse; couplet
+連立内閣	れんりつないかく		0	0	coalition cabinet; coalition government
+連立方程式	れんりつほうていしき		0	0	simultaneous equations
+連年	れんねん		0	0	every year; year after year
+連合国	れんごうこく		0	0	allied nations|the Allies (World War I, World War II)
+連合政権	れんごうせいけん		0	0	coalition government
+連合艦隊	れんごうかんたい		0	0	combined fleet
+連名	れんめい		4	0	joint signature
+連判状	れんばんじょう		0	0	jointly sealed covenant; compact under joint signatures; petition
+連投	れんとう		4	0	pitching in consecutive games|making multiple posts (on a website); posting multiple comments
+連邦制	れんぽうせい		0	0	federal system
+連邦国家	れんぽうこっか		0	0	federation
+連邦準備制度	れんぽうじゅんびせいど		0	0	(US) Federal Reserve System
+連吟	れんぎん		0	0	duet
+連声	れんじょう		0	0	Japanese sandhi
+連夜	れんや		1	0	every evening; night after night
+連呼	れんこ		1	0	calling repeatedly (e.g. someone's name)|pronouncing successively (usu. repeating a syllable with voicing, as in "tsuzuku")
+連枝	れんし		0	0	off-shoot; noble (family) sibling
+連発銃	れんぱつじゅう		0	0	repeating firearm; a repeater
+連奏	れんそう		0	0	performance by two or more musicians playing similar instruments
+連帯債務	れんたいさいむ		0	0	joint liability
+連帯保証	れんたいほしょう		1	0	joint liability on guarantee
+連珠;聯珠	れんじゅ		0	0	variant of gobang (game)
+連記	れんき		1	0	multiple entry; listing
+連記投票	れんきとうひょう		0	0	secret balloting with multiple entries
+連隊長	れんたいちょう		0	0	regimental commander
+連隊旗	れんたいき		0	0	regimental colors; regimental colours
+連動機	れんどうき		0	0	clutch (mechanism)
+連接	れんせつ		0	0	connection|link (on a web page)
+連結器	れんけつき		1	0	connector; coupler
+連続関数	れんぞくかんすう		0	0	continuous function
+連歌師	れんがし		0	0	renga poet
+連関	れんかん		4	0	connection; relation; linkage
+連鎖反応	れんさはんのう		1	0	chain reaction|nuclear chain reaction
+連鎖店	れんさてん		0	0	chain store
+連鎖状球菌	れんさじょうきゅうきん		0	0	streptococcus
+蓮台	れんだい		0	0	lotus-shaped pedestal for images of the Buddha
+蓮華草	れんげそう		0	0	Chinese milk vetch (Astragalus sinicus)
+蓮華坐;蓮華座	れんげざ		0	0	lotus position (meditation and yoga posture); padmasana; sitting with legs crossed and feet placed on opposing thighs|lotus seat (under Buddhist statue); lotus base; lotus pedestal
+列伝体	れつでんたい		0	0	biographical style
+列侯	れっこう		0	0	many daimyo
+列座;列坐	れつざ		0	0	attendance; presence
+列席者	れっせきしゃ		0	0	persons present
+列藩	れっぱん		0	0	many feudal clans
+舌下腺	ぜっかせん		0	0	sublingual gland
+舌先三寸	したさきさんずん		0	0	eloquence or flattery designed to deceive
+舌根	ぜっこん		0	0	root of the tongue
+舌なめずり;舌舐めずり	したなめずり		0	0	licking one's lips; licking one's chops
+舌鼓	したつづみ;したづつみ		1	0	smacking one's lips
+舌触り;舌ざわり	したざわり		1	0	feel on the tongue (of food or drink); texture
+轢殺	れきさつ		0	0	killing by running over with a car or train
+烈烈	れつれつ		0	0	fervent; fierce; violent
+きめ細か;木目細か;肌理細か	きめこまか;きめごまか		0	0	smooth|meticulous; painstaking; detailed
+県人	けんじん		1	0	native of a prefecture
+県人会	けんじんかい		1	0	association of people from the same prefecture
+県民税	けんみんぜい		0	0	prefectural tax; prefectural residents' tax
+県令	けんれい		0	0	prefectural ordinance
+県有	けんゆう		0	0	owned by the prefecture
+県議会	けんぎかい		0	0	prefectural assembly
+碌碌;碌々;陸陸;陸々	ろくろく		0	0	hardly; barely; inadequately (with negative grammatical constructions)
+恋々;恋恋	れんれん		0	0	affectionately attached; reluctant to part
+劣性遺伝	れっせいいでん		0	0	recessive heredity
+劣性遺伝形質	れっせいいでんけいしつ		0	0	recessive trait
+劣等生	れっとうせい		0	0	poor student
+誌代	しだい		0	0	magazine's price
+殻竿;連枷;唐竿;唐棹;連架	からざお=殻竿,連枷,唐竿,唐棹;からさお=殻竿,連枷,唐竿,唐棹;れんか=連枷,連架		0	0	flail (for threshing grain)
+廉価版	れんかばん		0	0	cheap edition; low-priced edition; popular edition
+廉価品	れんかひん		0	0	low-priced goods
+廉恥心	れんちしん		0	0	sense of honor; sense of honour
+礼回り	れいまわり		0	0	making the rounds to express thanks
+礼典	れいてん		0	0	etiquette; ritual
+礼拝堂	れいはいどう;らいはいどう		0	0	chapel; place of worship (esp. Christian)|place of worship (esp. Buddhist and Shinto)
+礼参り	れいまいり		0	0	thanksgiving visit to a shrine
+礼物	れいもつ		0	0	gift
+礼帽	れいぼう		0	0	ceremonial hat
+礼装	れいそう		0	0	formal dress
+礼楽	れいがく		0	0	etiquette and music
+黎明期;繁明期	れいめいき		0	0	dawning (of a new era); dawn
+餌付く	えづく	5	0	0	to begin to eat or feed
+鎌をかける;鎌を掛ける;カマを掛ける	かまをかける=鎌をかける,鎌を掛ける;カマをかける=カマを掛ける	1	0	1	to trick someone (into confirming or revealing the truth); to ask a leading question
+冷涼	れいりょう		0	0	cool; cold
+連分数	れんぶんすう		0	0	continued fraction
+連星	れんせい		0	0	binary star
+頌歌	しょうか		0	0	anthem; carol; hymn of praise
+和独辞典	わどくじてん		0	0	Japanese-German dictionary
+後釜に据える;後釜にすえる	あとがまにすえる	1	0	0	to install (a person) in (someone's) place
+後を慕って	あとをしたって		0	0	following (a person to a place)
+跡をつける;跡を付ける;後をつける;後を付ける;後を尾ける	あとをつける	1	0	0	to tag along; to follow; to tail; to shadow|to leave tracks; to leave footprints
+後を弔う	あとをとむらう	5	0	0	to perform religious rites for the repose of a soul
+跡を濁す;後を濁す	あとをにごす	5	0	0	to leave a bad impression behind
+後ろざまに倒れる;後ろ様に倒れる	うしろざまにたおれる	1	0	0	to fall backward
+後ろに倒れる;後に倒れる	うしろにたおれる	1	0	0	to fall backward
+鎌入れ	かまいれ		0	0	harvesting
+鎌倉彫り	かまくらぼり		0	0	carvings of the Kamakura style
+肌骨	きこつ		0	0	skin and bones
+肌膚	きふ		0	0	skin
+県境	けんざかい;けんきょう		0	0	prefectural border; prefectural boundary
+県税	けんぜい		0	0	prefectural tax
+県立病院	けんりつびょういん		0	0	prefectural hospital
+後甲板	こうかんぱん		0	0	afterdeck
+後昆	こうこん		0	0	grandchildren; posterity
+後日に譲る	ごじつにゆずる	5	0	0	to keep (the matter) for another occasion
+後鳥羽院	ごとばいん		0	0	ex-Emperor Gotoba
+舌触りが良い;舌触りがよい	したざわりがよい	i	0	0	soft and pleasant on the tongue
+舌を出す	したをだす	5	0	0	to put out one's tongue; to stick out one's tongue
+歴史に名を留める	れきしになをとどめる	1	0	0	to inscribe one's name in history
+頌春	しょうしゅん		0	0	Happy New Year
+掌中本	しょうちゅうぼん		0	0	pocket edition
+頌徳	しょうとく		0	0	eulogy
+掌を指す	たなごころをさす;しょうをさす	5	0	0	to be obvious; to be obviously correct; to point to one's palm
+同委員会	どういいんかい		0	0	the same committee
+同郷人	どうきょうじん		0	0	person from the same province, town, village, etc.
+同市	どうし		5	0	same city
+同小	どうしょう;おなしょう		0	0	the same elementary school|student at the same elementary school; graduate of the same elementary school
+同大	どうだい		0	0	something of the same size|the said university
+同母姉	どうぼし		0	0	sisters of the same mother; uterine sisters
+同列に論じる	どうれつにろんじる	1	0	0	to discuss in the same terms; to treat equally
+二君に仕えず	にくんにつかえず		0	0	one can not serve two masters
+二成文系	にせいぶんけい		0	0	binary system
+肌が合わない	はだがあわない	i	0	0	cannot go together (with)
+肌を許す	はだをゆるす	5	0	0	to surrender one's chastity to a man
+萌黎	ほうれい		0	0	the masses; common people
+萌え立つ	もえたつ	5	0	0	to burst into leaf; to sprout
+和らぎ	やわらぎ		0	0	alleviation; abatement; peacefulness
+二翻役	リャンファンヤク		0	0	winning hand with the score doubled twice
+隷下	れいか		0	0	subordinates; followers
+伶官	れいかん		0	0	court musician
+霊芝	れいし;レイシ		0	0	bracket fungus (Ganoderma lucidum); reishi mushroom
+令嗣	れいし		0	0	your (his) heir
+励振管	れいしんかん		0	0	exciter tube
+励磁電流	れいじでんりゅう		0	0	excitation current
+霊と肉	れいとにく		0	0	flesh and spirit
+例に無く;例になく	れいになく		0	0	contrary to one's habit; unusually
+例の件	れいのけん		0	0	the matter you have been talking about
+伶優	れいゆう		0	0	actor
+零露	れいろ		0	0	dripping dew
+例を挙げる;例をあげる	れいをあげる	1	0	0	to cite an example
+例を引く	れいをひく	5	0	0	to cite an example
+	レーニン		0	0	Lenin
+劣角	れっかく		0	0	minor angle
+劣弧	れっこ		0	0	minor arc
+列を作る	れつをつくる	5	0	0	to form a line (row)
+レンガ塀;煉瓦塀;れんが塀	レンガべい=レンガ塀;れんがべい=煉瓦塀,れんが塀		0	0	brick wall
+連休明け	れんきゅうあけ		0	0	end of consecutive holidays
+蓮月尼	れんげつに		0	0	name of a famous Buddhist nun
+連衡	れんこう		0	0	alliance (esp. originally of individual member states of the Six Kingdoms with the Qin dynasty)
+錬鋼	れんこう		0	0	wrought steel
+連辞	れんじ		0	0	copula
+憐情	れんじょう		0	0	compassion; pity
+煉丹;練丹	れんたん		0	0	elixir of life (prepared from cinnabar in ancient China)
+煉丹術;錬丹術;練丹術	れんたんじゅつ		0	0	alchemy; art of making elixirs
+連チャン;連荘;連ちゃん	れんチャン=連チャン,連荘;れんちゃん=連荘,連ちゃん;レンチャン		0	0	repeated events (meetings, drinking sessions, etc.); series of events; streak; straight|dealer continuing as dealer and east after winning; dealer keep
+連絡を絶つ	れんらくをたつ	5	0	0	to lose contact with (someone); to stop communication with; to go missing; to disappear
+連絡を取る;連絡をとる	れんらくをとる	5	0	0	to get in touch with
+和気	わき;かき		0	0	harmonious atmosphere
+和訓;倭訓	わくん		0	0	Japanese reading of a Chinese character
+和讃;和讚	わさん		0	0	hymns of praise in Japanese
+和して同ぜず	わしてどうぜず		0	0	harmonize but not agree (harmonise)
+和文英訳	わぶんえいやく		0	0	Japanese-English translation
+和を結ぶ	わをむすぶ	5	0	0	to make peace
+同性愛者	どうせいあいしゃ		0	0	homosexual (person)
+励振素子	れいしんそし		0	0	driven element (antenna)
+励振器	れいしんき		0	0	exciter (driver)
+励振	れいしん		0	0	excitation (drive); stimulus
+励磁損	れいじそん		0	0	excitation loss
+励磁機	れいじき		0	0	exciter
+励弧	れいこ		0	0	excitation
+完了後	かんりょうご		0	0	after completion
+同期外れ	どうきはずれ		0	0	synchronisation loss (in digital communications); synchronization loss
+連帯保証人	れんたいほしょうにん		0	0	joint surety; surety jointly and severally liable; co-maker; co-endorser
+	レイピア;レーピア;ラピアー		0	0	rapier
+二年生	にねんせい		0	0	second-year student|biennial
+連量	れんりょう		0	0	weight of 1000 sheets of paper; ream weight
+レ点	レてん		0	0	mark indicating that the order of the adjacent characters is to be reversed (for reading kanbun in Japanese word order)|check mark; tick mark
+歴史を刻む	れきしをきざむ	5	0	0	to let (feel) time pass
+	レースペーパー;レース・ペーパー		0	0	lace paper doily
+	レシプロ		0	0	reciprocating engine
+	レジャーランド;レジャー・ランド		0	0	recreational area; leisure land
+	レステル		0	0	facility that serves meals and provides rooms for short-stay or overnight guests
+	レタックス		0	0	Letax; letter facsimile
+和英辞書	わえいじしょ		0	0	Japanese-English dictionary
+連係プレー	れんけいプレー		4	0	good teamwork play
+後釜に座る	あとがまにすわる	5	0	0	to take someone's place; to step into someone's shoes; to succeed someone in his post
+完全燃焼	かんぜんねんしょう		0	0	perfect combustion
+完全犯罪	かんぜんはんざい		0	0	perfect crime
+後半期	こうはんき		0	0	the last half-year; second half of the year
+後部座席	こうぶざせき		0	0	back seat (of a car); rear seat
+同系色	どうけいしょく		0	0	similar color; similar colour
+同国人	どうこくじん		0	0	fellow countryman; compatriot; person from same province|person from said country
+同時性	どうじせい		0	0	simultaneity
+同乗者	どうじょうしゃ		0	0	fellow passenger
+同情票	どうじょうひょう		0	0	sympathy vote
+同点決勝	どうてんけっしょう		0	0	play-off
+同和教育	どうわきょういく		0	0	social integration education; education to eliminate discrimination (e.g. against burakumin)
+二極化	にきょくか		0	0	bipolarization; bipolarisation
+二酸化窒素	にさんかちっそ		0	0	nitrogen dioxide
+二重丸;◎	にじゅうまる		0	0	double circle (indicating "very good" on a piece of school work)
+二分法	にぶんほう		0	0	dichotomy
+冷却液	れいきゃくえき		0	0	coolant
+冷却水	れいきゃくすい		0	0	coolant
+冷蔵室	れいぞうしつ		0	0	cold room; refrigerated room; cold compartment (e.g. of a refrigerator)
+冷凍機;冷凍器	れいとうき		0	0	refrigerator; freezer
+冷凍室	れいとうしつ		0	0	freezing compartment; freezer
+霊感商法	れいかんしょうほう		0	0	fraudulent business of selling goods by claiming they will bring supernatural benefits
+劣性遺伝子	れっせいいでんし		0	0	recessive gene
+練習機	れんしゅうき		0	0	trainer aircraft; training plane; trainer
+練習試合	れんしゅうじあい		0	0	practice game; practice match; scrimmage; workout
+練習所	れんしゅうじょ		0	0	training school or institute
+練習生	れんしゅうせい		0	0	student; trainee
+練習不足	れんしゅうぶそく		0	0	lack of training
+練習問題	れんしゅうもんだい		0	0	exercises; practice problem
+連勝複式	れんしょうふくしき		0	0	quinella (bet); dual forecast; reverse forecast
+連続写真	れんぞくしゃしん		0	0	sequence photographs; serial photographs; photographic strip
+連続体	れんぞくたい		0	0	continuum; continua
+連邦政府	れんぽうせいふ		0	0	federal government (e.g. USA, Australia, Mexico, Germany, Canada)
+連絡会議	れんらくかいぎ		0	0	liaison conference
+連絡切符	れんらくきっぷ		0	0	connection (interline) ticket
+連立政権	れんりつせいけん		0	0	coalition government
+錬金術師	れんきんじゅつし		3	0	alchemist
+和声学	わせいがく		0	0	harmonics
+和声法	わせいほう		0	0	law of harmony
+完調	かんちょう		1	0	one's best form
+後屈	こうくつ		0	0	retroflexion
+後置詞	こうちし		0	0	postposition
+後背地	こうはいち		0	0	hinterland
+掌篇小説	しょうへんしょうせつ		0	0	short short story
+舌苔	ぜったい		0	0	fur (on one's tongue)
+舌平目;舌鮃	したびらめ;シタビラメ		0	1	sole (any fish of the families Cynoglossidae and Soleidae)|red tonguesole (Cynoglossus joyneri)
+同軸	どうじく		0	0	same axle|coaxial (cable)
+同和	どうわ		1	0	social integration (esp. of burakumin); assimilation|burakumin
+二元	にげん		1	0	duality; binary (system)
+二枚;２枚	にまい		5	0	two sheets (pieces) (of paper)
+冷暗所	れいあんしょ		0	0	cool, dark place
+冷暖房	れいだんぼう		4	0	air conditioning and heating
+冷麺	れいめん		0	0	cold noodles (in Korean style)|chilled Chinese noodles|cold Chinese noodles accompanied by soup for dipping
+霊能者	れいのうしゃ		0	0	medium
+和え物;韲え物;和物;韲物;あえ物	あえもの		1	0	chopped fish, shellfish or vegetables, dressed with (miso or other) sauce
+二の腕	にのうで		0	0	upper arm
+レバレッジ効果	レバレッジこうか		0	0	leverage effect
+	レバレッジ		0	0	leverage
+連続ドラマ	れんぞくドラマ		0	0	drama serial
+０歳;０才;ゼロ歳;零歳;ゼロ才;零才	ゼロさい;れいさい=０歳,０才,零歳,零才		0	0	under 1 year old (of a baby); 0 years old
+レーザー加工	レーザーかこう		0	0	laser processing; laser machining
+レーザー核融合	レーザーかくゆうごう		0	0	laser nuclear fusion
+レーザー光線	レーザーこうせん		0	0	laser beam
+レーザー治療	レーザーちりょう		0	0	laser therapy
+レーザー兵器	レーザーへいき		0	0	high energy laser weapon
+レース編み	レースあみ		0	0	lacework
+レーダー天文学	レーダーてんもんがく		0	0	radar astronomy
+レーニン主義	レーニンしゅぎ		0	0	Leninism
+レジャー産業	レジャーさんぎょう		0	0	leisure industry
+レスキュー隊	レスキューたい		0	0	rescue squad; rescue party
+レプトスピラ症	レプトスピラしょう		0	0	leptospirosis
+レム睡眠;ＲＥＭ睡眠	レムすいみん		0	0	REM sleep
+レンズ雲	レンズぐも		0	0	lenticularis
+完全数	かんぜんすう		0	0	perfect number
+二女	にじょ		0	0	second daughter
+二本立て映画;２本立て映画	にほんたてえいが		0	0	double feature (movie)
+	レジスターマーク;レジスタマーク;レジスター・マーク;レジスタ・マーク		0	0	register mark
+	レジマーク		0	0	register mark
+和西	わせい		0	0	Japanese-Spanish
+二次体	にじたい		0	0	quadratic field
+同送	どうそう		0	0	shipped together; sent at the same time
+二次関数	にじかんすう		0	0	quadratic function
+同姓同名	どうせいどうめい		0	0	(having) same family and personal name
+鎌槍	かまやり		0	0	spear with curved cross-blades
+希望退職	きぼうたいしょく		0	0	voluntary retirement
+県内市外通話	けんないしがいつうわ		0	0	intraprefectural call
+後天性免疫不全症候群	こうてんせいめんえきふぜんしょうこうぐん		0	0	acquired immune deficiency syndrome; AIDS
+後方支援	こうほうしえん		0	0	logistical support
+同時放送	どうじほうそう		0	0	simulcast
+同点決勝戦	どうてんけっしょうせん		0	0	tiebreaker
+同毒療法	どうどくりょうほう		0	0	homeopathy
+二国間主義	にこくかんしゅぎ		0	0	bilateralism
+二国間相互主義	にこくかんそうごしゅぎ		0	0	bilateralism
+二酸化炭素削減義務	にさんかたんそさくげんぎむ		0	0	carbon dioxide reducing obligation
+二酸化炭素削減目標	にさんかたんそさくげんもくひょう		0	0	CO2-reduction goal
+二酸化炭素排出権	にさんかたんそはいしゅつけん		0	0	right to emit carbon dioxide
+二分脊椎	にぶんせきつい		0	0	spina bifida
+冷媒	れいばい		1	0	refrigerant; coolant
+劣化ウラン	れっかウラン		0	0	depleted uranium
+連結子会社	れんけつこがいしゃ		0	0	consolidated subsidiary
+連結純利益	れんけつじゅんりえき		0	0	consolidated net profit
+連結利益	れんけつりえき		0	0	consolidated profit
+連続殺人犯	れんぞくさつじんはん		0	0	serial killer
+連続放火	れんぞくほうか		0	0	a series of arson cases
+連立野党	れんりつやとう		0	0	opposition coalition party
+連立与党	れんりつよとう		0	0	ruling coalition party
+同人誌	どうじんし		0	0	dōjinshi; magazine published by like-minded people; fanzine; zine
+	レイアップ		0	0	lay-up (in basketball and golf); layup
+	レシピ;レシピー		0	0	recipe|prescription (medical)|how-to guide (e.g. crafts)
+	レビ		0	0	levee|levy
+二分の一	にぶんのいち		0	0	a half; 50%
+二分休符	にぶきゅうふ		0	0	half rest; minim rest
+	レユニオン		0	0	Reunion
+二本;２本	にほん		0	0	two (long cylindrical things)
+和露	わろ		0	0	Japan and Russia; Japanese-Russian
+県花	けんか		0	0	prefectural flower; floral emblem for a prefecture
+	レソト		0	0	Lesotho
+二重基準	にじゅうきじゅん		0	0	double standard
+後ろめたい	うしろめたい	i	1	0	guilty (feeling, conscience, look, etc.); (feeling) uneasy
+歴とした	れっきとした		0	0	accepted; fully-fledged; clear; respectable
+後ずさる;後退る;後じさる	あとずさる=後ずさる,後退る;あとじさる=後退る,後じさる	5	0	0	to retreat; to back off; to draw back; to step back
+後ずさり;後退り;後じさり	あとずさり=後ずさり,後退り;あとじさり=後退り,後じさり		1	0	stepping back; drawing back
+同年代	どうねんだい		0	0	the same generation; coeval
+二日間;２日間	ふつかかん		0	0	a period of two days
+肌荒れ;肌荒;肌あれ	はだあれ		0	0	dry skin; bad skin; rough skin; unhealthy skin
+萌える	もえる	1	3	0	to burst into bud; to sprout|to have a crush; to be infatuated
+同区	どうく		0	0	same ward
+和平会談	わへいかいだん		0	0	peace conference; peace talks
+二次コン	にじコン		0	0	two-dimensional complex; people more interested in two-dimensional (i.e. anime or manga) girls than real people
+連続画像	れんぞくがぞう		0	0	sequential art or pictures (type of printed, graphic storytelling, differentiated from manga by its liberal use of page space, often only one panel per page, and sparing use of dialogue)
+連画	れんが		0	0	sequential art or pictures (type of printed, graphic storytelling, differentiated from manga by its liberal use of page space, often only one panel per page, and sparing use of dialogue)
+	レズる	5	0	0	to engage in lesbian sexual activity
+霊長目	れいちょうもく		0	0	Primates (order of mammals)
+同梱	どうこん		0	0	including (in a package); packing together with
+連続優勝	れんぞくゆうしょう		0	0	consecutive tournament victories
+同部屋	どうべや		0	0	wrestlers from the same stable
+二段目	にだんめ		0	0	former name for makushita division
+二番出世	にばんしゅっせ		0	0	newly recruited wrestlers in the second round of presentation after mae-zumo
+澪標;澪つくし	みおつくし;みおじるし=澪標;れいひょう=澪標;みおづくし=澪標		0	0	marks in a water channel; channel buoys
+和暦	われき		0	0	Japanese calendar|Japanese imperial year
+萌え	もえ		0	0	sprouting; budding|crush (esp. on an imaginary character in manga, etc.); fascination; infatuation
+レコード針	レコードばり		0	0	stylus; phonograph needle
+希望に添う;希望に沿う;希望にそう	きぼうにそう	5	0	0	to meet someone's requirements; to meet expectations; to go along with what somebody wants
+	レ		0	0	re; ray; 2nd note of a major scale in movable-do solfège|D (note in the fixed-do system)
+冷汗三斗	れいかんさんと		0	0	breaking into cold sweat when one is very embarrassed or scared
+冷酷無情	れいこくむじょう		0	0	cruel and heartless; merciless; implacable
+和光同塵	わこうどうじん		0	0	mingling with the world by hiding one's true talent or knowledge; living a quiet life by effacing oneself
+礼拝所	れいはいしょ		0	0	place of worship
+連合体	れんごうたい		0	0	federation
+後追い心中;跡追い心中	あとおいしんじゅう;あとおいしんぢゅう		0	0	suicide immediately after the death of one's spouse or lover; following one's lover (husband, wife) into death
+後攻め	あとぜめ		0	0	taking to the field first
+後ろ明き	うしろあき		0	0	clothing with the opening at the back
+後ろ合わせ;後ろ合せ	うしろあわせ		0	0	back to back
+後ろ身頃	うしろみごろ		0	0	back part of a kimono
+餌付け	えづけ		0	0	artificial feeding; accustoming wild animals to eating food given by humans
+餌袋	えぶくろ		0	0	gizzard; crop
+連邦参議院	れんぽうさんぎいん		0	0	Bundesrat (lower house of the German parliament)
+二組;２組	ふたくみ		0	0	two classes; double; two sets
+レンズ豆	レンズまめ;レンズマメ		0	0	lentil (Lens culinaris)
+	レンチル		0	0	lentil
+二人ずつ;二人づつ;二人宛	ふたりずつ=二人ずつ,二人宛;ふたりづつ=二人づつ,二人宛		0	0	two by two; by twos; as a couple
+二間	ふたま		0	0	two rooms
+二大強国	にだいきょうこく		0	0	(the) two great powers
+二束	ふたたば		0	0	two bunches; two bundles
+柔;和	やわ;ヤワ		0	1	soft; fragile; weak; poorly built
+冷酷無惨;冷酷無残;冷酷無慚;冷酷無慙	れいこくむざん		0	0	cruel and heartless; merciless; implacable; cold-blooded
+希代未聞	きたいみもん		0	0	unheard-of; unparalleled
+後生可畏	こうせいかい		0	0	the young should be regarded with respect
+後生一生	ごしょういっしょう		0	0	extremely important or once in a lifetime (request); only once in one's lifetime
+後手後手	ごてごて		0	0	behind with everything; too late; reactive
+後手必敗	ごてひっぱい		0	0	Defeat is inevitable for one who goes second; Being slow to take action inevitably leads to defeat
+舌先三分	したさきさんぶ		0	0	a glib tongue (with fair words); fluent talk designed to deceive; talk something away
+舌禍事件	ぜっかじけん		0	0	trouble caused by a slip of the tongue
+同伴出勤	どうはんしゅっきん		0	0	(a bar hostess) coming to work accompanied by a customer
+二重三重	にじゅうさんじゅう		0	0	twofold and threefold; doubled and redoubled
+二十四気	にじゅうしき		0	0	the 24 seasonal divisions of a year in the old lunar calendar
+二転三転	にてんさんてん		0	0	change again and again; seesaw back and forth; being in a state of flux; backtracking repeatedly
+二枚看板	にまいかんばん		0	0	the two leading actors (in a play); the two star players; the two distinctive features; the two main items (attractions)
+二言三言	ふたことみこと		0	0	a few words
+礼儀感覚	れいぎかんかく		0	0	sense of decorum; attention to the common civilities of life
+霊視商法	れいししょうほう		0	0	fraudulent sale of exorcism services (to people led to believe that they are possessed by evil spirits)
+励声一番	れいせいいちばん		0	0	giving cries of encouragement at a critical moment
+励声叱咤;励声𠮟咤	れいせいしった		0	0	cries of encouragement; shouting encouragement
+冷静沈着	れいせいちんちゃく		0	0	calm, cool, and collected; level and calm
+冷淡無情	れいたんむじょう		0	0	cold-hearted; callous; pitiless; unsympathetic
+霊的交感	れいてきこうかん		0	0	spiritual sympathy; spiritual communion
+霊的交流	れいてきこうりゅう		0	0	spiritual sympathy; spiritual communion
+怜悧狡猾	れいりこうかつ		0	0	cunning; crafty; shrewd; guileful
+恋愛指南	れんあいしなん		0	0	instruction in the ways of love
+恋愛遍歴	れんあいへんれき		0	0	history of one's love affairs
+連帯責任	れんたいせきにん		0	0	collective responsibility; joint liability
+連綿不断	れんめんふだん		0	0	long and uninterrupted (unbroken)
+和敬清寂;和敬静寂	わけいせいじゃく		0	0	harmony, respect, purity and tranquility; the four most important elements of the tea ceremony
+和食回帰	わしょくかいき		0	0	revival of Japanese food
+和衷協同	わちゅうきょうどう		0	0	harmonious cooperation; close cooperation
+劣性形質	れっせいけいしつ		0	0	recessive trait; recessive character
+二重まぶた;二重瞼	ふたえまぶた		0	0	double-edged eyelid
+二重腰	ふたえごし		0	0	bent back; stooping back
+後株	あとかぶ		0	0	company name with the words "kabushiki kaisha" at the end
+	リポジトリ;レポジトリ;リポジトリー;レポジトリー		0	0	repository
+	レスカ		0	0	lemon squash
+	レインボー;レインボウ;レーンボー		0	0	rainbow
+県連	けんれん		0	0	prefectural party chapter
+県都	けんと		0	0	prefectural capital
+後生だから	ごしょうだから		0	0	for mercy's sake; for the love of God; for goodness' sake
+二進一退	にしんいったい		0	0	two steps forward, one step back
+二枚目半	にまいめはん		0	0	comedian who plays a lover's part; man who is both handsome and fun
+餌箱;エサ箱	えさばこ=餌箱;エサばこ=エサ箱		0	0	(animal) feed tray; feed trough; feed box; feed bowl
+完	かん		0	0	The End; Finis|completion; conclusion; end|providing fully
+同じくらい;同じ位	おなじくらい		0	0	approximately the same
+手のひらを返す;手の平を返す;掌を返す	てのひらをかえす;たなごころをかえす=掌を返す;しょうをかえす=掌を返す	5	0	0	to flip-flop; to do an about-face; to flip over one's hand|to do something easy
+あと一歩;後一歩	あといっぽ		0	0	one more; another; the other|not quite; not very good
+	レベリオン;レベリヨン		0	0	rebellion
+	レプトン		0	0	lepton
+希伯来	ヘブライ		0	1	Hebrew
+	レーンシューズ;レーン・シューズ		0	0	rain shoes; galoshes
+レスキュー部隊	レスキューぶたい		0	0	rescue party; rescue squad
+	レスラー;レスラ		0	0	wrestler (esp. pro wrestler)
+レッカー車	レッカーしゃ		0	0	tow truck; recovery vehicle; breakdown lorry; wrecker
+	レンチ		0	0	wrench; spanner
+然る後;しかる後;而後	しかるのち		0	0	thereafter; after doing that; followed by
+同じ穴のムジナ;同じ穴の狢	おなじあなのムジナ=同じ穴のムジナ;おなじあなのむじな=同じ穴の狢		0	0	(villains) of the same stripe; birds of a feather; badgers of the same hole
+二交替	にこうたい		0	0	day and night shift work schedule
+連続発生	れんぞくはっせい		0	0	consecutive occurrences
+	レーシング		0	0	racing
+歴史書	れきししょ		0	0	history book
+二次粒子	にじりゅうし		0	0	secondary particle
+二ヶ国語;二カ国語;二か国語;二ヵ国語;二箇国語;２ヶ国語;２カ国語;２か国語;２ヵ国語;２箇国語	にかこくご		0	0	bilingual; in two languages
+レビ人	レビじん;レビびと		0	0	Levite; member of the Hebrew tribe of Levi (who served a religious function)
+後夜祭	こうやさい		0	0	closing party; closing event of a school, etc. festival
+連翹	れんぎょう;レンギョウ		0	0	weeping forsythia (Forsythiae fructus, Forsythia suspensa); weeping golden bell
+後にする	あとにする	s	0	0	to leave behind|to put off; to postpone
+後入れ先出し	あといれさきだし		0	0	last in, first out; LIFO
+後じん;後腎	こうじん		0	0	metanephros; third stage of kidney development
+二等車;２等車	にとうしゃ		0	0	second class carriage
+同署	どうしょ		0	0	the (above-mentioned) authorities; police (from said station)
+完膚	かんぷ		0	0	unwounded skin
+二次電池	にじでんち		0	0	rechargeable battery
+和銅	わどう		0	0	Wadō era (708.1.11-715.9.2)
+霊亀	れいき		0	0	Reiki era (715.9.2-717.11.17)
+昌泰	しょうたい		0	0	Shōtai era (898.4.26-901.7.15)
+暦応	りゃくおう;れきおう		0	0	Ryakuō era (of the Northern Court) (1338.8.28-1342.4.27); Rekiō era
+和名抄;倭名鈔	わみょうしょう		0	0	Wamyōruijushō (famous Heian-period Japanese dictionary)
+同和地区	どうわちく		0	0	assimilation district; area targeted for antidiscrimination measures; burakumin area
+和様	わよう		0	0	(traditional) Japanese style
+歴史博物館	れきしはくぶつかん		0	0	history museum
+	レッドシフト;レッド・シフト		0	0	red shift
+後漢	ごかん;こうかん		0	0	Later Han dynasty (China, 25-220 CE); Eastern Han dynasty|Later Han dynasty (China, 947-950 CE)
+二十一箇条要求	にじゅういっかじょうようきゅう		0	0	The Twenty-One Demands
+二次配布	にじはいふ		0	0	redistribution
+後足で砂をかける;後足で砂を掛ける	あとあしですなをかける	1	0	0	to do something spiteful as one leaves; to take a parting shot at; to kick sand (at somebody) with one's hind legs
+後ろを見せる	うしろをみせる	1	0	0	to turn one's back (on the enemy)
+後ろ髪を引かれる	うしろがみをひかれる	1	0	0	to do something with painful reluctance; to have one's hair pulled from behind
+同じ釜の飯を食う	おなじかまのめしをくう	5	0	0	to live together; to be close friends; to eat out of the same pot
+	レクチャラー		0	0	lecturer
+希硝酸	きしょうさん		0	0	dilute nitric acid
+二足歩行	にそくほこう		0	0	bipedal walking; walking on two legs
+レ印	レじるし		0	0	checkmark; mark in the shape of the katakana "re"
+同法	どうほう		0	0	same law; the (said) law|same method; the (said) method
+二度と;２度と;二どと	にどと		3	0	never again
+和算	わさん		0	0	Japanese mathematics; mathematics developed in Japan
+頌詩	しょうし		0	0	admired poem
+舌ピアス	したピアス		0	0	tongue piercing; tongue stud
+希ガス類	きガスるい		0	0	noble gases; rare gases
+二重敬語	にじゅうけいご		0	0	redundant keigo (i.e. improper use of the -rareru honorific form together with an honorific verb such as ossharu)
+	レジーム		0	0	regime
+	レジームチェンジ;レジーム・チェンジ		0	0	regime change
+連立不等式	れんりつふとうしき		0	0	simultaneous inequalities
+後を絶たず	あとをたたず		0	0	never ceasing; never ending
+後を絶たない;跡を絶たない	あとをたたない	i	0	0	never ceasing; never ending; endless
+希望小売価格	きぼうこうりかかく		0	0	manufacturer's suggested retail price; MSRP; recommended retail price; RRP
+冷房設備	れいぼうせつび		0	0	cooling facilities; air-conditioning facilities
+後家を立てる	ごけをたてる	1	0	0	to remain faithful to the memory of one's husband and never remarry
+肌馬	はだうま		0	0	broodmare (horse breeding)
+練熟	れんじゅく		0	0	proficiency; skill; experience
+同日の談ではない	どうじつのだんではない		0	0	bearing no comparison with; not to be mentioned in the same breath as
+冷凍保存	れいとうほぞん		0	0	cold storage; deep freeze; cryopreservation
+二股をかける;二股を掛ける	ふたまたをかける	1	0	0	to cheat (in a romantic relationship)|to play it both ways; to sit on the fence; to two-time
+同性婚	どうせいこん		0	0	same-sex marriage; gay marriage
+同性結婚	どうせいけっこん		0	0	same-sex marriage; gay marriage
+同性間結婚	どうせいかんけっこん		0	0	same-sex marriage; gay marriage
+レントゲン検査	レントゲンけんさ		0	0	X-ray examination
+連鎖球菌;レンサ球菌	れんさきゅうきん=連鎖球菌;レンサきゅうきん=レンサ球菌		0	0	streptococcus
+攣縮	れんしゅく		0	0	spasm
+餌場;えさ場	えさば		0	0	feeding ground
+例に漏れず;例にもれず;例に洩れず	れいにもれず		0	0	no exception; without exception; always the same
+冷戦終結	れいせんしゅうけつ		0	0	the end of the Cold War
+	レモンジュース;レモン・ジュース		0	0	lemon juice
+レモン汁	レモンじる		0	0	lemon juice (ingredient)
+希ガス;稀ガス;貴ガス	きガス		0	0	noble gas; inert gas|I get the feeling that ...; I think that ...
+霊友会	れいゆうかい		0	0	Reiyukai (Buddhist sect founded in 1919 as an offshoot of Nichiren Buddhism)
+恋愛運	れんあいうん		0	0	one's fate (fortune) as concerns love
+連邦政府裁判所	れんぽうせいふさいばんしょ		0	0	federal court (US)
+鎌倉新仏教	かまくらしんぶっきょう		0	0	new schools of Japanese Buddhism founded during the Kamakura period
+	レファレンダム		0	0	referendum
+連座制	れんざせい		0	0	system of guilt by association (especially that of Japanese election law, which stipulates that an elected official may lose his position if someone in his campaign commits a crime)
+連邦準備銀行	れんぽうじゅんびぎんこう		0	0	Federal Reserve Bank (USA)
+	レミング		0	0	lemming
+二丁投げ	にちょうなげ		0	0	body drop throw (sweeping the opponent's legs and throwing them forward)
+二枚蹴り	にまいげり		0	0	ankle-kicking twist down
+後ろもたれ	うしろもたれ		0	0	backward lean out
+褌	みつ		0	0	T-shaped section of a loincloth|mawashi
+肌が合う;膚が合う	はだがあう	5	0	0	to be compatible; to get along well
+二枚鑑札	にまいかんさつ		0	0	holding two positions at once (esp. of rikishi or judges who are also coaches)
+二階から目薬	にかいからめぐすり		0	0	something that cannot be done no matter how hard one tries (and is slightly frustrating because of this); eye drops from the second floor
+完食	かんしょく		0	0	eating everything (on one's plate, etc.)
+完飲	かんいん		0	0	drinking everything (in one's glass, etc.)
+同種移植	どうしゅいしょく		0	0	allograft
+令甥	れいせい		0	0	your nephew
+二輪草	にりんそう		0	0	soft windflower; Anemone Flaccida
+二段活用	にだんかつよう		0	0	conjugation (inflection, declension) of nidan verbs
+甌穴	おうけつ;かめあな		0	0	giant's kettle; giant's cauldron; pothole
+	レギュレーター		0	0	regulator
+連ドラ	れんドラ		0	0	drama serial
+後;后	ご		0	0	after
+レコード大賞	レコードたいしょう		0	0	the Japan Record Award
+和仏	わふつ		0	0	Japanese-French (e.g. dictionary)
+和仏辞典	わふつじてん		0	0	Japanese-French dictionary
+完了契約書	かんりょうけいやくしょ		0	0	deed of absolute sale
+後出し	あとだし		0	0	waiting to see one's opponent's move before doing anything (e.g. as a disallowed act in rock, paper, scissors)
+歴史的現在	れきしてきげんざい		0	0	historical present
+完全子会社	かんぜんこがいしゃ		0	0	wholly-owned subsidiary
+完全親会社	かんぜんおやがいしゃ		0	0	full parent company; wholly-owning parent company; sole parent company
+	レイブ		0	0	rave
+歴史的仮名遣い;歴史的仮名遣	れきしてきかなづかい		0	0	historical kana orthography (used before 1946 reform); old kana orthography
+後翅	こうし		0	0	hindwing
+	レームダック;レイムダック;レーム・ダック;レイム・ダック		0	0	lame duck
+後頭葉	こうとうよう		0	0	occipital lobe
+後脳	こうのう		0	0	rhombencephalon; hindbrain
+後頭骨	こうとうこつ		0	0	occipital bone (of the skull)
+舌骨	ぜっこつ		0	0	hyoid bone (of the skull)
+連合赤軍	れんごうせきぐん		0	0	Coalition Red Army (defunct Japanese armed militant group)
+歴史認識	れきしにんしき		0	0	historical awareness; understanding of history
+二重人格者	にじゅうじんかくしゃ		0	0	someone with a dual personality
+二人称代名詞	ににんしょうだいめいし		0	0	second person pronoun
+二丁鎌	にちょうがま		0	0	two sickles used in Okinawan Kobudo
+県級市	けんきゅうし		0	0	county-level city (of China)
+後ピン	あとピン;アトピン		0	0	focal point of a lens behind the subject
+	レールガン		0	0	railgun (gun in which a conductive projectile is propelled using electromagnetic force)
+連動性	れんどうせい		0	0	linkage; co-movement; interrelation; interconnectedness
+同一律	どういつりつ		0	0	law of identity; principle of identity
+完全競争	かんぜんきょうそう		0	0	perfect competition
+連続スペクトル	れんぞくスペクトル		0	0	continuous spectrum
+零和ゲーム	れいわゲーム		0	0	zero-sum game
+劣等財	れっとうざい		0	0	inferior goods
+もやしっ子;萌やしっ子	もやしっこ		0	0	weak child; frail child; gangly child
+戻入	れいにゅう		0	0	reversal of monies, funds, commissions
+二杯酢	にはいず		0	0	vinegar and soy sauce mixed in roughly equal proportions
+二瘤駱駝	ふたこぶらくだ;フタコブラクダ		0	1	Bactrian camel (Camelus bactrianus)
+後家蜘蛛	ごけぐも		0	1	widow spider (of genus Latrodectus)
+ギリシャ陸亀;希臘陸亀	ギリシャりくがめ;ギリシャリクガメ		0	1	European tortoise; Greek tortoise (Testudo graeca)
+鎌海豚	かまいるか;カマイルカ		0	1	Pacific white-sided dolphin (Lagenorhynchus obliquidens)
+	レチナール		0	0	retinal
+レチクル座	レチクルざ		0	0	Reticulum (constellation); the Reticle
+	レントゲニウム		0	0	roentgenium (Rg)
+二酸化マンガン	にさんかマンガン		0	0	manganese dioxide (MnO2)
+同構え	どうがまえ		0	0	kanji radical 13 ("upside-down box")
+二水	にすい		0	0	kanji "ice" radical
+二十脚	にじゅうあし		0	0	kanji "twenty legs" radical (radical 55)
+例の	れいの		0	0	the usual; as it always is|said; that (previously-mentioned person or object); aforementioned; you-know-(who, what, etc.)
+例によって例の如し	れいによってれいのごとし		0	0	as always; the same as it always is
+岌岌;岌々	きゅうきゅう		0	0	tall (as a mountain, etc.)|exceedingly dangerous
+二十八宿	にじゅうはっしゅく		0	0	twenty-eight mansions of Chinese astronomy (constellations dividing the ecliptic into 28 positions)
+乞い願わくは;希わくは;冀わくは;庶幾わくは	こいねがわくは		0	0	I pray in earnest that; I beg that; I yearn that
+願わくば;希わくば	ねがわくば		0	0	I pray; I wish
+暦本	れきほん		0	0	books related to the calendar; the calendar; the almanac
+暦注	れきちゅう		0	0	various information recorded in the almanac (as regards astronomy, astrology, etc.)
+列火	れっか		0	0	kanji "fire" radical at bottom (radical 86)
+連火	れんが		0	0	kanji "fire" radical at bottom
+連勝式	れんしょうしき		0	0	forecast (bet); bet which predicts the top 2 finishers (i.e. quinella or perfecta bet)
+裂開果	れっかいか		0	0	dehiscent fruit
+裂果	れっか		0	0	dehiscent fruit
+二十路	ふたそじ		0	0	age twenty; one's twenties
+舌偏	したへん		0	0	kanji "tongue" radical at left
+然るを;而るを	しかるを		0	0	even so; though that may be
+二倍体	にばいたい		0	0	diploid (organism, cell, etc.)
+後を引く	あとをひく	5	0	0	to be moreish; to have a quality that encourages you to eat (drink) more of them after|to have lingering effects
+県病院	けんびょういん		0	0	prefectural hospital
+県立医科大学	けんりついかだいがく		0	0	prefectural medical school
+県立医大	けんりついだい		0	0	prefectural medical school
+県立医療大学	けんりついりょうだいがく		0	0	prefectural health sciences university
+県立大学	けんりつだいがく		0	0	prefectural university
+県研修所	けんけんしゅうじょ		0	0	prefectural training institute
+レイリー散乱;レーリー散乱	レイリーさんらん=レイリー散乱;レーリーさんらん=レーリー散乱		0	0	Rayleigh scattering
+レーリー波;レイリー波	レーリーは=レーリー波;レイリーは=レイリー波		0	0	Rayleigh wave
+	レーザーダイオード		0	0	laser diode
+レーザー医学	レーザーいがく		0	0	laser medicine
+レーザー内視鏡	レーザーないしきょう		0	0	laser endoscope
+後を追う;跡を追う;あとを追う	あとをおう	5	0	0	to follow; to pursue; to chase; to run after|to die right after a loved one; to kill oneself after the death of a loved one|to follow an example set by earlier generations (or one's master, etc.)
+	レオパード		0	0	leopard (Panthera pardus); leopard fur
+後成説	こうせいせつ		0	0	epigenesis (theory)
+後葉ホルモン	こうようホルモン		0	0	neurohypophyseal hormone
+連絡を取り合う	れんらくをとりあう	5	0	0	to keep in contact (e.g. by phone, mail, etc.); to keep in touch
+鎌継ぎ;鎌継	かまつぎ		0	0	gooseneck tenon and mortise joint
+完徹	かんてつ		0	0	all nighter; sleepless night
+二指樹懶	ふたゆびなまけもの;フタユビナマケモノ		0	1	two-toed sloth (Choloepus sp.)
+二文字	ふたもじ		0	0	two (written) characters
+同族列	どうぞくれつ		0	0	homologous series
+同族体	どうぞくたい		0	0	homologue; homolog
+鎌状赤血球貧血	かまじょうせっけっきゅうひんけつ		0	0	sickle cell anemia (anaemia); sickle cell disease
+二化螟蛾	にかめいが;ニカメイガ		0	1	striped stem borer (species of moth, Chilo suppressalis)
+二卵性	にらんせい		0	0	fraternal (of twins); diovular; dizygotic; biovular
+同族関係	どうぞくかんけい		0	0	consanguinity
+連絡網	れんらくもう		0	0	contact network; phone tree; contact information for relevant people (in a given organization)
+励起状態	れいきじょうたい		0	0	excited state
+レビ記	レビき		0	0	Leviticus (book of the Bible)
+列王記上	れつおうきじょう		0	0	Kings I (book of the Bible)
+列王記下	れつおうきか		0	0	Kings II (book of the Bible)
+歴代誌上	れきだいしじょう		0	0	Chronicles I (book of the Bible)
+歴代誌下	れきだいしか		0	0	Chronicles II (book of the Bible)
+和琴	わごん		0	0	wagon; yamatogoto; six-stringed native Japanese zither
+二畳紀	にじょうき		0	0	Permian period
+完新世	かんしんせい		0	0	Holocene epoch
+鎌倉幕府	かまくらばくふ		0	0	Kamakura shogunate (1185-1333 CE)
+	レック		0	0	lek (communal ground used by birds in mating season); lekking
+	レクチン		0	0	lectin
+後生動物	こうせいどうぶつ		0	0	metazoan (any member of the animal kingdom, excluding protozoans and sponges)
+	レックダイブ;レック・ダイブ		0	0	wreck dive
+	レスキューダイバー;レスキュー・ダイバー		0	0	rescue diver
+蓮華升麻	れんげしょうま;レンゲショウマ		0	1	false anemone (Anemonopsis macrophylla)
+	レックダイビング;レック・ダイビング		0	0	wreck diving
+鎌倉五山	かまくらござん		0	0	the five great Rinzai temples of Kamakura (Kencho-ji, Engaku-ji, Jufuku-ji, Jochi-ji, Jomyo-ji)
+	レクリェーショナルダイビング		0	0	recreational diving; no decompression stop diving; diving at depths which do not exceed 40 meters or 130 feet
+連体修飾語	れんたいしゅうしょくご		0	0	modifier of a non-inflectable word
+連用修飾語	れんようしゅうしょくご		0	0	modifier of an inflectable word
+和解離婚	わかいりこん		0	0	divorce by settlement
+連絡がつく;連絡が付く	れんらくがつく	5	0	0	to make contact
+二十二社	にじゅうにしゃ		0	0	the Twenty-Two Shrines; the 22 most important Shinto shrines, as designated during the Heian period
+同胞融和	どうほうゆうわ		0	0	movement to end discrimination against Burakumin
+恋愛対象	れんあいたいしょう		0	0	object of romantic interest
+後先考えず	あとさきかんがえず		0	0	without thinking of the consequences
+歴	れき		0	0	history of; experience of
+	レセプションルーム;レセプション・ルーム		0	0	reception room
+二の字点	にのじてん		0	0	iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)
+同の字点	どうのじてん		0	0	kanji iteration mark
+二つ折りにする	ふたつおりにする	s	0	0	to fold in two; to fold in half; to double up
+碌すっぽ;陸すっぽ;碌ずっぽ;碌すっぽう	ろくすっぽ=碌すっぽ,陸すっぽ;ろくずっぽ=碌ずっぽ;ろくすっぽう=碌すっぽう		0	1	(not) enough; (in)sufficiently; (un)satisfactorily
+同性愛嫌悪	どうせいあいけんお		0	0	homophobia
+二重拘束	にじゅうこうそく		0	0	double bind
+ＲＥＭ	レム		0	0	rapid eye movement; REM
+ｒｅｍ	レム		0	0	rem (unit of radiation dose)
+二分;２分	にふん		0	0	two minutes
+二至	にし		0	0	the two solstices (summer and winter)
+二度寝;２度寝	にどね		3	0	going back to sleep (e.g. after waking up in the morning)
+冷コー	れいコー		0	0	iced coffee
+霊符	れいふ		0	0	charm; amulet; talisman
+舌三寸	したさんずん		0	0	eloquence or flattery designed to deceive
+	レッドカード;レッド・カード		0	0	red card
+	レッドデータブック;レッド・データ・ブック		0	0	Red Data Book (of endangered species)
+	レッドペッパー;レッド・ペッパー		0	0	red pepper
+頌	じゅ		0	0	gatha (poetic verse of a scripture)
+頌	しょう		0	0	praise|hymn (genre of the Shi Jing)
+二十八星瓢虫	にじゅうやほしてんとう;ニジュウヤホシテントウ		0	1	28-spotted ladybird (Epilachna vigintioctopunctata)
+二人乗り;２人乗り	ふたりのり		0	0	two people using the same (vehicle) (often two on a bike)
+二次曲面	にじきょくめん		0	0	quadric surface
+二次回路	にじかいろ		0	0	secondary circuit
+二次感染	にじかんせん		0	0	secondary infection
+二次曲線	にじきょくせん		0	0	quadratic curve
+二次コイル	にじコイル		0	0	secondary coil
+二次成長;二次生長	にじせいちょう		0	0	secondary growth
+二次電子増倍管	にじでんしぞうばいかん		0	0	secondary electron multiplier
+二次電流	にじでんりゅう		0	0	secondary current
+二次林	にじりん		0	0	secondary forest; second-growth forest
+二次冷却水	にじれいきゃくすい		0	0	secondary cooling water (esp. in a pressurized water reactor)
+レンツの法則	レンツのほうそく		0	0	Lenz's law
+レントゲン写真	レントゲンしゃしん		0	0	X-ray photograph
+	レギュラーコーヒー;レギュラー・コーヒー		0	0	regular coffee (as opposed to instant coffee)
+	レジスト		0	0	resistance; opposition; obstruction|(electrical) insulating coating; insulating varnish
+	レスアンカー;レス・アンカー		0	0	link back to discussion group, bulletin board, etc. posting
+二者択一を迫られる	にしゃたくいつをせまられる	1	0	0	to be faced with the choice between two alternatives; to be presented with two difficult choices
+二胡	にこ		0	0	erhu (2-stringed Chinese instrument played with a bow); erh hu
+羌	きょう		0	0	Qiang (Chinese ethnic group)
+完全変態	かんぜんへんたい		0	0	complete metamorphosis; holometabolism
+	レベレーション		0	0	revelation
+	レーション		0	0	ration
+	レビレート		0	0	levirate
+レビレート婚	レビレートこん		0	0	levirate marriage
+後の月	のちのつき		0	0	leap month
+連絡が取れる;連絡がとれる	れんらくがとれる	1	0	0	to (be able to) make contact; to (be able to) get in touch
+礼奉公	れいぼうこう		0	0	free service after one has finished one's apprenticeship
+レズっ気	レズっけ		0	0	lesbian feelings; lesbian tendencies
+芽株;和布蕪	めかぶ;めかぶら		0	1	thick wakame leaves, from near the stalk
+後ろ指を指される;後ろ指をさされる	うしろゆびをさされる	1	0	0	to be talked about behind one's back
+連鎖球菌性咽頭炎	れんさきゅうきんせいいんとうえん		0	0	streptococcal throat infection; strep throat
+レントゲン撮影機	レントゲンさつえいき		0	0	X-ray machine
+後氷期	こうひょうき		0	0	postglacial period
+連鎖不平衡	れんさふへいこう		0	0	linkage disequilibrium
+連鎖群	れんさぐん		0	0	linkage group (genetics)
+後期中等教育	こうきちゅうとうきょういく		0	0	upper secondary education (e.g. high school)
+後発医薬品	こうはついやくひん		0	0	generic drug
+和声的短音階	わせいてきたんおんかい		0	0	harmonic minor scale
+茘枝貝	れいしがい;レイシガイ		0	1	Thais bronni (species of muricid gastropod)
+同翅類	どうしるい		0	0	homopterans (true bugs of suborder Homoptera)
+二枚貝類	にまいがいるい		0	0	bivalves
+鎌柄	かまつか;カマツカ		0	1	sickle handle|goby minnow (Pseudogobio esocinus)|Oriental photinia (species of shrub, Photinia villosa)|Asiatic dayflower (Commelina communis)|Joseph's-coat (species of amaranth, Amaranthus tricolor)
+歴史物語	れきしものがたり		0	0	historical tale
+二峰性	にほうせい		0	0	bimodal
+二の宮	にのみや		0	0	second most important provincial shrine
+例大祭	れいたいさい		0	0	regularly held festival
+県社	けんしゃ		0	0	prefectural shrine (of prefectures other than Kyoto and Osaka)
+歴史再審論者	れきしさいしんろんしゃ		0	0	revisionist (person who takes a revisionist view of history)
+同訓異義語	どうくんいぎご		0	0	homonym that has a native Japanese reading
+同形異義語	どうけいいぎご		0	0	homograph
+同訓異字	どうくんいじ		0	0	different kanji with the same Japanese reading (and usu. a similar meaning)
+同音異字	どうおんいじ		0	0	homophone; word with the same pronunciation and similar meaning as another but a different written form
+列する	れっする	s	0	0	to line up with; to be a member of; to rank with|to attend; to take part in
+二官	にかん		0	0	two departments (under the ritsuryo system: the Dept. of State and the Dept. of Worship)
+連続性	れんぞくせい		0	0	continuity
+和集合	わしゅうごう		0	0	union
+零因子	ぜろいんし;れいいんし		0	0	zero divisor; null factor; nil factor
+連接的	れんせつてき		0	0	coherent
+二人きり;二人切り;２人きり;２人切り	ふたりきり		0	0	just the two of them
+二人っきり;二人っ切り;２人っきり;２人っ切り	ふたりっきり		0	0	just the two of them
+完全自動詞	かんぜんじどうし		0	0	complete intransitive verb
+礼部	れいぶ		0	0	Ministry of Rites (Tang-dynasty China)
+	レッドミート;レッド・ミート		0	0	red meat
+令する	れいする	s	0	0	to command; to order
+例年になく;例年に無く	れいねんになく		0	0	unusually (compared to a typical year)
+二重国籍者	にじゅうこくせきしゃ		0	0	dual citizen; person having dual citizenship or nationality
+舌たるい	したたるい	i	0	0	lisping; cooing
+完了形	かんりょうけい		0	0	perfect tense
+県;縣	あがた		0	0	territory (pre-Taika: under the Yamato court; Heian: under a provincial governor, etc.)
+	レジャービル;レジャー・ビル		0	0	leisure centre (center)
+	レストランハウス;レストラン・ハウス		0	0	freestanding building, often in a park, used for receptions, dinners, etc.
+和洋中	わようちゅう		0	0	Japanese, Chinese and Western (e.g. when referring to food styles available, etc.)
+	レーエン		0	0	fiefdom
+レントゲン撮影	レントゲンさつえい		0	0	X-ray (photography)
+	レオロジー		0	0	rheology
+県主	あがたぬし		0	0	territorial ruler (Yamato-period)
+二回生;２回生	にかいせい		0	0	second year (college) student; sophomore
+舌形動物	したがたどうぶつ		0	0	pentastomid (any worm of phylum Pentastomida)
+後身	こうしん		0	0	successor (e.g. organization)|new existence after rebirth
+二股かける;二股掛ける	ふたまたかける	1	0	0	to two-time; to play it both ways; to sit on the fence
+二糖	にとう		0	0	disaccharide
+二糖類	にとうるい		0	0	disaccharides
+	レント		0	0	lento|Lent
+同行二人	どうぎょうににん		0	0	Kobo Daishi is always with me (written on the hats of Shikoku pilgrims)
+	レアアイテム;レア・アイテム		0	0	rare item; unusual item
+二名法	にめいほう		0	0	binomial nomenclature
+	レインウエア;レーンウエア;レーンウェア		0	0	rainwear
+後七日の御修法	ごしちにちのみしほ;ごしちにちのみずほう		0	0	annual Shingon prayer ritual (January 8-14)
+後七日	ごしちにち		0	0	January 8-14
+舌を巻く	したをまく	5	0	0	to be astonished; to be amazed; to be astounded; to be deeply impressed
+	レンダラ		0	0	renderer
+後期エンドソーム	こうきエンドソーム		0	0	late endosome
+希塩酸;稀塩酸	きえんさん		0	0	dilute hydrochloric acid
+同意書	どういしょ		0	0	letter of consent; letter of intent; agreement document
+連邦大統領	れんぽうだいとうりょう		0	0	federal president (e.g. in Germany)
+二大政党	にだいせいとう		0	0	two largest parties
+２進化１０進コード;二進化十進コード	にしんかじっしんコード		0	0	binary-coded decimal code
+２進化１０進数;二進化十進数	にしんかじっしんすう		0	0	binary coded decimal; BCD
+２進化１０進表示法;二進化十進表示法	にしんかじっしんひょうじほう		0	0	binary-coded decimal representation
+２進化１０進法;二進化十進法	にしんかじっしんほう		0	0	binary-coded decimal notation
+レーク受信機	レークじゅしんき		0	0	rake receiver
+レーザー印字装置	レーザーいんじそうち		0	0	laser printer
+	レーザダイオード;レーザ・ダイオード		0	0	laser diode
+	レーザプリンタ;レーザ・プリンタ		0	0	laser printer; laser beam printer
+	レーザメモリ;レーザ・メモリ		0	0	laser memory
+レーザ印字装置	レーザいんじそうち		0	0	laser printer; laser beam printer
+レートをベースとしたフロー制御	レートをベースとしたフローせいぎょ		0	0	rate-based flow control
+	レートベース;レート・ベース		0	0	rate based
+レートベース輻輳制御	レートベースふくそうせいぎょ		0	0	rate based congestion control
+	レイアウトセル;レイアウト・セル		0	0	layout cell
+レイアウト表示	レイアウトひょうじ		0	0	layout display
+	レイテンシー;レイテンシ		0	0	latency
+レイヤ２トンネリングプロトコル	レイヤにトンネリングプロトコル		0	0	layer two tunneling protocol
+	レイヤードルーチング;レイヤード・ルーチング		0	0	layered routing
+	レガシー;レガシ		0	0	legacy; inheritance; bequest|legacy (system)
+	レガシーシステム;レガシー・システム		0	0	legacy system
+	レガシーデバイス;レガシデバイス;レガシー・デバイス;レガシ・デバイス		0	0	legacy device
+レコーディング細目	レコーディングさいもく		0	0	recording item
+レコーディング年	レコーディングねん		0	0	year of recording
+	レコードキー;レコード・キー		0	0	record key
+	レコードライブラリ;レコード・ライブラリ		0	0	sound recordings library; record library
+レコード間ギャップ	レコードかんギャップ		0	0	inter-record gap
+レコード間隔	レコードかんかく		0	0	interrecord gap; IRG
+レコード記述	レコードきじゅつ		0	0	record description
+レコード記述項	レコードきじゅつこう		0	0	record description entry
+レコード形式	レコードけいしき		0	0	record format
+レコード終わりマーク	レコードおわりマーク		0	0	end-of-record mark
+レコード長	レコードちょう		0	0	record length; record size
+レコード内データ構造	レコードないデータこうぞう		0	0	intra-record data structure
+レコード番号	レコードばんごう		0	0	record number
+レコード変数	レコードへんすう		0	0	record variable
+レコード名	レコードめい		0	0	record-name
+レコード領域	レコードりょういき		0	0	record area
+レジスタ退避領域	レジスタたいひりょういき		0	0	register save area
+レジスタ長	レジスタちょう		0	0	register length
+レジスタ変数	レジスタへんすう		0	0	register variable
+	レジストリ;レジストリー		0	0	registry (in Windows OS)|registry; register; collection of records
+	レジストリエディタ;レジストリ・エディタ		0	0	registry editor
+	レジストレーション		0	0	registration
+	レジューム		0	0	resume
+レジューム機能	レジュームきのう		0	0	resume functions
+レスポンスＰＤＵ	レスポンスピーディーユー		0	0	response PDU
+	レスポンスタイム;レスポンス・タイム		0	0	response time
+	レスポンスフレーム;レスポンス・フレーム		0	0	response frame
+	レスポンダ		0	0	responder
+	レセプタクル		0	0	connector receptacle
+	レターサイズ;レター・サイズ		0	0	letter size
+	レックス		0	0	REXX
+	レッドハットリナックス;レッド・ハット・リナックス		0	0	RedHat Linux
+	レッドブック;レッド・ブック		0	0	Red Book
+	レッドブリック		0	0	RedBrick
+	レディング		0	0	leading
+	レフェラルセンタ		0	0	referral centre
+	レプリカセット;レプリカ・セット		0	0	replica set
+	レプリカセットトポロジ		0	0	replica set topology
+	レプリケーション		0	0	replication
+	レベルセット;レベル・セット		0	0	level set
+レベルセンス方式	レベルセンスほうしき		0	0	level sense method
+レベル指示語	レベルしじご		0	0	level indicator
+レベル番号	レベルばんごう		0	0	level-number
+完全実装	かんぜんじっそう		0	0	fully populated
+完全修飾ドメイン名	かんぜんしゅうしょくドメインめい		0	0	fully qualified domain name; FQDN
+完全冗長	かんぜんじょうちょう		0	0	fully redundant
+完全冗長システム	かんぜんじょうちょうシステム		0	0	fully redundant system
+完全性	かんぜんせい		0	0	integrity
+完全接続ネットワーク	かんぜんせつぞくネットワーク		0	0	fully-connected network
+完全接続網	かんぜんせつぞくもう		0	0	fully-connected network
+完全対応	かんぜんたいおう		0	0	complete support; full support
+完全版	かんぜんばん		0	0	full version; complete version; unabridged edition
+完全表記	かんぜんひょうき		0	0	complete representation
+完備した表	かんびしたひょう		0	0	complete table
+完了コード	かんりょうコード		0	0	completion code
+後ろ向き推論;後向き推論	うしろむきすいろん		0	0	backward reasoning (AI)
+後書きラベル	あとがきラベル		0	0	end-of-file label; trailer label; EOF
+後退ファイル回復	こうたいファイルかいふく		0	0	backward file recovery
+後退回復	こうたいかいふく		0	0	backward (file) recovery
+後置表記法	こうちひょうきほう		0	0	suffix notation; postfix notation; reverse Polish notation
+後入れ先出しリスト	あといれさきだしリスト		0	0	pushdown list; pushdown stack
+後入れ先出し記憶装置	あといれさきだしきおくそうち		0	0	pushdown storage; stack (storage)
+後方一致	こうほういっち		0	0	right-hand match; ends-with match; backward match; matching a sub-string with the end of a field
+後方境界面	こうほうきょうかいめん		0	0	back plane
+後方推論	こうほうすいろん		0	0	backward reasoning (AI)
+後方端	こうほうたん		0	0	trailing edge
+同位エンティティ	どういエンティティ		0	0	peer-entities
+同位エンティティ認証	どういエンティティにんしょう		0	0	peer-entity authentication
+同位列	どういれつ		0	0	array
+同一環境	どういちかんきょう		0	0	unified environment; same environment
+同一分布	どういつぶんぷ		0	0	uniform distribution
+同音異義性	どうおんいぎせい		0	0	homophony
+同格関係	どうかくかんけい		0	0	coordinate relation
+同期が取れる	どうきがとれる	1	0	0	to be synchronized
+同期を取る	どうきをとる	5	0	0	to synchronize
+同期データリンク制御	どうきデータリンクせいぎょ		0	0	Synchronous Data Link Control; SDLC
+同期デジタルハイアラキー	どうきデジタルハイアラキー		0	0	Synchronous Digital Hierarchy; SDH
+同期ビットストリーム	どうきビットストリーム		0	0	synchronous bit stream
+同期化	どうきか		0	0	synchronization
+同期的	どうきてき		0	0	synchronous
+同期転送モード	どうきてんそうモード		0	0	Synchronous Transfer Mode; STM
+同期点識別子	どうきてんしきべつし		0	0	syncpoint identifier
+同期伝送	どうきでんそう		0	0	synchronous transmission
+同義性	どうぎせい		0	0	synonymy; synonymity
+同義名	どうぎめい		0	0	synonymous name; synonym
+同形異義性	どうけいいぎせい		0	0	homography
+同形同音異義性	どうけいどうおんいぎせい		0	0	homonymy; homonymity
+同時間	どうじかん		0	0	same time (of day)
+同種計算機ネットワーク	どうしゅけいさんきネットワーク		0	0	homogeneous computer network
+同相電圧	どうそうでんあつ		0	0	common mode voltage
+同相分除去	どうそうぶんじょきょ		0	0	common mode rejection
+同報	どうほう		0	0	broadcast; multi-destination delivery
+同報サービス	どうほうサービス		0	0	multiple addressing service
+同報通信	どうほうつうしん		0	0	broadcast communication
+同報伝送	どうほうでんそう		0	0	broadcast transmission
+同曜日	どうようび		0	0	same day (of the week)
+二項	にこう		0	0	binomial; binary; dyadic
+二項演算子	にこうえんざんし		0	0	binary operator
+二次キャッシュ	にじキャッシュ		0	0	secondary cache
+二次記憶装置	にじきおくそうち		0	0	secondary storage
+二次局	にじきょく		0	0	secondary station
+二次局状態	にじきょくじょうたい		0	0	secondary station status
+二次元高速フーリエ変換	にじげんこうそくフーリエへんかん		0	0	two-dimensional fast Fourier transform
+二次資料	にじしりょう		0	0	secondary source
+二次文献	にじぶんけん		0	0	secondary document
+二重リング	にじゅうリング		0	0	dual ring
+二重引用符	にじゅういんようふ		0	0	double quotes
+二重化	にじゅうか		0	0	duplication; redundancy
+二重書き	にじゅうかき		0	0	overwriting
+二重接続コンセントレータ	にじゅうせつぞくコンセントレータ		0	0	dual attachment concentrator
+二重接続局	にじゅうせつぞくきょく		0	0	dual attachment station
+二重通信	にじゅうつうしん		0	0	duplex
+二乗機能	にじょうきのう		0	0	square function
+二進表記法	にしんひょうきほう		0	0	binary notation
+二段化構成	にだんかこうせい		0	0	two stage configuration
+二段構成	にだんこうせい		0	0	two stage construction
+二地点同接続	にちてんどうせつぞく		0	0	point-to-point connection
+二分分類体系	にぶんぶんるいたいけい		0	0	dichotomized classification system
+例外条件	れいがいじょうけん		0	0	exception condition
+例外状態	れいがいじょうたい		0	0	exception condition
+暦週	れきしゅう		0	0	calendar week
+暦日付	れきひづけ		0	0	calendar date
+列ピッチ	れつピッチ		0	0	row pitch
+列ベクトル	れつベクトル		0	0	column vector
+列挙分類体系	れっきょぶんるいたいけい		0	0	enumerative classification system
+列番号	れつばんごう		0	0	column number
+列変数	れつへんすう		0	0	string variable
+列方行奇偶検査	れつほうこうきぐうけんさ		0	0	transverse parity check
+劣化故障	れっかこしょう		0	0	degradation failure
+連係編集	れんけいへんしゅう		0	0	linkage editing
+連係編集プログラム	れんけいへんしゅうプログラム		0	0	linker; linking program
+連結リスト	れんけつリスト		0	0	chained list; linked list
+連結リスト探索	れんけつリストたんさく		0	0	chained list search
+連結演算子	れんけつえんざんし		0	0	concatenation operator
+連結型宣言	れんけつがたせんげん		0	0	link type declaration
+連結型宣言部分集合	れんけつがたせんげんぶぶんしゅうごう		0	0	link type declaration subset
+連結式	れんけつしき		0	0	concatenation expression
+連結集合	れんけつしゅうごう		0	0	link set
+連結集合宣言	れんけつしゅうごうせんげん		0	0	link set declaration
+連結処理	れんけつしょり		0	0	link process
+連結処理定義	れんけつしょりていぎ		0	0	link process definition
+連結性	れんけつせい		0	0	connectivity
+連結操作	れんけつそうさ		0	0	linked-operations
+連結属性	れんけつぞくせい		0	0	link attribute
+連結網	れんけつもう		0	0	web
+連結網表示	れんけつもうひょうじ		0	0	view
+連言	れんごん		0	0	(logical) conjunction
+連鎖シーケンス	れんさシーケンス		0	0	chained sequence
+連鎖リスト	れんさリスト		0	0	chained list; linked list
+連鎖リスト探索	れんさリストたんさく		0	0	chained list search
+連想関係	れんそうかんけい		0	0	associative relation
+連想記憶装置	れんそうきおくそうち		0	0	associative storage; content addressable storage
+連想検索	れんそうけんさく		0	0	associative retrieval
+連想配列	れんそうはいれつ		0	0	associative array
+連続関係	れんぞくかんけい		0	0	consecutive relation
+連続項目	れんぞくこうもく		0	0	contiguous items
+連続紙	れんぞくし		0	0	continuous forms; continuous forms paper
+連続帳票	れんぞくちょうひょう		0	0	continuous form
+連続分布	れんぞくぶんぷ		0	0	continuous distribution
+連続用紙	れんぞくようし		0	0	continuous-feed paper; fan-fold paper
+連文節変換	れんぶんせつへんかん		0	0	group paragraph conversion
+連邦航空管理局	れんぽうこうくうかんりきょく		0	0	Federal Aviation Administration; FAA
+連邦赤字	れんぽうあかじ		0	0	federal (budget) deficit
+連邦貿易委員会	れんぽうぼうえきいいんかい		0	0	Federal Trade Commission; FTC
+連絡節	れんらくせつ		0	0	linkage section
+遅ればせながら;後ればせながら;遅れ馳せながら;後れ馳せながら;遅ばせながら	おくればせながら;おそればせながら		0	0	belatedly; tardily
+連結事業	れんけつじぎょう		0	0	consolidated operations
+二つに一つ;２つに１つ	ふたつにひとつ		0	0	one of two (possibilities, alternatives, etc.)
+	レースクイーン;レースクィーン;レース・クイーン;レース・クィーン		0	0	pit babe; paddock girl; grid girl
+県政	けんせい		0	0	prefectural government; prefectural administration
+霊力	れいりょく		0	0	spiritual power
+連絡盤	れんらくばん		0	0	bus tie (electrical)
+後腹膜	こうふくまく		0	0	retroperitoneum
+同世代	どうせだい		0	0	same generation; one's generation
+二次創作	にじそうさく		0	0	derivative work (usu. unauthorized and produced by fans, e.g. dōjinshi, fanfiction)
+歴代志	れきだいし		0	0	The Chronicles (books of the Bible)
+レッテルを貼る	レッテルをはる	5	0	0	to label (someone as)
+レコード会社	レコードがいしゃ		0	0	record company
+レコード店	レコードてん		0	0	record shop
+同族目的語	どうぞくもくてきご		0	0	cognate object
+同族目的語動詞	どうぞくもくてきごどうし		0	0	cognate object verb
+同族目的語動詞句	どうぞくもくてきごどうしく		0	0	cognate object verb phrase
+レース草	レースそう;レースソウ		0	0	lace-leaf plant (Ouvirandra fenestralis, Aponogeton madagascariensis); lattice-leaf plant
+歴史地区	れきしちく		0	0	historic district; historic center of a town
+歴史修正主義	れきししゅうせいしゅぎ		0	0	historical revisionism
+連銭葦毛	れんぜんあしげ		0	0	dapple gray (horse coat color); dapple grey
+後納	こうのう		0	0	deferred payment
+後背位	こうはいい		0	0	rear entry position (sexual position); doggy style
+列聖	れっせい		0	0	canonization; establishment of sainthood
+連絡通路	れんらくつうろ		0	0	(connecting) passageway; accessway; walk-through; skyway
+霊体験	れいたいけん		0	0	experience of seeing a ghost
+開ける;肌蹴る	はだける	1	0	1	to open (e.g. one's robe); to bare (e.g. one's chest); to expose|to open up (of clothing); to be exposed
+同志愛;同士愛	どうしあい		0	0	affection among kindred spirits; bonding; fellow feeling
+同左	どうひだり		0	0	same as on the left
+二八	にっぱち		0	0	February and August (times of slow business, sluggish sales, etc.)
+同一原理	どういつげんり		0	0	principle of identity (logic)
+後座	あとざ		0	0	rear part of a noh stage
+後座	こうざ		0	0	recoil (of a gun)
+後座	ござ		0	0	main performance; headliner|latter half of a formal tea ceremony (in which the tea is actually consumed)
+後が無い;後がない	あとがない	i	0	0	having one's back to the wall; having nowhere to go; having no way out; not having another chance
+後は野となれ山となれ	あとはのとなれやまとなれ		0	0	I don't care what follows; the future will take care of itself
+後悔先に立たず	こうかいさきにたたず		0	0	it is no use crying over spilt milk
+後門の虎前門の狼	こうもんのとらぜんもんのおおかみ		0	0	between the devil and the deep sea; out of the frying pan into the fire
+同日の論ではない	どうじつのろんではない		0	0	there is no comparison between the two; it's not a same-day discussion
+二兎を追う者は一兎をも得ず	にとをおうものはいっとをもえず		0	0	if you run after two hares you will catch neither
+二度あることは三度ある;二度ある事は三度ある	にどあることはさんどある		0	0	what happens twice will happen thrice
+例外のない規則はない;例外の無い規則は無い	れいがいのないきそくはない		0	0	there is no rule without exceptions
+歴史は繰り返す	れきしはくりかえす		0	0	history repeats itself
+列福	れっぷく		0	0	beatification
+	レミフェンタニル		0	0	remifentanil (analgesic)
+レントゲン技師	レントゲンぎし		0	0	radiographer; X-ray operator
+舌が肥える	したがこえる	1	0	0	to be particular about one's food; to have a discriminating palate
+格闘家;挌闘家	かくとうか		0	0	martial artist; fighter
+羌;羗	きょん;キョン		0	1	Reeves's muntjac (Muntiacus reeves, species of barking deer); Chinese muntjac
+後形質	こうけいしつ		0	0	metaplasm (granular portion of cytoplasm)
+	リプレッサー;レプレッサー		0	0	repressor
+二遺伝子雑種	にいでんしざっしゅ		0	0	dihybrid
+零余子	むかご;ぬかご;れいよし;ムカゴ		0	1	bulbil (esp. of a Japanese yam); propagule; brood bud
+練習相手	れんしゅうあいて		0	0	sparring partner
+冷戦時代	れいせんじだい		0	0	cold war era
+章程;掌程	しょうてい		0	0	law; rule; ordinance; charter
+二項方程式	にこうほうていしき		0	0	binomial equation
+連写	れんしゃ		0	0	continuous shooting (photography); consecutive shooting; rapid shooting
+連写速度	れんしゃそくど		0	0	continuous shooting speed (photo)
+	レーザーポインター;レーザーポインタ;レーザー・ポインター;レーザー・ポインタ		0	0	laser pointer; laser pen
+	レーウィン		0	0	rawin (radio wind direction finding)
+和林檎	わりんご;ワリンゴ		0	1	Chinese apple (Malus asiatica)
+レッシュナイハン症候群;レッシュ・ナイハン症候群	レッシュナイハンしょうこうぐん		0	0	Lesch-Nyhan syndrome
+二酸塩基	にさんえんき		0	0	diacidic base
+レーシック手術	レーシックしゅじゅつ		0	0	laser-assisted in-situ keratomileusis (type of laser eye surgery); LASIK
+二極分化	にきょくぶんか		0	0	polarisation
+頌する	しょうする	s	0	0	to celebrate someone's achievements
+大和鞍;倭鞍;和鞍	やまとぐら;わぐら		0	0	Japanese-style ritual saddle
+劣後債	れつごさい		0	0	subordinated debt
+同じゅうする	おなじゅうする	s	0	0	to be the same; to coincide; to correspond
+後転跳び	こうてんとび		0	0	back handspring (gymnastics)
+	リラキシン;レラキシン		0	0	relaxin (hormone)
+	レブリン		0	0	levulin
+	レソルシノール		0	0	resorcinol
+	レセプター		0	0	receptor
+二級酒	にきゅうしゅ		0	0	second-grade alcohol
+後炭	ごずみ;のちすみ		0	0	second adding of charcoal to the fire (in tea ceremony)
+後の炭	のちのすみ		0	0	second adding of charcoal to the fire (tea ceremony)
+連節バス	れんせつバス		0	0	articulated bus; bendy bus
+歴史時代	れきしじだい		0	0	historical times; historical period
+倭国;和国	わこく		0	0	Japan; name for Japan used in ancient China
+	レジデンシャル		0	0	residential
+	レジデンシャルホテル;レジデンシャル・ホテル		0	0	residential hotel
+後戯	こうぎ		0	0	postcoital activity; afterplay; pillow talk
+カマアシムシ目;鎌足虫目	カマアシムシもく=カマアシムシ目;かまあしむしもく=鎌足虫目		0	0	Protura (order of wingless insects)
+鎌脚虫	かまあしむし;カマアシムシ		0	1	proturan (any wingless insect of order Protura)
+霊長類学	れいちょうるいがく		0	0	primatology
+	レダクターゼ		0	0	reductase
+後口動物	こうこうどうぶつ		0	0	deuterostome
+後獣類	こうじゅうるい		0	0	metatherians
+	レフュジア		0	0	refugia; refugium
+	レフュジー		0	0	refugee
+	レイヤード		0	0	layered|layered clothing style
+	レモンソール;レモン・ソール		0	0	lemon sole (Microstomus kitt)
+	レイバー		0	0	labor; labour
+	レシピエント		0	0	recipient
+	レピュテイション;レピュテーション		0	0	reputation
+同意味	どういみ		0	0	same meaning
+同語	どうご		0	0	same word
+同案	どうあん		0	0	same plan; same idea|that plan; that idea
+同一哲学	どういつてつがく		0	0	identity philosophy
+歴史言語学	れきしげんごがく		0	0	historical linguistics
+歴史人口学	れきしじんこうがく		0	0	historical demography
+和方	わほう		0	0	traditional Japanese medicine
+	レガート		0	0	legato
+冷房機;冷房器	れいぼうき		0	0	air conditioner; cooler
+後梁	こうりょう;ごりょう		0	0	Later Liang Dynasty (China, 907-923)
+後唐	こうとう;ごとう		0	0	Later Tang dynasty (China, 923-937); Later T'ang dynasty
+後晋	こうしん;ごしん		0	0	Later Jin dynasty (China, 936-947); Later Chin dynasty
+後周	こうしゅう;ごしゅう		0	0	Later Zhou dynasty (China, 951-960); Later Chou dynasty
+	レベック		0	0	rebec; rebeck
+我郎;和郎	わろ;わろう		0	0	you
+砌	みぎり;みぎん		0	1	time; age; chance; moment
+ふんどし担ぎ;褌担ぎ	ふんどしかつぎ		0	1	rikishi of the lowest rank|underling
+瀝青岩	れきせいがん		0	0	asphalt rock; asphalt stone; bituminous rock; rock asphalt
+和痛分娩	わつうぶんべん		0	0	delivery with little pain (i.e. use of pain-reducing drugs)
+	レザーレット		0	0	leatherette
+	レザペパ		0	0	coated paper; leatherette paper
+二の糸	にのいと		0	0	second string (of a shamisen, etc.)
+二酸化炭素の吸収源	にさんかたんそのきゅうしゅうげん		0	0	carbon sink; carbon dioxide sink; CO2 sink
+和時計	わどけい		0	0	clocks made in Japan, mainly in the Edo period; clocks that tell Japanese time
+希う;請い願う;庶幾う;冀う;乞い願う	こいねがう	5	0	0	to beg; to request; to beseech; to implore
+	レッグオブマトンスリーブ		0	0	leg of mutton sleeve
+	レジャーセンター;レジャー・センター		0	0	leisure center
+	レモンバター;レモン・バター		0	0	lemon butter
+	レモングラス		0	0	lemongrass (Cymbopogon citratus); lemon grass
+	レモンピール;レモン・ピール		0	0	lemon peel
+	レンズシャッター;レンズ・シャッター		0	0	lens shutter
+	レスビアンフェミニズム;レスビアン・フェミニズム		0	0	lesbian feminism
+	レースミュージック;レース・ミュージック		0	0	race music
+	レーンハット		0	0	rainhat
+	レチタティーヴォ;レチタティーボ		0	0	recitativo; recitative
+	レコードコンサート;レコード・コンサート		0	0	record concert
+	レダクションギヤ		0	0	reduction gear
+	レジメンタルタイ;レジメンタル・タイ		0	0	regimental tie
+	レミニセンス		0	0	reminiscence
+	レンネット		0	0	rennet
+	レスポンシビリティー		0	0	responsibility
+	レベニュー		0	0	revenue
+	レビューガール;レビュー・ガール		0	0	revue girl
+劣	れつ		0	0	sub-; inferior; minor
+二月革命	にがつかくめい		0	0	February Revolution (France, 1848)|February Revolution (Russia, 1917)
+二葉柿;双葉柿	ふたばがき;フタバガキ		0	1	dipterocarp (any plant of genus Dipterocarpus)
+和解案	わかいあん		0	0	settlement; compromise settlement; settlement offer
+レトロマン語	レトロマンご		0	0	Rhaeto-Romance (language)
+	レースグラス;レース・グラス		0	0	lace glass
+	レードル		0	0	ladle
+	レッセフェールレッセパッセ		0	0	laissez-faire, laissez-passer; let do and let pass
+	レークサイド		0	0	lakeside
+	レザーペーパー;レザー・ペーパー		0	0	leather paper; imitation leather
+	レプトセファルス;レプトケファルス		0	0	leptocephalus
+	レズビアニズム		0	0	lesbianism
+	レッツゴー;レッツ・ゴー		0	0	let's go
+	レット		0	0	let
+	レターペーパー;レター・ペーパー		0	0	letter-paper; letter paper; notepaper
+	レバーペースト;レバー・ペースト		0	0	liver paste
+	レーシズム		0	0	racism
+	レーダーサイト;レーダー・サイト		0	0	radar site
+	レールロード		0	0	railroad
+	レールウェー;レールウエー		0	0	railway
+	レーズン		0	0	raisin; raisins
+	レーキドーザー		0	0	rake dozer
+	レーザーカット;レーザー・カット		0	0	laser cutting; lasing
+	レディネス		0	0	readiness
+	リシプロシティー;レシプロシティー		0	0	reciprocity
+	レシタティーブ;レシタティーヴ		0	0	recitative
+	レッドキャベツ;レッド・キャベツ		0	0	red cabbage
+	レッドゾーン;レッド・ゾーン		0	0	red zone
+	レフェリーストップ;レフェリー・ストップ		0	0	breaking up a match (on the decision of the referee, in boxing, etc.)
+	リフィル;レフィル		0	0	refill
+	レフレックス;リフレックス		0	0	reflex
+	レリック		0	0	relic|relict (species)
+	レニン		0	0	renin
+	レピート		0	0	repeat
+	レセルピン		0	0	reserpine
+	レザーブ		0	0	reserve
+	レジン		0	0	resin
+	レゾルシン		0	0	resorcin
+	レゾルシノール		0	0	resorcinol
+	レストア;リストア		0	0	restoration (buildings, art, vehicles, etc.)|(system) restore; recovery (file system, etc.)
+	レチノール		0	0	retinol
+	レトルトカーボン;レトルト・カーボン		0	0	retort carbon
+	レトリバー;レトリーバー;リトリバー;リトリーバー;レトリーバ		0	0	retriever (dog breed)
+	レーマ		0	0	rhema
+	レオスタット		0	0	rheostat
+	レベニューニュートラル		0	0	revenue-neutral
+	レギュラーガソリン;レギュラー・ガソリン		0	0	regular gasoline
+	レギュラーポジション;レギュラー・ポジション		0	0	regular position
+	レンニン		0	0	rennin
+冷間焼結	れいかんしょうけつ		0	0	cold-sintering
+	レギュラーバッティング;レギュラー・バッティング		0	0	regular batting
+	レクリエーションセンター;レクリエーション・センター		0	0	recreation center
+	レンジファインダー;レンジ・ファインダー		0	0	range finder
+連辞関係	れんじかんけい		0	0	syntagmatic relation
+	レーダービーコン;レーダー・ビーコン		0	0	radar beacon
+	レーコン		0	0	racon; radar beacon
+	レードーム		0	0	radome
+	レイピスト		0	0	rapist
+レクリエーション療法	レクリエーションりょうほう		0	0	recreation therapy
+	レコーディングスタジオ;レコーディング・スタジオ		0	0	recording studio
+レコード盤	レコードばん		0	0	phonograph record; gramophone record
+	レジェンド		0	0	legend; folklore; tradition|legend (e.g. on a map); usage guide|(living) legend; icon
+	レゾー		0	0	réseau; network
+連玉	れだま;レダマ		0	1	Spanish broom (Spartium junceum)
+	レッドネック		0	0	redneck
+	レバーソーセージ;レバー・ソーセージ		0	0	liver sausage; liverwurst
+レモン色	レモンいろ		0	0	lemon (colour)
+レモン水	レモンすい		0	0	lemon water|lemonade
+	レントラー		0	0	Ländler (German folk dance)
+連理草	れんりそう;レンリソウ		0	1	Lathyrus quinquenervius (species of vetchling)
+和毛	にこげ		0	0	downy hair
+和める	なごめる	1	0	0	to calm; to soothe; to quiet; to appease
+和する	わする	s	0	0	to get along|to add (one's own concordant voice, etc.)
+廉恥	れんち		0	0	sense of honour (honor)
+二クロム酸ナトリウム	にクロムさんナトリウム		0	0	sodium dichromate
+連刷	れんさつ		0	0	se-tenant
+連合野	れんごうや		0	0	association area (of the cerebral cortex)
+連合心理学	れんごうしんりがく		0	0	association psychology
+漣音	れんおん		0	0	mordent
+連音	れんおん		0	0	sandhi; liaison|trill
+裂罅	れっか		0	0	fissure
+礼譲	れいじょう		0	0	comity
+冷寒	れいかん		0	0	cold; chilly
+冷温	れいおん		0	0	cold and warm|low temperature
+例説	れいせつ		0	0	illustration (using an example)
+湧き立つ;涌き立つ	わきたつ	5	0	0	to appear suddenly
+歴史科学	れきしかがく		0	0	historical science
+連想検査	れんそうけんさ		0	0	association test
+二葉葵;双葉葵	ふたばあおい;フタバアオイ		0	1	Asarum caulescens (species of wild ginger)
+零式艦上戦闘機	れいしきかんじょうせんとうき		0	0	A6M Zero fighter
+	リヴァイアサン;リバイアサン;レヴィアタン;レビヤタン		0	0	leviathan
+後世方	ごせいほう;こうせいほう;ごせほう		0	0	Edo-period school of Chinese medicine based on post-Jin and Yuan teachings
+希	ぎ		0	0	Greece; Greek; Greco-
+裂創	れっそう		0	0	laceration
+鎌首をもたげる	かまくびをもたげる	1	0	0	to raise one's head (esp. of a snake)
+二重スパイ	にじゅうスパイ		0	0	double agent
+隷属国	れいぞくこく		0	0	subject nation; subordinate state; dependency
+和装本	わそうぼん		0	0	book bound in the traditional Japanese style
+和顔愛語	わがんあいご		0	0	with a gentle face and a nice word
+レジャー施設	レジャーしせつ		0	0	leisure facility (e.g. amusement park)
+二眼レフカメラ	にがんレフカメラ		0	0	twin lens reflex camera
+二眼レフ	にがんレフ		0	0	twin lens reflex camera
+後手に回る;後手にまわる	ごてにまわる	5	0	0	to be forestalled; to fall behind; to be one step behind
+二値	にち		0	0	binary; two-valued
+齢	れい		0	0	instar (developmental stage of arthropods)
+二文化主義	にぶんかしゅぎ		0	0	biculturalism
+連続撮影	れんぞくさつえい		0	0	continuous shooting (camera)
+舌が回る	したがまわる	5	0	0	to speak without hesitation or problems; to speak fluently or skillfully; to be talkative; to have a glib tongue
+格技場;挌技場	かくぎじょう		0	0	training place; dojo
+格技;挌技	かくぎ		0	0	martial arts which involve fighting without weapons; combat sport; one-on-one fighting sport
+和柄	わがら		0	0	traditional Japanese pattern; traditional Japanese design
+連珠形	れんじゅけい		0	0	lemniscate
+	レムニスケート		0	0	lemniscate
+連珠毛	れんじゅもう		0	0	monilethrix; moniliform hair; beaded hair
+湧泉;涌泉	ゆうせん		0	0	bubbling spring; gushing spring; fountain
+歴女	れきじょ		0	0	young woman strongly interested in pre-Edo history; young woman making use of speech and mannerisms of pre-industrial Japan; female history buff
+完璧主義	かんぺきしゅぎ		0	0	perfectionism
+連邦王国	れんぽうおうこく		0	0	United Kingdom; UK
+礼拝式	れいはいしき		0	0	religious service; religious practice
+連結詞	れんけつし		0	0	copula; connective
+二連	にれん		0	0	bipartite; in two parts; double
+	れどめ;りどめ		0	0	readme
+同じ仲間	おなじなかま		0	0	same group; same gang
+零元	れいげん		0	0	zero element
+	ハワイアンクリーナーラス;レインボークリーナーラス;ゴールデンクリーナーラス;ハワイクリーナーラス		0	0	Hawaiian cleaner wrasse (Labroides phthirophagus); rainbow cleaner wrasse; golden cleaner wrasse
+練達の士	れんたつのし		0	0	expert; skilled hand
+	レイティング		0	0	rating
+二強	にきょう		0	0	top two
+	レコダイ		0	0	weight-loss diet accompanied by meticulous notes about when and what one has eaten
+	レコーディングダイエット;レコーディング・ダイエット		0	0	weight-loss diet accompanied by meticulous notes about when and what one has eaten
+二の冪;２の冪;２のべき	にのべき		0	0	power of two
+裂肛	れっこう		0	0	anal fissure
+和包丁	わぼうちょう		0	0	Japanese knife
+霊能力	れいのうりょく		0	0	psychic power
+２進数;二進数	にしんすう		0	0	binary digits
+	レジリエンス		0	0	resilience
+二箇年;二カ年;二ヵ年;二ヶ年;二か年;二ケ年;２箇年;２カ年;２ヵ年;２ヶ年;２か年;２ケ年	にかねん		0	0	biennial
+蓮池	はすいけ;れんち		0	0	lotus pond
+二つ折り;二つ折	ふたつおり		0	0	folded in half; doubled
+輦車	れんしゃ		0	0	wheeled palanquin (with a castle-shaped box)
+	レコグニション		0	0	recognition
+碌でもない	ろくでもない	i	0	1	good-for-nothing; worthless
+後方視的	こうほうしてき		0	0	retrospective
+	レトロスペクティブ		0	0	retrospective
+冷却ファン	れいきゃくファン		0	0	(cooling) fan
+肌で知る	はだでしる	5	0	0	to know something by direct experience; to know through the skin
+舌耕	ぜっこう		0	0	spoken word performance; oral arts
+	レモンチョウチョウウオ		0	0	dotted butterflyfish (Chaetodon semeion); decorated butterflyfish; golden butterflyfish
+	イクスキジットバタフライフィッシュ;コウカイミスジ;レッドシーメロンバタフライフィッシュ		0	0	blacktail butterflyfish (Chaetodon austriacus); exquisite butterflyfish
+	レッドシーラクーンバタフライフィッシュ;アラビアチョウハン		0	0	diagonal butterflyfish (Chaetodon fasciatus); Red Sea raccoon butterflyfish
+	レッドバックバタフライフィッシュ		0	0	Eritrean butterflyfish (Chaetodon paucifasciatus); crown butterflyfish; Red Sea chevron butterflyfish
+	レッドシーバナーフィッシュ;レッドシー・バナーフィッシュ		0	0	Red Sea bannerfish (Heniochus intermedius)
+完成版	かんせいばん		0	0	complete version
+	レインフォーズバタフライフィッシュ;レインフォーズ・バタフライ・フィッシュ		0	0	Rainford's butterflyfish (Chaetodon rainfordi)
+	メロンバタフライフィッシュ;レッドフィンバタフライフィッシュ		0	0	Melon butterflyfish (Chaetodon trifasciatus); Redfin butterflyfish; three-banded coralfish; lineated butterflyfish
+	レオパードシャープノーズパファー		0	0	leopard sharpnose puffer (Canthigaster leoparda); leopard toby
+	レユニオンエンジェルフィッシュ		0	0	reunion angelfish (Apolemichthys guezei)
+	レッドシーゴートフィッシュ		0	0	Red Sea goatfish (Parupeneus forsskali)
+	レッドチークラス		0	0	red-cheek wrasse (Thalassoma genivittatum)
+同性愛者解放運動	どうせいあいしゃかいほううんどう		0	0	gay liberation movement; gay liberation
+二重窓ガラス	にじゅうまどガラス		0	0	double glazing
+	レッドピッグフィッシュ		0	0	red pigfish (Bodianus unimaculatus); Eastern pigfish; reddish blackspot pigfish
+	レッドラインドピグミーゴビー;ストライプヘッドドワーフゴビー;ストリアータゴビー;レッドラインド・ピグミー・ゴビー;ストライプヘッド・ドワーフ・ゴビー;ストリアータ・ゴビー		0	0	stripehead goby (Trimma striatum, was Trimma striata); stripehead dwarf goby (an Indo-West Pacific fish species)
+	レティキュレイティッドスウェルシャーク		0	0	reticulated swellshark (Cephaloscyllium fasciatum, species of catshark from the Western Pacific)
+完結相	かんけつそう		0	0	perfective aspect
+完了相	かんりょうそう		0	0	perfect aspect
+	レパードシャーク;レオパードシャーク;レパード・シャーク;レオパード・シャーク		0	0	leopard shark (Triakis semifasciata, species found along the Pacific coast of North America)
+二河白道	にがびゃくどう		0	0	metaphor in which the road to paradise is likened to a white road between two rivers, one of water (wrath) and one of fire (greed)
+冷凍野菜	れいとうやさい		0	0	frozen vegetables
+レプチャ語	レプチャご		0	0	Lepcha (language)
+二人部屋	ふたりべや		0	0	double room; room shared by two people; shared room
+レモンザメ属	レモンザメぞく		0	0	Negaprion (genus of requiem sharks in the family Carcharhinidae containing the two extant species of lemon sharks)
+後日物語	ごじつものがたり		0	0	sequel
+二重焦点レンズ	にじゅうしょうてんレンズ		0	0	bifocal lens
+	レセプションアテンダント		0	0	woman paid to accompany men at various events
+	レセプタント		0	0	woman paid to accompany men at various events
+	レースモニター;レース・モニター		0	0	lace monitor (Varanus varius, species of carnivorous monitor lizard found in eastern Australia); lace goanna
+冷静になる;冷静に成る	れいせいになる	5	0	0	to collect oneself; to cool off; to recover oneself
+	レザーサージョンフィッシュ;レザーサージャンフィッシュ		0	0	razor surgeonfish (Prionurus laticlavius, species of eastern central Pacific tang)
+二七年テーゼ;２７年テーゼ	にじゅうしちねんテーゼ		0	0	1927 Theses; Comintern policy documents regarding capitalism, imperialism, and a possible revolution in Japan
+後棒	あとぼう		0	0	rear carrier of a palanquin
+跡取り息子;後取息子	あととりむすこ		0	0	son and heir; son who will succeed one
+レンズ状	レンズじょう		0	0	lenticular; lens-shaped
+冷風	れいふう		0	0	cold wind; chilly breeze; (blast of) cold air
+希酸;稀酸	きさん		0	0	dilute acid
+礼を尽くす;礼をつくす	れいをつくす	5	0	0	to accord someone every courtesy
+零本	れいほん		0	0	fragmentary remains of a large set of writings; the odd volume; a few pages
+	れる;られる	1	0	0	indicates passive voice (incl. the "suffering passive")|indicates the potential form|indicates spontaneous occurrence|used as an honorific for others' actions
+和妻	わづま		0	0	branch of ancient Japanese magic tricks inherited mainly from oral tradition
+二黒	じこく		0	0	second of nine traditional astrological signs (corresponding to Saturn and southwest)
+	レイクサイド		0	0	lakeside
+	レッドスキャット;レッド・スキャット		0	0	red scat (red morph of the spotted scat, Scatophagus argus)
+同気相求む	どうきあいもとむ		0	0	like minds gather
+萌葱;萌黄;萠黄	もえぎ;もよぎ		0	0	light yellowish green; color of a freshly sprouted onion
+同気相求める	どうきあいもとめる		0	0	like minds gather
+和鏡;倭鏡	わきょう		0	0	Japanese-style mirror
+萌やす;糵す	もやす	5	0	0	to sprout
+和算家	わさんか		0	0	scholar of Japanese mathematics; expert of Japanese maths
+和三盆	わさんぼん		0	0	refined Japanese sugar
+二酸化鉛	にさんかえん		0	0	lead oxide; lead(IV) oxide; PbO2
+和同開珎	わどうかいちん;わどうかいほう		0	0	Japan's first circulated coinage (minted in 708 CE)
+二十四史	にじゅうしし		0	0	Twenty-Four Histories; authoritative collection of twenty-four Chinese historical books
+二十五史	にじゅうごし		0	0	Twenty-Five Histories; authoritative collection of twenty-five Chinese historical books (the Twenty-Four Histories and the New History of Yuan)
+後ろ影	うしろかげ		0	0	form of a retreating person's body
+後夜	ごや		0	0	period from midnight until the early morning|around 4am
+県警察本部	けんけいさつほんぶ		0	0	prefectural police headquarters
+県警察	けんけいさつ		0	0	prefectural police
+県警察学校	けんけいさつがっこう		0	0	prefectural police academy; prefectural police training school
+和親条約	わしんじょうやく		0	0	treaty of peace and amity; peace treaty
+裂ぱく;裂帛	れっぱく		0	0	cutting through cloth; sound of cutting through cloth|shrieking sound; woman's scream; loud scream|cry of the lesser cuckoo (Cuculus poliocephalus)
+恋愛小説	れんあいしょうせつ		0	0	love romance; love story; romance; romance story
+和漢薬	わかんやく		0	0	Japanese and Chinese medicine; oriental medicine
+二幅;二布	ふたの		0	0	double-width cloth|woman's underskirt
+和鋏	わばさみ		0	0	U-shaped scissors with no place to put one's fingers
+後頭	こうとう		0	0	back of the head; occiput
+麗景殿	れいけいでん		0	0	ladies' pavilion (of the inner Heian Palace)
+二十の扉	にじゅうのとびら		0	0	twenty questions (game)
+悌	てい		0	0	respect for one's elders|harmony among siblings
+後涼殿	こうろうでん;こうりょうでん		0	0	ladies' pavilion (of Heian Palace)
+二強雄蕊	にきょうゆうずい		0	0	didynamous stamen
+	レーガノミックス;レーガノミクス		0	0	Reaganomics; economic policies of Ronald Reagan (i.e. reduction of taxes, spending, and market regulation)
+	レシプロエンジン		0	0	reciprocating engine
+二月尽	にがつじん		0	0	last day of February; last day of the second lunar month
+麗日	れいじつ		0	0	glorious spring day
+二人暮らし;２人暮らし	ふたりぐらし		0	0	living together (with one more person)
+和傘	わがさ		0	0	Japanese umbrella
+例語	れいご		0	0	illustrative word; example word
+同田貫;胴田貫	どうたぬき		0	0	Eiroku-period swordsmithing school, named for a place in the old Higo province|sword of the Dotanuki school, usually thicker and heavier than regular Japanese swords|in fiction, a heavier variant of Japanese sword
+後仏	ごぶつ		0	0	Maitreya (buddha appearing 5.67 billion years after the death of Gautama)
+完全花	かんぜんか		0	0	complete flower
+完全気体	かんぜんきたい		0	0	perfect gas; ideal gas
+完全弾性	かんぜんだんせい		0	0	perfect elasticity
+完全導体	かんぜんどうたい		0	0	perfect conductor
+完全平方	かんぜんへいほう		0	0	perfect square
+完全葉	かんぜんよう		0	0	complete leaf
+二階建てバス	にかいだてバス		0	0	double-decker bus
+同歯性	どうしせい		0	0	homodont
+二重式火山	にじゅうしきかざん		0	0	double volcano
+後臼歯	こうきゅうし		0	0	molar
+二尖弁	にせんべん		0	0	bicuspid valve; mitral valve
+連絡事項	れんらくじこう		0	0	message; informative matter
+連鎖倒産	れんさとうさん		0	0	chain-reaction bankruptcy; chain bankruptcy
+レバ刺し;レバ刺	レバさし		0	0	liver sashimi
+連合国軍最高司令官総司令部	れんごうこくぐんさいこうしれいかんそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+同調圧力	どうちょうあつりょく		0	0	pressure to conform; peer pressure; peer group pressure; group pressure
+	レーシック		0	0	laser-assisted in-situ keratomileusis (type of laser eye surgery); LASIK
+二時;ふた時	ふたとき		0	0	fairly long period of time
+２時;二時	にじ		0	0	two o'clock
+肌掛け布団;肌掛布団	はだがけぶとん;はだかけぶとん		0	0	thinner futon (in contact with the skin)
+肌布団	はだぶとん		0	0	thinner futon (in contact with the skin)
+黒檜;黒桧;𣜌	くろべ;くろび=黒檜,黒桧;クロベ;クロビ		0	1	Japanese arborvitae (Thuja standishii)
+レフ板	レフばん		0	0	reflector board; board reflector; plane reflector; flat
+蓮華躑躅	れんげつつじ;レンゲツツジ		0	1	Japanese azalea (Rhododendron japonicum); renge azalea
+同値関係	どうちかんけい		0	0	equivalence relation
+萌出	ほうしゅつ		0	0	tooth eruption
+同年齢	どうねんれい		0	0	of the same age; age-matched
+後山	あとやま		0	0	pusher (in a mine)
+同時選挙	どうじせんきょ		0	0	double election (e.g. of the lower and higher chambers)
+冷却材	れいきゃくざい		0	0	coolant (in a nuclear reactor)
+冷却装置	れいきゃくそうち		0	0	cooling device
+冷却機能	れいきゃくきのう		0	0	cooling capabilities; cooling function
+冷却用	れいきゃくよう		0	0	used for cooling; used for refrigeration; heat-absorbing
+二酸化ウラン	にさんかウラン		0	0	uranium dioxide
+後処理費用	あとしょりひよう		0	0	after-treatment expenses (esp. nuclear waste); cleanup costs
+肌脱ぐ;はだ脱ぐ	はだぬぐ	5	0	0	to remove one's shirt thus revealing the skin; to remove the upper part of one's garments|to work with great effort
+	レクイエムシャーク;レクイエム・シャーク		0	0	requiem shark
+冷製	れいせい		0	0	cold dish (e.g. at a restaurant)
+二量体	にりょうたい		0	0	dimer
+２４時間;二十四時間	にじゅうよじかん		0	0	24 hours; twenty-four hours
+裂開	れっかい		0	0	dehiscence; cleavage; fission
+二十日正月	はつかしょうがつ		0	0	twentieth day of the first month (end of New Year celebrations, upon which remaining New Year's food is eaten, decorations are stowed away, etc.)
+レイテ沖海戦	レイテおきかいせん		0	0	Battle of Leyte Gulf (October 23-25, 1944)
+二間	にけん		0	0	two ken (approx. 3.6m)
+連続鋳造	れんぞくちゅうぞう		0	0	continuous casting
+零空間;ゼロ空間	ぜろくうかん=零空間;れいくうかん=零空間;ゼロくうかん=ゼロ空間		0	0	null space
+鎌状赤血球症	かまじょうせっけっきゅうしょう		0	0	sickle cell disease; sickle cell anemia (anaemia)
+鎌形赤血球貧血症	かまがたせっけっきゅうひんけつしょう		0	0	sickle cell anemia (anaemia); sickle cell disease
+零点振動	れいてんしんどう		0	0	zero-point vibration; zero-point motion
+二クロム酸	にクロムさん		0	0	dichromic acid; bichromic acid
+連邦警察	れんぽうけいさつ		0	0	federal police (US, Brazil, Australia, etc.)
+二条鯖	にじょうさば;ニジョウサバ		0	1	double-lined mackerel (Grammatorcynus bilineatus)
+歴史資料	れきししりょう		0	0	historical records; historical materials
+檸檬鮫	れもんざめ;レモンザメ		0	1	sicklefin lemon shark (Negaprion acutidens); sharptooth lemon shark
+	レイクトラウト;レイク・トラウト		0	0	lake trout (Salvelinus namaycush)
+	レインボーテトラ;レインボー・テトラ		0	0	rainbow tetra (Nematobrycon lacortei)
+	レッドテールキャットフィッシュ;レッドテール・キャットフィッシュ		0	0	redtail catfish (Phractocephalus hemioliopterus)
+	レッドテールブラックシャーク;レッドテール・ブラック・シャーク		0	0	red-tailed black shark (Epalzeorhynchos bicolor)
+連邦裁判所	れんぽうさいばんしょ		0	0	federal court
+連続的	れんぞくてき		0	0	consecutive; continuous; successive
+連帯意識	れんたいいしき		0	0	sense of solidarity
+連合規約	れんごうきやく		0	0	Articles of Confederation (1781)
+連絡員	れんらくいん		0	0	contact; liaison
+後に	のちに		0	1	later on; subsequently; by and by; after a while
+	レッツラゴー		0	0	let's go
+同一化	どういつか		0	0	identification (with)
+連続殺人鬼	れんぞくさつじんき		0	0	serial killer
+二面性	にめんせい		0	0	dual nature; bilateral character; two-facedness; two-sidedness
+歴史の１ページ;歴史の一ページ	れきしのいちページ		0	0	page in the history books; historical (event); old news
+完晶質	かんしょうしつ		0	0	holocrystalline
+後嚢	こうのう		0	0	posterior capsule (ophthalmology)
+冷点	れいてん		0	0	cold point; cold spot
+二個メ	にこメ;にこめ;ニコメ		0	1	200 metre individual medley (swimming)
+湧き;涌き	わき		0	0	welling (up); gushing forth (of water); springing out; surging|appearing (esp. suddenly)|frothing of water (due to an advancing school of fish)
+後見座	こうけんざ		0	0	back-right corner of rear stage (area behind main noh stage); stage attendant's spot
+二の松	にのまつ		0	0	middle pine tree to a noh stage (of the three placed in front of the bridge walkway)
+劣機	れっき		0	0	inability to follow Buddhist teachings; person unable to follow Buddhist teachings
+二国論	にこくろん		0	0	two-country model (esp. China and Taiwan); two-country doctrine
+和文体	わぶんたい		0	0	literary style from the Heian era onwards, often mainly in kana and written by women
+和酒	わしゅ		0	0	traditional Japanese alcohol (primarily sake, but also shōchū and fruit wine)
+恋愛映画	れんあいえいが		0	0	romantic film; love movie
+和平合意	わへいごうい		0	0	peace accord; peace agreement
+和臭;和習	わしゅう		0	0	touch of Japanese; tinge of Japanese; Japanese flavour (flavor); Japanese style (e.g. of kanbun writing, in contrast to actual Chinese)
+和え;韲え;合え	あえ		0	0	food with dressing on it (e.g. salad)
+同期元	どうきもと		0	0	synchronization source
+同期先	どうきさき		0	0	synchronization destination
+和菓子屋	わがしや		0	0	Japanese-style confectionary store
+和菓子店	わがしてん		0	0	Japanese-style confectionary store
+後継者争い	こうけいしゃあらそい		0	0	succession struggle; succession race
+連結売上高	れんけつうりあげだか		0	0	consolidated sales; consolidated net sales
+二十日兎	はつかうさぎ		0	0	pika (rabbit-like animal of family Ochotonidae)
+和唐紙	わとうし		0	0	thick Japanese paper resembling Chinese paper (from late Edo period onward)
+歴史資料館	れきししりょうかん		0	0	historical archive; library of historical records
+連結ベース	れんけつベース		0	0	consolidated basis
+後成遺伝学	こうせいいでんがく		0	0	epigenetics
+連結納税制度	れんけつのうぜいせいど		0	0	consolidated taxation system; consolidated tax payment system
+二重衝突;２重衝突	にじゅうしょうとつ		0	0	double collision
+	レフティ;レフティー		0	0	lefty; left-hander; left-footed person|leftist
+同期会	どうきかい		0	0	class reunion
+県費	けんぴ;けんひ		0	0	prefectural expense; prefectural funding
+同時展開	どうじてんかい		0	0	simultaneous development; spreading at the same time (e.g. two phenomena)
+二番目物	にばんめもの		0	0	second play on the program
+二番目狂言	にばんめきょうげん		0	0	second play on the program
+同点ゴール	どうてんゴール		0	0	equalizing goal; equalizer
+褌一つ;ふんどし一つ	ふんどしひとつ		0	0	(wearing) a loincloth alone; nothing but a loincloth
+希少種	きしょうしゅ		0	0	rare species
+	レディーススーツ;レディース・スーツ		0	0	lady's suit
+	レンタルビデオショップ;レンタル・ビデオ・ショップ		0	0	rental video shop; video rental store
+和僑	わきょう		0	0	Japanese person living and working abroad (esp. in Asia as a business person)
+和僑会	わきょうかい		0	0	association of overseas Japanese merchants
+和協	わきょう		0	0	harmonious cooperation; close cooperation
+冷視	れいし		0	0	giving a cold look; icy stare; taking a cold-hearted attitude
+	レッドリスト;レッド・リスト		0	0	Red List (e.g. IUCN Red List of Threatened Species)
+後鰓類	こうさいるい		0	0	opisthobranchs
+連音符	れんおんぷ		0	0	tuplet (e.g. triplet)
+蓮角	れんかく;レンカク		0	1	jacana (esp. the pheasant-tailed jacana, Hydrophasianus chirurgus); lily-trotter
+二重の危険	にじゅうのきけん		0	0	double jeopardy
+	レーティング		0	0	rating; classification; grading
+舌革	したがわ		0	0	tongue (of a shoe)
+舌炎	ぜつえん		0	0	glossitis
+舌圧子	ぜつあつし		0	0	tongue depressor
+舌咽神経	ぜついんしんけい		0	0	glossopharyngeal nerve
+舌下神経	ぜっかしんけい		0	0	hypoglossal nerve
+舌下錠	ぜっかじょう		0	0	sublingual tablet
+舌下	ぜっか		0	0	sublingual; under the tongue
+同一性	どういつせい		0	0	identity
+和地関	バチカン;ヴァチカン;ヴァティカン;バティカン		3	1	Vatican
+和封筒	わふうとう		0	0	Japanese-style oblong, open end envelope
+二四六九士;西向く侍;西向く士;西向くさむらい	にしむくさむらい		0	0	mnemonic for remembering the months with fewer than 31 days (ni, shi, mu, ku, etc.)
+	レーズンブレッド;レーズン・ブレッド		0	0	raisin bread
+和了	ホーラ		0	0	winning
+肌寒;膚寒	はださむ		0	0	autumn chill
+冷染染料	れいせんせんりょう		0	0	ice color; insoluble azo dye that is cooled with ice during dyeing; ice dye
+同所的種分化	どうしょてきしゅぶんか		0	0	sympatric speciation
+二人種	にじんしゅ		0	0	biracial
+二個一	にこいち;ニコイチ		0	1	combining the working parts of two or more broken machines to make one functioning machine|manufacturing one part out of multiple different parts
+冷蔵保存	れいぞうほぞん		0	0	chilled storage; refrigerated storage
+冷凍装置	れいとうそうち		0	0	refrigerator; refrigerating equipment; freezer
+連続戻し交配	れんぞくもどしこうはい		0	0	linebreeding; continuous back crossing
+連体格	れんたいかく		0	0	genitive case; adnominal case
+連続写像	れんぞくしゃぞう		0	0	continuous transformation; continuous mapping
+二重電子捕獲	にじゅうでんしほかく		0	0	double electron capture
+完全放射体	かんぜんほうしゃたい		0	0	black body; blackbody; Planckian radiator; full radiator
+和定食	わていしょく		0	0	Japanese-style set menu
+二人羽織	ににんばおり		0	0	"Helping Hands" comedy performance; performance in which one person wears a haori on their shoulders, while another person behind them puts their arms through the sleeves of the haori and feeds the person in front
+和食処	わしょくどころ		0	0	Japanese style restaurant; Japanese style dining hall
+冷凍焼け	れいとうやけ		0	0	freezer burn; freezerburn
+	レッドスプライト;レッド・スプライト		0	0	red sprite (mesospherical electrical discharge); sprite
+和食膳	わしょくぜん		0	0	tray of traditional Japanese food
+レッサーパンダ科	レッサーパンダか		0	0	Ailuridae; family containing the red panda
+後獣下綱	こうじゅうかこう		0	0	Metatheria (mammalian infraclass)
+	レジャーシート;レジャー・シート		0	0	picnic blanket; picnic sheet; picnic plaid
+	レベルオフ		0	0	level-off
+	レトロトランスポゾン		0	0	retrotransposon
+二眼	にがん		0	0	twin-lens
+	レアチーズケーキ		0	0	no-bake cheesecake; gelatin cheesecake; unbaked cheesecake
+	レアチーズ		0	0	no-bake cheesecake; gelatin cheesecake; unbaked cheesecake
+同好の士	どうこうのし		0	0	people who share an interest; people of similar tastes; kindred minds
+柔ら;軟ら;和ら;柔	やわら		0	0	judo; jujutsu
+舌背音	ぜっぱいおん		0	0	dorsal; dorsal consonant
+舌頂音	ぜっちょうおん		0	0	coronal; coronal consonant
+完全真空	かんぜんしんくう		0	0	perfect vacuum
+裂孔	れっこう		0	0	hiatus; hiascent; esophageal hiatus; lyrifissure
+裂孔ヘルニア	れつこうヘルニア		0	0	hiatal hernia; hiatus hernia
+冷感症	れいかんしょう		0	0	female sexual arousal disorder; FSAD; anaphrodisia; hyphedonia
+後にも先にも;あとにも先にも	あとにもさきにも		0	0	before or since; neither before nor after; no other time in one's life; stressing a particular moment or event as being unique or most extreme
+和物;倭物	わもの		0	0	Japanese-made thing; Japanese goods; Japanese style thing
+鎌状	かまじょう		0	0	sickle-shaped; falciform
+和漢混淆文;和漢混交文	わかんこんこうぶん		0	0	mixed writing of literary Japanese and Chinese
+輛;輌	りょう		0	0	counter for carriages (e.g. in a train); counter for vehicles
+	レッドバナナ;レッド・バナナ		0	0	red banana; red Dacca banana
+	レイシャルハラスメント;レイシャル・ハラスメント		0	0	racial harassment
+和製語	わせいご		0	0	Japanese word constructed of elements from foreign languages
+	レストランホテル;レストラン・ホテル		0	0	facility that serves meals and provides rooms for short-stay or overnight guests
+	レジメンタル		0	0	regimental (esp. striped tie)
+二重手間	ふたえでま;にじゅうでま		0	0	doing twice the work; duplication of work
+レンタルビデオ店	レンタルビデオてん		0	0	video rental shop
+二重価格表示	にじゅうかかくひょうじ		0	0	dual pricing
+レット症候群	レットしょうこうぐん		0	0	Rett syndrome
+和机	わづくえ		0	0	Japanese-style desk (short, used while sitting on the floor)
+斂葬	れんそう		0	0	interment; burial
+稀覯;希覯	きこう		0	0	rare
+後期高齢者医療制度	こうきこうれいしゃいりょうせいど		0	0	latter-stage elderly healthcare system
+恋愛禁止	れんあいきんし		0	0	love ban; talent agency rule forbidding clients from getting involved in romantic relationships
+鎌状赤血球病	かまじょうせっけっきゅう		0	0	sickle cell anemia (anaemia); sickle cell disease
+後添え	のちぞえ		0	0	one's second wife
+恋愛問題	れんあいもんだい		0	0	love problems; problem related to love
+	レンタリース;レンタ・リース		0	0	car rental and lease
+完了	ワンラ		0	0	end; completion
+	パギンス;レギパン		0	0	jeggings; tight-fitting women's jeans
+萌え豚;萌豚	もえぶた		0	0	anime freak; person overly interested in female anime and video game characters
+歴史のない;歴史の無い	れきしのない	i	0	0	without a history; historyless; unhistoried; unstoried
+	レギンスパンツ;レギンス・パンツ		0	0	jeggings; tight-fitting women's jeans
+二;２	アル		0	0	two
+同君連合	どうくんれんごう		0	0	alliance of two countries or more under one ruler
+同君	どうくん		0	0	the person heretofore mentioned; that person
+完成度	かんせいど		0	0	degree of perfection; level of completion; degree of completion
+連絡帳	れんらくちょう		0	0	correspondence notebook (e.g. between teacher and parents); contact notebook; communication notebook
+	レインブーツ;レイン・ブーツ		0	0	waterproof shoes; rain boots; rubber boots; Wellington boots
+劣等種	れっとうしゅ		0	0	inferior species; inferior breed; inferior race
+	レアル		0	0	real (Brazilian currency)
+連体	れんたい		0	0	pre-noun adjectival; adnominal adjective
+	レプリコン		0	0	replicon
+隷属民	れいぞくみん		0	0	subordinate people
+隷属的	れいぞくてき		0	0	subordinate; dependent; vassal
+蓮餅	はすもち;れんもち		0	0	lotus root-starch dumpling
+二つ名	ふたつな		0	0	nickname; alias; pseudonym; pen name
+舌尖	ぜっせん		0	0	tip of the tongue; tongue tip; lingual apex
+二十一日;２１日	にじゅういちにち		3	0	twenty-first day of the month|twenty-one days
+二十二日;２２日	にじゅうににち		3	0	twenty-second day of the month|twenty-two days
+二十三日;２３日	にじゅうさんにち		3	0	twenty-third day of the month|twenty-three days
+二十五日;２５日	にじゅうごにち		3	0	twenty-fifth day of the month|twenty-five days
+冷温停止	れいおんていし		0	0	cold shutdown (nuclear reactor)
+二十六日;２６日	にじゅうろくにち		3	0	twenty-sixth day of the month|twenty-six days
+二十七日;２７日	にじゅうしちにち;にじゅうななにち		3	0	twenty-seventh day of the month|twenty-seven days
+二十八日;２８日	にじゅうはちにち		3	0	twenty-eighth day of the month|twenty-eight days
+二十九日;２９日	にじゅうくにち;にじゅうきゅうにち		3	0	twenty-ninth day of the month|twenty-nine days
+同日中に	どうじつちゅうに		0	0	on the same day
+冷凍便	れいとうびん		0	0	frozen delivery
+	レイシスト		0	0	racist
+	レンタルサーバー;レンタルサーバ;レンタル・サーバー;レンタル・サーバ		0	0	WWW hosting service; rental server
+オランダ芹;和蘭芹	オランダぜり;オランダゼリ		0	1	parsley (Petroselinum crispum)
+	レザージャケット;レザー・ジャケット		0	0	leather jacket
+劣等人種	れっとうじんしゅ		0	0	inferior race (of people); untermenschen
+	レゴリス		0	0	regolith
+レブリン酸	レブリンさん		0	0	levulinic acid
+和色	わしょく		0	0	traditional Japanese colours (colors)|addition color
+劣化コピー	れっかコピー		0	0	inferior copy
+同期軌道	どうききどう		0	0	geosynchronous orbit
+掌底	しょうてい		0	0	palm heel; heel of the palm
+和がる;和了る;和る	あがる	5	0	0	to win a hand
+ダブル立直;二重立直;Ｗ立直;両立直	ダブルリーチ		0	1	declaring that one is one tile away from winning on one's first discard and before any tiles have been called or kongs declared
+後任人事	こうにんじんじ		0	0	appointment of successor
+連風牌	レンフォンパイ;れんぷうはい		0	0	tiles matching both the round wind and one's seat wind|pung (or kong) of these tiles (meld)
+人和	レンホー;リェンホー		0	0	blessing of man; winning with a discard in the first turn
+	レトルトカレー;レトルト・カレー		0	0	curry in a pouch; retort-pouch curry
+後を継ぐ	あとをつぐ	5	0	0	to succeed (someone); to take over from; to pick up the torch
+同韻語辞典	どういんごじてん		0	0	rhyming dictionary
+同韻語	どういんご		0	0	rhyming word; rhyme
+和薬	わやく		0	0	traditional Japanese medicine; Japanese folk medicine
+和約	わやく		0	0	peace settlement
+後ろ倒し;うしろ倒し	うしろだおし		0	0	postponement; moving back
+県立高校	けんりつこうこう		0	0	prefectural high school; public high school
+県立高等学校	けんりつこうとうがっこう		0	0	prefectural senior high school; public senior high school
+二因	にいん		0	0	two causes
+	レモンバーム;レモン・バーム		0	0	lemon balm (Melissa officinalis); sweet balm
+二世	にせ		0	0	two existences; the present and the future
+二世議員	にせいぎいん		0	0	second-generation Diet member; second-generation politician; Diet member who succeeded a parent
+礫土	れきど		0	0	gravelly soil
+列優先	れつゆうせん		0	0	column-major (e.g. vector)
+練習を積む	れんしゅうをつむ	5	0	0	to practice; to practise; to train; to drill
+萌え袖	もえそで		0	0	overly long sleeves
+後に引けない	あとにひけない	i	0	0	unable to back out; unable to withdraw; unable to stop; unable to compromise
+霊徳	れいとく		0	0	wondrous virtue; miraculous virtue
+	レアアース;レア・アース		0	0	rare-earth element
+鰱魚	れんぎょ;レンギョ		0	1	silver carp; bighead carp
+舌の根の乾かぬうち;舌の根の乾かぬ内	したのねのかわかぬうち		0	0	in the same breath; hardly had the words been said
+二十三夜	にじゅうさんや		0	0	23rd night of a lunar month (esp. 8th month)|moon-waiting party held on 23rd night of a lunar month
+和凧	わだこ		0	0	Japanese kite
+舌の根も乾かぬうち;舌の根も乾かぬ内	したのねもかわかぬうち		0	0	in the same breath; hardly had the words been said
+二十一代集	にじゅういちだいしゅう		0	0	Collections of the Twenty-One Eras; twenty-one collections of waka compiled by imperial command (early Heian to early Muromachi)
+２価イオン;二価イオン	にかイオン		0	0	divalent ion
+後転	こうてん		0	0	backward somersault; backward roll
+二八蕎麦	にはちそば		0	0	soba made with two parts wheat flour to eight parts buckwheat flour
+希少性	きしょうせい		0	0	scarcity; rarity
+完存	かんそん		0	0	existing in full; remaining completely
+肌を合わせる;肌を合せる	はだをあわせる	1	0	0	to sleep together (for a man and a woman); to bring one's bodies together (e.g. for warmth)
+褌祝い;褌祝;兵児祝	へこいわい;ふんどしいわい=褌祝い,褌祝;たふさぎいわい=褌祝い,褌祝		0	0	coming of age ceremony where boys get a new loincloth and girls a new underskirt
+レース大蜥蜴	レースおおとかげ;レースオオトカゲ		0	0	lace monitor (Varanus varius, species of carnivorous monitor lizard found in eastern Australia); lace goanna
+和人地	わじんち		0	0	Edo-period realm of the Japanese (as opposed to the Ainu) in southern Hokkaido
+練習台	れんしゅうだい		0	0	practice kit; practice board|practice partner; training partner
+霊威	れいい		0	0	mysterious power
+	レーサーパンツ;レーサー・パンツ		0	0	bike shorts; bicycling shorts; cycling shorts
+	レーパン		0	0	bike shorts; bicycling shorts; cycling shorts
+連合国最高司令官	れんごうこくさいこうしれいかん		0	0	Supreme Commander for the Allied Powers (in Japan); SCAP
+連合国最高司令官総司令部	れんごうこくさいこうしれいかんそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+連合国総司令部	れんごうこくそうしれいぶ		0	0	General Headquarters (office of the Supreme Commander of the Allied Powers); GHQ
+霊媒師	れいばいし		0	0	spiritualist; medium; necromancer
+礼儀知らず	れいぎしらず		0	0	rude; impolite; mannerless; snotty
+霊験あらたか	れいげんあらたか;れいけんあらたか		0	0	miraculous; wonder-working; magical
+連絡調整	れんらくちょうせい		0	0	liaison and coordination
+おな中;同中	おなちゅう		0	0	student at the same middle school; graduate of the same middle school
+列を成す;列をなす	れつをなす	5	0	0	to form a line; to queue up; to line up
+礼には及ばない	れいにはおよばない		0	0	it's nothing; don't mention it; no thanks necessary
+同一平面	どういつへいめん		0	0	same plane; same level|flush (with); even (with)
+同一平面上	どういつへいめんじょう		0	0	coplanar; in the same plane; flush; even (with)
+礼文草	れぶんそう;レブンソウ		0	1	Oxytropis megalantha (species of locoweed)
+礼を失する	れいをしっする	s	0	0	to be impolite; to be discourteous
+二年参り	にねんまいり		0	0	visiting a shrine on New Year's Eve and staying there until (or returning on) New Year's Day
+霊石	れいせき		0	0	miraculous stone; magical rock
+二戸建て;二戸建	にこだて		0	0	semi-detached house; double house
+完母	かんぼ		0	0	feeding an infant solely with breast milk (i.e. no formula)
+完全母乳	かんぜんぼにゅう		0	0	feeding an infant solely with breast milk (i.e. no formula)
+二親;ふた親	ふたおや;にしん=二親		0	0	both parents
+二従兄弟;二従姉妹;二従兄妹;二従姉弟	ふたいとこ		0	1	second cousin
+	レコメンド;リコメンド		0	0	recommending; recommendation
+後塵を拝する	こうじんをはいする	s	0	0	to be left in the dust (of); to be outdone (by)|to be subordinate (to); to play second fiddle (to); to take second billing (to)
+レジ打ち	レジうち		0	0	operating a cash register
+二等航海士	にとうこうかいし		0	0	second mate; second officer
+後舌	こうぜつ		0	0	rear part of the tongue
+完全寛解;完全緩解	かんぜんかんかい		0	0	complete remission
+二粒	ふたつぶ		0	0	two grains; two drops; two bead
+県域	けんいき		0	0	prefectural territory; prefectural area
+連星系	れんせいけい		0	0	binary system
+同母	どうぼ		0	0	same mother
+同父	どうふ		0	0	same father
+二酸化塩素	にさんかえんそ		0	0	chlorine dioxide
+和小物	わこもの		0	0	Japanese trinket
+練習会	れんしゅうかい		0	0	practice meeting; practice group
+二大	にだい		0	0	the big two...; two major...; two main...
+冷凍卵子	れいとうらんし		0	0	cryopreserved oocyte; frozen ovum
+冷凍卵	れいとうらん;れいとうたまご		0	0	frozen egg
+和婚	わこん		0	0	traditional Japanese wedding
+希;稀	き		0	0	dilute|rare
+連鎖地図	れんさちず		0	0	linkage map
+裂肉歯	れつにくし		0	0	carnassial; carnassial tooth
+連鎖解析	れんさかいせき		0	0	linkage analysis
+二度づけ;二度漬け;二度付け	にどづけ		0	0	double-dipping (a food item in sauce)
+レックリングハウゼン病	レックリングハウゼンびょう		0	0	von Recklinghausen's disease
+和文タイプライター	わぶんタイプライター		0	0	Japanese typewriter; typewriter that can type using Japanese characters
+連結送水管	れんけつそうすいかん		0	0	integrated hydrant system
+鎌尾根	かまおね		0	0	arête; sharp ridge
+	レポートライン;レポート・ライン		0	0	reporting line (business management)
+	レスベラトロール;レスベラトロル		0	0	resveratrol
+連環	れんかん		0	0	links; chain; shackle; linking
+連邦法	れんぽうほう		0	0	federal law; federal legislation
+きめ細かい;木目細かい;肌理細かい	きめこまかい	i	0	0	smooth|meticulous; painstaking; detailed
+霊名	れいめい		0	0	Christian name; baptismal name
+冷暖自知	れいだんじち		0	0	spiritual enlightenment only comes through personal experience
+礼儀正しさ	れいぎただしさ		0	0	politeness; courtesy
+二年氷	にねんごおり		0	0	second-year ice
+	レンジアップ;レンジ・アップ		0	0	microwaving
+同業他社	どうぎょうたしゃ		0	0	other companies in the same business; rival firms
+完全完売	かんぜんかんばい		0	0	everything must go (e.g. in a sale)
+完完	かんかん		0	0	confirmed as completed|everything must go (e.g. in a sale)
+練度	れんど		0	0	skill; proficiency; experience; dexterity
+県農業試験場	けんのうぎょうしけんじょう		0	0	prefectural agriculture experimental station
+レストラン街	レストランがい		0	0	food mall; restaurant area (of a department store, airport, etc.); restaurant floor
+後世	ごせ		0	0	the next world; afterlife; life after death
+二代目	にだいめ		0	0	second generation; second; junior
+劣位	れつい		0	0	inferior position; inferior situation; disadvantage; subordination
+後処理	あとしょり;こうしょり		0	0	after-treatment; post-treatment; post-processing; dealing with the aftermath
+後療法	あとりょうほう;こうりょうほう		0	0	aftercare; after-treatment
+二次災害	にじさいがい		0	0	secondary disaster
+同生	どうせい		0	0	sibling
+希望の星	きぼうのほし		0	0	ray of light; ray of hope; promising talent
+希望の光	きぼうのひかり		0	0	ray of hope; glimmer of hope
+舌がもつれる;舌が縺れる	したがもつれる	1	0	0	to speak unclearly; to speak inarticulately; to pronounce poorly; to slur one's words
+二天一流	にてんいちりゅう		0	0	style of classical Japanese swordsmanship involving use of two swords
+舌の根	したのね		0	0	base of the tongue; root of the tongue
+	レアケース;レア・ケース		0	0	rare case
+	レアリスム		0	0	realism
+	レッジェーロ		0	0	leggiero
+連取	れんしゅ		0	0	scoring in succession (points, sets, etc.)
+後半国会	こうはんこっかい		0	0	remainder of the Diet session after the creation of the budget
+同属	どうぞく		0	0	same sort; same kind; same genus; homologous
+劣決定系	れつけっていけい		0	0	underdetermined system
+舌触りがいい	したざわりがいい	i	0	0	soft and pleasant on the tongue
+レース鳩	レースはと		0	0	racing pigeon; homing pigeon
+連泊	れんぱく		0	0	staying for two or more nights in a row (e.g. at a hotel)
+霊璽簿	れいじぼ		0	0	list of names of the dead|Book of Souls (in the Yasukuni Shrine)
+	レギュ		0	0	regulator
+レビー小体型認知症	レビーしょうたいがたにんちしょう		0	0	dementia with Lewy bodies; DLB; Lewy body dementia; LBD
+後房	こうぼう		0	0	deutomerite; posterior sac; posterior chamber|women's quarters at the rear of a house
+	レベリング		0	0	leveling; levelling
+連装砲	れんそうほう		0	0	mounting for two or more guns (e.g. naval turret, tank)
+鎌倉	かまくら		3	0	Kamakura (city)
+	レストアベース;レストア・ベース		0	0	as-is item; fixer-upper; item suitable for restoration
+掌の玉	たなごころのたま		0	0	apple of one's eye
+同所性	どうしょせい		0	0	sympatry
+同人サークル	どうじんサークル		0	0	fan club; hobbyist club; amateur association; doujin circle
+同人ゲーム	どうじんゲーム		0	0	videogame software produced by hobbyists; fangame; doujin game
+同人ソフト	どうじんソフト		0	0	videogame software produced by hobbyists; fangame
+二入四行論	ににゅうしぎょうろん		0	0	Treatise on the Two Entrances and Four Practices
+肌断食	はだだんじき		0	0	not using makeup to allow one's skin to heal
+同圧線	どうあつせん		0	0	isobar; isopiestic line
+同重体	どうじゅうたい		0	0	isobar
+レバノン杉	レバノンすぎ;レバノンスギ		0	0	Lebanon cedar (Cedrus libani); cedar of Lebanon; Turkish cedar; Taurus cedar
+希少金属	きしょうきんぞく		0	0	rare metal; minor metal
+同心円状	どうしんえんじょう		0	0	concentric
+	レスポンシブウェブデザイン;リスポンシブウェブデザイン;レスポンシブ・ウェブ・デザイン;リスポンシブ・ウェブ・デザイン		0	0	responsive web design; RWD
+	レスポンシブ;リスポンシブ		0	0	responsive
+恋活	こいかつ;れんかつ		0	0	looking for love; searching for a lover
+恋愛活動	れんあいかつどう		0	0	looking for love; searching for a lover
+二段階右折	にだんかいうせつ		0	0	hook turn
+	レディット		0	0	Reddit
+完熟堆肥	かんじゅくたいひ		0	0	fully matured compost
+	レジェロ		0	0	leggero; leggiero; legg.
+後代検定	こうだいけんてい		0	0	progeny test
+二十面体	にじゅうめんたい		0	0	icosahedron
+冷菜	れいさい		0	0	cold vegetable hors d'oeuvres in Chinese cuisine
+霊祭	れいさい		0	0	ceremony honouring the spirits of ancestors (esp. the Bon festival)
+二三日	にさんにち		0	0	two or three days
+連作障害	れんさくしょうがい		0	0	repeated cultivation damage (same crop, same soil); continuous cropping hazard; replant failure
+同クラ	おなクラ;どうクラ		0	0	same class (at school)
+肌かき器	はだかきき		0	0	strigil
+二項演算	にこうえんざん		0	0	binary operation; dyadic operation
+レジ係	レジがかり		0	0	cashier
+	レジデント		0	0	resident (medical)
+	レトロゲーム;レトロ・ゲーム		0	0	retro game; retrogame; classic game; old-style video game
+	レゲー		0	0	retro game; retrogame; classic game; old-style video game
+	レトロゲー;レトロゲ		0	0	retro game; retrogame; classic game; old-style video game
+	レアルポリティーク;レアルポリティク;レアルポリティック		0	0	realpolitik
+ふんどし一丁;褌一丁	ふんどしいっちょう		0	0	(wearing) a loincloth alone; nothing but a loincloth
+後泊	こうはく;あとはく		0	0	staying an extra night (e.g. after attending an event)
+完コピ	かんコピ		0	0	perfect imitation (of a song, dance routine, etc., usu. by an amateur)
+	レクリエーションゲーム;レクリエーション・ゲーム		0	0	organized games and activities for groups of children, old people, etc.
+列植	れっしょく		0	0	planting in a row (trees, flowers, etc.)
+後発開発途上国	こうはつかいはつとじょうこく		0	0	least developed country; LDC
+	レイライン;レイ・ライン		0	0	ley line
+	レープクーヘン		0	0	lebkuchen; pfefferkuchen; German Christmas treat that resembles ginger bread
+同値類	どうちるい		0	0	equivalence class
+二度見	にどみ		0	0	double take (esp. out of surprise)
+連合関係	れんごうかんけい		0	0	associative relationship; federated relationship|paradigmatic relation
+	レギオン		0	0	legion
+二元性	にげんせい		0	0	duality; dualism
+二月病	にがつびょう		0	0	blues experienced by man who did not receive Valentine's day chocolate
+二重盲検試験	にじゅうもうけんしけん		0	0	double blind test; double blind trial
+完全武装	かんぜんぶそう		0	0	fully armed; armed to the teeth
+萌車	もえしゃ		0	0	car decorated with (female) anime characters
+歴史地理学	れきしちりがく		0	0	historical geography
+二次利用	にじりよう		0	0	secondary use; reuse
+零集合	れいしゅうごう		0	0	null set; set of measure zero
+	レトロニム		0	0	retronym
+二等星;２等星	にとうせい		0	0	second magnitude star
+餌やり;餌遣り;エサ遣り	えさやり=餌やり,餌遣り;エサやり=エサ遣り		0	0	feeding (animals); provisioning
+萌動	ほうどう		0	0	sprouting; budding
+同ポジ	どうポジ		0	0	shots taken with camera in the same position
+県大会	けんたいかい		0	0	prefectural tournament
+	レンベルガー		0	0	Lemberger (wine grape variety)
+列車電話	れっしゃでんわ		0	0	train telephone; railway radiotelephone
+二遊間	にゆうかん		0	0	between short and second; middle
+	レフォスコ		0	0	Refosco (wine grape variety)
+	レフォシュク		0	0	Refošk (wine grape variety)
+霊きゅう自動車;霊柩自動車	れいきゅうじどうしゃ		0	0	hearse
+二気	にき		0	0	two forces (of yin and yang)
+後備役	こうびえき		0	0	service in the second reserve; military reserve force comprised of ex-servicemen
+二盃口	リャンペーコー		0	0	winning hand composed of two sets of two identical chows plus a pair
+後光効果	ごこうこうか		0	0	halo effect
+二体問題	にたいもんだい		0	0	two-body problem
+	レボドパ		0	0	levodopa; L-DOPA
+	レスターシャーレッド;レスターシャー・レッド		0	0	red Leicester (cheese); red Leicestershire
+	レバレッジドバイアウト;レバレッジド・バイアウト		0	0	leveraged buyout; LBO
+	レッドアイ;レッド・アイ		0	0	red eye (cocktail)
+鎌倉の戦い	かまくらのたたかい		0	0	Battle of Kamakura (Genkō War, 1333); Siege of Kamakura
+レイノルズ数	レイノルズすう		0	0	Reynolds number
+レイリー数;レーリー数	レイリーすう=レイリー数;レーリーすう=レーリー数		0	0	Rayleigh number
+後出しジャンケン;後出しじゃんけん	あとだしジャンケン=後出しジャンケン;あとだしじゃんけん=後出しじゃんけん		0	0	waiting to see one's opponent's move; playing a waiting game
+連装	れんそう		0	0	coaxial mounting; multiple mounting
+	レウ		0	0	leu (currency of Rumania and Moldova)
+連鎖律	れんさりつ		0	0	chain rule
+和鋼	わこう		0	0	traditional Japanese steel (e.g. used in swords)
+	レディースデー;レディース・デー		0	0	ladies' day; promotional scheme where women are offered discounts on certain days (e.g. at cinemas)
+二分探索	にぶんたんさく		0	0	binary search
+二分探索木	にぶんたんさくぎ		0	0	binary search tree
+連結成分	れんけつせいぶん		0	0	connected component
+県紙	けんし		0	0	dominant local newspaper in the prefecture
+同通	どうつう		0	0	simultaneous interpretation
+	レッドカレー;レッド・カレー		0	0	(Thai) red curry
+	レイキャビク;レイキャヴィーク;レイキャヴィク;レイキャビーク		0	0	Reykjavik (Iceland)
+	レッドカーペット;レッド・カーペット		0	0	red carpet
+二兎を追う	にとをおう	5	0	0	to chase after two hares; to try and do two things at the same time
+	レプトスピラ		0	0	leptospire; leptospira
+後根	こうこん		0	0	dorsal root; posterior root
+二人は伴侶、三人は仲間割れ;二人は伴侶三人は仲間割れ	ふたりははんりょさんにんはなかまわれ		0	0	two is a company, three is a crowd; one companion is better than two
+和温療法	わおんりょうほう		0	0	waon therapy; soothing warmth therapy
+二鍋頭	アルコード		0	0	erguotou; er guo tou; Chinese white liquor
+劣後ローン	れつごローン		0	0	subordinated loan
+希望の党	きぼうのとう		0	0	Kibō no Tō (Japanese political party); Party of Hope
+和製漢語	わせいかんご		0	0	Japanese word constructed from Sino-Japanese elements; wasei kango
+	レストレーション		0	0	restoration
+二等兵曹	にとうへいそう		0	0	petty officer (IJN, RN); petty officer second class (USN)
+県民性	けんみんせい		0	0	character traits of the people of a prefecture
+同庁	どうちょう		0	0	the same agency; the same office
+後番組	あとばんぐみ		0	0	successor (TV) program; follow-on program
+	レッドライン;レッド・ライン		0	0	red line; line in the sand|red line (ice hockey); center line; centre line
+二酸化炭素吸収源	にさんかたんそきゅうしゅうげん		0	0	carbon sink; carbon dioxide sink; CO2 sink
+蓮座	れんざ		0	0	lotus seat (under Buddhist statues); lotus base
+蓮華台	れんげだい		0	0	lotus seat (under Buddhist statues); lotus base
+錦玉子;錦卵;二色卵;二色玉子	にしきたまご		0	0	silk brocade eggs; nishiki tamago; sweet steamed layered egg cake
+県央	けんおう		0	0	centre of a prefecture; heart of a prefecture
+わ行;ワ行;和行	わぎょう=わ行,和行;ワぎょう=ワ行		0	0	the "wa" column of the Japanese syllabary table (wa, wi, we, wo)
+二重構造	にじゅうこうぞう		0	0	dual structure; double structure
+後席	こうせき		0	0	back seat; rear seat
+後になる	あとになる	5	0	0	to become late; to fall behind; to lag; to pass (of time)
+同化政策	どうかせいさく		0	0	assimilation policy
+湧かす;涌かす	わかす	5	0	0	to breed (e.g. maggots); to let breed
+	レアリティ;レアリティー		0	0	rarity (esp. of collectables, trading cards, etc.)
+冷延鋼板	れいえんこうはん		0	0	cold-rolled steel sheet
+県鳥	けんちょう		0	0	prefectural bird
+後庭	こうてい		0	0	rear garden; back garden; backyard|inner palace
+連符	れんぷ		0	0	tuplet (e.g. triplet)
+県土	けんど		0	0	prefectural land; prefectural territory
+劣後	れつご		0	0	subordination
+冷水塔	れいすいとう		0	0	cooling tower
+冷却塔	れいきゃくとう		0	0	cooling tower
+後継機	こうけいき		0	0	successor machine; later model
+希少糖;稀少糖	きしょうとう		0	0	rare sugar
+	レアシュガー;レア・シュガー		0	0	rare sugar
+二礼二拍手一礼	にれいにはくしゅいちれい		0	0	two bows, two claps, and a third bow (standard form of worshiping at a shrine)
+二礼二拍一礼	にれいにはくいちれい		0	0	two bows, two claps, and a third bow (standard form of worshiping at a shrine)
+２５;二十五	にじゅうご		0	0	twenty-five|1am
+和洋室	わようしつ		0	0	hotel room with both Western and Japanese elements (usu. with Western-style beds and a separate tatami-floored living area)
+二人静	ふたりしずか;フタリシズカ		0	0	Chloranthus serratus (species of flowering plant)
+希少部位	きしょうぶい		0	0	exclusive cut (of meat); rare cut
+同房者	どうぼうしゃ		0	0	cellmate
+二級建築士	にきゅうけんちくし		0	0	registered architect with a second-class license
+二足のわらじを履く;二足の草鞋を履く;二足のわらじをはく;二足の草鞋をはく	にそくのわらじをはく		0	0	to be engaged in two trades at the same time; to have two irons in the fire
+舌鋒鋭い	ぜっぽうするどい	i	0	0	sharp (tongue, criticism, etc.); cutting; scathing
+後座砲	こうざほう		0	0	cannon containing a recoil system
+連勤	れんきん		0	0	working consecutive days (without a holiday)
+完了メール	かんりょうメール		0	0	confirmation e-mail (at completion of a reservation, order, etc.)
+レーダー照射	レーダーしょうしゃ		0	0	radar irradiation
+	レースゲーム;レース・ゲーム		0	0	racing (video) game
+二世帯住宅	にせたいじゅうたく		0	0	two-family house; house for a two-generation family
+連勝単式	れんしょうたんしき		0	0	perfecta (bet); exacta; straight forecast
+連単	れんたん		0	0	perfecta (bet); exacta; straight forecast
+連複	れんぷく		0	0	quinella (bet); dual forecast; reverse forecast
+希少動物	きしょうどうぶつ		0	0	rare animal
+	レイプドラッグ;レイプ・ドラッグ		0	0	date rape drug
+同日着	どうじつちゃく		0	0	same-day arrival
+二要素認証	にようそにんしょう		0	0	two-factor authentication
+２段階認証;二段階認証	にだんかいにんしょう		0	0	two-factor authentication
+レア物	レアもの		0	0	rare item (vintage, by a famous designer, etc.); rarity
+和み	なごみ		0	0	feeling of calmness and relaxation
+ふんどしを締めてかかる;褌を締めてかかる	ふんどしをしめてかかる	5	0	0	to roll up one's sleeves and get to work; to buckle down
+完成予想図	かんせいよそうず		0	0	conceptional drawing (of a building) at completion
+二間続き;２間続き	ふたまつづき		0	0	two adjoining rooms (connected by a sliding door)
+連邦直轄地	れんぽうちょっかつち		0	0	federal district (e.g. in India)
+連邦直轄領	れんぽうちょっかつりょう		0	0	union territory (e.g. in India); federal territory
+連邦管区	れんぽうかんく		0	0	federal district (esp. in Russia)
+連邦市	れんぽうし		0	0	federal city (e.g. Moscow and St Petersburg in Russia)
+	レンタ		0	0	rent-a-; rental
+後壁	こうへき		0	0	posterior wall
+和モダン	わモダン		0	0	modern Japanese (design or architecture); traditionally Japanese (design) in a modern form
+後方互換	こうほうごかん		0	0	backward compatible; downward compatible
+完全菜食主義者	かんぜんさいしょくしゅぎしゃ		0	0	vegan
+完全菜食	かんぜんさいしょく		0	0	vegan diet; plant-based diet
+	レディースインナー;レディース・インナー		0	0	women's undergarments
+後方互換性	こうほうごかんせい		0	0	backward compatibility; downward compatibility
+完全歩合制	かんぜんぶあいせい		0	0	commission-only remuneration (e.g. from sales)
+同性パートナー	どうせいパートナー		0	0	same-sex partner
+同性パートナーシップ	どうせいパートナーシップ		0	0	same-sex partnership
+後頭神経痛	こうとうしんけいつう		0	0	occipital neuralgia
+二穴同時挿入	にけつどうじそうにゅう		0	0	double penetration
+二穴	にけつ		0	0	two holes|toilet with separate chambers for urine and faeces
+レンズ付きフィルム;レンズ付フィルム	レンズつきフィルム		0	0	disposable camera; single-use camera; film with camera lens
+二人して	ふたりして		0	0	together (of two people); both (of you, them, etc.)
+令和	れいわ		3	0	Reiwa era (May 1, 2019-)
+二次的著作物	にじてきちょさくぶつ		0	0	derivative work
+令和フィーバー	れいわフィーバー		0	0	Reiwa fever; elated national mood around the start of the Reiwa era
+和露辞典	わろじてん		0	0	Japanese-Russian dictionary
+レスキュー車	レスキューしゃ		0	0	rescue truck; heavy rescue vehicle
+	レンタルオフィス;レンタル・オフィス		0	0	serviced office space for rent
+同系語	どうけいご		0	0	cognate language
+恋愛ドラマ	れんあいドラマ		0	0	romantic TV series; romance TV show
+肌に合う	はだにあう	5	0	0	to suit one's skin (of cosmetics); to agree with one's skin|to be compatible; to get along well; to be to one's liking
+	レシピサイト;レシピ・サイト		0	0	recipe site; recipe website
+	レイパー		0	0	rapist
+	レディーボーイ;レディー・ボーイ		0	0	ladyboy; lady boy; transvestite or male-to-female transexual in Thailand
+	レーゼドラマ		0	0	closet drama
+二重発行	にじゅうはっこう		0	0	issuing (the same receipt) twice; issuing duplicate (receipts)
+和洋合奏	わようがっそう		0	0	wayō gassō; mixed orchestra using Japanese and Western instruments
+後になって	あとになって;のちになって		0	0	afterwards; at a later time; later on; after some time
+二地域居住	にちいききょじゅう		0	0	dual residence (in both the city and country)
+和字間隔	わじかんかく		0	0	full-width space
+同性カップル	どうせいカップル		0	0	same-sex couple
+	レオナルドダヴィンチ;レオナルド・ダ・ヴィンチ		0	0	Leonardo da Vinci (1452-1519)
+同時通訳者	どうじつうやくしゃ		0	0	simultaneous interpreter
+２０００円札;二千円札;２千円札	にせんえんさつ		0	0	2,000 yen bill
+２０００円券;二千円券	にせんえんけん		0	0	2,000 yen bill
+後遺障害	こういしょうがい		0	0	physical impediment (e.g. after an accident); residual difficulty; residual disorder
+鎌風	かまかぜ		0	0	cut in the skin caused by a vacuum formed by a whirlwind|sudden windstorm; gale
+恋愛感情	れんあいかんじょう		0	0	amorous feelings; feeling of being in love
+和裁士	わさいし		0	0	kimono maker; kimono tailor
+連絡事務所	れんらくじむしょ		0	0	de-facto embassy; liaison office
+連絡事務局	れんらくじむきょく		0	0	de-facto embassy; liaison office
+恋愛下手;恋愛ベタ;恋愛べた	れんあいべた=恋愛下手,恋愛ベタ;れんあいベタ=恋愛べた		0	0	bad at romance; awkward in relationships
+後部席	こうぶせき		0	0	back seat (of a car); rear seat
+県外人	けんがいじん		0	0	person from outside the prefecture; people from other prefectures
+二藍	ふたあい		0	0	deep purple; reddish indigo
+同族嫌悪;同属嫌悪	どうぞくけんお		0	0	disliking people similar to oneself
+完全五度	かんぜんごど		0	0	perfect fifth
+完全四度	かんぜんよんど;かんぜんよど		0	0	perfect fourth
+冷水機;冷水器	れいすいき		0	0	water cooler; water dispenser
+れいわ新選組	れいわしんせんぐみ		0	0	Reiwa Shinsengumi (political party)
+同時多発テロ	どうじたはつテロ		0	0	simultaneous terrorist attacks (esp. the Sep. 11 attacks); synchronized terrorist attacks
+	レグ;レッグ		0	0	leg|leg (of a race, competition, etc.)
+例句	れいく		0	0	haiku given as an example
+同担	どうたん		0	0	someone who supports the same member (of an idol group, etc.) as oneself
+後々;後後	のちのち		0	0	future; distant future
+二つ結び	ふたつむすび		0	0	pigtails; bunches; two ponytails; angel wings
+	レオ;リーオウ		0	0	Leo (constellation); the Lion
+邌る	ねる	5	0	0	to walk in procession; to parade; to march
+二季	にき		0	0	two seasons|Bon and year-end festivals
+礼ははずむ;礼は弾む	れいははずむ	5	0	0	to make it worth somebody's while; to make something worthwhile
+二黄卵	におうらん		0	0	double-yolk egg; double-yolked egg
+連続体力学	れんぞくたいりきがく		0	0	continuum mechanics
+二枚肩	にまいがた		0	0	carrying a palanquin as a pair; palanquin carried by two people
+萌え出す;萌えだす;萌出す	もえだす	5	0	0	to bud; to sprout
+例のごとく;例の如く	れいのごとく		0	0	as always; as usual
+頌徳碑	しょうとくひ		0	0	monument (commemorating a virtuous deed)
+県議会議員	けんぎかいぎいん		0	0	prefectural assembly member
+県会議員	けんかいぎいん		0	0	prefectural assembly member
+	レンチン;レンちん		0	0	warming up (food) in a microwave
+後ろ側;後側	うしろがわ		0	0	back side; back end; posterior; rear
+同意能力	どういのうりょく		0	0	capacity to consent
+二五進法;二・五進法	にごしんほう		0	0	bi-quinary system
+二分心	にぶんしん		0	0	bicameral mind (psychology); bicameralism
+二正面作戦	にしょうめんさくせん		0	0	two-front war
+掌蹠膿疱症	しょうせきのうほうしょう		0	0	palmoplantar pustulosis
+冷食	れいしょく		0	0	frozen food|eating raw food|Chinese tradition of consuming only cold food on the 105th day after the winter solstice; 105th day after the winter solstice
+後来	こうらい		0	0	after this; from now on; henceforth; henceforward
+肌感覚	はだかんかく		0	0	feeling on the skin; skin sensation
+連警	れんけい		0	0	federal police (US, Brazil, Australia, etc.)
+恋愛体質	れんあいたいしつ		0	0	predisposition for love
+和弓	わきゅう		0	0	yumi; Japanese-style bow|Japanese-style archery
+二つとない;二つと無い	ふたつとない	i	0	0	unique; peerless; invaluable; priceless
+	レキシカル		0	0	lexical
+掌大	しょうだい		0	0	small; tiny; size of a palm
+レア品	レアひん		0	0	rare article; rare item
+	レ		0	0	real (Brazilian currency)
+連接都市	れんせつとし		0	0	conurbation
+連字	れんじ		0	0	logotype (printing)|kanji compound
+同害報復	どうがいほうふく		0	0	(principle of) an eye for an eye and a tooth for a tooth; lex talionis; equal retaliation
+霊示	れいじ		0	0	revelation (by God, spirits, etc.)
+完全微分	かんぜんびぶん		0	0	exact differential
+隷	れい		0	0	clerical script (ancient, highly angular style of kanji)
+礫石器	れきせっき		0	0	chopping tool; chopping stoneware
+礫器	れっき;れきき		0	0	chopping tool; chopping stoneware
+連帯経済	れんたいけいざい		0	0	solidarity economy
+後ろカゴ;後ろかご;後ろ籠;後ろ篭	うしろカゴ=後ろカゴ;うしろかご=後ろかご,後ろ籠,後ろ篭		0	0	rear basket (e.g. on a bicycle)
+冊封体制;册封体制	さくほうたいせい;さっぽうたいせい		0	0	tributary system (of Imperial China)
+２型糖尿病;二型糖尿病;ＩＩ型糖尿病	にがたとうにょうびょう		0	0	type 2 diabetes; adult-onset diabetes
+二等海佐;２等海佐	にとうかいさ		0	0	commander (JMSDF)
+二等空士;２等空士	にとうくうし		0	0	airman third class (JASDF)
+二等空曹;２等空曹	にとうくうそう		0	0	technical sergeant (JASDF)
+	レジスタントスターチ;レジスタント・スターチ		0	0	resistant starch
+	レジスタントプロテイン;レジスタント・プロテイン		0	0	protease-resistant protein; PrP
+同時主義	どうじしゅぎ		0	0	simultanism
+二等陸佐;２等陸佐	にとうりくさ		0	0	lieutenant colonel (JGSDF)
+二等陸士;２等陸士	にとうりくし		0	0	private (JGSDF); private second class
+二等陸尉;２等陸尉	にとうりくい		0	0	first lieutenant (JGSDF)
+二等陸曹;２等陸曹	にとうりくそう		0	0	sergeant first class (JGSDF)
+同作	どうさく		0	0	work by the same author (artist, etc.)|work in the same style; same way of making
+連木	れんぎ		0	0	wooden pestle
+連木で腹を切る	れんぎではらをきる	5	0	0	to do something impossible; to disembowel oneself with a pestle
+２６;二十六	にじゅうろく		0	0	twenty-six|2am
+練炭自殺	れんたんじさつ		0	0	charcoal-burning suicide
+同形異音語	どうけいいおんご		0	0	heteronym
+２液;二液	にえき		0	0	two-part; two-component
+後加工	あとかこう		0	0	post-processing (a (partially) finished product); after-processing; modification; machining
+和泉	いずみ		0	0	Izumi (former province located in the southwest of present-day Osaka Prefecture)
+和歌山	わかやま		0	0	Wakayama (city, prefecture)
+	レディースコミック;レディース・コミック		0	0	manga aimed at women (romance, marriage, etc.); women's comic
+	レディコミ		0	0	pornographic manga aimed at women
+二筑	にちく		0	0	Nichiku (the two former provinces of Chikuzen and Chikugo)
+二肥	にひ		0	0	Nihi (the two former provinces of Hizen and Higo)
+二豊	にほう		0	0	Nihō (the two former provinces of Buzen and Bungo)
+霊草	れいそう		0	0	miracle herb; sacred herb; herb with mysterious powers
+歴史的背景	れきしてきはいけい		0	0	historical context; historical background
+連通	れんつう		0	0	communication; connection; joining together
+連通管	れんつうかん		0	0	communicating vessels
+二連球;２連球	にれんきゅう		0	0	bulb with reservoir; double balloon
+	レズギンカ		0	0	Lezginka (Caucasian folk dance); Lezghinka
+冷感	れいかん		0	0	cold feeling; psychroesthesia
+完泳	かんえい		0	0	completion of a swim; swimming the whole distance
+連絡を入れる	れんらくをいれる	1	0	0	to contact; to get in touch with; to check in (with)
+	レーシー		0	0	lacy
+	レーシー		0	0	sporty (car, design, feel, etc.); racing-style; designed for racing
+練習あるのみ	れんしゅうあるのみ		0	0	practice, practice, practice; (only) practice makes perfect
+	レプレゼンタティブ;リプレゼンタティブ		0	0	representative
+	レジティマシー		0	0	legitimacy; lawfulness; legality
+歴史以前	れきしいぜん		0	0	prehistoric
+例にとる;例に取る	れいにとる	5	0	0	to use as an example; to take as an illustration; to draw a parallel
+冷しゃぶ	れいしゃぶ		0	0	rei-shabu; cold shabu-shabu; shabu-shabu where the meat is cooled before dipped in sauce
+	レイトショー;レイト・ショー		0	0	late-night screening (at a movie theatre)
+霊視	れいし		0	0	clairvoyance
+冷製スープ	れいせいスープ		0	0	cold soup
+県南	けんなん		0	0	southern part of a prefecture
+冷房病	れいぼうびょう		0	0	adverse health effects supposedly caused by air conditioning; air-conditioning sickness
+列氏温度	れっしおんど		0	0	Réaumur temperature scale; degrees Réaumur
+列氏	れっし		0	0	Réaumur temperature scale; degrees Réaumur
+完璧主義者	かんぺきしゅぎしゃ		0	0	perfectionist
+同符号	どうふごう		0	0	(of) matching sign; (having a) matching sign
+２度刷り;二度刷り	にどずり		0	0	double bump (printing the same colour twice); double hit
+後文	こうぶん		0	0	following sentence; succeeding sentence
+後進性	こうしんせい		0	0	backwardness; underdevelopment
+令書	れいしょ		0	0	warrant; writ
+後先になる	あとさきになる	5	0	0	to be inverted (of the order of something); to be reversed; to get mixed up; to become back to front
+令達	れいたつ		0	0	delivering an order; delivered order
+	レディーキラー;レディキラー;レディー・キラー;レディ・キラー		0	0	ladykiller
+同意殺人	どういさつじん		0	0	consensual homicide
+	レ		0	0	check mark; tick mark
+レソト王国	レソトおうこく		0	0	Kingdom of Lesotho
+レバノン共和国	レバノンきょうわこく		0	0	Lebanese Republic
+歴史に残る	れきしにのこる	5	0	0	to go down in history; to be recorded in the history books
+後注	こうちゅう		0	0	endnote
+	レヴュー;レビュー		0	0	revue
+連邦最高裁判事	れんぽうさいこうさいはんじ		0	0	(Associate) Justice of the Supreme Court of the United States
+和煦	わく		0	0	warmth of the spring sun
+和式トイレ	わしきトイレ		0	0	Japanese-style squat toilet
+連動装置	れんどうそうち		0	0	interlock; interlocking device
+和伊	わい		0	0	Japanese-Italian
+完成形	かんせいけい		0	0	final form
+連続運転	れんぞくうんてん		0	0	continuous operation (of a machine, etc.); continuous running
+	レッツ		0	0	let's; let's do
+二番底	にばんぞこ		0	0	double dip; double-dip recession; second bottom; double bottom
+後の先	ごのせん		0	0	counterattack; striking one's opponent immediately after defending an incoming attack
+完全互換	かんぜんごかん		0	0	fully compatible
+連続起業家	れんぞくきぎょうか		0	0	serial entrepreneur
+二次ハラスメント	にじハラスメント		0	0	being victimized after reporting sexual or other harassment
+二酸化炭素固定	にさんかたんそこてい		0	0	carbon dioxide fixation
+	レモンサワー;レモン・サワー		0	0	lemon sour (cocktail)
+和事	わごと		0	0	wagoto; love scene; style of acting for love stories
+	レーガニズム		0	0	Reaganism
+後刷り	あとずり		0	0	additional printing (e.g. of a non-CMYK ink) after the main print
+二重苦	にじゅうく		0	0	double torture; double pain; double hardship; double whammy
+	レベチ		0	0	being in another league; being on a totally different level
+	レンチキュラー;レンティキュラー		0	0	lenticular|lenticular print
+肌を重ねる	はだをかさねる	1	0	0	to sleep together (e.g. man and a woman); to lie with each other
+連絡運輸	れんらくうんゆ		0	0	joint carriage; through-ticketing; transportation of passengers or freight handled by two or more companies via an arrangement
+希死念慮	きしねんりょ		0	0	suicidal ideation; suicidal thoughts
+	レース		0	0	lace
+	レース		0	0	lathe
+同位者	どういしゃ		0	0	person of the same rank or position
+	レムデシビル		0	0	remdesivir
+漣々;漣漣	れんれん		0	0	flowing endlessly (of tears); rippling (of water)
+連々;連連	れんれん		0	0	continuous; unbroken; uninterrupted
+同一労働同一賃金	どういつろうどうどういつちんぎん		0	0	(principle of) equal pay for equal work
+	レンピラ		0	0	lempira (Honduran currency)
+２つ星;二つ星;二ツ星	ふたつぼし		0	0	two stars (rating)
+萌芽更新	ほうがこうしん;ぼうがこうしん		0	0	coppicing; coppice regeneration

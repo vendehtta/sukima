@@ -1,0 +1,932 @@
+些と;少と	ちっと;ちと		0	1	a little bit|a little while
+些とも	ちっとも		5	1	(not) at all; (not) a bit; (not) in the least; (not) in the slightest
+袱紗;帛紗;服紗	ふくさ		0	0	small silk wrapper; small cloth for wiping tea utensils; crepe wrapper
+Λ;λ	ラムダ		0	0	lambda
+愛	あい		7	0	love; affection; care|attachment; craving; desire|agape|Ireland
+愛しい	いとしい	i	6	0	lovely; dear; beloved; darling|pitiable; pitiful
+愛し子;愛子;いとし子	いとしご;まなご=愛子		0	0	beloved child; dear child
+愛すべき	あいすべき		0	0	lovable
+愛する	あいする	s	7	0	to love
+愛でる;賞でる	めでる	1	0	0	to love; to cherish|to admire; to appreciate
+愛に飢える	あいにうえる	1	0	0	to hunger for love; to starve for love
+愛の結晶	あいのけっしょう		0	0	fruit of love; children
+愛らしい	あいらしい	i	1	0	pretty; charming; lovely; adorable
+愛育	あいいく		1	0	tender nurture
+愛飲	あいいん		0	0	drinking habitually; being fond of (a drink)
+愛液	あいえき		0	0	genital secretions; sexual fluids|semen; cum
+愛煙家	あいえんか		1	0	heavy smoker; habitual smoker; person who loves smoking; tobacco lover
+愛楽	あいぎょう		0	0	seeking after (Buddhist teachings, etc.); wanting; desiring
+愛玩;愛がん;愛翫	あいがん		0	0	caring for (esp. a pet or a small object); cherishing; being fond of; prizing
+愛郷	あいきょう		0	0	love for one's hometown
+愛郷心	あいきょうしん		0	0	love of one's hometown
+愛吟	あいぎん		0	0	favourite poem or song; favorite poem or song|lover of poetry and song
+愛嬌;愛敬;愛きょう	あいきょう;あいぎょう=愛嬌,愛敬		3	0	charm; attractiveness; amiability; winsomeness|courtesy; ingratiating behaviour|entertainment; amusement; fun
+愛犬	あいけん		4	0	pet dog; beloved dog|love of dogs; fondness for dogs
+愛犬家	あいけんか		0	0	dog lover; person who loves dogs
+愛顧	あいこ		0	0	patronage; favour; favor
+愛護	あいご		4	0	protection; tender care
+愛好	あいこう		5	0	love; adoration
+愛好家	あいこうか		0	0	enthusiast; fan; lover; devotee
+愛好者	あいこうしゃ		0	0	enthusiast; fan; lover; devotee
+愛国	あいこく		5	0	love of (one's) country; patriotism
+愛国者	あいこくしゃ		0	0	patriot
+愛国主義	あいこくしゅぎ		0	0	nationalism; patriotism
+愛国心	あいこくしん		0	0	patriotic feelings; patriotism
+愛妻	あいさい		1	0	beloved wife
+愛児	あいじ		0	0	beloved child
+愛執	あいしゅう		0	0	attachment; covetous affection
+愛車	あいしゃ		1	0	(one's) beloved car (or motorcycle, bicycle, etc.); (one's) wheels
+愛書	あいしょ		1	0	great love of books|favorite book (favourite)
+愛唱	あいしょう		1	0	loving to sing (a song); singing with great fondness
+愛唱歌	あいしょうか		0	0	song one likes to sing; (one's) favourite song
+愛唱曲	あいしょうきょく		0	0	favourite song; favorite song
+愛妾	あいしょう		0	0	beloved concubine; favourite concubine (e.g. of the shogun)
+愛称	あいしょう		5	0	pet name; nickname; name used to indicate affection, intimacy, informality, etc.
+愛情	あいじょう		7	0	love; affection
+愛人	あいじん		4	0	lover; mistress
+愛惜	あいせき;あいじゃく		0	0	missing someone; loathing to part
+愛想の良い;愛想のよい	あいそのよい	i	0	0	affable; amiable; sociable; agreeable
+愛憎併存	あいぞうへいそん		0	0	ambivalence
+愛蔵	あいぞう		1	0	treasured; cherished
+愛蔵版	あいぞうばん		0	0	collector's edition
+愛息	あいそく		0	0	(your) beloved son; cute boy
+愛他主義	あいたしゅぎ		0	0	altruism
+愛知県	あいちけん		0	0	Aichi prefecture (Chūbu area)
+愛鳥	あいちょう		1	0	pet bird
+愛弟子	まなでし		1	0	favorite pupil; favourite pupil; teacher's pet
+愛読	あいどく		6	0	reading with pleasure
+愛読者	あいどくしゃ		0	0	subscriber; reader; admirer
+愛読書	あいどくしょ		0	0	favourite book; favorite book
+愛猫	あいびょう		0	0	pet cat; beloved cat|ailurophilia; fondness for cats
+愛猫家	あいびょうか		0	0	cat lover
+愛馬	あいば		1	0	favourite horse; favorite horse
+愛媛県	えひめけん		0	0	Ehime prefecture (Shikoku)
+愛撫;愛ぶ	あいぶ		0	0	caressing; loving dearly
+愛慕	あいぼ		0	0	love; attachment; adoration
+愛娘;まな娘	まなむすめ		0	0	one's beloved daughter
+愛用	あいよう		6	0	favorite; favourite; habitually used
+愛誦	あいしょう		0	0	loving to recite (e.g. a poem); reciting with great fondness
+宛がう;宛てがう;充てがう	あてがう	5	0	1	to allot; to allocate|to supply with; to furnish|to fit to; to fasten to; to apply to
+宛てる	あてる	1	0	0	to address
+宛ら	さながら		0	1	just like
+鴛鴦	おしどり;えんおう;おし;オシドリ		0	1	mandarin duck (Aix galericulata)
+辛子;芥子	からし;カラシ		5	1	mustard
+掛かり;懸かり;掛り;懸り	かかり		1	0	starting; engaging|expenses; costs|attack (esp. a corner approach in the game of go)|barb|charge; duty; person in charge; official
+掛かり合う;かかり合う	かかりあう	5	0	0	to have dealings with; to be involved in
+掛かる;懸かる;掛る;懸る	かかる	5	6	1	to take (a resource, e.g. time or money)|to hang|to come into view; to arrive|to come under (a contract, a tax)|to start (engines, motors)
+掛け;懸け;掛;懸	かけ		6	0	credit|money owed on an account; bill|hot noodles in broth|proportion (of wholesale price, as tenths of list price)|in the midst of
+掛ける;懸ける	かける	1	6	1	to hang up (e.g. a coat, a picture on the wall); to let hang; to suspend (from); to hoist (e.g. sail)|to put on (e.g. a blanket); to put on top of; to cover; to lay|to put on (glasses, etc.); to wear (a necklace, etc.)|to make (a call)|to spend (time, money); to expend; to use
+掛け合う;かけ合う;掛けあう;掛合う;懸け合う;懸合う	かけあう	5	1	0	to negotiate (with someone about); to talk over (something with); to tackle someone (about); to haggle|to throw on each other; to splash (water) on each other; to pour on each other
+掛け合わせる;かけ合わせる;掛け合せる;掛けあわせる;かけ合せる	かけあわせる	1	0	0	to multiply|to crossbreed; to cross-breed; to cross; to cross-fertilize|to mix (e.g. paint colours)
+掛け算器	かけざんき		0	0	multiplier (spoken)
+掛け替えのない;欠けがえのない	かけがえのない		0	1	irreplaceable
+掛け売り;掛売り	かけうり		0	0	selling on credit
+恰も;宛も	あたかも;あだかも		5	1	as if; as it were; as though|right then; just then; at that moment
+緩み;弛み	ゆるみ		1	0	slack; looseness; play
+緩む;弛む	ゆるむ	5	6	0	to become loose; to slacken (e.g. rope)|to become less tense; to relax; to let one's guard down|to slacken (e.g. coldness, supervision); to become lax|to become softer (e.g. ground, facial expression); (of ice) to partially melt|to decrease (e.g. speed)
+緩める;弛める	ゆるめる	1	5	0	to loosen; to slacken|to relax (attention, efforts, etc.); to let down (one's guard); to relieve (tension)|to relax (a rule); to ease (e.g. restrictions); to loosen (control)|to reduce (speed); to slow down; to ease up|to make more gradual (of a slope)
+紛い;擬い;贋い	まがい		0	1	imitation; sham; -like
+供する	きょうする	s	0	0	to offer; to present; to submit; to supply|to serve (food and drink)|to offer (to the gods); to set up (before an alter)
+供;伴;侶	とも		6	0	companion; follower; attendant; retinue
+供え	そなえ		1	0	offering
+供える	そなえる	1	6	0	to offer; to sacrifice; to dedicate
+供回り;供廻り	ともまわり		0	0	retinue; suite
+供給	きょうきゅう		7	0	supply; provision
+供給源	きょうきゅうげん		1	0	source of supply
+供給者	きょうきゅうしゃ		0	0	supplier
+供給地	きょうきゅうち		0	0	supply center; supply centre
+供給路	きょうきゅうろ		0	0	supply route
+供血者	きょうけつしゃ		0	0	blood donor
+供祭	ぐさい		0	0	offerings; offerings and worship
+供出	きょうしゅつ		1	0	obligatory supply (of goods to the government, e.g. during wartime); delivery (to the government at a fixed price, e.g. of rice)
+供出米	きょうしゅつまい		0	0	(farmers') rice deliveries
+供述	きょうじゅつ		5	0	affidavit; deposition; testimony
+供述者	きょうじゅつしゃ		0	0	deponent; testifier
+供述書	きょうじゅつしょ		0	0	affidavit; deposition; testimony
+供進	ぐしん		0	0	giving offerings
+供人	ともびと		0	0	companion
+供勢	ともぜい		0	0	attendants; retinue
+供揃い	ともぞろい		0	0	attendants; retinue
+供待ち	ともまち		0	0	attendant's waiting room
+供託	きょうたく		1	0	deposit
+供託金	きょうたくきん		0	0	deposit of money
+供託者	きょうたくしゃ		0	0	depositor
+供託物	きょうたくぶつ		0	0	something deposited
+供物	くもつ		1	0	offering (e.g. to the gods); votive offering
+供物台	くもつだい		0	0	altar
+供米	きょうまい		0	0	rice delivered to the government
+供米	くまい		0	0	rice offered to a god
+供奉	ぐぶ		0	0	accompanying; being in attendance on|inner offerer (any of the 10 high-ranking monks serving at the inner offering hall)
+供与	きょうよ		5	0	giving; provision; furnishing
+供用	きょうよう		0	0	offer for use
+供養	くよう		4	0	memorial service for the dead; holding a service
+供養塚	くようづか		0	0	unknown person's grave
+供養塔	くようとう		0	0	memorial tower
+供覧	きょうらん		0	0	display; show
+供料	きょうりょう		0	0	offering
+共に;倶に;供に	ともに		7	1	together; jointly|at the same time; with; as ...; including|both
+饗宴;供宴;享宴	きょうえん		1	0	feast; banquet
+饗応;供応	きょうおう		1	0	entertaining with food and drink; treating to dinner; wining and dining|immediately agreeing with someone else; pandering
+努める;勉める;力める	つとめる	1	7	0	to endeavor (endeavour); to try; to strive; to make an effort
+君;公	きみ		5	0	you; buddy; pal|monarch; ruler; sovereign; (one's) master
+君	くん		4	0	Mr (junior); master; boy
+君子	くんし		4	0	man of virtue; wise man; (true) gentleman|person of high rank|the four gentlemen (plum, chrysanthemum, orchid, and bamboo)
+君子豹変	くんしひょうへん		0	0	the wise readily adapt themselves to changed circumstances; the wise are quick to acknowledge their mistakes and correct them|the wise make no scruple in suddenly changing their demeanor
+君主	くんしゅ		4	0	ruler; monarch; sovereign
+君臣	くんしん		0	0	ruler and ruled; master and servant
+君たち;君達	きみたち		3	0	you (plural); all of you; you all
+君臨	くんりん		4	0	reigning; controlling; dictating
+係り合い;かかり合い;掛かり合い;掛り合い	かかりあい		0	0	relationship; connection; involvement; entanglement
+係長;掛長	かかりちょう		5	0	subsection head; assistant manager; chief clerk
+穴熊;貛	あなぐま;あなくま;アナグマ		1	1	badger|Eurasian badger (Meles meles)|defensive opening for shogi
+減らす	へらす	5	6	0	to abate; to decrease; to diminish; to shorten
+減る	へる	5	6	0	to decrease (in size or number); to diminish; to abate
+減圧	げんあつ		1	0	decompression
+減価	げんか		0	0	price reduction; depreciation; abatement
+減価償却	げんかしょうきゃく		4	0	depreciation
+減額	げんがく		5	0	reduction; diminution; abatement
+減刑	げんけい		1	0	reduction of penalty; commutation of a sentence
+減産	げんさん		5	0	decrease in production
+減資	げんし		0	0	reduction of capital
+減収	げんしゅう		5	0	fall; decrease (in income)
+減少	げんしょう		7	0	decrease; reduction; decline
+減食	げんしょく		1	0	cutting down on food intake; reducing rations; reducing allowance of food
+減衰	げんすい		1	0	attenuation; damping; decay
+減衰器	げんすいき		0	0	attenuator
+減数	げんすう		0	0	decreasing in number|subtrahend
+減税	げんぜい		5	0	tax reduction
+減速	げんそく		7	0	deceleration
+減退	げんたい		4	0	decline; ebb; failure; decay
+減点	げんてん		6	0	subtracting points|points deducted
+減配	げんぱい		1	0	reduction in a dividend; smaller ration
+減反;減段	げんたん		5	0	reduction (of crop size); reduction of acreage (under cultivation)
+減俸	げんぽう		1	0	salary reduction; salary cut
+減法	げんぽう		0	0	subtraction
+減免	げんめん		4	0	reduction and exemption (e.g. taxes); mitigation and remission (e.g. in criminal law)
+減量	げんりょう		5	0	loss in weight (esp. body weight); weight reduction|loss in quantity; reduction of quantity
+攻究;講究	こうきゅう		0	0	specialization (in a field of study); study
+講演	こうえん		7	0	lecture; address; speech
+講演会	こうえんかい		3	0	lecture (esp. special engagement by noted speaker); lecture meeting (event with one or more lectures)
+講義	こうぎ		7	0	lecture
+講座	こうざ		5	0	course (e.g. of lectures)|academic university unit (professor, lecturers, etc.)
+講師	こうし		7	0	lecturer
+講習	こうしゅう		5	0	short course; training
+講習会場	こうしゅうかいじょう		0	0	training center; training centre
+講壇	こうだん		0	0	lecture platform
+講談	こうだん		4	0	storytelling (of war chronicles, revenge tales, etc.) with highly dramatic delivery; story
+講堂	こうどう		7	0	auditorium; lecture hall
+講読	こうどく		0	0	reading; translation
+講評	こうひょう		1	0	criticism (by a teacher or coach, with commentary, especially at a poetry reading); review; critique
+講話	こうわ		1	0	lecture; discourse
+些細	ささい		3	0	trivial; slight
+些少;瑣少	さしょう		0	0	trifling; little; few; slight
+際	きわ;ぎわ		0	0	edge; brink; verge; side|time; moment of
+際	さい		7	0	on the occasion of; circumstances; juncture
+際する	さいする	s	1	0	to arrive; to come to pass
+際どい;際疾い	きわどい	i	1	1	risky; dangerous; hazardous; perilous|suggestive; bordering on the obscene; risqué; delicate (e.g. question)
+際に	さいに		0	0	in case of; at that time; at this time
+際限	さいげん		6	0	limits; end; bounds
+際物	きわもの		0	0	seasonal goods; seasonal items|item of short-lived interest; faddish product; ephemeral work; topical writing
+際立つ;際だつ	きわだつ	5	6	0	to be prominent; to be conspicuous
+粛として	しゅくとして		0	0	solemnly; respectfully; reverently|quietly; softly; silently
+粛学	しゅくがく		0	0	school purge
+粛軍	しゅくぐん		1	0	army purge
+粛殺	しゅくさつ		0	0	withering; blight
+粛正	しゅくせい		1	0	regulation; enforcement
+粛清	しゅくせい		1	0	(political) purge
+粛党	しゅくとう		0	0	cleaning up (political party)
+少し;寡し;些し	すこし		7	0	small quantity; little; few; something|little while|short distance
+心気;辛気	しんき		0	0	mentality; mood; sentiment; feelings|fretfulness; tedium; irritation
+榛の木	はんのき;ハンノキ		0	1	Japanese alder (Alnus japonica)
+辛い	からい	i	6	0	spicy; hot|salty|harsh (criticism); severe (punishment); strict|painful; bitter; difficult; tough
+辛い	つらい	i	5	1	painful; bitter; heart-breaking; difficult (emotionally)|tough; difficult; hard (usu. of situations)|cruel; harsh; cold
+辛うじて	かろうじて		4	1	barely; narrowly; only just; with difficulty
+辛く当たる;辛くあたる;つらく当たる	つらくあたる	5	0	0	to treat badly
+辛苦	しんく		1	0	hardship; toil; trouble
+辛酸	しんさん		1	0	hardships; privation
+辛勝	しんしょう		1	0	narrow victory
+辛党	からとう		0	0	drinker; person fond of alcohol (as opposed to sweets)|person fond of spicy food
+辛抱;辛棒	しんぼう		6	0	patience; endurance
+辛味;辛み	からみ;しんみ=辛味		0	0	hot taste; sharp taste; pungent taste; salty taste
+辛辣;辛らつ	しんらつ		0	0	bitter (e.g. criticism); sharp; biting; severe
+惜しむ;吝しむ;愛しむ	おしむ	5	6	0	to be frugal; to be sparing|to value; to hold dear|to regret (e.g. a loss); to feel sorry (for)|to be unwilling; to be reluctant
+石;斛	こく		5	0	koku; traditional unit of volume, approx. 180.4 litres|measure of a Japanese-style boat's loading capacity (approx. 278.26 liters)
+弛み	たるみ		0	1	slack; slackening; sagginess; flabbiness (skin, etc.)|dullness; letdown; depression; ennui
+弛む	たるむ;たゆむ	5	5	1	to slacken; to loosen; to relax; to droop (e.g. loose or flabby skin)|to slack off (e.g. one's work, attention); to not put one's heart in
+笛	ふえ;ちゃく		7	0	flute; fife; pipe; recorder|whistle
+笛吹き;笛吹	ふえふき		1	0	flute player; flutist; flautist; piper
+努めて;勉めて;力めて	つとめて		5	0	as much as possible; as far as possible; to the best of one's ability; diligently
+当て;宛;宛て	あて		6	0	aim; object; purpose; end|expectations; prospects; hopes|something that can be relied upon|snack served with alcoholic drink|pad; guard
+当て字;あて字;宛字;宛て字;当字	あてじ		0	0	kanji used as a phonetic symbol, instead of for the meaning; phonetic-equivalent character; substitute character|kanji used for their meaning, irrespective of reading
+縛り込む	しばりこむ	5	0	0	to bind together
+縛り首	しばりくび		4	0	(death by) hanging
+縛り上げる;縛りあげる	しばりあげる	1	0	0	to bind up; to tie up
+縛り付ける;縛りつける	しばりつける	1	0	0	to tie; to restrain; to confine; to bind
+縛る	しばる	5	7	0	to tie; to bind; to fasten|to restrict (freedom); to tie down (with rules, regulations, etc.); to fetter
+悲しい;哀しい;愛しい	かなしい	i	6	0	sad; miserable; unhappy; sorrowful|sad; lamentable; deplorable; grievous
+美しい;愛しい	うつくしい	i	7	0	beautiful; pretty; lovely; sweet
+粉骨砕身;紛骨砕身	ふんこつさいしん		0	0	making one's best exertions
+紛らす	まぎらす	5	5	0	to divert (e.g. one's mind); to distract; to relieve (e.g. boredom)|to conceal (e.g. one's sorrow with a smile); to shift (the conversation)
+紛らわしい	まぎらわしい	i	6	0	easily mixed up (e.g. similar words); easily mistaken; confusingly similar; misleading
+紛らわす	まぎらわす	5	0	0	to divert; to distract
+紛れる	まぎれる	1	6	0	to disappear into; to be lost in; to slip into; to get mixed in among|to do something under the cover of (confusion, etc.)|to be almost indistinguishable; to be confusingly similar|to be diverted from (negative emotions, etc.); to forget about|to be distracted by; to be too absorbed in
+紛れ込む	まぎれこむ	5	1	0	to disappear into; to slip into; to be lost in; to be mixed up with
+まぐれ当たり;紛れ当たり	まぐれあたり		0	0	lucky shot; fluke
+紛糾	ふんきゅう		4	0	complication; confusion; disorder
+紛失	ふんしつ		6	0	loss; going missing
+紛争;紛諍	ふんそう		7	0	dispute; conflict; trouble; strife
+放る;抛る	ほうる;ほる	5	7	0	to throw; to fling; to hurl; to toss|to neglect; to abandon; to leave alone; to give up on
+放棄;抛棄	ほうき		7	0	abandonment; renunciation; resignation; abdication (responsibility, right)
+放物線;抛物線	ほうぶつせん		0	0	parabola
+望ましい	のぞましい	i	6	0	desirable; hoped for; preferable; advisable
+望み	のぞみ		7	0	wish; desire; hope|prospect; expectation; (one's) hopes
+望む	のぞむ	5	7	0	to desire|to wish for; to expect|to see; to command (a view of)
+望遠	ぼうえん		1	0	seeing at a distance
+望遠鏡	ぼうえんきょう		6	0	telescope
+望郷	ぼうきょう		1	0	homesickness; nostalgia
+望郷の念	ぼうきょうのねん		0	0	sense of nostalgia
+望月	もちづき;ぼうげつ		5	0	full moon; moon on the 15th day of the month (by the lunar calendar)|full moon of the eighth lunar month
+猛威	もうい		4	0	fury; power; menace
+猛禽	もうきん		0	0	bird of prey
+猛犬	もうけん		0	0	savage dog
+猛虎	もうこ		0	0	fierce tiger; ferocious tiger|Hanshin Tigers (baseball team)
+猛攻	もうこう		4	0	fierce attack
+猛攻撃	もうこうげき		0	0	fierce attack
+猛者	もさ;もうざ		0	0	tough guy; wild one; fearless fighter
+猛獣	もうじゅう		1	0	fierce animal; beast of prey; big game
+猛暑	もうしょ		5	0	heat wave; fierce heat
+猛打	もうだ		4	0	heavy blow; heavy hit
+猛打者	もうだしゃ		0	0	slugger; heavy hitter
+猛鳥	もうちょう		0	0	bird of prey
+猛毒	もうどく		1	0	deadly poison
+猛烈	もうれつ		7	0	fierce; intense; severe; violent
+洛中	らくちゅう		0	0	inside the capital
+力	ちから		5	0	force; strength; might; vigour|capability; ability; proficiency; capacity|efficacy; effect|effort; endeavours; endeavors; exertions|power; authority; influence; good offices
+力	りき		0	0	strength; power; proficiency; ability|the strength of ... people; the strength of ... men
+力	りょく		4	0	strength; power; proficiency; ability
+力む	りきむ	5	6	0	to strain (oneself); to bear up; to exert one's strength|to swagger; to bluff; to boast
+力を入れる	ちからをいれる	1	0	0	to put effort into; to strain; to put strength into; to put forth effort
+力いっぱい;力一杯	ちからいっぱい		5	0	with all one's strength; with might and main; as hard as one can
+力泳	りきえい		0	0	powerful swimming
+力革	ちからがわ		0	0	leather stirrup
+力学	りきがく		4	0	mechanics; dynamics
+力学的	りきがくてき		0	0	mechanical
+力及ばず	ちからおよばず		0	0	unable to accomplish
+力強い	ちからづよい	i	6	0	powerful; strong; forceful; vigorous|reassuring; encouraging
+力業;力技	ちからわざ		0	0	heavy work; manual labour|feat of strength
+力行	りっこう;りょっこう		0	0	strenuous efforts; exertion
+力合わせ	ちからあわせ		0	0	test of strength
+力作	りきさく;りょくさく		4	0	painstaking piece of work; work of great effort; tour de force; outstanding work|toil; labor; labour
+力仕事	ちからしごと		1	0	physical work; manual labour (labor)
+力士	りきし;りきじ		5	0	sumo wrestler; rikishi|strong man|Deva king
+力試し	ちからだめし		5	0	test of one's strength; test of one's ability
+力持ち	ちからもち		6	0	muscleman; strong man
+力自慢	ちからじまん		0	0	boasting of one's strength
+力弱い	ちからよわい	i	0	0	weak
+力織機	りきしょっき		0	0	power loom
+力石	ちからいし		0	0	lifting stone
+力説	りきせつ		5	0	insistence; (major) emphasis; stress
+力戦	りきせん		1	0	hard fighting
+力漕	りきそう		0	0	rowing hard
+力走	りきそう		1	0	sprinting; running as fast as one can
+力足	ちからあし		0	0	strong legs
+力帯	ちからおび		0	0	abdominal-support belt
+力添え	ちからぞえ		1	0	help; assistance; service
+力点	りきてん		4	0	emphasis; stress; main point; importance|point of a lever where force is applied
+力投	りきとう		4	0	pitching with all one's strength
+力闘	りきとう		0	0	hard fight
+力動的	りきどうてき		0	0	dynamic
+力任せ;力まかせ	ちからまかせ		0	0	with all one's strength; with all one's might
+力抜け	ちからぬけ		0	0	discouragement; disappointment
+力不足	ちからぶそく		0	0	lack of ability; inadequacy; (being) out of one's depth
+力なげ;力無げ	ちからなげ		0	0	feeble; dejected; helpless; despondent
+力役	りきえき;りょくえき		0	0	physical labor; physical labour; physical work|forced labor imposed by the government (e.g. under the ritsuryo system)
+力量;力倆	りきりょう		5	0	ability; capacity; capability; talent|physical strength
+力こぶ;力瘤	ちからこぶ		0	0	large biceps; well-developed biceps
+力こぶを入れる;力瘤を入れる	ちからこぶをいれる	1	0	0	to put a lot of effort (into); to take a strong interest (in); to put great emphasis (on); to show zeal (for)
+戛然	かつぜん		0	0	the sound of striking something hard
+かっ飛ばす;戛飛ばす	かっとばす	5	0	0	to knock out (e.g. homer); to slam; to send flying (e.g. a ball); to wallop (someone)
+爛らかす	ただらかす	5	0	0	to cause to be inflamed
+爛れる	ただれる	1	0	1	to be sore; to be inflamed; to be bleary; to fester|to be dissipated; to be dissolute; to indulge in
+爛死	らんし		0	0	burning to death
+爛熟	らんじゅく		0	0	overripeness|full maturity; full development
+爛漫;爛熳	らんまん		0	0	glorious; luxuriant; splendid; in full bloom
+瑣末;些末	さまつ		1	0	trivial; trifling
+綛;桛	かせ		0	1	hank; skein; reel|reeled thread
+肛門;こう門	こうもん		1	0	anus
+脛;臑	すね;はぎ=脛		5	1	shin; shank; lower leg
+脛骨	けいこつ		0	0	tibia; shinbone
+脛当て	すねあて		0	0	greaves; shin guards
+訛り;訛	なまり		5	1	accent (of one's speech)|dialect; provincialism; patois|corrupted form (e.g. of word); mispronunciation
+訛る	なまる	5	0	0	to speak with an accent; to be corrupted (of word); to mispronounce
+銛	もり		0	0	lance; harpoon
+愛想	あいそ;あいそう		6	0	amiability; friendliness; affability; sociability|fondness (of someone); affection; liking|compliments; civilities; courtesies; flattery|hospitality; special treatment; entertainment|bill (at a restaurant); check
+愛憎	あいぞう		1	0	love and hate
+愛着	あいちゃく;あいじゃく		6	0	attachment (esp. to things); love; affection
+供御	くご;ぐご;くぎょ		0	0	emperor's meal
+紅葉;黄葉;椛	こうよう=紅葉,黄葉;もみじ		6	0	autumn colours; fall colors; leaves changing color (colour)|leaves turning red; red leaves|leaves turning yellow; yellow leaves|(Japanese) maple (Acer japonicum)|venison
+辛	かのと;しん		1	0	8th in rank; eighth sign of the Chinese calendar
+弛緩	しかん;ちかん		1	0	relaxation (e.g. of muscles); becoming flaccid
+力付く;力づく	ちからづく	5	0	0	to recover one's strength; to recover one's spirit; to revive; to be refreshed
+力ずく;力尽く;力尽	ちからずく;ちからづく=力尽く,力尽		0	0	(brute) force; using all one's might
+鮎魚女;鮎並;愛女;鮎並女	あいなめ;アイナメ		0	1	fat greenling (Hexagrammos otakii)
+愛欲;愛慾	あいよく		1	0	passion; sexual desire; lust|attachment (esp. to one's family or a member of the opposite sex)
+宛先;宛て先;あて先	あてさき		5	0	address; destination
+宛名;宛て名;あて名	あてな		5	0	(addressee's) name; (recipient's) name and address
+掛け金;掛金	かけきん		4	0	installment; instalment; premium; bill
+掛け声;かけ声;掛声	かけごえ		4	0	shout (of encouragement, etc.); yell (used to time or encourage activity, e.g. "Heave ho!")
+掛け算;掛算;かけ算	かけざん		5	0	multiplication
+掛け軸;掛軸	かけじく		6	0	hanging scroll
+掛け離れる;掛離れる;懸離れる;懸け離れる;かけ離れる	かけはなれる	1	1	0	to be very far apart from; to be remote; to be quite different from
+駆け引き;駆引き;掛け引き;懸引き;かけ引き;駈引	かけひき		5	0	bargaining; haggling|tactics; strategy
+掛け布団;掛布団;掛け蒲団;掛蒲団	かけぶとん		0	0	duvet; bed cover; coverlet; quilt
+悲しみ;哀しみ;愛しみ	かなしみ		7	0	sadness; sorrow; grief
+些々;些些	ささ		0	0	trifling; trivial
+些事;瑣事	さじ		0	0	something small; something petty; trifle
+猛々しい;猛猛しい	たけだけしい	i	0	0	ferocious; fierce|audacious; impudent; shameless; brazen
+力比べ;力競べ	ちからくらべ		0	0	contest of strength; trial of strength
+力ずくで;力尽くで;力尽で	ちからずくで		0	0	by sheer strength; by brute force
+力づける;力付ける;力尽ける	ちからづける	1	0	0	to encourage (someone); to cheer (someone) up; to give someone a charge; to empower
+姫;媛	ひめ		5	0	young lady of noble birth; princess (esp. in Western contexts, tales, etc.)|girl|small; cute; lesser (in names of species)
+望楼;望樓	ぼうろう		0	0	watchtower; observation tower; lookout
+目出度い;芽出度い;愛でたい	めでたい	i	5	1	happy; auspicious; propitious; joyous|naive
+辛口	からくち		6	0	dry taste (e.g. sake, wine)|a liking for sake; one who likes sake|salty (taste)|harsh; scathing
+些か;聊か;聊;些さか	いささか		5	1	a little; a bit; somewhat; slightly
+紛れ	まぐれ;マグレ		6	1	fluke; chance; pure luck
+抛擲;放擲	ほうてき		0	0	abandoning; giving up; quitting
+望見	ぼうけん		0	0	watching from afar
+減殺	げんさい;げんさつ		1	0	lessening; diminishing; reducing
+掛け持ち;掛持ち;かけ持ち	かけもち		1	0	holding two or more positions concurrently
+際会	さいかい		4	0	meeting; facing; confronting
+望外	ぼうがい		1	0	unexpected (joy, success, etc.); unanticipated; beyond what one hoped; beyond one's expectations
+緩め;弛め;緩目	ゆるめ		0	1	somewhat loose
+縛につく;縛に就く;縛に付く	ばくにつく	5	0	0	to be arrested; to be put in bonds
+宛然	えんぜん		0	0	as if; the very thing itself
+紛乱	ふんらん		0	0	confusion; disorder
+減耗	げんもう;げんこう		0	0	natural decrease
+減り	へり		1	0	decrease; reduction; fall
+君が代;君が世	きみがよ		5	0	Imperial reign|Kimigayo (Japanese national anthem)
+減り張り;乙張り;乙張	めりはり;メリハリ		0	1	modulation (of voice)|variation; variety; balance; pace|liveliness (e.g. of writing style)
+減員	げんいん		4	0	reduction of staff
+減益	げんえき		5	0	decrease in profits
+減給	げんきゅう		4	0	pay cut; salary cut
+講じる	こうじる	1	1	0	to take measures; to work out a plan|to lecture; to read aloud|to confer
+講ずる	こうずる	1	4	0	to take measures; to work out a plan|to lecture; to read aloud|to confer
+辛抱強い	しんぼうづよい	i	1	0	patient; persevering
+減ずる	げんずる	1	0	0	to decrease; to be reduced; to grow less; to abate|to reduce; to lessen; to cut down; to mitigate|to subtract; to deduct; to take off
+辛くも	からくも		0	0	barely; narrowly; with difficulty
+愛餐	あいさん		0	0	love feast; agape
+愛餐会	あいさんかい		0	0	love feast; agape
+紛れ	まぎれ		0	0	confusion; complications|being gripped by strong feelings; fit (e.g. of anger); moment (e.g. of frustration)
+滅菌;減菌	めっきん		0	0	sterilization; sterilisation
+猛爆	もうばく		1	0	heavy bombing; intensive bombing
+猛将	もうしょう		0	0	brave general; brave warrior; courageous general
+猛襲	もうしゅう		0	0	fierce attack; furious attack
+猛追	もうつい		1	0	hot pursuit; hot chase
+辛労	しんろう		0	0	hardships; toil; trouble
+愛斯蘭	アイスランド		0	1	Iceland
+ダミ声;だみ声;濁声;訛声;訛み声	ダミごえ=ダミ声;だみごえ=だみ声,濁声,訛声,訛み声;だくせい=濁声		0	0	thick voice; husky voice; guttural voice; hoarse voice|voice with a thick accent
+君側	くんそく		0	0	proximity of a monarch or lord
+減債	げんさい		0	0	partial payment of a debt; reduction of a debt
+際して	さいして		1	0	when
+減摩;減磨	げんま		0	0	reduction in friction; lubrication
+懸け橋;掛け橋;かけ橋;架け橋;懸橋;掛橋;梯;桟	かけはし		0	0	suspension bridge; viaduct; temporary bridge|mediation; go-between
+君主国	くんしゅこく		0	0	monarchy
+君主政体;君主制体	くんしゅせいたい		0	0	monarchy
+君民	くんみん		0	0	monarch and subjects
+君国	くんこく		0	0	monarchy|monarch and nation
+君命	くんめい		0	0	the orders of one's ruler
+君恩	くんおん		0	0	the favor of one's ruler (favour)
+君寵	くんちょう		0	0	the favor of one's ruler (favour)
+望み次第	のぞみしだい		0	0	just as one wishes
+望み通り	のぞみどおり		0	0	just as one wishes
+望蜀	ぼうしょく		0	0	insatiability
+望み薄	のぞみうす		0	0	faint hopes; dim prospects; little hope; unlikely (to be successful)
+猛火	もうか;みょうか		0	0	raging flames; roaring flames; raging fire
+猛吹雪	もうふぶき		0	0	blizzard; furious snowstorm
+猛勇	もうゆう		0	0	valiant courage
+猛省	もうせい		1	0	serious reflection; soul-searching; penitence
+猛射	もうしゃ		0	0	withering gunfire
+猛悪	もうあく		0	0	savage; ferocious; atrocious
+猛進	もうしん		0	0	rushing madly ahead
+猛然	もうぜん		0	0	fiercely; ferociously; furiously; resolutely
+猛撃	もうげき		0	0	furious attack
+猛獣使い	もうじゅうづかい;もうじゅうつかい		0	0	wild-animal tamer
+猛獣狩り	もうじゅうがり		0	0	big-game hunting
+肛門学	こうもんがく		0	0	proctology
+沛然	はいぜん		0	0	torrential (rain)
+減らず口	へらずぐち		0	0	impudent talk; speaking without thinking; continuing talking even after one has lost an argument; (getting in) the last word
+減反政策	げんたんせいさく		0	0	policy of reducing acreage (under cultivation)
+減水	げんすい		1	0	subsiding of water
+減号	げんごう		0	0	minus sign
+めり込む;減り込む;滅り込む	めりこむ	5	0	0	to sink (into); to cave in; to get stuck in
+減作	げんさく		0	0	poor crop; diminished yield
+減速材	げんそくざい		0	0	moderator
+減速装置	げんそくそうち		0	0	reduction gear
+減量経営	げんりょうけいえい		0	0	streamlined management
+減等	げんとう		0	0	reduction; mitigation; commutation; demotion
+減債基金	げんさいききん		0	0	amortization fund; amortisation fund; sinking fund
+減損	げんそん		0	0	decrease; diminution; loss; impairment
+減塩	げんえん		1	0	reduction of salt; sodium restriction
+減塩食	げんえんしょく		0	0	low-salt diet; low-sodium diet
+減算	げんざん		0	0	subtraction
+合縁奇縁;愛縁奇縁;合縁機縁;相縁奇縁;愛縁機縁;相縁機縁;逢縁機縁	あいえんきえん		0	0	a couple strangely but happily united; uncanny relationship formed by a quirk of fate
+紛々;紛紛	ふんぷん		0	0	confusion; scattering
+紛然	ふんぜん		0	0	confusion; disorder
+紛擾	ふんじょう		0	0	disturbance; trouble; dispute
+紛議	ふんぎ		0	0	dissension
+投げ入れ;投入れ;抛げ入れ;抛入れ	なげいれ		1	0	nageire; free-style flower arrangement
+供血	きょうけつ		0	0	donation of blood
+からし漬け;辛子漬け;芥子漬け	からしづけ		0	0	vegetables pickled in mustard
+辛め;辛目	からめ		0	0	hottish; salty; somewhat hot; kind of salty|strict; harsh
+辛気くさい;辛気臭い;心気臭い;心気くさい	しんきくさい	i	0	0	irritating; annoying; tedious (work, person, etc.); boring
+辛夷	こぶし		0	0	kobus magnolia; Magnolia praecocissima; Magnolia kobus
+辛辛	からがら		0	0	barely
+粛々;粛粛	しゅくしゅく		0	0	silent; solemn; quiet
+粛然	しゅくぜん		0	0	silent; quiet; solemn|softly; quietly; solemnly
+紛い物;擬い物;まがい物	まがいもの		0	0	imitation; fake; sham
+洛内	らくない		0	0	in Kyoto or the capital
+洛外	らくがい		0	0	outside Kyoto or the capital
+ただれ目;爛れ目	ただれめ		0	0	sore eyes
+爛熟期	らんじゅくき		0	0	one's full maturity
+爛々;爛爛	らんらん		0	0	glaring; flaming; fiery; blazing
+際涯	さいがい		0	0	limits; boundary; end
+愛別離苦	あいべつりく		0	0	the pain of separation from loved ones
+愛社	あいしゃ		1	0	devotion to one's company
+愛社精神	あいしゃせいしん		0	0	spirit of dedication to one's company
+愛妻家	あいさいか		0	0	devoted husband
+愛妻弁当	あいさいべんとう		0	0	lunchbox made with loving care by one's wife
+愛玩物	あいがんぶつ		0	0	prized or treasured object
+愛玩動物;愛がん動物	あいがんどうぶつ		0	0	pet (animal)
+愛孫	あいそん		0	0	one's beloved grandchild
+愛染明王;愛染妙王	あいぜんみょうおう		0	0	Ragaraja (esoteric school deity of love)
+愛書家	あいしょか		0	0	bibliophile
+愛鳥家	あいちょうか		0	0	bird lover
+愛鳥週間	あいちょうしゅうかん		0	0	Bird Week (starting on May 10 of each year)
+愛婿	あいせい		0	0	one's favorite son-in-law; one's favourite son-in-law
+愛飲者	あいいんしゃ		0	0	(habitual) drinker
+愛想尽かし	あいそづかし		0	0	no longer being fond of someone; spiteful words or acts showing that one is disgusted with someone
+愛想笑い;あいそ笑い;あいそ笑	あいそわらい;あいそうわらい=愛想笑い		0	0	insincere smile; ingratiating smile; polite smile; forced smile
+愛嬢;愛孃	あいじょう		0	0	one's beloved daughter
+愛機	あいき		0	0	favourite aeroplane, camera or other machine (favorite, airplane)
+愛憐	あいれん		0	0	sympathy
+力水	ちからみず		1	0	water offered to wrestlers just prior to a bout
+力負け;力負	ちからまけ		1	0	losing by being overmatched; being defeated by a stronger opponent|losing by misusing one's powers; defeat as a result of trying too hard
+力落し;力落とし	ちからおとし		0	0	discouragement; disappointment; loss of energy; fatigue
+力無い;力ない	ちからない	i	0	0	feeble
+力演	りきえん		0	0	enthusiastic performance
+力頼み	ちからだのみ		0	0	dependence
+訛伝	かでん		0	0	mistaken account; miscommunication
+訛音	かおん		0	0	accent
+訛語	かご		0	0	non-standard pronunciation
+掛け矢	かけや		0	0	mallet
+掛け字	かけじ		0	0	hanging scroll
+掛け札	かけふだ		0	0	sign; placard
+掛け目;掛目	かけめ		0	0	weight|loan-to-value ratio; loanable value|yarn over (knitting stitch)
+掛け合い;懸け合い;掛合い;懸合い;懸合;かけ合い	かけあい		1	0	negotiations; bargaining|dialogue; duet
+掛け合い漫才	かけあいまんざい		0	0	rapid-fire comic dialogue
+掛け売り代金	かけうりだいきん		0	0	credit account
+掛け図;掛図	かけず		0	0	wall map; wall chart
+掛け物;掛物	かけもの		0	0	hanging scroll|sugared sweets|quilt
+掛け取り;掛取り	かけとり		0	0	bill collection|bill collector
+掛け金;掛金	かけがね		0	0	latch; lock; sneck
+掛け倒れ	かけだおれ		0	0	loss on a credit sale
+掛け値;掛値	かけね		1	0	inflated price (assigned in anticipation of being haggled down); overcharging|exaggeration
+掛け時計;掛時計	かけどけい		0	0	wall clock
+懸け紙;懸紙;掛け紙;掛紙	かけがみ		0	0	wrapping paper
+掛け接;掛け接ぎ;掛接ぎ;掛け矧ぎ;掛矧ぎ	かけはぎ		0	0	invisible mending (of clothes)
+掛け捨て;掛捨て	かけすて;かけずて		1	0	fixed-term payment (usu. insurance)|stopping payment of installments (usu. insurance)
+掛け替え;掛け変え	かけがえ=掛け替え;かけかえ		0	1	replacement; substitution; rebuilding; changing
+掛け買い;掛買い	かけがい		0	0	credit purchase
+掛詞;掛け言葉;懸詞;掛け詞;懸け詞	かけことば		0	0	kakekotoba; pivot word; play on words (esp. in poetry); pun
+かけ蕎麦;掛け蕎麦;掛けそば;掛蕎麦	かけそば		0	1	soba in hot broth; soba without any trimmings
+掛け襟	かけえり		0	0	protective collar on kimono or bed clothes
+掛けうどん;掛け饂飩	かけうどん;カケうどん		0	1	udon noodles in broth (no trimmings)
+脛巾	はばき		0	0	leggings
+脛齧り;スネ齧り;すね齧り;スネ噛り;脛噛り	すねかじり=脛齧り,すね齧り,脛噛り;スネかじり=スネ齧り,スネ噛り		0	1	sponging (e.g. off one's parents); sponger
+講中	こうじゅう		0	0	religious association
+講社	こうしゃ		0	0	religious association
+講和条約	こうわじょうやく		0	0	peace treaty
+講書	こうしょ		0	0	interpretation of a book
+講習会	こうしゅうかい		0	0	class; short course
+講釈	こうしゃく		1	0	explanation (of a text, phrase, etc.); lecture; exposition|explanation (in a pompous fashion); (long-winded) lecture
+講釈師	こうしゃくし		0	0	professional storyteller
+講義録	こうぎろく		0	0	lecture transcript
+講演者	こうえんしゃ		0	0	lecturer; speaker
+講説	こうせつ;こうぜつ;こうぜち		0	0	explanation (by lecture)
+講談師	こうだんし		0	0	professional storyteller
+掛け合わす;かけ合わす	かけあわす	5	0	0	to multiply|to crossbreed; to cross-breed; to cross; to cross-fertilize
+掛け渡す	かけわたす	5	0	0	to build (a bridge) over a river
+掛け替える	かけかえる	1	0	0	to replace; to substitute
+掛け違う	かけちがう	5	0	0	to cross paths; to conflict
+愛情を傾ける	あいじょうをかたむける	1	0	0	to fix one's affection on
+愛想を尽かす	あいそをつかす	5	0	0	to be disgusted with; to run out of patience; to fall out of love
+宛転	えんてん		0	0	eloquent; fluent; smooth-spoken; sonorous|(of eyebrows) shapely
+かかりつけの医者;掛かりつけの医者;掛かり付けの医者;かかり付けの医者	かかりつけのいしゃ		0	0	family physician; family doctor
+掛の人;係の人	かかりのひと		0	0	official in charge; person in charge
+掛かり湯	かかりゆ		0	0	fresh bathwater to pour over oneself
+掛け看板	かけかんばん		0	0	hanging sign
+掛け心地	かけごこち		0	0	feel of a chair
+掛け小屋;掛小屋	かけごや		0	0	temporary theater; temporary theatre; lean-to
+掛け汁	かけじる		0	0	gravy; dressing
+辛い味	からいあじ		0	0	pungent taste
+辛口の酒	からくちのさけ		0	0	dry sake
+供犠	くぎ		0	0	sacrifice; sacrificial animal
+掛留	けいりゅう		0	0	music suspension
+講武	こうぶ		0	0	military training
+肛門科	こうもんか		0	0	proctology department; proctology clinic; proctology
+講和;媾和	こうわ		6	0	reconciliation (between warring nations); (making of) peace
+辛亥	しんがい		0	0	Metal Boar (48th year of the sexagenary cycle, e.g. 1911, 1971, 2031)
+脛に疵持つ;脛に傷持つ	すねにきずもつ	5	0	0	to have a guilty conscience
+ただれた皮膚;爛れた皮膚	ただれたひふ		0	0	inflamed skin
+力関係	ちからかんけい		0	0	balance of power (in a relationship); power dynamic
+力の場	ちからのば		0	0	field of force
+力を致す	ちからをいたす	5	0	0	to render assistance; to make an effort
+力を注ぐ	ちからをそそぐ	5	0	0	to concentrate one's effort (on something)
+力を試す	ちからをためす	5	0	0	to try one's strength
+力を尽くす	ちからをつくす	5	0	0	to exert oneself; to make efforts
+辛い目に会う;つらい目にあう;辛い目にあう;辛い目に合う;辛い目に遭う	つらいめにあう	5	0	0	to have a hard time of it
+投げ打つ;擲つ;抛つ;投打つ	なげうつ	5	0	0	to throw away; to abandon; to give up; to relinquish
+望みが適う	のぞみがかなう	5	0	0	to have one's wish realized; to have one's wish realised
+猛練習	もうれんしゅう		0	0	hard training
+力んで見せる	りきんでみせる	1	0	0	to show a bold front
+猛特訓	もうとっくん		0	0	training extra hard
+猛勉強	もうべんきょう		0	0	studying very hard; studying like mad
+愛の神	あいのかみ		0	0	Amor; Eros; Venus; god of love
+愛の巣	あいのす		0	0	love nest
+愛校心	あいこうしん		0	0	love for one's school or alma mater
+愛国運動	あいこくうんどう		0	0	patriotic movement
+愛国団体	あいこくだんたい		0	0	patriotic group or organization (organisation)
+愛他主義者	あいたしゅぎしゃ		0	0	altruist
+愛党心	あいとうしん		0	0	party loyalty
+愛用者	あいようしゃ		0	0	regular user; person who favors (favours) (something)
+供給過多	きょうきゅうかた		0	0	excessive supply; oversupply
+講演料	こうえんりょう		0	0	lecture's fee
+講和会議	こうわかいぎ		0	0	peace conference
+紛失届	ふんしつとどけ		0	0	report of a lost article
+猛禽類	もうきんるい		0	0	birds of prey (of order Falconiformes or Strigiformes); raptors
+弛張振動	しちょうしんどう		0	0	relaxation oscillation
+減衰率	げんすいりつ		0	0	attenuation (factor, rate)
+潮招き;潮招;望潮	しおまねき;シオマネキ		0	1	fiddler crab (esp. species Uca arcuata)
+力感	りきかん		0	0	power; force
+舞;舞い;儛	まい		5	0	dancing; dance
+愛しがる	いとしがる	5	0	0	to treat with love; to pity; to cherish
+宛い	あてがい		0	0	allotment; arrangement
+からし色;辛子色;芥子色;カラシ色	からしいろ=からし色,辛子色,芥子色;カラシいろ=カラシ色		0	0	mustard (color)
+からし油;辛子油;芥子油	からしゆ		0	0	mustard oil
+掛子;掛け子;掛け籠;懸け籠;懸子	かけご		0	0	boxes which fit inside each other; nesting boxes|hiding one's true feelings
+掛袱紗	かけぶくさ		0	0	crape wrapper
+掛け直す;かけ直す;掛けなおす	かけなおす	5	0	0	to call again; to call someone back
+おしどり夫婦;鴛鴦夫婦	おしどりふうふ		0	0	loving couple; couple of lovebirds; happily married couple (who are always together)
+愛くるしい	あいくるしい	i	1	0	lovely; cute; charming; sweet
+愛し合う;愛しあう	あいしあう	5	0	0	to love one another; to be affectionate towards each other|to have sex; to make love
+供給コスト	きょうきゅうコスト		0	0	supply cost
+減損会計	げんそんかいけい		0	0	asset-impairment accounting
+愛蘭	アイルランド		0	1	Ireland (country); Éire|Ireland (island)
+愛おしい	いとおしい	i	0	0	lovely; dear; beloved; darling|pitiable; pathetic; piteous; poor
+掛かりつけ;掛かり付け;掛り付け;掛りつけ	かかりつけ		0	1	personal; family
+減じる	げんじる	1	0	0	to decrease; to be reduced; to grow less; to abate|to reduce; to lessen; to cut down; to mitigate|to subtract; to deduct; to take off
+紛う	まがう	5	0	0	to be mistaken for; to be confused with
+猛る	たける	5	0	0	to rage; to be fierce|to be excited
+君主制;君主政	くんしゅせい		0	0	monarchy
+減色	げんしょく		0	0	reduced colours; reduced colors
+弛まない	たゆまない	i	0	1	untiring; steady; persistent
+際限なく	さいげんなく		0	0	ad infinitum; endlessly
+際限なく続く	さいげんなくつづく	5	0	0	to continue without end; to go on to eternity
+力紙	ちからがみ		0	0	paper used in pre-bout rituals
+掛け技	かけわざ		0	0	foot throwing techniques
+力士会	りきしかい		0	0	association of salaried wrestlers
+力水を付ける	ちからみずをつける	1	0	0	to take and spit the water prior to a bout
+力戦奮闘	りきせんふんとう		0	0	fighting with all one's might; fighting up against; making strenuous efforts
+掛かり;掛り	がかり		0	0	taking a quantity (of time, people, etc.)|similar to ...|dependent on ...; reliant on ...|while ...; when ...; in the midst of ...
+あてがい扶持;宛てがい扶持;宛行扶持	あてがいぶち		0	0	discretionary allowance
+緩まる;弛まる	ゆるまる	5	0	0	to become loose; to slacken; to soften
+減るもんじゃない	へるもんじゃない		0	0	it's no big deal; it's nothing to fret about; it's not like it's the end of the world
+愛人関係	あいじんかんけい		0	0	being lovers
+減点主義	げんてんしゅぎ		0	0	demerit system; points-off system
+辛苦艱難	しんくかんなん		0	0	trials and tribulations; adversities; suffering hardships and troubles
+辛酸甘苦	しんさんかんく		0	0	hardships and joys; tasting the sweets and bitters of life; (having seen much of life) being well-versed in the ways of the world
+猛烈社員;モーレツ社員	もうれつしゃいん=猛烈社員;モーレツしゃいん=モーレツ社員		0	0	gung-ho organization (corporate) man (woman); go-getter worker; hard-driving worker; workaholic employee
+洛中洛外	らくちゅうらくがい		0	0	in and around the city of Kyoto
+掛け声倒れ;かけ声倒れ;掛け声だおれ	かけごえだおれ		0	0	starting with vigor but ending with no action; raising one's voice (in a call to action) and then failing to take action; mere sloganeering
+供花;供華	きょうか;くげ;くうげ		0	0	offering of flowers (at shrine, grave, etc.); floral tribute
+減	げん		0	0	reduction; decrease|subtraction
+弛緩出血	しかんしゅっけつ		0	0	atonic hemorrhage; atonic haemorrhage
+榛	はしばみ;ハシバミ		0	1	Asian hazel (Corylus heterophylla var. thunbergii); Siberian hazel
+戛戛;戛々;戞戞;戞々	かつかつ;カツカツ		0	1	clicking; clopping; clacking
+講述	こうじゅつ		0	0	university lecture
+掛率;掛け率	かけりつ		0	0	ratio of wholesale price to retail price
+掛かりきり;掛かり切り;掛り切り	かかりきり		0	1	being devoted; spending all one's time and energy on
+鸛	こうのとり;こう;コウノトリ		0	1	stork (esp. the Oriental stork, Ciconia boyciana)
+宛名書き	あてながき		0	0	addressing (e.g. writing an address on an envelope)
+猛スピード	もうスピード		0	0	great speed; recklessly fast speed
+猛	もう		0	0	greatly energetic|ferocious|extreme; severe
+紛れもない;紛れも無い	まぎれもない	i	3	0	certain; unmistaken; evident; obvious
+辛い	づらい;ずらい	i	0	1	difficult to ...; hard to ...
+弛みない;弛み無い	たゆみない	i	0	1	unslacking; unceasing
+力の外交	ちからのがいこう		0	0	power diplomacy
+愛想が尽きる;愛想がつきる	あいそがつきる	1	0	0	to be disgusted with; to be fed up with; to run out of patience with
+減感	げんかん		0	0	desensitization; hyposensitization
+講書始	こうしょはじめ		0	0	Imperial New Year's Lectures (ceremony in which the emperor and members of the imperial family Their Majesties listen to expert lectures in the fields of human, social and natural sciences)
+猛暑日	もうしょび		0	0	extremely hot day; day on which the temperature rises above 35 degrees Celsius (official definition)
+紛争解決	ふんそうかいけつ		0	0	conflict resolution; dispute resolution
+力になる	ちからになる	5	0	0	to be helpful; to be dependable; to stand by (someone)
+掛け投げ;掛投げ	かけなげ		0	0	hooking inner thigh throw
+掛け反り	かけぞり		0	0	hooking backwards body drop
+力を貸す	ちからをかす	5	0	0	to assist; to help out
+愛情深い	あいじょうぶかい;あいじょうふかい	i	0	0	loving; caring; devoted
+掛け;懸け;掛;懸	がけ		0	0	-clad|in the midst of|tenths (e.g. wholesale price, as tenths of retail price)|times (i.e. multiplied by)|able-to-seat (of a chair, etc.)
+愛嬌を振りまく;愛嬌を振り撒く;愛きょうを振りまく;愛きょうをふりまく	あいきょうをふりまく	5	0	0	to make oneself pleasant to everybody; to smile at everybody; to try to please everybody; to make things pleasant
+愛様;幼様	いとさん;いとさま=幼様		0	1	daughter (of a good family)
+供給の弾力性	きょうきゅうのだんりょくせい		0	0	elasticity of supply
+粛啓	しゅくけい;しゅっけい		0	0	Dear (name)
+減圧手術	げんあつしゅじゅつ		0	0	decompression surgery; surgery under decompression
+肛門出血	こうもんしゅっけつ		0	0	anal bleeding; bleeding of the anus
+肛門上皮	こうもんじょうひ		0	0	anal epithelium
+愛羅武勇	あいらぶゆう;アイラブユー;アイ・ラブ・ユー		0	1	I love you
+愛してる;愛死天流	あいしてる		0	0	I love you
+君子蘭	くんしらん		0	0	clivia (esp. drooping clivia, Clivia nobilis); Kaffir lily (Clivia miniata)
+減数分裂	げんすうぶんれつ		0	0	meiosis
+笛鯛	ふえだい;フエダイ		0	1	star snapper (species of fish, Lutjanus stellatus)
+鬼頭;纛	おにがしら;とう=纛		0	0	decorative black flagpole tassel made from tail hair (of a yak, horse, ox, etc.) or dyed hemp
+望むらくは	のぞむらくは		0	0	I pray that; I wish that
+舞脚;舛	まいあし		0	0	kanji "dancing legs" radical (radical 136)
+君主道徳	くんしゅどうとく		0	0	Herrenmoral (master morality, as a philosophical concept of Nietzsche)
+笛小千鳥	ふえこちどり;フエコチドリ		0	1	piping plover (Charadrius melodus)
+掛絡;掛落;掛羅	から		0	0	ring (usu. made of ivory) attached to this waistcoat|netsuke; item attached to a netsuke
+減圧潜水	げんあつせんすい		0	0	decompression diving
+減感剤	げんかんざい		0	0	desensitizer
+目出度し目出度し;愛でたし愛でたし	めでたしめでたし		0	1	and they all lived happily ever after|having a happy ending; ending without incident
+力のモーメント	ちからのモーメント		0	0	moment of force
+力の能率	ちからののうりつ		0	0	moment of force
+減圧症	げんあつしょう		0	0	decompression sickness; the bends
+愛おしむ	いとおしむ	5	0	1	to love; to be attached to; to cherish; to caress
+縛める	いましめる	1	0	0	to bind (with rope, etc.)
+君が代蘭	きみがよらん		0	0	curve-leaf yucca (Yucca recurvifolia)
+力学的エネルギー	りきがくてきエネルギー		0	0	mechanical energy
+肛門期	こうもんき		0	0	anal stage
+辛酉	かのととり;しんゆう		0	0	Metal Rooster (58th year of the sexagenary cycle, e.g. 1921, 1981, 2041)
+力尽きる	ちからつきる	1	0	0	to use up all one's strength
+猛り狂う;たけり狂う	たけりくるう	5	0	0	to rage; to rampage
+減衰定数	げんすいじょうすう		0	0	damping ratio; decay constant
+君側の奸	くんそくのかん		0	0	someone who curries favor with their master while secretly plotting against him
+あて先変更;宛て先変更;宛先変更	あてさきへんこう		0	0	redirection
+宛先アドレス	あてさきアドレス		0	0	destination address
+供給停止	きょうきゅうていし		0	0	outage
+減基数の補数	げんきすうのほすう		0	0	diminished radix complement; radix-minus-one complement
+減算器	げんざんき		0	0	subtracter
+減衰ひずみ	げんすいひずみ		0	0	attenuation distortion
+減衰係数	げんすいけいすう		0	0	attenuation coefficient
+減衰時間	げんすいじかん		0	0	deceleration time
+減衰量	げんすいりょう		0	0	attenuation
+減衰歪み	げんすいひずみ		0	0	attenuation distortion
+減法混色	げんぽうこんしょく		0	0	subtractive mixture colors
+力を合わせる	ちからをあわせる	1	0	0	to join forces; to cooperate
+愛しき	いとしき		0	0	dear
+猛煙	もうえん		0	0	heavy smoke; thick smoke
+愛す	あいす	5	3	0	to love
+掛け持つ;掛持つ	かけもつ	5	0	0	to hold two or more positions concurrently; to do different work concurrently
+供す	きょうす	5	0	0	to offer; to present; to submit; to supply|to serve (food and drink)|to offer (to the gods); to set up (before an alter)
+愛器	あいき		0	0	favourite musical instrument, utensil, etc.
+力相撲	ちからずもう		0	0	sumo wrestling using strength instead of technique
+講	こう		0	0	(Buddhist) lecture meeting|religious association|mutual assistance association (i.e. for financial assistance)
+愛飲家	あいいんか		0	0	habitual drinker
+君子危うきに近寄らず;君子危うきに近よらず	くんしあやうきにちかよらず		0	0	a wise man keeps away from danger
+君子豹変す	くんしひょうへんす		0	0	A wise man changes his mind, a fool never
+笛吹けども踊らず	ふえふけどもおどらず		0	0	we have piped unto you and ye have not danced; people ignoring one's invitation or effort to do something together
+講義摘要	こうぎてきよう		0	0	syllabus
+望遠レンズ	ぼうえんレンズ		0	0	telephoto lens
+螺;辛螺	にし;ら=螺;ニシ		0	1	small spiral-shelled snail; spiral shellfish
+肛門性交	こうもんせいこう		0	0	anal sex; anal intercourse
+愛情表現	あいじょうひょうげん		0	0	expression of love; showing love
+肛門括約筋	こうもんかつやくきん		0	0	anal sphincter
+梛筏	なぎいかだ;ナギイカダ		0	1	butcher's broom (Ruscus aculeatus)
+たけり立つ;猛り立つ;哮り立つ	たけりたつ	5	0	0	to rage|to howl
+力線	りきせん		0	0	line of force
+力への意志	ちからへのいし		0	0	will to power
+愛し愛される	あいしあいされる	1	0	0	to love and be loved back; to love and be loved in return; to give and receive love
+減却	げんきゃく		0	0	reduction; decrease
+力芝	ちからしば;チカラシバ		0	1	Chinese fountain grass (Pennisetum alopecuroides)
+愛聴	あいちょう		0	0	loving listening to something; loving to listen to something
+講和条件	こうわじょうけん		0	0	peace terms; conditions of peace
+笛奴鯛	ふえやっこだい;フエヤッコダイ		0	1	longnose butterfly fish (Forcipiger flavissimus, species of butterflyfish from the Indo-Pacific); forcepsfish
+講義室	こうぎしつ		0	0	lecture hall; lecture room
+掛行灯	かけあんどん		0	0	paper lantern that can be hung outside of a house or store
+洛中洛外図	らくちゅうらくがいず		0	0	views in and around the city of Kyoto (paintings and drawings)
+餛飩	こんとん;こんどん		0	0	steamed manjū; steamed mochi
+掛け布	かけふ		0	0	cloth covering
+力本説	りきほんせつ		0	0	dynamism
+講義資料	こうぎしりょう		0	0	lecture materials
+辛未	かのとひつじ;しんび		0	0	Metal Sheep (8th year of the sexagenary cycle, e.g. 1931, 1991, 2051)
+辛巳	かのとみ;しんし		0	0	Metal Snake (18th year of the sexagenary cycle, e.g. 1941, 2001, 2061)
+辛卯	かのとう;しんぼう		0	0	Metal Rabbit (28th year of the sexagenary cycle, e.g. 1951, 2011, 2071)
+辛丑	かのとうし;しんちゅう		0	0	Metal Ox (38th year of the sexagenary cycle, e.g. 1961, 2021, 2081)
+減光	げんこう		0	0	light reduction; dimming of a light
+減光フィルター	げんこうフィルター		0	0	neutral-density filter
+愛想を振りまく;愛想を振り撒く	あいそをふりまく	5	0	0	to make oneself pleasant to everybody
+力押し	ちからおし		0	0	brute force approach (esp. in a video game)
+洛南	らくなん		0	0	south of the capital|southern part of Kyoto
+紛失物	ふんしつぶつ		0	0	lost item; lost article
+放物面;抛物面	ほうぶつめん		0	0	paraboloid
+力を込める	ちからをこめる	1	0	0	to put one's strength into
+鴛鴦茶	えんおうちゃ;ユンヨンチャー		0	0	drink of black tea mixed with coffee
+愛染	あいぜん		0	0	being drawn to something one loves; amorous passion|Ragaraja (esoteric school deity of love)
+愛嬌者;愛敬者	あいきょうもの		0	0	pleasant person; attractive person; animal liked by all because of its cuteness
+講談本	こうだんぼん		0	0	book of oral narratives; story book
+供え餅;供え餠	そなえもち		0	0	offering of mochi rice cakes; mochi rice cakes used as offering
+辛子味噌;からし味噌;芥子味噌	からしみそ		0	0	miso mixed with mustard
+掛かり負け;掛り負け	かかりまけ		0	0	expenses being higher than profits
+庸;力代	よう=庸;ちからしろ		0	0	tax paid to avoid forced labor (ritsuryo period); tax in kind
+かせ糸;綛糸;桛糸	かせいと		0	0	reeled thread
+愛酒	あいしゅ		0	0	love of alcohol; drinker
+愛想も小想も尽き果てる;愛想もこそも尽き果てる	あいそもこそもつきはてる	1	0	0	to be completely disgusted with; to be absolutely fed up with; to run out of patience with
+肛門性格	こうもんせいかく		0	0	anal character (in psychoanalysis)
+君沢形	きみさわがた		0	0	schooner style ship built at the end of the Shogunate
+供給不足	きょうきゅうぶそく		0	0	short supply; supply shortage
+梛;竹柏;椛	なぎ;ちくはく=竹柏;ナギ		0	1	nagi (species of conifer, Nageia nagi)
+供奉僧	ぐぶそう		0	0	monk who attends to the principal image of a temple|Buddhist monk serving at an attached Shinto shrine
+供僧	ぐそう		0	0	monk who attends to the principal image of a temple|Buddhist monk serving at an attached Shinto shrine
+減弱	げんじゃく		0	0	reduction; weakening; attenuation; diminution
+掛け流し	かけながし		0	0	free-flowing (hot spring, irrigation, etc.)
+望み見る	のぞみみる	1	0	0	to gaze into the distance
+供給連鎖	きょうきゅうれんさ		0	0	supply chain
+供給網	きょうきゅうもう		0	0	supply network; supply chain; distribution network
+供給連鎖管理	きょうきゅうれんさかんり		0	0	supply chain management; SCM
+辛亥革命	しんがいかくめい		0	0	Xinhai Revolution (1911)
+望遠魚	ぼうえんぎょ;ボウエンギョ		0	1	telescopefish (Giganturidae spp., esp. species Gigantura chuni)
+猛訓練	もうくんれん		0	0	hard training; intensive training
+講師料	こうしりょう		0	0	lecture fee; teaching fee
+猛反対	もうはんたい		0	0	strong opposition; vehement opposition
+笛柱	ふえばしら		0	0	upstage left pillar (on a noh stage), next to the flute player
+笛座	ふえざ		0	0	flute-player seating area (noh), behind upstage left
+猛反発	もうはんぱつ		0	0	furious opposition; strong opposition; vehement protest
+愛嬌黒子;愛敬黒子	あいきょうぼくろ		0	0	beauty spot
+係;掛	がかり		0	0	charge; duty; person in charge; official
+縛め;戒め	いましめ		0	0	bonds; bondage; binding
+供給過剰	きょうきゅうかじょう		0	0	oversupply (of goods, etc.); excessive supply
+減車	げんしゃ		0	0	reduction in the number of vehicles, carriages, etc.; reduction in vehicle runs (bus, taxi, etc.)
+減価償却費	げんかしょうきゃくひ		0	0	depreciation cost; depreciation expense
+講習料	こうしゅうりょう		0	0	course fees; training fees
+君ら;君等	きみら		0	0	you guys; buddies; pals; you lot
+弛緩性麻痺	しかんせいまひ		0	0	flaccid paralysis
+減税政策	げんぜいせいさく		0	0	tax cut policy; tax reduction policy; tax-abatement policy
+愛着理論	あいちゃくりろん		0	0	attachment theory
+君の瞳に乾杯	きみのひとみにかんぱい		0	0	here's looking at you, kid; cheers to your eyes
+力が入る	ちからがはいる;りきがはいる	5	0	0	to be filled with strength; to be filled with effort; to be under strain; to be under pressure|to be enthusiastic about|to be tired (ironic)
+力をつける;力を付ける	ちからをつける	1	0	0	to build up one's strength; to get stronger|to give (someone) strength; to cheer (someone) up; to encourage (someone)
+辛さ	つらさ		0	1	pain; bitterness
+辛み	つらみ		0	1	pent-up resentment; grudges and hard feelings
+合縁;合い縁;相縁;愛縁	あいえん		0	0	good relationship
+肛門直腸	こうもんちょくちょう		0	0	anorectal
+洛学	らくがく		0	0	Luo Xue school (neo-Confucianist school)
+洛叉;落沙	らくしゃ		0	0	lakh; 100,000 (Indian numbering system)
+洛中尽くし	らくちゅうづくし		0	0	comprehensive list of famous places in Kyoto accompanied with pictures and text
+洛中払い	らくちゅうばらい		0	0	exile from Kyoto (Edo-period punishment)
+愛敬毛	あいきょうげ		0	0	straggling hair; hair too short to be tied or arranged with the rest of the hair (typically around the sideburns); lovelock
+愛嬌商売	あいきょうしょうばい		0	0	occupation where charm is necessary to succeed
+愛嬌付く	あいきょうづく	5	0	0	to become lovely; to become charming; to become sweet (facial features, etc.)
+愛敬の餅	あいきょうのもちい		0	0	Heian-period ceremony where a newlywed groom and bride eat a rice-cake on the third night after the wedding ceremony
+愛敬紅	あいきょうべに		0	0	lipstick that actors put on their earlobes, cheeks and corners of eyes|lipstick discreetly put on the earlobes or the corners of the eyes (by women)
+愛敬らしい	あいきょうらしい	i	0	0	lovely; sweet
+愛妓	あいぎ		0	0	favored geisha; beloved geisha; geisha somebody is showing favor to
+愛敬付く	あいぎょうづく	5	0	0	to have a charming face, voice, personality, etc.; to be charming
+愛玉子	あいぎょくし;オーギョーチー;アイギョクシ		0	1	Ficus pumila var. awkeotsang (variety of climbing fig)
+愛琿条約	アイグンじょうやく		0	0	Treaty of Aigun (1858)
+愛校	あいこう		0	0	love for one's current school or alma mater
+愛好会	あいこうかい		0	0	club (esp. for devotees or fanciers of some subject or activity)
+愛恤;哀恤	あいじゅつ		0	0	helping somebody out of pity
+猛犬注意	もうけんちゅうい		0	0	Beware of dog
+紛うことなき;紛う事無き;紛うこと無き;紛う事なき	まごうことなき;まがうことなき		0	1	undoubted; unmistakable; definite
+紛う方なく;紛うかたなく;紛う方無く;まごう方なく;紛うかた無く	まごうかたなく;まがうかたなく=紛う方なく,紛うかたなく,紛う方無く,紛うかた無く		0	1	undoubtedly; unmistakably; definitely
+愛寵	あいちょう		0	0	favor; favour
+愛聴盤	あいちょうばん		0	0	one's favorite music disc, LP album, etc.
+猛抗議	もうこうぎ		0	0	vehement objection; bitter opposition
+君父	くんぷ		0	0	master and father
+君父の讐は倶に天を戴かず	くんぷのあだはともにてんをいただかず		0	0	not wanting to live in the same world as one's father's or lord's enemies; being prepared to sacrifice one's life to avenge one's father or lord
+君	ぎみ		0	0	suffix appended to somebody else's family members
+猛虎弁	もうこべん		0	0	thick Osaka dialect (as supposedly spoken by Hanshin Tigers fans)
+辛味噌;辛みそ	からみそ		0	0	high-salt miso; salty miso
+訛言	かげん		0	0	non-standard pronunciation; dialect|mistaken rumor; baseless gossip
+肛門弁	こうもんべん		0	0	anal valve; valvulae anales
+愛玩犬	あいがんけん		0	0	pet dog; non-sporting dog
+輛;輌	りょう		0	0	counter for carriages (e.g. in a train); counter for vehicles
+ぼうえんきょう座;望遠鏡座	ぼうえんきょうざ		0	0	Telescopium (constellation); the Telescope
+掛け米;掛米	かけまい		0	0	rice bought and sold on a rice exchange|rice used to produce unrefined sake|rice paid as rent
+愛国歌	あいこくか		0	0	patriotic song|The Patriotic Song (e.g. Aegukga, national anthem of South Korea)
+愛迷	あいめい		0	0	straying from love; falling out of love; lost love
+掛け湯	かけゆ		0	0	pouring hot water on oneself before entering the bathtub; hot water poured on oneself before entering the bathtub|pouring hot water on oneself repeatedly (type of hot-spring cure)
+力の続く限り	ちからのつづくかぎり		0	0	as long as one's strength lasts
+猛勉	もうべん		0	0	studying hard; cramming
+愛しむ	いとしむ	5	0	1	to love; to be attached to; to cherish; to caress
+力拳	ちからこぶし		0	0	clenched fist
+肛後尾	こうごうび		0	0	post-anal tail
+弛まぬ	たゆまぬ		0	1	steady; sound; trustworthy|assiduous; untiring; diligent
+肛後腸	こうこうちょう		0	0	postanal gut; post-anal gut; postcloacal gut
+愛;真	まな		0	0	beloved; dear
+減らし目	へらしめ		0	0	decreasing the number of stitches (knitting)
+愛着がわく;愛着が湧く	あいちゃくがわく	5	0	0	to grow fond of; to grow attached to; to become enamoured with
+ハシバミの実;はしばみの実;榛の実	はしばみのみ=はしばみの実,榛の実;ハシバミのみ=ハシバミの実		0	0	hazelnut
+脛をかじる;脛を齧る;脛を噛る	すねをかじる	5	0	1	to depend on somebody else's (financial) support (usu. one's parents')
+力が抜ける	ちからがぬける	1	0	0	to grow weak; to become weak; to lose strength
+減胎手術	げんたいしゅじゅつ		0	0	selective reduction operation; multifetal pregnancy reduction
+減胎	げんたい		0	0	selective reduction; multifetal pregnancy reduction
+美しさ;愛しさ	うつくしさ		0	0	beauty
+縛する	ばくする	s	0	0	to bind|to restrain
+縛り	しばり		0	0	binding|regulation; limit|automatically-renewing smartphone contract (with limited cancellation window and high early cancellation fees)
+望みの綱	のぞみのつな		0	0	one's last hope; one's only hope; the last hope
+望粥;餅粥	もちがゆ		0	0	rice gruel with mochi|azuki bean gruel eaten around the 15th day of the first month
+愛想よく;愛想良く	あいそよく		0	0	engagingly; cordially; amiably; sociably
+猛牛	もうぎゅう		0	0	raging bull; ferocious bull
+講会	こうえ		0	0	(Buddhist) lecture meeting
+講会	こうかい		0	0	meeting (esp. of a mutual financing association)
+愛着障害	あいちゃくしょうがい		0	0	attachment disorder
+減災	げんさい		0	0	natural disaster reduction; reduction of the effects of a natural disaster
+減設	げんせつ		0	0	removal (of equipment, facilities, etc.); scaling back; downgrading
+笛竹	ふえたけ		0	0	bamboo flute|bamboo for making flutes|wind and string instruments
+減原発	げんげんぱつ		0	0	reducing dependence on nuclear energy
+愛想のいい	あいそのいい	i	0	0	affable; amiable; sociable; agreeable
+減収減益	げんしゅうげんえき		0	0	decrease in income and profit
+紛争鉱物	ふんそうこうぶつ		0	0	conflict minerals
+減輝	げんき		0	0	decalescence
+供試	きょうし		0	0	(product) under testing
+講壇社会主義	こうだんしゃかいしゅぎ		0	0	academic socialism; professorial socialism
+減磁	げんじ		0	0	demagnetization
+辛く	つらく		0	1	harshly; bitterly; cruelly; badly
+力餅	ちからもち		0	0	fortifying mochi; mochi that improves one's strength|mochi received from one's parents after giving birth|mochi given to a toddler on its first birthday
+力率	りきりつ		0	0	power factor
+減容	げんよう		0	0	volume reduction; reducing volume
+力価	りきか		0	0	titer; titre; potency
+望診	ぼうしん		0	0	the four examinations (in Chinese medicine: seeing, hearing, asking, touching)
+減便	げんびん		0	0	reduction in service (flights, buses, etc.)
+君影草	きみかげそう;キミカゲソウ		0	0	lily of the valley (Convallaria majalis)
+減歩	げんぶ		0	0	reallocating private land to public use (e.g. parks, roads); reduction in the amount of private land following a land reallocation; reducing the area of private land to reallocate it to public uses
+力役	りきやく		0	0	forced labor imposed by the government (e.g. under the ritsuryo system)
+梛木擬	なぎもどき;ナギモドキ		0	1	agathis (genus of evergreen trees); kauri; dammar
+減三和音	げんさんわおん		0	0	diminished chord; diminished triad
+脛節	けいせつ		0	0	tibia (of an insect)
+力を抜く	ちからをぬく	5	0	0	to relax; to release tension from one's muscles; to let go limp
+減流抵抗器	げんりゅうていこうき		0	0	current decreasing resistor
+減流	げんりゅう		0	0	current reduction (usu. electrical)
+紛争ダイヤモンド	ふんそうダイヤモンド		0	0	blood diamond; conflict diamonds; war diamonds
+愛上男	あいうえお		0	0	skilled male lover
+掛取引;掛け取引	かけとりひき		0	0	sales on credit; dealings on credit; on account
+力積	りきせき		0	0	impulse
+猛炎;猛焔	もうえん		0	0	fierce flames; raging flames
+鴛鴦の契り	えんおうのちぎり		0	0	having a happy and harmonious relationship (of a husband and wife)
+供え物	そなえもの		0	0	offering (e.g. to the gods); votive offering
+君子は豹変す	くんしはひょうへんす		0	0	a wise man changes his mind, a fool never; the wise adapt themselves to changed circumstances|the wise make no scruple in suddenly changing their demeanor
+愛い	うい	i	0	0	fine (person); good; nice; splendid
+愛の鞭;愛のむち	あいのむち		0	0	(lesson in) tough love
+君子は周して比せず小人は比して周せず	くんしはしゅうしてひせずしょうじんはひしてしゅうせず		0	0	a wise man keeps wide company; a fool joins a clique
+減塩醤油;減塩醬油	げんえんしょうゆ		0	0	low-salt soy sauce (containing less than 9% salt)
+君子は器ならず	くんしはきならず		0	0	a true gentleman is well-rounded
+愛徳	あいとく		0	0	charity; caritas
+望観	ぼうかん		0	0	observation; looking out (into the distance)
+猛省を促す	もうせいをうながす	5	0	0	to urge (somebody) to reflect sincerely
+愛おしがる	いとおしがる		0	1	to dote upon; to pity; to cherish; to think tenderly of
+すね肉;スネ肉;脛肉	すねにく=すね肉,脛肉;スネにく=スネ肉		0	0	shank (meat)
+減肉	げんにく		0	0	pipe wall thinning
+猛打賞	もうだしょう		0	0	hitting three or more times in a game (NPB)
+肛門腺	こうもんせん		0	0	anal gland
+掛け値なし;掛け値無し	かけねなし		0	0	without exaggeration; truthful; factual
+縛りプレイ;縛りプレー	しばりプレイ=縛りプレイ;しばりプレー=縛りプレー		0	0	bondage (esp. in sexual play); rope bondage|self-imposed challenge (esp. in games); playing a game with extra or new restrictions
+力が付く	ちからがつく	5	0	0	to gain strength; to increase ability
+減枠	げんわく		0	0	reduction (of an allowance, limit, quota, etc.)
+洛北	らくほく		0	0	north of the capital|northern part of Kyoto
+弛み	たゆみ		0	1	relaxing; remitting; slackening
+君主主義	くんしゅしゅぎ		0	0	monarchism; royalism
+講筵	こうえん		0	0	lecture room; lecture
+力攻め	ちからぜめ		0	0	disregarding strategy and using brute force
+紛争地域	ふんそうちいき		0	0	disputed territory; conflict area
+欛柄	はへい		0	0	point (of a conversation, etc.)
+愛は盲目	あいはもうもく		0	0	love is blind
+愛嬌たっぷり	あいきょうたっぷり		0	0	overflowing with charm; full of smiles
+愛憎関係	あいぞうかんけい		0	0	love-hate relationship
+愛憎劇	あいぞうげき		0	0	love-hate relationships drama (movie, etc.)
+君付け	くんづけ		0	0	use of the familiar address "kun"; treating someone with familiarity
+辛物	からもの;からもん		0	0	spicy food
+縛帯	ばくたい		0	0	bandage; dressing|(webbed) harness (esp. parachute)
+望むところ;望む所	のぞむところ		0	0	what one desires; what one hopes for|suits me well; could ask for nothing better; bring it on; make my day
+愛しの	いとしの		0	0	dear; beloved; darling
+愛憎相半ばする	あいぞうあいなかばする	s	0	0	to have mixed feelings of love and hatred; to love and hate equally
+笛吹鯛	ふえふきだい;フエフキダイ		0	1	Chinese emperor (species of emperor bream, Lethrinus haematopterus)
+粛	しゅく		0	0	solemn; respectful; reverent|silent; quiet
+減音	げんおん		0	0	dampening (sound)|diminishing (chord, interval)
+かかりつけ医;掛かりつけ医;掛かり付け医;掛り付け医;掛りつけ医	かかりつけい		0	0	family physician; family doctor
+縛	ばく		0	0	tying up; restraint; restriction; arrest
+力が出る	ちからがでる	1	0	0	to gain strength; to have energy
+際どいところ;際どい所;きわどい所	きわどいところ		0	0	close call; narrow margin; the eleventh hour
+笛子	てきし		0	0	dizi; Chinese bamboo transverse flute
+瑣末主義;些末主義	さまつしゅぎ		0	0	trivialism
+愛媛	えひめ		0	0	Ehime (prefecture)
+愛知	あいち		0	0	Aichi (prefecture)
+愛神	あいしん		0	0	god of love; goddess of love
+力加減	ちからかげん		0	0	amount of force (required to do something); (using the) right amount of force; appropriate use of force
+辛子明太子	からしめんたいこ		0	0	salted cod roe flavored with red pepper
+力編	りきへん		0	0	painstaking piece of work; work of great effort; tour de force; outstanding work
+掛かり稽古	かかりげいこ		0	0	kakari geiko; training performed by an attacker and a defender
+力場	りきば;りょくば		0	0	force field
+宛書;あて書き;宛書き;宛て書き;充て書き	あてがき		0	0	addressee's name and address; mailing address
+宛所;あて所;宛て所;充所;当て所	あてどころ;あてしょ		0	0	address (of a letter, parcel, etc.); destination
+減築	げんちく		0	0	reducing the floor space when remodeling a building
+猛ダッシュ	もうダッシュ		0	0	frantic dash; rushing at full speed

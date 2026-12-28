@@ -1,0 +1,956 @@
+嘶く	いななく	5	0	0	to neigh
+嘶き	いななき		0	1	neigh; whinny; bray
+梶木;旗魚	かじき;カジキ		0	1	marlin; swordfish; spearfish; sailfish
+さり気ない;然り気無い;然り気ない;然りげ無い	さりげない	i	0	1	nonchalant; unconcerned; in a casual manner
+然う然う	そうそう		0	1	so much; so often; so long; particularly|oh, yes!; that's it; I remember|that's right; quite; indeed
+然して;而して	そして;しかして		5	1	and; and then; thus; and now
+ＶＩＰ	ブイアイピー;ビップ;ヴィップ		0	0	very important person; VIP
+ＶＴＯＬ	ブイトール		0	0	vertical take-off and landing; VTOL
+Ｖネック	ブイネック		0	0	V-neck
+猶太	ユダヤ		3	1	Judea (southern Palestine)|Jews
+営み	いとなみ		4	0	activity; action; performance; execution|occupation; business; work|sexual intercourse; sex|preparations
+営む	いとなむ	5	6	0	to run (a business); to operate; to conduct; to practice (law, medicine, etc.)|to carry out; to perform; to lead (a life)|to hold (a Buddhist or Shinto ceremony)
+営業	えいぎょう		7	0	business; trade; operations|sales
+営業マン	えいぎょうマン		0	0	salesman; businessman
+営業時間	えいぎょうじかん		3	0	business hours; opening hours; office hours
+営業収支	えいぎょうしゅうし		0	0	operating balance
+営業中	えいぎょうちゅう		0	0	open (for business)
+営業畑	えいぎょうばたけ		0	0	sales field
+営業部	えいぎょうぶ		0	0	sales department
+営所	えいしょ		0	0	barracks; camp
+営繕	えいぜん		1	0	maintenance and repair; upkeep (of equipment)
+営倉	えいそう		0	0	guardhouse; detention barracks
+営巣	えいそう		1	0	building a nest
+営造	えいぞう		0	0	building; construction
+営団	えいだん		4	0	corporation; foundation
+営利	えいり		6	0	money-making; commercialized; commercialised
+営林	えいりん		0	0	forest management
+営林署	えいりんしょ		1	0	forest service field office
+栄養;営養	えいよう		7	0	nutrition; nourishment
+屋号;家号	やごう		1	0	name of store; trade name (esp. of a sole proprietorship)|stage name (e.g. of actor)
+屋根;家根	やね		7	0	roof
+屋台;屋体;家台	やたい		4	0	cart (esp. a food cart); stall; stand|festival float; portable shrine dedicated to a god and shaped like a house; dancing platform|stage prop fashioned after a large building|framework (of a house, etc.)
+憶説;臆説	おくせつ		0	0	hypothesis; speculation; surmise; conjecture
+憶念;臆念	おくねん		0	0	something one always remembers
+臆病;憶病;おく病	おくびょう		6	0	cowardly; timid; easily frightened
+家	いえ		5	0	house; residence; dwelling|family; household|lineage; family name
+家	うち		5	1	house|one's house; one's home; one's family; one's household
+家	け		4	0	house (e.g. of Tokugawa); family
+家運	かうん		0	0	fortunes of a family
+家屋	かおく		7	0	house; building
+家格	かかく		0	0	family status
+家学	かがく		0	0	hereditary learning
+家鴨;鶩	あひる;アヒル		0	1	domestic duck
+家教	かきょう		0	0	tutor
+家郷	かきょう		0	0	one's homeland; one's old home
+家業	かぎょう		4	0	family business; family trade|one's occupation; one's trade
+家禽	かきん		0	0	poultry; fowls
+家筋	いえすじ		1	0	lineage; pedigree; family line
+家具	かぐ		7	0	furniture
+家具屋	かぐや		0	0	furniture store; furniture dealer
+家兄	かけい		0	0	(my) elder brother
+家系	かけい		6	0	family lineage
+家計	かけい		7	0	household economy; family finances
+家計簿	かけいぼ		4	0	household account book
+家憲	かけん		0	0	family constitution
+家元	いえもと		4	0	head of a school (of music, dance); head family of a school
+家財	かざい		4	0	household belongings; household goods|family fortune; family assets
+家作	かさく		0	0	house for rent; house to let|building a house; built house
+家産	かさん		0	0	family property
+家事	かじ		7	0	housework; domestic chores|family affairs; household matters
+家主	やぬし;いえぬし;いえあるじ		6	0	landlord; landlady|house owner; home owner; head of the household
+家集	かしゅう		1	0	collected waka poems (of a single poet)
+家什	かじゅう		0	0	furniture; fixtures
+家従	かじゅう		0	0	steward; butler; attendant
+家出	いえで		6	0	running away from home; elopement
+家書	かしょ		0	0	letter from home
+家常	かじょう		0	0	family custom
+家職	かしょく		0	0	family trade; family business|steward (of an estate)
+家信	かしん		0	0	word from home
+家臣	かしん		1	0	vassal; retainer
+家人	かじん		4	0	occupant of a house; family member; household member (incl. servant)
+家政	かせい		1	0	household economy; housekeeping; homemaking
+家政婦	かせいふ		4	0	housekeeper; maid
+家声	かせい		0	0	honour of the family; honor of the family
+家相	かそう		0	0	construction of a house (divination term); form of a house
+家蔵	かぞう		0	0	household possessions
+家族	かぞく		7	0	family; members of a family
+家族計画	かぞくけいかく		5	0	family planning
+家族持ち	かぞくもち		0	0	person with a family; family man
+家族達	かぞくたち		0	0	family members
+家族連れ	かぞくづれ		0	0	taking the family along
+家続き	いえつづき		0	0	row of houses
+家宅	かたく		5	0	domicile; premises
+家宅捜査	かたくそうさ		0	0	premises search; household search
+家宅捜索	かたくそうさく		0	0	premises search; household search
+家畜	かちく		6	0	domestic animals; livestock; cattle
+家中;家じゅう;うち中;いえ中	うちじゅう=家中,家じゅう,うち中;かちゅう=家中;いえじゅう=家中,家じゅう,いえ中		1	0	whole family; entire family; all (members of) the family|all over the house; throughout the house|retainer of a daimyo; feudal domain; clan
+家長	かちょう		1	0	patriarch; family head
+家賃	やちん		7	0	rent
+家庭	かてい		7	0	home; family; household
+家庭を顧みない	かていをかえりみない	i	0	0	thinking little of one's family
+家庭科	かていか		4	0	home economics
+家庭教育	かていきょういく		0	0	home education
+家庭教師	かていきょうし		4	0	private tutor; coach; governess
+家庭裁判所	かていさいばんしょ		1	0	family court
+家庭内暴力	かていないぼうりょく		1	0	household violence (esp. adolescent children towards parents); domestic violence
+家庭用	かていよう		0	0	for home (vs business) use; residential use; family use
+家庭欄	かていらん		0	0	family column (newspaper)
+家伝	かでん		0	0	family tradition
+家電	かでん		5	0	household (electrical) appliances; home appliances; consumer electronics
+家兎	かと;いえうさぎ		0	0	domestic rabbit; tame rabbit
+家督	かとく		1	0	heir; successor|family estate; family fortune; inheritance|headship of a family
+家督相続	かとくそうぞく		0	0	succession to headship of a family
+家内	かない;やうち		6	0	(my) wife|inside the home; one's family
+家扶	かふ		0	0	steward
+家父長制	かふちょうせい		0	0	patriarchy; system of patriarchy
+家風	かふう;いえかぜ		0	0	family tradition
+家柄	いえがら		6	0	social standing of a family; lineage; parentage; pedigree|good family
+家宝	かほう		0	0	heirloom
+家法	かほう		0	0	family code
+家僕	かぼく		0	0	houseboy; manservant
+家名	かめい		1	0	family name; house name|family honour; family honor
+家鳴り	やなり		0	0	rattling of a house
+家紋	かもん		1	0	family crest
+家来;家礼;家頼	けらい		1	0	retainer; retinue; servant
+家令	かれい		0	0	steward; butler
+家例	かれい		0	0	family custom
+家路	いえじ		1	0	the road home
+家老	かろう		1	0	chief retainer; daimyo's minister
+架かる	かかる	5	0	0	to span; to bridge; to cross; to straddle
+架空	かくう;がくう		7	0	fictitious; imaginary; fanciful; fabricated|aerial; overhead
+架上	かじょう		0	0	on the shelf
+架設	かせつ		1	0	construction; building
+架線	かせん;がせん		1	0	overhead power line; aerial wiring|overhead line (for trains, trams, etc.); overheard wire
+架台	かだい		0	0	stand; frame; abutment
+覚える;憶える	おぼえる	1	6	0	to memorize; to memorise; to commit to memory; to learn by heart|to learn; to pick up; to acquire|to feel|to think; to regard
+缶;罐;鑵	かん;カン		7	0	can; tin|canned food
+缶ジュース	かんジュース		0	0	canned juice; canned soft drink; can of juice; can of soft drink
+缶詰;缶詰め;罐詰め;罐詰	かんづめ		6	0	canned food; tinned food|confining someone (e.g. so they can concentrate on work)|being stuck in a confined space
+缶切り	かんきり		0	0	can opener
+供;伴;侶	とも		6	0	companion; follower; attendant; retinue
+共に;倶に;供に	ともに		7	1	together; jointly|at the same time; with; as ...; including|both
+倶楽部	クラブ		7	1	club; fraternity; sorority; clubhouse
+倶者	くしゃ		0	0	Buddhist sect originating in the seventh century
+倶発	ぐはつ		0	0	concurrence
+蚕;蠶	かいこ;カイコ		1	0	silkworm (Bombyx mori)
+治具;冶具	ジグ		0	1	jig (tool)
+守宮;家守	やもり;しゅきゅう=守宮;ヤモリ		0	1	gecko; house lizard
+庶子	しょし		0	0	illegitimate child
+庶民	しょみん		7	0	common people; ordinary people; masses
+庶民劇	しょみんげき		0	0	drama of ordinary people
+庶民的	しょみんてき		1	0	popular; folksy; plebeian; ordinary
+庶務	しょむ		1	0	general affairs
+庶務課	しょむか		0	0	general affairs section
+諸事;庶事	しょじ		0	0	various matters; everything
+尚;猶;尚お;猶お	なお		7	1	still; yet|more; still more; greater; further|as ...; like ...|furthermore; in addition; moreover; note that ...
+尚更;なお更;尚さら;猶更;猶さら	なおさら		5	1	still more; even more; all the more|still less; even less
+情勢;状勢	じょうせい		7	0	state of things; state of affairs; condition; situation
+状	じょう		5	0	form; shape; appearance|state; condition; circumstances|letter; correspondence
+状況;情況	じょうきょう		7	0	state of affairs (around you); situation; circumstances
+状況によって	じょうきょうによって		0	0	depending on the situation; depending on circumstances
+状態;情態	じょうたい		7	0	state; condition; situation; appearance
+垂木;たる木;椽;榱;架	たるき;はえき=榱		0	0	rafter
+制	せい		5	0	system; organization; organisation; imperial command
+制する	せいする	s	4	0	to hold back (e.g. emotions); to rein in (e.g. a horse, unruly people); to bridle|to get the better of|to control; to command
+制圧	せいあつ		4	0	gaining total control (of people or counties); suppression; oppression; control
+制海権	せいかいけん		0	0	control of the sea; command of the sea
+制球	せいきゅう		5	0	(pitcher's) control
+制球力	せいきゅうりょく		0	0	(pitcher's) control
+制空	せいくう		0	0	mastery of the air
+制空権	せいくうけん		1	0	control of the air; air supremacy
+制限	せいげん		7	0	restriction; restraint; limitation; limit
+制限外の字	せいげんがいのじ		0	0	forbidden kanji
+制限漢字	せいげんかんじ		0	0	restricted Chinese characters
+制限事項	せいげんじこう		0	0	restriction; limitation
+制限速度	せいげんそくど		0	0	speed limit
+制御コード	せいぎょコード		0	0	control code
+制御システム	せいぎょシステム		0	0	control system
+制御下	せいぎょか		0	0	under control
+制御装置	せいぎょそうち		0	0	controller; control unit
+制御盤	せいぎょばん		0	0	control panel; switchbox
+制裁	せいさい		7	0	sanctions; punishment
+制作	せいさく		7	0	work (film, book)|production; creation; turning (something) out; development
+制作室	せいさくしつ		0	0	studio; workshop
+制札	せいさつ		0	0	roadside prohibition-edict boards
+制酸剤	せいさんざい		0	0	anti-acid preparation
+制止	せいし		6	0	control; check; restraint; inhibition
+制勝	せいしょう		0	0	victory; championship
+制定	せいてい		7	0	enactment; establishment; creation
+制度	せいど		7	0	system; institution; organization; organisation
+制動	せいどう		1	0	braking (mechanism)
+制動機	せいどうき		0	0	brake
+制動手	せいどうしゅ		0	0	brakeman
+制動放射	せいどうほうしゃ		0	0	bremsstrahlung; X-rays produced when fast electrons pass through matter
+制覇	せいは		5	0	conquest; domination; mastery
+制服	せいふく		7	0	uniform
+制服制帽	せいふくせいぼう		0	0	cap and uniform
+制帽	せいぼう		0	0	regulation cap; school cap
+制約	せいやく		7	0	limitation; restriction; condition; constraints
+制約条件	せいやくじょうけん		0	0	limiting conditions; constraint
+制約伝搬	せいやくでんぱん		0	0	constraint propagation
+制欲;制慾	せいよく		0	0	control of passions; control of appetite
+制令	せいれい		0	0	regulations
+そう言う;然ういう;然う言う;然うゆう	そういう=そう言う,然ういう,然う言う;そうゆう=そう言う,然う言う,然うゆう		3	1	such; like that; that sort of; very
+然	ぜん		0	0	-like
+然も	さも		0	1	really (seem, appear, etc.); truly; evidently|in that way
+然も無いと;然もないと	さもないと		0	1	otherwise; or else; if not
+然らずんば	しからずんば		0	1	if not so
+然る	さる;しかる		0	1	a particular; a certain|that kind of; such a
+然るに;而るに	しかるに		0	1	however; nevertheless; but; and yet
+然るべき;然る可き	しかるべき		0	1	proper; appropriate; due; suitable
+然程;左程	さほど		0	1	(not) so; (not) particularly; (not) very; (not) that much
+舵;梶;楫;檝	かじ		6	0	rudder; helm
+帯;帶	おび;たらし		5	0	obi; kimono sash|paper wrapper on books, CDs, etc.|band; belt; strip|cingulum|radio or television program broadcast in the same time slot on all or most days
+茶	ちゃ		7	0	tea|tea plant (Camellia sinensis)|tea preparation; making tea|brown
+茶巾;茶きん	ちゃきん		0	0	tea cloth; tea napkin
+茶筅;茶せん;茶筌	ちゃせん		0	0	tea whisk; bamboo whisk for making Japanese tea|hair style where the hair is tied up in a bundle on the back of the head (resembling the shape of a tea whisk)
+茶の間	ちゃのま		6	0	living room (Japanese-style)
+茶の湯	ちゃのゆ		1	0	tea ceremony
+茶屋	ちゃや		4	0	teahouse; (Edo period) rest stop|(geisha) teahouse; establishment where patrons are entertained by geisha|tea house (that sells tea); tea dealer
+茶化す	ちゃかす	5	0	0	to poke fun at; to make fun of; to send up
+茶菓	さか;ちゃか		0	0	tea and cakes; refreshments
+茶菓子	ちゃがし		0	0	cake served with tea; teacake
+茶会	ちゃかい;さかい		1	0	tea party; get-together|tea ceremony
+茶褐色	ちゃかっしょく		1	0	dark reddish-brown; liver color
+茶器	ちゃき		0	0	tea utensils|container for powdered green tea (tea ceremony)
+茶室	ちゃしつ		1	0	tearoom; tea house; tea-ceremony room; tea arbour
+茶杓	ちゃしゃく		0	0	bamboo tea spoon for making Japanese tea
+茶色;ちゃ色;茶いろ	ちゃいろ		6	0	light brown; tawny
+茶袋	ちゃぶくろ		0	0	teabag
+茶柱	ちゃばしら		0	0	upright-floating tea stalk (considered a lucky omen)
+茶摘み	ちゃつみ		0	0	tea harvesting (picking)
+茶筒	ちゃづつ		0	0	tea caddy
+茶道	さどう;ちゃどう		6	0	tea ceremony; Way of Tea
+茶道具	ちゃどうぐ		0	0	tea utensils
+茶畑	ちゃばたけ		0	0	tea plantation; tea field
+茶髪	ちゃぱつ		0	0	hair dyed brown
+茶飯事	さはんじ		0	0	commonly occurring thing; commonplace event; bread and butter item
+茶番	ちゃばん		1	0	farce; charade|person who serves tea|short and humorous improvised sketch (originating from Edo-era kabuki)
+茶番狂言	ちゃばんきょうげん		0	0	farce; burlesque; low comedy
+茶番的	ちゃばんてき		0	0	farcical; comical
+茶舗	ちゃほ		0	0	tea store
+茶目	ちゃめ		0	0	playful; mischievous|joker; prankster; scamp; rascal|brown eyes
+茶目る	ちゃめる	5	0	0	to play pranks
+茶碗蒸し;茶碗蒸	ちゃわんむし		0	0	chawanmushi; savoury steamed egg custard with chicken, mushrooms, etc. (savory)
+舶来	はくらい		1	0	imported; foreign-made
+舶来品	はくらいひん		0	0	imported article; imported goods
+父	ちち;とと;ちゃん;てて;かぞ;かそ;しし;あて		7	0	father
+父の日	ちちのひ		1	0	Father's Day (3rd Sunday of June)
+父兄	ふけい		5	0	guardians; parents|father and older brother
+父兄会	ふけいかい		0	0	parents' association
+父系	ふけい		0	0	paternal line; father's side of the family
+父子	ふし		4	0	father and child; father and son; father and daughter
+父上	ちちうえ		0	0	father (esp. used in samurai families prior to the Meiji period)
+父親	ちちおや		7	0	father
+父母	ふぼ;ちちはは;ててはは;かぞいろは;ぶも;かぞいろ		7	0	father and mother; parents
+父方	ちちかた		1	0	father's side of family|paternal (grandfather, uncle, etc.)
+然し;併し	しかし		5	1	however; but
+然しながら;併し乍ら;然し乍ら	しかしながら		0	1	however; nevertheless
+然も;而も;併も	しかも		5	1	moreover; furthermore|nevertheless; and yet
+蔑む;貶む	さげすむ	5	5	0	to scorn; to despise; to hold in contempt; to look down on
+悶える	もだえる	1	0	0	to writhe (in pain); to be in agony|to be anguished; to be agonized; to be troubled
+悶死	もんし		0	0	death in agony
+悶着	もんちゃく		0	0	trouble; quarrel; dispute
+冶	や		0	0	melting
+冶金	やきん		1	0	metallurgy
+冶金学	やきんがく		0	0	metallurgy (the science)
+冶金学者	やきんがくしゃ		0	0	metallurgist
+冶工	やこう		0	0	metallurgical worker
+猶子	ゆうし		0	0	nephew (like a son); another child considered as one's own
+猶予	ゆうよ		7	0	postponement; deferment; extension (of time)
+猶予なく	ゆうよなく		0	0	without delay; promptly
+様;方;状	さま		4	0	Mr.; Mrs.; Miss; Ms.|makes a word more polite (usu. in fixed expressions)|state; situation; appearance; manner
+溶かす;解かす;融かす;熔かす;鎔かす	とかす	5	6	0	to dissolve|to melt
+溶く;融く;鎔く;熔く	とく	5	5	0	to dissolve (paint); to scramble (eggs); to melt (metal, etc.); to mix (water with flour, etc.)
+溶けやすい	とけやすい	i	0	0	soluble
+溶ける;融ける;解ける;熔ける;鎔ける	とける	1	5	0	to melt; to thaw; to fuse|to dissolve
+溶け合う;溶合う;融け合う	とけあう	5	1	0	to melt together
+溶け込む;解け込む;融け込む;溶込む;解込む;溶けこむ;とけ込む	とけこむ	5	6	0	to melt into; to dissolve into; to merge into|to blend into (surroundings); to fit in; to adapt to; to integrate
+溶液	ようえき		4	0	solution (liquid)
+溶解;熔解;鎔解	ようかい		1	0	dissolution; dissolving; solution (e.g. chemical)|melting; liquefying; fusion
+溶岩;熔岩	ようがん		5	0	lava
+溶鉱炉;熔鉱炉;鎔鉱炉	ようこうろ		1	0	smelting furnace; blast furnace
+溶剤;溶材;熔剤	ようざい		1	0	solvent; solution; flux|hot charge
+溶接;熔接;鎔接	ようせつ		4	0	weld; welding
+溶媒	ようばい		1	0	solvent
+溶発	ようはつ		0	0	ablative shield (rocket)
+溶融;熔融	ようゆう		1	0	melting; fusion
+侶伴	りょはん		0	0	companion
+伶人	れいじん		0	0	court musician; minstrel
+嬶天下	かかあでんか		0	0	extremely overbearing wife
+掣肘;制肘	せいちゅう		0	0	restraint; restriction; control; check
+窶れる	やつれる	1	5	1	to be haggard; to be gaunt; to be emaciated; to be worn out (e.g. illness, worry)
+褶曲;皺曲	しゅうきょく		0	0	bend; geologic fold
+褶襞;皺襞	しゅうへき		0	0	folds (e.g. on a mountain)
+貶す	けなす	5	5	1	to speak ill of; to disparage
+颶風	ぐふう		0	0	tornado; hurricane; typhoon
+家居	いえい;かきょ		0	0	staying at home
+家君	いえぎみ;かくん		0	0	head of the house
+家訓	かくん;かきん		0	0	family precepts; family motto; rule of the home
+茶店	さてん;ちゃみせ		1	0	tea house
+家々;家家	いえいえ		0	0	each house; every house; many houses
+家並み;家並;屋並み;屋並	いえなみ=家並み,家並;やなみ		1	0	row of houses|each house; every house; every door
+憶測;臆測	おくそく		5	0	guess; speculation; supposition
+思う;想う;念う;憶う;懐う;惟う	おもう	5	7	0	to think; to consider; to believe; to reckon|to think (of doing); to plan (to do)|to judge; to assess; to regard|to imagine; to suppose; to dream|to expect; to look forward to
+家門	かもん		0	0	one's family; one's clan
+制御;制禦;制馭	せいぎょ		7	0	control (of a machine, device, etc.)|control (over an opponent, one's emotions, etc.); governing; management; suppression
+制御器;制御機	せいぎょき		0	0	controller; regulator
+茶さじ;茶匙	ちゃさじ		0	0	teaspoon
+茶々;茶茶	ちゃちゃ;チャチャ		0	0	interruption (e.g. of a conversation)
+茶々を入れる;チャチャを入れる;ちゃちゃを入れる;茶々をいれる;茶茶を入れる	ちゃちゃをいれる=茶々を入れる,ちゃちゃを入れる,茶々をいれる,茶茶を入れる;チャチャをいれる=チャチャを入れる	1	0	0	to interrupt (with frivolous remarks, silly jokes, etc.); to butt in; to make teasing remarks
+茶漬け;茶漬;茶づけ	ちゃづけ		1	0	chazuke; cooked rice with green tea poured on it
+茶碗;茶わん	ちゃわん		6	0	rice bowl; tea cup; teacup
+蕩ける;盪ける;溶ろける	とろける	1	0	1	to melt (and become soft or liquid)|to be enchanted (by); to be charmed; to be bewitched
+悶々;悶悶	もんもん		0	0	anguished; distressed; worried; discontented|horny
+怜悧;伶俐	れいり		0	0	clever; bright; sharp; wise
+庶政;諸政	しょせい		0	0	political affairs; all phases of government
+父さん	とうさん		6	0	father; dad; papa; pa
+然うして	そうして		5	1	and; like that
+営業所	えいぎょうしょ		5	0	business office; place of business
+営農	えいのう		4	0	farming; agriculture
+家裁	かさい		4	0	family court
+家庭内	かていない		4	0	domestic; in the family
+制憲	せいけん		0	0	establishment of a constitution
+庶幾	しょき		0	0	desire; hope
+然諾	ぜんだく		0	0	consent; saying yes
+茶園	ちゃえん;さえん		0	0	tea plantation; tea shop
+茶しぶ;茶渋	ちゃしぶ		0	0	tea incrustation; tea stains (on teeth, cups, etc.)
+舶載	はくさい		0	0	ocean transportation; importation
+架橋	かきょう		6	0	bridge building; bridge|cross-linking
+茶話会	さわかい;ちゃわかい		0	0	tea party
+溶きがらし	ときがらし		0	0	mustard paste
+尚又;なお又;尚また;猶又;猶また	なおまた		0	1	further; besides; moreover; in addition to
+尚のこと;尚の事;なおの事;猶のこと;猶の事	なおのこと		0	1	all the more; still more
+憶断;臆断	おくだん		0	0	jumping to hasty conclusions; conjecture
+制癌剤	せいがんざい		0	0	anti-cancer drug; cancer-inhibiting drug
+父君	ふくん;ちちぎみ		0	0	father
+父老	ふろう		0	0	(village) elder
+耶蘇	やそ;ヤソ		0	0	Christ
+茶盆	ちゃぼん		0	0	tea tray
+茶番劇	ちゃばんげき		0	0	burlesque; low comedy; farce
+庶出	しょしゅつ		0	0	illegitimate birth
+父御	ちちご;ててご		0	0	(another's respected) father
+父なし子;父無し子	ててなしご;ちちなしご		0	0	child whose paternity is unknown; illegitimate child|child whose father is dead; fatherless child
+茶人	ちゃじん;さじん		0	0	master of the tea ceremony|person with eccentric tastes
+茶話	ちゃばなし;ちゃわ;さわ		0	0	chat over tea
+家付き娘;家付娘	いえつきむすめ		0	0	daughter of the home; unmarried woman who owns (the future rights to) a home
+懸け橋;掛け橋;かけ橋;架け橋;懸橋;掛橋;梯;桟	かけはし		0	0	suspension bridge; viaduct; temporary bridge|mediation; go-between
+溶化	ようか		0	0	melting; smelting
+溶岩流	ようがんりゅう		0	0	lava flow
+溶接工	ようせつこう		0	0	welder
+溶接剤	ようせつざい		0	0	welding flux
+溶接機	ようせつき		0	0	welding machine
+溶解力	ようかいりょく		0	0	solubility; solvent power
+溶解性	ようかいせい		0	0	solubility
+溶解炉	ようかいろ		0	0	melting furnace
+溶解度	ようかいど		0	0	solubility
+溶解熱	ようかいねつ		0	0	solution heat
+溶質	ようしつ		0	0	solute
+父母会	ふぼかい		0	0	a parents' association
+父性	ふせい		0	0	paternity
+父性愛	ふせいあい		0	0	paternal love
+父祖	ふそ		1	0	ancestors
+父権	ふけん		0	0	paternal rights|father's right of control as head of the household
+猶予期間	ゆうよきかん		0	0	grace period; moratorium
+茶代	ちゃだい		0	0	a tip
+茶目っ気	ちゃめっけ		0	0	playfulness
+茶托	ちゃたく		0	0	teacup saucer
+茶坊主	ちゃぼうず		0	0	tea-server|flatterer; sycophant
+茶所	ちゃどころ		0	0	tea-growing district
+茶屋酒	ちゃやざけ		0	0	liquor consumed in a teahouse
+茶柄杓	ちゃびしゃく		0	0	tea ladle
+茶釜	ちゃがま		0	0	teakettle (tea ceremony)
+茶席	ちゃせき		0	0	tea room|tea ceremony
+茶瓶	ちゃびん		0	0	teapot
+茶殻	ちゃがら		0	0	used tea leaves
+茶断ち	ちゃだち		0	0	giving up or abstaining from tea
+茶壺;茶壷	ちゃつぼ		0	0	tea jar; tea urn
+茶棚	ちゃだな		0	0	shelf on which tea and tea implements are kept
+茶飲み	ちゃのみ		0	0	tea drinking
+茶飲み友達	ちゃのみともだち		0	0	tea-drinking companion; crony; buddy|spouse married late in life for companionship
+茶飲み茶碗	ちゃのみぢゃわん		0	0	teacup
+茶飲み話	ちゃのみばなし		0	0	chat over tea
+茶飯;茶めし	ちゃめし		0	0	rice boiled in tea flavored with sake and shoyu
+茶腹	ちゃばら		0	0	stomach filled with tea
+茶こし;茶漉し	ちゃこし		0	0	tea strainer
+茶摘み歌	ちゃつみうた		0	0	tea-picking song
+茶寮	ちゃりょう;さりょう		0	0	tea-ceremony room; tea-ceremony hut|restaurant; coffee shop; cafe
+茶箱	ちゃばこ		0	0	tea chest|box for tea utensils (tea ceremony)
+茶請け;茶うけ	ちゃうけ		0	0	cake or snack served with tea
+茶箪笥	ちゃだんす		0	0	cupboard or chest for tea implements
+家人	けにん		0	0	retainer; vassal; servant
+家の子郎党	いえのころうとう		0	0	followers; adherents
+家内工業	かないこうぎょう		0	0	household or cottage industry
+家父	かふ		1	0	one's father
+家付き	いえつき		0	0	attached or belonging to a house
+家付きの娘	いえつきのむすめ		0	0	daughter of the home; unmarried woman who owns (the future rights to) a home
+家宅侵入罪	かたくしんにゅうざい		0	0	(crime of) trespassing; housebreaking
+家宅捜索令状	かたくそうさくれいじょう		0	0	search warrant
+家系図	かけいず		0	0	family tree
+家持ち	いえもち		0	0	homeowner; head of a household
+家庭用品	かていようひん		0	0	household articles
+家庭的	かていてき		0	0	family-oriented; familial
+家庭着	かていぎ		0	0	housedress
+家屋台帳	かおくだいちょう		0	0	house or housing registry
+家屋税	かおくぜい		0	0	house tax
+家屋敷	いえやしき		0	0	estate; homestead; house and land (it stands on); messuage
+家政学	かせいがく		1	0	home economics; domestic science
+家政科	かせいか		0	0	a home economics course
+家蚊	いえか;イエカ		0	1	house mosquito (genus Culex)
+家族手当	かぞくてあて		0	0	a family allowance
+家族制度	かぞくせいど		1	0	a family system
+家族法	かぞくほう		0	0	law governing rights within families
+家禄	かろく		0	0	(historical) hereditary stipend
+家塾	かじゅく		0	0	(historical) government-backed school operated by a scholar out of his home
+家構え	いえがまえ		0	0	appearance or style of a house
+家蠅;家蝿	いえばえ;イエバエ		0	1	housefly (Musca domestica); house fly
+旗魚座;かじき座;梶木座	かじきざ		0	0	Dorado (constellation); the Goldfish; the Swordfish
+梶木鮪	かじきまぐろ		0	0	marlin
+梶の木;楮の木;構の木;穀の木;楫の木	かじのき;カジノキ		0	1	paper mulberry (Broussonetia papyrifera)
+梶棒;舵棒	かじぼう		0	0	shafts (of rickshaws or similar vehicles); thills|tiller; yoke
+状況証拠;情況証拠	じょうきょうしょうこ		0	0	circumstantial evidence
+制限時間	せいげんじかん		0	0	time limit
+制御棒	せいぎょぼう		0	0	control rod
+左様;然様;佐様	さよう		0	1	so; like that|that's right; indeed|let me see...
+訥々;訥訥;吶々;吶吶	とつとつ		0	0	halting (speech); faltering; stammering
+営利会社	えいりがいしゃ		0	0	profit-making company
+営利的	えいりてき		0	0	commercial
+営利事業	えいりじぎょう		0	0	profit-making enterprise
+営利法人	えいりほうじん		0	0	profit-making corporation
+営舎	えいしゃ		0	0	barracks
+営林局	えいりんきょく		1	0	regional forestry office
+営庭	えいてい		0	0	open space within a barracks compound
+営造物	えいぞうぶつ		0	0	building; facility
+営々;営営	えいえい		1	0	hard; unceasing
+営業費	えいぎょうひ		0	0	operating expenses; operating cost
+営業報告書	えいぎょうほうこくしょ		0	0	business report
+営業報告	えいぎょうほうこく		0	0	business report
+状差し	じょうさし		0	0	letter rack
+状袋	じょうぶくろ		0	0	envelope
+悶絶	もんぜつ		0	0	fainting in agony
+庶民金融	しょみんきんゆう		0	0	loans for low-income people
+庶流	しょりゅう		0	0	illegitimate family lineage
+然迄	さまで		0	1	so much
+然る者;さる者	さるもの		0	0	formidable person; shrewd person; someone not to be taken lightly; person of no common order|certain person (e.g. whose name cannot be disclosed); someone
+然う斯う	そうこう		0	1	this and that; one thing or another
+然然;然々	しかじか		0	0	such and such
+然に非ず	さにあらず		0	1	not so
+家を建てる;家をたてる	いえをたてる	1	0	0	to build a house
+溶銑;熔銑;鎔銑	ようせん		0	0	molten iron
+家の外	いえのそと		0	0	outside the house
+家の向き	いえのむき		0	0	aspect of a house
+家を興す	いえをおこす	5	0	0	to raise the reputation of one's family; to found a house
+家を畳む	いえをたたむ	5	0	0	to shut up one's house
+家を継ぐ	いえをつぐ	5	0	0	to succeed to a house
+家計の助け;家計の扶け	かけいのたすけ		0	0	assistance in supporting a family
+家譜	かふ		0	0	pedigree; genealogy
+倶舎宗	くしゃしゅう		0	0	Kusha Sect
+倶利迦羅紋紋;倶利迦羅紋々;俱利迦羅紋紋;俱利迦羅紋々;俱梨伽羅紋紋;俱梨伽羅紋々	くりからもんもん		0	0	tattoo (esp. a tattoo of a flame-wreathed dragon wrapped around and swallowing the tip of an upright sword); person with a tattoo
+さあらぬ体で;然有らぬ体で	さあらぬていで		0	0	with a nonchalant air
+之繞;辶;辵;⻌	しんにょう;しんにゅう		0	0	kanji "road" or "advance" radical (radical 162)
+制酸薬	せいさんやく		0	0	gastric antacid
+茶器組	ちゃきぐみ		0	0	tea set
+溶きほぐす	ときほぐす	5	0	0	to whip an egg; to scramble (e.g. an egg)
+なお良い;尚良い;尚よい;猶良い	なおよい	i	0	0	still better; even better
+舶用機関	はくようきかん		0	0	marine engine
+父母の許	ふぼのもと		0	0	under one's parents roof
+耶嬢	やじょう		0	0	father and mother
+家賃を溜める	やちんをためる	1	0	0	to let the rent fall into arrears
+溶血	ようけつ		0	0	hemolysis
+溶溶;溶々	ようよう		0	0	vast; overflowing with water; spacious
+伶官	れいかん		0	0	court musician
+伶優	れいゆう		0	0	actor
+架	か		1	0	rack; mount; stand
+架間	かかん		0	0	between equipment
+状況意味論	じょうきょういみろん		0	0	situation semantics
+茶を濁す	ちゃをにごす	5	0	0	to evade (questions); to reply evasively; to beat around the bush; to throw up a smoke screen
+営業案内	えいぎょうあんない		0	0	business guide; catalogue; document describing one's business
+営業活動	えいぎょうかつどう		0	0	business activities
+営団地下鉄	えいだんちかてつ		0	0	Teito Rapid Transit Authority subway; Eidan subway
+営利主義	えいりしゅぎ		0	0	commercialism
+家計費	かけいひ		0	0	household expenses
+家出少女	いえでしょうじょ		0	0	runaway girl
+家族意識	かぞくいしき		0	0	sense of family
+家族会議	かぞくかいぎ		0	0	family council
+家族構成	かぞくこうせい		0	0	family structure
+家長制度	かちょうせいど		0	0	patriarchal system
+家庭環境	かていかんきょう		0	0	one's family (home) background (environment)
+家庭菜園	かていさいえん		0	0	kitchen garden
+家庭生活	かていせいかつ		0	0	home (family, domestic) life
+家庭訪問	かていほうもん		0	0	home visitation (esp. a teacher visiting a student's home); home visit; house call
+家庭料理	かていりょうり		0	0	home cooking
+缶ビール	かんビール		0	0	canned beer; can of beer
+状況判断	じょうきょうはんだん		0	0	one's assessment of the situation
+制動灯	せいどうとう		0	0	brake light; stoplight
+茶臼	ちゃうす		0	0	tea grinding mortar (hand mill)
+茶掛け	ちゃがけ		0	0	hanging scroll in a tea-ceremony room
+茶粥	ちゃがゆ		0	0	tea gruel; tea flavoured rice gruel
+父子家庭	ふしかてい		0	0	motherless family
+営為	えいい		1	0	business; occupation
+然らば	しからば		0	1	if so; if it be so; in that case; then
+棕櫚;棕梠;椶櫚	しゅろ;すろ=棕櫚;シュロ		0	1	Chinese windmill palm (Trachycarpus fortunei); Chusan palm; hemp palm
+悶え	もだえ		0	0	agony; anguish
+家禽コレラ	かきんコレラ		0	0	fowl cholera
+家禽ペスト	かきんペスト		0	0	fowl pest
+家事労働	かじろうどう		0	0	housework
+家族療法	かぞくりょうほう		0	0	family therapy
+家畜登録	かちくとうろく		0	0	registration of livestock
+家長権	かちょうけん		0	0	rights of the head of a family
+家庭医	かていい		1	0	family doctor
+家庭看護	かていかんご		0	0	home nursing
+家庭争議	かていそうぎ		0	0	domestic dispute; family trouble
+家庭電気器具	かていでんききぐ		0	0	household electric appliances
+営業日	えいぎょうび		0	0	business day
+架電	かでん		0	0	(making a) telephone call; (having a) telephone conversation; calling; dialing
+茶色い	ちゃいろい	i	0	0	light brown; tawny
+営業経費	えいぎょうけいひ		0	0	operation cost
+営業手法	えいぎょうしゅほう		0	0	business model
+営業損失	えいぎょうそんしつ		0	0	operating loss
+営業秘密	えいぎょうひみつ		0	0	trade secret
+営業利益	えいぎょうりえき		0	0	operating profit
+溶血性連鎖球菌	ようけつせいれんさきゅうきん		0	0	hemolytic streptococcus
+家具調度	かぐちょうど		0	0	household furnishings
+家捜し;家探し	やさがし;いえさがし		0	0	searching an entire house|house-hunting
+具する;倶する	ぐする	s	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+然もなければ;然も無ければ	さもなければ		0	1	otherwise; or else; if not
+然うした	そうした		0	1	such
+娶る	めとる	5	0	1	to marry (a woman); to take to wife; to take in marriage
+溶存	ようぞん		0	0	dissolved|dissolving; dissolution
+溶存酸素	ようぞんさんそ		0	0	dissolved oxygen
+ＶＴＲ	ブイティーアール;ブイティアール		0	0	videotape recorder; VTR|video recording; pre-recorded video shown during a television programme
+茶房	さぼう		0	0	teahouse; coffee shop
+然もなくば;然も無くば	さもなくば		0	1	otherwise; or else; if not
+刳い;蘞い;醶い	えぐい;エグい	i	0	1	harsh (taste, feeling, etc.); acrid; pungent; astringent|sharp (language, question, etc.); biting; harsh|nasty; gross; disgusting; brutal|awesome; amazing; incredible; cool
+溶接打点	ようせつだてん		0	0	welding point
+家族別総当り	かぞくべつそうあたり		0	0	rule prohibiting match-ups between wrestlers from the same family
+家賃が高い	やちんがたかい	i	0	0	expensive to rent|ranked too high for one's abilities (of a wrestler)
+溶滓;熔滓	ようさい;ようし		0	0	slag; molten slug (of metal)
+制汗剤	せいかんざい		0	0	deodorant
+溶連菌感染症	ようれんきんかんせんしょう		0	0	hemolytic streptococcal infection (haemolytic)
+父子相伝	ふしそうでん		0	0	transmission of the secrets of an art, craft, trade or learning from father to son
+家ダニ;家だに;家壁蝨	いえだに=家だに,家壁蝨;いえダニ=家ダニ		0	1	tropical rat mite (Ornithonyssus bacoti)
+然り;爾り	しかり		0	1	yes; yea; aye; affirmative
+溶け込み	とけこみ		0	0	integration (e.g. social); mixing; penetration
+家事見習;家事見習い	かじみならい		0	0	apprenticeship in the running of a household; prospective bride who undertakes an apprenticeship to learn housekeeping
+営業路線	えいぎょうろせん		0	0	railroad (bus) lines (routes) in operation|business plan (policy)
+家系伝説	かけいでんせつ		0	0	family legend
+家財一切	かざいいっさい		0	0	complete set of household goods
+家常茶飯	かじょうさはん		0	0	everyday occurrence; commonplace of life; nothing out of the ordinary
+家族主義	かぞくしゅぎ		0	0	familism; the treatment of society (an organization) as a family
+家族団らん;家族団欒	かぞくだんらん		0	0	happy family circle; sitting in a family circle and enjoying conversation; harmony in a family
+家庭円満	かていえんまん		0	0	family happiness; household harmony
+家庭優先	かていゆうせん		0	0	giving one's family life priority over one's work
+家内安全	かないあんぜん		0	0	safety (well-being) of one's family; peace and prosperity in the household
+家内一同	かないいちどう		0	0	all one's family; one's whole family
+状況把握	じょうきょうはあく		0	0	one's grasp of the situation; knowing how matters stand
+庶民感覚	しょみんかんかく		0	0	sensibilities (feelings, way of thinking) of the common people; popular sentiment
+父祖伝来	ふそでんらい		0	0	hereditary; patrimonial; handed down from generation to generation
+家犬	いえいぬ;イエイヌ		0	1	domestic dog (Canis lupus familiaris)
+窶す;俏す	やつす	5	0	1	to be absorbed in; to lose oneself to|to disguise oneself as; to adorn oneself
+羶血;膻血	せんけつ		0	0	stink of blood or meat|meat-eating barbarian; Westerner
+揺蕩う;猶予う	たゆたう	5	0	1	to sway to and fro; to drift about; to flutter; to flicker|to be fickle; to be irresolute; to vacillate; to waver
+さる事;然ること;然る事	さること		0	1	something like that; that sort of thing|something natural; something plausible
+貶める	おとしめる	1	0	0	to show contempt for; to look down upon; to have a low opinion of|to cause to fall; to make decline
+然る後;しかる後;而後	しかるのち		0	0	thereafter; after doing that; followed by
+嬶;嚊	かかあ;かか		0	0	wife
+邪馬台国;耶馬台国	やまたいこく;やばたいこく		0	0	Yamataikoku; historical Japanese state thought to have existed during the late Yayoi period
+屋;家	や		0	0	(something) shop|somebody who sells (something) or works as (something)|somebody with a (certain) personality trait|house|roof
+然うすれば	そうすれば		3	1	if so; in that case; in that situation
+缶;罐	かま		0	0	boiler
+鐶	かん		0	0	ring; link|open spirals of heavy metal wire twisted into a kettle and used to lift it (tea ceremony)
+缶蹴り	かんけり		0	0	"kick the can" game
+然りとて	さりとて		0	1	however; having said that; but
+家事手伝い	かじてつだい		0	0	domestic help; domestic helper; domestic servant; maid
+家畜商	かちくしょう		0	0	domestic livestock dealer
+父なる神さま	ちちなるかみさま		0	0	God the Father
+架装	かそう		0	0	(car) accessories; factory option|customization (of a car)
+溶媒和物	ようばいわぶつ		0	0	solvate
+茶葉	ちゃば		0	0	tea leaf; tea leaves
+さる事ながら;然る事ながら;然ることながら;然る事乍ら	さることながら		0	1	that goes without saying but also ...; not only that but ...
+溶き卵;とき卵	ときたまご		0	0	beaten egg; eggwash
+家事一切	かじいっさい		0	0	all the domestic (housekeeping) chores
+家族同然	かぞくどうぜん		0	0	(like a) part of the family
+家飲み	いえのみ		0	0	drinking at home (as opposed to going out)
+制す	せいす	5	0	0	to control; to command; to get the better of
+さり気に;然りげに	さりげに		0	1	nonchalantly; unconcernedly; casually
+家電;家デン	いえでん=家電;いえデン=家デン;イエデン		0	0	home telephone; home phone number
+然もありなん	さもありなん		0	1	it's probably so; it stands to reason
+然もあらん	さもあらん		0	1	it's probably so; it stands to reason
+柳樽;家内喜多留	やなぎだる		0	0	lacquered sake barrel (often used at weddings and other celebratory events)
+ＶＲＥ	ブイアールイー		0	0	vancomycin-resistant enterococcus; VRE
+そうは問屋が卸さない;そうは問屋がおろさない;然うは問屋が卸さない	そうはとんやがおろさない		0	0	things don't work that well in the real world; things seldom go as one wishes; that is expecting too much; it won't be that easy
+家電製品	かでんせいひん		0	0	consumer electronics; home appliances
+溶血性尿毒症症候群	ようけつせいにょうどくしょうしょうこうぐん		0	0	hemolytic-uremic syndrome; HUS
+家族性	かぞくせい		0	0	familial
+ＶＩＳＡカード	ビザカード		0	0	Visa (credit) card
+家禽類	かきんるい		0	0	domestic poultry
+缶コーヒー	かんコーヒー		3	0	canned coffee
+然う	そう		3	1	in that way; thus; such|so|so?
+茶巾寿司;茶巾ずし;茶巾寿し;茶巾鮨	ちゃきんずし		0	0	gomokuzushi wrapped in a thin layer of fried egg
+営業許可書	えいぎょうきょかしょ		0	0	business permit
+茶懐石	ちゃかいせき		0	0	simple meal eaten before tea is served
+家族旅行	かぞくりょこう		0	0	family vacation; family trip
+家具付き;家具つき	かぐつき		0	0	furnished (apartment, etc.)
+営業譲渡	えいぎょうじょうと		0	0	transfer of business; business transfer
+営業譲渡契約書	えいぎょうじょうとけいやくしょ		0	0	business transfer agreement
+営業免許税	えいぎょうめんきょぜい		0	0	occupational tax
+家柄差別	いえがらさべつ		0	0	discrimination by birth or rank
+然れば	されば		0	1	therefore; thus; so|well, then ...|that's right; indeed; absolutely
+然ればこそ	さればこそ		0	1	for that very reason; that is exactly why ...|as expected; just as one thought; sure enough
+ＶＡＮ	バン;ヴァン;ブイエーエヌ		0	0	value-added network; VAN
+営業許可申請書	えいぎょうきょかしんせいしょ		0	0	application form for business permit; business permit application form
+Ｖサイン	ブイサイン		0	0	V-sign; hand gesture similar to the peace sign, representing victory or happiness
+ＶＳ	ブイエス;バーサス		0	0	versus; vs.; v.
+ＶＤＳＬ	ブイディーエスエル		0	0	very-high-bit-rate digital subscriber line; VDSL
+家庭裁判所調査官	かていさいばんしょちょうさかん		0	0	family court probation officer
+制度学派	せいどがくは		0	0	institutionalism; institutional school
+家蚕	かさん		0	0	domesticated silkworm
+ＶＨＦ	ブイエッチエフ		0	0	very high frequency; VHF
+制御部	せいぎょぶ		0	0	controller
+制御遺伝子	せいぎょいでんし		0	0	control gene; regulator gene; regulatory gene
+然らば	さらば		0	1	farewell|be that so; in that case
+然ならず	さならず		0	0	it should not be as such
+Ζ;ζ	ゼータ		0	0	zeta
+然;爾	しか		0	0	yeah; uh-huh
+営業分野	えいぎょうぶんや		0	0	business field
+乞い願わくは;希わくは;冀わくは;庶幾わくは	こいねがわくは		0	0	I pray in earnest that; I beg that; I yearn that
+娶わせる;娶せる;妻合わせる;妻合せる;妻せる	めあわせる	1	0	0	to marry off; to espouse to
+缶	ほとぎ		0	0	fat-bodied, small-mouthed earthenware jar for carrying water|water vessel used for a baby's first bath
+缶偏	ほとぎへん		0	0	kanji "jar" radical at left
+然るが故に;しかるが故に	しかるがゆえに		0	0	as such; that being so; for that reason
+然る上は;然上は;しかる上は	しかるうえは		0	0	now that it is as such; since it is as such
+然るべく;然る可く	しかるべく		0	1	appropriately; properly
+然るを;而るを	しかるを		0	0	even so; though that may be
+然なくば	さなくば		0	1	if not; otherwise; or else
+然もあらばあれ	さもあらばあれ		0	1	be that the case, do so; do as you please; in any case
+然らずとも	さらずとも		0	1	even if that isn't the case; even though that isn't the case
+然れども	されども;しかれども		0	1	nevertheless; even then; however; be that as it may
+然れど	されど		0	1	be that as it may; even so; though that be so
+茶の木	ちゃのき		0	0	tea plant (Camellia sinensis)
+茶入;茶入れ	ちゃいれ		0	0	tea container (usually for thick tea used at the tea ceremony)
+倶伎羅;拘枳羅;拘耆羅	くきら		0	0	lesser cuckoo (Cuculus poliocephalus)
+制気口	せいきこう		0	0	diffuser; air supply outlet in air-conditioning system
+家蝙蝠	いえこうもり;イエコウモリ		0	1	Japanese house bat (Pipistrellus abramus)
+茶翅ゴキブリ	ちゃばねゴキブリ;チャバネゴキブリ		0	1	German cockroach (Blattella germanica)
+ＶＸガス	ブイエックスガス;ブイエックス・ガス		0	0	VX (nerve agent)
+梶;構;楮	かじ;カジ		0	1	paper mulberry (Broussonetia papyrifera)
+営々黙々;営営黙黙	えいえいもくもく		0	0	quietly and assiduously
+溶着;熔着	ようちゃく		0	0	weld; welding|deposition
+架ける	かける	1	0	1	to suspend between two points; to build (a bridge, etc.); to put up on something (e.g. legs up on table)
+茶筅羊歯	ちゃせんしだ;チャセンシダ		0	1	maidenhair spleenwort (Asplenium trichomanes)
+家族的な雰囲気	かぞくてきなふんいき		0	0	family atmosphere
+制限戦争	せいげんせんそう		0	0	limited war
+構苺;梶苺	かじいちご;カジイチゴ		0	1	Rubus trifidus (species of raspberry)
+溶岩円頂丘	ようがんえんちょうきゅう		0	0	lava dome
+溶岩ドーム	ようがんドーム		0	0	lava dome
+溶岩台地	ようがんだいち		0	0	lava plateau
+家	か		0	0	-ist; -er
+ん家;家	んち		0	1	's house; 's home
+状況報告	じょうきょうほうこく		3	0	situation report; status report; progress report
+家族滞在	かぞくたいざい		0	0	dependent (e.g. in a family)
+茶立虫;茶柱虫	ちゃたてむし;チャタテムシ		0	1	psocid (any insect of order Psocoptera, which includes booklice)
+家白蟻	いえしろあり;イエシロアリ		0	1	Formosan subterranean termite (Coptotermes formosanus)
+家鳩	いえばと		0	0	domestic pigeon; feral pigeon
+手纏;環;鐶	たまき		0	0	bracer (for the elbow of an archer)
+茶陶	ちゃとう		0	0	tea bowl
+架け橋となる	かけはしとなる	5	0	0	to bridge (e.g. cultural divides, technical differences, etc.); to bring together
+然して	さして		0	1	(not) particularly; (not) especially; (not) very; (not) much
+制限用法	せいげんようほう		0	0	restrictive (of relative pronoun use)
+家の裏	いえのうら		0	0	back of the house
+制動輻射	せいどうふくしゃ		0	0	bremsstrahlung; X-rays produced when fast electrons pass through matter
+溶連菌	ようれんきん		0	0	Streptococcus pyogens
+籬;間狭;笆;架	ませ		0	0	divider between boxes (i.e. for box seats) in a theatre, etc.
+然したる	さしたる		0	1	(any) particular; special; material; perceptible
+然有らぬ;然あらぬ	さあらぬ		0	1	casual; indifferent; nonchalant
+然せる	させる		0	1	worth special consideration
+状態マシン	じょうたいマシン		0	0	state machine
+状態空間	じょうたいくうかん		0	0	state space
+状態見出し語	じょうたいみだしご		0	0	status keyword
+状態情報	じょうたいじょうほう		0	0	state information
+状態遷移	じょうたいせんい		0	0	state change; state transition
+状態遷移図	じょうたいせんいず		0	0	state diagram; state transition diagram
+状態変化	じょうたいへんか		0	0	phase change|state change|transformation
+状態変数	じょうたいへんすう		0	0	state space
+制限なし	せいげんなし		0	0	unlimited; unrestricted
+制限なしトークン	せいげんなしトークン		0	0	nonrestricted token
+制限指定表	せいげんしていひょう		0	0	limited entry table
+制限配信	せいげんはいしん		0	0	restricted delivery
+制限付き	せいげんつき		0	0	limited; restricted; constrained
+制御シーケンス	せいぎょシーケンス		0	0	control sequence
+制御ストリング	せいぎょストリング		0	0	control string
+制御データ項目	せいぎょデータこうもく		0	0	control data item
+制御データ名	せいぎょデータめい		0	0	control data-name
+制御フレーム	せいぎょフレーム		0	0	control frame
+制御ブロック	せいぎょブロック		0	0	control block
+制御プログラム	せいぎょプログラム		0	0	control program
+制御プロセス	せいぎょプロセス		0	0	controlling process
+制御プロセッサ	せいぎょプロセッサ		0	0	control processor
+制御モデル	せいぎょモデル		0	0	control model
+制御域	せいぎょいき		0	0	control area
+制御階層	せいぎょかいそう		0	0	control hierarchy
+制御観測点	せいぎょかんそくてん		0	0	point of control and observation; PCO
+制御機能	せいぎょきのう		0	0	control function
+制御脚書き	せいぎょあしがき		0	0	control footing
+制御局	せいぎょきょく		0	0	control station
+制御系	せいぎょけい		0	0	control system
+制御権	せいぎょけん		0	0	control; control right
+制御言語	せいぎょげんご		0	0	command language; control language
+制御集団	せいぎょしゅうだん		0	0	control group
+制御切れ	せいぎょぎれ		0	0	control break
+制御切れレベル	せいぎょぎれレベル		0	0	control break level
+制御卓	せいぎょたく		0	0	(operator) console
+制御端末	せいぎょたんまつ		0	0	controlling terminal
+制御点	せいぎょてん		0	0	Control Point; CM
+制御頭書き	せいぎょあたまがき		0	0	control heading
+制御部拡張	せいぎょぶかくちょう		0	0	control field extension
+制御文字	せいぎょもじ		0	0	control character
+制御要素	せいぎょようそ		0	0	control elements
+制御流れ	せいぎょながれ		0	0	control flow
+制御領域	せいぎょりょういき		0	0	control area; CA
+制約集号	せいやくしゅうごう		0	0	constraint set
+制約集合	せいやくしゅうごう		0	0	constraint set
+溶融型熱転写プリンタ	ようゆうがたねつてんしゃプリンタ		0	0	phase change printer
+制震;制振	せいしん		0	0	vibration control (in earthquake-resistant construction)
+家事都合	かじつごう		0	0	family reasons; personal reasons
+家庭を持つ	かていをもつ	5	0	0	to have a family (e.g. wife or husband and children); to raise a family
+状態動詞	じょうたいどうし		0	0	stative verb; state verb; non-progressive verb
+具す;倶す	ぐす	5	0	0	to accompany; to follow|to assemble (necessary items); to prepare
+茶湯	ちゃとう		0	0	an offering of tea and hot water made to Buddha or the spirit of the deceased|a tea infusion; tea and hot water|tea ceremony
+茶事	ちゃごと;ちゃじ;さじ		0	0	tea gathering (for the tea ceremony)|some matter concerning tea|family tea gathering held in memory of deceased ancestors
+缶ペン	かんペン;カンペン		0	0	metal pencil box; metal pencil case
+茶腹も一時	ちゃばらもいっとき		0	0	anything is better than nothing; kail spares bread; a bellyful is a bellyful, whether it be meat or drink; tea in the belly (will fill it) for a time
+溶点;溶てん	ようてん		0	0	melting point
+営業停止	えいぎょうていし		0	0	suspension of business
+家庭劇	かていげき		0	0	soap opera
+胡簶;胡籙;箶籙	やなぐい;ころく		0	0	quiver (worn on the right hip; post-Nara period)
+茶花	ちゃばな		0	0	seasonal flowers arranged for a tea ceremony; flowers in a tea room
+制限酵素	せいげんこうそ		0	0	restriction enzyme; restriction endonuclease
+家猫;家ネコ;家ねこ	いえねこ=家猫,家ねこ;いえネコ=家ネコ;イエネコ		0	0	cat (Felis catus); domestic cat|house cat; indoor cat
+家畜化	かちくか		0	0	domestication
+状況倫理	じょうきょうりんり		0	0	situation ethics; situational ethics
+Ｖシネマ	ブイシネマ		0	0	film released direct-to-video (trademark of Toei Company)
+架する	かする	s	0	0	to span (e.g. a stream with a bridge)
+希う;請い願う;庶幾う;冀う;乞い願う	こいねがう	5	0	0	to beg; to request; to beseech; to implore
+茶寿	ちゃじゅ		0	0	108th birthday
+耶蘇教;ヤソ教	やそきょう=耶蘇教;ヤソきょう=ヤソ教		0	0	Christianity
+茶銘	ちゃめい		0	0	name of a tea blend
+茶名	ちゃめい		0	0	tea name (name bestowed upon a tea ceremony practitioner)
+溶食;溶蝕	ようしょく		0	0	corrosion; dissolution
+溶血性貧血	ようけつせいひんけつ		0	0	hemolytic anemia
+溶菌	ようきん		0	0	bacteriolysis
+蔑み;貶み	さげすみ		0	0	contempt
+父系制	ふけいせい		0	0	patrilineal system; patriliny
+父ちゃん	とうちゃん;とっちゃん		0	0	dad; daddy; papa; pa
+営巣地	えいそうち		0	0	nesting place; nesting site; nesting grounds
+営業年度	えいぎょうねんど		0	0	fiscal year; financial year
+臆見;憶見	おっけん		0	0	conjecture
+茶封筒	ちゃぶうとう		0	0	brown envelope; manila envelope
+家畜囲い	かちくかこい		0	0	cattle pen
+然知ったり	さしったり		0	1	here it comes (interjection used when lying in wait for something)|oops!; damn it!
+溶出	ようしゅつ		0	0	liquation; elution
+架空請求詐欺	かくうせいきゅうさぎ		0	0	fraud based on demanding payment for false claims or non-existent bills
+然許り;然ばかり	さばかり		0	1	to that degree; that much|a lot; very much
+ＶＰＥ	ヴイピーイー		0	0	vapor-phase epitaxy; VPE
+然しもの	さしもの		0	1	even ... (e.g. "even a genius")
+制約充足	せいやくじゅうそく		0	0	constraint satisfaction
+制約充足問題	せいやくじゅうそくもんだい		0	0	constraint satisfaction problem (esp. in AI); CSP
+缶入り	かんいり		0	0	canned
+然のみ	さのみ		0	1	(not) much; (not) very
+茶色雀蜂	ちゃいろすずめばち;チャイロスズメバチ		0	1	brown hornet (Vespa dybowskii)
+吶喊	とっかん		0	0	battlecry; cheer; cry where one breathes in a large volume of air and then releases it suddenly in a loud cry|rushing at the enemy
+加之;然のみならず	しかのみならず		0	1	not only ... but also; also
+家族会	かぞくかい		0	0	family association; association of families
+茶利	ちゃり		0	0	funny word or gesture|funny part (in a puppet show, kabuki, etc.)
+茶庭	ちゃてい;ちゃにわ		0	0	teahouse garden
+茶商	ちゃしょう		0	0	tea seller
+茶筅髪	ちゃせんがみ		0	0	hair style where the hair is tied up in a bundle on the back of the head (resembling the shape of a tea whisk)
+制統	せいとう		0	0	restricting and controlling
+茶屋女	ちゃやおんな		0	0	woman employed in a restaurant, teahouse or teahouse offering sexual services
+茶船	ちゃぶね		0	0	small boat used for transport on rivers (Edo period); barge; boat used for unloading goods from a large anchored boat|boat with a roof used for boating on a river
+Ｖ;ｖ	ブイ;ヴィー		0	0	V; v|victory
+制式	せいしき		0	0	defined style; predetermined style; official style; rule
+窶れ	やつれ		0	1	emaciation; gauntness; haggardness
+溶岩洞	ようがんどう		0	0	lava tube
+溶岩洞穴	ようがんほらあな		0	0	lava cave
+家務	かむ		0	0	family affairs; family business|steward in charge of the affairs of a samurai family (middle ages)
+家司	けいし;けし;いえづかさ		0	0	steward in charge of the affairs of nobles of the third rank and higher (from the middle of the Heian period)|administrative position (Kamakura and Muromachi periods)
+溶け出す	とけだす	5	0	0	to begin to dissolve
+営利保険	えいりほけん		0	0	commercial insurance
+営業保険	えいぎょうほけん		0	0	commercial insurance
+制御室	せいぎょしつ		0	0	control room; control booth
+茶宴	さえん		0	0	tea gathering
+庶民性	しょみんせい		0	0	commonness; the common touch
+制水弁	せいすいべん		0	0	water regulating valve; gate valve
+架工義歯	かこうぎし		0	0	bridge (dentistry); bridgework
+家電メーカー	かでんメーカー		0	0	household (electrical) appliance manufacturer; consumer-electronics maker; white goods maker
+家族観	かぞくかん		0	0	one's views on the family; family values
+家庭内別居	かていないべっきょ		0	0	living apart in the same house; separate lives under the same roof
+家庭ごみ;家庭ゴミ;家庭塵	かていごみ=家庭ごみ,家庭塵;かていゴミ=家庭ゴミ		0	0	household garbage; household trash; household refuse
+茶籠;茶籃;茶篭	ちゃかご		0	0	basket for tea ceremony instruments
+缶詰業者;かんづめ業者;缶詰め業者	かんづめぎょうしゃ		0	0	canner
+缶詰工場;かんづめ工場	かんづめこうじょう		0	0	cannery
+缶底	かんぞこ		0	0	bottom of a can
+家庭科室	かていかしつ		0	0	home economics room
+制度化	せいどか		0	0	systematic implementation; institutionalization (e.g. way, method)
+溶原菌	ようげんきん		0	0	lysogen; bacteria carrying a prophage
+制服組	せいふくぐみ		0	0	uniformed personnel
+溶接部	ようせつぶ		0	0	weld; weld zone; welded part
+溶接部分	ようせつぶぶん		0	0	welded part
+然うとも	そうとも		0	1	exactly right!; indeed; damn straight
+茶抽出物	ちゃちゅうしゅつぶつ		0	0	tea extract
+家族性痙性対麻痺	かぞくせいけいせいたいまひ		0	0	familial spastic paraplegia
+営業区域	えいぎょうくいき		0	0	business zone (e.g. for taxis, buses, etc.); business domain; sales route
+家財道具	かざいどうぐ		0	0	household belongings; household possession; furniture and household goods; goods and chattels
+営業種目	えいぎょうしゅもく		0	0	business items; description of business; line of business
+営業品目	えいぎょうひんもく		0	0	business items; items of business; available services; business line
+家族愛	かぞくあい		0	0	love for (one's) family; family love; familial love
+家内中	かないじゅう		0	0	whole family; all the members of one's family
+Ｖリーグ	ブイリーグ		0	0	V-League (Japanese volleyball league)
+家族一同	かぞくいちどう		0	0	whole family; all one's family
+溶損	ようそん		0	0	erosion; dissolved loss
+溶岩トンネル	ようがんトンネル		0	0	lava tunnel
+茶色蛹貝	ちゃいろさなぎがい;チャイロサナギガイ		0	1	widespread column (species of land snail, Pupilla muscorum)
+ＶＥデー	ブイイーデー		0	0	V-E Day (May 8)
+ＶＪデー	ブイジェーデー		0	0	V-J Day (August 15 or September 2)
+営業員	えいぎょういん		0	0	salesperson; sales personnel; sales representative
+なお一層;尚一層;尚いっそう;猶一層;猶いっそう	なおいっそう		0	1	further; farther; furthermore; all the more
+家庭福祉員	かていふくしいん		0	0	family day care provider
+父子相姦	ふしそうかん		0	0	paternal incest
+架橋化合物	かきょうかごうぶつ		0	0	bridged compound
+茶色狐猿	ちゃいろきつねざる;チャイロキツネザル		0	1	common brown lemur (Eulemur fulvus); brown lemur
+制汗性	せいかんせい		0	0	antiperspirant; antisudorific
+家庭内離婚	かていないりこん		0	0	in-home separation; quasi-divorce; marriage that has broken down but where the wife and husband still live together without getting a divorce
+Ｖ系	ブイけい		0	0	fashion style heavy on make-up and elaborate hairstyles, used among Japanese rock bands, musicians, etc.
+営利行為	えいりこうい		0	0	profit-making activity; commercial endeavor
+家の風	いえのかぜ		0	0	family tradition
+そうはイカの金玉;そうは烏賊の金玉;然うは烏賊の金玉	そうはイカのきんたま=そうはイカの金玉;そうはいかのきんたま=そうは烏賊の金玉,然うは烏賊の金玉;そうはイカのキンタマ		0	0	you wish!; that's not going to happen; not a chance
+架構	かこう		0	0	framework; frame; structure
+ＶＳＯＰ	ブイエスオーピー		0	0	very superior old pale (cognac); VSOP|one-track mind; person who always acts the same or says the same thing (esp. person who always cracks the same kind of jokes)|VLBI Space Observatory Programme; Very Long Baseline Interferometry Space Observatory Programme
+架空請求	かくうせいきゅう		0	0	false invoice; false billing
+羶肉	せんにく		0	0	meat that smells of blood (esp. mutton)
+家族サービス	かぞくサービス		0	0	spending time with one's family on one's day off work; family duty
+然りながら;然り乍ら;さり乍ら	さりながら		0	1	nevertheless; still; however; yet
+家電店	かでんてん		0	0	electrical appliance store
+家内制	かないせい		0	0	home-made
+家雨蛙	いえあまがえる;イエアメガエル		0	1	Australian green tree frog (Litoria caerulea); green tree frog; White's tree frog; dumpy tree frog
+茶汲み	ちゃくみ		0	0	serving tea; tea server
+家畜病院	かちくびょういん		0	0	veterinary hospital
+家蜚蠊	いえごきぶり;イエゴキブリ		0	1	harlequin roach (Neostylopyga Rhombifolia); harlequin cockroach
+Ｖゴール	ブイゴール		0	0	golden goal
+制作費	せいさくひ		0	0	production cost
+茶鼠	ちゃねずみ;ちゃねず		0	0	grey tinged with brown (gray)
+家計貯蓄	かけいちょちく		0	0	household savings
+家相学	かそうがく		0	0	house divination; divination based on the position and form of a house
+然うしたら	そうしたら;そしたら		0	1	then; and then; and; if so
+茶事七式	ちゃじしちしき		0	0	seven styles of tea ceremonies
+家族葬	かぞくそう		0	0	family funeral
+ＶＥＧＦ	ブイイージーエフ		0	0	vascular endothelial growth factor; VEGF
+茶にする	ちゃにする	s	0	0	to make fun of; to look down on; to make light of|to take a tea break; to rest
+父子草	ちちこぐさ;チチコグサ		0	1	cudweed (Gnaphalium japonicum)
+家雀	いえすずめ;イエスズメ		0	1	house sparrow (Passer domesticus)
+制服デート	せいふくデート		0	0	going on a date while wearing a school uniform
+父称	ふしょう		0	0	patronymic; patronym
+家用	かよう		0	0	domestic uses
+家路につく;家路に着く	いえじにつく	5	0	0	to start for home; to head for home; to make for home
+制御不能	せいぎょふのう		0	0	out of control; uncontrollable
+家を空ける;家をあける	いえをあける;うちをあける	1	0	0	to be away from home; to be out of the house
+家出人	いえでにん		0	0	runaway (esp. child)
+家着	いえぎ		0	0	casual wear; ordinary clothes; everyday clothes; home wear
+制御回路	せいぎょかいろ		0	0	control circuit; controlling circuit
+父馬	ちちうま		0	0	sire (horse)
+茶柱が立つ	ちゃばしらがたつ	5	0	0	to float upright in the cup (of a tea stem, as a sign of good luck)
+ＶＡＸ	バックス		0	0	VAX; obsolete instruction set architecture
+茶トラ	ちゃトラ		0	0	orange tabby (cat)
+家畜車	かちくしゃ		0	0	cattle wagon; cattle van; stock car
+架空資産	かくうしさん		0	0	fictitious assets
+ＶＤ	ブイディー		0	0	videodisc; videodisk|venereal disease; VD
+溶銑炉;熔銑炉	ようせんろ		0	0	cupola furnace; cupola
+耶蘇会;ヤソ会	やそかい=耶蘇会;ヤソかい=ヤソ会		0	0	Society of Jesus; Jesuits
+制定法	せいていほう		0	0	statute law
+営力	えいりょく		0	0	geomorphic agent; agency of geophysical change
+父王	ちちおう;ふおう;ぶおう		0	0	king who is a father
+父音	ふいん;ふおん		0	0	consonant
+Ｖゾーン	ブイゾーン		0	0	V-zone; female genital area
+茶素	ちゃそ		0	0	theine; thein; caffeine
+家父長	かふちょう		0	0	patriarch|patriarchal; patriarchic
+家父長権	かふちょうけん		0	0	rights of the head of a family
+梶楓	かじかえで;カジカエデ		0	1	horned maple (Acer diabolicum)
+営業成績	えいぎょうせいせき		0	0	business results; business performance
+家電量販店	かでんりょうはんてん		0	0	volume-sales electronics retailer; electronics retail store
+茶出し	ちゃだし		0	0	small teapot
+溶暗	ようあん		0	0	fade-out; dissolve
+家国	かこく		0	0	home and country|state; country|home town
+架空鉄道	かくうてつどう		0	0	elevated railway; overhead railway
+ＶＶＦケーブル	ブイブイエフケーブル		0	0	vinyl-sheathed vinyl-insulated flat cable (type of solid-core copper cable)
+家制度	いえせいど		0	0	Japanese household legal structure (1898-1947)
+茶の子	ちゃのこ		0	0	cake served with tea; snack|offering or gift given at Buddhist services|light meal taken before breakfast by farmers
+制御構造	せいぎょこうぞう		0	0	control flow; flow of control
+ＶＸ	ブイエックス;ブイ・エックス		0	0	VX (nerve agent)
+缶バッジ;缶バッチ	かんバッジ=缶バッジ;かんバッチ=缶バッチ		0	0	tin badge; button badge; button pin
+父殺し	ちちごろし		0	0	patricide
+父親殺し	ちちおやごろし		0	0	patricide
+諸物;庶物	しょぶつ		0	0	various things|fetish
+缶ペンケース	かんペンケース;カンペンケース		0	0	metal pencil box
+缶飯	かんめし;カンメシ		0	0	canned meal (e.g. military ration)
+制度疲労	せいどひろう		0	0	institutional fatigue; systemic fatigue
+搶槓;槍槓	チャンカン		0	0	winning on a tile robbed from another player's kong
+然しも	さしも		0	1	to that extent; so (much)
+耶路撒冷	エルサレム;イェルサレム		0	1	Jerusalem
+父母の恩は山よりも高く海よりも深し	ふぼのおんはやまよりもたかくうみよりもふかし		0	0	our debt to our parents is higher than the mountain and deeper than the sea
+家庭用ゲーム機	かていようゲームき		0	0	home video game console; home console
+営利目的	えいりもくてき		0	0	profit motive; (with) the intention to profit; profit-making intention; for profit
+家族合わせ;家族合せ	かぞくあわせ		0	0	Happy Families (card game)
+家庭に入る	かていにはいる	5	0	0	to join a household (as a housewife or househusband); to become a housewife; to become a househusband
+庶民銀行	しょみんぎんこう		0	0	pawnshop
+家柄より芋茎;家柄より芋がら;家柄より芋幹	いえがらよりいもがら		0	0	having food on the table is more important than having a high social standing; taro stems over family status
+営業スマイル	えいぎょうスマイル		0	0	customer service smile
+倶利迦羅竜王;俱利迦羅竜王	くりからりゅうおう		0	0	Dragon King Kulika; manifestation of Acala in the form of a flame-wreathed dragon wrapped around and swallowing the tip of an upright sword
+倶利迦羅;俱利迦羅;倶梨伽羅;俱梨伽羅	くりから		0	0	Kulika; manifestation of Acala in the form of a flame-wreathed dragon wrapped around and swallowing the tip of an upright sword
+制限区域	せいげんくいき		0	0	restricted area; security area
+Ｖ字回復	ブイじかいふく		0	0	V-shaped recovery; sharp recovery
+営業トーク	えいぎょうトーク		0	0	sales talk
+家族風呂	かぞくぶろ		0	0	family bath (in a ryokan, etc.)
+営業外費用	えいぎょうがいひよう		0	0	non-operating expense
+営業妨害	えいぎょうぼうがい		0	0	obstruction of business; interference with business
+アヒル口;あひる口;家鴨口	アヒルぐち=アヒル口;アヒルくち=アヒル口;あひるぐち=あひる口,家鴨口;あひるくち=あひる口,家鴨口;アヒルグチ;アヒルクチ		0	0	duck face; duck lips; facial expression where the lips are pursed and corners of the mouth raised
+営業税	えいぎょうぜい		0	0	business tax
+ＶＴｕｂｅｒ	ブイチューバー		0	0	virtual YouTuber; YouTube entertainer represented by an animated avatar
+家内制手工業	かないせいしゅこうぎょう		0	0	domestic handicraft industry
+父娘	おやこ		0	0	father and daughter
+そうそう無い;然う然うない;然う然う無い	そうそうない		0	1	rare; uncommon; not often seen
+溶融石英	ようゆうせきえい		0	0	fused quartz
+缶石	かんせき		0	0	scale on the inside of a boiler
+家賃滞納	やちんたいのう		0	0	rent arrears; falling behind on rent payment
+家族思い;家族想い	かぞくおもい		0	0	devotion to one's family; fondness for one's family
+制限高	せいげんだか		0	0	max height; maximum height
+茶缶	ちゃかん		0	0	tea caddy; tea canister; tea can
+茶っぽい	ちゃっぽい	i	0	0	brownish
+茶水晶	ちゃすいしょう		0	0	brown quartz
+家庭崩壊	かていほうかい		0	0	family breakdown; family disintegration; collapse of one's family
+ＶＵＩ	ブイユーアイ		0	0	voice user interface; VUI
+制癌	せいがん		0	0	antitumor; anticancer; anticarcinogenic; carcinostatic
+ＶＥ	ブイイー		0	0	value engineering
+ＶＡ	ブイエー		0	0	value analysis|volt-ampere|visual aid
+父権社会	ふけんしゃかい		0	0	patriarchal society
+父権制	ふけんせい		0	0	patriarchy
+家出少年	いえでしょうねん		0	0	runaway child; youngster who has run away from home
+尚も;猶も	なおも		0	1	still (continuing); as ever; further
+家の人;いえの人	いえのひと		0	0	one's family; family member
+Ｖライン	ブイライン		0	0	bikini line; area of skin around the edge of the bottom half of a bikini
+揺蕩う;猶予う	たゆとう	5	0	1	to sway to and fro; to drift about; to flutter; to flicker|to be fickle; to be irresolute; to vacillate; to waver
+営業車	えいぎょうしゃ		0	0	commercial vehicle (taxi, bus, truck, etc.)
+茶伯	ちゃはく		0	0	tea ceremony master; tea ceremony instructor
+茶道口	さどうぐち		0	0	host's entrance to a tea-ceremony room
+庶人	しょじん;しょにん		0	0	commoner; common people
+営業力	えいぎょうりょく		0	0	sales skills; marketing power; sales strength; sales expertise
+家を外にする	いえをそとにする	s	0	0	to be out of the house often; to spend little time at home; to go out a lot
+架空取引	かくうとりひき		0	0	fictitious transaction; bogus transaction
+茶色っぽい	ちゃいろっぽい	i	0	0	brownish
+父側	ちちがわ		0	0	father's side (of the family)
+状箱	じょうばこ		0	0	box for holding letters|letter case (carried by a messenger)
+営業者	えいぎょうしゃ		0	0	business operator; entrepreneur
+家畜試験場	かちくしけんじょう		0	0	domestic animal research centre; livestock experiment station
+然すれば;然為れば	さすれば		0	1	so; therefore; for that reason|if so; if that is the case; in that case
+然れば	しかれば		0	1	therefore; thus; so
+営業キロ	えいぎょうキロ		0	0	working kilometre (unit used for calculating rail fares); operating kilometer

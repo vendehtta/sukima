@@ -1,0 +1,1441 @@
+甘子;天魚;雨子	あまご;アマゴ		0	1	land-locked variety of red-spotted masu trout (Oncorhynchus masou ishikawae); amago
+きかん気;利かん気	きかんき		0	0	daring; unyielding
+ＩＮ	イン		3	1	in (of a ball, in tennis, etc.); inside the line|in; inside; internal; interior|enter here; enter; entrance; (parking) entry|back nine (golf)|inside lane (track cycling, speed skating, etc.)
+Ω;ω	オメガ		3	0	omega
+スケ番;助番	スケばん=スケ番;すけばん=助番		0	0	leader of a female gang; leader of a group of delinquent girls
+天鵞絨;天鵝絨	びろうど;てんがじゅう;ビロード		0	1	velvet
+利比利亜	リベリア		3	1	Liberia
+厩;廐;馬屋;廏	うまや;まや=馬屋		1	0	stable; barn
+掩蓋	えんがい		0	0	cover(ing)
+掩護部隊	えんごぶたい		0	0	covering force
+掩蔽	えんぺい		0	0	cover; concealment; masking; screening|occultation
+温い;緩い;微温い	ぬるい;ぬくい=温い	i	5	1	lukewarm; tepid|lenient
+温み	ぬくみ		0	1	warmth
+温む	ぬるむ	5	0	0	to become lukewarm; to become tepid
+温もり	ぬくもり		5	1	warmth
+温雅	おんが		0	0	graceful; affable
+温海	あつみ		0	0	warm sea
+温顔	おんがん		0	0	kindly face
+温灸	おんきゅう		0	0	moxa cautery
+温厚	おんこう		4	0	gentle; mild-mannered
+温室	おんしつ		6	0	greenhouse; hothouse; conservatory; glasshouse
+温順	おんじゅん		0	0	docile; tame
+温床	おんしょう		4	0	hotbed; breeding ground
+温情	おんじょう		1	0	warm heart; kindliness
+温色	おんしょく		0	0	warm colour; warm color; angry countenance
+温水	おんすい		0	0	warm water
+温泉	おんせん		7	0	hot spring|onsen; hot spring resort; hot spring spa
+温存	おんぞん		4	0	preservation; retainment; keeping
+温帯	おんたい		6	0	temperate zone
+温暖	おんだん		7	0	warm; mild; temperate
+温暖化現象	おんだんかげんしょう		0	0	greenhouse effect
+温点	おんてん		0	0	heat spot; warm spot; hot spot; hot point
+温度	おんど		7	0	temperature
+温度計	おんどけい		3	0	thermometer
+温湯	おんとう		0	0	comfortably hot bath; hot spring
+温熱	おんねつ		1	0	warmth; heat
+温熱性	おんねつせい		0	0	thermal
+温容	おんよう		0	0	kindly face
+温浴	おんよく		0	0	hot bath; warm bath
+温良	おんりょう		0	0	gentle; amiable
+仮殿;権殿	かりどの;ごんでん=権殿		0	0	temporary shrine (houses the object in which the deity resides when main shrine is under repairs)
+家鴨;鶩	あひる;アヒル		0	1	domestic duck
+玩具;翫具	おもちゃ=玩具;がんぐ;オモチャ		6	1	toy; plaything
+玩弄;翫弄	がんろう		0	0	making sport of; making a plaything of; toying with; trifling with
+玩弄物	がんろうぶつ		0	0	plaything
+岩;巌;磐;巖	いわ		7	0	rock; boulder|crag; cliff|anchor
+岩塩	がんえん;いわしお		1	0	halite; rock salt
+岩屋;石屋;窟	いわや		1	0	cavern; grotto
+岩角	いわかど		0	0	edge or corner of a stone
+岩間	いわま		4	0	among rocks
+岩山	いわやま		4	0	rocky mountain
+岩手県	いわてけん		0	0	Iwate prefecture (Tōhoku area)
+岩床	がんしょう		0	0	bedrock
+岩礁	がんしょう		1	0	reef
+岩石	がんせき		4	0	rock
+岩石圏	がんせきけん		0	0	lithosphere
+岩棚	いわたな;いわだな		0	0	ledge
+岩登り	いわのぼり		0	0	rock climbing
+岩盤	がんばん		4	0	bedrock
+頑丈;岩乗	がんじょう		6	0	solid; firm; stout; burly
+義援金;義捐金	ぎえんきん		4	0	donation money (esp. disaster relief or charity); contribution
+義眼	ぎがん		0	0	artificial eye
+義気	ぎき		0	0	chivalry; heroism
+義侠	ぎきょう		0	0	chivalry; generosity
+義侠心;義俠心	ぎきょうしん		0	0	chivalrous spirit
+義訓	ぎくん		0	0	reading of a kanji by meaning
+義兄	ぎけい;あに		1	0	brother-in-law (spouse's older brother or older sister's husband)|older stepbrother
+義姉	ぎし;あね		1	0	sister-in-law (spouse's older sister or older brother's wife)|older stepsister; older adopted sister; non-blood-related older sister
+義歯	ぎし		1	0	artificial tooth
+義手	ぎしゅ		0	0	artificial arm (hand)
+義塾	ぎじゅく		4	0	private school
+義足	ぎそく		1	0	artificial leg
+義弟	ぎてい;おとうと		1	0	brother-in-law (spouse's younger brother or younger sister's husband)
+義父	ぎふ		7	0	father-in-law|foster father|stepfather
+義憤	ぎふん		0	0	righteous indignation
+義母	ぎぼ		6	0	mother-in-law|foster mother|step mother
+義妹	ぎまい;いもうと		1	0	sister-in-law (spouse's younger sister or younger brother's wife)|younger stepsister; younger adopted sister; non-blood-related younger sister
+義務	ぎむ		7	0	duty; obligation; responsibility
+義務教育	ぎむきょういく		4	0	compulsory education
+義理	ぎり		6	0	duty; sense of duty; honor; honour|in-law; relation by marriage
+義理チョコ	ぎりチョコ		0	0	obligation chocolate; chocolate given by women to male colleagues, etc. out of obligation on Valentine's day
+憩い;憩	いこい		6	0	rest; relaxation
+憩う	いこう	5	1	0	to rest; to relax; to repose
+剣幕;権幕;見幕	けんまく		0	0	threatening attitude; menacing look; angry look
+権	けん		6	0	right (to do something)|authority; power
+権威	けんい		7	0	authority; power; influence
+権益	けんえき		4	0	(one's) interests
+権化	ごんげ		1	0	incarnation (of Buddha or bodhisattva); avatar|embodiment (as in "embodiment of evil"); incarnation; personification
+権原	けんげん		0	0	origin of rights
+権限	けんげん		7	0	power; authority; jurisdiction
+権勢	けんせい		1	0	power; influence
+権能	けんのう		0	0	authority; power; function
+権柄	けんぺい		0	0	power; authority
+権柄尽く	けんぺいずく;けんぺいづく		0	0	dictatorial; imperious
+権謀	けんぼう		0	0	scheme; stratagem; ploy
+権謀術数	けんぼうじゅっすう		1	0	trickery; wiles; finesse; Machiavellism
+権利	けんり		7	0	right; privilege
+権利行使	けんりこうし		0	0	exercise of a right
+権力	けんりょく		7	0	(political) power; authority; influence
+権力闘争	けんりょくとうそう		0	0	power struggle
+肩	かた		7	0	shoulder
+肩をすくめる;肩を竦める	かたをすくめる	1	0	0	to shrug one's shoulders
+肩を持つ;肩をもつ	かたをもつ	5	0	0	to side with (someone); to support (someone)
+肩寄せる	かたよせる	1	0	0	to be (standing) together, an arm across the other's shoulder
+肩こり;肩凝り	かたこり		4	0	stiff neck; stiff shoulders
+肩車	かたぐるま		0	0	giving someone a ride on one's shoulders|shoulder wheel (judo)
+肩章	けんしょう;かたじるし		0	0	shoulder mark; shoulder board; epaulette; epaulet
+肩身	かたみ		1	0	shoulders; body|honour; honor; prestige; face
+肩身が狭い	かたみがせまい	i	0	0	feeling ashamed; feeling of one's inferiority
+肩身が広い	かたみがひろい		0	0	(feeling) proud
+肩先	かたさき		0	0	(top of) shoulder
+肩当て;肩当;肩あて	かたあて		0	0	shoulder pad; shoulder reinforcement; epaulet|cloak worn in bed
+肩入れ	かたいれ		1	0	support; backing; patronage
+肩部	けんぶ		0	0	shoulder
+肩幅	かたはば		1	0	shoulder width (breadth)
+さつま芋;薩摩芋;甘薯;甘藷	さつまいも;かんしょ=甘薯,甘藷;サツマイモ		5	1	sweet potato (Ipomoea batatas)
+薩摩焼	さつまやき		0	0	Satsuma porcelain
+糸瓜;天糸瓜;糸爪	へちま;ヘチマ		0	1	sponge gourd (Luffa aegyptiaca); Egyptian cucumber; Vietnamese luffa; dishrag gourd|loofah; loofa; vegetable sponge|something useless
+脂;膏;膩	あぶら		6	0	fat; tallow; lard; grease
+助	じょ		0	0	help; rescue; assistant
+助	すけ		0	0	assistance; help; helper|babe; chick; broad
+助かる	たすかる	5	6	0	to be saved; to be rescued; to survive|to escape harm; to be spared damage|to be helped; to be saved trouble
+助け	たすけ		5	0	assistance; help; aid; support
+助けて	たすけて		0	0	help!
+助ける;援ける;救ける;扶ける;佐ける;佑ける;輔ける	たすける	1	6	0	to save; to rescue|to help; to assist|to support (financially); to contribute (to); to provide aid|to facilitate; to stimulate; to promote; to contribute to
+助け起こす	たすけおこす	5	0	0	to help up
+助け合う	たすけあう	5	1	0	to help each other; to cooperate
+助け守る	たすけまもる	5	0	0	to protect; to preserve; to keep
+助け手	たすけて		0	0	helper
+助け出す	たすけだす	5	0	0	to help out of (trouble); to extricate
+助け上げる	たすけあげる	1	0	0	to help up; to pick up; to bring safely to land
+助け舟;助け船;助けぶね	たすけぶね		1	0	lifeboat|friend in need; helping hand; timely help
+助っ人	すけっと		4	0	helper; supporter; second; backer|foreign player (hired to strengthen a team)
+助演	じょえん		4	0	supporting performance; playing a supporting role
+助演者	じょえんしゃ		0	0	supporting actor; supporting actress
+助監督	じょかんとく		0	0	assistant director (in taking professional movies)
+助教	じょきょう		0	0	assistant professor
+助教授	じょきょうじゅ		7	0	assistant professor; associate professor
+助教諭	じょきょうゆ		0	0	assistant or associate professor
+助攻	じょこう		0	0	supporting attack
+助祭	じょさい		0	0	deacon (Catholic)
+助産	じょさん		1	0	midwifery
+助産院	じょさんいん		0	0	maternity hospital
+助産所	じょさんじょ		0	0	maternity home
+助産婦	じょさんぷ		4	0	midwife
+助詞	じょし		6	0	particle; postpositional word in Japanese grammar that functions as an auxiliary to a main word
+助辞	じょじ		0	0	particle (in Japanese)|auxiliary word (in Japanese; particles and auxiliary verbs)|auxiliary character (in kanbun)
+助手	じょしゅ;すけて		7	0	assistant; helper|assistant (to a professor)
+助数詞	じょすうし		0	0	counters for various categories; counter suffix
+助勢	じょせい;すけぜい		0	0	encouragement; backing; reinforcements
+助成	じょせい		5	0	assisting; assistance; fostering; aiding
+助成金	じょせいきん		0	0	subsidy; grant-in-aid
+助走	じょそう		1	0	approach run; run-up
+助太刀	すけだち		0	0	assistance (in a fight); help; aid; backup|helper; supporter
+助長	じょちょう		1	0	promotion; encouragement; fostering; furtherance|unwanted help (usu. unintentionally harmful); unnecessary help
+助動詞	じょどうし		0	0	inflecting dependent word (in Japanese); bound auxiliary|auxiliary verb (in languages other than Japanese)
+助命	じょめい		0	0	sparing a life; clemency|reconsideration of an employee's dismissal
+助役	じょやく		5	0	assistant official
+助力	じょりょく		1	0	assistance; support
+碩学	せきがく		0	0	great scholar; profound scholar
+碩儒	せきじゅ		0	0	(Confucian) scholar
+大人しい;温和しい	おとなしい	i	5	1	obedient; docile; quiet
+天	てん		7	0	sky|heaven|God|svarga (heaven-like realm visited as a stage of death and rebirth)|deva (divine being of Buddhism)
+天の下	あめのした		0	0	the whole country; the public; the world; the ruling power
+天の岩戸	あまのいわと		0	0	Gate of the Celestial Rock Cave
+天の原	あまのはら		0	0	the sky; the heavens
+天の使い	てんのつかい		0	0	angel
+天邪鬼;天の邪鬼;天ん邪鬼;天之邪鬼;天邪久	あまのじゃく=天邪鬼,天の邪鬼,天之邪鬼,天邪久;あまんじゃく=天ん邪鬼		0	0	perversity; perverse person; contrary person; contrarian|antagonistic demon in Japanese folklore|demon under the feet of temple guardian statues
+天を摩する	てんをまする	s	0	0	to soar high (building, etc.)
+天位	てんい		0	0	imperial throne
+天威	てんい		0	0	imperial authority; imperial majesty
+天意	てんい		0	0	divine will; providence
+天為	てんい		0	0	providential; natural
+天衣	てんい		0	0	heavenly garment
+天衣無縫	てんいむほう		0	0	perfect beauty with no trace of artifice; flawless
+天井	てんじょう		7	0	ceiling|ceiling price; (price) ceiling
+天井桟敷	てんじょうさじき		0	0	gallery (in a theatre); upper gallery; cheap seats; nosebleed section
+天井知らず	てんじょうしらず		0	0	skyrocketing (prices)
+天井灯	てんじょうとう		0	0	ceiling light
+天井抜け	てんじょうぬけ		0	0	skyrocketing (prices)
+天井板	てんじょういた		0	0	ceiling boards
+天井裏	てんじょううら		0	0	above the ceiling
+天井棧敷	てんじょうさじき		0	0	gallery
+天運	てんうん		0	0	destiny; will of Heaven; luck
+天雲	あまぐも		0	0	clouds in the sky
+天王山	てんのうざん		1	0	strategic point; crucial time; watershed; crunch
+天王星	てんのうせい;てんおうせい		3	0	Uranus (planet)
+天恩	てんおん		0	0	blessings of heaven; favour of emperor; favor of emperor; divination's luckiest day
+天下	てんか;てんが;てんげ		7	0	the whole world|the whole country|society; the public|supremacy over a nation; government of a country; the ruling power|having one's own way; doing as one pleases
+天下り;天降り	あまくだり		5	0	retiring high-ranking government officials taking a lucrative job in a private or semi-private corporation|command (from superior to inferior, government to private sector, etc.); order; imposition|descent from heaven
+天下一	てんかいち		0	0	unique thing; best on earth
+天下一品	てんかいっぴん		1	0	best article under heaven; peerless
+天下晴れて	てんかはれて		0	0	right and proper; legal
+天下分け目	てんかわけめ		0	0	fateful; decisive (e.g. war)
+天下無双	てんかむそう;てんかぶそう		0	0	peerless; unequaled; unequalled
+天下無比	てんかむひ		0	0	peerless; unequaled; unequalled
+天河	てんが		0	0	the Milky Way
+天火	てんか		0	0	fire caused by lightning
+天火	てんぴ		0	0	oven
+天花;天華	てんか		0	0	snow
+天外	てんがい		0	0	beyond the heavens; farthest regions; furthest regions
+天涯	てんがい		0	0	horizon; distant land; skyline; heavenly shores
+天涯孤独	てんがいこどく		0	0	a person without a single relative
+天蓋	てんがい		0	0	canopy; dome|priestly minstrel's reed hood; reed hood worn by Komuso priests
+天漢	てんかん		0	0	Milky Way
+天眼	てんげん;てんがん		0	0	the heavenly eye
+天眼鏡	てんがんきょう		0	0	magnifying glass (esp. in physiognomy, palm reading, etc.)
+天眼通	てんげんつう;てんがんつう		0	0	clairvoyance
+天顔	てんがん		0	0	emperor's countenance
+天機	てんき		0	0	secret of nature; profound secret|disposition; character; nature|emperor's health; emperor's well-being
+天気	てんき		7	0	weather; the elements|fair weather; fine weather
+天気運	てんきうん		0	0	weather conditions
+天気屋	てんきや		0	0	moody person; temperamental person; fickle person
+天気具合	てんきぐあい		0	0	weather conditions
+天気図	てんきず		1	0	weather map
+天気相談所	てんきそうだんじょ;てんきそうだんしょ		0	0	weather bureau
+天気都合	てんきつごう		0	0	weather conditions
+天気模様	てんきもよう		0	0	weather conditions
+天気予報	てんきよほう		5	0	weather forecast; weather report
+天泣	てんきゅう		0	0	rain from a cloudless sky
+天球	てんきゅう		0	0	celestial sphere; the heavens
+天球儀	てんきゅうぎ		0	0	celestial globe; armillary sphere
+天牛;髪切り虫;髪切虫	かみきりむし		0	0	long-horned beetle
+天業	てんぎょう		0	0	emperor's work
+天極	てんきょく		0	0	celestial poles
+天金	てんきん		0	0	gilt top (book)
+天狗	てんぐ		4	0	tengu; long-nosed goblin|bragging; conceit; braggart; boaster
+天狗風	てんぐかぜ		0	0	sudden gust
+天狗話;天狗咄	てんぐばなし		0	0	boastful story|story about tengu
+天空	てんくう		1	0	sky; air; ether; firmament
+天空海濶;天空海闊	てんくうかいかつ		0	0	the open sky and the serene sea; as open as the sky and serene as the sea; magnanimous
+天軍	てんぐん		0	0	heavenly hosts
+天刑	てんけい		0	0	divine punishment
+天啓	てんけい		0	0	(divine) revelation; divine oracle
+天恵	てんけい		0	0	Heaven's blessing; gift of nature; natural resources
+天警	てんけい		0	0	heaven-sent warning
+天険;天嶮	てんけん		0	0	natural defences; natural defenses; steep place
+天候	てんこう		7	0	weather
+天后	てんこう		0	0	queen of heaven
+天工	てんこう		0	0	work of nature
+天皇家	てんのうけ		0	0	the Imperial Family
+天皇旗	てんのうき		0	0	Imperial Standard
+天皇崇拝	てんのうすうはい		0	0	emperor worship
+天皇制	てんのうせい		4	0	the Emperor System
+天皇誕生日	てんのうたんじょうび		1	0	Emperor's Birthday (national holiday; February 23)
+天皇杯	てんのうはい		0	0	Emperor's trophy
+天皇陛下	てんのうへいか		5	0	His Majesty the Emperor
+天国	てんごく		7	0	paradise; heaven; Kingdom of Heaven
+天才	てんさい		7	0	genius; prodigy; natural gift
+天才児	てんさいじ		0	0	child prodigy
+天災	てんさい		6	0	natural calamity; disaster
+天際	てんさい		0	0	horizon
+天産	てんさん		0	0	natural products
+天産物	てんさんぶつ		0	0	natural products
+天蚕糸	てぐす		0	0	silkworm gut; catgut
+天使	てんし		4	0	angel
+天子	てんし		0	0	emperor; ruler (with a heavenly mandate)|heavenly being; celestial being
+天資	てんし		0	0	nature; natural elements
+天資英邁	てんしえいまい		0	0	highly gifted
+天賜	てんし		0	0	heavenly gift; imperial gift
+天竺	てんじく		0	0	cotton sheeting|foreign; imported|ultra-spicy; extra hot
+天竺牡丹	てんじくぼたん		0	0	dahlia
+天竺鼠	てんじくねずみ;テンジクネズミ		0	1	guinea pig (any of five guinea pig species, esp. Cavia porcellus)
+天竺浪人	てんじくろうにん		0	0	wandering lordless samurai
+天軸	てんじく		0	0	celestial axis
+天質	てんしつ		0	0	natural talents
+天爵	てんしゃく		0	0	true merit; natural nobility
+天主	てんしゅ		0	0	Lord of Heaven; God
+天守;天主	てんしゅ		0	0	castle tower
+天守閣	てんしゅかく		1	0	castle tower; keep; donjon
+てんてこ舞い;てんてこ舞;天手古舞;天手古舞い	てんてこまい		0	0	whirl of busyness; flurry of activity; being rushed off one's feet; having a very busy time (doing)
+天寿	てんじゅ		1	0	natural span of life|250 years old
+天授	てんじゅ		0	0	natural gifts|Tenju era (of the Southern Court) (1375.5.27-1381.2.10)
+天助	てんじょ		0	0	divine aid
+天女	てんにょ		1	0	heavenly nymph; celestial maiden|beautiful and kind woman
+天象	てんしょう		0	0	weather; astronomical phenomena
+天象儀	てんしょうぎ		0	0	planetarium
+天上	てんじょう		0	0	the heavens
+天上界	てんじょうかい		0	0	celestial world; heaven
+天上川	てんじょうがわ		0	0	river raised above the surrounding land
+天壌	てんじょう		0	0	heaven and earth
+天職	てんしょく		1	0	vocation; lifework; calling|sacred task (esp. the emperor's rule over the nation)|prostitute of the second-highest class (Edo period)
+天色	てんしょく		0	0	weather; sky colour; sky color
+天心	てんしん		0	0	zenith; divine will; providence
+天真	てんしん		0	0	naivete
+天真爛漫	てんしんらんまん		0	0	naivete; simplicity; innocence
+天神髭	てんじんひげ		0	0	goatee; drooping moustache
+天水	てんすい		0	0	rain water
+天水桶	てんすいおけ		0	0	rain barrel
+天性	てんせい		1	0	nature; natural constitution; innate disposition
+天成	てんせい		0	0	(product of) nature; born (musician)
+天成の美	てんせいのび		0	0	natural beauty
+天晴れ;天晴;遖	あっぱれ		0	1	splendid; praiseworthy; admirable; brilliant|well done!; bravo!
+天生	てんせい		0	0	naturally occurring; nature; disposition; vocation
+天声	てんせい		0	0	heavenly voice
+天然	てんねん		7	0	nature; spontaneity|natural airhead
+天然に	てんねんに		0	0	naturally; spontaneously
+天然果汁	てんねんかじゅう		0	0	natural fruit juice
+天然記念物	てんねんきねんぶつ		4	0	natural monument|protected species (animal, habitat, etc.)
+天然港	てんねんこう		0	0	natural harbor; natural harbour
+天然資源	てんねんしげん		0	0	natural resources
+天然資源保護論者	てんねんしげんほごろんしゃ		0	0	conservationist
+天然色	てんねんしょく		0	0	natural colour; natural color; technicolor
+天然色写真	てんねんしょくしゃしん		0	0	color photo; colour photo
+天然痘	てんねんとう		1	0	smallpox; variola
+天祖	てんそ		0	0	the ancestral Sun Goddess
+天窓	てんまど;てんそう		1	0	skylight|head
+天草	てんぐさ;テングサ		0	1	any red algae in the family Gelidiaceae (esp. Gelidium crinale)
+天則	てんそく		0	0	natural law; rule of heaven
+天測	てんそく		0	0	astronomical observation; shooting the sun
+天孫	てんそん		0	0	descendant of a god; heavenly grandson
+天体	てんたい		6	0	heavenly body; celestial body; astronomical object
+天体学	てんたいがく		0	0	uranography
+天体写真術	てんたいしゃしんじゅつ		0	0	astrophotography
+天体図	てんたいず		0	0	star map
+天体崇拝	てんたいすうはい		0	0	star worship; astrolatry
+天体物理学	てんたいぶつりがく		0	0	astrophysics
+天体分光術	てんたいぶんこうじゅつ		0	0	astronomical spectroscopy
+天体力学	てんたいりきがく		0	0	celestial mechanics
+天台	てんだい		1	0	Tendai sect (of Buddhism)
+天地開闢	てんちかいびゃく		0	0	creation of heaven and earth
+天地神明	てんちしんめい		0	0	the gods of heaven and earth
+天地人	てんちじん		0	0	heaven, earth and man
+天地創造	てんちそうぞう		0	0	creation (of the universe); the Creation
+天地万物	てんちばんぶつ		0	0	the whole creation; everything in heaven and earth
+天地無用	てんちむよう		0	0	do not turn upside down
+天柱	てんちゅう		0	0	pillars supporting heaven
+天朝	てんちょう		0	0	imperial court
+天聴	てんちょう		0	0	emperor's knowledge
+天長節	てんちょうせつ		0	0	Emperor's Birthday (national holiday held from 1868 to 1948)
+天長地久	てんちょうちきゅう		0	0	coeval with heaven and earth
+天頂	てんちょう		0	0	zenith; vertex
+天頂儀	てんちょうぎ		0	0	zenith telescope
+天頂点	てんちょうてん		0	0	zenith
+天津乙女;天つ少女	あまつおとめ		0	0	celestial maiden
+天津御姉	あまつみこ		0	0	emperor
+天津御祖	あまつみおや		0	0	imperial ancestor
+天帝	てんてい		0	0	Shangdi (supreme deity in ancient Chinese religion)|God|Shakra (king of heaven in Hindu mythology); Indra
+天底	てんてい		0	0	nadir
+天敵	てんてき		1	0	natural enemy
+天動説	てんどうせつ		1	0	Ptolemaic theory; geocentric model; geocentrism
+天堂	てんどう		0	0	heaven; paradise
+天童	てんどう		1	0	cherub; gods disguised as children; children parading as cherubs
+てんとう虫;天道虫;瓢虫;紅娘	てんとうむし;テントウムシ		0	0	ladybug (Harmonia axyridis); ladybird
+天道様	てんとうさま		0	0	the sun; providence; god
+天日	てんぴ		1	0	the sun; sunlight; heat of the sun
+天日瓦	てんじつがわら		0	0	sun-dried brick; adobe
+天日法	てんぴほう		0	0	solar-evaporation process (in salt making)
+天馬	てんば;てんま		0	0	flying horse; Pegasus
+天馬空を行く	てんばくうをいく	5	0	0	to advance unobstructed
+天秤に掛ける;天秤にかける	てんびんにかける	1	0	0	to compare and contrast two alternatives; to weigh the relative merits of A and B; to weigh one's options|to try to have it both ways; to try to sit on two stools
+天秤座;てんびん座	てんびんざ		0	0	Libra (constellation); the Scales
+天秤棒	てんびんぼう		0	0	shoulder carrying pole
+天罰	てんばつ		0	0	divine punishment; wrath of God; justice of heaven; nemesis|suitable punishment; just deserts; come-uppance
+天罰覿面	てんばつてきめん		0	0	the certainty of divine punishment; Swift is Heaven's vengeance
+天府	てんぷ		0	0	fertile land; deep scholarship
+天父	てんぷ		0	0	Heavenly Father; God
+天賦	てんぷ		0	0	natural (e.g. talent); innate; inborn; inherent
+天賦人権	てんぷじんけん		0	0	natural rights of man
+天福	てんぷく		0	0	heavenly blessing|Tenpuku era (1233.4.15-1234.11.5)
+天分	てんぶん		0	0	one's nature; talents; destiny; mission
+天文	てんもん		4	0	astronomy
+天文家	てんもんか		0	0	astronomer
+天文学	てんもんがく		4	0	astronomy
+天文学者	てんもんがくしゃ		0	0	astronomer
+天文台	てんもんだい		4	0	astronomical observatory
+天聞	てんぶん		0	0	emperor's knowledge
+天兵	てんぺい		0	0	the Imperial Army; heaven-send army
+天変地異	てんぺんちい		1	0	natural disaster; cataclysm
+天辺;頂辺	てっぺん;てへん;てっぺい=天辺		5	1	top; summit; apex; peak|twelve o'clock (usu. midnight)|top of one's head; top of a helmet; (top of) scalp; crown
+天辺	てんぺん		0	0	high in the sky; highest heaven
+天魔	てんま		0	0	demon of the sixth heaven in the realm of desire who tries to prevent people from doing good
+天幕	てんまく		1	0	decorative curtain hung from the ceiling|tent; pavilion; marquee
+天幕製造人	てんまくせいぞうにん		0	0	tentmaker
+天幕造り	てんまくづくり		0	0	tentmaker
+天命	てんめい		1	0	God's will; heaven's decree; mandate of Heaven; fate|one's life; one's lifespan
+天明	てんめい		1	0	dawn; daybreak|Tenmei era (1781.4.2-1789.1.25)
+天網	てんもう		0	0	heaven's vengeance; heaven's net
+天佑神助	てんゆうしんじょ		0	0	divine grace; God's help
+天与	てんよ		0	0	godsend; heaven's gift
+天来	てんらい		0	0	heavenly; divine; inspired; heaven sent
+天雷	てんらい		0	0	thunder
+天覧	てんらん		1	0	imperial inspection
+天理	てんり		5	0	natural laws; rule of heaven
+天領	てんりょう		0	0	imperial lands|shogun's demesne
+天路歴程	てんろれきてい		0	0	Pilgrim's Progress
+天狼星	てんろうせい		0	0	Sirius (star in the constellation Canis Major); Alpha Canis Majoris; the Dog Star
+天丼	てんどん		1	0	tempura served over a bowl of rice|(in comedy) repeating the same gag or silly line
+天稟	てんぴん		0	0	natural talents
+天籟	てんらい		0	0	sound of wind|beautiful poetry
+天誅	てんちゅう		0	0	heaven's punishment; divine punishment|well-deserved punishment; just punishment
+天譴	てんけん		0	0	divine punishment
+天ぷら;天麩羅;天婦羅;天プラ;天麸羅	てんぷら=天ぷら,天麩羅,天婦羅,天麸羅;てんプラ=天プラ;テンプラ		5	0	tempura; deep-fried fish and vegetables in a light batter
+悩ましい	なやましい	i	1	0	seductive; carnal; enchanting|troubling; difficult; thorny; hard|anxious; uneasy
+悩ます	なやます	5	5	0	to afflict; to torment; to harass; to molest
+悩み	なやみ		7	0	trouble; troubles; worry; distress
+悩む	なやむ	5	6	0	to be worried; to be troubled
+悩殺	のうさつ		0	0	fascinate; bewitch; enchant
+輩;儕	ともがら		0	0	comrade; fellow
+輩;原;儕	ばら		0	0	suffixed to words indicating a class of people to create a plural (esp. in impolite contexts)
+輩;族	やから		1	0	party (of people); set (of people); clan; family
+輩出	はいしゅつ		4	0	producing (people) in great numbers; appearing one after the other
+萩;芽子	はぎ;ハギ		4	1	bush clover; Japanese clover (any flowering plant of genus Lespedeza)|dark red exterior with blue interior (color combination worn in autumn)|Hagi (city in Yamaguchi)
+販売	はんばい;ハンバイ		7	0	sales; selling; marketing
+販売機	はんばいき		0	0	vending machine
+販売機会	はんばいきかい		0	0	sales opportunity
+販売者	はんばいしゃ		0	0	seller; vendor
+販売戦略	はんばいせんりゃく		0	0	sales strategy
+販売代理店	はんばいだいりてん		0	0	sales agent
+販売値段	はんばいねだん		0	0	selling price
+販売部門	はんばいぶもん		0	0	sales department
+販路	はんろ		1	0	market (for goods, services, etc.); outlet (for selling); opening
+復改	ふっかい		0	0	carriage return; return (LF+CR)
+復活	ふっかつ		7	0	revival (e.g. musical); come-back|restoration; rebirth; resurrection
+復刊	ふっかん		1	0	reissue; putting back in print
+復帰	ふっき		7	0	return; comeback; reinstatement|carriage return; CR
+復仇	ふっきゅう;ふくきゅう		0	0	reprisal; revenge
+復旧	ふっきゅう;ふくきゅう		5	0	restoration; restitution; rehabilitation
+復興	ふっこう		5	0	revival; reconstruction; restoration; rebuilding
+復権	ふっけん;ふくけん		5	0	rehabilitation; reinstatement; restoration of rights
+復元;復原	ふくげん		4	0	restoration (to original state or location); reconstruction; reversion
+復古	ふっこ		1	0	revival; restoration
+復刻;覆刻;複刻	ふっこく		4	0	republication; reissue; reprinting; reproduction
+復習	ふくしゅう		6	0	review (of learned material); revision
+復習う;温習う	さらう	5	0	0	to review; to rehearse; to practise; to practice
+復習える	さらえる	1	0	0	to review; to rehearse; to practise; to practice
+復習文	ふくしゅうぶん		0	0	review sentences
+復讐;復しゅう;復讎	ふくしゅう		6	0	revenge
+復職	ふくしょく		1	0	reinstatement; reappointment
+復調	ふくちょう		4	0	demodulation|recovery; getting back to form
+復路	ふくろ		0	0	return path (of a signal, communication); return trip
+複数;復数	ふくすう		7	0	plural; multiple; several
+覆い;被い;蔽い;掩い	おおい		1	0	cover; mantle; shroud; hood
+暮れる;眩れる;暗れる;昏れる	くれる	1	7	0	to get dark; to grow dark|to end (of a day, year, season, etc.); to come to an end; to close|to be sunk in (e.g. despair); to be lost in (e.g. thought); to be overcome with
+崩す	くずす	5	6	0	to destroy; to demolish; to pull down; to tear down|to disturb; to put into disorder; to throw off balance; to make shaky|to relax (one's pose); to make oneself at ease|to break (a bill); to change; to make change|to write in cursive style; to write in running style
+崩れる	くずれる	1	7	0	to collapse; to crumble|to get out of shape; to lose one's shape; to become disorganized; to become untidy|to break down; to be thrown into disarray|to crash (stock market); to slump; to decline|to break money into small change
+崩壊;崩潰	ほうかい		7	0	collapse; crumbling; breaking down; caving in|(radioactive) decay; disintegration
+崩御	ほうぎょ		0	0	death (of an emperor); demise
+又;亦;復	また		6	1	again; once more; once again; another time|also; too; as well; likewise|on the other hand; while|and; in addition; besides; moreover|or; otherwise
+利	り		5	0	advantage; benefit; profit; interest
+利益	りえき;りやく		7	0	profit; gains|benefit; advantage; interest (of the public, etc.)|grace (of God, Buddha, etc.) (esp. as attained through rightful actions, prayer, adherence to one's faith, etc.); blessing; miracle
+利回り	りまわり		5	0	interest; (investment) yield; profits
+利害	りがい		7	0	advantages and disadvantages; interests (of parties)
+利金	りきん		0	0	interest (money)
+利権	りけん		5	0	interest; rights; concession
+利己	りこ		1	0	self-interest
+利己的	りこてき		0	0	selfish; egoistic; self-serving; self-interested
+利口;俐巧;悧巧;利巧	りこう		6	0	clever; intelligent; wise; bright|well-behaved (esp. children and pets); obedient; good
+利子	りし		7	0	interest (on a loan, deposit, etc.)
+利子補給	りしほきゅう		0	0	subsidized interest payments; subsidised interest payments
+利潤	りじゅん		4	0	profit; returns
+利殖	りしょく		1	0	money-making
+利息	りそく		7	0	interest (on a loan, deposit, etc.)
+利他	りた		0	0	altruism
+利点	りてん		5	0	advantage; point in favor; point in favour
+利得	りとく		1	0	gain; profit; benefit; amplification
+利尿	りにょう		1	0	diuresis
+利払い	りばらい		4	0	interest payment
+利用	りよう		7	0	use; utilization; utilisation; application
+利用者	りようしゃ		5	0	user; end-user; consumer
+利率	りりつ		7	0	interest rate
+漏る;洩る	もる	5	5	0	to leak; to run out
+漏れ;洩れ;泄れ	もれ		0	0	leakage|omission; oversight|I; me
+厩肥;廐肥;廏肥	きゅうひ;うまやごえ		0	0	manure
+弩級;ド級	どきゅう=弩級;ドきゅう=ド級		0	0	dreadnought class (of warship)
+猩紅熱	しょうこうねつ		0	0	scarlet fever
+眩い	まぶい	i	0	1	cute; pretty
+眩しい	まぶしい;まぼしい	i	5	0	dazzling; radiant
+眩惑	げんわく		0	0	dazzling; blinding
+目眩;眩暈;目まい;目眩い	めまい;げんうん=眩暈		5	1	dizziness; giddiness; vertigo
+麬;麩;麸	ふすま		0	1	wheat bran
+麩質;麸質	ふしつ		0	0	gluten
+温習	おんしゅう;さらい		0	0	review; rehearsal
+肩甲骨;肩胛骨	けんこうこつ		0	0	shoulder blade; scapula
+助言	じょげん;じょごん		7	0	advice; counsel; suggestion; tip
+助言者	じょげんしゃ;じょごんしゃ		0	0	adviser; advisor; counsellor; counselor
+天が下	あまがした;あめがした		0	0	the whole country; the public; the world; the ruling power
+天の川;天の河	あまのがわ;あまのかわ		5	0	Milky Way; luminous band corresponding to the plane of the galaxy
+天皇	てんのう		7	0	Emperor of Japan
+天照大神;天照大御神;天照皇大神	あまてらすおおみかみ;てんしょうこうだいじん=天照皇大神		0	0	Sun Goddess; Amaterasu Ōmikami
+天神	てんじん		4	0	heavenly god; heavenly gods|spirit of Sugawara no Michizane|Tenmangu shrine (dedicated to Michizane's spirit)|pit of a dried plum; dried plum|tenjin hairstyle
+天津神;天つ神	あまつかみ		0	0	heavenly gods
+天神地祇;天神地祗	てんしんちぎ;てんじんちぎ		0	0	gods of heaven and earth
+天人	てんじん		0	0	God and man; heaven and man
+天然ガラス;天然硝子	てんねんガラス		0	0	natural glass
+天地	てんち;あめつち		4	0	heaven and earth; the universe; nature; top and bottom|top and bottom|gods of heaven and earth
+天道;天路	てんとう=天道;てんどう=天道;あまじ		0	0	the sun|god of heaven and the earth|laws governing the heavens|celestial path; celestial motion|deva realm (svarga)
+天日塩	てんじつえん;てんぴじお		0	0	sun-dried salt
+萩原	はぎはら;はぎわら		5	0	reedy field
+倩々;倩;熟々	つらつら		0	1	carefully; attentively; profoundly; deeply
+暖かい;温かい;暖い	あたたかい;あったかい	i	6	0	warm; mild; (pleasantly) hot|considerate; kind; genial|warm (of a colour); mellow|having enough money
+温まる;暖まる	あたたまる;あったまる;ぬくまる=温まる	5	6	0	to warm oneself; to sun oneself; to warm up; to get warm
+温める;暖める	あたためる;あっためる;ぬくめる=温める	1	5	0	to warm; to heat
+天下る;天降る	あまくだる	5	0	0	to descend from heaven
+天つ日嗣;天津日嗣	あまつひつぎ		0	0	imperial throne
+援護;掩護	えんご		5	0	covering; protection; backing; relief
+覆う;被う;掩う;蔽う;蓋う	おおう	5	7	0	to cover; to hide; to conceal; to wrap
+温和;穏和	おんわ		6	0	mild (climate); temperate; clement; pleasant|gentle (nature, personality, etc.); mild; quiet; pleasant|moderate (statement, measure, etc.); mild; temperate
+肩書き;肩書	かたがき		7	0	title (e.g. Doctor, Professor, Lord); job title; position (in a company); degree
+肩代わり;肩がわり;肩代り;肩替り;肩替わり	かたがわり		6	0	taking over another's debt; shouldering someone else's burden; subrogation
+効き目;利き目;きき眼;効目;利目	ききめ		6	0	effect; virtue; efficacy; impression|one's dominant eye
+効く;利く	きく	5	5	0	to be effective; to take effect; to be good (for)|to work; to function well|to be possible (to do, use, etc.); to be able to|to taste (alcohol); to try
+厩舎;廐舎;廏舎;きゅう舎	きゅうしゃ		0	0	barn; stable
+鴟尾;鵄尾;蚩尾	しび		0	0	ornamental ridge-end tile
+猩々;猩猩	しょうじょう		0	0	orangutan|heavy drinker
+猩々緋;猩猩緋	しょうじょうひ		0	0	scarlet
+助平;助け平	すけべ;すけべい;スケベ;スケベイ		0	1	lewdness; lewd person; pervert; lecher
+例え;喩え;譬え	たとえ		6	0	example|simile; metaphor; allegory; fable
+例える;喩える;譬える	たとえる	1	6	0	to compare (something) to; to liken; to speak figuratively; to use a simile
+天爾遠波;弖爾乎波;天爾乎波	てにをは		0	1	postpositions; particles
+天瓜粉;天花粉	てんかふん		0	0	talcum powder
+天宮図;天球図	てんきゅうず		0	0	horoscope
+天道乾;天道干し	てんとうぼし		0	0	sun-dried
+天杯;天盃	てんぱい		0	0	emperor's gift cup
+天引き	てんびき		1	0	deduction in advance (of tax, interest, etc.)
+天秤;天びん;天平	てんびん		0	0	(balance) scales|shoulder carrying pole|steelyard
+天変;天遍	てんぺん		0	0	natural calamity; striking phenomena in heaven and earth
+天佑;天祐	てんゆう		0	0	divine aid; divine grace; providential help
+飛び魚;飛魚;鰩	とびうお;トビウオ		0	1	flying fish (esp. the Japanese flying fish, Cypselurus agoo)
+温々;温温	ぬくぬく		0	1	snugly; cosily; warmly; comfortably|carefree; easily; safely; without hardship|freshly made and still warm|imprudently; shamelessly
+又々;又又;復々;復復;亦々;亦亦	またまた		0	1	again (and again); once again; yet again; (there you go) again
+漏らす;洩らす	もらす	5	6	0	to let leak; to let out (e.g. light)|to let out (a secret); to leak (information); to divulge; to disclose|to give utterance to (e.g. one's dissatisfaction); to vent; to express; to reveal (e.g. one's true intentions)|to wet one's pants|to omit; to leave out
+漏れる;洩れる	もれる	1	5	0	to leak out; to escape; to come through; to shine through|to find expression; to give vent|to leak out; to be divulged; to be disclosed|to be omitted; to be left out; to be excluded; to be not included
+義太夫節	ぎだゆうぶし		0	0	gidayū ballad drama (narrative accompanied by a shamisen used in the bunraku puppet theater)
+復唱;復誦	ふくしょう		0	0	reciting (to oneself); repeating (e.g. an order, to confirm one heard it correctly)
+利己主義	りこしゅぎ		6	0	egoism; egotism; selfishness
+復調器	ふくちょうき		0	0	demodulator
+義太夫	ぎだゆう		4	0	gidayū (type of reciting used in the puppet theater)
+義務付け	ぎむづけ		4	0	obligation
+義務付ける;義務づける	ぎむづける	1	1	0	to obligate; to make compulsory; to require; to mandate
+義勇	ぎゆう		4	0	heroism; loyalty and courage
+復命	ふくめい		0	0	reporting; returning (one's findings to a person)
+義人	ぎじん		0	0	selfless (pious, righteous) man
+崩落	ほうらく		4	0	collapse; break; cave-in; crash
+猩猩蠅;猩猩蝿;猩々蠅;猩々蝿	しょうじょうばえ;ショウジョウバエ		0	1	fruit fly (any insect of family Drosophilidae); vinegar fly; pomace fly; banana fly
+肩を怒らせる	かたをいからせる	1	0	0	to square one's shoulders
+肩掛け;肩掛	かたかけ		0	0	shawl
+肩が凝る;肩がこる	かたがこる	5	0	0	to have stiff shoulders|to feel ill at ease; to feel uncomfortable; to feel tense|serious; sober
+憩室	けいしつ		0	0	diverticulum
+岩穴	いわあな		0	0	cavern; grotto
+利き;効き	きき		1	0	effectiveness; efficacy; efficaciousness|dominance (e.g. of left or right hand)|tasting (alcohol, tea, etc.)
+崩れ	くずれ		5	0	crumbling; collapse; ruin|has-been; wannabe
+崩れ落ちる	くずれおちる	1	1	0	to crumble down; to tumble down; to fall in
+悩乱	のうらん		0	0	worry; anguish
+温湿布	おんしっぷ		0	0	hot compress
+利食い	りぐい		1	0	profit-taking
+販促	はんそく		0	0	sales promotion
+利札	りさつ;りふだ		0	0	(interest) coupon
+復校	ふっこう;ふくこう		0	0	return to school
+利比亜	リビア		3	1	Libya
+利き酒;きき酒;利酒;聞き酒;聞酒;唎き酒;唎酒	ききざけ		1	0	sake tasting; wine tasting
+玩味;翫味	がんみ		0	0	tasting; relishing; savouring; savoring|appreciation; enjoyment
+石弓;弩	いしゆみ		0	0	crossbow (incl. large models operated by a number of people)|netted apparatus atop a wall containing large stones, which were dropped onto attackers by cutting the net|slingshot; catapult
+肩上げ;肩揚げ;肩あげ;肩揚	かたあげ		0	0	tuck at the shoulder (of a child's clothes); shoulder tuck
+肩たたき;肩叩き	かたたたき		1	0	shoulder massage (performed by tapotement)|tap on the shoulder (request to resign)
+肩肘;肩ひじ;肩肱	かたひじ		0	0	shoulders and elbows
+肩透かし;肩すかし	かたすかし		1	0	under-shoulder swing-down; technique of grasping the arm of the opponent, the moment he comes forward, while stepping out of line and pushing down on the shoulder blade with the other hand, thus pulling him down|dodging; parrying (questions)|disappointment; letdown
+肩慣らし;肩ならし	かたならし		0	0	warming up; limbering up
+販売人	はんばいにん		0	0	seller; sales agent
+販売店	はんばいてん		0	0	store; shop
+販売促進	はんばいそくしん		0	0	sales promotion
+くずし字;崩し字	くずしじ		0	0	character written in a cursive style
+崩し書き;くずし書き	くずしがき		0	0	cursive style of writing or calligraphy
+薩摩の守	さつまのかみ		0	0	traveling while deliberately not paying a fare (travelling)
+さつま揚げ;薩摩揚げ	さつまあげ		0	0	satsuma-age; deep-fried ball of fish paste
+義子	ぎし		0	0	adopted child
+義士	ぎし		1	0	loyal retainer
+義心	ぎしん		0	0	chivalrous spirit
+義民	ぎみん		0	0	public-spirited or self-sacrificing individual
+義兄弟	ぎきょうだい		0	0	brother-in-law; stepbrother; sworn brother
+義兵	ぎへい		0	0	righteous army (esp. in Korea); member of a righteous army; irregular militia
+義肢	ぎし		0	0	artificial limb
+義和団	ぎわだん		0	0	the Boxers (China)
+義金	ぎきん		0	0	contribution
+義勇兵	ぎゆうへい		0	0	volunteer soldier
+義勇軍	ぎゆうぐん		0	0	volunteer army
+義軍	ぎぐん		0	0	righteous army
+義捐;義援	ぎえん		1	0	alms; donation (esp. disaster relief or charity); contribution
+義挙	ぎきょ		0	0	noble undertaking; heroic deed
+義烈	ぎれつ		0	0	heroism
+義理立て	ぎりだて		0	0	doing one's duty
+義理合い	ぎりあい		0	0	social relationship; friendship
+義理堅い	ぎりがたい	i	0	0	possessed of a strong sense of duty
+義務的	ぎむてき		1	0	compulsory; obligatory; mandatory
+義絶	ぎぜつ		0	0	disownment
+義戦	ぎせん		0	0	a crusade; holy war
+義賊	ぎぞく		0	0	chivalrous thief
+義旗	ぎき		0	0	flag of righteousness
+利子平衡税	りしへいこうぜい		0	0	interest equalization tax; interest equalisation tax
+利己心	りこしん		0	0	egoism; selfishness
+利己主義者	りこしゅぎしゃ		0	0	egoist
+利刃	りじん		0	0	sharp sword
+利上げ	りあげ		4	0	increase in interest rates
+利下げ	りさげ		5	0	decrease in interest rates
+利口者	りこうもの		0	0	clever person
+利水	りすい		1	0	irrigation
+利水工事	りすいこうじ		0	0	irrigation works
+利き手;利手	ききて		0	0	one's dominant hand
+利他主義	りたしゅぎ		0	0	altruism
+利他主義者	りたしゅぎしゃ		0	0	altruist
+利付き	りつき		0	0	interest-bearing
+利付債	りつきさい		1	0	interest-bearing bond
+利用価値	りようかち		1	0	utility value
+利かぬ気	きかぬき		0	0	unyielding
+利休色;利久色	りきゅういろ		0	0	greenish gray; greenish grey
+利休鼠	りきゅうねずみ		0	0	grayish dark green; greyish dark green
+利尿剤	りにょうざい		0	0	diuretic
+利き足	ききあし		0	0	one's dominant foot
+利け者	きけもの		0	0	influential person
+利き所	ききどころ		0	0	effective or important point
+利発	りはつ		0	0	intelligence
+利便	りべん		4	0	convenience
+利益社会	りえきしゃかい		0	0	society based on mutual self-interest
+利益配当	りえきはいとう		0	0	dividend; share of profits
+利益率	りえきりつ		0	0	profit ratio
+利害得失	りがいとくしつ		0	0	advantages and disadvantages; pros and cons
+利害関係	りがいかんけい		4	0	interests; stake
+利根	りこん		1	0	intelligence; cleverness; innate aptitude
+利欲;利慾	りよく		0	0	greed; avarice
+利落ち	りおち		0	0	ex-interest
+利き腕;利腕	ききうで		0	0	one's dominant arm
+利幅	りはば		0	0	profit margin
+利鈍	りどん		0	0	sharp or blunt; bright or foolish
+利福	りふく		0	0	well-being; welfare; benefits and happiness
+利潤率	りじゅんりつ		0	0	rate of profit
+利器	りき		0	0	sharp-edged tool; sharp weapon|convenience; facility
+利権屋	りけんや		0	0	concession hunter; profiteer
+利敵	りてき		0	0	benefitting the enemy; benefiting the enemy
+利ざや;利ザヤ;利鞘	りざや=利ざや,利鞘;りザヤ=利ザヤ		0	0	profit margin
+弩級艦	どきゅうかん		0	0	dreadnought
+温石	おんじゃく		0	0	heated stone (wrapped in cloth and kept next to the body for warmth)
+温血動物	おんけつどうぶつ		0	0	warm-blooded animal
+温突	オンドル		0	1	traditional Korean underfloor heating
+温泉郷	おんせんきょう		1	0	hot-spring village; onsen village
+温泉療法	おんせんりょうほう		0	0	hot-spring cure; onsen therapy; balneotherapy
+温室効果	おんしつこうか		0	0	greenhouse effect
+温室育ち	おんしつそだち		0	0	sheltered upbringing; person who has had a sheltered upbringing; hothouse upbringing
+温室栽培	おんしつさいばい		0	0	greenhouse horticulture
+温故知新;温古知新	おんこちしん		0	0	developing new ideas based on study of the past; learning from the past
+温風暖房	おんぷうだんぼう		0	0	warm-air heating
+温帯低気圧	おんたいていきあつ		0	0	extratropical cyclone
+温排水	おんはいすい		0	0	thermal discharge
+温情主義	おんじょうしゅぎ		0	0	paternalism
+温暖前線	おんだんぜんせん		0	0	a warm front
+温罨法	おんあんぽう		0	0	hot compress
+権力主義	けんりょくしゅぎ		0	0	authoritarianism
+権力争い	けんりょくあらそい		0	0	power struggle
+権力者	けんりょくしゃ		0	0	powerful person; influential person
+権力政治	けんりょくせいじ		0	0	power politics
+権利金	けんりきん		1	0	key money (esp. on an apartment); premium (payment)
+権利付き	けんりつき		0	0	cum rights
+権利落ち	けんりおち		0	0	ex rights
+権官	けんかん		0	0	powerful official; powerful office; influential position|holding of concurrent (official) posts; concurrent post; one's second post
+権門	けんもん		0	0	powerful family
+権門勢家	けんもんせいか		0	0	great and powerful person
+権威主義	けんいしゅぎ		0	0	authoritarianism
+権威的	けんいてき		0	0	authoritarian
+権威者	けんいしゃ		0	0	an authority
+権威筋	けんいすじ		0	0	authoritative sources
+見高;権高	けんだか		0	0	pride; haughtiness
+権現	ごんげん		0	0	temporary manifestation of a Buddha (or bodhisattva, etc.) in the form of a Shinto kami
+権道	けんどう		0	0	inappropriate means to a worthy end; expediency
+権衡	けんこう		0	0	balance
+繚乱;撩乱	りょうらん		0	0	profusely (esp. flowers blooming in great profusion)
+復水器	ふくすいき		1	0	condenser
+復古主義	ふっこしゅぎ		0	0	reactionism
+復古調	ふっこちょう		0	0	revival or reactionary mood
+復旧作業	ふっきゅうさぎょう		0	0	repair work
+復交	ふっこう		1	0	restoration of diplomatic relations
+復位	ふくい		0	0	restoration; reinstatement
+復学	ふくがく		1	0	return to school
+復活祭	ふっかつさい		1	0	Easter
+復員	ふくいん		4	0	demobilization; demobilisation; repatriation
+復党	ふくとう		4	0	rejoining a political party
+復航	ふっこう		0	0	return flight or voyage
+復配	ふくはい		1	0	resumption of dividends
+復業	ふくぎょう		0	0	returning to work
+復縁	ふくえん		0	0	reconciliation (with one's spouse, adopted child, etc.)
+復籍	ふくせき		0	0	legal reregistration in one's family; reenrollment (in school); reenrolment
+天下取り	てんかとり		0	0	rule over the whole country
+天井値	てんじょうね		0	0	ceiling price
+天文学的	てんもんがくてき		0	0	astronomical
+天文航法	てんもんこうほう		0	0	celestial navigation
+天目山	てんもくざん		0	0	line between victory and defeat
+天気概況	てんきがいきょう		0	0	general weather conditions
+天の羽衣	あまのはごろも		0	0	angel's feathered robe
+天体写真	てんたいしゃしん		0	0	photograph of an astral body
+天体望遠鏡	てんたいぼうえんきょう		0	0	astronomical telescope
+天体観測	てんたいかんそく		0	0	astronomical observation; stargazing
+天狗茸	てんぐたけ;テングタケ		0	1	panther cap (species of poisonous mushroom, Amanita pantherina)
+天竺葵	てんじくあおい		0	0	geranium
+天皇機関説	てんのうきかんせつ		0	0	theory of the Emperor as an organ of government
+天袋	てんぶくろ		0	0	storage space above closet
+天理教	てんりきょう		1	0	the Tenri sect
+天頂距離	てんちょうきょり		0	0	the zenith distance
+天壌無窮	てんじょうむきゅう		0	0	as eternal as heaven and earth
+岩戸	いわと		1	0	rock door (to a cave)
+岩石学	がんせきがく		0	0	petrology
+岩田帯	いわたおび		0	0	belt used for back support after fifth month of pregnancy
+岩肌	いわはだ		1	0	bare rock; rock surface; rock face
+岩室	いわむろ		0	0	cave
+岩根	いわね		0	0	rock
+岩脈	がんみゃく		0	0	dike
+岩清水	いわしみず		0	0	water trickling from rocks
+岩魚;嘉魚	いわな;イワナ		0	1	char; charr
+岩場	いわば		1	0	rocky area; rocky tract; rocky stretch (of a climb); wall (of rock)
+岩雲雀	いわひばり;イワヒバリ		0	1	alpine accentor (Prunella collaris)
+岩窟;巌窟	がんくつ		0	0	cave; cavern
+岩漿	がんしょう		0	0	magma
+岩壁;巌壁	がんぺき		1	0	wall of rock; rock cliff; rock face
+岩燕	いわつばめ;イワツバメ		0	1	Asian house martin (Delichon dasypus)
+肩肘張る;肩肘はる;肩ひじ張る	かたひじはる	5	0	0	to put on a bold front; to act big; to be unyielding|to act formally; to act stiffly
+天翔る;天翔ける	あまがける;あまかける	5	0	0	to soar (esp. of spirits and gods)
+天網恢恢疎にして漏らさず	てんもうかいかいそにしてもらさず		0	0	heaven's net has large meshes, but nothing escapes
+温かい歓迎;暖かい歓迎	あたたかいかんげい		0	0	warm reception; cordial welcome; warm greeting
+暖かみ;温かみ	あたたかみ		0	0	warmth
+憩いの場	いこいのば		0	0	place for relaxation and refreshment
+掩壕	えんごう		0	0	cover trench
+温水プール	おんすいプール		0	0	heated swimming pool
+温泉町	おんせんまち		0	0	hot-spring resort; onsen town; spa town
+肩に担ぐ	かたにかつぐ	5	0	0	to bear; to shoulder
+助力によって;助力に依って	じょりょくによって		0	0	with (someone's) help
+岩層	がんそう		0	0	rock formation
+岩頭;巌頭	がんとう		0	0	top of a massive rock
+義臣	ぎしん		0	0	loyal retainer
+義太夫語り	ぎだゆうかたり		0	0	gidayū reciter
+義理を欠く	ぎりをかく	5	0	0	to fail in one's social duties
+義理を立てる	ぎりをたてる	1	0	0	to be faithful; to do one's duty
+義を破る	ぎをやぶる	5	0	0	to break faith with
+崩れ去る	くずれさる	5	1	0	to crumble away; to collapse
+権限内に	けんげんないに		0	0	within the scope of authority
+肩甲帯	けんこうたい		0	0	shoulder girdle
+権力に媚びる	けんりょくにこびる	1	0	0	to be obsequious to power
+権力の座	けんりょくのざ		0	0	position of power
+権力を握る	けんりょくをにぎる	5	0	0	to seize power
+権利を侵す	けんりをおかす	5	0	0	to infringe upon someone's right
+権利を棄てる	けんりをすてる	1	0	0	to abandon one's rights
+薩長	さっちょう		1	0	Satsuma and Chōshū (clan alliance)
+薩摩閥	さつまばつ		0	0	Satsuma clan
+脩竹	しゅうちく		0	0	tall bamboo
+助言を仰ぐ	じょげんをあおぐ	5	0	0	to ask for advice
+天与の資	てんよのし		0	0	natural endowment; natural ability
+天下の景	てんかのけい		0	0	superlative view
+天下の勝	てんかのしょう		0	0	beautiful scenery
+天から降りる	てんからおりる	1	0	0	to fall from heaven (the sky)
+天気の崩れ	てんきのくずれ		0	0	break (change for the worse) in the weather
+天重	てんじゅう		0	0	box lunch with tempura
+天台宗	てんだいしゅう		1	0	Tendai sect (of Buddhism)
+天つゆ;天汁	てんつゆ		0	0	thin dipping sauce for tempura
+天と地	てんとち		0	0	heaven and earth; top and bottom
+天然塩	てんねんえん;てんねんじお		0	0	natural salt
+天の一角	てんのいっかく		0	0	point of heaven; corner of the sky
+悩みの種	なやみのたね		0	0	source of worry; source of distress
+ハギ属;萩属	ハギぞく=ハギ属;はぎぞく=萩属		0	0	Lespedeza (genus comprising the bush clovers)
+復讐の念	ふくしゅうのねん		0	0	desire for vengeance
+復答	ふくとう		0	0	response; reply
+復文	ふくぶん		0	0	reply letter|retranslation (into the original language)
+利刀	りとう		0	0	sharp sword
+利に聡い	りにさとい	i	0	0	wide-awake to one's interests
+天井扇	てんじょうせん		0	0	ceiling fan
+利害関係者	りがいかんけいしゃ		0	0	interested parties; persons concerned; stakeholder
+温泉宿	おんせんやど		0	0	hot spring inn; hot spring hotel; hot spring resort
+温度調節	おんどちょうせつ		0	0	temperature control
+義務感	ぎむかん		0	0	sense of duty (obligation)
+権利書	けんりしょ		0	0	title deed; certificate of title
+助手席	じょしゅせき		0	0	passenger seat; assistant driver's seat
+販売価格	はんばいかかく		0	0	selling price
+販売元	はんばいもと		0	0	selling agency
+販売部	はんばいぶ		0	0	sales department
+販売網	はんばいもう		0	0	sales network
+復元作業	ふくげんさぎょう		0	0	restoration; restoration (restorative) work
+復元力;復原力	ふくげんりょく		0	0	righting moment; restoring force; stability
+復刻版;覆刻版;複刻版;復刻板	ふっこくばん		1	0	facsimile edition; reprint
+復讐劇	ふくしゅうげき		0	0	revenge tragedy
+復讐心;復しゅう心	ふくしゅうしん		0	0	desire for revenge; vengeful thought
+復讐戦	ふくしゅうせん		0	0	return match
+利潤追求	りじゅんついきゅう		0	0	pursuit of profits; profit-seeking
+助け合い	たすけあい		4	0	cooperation; mutual aid (help)
+利敵行為	りてきこうい		0	0	act which serves the interests of (benefits) the enemy
+義	ぎ		2	0	morality; righteousness; justice; honour (honor)|meaning|teachings; doctrine|nonconsanguineous relationship (i.e. of in-laws)|prosthesis
+ＩＭＦ	アイエムエフ		0	0	International Monetary Fund; IMF
+ＩＱ	アイキュー		0	0	IQ; intelligence quotient
+ＩＤカード	アイディーカード		0	0	ID card; identification card
+温覚	おんかく		0	0	sense of warmth
+温泉華	おんせんか		0	0	travertine
+温帯林	おんたいりん		0	0	temperate forest
+温度係数	おんどけいすう		0	0	temperature coefficient
+温度目盛	おんどめもり		0	0	temperature scale
+温熱療法	おんねつりょうほう		0	0	thermotherapy
+温風	おんぷう		0	0	warm air (e.g. from a heater)
+眩む;暗む;晦む	くらむ	5	0	1	to be dazzled by; to be dizzied by; to be disoriented by|to be lost in (greed, lust, etc.)
+弄ぶ;玩ぶ;翫ぶ;もて遊ぶ	もてあそぶ	5	0	0	to play with (a toy, one's hair, etc.); to fiddle with|to toy with (one's emotions, etc.); to trifle with|to do with something as one pleases|to appreciate
+温室効果ガス	おんしつこうかガス		0	0	greenhouse effect gas; greenhouse gas
+権威主義政府	けんいしゅぎせいふ		0	0	authoritarian government
+天然ガス	てんねんガス		5	0	natural gas
+販売時点情報管理システム	はんばいじてんじょうほうかんりシステム		0	0	point-of-sale system; POS
+利益幅	りえきはば		0	0	profit margin
+利子支払い	りししはらい		0	0	interest payment
+利かす	きかす	5	1	0	to season; to enliven
+利かせる;効かせる	きかせる	1	4	0	to season (with salt, etc.); to bring out taste|to use; to exercise; to display
+温気	うんき		0	0	heat; warmth; sultriness
+眩い;目映い;目映ゆい	まばゆい	i	0	1	dazzling; glaring; dazzlingly beautiful
+義理のお兄さん	ぎりのおにいさん		0	0	one's brother-in-law
+義理の兄	ぎりのあに		0	0	one's brother-in-law; stepbrother (elder)
+義理の姉	ぎりのあね		0	0	one's sister-in-law; stepsister (elder)
+義理の父	ぎりのちち		0	0	father-in-law; foster father; stepfather
+義理の母	ぎりのはは		0	0	mother-in-law; foster mother; stepmother
+肩越し;肩ごし	かたごし		0	0	over one's shoulder
+助く;輔く;扶く	たすく	5	0	0	to help; to save; to rescue
+権利章典	けんりしょうてん		0	0	Bill of Rights
+蜩;茅蜩	ひぐらし;ヒグラシ;カナカナ		0	1	evening cicada (Tanna japonensis)
+復する	ふくする	s	0	0	to return to normal; to recover; to restore
+復す	ふくす	5	0	0	to return to normal; to recover; to restore
+温もる	ぬくもる	5	0	0	to get warm; to become warm
+天下太平;天下泰平	てんかたいへい		0	0	peace and tranquillity; halcyon times of peace; peaceful world
+きかん坊;聞かん坊;利かん坊	きかんぼう		0	0	naughty child; unruly child
+天皇賜杯	てんのうしはい		0	0	Emperor's Cup; trophy given to tournament winners
+天覧相撲	てんらんずもう		0	0	wrestling performed in imperial presence
+温泉地	おんせんち		0	0	spa; hot spring
+天の助け	てんのたすけ		0	0	godsend; gift from providence
+天下無敵	てんかむてき		0	0	peerless; unequalled; unequaled
+助平根性	すけべいこんじょう		0	0	lechery; lewdness|greed
+温厚篤実	おんこうとくじつ		0	0	having a gentle and sincere personality
+権謀術策	けんぼうじゅっさく		0	0	trickery; wiles; intriguing strategy cleverly designed to fool others; Machiavellism
+天下御免;天下ご免	てんかごめん		0	0	licensed; chartered; officially allowed; legitimate
+天下周知	てんかしゅうち		0	0	common knowledge; widely known; known to everybody
+天災地変	てんさいちへん		0	0	natural disaster
+天網恢々;天網恢恢	てんもうかいかい		0	0	heaven's vengeance is slow but sure; heaven's net is wide and coarse, yet nothing slips through
+天然ボケ;天然ぼけ;天然惚け	てんねんボケ=天然ボケ;てんねんぼけ=天然ぼけ,天然惚け		0	0	natural airhead; person prone to making silly mistakes
+岩絵具;岩絵の具	いわえのぐ		0	0	natural mineral pigments
+温める;微温める	ぬるめる	1	0	1	to cool something down (e.g. by adding water)
+掩護射撃;援護射撃	えんごしゃげき		0	0	(providing) covering fire|supporting (backing up) someone (in a debate or argument)
+温厚寡黙	おんこうかもく		0	0	gentle and reticent
+玩物喪志	がんぶつそうし		0	0	forgetting one's serious objectives by becoming engrossed in trivial pursuits; being distracted by trivial objects and losing sight of one's original goal
+義理一遍	ぎりいっぺん		0	0	perfunctory; going-through-the-motions-sort of (invitation, gift, etc.)
+義理人情	ぎりにんじょう		0	0	duty and humanity; (a sense of) moral obligation and humane feelings
+権限委譲	けんげんいじょう		0	0	delegation of authority (power); devolution; empowerment
+天涯地角	てんがいちかく		0	0	two places being far apart
+天涯万里	てんがいばんり		0	0	very far away; the heavenly shores
+天涯比隣	てんがいひりん		0	0	a great distance does not detract from the feeling (relationship) of endearment; feeling as though a dear one faraway were living in one's close neighborhood
+天下国家	てんかこっか		0	0	the world and the nation; the state of the world; high affairs of state
+天下第一	てんかだいいち		0	0	the best in the land; the best of its kind in the country; par excellence in the whole country
+天下多事	てんかたじ		0	0	eventful times for the nation (world); the nation (world) being in turmoil; the storm clouds gathering in the land
+天下統一	てんかとういつ		0	0	unification of the whole country
+天下万民	てんかばんみん		0	0	the whole nation; all the people in the land
+天下無類	てんかむるい		0	0	peerless (unparalleled, matchless, unequaled) in the country
+天気次第	てんきしだい		0	0	being dependent on what the weather is like
+天候不順	てんこうふじゅん		0	0	unseasonable weather; fickle weather; bad weather
+天上天下	てんじょうてんげ		0	0	the whole world; throughout heaven and earth
+天真流露	てんしんりゅうろ		0	0	manifestation (revelation) of one's natural sincerity (naivete)
+天孫降臨	てんそんこうりん		0	0	the descent to earth of the grandson of the sun goddess
+天地有情	てんちうじょう		0	0	the sentient world; all sentient beings
+天地晦冥	てんちかいめい		0	0	The world is covered in darkness; All is plunged into darkness
+天地玄黄	てんちげんこう		0	0	Heaven is black and earth is yellow; heaven and earth
+天地長久	てんちちょうきゅう		0	0	Heaven and earth are eternal
+天地鳴動	てんちめいどう		0	0	rumbling and shaking of the earth
+天敵関係	てんてきかんけい		0	0	relationship of being natural enemies
+天覧試合	てんらんじあい		0	0	game held with the Emperor in attendance
+天理人道	てんりじんどう		0	0	the laws of nature and humanity
+天理人情	てんりにんじょう		0	0	the laws of nature and humanity
+崩壊寸前	ほうかいすんぜん		0	0	on the brink of collapse; in a state of near-collapse
+利権団体	りけんだんたい		0	0	special-interest group
+崩折れる;頽れる	くずおれる	1	0	1	to collapse (physically or emotionally); to fall down
+天面	てんめん		0	0	upper surface; top side
+利する	りする	s	0	0	to profit; to benefit from|to take advantage of; to make good use of
+天才肌	てんさいはだ		0	0	(person) seeming like a genius; (having) the temperament of a prodigy
+復号	ふくごう		0	0	decoding; decryption
+悩ましげ	なやましげ		0	0	anxious (appearance); (appearing) uneasy|yearning (look, etc.); languishing; desiring
+利用目的	りようもくてき		0	0	purpose of use
+岩塊	がんかい		0	0	mass of rock; rock lump; block
+利益相反	りえきそうはん		0	0	conflict of interest
+おもちゃ屋;玩具屋	おもちゃや		0	0	toy shop
+暖か;温か	あたたか;あったか		0	0	warm; mild; genial
+天体核	てんたいかく		0	0	nuclear astrophysics
+岩盤浴	がんばんよく		0	0	stone sauna; facility where one rests on towels laid on a slab of heated natural rock
+岩絵	いわえ		0	0	rock paintings; rock art
+岩板	がんばん		0	0	rock plate
+天平	てんぴょう;てんびょう;てんへい		0	0	Tenpyō era (729.8.5-749.4.14); Tenbyō era; Tenhei era
+天平感宝	てんぴょうかんぽう;てんびょうかんぽう		0	0	Tenpyō-kanpō era (749.4.14-749.7.2); Tenbyō-kanpō era
+天平勝宝	てんぴょうしょうほう		0	0	Tenpyō-shōhō era (749.7.2-757.8.18)
+天平宝字	てんぴょうほうじ		0	0	Tenpyō-hōji era (757.8.18-765.1.7)
+天平神護	てんぴょうじんご		0	0	Tenpyō-jingo era (765.1.7-767.8.16)
+天応	てんおう		0	0	Ten'ō era (781.1.1-782.8.19)
+天長	てんちょう		0	0	Tenchō era (824.1.5-834.1.3)
+天安	てんあん		0	0	Ten'an era (857.2.21-859.4.15)
+天慶	てんぎょう;てんきょう;てんけい		0	0	Tengyō era (938.5.22-947.4.22); Tenkei era
+天暦	てんりゃく		0	0	Tenryaku era (947.4.22-957.10.27)
+天徳	てんとく		0	0	Tentoku era (957.10.27-961.2.16)
+天禄	てんろく		0	0	Tenroku era (970.3.25-973.12.20)
+天延	てんえん		0	0	Ten'en era (973.12.20-976.7.13)
+天元	てんげん		0	0	central black dot on a go board|Tengen era (978.11.29-983.4.15)
+天喜	てんぎ		0	0	Tengi era (1053.1.11-1058.8.29)
+天仁	てんにん		0	0	Tennin era (1108.8.3-1110.7.13)
+天永	てんえい		0	0	Ten'ei era (1110.7.13-1113.7.13)
+天治	てんじ		0	0	Tenji era (1124.4.3-1126.1.22)
+天承	てんしょう		0	0	Tenshō era (1131.1.29-1132.8.11)
+天養	てんよう		0	0	Ten'yō era (1144.2.23-1145.7.22)
+天文	てんぶん		0	0	Tenbun era (1532.7.29-1555.10.23)
+天正	てんしょう		0	0	Tenshō era (1573.7.28-1592.12.8)
+天保	てんぽう		0	0	Tenpō era (1830.12.10-1844.12.2)
+天和	てんな;てんわ		0	0	Tenna era (1681.9.29-1684.2.21); Tenwa era
+義侠の士	ぎきょうのし		0	0	paladin
+利酒師	ききさけし		0	0	master of sake; sake advisor
+温泉卵;温泉たまご;温泉玉子	おんせんたまご		0	0	egg slow-boiled so that the yolk is hard but the white is still soft (traditionally cooked in a hot spring)
+天井画	てんじょうが		0	0	decorative ceiling painting
+天才と狂人は紙一重	てんさいときょうじんはかみひとえ		0	0	there's but a fine line between genius and insanity
+天安門事件	てんあんもんじけん		0	0	Tiananmen Square Incident; Tiananmen Square Massacre
+助六	すけろく		0	0	inari and maki sushi served together
+天保の大飢饉	てんぽうのだいききん		0	0	Great Tempo Famine
+肩透かしを食わせる;肩すかしを食わせる;肩透かしをくわせる;肩すかしをくわせる	かたすかしをくわせる	1	0	0	to dodge (an attack, question, etc.); to sidestep; to evade
+肩で風を切る	かたでかぜをきる	5	0	0	to swagger; to strut; to be confident; to have no worries
+肩を並べる;肩をならべる	かたをならべる	1	0	0	to stand, walk, etc. shoulder-to-shoulder|to be on a par with
+権利譲渡証書	けんりじょうとしょうしょ		0	0	transfer certificate title (lot ownership certificates); deed of release
+利いた風;聞いた風;きいた風	きいたふう		0	0	flippant; saucy; know-all
+利かぬ	きかぬ		0	0	obdurate; adamant
+義経千本桜	よしつねせんぼんざくら		0	0	Yoshitsune Senbonzakura (kabuki play)
+天に召される	てんにめされる	1	0	0	to die; to ascend to heaven
+温度差	おんどさ		0	0	difference in temperature|difference in degrees of enthusiasm, interest, commitment, etc.
+温州みかん;温州ミカン;温州蜜柑	うんしゅうみかん=温州みかん,温州蜜柑;うんしゅうミカン=温州ミカン;おんしゅうみかん=温州みかん,温州蜜柑;ウンシュウミカン		0	0	satsuma mandarin (Citrus unshiu)
+岩戸景気	いわとけいき		0	0	the economic boom of 1958-1961
+利用条件	りようじょうけん		0	0	terms of use
+肩山	かたやま		0	0	highest part of the shoulder (of clothing)
+肩の荷が下りる;肩の荷がおりる;肩の荷が降りる;肩のにがおりる	かたのにがおりる	1	0	0	to feel relieved of one's burden; to have a weight removed from one's mind
+天才的	てんさいてき		0	0	talented; gifted; prodigious; virtuoso
+天然キャラ	てんねんキャラ		0	0	natural airhead; person prone to making silly mistakes
+温風暖房機	おんぷうだんぼうき		0	0	warm air heater
+利に走る	りにはしる	5	0	0	to be eager to pursue one's own interests; to think only of profit
+販売員	はんばいいん		3	0	sales staff; salesperson
+復活当選	ふっかつとうせん		0	0	failing to win an electoral seat in a single-member constituency, but winning a seat in a proportionally represented constituency
+権利放棄同意書	けんりほうきどういしょ		0	0	general release; quit claim agreement; waiver agreement
+権利を放棄する	けんりをほうきする	s	0	0	to waive one's right; to waive a right
+肩で息をする	かたでいきをする	s	0	0	to breathe heavily (e.g. with much movement of the shoulders)
+天保年間	てんぽうねんかん		0	0	Tenpō era (1830.12.10-1844.12.2)
+天下の台所	てんかのだいどころ		0	0	The Nonpareil Kitchen; The Kitchen of the Nation (nickname for Osaka)
+利用時間	りようじかん		0	0	usage time; utilization time
+助産師	じょさんし		0	0	midwife
+崩れかかる;崩れ掛かる;崩れ掛る	くずれかかる	5	0	0	to begin to crumble|to crumble and fall (or collapse) onto another object
+天保暦	てんぽうれき		0	0	Tenpo calendar; Japan's last lunisolar calendar (in use from 1844 to 1872)
+助宗鱈;助惣鱈	すけそうだら;スケソウダラ		0	1	walleye pollack (Theragra chalcogramma); Alaska pollack
+天気情報	てんきじょうほう		0	0	weather information; weather report
+岩ワラビー	いわワラビー		0	1	rock wallaby
+ＩＳＰ	アイエスピー		0	0	Internet Service Provider; ISP
+ＩＰ電話	アイピーでんわ		0	0	voice over IP (VoIP); Internet protocol telephony; IP telephony; Internet telephony
+ＩＰ	アイピー		0	0	Internet Protocol; IP
+ＩＰアドレス	アイピーアドレス		0	0	Internet Protocol address; IP address
+ＩＭ	アイエム		0	0	instant messaging (messenger, message); IM|input method; IM
+利潤最大化	りじゅんさいだいか		0	0	profit maximization; profit maximisation
+権兵衛	ごんべえ;ごんべい		0	0	John Doe; person of unknown name
+天竜八部衆;天龍八部衆	てんりゅうはちぶしゅう		0	0	the eight legions (devas, nagas, yaksas, gandharvas, asuras, garudas, kimnaras, mahoragas)
+天南星	てんなんしょう;テンナンショウ		0	1	jack-in-the-pulpit; cobra lily (plant of genus Arisaema)
+天は自ら助くる者を助く;天は自ら助くるものを助く	てんはみずからたすくるものをたすく		0	0	heaven helps those who help themselves
+天かす;天カス;天滓	てんかす=天かす,天滓;てんカス=天カス		0	0	tenkasu; crunchy bits of fried batter left after cooking tempura
+せめぎ合い;鬩ぎ合い	せめぎあい		0	0	conflict; fighting each other
+鬩ぐ	せめぐ	5	0	0	to be mutually bitter; to argue together; to quarrel|to resent and bemoan
+天社蛾;鯱蛾	しゃちほこが;シャチホコガ		0	1	lobster moth (Stauropus fagi persimilis)
+輩	はい		0	0	group; gang; bunch
+天に向かって唾を吐く	てんにむかってつばきをはく	5	0	0	to spit in the wind; to piss in the wind; to get caught in your own trap; to reap what you sow
+眩めく;転めく;眩く	くるめく	5	0	0	to be dizzy; to feel faint|to bustle about
+権力意志	けんりょくいし		0	0	the will to power (philosophical concept of Nietzsche)
+肩衝	かたつき		0	0	tea container having pronounced "shoulders" near the neck
+肩口	かたぐち		0	0	top of the shoulders; tip of the shoulder; collar
+犬枇杷;天仙果	いぬびわ;イヌビワ		0	1	Ficus erecta (species of ficus)
+岩風呂	いわぶろ		0	0	bathtub or onsen made of (or surrounded by) rocks
+義蜂;鱨	ぎばち;ギバチ		0	1	cut-tailed bullhead (species of catfish, Pseudobagrus aurantiacus)
+権利放棄	けんりほうき		0	0	waiver
+肩ロース	かたロース		0	0	shoulder roast (e.g. of lamb)
+天保の改革	てんぽうのかいかく		0	0	Tempo Reforms (series of government measures, 1841-1843 CE)
+天平時代	てんぴょうじだい		0	0	Tenpyō period (esp. used as a period of art history, 710-794 CE)
+復古神道	ふっこしんとう		0	0	Fukko Shinto; Restoration Shinto; Reform Shinto (prominent 18th century form of Shinto, based on the classics, and free from Confucian and Buddhist influences)
+天気雨	てんきあめ		0	0	sun shower; sudden rain from a blue sky
+天狐	てんこ		0	0	high ranking kitsune (fox spirit)
+天然香料	てんねんこうりょう		0	0	natural perfume; naturally fragrances
+岩虫	いわむし;イワムシ		0	1	Marphysa sanguinea (species of eunicid worm)
+岩磯蚯蚓;岩磯目	いわいそめ;イワイソメ		0	1	Marphysa sanguinea (species of eunicid worm)
+薩英戦争	さつえいせんそう		0	0	Anglo-Satsuma War (1863)
+義義	ぎぎ;ギギ		0	1	forktail bullhead (species of catfish, Pelteobagrus nudiceps)
+たも網;攩網	たもあみ		0	0	hand net; dip net; scoop net
+崩壊系列	ほうかいけいれつ		0	0	decay chain
+たとえ歌;譬え歌;喩え歌	たとえうた		0	0	metaphorical poem (of the Man'yōshū)|metaphorical form (of waka)
+天文天頂	てんもんてんちょう		0	0	astronomical zenith
+天変地異説	てんぺんちいせつ		0	0	catastrophism
+天文学的数字	てんもんがくてきすうじ		0	0	astronomical figure; astronomical number
+天秤宮	てんびんきゅう		0	0	Libra (7th zodiacal sign); the Scales
+天蠍宮;天蝎宮	てんかつきゅう		0	0	Scorpio (8th zodiacal sign); the Scorpion
+雀蛾;天蛾	すずめが;スズメガ		0	1	hawk moth (any moth of family Sphingidae); hawkmoth; sphinx moth
+天球座標	てんきゅうざひょう		0	0	celestial coordinates
+天干	てんかん		0	0	celestial stems (10 signs of the Chinese calendar)
+岩座	いわざ		0	0	stone-like socle (used as the base for a Buddhist statue)
+ＩＣタグ	アイシータグ		0	0	IC tag (integrated circuit tag, used as an alternative to bar codes)
+ＩＨ調理器	アイエッチちょうりき		0	0	induction cooker
+肩身の狭い	かたみのせまい	i	0	0	ashamed
+天人鳥	てんにんちょう;テンニンチョウ		0	1	pin-tailed whydah (species of weaverbird, Vidua macroura)
+皇御孫;皇孫;天孫	すめみま		0	0	descendant of Amaterasu; person of imperial lineage; emperor
+天然ゴム	てんねんゴム		0	0	natural rubber; India rubber; caoutchouc
+天叢雲剣	あまのむらくものつるぎ		0	0	Ama-no-Murakumo no Tsurugi (heavenly gathering of clouds sword; one of the three Imperial regalia)
+天の	あめの;あまの		0	0	heavenly; celestial; divine
+権現造り;権現造	ごんげんづくり		0	0	style of Shinto architecture in which the main hall and worship hall share one roof, and are connected via an intermediate passageway
+天満宮	てんまんぐう		3	0	Tenmangu shrine (shrine dedicated to Sugawara no Michizane's spirit)
+天神七代	てんじんしちだい		0	0	seven generations of celestial deities
+娩出	べんしゅつ		0	0	giving birth; delivery
+天王	てんのう		0	0	heavenly king|Gozu Tenno (deity said to be the Indian god Gavagriva)
+天然保湿因子	てんねんほしついんし		0	0	natural moisturizing factor; NMF
+天官	てんかん		0	0	Ministry of State (Zhou-dynasty China)
+利用料金	りようりょうきん		0	0	usage charge; usage fee
+利用料	りようりょう		0	0	usage charge; usage fee
+山繭;天蚕	やままゆ;てんさん;ヤママユ		0	1	Japanese oak silkmoth (Antheraea yamamai)
+鬻ぐ;販ぐ	ひさぐ	5	0	1	to sell
+岩飛びペンギン;岩跳びペンギン;岩飛ペンギン;岩跳ペンギン	いわとびペンギン;イワトビペンギン		0	1	rockhopper penguin (Eudyptes chrysocome)
+岩蟹	いわがに;イワガニ		0	1	striped shore crab (Pachygrapsus crassipes)
+天皇人間宣言	てんのうにんげんせんげん		0	0	Imperial Declaration of Humanity (renunciation of imperial claim to divinity; January 1, 1946)
+天気記号	てんききごう		0	0	weather symbol
+天罰が下る	てんばつがくだる	5	0	0	to receive divine punishment
+天部	てんぶ		0	0	deva
+天津鞴韜	てんしんふくとう;あまつたたら		0	0	bellows (of the) imperial harbor; Shinto Buddhist doctrines
+ＩＤ番号	アイディーばんごう		0	0	ID number
+ＩＤ	アイディー		0	0	identification; ID; identity
+ビン南語;ミン南語;閩南語	ビンなんご=ビン南語,閩南語;ミンなんご=ミン南語,閩南語		0	0	Southern Min; Minnan; southern branch of Min Chinese
+崩ずる	ほうずる	1	0	0	to die (of the emperor, etc.)
+天然自然	てんねんしぜん		0	0	natural|naturally
+助業	じょごう		0	0	auxiliary actions (in Jodo: recitation, observation, worship, praise and offering)
+薩埵	さった		0	0	sattva (being)|bodhisattva
+ＩＣカード	アイシーカード		0	0	IC card; smart card; chip card
+天に唾する	てんにつばする	s	0	0	to spit in the wind; to piss in the wind; to get caught in your own trap; to reap what you sow
+温野菜	おんやさい		0	0	heated vegetables; warm vegetables
+天文単位	てんもんたんい		0	0	astronomical unit; AU
+復電;複電	ふくでん		0	0	restoration of power (e.g. after power failure)
+権利譲渡	けんりじょうと		0	0	transfer of rights; demise; quitclaim deed
+Ｉノード	アイノード		0	0	i-node (Unix)
+ＩＣ	アイシー		0	0	integrated circuit; IC|interchange
+ＩＴ	アイティー		0	0	information technology; IT
+ＩＢＭ	アイビーエム		0	0	IBM; International Business Machines
+権限を与える	けんげんをあたえる	1	0	0	to authorize
+肩文字	かたもじ		0	0	superscript
+販売時点	はんばいじてん		0	0	point of sale; POS
+販売時点管理	はんばいじてんかんり		0	0	POS; Point Of Sales
+復帰アドレス	ふっきアドレス		0	0	return address
+復帰コード	ふっきコード		0	0	return code
+復帰文字	ふっきもじ		0	0	carriage return
+復旧手順	ふっきゅうてじゅん		0	0	restoration procedure
+復号化;複号化	ふくごうか		0	0	decryption; decipherment; decoding
+復号器	ふくごうき		0	0	decoder
+復調機	ふくちょうき		0	0	demodulator
+復調装置	ふくちょうそうち		0	0	demodulator
+利用可能	りようかのう		0	0	available; usable (e.g. bandwidth)
+利用可能ビットレート	りようかのうビットレート		0	0	available bit rate; ABR
+利用可能時間	りようかのうじかん		0	0	accountable time
+利用可能領域	りようかのうりょういき		0	0	available area
+利用者ＡＳＥ	りようしゃエーエスイー		0	0	user-ASE
+利用者ＩＤ	りようしゃアイディー		0	0	user ID
+利用者の登録	りようしゃのとうろく		0	0	user registration
+利用者の認証	りようしゃのにんしょう		0	0	user authentication
+利用者マニュアル	りようしゃマニュアル		0	0	user manual; user's guide
+利用者機能	りようしゃきのう		0	0	user facility
+利用者機能体	りようしゃきのうたい		0	0	User Agent; UA
+利用者語	りようしゃご		0	0	user-defined word
+利用者座標	りようしゃざひょう		0	0	user coordinate
+利用者証明証	りようしゃしょうめいしょう		0	0	user certificate; certificate
+利用者定義演算	りようしゃていぎえんざん		0	0	defined operation
+利用者定義代入文	りようしゃていぎだいにゅうぶん		0	0	defined assignment statement
+利用者名	りようしゃめい		0	0	user name
+利用頻度	りようひんど		0	0	frequency of use
+利用便覧	りようびんらん		0	0	user handbook
+利用率	りようりつ		0	0	utilization rate; capacity factor; utilization factor; coefficient of use
+天に二物を与えられた	てんににぶつをあたえられた		0	0	gifted with two things (usu. beauty and intelligence)
+麩;麸	ふ		0	0	wheat gluten (usu. steamed or baked)
+利子率	りしりつ		0	0	interest rate
+岩根絞り	いわねしぼり;イワネシボリ		0	1	Camellia japonica 'Iwaneshibori' (cultivar of common camellia)
+岩菲	がんぴ;ガンピ		0	1	Lychnis coronata
+天門冬	てんもんどう		0	0	dried Chinese asparagus root
+肩を落とす	かたをおとす	5	0	0	to drop one's shoulders
+利益至上主義	りえきしじょうしゅぎ		0	0	self interest supremacy doctrine; (irresponsible) capitalism
+天声人語	てんせいじんご		0	0	Tensei Jingo; daily column in the Asahi Shimbun
+岩垂杜松	いわだれねず;イワダレネズ		0	1	dwarf Japanese garden juniper (Juniperus chinensis var. procumbens)
+販管費	はんかんひ		0	0	sales, general, and administrative expenses
+権力欲	けんりょくよく		0	0	lust for power
+義理マン;義理まん	ぎりマン=義理マン;ぎりまん=義理まん		0	0	sexual intercourse permitted (by a woman) due to a sense of obligation (rather than desire)
+矢倉;岩倉;窟	やぐら		0	1	caves dug as tombs in and around Kamakura during the Kamakura and Muromachi periods
+温水器	おんすいき		0	0	water heater; calorifier
+温水タンク	おんすいタンク		0	0	hot water tank
+天は二物を与えず	てんはにぶつをあたえず		0	0	God doesn't give with both hands; God does not give two gifts; heaven does not grant people more than one talent
+天高く馬肥ゆる秋	てんたかくうまこゆるあき		0	0	autumn comes with harvest time and clear weather; autumn with the sky clear and blue, and horses growing stout
+利尻昆布	りしりこんぶ;リシリコンブ		0	1	Laminaria ochotensis (species of kelp)
+利己的遺伝子	りこてきいでんし		0	0	selfish gene
+天気祭;天気祭り	てんきまつり		0	0	ceremony held to pray for good weather (during long periods of rain)
+天津飯	てんしんはん		0	0	crab omelet on rice
+薩摩琵琶	さつまびわ		0	0	Satsuma biwa; Satsuma lute
+天板	てんぱん;てんばん;てんいた		0	0	countertop; tabletop|baking tray; baking sheet
+天界	てんかい;てんがい		0	0	the heavens; the skies; celestial sphere|heavenly realm; deva realm
+天師道	てんしどう		0	0	Way of the Celestial Masters (ancient Chinese Daoist movement orig. known as The Way of the Five Pecks of Rice)
+ＩＣレコーダー	アイシーレコーダー		0	0	digital voice recorder; field recorder
+天正カルタ	てんしょうカルタ		0	0	Portuguese card game popular in Japan during the late 16th century
+ＩＳＤＮ	アイエスディーエン		0	0	integrated services digital network; ISDN
+ＩＯ	アイオー		0	0	input-output
+天目	てんもく		0	0	tenmoku; ceramics (esp. tea bowls) with a dark glaze that resembles oil spotting|tenmoku tea-bowl; dark-glazed conical tea-bowl of Chinese origin
+天目台	てんもくだい		0	0	stand for tea bowls (tea ceremony)
+肩高	けんこう		0	0	withers (height from ground to shoulder blades in animals)
+助酵素	じょこうそ		0	0	coenzyme
+岩鷓鴣	いわしゃこ;イワシャコ		0	1	chukar partridge (Alectoris chukar)
+岩蓮華	いわれんげ;イワレンゲ		0	1	Chinese dunce cap (species of succulent plant, Orostachys iwarenge)
+岩弁慶	いわべんけい;イワベンケイ		0	1	roseroot (Rhodiola rosea)
+猩猩草	しょうじょうそう;ショウジョウソウ		0	1	Mexican fireplant (species of poinsettia, Euphorbia heterophylla)
+岩狸	いわだぬき;イワダヌキ		0	1	hyrax
+天狗蝙蝠	てんぐこうもり;テングコウモリ		0	1	Hilgendorf's tube-nosed bat (Murina hilgendorfi)
+天日干し	てんぴぼし		0	0	sun drying; solar drying
+岩袋	いわぶくろ;イワブクロ		0	1	Penstemon frutescens (species of beardtongue)
+天竺木綿	てんじくもめん		0	0	cotton sheeting
+天津条約	てんしんじょうやく		0	0	Treaty of Tianjin (1858, 1871, 1885)
+ＩＮＡＨ	アイナ		0	0	isonicotinic acid hydrazide; INAH
+天賦の才能	てんぷのさいのう		0	0	innate ability; innate talent; natural gift
+天賦の才	てんぷのさい		0	0	innate ability; innate talent; natural gift
+権力への意志	けんりょくへのいし		0	0	will to power
+天日乾燥	てんじつかんそう		0	0	sun drying; drying in the sun
+肩が張る	かたがはる	5	0	0	to have stiff shoulders|to feel ill at ease; to feel uncomfortable; to feel tense
+義を見てせざるは勇なきなり	ぎをみてせざるはゆうなきなり		0	0	knowing what is right and not doing it is a want of courage
+薩摩	さつま		0	0	Satsuma (former province located in the west of present-day Kagoshima Prefecture)|sweet potato (Ipomoea batatas)
+温度感覚	おんどかんかく		0	0	temperature sense
+悩み事;悩みごと	なやみごと		0	0	matter causing distress; something causing worry
+義親	ぎしん		0	0	non-biological parents (step-parents, parents-in-law, etc.)
+天花;天華	てんげ;てんけ		0	0	flowers that bloom in the heavens; paper flowers scattered before the Buddha's image
+権利と自由のカナダ憲章	けんりとじゆうのカナダけんしょう		0	0	Canadian Charter of Rights and Freedoms
+岩組み;岩組	いわぐみ		0	0	arrangement of stones in a garden
+義認	ぎにん		0	0	justification (by faith)
+義体	ぎたい		0	0	artificial body; cyborg
+せめぎ合う;鬩ぎ合う;鬩ぎあう	せめぎあう	5	0	0	to fight each other
+利便性	りべんせい		0	0	convenience; user-friendliness
+天和;天鳳	テンホー		0	0	blessing of heaven; hand in which the dealer goes out on their initial deal
+販売名	はんばいめい		0	0	brand name
+岩茸	いわたけ		0	1	rock tripe (edible lichen used as medication in Korea, China and Japan)
+温度上昇	おんどじょうしょう		0	0	temperature increase; rise in temperature
+攩	たも		0	1	hand net; dip net; scoop net
+復号アルゴリズム	ふくごうアルゴリズム		0	0	decoding algorithm
+天気輪	てんきりん		0	0	weather wheel; pillar found near graveyards and temples with a wheel attached to it that can be used to communicate with the dead, as well as for divination|sun pillar
+天一神;中神	てんいちじん=天一神;なかがみ		0	0	Ten'ichijin; Nakagami; god of fortune in Onmyōdō who descends to the northeast on the 46th day of the sexagenary cycle and completes a clockwise circuit, spending five days on each cardinal point and six days on each ordinal point, returning to heaven from the north on the 30th day of the next sexagenary cycle; travelling in the direction of Ten'ichijin is considered unlucky
+天赦日	てんしゃにち		0	0	auspicious day for any activity (according to the koyomi)
+天の赤道	てんのせきどう		0	0	celestial equator
+天然型	てんねんがた		0	0	natural form (of a vitamin, etc.); native form; naturally occurring
+温泉場	おんせんば		0	0	place where there are hot springs; hot springs spa
+天一天上	てんいちてんじょう		0	0	days on which Ten'ichijin is in heaven (the 30th to the 45th days of the sexagenary cycle)
+天一	てんいち		0	0	Ten'ichijin; Nakagami; god of fortune in Onmyōdō who descends to the northeast on the 46th day of the sexagenary cycle and completes a clockwise circuit, spending five days on each cardinal point and six days on each ordinal point, returning to heaven from the north on the 30th day of the next sexagenary cycle; travelling in the direction of Ten'ichijin is considered unlucky
+天ぬき;天抜き	てんぬき		0	0	tempura soba without the noodles|missing the vital element
+岩陰;巌蔭	いわかげ		0	0	shade of a rock
+温め酒;暖め酒	あたためざけ;ぬくめざけ=温め酒		0	0	warm sake (formerly drunk on the 9th day of the 9th month of the lunar calendar to ward off illness)
+薬煉;薬練;天鼠子;天鼠矢	くすね		0	0	boiled pine pitch and oil (traditionally used as a glue in archery, etc.)
+肩揚げが取れる	かたあげがとれる	1	0	0	to come of age
+肩揚げも取れる;肩揚も取れる	かたあげもとれる	1	0	0	to come of age
+義理が悪い	ぎりがわるい	i	0	0	failing in one's duty (e.g. to someone)
+天の恵み;天の恵	てんのめぐみ		0	0	God's gift; God's blessing; grace of God; godsend
+天明調	てんめいちょう		0	0	style of haikai or haiku from the Tenmei era (based on a return to the style of Basho)|style of comical tanka from the Tenmei era (popularized by Oota Nampo)
+天冠	てんかん;てんがん		0	0	imperial coronation crown|celestial crown; crown worn by Buddha and celestial beings
+ＩＭＯ	アイエムオー		0	0	International Mathematical Olympiad; IMO|International Maritime Organization; IMO|International Meteorological Organization; IMO
+天正大判	てんしょうおおばん		0	0	oval gold coin struck by Toyotomi Hideyoshi in 1588
+ＩＲＢＭ	アイアールビーエム		0	0	intermediate-range ballistic missile; IRBM
+ＩＣＢＭ	アイシービーエム		0	0	intercontinental ballistic missile; ICBM
+栩葺き;栩葺	とちぶき		0	0	shingling using thick roof shingles; roof shingled in such a manner (usu. shrine buildings, noh stages, etc.)
+栩板	とちいた		0	0	thick roof shingle (1-3 cm thick, used for shrine buildings and noh stages)
+岩石系	がんせきけい		0	0	rock system
+岩石系列	がんせきけいれつ		0	0	rock series; lithosequence
+猩々紅冠鳥;猩猩紅冠鳥	しょうじょうこうかんちょう;ショウジョウコウカンチョウ		0	1	northern cardinal (Cardinalis cardinalis); common cardinal
+権臣	けんしん		0	0	influential vassal; powerful retainer; powerful courtier
+片息;肩息	かたいき		0	0	difficult breathing; heavy breathing; gasping
+天体暦	てんたいれき		0	0	astronomical ephemeris; ephemeris
+Ｉ;ｉ	アイ		0	0	I (alphabet letter); i|I; iodine (symbol)
+天神髷	てんじんまげ		0	0	tenjin hairstyle
+温明殿	うんめいでん		0	0	pavilion housing the sacred mirror (in Heian Palace)
+温泉マーク	おんせんマーク		0	0	sign used to designate a hot spring (e.g. on a map)|traditional style love hotel
+岩綿	がんめん		0	0	rock wool
+岩面	がんめん		0	0	rock face
+天狗になる	てんぐになる	5	0	0	to get conceited; to become vain; to get stuck up; to get a swollen head
+肩帯	けんたい		0	0	pectoral girdle; shoulder girdle
+萩猿子	はぎましこ;ハギマシコ		0	1	Asian rosy finch (Leucosticte arctoa)
+肩衣	かたぎぬ		0	0	sleeveless ceremonial robe for samurai (replacing the Muromachi period suō)
+天の美禄	てんのびろく		0	0	alcohol
+岩沢瀉;岩面高;鳳了草	いわおもだか;イワオモダカ		0	1	Pyrrosia tricuspis (species of felt fern)
+岩盤風呂	がんばんぶろ		0	0	stone sauna; facility where one rests on towels laid on a slab of heated natural rock
+岩群	いわむら		0	0	rocky outcrop; jumble of rocks
+温水洗浄便座	おんすいせんじょうべんざ		0	0	bidet toilet; washlet
+権力中枢	けんりょくちゅうすう		0	0	centre of (political) power
+岩苦菜	いわにがな;イワニガナ		0	1	creeping lettuce (Ixeris stolonifera)
+天を仰ぎて唾す	てんをあおぎてつばきす	5	0	0	to harm oneself in an attempt to harm someone else; to spit at the heavens and have one's spit land back on one's face
+天然ウラン	てんねんウラン		0	0	natural uranium
+天然放射性同位体	てんねんほうしゃせいどういたい		0	0	natural radioisotope
+権利行使価格	けんりこうしかかく		0	0	exercise price (of an option)
+天然染料	てんねんせんりょう		0	0	natural dye
+天然パーマ	てんねんパーマ		0	0	naturally curly hair
+温製	おんせい		0	0	hot dish (e.g. at a restaurant)
+天候相場	てんこうそうば		0	0	weather-driven market; weather-dependent market
+利食い売り	りぐいうり		0	0	profit-taking sale; profit-taking selling
+薩摩汁	さつまじる		0	0	miso soup with pork or chicken (originally boned chicken chunks) with daikon, carrots, great burdock or sweet potatoes; meat chowder
+天パー	てんパー		0	0	naturally curly hair
+系図買い;窩主買い;窩主買	けいずかい		0	0	pedigree buying|fencing stolen goods; fence
+権瑞	ごんずい;ゴンズイ		0	0	striped eel catfish (Plotosus lineatus)
+権萃	ごんずい;ゴンズイ		0	1	Euscaphis japonica (species of tree)
+天国に召される	てんごくにめされる	1	0	0	to go to heaven; to be called to heaven
+義理にも	ぎりにも		0	0	in all conscience; in honour; in duty bound
+復興資金	ふっこうしきん		0	0	reconstruction funds; reconstruction money
+天竺鯛	てんじくだい;テンジクダイ		0	1	vertical-striped cardinalfish (Apogon lineatus); Indian perch; coral fish
+復社	ふくしゃ		0	0	returning to a company where one has worked before
+天機を漏らす;天機を洩らす;天機をもらす	てんきをもらす	5	0	0	to leak a major secret
+助兵衛	すけべえ		0	0	lewdness; lewd person; lecher
+助兵衛根性	すけべえこんじょう		0	0	lechery; lewdness|greed
+復円	ふくえん		0	0	emersion (after an eclipse); egress
+販売術	はんばいじゅつ		0	0	art of selling; salesmanship
+販売業者	はんばいぎょうしゃ		0	0	dealer; distributor
+薩摩スティック	さつまスティック;サツマスティック		0	1	sweet potato fries
+販売方法	はんばいほうほう		0	0	marketing system; sales method; sales plan
+温玉;温たま	おんたま		0	0	soft-boiled egg
+販売協力	はんばいきょうりょく		0	0	sales cooperative; sales cooperation
+販売会社	はんばいがいしゃ		0	0	sales company; distributor
+肩もみ;肩揉み	かたもみ		0	0	shoulder rub; shoulder massage
+窩縁;か縁	かえん		0	0	cavity margin (e.g. tooth, body)
+天命を知る	てんめいをしる	5	0	0	to turn 50; to reach 50 years of age
+温暖化ガス	おんだんかガス		0	0	greenhouse gases; heat-trapping gases
+温暖化	おんだんか		0	0	warming|global warming
+温暖化防止	おんだんかぼうし		0	0	prevention of global warming
+販売不振	はんばいふしん		0	0	sales slump; poor sales
+弩砲	どほう		0	0	ballista
+復啓	ふくけい;ふっけい		0	0	Dear Sir or Madam, in reply to your letter ...
+販売費	はんばいひ		0	0	selling costs; selling expenses; distribution costs
+悩みを抱える	なやみをかかえる	1	0	0	to have troubles; to have concerns
+販推	はんすい		0	0	sales promotion
+販売推進	はんばいすいしん		0	0	sales promotion
+利用客	りようきゃく		0	0	user; customer
+掩撃	えんげき		0	0	sneak attack (by a small group); surprise attack
+ＩＯＣ	アイオーシー		0	0	International Olympic Committee; IOC|Intergovernmental Oceanographic Commission; IOC|input-output controller; IOC
+ＩＴＣ	アイティーシー		0	0	International Trade Commission; ITC|Independent Television Commission; ITC|International Trade Center; ITC|integrated traffic control; ITC|inclusive tour charter
+復興住宅	ふっこうじゅうたく		0	0	housing constructed after a disaster (tsunami, earthquake, etc.)
+義務を課す	ぎむをかす	5	0	0	to place an obligation; to impose a duty; to obligate
+岩石層	がんせきぞう		0	0	lithologic layer; rock strata
+肩バラ;肩ばら	かたバラ=肩バラ;かたばら=肩ばら		0	0	brisket
+岩高蘭	がんこうらん;ガンコウラン		0	1	black crowberry (Empetrum nigrum)
+天耳通	てんにつう		0	0	divine hearing (one of the six supernormal Buddhist powers)
+肩関節	かたかんせつ		0	0	shoulder joint
+崩解	ほうかい		0	0	disintegration; degradation; decay
+利尿薬	りにょうやく		0	0	diuretic
+天然由来	てんねんゆらい		0	0	naturally-derived; naturally-occurring
+温暖湿潤気候	おんだんしつじゅんきこう		0	0	temperate humid climate
+てんこ盛り;天こ盛り;天こ盛	てんこもり		0	0	piling up high (food in a bowl); filling (a bowl); heaped bowl
+温言	おんげん		0	0	warming words; kind words
+眩ます	くらます	5	0	1	to dazzle; to make dizzy; to bewilder
+温麺;雲麺	うーめん;ううめん;うんめん		0	0	type of sōmen made without added oil; specialty of Miyagi prefecture, usu. eaten in broth, esp. warm in winter
+権兵衛が種蒔きゃ烏がほじくる;権兵衛が種まきゃ烏がほじくる;権兵衛が種まきゃカラスがほじくる	ごんべえがたねまきゃからすがほじくる=権兵衛が種蒔きゃ烏がほじくる,権兵衛が種まきゃ烏がほじくる;ごんべえがたねまきゃカラスがほじくる=権兵衛が種まきゃカラスがほじくる		0	0	spoiling someone's work; useless effort; labouring in vain; if a peasant sows seeds, the crows will dig them up
+天文時計	てんもんどけい		0	0	astronomical clock
+岩緑青	いわろくしょう		0	0	green verditer
+天の川銀河	あまのがわぎんが		0	0	Milky Way galaxy
+義務的経費	ぎむてきけいひ		0	0	mandatory expense; required expenses
+肩の力を抜く;肩の力をぬく;肩のちからをぬく	かたのちからをぬく	5	0	0	to let the tension out of one's shoulders; to relax; to not take oneself too seriously
+天パ	てんパ;テンパ		0	0	naturally curly hair
+復讐者	ふくしゅうしゃ		0	0	avenger; revenger
+助動	じょどう		0	0	inflecting dependent word
+岩タバコ;岩煙草	いわタバコ=岩タバコ;いわたばこ=岩煙草;イワタバコ		0	1	alpine gesneriad (Conandron ramondioides)
+権利者	けんりしゃ		0	0	rightful claimant; beneficiary; right holder
+スケベ椅子;すけべ椅子;助平椅子	スケベいす=スケベ椅子;すけべいす=すけべ椅子,助平椅子		0	0	shower stool with a u-shaped hole in the middle
+岩檜葉;巻柏	いわひば;イワヒバ		0	1	Selaginella tamariscina (species of spikemoss)
+肩透かしを食う;肩すかしを食う;肩透かしを喰う;肩すかしを喰う;肩透かしをくう;肩すかしをくう	かたすかしをくう	5	0	0	to suffer a disappointment; to feel let down|to have one's attack (question, etc.) sidestepped; to be given the slip
+利活用	りかつよう		0	0	use and application
+肩白鷲	かたしろわし;カタシロワシ		0	1	eastern imperial eagle (Aquila heliaca)
+崩壊熱	ほうかいねつ		0	0	decay heat
+利用権	りようけん		0	0	right of use; user rights
+利用者登録	りようしゃとうろく		0	0	user registration
+天然繊維	てんねんせんい		0	0	natural fibers; natural fibres
+天下布武	てんかふぶ		0	0	unify the nation by force; spread military force under the heavens
+復帰作	ふっきさく		0	0	come-back work (film, album, book, etc.)
+天安沈没事件	てんあんちんぼつじけん;チョンアンちんぼつじけん		0	0	sinking of the South Korean navy ship Cheonan (allegedly by a North Korean torpedo; March 26, 2010)
+利剣	りけん		0	0	sharp sword
+利用法	りようほう		0	0	usage; way to use; utilization
+助けを借りる;助けをかりる	たすけをかりる	1	0	0	to get help; to enlist aid
+厩出	うまやだし;まやだし		0	0	letting horses out the barn to graze (in spring)
+聞き茶;利き茶;聞茶;利茶	ききちゃ		0	0	tea tasting; tea-tasting|tea-tasting contest
+温泉街	おんせんがい		0	0	hot spring district (within a town)
+天道教	てんどうきょう		0	0	Cheondoism; Chondoism; Korean religion
+天青石	てんせいせき		0	0	celestite; celestine
+萩焼	はぎやき		0	0	Hagi ware; Hagi pottery
+復古論者	ふっころんしゃ		0	0	reactionary
+苦参;眩草	くらら;クララ		0	1	Sophora flavescens
+天の声	てんのこえ		0	0	heavenly voice|off the record instructions; influential person's opinion; powerful person's verdict
+天然水	てんねんすい		0	0	natural water; untreated water; spring water
+天然物	てんねんもの		0	0	natural product; product of nature
+天狗フルーツ蝙蝠	てんぐフルーツこうもり;テングフルーツコウモリ		0	1	tube-nosed fruit bat (Nyctimeninae spp., esp. the common tube-nosed fruit bat, Nyctimene albiventer)
+岩稜;巌稜	がんりょう		0	0	ridge of a cliff; rock ridge
+利益管理	りえきかんり		0	0	profit management
+権利濫用;権利乱用	けんりらんよう		0	0	abuse of rights; improper use of a privilege
+肩を組む	かたをくむ	5	0	0	to place one's arm around each other's shoulders; to join shoulders
+復辟	ふくへき		0	0	restoration (of an abdicated ruler)
+助字	じょじ		0	0	auxiliary character (in kanbun)
+猩々袴;猩猩袴	しょうじょうばかま;ショウジョウバカマ		0	1	Oriental swamp pink (Heloniopsis orientalis)
+義父母	ぎふぼ		0	0	parents-in-law
+義理の親	ぎりのおや		0	0	parent-in-law; parents-in-law
+助変数	じょへんすう		0	0	parameter
+販社	はんしゃ		0	0	sales company; distributor
+天衆	てんしゅ;てんじゅ;てんしゅう		0	0	deva; celestial being
+天竜	てんりゅう;てんりょう		0	0	deva and naga|heavenly dragon
+義肢装具士	ぎしそうぐし		0	0	prosthetist and orthotist
+利益供与	りえききょうよ		0	0	under-the-table payoff; offer of an illegal profit
+天宝	てんぽう		0	0	Tenpō era (742-756) (period during the Tang dynasty in China)
+助炭	じょたん		0	0	paper-covered frame put over a hearth or brazier to make the fire last longer
+天竺編み	てんじくあみ		0	0	Jersey stitch (knitware)
+天人	てんにん;あめひと;あまびと		0	0	heavenly being; celestial being; celestial nymph; celestial maiden
+天狗猿	てんぐざる;テングザル		0	1	proboscis monkey (Nasalis larvatus); long-nosed monkey
+天下の宝刀	てんかのほうとう		0	0	one's last resort; trump card
+Ｉターン	アイターン		0	0	moving to the countryside
+天文薄明	てんもんはくめい		0	0	astronomical twilight
+憩室炎	けいしつえん		0	0	diverticulitis
+天然木	てんねんぼく		0	0	naturally growing tree; tree that does not grow in a tree plantation|natural wood
+天然林	てんねんりん		0	0	natural forest
+天使の輪	てんしのわ		0	0	halo; angel ring|glow of freshly washed or treated hair
+義和団の乱	ぎわだんのらん		0	0	Boxer Rebellion; Boxer Uprising; Yihetuan Movement
+ＩＳＩＬ	アイシル		0	0	ISIL; Islamic State of Iraq and the Levant
+天文現象	てんもんげんしょう		0	0	astronomical phenomenon; celestial event
+てんぐ巣病;テングス病;天狗巣病;てんぐす病;テング巣病	てんぐすびょう=てんぐ巣病,天狗巣病,てんぐす病;テングスびょう=テングス病;テングすびょう=テング巣病		0	0	witches' broom (plant disease); hexenbesen
+岩垣	いわかき;いわがき		0	0	stone wall; natural stone wall
+天父受苦説	てんふじゅくせつ		0	0	patripassianism (theology)
+岩梅	いわうめ;イワウメ		0	1	pincushion plant (Diapensia lapponica)
+岩桔梗	いわぎきょう;イワギキョウ		0	1	mountain harebell (Campanula lasiocarpa); Alaska harebell
+天文考古学	てんもんこうこがく		0	0	archaeoastronomy; archeoastronomy
+天むす	てんむす		0	0	onigiri with shrimp tempura filling
+利かし	きかし		0	0	forcing move (in go); kikashi
+岩海苔	いわのり;イワノリ		0	0	wild harvested nori|jelly lichen (Collema sp.)
+岩南天	いわなんてん;イワナンテン		0	1	keiskei fetterbush (Leucothoe keiskei); doghobble; dog hobble
+利害調整	りがいちょうせい		0	0	reconciliation of interests; settlement of interests
+ＩＴ革命	アイティーかくめい		0	0	IT revolution; information revolution
+岩牡蠣;岩ガキ;岩がき	いわがき=岩牡蠣,岩がき;いわガキ=岩ガキ;イワガキ		0	0	Iwagaki oyster (Crassostrea nippona)
+おもちゃ南瓜;オモチャ南瓜;玩具南瓜;玩具カボチャ;玩具かぼちゃ	おもちゃかぼちゃ=おもちゃ南瓜,玩具南瓜,玩具かぼちゃ;おもちゃカボチャ=玩具カボチャ;オモチャかぼちゃ=オモチャ南瓜;オモチャカボチャ		0	1	Cucurbita pepo; diverse species that includes many varieties of pumpkin, squash and zucchini
+天目茶碗	てんもくぢゃわん		0	0	Tenmoku tea-bowl; dark-glazed conical tea-bowl of Chinese origin
+猩猩蝦;猩猩海老;猩々蝦;猩々海老	しょうじょうえび;ショウジョウエビ		0	1	kangaroo shrimp (Glyphus marsupialis)
+岩石惑星	がんせきわくせい		0	0	rocky planet; terrestrial planet
+天王星型惑星	てんのうせいがたわくせい		0	0	ice giant (Uranus, Neptune); Uranian planet
+温泉旅館	おんせんりょかん		0	0	inn with hot spring facilities; hot spring inn; hot spring ryokan; onsen ryokan
+天草水母;天草海月	あまくさくらげ;アマクサクラゲ		0	1	Amakusa jellyfish (Sanderia malayensis)
+岩隠子;雁甲蠃	がんがぜ;ガンガゼ		0	0	black longspine urchin (Diadema setosum)
+天皇陵	てんのうりょう		0	0	tomb of Japanese emperor; Japanese imperial burial site
+温めムラ;温めむら	あたためムラ=温めムラ;あたためむら=温めむら		0	0	uneven heating of food (esp. in a microwave)
+権利侵害	けんりしんがい		0	0	violation of rights; rights infringement; civil wrong
+岩屑	がんせつ		0	0	detritus; debris
+おもちゃ箱;玩具箱;翫具箱	おもちゃばこ		0	0	toy box; toy chest
+玩具銃	がんぐじゅう		0	0	toy gun
+利用規約	りようきやく		0	0	terms of service; terms of use; terms and conditions
+幻人;眩人	げんじん		0	0	witchcraft user; magician
+肩紐;肩ひも	かたひも		0	0	shoulder strap (on a dress)
+ＩｏＴ	アイオーティー;アイオーティ;アイ・オー・ティー;アイ・オー・ティ		0	0	Internet of Things; IoT
+天中殺	てんちゅうさつ		0	0	inauspicious time in four pillar astrology
+麩菓子;ふ菓子;麸菓子	ふがし		0	0	candy made from wheat gluten; wheat-gluten snack
+猩猩朱鷺;猩々朱鷺	しょうじょうとき;ショウジョウトキ		0	1	scarlet ibis (Eudocimus ruber)
+天府;天桴	てんぷ;テンプ		0	1	balance wheel (in a watch); balance
+利鎌	とがま;とかま		0	0	sharp sickle
+温蔵庫	おんぞうこ		0	0	heating cabinet; warming drawer
+天秤ばかり;てんびん秤;天秤秤	てんびんばかり		0	0	balance scale; balance
+天が抜ける	あまがぬける	1	0	0	the skies open up; to rain cats and dogs
+天井関数	てんじょうかんすう		0	0	ceiling function
+ＩＳＯ感度	アイエスオーかんど;イソかんど		0	0	ISO speed; ISO sensitivity
+天使が通る	てんしがとおる	5	0	0	to have a break in the conversation; to experience an awkward silence; an angel passes
+温良恭倹譲	おんりょうきょうけんじょう		0	0	cordial, obedient, respectful, modest, and moderate
+天然石	てんねんせき		0	0	native rock; natural rock
+天日	てんじつ		0	0	the sun
+復興庁	ふっこうちょう		0	0	Reconstruction Agency (established after the 2011 Tōhoku earthquake)
+ＩＳ	アイエス		0	0	Islamic State (of Iraq and the Levant); Daesh; IS; ISIL|information separator; delimiter
+天狗物	てんぐもの		0	0	category of noh plays who depict a tengu as the leading character; goblin piece
+天狗倒し	てんぐだおし		0	0	large sound of unknown source heard on a forested mountain
+弩級戦艦	どきゅうせんかん		0	0	dreadnought (class of warships)
+助けになる	たすけになる	5	0	0	to be helpful; to help; to be of assistance; to come in handy
+助奏	じょそう		0	0	obbligato
+肩を貸す	かたをかす	5	0	0	to lend someone one's shoulder; to support with one's shoulder; to lend a hand; to come to someone's aid
+岩松	いわまつ;イワマツ		0	0	Selaginella tamariscina (species of spikemoss)
+岩松;巌松	がんしょう		0	0	pine tree growing on a rock
+ＩＲ	アイアール		0	0	information retrieval; IR|investor relations|integrated resort|infrared radiation; infrared|isoprene rubber
+天然温泉	てんねんおんせん		3	0	natural hot spring
+天ぷら粉;てんぷら粉	てんぷらこ		0	0	tempura flour (flour mixed with starch, etc.)
+温泉芸者	おんせんげいしゃ		0	0	hot spring geisha; onsen geisha; geisha working in a hot spring resort
+温泉浴	おんせんよく		0	0	bathing in a hot spring
+温泉学	おんせんがく		0	0	balneology (study of therapeutic use of baths)
+温泉客	おんせんきゃく		0	0	hot spring guest; onsen visitor
+温泉権	おんせんけん		0	0	hot spring rights; right to make use of hot spring waters
+温泉源	おんせんげん		0	0	thermal spring source; onsen source
+温泉生物	おんせんせいぶつ		0	0	hot spring organism; organisms (algae, amphibians, etc.) that thrive in hot water
+温泉めぐり;温泉巡り	おんせんめぐり		0	0	visiting multiple hot springs; onsen tour
+温泉余土	おんせんよど		0	0	solfataric clay
+権利変動	けんりへんどう		0	0	change of rights
+薩婆訶;娑婆訶;蘇婆訶	そわか;そばか		0	0	svāhā; well said; so be it
+温帯夏雨気候	おんたいかうきこう		0	0	temperate climate with a rainy summer
+天津	てんしん		0	0	Tianjin (China)
+肩肘を張る;肩肘をはる;肩ひじを張る;肩ひじをはる	かたひじをはる	5	0	0	to put on a bold front; to act big; to be unyielding|to act formally; to act stiffly
+薩長同盟	さっちょうどうめい		0	0	Satchō Alliance; 1866 alliance between the feudal domains of Satsuma and Chōshū
+助触媒	じょしょくばい		0	0	(catalytic) promoter
+ビン語;ミン語;閩語	ビンご=ビン語,閩語;ミンご=ミン語,閩語		0	0	Min Chinese (language); Min
+天宮	てんきゅう		0	0	heavenly palace|sky
+天宮	ティアンゴン;てんきゅう		0	0	Tiangong (Chinese space program)
+利口ぶる	りこうぶる	5	0	0	to try to appear smart; to pretend to be intelligent
+天然果実	てんねんかじつ		0	0	natural fruits
+岩手石	いわてせき		0	0	iwateite
+温泉泥	おんせんどろ		0	0	fango; mud taken from a hot spring
+利用方法	りようほうほう		3	0	how to use; method for using; way of using
+義務化	ぎむか		0	0	making obligatory; making compulsory
+利用明細	りようめいさい		0	0	account statement
+ＩＨ	アイエッチ		0	0	induction heating; IH
+ＩＩｏＴ	アイアイオーティー		0	0	Industrial Internet of Things; IIoT
+天皇弥栄;天皇彌榮	すめらぎいやさか		0	0	prosperity to the emperor; message welcoming a new imperial era
+復興特別所得税	ふっこうとくべつしょとくぜい		0	0	Special Income Tax for Reconstruction (of areas affected by the 2011 Tōhoku earthquake and tsunami)
+天下人	てんかびと;てんかにん		0	0	ruler of the whole country; person who holds the reins of government
+岩梨	いわなし;イワナシ		0	1	Epigaea asiatica
+肩関節周囲炎	かたかんせつしゅういえん		0	0	periarthritis scapulohumeralis; shoulder periarthritis; Duplay's disease
+天地雲泥	てんちうんでい		0	0	extreme difference; worlds apart
+利益還元	りえきかんげん		0	0	returning profits to customers; lowering prices to make up for profits (e.g. from exchange rate changes); distribution of profits (to staff, shareholders)
+天文館	てんもんかん		0	0	planetarium
+崩し	くずし		0	0	simplification (character, hair-style, etc.)|unbalancing an opponent
+Ｉ形鋼	アイがたこう		0	0	I-beam
+天測航法	てんそくこうほう		0	0	celestial navigation; astronavigation; celonavigation
+利雪	りせつ		0	0	effective use of snow (as a resource)
+弩	ど		0	0	crossbow
+天山北路	てんざんほくろ		0	0	route skirting the Tian Shan Mountains to the north; region north of the Tian Shan Mountains
+肩を入れる	かたをいれる	1	0	0	to support; to back up; to side with; to take sides|to cover one's exposed shoulder again
+肩透かしを食らう	かたすかしをくらう	5	0	0	to suffer a disappointment; to feel let down|to have one's attack (question, etc.) sidestepped; to be given the slip
+悩みに悩む	なやみになやむ	5	0	0	to worry oneself sick
+ＩＣＵ	アイシーユー		0	0	intensive care unit; ICU|interface control unit
+１型糖尿病;Ｉ型糖尿病;一型糖尿病	いちがたとうにょうびょう		0	0	type 1 diabetes; juvenile diabetes
+２型糖尿病;二型糖尿病;ＩＩ型糖尿病	にがたとうにょうびょう		0	0	type 2 diabetes; adult-onset diabetes
+典具帖;天具帖	てんぐじょう;てんぐちょう		0	0	tengujo (thin washi); tengucho
+天仙	てんせん		0	0	heavenly immortal (in Taoism)
+利権ビジネス	りけんビジネス		0	0	company granted a concession; concessionaire
+おもちゃ絵;玩具絵	おもちゃえ		0	0	omocha-e; woodblock-printed picture intended as a toy for children
+岩手	いわて		0	0	Iwate (prefecture)
+岩代	いわしろ		0	0	Iwashiro (former province located in the west of present-day Fukushima Prefecture)
+天災は忘れた頃にやってくる;天災は忘れたころにやってくる	てんさいはわすれたころにやってくる		0	0	natural disasters happen when you've forgotten about the previous ones
+復元品	ふくげんひん		0	0	reproduction; replica; facisimile; reconstruction
+天と地の差	てんとちのさ		0	0	difference between night and day; world of difference; (being) poles apart; difference between heaven and earth
+天地眼	てんちげん		0	0	Acala's eyes, one looking up and the other looking down
+天才教育	てんさいきょういく		0	0	gifted education; education of gifted children
+天主堂	てんしゅどう		0	0	(Catholic) church; cathedral
+利殖商法	りしょくしょうほう		0	0	fraudulent business practice of luring people into investing by promising high returns
+復水	ふくすい		0	0	condensation; condensed water
+天埋;天埋め	てんうめ		0	0	embedded in the ceiling (of a fan, air conditioning unit, etc.); ceiling-mounted
+天狗礫;天狗つぶて	てんぐつぶて		0	0	rock flying out of nowhere (while in the mountains)
+天狗道	てんぐどう		0	0	world of the tengu; hell of the long-nosed goblins
+ＩＰＡ	アイピーエー		0	0	International Phonetic Alphabet; IPA
+天名地鎮	あないち		0	0	Ana'ichi (script)
+助演賞	じょえんしょう		0	0	award for best supporting actor (actress)
+天体分光学	てんたいぶんこうがく		0	0	astronomical spectroscopy; astronomical photometry
+復姓	ふくせい		0	0	reverting to one's original family name; reverting to one's maiden name
+復興大臣	ふっこうだいじん		0	0	Minister for Reconstruction
+肩にかかる;肩に掛かる	かたにかかる	5	0	0	to fall on one's shoulders (e.g. responsibility, duty)
+肩掛けカバン;肩掛けかばん;肩掛け鞄;肩かけカバン;肩かけかばん	かたかけカバン=肩掛けカバン,肩かけカバン;かたかけかばん=肩掛けかばん,肩掛け鞄,肩かけかばん		0	0	shoulder bag
+義実家	ぎじっか		0	0	spouse's parents' home; in-law's home
+岩片	がんぺん		0	0	rock fragment

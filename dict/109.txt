@@ -1,0 +1,1864 @@
+ねじ回し;ネジ回し;螺子回し	ねじまわし=ねじ回し,螺子回し;ネジまわし=ネジ回し		0	0	screwdriver
+	ねた;ネタ		3	0	material (for a story, article, etc.); information; news item|joke; jest; (comedy) routine; made-up story|proof; evidence|(magician's) trick; secret|ingredients
+	ネチネチ;ねちねち		0	0	sticky|persistent; insistent; nagging
+	ネイチャートレイル;ネーチャートレール;ネイチャー・トレイル;ネーチャー・トレール		0	0	nature trail
+	ネイティブスピーカー;ネイティヴスピーカー;ネーティブスピーカー;ネーティヴスピーカー;ネイティブ・スピーカー;ネイティヴ・スピーカー;ネーティブ・スピーカー;ネーティヴ・スピーカー		0	0	native speaker
+	ネイビー;ネービー		3	0	navy
+	ネイビールック;ネービールック;ネイビー・ルック;ネービー・ルック		0	0	navy look
+	ネーブル;ネイブル		0	0	navel orange|navel
+	ネーブルオレンジ;ネーブル・オレンジ		0	0	navel orange
+	ネーミング		3	0	naming (esp. of a commercial product or company); branding
+	ネーム		5	0	name|nameplate|caption|storyboard (esp. of manga, etc.)
+	ネームサーバ;ネームサーバー		0	0	name-server
+	ネームスペース		0	0	name-space
+	ネームバリュー;ネーム・バリュー		0	0	established reputation
+	ネームプレート		0	0	nameplate
+	ネームヴァリュー		0	0	name-value
+	ネイルエナメル;ネールエナメル;ネイル・エナメル;ネール・エナメル		0	0	nail enamel
+	ネイルファイル;ネールファイル;ネイル・ファイル;ネール・ファイル		0	0	nail file
+	ネイルポリッシュ;ネールポリッシュ;ネイル・ポリッシュ;ネール・ポリッシュ		0	0	nail polish
+	ネアンデルタール		3	0	Neanderthal
+	ネイキッド		3	0	naked
+	ネイキッドバイク;ネイキッド・バイク		0	0	standard motorcycle; naked bike; style of motorcycle having the engine exposed and visible
+	ネイティブ;ネイティヴ;ネーティブ;ネーティヴ;ネイチブ		0	0	native|native speaker
+	ネオ		3	0	neo
+	ネオイデアリズム		0	0	neoidealism
+	ネオインプレッショニズム		0	0	neoimpressionism
+	ネオクラシシズム		0	0	neoclassicism
+	ネオコロニアリズム		0	0	neocolonialism
+	ネオシュガー		0	0	neosugar
+	ネオジム		0	0	neodymium (Nd)
+	ネオナチ		3	0	neo-Nazi
+	ネオフィリア		0	0	neophilia
+	ネオポリス		0	0	neopolis; new town; newly developed area
+	ネオリアリズム;ネオ・リアリズム		0	0	neorealism
+	ネオリバラル		0	0	neoliberal
+	ネオレジスト		0	0	neologist
+	ネオロジズム;ネオレジズム		0	0	neologism
+	ネオロジー		0	0	neology
+	ネオロマンティシズム;ネオロマンチシズム;ネオロマンチズム;ネオ・ロマンティシズム;ネオ・ロマンチシズム;ネオ・ロマンチズム		0	0	neo-romanticism; neoromanticism
+	ネオン		5	0	neon (Ne)
+	ネオンサイン;ネオン・サイン		0	0	neon sign
+	ネオンランプ;ネオン・ランプ		0	0	neon lamp
+	ネガ		3	0	negative|negative (e.g. thinking)
+	ネガカラー		0	0	negative color; negative colour
+	ネガティブ;ネガティヴ;ネガチブ;ネガチィブ		3	0	negative (e.g. thinking)|negative|negative (electrical polarity)
+	ネクスト		0	0	next|NeXT
+	ネクター		0	0	nectar
+	ネクタイ		5	0	tie; necktie
+	ネクタイピン;ネクタイ・ピン		0	0	necktie pin
+	ネクロフィリア		0	0	necrophilia
+	ネクロフォビア		0	0	necrophobia
+	ネグリジェ		0	0	negligee
+	ネグレクト		0	0	neglect
+	ネゴシエーション		0	0	negotiation
+	ネス		2	0	-ness
+	ネスティング		0	0	nesting
+	ネスト		3	0	nest; hive; rookery|hideout; refuge; retreat|nesting (software, data structures)
+	ネストテーブル;ネスト・テーブル		0	0	nest table; several tables inside each other
+	ネッカチーフ		3	0	neckerchief
+	ネッキング		0	0	necking
+	ネック		3	0	neck|bottleneck; obstruction|neckline
+	ネックチェーン;ネック・チェーン		0	0	neck chain
+	ネックライン		0	0	neckline
+	ネックレス;ネックレース		5	0	necklace
+	ネット		3	0	network|Internet|net (hair, netball, etc.)|net (price, weight, etc.); nett
+	ネットイン;ネット・イン		0	0	net in (tennis); netball falling in
+	ネットスコア;ネット・スコア		0	0	net score
+	ネットトポロジー;ネット・トポロジー		0	0	net(work) topology
+	ネットプライス;ネット・プライス		0	0	net price
+	ネットプレー;ネット・プレー		3	0	net play (tennis, etc.); playing close to the net
+	ネットボール		0	0	netball|serve that hits the net before entering the opponent's side of the court (in tennis and volleyball)
+	ネットマスク		0	0	net-mask
+	ネットワーカー		0	0	networker
+	ネットワーキング		0	0	networking
+	ネットワーク		5	0	network
+	ネットワークアドミン;ネットワーク・アドミン		0	0	network administration
+	ネバーギブアップ;ネバー・ギブ・アップ		0	0	Never give up!
+	ネバーハップン		0	0	Never happen
+	ネバーマインド;ネバーマイン;ネバー・マインド;ネバー・マイン		0	0	never mind
+	ネバダ		0	0	Nevada
+	ネフローゼ		0	0	nephrosis
+	ネフロン		0	0	nephron
+	ネブラスカ		3	0	Nebraska
+	ネプチューン;ネプトゥーヌス		0	0	Neptune (Roman god)|Neptune (planet)
+	ネプツニウム;ネプチューニャム		0	0	neptunium (Np)
+	ネベ		0	0	permanent snowpatch
+	ネポチズム;ネポティズム		0	0	nepotism
+	ネルソン		0	0	nelson (wrestling hold)
+旭旗	きょっき		0	0	rising sun flag
+旭光	きょっこう		0	0	rays of the rising sun
+旭日	きょくじつ		1	0	rising sun
+旭日昇天	きょくじつしょうてん		0	0	full of vigor and vitality (like the rising sun) (vigour); being in the ascendant
+旭暉	きょっき		0	0	rays of the rising sun
+葦;蘆;葭;芦	あし;よし;アシ;ヨシ		1	1	common reed (Phragmites australis)
+鋭い	するどい	i	7	0	sharp (blade); pointed|sharp (pain); stabbing; cutting (remark); stinging|perceptive; keen; quick (mind); astute|nimble; agile; quick
+鋭意	えいい		1	0	eagerly; earnestly; assiduously; diligently
+鋭角	えいかく		1	0	acute angle
+鋭感	えいかん		0	0	sensitiveness; sensitivity; delicacy (e.g. of feeling)
+鋭気	えいき		0	0	courage; ardour; high spirits
+鋭敏	えいびん		1	0	sharp; keen; acute
+鋭鋒	えいほう		0	0	brunt of attack or argument
+鋭利	えいり		1	0	sharp; keen; acute
+会う;逢う;遭う;遇う	あう	5	6	0	to meet; to encounter; to see|to have an accident; to have a bad experience
+会わせる;遭わせる;逢わせる	あわせる	1	0	0	to make (someone) to meet; to let (someone) meet|to expose to; to subject to
+郭公	かっこう;カッコウ;カッコー		0	1	common cuckoo (Cuculus canorus)
+顎;頤;腮;顋;齶;腭	あご;がく=顎,腭;アゴ		6	0	jaw; chin|barb (of a fishhook)
+願い;願	ねがい		7	0	desire; wish; hope|request; entreaty; plea; appeal|prayer|(written) application
+願い下げる	ねがいさげる	1	0	0	to withdraw a request
+願い求める	ねがいもとめる	1	0	0	to entreat
+願い出	ねがいで		1	0	application; petition
+願い出る	ねがいでる	1	1	0	to ask for; to apply for; to make an application for; to file a request for
+願う	ねがう	5	6	0	to desire; to wish; to hope|to beg; to request; to implore; to pray|to have something done for oneself
+願ったり叶ったり;願ったりかなったり	ねがったりかなったり		0	0	everything working out as desired
+願わくは;希わくは	ねがわくは		5	0	I pray; I wish
+願わしい	ねがわしい	i	0	0	desirable
+泣く;哭く	なく	5	5	0	to cry; to weep; to sob; to howl
+強請る	ねだる	5	5	1	to beg; to pester; to plead; to coax
+恭しい	うやうやしい	i	0	0	polite; respectful; reverent
+恭賀新年	きょうがしんねん		0	0	Happy New Year
+恭敬	きょうけい		0	0	respect; reverence; veneration
+恭謙	きょうけん		0	1	modesty; humility
+恭順	きょうじゅん		0	0	allegiance; obedience; submission
+狭い	せまい	i	6	0	narrow; confined; small; cramped|limited; narrow-minded; confining
+狭まる	せばまる	5	6	0	to narrow; to contract
+狭める	せばめる	1	6	0	to narrow; to reduce; to contract
+狭軌	きょうき		0	0	narrow gauge
+狭軌鉄道	きょうきてつどう		0	0	narrow-gauge railway
+狭義	きょうぎ		1	0	narrow sense (e.g. of a word)
+狭苦しい	せまくるしい	i	0	0	cramped
+狭心症	きょうしんしょう		4	0	heart attack; angina pectoris
+狭量	きょうりょう		0	0	narrow-minded; intolerant; petty
+驚く;愕く;駭く	おどろく	5	5	0	to be surprised; to be astonished
+業	ごう		0	0	karma|result of one's karma; fate; destiny|uncontrollable temper
+業	わざ		0	0	deed; act; work; performance
+業因	ごういん		0	0	karma
+業果	ごうか		0	0	effects of karma
+業火	ごうか		0	0	hellfire; flames of hell|raging fire; large fire|fire that consumes an evildoer
+業界	ぎょうかい		7	0	business world; business circles; (the) industry
+業界アナリスト	ぎょうかいアナリスト		0	0	industry analyst
+業界紙	ぎょうかいし		1	0	trade journal
+業界初	ぎょうかいはつ		0	0	the industry's first ...
+業界団体	ぎょうかいだんたい		0	0	industry group
+業界動向	ぎょうかいどうこう		0	0	industry trend
+業者	ぎょうしゃ		7	0	trader; dealer; businessman; vendor|fellow trader; people in the same trade
+業種	ぎょうしゅ		5	0	type of industry
+業績	ぎょうせき		7	0	achievement; performance; results; work
+業績悪化	ぎょうせきあっか		0	0	downturn
+業態	ぎょうたい		0	0	business conditions|business category; line of business
+業突く張り;業突張り;強突張り;強突く張り	ごうつくばり		0	0	stubbornness; pigheaded person|miser
+業病	ごうびょう		0	0	incurable disease
+業腹	ごうはら		0	0	spite; resentment
+業物	わざもの		0	0	sharp sword
+業報	ごうほう		0	0	karma effects; fate; inevitable retribution
+業務	ぎょうむ		5	0	business; affairs; duties; work
+業務提携	ぎょうむていけい		0	0	business partnership
+恵比寿;恵比須;戎;夷;蛭子	えびす;ゑびす=恵比寿,恵比須;えべす=恵比須;ひるこ=蛭子		4	0	Ebisu; god of fishing and commerce
+杭;杙;株	くい		4	0	stake; post; pile; picket
+合歓	ねむ		0	0	silk tree (Albizia julibrissin)
+込める;籠める;篭める;罩める	こめる	1	5	0	to load (a gun, etc.); to charge|to put into (e.g. emotion, effort)|to include (e.g. tax in a sales price)|to hang over; to shroud; to enshroud; to envelop
+懇ろ;懇	ねんごろ;ねもころ		0	1	kind; courteous; hospitable; warmly respectful|intimate
+根	ね		7	0	root (of a plant)|root (of a tooth, hair, etc.); center (of a pimple, etc.)|root (of all evil, etc.); source; origin; cause|one's true nature|(fishing) reef
+根ざす;根差す	ねざす	5	4	0	to come from; to have roots in
+根っから	ねっから		1	0	by nature; from the very beginning; through and through; at heart|absolutely (not); (not) at all
+根に持つ	ねにもつ	5	0	0	to hold a grudge; to hold something against somebody
+根掘り葉掘り;根ほり葉ほり;根堀り葉堀り	ねほりはほり		5	0	inquisitively; pryingly; nosily; thoroughly
+根も葉もない;根も葉も無い	ねもはもない		0	0	unfounded (e.g. rumour); groundless; baseless; completely untrue
+根暗	ねくら;ネクラ		0	0	dark-natured; gloomy; dour; moody
+根回し	ねまわし		7	0	laying the groundwork; behind-the-scenes maneuvering; consensus-building process|digging around the roots of a tree (before transplanting)
+根強い	ねづよい	i	1	0	firmly rooted; deep-seated
+根城	ねじろ		1	0	stronghold; citadel; headquarters
+根深い	ねぶかい	i	1	0	deep-rooted; ingrained
+根太	ねぶと		0	0	(skin) boil
+祭る;祀る	まつる	5	6	0	to deify; to enshrine|to pray; to worship
+祭司	さいし		0	0	priest
+祭神	さいじん;さいしん		1	0	enshrined deity
+祭騒ぎ	まつりさわぎ		0	0	festivities; merrymaking
+祭壇	さいだん		4	0	altar
+祭典	さいてん		5	0	festival
+祭日	さいじつ		5	0	national holiday; festival day
+祭礼;祭禮	さいれい		1	0	(religious) festival
+祭祀	さいし		1	0	ritual; religious service; festival
+姉さん;姐さん	ねえさん;あねさん		6	0	older sister; elder sister|young lady|miss|ma'am
+子	ね		3	0	the Rat (first sign of the Chinese zodiac)
+ねずみ年;子年;ネズミ年	ねずみどし=ねずみ年,子年;ねどし=子年;ネズミどし=ネズミ年		0	0	year of the Rat
+臭い	くさい	i	5	0	stinking; smelly|suspicious; fishy|clumsy; unskilled|smelling of|looking like; appearing like; smacking of; -ish
+臭い物に蓋;臭い物にふた;臭いものにふた	くさいものにふた		0	0	looking the other way; hushing up a problem
+臭気	しゅうき		1	0	bad smell; stink
+臭素	しゅうそ		1	0	bromine (Br)
+臭味	しゅうみ		0	0	bad smell; stink
+拭う	ぬぐう	5	5	0	to wipe; to mop up|to get rid of (an impression, feeling, blemish, etc.); to dispel (e.g. shame); to erase; to remove
+拭き取る;ふき取る	ふきとる	5	0	0	to wipe off; to wipe up
+拭く	ふく	5	5	0	to wipe; to dry
+寝かす	ねかす	5	6	0	to put to sleep; to lay (something) on its side
+寝かせる	ねかせる	1	6	0	to put to bed|to lay down lengthwise; to put a thing on its side|to set something aside unused; to let lie idle|to ferment; to lay down (wine)
+寝ずの番	ねずのばん		0	0	night watch; night watchman
+寝そべる	ねそべる	5	1	0	to sprawl; to lie sprawled; to stretch oneself out; to lie relaxed on one's side
+寝つき;寝付き	ねつき		0	0	falling asleep; going to sleep
+寝る;寐る	ねる	1	6	0	to sleep (lying down)|to go to bed; to lie in bed|to lie down|to sleep (with someone, i.e. have intercourse)|to lie flat (e.g. of hair)
+寝化粧	ねげしょう		0	0	removal of make-up before going to sleep
+寝すぎる;寝過ぎる	ねすぎる	1	0	0	to oversleep
+寝巻き;寝巻;寝間着;寝衣	ねまき		6	0	sleep-wear; nightclothes; pyjamas; pajamas
+寝顔	ねがお		6	0	sleeping face
+寝起き	ねおき		1	0	lying down and getting up|waking; getting up|living (with); staying (with)
+寝苦しい	ねぐるしい	i	1	0	unable to sleep well
+寝言	ねごと		5	0	sleep-talking|nonsense; gibberish
+寝言を言う	ねごとをいう	5	0	0	to talk in one's sleep
+寝込み	ねこみ;ねごみ		0	0	asleep (in bed); sick in bed
+寝込む;寝こむ	ねこむ	5	1	0	to stay in bed; to sleep; to be laid up for a long time
+寝床;寝どこ	ねどこ		6	0	bed; berth; crib; cot
+寝食い	ねぐい		0	0	living in idleness
+寝静まる	ねしずまる	5	1	0	to fall asleep
+寝息	ねいき		5	0	breathing of a sleeping person
+寝損なう;寝損う	ねそこなう	5	0	0	to miss a chance to sleep; to be wakeful
+寝袋	ねぶくろ		1	0	sleeping bag
+寝直す;寝なおす	ねなおす	5	0	0	to go back to bed
+寝道具	ねどうぐ		0	0	bedding
+寝不足	ねぶそく		4	0	lack of sleep; insufficient sleep
+寝付く;寝つく	ねつく	5	5	0	to go to bed; to go to sleep; to fall asleep|to be laid up (with a cold); to be ill in bed
+寝付けす	ねつけす	5	0	0	to put (someone) to bed
+寝物語	ねものがたり		0	0	pillow talk; conversation in bed|bedtime story
+寝返る	ねがえる	5	5	0	to change sides; to double-cross; to betray
+寝坊;寐坊	ねぼう		5	0	sleeping in late; oversleeping|late riser; sleepyhead
+寝様	ねざま		0	0	sleeping posture
+寝乱れ髪	ねみだれがみ		0	0	hair messed up in sleep
+寝淋しい	ねさびしい		0	0	missing a sleeping companion
+尽きる;竭きる	つきる	1	6	0	to be used up; to be run out; to be exhausted; to be consumed
+赤い;紅い;朱い;緋い;赭い;丹い	あかい	i	6	0	red; crimson; scarlet; vermilion|Red; communist
+赤ら顔;赭ら顔	あからがお		0	0	red face
+狙い	ねらい		7	0	aim
+狙い撃ち;狙い打ち;ねらい撃ち	ねらいうち		1	0	sharpshooting; shooting; sniping|setting a goal and carrying it out
+狙い所	ねらいどころ		0	0	target; objective
+狙い澄ます	ねらいすます	5	0	0	to take careful aim
+狙う	ねらう	5	6	0	to aim at|to be after (something); to have an eye on
+鼠	ねずみ;ねず;ネズミ		6	1	mouse; rat|dark gray; dark grey; slate (color, colour)
+鼠の嫁入り	ねずみのよめいり		0	0	light shower
+鼠海豚	ねずみいるか;ネズミイルカ		0	1	harbor porpoise (Phocoena phocoena); harbour porpoise; common porpoise
+ネズミ捕り;ねずみ取り;鼠取り;鼠捕り	ねずみとり=ねずみ取り,鼠取り,鼠捕り;ネズミとり=ネズミ捕り		0	0	mousetrap; rattrap|rat poison|speed trap
+ねずみ色;鼠色;ネズミ色	ねずみいろ=ねずみ色,鼠色;ネズミいろ=ネズミ色		0	0	dark gray; dark grey; slate (color, colour)
+鼠入らず	ねずみいらず		0	0	ratproof cupboard
+鼠鳴き	ねずみなき		0	0	whistling of a prostitute (to attract customers)
+鼠落し	ねずみおとし		0	0	rattrap
+遭遇	そうぐう		1	0	encounter; being confronted with (e.g. difficulty); meeting with (e.g. accident)
+遭難	そうなん		6	0	disaster; accident; shipwreck; distress
+遭難者	そうなんしゃ		0	0	victim; sufferer
+遭難信号	そうなんしんごう		0	0	distress signal; SOS
+単簡;短簡	たんかん		0	0	simple; easy; uncomplicated
+単刀直入;短刀直入	たんとうちょくにゅう		1	0	straight to the point; point-blank; frank; direct
+短い;短かい	みじかい	i	6	0	short|brief
+短歌	たんか;みじかうた		7	0	tanka; 31-mora Japanese poem
+短期	たんき		7	0	short-term
+短期大学	たんきだいがく		6	0	junior college; vocationally oriented two or three year post-secondary education institution
+短機関銃	たんきかんじゅう		0	0	submachine gun
+短気	たんき		6	0	short temper; quick temper; hot temper; impatience
+短距離	たんきょり		4	0	short distance; short range; short-haul
+短剣	たんけん		0	0	short sword; dagger; stiletto|hour hand (of a clock)
+短冊;短籍;短尺	たんざく;たんじゃく		1	0	long, narrow card on which Japanese poems are written (vertically); strip of paper; tanzaku|thin rectangle
+短詩	たんし		1	0	verselet
+短時間	たんじかん		5	0	short time
+短銃	たんじゅう		4	0	pistol; revolver
+短縮	たんしゅく		7	0	shortening; contraction; reduction; curtailment
+短縮形	たんしゅくけい		0	0	contraction; shortened form; abbreviated form
+短所	たんしょ		6	0	defect; demerit; weak point; disadvantage
+短針	たんしん		0	0	short hand; hour hand
+短大	たんだい		7	0	junior college; vocationally oriented two or three year post-secondary education institution
+短調	たんちょう		4	0	minor key
+短刀	たんとう		1	0	short sword; knife; dagger; dirk
+短波	たんぱ		1	0	short wave
+短編小説;短篇小説	たんぺんしょうせつ		0	0	short story; novella
+短命	たんめい		4	0	short life; short lived
+短絡	たんらく		4	0	short circuit; short|illogical jump; drawing a hasty inference (between two events); jumping to conclusions; acting rashly
+短絡的	たんらくてき		0	0	simplistic (thinking, idea, etc.); hasty
+値安	ねやす		0	0	cheapness
+値積もり	ねづもり		0	0	estimation; valuation
+値切る;直切る	ねぎる	5	6	0	to drive a bargain; to beat down the price; to haggle
+値増し	ねまし		0	0	price hike; mark-up
+値打ち;値打;値うち	ねうち		6	0	value; worth; merit|estimation; evaluation; appraisal
+値段表	ねだんひょう		0	0	price list
+値段付け	ねだんづけ		0	0	pricing at
+値動き	ねうごき		0	0	price movement; price fluctuation
+朝日;旭	あさひ		7	0	morning sun
+値下がり	ねさがり		6	0	price decline; fall in price
+妬ましい	ねたましい	i	0	0	jealous; envious
+妬み;嫉み	ねたみ		0	0	jealousy; envy
+妬む;嫉む	ねたむ	5	5	0	to be jealous of; to envy; to begrudge
+時鳥;子規;不如帰;杜鵑;霍公鳥;蜀魂;沓手鳥;杜宇;田鵑;沓直鳥;郭公	ほととぎす;しき=子規;ふじょき=不如帰;とけん=杜鵑;しょっこん=蜀魂;くつてどり=沓手鳥,沓直鳥;とう=杜宇;ホトトギス		0	1	lesser cuckoo (Cuculus poliocephalus)
+賭ける	かける	1	6	0	to wager; to bet; to risk; to stake
+賭け事;賭事	かけごと		0	0	betting; gambling
+賭博	とばく		1	0	gambling
+難しい;六借しい;六ヶ敷い	むずかしい;むつかしい	i	7	0	difficult; hard; troublesome; complicated|impossible; unfeasible|fussy; particular; fastidious; hard to please|gloomy; glum; sullen; serious (look)
+匂わす;臭わす	におわす	5	0	0	to give off (a smell, scent, aroma); to smell of; to perfume (a room, etc.)|to hint at; to suggest; to insinuate
+匂わせる;臭わせる	におわせる	1	0	0	to give off (a smell, scent, aroma); to smell of; to perfume (a room, etc.)|to hint at; to suggest; to insinuate
+韮;韭	にら;みら;かみら;ニラ		0	1	Chinese chive; garlic chive (Allium tuberosum)
+葱	ねぎ;き;ネギ		5	1	Welsh onion (Allium fistulosum); green onion; spring onion
+猫	ねこ;ネコ		7	0	cat (esp. the domestic cat, Felis catus)|shamisen|geisha|wheelbarrow|clay bed-warmer
+猫に小判	ねこにこばん		0	0	pearls cast before swine; great waste
+猫の額のような	ねこのひたいのような		0	0	very small (particularly of a room or flat)
+猫舌	ねこじた		5	0	dislike of very hot food or drink; inability to take hot food; cat tongue
+猫背	ねこぜ		5	0	bent back; hunchback; stoop
+猫かぶり;猫被り	ねこかぶり		0	0	feigned innocence or naivete; beguiling innocence; wolf in sheep's clothing
+猫目石;猫眼石	ねこめいし		0	0	cat's-eye (semiprecious stone)
+熱	ねつ		7	0	heat|fever; temperature|zeal; passion; enthusiasm; mania
+熱する	ねっする	s	6	0	to heat; to heat up
+熱愛	ねつあい		0	0	love passionately; ardent love; devotion
+熱愛者	ねつあいしゃ		0	0	lover (e.g. of cinema); devotee
+熱意	ねつい		7	0	zeal; enthusiasm; ardor; ardour
+熱可塑	ねつかそ		0	0	thermoplastic
+熱可塑樹脂	ねつかそじゅし		0	0	thermoplastic resin
+熱可塑性	ねつかそせい		0	0	thermoplasticity
+熱拡散	ねつかくさん		0	0	thermal diffusion
+熱気	ねっき		7	0	heat; hot air|enthusiasm; excitement; fervour; fervor|fever
+熱狂	ねっきょう		4	0	wild enthusiasm; being crazy about
+熱狂者	ねっきょうしゃ		0	0	enthusiast
+熱狂的信者	ねっきょうてきしんじゃ		0	0	fanatic
+熱血	ねっけつ		1	0	hot blood; warm blood|zeal; fervor; fervour; ardor
+熱血漢	ねっけつかん		0	0	hot-blooded man
+熱硬化	ねつこうか		0	0	thermosetting
+熱硬化剤	ねつこうかざい		0	0	hardener (catalyst in hardening thermosetting materials)
+熱硬化物	ねつこうかぶつ		0	0	thermosetting material (esp. plastics and resins)
+熱情	ねつじょう		1	0	ardour (ardor); passion
+熱心	ねっしん		7	0	zealous; enthusiastic; ardent; fervent
+熱線	ねっせん		1	0	heated wire|infrared rays; heat rays
+熱帯	ねったい		7	0	tropics
+熱帯魚	ねったいぎょ		4	0	tropical fish
+熱中	ねっちゅう		6	0	being enthusiastic about; being wild about; being absorbed in; being engrossed in
+熱湯	ねっとう		6	0	boiling water
+熱病	ねつびょう		1	0	fever; febrile disease
+熱弁	ねつべん		4	0	impassioned speech; fervent speech
+熱望	ねつぼう		1	0	longing for; burning desire
+熱膨張係数	ねつぼうちょうけいすう		0	0	thermal expansion coefficient
+熱量	ねつりょう		1	0	quantity of heat; heat value; calorific value; calories|(degree of) enthusiasm; zeal; passion
+熱力学	ねつりきがく		0	0	thermodynamics
+熱力学的	ねつりきがくてき		0	0	thermodynamic
+熱烈	ねつれつ		6	0	ardent; passionate; vehement
+年がら年中;年柄年中	ねんがらねんじゅう		0	0	all year round; all the time; year in and year out
+年が年中	ねんがねんじゅう		0	0	all year round; year after year
+年ぶり;年振り	ねんぶり		0	0	after an interval of ... years; for the first time in ... years
+年までに	ねんまでに		0	0	before the year ...
+年益	ねんえき		0	0	annual profit
+年賀	ねんが		6	0	New Year's greetings; New Year's call; New Year's gift
+年賀状	ねんがじょう		6	0	New Year's card
+年賀郵便	ねんがゆうびん		0	0	New Year's mail
+年賀葉書	ねんがはがき		0	0	New Year's postcard
+年会	ねんかい		4	0	conference; annual convention
+年会費	ねんかいひ		0	0	annual fee
+年回	ねんかい		0	0	death anniversary; Buddhist anniversary service
+年額	ねんがく		4	0	yearly amount
+年割り	ねんわり		0	0	annual rate
+年刊	ねんかん		4	0	annual publication; year of publication
+年鑑	ねんかん		1	0	yearbook; almanac; annual
+年間	ねんかん		7	0	(period of) a year|during an era
+年間収益	ねんかんしゅうえき		0	0	yearly revenue
+年忌	ねんき		0	0	death anniversary; Buddhist anniversary service
+年季;年期	ねんき		0	0	period of an apprentice's contract (usu. ten years)|apprenticeship; indentureship; indenture|one-year period
+年期者	ねんきもの		0	0	apprentice
+年季明け;年期明け	ねんきあけ		0	0	expiration of a term of service
+年給	ねんきゅう		0	0	annual salary
+年金	ねんきん		5	0	annuity; pension
+年月日	ねんがっぴ		6	0	date
+年限	ねんげん		1	0	length of time; term
+年後	ねんご		3	0	years later
+年功	ねんこう		1	0	long service
+年功加俸	ねんこうかほう		0	0	long service allowance; longevity pay
+年功序列	ねんこうじょれつ		4	0	seniority by length of service
+年功制度	ねんこうせいど		0	0	seniority rule
+年貢	ねんぐ		0	0	annual tribute; land tax
+年貢米	ねんぐまい		0	0	annual rice tax
+年号	ねんごう		6	0	name of an imperial era (e.g. Heisei, Shōwa); Japanese era name
+年差	ねんさ		0	0	annual variation
+年祭	ねんさい		1	0	anniversary
+年産	ねんさん		5	0	annual production
+年産額	ねんさんがく		0	0	annual production
+年始	ねんし		7	0	beginning of the year; new year|New Year's call; New Year's greetings
+年始状	ねんしじょう		0	0	New Year's card
+年次	ねんじ		5	0	annual; yearly|year (e.g. of graduation); nth year (e.g. student); order by year
+年次報告	ねんじほうこく		0	0	chronological report; chronicle
+年収	ねんしゅう		7	0	annual income
+年初	ねんしょ		4	0	beginning of the year
+年少	ねんしょう		1	0	young; juvenile
+年少者	ねんしょうしゃ		0	0	youth; minor; young people
+年数	ねんすう		4	0	number of years
+年生	ねんせい		4	0	pupil in ... year; student in ... year
+年税	ねんぜい		0	0	annual tax
+年租	ねんそ		0	0	annual tax
+年代	ねんだい		7	0	age; era; period; date
+年代記	ねんだいき		0	0	annals; chronicle; chronology
+年代順	ねんだいじゅん		0	0	chronological order
+年端;年歯	としは;ねんし=年歯		0	0	age; years (old)
+年中;年じゅう	ねんじゅう;ねんちゅう=年中;ねんぢゅう=年中		6	0	whole year; all year round; throughout the year|always; all the time; perpetually|during an era|middle class (of a nursery school, etc.)
+年中行事	ねんちゅうぎょうじ;ねんじゅうぎょうじ;ねんぢゅうぎょうじ		1	0	annual function; annual event
+年中失言	ねんじゅうしつげん		0	0	always saying the wrong thing
+年長	ねんちょう		6	0	senior; older
+年長者	ねんちょうしゃ		0	0	senior; elder; person older than oneself
+年度	ねんど		7	0	fiscal year (usu. April 1 to March 31 in Japan); financial year|academic year; school year|product year
+年内	ねんない		5	0	by the end of the year
+年内に	ねんないに		0	0	within the year; before the year is out
+年配;年輩	ねんぱい		7	0	elderly; age; years
+年百年中	ねんびゃくねんじゅう		0	0	throughout the year; all the year round; always
+年譜	ねんぷ		1	0	chronological record
+年賦	ねんぷ		0	0	annual installment; annual instalment
+年分	ねんぶん		0	0	yearly amount
+年別	ねんべつ		0	0	by years
+年甫	ねんぽ		0	0	beginning of the year
+年俸;年棒	ねんぽう		5	0	annual salary
+年報	ねんぽう		1	0	annual report; yearbook
+年末	ねんまつ		7	0	end-of-year
+年来	ねんらい		5	0	for some years
+年利	ねんり		1	0	annual interest rate
+年輪	ねんりん		6	0	annual tree ring; growth ring|experience in life
+年礼	ねんれい		0	0	New Year's greetings
+年齢差	ねんれいさ		0	0	age difference
+年齢層	ねんれいそう		4	0	age range; age-group; age bracket
+念	ねん		5	0	sense; idea; thought; feeling|desire; concern|attention; care
+念じる	ねんじる	1	1	0	to wish (for); to pray (for); to hope (for)|to pray silently; to recite (Buddha's name, sutras, etc.) in one's mind; to chant (a silent prayer)
+念ずる	ねんずる	1	0	0	to wish (for); to pray (for); to hope (for)|to pray silently; to recite (Buddha's name, sutras, etc.) in one's mind; to chant (a silent prayer)
+念のため;念の為;念為	ねんのため		0	0	(just) making sure; just to be sure; just in case; for caution's sake
+念の入れ方	ねんのいれかた		0	0	caution
+念押し	ねんおし		0	0	reminder
+念願	ねんがん		7	0	one's heart's desire; one's dearest wish
+念校	ねんこう		0	0	the very final proof (printing)
+念写	ねんしゃ;ねんず		0	0	spirit photography; psychic photography; thoughtography
+念珠	ねんじゅ;ねんず		0	0	rosary; string of prayer beads
+念書	ねんしょ		4	0	written pledge; signed note of assurance; memorandum; legal instrument
+念頭	ねんとう		7	0	(on one's) mind; heed
+念入り	ねんいり		6	0	careful; scrupulous; thorough; conscientious
+念入れ	ねんいれ		0	0	care; scrupulousness; conscientiousness
+念仏	ねんぶつ		1	0	nenbutsu; nianfo; prayer to Amitabha Buddha|visualizing a Buddha (in one's mind)
+念力	ねんりき		5	0	willpower; faith|telekinesis; psychokinesis
+捻じ桔梗	ねじききょう		0	0	Chinese bellflower (slightly screwed)
+捻挫	ねんざ		5	0	sprain; twist; wrench
+捻出;ねん出;拈出	ねんしゅつ		0	0	contriving (to raise funds, to find time, etc.)|working out (a solution)
+捻転	ねんてん		0	0	twisting; torsion
+燃焼	ねんしょう		6	0	burning; combustion
+燃費	ねんぴ		6	0	fuel consumption; gas mileage
+燃料	ねんりょう		7	0	fuel
+粘り	ねばり		7	0	stickiness; viscosity|tenacity; persistence
+粘り気	ねばりけ		1	0	stickiness
+粘り強い;ねばり強い	ねばりづよい	i	4	0	tenacious; persevering; persistent; stubborn|sticky
+粘る	ねばる	5	6	0	to be sticky; to be adhesive|to persevere; to persist; to stick to; to hold out
+粘液	ねんえき		0	0	mucus; mucilage; viscous liquid; phlegm
+粘性	ねんせい		1	0	viscosity
+粘着	ねんちゃく		6	0	cohesion; adhesion
+粘着力	ねんちゃくりょく		0	0	adhesive power; viscosity
+粘度	ねんど		0	0	viscosity
+粘土;埴土;埴	ねんど=粘土;ねばつち=粘土;へなつち=粘土,埴土;へな=粘土,埴		6	0	clay
+粘土質	ねんどしつ		0	0	clay-like; clayey; argillaceous
+粘膜	ねんまく		4	0	mucous membrane
+粘稠;黏稠	ねんちゅう		0	0	viscous
+斑点;班点	はんてん		0	0	speck; fleck
+班	はん		5	0	group; party; team|squad; section
+班長	はんちょう		1	0	squad leader; group leader; team leader
+髭剃り;ひげ剃り;髭そり	ひげそり		0	0	shaving; shaver
+蛭	ひる;ヒル		0	1	leech
+不寝の番	ねずのばん		0	0	sleepless vigil
+淵;潭;渊;渕	ふち		4	0	deep pool; deep water; abyss|depths (e.g. of despair, etc.); grip (e.g. of death)
+蓬;艾;蕭;蒿	よもぎ;ヨモギ		0	1	Japanese mugwort (Artemisia princeps)|mugwort (any plant of genus Artemisia); wormwood; sagebrush
+繭	まゆ		1	0	cocoon
+繭をかける;繭を掛ける	まゆをかける	1	0	0	to spin a cocoon
+繭玉	まゆだま		0	0	New Year's decoration with cocoon-shaped cakes
+繭紬	けんちゅう		0	0	pongee (unbleached silk)
+眠い;睡い	ねむい	i	6	0	sleepy; drowsy; somnolent
+眠気;眠け;睡気	ねむけ		6	0	sleepiness; drowsiness
+眠たい;睡たい	ねむたい;ねぶたい	i	5	0	sleepy; drowsy
+眠り;睡り;睡	ねむり;ねぶり		6	0	sleep; sleeping|inactivity|death
+眠り薬	ねむりぐすり		0	0	sleeping powder; sleeping drug; narcotic; anaesthetic
+眠る;睡る	ねむる;ねぶる	5	6	0	to sleep|to die; to rest (in peace); to lie (buried); to sleep (in the grave)|to lie idle (e.g. of resources); to lie unused; to lie untapped; to lie untouched
+諭す	さとす	5	1	0	to admonish; to persuade; to warn; to remonstrate
+諭旨	ゆし		0	0	official suggestion; official advice; official instruction
+諭示	ゆし		0	0	admonition; injunction; instruction; message
+ネジ山;ねじ山;螺子山	ネジやま=ネジ山;ねじやま=ねじ山,螺子山		0	0	screw thread; ridge
+練り合わせる;練りあわせる;練り合せる	ねりあわせる	1	0	0	to knead together
+練り上げる;練りあげる;練上げる;煉り上げる;錬り上げる	ねりあげる	1	1	0	to knead well|to polish; to refine
+練り歩く;ねり歩く;練歩く;邌り歩く	ねりあるく	5	0	0	to parade; to march; to walk in procession
+練る;煉る	ねる	5	6	0	to knead; to thicken into a paste (stirring over a flame)|to polish (a plan, etc.); to refine; to elaborate; to work out|to train; to drill; to exercise|to gloss (silk); to soften; to degum|to tan (leather)
+労う;犒う	ねぎらう	5	0	1	to show appreciation for (efforts, esp. by someone of equal or lower status); to thank for; to reward for
+六つ子	むつご		0	0	sextuplets
+六花	りっか		0	0	snow
+六角	ろっかく		1	0	hexagon
+六角形	ろっかっけい;ろっかくけい		0	0	hexagon
+六角堂	ろっかくどう		0	0	hexagonal building
+六感	ろっかん		0	0	the six senses
+６月;六月	ろくがつ		5	0	June|sixth month of the lunar calendar
+六合	りくごう		0	0	the universe; the cosmos
+六根清浄	ろっこんしょうじょう		0	0	purification of the six roots of perception
+六三制	ろくさんせい		0	0	six-three system of education (six years of elementary school, followed by three years of junior high school)
+六十四分音符	ろくじゅうしぶおんぷ		5	0	64th note; hemidemisemiquaver; semidemisemiquaver
+六十余州	ろくじゅうよしゅう		0	0	66-odd provinces of old Japan; 60-odd states
+六十路	むそじ		0	0	age sixty; one's sixties
+六重唱	ろくじゅうしょう		0	0	vocal sextet
+六重奏	ろくじゅうそう		0	0	instrumental sextet
+六書	りくしょ;りきしょ;ろくしょ		0	0	the six classes of (kanji) characters|Hexateuch (first six books of the Hebrew Bible)
+六情	ろくじょう		0	0	the six emotions (joy, anger, sorrow, pleasure and love, and hatred)
+六親	ろくしん		0	0	the six blood relations
+六大州	ろくだいしゅう		0	0	the six continents; Asia, Africa, North America, South America, Europe and Australia
+六日;６日	むいか;むゆか;むよか		5	0	sixth day of the month|six days
+六百六号	ろっぴゃくろくごう		0	0	arsphenamine; compound 606; salvarsan
+六部	ろくぶ		0	0	six copies|Buddhist pilgrim (carrying 66 copies of the Lotus Sutra to be left at sites across Japan)
+六分儀	ろくぶんぎ		0	0	sextant
+六辺形	ろくへんけい		0	0	hexagon
+六方	ろっぽう		0	0	the six directions (north, south, east, west, up, and down)|hexagonal
+六法	ろっぽう		0	0	six codes (constitution, civil code, criminal code, commercial code, code of civil procedure, code of criminal procedure)|Compendium of Laws
+六法全書	ろっぽうぜんしょ		0	0	compendium of laws; statute books; complete book of the Six Codes
+六本	ろっぽん		0	0	six (long cylindrical things)
+六連発	ろくれんぱつ		0	0	six-chambered (revolver)
+六腑;六府	ろっぷ		0	0	the six internal organs (large intestine, small intestine, gallbladder, stomach, san jiao, urinary bladder)
+僭位	せんい		0	0	usurpation of a throne
+僭越;僣越	せんえつ		0	0	presumptuous; arrogant; audacious; forward
+僭王	せんおう		0	0	usurper king
+僭主	せんしゅ		0	0	usurper; tyrant
+僣取;僭取	せんしゅ		0	0	usurpation
+僭称	せんしょう		0	0	pretension; assumption (of a title)
+僭用;僣用	せんよう		0	0	exceeding one's authority to use something
+もたせ掛ける;凭せ掛ける;凭せかける	もたせかける	1	0	1	to lean against; to set against
+凭れる;靠れる	もたれる	1	5	1	to lean against; to lean on; to recline on|to lie heavy (on the stomach); to be uneasily digested
+もたれ椅子;凭れ椅子	もたれいす		0	0	reclining chair
+もたれ掛かる;凭れ掛かる;凭れかかる;もたれ掛る;凭れ掛る;靠れ掛かる;靠れ掛る	もたれかかる	5	0	1	to lean on; to recline on|to rely on; to depend on
+佞悪	ねいあく		0	0	perverseness; perverse person
+佞者	ねいしゃ		0	0	smooth talker; crafty person
+佞臣	ねいしん		0	0	crafty courtier; traitor
+佞人	ねいじん		0	0	flatterer; smooth talker; crafty person
+佞智	ねいち		0	0	craftiness
+佞弁	ねいべん		0	0	flattery; cajolery; adulation
+嫋か;靭やか;靱やか	しなやか		5	1	supple; flexible; elastic|graceful; elegant; refined
+捩じくれる;拗じくれる;捻じくれる	ねじくれる	1	0	1	to curve; to twist|to be contrary; to be uncooperative; to be rebellious
+拗ける	ねじける	1	0	1	to curve; to twist; to be rebellious
+捏造;ねつ造	ねつぞう		3	0	fabrication; forgery; falsehood; hoax
+捩じ開ける;捩開ける;ねじ開ける	ねじあける	1	0	0	to wrench open
+ねじ曲げる;捻じ曲げる;捩じ曲げる;捩曲げる;捻曲げる	ねじまげる	1	0	0	to twist; to distort
+捩じ込む;捩込む;ねじ込む	ねじこむ	5	0	0	to screw in|to thrust into; to push into; to shove into; to squeeze in (e.g. meeting)|to protest (and seek rectification); to complain
+捩じ取る	ねじとる	5	0	0	to wring off; to wrest from
+ねじ上げる;捩じ上げる;捩上げる	ねじあげる	1	0	0	to twist hard (e.g. arm, screw)
+ねじ切る;捩じ切る;捩切る	ねじきる	5	0	0	to twist off
+涅槃	ねはん		0	0	nirvana; supreme enlightenment|death; death of Buddha
+籠城;篭城;ろう城	ろうじょう		0	0	holding a castle (during a siege); holing up|confinement (to one's home); staying at home; staying indoors
+舐る;舐ぶる	ねぶる	5	0	1	to lick
+詭計	きけい		0	0	tricks; wiles
+詭道	きどう		0	0	deceptive methods; questionable means
+詭弁;奇弁;詭辯;危弁	きべん		1	0	sophistry; sophism
+詭謀	きぼう		0	0	ruse; trick
+じん帯;靭帯;靱帯	じんたい		0	0	ligament
+鰰;燭魚;雷魚	はたはた;かみなりうお=雷魚;ハタハタ		0	1	sailfin sandfish (Arctoscopus japonicus); Japanese sandfish
+音	おと;ね;おん		7	0	sound; noise; report|note|fame|Chinese-derived character reading
+音色;音いろ	ねいろ;おんしょく=音色		6	0	tone color; tone colour; tone quality; timbre
+寝台	しんだい;ねだい		6	0	bed; couch
+灯;灯火;灯し火;燭;燈火;ともし火	ひ=灯;とうか=灯火,燈火;ともしび		7	0	light; lamp; torch
+年々;年年	ねんねん;としどし		7	0	year by year; annually; every year; from year to year
+年月	としつき;ねんげつ		6	0	months and years
+年頭	ねんとう;としがしら		6	0	beginning of the year|the oldest person
+年表	ねんぴょう		6	0	chronological table
+不寝番	ねずばん;ふしんばん		0	0	sleepless vigil; night watch; vigilance
+螺子;捻子;捩子;螺旋	ねじ;らし=螺子;ネジ		3	1	screw|key (of a clock, watch, etc.); spring (of a clock, watch, etc.)
+六;６;陸	ろく;む;むう		7	0	six
+六つ;６つ	むっつ;むつ		5	0	six|six years of age|six o'clock (old time system)
+獰猛;どう猛	どうもう;ねいもう=獰猛		0	0	ferocious; fierce; truculent; savage
+鮎;香魚;年魚	あゆ;こうぎょ=香魚;ねんぎょ=年魚;あい=鮎;アユ		4	1	sweetfish (Plecoglossus altivelis altivelis); ayu
+英才;穎才;鋭才	えいさい		1	0	genius; brilliance; unusual talent|gifted person; person of unusual talent
+賭け;賭	かけ		6	0	bet; wager; stake; gamble
+籠;篭	かご;カゴ		6	1	basket (shopping, etc.); hamper; cage
+絹糸;繭糸	けんし;きぬいと		6	0	silk thread
+込む;混む;籠む;篭む	こむ	5	6	0	to be crowded; to be packed|to be complex|to go into; to put into; to remain (seated); to be plunged into (silence)|to do intently|to continue in the same state
+篭る;籠もる;篭もる;籠る;隠る	こもる	5	5	1	to shut oneself in (e.g. one's room); to be confined in; to seclude oneself; to hide away|to be filled with (emotion, enthusiasm, etc.)|to fill the room (of a gas, smell, etc.); to be heavy with (e.g. smoke); to be stuffy; to be dense|to be muffled (e.g. voice)|to hold (a castle, fortress, etc.)
+短編;短篇	たんぺん		4	0	short (e.g. story, film)
+匂い;臭い;匂	におい		6	0	odour; odor; scent; smell|aura; whiff; smacks of ...; sense
+匂う;臭う	におう	5	5	0	to be fragrant; to smell (good)|to stink; to smell (bad)|to glow; to be bright|to smack of; to show hints of
+値上がり;値上り	ねあがり		7	0	price advance; increase in value
+値上げ;値上	ねあげ		7	0	price hike; mark-up
+佞姦;佞奸	ねいかん		0	0	treacherous; wicked; perverse
+願い事;願いごと;願事	ねがいごと		0	0	wish; dream; prayer; one's desire
+猫撫で声;猫なで声	ねこなでごえ		0	0	soft, coaxing voice; wheedling voice; ingratiating voice
+猫ばば;猫糞	ねこばば;ネコババ		0	1	embezzlement; misappropriation; pocketing; stealing
+寝転ぶ;寝ころぶ	ねころぶ	5	6	0	to lie down; to throw oneself down
+値ごろ;値頃	ねごろ		0	0	reasonable (price)
+値下げ	ねさげ		7	0	cut in price
+寝覚める;寝醒める	ねざめる	1	0	0	to wake up
+値鞘	ねざや		0	0	margin; spread (in prices)
+捻じ伏せる;ねじ伏せる;捩じ伏せる;捻伏せる;捩伏せる	ねじふせる	1	0	0	to hold down; to twist someone's arm|to force (someone) to yield (e.g. an argument); to make (someone) surrender
+音締;音締め	ねじめ		0	0	tune
+捩れる;捻れる;拗れる;捻じれる;捩じれる	ねじれる	1	0	1	to get twisted; to get crooked; to get warped|to become twisted (of a mind, relationship, etc.); to become warped; to become perverse; to become contrary|to become troubled; to become complicated; to become strained
+値段;直段	ねだん		7	0	price; cost
+値幅;値巾	ねはば		1	0	price range or fluctuation
+粘々;粘粘	ねばねば;ネバネバ		5	1	sticky; gluey; gummy; glutinous|stickiness; something sticky
+値引き;値引	ねびき		6	0	price reduction; discount
+値踏み	ねぶみ		0	0	appraisal; estimation; evaluation; setting prices
+念々;念念	ねんねん		0	0	continually thinking about something
+年年歳歳;年々歳々	ねんねんさいさい		0	0	annually; every year; year in year out; from year to year
+年配者;年輩者	ねんぱいしゃ		0	0	elderly person
+年齢;年令	ねんれい		7	0	age; years
+髭;鬚;髯	ひげ;ヒゲ		5	1	moustache; beard; whiskers|whiskers (on a cat, etc.); feelers (on an insect, etc.); (chin) tuft|extremely short pulse appearing on an electrical signal
+祭り;祭	まつり		7	0	festival; feast|harassment by an Internet pitchfork mob; online shaming; flaming|galore (as in "goals galore"); frenzy; mania
+葦簀;葦簾;葭簀	よしず		0	1	reed screen
+寄りかかる;寄り掛かる;寄り掛る;倚り懸かる;凭り掛かる	よりかかる	5	0	0	to lean against; to recline on; to lean on|to rely on; to depend on
+倚る;凭る	よる	5	0	0	to lean on; to rest against
+寝返り;寝がえり	ねがえり		6	0	turning over while sleeping in bed|betrayal; double-crossing
+捩る;捻る;拗る;捩じる;捻じる;拗じる	ねじる;よじる=捩る;もじる=捩る	5	3	1	to screw; to twist|to distort; to parody; to make a pun|to torture; to wrest
+寝過ごす;寝すごす	ねすごす	5	5	0	to oversleep
+寝相	ねぞう		5	0	sleeping posture
+寝冷え	ねびえ		5	0	indisposition (e.g. a cold) caused by getting chilled while sleeping
+根っこ;根っ子	ねっこ		6	0	root (of a plant)|stump (of a tree)|root (of a problem, etc.); base; foundation; origin
+寝ぼける;寝惚ける	ねぼける	1	5	0	to be still half asleep; to be half awake; to be not yet quite awake
+狭小	きょうしょう		0	0	narrow; cramped; small-sized
+廓清;郭清	かくせい		0	0	purification; cleaning up; purging
+篭絡;籠絡;ろう絡	ろうらく		0	0	inveigling; ensnaring; enticement; cajoling
+粘土作り	ねんどづくり		0	0	made of clay
+籠手;篭手;小手	こて		0	0	gauntlet (used in Kendo); bracer; fencing glove
+六連星	ろくれんせい		0	0	The Pleiades
+狭間;迫間;間	はざま;はさま		4	0	interval; space; interstice; threshold|valley; gorge; ravine|loophole (in a wall); crenel; eyelet
+	なければならない;なければなりません;なければいけない;なければいけません;ねばならぬ;ねばならない;ねばなりません;なければならぬ;なけばならない		3	0	have to do; must; should; ought to
+賭け金	かけきん		0	0	stakes; bet
+熱効率	ねつこうりつ		0	0	thermal efficiency
+根切虫;根切り虫	ねきりむし		0	0	cutworm
+熱唱	ねっしょう		1	0	singing enthusiastically
+臭み;臭味	くさみ		1	0	bad smell|affectation; fulsomeness
+恭倹	きょうけん		0	0	respectfulness and modesty; deference
+狭窄;狭さく	きょうさく		0	0	contraction; narrowing|stricture; stenosis
+寝	ね;しん;い		4	0	sleep
+粘い	ねばい	i	0	0	sticky
+粘っこい	ねばっこい	i	1	0	sticky; stiff; tenacious; persistent
+粘つく;粘付く	ねばつく	5	0	0	to be sticky; to be stringy; to be glutinous
+寝ぼけ眼;寝ぼけまなこ;寝惚け眼;寝惚けまなこ	ねぼけまなこ;ねとぼけまなこ		0	0	sleepy eyes; drowsy look
+値札	ねふだ		0	0	price tag; price label
+値が張る	ねがはる	5	0	0	to be expensive
+値がさ株;値嵩株	ねがさかぶ		0	0	high-priced stocks; blue-chip shares
+寧日	ねいじつ		0	0	peaceful day
+寝かし付ける;寝かしつける	ねかしつける	1	0	0	to lull (a child) to sleep; to put a person to sleep
+眠り込む;眠りこむ	ねむりこむ	5	0	0	to fall asleep; to sleep deeply
+粘板岩	ねんばんがん		0	0	clay rock; slate
+年度初め	ねんどはじめ		0	0	beginning of the (fiscal) year
+念頭に置く;念頭におく	ねんとうにおく	5	0	0	to give thought to; to bear in mind; to keep in mind
+練り;煉り;錬り	ねり		4	0	kneading; gloss; tempering|paste (e.g. bean paste, mustard paste)|parading of portable shrines and floats at festivals
+熱戦	ねっせん		5	0	fierce fight; close contest
+寝とる;寝取る	ねとる	5	0	0	to steal another's spouse; to steal another's lover
+熱機関	ねつきかん		0	0	heat engine; thermomotor
+熱さまし;熱冷まし	ねつさまし		0	0	medicine for reducing fever; antifebrile; antipyretic; febrifuge
+六面体	ろくめんたい		0	0	hexahedron
+狭き門	せまきもん		1	0	the strait gate (in the Bible); the narrow gate|high barrier (to enter a highly competitive school, company, etc.); difficult hurdle; difficulty; obstacle
+六曜	ろくよう		0	0	Japanese calendar's six labels, indicating how auspicious each day is
+寝汗;盗汗	ねあせ;とうかん=盗汗		0	0	perspiration given off during sleep; sweating while sleeping; night sweats
+熱気球	ねつききゅう;ねっききゅう		0	0	hot-air balloon
+ネコ科;猫科	ネコか=ネコ科;ねこか=猫科		0	0	Felidae; family comprising the cats
+燭台	しょくだい		0	0	candlestick; candlestand
+恭賀	きょうが		0	0	respectful congratulations
+短信	たんしん		0	0	brief note; brief letter; brief message
+祭文	さいぶん;さいもん		0	0	address to the gods; type of song which spread from mountain hermits to the laity during the Kamakura era
+粘液分泌腺	ねんえきぶんぴつせん;ねんえきぶんぴせん		0	0	mucus gland
+願い下げ	ねがいさげ		1	0	cancellation; withdrawal|asking to be excused; begging off; not taking; refusing
+願い主	ねがいぬし		0	0	applicant; person who prays
+恐悦;恭悦	きょうえつ		0	0	delight
+念誦	ねんじゅ		0	0	invocation
+燭光	しょっこう		0	0	candlepower
+睨め付ける;睨めつける	ねめつける;にらめつける	1	0	0	to glare at; to scowl at
+諭告	ゆこく		0	0	admonition; public announcement
+賭場	とば;とじょう		0	0	gambling den; gambling house
+鼠穴	ねずみあな		0	0	rathole; mousehole
+ねずみ花火;ネズミ花火;鼠花火	ねずみはなび=ねずみ花火,鼠花火;ネズミはなび=ネズミ花火		0	0	Catherine wheel (firework); pinwheel
+鼠算;ネズミ算;ねずみ算	ねずみざん=鼠算,ねずみ算;ネズミざん=ネズミ算;ねずみさん=鼠算,ねずみ算		0	0	geometric progression|proliferation; multiplying like rats
+鼠講;ねずみ講	ねずみこう		0	0	pyramid scheme
+端艇;短艇	たんてい		0	0	(small) boat
+葱坊主	ねぎぼうず		0	0	onion head
+髭面;ひげ面	ひげづら		0	0	bearded face; unshaven face; hairy face
+靭皮;靱皮	じんぴ		0	0	bast; bast fibre (fiber)
+年中無休	ねんじゅうむきゅう		0	0	open every day of the year
+年末調整	ねんまつちょうせい		1	0	year-end tax adjustment
+年功序列制度	ねんこうじょれつせいど		0	0	the seniority system
+年次有給休暇	ねんじゆうきゅうきゅうか		0	0	annual paid vacation
+年式	ねんしき		0	0	model year (of an automobile, etc.)
+年余	ねんよ		1	0	more than a year
+年季奉公;年期奉公	ねんきぼうこう		0	0	apprenticeship; indentureship; indenture
+年始回り	ねんしまわり		0	0	New Year's calls
+年金受給者	ねんきんじゅきゅうしゃ		0	0	pensioner
+年金保険	ねんきんほけん		0	0	annuity insurance
+年金証書	ねんきんしょうしょ		0	0	annuity bond
+年金基金	ねんきんききん		0	0	pension fund
+年率	ねんりつ		5	0	annual rate (of interest)
+年間計画	ねんかんけいかく		0	0	year's plan
+年頭教書	ねんとうきょうしょ		0	0	State of the Union Address (USA)
+年齢給	ねんれいきゅう		0	0	salary based on age
+拭き掃除;ふき掃除	ふきそうじ		0	0	cleaning; scrubbing
+ねじ切り;螺子切り	ねじきり		0	0	screw cutter; thread cutting
+螺子釘;ねじ釘	ねじくぎ		0	0	screw; screw spike
+臭覚	しゅうかく		1	0	the sense of smell
+眠気覚まし;眠気ざまし;眠け覚まし;眠気覚し;眠け覚し	ねむけざまし		0	0	keeping oneself awake; fighting off drowsiness; method for keeping oneself awake
+眠り草	ねむりぐさ		0	0	mimosa
+眠り病	ねむりびょう		0	0	sleeping sickness
+練り糸;練糸	ねりいと		0	0	glossy silk thread (made from raw silk treated in a solution to dissolve the sericin)
+練り物;煉り物;練物	ねりもの		0	0	paste products (incl. sweets, fish paste, etc.)|parade float; procession
+練馬大根	ねりまだいこん		0	0	variety of long, columnar daikon; Nerima daikon
+練り菓子	ねりがし		0	0	Japanese sweets made of bean paste
+練塀;練り塀;煉り塀;煉屏	ねりべい		0	0	mud and tile wall topped with tiles
+練り歯磨き;練歯磨き;練歯磨;煉り歯磨き;煉歯磨	ねりはみがき		0	0	toothpaste
+練絹;練り絹	ねりぎぬ		0	0	glossy silk cloth; degummed silk cloth
+練り製品	ねりせいひん		1	0	boiled fish-paste products
+練り薬	ねりぐすり		0	0	electuary
+値崩れ	ねくずれ		1	0	price collapse
+値がさ;値嵩	ねがさ		0	0	high price
+祭主	さいしゅ		1	0	(head) priest; head priest of the Ise Shrine
+祭式	さいしき		0	0	rites; rituals
+祭事	さいじ		1	0	festival; rites; ritual
+祭服	さいふく		0	0	vestments worn by priests and attendants (Shinto, Christian, etc.)
+祭祀料	さいしりょう		0	0	donation made at a ritual
+祭具	さいぐ		0	0	equipment used in a ritual; ritual implement
+祭政	さいせい		0	0	church and state
+祭政一致	さいせいいっち		0	0	unity of church and state; theocracy
+祭場	さいじょう		0	0	ceremony site
+祭殿	さいでん		0	0	shrine; sanctuary
+祭儀	さいぎ		1	0	rites; ritual
+祭器	さいき		0	0	equipment used in rituals
+祭壇座	さいだんざ		0	0	Ara (constellation); the Altar
+寝入りばな;寝入り端;寝いりばな	ねいりばな		0	0	first stage of sleep
+寝小便	ねしょうべん		0	0	bed-wetting
+寝刃	ねたば		0	0	dull blade(d instrument)
+寝心地	ねごこち		0	0	sleeping comfort or snugness
+寝正月	ねしょうがつ		0	0	staying at home during the New Year's holiday
+寝たきり老人	ねたきりろうじん		0	0	bedridden senior citizen
+寝技;寝業	ねわざ		1	0	pinning technique (in wrestling or judo)|underhanded dealings
+寝泊まり;寝泊り	ねとまり		4	0	staying the night; lodging (at)
+寝押し;寝圧し	ねおし		0	0	pressing clothes, etc. by placing them under the bedding while one sleeps
+寝所	しんじょ;ねどこ;ねどころ;ねど		0	0	bedroom; bedchamber
+寝首	ねくび		0	0	head of a sleeping person
+寝姿	ねすがた		0	0	one's figure during sleep
+寝酒	ねざけ		0	0	nightcap; a drink before sleeping
+寝ぼけ;寝惚け	ねぼけ		0	0	being still half asleep; being half awake; being not yet quite awake
+寝覚め	ねざめ		0	0	awaken
+寝棺	ねかん		0	0	coffin; casket
+寝椅子;寝いす	ねいす		0	0	sofa; couch; lounge chair
+寝間	ねま		0	0	bedroom
+寝際	ねぎわ		0	0	on the verge of sleep; just after falling asleep
+寝業師	ねわざし		0	0	underhanded or Machiavelli-like person
+寝たばこ;寝タバコ;寝煙草	ねたばこ=寝たばこ,寝煙草;ねタバコ=寝タバコ		0	0	smoking in bed
+寝藁;寝わら	ねわら		0	0	(stable) litter
+寝癖;寝ぐせ;寝グセ	ねぐせ=寝癖,寝ぐせ;ねグセ=寝グセ		0	0	bed hair; hair disarranged during sleep|habit of moving around in one's sleep; sleeping habit
+捩じ鉢巻き	ねじはちまき		0	0	towel twisted into a headband
+捩じり鉢巻き	ねじりはちまき		0	0	towel twisted into a headband
+根太	ねだ		0	0	joist
+根切り	ねぎり		0	0	excavation (as preparation for construction)
+根分け	ねわけ		0	0	dividing a plant's roots for transplanting
+根引き	ねびき		0	0	uproot; redeem
+根方	ねかた		0	0	root; lower part
+根付;根付け	ねつけ		0	0	netsuke; carved toggle used to tether a small container to the sash of a robe
+根扱ぎ	ねこぎ		0	0	uprooting
+根回り	ねまわり		0	0	root circumference
+根接ぎ	ねつぎ		0	0	root grafting
+根雪	ねゆき		0	0	lingering snow
+根無し	ねなし		0	0	rootless; groundless
+根無し草	ねなしぐさ		0	0	duckweed|rootless person; wanderer
+根絶やし	ねだやし		0	0	rooting up (weeds, etc.)|eradication; rooting out; stamping out; getting rid of
+根締め	ねじめ		0	0	pounding down earth around the roots of a tree|adding short branches of flowers to the base of an arrangement in ikebana
+粘り腰	ねばりごし		0	0	strong pelvis or hips
+粘液質	ねんえきしつ		0	0	phlegmatic temperament
+粘着剤	ねんちゃくざい		0	0	adhesive; agglutinant; pressure sensitive adhesive
+遭遇戦	そうぐうせん		0	0	encounter; engagement; battle
+詭弁家	きべんか		0	0	sophist
+狭隘;狭あい	きょうあい		0	0	narrow; small; confined|narrow-minded; intolerant
+狭霧	さぎり		0	0	mist; fog
+６０;六十;六〇	ろくじゅう;むそ		5	0	sixty; 60
+六分儀座;ろくぶんぎ座	ろくぶんぎざ		0	0	Sextans (constellation); the Sextant
+六尺;陸尺	ろくしゃく		0	0	six feet|traditional Japanese G-string for men|palanquin bearer
+赤面;赭面	あかつら;あかづら;あかっつら		0	0	red face|villain (in kabuki, jōruri, etc.)
+赤黒い;赭黒い	あかぐろい	i	0	0	dark red; dark brown; reddish brown
+赭土	しゃど		0	0	red ocher (ochre)
+赭顔	しゃがん		0	0	ruddy face
+撚糸	ねんし		1	0	twisted thread or yarn; twining of thread or yarn
+燃料棒	ねんりょうぼう		0	0	(nuclear reactor's) fuel rod
+熱処理	ねつしょり		0	0	heat treatment
+熱気	ねつけ		0	0	feverishness
+熱伝導	ねつでんどう		0	0	heat conduction
+熱汚染	ねつおせん		0	0	thermal pollution
+熱波	ねっぱ		1	0	heat wave
+熱性	ねっせい		0	0	excitable disposition
+熱発	ねっぱつ		0	0	fever
+熱風	ねっぷう		1	0	hot wind
+熱風炉	ねっぷうろ		0	0	hot-blast stove
+熱型	ねっけい		0	0	type of fever
+熱度	ねつど		0	0	degree of heat; temperature; enthusiasm
+熱砂	ねっさ		0	0	hot sand
+熱射病	ねっしゃびょう		1	0	heatstroke
+熱涙	ねつるい		0	0	hot tears
+熱帯低気圧	ねったいていきあつ		1	0	tropical cyclone
+熱帯夜	ねったいや		1	0	sultry night; sweltering night; night in which temperature doesn't fall below 25 degrees C
+熱帯林	ねったいりん		0	0	tropical forest
+熱帯病	ねったいびょう		0	0	tropical disease
+熱容量	ねつようりょう		0	0	heat capacity
+熱核反応	ねつかくはんのう		0	0	thermonuclear reaction
+熱球	ねっきゅう		0	0	smoking pitch
+熱量計	ねつりょうけい		0	0	calorimeter
+熱傷	ねっしょう		0	0	burn
+熱源	ねつげん		1	0	heat source
+熱感	ねつかん		0	0	feverish
+熱誠	ねっせい		0	0	earnestness
+熱雷	ねつらい		0	0	heat thunderstorm
+熱電対	ねつでんつい		0	0	thermocouple
+熱演	ねつえん		1	0	enthusiastic performance
+熱器具	ねつきぐ		0	0	heater
+熱賛	ねっさん		0	0	ardent praise
+熱闘	ねっとう		1	0	fierce fighting
+熱願	ねつがん		0	0	ardent desire
+業苦	ごうく		0	0	karmic suffering
+短小	たんしょう		0	0	short and small
+短毛	たんもう		0	0	short hair
+短毛種	たんもうしゅ		0	0	short-haired
+短文	たんぶん		1	0	short sentence|short piece of writing (e.g. passage, article, composition)
+短水路	たんすいろ		0	0	short course (swimming)
+短日	たんじつ		0	0	short time
+短日月	たんじつげつ		0	0	short period of time
+短日植物	たんじつしょくぶつ		0	0	short-day plants
+短打	たんだ		0	0	chopping|base hit; one-base hit; single
+短句	たんく		0	0	short phrase
+短兵急	たんぺいきゅう		0	0	impetuousness
+短見	たんけん		0	0	narrow view
+短足	たんそく		0	0	short-legged
+短夜;短か夜	みじかよ;たんや=短夜		0	0	short summer night
+短音	たんおん		0	0	short sound
+短音階	たんおんかい		0	0	minor scale
+短時日	たんじじつ		0	0	short period of time
+短期手形	たんきてがた		0	0	short-term bill
+短期貸付	たんきかしつけ		0	0	short-term loan
+短評	たんぴょう		0	0	brief comment or criticism
+短軸	たんじく		0	0	minor axis
+短距離離着陸機	たんきょりりちゃくりくき		0	0	plane able to make short takeoffs and landings
+短靴	たんぐつ		0	0	(low) shoes
+短資	たんし		0	0	short-term loan
+短髪	たんぱつ		0	0	short hair
+短慮	たんりょ		0	0	imprudence; quick temper
+短編映画	たんぺんえいが		0	0	short film
+短躯	たんく		0	0	short stature
+猫の子一匹いない;猫の子一匹居ない	ねこのこいっぴきいない	i	0	0	completely deserted
+猫の手も借りたい	ねこのてもかりたい	i	0	0	extremely busy; wanting even the help of a cat
+猫可愛がり	ねこかわいがり		0	0	(endlessly) doting (on someone); (constantly) petting (somebody) as if they were a pet
+猫の目	ねこのめ		0	0	(something) fickle; (something) very changeable
+猫車	ねこぐるま		0	0	wheelbarrow
+猫足;猫脚	ねこあし		0	0	cabriole leg (of a table, chair, etc.)|stealthy footsteps; walking silently
+猫板	ねこいた		0	0	fireside board
+猫柳	ねこやなぎ;ネコヤナギ		0	1	rosegold pussy willow (Salix gracilistyla)
+猫の額	ねこのひたい		0	0	tiny area; tiny surface; cat's forehead
+拭き込む	ふきこむ	5	0	0	to wipe thoroughly; to polish
+拭き消す	ふきけす	5	0	0	to wipe out; to erase
+練り直す;練りなおす;練直す	ねりなおす	5	1	0	to knead again|to rework; to revise; to polish
+練り固める	ねりかためる	1	0	0	to harden by kneading
+祭り上げる;祭上げる	まつりあげる	1	0	0	to set up (in high position); to kick upstairs|to hold sacred; to worship
+祭り込む	まつりこむ	5	0	0	to place an obnoxious person in an out-of-the-way post to be rid of him or her
+寝入る;寝いる	ねいる	5	0	0	to fall asleep
+寝忘れる	ねわすれる	1	0	0	to oversleep
+寝違える	ねちがえる	1	0	0	to get a crick in one's neck (while sleeping)
+ねじ向ける;捩じ向ける;捻じ向ける;捩向ける;捻向ける	ねじむける	1	0	0	to twist
+粘りつく;粘り着く;粘り付く	ねばりつく	5	0	0	to adhere to; to stick to; to cling to
+猫要らず	ねこいらず		0	0	rat poison
+諭し	さとし		1	0	guidance; admonition
+短期間	たんきかん		5	0	short term; short time
+賭する	とする	s	0	0	to stake; to risk; to bet; to wager
+業師	わざし		1	0	tricky wrestler; shrewd fellow
+鋭兵	えいへい		0	0	picked troops
+鋭を挫く	えいをくじく	5	0	0	to break the brunt
+鋭	えい		0	0	sharpness|sharp weapon; blade|fine soldier
+六十四卦	ろくじゅうしけ		0	0	the 64 hexagrams (of the Book of Changes)
+賭け碁	かけご		0	0	playing go for stakes
+旭日章	きょくじつしょう		0	0	Orders of the Rising Sun
+廓;郭;曲輪	くるわ;かく=廓,郭		0	0	district; quarter|enclosure; area enclosed by earthwork|red-light district|wide and empty
+業が深い	ごうがふかい	i	0	0	past redemption; sinful
+業を煮やす;業をにやす	ごうをにやす	5	0	0	to lose one's temper; to lose patience; to have enough; to be exasperated
+蕭条	しょうじょう		0	0	dreary; bleak; lonely
+短筒	たんづつ		0	0	pistol; revolver
+短路	たんろ		0	0	short circuit
+短を補う	たんをおぎなう	5	0	0	to remedy one's defects
+臭い消し	においけし		0	0	deodorant
+寝掛け	ねがけ		0	0	half-asleep
+根がつく;根が付く	ねがつく	5	0	0	to take root; to strike root
+ネコ属;猫族	ネコぞく=ネコ属;ねこぞく=猫族		0	0	Felis; genus containing the domestic cat
+根付く;根づく	ねづく	5	1	0	to take root; to strike
+熱しやすい;熱し易い	ねっしやすい	i	0	0	excitable
+熱延	ねつえん		1	0	hot rolling
+熱原子核	ねつげんしかく		0	0	thermal nucleus
+熱を上げる	ねつをあげる	1	0	0	to become enthusiastic; to have a crush (on); to lose one's head (to)
+熱を伝える	ねつをつたえる	1	0	0	to conduct heat
+子の時	ねのとき		0	0	midnight
+眠りから覚める	ねむりからさめる	1	0	0	to awake from one's sleep
+寝る時間	ねるじかん		0	0	bedtime
+根を下ろす	ねをおろす	5	0	0	to take root
+根を生じる	ねをしょうじる	1	0	0	to take root; to put forth roots
+念五日	ねんごにち		0	0	25th of the month|25 days
+懇ろになる	ねんごろになる	5	0	1	to become intimate with (e.g. a woman); to become acquainted
+燃焼炉	ねんしょうろ		0	0	combustion furnace
+稔実不良	ねんじつふりょう		0	0	poor crop (of rice)
+粘着性	ねんちゃくせい		0	0	adhesion; stickiness; viscosity
+年に一度	ねんにいちど		0	0	once a year
+念仏を唱える	ねんぶつをとなえる	1	0	0	to chant (repeat) the name of Buddha
+年末まで;年末迄	ねんまつまで		0	0	before the end of this year
+年齢順	ねんれいじゅん		0	0	by priority of age
+念を入れる	ねんをいれる	1	0	0	to take great care (in doing); to pay attention; to be careful
+念を押す	ねんをおす	5	0	0	to remind (someone of something); to call attention to; to make sure of; to emphasize
+班員	はんいん		1	0	member of a group
+班次	はんじ		0	0	ranking; precedence
+短すぎる;短過ぎる	みじかすぎる	1	0	0	to be too short
+六識	ろくしき		0	0	six consciousnesses (i.e. functions of the six sense organs: seeing, hearing, smelling, tasting, touching, and reasoning)
+六段の調べ	ろくだんのしらべ		0	0	rokudan (name of a koto composition)
+六道	ろくどう		0	0	the six realms (Deva realm, Asura realm, Human realm, Animal realm, Hungry Ghost realm, Naraka realm)
+捩じり	ねじり		0	0	torsion; apply torque
+杭周面摩擦力	くいしゅうめんまさつりょく		0	0	pile shaft friction
+	ネチズン		0	0	netizen; Net citizen
+業務上過失	ぎょうむじょうかしつ		0	0	(professional) negligence
+業務妨害	ぎょうむぼうがい		0	0	obstruction of business; interference with business; interference with somebody's duties
+根太板	ねだいた		0	0	floorboard
+短期決戦	たんきけっせん		0	0	decisive battle of brief duration
+短期集中講座	たんきしゅうちゅうこうざ		0	0	short, intensive course; crash course
+短大生	たんだいせい		0	0	junior college student
+短波受信機	たんぱじゅしんき		0	0	short-wave receiver
+短波放送	たんぱほうそう		0	0	short-wave broadcasting
+短編集	たんぺんしゅう		0	0	collection of short stories; collected short stories
+賭博場	とばくじょう		0	0	gambling house; gaming room; gambling den
+熱雲	ねつうん		0	0	glowing cloud
+熱交換器	ねつこうかんき		0	0	heat exchanger
+熱帯植物	ねったいしょくぶつ		0	0	tropical plant
+熱伝導率	ねつでんどうりつ		0	0	thermal conductivity
+年金制度	ねんきんせいど		0	0	pension system (scheme)
+年次総会	ねんじそうかい		0	0	annual general meeting; AGM
+年代物	ねんだいもの		0	0	antique; vintage item
+年齢制限	ねんれいせいげん		0	0	age limit; age limits
+燃料費	ねんりょうひ		0	0	fuel expenses; cost of fuel
+臭化	しゅうか		0	0	bromination
+短め;短目;短かめ;短か目	みじかめ		4	0	shortish; rather short; somewhat short
+年休	ねんきゅう		1	0	yearly paid vacation (holiday)
+年商	ねんしょう		4	0	yearly (annual) turnover
+	ネガディブリスト		0	0	import restriction list
+ネオン管	ネオンかん		0	0	neon tube
+旭蟹	あさひがに;アサヒガニ		0	1	red frog crab (Ranina ranina)
+鋭角三角形	えいかくさんかくけい;えいかくさんかっけい		0	0	acute triangle
+鋭先形	えいせんけい		0	0	acuminate (i.e. sharp shape of leaf); apiculate
+短母音	たんぼいん		0	0	short vowel
+	ネオファシズム		0	0	neo-fascism
+	ネットビジネス;ネット・ビジネス		0	0	Internet business
+業界標準	ぎょうかいひょうじゅん		0	0	industry-wide standard
+業績下方修正	ぎょうせきかほうしゅうせい		0	0	profit warning
+業績見通し	ぎょうせきみとおし		0	0	earnings estimates (forecast, outlook, projection)
+業績賞与	ぎょうせきしょうよ		0	0	performance bonus
+業績予想	ぎょうせきよそう		0	0	earnings forecast (outlook, projection)
+業務の外部委託	ぎょうむのがいぶいたく		0	0	outsourcing
+業務改善命令	ぎょうむかいぜんめいれい		0	0	business improvement order
+業務上過失致死	ぎょうむじょうかしつちし		0	0	professional negligence resulting in death
+短期ローン	たんきローン		0	0	short-term loan
+短期国債	たんきこくさい		0	0	treasury bill; TB
+熱疲労	ねつひろう		0	0	thermal fatigue (e.g. in structures)|heat exhaustion
+燃費基準	ねんぴきじゅん		0	0	fuel economy standards
+燃料電池	ねんりょうでんち		0	0	fuel cell
+六尺棒	ろくしゃくぼう		0	0	wooden pole (often oak), 6 shaku long|shoulder pole
+短パン	たんパン		1	0	shorts; short pants
+拭い取る;ぬぐい取る	ぬぐいとる	5	0	0	to wipe off; to wipe out; to expunge
+捩花;ねじ花	ねじばな;ネジバナ		0	1	Chinese spiranthis (Spiranthes sinensis var. amoena)
+捏巴爾	ネパール		0	1	Nepal
+塒;寝ぐら	ねぐら		0	1	roost; nest|pad; crib; one's home; sleeping place
+	ねんね;おねんね;ねんねん;ねんねえ;ネンネ		0	0	going bye-byes; going beddy-byes; sleeping|baby|childish person (esp. a young woman)
+根こそぎ;根刮ぎ	ねこそぎ		0	0	root and branch; thoroughly; by the roots; completely
+寝耳	ねみみ		0	0	something heard while sleeping
+寝耳に水	ねみみにみず		0	0	bolt from the blue; great surprise
+寝転がる	ねころがる	5	0	0	to lie down; to throw oneself down
+熱っぽい	ねつっぽい	i	0	0	feverish|enthusiastic
+年度末	ねんどまつ		0	0	end of the fiscal year; end of the school year
+粘り抜く	ねばりぬく	5	0	0	to stick it out; to see it to the end
+熱発生	ねっぱつせい		0	0	calorification; thermogenesis
+	ネグる	5	0	0	to neglect
+業とする	ぎょうとする	s	0	0	to work as; to pursue as a vocation
+根岸流	ねぎしりゅう		0	0	conservative calligraphy style used to write rankings
+猫騙し	ねこだまし		0	0	slapping hands in front of the opponent's face to confuse him
+	ネタバレ;ネタばれ;ねたばれ		0	0	spoiler; revealing important plot points of a story; spoiling a story
+念動	ねんどう		0	0	telekinesis; psychokinesis
+寝たきり;寝た切り	ねたきり		0	0	bedridden; confined to bed
+粘液便	ねんえきべん		0	0	mucous feces; mucous stool
+業況判断指数	ぎょうきょうはんだんしすう		0	0	diffusion index; DI; business sentiment index
+業況	ぎょうきょう		0	0	condition of industry, enterprise, etc.
+	ね;ねー;ねえ;ねぇ		3	0	right?; don't you think|hey; come on; listen
+短慮軽率	たんりょけいそつ		0	0	impulsive and imprudent; rash and unthinking
+念仏三昧	ねんぶつざんまい		0	0	being deep in prayer; praying devoutly to Amida Buddha
+拈華微笑	ねんげみしょう		0	0	heart-to-heart communication; thought transference; holding a flower and subtly smiling
+賭け屋	かけや		0	0	bookmaker; taker of bets; ringman; bookie
+業務用	ぎょうむよう		0	0	business use; business purposes
+	ネブルズ		0	0	Kurdish New Year (Newroz)
+業務課長	ぎょうむかちょう		0	0	head of business department
+杭打設	くいうちせつ		0	0	pile-driving
+賭博師	とばくし		0	0	gambler; gamester
+臭気芬々;臭気芬芬	しゅうきふんぷん		0	0	giving off a foul odor; the air being heavy with an offensive smell
+六波羅蜜	ろくはらみつ;ろっぱらみつ		0	0	the six virtues (perfections) a Buddha elect practices to attain supreme enlightenment
+祭政分離	さいせいぶんり		0	0	separation of church and state; separation of religious ritual and government administration
+僭上越権	せんじょうえっけん		0	0	exceeding (overstepping) one's powers (competence, authority); abuse of one's legal authority; acting ultra vires
+短慮性急	たんりょせいきゅう		0	0	short-tempered and impatient
+熱血教師	ねっけつきょうし		0	0	enthusiastic schoolteacher; passionate teacher
+捏造記事	ねつぞうきじ		0	0	fabricated story; cooked up (news) report
+念願成就	ねんがんじょうじゅ		0	0	attainment of one's most cherished desire; one's earnest prayer being answered
+年少気鋭	ねんしょうきえい		0	0	being young and spirited; being young and full of go
+念仏往生	ねんぶつおうじょう		0	0	passing away peacefully to be reborn in Paradise through invocation of Amitabha
+年末年始	ねんまつねんし		0	0	New Year's holiday; period encompassing the close of the old year and the start of the New Year
+六韜三略	りくとうさんりゃく		0	0	two books on the art of war in ancient China; the secrets (essence) of the art of war; secrets of successful life; precepts for living
+六親眷属	ろくしんけんぞく		0	0	all of one's relatives by blood and by marriage; one's kith and kin
+六道輪廻	ろくどうりんね		0	0	endless circle of transmigration in the six posthumous worlds
+六分	ろっぷん		0	0	six minutes
+	ネオコンサバティブ		0	0	neo-conservative
+	ネオコン		0	0	neocon
+祭官	さいかん		0	0	official who arranges festival and rites
+根鉢	ねばち		0	0	root clump
+	ネットオークション;ネット・オークション		0	0	net auction; Internet auction; online auction; web auction
+楓;槭樹;蛙手;鶏冠木	かえで=楓,槭樹;かえるで=楓,蛙手,鶏冠木;カエデ		0	0	maple (tree) (Acer spp.)
+	ねちっこい;ねちこい	i	0	0	persistent; obstinate; stubborn; pigheaded
+六号記事	ろくごうきじ		0	0	(space) filler; fill-in (in magazines, newspapers, etc.)
+猫又;猫また;猫股	ねこまた		0	0	mythical two-tailed monster cat
+熱陰極	ねついんきょく		0	0	hot cathode
+音をあげる;音を上げる	ねをあげる	1	0	0	to give up; to admit defeat; to throw in the towel
+ネアンデルタール人	ネアンデルタールじん		0	0	Neanderthal man
+	ネグロイド;ニグロイド		0	0	Negroid; black race
+短角牛	たんかくぎゅう		0	0	shorthorn; short-horned cattle
+旭日旗	きょくじつき		0	0	Rising Sun flag; naval ensign of Japan
+熱外中性子	ねつがいちゅうせいし		0	0	epithermal neutron
+練りからし;練りがらし;練り辛子;練り辛し;煉り辛子;煉り芥子	ねりからし=練りからし,練り辛子,練り辛し,煉り辛子,煉り芥子;ねりがらし=練りがらし,練り辛子,練り辛し,煉り辛子,煉り芥子		0	0	mustard paste; English mustard
+六月病	ろくがつびょう		0	0	blues experienced by workplace recruits shortly after beginning work
+年	ねん		3	0	year|counter for years (e.g. of an era), grades (e.g. school)|period of an apprentice's contract (usu. ten years)
+短周期	たんしゅうき		0	0	short cycle; short period
+葱鮪	ねぎま		0	1	dishes based on spring onions and tuna
+値付け	ねづけ		0	0	pricing; (price) positioning
+業務上横領	ぎょうむじょうおうりょう		0	0	corporate embezzlement
+	ニグロ;ネグロ		0	0	negro
+熱中症	ねっちゅうしょう		0	0	heatstroke
+年払い	ねんばらい		0	0	yearly payment; annual payment
+蕭索	しょうさく		0	0	lonely
+	ネトゲ;ネトゲー		0	0	online game
+	ネットゲーム;ネット・ゲーム		0	0	online game
+ねぶた祭り;ねぶた祭	ねぶたまつり		0	0	Nebuta Festival (in Aomori, August 2-7)
+佞武多	ねぶた		0	1	Nebuta; nighttime festival in Tōhoku (esp. Aomori)
+詭弁を弄する	きべんをろうする	s	0	0	to use sophistry
+短期計画	たんきけいかく		0	0	short-term plan; short-run project
+値引率	ねびきりつ		0	0	discount rate
+猫も杓子も;猫もしゃくしも	ねこもしゃくしも		0	0	every Tom, Dick and Harry; any one or thing; even a cat and a ladle
+業務課	ぎょうむか		0	0	general affairs section (e.g. in a company); operations division
+業務部	ぎょうむぶ		0	0	general affairs department (e.g. in a company); operations department
+業務上	ぎょうむじょう		0	0	job-related; in the course of one's work
+ネ釜	ネかま;ネカマ		0	1	male who pretends to be female online; Guy In Real Life; GIRL
+熱帯雨林	ねったいうりん		0	0	tropical forest; tropical rainforest
+年少客気	ねんしょうかっき		0	0	youthful ardor; rash impulse of an inexperienced youth
+業革	ぎょうかく		0	0	business restructuring; business reformation; business revolution
+香母酢;臭橙	かぼす;カボス		0	1	kabosu (type of citrus fruit) (Citrus sphaerocarpa)
+	ネイチャー;ネーチャー		3	0	nature
+	ネイル;ネール		3	0	nail; fingernail
+	ネイルアート;ネイル・アート		0	0	nail art; fashion nails
+練香;練り香;煉香;煉り香	ねりこう		0	0	(incense) pastille; round cake of incense, esp. used in incense ceremony
+	ねぎだく;ネギだく		0	0	containing more onions or leeks than usual (of gyudon, etc.)
+寝首をかく;寝首を掻く	ねくびをかく	5	0	0	to cut off the head of a sleeping person; to assassinate someone while they sleep|to catch someone off their guard by setting traps
+年貢の納め時	ねんぐのおさめどき		0	0	time to pay the piper; time to pay the land tax (in kind)
+熱狂的	ねっきょうてき		0	0	wildly enthusiastic; crazy (about something)
+	ネズミーランド		0	0	Disneyland
+諭吉	ゆきち;ユキチ		0	0	10,000 yen note
+年型	ねんがた		0	0	(some year's) model
+寝相がいい;寝相が好い	ねぞうがいい	i	0	0	sleeping without turning over
+寝相が悪い	ねぞうがわるい	i	0	0	tossing and turning while asleep
+	ネットカフェ;ネット・カフェ		0	0	Internet cafe; net cafe
+	ネカフェ		0	0	Internet cafe; net cafe
+年暮れ	ねんくれ		0	0	year end
+寝覚めが悪い	ねざめがわるい		0	0	to have an uneasy conscience
+捩じり鉢巻きで;ねじり鉢巻きで	ねじりはちまきで		0	0	as hard as one can; with one's whole heart
+	ネゲット		0	0	getting into a physical relationship with an online acquaintance
+年齢相応	ねんれいそうおう		0	0	(appropriate for) one's age
+	ネービーブルー;ネービー・ブルー;ネイヴィーブルー;ネイヴィー・ブルー;ネービブルー;ネービ・ブルー;ネイヴィブルー;ネイヴィ・ブルー		0	0	navy blue
+諭旨免職	ゆしめんしょく		0	0	resignation under instruction
+業績不振	ぎょうせきふしん		0	0	poor business performance; economic slump
+熱水	ねっすい		0	0	hot water or liquid (especially that below the surface of the earth)
+短期記憶	たんききおく		0	0	short-term memory
+根を張る	ねをはる	5	0	0	to spread one's roots (of a tree, etc.); to take root (of an ideology, etc.)
+眠り姫	ねむりひめ		0	0	Sleeping Beauty (fairy tale)
+業績主義	ぎょうせきしゅぎ		0	0	meritocracy; performance-based system; achievement-based system
+６００;六百;６百;六〇〇	ろっぴゃく		0	0	600; six hundred
+熱帯雨林気候	ねったいうりんきこう		0	0	tropical rain forest climate
+熱帯モンスーン気候	ねったいモンスーンきこう		0	0	tropical monsoon climate
+練り返す	ねりかえす	5	0	0	to knead again; to remix
+粘着テープ	ねんちゃくテープ		0	0	adhesive tape; sticky tape
+年齢差別	ねんれいさべつ		0	0	age discrimination; agism
+六つ切り	むつぎり		0	0	dividing something into six pieces; something divided into six pieces
+六国史	りっこくし		0	0	Rikkokushi; the six ancient Japanese historical collections compiled between the Nara and Heian periods
+六体	りくたい;ろくたい		0	0	the six historical styles of writing kanji: large seal, small seal, clerical, triangular-swept clerical, running, and cursive
+	ネイティブアメリカン;ネーティブアメリカン;ネイティブ・アメリカン;ネーティブ・アメリカン		0	0	Native American
+粘着ゴム	ねんちゃくゴム		0	0	adhesive gum; adhesive putty; blutack; blu-tack
+業務執行	ぎょうむしっこう		0	0	management (of corporate affairs); business execution; administration of business matters
+業	ぎょう		5	0	work; business; company; agency|study
+熱分解	ねつぶんかい		0	0	pyrolysis; thermolysis; thermal decomposition; thermal cracking
+熱帯多雨林	ねったいたうりん		0	0	tropical wet forest; tropical rain forest
+業務支援委託契約書	ぎょうむしえんいたくけいやくしょ		0	0	support services agreement contract
+業務委託個別契約書	ぎょうむいたくこべつけいやくしょ		0	0	individual outsourcing agreement
+舐り箸;ねぶり箸	ねぶりばし		0	0	licking one's chopsticks (a breach of etiquette)
+寝坊助	ねぼすけ		0	0	person who oversleeps; sleepyhead
+	ネイリスト		0	0	nail technician; manicurist
+根喰葉虫	ねくいはむし;ネクイハムシ		0	1	leaf beetle (of subfamily Donaciinae)
+猫鮫	ねこざめ;ネコザメ		0	1	bullhead shark (esp. the Japanese bullhead shark, Heterodontus japonicus)
+鼠鮫	ねずみざめ;ネズミザメ		0	1	salmon shark (species of North Pacific mackerel shark, Lamna ditropis)
+熱塩循環	ねつえんじゅんかん		0	0	thermohaline circulation
+臭化水素	しゅうかすいそ		0	0	hydrogen bromide (HBr)
+ネプツニウム系列	ネプツニウムけいれつ		0	0	neptunium series
+熱力学の法則	ねつりきがくのほうそく		0	0	law of thermodynamics; laws of thermodynamics
+熱力学の第一法則;熱力学の第１法則	ねつりきがくのだいいちほうそく		0	0	first law of thermodynamics
+熱力学の第二法則;熱力学の第２法則	ねつりきがくのだいにほうそく		0	0	second law of thermodynamics
+熱力学の第三法則;熱力学の第３法則	ねつりきがくのだいさんほうそく		0	0	third law of thermodynamics
+熱力学の第０法則;熱力学の第零法則	ねつりきがくのだいゼロほうそく		0	0	zeroth law of thermodynamics
+猫額	びょうがく;ねこびたい		0	0	(as small as a) cat's forehead
+六価クロム	ろっかクロム		0	0	hexavalent chromium
+臭化カリウム	しゅうかカリウム		0	0	potassium bromide (KBr)
+	ネオダーウィニズム		0	0	neo-Darwinism
+子の日	ねのひ;ねのび		0	0	day of the Rat (esp. the first day of the Rat in the New Year)
+子の日の遊び	ねのひのあそび		0	0	ne-no-hi-no-asobi; collecting herbs and pulling out young pine trees by the roots (annual event held on the first day of the Rat of the New Year)
+子の日の松	ねのひのまつ		0	0	pine shoot pulled out during ne-no-hi-no-asobi
+願わくば;希わくば	ねがわくば		0	0	I pray; I wish
+六輝	ろっき		0	0	Japanese calendar's six labels, indicating how auspicious each day is
+籠の鳥;篭の鳥;かごの鳥	かごのとり		0	0	caged bird|person whose freedom has been restricted (esp. a prostitute, mistress, concubine, etc.)
+根から	ねから		0	0	since the beginning; natural-born (salesman, etc.)|absolutely (not); (not) at all
+葭切;葦切;葦雀	よしきり;ヨシキリ		0	1	reed warbler (esp. the great reed warbler, but also the black-browed reed warbler)
+姉ちゃん	ねえちゃん		0	0	(one's) older sister; (one's) elder sister|girl
+六角柱	ろっかくちゅう		0	0	hexagonal prism
+	ねっとり		0	0	viscously; stickily
+粘菌	ねんきん		0	0	myxomycete; slime mold
+臭鼠	においねずみ;ニオイネズミ		0	1	muskrat (Ondatra zibethicus)
+根深	ねぶか		0	0	Welsh onion (species of scallion, Allium fistulosum)
+熱的死	ねつてきし		0	0	heat death (i.e. of the universe)
+狭鼻猿類	きょうびえんるい		0	0	catarrhine (primate of infraorder Catarrhini having nostrils that are close together, esp. the Old World monkeys of family Cercopithecidae)
+閨;寝屋	ねや		0	0	bedroom (esp. one used by a married couple); sleeping quarters|inner room; room at the back of the house
+	ネバギバ		0	0	Never give up!
+寝返りを打つ	ねがえりをうつ	5	0	0	to turn over (in one's sleep); to toss and turn (in bed)|to change sides; to double-cross; to betray
+粘土鉱物	ねんどこうぶつ		0	0	clay mineral
+ネヘミヤ記	ネヘミヤき		0	0	Nehemiah (book of the Bible)
+粘液水腫	ねんえきすいしゅ		0	0	myxedema; myxoedema
+六放海綿	ろっぽうかいめん		0	0	hexactinellid sponge; glass sponge (any sponge of class Hexactinellida)
+	ネッシー		0	0	Nessie (i.e. the Loch Ness monster)
+	ねばなるまい;なければなるまい		0	0	ought to (verb); should (verb)
+	ネクタリン		0	0	nectarine
+六観音	ろくかんのん;ろっかんのん		0	0	the Six Forms of Avalokitesvara (one for each of the six realms)
+六地蔵	ろくじぞう		0	0	the Six Ksitigarbhas (one for each of the six realms)
+六道銭	ろくどうせん		0	0	six coins placed in a casket (said to be to pay the fare to cross the River Sanzu)
+臭	しゅう		0	0	-smell; stinking of|smacking of; hinting of
+ネストリウス派	ネストリウスは		0	0	Nestorian sect (of Christianity)
+燃素	ねんそ		0	0	phlogiston
+	ネグリト;ネグリート;ニグリト		0	0	Negrito
+	ネグリロ;ニグリロ		0	0	Negrillo
+練り粉	ねりこ		0	0	dough
+猫ひっかき病	ねこひっかきびょう		0	0	cat scratch fever
+念話	ねんわ		0	0	telepathic communication
+寝言は寝てから言え	ねごとはねてからいえ		0	0	don't talk nonsense; sleep talk after you go to sleep
+澎湃;彭湃;滂湃	ほうはい		0	0	as the sound of surging water|vigorous; surging; welling
+	ネチケット		0	0	netiquette
+ネ申	かみ		0	0	incredible; fantastic; amazing
+	ネル		0	0	flannel
+六種	ろくしゅ		0	0	six kinds
+六義	りくぎ;ろくぎ		0	0	six forms of the Shi Jing (genre: folk song, festal song, hymn; style: narrative, explicit comparison, implicit comparison)|six forms of waka (allegorical, enumerative, metaphorical, allusive, plain, congratulatory)|six principles of calligraphy|six classes of kanji characters
+ねじり秤;捩り秤	ねじりばかり		0	0	torsion balance
+ねじれ秤;捩れ秤	ねじればかり		0	0	torsion balance
+猫蚤	ねこのみ;ネコノミ		0	1	cat flea (Ctenocephalides felis)
+たま蜂;癭蜂	たまばち;タマバチ		0	1	gall wasp (any insect of family Cynipidae)
+熱エネルギー	ねつエネルギー		0	0	thermal energy; heat energy
+仞;仭	じん		0	0	ren (ancient Chinese measure of height, depth, etc.; between 1-3 meters)
+旭日大綬章	きょくじつだいじゅしょう		0	0	Grand Cordon of the Order of the Rising Sun
+旭日重光章	きょくじつじゅうこうしょう		0	0	Order of the Rising Sun, Gold and Silver Star
+旭日中綬章	きょくじつちゅうじゅしょう		0	0	Order of the Rising Sun, Gold Rays with Neck Ribbon
+旭日小綬章	きょくじつしょうじゅしょう		0	0	Order of the Sacred Treasure, Gold Rays with Rosette
+ねじれ国会;捩れ国会	ねじれこっかい		0	0	houses of the Diet being controlled by different parties; twisted parliament
+	ネットサーフィン;ネット・サーフィン		0	0	net surfing
+燃料電池車	ねんりょうでんちしゃ		0	0	fuel-cell car; fuel-cell vehicle
+業の深い	ぎょうのふかい	i	0	0	sinful
+寝覚めの悪い	ねざめのわるい	i	0	0	of uneasy conscience
+六調子	ろくちょうし		0	0	six main gagaku modes (equivalent to A Dorian, B Dorian, E Dorian, D Mixolydian, E Mixolydian and G Mixolydian)
+たま蠅;たま蝿;癭蠅;癭蝿	たまばえ;タマバエ		0	1	gall midge (any insect of family Cecidomyiidae)
+熱圏	ねつけん		0	0	thermosphere
+臭化メチル	しゅうかメチル		0	0	methyl bromide
+	ネオプレン		0	0	neoprene
+水無月祓;六月祓	みなづきばらえ		0	0	summer purification rites (held at shrines on the last day of the 6th lunar month)
+六朝	りくちょう;ろくちょう		0	0	Six Dynasties (of China: Eastern Wu, Eastern Jin, Song, Qi, Liang, Chen)|calligraphic style of the Six Dynasties period
+眠りにつく;眠りに付く;眠りに就く;眠りに着く	ねむりにつく	5	0	0	to fall asleep
+眠りに落ちる	ねむりにおちる	1	0	0	to fall asleep
+臭木	くさぎ;クサギ		0	1	harlequin glorybower (species of flowering plant, Clerodendrum trichotomum)
+禰宜;祢宜	ねぎ		0	0	senior priest (of a Shinto shrine, below chief priest and deputy chief priest)
+猫じゃらし	ねこじゃらし;ネコジャラシ		0	0	green foxtail (Setaria viridis); green bristlegrass|cat teaser (cat toy); kitty teaser
+猫嫌い	ねこぎらい		0	0	cat hater; dislike of cats
+猫好き	ねこずき		0	0	cat lover; ailurophile; love of cats
+寝つきがいい;寝つきが良い;寝付きがいい;寝付がいい;寝付きが良い;寝つきがよい;寝付きがよい	ねつきがいい=寝つきがいい,寝つきが良い,寝付きがいい,寝付がいい,寝付きが良い;ねつきがよい=寝つきが良い,寝付きが良い,寝つきがよい,寝付きがよい	i	0	0	falling asleep easily; finding it easy to fall asleep
+寝つきが悪い;寝付きが悪い	ねつきがわるい	i	0	0	having difficulty falling asleep; unable to get to sleep
+牢;籠;篭	ろう		0	0	prison; jail; gaol
+年央	ねんおう		0	0	mid-year
+六官	りくかん;りっかん;ろっかん		0	0	six ministries (of Zhou-dynasty China)
+六卿	りくけい;りっけい		0	0	six ministers (of the six Zhou-dynasty Chinese ministries)
+六十六部	ろくじゅうろくぶ		0	0	Buddhist pilgrim (carrying 66 copies of the Lotus Sutra to be left at sites across Japan)
+六部	りくぶ		0	0	Six Ministries (Sui-dynasty to Qing-dynasty China)
+熱が入る	ねつがはいる	5	0	0	to become keen on; to get passionate about
+根笹;千里竹	ねざさ		0	0	dwarf bamboo (varieties that thrive in western Japan)
+祭り寿司;祭り鮓	まつりずし		0	0	popular type of sushi bento, differing by regions; brand of sushi bento
+ネット犯罪	ネットはんざい		0	0	cyber-crime; net crime
+燃料切れ	ねんりょうぎれ		0	0	out of fuel
+熱疲憊	ねつひはい		0	0	heat exhaustion
+熱ばて	ねつばて		0	0	heat exhaustion
+鼠黐	ねずみもち;ねずもち;ネズミモチ		0	1	Japanese privet (Ligustrum japonicum)
+猫義義	ねこぎぎ;ネコギギ		0	1	Pseudobagrus ichikawai (species of catfish)
+杭打ち	くいうち		0	0	pile-driving; piling
+粘弾性	ねんだんせい		0	0	viscoelasticity
+	ねば		0	0	if not ...; unless ...
+姉	ねえ		0	0	older sister
+六国	りっこく;ろっこく;りくこく		0	0	the Six Kingdoms (of China's Warring States period: Qi, Chu, Yan, Han, Wei and Zhao)|the six tree-derived incense varieties used in kōdō ceremonies
+遭難船	そうなんせん		0	0	wrecked ship; ship in distress
+六大	ろくだい		0	0	the six elements (earth, water, fire, wind, void, and consciousness)
+猫をかぶる;猫を被る	ねこをかぶる	5	0	0	to feign friendliness; to play the hypocrite
+	ネーデルラント;ネーデルランド;ネザーランド		0	0	Netherlands
+	ネーティブファイルフォーマット;ネーティブ・ファイル・フォーマット		0	0	native file format
+	ネームサービス;ネーム・サービス		0	0	name service
+	ネームドパイプ		0	0	named pipe
+	ネイグウェア		0	0	nagware
+	ネイティブコンパイラ;ネイティブ・コンパイラ		0	0	native compiler
+	ネイティブサポート;ネイティブ・サポート		0	0	native support
+	ネイティブフォーマット;ネイティブ・フォーマット		0	0	native format
+	ネイティブモード;ネイティブ・モード		0	0	native mode
+ネイティブ対応	ネイティブたいおう		0	0	native support
+ネガティブ表示	ネガティブひょうじ		0	0	negative expression
+	ネクスジェン		0	0	NexGen
+	ネクストステップ		0	0	NeXTSTEP
+	ネゲート		0	0	negate
+	ネゴシエート		0	0	negotiation
+	ネットアクセス;ネット・アクセス		0	0	net access
+	ネットウェア		0	0	NetWare
+	ネットエイト		0	0	Net8
+	ネットオーエルティピー		0	0	NetOLTP
+	ネットゴット		0	0	net.got
+	ネットサーファ		0	0	net surfer
+	ネットシチズン		0	0	net.citizen
+	ネットスケープ		0	0	Netscape
+	ネットスケープコミュニケータ;ネットスケープ・コミュニケータ		0	0	Netscape Communicator
+	ネットスケープナビゲータ;ネットスケープ・ナビゲータ		0	0	Netscape Navigator
+	ネットツーフォン		0	0	Net2Phone
+	ネットニュース;ネット・ニュース		0	0	net news; network news; Usenet
+	ネットバイオス		0	0	NetBIOS
+	ネットビーエスディー		0	0	NetBSD
+	ネットビューイ		0	0	NetBEUI
+	ネットフォン		0	0	NetPhone
+	ネットユーザー;ネットユーザ;ネット・ユーザー;ネット・ユーザ		0	0	net user; network user; Internet user
+ネットワークＯＳ	ネットワークオーエス		0	0	network operating system; NOS
+	ネットワークアーキテクチャ;ネットワーク・アーキテクチャ		0	0	network architecture
+	ネットワークアクセスポイント;ネットワーク・アクセス・ポイント		0	0	network access point; NAP
+ネットワークアクセス点	ネットワークアクセスてん		0	0	network access point
+	ネットワークアダプタ;ネットワーク・アダプタ		0	0	network adapter
+	ネットワークアドミニストレータ;ネットワーク・アドミニストレータ		0	0	network administrator
+	ネットワークアドレス;ネットワーク・アドレス		0	0	network address
+ネットワークアドレス付与機関	ネットワークアドレスふよきかん		0	0	network addressing authority
+ネットワークアドレス変換	ネットワークアドレスへんかん		0	0	Network Address Translation
+ネットワークアドレス領域	ネットワークアドレスりょういき		0	0	network addressing domain
+	ネットワークインターフェースカード;ネットワークインターフェイスカード;ネットワーク・インターフェース・カード;ネットワーク・インターフェイス・カード		0	0	network interface card; NIC
+	ネットワークインフラ;ネットワーク・インフラ		0	0	network infrastructure
+	ネットワークエレメント;ネットワーク・エレメント		0	0	network element
+	ネットワークエンジニアリング;ネットワーク・エンジニアリング		0	0	network engineering
+	ネットワークオペレーティングシステム;ネットワーク・オペレーティング・システム		0	0	network operating system
+	ネットワークケーブル;ネットワーク・ケーブル		0	0	network cabling
+	ネットワークコントローラ;ネットワーク・コントローラ		0	0	network controller
+	ネットワークコンピュータ;ネットワーク・コンピュータ		0	0	network computer; NC
+	ネットワークサーバモード;ネットワーク・サーバ・モード		0	0	network server mode
+	ネットワークサービスプロバイダ;ネットワーク・サービスプロバイダ		0	0	network service provider; NSP
+ネットワークサービス提供者	ネットワークサービスていきょうしゃ		0	0	network service provider
+	ネットワークトポロジー;ネットワーク・トポロジー		0	0	network topology
+	ネットワークドライブ;ネットワーク・ドライブ		0	0	network drive
+	ネットワークバイトオーダー;ネットワーク・バイト・オーダー		0	0	network byte order
+	ネットワークパケット;ネットワーク・パケット		0	0	network packet
+	ネットワークファイルシステム;ネットワーク・ファイル・システム		0	0	Network File System; NFS
+	ネットワークプリンタ;ネットワーク・プリンタ		0	0	network printer
+	ネットワークプロトコル;ネットワーク・プロトコル		0	0	network protocol
+ネットワークプロトコルアドレス指定情報	ネットワークプロトコルアドレスしていじょうほう		0	0	network protocol address information
+	ネットワークプロトコルアナライザ;ネットワーク・プロトコル・アナライザ		0	0	network protocol analyzer
+	ネットワークマネージャ;ネットワーク・マネージャ		0	0	network manager
+	ネットワークリソース;ネットワーク・リソース		0	0	network resource
+ネットワーク改造	ネットワークかいぞう		0	0	network restructuring
+ネットワーク監視	ネットワークかんし		0	0	network supervision
+ネットワーク管理	ネットワークかんり		0	0	network administration
+ネットワーク管理システム	ネットワークかんりシステム		0	0	network management system
+ネットワーク管理者	ネットワークかんりしゃ		0	0	network administrator
+ネットワーク機器	ネットワークきき		0	0	network device
+ネットワーク計画	ネットワークけいかく		0	0	network planning
+ネットワーク効率	ネットワークこうりつ		0	0	network efficiency
+ネットワーク構成	ネットワークこうせい		0	0	network configuration; network layout
+ネットワーク構造	ネットワークこうぞう		0	0	network structure
+ネットワーク資源	ネットワークしげん		0	0	network resources
+ネットワーク資産	ネットワークしさん		0	0	network resource
+ネットワーク状況	ネットワークじょうきょう		0	0	network conditions
+ネットワーク図	ネットワークず		0	0	network chart
+ネットワーク接続	ネットワークせつぞく		0	0	network connection
+ネットワーク接続形態	ネットワークせつぞくけいたい		0	0	network topology
+ネットワーク全体	ネットワークぜんたい		0	0	entire network
+ネットワーク層	ネットワークそう		0	0	network layer
+ネットワーク統合	ネットワークとうごう		0	0	network integration
+ネットワーク内	ネットワークない		0	0	intranetwork
+ネットワーク名	ネットワークめい		0	0	network name
+	ネットワールドインターロップ		0	0	NETWORLD+INTEROP
+ネット混雑	ネットこんざつ		0	0	Internet congestion; net congestion
+狭帯域	きょうたいいき		0	0	narrowband
+業界規範	ぎょうかいきはん		0	0	industry standard; industry norm
+業界精通者	ぎょうかいせいつうしゃ		0	0	industry expert
+業界標準アーキテクチャ	ぎょうかいひょうじゅんアーキテクチャ		0	0	Industry Standard Architecture; ISA
+業界標準化	ぎょうかいひょうじゅんか		0	0	industry standardization
+業務のカテゴリィ	ぎょうむのカテゴリィ		0	0	functional category
+業務アプリケーション	ぎょうむアプリケーション		0	0	business application; business-oriented software
+業務スケジュール	ぎょうむスケジュール		0	0	task schedule
+業務概要	ぎょうむがいよう		0	0	task overview
+根コンテキスト	ねコンテキスト		0	0	root context
+短縮アドレス呼出し	たんしゅくアドレスよびだし		0	0	abbreviated address calling
+短縮ダイヤル;短縮ダイアル	たんしゅくダイヤル=短縮ダイヤル;たんしゅくダイアル=短縮ダイアル		0	0	speed dialing
+短縮参照区切り子機能	たんしゅくさんしょうくぎりしきのう		0	0	short reference delimiter role
+短縮参照使用宣言	たんしゅくさんしょうしようせんげん		0	0	short reference use declaration
+短縮参照集合	たんしゅくさんしょうしゅうごう		0	0	short reference set
+短縮参照対応表宣言	たんしゅくさんしょうたいおうひょうせんげん		0	0	short reference mapping declaration
+短縮参照列	たんしゅくさんしょうれつ		0	0	short reference (string)
+熱設計電力	ねつせっけいでんりょく		0	0	thermal design power
+熱転写プリンタ	ねつてんしゃプリンタ		0	0	thermal wax transfer printer
+年日付	ねんひづけ		0	0	ordinal date
+年金手帳	ねんきんてちょう		0	0	pension book
+念発火能力	ねんはっかのうりょく		0	0	pyrokinesis
+	ネガティブカラー;ネガティブ・カラー		0	0	negative color; negative colour
+杜松	ねず;ネズ		0	1	temple juniper (Juniperus rigida); needle juniper
+合歓の木;合歓木;夜合樹	ねむのき;ネムノキ		0	1	silk tree (Albizia julibrissin)
+寝ても覚めても;寝てもさめても	ねてもさめても		0	0	waking or sleeping; constantly; at all times; twenty-four hours a day
+ネット調査	ネットちょうさ		0	0	Internet poll
+鼠毛	ねずみげ		0	0	dun (horse coat color)
+会わす;遭わす;会す;遭す	あわす	5	0	0	to make (someone) to meet; to let (someone) meet|to expose to; to subject to
+賭す	とす	5	0	0	to stake; to risk; to bet; to wager
+眠りこける	ねむりこける	1	0	0	to sleep like a log; to sleep deeply
+	ネガフィルム;ネガ・フィルム		0	0	negative film (as opposed to positive or reversal film); negative
+	ネマチック;ネマティック		0	0	nematic
+値下がる	ねさがる	5	0	0	to decline in price; to fall in price
+狭き門より入れ	せまきもんよりいれ		0	0	enter through the narrow gate (for wide is the gate and broad is the road that leads to destruction); enter ye in at the strait gate
+寝る子は育つ	ねるこはそだつ		0	0	sleep brings up a child well; a well-slept child is a well-kept child
+寝るほど楽はなかりけり;寝るほど楽は無かりけり	ねるほどらくはなかりけり		0	0	there is nothing better than sleeping
+短気は損気	たんきはそんき		0	0	haste makes waste; anger and haste hinder good counsel
+猫に鰹節	ねこにかつおぶし		0	0	temptation one can't resist; setting a wolf to mind the sheep; trusting a cat with milk
+念には念を入れる;念には念をいれる	ねんにはねんをいれる	1	0	0	to be extremely cautious; to be as sure as sure can be; to make assurance doubly sure
+六十の手習い	ろくじゅうのてならい		0	0	beginning to learn (something) when one is old; not being too old to learn
+根明;根明か	ねあか;ネアカ		0	1	innate cheerfulness|innately cheerful person; happy-go-lucky person; natural optimist
+六甲颪;六甲おろし	ろっこうおろし		0	0	cold northerly winter wind from the Rokko Mountains
+賭物	とぶつ;のりもの		0	0	bet; stakes
+根本	ねほん		0	0	illustrated kabuki script
+靱性;靭性;じん性	じんせい		0	0	toughness (of a material); tenacity; fracture toughness
+鋭錐石	えいすいせき		0	0	anatase (TiO2); octahedrite
+	ネクトン		0	0	nekton
+業績連動払い	ぎょうせきれんどうはらい		0	0	performance-based pay; achievement-based pay; payment linked to performance
+螺子プロペラ	ねじプロペラ		0	0	screw propeller
+螺子ポンプ	ねじポンプ		0	1	screw pump
+臭細胞	しゅうさいぼう		0	0	olfactory cell
+班田収授法;班田収授の法	はんでんしゅうじゅのほう		0	0	allotment of rice paddies for cultivation during the cultivator's lifetime (ritsuryo system)
+	ネグリチュード		0	0	negritude
+詭弁学派	きべんがくは		0	0	sophist school (of philosophy)
+鼠カンガルー	ねずみカンガルー;ネズミカンガルー		0	1	rat kangaroo (any marsupial of family Potoroidae, incl. bettongs and potoroos)
+寝ゲロ	ねゲロ		0	0	vomiting while asleep; sleep-puking
+寝っ屁	ねっぺ		0	0	farting while asleep
+寝ナラ	ねナラ		0	0	farting while asleep
+	ネオテニー		0	0	neoteny
+ネマティック液晶;ネマチック液晶	ネマティックえきしょう=ネマティック液晶;ネマチックえきしょう=ネマチック液晶		0	0	nematic liquid crystal
+遭遇説	そうぐうせつ		0	0	tidal hypothesis (of the origin of the solar system); near-collision hypothesis
+臭腺	しゅうせん		0	0	scent gland
+粘液腺	ねんえきせん		0	0	mucous gland
+粘膜下層	ねんまくかそう		0	0	submucosa
+猫火鉢	ねこひばち		0	0	clay bed-warmer (cylindrical with holes in the sides, containing a brazier)
+	ネオンテトラ;ネオン・テトラ		0	0	neon tetra (Paracheirodon innesi)
+蛭木;漂木;紅樹	ひるぎ;ヒルギ		0	1	mangrove (of family Rhizophoraceae)
+蛭木騙	ひるぎだまし;ヒルギダマシ		0	1	grey mangrove (Avicennia marina); white mangrove
+六派哲学	ろっぱてつがく		0	0	six schools of classical Indian philosophy
+	ネゲントロピー		0	0	negentropy
+熱帯医学	ねったいいがく		0	0	tropical medicine
+姉や;姐や	ねえや		0	1	young lady (in ref. to a maid, etc.)
+ネロリ油	ネロリゆ		0	0	neroli oil (essential oil made from bitter orange flowers)
+熱電子	ねつでんし		0	0	thermion
+拭い去る;ぬぐい去る	ぬぐいさる	5	0	0	to rub out; to clean off; to clear away; to efface
+捻じ曲がる;ねじ曲がる;捩じ曲がる	ねじまがる	5	0	0	to be twisted; to be wrapped; to be distorted
+鼠坊	ねずっぽ;ネズッポ		0	1	dragonet (any fish of family Callionymidae, esp. Richard's dragonet, Repomucenus richardsonii)
+猫耳	ねこみみ		0	0	cat ears
+	ネビュラ		0	0	nebula
+	ネックポイント;ネック・ポイント		0	0	neck point (in clothing)
+	ネオマーカンティリズム		0	0	neomercantilism
+	ネッティング		0	0	netting
+蛭石	ひるいし		0	0	vermiculite
+臭亀;草亀	くさがめ;クサガメ		0	1	Chinese pond turtle (Chinemys reevesii); Reeves' turtle|stink bug; shield bug
+ネフローゼ症候群	ネフローゼしょうこうぐん		0	0	nephrotic syndrome
+	ネーション		0	0	nation
+	ネーティビズム		0	0	nativism
+	ネブライザー		0	0	nebulizer
+	ネクロポリス		0	0	necropolis
+	ネガティブリスト;ネガティブ・リスト		0	0	negative list
+	ネゴシエーター;ネゴシエータ		0	0	negotiator
+	ネオダダ		0	0	neo dada
+	ネオラマルキズム		0	0	neo-Lamarckism
+	ネオマイシン		0	0	neomycin
+	ネクサス		0	0	nexus
+	ネガティブキャンペーン;ネガティブ・キャンペーン		0	0	negative campaign
+ネズミチフス菌;鼠チフス菌	ネズミチフスきん=ネズミチフス菌;ねずみチフスきん=鼠チフス菌		0	0	Salmonella typhimurium
+涅槃原則	ねはんげんそく		0	0	Nirvana principle
+	ネクローシス		0	0	necrosis
+六方晶系	ろっぽうしょうけい		0	0	hexagonal crystal system
+六フッ化硫黄;六弗化硫黄	ろくフッかいおう=六フッ化硫黄;ろくふっかいおう=六弗化硫黄		0	0	sulfur hexafluoride
+労い;犒い	ねぎらい		0	0	appreciation; thanks; gratitude
+寝れる	ねれる	1	0	0	to be able to sleep
+練れる;煉れる;錬れる	ねれる	1	0	0	to be well-kneaded|to be seasoned; to be experienced; to be mature and well-rounded
+稔性	ねんせい		0	0	fertility (esp. of plants)
+ネコ目	ネコもく		0	0	Carnivora
+ネコ亜目	ネコあもく		0	0	Feliformia (Carnivora suborder including cats)
+眠らせる;睡らせる	ねむらせる	1	0	0	to put to sleep|to kill|to leave unused
+眠らす;睡らす	ねむらす	5	0	0	to put to sleep|to kill
+熱血男児	ねっけつだんじ		0	0	hot-blooded man
+猫っ毛	ねこっけ		0	0	fine, soft hair
+	ネットブック		0	0	netbook (type of small laptop computer)
+熱的低気圧	ねつてきていきあつ		0	0	thermal low; heat low
+燭	しょく		0	0	light; lamp|obsolete unit of luminous intensity (approx. 1.0067 candela)
+鋭形	えいけい		0	0	acute (of the shape of a leaf tip)
+鋭尖形	えいせんけい		0	0	acuminate (of the shape of a leaf tip)
+鋭頭	えいとう		0	0	acute (of the shape of a leaf); acuminate; pointed
+狙い目;ねらい目	ねらいめ		0	0	one's chance; the right time; target; objective
+	ねとねと		0	0	stickily; gooily; syrupily
+業界人	ぎょうかいじん		0	0	person in the business (entertainment, music, film, etc.)
+撚翅	ねじればね;ネジレバネ		0	1	strepsipteran
+葱トロ;葱とろ	ねぎトロ=葱トロ;ねぎとろ=葱とろ;ネギトロ		0	1	tuna minced with Welsh onion leaves (type of sushi topping)
+臭豆腐	しゅうどうふ		0	0	fermented tofu; stinky tofu; smelly tofu
+猫草	ねこくさ;ネコクサ		0	1	cat grass (often Avena sativa); catgrass
+祭壇画	さいだんが		0	0	altarpiece
+年初来高値	ねんしょらいたかね		0	0	yearly high (stocks)
+熱固定	ねつこてい		0	0	heat fixing; heat setting
+念者	ねんしゃ;ねんじゃ		0	0	careful and thorough person|older male in an homosexual relationship
+粘土層	ねんどそう		0	0	layer of clay; clay stratum
+熱帯国	ねったいこく		0	0	tropical country
+根保証	ねほしょう		0	0	basic guarantee; initial guarantee; revolving guarantee; revolving credit agreement
+六箇年;六カ年;六ヵ年;六ヶ年;六か年;六ケ年;６箇年;６カ年;６ヵ年;６ヶ年;６か年;６ケ年	ろっかねん		0	0	sexennial; recurring every six years
+六角穴付き;六角穴付	ろっかくあなつき		0	0	hexagon socket head; Allen socket head
+六角穴付きボルト;六角穴付ボルト	ろっかくあなつきボルト		0	0	hex socket head cap bolt
+六角レンチ	ろっかくレンチ		0	0	hexagonal wrench; Allen key
+猫飯;猫まんま	ねこまんま;ねこめし=猫飯		0	1	dish of rice and miso soup or dried bonito flakes; cat food
+熱損失	ねつそんしつ		0	0	heat loss; thermal loss
+眠鱶;睡鱶	ねむりぶか;ネムリブカ		0	1	whitetip reef shark (Triaenodon obesus, species of Indo-Pacific requiem shark)
+	グレーエンジェルフィッシュ;ネズミヤッコ;グレー・エンジェルフィッシュ		0	0	Gray angelfish (Pomacanthus arcuatus)
+年落ち	ねんおち		0	0	years since produced (of cars)
+ネコザメ科	ネコザメか		0	0	Heterodontidae (family with one genus, Heterodontus, containing 9 living species of bullhead sharks)
+ネコザメ属	ネコザメぞく		0	0	Heterodontus (sole genus of living bullhead sharks in the family Heterodontidae)
+ネズミザメ科	ネズミザメか		0	0	Lamnidae; family of large, fast-swimming sharks known as mackerel sharks or white sharks
+ネズミザメ属	ネズミザメぞく		0	0	Lamna (genus of mackerel sharks or white sharks with two living species in the family Lamnidae)
+ネムリブカ属	ネムリブカぞく		0	0	Triaenodon (genus of requiem shark in the family Carcharhinidae whose sole member is the whitetip reef shark)
+年輪気候学	ねんりんきこうがく		0	0	dendroclimatology; tree-ring climatology
+粘度計	ねんどけい		0	0	viscometer
+粘性率	ねんせいりつ		0	0	viscosity (coefficient); dynamic viscosity (coefficient)
+根石	ねいし		0	0	base-stone; plinth stone; stone that serves as a pedestal for a pillar
+蕭蕭;蕭々	しょうしょう		0	0	drearily; with desolation; with loneliness (esp. the rain and wind)
+葭戸;葦戸	よしど		0	0	reed sliding door
+ねじ式	ねじしき		0	0	screw type; screw-on; threaded
+ねじりゴム編み	ねじりゴムあみ		0	0	twisted rib stitch (knitting)
+六白	ろっぱく		0	0	sixth of nine traditional astrological signs (corresponding to Venus and north-west)
+根来塗り	ねごろぬり		0	0	Negoro lacquerware
+根来	ねごろ		0	0	Negoro lacquerware
+年末賞与	ねんまつしょうよ		0	0	year-end bonus; bonus salary given at the end of the year
+根抜き	ねぬき		0	0	pulling out by the roots; pulling up roots and all|native born; true born
+涅槃経	ねはんぎょう		0	0	Mahayana Mahaparinirvana Sutra; Nirvana Sutra
+寝茣蓙;寝蓙;寝ござ	ねござ		0	0	rush mat for sleeping; sleeping mat
+念晴らし;念晴し	ねんばらし		0	0	clearing one's heart of doubts; reassuring oneself
+念頭に浮かぶ;念頭にうかぶ	ねんとうにうかぶ	5	0	0	to occur to one; to cross one's mind
+根を生やす	ねをはやす	5	0	0	to plant oneself; to settle in|to be well-established (e.g. of a religion in a particular area); to have taken root
+寝刃を合わす	ねたばをあわす	5	0	0	to hone one's blade; to sharpen a sword|to scheme; to plot
+粘土団子	ねんどだんご		0	0	seed ball ("natural farming" technique)
+年平均	ねんへいきん		0	0	annual average; annual mean
+燃燈仏	ねんとうぶつ		0	0	Dīpankara Buddha; Dipankara (the lamp bearer)
+六時;６時	ろくじ		0	0	six o'clock|six periods of a day (morning, midday, afternoon, evening, midnight, late night)
+鼠繻子	ねずみじゅす		0	0	gray satin fabric
+六字大明呪	ろくじだいみょうじゅ		0	0	great six-syllable mantra ("om mani padme hum")
+狭域	きょういき		0	0	narrow; short range; micro
+六神丸	ろくしんがん		0	0	pill made from various animal ingredients (incl. musk, toad venom, cow bezoars, etc.) used as a cardiac stimulant in Chinese medicine
+寝場所	ねばしょ		0	0	place to sleep
+短三度	たんさんど		0	0	minor third
+練り紅;煉り紅;練紅	ねりべに		0	0	muddy colored lipstick or rouge
+年季が入る;年期が入る	ねんきがはいる	5	0	0	to become experienced (after many years of practice)
+燃料噴射	ねんりょうふんしゃ		0	0	fuel injection
+髭ペンギン	ひげペンギン;ヒゲペンギン		0	1	chinstrap penguin (Pygoscelis antarctica)
+寝覚め月;寝覚月	ねざめづき		0	0	ninth lunar month
+六知事	ろくちじ		0	0	six administrators of a Zen temple
+猫娘	ねこむすめ		0	0	catgirl; character who looks, acts, etc. like a cat
+強請り;強請	ねだり		0	1	begging; pestering; pleading; coaxing
+熱の壁	ねつのかべ		0	0	heat barrier
+	ネオトリゴニア		0	0	Neotrigonia (genus of triangular clams)
+ネズミ亜目;鼠亜目	ネズミあもく=ネズミ亜目;ねずみあもく=鼠亜目		0	0	Myomorpha (suborder of rodents)
+六歳臼歯	ろくさいきゅうし		0	0	six-year molar
+粘膜癌	ねんまくがん		0	0	mucosal cancer; mucosal carcinoma
+根株	ねかぶ		0	0	stump
+短距離競走	たんきょりきょうそう		0	0	short-distance race; sprint; dash
+年頭の誓い	ねんとうのちかい		0	0	New Year's resolution
+短距離走	たんきょりそう		0	0	short-distance race; sprint
+髭鷲	ひげわし;ヒゲワシ		0	1	bearded vulture (Gypaetus barbatus); lammergeier
+臭橘	しゅうきつ		0	0	trifoliate orange (Poncirus trifoliata); hardy orange
+念友	ねんゆう		0	0	older male in an homosexual relationship
+念人	ねんにん;ねんじん		0	0	assistant in a duel (e.g. a cockfight, poetry contest, etc.) (Heian period)|older male in an homosexual relationship
+賭弓;賭射	のりゆみ		0	0	prize archery|imperial archery event held annually on the 18th day of the first lunar month (Heian period)
+鼠子	ねずこ;ネズコ		0	1	Japanese arborvitae (Thuja standishii)
+寝た子を起こす	ねたこをおこす	5	0	0	to disturb the water; to wake a sleeping dog; to wake a sleeping child
+燃料集合体	ねんりょうしゅうごうたい		0	0	fuel assembly (nuclear reactor)
+熱放射	ねつほうしゃ		0	0	thermal radiation
+熱中性子炉	ねつちゅうせいしろ		0	0	thermal-neutron reactor
+熱中性子	ねつちゅうせいし		0	0	thermal neutron
+葱鮪鍋	ねぎまなべ		0	0	stew based on spring onions and tuna
+燃料不足	ねんりょうぶそく		0	0	fuel shortage
+年金生活者	ねんきんせいかつしゃ		0	0	pensioner
+ネットカフェ難民	ネットカフェなんみん		0	0	net cafe refugee; homeless person living in an Internet cafe
+ネカフェ難民	ネカフェなんみん		0	0	net cafe refugee; homeless person living in an Internet cafe
+短期金利	たんききんり		0	0	short-term rate of interest
+根深汁	ねぶかじる		0	0	Welsh onion miso soup
+燃料ペレット	ねんりょうペレット		0	0	fuel pellet (e.g. nuclear)
+涅槃会	ねはんえ		0	0	Buddhist service held on the day of Buddha's death (orig. 15th of the 2nd month, now 15th of the 3rd month)
+涅槃西風	ねはんにし;ねはんにしかぜ		0	0	wind blowing on the day of the Buddhist service held on the day of Buddha's death (15th day of the 2nd month)
+涅槃雪	ねはんゆき		0	0	last snows; snow remaining after the anniversary of Buddha's death
+年金保険料	ねんきんほけんりょう		0	0	insurance premium; pension contribution
+値洗い	ねあらい		0	0	marking to market
+熱延鋼板	ねつえんこうはん		0	0	hot-rolled steel sheet
+六尺褌	ろくしゃくふんどし		0	0	traditional Japanese G-string for men
+短頭	たんとう		0	0	brachycephaly
+年中発情期	ねんちゅうはつじょうき		0	0	year-round mating season
+胭脂魚	イェンツーユイ		0	1	Chinese high fin banded shark (Myxocyprinus asiaticus); Chinese sucker
+鼠鯒	ねずみごち;ネズミゴチ		0	1	Richardson's dragonet (Repomucenus richardsonii); Richard's dragonet
+遭難救助隊	そうなんきゅうじょたい		0	0	rescue party
+業務委託	ぎょうむいたく		0	0	outsourcing; subcontracting
+株;杭;杙	くいぜ;くいせ		0	0	stump
+根っ木	ねっき		0	0	children's game in which a wooden stick driven into the ground is dislodged by sticks thrown at it
+根っ木打ち	ねっきうち		0	0	children's game in which a wooden stick driven into the ground is dislodged by sticks thrown at it
+短	たん		0	0	fault; defect; weak point|minor|5-point card
+短	みじか		0	0	short; brief
+熱成形	ねつせいけい		0	0	thermoforming
+燃油サーチャージ	ねんゆサーチャージ		0	0	fuel surcharge
+燃油	ねんゆ		0	0	fuel oil; fuel
+念無し	ねんなし		0	0	unexpected|regrettable|easy|without regrets
+短冊形	たんざくがた		0	0	thin rectangle
+業務上過失致死傷	ぎょうむじょうかしつちししょう		0	0	professional negligence resulting in injury or death
+短観	たんかん		0	0	the Bank of Japan's quarterly Short-term Economic Survey of Principal Enterprise in Japan; Tankan survey
+年少扶養控除	ねんしょうふようこうじょ		0	0	tax exemption for a child under the age of 16
+年金生活	ねんきんせいかつ		0	0	(living on a) pension; annuity
+熱のこもった	ねつのこもった		0	0	heated (e.g. debate); passionate
+六気	ろっき;りっき;りくき		0	0	yin, yang, wind, rain, darkness, light|cold, heat, dryness, dampness, wind, fire|six emotions (joy, anger, sorrow, pleasure, love, hate)
+六淫	ろくいん		0	0	six external causes of illness in traditional Chinese medicine (wind, cold, fire/heat, dampness, dryness, heat of summer)
+業務純益	ぎょうむじゅんえき		0	0	net business profits
+熱狂ぶり;熱狂振り	ねっきょうぶり		0	0	craze; frenzy; enthusiasm
+業種別	ぎょうしゅべつ		0	0	industry-classified
+念仏踊り;念仏踊	ねんぶつおどり		0	0	Buddhist incantation using chanting, drumbeating, and dancing
+寝る間も惜しんで	ねるまもおしんで		0	0	without sparing time for sleep
+年頭のあいさつ;年頭の挨拶	ねんとうのあいさつ		0	0	New Year's greetings
+赤熊;赭熊	しゃぐま		0	0	yak hair dyed red; red hair|frizzled fake hair; curly fake hair
+願ってもない;願っても無い	ねがってもない	i	0	0	best one could ask for; just what one wants; welcome (news); heaven-sent
+年頭挨拶;年頭あいさつ	ねんとうあいさつ		0	0	New Year's greetings
+賭け物;懸け物;懸物	かけもの		0	0	bet; stakes
+熱水湧出域	ねっすいゆうしゅついき		0	0	hydrothermal discharge zone
+臭跡	しゅうせき		0	0	scent; trail; spoor
+臭素酸	しゅうそさん		0	0	bromic acid
+臭化銀	しゅうかぎん		0	0	silver bromide
+臭化物	しゅうかぶつ		0	0	bromide
+猫砂	ねこすな;ねこずな		0	0	cat litter; kitty litter
+練り餌;煉り餌	ねりえ;ねりえさ		0	0	paste bird feed|paste fishing bait
+嶺颪	ねおろし		0	0	wind coming from the top of a mountain
+六神通	ろくじんずう;ろくじんつう		0	0	six supernormal powers
+値引き交渉	ねびきこうしょう		0	0	negotiating a lower price; negotiate a discount; price negotiation
+	ネオテーム		0	0	neotame (artificial sweetener)
+六根	ろっこん		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+六境	ろっきょう		0	0	six objective fields of the senses (shape and colour, sound, scent, flavour, physical feeling, and mental presentation)
+六欲天	ろくよくてん		0	0	the six domains of the desire realm; the six heavens of the desire realm
+六芒星	ろくぼうせい;りくぼうせい		0	0	hexagram
+六角星	ろっかくせい		0	0	hexagram
+六線星形	ろくせんほしがた		0	0	hexagram
+短稈	たんかん		0	0	short-stalked (of grains); dwarf
+	ネームロンダリング		0	0	person who repeatedly changes their name through adult adoptions or sham marriages
+熱力学温度	ねつりきがくおんど		0	0	thermodynamic temperature
+ネット苛め;ネット虐め	ネットいじめ		0	1	cyberbullying; online harassment
+念珠藻	ねんじゅも;ネンジュモ		0	1	nostoc
+粘滑	ねんかつ		0	0	mucilaginous; demulcent
+ネコ目	ネコめ		0	0	cat eye (syndrome)
+寝待月;寝待ち月	ねまちづき		0	0	waning gibbous moon; moon of the 19th day of the lunar month
+	ネーミングライト;ネーミングライツ;ネーミング・ライト;ネーミング・ライツ		0	0	naming right; naming rights
+熱膨張	ねつぼうちょう		0	0	thermal expansion
+六帯アルマジロ	むつおびアルマジロ;ムツオビアルマジロ		0	1	six-banded armadillo (Euphractus sexcinctus); yellow armadillo
+ネズミ科	ネズミか		0	0	Muridae; mouse family
+練り味噌;練味噌;煉り味噌	ねりみそ		0	0	miso mixed with sugar and sake, thickened by stirring over low heat
+短期借入金	たんきかりいれきん		0	0	short-term loans payable; short-term debt; short-term borrowing
+狭端体	きょうたんたい		0	0	stenotele
+猫缶	ねこかん		0	0	canned cat food; tin of cat food
+値幅制限	ねはばせいげん		0	0	price movement limit; daily trading limit; fluctuation limit
+猫カフェ	ねこカフェ		0	0	cat café; themed café where patrons can pet cats
+猫が顔を洗うと雨が降る	ねこがかおをあらうとあめがふる		0	0	if a cat washes its face, rain is coming
+熱学	ねつがく		0	0	theory of heat; thermal science; thermology
+短鎖脂肪酸	たんさしぼうさん		0	0	short-chain fatty acid
+	ネットスラング;ネット・スラング		0	0	Internet slang
+ネット語	ネットご		0	0	Internet slang
+ネット署名	ネットしょめい		0	0	online petition
+ネット用語	ネットようご		0	0	Internet jargon; online slang
+	ねん		0	0	indicates emphasis
+臭い飯を食う;臭いメシを食う	くさいめしをくう=臭い飯を食う;くさいメシをくう=臭いメシを食う	5	0	0	to go to prison; to serve a prison term; to eat foul-smelling food
+臭い物に蝿がたかる;臭い物に蠅がたかる;臭い物に蝿が集る;臭いものに蝿がたかる	くさいものにはえがたかる		0	0	flies are attracted to foul smells; ruffians flock together
+臭いもの身知らず;臭い物身知らず	くさいものみしらず		0	0	it's hard to notice one's own faults; one does not notice one's own body odour
+熱臭い	ねつくさい	i	0	0	warm (esp. from the fever of a sick person); hot; stuffy
+根問い	ねどい		0	0	inquisitiveness; nosiness
+	ネットショッピング;ネット・ショッピング		0	0	online shopping; net shopping
+葭障子	よししょうじ		0	0	reed sliding door
+鋭角的	えいかくてき		0	0	angular; angular-shaped; sharp-pointed
+熱情的	ねつじょうてき		0	0	glowing; vehement; highly enthusiastic; passionate
+燃料プール	ねんりょうプール		0	0	(spent) fuel pool; SFP; storage pool for spent nuclear fuel
+短小ペニス	たんしょうペニス		0	0	small penis
+子祭り;子祭	ねまつり		0	0	festival in honor of Daikokuten
+狭	せ		0	0	narrowness; being cramped; being almost full
+狭;小	さ		0	0	narrow; thin
+葱油	ねぎあぶら		0	0	scallion oil
+猫派	ねこは		0	0	cat person
+短少	たんしょう		0	0	short and insufficient
+年俸制	ねんぽうせい		0	0	annual salary scheme
+鼠鹿	ねずみじか;ネズミジカ		0	1	chevrotain (Tragulidae spp.); mouse deer
+練り込む;練込む;練りこむ	ねりこむ	5	0	0	to knead into
+寝違い;寝ちがい	ねちがい		0	0	kink in one's neck; sprained neck
+寝違え	ねちがえ		0	0	kink in one's neck; sprained neck
+	ネガキャン		0	0	negative campaign; mudslinging
+ネット右翼	ネットうよく		0	0	online right-wingers
+	ネトウヨ;ネットウヨ		0	0	online right-wingers
+	ネトラジ		0	0	internet radio; online radio
+練り消し	ねりけし		0	0	kneaded eraser; putty rubber
+練り消しゴム	ねりけしゴム		0	0	kneaded eraser; putty rubber
+熱暴走	ねつぼうそう		0	0	thermal runaway|overheating
+六塩化エタン	ろくえんかエタン		0	0	hexachloroethane; perchloroethanes
+六	リュー		0	0	six
+	ネイルサロン;ネイル・サロン		0	0	nail salon
+猫踏んじゃった	ねこふんじゃった		0	0	The Flea Waltz (piano piece); Der Flohwalzer; Chopsticks (UK)
+狙い通り;狙いどおり	ねらいどおり		0	0	according to plan; as planned; on target
+熱雑音	ねつざつおん		0	0	thermal noise
+ネズミ目	ネズミもく		0	0	Rodentia; order comprising the rodents
+業務発明	ぎょうむはつめい		0	0	invention developed as a result of one's work
+熱を測る	ねつをはかる	5	0	0	to check someone's temperature
+六フッ化リン酸リチウム;六弗化リン酸リチウム	ろくフッかリンさんリチウム=六フッ化リン酸リチウム;ろくふっかリンさんリチウム=六弗化リン酸リチウム		0	0	lithium hexafluorophosphate
+六処	ろくしょ		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+六入	ろくにゅう		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+ネパール語	ネパールご		0	0	Nepali (language); Nepalese
+	ネフライト		0	0	nephrite
+髭もじゃ;鬚もじゃ;髯もじゃ	ひげもじゃ		0	1	bearded
+遭難死	そうなんし		0	0	accidental death (esp. while climbing mountains or being shipwrecked)
+業法	ぎょうほう		0	0	industry law; law regulating a certain industry
+年酒	ねんしゅ		0	0	drinks to celebrate the New Year (sake, wine, etc.)
+熱に浮かされる	ねつにうかされる	1	0	0	to be delirious with fever; to have a feverish dream|to be crazy about something
+	ネットショップ;ネット・ショップ		0	0	online shop; internet shop
+匂いがする;臭いがする	においがする	s	0	0	to smell; to smell of; to have a smell
+蛭蓆	ひるむしろ;ヒルムシロ		0	1	Potamogeton distinctus (species of pondweed)
+眠気を誘う	ねむけをさそう	5	0	0	to induce sleep; to cause drowsiness
+寝部屋	ねべや		0	0	bedroom; sleeping room
+練り染め;練染め;練り染;練染	ねりぞめ		0	0	dyeing of degummed silk; dyeing of raw silk at the same time as degumming
+短呼	たんこ		0	0	shortening a vowel
+	ネリチャギ		0	0	axe kick; ax kick
+根セロリ	ねセロリ		0	0	celeriac (Apium graveolens var. rapaceum)
+捻髪音	ねんぱつおん		0	0	crepitus; crepitation
+猫用トイレ	ねこようトイレ		0	0	(cat's) litter box; litterbox; kitty litter
+猫トイレ	ねこトイレ;ネコトイレ		0	0	(cat's) litter box; litterbox; kitty litter
+ネタ潰し;ねた潰し	ネタつぶし=ネタ潰し;ねたつぶし=ねた潰し		0	0	publicly predicting the future developments of a creative work (making it difficult for the creator to use those ideas)
+猫喫茶	ねこきっさ		0	0	cat café; themed café where patrons can pet cats
+寝だめ;寝溜め	ねだめ		0	0	catching up on one's sleep; storing up sleep; getting extra sleep while one has the chance
+業界用語	ぎょうかいようご		0	0	industry terminology; professional jargon; buzzword
+短腹	たんぱら		0	0	quick-tempered; easily offended
+短報	たんぽう		0	0	short communication; short note; concise communication
+粘土板	ねんどばん		0	0	clay tablet; clay disc
+捩れ;捻れ;捻じれ;拗れ;捩じれ;拗じれ	ねじれ		0	1	kink; twist; twirl
+短点	たんてん		0	0	dot (in Morse code)
+ネット上	ネットじょう		0	0	(on the) net; (on the) Internet; (on the) Web
+粘液酸	ねんえきさん		0	0	mucic acid
+粘液腫	ねんえきしゅ		0	0	mucous tumor; myxoma
+粘液細菌	ねんえきさいきん		0	0	myxobacteria; slime bacteria
+燃料庫	ねんりょうこ		0	0	fuel bunker; fuel store; oil bunker
+寝足りる	ねたりる	1	0	0	to get enough sleep
+寝落ち	ねおち		0	0	dozing off in the middle of doing something (esp. in an online chat or during an online game); becoming inactive due to falling asleep
+六日間戦争	むいかかんせんそう		0	0	Six-Day War; Third Arab-Israeli War (June 5-10, 1967)
+寧静	ねいせい		0	0	calmness; peacefulness; tranquility
+六公四民	ろくこうよんみん		0	0	land-tax rate during the Edo period (the government took 60 percent of the year's rice crop and the farmers kept 40 percent)
+涅槃寂静	ねはんじゃくじょう		0	0	enlightenment leads to serenity
+業務上過失傷害罪	ぎょうむじょうかしつしょうがいざい		0	0	bodily injury caused by negligence in the conduct of business; accidental infliction of injury in the conduct of business
+	ネイルチップ;ネイル・チップ		0	0	nail tip; artificial nail
+	ねね;ねえねえ;ねーねー		0	0	hey; listen
+短指症	たんししょう		0	0	brachydactyly
+短尾類	たんびるい		0	0	brachyurans
+短半径	たんはんけい		0	0	semiminor axis
+短さ	みじかさ		0	0	brevity; shortness
+ネット選挙	ネットせんきょ		0	0	carrying out an election campaign using the Internet
+	ネイティブチェック;ネイティブ・チェック		0	0	checking of a text (usu. translation) by a native speaker
+	ネゴシアン		0	0	wine merchant; wine middle-man
+	ネモフィラ		0	0	nemophila
+業務日誌	ぎょうむにっし		0	0	business diary; job sheet; operational record; logbook
+眠り流し	ねむりながし		0	0	ritual to banish the sleep demon (esp. in Tōhoku)
+拭き	ふき;ぶき		0	0	cleaner; wiper; eraser; cloth|cleaning; wiping; polishing
+年明け	ねんあけ		0	0	expiration of a term of service
+年明き	ねんあき		0	0	expiration of a term of service
+	ネットバンキング;ネット・バンキング		0	0	Internet banking
+年確	ねんかく		0	0	age verification
+	ねんねこ		0	0	short, padded coat that covers someone and a baby on their back|sleeping; sleep
+ネット住民	ネットじゅうみん		0	0	netizen; cybercitizen; Internet user
+癭瘤	えいりゅう		0	0	cecidium; gall
+ねんねこ半纏	ねんねこばんてん		0	0	short, padded coat that covers someone and a baby on their back
+杭打ち機	くいうちき		0	0	pile driver; pile-driver
+根際	ねき		0	0	(one's) side
+	ネオプラトニズム		0	0	Neoplatonism
+鼠麦	ねずみむぎ;ネズミムギ		0	1	Italian rye-grass (Lolium multiflorum); annual ryegrass; Australian ryegrass; short rotation ryegrass
+燃料デブリ	ねんりょうデブリ		0	0	fuel debris (esp. nuclear)
+捩木	ねじき;ネジキ		0	1	Lyonia ovalifolia (species of plant in the Ericaceae family)
+	ネットカジノ;ネット・カジノ		0	0	online casino; Internet casino; virtual casino
+業販	ぎょうはん		0	0	selling to traders; wholesaling; trade sales
+業者販売	ぎょうしゃはんばい		0	0	selling to traders; wholesaling; trade sales
+	ネリカ		0	0	NERICA (hybrid variety of rice); New rice for Africa
+ネーター環	ネーターかん		0	0	Noetherian ring
+ネッタイシマ蚊;熱帯縞蚊	ネッタイシマか=ネッタイシマ蚊;ねったいしまか=熱帯縞蚊;ネッタイシマカ		0	1	yellow fever mosquito (Aedes aegypti)
+年代測定	ねんだいそくてい		0	0	age determination; dating
+年代測定法	ねんだいそくていほう		0	0	age determination method; dating technique
+年長組	ねんちょうぐみ		0	0	senior class (kindergarten, pre-school, etc.)
+熱帯家蚊	ねったいいえか;ネッタイイエカ		0	1	southern house mosquito (Culex quinquefasciatus)
+熱化学	ねつかがく		0	0	thermochemistry
+	ネイビーブルー;ネイビー・ブルー		0	0	navy blue
+短期的	たんきてき		0	0	short-term
+熱力学第一法則;熱力学第１法則	ねつりきがくだいいちほうそく		0	0	first law of thermodynamics
+熱力学第二法則;熱力学第２法則	ねつりきがくだいにほうそく		0	0	second law of thermodynamics
+熱力学第三法則;熱力学第３法則	ねつりきがくだいさんほうそく		0	0	third law of thermodynamics
+熱力学法則	ねつりきがくほうそく		0	0	law of thermodynamics; laws of thermodynamics
+六信	ろくしん		0	0	the six articles of faith (in Islam)
+六信五行	ろくしんごぎょう		0	0	the six articles of faith and five pillars of Islam
+挟射;狭射	きょうしゃ		0	0	ejaculation during a mammary intercourse; titjob cumshot
+六十進法	ろくじっしんほう		0	0	sexagesimal; base 60
+	ネップ		0	0	NEP; New Economic Policy (Soviet Union, 1922-1928)
+臭い玉;匂い玉;匂玉;臭玉	においだま;くさいだま=臭い玉		0	0	tonsil stone; tonsillolith|scent ball
+	ネオゴシック;ネオ・ゴシック		0	0	neo-Gothic
+年齢確認	ねんれいかくにん		0	0	age verification
+年輪年代学	ねんりんねんだいがく		0	0	dendrochronology
+短整数	たんせいすう		0	0	short integer
+業務支援	ぎょうむしえん		0	0	business support
+根掛かり;根がかり;根掛り	ねがかり		0	0	catching a fishing hook on seaweed, coral, etc. on the seabed or riverbed
+寝取られ	ねとられ		0	0	cuckolding
+睨める	ねめる	1	0	0	to glare at; to scowl at; to glower at|to stare intensely at; to examine carefully
+ネット弁慶	ネットべんけい		0	0	keyboard warrior; Internet tough guy
+凭せる	もたせる	1	0	1	to lean (something) against; to set against; to prop up against
+	ネクストバッターズサークル;ネクスト・バッターズ・サークル		0	0	on-deck circle
+	ネロダーヴォラ;ネロダヴォラ;ネーロダーヴォラ;ネロ・ダーヴォラ;ネロ・ダヴォラ;ネーロ・ダーヴォラ		0	0	Nero d'Avola (wine grape variety)
+	ネッビオーロ		0	0	Nebbiolo (wine grape variety)
+	ネグレット		0	0	Négrette (wine grape variety)
+拭浄	しょくじょう		0	0	wiping and purifying; wiping and cleansing
+粘り勝ち	ねばりがち		0	0	hard-fought win; winning through perseverance
+ネズミ返し;ねずみ返し;鼠返し;鼠がえし	ネズミがえし=ネズミ返し;ねずみがえし=ねずみ返し,鼠返し,鼠がえし		0	0	rat guard; disk of wood on storehouse pillars, ropes, etc.
+	ネックバンド		0	0	neckband (e.g. headphones, shirt); choker
+	ネオファシスト		0	0	neo-fascist
+ひげ結晶;髭結晶	ひげけっしょう		0	0	(crystal) whisker
+六波羅攻略	ろくはらこうりゃく		0	0	Battle of Rokuhara (Genkō War, 1333); Capture of Rokuhara
+ネットワーク中立性	ネットワークちゅうりつせい		0	0	net neutrality
+ネット中立性	ネットちゅうりつせい		0	0	net neutrality
+燃料油	ねんりょうゆ		0	0	fuel oil
+燃料ガス	ねんりょうガス		0	0	fuel gas
+短時間睡眠者	たんじかんすいみんしゃ		0	0	short sleeper; person who doesn't need much sleep
+短眠	たんみん		0	0	short sleep
+年輪年代法	ねんりんねんだいほう		0	0	dendrochronology
+業務委託契約	ぎょうむいたくけいやく		0	0	outsourcing agreement; operating agreement; subcontracting arrangement
+臭い物に蓋をする	くさいものにふたをする	s	0	0	to look the other way; to hush up a problem
+螺子を巻く;ねじを巻く;ネジを巻く	ねじをまく=螺子を巻く,ねじを巻く;ネジをまく=ネジを巻く	5	0	0	to wind (e.g. a watch)|to give (somebody) a good prodding; to make (somebody) shape up
+ネトゲ廃人	ネトゲはいじん		0	0	seriously addicted online game junky
+短旋法	たんせんぽう		0	0	minor mode
+熱水鉱床	ねっすいこうしょう		0	0	hydrothermal deposit
+葱間	ねぎま;ネギま		0	1	chicken and scallion skewer
+ネット配信	ネットはいしん		0	0	webcast; web broadcast|Internet distribution; online distribution
+ネット通販	ネットつうはん		0	0	online shopping; internet shopping
+練り羊羹;練羊羹;練りようかん;煉り羊羹;煉りようかん;ねり羊羹	ねりようかん		0	0	neri yōkan; firm adzuki-bean jelly
+六祖壇経	ろくそだんきょう		0	0	Platform Sutra of the Sixth Patriarch; Platform Sutra
+ネット民	ネットみん		0	0	netizen; cybercitizen; Internet user
+根が深い	ねがふかい	i	0	0	deep-seated; deep-rooted; ingrained
+六角棒スパナ	ろっかくぼうスパナ		0	0	hex key; hexagonal wrench key; Allen key (TM); Allen wrench (TM)
+涅槃像	ねはんぞう		0	0	image of the Buddha entering nirvana
+寝仏	ねぼとけ		0	0	image of the Buddha entering nirvana
+寝釈迦	ねしゃか;ねじゃか		0	0	image of the recumbent Buddha
+ネット工作員	ネットこうさくいん		0	0	online sockpuppet (who acts on behalf of a company or organization); paid troll
+熱が冷める	ねつがさめる	1	0	0	to lose interest (in); to grow less enthusiastic
+値;直	ね		0	0	price; cost|value; worth; merit
+臭豆腐	チョウドウフ		0	0	fermented tofu; stinky tofu; smelly tofu
+籠耳;篭耳;かご耳	かごみみ		0	0	memory like a sieve; going in one ear and out the other
+年末商戦	ねんまつしょうせん		0	0	battle for sales at year-end; year-end shopping season
+狭額	きょうがく		0	0	narrow bezel (display)
+繭かき;繭掻き	まゆかき		0	0	taking silkworm cocoons out of the cocoon holder
+	ネットメディア		0	0	Internet media; WWW-based news services
+狭庭	さにわ		0	0	(one's own) garden; narrow garden
+ネット詐欺	ネットさぎ		0	0	online fraud
+寝湯	ねゆ		0	0	lie-down bath (in a bathhouse or hot spring)
+寝風呂	ねぶろ		0	0	lie-down bath (in a bathhouse or hot spring)
+寝ころび湯;寝転び湯	ねころびゆ		0	0	lie-down bath (in a bathhouse or hot spring)
+寧夏回族自治区	ねいかかいぞくじちく		0	0	Ningxia Hui Autonomous Region (China)
+粘剤	ねり		0	0	mucilaginous material used to make washi
+粘結	ねんけつ		0	0	caking; coking
+粘結剤	ねんけつざい		0	0	binder; bond; binding agent
+粘結炭	ねんけつたん		0	0	coking coal; caking coal
+粘	ねば		0	0	stickiness; gumminess; sticky material; gummy material|clay
+ねじれ議会;捩れ議会	ねじれぎかい		0	0	lower and upper houses being controlled by different parties; twisted parliament
+寝息を立てる;寝息をたてる	ねいきをたてる	1	0	0	to breathe while sleeping
+寝息をうかがう;寝息を窺う	ねいきをうかがう	5	0	0	to make sure someone is asleep; to listen for the breath of a sleeping person|to commit a wrongdoing while someone is sleeping
+寝ぼけ声;寝惚け声	ねぼけごえ		0	0	half-awake voice; sleepy voice; voice of when one has just woken up
+年周視差	ねんしゅうしさ		0	0	annual parallax; heliocentric parallax; stellar parallax
+六方最密充填	ろっぽうさいみつじゅうてん		0	0	hexagonal close packing
+熱帯収束帯	ねったいしゅうそくたい		0	0	intertropical convergence zone; ITCZ
+年金額	ねんきんがく		0	0	amount of a pension payment; annuity
+	ネットリテラシー;ネット・リテラシー		0	0	Internet literacy
+拭き拭き	ふきふき		0	1	wiping; drying
+眠らない街;眠らない町	ねむらないまち		0	0	city that never sleeps
+猫タワー	ねこタワー;ネコタワー		0	0	cat tree; cat tower; cat condo
+短期滞在	たんきたいざい		0	0	short-term stay
+寝っ転がる;寝っころがる	ねっころがる	5	0	0	to lie down; to throw oneself down
+	ネガティブシンキング;ネガティブ・シンキング		0	0	negative thinking; pessimism
+	ネピドー;ネーピードー		0	0	Naypyitaw (Myanmar)
+僭越ながら	せんえつながら		0	0	by your leave; with your permission
+根矢	ねや		0	0	arrowhead
+業務命令	ぎょうむめいれい		0	0	order (to an employee from management)
+根切り	ねきり		0	0	cutting roots|extermination; rooting out
+熱帯夏季少雨気候	ねったいかきしょううきこう		0	0	tropical wet and dry climate; tropical savannah climate
+値上り益	ねあがりえき		0	0	capital appreciation; capital gain
+根魚	ねうお;ねざかな		0	0	non-migratory seabed fish (e.g. rockfish)
+根付き魚;根付魚	ねつきうお		0	0	non-migratory seabed fish (e.g. rockfish)
+	ネイティブランゲージ;ネイティブ・ランゲージ		0	0	native language
+拭紙;拭い紙	ぬぐいがみ		0	0	wiping paper (esp. for swords)
+鼠桜	ねずみざくら;ネズミザクラ		0	0	Japanese cherry birch (Betula grossa)
+	ねんねタオル		0	0	security blanket; comfort blanket; comfort object
+	ねー;ねえ;ねぇ;ね		0	0	nonexistent; not being (there); not having|not
+賭け事師	かけごとし		0	0	gambler; gamester
+熱帯性低気圧	ねったいせいていきあつ		0	0	tropical cyclone
+捻軍	ねんぐん		0	0	Nian Rebellion (China, 1851-1868)
+迭立	てつりつ		0	0	alternate succession (e.g. to throne)
+	ネットストア;ネット・ストア		0	0	online store; Internet shop
+錬る	ねる	5	0	0	to temper (steel)
+邌る	ねる	5	0	0	to walk in procession; to parade; to march
+拭き落とす;拭き落す;拭きおとす	ふきおとす	5	0	0	to wipe off (e.g. dirt); to rub out
+業容	ぎょうよう		0	0	nature of business; business operations
+業務分掌	ぎょうむぶんしょう		0	0	division of administrative responsibilities
+	ネオコンサバティズム;ネオコンサーバティズム		0	0	neoconservatism
+	ネオコンサーバティブ		0	0	neoconservative; neoconservatism
+祭り足袋	まつりたび		0	0	festival tabi; strong, rubber-soled footwear worn by festival participants
+業績給	ぎょうせききゅう		0	0	performance-based pay; payment by results
+狭義の遺伝率	きょうぎのいでんりつ		0	0	narrow-sense heritability
+	ネクロマンサー		0	0	necromancer
+願い書	ねがいしょ		0	0	(written) application; written request; petition|written prayer for a shrine or Buddhist temple
+寝ぐせ直し;寝癖直し;寝グセ直し	ねぐせなおし=寝ぐせ直し,寝癖直し;ねグセなおし=寝グセ直し		0	0	treating bed hair|hair product for treating bed hair
+熱回収	ねつかいしゅう		0	0	heat recovery; thermal recycling
+猫肉	ねこにく		0	0	cat meat; cat flesh
+	ネオレアリズモ;ネオリアリズモ;ネオ・レアリズモ;ネオ・リアリズモ		0	0	Italian neorealism (esp. in film)
+	ネオトミスム		0	0	neo-Thomism
+	ネオトミズム		0	0	neo-Thomism
+根上がり;根上り	ねあがり		0	0	having exposed roots
+祭囃子;祭り囃子;祭ばやし;祭りばやし	まつりばやし		0	0	festival music
+六十の三つ子	ろくじゅうのみつご		0	0	an old man is twice a child
+賭け麻雀;賭けマージャン	かけマージャン		0	0	mahjong gambling; playing mahjong for money
+遭逢	そうほう		0	0	meeting by chance; running into; coming upon; encounter
+六歌仙	ろっかせん		0	0	six immortals of poetry; six notable Japanese poets whose poems were included in the anthology Kokin Wakashū
+六字の名号	ろくじのみょうごう		0	0	the six written characters of Buddha's name (used in prayer)
+六字名号	ろくじみょうごう		0	0	the six written characters of Buddha's name (used in prayer)
+猫に木天蓼お女郎に小判;猫にまたたびお女郎に小判	ねこにまたたびおじょろうにこばん		0	0	everyone has their favorite; pick the right thing to please someone; catnip for cats, gold coins for prostitutes
+寝バック	ねバック		0	0	prone bone (sexual position)
+	ネクタル;ネクタール		0	0	Nectar (Greek god)
+ネオワイズ彗星;ＮＥＯＷＩＳＥ彗星	ネオワイズすいせい		0	0	Comet NEOWISE
+	ネガティブオプション;ネガティブ・オプション		0	0	negative option (billing)
+六文銭	ろくもんせん		0	0	crest of the Sanada clan (features six sen coins, trad. to pay for crossing the Sanzu River)
+業務用スーパー	ぎょうむようスーパー		0	0	wholesale supermarket
+六道四生	ろくどうししょう		0	0	four kinds of birth in the six destinies
+短期予報	たんきよほう		0	0	short-range forecast (usu. weather); daily forecast
+根合わせ;根合せ	ねあわせ		0	0	neawase; Heian period game of pulling out sweet flags and competing over whose plant has the longest roots
+もたれ合い;凭れ合い	もたれあい		0	0	relying on each each; looking after each other
+もたれ合う;凭れ合う	もたれあう	5	0	0	to lean against each other|to rely on each other; to depend on each other; to scratch each other's backs
+ネパール連邦民主共和国	ネパールれんぽうみんしゅきょうわこく		0	0	Federal Democratic Republic of Nepal
+短一	たんいち		0	0	dealt hand consisting of one 5-point card and six 1-point cards
+熱帯気候	ねったいきこう		0	0	tropical climate
+年間パスポート	ねんかんパスポート		0	0	annual pass
+年間パス	ねんかんパス		0	0	annual pass
+燃焼器	ねんしょうき		0	0	burner (e.g. gas); combustor
+燃料投下	ねんりょうとうか		0	0	stirring things up; adding fuel to a fire
+	ネントレ		0	0	sleep training (of a baby)
+	ネックウォーマー;ネック・ウォーマー		0	0	neck warmer; neck gaiter
+	ネチャネチャ;ねちゃねちゃ		0	0	gooey; viscous; sticky
+臭素酸カリウム	しゅうそさんカリウム		0	0	potassium bromate
+	ネットフリックス		0	0	Netflix
+	ネトフリ		0	0	Netflix
+業務スーパー	ぎょうむスーパー		0	0	wholesale supermarket; supermarket catering to businesses
+根元;根本	ねもと		0	0	base (of a plant, tree, pillar, etc.); (part near the) root; roots (of one's hair)|root (e.g. of a problem); source
+根物	ねもの		0	0	root vegetable
+鷭	ばん;バン		0	1	moorhen (Gallinula chloropus); waterhen; gallinule
+髭トリマー	ひげトリマー;ヒゲトリマー		0	1	beard trimmer
+念波	ねんぱ		0	0	telepathy; thought waves
+僭主制	せんしゅせい		0	0	tyranny
+桶柑;短柑	たんかん;タンカン		0	1	tankan orange (Citrus tankan); tankan mandarin

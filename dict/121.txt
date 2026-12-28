@@ -1,0 +1,1714 @@
+屹度;急度	きっと;キッと		5	1	surely; undoubtedly; almost certainly; most likely (e.g. 90 percent)|sternly; severely|having no slack; rigid; stiff; tight
+可き	べき		3	1	should; must; that one ought to; to be done|-able|probably; likely
+	ベタベタ;べたべた		5	0	sticky|thickly (e.g. painted); heavily (applied)|all over (pasting, stamping, etc.)|clinging (e.g. of a person); following around; being all over (each other); flirting|cliched; hackneyed
+	べたんこ		0	0	squished flat
+	べちゃべちゃ;ベチャベチャ;ベチョベチョ;べちょべちょ		0	0	chattering; prattling; gooey; messy (from mud, ink, etc.)
+	べちゃんこ		0	0	squished flat
+	べったり;ベッタリ		0	0	sticking; clinging|with a smack (e.g. sitting down); hard|all over; thickly
+	ベトベト;べとべと		0	0	being sticky
+	べらべら		0	0	non-stop talking; speaking indiscreetly; chattering|thin; flimsy
+	べらんめえ		0	0	bloody fool!
+ベロベロ舐める;べろべろ舐める;べろべろ嘗める	ベロベロなめる=ベロベロ舐める;べろべろなめる=べろべろ舐める,べろべろ嘗める	1	0	1	to lick something up; to lap something up
+	ベーカリー		3	0	bakery
+	ベーキングパウダー;ベーキング・パウダー		0	0	baking powder
+	ベークドポテト;ベークトポテト;ベークド・ポテト;ベークト・ポテト		0	0	baked potato
+	ベークライト		0	0	Bakelite
+	ベーコン		3	0	bacon
+	ベーシスト		0	0	bassist
+	ベーシック		3	0	basic|BASIC
+	ベーシックイングリッシュ;ベーシック・イングリッシュ		0	0	Basic English; version of English with a maximum of 850 basic words
+	ベージュ		3	0	beige
+	ベース;ベイス		3	0	base; basis; theme; basic ingredient|base (e.g. military); depot|base; base bag
+	ベースとする	s	0	0	to base something on; to make something the basis
+	ベースアップ;ベース・アップ		3	0	salary increase
+	ベースキャンプ;ベース・キャンプ		3	0	base camp
+	ベースコーチ;ベース・コーチ		0	0	base coach
+	ベースダウン;ベース・ダウン		0	0	base down
+	ベースメント		0	0	basement
+	ベーゼ		0	0	kiss
+Β;β	ベータ;ベーター;ヴィタ		3	0	beta
+	ベータトロン		0	0	betatron
+	ベーチェット		0	0	Behcet (syndrome)
+	ベートーヴェン;ベートーベン;ヴェートーベン		3	0	Beethoven
+	ベール;ヴェール		3	0	veil
+	ベア;ベアー		3	0	increase in basic salary|bear|bare
+	ベアトップ;ベア・トップ		0	0	clothing that exposes the shoulders
+	ベアリング		3	0	bearing
+	ベアルック;ベア・ルック		0	0	bare look
+	ベイジアン		0	0	Bayesian
+	ベイズ		0	0	Bayesian
+	ベイリウム		0	0	valium
+	ベイルート		3	0	Beirut (Lebanon)
+	ベイルアウト		0	0	bailout
+	ベオグラード		3	0	Belgrade (Serbia)
+	ベガ;ヴェガ		0	0	Vega (star in the constellation Lyra); Alpha Lyrae
+	ベクター;ベクタ		3	0	vector
+	ベクトル		3	0	vector
+ベクトル空間	ベクトルくうかん		0	0	vector space
+ベクトル値	ベクトルち		0	0	vector value
+	ベシャメルソース;ベシャメル・ソース		0	0	béchamel sauce; white sauce
+	ベジタブル		3	0	vegetable
+	ベジタリアン;ヴェジタリアン		0	0	vegetarian
+	ベスト;ヴェスト		5	0	best|vest
+ベスト８	ベストエイト;ベスト・エイト		0	0	quarterfinal round; quarterfinals
+	ベストコンディション;ベスト・コンディション		0	0	best condition
+	ベストセラー;ベスト・セラー		3	0	bestseller
+	ベストテン		3	0	top ten; the ten best
+	ベストドレッサー;ベスト・ドレッサー		0	0	best dresser
+ベスト４	ベストフォー		0	0	final four (in a tournament); semifinalists
+	ベストメンバー;ベスト・メンバー		0	0	best member
+	ベタ		3	0	betta (esp. the Siamese fighting fish, Betta splendens)
+	ベター		3	0	better; preferable
+	ベターハーフ;ベター・ハーフ		0	0	better half
+	ベット		0	0	bet
+	ベッド		5	0	bed
+	ベッドイン;ベッド・イン		0	0	going to bed (usu. with someone)
+	ベッドタウン;ベットタウン;ベッド・タウン;ベット・タウン		0	0	commuter town; bedroom community; dormitory town
+	ベッドハウス;ベッド・ハウス		0	0	flophouse; dosshouse
+	ベッドルーム		0	0	bedroom
+	ベテラン;ベデラン;ヴェテラン		5	0	person with a lot of experience; old hand; veteran (in a particular field)
+ベトナム人	ベトナムじん		0	0	Vietnamese (person)
+ベトナム戦争	ベトナムせんそう		0	0	Vietnam war
+	ベドウィン		3	0	Bedouin
+	ベニヤ;べニア		3	0	veneer|plywood
+ベニヤ板	ベニヤいた		3	0	plywood
+	ベネチアングラス;ヴェネツィアングラス;ベネチアン・グラス;ヴェネツィアン・グラス		3	0	Venetian glass
+	ベネチアンブラインド;ベネチアン・ブラインド		0	0	Venetian blind
+	ベネフィット		3	0	benefit
+	ベビー;ベイビー;ベビ;ベイビ;ベービー;ベービ		3	0	baby
+	ベビーオイル;ベビー・オイル		0	0	baby oil
+	ベビーカー;ベビー・カー		3	0	stroller; buggy; pushchair
+	ベビーサークル;ベビー・サークル		0	0	play pen
+	ベビーシッター;ベビー・シッター		3	0	baby-sitter; babysitter
+	ベビーパウダー;ベビー・パウダー		0	0	baby powder
+	ベビーフェイス;ベイビーフェイス;ベビーフェース;ベビー・フェイス;ベイビー・フェイス;ベビー・フェース		0	0	baby face; childlike face|babyface (in pro wrestling); face; good guy
+	ベビーブーム;ベビー・ブーム		3	0	baby boom
+	ベビーベッド;ベビー・ベッド		0	0	cot; basinette; crib
+	ベビーホテル;ベビー・ホテル		0	0	unlicensed child care
+	ベランダ;ベランダー		5	0	balcony|veranda; verandah; porch
+	ベリーダンス;ベリー・ダンス		3	0	belly dance
+	ベリーロール;ベリー・ロール		0	0	belly roll
+	ベリファイ		0	0	verify
+	ベリファイア		0	0	verifier
+	ベリューム		0	0	volume
+	ベリリウム		0	0	beryllium (Be)
+	ベル		5	0	bell|bel; B
+	ベルカント;ベル・カント		0	0	bel canto
+白耳義	ベルギー		3	1	Belgium
+	ベルグ		0	0	mountain
+	ベルト		5	0	belt (waist, seat, etc.); strap|belt; zone; area|drive belt; machine belt
+	ベルトコンベア;ベルトコンベアー;ベルトコンベヤー;ベルトコンベヤ;ベルト・コンベア;ベルト・コンベアー;ベルト・コンベヤー;ベルト・コンベヤ		3	0	conveyor belt; belt conveyor
+	ベルトシュメルツ		0	0	weltschmerz
+	ベルファスト		3	0	Belfast (Northern Ireland, UK)
+	ベルベット;ヴェルヴェット		0	0	velvet
+	ベルボーイ		0	0	bellboy
+	ベルボトム		0	0	bell-bottom
+	ベルマーク;ベル・マーク		3	0	Bellmark; Bell Mark; tokens collected from product packaging and exchanged for school supplies
+	ベルモット;ヴェルモット		3	0	vermouth
+	ベレー		3	0	beret
+	ベロ;べろ		3	0	tongue
+	ベロア		0	0	velours
+弁柄	べんがら;ベンガラ		0	0	red iron oxide; rouge
+	ベンジン		3	0	gasoline; petrol
+	ベンゼン		0	0	benzene
+	ベンゾール		0	0	benzene; benzole
+	ベンダー;ベンダ		0	0	vendor|vending machine
+	ベンダリゼーション		0	0	venderization; venderisation
+	ベンチ		5	0	bench
+	ベンチウォーマー;ベンチ・ウォーマー		0	0	bench warmer
+	ベンチプレス;ベンチ・プレス		0	0	bench press
+	ベンチマーク		0	0	benchmark
+	ベンチマークタスク;ベンチマーク・タスク		0	0	benchmark task
+	ベンチャー;ベンチャ;ヴェンチャー		3	0	venture
+	ベンチャーキャピタル;ベンチャー・キャピタル		0	0	venture capital
+	ベンチャービジネス;ベンチャー・ビジネス		0	0	start-up company; venture business
+	ベンチレーター		0	0	ventilator
+	ベンツ		3	0	vent (on a jacket)
+	ベンディング		0	0	bending
+	ベンディングマシーン;ベンディング・マシーン		0	0	vending machine
+	ヴェロシティ;ベロシティー		0	0	velocity
+βカロテン;βカロチン;β-カロテン;β-カロチン	ベータカロテン=βカロテン,β-カロテン;ベータカロチン=βカロチン,β-カロチン;ベタカロテン=βカロテン,β-カロテン;ベタカロチン=βカロチン,β-カロチン		0	0	beta-carotene
+一;１;壱;弌;壹	いち		6	0	one|best|first; foremost|beginning; start|a (single); one (of many)
+惹かれる;引かれる;魅かれる	ひかれる	1	3	0	to be charmed by; to be attracted to; to be taken with; to be drawn to
+引き起こす;引きおこす;ひき起こす;引き起す;引起す;引起こす;ひき起す;惹き起こす;惹き起す	ひきおこす	5	6	0	to cause; to induce; to bring about; to provoke|to pull upright; to help up (e.g. a fallen person)
+塩気;塩け;鹹気	しおけ		0	0	saltiness
+凹	おう		0	0	concave; hollow; sunken
+凹ます	へこます	5	0	0	to dent; to indent; to depress; to humiliate
+凹ませる	へこませる	1	0	0	to dent; to indent; to depress; to humiliate
+凹まる	くぼまる	5	0	0	to be low (as a hollow)
+凹む	へこむ;ヘコむ	5	5	0	to be dented; to be indented; to yield; to give|to be beaten; to be overwhelmed; to yield; to give in|to be disheartened; to feel down; to feel depressed|to suffer a loss; to lose
+凹める	くぼめる	1	0	0	to hollow out
+凹レンズ	おうレンズ		0	0	concave lens
+凹眼	おうがん		0	0	cavernous eyes
+凹眼鏡	おうがんきょう		0	0	concave glasses
+凹形;凹型	おうけい=凹形;おうがた		0	0	concavity
+凹所	おうしょ		0	0	concavity; hollow; depression
+凹田	くぼた		0	0	rice field in a low place
+凹凸	おうとつ		1	0	unevenness; bumpiness; roughness; ruggedness|imbalance; inequality; unevenness; disparity
+凹面	おうめん		0	0	concavity|concave
+凹面鏡	おうめんきょう		0	0	concave mirror
+凹溜まり;窪溜まり	くぼたまり		0	0	hollow; pond in a hollow
+可からず	べからず		0	1	must not; should not; do not
+海馬;胡獱;魹	とど;トド		0	1	Steller sea lion (Eumetopias jubatus); northern sea lion
+蟹;蠏	かに;カニ		6	1	crab
+かに座;蟹座;蠏座	かにざ		0	0	Cancer (constellation); the Crab
+柿;柹	かき;カキ		6	0	kaki; Japanese persimmon (Diospyros kaki)
+幹事	かんじ		7	0	executive secretary; coordinator; organizer; person in charge of making arrangements
+幹事会	かんじかい		0	0	board of governors
+幹事長	かんじちょう		0	0	chief secretary (usu. of a party); secretary-general
+幹線	かんせん		4	0	main line; trunk line
+幹線道路	かんせんどうろ		0	0	main road; main thoroughfare
+幹竹割り	からたけわり		0	0	cutting straight down; cleaving (a person) in two
+幹部	かんぶ		7	0	management; (executive) staff; leaders; leadership
+幹部会	かんぶかい		0	0	board of directors
+幹流	かんりゅう		0	0	main current
+監理;幹理	かんり		4	0	superintendence; supervision; administration
+竿;棹	さお		6	0	rod; pole|neck (of a shamisen, etc.); shamisen|beam (i.e. the crossbar of a balance)|single line (esp. as a flying formation for geese)|penis
+凹み;窪み	くぼみ;へこみ=凹み		5	0	hollow; cavity; dent; depression
+窪む;凹む	くぼむ	5	0	0	to cave in; to become depressed; to sink
+絹	きぬ		7	0	silk
+絹織物	きぬおりもの		1	0	silk goods
+絹針	きぬばり		0	0	needle for silkwork
+絹地	きぬじ		0	0	silk fabrics
+絹布	けんぷ		1	0	silk; silk cloth
+絹本	けんぽん		0	0	silk canvas; artwork on silk
+絹綿	きぬわた		0	0	silk floss
+絹目	きぬめ		0	0	matte finish (e.g. of photographs)
+絹さや;絹莢	きぬさや		0	0	snow pea; snow peas; mange tout
+紅花	べにばな;こうか;ベニバナ;ベニハナ		1	0	safflower (Carthamus tinctorius); dyer's safflower
+紅梅	こうばい;べにうめ		1	0	red-blossomed plum tree; red Japanese apricot
+惹句	じゃっく		0	0	catchphrase (esp. in advertising)
+跡;迹;痕;址	あと		7	0	trace; tracks; mark; sign|site; remains; ruins|scar
+曹司	ぞうし		0	0	palace room for government officials or ladies in waiting|room inside a palace or private estate allocated to employees; person living in such a room|boarding house for trainee administrators (Ritsuryo period)
+曹長	そうちょう		0	0	master sergeant; sergeant major (JSDF)
+鷹	たか;タカ		5	1	hawk; falcon
+竹	たけ;タケ		7	0	bamboo (any grass of subfamily Bambusoideae)|middle (of a three-tier ranking system)
+竹とんぼ;竹蜻蛉	たけとんぼ		0	0	small wooden Japanese toy that flies when spun between the palms of one's hands
+竹の杖;竹のつえ	たけのつえ		0	0	bamboo rod (stick, pole)
+竹垣	たけがき		0	0	bamboo fence (hedge)
+竹串	たけぐし		0	0	bamboo skewer
+竹光	たけみつ		0	0	bamboo sword (resembling a katana, etc.); bamboo imitation sword|dull sword
+竹細工	たけざいく		1	0	bamboo work; bamboo ware
+竹材	ちくざい		0	0	bamboo material
+竹製	たけせい		0	0	made of bamboo
+竹叢;竹むら;篁	たかむら		0	0	bamboo grove
+竹槍;竹やり	たけやり;ちくそう=竹槍		0	0	bamboo spear
+竹刀	しない		1	0	bamboo sword (for kendo); bamboo fencing stick
+竹筒	たけづつ		0	0	container made by cutting a piece of bamboo lengthways; bamboo tube; bamboo cylinder
+竹馬	たけうま;ちくば		1	0	stilts (for walking)|hobby horse
+竹馬の友	ちくばのとも		0	0	childhood friend; old playmate
+竹やぶ;竹薮;竹藪	たけやぶ		0	0	bamboo grove
+竹林	ちくりん;たけばやし		1	0	bamboo thicket; bamboo grove
+竹輪	ちくわ		0	1	chikuwa; tube-shaped fish paste cake
+特に	とくに		7	0	particularly; especially; in particular; expressly
+特になし;特に無し	とくになし		0	0	nothing in particular; none in particular
+特異	とくい		7	0	unique; peculiar; singular
+特異性	とくいせい		0	0	singularity; peculiarity; idiosyncrasy; specificity
+特異値分解	とくいちぶんかい		0	0	singular value decomposition; singular value analysis
+特異点	とくいてん		0	0	singularity; singular point
+特記	とっき		1	0	special mention
+特技	とくぎ		6	0	special skill
+特急	とっきゅう		7	0	limited express (train for which a limited-express ticket is required)|limited express (train making a limited no. of stops)|great hurry
+特急券	とっきゅうけん		0	0	limited-express ticket (usu. needed in addition to a basic fare ticket); special-express ticket
+特級	とっきゅう		1	0	high grade; special grade; classy
+特許	とっきょ		7	0	patent; special permission; licence (license); concession|proprietary
+特許技術	とっきょぎじゅつ		0	0	patented technology
+特許権	とっきょけん		1	0	patent rights
+特許主	とっきょぬし		0	0	patentee; holder of a patent
+特許侵害	とっきょしんがい		0	0	patent infringement
+特許法	とっきょほう		0	0	Patent Act
+特許明細書	とっきょめいさいしょ		0	0	patent description; patent specifications
+特訓	とっくん		6	0	special training; intensive training; crash course
+特恵関税	とっけいかんぜい		1	0	preferential tariff; preferential duty
+特権	とっけん		7	0	privilege; special right
+特功	とっこう		0	0	special efficacy
+特効薬	とっこうやく		4	0	specific medicine; wonder drug; silver bullet
+特攻隊	とっこうたい		4	0	special attack unit; kamikaze unit; suicide squad
+特撮	とくさつ		1	0	special effects; SFX|tokusatsu (genre of live-action film or television drama that makes heavy use of special effects, e.g. Godzilla)
+特産	とくさん		6	0	being produced in a particular region; local specialty
+特産物	とくさんぶつ		0	0	local specialty; special product (of a region)
+特使	とくし		5	0	special envoy
+特質	とくしつ		6	0	characteristic; feature; special quality
+特赦	とくしゃ		1	0	special pardon; (general) amnesty
+特殊	とくしゅ		7	0	special; particular; peculiar; unique
+特殊機能	とくしゅきのう		0	0	special function
+特殊鋼	とくしゅこう		0	0	special steel
+特殊撮影	とくしゅさつえい		1	0	special effects; SFX
+特殊性	とくしゅせい		0	0	special characteristics; peculiarity; distinctiveness
+特殊部隊	とくしゅぶたい		0	0	special forces
+特殊法人	とくしゅほうじん		5	0	semigovernmental corporation
+特ダネ;特種	とくダネ=特ダネ;とくだね=特種		0	0	exclusive news; scoop
+特需	とくじゅ		1	0	emergency demands; special procurement (particularly in time of war)
+特集;特輯	とくしゅう		7	0	feature (e.g. newspaper); special edition; report
+特賞	とくしょう		1	0	special prize
+特色	とくしょく		7	0	characteristic; feature; idiosyncrasy; personal colour|spot color (in printing)
+特性	とくせい		5	0	special characteristic; special quality; trait; idiosyncrasy
+特製	とくせい		4	0	special make; deluxe
+特待	とくたい		0	0	special treatment; priority
+特待生	とくたいせい		0	0	scholarship student
+特大	とくだい		4	0	extra-large; king-size
+特段	とくだん		4	0	exceptional; unusual; special|especially; exceptionally; unusually
+特徴	とくちょう		7	0	feature; trait; characteristic; peculiarity
+特徴抽出	とくちょうちゅうしゅつ		0	0	feature extraction
+特徴量	とくちょうりょう		0	0	feature value
+特長	とくちょう		1	0	forte; merit
+特定	とくてい		7	0	specific; particular; designated; special|specifying; designating; identifying; pinpointing
+特典	とくてん		4	0	privilege; special favor; special favour; benefit
+特派	とくは		1	0	send specially; special envoy
+特派員	とくはいん		5	0	(special) correspondent (e.g. for a newspaper)|representative; delegate
+特売	とくばい		6	0	special sale
+特筆	とくひつ		4	0	special mention
+特筆すべき	とくひつすべき		0	0	worthy of special mention
+特別	とくべつ		7	0	special; particular; extraordinary; exceptional
+特別エディション	とくべつエディション		0	0	special edition
+特別委	とくべつい		0	0	special committee
+特別行政区	とくべつぎょうせいく		0	0	special administrative region of China (e.g. Hong Kong); SAR
+特別総会	とくべつそうかい		0	0	special meeting
+特別幕僚	とくべつばくりょう		0	0	special staff
+特報	とくほう		0	0	news flash
+特命	とくめい		1	0	special directive; special order|special mission; special appointment
+特約	とくやく		4	0	special contract; special agreement; rider (insurance)
+特有	とくゆう		7	0	characteristic (of); peculiar (to)
+特例	とくれい		5	0	special case; exception
+虹;霓	にじ		6	0	rainbow
+虹彩	こうさい		0	0	iris (of the eye)
+虹色	にじいろ		0	0	rainbow-colored; rainbow-coloured
+培う	つちかう	5	1	0	to cultivate; to foster
+培養	ばいよう		4	0	cultivation; nurture; culture
+培養液	ばいようえき		0	0	culture fluid; culture solution; broth
+批准	ひじゅん		5	0	ratification
+批点	ひてん		0	0	correction marks
+非難;批難	ひなん		7	0	criticism; blame; censure; attack
+批判	ひはん		7	0	criticism; judgement; judgment; comment
+批判的	ひはんてき		5	0	critical; judgmental
+批評	ひひょう		7	0	criticism; review; commentary
+批評家	ひひょうか		0	0	critic
+批評眼	ひひょうがん		0	0	critical eye
+豹変;ひょう変	ひょうへん		0	0	sudden change; complete change
+腹;肚	はら		7	0	abdomen; belly; stomach|womb|one's mind; one's real intentions; one's true motive|courage; nerve; willpower|generosity; magnanimity
+腹案	ふくあん		0	0	one's plan
+腹違い	はらちがい		0	0	(brother and sister) born of a different mother
+腹巻き;腹巻	はらまき		0	0	haramaki; bellyband; stomach band; stomach covering (worn for warmth)|torso armour that opens at the back; haramaki
+腹筋	ふっきん;ふくきん;はらすじ		1	0	sit-up|abdominal muscles; abs
+腹黒い	はらぐろい	i	0	0	mean; malicious; scheming; wicked
+腹笑い	ふくわらい		0	0	belly laugh
+腹上死	ふくじょうし		0	0	death during sexual intercourse
+腹心	ふくしん		4	0	one's confidant; trusted friend; trusted retainer
+腹切り;腹切	はらきり		0	0	harakiri; seppuku; ritual suicide by disembowelment
+腹痛	ふくつう;はらいた		4	0	stomach ache; abdominal pain
+腹ばい;腹這い	はらばい		0	0	lying on one's belly; crawling on one's belly; belly crawl
+腹部	ふくぶ		4	0	abdomen
+腹膜	ふくまく		0	0	peritoneum
+腹膜炎	ふくまくえん		1	0	peritonitis
+腹立たしい	はらだたしい	i	1	0	irritating; aggravating; upsetting
+腹立ち	はらだち		0	0	anger
+腹話術	ふくわじゅつ		0	0	ventriloquism
+仏;佛;𠏹	ほとけ		5	0	Buddha; Shakyamuni|Buddhist image; figure of Buddha|the dead; dead person; departed soul|merciful person
+米ソ	べいソ		0	0	American-Soviet
+米ドル	べいドル		0	0	US dollar
+米英仏蘭	べいえいぶつらん		0	0	USA, Britain, France and the Netherlands
+米価	べいか		7	0	rice price
+米海軍	べいかいぐん		0	0	US Navy
+米海兵隊	べいかいへいたい		0	0	US Marine Corps
+米議会	べいぎかい		0	0	US Congress
+米空軍	べいくうぐん		0	0	US Air Force
+米軍	べいぐん		0	0	US armed forces
+米語	べいご		0	0	American English
+米航空宇宙局	べいこうくううちゅうきょく		0	0	National Aeronautics and Space Administration; NASA
+米国	べいこく		5	0	(United States of) America; USA; US
+米国人	べいこくじん		0	0	American person
+米国大学入学共通試験	べいこくだいがくにゅうがくきょうつうしけん		0	0	scholastic aptitude test; SAT; entrance test for US universities
+米国民	べいこくみん		0	0	American (citizen)
+米穀	べいこく		4	0	rice
+米作	べいさく		1	0	rice crop
+米寿	べいじゅ		1	0	88th birthday
+米上院	べいじょういん		0	0	US Senate
+米俗	べいぞく		0	0	American English colloquialism; American slang
+米東部時間	べいとうぶじかん		0	0	Eastern Standard Time (US)
+米麦	べいばく		0	0	rice and barley; corn
+米飯	べいはん		4	0	cooked rice
+米粉	こめこ;べいふん		1	0	rice flour
+米陸軍	べいりくぐん		0	0	US Army
+米連邦航空局	べいれんぽうこうくうきょく		0	0	Federal Aviation Administration; FAA
+米話	べいわ		0	0	American spoken English
+別	べつ;べち		5	0	distinction; difference; discrimination|separate; different; another; extra|exception; exclusion|classified by; ranked by; according to
+別して	べっして		0	0	especially; particularly
+別に	べつに		7	0	(not) particularly; (not) especially; (not) specially|separately; apart; additionally; extra
+別意	べつい		0	0	different opinion; different thought; another intention|regret at parting; sadness of parting
+別院	べついん		4	0	branch temple
+別宴	べつえん		0	0	farewell dinner
+別家	べっけ;べっか		0	0	branch family; cadet family; setting up a branch family|leaving one's employer to set up a new shop with the same name
+別科	べっか		0	0	special course; another course
+別格	べっかく		1	0	special; extraordinary
+別勘定	べつかんじょう		0	0	separate account
+別巻	べっかん		1	0	separate volume; extra issue
+別間	べつま		0	0	separate room; special room
+別館	べっかん		4	0	annex (to a building); annexe; extension; supplementary building
+別記	べっき		0	0	addendum; supplementary material; afterword; postscript
+別儀;別義	べつぎ;べちぎ		0	0	separate matter|different meaning
+別居	べっきょ		6	0	separation; living apart
+別業	べつぎょう		0	0	villa; another line of work
+別形	べっけい		0	0	another form (of a character)
+別件	べっけん		0	0	separate case; another matter
+別言	べつげん		0	0	other words
+別言すれば	べつげんすれば		0	0	in other words
+別個;別箇	べっこ		6	0	another; different; separate; discrete
+別戸	べっこ		0	0	separate house
+別後	べつご		0	0	since we parted
+別口	べつくち		0	0	different item; different lot
+別行	べつぎょう		0	0	another line
+別項	べっこう		1	0	special heading; separate paragraph
+別号	べつごう		0	0	another name
+別懇	べっこん		0	0	intimacy
+別冊;別册	べっさつ		4	0	separate volume; extra issue; supplement; additional volume
+別仕立て	べつしたて		0	0	tailor-made
+別使	べっし		0	0	special messenger; another messenger
+別紙	べっし		1	0	enclosure; annex; separate sheet; accompanying sheet
+別事	べつじ		0	0	another affair; mishap
+別時	べつじ		0	0	another time; time of separation
+別辞	べつじ		0	0	farewell address; parting words
+別室	べっしつ		4	0	separate room; another room|special room
+別種	べっしゅ		1	0	another kind; distinct species; variety
+別除権	べつじょけん		0	0	right of exclusion
+別称	べっしょう		0	0	alias; pseudonym; pen name; nom de plume
+別状;別条	べつじょう		1	0	something unusual; something wrong; mishap; accident
+別世界	べっせかい		1	0	another world
+別製	べっせい		0	0	special make
+別席	べっせき		0	0	different seat; special seat; separate room|temporary rank after merging of two separate rankings in 1930s
+別染め	べつぞめ		0	0	special dyeing
+別荘	べっそう		7	0	holiday house; vacation home; villa|prison; jail
+別送	べっそう		0	0	separate mail; separate shipment
+別宅	べったく		0	0	secondary residence
+別段	べつだん;べちだん		1	0	particular; special|(not) particularly; (not) especially
+別珍	べっちん		0	0	velveteen
+別邸	べってい		1	0	secondary residence; vacation home; villa
+別天地	べってんち		1	0	another world
+別殿	べつでん		0	0	palace annex; shrine annex
+別途	べっと		4	0	separate; special; another|separately
+別棟	べつむね;べっとう		1	0	separate building; outbuilding; outhouse
+別当	べっとう		1	0	groom; footman; stableman; equerry|steward; intendant
+別堂	べつどう		0	0	separate building
+別納	べつのう		0	0	separate payment|separate delivery
+別派	べっぱ		0	0	different sect; different party; different school
+別配達	べつはいたつ		0	0	special delivery
+別売り;別売	べつうり;べつばい=別売		0	0	selling separately; not being included in the price
+別表	べっぴょう		5	0	annexed (statistical) table
+別封で	べっぷうで		0	0	under separate cover
+別物	べつもの		1	0	another thing; exception; special case
+別便	べつびん		0	0	separate post; separate mail; separate cover
+別便で	べつびんで		0	0	by separate post
+別報	べっぽう		0	0	another report
+別法	べっぽう		0	0	different method
+別なく;別無く	べつなく		0	0	irrespective (e.g. of age); without discrimination; without distinction
+別問題	べつもんだい		6	0	different thing; another question; different case
+別離	べつり		1	0	parting; separation
+別路	べつろ		0	0	different road
+別誂え	べつあつらえ		0	0	special order
+蔑視	べっし		1	0	contempt; derision; slight; disdain
+便	べん		0	0	convenience; service; facility; accommodation|excreta (esp. faeces); excrement; stool
+便じる	べんじる	1	0	0	to satisfy; to answer the purpose; to make convenient
+便ずる	べんずる	1	0	0	to satisfy; to answer the purpose; to make convenient
+便意	べんい		0	0	call of nature; urge to urinate or defecate (esp. to defecate)
+便衣	べんい		0	0	everyday clothes (in China); ordinary clothes
+便衣隊	べんいたい		0	0	plain-clothes soldiers (esp. of the Chinese Army during the Second Sino-Japanese War); mufti corps
+便益	べんえき		0	0	convenience; benefit; profit
+便管	べんかん		0	0	sewer pipe
+便器	べんき		1	0	toilet bowl; urinal; chamber pot; bedpan
+便宜	べんぎ;びんぎ		7	0	convenience; accommodation; advantage; benefit
+便宜主義	べんぎしゅぎ		0	0	opportunism; expediency
+便宜上	べんぎじょう		0	0	for convenience; as a matter of convenience
+便座	べんざ		0	0	toilet seat
+便所	べんじょ		6	0	toilet; lavatory; water closet; restroom
+便通	べんつう		0	0	bowel movement
+便秘	べんぴ		4	0	constipation
+便服	べんぷく		0	0	everyday clothes; ordinary clothes; casual wear
+便法	べんぽう		1	0	handy method; shortcut; expedient
+便利	べんり		7	0	convenient; handy; useful
+便利さ	べんりさ		4	0	convenience; handiness; usefulness
+便利屋	べんりや		0	0	handyman; utility man; odd-job man
+便壺	べんつぼ;べんこ		0	0	night-soil vault; clay pot used to collect feces in an outhouse
+勉学	べんがく		6	0	study; pursuit of knowledge
+勉強	べんきょう		7	0	study|diligence|discount; reduction
+勉強家	べんきょうか		0	0	diligent student; studious person
+勉強中	べんきょうちゅう		3	0	while studying
+勉励	べんれい		0	0	diligence
+弁;辯;瓣;辨	べん		5	0	speech; tongue; talk; eloquence|dialect; brogue; accent|bento; Japanese box lunch|petal|valve
+弁じる	べんじる	1	0	0	to speak; to talk; to argue; to manage
+弁じ立てる	べんじたてる	1	0	0	to speak eloquently; to talk volubly
+弁ずる	べんずる	1	0	0	to manage; to dispose of; to carry through; to distinguish
+弁解;辯解	べんかい		6	0	explanation (e.g. for one's actions); excuse; justification; defense
+弁慶;辨慶	べんけい		4	0	strong person; person putting on a brave front|bamboo tube with holes drilled in it (used as a stand for kitchen utensils, fans, etc.)|checks; plaid; checked pattern
+弁慶の泣き所	べんけいのなきどころ		0	0	Achilles heel; one's weak point; shin
+弁慶蟹	べんけいがに;ベンケイガニ		0	1	Sesarmops intermedium (species of grapsoid crab)
+弁慶格子	べんけいごうし		0	0	checked pattern; plaid
+弁慶縞	べんけいじま		0	0	checks; plaid; checked pattern
+弁慶草	べんけいそう;ベンケイソウ		0	1	orpine (any plant of family Crassulaceae, esp. the garden stonecrop, Hylotelephium erythrostictum)
+弁護	べんご		7	0	defense; defence; pleading; advocacy
+弁護依頼人	べんごいらいにん		0	0	(lawyer's) client
+弁護士	べんごし		7	0	lawyer; attorney
+弁護士会	べんごしかい		0	0	bar association
+弁護者	べんごしゃ		0	0	proponent; defender; advocate
+弁護人	べんごにん		4	0	counsel; defender; advocate
+弁護団	べんごだん		0	0	team of lawyers; defense team; defence team
+弁護料	べんごりょう		0	0	lawyer's fee
+弁口	べんこう		0	0	speech; manner of speaking
+弁座	べんざ		0	0	valve seat
+弁才	べんさい		0	0	eloquence; oratorical talent
+弁済;辨済	べんさい		6	0	repayment; settlement (of a debt); paying off; reimbursement (of expenses)
+弁財天;弁才天;辨財天;辯才天	べんざいてん;べざいてん=弁財天,弁才天		0	0	Benzaiten; Saraswati; goddess of music, eloquence, also wealth and water
+弁士;辯士	べんし		1	0	lecturer; rhetorician; orator|narrator in Japanese silent cinema; film interpreter
+弁者	べんしゃ		0	0	speaker; orator
+弁償	べんしょう		6	0	reimbursement; compensation; reparation; indemnity
+弁償金	べんしょうきん		0	0	reparation; indemnity; compensation; reimbursement
+弁証	べんしょう		0	0	demonstration; proof
+弁証学	べんしょうがく		0	0	apologetics
+弁証法	べんしょうほう		0	0	dialectic; dialectics
+弁証論	べんしょうろん		0	0	apologetics; dialectics
+弁舌;辯舌	べんぜつ		1	0	speech; eloquence; manner of speaking; manner of expression
+弁疏	べんそ		0	0	excuse; plea; defense; defence
+弁当;辨當;弁當;辨当	べんとう		7	0	bento; Japanese box lunch
+弁当屋	べんとうや		0	0	lunch vendor
+弁当箱	べんとうばこ		0	0	lunch box
+弁難	べんなん		0	0	denunciation; criticism
+弁髪;ベン髪;辮髪	べんぱつ=弁髪,辮髪;ベンぱつ=ベン髪		0	0	pigtail; queue; cue
+弁別	べんべつ		0	0	distinguishing; distinction; discrimination; telling apart
+弁膜	べんまく		0	0	valve (of the heart and the veins)
+弁務官	べんむかん		5	0	commissioner
+弁明;辯明;辨明	べんめい		6	0	explanation; excuse; clarification; vindication
+弁理	べんり		0	0	management
+弁理士	べんりし		1	0	patent attorney; patent agent
+弁論;辯論	べんろん		6	0	discussion; debate; argument
+弁論大会	べんろんたいかい		0	0	speech contest
+鞭撻	べんたつ		0	0	encouragement; urging; spurring on|chastising by whipping
+明日葉;鹹草	あしたば;あしたぐさ=鹹草;アシタバ		0	1	Angelica keiskei (species of angelica, a herb of the parsley family)
+役	えき;えだち		0	0	war; campaign; battle
+役	やく		7	0	role; assignment; responsibility; duty|position (of responsibility); post; office|part (in a play, film, etc.); role; character|scoring combination (in mahjong, card games, etc.); meld; hand; yaku
+役に立つ;役にたつ;やくに立つ	やくにたつ	5	6	0	to be helpful; to be useful
+役員	やくいん		5	0	director; executive|officer; official; person in charge
+役割;役割り	やくわり		7	0	part; assigning (allotment of) parts; role; duties
+役者	やくしゃ		7	0	actor; actress|man of wits; clever person; cunning fellow
+役所	やくしょ		7	0	government office; public office
+役場	やくば		6	0	town hall
+役職	やくしょく		5	0	post; official position|managerial position; executive position
+役人	やくにん		7	0	government official
+役得	やくとく		0	0	perquisite; perk; side benefit; emoluments
+役柄	やくがら		4	0	role
+役目	やくめ		7	0	duty; role; function
+役立つ;役だつ	やくだつ	5	6	0	to be useful; to be helpful; to serve the purpose
+林檎;苹果	りんご;へいか=苹果;ひょうか=苹果;りゅうごう=林檎;りんきん=林檎;りんき=林檎;リンゴ		6	1	apple (fruit)|apple tree (Malus pumila)
+冕	べん		0	0	benkan (type of square ceremonial crown)
+冕冠	べんかん		0	0	benkan; square-topped ceremonial crown with jeweled tassels
+冪;羃;巾	べき		0	0	exponent; power
+べき乗;冪乗	べきじょう		0	0	exponentiation; power
+塹壕	ざんごう		0	0	trench; dugout
+罹患;り患;羅患	りかん		1	0	contracting a disease
+罹災;り災	りさい		0	0	suffering (from a calamity); affliction
+罹災者	りさいしゃ		0	0	victims; sufferers
+罹災民	りさいみん		0	0	victims; sufferers
+罹病	りびょう		0	0	contraction of a disease; morbidity
+胼胝;胝	たこ;べんち=胼胝;へんち=胼胝		0	1	callus; callosity; corn
+蛹	さなぎ		0	0	chrysalis; pupa
+蛹化	ようか		0	0	pupation
+蛹虫	ようちゅう		0	0	pupa; chrysalis
+雹	ひょう;ヒョウ		0	0	hail (esp. hailballs 5 mm or greater)
+鹹湖	かんこ		0	0	salt lake; lagoon
+鹹水	かんすい		0	0	brackish water; brine; salt water
+鹹味	かんみ		0	0	saltiness
+鼈	すっぽん;べつ;スッポン		0	1	Chinese soft-shelled turtle (Pelodiscus sinensis); soft-shelled turtle (Trionychidae)|trap door located on the walkway in a kabuki theatre|bilge pump (used on traditional Japanese ships)
+鼈甲;べっ甲	べっこう		0	0	tortoiseshell (of the hawksbill turtle); bekko|tortoiseshell (esp. of the Chinese soft-shelled turtle)
+鼈甲色	べっこういろ		0	0	amber (colour, color)
+窪地;凹地;くぼ地	くぼち;おうち=凹地		0	0	hollow; low ground; basin; pit
+凹版	おうはん;おうばん		0	0	intaglio (printing)
+幹	みき;かん		7	0	(tree) trunk; (arrow) shaft; (tool) handle; backbone
+紅	くれない;べに;こう		7	0	deep red; crimson|rouge; lipstick
+紅色	こうしょく;べにいろ;くれないいろ		1	0	red (color, colour)
+値;価;價	あたい		7	0	price; cost|value; worth; merit|value
+別人	べつじん;べつにん		4	0	different person; another person; someone else; changed man
+別名	べつめい;べつみょう		6	0	alias; pseudonym; pen name; nom de plume
+便殿	びんでん;べんでん		0	0	emperor's temporary place of sojourn
+便覧	びんらん;べんらん		0	0	handbook; manual; compendium
+弁駁;辯駁	べんばく;べんぱく		0	0	refutation; contradiction; rebuttal; disproof
+包む;裹む	つつむ	5	7	0	to wrap up; to pack; to bundle; to do up|to cover; to envelop; to shroud; to engulf|to conceal (a feeling); to hide|to give (money in an envelope; as a wedding gift, funeral offering, etc.)
+絹糸;繭糸	けんし;きぬいと		6	0	silk thread
+竹の子;筍;笋	たけのこ;たかんな=筍,笋;たかむな=筍,笋;たこうな=筍,笋		1	1	bamboo shoot|inexperienced doctor; quack
+別杯;別盃	べっぱい		0	0	farewell cup; farewell dinner
+別嬪;別品	べっぴん		0	1	beautiful woman; pretty girl|high-quality goods; special article
+別働隊;別動隊	べつどうたい		1	0	flying column; detached force
+別々;別別	べつべつ		7	0	separate; respective
+別々に;別別に	べつべつに		0	0	separately; apart; severally; individually
+便佞;便侫	べんねい		0	0	flattery; adulation
+便々;便便	べんべん		0	0	protuberant; paunchy|idly
+弁天	べんてん		1	0	Benten (goddess of arts and wisdom)
+巻雲;巻き雲;絹雲	けんうん=巻雲,絹雲;まきぐも=巻雲,巻き雲		0	0	cirrus (cloud)
+鷹揚;大様	おうよう=鷹揚;おおよう;ようよう=鷹揚		0	0	large-hearted; generous; liberal; open-handed|placid; composed; cool; collected
+罹る	かかる	5	5	1	to contract (a disease); to suffer from
+塩辛い;鹹い	しおからい;からい=鹹い	i	6	0	salty (taste); briny
+腹一杯;腹いっぱい	はらいっぱい		5	0	full stomach; bellyful; (eat) heartily|to one's heart's content
+べら棒;箆棒;篦棒;便乱坊	べらぼう;ベラボー		0	1	absurd; unreasonable; awful; terrible|fool; idiot
+陪従	ばいじゅう;べいじゅう		0	0	waiting upon; attending on; accompanying
+批議	ひぎ		0	0	blaming; criticizing; criticising
+惹起	じゃっき		0	0	bringing about; cause; provocation
+特設	とくせつ		4	0	setting up specially; special installation
+培地	ばいち		0	0	culture medium; growth medium
+培養基	ばいようき		0	0	(culture) medium
+米貨	べいか		0	0	American currency; US dollar
+米西戦争	べいせいせんそう		0	0	Spanish-American War
+竹簡	ちくかん		0	0	bamboo writing strip
+役牛	えきぎゅう		0	0	work cow; work cattle
+役務	えきむ		1	0	labor; labour; service
+腹背	ふくはい		0	0	back and front; opposition in the heart
+腹が減る;腹がへる	はらがへる	5	0	0	to become hungry
+腹が下る	はらがくだる	5	0	0	to have loose bowels
+腹が立つ;腹がたつ	はらがたつ	5	0	0	to get angry; to take offense; to take offence; to be furious
+腹下し	はらくだし		0	0	laxative; purgative; evacuant|loose bowels; diarrhea; diarrhoea
+腹を据える	はらをすえる	1	0	0	to make up one's mind
+腹の虫	はらのむし		0	0	roundworm (Ascaris lumbricoides); mawworm; intestinal worm|(metaphor for) location of one's feelings or sentiments|(metaphor for) empty stomach; feeling of hunger
+腹の虫がおさまらない;腹の虫が治まらない;腹の虫が納まらない	はらのむしがおさまらない		0	0	cannot contain one's anger; can't contain myself; staying angry
+豹	ひょう;ヒョウ		1	1	leopard (Panthera pardus)
+	ベビィドール;ベビィードール;ベビードール;ベビィ・ドール;ベビー・ドール		0	0	baby doll
+	べこべこ		0	0	empty; hungry
+可し	べし		0	1	shall; should; must
+がに股;ガニ股;蟹股	がにまた=がに股,蟹股;ガニまた=ガニ股		0	0	bowlegs; bandy legs
+腹減った	はらへった		0	0	I'm hungry
+便利帳	べんりちょう		0	0	(convenience) guide
+特化	とっか		1	0	specialization; specialisation
+竹箆;竹篦	しっぺい;しっぺ		0	0	bamboo stick used to strike meditators into greater wakefulness (in Zen Buddhism)|striking someone's wrist with one's index and middle finger
+腹芸	はらげい		0	0	expressing oneself without words or gestures; force of personality
+	ベヒーモス		0	0	behemoth
+腹帯	はらおび;ふくたい		0	0	bellyband|maternity belt|(saddle) girth
+腹腔	ふっこう;ふくこう;ふくくう		1	0	abdominal cavity
+鷹匠	たかじょう		1	0	falconer; hawker
+米価審議会	べいかしんぎかい		0	0	Rice Price Deliberative Council
+批准書	ひじゅんしょ		0	0	instrument of ratification
+役立てる	やくだてる	1	1	0	to put to use; to make use of; to turn to account
+特価	とっか		1	0	special price; bargain price
+特恵	とっけい		0	0	preferential treatment; special favour or benefit; special favor or benefit
+特写	とくしゃ		0	0	exclusive photographing (e.g. for a magazine)
+特等	とくとう		1	0	special quality, class or grade
+巻積雲;絹積雲	けんせきうん		0	0	cirrocumulus
+絹糸紡績	けんしぼうせき		0	0	silk spinning
+絹物	きぬもの		0	0	silk goods
+絹絵	きぬえ		0	0	picture on silk
+絹ごし;絹漉し	きぬごし		0	0	filtering through silk cloth; straining through silk cloth
+模本;摸本;摹本	もほん		0	0	copy of an original manuscript, picture, piece of calligraphy, etc.
+瞥見	べっけん		0	0	glance; glimpse; cursory view
+別立て	べつだて		0	0	separate dealings or charges
+別刷り	べつずり		1	0	excerpt; offprint; printed separately
+別命	べつめい		0	0	another or separate order
+別封	べっぷう		0	0	under separate cover; accompanying letter
+別途支出	べっとししゅつ		0	0	special outlay
+別途積立金	べっとつみたてきん		0	0	special reserve (fund); contingent reserve
+別途預金	べっとよきん		0	0	special deposit
+弁証法的	べんしょうほうてき		0	0	dialectic
+弁証法的唯物論	べんしょうほうてきゆいぶつろん		0	0	dialectical materialism
+弁護士事務所	べんごしじむしょ		0	0	law office; lawyer's office; attorney's office
+タカ派;鷹派;たか派	タカは=タカ派;たかは=鷹派,たか派		0	0	hawks; hardline faction; hardliner
+鷹狩り;鷹狩	たかがり		0	0	falconry
+竹矢来	たけやらい		0	0	bamboo enclosure
+竹竿	たけざお		0	0	bamboo pole
+竹の園生	たけのそのう		0	0	bamboo garden; the imperial family
+竹箆	たけべら		0	0	bamboo spatula
+しっぺ返し;竹箆返し;竹篦返し	しっぺがえし;しっぺいがえし=竹箆返し,竹篦返し		0	0	returning tit for tat; retaliating
+竹縁	たけえん		0	0	veranda with bamboo flooring
+竹簀	たけす		0	0	bamboo screen or blind
+米中	べいちゅう		0	0	America and China; Sino-American
+米仏	べいふつ		0	0	America and France; American-French
+米収	べいしゅう		0	0	rice crop or harvest
+米材	べいざい		0	0	American (and-or Canadian) wood
+米英	べいえい		0	0	America and Britain; American-British
+米松	べいまつ		0	0	common Douglas fir (Pseudotsuga menziesii)
+米独	べいどく		0	0	America and Germany; American-German
+米食	べいしょく		1	0	rice-based or centered diet (centred)
+米産	べいさん		1	0	rice production
+米産地	べいさんち		0	0	rice-producing region
+米塩	べいえん		0	0	rice and salt; the necessities of life
+米穀通帳	べいこくつうちょう		0	0	rice-ration book
+米綿	べいめん		0	0	American cotton
+米銭	べいせん		0	0	rice and money; money to purchase rice
+役人風	やくにんかぜ		0	0	(putting on the) airs of an official
+役人根性	やくにんこんじょう		0	0	bureaucratism; bureaucratic nature
+役力士	やくりきし		0	0	(member of one of) the top four ranks of sumo wrestlers
+役不足;約不足	やくぶそく		0	0	dissatisfaction with the work (role) given to one; feeling oneself above the given work (role)|not up to the task; (being) out of one's depth
+役夫	えきふ		0	0	laborer; labourer
+役付き	やくづき;やくつき		0	0	holding a position of responsibility
+役目柄	やくめがら		0	0	by virtue of one's office; in the nature of one's duties
+役名	やくめい		1	0	official title
+役回り;役まわり	やくまわり		4	0	role; part; duty
+役宅	やくたく		0	0	government housing for officials
+役向き	やくむき		0	0	nature of one's position
+役員会	やくいんかい		0	0	board or officer's meeting
+役員報酬	やくいんほうしゅう		0	0	officer's compensation or remuneration
+役畜	えきちく		0	0	beasts of burden
+役務賠償	えきむばいしょう		0	0	reparation in the form of service
+役替え	やくがえ		0	0	change of post
+役僧	やくそう		0	0	priest in charge of a temple's clerical duties
+役儀	やくぎ		0	0	role; duty; responsibility
+役職手当	やくしょくてあて		0	0	executive allowance
+雹害	ひょうがい		0	0	hail damage
+腹八分	はらはちぶ		0	0	eating moderately; moderation in eating; eating until 80% full
+腹子	はらこ		0	0	fish eggs; roe
+腹中	ふくちゅう		0	0	within one; at heart
+腹水	ふくすい		0	0	ascites; abdominal dropsy
+腹汚い;腹穢い	はらぎたない	i	0	0	black-hearted; nasty
+腹当て	はらあて		0	0	bellyband; apron; bib|breastplate
+腹式呼吸	ふくしきこきゅう		1	0	diaphragmatic breathing; abdominal breathing
+腹囲	ふくい		0	0	girth of the abdomen
+腹足類	ふくそくるい		0	0	gastropods
+腹具合	はらぐあい		0	0	condition of one's stomach
+腹変り;腹変わり	はらがわり		0	0	half-sibling
+腹持ち;腹持	はらもち		0	0	feeling of fullness; ability of a food to fill you up
+腹ごしらえ;腹拵え	はらごしらえ		0	0	having a meal (before doing something); fortifying oneself with a meal
+腹時計	はらどけい		0	0	one's internal clock
+腹掛け	はらがけ		0	0	workman's apron; bib
+腹鼓	はらつづみ		0	0	drumming on one's belly; having one's fill
+腹蔵	ふくぞう		0	0	reserving one's thoughts
+腹壁	ふくへき		0	0	abdominal wall
+腹づもり;腹積もり;腹積り	はらづもり		0	0	plan; intention
+腹癒せ;腹癒;腹いせ;腹イセ	はらいせ=腹癒せ,腹癒,腹いせ;はらイセ=腹イセ		0	0	retaliation; revenge
+培養土	ばいようど		0	0	potting soil; planting mix; compost
+特出	とくしゅつ		0	0	prominence; superiority
+特立	とくりつ		0	0	prominence; independence
+特旨	とくし		0	0	special consideration (esp. of a monarch, emperor, etc.); special favour
+特別区	とくべつく		4	0	special ward; administrative subdivision of a prefecture that has a directly elected mayor and assembly|special economic zone (China)|special administrative region of China (e.g. Hong Kong)
+特別引出し権	とくべつひきだしけん		0	0	special drawing rights; SDR
+特別号	とくべつごう		0	0	special number; special issue
+特別弁護人	とくべつべんごにん		0	0	special counsel
+特別会計	とくべつかいけい		0	0	special account
+特別法	とくべつほう		0	0	special law
+特別国会	とくべつこっかい		0	0	special Diet session; special session of the Diet; Diet session required to be convoked within thirty days of a general election
+特別委員会	とくべついいんかい		0	0	special committee; ad hoc committee
+特別急行	とくべつきゅうこう		0	0	limited express (train for which a limited-express ticket is required)|limited express (train making a limited no. of stops)
+特別配当金	とくべつはいとうきん		1	0	special dividend
+特別配当	とくべつはいとう		0	0	special dividend
+特別機	とくべつき		0	0	special plane
+特売品	とくばいひん		0	0	bargain goods
+特売場	とくばいじょう		0	0	bargain floor or basement
+特価品	とっかひん		0	0	bargain item
+特命全権大使	とくめいぜんけんたいし		0	0	ambassador extraordinary and plenipotentiary
+特命全権公使	とくめいぜんけんこうし		0	0	minister extraordinary and plenipotentiary
+特効	とっこう		0	0	(having) striking effects; (producing) dramatic results; of particular efficacy
+特免	とくめん		0	0	special exemption; dispensation
+特注	とくちゅう		1	0	special order (goods); custom (made); bespoke
+特定銘柄	とくていめいがら		0	0	(historical) designated speculative stocks
+特定郵便局	とくていゆうびんきょく		0	0	special post office
+特発	とくはつ		0	0	idiopathy|special train (bus, etc.)
+特待券	とくたいけん		0	0	complimentary ticket
+特科兵	とっかへい		0	0	support soldier
+特級酒	とっきゅうしゅ		0	0	highest or finest quality sake
+特約店	とくやくてん		0	0	agency; official dealership; distributor
+特殊学級	とくしゅがっきゅう		0	0	special class for handicapped children
+特殊潜航艇	とくしゅせんこうてい		0	0	special purpose submarine (esp. Japanese midget submarines used in WWII)
+特殊取扱郵便	とくしゅとりあつかいゆうびん		0	0	special mail
+特高	とっこう		1	0	Special Higher Police (1911-1945); police unit controlling political thought and expression
+特高警察	とっこうけいさつ		0	0	Special Higher Police (1911-1945); police unit controlling political thought and expression
+特捜	とくそう		5	0	special investigation
+特称	とくしょう		0	0	special name; special designation
+特配	とくはい		0	0	special ration; special bonus or dividend
+特務	とくむ		0	0	special duty
+特務機関	とくむきかん		0	0	secret military agency; secret service
+特産品	とくさんひん		0	0	local specialty; special product (of a region)
+特異体質	とくいたいしつ		0	0	idiosyncrasy
+特許庁	とっきょちょう		4	0	Patent Office; Patent Agency
+特許料	とっきょりょう		0	0	patent fee; royalty
+特進	とくしん		1	0	special promotion (in rank or grade)
+特装	とくそう		1	0	specially equipped; customized; customised
+特筆大書	とくひつたいしょ		0	0	(printed or written in) large letters
+特集号	とくしゅうごう		0	0	special number
+特集記事	とくしゅうきじ		0	0	special feature article
+特電	とくでん		0	0	special telegram or dispatch (despatch)
+特種	とくしゅ		0	0	special kind
+特認	とくにん		0	0	special approval
+特権階級	とっけんかいきゅう		0	0	privileged class
+特選;特撰	とくせん		4	0	special selection; special approval|special prize; highest honours
+蟹工船;蠏工船	かにこうせん		0	0	crab-canning boat
+かに玉;蟹玉;蠏玉	かにたま		0	0	Chinese dish with fried egg and crab
+蟹缶;蠏缶	かにかん		0	0	canned crab
+勉強部屋	べんきょうべや		0	0	study room
+蔑称	べっしょう		0	0	disparaging words; derogatory term; insult; epithet
+紅しょうが;紅ショウガ;紅生姜;紅生薑	べにしょうが=紅しょうが,紅生姜,紅生薑;べにショウガ=紅ショウガ		0	0	red pickled ginger
+紅白粉	べにおしろい		0	0	makeup
+紅差し指	べにさしゆび		0	0	ring finger
+紅粉	べにこ;こうふん		0	0	powdered rouge
+紅殻	べにがら		0	0	red iron oxide; rouge
+紅雀	べにすずめ;ベニスズメ		0	1	red avadavat (Amandava amandava); strawberry finch; red munia
+紅猿子	べにましこ;ベニマシコ		0	1	long-tailed rosefinch (Uragus sibiricus)
+紅鮭	べにざけ;ベニザケ		0	1	sockeye salmon (Oncorhynchus nerka); red salmon
+紅鱒	べにます		0	0	sockeye salmon (Oncorhynchus nerka)
+伯林	ベルリン		0	1	Berlin (Germany)
+役立たず	やくたたず		1	0	useless; deadhead
+凹版印刷	おうはんいんさつ		0	0	intaglio printing
+鹹水湖	かんすいこ		0	0	saltwater lake
+絹一匹	きぬいっぴき		0	0	one roll of silk
+凹目	くぼめ		0	0	sunken (deep-set) eyes
+曹達	そうだ;ソーダ		0	1	soda
+竹の節	たけのふし		0	0	node (joint) of a bamboo
+竹帛	ちくはく		0	0	history
+特融	とくゆう		0	0	special loan
+特快	とっかい		0	0	special fast (local) train
+特級品	とっきゅうひん		0	0	special grade article; superfine brand
+腹が緩い	はらがゆるい	i	0	0	have loose bowels
+腹立ち紛れ	はらだちまぎれ		0	0	fit of anger
+腹鼓を打つ	はらつずみをうつ	5	0	0	to eat to one's hearts content; to drum the belly
+腹の据わった	はらのすわった		0	0	gutsy; fearless; unwavering
+腹を痛める	はらをいためる	1	0	0	to give birth to|to have a stomachache
+腹を空かす;腹をすかす	はらをすかす	5	0	0	to be hungry
+腹を立てる;腹をたてる	はらをたてる	1	0	0	to take offense; to take offence; to get angry; to lose one's temper
+腹を満たす	はらをみたす	5	0	0	to satisfy one's appetite
+貝独楽	べいごま;べえごま;ばいごま;ベーゴマ;べーごま		0	1	spinning top (traditionally made of Japanese babylon shell)
+非難の目を向ける;批難の目を向ける	ひなんのめをむける	1	0	0	to regard someone with odium; to look at someone with reproach
+非難を浴びせる;批難を浴びせる	ひなんをあびせる	1	0	0	to heap abuse upon (a person); to criticize strongly; to blast (someone)
+米懇	べいこん		0	0	Round Table Conference on Rice Price
+米審	べいしん		1	0	Rice Price Deliberative Council
+米帝	べいてい		0	0	US imperialism
+米の介入	べいのかいにゅう		0	0	intervention of America
+勉強机	べんきょうづくえ		0	0	(writing) desk
+勉強に励む	べんきょうにはげむ	5	0	0	to work hard at one's lessons
+便宜を図る	べんぎをはかる	5	0	0	to suit the convenience of; to accommodate
+便を図る	べんをはかる	5	0	0	to provide facilities; to administer to the convenience of
+役に立たない;役にたたない;やくに立たない;役に立た無い	やくにたたない	i	4	0	of no avail; useless
+役に就く	やくにつく	5	0	0	to be appointed to a post; to assume office
+役に就ける	やくにつける	1	0	0	to place someone in a position
+役を勤める	やくをつとめる	1	0	0	to act (as); to hold an office; to play the part (of)
+役を干される	やくをほされる	1	0	0	to be deprived of one's role; to have one's livelihood taken away
+役を割り振る	やくをわりふる	5	0	0	to assign a role to an actor
+ヤブ蚊;やぶ蚊;薮蚊;豹脚蚊	ヤブか=ヤブ蚊;やぶか=やぶ蚊,薮蚊,豹脚蚊;ヤブカ		0	0	Aedes (genus of mosquitoes); striped mosquito
+	ベルセルク;バーサーク		0	0	berserk
+	ベルベーヌ;バーベナ		0	0	verbena
+弁別素性	べんべつそせい		0	0	distinctive feature
+米坪	べいつぼ		0	0	paper weight in gsm
+	ベークオフ		0	0	bake off (when a bakery bakes its wares from dough brought in from elsewhere)
+	ベビーオール;ベビー・オール		0	0	one-piece garment with snaps up the front, sort of like a jumpsuit for babies
+ベル友	ベルとも		0	0	person with whom one communicates by pager
+	ベッドシーン;ベッド・シーン		0	0	bedroom scene; sex scene
+	ベリカード		0	0	verification card
+特別措置	とくべつそち		0	0	special measure; special measures
+特措	とくそ		0	0	special measure; special measures
+米市場	べいいちば		0	0	the rice market
+竿秤;棹秤	さおばかり		0	0	beam balance; steelyard
+絹張り;絹ばり	きぬばり		0	0	silk finish
+竹輪麩;竹輪ぶ;竹輪麸	ちくわぶ		0	0	flour paste cake in the form of a tube
+竹ぼうき;竹箒;高箒	たけぼうき=竹ぼうき,竹箒;たかぼうき=竹箒,高箒		0	0	bamboo broom
+特殊効果	とくしゅこうか		0	0	special effects
+特殊事情	とくしゅじじょう		0	0	special circumstances
+特殊兵器	とくしゅへいき		0	0	special weapon
+特製品	とくせいひん		0	0	custom-made article; specially made article
+特設会場	とくせつかいじょう		0	0	site (e.g. room, building) especially prepared for a meeting (event, etc.)
+特選品	とくせんひん		0	0	choice goods
+特捜部	とくそうぶ		0	0	special investigation department
+特大号	とくだいごう		0	0	special enlarged (bumper) issue
+特注品	とくちゅうひん		0	0	article specially made to order; made-to-measure (custom-made) article
+特等席	とくとうせき		0	0	special seat; box seat
+特別扱い	とくべつあつかい		0	0	preferential treatment|special treatment; discrimination|express delivery; special delivery
+特別運賃	とくべつうんちん		0	0	special rate
+特別会員	とくべつかいいん		0	0	special member
+特別室	とくべつしつ		0	0	deluxe suite
+特別職	とくべつしょく		0	0	special position in the civil service (exempted from application of the Local Public Service Act)
+特別席	とくべつせき		0	0	special seat
+特別待遇	とくべつたいぐう		0	0	special treatment
+特別番組	とくべつばんぐみ		0	0	special program; special programme
+特別料金	とくべつりょうきん		0	0	extra charge; specially reduced charge
+批判者	ひはんしゃ		0	0	critic
+批判力	ひはんりょく		0	0	critical power; critical ability
+腹筋運動	ふっきんうんどう		0	0	sit-ups; exercise to strengthen one's abdominal muscles
+別冊付録	べっさつふろく		0	0	separate-volume supplement (to)
+勉強時間	べんきょうじかん		0	0	one's study hours (time)
+弁当代	べんとうだい		0	0	lunch money
+罹患率	りかんりつ		0	0	disease rate; infection rate; morbidity rate
+絹層雲;巻層雲	けんそううん		0	0	cirrostratus; cirrostratus cloud
+虹鱒	にじます;ニジマス		0	1	rainbow trout (Oncorhynchus mykiss)
+鞭毛	べんもう		0	0	flagellum
+ベビー箪笥	ベビーだんす		0	0	small-sized wardrobe
+ベリリウム銅	ベリリウムどう		0	0	beryllium copper
+ベルト車	ベルトぐるま		0	0	belt pulley
+ベルト伝動	ベルトでんどう		0	0	belt drive
+ベレー帽	ベレーぼう		0	0	beret
+ベンガル山猫	ベンガルやまねこ;ベンガルヤマネコ		0	1	leopard cat (Prionailurus bengalensis)
+ベンゼンスルホン酸	ベンゼンスルホンさん		0	0	benzene-sulfonic acid
+ベンゼン核	ベンゼンかく		0	0	benzene ring
+ベンチを温める	ベンチをあたためる	1	0	0	to warm the bench; to stay on the bench during a sports match
+ベンチュリ管	ベンチュリかん		0	0	Venturi tube
+蟹食猿	かにくいざる		0	0	crab-eating macaque
+かに星雲;カニ星雲;蟹星雲	かにせいうん=かに星雲,蟹星雲;カニせいうん=カニ星雲		0	0	Crab Nebula
+惹く	ひく	5	0	0	to draw (attention, sympathy, etc.); to attract (e.g. interest)
+米人	べいじん		4	0	American person
+特許収入	とっきょしゅうにゅう		0	0	patent income
+特殊作戦部隊	とくしゅさくせんぶたい		0	0	special-ops forces
+特定恐怖症	とくていきょうふしょう		0	0	specific phobias
+特別歳入	とくべつさいにゅう		0	0	special revenue
+特別捜査本部	とくべつそうさほんぶ		0	0	special investigation headquarter
+特別損失	とくべつそんしつ		0	0	extraordinary loss
+特別背任	とくべつはいにん		0	0	aggravated breach of trust
+特別報酬	とくべつほうしゅう		0	0	special reward
+特別目的事業体	とくべつもくてきじぎょうたい		0	0	special-purpose entity; SPE
+米国預託証券	べいこくよたくしょうけん		0	0	American depositary receipt; ADR
+弁護士費用	べんごしひよう		0	0	legal fee
+	ベイスン		0	0	basin
+	ベストフレンド;ベスト・フレンド		0	0	best friend
+委内瑞拉	ベネズエラ;ヴェネズエラ		0	1	Venezuela
+紅ずわい蟹	べにずわいがに;ベニズワイガニ		0	1	red snow crab (Chionoecetes japonicus)
+	ベリーズ		0	0	Belize
+	ベラルーシ		0	0	Belarus
+腹の中で笑う	はらのなかでわらう	5	0	0	to laugh to oneself; to smile to oneself
+米兵	べいへい		0	0	American soldier; US serviceman; US servicewoman
+圧面;癋見;べし見	べしみ		0	0	beshimi; noh mask with a slanted mouth, bulging eyes and large nostrils
+可からざる;可らざる	べからざる		0	1	cannot; must not
+ベクトル積	ベクトルせき		0	0	cross product; vector product; outer product
+別剌敦那	ベラドンナ		0	1	belladonna (Atropa belladonna); deadly nightshade
+幹細胞	かんさいぼう		0	0	stem cell
+特別攻撃隊	とくべつこうげきたい		0	0	special attack unit; suicide squad; kamikaze unit
+特割	とくわり		0	0	special discount
+特別割引	とくべつわりびき		0	0	special discount
+	べきではない		3	0	should not; must not
+腹が据わる;腹がすわる	はらがすわる	5	0	0	to have guts; to be unwavering in one's resolution
+腹を抱える;腹をかかえる	はらをかかえる	1	0	0	to roll around laughing; to fold up; to hold one's sides with laughter
+非難囂々;非難囂囂;批難囂々;批難囂囂	ひなんごうごう		0	0	enraged outcry; loud protest; being bitterly criticized by others; being loudly denounced by others
+淹れる	いれる	1	0	0	to make (tea, coffee, etc.); to brew a beverage (with hot water)
+べた付く	べたつく	5	0	1	to be sticky|to be close together
+竹槍戦術	たけやりせんじゅつ		0	0	tactics of fighting a technologically advanced adversary with primitive weapons; sole reliance on simple determination (naive spiritualism) in fighting an overwhelming foe
+特種記者	とくだねきしゃ		0	0	scoop reporter; scoop artist
+腹八分目;腹8分目	はらはちぶんめ		0	0	being moderate in eating; stopping short of stuffing oneself
+非難合戦;批難合戦	ひなんかっせん		0	0	(engaging in a round of) mutual criticism; repeated attacks on each other
+批判材料	ひはんざいりょう		0	0	elements deserving criticism; material used to criticize someone (something)
+別居結婚	べっきょけっこん		0	0	commuter marriage
+弁当持参	べんとうじさん		0	0	bringing one's own lunch
+弁明口調	べんめいくちょう		0	0	apologetic (defensive) tone of voice
+役者稼業	やくしゃかぎょう		0	0	stage career; acting career
+役者気質	やくしゃかたぎ		0	0	characteristic temperament (spirit) of an actor
+役者子供	やくしゃこども		0	0	skilled actor who is like a child offstage; good actor who knows but little of the ways of the world
+役者生命	やくしゃせいめい		0	0	acting career; career as an actress
+役者馬鹿	やくしゃばか		0	0	good actor who is inept in all other matters; demon for acting who is utterly indifferent to all other concerns; skilled actor who knows little of life; person who excels in one occupation (profession) but lacks simple common sense
+役者風情	やくしゃふぜい		0	0	(the likes of) a mere actor
+役者冥利	やくしゃみょうり		0	0	the happiness (good fortune) of being an actor; feeling blessed for being an actor
+役所仕事	やくしょしごと		0	0	red tape; red-tapism; officialism; bureaucratic bungling
+役割分担	やくわりぶんたん		0	0	division (distribution) of roles; role-sharing
+屹立	きつりつ		0	0	standing tall; towering; soaring
+	べそ		0	0	child's tear-stained face
+	べそをかく	5	0	0	to be ready to cry; to be on the point of tears
+腹が黒い;腹がくろい	はらがくろい	i	0	0	scheming; malicious; wicked; blackhearted
+可くして	べくして		0	1	as it is bound to (happen); following the natural course|though possible as it may be
+弁明書	べんめいしょ		0	0	letter of explanation; written explanation
+べか船	べかぶね		0	0	small sailing boat used for collecting nori, etc.
+米朝	べいちょう		0	0	United States and North Korea; American-North Korean
+ベタ褒め;べた褒め	ベタぼめ=ベタ褒め;ベタほめ=ベタ褒め;べたほめ=べた褒め;べたぼめ=べた褒め		0	0	high praise; rave review
+米側	べいがわ		0	0	American position; American side; American representatives; American delegation
+米韓	べいかん		0	0	United States and South Korea; American-Korean
+米紙	べいし		0	0	American press; American newspaper
+弁が立つ	べんがたつ	5	0	0	to be eloquent; to have a way with words
+特定保健用食品	とくていほけんようしょくひん		0	0	food for specified health uses (e.g. cholesterol reduction); FOSHU; designated health food
+特保	とくほ;トクホ		0	1	food for specified health uses (e.g. cholesterol reduction); designated health food
+	べとつく;ベトつく	5	0	0	to be sticky
+ベタ印刷	ベタいんさつ		0	0	solid printing
+鷹の爪	たかのつめ;タカノツメ		0	1	Gamblea innovans (species of deciduous tree)|extremely spicy form of chili pepper|variety of high-quality green tea
+腹ボテ;腹ぼて	はらぼて=腹ぼて;はらボテ=腹ボテ		0	0	showing (i.e. being visibly pregnant); someone who is visibly pregnant
+特論	とくろん		0	0	advanced or master's course at university
+冪零	べきれい		0	0	nilpotent
+	ベースボール		0	0	baseball
+ベーチェット病	ベーチェットびょう		0	0	Behcets disease; Behcet's syndrome
+	ベゴニア		0	0	begonia
+	ベネルクス;ベネルックス		0	0	Benelux; Benelux countries (Belgium, the Netherlands, Luxembourg)
+ベン図	ベンず		0	0	Venn diagram
+勉強不足	べんきょうぶそく		0	0	insufficient study
+特攻服	とっこうふく		0	0	type of long jacket worn by bousouzoku biker gang members, etc.
+腹を括る;腹をくくる	はらをくくる	5	0	0	to prepare oneself for the worst; to strengthen one's resolve; to accept one's fate; to prepare oneself
+竹籠;竹かご	たけかご		0	0	bamboo basket
+勉強会	べんきょうかい		0	0	study group; study meeting
+腹ペコ;腹ぺこ	はらペコ=腹ペコ;はらぺこ=腹ぺこ;ハラペコ		0	0	hungry; starving
+	ベロベロ;べろべろ		0	0	licking|dead drunk; blind drunk
+特別展	とくべつてん		0	0	special exhibition (at museum, etc.)
+別添	べってん		0	0	attachment; annexation; addendum; appendix
+	べた;ベタ		0	0	covering; filled in; gapless; all over|complete; total|cliched; clichéd; hackneyed; corny|plaintext|solid printing; solid typesetting
+米連邦	べいれんぽう		0	0	US federal (agency, etc.)
+米連邦議会	べいれんぽうぎかい		0	0	US Congress
+米連邦議員	べいれんぽうぎいん		0	0	US Congress member
+別枠	べつわく		0	0	additional; extraordinary; outside the norms; special case
+米杉	べいすぎ;ベイスギ		0	0	red cedar (thuja plicata)
+特別養護老人ホーム	とくべつようごろうじんホーム		0	0	intensive-care old people's home
+特養	とくよう		0	0	intensive-care old people's home
+	ベッドメイキング;ベッドメーキング;ベッド・メーキング		0	0	making beds
+特許代理業	とっきょだいりぎょう		0	0	patent agency
+特許品	とっきょひん		0	0	patented article or articles; patented invention
+特殊学校	とくしゅがっこう		0	0	special school for handicapped children
+特殊教育学校	とくしゅきょういくがっこう		0	0	special school for handicapped children
+特殊部落	とくしゅぶらく		0	0	burakumin area
+別腹	べつばら		0	0	dessert stomach; having room for dessert despite being full
+別婚	べっこん		0	0	separation with divorce in the offing
+特別抗告	とくべつこうこく		0	0	special kokoku appeal
+特別法犯	とくべつほうはん		0	0	violations of special law
+特別高等警察	とくべつこうとうけいさつ		0	0	Special Higher Police (1911-1945); police unit controlling political thought and expression
+腹鳴	ふくめい		0	0	rumbling stomach; noise from gas moving inside the digestive tract; borborygmus; rugitus
+ベンチャー企業	ベンチャーきぎょう		0	0	start-up company; venture business
+特上	とくじょう		0	0	first class plus; extra special
+	ベトミン		0	0	Vietminh (Vietnamese Independence League organized to obtain freedom from French colonial rule)
+	ベトコン		0	0	Vietcong; Viet Cong (communist guerrilla soldiers who fought in South Vietnam during the Vietnam War)
+	ベーグル		0	0	bagel
+役職名	やくしょくめい		0	0	job title; name of one's position
+米大統領	べいだいとうりょう		0	0	President of the United States of America; US President
+特徴的	とくちょうてき		0	0	characteristic
+腹腔鏡	ふくくうきょう;ふくこうきょう;ふっこうきょう		0	0	laparoscope
+腹腔鏡手術	ふくくうきょうしゅじゅつ;ふくこうきょうしゅじゅつ;ふっこうきょうしゅじゅつ		0	0	laparoscopic surgery
+ベータラクタム系	ベータラクタムけい		0	0	beta-lactam (var. of antibiotic)
+特定疾患	とくていしっかん		0	0	diseases specified by the Japanese government as being worrisome, having no known treatment and of unknown causes
+	ベータアミロイド		0	0	beta-amyloid
+腹に据えかねる;腹に据え兼ねる;腹にすえかねる	はらにすえかねる	1	0	0	cannot suppress one's anger; cannot stomach
+腹を拵える;腹をこしらえる	はらをこしらえる	1	0	0	to have a meal (before doing something); to fortify oneself with a meal
+	ベーコンエッグ;ベーコン・エッグ		0	0	bacon (and) eggs
+ベロ毒素	ベロどくそ		0	0	verotoxin
+役割演技	やくわりえんぎ		0	0	role-playing
+可く	べく		0	1	in order to; for the purpose of|must; should
+	べくもない		0	0	cannot possibly be
+腹立つ	はらだつ	5	0	0	to get angry
+特別会	とくべつかい		0	0	special Diet session; special session of the Diet; Diet session required to be convoked within thirty days of a general election
+曹洞宗	そうとうしゅう		0	0	Soto school (of Zen Buddhism)
+勉強運	べんきょううん		0	0	one's fate (fortune) as concerns studies
+	ベイリーフ;ベイ・リーフ		0	0	bay leaf
+特急便	とっきゅうびん		0	0	express parcel delivery
+米軍基地	べいぐんきち		0	0	US military base
+特急列車	とっきゅうれっしゃ		0	0	limited express train
+ベルリンの壁	ベルリンのかべ		0	0	the Berlin Wall
+	ベリーダンサー		0	0	bellydancer
+特番	とくばん		0	0	special radio or television programme; television special
+	ベラドンナリリー;ベラドンナ・リリー		0	0	amaryllis belladonna; belladonna lily
+ベトナム語	ベトナムご		0	0	Vietnamese (language)
+紅鶴	べにづる		0	1	flamingo (Phoenicopteridae)
+腹部大動脈瘤	ふくぶだいどうみゃくりゅう		0	0	abdominal aortic aneurysm
+腹腔内圧	ふくくうないあつ		0	0	abdominal pressure
+米	べい		0	0	(United States of) America; USA
+腹の中;腹の内	はらのなか=腹の中;はらのうち		0	0	in the belly|in one's heart of hearts
+米国土安全保障省	べいこくどあんぜんほしょうしょう		0	0	Department of Homeland Security; DHS
+特殊急襲部隊	とくしゅきゅうしゅうぶたい		0	0	Special Assault Team; SAT
+紅天狗茸	べにてんぐたけ;ベニテングタケ		0	1	fly agaric (species of poisonous mushroom, Amanita muscaria)
+豹海豹	ひょうあざらし;ヒョウアザラシ		0	1	leopard seal (Hydrurga leptonyx)
+絹蘭;衣蘭	きぬらん		0	1	lawn orchid; soldier's orchid (Zeuxine strateumatica)
+特殊相対性理論	とくしゅそうたいせいりろん		0	0	special theory of relativity
+腹部穿刺	ふくぶせんし		0	0	abdominocentesis
+便失禁	べんしっきん		0	0	fecal incontinence (faecal); anal leakage
+曹長石	そうちょうせき		0	0	albite
+腹壁膿瘍	ふくへきのうよう		0	0	abdominal wall abscess
+腹壁反射	ふくへきはんしゃ		0	0	abdominal wall reflex
+豹紋蛸	ひょうもんだこ;ヒョウモンダコ		0	1	blue-ringed octopus (esp. one species, the blue-lined octopus, Hapalochlaena fasciata)
+	ベロキラプトル		0	0	velociraptor
+鼈甲蜂	べっこうばち		0	0	spider wasp; pompilid
+	ベースジャンプ;ベースジャンピング;ベース・ジャンプ;ベース・ジャンピング		0	0	BASE jumping
+靄然;藹然	あいぜん		0	0	gentle; calm
+屹然	きつぜん		0	0	standing out without the influence of others; in splendid isolation
+紅団扇;紅うちわ	べにうちわ		0	0	Anthurium lily; flamingo lily; Anthurium
+虹彩異色症	こうさいいしょくしょう		0	0	heterochromia iridis; eyes differing in colour (color)
+餅餤;餅腅	べいだん;へいだん;へいたん		0	0	Heian-period pastry made of duck or goose eggs mixed with vegetables boiled and wrapped in mochi which is then cut into squares
+冖冠	べきかんむり		0	1	kanji "wa" radical at top (radical 14)
+竹笛	たけぶえ		0	0	flute constructed of bamboo
+歹偏	がつへん		0	0	kanji "bare bone" radical at left
+別宮	べつぐう		0	0	associated shrine (i.e. auxiliary shrine, subordinate shrine, etc.)
+竹冠	たけかんむり		0	0	kanji "bamboo" radical at top (radical 118)
+特需景気	とくじゅけいき		0	0	economic boom due to special procurements, esp. in wartime
+特任	とくにん		0	0	specially appointed; appointed temporarily for a specific task
+ベアード獏;ベアード貘	ベアードばく;ベアードバク		0	1	Baird's tapir (Tapirus bairdii)
+ヒョウ柄;豹柄;ひょう柄	ひょうがら=豹柄,ひょう柄;ヒョウがら=ヒョウ柄		0	0	leopard print (design)
+胼胝体	べんちたい		0	0	corpus callosum
+蟹蒲;カニ蒲	カニかま=カニ蒲;かにかま=蟹蒲;カニカマ		0	1	imitation crab meat; crab sticks
+腹赤	ハラアカ;はらあか;ハラカ;はらか		0	0	Japanese dace (Tribolodon hakonensis)|Nibe croaker (Nibea mitsukurii)
+特鰭	とくびれ;トクビレ		0	1	sailfin poacher (Podothecus sachi)
+腹鰭;腹びれ	はらびれ		0	0	pelvic fin; ventral fin
+	ベリー		0	0	very|berry|belly
+	ベリーショート;ベリー・ショート		0	0	hairstyle with hair cut short to typical men's hair length
+幹竹;乾竹	からたけ;カラタケ		0	1	Japanese timber bamboo (Phyllostachys bambsoides); giant timber bamboo; madake|Henon bamboo (Phyllostachys nigra var. henonis)
+特典映像	とくてんえいぞう		0	0	bonus footage (e.g. behind-the-scenes interviews)
+塹壕熱	ざんごうねつ		0	0	trench fever
+ベータ版;β版	ベータばん		0	0	beta version
+紅鶸	べにひわ;ベニヒワ		0	1	common redpoll (Carduelis flammea)
+紅天蛾	べにすずめ;ベニスズメ		0	1	elephant hawk moth (Deilephila elpenor)
+腹広蟷螂	はらびろかまきり;ハラビロカマキリ		0	1	Indo-Pacific mantis (Hierodula patellifera)
+腹毛類	ふくもうるい		0	0	gastrotrichs (members of a phylum of tiny bristled wormlike animals)
+	バーサーカー;バーサーカ;ベルセルカー		0	0	berserker
+特別休日	とくべつきゅうじつ		0	0	special holiday
+特別永住者	とくべつえいじゅうしゃ		0	0	special permanent resident
+	ベントナイト		0	0	bentonite
+	ベストタイプ;ベスト・タイプ		0	0	best type
+特徴付ける;特徴づける	とくちょうづける	1	0	0	to make characteristic; to characterize
+	べ;ぺ;べえ		0	0	word used at sentence-end (like a particle) to indicate speculation, volition or invitation|familiar suffix used after a personal name
+蟹味噌;蟹みそ	かにみそ;カニミソ		0	1	brown meat (crab); miso-like paste found inside a crab's (and arthropods in general) intestinal area|miso mixed with crab innards or scraps
+米英戦争	べいえいせんそう		0	0	War of 1812
+米墨戦争	べいぼくせんそう		0	0	Mexican-American War (1846-1848)
+便宜結婚	べんぎけっこん		0	0	marriage for convenience
+米州	べいしゅう		0	0	America (land mass); the Americas
+竹笠	たけがさ		0	0	bamboo hat
+絹ごし豆腐;絹漉し豆腐;きぬごし豆腐	きぬごしどうふ		0	0	silken tofu; soft tofu
+ベクトル量	ベクトルりょう		0	0	vector quantity
+ベータ崩壊;β崩壊	ベータほうかい		0	0	beta decay
+	ベクレル		0	0	becquerel
+特定金銭信託	とくていきんせんしんたく		0	0	corporate investment fund
+特金	とっきん		0	0	corporate investment fund
+特講	とっこう		0	0	lecture (on a special topic)
+七節;竹節虫	ななふし;ナナフシ		0	1	walking stick (any insect of order Phasmatodea); walkingstick; stick insect; leaf insect
+批判的リアリズム	ひはんてきリアリズム		0	0	critical realism
+便宜置籍船	べんぎちせきせん		0	0	flag-of-convenience ship; ship flying a flag of convenience
+別として	べつとして		0	0	other than; except for; aside from; apart from
+	ベジマイト;ヴェジマイト		0	0	Vegemite (spread made from yeast extract)
+役付取締役	やくつきとりしまりやく		0	0	executive director
+腹面	ふくめん		0	0	ventral surface
+蟹虫;擬蠍	かにむし;カニムシ		0	1	pseudoscorpion (any arachnid of order Pseudoscorpionida); false scorpion
+蟹蜘蛛	かにぐも;カニグモ		0	1	crab spider (any spider of family Thomisidae)
+遍羅;倍良	べら;ベラ		0	1	wrasse (any fish of family Labridae)
+娩出	べんしゅつ		0	0	giving birth; delivery
+腹身	はらみ;ハラミ		0	1	skirt steak; meat cut from the diaphragm|belly meat (e.g. salmon); peritoneal meat (e.g. chicken)
+腹を割る	はらをわる	5	0	0	to be frank; to drop all pretense
+特例市	とくれいし		0	0	special city
+竹島問題	たけしまもんだい		0	0	Takeshima problem
+別途費用	べっとひよう		0	0	separate cost; separate fee
+弁官;辨官	べんかん;おおともいのつかさ		0	0	Oversight Department (division of the daijokan responsible for controlling central and provincial governmental offices)
+	ベースライン		0	0	baseline
+役満	やくマン		0	0	yakuman; win worth 32000 points (or, if dealer, 48000 points)
+	ベビーフード;ベビー・フード		3	0	baby food
+	べろっと		0	0	licking; sticking out one's tongue
+ベタ惚れ;べた惚れ	ベタぼれ=ベタ惚れ;べたぼれ=べた惚れ		0	0	(falling) deeply in love
+辺;方	へ;べ;え		0	0	shore (of the sea)|suffix used as a rough indicator of location, direction, time, etc.
+特撮監督	とくさつかんとく		0	0	special effects director
+腹が空く;腹がすく	はらがすく	5	0	0	to become hungry; to get an empty stomach
+竹の皮	たけのかわ		0	0	bamboo sheath; bamboo peel
+別体	べったい		0	0	different form; different shape
+	ベント		0	0	vent|bent|"finger bending" guitar technique
+米菓	べいか		0	0	rice cracker
+蟹瞞;蟹瞞し	かにだまし;カニダマシ		0	1	porcelain crab (any decapod crustacean of family Porcellanidae)
+特別展望台	とくべつてんぼうだい		0	0	special viewing platform (even higher viewing platform)
+鷹柱	たかばしら		0	0	group of buzzards (etc.) rising in an updraft (before the southward autumn migration); pillar of buzzards
+特性曲線	とくせいきょくせん		0	0	characteristic curve
+	ベーン		0	0	vane
+紅蓼	べにたで		0	0	water pepper (Persicaria hydropiper f. purpurascens)
+米国車	べいこくしゃ		0	0	American car
+弁神論	べんしんろん		0	0	theodicy
+特管	とっかん		0	0	industrial waste subject to special control
+	ベーシックサービス;ベーシック・サービス		0	0	basic service
+	ベーシックディスク;ベーシック・ディスク		0	0	basic disk
+	ベースアドレス;ベース・アドレス		0	0	base address
+	ベースアドレスレジスタ;ベース・アドレス・レジスタ		0	0	base address register
+	ベースステーション;ベース・ステーション		0	0	base station
+	ベースバンド		0	0	baseband
+ベースバンドＬＡＮ	ベースバンドラン		0	0	baseband LAN
+ベースバンド伝送	ベースバンドでんそう		0	0	baseband transmission
+	ベースメモリ;ベース・メモリ		0	0	base memory
+	ベースラインドキュメント;ベースライン・ドキュメント		0	0	baseline document
+	ベースレジスタ;ベース・レジスタ		0	0	base register
+ベース基地	ベースきち		0	0	base station
+βテスト	ベータテスト;ベータ・テスト		0	0	beta test
+ベータテストを実施する	ベータテストをじっしする	s	0	0	to beta test (something)
+βバージョン	ベータバージョン;ベータ・バージョン		0	1	beta version
+	ベーパーウェア;ヴェーパーウェア		0	0	vaporware
+	ベアラ		0	0	bearer
+	ベアラサービス;ベアラ・サービス		0	0	bearer service
+ＢＡＳＩＣ	ベイシック		0	0	BASIC (language)
+	ベクターグラフィックス;ベクタグラフィックス;ベクター・グラフィックス;ベクタ・グラフィックス		0	0	vector graphics
+	ベクターフォント;ベクタフォント;ベクター・フォント;ベクタ・フォント		0	0	vector font
+	ベクトルジェネレータ;ベクトル・ジェネレータ		0	0	vector generator
+	ベクトルデータ;ベクトル・データ		0	0	vector data
+	ベクトルフォント;ベクトル・フォント		0	0	vector font
+	ベクトルプロセッサ;ベクトル・プロセッサ		0	0	vector processor
+	ベクトルラベル;ベクトル・ラベル		0	0	vector label
+ベクトル処理機構	ベクトルしょりきこう		0	0	array processor; vector processor
+ベクトル処理装置	ベクトルしょりそうち		0	0	array processor; vector processor
+ベクトル添字	ベクトルそえじ		0	0	vector subscript
+ベクトル発生器	ベクトルはっせいき		0	0	vector generator
+	ベサ		0	0	VESA
+	ベジェ		0	0	Bezier
+ベジェ曲線	ベジェきょくせん		0	0	Bezier curve
+	ベストエフォート;ベスト・エフォート		0	0	best effort (delivery)
+ベストエフォート型	ベストエフォートかた		0	0	best-effort
+	ベゼル		0	0	bezel
+	ベリサイン		0	0	Verisign
+	ベルトプリンタ;ベルト・プリンタ		0	0	belt printer
+ベルト印字装置	ベルトいんじそうち		0	0	belt printer
+ベルヌーイの定理	ベルヌーイのていり		0	0	Bernoulli's theorem; Bernoulli's principle
+ベル型	ベルがた		0	0	bell-shaped (e.g. curve)
+	ベロシティ		0	0	velocity
+ベンダー側;ベンダ側	ベンダーがわ=ベンダー側;ベンダがわ=ベンダ側		0	0	vendor side
+	ベンチマークテスト;ベンチマーク・テスト		0	0	benchmark test
+ベンチマーク試験	ベンチマークしけん		0	0	benchmark test
+幹線ケーブル	かんせんケーブル		0	0	trunk cable
+幹線結合器	かんせんけつごうき		0	0	trunk coupling unit; trunk connecting unit; TCU
+特異データ	とくいデータ		0	0	unique data; non-typical data
+特権グループ	とっけんグループ		0	0	privileged groups
+特権ユーザ	とっけんユーザ		0	0	privileged user; super user
+特権属性証明	とっけんぞくせいしょうめい		0	0	Privilege-Attribute-Certificate
+特権命令	とっけんめいれい		0	0	privileged instruction
+特殊アクセス	とくしゅアクセス		0	0	specialized access
+特殊レジスタ	とくしゅレジスタ		0	0	special register
+特殊配達	とくしゅはいたつ		0	0	special delivery; PD PR
+特殊文字	とくしゅもじ		0	0	special character
+特殊文字語	とくしゅもじご		0	0	special-character word
+特殊名	とくしゅめい		0	0	special-names
+特殊名記述項	とくしゅめいきじゅつこう		0	0	special names entry
+特注ソフトウェア	とくちゅうソフトウェア		0	0	custom software
+特定の処理	とくていのしょり		0	0	specific task
+特定マシン向け	とくていマシンむけ		0	0	machine-specific
+特定割付け構造	とくていわりつけこうぞう		0	0	specific layout structure
+特定記号	とくていきごう		0	0	identifier
+特定業務向き言語	とくていぎょうむむきげんご		0	0	application-oriented language
+特定子	とくていし		0	0	designator
+特定数字	とくていすうじ		0	0	significant digit
+特定文字データ実体	とくていもじデータじったい		0	0	specific character data entity
+特定用途向けＩＣ	とくていようとむけアイシー		0	0	Application Specific Integrated Circuit
+特定用途向け集積回路	とくていようとむけしゅうせきかいろ		0	0	Application-Specific Integrated Circuit; ASIC
+特定論理構造	とくていろんりこうぞう		0	0	specific logical structure
+米政府	べいせいふ		0	0	U.S. government
+冪乗演算子	べきじょうえんざんし		0	0	exponential operator (**)
+幹;柄	から		0	0	shaft (of an arrow)|handle
+紅筆	べにふで		0	0	lipstick brush|benifude (variety of Japanese apricot)
+紅妙蓮寺	べにみょうれんじ;ベニミョウレンジ		0	1	Camellia japonica 'Benimyorenji' (cultivar of common camellia)
+紅葉李	べにばすもも		0	0	Prunus cerasifera var. atropurpurea; pissard plum
+役割を演じる	やくわりをえんじる	1	0	0	to carry out a role
+腹を決める;腹をきめる	はらをきめる	1	0	0	to resolve; to make up one's mind; to decide
+特休	とっきゅう		0	0	special holiday
+ベージュ色	ベージュいろ		0	0	beige (coloured)
+特別経済区	とくべつけいざいく		0	0	special economic zone (China)
+特区	とっく		0	0	special ward|special economic zone (China)|special administrative region of China (e.g. Hong Kong)
+	ベッコウタケ		0	0	Fomitella fraxinea
+紅栗毛	べにくりげ		0	0	red chestnut (horse coat color)
+ベクター構築	ベクターこうちく		0	0	vector construction
+可い	べい		0	0	should; must
+特別支援教育	とくべつしえんきょういく		0	0	special education; special support education; special needs education
+特盛;特盛り	とくもり		0	0	extra-large portion; extra-sized serving
+	ベルクシュルント		0	0	bergschrund (crevasse near the head of a glacier)
+腹が減っては戦は出来ぬ;腹が減っては軍は出来ぬ	はらがへってはいくさはできぬ		0	0	an army marches on its stomach; you can't fight on an empty stomach
+腹も身の内	はらもみのうち		0	0	moderation is its own medicine; take care of your stomach; don't overeat
+	ベクロニウム		0	0	vecuronium (muscle relaxant)
+ベンゼン環	ベンゼンかん		0	0	benzene ring
+ベンゾイル基	ベンゾイルき		0	0	benzoyl group
+特定外来生物	とくていがいらいせいぶつ		0	0	introduced species (esp. invasive species as defined by law)
+棹さす;棹差す	さおさす	5	0	0	to pole (a boat); to punt (a boat)|to swim with (the tide); to go with (the flow, the times, etc.)|to go against (the tide, the flow, etc.)
+特落ち	とくおち		0	0	missing out on a scoop that other newspapers reported
+	ベントス		0	0	benthos
+特技兵	とくぎへい		0	0	specialist (US Army enlisted rank)
+腹ごなし;腹熟し	はらごなし		0	0	exercise to help digestion
+絹雲母	きぬうんも		0	0	sericite
+蟹食海豹	かにくいあざらし;カニクイアザラシ		0	1	crabeater seal (Lobodon carcinophagus)
+	ベータガラクトシダーゼ		0	0	beta-galactosidase
+冪集合;羃集合	べきしゅうごう		0	0	power set
+ベンド生物	ベンドせいぶつ		0	0	Vendobionta
+	バーミセリ;ヴェルミチェッリ;ベルミチェッリ		0	0	vermicelli (pasta)
+絹糸腺	けんしせん		0	0	silk gland
+	ベルガモット		0	0	bergamot (Citrus aurantium ssp. bergamia); bergamot orange|bergamot (Monarda didyma); bee balm; Oswego tea
+	ベースポイント;ベース・ポイント		0	0	base point; reference point
+ベンケイソウ科;弁慶草科	ベンケイソウか=ベンケイソウ科;べんけいそうか=弁慶草科		0	0	Crassulaceae (plant family)
+批判哲学	ひはんてつがく		0	0	critical philosophy
+ベンフォードの法則	ベンフォードのほうそく		0	0	Benford's law
+	バスドラム;ベースドラム;バス・ドラム;ベース・ドラム		0	0	bass drum
+特機	とっき		0	0	specialized equipment; specialized machinery
+べと病;露菌病	べとびょう;ろきんびょう=露菌病		0	0	downy mildew (disease)
+翹望	ぎょうぼう		0	0	looking forward (to something); awaiting
+穹窿	きゅうりゅう		0	0	vault of heaven; vaulted sky|dome|vault; arch
+	ベンジルアルコール;ベンジル・アルコール		0	0	benzyl alcohol
+	ベビーピンク;ベビー・ピンク		0	0	baby pink
+	ベイウィンドー;ベイウインドー;ベイ・ウィンドー;ベイ・ウインドー		0	0	bay window
+	ベルボトムパンツ;ベルボトム・パンツ		0	0	bell-bottom pants
+	ベンチシート;ベンチ・シート		0	0	bench seat
+	ベンド		0	0	bend
+	ベンズアルデヒド		0	0	benzaldehyde
+	ベクトルポテンシャル;ベクトル・ポテンシャル		0	0	vector potential
+	ベビーブルー;ベビー・ブルー		0	0	baby blue
+	ベビーブーマー		0	0	baby boomer
+	ベビーバギー;ベビー・バギー		0	0	baby buggy; stroller; pushchair
+	ベイクドチーズケーキ;ベークドチーズケーキ;ベイクド・チーズケーキ;ベークド・チーズケーキ		0	0	baked cheesecake
+	ベーシックドレス;ベーシック・ドレス		0	0	basic dress
+	ベースギター;ベース・ギター		0	0	bass guitar
+	ベーラム		0	0	bay rum
+	ベイ		0	0	bay
+	ベアハッグ;ベア・ハッグ		0	0	bear hug (pro wrestling move)
+	ベッドサイド		0	0	bedside
+	ベローズ		0	0	bellows
+	ベルベリン		0	0	berberine
+	ベリベリ		0	0	beriberi|tearing off something stuck on the surface of something else (e.g. duct tape)
+	ベリル		0	0	beryl
+	ベストタイム;ベスト・タイム		0	0	best time
+	ベベルギヤ;ベベル・ギヤ		0	0	bevel gear
+	ベーパーロック;ベーパロック;ベイパーロック;ベーパー・ロック;ベイパー・ロック		0	0	vapor lock
+	ベラム		0	0	vellum
+	ベネシャン		0	0	venetian (cloth)
+	ベンゾピレン		0	0	benzopyrene
+	ベースランニング;ベース・ランニング		0	0	base running
+	べっとり		0	0	sticky; thick (e.g. thickly plastered); ikky; gummy|to stick closely
+	ベースボールカード;ベースボール・カード		0	0	baseball card
+ベネディクト修道会	ベネディクトしゅうどうかい		0	0	Order of Saint Benedict
+	ベルスーズ		0	0	berceuse
+	ベルメタル;ベル・メタル		0	0	bell metal
+	ベロナール		0	0	veronal
+	ベンジルアデニン		0	0	benzyladenine
+	ベンゾフラン		0	0	benzofuran
+吠陀;韋陀	ヴェーダ;ベーダ;いだ=韋陀		0	1	Veda
+β波;ベータ波	ベータは		0	0	beta wave
+べき級数;冪級数;羃級数	べききゅうすう		0	0	power series
+鹹水魚	かんすいぎょ		0	0	saltwater fish
+	ベルガミン		0	0	pergamin (transparent, parchment-like paper)
+鞭毛藻類	べんもうそうるい		0	0	phytoflagellates
+役割理論	やくわりりろん		0	0	role theory
+役する	えきする	s	0	0	to set (citizens) to work; to employ (by force)|to use
+紅嘴烏	べにはしがらす;ベニハシガラス		0	1	red-billed chough (Pyrrhocorax pyrrhocorax)
+弁事	べんじ		0	0	clerical work
+米トン;米噸	べいトン		0	0	short ton
+紅貝	べにがい;ベニガイ		0	1	full-blooded tellin (Pharaonella sieboldii)
+特定動物	とくていどうぶつ		0	0	animals designated as dangerous by Japanese law
+凹多角形	おうたかくけい		0	0	concave polygon
+冪冪;冪々	べきべき		0	0	billowing (clouds, dust)
+弁証法神学	べんしょうほうしんがく		0	0	dialectical theology
+便宜的	べんぎてき		0	0	convenient; expedient; makeshift
+弁護士道徳	べんごしどうとく		0	0	legal ethics
+	ベルーガ		0	0	beluga whale (Delphinapterus Leucas)
+特定省電力無線機	とくていしょうでんりょくむせんき		0	0	special low power transceiver (wireless)
+米連邦準備理事会	べいれんぽうじゅんびりじかい		0	0	U.S. Federal Reserve Board
+	ベルティッドラス		0	0	belted wrasse (Stethojulis balteata)
+腹を壊す;腹をこわす	はらをこわす	5	0	0	to get an upset stomach; to have diarrhea
+腹を割って話す	はらをわってはなす	5	0	0	to speak frankly; to speak unreservedly; to open up to each other; to talk candidly
+宀部	べんぶ		0	0	"roof" kanji radical (radical 40)
+べた組み	べたぐみ		0	0	solid printing; solid typesetting
+べた焼き	べたやき		0	0	contact print|pancake topped with vegetables, etc.
+別様	べつよう		0	0	different
+別料金	べつりょうきん		0	0	extra cost; extra charge
+特殊演色評価数	とくしゅえんしょくひょうかすう		0	0	special colour rendering index (color)
+魴鮄;竹麦魚	ほうぼう;ホウボウ		0	1	red gurnard (Chelidonichthys spinosus); gurnet; sea robin
+ベラルーシ語	ベラルーシご		0	0	Belarusian (language); Belorussian; Byelorussian; Belarussian
+	ベニオチョウチョウウオ		0	0	atoll butterflyfish (Chaetodon mertensii); Merten's butterflyfish; keel-finned butterfly-fish; orangebar butterflyfish
+	シガヌスドリアータス;バーレッド・スパインフット;バーレッドスパインフット;バードスパインフット;ベアード・スパインフット;ベアードスパインフット		0	0	barred spinefoot (Siganus doliatus, species of Western Pacific rabbitfish); barred rabbitfish
+	ベニキツネベラ;スポットフィンホッグフィッシュ		0	0	spotfin hogfish (Bodianus pulchellus)
+鼈甲細工	べっこうざいく		0	0	article of tortoise shell; tortoiseshell work
+	ぺたり;べたり		0	0	slapping on (stamp, sticker)|flopping down
+ベニハゼ属	ベニハゼぞく		0	0	Trimma (genus of goby in the family Gobiidae)
+	ベニハゼ		0	0	caesiura dwarfgoby (Trimma caesiura, goby from the Western Pacific)
+	ベンガルオオトカゲ		0	0	Bengal monitor (Varanus bengalensis, species of carnivorous monitor lizard found widely distributed over South Asia); common Indian monitor
+タケノコ継手;タケノコ継ぎ手;竹の子継手;竹の子継ぎ手	タケノコつぎて=タケノコ継手,タケノコ継ぎ手;たけのこつぎて=竹の子継手,竹の子継ぎ手		0	0	barb fitting; barbed tubing connection
+竹屋	たけや		0	0	bamboo dealer; person selling bamboo or articles made of bamboo|house made of bamboo
+豹尾	ひょうび		0	0	Hyōbi; one of the eight gods of the koyomi
+	ベイビースリング;ベイビー・スリング		0	0	baby sling
+ベース６４;Ｂａｓｅ６４	ベースろくじゅうよん		0	0	Base64; binary data/text data encoding conversion defined by MIME
+紅芋	べにいも;ベニイモ		0	0	purple yam; water yam (Dioscorea alata); winged yam|purple fleshed sweet potato (any one of several different such)|Conus pauperculus (species of cone shell)
+藹々;藹藹	あいあい		0	0	harmonious; peaceful; congenial|luxuriant (vegetation)
+便槽	べんそう		0	0	tub used to collect feces in an outhouse
+竹席;簟	たかむしろ		0	0	bamboo mat
+	ベテルギウス		0	0	Betelgeuse (star in the constellation Orion); Alpha Orionis
+	べんべら		0	0	worn-out silk clothes; cheap items
+弁財船;弁才船	べざいせん;べんざいせん		0	0	large Japanese junk
+弁才;弁財	べざい;べんざい		0	0	large Japanese junk
+別荘地	べっそうち		0	0	area of holiday homes; area of villas
+迹門	しゃくもん		0	0	first half of the Lotus Sutra, in which the Buddha appears as a spatiotemporally restricted being
+役者絵	やくしゃえ		0	0	actor print; ukiyo-e print of kabuki actors
+べそを作る	べそをつくる	5	0	1	to be ready to cry; to be on the point of tears
+べらぼう奴	べらぼうめ		0	1	moron; idiot
+腹側	ふくそく		0	0	ventral
+腹ばう;腹這う	はらばう	5	0	0	to lie on one's stomach; to sleep while lying on one's stomach; to crawl on the ground; to sprawl
+絹行灯	きぬあんどん		0	0	silk fixed lantern
+竹を割ったよう;竹を割った様;竹をわったよう	たけをわったよう		0	0	clear-cut and straightforward|(of a person) forward-thinking; honest; upright; frank
+竹束	たけたば		0	0	bamboo bundle|bamboo shield used for defending against projectiles in battle
+Ｂ;ｂ	ビー;ベー		0	0	B; b
+特定フロン	とくていフロン		0	0	specified CFCs; controlled CFCs
+鷹化して鳩となる	たかかしてはととなる;たかけしてはととなる		0	0	one of the 72 climates (from the 11th of the second lunar month until the 15th)
+竹の春	たけのはる		0	0	eighth lunar month
+弁当包み;弁当つつみ;弁当づつみ	べんとうつつみ=弁当包み,弁当つつみ;べんとうづつみ=弁当包み,弁当づつみ		0	0	lunch package
+弁当を使う	べんとうをつかう	5	0	0	to eat a boxed lunch
+	ベンゼノイド		0	0	benzenoid
+	ベトン		0	0	concrete
+蟹草	かにくさ;カニクサ		0	1	Japanese climbing fern (Lygodium japonicum)
+竹林の七賢;竹林七賢	ちくりんのしちけん		0	0	Seven Sages of the Bamboo Grove; group of 3rd-century Qingtan scholars, writers, and musicians
+腹足綱	ふくそくこう		0	0	Gastropoda (class of molluscs)
+役員賞与	やくいんしょうよ		0	0	directors' bonus; bonus allowances to company executives; officers' bonuses
+竹糖	ちくとう;たけとう		0	0	Chinese sugarcane (Saccharum sinense) (used for making wasanbon)
+竹蔗	ちくしゃ		0	0	Chinese sugarcane (Saccharum sinense)
+別乾坤	べっけんこん		0	0	otherworld; another world
+弁説	べんぜつ		0	0	dialectic demonstration; display of skill in explanation
+凹状	おうじょう		0	0	concavity
+梛;竹柏;椛	なぎ;ちくはく=竹柏;ナギ		0	1	nagi (species of conifer, Nageia nagi)
+特定非営利活動法人	とくていひえいりかつどうほうじん		0	0	specified nonprofit corporation
+特定非営利活動促進法	とくていひえいりかつどうそくしんほう		0	0	Law Concerning the Promotion of Specific Non-Profit Organization Activities (1998); the NPO Law
+勉強熱心	べんきょうねっしん		0	0	hardworking; studious
+特殊警棒	とくしゅけいぼう		0	0	extendable baton
+別会計	べつかいけい		0	0	separate account; separate charge
+特定地域	とくていちいき		0	0	specific area; specified region; designated area
+部	べ		0	0	hereditary occupational group (Yamato period)
+部民	べみん;ぶみん		0	0	people belonging to a hereditary occupation group (Yamato period)
+部民制	べみんせい		0	0	system of rule during the Yamato period
+紅海月	べにくらげ;ベニクラゲ		0	1	immortal jellyfish (Turritopsis nutricula)
+竹杷;杷	さらい;さらえ		0	0	farmer's rake
+勉強になる	べんきょうになる	5	0	0	to gain knowledge; to be illuminated|enlightening; informative; illuminating; educational
+紅糸蜻蛉	べにいととんぼ;ベニイトトンボ		0	1	Ceriagrion nipponicum (species of damselfly)
+特別地方公共団体	とくべつちほうこうきょうだんたい		0	0	special local public entity
+鞭毛虫	べんもうちゅう		0	0	flagellate; mastigophoran
+鞭毛虫類	べんもうちゅうるい		0	0	flagellates; mastigophorans
+虹梁	こうりょう		0	0	arched beam used in shrine and temple construction
+特異的	とくいてき		0	0	specific
+特性Ｘ線;特性エックス線	とくせいエックスせん		0	0	characteristic X-ray
+鷹の羽鯛	たかのはだい;タカノハダイ		0	1	spottedtail morwong (Goniistius zonatus)
+カニ漁;蟹漁	カニりょう=カニ漁;かにりょう=蟹漁		0	0	crab fishing; crabbing
+絹の道	きぬのみち		0	0	Silk road
+腹の虫が鳴く	はらのむしがなく	5	0	0	(for one's stomach) to rumble
+腹の虫が鳴る	はらのむしがなる	5	0	0	(for one's stomach) to rumble
+米軍機	べいぐんき		0	0	US military aircraft
+	ベー;べー		0	0	bleh
+特殊技能	とくしゅぎのう		0	0	special skill
+べっこう飴;鼈甲飴	べっこうあめ		0	0	hard candy; candy suckers molded on a griddle; tortoise-shell candy
+竹筏	てっぱい;テッパイ		0	1	Taiwanese bamboo raft
+別時念仏	べつじねんぶつ		0	0	recitation of Amida Buddha's name on a specified day and time period (practice of Pure Land Buddhists)
+特例措置	とくれいそち		0	0	exceptional measures; measures for exceptional cases; preferential measure
+特別立法	とくべつりっぽう		0	0	special legislation
+特別賞	とくべつしょう		0	0	special award; special prize
+特色づける;特色付ける	とくしょくづける	1	0	0	to distinguish; to mark; to differentiate; to characterize
+特別警戒	とくべつけいかい		0	0	special precautions; special vigilance
+曹洞禅	そうとうぜん		0	0	Soto Zen
+腹話術師	ふくわじゅつし		0	0	ventriloquist
+別荘番	べっそうばん		0	0	caretaker of a villa
+米司法省	べいしほうしょう		0	0	federal officials (US)
+特攻	とっこう		0	0	suicide attack; kamikaze attack
+特別攻撃	とくべつこうげき		0	0	suicide attack; kamikaze attack
+別居期間	べっきょきかん		0	0	period of separation; time living apart
+特許出願	とっきょしゅつがん		0	0	patent application
+特定アジア	とくていアジア		0	0	Asian countries with strong anti-Japanese sentiment (i.e. China, South Korea, and North Korea)
+特亜;特ア	とくア		0	0	Asian countries with strong anti-Japanese sentiment (i.e. China, South Korea, and North Korea)
+虹彩炎	こうさいえん		0	0	iritis
+虹彩毛様体炎	こうさいもうようたいえん		0	0	iridocyclitis
+	ベイサオリックス;ベイサ・オリックス		0	0	beisa oryx (Oryx beisa)
+棹物菓子	さおものがし		0	0	Japanese sweets in the form of long blocks (e.g. yokan, uiro)
+棹物	さおもの		0	0	saomono; Japanese sweets in the form of long blocks (e.g. yokan, uiro)
+ベルサイユ条約;ヴェルサイユ条約	ベルサイユじょうやく=ベルサイユ条約;ヴェルサイユじょうやく=ヴェルサイユ条約		0	0	Treaty of Versailles (1919)
+カニ目レンチ;蟹目レンチ	カニめレンチ=カニ目レンチ;かにめレンチ=蟹目レンチ		0	0	adjustable pin wrench; adjustable pin spanner
+蟹飯	かにめし		0	1	crab meat and rice
+蟹目釘	かにめくぎ		0	0	large half-dome-shaped nail
+蟹の目	かにのめ		0	0	pivot (of a folding fan)
+	ベニエ		0	0	beignet
+腹腔鏡検査	ふくくうきょうけんさ;ふくこうきょうけんさ;ふっこうきょうけんさ		0	0	laparoscopy; peritoneoscopy; ventroscopy
+腹腔動脈	ふっこうどうみゃく		0	0	celiac artery; coeliac artery
+腹脚	ふくきゃく;ふっきゃく		0	0	abdominal leg; proleg; pleopod
+腹肢	ふくし		0	0	abdominal leg; proleg; pleopod
+腹横筋	ふくおうきん		0	0	transverse abdominal muscle; transversus abdominis muscle
+カニ殻;蟹殻	カニがら=カニ殻;かにがら=蟹殻;カニガラ		0	0	crab shell (often ground or crushed and used as fertilizer); crab shell meal
+紅大豆	べにだいず		0	0	benidaizu soybean; crimson soybean (trad. grown in Yamagata)
+特許申請中	とっきょしんせいちゅう		0	0	patent pending
+特許申請	とっきょしんせい		0	0	patent application; patent filings
+特許出願中	とっきょしゅつがんちゅう		0	0	patent pending
+紅赤	べにあか		0	0	bright red tinged with yellow|variety of sweet potato with red skin and sweet yellow flesh (product of the Kawagoe region)
+特別活動	とくべつかつどう		0	0	extra-curricular activities; special activities
+絹柳	きぬやなぎ;キヌヤナギ		0	1	Salix kinuyanagi (species of willow)
+別火	べっか;べつび		0	0	cooking over a second fire to prevent contamination from one's everyday fire for performing Shinto rites; cooking over a second fire to prevent contamination from mourning people, menstruating women, etc.
+蟹食犬	かにくいいぬ;カニクイイヌ		0	1	crab-eating fox (Cerdocyon thous); forest fox; wood fox; common fox
+	ベンガルギツネ		0	0	Bengal fox (Vulpes bengalensis); Indian fox
+腹直筋	ふくちょくきん;ふくちょっきん		0	0	rectus abdominis muscle; abdominal rectus muscle
+役作り	やくづくり		0	0	study (for a role); preparation for a part (in a play, etc.)
+	ベニンクシマンセ		0	0	flat-headed kusimanse (Crossarchus platycephalus)
+弁護士法	べんごしほう		0	0	Attorneys-at-Law Act; Lawyer Act
+ベッツ細胞	ベッツさいぼう		0	0	Betz cell; primary motor cortex neuron
+弁蓋部	べんがいぶ		0	0	pars opercularis; orbital part of inferior frontal gyrus
+絹皮	きぬかわ		0	0	silky inner covering at the tip of a bamboo shoot
+別居婚	べっきょこん		0	0	commuter marriage
+葈耳;葹;巻耳	おなもみ;オナモミ		0	1	cocklebur (Xanthium strumarium); cockleburr
+	ベイラ		0	0	beira (Dorcatragus megalotis)
+	ベリフィケーション;ベリフィケイション		0	0	verification
+特定独立行政法人等の労働関係に関する法律	とくていどくりつぎょうせいほうじんとうのろうどうかんけいにかんするほうりつ		0	0	Act on Labor Relationship of Specified Independent Administrative Agency, etc. (2002)
+ベビー服	ベビーふく		0	0	babies' wear; baby clothes
+腹の皮が突っ張れば目の皮がたるむ;腹の皮が突っ張れば目の皮が弛む	はらのかわがつっぱればめのかわがたるむ		0	0	one becomes sleepy when one's stomach is full; full stomach, sleepy head; when the skin of the belly is extended, the skin of the eyes droops
+竹に雀	たけにすずめ		0	0	match made in heaven; perfect match; great coupling; sparrow and bamboo (a common motif in poetry and classical Japanese painting)|family crest featuring a ring of bamboo with a sparrow in the middle
+蟹行文字	かいこうもんじ		0	0	cross-wise writing; alphabet usually written horizontally
+餅盤	へいばん;べいばん		0	0	laccolith
+ベイズ情報量基準	ベイズじょうほうりょうきじゅん		0	0	Bayesian information criterion
+蟹屎	かにくそ;かにばば;かにここ		0	0	first stools passed by a newborn baby; meconium
+特異行列	とくいぎょうれつ		0	0	singular matrix
+特別研究員	とくべつけんきゅういん		0	0	research fellow
+	バヨネット;ベイオネット;ベイオニット		0	0	bayonet
+特命担当大臣	とくめいたんとうだいじん		0	0	Minister of State for Special Missions; Minister of State for Science and Technology Policy
+特別手配	とくべつてはい		0	0	(the police) wanting (someone) for questioning; having (someone) on the wanted list
+米穀取引所	べいこくとりひきじょ		0	0	rice exchange
+	ベッドカバー;ベッド・カバー;ベットカバー;ベット・カバー		0	0	bedcover; bedspread
+	ベリースペシャルワンパターン;ベリー・スペシャル・ワン・パターン		0	0	one-track mind; person who always acts the same or says the same thing (esp. person who always cracks the same kind of jokes)
+特別講師	とくべつこうし		0	0	special lecturer; guest lecturer
+絹を裂くよう	きぬをさくよう		0	0	shrill; piercing (scream, etc.)
+特服	とっぷく		0	1	type of long jacket worn by bōsōzoku biker gang members, etc.
+竹切れ	たけぎれ		0	0	bamboo chip
+ベタ記事;べた記事	ベタきじ=ベタ記事;べたきじ=べた記事		0	0	insignificant article (in a newspaper)
+	ベンゾジアゼピン		0	0	benzodiazepine
+ベスト盤	ベストばん		0	0	greatest hits album; best of album
+	ビバレッジ;ベバレッジ;ベバリッジ;ビバリッジ		0	0	beverage
+竹尺	たけじゃく		0	0	bamboo ruler; bamboo scale; bamboo tape
+米株	べいかぶ		0	0	US stocks; U.S. stocks
+	ベーキングソーダ;ベーキング・ソーダ		0	0	baking soda; sodium bicarbonate
+批判的思考	ひはんてきしこう		0	0	critical thinking
+紅麹黴	べにこうじかび;ベニコウジカビ		0	1	Monascus purpureus (species of mold); ang-khak
+紅麹	べにこうじ;ベニコウジ		0	1	Monascus purpureus (species of mold); ang-khak
+	ベビーバス;ベビー・バス		0	0	baby bath; baby bathtub
+別次元	べつじげん		0	0	another dimension; different level; whole other level
+棹立ち;竿立ち	さおだち		0	0	bolting upright; rearing up (horse)
+絹麻	きぬあさ		0	0	thin linen polished to appear like silk
+腹神経索	ふくしんけいさく		0	0	ventral nerve cord
+凹角	おうかく		0	0	concave angle; (a) re-entrant
+便所神	べんじょがみ		0	0	toilet god; guardian deity of the privy
+	ベジ		0	0	vegetarian
+	ベナン		0	0	Benin
+特殊工作員	とくしゅこうさくいん		0	0	spy; special agent; covert operative
+役牌	やくはい		0	0	value honor; round wind, seat wind, and dragon tiles|winning hand containing one kong (or pung) of a value honor
+	ベタオリ		0	0	giving up on winning a hand and discarding only safe tiles
+窪;凹	くぼ		0	0	hollow; cavity; sunken place
+	べべ		0	0	clothes|female genitals; vagina|calf|last (on the list); (at the) bottom; (in) last position; tailender
+弁慶の立ち往生;弁慶の立往生	べんけいのたちおうじょう		0	0	situation in which one can move neither forward nor backward; Benkei's last stand
+特発性	とくはつせい		0	0	idiopathic; spontaneous
+特発性頭蓋内圧亢進症	とくはつせいずがいないあつこうしんしょう		0	0	idiopathic intracranial hypertension; benign intracranial hypertension; pseudotumor cerebri
+紅花隠元	べにばないんげん;ベニバナインゲン		0	1	scarlet runner bean (Phaseolus coccineus)
+腹の足し	はらのたし		0	0	food to fill one's stomach; something to satisfy one's hunger
+腹の皮がよじれる;腹の皮が捩れる	はらのかわがよじれる	1	0	0	to convulse (e.g. with laughter); to split one's sides
+腹に納める	はらにおさめる	1	0	0	to keep to oneself (secret, etc.)
+罹病率	りびょうりつ		0	0	disease rate; infection rate; morbidity rate
+β線;ベータ線	ベータせん		0	0	beta ray
+竹籤;竹ひご	たけひご		0	0	thin strip of bamboo
+竹鉄砲;竹でっぽう	たけでっぽう		0	0	bamboo gun (toy)
+ベンガル語	ベンガルご		0	0	Bengali (language)
+ベルベル語	ベルベルご		0	0	Berber (language)
+竹箸	たけばし		0	0	bamboo chopsticks
+かん水;梘水;鹹水;乾水;漢水	かんすい		0	0	lye water (for making Chinese noodles)
+	ベストショット;ベスト・ショット		0	0	best photograph; best shot
+	ベロチュー;ベロチュウ		0	0	French kiss; deep kiss
+特別注文	とくべつちゅうもん		0	0	special order; custom order; bespoke (goods)
+べったら漬;べったら漬け	べったらづけ		0	0	daikon pickled in salted rice yeast
+竹の園	たけのその		0	0	bamboo garden
+	ベロリ;べろり		0	0	slurping; lapping
+腹心の部下	ふくしんのぶか		0	0	henchman; right-hand man; trusted confidant; inner circle
+ベスブ石	ベスブせき		0	0	vesuvianite
+蟹は甲羅に似せて穴を掘る	かにはこうらににせてあなをほる		0	0	to each their own; different strokes for different folks; cut your coat to suit your cloth; a crab digs a hole like its own shell
+	ベッドテク		0	0	bedroom skills; sexual techniques; bed techniques
+	ベッドテクニック;ベッド・テクニック		0	0	bedroom skills; sexual techniques; bed techniques
+米艦コール襲撃事件	べいかんコールしゅうげきじけん		0	0	USS Cole bombing (October 12, 2000)
+米国軍政府	べいこくぐんせいふ		0	0	United States Military Government of the Ryukyu Islands (1945-1950)
+米国民政府	べいこくみんせいふ		0	0	United States Civil Administration of the Ryukyu Islands (1950-1972); USCAR
+冪数;羃数	べきすう		0	0	exponent; power
+腹白海豚	はらじろいるか;ハラジロイルカ		0	1	Chilean dolphin (Cephalorhynchus eutropia); black dolphin
+腹白鎌海豚	はらじろかまいるか;ハラジロカマイルカ		0	1	dusky dolphin (Lagenorhynchus obscurus)
+紅花襤褸菊	べにばなぼろぎく;ベニバナボロギク		0	1	red-flower ragleaf (Crassocephalum crepidioides); redflower ragleaf
+紅花油	べにばなゆ		0	0	safflower oil
+べた負け	べたまけ		0	0	complete defeat; losing all matches
+特別少年院	とくべつしょうねんいん		0	0	advanced juvenile training school; special reformatory; juvenile hall for grave offenders
+特少	とくしょう		0	0	advanced juvenile training school; special reformatory; juvenile hall for grave offenders
+特許群	とっきょぐん		0	0	patent thicket; patent cluster
+特別市	とくべつし		0	0	special city; special municipality; direct-controlled municipality
+弁別閾	べんべついき		0	0	difference threshold; differential limen
+ベンガル虎	ベンガルとら;ベンガルトラ		0	1	Bengal tiger (Panthera tigris tigris)
+	ベンガルタイガー;ベンガル・タイガー		0	0	Bengal tiger (Panthera tigris tigris)
+便所飯	べんじょめし		0	0	having lunch in a toilet cubicle by oneself
+べき指数;冪指数;羃指数	べきしすう		0	0	exponent
+蟹蝙蝠	かにこうもり;カニコウモリ		0	1	Parasenecio adenostyloides (species of daisy)
+特定医療法人	とくていいりょうほうじん		0	0	specified medical corporation; non-profit corporation which operates hospitals, etc.
+特定非営利活動団体	とくていひえいりかつどうだんたい		0	0	nonprofit organization; NPO
+弁護側	べんごがわ		0	0	the defence; defence side
+特務艦	とくむかん		0	0	auxiliary vessel; auxiliary ship
+特定秘密保護法	とくていひみつほごほう		0	0	Act on the Protection of Specially Designated Secrets (2013); Secret Information Protection Act
+役割を果たす	やくわりをはたす	5	0	0	to play a role; to serve a function; to play a part
+特別目的会社	とくべつもくてきがいしゃ		0	0	special purpose company
+特定目的会社	とくていもくてきがいしゃ		0	0	specified purpose company; specific purpose company
+幹ポリマー	かんポリマー		0	0	backbone chain (polymer); main chain (polymer)
+β粒子;ベータ粒子	ベータりゅうし		0	0	beta particle
+米塩の資	べいえんのし		0	0	living expenses
+絹鳴り	きぬなり		0	0	rustling sound of silk cloth; scroop
+ベイズ因子	ベイズいんし		0	0	Bayes factor
+ベイズ確率	ベイズかくりつ		0	0	Bayesian probability
+ベイズ推定	ベイズすいてい		0	0	Bayesian inference; Bayesian estimation
+ベクトル解析	ベクトルかいせき		0	0	vector analysis; vector calculus
+冪乗則	べきじょうそく		0	0	power law
+役にも立たない;役にもたたない	やくにもたたない	i	0	0	of no use whatsoever; good for nothing; useless
+かに刺し;蟹刺し	かにさし		0	0	crab sashimi
+	ベビーリーフ;ベビー・リーフ		0	0	baby leaf; baby leaves
+ベルクマンの法則	ベルクマンのほうそく		0	0	Bergmann's rule
+特定危険指定暴力団	とくていきけんしていぼうりょくだん		0	0	especially dangerous designated criminal group; especially dangerous designated boryokudan
+	ベースマネー;ベース・マネー		0	0	monetary base; base money
+別字	べつじ		0	0	different letter; different character; different spelling
+別訳	べつやく		0	0	variation; different version; another version
+竹炭	たけすみ;ちくたん;たけずみ		0	0	bamboo charcoal
+便所サンダル	べんじょサンダル		0	0	toilet sandals; bathroom sandals
+日計;熇尾蛇;竹根蛇	ひばかり;ヒバカリ		0	1	Asian keelback (Amphiesma vibakari)
+	ベンティ		0	0	venti; 20-ounce cup (at Starbucks)|twenty
+ベル麻痺	ベルまひ		0	0	Bell's palsy
+可かりけり	べかりけり		0	1	should; must
+紅花苺	べにばないちご;ベニバナイチゴ		0	1	Rubus vernus (species of raspberry)
+ベルの不等式	ベルのふとうしき		0	0	Bell's inequality
+特殊メイク	とくしゅメイク		0	0	special effects makeup
+特定秘密	とくていひみつ		0	0	specially designated secret
+別行動	べつこうどう		0	0	doing something separately (from the group); going off on one's own
+特別支援学級	とくべつしえんがっきゅう		0	0	special class for handicapped children; special needs class
+特学	とくがく		0	0	special class for handicapped children
+抃舞	べんぶ		0	0	dancing and clapping one's hands with joy
+特別永住者証明書	とくべつえいじゅうしゃしょうめいしょ		0	0	special permanent resident certificate
+	ヴェリズモ;ベリズモ		0	0	realism (art, music, etc.); verism; verismo (esp. opera)
+別ウィンドウ;別ウインドウ;別ウィンドー;別ウインドー	べつウィンドウ=別ウィンドウ;べつウインドウ=別ウインドウ;べつウィンドー=別ウィンドー;べつウインドー=別ウインドー		0	0	new window; separate window
+特願	とくがん		0	0	patent application
+役割語	やくわりご		0	0	role language
+ベルヌーイ分布	ベルヌーイぶんぷ		0	0	Bernoulli distribution
+役割を演ずる	やくわりをえんずる	1	0	0	to carry out a role
+特商法	とくしょうほう		0	0	Act on Specified Commercial Transactions
+特定商取引法	とくていしょうとりひきほう		0	0	Act on Specified Commercial Transactions
+屹度なる	きっとなる	5	0	1	to look stern
+ベンガル菩提樹	ベンガルぼだいじゅ;ベンガルボダイジュ		0	1	Indian banyan (Ficus benghalensis); banyan tree
+紅羊歯	べにしだ;ベニシダ		0	1	autumn fern (Dryopteris erythrosora); Japanese shield fern; Japanese wood fern; copper shield fern
+竹の子族	たけのこぞく		0	0	people who partied flamboyantly in Harajuku, etc. in the 70s and 80s
+特異質	とくいしつ		0	0	idiosyncrasy; allergy
+竹釘	たけくぎ		0	0	bamboo nail (spike, peg, etc.)
+	ベジタリアニズム;ヴェジタリアニズム		0	0	vegetarianism
+	ベンチマーキング		0	0	benchmarking
+腹圧性尿失禁	ふくあつせいにょうしっきん		0	0	stress urinary incontinence
+絹縮	きぬちぢみ		0	0	silk crepe; crinkled silk
+べっ甲あん;鼈甲餡;べっ甲餡;鼈甲あん	べっこうあん		0	0	tortoiseshell sauce; thickened sauce of dashi, soy, mirin, etc.
+り災証明書;罹災証明書	りさいしょうめいしょ		0	0	disaster certificate; document certifying that one is a disaster victim
+特殊相対論	とくしゅそうたいろん		0	0	special theory of relativity
+特別教授	とくべつきょうじゅ		0	0	distinguished professor
+特別栄誉教授	とくべつえいよきょうじゅ		0	0	distinguished professor (unofficial title awarded by the institution itself)
+	ベースメイク;ベース・メイク		0	0	base makeup; foundation
+	ベトナム;ヴェトナム		0	0	Vietnam
+役身折酬	えきしんせっしゅう		0	0	debt bondage (ritsuryo system); forced labor on failure to pay a debt
+	ベースカバー;ベース・カバー		0	0	covering a base
+別アカウント	べつアカウント		0	0	alternate account; alternative account; separate account; alt account
+別アカ	べつアカ		0	0	alternate account; separate account; alt account; alt
+蟹しゃぶ	かにしゃぶ		0	1	crab shabu-shabu
+米国化	べいこくか		0	0	Americanization
+	ベイクドアラスカ;ベークドアラスカ;ベークトアラスカ;ベイクド・アラスカ;ベークド・アラスカ;ベークト・アラスカ		0	0	baked Alaska
+	ベアルネーズソース;ベアルネーズ・ソース		0	0	Béarnaise sauce
+	ヴェリーヌ;ベリーヌ;ヴェリーン;ベリーン		0	0	verrine
+米誌	べいし		0	0	American journal; American magazine
+	ベーシックインカム;ベーシック・インカム		0	0	basic income
+特損	とくそん		0	0	extraordinary loss
+特別利益	とくべつりえき		0	0	extraordinary gain
+紅紫	こうし;べにむらさき		0	0	crimson and purple; red-purple; magenta
+ベストを尽くす	ベストをつくす	5	0	0	to do one's best
+竹馬に乗る	たけうまにのる	5	0	0	to walk on stilts
+	ベイクドポテト;ベイクド・ポテト		0	0	baked potato
+別電	べつでん		0	0	separate telegram; different telegram
+冪根	べきこん		0	0	nth root
+腹を下す;腹をくだす	はらをくだす	5	0	0	to have diarrhea
+別件逮捕	べっけんたいほ		0	0	arrest on a separate charge
+	ベルデホ;ヴェルデホ		0	0	Verdejo (wine grape variety)
+別掲	べっけい		0	0	displaying separately; referencing elsewhere
+弁膜症	べんまくしょう		0	0	valvular disease; valvular heart disease
+米銀	べいぎん		0	0	American banks; American bank; American banking sector
+特定厨	とくていちゅう		0	0	person who identifies someone's private information (esp. through online research); doxxer; doxer; Internet sleuth|person who identifies real-life locations or items appearing in anime, video games, etc.
+特任教授	とくにんきょうじゅ		0	0	specially-appointed professor
+	ベアバック		0	0	bareback clothes; clothes which leave a woman's back exposed|bareback riding
+	ベアミドリフ;ベア・ミドリフ		0	0	bare midriff (clothing style that exposes one's midriff)
+	ベアショルダー;ベア・ショルダー		0	0	bare shoulder (clothing style); off-the-shoulder
+竹夫人;竹婦人	ちくふじん		0	0	bamboo wife; Dutch wife
+米式蹴球	べいしきしゅうきゅう		0	0	American football
+特別送達	とくべつそうたつ		0	0	special delivery (mail category)
+	ベイエリア;ベイ・エリア		0	0	bay area; waterfront
+紅玉髄	べにぎょくずい		0	0	carnelian
+別学	べつがく		0	0	single-sex education
+	ベルン		0	0	Bern (Switzerland)
+特異日	とくいび		0	0	singularity (climate); day in the calendar when a particular weather phenomenon is statistically likely to occur
+	ベルエポック;ベル・エポック		0	0	la Belle Époque
+特別検察官	とくべつけんさつかん		0	0	special prosecutor (e.g. United States); special counsel
+役所	やくどころ		0	0	assigned role; duty; position|suitable role; best-suited job
+特産種	とくさんしゅ		0	0	endemic species; indigenous species
+腹八分目に医者要らず;腹8分目に医者要らず	はらはちぶんめにいしゃいらず		0	0	eat moderately to avoid the doctor
+	べったん		0	0	menko; children's game in which thick circular or rectangular cards are slapped down on the ground to overturn other cards
+ベスト１６	ベストじゅうろく		0	0	round of 16 (in a tournament)
+特別警報	とくべつけいほう		0	0	emergency warning
+べらんめえ調	べらんめえちょう		0	0	(in a) rough Tokyo dialect; (having a) crude mouth; vulgar language; crude speaking
+べらんめえ口調	べらんめえくちょう		0	0	(in a) rough Tokyo dialect; (having a) crude mouth; vulgar language; crude speaking
+特定非常災害	とくていひじょうさいがい		0	0	specified disaster; disaster of extreme severity; large-scale (natural, etc.) disaster identified as especially disruptive
+腹にたまる;腹に溜まる	はらにたまる		0	0	filling (meal); heavy; solid; substantial
+	ベゼルレス		0	0	bezel-less (display)
+	ベスポジ		0	0	best position (for doing something); best vantage point
+腹病;腹病み;腹やみ	はらやみ		0	0	stomach ache
+	べこ		0	0	cow
+特別急行券	とくべつきゅうこうけん		0	0	special-express ticket (usu. needed in addition to a basic fare ticket); limited-express ticket
+特殊浴場	とくしゅよくじょう		0	0	bathhouse offering special services (usu. sexual); massage parlour; soapland
+	ベッドスロー;ベッド・スロー		0	0	bed throw; throw blanket
+	ベルクロ		0	0	Velcro
+ベタ雪;べた雪	ベタゆき=ベタ雪;べたゆき=べた雪		0	0	wet snow; sticky snow
+特別養子縁組	とくべつようしえんぐみ		0	0	special adoption; plenary adoption; adoption in which the relationship with the biological parents is dissolved
+曹魏	そうぎ		0	0	Cao Wei; Wei; kingdom in China during the Three Kingdoms period (220-266)
+曹灰硼石	そうかいほうせき		0	0	ulexite
+批正	ひせい		0	0	critique and correction; comment and correction
+特異値	とくいち		0	0	singular value
+絹糸光沢	けんしこうたく		0	0	silky luster; silky lustre
+特攻武術	トゥコンムスル		0	0	Tukong Moosul (Korean martial art); Teuk-gong Musul
+蟹挟	かにばさみ		0	0	flying scissors (technique in martial arts); kani basami
+役所言葉	やくしょことば		0	0	bureaucratic jargon; officialese; gobbledygook
+ベンチ入り	ベンチいり		0	0	being on the bench
+	ベッドパッド;ベッド・パッド		0	0	mattress pad; mattress topper; underpad
+	ベアチップ;ベア・チップ		0	0	bare chip
+別日	べつび		0	0	separate day; another day
+特任講師	とくにんこうし		0	0	specially-appointed lecturer (associate professor, etc.)
+特定妊婦	とくていにんぷ		0	0	specified expectant mother; expectant mother who has been identified as in need of extra support after birth (because of unstable income, mental illness, etc.)
+	ベルモパン		0	0	Belmopan (Belize)
+別名で保存	べつめいでほぞん		0	0	Save As (command in the File menu)
+特定複合観光施設区域	とくていふくごうかんこうしせつくいき		0	0	specified complex tourist facilities area; area approved for containing integrated resorts with casinos
+特殊教育	とくしゅきょういく		0	0	special education; special needs education
+特漉き;特漉	とくすき		0	0	goods made with special paper or paper ingredients
+特別支援学校	とくべつしえんがっこう		0	0	special needs school; special support school
+特別支援	とくべつしえん		0	0	special needs
+特化型	とっかがた		0	0	specialized; specialised; boutique
+特化型ＡＩ	とっかがたエーアイ		0	0	specialized AI; specialised AI
+米式	べいしき		0	0	American style
+	ベビーチェア;ベビーチェアー;ベビー・チェア;ベビー・チェアー		0	0	high chair
+米式バルブ	べいしきバルブ		0	0	Schrader valve; American valve
+ベタ踏み;べた踏み	ベタぶみ=ベタ踏み;べたぶみ=べた踏み;べたふみ=べた踏み;ベタふみ=ベタ踏み		0	0	flooring the gas pedal; pedal to the metal
+	べたっと;ベタッと;ベタっと		0	0	clingingly; (stuck) together; (pressed) all the way down; (attached) cleanly|(flopping) down
+竹牌	たけはい;たけパイ		0	0	bamboo tile; tile made out of bamboo
+	ベビーカステラ;ベビー・カステラ		0	0	bite-sized sponge cakes
+特殊詐欺	とくしゅさぎ		0	0	variant of bank-transfer fraud
+竹小豆	たけあずき;タケアズキ		0	1	ricebean (Vigna umbellata)
+カニ歩き;蟹歩き;かに歩き	カニあるき=カニ歩き;かにあるき=蟹歩き,かに歩き		0	0	walking like a crab
+	ベストワン;ベスト・ワン		0	0	(the) best; number one
+	ベット		0	0	bed
+役に立てる	やくにたてる	1	0	0	to put to use; to make good use of; to exploit
+便潜血	べんせんけつ		0	0	fecal occult blood; faecal occult blood; FOB
+腹合わせ;腹合せ	はらあわせ		0	0	women's obi with a different colour on each side|facing each other; being opposite
+腹合わせ帯;腹合せ帯	はらあわせおび		0	0	women's obi with a different colour on each side
+ベル着	ベルちゃく		0	0	being seated before the school bell rings
+ベル席	ベルせき		0	0	being seated before the school bell rings
+培養肉	ばいようにく		0	0	cultured meat; lab-grown meat; in-vitro meat; clean meat
+別姓	べっせい		0	0	different surname|married couple maintaining separate surnames
+特定行為	とくていこうい		0	0	designated procedures; specified acts
+腹を探る	はらをさぐる	5	0	0	to probe someone's real intentions; to sound someone out; to try to fathom someone's thoughts
+別部屋	べつべや;べつへや		0	0	different room; another room; separate rooms
+	ベンジャミン		0	0	benjamin fig (Ficus benjamina); weeping fig; ficus
+腹下り	はらくだり		0	0	loose bowels; diarrhea; diarrhoea
+塹壕戦	ざんごうせん		0	0	trench warfare
+	ベストプラクティス;ベスト・プラクティス		0	0	best practice
+特定警戒	とくていけいかい		0	0	special precautions; heightened vigilance
+特別定額給付金	とくべつていがくきゅうふきん		0	0	special cash payment (e.g. during the COVID-19 pandemic, 2020)
+腹を切る	はらをきる	5	0	0	to commit seppuku; to commit harakiri|to take responsibility (and resign)
+紅嫌い	べにぎらい		0	0	benigirai; (style of) ukiyo-e woodblock print which completely omits vermilion
+ベタ塗り;べた塗り	ベタぬり=ベタ塗り;べたぬり=べた塗り		0	0	painting all over; covering in paint
+	ベース		0	0	bass; low register|bass guitar; electric bass; bass|double bass; contrabass; bass
+特別急行列車	とくべつきゅうこうれっしゃ		0	0	limited express train
+特薄口	とくうすぐち		0	0	extra-thin (paper, etc.)
+特厚口	とくあつぐち		0	0	extra-thick (paper, etc.)
+	べーだ;べえだ;ベーだ		0	0	bleh
+	べべた		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+特殊紙	とくしゅし		0	0	specialty paper; special paper
+	ベロンベロン;べろんべろん		0	0	dead drunk; blind drunk
+	ベベル		0	0	bevel
+特撮ヒーロー	とくさつヒーロー		0	0	superhero in a tokusatsu TV show (e.g. Ultraman, Kamen Rider)
+ベタ足;べた足	ベタあし=ベタ足;べたあし=べた足		0	0	flatfoot; flat feet
+べく杯;可杯	べくはい;べくさかずき		0	0	sake cup shaped so it cannot be put down until emptied
+別注料理	べっちゅうりょうり		0	0	custom food order (e.g. at a hotel); special food order
+別注	べっちゅう		0	0	special order; custom order
+特別区民税	とくべつくみんぜい		0	0	special ward tax
+特飲街	とくいんがい		0	0	red-light district
+	ベンディングマシン;ベンディング・マシン		0	0	vending machine
+ベトナム社会主義共和国	ベトナムしゃかいしゅぎきょうわこく		0	0	Socialist Republic of Vietnam
+ベナン共和国	ベナンきょうわこく		0	0	Republic of Benin
+ベネズエラ・ボリバル共和国	ベネズエラボリバルきょうわこく		0	0	Bolivarian Republic of Venezuela
+ベラルーシ共和国	ベラルーシきょうわこく		0	0	Republic of Belarus
+ベルギー王国	ベルギーおうこく		0	0	Kingdom of Belgium
+別にいいけど	べつにいいけど		0	0	I don't care; fine, whatever; that's okay; sure, go ahead
+役逃げ	やくにげ		0	0	cheating by hiding a card one has been dealt (so that one can claim one wasn't dealt the correct number of cards)
+役札	やくふだ		0	0	card that can be used to make a scoring combination
+役代	やくだい		0	0	points awarded for scoring combinations
+罹患者	りかんしゃ		0	0	person affected by a disease; sufferer
+特大荷物	とくだいにもつ		0	0	oversized baggage
+特約販売店	とくやくはんばいてん		0	0	agency; official dealership; distributor
+	べった		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+	べく		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+	べったこ		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+腹が太い	はらがふとい	i	0	0	generous; big-hearted; broad-minded; magnanimous
+特別価格	とくべつかかく		3	0	discount price; special offer price
+惹きつける;惹き付ける	ひきつける	1	0	0	to charm; to attract; to fascinate; to entice
+	ベロドローム		0	0	velodrome
+特別措置法	とくべつそちほう		0	0	special measures law
+特措法	とくそほう		0	0	special measures law
+特定支出控除	とくていししゅつこうじょ		0	0	deduction for specified expenditure
+	ベビーゴルフ;ベビー・ゴルフ		0	0	miniature golf; minigolf
+紅茸	べにたけ;ベニタケ		0	1	Russula (genus of mushrooms)
+ベロ細胞;ヴェーロ細胞	ベロさいぼう=ベロ細胞;ヴェーロさいぼう=ヴェーロ細胞		0	0	vero cell
+特定危険部位	とくていきけんぶい		0	0	specified risk material; SRM
+便便だらり;便々だらり	べんべんだらり		0	0	idly; sluggishly; aimlessly; to no purpose
+弁当男子	べんとうだんし		0	0	man who makes his own lunch to take to work
+	ベルスタ;ヴェルスタ		0	0	verst (obsolete Russian unit of length)
+特定空家	とくていあきや		0	0	specially designated vacant house; vacant house that has been declared dangerous or dilapidated by the local authority and may be subject to higher taxes, fines or demolition
+	ベロキス		0	0	French kiss; deep kiss

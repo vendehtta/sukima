@@ -1,0 +1,1542 @@
+列記	れっき		1	0	list; enumeration
+弗	ドル		5	1	dollar|money; cash
+フッ素;ふっ素;弗素	フッそ=フッ素;ふっそ=ふっ素,弗素;フッソ		0	0	fluorine (F)
+フッ化物;弗化物	フッかぶつ=フッ化物;ふっかぶつ=弗化物		0	0	fluoride
+暗い;昏い;冥い;闇い	くらい	i	6	0	dark; gloomy; murky|depressed; dispirited; down in the dumps; dark (mood)|dark (in colour); dull|ill-boding; dark (e.g. past); suspicious|unlikely (to succeed); hopeless; unpromising
+暗がり	くらがり		0	0	darkness
+暗に	あんに		4	0	implicitly
+暗闇;暗やみ	くらやみ		6	0	darkness; the dark
+暗雲	あんうん		4	0	dark clouds|threatening signs; ominous indications
+暗褐色	あんかっしょく		0	0	dark brown
+暗渠;暗きょ	あんきょ		0	0	subterranean drain; culvert; conduit
+暗君	あんくん		0	0	foolish ruler
+暗号	あんごう		4	0	code; password; cipher
+暗号化	あんごうか		0	0	encryption; encipherment|password protection
+暗号化手法	あんごうかしゅほう		0	0	cryptography
+暗号解読	あんごうかいどく		0	0	cryptanalysis
+暗号手法	あんごうしゅほう		0	0	cryptography; cryptographic technique
+暗合	あんごう		0	0	coincidence
+暗黒期	あんこくき		0	0	eclipse period
+暗黒時代	あんこくじだい		0	0	Dark Ages|dark age
+暗黒大陸	あんこくたいりく		0	0	Dark Continent (i.e. Africa)
+暗殺	あんさつ		7	0	assassination
+暗殺事件	あんさつじけん		0	0	assassination
+暗算	あんざん		1	0	mental arithmetic
+暗示	あんじ		6	0	hint; suggestion
+暗室	あんしつ		0	0	darkroom
+暗唱;暗誦;諳誦	あんしょう;あんじゅ=暗誦,諳誦		0	0	recitation; reciting from memory
+暗礁	あんしょう		4	0	reef; sunken rock|unforeseen difficulty
+暗証	あんしょう		0	0	code; cipher; password
+暗証化	あんしょうか		0	0	encryption; coding; password
+暗証番号;暗唱番号	あんしょうばんごう		1	0	personal identification number; PIN; password number
+暗色	あんしょく		0	0	dark colour; dark color
+暗赤色	あんせきしょく		0	0	dark red
+暗然;黯然;闇然	あんぜん		0	0	dark; gloomy; black; unclear|doleful; discouraged; disappointed; tearful
+暗中	あんちゅう		0	0	in the dark
+暗中模索;暗中摸索	あんちゅうもさく		0	0	groping in the dark; exploring new avenues without having any clues
+暗転	あんてん		1	0	(theatrical) blackout|taking a (sudden) turn for the worse; rapid deterioration
+暗闘	あんとう		1	0	secret feud|wordless pantomime performed in the dark (in kabuki)
+暗部	あんぶ		0	0	dark side (of nature, town, etc.)
+暗黙	あんもく		6	0	tacit; unspoken; implicit
+暗躍	あんやく		1	0	secret manoeuvres (maneuvers); operating behind the scenes
+暗流	あんりゅう		0	0	undercurrent
+暗涙	あんるい		0	0	silent tears
+暗涙に咽ぶ	あんるいにむせぶ	5	0	0	to shed silent tears
+暗喩;暗ゆ	あんゆ		0	0	metaphor
+暗愚;闇愚	あんぐ		0	0	imbecility; feeblemindedness|dark
+窺う;覗う	うかがう	5	0	1	to peep (through); to peek; to examine (esp. covertly)|to await (one's chance)|to guess; to infer; to gather; to surmise
+機嫌;譏嫌;気嫌	きげん		6	0	humour; humor; temper; mood|safety; health; well-being; one's situation|in a good mood; in high spirits; happy; cheery
+機転;気転	きてん		1	0	quick wittedness; tact; cleverness
+気;氣	き		7	0	spirit; mind; heart|nature; disposition|motivation; intention|mood; feelings|ambience; atmosphere; mood
+気がある	きがある	5	0	0	to have an interest (in something); to feel inclined (toward doing something)
+気がする	きがする	s	0	0	to feel (as if); to have a feeling (that); to have a hunch (that); to get a sense (that)|to feel like doing; to want to do
+気が引ける;気がひける	きがひける	1	0	0	to feel awkward; to feel ashamed; to feel inferior; to feel shy (about doing something)
+気が狂う;気がくるう	きがくるう	5	0	0	to go mad; to go crazy; to go insane
+気が合う;気があう	きがあう	5	0	0	to get along (with someone)
+気が済む;気がすむ	きがすむ	5	0	0	to be satisfied; to find peace of mind; to feel good
+気が重い	きがおもい	i	0	0	depressed; bummed out; down; heavy-hearted
+気が小さい	きがちいさい	i	0	0	timid; faint-hearted; wimpish
+気が大きい	きがおおきい	i	0	0	generous; big-hearted
+気が短い	きがみじかい	i	0	0	quick-tempered; having little patience; impatient
+気が変わる	きがかわる	5	0	0	to change one's mind
+気が利く;気がきく	きがきく	5	0	0	to be sensible; to be smart; to be tasteful|to be thoughtful; to be tactful; to be sensitive
+気が立つ;気がたつ	きがたつ	5	0	0	to be wrought up; to be on edge; to get irritated; to get excited (about)
+気さく	きさく		1	0	friendly; openhearted; sociable; amiable
+気どり;気取り	きどり		1	0	affectation; pretension
+気にする	きにする	s	0	0	to mind (negative nuance); to care about; to worry; to pay undue (amount of) attention to (something)
+気になる	きになる	5	0	0	to weigh on one's mind; to bother one; to worry about; to be concerned about|to be interested (in); to be curious (about); to wonder (about); to catch one's eye|to feel like (doing); to feel inclined to; to bring oneself to (do)
+気にかける;気に掛ける	きにかける	1	0	0	to weigh on one's mind; to trouble one's heart; to be concerned about; to worry about
+気に障る;気にさわる;気に触る	きにさわる	5	0	0	to hurt one's feelings; to rub someone the wrong way
+気に食わない;気にくわない;気に喰わない	きにくわない	i	0	0	unable to stomach; sticking in one's throat; displeased with
+気に入る;気にいる	きにいる	5	6	0	to like; to be pleased with; to be delighted with; to take a liking to
+気のせい;気の所為	きのせい		3	0	in one's imagination
+気のない;気の無い	きのない		0	0	indifferent; half-hearted; dispirited; listless
+気の毒;気のどく	きのどく		6	0	pitiful; unfortunate; poor; miserable|unpardonable; regrettable
+気の利いた;気のきいた	きのきいた		0	0	sensible; clever; smart; decent
+気迫がない;気魄がない;気はくがない	きはくがない		0	0	lacking spirit, vigour (vigor)
+気まま;気儘;気侭;氣儘	きまま		5	0	willful; wilful; selfish; self-centered|carefree; do-as-you-please; freewheeling; free spirited
+気を悪くする	きをわるくする	s	0	0	to take offense (at); to take offence (at); to feel hurt (by)
+気を許す	きをゆるす	5	0	0	to let one's guard down
+気を取り直す;気を取りなおす	きをとりなおす	5	0	0	to pull oneself together; to collect oneself (after a failure); to regain control (of oneself)
+気を付け	きをつけ		0	0	(Stand to) attention!
+気を付けて;気をつけて	きをつけて		0	0	take care; be careful
+気圧	きあつ		7	0	atmospheric pressure
+気圧計	きあつけい		0	0	barometer
+気違い;気狂い;基地外;既知外	きちがい;キチガイ		5	1	madness; madman|enthusiast; freak; junkie
+気宇;器宇	きう		0	0	breadth of mind; generosity; magnanimity
+気宇広大	きうこうだい		0	0	magnanimous
+気運	きうん		0	0	trend; tendency; momentum
+気炎万丈;気焔万丈	きえんばんじょう		0	0	in high spirits; talking big
+気温	きおん		7	0	air temperature
+気化	きか		1	0	vaporization; vaporisation; evaporation
+気化器	きかき		0	0	vaporizer; vaporiser|carburetor; carburettor
+気化熱	きかねつ		0	0	vaporization heat; vaporisation heat
+気概;気慨	きがい		4	0	strong spirit; mettle; backbone; guts
+気学	きがく		0	0	fortune telling based on Chinese twelve year cycle
+気楽	きらく		6	0	carefree; comfortable; at ease|easygoing; happy-go-lucky
+気がかり;気掛かり;気掛り;気懸かり;気懸り	きがかり		6	0	worry; anxiety; concern
+気管	きかん		1	0	trachea
+気管支	きかんし		4	0	bronchial tube
+気詰まり;気詰り;気づまり	きづまり		0	0	constrained; uncomfortable; awkward
+気休め;気安め	きやすめ		0	0	mere consolation; temporary peace of mind
+気休めに	きやすめに		0	0	for peace of mind
+気球	ききゅう		4	0	balloon; blimp
+気胸	ききょう		0	0	pneumothorax
+気苦労	きぐろう		1	0	worry; care; anxiety; mental exhaustion
+気軽	きがる		7	0	carefree; buoyant; lighthearted; sprightly|ease
+気兼ね;気がね	きがね		6	0	constraint; reserve; feeling hesitant; being afraid of troubling someone
+気圏	きけん		0	0	atmosphere
+気遣い;気づかい	きづかい		4	0	consideration; concern; fear; worry
+気遣う;気づかう	きづかう	5	1	0	to worry about (someone's welfare or comfort); to feel anxious about; to have apprehensions of
+気後れ;気おくれ	きおくれ		1	0	diffidence; losing one's nerve; feeling awkward; feeling timid
+気候	きこう		7	0	climate
+気功	きこう		0	0	breathing exercise; breath control; spirit cultivation; chi kung
+気孔	きこう		0	0	pore; stoma; stigma; vesicle
+気構え	きがまえ		1	0	readiness; preparedness; attitude|kanji "vapor" radical
+気高い	けだかい	i	0	0	sublime; noble; high-minded
+気骨	きこつ		1	0	(moral) backbone; spirit; soul; grit
+気持ち良い;気持ちよい;気持ち好い;きもち良い	きもちよい	i	0	0	good feeling; feeling good
+気質;形気;容気	きしつ=気質;かたぎ		6	0	disposition; temperament; nature; mentality
+気取る;気どる	きどる	5	6	0	to be affected; to put on airs|to act like (something one isn't); to pretend to be
+気象;氣象	きしょう		7	0	weather; climate
+気象学	きしょうがく		1	0	meteorology
+気象台	きしょうだい		4	0	meteorological observatory
+気象庁	きしょうちょう		5	0	(Japanese) Meteorological Agency; JMA
+気障	きざ;キザ		5	1	affected; smug; pompous; conceited
+気丈	きじょう		1	0	stout-hearted; firm; courageous; brave
+気乗り	きのり		0	0	interest (in something); enthusiasm
+気色	きしょく		0	0	mood; humor; humour|looks; countenance
+気色	けしき		0	0	sign; indication
+気触れる	かぶれる	1	0	1	to develop a rash or inflammation (e.g. in response to a skin irritant); to react to (something)|to be strongly influenced (usu. negative or critical nuance)
+気心	きごころ		6	0	temper; disposition
+気勢	きせい		4	0	fervour; fervor; vigour; vigor
+気性	きしょう		6	0	disposition; temperament; temper; nature
+気晴らし;気晴し	きばらし		1	0	recreation; diversion; relaxation
+気絶	きぜつ		6	0	faint; swoon
+気前	きまえ		6	0	generosity
+気前のよい;気前の良い	きまえのよい	i	0	0	lavish; profuse
+気相	きそう		0	0	gas phase; gaseous phase
+気息	きそく		0	0	breathing; breath
+気息奄々;気息奄奄	きそくえんえん		0	0	gasping for breath; at one's last gasp; breathing feebly; on the brink of death
+気体	きたい		6	0	gas; vapour; vapor; gaseous body
+気団	きだん		0	0	air mass|married man
+気長	きなが		1	0	patient; unhurried; leisurely
+気筒	きとう		4	0	cylinder
+気道	きどう		1	0	respiratory tract; air duct
+気配	けはい;きはい		7	0	indication; sign; hint; sensation|tone (of the market)
+気迫;気魄	きはく		4	0	spirit; soul; drive; vigor
+気づかれ;気疲れ	きづかれ		3	0	mental fatigue; worry; boredom
+気品	きひん		1	0	elegance; refinement; grace; dignity|aroma
+気まずい;気不味い	きまずい	i	0	0	unpleasant; awkward; embarrassing; uneasy
+気負い	きおい		4	0	eagerness; enthusiasm; fervor; excitement
+気風	きふう		1	0	character; traits; ethos
+気分	きぶん		7	0	feeling; mood
+気分屋	きぶんや		0	0	moody person
+気分転換	きぶんてんかん		3	0	change of pace; change of mood; (mental) break (e.g. going for a walk); refreshment
+気泡	きほう		1	0	(air) bubble (esp. in a liquid)
+気胞	きほう		0	0	bladder; vesicle
+気味	きみ;きび		7	0	sensation; feeling|tendency; propensity
+気密	きみつ		1	0	airtight
+気密室	きみつしつ		0	0	airtight chamber
+気立て;気だて;気立	きだて		0	0	disposition; nature
+気流	きりゅう		1	0	atmospheric current; air current; airflow
+気力	きりょく		6	0	willpower; energy; vitality
+況して;増して	まして		5	1	still more; to say nothing of; not to mention|still less
+栗	くり;クリ		6	1	Japanese chestnut (Castanea crenata)
+栗鼠	りす;リス		0	1	squirrel (any mammal of family Sciuridae)|Japanese squirrel (Sciurus lis)
+栗毛	くりげ		0	0	chestnut (horse coat color)
+抗うつ;抗鬱	こううつ		0	0	antidepressant
+抗議	こうぎ		7	0	protest; objection
+抗議活動	こうぎかつどう		0	0	protest action; protest movement
+抗凝固	こうぎょうこ		0	0	anticoagulation; anticoagulant
+抗菌	こうきん		4	0	antibacterial; antimicrobial
+抗菌性	こうきんせい		0	0	antibacterial
+抗原;抗元	こうげん		4	0	antigen
+抗真菌	こうしんきん		0	0	antifungal
+抗生剤	こうせいざい		0	0	antibiotic
+抗生物質	こうせいぶっしつ		4	0	antibiotic; antibiotics
+抗争	こうそう		5	0	dispute; resistance
+抗体	こうたい		4	0	antibody
+抗日	こうにち		4	0	resistance against Japanese aggression; anti-Japanese (campaign, movement, etc.)
+抗弁	こうべん		1	0	protest; refutation; pleading
+梗概	こうがい		0	0	outline; summary; epitome
+梗塞	こうそく		3	0	stoppage; tightness; block|infarction (e.g. cardiac)
+荒っぽい;粗っぽい	あらっぽい	i	6	0	wild; violent; rough-mannered; rude|rough (e.g. work); crude; coarse; careless
+荒木;新木;粗木	あらき		5	0	logs in bark; rough wood; unseasoned timber; new lumber
+算出	さんしゅつ		4	0	calculation; computation
+算術	さんじゅつ		0	0	arithmetic
+算数	さんすう		6	0	arithmetic
+算体	さんたい		0	0	(computer) object
+算定	さんてい		5	0	calculation; estimation; computation
+算程	さんてい		0	0	(computer) process
+算法	さんぽう		0	0	arithmetic; algorithm
+算用	さんよう		0	0	computation; calculation
+旨;宗	むね		4	0	principle; aim; main purpose; central part|purport; gist; drift; meaning|instructions; orders; intention; wishes
+七;７;漆;柒	しち;なな;ひち;な		7	0	seven|hepta-
+七つ;７つ	ななつ		6	0	seven|seven years of age|four o'clock (old time system)
+７月;七月	しちがつ;なながつ		5	0	July|seventh month of the lunar calendar
+宗家	そうけ;そうか		1	0	head of family; originator
+宗教	しゅうきょう		7	0	religion; religious affiliation; belief; faith|religious activity
+宗教団体	しゅうきょうだんたい		0	0	religious group
+宗教的独立性	しゅうきょうてきどくりつせい		0	0	religious independence
+宗教法人	しゅうきょうほうじん		0	0	religious organization; religious organisation
+宗旨	しゅうし		1	0	tenets (of a religious sect); doctrines|(religious) sect; denomination; religion; faith|one's principles; one's tastes; one's preferences
+宗主国	そうしゅこく		1	0	suzerain state
+宗匠	そうしょう		0	0	master; teacher
+宗祖	しゅうそ		1	0	sect founder
+宗徒	しゅうと		0	0	believer; follower
+宗派	しゅうは		4	0	sect; denomination|school (e.g. of poetry)
+宗門	しゅうもん		4	0	(religious) denomination; sect
+升;枡;桝;斗	ます;マス		1	0	measuring container; measure|box (seating at a theatre, etc.)|square on a grid; cell of a grid|square bearing block (at the top of a pillar)
+冗	じょう		0	0	waste; uselessness; redundance
+冗員;剰員	じょういん		0	0	supernumerary; superfluous staff; excess personnel|useless staff
+冗官	じょうかん		0	0	supernumerary official
+冗句	じょうく		0	0	redundant phrase|joke
+冗言	じょうげん		0	0	chatter; useless words
+冗多	じょうた		0	0	superabundance
+冗談;戯談;串戯;串戲	じょうだん;ぎだん=戯談;げだん=戯談		7	0	jest; joke; funny story
+冗談口	じょうだんぐち		0	0	joke
+冗談事	じょうだんごと		0	0	joking matter
+冗長	じょうちょう		0	0	tedious; verbose; wordy; lengthy|redundancy
+冗長性	じょうちょうせい		0	0	redundancy
+冗長度	じょうちょうど		0	0	redundancy (information theory)
+冗費	じょうひ		0	0	unnecessary expense
+冗筆	じょうひつ		0	0	worthless painting and writing
+冗物	じょうぶつ		0	0	redundancy; superfluity
+冗文	じょうぶん		0	0	redundancy
+冗漫	じょうまん		0	0	verbosity
+冗用	じょうよう		0	0	unnecessary work; unnecessary expense
+数える;算える	かぞえる	1	6	0	to count; to enumerate
+頗る	すこぶる;そこぶる		0	1	extremely; very much
+生真面目;生まじめ;気まじめ;気真面目	きまじめ		0	0	overserious; deeply sincere; very earnest
+洗い出す;洗いだす	あらいだす	5	0	0	to reveal by washing the surface; to expose by washing away dirt, earth, etc.|to discover (by investigation); to bring to light; to find out; to dig up|to start washing
+洗い清める	あらいきよめる	1	0	0	to wash clean; to cleanse
+洗い分ける	あらいわける	1	0	0	to separate by washing
+洗い落とす	あらいおとす	5	0	0	to wash off; to wash out
+洗い立てる	あらいたてる	1	0	0	to examine closely; to check up on; to ferret out|to wash carefully
+洗い流す	あらいながす	5	0	0	to wash away; to rinse off
+洗う	あらう	5	6	0	to wash; to cleanse; to rinse|to inquire into; to investigate|to purify (one's heart)|to lave (e.g. shore); to wash over (e.g. deck); to sweep
+洗顔	せんがん		1	0	face-washing
+洗剤	せんざい		7	0	detergent; cleanser; cleaning agent; washing material
+洗車	せんしゃ		1	0	car washing
+洗浄	せんじょう		4	0	washing; cleansing; cleaning; laundering|cleansing (one's mind and body)
+洗濯;洗たく	せんたく;せんだく=洗濯		7	0	washing; laundry|relaxing; taking a break
+洗濯機;洗たく機	せんたくき;せんたっき=洗濯機		6	0	washing machine (laundry)
+洗濯バサミ;洗濯ばさみ;洗濯挟み	せんたくバサミ=洗濯バサミ;せんたくばさみ=洗濯ばさみ,洗濯挟み		0	0	clothespin; clothes peg
+洗濯糊;洗濯のり	せんたくのり		0	0	laundry starch
+洗濯物	せんたくもの		3	0	laundry; the washing
+洗脳	せんのう		1	0	brainwashing
+洗髪	せんぱつ		1	0	washing one's hair; having a shampoo
+洗面	せんめん		6	0	washing one's face
+洗面器	せんめんき		6	0	wash basin; wash bowl (incl. portable bowl in a public bath)
+洗面所	せんめんじょ		6	0	washroom; bathroom
+洗礼	せんれい		4	0	baptism
+洗練;洗煉;洗錬	せんれん		6	0	polish; refinement
+銭湯;洗湯	せんとう		6	0	public bath; bathhouse
+疎漏;粗漏	そろう		0	0	carelessness; negligence; oversight
+粗い	あらい	i	6	0	coarse; rough
+粗悪	そあく		1	0	coarse; crude; inferior
+粗悪品	そあくひん		0	0	inferior goods; faulty item
+粗筋;荒筋;あら筋	あらすじ		6	1	outline; summary; argument
+粗金;鉱;鑛	あらがね;あらかね		0	0	ore
+粗忽者	そこつもの		0	0	careless person; thoughtless person
+粗食;麁食	そしょく;そじき		0	0	simple diet; plain food; simple food; frugal meal
+粗大	そだい		6	0	coarse; rough; bulky
+粗大ごみ;粗大ゴミ;粗大塵	そだいごみ=粗大ごみ,粗大塵;そだいゴミ=粗大ゴミ		0	0	large-size refuse (e.g. furniture, electrical goods); oversized garbage; bulky rubbish|useless man about the house; husband who is retired and considered a nuisance
+粗探し;あら探し;あら捜し;アラ探し;粗捜し	あらさがし=粗探し,あら探し,あら捜し,粗捜し;アラさがし=アラ探し		0	0	finding fault (with); being picky
+粗播き	あらまき		0	0	sparse sowing (seeding)
+粗飯	そはん		0	0	poor meal
+粗品;麁品	そしな=粗品;そひん		3	0	small present; trifling gift|gift given out by companies to customers as a token of gratitude; marketing incentive
+粗方	あらかた		0	1	mostly; almost; nearly; for the most part|roughly; approximately; about
+粗暴	そぼう		1	0	rough (behaviour, temperament, etc.); wild; rude; violent
+粗末	そまつ		6	0	crude; rough; plain; humble
+粗目	ざらめ		0	0	granulated sugar; brown sugar
+粗野	そや		1	0	rustic; rude; vulgar; rough
+粗利;荒利	あらり		0	0	gross profit; gross margin
+荒利益;粗利益	あらりえき		0	0	gross profit; gross margin
+粗率	あらりつ		0	0	gross profit margin
+槍;鎗;鑓	やり		4	0	spear; lance|javelin|lance
+窓;窗;牖	まど		7	0	window
+増す	ます	5	6	0	to increase; to grow
+増やし	ふやし		1	0	increase
+増員	ぞういん		4	0	increasing the number of staff; hiring more people
+増援	ぞうえん		1	0	reinforcement (e.g. of troops)
+増加	ぞうか		7	0	increase; rise; growth; addition
+増刊	ぞうかん		1	0	special issue (of a magazine, etc.); issuing an extra number
+増刊号	ぞうかんごう		0	0	special issue; extra issue; special number
+増強	ぞうきょう		5	0	reinforcement; augmentation; strengthening; increase
+増減	ぞうげん		6	0	increase and decrease; fluctuation
+増刷	ぞうさつ		1	0	additional printing (esp. of books, etc.); additional run
+増産	ぞうさん		5	0	production increase
+増資	ぞうし		5	0	increase of capital
+増収	ぞうしゅう		5	0	increase in yield
+増殖	ぞうしょく		5	0	increase; multiplication; propagation; proliferation
+増殖炉	ぞうしょくろ		0	0	breeder reactor
+増進	ぞうしん		4	0	promoting; increase; advance
+増税	ぞうぜい		7	0	tax increase
+増設	ぞうせつ		5	0	adding (equipment, facilities, etc.); establishing more; installing more; increase
+増設率	ぞうせつりつ		0	0	expansion rate; growth rate
+増大	ぞうだい		7	0	enlargement; increase
+増築	ぞうちく		1	0	addition to a building
+増長	ぞうちょう		1	0	growing impudent; becoming arrogant; getting stuck-up|becoming more severe (esp. regarding something bad); increasing
+増訂	ぞうてい		0	0	revision and expansion (of a work); revision and enlargement
+増訂版	ぞうていばん		0	0	enlarged and revised edition
+増幅	ぞうふく		1	0	amplification (elec.)|magnification; amplification; making larger
+増幅器	ぞうふくき		0	0	amplifier
+増分	ぞうぶん		0	0	increment|change; increment
+息吹;息吹き;気吹	いぶき		4	0	breath|sign (of something new and fresh); breath (of spring, fresh air, etc.); vitality
+託つ	かこつ	5	0	0	to complain about; to grumble; to make an excuse for
+託ける;託つける	かこつける	1	0	1	to use as a pretext; to use as an excuse
+託児所	たくじしょ		1	0	creche; day nursery
+託宣	たくせん		1	0	oracle
+託送	たくそう		0	0	consignment
+棚卸し;棚卸;たな卸;たな卸し;店卸;棚おろし;店卸し	たなおろし		0	0	stocktaking; inventory count|faultfinding
+店員	てんいん;ていいん		7	0	employee (of a store); shop assistant; clerk; salesperson
+棚晒し;店晒し;棚ざらし;店ざらし;店曝し;棚曝し	たなざらし		0	0	shopworn goods; dead stock; shelf warmer|being left unresolved for a long time (e.g. a problem); being shelved
+店じまい;店仕舞い;店仕舞;店閉まい	みせじまい		0	0	closing up shop (for the day)|stopping business; going out of business
+店子	たなこ;たなご		1	0	tenant (esp. in contrast to a landlord); renter
+店主	てんしゅ		5	0	shopkeeper; storekeeper; proprietor of a shop
+店先;店さき	みせさき		4	0	storefront; shopfront
+店長	てんちょう		5	0	shop manager
+店頭	てんとう		5	0	shopfront; storefront; shopwindow; (near the) shop entrance|over-the-counter
+店頭株	てんとうかぶ		0	0	over-the-counter stock
+店頭債券	てんとうさいけん		0	0	over-the-counter bond
+店頭取引	てんとうとりひき		0	0	over-the-counter transaction
+店内	てんない		5	0	store interior; inside of a shop
+店番;見世番	みせばん		1	0	tending a store|salesperson; sales clerk; shop assistant
+店舗;店鋪	てんぽ		7	0	shop; store
+斗	と		4	0	to; traditional unit of volume, approx. 18 litres|square bearing block (at the top of a pillar)|Chinese "Dipper" constellation (one of the 28 mansions)
+斗酒	としゅ		0	0	kegs of sake; lot of sake
+闘争;斗争	とうそう		7	0	fight; battle; combat; conflict|struggle (for rights, higher wages, etc.); strife; (labor) dispute; strike
+得	とく		7	0	profit; advantage; benefit; gain|rebirth in paradise, entering nirvana
+得る	うる		6	0	to be able to ...; can ...|to get; to acquire; to obtain; to procure
+得意	とくい		7	0	triumph; prosperity|pride|one's strong point; one's forte; one's specialty|frequent customer (client, etc.)
+得意げ;得意気	とくいげ		0	0	proud; elated
+得意先	とくいさき		4	0	(regular) customer; client; patron; clientele
+得策	とくさく		4	0	profitable plan; good plan
+得手	えて		0	0	forte; strong point
+得手勝手	えてかって		0	0	self-willed; (doing or saying things) to suit one's own convenience
+得体	えたい		0	0	nature; character
+得体の知れない	えたいのしれない	i	0	0	strange; unfamiliar; mysterious; suspicious
+得点	とくてん		5	0	scoring; score; points made; marks obtained
+得難い;得がたい	えがたい	i	1	0	hard to get; hard to come by
+得票	とくひょう		5	0	number of votes polled; poll votes
+得票率	とくひょうりつ		0	0	percentage of votes
+徳用;得用	とくよう		0	0	economical|economy size; family size (esp. of packaged food)
+覗き;覘き	のぞき		0	0	peep; peeping|peep show; device with lens mounted on a stand or in a box to view enlarged pictures
+覗き見;のぞき見;覗きみ	のぞきみ		0	0	peeking; peeping (e.g. through a hole, narrow gap)
+覗き込む;覗きこむ;のぞき込む	のぞきこむ	5	0	0	to look into; to peer in
+覗く;覘く;窺く;臨く	のぞく	5	5	0	to peek (through a keyhole, gap, etc.)|to look down into (a ravine, etc.)|to peek into (a shop, bookstore, etc.)|to sneak a look at; to take a quick look at|to peep (through a telescope, microscope, etc.)
+覗き魔;のぞき魔;覗魔	のぞきま		0	0	peeping tom
+発酵;醗酵	はっこう		4	0	fermentation; zymosis
+フッ化水素酸;弗化水素酸	フッかすいそさん=フッ化水素酸;ふっかすいそさん=弗化水素酸		0	0	hydrofluoric acid
+並ぶ;列ぶ;双ぶ	ならぶ	5	6	0	to line up; to stand in a line|to rival; to match; to equal
+舗;鋪	ほ		1	0	shop; store|counter for foldable things such as maps, etc.
+舗石	ほせき		0	0	paving stone
+舗装;鋪装	ほそう		6	0	paving (a road); surfacing (with asphalt, concrete, etc.); pavement
+舗装道路	ほそうどうろ		0	0	paved road
+舗装煉瓦	ほそうれんが		0	0	paving brick
+舗道;鋪道	ほどう		0	0	paved road; paved street
+暮れる;眩れる;暗れる;昏れる	くれる	1	7	0	to get dark; to grow dark|to end (of a day, year, season, etc.); to come to an end; to close|to be sunk in (e.g. despair); to be lost in (e.g. thought); to be overcome with
+北	きた		7	0	north|the North; northern territories|North Korea
+北北東;北々東	ほくほくとう		1	0	north-northeast; north-north-east
+北の方	きたのかた		0	0	northward; facing the north|nobleman's true wife
+北アイルランド	きたアイルランド		4	0	Northern Ireland
+北アメリカ	きたアメリカ		1	0	North America
+北カリフォルニア	ほくカリフォルニア		0	0	Northern California
+北緯	ほくい		4	0	north latitude
+北欧	ほくおう		5	0	Northern Europe; Nordic countries; Scandinavia
+北欧諸国	ほくおうしょこく		0	0	Nordic countries; Scandinavian countries
+北欧人	ほくおうじん		0	0	Northern European (person); Nordic person; Scandinavian
+北下ろし	きたおろし		0	0	cold wind from the northern uplands
+北回帰線	きたかいきせん		0	0	Tropic of Cancer
+北海	ほっかい		4	0	northern sea|North Sea|Hokkaido
+北海道	ほっかいどう		5	0	Hokkaido (island, prefectural-level administrative unit)
+北海道開発庁長官	ほっかいどうかいはつちょうちょうかん		4	0	Director General of Hokkaido Development Agency
+北岸	ほくがん		0	0	north coast; north bank
+北岸沿いに	ほくがんぞいに		0	0	along the north coast; along the northern sea shore
+北寄り	きたより		1	0	northerly (wind); from the north
+北京	ペキン;ペイチン		5	0	Beijing (China); Peking
+北京語	ペキンご		0	0	Beijing dialect (of Mandarin); Pekingese
+北境	ほっきょう		0	0	northern boundary
+北極	ほっきょく		6	0	North Pole|the Arctic
+北極海	ほっきょくかい		1	0	Arctic Ocean
+北極熊	ほっきょくぐま;ホッキョクグマ		0	1	polar bear (Ursus maritimus)
+北極圏	ほっきょくけん		4	0	Arctic Circle; the Arctic
+北極光	ほっきょくこう		0	0	northern lights; aurora borealis
+北極星	ほっきょくせい		0	0	Polaris (star in the constellation Ursa Minor); Alpha Ursae Minoris; the North Star
+北極洋	ほっきょくよう		0	0	Arctic Ocean
+北光	ほっこう		0	0	northern lights
+北口	きたぐち		4	0	north entrance
+北向き	きたむき		1	0	facing north; northern exposure
+北航	ほっこう		0	0	sailing north
+北行	ほっこう		0	0	going north; heading northward
+北郊	ほっこう		1	0	northern suburbs
+北国人	ほっこくじん		0	0	northerner
+北山	きたやま		1	0	northern hill
+北支	ほくし		0	0	North China
+北支事変	ほくしじへん		0	0	the Marco Polo Bridge Incident
+北受け	きたうけ		0	0	facing the north
+北上	ほくじょう		4	0	going north
+北進	ほくしん		0	0	proceeding north
+北清事変	ほくしんじへん		0	0	North China Incident; Boxer Uprising
+北西	ほくせい		7	0	northwest
+北西航路	ほくせいこうろ		0	0	Northwest Passage (sea route along the north coast of Canada)
+北鮮	ほくせん		0	0	North Korea
+北大西洋	きたたいせいよう		0	0	North Atlantic
+北大西洋条約	きたたいせいようじょうやく		0	0	North Atlantic Treaty
+北辰	ほくしん		0	0	North-Star
+北端	ほくたん		4	0	northern extremity
+北朝	ほくちょう		0	0	Northern Court (Japan, 1336-1392); Northern Dynasty|Northern Dynasties (China, 420-589)
+北朝鮮	きたちょうせん		5	0	North Korea
+北天	ほくてん		0	0	northern sky
+北斗七星	ほくとしちせい		0	0	the Big Dipper (asterism); the Plough; the Plow
+北斗星	ほくとせい		0	0	the Big Dipper (asterism); the Plough; the Plow
+北半	ほくはん		0	0	northern half
+北半球	きたはんきゅう		1	0	northern hemisphere
+北部	ほくぶ		7	0	northern part; the north (of a region)
+北米	ほくべい		0	0	North America
+北米合衆国	ほくべいがっしゅうこく		0	0	United States of America
+北米土人	ほくべいどじん		0	0	American Indian; native American
+北辺	ほくへん		0	0	northern extremity
+北方	ほっぽう		5	0	the north; northward; northern direction|northern part (e.g. of a country); northern district
+北枕	きたまくら;キタマクラ		0	0	lying with one's head to the north (trad. position for dead bodies; taboo for sleeping)|brown-lined puffer (species of pufferfish, Canthigaster rivulata)
+北満	ほくまん		0	0	North Manchuria
+北面	ほくめん		0	0	north face; north side; the north; facing north
+北門	きたもん;ほくもん		0	0	north gate
+北洋	ほくよう		1	0	northern waters
+北陸	ほくりく		5	0	Hokuriku region of Honshu (incl. Niigata, Toyama, Ishikawa and Fukui prefectures)
+北嶺	ほくれい		0	0	Mt. Hiei|Enryaku-ji
+略;粗	ほぼ		6	1	almost; roughly; approximately
+林	はやし		7	0	wood; woods; forest; grove|bunch (of something); cluster; line; collection
+林学	りんがく		1	0	forestry
+林間	りんかん		1	0	in the forest
+林業	りんぎょう		7	0	forestry
+林檎;苹果	りんご;へいか=苹果;ひょうか=苹果;りゅうごう=林檎;りんきん=林檎;りんき=林檎;リンゴ		6	1	apple (fruit)|apple tree (Malus pumila)
+林檎病	りんごびょう		0	0	slap-cheek (erythema infectiosum)
+林道	りんどう		4	0	path through forest; woodland path|logging road
+林内	りんない		0	0	interior of a forest or wood
+林立	りんりつ		4	0	standing close together; bristling (with)
+麗しい	うるわしい	i	0	0	beautiful; lovely|heartwarming; beautiful
+麗人	れいじん		0	0	beautiful woman; beauty; belle
+列	れつ		7	0	row; line; file; column|company (of someone); group; ranks|sequence|counter for rows
+列挙	れっきょ		4	0	enumeration; list
+列見出し	れつみだし		0	0	column heading
+列国	れっこく		1	0	nations; states
+列車	れっしゃ		7	0	train; railway train
+列席	れっせき		1	0	attendance
+列島	れっとう		7	0	archipelago; chain of islands
+連なる;列なる	つらなる	5	6	0	to extend; to stretch out; to stand in a row|to attend; to participate in|to enrol; to enroll; to join|to have a connection; to be related; to be linked
+連ねる;列ねる	つらねる	1	6	0	to line up; to put in a row|to add (to a group); to accept (as a member of an organization, etc.); to join (e.g. a list)|to link; to put together; to string together (e.g. compliments); to enumerate|to take along with; to bring with
+朗らか	ほがらか		5	0	cheerful; merry; sunny; melodious|bright (sky, day, etc.); fine; clear
+朗詠	ろうえい		1	0	recitation (of Japanese or Chinese poem)
+朗読	ろうどく		7	0	reading aloud; recitation
+朗報	ろうほう		4	0	good news
+碗	わん		0	0	bowl (ceramic, porcelain)|counter for bowls of food or drink
+玻璃;頗梨	はり		0	0	quartz|glass
+梁;簗	やな		0	0	(fish) weir; fish trap
+舐める;嘗める;甞める	なめる	1	5	0	to lick; to lap; to suck|to taste|to experience (esp. a hardship)|to look down on (someone); to make fun of; to put down; to treat with contempt|to lick (at; of flames); to burn
+茗荷	みょうが		1	0	Japanese ginger (Zingiber mioga)
+ショ糖;蔗糖;しょ糖	ショとう=ショ糖;しょとう=蔗糖,しょ糖		0	0	sucrose; saccharose; cane sugar
+饒舌;冗舌	じょうぜつ;にょうぜつ		1	0	talkativeness; garrulity; loquacity
+気難しい;気むずかしい	きむずかしい;きむづかしい=気難しい	i	6	0	hard to please; moody; crusty; fastidious
+７０;七十;七〇	しちじゅう;ななじゅう;ななそ		5	0	seventy; 70
+七日;７日	なのか;なぬか		5	0	seventh day of the month|seven days
+嘗て;曾て;都て	かつて;かって=曾て		5	1	once; before; formerly; ever|never yet; never before; first time; still not happened
+店;見世	みせ		5	0	store; shop; establishment; restaurant
+店	てん		4	0	-store; -shop
+北国	きたぐに;ほっこく		4	0	northern country|northern provinces; northern regions; northland
+北側	きたがわ;ほくそく		5	0	north side; north bank
+北東	ほくとう;きたひがし		7	0	northeast
+北氷洋	ほくひょうよう;ほっぴょうよう		0	0	Arctic Ocean
+北風	きたかぜ;ほくふう		6	0	north wind; northerly wind
+粗;荒	あら;アラ		0	1	remaining bony parts (of a fish after filleting)|flaw (esp. of a person); fault; defect|rice chaff|rough|crude; raw; natural; wild
+洗い熊;洗熊;浣熊	あらいぐま;アライグマ		0	1	common raccoon (Procyon lotor)
+荒削り;粗削り	あらけずり		1	0	rough-hewn; incomplete; unrefined; still in the process of being formed
+暗影;暗翳	あんえい		0	0	shadow; gloom
+暗記;諳記	あんき		6	0	memorization; memorisation; learning by heart
+暗黒;闇黒	あんこく		4	0	darkness
+暗譜;諳譜	あんぷ		0	0	memorizing a musical score
+得る;獲る	える	1	5	0	to get; to earn; to acquire; to procure|to understand; to comprehend|to receive something undesirable (e.g. a punishment); to get (ill)|to be able to ..., can ...
+気合;気合い	きあい		5	0	(fighting) spirit; motivation; effort|shout (for getting in the right mood to deal with something, etc.); cheer; yell|kiai; short shout when performing an attacking move
+気がつく;気が付く	きがつく	5	3	0	to notice; to become aware; to perceive; to realize|to be scrupulous; to be attentive|to recover consciousness; to come to oneself
+気づく;気付く	きづく	5	6	0	to notice; to recognize; to recognise; to become aware of
+気まぐれ;気紛れ	きまぐれ		6	0	whim; caprice; whimsy; fickle
+気持ち;気持	きもち		7	0	feeling; sensation; mood; state of mind|preparedness; readiness; attitude|thought; sentiment; consideration; solicitude|slightly; a bit; a little
+気を使う;気を遣う;気をつかう	きをつかう	5	0	0	to pay attention to another's needs; to attend to; to fuss about; to take into consideration
+気をつける;気を付ける	きをつける	1	5	0	to be careful; to pay attention; to take care
+気だるい;気怠い;気懈い	けだるい	i	0	1	languid; listless
+言付け;託け	ことづけ		0	0	(verbal) message|excuse; pretext
+言付ける;言づける;託ける	ことづける	1	5	0	to have someone send (a message, parcel, etc.); to send (via someone else); to leave (a message) with someone
+冗語;剰語	じょうご		0	0	verbiage; wordiness; tautology; blabber
+算盤;十露盤;珠盤	そろばん;ソロバン		5	1	abacus
+託する;托する	たくする	s	0	0	to entrust (someone) with; to leave (a matter) with someone; to place under someone's care|to have someone deliver (a message, parcel, etc.); to send (through someone); to leave (a message) with someone|to use (something) to express (one's feelings, opinion, etc.); to express in the form of (something)|to use as a pretext
+増える;殖える	ふえる	1	6	0	to increase; to multiply
+増やす;殖やす	ふやす	5	6	0	to increase; to add to; to augment
+北北西;北々西	ほくほくせい		1	0	north-northwest
+益々;増々;益益;増す増す;増増;益	ますます		5	1	increasingly; more and more; decreasingly (when declining); less and less
+麗々しい;麗麗しい	れいれいしい	i	0	0	ostentatious; gaudy; showy
+朗々;朗朗	ろうろう		0	0	clear; sonorous; full-sounding; resonant
+粗雑	そざつ		1	0	coarse; rough; crude
+洗い物;洗物	あらいもの		6	0	washing (esp. dishes and laundry)
+託す;托す	たくす	5	6	0	to entrust (someone) with; to leave (a matter) with someone; to place under someone's care|to have someone deliver (a message, parcel, etc.); to send (through someone); to leave (a message) with someone|to use (something) to express (one's feelings, opinion, etc.); to express in the form of (something)|to use as a pretext
+得する	とくする	s	5	0	to make a profit
+増し	まし;マシ		6	1	better; preferable; less objectionable; least-worst|more; increase; extra
+店開き;見世開き	みせびらき		6	0	starting a business|opening a store (for the day)
+気に入り	きにいり		4	0	favorite; favourite; pet
+気鋭	きえい		4	0	spirited; energetic
+気配り	きくばり		6	0	care; attentiveness; attention; consideration (for others)
+紗のよう;紗の様	しゃのよう		0	0	gauzy
+粗忽	そこつ		0	0	careless; thoughtless; rash; rude
+気落ち	きおち		1	0	discouraged; dispirited; despondent
+抗拒	こうきょ		0	0	resistance; opposition
+朗吟	ろうぎん		0	0	recitation; singing
+算段	さんだん		1	0	trying to think of a way (to); devising means (to); working out (how to do)|contriving (to raise money); managing
+洗滌	せんでき;せんじょう		0	0	washing; cleansing; cleaning; irrigation
+得道	とくどう		0	0	attaining salvation
+得心	とくしん		0	0	consenting to; being convinced of; being satisfied; understanding
+逗留	とうりゅう		0	0	staying; sojourn
+増置	ぞうち		0	0	establishment of more (offices)
+抗告	こうこく		4	0	appeal; protest; complaint
+抗戦	こうせん		4	0	resistance
+気を取られる	きをとられる	1	0	0	to have one's attention attracted (caught); to be preoccupied with
+気遣わしい;気づかわしい	きづかわしい	i	1	0	anxiously; with anxious looks; with anxiety
+謗る;誹る;譏る	そしる	5	0	1	to slander; to libel; to criticize; to criticise
+北国赤海老	ほっこくあかえび;ホッコクアカエビ		0	1	northern shrimp (Pandalus borealis); sweet shrimp; northern pink prawn; red shrimp
+謗り;誹り;譏り	そしり		0	1	censure; criticism; blame; disparagement
+得分;徳分	とくぶん		0	0	profit; gains; returns|(one's) share; portion
+気が張る	きがはる	5	0	0	to strain every nerve; to feel nervous
+気が紛れる;気がまぎれる	きがまぎれる	1	0	0	to be distracted from feelings of depression, boredom, tension, etc.
+気が抜ける;気がぬける	きがぬける	1	0	0	to lose heart; to lose interest; to lose motivation; to be discouraged|to become stale (i.e. of a carbonated beverage); to go flat; to lose flavor; to lose flavour
+気が強い	きがつよい	i	0	0	strong-willed; strong of heart
+気恥ずかしい;気恥かしい;気恥しい	きはずかしい	i	0	0	embarrassed; feeling ashamed; feeling awkward
+気に掛かる;気にかかる	きにかかる	5	0	0	to weigh on one's mind; to be worried about (something)
+気に留める;気にとめる	きにとめる	1	0	0	to (keep in) mind; to give heed to; to pay attention to
+気負う	きおう	5	1	0	to get worked up; to be eager (enthusiastic); to rouse oneself
+気安い;気易い	きやすい	i	1	0	relaxed; familiar; easy to access; friendly
+気ぜわしい;気忙しい	きぜわしい	i	0	0	restless; fidgety; fussy
+抗ヒスタミン剤	こうヒスタミンざい		0	0	antihistamine
+栗石;くり石	くりいし		0	0	cobblestone
+麗質	れいしつ		0	0	genius; beauty; charm
+列強	れっきょう		1	0	major powers of the world; great powers
+列伝	れつでん		1	0	series of biographies
+闘魂;斗魂	とうこん		0	0	fighting spirit
+勝ち栗;搗ち栗;勝栗;搗栗	かちぐり		0	0	dried chestnut
+宗主	そうしゅ		0	0	suzerain
+宗廟	そうびょう		0	0	ancestral shrine (temple); mausoleum (of one's ancestors); Imperial mausoleum
+粗鉱	そこう		0	0	crude ore; raw ore
+粗鋼	そこう		4	0	crude steel
+粗製	そせい		0	0	crude construction; crude manufacture
+粗相;麁相	そそう		0	0	carelessness; careless mistake; blunder|wetting oneself; soiling oneself
+得度	とくど		1	0	becoming a monk; entering priesthood
+増益	ぞうえき		5	0	increased (profit)
+増俸	ぞうほう		0	0	salary increase; raise
+暗々裏;暗々裡;暗暗裏;暗暗裡	あんあんり		0	0	secretly; covertly; tacitly
+粗製乱造;粗製濫造	そせいらんぞう		0	0	mass production of inferior goods
+朗唱;朗誦	ろうしょう		0	0	recitation; chant
+荒縄;粗縄	あらなわ		0	0	straw rope
+荒壁;粗壁	あらかべ		0	0	rough-coated wall
+暗中飛躍	あんちゅうひやく		0	0	behind-the-scenes maneuvering; behind-the-scenes manoeuvering; secret maneuvers; secret manoeuvres
+暗号文	あんごうぶん		0	0	cryptogram; cipher text
+暗号学	あんごうがく		0	0	cryptography; cryptology
+暗剣殺	あんけんさつ		0	0	unpropitious direction
+暗殺未遂	あんさつみすい		0	0	attempted assassination
+暗殺者	あんさつしゃ		0	0	assassin
+暗記物	あんきもの		0	0	a work or subject to be memorized (memorised)
+暗黒面	あんこくめん		0	0	the dark or seamy side
+暗黒星雲	あんこくせいうん		0	0	dark nebula
+暗黒街	あんこくがい		0	0	the underworld
+暗紫色	あんししょく		0	0	dark purple
+暗緑色	あんりょくしょく		0	0	dark green
+暗緑	あんりょく		0	0	dark green
+暗線	あんせん		0	0	dark-line (spectrum)
+暗澹;暗たん	あんたん		0	0	dark; gloomy; somber; depressing
+抗言	こうげん		0	0	protest
+抗毒素	こうどくそ		0	0	antitoxin; antivenin; antivenom
+抗議文	こうぎぶん		0	0	written protest
+逗留客	とうりゅうきゃく		0	0	sojourner; visitor
+宗主権	そうしゅけん		0	0	suzerainty
+宗法	そうほう		0	0	(historical) regulations governing Chinese religious observances and social order
+宗門改;宗門改め	しゅうもんあらため		0	0	Japanese religious census used to repress Christians (Edo period)
+宗教心	しゅうきょうしん		0	0	piety
+宗教学	しゅうきょうがく		0	0	the study or science of religion; religious studies
+宗教改革	しゅうきょうかいかく		0	0	the Reformation
+宗教画	しゅうきょうが		0	0	religious painting; religious picture
+宗教哲学	しゅうきょうてつがく		0	0	philosophy of religion
+宗教家	しゅうきょうか		1	0	religious leader; person of religion; religious figure; religionist
+宗教裁判	しゅうきょうさいばん		0	0	the Inquisition
+宗教劇	しゅうきょうげき		0	0	religious drama; miracle play
+宗族	そうぞく		0	0	one's family or clan
+宗務	しゅうむ		0	0	religious matters
+宗規	しゅうき		0	0	religious regulations
+搗き立て	つきたて		0	0	freshly pounded (rice cake)
+搗き臼	つきうす		0	0	mortar (for pounding rice)
+北太平洋;北大平洋	きたたいへいよう		0	0	North Pacific
+北方領土	ほっぽうりょうど		0	0	Southern Kuril Islands (held by Russia, claimed by Japan); Northern Territories
+北欧神話	ほくおうしんわ		0	0	Norse mythology
+北洋漁業	ほくようぎょぎょう		0	0	northern-sea fisheries
+北限	ほくげん		1	0	northern limit
+北陸地方	ほくりくちほう		0	0	Hokuriku region of Honshu (incl. Niigata, Toyama, Ishikawa and Fukui prefectures)
+粗皮;あら皮	あらかわ		0	0	bark; husk; untanned pelt
+粗布	そふ		0	0	coarse cloth
+粗玉;荒玉;新玉;璞	あらたま		0	0	unpolished and uncut gem
+粗目糖;ざらめ糖	ざらめとう		0	0	granulated sugar
+粗目雪	ざらめゆき		0	0	corn or granular snow
+粗朶	そだ		0	0	brushwood; twig
+粗衣粗食	そいそしょく		0	0	simple life; frugal life
+粗服	そふく		0	0	plain clothing
+粗放;疎放	そほう		0	0	rough; careless; reckless; slovenly
+粗放農業	そほうのうぎょう		0	0	extensive agriculture
+粗茶	そちゃ		0	0	coarse, low-grade tea|tea (often used when offering someone a cup)
+粗酒	そしゅ		0	0	sake (implied to be low-grade)
+粗砥;荒砥	あらと		0	0	rough grindstone
+粗造り	あらづくり		0	0	rough-hewn; rough work
+粗粗;粗々	あらあら		0	0	roughly
+粗菓	そか		0	0	refreshments (implied to be low-grade)
+粗密;疎密	そみつ		0	0	coarseness and fineness; sparse or dense (growth)
+粗略;疎略	そりゃく		0	0	coarse; crude; rough
+粗笨	そほん		0	0	crude
+粗煮	あらに		0	0	dish consisting of bony fish parts boiled in soy sauce
+粗塗り	あらぬり		0	0	first or rough coat
+粗製品	そせいひん		0	0	inferior goods
+粗銅	そどう		0	0	black copper
+粗糖	そとう		0	0	raw sugar; unrefined sugar
+粗餐	そさん		0	0	plain meal
+栗色;くり色	くりいろ		0	0	chestnut-color; chestnut-colour
+麗句	れいく		0	0	elegant phrase
+麗姿	れいし		0	0	beautiful figure
+麗容	れいよう		0	0	beautiful shape or form
+麗筆	れいひつ		0	0	beautiful brushwork or writing
+洗礼名	せんれいめい		0	0	Christian name; baptismal name
+洗礼式	せんれいしき		0	0	baptismal ceremony; baptism
+洗いたて;洗い立て	あらいたて		0	0	freshly washed
+洗米	せんまい		0	0	washed rice; rinsed rice; washing rice|offering of consecrated washed rice
+洗車場	せんしゃじょう		0	0	car wash
+洗足	せんそく		1	0	washing the feet
+洗面台	せんめんだい		0	0	washbasin; washstand
+洗いざらい;洗い浚い	あらいざらい		0	0	everything
+洗いざらし;洗い晒し	あらいざらし		0	0	faded from washing
+洗い粉	あらいこ		0	0	cleansing powder
+洗い張り	あらいはり		0	0	stretching pieces of a kimono on boards to dry after they have been washed and starched
+洗眼	せんがん		0	0	washing the eyes
+洗眼薬	せんがんやく		0	0	eyewash
+洗い場	あらいば		1	0	washing place (e.g. for laundry or tableware)|place for washing oneself in a bathroom
+洗い髪;洗髪	あらいがみ		0	0	freshly washed hair
+洗い濯ぎ	あらいすすぎ		0	0	washing and rinsing; cleaning
+洗濯板	せんたくいた		0	0	washboard
+得失	とくしつ		4	0	advantages and disadvantages; plus and minuses
+得物	えもの		0	0	specialized weapon or skill; specialised weapon or skill
+得々;得得	とくとく;トクトク		3	0	triumphantly; proudly
+得業士	とくぎょうし		0	0	specialty school graduate
+得意満面	とくいまんめん		0	0	triumphant air; smugness
+得意顔	とくいがお		0	0	triumphant look
+増大号	ぞうだいごう		0	0	an enlarged issue
+増水	ぞうすい		4	0	rising water (of river, lake, etc.); swelling water; increased water; high water
+増血	ぞうけつ		0	0	increase of blood
+増血剤	ぞうけつざい		0	0	blood-forming medicine; hematopoietics
+増兵	ぞうへい		0	0	military reinforcement
+増便	ぞうびん		1	0	increase in the number of flights
+増発	ぞうはつ		4	0	increase the number of trains in operation; increase bond issues
+増派	ぞうは		1	0	reinforcements
+増配	ぞうはい		1	0	increased ration; increased dividend
+増量	ぞうりょう		1	0	increased volume or quantity
+増補	ぞうほ		1	0	extending (e.g. a book); augmenting; enlarging; supplementing
+増給	ぞうきゅう		0	0	salary increase
+増結	ぞうけつ		0	0	adding train cars
+増徴	ぞうちょう		0	0	collection of additional taxes
+増額	ぞうがく		5	0	increase (in an amount of money)
+列伝体	れつでんたい		0	0	biographical style
+列侯	れっこう		0	0	many daimyo
+列座;列坐	れつざ		0	0	attendance; presence
+列席者	れっせきしゃ		0	0	persons present
+列藩	れっぱん		0	0	many feudal clans
+気丈夫	きじょうぶ		0	0	reassuring|stout-hearted; firm; courageous; brave
+気付け;気付	きづけ;きつけ		0	0	care of (e.g. address on letter); c/o|encouragement; bringing around; resuscitation|stimulant; tonic; restorative
+気付け薬;気つけ薬	きつけぐすり		0	0	restorative; smelling salts
+気圧配置	きあつはいち		0	0	pressure pattern
+気任せ;気まかせ	きまかせ		0	0	doing as one pleases; following one's nose
+気合い負け	きあいまけ		0	0	being overawed
+気早	きばや		0	0	quick-tempered; impatient
+気位	きぐらい		0	0	pride; haughtiness
+気抜け	きぬけ		0	0	dispiritedness; dejection; languor; lethargy|becoming flat (e.g. beer, carbonated drinks); becoming stale
+気受け	きうけ		0	0	popularity; favor; favour
+気味	ぎみ		2	0	-like; -looking; -looked; tending to ...
+気炎;気焔	きえん		1	0	high spirits; boastful talk
+気重	きおも		0	0	heavy-hearted
+気乗り薄;気乗薄	きのりうす		0	0	unenthusiastic
+気保養	きほよう		0	0	diversion; change of pace
+気変わり;気変り	きがわり		0	0	changing one's mind
+気っ風;気っぷ;気風	きっぷ		0	1	character; disposition; spirit; temperament
+気室	きしつ		0	0	air chamber
+気送管	きそうかん		0	0	pneumatic tube
+気迷い	きまよい		0	0	wavering; hesitating
+気候学	きこうがく		0	0	climatology
+気候帯	きこうたい		0	0	climatic zone
+気振り	けぶり		0	0	sign; indication
+気弱	きよわ		1	0	timid; fainthearted
+気脈	きみゃく		0	0	tacit understanding; connection (of thoughts); collusion
+気強い	きづよい	i	0	0	reassuring; stouthearted
+気移り	きうつり		0	0	distraction
+気組み	きぐみ		0	0	attitude; preparedness
+気動車	きどうしゃ		0	0	railcar powered by a diesel or gasoline engine; rail motor
+気象衛星	きしょうえいせい		0	0	weather satellite
+気象通報	きしょうつうほう		0	0	weather report
+気象観測	きしょうかんそく		0	0	weather observation
+気象観測船	きしょうかんそくせん		0	0	weather ship
+気短;気短か	きみじか		0	0	short-tempered; quick-tempered|impatient; hasty; rash
+気無精	きぶしょう		0	0	laziness; indolence
+気散じ	きさんじ		0	0	recreation; diversion; relaxation
+気随	きずい		0	0	willful; wilful; as one pleases
+気随気儘	きずいきまま		0	0	as one pleases
+気働き	きばたらき		0	0	taking appropriate action; tact
+気違い沙汰;気狂い沙汰;きちがい沙汰	きちがいざた		0	0	insane behavior; madness
+気管切開	きかんせっかい		0	0	tracheotomy
+気管支炎	きかんしえん		1	0	bronchitis
+気管支肺炎	きかんしはいえん		0	0	bronchial pneumonia
+気管支喘息	きかんしぜんそく		0	0	bronchial asthma
+気慰み	きなぐさみ		0	0	diversion
+気韻	きいん		0	0	dignity; refinement
+気嚢;気のう	きのう		0	0	air sac (birds, insects, etc.)|gasbag (airship); envelope
+気鬱;気欝	きうつ		0	0	gloom; mental depression
+気鬱症;気欝症	きうつしょう		0	0	depression; melancholy
+店屋物	てんやもの		0	0	take-out (food)
+店借り	たながり		0	0	tenancy
+店賃	たなちん		0	0	house rent
+店構え;見世構え	みせがまえ		1	0	store's appearance (esp. shop front, signs, etc.)
+店請け	たなうけ		0	0	tenant's surety
+算入	さんにゅう		1	0	factoring in; including
+算木	さんぎ		0	0	sticks used for calculations|divining rods
+算用数字	さんようすうじ		0	0	Arabic numeral
+算術平均	さんじゅつへいきん		0	0	arithmetic mean
+算術級数	さんじゅつきゅうすう		0	0	arithmetical progression
+算盤高い	そろばんだかい	i	0	0	calculating; miserly
+饒舌家;冗舌家	じょうぜつか		0	0	talkative person; chatterbox
+林木	りんぼく		0	0	forest tree
+林政	りんせい		1	0	forest management
+林野	りんや		4	0	forests and fields
+林野庁	りんやちょう		4	0	Forestry Agency
+林産	りんさん		1	0	forest products
+林産物	りんさんぶつ		0	0	forest products
+林間学校	りんかんがっこう		1	0	outdoors school
+林業試験場	りんぎょうしけんじょう		1	0	experimental forestry station
+りんご酒;リンゴ酒;林檎酒	りんごしゅ=りんご酒,林檎酒;リンゴしゅ=リンゴ酒		0	0	cider (alcoholic); hard cider
+搗き交ぜる	つきまぜる	1	0	0	to pound together; to mix together
+かち合う;搗ち合う	かちあう	5	0	0	to clash; to collide; to conflict; to coincide|to meet (by chance); to come across; to run into
+言付かる;託かる	ことづかる	5	0	0	to be entrusted with; to be asked to
+洗い上げる	あらいあげる	1	4	0	to finish washing; to wash well; to investigate thoroughly
+洗い直す;洗いなおす	あらいなおす	5	1	0	to wash again|to reconsider
+気色ばむ	けしきばむ	5	1	0	to grow angry; to display one's anger
+気取る	けどる	5	0	0	to suspect; to sense
+気負い立つ	きおいたつ	5	0	0	to rouse oneself; to psyche oneself up
+気張る	きばる	5	0	0	to strain or exert oneself; to go all out
+升形;枡形;斗形;桝形	ますがた;とがた=斗形		0	0	square (shape)|square bearing block (at the top of a pillar)|(in a castle) rectangular space between the inner and outer gates (where troops can gather)
+暗愚な人人;暗愚な人々	あんぐなひとびと		0	0	dark souls
+暗殺を謀る	あんさつをはかる	5	0	0	to plot an assassination
+得るところがある;得る所が有る	うるところがある	5	0	0	to get benefit from; to profit from; to gain benefit
+気合いを掛ける;気合いをかける	きあいをかける	1	0	0	to cheer on; to raise a shout
+気が向かない	きがむかない	i	0	0	not inclined (to do); reluctant; unwilling
+気勢を削ぐ;気勢を殺ぐ	きせいをそぐ	5	0	0	to diminish (dampen) the spirit
+北寄りの風	きたよりのかぜ		0	0	northerly wind
+気取り屋	きどりや		0	0	snob; affected person
+気の詰まる	きのつまる		0	0	constrained; ill at ease
+気の向くままに;気の向く侭に	きのむくままに		3	0	at one's fancy (whim)
+気乗りしない	きのりしない	i	0	0	indisposed; halfhearted
+気分が弾む	きぶんがはずむ	5	0	0	to cheer up
+気分が良い;気分がよい	きぶんがよい	i	0	0	feel good (pleasant)
+気を腐らす	きをくさらす	5	0	0	to have the blues; to be depressed
+気を静める	きをしずめる	1	0	0	to becalm one's feelings; to compose oneself
+気を散らす	きをちらす	5	0	0	to distract a person's attention
+暗い過去	くらいかこ		0	0	shadowy past; murky past
+暗い気持ちになる;暗い気持になる	くらいきもちになる	5	0	0	to feel gloomy; to feel blue; to feel melancholy
+気圧される;気押される;気おされる	けおされる	1	0	0	to be overawed; to be overpowered; to lose the mental battle
+算を置く	さんをおく	5	0	0	to calculate; to divine
+冗談が過ぎる;冗談がすぎる	じょうだんがすぎる	1	0	0	to carry a joke too far
+洗濯粉	せんたくこ		0	0	detergent
+粗末なお菜	そまつなおさい		0	0	poor side dish
+粗末に扱う	そまつにあつかう	5	0	0	to handle (a thing) roughly
+増加分	ぞうかぶん		0	0	increment; addition; (amount of) increase
+増税案	ぞうぜいあん		0	0	tax increase proposal
+託言	たくげん;かごと;かずけごと		0	0	pretext; excuse; plea|message (esp. oral)
+店是	てんぜ		0	0	shop policy
+得になる	とくになる	5	0	0	to do (a person) good; to bring profit
+北爆	ほくばく		0	0	bombing North (Vietnam)
+北壁	ほくへき		0	0	northern cliff
+増し刷り	ましずり		0	0	reprinting; additional printing
+店の上がり	みせのあがり		0	0	income from a shop
+店屋	みせや		0	0	store; shop
+店を開く	みせをひらく	5	0	0	to open a business
+リンゴの芯;りんごの芯;林檎の芯;林檎の心	リンゴのしん=リンゴの芯;りんごのしん=りんごの芯,林檎の芯,林檎の心		0	0	apple core; core of an apple
+列を作る	れつをつくる	5	0	0	to form a line (row)
+冗長系	じょうちょうけい		0	0	redundant system (string, line)
+洗濯籠	せんたくかご		0	0	laundry basket
+暗黙の主語	あんもくのしゅご		0	0	understood subject
+稗	ひえ;ヒエ		0	1	barnyard millet (Echinochloa esculenta); Japanese millet; sanwa millet
+３０;三十;三〇;参拾;卅;丗	さんじゅう;みそ		5	0	thirty; 30
+得点圏	とくてんけん		0	0	scoring position, with runners on second and-or third base
+得意がる	とくいがる	5	0	0	to be inflated with pride
+暗ます;晦ます	くらます	5	0	1	to conceal (oneself); to hide; to abscond|to deceive; to dissemble; to fool
+暗号帳	あんごうちょう		0	0	codebook
+暗視装置	あんしそうち		0	0	night vision device
+暗視	あんし		0	0	night vision
+暗点	あんてん		0	0	scotoma; scotomatous
+暗幕	あんまく		0	0	blackout curtain
+暗鬱;暗欝;暗うつ	あんうつ		0	0	gloom; melancholy
+気が弱い	きがよわい	i	0	0	timid; faint of heart
+気象情報	きしょうじょうほう		0	0	weather (meteorology) information
+算術計算	さんじゅつけいさん		0	0	arithmetical computation; (performing) an arithmetical operation
+宗教教育;宗教々育	しゅうきょうきょういく		0	0	religious education
+洗浄器	せんじょうき		0	0	washer; syringe
+洗濯屋	せんたくや		0	0	laundry; laundromat; launderette
+洗濯石鹸	せんたくせっけん		0	0	laundry soap; detergent
+洗濯代	せんたくだい		0	0	laundry charges
+増加率	ぞうかりつ		0	0	rate of increase
+店頭販売	てんとうはんばい		0	0	over-the-counter sales; selling over the counter
+得意客	とくいきゃく		0	0	frequent customer; good customer; client
+得票数	とくひょうすう		0	0	number of votes obtained (polled)
+気根	きこん		0	0	aerial root
+抗がん剤;抗癌剤;抗ガン剤	こうがんざい=抗がん剤,抗癌剤;こうガンざい=抗ガン剤		0	0	anticancer drug; anticancer agent
+抗酸菌	こうさんきん		0	0	acid-fast bacterium
+紗	しゃ		0	0	(silk) gauze
+宗	しゅう		5	0	sect; denomination|tenets (of a religious sect)
+ドル箱;弗箱	ドルばこ		0	0	source of funds; gold mine; patron; milch cow|cash box; safe
+暗渠排水	あんきょはいすい		0	0	underdrainage
+暗紅色	あんこうしょく		0	0	dark red
+暗示療法	あんじりょうほう		0	0	suggestive therapy
+暗潮	あんちょう		0	0	undercurrent
+眩む;暗む;晦む	くらむ	5	0	1	to be dazzled by; to be dizzied by; to be disoriented by|to be lost in (greed, lust, etc.)
+気を配る;気をくばる	きをくばる	5	0	0	to pay attention; to be watchful
+気軽い	きがるい	i	0	0	cheerful; buoyant; lighthearted
+気持ち悪い	きもちわるい	i	3	0	bad feeling; feeling bad; disagreeable; unpleasant
+気付き;気づき	きづき		1	0	awareness; realization
+気管内チューブ	きかんないチューブ		0	0	tracheal tube
+抗うつ剤;抗鬱剤	こううつざい		0	0	antidepressant
+抗けいれん薬;抗痙攣薬	こうけいれんやく		0	0	anticonvulsant
+抗ヒスタミン薬	こうヒスタミンやく		0	0	antihistamine
+抗精神病薬	こうせいしんびょうやく		0	0	antipsychotic drug
+増資権利落ち	ぞうしけんりおち		0	0	ex-rights (stock)
+店頭株市場	てんとうかぶいちば		0	0	over-the-counter market
+北東風	きたごち		0	0	northeasterly wind
+気	げ		0	1	seeming; giving the appearance of; giving one the feeling of
+気も狂わんばかり	きもくるわんばかり		0	0	frantically; maddeningly; to distraction
+気楽に行こう;気楽にいこう	きらくにいこう		0	0	take it easy
+気違いじみる;気違い染みる;気狂いじみる;気狂い染みる	きちがいじみる	1	0	0	to look mad; to act nuts; to seem crazy
+気にするな	きにするな		0	0	never mind!; don't worry about it
+得意四つ	とくいよつ		0	0	wrestler's favourite (favorite) grip on the belt
+北玉	きたたま		0	0	era at the turn of 1960s into 70s dominated by grand champions Kitanofuji and Tamanoumi
+北玉時代	きたたまじだい		0	0	era at the turn of 1960s into 70s dominated by grand champions Kitanofuji and Tamanoumi
+算式	さんしき		0	0	mathematical formula; numerical expression
+ホッキ貝;北寄貝	ホッキかい=ホッキ貝;ほっきがい=北寄貝		0	1	Sakhalin surf clam (Pseudocardium sachalinense)
+増粘剤	ぞうねんざい		0	0	thickener
+洗い出し	あらいだし		0	0	exposure by washing away; washing out; washout|exposed aggregate (finish); exposed aggregate concrete|revealing the grain of cedar boards by washing and scrubbing|finding out (after an extensive search or investigation); discovery; seeking out; bringing to light
+粗塩;あら塩;荒塩	あらじお;あらしお		0	0	coarse salt; unrefined salt
+暗雲低迷	あんうんていめい		0	0	gathering dark clouds; being under the shadow of
+気宇壮大	きうそうだい		0	0	magnanimous in one's attitude of mind; grand in one's idea or mind-set
+託児施設	たくじしせつ		0	0	child-minding facility
+洗い;洗膾;洗魚;洗鱠	あらい		0	0	washing|sashimi chilled in iced water
+洗い桶	あらいおけ		0	0	washtub; dishpan; washing-up bowl
+洗い去る	あらいさる	5	0	0	to wash away
+荒ごなし;粗ごなし	あらごなし		0	0	crushing up; grinding|rough preparation; spadework
+粗挽き;粗びき;荒挽き;あら挽き;荒びき;粗碾き	あらびき		0	0	coarsely ground (e.g. coffee, grain); minced (e.g. meat)
+暗箱;暗函	あんばこ		0	0	camera obscura|black box
+麗らか;麗か	うららか		0	1	bright (weather, mood, voice, etc.); clear; fine; beautiful
+えも言われぬ;得も言われぬ	えもいわれぬ		0	1	indescribable; exquisite; inexpressible; indefinable
+増	ぞう		0	0	increase
+気骨稜々;気骨稜稜	きこつりょうりょう		0	0	(a person with) strong moral fiber (backbone, determination)
+暗送秋波	あんそうしゅうは		0	0	giving an amorous sidelong look; casting an amorous glance (at); playing up to someone behind the scenes
+気韻生動	きいんせいどう		0	0	being animated (vivid) with grace (elegance, refinement)
+気候風土	きこうふうど		0	0	climate and natural features (of a region)
+気分一新	きぶんいっしん		0	0	complete change of mood; thoroughly refreshing one's spirits
+気分次第	きぶんしだい		0	0	according to (depending on) the mood of the moment; as one's fancy dictates
+気分爽快	きぶんそうかい		0	0	feeling great (refreshed)
+気分高揚	きぶんこうよう		0	0	feeling exhilarated
+気まま勝手;気儘勝手	きままかって		0	0	self-willed; (doing or saying things) to suit one's own convenience
+気まま放題;気儘放題	きままほうだい		0	0	as selfishly (willfully) as one pleases
+気力旺盛	きりょくおうせい		0	0	being full of energy (drive, motivation, vitality)
+気力横溢	きりょくおういつ		0	0	being full of vitality (energy); in exuberant spirits; effervescent; ebullient
+冗談気味	じょうだんぎみ		0	0	being somewhat (half) joking; half seriously; half in jest; in a jocular vein
+冗談半分	じょうだんはんぶん		0	0	being somewhat (half) joking; half seriously; half in jest; in a jocular vein
+粗酒粗肴	そしゅそこう		0	0	cheap wines and unpalatable dishes (a modest (self-deprecating) way of offering a meal to a guest)
+算盤勘定	そろばんかんじょう		0	0	counting on the abacus|cost-benefit calculation; profit calculation
+店主敬白	てんしゅけいはく		0	0	Store owner, at your service; Yours truly, the Store Owner
+得意分野	とくいぶんや		0	0	one's field of expertise; one's strong area
+冗談めかして	じょうだんめかして		0	0	jokingly; in the form of a joke
+気が長い	きがながい	i	0	0	patient; having a long fuse
+気が転倒する	きがてんとうする	s	0	0	to be upset; to be flurried; to be frightened (out of one's wits)
+気が荒い	きがあらい	i	0	0	bad-tempered; aggressive; quarrelsome
+気が早い	きがはやい	i	0	0	short-tempered; quick-tempered; hasty
+気が若い	きがわかい	i	0	0	young at heart
+気がいい	きがいい	i	0	0	good-natured
+気が向く	きがむく	5	0	0	to feel like; to feel inclined to do
+気が進まない;気がすすまない	きがすすまない	i	0	0	reluctant to; not inclined to; disinclined; unwilling
+気が変	きがへん		0	0	insane; mad; crazy; light in the head
+気が散る;気がちる	きがちる	5	0	0	to get distracted; to jump off the track
+気が気でない	きがきでない	i	0	0	feel uneasy; on tenterhooks; in suspense; on pins and needles
+気が遠くなる	きがとおくなる	5	0	0	to faint; to lose consciousness|to feel overwhelmed; to be astounded
+気を引く	きをひく	5	0	0	to attract someone's affection|to sound out somebody|to get one's hooks into
+気を入れる	きをいれる	1	0	0	to do in earnest; to concentrate on; to apply one's mind to
+フッ化;弗化	フッか=フッ化;ふっか=弗化		0	0	fluoridation
+抗独	こうどく		0	0	anti-German
+抗	こう		0	0	anti-
+増え続ける	ふえつづける	1	0	0	to continue to increase; to continue to mount
+ほくそ笑む;北叟笑む	ほくそえむ	5	0	0	to chuckle to oneself; to gloat (over)
+気が差す	きがさす	5	0	0	to feel uneasy; to worry (about something)
+気が多い	きがおおい	i	0	0	fickle; inconstant; capricious; having many romantic interests
+増改築	ぞうかいちく		0	0	extension and structural alteration of building
+粗衣	そい		0	0	simple clothes; humble clothes
+気を失う	きをうしなう	5	0	0	to lose consciousness; to faint; to black out
+気触れ	かぶれ		3	1	rash; eruption (in response to a skin irritant)|influence|crazy about; having an affectation concerning all things surrounding something (esp. a language, a culture, etc.)
+気が勝つ	きがかつ	5	0	0	to be determined or strong-willed
+暗礁に乗り上げる	あんしょうにのりあげる	1	0	0	to run aground; to strike a rock; to be stranded on a reef|to reach a deadlock; to come to a standstill; to run into difficulties; to hit a snag
+気が置けない	きがおけない	i	0	0	easy to get on with; not needing reserve or formality; personable; affable
+北朝鮮人	きたちょうせんじん		0	0	North Korean person
+気違いに刃物;きちがいに刃物;気狂いに刃物	きちがいにはもの		0	0	incredible danger; (handing a) sword to an insane person
+宗教色	しゅうきょうしょく		0	0	religious atmosphere
+搗く;舂く	つく	5	0	1	to hull (rice, barley, etc.); to pound (rice); to polish (rice); to stamp (ore)
+気をもむ;気を揉む	きをもむ	5	0	0	to worry; to fret; to get anxious
+得てして	えてして		0	0	often (happens); tend to; be apt to; be likely to
+気合を入れる;気合いを入れる;気合をいれる;気合いをいれる	きあいをいれる	1	0	0	to fire oneself up; to give it one's all; to get psyched; to motivate oneself|to fire someone up (with scolding, corporal punishment, etc.); to rouse
+気炎を上げる;気炎をあげる;気炎を揚げる	きえんをあげる	1	0	0	to speak energetically; to talk big; to argue heatedly
+気休めを言う	きやすめをいう	5	0	0	to say things to ease one's mind
+増補改訂	ぞうほかいてい		0	0	revising (and supplementing)
+増補改訂版	ぞうほかいていばん		0	0	enlarged and revised edition
+気障り	きざわり		0	0	disagreeable; unpleasant; off-putting; disconcerting
+気腫	きしゅ		0	0	emphysema
+気の病	きのやまい		0	0	nervous breakdown; neurosis; sickness from anxiety
+気骨	きぼね		0	0	worry; care; anxiety
+気を落とす	きをおとす	5	0	0	to be discouraged; to be disheartened
+りんご飴;林檎飴	りんごあめ;りんごアメ		0	0	candied apple; toffee apple
+抗壊血病	こうかいけつびょう		0	0	antiscorbutic; preventive against scurvy
+栗きんとん;栗金団	くりきんとん		0	0	mashed sweet potatoes with sweetened chestnuts
+宗教対立	しゅうきょうたいりつ		0	0	religious opposition; religious conflict; religious antagonism
+気を回す	きをまわす	5	0	0	to read too much into things; to get wrong ideas by letting one's imagination run wild; to have a groundless suspicion
+気を持たす	きをもたす	5	0	0	to encourage someone to expect something; to raise someone's hopes
+気を持たせる	きをもたせる	1	0	0	to encourage someone to expect something; to raise someone's hopes
+気を休める	きをやすめる	1	0	0	to ease up; to relax attention
+気楽トンボ;気楽蜻蛉;気楽とんぼ	きらくとんぼ=気楽蜻蛉,気楽とんぼ;きらくトンボ=気楽トンボ		0	0	happy-go-lucky fellow; easygoing and indifferent person; pococurante
+得たり賢しと	えたりかしこしと		0	0	readily; very eagerly; without moment's hesitation
+得たりや応と	えたりやおうと		0	0	readily; very eagerly; without moment's hesitation
+気脈を通じる	きみゃくをつうじる	1	0	0	to have secret communication with; to have a tacit understanding with
+抗加齢ドック	こうかれいドック		0	0	medical checkup that focuses primarily on problems that worsen with age
+抗ウイルス剤	こうウイルスざい		0	0	antiviral drug
+抗菌剤	こうきんざい		0	0	antimicrobial; antibacterial
+気色悪い	きしょくわるい	i	0	0	weird; disgusting; sickening
+気色が悪い	きしょくがわるい	i	0	0	weird; disgusting
+気色の悪い	きしょくのわるい	i	0	0	weird; disgusting; sickening
+宗教法	しゅうきょうほう		0	0	religious law
+得喪	とくそう		0	0	acquisition or forfeiture; acquisition (question of whether or not something is acquired)
+増感	ぞうかん		0	0	sensitization; hypersensitization
+抗原抗体反応	こうげんこうたいはんのう		0	0	antigen-antibody reaction; AAR
+気を抜く	きをぬく	5	0	0	to lose focus; to let one's mind wander; to relax one's attention
+澗	かん		0	0	10^36; undecillion
+抗老化	こうろうか		0	0	anti-aging
+気が違う	きがちがう	5	0	0	to be mad; to go mad; to go insane
+気象予報士	きしょうよほうし		3	0	weather forecaster
+暗さ	くらさ		0	0	darkness; gloom
+北京ダック	ペキンダック		0	0	Peking duck
+抗議運動	こうぎうんどう		0	0	protest campaign; demonstration
+宅老所;託老所	たくろうしょ		0	0	old folks' home
+得ない	えない	i	0	0	unable to...; cannot ...
+気回り無い;気回りない	きまわりない		0	0	inconsiderate (of rudeness, danger or rules)
+北方仏教	ほっぽうぶっきょう		0	0	Northern Buddhism (as practiced in East Asia)
+暗黙の了解	あんもくのりょうかい		0	0	tacit understanding; unspoken agreement
+気は心	きはこころ		0	0	it's the thought that counts
+気取子	きどこ		0	0	girl who puts on airs
+気休め薬	きやすめぐすり		0	0	placebo
+気味悪い;気味わるい	きみわるい;きびわるい	i	0	0	unpleasant; uncomfortable; creepy; spooky
+粗末にする	そまつにする	s	0	0	to waste; to treat shabbily; to treat frivolously; to handle roughly
+宗教差別	しゅうきょうさべつ		0	0	religious discrimination
+増収増益	ぞうしゅうぞうえき		0	0	increase in income and profit
+洗浄剤	せんじょうざい		3	0	detergent; cleanser; cleaning agent; washing material
+洗い晒す;洗いざらす	あらいざらす	5	0	0	to fade something by overwashing it
+気門	きもん		0	0	spiracle (respiratory pores in the body of insects)
+暗黙知	あんもくち		0	0	tacit knowledge (knowledge management terminology)
+舐め回す;舐めまわす;嘗め回す;なめ回す;嘗めまわす	なめまわす	5	0	0	to lick all over; to run one's tongue over
+気象危機	きしょうきき		0	0	climate crisis
+北象海豹	きたぞうあざらし;キタゾウアザラシ		0	1	northern elephant seal (Mirounga angustirostris)
+洗剤液	せんざいえき		0	0	liquid detergent
+気が回る	きがまわる	5	0	0	to be attentive to small details|to be attentive to others (or others' concerns)|to have one's mind turn groundlessly to something negative
+気が漫ろ	きがそぞろ		0	0	preoccupied; distracted
+気体定数	きたいていすう		0	0	gas constant (R)
+北九州	きたきゅうしゅう		3	0	Kitakyushu (city)
+栗鴫象虫	くりしぎぞうむし;クリシギゾウムシ		0	1	chestnut weevil (Curculio dentipes)
+抗体産生	こうたいさんせい		0	0	antibody production
+フッ化水素;弗化水素	フッかすいそ=フッ化水素;ふっかすいそ=弗化水素		0	0	hydrogen fluoride; HF
+暗黒物質	あんこくぶっしつ		0	0	dark matter
+フッ化カルシウム;弗化カルシウム	フッかカルシウム=フッ化カルシウム;ふっかカルシウム=弗化カルシウム		0	0	calcium fluoride (CaF2)
+Η;η	イータ;エータ		0	0	eta
+増し締め;増締め	ましじめ		0	0	tightening (bolt, nut, etc.); retorquing
+列火	れっか		0	0	kanji "fire" radical at bottom (radical 86)
+北狐	きたきつね;キタキツネ		0	0	Ezo red fox (Vulpes vulpes schrencki)
+托卵;託卵	たくらん		0	0	brood parasitism (planting one's eggs in another bird's nest, as demonstrated by the cuckoo, etc.)
+北方人種	ほっぽうじんしゅ		0	0	Nordic race
+栗鼠猿	りすざる;リスザル		0	1	squirrel monkey (esp. the common squirrel monkey, Saimiri sciureus)
+鮗	このしろ;コノシロ		0	1	konoshiro gizzard shad (Konosirus punctatus)
+抗てんかん薬;抗癲癇薬	こうてんかんやく		0	0	anticonvulsant; antiepileptic agent
+列王記上	れつおうきじょう		0	0	Kings I (book of the Bible)
+列王記下	れつおうきか		0	0	Kings II (book of the Bible)
+気分が悪い;気分がわるい	きぶんがわるい	i	0	0	feel sick; feel unwell
+抗原決定基	こうげんけっていき		0	0	antigenic determinant; epitope
+抗血清	こうけっせい		0	0	antiserum
+宗教戦争	しゅうきょうせんそう		0	0	religious war
+北方戦争	ほっぽうせんそう		0	0	Great Northern War (1700-1721)
+粗樫	あらかし;アラカシ		0	1	ring-cupped oak (Quercus glauca); Japanese blue oak
+７００;七百;７百;七〇〇	ななひゃく;しちひゃく		0	0	700; seven hundred
+気配もない	けはいもない;きはいもない		0	0	showing no sign (of)
+気体反応の法則	きたいはんのうのほうそく		0	0	law of combining volumes
+気功師	きこうし		0	0	qigong therapist
+嘗め;舐め;嘗;舐	なめ		0	0	lick|bottom card of the draw pile
+林務	りんむ		0	0	forestry
+林務官	りんむかん		0	0	forester
+洗い替え	あらいがえ		0	0	(money) laundering|moving average method of valuation|reassessing
+洗濯槽	せんたくそう		0	0	washing machine tub
+算賀	さんが		0	0	longevity celebration (on one's 40th, 50th, 60th, etc. birthday)
+気	ぎ		0	0	-like nature; -like disposition; -ish temperament
+気	け		0	0	sign; indication; trace; touch|somehow; for some reason; seeming to be
+気もない;気も無い	けもない		0	0	showing no signs of; there being no hint of
+粗熱;あら熱	あらねつ		0	0	the heat of food just after cooking
+気をそらす;気を逸らす	きをそらす	5	0	0	to distract
+気に病む	きにやむ	5	0	0	to worry; to fret (over something); to be worried; to be anxious
+気分の良い;気分のよい	きぶんのよい	i	0	0	pleasant feeling; good feeling
+気の強い	きのつよい	i	0	0	strong-willed; strong of heart
+気の荒い	きのあらい	i	0	0	bad-tempered; aggressive; quarrelsome
+気の弱い	きのよわい	i	0	0	timid; faint of heart
+気の小さい	きのちいさい	i	0	0	timid; faint-hearted; wimpish
+気の早い	きのはやい	i	0	0	short-tempered; quick-tempered; hasty
+気の多い	きのおおい	i	0	0	fickle; having many romantic interests
+気の大きい	きのおおきい		0	0	generous; big-hearted
+気の短い	きのみじかい	i	0	0	quick-tempered; impatient
+気の置けない	きのおけない	i	0	0	amiable; affable
+気の長い	きのながい	i	0	0	patient
+気候変動	きこうへんどう		0	0	climate change
+気がとがめる;気が咎める	きがとがめる	1	0	0	to feel guilty; to suffer from a guilty conscience; to feel uneasy; to have qualms about
+気がもめる;気が揉める	きがもめる	1	0	0	to feel anxious; to feel uneasy; to worry
+林鐘	りんしょう		0	0	(in China) 8th note of the ancient chromatic scale (approx. A)|sixth lunar month
+林邑楽	りんゆうがく		0	0	Indian song and dance (introduced to Japan by the Chams in approx. 736 CE)
+洗口液	せんこうえき		0	0	mouthwash
+棚蜘蛛;店蜘蛛	たなぐも;タナグモ		0	1	araneomorph funnel-web spider (any spider of family Agelenidae)
+求仙;九仙;気宇仙	きゅうせん;キュウセン		0	1	multicolorfin rainbowfish (Parajulis poecilepterus, was Halichoeres poecilopterus)
+りんご狩り;リンゴ狩り;林檎狩り	りんごがり=りんご狩り,林檎狩り;リンゴがり=リンゴ狩り;リンゴガリ		0	0	apple picking
+抗コリン薬	こうコリンやく		0	0	anticholinergic drug
+抗コリン剤	こうコリンざい		0	0	anticholinergic drug
+北魏	ほくぎ		0	0	Northern Wei dynasty (China, 386-535)
+奎宿;斗掻き星;斗搔き星	とかきぼし;けいしゅく=奎宿		0	0	Chinese "Legs" constellation (one of the 28 mansions)
+斗枡	とます		0	0	18-litre measuring container
+斗	とます		0	0	kanji radical 68 at right
+斗宿	ひきつぼし;ひつきぼし		0	0	Chinese "Dipper" constellation (one of the 28 mansions)
+気を病む	きをやむ	5	0	0	to fret; to worry (negative implications)
+列する	れっする	s	0	0	to line up with; to be a member of; to rank with|to attend; to take part in
+気前がいい;気前がよい;気前が良い	きまえがいい=気前がいい,気前が良い;きまえがよい=気前がよい,気前が良い		0	0	lavish; profuse
+洗牌	シーパイ;せんパイ		0	0	shuffling of tiles|cleaning mahjong tiles
+北宋	ほくそう		0	0	Northern Song dynasty (China, 960-1127)
+宗伯	そうはく		0	0	Minister of Rites (Zhou-dynasty China)
+店棚;見世棚	みせだな		0	0	store; shop
+気鳴楽器	きめいがっき		0	0	aerophone
+得体が知れない	えたいがしれない	i	0	0	strange; unfamiliar; mysterious; suspicious|not knowing the true nature
+抗う;争う;諍う	あらがう	5	0	0	to go against; to fight against; to oppose; to resist
+得点板	とくてんばん		0	0	score board; scoring board
+りんご園;林檎園	りんごえん		0	0	apple orchard
+粗粒度	そりゅうど		0	0	coarse-grained
+増長天	ぞうじょうてん;ぞうちょうてん		0	0	Virudhaka (Buddhist deity)
+気が動転する	きがどうてんする	s	0	0	to lose composure; to be upset; to be flurried; to lose one's head (through shock)
+北京料理;ペキン料理	ペキンりょうり		0	0	Beijing cuisine
+増床	ぞうしょう		0	0	expansion (in space) of a sales area; increase in the number of beds (in a hospital, etc.)
+気が滅入る;気がめいる	きがめいる	5	0	0	to feel depressed; to be down
+増えても減っても	ふえてもへっても		0	0	more or less
+キ印;気印;き印	キじるし=キ印;きじるし=気印,き印;キジルシ		0	0	madness; madman
+舗装路	ほそうろ		0	0	paved road
+粗利率	あらりりつ		0	0	gross margin ratio
+気の利く;気のきく	きのきく		0	0	attentive; scrupulous; tactful|tasteful; smart
+気がない;気が無い	きがない	i	0	0	not feeling like doing ...; having no mind to ...; being in no mood for ...; having no intention of ...|indifferent; half-hearted; dispirited; listless
+北海道犬	ほっかいどうけん;ほっかいどういぬ		0	0	Hokkaido dog; dog breed native to Hokkaido
+気分がふさぐ;気分が塞ぐ	きぶんがふさぐ	5	0	0	to feel blue; to feel depressed
+気がふれる;気が触れる	きがふれる	1	0	0	to go mad; to go crazy; to lose one's mind
+裨益;稗益;埤益	ひえき		0	0	benefit; profit; good; help
+暗号キー	あんごうキー		0	0	encryption key; cryptographic key
+暗号システム	あんごうシステム		0	0	cryptographic system; cryptosystem
+暗号メール	あんごうメール		0	0	encrypted mail; cyphermail
+暗号化ファイルシステム	あんごうかファイルシステム		0	0	Encrypting File System
+暗号化技術	あんごうかぎじゅつ		0	0	encryption technology
+暗号技術	あんごうぎじゅつ		0	0	cryptography; encryption technology
+暗号検査値	あんごうけんさち		0	0	cryptographic checkvalue
+暗号同期	あんごうどうき		0	0	cryptographic synchronization
+暗示宣言	あんじせんげん		0	0	implicit declaration
+暗示番地指定	あんじばんちしてい		0	0	implied addressing
+暗示表現	あんじひょうげん		0	0	implied expression
+暗証フレーズ	あんしょうフレーズ		0	0	pass phrase
+暗黙アドレシング	あんもくアドレシング		0	0	implicit addressing
+暗黙アドレス指定	あんもくアドレスしてい		0	0	implicit addressing
+暗黙的	あんもくてき		0	0	implicit
+暗黙的引用仕様	あんもくてきいんようしよう		0	0	implicit interface
+暗黙範囲符	あんもくはんいふ		0	0	implicit scope terminator
+暗黙変換	あんもくへんかん		0	0	implicit conversion
+暗黙連結	あんもくれんけつ		0	0	implicit link (process definition)
+暗黙連結処理定義	あんもくれんけつしょりていぎ		0	0	implicit link (process definition)
+算術けた送り	さんじゅつけたおくり		0	0	arithmetic shift
+算術レジスタ	さんじゅつレジスタ		0	0	arithmetic register
+算術演算	さんじゅつえんざん		0	0	arithmetic operation
+算術演算機構	さんじゅつえんざんきこう		0	0	arithmetic unit; ALU
+算術演算子	さんじゅつえんざんし		0	0	arithmetic operator
+算術演算装置	さんじゅつえんざんそうち		0	0	arithmetic unit; arithmetic logic unit; ALU
+算術演算命令	さんじゅつえんざんめいれい		0	0	arithmetic instruction
+算術加算	さんじゅつかさん		0	0	arithmetic addition
+算術作用素	さんじゅつさようそ		0	0	arithmetic operator
+算術式	さんじゅつしき		0	0	arithmetic expression
+算術乗算	さんじゅつじょうざん		0	0	arithmetic multiplication
+算術文	さんじゅつぶん		0	0	arithmetic statement
+算術命令	さんじゅつめいれい		0	0	arithmetic instruction; arithmetic statement
+算術論理演算機構	さんじゅつろんりえんざんきこう		0	0	arithmetic and logic unit; ALU
+算術論理演算装置	さんじゅつろんりえんざんそうち		0	0	arithmetic and logic unit; ALU
+算術和	さんじゅつわ		0	0	arithmetic sum
+算法言語	さんぽうげんご		0	0	algorithmic language
+冗長化	じょうちょうか		0	0	duplication; to make redundant
+冗長検査	じょうちょうけんさ		0	0	redundancy check
+冗長構成	じょうちょうこうせい		0	0	redundant configuration
+冗長出力	じょうちょうしゅつりょく		0	0	verbose output
+冗長電源	じょうちょうでんげん		0	0	redundant power supply
+冗長符号	じょうちょうふごう		0	0	redundancy code
+冗長量	じょうちょうりょう		0	0	redundancy (in information theory)
+増設メモリ	ぞうせつメモリ		0	0	additional memory
+増分ベクトル	ぞうぶんベクトル		0	0	incremental vector
+増分割り当て	ぞうぶんわりあて		0	0	secondary space allocation
+増分座標	ぞうぶんざひょう		0	0	incremental coordinate
+増分量	ぞうぶんりょう		0	0	increment size
+列ピッチ	れつピッチ		0	0	row pitch
+列ベクトル	れつベクトル		0	0	column vector
+列挙分類体系	れっきょぶんるいたいけい		0	0	enumerative classification system
+列番号	れつばんごう		0	0	column number
+列変数	れつへんすう		0	0	string variable
+列方行奇偶検査	れつほうこうきぐうけんさ		0	0	transverse parity check
+粗炊き	あらだき		0	0	simmered fish
+気を引き締める	きをひきしめる	1	0	0	to brace oneself; to focus one's energies; to focus one's mind
+抗張力	こうちょうりょく		0	0	tensile strength
+林鐘梅	りんしょうばい		0	0	Chinese bushberry; bush cherry; Prunus japonica
+気品のある	きひんのある		0	0	elegant; graceful; refined
+気品がある	きひんがある	5	0	0	to be elegant; to be graceful; to be refined
+気を晴らす	きをはらす	5	0	0	to cheer (someone) up
+気を張る;気をはる	きをはる	5	0	0	to steel oneself to; to brace oneself
+気を利かせる;気をきかせる	きをきかせる	1	0	0	to make the smart move (after taking in the situation, etc.)|to do the tactful or helpful thing (after considering someone's feelings)
+気心の知れた	きごころのしれた		0	0	bosom (buddy); trusted (friend)
+冗談じゃない	じょうだんじゃない		0	0	it's no joke; gimme a break!
+気中濃度	きちゅうのうど		0	0	atmospheric concentration; aerial density; airborne concentration
+宗教史	しゅうきょうし		0	0	religious history; history of religion
+店	たな		0	0	merchant's home|rented home|store; shop
+得	う		0	0	to get; to acquire; to obtain; to procure|to be possible
+列聖	れっせい		0	0	canonization; establishment of sainthood
+気が気じゃない	きがきじゃない	i	0	0	feel uneasy; on tenterhooks; in suspense; on pins and needles
+北極点	ほっきょくてん		0	0	North Pole
+抗する	こうする	s	0	0	to resist; to defy
+気体力学	きたいりきがく		0	0	gas dynamics
+気は持ちよう;気は持ち様	きはもちよう		0	0	Everything depends on how you look at it
+得たり	えたり		0	0	hooray!
+得手に帆を揚げる	えてにほをあげる	1	0	0	to hoist one's sail when the wind is fair; to get one's time to shine
+気絶させる	きぜつさせる	1	0	0	to stun; to make someone swoon
+列福	れっぷく		0	0	beatification
+羌;羗	きょん;キョン		0	1	Reeves's muntjac (Muntiacus reeves, species of barking deer); Chinese muntjac
+算	さん		0	0	divining sticks|counting; calculation
+気を奪われる	きをうばわれる	1	0	0	to be engrossed; to be enthralled
+得意技	とくいわざ		0	0	signature move (assoc. with a martial artist, wrestler, etc.); finishing move
+得票総数	とくひょうそうすう		0	0	aggregate votes
+気管挿管	きかんそうかん		0	0	tracheal intubation; intubation
+増殖性	ぞうしょくせい		0	0	proliferative; productive; proliferating; multiplicative
+北洋軍閥	ほくようぐんばつ		0	0	Beiyang Army
+気さえする	きさえする	s	0	0	to have a certain mood or feeling; to have a hunch
+気分を高める	きぶんをたかめる	1	0	0	to raise somebody's spirits; to enhance a mood
+気分が高まる	きぶんがたかまる	5	0	0	to feel more like (a certain mood)
+稗官	はいかん		0	0	petty official responsible for collecting public gossip and presenting it to the king (in ancient China)
+稗史	はいし		0	0	people's history (written for the king of China; usu. written as a novel)
+気配を殺す	けはいをころす	5	0	0	to erase all trace of something
+増解結	ぞうかいけつ		0	0	adding or removing rolling stock to a train that is in service
+北極線	ほっきょくせん		0	0	Arctic Circle (latitude)
+増さる	まさる	5	0	0	to increase; to grow
+栗ぜんざい	くりぜんざい		0	0	sweet made with soft beans (e.g. adzuki) and chestnuts
+リンゴ酸;林檎酸	リンゴさん=リンゴ酸;りんごさん=林檎酸		0	0	malic acid
+北極鯨	ほっきょくくじら;ホッキョククジラ		0	1	bowhead whale (Balaena mysticetus); Greenland right whale
+気込み	きごみ		0	0	enthusiasm; ardour; zeal
+気が済まない;気がすまない	きがすまない		0	0	not being satisfied; not being able to enjoy
+林冠	りんかん		0	0	canopy (of a forest); tree canopy; crown canopy
+宗教騎士団	しゅうきょうきしだん		0	0	military order
+北極狐	ほっきょくぎつね;ホッキョクギツネ		0	1	Arctic fox (Vulpes lagopus, formerly Alopex lagopus)
+北米大陸	ほくべいたいりく		0	0	North American continent
+暗順応	あんじゅんのう		0	0	dark adaptation
+宗教勧誘員	しゅうきょうかんゆういん		0	0	door-to-door solicitor; door-to-door preacher
+気が楽	きがらく		0	0	feeling good; feeling at ease; feeling easy
+気で気を病む	きできをやむ	5	0	0	to worry without reason; to fret
+気に染む	きにそむ	5	0	0	to like; to suit; to be pleased with
+気もそぞろ;気も漫ろ	きもそぞろ		0	0	feeling restless; feeling nervous; fidgety; distracted
+気の持ちよう	きのもちよう		0	0	one's frame of mind; way one looks at things
+気をのまれる;気を呑まれる;気を飲まれる	きをのまれる	1	0	0	to be overwhelmed; to be overawed
+気を吐く	きをはく	5	0	0	to make a good showing
+気を引き立てる	きをひきたてる	1	0	0	to cheer; to raise somebody's spirits
+気を紛らす	きをまぎらす	5	0	0	to distract oneself; to take one's mind off one's worries
+気を緩める;気をゆるめる	きをゆるめる	1	0	0	to relax one's efforts; to let up; to let one's guard down
+気をよくする;気を良くする	きをよくする	s	0	0	to be pleased; to be in a good mood
+気を楽にする	きをらくにする	s	0	0	to relax; to take it easy
+気が強くなる	きがつよくなる	5	0	0	to feel more confident
+気の迷い	きのまよい		0	0	delusion; trick of the imagination
+気が変になる	きがへんになる	5	0	0	to go crazy; to lose one's mind
+気が詰まる	きがつまる	5	0	0	to feel constrained; to feel ill at ease
+気がせく;気が急く	きがせく	5	0	0	to feel under pressure; to feel impatient; to be in a hurry
+気が知れない	きがしれない	i	0	0	unable to understand (reason, motive, etc.)
+気が腐る	きがくさる	5	0	0	to feel dispirited; to feel discouraged
+気がふさぐ;気が塞ぐ	きがふさぐ	5	0	0	to feel depressed
+気を長く持つ	きをながくもつ	5	0	0	to be patient
+斗きょう	ときょう		0	0	piece of wood supporting deeply receded eaves, esp. in temple construction
+北京条約;ペキン条約	ペキンじょうやく		0	0	Convention of Peking (1860)
+升組;斗組;枡組;升組み;枡組み;斗組み	ますぐみ		0	0	square framing (in a house, temple, screen, etc.)
+北東航路	ほくとうこうろ		0	0	Northeast Passage (sea route along the north coast of Russia)
+増勢	ぞうせい		0	0	increasing trend
+７月王政;七月王政	しちがつおうせい		0	0	(French) July Monarchy
+抗磁力	こうじりょく		0	0	coercivity; coercive force
+北栗鼠	きたりす;キタリス		0	1	red squirrel (Sciurus vulgaris)
+林家	りんか		0	0	family working in the forest industry; forestry family
+栗梅	くりうめ		0	0	deep brown color
+気を散じる	きをさんじる	1	0	0	to distract a person's attention
+暗黒舞踏	あんこくぶとう		0	0	butoh; style of contemporary Japanese dance featuring dancers in white paint
+七箇年;七カ年;七ヵ年;七ヶ年;七か年;七ケ年;７箇年;７カ年;７ヵ年;７ヶ年;７か年;７ケ年	ななかねん		0	0	septennial; recurring every seven years
+気分障害	きぶんしょうがい		0	0	mood disorder
+暗れ塞がる	くれふたがる;くれふさがる	5	0	0	to be shrouded by darkness|to fall into deep sadness or despair
+気障っぽい	きざっぽい;キザっぽい	i	0	1	affected (appearance, attitude); stuck up; self-loving
+気相エピタキシャル成長	きそうエピタキシャルせいちょう		0	0	vapor-phase epitaxial growth; vapor-phase epitaxy; VPE
+気相エピタキシー	きそうエピタキシー		0	0	vapor phase epitaxy; VPE; vapor phase epitaxial growth
+宗義	しゅうぎ		0	0	denominational doctrine; doctrine of a sect
+洗礼者	せんれいしゃ		0	0	baptist; baptizer
+宗教右派	しゅうきょううは		0	0	(the) religious right
+えも言われず;得も言われず	えもいわれず		0	1	indescribable; exquisite; inexpressible; indefinable
+気色立つ	けしきだつ	5	0	0	to show signs of|to show one's feelings or emotions in one's facial expression or behavior|to put on airs|to be become animated with voices and noise
+朗読ＣＤ	ろうどくシーディー		0	0	audiobook on a CD-ROM
+北斗	ほくと		0	0	the Big Dipper (asterism); the Plough; the Plow
+算道	さんどう		0	0	study of calculation (ritsuryo period); the way of calculation
+気にも留めない;気にもとめない	きにもとめない	i	0	0	to pay no heed to; to not care about; to take no notice of
+気にしない	きにしない	i	0	0	not caring; not giving a damn
+気にもしない	きにもしない	i	0	0	not care; not caring
+粗研ぎ;荒研ぎ	あらとぎ		0	0	sharpening with a rough grindstone; rough sharpening
+増作	ぞうさく		0	0	good crop; increased yield
+粗描	そびょう		0	0	rough sketch
+宗教熱	しゅうきょうねつ		0	0	religious fervour; religious enthusiasm
+暗愁	あんしゅう		0	0	sad thought; depressing reflection
+栗飯;栗めし	くりめし		0	0	chestnut rice; rice boiled with chestnuts
+気脈を通ずる	きみゃくをつうずる	1	0	0	to have secret communication with; to have a tacit understanding with
+北庭都護府	ほくていとごふ		0	0	Protectorate General of Beiting; Tang-period Chinese office established in Xinjiang in 702 CE
+北斉	ほくせい		0	0	Northern Qi dynasty (China, 550-577); Northern Ch'i dynasty
+気泡緩衝材	きほうかんしょうざい		0	0	bubble wrap
+覗き眼鏡;覗眼鏡	のぞきめがね		0	0	peep show; device with lens mounted on a stand or in a box to view enlarged pictures|water glass; hydroscope; box, etc. with glass bottom for viewing underwater
+覗き機関;覗き絡繰り;覗機関	のぞきからくり		0	0	peep show; device with lens mounted on a stand or in a box to view enlarged pictures
+息吹く;気吹く	いぶく;いふく	5	0	0	to breathe
+店立て;店立	たなだて		0	0	eviction
+店立てを食う	たなだてをくう	5	0	0	to be evicted
+北方四島	ほっぽうよんとう		0	0	the four northern islands (held by Russia); south Kuril Islands; northern territories
+抗炎症剤	こうえんしょうざい		0	0	anti-inflammatory drug; anti-inflammatory agent
+北の対	きたのたい		0	0	northern side house (to the rear of a main residence; often home to one's wife)
+暗穴;闇穴	あんけつ		0	0	dark hole|idiot; fool|historical road
+樗材	ちょざい		0	1	deadwood|useless person
+樗才	ちょさい		0	1	deadwood|useless person
+気が晴れる	きがはれる	1	0	0	to feel refreshed; to feel more cheerful; to feel better
+暗香	あんこう		0	0	scent of a flower floating about in the air; lingering scent of a flower in the darkness
+麗景殿	れいけいでん		0	0	ladies' pavilion (of the inner Heian Palace)
+麗日	れいじつ		0	0	glorious spring day
+搗布	かじめ;カジメ		0	1	Ecklonia cava (species of brown alga)
+リス亜目;栗鼠亜目	リスあもく=リス亜目;りすあもく=栗鼠亜目		0	0	Sciuromorpha (suborder of rodents)
+北極気団	ほっきょくきだん		0	0	Arctic air mass
+北極振動	ほっきょくしんどう		0	0	Arctic oscillation
+北極探検	ほっきょくたんけん		0	0	Arctic expedition
+気稟	きひん		0	0	innate character; temperament; disposition
+抗不安薬	こうふあんやく		0	0	anti-anxiety agent; anti-anxiety drug
+北の政所	きたのまんどころ		0	0	legal wife of a regent, of the imperial adviser, or of an official at the Grand Council of State
+店前	たなさき		0	0	storefront; front of a store
+洗髪剤	せんぱつざい		0	0	shampoo
+搗精	とうせい		0	0	rice polishing (removing the shell of brown rice to leave white rice)
+北堂	ほくどう		0	0	northern pavilion of a house|mother
+得手不得手	えてふえて		0	0	strong and weak points; likes and dislikes; strengths and weaknesses
+宗教音楽	しゅうきょうおんがく		0	0	religious music
+粗言;麁言	そげん;そごん		0	0	rude word; inappropriate word; coarse language
+気味	きあじ		0	0	market sentiment (stock market); market tone
+宗教問題	しゅうきょうもんだい		0	0	religious issue; religious problem; religious question
+気象予報	きしょうよほう		0	0	weather forecasting; weather forecast; meteorological forecasting; meteorological forecast
+ソウダガツオ属;宗太鰹属	ソウダガツオぞく=ソウダガツオ属;そうだがつおぞく=宗太鰹属		0	0	Auxis (genus of tuna)
+宗教芸術	しゅうきょうげいじゅつ		0	0	sacred art; religious art
+北極地方	ほっきょくちほう		0	0	Arctic region; north polar region
+算額	さんがく		0	0	votive tablet depicting a math puzzle given in devotion to a shrine or temple by a wasan mathematician
+朗読会	ろうどくかい		0	0	recital; recitation; public reading
+気褄	きづま		0	0	humour; humor; temper; mood
+宗学	しゅうがく		0	0	study of religious doctrine
+宗論	しゅうろん		0	0	doctrinal dispute (within or between religious schools)
+北極野兎	ほっきょくのうさぎ;ホッキョクノウサギ		0	1	Arctic hare (Lepus arcticus)
+気血水	きけっすい		0	0	life force, blood, and colourless bodily fluids (three elements that constitute an organism according to traditional Chinese medicine)
+店名	てんめい		0	0	store name
+託つけ;託け	かこつけ		0	1	pretext; excuse
+抗酸化物質	こうさんかぶっしつ		0	0	antioxidant
+暗記力	あんきりょく		0	0	memorization power; ability to remember; (good) memory
+算盤ずく;算盤尽く;算盤づく;算盤尽	そろばんずく=算盤ずく,算盤尽く,算盤尽;そろばんづく=算盤尽く,算盤づく,算盤尽		0	1	mercenary; calculative; greedy; commercial-minded
+北海油田	ほっかいゆでん		0	0	North Sea oil fields
+増車	ぞうしゃ		0	0	increase in the number of vehicles, trains, etc.; increase in runs (bus, etc.)
+気味が悪い	きみがわるい	i	0	0	creepy (feeling); uneasy (feeling); bad (feeling); giving one the creeps
+店を構える	みせをかまえる	1	0	0	to run a shop; to have a shop
+宗教上	しゅうきょうじょう		0	0	religious; spiritual
+北川姫鱒	きたかわひめます;キタカワヒメマス		0	1	Arctic grayling (Thymallus arcticus)
+抗日運動	こうにちうんどう		0	0	anti-Japanese resistance movement (in pre-WWII China); anti-Japanese campaign
+北極狼	ほっきょくおおかみ;ホッキョクオオカミ		0	1	Arctic wolf (Canis lupus arctos)
+あらげ木耳;荒毛木耳;粗毛木耳	あらげきくらげ;アラゲキクラゲ		0	1	cloud ear fungus (Auricularia polytricha); wood ear fungus; black fungus
+澄まし;清まし;清し;洗;清汁	すまし		0	0	primness; prim person|clear soup|water for rinsing sake cups (at a banquet, etc.)
+北極鱈	ほっきょくだら;ホッキョクダラ		0	1	Arctic cod (Boreogadus saida); polar cod
+気が緩む	きがゆるむ	5	0	0	to relax one's mind; to feel relaxed|to become remiss; to cease paying careful attention
+気管炎	きかんえん		0	0	tracheitis
+気腫疽菌	きしゅそきん		0	0	Clostridium chauvoei (bacteria that causes blackleg)
+北方領土問題	ほっぽうりょうどもんだい		0	0	Northern Territories dispute; Kuril Islands dispute
+抗力	こうりょく		0	0	drag; fluid resistance
+洗顔料	せんがんりょう		0	0	facial cleanser
+北方真獣類	ほっぽうしんじゅうるい		0	0	Boreoeutheria (clade of placental mammals); Boreotheria; boreoeutherians
+北部地域	ほくぶちいき		0	0	northern region; the north
+抗真菌薬	こうしんきんやく		0	0	antifungal drug; antifungal medication; antifungal agent
+抗凝固剤	こうぎょうこざい		0	0	anticoagulant agent; anticoagulant drug; anticoagulant
+北オポッサム	きたオポッサム;キタオポッサム		0	1	Virginia opossum (Didelphis virginiana); North American opossum; tlacuache
+洗骨	せんこつ		0	0	washing of cremated bones before placing them in a funerary urn (esp. in Okinawa)
+北鳴兎	きたなきうさぎ;キタナキウサギ		0	1	northern pika (Ochotona hyperborea)
+嘗糞	しょうふん		0	0	shamelessly flattering; brown-nosing; licking excrement
+楝;樗	おうち		0	0	light purple outside, green inside; purple outside, light purple inside; type of garment layering color scheme, worn in April and May
+抗堪性	こうたんせい		0	0	survivability; military term for the ability to withstand an attack and continue to function
+北十字星	きたじゅうじせい		0	0	Northern Cross (asterism)
+洗濯表示	せんたくひょうじ		0	0	care label (e.g. giving washing, etc. instructions)
+店舗ジャック	てんぽジャック		0	0	storejacking (exclusive presence of a brand in a store, e.g. advertising, displays); guerrilla marketing
+栗色小鴨	くりいろこがも;クリイロコガモ		0	1	Auckland teal (Anas aucklandica); Auckland Islands teal
+気孔体	きこうたい		0	0	pore; stoma
+粗油	そゆ		0	0	raw oil; unrefined vegetable oil (e.g. palm oil, pine oil)
+褐色;搗色;勝つ色	かちいろ=褐色,搗色;かついろ=褐色,勝つ色;かちんいろ=褐色		0	0	dark indigo (almost black)
+洗濯場	せんたくば		0	0	washhouse; place for cleaning one's laundry
+隗より始めよ	かいよりはじめよ		0	0	start with the first step; when embarking on a great project, start with immediate steps|he who first suggests it should be the first to do it
+洗いかご;洗いカゴ;洗い籠;洗い篭	あらいかご=洗いかご,洗い籠,洗い篭;あらいカゴ=洗いカゴ		0	0	drying basket (e.g. for dishes)
+粗粉	あらこ		0	0	coarse rice granules (used when making candy); roughly ground rice flour
+粗面小胞体	そめんしょうほうたい		0	0	rough endoplasmic reticulum; rough ER; granular endoplasmic reticulum
+フッ酸;弗酸	フッさん=フッ酸;ふっさん=弗酸		0	0	hydrofluoric acid
+暗語	あんご		0	0	secret language; code word; argot
+洗礼堂	せんれいどう		0	0	baptistery; baptistry
+洗礼盤	せんれいばん		0	0	baptismal font
+宗教的	しゅうきょうてき		0	0	religious; spiritual
+託児	たくじ		0	0	childcare; day care
+北大西洋条約機構	きたたいせいようじょうやくきこう		0	0	North Atlantic Treaty Organisation; NATO
+店印	てんいん;みせじるし		0	0	store stamp; stamp on receipt indicating item was bought in said store
+洗眼剤	せんがんざい		0	0	eyewash; eyedrops; collyrium
+暗刻子	アンコーツ		0	0	concealed pung; concealed three-of-a-kind
+暗刻	アンコー;アンコ		0	0	concealed pung; concealed three-of-a-kind
+北場	ペーば		0	0	north round
+増し目	ましめ		0	0	increasing the number of stitches (knitting)
+暗槓	アンカン		0	0	declaring a concealed kong; forming a concealed four-of-a-kind
+北家	ペーチャ		0	0	north player
+託児室	たくじしつ		0	0	nursery; nursing room; baby-care room
+増粘多糖類	ぞうねんたとうるい		0	0	polysaccharide thickener
+気が付くと;気がつくと	きがつくと		0	0	before I knew it; next thing you know; when I came to
+気になれない	きになれない		0	0	don't feel like doing; can't bring oneself to do; can't face
+気軽に	きがるに		0	0	freely; readily; cheerfully; without any sense of hesitation
+北毛鼻ウォンバット	きたみけはなウォンバット;キタケバナウォンバット		0	1	northern hairy-nosed wombat (Lasiorhinus krefftii)
+北方限界線	ほっぽうげんかいせん		0	0	Northern Limit Line; North Limit Line; NLL; demarcation line in the Yellow Sea between North Korea and South Korea
+列優先	れつゆうせん		0	0	column-major (e.g. vector)
+気にしないで	きにしないで		0	0	don't worry about it; forget about it
+気がそがれる	きがそがれる	1	0	0	to be discouraged (from doing something); to have one's enthusiasm dampened
+冗談を飛ばす	じょうだんをとばす	5	0	0	to crack a joke; to tell a joke
+気泡核	きほうかく		0	0	bubble nucleus
+宗太鰹;惣太鰹	そうだがつお;ソウダガツオ		0	1	frigate tuna (Auxis spp.)
+気持ちを逸らす;気持ちをそらす	きもちをそらす	5	0	0	to distract a person's attention
+かち割る;カチ割る;搗ち割る	かちわる=かち割る,搗ち割る;カチわる=カチ割る	5	0	0	to hit and break open; to crush; to smash
+かち割り;搗ち割り	かちわり		0	0	crushed ice; chipped ice
+宗教都市	しゅうきょうとし		0	0	holy city|city developed around a church, temple, shrine, etc. (e.g. Ise, Mecca, Vatican)
+北極岩魚	ほっきょくいわな;ホッキョクイワナ		0	1	arctic char (Salvelinus alpinus)
+抗しがたい	こうしがたい	i	0	0	irresistible; overwhelming
+気が進む	きがすすむ	5	0	0	to be inclined to do; to be willing to do
+列を成す;列をなす	れつをなす	5	0	0	to form a line; to queue up; to line up
+気孔蒸散	きこうじょうさん		0	0	stomatal transpiration
+気持ちを引き締める;気持を引き締める	きもちをひきしめる	1	0	0	to pull oneself together; to focus one's mind; to brace oneself; to gird up one's loins
+得撫草;ウルップ草	うるっぷそう=得撫草;ウルップそう=ウルップ草;ウルップソウ		0	1	weaselsnout (Lagotis glauca)
+気温感応度	きおんかんおうど		0	0	temperature sensitivity; sensitivity of the demand for electricity to a change of the atmospheric temperature
+抗炎症薬	こうえんしょうやく		0	0	anti-inflammatory drug; anti-inflammatory agent
+粗熱を取る;あら熱を取る	あらねつをとる	5	0	0	to let something (e.g. frypan, pot) cool down
+北日本	きたにほん;きたにっぽん		0	0	northern Japan (usu. referring to Tōhoku and Hokkaido)
+暗黒空間	あんこくくうかん		0	0	dark space
+粗切り;荒切り	あらぎり		0	0	rough cut
+粗飼料	そしりょう		0	0	roughage; coarse feed
+気切	きせつ		0	0	tracheotomy
+洗いっこ	あらいっこ		0	0	washing (somebody else's body); scrubbing each other
+暗所恐怖症	あんしょきょうふしょう		0	0	nyctophobia; fear of the dark; scotophobia
+暗屋	くらや		0	0	(clandestine) brothel (Edo period); whorehouse
+暗者女	くらものおんな		0	0	prostitute working in clandestine brothel (Edo period)
+暗者;闇者	くらもの		0	0	prostitute|imposter; fraudster; trickster
+洗茶	せんちゃ		0	0	tea leaves which have been washed in hot water after drying
+暗電流	あんでんりゅう		0	0	dark current
+気持ちをリセットする	きもちをリセットする	s	0	0	to sweep away the stresses of the day; to unwind; to refresh the mind
+気宇広闊;気宇広濶	きうこうかつ		0	0	magnanimous in one's attitude of mind; grand in one's idea or mind-set
+気持ちいい	きもちいい	i	3	0	good feeling; feeling good
+気閘	きこう		0	0	airlock; air lock
+林木育種場	りんぼくいくしゅじょう		0	0	forest tree breeding institute
+粗漉し	あらごし		0	1	coarsely strained|rough strainer
+増減率	ぞうげんりつ		0	0	rate of change
+気持ちを汲む;気持ちをくむ	きもちをくむ	5	0	0	to consider others' feelings; to sympathize with somebody's feelings
+気前のいい	きまえのいい	i	0	0	lavish; profuse
+気分がいい	きぶんがいい	i	0	0	feel good (pleasant)
+気分のいい	きぶんのいい	i	0	0	pleasant feeling; good feeling
+気が良い;気がよい	きがよい	i	0	0	good-natured
+粗診粗療	そしんそりょう		0	0	poor medical consultation leading to poor treatment
+あら汁;粗汁	あらじる		0	0	soup made from boiling leftover fish scraps; fishhead soup
+宗教テロ	しゅうきょうテロ		0	0	religious terrorism
+気運が高まる;機運が高まる	きうんがたかまる	5	0	0	to gather momentum; to gather strength; (for a trend) to reach a peak
+覗き窓	のぞきまど		0	0	peephole (e.g. in a door); observation window; viewing window
+北海海老	ほっかいえび;ホッカイエビ		0	1	Hokkai shrimp (Pandalus latirostris)
+神樹蚕;樗蚕	しんじゅさん;シンジュサン		0	1	ailanthus silkmoth (Samia cynthia); cynthia moth
+気候療法	きこうりょうほう		0	0	climatotherapy; climate treatment
+突き砕く;搗き砕く;突きくだく;舂き砕く	つきくだく	5	0	0	to crush; to mash; to stamp; to pound
+北海道方言	ほっかいどうほうげん		0	0	Hokkaido dialect
+北海道弁	ほっかいどうべん		0	0	Hokkaido dialect
+気にも留めず;気にもとめず	きにもとめず		0	0	paying no heed to; not caring about; taking no notice of
+店をたたむ;店を畳む	みせをたたむ	5	0	0	to close down a business; to shut a business
+店だし;店出し;見世出し;みせ出し;見世だし	みせだし		0	0	misedashi; debut of an apprentice geisha; ceremony in which a shikomi becomes a maiko
+増三和音	ぞうさんわおん		0	0	augmented chord; augmented triad
+増白	ぞうはく		0	0	brightening
+嘗てない	かつてない	i	0	1	unprecedented; never seen before
+暗視スコープ	あんしスコープ		0	0	night-vision scope; night scope
+暗夜;闇夜	あんや		1	0	dark night
+暗がりから牛を引き出す	くらがりからうしをひきだす	5	0	0	to drive black hogs in the dark; to be unable to distinguish one thing from another; to come out from the darkness with a cow
+気候感度	きこうかんど		0	0	climate sensitivity (e.g. to changes in CO2 levels)
+抗結核薬	こうけっかくやく		0	0	antituberculous drug; antitubercular agent
+抗躁	こうそう		0	0	antimanic (drug, etc.)
+列植	れっしょく		0	0	planting in a row (trees, flowers, etc.)
+気象学者	きしょうがくしゃ		0	0	meteorologist; climatologist; aerologist
+粗鬆	そそう;そしょう		0	0	rough; crude; unrefined
+暗黒エネルギー	あんこくエネルギー		0	0	dark energy
+増加量	ぞうかりょう		0	0	increment; amount of increase
+暗号通貨	あんごうつうか		0	0	cryptocurrency
+抗ウイルス薬	こうウイルスやく		0	0	antiviral drug
+洗面用具	せんめんようぐ		0	0	toiletries
+気泡風呂	きほうぶろ		0	0	Jacuzzi; whirlpool bath
+算盤を弾く	そろばんをはじく	5	0	0	to count on the abacus|to calculate cost-benefit; to calculate profitability
+気味の悪い	きみのわるい	i	0	0	creepy (feeling); uneasy (feeling); bad (feeling); giving one the creeps
+暗数	あんすう		0	0	dark figure (esp. of crime); dark number; hidden figure; difference between the actual and reported figure
+粗粒玄武岩	そりゅうげんぶがん		0	0	dolerite; diabase
+粗粒	そりゅう		0	0	coarse-grained
+抗論	こうろん		0	0	refutation; repudiation; objection
+列車電話	れっしゃでんわ		0	0	train telephone; railway radiotelephone
+斗酒なお辞せず	としゅなおじせず		0	0	being ready to drink sake by the keg; drinking like a fish
+気がそれる;気が逸れる	きがそれる	1	0	0	to be distracted
+北	ペー		0	0	north wind tile|winning hand with a pung (or kong) of north wind tiles
+気持ちが悪い	きもちがわるい	i	0	0	bad-feeling; disagreeable; unpleasant; revolting
+気難し屋	きむずかしや		0	0	person who is hard to please; difficult person; grouch; sourpuss
+北流	ほくりゅう		0	0	flowing north (e.g. of a river)
+暗号法	あんごうほう		0	0	cryptography
+洗い矢	あらいや		0	0	ramrod; cleaning rod
+気腔	きくう		0	0	air space; air chamber
+暗溝	あんこう		0	0	subterranean drain; culvert; conduit
+気が軽い	きがかるい	i	0	0	light-hearted; carefree
+北韓	ほっかん		0	0	North Korea
+気管内挿管	きかんないそうかん		0	0	endotracheal intubation; intratracheal intubation
+気密性	きみつせい		0	0	airtightness
+覗き鏡;のぞき鏡	のぞきかがみ		0	0	one-way mirror
+粗挽きウインナー	あらびきウインナー		0	1	arabiki; arabiki sausage; coarsely ground sausage
+粗挽きソーセージ	あらびきソーセージ		0	1	arabiki; arabiki sausage; coarsely ground sausage
+気骨が折れる	きぼねがおれる	1	0	0	to become mentally exhausted; to be tired (from worry)
+粗面	そめん		0	0	rough surface
+粗面岩	そめんがん		0	0	trachyte
+宗門改役	しゅうもんあらためやく		0	0	magistrate in charge of finding out and converting hidden Christians (during the Edo period)
+北東アジア	ほくとうアジア		0	0	Northeast Asia
+北欧デザイン	ほくおうデザイン		0	0	Scandinavian design
+北東北	きたとうほく		0	0	northern Tohoku (usually Aomori, Iwate and Akita prefectures)
+気は確か	きはたしか		0	0	in one's senses; sane
+洗面室	せんめんしつ		0	0	washroom
+宗国	そうこく		0	0	suzerain; suzerain state
+暗殺拳	あんさつけん		0	0	deadly fist; killer fist
+気を利かす	きをきかす	5	0	0	to make the smart move (after taking in the situation, etc.)|to do the tactful or helpful thing (after considering someone's feelings)
+気前よく;気前良く	きまえよく		0	0	generously; liberally; magnanimously
+得点者	とくてんしゃ		0	0	scorer (goals, runs, etc.)
+宗教社会学	しゅうきょうしゃかいがく		0	0	sociology of religion
+得失点差	とくしつてんさ		0	0	goal difference; goal differential
+北京原人	ペキンげんじん		0	0	Peking man (Homo erectus pekinensis)
+増成	ぞうせい		0	0	expansion; build-up; hyperplasia|Aufbau (principle)
+舐め尽くす;嘗め尽くす;なめ尽くす;舐めつくす	なめつくす	5	0	0	to lick clean; to lick fully|to engulf (in flame)
+得意中の得意	とくいちゅうのとくい		0	0	being very good at; strongest point
+北京官話	ペキンかんわ		0	0	Beijing dialect of Standard Chinese (as spoken during the Qing dynasty)
+宗教人類学	しゅうきょうじんるいがく		0	0	anthropology of religion; religious anthropology
+なめ味噌;嘗め味噌	なめみそ		0	0	flavoured miso; miso mixed with meat, vegetables, fish, etc.
+栗ご飯;栗ごはん;栗御飯	くりごはん		0	0	chestnut rice; rice boiled with chestnuts
+謗りを免れない	そしりをまぬがれない	i	0	0	unable to escape criticism; worthy of censure
+北太平洋高気圧	きたたいへいようこうきあつ		0	0	North Pacific high; North Pacific anticyclone
+増量剤	ぞうりょうざい		0	0	filler; extender; bulking agent
+北マケドニア	きたマケドニア		0	0	North Macedonia
+得点王	とくてんおう		0	0	top scorer
+北周	ほくしゅう		0	0	Northern Zhou dynasty (China, 557-581); Northern Chou dynasty
+増粘安定剤	ぞうねんあんていざい		0	0	thickening agent; thickening stabilizer
+気の抜けた	きのぬけた		0	0	insipid; flat; dull; lifeless
+洗	せん		0	0	washing machine (laundry)
+気の良い;気のよい;気の好い	きのよい	i	0	0	good-natured
+増醸酒	ぞうじょうしゅ		0	0	zōjōshu; sake with added distilled alcohol, sweeteners, flavorings, etc.
+気層	きそう		0	0	air layer
+抗拒不能	こうきょふのう		0	0	inability to resist
+フッ素樹脂;弗素樹脂	フッそじゅうし=フッ素樹脂;ふっそじゅし=弗素樹脂		0	0	fluororesin
+北キプロス	きたキプロス		0	0	Northern Cyprus (de facto state)
+気道感染	きどうかんせん		0	0	respiratory tract infection; RTI
+気が乗る	きがのる	5	0	0	to come around to do; to become inclined to do; to get excited about; to take an interest
+７０００;七千;７千;七〇〇〇	ななせん;しちせん		0	0	7000; seven thousand
+北ヨーロッパ	きたヨーロッパ		0	0	Northern Europe
+気違い日和;気違日和	きちがいびより		0	0	fickle weather
+麗ら	うらら		0	1	bright (weather, mood, voice, etc.); clear; fine; beautiful
+アラを探す;粗を探す;あらを探す;荒を探す	アラをさがす=アラを探す;あらをさがす=粗を探す,あらを探す,荒を探す	5	0	0	to find fault (with)
+気配り上手;気くばり上手	きくばりじょうず		0	0	being good at thoughtfulness for others; thoughtful and considerate person
+粗チン;粗ちん	そチン=粗チン;そちん=粗ちん		0	0	small penis
+７人制ラグビー;七人制ラグビー	しちにんせいラグビー		0	0	rugby sevens; seven-a-side rugby
+覗き見る;のぞき見る;覗きみる	のぞきみる	1	0	0	to peek; to peep
+気の知れた	きのしれた		0	0	trusted (friend); close (relationship)
+搗き米;舂き米	つきごめ		0	0	polished rice
+抗菌薬	こうきんやく		0	0	antibacterial drugs; antimicrobial drugs
+暗々のうちに;闇々のうちに;暗暗のうちに;闇闇のうちに	あんあんのうちに		0	0	secretly; covertly; tacitly
+気の毒に思う;気のどくに思う	きのどくにおもう	5	0	0	to feel sorry (for, that); to regret (that); to feel pity; to sympathize
+増備	ぞうび		0	0	adding equipment (esp. rolling stock); increase
+北京五輪	ペキンごりん		0	0	Beijing Olympics (2008)
+茗	めい		0	0	tea (esp. picked late)
+冗談抜きで	じょうだんぬきで		0	0	seriously; no kidding; joking aside; in all seriousness
+北磁極	ほくじきょく		0	0	north magnetic pole
+覗き穴;のぞき穴	のぞきあな		0	0	peephole; spyhole; inspection hole; observation window
+粗;麁;麤	そ		0	0	coarse; rough; crude; raw
+粗収入	そしゅうにゅう		0	0	gross income; gross earnings
+暗号鍵	あんごうかぎ		0	0	cryptographic key; encryption key
+そろばん玉;ソロバン玉;算盤玉	そろばんだま=そろばん玉,算盤玉;ソロバンだま=ソロバン玉		0	0	abacus bead
+北送	ほくそう		0	0	sending to North Korea|sending north
+北回り;北廻り	きたまわり		0	0	northern route
+気象レーダー	きしょうレーダー		0	0	weather radar
+７時;七時	しちじ		3	0	seven o'clock
+紗綾形;さや型	さやがた		0	0	sayagata (pattern of interlocking swastikas)
+気象警報	きしょうけいほう		0	0	weather warning
+暗	あん		0	0	darkness
+気取られる	けどられる	1	0	0	to arouse suspicion; to be suspected
+得をする	とくをする	s	0	0	to benefit; to profit; to gain; to reap rewards
+洗い越し	あらいごし		0	0	ford; low-level crossing
+抗生	こうせい		0	0	antibiosis
+列氏温度	れっしおんど		0	0	Réaumur temperature scale; degrees Réaumur
+列氏	れっし		0	0	Réaumur temperature scale; degrees Réaumur
+気はない;気は無い	きはない	i	0	0	not feeling like doing ...; having no mind to ...; being in no mood for ...; having no intention of ...
+抗がん;抗ガン;抗癌	こうがん=抗がん,抗癌;こうガン=抗ガン		0	0	anticancer
+増枠	ぞうわく		0	0	quota increase; allowance increase; limit increase; increase in one's share
+北マケドニア共和国	きたマケドニアきょうわこく		0	0	Republic of North Macedonia
+栗皮茶	くりかわちゃ		0	0	chestnut brown
+粗留アルコール	そりゅうアルコール		0	0	crude alcohol; roughly distilled alcohol
+宗旨替え;宗旨変え	しゅうしがえ		0	0	conversion (to a different religion, denomination, etc.)|change (of ideology, interest, taste, etc.); switch
+気障ったらしい	きざったらしい;キザったらしい	i	0	1	affected (appearance, attitude); stuck up; pompous; self-loving
+暗号資産	あんごうしさん		0	0	crypto-assets
+暗雲が立ち込める;暗雲が立ちこめる	あんうんがたちこめる	1	0	0	dark clouds gather|threatening signs emerge; trouble is afoot
+気負い込む	きおいこむ	5	0	0	to become excited; to be eager; to rouse oneself; to work oneself up
+北陸道	ほくりくどう		0	0	Hokurikudō; one of the seven districts of ancient Japan|highway running through the Hokuriku region
+気候正義	きこうせいぎ		0	0	climate justice; climate change as an ethical and political issue
+北赤道海流	きたせきどうかいりゅう		0	0	North Equatorial Current

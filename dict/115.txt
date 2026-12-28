@@ -1,0 +1,3286 @@
+そよ風;微風	そよかぜ;びふう=微風		6	0	gentle breeze; soft wind; breath of air; zephyr
+乳切り木	ちぎりき;ちぎりぎ		0	1	weight-chain-pole weapon; flail
+	びくともしない	i	0	0	unperturbed; undaunted; retaining composure|unyielding; not giving an inch
+	ビクビク;びくびく		5	0	being afraid of; being fearful; being timid; being nervous|trembling; shivering
+	びしびし		0	0	stickily; relentlessly
+	びしょびしょ;びちょびちょ;ビショビショ;ビチョビチョ		5	0	soaked; drenched; sopping; soppy|incessantly (raining); drizzling
+	びっしょり		5	0	wet through; drenched
+	びっしり;ビッシリ		5	0	closely (packed, lined up, etc.); tightly; densely|(work) sufficiently
+	びらびら;ビラビラ		0	0	fluttering (esp. of thick or heavy material)|piece of dangling cloth, paper, metal, etc.
+	ビリ;びり		0	0	last (on the list); (at the) bottom; (in) last position; tailender
+	ビリビリ;びりびり		5	0	(tear) to pieces; (rip) apart; (rip) up; (rip) open|with a rattle; with a shudder; trembling|feeling an electric shock
+	びんた;ぴんた		0	0	slap in the face; slap on the cheek
+	ピカピカ;ぴかぴか;ピッカピカ;ぴっかぴか;ビカビカ;びかびか		5	0	with a glitter; with a sparkle|brand new; shiny and new
+	ビーカ;ビーカー		3	0	beaker
+	ビーグル;ヴィーグル		3	0	beagle
+	ビーコン		0	0	beacon
+	ビーズ		3	0	beads
+	ビーチ		5	0	beach
+	ビーチウエア		0	0	beachwear
+	ビーチコート;ビーチ・コート		0	0	beach coat
+	ビーチハウス;ビーチ・ハウス		0	0	beach house
+	ビーチパラソル;ビーチ・パラソル		0	0	beach umbrella; beach parasol
+	ビート		3	0	beet|beat
+	ビートジェネレーション;ビート・ジェネレーション		0	0	beat generation
+	ビートルズ		3	0	Beatles
+	ビーナス;ヴィーナス;ウェヌス		0	0	Venus (Roman goddess)|Venus (planet)
+	ビーバー;ビバ;ビーバ		3	0	beaver|viva
+	ビーフ		3	0	beef
+	ビーファロー		0	0	beefalo
+	ビーフステーキ		0	0	beefsteak
+	ビープ		0	0	beep
+	ビーム		3	0	beam
+	ビームアンテナ;ビーム・アンテナ		0	0	beam antenna
+	ビームライダー;ビーム・ライダー		0	0	beam rider
+ビール券	ビールけん		0	0	beer coupon
+ビール瓶	ビールびん		0	0	beer bottle
+	ビーンボール;ビーン・ボール		0	0	bean ball
+	ビアガーデン;ビヤガーデン		3	0	beer garden
+	ビエンナーレ		3	0	biennale (biennial art exhibition)
+	ビオラ;ヴィオラ;ヴィオーラ		3	0	viola
+	ビガロポリス		0	0	bigalopolis
+	ビキニ		3	0	bikini (swimwear)|Bikini island
+	ビクーニャ;ビキューナ		0	0	vicuña (Vicugna vicugna)
+	ビギナー		3	0	beginner
+	ビクター;ビクタ		3	0	victor
+	ビクトリー;ヴィクトリー		3	0	victory
+	ビクトリア;ヴィクトリア		3	0	Victoria (Seychelles)|Victoria (Australia)
+	ビザ;ビザー;ビーザ		5	0	visa
+	ビショップ		0	0	bishop (chess piece)|bishop
+	ビジー		0	0	busy
+	ビジター;ビズィタ		3	0	visitor
+	ビジターフィー;ビジター・フィー		0	0	visitor fee
+	ビジティングチーム;ビジティング・チーム		0	0	visiting team
+	ビジネス		5	0	business
+	ビジネスアセスメント;ビジネス・アセスメント		0	0	business assessment
+	ビジネスウエア;ビジネス・ウエア		0	0	business wear
+	ビジネスオートメーション;ビジネス・オートメーション		0	0	business automation
+	ビジネスカレッジ;ビジネス・カレッジ		0	0	business college
+	ビジネスガール;ビジネス・ガール		0	0	female office worker
+	ビジネスクラス;ビジネス・クラス		0	0	business class
+	ビジネスゲーム;ビジネス・ゲーム		0	0	business game
+	ビジネスコンサルタント;ビジネス・コンサルタント		0	0	business consultant
+	ビジネスサーベイ;ビジネス・サーベイ		0	0	business survey
+	ビジネススクール;ビジネス・スクール		0	0	business school
+ビジネススクール入学共通試験	ビジネススクールにゅうがくきょうつうしけん		0	0	business school entrance test; GMAT
+	ビジネスパートナー;ビジネス・パートナー		0	0	business partner
+	ビジネスホテル;ビジネス・ホテル		0	0	business hotel; cheap but conveniently located hotel with only basic conveniences, targeted at business travellers
+	ビジネスマン		5	0	businessman
+	ビジネスモデル;ビジネス・モデル		0	0	business model
+	ビジネスライク		3	0	businesslike; professional
+	ビジネスリーダーシップ;ビジネス・リーダーシップ		0	0	business leadership
+	ビジネスローン;ビジネス・ローン		0	0	business loan
+	ビジュアライズ		0	0	visualize; visualise
+	ビジュアライゼーション;ビジュアライゼイション;ヴィジュアライゼイション;ビシュアライゼイション		0	0	visualization; visualisation
+	ビジュアリゼーション		0	0	visualization; visualisation
+	ビジュアル;ヴィジュアル		3	0	visual
+	ビジュアルコミュニケーション;ビジュアル・コミュニケーション		0	0	visual communication
+	ビジュアルディスプレー;ビジュアル・ディスプレー		0	0	visual display
+	ビジュアルデザイン;ビジュアル・デザイン		0	0	visual design
+	ビジュアルフライト;ビジュアル・フライト		0	0	visual flight
+	ビジュアルマーチャンダイジング;ビジュアル・マーチャンダイジング		0	0	visual merchandising
+	ビジュアルランゲージ;ビジュアル・ランゲージ		0	0	visual language
+	ビジョン;ヴィジョン		3	0	vision
+	ビス		3	0	screw|-bis (again, second version)|Bank of International Settlements; BIS
+	ビスク		0	0	bisque
+	ビスケット		5	0	cookie; biscuit
+	ビスコース		0	0	viscose
+	ビスタカー;ビスタ・カー		3	0	vista car; double-decker observation car operated by Kintetsu Railway
+	ビストロ		0	0	bistro
+	ビスムス;ビスマス		0	0	bismuth (Bi)
+	ビタカンフル		0	0	vita camphor
+	ビタミン;ヴィタミン;バイタミン		5	0	vitamin
+ビタミン剤	ビタミンざい		0	0	vitamin pills
+	ビッグ		3	0	big
+	ビッグイベント;ビッグ・イベント		3	0	big event
+	ビッグカード;ビッグ・カード		0	0	big card
+	ビッグサイエンス;ビッグ・サイエンス		0	0	big science
+	ビッグスクリーン;ビッグ・スクリーン		0	0	big screen (TV)
+	ビッグバン;ビッグ・バン;ビックバン		3	0	big bang
+	ビッグバンド;ビッグ・バンド		0	0	big band
+	ビッグビジネス;ビッグ・ビジネス		0	0	big business
+	ビッグベン;ビッグ・ベン		0	0	Big Ben
+	ビット;ビト		3	0	bit
+	ビットネット		0	0	BITNET
+	ビットマップ		0	0	bitmap
+ビット毎	ビットごと		0	1	bit-wise
+ＶＩＰ	ブイアイピー;ビップ;ヴィップ		0	0	very important person; VIP
+	ビデ		0	0	bidet|douche
+	ビデオ;ヴィデオ;ビディオウ;ヴデオ		5	0	video
+	ビデオアート;ビデオ・アート		0	0	video art
+	ビデオエンジニア;ビデオ・エンジニア		0	0	video engineer
+	ビデオカセット		0	0	videocassette
+	ビデオカメラ;ビデオ・カメラ		0	0	video camera; video camcorder
+	ビデオクリップ;ビデオ・クリップ		0	0	video clip
+	ビデオゲーム;ビデオ・ゲーム		0	0	video game
+	ビデオショップ;ビデオ・ショップ		0	0	video shop
+	ビデオジェニック		0	0	videogenic
+	ビデオジャーナリスト;ビデオ・ジャーナリスト		0	0	video journalist
+	ビデオソフト;ビデオ・ソフト		0	0	video compilation; movie
+	ビデオテープ;ヴィデオテープ;ヴデオテープ;ビデオ・テープ;ヴィデオ・テープ;ヴデオ・テープ		5	0	video tape
+	ビデオテープレコーダー;ビデオ・テープ・レコーダー		0	0	video tape recorder
+	ビデオテックス		0	0	videotex
+	ビデオディスク		0	0	videodisc; VD
+	ビデオデッキ;ビデオ・デッキ		0	0	video cassette recorder
+	ビデオホール;ビデオ・ホール		0	0	video hall
+	ビデオマガジン;ビデオ・マガジン		0	0	video magazine
+	ビデオメーター;ビデオ・メーター		0	0	video meter
+	ビデオレコーダー;ビデオ・レコーダー		0	0	Video Cassette (Tape) Recorder; VCR
+	ビデコン;ビジコン		0	0	vidicon
+	ビニール;ビニル;バイナル		5	0	vinyl|vinyl record
+	ビニールハウス;ビニール・ハウス		0	0	plastic greenhouse
+	ビニールペイント;ビニール・ペイント		0	0	vinyl paint
+	ビニロン		0	0	vinylon (vinyl-nylon)
+	ビネガー;ヴィネガー		0	0	vinegar
+	ビハインド		0	0	behind; trailing in points (e.g. in sports)
+	ビバーク		3	0	bivouac
+	ビヒズス		0	0	Lactobacillus bifidus
+	ビビッド;ヴィヴィッド		3	0	vivid
+	ビビリ;びびり		0	0	chatter mark (machine tools)
+	ビフィズス		3	0	Lactobacillus bifidus
+	ビフォアサービス;ビフォーサービス;ビフォア・サービス;ビフォー・サービス		0	0	before-sale service; advice to potential customer
+	ビフテキ		0	0	beefsteak
+	ビブラート;ヴィブラート		0	0	vibrato
+	ビブリオグラフィー		0	0	bibliography
+	ビブリオマニア		0	0	bibliomania
+	ビヘイビア		0	0	behaviour; behavior
+	ビヘイビアリズム		0	0	behaviourism; behaviorism
+	ビヤホール;ビアホール		0	0	beer-hall
+	ビュー;ブュー		3	0	view
+	ビューアー;ビューア;ビューワー;ビューワ;ビュアー;ビュワー;ビュア		0	0	viewer (e.g. for film slides or x-rays)|(image) viewer
+	ビューティー;ビューティ		0	0	beauty
+	ビューティーアドバイザー;ビューティー・アドバイザー		0	0	beauty adviser; beauty advisor
+	ビューティーコーナー;ビューティー・コーナー		0	0	beauty corner
+	ビューティーコンテスト;ビューティー・コンテスト		0	0	beauty contest
+	ビューティーサイクル;ビューティー・サイクル		0	0	beauty cycle
+	ビューティーサロン;ビューティー・サロン		0	0	beauty salon
+	ビューティースポット;ビューティー・スポット		0	0	beauty spot
+	ビューティーパーラー;ビューティー・パーラー		0	0	beauty parlor; beauty parlour
+	ビューティフル		3	0	beautiful
+	ビューポイント;ブューポイント		0	0	viewpoint
+	ビューロー		3	0	bureau
+	ビューロクラシー		0	0	bureaucracy
+	ビューロクラット		0	0	bureaucrat
+	ビュッフェ;バフェ;バフェイ;バッフェイ		3	0	buffet; self-service meal
+	ビラ;ヴィラ		5	0	holiday house; villa
+びらん剤;糜爛剤;ビラン剤	びらんざい=びらん剤,糜爛剤;ビランざい=ビラン剤		0	0	blister agent; vesicant
+	ビリオネア		0	0	billionaire
+	ビリヤード;ビリアード		3	0	billiards; pool; snooker; cue sports
+	ビル		5	0	multi-floor building; multi-storey building|bill
+	ビルダ;ビルダー		0	0	builder
+	ビルディング		3	0	building
+	ビルトイン		3	0	built-in
+	ビルブローカー;ビル・ブローカー		0	0	bill broker
+	ビルボード		3	0	billboard
+	ビルマ		0	0	Burma
+	ビルメンテナンス;ビル・メンテナンス		0	0	building maintenance
+	ビレッジ;ヴィレッジ		3	0	village
+天鵞絨;天鵝絨	びろうど;てんがじゅう;ビロード		0	1	velvet
+	ピロシキ;ビロシキ		0	0	piroshki (Russian pierogi; meat and eggs, etc. baked in bread)
+	ビンゴ		3	0	bingo
+	ヴィンテージ;ビンテージ;ビンテイジ		0	0	vintage
+	ヴィンテージイヤー;ビンテージイヤー;ヴィンテージ・イヤー;ビンテージ・イヤー		0	0	vintage year
+	ビンディング		0	0	foot fastening (ski); binding
+米;米突	メートル		5	1	metre; meter|meter; gauge
+暗唱;暗誦;諳誦	あんしょう;あんじゅ=暗誦,諳誦		0	0	recitation; reciting from memory
+引く;曳く;牽く	ひく	5	5	0	to pull; to tug; to lead (e.g. a horse)|to draw (attention, sympathy, etc.); to attract (e.g. interest)|to draw back (e.g. one's hand); to draw in (one's chin, stomach, etc.); to pull in|to draw (a card, mahjong tile, etc.)|to draw (a line, plan, etc.)
+右	みぎ		7	0	right; right-hand side|afore-mentioned (esp. in vertical Japanese writing); foregoing; forgoing; above
+右から左へ	みぎからひだりへ		0	0	from right to left; in one ear and out the other|nice and quick; with speed and address; without further ado
+右と言えば左;右といえば左	みぎといえばひだり		0	0	always contradicting what other people say
+右縁	うえん		0	0	right margin
+右往左往	うおうさおう		1	0	moving about in confusion; going every which way; going this way and that
+右下	みぎした		3	0	lower right
+右回り	みぎまわり		0	0	clockwise rotation; CW; right-handed rotation
+右岸	うがん		1	0	right bank (of a river)
+右詰め;右づめ	みぎづめ		0	0	right justification; aligning to the right
+右傾	うけい		1	0	leaning to the right|turning rightist; being on the (political) right
+右舷	うげん		1	0	starboard
+右手	みぎて		7	0	right hand|right-hand side; right-hand direction; (on) the right
+右小括弧	みぎしょうかっこ		0	0	closing parenthesis
+右上	みぎうえ		3	0	upper right
+右折	うせつ		4	0	turning to the right; right turn
+右折禁止	うせつきんし		0	0	no right turn
+右足;右脚	みぎあし;うそく=右足		3	0	right foot|right leg
+右大臣	うだいじん		0	0	Minister of the Right (official in Nara and Heian periods)
+右中括弧	みぎちゅうかっこ		0	0	closing brace
+右脳	うのう		0	0	right brain
+右派	うは		5	0	right wing
+右辺	うへん		1	0	right side (of an equation, expression, etc.); RHS|right side (go, chess, othello board)
+右方	うほう		1	0	right side|style of Japanese court music
+右面	うめん		0	0	right side
+右目	みぎめ		0	0	right eye
+右葉	うよう		0	0	right lobe
+右翼	うよく;ウヨク		7	0	right-wing (politics)|extreme right-wing group|right wing (bird, plane, etc.)|right field; right flank; right wing|right fielder
+右翼団体	うよくだんたい		0	0	right-wing organization (clique) (organisation)
+右腕	みぎうで;うわん		5	0	right arm|right-hand man; right hand; right-hand person|right-handed pitcher
+曳火弾	えいかだん		0	0	tracer bullet
+曳光弾	えいこうだん		0	0	tracer bullet; star shell; flare bomb
+曳航;えい航	えいこう		0	0	towing (a ship)
+曳子	ひきこ		0	0	jinrikisha puller
+泳ぐ;游ぐ	およぐ	5	6	0	to swim
+泳法	えいほう		0	0	swimming style
+音を立てる;音をたてる	おとをたてる	1	0	0	to make a sound
+音域	おんいき		1	0	singing range; register
+音韻	おんいん		0	0	vocal sound; phoneme
+音韻学	おんいんがく		0	0	phonetics; phonology
+音価	おんか		0	0	phonetic value|note value; time value
+音階	おんかい		1	0	scale
+音楽	おんがく		7	0	music
+音楽の素質	おんがくのそしつ		0	0	aptitude for music
+音楽会;音樂會	おんがくかい;おんがっかい		0	0	concert; recital
+音楽史	おんがくし		0	0	music history
+音楽大学	おんがくだいがく		0	0	college of music; school of music; music college
+音感	おんかん		0	0	sense of sound; sense of pitch
+音響	おんきょう		7	0	sound; noise; acoustics; reverberation
+音響カプラー;音響カプラ	おんきょうカプラー		0	0	acoustic coupler
+音曲	おんぎょく		1	0	songs with samisen accompaniment; musical performance
+音訓	おんくん		1	0	kanji readings
+音源	おんげん		0	0	sound source; sound generator; tone generator
+音叉;音さ	おんさ		0	0	tuning fork
+音沙汰;音さた	おとさた		0	0	news (from someone); word; contact
+音字	おんじ		0	0	syllabary; phonetic symbol
+音質	おんしつ		4	0	tone quality; sound quality
+音信	おんしん;いんしん		1	0	correspondence; news; letter; tidings
+音声	おんせい;おんじょう		7	0	voice; speech; sound of a voice|sound (e.g. of a TV)
+音声圧縮	おんせいあっしゅく		0	0	voice compression
+音声学	おんせいがく		0	0	phonetics
+音節	おんせつ		1	0	syllable
+音栓	おんせん		0	0	organ stop
+音素	おんそ		0	0	phoneme
+音像	おんぞう		0	0	stereo image (audio)
+音速	おんそく		1	0	speed of sound
+音調	おんちょう		0	0	tune; tone; intonation; melody
+音程	おんてい		1	0	interval; step|pitch; key
+音頭	おんど		4	0	lead (in a cheer, toast, song, etc.); (someone's) lead|folk song and dance performed by a group|leader of a group of wind instruments (in gagaku)
+音読	おんどく		5	0	reading aloud|reading a kanji by its Chinese-derived pronunciation
+音読み	おんよみ		5	0	on reading; on'yomi; Chinese-derived reading of a kanji
+音波	おんぱ		1	0	sound wave
+音盤	おんばん		1	0	phonograph record; gramophone record
+音標文字	おんぴょうもじ		0	0	phonetic symbols
+音符	おんぷ		1	0	musical note; note symbol|phonetic symbol (incl. the kanji and kana-doubling symbols, vowel-lengthening symbol, etc.)|part of a kanji for which the role is primarily to represent the pronunciation (as opposed to the meaning)
+音譜	おんぷ		0	0	music; notes; notation
+音部記号	おんぶきごう		0	0	clef
+音便	おんびん		0	0	euphony; euphonic change
+音名	おんめい		0	0	note name; pitch name; letter notation
+音訳	おんやく		0	0	transliteration|phonetic representation of a foreign word using Chinese characters|reading aloud (for people with impaired vision)
+音容	おんよう		0	0	visage; voice and countenance
+音律	おんりつ		0	0	metre; rhythm; musical temperament
+音量	おんりょう		4	0	volume (sound)
+音力	おんりょく		0	0	strength of the voice
+佳	か		0	0	beautiful; good; excellent
+佳宴	かえん		0	0	congratulatory banquet
+佳客	かきゃく		0	0	good visitor
+佳境	かきょう		1	0	most interesting part (of a story); climax; good part|scenic spot; beautiful place
+佳句	かく		0	0	beautiful passage of literature
+佳景	かけい		0	0	beautiful view
+佳月	かげつ		0	0	good month; bright moon
+佳言;嘉言	かげん		0	0	good words; wise saying
+佳肴;嘉肴	かこう		0	0	delicacy; rare treat; good-eating fish
+佳作	かさく		4	0	good piece of work|honourable mention (honorable)
+佳趣	かしゅ		0	0	good taste; good impression
+佳酒	かしゅ		0	0	good wine; good drink
+佳什	かじゅう		0	0	excellent poem
+佳醸	かじょう		0	0	sweet sake; good wine
+佳人	かじん		0	0	(female) beauty; beautiful woman
+佳人薄命	かじんはくめい		0	0	beauties die young; beauty and luck seldom go together
+佳調	かちょう		0	0	good tune
+佳日;嘉日	かじつ		0	0	auspicious day; good day; lucky day; beautiful day
+佳品	かひん		0	0	choice article; item of excellent quality; masterpiece
+佳賓	かひん		0	0	good guest; interesting guest
+佳味	かみ		0	0	delicious taste
+佳木;嘉木	かぼく		0	0	beautiful trees
+佳容	かよう		0	0	comely face
+佳良	かりょう		0	0	good; favourable; favorable; successful
+佳例	かれい		0	0	good example
+佳麗	かれい		0	0	beauty
+佳話	かわ		0	0	good story; beautiful story; heartwarming story
+嘉賞;佳賞	かしょう		0	0	approval; praise
+霞;翳み;翳	かすみ		7	1	haze (esp. in spring); mist|dimness (of sight)
+霞む;翳む	かすむ	5	5	1	to become misty; to become hazy|to get blurry; to grow dim|to be overshadowed; to be upstaged; to be outshone
+岩屋;石屋;窟	いわや		1	0	cavern; grotto
+吃驚;喫驚	びっくり;ビックリ		3	1	to be surprised; to be amazed; to be frightened; to be astonished|surprise (e.g. surprise party)
+均す;平す	ならす	5	0	1	to make even; to make smooth; to make level; to flatten|to average
+けん玉;剣玉;拳玉	けんだま		0	0	kendama; Japanese bilboquet (cup-and-ball game)
+拳	こぶし		4	0	fist
+拳骨	げんこつ		5	1	(clenched) fist; knuckles
+拳銃	けんじゅう		4	0	pistol; handgun; revolver
+拳闘	けんとう		0	0	boxing
+拳法	けんぽう		1	0	Chinese martial arts; kung fu; wushu; quanfa|kenpō (martial arts); kempo
+歳未満;才未満	さいみまん		0	0	under ... years of age; less than ... years old
+歳;才	さい		5	0	-years-old
+歳月	さいげつ;としつき		6	0	time; years
+歳出	さいしゅつ		5	0	annual expenditure
+歳入	さいにゅう		5	0	annual revenue (government); annual income (government); budget receipts
+歳入歳出	さいにゅうさいしゅつ		0	0	annual income and expenditure
+歳費	さいひ		1	0	annual expenditure
+歳暮	せいぼ		6	0	year-end gift|end of the year; year end
+歳末	さいまつ		6	0	year end
+思い焦がれる;想い焦がれる;思いこがれる;想いこがれる;思い焦れる;想い焦れる	おもいこがれる	1	0	0	to pine for
+思い入れ;思いいれ;想い入れ;思入れ;想入れ	おもいいれ		0	0	emotional attachment|attitude (expressing emotion); meditative pose (e.g. an actor); posing for effect
+至って	いたって		5	0	very much; exceedingly; extremely
+至らない	いたらない	i	0	0	imperfect; incompetent; inadequate; careless
+至る;到る	いたる	5	6	0	to arrive at (e.g. a decision); to reach (a stage); to attain|to lead to (a place); to get to|in the extreme case of
+至る所;至るところ;いたる所;至る処;到る所;到るところ;到る処;いたる処	いたるところ		6	1	everywhere; all over; throughout
+至れり尽くせり;至れり尽せり;至れりつくせり	いたれりつくせり		0	0	perfect; complete; thorough; leaving nothing to be desired
+至急	しきゅう		6	0	urgent; pressing; immediate; prompt|urgently; promptly; at once; right away
+至急便	しきゅうびん		0	0	express mail
+至極	しごく		1	0	very; extremely; exceedingly; quite|top; highest; best
+至言	しげん		0	0	wise saying
+至高	しこう		0	0	supreme; supremacy
+至上	しじょう		5	0	supremacy
+至東京	いたるとうきょう		0	0	leading to Tokyo
+至難	しなん		4	0	most difficult; next to impossible
+至福	しふく		4	0	beatitude; supreme bliss
+至宝	しほう		1	0	greatest treasure; most valuable asset; pride (of)
+雌牛;牝牛	めうし;びんぎゅう=牝牛;めうじ;うなめ=牝牛;おなめ=牝牛		0	0	cow; heifer
+雌ねじ;雌螺子;女ねじ;雌捻子	めねじ		0	1	female screw; nut
+就く;即く	つく	5	5	0	to take (seat, position, course, office, etc.); to assume; to be hired; to be employed|to ascend (the throne); to accede|to start (on a journey); to commence; to depart|to study (under teacher); to be an apprentice
+就ける;即ける	つける	1	0	0	to install (a king, emperor, etc.)|to appoint (to a post); to promote|to assign (to study under)
+述べる;宣べる;陳べる	のべる	1	6	0	to state; to express; to mention
+醇風美俗;淳風美俗	じゅんぷうびぞく		0	0	good morals and manners; genial manners and laudable customs; pristine way of life
+女	おんな;おみな;おうな;うみな;おな		7	0	female; woman; female sex|female lover; girlfriend; mistress; (someone's) woman
+女	じょ		0	0	woman; girl; daughter|Chinese "Girl" constellation (one of the 28 mansions)
+女だてらに	おんなだてらに		0	0	despite being a woman; woman as she is; (in a way that is) unbecoming to a woman; (in a way that is) uncharacteristic of a woman
+女の子;女のコ;女の児	おんなのこ=女の子,女の児;おんなのコ=女のコ		7	0	girl; daughter; baby girl|young woman
+女の人	おんなのひと		3	0	woman
+女らしい	おんならしい	i	6	0	womanly; ladylike; feminine
+女医	じょい		1	0	woman doctor
+女一般	おんないっぱん		0	0	women in general
+女王	じょおう;じょうおう;にょおう		7	0	queen|female champion
+女王らしい	じょおうらしい	i	0	0	queen-like
+女王陛下	じょおうへいか		0	0	Her Majesty the Queen
+女学生	じょがくせい		1	0	schoolgirl; female student
+女狂い	おんなぐるい		0	0	infatuation (with a woman); obsessing (over a woman); losing one's head (over a woman)
+女権	じょけん		0	0	women's rights
+女権運動	じょけんうんどう		0	0	women's rights movement
+女権拡張	じょけんかくちょう		0	0	extension of women's rights
+女権拡張論者	じょけんかくちょうろんしゃ		0	0	feminist
+女好き	おんなずき		0	0	fondness for women; woman admirer; lustful man|being attractive to women; being a lady-killer
+女三人寄れば姦しい;女三人寄ればかしましい;女三人よればかしましい	おんなさんにんよればかしましい		0	0	three women make a market; many women many words; three women gathering creates a racket
+女史	じょし		5	0	Ms; Miss; Madame|highbrow (woman); cerebral
+女子	じょし;おなご;おみなご		7	0	woman; girl
+女子高	じょしこう		3	0	girls' high school
+女子高生	じょしこうせい		3	0	female high-school student
+女子大	じょしだい		5	0	women's college; women's university
+女児	じょじ		5	0	baby girl; primary schoolgirl
+女囚	じょしゅう		0	0	female prisoner; female convict
+女将	おかみ;じょしょう;にょしょう		1	0	proprietress (of a traditional Japanese inn or restaurant); landlady; hostess; mistress
+女神;陰神;妻神	めがみ;じょしん=女神;おんながみ=女神;いんしん=陰神		4	0	goddess; female deity
+女親	おんなおや		0	0	mother; female parent
+女人	にょにん;じょじん		1	0	woman
+女たらし;女誑し;女垂らし;女垂し	おんなたらし		0	0	womanizer; Lothario; Don Juan; philanderer
+女性	じょせい;にょしょう		7	0	woman; female|feminine gender
+女性一般	じょせいいっぱん		0	0	women in general
+女性器	じょせいき		0	0	female genitalia
+女性差別	じょせいさべつ		0	0	discrimination against women; sexism
+女性像	じょせいぞう		0	0	female image
+女性美	じょせいび		0	0	feminine beauty
+女性用	じょせいよう		0	0	for use by women
+女生	じょせい		0	0	schoolgirl
+女声	じょせい		1	0	female voice
+女装	じょそう		1	0	female clothing; wearing female clothing; cross dressing (for a man)
+女尊	じょそん		0	0	respect for women
+女体	にょたい;じょたい		1	0	woman's body
+女中	じょちゅう		1	0	maid; female servant|hostess (in a ryokan); waitress (in a traditional restaurant)
+女帝	じょてい		1	0	empress
+女湯	おんなゆ		0	0	women's bath; women's section in a public bath
+女難	じょなん		0	0	trouble with women
+女便所	おんなべんじょ		0	0	women's toilet
+女房	にょうぼう;にょうぼ;にゅうぼう		7	0	wife (esp. one's own wife)|court lady; female court attache; woman who served at the imperial palace
+女優	じょゆう		7	0	actress
+女流	じょりゅう		5	0	woman (writer, artist, aviator, etc.)
+女郎;女臈	じょろう;じょろ=女郎;じょうろ=女郎		1	0	prostitute (esp. Edo period)
+女郎花	おみなえし;オミナエシ		0	1	golden lace (Patrinia scabiosifolia); scabious patrinia; yellow patrinia
+裳裾	もすそ		0	0	cuff (of pants); hem (of skirt); train (of dress); foot (of mountain)
+詳しい;精しい;委しい	くわしい	i	7	0	detailed; full; minute|knowing very well; knowledgeable (about); well-acquainted (with); well-informed (about)
+詳しく	くわしく		0	0	in detail; fully; minutely; at length
+詳解	しょうかい		0	0	detailed explanation
+詳細	しょうさい		7	0	details; particulars; specifics|detailed; specific; minute|close-up view (of a digitally displayed map); zoomed-in view
+詳細情報	しょうさいじょうほう		0	0	detailed information
+詳述	しょうじゅつ		1	0	detailed explanation
+詳説	しょうせつ		0	0	detailed explanation
+詳報	しょうほう		4	0	detailed report; full report; details; particulars
+畳	じょう		4	0	tatami mat (esp. as a measure of room size, either 1.82 sqm or 1.54 sqm)
+畳;疊	たたみ		7	0	tatami mat; Japanese straw floor coverings
+畳み掛ける;畳みかける	たたみかける	1	0	1	to press for an answer; to shower questions on someone
+畳み込む	たたみこむ	5	0	0	to fold in; to bear deep in mind; to follow up
+畳む	たたむ	5	5	1	to fold (clothes, umbrella)|to close (a shop, business)|to vacate
+畳屋	たたみや		0	0	matmaker; mat dealer
+畳語	じょうご		0	0	syllable repetition (indicating plurals)
+畳字	じょうじ		0	0	iteration mark (used to represent repetition of the previous character)
+畳針	たたみばり		0	0	tatami needle
+畳替え	たたみがえ		0	0	renewing mats; refacing mats
+畳表	たたみおもて		0	0	facing of a tatami mat
+図;圖	ず		7	0	drawing; picture; diagram; figure|sight; scene
+図らずも;謀らずも	はからずも		0	0	unexpectedly
+図案	ずあん		1	0	design; sketch
+図画	ずが;とが		1	0	drawing; painting; picture
+図解;圖解	ずかい		4	0	schematic; schema; illustration; explanatory diagram
+図鑑	ずかん		4	0	pictorial book; picture book; illustrated reference book; identification manual
+図形	ずけい		6	0	figure; shape; graphic
+図示	ずし		5	0	showing by a diagram; illustrating; representing graphically
+図式	ずしき		4	0	diagram; graph; schema
+図書	としょ;ずしょ		7	0	books
+図書館	としょかん;ずしょかん		7	0	library
+図書館員	としょかんいん		0	0	library clerk; librarian
+図書室	としょしつ		5	0	library (usu. single-room); small library
+図星に当たる	ずぼしにあたる	5	0	0	to hit the bull's-eye
+図星を指す	ずぼしをさす	5	0	0	to hit the nail on the head; to guess exactly right
+図太い	ずぶとい	i	0	0	bold; shameless; cheeky; brash
+図版	ずはん		4	0	plate; illustration; figure
+図表	ずひょう		6	0	chart; diagram; graph; figure
+図柄	ずがら		4	0	design; pattern
+図法	ずほう		0	0	drawing; draftsmanship; draughtsmanship; projection
+図面	ずめん		4	0	drawing; diagram; plans; blueprint
+石	いし		5	0	stone|jewel; precious stone|flint (in a lighter)|stone (in go)|stone (in the bladder, kidney etc.); calculus
+石;斛	こく		5	0	koku; traditional unit of volume, approx. 180.4 litres|measure of a Japanese-style boat's loading capacity (approx. 278.26 liters)
+石臼;石うす	いしうす		0	0	stone mortar; millstone; quern
+石英	せきえい		1	0	quartz
+石化	せきか;せっか		0	0	petrifaction; petrification; mineralization; mineralisation
+石火	せっか		0	0	flint fire; flash
+石灰	せっかい;いしばい		4	0	lime; quicklime; caustic lime
+石垣;石崖	いしがき;いしがけ=石崖		4	0	stone wall
+石棺	せっかん;せきかん		1	0	sarcophagus; stone coffin
+石器時代	せっきじだい		1	0	Stone Age
+石亀;水亀	いしがめ;イシガメ		0	1	any turtle of the genus Mauremys (esp. the Japanese pond turtle, Mauremys japonica)
+石橋	いしばし;せっきょう		5	0	stone bridge
+石鹸;石けん;石鹼	せっけん		6	0	soap
+石鹸水	せっけんすい		0	0	soapy water
+石工	いしく;せっこう		0	0	mason; stonemason
+石膏;石こう	せっこう		0	0	plaster; gypsum; calcium sulphate (sulfate)
+石持;石首魚	いしもち;イシモチ		0	1	silver white croaker (Pennahia argentata); silver croaker; white croaker|Nibe croaker (Nibea mitsukurii)|vertical-striped cardinalfish (Apogon lineatus); Indian perch; coral fish
+石室	せきしつ;いしむろ		4	0	stone hut; rock chamber|tomb; stone burial chamber
+石蹴り;石けり	いしけり		0	0	form of hopscotch in which the player kicks a stone through the course
+石畳;石だたみ;甃;石畳み	いしだたみ		1	0	stone paving; cobble paving; sett; flagstone|stone steps|check (pattern)|pavé; rectangular dessert (usu. made from chocolate or several layers of sponge cake)
+石切り	いしきり		0	0	quarrying (stone); quarryman|stonecutting; stonemasonry; stonecutter; stonemason
+石川県	いしかわけん		0	0	Ishikawa prefecture (Hokuriku area)
+石炭	せきたん;いしずみ		7	0	coal
+石炭酸	せきたんさん		0	0	phenol; carbolic acid
+石段	いしだん		1	0	(flight of) stone steps; stone stairway
+石庭	せきてい		0	0	rock garden
+石灯篭;石灯籠;石燈篭;石燈籠	いしどうろう;いしとうろう		0	0	stone lantern
+石頭	いしあたま		5	0	obstinate person; stubbornness; pigheadedness|hard head (like a rock)
+石斑魚;鯎	うぐい;ウグイ		0	1	Japanese dace (Tribolodon hakonensis)
+石版画	せきばんが		0	0	lithograph
+石碑	せきひ		1	0	stone monument
+石部金吉	いしべきんきち		0	0	man of incorruptible character
+石仏	せきぶつ;いしぼとけ		1	0	stone Buddhist image|unemotional person; taciturn person
+石塀	いしべい		0	0	stone wall
+石木	いしき		0	0	stone tree
+石油	せきゆ		7	0	oil; petroleum|kerosene; paraffin
+石筍	せきじゅん		0	0	stalagmite
+石蓴	あおさ;アオサ		0	1	sea lettuce (Ulva spp.)
+潜む;潛む;濳む	ひそむ	5	6	0	to lurk; to be hidden; to be concealed; to lie dormant
+潜める;濳める	ひそめる	1	0	0	to hide; to conceal|to lower volume (of a sound or one's voice) so as not to be heard|to become quiet and inconspicuous
+想	そう		1	0	conception; idea; thought|samjna (perception)
+想起	そうき		1	0	remembering; recollection; recall; retrieval|to remember; to recall; to recollect; to call to mind
+想像	そうぞう		7	0	imagination; guess
+想像しにくい;想像し難い	そうぞうしにくい	i	0	0	hard to imagine
+想定	そうてい		6	0	hypothesis; supposition; assumption
+蛻;蛻け;藻抜け;裳脱け	もぬけ		0	1	shed skin (of a snake, insect, etc.); ecdysis
+即する;則する	そくする	s	4	0	to conform to; to agree with; to be adapted to; to be based on
+即ち;則ち;乃ち;輒	すなわち		6	1	that is; namely; i.e.
+即位	そくい		4	0	accession to the throne; enthronement
+即応	そくおう		1	0	compliance; conformance; adaptation|(immediate) response; (rapid) reaction
+即興	そっきょう		4	0	improvisation|improvised; impromptu; extempore; ad-lib
+即興曲	そっきょうきょく		0	0	impromptu
+即金	そっきん		0	0	spot cash; cash payment; immediate payment (in cash); cash down
+即効;即功	そっこう		4	0	immediate effect; instant effect
+即刻	そっこく		4	0	immediately; at once; instantly
+即座	そくざ		6	0	immediate; right there on the spot; impromptu; instant
+即座に	そくざに		3	0	immediately; right away; on the spot
+即死	そくし		6	0	instant death
+即時	そくじ		5	0	prompt; immediate; in real time
+即時性	そくじせい		0	0	promptness; timeliness
+即時停戦	そくじていせん		0	0	immediate cease-fire
+即席	そくせき		6	0	extempore; impromptu; improvised; ad-lib
+即断	そくだん		1	0	prompt decision; snap judgement; snap judgment
+即値	そくち		0	0	immediate
+即答	そくとう		1	0	immediate reply
+即日	そくじつ		5	0	(on) the same day
+即日出荷	そくじつしゅっか		0	0	same day shipping
+即売	そくばい		4	0	sale on the spot
+即物的	そくぶつてき		1	0	practical; matter-of-fact; realistic; utilitarian
+鋳型	いがた		1	0	mold; mould; template
+鋳工	ちゅうこう		0	0	metal caster
+鋳造	ちゅうぞう		1	0	casting; founding; minting
+鋳鉄	ちゅうてつ		0	0	cast iron
+鋳物	いもの		1	0	casting; cast-metal object
+跳ね;撥ね	はね		1	0	(a) jump|splashes (usu. of mud)|upward turn at the bottom (e.g. of a vertical stroke of a kanji or of a hairdo)|close (e.g. of a theatrical performance); breakup
+跳ねる	はねる	1	6	0	to jump; to leap; to prance; to spring up|to break up; to close; to come to an end|to hit (e.g. to have a car hit something or someone)
+跳ね回る;はね回る	はねまわる	5	0	0	to jump about
+跳ね掛ける;跳ねかける	はねかける	1	0	0	to splash; to blame on
+跳ね起きる	はねおきる	1	0	0	to jump up; to spring up
+跳ね除ける;はね除ける;撥ね退ける;跳ねのける;撥ね除ける;はね退ける;撥ねのける	はねのける	1	0	1	to push aside; to brush or thrust aside; to remove; to get rid of
+跳ね返す;はね返す;撥ね返す	はねかえす	5	0	0	to reject; to repulse; to repel|to bounce back; to counterattack; to strike back
+跳ね返る;はね返る	はねかえる	5	1	0	to rebound; to recoil; to spring back up; to bounce back|to splash|to have a repercussion; to have a reciprocal effect
+跳び上がる;飛び上がる;跳上がる;飛上がる	とびあがる	5	6	0	to spring; to jump up; to fly up; to skip
+飛ぶ;跳ぶ;翔ぶ	とぶ	5	6	0	to fly; to soar|to jump; to leap; to spring; to bound|to spatter; to scatter; to splash; to fly (e.g. of sparks)|to hurry; to rush|to flee; to run off; to escape
+跳躍	ちょうやく		6	0	jump; leap; skip; bound
+跳梁跋扈	ちょうりょうばっこ		0	0	being rampant; domination
+珍糞漢;珍紛漢;陳奮翰	ちんぷんかん;ちんぶんかん		0	1	babble; gibberish; gobbledygook; gobbledegook
+陳謝	ちんしゃ		4	0	apology
+陳述	ちんじゅつ		5	0	statement; declaration
+陳情	ちんじょう		5	0	petition; appeal
+陳腐	ちんぷ		6	0	stale; hackneyed; cliched
+陳列	ちんれつ		6	0	exhibition; display; putting on show
+豆;荳;菽	まめ;マメ		5	0	legume (esp. edible legumes or their seeds, such as beans, peas, pulses, etc.); beans; peas|soya bean (Glycine max); soybean; soy|female genitalia (esp. the clitoris)|kidney|miniature; tiny
+奈良時代;平城時代;寧楽時代	ならじだい		0	0	Nara period (710-794 CE)
+肉刺;荳	まめ;マメ		0	1	blister; corn
+乳	ちち;ち		7	0	milk|breast|loop|decorative bump (on a hanging bell)
+乳液	にゅうえき		1	0	latex (milky fluid found in plants)|milky lotion (cosmetic); body milk
+乳化	にゅうか		0	0	emulsification
+乳化剤	にゅうかざい		0	0	emulsifier
+乳菓	にゅうか		0	0	milk-based candy; sweet made with milk
+乳がん;乳癌	にゅうがん		0	0	breast cancer
+乳業	にゅうぎょう		1	0	dairy industry
+乳繰り合う;乳くり合う	ちちくりあう	5	0	0	to have a secret affair; to meet secretly (for two persons); to flirt with one another
+乳繰る	ちちくる	5	0	0	to have a secret affair; to meet secretly (for two persons); to flirt with one another
+乳兄弟	ちきょうだい		0	0	foster sibling; foster brother; foster sister
+乳香	にゅうこう		0	0	frankincense; olibanum
+乳剤	にゅうざい		0	0	emulsion
+乳搾り;乳しぼり;乳窄	ちちしぼり		0	0	milking|milker; milkmaid
+乳酸	にゅうさん		1	0	lactic acid
+乳酸菌	にゅうさんきん		1	0	lactic-acid bacilli
+乳脂肪	にゅうしぼう		0	0	butterfat
+乳歯	にゅうし		0	0	baby tooth; milk tooth; first set of teeth
+乳児	にゅうじ		6	0	infant (below 1 year old); suckling baby
+乳児脚気	にゅうじかっけ		0	0	infantile beriberi
+乳児死亡率	にゅうじしぼうりつ		0	0	infant mortality
+乳臭	にゅうしゅう		0	0	boyishness; inexperience
+乳臭い	ちちくさい	i	0	0	green; wet behind the ears; immature; smelling of milk
+乳臭児	にゅうしゅうじ		0	0	greenhorn; fledgling
+乳汁	にゅうじゅう;ちしる;ちちしる		0	0	milk (of a mammal)|latex (milky fluid found in plants)
+乳状	にゅうじょう		0	0	milky; emulsified
+乳状液	にゅうじょうえき		0	0	milky juice; latex
+乳色	にゅうしょく;ちちいろ		0	0	milk white; opaque white
+乳清	にゅうせい		0	0	whey
+乳製品	にゅうせいひん		4	0	dairy products
+乳石英	にゅうせきえい		0	0	milky quartz
+乳腺	にゅうせん		0	0	mammary gland
+乳濁	にゅうだく		0	0	emulsion
+乳濁液	にゅうだくえき		0	0	emulsion
+乳糖	にゅうとう		0	0	lactose; milk sugar
+乳頭	にゅうとう		1	0	(mammary) nipple; teat
+乳白	にゅうはく		0	0	milky white; lactescent
+乳白色	にゅうはくしょく		0	0	milk-white; milky
+乳母車;うば車	うばぐるま		1	0	baby carriage; perambulator; pram
+乳棒	にゅうぼう		0	0	pestle
+乳幼児	にゅうようじ		4	0	infants; babies and very young children
+乳様突起	にゅうようとっき		0	0	mastoid
+乳用牛	にゅうようぎゅう		0	0	milk cow; dairy cattle
+乳酪	にゅうらく		0	0	dairy products (esp. butter)
+年;歳	とし		7	0	year|age; years|past one's prime; old age
+年の市;歳の市	としのいち		0	0	year-end fair; year-end market
+年の瀬;歳の瀬	としのせ		1	0	the year end; end of the year; last days of the year
+年をとる;歳をとる;年を取る;歳を取る	としをとる	5	3	0	to grow old; to age
+年取る;年とる;歳とる;歳取る	としとる	5	0	0	to grow old; to age
+俳画	はいが		0	0	briefly drawn picture; haiku picture
+俳句	はいく		7	0	haiku; 17-mora poem, usu. in 3 lines of 5, 7 and 5 morae
+俳号	はいごう		0	0	pseudonym of a haiku poet
+俳人	はいじん		5	0	haiku poet
+俳聖	はいせい		0	0	famous haiku poet; the poet Basho
+俳壇	はいだん		1	0	the world of the haiku
+俳文	はいぶん		0	0	prose with a poetic haiku flavor (flavour)
+俳味	はいみ		0	0	subdued taste; refined taste; haiku (poetic) flavor (flavour)
+俳優	はいゆう		7	0	actor; actress; player; performer
+俳友	はいゆう		0	0	(haiku) poetry pals
+俳諧;誹諧	はいかい		1	0	haikai; collective name for haiku, haibun, haiga, senryū, etc.|humorous or vulgar renga poetry
+俳諧師	はいかいし		0	0	writer of haikai poems
+梅;楳	うめ;むめ;ウメ		7	0	Japanese apricot (Prunus mume); Japanese plum; ume; Chinese plum|lowest (of a three-tier ranking system)
+白衣	はくい;びゃくえ;びゃくい;はくえ;しろきぬ;しろぎぬ		6	0	white clothes; white robe|white gown (worn by doctors, chemists, etc.)|commoner without rank (in ancient China)|layperson
+白衣明妃	びゃくえみょうひ		0	0	Pandara
+白狐	しろぎつね;びゃっこ		0	0	albino fox; white (spiritual) fox
+白夜	びゃくや;はくや		1	0	night under the midnight sun; white night (at extreme latitudes); night during which the sun doesn't set
+飛び越える;跳び越える	とびこえる	1	1	0	to jump over; to clear; to walk over (someone)
+飛び越す;跳び越す;飛越す;跳越す	とびこす	5	1	0	to leap over
+飛び回る;飛びまわる;跳び回る;跳びまわる;飛回る;跳回る	とびまわる	5	1	0	to fly about; to skip about; to bustle about
+飛び掛かる;飛びかかる;跳び掛かる;跳びかかる	とびかかる	5	0	0	to spring at; to leap upon; to swoop down on; to throw oneself upon (e.g. an enemy)
+飛び出す;飛びだす;飛出す;跳び出す;跳びだす	とびだす	5	7	0	to jump out; to rush out; to fly out|to appear (suddenly)|to protrude; to project|to butt in|to run away (e.g. from home); to break away; to cut ties with (e.g. workplace)
+飛び出る;とび出る;跳び出る	とびでる	1	1	0	to project; to protrude; to pop out (e.g. eyes)|to jump out; to rush out
+飛び乗る;跳び乗る	とびのる	5	1	0	to jump upon (a moving object)
+飛び退く;飛びのく;跳び退く;跳びのく	とびのく	5	0	0	to jump (out of the way); to jump back; to jump aside
+飛び跳ねる;跳びはねる;飛びはねる;跳び跳ねる;飛跳ねる	とびはねる	1	0	0	to jump up and down; to hop
+飛びつく;飛び付く;跳びつく;跳び付く;飛付く;跳付く	とびつく	5	0	0	to jump at; to be attracted by
+備後表	びんごおもて		0	0	high quality tatami covering made with soft rush from Hiroshima Prefecture
+備考	びこう		5	0	note (for reference); remarks; N.B.
+備荒	びこう		0	0	provision for famine
+備荒食	びこうしょく		0	0	emergency food
+備荒貯蓄	びこうちょちく		0	0	famine-relief fund
+備蓄	びちく		5	0	stockpile; reserves; storing; stocking up
+備蓄米	びちくまい		0	0	stockpile rice (kept by the government to use as emergency provisions); reserved rice
+備品	びひん		1	0	fixtures; furnishings; equipment
+備砲	びほう		0	0	armament
+備忘	びぼう		0	0	reminder
+備忘録	びぼうろく		0	0	notebook; memorandum; commonplace book
+尾行	びこう		1	0	shadow; tail; following
+尾状	びじょう		0	0	tail; caudal
+尾状花	びじょうか		0	0	catkin
+尾部	びぶ		0	0	tail; caudal
+尾翼	びよく		1	0	tail (of an aircraft); empennage; tail assembly
+微意	びい		0	0	small token (of gratitude); my (humble) feelings
+微温	びおん		0	0	lukewarmness; tepidity
+微系数	びけいすう		0	0	differential coefficient
+微光	びこう		0	0	faint light
+微行	びこう		0	0	traveling incognito; travelling incognito
+微細	びさい		4	0	minute; micro; detailed; delicate
+微罪	びざい		0	0	minor offense; minor offence; misdemeanor; misdemeanour
+微視的	びしてき		0	0	microscopic
+微弱	びじゃく		1	0	feeble; faint; weak
+微小	びしょう		4	0	microscopic
+微少	びしょう		0	0	infinitesimal
+微笑	びしょう		6	0	smile
+微震	びしん		4	0	slight earthquake
+微塵	みじん;びじん		3	0	particle; atom; little piece|not at all; not the slightest
+微生物	びせいぶつ		4	0	microbe; germ
+微生物学	びせいぶつがく		0	0	microbiology
+微衷	びちゅう		0	0	one's innermost thoughts (feelings)
+微調整	びちょうせい		0	0	minute adjustment; fine tuning
+微熱	びねつ		1	0	slight fever
+微分	びぶん		0	0	differentiation|differential; derivative
+微分断面積	びぶんだんめんせき		0	0	differential cross-section
+微分方程式	びぶんほうていしき		0	0	differential equation
+微妙	びみょう;ビミョー		7	0	subtle; delicate; fine|difficult; complex; tricky; delicate (situation, position, etc.)|doubtful; questionable; dicey|not great; iffy
+微粒子	びりゅうし		1	0	corpuscle; minute particle; particulate
+微量	びりょう		4	0	minuscule amount; extremely small quantity
+微力	びりょく		1	0	little power; little influence|(one's) poor ability; limited ability; what little one can do
+微禄	びろく		0	0	small stipend
+微賤;微賎	びせん		0	0	low rank; humble station; obscurity
+枇杷	びわ;ビワ		0	1	loquat (Eriobotrya japonica); Japanese medlar
+琵琶	びわ		5	0	biwa (Japanese lute)
+琵琶行	びわこう		0	0	biwa song
+眉宇	びう		0	0	brow; brows
+眉雪	びせつ		0	0	snow-white eyebrows
+眉目	びもく		0	0	face; looks; features
+美	び		7	0	beauty
+美化	びか		6	0	beautification; glorification
+美学	びがく		4	0	esthetics; aesthetics
+美観	びかん		1	0	fine view; beautiful sight
+美港	びこう		0	0	beautiful port
+美辞麗句	びじれいく		1	0	flowery words; rhetorical flourishes
+美醜	びしゅう		0	0	beauty or ugliness|personal appearance; looks
+美術	びじゅつ		7	0	art; fine arts
+美術学校	びじゅつがっこう		0	0	art school
+美術館	びじゅつかん		7	0	art gallery; art museum
+美術大学	びじゅつだいがく		0	0	college of the arts; university of the arts; art university
+美術品	びじゅつひん		0	0	work of art
+美女	びじょ		6	0	beautiful woman
+美少女	びしょうじょ		0	0	beautiful girl
+美少年	びしょうねん		1	0	handsome youth (male); pretty boy
+美粧院	びしょういん		0	0	beauty shop
+美人	びじん		7	0	beautiful woman
+美大	びだい		0	0	college of the arts; university of the arts; art university
+美男	びなん;びだん		1	0	handsome man
+美的	びてき		1	0	esthetic; aesthetic
+美的嫌悪	びてきけんお		0	0	aesthetic aversion
+美点	びてん		1	0	virtue; charm; merit; good point
+美徳	びとく		1	0	virtue
+美姫	びき		0	0	beautiful maiden; beauty
+美風	びふう		0	0	beautiful custom; fine custom; good custom
+美貌	びぼう		4	0	beautiful face; good looks; beauty
+美味	びみ		1	0	good flavor; good flavour; delicacy; dainty
+美名	びめい		1	0	good name; high reputation
+美容	びよう		7	0	beauty; good figure; (beautiful) appearance; (beautiful) features|beautification; beauty treatment; beauty culture; cosmetics
+美容院	びよういん		6	0	beauty parlour; beauty parlor; beauty salon; hairdressing salon
+美容師	びようし		4	0	beautician; cosmetician; hairdresser; hair stylist
+美容整形	びようせいけい		0	0	cosmetic surgery
+美容体操	びようたいそう		0	0	calisthenics; callisthenics
+鼻炎	びえん		1	0	rhinitis; coryza; nasal inflammation
+鼻音	びおん		0	0	nasal voice|nasal stop; nasal occlusive; nasal
+鼻下	びか		0	0	upper-lip|subnasal
+鼻下長	びかちょう		0	0	amorous man; henpecked husband
+鼻呼吸	はなこきゅう;びこきゅう		0	0	nasal respiration; breathing through one's nose
+鼻口	びこう		0	0	nose and mouth; muzzle (e.g. of a dog)|nostril; nostrils; naris; nares
+鼻孔	びこう		0	0	nostril; nostrils; naris; nares
+鼻骨	びこつ		0	0	nasal bone
+鼻根	びこん		0	0	root of the nose|nose; sense of smell
+鼻疾	びしつ		0	0	diseases of the nose
+鼻出血	びしゅっけつ		0	0	nosebleed
+鼻祖	びそ		0	0	founder; originator; introducer
+鼻濁音	びだくおん		0	0	nasal sound
+鼻端	びたん		0	0	nose tip
+鼻内	びない		0	0	in the nose
+鼻梁	びりょう		0	0	bridge of the nose
+謬見	びゅうけん		0	0	fallacy
+謬説	びゅうせつ		0	0	fallacy; fallacious argument
+謬論	びゅうろん		0	0	fallacy; mistaken opinion
+描画	びょうが		0	0	drawing; painting
+描写	びょうしゃ		6	0	depiction; description; portrayal
+描出	びょうしゅつ		0	0	description; rendition
+病院	びょういん		7	0	hospital; clinic; doctor's office; doctor's surgery
+病気	びょうき		7	0	illness (usu. excluding minor ailments, e.g. colds); disease; sickness|weirdness; bad habit; bad behaviour; craziness
+病気の流行	びょうきのりゅうこう		0	0	epidemic
+病菌	びょうきん		0	0	pathogenic bacteria; germ; pathogen
+病苦	びょうく		1	0	pain of sickness
+病原;病源	びょうげん		1	0	origin of an illness; cause of a disease; pathogenesis; etiology
+病原菌;病源菌	びょうげんきん		1	0	pathogenic bacteria; germ; pathogen
+病後	びょうご		1	0	convalescence
+病死	びょうし		6	0	death from disease; death from illness
+病室	びょうしつ		6	0	sickroom; hospital room
+病弱	びょうじゃく		6	0	weak (constitution); sickly; feeble; in poor health
+病床;病牀	びょうしょう		4	0	sickbed; (hospital) bed
+病症	びょうしょう		0	0	nature of a disease
+病状	びょうじょう		7	0	patient's condition; pathology
+病人	びょうにん		6	0	sick person; patient; invalid
+病巣	びょうそう		1	0	focus; nidus; lesion
+病徴	びょうちょう		0	0	symptom
+病的	びょうてき		1	0	pathological; morbid; unhealthy; diseased
+病棟	びょうとう		5	0	(hospital) ward
+病名	びょうめい		4	0	name of a disease
+病理学	びょうりがく		0	0	pathology
+秒	びょう		6	0	second (unit of time)|arc second
+秒針	びょうしん		0	0	second hand (of clock)
+秒速	びょうそく		4	0	per second
+秒読み	びょうよみ		6	0	countdown
+貧乏;貧之	びんぼう		6	0	poverty-stricken; destitute; poor; penurious
+貧乏所帯	びんぼうじょたい		0	0	poor household
+貧乏神	びんぼうがみ		0	0	god of poverty
+貧乏人	びんぼうにん		5	0	poor person; pauper; the poor; the indigent
+貧乏性	びんぼうしょう		0	0	parsimonious spirit; tendency to be frugal; inclination to scrimp and save|tendency to fuss over trivial things; worrier's disposition
+貧乏ゆすり;貧乏揺すり	びんぼうゆすり		0	0	shaking one's legs (usu. unconsciously); tapping one's foot; fidgeting (of the legs)
+貧乏揺るぎ;貧乏ゆるぎ	びんぼうゆるぎ		0	0	shaking one's legs (usu. unconsciously); tapping one's foot; fidgeting (of the legs)
+貧乏くじ;貧乏籤;貧乏鬮	びんぼうくじ		0	0	short end of the stick; short straw; unlucky number; blank
+敏活	びんかつ		0	0	quickness; alacrity
+敏感	びんかん		7	0	sensitive; alert; aware; susceptible
+敏捷;敏しょう	びんしょう		0	0	nimble; agile; quick|quick (thinking); smart; alert; prompt
+敏速	びんそく		1	0	quickness; agility; activity
+敏腕	びんわん		1	0	ability; capability; competence; skill
+瓶;壜;罎	びん;ビン		7	0	bottle; jar; decanter; flagon
+瓶詰め;瓶詰;壜詰め;壜詰	びんづめ		6	0	bottling; bottled
+つかず離れず;付かず離れず;即かず離れず	つかずはなれず		0	0	maintaining a reasonable distance; neutral position; indecision
+蕗;苳;款冬;菜蕗	ふき;ふふき=蕗;フキ		1	1	giant butterbur (Petasites japonicus); Japanese sweet coltsfoot
+平	ひら;ヒラ		0	0	something broad and flat|common; ordinary; plain; rank-and-file|low-ranking employee; freshman; novice; private
+平たい;扁たい	ひらたい	i	6	0	flat; even; level; simple|plain (speech, etc.); simple
+平つくばる	へいつくばる	5	0	0	to make a deep bow
+平に	ひらに		0	0	earnestly; humbly
+平ら	たいら		5	0	flat; level; even; smooth|calm; tranquil; placid; composed|relaxed (sitting posture); comfortable|plateau; tableland; plain
+平らか;平か	たいらか		0	0	level; just; peaceful
+平らぐ	たいらぐ	5	0	0	to be suppressed
+平らげる	たいらげる	1	0	0	to eat up (completely)|to put down (a rebellion); to suppress; to subjugate
+平安	へいあん		5	0	peace; tranquility; tranquillity|Heian period (794-1185)
+平安京	へいあんきょう		0	0	ancient Kyoto
+平安時代	へいあんじだい		0	0	Heian period (794-1185)
+平安朝	へいあんちょう		0	0	Heian period (794-1185)|imperial court in the Heian period
+平易	へいい		1	0	easy; simple; plain
+平易化	へいいか		0	0	simplification
+平臼	ひらうす		0	0	horizontal stone hand mill
+平泳ぎ	ひらおよぎ		4	0	breaststroke (swimming)
+平屋根	ひらやね		0	0	flat roof
+平温	へいおん		0	0	the usual temperature
+平穏	へいおん		6	0	tranquil; calm; restful; peaceful
+平穏無事	へいおんぶじ		0	0	tranquillity and peace; tranquility and peace; peaceful and uneventful
+平仮名;ひら仮名	ひらがな		6	1	hiragana; cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)
+平価	へいか		1	0	normal prices; par; parity
+平価切下げ;平価切り下げ	へいかきりさげ		0	0	devaluation
+平家	へいけ		0	0	Heike family; Taira family|The Tale of the Heike|chanting of the Heike Monogatari
+平家物語	へいけものがたり		1	0	The Tale of the Heike; Heike Monogatari
+平臥	へいが		0	0	lying down; being laid up
+平角	へいかく		0	0	straight angle
+平滑	へいかつ		0	0	smooth; even; level; flat
+平滑化	へいかつか		0	0	smoothing (e.g. numbers)
+平気	へいき		6	0	coolness; calmness; composure; unconcern|all right; fine; OK; okay
+平均給与	へいきんきゅうよ		0	0	average wage
+平均寿命	へいきんじゅみょう		0	0	life expectancy
+平均値	へいきんち		0	0	average value; mean value; mean; expectation
+平均点	へいきんてん		4	0	average mark; mean point
+平均余命	へいきんよめい		0	0	life expectancy
+平均律	へいきんりつ		0	0	temperament; equal (or even) temperament
+平絹	ひらぎぬ		0	0	plain silk
+平原	へいげん		1	0	plain; moor; prairie
+平行移動	へいこういどう		0	0	translation; shift; parallel displacement
+平行四辺形	へいこうしへんけい		0	0	parallelogram
+平行線	へいこうせん		4	0	parallel lines|remaining far apart (e.g. in discussions); not reaching an agreement
+平行棒	へいこうぼう		1	0	parallel bars
+平衡	へいこう		1	0	even scale; equilibrium; balance; equalization
+平衡感覚	へいこうかんかく		0	0	sense of equilibrium; sense of balance
+平作	へいさく		0	0	normal crop
+平氏	へいし		0	0	Heike family; Taira family
+平時	へいじ		4	0	peacetime; time of peace|ordinary times; normal times
+平芝	ひらしば		0	0	sod
+平謝り	ひらあやまり		1	0	earnest apology
+平手	ひらて		1	0	palm; open hand|playing on equal terms; lack of handicap
+平手打ち;平手うち	ひらてうち		0	0	slap; smack; spanking
+平準	へいじゅん		1	0	level
+平城京	へいじょうきょう		0	0	Heijō-kyō (ancient name of Nara)
+平常	へいじょう		6	0	normal; usual; ordinary; everyday
+平常通り	へいじょうどおり		0	0	as usual; as normal
+平織;平織り	ひらおり		0	0	plain fabrics; plain weave
+平信	へいしん		0	0	peaceful news
+平身低頭	へいしんていとう		0	0	prostrating oneself; kowtowing; going down on one's knees
+平水	へいすい		0	0	calm water; smooth water|the usual amount of water
+平成時代	へいせいじだい		0	0	Heisei period (January 8, 1989-April 30, 2019)
+平政	ひらまさ;ヒラマサ		0	1	yellowtail amberjack (species of fish, Seriola lalandi)
+平清盛	たいらのきよもり		0	0	Kiyomori (shogun)
+平生	へいぜい		1	0	usual; ordinary
+平生着	へいぜいぎ		0	0	usually worn
+平静	へいせい		4	0	calm; serenity; tranquillity; tranquility
+平然	へいぜん		1	0	calm; composed; cool; quiet
+平素	へいそ		1	0	ordinary; in the past; usual; regular
+平袖	ひらそで		0	0	wide sleeve
+平台型貨車	ひらだいがたかしゃ		0	0	flatcar
+平坦;平たん	へいたん		0	0	even; flat; level; smooth|calm; peaceful; uneventful; easy
+平淡	へいたん		0	0	simple; quiet
+平定	へいてい		1	0	suppression; repression; subjugation
+平底	ひらぞこ		0	0	flat bottom
+平底船	ひらそこぶね		0	0	flat-bottomed boat; scow
+平庭	ひらにわ		0	0	level garden
+平土間	ひらどま		0	0	seats immediately in front of the stage (e.g. in kabuki); pit; orchestra; parquet
+平等	びょうどう		7	0	equality; impartiality; evenness
+平等観	びょうどうかん		0	0	viewing all things as undifferentiated and equal; non-discriminative thought|contemplation of the equality of all things from the standpoint of emptiness
+平等権	びょうどうけん		0	0	right of equality
+平等主義	びょうどうしゅぎ		0	0	principle of equality
+平鍋	ひらなべ		0	0	pan; griddle
+平日	へいじつ;ひらび		7	0	weekday; ordinary days (i.e. non-holiday)|kanji radical 73
+平熱	へいねつ		0	0	normal temperature
+平年	へいねん		7	0	non-leap year|normal year (esp. as pertains to weather patterns, vegetative growth, harvest yields, etc.)
+平年作	へいねんさく		0	0	normal crop
+平年並み	へいねんなみ		4	0	average year; normal year
+平板	へいばん		1	0	flat board; slab; slat; plane table|monotonous; dull; flat; boring
+平板測量	へいばんそくりょう		0	0	plane-table surveying
+平版	へいはん		0	0	lithography
+平伏	へいふく		0	0	falling prostrate
+平伏す;ひれ伏す	ひれふす	5	0	0	to prostrate oneself before
+平復	へいふく		0	0	restoration to health
+平服	へいふく		1	0	ordinary clothes; everyday attire; plain clothes; civilian clothes
+平分	へいぶん		0	0	bisection; dividing equally
+平方	へいほう		6	0	square (e.g. metre)
+平方キロメートル	へいほうキロメートル		4	0	square kilometer; square kilometre
+平方メートル	へいほうメートル		1	0	square metre; square meter
+平方形	へいほうけい		0	0	square
+平方根	へいほうこん		0	0	square root
+平方和	へいほうわ		0	0	sum of squares
+平凡	へいぼん		6	0	ordinary; common; commonplace; mediocre
+平脈	へいみゃく		0	0	normal pulse
+平民	へいみん		1	0	commoner; plebeian
+平民主義	へいみんしゅぎ		0	0	democracy
+平明	へいめい		1	0	clear; simple
+平面	へいめん		6	0	level surface; plane
+平面幾何学	へいめんきかがく		0	0	plane geometry
+平面鏡	へいめんきょう		0	0	plane mirror
+平面形	へいめんけい		0	0	plane figure
+平面三角法	へいめんさんかくほう		0	0	planar trigonometry
+平面図	へいめんず		1	0	ground plan; plane figure
+平面図形	へいめんずけい		0	0	plane figure
+平野	へいや		7	0	plain; open field
+平癒	へいゆ		0	0	recovery; convalescence
+平落	ひらおち		0	0	pancake (landing)
+平炉法	へいろほう		0	0	open-hearth process
+平和	へいわ		7	0	peace; harmony
+平和維持	へいわいじ		0	0	peacekeeping
+平和維持活動	へいわいじかつどう		0	0	peace-keeping operation
+平和維持軍	へいわいじぐん		0	0	peace-keeping force
+平和会議	へいわかいぎ		0	0	peace conference
+平和共存	へいわきょうぞん		0	0	peaceful coexistence
+平和協定	へいわきょうてい		0	0	peace agreement
+平和教育	へいわきょういく		0	0	peace education
+平和攻勢	へいわこうせい		0	0	peace offensive
+平和国	へいわこく		0	0	peaceful country
+平和国家	へいわこっか		0	0	peace-loving nation
+平和産業	へいわさんぎょう		0	0	peace-time industries
+平和主義	へいわしゅぎ		0	0	pacifism
+平和主義者	へいわしゅぎしゃ		0	0	pacifist
+平和条約	へいわじょうやく		0	0	peace treaty
+平和的	へいわてき		0	0	peaceful
+平和的解決	へいわてきかいけつ		0	0	peaceful resolution
+平和論者	へいわろんしゃ		0	0	pacifist
+平仄	ひょうそく		0	0	meter (in Chinese poetry); consistency
+米	こめ;めめ;コメ		5	0	(husked grains of) rice|staple (product, etc.); necessity
+米ソ	べいソ		0	0	American-Soviet
+米ドル	べいドル		0	0	US dollar
+米印;※印	こめじるし		0	0	komejirushi; Japanese punctuation mark similar in usage to an asterisk
+米英仏蘭	べいえいぶつらん		0	0	USA, Britain, France and the Netherlands
+米屋	こめや		1	0	rice shop; rice dealer
+米価	べいか		7	0	rice price
+米海軍	べいかいぐん		0	0	US Navy
+米海兵隊	べいかいへいたい		0	0	US Marine Corps
+米議会	べいぎかい		0	0	US Congress
+米空軍	べいくうぐん		0	0	US Air Force
+米軍	べいぐん		0	0	US armed forces
+米語	べいご		0	0	American English
+米航空宇宙局	べいこうくううちゅうきょく		0	0	National Aeronautics and Space Administration; NASA
+米国	べいこく		5	0	(United States of) America; USA; US
+米国人	べいこくじん		0	0	American person
+米国大学入学共通試験	べいこくだいがくにゅうがくきょうつうしけん		0	0	scholastic aptitude test; SAT; entrance test for US universities
+米国民	べいこくみん		0	0	American (citizen)
+米穀	べいこく		4	0	rice
+米作	べいさく		1	0	rice crop
+米寿	べいじゅ		1	0	88th birthday
+米上院	べいじょういん		0	0	US Senate
+米俗	べいぞく		0	0	American English colloquialism; American slang
+米東部時間	べいとうぶじかん		0	0	Eastern Standard Time (US)
+米麦	べいばく		0	0	rice and barley; corn
+米飯	べいはん		4	0	cooked rice
+米俵	こめだわら		0	0	bag of rice
+米粉	こめこ;べいふん		1	0	rice flour
+米陸軍	べいりくぐん		0	0	US Army
+米粒	こめつぶ		1	0	grain of rice
+米連邦航空局	べいれんぽうこうくうきょく		0	0	Federal Aviation Administration; FAA
+米話	べいわ		0	0	American spoken English
+便	びん		5	0	flight (e.g. airline flight); trip (e.g. train trip); service|mail; post; letter|opportunity; chance
+便宜	べんぎ;びんぎ		7	0	convenience; accommodation; advantage; benefit
+便乗	びんじょう		6	0	taking advantage of (an opportunity); jumping on the bandwagon|taking passage (in); getting a lift; getting a ride
+便乗者	びんじょうしゃ		0	0	hitchhiker; one who catches a ride
+便乗主義者	びんじょうしゅぎしゃ		0	0	opportunist
+便船	びんせん		0	0	available steamer
+便箋;便せん	びんせん		6	0	writing paper; stationery; notepaper
+宝;財;貨;寳;寶	たから		7	0	treasure
+鳳駕	ほうが		0	0	imperial carriage
+鳳声	ほうせい		0	0	verbal message
+鳳凰	ほうおう		1	0	Chinese firebird; Chinese phoenix
+鳳翅鐘	ほうしとう		0	0	wing-rings (weapon)
+鳳輦	ほうれん		0	0	imperial carriage
+味	あじ		7	0	flavor; flavour; taste|charm; appeal; uniqueness; attractiveness|experience; taste (e.g. of victory)|smart; clever; witty; strange
+味が薄い	あじがうすい	i	0	0	lightly seasoned
+味付け;味着け;味つけ	あじつけ		4	0	seasoning; flavour; flavor
+味の素	あじのもと		4	0	Ajinomoto; brand name of monosodium glutamate (MSG)
+味わい	あじわい		5	0	flavour; flavor; taste|charm; appeal; interest; meaning
+味わう	あじわう	5	6	0	to taste; to savor; to savour; to relish|to appreciate; to enjoy; to relish; to digest|to experience; to go through; to taste (e.g. victory); to know (e.g. pain)
+味覚	みかく		6	0	taste; palate; sense of taste
+味噌	みそ		6	0	miso; fermented condiment usu. made from soybeans|innards (from crabs, shrimps, etc.) resembling miso|key (main) point; good part (of something)|weakling; weak person|try
+味噌汁;みそ汁	みそしる		5	0	miso soup
+味方;身方;御方	みかた		7	0	friend; ally; supporter|taking sides with; supporting; standing by; backing up
+味醂;味淋	みりん		0	1	mirin; type of sweet rice wine used in cooking
+巳	み;し		5	0	the Snake (sixth sign of the Chinese zodiac); the Serpent
+巳年;へび年;ヘビ年	みどし=巳年;へびどし=巳年,へび年;ヘビどし=ヘビ年		0	0	year of the Snake
+弥久	びきゅう		0	0	extending over a long time
+弥縫	びほう		0	0	patching up
+躍る;跳る	おどる	5	1	0	to jump up; to spring up; to leap|to move around; to bounce up and down|to pound (of one's heart, e.g. with excitement); to throb|to be messy (of handwriting); to be untidy
+柳;楊;楊柳	やなぎ;ようりゅう=楊柳;ヤナギ		5	0	willow (any tree of genus Salix)|weeping willow (Salix babylonica)
+柳腰	やなぎごし		0	0	slim waist|waist of a willow tree
+柳川鍋	やながわなべ		0	0	loach stew; loaches boiled in soy sauce with stewed eggs and slivered burdock root
+柳眉;柳び	りゅうび		0	0	beautiful eyebrows
+佇む;彳む	たたずむ	5	5	1	to stand (still) a while; to loiter; to stop
+媚態	びたい		0	0	coquetry
+媚薬	びやく		0	0	aphrodisiac|love potion; philter
+尨毛;毳	むくげ		0	0	shaggy hair|downy hair; fluff
+屏風	びょうぶ		4	0	folding screen
+屏風岩	びょうぶいわ		0	0	sheer cliff
+撥ね飛ばす;跳ね飛ばす;はね飛ばす	はねとばす	5	0	0	to send (something) flying; to splatter|to drive (something) off
+梭子魚;梭魚;魳;魣	かます;カマス		0	1	barracuda (Sphyraena spp.)
+淋病;痳病	りんびょう		0	0	gonorrhea; gonorrhoea
+篳篥	ひちりき		0	0	small double-reed wind instrument used in gagaku (made of bamboo, with 7 holes on top and 2 below)
+糜爛	びらん;ビラン		0	1	inflammation; erosion (skin, mucous membranes); ulceration; abscess
+糜爛性	びらんせい		0	0	irritating; poisonous (gas)
+聳える	そびえる	1	5	1	to rise; to tower; to soar
+蜥蜴;石竜子	とかげ;せきえき=蜥蜴;トカゲ		0	1	lizard|skink lizard (Scincidae spp.)
+顳顬;蟀谷;顳	こめかみ		0	1	temple (side of head)
+諳んじる	そらんじる	1	0	0	to memorize; to memorise; to recite from memory
+跛;蹇;足萎え	びっこ=跛;ちんば=跛;あしなえ		0	1	lameness; cripple|mismatched pair (of shoes, etc.)
+鬢長	びんなが;びんちょう;ビンナガ;ビンチョウ		0	1	albacore (Thunnus alalunga); germon
+鸚哥;音呼	いんこ;インコ		0	1	true parrot (esp. small parrots such as the parakeet, lory and conure)
+黽勉	びんべん		0	0	industry; diligence
+右側	みぎがわ;うそく		6	0	right side; right-hand side
+右端;右はし	みぎはし;うたん=右端		1	0	right end; right edge
+曳船;引船;引き船;曳き船;引き舟;引舟	えいせん=曳船;ひきふね		0	0	tugboat; tug; towboat|tugging (a boat); towing; towage
+音	おと;ね;おん		7	0	sound; noise; report|note|fame|Chinese-derived character reading
+音色;音いろ	ねいろ;おんしょく=音色		6	0	tone color; tone colour; tone quality; timbre
+女形;女方	おんながた;おやま=女形		4	0	onnagata; male actor in female kabuki roles|female partner (in a relationship)
+石綿	いしわた;せきめん		1	0	asbestos
+乳牛	にゅうぎゅう;ちちうし;ちうし;ちうじ		1	0	dairy cow; dairy cattle; milk cow; milch cow
+乳首	ちくび;ちちくび		4	0	nipple; teat
+乳鉢	にゅうばち;にゅうはち		0	0	mortar
+乳母	うば;めのと;おんば;にゅうぼ;ちうば;ちおも;ちも;にゅうも;まま		1	0	wet nurse; nursing mother
+乳房	ちぶさ;にゅうぼう		4	0	breast; udder
+乳離れ	ちちばなれ;ちばなれ		0	0	weaning
+俳名	はいめい;はいみょう		0	0	pseudonym of a haiku poet
+美男子	びだんし;びなんし		1	0	handsome man
+鼻鏡	はなかがみ;びきょう		0	0	nasal speculum
+鼻腔	びこう;びくう		0	0	the nasal cavity
+鼻声	はなごえ;びせい		0	0	nasal voice
+鼻息	はないき;びそく		4	0	nasal breathing; breathing through one's nose|person's pleasure; excitement
+鼻茸	はなたけ;びじょう		0	0	nasal polyps; adenoids
+平均	へいきん;へいぎん		7	0	average; mean|balance; equilibrium
+平信徒	ひらしんと;へいしんと		0	0	layman; laity
+平地	ひらち;へいち		4	0	level ground; plain; flatland
+平炉	ひらろ;へいろ		0	0	open-hearth furnace
+便殿	びんでん;べんでん		0	0	emperor's temporary place of sojourn
+便覧	びんらん;べんらん		0	0	handbook; manual; compendium
+味気ない;味気無い;味けない	あじけない;あじきない=味気ない,味気無い	i	4	0	wearisome; insipid; dull; irksome
+鮑;鰒;石決明;蚫	あわび;アワビ		1	1	abalone; ear shell
+暗記;諳記	あんき		6	0	memorization; memorisation; learning by heart
+暗譜;諳譜	あんぷ		0	0	memorizing a musical score
+鋳る;鑄る	いる	1	1	0	to cast; to mint; to coin
+曳々;曳曳	えいえい		0	0	heaving; pulling
+思い;想い;念い	おもい		7	0	thought|imagination; mind; heart|desire; wish; hope; expectation|love; affection|feelings; emotion; sentiment; experience
+思い出;想い出;思いで;想いで;思出	おもいで		7	0	memories; recollections; reminiscence
+思う;想う;念う;憶う;懐う;惟う	おもう	5	7	0	to think; to consider; to believe; to reckon|to think (of doing); to plan (to do)|to judge; to assess; to regard|to imagine; to suppose; to dream|to expect; to look forward to
+陰;蔭;翳	かげ		5	0	shade; shadow|behind (something); other side; back|background; behind the scenes; behind someone's back|gloom (in someone's expression, nature, etc.); darkness
+陰る;翳る	かげる	5	0	0	to darken; to get dark; to be clouded; to be hidden (behind clouds)
+嘉辰;佳辰	かしん		0	0	lucky day; auspicious occasion; happy day
+佳節;嘉節	かせつ		0	0	auspicious occasion
+佳篇;佳編	かへん		0	0	outstanding poem
+栄螺;拳螺;蠑螺	さざえ;さざい=栄螺;サザエ		0	1	turban shell (any mollusc of the family Turbinidae, esp. the horned turban, Turbo cornutus)
+淳朴;純朴;醇朴	じゅんぼく		1	0	rustic simplicity; homeliness; unsophisticated; naive
+図々しい;図図しい	ずうずうしい;ずーずーしい	i	5	0	impudent; shameless; brazen; forward
+石槨	せっかく		0	0	stone burial chamber
+乳飲み子;乳飲み児;乳呑み児;乳呑み子;乳呑児;乳飲子;乳呑子;乳飲児	ちのみご		0	0	suckling child; babe in arms; child at the breast; baby
+飛び下りる;飛び降りる;跳び降りる;飛降りる	とびおりる	1	6	0	to jump down; to jump off; to jump from; to jump out of
+音締;音締め	ねじめ		0	0	tune
+徘徊;俳徊;徘回	はいかい		1	0	loitering; roaming; sauntering; wandering about
+図る;謀る	はかる	5	7	0	to plan; to attempt; to devise|to plot; to conspire; to scheme|to aim for; to strive for; to work towards; to seek|to deceive; to trick; to take in
+跳ね上がる;はね上がる;跳ね上る	はねあがる	5	1	0	to jump up; to spring up|to jump (market, price, etc.); to rise sharply; to skyrocket|to act rashly; to jump the gun
+引き網;引網;曳き網;曳網	ひきあみ		0	0	dragnet; seine
+平目;鮃;比目魚	ひらめ;ヒラメ		0	1	flounder (esp. the large-tooth flounders of family Paralichthyidae, but also lefteye flounders of family Bothidae)|bastard halibut; olive flounder (Paralichthys olivaceus)
+平家;平屋	ひらや		1	0	bungalow; one-story house
+尾灯;尾燈	びとう		0	0	tail-light (taillight); tail lamp (taillamp); rear light
+貧乏暮らし;貧乏暮し	びんぼうぐらし		0	0	needy circumstances; living in poverty
+平々;平平	へいへい		0	0	level; ordinary
+ほうれん草;ホウレン草;法蓮草;菠薐草;鳳蓮草	ほうれんそう=ほうれん草,法蓮草,菠薐草,鳳蓮草;ホウレンそう=ホウレン草;ホウレンソウ		5	0	spinach
+女々しい;女女しい	めめしい	i	0	0	effeminate; unmanly; cowardly; sissy
+良い;善い;好い;佳い;吉い;宜い	よい;えい	i	7	0	good; excellent; fine; nice|sufficient; enough; ready; prepared|profitable (deal, business offer, etc.); beneficial|OK; all right; fine; no problem
+音合せ;音合わせ	おとあわせ		0	0	(musical) tuning
+音楽学	おんがくがく		0	0	musicology
+音楽教育	おんがくきょういく		0	0	music education
+音楽形式	おんがくけいしき		0	0	musical form
+音楽祭	おんがくさい		0	0	music festival
+音楽図書館	おんがくとしょかん		0	0	music library
+音楽美学	おんがくびがく		0	0	musical aesthetics
+音楽療法	おんがくりょうほう		0	0	music therapy
+音楽コンクール	おんがくコンクール		0	0	musical competition
+音響設計	おんきょうせっけい		0	0	acoustical design
+音詩	おんし		0	0	tone poem
+音大	おんだい		0	0	college of music
+音痴;音癡	おんち		1	0	tone-deafness; amusia; having no ear for music|tone-deaf; off-key|having no sense (of something); being hopeless (when it comes to something)
+平成	へいせい		7	0	Heisei era (1989.1.8-2019.4.30)
+女滝;雌滝	めだき		0	0	smaller waterfall (of the two)
+女性的	じょせいてき		6	0	feminine; effeminate
+年取った;年とった;歳とった;歳取った	としとった		5	0	old (person); aged
+びしょ濡れ	びしょぬれ		5	0	sopping wet; dripping wet; sodden; drenched
+ビー玉	ビーだま		3	0	marble; glass marble
+右中間	うちゅうかん		5	0	between right and center fielders (centre)
+泳ぎ;游ぎ	およぎ		4	0	swimming
+陰り;翳り	かげり		4	0	shadow or cloud (e.g. on someone's happiness); shade; gloom
+美妙	びみょう		0	0	elegant; exquisite
+美麗	びれい		0	0	beautiful; gorgeous
+淳良	じゅんりょう		0	0	simple and kind; innocent
+詳密	しょうみつ		0	0	minute; detailed; elaborate
+描破	びょうは		0	0	depicting thoroughly
+味読	みどく		0	0	appreciating a book; perusal
+詳論	しょうろん		0	0	explanation in detail; full discussion
+右顧左眄	うこさべん		0	0	inability to make up one's mind due to worrying about how others will think; hesitation; wavering; vacillation
+石造	せきぞう		1	0	stone-built
+味な	あじな		0	0	smart; clever; witty; strange
+米貨	べいか		0	0	American currency; US dollar
+米西戦争	べいせいせんそう		0	0	Spanish-American War
+比丘	びく		0	0	bhikkhu (fully ordained Buddhist monk)
+琵琶湖;びわ湖	びわこ		3	0	Lake Biwa
+白蓮	びゃくれん		0	0	white lotus|purity; pure heart
+柏槙	びゃくしん;ビャクシン		0	1	Chinese juniper (Juniperus chinensis)
+病臥	びょうが		0	0	being ill in bed
+病原体	びょうげんたい		1	0	pathogen
+病弊	びょうへい		1	0	evil influence; ill effect
+病癖	びょうへき		0	0	bad habit; peculiarity; weakness
+病根	びょうこん		1	0	cause of a disease; root of an evil
+病躯	びょうく		0	0	sick body; sickly constitution
+病魔	びょうま		1	0	demon of ill health; disease
+病歴	びょうれき		1	0	clinical (case) history
+病身	びょうしん		1	0	weak constitution; ill health
+跳馬	ちょうば		1	0	long horse (for vaulting)
+跳梁	ちょうりょう		0	0	jumping about; rampancy; domination
+鋳貨	ちゅうか		0	0	coinage; mintage
+鋳金	ちゅうきん		0	0	casting
+鋳鋼	ちゅうこう		0	0	cast steel
+平叙文	へいじょぶん		0	0	declarative sentence
+微乳	びにゅう		0	0	small breasts
+白檀	びゃくだん;ビャクダン		0	0	Indian sandalwood (Santalum album); white sandalwood
+白檀油	びゃくだんゆ		0	0	sandalwood oil
+鼻翼	びよく		0	0	wings of the nose (i.e. nostril)
+石南花;石楠花	しゃくなげ;シャクナゲ		0	1	rhododendron
+女性名詞	じょせいめいし		0	0	feminine noun
+跳び箱;とび箱;跳箱;飛び箱;飛箱	とびばこ		0	0	vaulting horse; vaulting box; box horse
+	びくつく	5	0	0	to be scared
+	びちゃびちゃ		0	0	splashing; dabbling
+尾てい骨;尾骶骨	びていこつ;ビテイコツ		0	0	coccyx; tailbone
+石づき;石突き;石突	いしづき		0	0	ferrule (of a cane, umbrella, etc.); butt end (of a lance, pike, etc.)|hard tip (of a mushroom stem)
+微醺	びくん		0	0	slight intoxication
+翳す	かざす	5	0	1	to hold up over one's head; to hold aloft|to hold over something; to hold (one's hands) out (e.g. towards a fire); to cover something with something|to hold up to shade one's eyes, face, etc.
+図体	ずうたい		0	0	body; frame
+女傑	じょけつ		0	0	brave woman; heroine; lady of character; Amazon
+女婿	じょせい		1	0	one's son-in-law
+女色	じょしょく;にょしょく;じょしき		0	0	woman's beauty or charms; love affair with a woman; lust for women
+女っぽい	おんなっぽい	i	0	0	womanly; feminine; womanish; effeminate
+右利き	みぎきき		1	0	right-handedness; right-handed person; right-hander
+均し;平し	ならし		0	0	average; leveling; levelling
+女手	おんなで		1	0	female help; female labor; female labour; female worker|woman's handwriting
+淋菌;痳菌	りんきん		0	0	gonococcus (Neisseria gonorrhoeae)
+石炭殻;石炭がら;石炭ガラ	せきたんがら=石炭殻,石炭がら;せきたんガラ=石炭ガラ		0	0	(coal) cinders
+石像	せきぞう		1	0	stone statue
+石灰水	せっかいすい		0	0	limewater
+至誠	しせい		1	0	sincerity; devotion
+平米	へいべい		0	0	square metre; square meter
+跳び虫;跳虫	とびむし		0	0	springtail (wingless insect of the order Collembola)
+	ビースト		3	0	beast
+音楽家	おんがくか;おんがっか		3	0	musician
+石神	しゃくじん;いしがみ		4	0	stone which is worshipped; image of a god in stone
+石ころ;石塊	いしころ;せっかい=石塊;いしくれ=石塊		1	0	stone; rock; pebble
+女気	おんなけ		0	0	female presence
+ビデオ屋	ビデオや		0	0	video store
+音楽堂	おんがくどう		0	0	concert hall
+石柱	せきちゅう		0	0	stone pillar
+石高	こくだか		0	0	(crop) yield|stipend (orig. assessed on the basis of a crop); salary
+石墨	せきぼく		0	0	graphite; black lead
+石摺り	いしずり		0	0	print from stone; rubbing; rubbed copy
+図星	ずぼし		0	0	bull's-eye; the mark
+米価審議会	べいかしんぎかい		0	0	Rice Price Deliberative Council
+音信不通	おんしんふつう;いんしんふつう		0	0	break in contact; not hearing from; having no communication with
+紊乱;びん乱	びんらん;ぶんらん=紊乱		0	0	disorder; confusion; disturbance (of order, peace, etc.); corruption (e.g. of public morals)
+女丈夫	じょじょうふ;じょじょうぶ		0	0	brave woman
+女官	じょかん;にょかん;にょうかん		1	0	court lady; lady-in-waiting
+女御	にょうご;にょご		0	0	court lady
+速決;即決	そっけつ		1	0	prompt decision; quick decision|immediate judgement; summary judgment; summary judgement
+拳固	げんこ		0	0	fist
+音引き	おんびき		0	0	looking up a word or kanji by its reading (rather than by its radical or stroke count)|katakana-hiragana prolonged sound mark
+音吐	おんと		0	0	voice
+音吐朗朗;音吐朗々	おんとろうろう		0	0	in a clear voice
+音声多重放送	おんせいたじゅうほうそう		0	0	multiplex broadcast or transmission
+音声言語	おんせいげんご		0	0	spoken language
+音声表記	おんせいひょうき		0	0	phonetic transcription; phonetic notation
+音声記号	おんせいきごう		0	0	phonetic symbol
+音物;引物	いんもつ=音物;いんぶつ		0	0	present (to build up a "friendship" with someone); bribe
+音訓索引	おんくんさくいん		0	0	index listing kanji by their Chinese and Japanese pronunciations
+音感教育	おんかんきょういく		0	0	acoustic training; auditory training
+音響効果	おんきょうこうか		1	0	sound effects|acoustics
+音響学	おんきょうがく		0	0	(the study of) acoustics
+音韻論	おんいんろん		0	0	phonemics; phonology
+図抜ける;頭抜ける	ずぬける	1	0	0	to tower above; to stand out
+石子詰め	いしこづめ		0	0	burying alive beneath stones
+石山	いしやま		1	0	stony mountain
+石弓;弩	いしゆみ		0	0	crossbow (incl. large models operated by a number of people)|netted apparatus atop a wall containing large stones, which were dropped onto attackers by cutting the net|slingshot; catapult
+石切り場;石切場	いしきりば		0	0	quarry; stone pit
+碑;石文	いしぶみ;ひ=碑		5	0	stone monument bearing an inscription (esp. memorial for future generations); stele; stela
+石火矢	いしびや		0	0	ancient type of cannon
+石合戦	いしがっせん		0	0	stone-throwing fight
+石灰石	せっかいせき		0	0	limestone
+石灰乳	せっかいにゅう		0	0	milk of lime
+石灰岩	せっかいがん		1	0	limestone
+石灰肥料	せっかいひりょう		0	0	lime or calcium fertilizer; lime or calcium fertiliser
+石灰洞	せっかいどう		0	0	limestone cave
+石竹	せきちく;セキチク		0	1	China pink (species of flower, Dianthus chinensis)
+石竹色	せきちくいろ		0	0	light pink (color, colour)
+石材	せきざい		4	0	(building) stone
+石材商	せきざいしょう		0	0	stone dealer
+石版	せきばん		0	0	lithograph; lithography
+石斧	せきふ		0	0	stone axe (ax)
+石油化学	せきゆかがく		0	0	petrochemistry
+石板;石盤	せきばん		0	0	slate; stone slab
+石炭紀	せきたんき		0	0	the Carboniferous Period
+石炭層	せきたんそう		0	0	coal bed
+石屋	いしや		0	0	stone dealer
+石粉	いしこ		0	0	stone dust; feldspar dust; limestone powder
+石造り;石作り;石づくり	いしづくり		1	0	(made of) stone; stone-built
+石細工	いしざいく		0	0	masonry
+石組み;石組	いしぐみ		1	0	arrangement of stones in a garden
+石塔	せきとう		0	0	stone tower; stone pagoda|tombstone; gravestone
+石焼き;石焼	いしやき		0	0	porcelain|baking by means of hot stones or pebbles
+石焼き芋	いしやきいも		0	0	sweet potatoes baked in hot stones or pebbles
+石筆	せきひつ		0	0	slate pencil
+柘榴;石榴;若榴	ざくろ;せきりゅう=柘榴,石榴;じゃくろ=石榴;ザクロ		0	1	pomegranate (Punica granatum)
+石器	せっき		4	0	stone implement (e.g. stone age arrowheads); stone tool
+石鏃	せきぞく		0	0	flint arrowhead
+石鯛	いしだい;イシダイ		0	1	striped beakfish (Oplegnathus fasciatus)
+石蝋	せきろう		0	0	paraffin
+石鹸入れ	せっけんいれ		0	0	soap dish or box
+石鹸置き	せっけんおき		0	0	soap dish or box
+石鹸箱	せっけんばこ		0	0	soap dish or box
+図工	ずこう		1	0	drawing and manual arts (school subject)
+図会	ずえ		0	0	collection of pictures
+図取り	ずどり		0	0	sketching; drawing a plan; sketch
+図案家	ずあんか		0	0	designer
+図書目録	としょもくろく		0	0	book catalogue; book catalog; card catalogue; card catalog
+図書券	としょけん		0	0	gift certificate for books; book token
+図書館学	としょかんがく		0	0	library science
+図書館長	としょかんちょう		0	0	chief librarian
+図説	ずせつ		1	0	illustration; diagram
+図録	ずろく		1	0	illustrated book; picture book
+至大	しだい		0	0	immense; enormous
+至上命令	しじょうめいれい		1	0	unconditional command; must-obey order
+至上権	しじょうけん		0	0	supremacy; sovereignty
+至公至平	しこうしへい		0	0	completely fair or just
+至当	しとう		0	0	just; fair; proper; reasonable
+至妙	しみょう		0	0	extraordinary
+至芸	しげい		0	0	art of consummate skill
+至近	しきん		0	0	very near
+至近弾	しきんだん		0	0	point-blank shot
+至近距離	しきんきょり		0	0	point-blank range
+至便	しべん		0	0	very convenient
+至要	しよう		0	0	of paramount importance; extremely important; essential
+至純;至醇	しじゅん		0	0	absolute purity
+至情	しじょう		0	0	sincerity; genuine feeling
+至善	しぜん		0	0	the highest good
+至尊	しそん;しいそん		0	0	extreme reverence; deeply revered person|the Emperor
+至論	しろん		0	0	persuasive argument
+病中	びょうちゅう		0	0	while ill
+病友	びょうゆう		0	0	sick friend; fellow patient
+病欠	びょうけつ		0	0	absence due to illness; sick leave
+病因	びょういん		1	0	the cause of a disease
+病虫害	びょうちゅうがい		1	0	(crop) damage from disease and harmful insects
+病体	びょうたい		0	0	sick body; poor health
+病没;病歿	びょうぼつ		0	0	dying of illness; dying of natural causes
+病床日誌	びょうしょうにっし		0	0	day-by-day record of a patient's condition; diary written while ill in bed
+病毒	びょうどく		0	0	virus
+病舎	びょうしゃ		0	0	hospital; infirmary; ward
+病変	びょうへん		1	0	lesion; pathological change
+病害	びょうがい		1	0	(crop) damage owing to disease or blight
+病院船	びょういんせん		0	0	hospital ship
+病理	びょうり		4	0	pathology
+病患	びょうかん		1	0	sickness; disease
+病勢	びょうせい		0	0	state of an illness; condition of a patient
+病態	びょうたい		1	0	patient's condition; pathology
+病難	びょうなん		0	0	suffering (from illness)
+病識	びょうしき		0	0	consciousness or awareness of being ill
+鋳物師	いものし;いもじ		0	0	caster; founder
+鋳造所	ちゅうぞうしょ		0	0	a foundry; a mint
+鋳掛け;鋳掛	いかけ		0	0	tinkering; mending pots, pans, kettles
+鋳掛け屋;鋳掛屋	いかけや		0	0	a tinker; tinkerer
+泳者	えいしゃ		1	0	a swimmer
+味付け海苔;味付海苔;味付のり;味付けのり	あじつけのり		0	0	seasoned nori (laver)
+味見	あじみ		0	0	tasting; sampling
+味噌すり;味噌擂り	みそすり		0	0	grinding miso|flattery; flatterer|monk
+味噌擂り坊主	みそすりぼうず		0	0	low-ranking monk (tasked with doing kitchen chores)|monk
+味噌っ歯	みそっぱ		0	0	decayed (baby) tooth
+味噌っかす;味噌っ滓;味噌っ粕	みそっかす		0	1	miso lees; miso strainings; miso dregs|child who is made light of; child who is left out of games; immature child or person; good-for-nothing
+味噌漬け	みそづけ		0	0	meat or fish or vegetables preserved in miso
+味醂干し	みりんぼし		0	0	fish sliced open, seasoned with mirin, soy sauce, etc. and dried in the sun
+味蕾	みらい		0	0	taste bud
+米中	べいちゅう		0	0	America and China; Sino-American
+米仏	べいふつ		0	0	America and France; American-French
+米収	べいしゅう		0	0	rice crop or harvest
+米材	べいざい		0	0	American (and-or Canadian) wood
+米刺し;米差し;米刺;米差	こめさし		0	0	grain thief; tool for extracting rice from a bag for sampling
+米油	こめあぶら		0	0	rice-bran oil
+米英	べいえい		0	0	America and Britain; American-British
+米松	べいまつ		0	0	common Douglas fir (Pseudotsuga menziesii)
+米どころ;米所	こめどころ		0	0	rice-producing region
+米独	べいどく		0	0	America and Germany; American-German
+米食	べいしょく		1	0	rice-based or centered diet (centred)
+米食い虫	こめくいむし		0	0	rice weevil
+米倉;米蔵	こめぐら		4	0	rice granary
+米産	べいさん		1	0	rice production
+米産地	べいさんち		0	0	rice-producing region
+米問屋	こめどんや;こめどいや		0	0	wholesale rice dealer
+米塩	べいえん		0	0	rice and salt; the necessities of life
+米搗き	こめつき		0	0	rice polishing
+米搗き飛蝗	こめつきばった		0	1	Oriental longheaded locust (Acrida cinerea)|click beetle; skipjack (beetle of family Elateridae)|obsequious person
+米穀通帳	べいこくつうちょう		0	0	rice-ration book
+米綿	べいめん		0	0	American cotton
+米銭	べいせん		0	0	rice and money; money to purchase rice
+米糠;米ぬか	こめぬか		0	0	rice bran
+米櫃;米びつ	こめびつ		0	0	rice bin; breadwinner
+米騒動	こめそうどう		0	0	rice riot
+微分学	びぶんがく		0	0	differential calculus
+微分法	びぶんほう		0	0	differentiation
+微生物学者	びせいぶつがくしゃ		0	0	microbiologist
+微苦笑	びくしょう		0	0	faint, ironic or bittersweet smile
+微服	びふく		0	0	clothing designed not to attract attention
+微雨	びう		0	0	light rain; a drizzle
+微動	びどう		4	0	slight movement; slight tremor; quiver
+微量元素	びりょうげんそ		0	0	trace element|micronutrient
+微量分析	びりょうぶんせき		0	0	microanalysis
+微傷	びしょう		0	0	slight wound
+微微;微々	びび		0	0	slight; insignificant; small
+微積分	びせきぶん		0	0	infinitesimal calculus; (differential and integral) calculus
+尾骨	びこつ		0	0	coccyx; tailbone
+尾錠	びじょう		0	0	buckle
+尾籠	びろう		0	0	indecent; indelicate
+眉目秀麗	びもくしゅうれい		0	0	handsome
+美丈夫	びじょうふ		0	0	good-looking man; fine figure of a man
+美女桜	びじょざくら		0	0	verbena
+美化運動	びかうんどう		0	0	a beautification drive
+美文	びぶん		0	0	flowery prose
+美文調	びぶんちょう		0	0	an ornate style
+美本	びほん		0	0	attractively bound book
+美田	びでん		0	0	fertile, productive field
+美妓	びぎ		0	0	beautiful maiko or geisha
+美形	びけい;びぎょう		0	0	beautiful face; beautiful looks|beauty; belle; handsome man
+美学的	びがくてき		0	0	aesthetic
+美声	びせい		1	0	beautiful voice
+美技	びぎ		0	0	excellent performance; fine play
+美育	びいく		0	0	training in aesthetics; aesthetic education; cultural study
+美服	びふく		0	0	fine clothing
+美的生活	びてきせいかつ		0	0	an aesthetic existence
+美俗	びぞく		0	0	a fine custom
+美美しい;美々しい	びびしい	i	0	0	beautiful
+美音	びおん		0	0	a sweet voice
+美食	びしょく		1	0	gourmet food; delicious food|dining on gourmet food; following a lavish diet; living as an epicure
+美食家	びしょくか		0	0	epicure; gourmet
+美酒	びしゅ		1	0	high-grade sake
+美容術	びようじゅつ		0	0	cosmetology
+美挙	びきょ		0	0	praiseworthy undertaking; commendable act
+美称	びしょう		0	0	euphemism; eulogistic name; poetical name; poetic name
+美術史	びじゅつし		0	0	art history
+美術的	びじゅつてき		0	0	artistic
+美術界	びじゅつかい		0	0	the world of the arts
+美術家	びじゅつか		0	0	artist
+美景	びけい		0	0	beautiful scenery
+美感	びかん		0	0	sense of beauty; aesthetic sense
+美意識	びいしき		4	0	sense of beauty; aesthetic sense
+美辞	びじ		0	0	flowery language; pretty words
+美髪	びはつ		0	0	beautiful hair
+美談	びだん		1	0	moving tale; impressive tale
+美質	びしつ		0	0	virtue; good qualities
+美顔	びがん		1	0	beautiful face
+美顔水	びがんすい		0	0	face lotion
+美顔術	びがんじゅつ		0	0	facial care or treatment
+比丘尼	びくに		0	0	bhikkhuni (fully ordained Buddhist nun)|travelling female entertainer dressed as a nun (Kamakura, Muromachi periods)|lowly prostitute dressed as a nun (Edo period)|female servant hired to take the blame for a noblewoman's farts
+鼻汁	はなじる;はなしる;びじゅう		0	0	(liquid) nasal mucus; nasal discharge; pituita; snot
+弥縫策;彌縫策	びほうさく;びぼうさく		0	0	stopgap measure; temporary expedient
+弥漫;瀰漫	びまん		0	0	pervasion
+畳水練	たたみすいれん		0	0	useless book learning; knowing the theory but not being able to put it into practice; swim practice on a tatami mat
+畳鰯	たたみいわし		0	0	sheet of dried sardines
+右心房	うしんぼう		0	0	right atrium
+右心室	うしんしつ		0	0	right ventricle
+右左	みぎひだり		1	0	right and left
+右巻き;右巻	みぎまき		0	0	clockwise
+右党	うとう		0	0	right-wing party|person who enjoys sweet things (as opposed to alcohol)
+右書き	みぎがき		0	0	writing from right to left
+想念	そうねん		0	0	thought; idea; conception
+想到	そうとう		0	0	thinking of; hitting upon
+想望	そうぼう		0	0	longing; yearning
+想像力	そうぞうりょく		3	0	(power of) imagination
+想像妊娠	そうぞうにんしん		0	0	false pregnancy; pseudocyesis
+平々凡々;平平凡凡	へいへいぼんぼん		0	0	very ordinary; mediocre; all-too-common; quite commonplace
+平皿	ひらざら		0	0	flat dish
+平均太陽日	へいきんたいようじつ		0	0	mean solar day
+平均太陽時	へいきんたいようじ		0	0	mean solar time
+平価切り上げ	へいかきりあげ		0	0	revaluation
+平和条項	へいわじょうこう		0	0	peace clause
+平和部隊	へいわぶたい		1	0	the Peace Corps
+平和運動	へいわうんどう		0	0	peace movement
+平幕	ひらまく		4	0	rank-and-file wrestlers in the highest division
+平壌	ピョンヤン;へいじょう		5	1	Pyongyang (North Korea)
+姫垣;女墻;姫墻	ひめがき		0	0	low fence
+女人禁制	にょにんきんせい;にょにんきんぜい		1	0	prohibition on women entering (usu. for religious reasons); no female admission
+女子大生	じょしだいせい		0	0	female university student; female college student
+女子供	おんなこども		0	0	women and children
+女子学生	じょしがくせい		0	0	female student
+女工	じょこう		0	0	female factory worker
+女文字	おんなもじ		0	0	woman's handwriting; hiragana
+女王蜂;女王バチ	じょおうばち=女王蜂;じょおうバチ=女王バチ		0	0	queen bee
+女心	おんなごころ		0	0	woman's heart; female instincts or psychology
+女所帯;女世帯	おんなじょたい		0	0	female household; household consisting wholly of women
+女主	おんなあるじ		0	0	female owner; proprietress; landlady
+女坂	おんなざか		0	0	the easier of two slopes
+女学校	じょがっこう		4	0	girls' school
+女日照り;女ひでり;女旱り;女旱	おんなひでり		0	0	scarcity of eligible women; difficulty for a man to find a woman; woman shortage
+女系	じょけい;にょけい		0	0	female line; matrilinear
+女店員	じょてんいん		0	0	saleswoman; shopgirl
+女性化	じょせいか		0	0	feminization; feminisation
+女性学	じょせいがく		0	0	women's studies
+女性解放運動	じょせいかいほううんどう		0	0	women's liberation movement
+女性解放論	じょせいかいほうろん		0	0	feminism
+女房役	にょうぼうやく		1	0	assistant; right-hand man; subordinate; wifely role
+女房持ち;女房もち	にょうぼうもち		0	0	married man
+女房詞;女房言葉	にょうぼうことば		0	0	secret language of court ladies (Muromachi period)
+女郎屋	じょろうや		0	0	brothel
+女郎蜘蛛;絡新婦	じょろうぐも;ジョロウグモ		0	1	Nephila clavata (an Oriental species of golden orb-weaving spider)|Argiope amoena (an Oriental species of orb-weaving spider)|wasp spider (Argiope bruennichi)
+女物	おんなもの		0	0	women's goods
+女持ち;女持	おんなもち		0	0	for women; women's article
+女ぶり;女振り	おんなぶり		0	0	woman's looks; woman's charm
+女殺し	おんなごろし;おんなころし		0	0	ladykiller; ladies' man|murder of a woman; murderer of a woman; femicide
+女盛り;女ざかり	おんなざかり		0	0	prime of womanhood
+女道楽	おんなどうらく		0	0	womanizing; debauchery; philandering
+女尊男卑	じょそんだんぴ		0	0	placing women above men
+女給	じょきゅう		0	0	waitress; hostess
+女嫌い;女ぎらい	おんなぎらい		0	0	misogyny; woman-hater; misogynist
+女腹	おんなばら		0	0	woman who has produced only daughters
+女権論者	じょけんろんしゃ		0	0	feminist
+女癖;女ぐせ	おんなぐせ		0	0	philandering; itch for women
+女護が島;女護島	にょごがしま		0	0	mythical island inhabited only by women; isle of women|women-only location
+揚羽蝶;鳳蝶	あげはちょう;アゲハチョウ		0	1	swallowtail butterfly (esp. the citrus swallowtail butterfly, Papilio xuthus)
+詳伝	しょうでん		0	0	detailed biography
+詳言	しょうげん		0	0	detailed explanation
+詳記	しょうき		0	0	minute description
+詳注;詳註	しょうちゅう		0	0	detailed commentary; copious notes
+詳録	しょうろく		0	0	detailed record
+歳旦	さいたん		0	0	New Year's Day
+歳次	さいじ		0	0	year
+歳計	さいけい		0	0	annual account
+歳時記	さいじき		1	0	almanac of seasonal words (for haiku poets)
+歳晩	さいばん		0	0	year's end
+歳歳;歳々	さいさい		0	0	annual
+跳ね上がり;跳ね上り	はねあがり		1	0	jumping; jump (e.g. in prices)|rashness; rash person
+跳ね上がり者	はねあがりもの		0	0	rash person; tomboy
+跳ね返り;はね返り;撥ね返り	はねかえり		0	0	rebounding|recovery|repercussions|tomboy|rashness; incautiousness
+飛び板;跳び板;飛板;跳板	とびいた		0	0	springboard; diving board
+跳ね馬	はねうま		0	0	bucking horse; unmanageable horse
+跳ね橋	はねばし		0	0	drawbridge
+毛羽;毳	けば		0	0	fluff; fuzz; nap|hachures; hatching
+苗圃	びょうほ		0	0	seedbed; nursery
+苗裔	びょうえい		0	0	descendant
+描法	びょうほう		0	0	painting or drawing technique
+錨地	びょうち		0	0	(point of) anchorage
+錨泊	びょうはく		0	0	anchorage
+乳児院	にゅうじいん		0	0	nursery
+乳房炎	にゅうぼうえん		0	0	mastitis
+乳搾り器	ちちしぼりき		0	0	milking machine
+乳腺炎	にゅうせんえん		0	0	mastitis
+乳酸飲料	にゅうさんいんりょう		0	0	lactic-acid drink
+乳質	にゅうしつ		0	0	milk quality
+かすみ目;翳目;翳み目;霞目	かすみめ		0	0	partial blindness; dim eyesight
+憫然;愍然	びんぜん		0	0	pitiable; pitiful; piteous; sorry
+憫察	びんさつ		0	0	taking pity upon; sympathy; compassion
+敏腕家	びんわんか		0	0	capable person; shrewd person
+即今	そっこん		0	0	at the moment
+即日速達	そくじつそくたつ		0	0	same-day special delivery
+即日開票	そくじつかいひょう		0	0	same-day counting of ballots
+即行	そっこう		0	0	immediately carrying out (a plan)
+即身成仏	そくしんじょうぶつ		0	0	attainment of Buddhahood during life
+即位式	そくいしき		0	0	enthronement ceremony; coronation
+即決裁判	そっけつさいばん		0	0	summary trial
+即吟	そくぎん		0	0	improvisation (of a poem); improvization
+即妙	そくみょう		0	0	ready wit
+即売会	そくばいかい		0	0	display and sale of new products
+即効薬	そっこうやく		0	0	quick-acting remedy; fast-acting medicine
+即夜	そくや		0	0	on the same night
+即席料理	そくせきりょうり		0	0	quickly prepared meal or dish
+即時払い	そくじばらい		0	0	spot payment
+即納	そくのう		0	0	prompt payment or delivery
+即製	そくせい		0	0	making on the spot
+即諾	そくだく		0	0	ready consent
+即興詩	そっきょうし		0	0	improvised poem
+即興詩人	そっきょうしじん		0	0	improviser
+即題	そくだい		0	0	subjects for improvisation; subjects for improvization
+陳弁	ちんべん		0	0	defense (of oneself); defence (of oneself); explanation
+陳皮;陣皮	ちんぴ		0	0	dried citrus peel (esp. of a satsuma mandarin) used as seasoning and in traditional Chinese medicine; chenpi
+陳列室	ちんれつしつ		0	0	showroom
+陳列窓	ちんれつまど		0	0	display window
+陳列棚	ちんれつだな		0	0	display case
+陳述書	ちんじゅつしょ		0	0	written statement; statement of facts
+陳情書	ちんじょうしょ		0	0	petition
+柳行李	やなぎごうり		0	0	wicker trunk
+淋疾;痳疾	りんしつ		0	0	gonorrhea; gonorrhoea
+鳳仙花	ほうせんか		0	0	(garden) balsam; Impatiens balsamina
+鳳凰座;ほうおう座	ほうおうざ		0	0	Phoenix (constellation)
+猫額大	びょうがくだい		0	0	tiny
+鋳込む	いこむ	5	0	0	to cast in a mold (mould)
+鋳直す;鋳なおす	いなおす	5	0	0	to recast; to recoin
+鋳潰す;鋳つぶす	いつぶす	5	0	0	to melt down
+右四つ	みぎよつ		1	0	hold in which both wrestlers obtain an underarm grip with the right hand and an overarm grip with the left
+跳ね出す	はねだす	5	0	0	to spring or rush out
+跳ね出る	はねでる	1	0	0	to spring or rush out
+渺々;渺渺	びょうびょう		0	0	boundless; limitless; vast; broad
+思い至る;思い到る;想い至る;想い到る	おもいいたる	5	0	0	to realize; to realise; to hit upon something
+女心と秋の空	おんなごころとあきのそら		0	0	a woman is as fickle as autumn weather
+畳まる	たたまる	5	0	0	to be folded (up)
+図に当たる	ずにあたる	5	0	0	to hit the bull's-eye; to go as expected
+図に乗る;頭に乗る	ずにのる	5	0	0	to get carried away; to become over-excited; to push one's luck; to push a good thing too far
+右筆;祐筆	ゆうひつ		0	0	private secretary; amanuensis
+味わい知る	あじわいしる	5	0	0	to taste and know
+味を調える	あじをととのえる	1	0	0	to flavor; to flavour; to season
+至り	いたり		1	0	utmost limit; extremity; result
+鋳直し	いなおし		0	0	recasting
+音に聞く	おとにきく	5	0	0	to be widely known; to be famous
+音を出す	おとをだす	5	0	0	to produce a sound
+音韻組織	おんいんそしき		0	0	sound system (of a language); phonological system
+音楽に合わせて踊る	おんがくにあわせておどる	5	0	0	to dance to the music
+音楽の流れ	おんがくのながれ		0	0	flow of music
+女歌舞伎	おんなかぶき		0	0	girls' kabuki
+女に狂う	おんなにくるう	5	0	0	to run mad after a girl
+女の味を知る	おんなのあじをしる	5	0	0	to have carnal knowledge (of a woman)
+女の姿になる	おんなのすがたになる	5	0	0	to disguise oneself as a woman
+女の手	おんなのて		0	0	feminine handwriting|woman's hand
+音標	おんぴょう		0	0	phonetic sign
+歳星	さいせい		0	0	Jupiter
+至孝	しこう		0	0	supreme filial piety
+詳察	しょうさつ		0	0	careful observation
+畳韻	じょういん		0	0	repeated rhymes (in Chinese poetry); recurring rhymes
+畳数	じょうすう		0	0	number of tatami (mats)
+畳成語	じょうせいご		0	0	reiterative
+女性軍	じょせいぐん		0	0	women's team
+女生徒;女性徒	じょせいと		0	0	girl student; schoolgirl
+女流文学者	じょりゅうぶんがくしゃ		0	0	female writer; woman writer
+図面を引く	ずめんをひく	5	0	0	to draw a plan
+図を描く	ずをかく	5	0	0	to draw a diagram
+石炭の層	せきたんのそう		0	0	coal seam; coal bed
+石油王	せきゆおう		0	0	oil magnate; oil baron
+石鹸の泡	せっけんのあわ		0	0	soapsuds; lather
+想を練る	そうをねる	5	0	0	to turn (a matter) over in one's mind; to think deeply
+畳み椅子	たたみいす		0	0	folding (collapsible) chair
+畳職	たたみしょく		0	0	tatami maker
+畳敷きの部屋	たたみじきのへや		0	0	straw-matted room
+畳み地図	たたみちず		0	0	folding map
+詳らかでない	つまびらかでない	i	0	0	unknown
+乳価	にゅうか		0	0	price of milk
+俳謔	はいぎゃく		0	0	joke
+平声	ひょうしょう		0	0	first tone in old Chinese phonetics; level tone|(of a Japanese accent) having a low, flat tone
+平上去入	ひょうじょうきょにゅう		0	0	the four tones in old Chinese phonetics
+平教員	ひらきょういん		0	0	common teacher
+平党員	ひらとういん		0	0	rank-and-file party member
+平の社員	ひらのしゃいん		0	0	mere clerk
+微笑を浮かべて	びしょうをうかべて		0	0	with a smile
+微に入り細を穿つ;微に入り細をうがつ	びにいりさいをうがつ	5	0	0	to go into the minutest details
+微分商	びぶんしょう		0	0	differential quotient
+謬伝	びゅうでん		0	0	false report (rumor, rumour)
+病院を訪れる	びょういんをおとずれる	1	0	0	to visit (someone) in hospital
+鋲打ち銃	びょううちじゅう		0	0	rivet gun
+猫額大の土地	びょうがくだいのとち		0	0	narrow strip of land
+病気がち;病気勝ち	びょうきがち		0	0	proneness to being ill; being sick a lot; proneness to disease
+病気にかかる;病気に罹る	びょうきにかかる	5	0	0	to contract a disease
+病気に託けて	びょうきにかこつけて		0	0	under the pretext of ill health
+病気になる;病気に為る	びょうきになる	5	0	0	to fall ill; to be taken ill
+病中吟	びょうちゅうぎん		0	0	poems composed in one's sickbed
+廟堂	びょうどう		0	0	mausoleum|imperial court
+秒時計	びょうどけい		0	0	stop watch
+毘盧遮那仏;毘盧舎那仏;毘廬遮那仏	びるしゃなぶつ		0	0	Vairocana-Buddha
+瓶に詰める	びんにつめる	1	0	0	to fill a bottle
+便の有り次第	びんのありしだい		0	0	on the first opportunity
+瓶の栓	びんのせん		0	0	bottle stopper
+貧乏に生まれる	びんぼうにうまれる	1	0	0	to be born poor; to be born into poverty
+平安後期	へいあんこうき		0	0	late Heian period
+平家の流れ	へいけのながれ		0	0	the Heike line
+平衡錘	へいこうすい		0	0	counterweight; counterpoise
+平語	へいご		0	0	everyday language|The Tale of the Heike
+平鑿	ひらのみ		0	0	flat chisel
+平生は	へいぜいは		0	0	in ordinary days
+平素は	へいそは		0	0	usually; ordinarily; in the past
+平和を保つ	へいわをたもつ	5	0	0	to maintain (preserve) peace
+米懇	べいこん		0	0	Round Table Conference on Rice Price
+米審	べいしん		1	0	Rice Price Deliberative Council
+米帝	べいてい		0	0	US imperialism
+米の介入	べいのかいにゅう		0	0	intervention of America
+右に出る;右にでる	みぎにでる	1	0	0	to be superior to
+右の通り	みぎのとおり		0	0	as above-mentioned
+右寄り	みぎより		0	0	right of center (politically); right-leaning; tending to the right
+女波;女浪	めなみ		0	0	smaller waves; lesser waves
+裳	も		0	0	ancient skirt
+右文	ゆうぶん		0	0	respect for literary culture
+柳条	りゅうじょう		0	0	willow twig
+石鹸皿;石けん皿	せっけんざら		0	0	soap-dish
+ビット誤り率	ビットあやまりりつ		0	0	bit error rate; BER
+交尾む;遊牝む;孳尾む	つるむ	5	0	0	to copulate (animals); to mate
+音韻部門	おんいんぶもん		0	0	phonological component
+音声形式	おんせいけいしき		0	0	phonetic form
+音節主音	おんせつしゅおん		0	0	syllabic
+音節主音的子音	おんせつしゅおんてきしいん		0	0	syllabic consonant
+右方高麗楽	うほうこまがく		0	0	old Japanese court music from the Nara period
+米坪	べいつぼ		0	0	paper weight in gsm
+女王アリ;女王蟻	じょおうアリ=女王アリ;じょおうあり=女王蟻		0	0	queen ant
+	ビジネスプロデュース;ビジネス・プロデュース		0	0	starting up and developing a business
+	ビシチェ		0	0	bustier
+	ビニハン		0	0	vinyl (plastic) headed hammer
+	ビニボン		0	0	pornographic magazines sold wrapped in plastic
+	ビルジャック;ビル・ジャック		0	0	building highjack (hostage situation)
+ビタビ復号	ビタビふくごう		0	0	Viterbi decoding
+毘沙門天	びしゃもんてん		0	0	Vaisravana (guardian god of Buddhism)
+	ビーチバレー;ビーチ・バレー		0	0	beach volleyball
+	ビッグニュース;ビッグ・ニュース		0	0	big news; important news
+米市場	べいいちば		0	0	the rice market
+平和協力	へいわきょうりょく		0	0	peace collaboration
+	ビー		0	0	bee
+音楽映画	おんがくえいが		0	0	musical (film)
+音楽監督	おんがくかんとく		0	0	music director; musical director
+音楽性	おんがくせい		0	0	musicianship
+音楽隊	おんがくたい		0	0	band
+音楽評論家	おんがくひょうろんか		0	0	music critic
+音楽理論	おんがくりろん		0	0	music theory; musical theory
+至福千年	しふくせんねん		0	0	millennium
+女子校	じょしこう		0	0	girls' school
+女子大学	じょしだいがく		0	0	women's college
+女子寮	じょしりょう		0	0	women's dormitory
+女声合唱	じょせいがっしょう		0	0	female chorus
+女達	おんなたち		0	0	women; womenfolks
+女友達;女友だち	おんなともだち		0	0	female friend; woman friend
+女流作家	じょりゅうさっか		0	0	woman writer; lady writer; authoress
+図書費	としょひ		0	0	book budget
+図像学	ずぞうがく		0	0	iconography
+石鹸工場	せっけんこうじょう		0	0	soap works
+石膏像	せっこうぞう		0	0	plaster figure (bust)
+石油危機	せきゆきき		0	0	oil crisis
+備考欄	びこうらん		0	0	notes; remarks (reference) column
+美術愛好家	びじゅつあいこうか		0	0	art lover; lover of art
+美術監督	びじゅつかんとく		0	0	art director
+美術書	びじゅつしょ		0	0	art book
+美術商	びじゅつしょう		0	0	art dealer; fine art(s) shop
+美術展	びじゅつてん		4	0	art exhibition
+美術部	びじゅつぶ		0	0	art club
+描写力	びょうしゃりょく		0	0	power of description; descriptive powers; ability to describe
+平常心	へいじょうしん		0	0	one's self-possession; one's presence of mind
+平面交差	へいめんこうさ		0	0	grade crossing; level crossing
+跳躍振動	ちょうやくしんどう		0	0	relaxation oscillation
+平水夫	へいすいふ		0	0	foremast hand; common sailor
+ぬるま湯;微温湯	ぬるまゆ;びおんとう=微温湯;ぬるゆ=微温湯		0	0	tepid water; lukewarm water|comfortable; easy; relaxed; complacent
+右向き	みぎむき		0	0	facing right
+魚籠	びく		0	0	(wicker) basket used for carrying fish; creel
+石女;産まず女;不生女	うまずめ;せきじょ=石女;しゃくにょ=石女		0	0	barren woman; sterile woman
+図学	ずがく		0	0	graphics
+柳葉魚	ししゃも;シシャモ		0	1	shishamo smelt (Spirinchus lanceolatus)
+図像	ずぞう		0	0	icon|simple ink drawing (of a buddha, mandala, etc.)
+微速度	びそくど		0	0	very slow speed
+微速	びそく		0	0	very slow speed
+鋲	びょう		0	0	rivet; tack; thumbtack; drawing-pin
+柳刃包丁	やなぎばぼうちょう		1	0	kitchen knife for sashimi
+柳刃	やなぎば		0	0	kitchen knife for sashimi
+平均株価	へいきんかぶか		0	0	stock price average
+ビニールシート床材	ビニールシートゆかざい		0	0	vinyl sheet flooring
+ビニル基	ビニルき		0	0	vinyl group
+ビニル樹脂	ビニルじゅし		0	0	vinyl resin
+ビヤ樽	ビヤだる		0	0	beer barrel
+右胸心	うきょうしん		0	0	dextrocardia
+右手の法則	みぎてのほうそく		0	0	(Fleming's) right-hand rule
+右旋性	うせんせい		0	0	dextrorotatory
+右螺子の法則	みぎねじのほうそく		0	0	corkscrew rule
+音響漁法	おんきょうぎょほう		0	0	acoustic fishing method
+音響測深	おんきょうそくしん		0	0	echo sounding
+音声入力装置	おんせいにゅうりょくそうち		0	0	voice input unit
+音節文字	おんせつもじ		0	0	syllabic character
+畳敷き;畳敷	たたみじき		1	0	tatami-matted
+ビル風	ビルかぜ		0	0	eddies of wind around high buildings
+米人	べいじん		4	0	American person
+	ビークル		0	0	vehicle
+ビリダンス型連鎖球菌	ビリダンスがたれんさきゅうきん		0	0	Streptococcus viridans
+良き;佳き;善き	よき		4	0	goodness|good
+	ビデオオンデマンド;ビデオオンディマンド;ビデオ・オン・デマンド;ビデオ・オン・ディマンド		0	0	video-on-demand
+	ビデオストリーミング;ビデオ・ストリーミング		0	0	video streaming
+音楽共有	おんがくきょうゆう		0	0	music sharing
+音楽配信サービス	おんがくはいしんサービス		0	0	music distribution service
+音波水中探知機	おんぱすいちゅうたんちき		0	0	sonar
+女性候補	じょせいこうほ		0	0	female candidate
+石油ショック	せきゆショック		0	0	oil shock
+石油ブーム	せきゆブーム		0	0	oil boom
+石油精製	せきゆせいせい		0	0	oil refining
+石油探査	せきゆたんさ		0	0	oil exploration
+石油備蓄	せきゆびちく		0	0	oil reserve
+即応部隊	そくおうぶたい		0	0	rapid reaction force
+乳房再建	ちぶささいけん		0	0	breast reconstruction
+乳房切除	にゅうぼうせつじょ		0	0	mastectomy
+乳房切除術	にゅうぼうせつじょじゅつ		0	0	mastectomy
+微生物分解	びせいぶつぶんかい		0	0	biodegradation
+美容整形手術	びようせいけいしゅじゅつ		0	0	cosmetic surgery
+病原性大腸菌	びょうげんせいだいちょうきん		0	0	pathogenic E. coli bacteria (i.e. Escherichia coli O157:H7)
+平均月収	へいきんげっしゅう		0	0	average monthly salary
+平和維持部隊	へいわいじぶたい		0	0	peacekeeping force
+平和主義憲法	へいわしゅぎけんぽう		0	0	pacifist constitution
+米国預託証券	べいこくよたくしょうけん		0	0	American depositary receipt; ADR
+そそり立つ;聳り立つ	そそりたつ	5	0	0	to rise (steeply); to tower; to soar
+そびえ立つ;聳え立つ	そびえたつ	5	0	0	to tower over the surroundings
+右肩上がり	みぎかたあがり		0	0	growing (graph rising to the right); expanding; soaring
+右肩下がり	みぎかたさがり		0	0	decreasing (graph falling to the right); shrinking; declining
+びた一文;ビタ一文;鐚一文	びたいちもん=びた一文,鐚一文;ビタいちもん=ビタ一文		0	0	very small amount of money; penny; cent; nickel
+泳がせる	およがせる	1	0	0	to let someone swim; to let someone go free
+泳ぎ方	およぎかた		0	0	way of swimming
+石蟹	いしがに		0	0	stone crab
+平家蟹	へいけがに		0	1	Heike crab
+右肩	みぎかた		0	0	right shoulder
+毳々しい;毳毳しい	けばけばしい	i	0	1	gaudy; showy; garish; loud
+	ビアン		0	0	lesbian
+石壁	いしかべ;せきへき		0	0	stone wall; dry wall|rocky cliff; stone precipice
+米兵	べいへい		0	0	American soldier; US serviceman; US servicewoman
+	ビビンバ;ビビンパ;ピビンパ;ピビンパプ;ビビンバップ;ピビムパプ		0	0	bibimbap (Korean rice dish)
+平ちゃら	へっちゃら;へいちゃら		0	1	cool; calm; composed; unconcerned|easy; simple
+泳ぎだす;泳ぎ出す	およぎだす	5	0	0	to strike out; to start swimming
+歳代	さいだい		0	0	decade (of age); the ...ties
+飛び蹴り;跳び蹴り	とびげり		0	0	dropkick; flying kick
+	ビバップ;ビーバップ		0	0	bebop (1940s popular music)
+乳輪;乳りん	にゅうりん		0	0	areola mammae (circular area around nipple); areola
+	ビジネスプラン;ビジネス・プラン		0	0	business plan
+微増	びぞう		0	0	slight increase; marginal rise
+即返事	そくへんじ		0	0	prompt reply
+即返信	そくへんしん		0	0	prompt reply
+米作り	こめづくり;こめつくり		0	0	rice cultivation; rice farming
+陳列品	ちんれつひん		0	0	exhibit; articles on display; showpiece
+	ビデオシグナル;ビデオ・シグナル		0	0	video signal
+鬢付け	びんつけ		0	0	pomade; pomatum; hair oil
+平年寄り	ひらどしより		0	0	coach without a special assignment within the Sumo Association
+跳ね太鼓	はねだいこ		0	0	drumming at the end of the day of wrestling inviting spectators to return tomorrow
+味加減	あじかげん		0	0	taste (of prepared dish)
+味塩	あじしお		0	0	salt and MSG mixture
+畳の上で死ぬ	たたみのうえでしぬ	5	0	0	to die a natural death; to die in one's own bed
+畳の上の水練	たたみのうえのすいれん		0	0	useless book learning; knowing the theory but being unable to put it into practice; practising swimming on a tatami mat
+秒進分歩	びょうしんふんぽ;びょうしんふんほ		0	0	rapid progress; minute-by-minute progress
+杳として;沓として	ようとして		0	0	no information; no clue; completely unknown
+音姫	おとひめ		0	0	toilet device that plays a melody or flushing sound
+即断即決	そくだんそっけつ		0	0	making a swift decision; making immediate decisions and taking quick actions
+乳母日傘	おんばひがさ;おんばひからかさ		0	0	(bringing up a child) with greatest care pampering (him, her) with material comforts of a rich family; (being brought up) in a hothouse atmosphere
+美酒佳肴	びしゅかこう		0	0	fine wines and prized delicacies
+美人薄命	びじんはくめい		0	0	beauty and fortune seldom go together; the beautiful die young
+米ミルク	こめミルク		0	0	rice milk
+琵琶笛;口琴	びやぼん		0	0	Edo-period mouth harp (with a hairpin-like frame and a long straight tongue)
+美肌;美膚	びはだ;びき=美肌		0	0	beautiful skin
+美白	びはく		0	0	prevention of sun-related skin damage|whitening (skin, teeth, etc.)
+図がない;図が無い	ずがない	i	0	0	unthinkable; extraordinary; preposterous; cannot be
+女子専用	じょしせんよう		0	0	for the use of women only
+平和協議	へいわきょうぎ		0	0	peace conference
+女子部	じょしぶ		0	0	girls' or women's division or section
+女体盛り	にょたいもり		0	0	practice of eating sushi or sashimi off an unclad woman's body
+びっくり仰天;吃驚仰天	びっくりぎょうてん;きっきょうぎょうてん=吃驚仰天		0	0	astonished; stunned; startled out of one's wits; thunderstruck
+拳々服膺;拳拳服膺	けんけんふくよう		0	0	firmly bear in mind; have something engraved on one's mind (heart)
+歳々年々;歳歳年年	さいさいねんねん		0	0	annually; every year; year in and year out; from year to year
+病気見舞;病気見舞い	びょうきみまい		0	0	get-well card (gift, letter)|visit to (inquiry after) a sick person
+至純至高	しじゅんしこう		0	0	utmost purity
+至純至精	しじゅんしせい		0	0	utmost purity
+至上要求	しじょうようきゅう		0	0	overriding necessity; absolute requirement; an absolute must
+女性遍歴	じょせいへんれき		0	0	one's history of love affairs with women
+即決即断	そっけつそくだん		0	0	prompt decision and prompt execution; make swift decisions and take quick actions
+陳情合戦	ちんじょうかっせん		0	0	competitive lobbying; rivalry in campaigning (for and against)
+女房孝行	にょうぼうこうこう		0	0	being devoted to one's wife; uxorious
+女房天下	にょうぼうてんか		0	0	husband being henpecked; house where the wife is the boss; petticoat government
+女人結界	にょにんけっかい		0	0	prohibition against women entering a sacred area
+媚眼秋波	びがんしゅうは		0	0	casting a coquettish (an amorous) glance (at a man)
+美味佳肴	びみかこう		0	0	delicacies; epicurean dishes
+便乗商法	びんじょうしょうほう		0	0	piggybacking marketing; method of making sales by jumping on a bandwagon (like that of a boom, popularity, disaster, etc.)
+平安無事	へいあんぶじ		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+平易明快	へいいめいかい		0	0	simple and clear; plain and lucid
+平沙万里	へいさばんり		0	0	vast stretch of desert; vast expanse of sandy plain
+平凡陳腐	へいぼんちんぷ		0	0	commonplace and stale; humdrum and hackneyed
+平明達意	へいめいたつい		0	0	plain and lucid; articulate
+柳暗花明	りゅうあんかめい		0	0	beautiful scenery of spring|red-light district
+柳緑花紅	りゅうりょくかこう		0	0	red blossoms and green willows; beautiful scenery of spring; natural beauty; beauty of nature
+美辞麗句を連ねる	びじれいくをつらねる	1	0	0	to declaim; to string together all sorts of flowery words
+石敷	いしじき		0	0	stone paving; stone paved area
+音声認識	おんせいにんしき		0	0	voice recognition; speech recognition
+音認	おんにん		0	0	voice recognition; speech recognition
+石刻	せっこく		0	0	stone carving or engraving
+石刻文	せっこくぶん		0	0	stone inscription; epigraphy
+	ビュービュー;びゅうびゅう;ヒューヒュー;ひゅうひゅう;ビュウビュウ;ピュウピュウ;ぴゅうぴゅう		0	0	whistling sound; wheezing sound; sound of the wind; wuthering
+石榴石;柘榴石;ザクロ石	ざくろいし=石榴石,柘榴石;ザクロいし=ザクロ石		0	0	garnet
+石蕗	つわぶき;ツワブキ		0	1	Japanese silverleaf (Farfugium japonicum)
+陳述副詞	ちんじゅつふくし		0	0	declarative adverb
+たとう紙;畳紙	たとうがみ;たとうし;たたんがみ=畳紙;たたみがみ=畳紙		0	0	folding paper-case; kimono wrapping paper|paper folded and tucked inside the front of one's kimono (esp. for use at the tea ceremony)
+畳	たとう		0	0	folding paper-case; kimono wrapping paper
+右横	みぎよこ		0	0	right side
+米朝	べいちょう		0	0	United States and North Korea; American-North Korean
+陳情団	ちんじょうだん		0	0	lobby group
+米側	べいがわ		0	0	American position; American side; American representatives; American delegation
+右脇	みぎわき		0	0	right armpit; right side
+米韓	べいかん		0	0	United States and South Korea; American-Korean
+米紙	べいし		0	0	American press; American newspaper
+白鑞;白目;白め	しろめ;はくろう=白鑞;びゃくろう=白鑞;しろみ=白鑞		0	0	pewter; solder
+陳こびる;陳ねこびる	ひねこびる	1	0	0	to look old; to appear mature (e.g. of children)
+マメ科;豆科;荳科	マメか=マメ科;まめか=豆科,荳科		0	0	Fabaceae; pea family of plants
+ヤナギ科;柳科	ヤナギか=ヤナギ科;やなぎか=柳科		0	0	Salicaceae (plant family containing willows, poplars, aspens, etc.)
+鋳片	ちゅうへん		0	0	slab (e.g. in metal casting, smelting, etc.)
+音をあげる;音を上げる	ねをあげる	1	0	0	to give up; to admit defeat; to throw in the towel
+想像に難くない	そうぞうにかたくない		0	0	easy to imagine
+微糖	びとう		0	0	very low in sugar content
+ビッグバン宇宙論	ビッグバンうちゅうろん		0	0	big bang theory (cosmology)
+描像	びょうぞう		0	0	description; picture
+ＢＳ	ビーエス		0	0	broadcast(ing) satellite; BS|satellite television
+ＢＣＧ	ビーシージー		0	0	Bacille Calmette-Guerin (tuberculosis vaccine); BCG
+	ビザンチン		0	0	Byzantine
+ビフィズス菌	ビフィズスきん		0	0	Lactobacillus bifidus
+	ビンゴゲーム;ビンゴ・ゲーム		0	0	bingo game
+音無しの構え;音なしの構え	おとなしのかまえ		0	0	making no sound; staying quiet|lying low; saying nothing and waiting for an opportunity
+女雛	めびな		0	0	Empress doll (in display with Emperor doll)
+女主人	おんなしゅじん		0	0	mistress (of the house); hostess; landlady; proprietress
+女っぷり;女っ振り	おんなっぷり		0	0	woman's looks; woman's charm
+女冥利	おんなみょうり		0	0	joy of being born a woman; good fortune of being born a woman
+女やもめ;女寡;女寡婦	おんなやもめ		0	0	widow
+	ビッグプレイ;ビッグ・プレイ		0	0	big play (US football)
+ひらがな表記;平仮名表記	ひらがなひょうき		0	0	representation in hiragana; hiragana notation
+平社員;ひら社員	ひらしゃいん		0	0	rank-and-file member of staff; ordinary employee; low-grade employee
+美乳	びにゅう		0	0	beautiful breasts; well-shaped breasts
+乳間	にゅうかん		0	0	cleavage (between breasts)
+米連邦	べいれんぽう		0	0	US federal (agency, etc.)
+米連邦議会	べいれんぽうぎかい		0	0	US Congress
+米連邦議員	べいれんぽうぎいん		0	0	US Congress member
+	ビューゲル		0	0	bow collector (type of power contact on the top of electric trains)
+	ビューカム		0	0	viewcam
+米杉	べいすぎ;ベイスギ		0	0	red cedar (thuja plicata)
+膝皿貝;火皿貝;石鼈;爺が背	ひざらがい=膝皿貝,火皿貝,石鼈;じいがせ=石鼈,爺が背;ヒザラガイ		0	1	chiton (any marine mollusk of the class Polyplacophora); sea cradle|Japanese chiton (Acanthopleura japonica)
+音なし;音無し	おとなし		0	0	silence; without sound
+平治	へいじ		0	0	Heiji era (1159.4.20-1160.1.10)
+	ビンビン;びんびん		0	0	hard (e.g. penis); strong (e.g. beat of music); throbbing (e.g. headache); blaring (e.g. rock music)
+音博士	おんはかせ;こえのはかせ;おんぱかせ		0	0	professor specializing in the readings of kanji in classic Confucianist texts
+石材店従業員	せきざいてんじゅうぎょういん		0	0	stone dealer
+	ビニる;びにる	5	0	0	to go to a convenience store
+	ビビる;びびる	5	0	0	to feel nervous; to feel afraid; to feel self-conscious; to lose one's nerve|to be startled; to be surprised; to be shocked; to feel frightened
+檳榔樹	びんろうじゅ;ビンロウジュ		0	1	areca palm (Areca catechu)|betel palm; betel nut tree
+微吟	びぎん		0	0	reciting poetry or singing in a soft voice
+俳諧の連歌	はいかいのれんが		0	0	haikai (humorous or vulgar renga poetry)
+即時抗告	そくじこうこく		0	0	immediate appeal; immediate complaint
+思いを寄せる;想いを寄せる;想いをよせる;思いをよせる	おもいをよせる	1	0	0	to give one's heart to; to fall in love|to turn one's mind towards; to think of
+平将門の乱	たいらのまさかどのらん		0	0	Taira-no-Masakado Rebellion (939-940CE)
+鬢	びん		0	1	sidelocks; hair at the temples
+毘盧遮那	びるしゃな		0	0	Vairocana (Buddha who symbolizes the entirety of the phenomenological world)
+味を占める;味をしめる	あじをしめる	1	0	0	to be encouraged by initial success; to get a taste for; to yearn for more
+音頭をとる;音頭を取る	おんどをとる	5	0	0	to take the lead (of a group of people); to lead (a toast, cheer, etc.)|to sing the leading notes of a song after which others join in
+図画工作	ずがこうさく		0	0	drawing and manual arts (school subject)
+平均台	へいきんだい		0	0	balance beam (in gymnastics)
+陳列台	ちんれつだい		0	0	display stand; exhibition table
+右証拠として	みぎしょうことして		0	0	in witness whereof ...
+ひら茸;平茸	ひらたけ;ヒラタケ		0	1	oyster mushroom (Pleurotus ostreatus)
+美容外科	びようげか		0	0	cosmetic surgery; aesthetic surgery
+歳末大売出し;歳末大売り出し	さいまつおおうりだし		0	0	big year-end sale
+	ビシッと;びしっと;ビシっと		0	0	with a snap; (break) cleanly|(reject) sternly; flatly|smartly (e.g. of dressing up well)
+詳らか;審らか	つまびらか;つばひらか		0	1	detailed; clear
+平板型	へいばんがた		0	0	even pitch; accentless pitch; Japanese pitch accent pattern with no drop from high to low pitch
+ビニール袋	ビニールぶくろ		0	0	plastic bag
+美脚	びきゃく		0	0	beautiful legs; great legs
+平均率	へいきんりつ		0	0	average rate
+	ビシソワーズ;ヴィシソワーズ		0	0	vichyssoise
+Ｂ系;ビー系	ビーけい		0	0	hip-hop culture; Black culture (esp. breakdancing culture)
+畳縁	たたみべり		0	0	the edge (overlapping) part of a tatami mat
+	ビスケットジョイント;ビスケット・ジョイント		0	0	biscuit joint
+畳床	たたみとこ;たたみどこ		0	0	inner part of a tatami mat|tokonoma with tatami flooring
+石綿金網	いしわたかなあみ		0	0	asbestos coated wire mesh (was used in schools as test equipment)
+Ｂ専;ビー専	ビーせん		0	0	attraction to ugly people
+米大統領	べいだいとうりょう		0	0	President of the United States of America; US President
+右寄せ	みぎよせ		0	0	right-aligned; right-justified
+石焼ビビンバ;石焼きビビンバ	いしやきビビンバ		0	0	stone-roasted bibimbap; Korean style rice (bibimbap) heated in a stone pot
+女帯	おんなおび		0	0	women's kimono sash
+即ギレ;即切れ	そくギレ=即ギレ;そくぎれ=即切れ		0	0	instantly exploding into a rage; sudden outburst
+平均的	へいきんてき		0	0	average
+石櫃	いしびつ;せきひつ		0	0	box-shaped funerary urn made of stone
+即レス	そくレス		0	0	replying to someone's email immediately
+ヴィジュアル系;ビジュアル系	ヴィジュアルけい=ヴィジュアル系;ビジュアルけい=ビジュアル系		0	0	visual kei; fashion style heavy on make-up and elaborate hairstyles, used among Japanese rock bands and musicians|attractive person
+右払い	みぎはらい		0	0	in calligraphy, a triangular stroke going from upper left to lower right
+乳脂	にゅうし		0	0	butterfat; cream
+柳樽;家内喜多留	やなぎだる		0	0	lacquered sake barrel (often used at weddings and other celebratory events)
+至難の業;至難の技;至難のわざ;至難のワザ	しなんのわざ=至難の業,至難の技,至難のわざ;しなんのワザ=至難のワザ		0	0	Herculean task; next-to-impossible undertaking
+病原微生物	びょうげんびせいぶつ		0	0	pathogenic microbe
+病原性	びょうげんせい		0	0	pathogenicity; virulence
+ビニール傘	ビニールがさ		0	0	plastic umbrella
+	ビーフストロガノフ;ビーフ・ストロガノフ		0	0	beef stroganoff
+	ビーフシチュー;ビーフ・シチュー		0	0	beef stew
+平気の平左	へいきのへいざ		0	0	quite unconcerned; nonchalant
+年の割に;年のわりに;歳の割に	としのわりに		0	0	for one's age
+石灰質	せっかいしつ		0	0	calcareous; chalky
+歳の割に;才の割に	さいのわりに		0	0	considering he (she) is ... year's old
+即死亡	そくしぼう		0	0	instant death
+至福感	しふくかん		0	0	feelings of bliss
+右ハンドル	みぎハンドル		0	0	right hand drive (of cars, etc.)
+泳ぎ回る	およぎまわる	5	0	0	to swim around
+女性天皇	じょせいてんのう		0	0	female emperor (of Japan)
+ＶＩＳＡカード	ビザカード		0	0	Visa (credit) card
+女系天皇	じょけいてんのう		0	0	matrilineal emperor of Japan; emperor (either male or female) whose mother is (was) a member of the Imperial family but whose father is (was) not
+石油会社	せきゆがいしゃ		0	0	oil company
+平べったい	ひらべったい	i	0	0	flat; even; level
+石狩鍋	いしかりなべ		0	0	Ishikari stew; salmon stew; salmon and vegetable stew with miso and butter
+	ヴィーガン;ビーガン		0	0	vegan
+石にかじりついても;石に齧りついても	いしにかじりついても		0	0	come hell or high water
+女相撲	おんなずもう		0	0	female sumo wrestling; female sumo wrestler
+鬢付け油;鬢付油	びんつけあぶら		0	0	pomade; pomatum; hair oil
+石の上にも三年	いしのうえにもさんねん		0	0	perseverance prevails; three years on a (cold) stone (will make the stone warm)
+石橋を叩いて渡る;石橋をたたいて渡る	いしばしをたたいてわたる		0	0	being excessively cautious; knocking on a strong stone bridge before crossing it
+乳酸菌飲料	にゅうさんきんいんりょう		0	0	fermented milk drink (e.g. Yakult, Calpis, Calpico, etc.); lactic fermenting beverage
+びっこを引く;跛を引く	びっこをひく	5	0	0	to limp
+	ビデオレター;ビデオ・レター		0	0	video letter (message sent by video)
+女男性寮	めおせいりょう		0	0	co-ed dormitory; mixed student accommodation
+米軍基地	べいぐんきち		0	0	US military base
+	ビッグアップル;ビッグ・アップル		0	0	The Big Apple (nickname for New York City)
+	ビジネスセンター;ビジネス・センター		0	0	business center (of a city center); business centre|business center (of a hotel, providing fax and copy services, etc.)
+石油製品	せきゆせいひん		0	0	petroleum products; petrochemical products
+女性観	じょせいかん		0	0	one's view (opinion) of women
+速急;即急	そっきゅう		0	0	immediate; quick; sudden
+女性語	じょせいご		0	0	women's language
+女性上位	じょせいじょうい		0	0	female dominance; female supremacy
+女性優位論者	じょせいゆういろんしゃ		0	0	female chauvinist
+女性解放運動家	じょせいかいほううんどうか		0	0	women's liberationist
+女性参政権	じょせいさんせいけん		0	0	women's suffrage
+鼻母音	びぼいん		0	0	nasal vowel
+音仮名	おんがな		0	0	kanji used to represent syllables, based on their "on" readings (prior to the advent of kana)
+音図	おんず		0	0	phonetic table (esp. that of Japanese)
+引き	びき		0	0	-off (price reduction)
+歳月人を待たず	さいげつひとをまたず		0	0	time waits for no-one; time and tide stay for no man
+石地蔵	いしじぞう		0	0	stone statue of Jizo (often found along roads)|taciturn person; person uninterested in romance
+陳情者	ちんじょうしゃ		0	0	petitioner
+米	べい		0	0	(United States of) America; USA
+年相応;歳相応	としそうおう		0	0	age-appropriate (esp. of clothing, hairstyles)
+米国土安全保障省	べいこくどあんぜんほしょうしょう		0	0	Department of Homeland Security; DHS
+柳の下にいつも泥鰌はおらぬ;柳の下に何時も泥鰌は居らぬ	やなぎのしたにいつもどじょうはおらぬ		0	0	a fox is not taken twice in the same snare; there are no birds in last year's nest; there aren't always loaches under the willow tree
+柳に雪折れなし;柳に雪折れ無し	やなぎにゆきおれなし		0	0	the soft may prove more durable than the hard; willow trees don't break under the weight of snow
+右フック	みぎフック		0	0	right hook (e.g. in boxing, etc.)
+	ヴィオール;ビオール;ヴィオル;ビオル		0	0	viol
+	ヴィジランス;ビジランス		0	0	vigilance
+	ヴィジラント;ビジラント		0	0	vigilant
+女遊び	おんなあそび		0	0	chasing after women; womanizing
+女子挺身隊	じょしていしんたい		0	0	women's volunteer corps; groups of young female workers organized on Japanese territory during WWII
+ＢＤ	ビーディー		0	0	Blu-ray Disc; BD
+ＢＢＳ	ビービーエス		0	0	bulletin board system; BBS
+女性器切除	じょせいきせつじょ		0	0	female genital cutting; female genital mutilation; female circumcision
+女子割礼	じょしかつれい		0	0	female genital cutting; female genital mutilation; female circumcision
+女性性器切除	じょせいせいきせつじょ		0	0	female genital cutting; female genital mutilation; female circumcision
+	ビルトインスタビライザー;ビルトイン・スタビライザー		0	0	built-in stabilizer
+平均費用	へいきんひよう		0	0	average cost
+平均消費性向	へいきんしょうひせいこう		0	0	average propensity to consume
+平均貯蓄性向	へいきんちょちくせいこう		0	0	average propensity to save
+ＢＬコミック	ビーエルコミック		0	0	comic featuring male homosexuality
+泳ぎ手	およぎて		0	0	swimmer
+米搗虫;米搗き虫;叩頭虫;額突虫	こめつきむし;ぬかずきむし=叩頭虫,額突虫;ぬかつきむし=叩頭虫,額突虫;コメツキムシ		0	1	click beetle; skipjack (beetle of family Elateridae)
+	ビッグホーン		0	0	bighorn sheep (Ovis canadensis)
+貧乏暇なし;貧乏暇無し;貧乏ひまなし	びんぼうひまなし		0	0	there is no leisure for the poor
+Ｂリンパ球;Ｂ淋巴球	ビーリンパきゅう		0	0	B lymphocyte; B cell
+Ｂ細胞	ビーさいぼう		0	0	B cell; B lymphocyte
+	ビッグクランチ;ビッグ・クランチ		0	0	big crunch (theoretical reversal of the big bang resulting in the demise of the universe)
+平均値の定理	へいきんちのていり		0	0	mean value theorem
+猫額	びょうがく;ねこびたい		0	0	(as small as a) cat's forehead
+ＢＤＳＭ	ビーディーエスエム		0	0	bondage, discipline & sadomasochism; BDSM
+平鯛	へだい;ヘダイ		0	1	silver sea bream (Sparus sarba)
+平冠	ひらかんむり		0	0	kanji "wa" radical at top (radical 14)
+女偏	おんなへん		0	0	kanji "woman" radical at left (radical 38)
+行人偏;彳	ぎょうにんべん		0	0	kanji "going man" radical (radical 60)
+白虎	びゃっこ;はっこ		0	0	White Tiger (god said to rule over the western heavens)|seven mansions (Chinese constellations) of the western heavens
+音変化;音變化	おんへんか		0	0	phonetic change; change in sound; shift in sound; sound change
+音写	おんしゃ		0	0	transliteration; transcription
+石偏	いしへん		0	0	kanji "stone" radical at left
+米偏	こめへん		0	0	kanji "rice" radical at left
+	ビーフジャーキー;ビーフ・ジャーキー		0	0	beef jerky
+石油頁岩	せきゆけつがん		0	0	oil shale
+	ビギナーズラック		0	0	beginner's luck
+貧乏くじを引く;貧乏籤を引く	びんぼうくじをひく	5	0	0	to get the short end of the stick; to get the bad end of a bargain
+眇眇;眇々	びょうびょう		0	0	slight; trifling
+石の帯	いしのおび		0	0	special leather belt used in ceremonial court dress, covered in black lacquer and decorated with stones and jewels
+	ビリオン		0	0	billion
+女子短期大学	じょしたんきだいがく		0	0	women's junior college
+女子短大	じょしたんだい		0	0	women's junior college
+右に同じ	みぎにおなじ		0	0	like he said; same for me; ditto
+平面的	へいめんてき		0	0	planar
+廟号	びょうごう		0	0	temple name (a two-character posthumous name given to Chinese, Korean and Vietnamese royalty)|name given to a mausoleum (or shrine, etc.)
+	ビター		0	0	bitter (flavor)|bitter (type of beer)
+	ビターズ		0	0	bitters
+女子アナ	じょしアナ		0	0	young female TV announcer (who also frequently functions as a television talent doing on-location fluff pieces for variety shows)
+平均棍	へいきんこん		0	0	halter; haltere (small balancing organ on a two-winged fly)
+石千鳥	いしちどり;イシチドリ		0	1	stone curlew; thick-knee (Burhinus oedicnemus)
+米利堅	メリケン		0	1	America; American|fist
+女性ホルモン	じょせいホルモン		0	0	female hormone
+石門心学	せきもんしんがく		0	0	Edo-period popularized blend of Buddhist, Shinto and Confucian ethical teachings (popularised)
+備長炭	びんちょうずみ;びんちょうたん		0	0	high-grade charcoal produced from ubame oak (Quercus phillyraeoides)
+米酢	よねず;こめず;こめす		0	0	rice vinegar
+びわ酒;枇杷酒	びわしゅ		0	0	loquat wine
+女竹;雌竹	めだけ;メダケ		0	1	Simon bamboo (Pleioblastus simonii)
+石風呂	いしぶろ		0	0	stone bathtub|steam bath taken inside a cavern or stone chamber
+ＢＣ級戦犯	ビーシーきゅうせんぱん		0	0	class-B and class-C war criminals
+右ずれ断層	みぎずれだんそう		0	0	dextral fault; right-lateral fault
+乳茸	ちちたけ;チチタケ		0	1	tawny milkcap mushroom (Lactarius volemus)
+乳茸刺	ちだけさし;チダケサシ		0	1	Astilbe microphylla (species of astilbe)
+平行進化	へいこうしんか		0	0	parallel evolution
+ＢＣ;Ｂ．Ｃ．	ビーシー		0	0	BC; Before Christ
+飛螻蛄;石蚕	とびけら;トビケラ		0	1	caddisfly; caddis fly (any moth-like insect of the order Trichoptera)
+沙虫;石蚕	いさごむし		0	0	caddis worm; caddis-worm (caddisfly larva)
+想像上	そうぞうじょう		0	0	imaginary
+石油ピーク	せきゆピーク		0	0	peak oil (date when the peak of the world's petroleum production rate is reached)
+石油減耗	せきゆげんもう		0	0	oil depletion
+微減	びげん		0	0	slight reduction; small decrease
+音声器官	おんせいきかん		0	0	speech organ
+ビザンチン教会	ビザンチンきょうかい		0	0	Byzantine Church
+ビザンチン様式	ビザンチンようしき		0	0	Byzantine style (of architecture)
+ビザンチン帝国;ビザンティン帝国;ビザンツ帝国	ビザンチンていこく=ビザンチン帝国;ビザンティンていこく=ビザンティン帝国;ビザンツていこく=ビザンツ帝国		0	0	Byzantine Empire
+ビザンチン美術	ビザンチンびじゅつ		0	0	Byzantine art
+女難の相	じょなんのそう		0	0	a 'seeming' of ill fortune concerning women
+ヒラメ筋;平目筋;比目魚筋	ヒラメきん=ヒラメ筋;ひらめきん=平目筋,比目魚筋		0	0	soleus muscle
+石灰海綿	せっかいかいめん		0	0	calcareous sponge (any sponge of class Calcarea)
+	ビクッと;びくっと;びくりと		0	0	with a start; with a jump
+微小管	びしょうかん		0	0	microtubule
+	ビスクドール;ビスク・ドール		0	0	bisque doll
+憫笑;愍笑	びんしょう		0	0	smiling with pity
+ビルマ戦争	ビルマせんそう		0	0	Burmese Wars (1823-1826, 1852-1853, 1885-1887)
+米英戦争	べいえいせんそう		0	0	War of 1812
+米墨戦争	べいぼくせんそう		0	0	Mexican-American War (1846-1848)
+苗	ミャオ;びょう		0	0	Miao (people); Hmong
+乳草	ちちくさ;チチクサ		0	0	Metaplexis japonica
+女性嫌悪	じょせいけんお		0	0	misogyny
+美化語	びかご		0	0	elegant speech (esp. the use of the prefixes "o-" and "go-"); refined language; polite language
+	ビスコースレーヨン;ビスコース・レーヨン		0	0	viscose rayon
+平均速度	へいきんそくど		0	0	average speed
+石けん石;石鹸石;せっけん石	せっけんせき		0	0	soapstone
+至点	してん		0	0	solstitial point
+	ビチューメン		0	0	bitumen
+米州	べいしゅう		0	0	America (land mass); the Americas
+女性蔑視	じょせいべっし		0	0	discrimination against women; female discrimination
+ＢＧＭ	ビージーエム		3	0	background music; BGM
+石塩	せきえん		0	0	rock salt; halite
+微粒子病	びりゅうしびょう		0	0	pebrine (disease of silkworms)
+微粒子病原体	びりゅうしびょうげんたい		0	0	Nosema bombycis (microsporidian parasite responsible for pebrine)
+微粒子現像	びりゅうしげんぞう		0	0	fine-grain development
+ビオサバールの法則;ビオーサバールの法則;ビオサヴァールの法則	ビオサバールのほうそく=ビオサバールの法則;ビオーサバールのほうそく=ビオーサバールの法則;ビオサヴァールのほうそく=ビオサヴァールの法則		0	0	Biot-Savart law
+音画	おんが		0	0	Tonmalerei (musical imagery)|sound film
+婢;女の子奴	ひ=婢;めのこやつこ		0	0	female servant; housemaid
+石匙;石さじ	いしさじ		0	0	stone knife (Jomon-period tool, shaped like a rice spoon)
+女性専用車両	じょせいせんようしゃりょう		0	0	women-only carriage (e.g. on a train)
+歳差	さいさ		0	0	(phenomenon of) precession of the equinoxes
+歳差運動	さいさうんどう		0	0	(motion of) precession of the equinoxes|precession
+	ビビビッ		0	0	the 'be-be-be' sound of a detector going off|clicking with someone; being compatible
+米の祝い	よねのいわい		0	0	longevity celebration for one's 88th year
+米離れ;コメ離れ	こめばなれ=米離れ;コメばなれ=コメ離れ		0	0	shift away from rice consumption; consumers losing interest in eating rice
+女っ気	おんなっけ		0	0	female presence
+ＢＯＤ	ビーオーディー		0	0	biochemical oxygen demand; BOD|bandwidth-on-demand
+檳榔;蒲葵	びろう;びりょう=檳榔;ほき=蒲葵;あじまさ=檳榔		0	1	Chinese fan palm (Livistona chinensis)
+檳榔	びんろう;びにろう		0	0	areca palm (Areca catechu)|betel palm
+檳榔子	びんろうじ;ビンロウジ		0	1	areca nut|betel nut
+即席ラーメン	そくせきラーメン		0	0	instant noodles; instant ramen
+Ｂ型肝炎	ビーがたかんえん		0	0	hepatitis B
+Ｂ型	ビーがた		0	0	type B (blood, influenza, hepatitis, etc.)
+拳万	げんまん		0	0	pinky swear; pinky promise; linking little fingers to confirm a promise
+女房と畳は新しい方がいい;女房と畳は新しい方が良い;女房と畳は新しいほうがいい;女房と畳は新しい方がよい	にょうぼうとたたみはあたらしいほうがいい=女房と畳は新しい方がいい,女房と畳は新しい方が良い,女房と畳は新しいほうがいい;にょうぼうとたたみはあたらしいほうがよい=女房と畳は新しい方が良い,女房と畳は新しい方がよい		0	0	wives and tatami mats are best when new
+右上がり;右上り	みぎあがり		0	0	rising diagonally up and to the right|growing; expanding; soaring
+	ビオトープ		0	0	biotope
+病気休職	びょうききゅうしょく		0	0	sick leave; sickness leave
+平調	ひょうじょう		0	0	(in Japan) 3rd note of the ancient chromatic scale (approx. E)|hyōjō mode (one of the six main gagaku modes)
+味の薄い	あじのうすい	i	0	0	lightly seasoned
+琵琶鱒	びわます;ビワマス		0	1	biwa trout (Oncorhynchus masou rhodurus); biwa salmon
+白し;白芷	びゃくし;ビャクシ		0	1	bai zhi (Chinese name for angelica species Angelica dahurica); traditional Chinese cure made from the root of this plant|Heracleum nipponicum (species of hogweed)
+平蜘蛛;扁蜘蛛	ひらたぐも;ひらぐも;ヒラタグモ		0	1	Uroctea compactilis (species of araneomorph spider)
+平蜘蛛のよう	ひらぐものよう		0	0	prostrating oneself
+	ビーン		0	0	bean
+	ビーンズ		3	0	beans
+女性団体	じょせいだんたい		0	0	women's organization; women's group; women's movement
+音韻体系	おんいんたいけい		0	0	phoneme system
+美尻	びしり		0	0	beautiful buttocks
+跳鼠	とびねずみ;トビネズミ		0	1	jerboa (any rodent of family Dipodidae)
+曳山;曳き山	ひきやま		0	0	festival float
+石清水祭	いわしみずまつり;いわしみずさい		0	0	Iwashimizu Festival (Sept. 15 festival held at Iwashimizu Hachimangu in Kyoto)
+尾	び		0	0	Chinese "Tail" constellation (one of the 28 mansions)|counter for fish, shrimp, etc.
+柳	りゅう		0	0	Chinese "Willow" constellation (one of the 28 mansions)
+ぬりこ星;柳宿	ぬりこぼし		0	0	Chinese "Willow" constellation (one of the 28 mansions)
+うるき星;女宿	うるきぼし		0	0	Chinese "Girl" constellation (one of the 28 mansions)
+微	び		0	0	minuteness|one millionth
+飛び;跳び	とび		0	0	flying; leaping; flight; leap|zero; naught; oh|flying fish (esp. the Japanese flying fish, Cypselurus agoo)|running out of points (zero or fewer); game ending due to a player running out of points
+	ビーフィーター		0	0	beefeater (brand of gin, warden in the Tower of London)
+	ビジネスレター;ビジネス・レター		0	0	business letter
+年の行った;歳の行った;年のいった	としのいった		0	0	older; elderly
+	ビンバー		0	0	someone whose state is slightly poorer than regular poverty|2nd degree poverty
+拳	けん		0	0	hand game (e.g. rock-paper-scissors)
+編木;拍板	びんざさら		0	0	percussion instrument made of small pieces wood strung together
+備前焼	びぜんやき		0	0	Bizen ware (type of pottery)
+平滑筋	へいかつきん		0	0	smooth muscle
+石にかじりついてでも;石に齧りついてでも;石に齧り付いてでも	いしにかじりついてでも		0	0	come hell or high water
+味	み		0	0	(sense of) taste|counter for food, drink, medicine, etc.
+米菓	べいか		0	0	rice cracker
+至	し		0	0	to ...
+翳;刺羽;指羽	さしは;さしば;えい=翳;は=翳		0	0	large fan-shaped object held by an attendant and used to conceal the face of a noble, etc.
+即	そく		0	0	instantly; immediately; at once|equals; means; is|oneness (of two opposing things); inseparability
+音楽界	おんがくかい		0	0	the world of music; the music world
+平文	へいぶん;ひらぶん		0	0	plain text; unciphered text
+平文	ひょうもん;ひらもん		0	0	type of lacquer ware
+米国車	べいこくしゃ		0	0	American car
+ビン南語;ミン南語;閩南語	ビンなんご=ビン南語,閩南語;ミンなんご=ミン南語,閩南語		0	0	Southern Min; Minnan; southern branch of Min Chinese
+女学院	じょがくいん		0	0	girls college (esp. in names of Christian schools)
+鋳塊	ちゅうかい		0	0	ingot; pig
+大鳥;鳳;鵬;鴻;凰	おおとり		0	0	large bird|peng (in Chinese mythology, giant bird said to transform from a fish)|fenghuang (Chinese phoenix)
+女性警察官	じょせいけいさつかん		0	0	policewoman
+音楽配信	おんがくはいしん		0	0	online music distribution
+音義	おんぎ		0	0	kanji reading and meaning
+石道	いしみち		0	0	stony path; stony road
+微化石	びかせき		0	0	microfossil
+裳階;裳層	もこし;しょうかい		0	0	pent roof (below the true roof of a pagoda, etc.)
+ビーム球	ビームきゅう		0	0	spotlight bulb (e.g. in interior lighting)
+眇たる	びょうたる		0	0	small; minute; tiny; little
+ＢＳＥ	ビーエスイー		0	0	bovine spongiform encephalopathy; BSE
+瓶ビール	びんビール		0	0	bottled beer; bottle beer
+泳動	えいどう		0	0	migration; movement; phoresis
+味覚音痴	みかくおんち		0	0	having no sense of taste
+白毫;白亳	びゃくごう		0	0	whorl of white hair on the forehead of the Buddha, represented by a white precious stone on statues of Buddha; urna
+跳ね板	はねいた		0	0	springboard
+米粉	ビーフン		0	0	rice vermicelli; rice noodles
+速乾;即乾	そっかん		0	0	drying quickly
+Ｂスプライン関数	ビースプラインかんすう		0	0	B-spline
+	ビーアールアイ		0	0	BRI
+	ビーアイエス		0	0	BIS
+	ビーアイエスディーエヌ		0	0	B-ISDN
+	ビーアイダブリュー		0	0	BIW
+	ビーイーアール		0	0	BER
+	ビーエスシー		0	0	BSC
+	ビーエスディー		0	0	BSD
+	ビーエヌシーコネクタ		0	0	BNC connector
+ＢＭＰ	ビーエムピー		0	0	BMP (file format); bitmap image file
+	ビーコンステーション;ビーコン・ステーション		0	0	beaconing station
+ｂｃｃ	ビーシーシー		0	0	bcc (email); blind carbon copy
+	ビーシーディーコード		0	0	BCD code
+	ビーツリー		0	0	B-tree
+	ビートリーブ		0	0	Btrieve
+	ビーナスピー		0	0	VENUS-P
+	ビーピーエス		0	0	bps
+	ビープコード;ビープ・コード		0	0	beep code
+	ビープラス;ビー・プラス		0	0	B plus
+ビープ音	ビープおん		0	0	beep
+ビームペネトレーションＣＲＴ	ビームペネトレーションシーアルティー		0	0	beam penetration CRT
+	ビィルトイン		0	0	built-in
+	ビオーエス		0	0	BeOS
+	ビジジェニック		0	0	Visigenic
+	ビジネスアナリスト;ビジネス・アナリスト		0	0	business analyst
+	ビジネスアプリケーション;ビジネス・アプリケーション		0	0	business applications
+	ビジネスインテリジェンス;ビジネス・インテリジェンス		0	0	business intelligence
+	ビジネストラヒック;ビジネス・トラヒック		0	0	business traffic
+	ビジネスプロセス;ビジネス・プロセス		0	0	business process
+	ビジネスモデリングオブジェクト		0	0	business modeling objects
+	ビジネスユーザ;ビジネス・ユーザ		0	0	business user
+	ビジネスロジック;ビジネス・ロジック		0	0	business logic
+	ビジブローカー		0	0	VisiBroker
+	ビジュアルシープラプラ;ビジュアル・シープラプラ		0	0	Visual C++
+	ビジュアルシェル;ビジュアル・シェル		0	0	visual shell
+	ビッグエンディアン		0	0	big-endian
+ビッグエンディアン式	ビッグエンディアンしき		0	0	big endian
+	ビッグブルー;ビッグ・ブルー		0	0	Big Blue
+	ビッグローブ		0	0	BIGLOBE
+	ビットストリーム		0	0	bitstream
+	ビットトランスペアレンシー;ビット・トランスペアレンシー		0	0	bit transparency
+	ビットパターン		0	0	bit-pattern
+	ビットパリティ;ビット・パリティ		0	0	bit parity
+	ビットフィールド		0	0	bit-field
+	ビットブリット		0	0	BitBlt
+	ビットプレーン;ビット・プレーン		0	0	bit plane
+	ビットマスク;ビット・マスク		0	0	bit mask
+	ビットマップディスプレイ;ビットマップ・ディスプレイ		0	0	bit-mapped display
+	ビットマップフォント;ビットマップ・フォント		0	0	bit-mapped font
+	ビットレート;ビットレイト;ビット・レート;ビット・レイト		0	0	bit rate
+ビット位置	ビットいち		0	0	bit position
+ビット演算	ビットえんざん		0	0	bit operation
+ビット構成	ビットこうせい		0	0	bit configuration
+ビット組み	ビットくみ		0	0	bit combination
+ビット組合せ	ビットくみあわせ		0	0	bit combination
+ビット単位	ビットたんい		0	0	bitwise
+ビット長	ビットちょう		0	0	bit length
+ビット番号	ビットばんごう		0	0	bit number
+ビット密度	ビットみつど		0	0	bit density; recording density
+ビット列	ビットれつ		0	0	bit stream; binary digit string
+ビット列型	ビットれつがた		0	0	bitstring type
+	ビップス		0	0	BIPS
+ビデオＢＩＯＳ	ビデオバイオス		0	0	video BIOS; VBIOS
+ビデオＣＤ	ビデオシーディー		0	0	video CD
+ビデオＲＡＭ	ビデオラム		0	0	video random access memory; VRAM
+	ビデオアダプタ;ビデオ・アダプタ		0	0	video adapter
+	ビデオオーバーレイ;ビデオ・オーバーレイ		0	0	video overlay
+	ビデオカード;ビデオ・カード		0	0	video card; graphics card|video capture card
+	ビデオキャプチャ;ビデオ・キャプチャ		0	0	video capture
+	ビデオキャプチャーボード;ビデオ・キャプチャー・ボード		0	0	video capture board
+	ビデオサーバー;ビデオサーバ;ビデオ・サーバー;ビデオ・サーバ		0	0	video server
+	ビデオシーディー		0	0	VideoCD
+	ビデオディスプレイカード;ビデオ・ディスプレイ・カード		0	0	video display card
+	ビデオバッファ;ビデオ・バッファ		0	0	video buffer
+	ビデオプリンタ;ビデオ・プリンタ		0	0	video printer
+	ビデオヘッド;ビデオ・ヘッド		0	0	video head
+	ビデオボード;ビデオ・ボード		0	0	video card; graphics card
+	ビデオライブラリ;ビデオ・ライブラリ		0	0	video library
+	ビデオリンク;ビデオ・リンク		0	0	video link
+ビデオ会議	ビデオかいぎ		0	0	video conference
+ビデオ会議システム	ビデオかいぎシステム		0	0	video conferencing system
+ビデオ同期装置	ビデオどうきそうち		0	0	genlock; generation lock
+	ビブリッド		0	0	biblid
+ビューイング変換	ビューイングへんかん		0	0	viewing transformation; normalization transformation; window-to-viewport transformation
+	ビューウィンドウ;ビュー・ウィンドウ		0	0	view window
+	ビューポート		0	0	viewport
+ビュー基準座標系	ビューきじゅんざひょうけい		0	0	view reference coordinates
+ビュー基準点	ビューきじゅんてん		0	0	view reference point
+ビュー指標	ビューしひょう		0	0	view index
+ビュー写像変換行列	ビューしゃぞうへんかんぎょうれつ		0	0	view mapping matrix
+ビュー上方向定義ベクトル	ビューじょうほうこうていぎベクトル		0	0	view up vector
+ビュー定義表	ビューていぎひょう		0	0	view table
+ビュー表現	ビューひょうげん		0	0	view representation
+ビュー平面	ビューへいめん		0	0	view plane
+ビュー平面法線	ビューへいめんほうせん		0	0	view plane normal
+ビュー変換入力優先度	ビューへんかんにゅうりょくゆうせんど		0	0	view transformation input priority
+ビュー方向変換行列	ビューほうこうへんかんぎょうれつ		0	0	view orientation matrix
+ビュー立体	ビューりったい		0	0	view volume
+	ビルド		0	0	build
+ビルド番号	ビルドばんごう		0	0	build number
+右シフト	みぎシフト		0	0	right shift (bitwise, arithmetic)
+右下隅	みぎしたすみ		0	0	bottom right corner
+右手座標系	みぎてざひょうけい		0	0	right-handed coordinate system
+右上隅	みぎうえすみ		0	0	top right corner
+右揃え	みぎそろえ		0	0	right justification
+右大括弧	みぎだいかっこ		0	0	closing bracket
+右方端	うほうたん		0	0	right hand edge
+音楽ソフト	おんがくソフト		0	0	music software
+音源モジュール	おんげんモジュール		0	0	tone generator module
+音声チャネル	おんせいチャネル		0	0	voice channel
+音声トラック	おんじょうトラック		0	0	soundtrack
+音声ネットワーク	おんせいネットワーク		0	0	voice network
+音声ファイル	おんせいファイル		0	0	sound file
+音声メール	おんせいメール		0	0	voice mail; voicemail
+音声メイルボックス	おんせいメイルボックス		0	0	voice mailbox
+音声応答ユニット	おんせいおうとうユニット		0	0	ARU; Audio Response Unit
+音声応答装置	おんせいおうとうそうち		0	0	audio response unit
+音声会議システム	おんじょうかいぎシステム		0	0	voice conferencing system
+音声合成	おんせいごうせい		0	0	speech synthesis; voice synthesis
+音声合成装置	おんせいごうせいそうち		0	0	speech synthesizer
+音声処理技術	おんせいしょりぎじゅつ		0	0	voice processing technology
+音声転送	おんせいてんそう		0	0	voice transmission
+音声認識技術	おんせいにんしきぎじゅつ		0	0	voice recognition technology
+音声符号化	おんせいふごうか		0	0	voice encoding
+音量調節	おんりょうちょうせつ		0	0	volume control
+詳細課金データ	しょうさいかきんデータ		0	0	detailed billing data
+詳細設計	しょうさいせっけい		0	0	detailed design
+詳細説明	しょうさいせつめい		0	0	detailed explanation
+畳み込み	たたみこみ		0	0	convolution|taking in a sail; reefing a sail
+畳み込み定理	たたみこみていり		0	0	convolution theorem
+畳み込み符号	たたみこみふごう		0	0	convolutional code
+図形エディタ;図形エディター	ずけいエディタ=図形エディタ;ずけいエディター=図形エディター		0	0	image editor
+図形記号	ずけいきごう		0	0	graphic symbol
+図形記述子	ずけいきじゅつし		0	0	picture descriptor; PD
+図形処理	ずけいしょり		0	0	computer graphics
+図形表示装置	ずけいひょうじそうち		0	0	graphic display (device)
+図形文字	ずけいもじ		0	0	graphic character
+図形文字列	ずけいもじれつ		0	0	graphic character string
+図形要素	ずけいようそ		0	0	graphic element
+図書館システム	としょかんシステム		0	0	library system
+図書館ネットワーク	としょかんネットワーク		0	0	library network
+図表一覧	ずひょういちらん		0	0	list of illustrations
+想定小数点	そうていしょうすうてん		0	0	assumed decimal point
+即接続	そくせつぞく		0	0	immediate connection; direct connection
+即値アドレス	そくちアドレス		0	0	immediate address
+即値データ	そくちデータ		0	0	immediate data
+即値命令	そくちめいれい		0	0	immediate instruction
+描画パイプライン	びょうがパイプライン		0	0	rendering pipeline
+描画ヘッド	びょうがヘッド		0	0	plotting head
+描画色モデル	びょうがいろモデル		0	0	rendering colour model
+描画像	びょうがぞう		0	0	image
+平均アクセス時間	へいきんアクセスじかん		0	0	mean access time
+平均シーク時間	へいきんシークじかん		0	0	average of seek time
+平均トラヒック	へいきんトラヒック		0	0	average traffic
+平均ビットレート	へいきんビットレート		0	0	mean bit-rate
+平均レート	へいきんレート		0	0	average rate
+平均化	へいきんか		0	0	averaging; levelling (off); equalization; standardization
+平均故障間隔	へいきんこしょうかんかく		0	0	mean time between failures; MTBF
+平均故障時間	へいきんこしょうじかん		0	0	mean time to repair; MTTR
+平均光パワー	へいきんひかりパワー		0	0	average power
+平均修復時間	へいきんしゅうふくじかん		0	0	mean time to repair; MTTR
+平均修理時間	へいきんしゅうりじかん		0	0	mean time to repair; MTTR
+平均情報量	へいきんじょうほうりょう		0	0	entropy; mean information content; average information content
+平均伝達情報量	へいきんでんたつじょうほうりょう		0	0	mean transinformation (content); average transinformation (content)
+平行光源	へいこうこうげん		0	0	directional light source
+平行変換	へいこうへんかん		0	0	parallel transformation
+平衡誤差	へいこうごさ		0	0	balanced error
+平衡的誤差	へいこうてきごさ		0	0	balanced error
+平面プロッタ	へいめんプロッタ		0	0	flatbed plotter
+平面作図装置	へいめんさくずそうち		0	0	flatbed plotter
+米政府	べいせいふ		0	0	U.S. government
+音響心理学	おんきょうしんりがく		0	0	psychoacoustics
+	ビッチ		0	0	slut; floozie; ho; easy lay|bitch; witch; overbearing woman
+微睡	まどろみ;びすい		0	1	doze; nap; slumber
+美腰	びこし		0	0	slim waist; beautiful waistline
+	ビルベリー		0	0	bilberry; European blueberry
+陳列棟	ちんれつとう		0	0	gallery; exhibition hall
+未央柳;美容柳	びようやなぎ;びょうやなぎ;ビヨウヤナギ;ビョウヤナギ		0	1	Chinese hypericum (Hypericum monogynum)
+想像に任せる	そうぞうにまかせる	1	0	0	to leave to one's imagination
+裳着	もぎ		0	0	Heian period coming-of-age ceremony for girls
+思いを遂げる;想いを遂げる	おもいをとげる	1	0	0	to achieve one's desire
+平たく言えば	ひらたくいえば		0	0	in plain words; in plain terms; put simply
+敏腕を振るう	びんわんをふるう	5	0	0	to show one's competence; to demonstrate one's skill
+	ビシャビシャ;びしゃびしゃ		0	0	soaked; drenched; sopping; slushy|splashing; sloshing
+ビニール製	ビニールせい		0	0	plastic (usu. of bags); vinyl
+想定外	そうていがい		0	0	beyond expectations; beyond what one expected; not foreseen; exceeding assumptions
+柳に風	やなぎにかぜ		0	0	handling things without making waves; taking in one's stride
+音頭取り	おんどとり		0	0	taking the lead; leadership; leader; pacemaker|chorus leader
+平和憲法	へいわけんぽう		0	0	pacifist constitution (often applied to the Japanese constitution); constitution which outlaws use of arms
+	びる	1	0	0	to seem to be ...; to become like ...; to behave as ...
+女子	めこ;メコ		0	1	girl
+即す	そくす	5	0	0	to conform to; to agree with; to be adapted to; to be based on
+即自	そくじ		0	0	thing in itself (philosophy)
+右図	うず		0	0	map on the right; chart on the right
+乳飲料	にゅういんりょう		0	0	milk beverage; milk product with added vitamins or flavour
+鋳鍛鋼	ちゅうたんこう		0	0	cast and forged steel
+詳査	しょうさ		0	0	to examine in full detail
+女院	にょういん;にょいん		0	0	woman bestowed with the title "in" (usu. the empress, imperial princesses, etc.)
+	ビレー		0	0	belaying; belay
+石菖	せきしょう;セキショウ		0	1	Japanese sweet flag (Acorus gramineus)
+図工室	ずこうしつ		0	0	drawing and manual arts room; arts and craft room
+歳月流るる如し	さいげつながるるごとし		0	0	Time flies
+至誠天に通ず	しせいてんにつうず		0	0	sincerity can move heaven
+女の一念岩をも通す	おんなのいちねんいわをもとおす		0	0	women will have their wills
+女の髪の毛には大象も繋がる;女の髪の毛には大象もつながる	おんなのかみのけにはたいぞうもつながる		0	0	no man can resist the lure of a woman
+女は弱しされど母は強し;女は弱し然れど母は強し	おんなはよわしされどはははつよし		0	0	though the woman is weak, the mother is strong
+女三人寄れば姦し	おんなさんにんよればかしまし		0	0	three women make a market
+柳の下にいつも泥鰌はいない;柳の下に何時も泥鰌は居ない	やなぎのしたにいつもどじょうはいない		0	0	a fox is not taken twice in the same snare; there are no birds in last year's nest; there aren't always loach under the willow tree; good luck does not always repeat itself
+ビタミンＢ１２	ビタミンビーじゅうに		0	0	vitamin B12
+ビタミンＥ	ビタミンイー		0	0	vitamin E
+ビタミンＡ	ビタミンエー		0	0	vitamin A
+ビタミンＨ	ビタミンエッチ		0	0	vitamin H
+ビタミンＭ	ビタミンエム		0	0	vitamin M
+ビタミンＬ	ビタミンエル		0	0	vitamin L (anthranilic acid)
+ビタミンＫ	ビタミンケー		0	0	vitamin K
+ビタミン欠乏症	ビタミンけつぼうしょう		0	0	vitamin deficiency disease; avitaminosis; hypovitaminosis
+ビタミンＣ	ビタミンシー		0	0	vitamin C
+ビタミンＤ	ビタミンディー		0	0	vitamin D
+ビタミンＰ	ビタミンピー		0	0	vitamin P; bioflavonoids (as formerly regarded collectively as a vitamin)
+ビタミンＢ１	ビタミンビーいち		0	0	vitamin B1
+ビタミンＢ２	ビタミンビーに		0	0	vitamin B2
+ビタミンＢ複合体	ビタミンビーふくごうたい		0	0	vitamin B complex
+ビタミンＢ群	ビタミンビーぐん		0	0	vitamin B group
+ビタミンＢ６	ビタミンビーろく		0	0	vitamin B6
+味噌たき;味噌炊き	みそたき		0	0	annual event of miso-making|first steps of miso making, from simmering the beans to fermentation
+音圧	おんあつ		0	0	sound pressure; acoustic pressure
+音圧レベル	おんあつレベル		0	0	sound pressure level (usu. measured in decibel); SPL
+音圧レベル計	おんあつレベルけい		0	0	sound-level meter; sound pressure meter
+敏感肌	びんかんはだ		0	0	sensitive skin
+女運	おんなうん		0	0	luck with women
+秒殺	びょうさつ		0	0	winning in a flash; instant defeat
+平和ボケ;平和呆け;平和ぼけ	へいわボケ=平和ボケ;へいわぼけ=平和呆け,平和ぼけ		0	0	peace at any price (attitude)|peace idiot; peace senility; complacency about peace
+平面アンテナ	へいめんアンテナ		0	0	planar antenna
+びっくり箱	びっくりばこ		0	0	jack-in-the-box; jack-in-a-box
+石油プラットフォーム	せきゆプラットフォーム		0	0	oil platform; oil rig
+	ビリルビン		0	0	bilirubin
+鼻科学	びかがく		0	0	rhinology; nasology
+白蓮教	びゃくれんきょう		0	0	White Lotus Society
+女顔	おんながお		0	0	feminine features; having a girl's face (for a man); girly face
+図書カード	としょカード		0	0	pre-paid card for purchasing books; Tosho card|library book index card
+音声下言語	おんせいかげんご		0	0	subvocal speech
+平和宣言	へいわせんげん		0	0	peace declaration
+扁爪;平爪	ひらづめ		0	0	nail (e.g. fingernail, toenail)
+微弱電波	びじゃくでんぱ		0	0	low-power transmission; weak signals
+尾肢	びし		0	0	uropod
+尾扇	びせん		0	0	tail fan
+尾節	びせつ		0	0	telson
+鼻涙管	びるいかん		0	0	nasolacrimal duct; tear duct
+跳ね起き	はねおき		0	0	kip-up (acrobatics)
+平積み	ひらづみ		0	0	stacking flat and face up (magazines, books, etc.)
+石細胞	せきさいぼう		0	0	stone cell
+病態生理学	びょうたいせいりがく		0	0	pathophysiology
+病理生理学	びょうりせいりがく		0	0	pathophysiology
+音声生理学	おんせいせいりがく		0	0	speech physiology
+乳漿	にゅうしょう		0	0	whey; milk serum
+	ビーフウェリントン;ビーフ・ウェリントン		0	0	beef Wellington
+音声ファイルフォーマット	おんせいファイルフォーマット		0	0	audio file format
+乳腺症	にゅうせんしょう		0	0	mastopathy
+尾椎	びつい		0	0	caudal vertebra
+石鰈	いしがれい;イシガレイ		0	0	stone flounder (Kareius bicoloratus)
+Ｂ５２	ビーごじゅうに		0	0	B-52 Stratofortress; B-52 Bomber
+鋳鉄管	ちゅうてつかん		0	0	cast-iron pipe
+備長	びんちょう		0	0	high-grade charcoal produced from ubame oak (Quercus phillyraeoides)
+想像がつく;想像が付く	そうぞうがつく	5	0	0	to be imaginable; to be conceivable
+石抱き	いしだき		0	0	form of torture in which the victim kneels on triangular wedges and stone slabs are placed on their lap
+杳	よう		0	0	dark; not understood; unknown
+	ビルゼン		0	0	virgin (esp. the Virgin Mary)
+石製品	せきせいひん		0	0	stone artifact; article made of stone
+	びたびた		0	0	drenched; soaked|romantically
+聳立	しょうりつ		0	0	being conspicuously tall
+美容室	びようしつ		0	0	beauty parlor
+ビタミンＤ２	ビタミンディーに		0	0	vitamin D2
+ビタミンＤ３	ビタミンディーさん		0	0	vitamin D3
+石黄	せきおう		0	0	orpiment
+ビン底メガネ;瓶底メガネ;瓶底眼鏡	ビンぞこメガネ=ビン底メガネ;びんぞこメガネ=瓶底メガネ;びんぞこめがね=瓶底眼鏡		0	0	thick glasses; bottle bottom glasses
+聳やかす	そびやかす	5	0	1	to raise (usu. one's shoulders, with a jaunty, swaggering effect)
+ＢＳＬ	ビーエスエル		0	0	biosafety level; BSL
+味噌玉	みそだま		0	0	miso ball; bean paste ball
+	ビーチサンダル;ビーチ・サンダル		3	0	beach sandals; flip-flops; thongs; pluggers
+	ビーティングリード;ビーティング・リード		0	0	beating reed
+ビート族	ビートぞく		0	0	beatniks
+	ビヤスタンド;ビヤ・スタンド		0	0	beer stand
+	ビギニング		0	0	beginning
+	ビューグル		0	0	bugle
+	ビルダーリング		0	0	buildering
+	ビュレット		0	0	burette; buret
+	ビジネスランチ;ビジネス・ランチ		0	0	business lunch
+味噌樽	みそだる		0	0	miso barrel
+尾索類	びさくるい		0	0	urochordates
+	ヴィオラダガンバ;ビオラダガンバ;ヴィオラ・ダ・ガンバ;ビオラ・ダ・ガンバ		0	0	viola da gamba
+	ビオロンチェロ		0	0	violoncello
+	ピエタ;ビエタ		0	0	Pieta
+	ビエラ		0	0	Viyella
+ビタミン過剰症	ビタミンかじょうしょう		0	0	hypervitaminosis
+	ビーチボール;ビーチ・ボール		0	0	beach ball
+	ビーチガウン;ビーチ・ガウン		0	0	beach gown
+	ビーチタオル;ビーチ・タオル		0	0	beach towel
+	ビームライフル;ビーム・ライフル		0	0	beam rifle
+	ビアデッドコリー		0	0	bearded collie
+	ビーター		0	0	beater
+	ビーフカツレツ;ビーフ・カツレツ		0	0	beef cutlet (usu. deep-fried and breaded)
+	ビヤマグ;ビアマグ;ビヤ・マグ;ビア・マグ		0	0	beer mug
+	ビーツ		0	0	beets|beats
+	ビヒモス		0	0	behemoth
+	ビッグゲーム;ビッグ・ゲーム		0	0	big game
+	ビルジキール		0	0	bilge-keel
+	ビルジ		0	0	bilge
+	ビレット		0	0	billet
+	ビオス		0	0	bios
+	ビオチン		0	0	biotin
+	ビフェニル		0	0	biphenyl
+	ビヒクル		0	0	(ink) vehicle
+	ビブラフォン;ヴィブラフォン;ヴァイブラフォン;バイブラフォン;ビブラホン;ヴィブラホン;ヴィブラフォーン;ビブラフォーン;ヴィブラホーン;ヴァイブラホン;ヴァイブラフォーン		0	0	vibraphone; vibes
+	ビブリオ		0	0	vibrio
+	ビクティム		0	0	victim
+	ビクトリーラン;ビクトリー・ラン		0	0	victory run
+	ビデオプロジェクター;ビデオ・プロジェクター		0	0	video projector
+	ビネグレットソース		0	0	vinaigrette sauce
+	ヴィオラダモーレ;ビオラダモーレ;ヴィオラ・ダモーレ;ビオラ・ダモーレ		0	0	viola d'amore
+	ヴィオロン;ビオロン		0	0	violin
+	ビリジアン		0	0	viridian
+	ビスタ		0	0	vista
+乳房撮影	にゅうぼうさつえい;ちぶささつえい		0	0	mammography
+	ビルディングオートメーション;ビルディング・オートメーション		0	0	building automation
+	ビンブラスチン		0	0	vinblastine
+	ビンクリスチン		0	0	vincristine
+ビザンチン建築	ビザンチンけんちく		0	0	Byzantine architecture
+	ヴィヴァーチェ;ビバーチェ;ヴィバーチェ		0	0	vivace
+鳳凰木;鳳凰樹	ほうおうぼく;ホウオウボク		0	1	royal poinciana (Delonix regia); flamboyant
+鋲締め機	びょうじめき		0	0	riveter; riveting machine
+鋲打ち機	びょううちき		0	0	riveter; riveting machine
+片;枚	びら;ビラ		0	1	bill; handbill; flier; flyer
+鬢髪	びんぱつ		0	0	hair at the temples; hair at the sides of the head
+至上者	しじょうしゃ		0	0	Supreme Being
+至上神	しじょうしん		0	0	supreme deity
+石決明	せっけつめい		0	0	powdered abalone shell (used in Chinese medicine)
+石油ランプ	せきゆランプ		0	0	oil lamp
+米トン;米噸	べいトン		0	0	short ton
+平民的	へいみんてき		0	0	common; plebeian
+平俗	へいぞく		0	0	commonplace; ordinary; trite|informal and easy to understand (of writing, etc.)
+平歯車	ひらはぐるま		0	0	spur gear
+平衡定数	へいこうていすう		0	0	equilibrium constant
+平均偏差	へいきんへんさ		0	0	mean deviation
+平均太陽	へいきんたいよう		0	0	mean sun
+平ったい	ひらったい	i	0	0	flat; even; level; smooth|plain (speech, etc.); simple
+石材店	せきざいてん		0	0	stonemason
+至近要因	しきんよういん		0	0	proximate cause
+女性運動	じょせいうんどう		0	0	women's movement
+女性運動家	じょせいうんどうか		0	0	women's movement activist; feminist activist
+女性同性愛者	じょせいどうせいあいしゃ		0	0	lesbian
+	びしり		0	0	with a snap; (break) cleanly|(rejecting) sternly; flatly|smartly; (dressing up) well
+味噌を擂る;味噌をする	みそをする	5	0	0	to lick someone's boots; to flatter
+病理解剖学	びょうりかいぼうがく		0	0	morbid anatomy
+美術史家	びじゅつしか		0	0	art historian
+石百足;石蜈蚣	いしむかで;イシムカデ		0	1	stone centipede (Lithobiomorpha spp.)
+音声処理	おんせいしょり		0	0	voice processing
+平曲	へいきょく		0	0	chanting of the Heike Monogatari to biwa accompaniment
+平家琵琶	へいけびわ		0	0	Heike biwa; Heike lute; biwa with 4 strings and 5 frets, esp. for accompanying the Heike Monogatari|chanting of the Heike Monogatari to biwa accompaniment
+ビスケット生地	ビスケットきじ		0	0	cookie dough; biscuit dough
+ビクトリア女王誕生日	ビクトリアじょおうたんじょうび		0	0	Victoria Day (Canadian public holiday)
+美君	びくん		0	0	beautiful women
+音楽学校	おんがくがっこう		0	0	school of music; academy of music; conservatory
+音響測深儀	おんきょうそくしんぎ		0	0	echo sounder
+音素体系	おんそたいけい		0	0	phonemic system; phoneme system
+病児	びょうじ		0	0	sick child
+乳糖不耐症	にゅうとうふたいしょう		0	0	lactose intolerance
+美品	びひん		0	0	like-new item; used item in mint condition|beautiful item
+乳化重合	にゅうかじゅうごう		0	0	emulsion polymerization
+跳地鼠	はねじねずみ;ハネジネズミ		0	1	elephant shrew (Macroscelididae spp.)
+平胸類	へいきょうるい		0	0	ratites
+鼻中隔	びちゅうかく		0	0	nasal septum
+	ビーチク		0	0	nipple
+	ビーチクラフト;ビーチ・クラフト		0	0	surface craft
+味噌糞;ミソ糞;味噌クソ	みそくそ=味噌糞;ミソくそ=ミソ糞;みそクソ=味噌クソ;ミソクソ		0	0	harsh; severe (e.g. criticism, verbal attack)|jumble; mess
+米麹;米こうじ	こめこうじ		0	0	kōji; malted rice
+女陰	じょいん;にょいん		0	0	female genitals; vulva
+図式的	ずしきてき		0	0	simplistic
+米連邦準備理事会	べいれんぽうじゅんびりじかい		0	0	U.S. Federal Reserve Board
+女同士;女どうし	おんなどうし		0	0	fellow women|between women; among women; woman-to-woman
+	ビスチェ;ビュスチエ		0	0	bustier
+音響調整卓	おんきょうちょうせいたく		0	0	mixing board (console, desk); (audio) mixer
+音声調整卓	おんせいちょうせいたく		0	0	mixing board (console, desk); (audio) mixer
+音色等化回路;音色等価回路	おんしょくとうかかいろ		0	0	audio equalizer circuit; sound equalizer circuit
+音色等化器	おんしょくとうかき		0	0	audio equalizer; sound equalizer
+音響設備	おんきょうせつび		0	0	audio equipment
+平仄を合わせる	ひょうそくをあわせる	1	0	0	to bring to same level; to harmonize
+平和的生存権	へいわてきせいぞんけん		0	0	right to live in peace
+女犯	にょぼん		0	0	sin of having sexual relations with a woman (for a Buddhist priest)
+備忘価額	びぼうかがく		0	0	residual value; scrap value; memorandum price; memorandum value
+歳徳神	としとくじん;とんどさん		0	0	goddess of (lucky) directions
+乳白ガラス	にゅうはくガラス		0	0	opal glass
+音便形	おんびんけい		0	0	euphonic change form
+女子用	じょしよう		0	0	for women
+瓶掛	びんかけ		0	0	instrument used in tea ceremony
+ＢＬ	ビーエル		0	0	male homosexuality|bill of lading; BL
+謬妄	びゅうもう		0	0	fallacy; conjecture|baseless thing; random thing
+即身仏	そくしんぶつ		0	0	monks who practise austerity to the point of death and mummification
+石獣	せきじゅう		0	0	stone image of an animal; stone figures of animals
+石人	せきじん;いしひと		0	0	stone image of people
+	ビキニモデル;ビキニ・モデル		0	0	bikini model
+石製	せきせい		0	0	stone; made of stone
+至適	してき		0	0	optimal; optimum
+音もなく	おともなく		0	0	quietly; soundlessly
+平均演色評価数	へいきんえんしょくひょうかすう		0	0	general colour rendering index (color)
+ビーム伝搬法	ビームでんぱんほう		0	0	beam propagation method; BPM
+女子高校	じょしこうこう		0	0	girls' high school
+贔屓	びいき		0	0	liking something; being partial to something; -phile
+廟	びょう		0	0	mausoleum|shrine|the (imperial) court
+	ビデオメッセージ;ビデオ・メッセージ		0	0	video message
+至日	しじつ		0	0	day of the solstice
+	ビューブランメル;ボウブラメル		0	0	Beaubrummel (damselfish species, Stegastes flavilatus)
+	ビューグレゴリー		0	0	beaugregory (Stegastes leucostictus)
+音楽民族学	おんがくみんぞくがく		0	0	ethnomusicology
+微分積分学	びぶんせきぶんがく		0	0	calculus
+平撞木鮫	ひらしゅもくざめ;ヒラシュモクザメ		0	1	great hammerhead (Sphyrna mokarran, the largest species of hammerhead shark)
+	ビアフラドクターフィッシュ		0	0	Biafra doctorfish (Prionurus biafraensis, species of Eastern Atlantic tang)
+石炭袋	せきたんぶくろ		0	0	Coalsack Nebula|coal sack; coal bag
+平鱸	ひらすずき;ヒラスズキ		0	1	blackfin sea bass (Lateolabrax latus)
+美人画	びじんが		0	0	ukiyoe of beautiful women; bijin-ga
+	ビーフパティ;ビーフ・パティ		0	0	beef patty
+石つぶて;石礫	いしつぶて		0	0	throwing stone; sling stone; slingshot; pellet
+	ビューラー		0	0	eyelash curler
+石打ち刑	いしうちけい		0	0	stoning (punishment)
+歳殺	さいせつ		0	0	Saisetsu; one of the eight gods of the koyomi
+歳破	さいは		0	0	Saiha; one of the eight gods of the koyomi
+歳刑	さいきょう		0	0	Saikyō; one of the eight gods of the koyomi
+図譜	ずふ		0	0	illustrated reference book; illustrated catalog
+微地形	びちけい		0	0	microtopography; microrelief
+鼻瘤	びりゅう		0	0	rhinophyma; red swollen nose (often associated with alcoholism)
+ざくろ鼻;石榴鼻	ざくろばな		0	0	rhinophyma; red swollen nose (often associated with alcoholism)
+平ゴム	ひらゴム		0	0	sewing elastic; flat bands of elastic for sewing in cuffs, etc.
+平瓦	ひらがわら		0	0	concave roof tile
+女言葉;女ことば	おんなことば		0	0	women's language; word used by women
+石塁	せきるい		0	0	stone fort
+渺茫	びょうぼう		0	0	vast; boundless
+柳葉	やないば;やなぎば;りゅうよう		0	0	willow-leaf arrowhead|part of a Japanese stirrup|willow leaf
+石碣	せっけつ		0	0	stone monument; gravestone; tombstone
+平打ち	ひらうち		0	0	blow striking with the flat of the sword|to slap|metal flattened by striking|tape; flat braid|type of flat ornamental hairpin made of silver and inscribed with a clan's crest or patterns of birds and flowers
+女君;妻君	めぎみ		0	0	someone else's daughter|one's wife
+女連れ;女づれ	おんなづれ		0	0	accompanied by a woman; accompanied by women
+俳風;誹風	はいふう		0	0	style of a haikai or haiku poem
+女牢	おんなろう		0	0	jail for women (Edo period)
+女部屋	おんなべや		0	0	room for female servants|room where there are women|jail for women
+女皇	じょこう		0	0	empress; queen
+女神子;女巫	おんなみこ		0	0	medium; sorceress
+	ビシャン;びしゃん		0	0	bush hammer
+平城	ひらじろ;ひらじょう		0	0	castle on the plains
+平山城	ひらやまじろ;ひらさんじょう		0	0	castle on a hill in the plains; flatland-mountain castle
+年神;歳神	としがみ		0	0	kami celebrated at the beginning of New Year (usu. to pray for a good harvest)|goddess of (lucky) directions
+	ビジネススーツ;ビジネス・スーツ		0	0	business suit
+石蓋	いしぶた		0	0	capstone in a cist (archaeology); dolmen burial chamber
+跳ね上げる	はねあげる	1	0	0	to churn up; to strike up; to throw up|to tip up; to flip up
+跳ね上げ	はねあげ		0	0	flip-up; fold-up; tip-up; top-hinged (e.g. window)
+賓頭盧	びんずる		0	0	Pindola; Pindola Bharadvaja (one of four Arhats asked by the Buddha to remain in the world to propagate Buddhist law)
+音高	おんこう		0	0	pitch (of a sound)
+女髪結い;女髪結	おんなかみゆい		0	0	female hairdresser; coiffeuse
+石英ガラス	せきえいガラス		0	0	fused silica; fused quartz; quartz glass; silica glass
+病兵	びょうへい		0	0	sick soldier
+平安宮	へいあんきゅう		0	0	Heian Imperial Palace
+紅型	びんがた		0	0	method of dyeing, developed in Okinawa, in which a single stencil is used to produce richly polychromatic designs; traditional dyed cloth from Okinawa
+陳列箱	ちんれつばこ		0	0	display box (for products)
+年を追うごとに;歳を追うごとに;年を追う毎に	としをおうごとに		0	0	year after year; as the years go by; with each passing year
+ビニ本	ビニぼん		0	0	pornographic magazine or book sold wrapped in plastic
+石榴口	ざくろぐち		0	0	low door used in bathhouses to prevent the hot water from cooling (Edo period)
+鬢切り;鬢きり	びんきり;びんぎり=鬢切り		0	0	hairstyle for men and women from early Edo era to the Genroku era
+女郎買い;女郎買	じょろうかい;じょろかい		0	0	buying the services of a prostitute; whoring
+石油蝋	せきゆろう		0	0	petroleum wax
+屏風絵	びょうぶえ		0	0	picture drawn on a folding screen
+女芸者;女藝者	おんなげいしゃ		0	0	female entertainer; geisha
+女楽	おんながく;じょがく		0	0	music performed by women|women who performed court Bugaku music and dance
+女弁士;女辯士	おんなべんし		0	0	female narrator in a silent movie theatre
+平城	へいじょう;へいぜい		0	0	Heijō-kyō (ancient name of Nara)
+平城宮	へいじょうきゅう		0	0	Heijō Palace; Imperial palace in ancient Nara
+Ｂ;ｂ	ビー;ベー		0	0	B; b
+右近の橘	うこんのたちばな		0	0	tachibana tree west of the southern stairs of the Hall for State Ceremonies (in Heian Palace)
+石版刷り;石版刷	せきばんずり		0	0	lithography
+図絵	ずえ		0	0	drawing; picture
+美粧	びしょう		0	0	makeup
+美禄	びろく		0	0	high salary|alcohol
+女地主	おんなじぬし		0	0	landlady
+雌日芝;女日芝	めひしば;メヒシバ		0	1	southern crabgrass (Digitaria ciliaris)
+岩沢瀉;岩面高;鳳了草	いわおもだか;イワオモダカ		0	1	Pyrrosia tricuspis (species of felt fern)
+石炭灰	せきたんばい		0	0	coal ash; fly ash
+音の壁	おとのかべ		0	0	sound barrier
+石貝	いしがい;イシガイ		0	1	Unio douglasiae (species of freshwater mussel)
+微小地震	びしょうじしん		0	0	microearthquake
+美之主貝	びのすがい;ビノスガイ		0	1	Mercenaria stimpsoni (species of Venus clam)
+石畳貝	いしだたみがい;イシダタミガイ		0	1	toothed top shell (Monodonta labio)
+鼻閉塞	びへいそく		0	0	nasal obstruction
+鼻閉	びへい		0	0	nasal obstruction
+女性不信	じょせいふしん		0	0	distrust of women
+女性恐怖症	じょせいきょうふしょう		0	0	gynophobia
+味あい	あじあい		0	0	flavour; flavor|meaning; significance
+味あう	あじあう	5	0	0	to taste; to savor; to relish
+平準化	へいじゅんか		0	0	leveling; levelling; equalization; alleviation (e.g. of unemployment)
+音響定位	おんきょうていい		0	0	echolocation
+	ビジュアルノベル;ヴィジュアルノベル;ビジュアル・ノベル;ヴィジュアル・ノベル		0	0	visual novel (genre of computer games)
+	ビントロング		0	0	binturong (Arctictis binturong)
+女祭司	おんなさいし;じょさいし		0	0	priestess
+女教師	おんなきょうし;じょきょうし		0	0	female teacher
+女司祭	おんなしさい		0	0	priestess
+女教皇	おんなきょうこう;じょきょうこう		0	0	High Priestess (Tarot card); Popess
+石瓦	いしがわら		0	0	slate roof tile
+寐語	びご		0	0	sleep-talking; nonsense
+平面角	へいめんかく		0	0	plane angle
+柳下駄	やなぎげた		0	0	low geta made of willow
+	ビーサン		0	0	beach sandals; flip-flops; thongs, pluggers; jandals
+乳果オリゴ糖	にゅうかオリゴとう		0	0	lactosucrose
+	ビジネスウーマン;ビジネス・ウーマン		0	0	businesswoman|female office worker; female employee
+美術工芸	びじゅつこうげい		0	0	arts and crafts; artistic handicraft; fine and applied art
+女子会	じょしかい		0	0	girls-only gathering
+女子飲み	じょしのみ		0	0	girls-only drinking party
+ＢＷＲ	ビーダブリューアール		0	0	boiling-water reactor; BWR
+女子高等学校	じょしこうとうがっこう		0	0	girls' high school
+即発中性子	そくはつちゅうせいし		0	0	prompt neutron
+米沢牛	よねざわぎゅう		0	0	Yonezawa beef
+平包み;平裹み;平包	ひらづつみ		0	0	wrapping cloth
+鳳雛	ほうすう		0	0	gifted young person who shows much promise
+平均年齢	へいきんねんれい		0	0	average age
+平均気温	へいきんきおん		0	0	average temperature
+貧乏旅行	びんぼうりょこう		0	0	budget travel; penniless travel; travelling on the cheap
+美的感覚	びてきかんかく		0	0	aesthetic feeling; aesthetic sense; sense of beauty
+	ビスカッチャ		0	0	viscacha (rodents of two genera: Lagidium and Lagostomus)
+	ヴィルトゥオーソ;ビルトゥオーソ;バーチュオーソ		0	0	virtuoso
+	ビートル		0	0	beetle
+	ビートルマニア		0	0	Beatlemania
+	ビーフイーター		0	0	beefeater
+	ビットトレント;ビット・トレント		0	0	BitTorrent (peer-to-peer file sharing protocol)
+平入り;平入	ひらいり		0	0	Japanese traditional architectural structure, where the building has its main entrance on the side which runs parallel to the roof's ridge
+鼻音化	びおんか		0	0	nasalization
+鼻甲介	びこうかい		0	0	nasal concha; turbinate bone
+鼻漏	びろう		0	0	rhinorrhea
+鼻咽頭	びいんとう		0	0	nasopharynx
+音響測深機	おんきょうそくしんき		0	0	echo sounder
+音響器;音響機	おんきょうき		0	0	sounder (e.g. for a telegraph)
+音響インピーダンス	おんきょうインピーダンス		0	0	acoustic impedance
+音素論	おんそろん		0	0	phonemics
+音楽的	おんがくてき		0	0	musical
+平家星	へいけぼし		0	0	Betelgeuse (star in the constellation Orion); Alpha Orionis; Alpha Ori; Heike star
+ビューフォート風力階級	ビューフォートふうりょくかいきゅう		0	0	Beaufort scale (of wind force)
+至軽風	しけいふう		0	0	light air (Beaufort scale)
+鋳込み;鋳込	いこみ		0	0	casting; pouring
+病院長	びょういんちょう		0	0	director of a hospital
+味女泥鰌	あじめどじょう;アジメドジョウ		0	1	Niwaella delicata (species of loach)
+石笛鯛	いしふえだい;イシフエダイ		0	1	small-toothed jobfish (Aphareus furca)
+石投	いしなぎ;イシナギ		0	1	striped jewfish (Stereolepis doederleini)
+石泥鰌;石鰌	いしどじょう;イシドジョウ		0	1	Cobitis takatsuensis (species of loach)
+石垣鯛	いしがきだい;イシガキダイ		0	1	rock porgy (Oplegnathus punctatus); spotted knifejaw
+梭子魚鰆;かます鰆;叺鰆;魳鰆	かますさわら;カマスサワラ		0	1	wahoo (species of fish, Acanthocybium solandri)
+平均結婚年齢	へいきんけっこんねんれい		0	0	average age of marriage
+跳鯊	とびはぜ;トビハゼ		0	1	mudskipper (Periophthalmus cantonensis); mudspringer
+琵琶湖大鯰	びわこおおなまず;ビワコオオナマズ		0	1	Lake Biwa catfish (Silurus biwaensis)
+琵琶鰉	びわひがい;ビワヒガイ		0	1	Biwa oily gudgeon (Sarcocheilichthys variegatus microoculus)
+女鯒	めごち;メゴチ		0	1	big-eyed flathead (Suggrundus meerdervoortii)
+平均身長	へいきんしんちょう		0	0	average height; average body height
+俳句会	はいくかい		0	0	haiku gathering
+平場	ひらば		0	0	flat ground|seats immediately in front of the stage (e.g. in kabuki)|multi-brand display area (in a shop)
+米軍機	べいぐんき		0	0	US military aircraft
+美容法	びようほう		0	0	beauty regimen; beauty treatment; cosmetic technique
+ヴィクトリア朝;ビクトリア朝	ヴィクトリアちょう=ヴィクトリア朝;ビクトリアちょう=ビクトリア朝		0	0	Victorian era
+美術評論家	びじゅつひょうろんか		0	0	art critic
+	ビターチョコレート;ビター・チョコレート		0	0	dark chocolate (with high cocoa content)
+跳躍距離	ちょうやくきょり		0	0	skip distance
+	ビックリマーク;びっくりマーク		0	0	exclamation mark; exclamation point
+味噌煮;みそ煮	みそに		0	0	food cooked in miso; cooking in miso
+便追	びんずい;ビンズイ		0	1	olive-backed pipit (Anthus hodgsoni); Hodgson's tree pipit; Indian tree pipit
+平和合意	へいわごうい		0	0	peace agreement
+音響機器	おんきょうきき		0	0	audio system; audio equipment
+右記	うき		0	0	aforementioned (statement); preceding; at right
+石炭火力発電所	せきたんかりょくはつでんしょ		0	0	coal-fired power plant
+石炭火力	せきたんかりょく		0	0	coal-fired thermal power
+味噌和え;味噌韲え	みそあえ		0	0	salad (or fish, etc.) dressed with miso
+詳細を詰める	しょうさいをつめる	1	0	0	to hammer out the details; to work out details
+美男葛	びなんかずら		0	0	scarlet kadsura (Kadsura japonica)|white sash tied around the head, with ends hanging down and tucked into belt, worn in kyogen to indicate a female character being played by a man
+ビッグ３	ビッグスリー;ビッグ・スリー		0	0	Big Three (car makers, TV networks, etc.)
+跳兎	とびうさぎ;トビウサギ		0	1	springhare (Pedetes capensis); springhaas
+女兄弟;女姉妹	おんなきょうだい		0	0	sisters; female siblings
+女木;雌木	めぎ		0	0	female plant (esp. a woody plant); gynoecious plant|indented part of a wooden joint (in construction)
+苗頭	びょうとう		0	0	deflection (gunnery)
+	ブッシュドノエル;ビュッシュドノエル;ブッシュ・ド・ノエル;ビュッシュ・ド・ノエル		0	0	bûche de Noël; Yule log (cake)
+鬢とろ	びんとろ		0	0	albacore belly
+石油資源	せきゆしげん		0	0	oil resources; petroleum resources
+平和思想	へいわしそう		0	0	pacifism; pacifist thought
+女性実業家	じょせいじつぎょうか		0	0	businesswoman
+至公	しこう		0	0	perfect fairness
+至正	しせい		0	0	perfect correctness
+媚笑	びしょう		0	0	charming, enticing smile; smile meant to catch a man's attention
+石経	せっけい;せっきょう;せきけい		0	0	inscription of scripture on stone
+音取;音取り	おとどり		0	0	audio recording; sound recording
+米司法省	べいしほうしょう		0	0	federal officials (US)
+女性史	じょせいし		0	0	history of women; herstory
+音楽院	おんがくいん		0	0	conservatory; college of music; music academy
+女流棋士	じょりゅうきし		0	0	professional woman go player
+女流名人	じょりゅうめいじん		0	0	female professional; mistress (in a field)
+石器文化	せっきぶんか		0	0	stone age culture
+即効性	そっこうせい		0	0	prompt efficiency; immediate effectivity
+ＢＭＤ	ビーエムディー		0	0	ballistic missile defense; BMD
+乳汁漏出	にゅうじゅうろうしゅつ		0	0	galactorrhea
+右隣	みぎどなり		0	0	neighbour to the right
+右の耳から左の耳	みぎのみみからひだりのみみ		0	0	in one ear and out the other
+味のある	あじのある		0	0	interesting (personality, turn of phrase, etc.); pleasantly different; tasteful; attractive
+音楽活動	おんがくかつどう		0	0	musical activities
+	ビンディー;ビンディ		0	0	bindi (decorative dot worn on the forehead, esp. by Hindu women)
+乳痂	にゅうか		0	0	cradle cap; milk scall; crusta lactea; milk crust
+至福千年説	しふくせんねんせつ		0	0	millenarianism; millennialism; chiliasm
+至心	ししん		0	0	sincerity
+鋲釘	びょうくぎ		0	0	rivet; tack; thumbtack; drawing-pin
+音数律	おんすうりつ		0	0	syllabic meter (poetry)
+音数	おんすう		0	0	number of syllabic sounds in a language
+味噌餡;味噌あん;みそ餡	みそあん		0	0	sweet paste of white beans and miso
+	ビシバシ;びしばし		0	0	without holding anything back; mercilessly; relentlessly; energetically
+	ビジネスパーソン		0	0	businessperson
+	ビジネスパーク;ビジネス・パーク		0	0	business park; office park
+ビジネス誌	ビジネスし		0	0	business magazine
+平地林	へいちりん		0	0	lowland forest; flatland forest; plain forest
+味が出る;味がでる	あじがでる	1	0	0	(for the taste of something) to become apparent|(for someone's character) to come out
+鳳凰貝	ほうおうがい;ホウオウガイ		0	1	Vulsella vulsella (species of clam)
+鳳凰竹	ほうおうちく;ホウオウチク		0	1	Bambusa multiplex var. elegans (variety of hedge bamboo)
+鳳凰丸	ほうおうまる		0	0	Hōō Maru (Western-style Japanese frigate, launched in 1853)
+鳳凰文	ほうおうもん		0	0	Chinese phoenix pattern
+鳳閣	ほうかく		0	0	splendid multistoried building|Ministry of Central Affairs (under the ritsuryo system)
+Ｂ級グルメ	ビーきゅうグルメ		0	0	cheap everyday food that most people enjoy (e.g. ramen, curry); eating cheap delicious food; person who seeks out cheap delicious food
+鼻疽菌	びそきん		0	0	Burkholderia mallei (bacterium that causes glanders)
+女結び	おんなむすび		0	0	square knot (starting with a left loop); double knot; reef knot; granny knot
+平面充填	へいめんじゅうてん		0	0	tesselation
+柳蓼	やなぎたで;ヤナギタデ		0	1	water pepper (Persicaria hydropiper)
+米の飯	こめのめし		0	0	cooked rice|something one never grows tired of
+美容液	びようえき		0	0	essence; liquid foundation; beauty lotion; serum
+右傾化	うけいか		0	0	conservative swing; drift to the right; rightward trend
+女性関係	じょせいかんけい		0	0	relations with women
+女関係	おんなかんけい		0	0	relations with women
+拳闘家痴呆	けんとうかちほう		0	0	dementia pugilistica; boxer's dementia; punch-drunk syndrome
+拳闘家	けんとうか		0	0	boxer
+拳闘術	けんとうじゅつ		0	0	(art of) boxing
+石英粗面岩	せきえいそめんがん		0	0	liparite
+石積み	いしづみ		0	0	masonry; stonework
+平飼い	ひらがい		0	0	free range farming (poultry, etc.); floor feeding
+音飛び	おととび		0	0	skipping (e.g. on a CD); jumping
+鼻唇溝	びしんこう		0	0	nasolabial sulcus; nasolabial groove; nasolabial fold
+	ビュンビュン;びゅんびゅん		0	0	with a whoosh; with a swish; with a whirl; whizzing by
+	ビュッ;びゅっ;ビュン;びゅん		0	0	zip; ping; zing; zoom
+即時型遺伝子	そくじがたいでんし		0	0	immediate early gene; IEG
+病	びょう		0	0	disease; -pathy
+日和	びより		0	0	ideal weather (for some action, event, etc.); perfect day
+右翼手	うよくしゅ		0	0	right fielder; RF
+美術運動	びじゅつうんどう		0	0	art movement
+鼻周囲	びしゅうい		0	0	perirhinal; perinasal
+米味噌;米みそ	こめみそ		0	0	rice miso; miso fermented with malted rice
+味噌豆	みそまめ		0	0	soybean|soybeans boiled until soft for making miso
+乳酸球菌	にゅうさんきゅうきん		0	0	streptococcus; lactococcus
+女性解放	じょせいかいほう		0	0	women's liberation; emancipation of women
+平虫;扁虫	ひらむし;ヒラムシ		0	0	flatworm; flat worm|flat bark beetle
+平板動物門	へいばんどうぶつもん		0	0	Placozoa; phylum of multicellular invertebrates
+平板動物綱	へいばんどうぶつこう		0	0	Tricoplacia; class of multicellular invertebrates
+平板動物目	へいばんどうぶつもく		0	0	Tricoplaciformes; order of multicellular invertebrates
+微細構造	びさいこうぞう		0	0	ultrastructure; ultra-structure; microstructure; fine structure
+味噌も糞も一緒	みそもくそもいっしょ		0	0	not distinguishing between what's good and bad; miso and shit are the same
+米袋	こめぶくろ		0	0	rice bag
+乳袋	ちぶくろ		0	0	breast|rounded part on the upper end of shamisen neck
+女臭い	おんなくさい	i	0	0	smelling of woman|womanly; feminine
+石窟	せっくつ		0	0	cavern; grotto; rock cave
+女の節句	おんなのせっく		0	0	Girl's Festival (March 3)
+微物	びぶつ		0	0	micro evidence; trace elements; small things
+女真文字	じょしんもじ		0	0	Jurchen script
+はねっ返り;跳ねっ返り	はねっかえり		0	1	tomboy|rebounding|recovery|repercussions|rashness; incautiousness
+平均への回帰	へいきんへのかいき		0	0	regression toward the mean; regression to the mean
+	ビジネススキーム;ビジネス・スキーム		0	0	business scheme
+女自慢	おんなじまん		0	0	female bragging; female conceit|a man bragging about his wife or mistress
+	ビルドゥングスロマン;ビルドゥングス・ロマン		0	0	Bildungsroman; novel about one's education, spiritual growth, etc.; coming-of-age story
+微分係数	びぶんけいすう		0	0	derivative; differential coefficient
+石川蛙	いしかわがえる;イシカワガエル		0	1	Ishikawa's frog (Odorrana ishikawae)
+	ビックリハウス;びっくりハウス		0	0	funhouse; fun house|subculture magazine published in Japan between 1974 and 1985
+女郎	めろう		0	0	bitch
+女風呂	おんなぶろ		0	0	women's bath; women's section in a public bath
+	ビアセチル		0	0	biacetyl; diacetyl
+ビスフェノールＡ;ＢＰＡ	ビスフェノールエー		0	0	bisphenol A; BPA
+	ビスフェノール		0	0	bisphenol
+米穀取引所	べいこくとりひきじょ		0	0	rice exchange
+畳みじわ;たたみ皺;畳み皺;たたみ皴;畳み皴	たたみじわ		0	1	crease (from folding)
+泳力	えいりょく		0	0	swimming ability|swimming ability certification
+みりん風調味料;味醂風調味料	みりんふうちょうみりょう		0	0	mirin-style condiment; mirin-like seasoning; low-alcohol mirin
+	ビチビチ;びちびち		0	0	sound of the expulsion of soft matter mixed with water; diarrhea, etc. sounds; watery
+泳力認定	えいりょくにんてい		0	0	swimming ability certification
+ビート板	ビートばん		0	0	kickboard; flutterboard; float
+味覚障害	みかくしょうがい		0	0	dysgeusia; taste disorder
+	びっちり		0	0	without gaps; closely packed; always; usually
+乳犬歯	にゅうけんし		0	0	deciduous cuspid; deciduous canine tooth
+即興的	そっきょうてき		0	0	improvised; impromptu; extemporaneous; off-the-cuff
+微温的	びおんてき		0	0	lukewarm; tepid; indifferent; halfhearted
+病理的	びょうりてき		0	0	pathologic; pathological
+	ビジョナリー		0	0	visionary (esp. in business); person with (business) acumen
+石鳥居	いしどりい		0	0	torii made of stone
+平家造り;平家造;平屋造り;平屋造	ひらやづくり		0	0	single story house
+平屋建て;平屋建;平家建て;平家建	ひらやだて		0	0	single-storied house; single-storied building
+即戦力	そくせんりょく		4	0	ready fire-power; battle-ready forces; immediate asset (to a team or firm); someone who can be an immediately effective player or worker
+石打;石打ち	いしうち		0	0	stoning|rock fight; stone-throwing fight|custom by which neighbours or friends threw rocks inside a couple's house on their wedding night
+右側通行	みぎがわつうこう		0	0	driving on the right-hand side; driving on the right side of the road
+Ｂ５判;Ｂ五判	ビーごはん		0	0	B5 paper size (182mm x 257 mm)
+女子力	じょしりょく		0	0	woman's level of motivation in fashion, makeup, taste in clothes, etc.; femininity
+女護の島;女護島	にょごのしま;にょうごのしま		0	0	mythical island inhabited only by women; isle of women|women-only location
+女護	にょうご		0	0	mythical island inhabited only by women; isle of women|women-only location
+図書係	としょがかり		0	0	librarian
+女男	おんなおとこ		0	0	feminine man; effeminate man|masculine woman; mannish woman
+即決価格	そっけつかかく		0	0	buyout price (auction)
+女子生徒	じょしせいと		0	0	schoolgirl; female student
+石畳宿借	いしだたみやどかり;イシダタミヤドカリ		0	1	Dardanus crassimanus (species of left-handed hermit crab)
+	ビバレッジ;ベバレッジ;ベバリッジ;ビバリッジ		0	0	beverage
+女子リーグ	じょしリーグ		0	0	female league
+平家節	へいけぶし		0	0	song in the style of the Heikyoku
+憫諒;愍諒	びんりょう		0	0	pity; compassion; sympathizing
+女真	じょしん		0	0	Jurchen people
+女直	じょちょく		0	0	Jurchen people
+女真語	じょしんご		0	0	Jurchen language
+平安将棋	へいあんしょうぎ		0	0	Heian shogi (precursor to modern shogi)
+乳固形分	にゅうこけいぶん		0	0	milk solid
+想い人;思い人	おもいびと		0	0	loved one; lover; sweetheart
+女名前	おんななまえ		0	0	female name
+米株	べいかぶ		0	0	US stocks; U.S. stocks
+右へ倣え;右へ習え	みぎへならえ		0	0	follow the person to your right (command to form a line)|following someone's example; imitating someone; following suit
+	ビアンコ		0	0	white (esp. wine, etc.)
+米鼠	こめねずみ;コメネズミ		0	1	rice rat (Oryzomyini spp.)
+乳鋲	ちびょう		0	0	metal ornament in shape of a woman's breast
+微弱陣痛	びじゃくじんつう		0	0	hypotonic contractions (during labor (labour)); uterine inertia; weak labor; weak labour
+女投げ	おんななげ		0	0	girl's throw; throwing like a girl
+美酒に酔う	びしゅによう	5	0	0	to enjoy a good drink (esp. celebrating victory)
+女主人公	おんなしゅじんこう		0	0	heroine; female protagonist
+美青年	びせいねん		0	0	handsome young man; Adonis
+雌;女;妻;牝	め		0	0	female|smaller (of the two); weaker
+Ｂ級	ビーきゅう		0	0	class-B; B class; B grade; second rate
+音漏れ	おともれ		0	0	sound leaking (out of headphones, etc.); sound leakage
+平調	へいちょう		0	0	calm condition; normal condition
+女人成仏	にょにんじょうぶつ		0	0	a woman becoming a Buddha; a woman entering Nirvana
+乳酸桿菌	にゅうさんかんきん		0	0	lactobacillus
+音ズレ;音ずれ	おとズレ=音ズレ;おとずれ=音ずれ		0	0	audio lag; out-of-sync (sound)
+貧困問題	びんこんもんだい		0	0	poverty problem; poverty issue
+畳ベッド	たたみベッド		0	0	tatami bed
+病害虫	びょうがいちゅう		0	0	(insect) pest; insect carrying disease germs; insect causing damage to crops
+	びいびい		0	0	noisily; bleatingly
+ビッグマック指数	ビッグマックしすう		0	0	Big Mac index
+陳朝	ちんちょう;チャンちょう		0	0	Tran dynasty (ruled Vietnam from 1225 to 1400)
+平和	ピンフ;ピンホー		0	0	concealed winning hand consisting of chows, a pair that isn't a value pair, and an open wait
+跳満;ハネ満;跳ね満	はねマン=跳満,跳ね満;ハネマン=ハネ満		0	0	win worth 12000 points (or, if dealer, 18000 points)
+乳毛	ちちげ		0	0	nipple hair; breast hair
+女磨き	おんなみがき		0	0	women's beauty improvement; female grooming
+	ぴんしゃん;ピンシャン;びんしゃん		0	0	vigorous for one's age; active despite one's years; hale and hearty; full of beans
+拳を打つ	けんをうつ	5	0	0	to play a hand game (e.g. rock, paper, scissors)
+石飛ばし	いしとばし		0	0	skipping stones (on a body of water); skimming stones
+	ビュイーン		0	0	zooming; whizzing; whistling
+石炭液化	せきたんえきか		0	0	coal liquefaction
+石炭化学	せきたんかがく		0	0	coal chemistry
+跳躍力	ちょうやくりょく		0	0	jumping power
+平気で	へいきで		0	0	without compunction; coolly; without batting an eyelid; unscrupulously
+女流文学	じょりゅうぶんがく		0	0	women's writing; literature written by women
+拳を握る	こぶしをにぎる	5	0	0	to make a fist; to clench one's fist
+至聖所	しせいじょ		0	0	holy of holies; sanctum sanctorum
+平句	ひらく		0	0	ordinary verse of a renga (i.e. not the first three verses or the last verse)
+平草	ひらくさ;ヒラクサ		0	1	Ptilophora subcostata (species of red alga)
+女怪	じょかい		0	0	female ghost; female apparition; female monster
+女校長	おんなこうちょう		0	0	headmistress
+女山	おんなやま		0	0	gently sloping mountain (of the less rugged mountain of a pair of mountains)
+病人食	びょうにんしょく		0	0	invalid diet; diet for the sick; diet for patients
+貧乏臭い	びんぼうくさい	i	0	0	shabby; mean; sorry; dingy
+ビルマ語	ビルマご		0	0	Burmese (language)
+味噌炒め;みそ炒め	みそいため		0	0	fried dish seasoned with miso
+想像を絶する	そうぞうをぜっする	s	0	0	beyond imagination; unimaginable
+女性活用	じょせいかつよう		0	0	empowering women; promoting women's contribution; removing obstacles to women's full participation in society and the workplace
+石剣	せっけん		0	0	sword-shaped stoneware found in archeological sites in eastern Japan dating to the end of the Jomon period
+跳人	はねと		0	0	Nebuta festival dancer
+ビジネス街	ビジネスがい		0	0	business district
+石馬刀貝	いしまてがい;イシマテガイ		0	1	date shell (Lithophaga curta); date mussel
+音途切れ	おととぎれ		0	0	audio dropout (incl. stutter, clicks, pops etc.)
+ビール腹	ビールばら		0	0	beer belly; potbelly
+乳首ピアス	ちくびピアス		0	0	nipple-piercing; nipple piercing
+女姿	おんなすがた		0	0	woman's appearance; woman's behaviour; someone dressed as a woman
+	ビリッと;びりっと		0	0	ripping; tearing; vibrating; buzzing
+	ヴィーガニズム;ビーガニズム		0	0	veganism
+微斜長石	びしゃちょうせき		0	0	microcline
+	ビットコイン		0	0	bitcoin (cryptocurrency); BTC
+平頭	ひらがしら;ヒラガシラ		0	1	milk shark (Rhizoprionodon acutus, species of requiem shark found in the eastern Atlantic and the Indo-Pacific)
+柳江人	りゅうこうじん		0	0	Liujiang man; one of the earliest modern humans found in East Asia
+平和裏	へいわり		0	0	peaceable; peaceful
+女性労働者	じょせいろうどうしゃ		0	0	female employee; female worker; working-woman
+病気のふり;病気の振り	びょうきのふり		0	0	feigning illness; pretending to be ill
+石基	せっき		0	0	groundmass; matrix
+米艦コール襲撃事件	べいかんコールしゅうげきじけん		0	0	USS Cole bombing (October 12, 2000)
+石油コークス	せきゆコークス		0	0	petroleum coke
+米国軍政府	べいこくぐんせいふ		0	0	United States Military Government of the Ryukyu Islands (1945-1950)
+米国民政府	べいこくみんせいふ		0	0	United States Civil Administration of the Ryukyu Islands (1950-1972); USCAR
+石果	せきか		0	0	drupe; stone fruit
+米粒詰草	こめつぶつめくさ;コメツブツメクサ		0	1	lesser hop trefoil (Trifolium dubium); suckling clover
+米粒馬肥やし	こめつぶうまごやし;コメツブウマゴヤシ		0	1	black medic (Medicago lupulina); black hay; black nonsuch; blackweed
+女性化乳房	じょせいかにゅうぼう		0	0	gynecomastia; gynaecomastia
+年を重ねる;歳を重ねる	としをかさねる	1	0	0	to age; to grow old
+平静を保つ	へいせいをたもつ	5	0	0	to keep one's temper; to maintain one's composure; to remain calm; to keep presence of mind
+	ビジュー;ビジュウ		0	0	gem; jewel; ornament; accessory|bijou (cocktail)
+糜汁	びじゅう		0	0	chyme
+糜粥	びじゅく		0	0	chyme
+石匠	せきしょう		0	0	mason; stonemason; stonecutter
+右ひじ;右肘	みぎひじ		0	0	right elbow
+女性性	じょせいせい		0	0	femininity
+跳ね上げ戸;撥ね上げ戸	はねあげど		0	0	trapdoor; trap door; flap door
+即席食品	そくせきしょくひん		0	0	convenience food; instant food
+石投げ	いしなげ		0	0	throwing stones|slingshot; sling
+	ビール;ビア;ビヤ;ビヤー;ビーア;ビアー		5	0	beer
+詳細設定	しょうさいせってい		0	0	advanced settings
+女衆	おんなしゅう;おんなしゅ;おんなし		0	0	women|maidservant
+女王国	じょおうこく		0	0	queendom; country ruled by a queen
+病者の塗油	びょうしゃのとゆ		0	0	Anointing of the Sick
+平行いとこ;平行従兄弟	へいこういとこ		0	0	parallel cousins; ortho-cousins
+乳漏症	にゅうろうしょう		0	0	galactorrhea
+音療	おんりょう		0	0	music therapy
+乳房雲	ちぶさぐも;にゅうぼううん		0	0	mammatus (cloud); mammatocumulus; festoon cloud
+即ハメ	そくハメ		0	0	instant fuck; having sex immediately (after meeting); easy lay
+微粉	びふん		0	0	powder; finely-crushed substance; fines
+音場	おんじょう;おんば		0	0	sound field
+味方につける;味方に付ける	みかたにつける	1	0	0	to enlist as a supporter; to win over to one's side; to gain as one's ally
+女性誌	じょせいし		0	0	women's magazine
+平置き	ひらおき		0	0	horizontally mounted; horizontally parked; placed flat; lay-flat
+平兵衛酢	へべす;へべず;ヘベス;ヘベズ		0	1	hebesu (var. of citrus fruit from Miyazaki); hebezu
+米塩の資	べいえんのし		0	0	living expenses
+跳弾	ちょうだん		0	0	ricochet
+女性性器	じょせいせいき		0	0	female genitalia; female genital organs
+音楽室	おんがくしつ		0	0	music room
+平和学	へいわがく		0	0	peace studies; irenology
+味をつける;味を付ける	あじをつける	1	0	0	to season (e.g. with salt); to flavour; to flavor; to lace (e.g. with whisky)
+美文字	びもじ		0	0	beautifully written (Chinese) character
+	ビッグフット		0	0	Bigfoot
+ビーム形成	ビームけいせい		0	0	beamforming
+石油流出	せきゆりゅうしゅつ		0	0	oil spill
+音形;音型	おんけい		0	0	sound pattern|figure
+微生物遺伝学	びせいぶついでんがく		0	0	microbial genetics
+陳腐化	ちんぷか		0	0	obsolescence; becoming obsolete (of a product, etc.)
+ビラ配り;びら配り	ビラくばり=ビラ配り;びらくばり=びら配り		0	0	handing out flyers; distributing leaflets
+ビニ傘	ビニがさ		0	0	plastic umbrella
+石竜	せきりゅう		0	0	lizard
+眉斑	びはん		0	0	superciliary stripe; supercilium
+右翼運動	うよくうんどう		0	0	right-wing movement
+	ビタミンカラー;ビタミン・カラー		0	0	bright colors; vivid colors
+音割れ	おとわれ		0	0	clipping (audio)|crackling (noise)|breaking
+平行不整合	へいこうふせいごう		0	0	disconformity; parallel unconformity
+至極ごもっとも;至極御尤	しごくごもっとも		0	0	you are quite right; quite so; what you say is sensible enough
+ビル街	ビルがい		0	0	downtown high-rise area; street of office buildings; area of medium to tall business buildings
+音フェチ	おとフェチ		0	0	ASMR video; genre of video that exploits autonomous sensory meridian response (ASMR) to induce tingling, comfort, or sleepiness in the listener
+いかり氷;錨氷	いかりこおり;びょうひょう=錨氷		0	0	anchor ice; bottom-fast ice
+裳	チマ		0	1	chima; long skirt traditionally worn by Korean women
+ビジネス英語	ビジネスえいご		0	0	business English
+病者	びょうしゃ;びょうじゃ		0	0	sick person; patient; invalid
+味噌をつける;味噌を付ける	みそをつける	1	0	0	to make a mess of it; to make a hash of it; to fail and lose face; to embarrass oneself|to spread miso (e.g. on konnyaku)
+旨酒;味酒	うまさけ;うまざけ;ししゅ=旨酒;あじざけ=味酒		0	0	high-grade sake; good sake
+白象	しろぞう;はくぞう;びゃくぞう		0	0	white elephant
+	ビッグマウス;ビッグ・マウス		0	0	big mouth
+泳がせ捜査	およがせそうさ		0	0	controlled delivery; arm's-length surveillance
+	ビニールテープ;ビニール・テープ		0	0	plastic tape
+石にしがみついても	いしにしがみついても		0	0	come hell or high water
+石綿沈着症	せきめんちんちゃくしょう		0	0	asbestosis
+石版印刷	せきばんいんさつ		0	0	lithography
+石炭酸樹脂	せきたんさんじゅし		0	0	phenolic resin
+石炭ガス	せきたんガス		0	0	coal gas
+石灰化	せっかいか		0	0	calcification
+石油産業	せきゆさんぎょう		0	0	oil industry; petroleum industry
+石油化学製品	せきゆかがくせいひん		0	0	petrochemicals
+石油化学工業	せきゆかがくこうぎょう		0	0	petrochemical industry
+石油ストーブ	せきゆストーブ		0	0	oil heater; oil stove
+石槌	いしづち		0	0	stone hammer
+石槌	いしつつ		0	0	sword with a stone pommel
+味付け玉子;味付玉子;味付け卵;味付卵	あじつけたまご		0	0	soft-boiled egg marinated in soy and mirin (usu. topping on ramen)
+味玉;味たま	あじたま		0	0	soft-boiled egg marinated in soy and mirin
+味玉子;味たまご;味卵	あじたまご		0	0	soft-boiled egg marinated in soy and mirin
+美魔女	びまじょ		0	0	middle-aged woman who looks very young for her age (as through "magic")
+	ビッグデータ;ビッグ・データ		0	0	big data
+音がする	おとがする	s	0	0	to make a sound; to give off a sound|to hear a sound
+跳開橋	ちょうかいきょう		0	0	drawbridge; bascule bridge
+年食う;歳食う;年喰う;歳喰う	としくう	5	0	0	to grow older; to advance in age; to be very aged
+年を食う;歳を食う;年を喰う;歳を喰う	としをくう	5	0	0	to grow older; to advance in age; to be very aged
+便名	びんめい		0	0	flight number
+	ビーボ;ヴィーヴォ		0	0	vivo
+畳句	じょうく		0	0	repetition; accumulative clause; refrain; burden
+	ビフォー;ビフォア;ビフォアー		0	0	before
+	ビキニライン;ビキニ・ライン		0	0	bikini line
+Ｂ級映画	ビーきゅうえいが		0	0	B-movie; B-picture; B-film
+拳拳;拳々	けんけん		0	0	respectfully; faithfully; seriously; reverently
+平方剰余の相互法則	へいほうじょうよのそうごほうそく		0	0	law of quadratic reciprocity
+病院食	びょういんしょく		0	0	hospital food; hospital meals
+右に曲がる	みぎにまがる	5	0	0	to turn right; to turn to the right
+右に折れる	みぎにおれる	1	0	0	to turn to the right
+音切れ	おとぎれ		0	0	sound drop-out (e.g. in audio equipment)
+乳嘴	にゅうし		0	0	(mammary) nipple; teat
+石敢當;石敢当	いしがんどう;いしがんとう;せっかんとう		0	0	shigandang; stone tablet placed at a three-way street intersection (or dead end) to ward off evil spirits
+女正月	おんなしょうがつ		0	0	women's New Year (15th day of the first month of the year); New Year for women who were too busy to celebrate on the 1st (Kyoto-Osaka)
+想定問答集	そうていもんどうしゅう		0	0	anticipated questions and answers (e.g. for a press conference, interview or oral exam); collection of hypothetical questions and answers
+想定問答	そうていもんどう		0	0	anticipated questions and answers (e.g. for a press conference, interview or oral exam)
+乳酸発酵	にゅうさんはっこう		0	0	lactic fermentation; lactic acid fermentation
+味噌煮込みうどん	みそにこみうどん		0	0	udon cooked in a broth containing miso paste
+平面波	へいめんは		0	0	plane wave
+	ヴィシュヌ;ビシュヌ		0	0	Vishnu (Hindu god)
+女役	おんなやく		0	0	female role (e.g. in film); female part|occupation deemed fit for a woman|passive role in a male homosexual relationship
+	ぴっしゃり;びっしゃり		0	0	slapping together (incl. sound)|fitting tightly (incl. sound)
+	ビハインドザシーン;ビハインド・ザ・シーン		0	0	behind-the-scenes
+味も素っ気もない;味もそっけもない;味も素っ気も無い;味もそっけも無い	あじもそっけもない	i	0	0	dull; uninteresting; boring; drab
+石持草	いしもちそう;イシモチソウ		0	1	shield sundew (Drosera peltata); pale sundew
+	ビットロビング;ビット・ロビング		0	0	bit robbing; robbed-bit signalling
+	ビリケン		0	0	Billiken (pointy-headed charm doll, orig. from the US)
+美術工芸品	びじゅつこうげいひん		0	0	art works, traditional artifacts and antiques; artistic handicrafts; decorative art
+米百俵	こめひゃっぴょう		0	0	kome hyappyō; (ideal of) enduring pain today for the sake of a better tomorrow; hundred sacks of rice
+	ビューン;びゅーん;びゅうん		0	0	swish; whoosh; whizz
+女体化	にょたいか		0	0	male-to-female gender swap (in fan art and fan fiction)
+音楽ゲーム	おんがくゲーム		0	0	rhythm game (video game type); music game
+音ゲー	おとゲー;おんゲー		0	0	rhythm game (video game type); music game
+歳役	さいえき;さいやく		0	0	labor system in which able-bodied men were required to work for periods in the capital (ritsuryo system)
+平坦加群	へいたんかぐん		0	0	flat module
+女に甘い;女にあまい	おんなにあまい	i	0	0	spoony; spooney; having a soft spot for women
+想定内	そうていない		0	0	within expectations; as expected; within the scope of hypothesis or assumption
+鼻疽	びそ		0	0	glanders; farcy
+美術教育	びじゅつきょういく		0	0	art education
+平行六面体	へいこうろくめんたい		0	0	parallelepiped
+	ビターアーモンド;ビター・アーモンド		0	0	bitter almond
+描線	びょうせん		0	0	(drawn) line; line in a drawing
+病診連携	びょうしんれんけい		0	0	coordination of local clinics and hospitals
+微分可能	びぶんかのう		0	0	differentiable
+即興演奏	そっきょうえんそう		0	0	improvisation (usu. musical); impromptu performance
+	ビエンチャン;ヴィエンチャン		0	0	Vientiane (Laos)
+女性経験	じょせいけいけん		0	0	sexual experience (with women)
+病衣	びょうい		0	0	hospital gown; patient gown
+淋毒;痳毒	りんどく		0	0	gonorrhoea; gonorrhea; the clap
+至るまで;至る迄	いたるまで		0	0	up through; up until; down to|from ... to ... (e.g. from head to toe); everything from ... to ...
+ビジネス用語	ビジネスようご		0	0	business terminology; business jargon
+	ビブス		0	0	training bib; team bib; team vest; scrimmage vest
+	ビブ		0	0	bib (e.g. for infants)|training bib; team vest
+石油タンカー	せきゆタンカー		0	0	oil tanker
+	ビジネスジェット;ビジネス・ジェット		0	0	business jet; private jet
+美容所	びようしょ		0	0	beauty salon; beauty parlor
+美容店	びようてん		0	0	beauty salon; beauty parlor
+米国化	べいこくか		0	0	Americanization
+微量要素;微量養素	びりょうようそ		0	0	micronutrient
+	ビデオポーカー;ビデオ・ポーカー		0	0	video poker (electronic poker game)
+味がする	あじがする	s	0	0	to taste; to taste of; to have a taste
+Ｂスイッチ	ビースイッチ		0	0	simple on-off switch; one-way switch (UK); two-way switch (US)
+石こうボード;石膏ボード	せっこうボード		0	0	gypsum board; drywall; plasterboard
+美婦	びふ		0	0	beautiful woman; beauty
+	ヴィエノワズリー;ビエノワズリー		0	0	viennoiserie
+米誌	べいし		0	0	American journal; American magazine
+石子	いしこ		0	0	pebble; small stone
+ビニール盤	ビニールばん		0	0	vinyl record
+味噌おでん;味噌御田	みそおでん		0	0	oden made with hatcho miso
+ビタミンＢ	ビタミンビー		0	0	vitamin B; B vitamins
+乳暈	にゅううん		0	0	areola mammae (circular area around nipple); areola
+即完売	そくかんばい		0	0	selling out immediately
+右左折	うさせつ		0	0	right and left turning (esp. in a motor vehicle)
+	ビニコン		0	0	convenience store
+	ビターチョコ;ビター・チョコ		0	0	dark chocolate (with high cocoa content)
+貧乏削り;びんぼう削り	びんぼうけずり		0	0	pencil sharpened at both ends; sharpening a pencil at both ends
+跳躍競技	ちょうやくきょうぎ		0	0	jumping event (track and field)
+味利き;味聞き	あじきき		0	0	tasting|taster (of sake, wine, etc.)
+諳んずる	そらんずる	1	0	0	to memorize; to memorise; to recite from memory
+鼻粘膜	びねんまく		0	0	nasal mucous membrane; nasal mucosa
+鼻カタル	びカタル		0	0	nasal catarrh; rheum; rhinitis; coryza
+即席に	そくせきに		0	0	impromptu; on the spot; off the cuff; ad lib
+味噌こし;味噌漉し	みそこし		0	0	miso strainer
+音響信号	おんきょうしんごう		0	0	acoustic signal; audible signal; audio signal
+微レ存	びレぞん;びレそん		0	0	not completely unthinkable; not impossible
+ビンジパージ症候群	ビンジパージしょうこうぐん		0	0	binge-purge syndrome
+乳幼児突然死症候群	にゅうようじとつぜんししょうこうぐん		0	0	sudden infant death syndrome; SIDS; cot death; crib death
+米銀	べいぎん		0	0	American banks; American bank; American banking sector
+	ビフォーアフター;ビフォー・アフター		0	0	before and after (e.g. photos)
+並行コーパス;平行コーパス	へいこうコーパス		0	0	parallel corpora
+味得	みとく		0	0	appreciating fully (e.g. work of art)
+味到	みとう		0	0	appreciating fully (e.g. work of art)
+至上主義	しじょうしゅぎ		0	0	supremacism
+尾輪	びりん		0	0	tail wheel (aircraft)
+微速度撮影	びそくどさつえい		0	0	time-lapse photography
+俳諧味	はいかいみ		0	0	haiku-like quality; clever feeling; witty flavor
+微気象	びきしょう		0	0	micrometeorogical phenomenon
+女の子の日	おんなのこのひ		0	0	Girls' Day; Dolls' Festival; Hinamatsuri|menstrual day; menstrual period
+平行調;並行調	へいこうちょう		0	0	relative key
+音素配列論	おんそはいれつろん		0	0	phonotactics
+米式蹴球	べいしきしゅうきゅう		0	0	American football
+石理	せきり		0	0	texture (of a rock); structure
+石目	いしめ		0	0	grain (of rock); rift
+乳姉妹	ちきょうだい		0	0	foster sister
+石大工	いしだいく		0	0	stonemason; mason; master stonemason
+乳糜;乳び;乳ビ	にゅうび=乳糜,乳び;にゅうビ=乳ビ		0	0	chyle
+乳糜血症;乳び血症	にゅうびけっしょう		0	0	chylemia; chylaemia
+苗条	びょうじょう		0	0	shoot
+乳児湿疹	にゅうじしっしん		0	0	infantile eczema; baby eczema
+畳み込みニューラルネットワーク	たたみこみニューラルネットワーク		0	0	convolutional neural network; CNN
+女子高生ビジネス	じょしこうせいビジネス		0	0	various intimate services (e.g. massage) rendered by a female high school student or young woman wearing a high school uniform
+	ビリニュス;ヴィリニュス;ビルニュス		0	0	Vilnius (Lithuania)
+女社長	おんなしゃちょう		0	0	female company president; female CEO
+	ビタイチ		0	0	(not) in the slightest
+鐚銭;びた銭	びたせん;びたぜに		0	0	coin of the smallest value; poorly-minted coin
+微々たるもの;微々たる物	びびたるもの		0	0	very small amount; insignificant thing; negligible amount
+平昌五輪	ピョンチャンごりん		0	0	Pyeongchang 2018 Olympic Winter Games
+病妻	びょうさい		0	0	one's sick wife
+ビサヤ語	ビサヤご		0	0	Cebuano (language); Cebuan; Bisaya
+鼻中隔湾曲症;鼻中隔彎曲症	びちゅうかくわんきょくしょう		0	0	nasal septum deviation; deviated nasal septum
+女賢しくて牛売り損なう	おんなさかしくてうしうりそこなう		0	0	women are not as clever as they think; women should know their place; even a clever woman will fail at selling a cow
+貧乏人の子だくさん;貧乏人の子沢山	びんぼうにんのこだくさん		0	0	children are a poor man's riches
+貧乏子だくさん;貧乏子沢山	びんぼうこだくさん		0	0	children are a poor man's riches
+柳は緑花は紅;柳は緑、花は紅	やなぎはみどりはなはくれない		0	0	natural state; being unspoilt by human touch; willows are green, flowers are crimson|spring is beautiful|things are different by nature; all things have their characteristics
+石包丁;石庖丁	いしぼうちょう		0	0	stone harvesting knife; stone knife
+鼻洗浄	はなせんじょう;びせんじょう		0	0	nasal irrigation; nasal lavage; nasal douche; rhinenchysis
+右万字;右卍;右まんじ;右卐	みぎまんじ		0	0	right-facing swastika; clockwise swastika
+廟宇	びょうう		0	0	mausoleum|(Shinto) shrine
+右クリック	みぎクリック		3	0	right-click
+歳寒三友	さいかんさんゆう		0	0	the three friends of winter (pine, bamboo and plum)
+	ビーチサッカー;ビーチ・サッカー		0	0	beach soccer; beach football; beasal
+至急電報	しきゅうでんぽう		0	0	urgent telegram
+右横書き;右横書	みぎよこがき		0	0	writing horizontally from right to left
+美男美女	びなんびじょ		0	0	beautiful man and woman; handsome couple
+平行	へいこう		6	0	parallelism; running parallel (to, with)|running concurrently; occurring at the same time; keeping pace with|not reaching an agreement (e.g. of a debate)
+	ビーフカレー;ビーフ・カレー		0	0	beef curry
+女武者	おんなむしゃ		0	0	female warrior; amazon
+女ったらし	おんなったらし		0	0	womanizer; Lothario; Don Juan; philanderer
+味噌ラーメン	みそラーメン		0	0	miso ramen
+美食主義	びしょくしゅぎ		0	0	epicurism
+美食学	びしょくがく		0	0	gastronomy
+貧乏舌	びんぼうじた;びんぼうした		0	0	being unable to discern good food from bad; poor person's taste (in food); unsophisticated palate
+音響外傷	おんきょうがいしょう		0	0	acoustic trauma
+	ビデオアシスタントレフェリー;ビデオ・アシスタント・レフェリー		0	0	video assistant referee; VAR
+	ビーズクッション;ビーズ・クッション		0	0	beanbag (often seat-shaped); bean bag
+女慣れ	おんななれ		0	0	being used to socializing with women (of a man)
+	ビッグチャンス;ビッグ・チャンス		0	0	big chance; big opportunity
+音度	おんど		0	0	scale degree
+音楽業界	おんがくぎょうかい		0	0	music industry; music business
+	ビッグブラザー;ビッグ・ブラザー		0	0	big brother; elder brother|Big Brother; dictator; despot
+右腎	うじん		0	0	right kidney
+こぶし大;拳大	こぶしだい;けんだい=拳大		0	0	fist-sized
+微積分学	びせきぶんがく		0	0	infinitesimal calculus; (differential and integral) calculus
+病的科学	びょうてきかがく		0	0	pathological science
+図書館版	としょかんばん		0	0	library edition (of a book)
+牝瓦;女瓦	めがわら		0	0	concave tile
+石窯;石釜	いしがま		0	0	stone oven; masonry oven; brick oven
+石窯ピザ;石釜ピザ	いしがまピザ		0	0	brick-oven pizza; wood-fired pizza
+女豹	めひょう		0	0	leopardess; female leopard
+美装	びそう		0	0	fine dress; dressing beautifully
+右に出る者はない;右に出るものはない	みぎにでるものはない	i	0	0	being second to none; being in a league of one's own
+石堤	せきてい		0	0	stone embankment; stone levee
+味噌ダレ;味噌だれ;味噌タレ;味噌たれ;味噌垂れ	みそダレ=味噌ダレ;みそだれ=味噌だれ,味噌垂れ;みそタレ=味噌タレ;みそたれ=味噌たれ,味噌垂れ		0	0	miso-based sauce; miso sauce
+	ビピリジル		0	0	bipyridyl; bipyridine
+歳末商戦	さいまつしょうせん		0	0	battle for sales at year-end; year-end shopping season
+美人の湯	びじんのゆ		0	0	hot spring (or bath) which is good for the skin
+美人湯	びじんゆ		0	0	hot spring (or bath) which is good for the skin
+美肌の湯	びはだのゆ		0	0	hot spring (or bath) which is good for the skin
+	ビジネスマナー;ビジネス・マナー		0	0	business manners; business etiquette
+美肌湯	びはだゆ		0	0	hot spring (or bath) which is good for the skin
+ＢＢ弾	ビービーだん		0	0	airsoft pellet
+	ビニールクロス;ビニルクロス		0	0	vinyl wallpaper; vinyl-coated wallpaper
+即ハボ	そくハボ		0	0	woman one wants to have sex with at first sight
+敏捷性;敏しょう性	びんしょうせい		0	0	agility; nimbleness
+	ビデオキャプチャカード;ビデオキャプチャーカード;ビデオキャプチャ・カード;ビデオ・キャプチャー・カード		0	0	video capture card
+病気休暇	びょうききゅうか		0	0	sick leave; paid sick days
+病休	びょうきゅう		0	0	sick leave
+尾鉱ダム	びこうだむ		0	0	tailing dam
+尾鉱	びこう		0	0	tailing
+平日昼顔妻	へいじつひるがおづま		0	0	housewife having an affair while her husband is at work
+味音痴	あじおんち		0	0	unsophisticated palate; inability to discern good and bad flavours
+女子チーム	じょしチーム		0	0	girls' team
+陳	ちん		0	0	Chen (ancient Chinese state, approx. 1045-479 BCE); Ch'en|Chen dynasty (China, 557-589 BCE); Ch'en dynasty
+ビン語;ミン語;閩語	ビンご=ビン語,閩語;ミンご=ミン語,閩語		0	0	Min Chinese (language); Min
+乳量	にゅうりょう		0	0	milk yield (of a cow)
+平均近点角	へいきんきんてんかく		0	0	mean anomaly
+	ビョンビョン;びょんびょん;ビヨンビヨン;びよんびよん		0	0	bouncily; with a stretch; with a boing
+ビャンビャン麺	ビャンビャンめん		0	0	biangbiang noodles; youpo chemian
+乳管	にゅうかん		0	0	milk duct; galactophore|latex duct; laticifer
+畳ルーム	たたみルーム;タタミルーム		0	1	tatami room; Japanese-style room
+ＢＲ	ビーアール		0	0	bedroom|bills receivable|breeder reactor
+平方ミリメートル	へいほうミリメートル		0	0	square millimeter; square millimetre
+平方センチメートル	へいほうセンチメートル		0	0	square centimeter; square centimetre
+女性専用車	じょせいせんようしゃ		0	0	women-only carriage (e.g. on a train)
+美人妻	びじんづま;びじんつま		0	0	beautiful wife
+平	へい		0	0	nth year in the Heisei era (1989.1.8-2019.4.30)
+即日結審	そくじつけっしん		0	0	immediate decision; immediate ruling; same-day verdict
+音声案内	おんせいあんない		0	0	spoken instructions (over the phone, etc.); voice assist; spoken directions
+音声ガイダンス	おんせいガイダンス		0	0	voice guidance; voice guide; audio guide; spoken instructions
+音声ガイド	おんせいガイド		0	0	voice guidance; voice guide; audio guide; spoken instructions
+図書館情報学	としょかんじょうほうがく		0	0	library and information science
+ＢＭＸ	ビーエムエックス		0	0	BMX; bicycle motocross; bike motocross
+味のり;味海苔	あじのり		0	0	seasoned nori (laver)
+微気候	びきこう		0	0	microclimate
+右舞	うまい;うぶ		0	0	variety of court dance (Nara period)
+詳細地図	しょうさいちず		0	0	large-scale map; detailed map
+即入居可	そくにゅうきょか		0	0	available for immediate move-in
+即位後朝見の儀	そくいごちょうけんのぎ		0	0	First Audience after the Ascension to the Throne
+	ビタースイート		0	0	bittersweet; tinged with sadness|bittersweet; sweet with a bitter aftertaste
+秒角	びょうかく		0	0	arc second; arcsecond; second of arc
+即位の礼	そくいのれい		0	0	enthronement ceremony; coronation
+	ビサウ;ビサオ		0	0	Bissau (Guinea-Bissau)
+音程が外れる;音程がはずれる	おんていがはずれる	1	0	0	to be off-pitch; to be off-key; to be out of tune
+	ビシュケク;ビシケク		0	0	Bishkek (Kyrgyzstan)
+	ビューネンドラマ		0	0	stage drama; play meant to be performed, not read (as opposed to a closet drama)
+女装家	じょそうか		0	0	(male) cross-dresser; transvestite
+	ヴィオローネ;ビオローネ		0	0	violone (musical instrument)
+平;平ら	だいら		0	0	plain; plateau; tableland
+右も左もわからない;右も左も分からない	みぎもひだりもわからない	i	0	0	being unfamiliar with a locality; not knowing one's way around|not knowing one's right hand from the left; being clueless
+音喩	おんゆ		0	0	mimetic word (esp. in manga); onomatopoeic word
+贔屓	ひき;びし		0	0	bixi; dragon with the shell of a turtle (Chinese mythology)
+女喰い;女食い	おんなくい		0	0	womanizer; philanderer; playboy
+平麺	ひらめん		0	0	flat noodles; ribbon pasta (fettuccine, etc.)
+微絨毛	びじゅうもう		0	0	microvillus
+石籠	せきろう		0	0	gabion; cage filled with stones
+ＢＴＣ	ビーティーシー		0	0	bitcoin; BTC
+微力ながら	びりょくながら		0	0	to the best of one's meager ability; the little help one can be; though my help might not be worth much
+至らぬ	いたらぬ		0	0	imperfect; incompetent; inadequate; careless
+至らぬ点;いたらぬ点	いたらぬてん		0	0	shortcoming; fault; flaw; imperfection
+牝狐;女狐;雌狐	めぎつね		0	0	female fox; vixen; she-fox|woman who deceives men
+右半身	みぎはんしん		0	0	right half of the body
+米式	べいしき		0	0	American style
+米式バルブ	べいしきバルブ		0	0	Schrader valve; American valve
+	びけ;ビケ		0	0	last (on the list); at the bottom|last player
+	ビーチリゾート;ビーチ・リゾート		0	0	beach resort
+右上手	みぎじょうず		0	0	right-handed outside grip (on one's opponent's belt)
+	ビジネスエリート;ビジネス・エリート		0	0	business elite
+女性らしい	じょせいらしい	i	0	0	feminine; womanly; female
+右前	みぎまえ		0	0	front right; front and right; before and right; right side under (clothing)
+右後ろ	みぎうしろ		0	0	rear right; back right; right and behind
+平巻き	ひらまき		0	0	planospiral
+味覚の秋	みかくのあき		0	0	autumn, season of the tastes
+平衡接続	へいこうせつぞく		0	0	balanced line
+乳児期	にゅうじき		0	0	infancy; babyhood
+秒で	びょうで		0	0	in an instant; in a flash; right away; immediately
+味を見る;味をみる	あじをみる	1	0	0	to have a taste (of something); to sample; to try
+女性形	じょせいけい		0	0	feminine gender; feminine form
+味わい深い;味わいぶかい;あじわい深い	あじわいぶかい	i	0	0	enlightening; deep; meaningful; profound
+右奥	みぎおく		0	0	rear right (corner, etc.); on the right and at the end; right-hand side and at the back
+石灰芒硝	せっかいぼうしょう		0	0	glauberite
+味盲	みもう		0	0	ageusia; taste blindness
+微圧計	びあつけい		0	0	micromanometer; tasimeter
+尾筒	びとう		0	0	tail coverts (birds)|tail pipe (turbine)|receiver (rifle)
+尾橇	びそり		0	0	tail skid (aircraft)
+詳しくは	くわしくは		0	0	for more details ...; for further information ...
+乳び胸;乳糜胸	にゅうびきょう		0	0	chylothorax
+琵琶法師	びわほうし		0	0	lute priest; biwa-playing minstrel; travelling pre-Meiji musical performer (usu. blind and dressed like a Buddhist monk)
+	ビニールシート;ビニルシート;ビニール・シート;ビニル・シート		0	0	plastic sheet (usu. blue); vinyl sheet; tarpaulin
+廟議	びょうぎ		0	0	court council; privy council
+サボン草;石鹼草	サボンそう;サボンソウ		0	0	soapwort (Saponaria officinalis)
+石鹸玉;石けん玉	せっけんだま		0	0	soap ball|soap bubble
+	ビーチコーミング		0	0	beachcombing
+石綿症	せきめんしょう		0	0	asbestosis
+女氏無くして玉の輿に乗る	おんなうじなくしてたまのこしにのる		0	0	even a woman of low birth can gain status by marrying rich (if she has the looks)
+音響測定艦	おんきょうそくていかん		0	0	ocean surveillance ship
+微恙	びよう		0	0	indisposition; ailment; slight illness
+	びっくりした;ビックリした		0	0	oh my god!; oh my gosh!; you got me!; wow!
+右眼	うがん		0	0	right eye
+尾季	びき;ビキ		0	1	last player
+	びよーん;ビヨーン;ぽよーん;ポヨーン		0	0	sproing; boing
+石	せき		0	0	counter for jewels in a watch|counter for transistors, diodes, etc. in an electronic product
+音韻交替	おんいんこうたい		0	0	phonological alternation; sound alternation; phonetic alternation
+Ｂ層	ビーそう		0	0	less intelligent individuals who are easily influenced by mass media; sheeple
+平坪	ひらつぼ		0	0	tsubo; traditional unit of land area, approx. 3.31 square meters
+図化	ずか		0	0	plotting (of maps); mapping; compilation
+貧乏パーマ	びんぼうパーマ		0	0	curly hairstyle created by braiding (rather than perming)
+敏	びん		0	0	quick; nimble; agile; sharp
+	ビールス;ヴィールス		0	0	virus
+尾状核	びじょうかく		0	0	caudate nucleus
+緡	さし;びん		0	0	slender rope that goes through the hole in a coin|string of coins (usu. 100 mon)
+Ｂ面	ビーめん		0	0	B-side (of a record)
+乳頭腫	にゅうとうしゅ		0	0	papilloma; villous tumor
+女書	にょしょ		0	0	Nüshu script; syllabic script derived from Chinese characters
+	びっくりするほど;ビックリするほど		0	0	surprisingly; stunningly; astonishingly; wonderfully
+平凹レンズ	へいおうレンズ		0	0	plano-concave lens
+平凸レンズ	へいとつレンズ		0	0	plano-convex lens
+病因学	びょういんがく		0	0	etiology; aetiology
+石川	いしかわ		0	0	Ishikawa (prefecture)
+備中	びっちゅう		0	0	Bitchū (former province located in the west of present-day Okayama Prefecture)
+備前	びぜん		0	0	Bizen (former province located in the southeast of present-day Okayama Prefecture)
+石見	いわみ		0	0	Iwami (former province located in the west of present-day Shimane Prefecture)
+備後	びんご		0	0	Bingo (former province located in the east of present-day Hiroshima Prefecture)
+備州	びしゅう		0	0	Bishū (the three former provinces of Bizen, Bitchū and Bingo)
+媚中	びちゅう		0	0	currying favour with China; pandering to China
+Ｂ品	ビーひん		0	0	second-rate article; imperfect product (sold at a discounted price)
+Ｂクラス	ビークラス		0	0	B class; B grade; second rate
+即尺	そくしゃく		0	0	immediate fellatio (no shower first)
+即即;即々	そくそく		0	0	immediate sex (without taking a shower first)
+女武芸者	おんなぶげいしゃ		0	0	female warrior
+平衡税	へいこうぜい		0	0	equalization tax (interest, commercial values, etc.)
+俳誌	はいし		0	0	haiku magazine
+	ビギン		0	0	beginning
+	ビギン		0	0	beguine (folk dance and rhythm)
+	ビザール		0	0	bizarre
+	ビジビリティ;ビジビリティー		0	0	visibility
+	ビジブル		0	0	visible
+曳家;曳き家;曳き屋;曳屋;引き家;引家	ひきや		0	0	building relocation (without disassembly); house relocation
+	ビジネスチャンス;ビジネス・チャンス		0	0	business opportunity
+右打ち	みぎうち		0	0	hitting right-handed (with a racket, bat, etc.)|hitting to right (field)
+右打者	みぎだしゃ		0	0	right-handed batter
+右バッター	みぎバッター		0	0	right-handed batter
+平判	ひらばん		0	0	flat paper; flat sheet
+美神	びしん		0	0	god of beauty; goddess of beauty; Venus
+図上演習	ずじょうえんしゅう		0	0	war game
+図上	ずじょう		0	0	on a map; on a chart
+想像図	そうぞうず		0	0	artist's impression; picture based on one's imagination; imaginary rendering
+平常心	びょうじょうしん		0	0	everyday feelings; usual feelings
+女の腐ったよう;女の腐った様	おんなのくさったよう		0	0	unmanly; weak; irresolute; sissy
+平成の大合併	へいせいのだいがっぺい		0	0	the great municipal mergers of the Heisei era; series of large-scale municipal mergers carried out between 1995 and 2010 under the temporary Special Mergers Law
+ビリ尻	ビリけつ;びりけつ;ビリケツ		0	1	last (on the list); (at the) bottom; (in) last position; tailender
+音響整合	おんきょうせいごう		0	0	acoustic matching
+即完	そっかん		0	0	same-day sellout; selling out on the first day (of sale)
+即日完売	そくじつかんばい		0	0	same-day sellout; selling out on the first day (of sale)
+平筆	ひらふで		0	0	flat brush
+図師	ずし		0	0	instructor; guide|specialist in making diagrams, charts, etc.
+美ボディ;美ボディー	びボディ=美ボディ;びボディー=美ボディー		0	0	beautiful body
+微生物燃料電池	びせいぶつねんりょうでんち		0	0	microbial fuel cell; MFC
+	ビッグネーム;ビッグ・ネーム		0	0	big name; famous person
+女子校生	じょしこうせい		0	0	student of a girls' school
+石灰藻	せっかいそう		0	0	calcareous algae
+ビジネス客	ビジネスきゃく		0	0	business traveller; business passenger
+図書館カード	としょかんカード		0	0	library card
+女バス	じょバス		0	0	women's basketball; girls' basketball
+乳熱	にゅうねつ		0	0	milk fever; parturient paresis; postparturient hypocalcemia
+女バレ	じょバレ		0	0	women's volleyball; girls' volleyball
+米店	こめみせ		0	0	rice shop
+微生物叢	びせいぶつそう		0	0	microbiota; bacterial flora; microbial flora
+微小重力	びしょうじゅうりょく		0	0	microgravity
+乳用種	にゅうようしゅ		0	0	dairy cattle; dairy breed
+即購入	そくこうにゅう		0	0	instant purchase; buying immediately
+ＢＭ	ビーエム		0	0	BMW
+米	よね		0	0	88 years old
+ビビン麺;ピビン麺	ビビンめん=ビビン麺;ピビンめん=ピビン麺		0	0	bibim-guksu (Korean spicy noodles)
+乳袋	ちちぶくろ		0	0	clothing drawn as if were clinging to the breasts of a character
+美人は三日で飽きる;美人は３日で飽きる	びじんはみっかであきる		0	0	beauty is only skin-deep; one gets tired of a beauty in three days
+女乗物	おんなのりもの		0	0	palanquin for high-status women (Edo Period)

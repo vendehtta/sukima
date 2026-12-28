@@ -1,0 +1,2748 @@
+如何わしい	いかがわしい	i	0	1	suspicious; dubious; unreliable|indecent; unseemly
+如何にも	いかにも		5	1	indeed; really; truly; just (like)|very; extremely; totally; terribly|absolutely; certainly; for sure
+如何	どう		5	1	how; in what way; how about
+どう言う;如何いう;如何言う	どういう		3	1	somehow; how; in what way; why
+どう致しまして;如何致しまして	どういたしまして		5	1	you're welcome; don't mention it; not at all; my pleasure
+	むにゃむにゃ;ムニャムニャ;もにゃもにゃ;モニャモニャ		0	0	(mumbling) incomprehensibly; while mumbling; mutteringly; murmuringly
+	もう;もー		5	0	now; soon; shortly; before long|already; yet; by now; (not) anymore|further; more; again; another|tsk; dammit; jeez; come on
+藻掻く;踠く;藻搔く	もがく	5	5	1	to struggle; to writhe; to wriggle; to squirm|to act frantically; to make desperate efforts
+若し	もし		5	1	if; in case; supposing
+若しかしたら	もしかしたら		5	1	perhaps; maybe; perchance; by some chance
+若しかして	もしかして		3	1	perhaps; possibly; maybe; by any chance|if; in case; in the event that
+若しかすると	もしかすると		5	1	perhaps; possibly; maybe; by some chance
+	もしそうなら		0	0	if so; in that case
+	もしもし		5	0	hello (e.g. on phone)|excuse me! (when calling out to someone)
+もし可能ならば	もしかのうならば		0	0	if possible
+	もじもじ;モジモジ		0	0	bashfully; hesitantly; fidgety; restlessly
+捩り	もじり		0	0	parody; imitation
+	もたもた;モタモタ		0	0	slowly; inefficiently; tardily; dawdling
+	もっこり;モッコリ		0	0	bulging (esp. of male genitals under clothing)
+	もっと		5	0	(some) more; even more; longer; further
+持て成し;持てなし	もてなし		5	1	hospitality; reception; treatment; service|(light) refreshment; entertaining with food and drink; treat
+	もどかしい	i	0	0	irritating; irritated; frustrating; vexing
+	ものである		0	0	is something that; is that which
+物にする	ものにする	s	0	1	to get; to secure; to take possession of; to make one's own|to learn; to master|to complete
+鼯鼠;野衾	ももんが;ももんがあ=鼯鼠;モモンガ		0	1	Japanese flying squirrel (Pteromys momonga); small Japanese flying squirrel; Japanese dwarf flying squirrel
+	もやもや;モヤモヤ		0	0	hazy; misty; foggy; murky|hazy feeling; uncertain feeling; feeling gloomy; feeling depressed
+	もりもり;モリモリ		0	0	(eating) heartily|energetically; vigorously; (working) hard; enthusiastically|bulging (muscles); welling up (of strength, courage, etc.)
+諸に	もろに		0	1	completely; all the way; altogether; bodily
+	もんぺ		0	0	women's work pants
+	モーゲージ;モーゲッジ;モアゲージ		3	0	mortgage
+	モーション		3	0	motion
+	モーゼル		3	0	Mauser
+	モーター;モータ		5	0	motor
+	モーターイン		0	0	motel
+	モーターカー		0	0	motorcar
+	モーターサイクル		3	0	motorcycle
+	モーターショー;モーター・ショー		3	0	motor show
+	モーターバイク		0	0	motorbike
+	モータープール;モーター・プール		0	0	parking lot (esp. a private lot, e.g. for corporate cars); car park
+	モーターホーム;モーター・ホーム		0	0	motor home
+	モーターホテル;モーター・ホテル		0	0	motor hotel; motel
+	モータリスト		0	0	motorist
+	モータリゼーション		3	0	motorization; motorisation
+	モーダル		0	0	modal
+	モーツァルト;モーツアルト		3	0	Mozart
+	モード		3	0	mode (musical mode, mode of probability distribution, state of physical system)|fashion
+	モードライン;モード・ライン		0	0	mode-line; mode line
+	モーニング		3	0	morning|morning coat|breakfast set (often a drink and toast); breakfast special; special breakfast offer
+	モーニングアフター;モーニング・アフター		0	0	morning after
+	モーニングカップ;モーニング・カップ		0	0	morning cup
+	モーニングコート;モーニング・コート		0	0	morning coat; cutaway coat; morning dress (as opposed to evening dress)
+	モーニングコール;モーニング・コール		0	0	wake-up call
+	モーニングサービス;モーニング・サービス		0	0	breakfast special; cheaper than usual breakfast combination
+	モーニングドレス;モーニング・ドレス		0	0	morning dress; mourning dress
+	モービルハウス;モービル・ハウス		3	0	mobile house
+	モービルハム;モービル・ハム		0	0	mobile ham
+	モバイルホーム;モービルホーム;モビールホーム;モバイル・ホーム;モービル・ホーム;モビール・ホーム		0	0	mobile home
+	モーメント;モメント		0	0	moment (of force)|momentum
+モーメント項	モーメントこう		0	0	momentum
+	モール		3	0	mall|maul (in rugby)|mole|Moor|molding
+	モアレ;モワレ		3	0	moire (printing effect)
+	モイスチャー		0	0	moisture
+	モカション		0	0	moccasin
+	モサド		3	0	Mossad (Israeli secret service)
+	モザイク		3	0	mosaic|pixelated obscuring in images and video, usu. for censorship
+	モザンビーク		3	0	Mozambique
+	モジュール		0	0	module
+	モジュラー;モジュラ		0	0	modular
+	モジュラリゼーション		0	0	modularization; modularisation
+	モジュレーション		0	0	modulation
+	モジュロ		0	0	modulo
+	モスキート		0	0	mosquito
+	モスク		3	0	mosque
+莫斯科	モスクワ		3	1	Moscow (Russia)
+	モスグリーン;モス・グリーン		3	0	moss green
+	モダナイズ		0	0	modernize; modernise
+	モダニスト		0	0	modernist
+	モダニズム		3	0	modernism
+	モダニティー		0	0	modernity
+	モダノロジー		0	0	modernology
+	モダン;モダーン		5	0	modern
+	モダンアート;モダン・アート		0	0	modern art
+	モダンジャズ;モダン・ジャズ		0	0	modern jazz
+	モダンダンス;モダン・ダンス		3	0	modern dance
+	モダンックラフト		0	0	modern craft
+	モダンバレエ;モダン・バレエ		0	0	modern ballet
+	モダンライフ;モダン・ライフ		0	0	modern life
+	モダンリビング;モダン・リビング		0	0	modern living
+	モチーフ;モティーフ		3	0	motif
+	モチベーション		0	0	motivation
+	モチベーションリサーチ;モチベーションレサーチ;モチベーション・リサーチ;モチベーション・レサーチ		0	0	motivation research
+	モックアップ		3	0	mock-up
+	モットー		3	0	motto
+	モップ		0	0	mop
+	モーテル;モテル		0	0	motel|drive-in love hotel
+	モディスト		3	0	modiste
+	モディファイ		0	0	modify
+	モディファイドアメリカンプラン		0	0	modified American plan
+	モディフィケーション		0	0	modification
+	モデム		3	0	modem
+モデムの設定	モデムのせってい		0	0	modem setup
+	モデュール		0	0	module
+	モデュレーション		0	0	modulation
+	モデラート		0	0	moderato
+	モデリング		0	0	modelling; modeling
+	モデル		5	0	model; dummy; mock-up|model (profession); fashion model|model (of a car, etc.); make; version|model; example; template; standard|model (in model theory); theory
+	モデルガン		3	0	replica firearm; realistic toy gun with no firing mechanism
+	モデルキッチン;モデル・キッチン		0	0	model kitchen
+	モデルケース;モデル・ケース		3	0	model case
+	モデルチェンジ;モデル・チェンジ		0	0	model change; model changeover; restyling; facelift
+	モデルノロギオ		0	0	modernologio (Kon Waziro's lifestyle observation)
+	モデルノロジー		0	0	modernology
+	モデルハウス;モデル・ハウス		0	0	model house
+	モデレ		0	0	modeler; modeller
+	モデレータ		0	0	moderator
+	モデレイト		0	0	moderate
+	モトクロス		3	0	motocross
+	モナーキー		0	0	monarchy
+	モナミ;モナミー		0	0	mon ami; mon amie; my friend
+	モニター;モニタ		3	0	(computer) monitor|consumer who comments on products, television programs, etc. (programmes)|program or utility that monitors a program or activity
+	モニターテレビ;モニター・テレビ		0	0	monitor television
+	モニタリング		3	0	monitoring
+	モニタリングポスト;モニタリング・ポスト		0	0	monitoring post
+	モニュメント		3	0	monument
+	モノ		5	0	mono
+	モノクロ		3	0	monochrome
+	モノクローナル		0	0	monoclonal (antibody)
+	モノクローム		0	0	monochrome
+	モノグラフ		0	0	monograph
+	モノグラフィー		0	0	monograph
+	モノグラム		0	0	monogram
+	モノセックス		0	0	unisex; monosexual
+	モノタイプ		0	0	monotype
+	モノトーン		3	0	monotone
+	モノフルオルリン		0	0	mono-fluorine
+	モノポール		0	0	monopoly
+	モノポライズ		0	0	monopolize; monopolise
+	モノポリー		0	0	monopoly
+	モノマー		0	0	monomer
+	モノマニア		0	0	monomania
+	モノマニアック		0	0	monomaniac
+	モノラル;モノーラル		3	0	monaural; monophonic; mono
+	モノラルレコード;モノラル・レコード		0	0	monaural record
+	モノレール		3	0	monorail
+	モノローグ		3	0	monologue
+	モノロック		0	0	lock integrated into door knob
+	モヒカンカット;モヒカン・カット		0	0	mohawk (hairstyle); mohican
+	モビール;モビル;モバイル;モービル		0	0	mobile
+	モヘア;モヘヤ		0	0	mohair
+	モホーク		0	0	Mohawk
+	モミズム		3	0	momism
+	モラールサーベイ;モラール・サーベイ		0	0	morale survey
+	モラトリアム		3	0	moratorium; period of grace; extension (of time, e.g. to make payments); cessation (for a period, e.g. nuclear testing)|postponement (of social responsibility); immaturity; not having developed emotional maturity; mental state of a young person who does not want to become an adult
+	モラリスト		0	0	moralist
+	モラリティー		0	0	morality
+	モラル		3	0	morals; morality; ethics
+	モラルサポート;モラル・サポート		0	0	moral support
+	モラルセンス		0	0	moral sense
+	モラルハザード;モラル・ハザード		0	0	moral hazard
+	モラルポリューション		0	0	moral pollution
+	モラルマジョリティー		0	0	moral majority
+	モラルリスク;モラル・リスク		0	0	moral risk
+	モリスダンス;モリス・ダンス		3	0	Morris dance
+	モリブデン;モリプデン		0	0	molybdenum (Mo)
+	モルグ		3	0	morgue; mortuary
+	モルタル		3	0	mortar
+	モルト		0	0	malt|molto
+	モルトウイスキー;モルト・ウイスキー		0	0	malt whisky; malt whiskey
+	モルドバ		3	0	Moldavia; Moldova
+	モルヒネ		3	0	morphine
+	モルモット		3	0	guinea pig (Cavia porcellus)|subject of an experiment; (human) guinea pig
+摩洛哥	モロッコ		3	1	Morocco
+	モンキー		3	0	monkey
+	モンキースパナ;モンキー・スパナ		0	0	monkey spanner
+	モンキーバナナ;モンキー・バナナ		0	0	monkey banana (var. of wild banana in the Philippines and Okinawa) (Musa acuminata 'Seniorita'); seniorita banana; var. of banana producing small fruit
+	モンキービジネス;モンキー・ビジネス		0	0	monkey business
+	モンキーポックス		0	0	monkey pox
+	モンキーレンチ;モンキー・レンチ		0	0	monkey wrench; adjustable wrench; shifting spanner
+	モンク		0	0	monk
+	モンシェリー;モン・シェリー		0	0	my dear; my darling
+	モンスーン		3	0	monsoon
+	モンスター		3	0	monster; monstrosity|giant; influential figure; colossus|monsterlike; over-demanding; bullying; overbearing
+	モンタージュ		3	0	montage
+	モンタナ		3	0	Montana
+	モンツキダラ		0	0	haddock
+	モンテカルロ;モンテ・カルロ		3	0	Monte Carlo (Monaco)
+モンテカルロ法	モンテカルロほう		0	0	Monte Carlo method
+	モンテヴェルディ		0	0	Monteverdi
+	モンパリ;モン・パリ		3	0	my Paris
+	モンローエフェクト;モンロー・エフェクト		0	0	Monroe effect
+以て;以って	もって		5	1	with; by; by means of|because of; on account of; for; due to|on (a day, date); at (a time); as of (e.g. today)|adds emphasis to preceding word|in addition (to being); moreover; as well as; and
+以ての外;もっての外	もってのほか		0	1	absurd; unreasonable
+謂れ;謂われ	いわれ		0	0	reason; cause|history; origin
+臼;碓;舂	うす		1	0	millstone; mortar
+概して	がいして		1	0	generally; as a rule
+概ね;大旨	おおむね		0	1	in general; generally; mostly; roughly|gist; point; main idea
+概括	がいかつ		0	0	summary; generalization; generalisation
+概観	がいかん		1	0	general view; outline
+概況	がいきょう		1	0	outlook; general situation
+概算	がいさん		5	0	approximation; rough estimate; ballpark figure
+概数	がいすう		0	0	approximate figure; rough figure; round numbers
+概説	がいせつ		1	0	general statement; outline
+概念	がいねん		7	0	general idea; concept; notion
+概評	がいひょう		0	0	general view; comment
+概要	がいよう		5	0	outline; summary; overview; synopsis
+概略	がいりゃく		1	0	outline; summary; gist; in brief
+概論	がいろん		6	0	introduction; outline; general remarks
+求む	もとむ		0	0	to want; to wish for
+求め;需め	もとめ		0	0	request; appeal; claim; demand|purchase
+求める	もとめる	1	5	0	to want; to wish for|to request; to demand; to require; to ask for|to seek; to search for; to look for; to pursue (pleasure)|to purchase; to buy
+興奮;昂奮;亢奮	こうふん		7	0	excitement; stimulation; agitation; arousal
+元;本;素;基	もと		7	0	origin; source|base; basis; foundation; root|cause|ingredient; material|(somebody's) side; (somebody's) location
+元の木阿弥	もとのもくあみ		0	0	ending up right back where one started
+元より;固より;素より	もとより		5	1	from the beginning; from the first; all along; originally|of course
+元結い;元結	もとゆい;もとい;もっとい		0	0	(paper) cord for tying the hair
+元込め	もとごめ		0	0	breech-loading
+元込め銃	もとごめじゅう		0	0	breechloader
+元手	もとで		1	0	capital; funds; seed money|asset
+元サヤ;元鞘;元さや	もとサヤ=元サヤ;もとさや=元鞘,元さや		0	0	getting back together; being reconciled; returning to normal
+元請け人	もとうけにん		0	0	master contractor
+元請負人;元請け負い人	もとうけおいにん		0	0	master contractor; prime contactor; general contractor
+元栓	もとせん		0	0	stopcock (gas, water)
+元値	もとね		0	0	cost
+元帳	もとちょう		1	0	ledger
+元通り;元どおり	もとどおり		1	0	as before; as ever; as it was originally
+元締め;元締	もとじめ		1	0	manager; controller; administrator|chief treasurer|boss (of a gambling den)
+元肥え	もとごえ		0	0	first fertilizing; first fertilising
+元払い	もとばらい		0	0	prepayment
+元方	もとかた		0	0	capitalist; wholesaler
+言わば;謂わば	いわば		7	1	so to speak; so to call it; as it were
+股引;股引き;もも引き	ももひき		0	0	close fitting trousers; working trousers; long johns; long underpants
+膏薬;脂薬;油薬	こうやく=膏薬;あぶらぐすり		0	0	plaster; patch|ointment; liniment
+高ぶる;昂る;昂ぶる	たかぶる	5	1	0	to become aroused (of emotions, nerves, etc.); to become excited; to become stirred up; to become worked up|to be proud; to be haughty; to be pompous; to be self-important
+高騰;昂騰	こうとう		5	0	sudden price jump; steep price rise
+高揚;昂揚	こうよう		4	0	elevation (of spirits); raising (of morale); uplift; upsurge
+砂;沙;砂子	すな=砂,沙;いさご		7	0	sand; grit
+砂岩	さがん;しゃがん		1	0	sandstone
+砂丘;沙丘	さきゅう;しゃきゅう		1	0	sand dune; sand hill
+砂金	さきん;しゃきん		0	0	gold dust
+砂時計	すなどけい		0	0	hourglass
+砂時計ポインタ	すなどけいポインタ		0	0	hourglass pointer
+砂州;砂洲	さす		0	0	reef; sandbar; sandbank
+砂場	すなば		1	0	sandpit; sandbox
+砂地	すなじ;すなち		1	0	sandy soil
+砂鉄	さてつ		0	0	iron sand; magnetite sand
+砂糖	さとう		7	0	sugar
+砂糖大根	さとうだいこん		0	0	sugar beet
+砂浜	すなはま		6	0	sandy beach
+砂防	さぼう		4	0	erosion control
+砂遊び	すなあそび		0	0	playing in the sand
+砂嵐	すなあらし		0	0	sandstorm|noise (video); snow
+砂利	じゃり;ざり		4	0	gravel; ballast; pebbles|child; rugrat; ankle-biter
+砂嘴	さし		0	0	spit (geography); sandbank
+砂礫	されき		0	0	pebbles
+催し	もよおし		7	0	event; festivities; function; social gathering
+催し物;催物	もよおしもの;もようしもの		1	0	(program of) entertainments; special events; exhibitions; amusements
+催す	もよおす	5	6	0	to hold (an event); to give (a dinner, party, etc.)|to feel (sensation, emotion, call of nature, etc.); to show signs of
+最も;尤も	もっとも;もとも		7	0	most; extremely
+最寄り;最寄	もより		4	0	nearest; closest
+最早	もはや		5	1	already; now|no longer; not any more
+市	いち		5	0	market; fair
+市	し		5	0	city
+市井	しせい;いちい		1	0	the street; the town
+市井の人	しせいのひと		0	0	townspeople
+市営	しえい		4	0	(under) municipal management (transport, housing, etc.); city facility management
+市営住宅	しえいじゅうたく		0	0	municipal housing
+市価	しか		1	0	market price; current price
+市会	しかい		1	0	city council
+市会議員	しかいぎいん		0	0	city councillor; city councilor; city assemblyman
+市外	しがい		6	0	outside the city area; suburbs
+市外電話	しがいでんわ		0	0	long-distance call
+市街	しがい		7	0	urban areas; the streets; town; city
+市街戦	しがいせん		0	0	street fighting; urban warfare
+市街地	しがいち		5	0	town area; urban area; metropolitan area; built-up area
+市議	しぎ		5	0	city councillor; city councilor; city assemblyman
+市況	しきょう		5	0	market conditions
+市区	しく		0	0	municipal district; streets
+市債	しさい		0	0	municipal bond
+市参事会	しさんじかい		0	0	city council
+市子;巫子;神巫	いちこ		0	0	sorceress; medium; female fortuneteller
+市松	いちまつ		0	0	check (pattern)|ichimatsu doll
+市上	しじょう		0	0	in the town; in the street
+市場;市庭	いちば		7	0	(town) market; (street) market; marketplace
+市場	しじょう		7	0	market (financial, stock, domestic, etc.); marketplace; exchange|(street) market
+市場の飽和状態	しじょうのほうわじょうたい		0	0	market saturation
+市場トライアル	しじょうトライアル		0	0	market trial (of a product, service)
+市場改革	しじょうかいかく		0	0	market reform
+市場拡大	しじょうかくだい		0	0	market expansion
+市場環境	しじょうかんきょう		0	0	market environment
+市場規模	しじょうきぼ		0	0	market scale
+市場区分	しじょうくぶん		0	0	market segment
+市場経済	しじょうけいざい		0	0	market economy
+市場原理	しじょうげんり		0	0	market principle
+市場自由化	しじょうじゆうか		0	0	market liberalization; market liberalisation; opening up of a market
+市場性	しじょうせい		0	0	marketability
+市場成長	しじょうせいちょう		0	0	market growth
+市場調査	しじょうちょうさ		4	0	market research
+市場撤退	しじょうてったい		0	0	pulling out of a market; withdrawing from a market
+市場展開	しじょうてんかい		0	0	market expansion
+市場分析	しじょうぶんせき		0	0	market analysis
+市人	しじん		0	0	townsfolk; resident (of a town)|merchant
+市塵	しじん		0	0	city dust; city confusion
+市制	しせい		1	0	municipal organization; municipal organisation; municipality
+市勢	しせい		0	0	city conditions; municipal census
+市勢調査	しせいちょうさ		0	0	municipal census
+市政	しせい		4	0	municipal government
+市税	しぜい		0	0	city tax
+市葬	しそう		0	0	municipal funeral
+市中	しちゅう;いちなか		5	0	in the city
+市庁	しちょう		1	0	municipal office
+市町	しちょう		0	0	cities and towns
+市町村	しちょうそん		5	0	cities, towns and villages; municipalities
+市長	しちょう		7	0	mayor
+市長選	しちょうせん		0	0	mayoral election
+市電	しでん		1	0	municipal railway; city streetcar; tram
+市内	しない		7	0	(within a) city; local
+市日	いちび		0	0	market day
+市販	しはん		7	0	selling on the market (in the marketplace, in stores, etc.); making something commercially available|commercial (e.g. software); over-the-counter; off-the-shelf; store-bought
+市費	しひ		0	0	municipal expenditure
+市部	しぶ		5	0	urban areas
+市民	しみん		7	0	citizen; citizenry; public|city inhabitant; townspeople|bourgeoisie; middle class
+市民運動	しみんうんどう		0	0	citizens' campaign; citizens' group
+市民会館	しみんかいかん		0	0	city meeting hall; civic hall; community center
+市民権	しみんけん		4	0	citizenship; civic rights; civil rights|widespread acceptance; social recognition; common use
+市民団体	しみんだんたい		0	0	citizen's group
+市民法	しみんほう		0	0	civil law
+市門	しもん		0	0	city gate
+市役所	しやくしょ		7	0	municipal office; council; city hall
+市有	しゆう		1	0	owned by the city
+市有財産	しゆうざいさん		0	0	municipal property
+市有地	しゆうち		0	0	city land
+市有物	しゆうぶつ		0	0	municipal property
+市吏員	しりいん		0	0	employee; city official
+市立	しりつ;いちりつ		7	0	municipal; city
+市立学校	しりつがっこう		0	0	municipal school
+市肆	しし		0	0	store; market storehouse
+枝垂れ柳;垂れ柳;枝垂柳	しだれやなぎ;シダレヤナギ		0	1	weeping willow (Salix babylonica)
+脂;膏;膩	あぶら		6	0	fat; tallow; lard; grease
+脂	やに;ヤニ		0	0	resin|(tobacco) resin; tar; nicotine|sleep (in one's eyes, i.e. eye mucus)
+脂が乗る	あぶらがのる	5	0	0	to get into the swing of (one's work); to hit one's stride|(for a fish or bird) to put on fat for the winter
+脂身;あぶら身	あぶらみ		1	0	fat (of meat); fatty meat
+脂性	あぶらしょう		0	0	fatty constitution
+脂っこい;油っこい;油っ濃い;脂っ濃い	あぶらっこい	i	1	1	greasy; fatty; oily
+脂肪	しぼう		7	0	fat; grease; blubber; lard
+脂肪酸	しぼうさん		1	0	fatty acid
+脂肪層	しぼうそう		0	0	fatty layer; layer of fat
+字典;文字典	じてん=字典;もじてん		0	0	dictionary of Chinese characters; kanji dictionary
+持ちが良い;持ちがよい	もちがよい	i	0	0	wear well; keep long; last long
+持ちつ持たれつ	もちつもたれつ		0	0	give-and-take
+持ち運ぶ;持運ぶ	もちはこぶ	5	0	0	to carry; to bring (to a place)
+持ち越す	もちこす	5	5	0	to carry over; to carry forward; to keep (for later); to defer
+持ち回る	もちまわる	5	0	0	to carry about
+持ちかける;持ち掛ける;持掛ける	もちかける	1	1	0	to offer (a suggestion, etc.); to propose (an idea, etc.); to approach with (a proposal, etc.)
+持ち堪える;持堪える;持ちこたえる	もちこたえる	1	5	0	to hold out (e.g. against an attack); to hang on; to withstand; to endure
+持ち寄る	もちよる	5	1	0	to gather (bringing something); to gather (to exchange something)
+持ち去る	もちさる	5	1	0	to take away; to carry away
+持ち古す	もちふるす	5	0	0	to have long in use
+持ち合わせる;持ちあわせる;持ち合せる	もちあわせる	1	1	0	to happen to have on hand or in stock
+持ち込む;持ちこむ;持込む	もちこむ	5	7	0	to take something into ...; to bring in; to carry in|to lodge (a complaint); to file (a plan); to bring (a proposal); to commence negotiations|to bring to (a state: tied game, vote, trial, etc.)
+持ち出す;持出す	もちだす	5	4	0	to take out; to carry out; to bring out from where it belongs|to mention something; to broach a topic; to bring up (a subject); to raise (an issue)
+持ち上げる;持上げる	もちあげる	1	4	0	to elevate; to raise; to lift up|to flatter; to extol; to praise to the sky
+持ち場;持場	もちば		1	0	one's post; one's position; one's station; one's place of duty|one's round; one's beat; one's route
+持ち切り;持ちきり	もちきり		1	0	hot topic; talk of the town
+持ち切る	もちきる	5	0	0	to hold all the while; to talk about nothing but
+持ち前;持前;持ちまえ	もちまえ		4	0	one's nature; characteristic; inherent; natural
+持ち続ける	もちつづける	1	0	0	to continue to hold; to hold on to (for a long period); to maintain; to keep
+持ち直す;持直す;持ちなおす	もちなおす	5	6	0	to recover; to rally; to improve; to pick up
+持ち歩く;持歩く	もちあるく	5	0	0	to carry around; to carry on one's person
+持ち崩す;持崩す	もちくずす	5	0	0	to ruin oneself; to degrade oneself
+持っていく;持って行く;もって行く;持ってゆく	もっていく=持っていく,持って行く,もって行く;もってゆく=持って行く,もって行く,持ってゆく	5	5	0	to take; to carry (something) away; to bear
+持ってくる;持って来る;もって来る	もってくる	k	3	0	to bring; to take (something) along; to fetch; to get
+持つ	もつ	5	7	0	to hold (in one's hand); to take; to carry|to possess; to have; to own|to maintain; to keep|to last; to be durable; to keep; to survive|to take charge of; to be in charge of
+持てる	もてる	1	5	0	to be able to possess (hold, get, etc.)|to be well liked; to be popular; to be pampered (spoiled, doted upon, etc.); to be welcomed|to endure (the tests of time, the elements, etc.); to last|possessed; held|rich; wealthy; affluent
+持て成す;持てなす	もてなす	5	5	1	to entertain; to make welcome
+持て余す;持てあます;もて余す	もてあます	5	1	0	to be too much for one; to find unmanageable; to be beyond one's control; to not know what to do with
+持てはやす;持て囃す;もて囃す;持て栄す;もて栄やす;もて映やす	もてはやす	5	0	1	to praise extravagantly; to lionize; to lionise; to make much of
+持ち上がる;持上がる;持ち上る;持上る	もちあがる	5	1	0	to be lifted; to be raised; to rise; to go up|to happen suddenly; to occur; to come up; to turn up|to be homeroom teacher for the same class multiple years in a row; to move up with one's class
+者	もの;もん		5	0	person
+若しくは	もしくは		5	1	or; otherwise
+守り;守	もり		5	0	babysitting; babysitter|protecting; keeping; keeper
+諸刃;もろ刃;両刃;双刃	もろは;りょうば=両刃		1	0	double-edged|double-edged blade
+諸刃の剣	もろはのつるぎ		0	0	double-edged sword
+鋤;犂	すき		0	0	spade|plough; plow
+裳裾	もすそ		0	0	cuff (of pants); hem (of skirt); train (of dress); foot (of mountain)
+森;杜	もり		7	0	forest|shrine grove
+申し越す;申越す	もうしこす	5	0	0	to send word (to); to write (to)
+申し開らく	もうしひらく	5	0	0	to explain; to justify
+申し兼ねる	もうしかねる	1	0	0	to hesitate to say; to find it difficult to say
+申し遣わす	もうしつかわす	5	0	0	to write to; to send word to; to hand over (official business)
+申し合わせる	もうしあわせる	1	1	0	to arrange; to make an appointment; to agree upon
+申し込み順;申込み順	もうしこみじゅん		0	0	order of applications; in order of application
+申し込む;申込む;申しこむ	もうしこむ	5	6	0	to apply for; to make an application; to propose (marriage); to offer (mediation)
+申し子	もうしご		1	0	heaven-sent child (in answer to a Shinto or Buddhist prayer)|child (e.g. of an era); product
+申し受ける	もうしうける	1	0	0	to accept; to ask for; to charge (a price)
+申し出;申し出で;申出で;申出	もうしで=申し出,申出;もうしいで=申し出で,申出で		5	0	proposal; request; claim; report
+申し出る	もうしでる	1	6	0	to report to; to tell; to suggest; to submit
+申し述べる;申述べる	もうしのべる	1	0	0	to say; to tell (somebody); to state
+申し上げる;申上げる;申しあげる	もうしあげる	1	6	0	to say; to tell; to state; to express|to do
+申し送る	もうしおくる	5	0	0	to write to; to send word to; to hand over (official business)
+申し遅れる	もうしおくれる	1	0	0	to be slow in saying
+申し添える	もうしそえる	1	0	0	to add (to what was said before); to say in addition
+申し渡す	もうしわたす	5	0	0	to tell; to announce; to declare; to order
+申しにくい;申し難い	もうしにくい		0	0	I'm sorry to trouble you
+申し入れる	もうしいれる	1	4	0	to propose; to suggest
+申し付ける;申しつける;申付ける	もうしつける	1	0	0	to instruct; to tell to do; to ask to do; to order
+申し分	もうしぶん		1	0	objection; shortcomings
+申し聞かせる;申聞かせる	もうしきかせる	1	0	0	to tell; to advise; to warn; to admonish
+申し訳;申しわけ;申訳;申し分け;申分け;申し訳け;申分	もうしわけ		6	0	apology; excuse
+申しよう;申し様	もうしよう		0	0	words; expression
+申し立てる	もうしたてる	1	1	0	to declare; to plead
+申し立て人	もうしたてにん		0	0	petitioner; complainant
+申す	もうす	5	6	0	to say; to be called|to do
+垂らし込む	たらしこむ	5	1	0	to drop into, drop-by-drop
+垂らす	たらす	5	6	0	to dribble; to spill|to suspend; to hang down; to slouch; to dangle
+垂り穂	たりほ		0	0	drooping ears (of grain)
+垂れ	たれ;だれ;タレ;ダレ		4	1	sauce (esp. soy or mirin-based dipping sauce)|hanging; something hanging (flap, lappet, etc.)|(kendo) loin guard|kanji radical enclosing the top-left corner of a character|-ass; -head
+垂れる	たれる	1	6	0	to hang; to droop; to dangle; to sag|to leave behind (at death); to give; to confer|to drip; to ooze; to trickle; to drop
+垂れ下がる	たれさがる	5	1	0	to hang; to dangle
+垂れ下げる	たれさげる	1	0	0	to hang (a curtain); to droop (a tail); to lower (a blind)
+垂れ飾り	たれかざり		0	0	pendant
+垂れ流す	たれながす	5	0	0	to discharge (e.g. effluent)
+垂下	すいか		0	0	being pendent; hanging down
+垂教	すいきょう		0	0	information; instruction
+垂示	すいし		0	0	instruction
+垂準	すいじゅん		0	0	plummet; plumb line
+垂線	すいせん		0	0	perpendicular line
+垂直	すいちょく		6	0	vertical|perpendicular
+垂直タブ	すいちょくタブ		0	0	vertical tabulation; VT
+垂直線	すいちょくせん		0	0	perpendicular line; vertical line
+垂髪;垂し髪;垂れ髪	すべらかし=垂髪;すべしがみ=垂髪,垂し髪;たれがみ=垂髪,垂れ髪		0	0	hair tied behind and hanging down; long flowing hair
+垂範	すいはん		0	0	setting an example
+垂木;たる木;椽;榱;架	たるき;はえき=榱		0	0	rafter
+垂楊	すいよう		0	0	weeping willow
+垂涎	すいぜん;すいえん;すいせん		0	0	avid desire; craving; thirst; envy|watering at the mouth; drooling
+垂迹	すいじゃく;すいしゃく		0	0	temporary manifestation by a buddha (in order to save people); manifested form (often a Shinto deity)
+盛り;盛	もり		0	0	serving (of food); helping|chilled soba served on a dish (often on a wicker basket or in a shallow steaming basket) with dipping sauce
+盛り合わせ;盛合せ;盛り合せ;盛合わせ	もりあわせ		0	0	assortment (of food); assorted dishes; combination platter
+盛り込む;盛込む	もりこむ	5	5	0	to incorporate; to include|to fill (a vessel) with
+盛り上がり;盛りあがり	もりあがり		4	0	climax; uprush|bulge
+盛り上がる;盛りあがる;盛り上る;盛上がる;盛上る	もりあがる	5	6	0	to swell; to rise; to bulge; to be piled up|to rouse; to get excited
+盛り上げる;盛りあげる	もりあげる	1	6	0	to pile up; to heap up|to stir up; to enliven; to bring to a climax
+盛り返す	もりかえす	5	1	0	to rally; to make a comeback
+盛る	もる	5	6	0	to serve (in a bowl, on a plate, etc.); to dish out; to dish up; to fill (a bowl) with|to pile up; to heap up; to fill up; to stack up|to administer (medicine, poison); to dose out; to prescribe|to put into (e.g. information in a report, meaning in a statement)|to mark out (e.g. scale); to graduate (e.g. thermometer)
+脆い	もろい	i	5	1	brittle; fragile; weak; frail|tender-hearted; sentimental; easily moved
+設ける	もうける	1	6	0	to prepare; to provide|to set up; to establish; to organize; to lay down (rules)
+専ら	もっぱら;もはら		6	1	wholly; solely; entirely; exclusively|principally; mostly; chiefly; mainly
+専横	せんおう		1	0	arbitrariness; despotism; high-handedness; tyranny
+専科	せんか		1	0	specialized course; specialised course|something that is specialized for a certain field or application (e.g. a sauce specially made for zaru soba)
+専業	せんぎょう		5	0	special occupation; principal occupation; specialty; monopoly
+専攻	せんこう		7	0	major subject; special study
+専修	せんしゅう		4	0	specialization; specialisation
+専心	せんしん		1	0	undivided attention; concentration
+専制;擅制	せんせい		1	0	despotism; autocracy
+専属	せんぞく		4	0	exclusive; attached to; specialist
+専断;擅断	せんだん		0	0	arbitrary decision; on one's own authority; arbitrariness
+専任	せんにん		4	0	full-time service
+専念	せんねん		6	0	absorption; giving undivided attention; devoting oneself (to)
+専売	せんばい		4	0	monopoly; monopolization; exclusive sales rights
+専務	せんむ		7	0	special duty; being in sole charge of a duty|senior managing director; executive director
+専門;專門	せんもん		7	0	speciality; specialty; subject of study; expert
+専門家	せんもんか		7	0	specialist; expert; professional; authority
+専門語	せんもんご		0	0	(specialist) terminology
+専門章	せんもんしょう		0	0	book in specialized field; book in specialised field
+専門的	せんもんてき		4	0	technical (e.g. discussion); exclusive; professional
+専門店	せんもんてん		5	0	specialist shop; shop specializing in a few types of product
+専用回線	せんようかいせん		0	0	leased line; private circuit; private line
+専用駐車場	せんようちゅうしゃじょう		0	0	private parking place
+潜り	もぐり		1	0	diving; diver|unlicensed (doctor, driver, etc.); unregistered; unqualified|outsider; stranger
+潜り込む;もぐり込む;潜りこむ	もぐりこむ	5	1	0	to slip into; to crawl into (under); to conceal oneself (under)|to sneak into; to infiltrate
+喪	も;そう		1	0	mourning
+喪主	もしゅ		5	0	chief mourner
+喪章	もしょう		1	0	mourning band; mourning ribbon
+喪中	もちゅう		0	0	in mourning
+喪服	もふく		1	0	mourning dress
+争で;如何で	いかで		0	0	how
+藻	も		4	0	algae; waterweed; seaweed; duckweed
+藻草	もぐさ		0	0	water-plants; seaweed; algae
+蛻;蛻け;藻抜け;裳脱け	もぬけ		0	1	shed skin (of a snake, insect, etc.); ecdysis
+頂きます;戴きます	いただきます		5	1	thank you (for the meal just served); I receive (this meal)
+頂;頂き;戴き	いただき		4	0	crown (of head); summit (of mountain); spire|easy win for one|something received
+頂き物;いただき物;戴き物	いただきもの		0	0	(received) present; gift
+頂上	ちょうじょう		6	0	top; summit; peak
+頂戴;頂だい;頂載	ちょうだい		6	0	receiving; reception; getting; being given|eating; drinking; having|please; please do for me
+頂点	ちょうてん		7	0	top; summit|vertex
+訂正	ていせい		7	0	correction; revision; amendment
+天辺;頂辺	てっぺん;てへん;てっぺい=天辺		5	1	top; summit; apex; peak|twelve o'clock (usu. midnight)|top of one's head; top of a helmet; (top of) scalp; crown
+桃	もも;モモ		6	0	peach (Prunus persica)
+桃の節句	もものせっく		0	0	Doll's Festival (March 3); Peach Festival
+桃山時代	ももやまじだい		0	0	Momoyama period (latter half of the Azuchi-Momoyama period, approx. 1583-1600 CE)
+桃色;もも色	ももいろ		1	0	pink (colour, color); colour of peach (flowers)
+痘瘡;御厄	とうそう=痘瘡;もがさ=痘瘡;おやく		0	0	smallpox; variola
+堂	どう		4	0	temple; shrine; chapel|hall|company
+堂にいる;堂に入る	どうにいる	5	0	0	to become an expert; to be master at
+匂い菖蒲	においしょうぶ		0	0	aromatic cane; orris
+匂い袋	においぶくろ		0	0	scent bag; sachet|scent gland
+匂い油	においあぶら		0	0	perfumed hair oil
+匂わす;臭わす	におわす	5	0	0	to give off (a smell, scent, aroma); to smell of; to perfume (a room, etc.)|to hint at; to suggest; to insinuate
+匂わせる;臭わせる	におわせる	1	0	0	to give off (a smell, scent, aroma); to smell of; to perfume (a room, etc.)|to hint at; to suggest; to insinuate
+如く	ごとく		0	1	like; as if; the same as
+如し;若し	ごとし		5	0	like; as if; the same as
+如何して	どうして		5	1	how; in what way; by what means|why; for what reason; for what purpose; what for|cannot possibly|no way
+如何しても	どうしても		5	1	by all means; at any cost; no matter what; at any rate|whether (one is) willing or not; willingly or unwillingly; willy-nilly|on no account; by no means|in the end; in the long run; after all; eventually
+如何なる	いかなる		0	1	any kind of; every; whatsoever; whatever
+如何に	いかに		5	1	how; in what way|how (much); to what extent|however (much); no matter how
+いか物;如何物	いかもの		0	1	fake; forgery; counterfeit; imitation|unusual item; something strange
+如何様;いか様	いかさま;イカサマ		0	1	fraud; trickery; hoax; swindle|surely; absolutely; certainly; indeed
+いかさま師;如何様師	いかさまし		0	0	cheat; swindler
+如実	にょじつ		4	0	reality; actuality; actual conditions; true situation|ultimate reality; absolute truth
+如来;如來	にょらい		1	0	Tathagata; perfected one (suffix of high-ranking Buddhist deities)
+燃える	もえる	1	6	0	to burn; to get fired up
+燃え移る	もえうつる	5	1	0	(of fire) to spread; to extend itself
+燃え広がる	もえひろがる	5	1	0	to spread (flames)
+燃え上がる;燃えあがる	もえあがる	5	1	0	to flare up; to burst into flames
+燃え尽きる	もえつきる	1	1	0	to burn out
+燃え付く;燃えつく;燃付く	もえつく	5	0	0	to catch fire; to ignite
+燃え立つ;燃立つ	もえたつ	5	0	0	to blaze up; to burn up
+１００;百;陌;佰;一〇〇	ひゃく;もも=百;はく=陌,佰		7	0	100; hundred
+百世;百代	ひゃくせい=百世;ひゃくだい=百代;はくたい=百代;ももよ		0	0	long era; ages; eternity
+百舌;百舌鳥;鵙	もず;モズ		0	1	shrike (any bird of family Laniidae)|bull-headed shrike (Lanius bucephalus); butcher bird
+漂う	ただよう	5	6	0	to drift; to float|to waft (e.g. a scent); to hang in the air|to be in the air (e.g. a feeling or mood)|to wander; to walk around aimlessly
+漂然;飄然	ひょうぜん		0	0	casually; aimlessly; abruptly; unexpectedly
+漂着	ひょうちゃく		1	0	drifting ashore
+漂泊者	ひょうはくしゃ		0	0	vagabond
+漂白	ひょうはく		1	0	blanching; bleaching
+漂白剤	ひょうはくざい		1	0	bleaching agent; bleach
+漂流	ひょうりゅう		4	0	drifting; drift; being adrift
+漂流木	ひょうりゅうぼく		0	0	driftwood
+物	もの;もん		5	0	thing; object; article; stuff|one's things; possessions; property; belongings|things; something; anything; everything|quality|reason; the way of things
+物の怪;物の気	もののけ		0	0	(vengeful) ghost; specter; spectre
+物陰;物蔭	ものかげ		5	0	place hidden from view; cover; shelter; hiding place
+物音	ものおと		6	0	sounds
+物見遊山	ものみゆさん		0	0	going on a pleasure jaunt
+物語	ものがたり		7	0	tale; story; legend
+物語る	ものがたる	5	7	0	to tell; to indicate
+物好き;もの好き;物数奇	ものずき		6	0	(idle) curiosity; fancifulness; whimsy; (having) strange tastes
+物腰	ものごし		1	0	manner; demeanour; demeanor; bearing
+物差し;物差;物指し;物指	ものさし		6	0	ruler; measure
+物事;物ごと	ものごと		6	0	things; everything
+もの柔らか;物柔らか	ものやわらか		0	0	mild; mild-mannered; gentle
+物心	ものごころ		4	0	awareness of things around one; ability to understand what is going on around oneself; judgment; judgement
+物真似;物まね	ものまね;モノマネ		0	1	mimicry; imitation (of someone, something)
+物凄い;もの凄い	ものすごい	i	5	1	terrific; staggering; tremendous; incredible|frightful; ghastly; horrific; terrible
+物足りない	ものたりない	i	6	0	unsatisfied; unsatisfactory; insufficient
+物置;物置き	ものおき		6	0	storage room; storeroom; lumber room
+物珍しい	ものめずらしい	i	0	0	curious; strange; unusual
+物分り;物分かり;物わかり;物解り	ものわかり		0	0	understanding (of people's circumstances and feelings); perceptiveness; sympathy; wisdom
+物貰い	ものもらい		0	1	beggar|sty (on the eyelid)
+物憂い;もの憂い;懶い	ものうい	i	0	0	languid; weary; listless; melancholy
+物欲しげ;もの欲しげ	ものほしげ		0	0	greedy
+文句	もんく		7	0	complaint; grumbling; objection|phrase; words; expression
+文字	もじ;もんじ		7	0	letter (of alphabet); character|writing
+文字化け	もじばけ		0	0	corruption (of text, e.g. in email, due to improper encoding); garbling; illegal character; corrupted text
+文字情報	もじじょうほう		0	0	character information; character data; textual data
+文字通り;文字どおり	もじどおり		7	0	literal|literally
+文字読取り装置	もじよみとりそうち		0	0	character reader
+文字列	もじれつ		0	0	character string
+文殊;文珠	もんじゅ		0	0	Manjushri; Manjusri; Bodhisattva that represents transcendent wisdom
+文殊様	もんじゅさま		0	0	Manjusri (bodhisattva)
+文章	ぶんしょう;もんじょう;もんぞう		7	0	writing; composition; essay; article|sentence
+文部	もんぶ		5	0	Ministry of Education, Science and Culture (1871-2001)
+文部省	もんぶしょう		7	0	Ministry of Education, Science and Culture (1871-2001)
+文部大臣	もんぶだいじん		0	0	Minister of Education
+文盲	もんもう		0	0	illiteracy|illiterate person; an illiterate
+持ち合い;保ち合い;保合い;持合;保合	もちあい;たもちあい=保ち合い		4	0	unity; even matching; interdependence|steadiness (of market price); holding; no change
+保つ	たもつ;もつ	5	6	0	to keep; to preserve; to hold; to retain|to last; to endure; to keep well (food); to wear well
+呆然;茫然;ぼう然;惘然	ぼうぜん;もうぜん=惘然;ボーゼン		0	0	dumbfounded; overcome with surprise; in blank amazement; in a daze
+萌え出る	もえでる	1	0	0	to sprout; to bud
+萌やし;萌し;糵;蘖	もやし;モヤシ		0	1	bean sprouts
+萌え木;萌木	もえぎ		0	0	young tree sprouts; young tree buds
+蜂	はち;ハチ		6	0	bee; wasp; hornet
+蜂の巣	はちのす		0	0	beehive; hive; honeycomb|something full of holes; Swiss cheese|honeycomb tripe; wall of a cow's second stomach
+蜂蜜;はち蜜	はちみつ;はつみつ=蜂蜜;ハチミツ		5	1	honey
+亡者	もうじゃ		1	0	the dead; ghost|person who is obsessed (with money, power, etc.); person with a blind lust (for)
+望月	もちづき;ぼうげつ		5	0	full moon; moon on the 15th day of the month (by the lunar calendar)|full moon of the eighth lunar month
+本木	もとき		4	0	original stock
+模擬;摸擬	もぎ		4	0	imitation
+模擬試験	もぎしけん		5	0	mock exam; practice exam; practice test
+模型	もけい		7	0	model; dummy; maquette
+模索;摸索	もさく		5	0	groping (for); fumbling around (for); searching (for an answer, solution, etc.); trying to find
+模写;摸写	もしゃ		1	0	copy (of the real thing); copying; reproduction; tracing
+模造;摸造	もぞう		1	0	imitation; counterfeit; fake; sham
+模範	もはん		6	0	exemplar; model; example; pattern
+模倣;摸倣	もほう		6	0	imitation; copying
+模倣者	もほうしゃ		0	0	imitator
+模様	もよう		7	0	pattern; figure; design|state; condition|conjecture of the current situation; the way it seems|model; pattern; example|indicates that something seems likely (e.g. rain or storm)
+茂み;繁み	しげみ		1	0	thicket; coppice; brushwood
+茂る;繁る;滋る	しげる	5	6	0	to grow thickly; to be in full leaf; to be rampant; to luxuriate
+茂林	もりん		0	0	luxuriant (dense) forest
+妄執;盲執	もうしゅう		0	0	deep-rooted delusion; firm conviction (based on incorrect beliefs)
+妄念	もうねん		0	0	conviction based on flawed ideas; obstructive thought
+毛穴;毛孔;毛あな	けあな;もうく=毛孔		1	0	pore (of the skin)
+毛頭	もうとう		1	0	(not) in the least; (not) at all; (not) a bit
+毛髪	もうはつ		1	0	hair
+毛皮;毛革	けがわ;もうひ		6	0	fur; skin; pelt|kanji "fur" radical
+毛筆	もうひつ		1	0	(writing, painting) brush
+毛布	もうふ		6	0	blanket
+猛威	もうい		4	0	fury; power; menace
+猛禽	もうきん		0	0	bird of prey
+猛犬	もうけん		0	0	savage dog
+猛虎	もうこ		0	0	fierce tiger; ferocious tiger|Hanshin Tigers (baseball team)
+猛攻	もうこう		4	0	fierce attack
+猛攻撃	もうこうげき		0	0	fierce attack
+猛者	もさ;もうざ		0	0	tough guy; wild one; fearless fighter
+猛獣	もうじゅう		1	0	fierce animal; beast of prey; big game
+猛暑	もうしょ		5	0	heat wave; fierce heat
+猛打	もうだ		4	0	heavy blow; heavy hit
+猛打者	もうだしゃ		0	0	slugger; heavy hitter
+猛鳥	もうちょう		0	0	bird of prey
+猛毒	もうどく		1	0	deadly poison
+猛烈	もうれつ		7	0	fierce; intense; severe; violent
+盲唖;盲啞	もうあ		0	0	blind and dumb
+盲唖学校;盲啞学校	もうあがっこう		0	0	school for the blind and dumb
+盲愛	もうあい		0	0	blind love
+盲学校	もうがっこう		4	0	school for the blind
+盲亀	もうき		0	0	blind turtle
+盲射	もうしゃ		0	0	shooting wildly
+盲従	もうじゅう		0	0	blind obedience
+盲進	もうしん		0	0	rushing recklessly; presumption
+盲人	もうじん		4	0	blind person
+盲断	もうだん		0	0	hasty conclusion
+盲腸	もうちょう		6	0	cecum; caecum; blind gut|(vermiform) appendix|appendicitis
+盲腸炎	もうちょうえん		0	0	appendicitis|typhlitis; cecitis
+盲点	もうてん		6	0	blind spot (on the retina)|blind spot; weak point; loophole
+盲導犬	もうどうけん		4	0	guide dog for the blind; seeing eye dog
+盲目	もうもく		4	0	blindness
+盲目的	もうもくてき		0	0	blind (devotion, faith, etc.); reckless
+盲目飛行	もうもくひこう		0	0	instrument flying
+網状	もうじょう;あみじょう		0	0	netlike; mesh-like; reticulated; vascular
+網膜	もうまく		4	0	retina
+網羅;罔羅	もうら		6	0	encompassing; covering (exhaustively); including (all of); comprising
+蒙古	もうこ		1	0	Mongolia
+儲かる	もうかる	5	5	0	to be profitable; to yield a profit
+儲ける	もうける	1	5	0	to profit; to get; to earn; to gain|to have (bear, beget) a child|to have a stroke of luck
+木瓜	ぼけ;ボケ;ぼっか;もけ		0	1	Japanese quince (Chaenomeles speciosa); flowering quince
+木管	もっかん		1	0	wooden pipe|wooden bobbin|woodwind instrument
+木管楽器	もっかんがっき		0	0	woodwind instrument
+木琴	もっきん		0	0	xylophone
+木剣	ぼっけん;ぼくけん;もくけん;もっけん		0	0	bokken; wooden sword
+木工場	もっこうじょう		0	0	sawmill
+木材	もくざい		7	0	lumber; timber; wood
+木星	もくせい		4	0	Jupiter (planet)
+木製	もくせい		4	0	wooden; made of wood
+木製品	もくせいひん		0	0	wooden products
+木造	もくぞう		7	0	wooden; made of wood; wooden construction
+木炭	もくたん		4	0	charcoal
+木彫	もくちょう		1	0	wood carving; wooden sculpture; woodcraft
+木天蓼	またたび;もくてんりょう;マタタビ		0	1	silver vine (Actinidia polygama); cat powder
+木馬	もくば		1	0	wooden horse; rocking horse|vaulting horse; horse used in gymnastics|the horse (ancient torture device that one was forced to straddle with rocks hanging from the feet)
+木版画	もくはんが		0	0	woodblock print
+木片	もくへん		1	0	block (of wood); chip; splinter
+木綿;木棉	もめん=木綿;きわた		6	0	cotton (material)|red silk-cotton tree (Bombax ceiba)
+木曜	もくよう		7	0	Thursday
+木曜日	もくようび		5	0	Thursday
+黙劇	もくげき		0	0	pantomime
+黙考	もっこう		0	0	contemplation; meditation
+黙座	もくざ		0	0	sit silently
+黙殺	もくさつ		1	0	ignoring; disregarding; taking no notice of; refusing to comment on
+黙示	もくし		1	0	revelation; apocalypse
+黙示録	もくしろく		0	0	Revelation (book of the Bible); the Apocalypse
+黙従	もくじゅう		0	0	acquiescence; passive obedience
+黙とう;黙祷;黙禱	もくとう		4	0	silent prayer
+黙読	もくどく		0	0	reading silently
+黙認	もくにん		1	0	connivance; tacit consent; toleration; acquiescence
+黙秘	もくひ		1	0	remaining silent; keeping secret
+黙秘権;黙否権	もくひけん		1	0	right to keep silent; right to silence; right to remain silent
+黙礼	もくれい		0	0	silent bow
+目下	もっか		5	0	at present; now
+目撃	もくげき		7	0	witnessing; observing; sighting
+目撃者	もくげきしゃ		0	0	eye-witness; witness
+目次	もくじ		6	0	table of contents; contents
+目処;目途	めど;もくと=目途;メド		5	1	aim; goal|prospect; outlook
+目前	もくぜん		7	0	before one's very eyes; under one's nose; imminence; close at hand
+目測	もくそく		1	0	eye measurement; measure with eye
+目的	もくてき		7	0	purpose; goal; aim; objective
+目的語	もくてきご		0	0	object
+目的地	もくてきち		6	0	place of destination
+目標	もくひょう		7	0	goal; target; aim; objective|mark; sign; landmark
+目標管理	もくひょうかんり		0	0	management by objectives; MBO
+目録	もくろく		6	0	catalogue; catalog; inventory; index|certificate indicating an impending gift
+目論む	もくろむ	5	0	0	to plan; to form a plan; to scheme; to envision
+目論見;目論み	もくろみ		0	0	plan; scheme; plot; design
+勿体;物体	もったい		0	0	superior airs; air of importance|overemphasis
+勿体ぶる;勿体振る	もったいぶる	5	0	1	to put on airs; to assume importance
+勿論	もちろん		5	1	of course; certainly; naturally
+餅;餠	もち;もちい;かちん;あも		6	1	mochi; (sticky) rice cake
+尤も	もっとも		5	1	but then; although; though|reasonable; natural; just
+尤もらしい	もっともらしい	i	5	1	plausible; believable|solemn; dignified; serious
+戻す	もどす	5	6	0	to put back; to return; to give back; to restore (to a previous state, e.g. defrosting, reconstituting, reconciling)|to vomit; to throw up|to recover (of a market price)
+戻り	もどり		4	0	return; reaction; recovery|return (from a procedure)
+戻り道	もどりみち		0	0	the way back
+戻る	もどる	5	6	0	to turn back (e.g. half-way)|to return; to go back|to recover (e.g. something lost); to be returned|to rebound; to spring back
+籾	もみ		1	0	unhulled rice; rice in the husk; paddy|rice husks; chaff
+もらい物;貰い物	もらいもの		0	0	(received) present; gift
+貰う	もらう	5	6	1	to receive; to take; to accept|to get somebody to do something|to have in one's pocket (a fight, match)|to contract (a disease); to catch; to be affected
+もらい泣き;貰い泣き;貰泣き	もらいなき		0	0	crying in sympathy; infectious crying
+問題	もんだい		7	0	question (e.g. on a test); problem|problem (e.g. societal, political); question; issue; subject (e.g. of research)|question (i.e. doubt)|public discussion; controversy|trouble; problem; inconvenience; difficulty
+問題を取り上げる	もんだいをとりあげる	1	0	0	to take up a problem
+問題解決	もんだいかいけつ		0	0	problem-solving
+問題児	もんだいじ		1	0	problem child
+問題点	もんだいてん		5	0	the problem (at issue); the point at issue; problematic issue; problem
+問答	もんどう		6	0	questions and answers; dialogue
+問答無用	もんどうむよう		0	0	there being no use in arguing (about it)
+悶える	もだえる	1	0	0	to writhe (in pain); to be in agony|to be anguished; to be agonized; to be troubled
+悶死	もんし		0	0	death in agony
+悶着	もんちゃく		0	0	trouble; quarrel; dispute
+紋章	もんしょう		1	0	crest; coat of arms
+紋切り型;紋切型	もんきりがた		1	0	formulaic; stereotyped; hackneyed
+門下生	もんかせい		1	0	pupil; disciple; follower
+門外漢	もんがいかん		1	0	outsider; layman; amateur
+門外不出	もんがいふしゅつ		1	0	(treasuring something by) never taking (it) off the premises
+門限	もんげん		1	0	closing time; lockup; curfew
+門戸	もんこ		4	0	door
+門歯	もんし		0	0	incisor; incisive tooth
+門地	もんち		0	0	degree; lineage
+門弟	もんてい		0	0	disciple; pupil; follower
+門徒	もんと		1	0	follower (of religion; esp. Jōdo Shinshū practitioners); believer
+門閥	もんばつ		0	0	lineage; pedigree; good family
+門番	もんばん		1	0	gatekeeper; door guard; doorman; concierge
+門扉	もんぴ		4	0	door(s) of a gate
+匁;文目	もんめ		0	0	monme (unit of weight, 3.75 g)|monme; Edo period silver coin worth between 1/50th-1/80th of a ryō
+脂汗;膏汗;油汗	あぶらあせ		0	0	cold sweat; greasy sweat
+油気;脂気	あぶらけ		0	0	oiliness; greasiness
+憂い	うい	i	0	0	unhappy; sad; gloomy
+憂い;愁い;患い	うれい		1	0	sorrow; grief; anguish; distress|trouble; affliction; anxiety; fear
+憂い顔;愁い顔	うれいがお		0	0	sad face; sorrowful face; anxious look; sad countenance
+憂い悩む	うれいなやむ	5	0	0	to be grievously troubled
+憂さを晴らしに;うさを晴らしに;憂さをはらしに	うさをはらしに		0	0	for amusement; by way of diversion (distraction from grief)
+憂鬱症;憂欝症	ゆううつしょう		0	0	melancholia; severe depression
+憂患	ゆうかん		0	0	sorrow; worry; distress
+憂苦	ゆうく		0	0	trouble; distress; sorrow
+憂国	ゆうこく		1	0	patriotic concern for the future of one's country
+憂思	ゆうし		0	0	grieving
+憂愁	ゆうしゅう		0	0	melancholy; gloom; grief
+憂色	ゆうしょく		0	0	melancholy air; anxious look; traces of sorrow; gloom
+憂心	ゆうしん		0	0	grieving heart
+憂世	ゆうせい		0	0	worrying about world conditions
+憂戚	ゆうせき		0	0	grief
+憂憤	ゆうふん		0	0	grief and anger
+憂悶	ゆうもん		0	0	anguish; mortification
+憂慮	ゆうりょ		4	0	anxiety; concern; fear
+憂哭	うきね		0	0	sobbing
+憂懼	ゆうく		0	0	fear; apprehension; dread
+用いる	もちいる	1	6	0	to use; to make use of; to utilize; to utilise
+乱暴;亂暴	らんぼう		6	0	violence; assault; running riot|rough (e.g. handling); reckless; careless; coarse|rape; sexual assault
+両腕	りょううで;もろうで		4	0	both arms
+漏る;洩る	もる	5	5	0	to leak; to run out
+漏れ;洩れ;泄れ	もれ		0	0	leakage|omission; oversight|I; me
+漏れ聞く	もれきく	5	0	0	to overhear
+捥ぐ	もぐ	5	5	1	to pluck (usually from a tree); to pick (e.g. apples)
+もたせ掛ける;凭せ掛ける;凭せかける	もたせかける	1	0	1	to lean against; to set against
+凭れる;靠れる	もたれる	1	5	1	to lean against; to lean on; to recline on|to lie heavy (on the stomach); to be uneasily digested
+もたれ椅子;凭れ椅子	もたれいす		0	0	reclining chair
+もたれ掛かる;凭れ掛かる;凭れかかる;もたれ掛る;凭れ掛る;靠れ掛かる;靠れ掛る	もたれかかる	5	0	1	to lean on; to recline on|to rely on; to depend on
+拇指;母指;栂指	ぼし		0	0	thumb; pollex
+揉み合う;もみ合う;揉合う	もみあう	5	0	0	to jostle; to shove and push; to struggle with one another
+揉み手;もみ手	もみで		0	0	rubbing one's hands together
+もみ消す;揉み消す;揉消す	もみけす	5	0	0	to stub out (e.g. a cigarette); to crush out; to smother (fire)|to hush up; to cover up; to stifle; to suppress
+もみ上げ;揉み上げ;揉上げ	もみあげ		0	1	tuft of hair under temple; sideburns; sidelocks
+揉み療治;もみ療治;揉療治	もみりょうじ		0	0	(therapeutic) massage
+揉む	もむ	5	5	1	to rub; to crumple|to massage|to argue; to have a heated discussion|to train; to coach|to jostle; to crowd; to shake; to rock
+揉め	もめ		0	0	quarrel; trouble; dispute
+揉める	もめる	1	5	1	to disagree; to dispute; to fight (over)
+擡げる	もたげる	1	0	1	to raise (one's head)
+朦朧	もうろう		0	0	dim; hazy; vague; indistinct
+樅	もみ;モミ		1	1	Japanese fir (Abies firma); momi fir
+沐浴	もくよく		0	0	bathing; washing one's body or hair; ablution
+罠;羂	わな		6	0	snare; trap (for catching wild game, etc.)|trap (i.e. ruse, subterfuge, etc.)
+耄碌	もうろく		0	0	senility; dotage; decrepitude
+艨艟	もうどう		0	0	warship
+蜀黍;唐黍	もろこし;モロコシ		0	1	sorghum (Sorghum bicolor); Indian millet
+もぬけの殻;蛻の殻;藻抜けの殻;蛻けの殻;もぬけの空;蛻の空	もぬけのから		0	0	completely empty (of a residence, etc.); vacant; deserted|body from which the soul has left; corpse|shed skin (of a snake, insect, etc.)
+誂える	あつらえる	1	0	1	to give an order; to place an order; to have made to order
+齎す;齎らす	もたらす	5	5	1	to bring; to take; to bring about
+邂逅	かいこう		0	0	chance meeting
+諸味;醪	もろみ		0	1	main fermenting mash (in production of sake or soy sauce); unrefined sake or soy sauce|unrefined (sake, soy sauce, etc.); rough
+銛	もり		0	0	lance; harpoon
+靄	もや		0	1	mist; haze
+魍魎	もうりょう		0	0	all kinds of spirits and goblins
+黐	もち;モチ		0	0	birdlime|Nepal holly (Ilex integra)
+黐竿	もちざお		0	0	lime stick for catching insects
+元金	がんきん;もときん		1	0	capital; principal
+紅葉;黄葉;椛	こうよう=紅葉,黄葉;もみじ		6	0	autumn colours; fall colors; leaves changing color (colour)|leaves turning red; red leaves|leaves turning yellow; yellow leaves|(Japanese) maple (Acer japonicum)|venison
+最上	さいじょう;もがみ		6	0	best
+如何;奈何	いかん		5	1	how; in what way|circumstances
+燃やす;燃す	もやす;もす=燃す	5	6	0	to burn|to burn with (emotion, feeling); to be fired up
+武士;武夫	ぶし=武士;ぶふ=武夫;もののふ=武士		6	0	warrior; samurai
+文書	ぶんしょ;もんじょ;ぶんじょ		7	0	document; writing; letter; papers|document addressed to someone
+面	おもて;おも;も;もて		5	0	face|surface|mask (esp. a noh or kyogen mask)
+妄信;盲信	ぼうしん=妄信;もうしん		5	0	blind acceptance; blind belief; credulity
+妄説	ぼうせつ;もうせつ		0	0	fallacy; false report
+妄想;盲想	もうそう;ぼうそう		1	0	wild idea; delusion
+妄動;盲動	もうどう;ぼうどう=妄動		0	0	rash act; reckless act
+妄評	ぼうひょう;もうひょう		0	0	unfair criticism; abusive remarks
+木目;杢目	もくめ		1	0	grain (of wood)
+門	もん;かど		7	0	gate|branch of learning based on the teachings of a single master|division; phylum|counter for cannons
+両足	りょうそく;りょうあし;もろあし		4	0	both feet|both legs
+油染みる;脂染みる;油じみる;脂じみる	あぶらじみる	1	0	0	to become greasy; to be oil-stained
+言う;云う;謂う	いう;ゆう	5	7	0	to say; to utter; to declare|to name; to call|to go (e.g. "the alarm went ping"); to make a noise
+頂く;戴く	いただく	5	5	1	to receive; to get; to accept; to take|to eat; to drink|to be crowned with; to wear (on one's head); to have (on top)|to have (as one's leader); to live under (a ruler); to install (a president)|to get somebody to do something
+憂き目;憂目;うき目	うきめ		1	0	bitter experience; misery; distress; grief
+浮世;浮き世;憂き世;憂世	うきよ;ふせい=浮世		1	0	fleeting life; this transient world; floating world|sad world; world of grief and worry|the world of the living; this life; this world; the present world|(the world of the) red light districts
+憂さ晴らし;うさ晴らし;憂さばらし;憂晴し	うさばらし		0	0	diversion (from e.g. one's worries); distraction
+憂い事;憂事	うれいごと		0	0	bitter experience; misery; distress; grief
+憂える;愁える	うれえる	1	6	0	to worry about; to be anxious about; to be concerned about|to lament; to grieve; to feel sorrow for
+砂漠;沙漠	さばく		7	0	desert
+専用	せんよう		7	0	(one's) exclusive use; private use; personal use|dedicated use; use for a particular purpose|exclusive use (of particular products); using only (e.g. a certain brand); using solely
+垂れ幕;垂幕	たれまく		4	0	hanging banner; hanging screen; curtain
+垂れ耳;垂耳	たれみみ		0	0	lop-eared
+堂々;堂堂	どうどう		7	0	magnificent; grand; impressive; dignified|fair; square; open; unashamed|grandly; boldly; confidently|fairly; squarely; unreservedly; brazenly
+堂々巡り;堂堂巡り;堂々回り;堂堂回り	どうどうめぐり		1	0	going around in circles|circling a temple|roll-call vote
+匂い;臭い;匂	におい		6	0	odour; odor; scent; smell|aura; whiff; smacks of ...; sense
+匂う;臭う	におう	5	5	0	to be fragrant; to smell (good)|to stink; to smell (bad)|to glow; to be bright|to smack of; to show hints of
+盲管銃創;盲貫銃創	もうかんじゅうそう		0	0	lodged-bullet wound
+儲け;儲	もうけ		6	0	profit; earnings
+儲け口;儲口	もうけぐち		0	0	profitable job; way to make a fast buck
+儲け付くで;儲付くで	もうけづくで		0	0	for investment; to make money
+儲け物;儲物;もうけ物	もうけもの		0	0	good bargain; (a) find; godsend; (a) steal
+儲け役;儲役	もうけやく		0	0	lucrative position
+申し合わせ;申合せ	もうしあわせ		4	0	mutual agreement; understanding; common consent
+申し入れ;申入	もうしいれ		5	0	proposal; offer; report; proposition
+申し込み;申込み;申込	もうしこみ		7	0	application; entry; request; subscription
+申込書;申し込み書	もうしこみしょ		3	0	(written) application; application form
+申し立て;申立;申立て	もうしたて		5	0	statement; account (of something); declaration; allegation
+蒙昧;矇昧;曚昧	もうまい		0	0	ignorance; (lack of) enlightenment or civilization (civilisation); unenlightened; uncivilized
+濛々;濛濛;朦朦;朦々	もうもう		0	1	dense (e.g. fog, dust, etc.); thick|vague (as in being unable to think clearly); dim
+萌黄色;萌葱色;萠黄色;萌木色;萌え黄色	もえぎいろ		0	0	light green; yellowish-green
+黙々;黙黙	もくもく		0	0	silent; mute; dumb
+土竜;土龍	もぐら;むぐらもち;むぐら;もぐらもち;どりゅう;モグラ;モグラモチ		0	1	mole (Talpidae spp., esp. the small Japanese mole, Mogera imaizumii)
+持ち込み;持込み;持込	もちこみ		4	0	bring-your-own (e.g. food and drink); carry-on (e.g. luggage)
+持ち主;持主	もちぬし		7	0	owner; proprietor; possessor (e.g. of talent, beauty, etc.)
+持ち物;持物;持ちもの	もちもの		6	0	one's property; personal effects; one's belongings
+勿体ない;勿体無い;物体ない;物体無い	もったいない	i	5	1	wasteful; a waste|too good; more than one deserves; unworthy of|impious; profane; sacrilegious
+回る;廻る	もとおる	5	0	0	to wander around
+基づく;基付く;基く	もとづく	5	6	0	to be grounded on; to be based on; to be due to; to originate from
+元々;本々;元元;本本	もともと		6	1	originally; by nature; from the start
+物干し;物干	ものほし		6	0	frame for drying clothes; clotheshorse
+揉め事;揉事;もめ事	もめごと		0	0	quarrel; fight; trouble; dispute
+股;腿	もも		5	0	thigh|femoral
+漏らす;洩らす	もらす	5	6	0	to let leak; to let out (e.g. light)|to let out (a secret); to leak (information); to divulge; to disclose|to give utterance to (e.g. one's dissatisfaction); to vent; to express; to reveal (e.g. one's true intentions)|to wet one's pants|to omit; to leave out
+漏れる;洩れる	もれる	1	5	0	to leak out; to escape; to come through; to shine through|to find expression; to give vent|to leak out; to be divulged; to be disclosed|to be omitted; to be left out; to be excluded; to be not included
+諸々;諸諸;諸	もろもろ		1	0	all kinds of things; various things; large number of people
+悶々;悶悶	もんもん		0	0	anguished; distressed; worried; discontented|horny
+憂鬱;憂うつ;憂欝;悒鬱;幽鬱;幽欝;悒欝	ゆううつ		5	0	depression; melancholy; dejection; gloom
+昂然;高然	こうぜん		0	0	elated; triumphant; proud
+潜る	もぐる;むぐる	5	0	0	to dive (into or under water)|to get under; to get into; to get in; to creep into|to hide oneself (esp. from the government); to conceal oneself; to go underground
+捩る;捻る;拗る;捩じる;捻じる;拗じる	ねじる;よじる=捩る;もじる=捩る	5	3	1	to screw; to twist|to distort; to parody; to make a pun|to torture; to wrest
+申し分のない;申し分の無い;申分のない;申分の無い	もうしぶんのない	i	0	0	no objection; nothing to criticize (criticise)
+申し分無い;申し分ない	もうしぶんない	i	5	0	no objection; nothing to criticize; nothing to criticise
+申し訳ありません;申しわけありません	もうしわけありません		5	0	I'm sorry; (it's) inexcusable|thank you very much (for help, etc.)
+申し訳ない;申し訳無い;申しわけない	もうしわけない	i	6	0	I'm sorry; (it's) inexcusable; I feel regretful; I feel guilty|thank you very much (for help, etc.)
+若しも	もしも		5	1	if; in case; supposing
+持ち	もち		7	0	having; holding; possessing; owning|wear; durability; life|charge; expense|draw (in go, poetry contest, etc.); tie
+縺れる	もつれる	1	5	1	to get entangled; to get tangled; to tangle|to have poor control over (one's tongue, feet, etc.); to trip over|to become complicated
+物覚え;もの覚え	ものおぼえ		5	0	memory; ability to learn
+亢進;昂進;高進	こうしん		1	0	rising; exacerbated; exasperated; accelerated
+物静か;もの静か	ものしずか		1	0	quiet; still; calm
+漂泊	ひょうはく		1	0	roaming; drifting about; wandering
+目礼	もくれい		0	0	nodding; greeting (with eyes)
+黙止	もくし		0	0	keeping quiet; taking no measures
+目送	もくそう		0	0	following with one's eyes; gazing after
+摸牌	モーパイ;モーはい		0	0	identifying a piece by touch
+蜂蜜入り	はちみついり		0	0	containing honey
+如上	じょじょう		0	0	above-mentioned
+文無し;文なし	もんなし		0	0	penniless; broke
+堂奥	どうおう		0	0	secret knowledge; interior of a temple
+堂宇	どうう		0	0	edifice; temple; hall
+脂肪太り;脂肪ぶとり	しぼうぶとり		0	0	fat
+頂ける;戴ける	いただける	1	3	1	to be able to receive; to be able to take; to be able to accept|to be able to eat; to be able to drink|to be acceptable; to be satisfactory
+	もじゃもじゃ;モジャモジャ		0	0	tousled; shaggy (hair); scraggly (beard); dishevelled
+沙蚕;砂蚕	ごかい		0	1	ragworm; sandworm; clam worm (Hediste)
+脂質	ししつ		1	0	lipid; fats; adipose
+	もしゃもしゃ;モシャモシャ		0	0	tousled; shaggy (hair); scraggly (beard); dishevelled
+	もぞもぞ;もそもそ		0	0	creeping about; stirring restlessly; squirming
+如き	ごとき		0	1	like; as if; the same as
+物持ち;物持	ものもち		0	0	rich person; wealthy person|taking good care of things; keeping things for a long time and taking care of them
+問	もん		4	0	counter for questions
+専門技術	せんもんぎじゅつ		0	0	expertise; special skills
+専門知識	せんもんちしき		0	0	expertise; special knowledge; technical knowledge; expert knowledge
+頂けない	いただけない		0	0	unacceptable; unsatisfactory
+垂れ流し;たれ流し	たれながし		1	0	incontinence; soiling oneself; wetting one's pants|discharge (e.g. of contaminants); effluence
+猛爆	もうばく		1	0	heavy bombing; intensive bombing
+盲爆	もうばく		0	0	blind (unscrupulous, indiscriminate) bombing
+戻し	もどし		5	0	returning; giving back
+燃え殻;燃えがら	もえがら		0	0	embers; cinders; burnt residue; combustion residue
+毛茸	もうじょう		0	0	hair; trichome
+設け	もうけ		1	0	preparation; provision; establishment
+黙契	もっけい		0	0	implicit agreement; tacit understanding
+木工	もっこう		4	0	woodworking; woodworker; carpenter
+黙許	もっきょ		0	0	tacit permission; tacit consent; connivance
+模糊;糢糊	もこ		0	0	dim; vague; indistinct; faint
+蒙古斑	もうこはん		0	0	Mongolian spot; Mongolian blue spot; congenital dermal melanocytosis
+毛根	もうこん		0	0	hair root
+木版	もくはん		1	0	wood-block printing; wood engraving
+目算	もくさん		1	0	rough estimate; rough calculation|expectation; anticipation; plan
+目的格	もくてきかく		0	0	objective case
+門柱	もんちゅう		1	0	gatepost; pier
+門脈	もんみゃく		0	0	portal vein
+物悲しい;もの悲しい;もの哀しい;物哀しい	ものがなしい	i	0	0	sad; melancholy
+物乞い;物ごい;もの乞い;モノ乞い;物乞	ものごい=物乞い,物ごい,もの乞い,物乞;モノごい=モノ乞い		0	0	beggar; begging
+物言い	ものいい		4	0	manner of speaking|verbal argument|objection; protesting a decision (esp. that of a sumo referee)|rumor; rumour
+物怖じ;物おじ	ものおじ		0	0	cowardice; timidity; bashfulness
+物思い;もの思い	ものおもい		0	0	reverie; meditation; anxiety; thought
+物知り;物識り	ものしり		1	0	well-informed person; walking dictionary; extensive knowledge
+門札	もんさつ;かどふだ		0	0	doorplate; nameplate; gate pass
+問責	もんせき		4	0	blame; censure; reproof; reprimand
+紋白蝶	もんしろちょう;モンシロチョウ		0	1	small cabbage white butterfly (Pieris rapae)
+問罪	もんざい		0	0	accusation; indictment
+漏れなく;漏れ無く	もれなく		0	1	without omission; in full
+漏り	もり		0	0	leak; leakage (of rain)
+毛細血管	もうさいけっかん		1	0	capillary vessel; capillary
+猛将	もうしょう		0	0	brave general; brave warrior; courageous general
+猛襲	もうしゅう		0	0	fierce attack; furious attack
+元値が切れる	もとねがきれる	1	0	0	to be below the cost; to sell below cost
+悖る;戻る	もとる	5	0	1	to go against; to act contrary to; to run counter to; to deviate from
+猛追	もうつい		1	0	hot pursuit; hot chase
+以てする	もってする	s	0	1	to do by the use of
+砂糖黍;砂糖きび	さとうきび;サトウキビ		0	1	sugarcane (Saccharum officinarum)
+専行	せんこう		0	0	acting arbitrarily; arbitrary action
+市中銀行	しちゅうぎんこう		1	0	commercial bank; city bank; private bank; high street bank
+脂粉	しふん		0	0	rouge and powder; cosmetics
+物申す	ものもうす	5	0	0	to speak; to object
+問診	もんしん		0	0	interview (with a doctor); history taking
+没食子	ぼっしょくし;もっしょくし		0	0	gallnut
+門前町	もんぜんまち;もんぜんちょう		1	0	town originally built around a temple or shrine
+砂袋;砂嚢	すなぶくろ;さのう=砂嚢		0	0	sandbag|gizzard
+木煉瓦	もくれんが;きれんが		0	0	wooden block
+如雨露;如露	じょうろ;じょろ;ジョウロ		0	1	watering can; watering pot; sprinkling can
+	モペット;モペッド		0	0	moped
+妄語	もうご		0	0	lie; falsehood
+専有	せんゆう		1	0	exclusive possession; sole ownership; monopoly
+物忌み;物忌	ものいみ;ものいまい=物忌;ぶっき=物忌		0	0	fasting; abstinence; confinement to one's house on an unlucky day
+紋付;紋付き	もんつき		1	0	clothing (e.g. kimono) decorated with one's family crest
+門跡	もんぜき		0	0	(head priest of) temple formerly led by founder of sect; temple in which resided a member of nobility or imperial family; (head priest of) Honganji (temple in Kyoto)
+市道	しどう		4	0	city road; municipal road
+市民社会	しみんしゃかい		4	0	civil society
+持たせる	もたせる	1	0	0	to have someone hold; to let someone have; to give|to have someone carry; to send with someone|to keep; to preserve|to have someone pay (e.g. the bill); to burden someone with|to raise someone's hopes
+持ち家;持家	もちいえ;もちや		4	0	one's (own) house
+持ち回り;持回り	もちまわり		4	0	rotation (of a post, role, etc.); taking turns
+持ち株;持株	もちかぶ		5	0	stock holdings; one's shares
+持ち帰る;持帰る	もちかえる	5	4	0	to bring back; to carry home; to take out (e.g. food)
+持ち出し;持出し;持出	もちだし		4	0	taking something out; carrying out|providing money oneself; paying with one's own money|corbel|strengthening under a seam (clothing)
+持ち味;持味	もちあじ		5	0	inherent flavor; inherent flavour; natural taste|distinctive characteristic (of a person, work, etc.); peculiar quality; special ability
+	モーターボート		0	0	motorboat
+	モータースポーツ;モーター・スポーツ		0	0	motorsports; motor sports; motor race
+専一	せんいち;せんいつ		0	0	exclusively; (taking) best care
+物寂しい;もの寂しい;物淋しい;もの淋しい	ものさびしい	i	0	0	lonely
+元売り;元売	もとうり		0	0	direct sale by the producer
+元高	もとだか		0	0	principal (e.g. in a loan)
+元帳残高	もとちょうざんだか		0	0	ledger balance
+元歌	もとうた		0	0	original song
+元請け;元請	もとうけ		0	0	prime contract work; prime contractor
+模本;摸本;摹本	もほん		0	0	copy of an original manuscript, picture, piece of calligraphy, etc.
+模作;摸作	もさく		0	0	imitation (work)
+模型地図	もけいちず		0	0	relief map
+模造者	もぞうしゃ		0	0	imitator
+模造品	もぞうひん		0	0	fake goods; imitations
+模様替え;模様がえ	もようがえ		1	0	rearranging; remodeling; remodelling
+模範生	もはんせい		0	0	model or exemplary student
+模範的	もはんてき		1	0	exemplary
+模範試合	もはんじあい		0	0	exhibition match
+模擬店	もぎてん		1	0	refreshment booth; refreshment stand; snack bar
+模擬戦	もぎせん		0	0	sham battle
+妄断	もうだん		0	0	reckless decision; rash decision
+妄想症	もうそうしょう		0	0	paranoia
+妄語戒	もうごかい		0	0	do not speak untruthfully (precept)
+盲者	もうしゃ		0	0	blind person
+盲腸炎手術	もうちょうえんしゅじゅつ		0	0	appendectomy; appendicectomy; appendisectomy
+網膜剥離	もうまくはくり		0	0	retinal detachment
+馬肥やし;馬肥;苜蓿	うまごやし;もくしゅく=苜蓿;まごやし=苜蓿;おおい=苜蓿;ウマゴヤシ		0	0	toothed medick (Medicago polymorpha); hairy medick; bur clover|white clover (Trifolium repens)
+猛火	もうか;みょうか		0	0	raging flames; roaring flames; raging fire
+猛吹雪	もうふぶき		0	0	blizzard; furious snowstorm
+猛勇	もうゆう		0	0	valiant courage
+猛省	もうせい		1	0	serious reflection; soul-searching; penitence
+猛射	もうしゃ		0	0	withering gunfire
+猛悪	もうあく		0	0	savage; ferocious; atrocious
+猛進	もうしん		0	0	rushing madly ahead
+猛然	もうぜん		0	0	fiercely; ferociously; furiously; resolutely
+猛撃	もうげき		0	0	furious attack
+猛獣使い	もうじゅうづかい;もうじゅうつかい		0	0	wild-animal tamer
+猛獣狩り	もうじゅうがり		0	0	big-game hunting
+守り立てる;もり立てる;守立てる	もりたてる	1	0	0	to support; to back up; to rally round|to revive (e.g. a company); to boost (e.g. morale)|to bring up; to raise
+守役	もりやく		0	0	nurse; nanny; guardian
+諸人	もろびと;しょにん;しょじん;もろひと		0	0	many people; everyone; all sorts of people
+諸共	もろとも		0	1	(all) together
+もろ肌;諸肌;両肌;諸膚	もろはだ;りょうはだ=両肌		0	0	both bare shoulders; stripped to the waist
+諸膝	もろひざ		0	0	both knees
+儲け主義	もうけしゅぎ		0	0	moneymaking orientation
+専用車	せんようしゃ		0	0	private car; personal car
+専用機	せんようき		0	0	personal aeroplane; personal airplane
+専守防衛	せんしゅぼうえい		4	0	nonaggressive defense (policy) (defence)
+専有権	せんゆうけん		0	0	monopoly; exclusive right (to)
+専決	せんけつ		0	0	deciding or acting on one's own
+専売局	せんばいきょく		0	0	(Japanese) Monopoly Bureau
+専売品	せんばいひん		0	0	monopoly goods
+専売特許	せんばいとっきょ		1	0	patent|one's specialty (party piece, etc.)
+専制君主	せんせいくんしゅ		0	0	absolute monarch; despot; autocrat; tyrant
+専制政治	せんせいせいじ		0	0	despotic government; autocracy
+専門化	せんもんか		0	0	specialization; specialisation
+専門用語	せんもんようご		0	0	technical term
+専門医	せんもんい		4	0	medical specialist
+専門学校;専門ガッコ;専門ガッコウ	せんもんがっこう=専門学校;せんもんガッコウ=専門ガッコウ;せんもんガッコ=専門ガッコ		5	0	vocational school; technical school
+専門教育	せんもんきょういく		0	0	technical training; professional education
+専門書	せんもんしょ		0	0	technical book; specialized book; treatise
+専修学校	せんしゅうがっこう		0	0	(special) vocational school
+専従	せんじゅう		4	0	working exclusively for; working full-time (for)
+専務取締役	せんむとりしまりやく		0	0	(senior) managing director
+専業主婦	せんぎょうしゅふ		0	0	housewife
+専業農家	せんぎょうのうか		0	0	full-time farmer
+専管	せんかん		0	0	exclusive jurisdiction
+専管水域	せんかんすいいき		0	0	waters under one's jurisdiction; territorial waters
+専権	せんけん		0	0	arbitrary use of power
+垂心	すいしん		0	0	orthocenter; orthocentre
+タレ目;たれ目;垂れ目	タレめ=タレ目;たれめ=たれ目,垂れ目		0	0	drooping eyes
+垂れ込み;たれ込み	たれこみ;タレコミ		0	1	tip-off (to the authorities); information (on); anonymous report
+垂直分業	すいちょくぶんぎょう		0	0	vertical international specialization (specialisation)
+垂訓	すいくん		0	0	instruction
+脂下がる	やにさがる	5	0	0	to be complacent; to look self-satisfied
+脂足	あぶらあし		0	0	greasy feet
+脂肪油	しぼうゆ		0	0	fatty oil
+脂肪質	しぼうしつ		0	0	fatty
+百年;百歳	ひゃくねん=百年;ももとせ		0	0	century; hundred years; a long time
+最中	もなか		0	0	wafer cake filled with bean jam|(in) the middle of; (in) the midst of; (in) the course of; (at) the height of
+物怪;勿怪	もっけ;もけ=物怪		0	1	unexpected
+物入り;物要り	ものいり		0	0	expenses|costly; expensive
+物入れ	ものいれ		0	0	place for storing things; container; compartment; closet
+物干し竿;物干竿	ものほしざお		0	0	pole on which to hang laundry for drying; clothesline
+物干し場	ものほしば		0	0	place for drying laundry
+物尽し	ものづくし		0	0	being complete; comprehensive; exhaustive
+物別れ	ものわかれ		4	0	failure to reach agreement
+物忘れ;物忘	ものわすれ		1	0	forgetfulness
+物狂い	ものぐるい		0	0	insanity; an insane person
+物狂おしい	ものぐるおしい	i	0	0	frantic; like mad
+物売り	ものうり		1	0	street vendor; peddler
+物見	ものみ		1	0	sightseeing|scout; patrol|watchtower; lookout
+物見高い	ものみだかい	i	0	0	burning curiosity
+物見櫓	ものみやぐら		0	0	watchtower; observation tower; lookout
+物々しい;物物しい	ものものしい	i	0	0	strict (e.g. security); heavy (e.g. guard)|showy; pretentious; ostentatious; overdone|impressive; imposing; pompous; stately
+物知り顔	ものしりがお		0	0	a knowing look
+物取り;物盗り	ものとり		0	0	thief; robber
+物相飯	もっそうめし		0	0	single serving of rice (esp. as prison food)
+物臭;懶	ものぐさ		0	0	laziness; lazy person
+物案じ	ものあんじ		0	0	anxiety; worry
+物恐ろしい;物恐しい	ものおそろしい		0	0	(impalpable sense of) fright or horror
+物笑い	ものわらい		0	0	a laughingstock; a standing joke
+物惜しみ	ものおしみ		0	0	stinginess
+物断ち	ものだち		0	0	abstinence
+物堅い	ものがたい	i	0	0	honest; upright; faithful; reliable
+物越し	ものごし		0	0	separation (e.g. by a screen, curtain, or door)
+物種	ものだね		1	0	origin; fundamental element
+物影	ものかげ		0	0	form; shape; figure
+物騒がしい	ものさわがしい	i	0	0	noisy; boisterous; turbulent
+文字多重放送	もじたじゅうほうそう		0	0	teletext
+文字盤	もじばん		1	0	dial (on timepiece, meter, etc.)|letter board (e.g. on typewriter, writing aide for the disabled, etc.); character board
+文様;紋様	もんよう		4	0	pattern; design
+紋日	もんび;もんぴ		0	0	holiday|day on which prostitutes had to receive clients
+紋羽二重	もんはぶたえ		0	0	crest-decorated habutae (silk fabric used as a cloth for lining high-quality kimono); figured habutae
+紋服	もんぷく		0	0	clothing decorated with one's family crest
+紋所	もんどころ		0	0	family crest
+紋章学	もんしょうがく		0	0	heraldry
+門人	もんじん		0	0	pupil; student; follower
+門下	もんか		4	0	one's pupil; one's student; one's follower
+門戸開放政策	もんこかいほうせいさく		1	0	open door policy
+門外	もんがい		1	0	outside a gate; beyond one's area of expertise
+門灯	もんとう		0	0	gate lamp
+門前	もんぜん		4	0	before the gate; in front of the gate
+門前払い	もんぜんばらい		4	0	turning another away at the gate or front door; refusing to receive a caller
+門院	もんいん		0	0	empress dowager
+門構え;門がまえ;門構	もんがまえ;かどがまえ		0	0	(in the) style of a gate; gate-equipped (house, shop, etc.)|kanji "gate" radical (radical 169)
+門衛	もんえい		0	0	gatekeeper; doorman; porter
+門鑑	もんかん		0	0	a pass allowing one through a gate
+蜂起;鋒起	ほうき		1	0	uprising; revolt
+蜂鳥	はちどり;ハチドリ		0	1	hummingbird (Trochilidae family)
+浮き名;浮名;憂き名	うきな		0	0	rumour (of a love affair); rumor; romance; scandal
+餅肌;餠肌;もち肌	もちはだ		0	0	soft skin; smooth skin
+餅網;餠網	もちあみ		0	0	grill or grate for toasting rice cakes
+砂上	さじょう		1	0	(built) on sand
+砂土	さど		0	0	sand
+砂山	すなやま;さやま		1	0	sand hill; dune
+砂利道	じゃりみち		0	0	gravel path; gravel road
+砂防林	さぼうりん		0	0	erosion-control forest
+砂風呂	すなぶろ		0	0	sand bath
+砂原	すなはら		0	0	sandy plain; desert
+砂埃;砂ぼこり	すなぼこり		0	0	cloud of dust (sand, etc.)
+砂粒	すなつぶ		0	0	grains of sand
+砂絵	すなえ		0	0	sand picture
+砂煙	すなけむり		1	0	cloud of sand (dust, etc.)
+砂塵	さじん		0	0	cloud of dust; sandstorm
+砂糖漬け;砂糖漬	さとうづけ		0	0	preserving in sugar; food preserved in sugar
+如才ない;如才無い;如在ない;如在無い	じょさいない	i	0	0	tactful; adroit; shrewd; clever
+如何許	いかばかり		0	1	how much
+如何ほど;如何程;いか程	いかほど		0	1	how much; how many; however
+如何様	いかよう		0	1	what sort of; what kind of; what way
+如法	にょほう		0	0	observance of the Buddha's teachings
+如菩薩	にょぼさつ		0	0	Buddha-like compassion
+如意	にょい		0	0	going according to one's wishes|ceremonial sceptre used by monks when reciting sutras (scepter)
+盛り土;盛土	もりど;もりつち		1	0	embankment (for road, railway, etc.); raising the ground level; fill
+盛り切り;盛切り	もりきり		0	0	single helping (e.g. of rice)
+盛りだくさん;盛り沢山	もりだくさん		0	0	many; varied; all sorts; crowded
+盛り花;盛花	もりばな;せいか=盛花		0	0	flower arrangement in a built-up style|placing salt by the entrance to one's establishment to bring good luck; such piles of salt|seasonal peak of flowers
+盛り砂;盛砂	もりずな		0	0	ceremonial piles of sand (placed on both sides of an entrance to greet an important personage)
+盛菓子;盛り菓子	もりがし		0	0	cakes heaped in a container for a shrine offering
+申し越し;申越し	もうしこし		0	0	sending word (by letter, messenger, etc.); writing (to someone)
+申し開き;申開き	もうしひらき		0	0	excuse; explanation; justification; defense
+四手;垂;紙垂;椣;紙四手	しで=四手,垂,紙垂,椣;かみしで=紙垂,紙四手		1	0	zigzag-shaped paper streamer often used to adorn Shinto-related objects|hornbeam (deciduous tree in the birch family)
+持ち分;持分	もちぶん		1	0	share (of expenses); equity (in company); holdings; interest (in company)
+持って生まれた	もってうまれた		0	0	natural (ability)
+持ち合わせ;持ちあわせ;持ち合せ;持合せ;持合わせ	もちあわせ		1	0	things on hand; things in stock|money on hand; money in one's wallet|on hand; in stock
+持ち回り閣議	もちまわりかくぎ		1	0	round-robin cabinet
+持って来い;持ってこい	もってこい		0	1	just right; ideal; perfectly suitable|fetch!; bring me ...
+持ち逃げ;持逃げ;持逃	もちにげ		1	0	making off with (something); absconding|stolen; absconded (with)
+持ち帰り;持帰り	もちかえり		4	0	takeout (i.e. food); take-out; takeaway; take-away
+持ち時間	もちじかん		0	0	amount of time one has
+持株会社;持ち株会社	もちかぶがいしゃ		0	0	holding company
+持ち腐れ	もちぐされ		1	0	unused possession
+持ち歌	もちうた		0	0	one's song repertoire; songs one can sing
+持ち駒;持駒	もちごま		0	0	captured piece that can be reused|person or object held in reserve; available means
+市民革命	しみんかくめい		0	0	people's revolution; popular revolution
+市民税	しみんぜい		0	0	municipal tax
+市民階級	しみんかいきゅう		0	0	middle class; bourgeoisie
+市外通話	しがいつうわ		0	0	toll call
+市場占有率	しじょうせんゆうりつ		1	0	market share
+市場価格	しじょうかかく		0	0	market price or value
+市街化区域	しがいかくいき		0	0	area zoned for urbanization (urbanisation)
+市議会	しぎかい		5	0	city council
+市議会議員	しぎかいぎいん		0	0	city council member
+黙思	もくし		0	0	silent contemplation
+黙約	もくやく		0	0	tacit agreement; default
+黙過	もっか		0	0	tacit approval
+黙視	もくし		0	0	view without saying a word; tacit permission
+黙想	もくそう		0	0	meditation; silent contemplation
+黙諾	もくだく		0	0	tacit consent
+堂上	どうじょう		0	0	on the roof; court nobles
+堂守	どうもり		0	0	temple keeper
+唐土;唐	もろこし;とうど=唐土		0	0	Chinese
+頂上会談	ちょうじょうかいだん		0	0	summit conference
+頂角	ちょうかく		0	0	vertical angle
+頂門の一針	ちょうもんのいっしん		0	0	painful reproach (like a needle stuck in one's scalp)
+頂戴物	ちょうだいもの		0	0	present; gift
+概念的	がいねんてき		0	0	general; conceptual
+概念論	がいねんろん		0	0	conceptualism
+概則	がいそく		0	0	general rules or principles
+概算要求	がいさんようきゅう		0	0	request for budgetary appropriations
+漂失	ひょうしつ		0	0	drifting away (and going lost)
+漂砂	ひょうさ		0	0	drift sand
+漂流物	ひょうりゅうぶつ		0	0	driftwood; flotsam
+漂流船	ひょうりゅうせん		0	0	drifting ship
+しだれ桜;枝垂桜;枝垂れ桜;垂れ桜	しだれざくら;シダレザクラ		0	0	weeping cherry (Prunus spachiana); shidare cherry
+蒙古人種	もうこじんしゅ		0	0	Mongoloid race
+蒙古語	もうこご		0	0	Mongolian (language)
+蒙古襞	もうこひだ		0	0	epicanthus
+木工所	もっこうじょ;もっこうしょ		0	0	carpentry shop; woodworking plant; sawmill
+木工具	もっこうぐ		0	0	woodworking tool
+木仏	きぶつ;きぼとけ;もくぶつ		0	0	wooden Buddha
+木本	もくほん		1	0	tree; woody plant
+木皮	もくひ		0	0	tree bark
+木杯	もくはい		0	0	wooden cup
+木炭画	もくたんが		0	0	charcoal drawing
+木食上人	もくじきしょうにん		0	0	holy men who abstain from meat and cooked food
+木骨	もっこつ		0	0	wooden frame
+木理	もくり		0	0	grain (of wood)
+木部	もくぶ		1	0	wooden part; xylem
+木魚;杢魚	もくぎょ		0	0	fish gong; fish wood block; temple block; round, hollow, wood block (vaguely fish-shaped, usu. with scales), struck while chanting sutras
+木犀	もくせい		0	0	fragrant olive; sweet olive; Osmanthus fragrans; Olea fragrans
+木蓮;木蘭	もくれん;モクレン		0	1	lily magnolia (Magnolia quinquepeta, Magnolia liliiflora)
+木像	もくぞう		0	0	wooden statue; wooden image; wooden idol
+木綿糸	もめんいと		0	0	cotton thread
+木綿物	もめんもの		0	0	cotton goods or clothing
+木綿針	もめんばり		0	0	sewing needle for cotton thread
+木精	もくせい		0	0	wood alcohol; the spirit of a tree
+木槿;槿	むくげ;もくげ;ムクゲ		0	1	rose of Sharon (Hibiscus syriacus); Korean rose
+木質	もくしつ		0	0	woody; ligneous
+木質繊維	もくしつせんい		0	0	wood fiber; wood fibre
+木ねじ;木螺子;木捻子	もくねじ		0	0	wood screw
+木蝋	もくろう		0	0	Japan wax; Japan tallow
+目今	もっこん		0	0	at present
+目的意識	もくてきいしき		1	0	sense of purpose
+目的論	もくてきろん		0	0	teleology
+桃色遊戯	ももいろゆうぎ		0	0	sex play
+桃割れ	ももわれ		0	0	hairstyle of Meiji and Taisho era, featuring a bun resembling a halved peach
+あつらえ向き;誂え向き	あつらえむき		0	0	ideal; most suitable
+毛細管	もうさいかん		0	0	capillary tube|capillary
+毛管	もうかん		0	0	capillary
+毛管現象	もうかんげんしょう		0	0	capillary phenomenon
+毛氈	もうせん		0	0	carpet; rug (esp. felt)
+毛氈苔	もうせんごけ;モウセンゴケ		0	1	round-leaved sundew (Drosera rotundifolia); common sundew
+もも肉;股肉;腿肉	ももにく		0	0	leg (meat); round; ham
+憂き身;うき身;憂身	うきみ		0	0	wretched life; life of misery
+憂鬱質	ゆううつしつ		0	0	susceptibility to depression
+藻屑	もくず		0	0	scraps of seaweed|death at sea (metaphor)
+藻塩	もしお		0	0	seaweed salt; salt from burning seaweed
+藻塩草	もしおぐさ		0	0	seaweed used in making salt; anthology
+問題外	もんだいがい		0	0	out of the question; unthinkable; impossible
+問題意識	もんだいいしき		4	0	awareness of the issues; (having a) critical mind; concerns
+問題劇	もんだいげき		0	0	controversial play; problem play
+悶絶	もんぜつ		0	0	fainting in agony
+燃え残り	もえのこり		0	0	embers
+燃えさし;燃え差し;燃え止し	もえさし		0	0	ember; brand; stub (of used candle, match etc.)
+燃え滓;燃えかす	もえかす		0	0	cinders
+燃え種	もえぐさ		0	0	kindling
+紅葉狩り;紅葉狩	もみじがり		0	0	autumn-leaf viewing; fall-leaf viewing
+簒奪;さん奪;纂奪	さんだつ		0	0	usurpation
+虎落	もがり		0	0	bamboo fence; extortion
+虎落笛	もがりぶえ		0	0	winter wind whistling through a bamboo fence
+物言う;もの言う	ものいう	5	0	0	to talk; to carry meaning
+盛り付ける;盛りつける;盛付ける	もりつける	1	1	0	to dish up; to arrange food (on a plate)
+盛り合わせる	もりあわせる	1	0	0	to heap with; to assort
+盛り殺す	もりころす	5	0	0	to poison to death; to kill by a prescription error
+持って回る;もって回る	もってまわる	5	0	0	to carry around|to be roundabout (speech, actions, etc.); to be indirect
+もつれ込む;縺れ込む	もつれこむ	5	0	0	to proceed though deadlocked; to be carried over (e.g. to next meeting); to go into a shootout (e.g. sport)
+揉み出す;もみ出す;揉出す	もみだす	5	0	0	to squeeze out|to remove (dirt, stains, etc.) by washing and rubbing
+燃え盛る;燃えさかる	もえさかる	5	0	0	to blaze; to burn brightly
+垂線の足	すいせんのあし		0	0	foot of a perpendicular line
+垂死	すいし		0	0	on the verge of dying
+憂さ	うさ		1	0	gloom; melancholy
+もっけの幸い;物怪の幸い;勿怪の幸い	もっけのさいわい		0	0	windfall; piece of good luck
+物わかりの良い;物分かりの良い;物わかりのよい;物解りの良い;物判りの良い	ものわかりのよい	i	0	0	sensible; understanding
+脂ぎった	あぶらぎった		0	0	oily; greasy
+市が立つ日	いちがたつひ		0	0	market day
+市を成す	いちをなす	5	0	0	to form a crowd; to have a crowd of people
+憂き目を見る	うきめをみる	1	0	0	to have a hard time of it; to have a bitter experience
+憂いを帯びた顔	うれいをおびたかお		0	0	sorrowful look
+砂糖の衣	さとうのころも		0	0	frosting (e.g. on a cake); icing
+市街図	しがいず		0	0	city map
+市井の出来事	しせいのできごと		0	0	events on the street
+脂肪心	しぼうしん		0	0	fatty heart
+脂肪体	しぼうたい		0	0	corpus adiposum
+専従者	せんじゅうしゃ		1	0	person doing one job exclusively; full-time worker; full-time union official
+専門職	せんもんしょく		0	0	professional job; profession
+堂塔	どうとう		0	0	temple; temple buildings
+如是	にょぜ		0	0	("like this"; often the opening word of a sutra)|ten thusnesses (in Tendai)
+如是我聞	にょぜがもん		0	0	thus I hear (quote from the sutras); these ears have heard
+蜂巣	はちす;ほうそう		0	0	hive; beehive; skep
+裳	も		0	0	ancient skirt
+蒙	もう		0	0	ignorance|covering; concealing|Mongolia
+孟夏	もうか		0	0	beginning of summer
+盲管	もうかん		0	0	cul-de-sac; blind pouch
+孟子	もうし		1	0	Mencius (372-289 BCE); Mengzi|Mencius (one of the Four Books)
+孟春	もうしゅん		0	0	beginning of spring
+網状組織	もうじょうそしき		0	0	reticulum; network
+毛製品	もうせいひん		0	0	woollen goods
+猛練習	もうれんしゅう		0	0	hard training
+萌え立つ	もえたつ	5	0	0	to burst into leaf; to sprout
+目的を貫く	もくてきをつらぬく	5	0	0	to accomplish (attain) one's object
+模試	もし		1	0	mock exam; practice exam; practice test
+模式標本	もしきひょうほん		0	0	type specimen
+文字合わせ錠	もじあわせじょう		0	0	combination lock
+黙し難い	もだしがたい	i	0	0	unable to decline; hard to refuse
+持ち船	もちぶね		0	0	one's own ship
+元が掛かる	もとがかかる	5	0	0	to be expensive; to cost much
+元首相	もとしゅしょう		0	0	former prime minister; former premier; former chancellor
+元の通り;もとの通り	もとのとおり		0	0	as it was before
+元は	もとは		0	0	originally
+求めに応じる	もとめにおうじる	1	0	0	to answer a request
+本を正す;元を正す;本を糺す;元を糺す;本をただす;元をただす	もとをただす	5	0	0	to go to the bottom of an affair; to inquire into the origin
+物腰の柔らかい	ものごしのやわらかい	i	0	0	gentle-mannered
+物ともせず	ものともせず		0	1	in the face of; in defiance of
+物になる;物に成る	ものになる	5	0	1	to prove successful; to take hold; to amount to something
+物のわかった;物の分かった	もののわかった		0	1	fair-minded; sensible
+物珍しげに	ものめずらしげに		0	0	with curious eyes; curiously
+紋織り	もんおり		0	0	figured textiles
+桃園	ももぞの		0	0	peach orchard
+百千鳥	ももちどり		0	0	plover|Japanese bush warbler (Horornis diphone); Japanese nightingale
+百夜	ももよ		0	0	many nights; hundred nights
+森の奥	もりのおく		0	0	deep in the forest
+森の都	もりのみやこ		0	0	tree-clad town
+門戸を閉ざす	もんこをとざす	5	0	0	to close the door (to); to shut the door (to); to exclude
+問題の点	もんだいのてん		0	0	point in dispute
+問題を扱う	もんだいをあつかう	5	0	0	to deal with (handle) a matter
+問題を詰める	もんだいをつめる	1	0	0	to work toward a solution to a problem
+憂虞	ゆうぐ		0	0	anxiety; fear
+木金土	もくきんど		0	0	Thursday, Friday and Saturday
+木金	もくきん		0	0	Thursday and Friday
+猛特訓	もうとっくん		0	0	training extra hard
+猛勉強	もうべんきょう		0	0	studying very hard; studying like mad
+如何せん	いかんせん		0	1	to one's regret; regrettably; unfortunately|what can be done about ...; ... cannot be helped
+文字符号化法	もじふごうかほう		0	0	character encoding scheme
+文字符号系	もじふごうけい		0	0	character coding system
+文字コード	もじコード		0	0	character encoding (e.g. JIS, Unicode, etc.); character code
+物作り;モノ作り;もの作り;物づくり;物造り;モノ造り;もの造り	ものづくり=物作り,もの作り,物づくり,物造り,もの造り;モノづくり=モノ作り,モノ造り;ものつくり=物作り,もの作り,物造り,もの造り;モノつくり=モノ作り,モノ造り		0	1	manufacturing; craftsmanship; making things by hand|making New-Year's decorations
+砂下ろし	すなおろし		0	0	cleaning dirt or sand out of the digestive system
+文部科学省	もんぶかがくしょう		3	0	Ministry of Education, Culture, Sports, Science and Technology; MEXT
+	モガ		0	0	modern girl; flapper
+	モバイラー		0	0	person fond of using a mobile phone
+	モリダグ		0	0	dag coating containing molybdenum
+	モールファブリック;モール・ファブリック		0	0	chenille
+	モザイクパーケットフロア		0	0	mosaic parquetry
+	モスグレー;モス・グレー		0	0	greenish gray; greenish grey
+	モレキュラー		0	0	molecular
+砂糖水	さとうみず		0	0	sugared water
+市場価値	しじょうかち		0	0	market value
+市長選挙	しちょうせんきょ		0	0	mayoral election
+市内観光	しないかんこう		0	0	city sightseeing
+市内通話	しないつうわ		0	0	intra-city telephone call; local call
+市販品	しはんひん		0	0	goods on the market
+市民生活	しみんせいかつ		0	0	civic life
+市民大会	しみんたいかい		0	0	citizens' rally; mass meeting
+専攻科	せんこうか		0	0	non-degree course for graduates
+専任講師	せんにんこうし		0	0	full-time lecturer; instructor
+専門科目	せんもんかもく		0	0	special (specialized, specialised) subject
+専門雑誌	せんもんざっし		0	0	technical journal (periodical, magazine)
+専門的知識	せんもんてきちしき		0	0	expert (technical) knowledge; expertise
+専門分野	せんもんぶんや		0	0	area of expertise; (one's) field; (one's) line
+専用線	せんようせん		0	0	exclusive line (communications); dedicated line
+漂流者	ひょうりゅうしゃ		0	0	person adrift on the sea; castaway (on an island)
+模型飛行機	もけいひこうき		0	0	model plane
+模造紙	もぞうし		0	0	imitation Japanese vellum
+模範囚	もはんしゅう		0	0	well-behaved (model) prisoner; trusty (trustee)
+猛禽類	もうきんるい		0	0	birds of prey (of order Falconiformes or Strigiformes); raptors
+木造家屋	もくぞうかおく		0	0	wooden house; frame house (building)
+木造建築物	もくぞうけんちくぶつ		0	0	wooden (timber) building
+目的物	もくてきぶつ		0	0	object; objective; aim
+餅屋	もちや		0	0	rice cake shop keeper; rice cake store (shop)
+問題領域	もんだいりょういき		0	0	problem area
+もぎ取る;捥ぎ取る	もぎとる	5	0	0	to pluck off (esp. by twisting); to pick; to break off; to tear off|to wrest (away from); to wrench free; to snatch (away)
+元入金	もといれきん		0	0	capital
+砂肝;砂ぎも	すなぎも		0	0	gizzard
+市松模様	いちまつもよう		0	0	checked pattern; chequered pattern; checks; checkers
+持ち点	もちてん		0	0	points (already) allotted to one; points (already) gained (in earlier rounds)
+持ち方;持方	もちかた		0	0	way of holding (a writing brush, chopsticks, etc.); manner of holding|holder; person who holds
+文言	もんごん;ぶんげん		0	0	wording (esp. of written text)|classical Chinese literary style; traditional written Chinese
+餅草	もちぐさ		0	0	Japanese mugwort (Artemisia princeps)
+もらい子;貰い子	もらいご		0	0	adopted child; foster child
+貰い手;もらい手	もらいて		0	0	receiver; recipient
+揉み合い;もみ合い	もみあい		0	0	jostle; struggle; scuffle
+縺れ	もつれ		0	1	tangle; entanglement; snarl|complication; difficulties; trouble; troubles
+もち米;糯米;餅米	もちごめ		0	0	glutinous rice
+悶え	もだえ		0	0	agony; anguish
+紋;文	もん		4	0	(family) crest; coat of arms|pattern; figure
+モーゼル連発銃	モーゼルれんぱつじゅう		0	0	Mauser rifle
+モールス符号	モールスふごう		0	0	Morse code (esp. the code)
+モザイク病	モザイクびょう		0	0	tobacco mosaic virus infection; mosaic disease; mosaic
+モザイク卵	モザイクらん		0	0	mosaic egg
+モナズ石	モナズいし		0	0	monazite
+モナド論	モナドろん		0	0	monadism; monadology
+モノカルボン酸	モノカルボンさん		0	0	monocarboxylic acid
+モリブデン鋼	モリブデンこう		0	0	molybdenum steel
+モリブデン酸アンモニウム	モリブデンさんアンモニウム		0	0	ammonium molybdate
+モルモン教	モルモンきょう		0	0	Mormonism
+モル体積	モルたいせき		0	0	molar volume
+モル熱	モルねつ		0	0	molar heat
+モル沸点上昇	モルふってんじょうしょう		0	0	molar elevation
+モル分率	モルぶんりつ		0	0	molar fraction
+モロッコ革	モロッコがわ		0	0	morocco leather
+モンスーン気候	モンスーンきこう		0	0	monsoon climate
+モンタージュ写真	モンタージュしゃしん		0	0	montage
+概日リズム	がいじつリズム		0	0	circadian rhythm
+元に戻す;もとに戻す;元にもどす	もとにもどす	5	0	0	to go back to the start; to reset; to restore; to return to the point (of a discussion)
+最も重要;もっとも重要	もっともじゅうよう		0	0	most important; central; matters most; overriding
+弄ぶ;玩ぶ;翫ぶ;もて遊ぶ	もてあそぶ	5	0	0	to play with (a toy, one's hair, etc.); to fiddle with|to toy with (one's emotions, etc.); to trifle with|to do with something as one pleases|to appreciate
+持て持て	もてもて;モテモテ		0	1	sexy; popular; well-liked
+申立人	もうしたてにん		0	0	petitioner; complainant
+どう仕様もない;如何しようもない;如何しようも無い;どう仕様も無い;如何仕様も無い	どうしようもない	i	3	1	it cannot be helped; there's nothing for it; it's no use fighting back; it's hopeless
+如何にも	どうにも		0	1	(not) in any way; in no way; at all|terribly; awfully; hopelessly
+捥げる	もげる	1	0	1	to be torn off; to come off
+捥り	もぎり		0	1	ticket-collector; collecting tickets
+市中肺炎	しちゅうはいえん		0	0	community-acquired pneumonia
+	モキシフロキサシン		0	0	Moxifloxacin
+	モーダルシフト;モーダル・シフト		0	0	modal shift (esp. changes in freight transport, e.g. from air to sea)
+モデム接続	モデムせつぞく		0	0	modem connection
+	モバイルインターネット;モバイル・インターネット		0	0	mobile Internet
+	モバイルバンキング;モバイル・バンキング		0	0	mobile banking
+モバイル通信	モバイルつうしん		0	0	mobile communications
+モントリオール議定書	モントリオールぎていしょ		0	0	Montreal Protocol
+概算要求基準	がいさんようきゅうきじゅん		0	0	budgetary request guidelines; ceiling for budget requests
+市場可能性	しじょうかのうせい		0	0	market potential
+市場開放	しじょうかいほう		0	0	opening up of a market; market liberalization
+市場浸透	しじょうしんとう		0	0	market penetration
+市場喪失	しじょうそうしつ		0	0	loss of market; market loss
+市場調査機関	しじょうちょうさきかん		0	0	market research organization; market research organisation
+市長村長選挙	しちょうそんちょうせんきょ		0	0	mayoral election
+市長町長選挙	しちょうちょうちょうせんきょ		0	0	mayoral election
+市内通話料金	しないつうわりょうきん		0	0	intra-city telephone rate; local-call rate
+市販薬	しはんやく		0	0	over-the-counter drug
+脂肪吸引	しぼうきゅういん		0	0	liposuction
+漂流難民	ひょうりゅうなんみん		0	0	boat people
+問責決議	もんせきけつぎ		0	0	(decision to) censure (as issued by the upper house of parliament)
+問題債権	もんだいさいけん		0	0	problem loans
+砂滑	すなめり;スナメリ		0	1	black finless porpoise (Neophocaena phocaenoides)
+下;許	もと		5	0	under (guidance, supervision, rules, the law, etc.)|under (a flag, the sun, etc.); beneath|with (e.g. one blow); on (the promise, condition, assumption, etc. that ...); in (e.g. the name of)|(somebody's) side; (somebody's) location
+本葉	もとは		0	0	trunk leaves; leaves near the base of a stem
+毛里求斯	モーリシャス;マウリチウス		0	1	Mauritius
+	マルディブ;モルジブ;モルディブ		0	0	Maldive; Maldives
+	モルダビア		0	0	Moldavia
+	モンセラー		0	0	Montserrat
+もう一度;もう１度	もういちど		3	0	once more; again
+もう少し	もうすこし		0	0	a bit more; a bit longer
+砂蟹	すながに;スナガニ		0	1	Ocypode stimpsoni (species of ghost crab, sand crab or white crab)
+藻屑蟹	もくずがに;モクズガニ		0	1	Japanese mitten crab (Eriocheir japonica)
+持分法適用会社	もちぶんほうてきようかいしゃ		0	0	affiliated company accounted for by the equity-method
+市庁舎	しちょうしゃ		0	0	town hall; city hall
+摩納哥	モナコ		0	1	Monaco
+遺憾なく;遺憾無く;如何なく;如何無く	いかんなく		0	0	amply; sufficiently; fully; completely
+文句をつける;文句を付ける	もんくをつける	1	0	0	to complain; to lodge a complaint
+閂;貫木	かんぬき;かんのき		0	1	bar; bolt (e.g. on door); latch|double-arm lock (wrestling)
+	もくもく;モクモク		0	0	rising (smoke, clouds, etc.); rolling up; billowing up
+	もぐもぐ;もごもご		0	0	mumbling; chewing one's words|chewing (food)|squirming; wriggling
+もんどり打つ;翻筋斗打つ	もんどりうつ	5	0	0	to turn a somersault
+翻筋斗	もんどり;もどり		0	1	somersault
+	モニュモニュ		0	0	crying; weeping
+文句なし;文句無し	もんくなし		3	0	undisputed; entirely; perfect
+物書き;物書	ものかき		0	0	writer; copyist
+萌える	もえる	1	3	0	to burst into bud; to sprout|to have a crush; to be infatuated
+物干し台;物干台	ものほしだい		0	0	clothes-drying platform; place for drying laundry
+儂;私	わし		0	1	I; me
+もう直ぐ	もうすぐ		0	1	soon; shortly; before long; nearly
+燃え出す	もえだす	5	0	0	to catch fire
+毬;梂	いが		0	1	burr (e.g. chestnut); bur; cupule; case
+高じる;昂じる;嵩じる	こうじる	1	0	0	to grow in intensity; to be aggravated; to get worse; to develop
+目視	もくし		0	0	eyesight; seeing
+目する	もくする	s	0	0	to regard (as); to recognize (as); to see as; to consider|to pay attention to; to watch
+専門誌	せんもんし		0	0	specialist journal; specialized magazine; specialised magazine
+漂母皮形成	ひょうぼかわけいせい		0	0	wrinkled hands from being in water; washerwoman's hands
+木工機械	もっこうきかい		0	0	woodworking tools; woodworking machines
+物心ついて以来	ものごころついていらい		0	0	for as long as one can remember
+問題提起	もんだいていき		0	0	raising a question; posing a problem; setting a hare running
+目	もく		0	0	order|item (of a budget revision, etc.)|counter for go pieces; counter for surrounded positions (in go)
+両差し;双差し;諸差し	もろざし		0	0	deep double underarm grip which prevents the opponent from grabbing the belt
+持ち給金	もちきゅうきん		0	0	base for calculating a wrestler's tournament stipend
+砂かぶり;砂被り	すなかぶり		0	0	seats closest to the ring; ringside seat
+申し合い稽古	もうしあいげいこ		0	0	training matches where the winner picks his next opponent
+	モビリティー;モビリティ		0	0	mobility
+	ものですから		0	0	... is the reason; ... is my excuse
+物なら	ものなら;もんなら		0	1	if I (we, etc.) could
+萌え	もえ		0	0	sprouting; budding|crush (esp. on an imaginary character in manga, etc.); fascination; infatuation
+	も		3	0	too; also; in addition; as well|both A and B; A as well as B; neither A nor B (in a negative sentence)|even; as much as; as many as; as far as|even if; even though; although; in spite of|further; more; again; another
+	ものの		3	0	although; though; despite the fact that ...
+目論見書	もくろみしょ		0	0	prospectus; offering memorandum
+孟母三遷	もうぼさんせん		0	0	the importance of creating an environment conducive to a child's learning; Mencius' mother, three moves
+問答無益	もんどうむえき		0	0	there being no use in arguing (about it); being stone-deaf to someone's appeals
+門戸開放	もんこかいほう		0	0	open door policy
+門前雀羅	もんぜんじゃくら		0	0	(a house) looking deserted with few visitors; sparrow net in front of the gate
+	モチベート		0	0	motivation; motivate
+木材ガス	もくざいガス		0	0	producer gas
+木炭自動車	もくたんじどうしゃ		0	0	wood gas vehicle
+木炭車	もくたんしゃ		0	0	wood gas vehicle
+木糖	もくとう		0	0	xylose; wood sugar
+木糖醇	もくとうじゅん		0	0	xylose; wood sugar
+も一つ	もひとつ		0	0	furthermore; adding to the above-mentioned|not quite; not very good; lacking
+誂え	あつらえ		0	0	order; article ordered
+憂うべき;愁うべき	うれうべき		0	0	deplorable; alarming; grievous; lamentable
+	モルフォルジー;モルホルジー		0	0	morphology
+砂塵濛々;砂塵濛濛;砂塵朦々;砂塵朦朦	さじんもうもう		0	0	big clouds of dust; haze of dust
+妄言多謝	もうげんたしゃ;ぼうげんたしゃ		0	0	kindly excuse my reckless remarks; please excuse my thoughtless words
+垂涎三尺	すいぜんさんじゃく		0	0	avid desire; drooling over (something); watering at the mouth
+垂直思考	すいちょくしこう		0	0	rigid (stereotypical) thinking that adheres to preconceived notions
+専業主夫	せんぎょうしゅふ		0	0	full-time househusband; stay-at-home dad
+専心一意	せんしんいちい		0	0	single-mindedly; wholeheartedly; with one's heart and soul
+専断横行	せんだんおうこう		0	0	prevalence of arbitrariness; rife with arbitrary decisions (acting on one's own authority)
+専門バカ;専門馬鹿	せんもんバカ=専門バカ;せんもんばか=専門馬鹿		0	0	person who is ignorant outside his field
+如意自在	にょいじざい		0	0	freely; in complete control of; with complete freedom; at will
+如実知見	にょじつちけん		0	0	perceiving reality as it is; true awareness of reality
+如法暗夜	にょほうあんや		0	0	total (utter) darkness
+猛烈社員;モーレツ社員	もうれつしゃいん=猛烈社員;モーレツしゃいん=モーレツ社員		0	0	gung-ho organization (corporate) man (woman); go-getter worker; hard-driving worker; workaholic employee
+喪中欠礼	もちゅうけつれい		0	0	refraining from offering the (New Year's) greetings during the period of mourning
+模様次第	もようしだい		0	0	according to circumstances; dependent on the state of things
+門前成市	もんぜんせいし		0	0	having a constant stream of visitors; being thronged with callers
+問題商法	もんだいしょうほう		0	0	unscrupulous business practices; fraudulent business practices; crooked business practices
+問題発言	もんだいはつげん		0	0	problematical statement; controversial statement
+憂国慨世	ゆうこくがいせい		0	0	worrying about the conditions of the country out of sheer patriotism
+舫う	もやう	5	0	0	to moor (a boat)
+舫い;舫	もやい		0	0	painter; mooring rope
+惘惘;惘々	もうもう;ぼうぼう		0	0	flat; listless (through despair)
+揉み揉み	もみもみ;モミモミ		0	1	massage; rub|squeezing
+文科省	もんかしょう;ぶんかしょう		0	0	Ministry of Education, Culture, Sports, Science and Technology; MEXT
+模する;摸する	もする	s	0	0	to imitate; to copy; to mock; to replace|to trace; to forge
+申し訳なさそう	もうしわけなさそう		0	0	apologetic
+如何にして	いかにして		0	1	how; in what way
+桃色鸚哥	ももいろいんこ;モモイロインコ		0	0	galah (Eolophus roseicapillus); rose-breasted cockatoo
+匂い立つ;匂いたつ	においたつ	5	0	0	to be fragrant; to give out a smell; to be enveloped in a smell|to be radiant; to be attractive
+艾	もぐさ		0	0	moxa|Japanese mugwort (Artemisia princeps)
+申し訳ございません;申しわけございません	もうしわけございません		0	0	I'm sorry; (it's) inexcusable|thank you very much (for help, etc.)
+本歌	ほんか;もとうた		0	0	original verse poem
+百千	ひゃくせん;ももち		0	0	a large number; all sorts; hundreds and thousands
+市井無頼	しせいぶらい		0	0	urban villain; street hoodlum
+申込人	もうしこみにん		0	0	applicant
+申込者	もうしこみしゃ		0	0	applicant
+垂直統合	すいちょくとうごう		0	0	vertical integration; vertical merger
+	もたつく;モタつく	5	0	0	to be slow; to not make progress; to be inefficient
+モチノキ科;黐木科;黐の木科	もちのきか=黐木科,黐の木科;モチノキか=モチノキ科		0	0	Aquifoliaceae (plant family); holly
+モクレン科	モクレンか		0	0	Magnoliaceae (plant family); magnolia
+モクセイ科	モクセイか		0	0	Oleaceae (plant family); olive
+噛柴;匂辛夷;田虫葉	たむしば;タムシバ		0	1	willow-leafed magnolia (Magnolia salicifolia); anise magnolia
+紅葉葉楓	もみじばふう;モミジバフウ		0	1	sweetgum (Liquidambar styraciflua); redgum
+砂糖楓	さとうかえで;サトウカエデ		0	1	sugar maple (Acer saccharum); rock maple
+餅つき;餅搗き	もちつき		0	0	pounding mochi
+	もくる	5	0	0	to smoke
+もさる事ながら;も然ることながら;も然る事ながら;も然る事乍ら	もさることながら		0	1	one may well say so, but ...; even more than
+概して言えば	がいしていえば		0	0	generally speaking; all in all; in general
+もんじゃ焼き	もんじゃやき		0	0	monjayaki; savoury pancake with various fillings, thinner than okonomiyaki
+もう一つ;もう１つ	もうひとつ		0	0	another; one more|not quite; not very good; lacking
+木造住宅	もくぞうじゅうたく		0	0	wooden house; woodframe house
+	モーセ;モーゼ		0	0	Moses
+	モーリタニア		0	0	Mauritania
+	モナリザ;モナ・リザ		0	0	Mona Lisa; La Gioconda
+モンロー主義	モンローしゅぎ		0	0	Monroe Doctrine; Monroeism
+ものが言えない;物が言えない	ものがいえない	i	0	0	speechless (with amazement); struck dumb; tongue-tied; dumbfounded
+目的格補語	もくてきかくほご		0	0	objective complement; noun or adjective following and modifying the direct object
+袂	たもと		0	0	sleeve (esp. of a kimono); pocket of sleeve|vicinity (esp. of a bridge)|foot of a mountain; base of a mountain
+袂を分かつ;たもとを分かつ	たもとをわかつ	5	0	0	to part from; to part company with; to split with; to break off relations with
+市松人形	いちまつにんぎょう		0	0	ichimatsu doll; traditional Japanese doll with a torso made of hardened sawdust
+元も子もない;本も子もない	もともこもない		0	0	losing everything; coming to nothing; having lost the interest and the principal
+	ものだから;もんだから		0	0	the reason for something
+漂動	ひょうどう		0	0	drift (e.g. in frequency)
+猛スピード	もうスピード		0	0	great speed; recklessly fast speed
+猛	もう		0	0	greatly energetic|ferocious|extreme; severe
+問題視	もんだいし		0	0	viewing as a problem; problematizing
+	もぎたて		0	0	fresh-picked
+擬き;擬;抵牾;牴牾	もどき		0	1	-like; pseudo-; mock ...; imitation ...|comical character who mocks or apes the main character (in Japanese performing arts)
+市バス	しバス		0	0	city bus
+元い	もとい		0	1	as you were; return to your original position!|er, rather
+物詣で;物詣	ものもうで		0	0	visiting a temple
+垂れ絹	たれぎぬ		0	1	hanging silk; curtain; tapestry; veil
+市女笠	いちめがさ		0	0	straw hat worn by women
+籾殻;もみ殻	もみがら;モミガラ		0	0	rice husks; chaff
+	もしかし		0	0	perhaps; maybe; by some chance
+	もしかしなくても		0	0	no need to guess; certainly
+戻ってくる;戻って来る;もどって来る	もどってくる	k	0	0	to come back
+戻って行く	もどっていく	5	0	0	to go back
+盲パス	めくらパス;もうパス		0	1	blind pass; passing (a ball) without looking
+蒙古症	もうこしょう		0	0	mongolism; Down's Syndrome
+	もつ;モツ		0	0	entrails; giblets; guts; internal organs
+もつ焼き;もつ焼	もつやき		0	0	roast giblets
+搗く;舂く	つく	5	0	1	to hull (rice, barley, etc.); to pound (rice); to polish (rice); to stamp (ore)
+モダン焼き	モダンやき		0	0	modan'yaki (okonomiyaki topped with yaki-soba and fried together)
+文部科学大臣	もんぶかがくだいじん		0	0	Minister of Education, Culture, Sports, Science and Technology
+	ムスリム;モスレム;モスリム		0	0	Muslim; Moslem
+物干し綱	ものほしづな		0	0	clothesline
+	モル		0	0	mole; mol; gram molecule
+黙示的	もくしてき		0	0	implied; implicit
+専門性	せんもんせい		0	0	specialization; specialty; speciality; expertise
+木板	もくいた		0	0	wooden board
+木印	もくいん		0	0	carved wooden seal
+目的税	もくてきぜい		0	0	earmarked tax; special-purpose tax
+憂さを晴らす	うさをはらす	5	0	0	to forget one's troubles by doing something enjoyable
+持ってけ	もってけ		0	0	Take it!; Take that!
+文字装飾	もじそうしょく		0	0	text decoration (e.g. character and font effects, underline, etc.)
+	もこもこ;モコモコ		0	0	fluffy|lumpy (e.g. clothing); uneven; bulging (e.g. muscles)
+	モケット		0	0	moquette (thick velvety synthetic fabric used for carpets and soft upholstery)
+	もさもさ;モサモサ		0	0	to be hairy (person); to be thickly bearded|to be dense (vegetation); to be thick|to be slow (person); to be dull
+	もっさい;もさい	i	0	0	unfashionable; unstylish; uncool; unrefined
+閂止め;閂どめ	かんぬきどめ		0	0	reinforcing "bolt" stitch across the bottom of a seam
+あぶらとり紙;油取り紙;脂取り紙	あぶらとりがみ		0	0	blotting sheet (as a cosmetic aid for removing oils and make up); blotting paper; oil absorbing sheet; oil absorbing paper
+元カノ;元かの	もとカノ=元カノ;もとかの=元かの		0	0	former girlfriend; ex-girlfriend
+元彼;元カレ	もとかれ=元彼;もとカレ=元カレ		0	0	former boyfriend; ex-boyfriend
+蜂雀	はちすずめ		0	1	hummingbird (Trochilidae family)
+もう一遍	もういっぺん		0	1	once more; again
+	もっぺん		0	0	once more; again
+物の数ではない;ものの数ではない	もののかずではない		0	0	nothing special; nothing significant; not a problem
+物を言う;ものを言う	ものをいう	5	0	0	to speak (of something)|to be effective; to be powerful; to mean everything
+舫結び;舫い結び;もやい結び	もやいむすび		0	0	bowline (knot)
+水雲;藻付;海蘊;海雲	もずく;モズク		0	1	mozuku (Cladosiphon okamuranus and Sphaerotrichia divaricata, types of edible seaweed)
+持ち物検査	もちものけんさ		0	0	inspection of personal belongings (e.g. before entering a venue)
+モテ男	モテお;モテおとこ		0	0	man who is popular with women
+モテ女	モテおんな		0	0	woman who is popular with men
+モテ髪	モテがみ		0	0	fashionable hairstyle, particularly to attract members of the opposite sex
+油ギッシュ;脂ギッシュ	あぶらギッシュ;アブラギッシュ		0	0	oily (face, hair, food, etc.)|persistent (person, personality, etc.); insistent
+もうひと頑張り;もう一頑張り	もうひとがんばり		0	0	an extra effort; going the extra mile; one final push
+	モロヘイヤ		0	0	Jew's mallow; Nalta jute; Tussa jute
+	モーモー;もーもー;もうもう;モウモウ		0	0	moo (sound of a cow)|moo-cow; moo-moo
+もう一回	もういっかい		0	0	once more; once again
+	もっかい		0	0	once more; once again
+	モデラー;モデラ		0	0	modeller; modeler
+門前の小僧習わぬ経を読む	もんぜんのこぞうならわぬきょうをよむ		0	0	you learn, without realising it, from what is around you; a shop-boy near the temple gate will recite sutras untaught
+市民軍	しみんぐん		0	0	militia
+	モッツァレラチーズ;モッツァレラ・チーズ		0	0	mozzarella cheese
+毛	もう		0	0	one-thousandth; 0.03 mm (one-thousandth of a sun); 0.01 percent (one-thousandth of a wari); 3.75 milligrams (one-thousandth of a monme)|old monetary unit (0.0001 yen)
+持ち替える;持ちかえる;持ち換える;持替える	もちかえる	1	0	0	to change way one holds something; to transfer something from one hand to the other
+言うところの;言う所の;謂う所の	いうところの		0	0	what is called; as it is called; the so-called; known as
+網膜症	もうまくしょう		0	0	retinopathy
+脂肪肝	しぼうかん		0	0	fatty liver
+もう一踏ん張り;もうひと踏ん張り	もうひとふんばり		0	0	holding out a little longer
+もやもや病	もやもやびょう		0	0	moyamoya disease (rare, progressive cerebrovascular disorder caused by blocked arteries in the basal ganglia)
+もしもの事;若しものこと;若しもの事	もしものこと		0	1	emergency; accident; rare possibility; unexpected occurrence
+問題解決能力	もんだいかいけつのうりょく		0	0	problem-solving ability
+燃え尽き症候群	もえつきしょうこうぐん		0	0	burnout syndrome
+目撃証言	もくげきしょうげん		0	0	eyewitness testimony
+	ものか;もんか		0	0	as if (something untrue were actually true); like hell (e.g. "like hell I will")
+	ものですか;もんですか		0	0	as if (something untrue were actually true); like hell (e.g. "like hell I will")
+もみの木;モミの木;樅の木	もみのき=もみの木,樅の木;モミのき=モミの木;モミノキ		0	0	Japanese fir (Abies firma); momi fir
+猛暑日	もうしょび		0	0	extremely hot day; day on which the temperature rises above 35 degrees Celsius (official definition)
+	もので;もんで		0	0	conjunctive particle indicating a cause or reason
+	ものを		0	0	although; but; even though; I wish that
+問題群	もんだいぐん		0	0	group of problems; set of issues
+専門家グループ	せんもんかグループ		0	0	group of specialists; group of experts
+市警	しけい		0	0	city police; municipal police
+模擬投票	もぎとうひょう		0	0	mock voting
+若しか	もしか		0	1	if; in case
+問責決議案	もんせきけつぎあん		0	0	censure motion
+以て瞑すべし;もって瞑すべし;以って瞑すべし	もってめいすべし		0	0	being so content that one would not mind dying; one can now rest in peace; one ought to be contented with what has been accomplished
+如何にもならない	どうにもならない	i	3	1	hopeless; futile; no use; beyond help
+もう少しで	もうすこしで		0	0	almost; nearly; close to
+もう少しのところで;もう少しの所で	もうすこしのところで		0	0	almost; nearly; close to
+如何とも	どうとも		0	1	one way or the other; either way
+如何とでも	どうとでも		0	1	one way or the other; either way
+物ともしない	ものともしない		0	1	ignoring; acting as if it is nothing
+如かず;若かず;及かず	しかず		0	0	being inferior to; being no match for|being best
+申し合い;申合い	もうしあい		0	0	training between rikishi of equal strength
+物の道理;ものの道理	もののどうり		0	0	the principle of the thing
+物の哀れ;物のあはれ;物のあわれ	もののあわれ=物の哀れ,物のあわれ;もののあはれ=物の哀れ,物のあはれ		0	1	mono no aware; appreciation of the fleeting nature of beauty; pathos of things; strong aesthetic sense
+盛り付け;盛りつけ;盛付け	もりつけ		3	0	arrangement of food (on a dish); serving of (arranged) food
+	モーラ		0	0	mora
+物ならず	ものならず		0	0	presenting no difficulty; not hard
+毛表皮	もうひょうひ		0	0	cuticle; outermost layer of a hair
+盛りそば;もり蕎麦;盛り蕎麦;盛蕎麦	もりそば		0	1	chilled soba served on a dish (often on a wicker basket or in a shallow steaming basket) with dipping sauce
+	モスコミュール		0	0	Moscow Mule (cocktail)
+盛り塩;盛塩	もりじお;もりしお		0	0	placing salt by the entrance to one's establishment to bring good luck; such piles of salt
+文	もん		0	0	mon; one-thousandth of a kan (unit of currency 1336-1870)|2.4 cm (traditional unit used to measure shoe sizes)|letter; character; sentence|scripture; incantation
+如何な	いかな;いっかな		0	1	what kind of; whatever sort of|no matter what; however much
+	モワァ〜ン;モワァーン		0	0	whoosh; swish
+市場シェア	しじょうシェア		0	0	market share
+モンゴル語	モンゴルご		0	0	Mongolian (language)
+モンゴル国	モンゴルこく		0	0	Mongolia
+憂え;愁え;患え	うれえ		0	0	lamentation|grief; anguish|anxiety|illness|mourning
+揉烏帽子	もみえぼし		0	0	soft, crumpled, unlacquered headwear (often worn by soldiers under their helmets from the Kamakura period onward)
+市場開拓	しじょうかいたく		0	0	market development
+	モバイルスイカ;モバイル・スイカ		0	0	Mobile Suica; train ticketing system (mobile phone fitted with special chip used as swipe card)
+毛様体	もうようたい		0	0	ciliary body (of the eye)
+桃栗三年柿八年	ももくりさんねんかきはちねん		0	0	it often takes time for one's actions to bear fruit; planted peach and chestnut seeds take three years (to bear fruit), persimmons take eight
+持ち金	もちがね		0	0	money possessed
+本木にまさる末木なし;本木に勝る末木なし	もときにまさるうらきなし		0	0	of soup and love, the first is the best; one's first spouse tends to be better than any subsequent spouse
+元の鞘に収まる;元の鞘に納まる;元のさやに収まる;元のさやに納まる;もとの鞘に収まる;もとのさやに収まる;もとの鞘に納まる;もとのさやに納まる	もとのさやにおさまる	5	0	0	to bury the hatchet; to make up; to be reconciled; to be reunited (e.g. couple)
+沐猴にして冠す	もっこうにしてかんす		0	0	to only look the part (but otherwise be wholly unsuited for it); a monkey wearing a crown
+畚	ふご;もっこ;もっこう;いしみ		0	0	implement for carrying heavy loads, generally made of bamboo and woven grass or rope
+文字放送	もじほうそう		0	0	teletext broadcasting
+砂色ワラビー	すないろワラビー		0	1	agile wallaby; sandy wallaby (Macropus agilis)
+揉みくちゃ;揉み苦茶	もみくちゃ		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+	モジュラーケーブル;モジュラケーブル;モジュラー・ケーブル;モジュラ・ケーブル		0	0	modular cable
+砂糖醤油	さとうじょうゆ		0	0	sweet soy sauce; sugar with soy sauce
+葎	むぐら;もぐら;うぐら		0	0	creepers; trailing plants
+目的論的証明	もくてきろんてきしょうめい		0	0	teleological argument; argument from design
+原綴り;原綴	もとつづり;げんてつ=原綴		0	0	original spelling or kana usage|spelling in original language (for words transliterated into another language or script)
+市場の失敗	しじょうのしっぱい		0	0	market failure
+市場均衡	しじょうきんこう		0	0	market equilibrium
+市場機構	しじょうきこう		0	0	market mechanism
+市場構造	しじょうこうぞう		0	0	market structure
+もやしっ子;萌やしっ子	もやしっこ		0	0	weak child; frail child; gangly child
+	モダンボーイ;モダン・ボーイ		0	0	modern boy
+	モノガミー		0	0	monogamy
+垂れ壁;たれ壁	たれかべ		0	0	hanging partition wall (e.g. against smoke)
+モルキオ病	モルキオびょう		0	0	Morquio's disease; Morquio's syndrome
+	モニ		0	0	(in P2P networks) a program that monitors (and adjusts) activity of a P2P program
+モリブデン鉛鉱	モリブデンえんこう		0	0	wulfenite (PbMoO4)
+盲人が盲人を導く	もうじんがもうじんをみちびく		0	0	the blind leading the blind; if the blind lead the blind, both shall fall into the ditch
+	モンブラン;モン・ブラン		0	0	Mont Blanc (chestnut and cream dessert)
+蜂群崩壊症候群	ほうぐんほうかいしょうこうぐん		0	0	Colony Collapse Disorder; Vanishing Bee Syndrome
+潜海燕	もぐりうみつばめ;モグリウミツバメ		0	1	diving petrel (esp. the common diving petrel, Pelecanoides urinatrix)
+若しや	もしや		0	1	perhaps; possibly; by some chance; by some possibility
+若く;如く;及く	しく	5	0	0	to catch up with; to overtake
+綟;綟子	もじ		0	0	hemp yarn or linen thread woven into a coarse cloth used for mosquito nets, summer clothes, etc.
+冂構え	まきがまえ		0	1	kanji radical 13 ("upside-down box")
+雁垂れ;厂	がんだれ		0	1	kanji "cliff" radical (radical 27)
+脂漏性皮膚炎	しろうせいひふえん		0	0	seborrheic dermatitis; seborrheic eczema
+揉み込む;揉みこむ	もみこむ	5	0	0	to train for; to prepare for
+孟秋	もうしゅう		0	0	seventh month of the lunar calendar
+孟冬	もうとう		0	0	tenth month of the lunar calendar
+本宮	ほんぐう;もとみや		0	0	main shrine
+諸神	もろがみ;しょしん		0	0	(a multitude of) gods
+膂力	りょりょく		0	0	physical strength; the strength of one's muscles
+物がある	ものがある	5	0	1	to be the case that
+物のついで;物の序で	もののついで		0	1	take the opportunity to (do something else)
+詣で	もうで		0	0	pilgrimage; visit
+詣でる	もうでる	1	0	0	to make a pilgrimage
+	モジュラリティ;モジュラリテイ		0	0	modularity
+	モーグル		0	0	mogul (skiing)
+	モーグルスキー;モーグル・スキー		0	0	mogul skiing
+蒙昧主義	もうまいしゅぎ		0	0	obscurantism
+如来禅	にょらいぜん		0	0	Zen Buddhism based on the original teachings of Buddha
+如来蔵	にょらいぞう		0	0	tathagatagarbha (buddha-womb, the potential within all living things to become a buddha)
+訂正印	ていせいいん		0	0	revision seal; correction seal (special seal used to indicate a correction in an official document)
+妄心	もうしん;もうじん		0	0	deluded mind (a mind polluted with klesha, incapable of understanding the original essence of things)
+紅葉おろし;紅葉卸し	もみじおろし;モミジオロシ		0	1	grated daikon and chili; whole daikon with a chili notched inside and then grated together|grated daikon and carrot
+	モアイ		0	0	moai (Easter Island statues)
+腿上げ;もも上げ	ももあげ		0	0	high knee (exercise drill where one brings one's knees up high while walking or running)
+栂椹	とがさわら;トガサワラ		0	1	Japanese Douglas fir (Pseudotsuga japonica)
+如	にょ		0	0	tathata (the ultimate nature of all things)
+持子	もつご;モツゴ		0	1	stone moroko (Pseudorasbora parva); topmouth gudgeon
+紋黄蝶	もんきちょう;モンキチョウ		0	1	eastern pale clouded yellow (butterfly, Colias erate)
+もつ鍋;モツ鍋	もつなべ=もつ鍋;モツなべ=モツ鍋		3	0	hot pot stew made with offal, vegetables and (often) miso
+	モルフォ		0	0	morpho (butterfly, Morpho sp.)
+	モナド		0	0	(philosophical) monad
+モホロビチッチ不連続面;モホロヴィチッチ不連続面	モホロビチッチふれんぞくめん=モホロビチッチ不連続面;モホロヴィチッチふれんぞくめん=モホロヴィチッチ不連続面		0	0	Mohorovičić discontinuity
+モホ面	モホめん		0	0	Moho (Mohorovicic discontinuity)
+貂;黄鼬	てん;テン		0	1	Japanese marten (Martes melampus)|marten (any arboreal weasel-like mammal of genus Martes)
+モンゴル語派	モンゴルごは		0	0	Mongolic (branch of languages)
+モンクメール語派;モン・クメール語派	モンクメールごは		0	0	Mon-Khmer languages
+	モンゴロイド		0	0	Mongoloid
+持ち越し;持越し;持越	もちこし		0	0	work, items, etc. carried over from earlier|hangover; what you ate the day before (and is still being digested)
+森青蛙	もりあおがえる;モリアオガエル		0	1	forest green tree frog (Rhacophorus arboreus)
+	モナモンキー;モナ・モンキー		0	0	mona monkey (Cercopithecus mona)
+森雲雀	もりひばり;モリヒバリ		0	1	woodlark (Lullula arborea)
+元夫	もとおっと		0	0	ex-husband; former husband
+元妻	もとつま		0	0	ex-wife; former wife
+糯	もち		0	0	mochi (glutinous rice or other grain, sticky enough to make mochi rice cakes)
+問答法	もんどうほう		0	0	dialectic; dialectics
+	モンモリロナイト		0	0	montmorillonite
+モーセ五書	モーセごしょ		0	0	Pentateuch (first five books of the Bible, traditionally attributed to Moses)
+	モチ		0	0	motivation
+問題を避ける	もんだいをさける	1	0	0	to avoid a problem
+文字言語	もじげんご		0	0	written language; literary language
+目的に適う;目的にかなう	もくてきにかなう	5	0	0	to serve one's aim; to serve one's purpose
+	モダンガール;モダン・ガール		0	0	modern girl
+もう直	もうじき		0	1	soon; shortly; nearly; almost
+砂蚤	すなのみ;スナノミ		0	1	chigoe; sand flea; chigger (Tunga penetrans)
+市民戦争	しみんせんそう		0	0	civil war
+木麻黄	もくまおう;モクマオウ		0	1	beefwood (Casuarina equisetifolia)
+屈狸;貂熊	くずり;クズリ		0	1	wolverine (Gulo gulo); glutton; carcajou
+持ち合う;保ち合う;保合う;持合う	もちあう	5	0	0	to balance; to counterpoise|to remain unchanged|to share (e.g. the expense); to bear (part of)
+	モア		0	0	moa (extinct, flightless bird formerly found in New Zealand)
+元へ	もとへ		0	1	as you were; return to your original position!|er, rather
+元;旧;故	もと		0	0	former; ex-; past; one-time|earlier times; the past; previous state|formerly; previously; originally; before
+基	もとい		0	0	cause
+木綿豆腐	もめんどうふ		0	0	firm tofu
+文字詞;文字言葉	もじことば		0	0	word created by retaining the first syllable (or two) of a word and suffixing it with the word "moji"
+腿赤ノスリ	ももあかノスリ;モモアカノスリ		0	1	Harris's hawk (Parabuteo unicinctus); Harris hawk
+儲かりまっか	もうかりまっか		0	1	Are you making money?
+	モーメンタム;モメンタム;モウメンタム		0	0	momentum
+申込締切;申し込み〆切;申し込み締切り	もうしこみしめきり		0	0	application deadline
+蜂ろう;蜂蝋	はちろう		0	0	beeswax
+蒙を啓く	もうをひらく	5	0	0	to enlighten
+市外局番;市街局番	しがいきょくばん		0	0	(telephone) area code (non-local)
+目的的	もくてきてき		0	0	purposeful; purposive; intentional
+専門外	せんもんがい		0	0	outside of one's area of expertise
+砂八目	すなやつめ;スナヤツメ		0	1	Far Eastern brook lamprey (Lethenteron reissneri); sand lamprey (species found in the Northwest Pacific)
+目標言語	もくひょうげんご		0	0	target language; object language
+	もうすっかり		3	0	already completed (arrived, happened, etc.)
+ハチ目;蜂目	ハチもく=ハチ目;はちもく=蜂目		0	0	Hymenoptera
+蜂の子;はちの子	はちのこ		0	0	hornet larva (esp. of yellowjacket species Vespula flaviceps); bee larva
+聞法	もんぼう;もんぽう		0	0	hearing the teachings of Buddha
+	モノホン		0	0	genuine article; real thing; real deal
+モル質量	モルしつりょう		0	0	molar mass
+	モーニングアフターピル;モーニング・アフター・ピル		0	0	morning-after pill
+砂糖椰子	さとうやし;サトウヤシ		0	1	sugar palm (Arenga pinnata)
+元ヤン;元やん	もとヤン=元ヤン;もとやん=元やん		0	0	reformed delinquent; former delinquent youth
+蜂屋柿	はちやがき		0	0	hachiya (variety of astringent Japanese persimmon)
+元ヤンキー	もとヤンキー		0	0	reformed delinquent; former delinquent youth
+問診票;問診表	もんしんひょう		0	0	medical questionnaire; medical interview sheet; medical history form
+黙然	もくねん;もくぜん		0	0	muteness; silence
+頂芽	ちょうが		0	0	terminal bud; apical bud
+基ずく	もとずく	5	0	0	to be grounded on; to be based on; to be due to; to originate from
+ＭＯＸ燃料	モックスねんりょう		0	0	mixed oxide fuel; MOX fuel
+持ちの良い;持ちのよい	もちのよい	i	0	0	long lasting
+	モネラ		0	0	Monera (former biological kingdom, since divided into Eubacteria and Archaebacteria)
+概念化	がいねんか		0	0	conceptualization; conceptualisation
+	モササウルス		0	0	mosasaurus
+諸子	もろこ;モロコ		0	1	gudgeon (any fish of genus Gnathopogon or related genera)|willow gudgeon (Gnathopogon caerulescens)|longtooth grouper (species of fish, Epinephelus bruneus)
+砂鼠	すなねずみ;スナネズミ		0	1	Mongolian gerbil (Meriones unguiculatus); Mongolian jird
+垂加神道	すいかしんとう;しでますしんとう		0	0	Suika Shinto (fusion of Shinto with Chinese elements, esp. neo-Confucianism); Shidemasu Shinto
+木	もく		0	0	Thursday|wood (first of the five elements)
+真人	まひと;まうと;もうと		0	0	you
+文徳実録	もんとくじつろく		0	0	Montoku Jitsuroku (fifth of the six classical Japanese history texts)
+模型化	もけいか		0	0	modelling; modeling
+脂鰭;脂びれ	あぶらびれ		0	0	adipose fin
+如何あっても	どうあっても		0	1	whatever the case; under any circumstances
+妄想癖	もうそうへき		0	0	day-dreamer; fantasist
+門下省	もんかしょう		0	0	Chancellery (Tang-dynasty China)
+持ち馬	もちうま		0	0	horses owned; horse owned
+儲け話;もうけ話	もうけばなし		0	0	(talk of a) moneymaking scheme; moneymaking idea; get-rich-quick proposal
+毛包虫症	もうほうちゅうしょう		0	0	demodectic mange
+毛嚢	もうのう		0	0	hair follicle
+毛包	もうほう		0	0	hair follicle
+垂れ込める;垂れこめる;たれ込める;垂れ籠める;垂れ篭める	たれこめる	1	0	0	to hang low over (e.g. clouds)
+問題集	もんだいしゅう		0	0	question collection; problem collection; problem set; workbook
+垂れ込む;たれ込む	たれこむ	5	0	0	to tip off (e.g. the police); to inform (on); to squeal; to rat
+木綿綿	もめんわた		0	0	cotton batting; cotton wadding; cotton padding
+文字間	もじかん		0	0	letter spacing; tracking
+如何による	いかんによる	5	0	1	depending on the ...; to depend on the ...
+黐の木;もちの木	もちのき;モチノキ		0	1	Nepal holly (Ilex integra)
+毛顎動物	もうがくどうぶつ		0	0	chaetognath (any worm of phylum Chaetognatha)
+如意輪観音	にょいりんかんのん		0	0	Cintamani-cakra (manifestation of Avalokitesvara)
+文殊菩薩	もんじゅぼさつ		0	0	Manjusri (Bodhisattva); Monju; Monjushuri; Wenshu
+どうかと言うと;如何かと言うと	どうかというと		0	0	if you ask me ...; as for ...
+持ちネタ	もちネタ		0	0	trademark gag; trademark routine
+貰い乳	もらいぢち;もらいちち;もらいぢ		0	0	having one's baby nursed by another woman; wet-nursing; breast milk received from another woman
+もう一人;もう１人	もうひとり		0	0	another (person); the other person; one more (person)
+文句なく	もんくなく		0	0	undisputedly; perfectly
+物置小屋;物置き小屋	ものおきごや		0	0	storage shed
+諸手を挙げて;諸手をあげて;もろ手を挙げて;もろ手をあげて	もろてをあげて		0	0	wholeheartedly (approve, agree, etc.); unconditionally; completely
+	モニュメンタル		0	0	monumental
+裳階;裳層	もこし;しょうかい		0	0	pent roof (below the true roof of a pagoda, etc.)
+如何した	どうした		0	1	somehow; how; in what way; why
+物の	ものの		0	0	only ...; no more than ...; a matter of
+毛髪移植	もうはついしょく		0	0	hair transplant
+	モールスキン		0	0	moleskin
+欒樹;木槵子	もくげんじ;モクゲンジ		0	1	goldenrain tree (Koelreuteria paniculata)
+模様莧	もようびゆ;モヨウビユ		0	1	calico plant (Alternanthera ficoidea)
+	モブ;モッブ		0	0	mob; crowd of people|background character (in a manga, anime, etc.); mob (in a video game); non-playable character
+	モノリシック		0	0	monolithic
+ものは言いよう;物は言いよう;物は言い様;物はいいよう	ものはいいよう		0	0	smooth words make smooth ways; it's not what you say, it's how you say it
+脂肪滴	しぼうてき		0	0	lipid droplet
+モーションＪＰＥＧ	モーションジェーペッグ		0	0	motion JPEG
+	モーションキャプチャー;モーションキャプチャ;モーション・キャプチャー;モーション・キャプチャ		0	0	motion capture
+	モーションブラー;モーション・ブラー		0	0	motion blur
+モーション広告	モーションこうこく		0	0	motion advertisement
+	モードインジケータ;モード・インジケータ		0	0	mode indicator
+モード方式	モードほうしき		0	0	modal
+	モービルコンピューティング;モービル・コンピューティング		0	0	mobile computing
+	モーフィング		0	0	morphing
+	モーラップ		0	0	MOLAP
+	モザイクビュー;モザイク・ビュー		0	0	Mosaic View
+モジュール化	モジュールか		0	0	modularization
+モジュール手続	モジュールてつづき		0	0	module procedure
+モジュール性	モジュールせい		0	0	modularity
+モジュール副プログラム	モジュールふくプログラム		0	0	module subprogram
+	モジュラコンパイル;モジュラ・コンパイル		0	0	modular compilation
+	モジュラジャック;モジュラージャック;モジュラ・ジャック;モジュラー・ジャック		0	0	modular jack
+	モジュラプログラミング;モジュラ・プログラミング		0	0	modular programming
+モジュロＮ計数器	モジュロエンけいすうき		0	0	modulo-n counter
+モジュロＮ検査	モジュロエンけんさ		0	0	modulo N check; residue check
+	モダリティ;モダリティー		0	0	modality
+	モデムカード;モデム・カード		0	0	modem card
+モデリング座標系	モデリングざひょうけい		0	0	modelling coordinates
+モデリング変換	モデリングへんかん		0	0	modelling transformation
+	モデルサイト;モデル・サイト		0	0	model site
+モデル化	モデルか		0	0	modelling (e.g. a system, etc.)
+モデル群	モデルぐん		0	0	model group
+	モデレート		0	0	moderate
+	モニタのエナジーセーブ		0	0	display energy saver
+	モニタのエナジーセーブレベル		0	0	display energy saver level
+	モノクロディスプレイ;モノクロ・ディスプレイ		0	0	monochrome display
+	モノクロモニタ;モノクロ・モニタ		0	0	monochrome monitor
+	モノスペースフォント;モノ・スペース・フォント		0	0	monospace font
+モノリシックＩＣ	モノリシックアイシー		0	0	monolithic IC; monolithic integrated circuit
+	モノリシックドライバ;モノリシック・ドライバ		0	0	monolithic driver
+	モバイルギア;モバイル・ギア		0	0	Mobile Gear
+	モバイルコンピューティング;モバイル・コンピューティング		0	0	mobile computing
+モバイル電話	モバイルでんわ		0	0	mobile telephone
+	モペラ		0	0	mopera
+	モンデックス		0	0	Mondex
+概念スキーマ	がいねんスキーマ		0	0	conceptual scheme
+概念記号	がいねんきごう		0	0	concept symbol
+概念文書	がいねんぶんしょ		0	0	conceptual-document
+市内局番	しないきょくばん		0	0	local telephone exchange number; local exchange prefix
+市販のソフト	しはんのソフト		0	0	commercial software
+市販ソフト	しはんソフト		0	0	commercial software
+垂直パリティ	すいちょくパリティ		0	0	lateral parity
+垂直パリティチェック	すいちょくパリティチェック		0	0	VRC; Vertical Redundancy Check
+垂直磁気記録	すいちょくじききろく		0	0	perpendicular magnetic recording; vertical magnetic recording
+垂直冗長検査	すいちょくじょうちょうけんさ		0	0	Vertical Redundancy Check; VRC
+垂直走査周波数	すいちょくそうさしゅうはすう		0	0	vertical scan frequency
+垂直同期信号	すいちょくどうきしんごう		0	0	vertical synchronizing signal; VSYNC
+垂直方向書式送り	すいちょくほうこうしょしきおくり		0	0	vertical tabulation; VT
+専門シソーラス	せんもんシソーラス		0	0	specialized thesaurus
+専門家システム	せんもんかシステム		0	0	expert system
+専門辞書	せんもんじしょ		0	0	specified dictionary
+専門図書館	せんもんとしょかん		0	0	special library
+専門分類体系	せんもんぶんるいたいけい		0	0	specialized classification system
+専門用語集	せんもんようごしゅう		0	0	technical glossary; terminology
+専用キー	せんようキー		0	0	dedicated key
+専用レジスタ	せんようレジスタ		0	0	special-purpose register
+頂点シェーダ	ちょうてんシェーダ		0	0	vertex shader
+頂点データ	ちょうてんデータ		0	0	vertex data
+頂点色	ちょうてんしょく		0	0	vertex colour
+頂点法線	ちょうてんほうせん		0	0	vertex normal
+文字の高さ	もじのたかさ		0	0	height of character
+文字の大きさ	もじのおおきさ		0	0	graphic size
+文字の大小順序	もじのだいしょうじゅんじょ		0	0	collating sequence
+文字の幅	もじのはば		0	0	width of character
+文字クラス	もじクラス		0	0	character class
+文字セット	もじセット		0	0	character set
+文字テキスト	もじテキスト		0	0	character text
+文字データ	もじデータ		0	0	character data
+文字データ実体	もじデータじったい		0	0	character data entity
+文字ピッチ	もじピッチ		0	0	character pitch
+文字レパートリ	もじレパートリ		0	0	character repertoire
+文字位置	もじいち		0	0	character position
+文字回転	もじかいてん		0	0	character rotation
+文字回転角	もじかいてんかく		0	0	character orientation
+文字間隔	もじかんかく		0	0	character spacing
+文字基準線	もじきじゅんせん		0	0	character base line
+文字基準方向	もじきじゅんほうこう		0	0	character base vector
+文字記憶単位	もじきおくたんい		0	0	character storage unit
+文字境界	もじきょうかい		0	0	character boundary
+文字型特殊ファイル	もじがたとくしゅファイル		0	0	character special file
+文字項目	もじこうもく		0	0	nonnumeric item
+文字高さ	もじたかさ		0	0	character height
+文字参照	もじさんしょう		0	0	character reference
+文字実体集合	もじじったいしゅうごう		0	0	character entity set
+文字種別	もじしゅべつ		0	0	character class
+文字修飾	もじしゅうしょく		0	0	character decoration
+文字集合	もじしゅうごう		0	0	character set
+文字順列	もじじゅんれつ		0	0	character sequence
+文字食込み	もじくいこみ		0	0	pairwise kerning
+文字進行方向	もじしんこうほうこう		0	0	character path
+文字数／インチ	もじすうインチ		0	0	characters per inch; CPI
+文字操作	もじそうさ		0	0	character manipulation
+文字像	もじぞう		0	0	character image
+文字定数	もじていすう		0	0	nonnumeric literal
+文字認識	もじにんしき		0	0	character recognition
+文字発生器	もじはっせいき		0	0	character generator
+文字番号	もじばんごう		0	0	character number
+文字表示装置	もじひょうじそうち		0	0	character display (device); character-imaging device
+文字符号データ要素	もじふごうデータようそ		0	0	character-coded-data-element; CC data element
+文字幅	もじはば		0	0	character width
+文字幅拡大率	もじはばかくだいりつ		0	0	character expansion factor
+文字落ち	もじおち		0	0	missing character
+文字立ち上がり方向	もじたちあがりほうこう		0	0	character up vector
+文字列の長さ	もじれつのながさ		0	0	length of a character string
+文字列型	もじれつがた		0	0	character string type
+文字列束表	もじれつたばひょう		0	0	text bundle table
+文字列入力装置	もじれつにゅうりょくそうち		0	0	string device
+文字枠	もじわく		0	0	character body
+文書館	もんじょかん		0	0	archive; archives
+文書館学	もんじょかんがく		0	0	archive science
+網エレメント	もうエレメント		0	0	network element
+網リソース	もうリソース		0	0	network resource; network resources
+網安定性	もうあんていせい		0	0	network stability
+網管理	もうかんり		0	0	network management
+網効率	もうこうりつ		0	0	network efficiency
+網識別子	もうしきべつし		0	0	network identifier
+網制御装置	もうせいぎょそうち		0	0	NCU; Network Control Unit
+黙示属性	もくしぞくせい		0	0	impliable attribute
+目的プログラム	もくてきプログラム		0	0	object program
+目的モジュール	もくてきモジュール		0	0	object module
+目的言語	もくてきげんご		0	0	object language
+目的要素	もくてきようそ		0	0	target element
+目標シソーラス	もくひょうシソーラス		0	0	target thesaurus
+目標デスクリプタ	もくひょうデスクリプタ		0	0	target descriptor
+目標プログラム	もくひょうプログラム		0	0	target program
+戻り値	もどりち		0	0	return value; returned value
+問題記述	もんだいきじゅつ		0	0	problem definition; problem description
+問題向き言語	もんだいむきげんご		0	0	problem-oriented language
+問題定義	もんだいていぎ		0	0	problem definition; problem description
+漏れ電流	もれでんりゅう		0	0	leakage current
+垂直離着陸	すいちょくりちゃくりく		0	0	vertical take off and landing; VTOL
+	モデルルーム;モデル・ルーム		0	0	showroom; model home
+木簡	もっかん;もくかん		0	0	narrow, long, and thin pieces of wood strung together that were used to write on in ancient times
+元社長	もとしゃちょう		0	0	former president of a company
+蜂蜜酒;はちみつ酒	はちみつしゅ		0	0	mead; honey wine; ambrosia; nectar of the gods
+訂する	ていする	s	0	0	to correct
+	もちのろん		0	0	of course; certainly; naturally
+紅葉葵	もみじあおい;モミジアオイ		0	1	scarlet rosemallow (Hibiscus coccineus)
+忘己利他	もうこりた		0	0	selflessness; selfless devotion to the service of others
+裳着	もぎ		0	0	Heian period coming-of-age ceremony for girls
+木工芸	もっこうげい		0	0	woodworking
+猛煙	もうえん		0	0	heavy smoke; thick smoke
+門戸を開く	もんこをひらく	5	0	0	to open the door (to the world, women, etc.)
+	もちもち		0	0	springy (texture); doughy; elastic
+元交際相手	もとこうさいあいて		0	0	former boyfriend; former girlfriend
+模擬裁判	もぎさいばん		0	0	moot court; mock trial
+市立図書館	しりつとしょかん		0	0	city library; municipal library; public library
+餅いなり	もちいなり		0	0	sticky rice wrapped in deep-fried tofu
+没す	もっす	5	0	0	to pass away; to die|to disappear; to vanish|to confiscate
+目す	もくす	5	0	0	to regard (as); to recognize (as); to see as; to consider|to pay attention to; to watch
+模す;摸す	もす	5	0	0	to imitate; to copy; to mock; to replace|to trace; to forge
+如露亦如電	にょろやくにょでん		0	0	like dew or lightning, gone in a flash
+模範演技	もはんえんぎ		0	0	model demonstration; model performance; exhibition
+目撃情報	もくげきじょうほう		0	0	eyewitness report; eyewitness information
+	もしあれば		0	0	if any; if it exists
+垂領	ひたたれ		0	0	typical dress of the military class, usually worn together with a hakama
+紅	もみ		0	0	red silk lining
+盲亀浮木	もうきふぼく		0	0	unlikely event; rare occurrence
+盲亀の浮木	もうきのふぼく		0	0	unlikely event; rare occurrence
+求めよさらば与えられん;求めよ然らば与えられん	もとめよさらばあたえられん		0	0	ask, and it shall be given you
+ものは考えよう;物は考えよう;物は考え様	ものはかんがえよう		0	0	things depend on how you look at them
+物は使いよう;ものは使いよう;物は使い様	ものはつかいよう		0	0	things depend on how you use them; all things have their uses when they are used in the right way
+物は試し	ものはためし		0	0	the proof of the pudding is in the eating; the proof is in the pudding; don't knock it till you've tried it
+ものは相談;物は相談	ものはそうだん		0	0	a wise man is he who listens to counsel; a worry shared is a worry halved|I've got something to ask you
+物も言い様;物も言いよう;ものも言いよう	ものもいいよう		0	0	be careful what you say; consider your words
+物も言い様で角が立つ;物も言いようで角が立つ	ものもいいようでかどがたつ		0	0	harsh words make the going rough; consider your words; people may be offended (or not) by the way you speak
+物言えば唇寒し秋の風	ものいえばくちびるさむしあきのかぜ		0	0	silence is golden
+餅は餅屋;もちはもち屋	もちはもちや		0	0	every man knows his own business best; one should go to specialists for the best results; for rice cakes, (go to) the rice cake shop
+木婚式	もっこんしき		0	0	wooden wedding (anniversary)
+下げ;提げ;垂げ	さげ		0	0	lowering; sinking; bringing down; letting down|depreciation; price fall|punch line (of a rakugo story)
+目的のためには手段を選ばない	もくてきのためにはしゅだんをえらばない		0	0	to be willing to do anything (any trick) to achieve one's end
+もっともらしい顔;尤もらしい顔	もっともらしいかお		0	0	dignified expression; solemn expression; serious expression
+垂れ込め	たれこめ		0	0	hanging down
+脂肪族化合物	しぼうぞくかごうぶつ		0	0	aliphatic compound
+脂環式化合物	しかんしきかごうぶつ		0	0	alicyclic compound
+脂太り;脂肥り	あぶらぶとり		0	0	being fat; fat person
+問題化	もんだいか		0	0	make an issue or problem of something; something becoming a problem or issue
+	モバイルフォン;モバイル・フォン		0	0	mobile phone
+木犀草	もくせいそう;モクセイソウ		0	0	mignonette (Reseda odorata)
+専管租界	せんかんそかい		0	0	concession held by a single nation (in China)
+網	もう		0	0	network
+垂んとする	なんなんとする	s	0	1	to close in on (30 years of age, etc.); to approach; to get close to
+モグラ叩き	モグラたたき		0	0	whack-a-mole (game)
+物洗貝	ものあらがい;モノアラガイ		0	1	Japanese big-ear radix (pond snail, Radix auricularia japonica)
+脂肪細胞	しぼうさいぼう		0	0	adipocyte
+脂肪組織	しぼうそしき		0	0	adipose tissue
+もみ皮;もみ革;揉み皮;揉み革	もみかわ		0	0	buff; chamois
+網羅的	もうらてき		0	0	comprehensive; exhaustive; cyclopedic; encompassing
+	モッツァレラ;モッツァレッラ;モザレラ		0	0	mozzarella (cheese)
+脂腺	しせん		0	0	sebaceous gland
+蜂窩;蜂か	ほうか		0	0	beehive; hive; honeycomb
+蛭木;漂木;紅樹	ひるぎ;ヒルギ		0	1	mangrove (of family Rhizophoraceae)
+	モンスターペアレント;モンスター・ペアレント		0	0	over-demanding parent; parent who makes selfish and unreasonable demands on behalf of their child
+毛胞	もうほう		0	0	trichocyst
+紅葉苺	もみじいちご;モミジイチゴ		0	1	Rubus palmatus var. coptophyllus (specific variety of raspberry)
+謂れ無い;謂れない	いわれない	i	0	1	unjustified; unwarranted; unfounded; baseless
+如何かこうか	どうかこうか		0	1	somehow or other
+捥る	もぎる	5	0	1	to pluck (e.g. a fruit, a leaf); to pick; to tear off (e.g. a ticket stub, a branch from a tree)
+	もさっと		0	0	absentmindedly; vacantly; dully|to be unattractive; to be unsophisticated; to be unrefined; to be uncouth
+	もそっと		0	0	a little more
+	もっそり		0	0	slowly|unrefined
+	モラルジレンマ;モラル・ジレンマ		0	0	moral dilemma
+孟宗の節	もうそうのふし		0	0	root of a moso bamboo
+孟宗竹	もうそうちく;もうそうだけ;モウソウチク;モウソウダケ		0	1	moso bamboo (Phyllostachys pubescens); tall bamboo cultivated for its edible shoots
+	モラルハラスメント		0	0	moral harassment; workplace mobbing; workplace bullying; psychological harassment at the workplace
+物心が付く;物心がつく	ものごころがつく	5	0	0	to become old enough to understand what's going on around oneself (of a child, etc.); to reach the age of discretion
+もみ手で頼む;揉み手で頼む	もみででたのむ	5	0	0	to supplicate; to implore humbly
+脂油	しゆ		0	0	fatty oil
+揉みほぐす;揉み解す;揉解す	もみほぐす	5	0	0	to massage
+	もっさり		0	0	slow; sluggish; dim-witted|bushy (hair); thick|unfashionable; lacking style
+匂菫	においすみれ;ニオイスミレ		0	1	sweet violet (Viola odorata)
+	モビング		0	0	mobbing
+モデル生物	モデルせいぶつ		0	0	model organism
+	モデュラー		0	0	modular
+	モールディング		0	0	molding
+	モレキュラーシーブ;モレキュラー・シーブ		0	0	molecular sieve
+	モノカルチャー;モノカルチュア		0	0	monoculture
+	モーニングショー;モーニング・ショー		0	0	morning show
+	モーションピクチャー;モーションピクチュア;モーション・ピクチャー;モーション・ピクチュア		0	0	motion picture
+	モーブ		0	0	mauve
+	モー		0	0	mho (unit of conductance)
+	モブシーン;モッブシーン;モブ・シーン;モッブ・シーン		0	0	crowd scene
+	モカシン		0	0	moccasin
+	モカ		0	0	mocha
+	モデルカー;モデル・カー		0	0	model car
+	モデルスクール;モデル・スクール		0	0	model school
+	モデレーター		0	0	moderator
+	モヘアプラッシュ;モヘア・プラッシュ		0	0	mohair plush
+	モルダー		0	0	molder
+	モノコード		0	0	monochord
+	モノクル		0	0	monocle
+	モノコックボディー;モノコック・ボディー		0	0	monocoque body
+	モノドラマ		0	0	monodrama
+	モノディー;モノディ		0	0	monody
+	モノカイン		0	0	monokine
+	モノフォニー		0	0	monophony
+	モノスキー		0	0	monoski
+	モノトナス		0	0	monotonous
+	モレーン		0	0	moraine
+	モーゲージローン;モーゲージ・ローン		0	0	mortgage loan
+	モザイクタイル;モザイク・タイル		0	0	mosaic tile
+	モテット		0	0	motet
+	モーターバイシクル;モーター・バイシクル		0	0	motor bicycle
+	モータードライブ;モーター・ドライブ		0	0	motor drive
+	モーターグライダー;モーター・グライダー		0	0	motor glider
+	モーア		0	0	mower
+	モーメントマグニチュード;モーメント・マグニチュード		0	0	moment magnitude
+	モジュラーコーディネーション;モデュラーコーディネーション;モジュラー・コーディネーション;モデュラー・コーディネーション		0	0	modular coordination
+紋殻皮剥;紋殻皮剝	もんがらかわはぎ;モンガラカワハギ		0	1	clown triggerfish (Balistoides conspicillum)
+木生シダ;木生羊歯	もくせいシダ=木生シダ;もくせいしだ=木生羊歯		0	0	tree fern
+	モーターグレーダー;モーター・グレーダー		0	0	motor grader
+	モッズ		0	0	mods (trendy young people in early '60s Britain)
+モニリア症	モニリアしょう		0	0	moniliasis
+	モネルメタル;モネル・メタル		0	0	Monel metal
+	モネル		0	0	Monel
+	モノアミン		0	0	monoamine; monamine
+モロッコ事件	モロッコじけん		0	0	Moroccan Crisis (1905, 1911)
+	モンゴリアン		0	0	Mongolian (person)|Mongoloid
+揉み立てる	もみたてる	1	0	0	to press; to urge; to rush
+	モルデント		0	0	mordent
+漏れ落ちる	もれおちる	1	0	0	to leak down|to be omitted; to be missing
+持たざる	もたざる		0	0	have-not
+持てる者と持たざる者;持てるものと持たざるもの	もてるものともたざるもの		0	0	haves and have-nots
+砂湯	すなゆ		0	0	sand bath
+用うる	もちうる	5	0	0	to use; to make use of; to utilize
+木化石	もくかせき		0	0	fossil wood
+貰い受ける;もらい受ける	もらいうける	1	0	0	to get; to be given
+目的因	もくてきいん		0	0	final cause
+黙する	もくする	s	0	0	to stop talking; to be silent
+木目塗;木目塗り	もくめぬり		0	0	graining (lacquering technique)
+木化	もっか;もくか		0	0	lignification
+木質化	もくしつか		0	0	lignification
+網様体	もうようたい		0	0	reticular formation
+網膜炎	もうまくえん		0	0	retinitis
+網翅目	もうしもく		0	0	Dictyoptera (order of insects comprising the cockroaches and the mantids)
+毛細管現象	もうさいかんげんしょう		0	0	capillary phenomenon
+茂り;繁り	しげり		0	0	growing thick
+模式図	もしきず		0	0	schematic diagram
+没食子酸	もっしょくしさん		0	0	gallic acid
+没義道;無義道	もぎどう;ぼつぎどう=没義道		0	0	brutality; inhumanity
+物自体	ものじたい		0	0	Ding an sich; thing in itself
+ものの見事に;物の見事に	もののみごとに		0	0	splendidly; brilliantly
+モンク海豹	モンクあざらし;モンクアザラシ		0	1	monk seal (Monachus spp.)
+謂れ因縁	いわれいんねん		0	0	origin; history
+脂肪腫	しぼうしゅ		0	0	lipoma; adipose tumor
+	もどかしげに		0	0	fretfully; impatiently
+垂直圏	すいちょくけん		0	0	vertical circle
+漏れ出す	もれだす	5	0	0	to leak out
+如実に物語る	にょじつにものがたる	5	0	0	to give a true account; to give a graphic account
+毛瓜	もううり;まうり;もううい;モーウイ		0	0	Okinawan yellow cucumber
+赤瓜	あかもううい;あかもううり;あかうり;もううい		0	0	Okinawan yellow cucumber
+ＭＯＤチップ	モッドチップ		0	0	mod chip
+桃尻	ももじり		0	0	somebody who is bad at horse-riding|a fidgety, restless person
+	もがな		0	0	particle used to indicate the speaker's hope, desire, wish, etc. (e.g. "it would be nice if ...", "I wish there were ...", etc.)
+毛嚢炎	もうのうえん		0	0	folliculitis
+モップ掛け	モップがけ;モップかけ		0	1	(doing the) mopping
+者ども;者共	ものども		0	0	you|people
+元ネタ;元ねた	もとネタ=元ネタ;もとねた=元ねた		0	0	original (that was parodied or acted as an inspiration for something else, etc.); source
+求むる	もとむる	5	0	0	to want; to seek; to request
+	モンツキアカヒメジ		0	0	yellowstripe goatfish (Mulloidichthys flavolineatus)
+基いて	もとづいて		0	0	based on; grounded on
+謂れのない	いわれのない	i	0	0	unjustified; unwarranted; unfounded; baseless
+専門課程	せんもんかてい		0	0	specialist training; upper-level course
+	モラハラ		0	0	moral harassment; workplace mobbing; workplace bullying; psychological harassment at the workplace
+紅葉笠;紅葉傘	もみじがさ;モミジガサ		0	0	Asteraceae flowering plant (Parasenecio delphiniifolius)
+	モーゲージファンド;モーゲッジファンド;モーゲージ・ファンド;モーゲッジ・ファンド		0	0	mortgage fund
+	モンツキハギ		0	0	orangespot surgeonfish (Acanthurus olivaceus, species of tang found from the eastern Indian Ocean to the Pacific); orangeband surgeonfish
+用いて表す;用いて表わす	もちいてあらわす	5	0	0	to express ... in terms of ...
+酛	もと		0	0	yeast starter; yeast mash
+	モンキキンチャクフグ		0	0	lantern toby (Canthigaster epilampra)
+	モーリシアングレゴリー		0	0	ebony gregory (Stegastes limbatus)
+	モンスズメダイ		0	0	paletail chromis (Chromis xanthura)
+	モンツキベラ		0	0	Diana's hogfish (Bodianus diana); Bodianus dictynna (separate species from B. diana since 2006)
+モンツキテンジクザメ属	モンツキテンジクザメぞく		0	0	Hemiscyllium (genus of longtail carpet sharks in the family Hemiscylliidae with short snouts, nostrils at the tip, and elevated eyes and supraorbital ridges)
+	モンツキテンジクザメ		0	0	speckled carpetshark (Hemiscyllium trispeculare, species from northern Australia)
+	ニシネズミザメ;ニシモウカサメ;モウカザメ		0	0	porbeagle (Lamna nasus, species of mackerel shark)
+	スムーズハウンド;モトホシザメ;スムーズ・ハウンド		0	0	smooth-hound (Mustelus mustelus, houndshark found in the Eastern Atlantic and Mediterranean)
+問題にならない	もんだいにならない	i	0	0	unthinkable; count for nothing; not matter; out of the question
+	モアイテングハギ		0	0	horseface unicornfish (Naso fageni, species of Indo-West Pacific tang)
+砂漠化	さばくか		0	0	desertification
+	もうちょっとしたら		0	0	in a little while; in a bit
+モザンビーク共和国	モザンビークきょうわこく		0	0	Republic of Mozambique
+	モンロビアンドクターフィッシュ		0	0	Monrovia doctorfish (Acanthurus monroviae, species of Eastern Atlantic tang found from southern Morocco to Angola)
+袂を連ねる	たもとをつらねる	1	0	0	to do in unison; to do en masse
+袂を絞る	たもとをしぼる	5	0	0	to shed many tears; to weep; to wring dry one's sleeve (which has been soaked by tears)
+杢糸	もくし		0	0	grandrelle yarn; mouline yarn; mottled yarn; mock twist yarn
+杢調	もくちょう		0	0	mottled (cloth color); speckled; grainy
+市区改正	しくかいせい		0	0	shiku-kaisei city planning; city renewal that occurred in the Taisho and Meiji eras
+物新しい	ものあたらしい	i	0	0	feeling vaguely new
+弄び物;もてあそび物;弄物	もてあそびもの		0	0	plaything; toy
+木版刷り;木版摺	もくはんずり		0	0	block printing
+物哀れ	ものあわれ		0	0	somewhat pitiful
+市区町村名	しくちょうそんめい		0	0	name of a city, ward, town or village
+モザイク状	モザイクじょう		0	0	tessellated; tessellar; mosaic
+木工師	もっこうし		0	0	woodworker; carpenter
+匂やか	におやか		0	0	sweet-scented|lustrous, shiny and beautiful
+匂いやか	においやか		0	0	sweet-scented|lustrous, shiny and beautiful
+脂溶性ビタミン	しようせいビタミン		0	0	fat-soluble vitamin
+脂溶性	しようせい		0	0	fat-solubility; lipid solubility; liposolubility
+響銅;胡銅器;砂張;佐波理	さはり		0	0	copper alloy with traces of silver, lead, or tin
+門内	もんない		0	0	inside the gates
+亡者船	もうじゃぶね		0	0	ship of the dead which appears if you go fishing the night of the Bon festival
+紋雀蜂	もんすずめばち;モンスズメバチ		0	1	European hornet (Vespa crabro)
+市に虎あり	いちにとらあり		0	0	people will believe something false if many agree that it is true (an example of argumentum ad populum); there's a tiger in the market
+毛斯綸	モスリン		0	1	mousseline de laine; light woollen fabric; muslin de laine; delaine
+木栓	もくせん		0	0	wooden plug; cork; tampion
+市章	ししょう		0	0	city symbol; city emblem
+専らにする	もっぱらにする	s	0	1	devote oneself to|to do as one pleases; to act selfishly
+藻場	もば		0	0	seaweed bed; seaweed forest
+門前市をなす;門前市を成す;門前市を為す	もんぜんいちをなす	5	0	0	to have many visitors (of a home); to be prosperous (of a shop)
+網膜照合	もうまくしょうごう		0	0	retina verification; retinal scan
+網膜スキャン	もうまくスキャン		0	0	retinal scan
+萌葱;萌黄;萠黄	もえぎ;もよぎ		0	0	light yellowish green; color of a freshly sprouted onion
+物慣れる;物馴れる;もの慣れる;もの馴れる;物なれる	ものなれる	1	0	0	to add to one's experience; to become skillful
+餅菓子	もちがし		0	0	bean-jam cake
+模倣犯	もほうはん		0	0	copycat criminal; copycat crime
+模造真珠;摸造真珠	もぞうしんじゅ		0	0	imitation pearl; fake pearl
+餅代	もちだい		0	0	money to see one over the New Year period
+萌やす;糵す	もやす	5	0	0	to sprout
+	もち		0	0	of course; for sure; definitely
+	もて		0	0	emphatic prefix
+醂す;淡す	さわす=醂す;あわす	5	0	0	to remove the astringent taste from persimmons|to soak in water; to steep in water|to matte (with black lacquer)
+漂わす	ただよわす	5	0	0	to set adrift; to let loose; to cut loose
+蕊;蘂;蕋	ずい;しべ		0	0	pistil (of a flower)|stamen
+モノライン保険会社	モノラインほけんがいしゃ		0	0	monoline insurance company; monoline insurer
+モンゴル帝国	モンゴルていこく		0	0	Mongol Empire
+垂直分布	すいちょくぶんぷ		0	0	perpendicular distribution; vertical distribution
+垂乳根;足乳根	たらちね		0	0	mother; father; parent
+文部科学相	もんぶかがくしょう		0	0	Minister of Education, Culture, Sports, Science and Technology
+目標達成	もくひょうたっせい		0	0	achievement of one's goal; goal achievement
+如;若	ごと=如;こと=如;もころ		0	0	like; similar to; same as
+垂纓;垂れ纓	すいえい=垂纓;たれえい		0	0	hanging tail (of a traditional Japanese hat); drooping tail
+砂路;砂子路	いさごじ		0	0	sand path; sand road
+母屋桁	もやげた		0	0	purlin (structural beam in a roof); purline
+母屋;身屋;身舎	もや;むや=母屋,身屋		0	0	purlin (structural beam in a roof); purline|main building (of a manor)|central room (in traditional palatial-style architecture)
+門廊	もんろう		0	0	corridor connecting an annex to a pond-side building (in traditional palatial-style architecture)
+専売制	せんばいせい		0	0	monopoly system; government monopoly
+紅葉袋;もみじ袋	もみじぶくろ		0	0	rice-bran bag (used for scrubbing the skin when bathing)
+文部省美術展覧会	もんぶしょうびじゅつてんらんかい		0	0	Bunten exhibition; annual art exhibition sponsored by the Ministry of Education (antecedent of the Nitten exhibition)
+物憂げ;もの憂げ;物うげ;懶げ	ものうげ		0	0	languorous; weary; listless|somber; sombre; gloomy; despondent
+もの臭い;物臭い;懶い	ものぐさい	i	0	0	troublesome; bothersome; burdensome
+木工品	もっこうひん		0	0	woodwork
+専修科	せんしゅうか		0	0	special course
+専修科目	せんしゅうかもく		0	0	one's special subject; specialized subject; major
+目撃談	もくげきだん		0	0	first-hand account
+紅葉月	もみじづき		0	0	ninth lunar month
+木橋	もっきょう;もくきょう;きばし		0	0	wooden bridge
+もつれ合う;縺れ合う	もつれあう	5	0	0	to get entangled (with each other)|to get muddled together
+砂紙	すながみ		0	0	sandpaper
+砂上の楼閣	さじょうのろうかく		0	0	house built on sand; house of cards
+持ち運び;持運び	もちはこび		0	0	carrying
+	モンスターペアレンツ;モンスター・ペアレンツ		0	0	over-demanding parents; parents who makes selfish and unreasonable demands on behalf of their child
+模造刀	もぞうとう		0	0	metal fake sword (esp. one that greatly resembles a real sword)
+模擬刀	もぎとう		0	0	practice sword; fake sword
+物日	ものび		0	0	holiday
+垂り尾;しだり尾	しだりお		0	0	drooping tail
+	モイライ		0	0	Moirai; the Fates
+紅葉貝	もみじがい;モミジガイ		0	1	Astropecten scoparius (species of starfish)
+砂吹き	すなふき		0	0	sand-blasting; sandblast
+砂ずり;砂摺り;砂摩り	すなずり		0	0	chicken gizzard|fat underbelly of a fish|sand polishing|sand finish (e.g. finishing a wall with sand mortar)
+没薬	もつやく		0	0	myrrh
+	もし		0	0	excuse me! (when calling out to someone)
+砂糖蜀黍	さとうもろこし;サトウモロコシ		0	1	sweet sorghum (Sorghum bicolor var. saccharatum)
+専門委員会	せんもんいいんかい		0	0	advisory committee; committee of experts; advisory panel
+元を辿る;元をたどる	もとをたどる	5	0	0	to trace back to (the origins of something)
+枝垂れ;枝垂;垂れ	しだれ		0	0	weeping form (e.g. tree)
+枝垂れる;垂れる	しだれる	1	0	0	to droop; to hang down; to weep
+枝垂れ桃;垂れ桃	しだれもも;シダレモモ		0	0	weeping peach (Prunus persica var. pendula)
+枝垂れ梅;垂れ梅	しだれうめ;ヒダレウメ		0	0	weeping plum (Prunus mume f. pendula); weeping Japanese apricot
+枝垂れ彼岸;垂れ彼岸	しだれひがん		0	0	weeping cherry
+莫臥児;莫臥爾	もうる;モール		0	1	lace; lacing braid|chenille yarn|tinsel|pipe cleaner; fibre, paper, etc. twisted between a pair of wires
+黐躑躅;餅躑躅	もちつつじ;モチツツジ		0	1	Rhododendron macrosepalum
+模写説	もしゃせつ		0	0	copy theory
+	モデレーション		0	0	moderation
+	もういっちょ		0	0	once more; again
+	モバイルゲーム;モバイル・ゲーム		0	0	mobile game
+憂わしい	うれわしい	i	0	0	wretched; sad
+頂点捕食者	ちょうてんほしょくしゃ		0	0	apex predator
+市民活動	しみんかつどう		0	0	civic activity; activities initiated by the citizens themselves
+もろ肌を脱ぐ;諸肌を脱ぐ	もろはだをぬぐ	5	0	0	to strip to one's waist|to go at with might and main
+もろ肌脱ぎ;諸肌脱ぎ	もろはだぬぎ		0	0	stripping to one's waist; being bare from the waist up
+木造建築	もくぞうけんちく		0	0	wooden building; wooden architecture
+孟母三遷の教え	もうぼさんせんのおしえ		0	0	the importance of creating an environment conducive to a child's learning
+漂石	ひょうせき		0	0	glacial erratic; erratic boulder; erratic block
+木工細工	もっこうざいく		0	0	woodwork; woodworking
+物憑き	ものつき		0	0	being possessed (by a spirit); possessed person|child or doll used as a vessel for a spirit invoked by a shaman or miko
+餅花	もちばな		0	0	New Year's decoration of willow, etc. branches with colored rice balls
+糯粟	もちあわ		0	0	glutinous millet (for making mochi and certain types of alcohol)
+土竜打ち;もぐら打ち	もぐらうち		0	0	driving away moles by hitting the ground with straw bundles prepared by children (esp. as an event on Koshougatsu)
+高ぶり;昂り	たかぶり		0	0	excitement; stimulation; agitation; arousal|pride; haughtiness; arrogance
+頂端細胞	ちょうたんさいぼう		0	0	apical cell
+頂端分裂組織	ちょうたんぶんれつそしき		0	0	apical meristem
+市場統合	しじょうとうごう		0	0	market integration; market consolidation
+盲目的に	もうもくてきに		0	0	blindly (trusting someone, etc.)
+門生	もんせい		0	0	pupil; student; follower
+モルヒネ中毒	モルヒネちゅうどく		0	0	morphinism; morphine addiction; morphine poisoning
+モノアミン酸化酵素阻害薬	モノアミンさんかこうそそがいやく		0	0	monoamine oxidase inhibitor; MAO inhibitor; MAOI
+モノアミン酸化酵素	モノアミンさんかこうそ		0	0	monoamine oxidase; MAO
+脂鰉	あぶらひがい;アブラヒガイ		0	1	Sarcocheilichthys biwaensis (species of cyprinid)
+脂底鯥;油底鯥	あぶらそこむつ;アブラソコムツ		0	1	escolar (Lepidocybium flavobrunneum); snake mackerel
+脂坊主;油坊主	あぶらぼうず;アブラボウズ		0	1	skilfish (Erilepis zonifer); skil
+問題用紙	もんだいようし		0	0	question sheet; question paper
+籾摺り;籾擦り;籾摺	もみすり;もみずり		0	0	hulling rice
+猛訓練	もうくんれん		0	0	hard training; intensive training
+股立;股立ち	ももだち		0	0	vents at the hips of a pair of hakama
+	モテる	1	0	0	to be popular (esp. with the opposite sex); to be well liked; to be pampered (spoiled, doted upon, etc.); to be welcomed
+森薊	もりあざみ;モリアザミ		0	0	Cirsium dipsacolepis (perennial plant of the thistle family)
+専売特許品	せんばいとっきょひん		0	0	patented article
+文部科学省検定済教科書;文部科学省検定済み教科書	もんぶかがくしょうけんていずみきょうかしょ		0	0	textbook approved by the Ministry of Education, Culture, Sports, Science and Technology; government-approved textbook
+市立病院	しりつびょういん		0	0	city hospital; municipal hospital
+猛反対	もうはんたい		0	0	strong opposition; vehement opposition
+持ち添える;持添える	もちそえる	1	0	0	to hold an additional item in one's hand|to use an additional hand to hold
+門中	もんちゅう		0	0	family clan based on the paternal line, sharing the same tomb and performing rituals together (Okinawa)
+猛反発	もうはんぱつ		0	0	furious opposition; strong opposition; vehement protest
+模様眺め	もようながめ		0	0	wait-and-see; sitting on the fence; waiting to see which way the wind blows
+さとうきび糖;サトウキビ糖;砂糖黍糖	さとうきびとう=さとうきび糖,砂糖黍糖;サトウキビとう=サトウキビ糖		0	0	cane sugar; sugar cane juice; sugar cane molasses
+文字入力	もじにゅうりょく		0	0	text entry; character entry
+垂らし;滴し;滴	たらし		0	0	dripping; drop
+踠き	もがき		0	1	struggle; writhing; wriggling; floundering
+もがき苦しむ;踠き苦しむ	もがきくるしむ	5	0	0	to writhe in agony
+持ち合い株;持合い株	もちあいかぶ		0	0	cross-held shares; cross-holdings
+目標設定	もくひょうせってい		0	0	goal setting
+油っぽい;脂っぽい	あぶらっぽい	i	0	0	greasy; fatty; oily
+	もく		0	0	cigarette; cig; smoke; fag
+もく拾い	もくひろい		0	0	gathering cigarette butts; person gathering cigarette butts
+木本植物	もくほんしょくぶつ		0	0	woody plant
+持ち票	もちひょう		0	0	vote-assignment; assigning votes (e.g. to UN member countries)
+概念実証	がいねんじっしょう		0	0	proof of concept
+如何にかかわらず	いかんにかかわらず		0	1	regardless of; irrespective of
+門をたたく;門を叩く	もんをたたく	5	0	0	to knock at the gate|to request an apprenticeship; to ask to be made a pupil
+糯黍;餅黍	もちきび;モチキビ		0	1	glutinous millet; sticky millet
+漂流記	ひょうりゅうき		0	0	castaway story (e.g. Robinson Crusoe); drifter's adventure tale
+市場経済化	しじょうけいざいか		0	0	moving to a market-oriented economy; market-oriented economic reform
+門戸を張る	もんこをはる	5	0	0	to keep a fine house; to put up a front; to make the front of the house nice (and be pretentious about it)
+	モダンホラー;モダン・ホラー		0	0	modern horror
+	モザンビークティラピア;モザンビークテラピア;モザンビーク・ティラピア;モザンビーク・テラピア		0	0	Mozambique tilapia (tilapiine cichlid fish native to southern Africa, Oreochromis mossambicus)
+本生り;本成り	もとなり		0	0	fruit grown near the root
+如何の斯うの	どうのこうの		0	1	this and that; one thing or another
+	モロバレ;もろばれ		0	0	obviously known; open secret; clear for all to see; being found out
+申し伝える;申伝える	もうしつたえる	1	0	0	to convey (a message, e.g. to one's superior); to communicate; to pass on; to pass along
+謂	いい		0	1	what was said; what it means; origin of a story (or tradition, etc.)
+	モノチス;モノティス		0	0	Monotis (genus of Late Triassic bivalve)
+	モルトリカー;モルト・リカー		0	0	malt liquor
+砂糖計	さとうけい		0	0	saccharimeter
+脂肪肉腫	しぼうにくしゅ		0	0	liposarcoma
+脂肪塞栓症	しぼうそくせんしょう		0	0	fat embolism
+脂漏	しろう		0	0	seborrhea; seborrhoea
+	もうたくさん		0	0	enough is enough; no further!
+餅粉;もち粉	もちこ		0	0	glutinous rice flour; sticky rice flour
+	モーニングセット;モーニング・セット		0	0	breakfast set (often a drink and toast); breakfast special; special breakfast offer
+木槽	もくそう;きぶね		0	0	wooden vat (esp. for sake brewing); wooden tank
+餅病	もちびょう		0	0	rice cake disease; blister blight
+餅病菌	もちびょうきん		0	0	rice cake disease bacteria; blister blight bacteria
+猛犬注意	もうけんちゅうい		0	0	Beware of dog
+最も近い共通祖先	もっともちかいきょうつうそせん		0	0	most recent common ancestor
+漏れ伝わる	もれつたわる	5	0	0	to be transmitted; to be conveyed; to be leaked; to be passed along
+戻し交配	もどしこうはい		0	0	backcrossing (crossing a hybrid with one of its parents)|backcross
+戻し交雑	もどしこうざつ		0	0	backcrossing
+垂井式アクセント	たるいしきアクセント		0	0	Tarui accent, used in the Kinki region and parts of Hokuriku
+森ガール	もりガール		0	0	fashion style for young women invoking a soft, forest-like feeling
+砂時計経済	すなどけいけいざい		0	0	hourglass economy; economy having large upper and lower classes and a small middle class
+砂猫	すなねこ;スナネコ		0	1	sand cat (Felis margarita); sand dune cat
+	モリハリネズミ		0	0	Hugh's hedgehog (Mesechinus hughi); central Chinese hedgehog
+モルガヌコドン目	モルガヌコドンもく		0	0	Morganucodonta; extinct order of early mammals or mammal-like creatures
+猛抗議	もうこうぎ		0	0	vehement objection; bitter opposition
+申し入れ書	もうしいれしょ		0	0	letter (often open); letter containing a proposal
+専門部会	せんもんぶかい		0	0	expert committee; technical committee
+森猪	もりいのしし;モリイノシシ		0	1	giant forest hog (Hylochoerus meinertzhageni)
+諸;両;双	もろ;モロ		0	1	both|many; various; all|together
+	モロ;もろ		0	0	Moro; Muslim inhabitant of the Philippines|conspicuously; openly|completely; entirely; perfectly; wonderfully
+	もやくや		0	0	trouble; bother; confusion|depression; gloom; feeling sad
+蒙古野馬	もうこのうま;モウコノウマ		0	1	Przewalski's horse (Equus ferus przewalskii); Dzungarian horse
+猛虎弁	もうこべん		0	0	thick Osaka dialect (as supposedly spoken by Hanshin Tigers fans)
+モグラ科	モグラか		0	0	Talpidae; family of moles and their close relatives
+毛顎動物門	もうがくどうぶつもん		0	0	Chaetognatha; phylum of arrow worms
+蒙古族	もうこぞく		0	0	Mongolian people
+モンゴル族	モンゴルぞく		0	0	Mongolian people
+袂糞	たもとくそ		0	0	dust, etc. that gathers in the bottoms of sleeves (esp. in Japanese traditional clothing)
+モグラ属	モグラぞく		0	0	Mogera; genus of moles
+蜂巣胃	はちのすい		0	0	reticulum
+概言	がいげん		0	0	summary; summarization; general remarks; abstract
+百舌の早贄;百舌の速贄;モズの早贄;モズの速贄;鵙の早贄;鵙の速贄	もずのはやにえ=百舌の早贄,百舌の速贄,鵙の早贄,鵙の速贄;モズのはやにえ=モズの早贄,モズの速贄		0	0	butcher-bird prey impaled on twigs, thorns, etc. for later consumption
+砂塵嵐;砂じんあらし	さじんあらし		0	0	dust storm; sand storm
+蒙古ガゼル	もうこガゼル;モウコガゼル		0	1	Mongolian gazelle (Procapra gutturosa); zeren
+木酢;木醋	もくさく;もくす=木酢		0	0	wood vinegar; pyroligneous acid
+砂石;沙石	させき;しゃせき		0	0	sand and stone; pebble
+喪男	もおとこ;もお;もだん		0	0	unpopular man; man who isn't well-liked by women
+桃缶	ももかん		0	0	canned peaches
+	モテない;もてない	i	3	0	unwelcome; nerdish; unpopular
+喪女	もじょ;もおんな		0	0	unpopular woman; woman who isn't well-liked by men
+	もた;もうた		0	0	having done ... by mistake; having messed up ...
+問題作	もんだいさく		0	0	controversial work (art, literature, etc.); work that caused public criticism; work of art dealing with contemporary questions; succès de scandale
+	モーニングシャワー;モーニング・シャワー		0	0	morning shower
+物相;盛相;盛っ相;盛糟	もっそう;もっそ		0	0	cylindrical box used to measure rice|shape for forming rice|single serving of rice (esp. as prison food)
+モデル習作	モデルしゅうさく		0	0	life studies (art)
+モラトリアム人間	モラトリアムにんげん		0	0	person who has not developed emotional maturity; young person who does not want to become an adult
+諸飾り	もろかざり		0	0	decorating the alcove of a tea room with a hanging scroll and flowers (in more formal tea ceremonies, during only the first and second half respectively)|style of decorating a traditional Japanese room (esp. a study) in which incense, a pair of vases and a pair of candlesticks are placed on a table in front of a trio of hanging scrolls
+物ボケ	ものボケ;モノボケ		0	1	fooling around with objects (type of improvised comedy act); prop comedy
+斂葬	れんそう		0	0	interment; burial
+	モンスターペイシェント;モンスター・ペイシェント		0	0	unreasonably demanding patient; nightmare patient
+モンスター銀河	モンスターぎんが		0	0	starburst galaxy; galaxy in the process of an exceptionally high rate of star formation
+揉み返し;もみ返し	もみかえし		0	0	muscle pain caused in reaction to excess massaging
+萌え豚;萌豚	もえぶた		0	0	anime freak; person overly interested in female anime and video game characters
+木造船	もくぞうせん		0	0	wooden ship
+物の数	もののかず		0	0	something worth mentioning; something to count on; something problematic
+物の弾み;物のはずみ	もののはずみ		0	0	spur of the moment; mere chance
+揉みしだく;揉み拉く	もみしだく	5	0	0	to crumple (up); to wrinkle; to rub thoroughly
+栂	つが;とが;ツガ;トガ		0	1	southern Japanese hemlock (species of conifer native to Japan, Tsuga sieboldii)
+毛派	もうは		0	0	Maoist group
+	モンペ;モンペア		0	0	over-demanding parent; parent who makes selfish and unreasonable demands on behalf of their child|unreasonably demanding patient; nightmare patient
+元を取る;元をとる	もとをとる	5	0	0	to recover a cost; to recover an expense; to get a return on one's investment; to get one's money's worth
+市民的不服従	しみんてきふふくじゅう		0	0	civil disobedience
+木質部	もくしつぶ		0	0	woody parts (of plant); xylem
+	モルモン		0	0	Mormon
+毬;梂	かさ		0	1	cone (e.g. pine, hemlock)
+市神	いちがみ		0	0	city god; guardian deity of a city and esp. its marketplace
+市姫	いちひめ		0	0	female guardian deity of the market
+如何とも	いかんとも		0	0	(not) in any way; in no way
+森茶翅蜚蠊	もりちゃばねごきぶり;モリチャバネゴキブリ		0	1	Blattella nipponica (species of cockroach)
+木材パルプ	もくざいパルプ		0	0	wood pulp
+聞香	ぶんこう;もんこう		0	0	smelling incense; savoring incense; distinguishing incense by smell; incense-smelling party
+砂糖菓子	さとうがし		0	0	candy; sweet; confectionary
+専門紙	せんもんし		0	0	specialist newspaper; trade journal; specialist journal
+猛勉	もうべん		0	0	studying hard; cramming
+専	せん		0	0	having a fetish for ...; specializing in ...; majoring in ...
+毛帯	もうたい		0	0	lemniscus
+市井の臣	しせいのしん		0	0	townspeople; the common people
+靄る	もやる	5	0	0	to become misty; to become hazy
+	モンテネグロ		0	0	Montenegro
+	モンゴル		0	0	Mongolia
+市報	しほう		0	0	city newsletter; city bulletin; city report
+脂ぎる;油ぎる	あぶらぎる	5	0	0	to become greasy; to become oily|to be loud and garish
+木活字	もっかつじ;もくかつじ		0	0	printing type made from wood
+最寄り駅;最寄駅	もよりえき		0	0	nearest station
+脂肪吸引法	しぼうきゅういんほう		0	0	liposuction
+専務理事	せんむりじ		0	0	managing director
+蜂熊;八角鷹;蜂角鷹	はちくま;ハチクマ		0	1	crested honey buzzard (Pernis ptilorhynchus); Oriental honey buzzard; pern
+	モコ		0	0	rock cavy (Kerodon rupestris); mocó; moco
+勿体をつける;もったいを付ける;勿体を付ける	もったいをつける	1	0	0	to put on airs; to assume importance
+模倣品	もほうひん		0	0	counterfeit goods; knock-off; imitation
+持ち札;持札	もちふだ		0	0	cards in one's hand; one's hand
+	モヒカン		0	0	mohican (hairstyle); mohawk|Mohican; Mahican; Eastern Algonquian Native American tribe
+文字数	もじすう;もじかず		0	0	number of characters; number of letters; word count
+文字式	もじしき		0	0	algebraic equation; polynomial|character expression; literal expression
+以ちまして	もちまして		0	0	with; by; by means of|because of; on account of; for; due to|on (a day, date); at (a time); as of (e.g. today)|therefore; and so; hence
+憂き身をやつす;憂き身を窶す	うきみをやつす	5	0	0	to be absorbed in; to devote oneself (to); to give oneself over (to)
+持ち芸;持芸	もちげい		0	0	one's specialty performance; one's repertoire
+揉みくしゃ	もみくしゃ		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+モグラ塚;もぐら塚;土竜塚	もぐらづか=もぐら塚,土竜塚;モグラづか=モグラ塚		0	0	molehill; mole mound
+揉みくた	もみくた		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+	もふもふ;モフモフ		0	0	soft to the touch (e.g. fur, feathers); fluffy|to stroke (something fluffy); to rub; to pat
+持ち手;持手	もちて		0	0	handle; grip|holder; person who holds
+物事の明るい面を見る	ものごとのあかるいめんをみる	1	0	0	to look on the bright side
+砂利敷き	じゃりじき		0	0	graveled; gravel-covered
+もう一寸	もうちょっと		0	1	a bit more; a bit longer
+物笑いの種	ものわらいのたね		0	0	laughingstock; object of ridicule
+網膜芽細胞腫	もうまくがさいぼうしゅ		0	0	retinoblastoma
+網様体賦活系	もうようたいふかつけい		0	0	reticular activating system; RAS
+餅巾着	もちきんちゃく		0	0	mochikinchaku; glutinous rice in a pouch of fried tofu, used in oden
+萌え袖	もえそで		0	0	overly long sleeves
+	モーホー		0	0	homosexual
+	もっちり		0	0	springy (texture); puffy
+	モック		0	0	posing; pretending|mock-up
+紋殻通	もんがらどおし;モンガラドオシ		0	1	Fowler's snake eel (Ophichthus erabo)
+紅葉鍋	もみじなべ		0	0	venison stew
+望粥;餅粥	もちがゆ		0	0	rice gruel with mochi|azuki bean gruel eaten around the 15th day of the first month
+袂の露;たもとの露	たもとのつゆ		0	0	tears on the sleeves (of one's kimono); weeping copiously
+市民教育	しみんきょういく		0	0	civic education; education for citizenship
+素牛	もとうし		0	0	calf (before it is fattened or used for breeding, usu. referring to 6 to 12-month-olds)
+ものの本;物の本	もののほん		0	0	some book; book about that subject|books
+猛牛	もうぎゅう		0	0	raging bull; ferocious bull
+	もの;もん		3	0	indicates reason or excuse|indicates dissatisfaction; indicates desire to be pampered or indulged
+物とする	ものとする	s	0	1	shall ...|to assume; to suppose
+モース硬度	モースこうど		0	0	Mohs' hardness
+モース硬さ	モースかたさ		0	0	Mohs' hardness
+匂いがする;臭いがする	においがする	s	0	0	to smell; to smell of; to have a smell
+紋帳;紋帖	もんちょう		0	0	family crest register
+紋本	もんぽん;もんほん		0	0	family crest register
+モバイル版	モバイルはん		0	0	mobile edition
+砂巾着	すなぎんちゃく;スナギンチャク		0	1	zoanthid
+盛り下がる;盛りさがる	もりさがる	5	0	0	to have one's enthusiasm dampened; to become subdued
+物わかりが悪い;物分かりが悪い	ものわかりがわるい	i	0	0	dense; dim; dull-witted
+モントゴメリー腺	モントゴメリーせん		0	0	gland of Montgomery; areolar gland
+文字読み	もじよみ		0	0	reading classical Chinese aloud without trying to understand the meaning|reading a kanji compound using the Japanese pronunciation of each of its characters
+	モデルコース;モデル・コース		0	0	recommended route for tourists to follow
+砂糖蜱	さとうだに;サトウダニ		0	1	prune mite (Carpoglyphus lactis); sugar mite
+砂を噛むよう;砂をかむよう;砂を噛む様	すなをかむよう		0	0	tasteless; dry as dust; insipid; flat
+物の見方	もののみかた		0	0	mindset; outlook; view; way of looking at things
+文字る	もじる	5	0	0	to distort; to parody; to make a pun
+門主	もんしゅ		0	0	head priest of temple formerly led by founder of sect
+	モンスターカスタマー;モンスター・カスタマー		0	0	monster customer; very demanding customer
+門前の小僧	もんぜんのこぞう		0	0	you learn, without realising it, from what is around you; a shop-boy near the temple gate (will recite sutras untaught)
+股白蝙蝠	ももじろこうもり;モモジロコウモリ		0	1	big-footed myotis (Myotis macrodactylus); eastern long-fingered bat; Japanese large-footed bat
+木工工具	もっこうこうぐ		0	0	woodworking tool
+砂むし;砂蒸し	すなむし		0	0	(hot) sand bath
+専技	せんぎ		0	0	full-time engineer; full-time technician
+	モニターツアー;モニター・ツアー		0	0	trial package tour; familiarization tour; fam trip; fam tour
+脂肪過多症	しぼうかたしょう		0	0	obesity; adiposis; adiposity
+蜂窩織炎	ほうかしきえん		0	0	cellulitis; phlegmon
+憂き	うき		0	0	unhappy; sad; gloomy
+モアッサン石	モアッサンいし		0	0	moissanite
+	モアサナイト;モアッサナイト		0	0	moissanite
+貰える	もらえる	1	0	1	to be able to receive; to be able to take; to be able to accept|could you (give me); would you; can you
+尤も至極;もっとも至極	もっともしごく		0	0	reasonable; natural; just
+紋甲いか;紋甲烏賊	もんごういか;もんごいか;モンゴウイカ;モンゴイカ		0	1	kisslip cuttlefish (Sepia lycidas)|common cuttlefish (Sepia officinalis)
+盛土地盤;盛り土地盤	もりつちじばん		0	0	raised ground level
+文科相	もんかしょう;ぶんかしょう		0	0	Minister of Education, Culture, Sports, Science and Technology
+モーションを掛ける	モーションをかける	1	0	1	to make advances (to); to woo; to work on someone
+モヒカン刈り;モヒカン苅り	モヒカンがり		0	0	mohawk (hairstyle); mohican
+如意宝珠	にょいほうじゅ		0	0	Cintamani stone; wish-fulfilling jewel
+脂肪線	しぼうせん		0	0	stretch mark (caused by obesity); stria
+	モス		0	0	mousseline de laine; light woollen fabric; muslin de laine; delaine|moth|moss
+市条例	しじょうれい		0	0	city ordinance; municipal ordinance
+物わかりのいい;物分かりのいい;物解りのいい	ものわかりのいい	i	0	0	sensible; understanding
+もっと沢山	もっとたくさん		0	1	a lot more; much more; and then some; and plenty more than that
+匂桜	においざくら;ニオイザクラ		0	1	cherry tree with fragrant flowers
+モンゴル相撲	モンゴルずもう		0	0	Mongolian wrestling; Mongolian sumo
+持ち帰り残業	もちかえりざんぎょう		0	0	at-home overtime; time spent on work one brings home
+砂消しゴム	すなけしゴム		0	0	sand eraser; ink eraser; eraser (rubber) that contains sand which makes it able to remove ink
+専権事項	せんけんじこう		0	0	sole prerogative; exclusive prerogative
+モテ期;もて期;持て期	モテき=モテ期;もてき=もて期,持て期		0	0	period (of life) when one is enjoying more romantic attention than usual
+漂鳥	ひょうちょう		0	0	wandering bird
+砂鉱床	さこうしょう		0	0	placer; placer deposit
+砂紋	さもん		0	0	raked gravel waves (in a rock garden)|ripple mark
+砂海	さかい		0	0	sand sea
+モルモン宣教師	モルモンせんきょうし		0	0	Mormon missionary
+元にして	もとにして		0	1	based on; derived from; building on; beginning with
+専用機器	せんようきき		0	0	dedicated device; apparatus for exclusive use
+元梱	もとこん;もとこうり		0	0	original packaging (e.g. box holding several cartons, each with individually packaged products)
+垂直尾翼	すいちょくびよく		0	0	tail fin; vertical tail; vertical tailplane
+持ちがいい	もちがいい	i	0	0	wear well; keep long; last long
+持ちのいい	もちのいい	i	0	0	long lasting
+モザイク画	モザイクが		0	0	(a) mosaic
+砂鉱	さこう		0	0	placer; minerals found in placer deposits
+申し訳が立たない;申し訳がたたない	もうしわけがたたない		0	0	I'm sorry; (it's) inexcusable
+木樋	もくひ;きどい		0	0	wooden water pipe; wooden flume
+孟宗	もうそう		0	0	moso bamboo (Phyllostachys pubescens)
+斑	まだら;もどろ		0	1	spots; speckles; mottles|speckled; spotted
+餅踏み	もちふみ		0	0	custom of having toddlers step on a sticky rice cake on their first birthday
+餅負い	もちおい		0	0	custom of tying a large mochi on a toddler's back on his or her first birthday
+	もんじゅ		0	0	fast-breeder reactor (in Fukui prefecture)
+	モノルビ		0	0	furigana where kana is associated each character of a compound
+宮古島花蕨	もやこじまはなわらび;ミヤコジマハナワラビ		0	1	kamraj (Helminthostachys zeylanica); tunjuk-langit; di wu gong
+貰いゲロ;貰いげろ	もらいゲロ=貰いゲロ;もらいげろ=貰いげろ		0	0	sympathy vomiting; vomiting due to the sight or the smell of another person's vomit
+貰い	もらい		0	1	tip; gratuity; alms
+門標;門表	もんぴょう		0	0	nameplate; doorplate
+もみじ饅頭;紅葉饅頭;紅葉まんじゅう	もみじまんじゅう		0	0	steamed bun shaped like a maple leaf
+木刻	もっこく		0	0	wood engraving
+木斛	もっこく;モッコク		0	1	Japanese ternstroemia (Ternstroemia gymnanthera); cleyera
+皿鉢;沙鉢;砂鉢	さわち;さはち;すなばち=砂鉢		0	0	platter; serving plate|flower arrangement in a shallow vase, using sand
+突き砕く;搗き砕く;突きくだく;舂き砕く	つきくだく	5	0	0	to crush; to mash; to stamp; to pound
+目外し	もくはずし		0	0	3-5 point (in go); 5-3 point
+砂糖入れ;砂糖いれ;さとう入れ	さとういれ		0	0	sugar bowl; sugar jar
+もやい綱;舫い綱	もやいづな		0	0	mooring line; mooring rope; painter
+栂桜	つがざくら;ツガザクラ		0	1	mountain heath (Phyllodoce nipponica)
+垂直的統合	すいちょくてきとうごう		0	0	vertical integration
+物語風	ものがたりふう		0	0	narrative-like structure; narrative style
+	モレンド		0	0	morendo
+脂質異常症	ししついじょうしょう		0	0	dyslipidemia; hyperlipidemia; lipid abnormalities
+垂直避難	すいちょくひなん		0	0	vertical evacuation (e.g. in a building during a tsunami)
+両葉草	もろはぐさ;モロハグサ		0	1	Asarum caulescens (species of wild ginger)
+物見台	ものみだい		0	0	observation platform; lookout platform
+頂礼	ちょうらい		0	0	prostration; placing knees, hands and forehead on the ground to show utmost respect
+	モバイルサイト;モバイル・サイト		0	0	mobile website; website oriented to smartphones and tablets
+	モテファッション		0	0	popular fashion
+油濃い;油こい;脂濃い;脂こい	あぶらこい	i	0	0	greasy; fatty; oily
+	モロクトカゲ		0	0	thorny devil (Moloch horridus); thorny lizard
+黙示文学	もくしぶんがく		0	0	apocalyptic literature
+	モスコビウム		0	0	moscovium (Mc)
+喪に服す	もにふくす	5	0	0	to go into mourning
+木星型惑星	もくせいがたわくせい		0	0	gas giant (Jupiter, Saturn)|giant planet (Jupiter, Saturn, Uranus, Neptune); Jovian planet
+喪に服する	もにふくする	s	0	0	to go into mourning
+	モートル		0	0	motor
+持ち戻り;持戻り;持戻	もちもどり		0	0	returning of a package to depot after a failed delivery attempt
+垂直抗力	すいちょくこうりょく		0	0	normal force
+	モルネーソース;モルネー・ソース		0	0	Mornay sauce
+蜂巣炎	ほうそうえん		0	0	cellulitis
+市民感覚	しみんかんかく		0	0	perspective of an ordinary person; common sense; popular feeling
+餅まき	もちまき		0	0	throwing of mochi to an assembled crowd, esp. during the framework-raising ceremony of a new building
+餅投げ	もちなげ		0	0	throwing of mochi to an assembled crowd, esp. during the framework-raising ceremony of a new building
+文句を言う;文句をいう	もんくをいう	5	0	0	to complain; to make a complaint
+臭い玉;匂い玉;匂玉;臭玉	においだま;くさいだま=臭い玉		0	0	tonsil stone; tonsillolith|scent ball
+モバイル端末	モバイルたんまつ		0	0	mobile device
+元彼女	もとかのじょ		0	0	ex-girlfriend; former girlfriend
+ものを言わせる;物を言わせる	ものをいわせる	1	0	0	to make full use of (skill, experience, authority, etc.); to take full advantage of (something); to rely on
+持ち扱う;持扱う	もちあつかう	5	0	0	to hold or operate with one's hands; to handle|to find difficult to manage
+萌車	もえしゃ		0	0	car decorated with (female) anime characters
+門前薬局	もんぜんやっきょく		0	0	pharmacy right outside a doctor's office or hospital
+市場原理主義	しじょうげんりしゅぎ		0	0	market fundamentalism
+物置部屋	ものおきべや		0	0	storage room; store room; lumber room
+木棺	もっかん		0	0	wooden coffin
+物のインターネット	もののインターネット;モノのインターネット		0	1	Internet of Things; IoT
+揉まれる	もまれる	1	0	0	to be knocked about; to be tossed about; to be jostled|to experience hardships; to be sorely tried
+専政	せんせい		0	0	autocracy
+凭せる	もたせる	1	0	1	to lean (something) against; to set against; to prop up against
+もみ海苔;揉み海苔	もみのり		0	0	crumbled grilled nori
+	モールド		0	0	mold; mould; template|figure; shape; form; character
+森梟	もりふくろう;モリフクロウ		0	1	tawny owl (Strix aluco); brown owl
+市内電話	しないでんわ		0	0	local call (telephone)
+申込用紙	もうしこみようし		0	0	application form
+猛炎;猛焔	もうえん		0	0	fierce flames; raging flames
+	モンテプルチャーノ		0	0	Montepulciano (wine grape variety)
+	モーザック		0	0	Mauzac (wine grape variety)
+門前雀羅を張る	もんぜんじゃくらをはる	5	0	0	to be (practically) deserted; to have no visitors; to set a sparrow net in front of the gate
+孟母断機の教え	もうぼだんきのおしえ		0	0	(the lesson that) one should not leave things unfinished
+纂述	さんじゅつ		0	0	gathering and writing up material
+もし良かったら	もしよかったら		0	1	if you don't mind; if you like; if you feel up for it; if you're interested
+盲聾;盲ろう	もうろう		0	0	deafblindness; deaf-blind person
+盲聾者;盲ろう者	もうろうしゃ		0	0	deaf-blind person
+	モナストレル		0	0	Monastrell (wine grape variety)
+市民ラジオ	しみんラジオ		0	0	citizens band radio; CB radio
+	モーレ		0	0	mole (Mexican sauce)
+	モキュメンタリー		0	0	mockumentary
+訂す	ただす	5	0	0	to correct (a typo, etc.)
+	モレクトロニクス		0	0	molectronics; molecular electronics
+	モノキニ		0	0	monokini; one piece swimsuit with an exposed back|bikini briefs
+どうこう言う;如何こう言う	どうこういう	5	0	0	to raise objections; to complain; (to have the right) to say anything
+市域	しいき		0	0	municipal area
+持ち球;持ち玉	もちだま		0	0	one's repertoire of pitches|balls at hand (in pachinko)
+紅葉襲	もみじがさね		0	0	layered colors in garments, resembling autumn colors
+紅葉衣	もみじごろも		0	0	comparing autumn leaves to a garment|layered garments that mimic the colours of autumn leaves (worn from the 9th to the 11th month of the lunar calendar)
+紅葉の衣	もみじのころも		0	0	comparing beautiful autumn leaves to a garment
+モノクローナル抗体	モノクローナルこうたい		0	0	monoclonal antibody
+持ち高;持高	もちだか		0	0	position
+物知らず	ものしらず		0	0	stupidity; ignorance; stupid person; ignorant person
+門徒物知らず	もんとものしらず		0	0	ignorance of Jōdo Shinshū practitioners (who only chant the Namu Amida Butsu and have little knowledge of other parts of Buddhism)
+	モルタデッラ		0	0	mortadella
+もらい事故;貰い事故	もらいじこ		0	0	traffic accident for which the other side is at fault
+専属モデル	せんぞくモデル		0	0	in-house model; company model; model under an exclusive contract; model who works exclusively for a single fashion magazine
+死ね;氏ね;市ね	しね		0	0	drop dead; go to hell; fuck you; fuck off and die
+市に虎を放つ	いちにとらをはなつ	5	0	0	to let a fox into the henhouse; to do something dangerous; to let loose a tiger in the marketplace
+砂浴び	すなあび		0	0	dust bath; dust bathing
+物扱い;もの扱い;モノ扱い	ものあつかい=物扱い,もの扱い;モノあつかい=モノ扱い		0	0	treating (someone) like an object
+市営地下鉄	しえいちかてつ		3	0	municipal subway
+市営バス	しえいバス		0	0	city bus service; municipal bus service
+市営交通	しえいこうつう		0	0	municipal transportation; city transport
+双親	もろおや;そうしん		0	0	both parents
+木毛	もくもう		0	0	wood wool; excelsior
+木毛セメント板	もくもうセメントばん		0	0	wood wool board; mineral bonded wood wool board; cement excelsior board
+物欲しそう;もの欲しそう;物ほしそう	ものほしそう		0	0	wistful; desirous of; hungry-looking; greedy-looking
+市区町村	しくちょうそん		0	0	local governments; municipalities
+猛省を促す	もうせいをうながす	5	0	0	to urge (somebody) to reflect sincerely
+如何にもこうにも	どうにもこうにも		0	1	(not) in any way; in no way; at all
+如才がない;如才が無い	じょさいがない	i	0	0	tactful; adroit; shrewd; clever
+元嫁	もとよめ		0	0	(one's) ex-wife; (one's) former wife
+もみ消し;揉み消し	もみけし		0	0	hush-up; cover-up
+猛打賞	もうだしょう		0	0	hitting three or more times in a game (NPB)
+紅葉に鹿	もみじにしか		0	0	match made in heaven; perfect match; great coupling; sika deer and maple leaves (a common motif in poetry and classical Japanese painting)
+文句のつけようがない;文句の付けようがない;文句の付けようが無い	もんくのつけようがない	i	0	0	blameless; above reproach; beyond reproach; faultless
+黙字	もくじ		0	0	silent letter
+モールス信号	モールスしんごう		0	0	Morse code (esp. signalling)
+	モノフィン		0	0	monofin
+	モノフィラメント		0	0	monofilament; monofil
+モデル世帯	モデルせたい		0	0	standard family unit; family of two adults and two children
+モデル家族	モデルかぞく		0	0	standard family unit; family of two adults and two children
+申し訳程度	もうしわけていど		0	0	poor excuse (of a); nearly non-existent; barely sufficient; token (effort, etc.)
+	モブログ		0	0	moblog; mobile blog
+持つべきものは友;持つべき物は友	もつべきものはとも		0	0	a friend is a good thing to have; a good friend is a great blessing
+持つべきものは友人;持つべき物は友人	もつべきものはゆうじん		0	0	a friend is a good thing to have; a good friend is a great blessing
+求まる	もとまる	5	0	0	to be found (e.g. unknown quantity in an equation); to be calculated
+如意棒	にょいぼう		0	0	magic staff
+目的化	もくてきか		0	0	becoming the objective; setting as a goal
+砂壁	すなかべ		0	0	sand-coated interior wall (in traditional Japanese architecture)
+モーター音	モーターおと		0	0	sound of a motor
+	もわっと;むわっと		0	0	thick with smoke, moisture or odor; hard to breathe (air)
+文字絵	もじえ		0	0	picture formed from letters|painting representing reeds around water with rocks, grass or birds made using characters (Heian period)
+もう一方	もういっぽう		0	0	the other
+申すまでもなく;申す迄もなく;申す迄も無く	もうすまでもなく		0	0	needless to say; obviously; of course
+市名	しめい		0	0	city name
+物かは	ものかは		0	1	despite; in spite of; not worrying about; without fear of
+文字起こし	もじおこし		0	0	tape transcription; transcribing from recorded tape; audio-typing
+問題ナッシング	もんだいナッシング		0	0	no problem
+	モバイルバッテリー;モバイル・バッテリー		0	0	portable battery charger; external battery; power bank
+	もちもちパン;モチモチパン		0	0	small round bun with springy texture
+専有部分	せんゆうぶぶん		0	0	privately owned parts of a multi-unit building (e.g. the individual units; as opposed to the jointly-owned common areas, etc.); exclusive element
+木造建築士	もくぞうけんちくし		0	0	registered architect with a license for wood construction
+紋付羽織	もんつきはおり		0	0	haori coat decorated with one's family crest
+紋付羽織袴;紋付き羽織袴	もんつきはおりはかま		0	0	haori coat decorated with one's family crest and hakama (Japanese male formal attire)
+	モガディシュ;モガディシオ;モガジシオ		0	0	Mogadishu (Somalia)
+砂漠気候	さばくきこう		0	0	desert climate; arid climate
+毛筆画	もうひつが		0	0	hair-pencil picture; wash drawing
+挂甲	けいこう		0	0	armor made from small iron plates bound by leather cords (from Kofun to Nara periods)
+元大統領	もとだいとうりょう		0	0	former president
+毛鉱	もうこう		0	0	jamesonite; feather ore
+文様群	もんようぐん		0	0	wallpaper group
+脂肪光沢	しぼうこうたく		0	0	greasy lustre; greasy luster; greasy shine
+蜂巣織炎	ほうそうしきえん		0	0	cellulitis; phlegmon
+	モールドカップブラ;モールド・カップ・ブラ		0	0	molded cup bra
+	モールドカップ;モールド・カップ		0	0	molded cup (e.g. bra)
+市街化調整区域	しがいかちょうせいくいき		0	0	urbanization control area; urban control area
+市民プラザ	しみんプラザ		0	0	public plaza; citizen's plaza
+	モラール		0	0	morale
+	モンテビアンコ;モンテ・ビアンコ		0	0	Monte Bianco (dessert); Mont Blanc
+	モンテビデオ;モンテヴィデオ		0	0	Montevideo (Uruguay)
+	モンロビア		0	0	Monrovia (Liberia)
+	モロニ		0	0	Moroni (Comoros)
+元はと言えば;もとはと言えば	もとはといえば		0	0	when it comes to the cause; when you get right down to it; as for what started it; as for the reason
+諸手;もろ手;双手;両手	もろて;もろで;そうしゅ=双手		0	0	both hands
+如何にかなる	どうにかなる	5	0	1	to come out all right; to take care of itself; to be OK
+もんどりを打つ;翻筋斗を打つ	もんどりをうつ	5	0	0	to turn a somersault
+靄がかかる;靄が掛かる;もやが掛かる	もやがかかる	5	0	0	to be hazy; to be misty
+元に戻る	もとにもどる	5	0	0	to return to normal; to revert to the starting point; to go back to how it was
+木道	もくどう		0	0	boardwalk (e.g. over marshy ground); wooden causeway
+もらい火;貰い火	もらいび		0	0	catching fire (from a neighbouring house on fire)
+モノ化;もの化;物化	モノか=モノ化;ものか=もの化,物化		0	0	objectification; objectifying
+	モチベ		0	0	motivation
+孟浪	もうろう;まんらん		0	0	careless; incoherent; sloppy; negligent
+文殊の知恵	もんじゅのちえ		0	0	the wisdom of Manjushri
+木香薔薇;木香バラ;木香ばら;木香茨	もっこうばら=木香薔薇,木香ばら,木香茨;もっこうバラ=木香バラ;モッコウバラ		0	1	banksia rose (Rosa banksiae)
+物置台	ものおきだい		0	0	small table
+持ち寄り	もちより		0	0	potluck
+砂堆	さたい		0	0	sandbank; shoal
+	ものごっつ		0	0	extremely; very
+もてなし上手;持てなし上手;持て成し上手	もてなしじょうず		0	0	being good at hosting; good host; person who knows how to entertain guests
+砂を吐くほど	すなをはくほど		0	0	vomit-inducing (romance)
+目的補語	もくてきほご		0	0	object complement; objective complement
+	モイスト		0	0	moist; moistening
+もしもの時	もしものとき		0	0	(in an) emergency; (for) unexpected circumstances
+模合	もあい		0	0	moai; Okinawan-style social support group
+脂刺椿象;脂刺亀虫	やにさしがめ;ヤニサシガメ		0	1	assassin bug (Velinus nodipes)
+萌え出す;萌えだす;萌出す	もえだす	5	0	0	to bud; to sprout
+市国	しこく		0	0	city-state (e.g. Vatican)
+もの消費;物消費;モノ消費	ものしょうひん=もの消費,物消費;モノしょうひん=モノ消費		0	0	consumption of goods (as opposed to services)
+燃えるゴミ;燃えるごみ	もえるゴミ=燃えるゴミ;もえるごみ=燃えるごみ		0	0	burnable garbage; burnable waste
+燃えないゴミ;燃えないごみ	もえないゴミ=燃えないゴミ;もえないごみ=燃えないごみ		0	0	nonburnable garbage; nonflammables
+如す	なす		0	1	-like; resembling; similar to
+舂米	しょうまい;しょうべい		0	0	polished rice; white rice|husking rice with a mortar and pestle
+搗き米;舂き米	つきごめ		0	0	polished rice
+盛れる	もれる	1	0	0	to make one look better; to beautify
+堂塔伽藍	どうとうがらん		0	0	religious buildings (temples, shrines, pagodas, etc.)
+物問いたげ;もの問いたげ	ものといたげ		0	0	inquisitive (e.g. look); questioning; quizzical; interrogative
+蜂蜜色;はちみつ色	はちみついろ		0	0	color of honey (colour); honey-colored; honey-coloured
+モロー反射;モロ反射	モローはんしゃ=モロー反射;モロはんしゃ=モロ反射		0	0	Moro reflex
+紅葉鳥	もみじどり		0	0	deer
+	モジリ		0	0	ripples made by fish (on the water's surface)
+無問題	モウマンタイ;モーマンタイ		0	0	no problem
+モバイル決済	モバイルけっさい		0	0	mobile payment; payment using a smartphone, smartwatch, etc.
+概	がい		0	0	appearance; look; aspect
+模擬国連	もぎこくれん		0	0	Model United Nations; Model UN
+市轄区	しかつく		0	0	district (esp. in mainland China and Taiwan)
+以ってしても	もってしても		0	1	(not) even when using ...; (not) even with the help of ...; (not) even by ...
+	モーゲージブローカー;モーゲージ・ブローカー		0	0	mortgage broker
+	もういい		0	0	skip it; drop it|I've had enough (e.g. when offered something); that's enough
+モツ煮;もつ煮	モツに=モツ煮;もつに=もつ煮		0	0	offal stew
+脂の木曜日	あぶらのもくようび		0	0	Fat Thursday
+門派	もんぱ		0	0	division of a religious sect; branch of a school
+物名;物の名	ぶつめい=物名;もののな		0	0	name of a thing|acrostic poem in which consecutive morae form the disguised name of an animal, plant, place, etc.
+門流	もんりゅう		0	0	branch of a school
+毛沢東思想	もうたくとうしそう		0	0	Mao Zedong thought; Maoist thought; Maoism
+盲	もう		0	0	blindness
+概念図	がいねんず		0	0	conceptual diagram; schematic drawing; concept map
+もみ洗い;揉み洗い	もみあらい		0	0	washing by rubbing (clothes, hands, etc.)
+垂涎の的	すいぜんのまと;すいえんのまと		0	0	object of avid desire; object of envy
+概要欄	がいようらん		0	0	description box (e.g. on a website); summary list
+モンテカルロ木探索	モンテカルロきたんさく		0	0	Monte Carlo tree search
+文字コラ	もじこら		0	0	image overlaid with text
+モテ度	モテど		0	0	level of popularity (with the opposite sex); degree of attractiveness
+匂わせ女	におわせおんな		0	0	woman who hints at having a boyfriend (on social media)
+	モバブ		0	0	portable cellphone charger
+専制主義	せんせいしゅぎ		0	0	absolutism; despotism
+持てる者	もてるもの		0	0	(the) haves; those who have
+持たざる者	もたざるもの		0	0	have-nots
+盛岡	もりおか		0	0	Morioka (city in Iwate)
+いただければと思う;頂ければと思う	いただければとおもう	5	0	0	I would be most grateful if you could ...; I would humbly ask that you ...; please ...
+モルモン書	モルモンしょ		0	0	Book of Mormon
+専門外来	せんもんがいらい		0	0	specialist outpatient department
+戻り梅雨	もどりづゆ		0	0	return of the rainy season; rainy season returning after a period of clear weather
+持ち株比率;持株比率	もちかぶひりつ		0	0	shareholding ratio; percentage of stock owned (e.g. by a particular investor); equity share
+物合わせ;物合せ;物合	ものあわせ		0	0	mono-awase; Heian period poetry, paintings, etc. comparison game
+如何なもの	いかがなもの		0	1	something one finds questionable; something one finds fault with
+如何	いかが		3	1	how; in what way; how about|questionable
+蒙古人	もうこじん		0	0	Mongol; Mongolian
+元旦那;元ダンナ	もとだんな=元旦那;もとダンナ=元ダンナ		0	0	ex-husband; former husband
+	モヤる;もやる	5	0	0	to feel gloomy; to have doubts (e.g. about the future); to be at a loss (e.g. over what to do)
+脆くも	もろくも		0	0	quickly (succumb, collapse, etc.); easily; without resistance (despite hopes to the contrary)
+持ちキャラ	もちキャラ		0	0	character one plays as (in a fighting game)
+砂子;沙子	すなご		1	0	gold dust; silver dust|sand; grit
+物思わしい	ものおもわしい	i	0	0	pensive; meditative; wistful
+	モフる;もふる	5	0	0	to stroke (something fluffy); to rub; to pat
+もたれ合い;凭れ合い	もたれあい		0	0	relying on each each; looking after each other
+もたれ合う;凭れ合う	もたれあう	5	0	0	to lean against each other|to rely on each other; to depend on each other; to scratch each other's backs
+持ちなめ	もちなめ		0	0	having a card in one's hand that matches the bottom card of the draw pile
+モーリシャス共和国	モーリシャスきょうわこく		0	0	Republic of Mauritius
+モーリタニア・イスラム共和国	モーリタニアイスラムきょうわこく		0	0	Islamic Republic of Mauritania
+モナコ公国	モナコこうこく		0	0	Principality of Monaco
+モルディブ共和国	モルディブきょうわこく		0	0	Republic of Maldives
+モルドバ共和国	モルドバきょうわこく		0	0	Republic of Moldova
+モロッコ王国	モロッコおうこく		0	0	Kingdom of Morocco
+	モラルパニック;モラル・パニック		0	0	moral panic
+市販本	しはんぼん		0	0	commercially available book
+模擬テスト	もぎテスト		0	0	practice test; practice exam; mock exam
+百塩茶	ももしおちゃ		0	0	reddish-brown
+市中引き回し;市中引き廻し;市中引回し;市中引廻し	しちゅうひきまわし		0	0	parading a criminal through town before their execution (Edo period)
+模擬実験	もぎじっけん		0	0	simulation
+捩摺	もじずり;モジズリ		0	1	Chinese spiranthis (Spiranthes sinensis var. amoena)
+	ものっそい	i	0	0	terrific; staggering; tremendous; incredible|extremely; incredibly; tremendously; terrifically
+持禁;持ち禁	もちきん		0	0	forbidden to take out (e.g. of a book in a library)
+	モノリス		0	0	monolith
+もう一声;もう一越え;もう一越	もうひとこえ		0	0	a bit lower (price)
+市中感染	しちゅうかんせん		0	0	community-acquired infection
+砂糖蜜	さとうみつ		0	0	syrup; treacle; molasses
+持ってけドロボー;持ってけ泥棒	もってけドロボー=持ってけ泥棒;もってけどろぼう=持ってけ泥棒		0	0	it's (so cheap it's) a steal!; take it away, thief
+元立ち	もとだち		0	0	receiver (of an attack during kendo practice)
+モダニズム建築	モダニズムけんちく		0	0	modernist architecture; modern architecture
+市民記者	しみんきしゃ		0	0	citizen journalist
+市民ジャーナリズム	しみんジャーナリズム		0	0	citizen journalism
+木材流送	もくざいりゅうそう		0	0	sending logs downstream bound together in rafts; floating bound timber downstream; timber rafting
+脂肪症	しぼうしょう		0	0	adiposis; lipidosis; steatosis
+脂肪過多	しぼうかた		0	0	obesity; excess of fat
+砂かぶり席	すなかぶりせき		0	0	ringside seat
+杢グレー	もくグレー		0	0	heather grey
+問題ない;問題無い	もんだいない	i	3	0	no problem; all right; not an issue; unobjectionable
+砂の長城	すなのちょうじょう		0	0	Great Wall of Sand (Chinese land reclamation project in the Spratly Islands)
+猛ダッシュ	もうダッシュ		0	0	frantic dash; rushing at full speed
+妄言	もうげん;ぼうげん		0	0	reckless remark; rash remark; thoughtless words; falsehood

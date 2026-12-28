@@ -1,0 +1,1683 @@
+悪どい	あくどい	i	0	1	gaudy; showy; garish; loud|crooked; vicious; wicked; nasty
+太々しい;太太しい	ふてぶてしい	i	0	1	impudent; brazen; shameless; bold
+ＪＩＳ	ジス;ジェーアイエス		3	0	Japanese Industrial Standards; JIS
+ＪＡＳ	ジャス		3	0	Japanese Agricultural Standard; JAS
+洪牙利;匈牙利	ハンガリー		0	1	Hungary
+悪;惡	あく		7	0	evil; wickedness|(role of) the villain (in theatre, etc.); the bad guy
+悪	わる;ワル		0	0	wicked person; evil person; scoundrel; bad guy|bad thing; mischief
+悪い;惡い;惡るい	わるい	i	6	0	bad; poor; undesirable|poor (quality); inferior; insufficient|evil; sinful|ugly; not beautiful|at fault; to blame; in the wrong
+悪く言う	わるくいう	5	0	0	to speak badly (of); to speak ill (of); to bad-mouth
+悪さ	わるさ		5	0	badness; mean mischief
+悪しからず;不悪	あしからず		5	1	don't get me wrong, but ...; I'm sorry
+悪たれ	あくたれ		0	0	rowdiness; rowdy (person or event)
+悪たれる	あくたれる	1	0	0	to do mischief; to use abusive language
+悪たれ口	あくたれぐち		0	0	abuse; insult; slander; evil speaking
+悪に傾く	あくにかたむく	5	0	0	to be inclined to evil
+悪の巷	あくのちまた		0	0	skid row; underworld
+悪意	あくい		6	0	ill will; spite; evil intention; malice|bad meaning|mala fides; bad faith; criminal intent to deceive|malice
+悪衣	あくい		0	0	shabby clothes
+悪因悪果	あくいんあっか		0	0	sow evil and reap evil; evil acts bring evil outcomes
+悪因縁	あくいんねん		0	0	evil destiny
+悪運	あくうん		0	0	undeserved good luck; luck of the devil; dumb luck|bad luck
+悪影響	あくえいきょう		3	0	bad influence; negative influence
+悪疫	あくえき		0	0	epidemic
+悪縁	あくえん		0	0	evil destiny or connection; unfortunate love
+悪化;あっ化	あっか		7	0	(suffer) deterioration; growing worse; aggravation; degeneration
+悪果	あっか		0	0	bad results
+悪貨	あっか;あくか		0	0	bad money
+悪ガキ;悪餓鬼;悪がき	わるガキ=悪ガキ;わるがき=悪餓鬼,悪がき		0	0	brat
+悪寒	おかん		5	0	chill; shakes; ague
+悪感	あっかん;あくかん		0	0	ill feeling; ill will; antipathy; animosity
+悪感化	あっかんか		0	0	evil influence
+悪気	わるぎ		5	0	ill will; malice; evil intent
+悪鬼	あっき		0	0	evil spirit; demon; devil
+悪戯;惡戲	いたずら;いたづら;イタズラ		5	1	mischief; prank; trick; practical joke|pastime; hobby|playing with (a lighter, etc.); fooling around with; messing around with; amusing oneself with|lewd behaviour; sexual misconduct; sexual assault; molestation
+いたずらっ子;悪戯っ子;悪戯子	いたずらっこ		0	0	mischievous child; scamp; rascal|elf; imp
+いたずら者;悪戯者;徒者	いたずらもの		0	0	mischief-maker; trickster; prankster
+いたずら小僧;イタズラ小僧;悪戯小僧	いたずらこぞう=いたずら小僧,悪戯小僧;イタズラこぞう=イタズラ小僧		0	0	mischievous boy
+悪戯盛り;いたずら盛り	いたずらざかり		0	0	mischievous age
+悪戯着	いたずらぎ		0	0	rompers; play suit
+悪戯坊主;いたずら坊主	いたずらぼうず		0	0	mischievous boy; troublemaker; pesky kids
+悪逆;悪虐	あくぎゃく		0	0	atrocity
+悪逆無道;悪虐無道	あくぎゃくむどう;あくぎゃくぶとう;あくぎゃくぶどう		0	0	treacherous; heinous; treasonous; atrocious
+悪球	あっきゅう		0	0	hard ball to hit; bad pitch
+悪びれる;悪怯れる	わるびれる	1	0	0	to act timid (about doing); to show diffidence; to feel ashamed; to feel guilty
+悪玉	あくだま;あくたま		1	0	bad character; bad person; villain; baddie
+悪形;悪方	あくがた;あくけい		0	0	villain's part|bad shape (shogi, othello)
+悪賢い	わるがしこい	i	5	0	cunning; crafty; wily; sly
+悪言	あくげん;あくごん		0	0	uncomplimentary remarks; slander
+悪口雑言	あっこうぞうごん		0	0	all kinds of malicious gossip; heaping verbal abuse (on); cursing and swearing (words)
+悪巧み;悪だくみ	わるだくみ		0	0	wiles; sinister design; trick; conspiracy
+悪妻	あくさい		0	0	bad wife
+悪材料	あくざいりょう		0	0	adverse stock market factor; bearish market factor|negative factor
+悪策	あくさく		0	0	poor policy; poor plan
+悪事	あくじ		6	0	evil deed; wrongdoing; crime; vice|misfortune; calamity
+悪疾	あくしつ		0	0	malignant disease; virulent disease
+悪質	あくしつ		7	0	malicious; vicious; malignant; underhanded|shoddy; inferior; poor-quality; second-rate
+悪質化	あくしつか		0	0	worsening
+悪者	わるもの		6	0	bad guy; villain; evildoer; scoundrel
+悪手	あくしゅ		0	0	bad move (in chess, shogi, etc.)
+悪趣味	あくしゅみ		0	0	bad taste
+悪酒	あくしゅ		0	0	cheap liquor
+悪習	あくしゅう		1	0	bad habit; bad custom; evil practice; vice
+悪習慣	あくしゅうかん		0	0	bad habit; evil practices
+悪臭	あくしゅう		4	0	stink; bad odor; bad odour; stench
+悪循環	あくじゅんかん		6	0	vicious circle; vicious cycle
+悪所	あくしょ		0	0	dangerous area; perilous road|red-light district; house of ill repute; brothel
+悪書	あくしょ		0	0	harmful book
+悪女	あくじょ		6	0	wicked woman|ugly woman
+悪症	あくしょう		0	0	malignant or virulent disease
+悪乗り;悪のり;悪ノリ	わるのり=悪乗り,悪のり;わるノリ=悪ノリ		0	0	getting carried away; going too far; overdoing
+悪場	わるば		0	0	dangerous spot
+悪条件	あくじょうけん		1	0	unfavorable conditions; unfavourable conditions
+悪心	あくしん		0	0	evil thought; malicious motive
+悪心	おしん		0	0	nausea; urge to vomit
+悪神	あくじん		0	0	evil god
+悪人	あくにん		6	0	bad person; villain; scoundrel; wrongdoer
+悪推量	わるずいりょう		0	0	distrust; unjust suspicion
+悪水	あくすい		0	0	undrinkable water
+悪酔い;悪酔	わるよい		0	0	drunken sickness; getting sick from drinking|drunken frenzy; becoming violent or disorderly when drunk
+悪性	あくしょう		0	0	evil nature; licentiousness; lewdness
+悪性	あくせい		4	0	malignant (cancer); virulent; pernicious (anemia, anaemia)
+悪性リンパ腫;悪性リンパしゅ	あくせいリンパしゅ		0	0	malignant lymphoma
+悪性腫瘍	あくせいしゅよう		0	0	malignant tumor; malignant tumour
+悪性度	あくせいど		0	0	malignancy
+悪政	あくせい		1	0	misgovernment; misrule; bad government
+悪声	あくせい		0	0	bad voice; evil speaking
+悪税	あくぜい		0	0	irrational tax
+悪舌	あくぜつ;あくした		0	0	evil tongue; gossip
+悪戦	あくせん		0	0	hard fighting; close contest
+悪戦苦闘	あくせんくとう		1	0	hard fighting; hard struggle; fighting against heavy odds
+悪銭	あくせん		0	0	ill-gotten money; bad coin
+悪僧	あくそう		0	0	dissolute priest; depraved monk|ferocious warrior monk
+悪相	あくそう		0	0	evil countenance
+悪騒ぎ	わるさわぎ		0	0	making an excessive fuss; disorderly merrymaking
+悪あがき;悪足掻き;悪足搔き	わるあがき		0	0	useless resistance; vain struggle
+悪太郎	あくたろう		0	0	stupid brat; mischievous kid; troublemaker
+悪態	あくたい		1	0	abusive language
+悪態をつく	あくたいをつく	5	0	0	to use abusive language; to curse; to call someone names
+悪達者	わるだっしゃ		0	0	fast slipshod work
+悪天	あくてん		0	0	bad weather
+悪天候	あくてんこう		4	0	bad weather
+悪天使	あくてんし		0	0	evil angels
+悪徒	あくと		0	0	rascal; scoundrel; villain
+悪党	あくとう		1	0	scoundrel; rascal; villain
+悪投	あくとう		0	0	wild pitch
+悪童	あくどう		1	0	bad boy; naughty child; brat
+悪道	あくどう		0	0	wrong course; evil course
+悪徳	あくとく		4	0	vice; immorality; corruption
+悪熱	おねつ		0	0	fever following a chill
+悪念	あくねん		0	0	evil thought; malicious motive; spite
+悪婆	あくば		0	0	mean old woman
+悪罵	あくば		0	0	curse; vilification
+悪筆	あくひつ		0	0	poor handwriting
+悪評	あくひょう		1	0	bad reputation; infamy; ill repute; unfavorable criticism
+悪病	あくびょう		0	0	bad disease; malignant disease
+悪婦	あくふ		0	0	wicked woman
+悪風	あくふう		0	0	vice; bad manners; evil customs|storm; raging winds
+悪文	あくぶん		0	0	bad style; poor writing
+悪平等	あくびょうどう		0	0	misguided equality; misconceived equality; leaning over backwards to be impartial
+悪弊	あくへい		1	0	vice; abuse; evil
+悪法	あくほう		1	0	bad law
+悪魔	あくま		7	0	devil; demon; fiend|Satan; the Devil|Māra; evil spirits or forces that hinder one's path to enlightenment
+悪魔払い	あくまばらい		0	0	exorcism
+悪夢	あくむ		6	0	nightmare; bad dream
+悪役	あくやく		4	0	villain; baddie; the villain's part
+悪友	あくゆう		0	0	undesirable friend; bad company; bad companion; bad influence|partner-in-crime (i.e. good friend); close friend; buddy
+悪遊び	わるあそび		0	0	prank; evil pleasures; gambling
+悪用	あくよう		6	0	abuse; misuse; perversion
+悪令	あくれい		0	0	bad decree
+悪例	あくれい		0	0	bad example; bad precedent
+悪路	あくろ		1	0	bad road
+悪露	おろ		0	0	lochia; post-natal vaginal discharge
+悪ふざけ;悪巫山戯	わるふざけ		1	0	prank; practical joke; horseplay; mischievous trick
+悪洒落;悪じゃれ;悪戯	わるじゃれ;あくぎ=悪戯;わるざれ=悪戯		0	0	offensive joke
+悪辣;悪らつ	あくらつ		0	0	crafty; vicious; unscrupulous; sharp
+凹溜まり;窪溜まり	くぼたまり		0	0	hollow; pond in a hollow
+横	よこ;ヨコ		7	0	horizontal (as opposed to vertical); lying down|side-to-side (as opposed to front-to-back); width; breadth|side (of a box, etc.)|beside; aside; next to|unconnected
+横たえる	よこたえる	1	1	0	to lay down|to wear (a sword, etc.) at one's side
+横たわる	よこたわる	5	6	0	to lie down; to stretch out|to lie ahead (of danger, difficulty, etc.); to lie in wait
+横っ腹	よこっぱら		0	0	side; flank
+横っ面	よこっつら		0	0	side of face
+横溢	おういつ		0	0	overflowing; inundation
+横泳ぎ	よこおよぎ		0	0	sidestroke (swimming)
+横臥	おうが		0	0	lying on one's side
+横隔膜;横膈膜	おうかくまく		0	0	diaphragm
+横顔	よこがお		6	0	profile; face in profile; face seen from the side|(personal) profile; (biographical) sketch; outline (of someone's life)
+横議	おうぎ		0	0	arguing persistently
+横筋	よこすじ		0	0	transversal; lateral stripes
+横穴	よこあな;おうけつ		1	0	cave; tunnel|tunnel tomb (Kofun period)
+横向き	よこむき		1	0	turning sideways; landscape orientation
+横向く	よこむく	5	0	0	to turn sideways
+横好き	よこずき		0	0	being crazy about something, but not be good at it
+横綱	よこづな		7	0	yokozuna (highest rank in sumo); grand champion|best in its field; crème de la crème; cream of the crop
+横行	おうこう;おうぎょう		4	0	walking sideways; staggering; striding|being rampant; being widespread; being prevalent
+横降り	よこぶり		0	0	driving rain
+横合い	よこあい		0	0	side; flank
+横座標	おうざひょう		0	0	abscissa
+横死	おうし		0	0	violent (tragic or accidental) death; dog's death
+横軸	よこじく		1	0	abscissa; horizontal axis|horizontal scroll
+横縞	よこじま		0	0	horizontal stripes; lateral stripes
+横車	よこぐるま		1	0	perverseness; obstinacy; something unreasonable (like pushing a cart from the side (instead of from behind))|side wheel throw (judo)
+横取り	よこどり		6	0	snatching; stealing; seizure; usurpation
+横書き;横書	よこがき		6	0	writing horizontally; horizontal writing
+横切る;横ぎる	よこぎる	5	6	0	to cross (e.g. road); to traverse
+横線	おうせん;よこせん		4	0	horizontal line
+横隊	おうたい		0	0	rank; line
+横奪	おうだつ		0	0	misappropriation; embezzlement
+横断	おうだん		7	0	crossing; traversing|traversing horizontally; passing west to east (or east to west)|cutting horizontally
+横断歩道	おうだんほどう		6	0	pedestrian crossing; crosswalk
+横着	おうちゃく		5	0	laziness; shirking|impudent; brazenly dishonest
+横長	よこなが		0	0	oblong; landscape orientation
+横笛	よこぶえ;おうてき;ようじょう;おうじゃく		0	0	transverse flute (e.g. a fife)
+横転	おうてん		4	0	toppling sideways; turning sideways; falling over sideways|barrel roll
+横道	よこみち		6	0	byway; side street; cross street|wrong way; digression
+横波	よこなみ;おうは		1	0	transverse wave|beam sea
+横付け;横づけ	よこづけ		1	0	bringing alongside (ship, vehicle, etc.); coming alongside; mooring
+横幅	よこはば		1	0	breadth; width
+横腹	よこばら		0	0	side; flank
+横文	おうぶん		0	0	horizontal (Western) writing
+横文字	よこもじ		6	0	horizontal script (esp. of a European language); European writing; Roman letters|European language; Western language
+横柄;押柄	おうへい		1	0	arrogant; haughty; insolent
+横並び現象	よこならびげんしょう		0	0	herd instincts
+横抱き	よこだき		0	0	carrying (child) under arm
+横暴	おうぼう		4	0	violence; oppression; high-handedness; tyranny
+横面	よこつら		0	0	side of face
+横木	よこき;よこぎ		0	0	crosspiece; bar; rail
+横目	よこめ		4	0	sidelong glance|short grain (paper)
+横様	よこざま;よこさま		0	0	wickedness; sideways; unreasonable
+横流し	よこながし		1	0	diversion into illegal channels; putting on the black market; selling through illegal channels
+横流れ	よこながれ		0	0	flowing into the black market
+横領	おうりょう		5	0	embezzlement; misappropriation; usurpation
+横恋慕	よこれんぼ		0	0	illicit love
+怪しからん	けしからん		0	1	outrageous; scandalous; inexcusable; disgraceful
+怪しげ	あやしげ		1	0	questionable; doubtful; suspicious
+怪しむ	あやしむ	5	6	0	to suspect
+怪異	かいい		0	0	mystery; curiosity; strangeness; monstrosity|ghost; monster; apparition; phantom
+怪我	けが;ケガ		5	1	injury (to animate object); hurt
+けが人;怪我人;ケガ人	けがにん=けが人,怪我人;ケガにん=ケガ人		3	0	wounded person; injured person
+怪奇	かいき		6	0	bizarre; strange; weird; mysterious|grotesque
+怪傑	かいけつ		0	0	person of extraordinary talent; wonder; marvel
+怪死	かいし		0	0	mysterious death
+怪事件	かいじけん		0	0	mystery case
+怪獣	かいじゅう		4	0	monster
+怪人	かいじん		1	0	mysterious person
+怪人物	かいじんぶつ		0	0	mysterious person
+怪談	かいだん		4	0	ghost story
+怪盗	かいとう		1	0	mysterious thief; phantom thief
+怪物	かいぶつ		4	0	monster
+怪文書	かいぶんしょ		1	0	dubious document; anonymous document containing defamatory statements
+怪聞	かいぶん		0	0	strange rumor; strange rumour; scandal
+怪力	かいりき		0	0	superhuman strength
+怪力乱神	かいりょくらんしん;かいりきらんしん		0	0	supernatural things; unnatural phenomena; spirits and demons
+怪訝	けげん		0	0	dubious; puzzled; suspicious
+攪拌;撹拌	かくはん;こうはん		0	0	agitation; stirring; whipping; beating
+株	かぶ		7	0	stock; share|stump|(clump of) roots; plant with attached roots or stem|strain (of bacteria, etc.)|stock company; corporation; kabushiki kaisha; KK
+株が下がる	かぶがさがる	5	0	0	to fall in public esteem; to fall in value (stocks)
+株が上がる	かぶがあがる	5	0	0	to rise in esteem; to become popular|to rise in value (stocks)
+株価	かぶか		5	0	stock prices
+株券	かぶけん		5	0	stock certificate
+株式	かぶしき		7	0	share (in a company); stock
+株式会社	かぶしきがいしゃ		5	0	stock company; corporation; kabushiki kaisha; KK
+株式公開	かぶしきこうかい		0	0	stock offering (to the public)
+株式取引所	かぶしきとりひきじょ		0	0	stock exchange
+株主	かぶぬし		7	0	shareholder; stockholder
+株主総会	かぶぬしそうかい		0	0	general meeting of stockholders
+耐える;堪える	たえる	1	7	0	to bear; to stand; to endure; to put up with|to support; to withstand; to resist; to brave|to be fit for; to be equal to
+堪え兼ねる;耐兼ねる;堪えかねる	たえかねる	1	0	0	to be unable to endure; to be unable to stand (something); to lose patience
+堪らない	たまらない	i	5	1	intolerable; unbearable; unendurable|irresistible; tremendous; out of this world|cannot help (doing); cannot but do; anxious to do
+堪忍;勘忍	かんにん		0	0	patience; forbearance; endurance; tolerance|forgiveness; pardon
+堪忍袋の緒が切れる	かんにんぶくろのおがきれる	1	0	0	to be out of patience; to be unable to put up with something anymore
+堪能	たんのう		4	0	proficient; skillful|enjoying; satisfaction; satiation; having one's fill (of)
+努める;勉める;力める	つとめる	1	7	0	to endeavor (endeavour); to try; to strive; to make an effort
+凹み;窪み	くぼみ;へこみ=凹み		5	0	hollow; cavity; dent; depression
+窪む;凹む	くぼむ	5	0	0	to cave in; to become depressed; to sink
+渓間;谿間;溪間	けいかん		0	0	ravine
+渓谷;谿谷;溪谷	けいこく		4	0	valley (with a river running through it); gorge; ravine; canyon
+杭;杙;株	くい		4	0	stake; post; pile; picket
+洪水	こうずい		7	0	flood; flooding
+洪積	こうせき		0	0	diluvial epoch
+洪積層	こうせきそう		0	0	diluvium; diluvial formation
+航宇	こうう		0	0	aerospace
+航海	こうかい		7	0	(sea) voyage; navigation; sailing; passage
+航海日誌	こうかいにっし		0	0	ship's log; logbook
+航空	こうくう		7	0	aviation; flying
+航空宇宙技術研究所	こうくううちゅうぎじゅつけんきゅうじょ		1	0	National Aerospace Laboratory; NAL
+航空宇宙工業	こうくううちゅうこうぎょう		0	0	aerospace industry
+航空会社	こうくうがいしゃ		3	0	airline company
+航空管理	こうくうかんり		0	0	air traffic control
+航空機	こうくうき		7	0	aircraft
+航空券	こうくうけん		5	0	airline ticket; plane ticket; air ticket
+航空攻撃	こうくうこうげき		0	0	air strike
+航空書簡	こうくうしょかん		0	0	aerogramme; air letter
+航空便	こうくうびん		6	0	airmail; air mail|air service; air transport (of goods)
+航空母艦	こうくうぼかん		1	0	aircraft carrier
+航空優勢	こうくうゆうせい		0	0	air superiority
+航行	こうこう		5	0	cruise; navigation; sailing
+航跡	こうせき		1	0	wake (of boat)
+航続	こうぞく		0	0	cruising; flight
+航程	こうてい		0	0	run (of a ship); sail; flight
+航法	こうほう		4	0	sailing; navigation
+航路	こうろ		7	0	(air or sea) route; course; line; run
+断ち割る;裁ち割る;截ち割る	たちわる	5	0	0	to cut open; to cut apart; to divide; to split
+裁つ;截つ	たつ	5	5	0	to cut (cloth)
+坂;阪	さか		7	0	slope; incline; hill|milestone; (age) mark
+阪神	はんしん		5	0	Osaka-Kobe|Hanshin (company name: railway, dept. store, baseball team, etc.)
+阪神大震災	はんしんだいしんさい		0	0	the Great Hanshin Earthquake (January 17, 1995)
+失う;喪う	うしなう	5	7	0	to lose|to miss (a change, opportunity)|to lose (a loved one); to be bereaved of|to concede (goals, points, etc.)
+邪;横しま;邪ま	よこしま		4	0	wicked; evil
+邪悪	じゃあく		1	0	wicked; evil
+邪鬼	じゃき		0	0	devil; imp; evil spirit
+邪教	じゃきょう		0	0	heretical religion; damaging religion; heresy
+邪険;邪慳	じゃけん		1	1	cruelty; hard-heartedness
+邪宗	じゃしゅう		0	0	heresy; dangerous religion
+邪推	じゃすい		0	0	distrust; unjust suspicion
+邪道	じゃどう		1	0	improper way (of doing); wrong way; unorthodox method|evil course; evil path; heresy
+邪魔	じゃま		6	0	hindrance; obstacle; nuisance; disturbance|to visit (someone's home)|demon who hinders Buddhist training; demon who obstructs sentient beings from maintaining moral behaviour
+邪魔者;邪魔物;じゃま者	じゃまもの		0	0	obstacle; hindrance; impediment; obstruction|nuisance; bore; burden
+邪魔くさい;邪魔臭い	じゃまくさい	i	0	0	troublesome; pain in the butt
+循環	じゅんかん		7	0	circulation; rotation; cycle; loop
+薪;焚き木;たき木	まき=薪;たきぎ		4	0	piece(s) of firewood (esp. chopped or split from logs)|kindling (twigs, branches, etc.); firewood
+薪水	しんすい		0	0	fuel and water; firewood and water|gathering firewood and drawing water; kitchen work; housework
+薪炭	しんたん		1	0	wood and charcoal; fuel
+親;祖	おや		7	0	parent; parents; mother and father|dealer (in cards, mahjong, etc.); banker|founder; inventor|(pet) owner|key; parent (organization); main
+親しい	したしい	i	6	0	close (e.g. friend); familiar; friendly; intimate|familiar (e.g. story); well-known (to one)|close (relatives); closely related
+親しみやすい;親しみ易い	したしみやすい	i	0	0	friendly; easy to get on with; easy to talk to; easy to like
+親しむ	したしむ	5	7	0	to be intimate with; to befriend
+親の七光り;親の七光	おやのななひかり		0	0	benefiting from the fame or influence of a parent; riding a parent's coat-tails
+親愛	しんあい		6	0	deep affection|dear; beloved
+親衛	しんえい		4	0	monarch's guards
+親画面	おやがめん		0	0	main screen; parent screen
+親局	おやきょく		0	0	key station (broadcasting); flagship station|master station
+親玉	おやだま		1	0	boss; chief; head
+親近感	しんきんかん		4	0	affinity; feeling of closeness (with someone); feeling of kinship
+親元;親許;親もと	おやもと		1	0	one's parents' home
+親孝行	おやこうこう		6	0	filial piety; being kind to one's parents; taking care of one's parents
+親子	おやこ;しんし		7	0	parent and child
+親子丼;母娘丼	おやこどん;おやこどんぶり		0	0	oyakodon; chicken and egg on rice|threesome including a mother and her daughter
+親指;おや指	おやゆび		6	0	thumb
+親字	おやじ		0	0	entry kanji in a kanji dictionary
+親譲り	おやゆずり		1	0	inheritance from a parent
+親身	しんみ		1	0	relation; relative|kind; cordial
+親戚;親せき	しんせき		6	0	relative; relation; kin
+親戚知己	しんせきちき		0	0	relatives and acquaintances
+親切;深切	しんせつ		6	0	kind; gentle; considerate; generous
+親善	しんぜん		7	0	friendship; goodwill; friendly relations; amity
+親族	しんぞく		7	0	relative; relation
+親知らず;親不知	おやしらず		0	0	wisdom tooth|not knowing who your parents are; person who doesn't know who their parents are
+親展	しんてん		0	0	confidential
+親日	しんにち		6	0	pro-Japanese
+親バカ;親ばか;親馬鹿	おやバカ=親バカ;おやばか=親ばか,親馬鹿		0	0	over-fond parent; doting parent
+親不孝;親不幸	おやふこう		5	0	lack of filial piety; disobedience to one's parents
+親父;親爺;老爺;親仁	おやじ;ろうや=老爺;しんぷ=親父		4	0	one's father; old man; one's boss
+親分	おやぶん		4	0	boss; leader; kingpin; chief
+親方	おやかた;おやがた		5	0	master; boss; chief; foreman|stable master|craftsman; artisan
+親睦	しんぼく		5	0	friendship; amity
+親睦会;親ぼく会	しんぼくかい		0	0	informal social gathering; convivial meeting; get-together
+親密	しんみつ		6	0	intimacy; friendship
+親密感	しんみつかん		0	0	feeling of affinity; friendship
+親友	しんゆう		6	0	close friend; bosom (old, intimate) friend; buddy; crony
+親類	しんるい		7	0	relative; relation; kin
+親和	しんわ		1	0	friendship; fellowship
+親和性	しんわせい		0	0	affinity
+切り口;切口;截り口	きりくち		4	0	cut end; section; opening; slit|point of view; (different) perspective; new approach
+切断;截断;接断	せつだん;さいだん=截断		6	0	cutting; severance; section; amputation
+禅;禪	ぜん		6	0	dhyana (profound meditation)|Zen (Buddhism)
+措辞	そじ		0	0	wording; phraseology; diction
+措置	そち		7	0	measure; step; action
+喪	も;そう		1	0	mourning
+喪家	そうか		0	0	homeless; family in mourning
+喪祭	そうさい		0	0	funerals and festivals
+喪失	そうしつ		6	0	loss; forfeit
+喪主	もしゅ		5	0	chief mourner
+喪章	もしょう		1	0	mourning band; mourning ribbon
+喪神;喪心	そうしん		0	0	absent-mindedness; stupor; stupefaction; abstraction|fainting
+喪中	もちゅう		0	0	in mourning
+喪服	もふく		1	0	mourning dress
+憎い;悪い	にくい	i	1	0	hateful; abominable; poor-looking; detestable|amazing; fantastic; admirable; lovely
+憎む;悪む	にくむ	5	6	0	to hate; to detest
+太い	ふとい	i	6	0	fat; thick|deep (of a voice); thick; sonorous|daring; shameless; brazen; audacious
+太った;肥った	ふとった		0	0	plump; fat; chubby; stout
+太っちょ	ふとっちょ		0	0	fatty; fatso
+太っ腹	ふとっぱら		4	0	generous; magnanimous; big-hearted; broad-minded
+太る;肥る	ふとる	5	6	0	to put on weight; to gain weight; to grow fat; to get stout
+太マラ	ふとマラ		0	1	big penis
+太極拳	たいきょくけん		0	0	grand ultimate fist; Tai Chi Chuan
+太古	たいこ		1	0	ancient times
+太もも;太股;太腿	ふともも;フトモモ		3	0	thigh|buttocks; arse; ass; butt
+太鼓	たいこ		7	0	drum
+太鼓判	たいこばん		1	0	large seal; large stamp|seal of approval; guarantee; endorsement
+太字	ふとじ		1	0	boldface; bold-type; thick characters
+太書き	ふとがき		0	0	broad-pointed (of writing instruments)
+太祖;大祖	たいそ		0	0	founder; progenitor; emperor
+太刀;大刀;横刀	たち;だいとう=大刀,横刀		1	0	long sword (esp. the tachi, worn on the hip edge down by samurai); large sword|straight single-edged Japanese sword (from the mid-Heian period or earlier)|guandao; Chinese glaive
+太刀打ち	たちうち		1	0	crossing swords|competing against; contending with; fighting against
+太平洋;大平洋	たいへいよう		5	0	Pacific Ocean
+太陽	たいよう		7	0	sun
+太陽光線	たいようこうせん		0	0	sunlight; rays of the Sun
+太陽光発電	たいようこうはつでん		0	0	solar power (generation)
+太陽暦	たいようれき		0	0	solar calendar
+箪笥;簞笥	たんす;タンス		6	1	chest of drawers; bureau; cabinet; tansu
+断ち切る;断切る;截ち切る;裁ち切る;絶ちきる	たちきる	5	1	0	to cut apart (cloth, paper, etc.)|to sever (ties); to break off (relationship); to overcome (habit, addiction)|to cut off (enemy's retreat); to block (road, etc.); to disconnect
+猪	いのしし;イノシシ		5	1	wild boar; wild pig
+猪口	ちょこ;ちょく		1	1	sake cup|small deep porcelain bowl for serving food
+猪口才	ちょこざい		0	0	impertinent; impudent; saucy; cheeky
+猪首	いくび		0	0	bull neck
+猪突	ちょとつ		0	0	recklessness; foolhardiness
+猪突猛進	ちょとつもうしん		0	0	headlong rush; rushing recklessly
+爪	つめ		6	0	nail (e.g. fingernail, toenail); claw; talon; hoof|plectrum; pick|hook; clasp
+爪で拾って箕で零す	つめでひろってみでこぼす		0	0	penny wise and pound foolish
+爪跡;爪痕;爪あと;つめ跡;ツメ跡	つめあと=爪跡,爪痕,爪あと,つめ跡;ツメあと=ツメ跡		0	0	fingernail mark; scratch|scars (e.g. of war); traces (of damage); ravages; after-effects
+つま先;爪先	つまさき		3	0	toes; tips of the toes; toe of a shoe, sock, etc.
+つま先で歩く;爪先で歩く	つまさきであるく	5	0	0	to tiptoe
+爪弾き	つまはじき		0	0	black sheep (of a family); ostracism
+爪楊枝;妻楊枝	つまようじ		5	0	toothpick
+爪立ち	つまだち		0	0	standing on tiptoes
+努めて;勉めて;力めて	つとめて		5	0	as much as possible; as far as possible; to the best of one's ability; diligently
+努力	どりょく		7	0	effort; exertion; endeavour; endeavor
+努力家	どりょくか		0	0	hard worker; hardworking person
+倒す;斃す;殪す;仆す	たおす	5	6	0	to throw down; to bring down; to blow down; to fell|to kill; to defeat; to beat|to overthrow; to trip up; to ruin|to leave unpaid; to cheat
+匪賊	ひぞく		0	0	bandit; rebel
+匪団	ひだん		0	0	bandit gang
+匪徒	ひと		0	0	bandit
+匪躬	ひきゅう		0	0	self-sacrificing service
+訪ねる	たずねる	1	7	0	to visit; to call on; to pay a visit to
+訪れる	おとずれる;おとづれる	1	6	0	to visit; to call on|to arrive (season, time, situation, etc.); to come; to appear
+訪客	ほうきゃく;ほうかく		0	0	visitor; guest
+訪日	ほうにち		5	0	visit to Japan
+訪米	ほうべい		5	0	visit to America
+訪問	ほうもん		7	0	call; visit
+鮪	まぐろ;しび;マグロ		5	1	tuna (edible fish, Thunnus spp.); tunny|Pacific bluefin tuna (edible fish, Thunnus orientalis)|dead lay; starfish; person who is inactive during sexual intercourse
+鮪釣り	まぐろつり		0	0	tuna fishing
+未	ひつじ		3	0	the Sheep (eighth sign of the Chinese zodiac); the Ram; the Goat
+未だ	まだ;いまだ		5	1	still; as yet; only|(not) yet|more; (more) still|at least; comparatively; relatively|unfinished; incomplete; not yet done
+未だし	いまだし		0	0	something to be desired
+未だに;今だに	いまだに		0	0	still; even now; to this day
+未だ未だ	まだまだ		3	1	still; much more; (not) yet|still a long way to go; still a long way off; not there yet
+未解決	みかいけつ		4	0	unsettled; pending; unresolved
+未解決問題	みかいけつもんだい		0	0	unresolved problem
+未開	みかい		6	0	uncivilized; uncivilised; primitive; savage|undeveloped (land); unexplored (territory, field, etc.)|unbloomed (flower)
+未開墾	みかいこん		0	0	uncultivated
+未開墾地	みかいこんち		0	0	virgin soil; uncultivated land
+未開拓	みかいたく		1	0	undeveloped (area); unexplored (field of study); wild (areas); untapped area
+未開拓地	みかいたくち		0	0	undeveloped area
+未開発	みかいはつ		1	0	undeveloped (countries); backward; unentered
+未確定	みかくてい		0	0	unsettled; pending
+未確認飛行物体	みかくにんひこうぶったい		0	0	unidentified flying object; UFO
+未刊	みかん		0	0	unpublished
+未刊行	みかんこう		0	0	unpublished
+未完	みかん		1	0	incomplete; unfinished
+未完成	みかんせい		1	0	incompletion; incomplete; unfinished
+未帰還者	みきかんしゃ		0	0	unrepatriated person
+未記入	みきにゅう		0	0	blank (book)
+未教育	みきょういく		0	0	untrained
+未経過	みけいか		0	0	unexpired
+未経験	みけいけん		1	0	inexperienced
+未経験者	みけいけんしゃ		0	0	inexperienced person
+未決	みけつ		1	0	pending; undecided|unconvicted; awaiting judgement
+未決監	みけつかん		0	0	detention prison
+未決済	みけっさい		0	0	outstanding (account)
+未決算	みけっさん		0	0	outstanding (account)
+未決囚	みけつしゅう		0	0	unconvicted prisoner; prisoner under trial
+未決定	みけってい		0	0	undecided
+未見	みけん		0	0	not yet seen; unseen; unacquainted; unknown
+未公表	みこうひょう		0	0	not yet officially announced
+未耕地	みこうち		0	0	uncultivated land
+未墾	みこん		0	0	uncultivated; wild
+未墾地	みこんち		0	0	uncultivated land
+未婚	みこん		6	0	unmarried; not yet married
+未婚者	みこんしゃ		0	0	unmarried person
+未済	みさい		0	0	executory; unpaid
+未使用	みしよう		0	0	unused
+未収	みしゅう		1	0	accrued; outstanding
+未収載	みしゅうさい		0	0	unlisted
+未収入金	みしゅうにゅうきん		0	0	accounts receivable
+未就学児童	みしゅうがくじどう		0	0	preschool child
+未熟	みじゅく		6	0	unripe; green|inexperienced; immature; unskilled
+未熟児	みじゅくじ		4	0	premature baby
+未熟者	みじゅくもの		0	0	green hand; novice
+未処置	みしょち		0	0	untreated
+未処分	みしょぶん		0	0	unsettled; unfinished; undivided (profits)
+未消化	みしょうか		0	0	undigested (food)|unfulfilled (orders); unused (funds)
+未詳	みしょう		0	0	unknown; unidentified
+未信者	みしんじゃ		0	0	unbeliever; inquirer
+未進	みしん		0	0	nonpayment of tribute
+未遂	みすい		7	0	failed attempt (at a crime, suicide, etc.)
+未遂罪	みすいざい		0	0	attempted crime
+未成	みせい		0	0	uncompleted; unfinished; crude
+未成年者	みせいねんしゃ		3	0	minor; person under age
+未成品	みせいひん		0	0	unfinished goods
+未製品	みせいひん		0	0	unfinished article
+未設	みせつ		0	0	uninstalled; projected
+未然	みぜん		6	0	before it happens; previously
+未然に防ぐ	みぜんにふせぐ	5	0	0	to prevent; to take precautions
+未然形	みぜんけい		0	0	nai stem (of a Japanese verb); irrealis form; imperfective form
+未組織	みそしき		0	0	unorganized; unorganised
+未知	みち		6	0	not yet known; unknown; strange
+未知数	みちすう		4	0	(an) unknown; unknown number; variable|unknown quantity; not yet known
+未着	みちゃく		0	0	not yet arrived
+未着手	みちゃくしゅ		0	0	(work) not yet started
+未通女	おぼこ		0	1	innocent (esp. of a girl); naive; inexperienced|virgin; maiden|young striped mullet
+未定	みてい		7	0	not yet fixed; undecided; pending
+未定義	みていぎ		0	0	undefined; unspecified
+未定稿	みていこう		0	0	unfinished manuscript
+未登記	みとうき		0	0	unregistered
+未踏査	みとうさ		0	0	unexplored
+未読	みどく		0	0	unread
+未届け	みとどけ		0	0	failing to report; unreported; not officially registered (e.g. spouse)
+未年;ひつじ年	ひつじどし		0	0	year of the Sheep
+未納	みのう		6	0	payment default; overdue on a payment
+未配当	みはいとう		0	0	undivided (profits)
+未発見	みはっけん		0	0	undiscovered; not found; unexplored
+未発行	みはっこう		0	0	unissued
+未発達	みはったつ		0	0	undeveloped
+未発表	みはっぴょう		4	0	unpublished; not yet announced
+未払い;未払	みはらい;みばらい		4	0	unpaid; overdue
+未払い込み	みはらいこみ		0	0	not paid up (capital)
+未払費用	みはらいひよう		0	0	accrued expenses
+未聞	みもん		0	0	unheard
+未亡人	みぼうじん		4	0	widow
+未満	みまん		5	0	less than; under; below
+未明	みめい		7	0	early dawn; grey of morning; gray of morning
+未来	みらい		7	0	the future (usually distant)|future tense|the world to come
+未来完了	みらいかんりょう		0	0	future perfect tense
+未来型	みらいがた		0	0	futuristic
+未来指向;未来志向	みらいしこう		0	0	future oriented
+未来像	みらいぞう		0	0	vision of the future
+未来派	みらいは		1	0	futurism
+未了	みりょう		1	0	unfinished; unfilled (order); unexecuted
+未練	みれん		6	0	lingering attachment; lingering affection; regret; reluctance
+麺;麪	めん		4	0	noodles
+麺類;麪類;麵類	めんるい		0	0	noodles; vermicelli
+問う;訪う	とう	5	7	0	to ask; to inquire|to blame (someone) for; to accuse of; to pursue (question of responsibility); to charge with|to care about; to regard as important|to call into question; to doubt; to question
+夜鷹;蚊母鳥;怪鴟	よたか;ぶんぼちょう=蚊母鳥;ヨタカ		0	1	grey nightjar (Caprimulgus indicus)|nightjar (any bird of family Caprimulgidae); goatsucker|streetwalker; low class prostitute (Edo period)|soba vendors who walk around at night; soba sold by these vendors
+優	やさ		0	0	gentle; affectionate
+優	ゆう		0	0	Excellent (grade); A|superiority; excellence|gentle; graceful; elegant
+優しい	やさしい	i	6	0	tender; kind; gentle; graceful
+優しげ	やさしげ		0	0	gentle; kind; sweet-looking
+優に;裕に	ゆうに		1	0	easily (reach, exceed, etc.); comfortably; amply; fully
+優れた	すぐれた		0	0	great; excellent; outstanding
+優れる;勝れる;傑れる	すぐれる	1	5	0	to surpass; to outstrip; to excel
+優渥	ゆうあく		0	0	gracious
+優位	ゆうい		5	0	predominance; superiority; ascendancy; advantage
+優位性	ゆういせい		0	0	superiority; predominance
+優越	ゆうえつ		1	0	supremacy; predominance; being superior to
+優越感	ゆうえつかん		6	0	superiority complex; sense of superiority
+優越権	ゆうえつけん		0	0	special rights; predominant rights
+優越性	ゆうえつせい		0	0	supremacy; predominance
+優越複合	ゆうえつふくごう		0	0	superiority complex
+優艶;優婉	ゆうえん		0	0	charming; fascinating; beautiful; elegant
+優雅	ゆうが		4	0	elegant; graceful; refined|leisurely; comfortable; easy; carefree
+優遇	ゆうぐう		5	0	favorable treatment; favourable treatment; hospitality; warm reception
+優形	やさがた		0	0	slender figure
+優姿	やさすがた		0	0	graceful figure
+優者	ゆうしゃ		0	0	superior individual
+優秀	ゆうしゅう		7	0	superior; excellent; brilliant; outstanding
+優秀品	ゆうしゅうひん		0	0	high-grade merchandise
+優柔	ゆうじゅう		0	0	indecisive; irresolute; weak
+優柔不断	ゆうじゅうふだん		1	0	indecisiveness; shilly-shally; irresolution; vacillation
+優女	やさおんな;やさめ;ゆうじょ		0	0	gentle woman; affectionate woman|beautiful graceful woman
+優勝	ゆうしょう		7	0	overall victory; championship
+優勝旗	ゆうしょうき		0	0	championship pennant
+優勝者	ゆうしょうしゃ		0	0	prize winner; pennant winner; victor
+優勝馬	ゆうしょうば		0	0	winning horse
+優勝杯	ゆうしょうはい		0	0	championship cup
+優勝劣敗	ゆうしょうれっぱい		0	0	survival of the fittest
+優勢	ゆうせい		7	0	superiority; superior power; predominance; preponderance
+優性	ゆうせい		0	0	dominance|dominant
+優生	ゆうせい		1	0	eugenics
+優生学	ゆうせいがく		0	0	eugenics
+優生結婚	ゆうせいけっこん		0	0	eugenic marriage
+優先	ゆうせん		7	0	preference; priority; precedence
+優先扱い	ゆうせんあつかい		0	0	priority treatment; preferential treatment
+優先外貨	ゆうせんがいか		0	0	preferred foreign currency
+優先株	ゆうせんかぶ		0	0	preferred stock; preference shares
+優先権	ゆうせんけん		1	0	priority; preference; preferential right; right of way
+優先順位	ゆうせんじゅんい		0	0	priority; order of precedence
+優先的	ゆうせんてき		4	0	preferential
+優待	ゆうたい		1	0	preferential treatment; hospitality; warm reception; cordial welcome
+優待券	ゆうたいけん		0	0	complimentary ticket; courtesy card; discount coupon
+優男;やさ男	やさおとこ;やさお		0	0	man with a gentle nature|man of delicate features; man of slender build|effeminate man; feeble man
+優等	ゆうとう		0	0	(academic) excellence; superiority; honors (e.g. graduating with); cum laude
+優等賞	ゆうとうしょう		0	0	honor prize; honour prize
+優等賞状	ゆうとうしょうじょう		0	0	grand-prize diploma
+優等生	ゆうとうせい		6	0	honor student; honours student; model student; prize pupil
+優等卒業生	ゆうとうそつぎょうせい		0	0	honor graduate; honours graduate
+優曇華	うどんげ		0	0	udumbara (mythical Indian plant often identified with the cluster fig, Ficus glomerata)|something very rare (from the legend that it flowers once in 3000 years)|Japanese fiber banana flower|green lacewing eggs
+優美	ゆうび		4	0	grace; refinement; elegance; daintiness
+優良	ゆうりょう		5	0	superior; excellent; fine
+優良株	ゆうりょうかぶ		0	0	blue-chip stock; gilt-edged stock
+優良児	ゆうりょうじ		0	0	superior child
+優良馬	ゆうりょうば		0	0	thoroughbred horse
+優良品	ゆうりょうひん		0	0	superior articles
+優劣	ゆうれつ		1	0	(relative) merits; superiority or inferiority; quality
+優諚	ゆうじょう		0	0	gracious imperial message
+輪	りん		0	0	counter for wheels and flowers
+輪;環	わ		7	0	ring; circle; loop|hoop|wheel|circle (e.g. of friends)
+輪ゴム	わゴム		6	0	rubber band; elastic band
+輪廻;輪回	りんね		1	0	samsara; cycle of death and rebirth|being reborn; reincarnation
+輪郭;輪廓;輪かく	りんかく		6	0	contour; outline; border; silhouette|summary; outline; sketch|looks; features; appearance
+輪郭線	りんかくせん		0	0	outline; contour line; border line
+輪講	りんこう		0	0	taking turns reading, explaining, etc.; round-table (discussion)
+輪切り	わぎり		4	0	cutting in round slices; round slice|dividing into groups (e.g. by ability)
+輪転	りんてん		0	0	rotation; revolution
+輪転機	りんてんき		1	0	rotary press
+輪投げ	わなげ		0	0	quoits; ring toss
+輪番	りんばん		1	0	rotation (e.g. of a duty); taking turns
+輪留め;輪止め	わどめ		0	0	wheel stops; wedges; blocks; parking curb|linchpin
+冪;羃;巾	べき		0	0	exponent; power
+べき乗;冪乗	べきじょう		0	0	exponentiation; power
+刪修	さんしゅう		0	0	revision; reform
+刪定	さんてい		0	0	revision of a passage
+截拳道	ジークンドー		0	0	Jeet Kune Do; Way of the Intercepting Fist (martial art founded by Bruce Lee)
+截然	せつぜん;さいぜん		0	0	clear; sharp; distinct; distinctive
+截断面	せつだんめん		0	0	transverse section
+輪奈	わな		0	0	loop (of thread, string, etc.)
+褪せる	あせる	1	5	0	to fade; to discolor; to discolour|to diminish; to fade (e.g. of a memory)
+褪める	さめる	1	0	1	to fade; to lose colour (color); to discolour (discolor)
+退紅;褪紅	たいこう		0	0	pink; light red
+退色;褪色	たいしょく		0	0	fading; faded colour; faded color
+貪り食う	むさぼりくう	5	0	0	to devour greedily; to wolf down; to gobble up
+貪り食らう	むさぼりくらう	5	0	0	to devour greedily
+貪る	むさぼる	5	5	1	to covet; to crave; to lust insatiably for|to indulge in; to devour greedily
+貪汚	たんお		0	0	greed; corruption
+貪食	どんしょく		0	0	voracity; ravenousness
+諸味;醪	もろみ		0	1	main fermenting mash (in production of sake or soy sauce); unrefined sake or soy sauce|unrefined (sake, soy sauce, etc.); rough
+颪	おろし		0	0	wind blowing down from mountains
+悪感情	あくかんじょう;あっかんじょう		0	0	ill feeling; ill will; animosity; bad impression
+悪業	あくごう		0	0	bad karma; sinful deed; evil deed
+悪計	あっけい;あくけい		0	0	plot; trick; evil scheme
+悪血	あくち;おけつ		0	0	impure blood
+悪口;惡口	わるぐち;わるくち;あっこう		6	0	slander; bad-mouthing; abuse; insult
+悪行;悪業	あくぎょう;あっこう=悪行;あくこう=悪行		0	0	misdeed; wrongdoing; wickedness
+悪阻	つわり;おそ		0	1	morning sickness; hyperemesis gravidarum
+悪日	あくにち;あくび		0	0	unlucky day
+悪馬	あくば;あくめ;あくうま		0	0	wild horse; unmanageable horse
+悪癖	あくへき;わるぐせ		0	0	bad habit; vice
+悪名	あくめい;あくみょう		0	0	bad reputation; ill repute; bad name; notoriety
+悪名高い	あくめいたかい;あくみょうたかい;あくめいだかい;あくみょうだかい	i	1	0	infamous; notorious
+悪霊	あくりょう;あくれい		1	0	evil spirit
+横糸;緯糸;緯;よこ糸	よこいと;ぬきいと=緯糸;ぬき=緯;い=緯		1	0	weft; woof (crosswise threads on a loom)
+窪地;凹地;くぼ地	くぼち;おうち=凹地		0	0	hollow; low ground; basin; pit
+横風	おうふう		0	0	arrogant; haughty
+未曾有;未曽有	みぞう		0	0	unprecedented; unheard-of; record-breaking
+太鼓持ち;太鼓持	たいこもち		0	0	professional jester; professional entertainer; comedian; buffoon|flatterer; sycophant; brown-noser
+貪	たん;とん;どん		0	0	coveting|raga (desire)
+貪婪;貪焚	たんらん;どんらん		0	0	covetousness; greed
+怪しい	あやしい	i	6	0	suspicious; dubious; questionable; dodgy|doubtful; unsure; uncertain; unlikely|untrustworthy; unreliable; clumsy; awkward|strange; weird; eerie; spooky|ominous (e.g. weather); threatening; dangerous (e.g. financial situation); uncertain
+いたずら書き;悪戯書き;悪戯書;徒書き	いたずらがき		0	0	scribbling; doodling; graffiti
+切断機;截断機	せつだんき		0	0	cutter; cutting machine; guillotine
+太平;泰平	たいへい		1	0	peace; tranquility; tranquillity
+耐え忍ぶ;堪え忍ぶ;耐えしのぶ;堪えしのぶ;たえ忍ぶ;堪忍ぶ;耐忍ぶ	たえしのぶ	5	0	0	to put up with; to endure; to bear patiently
+貪欲;貪慾	どんよく;とんよく;たんよく		5	0	avarice; greed; covetousness|raga (desire)
+勝る;優る	まさる	5	7	0	to excel; to surpass; to exceed; to have an edge|to outweigh; to preponderate
+未成年;未青年	みせいねん		6	0	minor; not of age
+未踏	みとう		0	0	untrodden; unexplored
+麺棒;めん棒;麪棒	めんぼう		0	0	rolling pin
+勇退;優退	ゆうたい		4	0	bowing out; retiring voluntarily
+有利;優利	ゆうり		7	0	advantageous; favourable; better; stronger|profitable; lucrative; gainful; paying
+横丁;横町	よこちょう		1	0	bystreet; side street; back street; alley
+悪いたずら;悪悪戯	わるいたずら		0	0	mischief
+悪ずれ;悪擦れ;悪摺れ;悪擦	わるずれ		0	0	over-sophistication
+親しみ	したしみ		6	0	intimacy; affection; familiarity
+爪切り;爪切	つめきり		5	0	nail clippers
+横手	よこて;よこで		4	0	side; beside|feature of a sword blade
+横槍;横やり	よこやり		0	0	interruption; interference; butting in
+横断幕	おうだんまく		4	0	horizontal banner
+横ばい;横這い	よこばい;ヨコバイ		5	0	sidewise crawl (e.g. of a crab); crawling sideways|leafhopper (insect); jassid|sidewinder (Crotalus cerastes)|levelling off (of prices, etc.); stabilizing
+順良;循良	じゅんりょう		0	0	good and obedient; gentle; meek
+洪大	こうだい		0	0	great; immense
+輪唱	りんしょう		0	0	trolling; singing in a circular canon; round
+措定	そてい		0	0	assumption; supposition
+優しくする	やさしくする	s	0	0	to be kind to; to treat kindly
+親がかり;親掛かり	おやがかり		0	0	dependent on one's parents
+輪状	りんじょう		0	0	ring-shaped; annular
+輪形	りんけい		0	0	ring-shaped; circular
+猪武者	いのししむしゃ		0	0	daredevil; foolhardy warrior; hotspur
+未整理	みせいり		0	0	pending; incomplete
+航空自衛隊	こうくうじえいたい		4	0	Japan Air Self-Defense Force; JASDF
+横に	よこに		0	0	horizontally; flat|across; crossways; crosswise; sideways
+むさぼり読む;貪り読む	むさぼりよむ	5	0	0	to read avidly
+邪念	じゃねん		0	0	wicked thought; wicked mind
+邪心	じゃしん		0	0	wicked heart; evil design
+株分け	かぶわけ		0	0	root division
+航空郵便	こうくうゆうびん		0	0	airmail; air mail
+措いて	おいて		0	1	except; no other
+親船	おやぶね		0	0	mother ship
+親会社	おやがいしゃ		5	0	parent company
+輪読	りんどく		0	0	reading in turns
+輪禍	りんか		0	0	traffic accident; automobile accident
+輪作	りんさく		0	0	rotation of crops
+親権	しんけん		1	0	parental authority
+親政	しんせい		0	0	direct Imperial rule
+措く;擱く	おく	5	0	0	to stop (doing something); to cease; to put aside|to leave as is; to leave alone|to exclude; to except
+太夫;大夫	たゆう		0	0	high-ranking noh actor|head of a school of noh performance|high ranking courtesan (esp. in Yoshiwara) (Edo-period)|jōruri narrator; manzai narrator|female role actor in kabuki
+耐え難い;耐えがたい;堪え難い;堪えがたい;耐難い	たえがたい	i	0	0	unbearable; intolerable; unendurable
+訪問着	ほうもんぎ		0	0	semi-formal kimono for women; visiting (gala) dress
+横殴り;横なぐり	よこなぐり		0	0	striking on the side; side blow|slanting (rain, snow, etc.); driving
+横滑り;横すべり;横辷り	よこすべり		1	0	sideslip; skid; sliding sideways|shifting to another post (at the same level); sideways move (at a company)|sliding sideways down a slope (skiing)
+親王	しんのう		1	0	prince of royal blood; Imperial prince
+親米	しんべい		0	0	pro-American
+太子	たいし		4	0	crown prince|Prince Shōtoku
+太陽系	たいようけい		4	0	solar system
+太陽年	たいようねん		0	0	solar year
+泰山;岱山;太山	たいざん		0	0	large mountain
+爪弾く	つまびく	5	0	0	to strum; to pluck the strings (of a guitar)
+爪立つ	つまだつ	5	0	0	to stand on tiptoe
+爪繰る	つまぐる	5	0	0	to finger; to roll between the thumb and the fingers
+退紅色;褪紅色	たいこうしょく		0	0	(light) pink
+怪火	かいか		0	0	fire of suspicious origin; suspected arson; mysterious fire|will-o'-the-wisp
+怪石	かいせき		0	0	oddly shaped stone; oddly shaped rock
+怪光	かいこう		0	0	mysterious light
+怪我負け	けがまけ		0	0	losing accidentally
+怪我勝ち	けががち		0	0	winning accidentally
+怪奇小説	かいきしょうせつ		0	0	mystery novel
+怪奇映画	かいきえいが		0	0	horror film
+怪奇物語り	かいきものがたり		0	0	mystery story
+怪雨	かいう		0	0	rainfall of a strange, dark color (colour); whirlwinds accompanied by rain which also drops strange objects such as fish
+怪腕;快腕	かいわん		0	0	remarkable ability; amazing ability
+怪童	かいどう		0	0	unusually large or strong youth
+怪漢	かいかん		0	0	suspicious man
+怪獣映画	かいじゅうえいが		0	0	monster film
+堪忍袋	かんにんぶくろ		1	0	one's store of patience
+こらえ性;堪え性	こらえしょう		0	0	endurance; perseverance; patience
+航走	こうそう		0	0	sailing
+航空写真	こうくうしゃしん		0	0	aerial photograph
+航空交通管制	こうくうこうつうかんせい		0	0	air traffic control
+航空宇宙産業	こうくううちゅうさんぎょう		0	0	aerospace industry
+航空学	こうくうがく		1	0	aeronautics
+航空病	こうくうびょう		0	0	airsickness
+航空基地	こうくうきち		0	0	air base
+航空路	こうくうろ		0	0	air route; airway; air lane; air corridor
+航空隊	こうくうたい		0	0	flying corps
+航海術	こうかいじゅつ		0	0	seamanship; (the art of) navigation
+航続力	こうぞくりょく		0	0	cruising capacity
+航続距離	こうぞくきょり		1	0	cruising range; flying range
+航路標識	こうろひょうしき		0	0	sea mark; seamark; beacon
+株主権	かぶぬしけん		0	0	stockholder's right
+株式市場	かぶしきしじょう		3	0	stock market
+株式相場	かぶしきそうば		0	0	stock market quotation
+株式配当金	かぶしきはいとうきん		0	0	stock dividend
+株式配当	かぶしきはいとう		0	0	stock dividend
+株金	かぶきん		0	0	(money for) stock investment
+株屋	かぶや		1	0	stockbroker
+邪気	じゃき;じゃけ;ざけ		0	0	maliciousness; ill will|noxious gas
+邪曲	じゃきょく		0	0	wickedness
+邪見	じゃけん		0	0	evil point of view
+邪法	じゃほう		0	0	heresy; heretical teachings|black magic
+邪知;邪智	じゃち		0	0	knowledge applied to evil purposes
+邪神	じゃしん		0	0	evil god
+邪恋	じゃれん		0	0	illicit love
+邪淫	じゃいん		0	0	lewdness
+邪欲	じゃよく		0	0	evil desire
+邪説	じゃせつ		0	0	heretical doctrine
+邪魔立て;じゃま立て	じゃまだて		0	0	deliberate hindrance; obstruction
+邪魔っけ;邪魔っ気;邪魔ッけ;邪魔ッ気	じゃまっけ=邪魔っけ,邪魔っ気;じゃまッけ=邪魔ッけ,邪魔ッ気		0	0	nuisance; obstructive (person); troublesome (person)
+訪欧	ほうおう		4	0	visit to Europe; visiting Europe
+訪問者	ほうもんしゃ		3	0	visitor
+訪問販売	ほうもんはんばい		0	0	door-to-door selling
+横太り	よこぶとり		0	0	short and fat; pudgy; stocky
+横行闊歩	おうこうかっぽ		0	0	swaggering
+横倒し	よこだおし		1	0	falling over; toppling sideways
+横座り;横坐り	よこずわり		0	0	sitting with one's legs out to one side
+横根	よこね		0	0	bubo (inflamed swelling in a gland)
+横紙破り	よこがみやぶり		0	0	acting illogically
+横紋筋	おうもんきん		0	0	striated muscle
+横断面	おうだんめん		0	0	(transverse) cross section
+横組み	よこぐみ		1	0	horizontal typesetting
+横揺れ	よこゆれ		0	0	horizontal shaking (of an earthquake)|rolling (of a boat, aircraft, etc.); swaying
+横棒	よこぼう		0	0	bar set in a horizontal position; horizontal bar
+横雲	よこぐも		0	0	wall of clouds; bank of clouds
+横綴じ	よことじ		0	0	binding a book in an oblong shape
+親子電話	おやこでんわ		0	0	extension phone (and its main line)
+親切気	しんせつぎ		0	0	kindheartedness
+親文字	おやもじ		0	0	entry kanji in a kanji dictionary|capital letter|matrix (printing)|kanji corresponding to furigana
+親木	おやぎ		0	0	stock (from which a graft is taken)
+親日家	しんにちか		0	0	Japanophile
+親方日の丸	おやかたひのまる		0	0	attitude that with the state as one's boss, normal fiscal accountability can be dispensed with; dependence on the central government; attitude of those who assume their jobs are safe because they are government employees
+親心	おやごころ		1	0	parental love or affection
+親代わり;親代り	おやがわり		1	0	(one acting as a) foster parent
+親兄弟	おやきょうだい		1	0	parents and siblings; one's relatives
+親任	しんにん		0	0	imperial appointment
+親任式	しんにんしき		0	0	investing of an official appointed by the Emperor
+親任官	しんにんかん		0	0	official appointed by the Emperor
+親交	しんこう		4	0	intimacy; friendship; friendly relations
+親里	おやざと		0	0	the home of one's parents
+親告	しんこく		0	0	formal complaint made by a victim
+親告罪	しんこくざい		0	0	type of crime which requires a formal complaint from the victim in order to prosecute
+親近	しんきん		0	0	a relative; familiarity
+親炙	しんしゃ		0	0	coming into close contact and being influenced by
+親和力	しんわりょく		0	0	affinity
+親柱	おやばしら		0	0	main pillar
+親思い	おやおもい		0	0	love or affection for one's parents
+親株	おやかぶ		0	0	parent root or stock; pre-split stock or share
+親骨	おやぼね		0	0	outer two ribs of a folding fan (i.e. the thick ribs, one at each end)|outer frame of a lattice door
+親書	しんしょ		4	0	official letter (from the Emperor, Prime Minister, etc.); personal message|handwritten letter; autograph letter
+親疎	しんそ		0	0	degree of intimacy
+親祭	しんさい		0	0	rites conducted by the emperor
+親鳥	おやどり		1	0	parent bird
+親御	おやご		0	0	another's parent; another's parents
+親勝り	おやまさり		0	0	surpassing one's parents
+親なし;親無し	おやなし		0	0	parentless; orphaned|parentless child; orphan
+親なし子;親無し子	おやなしご		0	0	parentless child; orphan
+親裁	しんさい		0	0	matter personally decided by the emperor
+親筆	しんぴつ		0	0	(one's own) handwriting (esp. someone of high rank or status)
+親等	しんとう		0	0	degree of kinship
+親署	しんしょ		0	0	signature of an emperor or noble
+親電	しんでん		0	0	telegram sent by an emperor or head of state
+親潮	おやしお		0	0	Oyashio Current; Kurile Current; Okhotsk Current
+親権者	しんけんしゃ		0	0	legal guardian
+親閲	しんえつ		0	0	personal inspection
+親衛兵	しんえいへい		0	0	a personal guard or bodyguard
+親衛隊	しんえいたい		0	0	bodyguards; elite guards; imperial guards|Schutzstaffel; SS|groupies; ardent fans
+親臨	しんりん		0	0	visit by an emperor or noble
+親類付き合い;親類付合い	しんるいづきあい		0	0	associating with relatives; keeping in touch with relatives|associating with someone as if they were family; family-like relationship
+親類書き	しんるいがき		0	0	written record of one's relatives
+未来永劫	みらいえいごう;みらいようごう		0	0	forevermore; for eternity
+未来形	みらいけい		0	0	future tense
+未決拘留	みけつこうりゅう		0	0	detention pending trial
+未発	みはつ		1	0	before an event takes place
+未開社会	みかいしゃかい		0	0	a primitive society
+循環小数	じゅんかんしょうすう		0	0	recurring decimal
+循環系	じゅんかんけい		0	0	circulatory system (blood, lymph, etc.)
+循環器	じゅんかんき		4	0	circulatory organ
+循環論法	じゅんかんろんぽう		0	0	circular reasoning
+輪生	りんせい		0	0	verticillation
+輪伐	りんばつ		0	0	logging in order by area
+輪回し	わまわし		0	0	hoop trundling or rolling
+輪抜け	わぬけ		0	0	jumping through a hoop
+輪乗り	わのり		0	0	riding (a horse) in a circle
+輪姦	りんかん		0	0	gang rape
+輪差	わさ		0	0	a loop; a trap
+輪番制	りんばんせい		0	0	rotation system
+輪舞	りんぶ		0	0	round dance; dancing in a circle
+輪舞曲	りんぶきょく		0	0	rondo
+輪蔵	りんぞう		0	0	rotating shelf for sutras
+悪才	あくさい		0	0	genius for evil
+悪因	あくいん		0	0	root of evil; bad cause
+悪報	あくほう		0	0	karmic retribution
+悪漢小説	あっかんしょうせつ		0	0	picaresque novel
+悪魔主義	あくましゅぎ		0	0	satanism; devil worship
+大山;太山	たいざん		5	0	great mountain
+太刀先	たちさき		0	0	point of a sword; forceful debate
+太刀持ち;太刀持	たちもち		0	0	sword-bearer (subordinate whose job it is to hold their master's sword)|rikishi carrying a sword who follows the yokozuna to the ring during his ring-entering ceremony
+太刀魚;太魛	たちうお;タチウオ		0	1	largehead hairtail (Trichiurus lepturus); scabbard fish; beltfish
+太刀筋	たちすじ		0	0	swordsmanship
+太公望	たいこうぼう		1	0	(avid) angler
+太古代	たいこだい		0	0	Archaeozoic (Archeozoic) Era
+太平洋安全保障条約	たいへいようあんぜんほしょうじょうやく		0	0	ANZUS Security Pact
+太平洋戦争	たいへいようせんそう		5	0	Pacific War (1941-1945)
+太平楽	たいへいらく		0	0	happy-go-lucky
+太白	たいはく		1	0	Venus (planet)|thick silk thread|refined sugar|white rice jelly|variety of sweet potato
+太后	たいこう		0	0	empress dowager; queen mother
+太り肉	ふとりじし		4	0	corpulent; fat; chubby
+太初	たいしょ		0	0	beginning of the world
+太陰	たいいん		0	0	the Moon|the greater yin (in yin-yang)
+太陰暦	たいいんれき		0	0	lunar calendar
+太陽虫	たいようちゅう		0	0	heliozoan
+太陽灯	たいようとう		0	0	sunlamp
+太陽放射	たいようほうしゃ		0	0	solar radiation
+太陽炉	たいようろ		0	0	solar furnace
+太陽神	たいようしん		0	0	sun god
+太陽黒点	たいようこくてん		0	0	sunspot
+太陽電池	たいようでんち		4	0	solar cell
+太陽電波	たいようでんぱ		0	0	solar radio waves
+太陽熱	たいようねつ		0	0	solar heat
+太陽熱発電	たいようねつはつでん		0	0	solar thermal power generation
+太陽熱温水器	たいようねつおんすいき		0	0	solar water-heater
+太虚;大虚	たいきょ		0	0	the sky; the universe|taixu (the great vacuity, in Chinese philosophy, the primordial substance that gives rise to qi)
+太鼓腹	たいこばら		0	0	potbelly; paunch
+太鼓橋	たいこばし		0	0	arched bridge
+太織り;太織;絁	ふとおり		0	0	thick silk cloth; coarse silk cloth; silk cloth made from coarse fibers (futoito, tamaito or noshiito)
+優生手術	ゆうせいしゅじゅつ		0	0	eugenic sterilization; eugenic sterilisation
+優生保護法	ゆうせいほごほう		1	0	Eugenic Protection Act
+優先株主	ゆうせんかぶぬし		0	0	holder of preferred stock
+葬具;喪具	そうぐ		0	0	funeral accessories; funeral items; funeral paraphernalia
+爪牙	そうが		0	0	claws and fangs; claws and tusks|clutches; devious design; means of causing harm; weapon|pawn; stooge; cat's-paw|right-hand man
+爪皮;爪革	つまかわ		0	0	protective cover on a clog
+爪印	つめいん		0	0	thumb print
+爪弾き	つまびき;つめびき		0	0	playing with one's fingers (a guitar, etc.)
+訪れ	おとずれ		4	0	visit; call|arrival (e.g. of spring); advent; coming; appearance|news; tidings; word
+輪栽	りんさい		0	0	rotation of crops
+親好	しんこう		0	0	friendship; good fellowship
+親しく	したしく		0	0	closely; intimately|personally; in person|directly (experience); at first-hand
+優れて	すぐれて		0	0	exceedingly; conspicuously; by far
+太陽日	たいようじつ		0	0	solar day
+努力も虚しく;努力も空しく	どりょくもむなしく		0	0	after efforts in vain
+悪事を働く	あくじをはたらく	5	0	0	to commit a crime; to do evil
+悪に染まる	あくにそまる	5	0	0	to steeped in vice
+悪を懲らす	あくをこらす	5	0	0	to punish the wicked
+怪しい手つきで;怪しい手付きで	あやしいてつきで		0	0	clumsily; with clumsy hands
+親に叛く	おやにそむく	5	0	0	to disobey one's parents
+親の情	おやのじょう		0	0	parental love
+親の代	おやのだい		0	0	one's parents' generation
+親分株	おやぶんかぶ		0	0	position of boss (big-shot)
+親を苦しめる	おやをくるしめる	1	0	0	to cause one's parents distress
+怪中の怪	かいちゅうのかい		0	0	mystery of mysteries
+株を買う	かぶをかう	5	0	0	to buy stock
+航宙	こうちゅう		0	0	space flight
+親展書	しんてんしょ		0	0	confidential letter
+親王妃	しんのうひ		0	0	Imperial princess
+邪飛	じゃひ		0	0	foul fly
+喪家の狗	そうかのいぬ		0	0	feeling lost like a stray dog
+措辞法	そじほう		0	0	syntax
+太閤;大閤	たいこう		1	0	taikō (esp. Toyotomi Hideyoshi); title for a regent, later for the grand chancellor, also for the father of an Imperial adviser (advisor) who passed the role to his son
+太守	たいしゅ		0	0	viceroy; governor-general
+太陽光	たいようこう		0	0	sunlight
+太陽神経叢	たいようしんけいそう		0	0	solar plexus
+薪拾い	たきぎひろい		0	0	firewood gathering
+太刀二腰	たちふたこし		0	0	two swords
+爪音	つまおと		0	0	clang of hoofs; sound of a koto
+爪を噛む癖	つめをかむくせ		0	0	habit of biting one's nails
+爪クラッチ	つめクラッチ		0	0	claw clutch
+努力賞	どりょくしょう		0	0	prize awarded for good effort; consolation prize
+悪事を唆す	あくじをそそのかす	5	0	0	to entice a person to do something wrong
+太い腕	ふというで		0	0	big arm; brawny arm
+太糸	ふといと		0	0	low count yarn; thick thread
+訪韓	ほうかん		0	0	visit to South Korea
+訪中	ほうちゅう		5	0	visit to China
+薪割り;薪割	まきわり		0	0	hatchet; axe|wood-chopping; wood-splitting
+優るとも劣らない;勝るとも劣らない	まさるともおとらない	i	0	0	not at all inferior to; rival or surpass; compare favorably (with)
+勝るとも劣らぬ;優るとも劣らぬ	まさるともおとらぬ		0	0	not at all inferior to; compare favorably (with); being even better than; rivalling
+未踏峰;未登峰	みとうほう		1	0	unclimbed mountain
+優しい声	やさしいこえ		0	0	soft voice
+優弧	ゆうこ		0	0	superior (major) arc
+優勝を争う	ゆうしょうをあらそう	5	0	0	to contend for victory
+優性形質	ゆうせいけいしつ		0	0	dominant character
+横から	よこから		0	0	from one's side; from the side (of something)|from someone unconnected; from someone uninvolved
+横車を押す	よこぐるまをおす	5	0	0	to have one's own way (against all reason); to push through an unreasonable idea
+邪まな心	よこしまなこころ		0	0	evil heart
+横綱を食う	よこづなをくう	5	0	0	to beat a grand champion
+横投げ	よこなげ		0	0	throwing sideways
+輪距	りんきょ		0	0	wheel track; tread
+輪業	りんぎょう		0	0	bicycle industry
+輪タク	りんタク		0	0	trishaw; pedicab
+輪島塗り	わじまぬり		0	0	Wajima lacquer
+悪い行い	わるいおこない		0	0	bad deed; evil deed
+悪知恵	わるぢえ;わるじえ		1	0	craft; cunning; guile; serpentine wisdom
+ポン柑;椪柑;凸柑	ポンかん;ポンカン		0	1	ponkan orange (Citrus reticulata); tangerine
+循環性	じゅんかんせい		0	0	cyclicity
+太枘	だぼ		0	0	dowel; joggle
+太巻き;太巻	ふとまき		0	0	futomaki; thick roll of makizushi|rolling something thickly; something rolled thickly (a cigar, etc.)
+悪貨は良貨を駆逐する	あっかはりょうかをくちくする;あくかはりょうかをくちくする		0	0	when there is a legal tender currency, bad money drives out good money (Gresham's Law)
+悪玉化	あくだまか		0	0	scapegoating
+悪性水腫	あくせいすいしゅ		0	0	malignant edema; malignant oedema
+悪性貧血	あくせいひんけつ		0	0	pernicious anemia; pernicious anaemia
+悪宣伝	あくせんでん		0	0	false propaganda
+悪徳政治家	あくとくせいじか		0	0	corrupt politician
+悪訳	あくやく		0	0	bad translation
+航海士	こうかいし		0	0	mate; navigation officer
+航続時間	こうぞくじかん		0	0	duration of a cruise (flight); endurance
+循環系統	じゅんかんけいとう		0	0	circulatory system (blood, lymph, etc.)
+循環線	じゅんかんせん		0	0	loop line; circle line; circle route
+親子関係	おやこかんけい		0	0	parent-child relationship
+親切心	しんせつしん		0	0	kindness
+親善試合	しんぜんじあい		0	0	friendly match (game); friendly
+親族関係	しんぞくかんけい		0	0	kinship
+親日派	しんにちは		0	0	pro-Japanese group; Japanophiles
+親類縁者	しんるいえんじゃ		0	0	one's relatives by blood and marriage (in blood and law); one's kith and kin
+太刀さばき;太刀捌き	たちさばき		0	0	swordplay; swordsmanship
+太陽風	たいようふう		0	0	solar wind
+訪問客	ほうもんきゃく		0	0	caller; visitor
+未開人	みかいじん		0	0	barbarian; savage; savage (primitive) people (race)
+未開地	みかいち		0	0	savage (barbaric) land; backward region; undeveloped area
+未確認情報	みかくにんじょうほう		0	0	unconfirmed information
+未納者	みのうしゃ		0	0	person in arrears; (tax) defaulter
+未来学	みらいがく		0	0	futurology
+優勝決定戦	ゆうしょうけっていせん		0	0	deciding match (in a competition for a cup (pennant))
+優勝候補	ゆうしょうこうほ		0	0	favorite (top choice) for the championship (favourite); best bet for the title
+優勝戦	ゆうしょうせん		0	0	championship tournament; finals
+優先事項	ゆうせんじこう		0	0	priority matter
+優先席	ゆうせんせき		0	0	priority seat; courtesy seat; seat provided in trains, buses, etc. for the use of the disabled, young children, the elderly, pregnant women, etc.
+優良店	ゆうりょうてん		0	0	store holding a special commendation (e.g. from the mayor)
+訪露	ほうろ		0	0	visit to Russia
+未だしも	まだしも		3	1	rather; better
+優駿	ゆうしゅん		1	0	fine racehorse
+怪	かい		1	0	mystery; wonder
+Ｊカーブ効果	ジェーカーブこうか		0	0	J-curve effect
+悪衣悪食	あくいあくしょく		0	0	shabby clothes and plain foods
+悪液質	あくえきしつ		0	0	cachexia; cachexy; wasting syndrome
+悪事千里を走る	あくじせんりをはしる		0	0	bad news travels quickly
+悪夢から覚める	あくむからさめる	1	0	0	to come to one's senses
+横領罪	おうりょうざい		0	0	fraudulent appropriation
+怪我の功名;ケガの功名	けがのこうみょう=怪我の功名;ケガのこうみょう=ケガの功名		0	0	fortunate error; lucky break; fluke
+株価指数	かぶかしすう		0	0	stock price index
+株価収益率	かぶかしゅうえきりつ		0	0	price-earnings ratio; P/E ratio; PER
+株式金融	かぶしききんゆう		0	0	fund procurement by stock issue; stock collateral loan
+株式公開買付制度	かぶしきこうかいかいつけせいど		0	0	tender offer; take-over bid; TOB
+株式指標	かぶしきしひょう		0	0	stock price index
+株式持合	かぶしきもちあい		0	0	cross shareholdings
+株式譲渡	かぶしきじょうと		0	0	transfer of stocks
+株式仲買人	かぶしきなかがいにん		0	0	stockbroker
+株式投資信託	かぶしきとうししんたく		0	0	stock investment trust
+株式買取請求権	かぶしきかいとりせいきゅうけん		0	0	right of demand for buying shares
+株式買受権付社債	かぶしきかいうけけんつきしゃさい		0	0	bond with stock purchase warrant
+株式分割	かぶしきぶんかつ		0	0	stock split
+株式保有制限	かぶしきほゆうせいげん		0	0	limitation in stock investment
+未知語	みちご		0	0	unknown language; unknown word
+航空運賃	こうくううんちん		0	0	airfare
+親方株	おやかたかぶ		0	0	coach's name-use license (licence)
+親機	おやき		0	0	base unit; main telephone (esp. when there are extensions)
+堪り兼ねる	たまりかねる	1	0	0	to be unable to bear (something) any longer; to be unable to put up with (something) any longer
+簪;髪挿;釵	かんざし		0	1	ornate hairpin
+ジャスダック市場;ＪＡＳＤＡＱ市場	ジャスダックいちば		0	0	JASDAQ market
+悪玉コレステロール	あくだまコレステロール		0	0	LDL cholesterol; low-density lipoprotein cholesterol; bad cholesterol
+悪性新生物	あくせいしんせいぶつ		0	0	malignant growth; malignant neoplasm
+株の持ち合い	かぶのもちあい		0	0	crossholding
+株価の反発	かぶかのはんぱつ		0	0	rebound (of stock prices)
+株価維持操作	かぶかいじそうさ		0	0	price-keeping operation; PKO
+株価操作	かぶかそうさ		0	0	share price manipulation
+株式オプション	かぶしきオプション		0	0	stock option
+株式スワップ	かぶしきスワップ		0	0	stock swap
+株式交換	かぶしきこうかん		0	0	stock swap
+株式交換率	かぶしきこうかんりつ		0	0	stock exchange percentage
+株式投資	かぶしきとうし		0	0	equity investment
+株式発行	かぶしきはっこう		0	0	share issuance
+株式併合	かぶしきへいごう		0	0	reverse stock split
+株主資本利益率	かぶぬししほんりえきりつ		0	0	return on equity; ROE
+株主代表訴訟	かぶぬしだいひょうそしょう		0	0	shareholder lawsuit
+株主投票	かぶぬしとうひょう		0	0	shareholder vote
+航空燃料	こうくうねんりょう		0	0	aviation fuel
+太平洋経済協力会議	たいへいようけいざいきょうりょくかいぎ		0	0	Pacific Economic Cooperation Council; PECC
+太陽エネルギー	たいようエネルギー		0	0	solar energy; solar power
+未公開株式	みこうかいかぶしき		0	0	private equity
+爪先立つ;つま先立つ	つまさきだつ	5	0	0	to stand on tiptoes
+親戚関係	しんせきかんけい		0	0	relations; members of extended family
+悪戯っぽい	いたずらっぽい	i	0	1	roguish; impish
+太りすぎ;太り過ぎ	ふとりすぎ		0	0	overweight
+親離れ	おやばなれ		0	0	independence from parents
+未処理	みしょり		0	0	untreated; left unattended (to); still to be dealt with; unprocessed
+太り気味;太りぎみ	ふとりぎみ		0	0	plump; rather overweight
+未開封	みかいふう		0	0	unopened (state); with an unbroken seal
+横歩き	よこあるき		0	0	side stepping; sidling
+未必の故意	みひつのこい		0	0	conscious neglect; willful negligence; wilful negligence
+未練がましい	みれんがましい	i	0	0	not knowing when to let go (give up, etc.); unwilling to resign; having lingering attachment; regretful
+横綱稽古	よこづなけいこ		0	0	practice session where grand champion is present
+横綱の器	よこづなのうつわ		0	0	mental characteristics expected of a grand champion
+横綱大関	よこづなおおぜき		0	0	grand champion filling the rank of champion to keep their number at 2
+横綱審議委員会	よこづなしんぎいいんかい		0	0	Yokozuna Deliberation Committee; body that recommends promotion of wrestlers to grand champions
+太鼓内訳	たいこうちわけ		0	0	drumming style used to announce bouts
+優勝額	ゆうしょうがく		0	0	portrait of a tournament winner
+輪湖	りんこ		0	0	era during mid-1970s dominated by grand champions Wajima and Kitanoumi
+輪湖時代	りんこじだい		0	0	era during mid-1970s dominated by grand champions Wajima and Kitanoumi
+悪送球	あくそうきゅう		0	0	throwing error
+澪標;澪つくし	みおつくし;みおじるし=澪標;れいひょう=澪標;みおづくし=澪標		0	0	marks in a water channel; channel buoys
+悪事千里	あくじせんり		0	0	bad news traveling fast; ill news spreading like wildfire
+横行跋扈	おうこうばっこ		0	0	being rampant; (evildoers) roaming at will
+優々閑々;優優閑閑;悠々緩々;悠悠緩緩;悠々閑々;悠悠閑閑	ゆうゆうかんかん		0	0	composed and unhurried; easygoing and leisurely; in indolence
+輪廻転生	りんねてんしょう;りんねてんせい		0	0	all things being in flux through the endless circle of birth, death, and rebirth; the circle of transmigration
+親水	しんすい		0	0	hydrophilic
+親水空間	しんすいくうかん		0	0	space or area for water-lovers
+循環器科	じゅんかんきか		0	0	cardiology
+横列	おうれつ		0	0	rank (e.g. of soldiers); horizontal line
+太平無事;泰平無事	たいへいぶじ		0	0	peace and quiet; safe and peaceful; tranquil and uneventful
+貪官汚吏	たんかんおり;どんかんおり		0	0	corrupt government official
+悪逆非道	あくぎゃくひどう		0	0	heinous; treacherous; atrocious; diabolic
+悪行三昧	あくぎょうざんまい		0	0	committing every evil; being given to evil ways; following the path of evil
+悪徳商法	あくとくしょうほう		0	0	unscrupulous business practices; fraudulent business practices; crooked business practices
+悪人正機	あくにんしょうき		0	0	The evil persons are the right object of Amida's salvation; The evil persons have the unique opportunity to go to heaven
+悪木盗泉	あくぼくとうせん		0	0	A virtuous person does (should) not commit an act that offends his moral principles no matter how hard pressed he may be
+悪魔調伏	あくまちょうぶく		0	0	exorcism; praying down evil spirits
+悪鬼羅刹	あっきらせつ		0	0	man-eating fiend
+怪力無双	かいりきむそう		0	0	(a person of) unrivaled physical strength
+撹乱戦術;攪乱戦術	かくらんせんじゅつ		0	0	disturbance tactics
+邪正一如	じゃしょういちにょ		0	0	Wrong and right are but two faces of the same coin
+親戚眷属	しんせきけんぞく		0	0	one's family and relatives; one's kith and kin
+親戚故旧	しんせきこきゅう		0	0	relatives and old friends
+親藩大名	しんぱんだいみょう		0	0	the daimyo of a feudal domain owned by a Tokugawa family branch
+措置入院	そちにゅういん		0	0	involuntary admission (commitment) (to a mental hospital)
+太陰崇拝	たいいんすうはい		0	0	moon worship
+努力奮励	どりょくふんれい		0	0	making strenuous efforts; exerting oneself
+未開野蛮	みかいやばん		0	0	primitive and barbarous; uncivilized and barbaric
+未練未酌	みれんみしゃく		0	0	regret and sympathy; having lingering attachment and sympathy toward someone
+喪中欠礼	もちゅうけつれい		0	0	refraining from offering the (New Year's) greetings during the period of mourning
+悪知識	あくちしき		0	0	bad friend (who leads one away from Buddhism)
+横材	よこざい		0	0	cross member; crosspiece
+横架材	おうかざい		0	0	horizontal structural members (beams, girders, etc.) of a building
+横筋ジャッカル	よこすじジャッカル		0	0	side-striped jackal (carnivore, Canis adustus)
+横道	おうどう		0	0	wickedness; evil; iniquity; wrongness
+悪びれずに	わるびれずに		0	0	calmly; with good grace
+輪をかける;輪を掛ける	わをかける	1	0	0	to exceed; to be even more (so); to exaggerate
+撹乱;攪乱;かく乱	かくらん;こうらん=撹乱,攪乱		0	0	disturbance; perturbation; derangement
+太枠	ふとわく		0	0	thick-bordered box or table (in forms, etc.)
+循環型社会	じゅんかんがたしゃかい		0	0	(material) recycling society; recycling-oriented society
+循環型社会形成推進基本法	じゅんかんがたしゃかいけいせいすいしんきほんほう		0	0	Act for Establishing a Recycling-Oriented Society
+輪っぱ	わっぱ;ワッパ		0	0	circular bento box|something ring-shaped|handcuffs
+輪っか	わっか		0	0	ring; loop (of rope)|halo (of an angel)
+冪零	べきれい		0	0	nilpotent
+親時計	おやどけい		0	0	master clock; control clock
+マグロ女;鮪女	マグロおんな=マグロ女;まぐろおんな=鮪女		0	0	dead lay; starfish; woman who is inactive during sexual intercourse
+邪馬台国;耶馬台国	やまたいこく;やばたいこく		0	0	Yamataikoku; historical Japanese state thought to have existed during the late Yayoi period
+親拝	しんぱい		0	0	worship by the emperor at a shrine
+近しい;親しい	ちかしい	i	0	0	intimate; close
+未確認	みかくにん		0	0	unconfirmed; unidentified
+親代代;親代々	おやだいだい		0	0	inheritance
+横梁	よこばり		0	0	horizontal beam; stringpiece; trave
+親のすねをかじる;親の脛をかじる;親の脛を齧る;親の脛を囓る;親のすねを囓る;親の臑を噛る	おやのすねをかじる	5	0	0	to depend on one's parents' (financial) support; to nibble at one's parents' shins
+親の心子知らず	おやのこころこしらず		0	0	there is no love like a father's; no child knows how dear he is to his parents
+未だかつて;未だ嘗て;未だ曾て;今だかつて	いまだかつて		0	1	not until now; never yet
+太鼓台	たいこだい		0	0	very large float used to carry taiko at festivals
+太政大臣	だいじょうだいじん;だじょうだいじん;おおきおおいどの;おおきおおいもうちぎみ;おおきおとど;おおきまつりごとのおおまえつぎみ;おおまつりごとのおおまえつぎみ;おおいまつりごとのおおまえつぎみ		0	0	Grand Minister; Chancellor of the Realm
+爪ヤスリ;爪やすり;爪鑢	つめヤスリ=爪ヤスリ;つめやすり=爪やすり,爪鑢		0	0	nail file
+親風を吹かす	おやかぜをふかす	5	0	0	to exercise parental authority
+怪気炎を上げる;怪気炎をあげる	かいきえんをあげる	1	0	0	to speak flamboyantly
+悪党面	あくとうづら		0	0	villainous face
+太陰月	たいいんげつ		0	0	lunar month
+怪電話	かいでんわ		0	0	suspicious phone call
+太平洋岸	たいへいようがん		0	0	Pacific coast
+太陽フレア	たいようフレア		0	0	solar flare
+截る	きる	5	0	0	to cut (e.g. cloth)
+優劣つけがたい	ゆうれつつけがたい		0	0	it's hard to choose (because both are excellent)
+未受精卵;未授精卵	みじゅせいらん		0	0	unfertilized egg
+悪印象	あくいんしょう		0	0	bad impression
+太め;太目	ふとめ		0	0	plump; somewhat large
+親欧米路線	しんおうべいろせん		0	0	alignment with the Western powers of America and Europe
+悪の枢軸	あくのすうじく		0	0	Axis of Evil (Iran, Iraq and North Korea)
+太平洋横断	たいへいようおうだん		0	0	trans-Pacific; trans-Pacific crossing
+横の物を縦にもしない	よこのものをたてにもしない		0	0	too lazy to do anything
+太陽電池パネル	たいようでんちパネル		0	0	solar panel
+株価上昇	かぶかじょうしょう		0	0	stock price rise
+太鼓虫	たいこむし		0	0	dragonfly naiad (nymph)
+悪妻は百年の不作	あくさいはひゃくねんのふさく		0	0	a bad wife spells the ruin of her husband; a bad wife means a hundred years of bad luck to her husband
+堪えない	たえない		0	0	unable to suppress one's emotions|unable to cope with one's responsibilities
+親殺し	おやごろし		0	0	parricide
+努努;夢夢;努々;夢々	ゆめゆめ		0	0	certainly; absolutely|(not even) a little bit|diligently|dreams
+横褌	よこみつ		0	0	either side of a rikishi's mawashi
+横並び	よこならび		0	0	going along with something; following the crowd|treating something in an equal or egalitarian manner
+悪事千里を行く	あくじせんりをいく		0	0	bad news travels fast
+株式移転	かぶしきいてん		0	0	stock transfer; share transfer
+薪能	たきぎのう		0	0	noh theater performed at night by a fire
+いたずら好き;悪戯好き	いたずらずき		0	0	mischievous
+未然防止	みぜんぼうし		0	0	prevention
+太陰太陽暦	たいいんたいようれき		0	0	lunisolar calendar
+航空機燃料税	こうくうきねんりょうぜい		0	0	aviation fuel tax
+横にらみ;横睨み	よこにらみ		0	0	sharp-sidelong glance; glare
+悪銭身に付かず;悪銭身につかず	あくせんみにつかず		0	0	easy come, easy go; lightly comes, lightly goes; soon gotten soon spent
+株式譲渡益	かぶしきじょうとえき		0	0	capital gain; profit on stock transfer
+優先座席	ゆうせんざせき		0	0	priority seating
+いたずら電話;イタズラ電話;悪戯電話	いたずらでんわ=いたずら電話,悪戯電話;イタズラでんわ=イタズラ電話		0	0	crank call; prank call
+親の顔が見たい	おやのかおがみたい		0	0	what parents would bring up a kid like this?; I'd like to see his (her) parents' faces
+優等財	ゆうとうざい		0	0	superior goods
+横浜	よこはま		3	0	Yokohama (city)
+循環取引	じゅんかんとりひき		0	0	round-trip transaction; round-tripping
+輪紋海豹	わもんあざらし;ワモンアザラシ		0	1	ringed seal (Pusa hispida)
+爪車;つめ車	つめぐるま		0	0	ratchet; toothed wheel
+横条笛鯛	よこすじふえだい;ヨコスジフエダイ		0	1	spotstripe snapper (species of fish, Lutjanus ophuysenii)
+太皇太后	たいこうたいごう		0	0	Grand Empress Dowager
+爪冠	つめかんむり		0	0	kanji "claw" radical at top
+爪繞	そうにょう		0	0	kanji "claw" radical at left
+未成熟	みせいじゅく		0	0	immaturity; infancy
+横になる	よこになる	5	0	0	to lie down (and rest)
+貪食細胞	どんしょくさいぼう		0	0	phagocyte
+太極	たいきょく		0	0	taiji (in Chinese philosophy, the principle that embodies all potential things, incl. time and space)
+親身になって	しんみになって		0	0	warmly; cordially; with tender care
+輪尾狐猿	わおきつねざる;ワオキツネザル		0	1	ring-tailed lemur (Lemur catta)
+太陽鳥	たいようちょう;タイヨウチョウ		0	1	sunbird (any bird in the family Nectariniidae)
+太陽潮	たいようちょう		0	0	solar tide (tides caused by the Sun)
+太陰潮	たいいんちょう		0	0	lunar tide (tide caused by the Moon)
+太陽蝶	たいようちょう;タイヨウチョウ		0	1	sunset morpho (butterfly, Morpho hecuba)
+輪紋ゴキブリ	わもんゴキブリ;ワモンゴキブリ		0	1	American cockroach (Periplaneta americana)
+優性の法則	ゆうせいのほうそく		0	0	(Mendel's) law of dominance
+優劣の法則	ゆうれつのほうそく		0	0	(Mendel's) law of dominance
+横ずれ断層	よこずれだんそう		0	0	strike-slip fault
+横ずれ	よこずれ		0	0	horizontal friction; strike-slip
+輪奐	りんかん		0	0	grand and splendid building
+輪虫	わむし;ワムシ		0	1	rotifer
+親しき仲にも礼儀あり;親しき仲にも礼儀有り;親しき中にも礼儀あり;親しき中にも礼儀有り	したしきなかにもれいぎあり		0	0	good fences make good neighbors; a hedge between keeps friendship green
+獣;猪;鹿	しし		0	0	hunting (of animals such as boar, deer, etc.)
+猪狩り;鹿狩り;獣狩り;猪狩;鹿狩;獣狩	ししがり		0	0	hunting (of animals such as boar, deer, etc.)
+猪の子;猪子;豕	いのこ		0	0	infant wild boar|pig
+貪愛	とんあい;とんない;どんあい		0	0	attachment; craving
+堪へる	たへる	1	0	0	to bear; to stand; to endure; to put up with
+爪だに;爪蜱	つめだに;ツメダニ		0	1	cheyletid (any mite of the family Cheyletidae)
+輪胴	りんどう		0	0	chamber (of a revolver)
+輪胴式ピストル	りんどうしきピストル		0	0	revolver
+輪胴式	りんどうしき		0	0	revolving chamber-style (e.g. pistol)
+悪茄子	わるなすび;ワルナスビ		0	1	Carolina horsenettle (Solanum carolinense)
+未確認生物	みかくにんせいぶつ		0	0	mysterious and unconfirmed animals (e.g. chupacabra, etc.)
+箇;個;个	か;カ		0	0	counter for the ichi-ni-san counting system (usu. directly preceding the item being counted); a noun read using its on-yomi
+横レス	よこレス		0	0	message butting in (to a conversation between two other people on a BBS, etc.)
+親トモ	おやトモ		0	0	friend one only keeps in touch with via text messaging
+太鼓打ち;太鼓打;太鼓うち	たいこうち;タイコウチ		0	0	taiko drumming; taiko drummer|Laccotrephes japonensis (species of water scorpion)
+横海老;横蝦	よこえび;ヨコエビ		0	1	gammaridean amphipod (any small, shrimp-like crustacean of suborder Gammaridea)
+悪影響を及ぼす	あくえいきょうをおよぼす	5	0	0	to affect adversely; to have a negative influence (on)
+株主間協定書	かぶぬしかんきょうていしょ		0	0	shareholders' agreement
+優婆塞	うばそく		0	0	upasaka (devout male lay follower of Buddhism)
+優婆夷	うばい		0	0	upasika (devout female lay follower of Buddhism)
+悪運が強い	あくうんがつよい		0	0	having the luck to escape trouble (your behaviour has landed you in)
+大簇;太簇	たいそう;たいぞく		0	0	(in China) 3rd note of the ancient chromatic scale (approx. E)|first lunar month
+太食調;大食調	たいしきちょう;たいじきちょう		0	0	taishiki mode (one of the six main gagaku modes)
+横川吸虫	よこがわきゅうちゅう		0	0	Metagonimus yokogawai (species of intestinal fluke)
+未	み		4	0	not yet; un-
+太政官	だじょうかん;だいじょうかん;おおいまつりごとのつかさ		0	0	Grand Council of State (1868-1885 CE)|Department of State (under the ritsuryo system)
+爪先立ち;つま先立ち	つまさきだち		0	0	standing on tiptoes
+横領者	おうりょうしゃ		0	0	embezzler
+澪;水脈;水尾	みお		0	0	waterway; channel|wake (of a ship)
+太藺;莞	ふとい;フトイ		0	1	softstem bulrush (Scirpus tabernaemontani)
+親	しん		0	0	intimacy; closeness; friendliness|close relative|pro- (e.g. pro-American)
+未来進行形	みらいしんこうけい		0	0	future progressive tense
+堪る;堪まる	たまる	5	0	1	to bear; to endure
+横から口を挟む;横から口をはさむ	よこからくちをはさむ	5	0	0	to butt into a conversation (from someone uninvolved)
+輪形動物	りんけいどうぶつ		0	0	rotifer
+太閤検地	たいこうけんち		0	0	Toyotomi Hideyoshi's nationwide land survey (1582 CE)
+輪袈裟	わげさ		0	0	loop-shaped monk's stole
+悪ぶる	わるぶる	5	0	0	to act tough; to act bad; to act worse than one really is
+優れもの;優れ物;すぐれ物;勝れ物	すぐれもの		0	0	exceptional item; extraordinary product
+横足	よこあし		0	0	half-pass (horse gait)
+悪魔の宴	あくまのうたげ		0	0	black sabbath; witches' sabbath
+株式公開買付;株式公開買い付け;株式公開買付け	かぶしきこうかいかいつけ		0	0	tender offer; take-over bid; TOB
+ＪＣＬ	ジェイシーエル		0	0	job control language; JCL
+ＪＰＥＧ	ジェイペグ;ジェーペグ		0	0	JPEG (Joint Photographic Experts Group); JPG
+横倍角	よこばいかく		0	0	double-width size (of text)
+循環けた上げ	じゅんかんけたあげ		0	0	end-around carry
+循環けた送り	じゅんかんけたおくり		0	0	end-around shift; cyclic shift
+循環借り	じゅんかんかり		0	0	end-around borrow
+親のないプロセスグループ	おやのないプロセスグループ		0	0	orphaned process group
+親エントリ	おやエントリ		0	0	parent-entry
+親ディレクトリ	おやディレクトリ		0	0	parent directory
+親プログラム	おやプログラム		0	0	host
+親プロセス	おやプロセス		0	0	parent process
+親プロセスＩＤ	おやプロセスアイディー		0	0	parent process ID
+親構造体	おやこうぞうたい		0	0	parent structure
+親子結合	おやこけつごう		0	0	host association
+親指シフト	おやゆびシフト		0	0	thumb shift
+親指シフトキーボード	おやゆびシフトキーボード		0	0	thumb shift keyboard
+親順序番号	おやじゅんじょばんごう		0	0	parent-sequence-number
+親操作	おやそうさ		0	0	parent-operation
+親展書留郵便	しんてんかきとめゆうびん		0	0	registered mail to addressee in person; PD PR
+親要素	おやようそ		0	0	containing element
+未規定	みきてい		0	0	unspecified
+未知状態	みちじょうたい		0	0	unknown state
+未定義の動作	みていぎのどうさ		0	0	undefined behavior; unspecified behavior
+未定義値	みていぎち		0	0	undefined value
+未登録アクセス	みとうろくアクセス		0	0	non-registered access
+未登録所有者識別子	みとうろくしょゆうしゃしきべつし		0	0	unregistered owner identifier
+優先Ｎサービスデータ単位	ゆうせんエンサービスデータたんい		0	0	expedited (N)-service-data-unit; (N)-expedited-data-unit
+優先リンクセット	ゆうせんリンクセット		0	0	priority link set
+優先語	ゆうせんご		0	0	preferred term
+優先使用語	ゆうせんしようご		0	0	preferred term
+優先度	ゆうせんど		0	0	degree of relative priority
+輪郭線要素	りんかくせんようそ		0	0	trimming curve
+冪乗演算子	べきじょうえんざんし		0	0	exponential operator (**)
+未来学者	みらいがくしゃ		0	0	futurist; futurologist
+親見出し	おやみだし		0	0	main entry (in dictionary)
+太平洋時間	たいへいようじかん		0	0	Pacific Time (US time zone)
+悪徳サイト	あくとくサイト		0	0	fraudulent site
+堪えられない	こたえられない		0	0	really good; irresistible
+訪比	ほうひ		0	0	visit to the Philippines
+太神楽;大神楽;代神楽	だいかぐら;ダイカグラ		0	0	grand kagura performance at Ise|type of performance including the lion dance and juggling|Camellia japonica 'Daikagura' (cultivar of Japanese camellia)
+未央柳;美容柳	びようやなぎ;びょうやなぎ;ビヨウヤナギ;ビョウヤナギ		0	1	Chinese hypericum (Hypericum monogynum)
+太鼓判を押す	たいこばんをおす	5	0	0	to give the stamp of approval
+横を向く	よこをむく	5	0	0	to look away; to turn away
+横槍を入れる;横やりを入れる	よこやりをいれる	1	0	0	to interrupt; to butt in
+太線	ふとせん		0	0	heavy line (for emphasis); thick line; underline; border
+太ももを出す;太腿を出す	ふとももをだす	5	0	0	to expose one's thighs; to bare one's buttocks
+貪欲法	どんよくほう		0	0	greedy algorithm
+悪っぽい	わるっぽい	i	0	0	baddish; badish
+訪う	おとなう	5	0	1	to visit
+株安	かぶやす		0	0	(period of) low stock prices; falling stock prices
+株高	かぶだか		0	0	(period of) high stock prices; rising stock prices
+悪人は畳の上では死ねない	あくにんはたたみのうえではしねない		0	0	a bad person does not deserve to die in his own bed
+悪法もまた法なり;悪法も又法なり	あくほうもまたほうなり		0	0	a law is a law, however undesirable it may be
+親に似ぬ子は鬼子	おやににぬこはおにご		0	0	like father, like son; a child who does not resemble their parents is a changeling
+親の因果が子に報う	おやのいんががこにむくう		0	0	the sins of the father shall be visited upon the son
+親の光は七光り	おやのひかりはななひかり		0	0	having a famous parent helps
+親はなくても子は育つ;親は無くても子は育つ	おやはなくてもこはそだつ		0	0	nature itself is a good mother; even without parents, children grow up
+親見たけりゃ子を見ろ	おやみたけりゃこをみろ		0	0	like father, like son
+未来人	みらいじん		0	0	man of the future; Homo futurus
+航宙士	こうちゅうし		0	0	astronavigator
+航空灯台;航空燈台	こうくうとうだい		0	0	aeronautical beacon
+輪姦す	まわす;マワす	5	0	1	to gang-rape
+親善大使	しんぜんたいし		0	0	goodwill ambassador; friendship ambassador
+悪しき	あしき		0	0	badness; evilness|bad; evil
+輪針;輪ばり	わばり		0	1	circular needle (knitting)
+爪をとぐ;爪を研ぐ	つめをとぐ	5	0	0	to sharpen one's claws
+爪の垢	つめのあか		0	0	dirt under one's fingernails|shred (of decency, etc.); scrap; bit; smidgen
+爪の垢を煎じて飲む	つめのあかをせんじてのむ	5	0	0	to take a lesson from (a wise person); to follow in the footsteps of; to boil the dirt under (somebody's) fingernails and drink it (so that you may become like them)
+航空警務隊	こうくうけいむたい		0	0	military police brigade (air force)
+太陽儀	たいようぎ		0	0	heliometer
+太陽鏡	たいようきょう		0	0	helioscope
+横箸	よこばし		0	0	joining both chopsticks together and using them as a spoon (breach of chopstick etiquette)
+冪集合;羃集合	べきしゅうごう		0	0	power set
+横隔膜ヘルニア	おうかくまくヘルニア		0	0	diaphragmatic hernia
+ＪＲ	ジェイアール;ジェーアール		3	0	Japan Railways; JR
+ＪＡＳマーク	ジャスマーク		0	0	JAS mark
+ＪＡＳＤＡＱ	ジャスダック		0	0	Japanese Association Of Securities Dealers Automated Quotations (JASDAQ)
+航空医学	こうくういがく		0	0	aviation medicine
+未登録語	みとうろくご		0	0	unregistered word
+かくはん機;攪拌機;撹拌機	かくはんき		0	0	mixer; agitator
+優勝争い	ゆうしょうあらそい		0	0	championship race; struggle for victory
+猪独活	ししうど;シシウド		0	1	pubescent angelica (Angelica pubescens)
+親水基	しんすいき		0	0	hydrophilic group
+親水コロイド	しんすいコロイド		0	0	hydrophilic colloid
+親水性	しんすいせい		0	0	hydrophilic
+箪笥の肥やし;箪笥の肥し	たんすのこやし		0	0	unused things (esp. clothing); objects bought but never used
+横四方固め;横四方固	よこしほうがため		0	0	yoko-shiho-gatame (judo hold in which the opponent's shoulders and hips are pinned)
+未訳	みやく		0	0	untranslated
+未草	ひつじぐさ;ヒツジグサ		0	1	pygmy waterlily (Nymphaea tetragona)
+べき級数;冪級数;羃級数	べききゅうすう		0	0	power series
+太陽歯車	たいようはぐるま		0	0	sun gear; sun wheel
+優勢勝ち	ゆうせいがち		0	0	winning by judges' decision (in judo)
+優角	ゆうかく		0	0	reflex angle
+悪性黒色腫	あくせいこくしょくしゅ		0	0	malignant melanoma
+悪地	あくじ		0	0	badland
+悪魔派	あくまは		0	0	Satanic school
+輪鼓;輪子;立鼓	りゅうご		0	0	hourglass-shaped object|sarugaku performance art using such an object
+航空ショー	こうくうショー		0	0	aerial show; air show; airshow
+航海法	こうかいほう		0	0	Navigation Acts; regulations of colonial trade in 17th century England
+循環定義	じゅんかんていぎ		0	0	circular definition
+冪冪;冪々	べきべき		0	0	billowing (clouds, dust)
+横坑	よここう;おうこう		0	0	adit
+横断歩道橋	おうだんほどうきょう		0	0	pedestrian bridge; footbridge
+横帆	おうはん		0	0	square sail
+株元	かぶもと		0	0	base (of a plant or tree); (part near the) roots
+横断的データ	おうだんてきデータ		0	0	cross-sectional data
+怪猫	かいびょう		0	0	monster cat; cat with magical powers
+親征	しんせい		0	0	military expedition led in person by the emperor
+太陽柱	たいようちゅう		0	0	sun pillar; solar pillar
+邪視	じゃし		0	0	evil eye
+親娘	おやこ;おやむすめ		0	0	parent and daughter
+爪半月	つめはんげつ		0	0	lunula (white crescent-shaped area at the base of a nail); nail moon
+優先取組物質;優先取り組み物質	ゆうせんとりくみぶっしつ		0	0	substances requiring priority action (with regard to environmental issues); priority substance
+未登録	みとうろく		0	0	unregistered; non-registered
+鴻基;洪基	こうき		0	0	foundation of a great project; base of a great enterprise
+爪白;端白;妻白	つまじろ;ツマジロ		0	1	silvertip shark (Carcharhinus albimarginatus, a requiem shark found throughout the tropical Indian and Pacific Oceans)
+爪先上がり;つま先上がり;爪先上り	つまさきあがり		0	0	uphill path; path or slope that becomes slowly steeper
+爪先下がり;つま先下がり	つまさきさがり		0	0	downhill path
+太歳;大歳	たいさい		0	0	Taisai; one of the eight gods of the koyomi
+太陽面通過	たいようめんつうか		0	0	transit (of a planet) over the Sun
+太陽輻射	たいようふくしゃ		0	0	solar radiation
+太陽光圧	たいようこうあつ		0	0	light pressure (from the sun)
+親芋	おやいも		0	0	mother tuber of a taro; taro corm; parent taro
+猪牙舟;猪牙船	ちょきぶね		0	0	long, thin, roofless small boat (used as a river taxi during the Edo period)
+怪魚	かいぎょ		0	0	mysterious fish; strange fish
+太陽望遠鏡	たいようぼうえんきょう		0	0	solar telescope; helioscope
+未だき;未き;夙	まだき		0	1	a very short while ago; very early (e.g. in the morning)
+親アラブ	しんアラブ		0	0	pro-Arab
+横銜え;横ぐわえ	よこぐわえ		0	0	holding horizontally in one's mouth; holding on the side of one's mouth
+鴻業;洪業	こうぎょう		0	0	glorious achievement
+太々神楽;太太神楽;大々神楽;大大神楽	だいだいかぐら		0	0	grand kagura performance at Ise
+輪宝;輪寶	りんぼう;りんぽう		0	0	Cakraratna; wheel-shaped treasure possessed by the ideal universal ruler, carried in front of him during excursions to allow easy passage
+輪宝貝	りんぼうがい;リンボウガイ		0	1	triumphant star turban (species of turban shell, Guildfordia triumphans)
+親猫	おやねこ		0	0	parent cat
+親犬	おやいぬ		0	0	parent dog
+株式取引	かぶしきとりひき		0	0	stock trading; stock transactions; share trading
+横パイ	よこパイ		0	0	sideboob; (visible) side of a woman's breast
+喪失感	そうしつかん		0	0	sense of loss; feeling of loss
+簪屋;髪挿屋	かんざしや		0	0	ornate hairpin store
+悪闘	あくとう		0	0	difficult battle
+横兵庫	よこひょうご		0	0	yokohyōgo; yoko-hyogo; extravagant female hairstyle worn by oiran courtesans
+Ｊ;ｊ	ジェー;ジェイ		0	0	J; j|Japan|joule|jack (playing card)|tatami mat (as a measure of room size, either 1.82 sqm or 1.54 sqm)
+太郎月	たろうづき		0	0	first lunar month
+鹿垣;猪垣	ししがき		0	0	branch-twined hedge around a field to keep out wild boars and deer|abatis
+航空貨物	こうくうかもつ		0	0	air cargo; air freight
+怪鳥;化鳥	かいちょう=怪鳥;けちょう		0	0	mysterious bird; strange bird; eerie bird; monster that has taken the form of a bird
+横寝	よこね		0	0	sleeping on one's side; lying on one's side
+航空管制塔	こうくうかんせいとう		0	0	air traffic control tower
+航空工学	こうくうこうがく		0	0	aeronautical engineering
+航海図	こうかいず		0	0	nautical table; sailing chart
+航海者	こうかいしゃ		0	0	voyager; navigator
+航海長	こうかいちょう		0	0	chief navigator; navigating officer; navigator; sailing master
+横山神道	よこやましんとう		0	0	Yokoyama Shinto (Edo-period Shinto sect promoted by Masae Yokoyama)
+洪水神話	こうずいしんわ		0	0	flood myth
+未分化	みぶんか		0	0	undifferentiated; unspecialized
+未復員者	みふくいんしゃ		0	0	unrepatriated person
+未払金;未払い金	みはらいきん		0	0	arrears; arrearage
+未払勘定;未払い勘定	みはらいかんじょう		0	0	outstanding account; unpaid account
+未熟児網膜症	みじゅくじもうまくしょう		0	0	retinopathy of prematurity
+未経過保険料	みけいかほけんりょう		0	0	prepaid insurance premium; unearned premium; unexpired premium
+未到	みとう		0	0	unreached; unattained; unachieved; unprecedented
+未生以前	みしょういぜん		0	0	before one's birth; before one was born
+未生	みしょう		0	0	unborn
+横行結腸	おうこうけっちょう		0	0	transverse colon
+循行	じゅんこう		0	0	patrolling|acting in accordance with one's orders|direct motion; prograde motion
+親王家	しんのうけ		0	0	imperial prince's family; family of a prince of royal blood
+輪番停電	りんばんていでん		0	0	rolling blackout
+ＪＭＴＲ	ジェーエムティーアール		0	0	Japan Material Test Reactor; JMTR
+ＪＰＤＲ	ジェーピーディーアール		0	0	Japan Power Demonstration Reactor; JPDR
+株価指数先物	かぶかしすうさきもの		0	0	stock index futures
+株式先物取引	かぶしきさきものとりひき		0	0	stock futures trading; stock futures transaction
+航空保険	こうくうほけん		0	0	aviation insurance; aerial insurance
+航空管制官	こうくうかんせいかん		0	0	air traffic controller
+悪狐	あっこ		0	0	bad fox
+太箸	ふとばし		0	0	festive chopsticks; thick round chopsticks used on festive occasions
+循環風呂	じゅんかんぶろ		0	0	hot springs bath with simulated natural water supply and drainage; closed-loop hot springs bath
+横板	よこいた		0	0	crosscut plank|rear part of a noh stage
+横板に雨垂れ	よこいたにあまだれ		0	0	halting speech; stammering
+太陽系外惑星	たいようけいがいわくせい		0	0	extrasolar planet; exoplanet
+親石;首石	おやいし		0	0	important stone in a construction
+株式化	かぶしきか		0	0	stock conversion; conversion to stock
+株式会社化	かぶしきがいしゃか		0	0	demutualization; becoming incorporated
+太平洋諸島	たいへいようしょとう		0	0	islands of the Pacific Ocean; Pacific Islands
+邪推深い	じゃすいぶかい	i	0	0	unjustly suspicious (about many things)
+親睨	おやにらみ;オヤニラミ		0	1	aucha perch (Coreoperca kawamebari)
+邪術	じゃじゅつ		0	0	evil ways|sorcery
+循環バス	じゅんかんバス		0	0	loop-line bus; loop bus; bus on a circular route; bus following a circular route
+親藩	しんぱん		0	0	feudal domain owned by a Tokugawa family branch
+太平洋艦隊	たいへいようかんたい		0	0	Pacific fleet
+親権争い	しんけんあらそい		0	0	custody battle; custody dispute
+株式投機	かぶしきとうき		0	0	stock speculation; speculation in stocks; playing the stock market
+輪軸	りんじく		0	0	wheel and axle
+株	しゅ		0	0	stump|counter for trees
+株;杭;杙	くいぜ;くいせ		0	0	stump
+横乳	よこちち		0	0	side of the breast; sideboob; side-boob
+訪問看護	ほうもんかんご		0	0	home nursing; home care
+貪瞋痴;貪瞋癡	とんじんち		0	0	the three kilesas that poison the heart of man (greed, hatred and delusion)
+太麺	ふとめん		0	0	thick noodles; thick pasta
+坂路;阪路	はんろ		0	0	ramp; slope
+優良賞	ゆうりょうしょう		0	0	prize for excellence; prize of excellence
+未舗装	みほそう		0	0	unpaved; unsurfaced
+鮪包丁	まぐろぼうちょう		0	0	tuna knife
+優秀賞	ゆうしゅうしょう		0	0	award of excellence; merit award
+親兵	しんぺい		0	0	Imperial bodyguard
+株取引	かぶとりひき		0	0	stock trading; stock transactions; share trading
+未就学	みしゅうがく		0	0	preschool (not yet entered school)
+株主責任	かぶぬしせきにん		0	0	shareholder responsibility; stockholder liability
+太	ふと		0	0	fat; fatty|grand; magnificent; excellent
+太物	ふともの		0	0	drapery (e.g. cotton, hemp, etc., as opposed to silk); cloth
+太物店	ふとものだな		0	0	draper's shop
+株買い占め	かぶがいしめ		0	0	cornering the market; stock cornering; a corner
+親しみ深い	したしみぶかい	i	0	0	friendly; affectionate
+親油性	しんゆせい		0	0	oleophilic; lipophilic
+親指の爪	おやゆびのつめ		0	0	thumbnail
+親しさ	したしさ		0	0	intimacy; affection; familiarity
+爪蛙	つめがえる;ツメガエル		0	1	African clawed frog (Xenopus laevis)
+悪げ;悪気	わるげ		0	0	seeming bad
+横堀	よこぼり		0	0	moat; horizontal trench
+堪ったものではない	たまったものではない		0	1	intolerable; unbearable; unendurable|tremendous; out of this world; irresistible|cannot help (doing); cannot but do; anxious to do
+株価指数先物取引	かぶかしすうさきものとりひき		0	0	stock price index futures trading; stock-index futures trading; trading of stock index futures
+猪苓	ちょれい;チョレイ		0	0	umbrella polypore sclerotium (used as a diuretic, antipyretic, and antitussive in traditional Chinese medicine)
+猪苓舞茸	ちょれいまいたけ;チョレイマイタケ		0	1	umbrella polypore (Polyporus umbellatus)
+爪に火をともす;爪に火を灯す;つめに火をともす;爪に火を点す	つめにひをともす	5	0	0	to lead a stingy life; to scrimp and save; to pinch pennies; to light one's (finger)nails (instead of a candle)
+航空輸送	こうくうゆそう		0	0	air transportation; air transport; transport by air
+未開国	みかいこく		0	0	uncivilized country
+親元を離れる;親もとを離れる;親許を離れる	おやもとをはなれる	1	0	0	to leave home; to leave one's parental roof; to leave the nest; to go out on one's own
+太夫元	たゆうもと		0	0	manager (theatrical company)
+太師;大師	たいし		0	0	Senior Grand Tutor (senior-most of the top three civil positions of the Zhou Dynasty)|Grand Minister; Chancellor of the Realm
+太傅	たいふ		0	0	Grand Tutor (second of the top three civil positions of the Zhou Dynasty)|Minister of the Left (official in Nara and Heian periods)
+太保;大保	たいほう;たいほ		0	0	Grand Protector (lowest of the top three civil positions of the Zhou Dynasty)|Minister of the Right (official in Nara and Heian periods)
+措置を講じる	そちをこうじる	1	0	0	to take measures; to take steps; to take action; to make a move
+薪小屋	まきごや;たきぎごや		0	0	woodshed
+爪羽鶏	つめばけい;ツメバケイ		0	1	hoatzin (Opisthocomus hoazin)
+太白星	たいはくせい		0	0	Venus (planet)
+太白飴	たいはくあめ		0	0	white rice jelly
+太白砂糖	たいはくざとう		0	0	refined sugar
+太鼓焼き;太鼓焼	たいこやき		0	0	imagawayaki; thick pancake containing bean jam, served hot
+訪英	ほうえい		0	0	visiting Britain
+太上天皇	だいじょうてんのう;だじょうてんのう;たいじょうてんのう;おおきすめらみこと		0	0	abdicated emperor
+悪玉菌	あくだまきん		0	0	pathogenic bacteria; bad bacteria; harmful bacteria
+優性遺伝子	ゆうせいいでんし		0	0	dominant gene
+株主資本	かぶぬししほん		0	0	shareholder's equity; capital stock
+輪状種	りんじょうしゅ		0	0	ring species
+悪くなる	わるくなる	5	0	0	to get worse; to deteriorate; to go from bad to worse; to become worse|to spoil (of food); to go bad; to perish
+航空法	こうくうほう		0	0	Civil Aeronautics Law; Aviation Law
+航空障害灯	こうくうしょうがいとう		0	0	aircraft warning lights; airplane warning lights; obstacle light; obstruction light
+横側頭回	おうそくとうかい		0	0	transverse temporal gyri; ridges on the cerebral cortex; Heschl's gyri; Heschl's convolutions
+ＪＡＳ法	ジャスほう		0	0	Japanese Agricultural Standard Law; JAS Law
+循環器病	じゅんかんきびょう		0	0	cardiovascular disease; circulatory disease
+未解明	みかいめい		0	0	unexplained; unsolved; unclear
+親和性成熟	しんわせいせいじゅく		0	0	affinity maturation
+訪問地	ほうもんち		0	0	stop (on a trip); destination
+訪問先	ほうもんさき		0	0	destination; place where one is visiting
+未熟卵	みじゅくらん		0	0	immature ovum
+未成熟卵	みせいじゅくらん		0	0	immature ovum
+怪夢	かいむ		0	0	strange dream
+横っちょ	よこっちょ		0	0	sideways
+横ちょ	よこちょ		0	0	sideways
+親族結婚	しんぞくけっこん		0	0	marriage between relatives; consanguineous marriage
+爪糞	つめくそ		0	0	dirt that gathers under nails
+太刀袋	たちぶくろ		0	0	long sword cloth bag; bag for long swords
+横言	おうげん		0	0	selfish words; speaking selfishly
+喪男	もおとこ;もお;もだん		0	0	unpopular man; man who isn't well-liked by women
+喪女	もじょ;もおんな		0	0	unpopular woman; woman who isn't well-liked by men
+太平洋プレート	たいへいようプレート		0	0	Pacific plate
+訪緬	ほうめん		0	0	visit to Myanmar; visit to Burma
+親父ギャグ	おやじギャグ;オヤジギャグ		0	1	bad pun; corny joke; worn-out joke; dad joke
+堪航能力	たんこうのうりょく		0	0	seaworthiness
+未回答	みかいとう		0	0	unanswered
+未使用品	みしようひん		0	0	unused item; never-used item
+横断的	おうだんてき		0	0	cross-sectional; lateral; transverse; transversal
+太太;太々	タイタイ		0	0	wife
+太陽族	たいようぞく		0	0	dissolute postwar youths
+横入り	よこはいり;よこいり		0	0	cutting in line; queue jumping
+悪目立ち	わるめだち		0	0	being obtrusive; being conspicuous (in a bad way)
+太い声	ふといこえ		0	0	deep voice; rich voice; full voice
+横着者	おうちゃくもの		0	0	shirker; goof-off; goldbricker
+悪い癖;悪いくせ	わるいくせ		0	0	bad habit; bad habits
+怪我をした	けがをした;ケガをした		0	1	hurt; injured
+ｊｋ;ＪＫ	ジェイケイ;ジェーケー		0	0	female high-school student
+太陽質量	たいようしつりょう		0	0	solar mass
+未晒し;未晒	みさらし;みざらし		0	0	unbleached; undyed
+親っ跳;親跳	おやっぱね		0	0	win worth 18000 points as dealer
+悪人ども;悪人共	あくにんども		0	0	wicked ones; bad guys; rascals
+横周	おうしゅう		0	0	width
+悪いところ取り;悪いとこどり;悪いところどり;悪い所取り;悪いとこ取り	わるいところどり=悪いところ取り,悪いところどり,悪い所取り;わるいとこどり=悪いとこどり,悪い所取り,悪いとこ取り		0	0	worst of both worlds
+窪;凹	くぼ		0	0	hollow; cavity; sunken place
+堪能;勘能	かんのう		0	0	proficient; skillful|patience; perseverance; fortitude
+株仲間	かぶなかま		0	0	merchant guild entrusted by the shogunate to manage its respective trade (Edo period)
+親切ごかし	しんせつごかし		0	0	pretending to be kind; self-aggrandizement under pretense of aiding another (aggrandisement, pretence)
+優遇措置	ゆうぐうそち		0	0	preferential treatment; privilege; favor; benefit
+悪い虫	わるいむし		0	0	undesirable lover (boyfriend, girlfriend)|passion; temper; irritability
+親のすねかじり;親の臑噛り	おやのすねかじり		0	0	sponging off one's parents
+猪豚	いのぶた;イノブタ		0	1	wild boar and domestic pig hybrid
+怪情報	かいじょうほう		0	0	gossip; rumor; rumour
+猪鍋;しし鍋;獣鍋	ししなべ;いのししなべ=猪鍋		0	0	boar meat hot pot; boar stew
+悪意占有	あくいせんゆう		0	0	mala fide possession
+太監	たいかん		0	0	Grand Eunuch (former Chinese government title)
+切り金;截り金;切金;截金	きりかね		0	0	metallic foil cut into strips or other shapes to form decorative motifs|cutting a thin sheet of metal into shapes and affixing it with lacquer forming natural features (e.g. clouds)
+細金;截金	さいきん		0	0	metallic foil cut into strips or other shapes to form decorative motifs|cutting a thin sheet of metal into shapes and affixing it with lacquer forming natural features (e.g. clouds)
+悪臭を放つ	あくしゅうをはなつ	5	0	0	to give off a stench; to stink
+難い;悪い	にくい;がたい=難い	i	6	1	difficult to ...; hard to ...
+輪を描く	わをかく	5	0	0	to form a circle; to move in a circle|to draw a circle
+航送	こうそう		0	0	shipping (by sea or air)
+横断切片	おうだんせっぺん		0	0	transverse section
+悪口を言う;悪口をいう	わるぐちをいう;わるくちをいう	5	0	0	to insult; to say something insulting about; to bad-mouth
+横物	よこもの		0	0	something wider than it is high|artwork with a horizontal aspect (e.g. scroll)
+横薙ぎ;横なぎ	よこなぎ		0	0	sweeping sideways; mowing down
+優勝テープ	ゆうしょうテープ		0	0	finish line tape
+親指族	おやゆびぞく		0	0	thumb tribe; thumb generation; people who are constantly typing on their phones with their thumbs|pachinko addict
+未来記	みらいき		0	0	forecast of the future
+未来的	みらいてき		0	0	futuristic
+横綱相撲	よこづなずもう		0	0	facing one's opponent head-on and winning via overwhelmingly superior strength or skill; match in which a yokozuna overpowers his opponent
+輪抜奴;輪抜け奴	わぬけやっこ;ワヌケヤッコ		0	1	bluering angelfish (Pomacanthus annularis)
+横紋筋融解症	おうもんきんゆうかいしょう		0	0	rhabdomyolysis
+冪数;羃数	べきすう		0	0	exponent; power
+太平洋扇歯鯨	たいへいようおうぎはくじら;タイヘイヨウオウギハクジラ		0	1	Andrews' beaked whale (Mesoplodon bowdoini)
+太平洋赤坊擬	たいへいようあかぼうもどき;タイヘイヨウアカボウモドキ		0	1	Longman's beaked whale (Indopacetus pacificus); Indo-Pacific beaked whale; tropical bottlenose whale
+未収金	みしゅうきん		0	0	account receivable; outstanding account
+薪を抱いて火を救う	たきぎをいだいてひをすくう		0	0	having one's good intentions backfire dangerously; causing harm when trying to prevent it; trying to put out a fire while carrying kindling
+太陽光パネル	たいようこうパネル		0	0	solar panel
+未収録	みしゅうろく		0	0	not included (in a compilation, album, etc.)
+親御さん	おやごさん		0	0	another's parent; another's parents
+太刀打ち出来る;太刀打ちできる	たちうちできる	1	0	0	to be a good match for; to stand a chance against; to be able to compete with; to hold one's own
+ＪＤＭ	ジェイディーエム		0	0	Japanese domestic market (esp. for automobiles); JDM
+優位に立つ	ゆういにたつ	5	0	0	to dominate; to prevail; to be superior to; to get ahead of
+未着品	みちゃくひん		0	0	goods in transit; stock yet to arrive
+べき指数;冪指数;羃指数	べきしすう		0	0	exponent
+怪演	かいえん		0	0	eerie yet strangely fascinating performance; peculiar but impressive performance
+怪事	かいじ		0	0	mystery; strange event; mysterious affair
+薪水の労	しんすいのろう		0	0	menial services (e.g. kitchen work); serving one's master unsparingly
+薪水給与令	しんすいきゅうよれい		0	0	Order for the Provision of Firewood and Water (1842)
+冪乗則	べきじょうそく		0	0	power law
+株間	かぶま		0	0	space between plants; intrarow spacing; space between roots
+航空力学	こうくうりきがく		0	0	flight dynamics; aerodynamics; aeromechanics
+訪問ナース	ほうもんナース		0	0	home healthcare nurse; visiting nurse; day nurse
+親族	うから		0	0	blood relative
+爪とぎ;爪研ぎ;ツメ研ぎ;つめ研ぎ	つめとぎ=爪とぎ,爪研ぎ,つめ研ぎ;ツメとぎ=ツメ研ぎ		0	0	claw sharpening|scratching post (for cats); claw sharpener
+ＪＫリフレ	ジェイケイリフレ;ジェーケーリフレ		0	0	massage and possibly sexual services performed by a female high school student or young woman wearing a high school uniform
+未公開	みこうかい		0	0	unpublished; not made public; unlisted (e.g. stock); unreleased
+爪白癬	つめはくせん		0	0	onychomycosis; tinea unguium
+爪切りばさみ;爪切り鋏	つめきりばさみ		0	0	nail scissors
+航空発動機;航空發動機	こうくうはつどうき		0	0	aircraft engine
+航空無線	こうくうむせん		0	0	aeronautical radio; aircraft radio
+株札	かぶふだ		0	0	kabufuda (type of playing cards)|tag verifying merchant guild membership (Edo period)
+猪鹿蝶	いのしかちょう		0	0	the boar, deer and butterfly cards (high-scoring meld)|inoshikacho (type of hanafuda gambling game)
+未就学児	みしゅうがくじ		0	0	pre-school child; pre-schooler
+ＪＣＴ	ジェーシーティー		0	0	(highway) junction
+未申告	みしんこく		0	0	undeclared
+輪匙	りんひ		0	0	lens loop
+悪いことは言わない;悪い事は言わない;悪いことはいわない;悪い事はいわない	わるいことはいわない		0	0	I'm telling you this for your own good; here's some friendly advice
+航海薄明	こうかいはくめい		0	0	nautical twilight
+悪徳弁護士	あくとくべんごし		0	0	shyster; pettifogger; unscrupulous lawyer; crooked lawyer
+邪眼	じゃがん		0	0	evil eye
+優決定系	ゆうけっていけい		0	0	overdetermined
+訪問介護	ほうもんかいご		0	0	home-visit care; home nursing
+堪える;怺える	こらえる;こたえる=堪える	1	0	1	to bear; to stand; to endure; to put up with|to restrain; to control; to keep a check on|to forgive; to put up with; to pardon
+太極旗	たいきょくき;テグッキ		0	0	Taegukgi; national flag of South Korea
+優れない	すぐれない	i	0	1	unwell; poor
+航行区域	こうこうくいき		0	0	regulated navigation area; navigation area; navigation zone
+貪り尽くす;むさぼり尽くす;貪りつくす	むさぼりつくす	5	0	0	to consume greedily
+訪朝	ほうちょう		0	0	visiting North Korea
+未婚化	みこんか		0	0	tendency to not get married; declining marriage rate
+航空宇宙	こうくううちゅう		0	0	aerospace
+航空宇宙工学	こうくううちゅうこうがく		0	0	aerospace engineering
+航空機モード	こうくうきモード		0	0	airplane mode; aeroplane mode
+親業	おやぎょう		0	0	parenting; being a parent; child-rearing; child-raising
+親父バンド	おやじバンド;オヤジバンド		0	1	band with mostly middle-aged or elderly members
+薪入れ;薪いれ	たきぎいれ		0	0	wood basket; firewood bucket; log holder
+太い眉毛	ふといまゆげ		0	0	thickened eyebrows
+太眉	ふとまゆ		0	0	thickened eyebrows
+親泣かせ	おやなかせ		0	0	(being the) bane of one's parents; disgraceful child; disgrace
+堪らん	たまらん		0	1	intolerable; unbearable; unendurable|irresistible; tremendous; out of this world|cannot help (doing); cannot but do; anxious to do
+未完了	みかんりょう		0	0	incomplete; unfinished|imperfect
+親分子分	おやぶんこぶん		0	0	boss and his henchmen; boss and underlings
+怪奇現象	かいきげんしょう		0	0	unnatural phenomenon; strange happenings; haunting
+未病	みびょう		0	0	ill health before symptoms appear|presymptomatic; pre-symptomatic
+悪茶利	あくちゃり;あくぢゃり		0	0	practical joke; bad joke
+喪に服す	もにふくす	5	0	0	to go into mourning
+匪石之心	ひせきのこころ		0	0	steadfastness; firmness in one's conviction; having a heart that does not change as easily as a stone rolls about
+太陽系小天体	たいようけいしょうてんたい		0	0	small solar system body
+喪に服する	もにふくする	s	0	0	to go into mourning
+爪付きナット;爪付ナット	つめつきナット		0	0	T-nut; blind nut
+太平洋標準時	たいへいようひょうじゅんじ		0	0	Pacific Standard Time; PST
+訪問介護員	ほうもんかいごいん		0	0	home-visit care worker
+航空図	こうくうず		0	0	aeronautical chart
+親鉄元素	しんてつげんそ		0	0	siderophile element
+親銅元素	しんどうげんそ		0	0	chalcophile element
+親石元素	しんせきげんそ		0	0	lithophile element
+親気元素	しんきげんそ		0	0	atmophile element
+截枝;切枝	せっし		0	0	pruning tree branches to encourage new growth
+截頭;切頭	せっとう		0	0	cutting off the head|shaping the flowers and leaves of a plant
+航空管制	こうくうかんせい		0	0	air traffic control; ATC
+冪根	べきこん		0	0	nth root
+横風	よこかぜ		0	0	crosswind; side wind
+太陽系外縁天体	たいようけいがいえんてんたい		0	0	trans-Neptunian object; transneptunian object; TNO
+横貫	おうかん		0	0	traversing horizontally; passing through laterally; running east to west
+親の欲目	おやのよくめ		0	0	parents' partiality for their children; parents overvaluing their children
+親の欲目と他人の僻目	おやのよくめとたにんのひがめ		0	0	parents overvaluing their own children but looking down on others'
+横断線	おうだんせん		0	0	cross-cut; crossline; transversal; transverse line
+悪魔の証明	あくまのしょうめい		0	0	probatio diabolica; devil's proof
+悪魔崇拝	あくますうはい		0	0	devil worship; diabolism; diabolatry; Satanism
+親家	おやチャ		0	0	dealer; east player
+Ｊアラート	ジェーアラート;ジェイアラート		0	0	J-Alert system; Japan's satellite-based disaster warning system
+猪口	いぐち;イグチ		0	1	bolete
+循環型	じゅんかんがた		0	0	circular|recycling
+未成年者喫煙禁止法	みせいねんしゃきつえんきんしほう		0	0	Law for Prohibiting Minors from Smoking
+悪に強いは善にも強い	あくにつよいはぜんにもつよい		0	0	great sinners make great saints (after repenting)
+悪魔の３歳児;悪魔の三歳児	あくまのさんさいじ		0	0	(child in the) terrifying threes
+努力の賜物;努力のたまもの	どりょくのたまもの		0	0	fruit of one's labor; result of one's efforts
+ＪＫビジネス	ジェイケイビジネス;ジェーケービジネス		0	0	various intimate services (e.g. massage) rendered by a female high school student or young woman wearing a high school uniform
+悪は延べよ	あくはのべよ		0	0	don't hasten into action when you have doubts
+悪評が立つ;悪評がたつ	あくひょうがたつ	5	0	0	to gain a bad reputation; to fall into ill repute
+未読スルー	みどくスルー		0	0	ignoring a text message by leaving it unopened and marked as "unread" (in online chatting)
+未成年者略取	みせいねんしゃりゃくしゅ		0	0	child abduction; kidnapping of a minor
+親はなくとも子は育つ;親は無くとも子は育つ	おやはなくともこはそだつ		0	0	nature itself is a good mother; even without parents, children grow up
+怪しからぬ	けしからぬ		0	1	outrageous; scandalous; inexcusable; disgraceful
+株を守る	くいをまもる;くいぜをまもる	5	0	0	to hold fast to one's ways; to be overly conservative; to not get with the times; to guard the tree stub
+親の意見と茄子の花は千に一つも無駄はない	おやのいけんとなすびのはなはせんにひとつもむだはない		0	0	always listen to your parents; always value your parents' advice; not even one in a thousand of a parents' opinion or an eggplant flower are in vain
+循環器系	じゅんかんきけい		0	0	circulatory system
+斃れる;仆れる;殪れる	たおれる	1	0	0	to die; to be killed
+嬪夫	ピンプ		0	1	pimp; procurer; someone who makes their living selling women into prostitution
+親ブロック	おやブロック		0	0	(one's) parents preventing one from doing something; (one's) parents' protests
+親分肌	おやぶんはだ		0	0	having the qualities of a leader
+太巻き寿司;太巻きずし;太巻き鮨	ふとまきずし		0	0	futomaki; thick roll of makizushi
+輪行	りんこう		0	0	traveling with one's bicycle using public transportation
+輪行袋	りんこうぶくろ		0	0	bicycle bag; bag used for taking a bicycle on public transport
+太極図	たいきょくず		0	0	taijitu; cosmic dual forces symbol; yin-yang symbol
+邪悪になるな	じゃあくになるな		0	0	don't be evil
+悪質性	あくしつせい		0	0	malignancy; viciousness; underhandedness
+悪質な広告	あくしつなこうこく		0	0	malicious advertising
+太陽政策	たいようせいさく		0	0	Sunshine Policy (South Korean policy of engaging with North Korea)
+横パス	よこパス		0	0	square pass (soccer); crossing pass; lateral pass
+親交を深める	しんこうをふかめる	1	0	0	to develop a relationship; to build intimacy; to deepen a friendship; to get acquainted
+輪縄	わなわ		0	0	lariat; lasso; slip noose
+横持ち;横持	よこもち		0	0	conveyance (of goods, materials, etc.)|holding horizontally (e.g. a smartphone)
+横串	よこくし		0	0	crossing boundaries (structural, organizational, etc.)
+未来予知	みらいよち		0	0	precognition; prescience
+未練たらたら;未練タラタラ	みれんたらたら=未練たらたら;みれんタラタラ=未練タラタラ		0	0	regretful; irresolute
+未練たらしい	みれんたらしい	i	0	0	not knowing when to let go (give up, etc.); unwilling to resign; having lingering attachment; regretful
+ＪＩＴ	ジェイアイティー;ジェーアイティー		0	0	just-in-time (inventory strategy); JIT
+ＪＩＴコンパイラ;ＪＩＴコンパイラー	ジェーアイティーコンパイラ=ＪＩＴコンパイラ;ジットコンパイラ=ＪＩＴコンパイラ;ジェーアイティーコンパイラー=ＪＩＴコンパイラー;ジットコンパイラー=ＪＩＴコンパイラー		0	0	just-in-time compiler; JIT compiler
+親が死んでも食休み	おやがしんでもじきやすみ;おやがしんでもしょくやすみ		0	0	resting after a meal is sacrosanct; even if your parents have just died, take a rest after your meal
+親が親なら子も子	おやがおやならこもこ		0	0	what can you expect from a child with parents like that?; such parents, such children
+いたずら心;悪戯心	いたずらごころ		0	0	desire to tease; desire to cause mischief
+マグロ丼;まぐろ丼;鮪丼	マグロどん=マグロ丼;まぐろどん=まぐろ丼,鮪丼		0	0	tuna donburi; bowl of rice topped with tuna
+航戦	こうせん		0	0	air flotilla; air fleet; combat aviation unit of the Imperial Japanese Navy
+航空戦	こうくうせん		0	0	aerial warfare; air war
+航空戦隊	こうくうせんたい		0	0	air flotilla; air fleet; combat aviation unit of the Imperial Japanese Navy
+横メシ;横飯	よこメシ=横メシ;よこめし=横飯;ヨコメシ		0	1	conversing in a foreign language while eating|Western-style food
+循環的	じゅんかんてき		0	0	cyclical; circulative; recursive
+太平洋高気圧	たいへいようこうきあつ		0	0	Pacific high; Pacific anticyclone
+努	ど		0	0	third principle of the Eight Principles of Yong; downward stroke
+親項目	おやこうもく		0	0	main entry (in dictionary)
+太陽系儀	たいようけいぎ		0	0	orrery; mechanical model of the solar system
+航海天文学	こうかいてんもんがく		0	0	nautical astronomy
+親中	しんちゅう		0	0	pro-Chinese
+親しき中に垣をせよ	したしきなかにかきをせよ		0	0	good fences make good neighbors; a hedge between keeps friendship green
+未加工	みかこう		0	0	unprocessed; raw; unfinished
+親韓	しんかん		0	0	pro-South Korean
+怪談話;怪談噺;怪談咄	かいだんばなし		0	0	ghost story
+訪日外客	ほうにちがいきゃく		0	0	foreign visitor to Japan
+訪日外国人旅行者	ほうにちがいこくじんりょこうしゃ		0	0	foreign visitor to Japan
+横断禁止	おうだんきんし		0	0	no crossing; do not cross
+輪になる	わになる	5	0	0	to gather in a circle; to form a circle
+訪問支援	ほうもんしえん		0	0	outreach program
+タンス預金;たんす預金;箪笥預金	タンスよきん=タンス預金;たんすよきん=たんす預金,箪笥預金		0	0	mattress money
+タンス貯金;たんす貯金;箪笥貯金	タンスちょきん=タンス貯金;たんすちょきん=たんす貯金,箪笥貯金		0	0	mattress money
+太ましい	ふとましい	i	0	1	chubby; pudgy; plump
+太陽周回軌道	たいようしゅうかいきどう		0	0	heliocentric orbit; circumsolar orbit
+Ｊ-ＰＯＰ;ＪＰＯＰ;Ｊポップ	ジェイポップ;ジェーポップ		0	0	J-pop; Japanese pop
+横穴墓	よこあなぼ		0	0	tunnel tomb (Kofun period)
+猪年;いのしし年;イノシシ年	いのししどし=猪年,いのしし年;イノシシどし=イノシシ年		0	0	year of the Boar; year of the Pig
+未知の領域	みちのりょういき		0	0	uncharted territory; unknown waters; unfamiliar terrain
+ＪＲパス	ジェイアールパス		0	0	Japan Rail Pass; JR Pass
+悪たれ小僧	あくたれこぞう		0	0	bad boy; naughty boy
+悪魔よけ;悪魔除け	あくまよけ		0	0	charm against evil spirits; talisman; amulet
+悪し様に;悪しざまに	あしざまに		0	0	unfavourably; unfavorably; disparagingly; insultingly
+未精製	みせいせい		0	0	crude; rough; unrefined; raw
+宏謨;洪謨;鴻謨	こうぼ		0	0	great plan; grand policy
+洪範;鴻範	こうはん		0	0	great model; great example (esp. of governing the world)
+踪跡	そうせき		0	0	traces; footprints|whereabouts
+太上法皇	だいじょうほうおう;だじょうほうおう		0	0	cloistered emperor; ex-emperor who has become a monk
+横っ飛び;横っ跳び;横っとび	よこっとび		0	0	jumping sideways; flying sideways|running hurriedly (with one's body bent forward)
+横飛び;横跳び;横とび	よことび		0	0	jumping sideways; flying sideways|running hurriedly (with one's body bent forward)
+親善使節	しんぜんしせつ		0	0	ambassador of goodwill; goodwill envoy; goodwill mission
+洪	こう		0	0	Hungary
+洪恩;鴻恩	こうおん		0	0	great debt of gratitude; great obligation
+親子げんか;親子喧嘩	おやこげんか		0	0	family quarrel; quarrel between parent and child
+優賞	ゆうしょう		0	0	high praise; hearty applause; cordial commendation; special reward
+悪名は無名に勝る	あくみょうはむめいにまさる		0	0	it is better to be infamous than unknown
+親雪	しんせつ		0	0	enjoying the snow
+邪	じゃ		0	0	wickedness; evil; wicked person
+太平天国	たいへいてんごく		0	0	Taiping Heavenly Kingdom (1851-1864)
+邪淫戒;邪婬戒	じゃいんかい		0	0	prohibition on adultery and other indecent sexual acts
+Ｊａｖａ	ジャバ		0	0	Java (programming language)
+優勝カップ	ゆうしょうカップ		0	0	championship cup; trophy
+親指ピアノ	おやゆびピアノ		0	0	kalimba; calimba; thumb piano
+横槌	よこづち		0	0	round mallet
+怪現象	かいげんしょう		0	0	mysterious phenomenon; weird phenomenon; paranormal phenomenon
+悪事身にとまる	あくじみにとまる		0	0	bad deeds punish themselves; you reap what you sow
+悪食	あくじき;あくしょく		0	0	eating strange food; eating bizarre things|simple diet; plain food; simple food; frugal meal|eating meat (thus breaking Buddhist rules)
+爪痕	そうこん		0	0	fingernail mark; scratch
+悪質商法	あくしつしょうほう		0	0	unscrupulous business practices; fraudulent business practices; crooked business practices
+礪茶	とのちゃ		0	0	dark brown color; reddish brown; polished brown
+親決め	おやきめ		0	0	deciding the dealer
+航洋船	こうようせん		0	0	seagoing vessel; oceangoing ship
+未成線	みせいせん		0	0	uncompleted (railway) line
+悪行税	あくぎょうぜい		0	0	sin tax (excise, etc. on certain goods deemed harmful to society and individuals)
+親権	おやけん		0	0	dealer's privilege (of being declared a winner in case of a tie)
+親子愛	おやこあい		0	0	love between a parent and child; parent-child affection
+優生思想	ゆうせいしそう		0	0	eugenic thought; idea of eugenics
+怪優	かいゆう		0	0	actor or performer with fascinating acting and appearance
+太平洋ゴミベルト	たいへいようゴミベルト		0	0	Great Pacific garbage patch; GPGP
+ＪＭｄｉｃｔ	ジェイエムディクト		0	0	Japanese-Multilingual Dictionary Project - Creation Date: 2021-04-17

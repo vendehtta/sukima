@@ -1,0 +1,786 @@
+草臥れる	くたびれる	1	5	1	to get tired; to become exhausted; to grow weary|to become worn out; to become battered (from long use)|to get tired of (doing); to get fed up with
+等閑	なおざり;とうかん		5	1	neglect; negligence; disregard; making light of
+Ω;ω	オメガ		3	0	omega
+拉麺;老麺	ラーメン;らーめん;らあめん		5	1	ramen; Chinese-style noodles
+拉丁;羅甸;羅典	らてん;ラテン		3	1	Latin (language)|Latin-American; Latin; Latino|Latin; Roman; relating to the literature, culture, etc. of ancient Rome
+ラテン語;拉丁語;羅甸語;羅典語	ラテンご=ラテン語;らてんご=拉丁語,羅甸語,羅典語		3	0	Latin (language)
+安い;廉い	やすい	i	6	0	cheap; inexpensive|calm; peaceful; quiet
+偉	い		1	0	greatness
+偉い;豪い	えらい	i	6	0	great; excellent; admirable; remarkable|very troublesome; awful; terrible|tiring; tough|very; extremely
+偉い人;えらい人	えらいひと		0	0	celebrated personage; big-wig; person in a high position
+偉がる	えらがる	5	0	0	to be conceited; to think highly of oneself
+偉観	いかん		0	0	magnificent sight
+偉挙	いきょ		0	0	excellent deeds
+偉業	いぎょう		4	0	great achievement; great feat; great work; great undertaking
+偉勲	いくん		0	0	great achievement
+偉功	いこう		0	0	great deed
+偉効	いこう		0	0	great effect
+偉丈夫	いじょうふ		0	0	great man; great god; hero; big man
+偉人	いじん		6	0	great person; eminent figure
+偉績	いせき		0	0	glorious achievements
+偉大	いだい		7	0	great; grand; magnificent; outstanding
+偉烈	いれつ		0	0	great achievement
+異才;偉才	いさい		0	0	genius; prodigy; (person of) great talent; remarkable person
+暁;曉	あかつき;あかとき		5	0	dawn; daybreak|event (e.g. "in the event of ..."); occasion; occurrence
+努める;勉める;力める	つとめる	1	7	0	to endeavor (endeavour); to try; to strive; to make an effort
+股;胯;叉;俣	また		6	0	crotch; crutch; groin; thigh|fork (in a tree, road, river, etc.); tines (of a fork)
+呉れてやる;呉れて遣る	くれてやる	5	0	1	to give; to do (something) for
+呉れる	くれる	1	5	1	to give; to let (one) have|to give|to do for one; to take the trouble to do|to do to someone's disadvantage
+呉れ呉れも;呉々も;呉呉も	くれぐれも		5	1	sincerely; earnestly|repeatedly; over and over; again and again
+呉れ手	くれて		0	0	donor; one who does something for you
+呉越	ごえつ		0	0	Wu and Yue (two rival states in ancient China)
+呉越同舟	ごえつどうしゅう		1	0	bitter enemies in the same boat; rivals finding themselves together by chance
+呉音	ごおん		0	0	go-on; Wu reading; on reading of a kanji based on 5th and 6th century Chinese
+呉服	ごふく		4	0	cloth (for Japanese clothes); kimono fabrics; textile; drapery|silk fabrics
+呉服屋	ごふくや		0	0	kimono fabrics shop; draper
+呉服商	ごふくしょう		0	0	dry-goods dealer
+呉服店	ごふくてん		0	0	kimono fabrics store; draper
+呉服物	ごふくもの		0	0	piece; dry-goods; piece goods
+鯉	こい;コイ		6	0	common carp (Cyprinus carpio); koi carp
+光	ひかり		7	0	light|illumination; ray; beam; gleam|happiness; hope|influence; power|vision; eyesight
+光の速さ	ひかりのはやさ		0	0	the speed of light
+光り輝く;光輝く	ひかりかがやく	5	1	0	to shine; to glitter
+光り物;光物	ひかりもの		0	0	luminous body (e.g. of a shooting star)|bright metal|sliced fish with the silver skin left on (iwashi, aji, sayori, sanma, kohada, etc.)|20-point card; bright; light
+光る	ひかる	5	6	0	to shine; to glitter; to be bright
+光ディスク	ひかりディスク		0	0	optical disk; digital optical disk
+光ファイバー;光ファイバ	ひかりファイバー=光ファイバー;ひかりファイバ=光ファイバ		0	0	optical fiber; optical fibre
+光陰	こういん		0	0	time; Father Time
+光陰矢のごとし;光陰矢の如し	こういんやのごとし		0	0	time flies like an arrow; time and tide wait for no man; life is short
+光栄	こうえい		4	0	honour; honor; glory; privilege
+光炎;光焔	こうえん		0	0	light and flame
+光化学	こうかがく		0	0	photochemistry
+光学	こうがく		4	0	optics
+光学繊維	こうがくせんい		0	0	fiber optics; fibre optics
+光学文字	こうがくもじ		0	0	optical character
+光環;光冠	こうかん		0	0	corona
+光輝	こうき		1	0	brightness; splendour; splendor
+光景	こうけい		7	0	scene; spectacle; sight; view
+光源	こうげん		1	0	light source
+光合成	こうごうせい		1	0	photosynthesis
+光彩	こうさい		1	0	brilliance; splendour; splendor; lustre
+光子	こうし		0	0	photon
+光磁気	ひかりじき		0	0	magneto-optical; MO
+光軸	こうじく		0	0	optical axis (of a lens, spherical mirror, etc.)|optic axis (of a crystal)
+光線	こうせん		6	0	beam; light ray
+光速	こうそく		1	0	speed of light
+光沢	こうたく		4	0	brilliance; polish; lustre; luster
+光通信	ひかりつうしん		0	0	light-wave communication
+光電	こうでん		0	0	photoelectric
+光電子	こうでんし		0	0	photoelectron
+光電池	こうでんち		0	0	photocell
+光度	こうど		0	0	intensity of light
+光熱費	こうねつひ		6	0	cost of fuel and lighting; cost of heat and electricity; energy bill; utility cost
+光年	こうねん		1	0	light year
+光波	こうは		0	0	light waves
+光明	こうみょう;こうめい		4	0	bright light|hope; bright future|light emanating from a buddha or bodhisattva, symbolizing their wisdom and compassion
+光量	こうりょう		0	0	amount of light; quantity of light
+叉手網	さであみ		0	0	dip net; scoop net
+叉銃	さじゅう		0	0	stacked arms
+草紙;草子;双紙;冊子	そうし		1	0	written work (esp. a bound text, as opposed to a scroll)|a text written entirely in kana|graphic novel (esp. one created between the 12th and 19th centuries)|notebook (for practicing kana, drawing pictures, etc.)|rough draft
+姉;姐	あね		7	0	older sister; elder sister
+姉さん;姐さん	ねえさん;あねさん		6	0	older sister; elder sister|young lady|miss|ma'am
+姉貴	あねき		0	0	elder sister|older female friend
+姉御;姐御	あねご		0	0	elder sister
+姉上	あねうえ		0	0	older sister
+姉弟	してい;きょうだい		0	0	older sister and younger brother
+姉妹会社	しまいがいしゃ		0	0	affiliated company; sister company
+姉妹都市	しまいとし		0	0	sister city; twin town
+嫉視	しっし		0	0	jealousy|to be jealous
+嫉妬	しっと		6	0	jealousy; envy
+嫉妬深い	しっとぶかい	i	0	0	(deeply) jealous
+蕉風	しょうふう		0	0	correct style in a haiku (like Basho's)
+証拠;證據	しょうこ		7	0	evidence; proof
+証券;證券	しょうけん		7	0	bond; bill; certificate; security
+杉;椙	すぎ;スギ		7	0	Japanese cedar (Cryptomeria japonica)
+杉材	すぎざい		0	0	cedar wood
+杉並木	すぎなみき		0	0	avenue of cedars (cryptomeria)
+蝉;蟬	せみ;せび;セミ		6	0	cicada; locust|small-sized pulley
+蝉時雨;蝉しぐれ;セミ時雨;せみ時雨	せみしぐれ=蝉時雨,蝉しぐれ,せみ時雨;セミしぐれ=セミ時雨		0	0	outburst of cicadas singing; chorus of cicadas
+仙花紙;泉貨紙	せんかし		0	0	reclaimed paper
+泉	いずみ		7	0	spring; fountain
+泉水;前水	せんすい		1	0	garden pond; miniature lake|fountain
+倉卒;草卒;怱卒	そうそつ		0	0	sudden; hurried; busy; precipitate
+草;艸	くさ		7	0	grass; weed; herb; thatch|not genuine; substandard|LOL; haha
+草の根	くさのね		5	0	roots of grass; places hidden from sight|grassroots (e.g. of a political party); rank and file
+草案	そうあん		5	0	draft (for a speech, bill, etc.)
+草花	くさばな;そうか		6	0	flower; flowering plant
+草冠;艸	くさかんむり=草冠;そうこう		0	0	kanji "grass radical" (radical 140)|grass crown
+草魚	そうぎょ;ソウギョ		0	1	grass carp (Ctenopharyngodon idellus)
+草原	そうげん;くさはら;くさわら		6	0	grassy field; grassland; meadow|grass-covered plain; savannah; prairie; steppe
+草稿	そうこう		1	0	notes; draft; manuscript
+草取り	くさとり		1	0	weeding|weeder; weeding fork
+草書	そうしょ		1	0	highly cursive style (of writing Chinese characters); grass style
+草葉の陰;草場の影	くさばのかげ		0	0	under the sod; one's grave; the other world
+草深い	くさぶかい	i	0	0	grassy; weedy
+草体	そうたい		0	0	highly cursive style (of writing Chinese characters); grass style
+草笛	くさぶえ		1	0	reed pipe
+草野球	くさやきゅう		1	0	grass-lot baseball
+草履	ぞうり;じょうり		6	0	zōri; traditional Japanese thonged sandals
+草履虫	ぞうりむし;ゾウリムシ		0	1	Paramecium spp. (esp. Paramecium caudatum)
+草鞋	わらじ		0	0	straw sandals
+草鞋虫	わらじむし		0	0	wood louse; wood lice; slater
+貸す;藉す	かす	5	6	0	to lend; to loan|to rent out; to hire out
+築き上げる;築きあげる	きずきあげる	1	4	0	to build up; to establish (one's reputation)
+築く	きずく	5	5	0	to build; to construct; to erect|to amass (e.g. fortune); to pile up
+築山	つきやま		1	0	artificial hill (in a garden)
+掴む;摑む;攫む;把む;捉む	つかむ	5	5	1	to seize; to catch; to grasp; to grip|to obtain; to acquire; to get; to win|to understand; to grasp; to comprehend
+転任;轉任	てんにん		1	0	change of post
+妬み;嫉み	ねたみ		0	0	jealousy; envy
+妬む;嫉む	ねたむ	5	5	0	to be jealous of; to envy; to begrudge
+努めて;勉めて;力めて	つとめて		5	0	as much as possible; as far as possible; to the best of one's ability; diligently
+等しい;均しい;斉しい	ひとしい	i	6	0	equal; identical; the same|no different (to); just like; equivalent
+等ポテンシャル面	とうポテンシャルめん		0	0	equipotential surface
+等圧式	とうあつしき		0	0	isobar
+等圧線	とうあつせん		0	0	isobar
+等温	とうおん		0	0	isothermal
+等温式	とうおんしき		0	0	isotherm
+等温線	とうおんせん		0	0	isotherm
+等価	とうか		6	0	equivalence; equal value; parity|(logical) equivalence
+等級	とうきゅう		1	0	grade; class; degree; rank|magnitude
+等高線	とうこうせん		0	0	contour (line); isohypse
+等高線地図	とうこうせんちず		0	0	topographic map
+等号	とうごう		0	0	equals sign; equality sign
+等差	とうさ		0	0	(equal) difference
+等差級数	とうさきゅうすう		0	0	arithmetic series
+等差数列	とうさすうれつ		0	0	arithmetic progression; arithmetic sequence
+等時性	とうじせい		0	0	isochronous
+等身	とうしん		4	0	body proportions
+等身大	とうしんだい		0	0	life-size; life-sized|true-to-life; faithful (depiction); realistic
+等分	とうぶん		6	0	division into equal parts; equal parts
+等辺	とうへん		0	0	equal sides
+酉	とり		4	0	the Rooster (tenth sign of the Chinese zodiac); the Cock; the Chicken; the Bird
+酉年;とり年;トリ年	とりどし=酉年,とり年;トリどし=トリ年		0	0	year of the Rooster; year of the Cock
+扉;闔	とびら		7	0	door; gate; opening|title page
+勉学	べんがく		6	0	study; pursuit of knowledge
+勉強	べんきょう		7	0	study|diligence|discount; reduction
+勉強家	べんきょうか		0	0	diligent student; studious person
+勉強中	べんきょうちゅう		3	0	while studying
+勉励	べんれい		0	0	diligence
+捕まる;掴まる;捉まる;摑まる	つかまる	5	6	0	to be caught; to be arrested|to hold on to; to grasp|to find (e.g. proof); to get (e.g. a taxi)|to be detained by
+奉じる	ほうじる	1	0	0	to present; to dedicate|to obey; to follow; to believe in; to serve|to proudly bear
+奉ずる	ほうずる	1	0	0	to present; to dedicate|to obey; to follow; to believe in; to serve|to proudly bear
+奉安	ほうあん		0	0	enshrining
+奉加	ほうが		0	0	donation
+奉賀	ほうが		0	0	respectful congratulations
+奉還	ほうかん		0	0	restoring to the emperor
+奉迎	ほうげい		0	0	welcome
+奉迎門	ほうげいもん		0	0	welcome arch
+奉献	ほうけん		0	0	dedication; presentation; consecration; offer (to a shrine)
+奉献式	ほうけんしき		0	0	dedicatory ceremony
+奉献物	ほうけんぶつ		0	0	votive offering
+奉献頌	ほうけんしょう		0	0	offertory; offertory music
+奉公	ほうこう		4	0	live-in domestic service; live-in apprenticeship|public duty; public service
+奉公口	ほうこうぐち		0	0	place of employment
+奉公人	ほうこうにん		0	0	servant; employee
+奉公先	ほうこうさき		0	0	one's employer's house; one's employer; place of apprenticeship
+奉行	ぶぎょう		4	0	magistrate; shogunate administrator
+奉仕	ほうし		7	0	service; ministry; attendance; church work|offering goods at a reduced price; providing a service for free
+奉仕者	ほうししゃ		0	0	servant (of the people)|minister (of religion)
+奉仕女	ほうしめ		0	0	deaconess
+奉伺	ほうし		0	0	inquiring about (one's health)
+奉祝	ほうしゅく		0	0	celebration
+奉書	ほうしょ		0	0	high-quality Japanese paper
+奉唱	ほうしょう		0	0	singing
+奉職	ほうしょく		0	0	being in the service of; serving at; holding office
+奉送	ほうそう		0	0	seeing an emperor off
+奉体	ほうたい		0	0	carrying out the will of one's lord
+奉戴	ほうたい		0	0	having a prince for a president; being the recipient of (an imperial favor, favour); reverential acceptance
+奉灯;奉燈	ほうとう		0	0	votive lantern
+奉答	ほうとう		0	0	reply to the throne
+奉読	ほうどく		0	0	respectful reading
+奉納	ほうのう		1	0	dedication; offering; presentation; oblation
+奉納額	ほうのうがく		0	0	votive tablet
+奉納物	ほうのうぶつ		0	0	votive offering
+奉拝	ほうはい		0	0	worship
+奉幣使	ほうへいし		0	0	imperial messenger to a shrine; envoy returning courtesies
+奉祀	ほうし		0	0	enshrine
+捧持;奉持	ほうじ		0	0	bearing; presenting; holding up (emperor's picture)
+また木;股木;叉木;又木	またぎ		0	0	forked tree; forked branch
+綿;棉	めん		5	0	cotton
+綿;棉;草綿	わた;ワタ		6	1	cotton plant (Gossypium spp.)|batting; wadding; padding
+葉	は		7	0	leaf; blade (of grass); (pine) needle
+葉陰;葉かげ;葉影	はかげ		0	0	shadow of a leaf or tree
+葉牡丹	はぼたん;ハボタン		0	0	ornamental kale (Brassica oleracea var. acephara)
+葉巻;葉巻き	はまき		1	0	cigar
+葉書;葉書き;端書;端書き	はがき;ハガキ		5	1	postcard|memo; note; card
+葉緑素	ようりょくそ		0	0	chlorophyl
+流石;遉;有繋	さすが		5	1	as one would expect; just as you'd expect (from); just like (someone)|still; all the same; after all|even ... (e.g. "even a genius")
+廉価	れんか		1	0	low price; moderate price
+廉売	れんばい		1	0	bargain sale
+煉瓦	れんが;レンガ		5	1	brick
+練り上げる;練りあげる;練上げる;煉り上げる;錬り上げる	ねりあげる	1	1	0	to knead well|to polish; to refine
+練る;煉る	ねる	5	6	0	to knead; to thicken into a paste (stirring over a flame)|to polish (a plan, etc.); to refine; to elaborate; to work out|to train; to drill; to exercise|to gloss (silk); to soften; to degum|to tan (leather)
+練乳;煉乳;れん乳	れんにゅう		0	0	condensed milk
+婉曲	えんきょく		5	0	euphemistic; circumlocutory; roundabout; indirect
+拉致	らち;らっち		0	0	taking captive; carrying away; kidnapping; kidnaping
+揉み合う;もみ合う;揉合う	もみあう	5	0	0	to jostle; to shove and push; to struggle with one another
+揉み手;もみ手	もみで		0	0	rubbing one's hands together
+もみ消す;揉み消す;揉消す	もみけす	5	0	0	to stub out (e.g. a cigarette); to crush out; to smother (fire)|to hush up; to cover up; to stifle; to suppress
+もみ上げ;揉み上げ;揉上げ	もみあげ		0	1	tuft of hair under temple; sideburns; sidelocks
+揉み療治;もみ療治;揉療治	もみりょうじ		0	0	(therapeutic) massage
+揉む	もむ	5	5	1	to rub; to crumple|to massage|to argue; to have a heated discussion|to train; to coach|to jostle; to crowd; to shake; to rock
+揉め	もめ		0	0	quarrel; trouble; dispute
+揉める	もめる	1	5	1	to disagree; to dispute; to fight (over)
+茣蓙;蓙;呉蓙	ござ		5	1	rush mat; matting; mat
+藉口	しゃこう		0	0	pretence; pretense
+蹉跌	さてつ		0	0	failure; stumbling; setback
+靉靆;靄靆	あいたい		0	0	trailing (clouds); thick; heavy|dark (mood); gloomy (feeling)
+弦;絃;鉉	つる		4	0	bowstring|string (of shamisen, guitar, violin, etc.)|bail (arched pot handle)|diagonal levelling wire across the top of a masu
+姉妹	しまい;きょうだい		7	0	sisters
+草木	くさき;そうもく		6	0	plants; vegetation
+築城	ちくじょう		1	0	castle construction; building a castle; fortification
+等;抔	など		3	1	et cetera; etc.; and the like; and so forth|or something|the likes of|for example; for instance; for one
+等	とう		0	0	class; order; rank|et cetera; etc.; and the like|equal; iso-
+奉る;献る	たてまつる=奉る;まつる	5	0	0	to offer; to present|to set someone up in a high position; to revere at a distance|to do respectfully
+釉薬;上薬;釉;上釉	うわぐすり;ゆうやく=釉薬;ゆう=釉		0	0	glaze; overglaze; enamel
+偉跡;偉蹟	いせき		0	0	remaining works; results of a man's labor (labour)
+威容;偉容	いよう		1	0	dignified appearance; majestic appearance; imposing appearance
+威力;偉力	いりょく		5	0	power; might; authority; influence
+偉物;豪物;えら物	えらぶつ;えらもの		0	0	talented person; great man; great woman
+雉;雉子	きじ;きぎす;きぎし;キジ		1	1	green pheasant (Phasianus versicolor); Japanese pheasant
+草むら;叢;草叢	くさむら		0	0	the grass; grassy place (esp. with long dense grass)
+鯉のぼり;鯉幟	こいのぼり		0	0	carp streamer; carp banner
+草々;草草	そうそう		0	0	hurry; rush; flurry|simple; brief; quick|rough; crude; careless; inadequate|yours sincerely; yours in haste
+捕まえる;捉まえる;掴まえる	つかまえる	1	6	0	to catch; to capture; to arrest; to seize|to grab; to clutch; to grasp; to seize|to catch hold of (someone); to stop (e.g. a stranger in the street); to hail (a taxi, waiter, etc.); to hold (someone) back|towards (someone); at (someone); in (someone's) face
+捉える;捕らえる;捕える	とらえる	1	6	0	to catch; to capture; to seize; to arrest|to grasp (e.g. meaning); to perceive; to capture (e.g. features)|to captivate; to move (one's heart)
+捕らわれる;捕われる;囚われる;捉われる	とらわれる	1	6	0	to be caught; to be captured; to be taken prisoner; to be arrested|to be seized with (fear, etc.); to be a slave to; to stick to; to adhere to
+奉加帳;奉賀帳	ほうがちょう		0	0	(shrine or temple) donation register; subscription book; subscription list
+奉呈;捧呈	ほうてい		0	0	dedication; presentation; gift
+揉め事;揉事;もめ事	もめごと		0	0	quarrel; fight; trouble; dispute
+草食	そうしょく		6	0	herbivorous; plant-eating; graminivorous
+葉っぱ	はっぱ;ハッパ		6	0	leaf; blade (of grass); (pine) needle|marijuana; cannabis
+廉潔	れんけつ		1	0	honest; incorruptible; integrity
+等張	とうちょう		0	0	isotonic
+築港	ちっこう		0	0	harbor construction; harbour construction
+築堤	ちくてい		0	0	embankment; bank
+築造	ちくぞう		1	0	construction; building
+艶美;婉美	えんび		0	0	beauty; charm
+奉幣	ほうへい;ほうべい		0	0	offering a wand with hemp and paper streamers to a Shinto god
+草地	くさち;そうち		1	0	grassland; meadow
+草毟り;草むしり;草毮り	くさむしり		1	0	weeding; weeder; weeding fork
+綿花;棉花	めんか		1	0	raw cotton; cotton wool
+草の葉	くさのは		0	0	blade of grass
+草分け	くさわけ		4	0	pathfinder; trailblazer; early settler|pioneer; founder; originator; groundbreaker
+練り;煉り;錬り	ねり		4	0	kneading; gloss; tempering|paste (e.g. bean paste, mustard paste)|parading of portable shrines and floats at festivals
+廉直	れんちょく		0	0	integrity; uprightness
+煉獄	れんごく		0	0	purgatory
+練炭;煉炭	れんたん		0	0	briquette (charcoal or coal)
+奉告	ほうこく		0	0	report given to deity or nobility
+草屋	そうおく;くさや		0	0	thatched hut
+葉茶	はぢゃ;はちゃ		0	0	leaf tea
+光熱	こうねつ		1	0	light and heat
+草堂	そうどう		0	0	thatched hut; monks cell; (my) humble abode
+草創	そうそう		1	0	beginning; inauguration
+葉柄	ようへい		0	0	leaf stalk; petiole
+葉脈	ようみゃく		0	0	veins of a leaf
+等辺三角形	とうへんさんかくけい;とうへんさんかっけい		0	0	isosceles triangle
+異材;偉材	いざい		0	0	extraordinary talent; genius; prodigy|contaminant; different material
+応需;應需	おうじゅ		0	0	responding to a demand; answering a request
+捉え所;捕らえ所;捕え所;捕らえ処;捕え処;執え所	とらえどころ		0	1	key (to understanding); point (e.g. of an argument)
+築地;築墻	ついじ		5	0	mud wall with a roof; roofed mud wall
+築地	つきじ		0	0	reclaimed land
+築庭	ちくてい		0	0	landscape gardening
+光力	こうりょく		0	0	the intensity or illuminating power of light
+光化学反応	こうかがくはんのう		0	0	photochemical reaction
+光行差	こうこうさ		0	0	aberration
+光芒	こうぼう		0	0	beam of light
+光束	こうそく		0	0	luminous flux|pencil (of light); beam
+光体	こうたい		0	0	luminous body
+光学機械;光学器械	こうがくきかい		0	0	optical instrument
+光学顕微鏡	こうがくけんびきょう		0	0	optical microscope
+光点	こうてん		0	0	luminous point
+光度計	こうどけい		0	0	photometer
+光背	こうはい		0	0	halo
+光速度	こうそくど		0	0	speed of light
+光覚	こうかく		0	0	optic or photic sense
+光量子	こうりょうし		0	0	light quantum; photon
+光電管	こうでんかん		0	0	photoelectric tube
+光線銃	こうせんじゅう		0	0	ray gun
+光線療法	こうせんりょうほう		0	0	phototherapy
+光輪	こうりん		0	0	halo (esp. in Christian art); nimbus
+光頭	こうとう		0	0	bald-headed
+光蘚	ひかりごけ		0	0	luminous moss
+姉婿	あねむこ		0	0	the husband of one's elder sister
+姉様人形	あねさまにんぎょう		0	0	paper doll modeled after a kimono-clad woman (modelled)
+奉行所	ぶぎょうしょ		0	0	magistrate's office
+奉納相撲	ほうのうずもう		0	0	ritual matches held at a shrine
+奉遷	ほうせん		0	0	moving an object of worship
+等外	とうがい		0	0	also-ran; non-winner
+等比	とうひ		0	0	equal ratio
+等比級数	とうひきゅうすう		0	0	geometric series
+等比数列	とうひすうれつ		0	0	geometric progression; geometric sequence
+等式	とうしき		0	0	equality
+等位	とうい		0	0	rank; grade; same rank
+等角	とうかく		0	0	equal angles
+等値	とうち		0	0	equal value; equivalence
+等速	とうそく		0	0	uniform velocity
+等深線	とうしんせん		0	0	isobath
+等量	とうりょう		0	0	equal amount; same quantity
+等距離	とうきょり		0	0	equidistant
+等語線	とうごせん		0	0	isogloss
+等質	とうしつ		0	0	homogeneous
+等親	とうしん		0	0	degree of kinship
+レンガ造り;煉瓦造り	レンガづくり=レンガ造り;れんがづくり=煉瓦造り		0	0	brickwork
+練り物;煉り物;練物	ねりもの		0	0	paste products (incl. sweets, fish paste, etc.)|parade float; procession
+練塀;練り塀;煉り塀;煉屏	ねりべい		0	0	mud and tile wall topped with tiles
+練り歯磨き;練歯磨き;練歯磨;煉り歯磨き;煉歯磨	ねりはみがき		0	0	toothpaste
+鯉口	こいぐち		0	0	mouth of a (sword) sheath
+綿実油;棉実油	めんじつゆ		0	0	cottonseed oil
+杉戸	すぎど		1	0	door made of cedar
+杉皮	すぎかわ		0	0	cedar bark
+杉花粉症;スギ花粉症	すぎかふんしょう=杉花粉症;スギかふんしょう=スギ花粉症		0	0	cedar pollen allergy
+杉苔	すぎごけ		0	0	hair moss
+杉菜	すぎな;スギナ		0	1	field horsetail (Equisetum arvense); common horsetail
+杉箸	すぎばし		0	0	chopsticks made of cedar
+草入り水晶	くさいりすいしょう		0	0	grass-blade patterns in crystal
+草丈	くさたけ		1	0	rice plant's height
+草刈り	くさかり		4	0	mowing; mower
+草双紙	くさぞうし		0	0	picture book
+草本	そうほん		0	0	herbaceous plant; herb
+草市	くさいち		0	0	flower market during Obon; fair of plants and flowers (as offerings)
+草仮名	そうがな		0	0	cursive form of man'yōgana; man'yōgana written in sōsho style
+草色	くさいろ		0	0	dark green
+草団子	くさだんご		0	0	mugwort-flavored rice dumpling (flavoured)
+草枕	くさまくら		0	0	overnight stay when traveling (travelling)|sleeping on grass in an open field
+草肥	くさごえ		0	0	compost
+草物	くさもの		0	0	short plants for flower arrangements
+くたびれ儲け;草臥れ儲け;草臥儲	くたびれもうけ		0	1	waste of effort; thankless task
+草屋根	くさやね		0	0	thatched roof
+草相撲	くさずもう		0	0	amateur sumo wrestling
+草枯れ	くさがれ		0	0	autumn; fall; withering of the grass
+草食動物	そうしょくどうぶつ		0	0	herbivore
+草根	そうこん		0	0	grass roots
+草根木皮	そうこんもくひ;そうこんぼくひ		0	0	roots of herbs and barks of trees used in Chinese medicine
+草の根民主主義	くさのねみんしゅしゅぎ		0	0	grass-roots democracy
+草の根運動	くさのねうんどう		0	0	grass-roots movement
+草庵	そうあん		0	0	thatched hut
+草創期	そうそうき		0	0	initial stages; first stage; early period; pioneer days
+草葉	くさば		0	0	blades of grass
+草葺き;草ぶき;草葺	くさぶき		0	0	thatching; thatch; thatched roof
+草雲雀	くさひばり		0	0	grass cricket
+草摺	くさずり		0	0	tassets (on a suit of armor, armour); vegetable dye
+草箒	くさぼうき		0	0	broom
+草履取り	ぞうりとり		0	0	servant in charge of footwear
+草競馬	くさけいば		0	0	local horse race
+勉強部屋	べんきょうべや		0	0	study room
+葉末	はずえ		0	0	tip of a leaf
+葉身	ようしん		0	0	leaf blade
+葉芽	ようが;はめ		0	0	leaf bud
+葉物	はもの		0	0	foliage plants
+葉風	はかぜ		0	0	breeze rustling through leaves
+葉桜	はざくら		1	0	cherry tree in leaf; cherry tree whose blossoms have fallen, revealing the young leaves
+葉菜類	ようさいるい		0	0	leafy vegetables
+葉腋	ようえき		0	0	leaf axil
+葉蜂	はばち		0	0	sawfly
+葉緑体	ようりょくたい		0	0	chloroplast
+葉酸	ようさん		0	0	folic acid
+葉隠れ	はがくれ		0	0	hiding in the leaves
+葉蘭	はらん		0	0	aspidistra; Aspidistra elatior
+廉価版	れんかばん		0	0	cheap edition; low-priced edition; popular edition
+廉価品	れんかひん		0	0	low-priced goods
+廉恥心	れんちしん		0	0	sense of honor; sense of honour
+泉下	せんか		0	0	Hades; the hereafter
+泉石	せんせき		0	0	springs and rocks
+泉熱	いずみねつ		0	0	Izumi fever (resembles scarlet fever)
+揉み出す;もみ出す;揉出す	もみだす	5	0	0	to squeeze out|to remove (dirt, stains, etc.) by washing and rubbing
+捧げ物;奉げ物	ささげもの		0	0	offering; sacrifice
+扉絵	とびらえ		0	0	frontispiece
+捉えどころのない;捕らえどころのない;捉え所の無い;捉え所のない;捕らえ所の無い;捕らえ所のない	とらえどころのない	i	0	1	hard to figure out; elusive; slippery; vague
+等々;等等	とうとう;などなど		3	0	etc.; et cetera; and so on
+光輝有る	こうきある		0	0	brilliant; shining; splendid; glorious
+光照	こうしょう		0	0	shining
+光線を遮る	こうせんをさえぎる	5	0	0	to intercept the light
+光来;高来	こうらい		0	0	your visit; your presence
+呉須	ごす		0	0	gosu porcelain; asbolite
+嫉妬の炎	しっとのほのお		0	0	flames of jealousy
+杉垣	すぎがき		0	0	cryptomeria hedge
+杉林	すぎばやし		1	0	cryptomeria forest
+草月流	そうげつりゅう		0	0	Sogetsu school of flower arrangement
+等を分ける	とうをわける	1	0	0	to grade; to classify
+酉の市	とりのいち		0	0	tori-no-ichi (held at Ōtori Shrine on each day of the Rooster in November)
+光を通す;光を透す	ひかりをとおす	5	0	0	to allow light to pass through; to shine light through
+勉強机	べんきょうづくえ		0	0	(writing) desk
+勉強に励む	べんきょうにはげむ	5	0	0	to work hard at one's lessons
+綿実;棉実	めんじつ		0	0	cottonseed
+レンガ塀;煉瓦塀;れんが塀	レンガべい=レンガ塀;れんがべい=煉瓦塀,れんが塀		0	0	brick wall
+煉丹;練丹	れんたん		0	0	elixir of life (prepared from cinnabar in ancient China)
+煉丹術;錬丹術;練丹術	れんたんじゅつ		0	0	alchemy; art of making elixirs
+等方	とうほう		0	0	isotropic
+等方的	とうほうてき		0	0	isotropic
+等位構造	とういこうぞう		0	0	coordinate structure
+葉節点	はせってん		0	0	leafnodes
+姉妹喧嘩;姉妹げんか	きょうだいげんか		0	0	quarrel between sisters
+姉妹校	しまいこう		0	0	sister school (to)
+姉妹編	しまいへん		0	0	companion (sister) volume (to); sequel (to)
+勉強時間	べんきょうじかん		0	0	one's study hours (time)
+奉仕品	ほうしひん		0	0	bargain goods; sale items
+草餅;草餠	くさもち		0	0	rice-flour dumplings mixed with mugwort
+等しく;斉しく;均しく	ひとしく		0	0	equally; evenly; similarly; alike|just as ...; as soon as ...; the moment (that) ...; immediately upon ...
+葉煙草	はたばこ		0	0	leaf tobacco
+葉鶏頭;雁来紅	はげいとう;がんらいこう=雁来紅		0	0	tampala; Joseph's coat; Amaranthus tricolor
+揉み合い;もみ合い	もみあい		0	0	jostle; struggle; scuffle
+雉鳩	きじばと;キジバト		0	1	Oriental turtle dove (Streptopelia orientalis); eastern turtle dove; rufous turtledove
+光ファイバーケーブル	ひかりファイバーケーブル		0	0	fiber-optic cable; fibre-optic cable
+光化学汚染	こうかがくおせん		0	0	photochemical pollution
+光通信技術	ひかりつうしんぎじゅつ		0	0	photonic technology
+叉焼	チャーシュー		0	1	roasted pork fillet (often used in ramen)
+等幅	とうはば		0	0	fixed-width (e.g. font)
+等幅フォント	とうはばフォント		0	0	fixed-width font; typewriter font; monospace font
+光解離	ひかりかいり		0	0	photodissociation; photo-dissociation
+姉君	あねぎみ		0	0	(elder) sister
+光機	こうき		0	0	optical instrument; optical equipment
+婉曲迂遠	えんきょくうえん		0	0	being euphemistic and circumlocutory
+偉そう	えらそう		0	0	self-important; important-looking; proud
+嫉視反目	しっしはんもく		0	0	jealousy and enmity; being jealous of and at odds with (each other)
+草ぼうぼう;草茫茫;草茫々	くさぼうぼう		0	0	covered with weeds
+揉み揉み	もみもみ;モミモミ		0	1	massage; rub|squeezing
+拉げる	ひしゃげる;へしゃげる;ひしげる	1	0	1	to be crushed; to be squashed (flat)|to be discouraged
+拉ぐ	ひしぐ	5	0	0	to crush
+光造形	ひかりぞうけい		0	0	rapid prototyping (machine); laser etching (machine)
+光熱水	こうねつすい		0	0	light, heating and water (utilities)
+光熱水費	こうねつすいひ		0	0	light, heating and water utility costs
+光共振器	こうきょうしんき		0	0	optical resonator; optical cavity
+光陰極	こういんきょく		0	0	photocathode
+等	ら		2	1	pluralizing suffix|or so; rough indicator of direction, location, amount, etc.|nominalizing suffix
+嫉妬心	しっとしん		0	0	feeling of envy; jealous feeling
+草石蚕	ちょろぎ;ちょうろぎ;チョロギ		0	1	Chinese artichoke (Stachys sieboldii); Japanese artichoke; chorogi
+勉強不足	べんきょうぶそく		0	0	insufficient study
+草木も眠る丑三つ時	くさきもねむるうしみつどき		0	0	dead of night (when even the trees and plants sleep)
+勉強会	べんきょうかい		0	0	study group; study meeting
+光一;ピカ一;ぴか一	ぴかいち=光一,ぴか一;ピカいち=ピカ一;ピカイチ		0	0	dealt hand consisting of one 20-point card and six 1-point cards|outstanding; standing out above the rest
+練りからし;練りがらし;練り辛子;練り辛し;煉り辛子;煉り芥子	ねりからし=練りからし,練り辛子,練り辛し,煉り辛子,煉り芥子;ねりがらし=練りがらし,練り辛子,練り辛し,煉り辛子,煉り芥子		0	0	mustard paste; English mustard
+廉	かど		0	1	charge; grounds; suspicion
+杉叢	すぎむら		0	1	thicket of cedar trees
+等呼	とうこ		0	0	denghu (phonetic method of classifying Chinese finals)
+等価交換	とうかこうかん		0	0	fair exchange; equivalent exchange; exchange of equal value
+草木瓜	くさぼけ;クサボケ		0	1	dwarf Japanese quince (Chaenomeles japonica); (Japanese) flowering quince; Maule's quince; japonica
+雉も鳴かずば撃たれまい	きじもなかずばうたれまい		0	0	avoiding unnecessary talk can prevent disaster falling on one; there is safety in silence; the pheasant would not be shot but for its cries
+練香;練り香;煉香;煉り香	ねりこう		0	0	(incense) pastille; round cake of incense, esp. used in incense ceremony
+杉原紙	すぎはらがみ		0	0	var. of traditional Japanese paper
+奉書紙	ほうしょがみ		0	0	var. of traditional white, uncreased Japanese paper, made from high-quality mulberry wood
+偉ぶる	えらぶる	5	0	0	to put on airs; to swagger; to act self-importantly
+奉奠	ほうてん		0	0	humbly presenting something; reverently offering
+草いきれ;草熱れ;草熅れ	くさいきれ		0	0	strong smell of grass (esp. in summer heat)
+草むす;草生す;草産す	くさむす	5	0	0	to be covered in grass; to be grassy; to be verdant
+草鞋を脱ぐ;わらじを脱ぐ	わらじをぬぐ	5	0	0	to complete one's journey
+拉致問題	らちもんだい		3	0	abduction issue (esp. of those Japanese abducted by North Korea)
+勉強運	べんきょううん		0	0	one's fate (fortune) as concerns studies
+光化学スモッグ	こうかがくスモッグ		0	0	photochemical smog
+光化学スモッグ注意報	こうかがくスモッグちゅういほう		0	0	smog alert
+光る棒	ひかるぼう		0	0	glowstick; neon light stick
+奉仕活動	ほうしかつどう		0	0	voluntary activity; voluntary service; labor of love
+揉烏帽子	もみえぼし		0	0	soft, crumpled, unlacquered headwear (often worn by soldiers under their helmets from the Kamakura period onward)
+揉みくちゃ;揉み苦茶	もみくちゃ		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+姉さん女房	あねさんにょうぼう		0	0	wife who is older than her husband
+偉いさん	えらいさん;エライさん		0	0	big shot; higher-ups
+葉虫;金花虫	はむし;ハムシ		0	1	leaf beetle (of family Chrysomelidae)
+光伝導;光電導	こうでんどう;ひかりでんどう=光伝導		0	0	photoconduction
+婉然	えんぜん		0	0	graceful; beautiful
+揉み込む;揉みこむ	もみこむ	5	0	0	to train for; to prepare for
+巉巌	ざんがん		0	0	near-vertical cliff or peak
+酉偏	とりへん		0	0	kanji "bird of the zodiac" radical (radical 164)
+手長海老;手長エビ;手長蝦;草蝦	てながえび=手長海老,手長蝦,草蝦;てながエビ=手長エビ;テナガエビ		0	0	freshwater prawn (Macrobrachium spp., esp. the Oriental river prawn, Macrobrachium nipponense)
+姉ちゃん	ねえちゃん		0	0	(one's) older sister; (one's) elder sister|girl
+草刈鎌;草刈り鎌	くさかりがま		0	0	grass sickle
+銭貨;泉貨	せんか		0	0	coin (esp. an east Asian coin, many of which have a hole in the center)
+等黄卵	とうおうらん		0	0	homolecithal egg (egg having a yolk that is evenly distributed throughout)
+呉竹	くれたけ;クレタケ		0	1	alternative name for henon bamboo (Phyllostachys nigra var. henonis)
+婉曲表現	えんきょくひょうげん		0	0	euphemism; euphemistic expression
+等値面	とうちめん		0	0	isosurface
+葉壁蝨	はだに;ハダニ		0	1	spider mite (any mite of family Tetranychidae)
+草苺	くさいちご;クサイチゴ		0	1	Rubus hirsutus (species of raspberry)
+光臨	こうりん		0	0	arrival; visit; call
+奉賛	ほうさん		0	0	support given to a temple or shrine
+拉致る	らちる;ラチる	5	0	0	to kidnap; to abduct|to force to go to (e.g. an event)
+葉序	ようじょ		0	0	phyllotaxis; phyllotaxy
+光子魚雷	こうしぎょらい		0	0	photon torpedo
+葉書大;はがき大	はがきだい		0	0	postcard size
+偉;豪	えら		0	0	tremendous; huge
+葉切蟻	はきりあり;ハキリアリ		0	1	leafcutter ant
+泉門	せんもん		0	0	soft spot (in the skull of an infant); fontanelle; fontanel|gates of Hades; entrance to the underworld
+草蜘蛛	くさぐも;クサグモ		0	1	Agelena limbata (species of araneomorph funnel-web spider)
+草本層	そうほんそう		0	0	herbaceous layer
+雉羽太	きじはた;キジハタ		0	1	red-spotted grouper (species of fish, Epinephelus akaara); Hong Kong grouper
+草薙の剣;草薙剣	くさなぎのつるぎ		0	0	Kusanagi no Tsurugi (alternate name for Ama-no-Murakumo no Tsurugi; the sword of the Imperial regalia); grass-mowing sword
+光明真言	こうみょうしんごん		0	0	Mantra of Light
+姉	し		0	0	honorific suffix used after the name of a woman of equal or higher status
+等位接続詞	とういせつぞくし		0	0	coordinating conjunction
+葉	よう		0	0	counter for leaves, pieces of paper, etc.
+草蜉蝣;草蜻蛉	くさかげろう;クサカゲロウ		0	1	green lacewing (esp. species Chrysopa intima)
+つる鍋;弦鍋;鉉鍋	つるなべ		0	0	pot with a bail for a handle
+光藻	ひかりも;ヒカリモ		0	1	Ochromonas vischeri (species of golden alga)
+姉	ねえ		0	0	older sister
+葉巻きタバコ;葉巻タバコ;葉巻き煙草;葉巻煙草	はまきタバコ=葉巻きタバコ,葉巻タバコ;はまきたばこ=葉巻き煙草,葉巻煙草		0	0	cigar
+えらい目にあう;えらい目に遭う;偉い目にあう;偉い目に遭う;えらい目に会う	えらいめにあう	5	0	0	to have a terrible time; to have a hard time
+光インタフェース	ひかりインタフェース		0	0	optical interface
+光コンピュータ	ひかりコンピュータ		0	0	optical computer
+光センサーマウス	ひかりセンサーマウス		0	0	Optical Sensor Mouse
+光チャネルアダプタ	ひかりチャネルアダプタ		0	0	Optical Channel Adapter
+光ファイバケーブル	ひかりファイバケーブル		0	0	fibre optic cable
+光ファイバ伝送技術	ひかりファイバでんそうぎじゅつ		0	0	fibre optics
+光ファイバ分散型データインターフェース	ひかりファイバぶんさんがたデータインターフェース		0	0	fiber distributed data interface; FDDI
+光メモリ	ひかりメモリ		0	0	optical storage
+光化	こうか		0	0	conversion to fiber optics
+光学マーク読取り	こうがくマークよみとり		0	0	mark scanning; optical mark reading
+光学式スキャナ	こうがくしきスキャナ		0	0	optical scanner
+光学式マーク読み取り装置	こうがくしきマークよみとりそうち		0	0	Optical Mark Reader; OMR
+光学式マウス	こうがくしきマウス		0	0	optical mouse
+光学式走査器	こうがくしきそうさき		0	0	optical scanner
+光学式文字読み取り装置	こうがくしきもじよみとりそうち		0	0	optical character reader; OCR
+光学式文字読取り装置	こうがくしきもじよみとりそうち		0	0	optical character reader; OCR
+光学式文字認識	こうがくしきもじにんしき		3	0	optical character recognition; OCR
+光学的文字認識	こうがくてきもじにんしき		0	0	optical character recognition; OCR
+光基準面	ひかりきじゅんめん		0	0	optical reference plane
+光記憶装置	ひかりきおくそうち		0	0	optical storage
+光源モデル	こうげんモデル		0	0	lighting model
+光源状態	こうげんじょうたい		0	0	light source state
+光磁気ディスク	ひかりじきディスク		0	0	Magneto-Optical disk
+光集中指数	ひかりしゅうちゅうしすう		0	0	concentration exponent
+光造形システム	ひかりぞうけいシステム		0	0	rapid prototyping; RP
+光立ち下がり時間	ひかりたちさがりじかん		0	0	optical fall time
+光立ち上がり時間	ひかりたちあがりじかん		0	0	optical rise time
+草の根ネット	くさのねネット		0	0	grassroots network
+等化	とうか		0	0	equalization
+等化器	とうかき		0	0	equalizer (audio too)
+等価演算	とうかえんざん		0	0	equivalence operation; IF-AND-ONLY-IF operation; IFF
+等価参照列	とうかさんしょうれつ		0	0	equivalent reference string
+等価素子	とうかそし		0	0	IF-AND-ONLY-IF gate; IF-AND-ONLY-IF element
+等角速度	とうかくそくど		0	0	constant angular velocity
+等高線グラフ	とうこうせんグラフ		0	0	contour graph
+等高線図	とうこうせんず		0	0	contour map
+等時	とうじ		0	0	isochronous
+等時性通信	とうじせいつうしん		0	0	isochronous communication
+等時性伝送	とうじせいでんそう		0	0	isochronous transmission
+等方写像	とうほうしゃぞう		0	0	isotropic mapping
+姉さん被り;姉さんかぶり;あねさん被り	あねさんかぶり		0	0	towel wrapped around a woman's head
+等色	とうしょく		0	0	isochromatic
+草付き;草付	くさつき		0	0	patch of plants or shrubs (e.g. on a steep rocky surface)
+光を放つ	ひかりをはなつ	5	0	0	to shed light; to cast light
+草蘇鉄	くさそてつ;クサソテツ		0	1	ostrich fern (Matteuccia struthiopteris)
+草食獣	そうしょくじゅう		0	0	herbivore
+草庵風茶室	そうあんふうちゃしつ		0	0	rustic tea house made out of a thatched hut
+草する	そうする	s	0	0	to draft; to write a rough copy
+草	そう		0	0	draft; rough copy|highly cursive style (of writing Chinese characters); grass style
+草刈場	くさかりば		0	0	hay-meadow commons|place (or organization, etc.) from which numerous people hope to benefit
+草刈機;草刈り機	くさかりき		0	0	weed cutter; grass cutter; brush cutter|lawn mower
+光塔	こうとう		0	0	minaret
+叉骨	さこつ		0	0	wishbone; furcula
+奉教人	ほうきょうにん		0	0	early Japanese Christian
+光合成細菌	こうごうせいさいきん		0	0	photosynthetic bacteria
+鯉ヘルペスウイルス	こいヘルペスウイルス;コイヘルペスウイルス		0	1	koi herpes virus; KHV
+草々不一;草草不一	そうそうふいつ		0	0	Sincerely yours (with the nuance of "please excuse the brevity of this letter")
+もみ皮;もみ革;揉み皮;揉み革	もみかわ		0	0	buff; chamois
+葉食動物	ようしょくどうぶつ		0	0	folivore
+草炭	そうたん		0	0	herbaceous peat
+等値線	とうちせん		0	0	isopleth; isogram; isoline; contour line
+草杉蔓	くさすぎかずら;クサスギカズラ		0	1	Chinese asparagus (Asparagus cochinchinensis)
+雉隠	きじかくし;キジカクシ		0	1	Asparagus schoberioides
+姉や;姐や	ねえや		0	1	young lady (in ref. to a maid, etc.)
+草食系男子	そうしょくけいだんし		0	0	man who doesn't adhere to traditional masculinity, esp. with women and careers; herbivore man
+もみ手で頼む;揉み手で頼む	もみででたのむ	5	0	0	to supplicate; to implore humbly
+揉みほぐす;揉み解す;揉解す	もみほぐす	5	0	0	to massage
+光らす	ひからす	5	0	0	to make something bright; to shine; to polish
+蝉魴鮄	せみほうぼう;セミホウボウ		0	1	Oriental flying gurnard (Dactyloptena orientalis)
+臭亀;草亀	くさがめ;クサガメ		0	1	Chinese pond turtle (Chinemys reevesii); Reeves' turtle|stink bug; shield bug
+光学異性	こうがくいせい		0	0	optical isomerism
+ラ音;囉音	ラおん=ラ音;らおん=囉音		0	0	rale; rales
+揉み立てる	もみたてる	1	0	0	to press; to urge; to rush
+廉恥	れんち		0	0	sense of honour (honor)
+練れる;煉れる;錬れる	ねれる	1	0	0	to be well-kneaded|to be seasoned; to be experienced; to be mature and well-rounded
+泉質	せんしつ		0	0	hot spring water quality; spring quality; hot spring type
+キジ科;雉科	キジか=キジ科;きじか=雉科		0	0	Phasianidae; pheasant family of birds
+キジ目;雉目	キジもく=キジ目;きじもく=雉目		0	0	Galliformes; galliform order of birds
+葉理	ようり		0	0	lamina
+葉状体	ようじょうたい		0	0	thallus
+葉状植物	ようじょうしょくぶつ		0	0	thallophyte
+葉状茎	ようじょうけい		0	0	cladophyll; cladode; phylloclade
+葉状	ようじょう		0	0	leaflike
+草食性	そうしょくせい		0	0	herbivorous; graminivorous
+光線束	こうせんそく		0	0	pencil (of light rays)
+等脚類	とうきゃくるい		0	0	isopods
+草稿本	そうこうぼん		0	0	rough draft of a book; draft-manuscript book; dummy comic book
+築後	ちくご		0	0	after construction; after building; since construction
+築浅	ちくあさ		0	0	relatively new (building)
+奉納金	ほうのうきん		0	0	votive offering of money
+杉玉	すぎだま;すぎたま		0	0	sugidama; ball made from sprigs of Japanese cedar, traditionally hung in the eaves of sake breweries
+葉レタス	はレタス		0	0	leaf lettuce
+光環境	ひかりかんきょう		0	0	light environment
+光損失	ひかりそんしつ		0	0	optical loss
+嗉嚢;そ嚢	そのう		0	0	bird's crop; bird's craw
+光条	こうじょう		0	0	striation; ray system
+光記録媒体	ひかりきろくばいたい		0	0	optical storage media; optical storage medium
+拉致被害者	らちひがいしゃ		0	0	abduction victims; abductees
+光触媒	ひかりしょくばい		0	0	photocatalyst; photocatalysis
+光触媒作用	ひかりしょくばいさよう		0	0	photocatalysis
+光学ドライブ	こうがくドライブ		0	0	optical drive (i.e. CD drive, DVD drive, etc.)
+光圧	こうあつ		0	0	light pressure; photon pressure; radiation pressure
+葉音	はおと		0	0	sound of rustling leaves
+光量計	こうりょうけい		0	0	actinometer; actinograph
+光エコー	ひかりエコー		0	0	light echo
+姉妹友好都市関係;姉妹・友好都市関係	しまいゆうこうとしかんけい		0	0	sister-city relationship
+葉裏	はうら		0	0	underside of a leaf
+草食男子;装飾男子;裝飾男子	そうしょくだんし		0	0	man who doesn't adhere to traditional masculinity, esp. with women and careers; herbivore man
+婉曲法	えんきょくほう		0	0	euphemism; periphrasis; circumlocution
+練り紅;煉り紅;練紅	ねりべに		0	0	muddy colored lipstick or rouge
+姉分	あねぶん		0	0	someone who one considers as an elder sister
+Ｉ;ｉ	アイ		0	0	I (alphabet letter); i|I; iodine (symbol)
+葉焼け	はやけ		0	0	sunscald; leaf scald; leaf scorch
+築地塀	ついじべい		0	0	mud wall with a roof; roofed mud wall
+築泥	ついひじ		0	0	mud wall with a roof; roofed mud wall
+等割	とうかつ		0	0	equal cleavage (embryology)
+光周性	こうしゅうせい		0	0	photoperiodism; photoperiodicity
+チャーシュー麺;叉焼麺	チャーシューメン		0	0	ramen soup topped with slices of roasted pork
+勉強熱心	べんきょうねっしん		0	0	hardworking; studious
+光ケーブル	ひかりケーブル		0	0	optical cable; optical fibre
+酉の日;とりの日	とりのひ		0	0	day of the Rooster; day of the Cock
+勉強になる	べんきょうになる	5	0	0	to gain knowledge; to be illuminated|enlightening; informative; illuminating; educational
+蝉海老	せみえび;セミエビ		0	1	blunt slipper lobster (species of shovel-nosed lobster, Scyllarides squammosus)
+草河豚	くさふぐ;クサフグ		0	1	grass puffer (Takifugu niphobles)
+葉鰧;葉虎魚	はおこぜ;ハオコゼ		0	1	Hypodytes rubripinnis (species of waspfish)
+光渦	ひかりうず		0	0	optical vortex
+等脚台形	とうきゃくだいけい		0	0	isosceles trapezoid; isosceles trapezium
+光イオン化	ひかりイオンか		0	0	photoionization
+光電離	ひかりでんり		0	0	photoionization
+廉々;廉廉	かどかど		0	0	each point; each part
+草原雷鳥	そうげんらいちょう;ソウゲンライチョウ		0	1	greater prairie chicken (Tympanuchus cupido)
+葉形	ようけい		0	0	leaf shape
+スギ花粉;杉花粉	スギかふん=スギ花粉;すぎかふん=杉花粉		0	0	cedar pollen
+練り餌;煉り餌	ねりえ;ねりえさ		0	0	paste bird feed|paste fishing bait
+奉侍	ほうじ		0	0	serving; attending on someone
+光沢剤	こうたくざい		0	0	brightening agent; glazing agent; polishing agent
+とう利天;忉利天	とうりてん		0	0	heaven of the thirty-three; one of the six heavens of the desire realm
+姉妹染色分体交換	しまいせんしょくぶんたいこうかん		0	0	sister chromatid exchange
+練り味噌;練味噌;煉り味噌	ねりみそ		0	0	miso mixed with sugar and sake, thickened by stirring over low heat
+草食系	そうしょくけい		0	0	man who is uninterested in aggressively pursuing women; peaceable men who don't approach women as potential partners; herbivore
+葉胃	ようい		0	0	omasum; psalterium; third compartment of the stomach in ruminants
+葉菜	ようさい		0	0	leaf vegetable; green vegetable; edible herb
+光カード	ひかりカード		0	0	optical memory card; optical card
+揉み返し;もみ返し	もみかえし		0	0	muscle pain caused in reaction to excess massaging
+光トポグラフィー	ひかりトポグラフィー		0	0	optical topography
+光沢紙	こうたくし		0	0	glossy paper; enamelled paper; coated paper
+揉みしだく;揉み拉く	もみしだく	5	0	0	to crumple (up); to wrinkle; to rub thoroughly
+奉仕料	ほうしりょう		0	0	service charge
+橉木;りん木	りんぼく;リンボク		0	1	Prunus spinulosa (Japanese species of prunus)
+光琳派	こうりんは		0	0	Korin school; Rimpa school (of painting, 17th-early 20th century)
+光過敏性発作	ひかりかびんせいほっさ		0	0	photosensitive epilepsy; PSE
+光過敏性	ひかりかびんせい		0	0	photosensitivity
+光過敏性癲癇	ひかりかびんせいてんかん		0	0	photosensitive epilepsy
+姉妹語	しまいご		0	0	sister language; related language; cognate
+扉口	とびらぐち		0	0	doorway; door; hatch
+ｉＰＳ細胞	アイピーエスさいぼう		0	0	induced pluripotent stem cell; iPS cell
+キジ猫;雉猫	キジねこ=キジ猫;きじねこ=雉猫;キジネコ		0	0	brown tabby; brown-speckled cat
+光伝達網	ひかりでんたつもう		0	0	Optical Transport Network; OTN
+光害	こうがい;ひかりがい		0	0	light pollution
+揉みくしゃ	もみくしゃ		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+揉みくた	もみくた		0	1	jostling; being jostled; being mobbed; (in a) crush|crumpling
+叉焼包	チャーシューバオ		0	0	cha siu bao; Cantonese barbeque pork bun
+草書体	そうしょたい		0	0	highly cursive style (of writing Chinese characters); grass style
+嫉妬に狂う	しっとにくるう	5	0	0	to fly into a jealous rage; to go mad with jealousy
+築	ちく		0	0	... years since construction; ... years old (of a building)|built in ...
+等寒線	とうかんせん		0	0	isocheim; isochime; isochryme; map contour connecting points with the same mean winter temperature
+姐御肌;姉御肌	あねごはだ		0	0	a woman's natural inclination to care for others; big-sisterly disposition
+草莽	そうもう;そうぼう		0	0	commoner; patriot; humble subject|late Edo period commoner opposition movement (mid-18th century to mid-19th century)
+草紙剥;草紙剝	そうしはぎ;ソウシハギ		0	1	scrawled filefish (Aluterus scriptus)
+草摘み	くさつかみ		0	0	picking herbs and wildflowers (esp. early spring)
+呉茱萸;唐薑	ごしゅゆ=呉茱萸;からはじかみ;ゴシュユ		0	1	Tetradium ruticarpum (species of deciduous trees)
+等活地獄	とうかつじごく		0	0	Sañjīva (one of the Eight Greater Hells); hell of being torn to pieces and revived over and over
+葉肉	ようにく		0	0	mesophyll
+光学文字認識	こうがくもじにんしき		0	0	optical character recognition; OCR
+光分解	こうぶんかい;ひかりぶんかい		0	0	photolysis; photodecomposition; photodissociation
+杉石	すぎせき		0	0	sugilite; lavulite
+葉長石	ようちょうせき		0	0	petalite
+葉蝋石;葉ろう石;葉蠟石	ようろうせき		0	0	pyrophyllite
+姉川の戦い	あねがわのたたかい		0	0	Battle of Anegawa (1570)
+草藤	くさふじ;クサフジ		0	1	tufted vetch (Vicia cracca); cow vetch
+姉羽鶴	あねはづる;アネハヅル		0	1	demoiselle crane (Anthropoides virgo); Numidian crane
+等価値	とうかち		0	0	equivalence; equality; being of equal value; having equal worth
+草藪	くさやぶ		0	0	thicket; bush; clump of bushes
+光増感	ひかりぞうかん		0	0	photosensitization
+等閑に付す	とうかんにふす	5	0	0	to neglect; to overlook
+等圧面	とうあつめん		0	0	isobaric surface; constant-pressure surface; barometric surface
+等角三角形	とうかくさんかくけい;とうかくさんかっけい		0	0	equiangular triangle; equilateral triangle; regular triangle
+等翅目	とうしもく		0	0	Isoptera; order of insects comprising the termites
+等方性	とうほうせい		0	0	isotropy
+等張液	とうちょうえき		0	0	isotonic solution
+等圧	とうあつ		0	0	equal pressure; uniform pressure
+等偏角線	とうへんかくせん		0	0	isogonic line; isogonal line
+等伏角線	とうふっかくせん		0	0	isoclinic line
+奉仕価格	ほうしかかく		0	0	bargain price
+豆汁;豆油;呉	ご		0	0	go; soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)
+等分散性	とうぶんさんせい		0	0	homoscedasticity
+葉群;葉むら;葉叢	はむら		0	0	leaves; foliage
+妬く;嫉く	やく	5	0	0	to be jealous of; to be envious of; to envy
+拉致監禁	らちかんきん		0	0	abduction and confinement (esp. unlawful)
+光風霽月	こうふうせいげつ		0	0	serenity
+蕉門	しょうもん		0	0	disciple of Basho
+蕉葉	しょうよう		0	0	banana leaf
+奉勅	ほうちょく		0	0	receiving an imperial decree; obeying an imperial decree
+奉勅命令	ほうちょくめいれい		0	0	command sanctioned by the emperor; imperial command
+草木国土悉皆成仏	そうもくこくどしっかいじょうぶつ		0	0	all things have the Buddha nature
+葉先	はさき		0	0	leaf apex; tip of the leaf
+偉いこっちゃ	えらいこっちゃ		0	1	what are we going to do?; uh-oh; oh crap; what a mess
+葉枯れ	はがれ		0	0	leaf withering
+葉ずれ;葉擦れ	はずれ		0	0	rustling of leaves; rustling of grass
+葉茎菜類	ようけいさいるい		0	0	leafy vegetables; stem vegetables
+草鞋銭	わらじせん		0	0	small amount of money (to buy sandals or cover travel expenses); small farewell gift
+姉娘	あねむすめ		0	0	elder daughter; older daughter
+叉状	さじょう		0	0	dichotomous; furcate; forked
+泉亭	せんてい		0	0	arbor facing a spring (arbour)
+揉捻	じゅうねん		0	0	rolling freshly-picked tea-leaves; crushing tea
+等生化	とうせいか		0	0	normalization; offering people with disabilities the same conditions as other people
+等価原理	とうかげんり		0	0	equivalence principle
+葉越し;葉ごし	はごし		0	1	between the leaves; through the leaves
+等倍	とうばい		0	0	same size; actual size; same scale
+等距離外交	とうきょりがいこう		0	0	evenhanded foreign policy; equidistant foreign policy
+草生える;草はえる	くさはえる	1	0	0	to laugh
+姉妹艦	しまいかん		0	0	sister ship
+姉妹船	しまいせん		0	0	sister ship
+等間隔	とうかんかく		0	0	at regular intervals; evenly spaced
+呉語	ごご		0	0	Wu Chinese (language)
+揉まれる	もまれる	1	0	0	to be knocked about; to be tossed about; to be jostled|to experience hardships; to be sorely tried
+もみ海苔;揉み海苔	もみのり		0	0	crumbled grilled nori
+光背効果	こうはいこうか		0	0	halo effect
+草木もなびく;草木も靡く	くさきもなびく	5	0	0	to bow (in great numbers) to a greater authority; to be drawn (en masse) to something attractive; even the plants yield
+草本帯	そうほんたい		0	0	floral zone; herb zone
+光茸蝿	ひかりきのこばえ;ヒカリキノコバエ		0	1	glowworm
+奉安殿	ほうあんでん		0	0	school building for housing an imperial photograph and a copy of the Rescript on Education (pre-war Japan)
+光は東から	ひかりはひがしから		0	0	the light comes from the East; the light rises from the East; ex oriente lux
+光跡	こうせき		0	0	traces of a moving light; trail (e.g. of a meteor)
+築年数	ちくねんすう		0	0	age of a building
+呉牛月に喘ぐ	ごぎゅうつきにあえぐ	5	0	0	to be overanxious; to worry needlessly
+泉州	せんしゅう;チュアンチョウ		0	0	Quanzhou (China); Chinchew
+練り羊羹;練羊羹;練りようかん;煉り羊羹;煉りようかん;ねり羊羹	ねりようかん		0	0	neri yōkan; firm adzuki-bean jelly
+築磯	つきいそ		0	0	artificial reef
+もみ消し;揉み消し	もみけし		0	0	hush-up; cover-up
+嫉む;妬む;猜む	そねむ	5	0	0	to be jealous of; to envy; to begrudge
+草不可避	くさふかひ		0	0	I can't help but laugh; I have to laugh at this
+呉	ご		0	0	Wu; region in China, south of the lower Yangtze|Wu; Southern Wu; kingdom in China during the Five Dynasties and Ten Kingdoms era (902 CE-937 CE)|Wu; Eastern Wu; Sun Wu; kingdom in China during the Three Kingdoms era (222 CE-280 CE)|Wu; kingdom in China during the Spring and Autumn era (11th C-473 BCE)
+雉トラ;キジ虎;きじ虎;雉虎	きじトラ=雉トラ;キジとら=キジ虎;きじとら=きじ虎,雉虎;キジトラ		0	1	brown tabby cat
+葉物野菜	はものやさい		0	0	leaf vegetable; green vegetable; edible herb
+偉く	えらく		0	1	exceedingly; excessively; extremely; extraordinarily
+草木染め	くさきぞめ		0	0	dyeing with vegetable dyes
+姉妹群	しまいぐん		0	0	sister group; sister taxon
+光学軸	こうがくじく		0	0	optic axis (of a crystal); optical axis
+光と影	ひかりとかげ		0	0	rise and fall; ups and downs; shame and glory; bright side and dark side
+光学素子	こうがくそし		0	0	optical device; optical element
+杉板	すぎいた		0	0	cedar board
+草の根を分けて探す	くさのねをわけてさがす	5	0	0	to search every square inch; to search high and low
+呉汁	ごじる		0	0	gojiru; miso soup with ground soybeans
+光脱毛	こうだつもう		0	0	hair removal using pulsed light
+姉妹丼	しまいどん		0	0	threesome including two women who are sisters
+草レース	くさレース		0	0	amateur race; unofficial race
+婉曲的	えんきょくてき		0	0	euphemistic; circumlocutory; roundabout; indirect
+草薬	そうやく		0	0	herbal medicine
+光回線	ひかりかいせん		0	0	optical communications line; optical network
+もみ洗い;揉み洗い	もみあらい		0	0	washing by rubbing (clothes, hands, etc.)
+蝉声	せんせい		0	0	cicada singing
+光学系	こうがくけい		0	0	optical system
+光漏れ	ひかりもれ		0	0	leaking through of light (e.g. through a curtain); light leakage
+滉瀁	こうよう		0	0	wide and deep (of a body of water)
+築古	ちくふる		0	0	old construction (esp. in real estate); old building
+嫉み;妬み	そねみ		0	0	jealousy; envy
+姉妹愛	しまいあい;きょうだいあい		0	0	sisterly love; affection between sisters
+光工学	ひかりこうがく		0	0	photonics; optical engineering
+光復	こうふく		0	0	restoration of independence (esp. Korea, China, etc.)
+鯉口を切る	こいぐちをきる	5	0	0	to loosen one's sword slightly in the scabbard
+泉漳語	せんしょうご		0	0	Hokkien (language)

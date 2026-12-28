@@ -1,0 +1,1075 @@
+埃及	エジプト;エジブト		3	1	Egypt
+Σ;σ;ς	シグマ		0	0	sigma
+勃牙利	ブルガリア		3	1	Bulgaria
+胃	い		7	0	stomach|Chinese "stomach" constellation (one of the 28 mansions)
+胃液	いえき		0	0	gastric juice
+胃炎	いえん		1	0	gastritis; gastric catarrh
+胃下垂	いかすい		0	0	gastroptosis
+胃がん;胃癌;胃ガン	いがん=胃がん,胃癌;いガン=胃ガン		0	0	stomach cancer
+胃鏡	いきょう		0	0	gastroscope
+胃散	いさん		0	0	stomach medicine
+胃酸	いさん		0	0	stomach acid; gastric acid
+胃弱	いじゃく		0	0	dyspepsia; indigestion; weak digestion
+胃洗浄;異洗浄	いせんじょう		0	0	stomach pumping; gastric irrigation; gastric lavage; gastric suction
+胃袋;胃嚢	いぶくろ		1	0	stomach; breadbasket; inner man|dietary needs
+胃腸	いちょう		6	0	stomach and intestines; gastrointestinal tract; digestive organs
+胃痛	いつう		1	0	stomach-ache; stomach pain; gastralgia
+胃潰瘍	いかいよう		1	0	stomach ulcer
+胃病	いびょう		0	0	stomach trouble
+胃壁	いへき		0	0	stomach lining; gastric wall
+胃薬	いぐすり		0	0	stomach medicine
+快い;心良い	こころよい	i	6	0	pleasant; agreeable; comfortable; refreshing
+偽る;詐る;譃わる	いつわる	5	1	0	to lie; to cheat; to pretend; to feign|to trick; to deceive
+元;本;素;基	もと		7	0	origin; source|base; basis; foundation; root|cause|ingredient; material|(somebody's) side; (somebody's) location
+元の木阿弥	もとのもくあみ		0	0	ending up right back where one started
+元より;固より;素より	もとより		5	1	from the beginning; from the first; all along; originally|of course
+元悪	げんあく		0	0	head gangster
+元気	げんき		7	0	lively; full of spirit; energetic; vigorous|healthy; well; fit; in good health
+元気者	げんきもの		0	0	live wire (a person)
+元気づける;元気付ける	げんきづける	1	0	0	to pep up; to cheer up
+元気よく;元気良く	げんきよく		0	0	cheerfully; spiritedly; vigorously; lively
+元勲	げんくん		0	0	elder statesman
+元結い;元結	もとゆい;もとい;もっとい		0	0	(paper) cord for tying the hair
+元号	げんごう		6	0	name of an imperial era (e.g. Heisei, Shōwa); Japanese era name
+元込め	もとごめ		0	0	breech-loading
+元込め銃	もとごめじゅう		0	0	breechloader
+元三	がんざん;がんさん		0	0	New Year's period (January 1 to 3)
+元始	げんし		0	0	origin
+元始祭	げんしさい		0	0	Festival of Origins (January 3)
+元手	もとで		1	0	capital; funds; seed money|asset
+元首	げんしゅ		7	0	sovereign; ruler; head of state
+元サヤ;元鞘;元さや	もとサヤ=元サヤ;もとさや=元鞘,元さや		0	0	getting back together; being reconciled; returning to normal
+元帥;元師	げんすい		4	0	(field) marshal; (fleet) admiral; general of the army
+元帥府	げんすいふ		0	0	Supreme Military Council (1898-1945)
+元請け人	もとうけにん		0	0	master contractor
+元請負人;元請け負い人	もとうけおいにん		0	0	master contractor; prime contactor; general contractor
+元栓	もとせん		0	0	stopcock (gas, water)
+元祖	がんそ		4	0	originator; pioneer; inventor; founder|progenitor; primogenitor; founder of a family line
+元旦	がんたん		5	0	New Year's Day|New Year's morning; morning of New Year's Day
+元値	もとね		0	0	cost
+元帳	もとちょう		1	0	ledger
+元朝	がんちょう		0	0	New Year's morning
+元通り;元どおり	もとどおり		1	0	as before; as ever; as it was originally
+元締め;元締	もとじめ		1	0	manager; controller; administrator|chief treasurer|boss (of a gambling den)
+元日	がんじつ;がんにち		7	0	New Year's Day
+元年	がんねん		5	0	first year (of an imperial era)|year something (important) first happened or began
+元肥え	もとごえ		0	0	first fertilizing; first fertilising
+元標	げんぴょう		0	0	zero milestone
+元払い	もとばらい		0	0	prepayment
+元方	もとかた		0	0	capitalist; wholesaler
+元本	がんぽん;げんぽん		4	0	principal (invest.); capital
+元来	がんらい		6	0	originally; essentially; naturally; by nature|in the first place; to begin with
+元老	げんろう		1	0	elder statesman; doyen; old-timer; authority|Genro (member of a pre-WWII body that informally advised the emperor)
+元老院	げんろういん		0	0	(Roman) senate
+元禄	げんろく		4	0	Genroku era (1688.9.30-1704.3.13)
+元寇	げんこう		0	0	Mongol invasions of Japan
+弦楽;絃楽	げんがく		4	0	music for strings; string music
+弦楽器;絃楽器	げんがっき		1	0	string instrument; stringed instrument
+絃声	げんせい		0	0	sound of the strings
+弦線;絃線	げんせん		0	0	catgut
+細やか;濃やか	こまやか		0	0	tender; warm; caring; thoughtful|meticulous; detailed; attentive|deep (of a colour); thick (e.g. fog)
+参考;參考	さんこう		7	0	reference; consultation
+止める;已める;廃める	やめる	1	5	1	to stop (an activity); to cease; to discontinue; to end|to cancel; to abandon; to give up; to abolish
+試みる;心見る	こころみる	1	6	0	to try; to attempt; to have a go (at something)
+心	こころ		5	0	mind; heart; spirit|the meaning of a phrase (riddle, etc.)
+心がけ;心掛け;心懸け	こころがけ		6	0	(mental) attitude; way of thinking; attention; care
+心の琴線	こころのきんせん		0	0	heartstrings; innermost soul
+心の底	こころのそこ		0	0	bottom of one's heart
+心の糧	こころのかて		0	0	food for thought
+心を込めて;心をこめて;心を籠めて	こころをこめて		3	0	wholeheartedly; with all one's heart
+心を捉える	こころをとらえる	1	0	0	to impress; to charm
+心猿	しんえん		0	0	passion; passions
+心外	しんがい		4	0	regrettable; vexing; upsetting|unthinkable; wholly unexpected
+心覚え	こころおぼえ		0	0	memory
+心覚えに	こころおぼえに		0	0	as a reminder
+心がける;心掛ける;心懸ける	こころがける	1	6	0	to keep in mind; to bear in mind; to try; to aim to do
+心気;辛気	しんき		0	0	mentality; mood; sentiment; feelings|fretfulness; tedium; irritation
+心境	しんきょう		7	0	state of mind; mental state; mental attitude
+心強い	こころづよい	i	6	0	heartening; reassuring
+心血	しんけつ		1	0	heart and soul; all one's heart; putting all one's energy into something
+心遣い;心づかい;心使い;心遺い	こころづかい		1	0	consideration (for); thoughtfulness; solicitude; care
+心構え;心がまえ	こころがまえ		4	0	preparedness; readiness; mental attitude; frame of mind
+心細い	こころぼそい	i	6	0	helpless; forlorn; hopeless; unpromising
+心残り	こころのこり		1	0	regret|flesh, blood vessels and fat from around chicken heart (usu. served as yakitori)
+心持ち;心持	こころもち		1	0	feeling; mood; sensation|disposition; mental attitude|somewhat; slightly; just a little
+心寂しい	こころさびしい	i	0	0	lonely; lonesome
+心情	しんじょう		5	0	sentiment; emotions; one's feelings; one's heart
+心神耗弱	しんしんこうじゃく		1	0	diminished capacity; diminished responsibility; legally unaccountable (e.g. due to mental illness, drugs, alcohol, etc.)
+心神耗弱者	しんしんこうじゃくしゃ		0	0	person of diminished capacity (e.g. drugs, alcohol, mental retardation, etc.)
+心身;身心;神身;身神	しんしん;しんじん		7	0	mind and body
+心酔	しんすい		1	0	adoration; admiration|devotion
+心臓	しんぞう		7	0	heart|guts; nerve; cheek; gall|central part
+心臓の鼓動	しんぞうのこどう		0	0	heartbeat
+心臓部	しんぞうぶ		0	0	central part
+心待ち	こころまち		4	0	anticipation; expectation
+心待ちにする	こころまちにする	s	0	0	to look forward to
+心地	ここち		6	0	feeling; sensation; mood|sensation of doing
+心地よい;心地良い;心地好い	ここちよい	i	3	0	comfortable; pleasant
+心中	しんじゅう;しんぢゅう		6	0	double suicide; lovers' suicide
+心停止	しんていし		0	0	cardiac arrest
+心底;真底	しんそこ;しんてい=心底		1	0	bottom of one's heart; depths of one's mind; innermost thoughts; real intentions|from the bottom of one's heart; wholeheartedly; truly; sincerely
+心的	しんてき		0	0	mental; psychological; physical
+心電図	しんでんず		1	0	electrocardiogram; ECG; EKG
+心当たり;心当り;心あたり	こころあたり		6	0	having in mind; happening to know of; idea
+心頭滅却	しんとうめっきゃく		0	0	clearing one's mind of all mundane thoughts
+心得	こころえ		6	0	knowledge; understanding|rules; regulations; guideline; directions|deputy; acting
+心得る	こころえる	1	6	0	to know; to understand; to be aware of; to regard as|to consent; to agree
+心配	しんぱい		7	0	worry; concern; anxiety; uneasiness|care; help; aid; assistance
+心拍	しんぱく		1	0	heartbeat
+心不全	しんふぜん		5	0	heart failure
+心付け;心づけ;心付	こころづけ		0	0	gratuity; tip
+心服	しんぷく		0	0	admiration and devotion; hearty submission
+心変わり;心変り	こころがわり		1	0	change of heart; change of mind; change in love interest
+心棒	しんぼう		0	0	shaft; axle|mandrel; arbor|centre of a group
+心理	しんり		7	0	state of mind; mentality; psychology
+心理学	しんりがく		5	0	psychology
+心理学者	しんりがくしゃ		0	0	psychologist
+心理学的	しんりがくてき		0	0	psychological
+心理戦	しんりせん		0	0	psychological warfare
+心理描写	しんりびょうしゃ		0	0	psychological description
+心霊	しんれい		1	0	spirit (e.g. human spirit); soul|spirit; ghost; ethereal being
+心霊手術	しんれいしゅじゅつ		0	0	psychic surgery
+心労	しんろう		1	0	anxiety; worry; fear
+真打;真打ち;心打;心打ち	しんうち		1	0	main performer; star performer; headliner|rakugo storyteller of the highest rank
+千;阡;仟	せん;ち=千		7	0	1,000; thousand
+千一夜	せんいちや		0	0	Thousand and One Nights
+千羽鶴	せんばづる		0	0	(string of) many (traditionally 1000) paper cranes
+１０００円;千円	せんえん		3	0	1000 yen
+千円札;１０００円札	せんえんさつ		3	0	1,000 yen bill
+千億	せんおく		0	0	100,000,000,000; hundred billion|many
+千軍万馬	せんぐんばんば		0	0	(having experienced) many battles
+千言万語	せんげんばんご		0	0	a great many words; huge number of words
+千古	せんこ		0	0	all ages; great antiquity; eternity
+千差万別	せんさばんべつ;せんさまんべつ		1	0	an infinite variety of; multifarious; being extremely varied and wide-ranging
+千載一遇	せんざいいちぐう		1	0	once in a lifetime (opportunity); (a golden opportunity that may) happen only once in a thousand years
+千三屋	せんみつや		0	0	broker; land agent; great liar; unreliable person
+千姿万態	せんしばんたい		0	0	endless variety
+千思万考	せんしばんこう		0	0	deep meditation; mature consideration
+千秋	せんしゅう		1	0	thousand years; many years
+千秋楽	せんしゅうらく		4	0	concluding festivities; concluding program; concluding programme|final day of a tournament
+千状万態	せんじょうばんたい		0	0	various forms; various circumstances
+千辛万苦	せんしんばんく		0	0	many hardships
+千人針	せんにんばり		0	0	1000-stitch belt; soldier's charm with stitches by a thousand women
+千人力	せんにんりき		0	0	strength of a thousand men|cloth with the character for "strength" written by a thousand men (soldier's charm)
+千尋;千仞	せんじん;ちひろ=千尋		1	0	great depth; bottomless|great height
+千石船	せんごくぶね		0	0	large junk, with capacity for 1,000 koku of rice
+千切り;繊切り	せんぎり		1	0	finely cut strips (of vegetables); shredded vegetables
+千切り大根	せんぎりだいこん		0	0	dried radish strips
+千切る	ちぎる	5	5	1	to tear to pieces; to tear to shreds; to tear up|to pick (e.g. fruit); to pluck; to tear off|to do ... heavily; to do ... heartily; to do ... vigorously
+千草;千種	ちぐさ;ちくさ		1	0	great variety of flowering plants|light greenish-blue|various
+千卒長	せんそつちょう		0	0	captain of a thousand
+千態万様	せんたいばんよう		0	0	great diversity of form
+千代紙	ちよがみ		0	0	decorative paper with colourful patterns or figures (colorful)
+千鳥;鵆;鴴	ちどり;チドリ		4	1	plover
+千鳥足	ちどりあし		0	0	tottering steps; drunken staggering
+千摺り;千擦り	せんずり;センズリ		0	1	masturbation (male)
+千島	ちしま		4	0	Kurile Islands
+千日	せんにち		0	0	one thousand days
+千年;千歳;千載	せんねん=千年;ちとせ=千年,千歳;せんざい=千歳,千載		0	0	millennium; one thousand years; long time
+千年間	せんねんかん		0	0	thousand-year period
+千波万波	せんぱばんぱ		0	0	many waves; onrushing waves
+千倍	せんばい		0	0	thousand-fold
+千般	せんぱん		0	0	variety
+千分	せんぶん		0	0	division by 1000; one-thousandth
+千分率	せんぶんりつ		0	0	permillage; rate per thousand
+千変万化	せんぺんばんか		0	0	innumerable changes; infinite variety
+千篇	せんぺん		0	0	many volumes
+千枚通し	せんまいどおし		0	0	awl; eyeleteer
+千万	せんばん		1	0	exceedingly; extremely; very many; indeed
+千万	せんまん		0	0	10,000,000; ten million|extremely large number; myriad
+千万長者	せんばんちょうじゃ		0	0	multimillionaire; billionaire
+千万無量	せんまんむりょう		0	0	innumerable; unfathomable; unutterable
+千木;知木;鎮木	ちぎ		0	0	ornamental crossed rafter ends on shrine gables
+千夜	せんや		0	0	many nights
+千葉県	ちばけん		0	0	Chiba prefecture (Kanto area)
+千里	せんり		5	0	1000 ri; (a) long distance
+千里眼	せんりがん		0	0	clairvoyance; second sight|clairvoyant
+千慮	せんりょ		0	0	much thought
+千慮の一失	せんりょのいっしつ		0	0	the mistake of a wise man
+千両	せんりょう;センリョウ		0	0	Sarcandra glabra (species of flowering shrub in the family Chloranthaceae)|1000 ryō (an old Japanese coin)
+千両箱	せんりょうばこ		0	0	box of 1000 ryō
+千両役者	せんりょうやくしゃ		0	0	star (actor); prima donna; leading figure
+促す	うながす	5	6	0	to urge; to encourage; to press; to prompt|to stimulate (e.g. growth); to hasten (e.g. development); to quicken; to accelerate
+促音	そくおん		0	0	geminate consonant (small "tsu" in Japanese)
+促進	そくしん		7	0	promotion; acceleration; encouragement; facilitation
+促進剤	そくしんざい		0	0	accelerant; stimulant
+促成	そくせい		5	0	promotion of growth
+促成栽培	そくせいさいばい		0	0	forcing (plants, vegetables, etc.); artificially hastening the growth of plants (by controlling heat, light, etc.)
+即ち;則ち;乃ち;輒	すなわち		6	1	that is; namely; i.e.
+揃い	そろい		0	0	set; suit; uniform collection; matching items|entirely; all; every one; nothing but
+揃う	そろう	5	5	0	to be complete; to be all present; to make a full set; to be satisfied (of conditions)|to be equal; to be uniform; to be even; to match|to gather; to assemble; to be collected
+揃える	そろえる	1	5	0	to collect; to gather; to get together; to complete (a collection)|to arrange; to put in order; to prepare; to get ready|to make uniform; to make even; to match
+揃え方	そろえかた		0	0	way of justification, sorting, etc.
+賃金;賃銀	ちんぎん;ちんきん=賃金		7	0	wages; pay|rental payment
+賃借	ちんしゃく		1	0	hiring; renting; leasing
+賃借り	ちんがり		0	0	hiring; renting; leasing
+賃上げ	ちんあげ		5	0	wage increase; pay rise
+賃貸	ちんたい		7	0	lease; rent; hire
+佃煮	つくだに		1	0	preserved food boiled in soy
+剃上げ額	すりあげびたい		0	0	high and broad forehead
+剃刀	かみそり;かみすり;そり;カミソリ		5	1	razor
+剃刀研ぎ	かみそりとぎ		0	0	one who sharpens razors
+剃刀触	かみそりかぶれ		0	0	razor rash
+剃刀砥	かみそりど		0	0	razor strop; hone
+カミソリ負け;かみそり負け;剃刀負け	カミソリまけ=カミソリ負け;かみそりまけ=かみそり負け,剃刀負け		0	0	razor rash; razor cut
+剃髪	ていはつ		0	0	tonsure; shaving one's head (upon entering the Buddhist priesthood)
+唐辛子;唐芥子;蕃椒	とうがらし;とんがらし=唐辛子;ばんしょう=蕃椒;トウガラシ		6	0	capsicum (Capsicum annuum, esp. the cultivated chili peppers); chili pepper (chile, chilli); cayenne; red pepper|shichimi pepper
+桃	もも;モモ		6	0	peach (Prunus persica)
+桃の節句	もものせっく		0	0	Doll's Festival (March 3); Peach Festival
+桃源郷;桃源境	とうげんきょう		0	0	earthly paradise; Shangri-la
+桃山時代	ももやまじだい		0	0	Momoyama period (latter half of the Azuchi-Momoyama period, approx. 1583-1600 CE)
+桃色;もも色	ももいろ		1	0	pink (colour, color); colour of peach (flowers)
+燃える	もえる	1	6	0	to burn; to get fired up
+燃え移る	もえうつる	5	1	0	(of fire) to spread; to extend itself
+燃え広がる	もえひろがる	5	1	0	to spread (flames)
+燃え上がる;燃えあがる	もえあがる	5	1	0	to flare up; to burst into flames
+燃え尽きる	もえつきる	1	1	0	to burn out
+燃え付く;燃えつく;燃付く	もえつく	5	0	0	to catch fire; to ignite
+燃え立つ;燃立つ	もえたつ	5	0	0	to blaze up; to burn up
+燃焼	ねんしょう		6	0	burning; combustion
+燃費	ねんぴ		6	0	fuel consumption; gas mileage
+燃料	ねんりょう		7	0	fuel
+乃至	ないし		5	1	from ... to; between ... and|or
+乃父	だいふ		0	0	father
+濃い	こい	i	6	0	deep (colour); dark|strong (flavour, smell, etc.)|thick (consistency); dense|strong (possibility, etc.)|thick (i.e. "as thick as thieves"); close; deep (love, etc.)
+濃褐色	のうかっしょく		0	0	dark brown
+濃厚	のうこう		7	0	rich (in flavor, color, smell, etc.); thick; dense; strong|very likely; highly possible|passionate; hot
+濃紺	のうこん		1	0	dark blue
+濃縮	のうしゅく		7	0	concentration (e.g. of a solution); enrichment; condensation
+濃青色	のうせいしょく		0	0	dark blue
+濃淡	のうたん		4	0	light and shade; shade (of colour, color)|depth (of flavor); complexity; strength and weakness (of flavor)
+濃淡画像	のうたんがぞう		0	0	grayscale image; greyscale image
+濃度	のうど		5	0	concentration; thickness; density|cardinality
+濃密	のうみつ		1	0	thick; dense; rich (as in taste or content); deep (colour)|crowded
+濃霧	のうむ		1	0	heavy fog; dense fog; thick fog
+濃緑色	のうりょくしょく		0	0	dark green
+廃る	すたる	5	0	0	to go out of use; to become obsolete; to die out; to go out of fashion|to become lost (e.g. of dignity); to be sullied
+廃れる;頽れる	すたれる	1	0	0	to go out of use; to become obsolete; to die out; to go out of fashion
+廃棄	はいき		5	0	disposal; abandonment; scrapping; discarding|annulment; cancellation; abrogation; repeal
+廃棄物	はいきぶつ		3	0	waste matter; waste; garbage; trash
+廃墟;廃虚	はいきょ		4	0	ruins; abandoned building
+廃業	はいぎょう		4	0	discontinuation (of business); closing down; giving up (one's practice); retiring
+廃坑;廃鉱	はいこう		1	0	abandoned mine; disused mine
+廃合	はいごう		0	0	abolition and amalgamation
+廃材	はいざい		4	0	scrap wood; waste wood|waste; waste material; scrap material
+廃止	はいし		7	0	abolition; repeal
+廃疾	はいしつ		0	0	disablement; disability
+廃車	はいしゃ		1	0	decommissioned vehicle; out of service vehicle; end of life vehicle|deregistered vehicle; unregistered vehicle|deregistering (vehicle); unregistering
+廃人;癈人	はいじん		0	0	cripple; disabled person; invalid
+廃絶	はいぜつ		6	0	abolition; elimination|extinction; discontinuation
+廃嫡	はいちゃく		0	0	disinheritance
+廃藩置県	はいはんちけん		0	0	abolition of feudal domains and establishment of prefectures (1871)
+廃盤	はいばん		0	0	out-of-print record; out-of-print CD
+廃品	はいひん		1	0	waste; garbage
+廃要素	はいようそ		0	0	obsolete element|obsolescent
+杯;盃;坏;巵;卮;盞;觚;觴;酒盃	さかずき;さかづき;うき=盞		6	0	sake cup; cup for alcoholic beverages
+繁殖;蕃殖	はんしょく		7	0	breeding; multiplication; increase; propagation
+繁盛;繁昌;蕃昌	はんじょう;はんせい=繁盛		6	0	prosperity; flourishing; thriving
+藩主;蕃主	はんしゅ		4	0	feudal lord; daimyo
+蛮夷;蕃夷	ばんい		0	0	savages; barbarians
+蕃社	ばんしゃ		0	0	aborigines village
+蕃境;蛮境	ばんきょう		0	0	land of the barbarians
+蛮語;蕃語	ばんご		0	0	language spoken by the Emishi|languages spoken by the nanban during the Edo Period (e.g. Spanish, Portuguese, Dutch)|foreign language
+勃起	ぼっき		3	0	erection (usu. penis); standing erect; stiffening
+勃興	ぼっこう		0	0	sudden rise to power; sudden rise in prosperity
+勃発;ぼっ発	ぼっぱつ		1	0	outbreak (e.g. of war); outburst; sudden occurrence
+窯;竈;竃	かま		4	0	stove; furnace; kiln
+頼む;恃む;憑む	たのむ	5	7	0	to request; to beg; to ask|to call; to order; to reserve|to entrust to|to rely on|please; please do
+偃臥	えんが		0	0	lying face down
+偃月	えんげつ		0	0	crescent moon
+偃月刀	えんげつとう		0	0	scimitar
+冤罪;えん罪;寃罪	えんざい		1	0	false charge; false accusation; misrepresentation
+囃す	はやす	5	0	0	to play accompaniment; to keep time|to cheer; to applaud|to jeer; to mock; to banter
+囃子;囃	はやし		1	0	accompaniment for traditional performances (noh, kabuki, etc.); orchestra; band
+はやし詞;囃子言葉;囃子詞;はやし言葉	はやしことば		0	0	meaningless words added a song for rhythmical effect; words or utterances added to modulate the cadence of a song
+埃	ほこり;ホコリ;あい		5	1	dust|one ten-billionth
+煌々;煌煌;晃々;晃晃	こうこう		0	0	brilliant; bright; dazzling
+元凶;元兇	げんきょう;がんきょう		4	0	ringleader; main culprit|main cause; source
+元金	がんきん;もときん		1	0	capital; principal
+元服	げんぷく;げんぶく		0	0	male coming-of-age-ceremony|(of a newly married woman in the Edo period) shaving one's eyebrows, blackening one's teeth, and wearing one's hair in the marumage style
+元利	がんり;げんり		1	0	principal and interest
+弦;絃;鉉	つる		4	0	bowstring|string (of shamisen, guitar, violin, etc.)|bail (arched pot handle)|diagonal levelling wire across the top of a masu
+千客万来;千客萬来	せんきゃくばんらい;せんかくばんらい		0	0	flood of customers; roaring business
+千々;千千	ちぢ		0	0	thousands; great number of; variety
+千代;千世	ちよ		5	0	thousand years|very long period; forever
+千度	せんど;ちたび		0	0	thousand times
+佃	つくだ;てん		4	0	cultivated rice field
+剃り落とす	そりおとす;すりおとす	5	0	0	to shave off the hair
+剃る	そる;する	5	5	0	to shave
+剃立て	すりたて;そりたて		0	0	clean shaven; freshly shaven
+燃やす;燃す	もやす;もす=燃す	5	6	0	to burn|to burn with (emotion, feeling); to be fired up
+原価;元価	げんか		4	0	cost price
+元素;原素	げんそ		6	0	element; chemical element|(classical) element (e.g. earth, water, air, fire)
+心	しん		5	0	heart; mind; spirit; vitality|bottom of one's heart; core (of one's character); nature|centre; center; core; heart|heart (organ)|Chinese "Heart" constellation (one of the 28 mansions)
+心証	しんしょう		0	0	impression|strong belief; conviction
+千鈞;千金	せんきん		0	0	1000 pounds; 1000 kan; 1000 yen; 1000 pieces of gold
+千編一律;千篇一律	せんぺんいちりつ		0	0	monotonous; humdrum; stereotyped; banal
+千々に;千千に	ちぢに		0	0	in pieces
+蛮人;蕃人	ばんじん		0	0	savage; barbarian; aboriginal
+蛮族;蕃族	ばんぞく		0	0	barbarian tribe; savage tribe
+包帯;繃帯	ほうたい		6	0	bandage; dressing
+勃々;勃勃	ぼつぼつ		0	0	spirited; rising; energetic
+元々;本々;元元;本本	もともと		6	1	originally; by nature; from the start
+裃;上下	かみしも		0	0	samurai costume; old ceremonial costume|top and bottom; up and down; high and low; above and below
+心中	しんちゅう		5	0	one's heart; the mind; inner feelings; inmost thoughts
+頼み;恃み;憑み	たのみ		7	0	request; favor; favour|reliance; dependence; trust; hope
+千切れる	ちぎれる	1	5	1	to be torn off; to come off|to be torn to pieces; to be torn to shreds
+心の平ら	こころのたいら		0	0	even-tempered
+濃艶	のうえん		0	0	charming; bewitching; enchanting
+賃貸し	ちんがし		0	0	lease; rent; hire
+廃案	はいあん		5	0	rejected bill (project)
+廃液	はいえき		1	0	waste liquid
+廃語	はいご		0	0	obsolete word
+廃刊	はいかん		1	0	ceasing to publish; discontinuance of publication
+廃熱;排熱	はいねつ		0	0	remaining heat; waste heat
+廃屋	はいおく		1	0	dilapidated house; deserted house
+廃残	はいざん		0	0	down-and-out; ruin; decline
+鞭;笞;韃;策	むち;ぶち=鞭;ムチ		0	0	whip; lash; scourge|stick; cane; rod; pointer
+心温まる;心暖まる	こころあたたまる	5	0	0	to be heart-warming
+心が通う	こころがかよう	5	0	0	to understand each other well; to relate to; to strike a sympathetic chord
+心が動く	こころがうごく	5	0	0	to take a fancy to something; to be moved; to feel inclined to
+心配り;心くばり	こころくばり		1	0	exerting care; attention; consideration; thoughtfulness
+心無い;心ない	こころない	i	0	0	thoughtless; inconsiderate; tasteless; cruel
+心に浮かぶ	こころにうかぶ	5	0	0	to cross one's mind; to spring to mind; to occur to one
+心する	こころする	s	0	0	to take care; to mind; to be attentive
+心安い;心易い	こころやすい	i	0	0	intimate; carefree; familiar; friendly
+心ゆくまで;心行くまで;心ゆく迄;心行く迄	こころゆくまで		0	0	to one's heart's content
+濃紫	こむらさき		0	0	dark purple
+燃え殻;燃えがら	もえがら		0	0	embers; cinders; burnt residue; combustion residue
+元値が切れる	もとねがきれる	1	0	0	to be below the cost; to sell below cost
+濃硫酸	のうりゅうさん		0	0	concentrated sulfuric acid; concentrated sulphuric acid
+心房	しんぼう		1	0	atrium; chamber of the heart
+心筋	しんきん		5	0	heart muscle; myocardium
+心魂	しんこん		0	0	heart and soul; one's soul (heart)
+心緒	しんしょ;しんちょ		0	0	emotion; mind
+心痛	しんつう		0	0	worry; mental agony; heartache
+心像	しんぞう		0	0	mental image
+心筋梗塞	しんきんこうそく		1	0	heart attack; myocardial infarction
+胃腸薬	いちょうやく		0	0	digestive medicine; medicine for the stomach and bowels
+桃李	とうり		0	0	peach and plum|person of one's recommendation
+心算	しんさん;しんざん;つもり		0	0	intention; purpose
+心太;ところ天;心天	ところてん		0	1	gelidium jelly strips (made from agar-agar)|prostate orgasm
+心悸亢進;心悸昂進	しんきこうしん		0	0	palpitations (of the heart)
+元売り;元売	もとうり		0	0	direct sale by the producer
+元高	もとだか		0	0	principal (e.g. in a loan)
+元帳残高	もとちょうざんだか		0	0	ledger balance
+元歌	もとうた		0	0	original song
+元請け;元請	もとうけ		0	0	prime contract work; prime contractor
+胃痙攣;胃けいれん	いけいれん		0	0	gastrospasm; stomach spasm; stomach cramps
+胃腸炎	いちょうえん		0	0	gastroenteritis
+胃腸病	いちょうびょう		0	0	gastrointestinal disorder
+胃酸過多症	いさんかたしょう		0	0	gastric hyperacidity
+廃山	はいざん		0	0	abandoned mine
+廃仏毀釈;排仏棄釈	はいぶつきしゃく		0	0	abolish Buddhism, destroy Shākyamuni (slogan of anti-Buddhist movement at the beginning of the Meiji era)
+廃位	はいい		0	0	dethronement
+廃兵;癈兵	はいへい		0	0	disabled soldier; crippled soldier
+廃物	はいぶつ		1	0	scrap; junk; waste material
+廃物利用	はいぶつりよう		0	0	recycling
+廃帝	はいてい		0	0	dethroned emperor or king
+廃退;廃頽	はいたい		0	0	decay; decadence
+廃家	はいか;はいけ		0	0	deserted house; ruined house|abolishing one's own family line in order to join another (under pre-1947 Japanese law); extinct family
+廃校	はいこう		1	0	closing of a school; closed school
+廃疾条件	はいしつじょうけん		0	0	disability clause
+廃除	はいじょ		0	0	disinheritance
+廃船	はいせん		1	0	scrapped vessel
+廃滅	はいめつ		0	0	decay; ruination
+廃園	はいえん		1	0	neglected garden; abandoned garden|closing down (of zoo, kindergarten, etc.)
+廃線	はいせん		0	0	abandoned railway line; closed railway line; discontinued line
+廃艦	はいかん		0	0	decommissioned warship
+勃然	ぼつぜん		0	0	suddenly; all at once|flaring up (in anger); in a flare
+辛気くさい;辛気臭い;心気臭い;心気くさい	しんきくさい	i	0	0	irritating; annoying; tedious (work, person, etc.); boring
+蛮地;蕃地	ばんち		0	0	savage land; barbaric region
+蕃書	ばんしょ		0	0	(Edo period) foreign writings
+蕃神;蛮神	ばんしん		0	0	foreign god
+賃下げ	ちんさげ		1	0	pay cut
+賃仕事	ちんしごと		0	0	piecework
+賃金格差	ちんぎんかくさ		1	0	wage differential
+賃金水準	ちんぎんすいじゅん		0	0	wage level
+賃金体系	ちんぎんたいけい		0	0	wage system; wage structure
+賃借権	ちんしゃくけん		0	0	right to lease
+賃貸人	ちんたいにん		0	0	lessor
+賃貸価格	ちんたいかかく		0	0	rental value
+賃貸借	ちんたいしゃく		1	0	renting; leasing
+賃貸借契約	ちんたいしゃくけいやく		0	0	rental agreement; rental contract; lease
+賃銭	ちんせん		0	0	wages; pay
+賃餅	ちんもち		0	0	rice cakes made after the customer has paid for them
+心丈夫	こころじょうぶ		0	0	secure; reassuring
+心土	しんど		0	0	subsoil
+心立て	こころだて		0	0	disposition
+心任せ	こころまかせ		0	0	as one pleases
+心安立て	こころやすだて		0	0	frankness
+心当て	こころあて		0	0	a guess; anticipation
+心因	しんいん		0	0	psychogenesis
+心因性反応	しんいんせいはんのう		0	0	psychogenic reaction
+心因反応	しんいんはんのう		0	0	psychogenic reaction
+心づくし;心尽くし;心尽し	こころづくし;こころずくし=心尽くし,心尽し		0	0	kindness; consideration
+心身症	しんしんしょう		1	0	psychosomatic illness
+心身障害	しんしんしょうがい		0	0	mental or physical disorder; mental or physical disability
+心学	しんがく		0	0	Edo-period popularized blend of Buddhist, Shinto and Confucian ethical teachings (popularised)
+心材	しんざい		0	0	heartwood
+心技	しんぎ		0	0	spirit and technique
+心忙しい	こころぜわしい	i	0	0	restless
+心肝	しんかん		0	0	heart
+心事	しんじ		0	0	mind
+心苦しい	こころぐるしい	i	1	0	painful; being sorry; feeling sorry
+心的状態	しんてきじょうたい		0	0	one's mental state
+心性	しんせい		1	0	mind; disposition; nature
+心後れ	こころおくれ		0	0	diffidence; timidity
+心室	しんしつ		1	0	ventricle
+心柄	こころがら		0	0	state of mind
+心胆	しんたん		0	0	heart
+心肺機能	しんぱいきのう		0	0	cardio-pulmonary function
+心神	しんしん		0	0	mind
+心神喪失	しんしんそうしつ		1	0	of unsound mind
+心祝い	こころいわい		0	0	(informal) celebration
+心音	しんおん		0	0	(sound of one's) heartbeat
+心根	こころね;しんこん		1	0	innermost feelings; heart; motive|nature; disposition; spirit
+心配事;心配ごと	しんぱいごと		0	0	worries; cares; troubles
+心配性	しんぱいしょう		0	0	nervous temperament; worrier's disposition
+心張り棒	しんばりぼう		0	0	bar (e.g. on a door); bolt
+心添え	こころぞえ		0	0	advice; suggestion
+心得違い	こころえちがい		0	0	imprudence; misbehavior; misbehaviour; misunderstanding
+心得がたい;心得難い	こころえがたい	i	0	0	hard to understand; hard to accept
+心得顔	こころえがお		0	0	knowing look
+心密かに	こころひそかに		0	0	inwardly; secretly
+心理小説	しんりしょうせつ		0	0	psychological novel
+心理的	しんりてき		3	0	psychological; mental
+心理戦争	しんりせんそう		0	0	psychological warfare
+心眼	しんがん		0	0	the mind's eye
+心移り	こころうつり		0	0	change of heart; fickleness
+心組み;心組	こころぐみ		0	0	preparation; anticipation
+心許り;心ばかり	こころばかり		0	0	token; a trifle
+心もとない;心許ない;心許無い	こころもとない	i	0	0	uneasy; unsure; anxious|unreliable; untrustworthy; erratic; undependable
+心腹	しんぷく		0	0	chest and stomach; one's innermost being
+心意	しんい		0	0	mind
+心意気	こころいき		4	0	spirit; disposition
+心やり;心遣り	こころやり		0	0	thoughtfulness; diversion; recreation
+心電計	しんでんけい		0	0	electrocardiograph; ECG; EKG
+心静か	こころしずか		0	0	calm; serene; tranquil; peaceful
+心憎い	こころにくい	i	1	0	refined; admirable; superb
+心霊学	しんれいがく		0	0	study of psychic phenomena; psychics
+心霊術	しんれいじゅつ		0	0	spiritualism; spiritualistic ability; ability to cause psychic phenomena
+心霊現象	しんれいげんしょう		0	0	psychic phenomenon
+心機	しんき		0	0	mental state; attitude
+心機一転;心気一転	しんきいってん		1	0	changing one's attitude; turning over a new leaf; getting a fresh start
+心づもり;心積もり;心積り	こころづもり		0	0	anticipation; expectation; plan; preparation
+心頼み	こころだのみ		0	0	reliance; dependence
+心頭	しんとう		1	0	heart; mind
+心臓外科	しんぞうげか		0	0	heart surgery
+心臓弁膜症	しんぞうべんまくしょう		0	0	valvular heart disease; heart valve disease
+心臓肥大	しんぞうひだい		0	0	enlargement of the heart
+心臓病	しんぞうびょう		5	0	heart trouble; heart disease
+心臓麻痺;心臓まひ	しんぞうまひ		0	0	cardioplegia; heart attack
+心臓移植	しんぞういしょく		0	0	heart transplant
+心願	しんがん		0	0	prayer; heartfelt wish
+心嚢	しんのう		0	0	pericardium
+芯地;心地	しんじ		0	0	padding; lining; foundation
+桃色遊戯	ももいろゆうぎ		0	0	sex play
+桃割れ	ももわれ		0	0	hairstyle of Meiji and Taisho era, featuring a bun resembling a halved peach
+桃源	とうげん		0	0	earthly paradise; Shangri-la
+ちぎれ雲;千切れ雲	ちぎれぐも		0	0	scattered clouds
+千六本;繊六本	せんろっぽん;せろっぽう=千六本		0	0	julienne (esp. of daikon); long, thin strips
+千分比	せんぶんひ		0	0	rate per thousand
+千手観音;千手觀音	せんじゅかんのん		0	0	thousand-armed Avalokiteshvara; thousand-armed Kannon
+千日手	せんにちて		0	0	repetition of position (in chess, shogi, etc.); repetition draw
+千日草	せんにちそう		0	0	globe amaranth
+千日紅	せんにちこう		0	0	globe amaranth
+千生り;千成り;千生	せんなり		1	0	great collection (of things); cluster; bunch|bottle gourd
+千成瓢箪;千成り瓢箪;千生り瓢箪;千生瓢箪	せんなりびょうたん		0	0	bottle gourd|ensign bearing a cluster of gourds (used by Toyotomi Hideyoshi)
+千社札	せんじゃふだ		0	0	slips of paper posted on shrine pillars by pilgrims
+千枚張り	せんまいばり		0	0	multilayered; cheeky
+千振	せんぶり;センブリ		0	1	Japanese green gentian (Swertia japonica)|alderfly (esp. species Sialis japonica); alder fly
+千家	せんけ		0	0	Senke school of tea ceremony
+千島列島	ちしまれっとう		4	0	Kurile Islands
+千鳥格子	ちどりごうし		0	0	hound's-tooth check
+千鳥掛け;千鳥がけ	ちどりがけ		0	0	cross-stitch
+千紫万紅	せんしばんこう		0	0	multitude of colors; multitude of colours
+千歳飴	ちとせあめ		0	0	red and white candy stick sold at children's festivals
+囃子方;噺子方	はやしかた		0	0	(noh) musician; orchestra leader
+杯事;盃事	さかずきごと		0	0	pledge made over sake cups; exchange of nuptial cups
+杯洗;盃洗	はいせん		0	0	small vessel or bowl in which sake cups are rinsed
+濃化	のうか		0	0	thicken; concentrate
+濃度計	のうどけい		0	0	densitometer
+燃え残り	もえのこり		0	0	embers
+燃えさし;燃え差し;燃え止し	もえさし		0	0	ember; brand; stub (of used candle, match etc.)
+燃料棒	ねんりょうぼう		0	0	(nuclear reactor's) fuel rod
+燃え滓;燃えかす	もえかす		0	0	cinders
+燃え種	もえぐさ		0	0	kindling
+竈神;竃神	かまどがみ		0	0	tutelary deities of the hearth
+揃いも揃って	そろいもそろって		0	0	each and every one of them; every last one of them; all a bunch of
+心ゆく;心行く	こころゆく	5	0	0	to be completely satisfied; to be completely contented
+心ある;心有る	こころある		0	0	thoughtful; considerate; sensible
+心置きなく;心おきなく;心置き無く	こころおきなく		0	0	freely; frankly; without reserve
+燃え盛る;燃えさかる	もえさかる	5	0	0	to blaze; to burn brightly
+心から	こころから;しんから		5	0	from the bottom of one's heart; heartily; sincerely
+廃り	すたり		0	0	waste; wastage; waster
+胃腸病学	いちょうびょうがく		0	0	gastroenterology
+胃カタル	いカタル		0	0	gastric catarrh
+心を奪われる	こころをうばわれる	1	0	0	to be captivated by ...; to be fascinated with ...
+弦歌;絃歌	げんか		0	0	singing and (string) music
+元気づく;元気付く	げんきづく	5	0	0	to get encouraged; to become heightened in spirits; to recover one's strength
+元気を付ける	げんきをつける	1	0	0	to encourage; to give courage to
+元禄袖	げんろくそで		0	0	short and round sleeves of a kimono
+濃いスープ	こいスープ		0	0	thick soup
+晃曜	こうよう		0	0	dazzling brightness
+晃朗	こうろう		0	0	bright and brilliant
+心当たりがある;心当たりが有る	こころあたりがある	5	0	0	to have an idea; to have a clue
+心が清まる	こころがきよまる	5	0	0	to feel purified
+心が和む	こころがなごむ	5	0	0	to feel relaxed
+心が乱れる	こころがみだれる	1	0	0	to lose one's composure
+心にかかる;心に掛かる	こころにかかる	5	0	0	to weigh on one's mind; to trouble one
+心に秘める	こころにひめる	1	0	0	to keep to oneself; to keep secret
+心の内;心のうち;心の中	こころのうち		0	0	one's heart; one's feelings; one's inner thoughts; one's mind
+心の奥	こころのおく		0	0	inner heart
+心の奥底	こころのおくそこ		0	0	innermost depths of one's heart
+心の広い	こころのひろい		0	0	generous; broad-minded; big-hearted
+心を痛める	こころをいためる	1	0	0	to be grieved at heart; to be troubled; to be worried; to trouble oneself (about something)
+心を動かされる	こころをうごかされる	1	0	0	to be moved by; to be touched by
+心を動かす	こころをうごかす	5	0	0	to impress; to move one's heart; to touch (a person's heart)
+心を打つ	こころをうつ	5	0	0	to touch (a person's) heart; to impress (a person)
+心を配る	こころをくばる	5	0	0	to give attention
+心を疲らす	こころをつからす	5	0	0	to fatigue one's mind
+心を向ける	こころをむける	1	0	0	to turn one's thoughts to; to pay attention to; to give heed to
+心を寄せる	こころをよせる	1	0	0	to take to; to let one's heart go out to
+心を煩わす	こころをわずらわす	5	0	0	to worry oneself over
+心が疲れる	しんがつかれる	1	0	0	to be mentally fatigued; to tired to the bone
+心無し研削;心なし研削	しんなしけんさく		0	0	centerless grinding; centreless grinding
+心抜き器	しんぬきき		0	0	corer
+心配を掛ける;心配をかける	しんぱいをかける	1	0	0	to cause someone to worry
+心を入れる	こころをいれる	1	0	0	to put one's heart into; to devote oneself to
+廃れた	すたれた		0	0	out of date; disused; obsolete
+千九百年代	せんきゅうひゃくねんだい		4	0	the 1900s
+千尋の谷;千仭の谷	せんじんのたに		0	0	bottomless ravine; abyss
+千年紀;千年期	せんねんき		0	0	millennium
+千枚漬け;千枚漬	せんまいずけ		0	0	pickled sliced radishes
+揃い踏み;そろい踏み	そろいぶみ		0	0	ritual stamping in the ring|lineup; appearance together
+揃って	そろって		0	0	all together; in a body; en masse; all alike
+揃わない	そろわない	i	0	0	unequal; uneven; incomplete; odd
+賃金の差	ちんぎんのさ		0	0	wage difference
+燃焼炉	ねんしょうろ		0	0	combustion furnace
+濃グレー	のうグレー		0	0	dark gray; dark grey
+廃藩	はいはん		0	0	abolition of the han system
+廃ガス	はいガス		0	0	waste gas
+元が掛かる	もとがかかる	5	0	0	to be expensive; to cost much
+元首相	もとしゅしょう		0	0	former prime minister; former premier; former chancellor
+元の通り;もとの通り	もとのとおり		0	0	as it was before
+元は	もとは		0	0	originally
+本を正す;元を正す;本を糺す;元を糺す;本をただす;元をただす	もとをただす	5	0	0	to go to the bottom of an affair; to inquire into the origin
+桃園	ももぞの		0	0	peach orchard
+心的表示	しんてきひょうじ		0	0	mental representation
+心理主義	しんりしゅぎ		0	0	psychologism
+竃;竈	かまど;へっつい;カマド		0	1	kamado; traditional Japanese wood or charcoal-fueled cook stove
+心が込められた	こころがこめられた		0	0	wholehearted
+心臓発作	しんぞうほっさ		0	0	heart attack|to have a heart attack
+心拍数	しんぱくすう		1	0	one's heart rate; pulse rate
+心理作戦	しんりさくせん		0	0	psychological tactics
+心理状態	しんりじょうたい		0	0	state of mind; (one's) mental state
+心理療法	しんりりょうほう		0	0	psychotherapy
+賃借人	ちんしゃくにん		0	0	hirer; lessee; leaseholder
+鴇;朱鷺;桃花鳥	とき;しゅろ=朱鷺;つき=鴇;トキ		0	1	Japanese crested ibis (Nipponia nippon); crested ibis
+燃料費	ねんりょうひ		0	0	fuel expenses; cost of fuel
+元入金	もといれきん		0	0	capital
+胃拡張	いかくちょう		0	0	gastric dilation; dilation of stomach
+心皮	しんぴ		0	0	carpel
+廃油	はいゆ		1	0	waste oil
+胃の腑	いのふ		0	0	stomach
+胃アトニー	いアトニー		0	0	gastric atony
+胃カメラ	いカメラ		1	0	endoscope; gastrocamera
+胃ポリープ	いポリープ		0	0	gastric polyp
+胃水管系	いすいかんけい		0	0	gastrovascular system
+胃石	いせき		0	0	gastrolith
+胃穿孔	いせんこう		0	0	gastric perforation; perforation of the stomach
+胃腺	いせん		0	0	gastric gland
+胃腸神経症	いちょうしんけいしょう		0	0	gastrointestinal neurosis
+元に戻す;もとに戻す;元にもどす	もとにもどす	5	0	0	to go back to the start; to reset; to restore; to return to the point (of a discussion)
+心に描く	こころにえがく	5	0	0	to imagine; to envisage
+心気症	しんきしょう		0	0	hypochondria
+心筋症	しんきんしょう		0	0	cardiomyopathy
+心血管疾患	しんけっかんしっかん		0	0	cardiovascular disease
+心臓マッサージ	しんぞうマッサージ		0	0	cardiac massage; heart massage
+心臓移植手術	しんぞういしょくしゅじゅつ		0	0	heart transplant operation
+心肺蘇生法	しんぱいそせいほう		0	0	cardiopulmonary resuscitation; CPR
+賃金交渉	ちんぎんこうしょう		0	0	salary negotiation
+賃金凍結	ちんぎんとうけつ		0	0	wage freeze
+燃費基準	ねんぴきじゅん		0	0	fuel economy standards
+燃料電池	ねんりょうでんち		0	0	fuel cell
+勃起障害	ぼっきしょうがい		0	0	erectile dysfunction; ED
+韃靼	だったん		0	0	Tartary (various tribes that historically inhabited the area north of China)
+心ならずも	こころならずも		0	0	unwillingly; reluctantly; against one's will
+賃料	ちんりょう		0	0	rent; rental
+賃貸料	ちんたいりょう		0	0	rent; rental
+賃貸料金	ちんたいりょうきん		0	0	rent; rental
+絃	げん		0	0	string (of a shamisen, etc.)|stringed instrument
+廃刀令	はいとうれい		0	0	sword prohibition
+燃え出す	もえだす	5	0	0	to catch fire
+胃管	いかん		0	0	stomach tube; nasogastric tube
+杯;盃	はい		0	0	sake cup; cup for alcoholic beverages|counter for cupfuls, bowlfuls, spoonfuls, etc.|counter for boats|counter for octopuses and squid|cup (in sports); championship
+ゾロ目;ぞろ目;揃目	ゾロめ=ゾロ目;ぞろめ=ぞろ目,揃目		0	0	matching dice; doublets|bet on two horses in the same bracket|repdigit; monodigit
+濃煙	のうえん		0	0	thick smoke
+心技体	しんぎたい		0	0	three qualities of a martial artist or athlete: heart, technique, strength
+心配でならない	しんぱいでならない	i	0	0	can't help worrying; besides myself with worry
+心を込める;心をこめる;心を籠める	こころをこめる	1	0	0	to do wholeheartedly; to put one's heart into something
+心猿意馬	しんえんいば		0	0	(being unable to control) one's worldly desires and passions
+心願成就	しんがんじょうじゅ		0	0	earnest prayers being answered; realization of one's earnest wishes
+千古不易	せんこふえき		0	0	eternally unchanging
+千古不滅	せんこふめつ		0	0	everlasting; unchangeable; immortal
+千枚田	せんまいた		0	0	type of rice terrace; upland
+うら悲しい;心悲しい	うらがなしい	i	0	0	sad; mournful; melancholy; sorrowful
+うら寂しい;心寂しい;心淋しい;心さびしい;心さみしい;うら淋しい	うらさびしい=うら寂しい,心寂しい,心淋しい,心さびしい,うら淋しい;うらさみしい=うら寂しい,心寂しい,心淋しい,心さみしい,うら淋しい	i	0	0	lonesome; lonely; forlorn
+うら恥ずかしい;心恥かしい	うらはずかしい	i	0	0	inwardly embarrassed; inwardly ashamed; a bit shy
+心を砕く	こころをくだく	5	0	0	to take great pains; to make every effort; to rack one's brains|to be concerned; to worry
+酷がある;濃がある	こくがある;コクがある	5	0	1	to be full-bodied (e.g. wine, sake); to be rich; to be robust (in flavor); to be full-flavored
+酷のある;濃のある	こくのある;コクのある		0	1	full-bodied (e.g. wine, sake); rich; robust (flavor); full-flavored
+心身一如;身心一如	しんしんいちにょ;しんじんいちにょ		0	0	body and mind as one; mind-body unity
+千山万水	せんざんばんすい;せんさんばんすい		0	0	many mountains and rivers; a great distance to travel
+千慮一失	せんりょいっしつ;せんりょのいっしつ		0	0	mere slip by someone who is usually very careful; simple mistake by a wise person; point overlooked by a cautious person
+千慮一得	せんりょいっとく;せんりょのいっとく		0	0	Even a fool may sometimes come up with a good idea
+元気いっぱい;元気一杯	げんきいっぱい		0	0	brimming with health (vigor, vigour); full of vitality; full of health
+元気旺盛	げんきおうせい		0	0	brimming with vitality; full of vigor; full of life
+元気はつらつ;元気溌剌	げんきはつらつ		0	0	full of energy; full of liveliness; full of pep
+心外千万	しんがいせんばん		0	0	being totally upset (by); being completely nonplussed (by); being mortified (at); feeling aggrieved (at)
+心象風景	しんしょうふうけい		0	0	imagined landscape; scenery in one's mind's eye
+心身爽快	しんしんそうかい		0	0	feeling refreshed in mind and body
+心配無用	しんぱいむよう		0	0	don't worry about it; there is nothing to fear; there is no need for anxiety; everything is under control
+千古万古	せんこばんこ		0	0	remote antiquity; ancient times; the remote past
+千古不磨	せんこふま		0	0	permanence; immortality; eternity
+千種万様	せんしゅばんよう		0	0	an infinite variety; multifarious; being extremely varied and wide-ranging
+千態万状	せんたいばんじょう		0	0	an endless variety of forms; multifariousness
+千人千色	せんにんせんしょく		0	0	So many people, so many minds; Everyone has his own ideas and tastes; It takes all sorts to make a world; To each his (her) own
+千年一日	せんねんいちじつ		0	0	without intermission for many years; with constancy of purpose for many years; in the same old rut for years on end
+千里同風	せんりどうふう		0	0	a country being in a state of universal peace; the world being peaceful and uneventful
+千代万代	ちよよろずよ		0	0	for ever and ever; (through) eternity; countless ages; till the end of time
+桃紅柳緑	とうこうりゅうりょく		0	0	beautiful scenery of spring
+廃合整理	はいごうせいり		0	0	reorganization; restructuring
+桃色鸚哥	ももいろいんこ;モモイロインコ		0	0	galah (Eolophus roseicapillus); rose-breasted cockatoo
+心の交流	こころのこうりゅう		0	0	spiritual exchange; reciprocal flow of feeling
+促音便	そくおんびん		0	0	nasal sound change (generation of geminate consonant, primarily a geminate 't' from vowel stems ending in 'i')
+元気出して	げんきだして		0	0	keep up your strength; chin up!
+元気出せよ	げんきだせよ		0	0	lighten up!; cheer up!
+元職	げんしょく		0	0	former job; former position
+心無し;心なし	こころなし		0	0	lacking in prudence; lacking in judgement
+心なし;心成し;心做し	こころなし		0	0	somehow; somewhat; seemingly
+濃藍色	のうらんしょく		0	0	dark indigo
+濃	のう;こ		0	0	dark (color)|concentrated; thick
+廃する;廢する	はいする	s	0	0	to abolish; to abandon; to repeal; to discontinue|to dethrone; to depose
+心の優しい	こころのやさしい	i	0	0	kind; kind-hearted
+心膜	しんまく		0	0	pericardium; pericardial sac
+心膜炎	しんまくえん		0	0	pericarditis
+心の友	こころのとも		0	0	one's bosom friend; kindred-spirit
+元も子もない;本も子もない	もともこもない		0	0	losing everything; coming to nothing; having lost the interest and the principal
+心拍計	しんぱくけい		0	0	heart rate monitor; cardiometer watch
+元い	もとい		0	1	as you were; return to your original position!|er, rather
+濃いめ;濃い目	こいめ		0	0	strongish; somewhat strong
+心の狭い	こころのせまい	i	0	0	narrow-minded; shallow
+元慶	がんぎょう;げんけい		0	0	Gangyō era (877.4.16-885.2.21); Genkei era
+元永	げんえい		0	0	Gen'ei era (1118.4.3-1120.4.10)
+元暦	げんりゃく		0	0	Genryaku era (1184.4.16-1185.8.14)
+元久	げんきゅう		0	0	Genkyū era (1204.2.20-1206.4.27)
+元仁	げんにん		0	0	Gennin era (1224.11.20-1225.4.20)
+元応	げんおう		0	0	Gen'ō era (1319.4.28-1321.2.23)
+元亨	げんこう		0	0	Genkō era (1321.2.23-1324.12.9)
+元徳	げんとく		0	0	Gentoku era (1329.8.29-1331.8.9)
+元弘	げんこう		0	0	Genkō era (1331.8.9-1334.1.29)
+元中	げんちゅう		0	0	Genchū era (of the Southern Court) (1384.4.28-1392.10.5)
+元亀	げんき		0	0	Genki era (1570.4.23-1573.7.28)
+元和	げんな;げんわ		0	0	Genna era (1615.7.13-1624.2.30); Genwa era
+元文	げんぶん		0	0	Genbun era (1736.4.28-1741.2.27)
+元治	げんじ		0	0	Genji era (1864.2.20-1865.4.7)
+心身一体	しんしんいったい		0	0	(medical) holism
+心身障害児	しんしんしょうがいじ		0	0	disabled child; physically handicapped child
+心身障害者;心身障がい者	しんしんしょうがいしゃ		0	0	person with a physical or mental disability; disabled person
+廃品回収業	はいひんかいしゅうぎょう		0	0	waste management (garbage collection) industry
+廃品回収業者	はいひんかいしゅうぎょうしゃ		0	0	garbage man; garbage collector
+心柱;真柱	しんばしら		0	0	central pillar of a pagoda; shinbashira|leader of the Tenri religion
+心がこもる;心が籠もる	こころがこもる	5	0	0	to be thoughtful (of a gift, etc.); to be from the heart; to be made with loving care
+心に留める;心にとめる;心にとどめる	こころにとめる=心に留める,心にとめる;こころにとどめる=心に留める,心にとどめる	1	0	0	to bear in mind; to keep remembering; to note
+心当たりがない;心当たりが無い	こころあたりがない		0	0	having no idea; having no clue
+勃つ	たつ	5	0	0	to have an erection; to become erect
+元気を出す;元気をだす	げんきをだす	5	0	0	to cheer up
+心打たれる	こころうたれる	1	0	0	to be (deeply) touched by; to be struck by
+埃っぽい	ほこりっぽい;ホコリっぽい	i	0	0	dusty
+廃部	はいぶ		0	0	club disbandment
+廃駅	はいえき		0	0	abandoned station; closed station
+廃村	はいそん		0	0	ghost town; deserted village; village without inhabitants
+元カノ;元かの	もとカノ=元カノ;もとかの=元かの		0	0	former girlfriend; ex-girlfriend
+元彼;元カレ	もとかれ=元彼;もとカレ=元カレ		0	0	former boyfriend; ex-boyfriend
+胃洗浄器	いせんじょうき		0	0	stomach pump
+千載不磨	せんざいふま		0	0	still remaining after a thousand years; immortal
+千緒万端	せんしょばんたん		0	0	all sorts of things; all manner of affairs
+心身創痍	しんしんそうい		0	0	being wounded in mind and body
+心情的	しんじょうてき		0	0	sentimental; on an emotional level; in one's heart
+心情論	しんじょうろん		0	0	emotionalism; sentimentality
+心情吐露	しんじょうとろ		0	0	expression of one's feelings; pouring out one's heart
+心室細動	しんしつさいどう		0	0	ventricular fibrillation
+櫃まぶし	ひつまぶし		0	1	chopped kabayaki eel on rice; eel fillets cooked over charcoal with soy flavoured sauce, cut in small pieces and served on rice
+心内膜炎	しんないまくえん		0	0	endocarditis
+心にも無い;心にもない	こころにもない		0	0	(something) one does not really mean; insincere
+心を鬼にする	こころをおににする	s	0	0	to harden one's heart
+心疾患	しんしっかん		0	0	heart disease
+促迫	そくはく		0	0	growing urgent; becoming distressful
+胃腸炭疽	いちょうたんそ		0	0	gastrointestinal anthrax
+胃ろう;胃瘻	いろう		0	0	gastric fistula; gastrosomy; gastrosoma
+燃え尽き症候群	もえつきしょうこうぐん		0	0	burnout syndrome
+元型	げんけい		0	0	archetype
+千乃正法	ちのしょうほう		0	0	Chino Shōhō (Japanese religious group founded by Chino Yūko)
+元	げん		0	0	unknown (e.g. in an equation)|element (of a set)|yuan (monetary unit of China)|New Taiwan dollar|Yuan dynasty (China, 1271-1368); Yüan dynasty; Mongol dynasty
+心霊写真	しんれいしゃしん		0	0	spirit photography; ghost photography
+濃茶	こいちゃ		0	0	koicha; exceptionally dark, opaque matcha
+剃毛	ていもう		0	0	shaving
+ちぎり絵;千切り絵	ちぎりえ		0	0	chigiri-e; collage of pieces of colored paper
+千寿蘭	せんじゅらん		0	0	variegated Spanish violet; Yucca Aloifolia
+元姓	げんせい		0	0	former surname; original surname
+心ここにあらず;心焉に在らず	こころここにあらず		0	0	there in body, but not in spirit; distracted; in one ear and out the other
+鏃;矢尻;矢じり	やじり		0	0	arrowhead
+心理検査	しんりけんさ		0	0	psychological examination; mental test
+桃栗三年柿八年	ももくりさんねんかきはちねん		0	0	it often takes time for one's actions to bear fruit; planted peach and chestnut seeds take three years (to bear fruit), persimmons take eight
+元の鞘に収まる;元の鞘に納まる;元のさやに収まる;元のさやに納まる;もとの鞘に収まる;もとのさやに収まる;もとの鞘に納まる;もとのさやに納まる	もとのさやにおさまる	5	0	0	to bury the hatchet; to make up; to be reconciled; to be reunited (e.g. couple)
+蕃茘枝	ばんれいし		0	1	sweetsop (Annona squamosa)
+心が広い	こころがひろい	i	0	0	generous; broad-minded; big-hearted
+揃え箸	そろえばし		0	0	aligning one's chopsticks by tapping them on the table, a dish, etc. (a breach of etiquette)
+千葉	ちば		3	0	Chiba (city, prefecture)
+元素記号	げんそきごう		0	0	chemical symbol (i.e. H for hydrogen, O for oxygen, etc.)
+濃縮ウラン	のうしゅくウラン		0	0	enriched uranium
+闃然	げきぜん		0	0	quiet and still; without sign of life
+心を奪う	こころをうばう	5	0	0	to be thoroughly attracted by; to be completely fascinated by
+千金の裘は一狐の腋に非ず	せんきんのきゅうはいっこのえきにあらず		0	0	to rule a country requires many great men; an expensive fur coat will not be made with a single fox
+胃宿	えきえぼし		0	0	Chinese "stomach" constellation (one of the 28 mansions)
+心が弾む	こころがはずむ	5	0	0	to be excited; to be elated
+闃寂	げきせき;げきじゃく		0	0	silent and still; desolate
+濃縮還元	のうしゅくかんげん		0	0	(of juice, etc.) "from concentrate"
+元夫	もとおっと		0	0	ex-husband; former husband
+元妻	もとつま		0	0	ex-wife; former wife
+心の傷	こころのきず		0	0	emotional scars; mental trauma
+心より	こころより		0	0	heartfelt
+心理言語学	しんりげんごがく		0	0	psycholinguistics
+燃素	ねんそ		0	0	phlogiston
+心的外傷	しんてきがいしょう		0	0	psychic trauma; psychological trauma
+廃却	はいきゃく		0	0	disposal; throwing away; scrapping (something)
+賃料減額	ちんりょうげんがく		0	0	rent reduction
+元へ	もとへ		0	1	as you were; return to your original position!|er, rather
+元;旧;故	もと		0	0	former; ex-; past; one-time|earlier times; the past; previous state|formerly; previously; originally; before
+心身二元論	しんしんにげんろん		0	0	mind-body dualism
+蕃別	ばんべつ		0	0	clans supposedly descended from foreign lineage (i.e. Chinese or Korean)
+元ヤン;元やん	もとヤン=元ヤン;もとやん=元やん		0	0	reformed delinquent; former delinquent youth
+元ヤンキー	もとヤンキー		0	0	reformed delinquent; former delinquent youth
+心的外傷後ストレス障害	しんてきがいしょうごストレスしょうがい		0	0	post-traumatic stress disorder; PTSD
+燃料電池車	ねんりょうでんちしゃ		0	0	fuel-cell car; fuel-cell vehicle
+心当たりのない	こころあたりのない	i	0	0	completely unknown; unexpected; having no clue about
+柃	ひさかき;ひさぎ;いちさかき;ヒサカキ		0	1	Eurya japonica (species of evergreen related to sakaki)
+中子星;心宿	なかごぼし		0	0	Chinese "Heart" constellation (one of the 28 mansions)
+櫃	ひつ		0	1	chest; coffer|rice tub; lidded round, wooden container for cooked rice
+心血管	しんけっかん		0	0	cardiovascular
+心血管系	しんけっかんけい		0	0	cardiovascular system
+心胆を寒からしめる	しんたんをさむからしめる	1	0	0	to make a person's blood run cold
+根笹;千里竹	ねざさ		0	0	dwarf bamboo (varieties that thrive in western Japan)
+燃料切れ	ねんりょうぎれ		0	0	out of fuel
+千本槍	せんぼんやり;センボンヤリ		0	1	Leibnitz daisy (Leibnitzia anandria)
+心の準備	こころのじゅんび		0	0	mental preparedness; being braced for; being steeled for
+心の支え	こころのささえ		0	0	moral support; emotional support; spiritual support
+廃棄処分	はいきしょぶん		0	0	disposal; scrapping; replacement; putting on the shelf
+ｃｃ	シーシー		0	0	cc (email); carbon copy|cubic centimeter; cubic centimetre; milliliter; millilitre
+廃棄セル	はいきセル		0	0	discarded cell
+廃棄プライオリティ	はいきプライオリティ		0	0	discard priority; loss priority
+廃止事項	はいしじこう		0	0	deleted feature
+廃止予定	はいしよてい		0	0	obsolescent
+廃止予定事項	はいしよていじこう		0	0	obsolescent feature
+心肺停止	しんぱいていし		0	0	cardiopulmonary arrest|showing no vital signs
+心理音響	しんりおんきょう		0	0	psychoacoustic
+元社長	もとしゃちょう		0	0	former president of a company
+心して	こころして		0	0	carefully; with caution
+心を通わせる	こころをかよわせる	1	0	0	to establish an emotional bond with; to reach out to; to relate to
+心臓病学	しんぞうびょうがく		0	0	cardiology
+心を許す	こころをゆるす	5	0	0	to trust; to relax one's guard (around)
+心惹かれる;心引かれる;心魅かれる	こころひかれる	1	0	0	to feel attracted by; to be fascinated by
+賃貸アパート	ちんたいアパート		0	0	apartment for rent
+心ゆくばかり	こころゆくばかり		0	0	to one's heart's content
+元交際相手	もとこうさいあいて		0	0	former boyfriend; former girlfriend
+心す	こころす	5	0	0	to take care; to mind; to be attentive
+廃す	はいす	5	0	0	to abolish; to abandon; to repeal; to discontinue|to dethrone; to depose
+心焉に在らざれば視れども見えず	こころここにあらざればみれどもみえず		0	0	the eye is blind if the mind is absent
+千丈の堤も蟻の一穴より崩れる	せんじょうのつつみもありのいっけつよりくずれる		0	0	a small leak will sink a great ship
+千里も一里	せんりもいちり		0	0	a journey of a thousand miles feels like only one mile (when going to see the one you love)
+桃李もの言わざれども下自ら蹊を成す;桃李物言わざれども下自ら蹊を成す;桃李物言わざれども下自ずから蹊を成す	とうりものいわざれどもしたおのずからみちをなす		0	0	a man of virtue will naturally attract admirers; good wine speaks for itself
+σ電子	シグマでんし		0	0	sigma electron
+胃酸欠乏症	いさんけつぼうしょう		0	0	gastric achlorhydria
+元朝	げんちょう		0	0	Yuan dynasty (China, 1271-1368); Yüan dynasty; Mongol dynasty
+濃口醤油;濃い口醤油;濃口しょうゆ;濃い口しょうゆ	こいくちしょうゆ		0	0	dark soy sauce; regular soy sauce
+濃桃	のうとう		0	0	deep pink
+千夜一夜物語	せんやいちやものがたり		0	0	One Thousand and One Nights (collection of Arabic stories)
+そり上げる;剃り上げる	そりあげる	1	0	0	to shave off
+心の哲学	こころのてつがく		0	0	philosophy of mind
+心情倫理	しんじょうりんり		0	0	ethics of conviction
+心身医学	しんしんいがく		0	0	psychosomatic medicine
+賃率	ちんりつ		0	0	labour rate; pay rate; wage rate; income rate
+駃騠	けってい;ケッテイ		0	1	hinny
+心耳	しんじ;しんに		0	0	listening attentively|auricle (of the atrium)
+千鳥草	ちどりそう;チドリソウ		0	1	fragrant orchid (Gymnadenia conopsea)|rocket larkspur (Consolida ajacis)
+竈;竈突;竃突;竃	くど		0	0	smokehole on hearth|hearth; (kitchen) furnace
+心に染む	こころにそむ	5	0	0	to be pleased with; to suit
+心にかなう;心に適う;心に叶う	こころにかなう	5	0	0	to be pleased with; to be to one's liking
+勃起不全	ぼっきふぜん		0	0	erectile dysfunction
+はやし立てる;囃し立てる;囃したてる	はやしたてる	1	0	0	to cheer|to jeer; to mock
+桃尻	ももじり		0	0	somebody who is bad at horse-riding|a fidgety, restless person
+元ネタ;元ねた	もとネタ=元ネタ;もとねた=元ねた		0	0	original (that was parodied or acted as an inspiration for something else, etc.); source
+蕃茄	ばんか		0	0	tomato (Solanum lycopersicum)
+排熱口;廃熱口	はいねつぐち		0	0	heat vent; exhaust vent
+廃ビル	はいビル		0	0	abandoned building; derelict building
+心療内科	しんりょうないか		0	0	psychosomatic medicine
+廃作	はいさく		0	0	termination of cultivation (usu. tobacco)
+元気印	げんきじるし		0	0	mark of liveliness; sign of activity
+心弱い	こころよわい	i	0	0	tenderhearted; faint of heart
+心が躍る;心がおどる	こころがおどる	5	0	0	to be thrilled; to be excited
+濃集	のうしゅう		0	0	concentration (of minerals)
+廃宅	はいたく		0	0	deserted and ruined house
+濃藍	こあい		0	0	deep indigo
+心が通じる	こころがつうじる	1	0	0	to relate to; to have one's feelings understood
+心を入れ替える	こころをいれかえる	1	0	0	to turn over a new leaf; to mend one's ways; to reform
+心付く;心づく	こころづく	5	0	0	to perceive; to notice
+千里の行も足下に始まる	せんりのこうもそっかにはじまる		0	0	a journey of a thousand miles begins with a single step
+千里の道も一歩から	せんりのみちもいっぽから		0	0	a journey of a thousand miles begins with a single step
+千草色	ちぐさいろ		0	0	light greenish-blue
+千重	ちえ		0	0	many layers; many piles
+心に刻む	こころにきざむ	5	0	0	to etch into one's mind; to remember well
+燃燈仏	ねんとうぶつ		0	0	Dīpankara Buddha; Dipankara (the lamp bearer)
+心臓弁	しんぞうべん		0	0	heart valve; cardiac valve
+Ｃ;ｃ	シー		0	0	C; c|Celsius|cyan
+燃料噴射	ねんりょうふんしゃ		0	0	fuel injection
+心を用いる;こころを用いる	こころをもちいる	1	0	0	to be attentive to; to pay attention to
+濃染月;木染月	こぞめづき		0	0	eighth lunar month
+心が引かれる;心がひかれる	こころがひかれる	1	0	0	to be drawn to; to feel the call of ...; to have one's heart-strings pulled
+心休め	こころやすめ		0	0	consolation
+廃版	はいばん		0	0	discontinued edition (model, product, etc.)
+千枚	せんまい;センマイ		0	0	1000 sheets (of paper); many pages|book tripe; bible tripe; leaf tripe; beef omasum
+心のぶつかり合い	こころのぶつかりあい		0	0	clash of minds (between friends); discord; emotional conflict
+心臓死	しんぞうし		0	0	cardiac death
+心臓形	しんぞうけい		0	0	cardioid|cordate; heart-shaped
+心臓神経症	しんぞうしんけいしょう		0	0	cardiac neurosis
+元を辿る;元をたどる	もとをたどる	5	0	0	to trace back to (the origins of something)
+心配ご無用;心配御無用	しんぱいごむよう		0	0	don't worry about it; there is nothing to fear; there is no need for anxiety; everything is under control
+堰塞;偃塞	えんそく		0	0	damming (e.g. a pond)
+燃料集合体	ねんりょうしゅうごうたい		0	0	fuel assembly (nuclear reactor)
+廃炉	はいろ		0	0	decommissioning (of a nuclear reactor, furnace, incinerator etc.); decommissioned nuclear reactor (or furnace, incinerator, etc.)
+燃料不足	ねんりょうぶそく		0	0	fuel shortage
+賃金カット	ちんぎんカット		0	0	wage cut
+廃用症候群	はいようしょうこうぐん		0	0	disuse syndrome
+廃棄物処理	はいきぶつしょり		0	0	waste disposal; waste treatment
+廃棄物処理施設	はいきぶつしょりしせつ		0	0	waste treatment facility; WTF; waste disposal and treatment facility
+千本鳥居	せんぼんどりい		0	0	many torii; torii corridor
+濃餅汁;能平汁	のっぺいじる		0	0	soup with fried tofu, shiitake mushrooms, carrots, sweet potatoes and daikon flavored with salt or soy sauce and thickened with potato starch
+能平;濃餅	のっぺい;のっぺ		0	0	soup with fried tofu, shiitake mushrooms, carrots, sweet potatoes and daikon flavored with salt or soy sauce and thickened with potato starch
+燃料ペレット	ねんりょうペレット		0	0	fuel pellet (e.g. nuclear)
+剃り跡;そり跡	そりあと		0	0	stubble (after shaving)
+濃いヒゲ;濃いひげ;濃い髭	こいヒゲ=濃いヒゲ;こいひげ=濃いひげ,濃い髭		0	0	dense beard; thick beard
+心房細動	しんぼうさいどう		0	0	atrial fibrillation; auricular fibrillation
+千年鯛	せんねんだい;センネンダイ		0	1	emperor red snapper (Lutjanus sebae); bourgeois red snapper; bourgeois fish
+心理カウンセラー	しんりカウンセラー		0	0	psychology counselor; psychological counselor
+賃金率	ちんぎんりつ		0	0	wage rate; rate of pay
+心象	しんしょう		1	0	mental image; mental picture; image
+心念口称	しんねんくしょう		0	0	contemplating Buddha while chanting his name
+燃油サーチャージ	ねんゆサーチャージ		0	0	fuel surcharge
+燃油	ねんゆ		0	0	fuel oil; fuel
+賃貸住宅	ちんたいじゅうたく		0	0	rental house; rental housing; house to let
+心臓に毛が生えている;心臓にけがはえている	しんぞうにけがはえている	1	0	0	to be shameless; to have a lot of nerve; to have nerves of steel; to have hair on one's heart
+心臓に毛が生えた;心臓にけがはえた	しんぞうにけがはえた		0	0	brazen-faced; completely impudent
+心肺	しんぱい;しんはい		0	0	heart and lungs|cardiopulmonary|heart and lung machine
+千筋;千すじ	せんすじ		0	0	striped pattern (textiles, pottery)
+心地よげ;心地良げ;心地好げ	ここちよげ		0	0	looking like one is in a good mood
+促進率	そくしんりつ		0	0	acceleration ratio
+心臓専門医	しんぞうせんもんい		0	0	cardiologist; heart specialist
+廃娼	はいしょう		0	0	abolition of licensed prostitution
+心休まる	こころやすまる	5	0	0	to feel at ease; to feel relaxed
+心に残る	こころにのこる	5	0	0	to stay in one's heart; to be enduringly memorable; to be unforgettable
+心を決める	こころをきめる	1	0	0	to resolve to do; to make up one's mind to do; to set one's heart on; to have one's heart set on
+元気回復	げんきかいふく		0	0	recovering one's spirits; rejuvenation; refection
+千年王国説	せんねんおうこくせつ		0	0	millenarianism; millennialism; chiliasm
+千年説	せんねんせつ		0	0	millenarianism; millennialism; chiliasm
+退紅;荒染;桃花染	あらぞめ		0	0	light crimson (dye)
+千本占地	せんぼんしめじ;センボンシメジ		0	1	Lyophyllum fumosum (species of mushroom)
+心臓穿刺	しんぞうせんし		0	0	cardiocentesis
+心臓破り	しんぞうやぶり		0	0	heart-breaking (esp. in physical activity such as running)
+心臓破裂	しんぞうはれつ		0	0	myocardial rupture; cardiac rupture; heart rupture; cardiorrhexis
+胃食道逆流症	いしょくどうぎゃくりゅうしょう		0	0	gastroesophageal reflux disease
+胃腸吻合術	いちょうふんごうじゅつ		0	0	gastroenterostomy
+胃十二指腸潰瘍	いじゅうにしちょうかいよう		0	0	gastroduodenal ulcer
+胃切除術	いせつじょじゅつ		0	0	gastrectomy
+胃内視鏡	いないしきょう		0	0	gastrofiberscope
+仙台萩;千代萩;先代萩	せんだいはぎ;センダイハギ		0	1	Russian false yellow lupine (Thermopsis lupinoides)
+心なしか;心成しか;心做しか	こころなしか		0	0	somehow; somewhat; seemingly
+桃林	とうりん		0	0	peach grove; peach garden; peach orchard
+髪剃菜;毛蓮菜;剃刀菜	こうぞりな;コウゾリナ		0	1	hawkweed oxtongue (Picris hieracioides subsp. japonica)
+賃金奴隷	ちんぎんどれい		0	0	wage slave
+桃缶	ももかん		0	0	canned peaches
+燃料プール	ねんりょうプール		0	0	(spent) fuel pool; SFP; storage pool for spent nuclear fuel
+心霊スポット	しんれいスポット		0	0	location where spirits and ghosts allegedly often appear; haunted place
+元を取る;元をとる	もとをとる	5	0	0	to recover a cost; to recover an expense; to get a return on one's investment; to get one's money's worth
+廃水	はいすい		0	0	wastewater; waste water; liquid waste; black water
+竃馬;竈馬	かまどうま;カマドウマ		0	1	camel cricket (Diestrammena apicalis); camelback cricket; cave cricket; spider cricket
+心雑音	しんざつおん		0	0	heart murmur
+心清し	こころきよし		0	0	pure heart; heart free of evil
+千本格子	せんぼんごうし		0	0	lattice of evenly spaced vertical timber bars (used in facades, etc.)
+胃粘膜	いねんまく		0	0	gastric mucosa
+胃小窩	いしょうか		0	0	gastric pits
+心が狭い	こころがせまい	i	0	0	narrow-minded
+心優しい	こころやさしい	i	0	0	kind; tender-hearted; compassionate
+胃もたれ;胃靠れ	いもたれ		0	0	lying heavy on the stomach; being uneasily digested
+心理実験	しんりじっけん		0	0	psychological experiment
+千島鵜烏;千島鵜鴉	ちしまうがらす;チシマウガラス		0	1	red-faced cormorant (Phalacrocorax urile); red-faced shag; violet shag
+元本割れ	がんぽんわれ		0	0	falling below par (value); loss of principal
+心破裂	しんはれつ		0	0	myocardial rupture; cardiac rupture; heart rupture; cardiorrhexis
+心タンポナーデ	しんタンポナーデ		0	0	cardiac tamponade; pericardial tamponade
+心膜腔	しんまくこう		0	0	pericardial cavity; pericardial space; cavitas pericardiaca
+元気百倍	げんきひゃくばい		0	0	extremely healthy; lively; in good spirits
+廃寺	はいじ		0	0	ruined temple; abandoned temple; temple ruins|closing a temple
+心配要らない;心配いらない	しんぱいいらない		0	0	don't worry; there's no need to worry
+賃金の格差	ちんぎんのかくさ		0	0	wage differential
+心を引かれる	こころをひかれる	1	0	0	to be attracted (by); to take an interest (in)
+心のどこかで	こころのどこかで		0	0	deep down; special place in one's heart; in the back of one's mind
+偃武	えんぶ		0	0	armistice
+千里馬	チョンリマ		0	0	Chollima; winged horse of East Asian mythologies
+元素鉱物	げんそこうぶつ		0	0	native element mineral; native element
+濃紅銀鉱	のうこうぎんこう		0	0	pyrargyrite
+胃部	いぶ		0	0	gastric region
+元気が出る;元気がでる	げんきがでる	1	0	0	to feel uplifted; to be cheered up; to hearten; to be inspired
+心臓が止まる;心臓がとまる	しんぞうがとまる	5	0	0	to have one's heart stop beating|to be shocked; to be staggered
+心臓に悪い;心臓にわるい	しんぞうにわるい	i	0	0	causing concern; bad for the heart
+心血を注ぐ	しんけつをそそぐ	5	0	0	to put one's heart into; to completely devote oneself to
+埃蜱	ほこりだに;ホコリダニ		0	1	white mite (Tarsonemidae spp.); thread-footed mite
+千島風露	ちしまふうろ;チシマフウロ		0	1	woolly geranium (Geranium erianthum)
+元気づけ;元気付け	げんきづけ		0	0	pep-up; reassurance; pick-me-up; restorative
+心をつかむ;心を掴む	こころをつかむ	5	0	0	to win over; to win (someone's) heart and mind
+心喰い虫;心喰虫	しんくいむし;シンクイムシ		0	0	codling moth larva|any moth whose larvae feed on fruit
+元素周期表	げんそしゅうきひょう		0	0	periodic table of elements
+心のまま;心の儘	こころのまま		0	0	to one's heart's content; following one's heart's desires
+濃厚飼料	のうこうしりょう		0	0	concentrated feed; concentrated fodder
+心髄	しんずい		0	0	marrow; pith|centre; center; nucleus; hub|bottom of one's heart
+燃料庫	ねんりょうこ		0	0	fuel bunker; fuel store; oil bunker
+廃統合	はいとうごう		0	0	consolidation (esp. of a market); shakeout; rationalization
+千キャベツ	せんキャベツ		0	1	thinly shredded cabbage
+千切りキャベツ	せんぎりキャベツ		0	0	thinly shredded cabbage
+元にして	もとにして		0	1	based on; derived from; building on; beginning with
+心の色	こころのいろ		0	0	one's emotional state; one's mood|human interest; kindness; simple-heartedness
+廃置分合	はいちぶんごう		0	0	splitting or merging of municipalities
+廃置	はいち		0	0	abolishing and establishing
+心のたけ;心の丈	こころのたけ		0	0	one's mind; one's thoughts; one's heart
+元梱	もとこん;もとこうり		0	0	original packaging (e.g. box holding several cartons, each with individually packaged products)
+賃走	ちんそう		0	0	carrying a passenger
+濃音	のうおん		0	0	strongly pronounced consonant (esp. in Korean); tenseness
+元	ユアン		0	1	yuan (monetary unit of China)
+元宵	げんしょう		0	0	night of the 15th day of the first month in the lunar calendar
+元夕	げんせき		0	0	night of the 15th day of the first month in the lunar calendar
+元宵節	げんしょうせつ		0	0	lantern festival, held on the night of the 15th day of the first month in the lunar calendar
+桃李満門	とうりまんもん		0	0	gathering of excellent and capable people
+千鳥の木	ちどりのき;チドリノキ		0	1	hornbeam maple (Acer carpinifolium)
+蕃書調所	ばんしょしらべしょ		0	0	Institute for the Study of Western Books (Edo period); Institute for the Investigation of Foreign Books
+千島桔梗	ちしまぎきょう;チシマギキョウ		0	1	hairyflower bellflower (Campanula chamissonis)
+燃料デブリ	ねんりょうデブリ		0	0	fuel debris (esp. nuclear)
+千島黒海苔	ちしまくろのり;チシマクロノリ		0	1	Pyropia kurogii (species of red algae)
+心豊か	こころゆたか		0	0	spiritually rich; good for the soul
+賃金労働者	ちんぎんろうどうしゃ		0	0	wage laborer; wage earner; paid worker
+賃労働	ちんろうどう		0	0	wage labor
+賃金労働	ちんぎんろうどう		0	0	wage labor; wage earning
+千成瓜	せんなりうり;センナリウリ		0	0	chayote
+心ばえ;心延え	こころばえ		0	0	concern; sympathy; solicitude; consideration (for others)|nature; disposition; temperament
+心霊論者	しんれいろんしゃ		0	0	spiritualist
+心霊論	しんれいろん		0	0	spiritualism
+心を割って話す	こころをわってはなす	5	0	0	to have a heart to heart talk; to speak frankly
+心霊主義	しんれいしゅぎ		0	0	spiritism; spiritualism
+心の柱	しんのはしら		0	0	central pillar of a pagoda
+ちぎり取る;千切り取る;千切りとる	ちぎりとる	5	0	0	to tear off; to rip off
+元彼女	もとかのじょ		0	0	ex-girlfriend; former girlfriend
+心境の変化	しんきょうのへんか		0	0	change of heart; change of mind; change in mental state
+心拍出量	しんはくしゅつりょう		0	0	cardiac output
+濃色	のうしょく		0	0	deep color (colour)
+乃公出でずんば	だいこういでずんば		0	0	what will happen to everyone else if I am not the one who goes?
+心裡留保	しんりりゅうほ		0	0	mental reservation; making a false declaration of intent
+心の欲する所に従えども矩を踰えず	こころのほっするところにしたがえどものりをこえず		0	0	following the desires of one's own heart without transgressing what is right
+廃課金	はいかきん		0	0	spending unreasonably on in-game purchases
+心に掛ける	こころにかける	1	0	0	to take to heart; to keep in mind; to bear in mind
+心に任せる;心にまかせる	こころにまかせる	1	0	0	to do as one wishes; to suit one's convenience|to happen as one expects
+心臓弁膜	しんぞうべんまく		0	0	heart valve
+千島苺	ちしまいちご;チシマイチゴ		0	1	arctic raspberry (Rubus arcticus)
+元弘の乱	げんこうのらん		0	0	Genkō War (1331-1333); Genkō Incident
+元弘の変	げんこうのへん		0	0	Genkō Incident (1331-1333); Genkō War
+千早城の戦い	ちはやじょうのたたかい		0	0	Siege of Chihaya (Genkō War, 1333)
+濃緑	こみどり;のうりょく		0	0	dark green; deep green
+埃よけ;埃除け;ほこり除け;ホコリ除け	ほこりよけ=埃よけ,埃除け,ほこり除け;ホコリよけ=ホコリ除け		0	1	dust protection; dust cover
+心を癒す	こころをいやす	5	0	0	to soothe one's soul; to raise one's spirits
+燃料油	ねんりょうゆ		0	0	fuel oil
+燃料ガス	ねんりょうガス		0	0	fuel gas
+心が洗われる	こころがあらわれる	1	0	0	to feel refreshed; to feel soothed
+千言	せんげん		0	0	lots of words
+剃り残し	そりのこし		0	0	missed spot (in shaving); unshaven hairs
+心骨に刻す	しんこつにこくす	1	0	0	to engrave in one's heart
+心骨	しんこつ		0	0	body and soul; mind and body|bottom of one's heart; depth of one's heart
+元始天尊	げんしてんそん		0	0	Yuanshi Tianzun (one of the supreme divinities of Taoism)
+心字池	しんじいけ		0	0	lake shaped like the kanji "heart" character (traditional Japanese gardens)
+元期	げんき		0	0	epoch
+元嫁	もとよめ		0	0	(one's) ex-wife; (one's) former wife
+濃ゆい	こゆい	i	0	0	deep (colour); dark|strong (flavour, smell, etc.)|thick (consistency); dense
+心に思う	こころにおもう	5	0	0	to think deep down (that); to tell oneself (that); to secretly believe (that)
+心を読む;こころを読む	こころをよむ	5	0	0	to read (somebody's) thoughts; to guess what (someone) is thinking
+心臓停止	しんぞうていし		0	0	cardiac arrest
+心の声	こころのこえ		0	0	(one's) inner voice; voice of one's heart; what one really thinks
+心のケア	こころのケア		0	0	emotional care; emotional support; caring for somebody's mental well-being
+賃貸マンション	ちんたいマンション		0	0	rental apartment; block of rented apartments
+廃社	はいしゃ		0	0	abandoned Shinto shrine
+胃袋をつかむ;胃袋を掴む	いぶくろをつかむ	5	0	0	to attract someone with food
+廃石	はいせき		0	0	mullock (waste rock from a mine); muck; debris; tailing
+濃醇	のうじゅん		0	0	rich and strong (esp. sake); full-bodied with a strong finish
+元大統領	もとだいとうりょう		0	0	former president
+元気モリモリ;元気もりもり	げんきモリモリ=元気モリモリ;げんきもりもり=元気もりもり		0	0	full of energy; full of liveliness; full of pep
+心を病む	こころをやむ	5	0	0	to suffer mentally; to be in emotional pain
+心の病気	こころのびょうき		0	0	mental illness; emotional disorder
+心の貧しい	こころのまずしい	i	0	0	ungenerous; poor in spirit; with no great feelings
+心筋炎	しんきんえん		0	0	myocarditis
+心中立て	しんじゅうだて		0	0	fidelity (in a romantic relationship)|loyalty
+濃き色;濃色	こきいろ		0	0	strong color (esp. purple or red); strong colour
+心理的瑕疵物件	しんりてきかしぶっけん		0	0	stigmatized property; real estate where a crime, death, etc. has occurred
+廃鶏	はいけい		0	0	culled chicken; spent hen
+廃館	はいかん		0	0	closure (of a cinema, museum, etc.); closing down; shutting down|closed-down cinema (museum, etc.)
+元号法	げんごうほう		0	0	Era Name Act; Era Name Law
+心に刺さる	こころにささる	5	0	0	to be hurtful|to resonate emotionally (with one)
+心に突き刺さる	こころにつきささる	5	0	0	to resonate emotionally (with one); to strike a chord; to be gut-wrenching
+心に響く	こころにひびく	5	0	0	to resonate emotionally (with one); to strike a chord in one's heart
+１０００円券;千円券	せんえんけん		0	0	1,000 yen bill
+元はと言えば;もとはと言えば	もとはといえば		0	0	when it comes to the cause; when you get right down to it; as for what started it; as for the reason
+元に戻る	もとにもどる	5	0	0	to return to normal; to revert to the starting point; to go back to how it was
+心所	しんじょ		0	0	mental functions; mental factors; mental states
+心裡;心裏	しんり		0	0	one's mind; the bottom of one's heart; inner feelings
+燃えるゴミ;燃えるごみ	もえるゴミ=燃えるゴミ;もえるごみ=燃えるごみ		0	0	burnable garbage; burnable waste
+燃えないゴミ;燃えないごみ	もえないゴミ=燃えないゴミ;もえないごみ=燃えないごみ		0	0	nonburnable garbage; nonflammables
+心配症	しんぱいしょう		0	0	tendency to worry a lot
+心配顔	しんぱいがお		0	0	worried look; concerned expression
+心友	しんゆう		0	0	bosom friend; intimate friend; close friend
+賃加工	ちんかこう		0	0	piecework
+濃厚接触者	のうこうせっしょくしゃ		0	0	close contact (person); high-risk contact
+濃厚接触	のうこうせっしょく		0	0	close contact (with an infected person)
+勃	ぼつ		0	0	Bulgaria
+千万	ちよろず		0	0	countless number; extremely large number
+賃	ちん		0	0	hire (charge); rent; charge; fare
+心の臓	こころのぞう		0	0	heart
+心を開く	こころをひらく	5	0	0	to divulge one's true feelings; to open one's heart
+廃アカ;廃垢	はいアカ=廃アカ;はいあか=廃垢		0	0	obsolete account (on social media); old profile; abandoned account
+濃い口;濃口	こいくち		0	0	rich (taste); dark-coloured; thick; heavy|dark soy sauce
+心内にあれば色外にあらわる	こころうちにあればいろそとにあらわる		0	0	what you believe in your heart is revealed in your face
+元旦那;元ダンナ	もとだんな=元旦那;もとダンナ=元ダンナ		0	0	ex-husband; former husband
+旃那	センナ		0	1	Alexandrian senna (Senna alexandrina); Egyptian senna; true senna
+賃貸契約	ちんたいけいやく		0	0	lease agreement; rental contract
+廃道	はいどう		0	0	disused road; abandoned road
+元曲	げんきょく		0	0	yuanqu (form of Chinese classical drama); Yuan drama
+心経	しんぎょう;しんきょう		0	0	Heart Sutra
+心障	しんしょう		0	0	mental disorder
+心障者	しんしょうしゃ		0	0	disabled person; person with a physical or mental disability
+心が溶ける;心が解ける;心がとける	こころがとける	1	0	0	one's heart melts
+心の壁	こころのかべ		0	0	emotional wall; internal barrier
+心の中;心のなか	こころのなか		0	0	inside one's heart; in one's mind
+元気でね	げんきでね		0	0	take care; take good care of yourself
+廃糖蜜	はいとうみつ		0	0	molasses; black treacle
+燃焼器	ねんしょうき		0	0	burner (e.g. gas); combustor
+元立ち	もとだち		0	0	receiver (of an attack during kendo practice)
+燃料投下	ねんりょうとうか		0	0	stirring things up; adding fuel to a fire
+心の痛み	こころのいたみ		0	0	heartache; ache in one's heart; emotional pain
+廃番	はいばん		0	0	discontinuation (of a model); discontinued model
+胃酸逆流	いさんぎゃくりゅう		0	0	acid reflux
+胃腸風邪	いちょうかぜ		0	0	gastroenteritis; stomach flu
+心悸	しんき		0	0	palpitation (of the heart); pounding; throbbing; thumping

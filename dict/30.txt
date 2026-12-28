@@ -1,0 +1,363 @@
+	ゞ		0	0	voiced repetition mark in hiragana
+烏賊;鰞	いか;イカ		5	1	cuttlefish; squid
+霞;翳み;翳	かすみ		7	1	haze (esp. in spring); mist|dimness (of sight)
+霞む;翳む	かすむ	5	5	1	to become misty; to become hazy|to get blurry; to grow dim|to be overshadowed; to be upstaged; to be outshone
+霞ヶ関;霞が関;霞ケ関	かすみがせき		0	0	Kasumigaseki; district of Tokyo where most of Japan's government ministry offices are located|government ministries (of Japan); Japanese government bureaucracy
+屈む;踞む	かがむ=屈む;こごむ;くぐむ=屈む	5	0	1	to stoop; to lean over; to bend forward|to bend down; to crouch; to squat
+言葉;詞;辞	ことば;けとば=言葉		7	0	language; dialect|word; words; phrase; term|speech; (manner of) speaking|learning to speak; language acquisition
+語	ご		6	0	language|word
+語らう	かたらう	5	5	0	to talk; to tell; to recite; to pledge
+語り;語	かたり		5	0	talk; recital|narration|topic
+語り継ぐ;語りつぐ	かたりつぐ	5	1	0	to transmit; to hand down
+語り口	かたりくち		4	0	way of reciting; way of telling a story
+語り合う;語りあう	かたりあう	5	1	0	to talk together
+語り手	かたりて		1	0	narrator; storyteller; reciter
+語り明かす	かたりあかす	5	0	0	to talk all the night
+語る	かたる	5	7	0	to talk about; to speak of; to tell; to narrate|to recite; to chant|to indicate; to show
+語意	ごい		0	0	meaning of a word
+語学	ごがく		7	0	study of foreign languages|linguistics
+語幹	ごかん		0	0	stem; root of a word
+語感	ごかん		1	0	sense of language|feeling of a word; impression a word makes; nuance
+語気	ごき		4	0	tone; manner of speaking
+語義	ごぎ		0	0	meaning of a word
+語句	ごく		1	0	words; phrases
+語形	ごけい		0	0	word form
+語形変化	ごけいへんか		0	0	inflection of words (e.g. declension of nouns and conjugation of verbs)
+語源;語原	ごげん		6	0	origin of a word; derivation of a word; etymology
+語根	ごこん		0	0	root (origin) of a word
+語釈	ごしゃく		0	0	explanation of a word (phrase, term, etc.); interpretation of a word
+語順	ごじゅん		0	0	word order
+語数	ごすう		1	0	number of words
+語族	ごぞく		0	0	language family; family of languages
+語調	ごちょう		0	0	tone (of voice); parlance; style|intonation; accent
+語長	ごちょう		0	0	word-length; word size
+語頭	ごとう		0	0	first part of a word
+語尾	ごび		1	0	(inflected) end of a word; end of a sentence
+語弊	ごへい		0	0	faulty statement; misleading statement; misunderstanding caused by a misleading statement
+語法	ごほう		1	0	diction; grammar; syntax; usage
+語末	ごまつ		0	0	end of a word; suffix
+語類	ごるい		0	0	parts of speech
+語呂;語路	ごろ		0	0	sound (of a sentence); euphony
+語呂合わせ;ゴロ合わせ;語呂合せ;ごろ合わせ;語呂あわせ;語路合せ;語路合わせ	ごろあわせ=語呂合わせ,語呂合せ,ごろ合わせ,語呂あわせ,語路合せ,語路合わせ;ゴロあわせ=ゴロ合わせ		0	0	rhyming game; play on words; pun
+語録	ごろく		1	0	analects; sayings
+語彙;語い	ごい		6	0	vocabulary; lexicon; lexis; terminology
+辞める;罷める;退める	やめる	1	6	0	to resign; to retire; to quit; to leave (one's job, etc.)
+辞意	じい		5	0	intention to resign
+辞書	じしょ		7	0	dictionary; lexicon
+辞職	じしょく		7	0	resignation
+辞退	じたい		7	0	declining; refusal; nonacceptance; turning down
+辞任	じにん		7	0	resignation (from a position)
+辞表	じひょう		5	0	letter of resignation
+辞令	じれい		4	0	notice of personnel change (appointment, dismissal, etc.)|wording; choice of language; phraseology
+縞	しま		6	0	stripe; bar; streak|(weaved) stripe pattern (of 2 or more different colors)
+縞蛇	しまへび;シマヘビ		0	1	Japanese four-lined ratsnake (Elaphe quadrivirgata); Japanese striped snake
+縞馬;斑馬;しま馬;シマ馬	しまうま=縞馬,斑馬,しま馬;シマうま=シマ馬;シマウマ;まだらうま=斑馬		0	1	zebra
+従う;随う;順う;遵う;從う;隨う	したがう	5	6	0	to obey (an order, law, etc.); to abide by (a rule, custom, etc.); to follow; to observe|to follow (a person); to accompany; to go with|to go alongside (e.g. a river); to follow (e.g. a sign)|to serve (as); to engage in (work)
+真言;眞言	しんごん		0	0	mantra|Shingon sect (of Buddhism)
+真面目;眞面目	まじめ;マジメ		6	0	serious; honest; sober; grave
+択一	たくいつ		6	0	choosing one from among several; multiple choice
+択一的	たくいつてき		0	0	alternative
+箪笥;簞笥	たんす;タンス		6	1	chest of drawers; bureau; cabinet; tansu
+恥;辱;羞;耻;恥じ	はじ;じょく=辱		7	0	shame; embarrassment; disgrace
+恥じらう;羞じらう;恥らう	はじらう	5	1	0	to feel shy; to be bashful; to blush
+恥じる;羞じる;耻じる;愧じる;慙じる	はじる	1	6	0	to feel ashamed
+恥ずかしい;恥かしい;恥しい;羞ずかしい;羞しい;羞かしい	はずかしい	i	6	0	embarrassing; embarrassed; ashamed; humiliated|disgraceful; shameful
+貞はる	さだはる	5	0	0	to harp too long on a subject
+貞潔	ていけつ		0	0	chastity; purity
+貞淑	ていしゅく		0	0	chastity; virtue; fidelity; feminine modesty
+貞女	ていじょ		0	0	virtuous woman; faithful wife
+貞節	ていせつ		0	0	chastity; fidelity; faithfulness; virtue
+貞操	ていそう		0	0	chastity; virtue; fidelity
+貞操観念	ていそうかんねん		0	0	sense of virtue
+撞木;鐘木	しゅもく;しもく		0	0	T-shaped wooden bell hammer
+洞	ほら		4	0	hollow; cavity; hole; cave
+洞窟	どうくつ		1	0	cavern; cave; cave system; grotto
+洞穴;ほら穴	ほらあな;どうけつ=洞穴		1	0	cave; cavern; den; grotto
+洞察	どうさつ		6	0	discernment; insight
+突く;衝く;撞く;捺く	つく	5	5	0	to prick; to stab|to poke; to prod; to push; to thrust|to use (a cane); to prop oneself up with; to press against (the floor, etc.)|to attack|to brave (the rain, etc.)
+呑舟の魚;吞舟の魚	どんしゅうのうお		0	0	fish large enough to swallow a whole boat; colossal fish|great man; notorious man
+否む;辞む	いなむ	5	0	0	to refuse; to decline|to deny
+辞めさせる;罷めさせる	やめさせる	1	0	0	to fire (from job); to discharge
+舞い込む	まいこむ	5	1	0	to come fluttering in (e.g. leaves, snow, flowers, etc.); to come dancing in|to drop in unexpectedly; to happen unexpectedly
+舞い上がる;舞いあがる;舞上がる;舞い上る;舞上る	まいあがる	5	1	0	to soar; to fly high; to be whirled up|to make merry; to be ecstatic; to be in high spirits
+舞い戻る;舞戻る	まいもどる	5	1	0	to come back
+舞う	まう	5	6	0	to dance (orig. a whirling dance)|to flutter about; to revolve
+舞楽	ぶがく		1	0	court dance and music
+舞曲	ぶきょく		1	0	musical dance; music and dancing
+舞子;舞妓	まいこ;ぶぎ=舞妓		1	0	maiko; apprentice geisha|dancing girl
+舞扇	まいおうぎ		0	0	dancer's fan
+舞台	ぶたい		7	0	stage (theatre, theater)|scene or setting (e.g. of novel, play, etc.)
+舞台裏	ぶたいうら		4	0	offstage; backstage; behind the scenes
+舞茸	まいたけ;マイタケ		0	1	hen-of-the-woods (species of polypore mushroom, Grifola frondosa)
+舞踏	ぶとう		6	0	dance (esp. Western style); dancing
+舞踏会;舞踏會	ぶとうかい		0	0	ball; dance
+舞踏曲	ぶとうきょく		0	0	dance music
+舞姫	まいひめ;ぶき		1	0	female dancer; dancing girl; danseuse
+舞踊	ぶよう		5	0	dancing; dance
+栞;枝折り;枝折	しおり		0	1	bookmark|guidebook
+羞恥	しゅうち		1	0	shyness; bashfulness; shame
+羞恥心	しゅうちしん		0	0	shyness; shame
+舐める;嘗める;甞める	なめる	1	5	0	to lick; to lap; to suck|to taste|to experience (esp. a hardship)|to look down on (someone); to make fun of; to put down; to treat with contempt|to lick (at; of flames); to burn
+袞竜;袞龍	こんりょう		0	0	imperial robes
+蹲る;踞る	うずくまる;つくばる=蹲る	5	5	1	to crouch; to squat; to cower
+逞しい	たくましい	i	5	1	burly; strong; sturdy|indomitable; indefatigable; strong-willed; resolute|robust (vitality, appetite, economic growth, etc.); strong
+餞;贐	はなむけ;せん=餞		0	1	farewell gift; parting gift; viaticum
+餞別	せんべつ		0	0	farewell gift
+騙す;瞞す	だます	5	5	0	to trick; to cheat; to deceive|to coax; to wheedle; to soothe and humor (humour)
+柏;槲;檞	かしわ		5	0	oak; daimyo oak; Japanese emperor oak; Quercus dentata
+虚ろ;空ろ;洞ろ;洞	うつろ		0	0	cavity; hollow; void|hollow (voice, smile, etc.); blank (eyes, look, etc.); vacant (expression, stare, etc.); empty (words, heart, etc.)
+選ぶ;撰ぶ;択ぶ	えらぶ	5	7	0	to choose; to select
+語り部;語りべ;語部	かたりべ		0	0	(professional) storyteller|hereditary role of narrator in early imperial court
+辞典;辭典;ことば典;言葉典	じてん=辞典,辭典;ことばてん		7	0	dictionary; lexicon
+舞い躍る;舞い踊る	まいおどる	5	0	0	to dance
+語り草;語り種;語りぐさ	かたりぐさ		1	0	story; topic (on everyone's lips); (the stuff of) legend
+選る;択る	よる;える;すぐる=選る	5	5	0	to choose; to select
+辞去	じきょ		0	0	leaving; quitting; retiring
+恥じらい;恥らい;羞じらい;羞い;羞らい	はじらい		1	0	shyness
+鞭;笞;韃;策	むち;ぶち=鞭;ムチ		0	0	whip; lash; scourge|stick; cane; rod; pointer
+辞林	じりん		1	0	dictionary
+語らい	かたらい		1	0	talk; chat|troth; lovers' vow
+語り伝える	かたりつたえる	1	0	0	to hand down; to pass on (story or tradition)
+舞台装置	ぶたいそうち		1	0	stage setting
+瞞着	まんちゃく		0	0	deception; cheating; trickery; fraud
+語源学	ごげんがく		0	0	(study of) etymology
+舞い納める	まいおさめる	1	0	0	to conclude a dance; to dance the last dance
+舞い降りる;舞降りる	まいおりる	1	0	0	to swoop down upon; to fly down; to alight
+辞世	じせい		1	0	passing away; death|dying words; death poem (poem written during one's final moments)
+辞さない	じさない		0	0	willing to do; prepared
+舞台中継	ぶたいちゅうけい		0	0	televised broadcast of a stage performance
+舞台生活	ぶたいせいかつ		0	0	stage career
+舞台衣装	ぶたいいしょう		0	0	(theatrical) costumes
+舞台芸術	ぶたいげいじゅつ		0	0	performing arts
+舞台効果	ぶたいこうか		0	0	stage effects
+舞台係り	ぶたいがかり		0	0	stagehand
+舞台度胸	ぶたいどきょう		0	0	on-stage composure
+舞台負け	ぶたいまけ		0	0	stage fright
+舞台俳優	ぶたいはいゆう		0	0	stage actor; stage actress
+舞台開き	ぶたいびらき		0	0	formal opening of a new theater (theatre)
+舞台道具	ぶたいどうぐ		0	0	set piece
+舞台照明	ぶたいしょうめい		0	0	stage lighting
+舞台劇	ぶたいげき		1	0	stage play
+舞台監督	ぶたいかんとく		1	0	stage director
+舞台稽古	ぶたいげいこ		0	0	dress rehearsal
+舞踊劇	ぶようげき		0	0	dance drama
+舞踏室	ぶとうしつ		0	0	ball room; dance room
+舞踏服	ぶとうふく		0	0	ball dress; dancing clothes
+舞踏病	ぶとうびょう		0	0	chorea; St. Vitus's dance
+舞踏靴	ぶとうぐつ		0	0	dancing shoes
+舞踏教師	ぶとうきょうし		0	0	dance instructor
+舞舞	まいまい		0	0	snail
+撞球	どうきゅう		0	0	billiards
+撞着	どうちゃく		0	0	contradiction
+洞見	どうけん		0	0	insight; discernment
+洞門	どうもん		0	0	cave entrance; tunnel
+洞察力	どうさつりょく		0	0	insight; discernment; perception; perspicacity
+語学者	ごがくしゃ		0	0	linguist; language expert
+語尾変化	ごびへんか		0	0	inflection; conjugation; declension
+語り物	かたりもの		1	0	a narrative
+語音	ごおん		0	0	sound of a word; sounds of speech; phoneme
+語脈	ごみゃく		0	0	word linkage
+語勢	ごせい		0	0	emphasis (e.g. placed on a word); stress; tone (of voice)
+語彙力;語い力	ごいりょく		0	0	(the extent of) one's vocabulary
+語史;語誌;語志	ごし		0	0	etymological dictionary; glossary; thesaurus|history of words
+かすみ草;霞草	かすみそう;カスミソウ		0	1	common gypsophila (Gypsophila elegans); baby's breath; babies' breath; soaproot
+かすみ網;カスミ網;霞網	かすみあみ=かすみ網,霞網;カスミあみ=カスミ網		0	0	mist net (fine mesh for capturing small birds)
+辞色	じしょく		0	0	one's speech and appearance
+辞柄	じへい		0	0	pretext; excuse
+辞彙	じい		0	0	dictionary
+辞儀;辞宜;時儀	じぎ;じんぎ		0	0	(bowing and) greeting
+辞職願い	じしょくねがい		0	0	letter of resignation
+辞譲	じじょう		0	0	deferring to another
+粗玉;荒玉;新玉;璞	あらたま		0	0	unpolished and uncut gem
+貞烈	ていれつ		0	0	extreme faithfulness
+貞婦	ていふ		0	0	faithful or virtuous woman (wife)
+縞物;島物	しまもの		0	0	striped cloth
+縞柄	しまがら		0	0	striped pattern
+縞栗鼠	しまりす;シマリス		0	1	chipmunk (esp. the Siberian chipmunk, Tamias sibiricus)
+縞模様;しま模様	しまもよう		0	0	striped pattern
+縞瑪瑙	しまめのう		0	0	onyx
+縞織物	しまおりもの		0	0	woven in stripes
+鸞輿	らんよ		0	0	imperial conveyance
+かすみ目;翳目;翳み目;霞目	かすみめ		0	0	partial blindness; dim eyesight
+霞を食う;かすみを食う	かすみをくう	5	0	0	to live on air; to live on nothing; to live without a means of income
+莞爾として	かんじとして		0	0	with a smile
+語格	ごかく		0	0	usage; rules of grammar
+語気を弱める	ごきをよわめる	1	0	0	to soften one's voice
+語の意味	ごのいみ		0	0	meaning of a word
+語を強める	ごをつよめる	1	0	0	to put stress on a word
+語を結ぶ	ごをむすぶ	5	0	0	to conclude one's speech
+辞職願	じしょくねがい		0	0	(written) resignation
+辞職を迫る	じしょくをせまる	5	0	0	to urge someone to resign; to insist upon someone's resignation
+辞書類	じしょるい		0	0	dictionaries (and similar books)
+丞相	じょうしょう		0	0	prime minister (in ancient China)
+舞楽面	ぶがくめん		0	0	mask worn by a bugaku dancer
+舞台に掛ける;舞台にかける	ぶたいにかける	1	0	0	to put on stage
+舞蹈	ぶとう		0	0	dancing
+舞を舞う	まいをまう	5	0	0	to dance; to perform a dance
+語彙機能文法	ごいきのうぶんぽう		0	0	lexical-functional grammar; LFG
+語彙規則	ごいきそく		0	0	lexical rule
+語彙的	ごいてき		0	0	lexical
+語彙的コントロールの原理	ごいてきコントロールのげんり		0	0	principle of lexical control; PLC
+辞書部門	じしょぶもん		0	0	lexicon
+語学力	ごがくりょく		1	0	language learning ability; foreign language skills; linguistic ability
+舞踊家	ぶようか		0	0	dancer; dancing master; dancing mistress
+舞踊団	ぶようだん		0	0	dance troupe
+褞袍	どてら		0	1	padded kimono
+瀞	とろ		0	0	pool (in a river)
+舞;舞い;儛	まい		5	0	dancing; dance
+霞石	かすみいし		0	0	nepheline
+撞着語法	どうちゃくごほう		0	0	oxymoron
+語りかける;語り掛ける	かたりかける	1	0	0	to make a speech; to address
+辞する	じする	s	0	0	to excuse oneself; to take one's leave|to resign (post); to quit; to retire|to decline; to turn down|unhesitatingly
+刳い;蘞い;醶い	えぐい;エグい	i	0	1	harsh (taste, feeling, etc.); acrid; pungent; astringent|sharp (language, question, etc.); biting; harsh|nasty; gross; disgusting; brutal|awesome; amazing; incredible; cool
+呑酸;吞酸	どんさん		0	0	acid reflux; heart-burn
+虚;空;洞	うろ;うつお;うつほ;うつせ=虚,空		0	0	hollow; cavity; hole
+い辛っぽい;蘞辛っぽい	いがらっぽい;えがらっぽい=蘞辛っぽい	i	0	1	feeling rough (of the throat); irritated
+羞月閉花	しゅうげつへいか		0	0	the charms of a uniquely beautiful woman; (so beautiful that) the moon is abashed and flowers wilt
+択一問題	たくいつもんだい		0	0	multiple-choice question
+撞着矛盾	どうちゃくむじゅん		0	0	self-contradiction
+瞞着手段	まんちゃくしゅだん		0	0	ruse; trick; deception tactics
+貞操帯	ていそうたい		0	0	chastity belt
+辞書編集	じしょへんしゅう		0	0	lexicography
+辞書学	じしょがく		0	0	lexicology
+洞角	どうかく		0	0	hollow horn; cavicorn
+霞桜	かすみざくら;カスミザクラ		0	1	Korean hill cherry (Prunus verecunda)
+戛戛;戛々;戞戞;戞々	かつかつ;カツカツ		0	1	clicking; clopping; clacking
+語例	ごれい		0	0	example of a word or phrase
+辞	じ		0	0	address (e.g. opening or closing remarks); speech; words|ci (Chinese literary form)|ancillary word
+貞観	じょうがん		0	0	Jōgan era (859.4.15-877.4.16)
+貞元	じょうげん;ていげん		0	0	Jōgen era (976.7.13-978.11.29); Teigen era
+貞応	じょうおう		0	0	Jōō era (1222.4.13-1224.11.20)
+貞永	じょうえい		0	0	Jōei era (1232.4.2-1233.4.15)
+貞和	じょうわ;ていわ		0	0	Jōwa era (of the Northern Court) (1345.10.21-1350.2.27); Teiwa era
+貞治	じょうじ;ていじ		0	0	Jōji era (of the Northern Court) (1362.9.23-1368.2.18); Teiji era
+貞享	じょうきょう		0	0	Jōkyō era (1684.2.21-1688.9.30)
+語るに落ちる	かたるにおちる	1	0	0	to let slip a secret; to let the cat out of the bag
+撞木反り	しゅもくぞり		0	0	bell hammer backwards body drop|sex position with the woman lying backwards on top
+語学学習	ごがくがくしゅう		0	0	language study; language learning
+縞ワラビー	しまワラビー		0	1	toolache wallaby (Macropus greyi)
+語用論	ごようろん		0	0	pragmatics
+辞書を引く	じしょをひく	5	0	0	to consult a dictionary
+莞爾	かんじ		0	0	smiling
+Ξ;ξ	クサイ;クシー;グザイ		0	0	xi
+縞秧鶏	しまくいな		0	0	Swinhoe's yellow rail (Porzana exquisita)
+選ばれし者;選ばれしもの;撰ばれし者;択ばれし者	えらばれしもの		0	0	the chosen one; the chosen ones; the select few
+語素	ごそ		0	0	word root (the smallest portion of a larger word that holds meaning)
+舞脚;舛	まいあし		0	0	kanji "dancing legs" radical (radical 136)
+貞	てい		0	0	firm adherence to one's principles|chastity (of a woman)
+語群	ごぐん		0	0	group of languages (i.e. the Romance languages, considered as a subset of the Italic languages)|group of words
+語派	ごは		0	0	branch of languages (i.e. Italic languages as a subset of Indo-European languages)
+縞スカンク	しまスカンク;シマスカンク		0	1	striped skunk (Mephitis mephitis)
+貞観時代	じょうがんじだい		0	0	Jōgan period (of art history, 859-877 CE)
+縞蚯蚓	しまみみず;シマミミズ		0	0	brandling (species of earthworm, Eisenia fetida)
+舞台背景	ぶたいはいけい		0	0	stage scenery; set; backdrop
+洞簫	どうしょう		0	0	dongxiao (Chinese bamboo flute similar to a shakuhachi)
+鸞	らん		0	0	luan (mythical Chinese bird)
+鸞鳥	らんちょう		0	0	luan (mythical Chinese bird)
+鸞鏡	らんきょう;らんけい		0	0	mirror with a mythical Chinese bird carved into the back|(in Japan) 9th note of the ancient chromatic scale (approx. A sharp)
+縞蠅;縞蝿;大麻蠅;大麻蝿	しまばえ;シマバエ		0	1	lauxaniid fly (any fly of family Lauxaniidae)|flesh fly (any fly of family Sarcophagidae)
+舞車	まいぐるま		0	0	festival float
+舞人	まいびと;まいうど;まいにん		0	0	dancer (esp. a bugaku dancer)
+辞書形	じしょけい		0	0	dictionary form
+太藺;莞	ふとい;フトイ		0	1	softstem bulrush (Scirpus tabernaemontani)
+語否定	ごひてい		0	0	constituent negation; word negation
+鮞	はららご		0	1	hard roe (esp. salmon)
+語り尽くす;語りつくす;語り尽す	かたりつくす	5	0	0	to say everything one wants to say; to exhaust a topic
+縞鰺;縞鯵;島鯵	しまあじ;シマアジ		0	1	striped jack (Pseudocaranx dentex); white trevally
+縞味	しまあじ;シマアジ		0	1	garganey (Anas querquedula)
+語構成記憶装置	ごこうせいきおくそうち		0	0	word organized storage
+辞書攻撃	じしょこうげき		0	0	dictionary attack
+洞爺湖サミット	とうやこサミット		0	0	G8 Hokkaido Toyako Summit; Hokkaido Toyako G8 summit
+辞す	じす	5	5	0	to excuse oneself; to take one's leave|to quit; to resign; to retire; to leave post|to decline; to turn down|to not hesitate
+語種	ごしゅ		0	0	classification of Japanese words by their origin as Japanese, Chinese or Western
+語間	ごかん		0	0	spacing between words
+選り;択り	より		0	0	selecting; choosing
+縞牛の舌;縞牛舌	しまうしのした;シマウシノシタ		0	1	zebra sole (Zebrias zebrinus)
+逞しくする	たくましくする	s	0	1	to give rein to (imagination)
+逞しゅうする	たくましゅうする	s	0	1	to give rein to (imagination); to lend wings to (fancy)|to rage with all one's force; to be rampant
+語幹形成母音	ごかんけいせいぼおん		0	0	thematic; thematic vowel
+語幹形成	ごかんけいせい		0	0	formed from a stem
+羞明	しゅうめい		0	0	photophobia
+笞刑	ちけい		0	0	flogging
+洞井守	ほらいもり;ホライモリ		0	1	olm (Proteus anguinus)
+語学的	ごがくてき		0	0	linguistic
+語り古す	かたりふるす	5	0	0	to say repeatedly (often by many people); to say over and over again
+語彙論	ごいろん		0	0	lexicology
+舞い立つ;舞立つ	まいたつ	5	0	0	to fly up (as if dancing); to soar; to rise
+語り句	かたりく		0	0	story; tale|unaccompanied part of the Heike Monogatari chanting
+語らしめる	かたらしめる	1	0	0	to finish telling
+語彙素	ごいそ		0	0	lexeme
+縞剥;縞剝	しまはぎ;シマハギ		0	1	convict surgeonfish (Acanthurus triostegus, species of the Indo-Pacific); convict tang; manini
+洞毛	どうもう		0	0	(animal) whiskers; vibrissae
+貞節を守る	ていせつをまもる	5	0	0	to keep one's chastity; to remain faithful to one's spouse; to remain faithful to one's lover
+縞浮鮴	しまうきごり;シマウキゴリ		0	1	Gymnogobius opperiens (var. of goby)
+喞筒	そくとう;しょくとう		0	0	pump
+語呂のよさ;語呂の良さ	ごろのよさ		0	0	euphony
+従来農法;從來農法	じゅうらいのうほう		0	0	traditional farming
+語中音	ごちゅうおん		0	0	medial (in phonics)
+舞グセ;舞曲	まいグセ=舞グセ;まいぐせ=舞曲		0	0	aural highlight of a noh play in which the main actor dances
+舞囃子	まいばやし		0	0	type of informal noh musical performance
+貞観殿	じょうがんでん		0	0	pavilion housing the empress's reception hall (in the inner Heian Palace)
+舞姿	まいすがた		0	0	dancing figure; one's appearance when dancing; dancing posture
+舞鼠	まいねずみ		0	0	Japanese dancing mouse (Mus musculus musculus)
+語源説	ごげんせつ		0	0	etymological theory; etymology
+洞房結節	どうぼうけっせつ		0	0	sinoatrial node
+洞結節	どうけっせつ		0	0	sinus node; sinoatrial node
+撞木鮫	しゅもくざめ;シュモクザメ		0	1	hammerhead shark
+貞観地震	じょうがんじしん		0	0	Sanriku earthquake of 869 CE
+舞殿	まいどの		0	0	court music pavilion in a Shinto shrine; kagura hall
+蹲う;踞う	つくばう	5	0	0	to crouch; to squat
+虚鯊;洞鯊	うろはぜ;ウロハゼ		0	1	Glossogobius olivaceus (species of goby)
+縞泥鰌	しまどじょう;シマドジョウ		0	1	Japanese striped loach (Cobitis biwae)
+縞河豚	しまふぐ;シマフグ		0	1	yellowfin puffer (Takifugu xanthopterus)
+瀞み	とろみ		0	0	stagnancy; stillness
+語序	ごじょ		0	0	word order
+語彙統計学	ごいとうけいがく		0	0	lexicostatistics
+舞台に立つ	ぶたいにたつ	5	0	0	to appear on the stage
+洞窟熊	ほらあなぐま;ホラアナグマ		0	1	cave bear (extinct, Ursus spelaeus)
+麕;麞;麇	のろ;ノロ		0	1	European roe deer (Capreolus capreolus)
+舞い落ちる;舞落ちる	まいおちる	1	0	0	to flutter down
+語彙表	ごいひょう		0	0	vocabulary list
+舞錐	まいぎり		0	0	pump drill; bowdrill; bow drill
+縞マングース	しまマングース;シママングース		0	1	banded mongoose (Mungos mungo)
+辞書編集者	じしょへんしゅうしゃ		0	0	lexicographer
+舞い散る;舞散る	まいちる	5	0	0	to dance down (leaves, petals, etc.); to fall as if dancing
+語形成	ごけいせい		0	0	word formation
+貞門	ていもん		0	0	Teimon school (of haikai, founded by Matsunaga Teitoku)
+択	たく		0	0	counter for choices, options, etc.
+語るに足る	かたるにたる	5	0	0	to be worth telling; to be worth confiding in
+舞台美術	ぶたいびじゅつ		0	0	scenography; scenic design; set design; stage design
+縞曹以	しまそい;しまぞい;シマソイ;シマゾイ		0	1	threestripe rockfish (Sebastes trivittatus)
+霞山椒魚	かすみさんしょううお;カスミサンショウウオ		0	1	clouded salamander (Hynobius nebulosus)
+縞鰹	しまがつお;シマガツオ		0	1	Pacific pomfret (Brama japonica)
+洞窟潜水	どうくつせんすい		0	0	cave diving
+語気を強める	ごきをつよめる	1	0	0	to raise one's voice; to lift one's voice; to speak emphatically
+選び;択び	えらび		0	0	choosing; selecting; deciding (on)
+羞悪	しゅうお		0	0	shame and hatred of evil
+辞世の句	じせいのく		0	0	farewell poem; death poem; poem written during one's final moments
+舞手	まいて		0	0	dancer
+貞操堅固	ていそうけんご		0	0	chaste (usu. to one's husband); faithful
+舞文	ぶぶん		0	0	clever use of words to advance an argument; tricky manipulation of law
+舞文曲筆	ぶぶんきょくひつ		0	0	twisting of the truth in one's writing; playing with text to distort the truth
+え辛い;い辛い;蘞辛い	えがらい=え辛い,蘞辛い;いがらい=い辛い,蘞辛い	i	0	0	acrid; pungent; irritating
+羞花閉月	しゅうかへいげつ		0	0	the charms of a uniquely beautiful woman; (so beautiful that) flowers are abashed and the moon hides
+洞道	とうどう;どうどう		0	0	service tunnel (cables, gas, etc.)
+縞々;縞縞	しましま		0	1	striped; stripes
+舞鶴草	まいづるそう;マイヅルソウ		0	1	snakeberry (Maianthemum dilatatum); two-leaved Solomon's seal; false lily of the valley
+舞萩	まいはぎ;マイハギ		0	0	telegraph plant (Codariocalyx motorius); semaphore plant; dancing plant
+語弊がある	ごへいがある	5	0	0	to be misleading
+洞ヶ峠を決め込む;洞が峠を決め込む;洞ヶ峠をきめこむ;洞が峠をきめこむ	ほらがとうげをきめこむ		0	0	to wait for a good opportunity; to come down on the right side of the fence; to see which way the cat jumps; to wait and see at Horagatoge
+貞実	ていじつ		0	0	faithful; devoted; true; honest
+語中	ごちゅう		0	0	middle of a word|within a word
+呑舟;吞舟	どんしゅう		0	0	swallowing a boat whole
+語彙制限本	ごいせいげんぼん		0	0	graded reader; limited-vocabulary reader
+舞台化	ぶたいか		0	0	adopting (novel, etc.) for the theatre (theater)
+洞性不整脈	どうせいふせいみゃく		0	0	sinus arrhythmia; irregular heartbeat
+辞官納地	じかんのうち		0	0	Tokugawa Yoshinobu's resignation as Minister of the Interior and the abandonment of the Shogunate's territories (during the Meiji Restoration)
+辞書アプリ	じしょアプリ		0	0	dictionary app; dictionary application
+舞妓遊び	まいこあそび		0	0	being entertained by a maiko (geisha apprentice)
+択伐	たくばつ		0	0	selection cutting (of trees); selective cutting
+洞	どう		0	0	sinus; cavity; antrum|neighborhood (administrative division in North Korea)
+語基	ごき		0	0	base
+洞調律	どうちょうりつ		0	0	sinus rhythm
+舞台袖	ぶたいそで		0	0	wings of a stage; side stage; coulisse

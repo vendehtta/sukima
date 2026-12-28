@@ -1,0 +1,3371 @@
+悍ましい	おぞましい	i	0	1	disgusting; repulsive
+はた迷惑;傍迷惑	はためいわく		0	0	nuisance to other people; inconvenience to others
+袱紗;帛紗;服紗	ふくさ		0	0	small silk wrapper; small cloth for wiping tea utensils; crepe wrapper
+ろうけつ染め;蝋纈染め	ろうけつぞめ		0	0	batik (cloth)
+碌;陸	ろく		0	1	satisfactory; decent; good; proper
+粍	ミリメートル;ミリメーター		5	1	millimeter; millimetre
+	ランドリー;ローンドゥリー		3	0	laundry
+	ロッキングモーション;ロッキング・モーション		0	0	rocking motion
+	リウマチ;リュウマチ;リューマチ;ロイマチス;リウマチス;リョーマチ		0	0	rheumatism
+	ロー		3	0	low|low gear
+	ローアブソーバー;ロー・アブソーバー		0	0	low absorber
+	ローアングル;ロー・アングル		0	0	low angle
+	ローカル		3	0	local
+	ローカルエリアネットワーク;ローカル・エリア・ネットワーク		0	0	local area network; LAN
+	ローカルオブザーバー;ローカル・オブザーバー		0	0	local observer
+	ローカルカラー;ローカル・カラー		0	0	local color; local colour
+	ローカルニュース;ローカル・ニュース		0	0	local news
+	ローカルミニマ		0	0	local minima
+	ローキー		0	0	low-key
+	ローギア;ロー・ギア		0	0	low gear
+	ローコスト;ロー・コスト		0	0	low cost
+	ローサルファ		0	0	low-sulphur (oil); low-sulfur; LS
+	ローション		3	0	lotion|sexual lubricant
+	ロージンバッグ;ロジンバッグ;ロージン・バッグ;ロジン・バッグ		0	0	rosin bag
+	ロース		3	0	sirloin; pork loin
+	ロースター		0	0	roaster|roster
+	ロースト		3	0	roast
+	ローストビーフ;ロースト・ビーフ		0	0	roast beef
+	ロースハム;ロース・ハム		0	0	loin ham; ham made from pork loin
+	ローズ		3	0	rose
+	ローズマリー		0	0	rosemary
+	ロゼ		3	0	rosé (wine)
+	ローター		3	0	rotor|love egg; egg vibrator (sex toy)
+	ロータス		3	0	lotus
+	ロータリー		3	0	rotary; roundabout; traffic circle|rotary; rotating
+	ロータリーエンジン;ロータリー・エンジン		0	0	rotary engine
+	ローダ;ローダー		0	0	loader
+	ローテーション		3	0	rotation
+	ローティーン;ロー・ティーン		0	0	early teens
+	ロード		3	0	road|load|lord
+	ロードアイランド;ロード・アイランド		0	0	Rhode Island
+	ロードゲーム;ロード・ゲーム		0	0	road game
+	ロードショー;ロードショウ		3	0	roadshow (theatrical release)
+	ロードテスト;ロード・テスト		0	0	road test
+	ロードホールディング;ロード・ホールディング		0	0	road holding
+	ロードマップ;ロード・マップ		0	0	road map
+	ロードミラー;ロード・ミラー		0	0	road mirror
+	ロードレーサー		0	0	roadracer
+	ロードレース;ロード・レース		3	0	road race
+	ロードワーク;ロード・ワーク		0	0	roadwork; jogging
+	ローネック;ロー・ネック		0	0	low-necked collar
+	ローヒール		0	0	low-heeled shoes
+	ローファット		0	0	low-fat
+	ローブ		0	0	robe
+	ローブラウ		0	0	lowbrow
+	ロープ		5	0	rope
+	ロープウェイ;ロープウェー;ロープウエイ;ロープウエー		3	0	ropeway; cableway; aerial lift; cable car
+	ローブデコルテ;ローブ・デコルテ		0	0	robe décolletée; low-cut dress
+ローマ字;羅馬字	ローマじ		5	0	Latin alphabet; Roman alphabet|rōmaji; romanized Japanese; system of transliterating Japanese into the Latin alphabet
+	ローム		3	0	loam
+ローム層	ロームそう		0	0	stratum of loam
+	ローヤリティ		0	0	royalty
+	ローラー		3	0	roller
+	ローラーコースター;ローラー・コースター		0	0	roller coaster
+	ローラースケート;ローラー・スケート		3	0	roller skate
+	ローリング		3	0	rolling (ship, etc.)|rolling (start, plan, etc.)|illegal street racing
+	ローリングプラン;ローリング・プラン		0	0	rolling plan
+	ロール		3	0	roll
+	ロールアップタイトル;ロールアップ・タイトル		0	0	roll-up title
+	ロールカラー;ロール・カラー		0	0	roll collar
+	ロールシャッハテスト;ロールシャッハ・テスト		0	0	Rorschach test; Rorschach inkblot test
+	ロールプレーイング;ロールプレイング		0	0	role-playing; roleplaying
+	ローレベル		0	0	low-level
+	ローレル		3	0	laurel
+	ローレンシウム		0	0	lawrencium (Lr)
+ローロー船	ローローふね		0	0	roll-on-roll-off ship
+	ローン		5	0	loan|roan|lawn (i.e. short grass)|lawn (type of cotton cloth)
+ロイター通信	ロイターつうしん		0	0	Reuters (news agency)
+	ロイヤル;ロワイヤル;ローヤル		3	0	royal|loyal|royal custard; custard royale
+	ロイヤルゼリー;ローヤルゼリー;ロイヤル・ゼリー;ローヤル・ゼリー		0	0	royal jelly (beekeeping, apiculture)
+	ロイヤリティ;ロイヤルティ;ロイヤリティー;ロイヤルティー;ロイアリティ;ロイアルティー;ロイアルティ;ローヤリティー;ロイアリティー;ローヤルティー;ロヤリティー		3	0	royalty (payment)|loyalty
+	ロイヤルボックス;ロイヤル・ボックス		0	0	box seating; VIP enclosure; royal box
+	ロカビリー		3	0	rockabilly
+	ログ		3	0	log; journal|logarithm
+	ログアウト;ログ・アウト		0	0	logout; logging off
+	ログイン		0	0	login
+	ログオフ		0	0	logoff
+	ログオン		0	0	logon
+	ログキャビン;ログ・キャビン		0	0	log cabin
+	ログファイル		0	0	logfile
+	ログブック;ログ・ブック		0	0	log book
+	ロケ		3	0	location (e.g. of film shoot); remote (shoot at a remote location)
+	ロケーション		3	0	location
+	ロケータ;ロケーター		0	0	locator
+	ロケート		0	0	locate; locating
+	ロケット		5	0	rocket|locket
+	ロケットランチャー;ロケット・ランチャー		0	0	rocket launcher
+ロケット発射筒	ロケットはっしゃとう		0	0	rocket launcher
+	ロケハン		3	0	location scouting
+	ロココ		3	0	rococo
+	ロコモーティブ;ロコモティブ		0	0	locomotive
+	ロゴ		3	0	logo|Logo (programming language)
+	ロゴス		0	0	logos
+	ロゴタイプ		0	0	logo; logotype|logotype (printing)
+羅府	ロサンゼルス;ロサンジェルス;ロスアンゼルス;ロスアンジェルス;らふ		3	1	Los Angeles
+	ロザリオ		0	0	rosary
+露;魯	ろ;ロ		0	0	Russia
+ロシア語	ロシアご		0	0	Russian (language)
+ロシア文字	ロシアもじ		0	0	Russian alphabet; Russian characters
+	ロジアナ		3	0	logic analyzer
+	ロジウム		0	0	rhodium (Rh)
+	ロジカル		0	0	logical
+	ロジスティックス;ロジスティクス		0	0	logistics
+	ロジック		3	0	logic
+	ロジックプログラミング;ロジック・プログラミング		0	0	logic programming; logic programing
+	ロス		3	0	loss|feeling of loss|Los Angeles
+	ロスター		0	0	roster
+	ロスト		0	0	lost|to lose
+	ロストジェネレーション;ロスト・ジェネレーション		0	0	lost generation
+	ロストボール;ロスト・ボール		0	0	lost ball
+	ロスリーダー;ロス・リーダー		0	0	loss leader
+	ロゼッタストーン;ロゼッタ・ストーン		0	0	Rosetta stone
+	ロゼット		0	0	rosette
+	ロチェスター		0	0	Rochester
+	ロッカー		5	0	locker|rocker
+	ロッカールーム;ロッカー・ルーム		3	0	locker room
+	ロッキング		0	0	rocking|locking
+	ロッキングチェア;ロッキングチェアー;ロッキング・チェア;ロッキング・チェアー		0	0	rocking chair
+	ロック		5	0	lock
+	ロックーン		0	0	rockoon; rocket-launched balloon
+	ロックアウト		0	0	lockout; protection
+	ロックウール;ロック・ウール		3	0	rock wool; mineral wool
+	ロッククライミング		0	0	rock-climbing
+	ロックファイバー;ロック・ファイバー		0	0	rock fiber; rock fibre
+	ロックファイル		0	0	lock-file
+	ロックミュージック;ロック・ミュージック		0	0	rock music
+	ロックンロール;ロッケンロール		3	0	rock 'n' roll; rock and roll
+	ロッジ		3	0	lodge
+	ロット;ロト;ロットー		0	0	lot (production); batch|lotto
+	ロッド		3	0	rod; pole; stick|fishing rod
+	ロッドアンテナ;ロッド・アンテナ		0	0	rod antenna
+	ロデオ		3	0	rodeo
+	ロバ		3	0	robber
+	ロビー		5	0	lobby; lounge
+	ロビイング;ロビーイング		0	0	lobbying
+	ロビイスト		3	0	lobbyist
+	ロビング		3	0	lobbing (a ball)
+	ロフト		3	0	loft
+	ロブ		3	0	lob (esp. in tennis)
+	ロブスター;ロブスタ		0	0	lobster
+	ロボット		5	0	robot|(mere) puppet; pawn; figurehead
+ロボットの視覚	ロボットのしかく		0	0	robot vision
+ロボット工学	ロボットこうがく		0	0	robotics
+	ロボティックス;ロボティクス		0	0	robotics
+	ロボトロジー		0	0	robotology
+	ロマネスク		0	0	Romanesque
+	ロマン;ローマン		3	0	romance (e.g. Arthurian romances); heroic tale|(nigh) impossible dream; adventurous spirit; great undertaking; epic adventure|(full-length) novel|romance; love affair|romanticism
+	ロマンス;ローマンス		3	0	romance; love story|love affair; romantic relationship|romance
+	ロマンスカー		0	0	Romancecar; Odakyu Electric Railway's name for its limited express luxury tourist services south-west of Tokyo
+	ロマンスグレー;ロマンス・グレー		0	0	silver-gray hair; silver-grey hair|attractive older man with some gray hair
+	ロマンスシート;ロマンス・シート		0	0	love seat
+	ロマンティシズム;ロマンチシズム		0	0	romanticism
+	ロマンチック;ロマンティック;ロマンチツク		5	0	romantic
+ＲＯＭ	ロム		3	0	read-only memory; ROM|lurker (on a forum); read-only member
+	ロモートセンシング		0	0	remote sensing
+	ロリータコンプレックス;ロリータ・コンプレックス		0	0	lolicon; male pedophilia; sexual attraction to young girls
+	ロリコン		0	0	lolicon; sexual attraction to young girls; person attracted to young girls
+	ロング		3	0	long
+	ロングショット		0	0	longshot
+	ロングセラー;ロング・セラー		3	0	longtime best seller; book with steady sales over a long time
+	ロングヘア;ロング・ヘア		0	0	long hair
+	ロングホール;ロング・ホール		3	0	par-five hole
+	ロングラン;ロング・ラン		3	0	long run (of a film or play)
+	ロンド		0	0	rondo
+倫敦	ロンドン		3	1	London (UK)
+	ロンパース		0	0	rompers
+	ロンパールーム;ロンパー・ルーム		0	0	romper room; children's play room
+	ロンリネス		0	0	loneliness
+ロ短調	ロたんちょう		0	0	B minor
+ロ長調	ロちょうちょう		0	0	B major
+悪しからず;不悪	あしからず		5	1	don't get me wrong, but ...; I'm sorry
+葦笛;蘆笛;芦笛;笳	あしぶえ;よしぶえ=葦笛,蘆笛,芦笛;ろてき=蘆笛,芦笛		0	0	reed pipe; reed flute
+鞍替え;くら替え	くらがえ		0	0	changing (one's job, loyalties, stance, etc.); switching over|changing quarters (geisha, prostitute, etc.)
+鞍部	あんぶ		0	0	col; saddle between mountains
+岡焼き;傍焼き	おかやき		0	0	jealousy; envy
+岡目;傍目	おかめ		0	0	looking on from the side; looking on by an outsider
+禍因	かいん		0	0	cause of trouble
+禍害	かがい		0	0	evil; harm; mischief
+禍源	かげん		0	0	source of misfortune
+禍根	かこん		1	0	root of an evil; source of a problem; source of trouble; cause of misfortune
+禍福	かふく		0	0	fortune and misfortune; prosperity and adversity; good and evil; weal and woe
+碍子;がい子;礙子	がいし		0	1	insulator
+樫;橿;櫧;檍	かし;かしい=樫;カシ		1	1	evergreen oak
+鰍;杜父魚	かじか;とふぎょ=杜父魚;カジカ		0	1	sculpin (any fish of family Cottidae, incl. the bullheads and the miller's-thumb)|Japanese fluvial sculpin (Cottus pollux)
+剣;劒;劍	けん;つるぎ		5	0	sword (esp. a large, double-edged one); blade|bayonet|swordsmanship|stinger; ovipositor; dart
+五;５;伍	ご;いつ;い		7	0	five
+五つ;５つ;伍つ	いつつ		7	0	five|five years of age|eight o'clock (old time system)
+伍長	ごちょう		1	0	corporal
+再	さい		4	0	re-; again; repeated; deutero-
+再び;二度	ふたたび		7	0	again; once more; a second time
+再び取る	ふたたびとる	5	0	0	to reassume
+再び述べる	ふたたびのべる	1	0	0	to restate
+再び導入	ふたたびどうにゅう		0	0	reintroduction
+再案	さいあん		0	0	revised plan; revised draft
+再演	さいえん		4	0	another showing (of a play)|recapitulation
+再縁	さいえん		0	0	second marriage
+再下付	さいかふ		0	0	reissue; renewal
+再嫁	さいか		0	0	remarriage
+再会	さいかい		6	0	another meeting; meeting again; reunion
+再開	さいかい		7	0	reopening; resumption; restarting
+再確認	さいかくにん		3	0	reaffirmation; reconfirmation; revalidation
+再割引	さいわりびき		0	0	rediscount
+再刊	さいかん		0	0	reissue (of a discontinued magazine, etc.); republication; reprint; resumption of publication
+再感染	さいかんせん		0	0	reinfection
+再帰	さいき		0	0	recurrence; recursion|reflective
+再帰代名詞	さいきだいめいし		0	0	reflexive pronoun
+再帰熱	さいきねつ		0	0	recurrent fever
+再起	さいき		6	0	comeback; recovery; restoration; rally
+再起動	さいきどう		3	0	restart; reboot
+再議	さいぎ		0	0	reconsideration; redeliberation
+再挙	さいきょ		0	0	another attempt; another try; second attempt
+再協議	さいきょうぎ		0	0	repeated discussion
+再教育	さいきょういく		0	0	re-education; retraining; in-service training
+再興	さいこう		1	0	revival; restoration; resuscitation
+再勤	さいきん		0	0	reappointment
+再禁止	さいきんし		0	0	reimposition of an embargo; reprohibition
+再吟味	さいぎんみ		0	0	re-examination; review
+再軍備	さいぐんび		0	0	rearmament
+再建	さいけん		7	0	rebuilding; reconstruction; rehabilitation|protoform reconstruction
+再建	さいこん		0	0	(temple or shrine) rebuilding
+再建築	さいけんちく		0	0	reconstruction; rebuilding
+再検査	さいけんさ		0	0	re-examination; reinspection; retest
+再検討	さいけんとう		5	0	re-examination; review; reconsideration; reappraisal
+再現	さいげん		5	0	reappearance; reemergence; return; revival|reproduction; reenactment; recreation
+再交付	さいこうふ		0	0	reissue; regrant
+再工事	さいこうじ		0	0	reconstruction
+再抗弁	さいこうべん		0	0	pleading
+再校	さいこう		0	0	second proof|second revision
+再構成	さいこうせい		0	0	reconstruction; reorganization; reorganisation; reconstitution
+再構築	さいこうちく		0	0	reconstruction
+再考	さいこう		4	0	reconsideration
+再考慮	さいこうりょ		0	0	reconsideration
+再降臨	さいこうりん		0	0	Second Advent
+再告	さいこく		0	0	renotification
+再婚	さいこん		4	0	second marriage; remarriage
+再三	さいさん		7	0	again and again; repeatedly
+再三再四	さいさんさいし		0	0	repeatedly
+再思	さいし		0	0	reconsideration
+再試験	さいしけん		0	0	re-examination
+再試行	さいしこう		0	0	retry; trying again
+再試合	さいしあい		0	0	rematch; replay; make-up game
+再受浸	さいじゅしん		0	0	rebaptism by immersion
+再従兄	さいじゅうけい		0	0	elder second cousin
+再従弟	さいじゅうてい		0	0	younger second cousin
+再出	さいしゅつ		0	0	reappearance; re-emergence
+再出発	さいしゅっぱつ		1	0	restart; fresh start
+再循環	さいじゅんかん		0	0	recycle
+再処理	さいしょり		0	0	reprocessing
+再勝	さいしょう		0	0	another victory
+再上映	さいじょうえい		0	0	rescreening (of a movie); reshowing; rerun; repeat
+再審	さいしん		5	0	retrial; reopening of a case|review; reexamination
+再審査	さいしんさ		0	0	re-examination
+再浸礼	さいしんれい		0	0	rebaptism by immersion
+再尋問	さいじんもん		0	0	re-examination
+再征	さいせい		0	0	second punitive expedition
+再生	さいせい		7	0	resuscitation; regeneration; restoration to life|reformation; rehabilitation|playback; regeneration (sound, etc.); view (of a video clip)|reclamation; recovery|rebirth; reincarnation
+再生産	さいせいさん		1	0	reproduction
+再生品	さいせいひん		0	0	reclaimed goods
+再生法	さいせいほう		0	0	regeneration process; rehabilitation method; recovery
+再生利用	さいせいりよう		0	0	recycling
+再製	さいせい		0	0	remanufacture; reconditioning
+再製品	さいせいひん		0	0	reprocessed goods
+再設	さいせつ		0	0	re-establishment; reorganization; reorganisation
+再説	さいせつ		0	0	repeated explanation
+再戦	さいせん		0	0	rematch
+再洗礼	さいせんれい		0	0	rebaptism; anabaptism
+再選	さいせん		5	0	re-election
+再選挙	さいせんきょ		0	0	repeat election; recall election
+再組織	さいそしき		0	0	reorganization; reorganisation
+再創造	さいそうぞう		0	0	creating anew; recreation; re-creation
+再送	さいそう		0	0	re-sending; re-transmission
+再測量	さいそくりょう		0	0	resurvey
+再誕	さいたん		0	0	resurrection (of a company or school, etc.)
+再注	さいちゅう		0	0	repeat order
+再注文	さいちゅうもん		0	0	repeat order; reorder
+再鋳	さいちゅう		0	0	recasting
+再調査	さいちょうさ		1	0	re-examination; reinvestigation
+再調整	さいちょうせい		0	0	readjustment; realignment
+再定義	さいていぎ		0	0	redefinition; redefining
+再提案	さいていあん		0	0	proposing again
+再訂	さいてい		0	0	second time
+再訂版	さいていはん;さいていばん		0	0	second revised edition
+再転	さいてん		0	0	changing directions; turning around
+再度	さいど		7	0	twice; again; second time
+再度確認	さいどかくにん		0	0	reconfirmation; double check
+再度協議	さいどきょうぎ		0	0	renegotiation
+再投稿	さいとうこう		0	0	repost (e.g. of an online article); resubmission; revised submission
+再投資	さいとうし		0	0	reinvest
+再投票	さいとうひょう		0	0	revoting
+再読	さいどく		1	0	rereading
+再入学	さいにゅうがく		0	0	readmission to a school
+再入国	さいにゅうこく		0	0	re-entry (into a country)
+再入国許可	さいにゅうこくきょか		0	0	(immigration) re-entry permit
+再入国許可書	さいにゅうこくきょかしょ		0	0	re-entry permit
+再任	さいにん		4	0	reappointment
+再燃	さいねん		4	0	recurrence; revival; resuscitation
+再拝	さいはい		0	0	bowing twice; worshipping again|Yours sincerely; Yours truly; Sincerely yours
+再敗	さいはい		0	0	second defeat
+再配置	さいはいち		1	0	rearrangement; reallocation; realignment; relocation
+再配分	さいはいぶん		0	0	redistribution
+再発	さいはつ		5	0	return; relapse; recurrence
+再発行	さいはっこう		0	0	reissue
+再発足	さいほっそく		0	0	restart; fresh start
+再版	さいはん		1	0	reprint; reprinting; second edition
+再犯	さいはん		1	0	second offense; second offence
+再犯者	さいはんしゃ		0	0	second offender
+再販	さいはん		4	0	resale
+再販業者	さいはんぎょうしゃ		0	0	reseller
+再評価	さいひょうか		0	0	reassessment; reappraisal; reevaluation; revaluation
+再浮上	さいふじょう		0	0	resurfacing
+再武装	さいぶそう		0	0	rearmament
+再封鎖	さいふうさ		0	0	reblocking; refreeze
+再服役	さいふくえき		0	0	re-enlistment; second imprisonment
+再分配	さいぶんぱい		1	0	redistribution
+再変	さいへん		0	0	second change; second calamity
+再編	さいへん		5	0	reorganization; reorganisation; reshuffle
+再編成	さいへんせい		0	0	reorganization; reorganisation; reshuffle
+再保険	さいほけん		1	0	reinsurance
+再放送	さいほうそう		0	0	rebroadcasting; rerun
+再輸出	さいゆしゅつ		0	0	re-exportation
+再輸入	さいゆにゅう		0	0	reimportation
+再遊	さいゆう		0	0	revisit
+再来	さいらい		4	0	return; coming back|second coming (e.g. of Christ); second advent; reincarnation
+再来月;さ来月	さらいげつ		5	0	month after next
+再来週;さ来週	さらいしゅう		5	0	week after next
+再来年;さ来年	さらいねん		6	0	year after next
+再臨	さいりん		0	0	second coming; second advent
+再臨派	さいりんは		0	0	Adventists
+再録	さいろく		1	0	reprinting|rerecording
+災い;禍;殃	わざわい		6	0	disaster; calamity; misfortune; trouble
+惨め;不見目	みじめ		6	0	miserable; wretched; unhappy; sad
+侍;士	さむらい;さぶらい=侍		6	0	warrior (esp. of military retainers of daimyos in the Edo period); samurai
+侍する	じする	s	0	0	to wait upon; to serve
+侍る	はべる	5	0	1	to wait upon; to serve
+侍医	じい		1	0	court physician
+侍衛	じえい		0	0	bodyguard
+侍衛長	じえいちょう		0	0	captain of the guard
+侍気質	さむらいかたぎ		0	0	samurai spirit
+侍講	じこう		0	0	tutor to a daimyo, etc.|tutor to the emperor or crown prince (Meiji period)
+侍祭	じさい		0	0	acolyte
+侍史	じし		0	0	respectfully|private secretary
+侍者	じしゃ		0	0	attendant; valet; altar boy; acolyte
+侍従	じじゅう		4	0	chamberlain
+侍従官	じじゅうかん		0	0	chamberlain
+侍従職	じじゅうしょく		0	0	board of chamberlains
+侍従長	じじゅうちょう		0	0	grand chamberlain
+侍従武官	じじゅうぶかん		0	0	emperor's aide-de-camp
+侍女	じじょ		1	0	lady attendant; lady's maid; waiting maid
+侍臣	じしん		0	0	courtier; attendant
+侍僧	じそう		0	0	acolyte
+侍読	じどく		0	0	imperial tutor
+侍立	じりつ		0	0	assisting (a dignitary)
+侍婢	じひ		0	0	lady-in-waiting
+鹿	しか;かせぎ;か;ろく;シカ		5	0	deer (esp. the sika deer, Cervus nippon); cervid
+守る;護る;戍る	まもる	5	7	0	to protect; to guard; to defend|to keep (i.e. a promise); to abide (by the rules); to observe; to obey
+収まる;納まる	おさまる	5	6	0	to fit into (a box, frame, category, etc.); to be contained within; to fall within (e.g. a budget)|to settle down (into); to be installed (in one's rightful place); to be returned (to one's original position)|to settle into (one's position); to take up (a post); to occupy (a role)|to be delivered; to be paid (e.g. taxes)|to be settled (dispute, conflict, etc.); to be sorted; to subside (e.g. wind); to calm down
+植える	うえる	1	6	0	to plant; to grow; to raise|to insert; to transplant; to implant; to set (type)|to inoculate (e.g. an infectious agent)|to instill (idea, value, etc.); to inculcate
+植わる	うわる	5	0	0	to be planted
+植字	しょくじ;ちょくじ		0	0	typesetting
+植樹	しょくじゅ		4	0	tree-planting
+植物	しょくぶつ		7	0	plant; vegetation
+植物園	しょくぶつえん		6	0	botanical garden
+植物人間	しょくぶつにんげん		0	0	human vegetable (i.e. someone in a vegetative state)
+植物性脂肪	しょくぶつせいしぼう		0	0	vegetable fat
+植民;殖民	しょくみん		1	0	colonization; colonisation
+植民地;殖民地	しょくみんち		7	0	colony|(immigrant) community
+植民地統治	しょくみんちとうち		0	0	colonial rule
+植木屋	うえきや		0	0	gardener
+植木鉢	うえきばち		1	0	flowerpot; plant pot
+植林	しょくりん		4	0	afforestation
+親父;親爺;老爺;親仁	おやじ;ろうや=老爺;しんぷ=親父		4	0	one's father; old man; one's boss
+側;傍;端	そば=側,傍;そく=側;はた		7	1	near; close; beside; vicinity|third person
+側近く;そば近く;傍近く	そばちかく		0	0	nearby
+損	そん		7	0	loss; damage; harm; unprofitable|disadvantage; handicap; drawback; unfavorable
+損じ	そんじ		1	0	slip; error; failure
+損じる	そんじる	1	1	0	to harm; to hurt; to injure; to damage
+損ねる	そこねる	1	6	0	to harm; to hurt; to injure; to wreck|to miss one's chance to (do something); to fail to (do what one ought to have done)
+損益	そんえき		6	0	profit and loss; advantage and disadvantage
+損害	そんがい		7	0	damage; injury; loss
+損害を被る;損害を蒙る	そんがいをこうむる	5	0	0	to suffer a loss
+損害賠償	そんがいばいしょう		3	0	restitution; damages; indemnity; compensation
+損害保険	そんがいほけん		4	0	damage insurance
+損失	そんしつ		7	0	loss (of assets, profit, etc.)
+損傷	そんしょう		4	0	damage; injury
+損得	そんとく		6	0	loss and gain; advantage and disadvantage
+損保	そんぽ		0	0	damage insurance
+損亡	そんぼう		0	0	loss
+損耗	そんもう		0	0	loss
+損耗人員	そんもうじんいん		0	0	casualty
+対;對	たい		5	0	opposite; opposition|versus; vs.; v.|to (e.g. "winning a game five to three")|equal footing; equal terms|against ...; anti-; toward ...; to ...
+対して;對して	たいして		1	0	for; in regard to; per
+醍醐味;だいご味	だいごみ		1	0	the real pleasure (of something); the real thrill; the true charm|flavour of ghee; delicious taste|Buddha's gracious teachings
+狸;貍	たぬき;タヌキ		4	1	tanuki (Nyctereutes procyonoides); raccoon dog|sly dog; sly old fox; sly fox; cunning devil
+遅い;鈍い;晩い;遲い	おそい	i	6	0	slow; time-consuming; sluggish|late (in the day); towards the end (of the day or night); until a time far into the day or night|later (than expected or usual); late; behind schedule; behind time|too late; having missed the boat
+兎馬;驢	うさぎうま;ろ=驢		0	0	donkey
+時鳥;子規;不如帰;杜鵑;霍公鳥;蜀魂;沓手鳥;杜宇;田鵑;沓直鳥;郭公	ほととぎす;しき=子規;ふじょき=不如帰;とけん=杜鵑;しょっこん=蜀魂;くつてどり=沓手鳥,沓直鳥;とう=杜宇;ホトトギス		0	1	lesser cuckoo (Cuculus poliocephalus)
+鈍化	どんか		4	0	becoming dull; slowing down
+鈍角	どんかく		0	0	obtuse angle
+鈍感	どんかん		6	0	thickheaded; insensitive; dull; thick-skinned
+鈍間;野呂間;野呂松	のろま;ノロマ		5	1	blockhead; dunce; dimwit; dolt
+鈍器	どんき		1	0	blunt weapon
+鈍行	どんこう		1	0	ordinary train; slow train
+鈍くさい;鈍臭い;ドン臭い	どんくさい=鈍くさい,鈍臭い;のろくさい=鈍くさい,鈍臭い;ドンくさい=ドン臭い	i	0	1	slow; clumsy; stupid; irritating
+鈍重	どんじゅう		0	0	thickheaded; slow-witted; phlegmatic; stolid|slow (of one's movements); sluggish
+鈍痛	どんつう		0	0	dull pain
+鈍麻	どんま		0	0	becoming numb; becoming desensitized
+二;２;弐;弍;貳;貮	に;ふた;ふ;ふう		7	0	two
+肉;宍	にく=肉;しし		7	0	flesh|meat|the physical body (as opposed to the spirit)|thickness|ink pad
+認める	したためる	1	0	1	to write (e.g. a letter); to draw up (a document); to take down (e.g. notes)|to have (lunch, dinner, etc.); to eat
+認める	みとめる	1	6	0	to recognize; to recognise; to observe; to notice|to deem; to judge; to assess|to approve; to deem acceptable; to allow|to admit; to accept; to confess (to a charge)|to watch steadily; to observe carefully
+認可	にんか		7	0	approval; license; licence; permission
+認識	にんしき		7	0	recognition; awareness; perception; understanding
+認証	にんしょう		4	0	certification; attestation; authentication; confirmation|Imperial attestation
+認証者	にんしょうしゃ		0	0	certifier
+認知	にんち		4	0	acknowledgement; acknowledgment; recognition; cognition
+認定	にんてい		5	0	authorization; authorisation; acknowledgment; acknowledgement
+認否	にんぴ		1	0	approval or disapproval; admission or denial
+納屋	なや		1	0	shed; barn; outhouse
+納会	のうかい		1	0	the last meeting (of the year, the term, etc.)
+納棺	のうかん		0	0	placing of body in coffin
+納期	のうき		1	0	appointed day of delivery; time for payment
+納税	のうぜい		7	0	payment of taxes
+納豆	なっとう		6	0	natto (fermented soybeans)
+納得	なっとく		7	0	consent; assent; agreement|understanding; comprehension; grasp
+納入	のうにゅう		7	0	payment (taxes, fees, etc.)|supply (of goods); delivery
+納品	のうひん		1	0	delivery of goods
+納付	のうふ		4	0	payment; supply
+倍	ばい		7	0	twice; double|times; -fold|1-nth; 1 to n; 1 in n
+倍にする	ばいにする	s	0	0	to double
+倍音	ばいおん		0	0	overtone; harmonic
+倍加	ばいか		1	0	doubling
+倍額	ばいがく		1	0	double amount
+倍旧	ばいきゅう		0	0	redoubled; increased
+倍数	ばいすう		0	0	multiple
+倍精度	ばいせいど		0	0	double-precision
+倍増	ばいぞう		6	0	double
+倍増し	ばいまし		0	0	doubling
+倍大	ばいだい		0	0	double size
+倍率	ばいりつ		7	0	magnification; leverage; amplification; scaling factor|competitiveness rating (e.g. for university entrance); applicant-to-acceptance ratio
+這う;匍う;延う;爬う	はう	5	5	0	to creep; to crawl
+不安	ふあん		7	0	anxiety; uneasiness; worry; apprehension
+不安の種	ふあんのたね		0	0	reason for concern
+不安げ;不安気	ふあんげ		0	0	uneasy
+不安心	ふあんしん		0	0	uneasiness; uncertainty; anxiety; apprehension
+不安定	ふあんてい		7	0	instability; insecurity; crankiness
+不案内	ふあんない		0	0	ignorance; inexperience; unfamiliarity
+不意	ふい		6	0	sudden; abrupt; unexpected; unforeseen
+不意気;無意気;不粋;無粋	ぶいき		0	0	vulgar; unrefined
+不意試験	ふいしけん		0	0	surprise examination
+不易	ふえき		0	0	constancy; immutable
+不為	ふため		0	0	disadvantageous; harmful; unprofitable
+不一;不乙	ふいつ;ふいち		0	0	Very sincerely yours
+不一致	ふいっち		0	0	discrepancy; discord; disagreement; mismatch
+不印	ふじるし		0	0	poor results
+不運	ふうん		6	0	misfortune; bad luck; ill luck; ill fortune
+不衛生	ふえいせい		1	0	unsanitary condition; lack of hygienic care; inattention to hygiene; unhygienic conditions
+不縁	ふえん		0	0	divorce; unrealized marriage (prospects); unrealised marriage
+不穏	ふおん		4	0	disquieting; threatening; turbulent; restless
+不穏当	ふおんとう		1	0	improper; inappropriate; unjust; unfair
+不穏分子	ふおんぶんし		0	0	disturbing elements
+不穏文書	ふおんぶんしょ		0	0	inflammatory pamphlets
+不可	ふか		6	0	wrong; bad; improper; unjustifiable|not allowed; not possible|failing grade
+不可解	ふかかい		6	0	incomprehensible; mysterious; inexplicable; inscrutable
+不可逆	ふかぎゃく		0	0	irreversible
+不可欠	ふかけつ		7	0	indispensable; essential
+不可誤	ふかご		0	0	(papal) infallibility
+不可抗力	ふかこうりょく		1	0	act of God; irresistible force; inevitability|force majeure; vis major
+不可思議	ふかしぎ		1	0	mystery; something inexplicable; wonder; miracle|unfathomable (of a Buddha's abilities)|10^64 (or 10^80)
+不可視	ふかし		0	0	invisibility
+不可視光線	ふかしこうせん		0	0	invisible ray
+不可侵	ふかしん		4	0	inviolability; nonaggression; sacredness
+不可侵条約	ふかしんじょうやく		0	0	non-aggression pact; non-aggression treaty
+不可知	ふかち		0	0	unknowable; mysterious
+不可知的	ふかちてき		0	0	agnostic
+不可知論	ふかちろん		0	0	agnosticism
+不可入性	ふかにゅうせい		0	0	impenetrability
+不可能	ふかのう		7	0	impossible
+不可能選択	ふかのうせんたく		0	0	unavailable choice
+不可避	ふかひ		6	0	inevitable; inescapable; unavoidable
+不可分	ふかぶん		5	0	atomic; indivisibility
+不介入	ふかいにゅう		0	0	noninvolvement; nonintervention; neutrality
+不快	ふかい		6	0	displeasure; discomfort; unpleasantness|indisposition; ailment
+不拡大	ふかくだい		0	0	nonexpansion; localization; localisation; nonaggravation
+不格好;不恰好;無格好	ぶかっこう;ふかっこう=不格好,不恰好		0	0	unshapely; ill-formed; misshapen|awkward; clumsy
+不確か	ふたしか		6	0	unreliable; uncertain; indefinite; unclear
+不確実	ふかくじつ		4	0	uncertain; unreliable; inauthentic; insecure
+不覚	ふかく		0	0	failure; defeat; mistake; blunder|unconsciousness
+不覚の一投	ふかくのいっとう		0	0	pitcher's misjudgment (misjudgement)
+不覚の涙	ふかくのなみだ		0	0	crying in spite of oneself
+不覚者	ふかくもの		0	0	shallow thinker; indecisive person
+不活化	ふかつか		0	0	inactivity
+不活性	ふかっせい		0	0	inert
+不活性ガス	ふかっせいガス		0	0	inert gas
+不活動	ふかつどう		0	0	inaction; lethargy
+不完全	ふかんぜん		6	0	imperfect; incomplete; faulty; defective
+不寛容	ふかんよう		0	0	intolerance
+不干渉	ふかんしょう		0	0	abstention; nonintervention; noninterference
+不感症	ふかんしょう		0	0	sexual frigidity|insensitivity; indifference
+不慣れ;不慣;不馴れ;不馴	ふなれ		6	0	inexperienced; unfamiliar (with); unversed; lacking experience
+不換紙幣	ふかんしへい		0	0	inconvertible paper money; fiat money
+不間	ぶま		0	0	clumsiness; stupidity; blunder
+不器	ふき		0	0	clumsiness; unskillfulness
+不器用;無器用	ぶきよう		6	0	clumsy; awkward; unskillfulness; lack of ability|tactless; awkward (e.g. socially); gauche
+不揮発性	ふきはつせい		0	0	non-volatility
+不期	ふき		0	0	unexpected; accidental
+不機嫌	ふきげん		6	0	pout; displeasure; ill humor; ill humour
+不気味;無気味	ぶきみ		6	0	weird; ominous; eerie; uncanny
+不規則	ふきそく		6	0	irregularity; unsteadiness; disorderly
+不規則動詞	ふきそくどうし		0	0	irregular verb
+不規律	ふきりつ		0	0	irregular; undisciplined; disorganized; disorganised
+不起訴	ふきそ		4	0	nonprosecution; nonindictment
+不軌	ふき		0	0	lawlessness; violation of customs
+不義	ふぎ		1	0	immorality; injustice; misconduct; impropriety|adultery; infidelity; cuckoldry
+不義理	ふぎり		0	0	dishonesty; injustice; dishonor; dishonour
+不吉	ふきつ		6	0	ominous; sinister; unlucky; inauspicious
+不急	ふきゅう		0	0	in no hurry; nonessential (industry)
+不朽	ふきゅう		1	0	everlasting; immortal; eternal; enduring
+不朽の名作	ふきゅうのめいさく		0	0	timeless masterpiece; immortal work
+不況	ふきょう		7	0	depression; recession; slump
+不興	ふきょう		0	0	displeasure; ill humour; ill humor; pique
+不均衡	ふきんこう		5	0	imbalance; lack of balance; lopsidedness; disproportion
+不均質	ふきんしつ		0	0	of uneven quality; heterogenous
+不均斉	ふきんせい		0	0	asymmetry
+不均等	ふきんとう		0	0	lack of uniformity; unevenness; imbalance; inequality
+不謹慎	ふきんしん		1	0	indiscrete; imprudent; unscrupulous
+不倶戴天	ふぐたいてん		0	0	cannot allow (oneself) to live (with someone) under the canopy of heaven; cannot allow (the sworn enemy) to live in this world; irreconcilable (enemy)
+不具合	ふぐあい		0	0	flaw; defect; problem; bug|inconvenient
+不具者	ふぐしゃ		0	0	cripple; disabled person
+不虞	ふぐ		0	0	emergency
+不空成就	ふくうじょうじゅ		0	0	Amoghasiddhi; Infallible Magic (a dhyani-Buddha)
+不遇	ふぐう		1	0	misfortune; ill fate; bad luck; obscurity
+不屈	ふくつ		1	0	persistence; fortitude; indomitability
+不敬	ふけい		0	0	disrespect; irreverence; impiety; blasphemy
+不敬罪	ふけいざい		0	0	lese majesty; lèse-majesté
+不敬虔	ふけいけん		0	0	impiety; irreverence
+不景気	ふけいき		6	0	economic slump; hard times; depression; recession|poor (business); dull; slack; inactive|gloomy; cheerless; dismal
+不経済	ふけいざい		1	0	poor economy; waste
+不決断	ふけつだん		0	0	irresolution; indecision; vacillation
+不決定	ふけってい		0	0	pending; unsettled; undecided
+不潔	ふけつ		6	0	unclean; dirty; unsanitary; filthy|indecent; dirty (story, money, etc.); obscene; immoral
+不結果	ふけっか		0	0	failure; poor results
+不健康	ふけんこう		1	0	poor health; ill health; unhealthy
+不健全	ふけんぜん		1	0	morbid; unhealthful; insalubrious
+不検束	ふけんそく		0	0	nonrestraint
+不見識	ふけんしき		1	0	thoughtless; indiscreet; lacking in common sense; rashness
+不見転芸者	みずてんげいしゃ		0	0	loose geisha
+不言	ふげん		0	0	silence
+不言実行	ふげんじっこう		0	0	action before words; work before talk
+不言不語	ふげんふご		0	0	silence
+不語	ふご		0	0	silence
+不公正	ふこうせい		0	0	injustice; unfairness
+不公平	ふこうへい		6	0	unfairness; injustice; partiality
+不公平競争	ふこうへいきょうそう		0	0	unfair competition
+不向き	ふむき		1	0	unfit; unsuitable; unmarketable
+不好き	ぶすき		0	0	no liking for; no interest in
+不孝	ふこう;ふきょう		5	0	undutifulness to one's parents; lack of filial piety
+不幸	ふこう		7	0	unhappiness; sorrow; misfortune; disaster|death (usu. of a relative); bereavement
+不耕作地	ふこうさくち		0	0	nonfarming land; untilled land
+不行儀	ふぎょうぎ		0	0	bad manners; rudeness
+不行状	ふぎょうじょう		0	0	misconduct; misbehaviour; impropriety; profligacy
+不行跡	ふぎょうせき		0	0	misconduct; misbehaviour; impropriety; profligacy
+不合格	ふごうかく		6	0	(examination) failure; rejection; disqualification
+不合理	ふごうり		6	0	irrational; illogical; unreasonable; absurd
+不才	ふさい		0	0	lack of talent; incompetency
+不細工	ぶさいく;ブサイク		0	0	clumsy (work)|plain (e.g. looks); ugly; homely; unattractive
+不裁可	ふさいか		0	0	veto; rejection
+不在	ふざい		7	0	absence|disregard; indifference
+不在証明	ふざいしょうめい		0	0	alibi
+不在地主	ふざいじぬし		0	0	absentee landlord
+不在投票	ふざいとうひょう		0	0	absentee voting
+不作	ふさく		6	0	poor crop; bad harvest; crop failure|low quality (e.g. of literary works)
+不錆鋼	ふせいこう		0	0	stainless steel
+不参	ふさん		0	0	absence; nonattendance; nonappearance
+不参加	ふさんか		0	0	abstention; nonparticipation
+不賛成	ふさんせい		0	0	disapproval; disagreement
+不使用	ふしよう		0	0	disuse; not using; non-usage
+不思議	ふしぎ		6	0	wonderful; marvelous; strange; incredible|strangely enough; oddly enough; for some reason; curiously
+不思議に	ふしぎに		0	0	strangely; oddly; mysteriously
+不死	ふし		1	0	immortality; eternal life|undeath; undead
+不死身	ふじみ		1	0	invulnerability; immortality; insensibility to pain
+不死鳥	ふしちょう		1	0	phoenix
+不似合い;不似合	ふにあい		1	0	unbecoming; improper; unsuitable; ill-matched
+不時	ふじ		0	0	emergency; unexpectedness
+不時着	ふじちゃく		6	0	emergency landing; forced landing; crash landing
+不時着陸	ふじちゃくりく		0	0	emergency landing; forced landing; crash landing
+不次	ふじ		0	0	irregularity
+不自然	ふしぜん		7	0	unnatural; artificial; affected; strained
+不自由	ふじゆう		7	0	discomfort; inconvenience|poverty; want; destitution|disability; impairment (physical, mental, etc.)
+不実	ふじつ		1	0	perfidiousness; faithlessness; inconstancy; insincerity
+不手回し	ふてまわし		0	0	poor preparation; poor arrangements
+不手際	ふてぎわ		1	0	clumsiness; awkwardness; ineptitude
+不首尾	ふしゅび		0	0	failure; poor result|disfavour; disfavor; unpopularity
+不十分;不充分	ふじゅうぶん		7	0	insufficient; inadequate; imperfect
+不従順	ふじゅうじゅん		0	0	disobedience
+不祝儀	ぶしゅうぎ		0	0	sad occasion (esp. a funeral)
+不熟練	ふじゅくれん		0	0	unskillfulness
+不出来	ふでき		1	0	bad job; poor workmanship; bungle
+不純	ふじゅん		6	0	impure; adulterated; foul; mixed
+不純物	ふじゅんぶつ		1	0	foreign matter; impurities
+不順	ふじゅん		6	0	irregular; unseasonable; changeable; unsettled
+不所存	ふしょぞん		0	0	imprudence; indiscretion
+不所存者	ふしょぞんもの		0	0	thoughtless person
+不勝手	ふかって		0	0	inconvenience; hard living
+不承	ふしょう		0	0	dissent; disagreement; disapproval; objection
+不承諾	ふしょうだく		0	0	dissent; disagreement; disapproval; objection
+不承知	ふしょうち		0	0	dissent; disagreement; disapproval; objection
+不承認	ふしょうにん		0	0	disapproval; dissent; veto
+不承不承;不請不請;不祥不祥;不精不精	ふしょうぶしょう		0	0	reluctantly; grudgingly; unwillingly
+不消化	ふしょうか		0	0	indigestion
+不消化物	ふしょうかぶつ		0	0	indigestible materials
+不祥	ふしょう		0	0	disgraceful; inauspicious; ill-omened; ominous
+不祥事	ふしょうじ		5	0	scandal; deplorable event
+不肖	ふしょう		1	0	unworthy (of one's father, teacher, etc.)|I; me|incompetent; unskilled; inexperienced; foolish
+不肖私;不肖わたくし	ふしょうわたくし		0	0	I; me
+不詳	ふしょう		4	0	unknown; unidentified; unspecified
+不条理	ふじょうり		6	0	absurd; irrational; unreasonable; illogical|absurdity (philosophy)
+不浄	ふじょう		1	0	uncleanliness; dirtiness; impurity; filthiness|bathroom
+不浄場	ふじょうば		0	0	unclean place
+不信	ふしん		7	0	distrust; mistrust; disbelief; discredit|insincerity|impiety; faithlessness
+不信義	ふしんぎ		0	0	faithlessness; insincerity
+不信仰	ふしんこう		0	0	lack of faith; unbelief; impiety; infidelity
+不信実	ふしんじつ		0	0	insincerity; unfaithfulness
+不信者	ふしんじゃ		0	0	unbeliever
+不信心	ふしんじん		0	0	impiety; unbelief; infidelity
+不信任	ふしんにん		5	0	non-confidence; lack of confidence
+不信任案	ふしんにんあん		0	0	no-confidence motion
+不信任投票	ふしんにんとうひょう		0	0	nonconfidence vote
+不信用	ふしんよう		0	0	distrust; discredit
+不侵略	ふしんりゃく		0	0	nonaggression
+不寝の番	ねずのばん		0	0	sleepless vigil
+不審	ふしん		7	0	incomplete understanding; doubt; question; distrust
+不審火	ふしんび		1	0	fire under suspicious circumstances; arson
+不心得	ふこころえ		1	0	indiscretion; imprudence
+不振	ふしん		7	0	dullness; slump; stagnation; inactivity
+不真面目;不まじめ;不マジメ	ふまじめ=不真面目,不まじめ;ふマジメ=不マジメ		0	0	not serious; frivolous; insincere; unsteady
+不臣	ふしん		0	0	disloyalty; unfaithfulness
+不親切	ふしんせつ		6	0	unkindness; unfriendliness
+不身持ち	ふみもち		0	0	misconduct; profligacy; licentiousness
+不人気	ふにんき		4	0	unpopular
+不人情	ふにんじょう		0	0	unkindness; inhumanity; heartlessness
+不仁	ふじん		0	0	heartlessness; inhumanity
+不尽	ふじん		0	0	I'll write again soon (closure for a letter, etc.); more anon; sincerely yours; yours truly
+不図;不斗;不圖	ふと		5	1	suddenly; casually; accidentally; incidentally
+不随	ふずい		0	0	paralysis; palsy
+不随意	ふずいい		0	0	involuntary
+不随意筋	ふずいいきん		0	0	involuntary muscles
+不世出	ふせいしゅつ		1	0	rare; extraordinary; unparalleled; unparallelled
+不勢	ぶぜい		0	0	few; numerical inferiority
+不成功	ふせいこう		1	0	failure; abortive (attempt, action)
+不成績	ふせいせき		0	0	poor result; bad record; failure
+不成立	ふせいりつ		4	0	failure; rejection; rupture
+不整合	ふせいごう		0	0	inconsistency; mismatch; nonconformity; discordance|unconformity
+不整合人	ふせいごうじん		0	0	nonconformist; free-thinker
+不整脈	ふせいみゃく		4	0	irregular pulse; arrhythmia
+不正	ふせい		7	0	injustice; unfairness; wrongdoing; iniquity
+不正確	ふせいかく		1	0	uncertainty; inaccuracy; incorrectness
+不正規	ふせいき		0	0	irregularity
+不正規軍	ふせいきぐん		0	0	irregular forces; guerrillas
+不正規戦	ふせいきせん		0	0	unconventional warfare
+不正行為	ふせいこうい		0	0	unfair practices; wrongdoing; malpractice; cheating
+不正事件	ふせいじけん		0	0	scandal; bribery case; graft case
+不正乗車	ふせいじょうしゃ		0	0	unauthorized travel; riding without a valid ticket (e.g. on a train); stealing a ride
+不正直	ふしょうじき		0	0	dishonesty; untruthfulness
+不生産的	ふせいさんてき		0	0	unproductive; unfruitful
+不精巧	ふせいこう		0	0	clumsy; bungling
+不精者;無精者	ぶしょうもの		0	0	slouch; lazybones
+無精ひげ;無精髭;不精髭;不精ひげ	ぶしょうひげ		0	0	stubble; unshaven face; beard one has because one is too lazy to shave; 5-o'clock shadow
+不誠意	ふせいい		0	0	insincerity; dishonesty; untruthfulness; bad faith
+不誠実	ふせいじつ		0	0	insincerity; dishonesty; untruthfulness; bad faith
+不斉;不整	ふせい		0	0	irregularity; unevenness; asymmetry; lack of uniformity
+不摂生	ふせっせい		0	0	neglect of one's health; unhealthy living; intemperance
+不節制	ふせっせい		0	0	intemperance; excesses
+不宣	ふせん		0	0	I'll write again soon (closure for a letter, etc.); more anon; sincerely yours; yours truly
+不戦	ふせん		4	0	war renunciation; anti-war|bout cancelled due to absence of one of the wrestlers
+不戦勝	ふせんしょう		1	0	win by default
+不鮮明	ふせんめい		1	0	blur|blurred; indistinct
+不善	ふぜん		0	0	evil; sin; vice; mischief
+不善感	ふぜんかん		0	0	negative reaction; unsuccessful vaccination
+不全	ふぜん		5	0	partial; incomplete; imperfect
+不相応	ふそうおう		6	0	unsuited; inappropriate; improper; undeserved
+不側不離	ふそくふり		0	0	close relationship
+不即不離	ふそくふり		0	0	neutral; noncommittal
+不束	ふつつか		0	1	inexperienced; incompetent; inept; incapable
+不束者;ふつつか者	ふつつかもの		0	0	inexperienced person; incompetent person; ignoramus
+不測	ふそく		0	0	unexpected; unforeseen; accidental
+不足	ふそく		7	0	insufficiency; deficiency; shortage; lack|dissatisfaction; discontent; complaint
+不足勝	ふそくがち		0	0	needy circumstances
+不足前	たらずまえ		0	0	deficit; shortage
+不遜	ふそん		0	0	arrogance; insolence; disrespect
+不体裁	ふていさい		0	0	bad form or manners; indecency; impropriety
+不退	ふたい		0	0	determination
+不退転	ふたいてん		4	0	determination; conviction
+不達	ふたつ		0	0	nondelivery
+不断	ふだん		6	0	constant; persistent; unremitting; ceaseless|indecisiveness|usual; normal; everyday; habitual
+不知;不智	ふち		0	0	being unknown; not knowing|ignorance; foolishness
+不着	ふちゃく		0	0	nonarrival; nondelivery
+不仲	ふなか		4	0	discord; (on) bad terms (with)
+不忠	ふちゅう		0	0	disloyalty; infidelity
+不注意	ふちゅうい		6	0	carelessness; inattention; thoughtlessness
+不調	ふちょう		5	0	bad condition; not to work out (i.e. a deal); disagreement; break-off
+不調和	ふちょうわ		0	0	disharmony; discord; dissonance; incongruity
+不通	ふつう		6	0	suspension; interruption; stoppage; tie-up
+不貞	ふてい		0	0	unfaithfulness; infidelity; unchastity
+不貞寝;ふて寝	ふてね		0	0	sulking in bed; going to bed in a huff
+不定冠詞	ふていかんし		0	0	indefinite article
+不定期	ふていき		1	0	irregular; indeterminate; tramp (steamer)
+不定計量空間	ふていけいりょうくうかん		0	0	indefinite metric space
+不定詞	ふていし		0	0	infinitive
+不定法	ふていほう		0	0	infinitive mood
+不敵	ふてき		1	0	daring; fearless; intrepid; bold
+不適	ふてき		1	0	inadequacy; inappropriateness; unfitness; impropriety
+不適切	ふてきせつ		3	0	unsuitable; inappropriate; improper
+不適当	ふてきとう		4	0	inadequacy; inappropriateness; unfitness; impropriety
+不適任	ふてきにん		0	0	unfitness; incompetency
+不徹底	ふてってい		1	0	inconsistent; illogical; unconvincing; not thorough
+不渡り	ふわたり		4	0	non-payment; dishonouring (bill); dishonoring (bill); bouncing (cheque, check)
+不渡り手形	ふわたりてがた		1	0	dishonored bill; dishonoured bill
+不渡り小切手	ふわたりこぎって		0	0	dishonored check; dishonoured cheque
+不都合	ふつごう		6	0	inconvenient; inexpedient; unfavourable; troublesome|wrong; improper; objectionable; unjustifiable
+不倒翁	ふとうおう		0	0	tumbler; self-righting doll
+不党	ふとう		0	0	nonparticipation
+不凍	ふとう		0	0	ice-free; anti-freeze
+不凍液	ふとうえき		0	0	antifreeze; antifreezing solution
+不凍海	ふとうかい		0	0	ice-free sea
+不凍港	ふとうこう		0	0	ice-free port
+不凍剤	ふとうざい		0	0	antifreeze
+不当	ふとう		7	0	injustice; impropriety; unreasonableness; undeserved
+不当たり;不当り	ふあたり		0	0	failure; unpopularity
+不当利得	ふとうりとく		0	0	excessive profit
+不当廉売	ふとうれんばい		0	0	dumping
+不当労働行為	ふとうろうどうこうい		0	0	unfair labor practices; unfair labour practices
+不等	ふとう		0	0	inequality; disparity
+不等辺	ふとうへん		0	0	unequal sides
+不統一	ふとういつ		1	0	disunity; disharmony
+不透明	ふとうめい		7	0	opaque; obscure; murky; turbid|opacity; obscurity|unclear; unpredictable; uncertain
+不動	ふどう		5	0	immovable; motionless; firm; unwavering|Acala (Wisdom King); Fudō; fierce Buddhist deity
+不動産	ふどうさん		7	0	real estate
+不動産屋	ふどうさんや		5	0	real estate agent; realtor
+不動産業者	ふどうさんぎょうしゃ		0	0	real estate agent; realtor
+不動心	ふどうしん		0	0	imperturbability; steadfastness|cool head in an emergency; keeping one's calm (e.g. during a fight)
+不動明王	ふどうみょうおう		0	0	Acala (Wisdom King); Acalanatha; Fudō Myōō (Myō-ō); fierce Buddhist deity
+不同	ふどう		1	0	difference; diversity; irregularity; disorder
+不同意	ふどうい		1	0	disagreement; disapproval; objection; dissent
+不同化	ふどうか		0	0	nonassimilation
+不導性	ふどうせい		0	0	nonconductibility
+不導体	ふどうたい		0	0	nonconductor
+不道徳	ふどうとく		0	0	immorality; iniquity; impropriety
+不道理	ふどうり		0	0	unreasonableness; absurdity; irrationality
+不得意	ふとくい		6	0	one's weak point
+不得策	ふとくさく		0	0	unwise plan; bad policy; inexpediency
+不得手	ふえて		1	0	weak point; unskillfulness
+不得要領	ふとくようりょう		0	0	vague; ambiguous; noncommittal; off-point
+不徳	ふとく		1	0	lack of virtue; immorality; vice; depravity
+不徳漢	ふとくかん		0	0	crook; swindler
+不特定	ふとくてい		1	0	unspecified; random; indefinite
+不特定多数	ふとくていたすう		0	0	unspecified large number (of people)
+不届き	ふとどき		0	0	outrageous; reprehensible; rude; insolent
+不二	ふじ		0	0	being two sides of the same coin; being the same (while appearing different)|Very sincerely yours
+不入り	ふいり		0	0	small attendance; poor house
+不如意	ふにょい		0	0	contrary to one's wishes; gone awry; gone amiss|short of money; in financial difficulty
+不妊症	ふにんしょう		1	0	infertility; sterility; barrenness
+不認可	ふにんか		0	0	disapproval; rejection
+不認承	ふにんしょう		0	0	nonrecognition
+不熱心	ふねっしん		1	0	indifference; lack of enthusiasm; inattentiveness
+不燃	ふねん		1	0	incombustibility
+不燃性	ふねんせい		0	0	non-inflammability; incombustibility
+不納	ふのう		0	0	non-payment; default
+不能	ふのう		6	0	impossible; incapable (of doing); unable (to do)|incompetence; inability|impotence|having no solution (of an equation)
+不敗	ふはい		1	0	invincibility
+不買	ふばい		1	0	not buying
+不買同盟	ふばいどうめい		0	0	boycott; buyer's strike
+不発	ふはつ		4	0	misfire
+不発弾	ふはつだん		0	0	unexploded ordnance; unexploded shell; unexploded bomb; UXO
+不抜	ふばつ		0	0	firm; steadfast; indomitable; unswerving
+不備	ふび		6	0	defect; deficiency; imperfection; inadequacy|Yours in haste
+不必要	ふひつよう		6	0	unnecessary; needless
+不謬性	ふびゅうせい		0	0	papal infallibility
+不評	ふひょう		4	0	bad reputation; disgrace; unpopularity
+不評判	ふひょうばん		0	0	bad reputation; disgrace; unpopularity
+不品行	ふひんこう		0	0	unchastity; misconduct; dissipation; fornication
+不敏	ふびん		0	0	slowness; inertness|inability; lack of talent; dullness; stupidity
+不等号	ふとうごう		0	0	less-than sign or greater-than sign (< or >); inequality sign
+無風流;不風流	ぶふうりゅう		0	0	unrefined; tasteless; inelegant; prosaic
+不服	ふふく		7	0	dissatisfaction; discontent; disapproval; objection
+不服従	ふふくじゅう		0	0	insubordination; disobedience
+不払い	ふばらい		4	0	nonpayment; default
+不分割	ふぶんかつ		0	0	indivisibility
+不文	ふぶん		0	0	unwritten|illiterate; uneducated|poor writing
+不文法	ふぶんほう		0	0	unwritten law; common law
+不文明	ふぶんめい		0	0	indistinct; obscure
+不文律	ふぶんりつ		1	0	unwritten law; common law|unwritten rule
+不平	ふへい		6	0	discontent; dissatisfaction; complaint; grievance
+不平等	ふびょうどう		6	0	inequality; unfairness
+不平不満	ふへいふまん		0	0	discontent and grumbling
+不偏	ふへん		0	0	impartiality; neutrality; fairness
+不偏不党	ふへんふとう		1	0	impartiality; neutrality; independence
+不変	ふへん		6	0	eternal; everlasting; unchangeable; immutable|invariant
+不変性	ふへんせい		0	0	invariance
+不便	ふべん		6	0	inconvenience; inexpediency; unhandiness
+不勉強	ふべんきょう		0	0	idleness; lack of application; lazy study habits
+不法	ふほう		7	0	unlawful; illegal|unreasonable; outrageous; unjust; unwarranted
+不法移民	ふほういみん		0	0	illegal immigration|illegal immigrant
+不法集会	ふほうしゅうかい		0	0	unlawful assembly
+不法侵入	ふほうしんにゅう		0	0	trespassing; intrusion
+不法占有	ふほうせんゆう		0	0	unlawful detention (of shipping); unlawful occupation (of a house or land)
+不法入国	ふほうにゅうこく		0	0	illegal entry (intro a country); illegal immigration
+不本意	ふほんい		6	0	reluctant; unwilling; involuntary; unintentional
+不凡	ふぼん		0	0	uncommon; outstanding
+不磨	ふま		0	0	permanence; immortality
+不満	ふまん		7	0	dissatisfaction; discontent; displeasure; complaint
+不満足	ふまんぞく		1	0	dissatisfaction; discontent; displeasure
+不味	ふみ		0	0	distaste; unsavoriness; unsavouriness
+不味い	まずい;マズイ;マズい	i	5	1	bad (taste); unpalatable; unsavoury; unsavory|poor; unskillful; unskilful; bungling|ugly; unattractive; homely; plain|awkward; problematic; troublesome; unfavorable
+不眠	ふみん		6	0	sleeplessness; insomnia; wakefulness
+不眠症	ふみんしょう		1	0	sleeplessness; insomnia; wakefulness
+不眠不休	ふみんふきゅう		1	0	no sleep or rest; working day and night
+不名数	ふめいすう		0	0	abstract number
+不名誉	ふめいよ		1	0	dishonor; dishonour; disgrace; shame
+不明	ふめい		7	0	unclear; obscure; indistinct; uncertain|unknown; unidentified|ignorance; lack of wisdom; lack of insight
+不明確	ふめいかく		0	0	inaccurate; indistinct; imprecise; unclear
+不明瞭	ふめいりょう		0	0	dimness; obscurity; indistinctness; unclear
+不明朗	ふめいろう		0	0	gloominess; gloom|questionable; unfair; underhand
+不滅	ふめつ		1	0	immortal; undying; indestructible
+不毛	ふもう		6	0	barren; sterile; infertile|unproductive (e.g. discussion); fruitless
+不毛の地	ふもうのち		1	0	barren land; sterile soil; wasteland
+不問	ふもん		4	0	not asking (about); letting go unquestioned; disregarding; ignoring
+不問に付す	ふもんにふす	5	0	0	to ignore; to disregard; to overlook; to connive at
+不夜城	ふやじょう		0	0	nightless gay quarters; nightless city
+不愉快	ふゆかい		6	0	unpleasant; disagreeable; displeasing; uncomfortable
+不予	ふよ		0	0	indisposition; emperor's illness; unhappiness
+不用意	ふようい		4	0	unprepared|careless; imprudent; indiscreet; inadvertent
+不用品	ふようひん		0	0	disused article
+不養生	ふようじょう		0	0	neglect of health; intemperance
+不欄	ふらん		0	0	space without columns
+不利	ふり		7	0	disadvantage; handicap; unfavorable position
+不利益	ふりえき		6	0	disadvantage; handicap; drawback; inadvisability
+不履行	ふりこう		1	0	default; nonperformance
+不離	ふり		0	0	inseparability
+不流通	ふりゅうつう		0	0	nonnegotiable
+不慮	ふりょ		6	0	unforeseen; unexpected; sudden; accidental
+不良	ふりょう		7	0	bad; poor; inferior|delinquent; hoodlum; hooligan
+不良化	ふりょうか		0	0	degradation; downfall
+不良少年	ふりょうしょうねん		0	0	juvenile delinquent
+不良診断	ふりょうしんだん		0	0	trouble-shooting; fault analysis
+不良貸し付け	ふりょうかしつけ		0	0	bad debts
+不良導体	ふりょうどうたい		0	0	insulator; nonconductor; poor conductor
+不良品	ふりょうひん		3	0	inferior goods; defective product; defective goods
+不料簡;不量見;不了見	ふりょうけん		0	0	indiscretion; bad idea; thoughtlessness; indiscreetness
+不倫	ふりん		4	0	adultery; immorality; impropriety; (an) affair
+不倫罪	ふりんざい		0	0	(crime of) adultery
+不例	ふれい		0	0	indisposition; sickness
+不連続	ふれんぞく		0	0	discontinuity
+不労	ふろう		0	0	unearned
+不労所得	ふろうしょとく		0	0	unearned income
+不老	ふろう		1	0	perennial youth
+不老泉	ふろうせん		0	0	fountain of youth
+不老不死	ふろうふし		0	0	perpetual youth and longevity; immortality
+不和	ふわ		1	0	friction; discord; trouble; dissension
+不惑	ふわく		1	0	past forty; following right course
+不嗜	ぶたしなみ		0	0	poor preparation
+不埒;不埓	ふらち		0	0	lawless; outrageous; insolent; rude
+不撓	ふとう		0	0	unbending; inflexible; tenacity; indomitableness
+不撓不屈	ふとうふくつ		0	0	tenacity; indomitableness; dauntlessness; inflexibility
+不羈奔放	ふきほんぽう		0	0	free-spirited and uninhibited
+不躾;不仕付け;無躾	ぶしつけ		0	0	ill-bred; impolite; rude; impudent
+不逞	ふてい		0	0	insubordination; outlawry
+不銹鋼	ふしゅうこう		0	0	stainless steel
+付和雷同;附和雷同;不和雷同	ふわらいどう		0	0	following blindly; following suit without reflection
+富士山;不二山;不尽山	ふじさん;ふじやま		5	0	Mount Fuji; Mt. Fuji; Fujiyama; Fuji-san
+服	ふく		7	0	clothes (esp. Western clothes)|counter for doses of medicine, gulps of tea, drags of a cigarette, etc.
+服従	ふくじゅう		6	0	obedience; submission; resignation
+服飾	ふくしょく		6	0	clothing and accessories; attire
+服装	ふくそう		7	0	garments; attire
+服毒	ふくどく		0	0	taking poison
+服役	ふくえき		4	0	penal servitude; serving time in prison|military service|forced labor; compulsory service
+服薬	ふくやく		1	0	taking medicine
+服用	ふくよう		6	0	taking medicine; dosing
+朋輩;傍輩	ほうばい		0	0	comrade; friend; associate; colleague
+傍らに	かたわらに		0	0	beside; nearby
+傍観	ぼうかん		6	0	looking on; remaining a spectator
+傍観者	ぼうかんしゃ		0	0	onlooker; bystander
+傍訓	ぼうくん		0	0	marginal notes
+傍系	ぼうけい		0	0	collateral family; subsidiary line; affiliate|coset
+傍見	おかみ		0	0	looking on by an outsider
+脇見;わき見;傍視	わきみ;ぼうし=傍視		5	0	looking from the side|looking aside
+傍耳	かたみみ		0	0	things overheard
+傍若無人;旁若無人	ぼうじゃくぶじん		1	0	behaving outrageously as though there were no one around; acting without consideration for others; arrogance; audacity
+傍受	ぼうじゅ		1	0	interception; monitoring; tapping
+傍証;旁証	ぼうしょう		0	0	supporting evidence; corroboration
+傍人	ぼうじん		0	0	bystander
+傍線	ぼうせん		0	0	underline; side line (equivalent to underlining in vertically written text)
+傍聴	ぼうちょう		7	0	listening (to a lecture, hearing, parliament session, etc.); attending (without participating); sitting in (e.g. on a meeting); observing
+傍聴券	ぼうちょうけん		0	0	admission ticket
+傍聴人	ぼうちょうにん		0	0	observer; spectator (e.g. in court); (member of the) public; visitor
+傍聴席	ぼうちょうせき		0	0	visitor's gallery; seats for the public
+傍聴無料	ぼうちょうむりょう		0	0	admission free
+傍聴料	ぼうちょうりょう		0	0	admission fee
+傍点;旁点	ぼうてん		0	0	marks or dots written alongside a word to indicate stress or draw the reader's attention; emphasis mark|guiding marks written beside kanji to facilitate reading of kanbun
+無愛想;不愛想	ぶあいそう		1	0	unsociable; unfriendly; blunt; surly
+無遠慮;不遠慮	ぶえんりょ		0	0	rude; outspoken; presumptuous; cheeky
+無作法;不作法	ぶさほう		1	0	ill-mannered; rude
+無粋;不粋	ぶすい		1	0	boorish; inelegant; unpolished; unromantic
+名	な		7	0	name; given name|title|fame; renown; reputation|pretext; pretense; justification; appearance
+名もない;名も無い	なもない	i	0	0	unknown; obscure; insignificant
+名案	めいあん		6	0	good idea
+名医	めいい		1	0	noted doctor; excellent physician
+名家	めいか		1	0	distinguished family; noted family; noble family|family status in the Imperial Court|master (of a craft); expert
+名画	めいが		4	0	famous picture; masterpiece (painting)|film classic
+名鑑	めいかん		1	0	directory; list
+名義	めいぎ		7	0	name (esp. on a deed, contract, etc.)|moral duty|justification; pretext
+名義で	めいぎで		0	0	in someone (else's) name
+名曲	めいきょく		4	0	famous piece of music; excellent song; (musical) masterpiece
+名言	めいげん		1	0	wise saying; famous saying
+名工	めいこう		0	0	craftsman; skilled artisan
+名香	めいこう		0	0	fine incense
+名高い	なだかい	i	6	0	famous; noted; renowned; celebrated
+名作	めいさく		7	0	masterpiece
+名札	なふだ		6	0	name plate; name tag; label
+名産	めいさん		1	0	noted product; local specialty
+名残;名残り	なごり		6	0	remains; traces; vestiges; relics|(the sorrow of) parting|end
+名残惜しい;名残り惜しい	なごりおしい	i	5	0	reluctant (to part)
+名刺	めいし		7	0	business card
+名士	めいし		1	0	celebrity; personage
+名詞	めいし;なことば		6	0	noun
+名実	めいじつ		4	0	in name and in reality; nominally and virtually; form and contents
+名手	めいしゅ		4	0	master; expert|expert board game player (chess, go, shogi, etc.)
+名所	めいしょ;などころ		7	0	famous place|name of a part (of an instrument, etc.)|name and address
+名匠	めいしょう		0	0	master craftsman; skillful worker
+名称	めいしょう		7	0	name; title
+名乗り;名告り;名のり;名乗;名告	なのり		5	0	giving one's name (or rank, etc.); self-introduction|name readings of kanji
+名乗り出る	なのりでる	1	4	0	to introduce oneself; to announce oneself (e.g. as the person sought); to come forward (e.g. as a witness, with a claim, etc.)
+名乗る;名のる;名告る	なのる	5	4	0	to give one's name (as); to introduce oneself (as)|to claim to be; to call oneself; to wear the title of|to reveal oneself (as); to admit to being|to adopt as one's name; to take (a name)
+名状	めいじょう		0	0	description; describing; depicting
+名人	めいじん		7	0	master; expert
+名声	めいせい		6	0	fame; reputation; renown
+名折れ	なおれ		0	0	disgrace; discredit; dishonor; dishonour
+名前;名まえ	なまえ		7	0	name|given name; first name
+名前を馳せる;名前をはせる	なまえをはせる	1	0	0	to win fame; to make a name for oneself
+名前空間	なまえくうかん		0	0	namespace
+名著	めいちょ		6	0	famous book; masterpiece (literary work)
+名湯	めいとう		0	0	well-known hot spring
+名答	めいとう		0	0	correct answer
+名盤	めいばん		1	0	famous (musical) recording; famous record; excellent record
+名付ける;名づける	なづける	1	6	0	to name; to call; to christen; to term
+名付け親;名付親	なづけおや		1	0	godparent|first person to give something its name
+名物	めいぶつ		7	0	famous product; special product; speciality; specialty
+名文	めいぶん		1	0	famous literary composition
+名簿	めいぼ		7	0	register of names; list of names; roll; register
+名木;銘木	めいぼく		1	0	old tree of historical interest|excellent wood; precious woods; choice wood
+名目	めいもく;みょうもく		7	0	name; title; appellation; (something) nominal|(under the) pretext (of); pretense
+名門	めいもん		7	0	noted family; noble family|prestigious school, organization, business, etc.
+名誉	めいよ		7	0	honor; honour; credit; prestige
+名誉教授	めいよきょうじゅ		0	0	emeritus professor
+名誉市民	めいよしみん		0	0	honorary citizen
+名誉除隊	めいよじょたい		0	0	honorable discharge; honourable discharge
+名誉職	めいよしょく		1	0	honorary position
+名誉心	めいよしん		0	0	desire for fame
+銘酒;名酒	めいしゅ		0	0	famous brand of sake; choice sake
+銘茶;名茶	めいちゃ		0	0	fine tea; brand-name tea; famous tea; choice tea
+躍りかかる;躍り掛かる;躍り懸かる;躍り掛る;躍り懸る	おどりかかる	5	0	0	to spring at; to leap upon
+躍り込む	おどりこむ	5	0	0	to jump into; to rush into
+躍り上がる;踊り上がる;おどり上がる	おどりあがる	5	0	0	to spring up; to leap to one's feet; to jump up and down
+躍る;跳る	おどる	5	1	0	to jump up; to spring up; to leap|to move around; to bounce up and down|to pound (of one's heart, e.g. with excitement); to throb|to be messy (of handwriting); to be untidy
+躍起	やっき		4	0	desperate; frantic; excited; worked up
+躍進	やくしん		5	0	making rapid progress; making great advances; rush; dash
+躍動	やくどう		4	0	lively motion; throb
+躍如	やくじょ		1	0	vivid; lifelike; graphic
+融解	ゆうかい		0	0	fusion; melting; liquefaction
+融合	ゆうごう		4	0	agglutination; adhesion; fusion; combination
+融資	ゆうし		5	0	financing; loan
+融除	ゆうじょ		0	0	ablation shield (rocket)
+融雪	ゆうせつ		1	0	melted snow; melting of snow
+融通がきく;融通が利く	ゆうずうがきく	5	0	0	to be flexible; to be accommodating
+溶かす;解かす;融かす;熔かす;鎔かす	とかす	5	6	0	to dissolve|to melt
+溶く;融く;鎔く;熔く	とく	5	5	0	to dissolve (paint); to scramble (eggs); to melt (metal, etc.); to mix (water with flour, etc.)
+溶ける;融ける;解ける;熔ける;鎔ける	とける	1	5	0	to melt; to thaw; to fuse|to dissolve
+溶け合う;溶合う;融け合う	とけあう	5	1	0	to melt together
+溶け込む;解け込む;融け込む;溶込む;解込む;溶けこむ;とけ込む	とけこむ	5	6	0	to melt into; to dissolve into; to merge into|to blend into (surroundings); to fit in; to adapt to; to integrate
+竜宮;龍宮	りゅうぐう		1	0	Palace of the Dragon King; palace from the story of Urashima Tarō (said to be located at the bottom of the sea)
+竜舌蘭;龍舌蘭	りゅうぜつらん;リュウゼツラン		0	1	agave; maguey|American aloe; century plant (Agave americana)
+竜舟;龍舟	りゅうしゅう		0	0	dragon boat (long 22-person canoe used for racing)
+竜神;龍神	りゅうじん		0	0	dragon god; dragon king|naga
+緑青	ろくしょう;りょくしょう		1	0	verdigris; green rust; copper rust
+櫓;艪	ろ		0	0	Japanese scull (oar attached to the rear of the boat by a traditional peg-in-hole oarlock)
+炉端	ろばた		0	0	fireside; hearth; by the fire
+炉端焼き	ろばたやき		0	0	food cooked on a grill in front of customers
+路肩	ろかた;ろけん		1	0	shoulder (of a road); berm
+路線	ろせん		5	0	route (bus, train, air, etc.); line|line (taken by a group, organization, etc.); policy; course
+路地;露地;露路	ろじ		6	0	alley; alleyway; lane|bare earth (i.e. ground not covered by a roof); open field; outdoors (non-greenhouse cultivation of crops)|teahouse garden|path through a gate (or through a garden, etc.)
+路傍	ろぼう		1	0	roadside
+露営	ろえい		0	0	bivouac
+露語	ろご		0	0	Russian (language)
+露光	ろこう		1	0	(photographic) exposure
+露骨	ろこつ		6	0	open; unconcealed; undisguised; blatant|broad; lewd; indecent; crude
+露出	ろしゅつ		1	0	exposure; laying bare; baring (e.g. skin)|(photographic) exposure
+露出症	ろしゅつしょう		0	0	exhibitionism
+露呈	ろてい		1	0	exposure; disclosure
+露天	ろてん		1	0	open air
+露天風呂	ろてんぶろ		0	0	open air bath; rotemburo
+露店	ろてん		4	0	street stall; stand; booth
+労	ろう		4	0	labor; labour; toil; trouble
+労銀	ろうぎん		0	0	wages; labor wages; labour wages
+労苦	ろうく		1	0	labor; labour; toil; hardship
+労功	ろうこう		0	0	meritorious deed
+労災	ろうさい		5	0	work-related injury; work-related illness; work-related death; on-the-job accident|workers' compensation insurance
+労災保険	ろうさいほけん		1	0	worker's accident insurance
+労作	ろうさく		4	0	toil; labor; labour; laborious task|painstaking piece of work; (a) work involving considerable effort
+労作教育	ろうさくきょういく		0	0	manual training
+労使	ろうし		5	0	labour and management; labor and management
+労資	ろうし		0	0	capital and labor; capital and labour; capitalists and laborers; capitalists and labourers
+労組	ろうそ;ろうくみ		5	0	labor union; labour union; trade union
+労賃	ろうちん		1	0	wages
+労働委員会	ろうどういいんかい		1	0	labor-relations board; labour-relations board
+労働運動	ろうどううんどう		4	0	labour movement; labor movement
+労働運動者	ろうどううんどうしゃ		0	0	labor agitator; labour agitator
+労働歌	ろうどうか		0	0	work song
+労働階級	ろうどうかいきゅう		0	0	working classes
+労働攻勢	ろうどうこうせい		0	0	labor offensive; labour offensive
+労働災害	ろうどうさいがい		0	0	work-related injury or death
+労働祭	ろうどうさい		0	0	Labor Day; May Day
+労働市場	ろうどうしじょう		0	0	labor market; labour market
+労働時間	ろうどうじかん		0	0	working hours; man-hours
+労働者;労動者	ろうどうしゃ		7	0	employee; worker|laborer (labourer); blue-collar worker
+労働収容所	ろうどうしゅうようしょ		0	0	labor camp; labour camp
+労働省	ろうどうしょう		5	0	Ministry of Labour (now Ministry of Health, Labour and Welfare)
+労働条件	ろうどうじょうけん		5	0	working conditions
+労働組合	ろうどうくみあい		5	0	labor union; labour union; trade union
+労働争議	ろうどうそうぎ		1	0	labor dispute; labour dispute; industrial dispute; strike
+労働大臣	ろうどうだいじん		0	0	Minister of Labour
+労働党	ろうどうとう		5	0	Labour Party; Labor Party; worker's party
+労働同盟	ろうどうどうめい		0	0	labor federation; labour federation
+労働力	ろうどうりょく		3	0	labor; labour; manpower; working force
+労農	ろうのう		1	0	workers and farmers
+労農政府	ろうのうせいふ		0	0	Soviet Government
+労農党	ろうのうとう		0	0	labor-farmer party; labour-farmer party
+労務	ろうむ		4	0	labor; labour; work; service
+労務者	ろうむしゃ		0	0	laborer; labourer; workman
+労役	ろうえき		0	0	work; labor; labour; toil
+労役場	ろうえきじょう		0	0	prison labor camp; prison labour camp
+労力	ろうりょく		6	0	labour; labor; effort; toil
+労連	ろうれん		5	0	labour union; labor union
+廊下	ろうか		7	0	corridor; hallway; passageway
+弄する	ろうする	s	0	0	to play with; to joke; to use (esp. trick, sophistry, etc.)|to deride; to scoff at; to make fun of
+朗詠	ろうえい		1	0	recitation (of Japanese or Chinese poem)
+朗読	ろうどく		7	0	reading aloud; recitation
+朗報	ろうほう		4	0	good news
+楼閣	ろうかく		4	0	multistoried building
+楼門	ろうもん		0	0	two-storied gate; tower gate
+浪人;牢人	ろうにん		6	0	ronin; masterless samurai|high school graduate waiting for another chance to enter university after having failed the yearly entrance examination|person out of work; jobless person
+浪人生	ろうにんせい		0	0	student waiting for another chance to enter university after having failed the yearly entrance examination
+浪費	ろうひ		6	0	waste; extravagance
+ロマン主義;ローマン主義;浪漫主義	ロマンしゅぎ=ロマン主義,浪漫主義;ローマンしゅぎ=ローマン主義,浪漫主義		0	0	romanticism
+ロマン的;ローマン的;浪漫的	ロマンてき=ロマン的,浪漫的;ローマンてき=ローマン的,浪漫的		0	0	romantic (school)
+ロマン派;ローマン派;浪漫派	ロマンは=ロマン派,浪漫派;ローマンは=ローマン派,浪漫派		0	0	romantic school; romanticism
+漏洩;漏えい;漏泄	ろうえい;ろうせつ=漏洩,漏泄		3	0	leak (of secrets, information, etc.); disclosure; divulging|leak (of gas, liquid, etc.); leakage; escape (of gas); coming through (of light)
+漏出	ろうしゅつ		1	0	leaking out; leak
+漏水	ろうすい		0	0	water leakage; water leak
+漏電	ろうでん		0	0	short circuit; leakage (of electricity); electrical fault
+漏斗	じょうご;ろうと;ロート		0	0	funnel
+漏話	ろうわ		0	0	cross talk
+牢屋	ろうや		0	0	jail; gaol; jailhouse
+狼煙;烽火;狼烟	のろし;ろうえん=狼煙,狼烟;ほうか=烽火		0	0	beacon; skyrocket; signal fire; smoke signals|starting shot; starting signal
+狼狽	ろうばい		0	0	confusion; dismay; consternation; panic
+狼藉	ろうぜき;ろうじゃく		0	0	disorder; confusion|violence; outrage; riot
+狼藉者	ろうぜきもの		0	0	rioter; ruffian
+老翁	ろうおう;おじ		0	0	old man
+老朽	ろうきゅう		5	0	decrepitude; senescence; superannuation
+老後	ろうご		7	0	old age
+老巧;老功	ろうこう		0	0	experienced; seasoned; veteran
+老妻	ろうさい		0	0	old woman
+老子	ろうし		1	0	Laozi; Lao Tzu; Lao Tse
+老若男女	ろうにゃくなんにょ;ろうじゃくだんじょ		3	0	men and women of all ages
+老人	ろうじん		7	0	old person; senior citizen; the aged; the elderly
+老人ホーム	ろうじんホーム		5	0	retirement home; old people's home; senior citizens' home
+老人性	ろうじんせい		4	0	senile
+老衰	ろうすい		5	0	senility; senile decay; infirmity (through age)
+老婆	ろうば		1	0	old woman
+老婆心	ろうばしん		0	0	solicitude; consideration; concern; (excessive) kindness
+老齢	ろうれい		4	0	advanced age; senility
+聾する	ろうする	s	0	0	to deafen
+聾唖;聾啞	ろうあ		0	0	deafness|deaf-mutism; deaf-mute
+聾唖学校;ろうあ学校;聾啞学校	ろうあがっこう		0	0	school for the deaf and dumb
+ろうあ者;聾唖者;聾啞者	ろうあしゃ		0	0	deaf and mute person
+ろう学校;聾学校	ろうがっこう		0	0	school for the deaf
+聾者;ろう者	ろうしゃ		0	0	deaf person
+蝋	ろう;ロウ		1	1	wax
+蝋燭;蠟燭	ろうそく;ローソク;ロウソク		5	1	candle
+蝋人形;ろう人形;ロウ人形	ろうにんぎょう=蝋人形,ろう人形;ロウにんぎょう=ロウ人形		0	0	waxwork; wax model
+郎党;郎等	ろうどう;ろうとう		0	0	vassals; retainers; followers
+六角	ろっかく		1	0	hexagon
+六角形	ろっかっけい;ろっかくけい		0	0	hexagon
+六角堂	ろっかくどう		0	0	hexagonal building
+六感	ろっかん		0	0	the six senses
+６月;六月	ろくがつ		5	0	June|sixth month of the lunar calendar
+六根清浄	ろっこんしょうじょう		0	0	purification of the six roots of perception
+六三制	ろくさんせい		0	0	six-three system of education (six years of elementary school, followed by three years of junior high school)
+六十四分音符	ろくじゅうしぶおんぷ		5	0	64th note; hemidemisemiquaver; semidemisemiquaver
+六十余州	ろくじゅうよしゅう		0	0	66-odd provinces of old Japan; 60-odd states
+六重唱	ろくじゅうしょう		0	0	vocal sextet
+六重奏	ろくじゅうそう		0	0	instrumental sextet
+六書	りくしょ;りきしょ;ろくしょ		0	0	the six classes of (kanji) characters|Hexateuch (first six books of the Hebrew Bible)
+六情	ろくじょう		0	0	the six emotions (joy, anger, sorrow, pleasure and love, and hatred)
+六親	ろくしん		0	0	the six blood relations
+六大州	ろくだいしゅう		0	0	the six continents; Asia, Africa, North America, South America, Europe and Australia
+六百六号	ろっぴゃくろくごう		0	0	arsphenamine; compound 606; salvarsan
+六部	ろくぶ		0	0	six copies|Buddhist pilgrim (carrying 66 copies of the Lotus Sutra to be left at sites across Japan)
+六分儀	ろくぶんぎ		0	0	sextant
+六辺形	ろくへんけい		0	0	hexagon
+六方	ろっぽう		0	0	the six directions (north, south, east, west, up, and down)|hexagonal
+六法	ろっぽう		0	0	six codes (constitution, civil code, criminal code, commercial code, code of civil procedure, code of criminal procedure)|Compendium of Laws
+六法全書	ろっぽうぜんしょ		0	0	compendium of laws; statute books; complete book of the Six Codes
+六本	ろっぽん		0	0	six (long cylindrical things)
+六連発	ろくれんぱつ		0	0	six-chambered (revolver)
+六腑;六府	ろっぷ		0	0	the six internal organs (large intestine, small intestine, gallbladder, stomach, san jiao, urinary bladder)
+録音	ろくおん		7	0	(audio) recording
+録音テープ	ろくおんテープ		6	0	audio tape; magnetic tape
+録画	ろくが		7	0	(video) recording
+論じる	ろんじる	1	6	0	to discuss; to talk about; to deal with (a topic)|to argue; to dispute|to take into consideration; to make an issue of
+論じ尽くす	ろんじつくす	5	1	0	to deal exhaustively with
+論ずる	ろんずる	1	6	0	to discuss; to talk about; to deal with (a topic)|to argue; to dispute|to take into consideration; to make an issue of
+論外	ろんがい		4	0	out of the question; outrageous; impossible|irrelevant; not pertinent
+論議	ろんぎ		5	0	discussion; argument; debate
+論客	ろんきゃく;ろんかく		4	0	controversialist
+論究	ろんきゅう		0	0	discuss thoroughly; deal exhaustively with
+論拠	ろんきょ		4	0	grounds of an argument
+論考;論攷	ろんこう		1	0	study (of something); discussion; discourse
+論旨	ろんし		1	0	point of an argument; drift of an argument
+論者	ろんしゃ;ろんじゃ		5	0	advocate; disputant; debater|(present) writer; author
+論証	ろんしょう		1	0	proof; certain truth; demonstration; argumentation
+論説	ろんせつ		5	0	editorial; dissertation
+論戦	ろんせん		5	0	verbal dispute
+論争	ろんそう		7	0	dispute; controversy
+論争者	ろんそうしゃ		0	0	disputant
+論断	ろんだん		0	0	conclusion; verdict
+論調	ろんちょう		4	0	tone (of argument); tenor; drift
+論点	ろんてん		4	0	point in question (at issue)
+論破	ろんぱ		0	0	defeating an argument; winning an argument; refutation; confutation
+論判	ろんぱん		0	0	argument; disputation
+論評	ろんぴょう		4	0	comment; criticism
+論文	ろんぶん		7	0	thesis; essay; treatise; paper
+論理	ろんり		7	0	logic|logical
+論理演算	ろんりえんざん		0	0	logic operation; logical operation
+論理回路	ろんりかいろ		0	0	logic device; logic circuit
+論理素子	ろんりそし		0	0	gate; logic element
+論理的	ろんりてき		6	0	logical
+脇役;傍役;わき役	わきやく		6	0	supporting role (actor); minor role
+匍匐;蒲伏	ほふく		0	0	creeping; crawling; sneaking
+壟断	ろうだん		0	0	monopoly
+濾過;ろ過	ろか		0	0	filtration; filtering; percolation
+濾紙;ろ紙	ろし		0	0	filter paper
+碌でなし;陸でなし;碌で無し;ろくで無し	ろくでなし;ロクデナシ		0	1	bum; good-for-nothing; ne'er-do-well
+碌に;陸に	ろくに		5	1	(not) well; (not) enough; (im)properly; (in)sufficiently
+稍;漸	やや		5	1	a little; partially; somewhat; slightly
+籠城;篭城;ろう城	ろうじょう		0	0	holding a castle (during a siege); holing up|confinement (to one's home); staying at home; staying indoors
+緞子;鈍子	どんす		0	0	silk damask; satin damask
+不甲斐ない;不甲斐無い;腑甲斐ない;腑甲斐無い	ふがいない	i	0	0	good-for-nothing; spineless; gutless; spiritless
+芍薬	しゃくやく;シャクヤク		0	1	Chinese peony (Paeonia lactiflora)
+盧溝橋;蘆溝橋	ろこうきょう		0	0	Marco Polo Bridge (China)
+螻蛄;螻	けら;おけら=螻蛄;ろうこ=螻蛄;ケラ;オケラ		0	1	mole cricket (esp. the Oriental mole cricket, Gryllotalpa orientalis)|being penniless; being broke
+蠍	さそり;サソリ		0	1	scorpion (Scorpiones spp.)
+さそり座;蠍座;サソリ座;蝎座	さそりざ=さそり座,蠍座,蝎座;サソリざ=サソリ座		0	0	Scorpio (constellation); the Scorpion
+轆轤	ろくろ		0	0	lathe|potter's wheel|windlass; pulley
+逍遥;逍遙	しょうよう		1	0	ramble; saunter; walk; wander
+霍乱	かくらん		0	0	sunstroke; heatstroke
+驢馬	ろば;ロバ		0	1	donkey; ass
+鈍い	にぶい	i	6	0	dull (e.g. a knife); blunt|thickheaded; obtuse; stupid|dull (sound, color, etc.); dim (light)|slow; sluggish; inert; lethargic|insensitive; dull (e.g. reflexes); unperceptive; unfeeling
+鈍る	にぶる;なまる	5	1	0	to become blunt; to grow dull|to become less capable; to weaken; to falter
+不器用者	ぶきようもの		0	0	bungler
+不器量;不縹緻	ふきりょう;ぶきりょう		0	0	ugliness; homeliness|lack of ability; incompetence
+不具	ふぐ		0	0	deformity; distortion; disability; cripple|word written at the end of a letter
+不治	ふじ;ふち		1	0	incurability
+不寝番	ねずばん;ふしんばん		0	0	sleepless vigil; night watch; vigilance
+不揃い;不ぞろい	ふぞろい;ふそろい=不揃い		0	0	uneven; irregular; non-uniform; unsorted
+不知火	しらぬい;しらぬひ		1	0	phosphorescent light; mysterious lights on the sea; sea fire
+不定	ふじょう;ふてい		5	0	uncertainty; insecurity; inconstancy; indefinite
+不適格	ふてきかく;ふてっかく		0	0	disqualification; unfitness; noncompliance
+不日	ふじつ		0	0	in a few days; at an early date
+不面目	ふめんぼく;ふめんもく		0	0	shame; disgrace
+不用心;無用心	ふようじん=不用心;ぶようじん		0	0	insecurity; carelessness
+はた目;傍目	はため		0	0	outsider's perspective; as seen by an observer
+融通	ゆうずう;ゆうづう;ゆずう		6	0	lending (money); finance; loan|adaptability; versatility; flexibility; accommodation
+竜顔;龍顔	りゅうがん;りょうがん		0	0	Imperial countenance; face of the Emperor
+竜虎;龍虎	りゅうこ;りょうこ		0	0	dragon and tiger; two mighty rivals
+老若	ろうにゃく;ろうじゃく		6	0	young and old; all ages
+老弱	ろうじゃく		0	0	infirmities of old age
+老舗;老鋪	しにせ=老舗;ろうほ		4	0	long-established shop; shop of long standing; old shop
+六;６;陸	ろく;む;むう		7	0	six
+肋骨;あばら骨;ろっ骨	あばらぼね=肋骨,あばら骨;ろっこつ=肋骨,ろっ骨		0	0	rib|frame (of a ship)
+匍球	ほきゅう		0	0	grounder
+植木;植え木	うえき		6	0	garden shrubs; trees; potted plant
+植え付ける;植えつける;植付ける	うえつける	1	1	0	to plant; to transplant|to instil (idea, feeling, etc.)
+岡惚;傍惚れ;岡惚れ	おかぼれ		0	0	unrequited love; illicit love; secret affections
+岡目八目;傍目八目	おかめはちもく		0	0	bystander's vantage point; outsider's better grasp of the situation|onlookers see more of the game than the players do; people watching a game of go see 8 moves further ahead
+収める;納める	おさめる	1	6	0	to dedicate; to make an offering; to pay (fees)|to supply|to store|to finish; to bring to a close|to restore (something to its place)
+踊り字;踊字;躍り字;躍字	おどりじ		0	0	iteration mark (used to represent repetition of the previous character); ditto mark
+旁;旁々;旁旁;傍	かたがた		0	1	incidentally; at the same time
+傍ら;側ら;傍;旁;側;脇	かたわら		4	0	side; edge; beside; besides|while (doing); in addition to; at the same time
+悍馬;駻馬	かんば		0	0	unruly horse; unmanageable horse; unbroken horse
+再々;再再	さいさい		1	0	often; frequently
+損なう;害う;損う	そこなう	5	6	0	to harm; to hurt; to injure; to damage|to fail to ...; to miss one's opportunity to ...
+側杖;傍杖;そば杖	そばづえ		0	0	blow received by a bystander; getting dragged in to somebody else's fight
+不意打ち;不意討ち	ふいうち		1	0	surprise attack; surprise visit; catching a person off guard
+不活発;不活溌	ふかっぱつ		0	0	dull; slow; sluggish; inactive
+不羈;不羇	ふき		0	0	freedom; liberty; independence
+不帰	ふき		0	0	returning no more (usu. of a person who has died); dying
+不幸せ;不仕合わせ	ふしあわせ		5	0	unhappiness; misfortune; ill luck
+不始末;不仕末	ふしまつ		6	0	omission; failure; incompleteness|irregularity; mismanagement; misconduct; malpractice
+不審尋問;不審訊問	ふしんじんもん		0	0	police questioning (of a suspicious person)
+普段着;ふだん着;不断着	ふだんぎ		6	0	everyday clothes; ordinary clothes; casual wear; informal dress
+不釣合い;不釣り合い;不釣合	ふつりあい		4	0	imbalance; disproportion; disparity; mismatch
+ふて腐れる;不貞腐れる	ふてくされる	1	0	1	to become sulky; to become irresponsible (due to disgruntlement)
+不妊;不姙	ふにん		4	0	infertility; sterility; barrenness
+不憫;不愍;不便	ふびん		0	0	poor; pitiful; piteous; pitiable
+不行き届き;不行届き	ふゆきとどき		1	0	negligence; carelessness; incompetence; mismanagement
+不要	ふよう		7	0	unnecessary; unneeded
+不用	ふよう		0	0	disused; unused|useless; wasteful; of no use
+不漁	ふりょう		1	0	poor catch (fishing)
+無様;不様	ぶざま		0	0	unshapely; unsightly; clumsy; unpresentable
+無精;不精	ぶしょう		6	0	indolence; laziness; sloth
+不調法;無調法	ぶちょうほう		0	0	impoliteness; carelessness; misconduct; clumsiness
+傍注;旁註;傍註	ぼうちゅう		0	0	marginal notes; side notes; gloss
+苗字;名字	みょうじ		6	0	surname; family name
+労働;労動	ろうどう		7	0	manual labor; manual labour; toil; work|Labour Party
+朗々;朗朗	ろうろう		0	0	clear; sonorous; full-sounding; resonant
+労々;労労	ろうろう		0	0	tired out
+濾過器;ろ過器;瀘過器	ろかき		0	0	strainer; colander; filter
+露見;露顕	ろけん		6	0	discovery (of a plot, misdeed, etc.); detection; exposure; disclosure
+露国;魯国	ろこく		0	0	Russia
+ろれつが回らない;呂律が回らない	ろれつがまわらない	i	0	0	speaking inarticulately (slurring, lisping, etc.)
+老師	ろうし		1	0	old priest; sage; (Zen) teacher
+知らず知らず;知らず識らず;不知不識	しらずしらず		5	0	unconsciously; unwittingly; unawares
+損する	そんする	s	5	0	to lose (money, etc.)|to waste one's (time, etc.); to have one's efforts come to naught
+不意に	ふいに		5	0	suddenly; abruptly; unexpectedly
+不燃物	ふねんぶつ		5	0	non-inflammables; incombustible (usu. waste)
+認め	みとめ		6	0	approval; acceptance; recognition; acknowledgement|private seal; signet
+認め印;認印	みとめいん		5	0	private seal; personal seal; unregistered seal; informal seal
+名月;明月	めいげつ		6	0	harvest moon (trad. 15th day of the 8th lunar month)|bright moon; full moon
+老化	ろうか		6	0	ageing; aging; senile deterioration
+老眼	ろうがん		5	0	presbyopia; age-related longsightedness; farsightedness
+碌な;陸な	ろくな		5	1	satisfactory; decent
+路上	ろじょう		7	0	on the road; on the street; in the street|on the way
+ロケット弾	ロケットだん		3	0	rocket
+鈍	どん;のろ		1	0	dull; slow; stupid; dull-brained
+不分明	ふぶんめい		0	0	obscure; vague
+老練	ろうれん		1	0	experienced; veteran; skilled; expert
+服喪	ふくも		1	0	going into mourning
+校合;挍合	きょうごう;こうごう		0	0	collation; examining and comparing
+納受	のうじゅ		0	0	acceptance; reception
+納骨	のうこつ		1	0	placing (a person's) ashes inside a funerary urn (or a tomb or ossuary); depositing ashes
+朗吟	ろうぎん		0	0	recitation; singing
+鹵獲	ろかく		0	0	capture (of enemy weapons, supplies, etc.); seizure; plunder
+論及	ろんきゅう		0	0	mention; reference to; touching upon
+篭絡;籠絡;ろう絡	ろうらく		0	0	inveigling; ensnaring; enticement; cajoling
+老成	ろうせい		0	0	mature; becoming precocious
+再調	さいちょう		0	0	reexamination; reinvestigation
+鈍才	どんさい		0	0	stupidity; dull person; dullness
+服地	ふくじ		1	0	cloth; dress material; clothing fabric
+服務	ふくむ		1	0	duty; public service
+服罪;伏罪	ふくざい		0	0	penal servitude; submitting to a sentence; pleading guilty
+不協和音	ふきょうわおん		4	0	discord; dissonance; cacophony|discord (in a relationship); disagreement; disharmony
+老父	ろうふ		0	0	old father
+老婦	ろうふ		4	0	old woman
+老夫婦	ろうふうふ		4	0	old couple; elderly couple
+老人力	ろうじんりょく		0	0	grey power; gray power
+植物質	しょくぶつしつ		0	0	vegetable matter
+竜;龍	りゅう;たつ;りょう		5	0	dragon (esp. a Chinese dragon)|naga; semi-divine human-cobra chimera in Hindu and Buddhist mythology|promoted rook
+	ロードデンドロン		0	0	rhododendron
+六連星	ろくれんせい		0	0	The Pleiades
+植え込み;植込み;植込	うえこみ		1	0	thick growth of plants; plantation; shrubbery; thicket
+老母	ろうぼ		1	0	old mother; aged mother
+露命	ろめい		0	0	transient life; ephemeral existence
+名分	めいぶん		1	0	moral duty; moral obligations|justification; pretext; just cause
+名花	めいか		0	0	celebrated flower; beautiful woman
+銘菓;名菓	めいか		0	0	excellent sweet; confection of an established name
+名君;明君	めいくん		1	0	wise ruler; enlightened monarch; benevolent lord
+名勝	めいしょう		1	0	place of scenic beauty; scenic spot; beauty spot
+名刀	めいとう		0	0	famous sword; excellent sword
+名誉毀損;名誉棄損;名誉き損	めいよきそん		0	0	libel; defamation; slander; character assassination
+名優	めいゆう		4	0	great actor; famous actor; star
+納戸	なんど		1	0	storage room; storeroom; closet|grayish blue
+名指し	なざし		4	0	calling by name; designation; nomination
+躍り	おどり		4	0	leaping; jumping; spring; exciting
+老木	ろうぼく		1	0	old tree
+老眼鏡	ろうがんきょう		1	0	reading (farsighted) glasses; spectacles for the aged
+牢獄	ろうごく		1	0	prison; jail; gaol
+老嬢	ろうじょう		0	0	elderly spinster
+老骨	ろうこつ		0	0	one's old bones; old man
+六面体	ろくめんたい		0	0	hexahedron
+籠居	ろうきょ		0	0	staying at home or indoors; living in seclusion; retirement
+路面	ろめん		4	0	road surface
+老年	ろうねん		4	0	old age
+呂律	ろれつ		0	0	articulation
+浪々;浪浪	ろうろう		0	0	wandering; jobless; unemployed
+炉心	ろしん		4	0	nuclear reactor core
+露点	ろてん		0	0	dew point
+露天掘り;露天掘	ろてんぼり		0	0	open-cut or open-air (strip) mining
+路用	ろよう		0	0	travelling expenses; traveling expenses
+六曜	ろくよう		0	0	Japanese calendar's six labels, indicating how auspicious each day is
+再配布	さいはいふ		0	0	redistribution
+名聞	めいぶん;みょうもん		0	0	reputation
+融和	ゆうわ		5	0	harmony; reconciliation
+融点	ゆうてん		0	0	fusion point; melting point
+再開発	さいかいはつ		5	0	redevelopment
+再認識	さいにんしき		1	0	recognizing anew; seeing something in a new light
+	ロッシーニ		0	0	Rossini
+植生	しょくせい		0	0	vegetation
+名利	めいり;みょうり		0	0	fame and fortune
+朗唱;朗誦	ろうしょう		0	0	recitation; chant
+無沙汰;不沙汰	ぶさた		0	0	not writing or contacting for a while; neglecting to write (call, visit, etc.); failing to write (call, visit, etc.); long silence
+損金	そんきん		1	0	financial loss
+損害額	そんがいがく		0	0	amount of damages or loss
+損益分岐点	そんえきぶんきてん		0	0	break-even point
+損益計算書	そんえきけいさんしょ		0	0	profit and loss statement
+損益勘定	そんえきかんじょう		0	0	profit and loss account
+損料	そんりょう		0	0	rental fee
+傍白	ぼうはく		0	0	(theatrical) aside
+傍流	ぼうりゅう		0	0	branch; tributary
+傍題	ぼうだい		0	0	subtitle (e.g. of a book)
+鈍刀	どんとう		0	0	dull or blunt sword
+鈍色	にびいろ;にぶいろ;どんじき		0	0	dark gray; dark grey|donjiki (clerical dress)
+鈍角三角形	どんかくさんかくけい		0	0	obtuse triangle
+鈍足	どんそく		0	0	slow-footed
+鈍物	どんぶつ		0	0	blockhead; a fool
+鈍根	どんこん		0	0	slow-witted
+不見転;見ず転	みずてん		0	0	acting on an impulse; doing something without considering the consequences|loose morals (e.g. of a geisha); easy virtue
+融通手形	ゆうずうてがた		0	0	an accommodation bill
+融通無碍;融通無礙	ゆうずうむげ;ゆうづうむげ		0	0	free, unfettered and flexible; versatile; adaptable
+融解点	ゆうかいてん		0	0	melting point
+融解熱	ゆうかいねつ		0	0	the heat of fusion
+認可証	にんかしょう		0	0	license; licence; certificate; charter
+認知科学	にんちかがく		0	0	cognitive science
+認容	にんよう		1	0	acknowledgement; acknowledgment
+認証官	にんしょうかん		0	0	official whose appointment and dismissal requires Imperial acknowledgement (acknowledgment)
+認識不足	にんしきぶそく		0	0	lack of knowledge or understanding
+認識票	にんしきひょう		0	0	identification tag
+認識論	にんしきろん		0	0	epistemology
+醍醐	だいご		1	0	ghee (held to be the greatest of all flavours); the ultimate truth of Buddhism; nirvana
+論弁	ろんべん		0	0	argument
+論功行賞	ろんこうこうしょう		1	0	conferral of honors (honours), according to merits
+論告	ろんこく		4	0	prosecutor's closing argument
+論法	ろんぽう		1	0	logic; reasoning; argument; line of argument
+論定	ろんてい		0	0	discussing and deciding
+論述	ろんじゅつ		0	0	statement (of a carefully reasoned logical argument); dissertation; enunciation; setting forth
+論陣	ろんじん		1	0	(construction of an) argument
+論理学	ろんりがく		0	0	(study of) logic
+論策	ろんさく		0	0	(written) treatment of current events
+論集	ろんしゅう		1	0	treatise or essay collection
+論詰	ろんきつ		0	0	criticism
+論語	ろんご		1	0	the Analects of Confucius (one of the Four Books)
+論説委員	ろんせついいん		0	0	editorial writer
+論駁	ろんばく		0	0	refutation; confutation
+論敵	ろんてき		0	0	opponent in a debate or argument
+論賛	ろんさん		0	0	comments on those listed in a biography
+論鋒	ろんぽう		0	0	tone or force of an argument
+論壇	ろんだん		1	0	rostrum; the world of criticism
+論叢	ろんそう		0	0	treatise or essay collection
+論難	ろんなん		0	0	criticism; censure
+論題	ろんだい		0	0	subject; theme
+不文憲法	ふぶんけんぽう		0	0	uncodified constitution; unwritten constitution
+不平等条約	ふびょうどうじょうやく		0	0	unequal treaty
+不正咬合	ふせいこうごう		0	0	malocclusion
+不可知論者	ふかちろんしゃ		0	0	agnostic
+不当表示	ふとうひょうじ		0	0	false labelling; mislabelling; misrepresentation
+不作為	ふさくい		1	0	forbearance; omission; nonfeasance; inaction
+不作為犯	ふさくいはん		0	0	crime of omission
+不妊手術	ふにんしゅじゅつ		0	0	sterilization (operation); sterilisation
+不完全燃焼	ふかんぜんねんしょう		0	0	incomplete combustion; imperfect combustion|being off one's game; not doing one's best; being unable to use all of one's strength; failing to obtain the desired result
+不快指数	ふかいしすう		0	0	discomfort index; temperature-humidity index
+不法入国者	ふほうにゅうこくしゃ		0	0	illegal immigrant
+不法行為	ふほうこうい		0	0	tort; illegal act; illegal activity; offence
+不法侵入者	ふほうしんにゅうしゃ		0	0	trespasser
+不法監禁	ふほうかんきん		0	0	false imprisonment
+不定方程式	ふていほうていしき		0	0	indeterminate equation
+不定型詩	ふていけいし		0	0	free verse
+不定期刑	ふていきけい		0	0	indeterminate sentence
+不定積分	ふていせきぶん		0	0	indefinite integral
+不忠実	ふちゅうじつ		0	0	disloyalty; unfaithfulness
+不変資本	ふへんしほん		0	0	constant capital
+不連続線	ふれんぞくせん		0	0	(weather-related) line of discontinuity
+不乾性油	ふかんせいゆ		0	0	non-drying oil
+不動産取得税	ふどうさんしゅとくぜい		0	0	real estate acquisition tax
+不動産鑑定	ふどうさんかんてい		0	0	real estate appraisal
+不断草;ふだん草;フダン草	ふだんそう=不断草,ふだん草;フダンそう=フダン草;フダンソウ		0	0	Swiss chard (Beta vulgaris var. cicla); silverbeet
+不許複製	ふきょふくせい		0	0	All rights reserved
+不随意運動	ふずいいうんどう		0	0	involuntary movement
+不等式	ふとうしき		0	0	inequality (expression)
+不買運動	ふばいうんどう		0	0	boycott
+不溶性	ふようせい		0	0	insolubility
+不戦条約	ふせんじょうやく		0	0	Kellogg-Briand Pact (1928); Pact of Paris
+不徳義	ふとくぎ		0	0	immorality; dishonesty
+不確定	ふかくてい		1	0	uncertain; indefinite
+不確定性原理	ふかくていせいげんり		0	0	uncertainty principle
+浮き草;浮草;浮き萍;萍	うきくさ;ウキクサ		0	0	floating weed|greater duckweed (Spirodela polyrhiza)|precarious; unstable
+名人肌	めいじんはだ		0	0	artist's temperament; master's temperament
+名人気質	めいじんかたぎ		0	0	artist's temperament; master's temperament
+名人芸	めいじんげい		1	0	masterful performance; virtuosity
+名山	めいざん		1	0	famous mountain
+名文家	めいぶんか		0	0	fine writer
+名主	なぬし		0	0	village headman (esp. in the Kanto region)
+名代	みょうだい		1	0	proxy; representative
+名代	なだい		0	0	well-known; fame
+名号	みょうごう;めいごう		0	0	Buddha's name (esp. when used in prayer)|fame; renown
+名句	めいく		1	0	famous saying; noted haiku
+名目賃金	めいもくちんぎん		1	0	nominal wages
+名吟	めいぎん		0	0	excellent poem (tanka, haiku, etc.); famous poem|superb rendition of a poem
+名妓	めいぎ		0	0	famous geisha; talented geisha; beautiful geisha
+名刺入れ	めいしいれ		0	0	(business) card case
+名刺判	めいしばん		0	0	8.3 x 5.4 cm photograph (size)
+名刺受け	めいしうけ		0	0	(business) card tray
+名店	めいてん		1	0	well-known store
+名店街	めいてんがい		0	0	street of well-known stores
+名宛	なあて		0	0	address (on an envelope)
+名宛人;名あて人;名宛て人	なあてにん		0	0	addressee
+名刹	めいさつ		0	0	famous temple
+名所旧跡	めいしょきゅうせき		0	0	scenic and historic places
+名取;名取り	なとり		0	0	accredited master (of a performing art)|being famous; being popular|famous person
+名品	めいひん		1	0	fine product; masterpiece
+名将	めいしょう		1	0	great commander; famous commander
+名流	めいりゅう		0	0	celebrities; notables
+名馬	めいば		1	0	fine horse; famous horse
+名望	めいぼう		0	0	reputation; renown
+名望家	めいぼうか		0	0	person of great renown
+名訳	めいやく		1	0	excellent translation; fine translation
+名無し;名なし	ななし		0	0	being without a name; being nameless; namelessness
+名筆	めいひつ		0	0	outstanding work of calligraphy
+名僧	めいそう		0	0	noted priest; celebrated priest
+名義人	めいぎにん		0	0	holder of a title deed; stock holder; lease holder
+名義書換;名義書き換え	めいぎかきかえ		0	0	registration of transfer of shares; entry of a change of holders in the register of shareholders
+名数	めいすう		0	0	number of people|denominate number|the number at the start of phrases referring to well known 'somethings', equiv. to 'seven' in "the seven wonders of the world"
+名辞	めいじ		0	0	term; name
+名跡	みょうせき		0	0	family name; professional name
+名跡;名蹟	めいせき		1	0	famous historic spot|family name; professional name
+名歌	めいか		1	0	excellent poem; famous poem
+名器	めいき		0	0	famous utensil; excellent utensil|famed musical instrument (e.g. a Stradivarius); excellent musical instrument|excellent vagina; formidable vulva
+名論	めいろん		0	0	excellent opinion; sound argument
+名論卓説	めいろんたくせつ		0	0	excellent opinions and theories
+名薬	めいやく		0	0	effective medicine; well-known medicine
+鞍馬;あん馬	あんば		1	0	pommel horse; side horse|saddled horse
+鞍ずれ;鞍擦れ	くらずれ		0	0	saddle sore
+再生不良性貧血	さいせいふりょうせいひんけつ		0	0	aplastic anemia; aplastic anaemia
+再生繊維	さいせいせんい		0	0	regenerated fiber; regenerated fibre
+再映	さいえい		0	0	rerun; reshow; revive (a movie)
+再突入	さいとつにゅう		0	0	reentry
+再訪	さいほう		1	0	revisit
+再販価格	さいはんかかく		0	0	resale price
+再販制度	さいはんせいど		0	0	resale system
+服属	ふくぞく		0	0	a follower; yield allegiance to
+服飾品	ふくしょくひん		0	0	accessories
+服膺	ふくよう		0	0	bearing in mind
+浪曲	ろうきょく		1	0	rōkyoku; naniwabushi; recitation of stories accompanied by samisen
+浪費癖	ろうひへき;ろうひぐせ		0	0	wasteful habits
+狼火	ろうか		0	0	signal fire; beacon
+露天商	ろてんしょう		1	0	street vendor; stallholder; stallkeeper
+露仏	ろふつ		0	0	Russia and France
+露出計	ろしゅつけい		0	0	light meter; exposure meter
+露台	ろだい		0	0	balcony
+露西亜;魯西亜	ロシア;ロシヤ		3	1	Russia
+露地栽培	ろじさいばい		0	0	outdoor cultivation
+露座	ろざ		0	0	sitting in the open air
+露悪	ろあく		0	0	making a show of one's faults
+露場	ろじょう		0	0	weather measurement station
+露盤	ろばん		0	0	roban; base of a pagoda finial
+露頭	ろとう		0	0	rocky outcrop
+植毛	しょくもう		0	0	hair transplantation
+植毛術	しょくもうじゅつ		0	0	hair replacement surgery; hair transplantation surgery
+植生図	しょくせいず		0	0	vegetation map
+植民地政策	しょくみんちせいさく		0	0	colonial policy
+植え付け;植えつけ;植付け;植付	うえつけ		1	0	planting; planting out; transplanting
+植皮	しょくひ		0	0	skin grafting
+植字機	しょくじき		0	0	typesetting machine
+植物油;食物油	しょくぶつゆ		1	0	vegetable oil
+植物性繊維	しょくぶつせいせんい		0	0	vegetable fiber; vegetable fibre
+植物性蛋白	しょくぶつせいたんぱく		0	0	vegetable protein
+植物学	しょくぶつがく		0	0	botany
+植物界	しょくぶつかい		0	0	the plant kingdom; Plantae
+植物採集	しょくぶつさいしゅう		0	0	plant collecting
+植樹祭	しょくじゅさい		0	0	tree-planting ceremony; Arbor Day
+納戸色	なんどいろ		0	0	grayish blue; greyish blue
+納本	のうほん		0	0	delivery of books; presentation copy
+納付金	のうふきん		0	0	contribution
+納札	のうさつ		0	0	votive tablet donated to a shrine or temple
+納杯	のうはい		0	0	last cup (at a banquet)
+納采	のうさい		1	0	betrothal gift
+納所	なっしょ		0	0	temple office (for receiving offerings or donations); (historical) office for storing land taxes
+納金	のうきん		4	0	payment
+納骨堂	のうこつどう		0	0	ossuary; crypt; charnel house
+納涼	のうりょう		1	0	(enjoying the) cool of the evening
+納経	のうきょう		0	0	presenting a hand-copied sutra to a temple (or money, etc. in its place)
+納税申告	のうぜいしんこく		0	0	income tax return
+納税者	のうぜいしゃ		0	0	taxpayer
+納税額	のうぜいがく		0	0	amount of tax due
+鏤刻	るこく;ろうこく		0	0	carve; engrave; shape (sentences)
+労使協調	ろうしきょうちょう		0	0	labor-management cooperation; labour-management cooperation
+労務管理	ろうむかんり		0	0	labor management; labour management
+労務課	ろうむか		0	0	labor section; labour section
+労働生産性	ろうどうせいさんせい		0	0	labor productivity (labour)
+労働協約	ろうどうきょうやく		1	0	labor agreement; labour agreement
+労働者階級	ろうどうしゃかいきゅう		0	0	working class
+労働組合法	ろうどうくみあいほう		0	0	(Japanese) Labor Union Law
+労働権	ろうどうけん		0	0	the right to work
+漏刻	ろうこく		0	0	water clock
+路床	ろしょう		0	0	roadbed
+路面電車	ろめんでんしゃ		0	0	tram; streetcar; trolley; tramcar
+路程	ろてい		0	0	distance
+路銀	ろぎん		0	0	traveling expenses; travelling expenses
+路標	ろひょう		0	0	road sign
+路盤	ろばん		0	0	roadbed
+路頭	ろとう		1	0	roadside; wayside
+臘月	ろうげつ		0	0	twelfth lunar month; 12th month of the lunar calendar
+蝋梅;臘梅;蠟梅	ろうばい;ロウバイ		0	1	wintersweet (Chimonanthus praecox); Japanese allspice
+蝋石	ろうせき		0	0	agalmatolite
+蝋染め	ろうぞめ		0	0	batik
+蝋紙	ろうかみ;ろうし		0	0	wax paper
+蝋細工	ろうざいく		0	0	waxwork
+禄高	ろくだか		0	0	(amount of a samurai's) stipend
+碌碌;碌々;陸陸;陸々	ろくろく		0	0	hardly; barely; inadequately (with negative grammatical constructions)
+録音放送	ろくおんほうそう		0	0	pre-recorded broadcast
+録音機	ろくおんき		1	0	sound recorder; tape recorder
+憫然;愍然	びんぜん		0	0	pitiable; pitiful; piteous; sorry
+脇道;わき道;脇路;傍道	わきみち		0	0	side road; byroad|digression (e.g. from argument)
+竜王;龍王	りゅうおう		4	0	Dragon King|promoted rook
+竜涎香;龍涎香	りゅうぜんこう;りゅうえんこう		0	0	ambergris
+竜馬;龍馬	りゅうめ		0	0	splendid horse|promoted bishop
+竜眼;龍眼	りゅうがん;リュウガン		0	1	longan (Euphoria longana)
+陸屋根	ろくやね		0	0	flat roof
+６０;六十;六〇	ろくじゅう;むそ		5	0	sixty; 60
+六分儀座;ろくぶんぎ座	ろくぶんぎざ		0	0	Sextans (constellation); the Sextant
+六尺;陸尺	ろくしゃく		0	0	six feet|traditional Japanese G-string for men|palanquin bearer
+老人性痴呆	ろうじんせいちほう		0	0	senile dementia
+老人病	ろうじんびょう		0	0	geriatric diseases
+老人病院	ろうじんびょういん		0	0	geriatric hospital
+老大国	ろうたいこく		0	0	once-powerful nation now in decline; great nation grown old
+老大家	ろうたいか		0	0	venerable authority; elderly master
+老女	ろうじょ		4	0	elderly woman; senior lady-in-waiting
+老中	ろうじゅう;ろうぢゅう		1	0	member of shogun's council of elders
+老化現象	ろうかげんしょう		0	0	aging process; ageing process
+老公	ろうこう		0	0	elderly nobleman
+老手	ろうしゅ		0	0	veteran; past master
+老少	ろうしょう		0	0	young and old
+老少不定	ろうしょうふてい;ろうしょうふじょう		0	0	Death comes to old and young alike; uncertainty of life
+老生	ろうせい		0	0	elderly person|I; me
+老幼	ろうよう		0	0	old and young
+老死	ろうし		0	0	die of old age
+老来	ろうらい		0	0	since growing old
+老体	ろうたい		0	0	old body; aged person|elderly person
+老兵	ろうへい		0	0	old soldier
+老臣	ろうしん		0	0	old or key retainer
+老妓	ろうぎ		0	0	aged geisha
+老実	ろうじつ		0	0	loyalty; fidelity
+老松	ろうしょう		1	0	old pine tree
+老荘	ろうそう		0	0	Laozi and Zhuangzi
+老将	ろうしょう		0	0	old or veteran army general
+老酒	ろうしゅ;ラオチュー;ラオチュウ		0	0	fermented Chinese alcoholic beverage (esp. Shaoxing wine)|old alcohol
+老害	ろうがい		0	0	problems caused by the elderly (esp. gerontocracy, and elderly people's control over the young)
+老病	ろうびょう		0	0	infirmities of old age
+老廃	ろうはい		1	0	superannuation
+老廃物	ろうはいぶつ		0	0	waste products
+老雄	ろうゆう		0	0	aged hero
+老僧	ろうそう		0	0	elderly priest
+老農	ろうのう		0	0	elderly or experienced farmer
+老僕	ろうぼく		0	0	elderly servant
+老境	ろうきょう		1	0	old age
+老熟	ろうじゅく		0	0	maturity
+老練家	ろうれんか		0	0	veteran; expert
+老輩	ろうはい		0	0	the aged
+老儒	ろうじゅ		0	0	elderly Confucian scholar
+老獪	ろうかい		0	0	cunning; crafty; wily; sly
+老樹	ろうじゅ		0	0	old tree
+老優	ろうゆう		0	0	elderly or veteran actor
+老齢年金	ろうれいねんきん		0	0	old-age pension
+老醜	ろうしゅう		0	0	ugliness of old age
+老躯;老軀	ろうく		0	0	one's old bones; aged body
+牢乎;牢固	ろうこ		0	0	firm; solid
+牢死	ろうし		0	0	dying in prison
+牢名主	ろうなぬし		0	0	(Edo-period) head of a prisoners' group
+牢役人	ろうやくにん		0	0	(Edo-period) jail warden; jailer
+牢破り	ろうやぶり		0	0	jailbreak; breaking out of prison|person who escapes from jail; prison escapee
+牢番	ろうばん		0	0	prison guard; jailer; gaoler
+陋劣	ろうれつ		0	0	mean; base; nasty
+陋巷	ろうこう		0	0	narrow, dirty backstreet
+陋屋	ろうおく		0	0	cramped home; one's humble abode; hovel; pigsty
+陋習	ろうしゅう		0	0	bad habit; evil custom; harmful practice
+炉辺	ろへん		0	0	fireside
+炉辺談話	ろへんだんわ		0	0	fireside chat
+炉棚	ろだな		0	0	mantelpiece
+名だたる;名立たる;名立る	なだたる		0	0	famous; notorious; noted
+植え込む;植込む	うえこむ	5	0	0	to plant; to insert
+収まり;納まり;治まり	おさまり		4	0	conclusion; end; settlement|balance; harmony; fitting (in)
+植栽	しょくさい		1	0	raising trees and plants
+六十四卦	ろくじゅうしけ		0	0	the 64 hexagrams (of the Book of Changes)
+納まらない	おさまらない	i	0	0	feeling grieved; unsatisfied
+禍根を絶つ	かこんをたつ	5	0	0	to strike at the root of an evil
+傍らに寄る	かたわらによる	5	0	0	to step aside
+伍を重ねる	ごをかさねる	1	0	0	to double the ranks
+逍遥学派	しょうようがくは		0	0	Peripatetic school (of philosophy)
+植物誌	しょくぶつし		0	0	flora
+娘子軍	じょうしぐん;ろうしぐん		0	0	female-led army; all-female regiment|female group
+損失を償う	そんしつをつぐなう	5	0	0	to recompense for a loss
+損になる	そんになる	5	0	0	to prove a loss; to be a disadvantage; to not pay
+損率	そんりつ		0	0	loss factor
+損流	そんりゅう		0	0	loss current
+名が挙がる	ながあがる	5	0	0	to become famous
+名を挙げる;名をあげる;名を上げる;名を揚げる	なをあげる	1	0	0	to gain fame; to make one's name
+名を表す;名を現す	なをあらわす	5	0	0	to distinguish oneself
+名を売る	なをうる	5	0	0	to gain a reputation; to make oneself famous
+名を連ねる	なをつらねる	1	0	0	to have one's name entered (in a list)
+名をなす;名を成す	なをなす	5	0	0	to become famous; to make a name for oneself
+鈍い音	にぶいおと		0	0	dull sound; muffled sound
+鈍黄色	にぶきいろ		0	0	dull yellow
+鈍らす	にぶらす	5	1	0	to blunt; to dull; to weaken
+傍の者達	はたのものたち		0	0	onlookers; bystanders
+倍にして返す	ばいにしてかえす	5	0	0	to repay double the original amount|to repay x times the original amount
+侍らす	はべらす	5	0	0	to wait upon; to serve
+不意を打つ;不意を討つ	ふいをうつ	5	0	0	to take (a person) unawares; to make a surprise attack
+不覚を取る;不覚をとる	ふかくをとる	5	0	0	to suffer an embarrassing defeat
+不活性化	ふかっせいか		0	0	inactivation
+服を汚す	ふくをよごす	5	0	0	to soil one's clothes
+不遇をかこつ;不遇を託つ	ふぐうをかこつ	5	0	0	to complain about one's hard lot
+不思議な縁	ふしぎなえん		0	0	quirk of fate; curious coincidence; happy chance
+不治の病	ふじのやまい;ふちのやまい		0	0	incurable illness
+不正の臭い	ふせいのにおい		0	0	smack of evil
+不正を矯める	ふせいをためる	1	0	0	to redress injustice
+不善を為す;不善をなす	ふぜんをなす	5	0	0	to commit vice; to do evil
+不足を補う	ふそくをおぎなう	5	0	0	to make up a shortfall; to cover a shortage; to compensate for a shortage; to fill a gap
+再び読む	ふたたびよむ	5	0	0	to reread; to read again
+不通箇所	ふつうかしょ		0	0	tied-up places (spots)
+不貞腐れ	ふてくされ		0	1	sulkiness
+不変の理	ふへんのり		0	0	eternal truth
+不犯	ふぼん		0	0	strict observance of the Buddhist commandment that all priests should be celibate
+認めがたい;認め難い	みとめがたい	i	0	0	unapprovable; unable to be confirmed
+名作選	めいさくせん		0	0	selection of masterpieces
+名詞句	めいしく		0	0	noun phrase; NP
+名詞の格	めいしのかく		0	0	case of a noun
+名実ともに;名実共に	めいじつともに		0	0	both in name and reality; both in name and substance
+名声を汚す	めいせいをけがす	5	0	0	to defile one's reputation; to besmirch one's name
+名探偵	めいたんてい		0	0	great detective
+名投手	めいとうしゅ		0	0	star pitcher
+名場面	めいばめん		0	0	famous scene (e.g. in a movie or play)
+名舗	めいほ		0	0	quality shop; famous store
+名誉慾	めいよよく		0	0	love of fame
+融接	ゆうせつ		0	0	fusion welding
+融朗	ゆうろう		0	0	brightness; clearness
+楼観	ろうかん		0	0	watchtower
+老境に入る	ろうきょうにいる	5	0	0	to be advanced in age
+労相	ろうしょう		5	0	Labor Minister
+老政治家	ろうせいじか		0	0	venerable statesman
+蝋燭の芯;蝋燭の心;ローソクの芯	ろうそくのしん=蝋燭の芯,蝋燭の心;ローソクのしん=ローソクの芯		0	0	wick of a candle
+老と病	ろうとびょう		0	0	old age and sickness
+労働相	ろうどうしょう		0	0	Minister of Labor (Labour)
+労力を省く	ろうりょくをはぶく	5	0	0	to save labor; to save labour
+鹿砦;鹿柴;鹿寨	ろくさい		0	0	abatis
+六識	ろくしき		0	0	six consciousnesses (i.e. functions of the six sense organs: seeing, hearing, smelling, tasting, touching, and reasoning)
+六段の調べ	ろくだんのしらべ		0	0	rokudan (name of a koto composition)
+六道	ろくどう		0	0	the six realms (Deva realm, Asura realm, Human realm, Animal realm, Hungry Ghost realm, Naraka realm)
+鹿野苑	ろくやおん		0	0	Magadaava (where Buddha delivered his first sermon); The Deer Park
+炉床	ろしょう		0	0	hearth
+路線に沿って	ろせんにそって		0	0	along the route (line)
+露帝	ろてい		0	0	emperor of Russia (prior to 1917); tsar; czar; tzar
+露滴	ろてき		0	0	dewdrop
+鹵簿	ろぼ		0	0	Imperial cortege (procession)
+炉を囲む	ろをかこむ	5	0	0	to sit around the fire
+論陣を張る	ろんじんをはる	5	0	0	to take a firm stand; to argue about
+論孟	ろんもう		0	0	the Confucian Analects and the Discourses of Mencius
+脇に置く;傍に置く;脇におく;わきに置く	わきにおく	5	0	0	to lay aside; to set aside
+禍の府	わざわいのふ		0	0	sink of iniquity
+漏話結合	ろうわげつごう		0	0	crosstalk coupling
+漏洩電流	ろうえいでんりゅう		0	0	leakage current
+不透明性	ふとうめいせい		0	0	opacity
+不飽和	ふほうわ		0	0	unsaturated
+論理形式	ろんりけいしき		0	0	logical form
+論理和	ろんりわ		0	0	disjunction; logical sum; logical add; OR operation
+箍;𥶡;笟	たが		0	1	hoop (of a barrel, bucket, etc.)
+箍を締める	たがをしめる	1	0	0	to pull oneself together; to get one's act together; to brace oneself
+箍を嵌める	たがをはめる	1	0	0	to hoop; to put a hoop on; to bind a barrel with hoops
+不	ふ		0	0	un-; non-; negative prefix
+不学	ふがく		0	0	unlearned; uneducated
+	ロビイズム		0	0	lobbying
+	ローレットねじ		0	0	knurled screw
+ローラー族	ローラーぞく		0	0	people devoted to inline rollerskating
+ロン毛	ロンげ;ロンゲ		0	0	long hair (usu. of a man)
+	ロールケーキ;ロール・ケーキ		0	0	Swiss roll; jelly roll; roll cake
+	ロールサンド;ロール・サンド		0	0	roll sandwich; sandwich roll
+	ロールパン;ロール・パン		0	0	bread roll
+	ロスタイム;ロス・タイム		0	0	stoppage time; injury time; added time|lost time; wasted time
+	ロマンチスト;ロマンティスト;ロマンチシスト;ロマンティシスト		0	0	romanticist|romantic; dreamer
+	ロングリリーフ;ロング・リリーフ		0	0	long relief pitcher
+	ロアー		0	0	lore
+驢馬の橋;ロバの橋	ろばのはし=驢馬の橋;ロバのはし=ロバの橋		0	0	pons asinorum (hurdle to learning)
+再生装置	さいせいそうち		0	0	playback equipment
+損失補填	そんしつほてん		0	0	compensation for a loss
+認証式	にんしょうしき		0	0	attestation (investiture) ceremony
+認知心理学	にんちしんりがく		0	0	cognitive psychology
+認定証	にんていしょう		0	0	certificate
+納税通知書	のうぜいつうちしょ		0	0	tax notice
+納品書	のうひんしょ		0	0	statement of delivery; delivery slip; delivery note
+納付期限	のうふきげん		0	0	deadline for payment
+納付者	のうふしゃ		0	0	payer
+納付書	のうふしょ		0	0	statement of payment (delivery)
+不合格者	ふごうかくしゃ		0	0	unsuccessful candidate; rejected person
+不純異性交遊	ふじゅんいせいこうゆう		0	0	illicit sexual relationship
+不心得者	ふこころえもの		0	0	imprudent (misguided) fellow
+不正融資	ふせいゆうし		0	0	fraudulent loans
+不能者	ふのうしゃ		0	0	impotent (person)
+不変量	ふへんりょう		0	0	constant; invariable
+不法投棄	ふほうとうき		0	0	unlawful dumping (e.g. of garbage)
+不良債権	ふりょうさいけん		0	0	bad debt; nonperforming loan
+不良少女	ふりょうしょうじょ		0	0	bad girl; juvenile delinquent
+傍系血族	ぼうけいけつぞく		0	0	collateral relation by blood
+名人戦	めいじんせん		0	0	professional go players' championship series; professional shogi players' championship series
+名誉会員	めいよかいいん		0	0	honorary member
+名誉会長	めいよかいちょう		0	0	honorary president
+路上駐車	ろじょうちゅうしゃ		0	0	parking on the streets; on-street parking
+露出狂	ろしゅつきょう		0	0	exhibitionist; flasher
+露出時間	ろしゅつじかん		0	0	exposure time
+露出不足	ろしゅつぶそく		0	0	underexposure
+労使紛争	ろうしふんそう		0	0	industrial (labor-management) dispute (labour); industrial strife
+労働基準法	ろうどうきじゅんほう		4	0	Labor Standards Act
+労働法	ろうどうほう		0	0	labor law; labour law
+老荘思想	ろうそうしそう		0	0	philosophy of Lao-tse and Chuang-tse; Taoism
+肋間神経痛	ろっかんしんけいつう		0	0	intercostal neuralgia
+再加工	さいかこう		0	0	reprocessing
+再販売	さいはんばい		0	0	resale
+石女;産まず女;不生女	うまずめ;せきじょ=石女;しゃくにょ=石女		0	0	barren woman; sterile woman
+不採用	ふさいよう		0	0	rejection (of an application)
+名文句	めいもんく		0	0	witty (happy, apt) remark; well-worded saying; epigram; aphorism
+魯鈍	ろどん		0	0	imbecility; stupidity
+労政	ろうせい		0	0	labor administration; labour administration
+肋膜	ろくまく		0	0	pleura
+肋木	ろくぼく		0	0	wall bars
+鞍	くら		1	0	saddle
+名犬	めいけん		0	0	fine dog
+楼	ろう		0	0	tower; tall building; belvedere|turret; lookout; watchtower
+老	ろう		0	0	old age; age; old people; the old
+論	ろん		0	0	argument; discussion; dispute; controversy|theory (e.g. of evolution); doctrine|essay; treatise; comment
+	ローカルコンテント;ローカル・コンテント		0	0	local content
+	ロンバードレート;ロンバード・レート		0	0	Lombard rate
+不沈艦	ふちんかん		0	0	unsinkable battleship
+服する	ふくする	s	1	0	to obey; to submit to; to yield to; to accept|to serve (in the army, a prison sentence, etc.)|to go into (mourning); to observe|to take (medicine, poison, etc.); to drink (tea)
+ローカル線	ローカルせん		0	0	local line
+ローカル番組	ローカルばんぐみ		0	0	local program; local programme
+ロータリー車	ロータリーしゃ		0	0	rotary snowplow; rotary snowplough
+ロート油	ロートゆ		0	0	Turkey red oil
+ローマ神話	ローマしんわ		0	0	Roman mythology; Roman myths
+ローマ数字	ローマすうじ		0	0	Roman numerals
+ローマ帝国	ローマていこく		0	0	Roman Empire
+ローマ法	ローマほう		0	0	Roman law
+ロール雲	ロールぐも		0	0	roll cloud
+ロール紙	ロールし		0	0	rolled paper
+ローレンツ変換	ローレンツへんかん		0	0	Lorentz transformation
+ロシア革命	ロシアかくめい		0	0	Russian Revolution
+ロック鳥	ロックちょう		0	0	roc
+ロッグウッドの木	ロッグウッドのき		0	0	logwood
+ロビー活動	ロビーかつどう		0	0	lobbying
+ロボット雨量計	ロボットうりょうけい		0	0	robot rain gauge
+ロマンス語	ロマンスご		0	0	Romance languages
+ロンド形式	ロンドけいしき		0	0	rondo form
+損壊	そんかい		4	0	damage; destruction
+	ロカール;ロケール		0	0	locale
+	ローカリゼーション;ローカライゼーション		0	0	localization; localisation
+再生速度	さいせいそくど		0	0	replay speed; playback speed|refresh rate
+	ロースクール;ロー・スクール		0	0	law school
+再建計画	さいけんけいかく		0	0	reorganization plan; reorganisation plan; restructuring plan
+再国営化	さいこくえいか		0	0	re-nationalisation
+再国有化	さいこくゆうか		0	0	re-nationalisation
+再就職支援	さいしゅうしょくしえん		0	0	outplacement
+再生医療	さいせいいりょう		0	0	regenerative medicine
+再生可能エネルギー	さいせいかのうエネルギー		0	0	renewable energy
+再直接尋問	さいちょくせつじんもん		0	0	redirect examination
+再編計画	さいへんけいかく		0	0	reorganization plan; reorganisation plan
+植樹事業	しょくじゅじぎょう		0	0	tree-planting program; tree-planting programme
+植物状態	しょくぶつじょうたい		0	0	vegetative state
+植民地化	しょくみんちか		0	0	colonization; colonisation
+植民地支配	しょくみんちしはい		0	0	colonial rule
+植民地主義	しょくみんちしゅぎ		0	0	colonialism
+植林事業	しょくりんじぎょう		0	0	tree-planting program; tree-planting programme
+損害請求	そんがいせいきゅう		0	0	damage claim
+損害賠償訴訟	そんがいばいしょうそしょう		0	0	damages suit
+認知行動療法	にんちこうどうりょうほう		0	0	cognitive-behavioral therapy; cognitive-behavioural therapy
+認知療法	にんちりょうほう		0	0	cognitive therapy
+認定投票	にんていとうひょう		0	0	approval voting
+納税義務	のうぜいぎむ		0	0	tax liability
+不安障害	ふあんしょうがい		0	0	anxiety disorder
+不況型倒産	ふきょうかたとうさん		0	0	recession-induced bankruptcy
+不交付	ふこうふ		0	0	not granted
+不在者投票	ふざいしゃとうひょう		4	0	absentee ballot; absentee voting
+不支持率	ふしじりつ		0	0	disapproval rating
+不信任決議	ふしんにんけつぎ		0	0	vote of censure; vote of no confidence
+不信任動議	ふしんにんどうぎ		0	0	censure motion
+不正スタート	ふせいスタート		0	0	false start
+不正会計	ふせいかいけい		0	0	accounting fraud; irregular accounting
+不正会計処理	ふせいかいけいしょり		0	0	improper bookkeeping
+不正競争防止法	ふせいきょうそうぼうしほう		0	0	Unfair Competition Prevention Act
+不妊治療	ふにんちりょう		0	0	infertility treatment
+不要会社	ふようがいしゃ		0	0	commutative justice; justitia commutativa
+不良債権処理	ふりょうさいけんしょり		0	0	disposal of bad loans
+傍論	ぼうろん		0	0	digression; dicta; dictums
+名目経済成長率	めいもくけいざいせいちょうりつ		0	0	nominal economic growth rate
+炉心溶融;炉心熔融	ろしんようゆう		0	0	core meltdown; meltdown; nuclear reactor core meltdown
+路上犯罪	ろじょうはんざい		0	0	street crime
+労使交渉	ろうしこうしょう		0	0	labor-management negotiation; labour-management negotiation
+労働基準局	ろうどうきじゅんきょく		1	0	labor standards bureau; labour standards bureau
+労働許可証	ろうどうきょかしょう		0	0	work permit
+労働交渉	ろうどうこうしょう		0	0	labor negotiation; labour negotiation
+労働災害補償	ろうどうさいがいほしょう		0	0	workers' compensation
+労働者集会	ろうどうしゃしゅうかい		0	0	labor rally; labour rally
+労働者派遣法	ろうどうしゃはけんほう		0	0	Temporary Staffing Services Law
+労働人口	ろうどうじんこう		0	0	work force
+労働問題	ろうどうもんだい		0	0	labor problem; labour problem
+労働力削減	ろうどうりょくさくげん		0	0	workforce reduction
+六尺棒	ろくしゃくぼう		0	0	wooden pole (often oak), 6 shaku long|shoulder pole
+論告求刑	ろんこくきゅうけい		0	0	closing argument and sentencing recommendation (of a prosecutor)
+	ロックフェスティバル;ロック・フェスティバル		0	0	rock festival; rockfest
+	ロビン		0	0	robin
+再生紙	さいせいし		0	0	recycled paper
+露和	ろわ		0	0	Russia and Japan; Russian-Japanese
+不丹	ブータン		0	1	Bhutan
+損気	そんき		0	0	disadvantage
+鈍ら;鈍	なまくら		0	1	blunt (e.g. sword); dull|lazy; cowardly; good for nothing
+伍する	ごする	s	1	0	to rank with; to rank among
+不美人	ふびじん		0	0	plain woman
+名演	めいえん		0	0	fine performance; tour de force
+名演技	めいえんぎ		0	0	fine performance; tour de force
+躍り出る;おどり出る	おどりでる	1	0	0	to leap out (e.g. onto the stage); to spring out|to jump (e.g. into first place); to shoot (e.g. to the top); to come to the forefront; to suddenly become prominent
+稍重	ややおも		0	0	slightly heavy (esp. horse-racing track)
+不合理推論	ふごうりすいろん		0	0	nonsequitur; non sequitur
+不合理結論	ふごうりけつろん		0	0	nonsequitur; non sequitur
+論理積	ろんりせき		0	0	logical product; AND operation; conjunction; intersection
+顱骨	ろこつ		0	0	skull
+知らず;不知	しらず		0	0	not having; unaffected by|aside; I don't know about ...
+再利用	さいりよう		0	0	reuse; recycling
+認印	にんいん		0	0	private seal; personal seal; unregistered seal; informal seal
+不安神経症	ふあんしんけいしょう		0	0	anxiety neurosis; aporio-neurosis
+露日	ろにち		0	0	Russia and Japan
+	ロタンダ;ロータンダ;ロウタンダ;ロトンダ		0	0	rotunda
+名古屋場所	なごやばしょ		0	0	Nagoya (July) tournament
+不戦敗	ふせんぱい		0	0	loss by default; default
+不知火型	しらぬいがた		0	0	Shiranui style of grand champion's ring-entering ceremony
+再十両	さいじゅうりょう		0	0	wrestler re-promoted to juryo division
+再入幕	さいにゅうまく		0	0	wrestler re-promoted to makuuchi division
+再出場	さいしゅつじょう		0	0	return to tournament after temporary absence
+	ロードプライシング;ロード・プライシング		0	0	road pricing
+ローマ神	ローマかみ		0	0	Roman god; Roman goddess
+名詞節	めいしせつ		0	0	noun clause; nominal clause
+名詞相当語句	めいしそうとうごく		0	0	noun equivalent (noun, pronoun, gerund, etc.); substantive
+不可算名詞	ふかさんめいし		0	0	uncountable noun
+	ロ		0	0	2nd in a sequence denoted by the iroha system; 2nd note in the diatonic scale (used in key names, etc.)
+不朽不滅	ふきゅうふめつ		0	0	everlasting; eternal; immortal; imperishable
+不惜身命	ふしゃくしんみょう		0	0	devoting one's body and soul to Buddhist teachings; unsparing devotion to Buddhism
+不老長寿	ふろうちょうじゅ		0	0	perpetual youth and longevity
+不埒千万	ふらちせんばん		0	0	very insolent; extremely audacious; reprehensible
+名字帯刀	みょうじたいとう		0	0	the right to bear a surname and to wear a sword (during the Edo period)
+名誉回復	めいよかいふく		0	0	restoring one's impaired reputation; regaining one's honor; redeeming oneself
+名誉挽回	めいよばんかい		0	0	restoring one's impaired reputation; regaining one's honor; redeeming oneself
+老婆心切;老婆親切	ろうばしんせつ		0	0	grandmotherly solicitude for another's welfare; excessive solicitude
+論旨明快	ろんしめいかい		0	0	the point of an argument being clearly stated; the tenor of an argument being well-reasoned
+交喙;鶍	いすか;イスカ		0	1	common crossbill (Loxia curvirostra)
+植え替え	うえかえ		0	0	transplanting; transplantation
+植え替える	うえかえる	1	0	0	to transplant; to reset
+不足分	ふそくぶん		0	0	shortage; amount outstanding (e.g. on loan); deficit
+労働不足	ろうどうぶそく		0	0	labour shortage
+不審者	ふしんしゃ		0	0	suspicious person
+不届千万;不届き千万	ふとどきせんばん		0	0	very rude; very insolent; extremely reprehensible; outrageous
+不立文字	ふりゅうもんじ;ふりつもんじ		0	0	Buddhist revelation through intuitive discernment; Spiritual awakening cannot be experienced with words and letters; Spiritual enlightenment can be attained only by means of communion of mind with mind (Zen Buddhism)
+名声赫々;名声赫赫	めいせいかっかく;めいせいかくかく		0	0	of great renown; highly illustrious; at the zenith of one's fame
+名声嘖々;名声嘖嘖	めいせいさくさく		0	0	highly renowned; on everybody's lips; enjoying a high reputation
+六波羅蜜	ろくはらみつ;ろっぱらみつ		0	0	the six virtues (perfections) a Buddha elect practices to attain supreme enlightenment
+再起不能	さいきふのう		0	0	being beyond recovery; having no hope of recovery
+損得勘定	そんとくかんじょう		0	0	profit-and-loss arithmetic; calculating profit and loss; mercenary point of view
+名題役者	なだいやくしゃ		0	0	chief actor in a kabuki play; star actor; leading actors of a troupe
+不安材料	ふあんざいりょう		0	0	cause for concern; reasons for uneasiness
+不易流行	ふえきりゅうこう		0	0	the principle of fluidity and immutability in haiku; Haiku is both "fluid and transitory" and "eternal and immutable."; An interchange between the transient and the immutable is central to the soul of haiku. (Basho)
+不可能事	ふかのうじ		0	0	an impossibility
+不羈独立	ふきどくりつ		0	0	free and independent
+不義密通	ふぎみっつう		0	0	adultery; infidelity
+不遇時代	ふぐうじだい		0	0	one's dark days; the period during which one suffered misfortune and obscurity
+不屈不撓	ふくつふとう		0	0	indefatigability; indomitableness; with unremitting tenacity
+不純分子	ふじゅんぶんし		0	0	dissident element (e.g. in a political party); discontented element
+不正直者	ふしょうじきもの		0	0	dishonest person
+不祥事件	ふしょうじけん		0	0	disgraceful incident; scandalous affair; untoward (deplorable) event
+不審人物	ふしんじんぶつ		0	0	suspicious character (person, figure)
+不正流用	ふせいりゅうよう		0	0	misappropriation (of funds, etc.)
+不調法者	ぶちょうほうもの		0	0	clumsy person; bungler; person with no particular talents (in performing arts); nondrinker
+不定愁訴	ふていしゅうそ		0	0	general malaise; unidentified complaint; all-round poor physical condition
+不適任者	ふてきにんしゃ		0	0	unqualified (incompetent) person; square peg in a round hole
+不平分子	ふへいぶんし		0	0	discontented element; discontented (grumbling) member
+不要不急	ふようふきゅう		0	0	nonessential and nonurgent
+不良外人	ふりょうがいじん		0	0	undesirable alien
+不良交友	ふりょうこうゆう		0	0	getting mixed up with the wrong people; getting into bad company
+不良仲間	ふりょうなかま		0	0	gang of hoodlums (hooligans); bad company; companion in gang activities
+不良老年	ふりょうろうねん		0	0	old sinner; elderly man-about-town; older person who enjoys free and easy lifestyle unfettered by social taboos
+不倫相手	ふりんあいて		0	0	person with whom one is having an illicit love affair
+名所古跡	めいしょこせき		0	0	scenic sites and historic places; places of natural beauty and historic interest
+名僧知識	めいそうちしき		0	0	great (learned) priest; celebrated priest who has attained spiritual enlightenment
+融和路線	ゆうわろせん		0	0	policy of reconciliation
+露悪趣味	ろあくしゅみ		0	0	being apt to make a show of one's faults; penchant for boasting of one's faults; pretending to be worse than one really is
+籠城作戦	ろうじょうさくせん		0	0	strategy of holing oneself up in a castle (house, building)
+籠絡手段	ろうらくしゅだん		0	0	means of cajolement (trickery)
+六親眷属	ろくしんけんぞく		0	0	all of one's relatives by blood and by marriage; one's kith and kin
+六道輪廻	ろくどうりんね		0	0	endless circle of transmigration in the six posthumous worlds
+路上強盗	ろじょうごうとう		0	0	mugging; mugger
+路上生活	ろじょうせいかつ		0	0	living on the street; life on the streets; homelessness
+路線転換	ろせんてんかん		0	0	policy change (reversal)
+路線変更	ろせんへんこう		0	0	change in a bus route|change in policy; policy change (reversal)
+論旨不明	ろんしふめい		0	0	the point of an argument being unclear; the tenor of an argument being poorly reasoned
+論難攻撃	ろんなんこうげき		0	0	attacking by argument; denunciation; condemnation; heated controversy
+甍	いらか		0	0	roof tile; tiled roof|objects crowded together (e.g. houses)
+甍段;いらか段	いらかだん		0	0	corbie-step; corbel gable; crowsteps
+植物相	しょくぶつそう		0	0	flora (e.g. of a region)
+六分	ろっぷん		0	0	six minutes
+禍々しい;禍禍しい;曲が曲がしい;曲曲しい;曲々しい	まがまがしい	i	0	1	ominous; sinister; unlucky; ill-omened
+鑞付け;ロー付け;ろう付け	ろうづけ=鑞付け,ろう付け;ローづけ=ロー付け		0	0	soldering; brazing
+濾液;ろ液	ろえき		0	0	filtrate
+狼狽気味	ろうばいぎみ		0	0	being rather confused; looking somewhat dismayed (perturbed)
+戍卒	じゅそつ		0	0	garrison; guard
+再委託	さいいたく		0	0	reconsignment (of goods); recommissioning (of a task)
+	ロクヨン		0	0	Nintendo 64
+納まり返る	おさまりかえる	5	0	0	to be satisfied with one's position; to be quite content
+納め;収め	おさめ		0	0	the end (of); last time (doing); finishing up; closing
+不逞の輩	ふていのやから		0	0	lawless people; gang; malcontents; recalcitrants
+服姿	ふくすがた		0	0	(organizational) uniform
+路駐	ろちゅう		0	0	parking on the streets; on-street parking
+労使双方	ろうしそうほう		0	0	both labor and management; both the workers and the employers
+六号記事	ろくごうきじ		0	0	(space) filler; fill-in (in magazines, newspapers, etc.)
+納得ずく;納得尽く;納得づく	なっとくずく=納得ずく,納得尽く;なっとくづく=納得づく		0	0	having consent (e.g. to do something); having (someone's) assent
+濾水;ろ水	ろすい		0	0	filtered water|drainage
+濾水タンク;ろ水タンク	ろすいタンク		0	0	filter bed
+濾水器;ろ水器	ろすいき		0	0	water filter
+不快感	ふかいかん		0	0	discomfort
+ほふく前進;匍匐前進	ほふくぜんしん		0	0	crawling along
+ローマン体	ローマンたい		0	0	Roman type (printing)
+ロイド眼鏡	ロイドめがね		0	0	round glasses with thick plastic rims
+	ログハウス		0	0	log-house
+	ロシアンルーレット		0	0	Russian roulette
+ロッキー山脈	ロッキーさんみゃく		0	0	Rocky Mountains; the Rockies
+	ロボトミー		0	0	lobotomy
+	ロールモデル;ロール・モデル		0	0	role model
+服役囚	ふくえきしゅう		0	0	convict; prisoner
+不可算	ふかさん		0	0	uncountable
+ろ波器;濾波器	ろぱき		0	0	filter; wave filter
+名表	なおもて		0	0	remains; traces; vestiges; memory
+羅馬	ローマ		3	1	Rome
+ローラー作戦	ローラーさくせん		0	0	community door-to-door campaign; search operation; cleaning campaign carried out thoroughly over an area
+	ロープレ		0	0	roleplay (e.g. in RPG computer games)
+	ロールプレイ		0	0	roleplay (e.g. in computer RPG games)
+名ばかり	なばかり		1	0	in name only; titular; nominal
+隴を得て蜀を望む	ろうをえてしょくをのぞむ	5	0	0	never being satisfied with what one gets, and always wanting more; giving someone an inch and having them take a mile; taking Gansu only to want Sichuan
+論文博士	ろんぶんはかせ;ろんぶんはくし		0	0	doctoral degree (e.g. PhD) by thesis only
+ＲＯＭる	ロムる	5	0	1	to lurk on a forum; to read a forum without posting messages
+認知症	にんちしょう		0	0	cognitive impairment; senility; dementia
+六月病	ろくがつびょう		0	0	blues experienced by workplace recruits shortly after beginning work
+ロケ先	ロケさき		0	0	location
+ロケ地	ロケち;ロケチ		0	0	local site; location for making or filming a movie
+老人医療	ろうじんいりょう		0	0	geriatrics
+老人福祉法	ろうじんふくしほう		0	0	elderly welfare law
+老人保健施設	ろうじんほけんしせつ		0	0	rehabilitation facility for the elderly
+老健施設	ろうけんしせつ		0	0	rehabilitation facility for the elderly
+不支持	ふしじ		0	0	non-support; disapproval (e.g. in an opinion poll)
+老犬	ろうけん		0	0	old dog
+不味る	まずる	5	0	1	to bungle; to make things awkward
+ロケット花火	ロケットはなび		0	0	skyrocket; bottle rocket
+名門校	めいもんこう		0	0	prestigious school
+	ロンパリ		0	0	walleyes (from London-Paris, i.e. "One eye looks at London, one eye looks at Paris"); squint; divergent strabismus
+不彀本;不够本;不コ本	ポコペン		0	1	impossible; futile|type of children's game
+露助	ろすけ;ロスケ		0	1	Russian person; Russki; Russky
+録;錄	ろく		0	0	record; transcript
+浪士	ろうし		0	0	ronin; lordless samurai
+	ローキック;ロー・キック		0	0	low kick (e.g. in fighting)
+不正アクセス	ふせいアクセス		0	0	unauthorized (computer) access; hacking
+盧溝橋事件;蘆溝橋事件	ろこうきょうじけん		0	0	Marco Polo Bridge Incident (July 7, 1937)
+名祖	なおや		0	0	eponym (person after whom something is named)
+名詞的形容詞	めいしてきけいようし		0	0	substantive adjective
+不正常	ふせいじょう		0	0	anomaly
+	ローデータ;ロー・データ		0	0	raw data
+	ロックミシン;ロック・ミシン		0	0	overlock sewing machine
+不信感	ふしんかん		0	0	distrust; suspicion
+浪費家	ろうひか		0	0	wasteful person; spendthrift
+不採算部門	ふさいさんぶもん		0	0	unprofitable department; loss-making division; loss-making segment
+不採算	ふさいさん		0	0	unprofitability
+名車	めいしゃ		0	0	famous car; excellent car
+	ロングドレス;ロング・ドレス		0	0	long dress
+	ロングスカート;ロング・スカート		0	0	long skirt
+不和反目	ふわはんもく		0	0	discord and hostility; feud
+名目主義	めいもくしゅぎ		0	0	tokenism
+不織布	ふしょくふ		0	0	non-woven (fabric) (e.g. felts and such)
+不登校	ふとうこう		0	0	truancy; school non-attendance
+労働契約書	ろうどうけいやくしょ		0	0	labour contract (labor)
+名機	めいき		0	0	excellent machine; excellent device (e.g. camera)|excellent airplane
+服装規定	ふくそうきてい		0	0	dress code
+露出度	ろしゅつど		0	0	degree of exposure
+	ローライズパンツ;ローライズ・パンツ		0	0	low-rise pants; hipster jeans; low-cut jeans
+	ロリータファッション;ロリータ・ファッション		0	0	Lolita fashion; fashion style characterized by frilly dresses, knee socks and bonnets
+損得なし;損得無し	そんとくなし		0	0	even (of a trade); no advantage and no disadvantage
+	ローテーブル;ロー・テーブル		0	0	low table; table with very short legs
+路チュー	ろチュー		0	0	kissing in public (on the street)
+名古屋帯	なごやおび		0	0	common variety of women's kimono sash
+不興を買う	ふきょうをかう	5	0	0	to fall into disgrace with; to incur someone's displeasure
+労働法典	ろうどうほうてん		0	0	labor code (labour)
+倍付け	ばいづけ		0	0	paying (or paying out) double; (after number N) paying N times as much
+ロシア人	ロシアじん		0	0	Russian person
+再就職	さいしゅうしょく		0	0	reemployment
+	ロタウイルス		0	0	rotavirus
+ロングフライト血栓症	ロングフライトけっせんしょう		0	0	occurrence of deep vein thrombosis in air travelers
+不慮の外	ふりょのほか		0	0	totally unexpected; completely unforeseen
+側から;傍から	そばから		0	1	as soon as; right after
+認定医	にんていい		0	0	certified physician
+老人施設	ろうじんしせつ		0	0	old folks' home
+認知的不協和	にんちてきふきょうわ		0	0	cognitive dissonance
+不等辺三角形	ふとうへんさんかっけい;ふとうへんさんかくけい		0	0	scalene (triangle); triangle having three sides of different lengths; inequilateral triangle
+路傍の人	ろぼうのひと		0	0	utter stranger; mere passerby; outsider
+路頭に迷う	ろとうにまよう	5	0	0	to be left without means of sustenance; to be turned adrift in the streets; to be rendered homeless; to be out in the cold
+論を待たない;論をまたない;論を俟たない	ろんをまたない		0	0	needless to say; it goes without saying
+労多くして功少なし	ろうおおくしてこうすくなし		0	0	all pain and no gain; lots of pain and not much gain
+路上生活者	ろじょうせいかつしゃ		0	0	homeless people (living on the street)
+ローマ法王	ローマほうおう		0	0	Pope
+ローマ教皇	ローマきょうこう		0	0	Pope
+再スタート	さいスタート		3	0	restarting
+不逮捕特権	ふたいほとっけん		0	0	immunity from arrest (i.e. of Diet members or foreign diplomats); diplomatic immunity; parliamentary immunity; legislative immunity
+鈍ちん;鈍チン	にぶちん=鈍ちん;にぶチン=鈍チン		0	1	dullard (gen. from not picking up on other people's feelings)
+名峰	めいほう		0	0	famous mountain; beautiful mountain
+再掲	さいけい		0	0	redisplaying; republishing; reproduction; reprint
+納豆菌	なっとうきん		0	0	natto bacteria (Bacillus subtilis var. natto)
+名簿式比例代表制	めいぼしきひれいだいひょうせい		0	0	proportional representation system in which votes are cast for a publicly available list of party members or for individual members of that list
+不在投資家	ふざいとうしか		0	0	absentee investor (e.g. in real estate)
+名前負け	なまえまけ		0	0	failing to live up to one's name; being beaten by one's name
+	ローリエ		0	0	bay leaf
+鞍上人なく鞍下馬なし;鞍上人無く鞍下馬無し	あんじょうひとなくあんかうまなし		0	0	riding a horse so skillfully that it appears as if man and horse have become one
+鞍上	あんじょう		0	0	on top of a saddle
+納税証明書	のうぜいしょうめいしょ		0	0	tax payment certification; certificate of tax payment
+	ロゼワイン;ロゼ・ワイン		0	0	rose (wine); pink wine
+	ロングドリンク;ロング・ドリンク		0	0	long drink (Moscow mule, gin fizz, etc.)
+	ロングネックレス;ロング・ネックレス		0	0	long necklace
+６００;六百;６百;六〇〇	ろっぴゃく		0	0	600; six hundred
+再発信	さいはっしん		0	0	retransmission
+労働力不足	ろうどうりょくぶそく		0	0	labor shortage (labour)
+再配達	さいはいたつ		0	0	redelivery
+名刺大	めいしだい		0	0	business-card size
+伍す	ごす	5	0	0	to rank with; to rank among
+ＬＨＲ	ロングホームルーム;ロング・ホームルーム		0	0	long homeroom; occasional or periodic extra long registration class or assembly in a school (e.g. for activities not related to class work)
+納税申告書	のうぜいしんこくしょ		0	0	income tax return certificate; tax return certificate
+納税義務者	のうぜいぎむしゃ		0	0	taxpayer
+不法入居者	ふほうにゅうきょしゃ		0	0	squatter
+融雪ヒータ	ゆうせつヒータ		0	0	snow melting heater
+老朽化	ろうきゅうか		0	0	aging; wearing out; deterioration
+ローマ字綴り;ローマ字つづり	ローマじつづり		0	0	romanization (representation of foreign words using the Roman alphabet); romanized spelling
+六体	りくたい;ろくたい		0	0	the six historical styles of writing kanji: large seal, small seal, clerical, triangular-swept clerical, running, and cursive
+再帰動詞	さいきどうし		0	0	reflexive verb
+植物種属	しょくぶつしゅぞく		0	0	botanical genus
+論語読みの論語知らず	ろんごよみのろんごしらず		0	0	knowing a theory without being able to apply it
+労働集約産業	ろうどうしゅうやくさんぎょう		0	0	labour intensive industry
+労働集約	ろうどうしゅうやく		0	0	labour intensive
+名	めい		0	0	counter for people (usu. seating, reservations and such)|first name|famous; great|name|noun
+納期回答	のうきかいとう		0	0	available to promise (i.e. a product is in stock and can be promised to a buyer); ATP
+老婦人	ろうふじん		0	0	old woman
+不突合	ふとつごう		0	0	discordance; discrepancy (e.g. statistical); conflict; incongruity
+再セットアップ	さいセットアップ		0	0	factory reset; resetting software, etc. to initial state
+不法滞在	ふほうたいざい		0	0	illegal residence (in a country); illegal stay; illegal overstaying (of a visa)
+不法滞在者	ふほうたいざいしゃ		0	0	illegal resident (in a country); illegal alien; illegal overstayer (person who has overstayed their visa)
+不変費用	ふへんひよう		0	0	fixed cost
+不完全雇用	ふかんぜんこよう		0	0	underemployment
+不完全競争	ふかんぜんきょうそう		0	0	imperfect competition
+ローレンツ曲線	ローレンツきょくせん		0	0	Lorenz curve
+名目ＧＤＰ	めいもくジーディーピー		0	0	nominal GDP
+名目利子率	めいもくりしりつ		0	0	nominal rate of interest
+名目国民所得	めいもくこくみんしょとく		0	0	nominal national income
+労働力率	ろうどうりょくりつ		0	0	labor force participation rate; labour force participation rate
+名古屋	なごや		3	0	Nagoya (city)
+名無しの権兵衛;名なしの権兵衛	ななしのごんべえ		0	0	John Doe; Mr. Nobody
+	ローレライ		0	0	Lorelei (Loreley); Rhine maiden who lured sailors to their doom|rock in the Rhine
+	ローレット		0	0	knurling; ridged pattern usu. on circular or cylindrical objects
+	ロフトアパート;ロフト・アパート		0	0	loft apartment
+植物細胞	しょくぶつさいぼう		0	0	plant cell
+六価クロム	ろっかクロム		0	0	hexavalent chromium
+名称を付ける	めいしょうをつける	1	0	0	to give a name (to something)
+Ρ;ρ	ロー		0	0	rho
+累囚;縲囚;纍囚	るいしゅう		0	0	prisoner
+壟畝;隴畝	ろうほ		0	0	ridges of and paths between fields|countryside; civilian
+臚列	ろれつ		0	0	lined up in a row
+六輝	ろっき		0	0	Japanese calendar's six labels, indicating how auspicious each day is
+蘆薈	ろかい		0	0	aloe
+路線図	ろせんず		3	0	route map (buses, trains, etc.)
+袍	ほう		0	0	round-necked robe worn by members of nobility and the imperial court
+稍あって	ややあって		0	1	a little while later; for a little while; some time later; for some time
+名前をつける;名前を付ける	なまえをつける	1	0	0	to name
+鹵石	ろせき		0	0	halide
+不可触民	ふかしょくみん		0	0	untouchable (of the Indian caste system)
+不可触賎民;不可触賤民	ふかしょくせんみん		0	0	untouchable (of India's caste system)
+不二	ふに		0	0	advaitam (non-duality)
+不幸中の幸い	ふこうちゅうのさいわい		0	0	small mercy (from some misfortune); silver lining of a dark cloud; consolation in sadness; blessing in disguise
+不識	ふしき		0	0	not knowing
+	ローミング		0	0	roaming (e.g. for cell phones, etc.)
+	ロックフォール		0	0	Roquefort (cheese)
+論より証拠	ろんよりしょうこ		0	0	the proof of the pudding is in the eating; evidence is better than debate
+納税者証明番号	のうぜいしゃしょうめいばんごう		0	0	tax identification number; TIN
+不意をつく;不意を突く;不意を衝く	ふいをつく	5	0	0	to take by surprise
+狼瘡	ろうそう		0	0	lupus (esp. lupus vulgaris)
+濾胞	ろほう		0	0	follicle (esp. an ovarian follicle)
+植物ホルモン	しょくぶつホルモン		0	0	plant hormone; phytohormone
+不可得	ふかとく		0	0	the unobtainable (that which cannot be known)
+ロシュ限界;ロッシュ限界	ロシュげんかい=ロシュ限界;ロッシュげんかい=ロッシュ限界		0	0	Roche limit; Roche's limit (closest that a natural satellite can come to the center of a planet without disintegrating due to tidal forces)
+鰍	いなだ;イナダ		0	1	young Japanese amberjack (Seriola quinqueradiata)
+六角柱	ろっかくちゅう		0	0	hexagonal prism
+	ロールキャベツ;ロール・キャベツ		0	0	cabbage roll; stuffed cabbage
+不完全菌類	ふかんぜんきんるい		0	0	Deuteromycota; fungi imperfecti; mitosporic fungi; anamorphic fungi
+不完全性定理	ふかんぜんせいていり		0	0	(Goedel's) incompleteness theorem
+鈍甲	どんこ;ドンコ		0	1	dark sleeper (species of sleeper goby, Odontobutis obscura)
+納得がいく;納得が行く	なっとくがいく	5	0	0	to accept (e.g. an explanation); to be satisfied (with); to assent (to)
+	ロジックアナライザ;ロジック・アナライザ		0	0	logic analyser (analyzer)
+ローマの信徒への手紙	ローマのしんとへのてがみ		0	0	Epistle to the Romans (book of the Bible)
+ローマ人への手紙	ローマじんへのてがみ		0	0	Epistle to the Romans (book of the Bible)
+ローマカトリック教会;ローマ・カトリック教会	ローマカトリックきょうかい		0	0	Roman Catholic Church
+ローマ教会	ローマきょうかい		0	0	Roman Catholic Church
+ローマ教皇庁	ローマきょうこうちょう		0	0	Roman Curia; Curia Romana; Vatican
+ローマ条約	ローマじょうやく		0	0	Treaty of Rome (treaty establishing the European Economic Community, 1957)
+	ローマナイズ		0	0	romanization
+六放海綿	ろっぽうかいめん		0	0	hexactinellid sponge; glass sponge (any sponge of class Hexactinellida)
+竜駕;龍甕	りょうが;りゅうが		0	0	imperial carriage
+再現率	さいげんりつ		0	0	recall; recall factor; recall ratio
+廬山会議	ろざんかいぎ		0	0	Lushan Conference (1959 meeting of the Communist Party of China to discuss the Great Leap Forward)
+認諾離婚	にんだくりこん		0	0	divorce by admission
+認諾	にんだく		0	0	admission by a defendant of the justice of a plaintiff's case; cognovit
+六観音	ろくかんのん;ろっかんのん		0	0	the Six Forms of Avalokitesvara (one for each of the six realms)
+六地蔵	ろくじぞう		0	0	the Six Ksitigarbhas (one for each of the six realms)
+六道銭	ろくどうせん		0	0	six coins placed in a casket (said to be to pay the fare to cross the River Sanzu)
+不活化ワクチン	ふかつかワクチン		0	0	inactivated vaccine
+	ローカライズ		0	0	localization|to localize
+憫笑;愍笑	びんしょう		0	0	smiling with pity
+露土戦争	ろとせんそう		0	0	Russo-Turkish War (1877-1878)
+植物地理学	しょくぶつちりがく		0	0	phytogeography; geobotany
+名親	なおや		0	0	godparent
+再転送	さいてんそう		0	0	re-transfer; re-transmit
+碌すっぽ;陸すっぽ;碌ずっぽ;碌すっぽう	ろくすっぽ=碌すっぽ,陸すっぽ;ろくずっぽ=碌ずっぽ;ろくすっぽう=碌すっぽう		0	1	(not) enough; (in)sufficiently; (un)satisfactorily
+名を捨てて実を取る	なをすててじつをとる	5	0	0	to take the profit over the fame
+不受理申出	ふじゅりもうしで		0	0	agreement used to prevent unauthorized or faked divorce by couples in Japan in the future
+不徳の致すところ;不徳の致す所	ふとくのいたすところ		0	0	undesirable state brought about by (my) lack of virtue; feeling morally responsible; mea culpa
+不適用	ふてきよう		0	0	not applicable; na
+ロシア五人組	ロシアごにんぐみ		0	0	The Five (circle of Russian composers: Balakirev, Cui, Mussorgsky, Rimsky-Korsakov, and Borodin)
+労組法	ろうそほう		0	0	(Japanese) Labor Union Law
+労働能率	ろうどうのうりつ		0	0	labor efficiency (labour)
+六種	ろくしゅ		0	0	six kinds
+六義	りくぎ;ろくぎ		0	0	six forms of the Shi Jing (genre: folk song, festal song, hymn; style: narrative, explicit comparison, implicit comparison)|six forms of waka (allegorical, enumerative, metaphorical, allusive, plain, congratulatory)|six principles of calligraphy|six classes of kanji characters
+倍数比例の法則	ばいすうひれいのほうそく		0	0	law of multiple proportions
+	ローンドロマット		0	0	laundromat; coin laundry
+労働基準監督官	ろうどうきじゅんかんとくかん		0	0	labor standards inspector (labour)
+ロマン派音楽	ロマンはおんがく		0	0	Romantic music
+	ロードムービー;ロード・ムービー		0	0	road movie
+	ロールフィルム;ロール・フィルム		0	0	roll film
+労働三法	ろうどうさんぽう		0	0	the three labor laws (trade union law, labor standards law, labor relations adjustment law) (labour)
+労働関係調整法	ろうどうかんけいちょうせいほう		0	0	labor relations adjustment law (labour)
+名目上	めいもくじょう		0	0	in name; on paper
+	ロックフィルダム;ロックフィル・ダム		0	0	rockfill dam; rock-fill dam
+不完全変態	ふかんぜんへんたい		0	0	incomplete metamorphosis; hemimetabolism
+侍蟻	さむらいあり;サムライアリ		0	1	Polyergus samurai (species of amazon ant)
+ローレンツ短縮	ローレンツたんしゅく		0	0	Lorentz contraction
+ローレンツ収縮	ローレンツしゅうしゅく		0	0	Lorentz contraction
+ローレンツ力	ローレンツりょく		0	0	Lorentz force
+	ローラシア		0	0	Laurasia
+ローラシア大陸	ローラシアたいりく		0	0	Laurasia
+櫓杭;艪杭	ろぐい		0	0	fulcrum peg (fitted into the cavity in an oar as part of a traditional oarlock)
+名披露目;名広め	なびろめ		0	0	announcing the succession to another's stage name
+	ローテ		0	0	rotation
+植物酵素	しょくぶつこうそ		0	0	plant enzyme; vegetable enzyme
+	ロングブーツ;ロング・ブーツ		0	0	long boots
+倍数性	ばいすうせい		0	0	polyploidy
+倍数体	ばいすうたい		0	0	polyploid
+不顕性感染	ふけんせいかんせん		0	0	inapparent infection; subclinical infection
+六調子	ろくちょうし		0	0	six main gagaku modes (equivalent to A Dorian, B Dorian, E Dorian, D Mixolydian, E Mixolydian and G Mixolydian)
+蠍擬	さそりもどき;サソリモドキ		0	1	whip scorpion (Thelyphonida spp.)
+遍羅;倍良	べら;ベラ		0	1	wrasse (any fish of family Labridae)
+服飾店	ふくしょくてん		0	0	clothing store; boutique; dress shop
+服飾見本	ふくしょくみほん		0	0	fashion plate
+再入	さいにゅう		0	0	re-entry; reentry; readmittance
+夏越の祓;夏越しの祓;名越しの祓	なごしのはらえ		0	0	summer purification rites (held at shrines on the last day of the 6th lunar month)
+服	ぶく		0	0	mourning; period of mourning
+六朝	りくちょう;ろくちょう		0	0	Six Dynasties (of China: Eastern Wu, Eastern Jin, Song, Qi, Liang, Chen)|calligraphic style of the Six Dynasties period
+	ロラコンベヤ;ロラ・コンベヤ		0	0	roller conveyor; roller way; roller path
+	ローンテニス;ローン・テニス		0	0	lawn tennis
+	ローンダリング;ロンダリング		0	0	laundering (e.g. of money)
+婁	ろう		0	0	Chinese "Bond" constellation (one of the 28 mansions)
+	ロートアイアン		0	0	wrought iron
+	ロードサイド		0	0	roadside
+濾取	ろしゅ		0	0	filtrand; filter residue; residue
+	ローブロー;ロー・ブロー		0	0	low blow
+倍する	ばいする	s	0	0	to double|to increase
+牢;籠;篭	ろう		0	0	prison; jail; gaol
+不完全自動詞	ふかんぜんじどうし		0	0	incomplete intransitive verb
+六官	りくかん;りっかん;ろっかん		0	0	six ministries (of Zhou-dynasty China)
+六十六部	ろくじゅうろくぶ		0	0	Buddhist pilgrim (carrying 66 copies of the Lotus Sutra to be left at sites across Japan)
+労する	ろうする	s	0	0	to work; to labor; to labour|to put to work; to make (someone) work
+論理否定回路	ろんりひていかいろ		0	0	logical NOT circuit
+竜笛;龍笛	りゅうてき;りょうてき		0	0	dragon flute; medium-pitched bark-covered bamboo transverse flute with seven holes, used in gagaku
+植物学者	しょくぶつがくしゃ		0	0	botanist
+納入会社	のうにゅうがいしゃ		0	0	supplier (company)
+不均質性	ふきんしつせい		0	0	heterogeneity
+	ロックフィル		0	0	rockfill
+不知不識	ふちふしき		0	0	not aware of what one is doing
+不空羂索観音	ふくうけんじゃくかんのん;ふくうけんさくかんのん		0	0	Amoghapasa (manifestation of Kannon)
+六国	りっこく;ろっこく;りくこく		0	0	the Six Kingdoms (of China's Warring States period: Qi, Chu, Yan, Han, Wei and Zhao)|the six tree-derived incense varieties used in kōdō ceremonies
+禍津日神	まがつひのかみ;まがついのかみ		0	0	evil gods (who cause sin, etc.)
+名詞法	めいしほう		0	0	use of a verb or adjective conjugation (esp. ren'yōkei) as a noun
+老紳士	ろうしんし		0	0	old gentleman; elderly gentleman
+納め札	おさめふだ		0	0	votive tablet donated to a shrine or temple
+納経帳	のうきょうちょう		0	0	book of stamps (each confirming donation to a temple on a pilgrimage)
+不生不滅	ふしょうふめつ		0	0	neither arising nor ceasing
+不増不減	ふぞうふげん		0	0	nothing increases or decreases (because all things are void)
+不可欠アミノ酸	ふかけつアミノさん		0	0	essential amino acid
+六大	ろくだい		0	0	the six elements (earth, water, fire, wind, void, and consciousness)
+労働分配率	ろうどうぶんぱいりつ		0	0	labor's share (of income)
+植毛手術	しょくもうしゅじゅつ		0	0	hair replacement surgery; hair transplantation surgery
+蝋膜	ろうまく		0	0	cere; skin at the base of a bird's beak
+認知機能	にんちきのう		0	0	cognitive function
+損害を与える	そんがいをあたえる	1	0	0	to damage; to do harm; to disadvantage
+名前付き	なまえつき		0	0	named; labelled; labeled
+名前付きパイプ	なまえつきパイプ		0	0	named pipe
+	ローエンド;ロー・エンド		0	0	low end; low level
+	ローカルエコー;ローカル・エコー		0	0	local echo
+	ローカルオペレータ;ローカル・オペレータ		0	0	local operator
+	ローカルキャリア;ローカル・キャリア		0	0	local carrier
+	ローカルタイムゾーン;ローカル・タイム・ゾーン		0	0	local time zone
+	ローカルテレビ;ローカル・テレビ		0	0	local television
+	ローカルディスク;ローカル・ディスク		0	0	local disk
+	ローカルトーク		0	0	LocalTalk
+	ローカルバス;ローカル・バス		0	0	local bus
+	ローカルバスグラフィックス;ローカル・バス・グラフィックス		0	0	local bus graphics
+	ローカルバスビデオ;ローカル・バス・ビデオ		0	0	local bus video; local bus graphics
+	ローカルファイル;ローカル・ファイル		0	0	local file
+	ローカルプリンタ;ローカル・プリンタ		0	0	local printer
+	ローカルルータ;ローカルルーター;ローカル・ルータ;ローカル・ルーター		0	0	local router
+	ローカルループ;ローカル・ループ		0	0	local loop
+ローカル競争	ローカルきょうそう		0	0	local competition (e.g. telephone)
+ローカル変数	ローカルへんすう		0	0	local variable
+ローカル名称	ローカルめいしょう		0	0	local-title
+	ローデバイス;ロー・デバイス		0	0	raw device
+	ロードセットピリオド		0	0	load set period
+	ロードバランサ;ロード・バランサ		0	0	load balancer
+	ロードバランシング;ロード・バランシング		0	0	load balancing
+	ロードポイント;ロード・ポイント		0	0	load point
+	ロードモジュール;ロード・モジュール		0	0	load module
+	ローバッテリ;ロー・バッテリ		0	0	low battery
+	ローパスフィルタ;ローパス・フィルタ		0	0	low pass filter; LPF
+ロープロファイルＰＣＩ	ロープロファイルピーシーアイ		0	0	low profile PCI
+ローマ字化	ローマじか		0	0	romanisation; romanization; transcribing into romaji
+ローマ字入力	ローマじにゅうりょく		0	0	Romaji input
+	ローラップ		0	0	ROLAP
+	ロールアウト;ロール・アウト		0	0	roll out
+	ロールイン;ロール・イン		0	0	roll in
+	ロールインジケータ;ロール・インジケータ		0	0	role indicator
+	ロールオーバメニュー;ロール・オーバ・メニュー		0	0	rollover menu
+	ロールバック;ロール・バック		0	0	transaction rollback; rollback
+	ロールプレイングゲーム;ロールプレーイングゲーム;ロールプレイング・ゲーム;ロールプレーイング・ゲーム		0	0	role-playing game; RPG
+ロール用紙	ロールようし		0	0	roll paper
+	ロガー		0	0	logger
+	ロクペケハチロク		0	0	6x86
+	ログインシェル;ログイン・シェル		0	0	login shell
+	ログインスクリプト;ログイン・スクリプト		0	0	login script
+ログイン中	ログインちゅう		0	0	logged in
+ログイン名	ログインめい		0	0	login name
+	ログオンスクリプト;ログオン・スクリプト		0	0	logon script
+	ログオンプロンプト;ログオン・プロンプト		0	0	logon prompt
+	ログバックアップ;ログ・バックアップ		0	0	log backup
+	ロシス		0	0	LOCIS
+	ロジックボード;ロジック・ボード		0	0	logic board
+ロジック回路	ロジックかいろ		0	0	logic circuit
+ロジック爆弾	ロジックばくだん		0	0	logic bomb
+	ロストクラスタ;ロスト・クラスタ		0	0	lost cluster
+ロスレス圧縮	ロスレスあっしゅく		0	0	lossless compression
+	ロゼッタネット		0	0	rosettanet
+ロックアウト機能	ロックアウトきのう		0	0	lock-out facility
+ロッシー圧縮	ロッシーあっしゅく		0	0	lossy compression
+	ロボットアーム;ロボット・アーム		0	0	robot arm
+	ロボポスト		0	0	robopost
+	ロングファイルネーム;ロング・ファイルネーム		0	0	long file name
+再コンパイル	さいコンパイル		0	0	recompile
+再ルーチング	さいルーチング		0	0	rerouting
+再ロード	さいロード		0	0	reload
+再割当	さいわりあて		0	0	reassignment
+再帰関数	さいきかんすう		0	0	recursive function
+再帰呼び出し	さいきよびだし		0	0	recursive call
+再帰呼出し	さいきよびだし		0	0	recursive (function) call
+再帰的	さいきてき		0	0	recursive
+再帰的に呼ぶ	さいきてきによぶ	5	0	0	to call recursively
+再帰的サブルーチン	さいきてきサブルーチン		0	0	recursive subroutine
+再帰的定義	さいきてきていぎ		0	0	recursive definitions
+再計算	さいけいさん		0	0	recalculation; recalculate
+再使用	さいしよう		0	0	reuse
+再始動	さいしどう		0	0	restart
+再実行	さいじっこう		0	0	re-execute
+再実行時間	さいじっこうじかん		0	0	rerun time
+再生保証領域	さいせいほしょうりょういき		0	0	assured reproduction area
+再接続	さいせつぞく		0	0	reconnect
+再設定	さいせってい		0	0	reestablish; reset (a password)
+再宣言	さいせんげん		0	0	redeclaration
+再組立	さいくみたて		0	0	reassembly
+再送信	さいそうしん		0	0	retransmission
+再度組み立て	さいどくみたて		0	0	reassemble
+再読み込み;再読込み	さいよみこみ		0	0	reloading (e.g. document)
+再入可能	さいにゅうかのう		0	0	re-entrant
+再入可能サブルーチン	さいにゅうかのうサブルーチン		0	0	reentrant subroutine
+再入可能プログラム	さいにゅうかのうプログラム		0	0	reentrant program
+再入可能ルーチン	さいにゅうかのうルーチン		0	0	reentrant routine
+再入可能手続き	さいにゅうかのうてつづき		0	0	reentrant procedure
+再配置可能	さいはいちかのう		0	0	relocatable
+再配置可能アドレス	さいはいちかのうアドレス		0	0	relocated address
+再配置可能コード	さいはいちかのうコード		0	0	relocatable code
+再配置可能プログラム	さいはいちかのうプログラム		0	0	relocatable program
+再表示制御	さいひょうじせいぎょ		0	0	display recall control
+再描画	さいびょうが		0	0	redraw
+再利用率	さいりようりつ		0	0	reuse factor
+損傷ログ記録	そんしょうログきろく		0	0	log-damage record
+認証トークン	にんしょうトークン		0	0	authentication token; token
+認証局	にんしょうきょく		0	0	Certificate Authority
+認証交換	にんしょうこうかん		0	0	authentication exchange
+認証情報	にんしょうじょうほう		0	0	authentication information
+納入業者	のうにゅうぎょうしゃ		0	0	supplier; provider; vendor
+納本図書館	のうほんとしょかん		0	0	deposit library
+倍クロック技術	ばいクロックぎじゅつ		0	0	clock-doubling technology
+倍パルス記録	ばいパルスきろく		0	0	double-pulse recording
+倍角	ばいかく		0	0	double size of character
+倍精度浮動小数点	ばいせいどふどうしょうすうてん		0	0	double precision floating point
+倍速	ばいそく		0	0	double-speed (drive, etc.)|speed of CD drive, etc., in multiples of 150 KB/s
+倍長レジスタ	ばいちょうレジスタ		0	0	double length register; double register
+倍長語	ばいちょうご		0	0	doubleword
+倍幅文字	ばいはばもじ		0	0	double width character
+倍密度	ばいみつど		0	0	double density
+倍率付き測定単位	ばいりつつきそくていたんい		0	0	scaled measurement unit; SMU
+不安定状態	ふあんていじょうたい		0	0	unstable state; metastable state; quasistable state
+不可逆圧縮	ふかぎゃくあっしゅく		0	0	lossy compression
+不可視フィルタ	ふかしフィルタ		0	0	invisibility filter
+不確定判定	ふかくていはんてい		0	0	inconclusive (verdict)
+不活性機能文字	ふかっせいきのうもじ		0	0	inert function character
+不感帯要素	ふかんたいようそ		0	0	dead-zone unit
+不揮発性メモリ	ふきはつせいメモリ		0	0	nonvolatile memory
+不揮発性メモリー	ふきはつせいメモリー		0	0	nonvolatile memory
+不揮発性記憶装置	ふきはつせいきおくそうち		0	0	nonvolatile storage
+不正コピー	ふせいコピー		0	0	illegal copy
+不正文字	ふせいもじ		0	0	illegal character
+不足データ	ふそくデータ		0	0	insufficient data
+不定ファイル	ふていファイル		0	0	optional file
+不定期業務	ふていきぎょうむ		0	0	unscheduled task
+不定長レコード	ふていちょうレコード		0	0	undefined record
+不動作時間	ふどうさじかん		0	0	dead time
+不法コピー	ふほうコピー		0	0	illegal copy
+不要情報	ふようじょうほう		0	0	garbage
+不良セクター	ふりょうセクター		0	0	bad sector
+不良トラック	ふりょうトラック		0	0	defective track
+名称集	めいしょうしゅう		0	0	nomenclature
+名称変更	めいしょうへんこう		0	0	name change
+名称領域	めいしょうりょういき		0	0	title-domain
+名称領域名	めいしょうりょういきめい		0	0	title-domain-name
+名前コンテキスト	なまえコンテキスト		0	0	naming context
+名前解決	なまえかいけつ		0	0	name resolution
+名前解析	なまえかいせき		0	0	name resolution
+名前開始文字	なまえかいしもじ		0	0	name start character
+名前群	なまえぐん		0	0	name group
+名前結合	なまえけつごう		0	0	name association
+名前指定実体参照	なまえしていじったいさんしょう		0	0	named entity reference
+名前指定文字参照	なまえしていもじさんしょう		0	0	named character reference
+名前字句	なまえじく		0	0	name token
+名前字句群	なまえじくぐん		0	0	name token group
+名前集合	なまえしゅうごう		0	0	name set
+名前付き定数	なまえつきていすう		0	0	named constant
+名前文字	なまえもじ		0	0	name character
+名目転送速度	めいもくてんそうそくど		0	0	nominal transfer rate
+名礼	なれ		0	0	label (e.g. in programming languages)
+露光装置	ろこうそうち		0	0	lithography
+論文集	ろんぶんしゅう		0	0	collected papers; collected works; collection of articles and essays
+論理けた送り	ろんりけたおくり		0	0	logical shift; logic shift
+論理アドレス	ろんりアドレス		0	0	logical address
+論理エラー	ろんりエラー		0	0	logical error
+論理ゲート	ろんりゲート		0	0	logic gate
+論理コントローラ	ろんりコントローラ		0	0	logical controller
+論理シフト	ろんりシフト		0	0	logical shift
+論理ドライブ	ろんりドライブ		0	0	logical drive
+論理ノード	ろんりノード		0	0	logical node
+論理パス	ろんりパス		0	0	logical path
+論理フォーマット	ろんりフォーマット		0	0	logical format
+論理ブロック	ろんりブロック		0	0	logical block
+論理ブロックアドレス	ろんりブロックアドレス		0	0	logical block address
+論理プログラミング	ろんりプログラミング		0	0	logic programming
+論理ページ	ろんりページ		0	0	logical page
+論理ユニット	ろんりユニット		0	0	logical unit
+論理ユニット番号	ろんりユニットばんごう		0	0	logical unit number
+論理リンク	ろんりリンク		0	0	logical link
+論理リンク制御	ろんりリンクせいぎょ		0	0	logical link control; LLC
+論理リンク制御プロトコル	ろんりリンクせいぎょプロトコル		0	0	logical link control protocol
+論理リンク制御副層	ろんりリンクせいぎょふくそう		0	0	logical link control layer
+論理リング	ろんりリング		0	0	logical ring
+論理レコード	ろんりレコード		0	0	logical record
+論理レベル	ろんりレベル		0	0	logic level
+論理演算機構	ろんりえんざんきこう		0	0	logic unit
+論理演算子	ろんりえんざんし		0	0	logical operator
+論理演算装置	ろんりえんざんそうち		0	0	logic unit; arithmetic and logic unit; ALU
+論理機構	ろんりきこう		0	0	logic device
+論理記号	ろんりきごう		0	0	logic symbol
+論理型	ろんりがた		0	0	Boolean type
+論理型言語	ろんりがたげんご		0	0	logic programming language
+論理構成	ろんりこうせい		0	0	logical layout, organization
+論理構造	ろんりこうぞう		0	0	logical structure
+論理構造編集処理	ろんりこうぞうへんしゅうしょり		0	0	logical structure editing process
+論理順番	ろんりじゅんばん		0	0	sequential logical order
+論理図	ろんりず		0	0	logic diagram
+論理積演算	ろんりせきえんざん		0	0	AND operation
+論理積結合	ろんりせきけつごう		0	0	conjunction
+論理積素子	ろんりせきそし		0	0	AND gate; AND element
+論理設計	ろんりせっけい		0	0	logic design
+論理装置	ろんりそうち		0	0	logical unit
+論理対象体	ろんりたいしょうたい		0	0	logical object
+論理対象体クラス	ろんりたいしょうたいクラス		0	0	logical object class
+論理的否定	ろんりてきひてい		0	0	logical negation
+論理入力装置	ろんりにゅうりょくそうち		0	0	logical input device; logical input value
+論理爆弾	ろんりばくだん		0	0	logic bomb
+論理番号	ろんりばんごう		0	0	logical number
+論理否定演算	ろんりひていえんざん		0	0	NOT operation
+論理比較	ろんりひかく		0	0	logical comparison
+論理矛盾	ろんりむじゅん		0	0	logical inconsistency; logical contradiction
+不法所持	ふほうしょじ		0	0	illegal possession; unlawful possession
+論理合成	ろんりごうせい		0	0	logic synthesis (semiconductor technique)
+	ロードローラー;ロード・ローラー		0	0	road roller
+服務期間	ふくむきかん		0	0	period of work; period of service; tour of duty
+論文誌	ろんぶんし		0	0	(academic) journal
+老人性白内障	ろうじんせいはくないしょう		0	0	senile cataract
+再使用型	さいしようがた		0	0	reusable
+再度弁論	さいどべんろん		0	0	repleading; pleading again
+再見	さいけん		0	0	looking at again; watching again; discovering again; seeing again
+名産地	めいさんち		0	0	location famous for production of something (usually food)
+認め合う	みとめあう	5	0	0	to mutually recognize; to agree; to accept
+不適合	ふてきごう		0	0	non-conforming process; noncompliant; incompatible
+不許可	ふきょか		0	0	not permitting; not authorizing
+名を残す	なをのこす	5	0	0	to be remembered; to go down in history
+労を惜しまず	ろうをおしまず		0	0	sparing no trouble; taking pains (to); take the trouble (to)
+名を汚す	なをけがす	5	0	0	to shame the name (of); to blot the reputation (of)
+	ロットアップ;ロット・アップ		0	0	sold out; out of production
+名門大学	めいもんだいがく		0	0	prestigious university
+	ロハ;ろは		0	0	free
+魯魚の誤り	ろぎょのあやまり		0	0	miswriting a word; using the wrong kanji to write a word
+ロハ台;ろは台	ロハだい=ロハ台;ろはだい=ろは台		0	0	free seat (e.g. a park bench)
+ロ軍	ロぐん		0	0	Russian army
+ロシア軍隊	ロシアぐんたい		0	0	Russian army
+労働者派遣業	ろうどうしゃはけんぎょう		0	0	manpower business; manpower agency
+	ローパーテーション;ロー・パーテーション		0	0	low partition; office partition
+不存在	ふそんざい		0	0	non-existence; absence; lack
+労働基本権	ろうどうきほんけん		0	0	basic labor rights; basic workers' rights
+服す	ふくす	5	0	0	to obey; to submit to; to yield to; to accept|to serve (in the army, a prison sentence, etc.)|to go into (mourning); to observe|to take (medicine, poison, etc.); to drink (tea)
+炉	ろ		0	0	hearth; fireplace|furnace; kiln
+不適正	ふてきせい		0	0	improper; inappropriate; illegitimate; unacceptable
+融剤	ゆうざい		0	0	flux (substance mixed with a solid in order to lower its melting point); fusing agent
+認知度	にんちど		0	0	degree of recognition; level of familiarity; visibility (product)
+ロ調	ロちょう		0	0	key of B
+肋凹	ろくおう		0	0	costal fovea
+不要論	ふようろん		0	0	argument that something is unnecessary; opposition
+納刀	のうとう		0	0	maneuver to return a sword to its scabbard
+不動産登記	ふどうさんとうき		0	0	real estate register; real property register
+老人福祉施設	ろうじんふくししせつ		0	0	nursing home; welfare facility for the elderly
+ローマは一日にして成らず;ローマは一日にしてならず	ローマはいちにちにしてならず		0	0	Rome was not built in a day
+損して得取る;損して得とる	そんしてとくとる		0	0	you must lose a fly to catch a trout; sometimes the best gain is to lose
+名の無い星は宵から出る	なのないほしはよいからでる		0	0	the worst goes foremost; those one eagerly await will not arrive first
+名は体を表す	なはたいをあらわす		0	0	names and natures do often agree
+六十の手習い	ろくじゅうのてならい		0	0	beginning to learn (something) when one is old; not being too old to learn
+	ロピバカイン		0	0	ropivacaine (local anaesthetic)
+労働者災害補償保険	ろうどうしゃさいがいほしょうほけん		0	0	workers' accident compensation insurance
+不飽和炭化水素	ふほうわたんかすいそ		0	0	unsaturated hydrocarbon
+不対電子	ふついでんし		0	0	unpaired electron
+不飽和脂肪酸	ふほうわしぼうさん		0	0	unsaturated fatty acid
+不飽和化合物	ふほうわかごうぶつ		0	0	unsaturated compound
+植物生態学	しょくぶつせいたいがく		0	0	plant ecology
+植物生理学	しょくぶつせいりがく		0	0	plant physiology; physiological botany
+六甲颪;六甲おろし	ろっこうおろし		0	0	cold northerly winter wind from the Rokko Mountains
+再拘留	さいこうりゅう		0	0	(a) remand
+再雇用	さいこよう		0	0	reemployment
+無;不	ぶ		0	0	un-; non-|bad ...; poor ...
+植物館	しょくぶつかん		0	0	greenhouse
+労働官	ろうどうかん		0	0	labor attache
+	ロイシン		0	0	leucine
+納付命令	のうふめいれい		0	0	payment order
+不気味の谷	ぶきみのたに		0	0	uncanny valley (hypothesis about humanoid robots)
+鞍橋;鞍骨;鞍瓦	くらぼね;あんが		0	0	saddle tree
+	ローグライク		0	0	roguelike (genre of computer game with typically ASCII graphics)
+植物プランクトン	しょくぶつプランクトン		0	0	phytoplankton
+植物ウイルス	しょくぶつウイルス		0	0	plant virus
+ろ紙クロマトグラフィー;濾紙クロマトグラフィー	ろしクロマトグラフィー		0	0	paper chromatography
+老化防止剤	ろうかぼうしざい		0	0	age resister; antioxidant
+ろ紙電気泳動;濾紙電気泳動	ろしでんきえいどう		0	0	paper electrophoresis
+ろ紙ディスク;濾紙ディスク	ろしディスク		0	0	filter paper disk
+ロスマリン油	ロスマリンゆ		0	0	rosemary oil
+	ロイコマイシン		0	0	leucomycin
+	ローザニリン		0	0	rosanilin; rosaniline
+名入れ	ないれ		0	0	putting a name (self, company, etc.) on something (e.g. engraving, printing, etc.)
+	ローテク;ロー・テク		0	0	low technology; low-tech
+	ローテータ		0	0	rotator
+不飽和結合	ふほうわけつごう		0	0	unsaturated bond
+植物繊維	しょくぶつせんい		0	0	vegetable fibre (fiber)
+漏斗胸	ろうときょう;ろときょう		0	0	funnel chest; pectus excavatum
+不応期	ふおうき		0	0	refractory period
+	ロマーノチーズ;ロマーノ・チーズ		0	0	Romano cheese
+不純物準位	ふじゅんぶつじゅんい		0	0	impurity level
+	ローカリズム		0	0	localism; regionalism
+	ローンチ;ロンチ;ラーンチ;ラウンチ;ランチ		0	0	launch
+	ロマ		0	0	Roma (people); Romani
+ロマーニー語	ロマーニーご		0	0	Romany (language)
+	ルンギー;ロンジー		0	0	lungi (Burmese clothing)
+六派哲学	ろっぱてつがく		0	0	six schools of classical Indian philosophy
+認知言語学	にんちげんごがく		0	0	cognitive linguistics
+論理主義	ろんりしゅぎ		0	0	logicism
+	ロングライフクーラント		0	0	long-life coolant; LLC
+	ロケーションハンティング;ロケーション・ハンティング		0	0	location scouting
+蘆木	ろぼく		0	0	calamite
+牢問	ろうもん		0	0	whipping, stone placement, and shrimp-tie bondage (three forms of Edo-period torture)
+ロシア共産党	ロシアきょうさんとう		0	0	Russian Communist Party
+べと病;露菌病	べとびょう;ろきんびょう=露菌病		0	0	downy mildew (disease)
+蝋引き;ろう引き	ろうびき		0	0	waxing
+勒する	ろくする	s	0	0	to manage|to carve; to write (for posterity)
+植物区系	しょくぶつくけい		0	0	phytogeographical region; floristic kingdom
+臈	ろう		0	0	year in the Buddhist order (after the completion of the first meditation retreat)|becoming more experienced with age; social status based on this experience
+臘	ろう		0	0	offering ceremony held on the third day of the dog after the winter solstice|twelfth month of the lunisolar calendar|year in the Buddhist order (after the completion of the first meditation retreat)
+臈たける;臈長ける;臈闌ける	ろうたける	1	0	1	to be elegant (usu. of a woman); to be graceful; to be refined|to become well-experienced; to mature
+	ロースステーキ;ロース・ステーキ		0	0	loin steak
+不公正な取引方法	ふこうせいなとりひきほうほう		0	0	unfair business practice; unfair business practices
+	ロテノン		0	0	rotenone
+	ローレンツアトラクタ;ローレンツアトラクター;ローレンツ・アトラクタ;ローレンツ・アトラクター		0	0	Lorenz attractor
+再集計	さいしゅうけい		0	0	recount (ballots, etc.)
+再初期設定	さいしょきせってい		0	0	reinitialization
+植物性	しょくぶつせい		0	0	botanical; vegetable; vegetal; vegetative
+	ローンスキー;ローン・スキー		0	0	lawn skiing
+	ローディング		0	0	loading
+	ローデンクロス;ローデン・クロス		0	0	loden cloth
+	ロッジング		0	0	lodging
+	ロングヒット;ロング・ヒット		0	0	long hit
+	ロングライフミルク;ロング・ライフ・ミルク		0	0	long life milk
+	ロングパス;ロング・パス		0	0	long pass
+	ロングレール;ロング・レール		0	0	long rail
+	ロングステイ;ロング・ステイ		0	0	long stay
+	ロングストライド;ロング・ストライド		0	0	long stride
+	ローラーベアリング;ローラー・ベアリング		0	0	roller bearing
+	ローリングミル		0	0	rolling-mill
+	ローズピンク;ローズ・ピンク		0	0	rose pink
+	ロータリーポンプ;ロータリー・ポンプ		0	0	rotary pump
+	ロムカセット;ロム・カセット		0	0	game cartridge
+	ローカルコスト;ローカル・コスト		0	0	local cost
+	ロックナット		0	0	locknut
+	ロフトジャズ;ロフト・ジャズ		0	0	loft jazz
+	ロガリズム		0	0	logarithm
+	ロゴセラピー		0	0	logotherapy
+	ロリポップ		0	0	lollipop
+	ロリス		0	0	loris
+	ローハードル;ロー・ハードル		0	0	low hurdles
+	ローボレー;ロー・ボレー		0	0	low volley
+	ローファットミルク;ローファット・ミルク		0	0	low-fat milk
+	ローキートーン;ローキー・トーン		0	0	low-key tone
+	ローシルク;ロー・シルク		0	0	raw silk
+	ロドプシン		0	0	rhodopsin
+	ロードスター		0	0	roadster
+	ロックガーデン;ロック・ガーデン		0	0	rock garden
+	ロールバー;ロール・バー		0	0	roll bar
+	ロールコール;ロール・コール		0	0	roll call
+	ロールクラッシャー;ロール・クラッシャー		0	0	roll crusher
+	ローラーゲーム;ローラー・ゲーム		0	0	roller game (type of roller derby)
+	ローラーホッケー;ローラー・ホッケー		0	0	roller hockey
+	ロールオーバー		0	0	rollover
+	ロップ		0	0	rope
+	ローズアニリン		0	0	rosaniline
+	ローズグレー;ローズ・グレー		0	0	rose gray
+	ローズマダー		0	0	rose madder
+	ローゼル		0	0	roselle (Hibiscus sabdariffa); Jamaica sorrel
+	ローズウッド		0	0	rosewood
+	ロジン;ロージン		0	0	rosin
+	ロータリーレース;ロータリー・レース		0	0	rotary lathe
+	ロータリースイッチ;ロータリー・スイッチ		0	0	rotary switch
+	ロイヤルミルクティー;ロイヤル・ミルク・ティー		0	0	royal milk tea
+	ローヤルストレートフラッシュ;ローヤル・ストレート・フラッシュ		0	0	royal straight flush
+ロマンシュ語	ロマンシュご		0	0	Romansch (language)
+ローザンヌ会議	ローザンヌかいぎ		0	0	Lausanne Conference (1922)|Lausanne Conference (1932)
+	ローンポジション;ローン・ポジション		0	0	loan position
+	ロングアイアン;ロング・アイアン		0	0	long iron (golf club)
+	ロングトン;ロング・トン		0	0	long ton
+ローマ法大全	ローマほうたいぜん		0	0	Corpus Juris Civilis; Justinian Code
+	ロングアンドショートステッチ;ロング・アンド・ショート・ステッチ		0	0	long and short stitch
+	ローズヒップ;ローズ・ヒップ		0	0	rose hip
+ロシア正教会	ロシアせいきょうかい		0	0	Russian Orthodox Church
+ロジスティック曲線	ロジスティックきょくせん		0	0	logistic curve
+ロッシェル塩	ロッシェルえん		0	0	Rochelle salt
+ロマネスク建築	ロマネスクけんちく		0	0	Romanesque architecture
+論理実証主義	ろんりじっしょうしゅぎ		0	0	logical positivism
+論結	ろんけつ		0	0	conclusion
+録する	ろくする	s	0	0	to record
+肋材	ろくざい		0	0	lumber (for the ribs of a ship)
+肋筋	ろっきん		0	0	stirrup (in reinforced concrete construction)
+肋間神経	ろっかんしんけい		0	0	intercostal nerve
+肋間筋	ろっかんきん		0	0	intercostal muscle
+肋間	ろっかん		0	0	intercostal
+六方晶系	ろっぽうしょうけい		0	0	hexagonal crystal system
+六フッ化硫黄;六弗化硫黄	ろくフッかいおう=六フッ化硫黄;ろくふっかいおう=六弗化硫黄		0	0	sulfur hexafluoride
+老年期	ろうねんき		0	0	old age
+ローマ進軍	ローマしんぐん		0	0	march on Rome (1922)
+ロゼッタ石	ロゼッタいし		0	0	Rosetta stone
+倍力	ばいりょく		0	0	servo; booster
+倍力ブレーキ	ばいりょくブレーキ		0	0	servo-brake
+倍力機構	ばいりょくきこう		0	0	lever mechanism (in bicycle brakes, metal shears, etc.)
+倍力装置	ばいりょくそうち		0	0	servo unit
+牢として	ろうとして		0	0	firmly; strongly
+労働力人口	ろうどうりょくじんこう		0	0	labor force; labour force
+労働団体	ろうどうだんたい		0	0	labor body; labour body; labor organization; labour organization
+不稔性	ふねんせい		0	0	infertility (esp. of plants)
+不妊性	ふにんせい		0	0	infertility (esp. of animals)
+不規則銀河	ふきそくぎんが		0	0	irregular galaxy
+ローザンヌ学派	ローザンヌがくは		0	0	Lausanne school (of economics)
+名誉革命	めいよかくめい		0	0	Glorious Revolution (1688-1689)
+蝋色漆	ろいろうるし		0	0	black lacquer
+弄火	ろうか		0	0	playing with fire
+弄花	ろうか		0	0	gambling with hanafuda
+瘻管	ろうかん		0	0	fistula
+不確実性	ふかくじつせい		0	0	uncertainty; indeterminacy; unreliability; unauthenticity
+不透明感	ふとうめいかん		0	0	sense of uncertainty; lack of clarity; indecisiveness
+植民地時代	しょくみんちじだい		0	0	colonial period
+名が泣く;名がなく	ながなく	5	0	0	to not be worthy of the reputation (e.g. restaurant, Diet member, etc.); to not be worth the name; to not deserve to be called
+鈍頭	どんとう		0	0	obtuse (of the shape of a leaf); rounded
+不食	ふしょく		0	0	fasting
+老鳥	ろうちょう		0	0	old bird
+再生可能資源	さいせいかのうしげん		0	0	renewable resource
+ロッカー室	ロッカーしつ		0	0	locker room
+労金	ろうきん		0	0	workers' credit union; labour credit association
+再審裁判	さいしんさいばん		0	0	retrial
+再審裁判所	さいしんさいばんしょ		0	0	court of review; retrial court
+不沈	ふちん		0	0	unsinkable
+ロジスティック分布	ロジスティックぶんぷ		0	0	logistic distribution
+労咳;癆痎	ろうがい		0	0	pulmonary tuberculosis (in traditional Chinese medicine)
+禍言;禍事	まがごと;まがこと		0	0	ominous word; ill-omened word|misfortune
+論文式試験	ろんぶんしきしけん		0	0	essay-type test; essay-based examination
+浪漫思想	ろうまんしそう		0	0	romantic thought; philosophy of romance
+認印付き指輪	みとめいんつきゆびわ		0	0	signet ring; seal ring
+再整理	さいせいり		0	0	rearrangement; reorganization; recounting (an event)
+再結晶	さいけっしょう		0	0	recrystallization
+名剣	めいけん		0	0	famous sword; excellent sword
+露天掘り炭鉱;露天掘炭鉱	ろてんぼりたんこう		0	0	open-pit coal mine; open-cut coal mine
+不退去罪	ふたいきょざい		0	0	unlawful trespass; occupying a property and refusing to leave
+	ローファー;ローファ;ローファーズ		0	0	loafers
+再判定	さいはんてい		0	0	rejudgement
+六箇年;六カ年;六ヵ年;六ヶ年;六か年;六ケ年;６箇年;６カ年;６ヵ年;６ヶ年;６か年;６ケ年	ろっかねん		0	0	sexennial; recurring every six years
+名宝	めいほう		0	0	famous treasure; noted treasure
+	ローストチキン;ロースト・チキン		0	0	roast chicken
+認証書	にんしょうしょ		0	0	certificate
+六角穴付き;六角穴付	ろっかくあなつき		0	0	hexagon socket head; Allen socket head
+六角穴付きボルト;六角穴付ボルト	ろっかくあなつきボルト		0	0	hex socket head cap bolt
+六角レンチ	ろっかくレンチ		0	0	hexagonal wrench; Allen key
+碌でもない	ろくでもない	i	0	1	good-for-nothing; worthless
+名詞止め;名詞止	めいしどめ		0	0	ending a sentence with a noun
+	ロードハウアイランドバタフライフィッシュ;ロードハウ・アイランド・バタフライフィッシュ		0	0	Lord Howe Island butterflyfish (Amphichaetodon howensis)
+	ロックビューティー;ロック・ビューティー		0	0	rock beauty (Holacanthus tricolor)
+	ロードハウバタフライフィッシュ		0	0	three-striped butterflyfish (Chaetodon tricinctus); three-band coralfish
+	ロングスナウトバタフライフィッシュ		0	0	longsnout butterflyfish (Prognathodes aculeatus, was Chaetodon aculeatus)
+	ロクセンヤッコ		0	0	sixbar angelfish (Pomacanthus sexstriatus); sixband angelfish
+不胎化	ふたいか		0	0	sterilization
+	ロージーゴートフィッシュ		0	0	rosy goatfish (Parupeneus rubescens)
+	ロングバーベルゴートフィッシュ		0	0	long-barbel goatfish (Parupeneus macronema)
+不本意ながら	ふほんいながら		0	0	involuntarily; reluctantly; against one's inclination; against one's will
+	ロングフィンダムゼルフィッシュ		0	0	longfin damselfish (Stegastes diencaeus)
+	ロクセンスズメダイ		0	0	scissortail sergeant (Abudefduf sexfasciatus); six-banded sergeant-major
+	ローレンツィーズサージャント		0	0	black-tail sergeant (Abudefduf lorenzi)
+ＬＯＨＡＳ	ロハス;ロハース		0	1	LOHAS; Lifestyles Of Health And Sustainability; market segment made up of ecologically conscious consumers
+不定過去	ふていかこ;ふじょうかこ		0	0	aorist tense (Greek); past-perfective tense
+再発表	さいはっぴょう		0	0	re-release; republication
+	ローゼンバーグオオトカゲ		0	0	Heath monitor (Varanus rosenbergi, species of carnivorous monitor lizard found in Australia); Rosenberg's monitor
+名指す	なざす	5	0	0	to name; to call by name; to mention by name
+	ロングノーズサージョンフィッシュ;ロングノーズサージャンフィッシュ;ロングノーズ・サージョンフィッシュ;ロングノーズ・サージャンフィッシュ		0	0	longnose surgeonfish (Zebrasoma rostratum, species of Eastern Central Pacific tang)
+路地口	ろじぐち		0	0	alley entrance
+不動尊	ふどうそん		0	0	Acala (Wisdom King); Āryācalanātha; Fudō; fierce Buddhist deity
+再交渉	さいこうしょう		0	0	renegotiation
+名を取る	なをとる	5	0	0	to become famous
+絽	ろ		0	0	silk gauze (esp. used in light clothing for high summer)
+絽縮緬	ろちりめん		0	0	type of crêpe; gauze crêpe
+路地裏	ろじうら		0	0	back street; back alley; off-street
+名題	なだい		0	0	chief actor (e.g. of a kabuki play)
+朗読ＣＤ	ろうどくシーディー		0	0	audiobook on a CD-ROM
+牢屋敷	ろうやしき		0	0	precinct of a jail; vicinity of a prison
+不正解	ふせいかい		0	0	incorrect; wrong; incorrect interpretation (answer, solution)
+	ロックスター;ロック・スター		0	0	rock star
+不溶	ふよう		0	0	insoluble
+ろくろ首;轆轤首	ろくろくび		0	0	rokurokubi; long-neck woman; monstrous person (often a woman) with a neck that can expand and contract (in Japanese folklore)
+禄;祿	ろく		0	0	stipend; reward
+ろくろっ首;轆轤っ首	ろくろっくび		0	0	rokurokubi; long-neck woman; monstrous person (often a woman) with a neck that can expand and contract (in Japanese folklore)
+露宿	ろしゅく		0	0	sleeping outdoors
+名をはせる;名を馳せる	なをはせる	1	0	0	to win fame; to be widely-known; to be well known; to make a name for oneself
+六白	ろっぱく		0	0	sixth of nine traditional astrological signs (corresponding to Venus and north-west)
+なごり雪;名残り雪;名残雪	なごりゆき		0	0	lingering snow|snowfall at the end of the winter or the beginning of spring
+名に負う	なにおう	5	0	0	to be famous; to be celebrated; to be worthy of the name
+名にし負う	なにしおう	5	0	0	to be famous; to be celebrated; to be worthy of the name
+名残りの雪;なごりの雪;名残の雪	なごりのゆき		0	0	lingering snow|snowfall at the end of the winter or the beginning of spring
+再訪問率	さいほうもんりつ		0	0	revisit rate (e.g. for WWW sites); visitor retention rate
+老婢	ろうひ		0	0	old housemaid; old female servant
+認許	にんきょ		0	0	consent; recognition|approval; certification
+不孝者	ふこうもの		0	0	unfilial son; undutiful son; thankless son; unfilial daughter
+損所	そんしょ		0	0	damaged spot; damaged part
+いすかの嘴;交喙の嘴;鶍の嘴	いすかのはし		0	0	(something) not coming together (as one had hoped or expected); unfortunate turn of events; unexpected turn; (a) crossbill's beak (which has differently shaped upper and lower parts)
+露華	ろか		0	0	beautiful dew; comparing the beauty of dew to that of a flower
+老媼	ろうおう		0	0	old woman
+不耕起栽培	ふこうきさいばい		0	0	no-till farming
+舎人;舍人	しゃじん;とねり		0	0	servant; valet; footman|honorary junior official of the Imperial Household Department's Board of Ceremonies involved in miscellaneous duties related to ceremonies
+不動産担保証券	ふどうさんたんぽしょうけん		0	0	mortgage-backed security
+ロディー朝	ロディーちょう		0	0	Lodi Dynasty (of India, 1451-1526)
+植生帯	しょくせいたい		0	0	vegetation zone
+名寄せ;名寄	なよせ		0	0	aggregation of names, addresses, etc.|collation of accounts held by the same person (by financial institutions)
+六時;６時	ろくじ		0	0	six o'clock|six periods of a day (morning, midday, afternoon, evening, midnight, late night)
+再葬墓	さいそうぼ		0	0	secondary grave (usu. for disinterred and washed bones); reburial grave
+不定形	ふていけい		0	0	indeterminate form|undefined; indefinite; unstructured; protean
+侍所	さむらいどころ;さぶらいどころ		0	0	Board of Retainers (Kamakura and Muromachi-period government office)|samurai guard house (Heian and Kamakura periods)
+廊	ろう		0	0	corridor; passage; hall
+露地門	ろじもん		0	0	gate to the garden of a tea ceremony house
+六字大明呪	ろくじだいみょうじゅ		0	0	great six-syllable mantra ("om mani padme hum")
+六神丸	ろくしんがん		0	0	pill made from various animal ingredients (incl. musk, toad venom, cow bezoars, etc.) used as a cardiac stimulant in Chinese medicine
+労働金庫	ろうどうきんこ		0	0	workers' credit union; labour credit association
+露天商人	ろてんしょうにん		0	0	street vendor; stallholder; stallkeeper
+不定称	ふていしょう		0	0	indefinite; general
+楼主	ろうしゅ		0	0	owner of a brothel or restaurant
+名実相伴う	めいじつあいともなう	5	0	0	to be true to one's name; to live up to one's reputation
+龍天に登る;りゅう天に登る	りゅうてんにのぼる		0	0	rise of the dragon (bringing rain around the time of the spring equinox)
+不壊	ふえ		0	0	indestructibility
+楼上	ろうじょう		0	0	on top of a tall building; balcony; upper floor
+不変化	ふへんか		0	0	indeclinable
+植民政策	しょくみんせいさく		0	0	colonization policy
+六知事	ろくちじ		0	0	six administrators of a Zen temple
+不思議なくらい	ふしぎなくらい		0	0	curiously; curiously enough; oddly enough; to the point of being mysterious
+不思議なほど	ふしぎなほど		0	0	wondrous; marvellous; uncanny; like a charm
+再発見	さいはっけん		0	0	rediscovery
+再築	さいちく		0	0	reconstruction; rebuilding
+	ロベリア		0	0	lobelia
+植物極	しょくぶつきょく		0	0	vegetal pole
+不等割	ふとうかつ		0	0	unequal cleavage (embryology)
+路面凍結	ろめんとうけつ		0	0	road surface freezing
+融雪機	ゆうせつき		0	0	snow-melting machine; snow melter
+ろ砂	ろしゃ		0	0	ammonium chloride
+鞍掛海豹	くらかけあざらし;クラカケアザラシ		0	1	ribbon seal (Histriophoca fasciata)
+六歳臼歯	ろくさいきゅうし		0	0	six-year molar
+録音盤	ろくおんばん		0	0	record; sound-recording
+	ロービジョン;ロー・ビジョン		0	0	low vision; visual impairment
+	ロム		0	0	Rom; Romani person
+論書	ろんしょ		0	0	textbook of Buddhist treatises (containing interpretation of the sutras)
+不忠者	ふちゅうもの		0	0	disloyal person
+不招請勧誘	ふしょうせいかんゆう		0	0	unsolicited promotion
+ＬＯＣＡ	ロカ		0	0	loss-of-coolant accident; LOCA
+再処理工場	さいしょりこうじょう		0	0	reprocessing plant
+不動産保険	ふどうさんほけん		0	0	real estate insurance
+認定ＮＰＯ法人	にんていエヌピーオーほうじん		0	0	authorized nonprofit organization
+老人福祉	ろうじんふくし		3	0	welfare for the aged
+労働基準	ろうどうきじゅん		0	0	labor standard; labor standards (e.g. bureau, law)
+名物料理	めいぶつりょうり		0	0	local specialty; local special dish
+不法就労	ふほうしゅうろう		0	0	illegal employment; illegal work; unauthorized labor
+服毒自殺	ふくどくじさつ		0	0	poison suicide; suicide by poisoning
+不動産業	ふどうさんぎょう		0	0	real estate business
+不正出血	ふせいしゅっけつ		0	0	metrorrhagia; abnormal vaginal bleeding
+不況対策	ふきょうたいさく		0	0	antidepression policy; antirecession policy; counterrecession policy; economic recovery policy
+認知障害	にんちしょうがい		0	0	cognitive deficit; cognitive disturbance; cognitive disorder
+老人性痴呆症	ろうじんせいちほうしょう		0	0	senile dementia
+不明者	ふめいしゃ		0	0	missing person
+	ロボットカー;ロボット・カー		0	0	robot car; self-driving car; autonomous car
+納豆汁	なっとうじる		0	0	miso soup with natto
+不安感	ふあんかん		0	0	uneasy feeling; sense of anxiety; malaise
+鞍敷;鞍褥;鞍敷き	くらしき;あんじょく=鞍褥		0	0	saddlecloth; numnah
+不幸自慢	ふこうじまん		0	0	bragging of one's misfortune
+不可逆変化	ふかぎゃくへんか		0	0	irreversible change
+六尺褌	ろくしゃくふんどし		0	0	traditional Japanese G-string for men
+傍観的	ぼうかんてき		0	0	hands-off; indifferent; spectatorial
+鑞	ろう		0	0	solder
+鞍掛紋殻	くらかけもんがら;クラカケモンガラ		0	1	blackbelly triggerfish (Rhinecanthus verrucosus)
+不正使用	ふせいしよう		0	0	unauthorized use; misuse
+武鯛;不鯛	ぶだい;ブダイ		0	1	Japanese parrotfish (Calotomus japonicus)
+浪人鯵	ろうにんあじ;ロウニンアジ		0	1	giant trevally (Caranx ignobilis)
+録取	ろくしゅ		0	0	recording; record-taking
+論説欄	ろんせつらん		0	0	editorial column
+名水	めいすい		0	0	famous mineral water; famous spring; famous river
+躍度	やくど		0	0	jerk; surge; lurch; derivative of acceleration with respect to time
+不動産会社	ふどうさんがいしゃ		0	0	real estate company; real estate firm; property firm
+再結成	さいけっせい		0	0	reforming; reuniting; getting back together (band, etc.)
+不正表示	ふせいひょうじ		0	0	mislabeling; false labeling; deceptive labeling; fraudulent labeling
+名うて	なうて		0	0	notorious; famous
+名選手	めいせんしゅ		0	0	great player; star player
+鯔;名吉	いな=鯔;なよし		0	0	young striped mullet
+朗読会	ろうどくかい		0	0	recital; recitation; public reading
+名石	めいせき		0	0	famous jewel; exquisite stone
+不名誉除隊	ふめいよじょたい		0	0	dishonorable discharge; dishonourable discharge
+龍須糖	りゅうのひげ		0	0	Dragon's beard candy; Chinese cotton candy; Chinese pastry, similar to Turkish pishmaniye or Persian pashmak (thin pastry threads outside, filling inside)
+名ノリ;名宣	なノリ=名ノリ;なのり=名宣		0	0	self-introduction (of a character in noh theatre)
+名乗りを上げる	なのりをあげる	1	0	0	to give one's name; to introduce oneself|to announce one's candidacy
+老人介護	ろうじんかいご		0	0	care for the aged; elderly care; aged care
+融資額	ゆうしがく		0	0	amount financed; loan amount
+不良在庫	ふりょうざいこ		0	0	bad inventory; deadstock; dead stock
+名物男	めいぶつおとこ		0	0	popular figure; outstanding person; well-known person; lion
+再発防止	さいはつぼうし		0	0	preventive measure; recurrence prevention; relapse prevention
+不況型	ふきょうかた		0	0	recession-induced
+再逆転	さいぎゃくてん		0	0	regaining the lead; turning the tables (again); second reversal
+名詞抱合	めいしほうごう		0	0	noun incorporation
+六気	ろっき;りっき;りくき		0	0	yin, yang, wind, rain, darkness, light|cold, heat, dryness, dampness, wind, fire|six emotions (joy, anger, sorrow, pleasure, love, hate)
+六淫	ろくいん		0	0	six external causes of illness in traditional Chinese medicine (wind, cold, fire/heat, dampness, dryness, heat of summer)
+ろくろ師;ロクロ師;轆轤師	ろくろし=ろくろ師,轆轤師;ロクロし=ロクロ師		0	0	turner; thrower
+植物油脂	しょくぶつゆし		0	0	vegetable fats and oils
+融和を図る;融和をはかる	ゆうわをはかる	5	0	0	to try to be reconciled (with); to take measures to bring about reconciliation
+納車	のうしゃ		0	0	delivery of a vehicle (to its new owner)
+論述試験	ろんじゅつしけん		0	0	essay test
+融資枠	ゆうしわく		0	0	ceiling on loans; credit line
+不動産業界	ふどうさんぎょうかい		0	0	real estate world; property market
+不正請求	ふせいせいきゅう		0	0	improper billing; illegal charge; false claims (e.g. for health insurance reimbursement)
+不法無線局	ふほうむせんきょく		0	0	unlicensed radio station
+不安がる	ふあんがる	5	0	0	to be uneasy; to be anxious; to fear
+不飲酒戒	ふおんじゅかい		0	0	Buddhist precept prohibiting the consumption of alcohol
+老人性認知症	ろうじんせいにんちしょう		0	0	senile dementia
+不成	ふなり		0	0	unpromoted (piece)|limit orders that become market orders at the closing auction if not already executed
+不思議がる	ふしぎがる	5	0	0	to be curious; to wonder; to marvel
+	ロジバン		0	0	Lojban (language)
+不良株	ふりょうかぶ		0	0	worthless stock
+老人問題	ろうじんもんだい		0	0	problems of the elderly|problems of an aging society
+不動産融資	ふどうさんゆうし		0	0	real-estate financing; real-estate loan
+名橋	めいきょう		0	0	famous bridge; masterpiece of a bridge
+不審物	ふしんぶつ		0	0	suspicious object (e.g. potential bomb); suspicious substance
+不侵略条約	ふしんりゃくじょうやく		0	0	nonaggression pact; nonaggression treaty
+不可侵権	ふかしんけん		0	0	inviolable right
+竜宮城;龍宮城	りゅうぐうじょう		0	0	Palace of the Dragon King; palace from the story of Urashima Taro (said to be located at the bottom of the sea)
+植物群落	しょくぶつぐんらく		0	0	plant community
+不満げ;不満気	ふまんげ		0	0	dissatisfied-looking; looking discontented
+融通性	ゆうずうせい		0	0	flexibility; elasticity
+ロー対ウェイド事件	ローたいウェイドじけん		0	0	Roe v. Wade (landmark United States Supreme Court decision disallowing many legal restrictions on abortion, 1973)
+名局	めいきょく		0	0	famous game (of go, shogi, etc.)
+漏尽通	ろじんつう		0	0	extinction of contamination (one of the six supernormal Buddhist powers)
+六神通	ろくじんずう;ろくじんつう		0	0	six supernormal powers
+融氷液	ゆうひょうえき		0	0	deicer; de-icer; deicing fluid; de-icing fluid
+融氷期	ゆうひょうき		0	0	thawing season; thaw; season when the ice melts
+融氷	ゆうひょう		0	0	melting ice
+論じ合う	ろんじあう	5	0	0	to debate; to deliberate; to argue; to contend
+六根	ろっこん		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+六境	ろっきょう		0	0	six objective fields of the senses (shape and colour, sound, scent, flavour, physical feeling, and mental presentation)
+蝋義歯	ろうぎし		0	0	trial denture; wax denture
+	ローライズ;ロー・ライズ		0	0	low-rise (pants, jeans, etc.); low-riser
+労たし	ろうたし		0	0	frail and cute (esp. of young women); adorable; lovely
+六欲天	ろくよくてん		0	0	the six domains of the desire realm; the six heavens of the desire realm
+不完全菌	ふかんぜんきん		0	0	imperfect fungus; deuteromycete
+不揮発性化	ふきはつせいか		0	0	fixation
+再逮捕	さいたいほ		0	0	rearrest; recapture
+六芒星	ろくぼうせい;りくぼうせい		0	0	hexagram
+六角星	ろっかくせい		0	0	hexagram
+六線星形	ろくせんほしがた		0	0	hexagram
+災い転じて福となす;禍転じて福となす;災い転じて福と為す;禍転じて福と為す	わざわいてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+災いを転じて福となす;禍を転じて福となす;禍を転じて福と為す;災いを転じて福と為す	わざわいをてんじてふくとなす	5	0	0	to turn misfortune into fortune (esp. through one's own efforts); to turn the potential disaster to one's advantage
+ロピタルの定理	ロピタルのていり		0	0	l'Hospital's rule; l'Hôpital's rule
+肋間動脈	ろっかんどうみゃく		0	0	intercostal artery
+肋軟骨炎	ろくなんこつえん		0	0	costochondritis
+肋軟骨	ろくなんこつ		0	0	costal cartilage
+老梅	ろうばい		0	0	old plum tree
+名誉白人	めいよはくじん		0	0	honorary white (non-white person, including the Japanese, that were given certain privileges during the apartheid regime of South Africa); honorary whites
+不落	ふらく		0	0	impregnable
+植物種	しょくぶつしゅ		0	0	plant species
+ロリス下目	ロリスかもく		0	0	Lorisiformes; infraorder containing lorises and galagos
+老人斑	ろうじんはん		0	0	senile plaque; neuritic plaque; senile druse
+ろくろ回し;轆轤回し	ろくろまわし		0	0	shaping ceramics on a pottery wheel; spinning a pottery wheel|gesticulating with your hands as if you were shaping ceramics on a pottery wheel
+たがが外れる;タガが外れる;箍が外れる	たががはずれる=たがが外れる,箍が外れる;タガがはずれる=タガが外れる	1	0	0	to become unrestrained and go to excess; to lose all restraint; to lose one's tension and become relaxed; to let go
+不等乗換え	ふとうのりかえ		0	0	unequal crossing over
+不思議ちゃん	ふしぎちゃん		0	0	eccentric young person (esp. girl)
+不思議くん;不思議君	ふしぎくん		0	0	eccentric young man
+	ローウエスト;ロー・ウエスト		0	0	low waist (clothing); drop waist; dropped-waist
+再履	さいり		0	0	repeating a course; taking a course again
+再履修	さいりしゅう		0	0	repeating a course; taking a course again
+老人語	ろうじんご		0	0	old people's talk; sociolect of the elderly
+ロボット検索エンジン	ロボットけんさくエンジン		0	0	web crawler; spider
+ロボット型検索エンジン	ロボットがたけんさくエンジン		0	0	web crawler; spider
+	ロシアデスマン;ロシア・デスマン		0	0	Russian desman (Desmana moschata)
+ロシアデスマン属	ロシアデスマンぞく		0	0	Desmana; genus containing the Russian desman
+	ローヤルアンテロープ;ローヤル・アンテロープ		0	0	royal antelope (Neotragus pygmaeus)
+名様	めいさま		0	0	counter for people (usu. seating, reservations and such)
+再稼働;再稼動	さいかどう		0	0	restarting; resuming operations (e.g. at a power plant)
+損切り	そんぎり		0	0	loss-cutting; cutting one's losses
+禍福得喪	かふくとくそう		0	0	calamity, good fortune, success and failure
+再読文字	さいどくもじ		0	0	single kanji that is read twice (with different pronunciations) in the Japanese reading of Chinese texts
+	ロスカット;ロス・カット		0	0	loss-cutting; cutting one's losses
+不問に付する	ふもんにふする	s	0	0	to ignore; to disregard; to overlook; to connive at
+踊り言葉;躍り言葉	おどりことば		0	0	word consisting of (two) repeated syllables
+ロジスティック回帰	ロジスティックかいき		0	0	logistic regression
+	ロジット		0	0	logit
+不可能を可能にする	ふかのうをかのうにする	s	0	0	to make the impossible possible; to accomplish the impossible
+ろ座;炉座	ろざ		0	0	Fornax (constellation); the Furnace
+老頭児	ロートル		0	1	old person; oldster
+匍匐茎	ほふくけい		0	0	stolon; runner; creeper
+不正者	ふせいしゃ		0	0	person in the wrong; malfeasant
+	ロコモコ		0	0	loco moco (Hawaiian rice dish)
+再注目	さいちゅうもく		0	0	being in the center of attention again; coming back into the limelight
+絽織り織;絽織り	ろおり		0	0	gauze (fabric); gauze texture; gauze weave
+再現性	さいげんせい		0	0	reproducibility; repeatability; duplicability
+名目的	めいもくてき		0	0	nominal; in name only; only by terminology
+論証的	ろんしょうてき		0	0	demonstrative
+再構	さいこう		0	0	rebuilding; reconstructing; reorganizing
+再見	ツァイチェン;ツァイチエン		0	1	good-bye; see you
+論弁的	ろんべんてき		0	0	discursive (i.e. proceeding by argument or reasoning rather than intuition)
+路線価	ろせんか		0	0	roadside land prices; price of land adjoining a major road, used to calculate inheritance and gift taxes
+	ロングボール;ロング・ボール		0	0	long ball (esp. soccer)
+	ロングレンジ		0	0	long-range
+	ローデングリーン;ローデン・グリーン		0	0	loden; loden green; deep olive-green colour of loden fabric
+露文	ろぶん		0	0	Russian text; text written in Russian|Russian literature; Russian literature faculty
+露訳	ろやく		0	0	translating into Russian|Russian translation
+老猫	ろうびょう		0	0	old cat
+憫諒;愍諒	びんりょう		0	0	pity; compassion; sympathizing
+再導入	さいどうにゅう		0	0	reintroduction
+	ロックバンド;ロック・バンド		0	0	rock band
+	ロストバージン;ロストヴァージン;ロスト・バージン;ロスト・ヴァージン		0	0	losing one's virginity; defloration
+	ロイヤルペンギン;ロイヤル・ペンギン		0	0	royal penguin (Eudyptes schlegeli)
+	ロスジェネ		0	0	lost generation
+	ロッソ		0	0	red (esp. wine, etc.)
+名コンビ	めいコンビ		0	0	great pair; well-oiled two-man team
+名調子	めいちょうし		0	0	flowing style (e.g. of narrating a story); eloquence
+名説;銘説	めいせつ		0	0	excellent idea; great suggestion; excellent opinion
+路次	ろじ;ろし		0	0	way; path; route; along the way
+	ロードコーン;ロード・コーン		0	0	road cone; traffic cone
+認証媒体	にんしょうばいたい		0	0	authentication device; security token (e.g. SmartCard)
+不協和	ふきょうわ		0	0	dissonance; discord
+六塩化エタン	ろくえんかエタン		0	0	hexachloroethane; perchloroethanes
+不安定化	ふあんていか		0	0	destabilization; destabilisation
+再入力	さいにゅうりょく		0	0	re-entering (data); re-typing
+名脇役	めいわきやく		0	0	excellent supporting role; outstanding supporting actor
+籠鳥	ろうちょう		0	0	caged bird
+倍満	ばいマン		0	0	win worth 16000 points (or, if dealer, 24000 points)
+不正乱視	ふせいらんし		0	0	irregular astigmatism
+不足を言う	ふそくをいう	5	0	0	to complain; to express one's dissatisfaction
+老頭牌	ラオトウパイ;ろうとうはい		0	0	terminals; suited tiles numbered 1 or 9
+栄和	ロンホー		0	0	winning by picking up a discarded tile
+名義上	めいぎじょう		0	0	nominal; in name only; titular
+不凍タンパク質	ふとうタンパクしつ		0	0	antifreeze protein
+不可能性	ふかのうせい		0	0	impossibility
+栄	ロン		0	1	winning by picking up a discarded tile
+不審死	ふしんし		0	0	undetermined manner of death; suspicious death
+不可説不可説転	ふかせつふかせつてん		0	0	10^37218383881977644441306597687849648128; 10^(7x2^122)
+再審請求	さいしんせいきゅう		0	0	petition for retrial; appeal for retrial
+傍濾胞細胞	ぼうろほうさいぼう		0	0	parafollicular cell
+不正入札	ふせいにゅうさつ		0	0	bid-rigging; knockout sale
+六フッ化リン酸リチウム;六弗化リン酸リチウム	ろくフッかリンさんリチウム=六フッ化リン酸リチウム;ろくふっかリンさんリチウム=六弗化リン酸リチウム		0	0	lithium hexafluorophosphate
+再手術	さいしゅじゅつ		0	0	reoperation; repeat surgery; second surgery; surgical revision
+ローンを組む	ローンをくむ	5	0	0	to take out a loan; to get a loan
+録音室	ろくおんしつ		0	0	recording room; recording studio
+不告	ふこく		0	0	something concealed; something not disclosed
+不告知	ふこくち		0	0	concealment (e.g. of facts); nondisclosure
+	ロービーム;ロー・ビーム		0	0	low beam
+不胎化介入	ふたいかかいにゅう		0	0	sterilized intervention
+名色	みょうしき		0	0	namarupa; name and form
+六処	ろくしょ		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+六入	ろくにゅう		0	0	six sense organs (eyes, ears, nose, tongue, body, and mind)
+ロッキード事件	ロッキードじけん		0	0	Lockheed bribery scandal (uncovered in 1976)
+不倶戴天の敵	ふぐたいてんのてき		0	0	mortal enemy; sworn enemy; nemesis
+路線バス	ろせんバス		0	0	bus on a regular route; fixed-route bus; transit bus
+	ロックシェッド;ロック・シェッド		0	0	roadside shelter from falling rocks
+労働集約的産業	ろうどうしゅうやくてきさんぎょう		0	0	labor-intensive industry; labour-intensive industry
+老人学	ろうじんがく		0	0	gerontology
+老人医療保険	ろうじんいりょうほけん		0	0	medical insurance for the elderly
+老人医学	ろうじんいがく		0	0	geriatrics
+不育	ふいく		0	0	female infertility; inability to carry a pregnancy to full term
+不育症	ふいくしょう		0	0	female infertility; inability to carry a pregnancy to full term
+龍魚	りゅうぎょ		0	0	dragon-like cryptid fish with many whiskers and no bones (likely a sturgeon)
+	ロケラン		0	0	rocket launcher
+不動の金縛り	ふどうのかなしばり		0	0	binding of Acala; fast binding
+不明点	ふめいてん		0	0	unclear point; unclear points
+炉火	ろか;ろび		0	0	hearthfire; ingle; open fire in a fireplace
+名詩	めいし		0	0	excellent poem; fine poetry
+名帳	めいちょう		0	0	register of names
+再診	さいしん		0	0	re-examination; follow-up examination
+名城	めいじょう		0	0	fine castle; famous castle
+不思議魚	ふしぎうお;フシギウオ		0	1	gibberfish (Gibberichthys pumilus)
+炉塞ぎ	ろふさぎ		0	0	closing of the winter hearth
+炉開き	ろびらき		0	0	opening the winter hearth
+	ロミロミ		0	0	lomi lomi; lomilomi; Hawaiian massage
+漏入	ろうにゅう		0	0	leak (water, etc., coming in); infiltration
+納期限	のうきげん		0	0	due date for payment of tax; tax deadline
+ロム専;ＲＯＭ専	ロムせん		0	0	lurker (on a forum)
+労働服	ろうどうふく		0	0	work clothes
+	ロータリードライヤー;ロータリードライヤ;ロータリー・ドライヤー;ロータリー・ドライヤ		0	0	rotary dryer (industrial)|rotary clothesline; clothes hoist
+ローリング族	ローリングぞく		0	0	illegal street racers (on motorbikes)
+不条理演劇	ふじょうりえんげき		0	0	theatre of the absurd (theater)
+不条理主義	ふじょうりしゅぎ		0	0	absurdism
+名神大社	みょうじんたいしゃ		0	0	shrine listed in the Engi-Shiki as of the highest rank
+名神	めいしん		0	0	area including Nagoya and Kobe
+名神	みょうじん		0	0	shrine ranking system (ritsuryo system)
+損賠	そんばい		0	0	restitution; compensation for damages
+再資源化	さいしげんか		0	0	recycling; resource recovery
+牢記	ろうき		0	0	keeping in mind; taking note of; remembering; taking to heart
+ロケ中	ロケちゅう		0	0	on location
+名演説	めいえんぜつ		0	0	excellent speech; masterly speech
+	ロールレフ		0	0	lightweight, collapsible reflector (photography)
+	ロールアップ		0	0	roll-up (curtain, blind, etc.)
+禍福は糾える縄のごとし;禍福は糾える縄の如し;禍福はあざなえる縄のごとし;禍福はあざなえる縄の如し	かふくはあざなえるなわのごとし		0	0	fortune and misfortune are intertwined; fortune and misfortune come by turns; good luck and bad luck alternate (like the strands of a rope); good and bad fortune are next-door neighbours
+再販売価格	さいはんばいかかく		0	0	resale price
+倍返し	ばいがえし		0	0	payment of a sum twice the original; giving back a gift double the value of the one received; repaying twofold|inflicting a revenge twice as hurtful (painful, costly, etc.) as the original misdeed
+再従兄弟;再従姉妹;再従姉弟;再従兄妹	はとこ;はいとこ=再従兄弟;さいじゅうけいてい=再従兄弟		0	1	second cousin
+不届き者;不届きもの;ふとどき者	ふとどきもの		0	0	rude person; villain; blackguard; scoundrel
+	ロドデノール		0	0	Rhododenol; skin-whitening agent that may cause vitiligo-like symptoms
+	ロゴマーク;ロゴ・マーク		0	0	logo
+損減	そんげん		0	0	decreasing; diminishing; abating; shortening
+不快な思いをさせる	ふかいなおもいをさせる	1	0	0	to offend someone; to give offence; to hurt someone's feelings
+不泊	ふはく		0	0	no-show (at hotel)
+名誉領事	めいよりょうじ		0	0	honorary consul; honourary consul
+傍軒	そばのき		0	0	barge course
+ロブスタ種	ロブスタしゅ		0	0	robusta (species of coffee)
+不届き至極	ふとどきしごく		0	0	very rude; very insolent; extremely reprehensible; outrageous
+植物工場	しょくぶつこうじょう		0	0	plant factory; closed growing system for year-round production of vegetables
+路上ライブ	ろじょうライブ		0	0	performing music in the street; busking
+不服申立て;不服申し立て;不服申立	ふふくもうしたて		0	0	petitioning (an administration) for redress; suing civilly to seek redress (for a court's action); lodging an appeal
+不偏分散	ふへんぶんさん		0	0	unbiased estimate of population variance
+納涼床	のうりょうゆか;のうりょうどこ		0	0	raised platform on the bank of a river for enjoying the summer cool
+不正利用検知	ふせいりようけんち		0	0	fraud detection; fraud control
+禄を食む	ろくをはむ	5	0	0	to get a salary (from); to receive a stipend (from); to be on the payroll (of)
+	ロードトレイン;ロード・トレイン		0	0	road train
+	ロングペッパー;ロング・ペッパー		0	0	longpepper; long pepper
+認可保育所	にんかほいくしょ		0	0	licensed nursery; authorized daycare center
+認可外保育所	にんかがいほいくしょ		0	0	unlicensed nursery; daycare services offered outside of the scope of traditional nurseries
+不発に終わる	ふはつにおわる	5	0	0	to misfire; to come to naught; to end in failure; to fizzle out
+六公四民	ろくこうよんみん		0	0	land-tax rate during the Edo period (the government took 60 percent of the year's rice crop and the farmers kept 40 percent)
+不良資産	ふりょうしさん		0	0	nonperforming asset; bad assets; toxic assets
+侍大将	さぶらいだいしょう;さむらいだいしょう		0	0	samurai general (esp. during the Sengoku period)
+禍根を残す	かこんをのこす	5	0	0	to create a breeding ground for future problems; to turn a blind eye to future trouble; to allow for something to come back and bite one in the ass (in the future)
+	ロイヤルファミリー;ロイヤル・ファミリー		0	0	royal family
+再洗礼派	さいせんれいは		0	0	Anabaptist
+鈍間猿	のろまざる		0	0	loris
+服種	ふくしゅ		0	0	type of clothing; style of clothing; line of clothing
+	ロックグラス;ロック・グラス		0	0	rocks glass; Old Fashioned glass; lowball glass
+老働	ろうどう		0	0	work after retirement age; work to supplement an insufficient pension
+再話	さいわ		0	0	retelling (tale, legend)
+認証番号	にんしょうばんごう		0	0	identification number; confirmation number; authentication number
+認証コード	にんしょうコード		0	0	authentication code; authenticator
+	ロイヤリティーフリー;ロイヤリティフリー;ロイヤルティフリー;ロイヤルティーフリー		0	0	royalty-free
+	ロストル		0	0	fire grate
+露都	ろと		0	0	the Russian capital (i.e. Moscow)
+ロット生産	ロットせいさん		0	0	lot production
+	ロットナンバー;ロット・ナンバー		0	0	lot number
+	ロストバゲージ;ロスト・バゲージ		0	0	lost baggage; lost luggage
+	ロスバゲ;ロスバケ		0	0	lost baggage; lost luggage
+不応	ふおう		0	0	refractory
+炉壁	ろへき		0	0	furnace wall
+侍妾	じしょう		0	0	concubine; mistress
+	ローゼット		0	0	rosette; ceiling rose; circular electrical cord mounting, usu. on a ceiling
+名が通る	ながとおる	5	0	0	to be well-known; to be famous
+名の通った;名のとおった	なのとおった		0	0	well-known; famous
+	ロールボストン;ロール・ボストン		0	0	gym bag; sports bag; drum-shaped bag; cylindrical bag
+不安顔	ふあんがお		0	0	worried look; worried expression
+不正指令電磁的記録	ふせいしれいでんじてききろく		0	0	computer virus; malware
+	ローカルフード;ローカル・フード		0	0	regional cuisine, esp. using local ingredients
+鹵獲品	ろかくひん		0	0	plunder; spoils; booty; loot
+労働寄生	ろうどうきせい		0	0	kleptoparasitism; cleptoparasitism
+名刺交換	めいしこうかん		0	0	exchanging business cards
+名刺交換会	めいしこうかんかい		0	0	business card exchanging party
+	ロケットエンジン;ロケット・エンジン		0	0	rocket engine; rocket motor
+不良行為少年	ふりょうこういしょうねん		0	0	juvenile delinquent
+不良行為	ふりょうこうい		0	0	delinquency; misdeed; misconduct; delinquent behavior
+	ロマネスコ		0	0	Broccolo Romanesco (Brassica oleracea var. botrytis); Romanesco broccoli; Roman cauliflower; Romanesque cauliflower
+がいし引き工事;碍子引き工事	がいしびきこうじ		0	0	knob-and-tube wiring; insulator wiring; electrical wiring strung on surface-mounted insulators
+不完全履行	ふかんぜんりこう		0	0	defective performance; imperfect performance
+不正アクセス禁止法	ふせいアクセスきんしほう		0	0	Unauthorized Computer Access Law (2000); Law Banning Illegal Access
+名辞矛盾	めいじむじゅん		0	0	contradiction in terms
+労働時間短縮	ろうどうじかんたんしゅく		0	0	reduction in working hours; shorter working hours
+	ロラタジン		0	0	loratadine (antihistamine)
+食わず芋;不喰芋	くわずいも;クワズイモ		0	1	night-scented lily (Alocasia odora); giant upright elephant ear
+不動の動者	ふどうのどうしゃ		0	0	unmoved mover (in philosophy); prime mover
+露地物	ろじもの		0	0	produce grown outdoors (vegetables, flowers, etc.)
+露地野菜	ろじやさい		0	0	vegetables grown outdoors
+再発明	さいはつめい		0	0	reinvention
+	ロードサービス;ロード・サービス		0	0	road service (for motor vehicles); roadside assistance
+不輸租田	ふゆそでん		0	0	tax-exempt rice field (ritsuryo system)
+名誉称号	めいよしょうごう		0	0	honorary title
+老丁	ろうてい;ろうちょう		0	0	man between 61 and 65 (ritsuryo system)
+	ロボ		0	0	robotics|robot
+	ローリスクローリターン;ローリスク・ローリターン		0	0	low-risk, low-return
+	ローリスク;ロー・リスク		0	0	low-risk
+狼爪	ろうそう;おおかみづめ		0	0	dewclaw
+傍らに人無きが如し;傍らに人無きがごとし;傍らに人なきがごとし	かたわらにひとなきがごとし		0	0	behaving outrageously as though there were no one around; doing whatever one wants even though others may be watching
+	ロングノーズガー;ロングノーズ・ガー		0	0	longnose gar (Lepisosteus osseus); needlenose gar
+名付け;名づけ	なづけ		0	0	naming; christening|fiance; fiancee
+不連続点	ふれんぞくてん		0	0	discontinuity
+籠鳥檻猿	ろうちょうかんえん		0	0	denied freedom (of how to live one's life); living like a caged bird
+	ローイング		0	0	rowing
+植字工	しょくじこう		0	0	typesetter; compositor
+労働審判	ろうどうしんぱん		0	0	labor tribunal
+六信	ろくしん		0	0	the six articles of faith (in Islam)
+六信五行	ろくしんごぎょう		0	0	the six articles of faith and five pillars of Islam
+ロケット燃料	ロケットねんりょう		0	0	rocket fuel
+六十進法	ろくじっしんほう		0	0	sexagesimal; base 60
+損者三友	そんしゃさんゆう		0	0	three kinds of harmful friends: hypocritical, sycophantic, and glib-talking ones
+損者	そんしゃ		0	0	bad acquaintance; person whose acquaintance will be harmful
+損友	そんゆう		0	0	bad friend; friend with disadvantages
+	ロッテリー		0	0	lottery
+再生機器	さいせいきき		0	0	playback equipment; playback device
+認知バイアス	にんちバイアス		0	0	cognitive bias
+	ロコガール;ロコ・ガール		0	0	girl from Hawaii
+不定元	ふていげん		0	0	indeterminate
+	ロコ		0	0	person born in Hawaii; resident of Hawaii
+ろうそく立て;ロウソク立て;蝋燭立て;蠟燭立て	ろうそくたて=ろうそく立て,蝋燭立て,蠟燭立て;ロウソクたて=ロウソク立て		0	0	candle holder
+ろうそく屋;蝋燭屋;ロウソク屋;蠟燭屋	ろうそくや=ろうそく屋,蝋燭屋,蠟燭屋;ロウソクや=ロウソク屋		0	0	chandler; candlemaker
+労基法	ろうきほう		0	0	Labor Standards Act
+籠鳥恋雲	ろうちょうれんうん		0	0	longing for freedom when tied down; caged bird's longing for the open sky
+蝋管;ロウ管;ろう管;蠟管	ろうかん=蝋管,ろう管,蠟管;ロウかん=ロウ管		0	0	phonograph wax cylinder; phonograph cylinder
+名古屋走り	なごやばしり		0	0	Nagoya driving; bad driving for which Nagoya residents are known
+論理値	ろんりち		0	0	logical value (true or false); truth value
+不遡及	ふそきゅう		0	0	non-retroactivity
+再利用可能	さいりようかのう		0	0	reusable; recyclable
+魯魚亥豕	ろぎょがいし		0	0	miswriting a word; using the wrong kanji to write a word
+不聴;ノー聴	ノーテン		0	1	not fishing; needing more than one tile to win
+論理学者	ろんりがくしゃ		0	0	logician
+	ロボアドバイザー		0	0	robo-advisor; automated investment advisor; online investment advisor
+魯魚章草	ろぎょしょうそう		0	0	miswriting a word; using the wrong kanji to write a word
+	ロウレイラ;ローレイラ;ロウレイロ;ローレイロ		0	0	Loureira (wine grape variety); Loureiro
+再生毛	さいせいもう		0	0	recycled wool; reclaimed wool
+老年学	ろうねんがく		0	0	gerontology
+	ロードバイク;ロード・バイク		0	0	road bike
+労症;癆症	ろうしょう		0	0	tabes; phthisis; pulmonary tuberculosis
+不当解雇	ふとうかいこ		0	0	unfair dismissal; wrongful dismissal; unfair termination
+	ロンゲット		0	0	longuette; knee-length skirt
+鞍鼻	あんび		0	0	saddle nose
+鞍尻	くらじり		0	0	rear part of saddle; cantle
+	ロヒンギャ		0	0	Rohingya (people)
+露仏	ろぶつ		0	0	Buddhist image in the open
+	ローガンベリー		0	0	loganberry (Rubus x loganobaccus)
+六波羅攻略	ろくはらこうりゃく		0	0	Battle of Rokuhara (Genkō War, 1333); Capture of Rokuhara
+たがが緩む;タガが緩む;箍が緩む	たががゆるむ=たがが緩む,箍が緩む;タガがゆるむ=タガが緩む	5	0	0	to weaken (of willpower, solidarity, etc.); to lose one's edge; to become less tense; to become lax (of discipline, rules, etc.)
+たがを外す;タガを外す;箍を外す	たがをはずす=たがを外す,箍を外す;タガをはずす=タガを外す	5	0	0	to cut loose; to act without restraint; to throw off all inhibitions; to go wild
+路面店	ろめんてん		0	0	street-level store; shop facing the street
+	ロングスリーパー;ロング・スリーパー		0	0	long sleeper; person who needs a lot of sleep
+損して得取れ;損して得とれ	そんしてとくとれ		0	0	you must lose a fly to catch a trout; sometimes the best gain is to lose
+名園	めいえん		0	0	famous garden; fine garden
+漏電遮断器;漏電しゃ断器	ろうでんしゃだんき		0	0	earth leakage circuit breaker; ground fault circuit interrupter; GFCI; residual current device
+名馬に癖あり	めいばにくせあり		0	0	great men have eccentricities; fine horses have quirks
+老兵は死なずただ消え去るのみ;老兵は死なず只消え去るのみ	ろうへいはしなずただきえさるのみ		0	0	old soldiers never die; they just fade away
+論壇誌	ろんだんし		0	0	opinion journal; serious magazine
+	ローズクォーツ;ローズ・クォーツ		0	0	roze quartz
+老老介護;老々介護	ろうろうかいご		0	0	old people providing care for old people (parents, siblings, in-laws, etc.)
+ローソク足チャート	ローソクあしチャート		0	0	candlestick chart
+	ロティ;ローティー		0	0	roti
+路側帯	ろそくたい		0	0	pedestrian walkway along a road
+	ロケットスタート;ロケット・スタート		0	0	flying start
+不変化詞	ふへんかし		0	0	indeclinable; particle
+不快感を与える	ふかいかんをあたえる	1	0	0	to jar; to grate; to make others uncomfortable
+不正アプリ	ふせいアプリ		0	0	smartphone app malware; Trojan horse app
+名を騙る;名をかたる	なをかたる	5	0	0	to impersonate someone; to go under a false name; to make fraudulent use of someone's name
+	ロングテール;ロングテイル;ロング・テール;ロング・テイル		0	0	long tail (theory, phenomenon, effect, etc.)
+悍婦	かんぷ		0	0	bad-tempered woman; shrew; vixen; virago
+竜脈;龍脈	りゅうみゃく		0	0	long mai (feng shui); longmai; the air or energy flowing down from an undulating mountain range
+竜穴;龍穴	りゅうけつ		0	0	dragon's den|auspicious place for a temple, town, etc. to be built (feng shui)
+ロボット化	ロボットか		0	0	robotization; robotizing; automation
+	ロマニー;ロマニ		0	0	Romani (people); Roma
+露満	ろまん		0	0	Russia and Manchuria
+不正性器出血	ふせいせいきしゅっけつ		0	0	atypical genital bleeding; irregular vaginal bleeding
+六祖壇経	ろくそだんきょう		0	0	Platform Sutra of the Sixth Patriarch; Platform Sutra
+ロケ交渉	ロケこうしょう		0	0	negotiating for permission to film (in a specific location)
+ＲＡＷ	ロー		0	0	raw (image format); RAW
+	ロクム		0	0	Turkish delight
+	ロリ		0	0	young girl; childlike young woman|lolicon; sexual attraction to young girls; person attracted to young girls
+	ロリータ		0	0	Lolita (fashion style)|young girl; childlike young woman
+	ローカルルール;ローカル・ルール		0	0	local rule; house rule; ground rule
+ロイター板	ロイターばん		0	0	Reuther springboard
+ローラー台	ローラーだい		0	0	bicycle rollers
+六角棒スパナ	ろっかくぼうスパナ		0	0	hex key; hexagonal wrench key; Allen key (TM); Allen wrench (TM)
+不幸話	ふこうばなし		0	0	talking about one's misfortunes; tales of one's misfortunes
+論理上	ろんりじょう		0	0	logically; from a logical point of view
+露里	ろり		0	0	verst; Russian mile
+名前出し	なまえだし		0	0	appearing with one's (full) name; showing one's name (on a nameplate, etc.)
+認定こども園;認定子ども園;認定子供園	にんていこどもえん		0	0	certified center for early childhood education and care; ECEC; certified child center; type of combined day-care center and kindergarten
+名声を得る	めいせいをえる	1	0	0	to become famous; to gain fame
+名誉刑	めいよけい		0	0	stripping of honours (as a means of punishment); stripping of rights; public humiliation
+不可逆的	ふかぎゃくてき		0	0	irreversible
+	ロイコトリエン		0	0	leukotriene
+再婚禁止期間	さいこんきんしきかん		0	0	period of prohibition of remarriage; period after the cessation of a marriage in which the woman is prohibited from remarrying (100 days)
+	ろ;ろー;ろう		0	0	six|right?; isn't it?
+再生回数	さいせいかいすう		0	0	view count (of a video); total number of views
+	ローカット		0	0	low-cut (shoes, electrical filter, etc.)
+傍から見る;はたから見る;端から見る;傍からみる;端からみる	はたからみる	1	0	0	to be seen from the point of view of an onlooker
+浪	ろう		0	0	person who has spent X years after graduating high school attempting to get admitted to (a specific) university
+不覚にも	ふかくにも		0	0	though one didn't intend (expect) to
+名古屋飛ばし	なごやとばし		0	0	ignoring or skipping over of Nagoya (by trains, music tours, events, etc.)
+再命名	さいめいめい		0	0	retronym|rebaptism; anabaptism
+倍角文字	ばいかくもじ		0	0	double-size character; character with a doubled width and/or height
+	ロボットスーツ;ロボット・スーツ		0	0	powered exoskeleton (esp. in SF); power suit; robot suit
+	ローソファ;ローソファー;ロー・ソファ;ロー・ソファー		0	0	legless floor sofa; floor-level sofa
+ローマ風呂	ローマぶろ		0	0	Roman bath
+名誉殺人	めいよさつじん		0	0	honor killing; honour killing
+名誉の殺人	めいよのさつじん		0	0	honor killing; honour killing
+	ロックオン;ロック・オン		0	0	locking on (to a target, esp. by radar)
+不潔恐怖症	ふけつきょうふしょう		0	0	mysophobia; germophobia
+勒	ろく		0	0	bit (horse mouthpiece)|second stroke in the Eight Principles of Yong; rightward stroke
+	ローンボウルズ;ローン・ボウルズ		0	0	lawn bowls; bowls
+認定死亡	にんていしぼう		0	0	declared death without identification of a body
+浪漫;浪曼	ろうまん		0	0	romance (e.g. Arthurian romances); heroic tale|(nigh) impossible dream; adventurous spirit; great undertaking; epic adventure|(full-length) novel|romance; love affair|romanticism
+不均一	ふきんいつ		0	0	lack of uniformity; unevenness; inequality; disproportion|heterogeneous; nonuniform
+	ロトスコープ		0	0	rotoscope
+再現ドラマ	さいげんドラマ		0	0	dramatic reenactment
+不淫	ふいん		0	0	celibacy; chastity
+植物性ミルク	しょくぶつせいみるく		0	0	plant milk; non-dairy milk
+六方最密充填	ろっぽうさいみつじゅうてん		0	0	hexagonal close packing
+不規則合金	ふきそくごうきん		0	0	random alloy; disordered alloy
+蝋光沢	ろうこうたく		0	0	waxy lustre; waxy luster
+損失回避	そんしつかいひ		0	0	loss aversion
+鈍い	のろい	i	5	1	thickheaded; obtuse; stupid|slow; sluggish; inert; lethargic|indulgent (esp. to the opposite sex); doting
+再挑戦	さいちょうせん		0	0	retry; another try; another go
+損益分岐図表	そんえきぶんきずひょう		0	0	break-even graph
+露出魔	ろしゅつま		0	0	flasher; exhibitionist
+不審がる	ふしんがる	5	0	0	to be suspicious (of something or somebody)
+再ブーム	さいブーム		0	0	revival boom; second coming (of a fad, trend)
+不変質量	ふへんしつりょう		0	0	invariant mass
+論理行	ろんりぎょう		0	0	logical line (of code)
+不揮発成分	ふきはつせいぶん		0	0	nonvolatile component; nonvolatile constituent
+名もなき;名も無き	なもなき		0	0	nameless; anonymous; without name
+不動産開発業者	ふどうさんかいはつぎょうしゃ		0	0	real estate developer
+不在連絡票	ふざいれんらくひょう		0	0	undeliverable item notice
+露和辞典	ろわじてん		0	0	Russian-Japanese dictionary
+再インストール	さいインストール		0	0	reinstall; reinstalling
+	ロードスイーパー;ロード・スイーパー		0	0	road sweeper; street sweeper
+服を着る	ふくをきる	1	0	0	to put on clothes; to wear clothes|to be the personification of
+老人遺棄	ろうじんいき		0	0	historical practice of abandoning old people in the mountains, etc.
+名を轟かせる;名をとどろかせる	なをとどろかせる	1	0	0	to make one's name well known; to gain much fame
+露壇	ろだん		0	0	terrace (in a garden)
+不在通知	ふざいつうち		0	0	out-of-office notification (email)
+	ロゾー		0	0	Roseau (Dominica)
+	ロメ		0	0	Lomé (Togo)
+服装倒錯	ふくそうとうさく		0	0	transvestism; cross-dressing
+服装倒錯者	ふくそうとうさくしゃ		0	0	transvestite; cross-dresser
+労使協定	ろうしきょうてい		0	0	labour-management agreement (labor)
+不登校児	ふとうこうじ		0	0	truant; school dropout; child who refuses to attend school
+労働安全衛生法	ろうどうあんぜんえいせいほう		0	0	Industrial Safety and Health Act
+植物防疫法	しょくぶつぼうえきほう		0	0	Plant Protection Act
+労働者災害補償保険法	ろうどうしゃさいがいほしょうほけんほう		0	0	Industrial Accident Compensation Insurance Act
+不埒者;不埒もの;不埓者	ふらちもの		0	0	miscreant; scoundrel; villain
+	ロングボウ		0	0	English longbow; Welsh longbow
+名台詞;名セリフ;名ゼリフ;名せりふ;名ぜりふ	めいせりふ=名台詞,名せりふ;めいぜりふ=名台詞,名ぜりふ;めいセリフ=名セリフ;めいゼリフ=名ゼリフ		0	0	famous line (from a movie, book, etc.); famous quote
+ロケ撮影	ロケさつえい		0	0	location filming; on-location shoot
+	ロックステディ;ロックステディー;ロック・ステディ;ロック・ステディー		0	0	rocksteady; rock steady
+植物肉	しょくぶつにく		0	0	plant-based meat; vegetable-based meat alternatives
+名寄せ処理	なよせしょり		0	0	entity resolution; identity resolution; entity recognition; entity deduplication
+	ロケバス;ロケ・バス		0	0	studio bus; bus used by actors, etc. during film and TV production
+名シーン	めいシーン		0	0	famous scene (in a movie or play)
+蘆荻;芦荻	ろてき		0	0	reeds; reed and silver grass
+名人上手	めいじんじょうず		0	0	person who is a cut above the rest
+再帰反射	さいきはんしゃ		0	0	retroreflection
+名の知れた	なのしれた		0	0	well-known; famous; noted; popular
+	ロンドンブーツ;ロンドン・ブーツ		0	0	flashy high-heeled boots
+不携帯	ふけいたい		0	0	not carrying (driver's license, passport, etc.); not having on one's person; nonpossession
+	ロンリー		0	0	lonely
+端から;傍から	はたから		0	1	from outside; from the side
+名誉博士号	めいよはくしごう		0	0	honorary doctorate
+鞍下	くらした		0	0	sirloin (beef); saddle (mutton, lamb)
+	ロリカ		0	0	lorica
+	ロングドライブ;ロング・ドライブ		0	0	long drive; long car ride|long cattle drive
+不幸にして	ふこうにして		0	0	unfortunately; regrettably; sad to say
+不幸にも	ふこうにも		0	0	unfortunately; unluckily; regrettably
+不静定構造	ふせいていこうぞう		0	0	statically indeterminate structure; redundant structure; statically indeterminate construction
+炉冷	ろれい		0	0	furnace cooling
+服む	のむ	5	0	0	to take (medicine)
+遅し;鈍し	おそし		0	0	slow
+蛋民;蜑民;疍民	たんみん		0	0	Tanka people (of southern China)
+名画座	めいがざ		0	0	revival house; repertory cinema; theater showing classic films
+ローテーションを組む	ローテーションをくむ	5	0	0	to take turns doing; to do in rotation
+	ロコミ		0	0	word of mouth|comments written online (about a product, service, etc.); online reviews
+	ロシアンティー;ロシアン・ティー		0	0	tea flavoured with jam
+ロシア紅茶	ロシアこうちゃ		0	0	tea flavoured with jam
+	ローカーボ;ロカボ		0	0	low-carb; low-carbohydrate
+	ローカーボダイエット;ローカーボ・ダイエット		0	0	low-carb diet; low-carbohydrate diet
+不殺生	ふせっしょう		0	0	ahimsa; abstinence from taking life; principle of non-violence in Jainism, Buddhism, Hinduism, etc.
+名に恥じない	なにはじない	i	0	0	true to one's name; living up to one's name
+	ロー		0	0	law
+	ロー		0	0	row
+労働手段	ろうどうしゅだん		0	0	means of labor; means of labour
+ロイス・ディーツ症候群;ロイスディーツ症候群	ロイス・ディーツしょうこうぐん=ロイス・ディーツ症候群;ロイスディーツしょうこうぐん=ロイスディーツ症候群		0	0	Loeys-Dietz syndrome; LDS
+論理経験主義	ろんりけいけんしゅぎ		0	0	logical empiricism
+不定休	ふていきゅう		0	0	having no fixed days off; having no regular closing days; having no regular holidays
+労働者党	ろうどうしゃとう		0	0	Workers' Party
+不合格品	ふごうかくひん		0	0	rejected goods; rejected article; reject; seconds
+妍	けん		0	0	beauty
+伍	ご		0	0	company; group; class|troop; rank; file
+竜吐水;龍吐水	りゅうどすい		0	0	hand-operated fire pump|water pistol; squirt gun; water gun
+顱頂眼	ろちょうがん		0	0	parietal eye; third eye; pineal eye
+顱頂	ろちょう		0	0	top of the head; vertex; parietal
+龍切手	りゅうきって		0	0	dragon stamp
+龍舞	りゅうまい		0	0	dragon dance (in Chinese culture)
+不安視	ふあんし		0	0	regarding with apprehension; viewing with anxiety
+	ロコモティブシンドローム;ロコモティブ・シンドローム		0	0	musculoskeletal deterioration in the elderly reducing locomotive ability
+	ロコモ		0	0	musculoskeletal deterioration in the elderly reducing locomotive ability
+瘻孔	ろうこう		0	0	fistula
+	ロックダウン		0	0	lockdown
+不満分子	ふまんぶんし		0	0	discontented elements (e.g. of society); dissatisfied members; malcontents
+不受不施派	ふじゅふせは		0	0	Nichiren sect that does not accept from or give to non-believers
+不況カルテル	ふきょうカルテル		0	0	depression cartel; recession cartel
+再考察	さいこうさつ		0	0	reconsideration
+艫	ろ		0	0	stern (of a ship)|bow (of a ship); prow
+禍	か		0	0	disaster; calamity; misfortune
+服加減	ふくかげん		0	0	temperature and flavor (of tea)
+郎	ろう		0	0	nth son|lang; official title in ancient China
+聾	ろう		0	0	deafness
+労働者区	ろうどうしゃく		0	0	workers' district (in North Korea)
+再検	さいけん		0	0	re-examination; reinspection; reappraisal; review
+老耄	ろうもう		0	0	senility; dotage; decrepitude
+ロゴス中心主義	ロゴスちゅうしんしゅぎ		0	0	logocentrism
+労使協議制	ろうしきょうぎせい		0	0	joint consultation system
+再変換	さいへんかん		0	0	reconversion (of typed characters)
+再生リスト	さいせいリスト		0	0	playlist
+	ロマンティスム;ロマンチスム		0	0	romanticism
+露点計	ろてんけい		0	0	dew point hygrometer
+	ロッジア		0	0	loggia
+六十の三つ子	ろくじゅうのみつご		0	0	an old man is twice a child
+再建手術	さいけんしゅじゅつ		0	0	reconstructive operation; reconstructive surgery
+再建外科	さいけんげか		0	0	reconstructive surgery
+録音ヘッド	ろくおんヘッド		0	0	recording head
+再生ヘッド	さいせいヘッド		0	0	reproducing head; playback head
+不猟	ふりょう		0	0	poor bag (hunting)
+名言集	めいげんしゅう		0	0	collection of (famous) quotes; collection of sayings; analects
+六歌仙	ろっかせん		0	0	six immortals of poetry; six notable Japanese poets whose poems were included in the anthology Kokin Wakashū
+不確定要素	ふかくていようそ		0	0	variables; uncertain elements; uncertainties; imponderables
+六字の名号	ろくじのみょうごう		0	0	the six written characters of Buddha's name (used in prayer)
+六字名号	ろくじみょうごう		0	0	the six written characters of Buddha's name (used in prayer)
+不燃ごみ;不燃ゴミ	ふねんごみ=不燃ごみ;ふねんゴミ=不燃ゴミ		0	0	non-combustible waste; non-burnable rubbish
+不当判決	ふとうはんけつ		0	0	unfair ruling; unfair verdict; unjust decision
+魯	ろ		0	0	Lu (Chinese vassal state existing during the Spring and Autumn period)
+納豆ご飯	なっとうごはん		0	0	natto served on rice
+露清	ろしん		0	0	Russia and China (Qing dynasty); Sino-Russian
+	ロングシュート;ロング・シュート		0	0	long shot
+不就学	ふしゅうがく		0	0	not enrolling for compulsory schooling
+ロマンス諸語	ロマンスしょご		0	0	Romance languages
+	ロコモーション		0	0	locomotion; movement
+路上寝	ろじょうね		0	0	sleeping on the road (because of intoxication)
+名誉賞	めいよしょう		0	0	honorary award
+不在者	ふざいしゃ		0	0	absentee
+	ロック		0	0	roc (mythological bird)
+	ロック		5	0	rock (music)|rock; boulder; stone|on the rocks
+ローマカトリック教;ローマ・カトリック教	ローマカトリックきょう		0	0	Roman Catholicism
+不凍栓	ふとうせん		0	0	freeze protection valve
+龍山文化	りゅうざんぶんか;ロンシャンぶんか		0	0	Longshan culture (China, 3000-1900 BCE); Lung-shan culture; Black Pottery culture
+鞍馬天狗	くらまてんぐ		0	0	Kurama Tengu; the tengu of Mount Kurama
+不帰の客となる	ふきのきゃくとなる	5	0	0	to pass away; to depart this life
+不列顛;不列顚	ブリテン		0	1	Britain (island); Great Britain
+老馬	ろうば		0	0	old horse
+名詞化	めいしか		0	0	nominalization
+不休	ふきゅう		0	0	no rest; working nonstop
+六文銭	ろくもんせん		0	0	crest of the Sanada clan (features six sen coins, trad. to pay for crossing the Sanzu River)
+ロシア連邦	ロシアれんぽう		0	0	Russian Federation
+不磨の大典	ふまのたいてん		0	0	immutable law (usu. the Meiji constitution); indestructible canon
+宍色	ししいろ		0	0	salmon pink; meat color
+六道四生	ろくどうししょう		0	0	four kinds of birth in the six destinies
+路考茶	ろこうちゃ		0	0	yellowish brown (traditional Japanese color name)
+名人は人を謗らず	めいじんはひとをそしらず		0	0	an accomplished person does not find fault with others; it is petty to criticize; speak ill of no man
+見ず出;不見出	みずで		0	0	declaring one will participate in the game without first looking at one's dealt hand (when being the dealer)
+不満点	ふまんてん		0	0	point of dissatisfaction; complaint; gripe; issue
+論理和回路	ろんりわかいろ		0	0	OR circuit
+ロックウェル硬度	ロックウェルこうど		0	0	Rockwell hardness
+ロックウェル硬さ	ロックウェルかたさ		0	0	Rockwell hardness
+	ローデシア		0	0	Rhodesia
+再生可能	さいせいかのう		0	0	renewable
+	ロケーションハラスメント;ロケーション・ハラスメント		0	0	(workplace) harassment and invasion of privacy through the abuse of a smartphone user's GPS information
+	ロケハラ		0	0	(workplace) harassment and invasion of privacy through the abuse of a smartphone user's GPS information
+名前だけ	なまえだけ		0	0	in name only; figurehead|(only) by name
+	ロジ		0	0	logistics
+鈍す;焠す	なます	5	0	0	to anneal
+	ロボットアドバイザー		0	0	robo-advisor; automated investment advisor; online investment advisor
+	ロボアド		0	0	robo-advisor; automated investment advisor; online investment advisor
+不死者	ふししゃ		0	0	undead
+労働日	ろうどうび		0	0	working day; workday
+不払い労働;不払労働	ふばらいろうどう		0	0	unpaid work
+再構成肉	さいこうせいにく		0	0	reconstituted meat; meat slurry
+再興感染症	さいこうかんせんしょう		0	0	re-emerging infectious disease
+老身	ろうしん		0	0	old bones; aged body; advanced age
+龍踊り;蛇踊り	じゃおどり		0	0	dragon dance (e.g. in the Nagasaki Kunchi festival)
+鈍磨	どんま		0	0	becoming dull (of a knife, one's wits, etc.); becoming blunt
+不耐	ふたい		0	0	intolerance (to food, drug, etc.)
+納品価格	のうひんかかく		0	0	cost price
+老華僑	ろうかきょう		0	0	overseas Chinese (esp. before 1978)
+路上活動	ろじょうかつどう		0	0	on-street activities (peforming, collecting, etc.)
+	ロウリュ;ロウリュウ		0	0	throwing water (esp. with aromatic oils) on hot stones in sauna
+ロバスト性	ロバストせい		0	0	robustness
+	ロバストネス		0	0	robustness

@@ -1,0 +1,855 @@
+くる病;佝僂病;痀瘻病	くるびょう		0	0	rickets
+所が	ところが		5	1	even so; however; still; whereupon
+縁;所縁	ゆかり;しょえん=所縁		0	1	connection (to a person, place, etc.); relation; affinity
+π中間子	パイちゅうかんし		0	0	pi meson; pion
+哀れ;憐れ;憫れ	あわれ;あはれ		6	0	pity; sorrow; grief; misery|pitiable; pitiful; pathetic; miserable|alack; alas
+哀れっぽい	あわれっぽい	i	0	0	plaintive; piteous; doleful
+哀れみ;憐れみ	あわれみ		0	0	pity; compassion
+哀れむ;憐れむ;閔れむ	あわれむ	5	5	0	to pity; to feel sympathy for; to sympathize with; to sympathise with
+哀れ気	あわれげ		0	0	sad; sorrowful; pensive
+哀音	あいおん		0	0	sad voices; sad sounds
+哀歌	あいか		0	0	lament (song); elegy; dirge; sad song|Lamentations (book of the Bible)
+哀楽	あいらく		0	0	grief and pleasure
+哀感	あいかん		1	0	pathos
+哀歓	あいかん		1	0	joys and sorrows; happiness and sadness
+哀願	あいがん		0	0	supplication; appeal; entreaty; petition
+哀号	あいごう		0	0	moan; wailing
+哀史	あいし		0	0	sad story; tragic history
+哀詞	あいし		0	0	message of condolence
+哀詩	あいし		0	0	elegy
+哀愁	あいしゅう		4	0	pathos; sorrow; grief
+哀傷	あいしょう		0	0	sorrow; grief
+哀情	あいじょう		0	0	sadness
+哀惜	あいせき		0	0	grief; sorrow
+哀切	あいせつ		1	0	pathetic; plaintive
+哀訴	あいそ		0	0	appeal; complaint
+哀弔	あいちょう		0	0	sympathetic condolences
+哀調	あいちょう		0	0	plaintive strains; mournful tone; sad melody
+哀痛	あいつう		0	0	grieving; mourning; being very sad
+哀悼	あいとう		4	0	condolence; regret; tribute; sorrow
+哀別	あいべつ		0	0	sad parting
+哀慕	あいぼ		0	0	cherish the memory of; yearn for
+哀憐	あいれん		0	0	pity; compassion
+哀話	あいわ		0	0	sad story
+哀哭	あいこく		0	0	grief; mourning; lamentation
+賀意	がい		0	0	congratulatory feeling
+賀宴	がえん		0	0	banquet
+賀詞	がし		0	0	congratulations; greetings
+賀状	がじょう		1	0	New Year's card
+賀正	がしょう;がせい		1	0	A Happy New Year!
+壊す;毀す	こわす	5	6	0	to break; to destroy; to demolish|to wreck; to ruin; to spoil; to damage|to break (a bill, etc.)
+壊れる;毀れる	こわれる	1	6	0	to be broken; to break|to fall through; to come to nothing
+観音様;観音さま;觀音様;觀音さま	かんのんさま		0	0	Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon; Kwannon|clitoris
+観自在;觀自在	かんじざい		0	0	Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon; Kwannon
+観世音;觀世音	かんぜおん		0	0	Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon; Kwannon
+局	きょく		7	0	bureau; department|office (e.g. post, telephone); broadcasting station (e.g. television, radio); channel; exchange|affair; situation|game (of go, shogi, etc.)
+局	つぼね		0	0	court lady; lady-in-waiting (Heian period)|separate room in a palace (esp. for a lady) (Heian period)|room for a very low class prostitute|very low class prostitute
+局員	きょくいん		4	0	clerk; (bureau, post-office) staff
+局外者	きょくがいしゃ		0	0	outsider
+局限	きょくげん		0	0	limit; localize; localise
+局所	きょくしょ		1	0	part; section|part of the body; affected part (of the body)|local (e.g. anesthesia); topical|private parts; genitals
+局所分岐	きょくしょぶんき		0	0	local jump; local branch
+局地	きょくち		4	0	locality; local area; limited area
+局地戦争	きょくちせんそう		0	0	local war|limited war
+局長	きょくちょう		5	0	bureau director; office chief
+局番	きょくばん		1	0	telephone exchange number
+局部	きょくぶ		1	0	part; section|affected part (of the body)|private parts; genitals
+局面	きょくめん		5	0	position in a game of go or shogi; state of the game|aspect of an affair; situation
+局留め	きょくどめ		1	0	general delivery; counter collection; poste restante
+区別;區別	くべつ		7	0	distinction; differentiation; classification
+激臭;劇臭	げきしゅう		0	0	pungent smell; sharp smell; strong odor (odour)
+劇暑;激暑	げきしょ		0	0	severe heat; intense heat; oppressive heat
+劇的;激的	げきてき		7	0	dramatic; exciting; touching|extreme
+激化	げきか;げっか		5	0	intensification; aggravation
+激減	げきげん		4	0	dramatic decrease; sharp drop; sudden fall
+激賞	げきしょう		1	0	enthusiastic praise
+激情	げきじょう		1	0	violent emotion; passion; fury
+激戦;劇戦	げきせん		5	0	fierce battle; hard-fought battle; hot contest; severe fight
+激増	げきぞう		1	0	sharp increase; sudden rise
+激怒	げきど		4	0	rage; indignation; exasperation
+激闘	げきとう		1	0	fierce fighting
+激動	げきどう		7	0	violent shock; agitation; turbulence; turmoil
+激突	げきとつ		4	0	crash into; clash
+激発	げきはつ		0	0	fit; spasm; outburst
+激流	げきりゅう		1	0	raging stream; rapids
+激励	げきれい		7	0	encouragement; spurring (on); cheering (on)
+激烈;劇烈	げきれつ		1	0	violence; vehemence; fury; fervour
+血	ち		7	0	blood|blood; ancestry; lineage; stock|(the) blood; feelings; passions
+血の巡りが悪い	ちのめぐりがわるい		0	0	dim-witted; slow to catch on
+血の巡りの悪い	ちのめぐりのわるい		0	0	dim-witted; slow to catch on
+血も涙もない;血も涙も無い	ちもなみだもない	i	0	0	cold-blooded; unfeeling; heartless; heart of stone
+血を引く	ちをひく	5	0	0	to be descended from; to inherit (a disposition, etc.) from one's ancestors
+血圧	けつあつ		7	0	blood pressure
+血液	けつえき		7	0	blood
+血液ガス	けつえきガス		0	0	blood agent
+血液凝固	けつえきぎょうこ		0	0	blood clotting; blood coagulation; coagulation; coagulant
+血液型	けつえきがた		4	0	blood type; blood group
+血液循環	けつえきじゅんかん		0	0	blood circulation
+血縁	けつえん;けちえん		6	0	blood relationship; consanguinity|blood relative
+血管	けっかん		7	0	blood vessel; vein
+血眼;血まなこ;血目	ちまなこ=血眼,血まなこ;ちめ=血眼,血目		1	0	bloodshot eyes|(doing something in a) frenzy
+血気	けっき		0	0	vigor; vigour; ardor; ardour
+血球	けっきゅう		0	0	blood cell
+血筋	ちすじ		1	0	lineage; stock; strain; blood relationship
+血行	けっこう		1	0	circulation (of the blood)
+血行障害	けっこうしょうがい		0	0	disturbance (blockage) of blood flow
+血痕	けっこん		4	0	bloodstain
+血祭り	ちまつり		0	0	killing an enemy soldier before the start of a battle to raise spirits; blood offering|killing violently; bloodbath; victimizing
+血小板	けっしょうばん		1	0	platelet; thrombocyte
+血色	けっしょく		1	0	complexion; colour; color|blood red
+血色素	けっしきそ		0	0	blood pigment (e.g. haemoglobin)
+血清	けっせい		1	0	serum; blood serum
+血相	けっそう		1	0	expression; looks
+血族	けつぞく		1	0	blood relative
+血族関係	けつぞくかんけい		0	0	consanguinity
+血潮;血汐	ちしお		0	0	blood spilt from the body|blood circulating within the body (often as a metaphor for strong emotion or hot-bloodedness)
+血糖	けっとう		1	0	blood sugar
+血統	けっとう		1	0	lineage; pedigree; family line; birth
+血豆	ちまめ		0	0	blood blister
+血肉	けつにく;ちにく		1	0	blood relative; close relation; (one's) flesh and blood|flesh and blood; the body
+血餅	けっぺい		0	0	(blood) clot
+血友病	けつゆうびょう		4	0	haemophilia
+血涙	けつるい		0	0	bitter tears; tears of blood
+血漿;血しょう	けっしょう		0	0	plasma; blood plasma
+麹;糀	こうじ;かむだち=麹		4	0	kōji; malted rice; malt; malt-like material from growing mold on rice, barley, beans, etc. (used as a starter to make sake, miso, soy sauce, etc.)
+穀食	こくしょく		0	0	cereal diet; grain-eating
+穀倉	こくそう;こくぐら		1	0	granary
+穀物	こくもつ		7	0	grain; cereal; corn
+穀粉	こくふん		0	0	grain (rice) flour
+穀粒	こくりゅう;こくつぶ		0	0	kernel; grain
+穀類	こくるい		1	0	grains
+祭る;祀る	まつる	5	6	0	to deify; to enshrine|to pray; to worship
+秀でる	ひいでる	1	1	0	to excel; to surpass
+秀逸	しゅういつ		1	0	excellent; superb; first-rate
+秀才	しゅうさい		6	0	bright person; talented student; prodigy
+秀麗	しゅうれい		0	0	graceful; beautiful
+什	じゅう		0	0	10; ten
+什一	じゅういち		0	0	tithe
+什器	じゅうき		0	0	utensil; appliance; furniture
+什物	じゅうもつ		0	0	furniture; fixtures; utensil; treasure
+什宝	じゅうほう		0	0	treasured article
+什一献金;十一献金	じゅういちけんきん		0	0	tithes
+所;処;處	ところ;とこ=所		5	0	place; spot; scene; site|address|district; area; locality|one's house|point; aspect; side; facet
+所で	ところで		5	1	by the way; incidentally|even if; no matter (who, what, when, where, why, how)
+所ではない;処ではない	どころではない	i	0	1	not the time for; not the place for; far from; anything but
+所以	ゆえん		0	0	reason; grounds
+所為	しょい;そい		0	0	act; deed; one's doing|cause; reason
+所謂	いわゆる		5	1	what is called; as it is called; the so-called; so to speak
+所轄	しょかつ		1	0	jurisdiction
+所感	しょかん		1	0	impressions; thoughts; feelings; opinions
+所管	しょかん		5	0	jurisdiction
+所見	しょけん		4	0	view; opinion; finding; findings
+所在	しょざい		5	0	whereabouts; place where one is; position; location
+所在地	しょざいち		4	0	location; address
+所作	しょさ;そさ		1	0	conduct; behaviour|movements; gesture; one's carriage|performance (on stage, etc.); dance; acting|dance (in kabuki); dance play
+所産	しょさん		1	0	result; fruit (of); product (of)
+所持	しょじ		5	0	possession; owning
+所持者	しょじしゃ		0	0	possessor
+所持品	しょじひん		0	0	things at hand; personal belongings
+所信	しょしん		5	0	belief; conviction; opinion
+所説	しょせつ		0	0	explanation; matter under discussion; contents; one's opinion
+所詮;所せん	しょせん;そせん		3	0	after all; in the end; anyway|(cannot) possibly; (not) at all; (not) by any means; (not) ever
+所属	しょぞく		7	0	belonging to (a group, organization, etc.); affiliation (with); being attached to; being under the control of
+所帯主	しょたいぬし		0	0	head of household
+所長	しょちょう		5	0	chief; head (of an office, of a laboratory)
+所定	しょてい		5	0	prescribed; designated; appointed; fixed
+所得	しょとく		7	0	income; earnings
+所得税	しょとくぜい		5	0	income tax
+所望	しょもう		0	0	desire; request; wish
+所有	しょゆう		7	0	one's possessions; ownership
+所有権	しょゆうけん		5	0	ownership; dominion; ownership rights; proprietorship
+所有者	しょゆうしゃ		3	0	owner
+所有地	しょゆうち		0	0	demesne; belonging
+所有物	しょゆうぶつ		0	0	property; possession
+所与	しょよ		0	0	given (e.g. conditions)|given thing|data|sense datum
+所用	しょよう		1	0	engagement; business; affair|use; need
+渚;汀	なぎさ		6	0	water's edge; beach; shore
+床;牀	ゆか		5	0	floor|stage (for the narrator and the shamisen player)|dining platform built across a river
+尻;臀;後	しり		6	0	buttocks; behind; rump; bottom|undersurface; bottom|last place; end|consequence
+雀	すずめ;スズメ		7	0	tree sparrow (Passer montanus)|talkative person; knowledgeable person
+雀の涙;すずめの涙;スズメの涙	すずめのなみだ=雀の涙,すずめの涙;スズメのなみだ=スズメの涙		0	0	drop in the bucket; very small quantity; chicken feed; insignificant amount
+雀斑;蕎麦滓	そばかす;ソバカス		0	1	freckles|buckwheat chaff
+スズメ蜂;雀蜂;胡蜂	スズメばち=スズメ蜂;すずめばち=雀蜂,胡蜂;スズメバチ		0	1	hornet; yellow jacket; wasp (of subfamily Vespinae)|Asian giant hornet (Vespa mandarinia); yak-killer hornet
+雀躍	じゃくやく		0	0	leaping for joy; exultation
+世帯;所帯	せたい=世帯;しょたい		7	0	household; home; family; housekeeping
+跡;迹;痕;址	あと		7	0	trace; tracks; mark; sign|site; remains; ruins|scar
+節	せつ		7	0	occasion; time|section (of a literary work); paragraph; verse; stanza|season; term; holiday|principle; integrity|node (of a plant stem)
+節;浬	ノット		0	1	knot (nautical mile per hour)
+節	ふし		5	0	joint; knuckle|tune; melody|knot (in wood); node in a bamboo stem|part; notable characteristic
+節	ぶし		0	0	characteristic way of speaking
+節する	せっする	s	0	0	to be moderate of; to save; to curtail
+節煙	せつえん		0	0	moderation in smoking
+節気	せっき		0	0	24 divisions of the solar year; 24 terms used to denote the changing of the seasons
+節倹	せっけん		0	0	economy; thrift
+節減	せつげん		4	0	retrenchment; curtailment; economy
+節酒	せっしゅ		0	0	temperance; sobriety; moderation in drink
+節食	せっしょく		0	0	eating lightly (to save money, food, calories, etc.)
+節水	せっすい		1	0	saving water; water conservation; economizing on water
+節制	せっせい		1	0	moderation; self-restraint; temperance
+節税	せつぜい		0	0	tax reduction; tax avoidance; tax planning
+節操	せっそう		1	0	constancy; integrity; fidelity; principle
+節点	せってん		0	0	node; nodal point|joint (e.g. in a framework)
+節電	せつでん		1	0	conservation of electricity; brownout
+節度	せつど		4	0	moderation; standard
+節迫	せっぱく		0	0	end of the year
+節分	せつぶん;せちぶん;せちぶ		1	0	last day of winter in the traditional Japanese calendar (usually February 3 or 4); holiday for end of winter (accompanied by a bean scattering ceremony)|last day of any season (according to the traditional Japanese calendar)
+節約	せつやく		7	0	economising; saving
+節欲;節慾	せつよく		0	0	control one's desires; abstinence
+陀羅尼	だらに		0	0	dharani; spell; litany; Sanskrit multi-syllabic chant
+着く	つく	5	5	0	to arrive at; to reach|to sit on; to sit at (e.g. the table)
+着せる	きせる	1	6	0	to put clothes on (someone)|to plate; to gild; to veneer|to accuse (of some crime); to give (a bad name)
+着る;著る	きる	1	6	0	to wear (in modern Japanese, from the shoulders down); to put on|to bear (guilt, etc.)
+着衣	ちゃくい;ちゃくえ		4	0	clothes (that one is wearing)|wearing clothes
+着工	ちゃっこう		5	0	starting (construction) work
+着込む;着こむ	きこむ	5	1	0	to wear extra clothes|to dress formally
+着実	ちゃくじつ		7	0	steady; sound; solid; reliable
+着手	ちゃくしゅ		6	0	to start work (on); to undertake|to start committing a crime|embarkation; launch
+着丈	きたけ		0	0	dress length
+着飾る	きかざる	5	6	0	to dress up
+着色	ちゃくしょく		6	0	colouring; coloring; colorant
+着信	ちゃくしん		1	0	arrival (of post, news, correspondence, etc.); receiving (a phone call, email, etc.)
+着心	きごころ		0	0	feeling of clothes
+着心地	きごこち		1	0	(good or bad) feel when wearing something
+着席	ちゃくせき		6	0	taking a seat; sitting down (in one's seat)
+着想	ちゃくそう		1	0	conception; idea
+着やせ;着痩せ	きやせ		0	0	looking slender in clothing
+着替え;着がえ;着換え	きがえ		6	0	changing clothes; change of clothes
+着替える;着換える	きがえる;きかえる	1	6	0	to change one's clothes
+着替え所	きがえじょ		0	0	dressing room
+着直す;着なおす	きなおす	5	0	0	to change clothes
+着任	ちゃくにん		1	0	taking up a new post
+着番号	きばんごう		0	0	incoming (phone) number
+着服	ちゃくふく;ちゃくぶく;ちゃくぼく		1	0	dressing oneself; putting on clothes|embezzlement
+着払い;着払	ちゃくばらい		0	0	payment on delivery; cash on delivery; COD
+着物	きもの		7	0	kimono; Japanese traditional clothing (esp. full-length)|clothing; clothes
+着物姿	きものすがた		0	0	dressed in a kimono
+着目	ちゃくもく		5	0	attention; giving one's attention; focusing
+着用	ちゃくよう		4	0	wearing (e.g. uniform, seat belt); having on
+着陸	ちゃくりく		7	0	landing; alighting; touch down
+着陸地帯	ちゃくりくちたい		0	0	landing zone
+着良い;着よい	きよい	i	0	0	comfortable to wear
+汀;渚;水際	みぎわ		0	0	water's edge; shore; waterside
+汀線	ていせん;みぎわせん		0	0	shoreline; beach line
+禿鷹;兀鷹	はげたか;ハゲタカ		0	1	vulture; condor
+悲しい;哀しい;愛しい	かなしい	i	6	0	sad; miserable; unhappy; sorrowful|sad; lamentable; deplorable; grievous
+悲しむ;哀しむ	かなしむ	5	6	0	to be sad; to mourn for; to regret
+付ける;着ける;附ける	つける	1	5	1	to attach; to join; to add; to append|to furnish (a house with)|to wear; to put on|to keep a diary; to make an entry|to appraise; to set (a price)
+付け所;付けどころ;着け所;付所;着所	つけどころ		0	0	focus of one's attention; what one is looking for
+塀;屏	へい		6	0	wall|fence
+囀る	さえずる	5	5	1	to sing; to chirp; to twitter
+毀損;き損;棄損	きそん		4	0	damage; injury; defamation; harm
+毀誉	きよ		0	0	praise and censure; approval and disapproval; approbation and condemnation
+毀誉褒貶	きよほうへん		0	0	praise and censure; public criticisms
+檄を飛ばす;げきを飛ばす;激を飛ばす	げきをとばす	5	0	0	to issue a manifesto; to appeal
+臀部	でんぶ		0	0	buttocks|gluteal; rear
+艀	はしけ		0	1	barge
+顳顬;蟀谷;顳	こめかみ		0	1	temple (side of head)
+驀進;ばく進	ばくしん		0	0	dash; rush
+真っしぐら;驀地	まっしぐら;ましぐら=驀地;ましくら=驀地;ばくち=驀地		0	1	at full speed; impetuously; precipitately; headlong
+髀肉;脾肉	ひにく		0	0	round meat; meat from a pig's thigh (from which ham is made)
+哀愍;哀憫;哀びん;哀みん	あいびん=哀愍,哀憫,哀びん;あいみん=哀愍,哀憫,哀みん		0	0	pity
+悲しみ;哀しみ;愛しみ	かなしみ		7	0	sadness; sorrow; grief
+歌留多;骨牌;加留多;嘉留太;軽板;軽多;賀留多	かるた;カルタ		5	1	karuta; traditional Japanese playing cards
+区画;区劃;區劃	くかく		7	0	division; section; compartment; block
+激震;劇震	げきしん		1	0	severe earthquake; violent tremor
+激甚;劇甚	げきじん		1	0	intenseness; violence; severity; vehemence
+激痛;劇痛	げきつう		1	0	sharp pain; acute pain; intense pain
+劇務;激務	げきむ		1	0	exhausting work; hard work; severe duty
+激論;劇論	げきろん		4	0	heated argument; heated discussion; heated debate
+床几;床机;将几;牀几	しょうぎ		0	0	camp stool; folding stool
+着	ちゃく		6	0	counter for suits of clothing|arriving at ...
+着々;着着	ちゃくちゃく		6	0	steadily
+所々;所所;処々;処処	ところどころ=所々,所所;しょしょ		6	0	here and there; some parts (of something); several places
+激しい;劇しい;烈しい	はげしい	i	6	0	violent; furious; tempestuous|extreme; intense; fierce; strong|fervent; vehement|incessant; relentless
+節々;節節	ふしぶし		0	0	joints|points (of a speech)
+寡婦;寡;孀	かふ=寡婦;やもめ		6	0	widow; divorced woman not remarried; unmarried woman
+履く;佩く;穿く;着く;帯く	はく	5	5	0	to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear|to affix (a sword to one's hip)
+激変;劇変	げきへん		5	0	sudden change; upheaval
+激昂;激高	げっこう;げきこう		1	0	excitement; exasperation; indignation; rage
+所為	せい;せえ		5	1	consequence; outcome; result; blame
+節句;節供	せっく		6	0	seasonal festival
+淀む;澱む	よどむ	5	5	1	to stagnate|to settle (at the bottom); to deposit; to be sedimented|to become sluggish; to become dull; to become stale|to be delayed; to hesitate; to falter; to stammer
+観音;觀音	かんのん		4	0	Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon; Kwannon
+激越	げきえつ		0	0	violent; vehement
+着火	ちゃっか		1	0	ignition; catching fire; setting on fire
+着眼	ちゃくがん		0	0	focusing on; paying attention to|observation; perception; taking notice of
+着帯	ちゃくたい		0	0	wearing a maternity belt
+毀棄	きき		0	0	destruction; demolition; damage
+血まみれ;血塗れ	ちまみれ		0	0	bloodstained; bloody; covered with blood
+血染め	ちぞめ		0	0	bloodstained
+所期	しょき		1	0	expected; anticipated; hoped for; expectation
+所要	しょよう		4	0	required; needed; necessary
+着帽	ちゃくぼう		0	0	putting on one's hat
+着地	ちゃくち		4	0	landing
+着駅	ちゃくえき		0	0	destination station; arriving station
+着氷	ちゃくひょう		0	0	icing (on an aircraft, ship, etc.); ice accretion|landing (a jump in ice skating)
+着意	ちゃくい		0	0	caution; conception; idea
+着床	ちゃくしょう		1	0	implantation (of an embryo)
+着水	ちゃくすい		1	0	landing on water; hitting the water; splashdown
+着座	ちゃくざ		1	0	taking a seat
+血迷う	ちまよう	5	0	0	to lose one's mind; to lose control of oneself
+血の巡り	ちのめぐり		0	0	circulation of the blood; apprehension
+節糸	ふしいと		0	0	knotted silk
+血糖値	けっとうち		1	0	blood sugar level
+悲しいかな;悲しい哉;哀哉	かなしいかな		0	0	sad to say; how sad; alas
+着メロ	ちゃくメロ		0	0	melodic incoming call tones (esp. mobile telephones); ringtone; ring tone
+局舎	きょくしゃ		0	0	bureau; office building
+血盟	けつめい		0	0	blood pledge; oath signed in blood
+着膨れる;着ぶくれる;着脹れる	きぶくれる	1	0	0	to be thickly clad
+着こなす	きこなす	5	1	0	to wear (clothes) stylishly; to dress oneself stylishly
+毀傷	きしょう		0	0	injury; damage
+節足動物	せっそくどうぶつ		0	0	arthropod
+着底	ちゃくてい		0	0	reaching the bottom
+所存	しょぞん		1	0	opinion; intention; thought
+着荷	ちゃっか;ちゃくに		0	0	arrival of goods
+血判	けっぱん;けつばん;ちばん		0	0	seal of blood; sealing with one's blood
+着付け;着つけ	きつけ		1	0	dressing (esp. in kimono); fitting; helping someone get dressed|outer garment (in kabuki)
+署員;所員	しょいん		5	0	staff member; station employee; official
+賀表	がひょう		0	0	congratulatory card or letter sent to the Emperor; congratulatory address
+節回し	ふしまわし		0	0	melody; intonation
+節季	せっき		0	0	end of the year or season; year end
+節奏	せっそう		0	0	rhythm
+秀歌	しゅうか		0	0	splendid tanka; splendid waka
+秀作	しゅうさく		4	0	excellent (piece of) work
+所蔵	しょぞう		4	0	(in one's) possession
+所嫌わず	ところきらわず		0	0	anywhere; everywhere; indiscriminate(ly); no matter where
+血友病患者	けつゆうびょうかんじゃ		0	0	hemophiliac; haemophiliac
+血止め;血どめ	ちどめ		0	0	styptic|stopping of bleeding
+血反吐	ちへど		0	0	bloody vomit
+血圧計	けつあつけい		0	0	sphygmomanometer (instrument used to measure blood pressure)
+血圧降下剤	けつあつこうかざい		0	0	anti-hypertensive agent
+血なまぐさい;血生臭い;血腥い	ちなまぐさい	i	0	0	reeking of blood; stinking of blood|bloody (battle, crime, etc.)
+血の気	ちのけ		1	0	blood (in one's face, cheeks, etc.); colour; color|hot-bloodedness; hotheadedness; impulsive temperament
+血気盛り	けっきざかり		0	0	youthful vigor; youthful vigour
+血合い;血合	ちあい		0	0	meat of a fish (e.g. tuna) that is dark red with blood, usu. coming from the parts close to the spine
+血沈	けっちん		0	0	sedimentation (rate) of blood cells
+血走る	ちばしる	5	0	0	to become bloodshot
+血尿	けつにょう		0	0	bloody urine; hematuria (haematuria)
+血尿症	けつにょうしょう		0	0	hematuria
+血の雨	ちのあめ		0	0	bloodshed
+血便	けつべん		0	0	bloody stool
+血の海	ちのうみ		1	0	sea of blood; pool of blood
+血の涙	ちのなみだ		0	0	bitter tears; tears of blood
+血栓	けっせん		1	0	thrombus; blood clot
+血栓症	けっせんしょう		0	0	thrombosis
+血脈	けつみゃく;けちみゃく		0	0	blood vessel|blood relationship
+血書	けっしょ		0	0	writing in blood
+血清学	けっせいがく		0	0	serology
+血清肝炎	けっせいかんえん		0	0	serum hepatitis
+血清注射	けっせいちゅうしゃ		0	0	serum injection
+血清療法	けっせいりょうほう		0	0	serotherapy
+血液学	けつえきがく		0	0	hematology
+血液検査	けつえきけんさ		3	0	blood test; hemanalysis
+血液銀行	けつえきぎんこう		0	0	blood bank
+血族結婚	けつぞくけっこん		0	0	consanguineous marriage
+血達磨	ちだるま		0	0	covered in blood
+血斑	けっぱん		0	0	blood spot
+血税	けつぜい		1	0	tax payers' money; hard-earned tax money; heavy taxation
+血の道	ちのみち		0	0	assorted (female) medical disorders|blood vessels
+血統書	けっとうしょ		1	0	pedigree document (for animals); pedigree paper
+血塊	けっかい		0	0	blood clot
+血塗る;釁る	ちぬる	5	0	0	to smear with blood; to kill
+血みどろ;血塗	ちみどろ		0	0	bloody; gory; covered in copious amounts of blood; blood-drenched|desperate; frantic
+血煙	ちけむり		0	0	spurt or spray of blood
+血戦	けっせん		0	0	bloody battle
+血痰;血たん	けったん		0	0	bloody phlegm
+血続き	ちつづき		0	0	blood relation; kin
+血路	けつろ		0	0	way out; means of escape
+血糊;血のり	ちのり		0	0	clotted blood; gore; sticky clots of blood
+血膿	ちうみ		0	0	bloody pus
+着たきり雀;着た切り雀;着たきりすずめ	きたきりすずめ		0	0	owning nothing except the clothes on one's back
+着太り	きぶとり		0	0	(clothes which) make one look fat
+着尺	きじゃく		0	0	standard length of material used in a kimono
+着尺地	きじゃくじ		0	0	standard length of material used in a kimono; roll of material
+着火点	ちゃっかてん		0	0	ignition point
+着生植物	ちゃくせいしょくぶつ		0	0	epiphyte; plant which grows on another
+着古す	きふるす;きぶるす	5	0	0	to wear out (clothing)
+着初め	きぞめ		0	0	first wearing (of new clothes)
+着岸	ちゃくがん		1	0	reaching the shore; docking a boat
+着物地	きものじ		0	0	kimono material
+着発	ちゃくはつ		0	0	arriving and departing
+着信局	ちゃくしんきょく		0	0	receiving post office
+着映え	きばえ		0	0	(clothes which) look good on a person
+着倒れ	きだおれ		0	0	using up one's fortune on fine clothes
+着剣	ちゃっけん		0	0	fixing a bayonet
+着流し	きながし		1	0	dressing in kimono without hakama (for a man); dressing casually
+着崩れ	きくずれ		0	0	worn out of shape
+着脱	ちゃくだつ		1	0	attaching and detaching; putting on and removing
+着眼点	ちゃくがんてん		0	0	focus of one's attention; what one is looking for; point of view; viewpoint
+着船	ちゃくせん		0	0	arrival of a ship; ship which has arrived
+着陸地点	ちゃくりくちてん		0	0	landing zone; point of landing
+着雪	ちゃくせつ		0	0	accretion of snow (on power lines, tree branches, etc.); snow sticking to surfaces
+着弾	ちゃくだん		1	0	impact (of a projectile); landing (of a bullet); striking
+着弾距離	ちゃくだんきょり		0	0	range (of a gun); firing distance
+着せ替え人形;着せかえ人形	きせかえにんぎょう		0	0	dress-up doll
+着装	ちゃくそう		0	0	putting on; fixing
+着道楽	きどうらく		0	0	having a weakness for fine clothes
+着順	ちゃくじゅん		0	0	order of arrival
+着電	ちゃくでん		0	0	reception of a telegram
+着膨れ	きぶくれ		0	0	bundling up (in layers of clothes)
+局外	きょくがい		0	0	the outside
+局外中立	きょくがいちゅうりつ		0	0	neutrality
+局地風	きょくちふう		0	0	local wind
+局所麻酔	きょくしょますい		0	0	local anesthesia; local anaesthesia
+局部麻酔	きょくぶますい		0	0	local anesthesia; local anaesthesia; local anaesthetic; local anesthetic
+局報	きょくほう		0	0	official bulletin
+所々方々;所所方方;処々方々;処処方方	しょしょほうぼう		0	0	everywhere
+節付け	ふしづけ		0	0	setting to music; composition
+節用	せつよう		0	0	economization; economisation
+節用集	せつようしゅう		0	0	a Muromachi era Japanese dictionary
+節句働き	せっくばたらき		0	0	working on a day off (to make up for lost time, or to make an impression)
+節穴;ふし穴	ふしあな		0	0	knothole; peep-hole|bad eyes
+節目;フシ目	ふしめ=節目;フシめ=フシ目		5	0	turning point; critical juncture|knot (in a tree, etc.)
+節米	せつまい		0	0	conserving rice
+節季仕舞い	せっきじまい		0	0	end-of-year settling of accounts
+節婦	せっぷ		0	0	chaste wife; faithful wife
+節博士	ふしはかせ		0	0	(musical) intonation marks
+節義	せつぎ		0	0	fidelity to one's principles
+節榑	ふしくれ		0	0	knotty wood or tree
+節織り	ふしおり		0	0	made of knotted silk
+梶の木;楮の木;構の木;穀の木;楫の木	かじのき;カジノキ		0	1	paper mulberry (Broussonetia papyrifera)
+秀句	しゅうく		0	0	splendid haiku; well-turned phrase
+秀抜	しゅうばつ		0	0	outstanding; superb
+秀吟	しゅうぎん		0	0	splendid poem
+雀色	すずめいろ		0	0	light, reddish brown
+所収	しょしゅう		1	0	included (in a publication); carried; printed
+所払い	ところばらい		0	0	(historical) banishment from one's residence as a form of judicial punishment
+所行;所業	しょぎょう		1	0	deed; act
+所有格	しょゆうかく		0	0	possessive case
+所作事	しょさごと		0	0	dance (in kabuki); dance play
+所労	しょろう		0	0	illness; fatigue
+所持金	しょじきん		0	0	money in one's possession
+所要時間	しょようじかん		0	0	time required; time taken; necessary time
+所柄	ところがら		0	0	character of a particular place
+所思	しょし		0	0	thoughts; opinions
+所帯やつれ	しょたいやつれ		0	0	worn haggard by household cares
+所帯持ち	しょたいもち		0	0	married man or woman; housekeeping
+所帯道具	しょたいどうぐ		0	0	household goods
+所書き;所書;ところ書き	ところがき		0	0	(written) address
+所得者	しょとくしゃ		0	0	income earner
+所得控除	しょとくこうじょ		0	0	tax deduction; deduction from taxable income; income exemptions and deductions
+所得顔	ところえがお		0	0	look of triumph
+所番地	ところばんち		1	0	address
+所載	しょさい		0	0	printed; published; noted or mentioned (in a publication)
+所領	しょりょう		0	0	territory
+所論	しょろん		1	0	one's opinion
+所懐	しょかい		0	0	one's opinion
+所願	しょがん		0	0	wish; desire
+激浪	げきろう		0	0	raging sea
+激語	げきご		0	0	harsh language
+激憤	げきふん		0	0	resentment; indignation
+激職;劇職	げきしょく		0	0	busy job; exhausting work
+穀倉地帯	こくそうちたい		0	0	grain-producing region
+穀象虫	こくぞうむし;コクゾウムシ		0	1	maize weevil (Sitophilus zeamais)
+穀潰し;穀つぶし;ごく潰し;穀潰;ゴク潰し	ごくつぶし=穀潰し,穀つぶし,ごく潰し,穀潰;ゴクつぶし=ゴク潰し		0	1	good-for-nothing; parasite; deadbeat; loafer
+節くれだつ;節くれ立つ;節榑立つ	ふしくれだつ	5	0	0	to be knotty (of a tree, etc.); to be gnarled|to be rough and bony (hands, fingers, etc.); to be gnarled; to be knobby
+所構わず;ところ構わず	ところかまわず		0	1	irrespective of the occasion; indiscriminately
+悲しげ;哀しげ;悲し気;哀し気	かなしげ		1	0	seeming sad
+局地的	きょくちてき		0	0	local (rain, distribution, outbreak, etc.); localized; regional; isolated
+局に当たる	きょくにあたる	5	0	0	to deal with a situation; to take charge of an affair
+血液中の糖	けつえきちゅうのとう		0	0	blood sugar
+毀つ	こぼつ	5	0	0	to destroy; to break; to damage
+所の事情	しょのじじょう		0	0	circumstances of the office
+雀羅	じゃくら		0	0	sparrow net
+雀球	ジャンきゅう		0	0	jankyū; combination of Japanese pinball and mahjong
+雀荘;ジャン荘	ジャンそう		0	0	mahjong parlour; mahjong parlor
+雀卓	ジャンたく		0	0	mahjong table
+節足動物門	せっそくどうぶつもん		0	0	Arthropoda
+節炭器	せったんき		0	0	coal (fuel) economizer; coal economiser
+節を曲げない	せつをまげない	i	0	0	remaining firm; sticking by one's principles; not budging an inch
+血が止まる	ちがとまる	5	0	0	to stop bleeding
+血の塊	ちのかたまり		0	0	clot of blood
+血の通った	ちのかよった		0	0	flesh-and-blood; human; warm; compassionate
+血のつながり;血の繋がり	ちのつながり		0	0	blood relationship
+着米	ちゃくべい		0	0	arriving in America
+汀渚	ていしょ		0	0	sand bar; waters edge
+所では	ところでは		0	1	so far as
+所を替える	ところをかえる	1	0	0	to change sides; to change places
+塀を巡らす	へいをめぐらす	5	0	0	to fence in; to surround with a wall
+婀娜っぽい;阿娜っぽい	あだっぽい	i	0	1	seductive; sensual; coquettish
+婀娜めく;阿娜めく;徒めく	あだめく	5	0	1	to be bewitching; to look coquettish; to behave in an alluring manner; to behave in a seductive manner
+激戦区	げきせんく		0	0	closely contested constituency; highly competitive marketplace; battleground
+血刀	ちがたな		0	0	bloody sword (blade)
+悲しさ;哀しさ	かなしさ		0	0	sadness; sorrow; grief
+賀する	がする	s	0	0	to congratulate
+賀慶	がけい		0	0	congratulation
+いがみ合う;啀み合う	いがみあう	5	0	0	to snarl (at each other); to growl (angrily)|to quarrel; to fight; to argue; to feud
+賀春	がしゅん		0	0	New Year greeting
+着手金	ちゃくしゅきん		0	0	retainer fee (e.g. for a lawyer)
+婀娜	あだ		0	1	coquettish; charming; seductive
+血液ドーピング	けつえきドーピング		0	0	blood doping
+血液製剤	けつえきせいざい		0	0	blood products
+血管形成	けっかんけいせい		0	0	angiogenesis
+血小板凝集	けっしょうばんぎょうしゅう		0	0	platelet aggregation; thrombocyte
+所得格差	しょとくかくさ		0	0	income divide
+所得水準	しょとくすいじゅん		0	0	income level
+所得分配	しょとくぶんぱい		0	0	income distribution
+着信メロディ;着信メロディー	ちゃくしんメロディ=着信メロディ;ちゃくしんメロディー=着信メロディー		0	0	melodic ring tone
+囀り	さえずり		0	1	chirp; twitter; warble|whale tongue
+滾る;激る	たぎる	5	0	1	to boil; to seethe|to roil (e.g. waterfall, torrent); to foam; to cascade down|to well up (of emotions); to overflow (e.g. fighting spirit); to seethe (esp. blood)
+所か;処か	どころか		0	1	far from; anything but; not at all|let alone; to say nothing of; not to mention; much less
+所出	しょしゅつ		0	0	one's birthplace; source
+着こなし	きこなし		0	0	way one dresses; way one looks like in certain clothes
+着の身着の儘;着の身着の侭;着のみ着のまま;着の身着のまま	きのみきのまま		0	0	(with) only the clothes one happens to wear
+着古し	きふるし		0	0	old clothes; worn-out clothes; cast-off clothes
+躯体;軀体	くたい		0	0	frame (of a building); framework; skeleton|(human) body
+節会相撲	せちえずもう		0	0	sumo performed at ancient Japanese imperial court
+着包み;着ぐるみ	きぐるみ		0	0	cartoon-character costume
+所為か	せいか		0	1	it may be because
+着エロ	ちゃくエロ		0	0	non-nude erotica
+淀み;淀;澱み;澱	よどみ		0	0	stagnation; deposit; sediment; backwater|faltering; hesitation; pause
+哀悼痛惜	あいとうつうせき		0	0	condolence; mourning; sorrow; lamentation
+着眼大局	ちゃくがんたいきょく		0	0	having an eye to the big picture; being aware of the general situation
+いがみ合い;啀み合い	いがみあい		0	0	quarrel; feud; wrangling; confrontation|snarling (at each other)
+血液内科	けつえきないか		0	0	haematology; hematology
+哀訴嘆願;哀訴歎願	あいそたんがん		0	0	plea; entreaty; supplication
+局面一転	きょくめんいってん		0	0	sudden reversal in the tide of events; the situation taking a new turn
+局面打開	きょくめんだかい		0	0	breakthrough in the situation; break in the deadlocked situation
+血縁関係	けつえんかんけい		0	0	blood relationship; blood relations; being genetically related
+所属不明	しょぞくふめい		0	0	of unknown affiliation
+着磁	ちゃくじ		0	0	magnetization; magnetisation
+陀羅尼助;陀羅助	だらにすけ=陀羅尼助;だらすけ=陀羅助		0	0	traditional "Chinese" medicine for the stomach (usually prepared as small dark spherical pills)
+所在無い;所在ない	しょざいない	i	0	0	bored; having nothing to do; idle
+雀牌	ジャンパイ		0	0	mahjong tile
+激辛	げきから		0	0	extremely spicy; fiery hot|extremely harsh (criticism, review, etc.); scathing
+澱;淀	よど		0	0	pool (in river)
+臀鰭	しりびれ		0	0	anal fin (of a fish)
+血臭	けっしゅう		0	0	the smell of blood
+所属長	しょぞくちょう		0	0	superior; supervisor
+床;牀	しょう		0	0	counter for beds
+血相を変える	けっそうをかえる	1	0	0	to change facial expression or color (due to anger, embarrassment, etc.)
+節目節目	ふしめふしめ		0	0	each juncture; each turning point
+着	ぎ		0	0	clothes; outfit; uniform
+所へ	ところへ		0	1	thereupon; shortly thereafter
+所得税法	しょとくぜいほう		0	0	Income Tax Law
+激ウマ;激うま;激旨	げきウマ=激ウマ;げきうま=激うま,激旨		0	0	seriously delicious|very skillful; proficient
+着せ替える;着せ代える	きせかえる	1	0	0	to change clothes (on someone else, e.g. child, doll); to change the wallpaper or skin (of a smart phone, etc.)
+局名	きょくめい		0	0	call sign (e.g. of radio station); station name
+着生	ちゃくせい		0	0	epiphytic; designating a non-parasitic plant that grows on other plants
+着信音	ちゃくしんおん		0	0	ringtone
+所格;処格	しょかく		0	0	locative case; adessive case
+着信拒否	ちゃくしんきょひ		0	0	blocking communications (from a phone number or an e-mail address)
+着拒	ちゃっきょ		0	0	blocking communications (from a phone number or an e-mail address)
+血行不足	けっこうぶそく		0	0	lack of blood flow; poor circulation
+血管内	けっかんない		0	0	intravascular
+血流量	けつりゅうりょう		0	0	(volume of) blood flow
+血管壁	けっかんへき		0	0	vascular wall
+血流	けつりゅう		0	0	bloodstream; blood flow
+血流障害	けつりゅうしょうがい		0	0	impeded blood flow
+激戦地	げきせんち		0	0	site of a bloody battle
+激似	げきに		0	0	greatly resembling
+血が繋がる;血がつながる	ちがつながる	5	0	0	to be related (by blood)
+所得効果	しょとくこうか		0	0	income effect
+所得不平等度係数	しょとくふびょうどうどけいすう		0	0	Gini coefficient; Gini's coefficient
+所得政策	しょとくせいさく		0	0	incomes policy
+着もじ	ちゃくもじ		0	0	text message or symbol on a busy mobile phone indicating a call arrival (DoCoMo feature)
+血鯛	ちだい;チダイ		0	1	crimson sea bream (Evynnis japonica)
+Π;π	パイ		0	0	pi
+節旁	ふしづくり		0	1	kanji "seal" radical at right
+激安	げきやす		0	0	dirt cheap; super cheap; bargain-priced
+穀雨	こくう		0	0	"grain rain" solar term (approx. April 20)
+床榻;牀榻	しょうとう		0	0	bed; seat; bench
+血縁淘汰	けつえんとうた		0	0	kin selection
+所得証明書	しょとくしょうめいしょ		0	0	income certificate; certificate of earnings
+局部的	きょくぶてき		0	0	localized (pain, rainfall, etc.); local
+所為にする	せいにする	s	0	1	to lay the blame on; to put the fault on
+血清アルブミン	けっせいアルブミン		0	0	serum albumin
+血清診断	けっせいしんだん		0	0	serodiagnosis
+血清病	けっせいびょう		0	0	serum sickness
+激励会	げきれいかい		0	0	encouragement rally; pep rally; spirit rally
+所生	しょせい;しょしょう		0	0	child; creation
+所属先	しょぞくさき		0	0	place where one works; team to which one belongs; place of employment
+籀書	ちゅうしょ		0	0	large seal script (dating from China's Spring and Autumn period onward)
+籀文	ちゅうぶん		0	0	large seal script (dating from China's Spring and Autumn period onward)
+雀鷂;雀鷹	つみ;ツミ		0	1	Japanese sparrowhawk (Accipiter gularis)
+悦哉;雀𪀚	えっさい		0	0	musket (male Japanese sparrowhawk)
+所定労働時間	しょていろうどうじかん		0	0	fixed working hours; prescribed working hours
+雀蛾;天蛾	すずめが;スズメガ		0	1	hawk moth (any moth of family Sphingidae); hawkmoth; sphinx moth
+川螻蛄;襀翅;𧐐	かわげら;カワゲラ		0	1	stonefly (any insect of order Plecoptera, esp. those of family Perlidae)
+賀	が		0	0	congratulation; celebration
+賀の祝い;賀の祝	がのいわい		0	0	longevity celebration (of age 42, 61, 70, 77, 80, 88, 90 or 99)
+着衣泳	ちゃくいえい		0	0	swimming fully-clothed
+節間	せつかん		0	0	internode
+血腫	けっしゅ		0	0	hematoma; haematoma
+激する	げきする	s	0	0	to intensify|to be excited; to fly into a rage; to get into a passion|to dash against|to encourage
+禿同;激同	はげどう		0	0	I strongly agree
+血肉の争い	けつにくのあらそい		0	0	family quarrel
+秀	しゅう		0	0	preeminence; supremacy; distinction; excellence
+節の間	ふしのま		0	0	a short time
+毀れる	こぼれる	1	0	1	to be chipped; to be nicked
+赤秀;雀榕;榕	あこう;アコウ		0	1	Japanese sea fig (Ficus superba var. japonica)
+血条苔;血筋苔	ちすじのり;チスジノリ		0	1	Thorea okadae (species of red alga)
+節約家	せつやくか		0	0	economical person; thrifty person; saver
+所議	しょぎ		0	0	meeting
+所	しょ		0	0	counter for places
+局コード	きょくコード		0	0	office code
+局データ	きょくデータ		0	0	office data
+局管理	きょくかんり		0	0	SMT; Station Management
+局間回線	きょくかんかいせん		0	0	trunk; inter-office line
+局建	きょくげん		0	0	office setup; office establishment
+局所アドレス管理	きょくしょアドレスかんり		0	0	local address administration
+局所モデリング変換	きょくしょモデリングへんかん		0	0	local modelling transformation
+局所レベル	きょくしょレベル		0	0	local level
+局所線形計画法	きょくしょせんけいけいかくほう		0	0	local linear programming
+局所的	きょくしょてき		0	0	local; localized; partial; topical (application)
+局所的試験法	きょくしょてきしけんほう		0	0	local test methods
+局所変数	きょくしょへんすう		0	0	local variable
+局所名	きょくしょめい		0	0	local name
+局所要素	きょくしょようそ		0	0	local entity
+局内クロストーク	きょくないクロストーク		0	0	local crosstalk
+所定期間保存	しょていきかんほぞん		0	0	archiving
+所定期間保存ファイル	しょていきかんほぞんファイル		0	0	archive file
+所定期間保存対象ファイル	しょていきかんほぞんたいしょうファイル		0	0	archived file
+所有者識別子	しょゆうしゃしきべつし		0	0	owner identifier
+節の見出し	せつのみだし		0	0	section header
+節点ベクトル	せつてんベクトル		0	0	knot vector
+節電機能	せつでんきのう		0	0	power conservation (facility)
+節名	せつめい		0	0	section-name
+着加入者	ちゃっかにゅうしゃ		0	0	called party; called subscriber
+着呼	ちゃっこ		0	0	incoming call
+着呼受付信号	ちゃっこうけつけしんごう		0	0	call-accepted signal
+着呼受付不可信号	ちゃっこうけつけふかしんごう		0	0	call-not-accepted signal
+着呼側ＮＳ利用者	ちゃっこがわエンエスりようしゃ		0	0	called NS user
+着呼側Ｎアドレス	ちゃっこがわエンアドレス		0	0	called-(N)-address
+着呼側ＳＳ利用者	ちゃっこがわエスエスりようしゃ		0	0	called SS user
+着呼側ＴＳ利用者	ちゃっこがわティーエスりようしゃ		0	0	called TS user
+着信者	ちゃくしんしゃ		0	0	recipient (of a transmission)
+着信転送機能	ちゃくしんてんそうきのう		0	0	call forwarding
+着脱可能	ちゃくだつかのう		0	0	removable; detachable; demountable
+淀木瓜	よどぼけ		0	0	Choenomeles lagenaria; yodoboke flowering quince
+血を流す	ちをながす	5	0	0	to shed blood
+所帯を持つ	しょたいをもつ	5	0	0	to keep a house; to run a household
+着色剤	ちゃくしょくざい		0	0	pigment; coloring agent; (food) coloring; stain
+着色料	ちゃくしょくりょう		0	0	(food) coloring; pigment; dye; coloring agent
+節先生	たかしせんせい		0	0	successive teacher; successive master
+所有財産	しょゆうざいさん		0	0	holdings; property
+賀す	がす	5	0	0	to congratulate
+激す	げきす	5	0	0	to intensify|to be excited; to fly into a rage; to get into a passion|to dash against|to encourage
+血振;血振り	ちぶり		0	0	maneuver to shake, flick, or wipe blood off of a sword
+着袴	ちゃっこ		0	0	ceremony of fitting child with a hakama
+血は水よりも濃い	ちはみずよりもこい		0	0	blood is thicker than water
+血は争えない	ちはあらそえない		0	0	like father, like son; you can't fight blood
+所変われば品変わる;ところ変われば品変わる	ところかわればしなかわる		0	0	so many countries, so many customs
+雀百まで踊り忘れず;雀百迄踊り忘れず	すずめひゃくまでおどりわすれず		0	0	what is learned in the cradle is carried to the tomb
+π電子	パイでんし		0	0	pi electron
+血色素尿	けっしきそにょう		0	0	hemoglobinuria; haemoglobinuria
+局紙	きょくし		0	0	Japanese vellum
+所相	しょそう		0	0	the passive; passive voice
+血液脳関門	けつえきのうかんもん		0	0	blood-brain barrier
+雀の槍	すずめのやり;スズメノヤリ		0	1	Luzula capitata (species of woodrush)|shortawn foxtail (Alopecurus aequalis)
+雀の稗	すずめのひえ;スズメノヒエ		0	1	Japanese paspalum (Paspalum thunbergii)
+雀の鉄砲	すずめのてっぽう;スズメノテッポウ		0	1	shortawn foxtail (Alopecurus aequalis)
+血の日曜日	ちのにちようび		0	0	Bloody Sunday (esp. the January 22, 1905 Saint Petersburg incident)
+所記	しょき		0	0	signified
+着味	ちゃくみ		0	0	seasoning (esp. in food industry with additives); flavoring
+着味液	ちゃくみえき		0	0	seasoning solution; flavoring solution
+毀れ	こぼれ		0	1	nick; chip; scratch
+激励演説	げきれいえんぜつ		0	0	speech of encouragement; pep talk
+着物スリップ	きものスリップ		0	0	full slip (combining hadajuban and susoyoke) worn under women's kimono
+所狭しと;ところ狭しと;所せましと;所せしと	ところせましと=所狭しと,ところ狭しと,所せましと;ところせしと=所狭しと,ところ狭しと,所せしと		0	0	crowded; packed; crammed; cramped
+所狭い	ところせまい	i	0	0	crowded; packed; crammed; cramped
+血だまり;血溜まり;血溜り	ちだまり		0	0	puddle of blood; pool of blood
+血中	けっちゅう		0	0	blood content|blood borne; within the blood
+血液中	けつえきちゅう		0	0	within the blood; blood-borne
+血の気が引く	ちのけがひく	5	0	0	to go pale; to grow pale; to lose color; to turn white
+血の気が無い;血の気がない	ちのけがない	i	0	0	pale; bloodless
+血の気の無い;血の気のない	ちのけのない		0	0	pale; bloodless
+雀鯛	すずめだい;スズメダイ		0	1	pearl-spot chromis (Chromis notata, species of damselfish found in southern Japan, Ryukyu Islands, Taiwan, and China)
+血行不良	けっこうふりょう		0	0	blood circulation failure
+所内	しょない		0	0	inside; interior
+上枝;秀つ枝	うわえだ=上枝;うわえ=上枝;ほつえ		0	0	upper branches of a tree
+観音菩薩;觀音菩薩	かんのんぼさつ		0	0	Kannon (Bodhisattva); Kwannon; Goddess of Mercy; Bodhisattva of Compassion
+血と汗の結晶	ちとあせのけっしょう		0	0	result of one's blood, sweat, and tears; fruits of one's labour
+局女郎	つぼねじょろう		0	0	prostitute of the lowest class (Edo period)
+血の池	ちのいけ		0	0	Blood Pond; pool of blood; pond of blood (in hell)
+激写	げきしゃ		0	0	(taking a) spectacular photograph; photo taken at just the right moment
+激厚	げきあつ		0	0	very thick; seriously thick
+艀船	はしけぶね;ふせん		0	0	barge
+着御	ちゃくぎょ		0	0	arrival (of the emperor, etc.)
+着陸装置	ちゃくりくそうち		0	0	landing gear (aircraft)
+着する;著する	ちゃくする	s	0	0	to arrive; to reach|to adhere|to insist on|to put on; to wear
+着付ける	きつける	1	0	0	to put on; to wear|to be used to wearing
+所在なげ;所在無げ	しょざいなげ		0	0	idle; bored
+雀鬼	ジャンき		0	0	skilled mahjong player
+哀傷歌	あいしょうか		0	0	lament; elegy; dirge; funeral song
+節理	せつり		0	0	joint|reason; sense; logic
+着果	ちゃっか		0	0	to bear fruit; to produce fruit or vegetables (for a plant)
+所帯じみる;所帯染みる	しょたいじみる	1	0	0	to be worn out (from domestic life)
+血の中傷	ちのちゅうしょう		0	0	blood libel; false accusation that Jews (or other minorities) murder children to obtain their blood
+所掌	しょしょう		0	0	under one's jurisdiction; having jurisdiction
+局部床義歯	きょくぶしょうぎし		0	0	partial denture
+着彩	ちゃくさい		0	0	colouring (a drawing); coloring
+毀壊	きかい		0	0	breaking; demolishing; smashing; destroying|being broken; being ruined; being destroyed; being worn out
+節税対策	せつぜいたいさく		0	0	tax-saving measure; tax-reduction strategy
+所得税減税	しょとくぜいげんぜい		0	0	income tax cut; income tax reduction
+激走	げきそう		0	0	flat-out run; driving at full speed
+血抜き	ちぬき		0	0	letting out blood prior to cooking; draining blood from meat, fish, etc.
+着用者	ちゃくようしゃ		0	0	wearer
+着れる	きれる	1	0	0	to be able to wear; to fit into
+血に飢える	ちにうえる	1	0	0	to be bloodthirsty
+雀梟	すずめふくろう;スズメフクロウ		0	0	Eurasian pygmy owl (Glaucidium passerinum)
+髀臼	ひきゅう		0	0	acetabulum; cotyloid cavity
+激	げき		0	0	extremely; terrifically; super
+着地点	ちゃくちてん		0	0	landing place (for aircraft)|common ground; compromise; agreement; conclusion
+血道を上げる;血道をあげる	ちみちをあげる	1	0	0	to be crazy about; to be infatuated with; to be obsessively devoted to
+血道	ちみち		0	0	blood vessels
+血色素症	けっしきそしょう		0	0	hemochromatosis; haemochromatosis
+血胸	けっきょう		0	0	hemothorax; haemothorax
+血縁集団	けつえんしゅうだん		0	0	consanguineous group; kin group
+血糖降下剤	けっとうこうかざい		0	0	hypoglycemic drug; hypoglycaemic drug
+血管造影法	けっかんぞうえいほう		0	0	angiography
+血管造影	けっかんぞうえい		0	0	angiography
+血管腫	けっかんしゅ		0	0	angioma; hemangioma; haemangioma
+血管肉腫	けっかんにくしゅ		0	0	angiosarcoma
+血管狭窄	けっかんきょうさく		0	0	angiostenosis
+血管炎	けっかんえん		0	0	vasculitis; angiitis
+血管拡張薬	けっかんかくちょうやく		0	0	vasodilator; vasodepressor
+血管拡張性肉芽腫	けっかんかくちょうせいにくがしゅ;けっかんかくちょうせいにくげしゅ		0	0	pyogenic granuloma; granuloma telangiectaticum
+血管拡張	けっかんかくちょう		0	0	vasodilation; vasodilatation
+血管性浮腫	けっかんせいふしゅ		0	0	angioedema; angiooedema
+血管心臓造影	けっかんしんぞうぞうえい		0	0	angiocardiography
+血管形成術	けっかんけいせいじゅつ		0	0	angioplasty
+血管収縮薬	けっかんしゅうしゅくやく		0	0	vasoconstrictor
+血石	けっせき		0	0	bloodstone
+血玉髄	けつぎょくずい		0	0	bloodstone
+血漿瀉血	けっしょうしゃけつ		0	0	plasmapheresis
+血温	ちおん		0	0	blood heat
+血液透析	けつえきとうせき		0	0	hemodialysis; haemodialysis
+血液病	けつえきびょう		0	0	hematological disease; haematological disease
+血液凝固因子	けつえきぎょうこいんし		0	0	blood coagulation factor
+血栓溶解	けっせんようかい		0	0	thrombolysis
+血栓塞栓症	けっせんそくせんしょう		0	0	thromboembolism
+血小板無力症	けっしょうばんむりょくしょう		0	0	thrombasthenia
+血小板減少症	けっしょうばんげんしょうしょう		0	0	thrombocytopenia
+血だらけ	ちだらけ		0	0	bloodstained; bloody; gory
+血管作動物質	けっかんさどうぶっしつ		0	0	vasoactive substances; vasoactive agents
+哀韻	あいいん		0	0	sad tone (of music, words, etc.)
+哀咽	あいえつ		0	0	being choked with tears
+哀泣	あいきゅう		0	0	crying with sadness
+哀求	あいきゅう		0	0	making a pressing appeal; appealing to pity
+哀叫	あいきょう		0	0	crying loudly with sadness
+哀思	あいし		0	0	sad feeling
+哀辞	あいじ		0	0	message of condolence; memorial address
+愛恤;哀恤	あいじゅつ		0	0	helping somebody out of pity
+穀物メジャー	こくもつメジャー		0	0	major multinational grain companies
+哀絶	あいぜつ		0	0	extremely sad (event, occurrence); great pity
+賀寿	がじゅ		0	0	longevity celebration; old age anniversary
+麹漬け;糀漬;麹漬;糀漬け	こうじづけ		0	0	fish, meat, vegetables, etc. pickled in kōji and salt; food pickled in malted rice
+節祭	せつまつり;しちまつり		0	0	traditional festival on Iriomote Island (southern Okinawa)
+節祭	ぶしまつり		0	0	traditional festival in Kiryū City, Saitama
+穀物酢	こくもつす		0	0	grain vinegar
+所場	しょば;ショバ		0	1	place (to run a business, e.g. street stall)
+血で血を洗う	ちでちをあらう	5	0	0	to engage in a bloody feud; to have a family quarrel; to quarrel with one's own flesh and blood; to wash blood for blood
+激太り	げきぶとり		0	0	extreme weight gain; sudden weight gain; rapid weight gain; ballooning up
+血浴	けつよく		0	0	bloodbath; massacre
+節度使	せつどし		0	0	jiedushi; regional military governor in ancient China
+雀頭	ジャントー;ジャントウ		0	0	pair (as part of a winning hand, together with four melds); eyes
+着火剤;着火材	ちゃっかざい		0	0	firelighter
+着火燃	ちゃっかねん		0	0	lighter fluid; lighter gel
+所信表明演説	しょしんひょうめいえんぜつ		0	0	general policy speech; speech held by the Prime Minister of Japan at the start of a special or extraordinary Diet session
+雀士	ジャンし		0	0	mahjong player; mahjong enthusiast
+塀越し	へいごし		0	0	over a wall; crossing a fence
+激白	げきはく		0	0	candidly revealing (secrets); revelation; disclosure; confession
+血吸蛭;血吸い蛭	ちすいびる;チスイビル		0	1	Hirudo nipponia (species of blood-sucking leech)
+所により	ところにより		0	1	in places
+節をつける;節を付ける	ふしをつける	1	0	0	to sing (chant, speak) with a melody or rhythm; to set to music (verse, lyrics, etc.)
+血肉化	けつにくか		0	0	incorporation; assimilation; internalization; making part of oneself
+血液恐怖症	けつえききょうふしょう		0	0	hemophobia; haemophobia; blood phobia
+血色が悪い	けっしょくがわるい	i	0	0	pale (of complexion); green around the gills; looking unwell
+所変わって;ところ変わって	ところかわって		0	0	meanwhile; in the meantime
+血が騒ぐ	ちがさわぐ	5	0	0	to get excited; to be roused (to action); to get the itch (to do)
+血が流れる	ちがながれる	1	0	0	blood flows|to have the blood of ... running in one's veins (artist, warrior, etc.); to be born with particular skills, characteristics, etc.; to have something "in one's blood"
+淀み無い;澱み無い;淀みない;澱みない	よどみない	i	0	1	fluent; smooth; flowing
+淀み無く;澱み無く;淀みなく;澱みなく	よどみなく		0	1	fluently; without hesitation; without faltering
+着潰す;着つぶす	きつぶす	5	0	0	to wear out (clothing)
+着回し;着回	きまわし		0	0	mixing and matching (clothes, accessories, etc.); wearing of an item of clothing in many different combinations
+血管内皮	けっかんないひ		0	0	vascular endothelium; angioendothelium; endothelium
+激混み	げきこみ		0	0	crowded
+血管内皮増殖因子	けっかんないひぞうしょくいんし		0	0	vascular endothelial growth factor; VEGF
+血管運動性鼻炎	けっかんうんどうせいびえん		0	0	vasomotor rhinitis
+着方	きかた		0	0	way of wearing; way one wears a garment
+局在	きょくざい		0	0	localization; existing only in a certain area
+節果	せつか		0	0	loment; lomentum
+所得割;所得割り	しょとくわり		0	0	income-based levy; per income levy; taxation on income basis
+雀卵斑	じゃくらんはん		0	0	freckle; ephelis; ephelides
+賀儀	がぎ		0	0	celebratory ceremony; celebration
+着金	ちゃっきん		0	0	arrival of remitted funds
+血吸蝙蝠;血吸い蝙蝠	ちすいこうもり;チスイコウモリ		0	1	vampire bat (Desmodontinae spp.)
+局部恒星系	きょくぶこうせいけい		0	0	local star system
+血色素計	けっしきそけい		0	0	hemoglobinometer; haemoglobinometer
+着陸船	ちゃくりくせん		0	0	landing module; lander
+血が通う	ちがかよう	5	0	0	to be flowing (of blood); to be alive|to be humane; to show signs of humanity
+哀悼の意	あいとうのい		0	0	one's condolences; feelings of sympathy
+局方	きょくほう		0	0	Japanese Pharmacopeia
+局方品	きょくほうひん		0	0	drug included in the Japanese Pharmacopoeia
+激高	げきだか		0	0	extremely expensive
+血債	けっさい		0	0	blood debt
+賀詞交換会	がしこうかんかい		0	0	New Year party where greetings (or business cards, etc.) are exchanged
+局所密度近似	きょくしょみつどきんじ		0	0	local density approximation; LDA
+雀の子	すずめのこ		0	0	sparrow chick (kigo)
+雀の子稗	すずめのこびえ;スズメノコビエ		0	1	Kodo millet (Paspalum scrobiculatum)
+激甚災害	げきじんさいがい		0	0	major disaster (that necessitates economic support to its victims); serious disaster; catastrophe
+秀峰	しゅうほう		0	0	beautiful mountain; magnificent mountain
+激戦州	げきせんしゅう		0	0	swing state
+激ムズ;激むず	げきムズ=激ムズ;げきむず=激むず		0	0	extremely difficult
+血管系	けっかんけい		0	0	blood circulatory system; vascular system
+所得再分配	しょとくさいぶんぱい		0	0	income redistribution
+哀れがる	あわれがる	5	0	0	to feel sorry for; to pity
+血祭りにあげる;血祭りに上げる;血祭にあげる;血祭に上げる	ちまつりにあげる	1	0	0	to kill an enemy soldier before the start of a battle to raise spirits|to kill viciously|to victimize; to torment; to lay into; to give (someone) hell
+激おこぷんぷん丸;激おこプンプン丸	げきおこぷんぷんまる=激おこぷんぷん丸;げきおこプンプンまる=激おこプンプン丸		0	0	state of extreme rage
+激低	げきひく		0	0	extremely low
+節日	せちにち;せつじつ		0	0	seasonal festival
+血を分ける	ちをわける	1	0	0	to be related by blood
+血管弁膜	けっかんべんまく		0	0	valve of the veins
+節操がない;節操が無い	せっそうがない	i	0	0	inconstant; unprincipled
+着艦	ちゃっかん		0	0	landing on an aircraft carrier; deck-landing|reaching a warship; arrival of a warship (at a port)
+着港	ちゃっこう		0	0	arrival (in port)
+血糖値測定器	けっとうちそくていき		0	0	blood glucose meter; glucose meter; glucometer; blood glucose monitor
+着崩す	きくずす	5	0	0	to wear (formal clothing) in a casual fashion
+雀の千声鶴の一声	すずめのせんこえつるのひとこえ		0	0	the word of a wise man is worth the words of one thousand fools; one thousand chirps of sparrows, one cry of a crane
+哀毀骨立	あいきこくりつ		0	0	losing weight and becoming bony because of grief
+着る物;着物	きるもの		0	0	something to wear; clothes
+血瘤	けつりゅう		0	0	hematocele
+劇症;激症	げきしょう		0	0	acute and serious; hyperacute; fulminant
+所得代替率	しょとくだいたいりつ		0	0	pension replacement rate; income substitution rate (of the public pension)
+血気盛ん	けっきさかん		0	0	passionate; hot-blooded; full of vitality
+血統主義	けっとうしゅぎ		0	0	jus sanguinis; principle that citizenship is determined by that of one's parents
+着る毛布	きるもうふ		0	0	wearable blanket
+ショバ代;所場代;しょば代	ショバだい=ショバ代;しょばだい=所場代,しょば代		0	0	fee paid for space (e.g. for a stall)
+着差	ちゃくさ		0	0	difference between the finishing times of two competitors in a race (expressed in lengths in horse racing); winning margin
+着丼	ちゃくどん		0	0	arrival of food at one's table (esp. ramen)
+血清型	けっせいがた		0	0	serotype; serovar
+局在基底	きょくざいきてい		0	0	local basis; localized basis
+血管疾患	けっかんしっかん		0	0	vascular disease; valvular disease
+激甘	げきあま		0	0	super-sweet; sickly-sweet|overly kind; overly soft (on someone)
+血中濃度	けっちゅうのうど		0	0	blood concentration; blood level
+血中アルコール濃度	けっちゅうアルコールのうど		0	0	blood alcohol concentration; BAC
+血清濃度	けっせいのうど		0	0	serum concentration
+所掌事務	しょしょうじむ		0	0	scope of affairs under the jurisdiction
+着物屋	きものや		0	0	kimono shop; kimono store
+賀茂茄子;賀茂なす;加茂茄	かもなす;カモナス		0	0	Kamo eggplant (Solanum melongena); round variety of eggplant famously grown in Kyoto
+所轄署	しょかつしょ		0	0	taxation office serving a specific area; competent tax office|police station with jurisdiction for a precinct, etc.; competent police station
+所轄警察署	しょかつけいさつしょ		0	0	police station with jurisdiction for a precinct, etc.; competent police station
+所轄税務署	しょかつぜいむしょ		0	0	taxation office serving a specific area; competent tax office
+哀愁漂う	あいしゅうただよう		0	0	sorrowful (e.g. person, scene, etc.); melancholic
+哀調を帯びた;哀調をおびた	あいちょうをおびた		0	0	plaintive (melody, tone, etc.); sad; mournful; doleful
+着信履歴	ちゃくしんりれき		0	0	call register; incoming call history; list of received calls
+所得隠し	しょとくかくし		0	0	income concealment; (income) tax evasion
+所じゃない;処じゃない	どころじゃない	i	0	1	not the time for; not the place for; far from; anything but
+激安店	げきやすてん		0	0	shop selling goods at very cheap prices; super cheap store; super discounter
+汀段	ていだん		0	0	tidal terrace; berm
+節分草	せつぶんそう;セツブンソウ		0	1	Eranthis pinnatifida
+臀裂	でんれつ		0	0	intergluteal cleft; natal cleft; cluneal cleft
+血汗	けっかん		0	0	blood, sweat and tears; sweat of blood
+血の汗	ちのあせ		0	0	blood, sweat and tears; sweat of blood
+激安ショップ	げきやすショップ		0	0	shop selling goods at very cheap prices; super cheap store; super discounter
+着陣	ちゃくじん		0	0	arriving at camp (military)|(a court noble) attending a government office
+血湧き肉躍る;血沸き肉躍る	ちわきにくおどる	5	0	0	to tingle with excitement; to be full of excitement; to be thrilled
+局アナ	きょくアナ		0	0	TV announcer (in the full-time employ of a single broadcaster)
+激変星	げきへんせい		0	0	cataclysmic variable; cataclysmic variable star; CV
+雀茶	すずめちゃ		0	0	light brown (traditional Japanese color name)
+秀真	ほつま		0	0	Hotsuma (script)
+血の繋がった;血のつながった	ちのつながった		0	0	related (by blood); blood-related; of the same blood
+所定内給与	しょていないきゅうよ		0	0	scheduled cash earnings
+所定外給与	しょていがいきゅうよ		0	0	non-scheduled cash earnings
+激カワ;激かわ	げきカワ=激カワ;げきかわ=激かわ		0	0	super cute; extremely cute

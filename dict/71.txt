@@ -1,0 +1,758 @@
+遇う;配う	あしらう	5	0	1	to treat; to handle; to deal with|to arrange; to decorate; to dress; to garnish
+片口鰯	かたくちいわし;カタクチイワシ		0	1	Japanese anchovy (Engraulis japonica)
+暗い;昏い;冥い;闇い	くらい	i	6	0	dark; gloomy; murky|depressed; dispirited; down in the dumps; dark (mood)|dark (in colour); dull|ill-boding; dark (e.g. past); suspicious|unlikely (to succeed); hopeless; unpromising
+暗然;黯然;闇然	あんぜん		0	0	dark; gloomy; black; unclear|doleful; discouraged; disappointed; tearful
+闇	やみ		6	0	darkness; the dark|bewilderment; despair; hopelessness|hidden place; secrecy; oblivion|black market; shady trading; underhand transactions; illegal channels
+闇雲	やみくも		0	0	reckless; (at) random; haphazard; blind
+暗愚;闇愚	あんぐ		0	0	imbecility; feeblemindedness|dark
+闇値	やみね		0	0	black-market price
+闇路	やみじ		0	0	dark road
+可笑しい;奇怪しい	おかしい	i	5	1	funny; amusing; comical; laughable|strange; odd; funny; peculiar|improper; unsuitable; unbecoming|suspicious
+会う;逢う;遭う;遇う	あう	5	6	0	to meet; to encounter; to see|to have an accident; to have a bad experience
+奇しくも	くしくも		0	0	strangely; oddly; miraculously; mysteriously
+奇異	きい		4	0	odd; strange; queer; peculiar
+奇怪;奇っ怪	きかい=奇怪;きっかい		1	0	strange; wonderful; weird; outrageous
+奇矯	ききょう		0	0	eccentric
+奇遇	きぐう		0	0	unexpected meeting; coincidence
+奇形;畸形;畸型	きけい;きぎょう=奇形		1	0	deformity; malformation|strange shape; unusual shape
+奇策	きさく		0	0	bizarre plan; perplexing strategy; outlandish scheme
+奇習	きしゅう		0	0	strange custom
+奇襲	きしゅう		4	0	surprise attack
+奇術	きじゅつ		1	0	magic; conjuring; sleight of hand; legerdemain
+奇勝;奇捷	きしょう		0	0	beauty spot; place with beautiful scenery|unexpected victory; victory by uncommon stratagem
+奇瑞	きずい		0	0	auspicious (good) omen
+奇数	きすう		6	0	odd number
+奇跡的	きせきてき		0	0	miraculous
+奇想天外	きそうてんがい		1	0	fantastic; bizarre; incredible; unbelievable
+奇特	きとく;きどく		0	0	praiseworthy; commendable; laudable|strange (person); weird; odd
+奇抜	きばつ		4	0	novel; original; striking; strange
+奇病	きびょう		1	0	strange disease; rare disease
+奇癖	きへき		0	0	strange habit
+奇妙	きみょう		7	0	strange; odd; peculiar; queer
+祇園祭;祇園祭り	ぎおんまつり		0	0	Gion Festival (in Kyoto during the month of July, with high point on the 17th)
+仇敵	きゅうてき		0	0	bitter enemy
+仇討ち;あだ討ち;仇討	あだうち		1	0	vengeance; revenge; retaliation
+仇同士;敵同士	かたきどうし;てきどうし		0	0	mutual enemies
+仇讎	きゅうしゅう		0	0	revenge; bitter enemy
+凶;兇	きょう		1	0	bad luck; bad fortune|evil; wickedness
+均す;平す	ならす	5	0	1	to make even; to make smooth; to make level; to flatten|to average
+均一	きんいつ;きんいち		6	0	uniformity; equality
+均一化	きんいつか		0	0	homogenization; homogenisation
+均衡	きんこう		7	0	equilibrium; balance
+均質	きんしつ		1	0	homogeneous; homogeneity
+均質性	きんしつせい		0	0	homogeneity
+均整;均斉	きんせい		6	0	symmetry; balance; proportion; uniformity
+均等	きんとう		7	0	equality; uniformity; evenness
+均分	きんぶん		0	0	equal division
+遇する	ぐうする	s	0	0	to entertain; to treat
+雇員	こいん		0	0	assistant; employee
+雇用;雇傭	こよう		7	0	employment (long term); hire
+甲高い;かん高い;疳高い;癇高い	かんだかい	i	1	0	high-pitched; shrill
+懇ろ;懇	ねんごろ;ねもころ		0	1	kind; courteous; hospitable; warmly respectful|intimate
+懇意	こんい		1	0	kindness; intimacy; friendship
+懇願	こんがん		1	0	entreaty; supplication; petition
+懇情	こんじょう		0	0	kindliness
+懇親	こんしん		4	0	friendship; intimacy
+懇親会	こんしんかい		0	0	social gathering; get-together; (friendly) meeting
+懇請	こんせい		1	0	appeal; entreaty; request
+懇切	こんせつ		1	0	kind; considerate; helpful; caring
+懇談	こんだん		5	0	informal talk
+懇談会	こんだんかい		0	0	social gathering; informal get-together|colloquium; panel discussion
+懇篤	こんとく		0	0	cordial; kind
+懇望	こんもう;こんぼう		0	0	entreaty; solicitation; earnest request
+懇話	こんわ		4	0	friendly talk; chat
+采配;采幣	さいはい		0	0	baton (of command)|order; command; direction
+采配を振る	さいはいをふる	5	0	0	to lead; to direct; to take command
+資格	しかく		7	0	qualifications; requirements; capabilities
+資金	しきん		7	0	funds; capital
+資金繰り	しきんぐり		5	0	fundraising; financing; cash flow
+資源	しげん		7	0	resources
+資源節約	しげんせつやく		0	0	conservation of resources
+資材	しざい		5	0	(raw) material
+資産	しさん		7	0	property; fortune; means; assets
+資産合計	しさんごうけい		0	0	total assets
+資質	ししつ		4	0	nature; disposition; temperament; qualities
+資本	しほん		7	0	funds; capital
+資本金	しほんきん		5	0	capital stock
+資本主義	しほんしゅぎ		7	0	capitalism
+資本利益率	しほんりえきりつ		0	0	return-on-investment ratio
+資料	しりょう		7	0	materials; data; document
+資料室	しりょうしつ		0	0	reference room
+資力	しりょく		1	0	means; resources; wealth
+蛇	へび;じゃ;くちなわ;へみ;ヘビ		6	0	snake|serpent; large snake
+蛇の目	じゃのめ		4	0	bull's-eye (pattern); double ring (pattern)|umbrella with bull's-eye pattern
+蛇口;じゃ口	じゃぐち		6	0	faucet; tap
+蛇行	だこう;じゃこう		1	0	meandering; snaking; zigzagging
+蛇足	だそく		0	0	redundancy; superfluity; useless addition
+蛇毒	じゃどく;へびどく		0	0	snake venom; snake toxin
+蛇腹	じゃばら		0	0	bellows (of an accordion, camera, etc.)|cornice|rickrack; ricrac; wave-shaped braid|pleated shape; accordion pleats; pleated flexible design
+升;枡;桝;斗	ます;マス		1	0	measuring container; measure|box (seating at a theatre, etc.)|square on a grid; cell of a grid|square bearing block (at the top of a pillar)
+症	しょう		5	0	illness
+症候	しょうこう		1	0	symptoms
+症候群	しょうこうぐん		5	0	syndrome
+症状	しょうじょう		7	0	symptoms; condition (of a patient)
+扇	おうぎ;おおぎ		5	0	folding fan
+扇子	せんす		6	0	folding fan
+扇情;煽情	せんじょう		0	0	suggestiveness; sensationalism; stirring up strong emotions
+扇動;煽動	せんどう		1	0	incitement; sedition; agitation; abetting
+扇風機;扇風器	せんぷうき		6	0	electric fan
+則る;法る;乗っ取る	のっとる	5	0	0	to conform to; to be in accordance with; to follow (rule, tradition, example, etc.)
+即する;則する	そくする	s	4	0	to conform to; to agree with; to be adapted to; to be based on
+即ち;則ち;乃ち;輒	すなわち		6	1	that is; namely; i.e.
+壇	だん		6	0	platform; podium; rostrum; pulpit|(ceremonial) mound|world (of haiku, art, etc.); (literary) circles
+談じ込む	だんじこむ	5	0	0	to have a talk with
+談義	だんぎ		1	0	discussion; discourse|lecture; sermon
+談合	だんごう		5	0	consultation; discussion; conference|collusion; bid-rigging
+談笑	だんしょう		1	0	friendly chat; pleasant chat; lighthearted talk; friendly conversation
+談話	だんわ		7	0	talk; conversation; dialogue
+艇庫	ていこ		0	0	boat-house
+艇身	ていしん		0	0	boat length
+艇長	ていちょう		0	0	skipper (of a boat); coxswain
+等しい;均しい;斉しい	ひとしい	i	6	0	equal; identical; the same|no different (to); just like; equivalent
+曇りがち;曇り勝ち;曇勝ち	くもりがち		0	0	mainly cloudy; tending to be cloudy
+曇りガラス	くもりガラス		0	0	frosted glass
+曇る	くもる	5	6	0	to get cloudy; to cloud over; to become overcast|to cloud up; to fog up; to mist up; to become dim|to be gloomy; to be clouded (expression); to be downcast|to look slightly downward (of a noh mask; indicating sadness, grief, etc.)
+曇天	どんてん		0	0	cloudy sky; overcast sky; cloudy weather
+偏り;片寄り	かたより		4	0	deviation; inclination; offset; bias|polarization; polarisation
+片辺;偏辺	かたほとり		0	0	corner; remote country place
+片っ端から	かたっぱしから		1	0	absolutely every little bit; everything from A to Z; systematically; thoroughly
+片一方	かたいっぽう;かたっぽ		0	0	one side; one of a pair
+片仮名	かたかな;カタカナ		6	1	katakana; angular Japanese syllabary used primarily for loanwords
+片隅;片すみ	かたすみ		4	0	corner; nook
+片栗粉;かたくり粉	かたくりこ		0	0	potato starch|starch of dogtooth violet
+片言	かたこと;カタコト		1	0	prattle; broken language; halting language; baby talk
+片言隻語	へんげんせきご		0	0	(not even) a few words
+片持ち	かたもち		0	0	cantilever
+片手	かたて		7	0	one hand
+片手間	かたてま		1	0	spare time; free time; leisure time
+片手落ち	かたておち		0	0	one-sided; partial; unfair
+片側	かたがわ		6	0	one side
+片袖机	かたそでづくえ;かたそでつくえ		0	0	desk with a tier of drawers on one side
+片端	かたはし		0	0	one edge; one end; one side
+片田舎	かたいなか		1	0	back country; remote countryside
+片道	かたみち		6	0	one-way (trip)|one-way ticket
+片付く;片づく	かたづく	5	6	0	to be put in order; to be put to rights|to be disposed of; to be solved|to be finished|to be married (off)
+片付け;片づけ	かたづけ		1	0	tidying up; finishing
+片付ける;片づける	かたづける	1	6	0	to tidy up; to put in order; to straighten up; to put away|to settle (problem); to clear (dispute)|to finish; to bring something to an end|to marry off (e.g. a daughter)|to do away with someone; to bump someone off
+片腹痛い	かたはらいたい	i	0	0	ridiculous; absurd
+片方	かたほう		6	0	one side; one party; counterpart; the other side|one of a pair; fellow; mate
+片面	かためん		1	0	one side
+片目;かた目;片眼	かため		1	0	one eye; one of one's eyes
+片鱗	へんりん		0	0	portion; part; snapshot; glimpse
+片腕	かたうで		1	0	one arm|one's right-hand man; one's right hand
+編;篇	へん		4	0	compilation (of a text); editing|volume (of a text)|completed literary work
+片	かた		0	0	one (of a pair)|incomplete; imperfect; fragmentary|few; little|off-centre; remote|side; problem; question; matters
+勇	ゆう		2	0	bravery; courage; heroism
+勇ましい	いさましい	i	6	0	brave; valiant; gallant; courageous|stirring; vigorous; rousing
+勇み足	いさみあし		1	0	overeagerness; rashness|forward step-out
+勇み肌	いさみはだ		0	0	gallantry
+勇み立つ;勇みたつ	いさみたつ	5	0	0	to cheer up; to be stirred up; to be encouraged (by); to be in high spirits
+勇む	いさむ	5	1	0	to be in high spirits; to be encouraged; to be lively; to cheer up
+勇往	ゆうおう		0	0	spirited advance; energetically going forward
+勇往邁進	ゆうおうまいしん		0	0	dash and go; pushing forward
+勇敢	ゆうかん		6	0	brave; heroic; gallant
+勇敢さ	ゆうかんさ		0	0	bravery; heroism; gallantry
+勇気	ゆうき		7	0	courage; bravery; valour; valor
+勇気づけ;勇気付け	ゆうきづけ		0	0	encouragement
+勇気づける;勇気付ける	ゆうきづける	1	0	0	to encourage; to cheer
+勇決	ゆうけつ		0	0	decisiveness
+勇健	ゆうけん		0	0	sound health
+勇士	ゆうし		1	0	brave warrior; hero; brave man
+勇者	ゆうしゃ;ゆうじゃ		4	0	hero; the brave; man of valour (valor)
+勇将	ゆうしょう		0	0	brave general; great soldier
+勇進	ゆうしん		0	0	dashing forward bravely
+勇図	ゆうと		0	0	ambitious undertaking
+勇戦	ゆうせん		0	0	brave fight; desperate fight
+勇壮;雄壮	ゆうそう		1	0	heroic; brave; majestic; soul-stirring
+勇断	ゆうだん		1	0	resolute decision
+勇飛	ゆうひ		0	0	flying jump; great achievement
+勇夫	ゆうふ		0	0	valiant man
+勇婦	ゆうふ		0	0	heroine; brave woman
+勇武	ゆうぶ		0	0	bravery; valor; valour; military prowess
+勇名	ゆうめい		0	0	fame (for one's bravery); great renown
+勇猛	ゆうもう;ゆうみょう		1	0	daring; brave; bold; valiant
+勇猛心	ゆうもうしん		0	0	intrepid spirit
+勇躍	ゆうやく		0	0	taking heart; being in high spirits
+勇力	ゆうりょく		0	0	courage
+勇烈	ゆうれつ		0	0	bravery; valor; valour; courage
+勇邁	ゆうまい		0	0	heroic; courageous
+佇む;彳む	たたずむ	5	5	1	to stand (still) a while; to loiter; to stop
+佇立	ちょりつ		0	0	standing still
+幇助;ほう助	ほうじょ		0	0	assistance; backing; support|aiding and abetting (a crime); abetment
+慇懃	いんぎん		0	0	politeness; courtesy; civility|friendship; (sexual) intimacy
+慇懃無礼	いんぎんぶれい		0	0	hypocritical courtesy; superficially polite but rude in intent
+拇印	ぼいん		0	0	thumb print
+拇指;母指;栂指	ぼし		0	0	thumb; pollex
+癇癖	かんぺき		0	0	short temper
+癇癪;疳癪	かんしゃく		0	0	passion; temper; irritability
+蟇蛙;蟇;蟾蜍;蝦蟇;蟾;蝦蟆;蟆	ひきがえる=蟇蛙,蟇,蟾蜍;ひき=蟇,蟾,蟆;がまがえる=蟇,蝦蟇;がま=蟇,蝦蟇,蝦蟆;かま=蟇,蝦蟇,蝦蟆;ヒキガエル;ガマガエル		0	1	toad (esp. the Japanese toad, Bufo japonicus)
+詭弁;奇弁;詭辯;危弁	きべん		1	0	sophistry; sophism
+跛;蹇;足萎え	びっこ=跛;ちんば=跛;あしなえ		0	1	lameness; cripple|mismatched pair (of shoes, etc.)
+橇;轌	そり;ソリ		0	1	sleigh; sled; sledge
+槙;真木;槇	まき;マキ		0	1	yew plum pine (Podocarpus macrophyllus)
+闇夜;やみ夜	やみよ		0	0	dark night; moonless night
+仇;寇;讐;賊	あだ;あた=仇;あたん=仇		1	0	foe; enemy; rival|resentment; enmity; grudge|harm; injury
+敵;仇	かたき		0	0	rival; opponent; adversary; competitor|revenge
+扇形	おうぎがた;せんけい		6	0	fan shape|sector
+偏頭痛;片頭痛	へんずつう;へんとうつう;かたずつう=片頭痛		0	0	migraine
+あだ名;渾名;綽名;諢名;仇名	あだな;こんめい=渾名,諢名		5	0	nickname
+暗黒;闇黒	あんこく		4	0	darkness
+片思い;片想い	かたおもい		6	0	unrequited love
+偏る;片寄る	かたよる	5	6	0	to lean (to one side); to incline|to be unbalanced (e.g. diet); to be unduly weighted towards; to be concentrated on|to be partial; to be biased; to be prejudiced
+仮名;仮字;假名	かな		5	0	kana; Japanese syllabary (i.e. hiragana, katakana)
+奇跡;奇蹟	きせき		7	0	miracle; wonder; marvel
+凶悪;兇悪	きょうあく		4	0	atrocious; fiendish; brutal; villainous
+凶漢;兇漢	きょうかん		0	0	villain; outlaw; assassin
+凶器;兇器	きょうき		4	0	dangerous weapon; lethal weapon; deadly weapon; murder weapon
+凶具;兇具	きょうぐ		0	0	dangerous weapon
+凶行;兇行	きょうこう		0	0	violence; murder; crime
+凶手;兇手	きょうしゅ		0	0	assassin
+凶状;兇状	きょうじょう		0	0	crime; offense; offence
+凶状持ち;兇状持ち	きょうじょうもち		0	0	person with a criminal record; violent criminal
+凶刃;兇刃	きょうじん		0	0	assassin's dagger
+凶賊;兇賊	きょうぞく		0	0	villain
+凶弾;兇弾	きょうだん		1	0	assassin's bullet
+凶徒;兇徒	きょうと		0	0	outlaw; rebel; rioter
+凶変;兇変	きょうへん		0	0	catastrophe; assassination; calamity; disaster
+凶暴;兇暴	きょうぼう		1	0	ferocious; brutal; atrocious; savage
+凶猛;兇猛;梟猛	きょうもう		0	0	fierce
+凶類;兇類	きょうるい		0	0	wicked gang
+綺麗;奇麗;暉麗	きれい;キレイ		5	1	pretty; lovely; beautiful; fair|clean; clear; pure; tidy|completely; entirely
+曇り;曇	くもり		6	0	cloudiness; cloudy weather|fog (on a mirror, glasses, etc.); cloud (e.g. in marble); blur; mist|gloom; dejection
+佇まい;佇い	たたずまい		0	0	appearance; shape; form; atmosphere
+蒙昧;矇昧;曚昧	もうまい		0	0	ignorance; (lack of) enlightenment or civilization (civilisation); unenlightened; uncivilized
+雇い人;雇人	やといにん		0	0	employee
+雇い主;雇主	やといぬし;こしゅ=雇主		6	0	employer
+雇う;傭う	やとう	5	6	0	to employ|to hire; to charter
+勇退;優退	ゆうたい		4	0	bowing out; retiring voluntarily
+扇ぐ;煽ぐ	あおぐ	5	5	0	to fan|to incite; to instigate
+資本家	しほんか		6	0	capitalist; financier
+煽情的;扇情的	せんじょうてき		0	0	inflammatory; lascivious; sensational
+敦厚;惇厚;敦煌	とんこう		0	0	sincerity and kindheartedness; honesty and simplicity
+蛇のよう;蛇の様	へびのよう		0	0	snakelike; snaky; serpentine
+蛇座;へび座	へびざ		0	0	Serpens (constellation); the Snake
+片言	へんげん		0	0	brief remark; few words|one side (e.g. of an argument); ex-parte statement
+蛇管	じゃかん;だかん		0	0	coil; hose
+片貿易	かたぼうえき		0	0	one-sided trade; one way (unbalanced) trade
+資本注入	しほんちゅうにゅう		0	0	capital injection
+奇談;綺談	きだん		0	0	romantic story; colorful story; colourful story; highly embellished story
+均し;平し	ならし		0	0	average; leveling; levelling
+扇状地	せんじょうち		0	0	alluvial fan or delta
+資財	しざい		0	0	property; assets; fortune
+雇用者;雇傭者	こようしゃ		0	0	employee|employer; person hiring others
+片肺飛行	かたはいひこう		0	0	flying on one engine
+闇市	やみいち		0	0	black market
+雇い入れる	やといいれる	1	0	0	to employ; to engage
+マス目;升目;ます目;桝目;枡目	マスめ=マス目;ますめ=升目,ます目,桝目,枡目		0	0	measure|square (e.g. of graph paper or Japanese manuscript paper)|box (e.g. on a form)
+資する	しする	s	4	0	to contribute; to play a part in; to have a hand in; to be conducive to|to finance
+資源エネルギー庁	しげんエネルギーちょう		4	0	Agency of Natural Resources and Energy
+蛙股;蟇股;蛙又	かえるまた		0	0	curved wooden support on top of the main beam of a house, now mainly decorative (shape evocates an open-legged frog)
+均等化	きんとうか		0	0	equalization; equalisation
+均等割り;均等割	きんとうわり		0	0	per capita basis; per capita rate; equal apportionment
+均衡予算	きんこうよさん		0	0	balanced budget
+均衡価格	きんこうかかく		0	0	equilibrium price
+均衡経済	きんこうけいざい		0	0	balanced economy
+片口	かたくち		0	0	lipped bowl|one side of a story or argument
+片山里	かたやまざと		0	0	remote mountain village
+片片	へんぺん		0	0	pieces; fragments; scraps
+片手桶	かたておけ		0	0	single-handled pail
+片手間仕事	かたてましごと		0	0	side job; odd jobs
+片戸	かたど		0	0	single-swing(ing) door
+片肌	かたはだ		0	0	bare shoulder
+片肌脱ぐ	かたはだぬぐ	5	0	0	to lend a hand; to render assistance|to bare one shoulder
+片身	かたみ		0	0	one side of a body
+片言交じり	かたことまじり		0	0	mixture of correct and broken speech
+片足;片脚	かたあし		1	0	one leg; one-legged
+片肺	かたはい		0	0	one lung
+片便り	かただより		0	0	writing but receiving no response
+片前	かたまえ		0	0	single-breasted (jacket, etc.)
+片為替	かたがわせ		0	0	exchange imbalance
+片恨み	かたうらみ		0	0	one-sided grudge
+片恋;片恋い	かたこい		0	0	unrequited love; one-sided love
+片流れ	かたながれ		0	0	slanting, one-sided (shed) roof
+片栗	かたくり;カタクリ		0	1	dogtooth violet (Erythronium japonicum)
+片時	かたとき;へんじ		1	0	moment; instant
+片側通行	かたがわつうこう		0	0	one way (traffic)
+片道切符	かたみちきっぷ		0	0	one-way ticket
+片道料金	かたみちりょうきん		0	0	one-way fare
+片脳油	へんのうゆ		0	0	camphor oil
+片務契約	へんむけいやく		0	0	unilateral contract
+片陰	かたかげ		0	0	shade; shady spot
+片割れ	かたわれ		0	0	fragment; one of the group or party
+片跛;片ちんば	かたちんば		0	0	lame; lameness|mismatched (e.g. odd shoes)
+片雲	へんうん		0	0	speck of cloud
+片意地	かたいじ		0	0	stubbornness; obstinacy
+片端;片輪	かたわ		0	0	crippled; deformed|imperfect; incomplete|one wheel
+片影	へんえい		0	0	speck; glimpse
+片膝	かたひざ		0	0	one knee
+片親	かたおや		1	0	one parent|single parent
+闇討ち;闇討;闇打ち;やみ討ち	やみうち		0	0	attack under the cover of darkness|surprise attack; sneak attack
+闇再販	やみさいはん		0	0	price-support measures for contraband goods
+闇価格協定	やみかかくきょうてい		0	0	illegal price-fixing agreement
+闇屋;やみ屋	やみや		0	0	black marketeer; black market trader
+闇取引;闇取り引き	やみとりひき		0	0	black-market dealings; underhand transactions; shady trading; illegal trade|secret dealings; secret arrangement
+闇相場	やみそうば		0	0	black-market price
+闇商人	やみしょうにん		0	0	black marketeer
+闇給与	やみきゅうよ		0	0	secret pay
+闇闇;闇々	やみやみ		0	0	without one's knowledge; easily
+雇用主	こようぬし		0	0	employer
+雇用保険	こようほけん		0	0	unemployment insurance; employment insurance
+徒名;仇名	あだな		0	0	rumor of a romance (rumour)
+升席;枡席	ますせき		0	0	tatami "box seat" for four people at sumo, kabuki, etc.
+症例	しょうれい		4	0	case
+癇性;癇症;疳性	かんしょう		0	0	irritability; peevishness; irascibility; hot temper
+癇癪玉;疳癪玉;かんしゃく玉	かんしゃくだま		0	0	fit of anger; temper; rage|firecracker
+癇癪持ち;かんしゃく持ち	かんしゃくもち		0	0	hot-tempered person
+蝦蟇口;蟇口;がま口	がまぐち		0	0	purse with a metal clasp; handbag (with clasp); pouch (with clasp); coin purse (with clasp)
+資本主義者	しほんしゅぎしゃ		0	0	a capitalist
+資本取引	しほんとりひき		0	0	capital transaction
+資本財	しほんざい		1	0	capital goods
+資性	しせい		0	0	one's nature; one's disposition
+資産再評価	しさんさいひょうか		0	0	revaluation of assets
+資産負債表	しさんふさいひょう		0	0	financial statement; statement of assets
+資産家	しさんか		0	0	wealthy person
+資産株	しさんかぶ		0	0	income stock
+資産評価	しさんひょうか		0	0	valuation of assets
+蛇体	じゃたい		0	0	body of a snake; serpentine
+蛇使い;蛇遣い	へびつかい		0	0	snake charmer
+蛇紋石	じゃもんせき		0	0	serpentine
+蛇遣い座;蛇遣座;へびつかい座	へびつかいざ		0	0	Ophiuchus (constellation); the Serpent Bearer
+蛇蠍;蛇蝎	だかつ		0	0	serpent (snake) and scorpion|detestation
+艇首	ていしゅ		0	0	bow (of a boat)
+曇り声	くもりごえ		0	0	depressed voice
+奇才	きさい		0	0	rare genius
+奇手	きしゅ		0	0	surprise move
+奇天烈	きてれつ;キテレツ		0	0	very strange; odd; queer
+奇行	きこう		0	0	eccentricity; eccentric behaviour
+奇兵	きへい		0	0	irregular soldiers; commandos
+奇形児;畸形児	きけいじ		0	0	deformed child
+奇声	きせい		0	0	strange voice
+奇効	きこう		0	0	remarkable effect
+奇知;奇智	きち		0	0	extraordinary wisdom
+奇奇怪怪;奇々怪々	ききかいかい		0	0	very strange; bizarre; weird; mysterious
+奇岩;奇巌	きがん		0	0	strangely shaped rocks; massive rock of unusual shape
+奇岩怪石	きがんかいせき		0	0	strangely shaped rocks and bizarre stones
+奇計	きけい		0	0	clever scheme; outlandish plan; unusual plan
+奇骨	きこつ		0	0	eccentric
+奇書	きしょ		0	0	unusual book
+奇貨	きか		0	0	curiosity; rare item; rarity|rare opportunity which could be beneficial
+奇問	きもん		1	0	tricky question
+奇策縦横	きさくじゅうおう		0	0	ingenious scheme
+奇想	きそう		0	0	fantastical idea; fanciful notion; bizarre thought
+奇態;奇体	きたい		0	0	strange; curious; odd
+奇聞	きぶん		0	0	strange news
+奇縁	きえん		0	0	strange coincidence
+奇観	きかん		0	0	wonderful sight
+綺麗事;奇麗事;きれい事;綺麗ごと;奇麗ごと	きれいごと		0	1	whitewashing; glossing over; lip service|deftly finishing up; putting on the final touches
+綺麗どころ;綺麗所;奇麗どころ;奇麗所	きれいどころ;きれいどこ=綺麗所,奇麗所		0	0	geisha; Japanese singing and dancing girl|dressed-up beautiful woman
+奇警	きけい		0	0	witty; original
+檀家;壇家	だんか;だんけ		0	0	family which supports a temple; parishioner
+壇上	だんじょう		4	0	on a stage; on a platform; on an altar
+扇動者	せんどうしゃ		0	0	agitator
+懇命	こんめい		0	0	kind words
+懇話会	こんわかい		0	0	gathering for friendly discussion
+懇々;懇懇;悃々;悃悃	こんこん		0	0	earnest; kind; sincere
+則天去私	そくてんきょし		0	0	selfless devotion to justice
+談合入札	だんごうにゅうさつ		0	0	prearranged bidding; collusive bidding
+談判	だんぱん		0	0	negotiations; bargaining; talks; making demands
+談話室	だんわしつ		1	0	lounge
+談論	だんろん		1	0	discussion
+談論風発	だんろんふうはつ		0	0	spirited discussion
+扇ぎ立てる;煽ぎ立てる	あおぎたてる	1	0	0	to fan incessantly; to agitate; to instigate
+雇い;傭い;雇;傭	やとい		1	0	employee; employment
+升形;枡形;斗形;桝形	ますがた;とがた=斗形		0	0	square (shape)|square bearing block (at the top of a pillar)|(in a castle) rectangular space between the inner and outer gates (where troops can gather)
+片が付く;方が付く;片がつく;方がつく	かたがつく	5	0	0	to settle (a problem); to put an end to (a dispute); to be disposed of; to be settled
+片十字締め	かたじゅうじじめ		0	0	cross choke
+片手鍋	かたてなべ		0	0	single-handled pot
+片耳	かたみみ		0	0	one ear
+奇矯な癖	ききょうなへき		0	0	eccentric habit
+奇偶	きぐう		0	0	odd and even numbers
+奇人;畸人	きじん		1	0	queer fellow; odd fellow; eccentric person; crank
+奇なる	きなる		0	0	odd; strange; eccentric
+奇を衒う;奇をてらう	きをてらう	5	0	0	to make a display of one's originality (eccentricity); to deliberately act oddly (e.g. to get attention)
+均勢	きんせい		0	0	uniformity; balance (equilibrium) of power
+曇り空	くもりぞら		1	0	cloudy sky; overcast sky
+遇不遇	ぐうふぐう		0	0	happiness and sorrows
+懇書	こんしょ		0	0	your kind letter
+資格を備える	しかくをそなえる	1	0	0	to have a qualification (for)
+資金を出す	しきんをだす	5	0	0	to provide with funds; to fund; to advance some capital; to furnish with funds
+資本無し	しほんなし		0	0	without capital
+升遷	しょうせん		0	0	rising up
+資を投ずる	しをとうずる	1	0	0	to lay out (one's money) in; to invest in
+壇場	だんじょう		0	0	stage
+懇ろになる	ねんごろになる	5	0	1	to become intimate with (e.g. a woman); to become acquainted
+雇い口	やといぐち		0	0	job; employment
+闇に紛れて	やみにまぎれて		0	0	under cover of night
+闇を透かす	やみをすかす	5	0	0	to peer into the darkness
+勇気を奮い起こす	ゆうきをふるいおこす	5	0	0	to muster up one's courage
+勇を鼓す	ゆうをこす	5	0	0	to screw up one's courage; to take heart
+談話表示構造理論	だんわひょうじこうぞうりろん		0	0	discourse representation structure theory; DRS
+闇市場	やみしじょう		0	0	black market
+奇術師	きじゅつし		0	0	conjurer; magician; illusionist
+奇想曲;綺想曲	きそうきょく		0	0	capriccio
+雇用契約	こようけいやく		0	0	contract of employment
+資金源	しきんげん		0	0	source of funds (money)
+資源問題	しげんもんだい		0	0	resources problem
+資産価値	しさんかち		0	0	value of one's property (assets); property (asset) value
+資本力	しほんりょく		0	0	capital strength (of an enterprise)
+蛇籠;蛇篭	じゃかご;じゃこ		0	0	gabion; cage filled with stones
+扇状	せんじょう		0	0	fan form (shape)
+等しく;斉しく;均しく	ひとしく		0	0	equally; evenly; similarly; alike|just as ...; as soon as ...; the moment (that) ...; immediately upon ...
+闇カルテル	やみカルテル		0	0	unauthorized cartel; unauthorised cartel
+闇米	やみごめ		0	0	black-market rice
+癇	かん		0	0	temper; nerves
+奇襲攻撃	きしゅうこうげき		0	0	surprise attack; ambush
+雇用情勢	こようじょうせい		0	0	employment situation
+雇用創出	こようそうしゅつ		0	0	job creation
+雇用調整	こようちょうせい		0	0	employment adjustment; adjusting employment arrangements (staff numbers, overtime, etc.) to reflect changing business conditions
+雇用凍結	こようとうけつ		0	0	hiring freeze
+資金洗浄	しきんせんじょう		0	0	money laundering
+資金注入	しきんちゅうにゅう		0	0	cash injection
+資金調達計画	しきんちょうたつけいかく		0	0	financing plan
+資産管理	しさんかんり		0	0	asset management; asset management provision
+資産担保証券	しさんたんぽしょうけん		0	0	asset-backed securities; ABS
+資産配分	しさんはいぶん		0	0	asset allocation
+資産保有会社	しさんほゆうがいしゃ		0	0	asset holding company (esp. Commonwealth countries)
+資本関係	しほんかんけい		0	0	capital ties
+資本基盤	しほんきばん		0	0	capital base
+資本構成	しほんこうせい		0	0	capital structure
+資本再構成	しほんさいこうせい		0	0	recapitalization; recapitalisation
+資本市場	しほんしじょう		0	0	capital market
+資本支出	しほんししゅつ		0	0	capital outlay
+資本主義社会	しほんしゅぎしゃかい		0	0	capitalist society
+資本提携	しほんていけい		0	0	capital tie-up; capital alliance; alliance with capital involvement
+資本投資	しほんとうし		0	0	capital investment
+資本逃避	しほんとうひ		0	0	capital flight
+資本比率	しほんひりつ		0	0	capital ratio
+資本流出	しほんりゅうしゅつ		0	0	capital outflow
+橇;樏;欙	かんじき;カンジキ		0	1	snowshoes
+片	ペンス		0	1	pence (monetary unit)
+片や	かたや		1	0	on one hand; on the other hand
+曇らす	くもらす	5	0	0	to encloud; to make dim; to make dull; to tarnish
+片棒	かたぼう		0	0	front or rear of a palanquin (carried by two people); one of two people carrying a palanquin
+壇ノ浦の戦い;壇ノ浦の戦	だんのうらのたたかい		0	0	Battle of Dan-no-ura; final battle of the Genpei War (1185)
+蛇の目の砂	じゃのめのすな		0	0	sand circle around the ring
+片鉄炮	かたてっぽう		0	0	strong push with only one hand
+奇怪千万	きかいせんばん;きっかいせんばん		0	0	very strange (mysterious, weird); bizarre; monstrous; outrageous
+懇切丁寧	こんせつていねい		0	0	(an explanation, advice, etc. being) kind, careful, and thorough
+片言隻句	へんげんせきく;へんげんせっく		0	0	few words; single phrase
+勇気凛々;勇気凛凛	ゆうきりんりん		0	0	full of spirit; brimming with courage; high-spirited; mettlesome
+勇猛果敢	ゆうもうかかん		0	0	daring and resolute; having dauntless courage
+徒や疎か;仇や疎か;仇やおろそか;徒やおろそか	あだやおろそか		0	1	making light of; disregarding
+資源外交	しげんがいこう		0	0	resources diplomacy
+慇懃丁重	いんぎんていちょう		0	0	polite and courteous
+奇貨可居;奇貨居くべし	きかおくべし;きかかきょ=奇貨可居		0	0	you must seize every golden opportunity; strike while the iron is hot; when you find a rare good buy, seize upon it for a future sale at a much higher price
+資質英明	ししつえいめい		0	0	wise and clear-sighted; intelligent and astute by nature; blessed with talents
+資性英明	しせいえいめい		0	0	wise and clear-sighted; intelligent and astute by nature; blessed with talents
+資性穏和	しせいおんわ		0	0	being of a gentle disposition; being of a mild character
+資性端正	しせいたんせい		0	0	being of an upright character; being of a noble nature
+扇情小説	せんじょうしょうせつ		0	0	sultry novel; suggestive story
+勇敢無比	ゆうかんむひ		0	0	being unmatched (unparalleled) for bravery
+勇気百倍	ゆうきひゃくばい		0	0	inspire someone with fresh courage; with redoubled courage
+勇猛精進	ゆうみょうしょうじん;ゆうもうしょうじん		0	0	engage in ascetic practices with dauntless spirit
+勇猛無比	ゆうもうむひ		0	0	most brave; as brave as any; unmatched for valor
+曇る	くぐもる	5	0	1	to mumble; to mutter
+くぐもった声;曇った声	くぐもったこえ		0	0	muffled voice
+闇金融;ヤミ金融	やみきんゆう=闇金融;ヤミきんゆう=ヤミ金融		0	0	black-market lending; illegal loan
+ヤミ金;闇金	ヤミきん=ヤミ金;やみきん=闇金		0	0	black-market lending; illegal loan
+闇夜の烏	やみよのからす		0	0	something indistinct; a crow in a pitch-black night
+闇夜に烏	やみよにからす		0	0	something indistinct; a crow in a pitch-black night
+癇の強い	かんのつよい		0	0	irritable
+奇譚	きたん		0	0	mysterious story
+片笑窪	かたえくぼ		0	0	dimple on one cheek
+片刃	かたば;かたは		0	0	single edge (e.g. sword blade)
+酢漿草;酸漿草;鳩酸草;酢母草;片喰	かたばみ;カタバミ		0	1	creeping woodsorrel (Oxalis corniculata)|family crest shaped like creeping woodsorrel
+談語	だんご		0	0	discussion; consultation
+奇	き		0	0	strange; unconventional; eccentric; novel|odd; odd number
+片を付ける;片をつける;カタを付ける;方を付ける;方をつける	かたをつける=片を付ける,片をつける,方を付ける,方をつける;カタをつける=カタを付ける	1	0	0	to settle (a problem)
+片尼	ペニー		0	1	penny (monetary unit); pence
+片っ端;片っぱし	かたっぱし		0	0	one edge; one end; one side
+闇から闇に葬る;やみからやみに葬る	やみからやみにほうむる	5	0	0	to cover up; to hush up; to shroud in darkness|to have a secret abortion
+才六;采六;賽六	さいろく		0	0	person from Kansai
+談じる	だんじる	1	0	0	to talk; to discuss; to debate|to negotiate
+片棒を担ぐ;片棒をかつぐ	かたぼうをかつぐ	5	0	0	to take part in (usu. something bad); to be a party to; to have a hand in
+癇癪を起こす;かんしゃくを起こす	かんしゃくをおこす	5	0	0	to lose one's temper; to throw a tantrum
+大角豆;豇豆	ささげ;ササゲ		0	1	cowpea (Vigna unguiculata); cow pea; black-eyed pea; southern pea
+奇蹄目	きていもく		0	0	Perissodactyla (order of odd-toed ungulates, incl. horses, tapirs, etc.)
+拇指対向性;母指対向性	ぼしたいこうせい;おやゆびたいこうせい		0	0	ability to oppose the thumb; opposable thumb
+資源ごみ;資源ゴミ;資源塵	しげんごみ=資源ごみ,資源塵;しげんゴミ=資源ゴミ		0	0	recyclable garbage; recyclable waste
+蛇心仏口	じゃしんぶっこう		0	0	being cunning and spiteful, yet honey-tongued with feigned kindness
+資源確保	しげんかくほ		0	0	securement of resources
+蛇革;ヘビ革	へびがわ=蛇革;ヘビがわ=ヘビ革		0	0	snakeskin
+慇懃を通じる	いんぎんをつうじる	1	0	0	to have a surreptitious sexual relationship with; to have an illicit love affair with
+片麻痺;片まひ	かたまひ		0	0	hemiplegia (paralysis on one side of the body)
+奇しき	くしき		0	0	strange; mysterious; queer
+資金力	しきんりょく		0	0	financial muscle; economic clout
+資金不足	しきんぶそく		0	0	lack of funds
+雇用証明書	こようしょうめいしょ		0	0	certificate of employment; employment verification
+升酒;枡酒;桝酒	ますざけ		0	0	alcohol (esp. sake) served in a small wooden box; alcohol (esp. sake) sold in a small wooden box
+升売り;枡売り	ますうり		0	0	selling something by the boxful (in a wooden masu box)
+雇用制度	こようせいど		0	0	employment system
+ヤミ献金;闇献金	ヤミけんきん=ヤミ献金;やみけんきん=闇献金		0	0	illegal donation; secret contribution
+均一価格	きんいつかかく		0	0	uniform price
+資産売却益	しさんばいきゃくえき		0	0	capital gain
+資本利得	しほんりとく		0	0	capital gain
+資本損失	しほんそんしつ		0	0	capital loss
+闇夜の鉄砲	やみよのてっぽう		0	0	aimless attempt; shot in the dark; crapshot
+闇夜の礫	やみよのつぶて		0	0	aimless attempt; crapshot; shot in the dark
+資本集約	しほんしゅうやく		0	0	capital intensive
+奇祭	きさい		0	0	strange festival; odd festival
+均一料金	きんいつりょうきん		0	0	uniform fee; flat fee
+資格がない	しかくがない	i	0	0	unqualified; without qualifications
+資本収支	しほんしゅうし		0	0	capital account balance
+資源配分	しげんはいぶん		0	0	resource allocation
+均衡予算乗数	きんこうよさんじょうすう		0	0	balanced budget multiplier
+資本形成	しほんけいせい		0	0	capital formation
+資本蓄積	しほんちくせき		0	0	capital accumulation
+壇ノ浦の合戦	だんのうらのかっせん		0	0	Battle of Dan-no-ura; final battle of the Genpei War (1185)
+扇歯鯨	おうぎはくじら;おおぎはくじら;オウギハクジラ;オオギハクジラ		0	1	Stejneger's beaked whale (Mesoplodon stejnegeri)
+勇侠	ゆうきょう		0	0	chivalry; bravery
+Χ;χ	カイ;キー		0	0	chi
+片偏	かたへん		0	0	kanji "side" radical (radical 91) at left
+仇になる	あだになる	5	0	0	to backfire; to have a harmful result
+きれい好き;綺麗好き;奇麗好き	きれいずき		0	0	love of cleanliness; liking to keep things clean; tidiness (of people); neatness
+談叢;談藪	だんそう		0	0	a number of interesting stories; book containing a number of interesting stories
+蛇いちご;蛇イチゴ;蛇苺	へびいちご=蛇いちご,蛇苺;へびイチゴ=蛇イチゴ;くちなわいちご=蛇いちご,蛇苺;ヘビイチゴ		0	1	false strawberry (Duchesnea chrysantha); mock strawberry
+雇用国	こようこく		0	0	country of employment
+勇将の下に弱卒なし;勇将の下に弱卒無し	ゆうしょうのもとにじゃくそつなし		0	0	followers take after their leaders; there are no cowardly soldiers under a brave general
+勇将弱卒	ゆうしょうじゃくそつ		0	0	there are no cowardly soldiers under a superior general
+片持ち梁;片持梁	かたもちばり		0	0	cantilever
+橇行	きょうこう		0	0	traveling by sleigh
+片道航空券	かたみちこうくうけん		0	0	one-way airline ticket; one-way plane ticket
+奇関数	きかんすう		0	0	odd function
+采;賽	さい;さえ		0	0	dice; die|baton (of command)
+仇となる;徒となる	あだとなる	5	0	0	to backfire; to have a harmful result
+仇を討つ;敵を討つ	かたきをうつ;あだをうつ=仇を討つ	5	0	0	to avenge (somebody) by striking down their killer
+片開き	かたびらき		0	0	single door (as opposed to a double door)
+睇視	ていし		0	0	squinting; looking closely
+さいの目;賽の目;采の目	さいのめ		0	0	pip (spot on a die)|small cube (esp. of food); die; dice
+資金調達	しきんちょうたつ		3	0	fundraising
+蛇蜻蛉	へびとんぼ;ヘビトンボ		0	1	dobsonfly (esp. species Protohermes grandis)
+カタカナ語;片仮名語	カタカナご=カタカナ語;かたかなご=片仮名語		0	0	katakana word; word written in katakana
+資格のない	しかくのない	i	0	0	unqualified
+片利共生	へんりきょうせい		0	0	commensalism
+祇園会	ぎおんえ		0	0	Gion Festival (in Kyoto during the month of July, with high point on the 17th)
+艇	てい		0	0	boat
+癇に障る;癇にさわる	かんにさわる	5	0	0	to irritate one; to get on one's nerves
+升	しょう		0	0	shō; traditional unit of volume, approx. 1.8 litres
+資金計画	しきんけいかく		0	0	financing plan; funding plan; cash planning
+片端から	かたはしから		0	0	absolutely every little bit; everything from A to Z; systematically; thoroughly
+奇石	きせき		0	0	rare stone; special stone; strange stone
+片目	めっかち		0	1	blindness in one eye; having one eye much bigger than the other; someone blind in one eye; someone with one eye much bigger than the other
+蛇皮線	じゃびせん		0	0	sanshin; Okinawan traditional three-stringed instrument; precursor to the shamisen
+蛇の目傘	じゃのめがさ		0	0	paper umbrella (with a bull's-eye design)
+資産番号	しさんばんごう		0	0	asset register number
+勇気を出す	ゆうきをだす	5	0	0	to summon courage; to be brave
+均田制	きんでんせい		0	0	equal-field system (of ancient China)
+曇度	くもりど		0	0	opacity
+奇偶検査	きぐうけんさ		0	0	parity check
+奇偶検査ビット	きぐうけんさビット		0	0	parity bit
+奇偶性;奇遇性	きぐうせい		0	0	parity
+奇数パリティ	きすうパリティ		0	0	odd parity
+均等割り付け;均等割付	きんとうわりつけ		0	0	equal space
+資源割振り	しげんわりふり		0	0	resource allocation
+資源管理	しげんかんり		0	0	resource management
+資源共有	しげんきょうゆう		0	0	resource sharing
+資源分配	しげんぶんぱい		0	0	resource sharing
+資源文書	しげんぶんしょ		0	0	resource document
+資財所要量計画	しざいしょようりょうけいかく		0	0	MRP; Material Requirement Planning
+片側制御モード	かたがわせいぎょモード		0	0	polarized control mode
+片方向相互動作	かたほうこうそうごどうさ		0	0	one-way interaction
+片方向通信	かたほうこうつうしん		0	0	one-way communication
+片面ディスク	かためんディスク		0	0	single-sided disk
+談話分析	だんわぶんせき		0	0	discourse analysis
+資金面	しきんめん		0	0	financials; on the funding (capital) side
+資格を有する	しかくをゆうする	s	0	0	to qualify (as); to have the qualifications (for ...); to be entitled to; to have a claim (for)
+曇らせる	くもらせる	1	0	0	to cloud; to make dim or dull; to frown
+雇用期間	こようきかん		0	0	period of employment
+資金手当	しきんてあて		0	0	funding (something); financing (something); making money available
+資本利得税	しほんりとくぜい		0	0	capital gains tax; CGT
+扇動家;煽動家	せんどうか		0	0	demagogue; agitator
+遇す	ぐうす	5	0	0	to entertain; to treat
+資す	しす	5	0	0	to contribute; to play a part in; to have a hand in|to finance
+資料館	しりょうかん		0	0	museum; reference library; archive; record office
+資金難	しきんなん		0	0	shortage of capital; lack of funds; cash flow problem
+仇する;寇する	あだする;あたする	s	0	0	to harm; to injure|to oppose
+資金集め	しきんあつめ		0	0	fund-raising; fund collecting
+蛇の道は蛇	じゃのみちはへび;へびのみちはへび		0	0	the wolf knows what the ill beast thinks; it takes one to know one
+奇形腫	きけいしゅ		0	0	teratoma; teratocarcinoma; teratoid tumor
+資金運用	しきんうんよう		0	0	fund management; fund operation
+雇い止め;雇止め	やといどめ		0	0	termination of employment contract; unfair termination
+奇利	きり		0	0	unexpected benefit; sudden profit
+金蛇;蛇舅母	かなへび;カナヘビ		0	1	lacertid (any lizard of family Lacertidae, esp. the Japanese grass lizard, Takydromus tachydromoides)
+蛇の鬚	じゃのひげ;ジャノヒゲ		0	1	dwarf mondo grass (Ophiopogon japonicus)
+談義所	だんぎしょ		0	0	Buddhist seminary
+片	へん		0	0	counter for scraps, fragments, petals, etc.
+片;枚	ひら		0	0	counter for thin, flat things (petals, leaves, etc.)
+蛇責め	へびぜめ		0	0	torture in which the victim is bound and placed in a tub of snakes
+綺麗さっぱり;奇麗さっぱり	きれいさっぱり		0	1	once and for all; completely|spotlessly
+蛇の目蝶;蛇目蝶	じゃのめちょう;ジャノメチョウ		0	1	satyrid (any butterfly of subfamily Satyrinae, esp. the dryad, Minois dryas); grayling
+扇芭蕉	おうぎばしょう;オウギバショウ		0	1	traveller's tree (Ravenala madagascariensis); traveller's palm
+片眼鏡;片めがね	かためがね		0	0	monocle; lorgnon
+片;枚	びら;ビラ		0	1	bill; handbill; flier; flyer
+片月見	かたつきみ		0	0	moon-viewing on either the night of the 15th day of the 8th month of the lunisolar calendar or on the night of the 13th day of the 9th month of the lunisolar calendar, but not both nights
+資料集	しりょうしゅう		0	0	document collection
+片手湯桶	かたてゆとう		0	0	wooden scoop (used for bathing)
+談ずる	だんずる	1	0	0	to talk; to discuss; to debate|to negotiate
+片麻岩	へんまがん		0	0	gneiss
+片す	かたす	5	0	0	to move; to put elsewhere|to tidy; to put in order
+鬼乳;奇乳	きにゅう		0	0	witch's milk (milk secreted by some neonates)
+升組;斗組;枡組;升組み;枡組み;斗組み	ますぐみ		0	0	square framing (in a house, temple, screen, etc.)
+談義本	だんぎぼん		0	0	type of humorous book popular in the Edo period (from the 1750s)
+蟇目;引目	ひきめ		0	0	large, perforated, turnip-shaped arrowhead cover made of Japanese bigleaf magnolia or paulownia; harmless arrow affixed with such a cover (that whistles when shot and is used to drive off evil spirits)
+ｇｋｂｒ	ガクブル		0	0	trembling with fear
+懇意になる	こんいになる	5	0	0	to get (become) acquainted; to get to know; to get (become) intimate with; to become friendly with
+闇社会	やみしゃかい		0	0	underground world; underground society
+奇蹄類	きているい		0	0	perissodactyls; odd-toed ungulates
+奇兵隊	きへいたい		0	0	kiheitai (irregular militia during the Bakumatsu period)
+蛇行運転	だこううんてん		0	0	erratic driving; driving in a zigzag
+片輪走行	かたりんそうこう		0	0	driving on two wheels; ski (driving stunt); skiing
+資源超過利潤税	しげんちょうかりじゅんぜい		0	0	Resources Super Profits Tax; RSPT
+資金供給	しきんきょうきゅう		0	0	financing; funds provision; funds supply; supply of investable funds
+資金循環	しきんじゅんかん		0	0	funds flow; transfer of funds
+奇功	きこう		0	0	outstanding achievement; signal achievement
+采配を振るう	さいはいをふるう	5	0	0	to wield a baton; to swing a baton|to lead; to direct; to command
+片側町	かたがわまち		0	0	street with houses lined up only on one side
+闇鍋	やみなべ		0	0	stew prepared from ingredients contributed by members of a party, and eaten in the dark for fun
+闇汁	やみじる		0	0	stew prepared from ingredients contributed by members of a party, and eaten in the dark for fun
+佇み	たたずみ		0	0	standing still
+談林派;檀林派	だんりんは		0	0	Danrin school (of haikai poetry)
+談林風;檀林風	だんりんふう		0	0	playful style of haikai poetry popularized in the mid-seventeenth century
+檀林;談林	だんりん		0	0	Buddhist center for study and meditation; monastery; temple|Danrin style of haikai poetry (playful and oriented to the common person); Danrin school (of haikai poetry)
+片岩	へんがん		0	0	schist
+片息;肩息	かたいき		0	0	difficult breathing; heavy breathing; gasping
+暗穴;闇穴	あんけつ		0	0	dark hole|idiot; fool|historical road
+片袖	かたそで		0	0	one sleeve
+升割	ますわり;マスワリ		0	1	break and run out in billiards (9 ball, 8 ball, etc.)
+奇絶	きぜつ		0	0	very rare; exquisite
+Ｇ;ｇ	ジー		0	0	G; g|gram|(acceleration due to) gravity|giga-|gravitational constant
+片理	へんり		0	0	schistosity
+片寄せる	かたよせる	1	0	0	to push to one side; to put aside
+槇皮;槙肌;填絮	まいはだ;まきはだ=槙肌		0	0	caulking; calking; oakum
+資金保険	しきんほけん		0	0	capital insurance
+鬼胎;奇胎	きたい		0	0	anxiety; concern; (secret) fear|(hydatidiform) mole
+雇用状況	こようじょうきょう		0	0	employment scene; employment situation; job market; job situation
+蛇銀宝	へびぎんぽ;ヘビギンポ		0	1	Enneapterygius etheostomus (species of threefin blenny)
+資格取得	しかくしゅとく		0	0	acquisition of a qualification
+資本勘定	しほんかんじょう		0	0	capital account
+資本コスト	しほんコスト		0	0	capital cost
+編章;篇章	へんしょう		0	0	volumes and chapters|composition; writing
+雇用対策	こようたいさく		0	0	measures to stimulate employment; employment measures
+片膝を突く;片膝をつく	かたひざをつく	5	0	0	to kneel down on one knee; to genuflect
+片膝を立てる	かたひざをたてる	1	0	0	to sit on the floor with one knee raised; to raise one knee; to sit with one knee up
+資金需要	しきんじゅよう		0	0	capital requirements; demand for funds; credit needs
+雇用統計	こようとうけい		0	0	employment data; employment statistics; jobs data
+資本家階級	しほんかかいきゅう		0	0	capitalist class
+闇将軍	やみしょうぐん		0	0	power behind the throne; éminence grise; kingmaker; wire-puller
+奇御魂	くしみたま		0	0	spirit who possesses a wondrous power
+則	そく		0	0	counter for rules
+片歌	かたうた		0	0	ancient Japanese poetry form with three verses in a 5-7-7 moraic pattern
+資産買い入れ;資産買入	しさんかいいれ		0	0	asset purchase
+資産買い取り;資産買取	しさんかいとり		0	0	asset acquisition
+談話会	だんわかい		0	0	colloquium; symposium; gathering for discussion
+蛇酒	へびざけ		0	0	snake shōchū
+片時も;かた時も;片ときも	かたときも		0	0	(not) even for a moment
+疳の虫;かんの虫;癇の虫	かんのむし		0	0	convulsions (in a child); nervousness; short-temperedness|bug thought to cause children's diseases
+資源開発	しげんかいはつ		0	0	resource development; resource exploitation (usu. natural resources)
+闇サイト	やみサイト		0	0	illegal website (i.e. websites featuring child pornography, selling drugs, etc.); website encouraging illegal activities; suicide-encouraging website
+拇趾;母趾	ぼし		0	0	big toe; great toe; hallex
+蛇の生殺し	へびのなまごろし		0	0	state of uncertainty; limbo; leaving unfinished with the intention of inflicting suffering; dragging out tortuously
+蛇皮	じゃび;じゃひ		0	0	snake skin|sanshin
+談	だん		0	0	talk; story; conversation
+片つけ	かたつけ		0	0	tidying up; finishing
+懇到	こんとう		0	0	cordiality; attentiveness; politeness
+奇木	きぼく		0	0	unusual tree; strange tree; mysterious tree
+片結び	かたむすび		0	0	half-hitch; half knot; slipknot
+資本主勘定	しほんぬしかんじょう		0	0	capital personal account; investor account; investor's account; stockholders equity
+資本主	しほんぬし;しほんしゅ		0	0	investor; stockholder
+闇の女	やみのおんな		0	0	street prostitute
+片眉	かたまゆ		0	0	one eyebrow
+仇を取る	かたきをとる	5	0	0	to take revenge
+片翼	かたよく;かたつばさ;へんよく		0	0	one wing; single wing
+闇医者	やみいしゃ		0	0	back-alley doctor
+仇をなす;仇を成す	あだをなす	5	0	0	to do (someone) a wrong; to do (someone) an ill turn; to take revenge|to resent; to bear a grudge
+仇なす;仇成す	あだなす	5	0	0	to do (someone) a wrong; to do (someone) an ill turn; to take revenge|to resent; to bear a grudge
+蛇食鷲	へびくいわし;ヘビクイワシ		0	1	secretarybird (Sagittarius serpentarius); secretary bird
+談話表示理論	だんわひょうじりろん		0	0	discourse representation theory; DRT
+片帆	かたほ		0	0	close-haul; reach; reefed sail
+資本集約的産業	しほんしゅうやくてきさんぎょう		0	0	capital-intensive industry
+蛇穴に入る	へびあなにいる		0	0	snake hibernation
+艇体	ていたい		0	0	boat hull; hull
+蛇に噛まれて朽ち縄に怖じる;蛇に咬まれて朽ち縄に怖じる;蛇に噛まれて朽縄に怖じる;蛇に噛まれて朽縄におじる;蛇にかまれて朽縄におじる	へびにかまれてくちなわにおじる		0	0	once bitten twice shy; to become over cautious from a bad experience; to be bitten by a snake and thus fear a rotten rope (which resembles a snake)
+采振木	ざいふりぼく;ザイフリボク		0	1	Asian serviceberry (Amelanchier asiatica); shadberry; juneberry; shadbush
+片務	へんむ		0	0	unilaterality (e.g. of a contract); one-sidedness (e.g. of a treaty)
+奇橋	ききょう		0	0	unusual bridge
+蛇頭	じゃとう		0	0	snakeheads; Chinese criminal gangs, esp. for smuggling Chinese immigrants
+扇貝	おうぎがい;オウギガイ		0	1	scallop|giant clam
+ヘビ柄;蛇柄	ヘビがら=ヘビ柄;へびがら=蛇柄		0	0	snakeskin pattern
+凶人;兇人	きょうじん		0	0	scoundrel; ruffian; villain
+勇兵	ゆうへい		0	0	brave soldier; brave warrior
+ｇｇｒｋｓ	ググれかす		0	0	google it, scum; just fucking google it; JFGI
+暗者;闇者	くらもの		0	0	prostitute|imposter; fraudster; trickster
+片言英語	かたことえいご		0	0	halting English; broken English
+雇用可能人口	こようかのうじんこう		0	0	workforce; work force; labor force; labour force
+均てん;均霑;均沾	きんてん		0	0	dividing (profits, etc.) equally; gaining equally
+きれい目;奇麗め;奇麗目	きれいめ;キレイメ		0	1	neater (clothing, appearance, etc.); sharper; more businesslike; more formal
+資本参加	しほんさんか		0	0	capital participation; equity participation
+均田法	きんでんほう		0	0	law of equal division of rice fields (of ancient China)
+資源の有効な利用の促進に関する法律	しげんのゆうこうなりようのそくしんにかんするほうりつ		0	0	Law for the Promotion of Utilization of Recycled Resources
+資産公開法	しさんこうかいほう		0	0	1992 Property Disclosure Act; law requiring members of parliament to disclose their assets
+均質化	きんしつか		0	0	homogenization (e.g. milk)
+片山貝	かたやまがい;カタヤマガイ		0	1	Oncomelania hupensis nosophora (species of tropical freshwater snail)
+采配蘭	さいはいらん;サイハイラン		0	1	Cremastra appendiculata (species of orchid)
+奇想天外より来る	きそうてんがいよりきたる	5	0	0	to think of something bizarre; to suddenly have a whacky idea
+奇想天外より落つ	きそうてんがいよりおつ		0	0	to think of something bizarre; to suddenly have a whacky idea
+資産凍結	しさんとうけつ		0	0	assets freeze; asset freezing
+奇禍	きか		0	0	unforeseen misfortune
+蛇スープ	えびスープ		0	0	snake soup
+奇異性尿失禁	きいせいにょうしっきん		0	0	paradoxical incontinence
+蛇瓜	へびうり;ヘビウリ		0	1	snake gourd (Trichosanthes cucumerina)
+片泊まり	かたどまり		0	0	one-night stay (with just breakfast or dinner)
+片旅籠	かたはたご		0	0	one-night stay (with just breakfast or dinner)
+闇物資	やみぶっし		0	0	black-market goods
+暗夜;闇夜	あんや		1	0	dark night
+真柏;槇柏	しんぱく;シンパク		0	0	Chinese juniper (Juniperus chinensis)
+資源の呪い	しげんののろい		0	0	resource curse; paradox of plenty
+片切スイッチ	かたぎりスイッチ		0	0	simple on-off switch; one-way switch (UK); two-way switch (US)
+雇用流動化	こようりゅうどうか		0	0	employment mobility; fluidity of employment
+蛇床子	じゃしょうし;ジャショウシ		0	0	Cnidium monnieri fruit
+奇襲をかける;奇襲を掛ける	きしゅうをかける	1	0	0	to launch a surprise attack
+奇襲作戦	きしゅうさくせん		0	0	surprise tactics
+片肘;片肱	かたひじ		0	0	one elbow
+闇ブローカー	やみブローカー		0	0	black-market broker
+闇聴	やみテン		0	0	being in tenpai but not calling riichi
+資本資産	しほんしさん		0	0	capital assets
+資本資産評価モデル	しほんしさんひょうかモデル		0	0	capital asset pricing model; CAPM
+雇用形態	こようけいたい		0	0	employment system; employment pattern
+仇を恩で報いる	あだをおんでむくいる	1	0	0	to repay meanness with kindness
+資料請求	しりょうせいきゅう		0	0	request for (written) information; document request
+資産運用	しさんうんよう		0	0	asset management
+幇間	ほうかん;たいこもち		0	0	professional jester; professional entertainer; comedian; buffoon
+雇われ	やとわれ		0	0	person working for someone else (followed by job title); hired
+勇気を持つ;勇気をもつ	ゆうきをもつ	5	0	0	to have (the) courage (to); to be courageous
+片岸	かたぎし;かたきし		0	0	one bank (of a river)
+奇跡の一枚	きせきのいちまい		0	0	photo in which its subject looks much more attractive than their usual self
+資産税	しさんぜい		0	0	property tax; estate tax
+奇獣	きじゅう		0	0	unusual beast; strange beast
+闇営業	やみえいぎょう		0	0	shady dealings; illicit business; underground business
+勇気ある;勇気有る	ゆうきある		0	0	courageous; brave; bold; valiant
+片棒担ぎ	かたぼうかつぎ		0	0	taking part (in a crime); participation|partner (in crime); accomplice
+暗々のうちに;闇々のうちに;暗暗のうちに;闇闇のうちに	あんあんのうちに		0	0	secretly; covertly; tacitly
+勇姿	ゆうし		0	0	brave figure; valiant figure; heroic figure; gallant figure
+資	し		0	0	funds; capital|material; basis|character; qualities; disposition
+緇衣	しえ;しい		0	0	priest's black robe|priest
+幇助罪	ほうじょざい		0	0	(crime of) aiding and abetting
+資本自由化	しほんじゆうか		0	0	liberalization of capital transactions
+闇に鉄砲	やみにてっぽう		0	0	doing something without having decided what one's goal for it is; a rifle in the dark
+片働き	かたばたらき		0	0	only one spouse working; living on a single income
+闇ルート	やみルート		0	0	black-market channels; illegal channels
+雇用調整助成金	こようちょうせいじょせいきん		0	0	employment adjustment subsidy; subsidy for employment adjustment; subsidy to help defray layoff costs
+蛇腹糸	じゃばらいと		0	0	tightly twisted thread
+蛇腹縫い	じゃばらぬい		0	0	pleated stitch
+蛇腹伏せ	じゃばらぶせ		0	0	pleated stitch
+扇腹	おうぎばら		0	0	fan seppuku; death penalty for samurai in which the condemned performs a symbolic disembowelment with a fan before being decapitated
+扇子腹	せんすばら		0	0	fan seppuku; death penalty for samurai in which the condemned performs a symbolic disembowelment with a fan before being decapitated
+奇説	きせつ		0	0	bizarre theory; strange theory; wild theory
+雇調金	こちょうきん		0	0	employment adjustment subsidy; subsidy for employment adjustment; subsidy to help defray layoff costs
+片足立ち	かたあしだち		0	0	standing on one leg; single leg stance
+龍踊り;蛇踊り	じゃおどり		0	0	dragon dance (e.g. in the Nagasaki Kunchi festival)

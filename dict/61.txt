@@ -1,0 +1,489 @@
+落っこちる	おっこちる	1	0	0	to fall down; to drop
+悉く;尽く	ことごとく		5	1	altogether; entirely
+𩸽	ほっけ;ホッケ		0	1	arabesque greenling (Pleurogrammus azonus); Okhotsk Atka mackerel
+咽喉	いんこう		0	0	throat
+咽頭	いんとう		0	0	pharynx
+羽;羽根	はね;は=羽		6	0	feather; plume; down|wing|blade (of a fan, propeller, etc.)|shuttlecock (in badminton)|shuttlecock (in hanetsuki)
+羽子	はご		0	0	shuttlecock (in hanetsuki)
+羽ばたく;羽撃く;羽搏く	はばたく	5	1	0	to flap (wings)|to spread one's wings; to go out into the world
+羽衣	はごろも;うい		1	0	angel's raiment; robe of feathers|wings of birds or insects; plumage of birds|type of bug
+羽音	はおと		0	0	sound of flapping wings (of a bird)|buzz; hum (of an insect)
+羽化	うか		1	0	emergence (of insects); eclosion; growing wings
+羽蟻	はあり;はねあり		0	0	winged ant; flying ant
+羽交い締め;羽交締め;羽交い絞め;羽交絞め	はがいじめ		0	0	pinioning; binding arms behind the back
+羽子板	はごいた		1	0	battledore (early form of badminton racket)
+羽織	はおり		6	0	haori (Japanese formal coat)
+羽織る	はおる	5	0	0	to put on (coat, gown, etc.)
+羽振り;羽振	はぶり		1	0	influence; power
+羽太	はた		0	0	sea basses; groupers
+羽毛	うもう		4	0	feathers; plumage; down
+羽目;破目	はめ		4	0	panel; wainscoting; wainscotting|plight; fix; bind; awkward situation
+羽目板;はめ板	はめいた		0	0	wainscoting; wainscotting; wood paneling
+羽翼	うよく		0	0	wings and feathers|assistance; aid; help; someone's right hand
+縁側;椽側	えんがわ		6	0	veranda; porch; balcony; open corridor|bone at the base of a fin; meat at the base of a fin (esp. of a flatfish)
+伽	とぎ		0	0	nursing; nurse; attending; attendant
+伽芝居	とぎしばい		0	0	fairy play; pantomime
+伽草子	とぎぞうし		0	0	fairy-tale book
+伽羅	きゃら		0	0	aloes wood (Taxus cuspidata var. nana)|aloes-wood perfume; aloes-wood incense
+伽藍	がらん		1	0	temple (esp. large one); monastery|temple building
+伽藍鳥	がらんちょう		0	0	pelican
+伽話	とぎばなし		0	0	fairy-tale; nursery-tale
+芽	め		7	0	sprout; shoot; bud|germinal disk (in an egg)
+芽ぐむ;萌む	めぐむ	5	0	0	to bud; to sprout
+芽生え	めばえ		1	0	bud; sprout
+芽生える;芽ばえる	めばえる	1	1	0	to bud; to sprout
+芽胞	がほう		0	0	spore
+岳;嶽	たけ;だけ		4	0	peak|mountain
+陥る;落ち入る	おちいる	5	6	0	to fall into (e.g. a hole)|to fall into (chaos, depression, dilemma, illness, etc.)|to fall into (a trap, etc.)|to fall; to surrender; to capitulate
+陥れる;落とし入れる;落し入れる;おとし入れる	おとしいれる	1	0	0	to trap (into a difficult situation); to put (in a fix); to throw (e.g. into turmoil); to trick (into doing)|to capture (a castle, fortress, etc.); to take; to reduce|to drop (something) into
+記章;徽章	きしょう		1	0	medal; badge; insignia
+朽ちる	くちる	1	0	0	to rot; to decay|to die in obscurity|to be forgotten with time
+朽ち果てる;朽果てる	くちはてる	1	0	0	to rot away; to crumble to dust; to decay completely; to fall to ruins|to die in obscurity
+欽定	きんてい		0	0	authorized (by imperial or royal order); authorised; appointed; enacted
+欽慕	きんぼ		0	0	adoration; reverence; admiration
+禽舎	きんしゃ		0	0	poultry shed
+禽獣	きんじゅう		0	0	birds and animals
+禽鳥	きんちょう		0	0	birds
+稽古	けいこ		6	0	practice; practising; training; study
+考える;勘える;稽える	かんがえる	1	7	0	to think (about, of); to think over; to ponder; to contemplate|to consider; to bear in mind; to allow for; to take into consideration|to think (that); to believe; to hold (a view); to judge|to intend (to do); to think of (doing); to plan|to predict; to anticipate; to expect; to imagine
+栽培	さいばい		7	0	cultivation
+栽培種	さいばいしゅ		0	0	agricultural species
+栽培所	さいばいじょ		0	0	plantation
+施し	ほどこし		1	0	charity; almsgiving
+施し物	ほどこしもの		0	0	alms
+施す	ほどこす	5	6	0	to give (time, money, goods); to donate|to do; to perform; to conduct|to apply (processing, makeup, etc.); to add (e.g. ornamentation, annotation)|to sow; to seed; to scatter (e.g. fertilizer); to sprinkle
+施策	しさく		5	0	policy; measure
+施錠	せじょう		1	0	locking
+施政	しせい		4	0	government; administration; statesmanship
+施設	しせつ		7	0	institution; establishment; facility|home (for elderly, orphans, etc.)
+施肥	せひ		0	0	manuring; fertilization; fertilisation
+施療	せりょう		0	0	free medical treatment; gratuitous treatment
+璽	じ		0	0	emperor's seal
+璽書	じしょ		0	0	document with the emperor's seal
+尽かす	つかす	5	0	0	to use completely; to use up; to exhaust|to exhaust somebody's civility; to give up (on someone)
+尽きる;竭きる	つきる	1	6	0	to be used up; to be run out; to be exhausted; to be consumed
+尽き果てる;尽きはてる	つきはてる	1	0	0	to be exhausted
+尽くす;尽す;盡す	つくす	5	6	0	to exhaust; to run out|to devote; to serve (a person); to befriend|to do to exhaustion
+尽力	じんりょく		1	0	efforts; exertion; endeavour; assistance
+垂木;たる木;椽;榱;架	たるき;はえき=榱		0	0	rafter
+凄惨;悽惨	せいさん		0	0	ghastly; gruesome; appalling; lurid
+晴らす;霽らす	はらす	5	1	0	to dispel; to clear away; to refresh (oneself)|to accomplish a goal
+晴れ;晴;霽れ	はれ		6	0	clear weather; fine weather|formal; ceremonial; public|cleared of suspicion
+晴れる;霽れる	はれる	1	6	0	to clear up; to clear away; to be sunny; to stop raining|to refresh (e.g. spirits)|to be cleared (e.g. of a suspicion)|to be dispelled; to be banished
+晴れ間;晴間;霽れ間	はれま		1	0	break (in the weather, esp. rain or snow); interval of clear weather|patch of blue sky
+爽やか	さわやか		5	1	fresh; refreshing; invigorating|clear (e.g. voice); fluent; eloquent
+爽快	そうかい		4	0	refreshing; exhilarating; invigorating; bracing
+総覧;綜覧;總覽	そうらん		1	0	guide; general survey; conspectus; comprehensive bibliography
+総領;惣領;總領	そうりょう		0	0	eldest child; oldest child; first-born child|child who carries on the family name
+耽る;耽ける	ふける	5	5	1	to indulge in; to give oneself up to; to be obsessed by|to be engrossed in; to be lost in; to be absorbed in
+耽美的	たんびてき		0	0	aesthetic; esthetic
+抽出;捕出	ちゅうしゅつ		4	0	extraction; abstraction|selection (from a group); sampling
+抽象	ちゅうしょう		4	0	abstract
+抽象的	ちゅうしょうてき		6	0	abstract
+抽象美術	ちゅうしょうびじゅつ		0	0	abstract art
+抽選;抽籤;抽せん	ちゅうせん		7	0	lottery; raffle; drawing (of lots)
+抽籤券;抽せん券;抽選券	ちゅうせんけん		0	0	lottery ticket
+鳥;鶏;禽	とり;トリ		7	0	bird|bird meat (esp. chicken meat); fowl; poultry
+廃れる;頽れる	すたれる	1	0	0	to go out of use; to become obsolete; to die out; to go out of fashion
+萩;芽子	はぎ;ハギ		4	1	bush clover; Japanese clover (any flowering plant of genus Lespedeza)|dark red exterior with blue interior (color combination worn in autumn)|Hagi (city in Yamaguchi)
+抜きん出る;抜きんでる;抽んでる;擢んでる	ぬきんでる	1	0	0	to surpass; to outdo; to excel; to stand out|to tower above (the surrounding landscape)
+挽く;碾く	ひく	5	0	0	to saw|to grind (e.g. coffee beans); to mill
+挽歌	ばんか		1	0	elegy; funeral song
+挽回	ばんかい		0	0	recovery; restoration
+覆い;被い;蔽い;掩い	おおい		1	0	cover; mantle; shroud; hood
+柄;𣠽	つか		0	0	hilt (of a sword); haft (of a dagger); handle; handgrip
+帽子	ぼうし		7	0	hat; cap
+帽章	ぼうしょう		0	0	cap badge
+落ち;落	おち;オチ		5	0	slip; omission|outcome; final result; the end|punch line (of a joke)
+落ちぶれる;零落れる;落魄れる	おちぶれる	1	1	0	to be ruined (reduced to poverty); to fall low; to go under; to come to ruin
+落ちる;堕ちる;墜ちる;落る	おちる	1	7	0	to fall down; to drop; to fall (e.g. rain); to sink (e.g. sun or moon)|to be omitted; to be missing|to decrease; to sink|to fail (e.g. exam or class); to lose (contest, election, etc.)|to crash; to degenerate; to degrade; to fall behind
+落ち合う;落合う	おちあう	5	5	0	to meet; to meet up; to rendezvous; to get together|to join (of roads, rivers, etc.); to flow together
+落ち込む;落込む;落ちこむ	おちこむ	5	7	0	to feel down; to feel sad; to be depressed; to be in low spirits|to be in a slump (business, economy, etc.); to be in an unfavourable condition|to fall into (e.g. a hole)
+落ち着いた;落ちついた	おちついた		5	0	calm; composed; cool|settled; fixed; established|unobtrusive; quiet; subdued; low-key (color)
+落ち着き;落着き;落ち付き;落付き	おちつき		6	0	calmness; composure; presence of mind|stability; steadiness
+落ち着き払う	おちつきはらう	5	1	0	to stay calm; to keep cool
+落ち度;落度;越度	おちど		4	0	mistake; error; fault; slip
+落ち穂拾い;落穂拾い	おちぼひろい		0	0	gleaning (i.e. picking up crop left after harvesting)
+落とし穴;落し穴;陥し穴;陥とし穴;陥穴	おとしあな		4	0	pitfall; trap; pit
+落下	らっか		6	0	fall; drop; descent; coming down
+落下傘	らっかさん		1	0	parachute
+落花枝に帰らず破鏡再び照らさず	らっかえだにかえらずはきょうふたたびてらさず		0	0	fallen blossom doesn't return to the branch, a broken mirror can not be made to shine; what's done is done; there's no use crying over spilled milk
+落花狼藉	らっかろうぜき		0	0	running amok (amuck); committing violence on; in utter disorder
+落款	らっかん		0	0	sign and seal; signature
+落伍;落後	らくご		0	0	straggling; falling behind; being left behind; dropping out|falling behind the ranks; falling out of line
+落伍者;落後者	らくごしゃ		0	0	dropout; straggler; outcast; failure
+落語	らくご		7	0	rakugo; traditional Japanese comic storytelling; comic story (told by a professional storyteller)
+落語家	らくごか		4	0	rakugo story teller; comic story teller
+落差	らくさ		5	0	difference in elevation (between two points in a body of water); head; drop (e.g. of a waterfall); fall distance|difference; gap
+落札	らくさつ		7	0	successful bid; winning a tender
+落首	らくしゅ		0	0	lampoon; satirical poem
+落書き;楽書き;落書;楽書	らくがき		4	0	scrawl; scribble; graffiti; doodle
+落成	らくせい		1	0	completion (of a building)
+落成式	らくせいしき		1	0	ceremony to celebrate the completion of a building; inauguration ceremony
+落石	らくせき		1	0	falling rocks; fallen rocks
+落第	らくだい		6	0	failure (in an examination); failing to advance (to the next year)|falling short of the standard; not making the grade
+落胆	らくたん		4	0	discouragement; despondency; dejection; disappointment
+落地	らくち		0	0	falling to the ground
+落丁	らくちょう		0	0	missing page
+落盤;落磐	らくばん		1	0	cave-in
+落雷	らくらい		1	0	lightning strike; thunderbolt; bolt of lightning|to strike (lightning); to be struck by lightning
+落雷にあう	らくらいにあう	5	0	0	to be struck by lightning
+噎せる;咽せる	むせる	1	0	1	to choke; to be choked by; to be stifled by
+むせ返る;噎せ返る;咽せ返る	むせかえる	5	0	0	to choke; to be choked (by)|to sob convulsively
+沽券;估券	こけん		0	0	dignity; credit; public estimation; face
+瞽者	こしゃ		0	0	blind person
+瞽女	ごぜ		1	0	blind female beggar who sings or plays shamisen
+螽斯;蟋蟀	きりぎりす;キリギリス		0	1	Japanese katydid (Gampsocleis buergeri)|katydid; bush-cricket (Tettigoniidae); long-horned grasshopper
+施行	しこう;せぎょう;せこう;しぎょう		7	0	execution; enforcing; carrying out|giving alms; giving food to the poor or monks
+盲;瞽	めくら;めしい=盲		1	0	blindness; blind person|illiteracy; illiterate person|ignorance; ignoramus
+落ち葉;落葉	おちば;らくよう=落葉		6	0	fallen leaves; leaf litter; falling leaves|leaf fall; dropping leaves; defoliation|deciduous
+あだ名;渾名;綽名;諢名;仇名	あだな;こんめい=渾名,諢名		5	0	nickname
+覆う;被う;掩う;蔽う;蓋う	おおう	5	7	0	to cover; to hide; to conceal; to wrap
+落ち着く;落ちつく;落着く;落ち付く;落付く	おちつく	5	6	0	to calm down; to compose oneself; to regain presence of mind|to calm down; to settle down; to die down; to become stable|to settle down (in a location, job, etc.); to settle in|to be settled; to be fixed; to have been reached|to harmonize with; to harmonise with; to match; to suit
+落ち延びる;落ちのびる;落延びる	おちのびる	1	0	0	to run away; to escape safely
+落とし物;落し物	おとしもの		6	0	lost property; something dropped and left behind
+落とす;落す	おとす	5	6	0	to drop; to lose; to let fall; to shed (light)|to clean off (dirt, makeup, paint, etc.); to remove (e.g. stains or facial hair); to lose; to spend money at a certain place|to lose (a match); to reject (an applicant); to fail (a course); to defeat (in an election)|to lower (e.g. shoulders or voice); to lessen (e.g. production or body weight); to worsen (quality); to reduce (e.g. rank or popularity)|to fall into (e.g. a dilemma or sin); to make one's own; to have one's bid accepted; to force surrender
+朽ち葉;朽葉	くちば		0	0	decayed leaves|russet; tawny; yellow-brown
+爽々;爽爽	さわさわ		0	1	rustling|refreshing|clearly
+爽凉;爽涼	そうりょう		0	0	cool and refreshing
+退廃;頽廃;頽廢	たいはい		6	0	degeneration; decadence; deterioration; laxness
+喉;咽;吭	のど;のんど;のみと;のみど;ノド		6	1	throat|singing voice
+羽根つき;羽根突き;羽子つき;羽子突き;羽根付き	はねつき		0	0	hanetsuki (Japanese badminton); battledore and shuttlecock
+引き出し;引出し;抽き出し;抽出し;抽斗;抽匣	ひきだし		7	0	drawer|withdrawal (of money from an account)|variety of knowledge and experience useful for handling things impromptu
+冽々;冽冽	れつれつ		0	0	extremely cold
+羽	わ;ば;ぱ		6	0	counter for birds, rabbits, etc.
+目出度い;芽出度い;愛でたい	めでたい	i	5	1	happy; auspicious; propitious; joyous|naive
+落ちこぼれ;落ち零れ	おちこぼれ		6	0	fallen scraps; scatterings|leftovers; remainder; pickings; odds and ends|student who cannot keep up in school; dropout (from school, society, a movement, etc.)
+ひき肉;挽肉;挽き肉	ひきにく		5	0	minced meat; ground meat
+朽廃	きゅうはい		0	0	decay; dilapidation (ruin)
+落球	らっきゅう		1	0	failing to catch a ball; dropping a ball; flubbing a catch
+落馬	らくば		1	0	falling from a horse
+落着	らくちゃく		1	0	being settled; coming to a conclusion
+落魄	らくはく		0	0	being reduced to poverty; living in poverty; coming down in the world; straitened (reduced) circumstances
+落涙	らくるい		0	0	shedding tears
+施工	せこう;しこう		4	0	construction; constructing; carrying out; work
+羽布団;羽蒲団;羽根蒲団	はねぶとん		0	0	down (feather) quilt
+咽び泣く;むせび泣く	むせびなく	5	0	0	to sob; to be choked with tears
+樽	たる		4	0	cask; barrel
+落ち着ける;落ちつける;落着ける;落ち付ける;落付ける	おちつける	1	0	0	to quiet; to calm down; to compose oneself; to settle down
+尽日	じんじつ		0	0	all day long|last day of the month; last day of the year; New Year's Eve
+芽吹く;芽ぶく	めぶく	5	1	0	to bud
+落髪	らくはつ		0	0	cutting one's hair before entering a monastery; tonsure
+落日	らくじつ		1	0	setting sun
+落城	らくじょう		0	0	surrender (fall) of a castle
+落命	らくめい		0	0	losing one's life; death
+落選	らくせん		4	0	election loss; rejection
+落飾	らくしょく		0	0	cutting one's hair before entering a monastery; tonsure
+施主	せしゅ		1	0	donor; benefactor; almsgiver|chief mourner|client (of a builder, etc.)
+施薬	せやく		0	0	(dispensation of) free medicine
+施術	しじゅつ;せじゅつ		0	0	medical treatment (esp. surgical)
+落人	おちうど;おちゅうど		0	0	defeated soldier fleeing the enemy
+唐松;落葉松	からまつ;らくようしょう=落葉松;カラマツ		0	1	(Japanese) larch (Larix leptolepis, Larix kaempferi)
+羽箒	はぼうき;はねぼうき		0	0	feather duster
+退勢;頽勢	たいせい		0	0	decline; one's declining fortunes; decay
+抽象芸術	ちゅうしょうげいじゅつ		0	0	abstract art
+抽象画	ちゅうしょうが		0	0	abstract painting
+抽象論	ちゅうしょうろん		1	0	an abstract argument
+疽腫	そしょう		0	0	swelling; boil
+樽柿	たるがき		0	0	persimmons mellowed in a sake cask
+樽俎	そんそ		0	0	(eating or drinking) party
+尽未来	じんみらい		0	0	eternally; forever
+尽忠	じんちゅう		0	0	loyalty
+尽瘁	じんすい		0	0	giving one's all to
+霽月	せいげつ		0	0	moon shining in a rain-cleansed sky
+凄絶;悽絶	せいぜつ		0	0	extremely gruesome; lurid; violent; bloody
+稽古台	けいこだい		0	0	training partner|training hall (esp. one made of wooden planks and used for dancing practice)
+稽古事;稽古ごと;けいこ事	けいこごと		0	0	accomplishments; taking lessons (in dance, music, tea ceremony, flower arranging, etc.)
+稽古着	けいこぎ		0	0	training clothes (judo, kendo, etc.); practice suit
+稽首	けいしゅ		0	0	bowing to the floor
+朽ち木;朽木	くちき		0	0	decayed tree; rotted tree; decayed wood; rotten wood|obscure, meaningless life (metaphor)
+朽ち葉色;朽葉色	くちばいろ		0	0	russet; tawny; yellow-brown
+朽壊	きゅうかい		0	0	rotting and crumbling
+施米	せまい		0	0	rice given in charity; donating rice
+施物	せもつ		0	0	alms
+施政方針	しせいほうしん		0	0	administrative policy
+施餓鬼	せがき		0	0	service for the benefit of suffering spirits
+耽美	たんび		0	0	aestheticism; pursuit of beauty; obsession with beautiful things
+耽美主義	たんびしゅぎ		0	0	aestheticism
+耽美派	たんびは		0	0	aesthetic school
+耽溺;酖溺	たんでき		0	0	indulgence (e.g. in alcohol, women, etc.)|debauchery; dissipation
+耽読	たんどく		0	0	absorption in reading
+落とし子;落し子	おとしご		0	0	nobleman's illegitimate child|product (of e.g. war); offspring; aftermath
+落下傘部隊	らっかさんぶたい		0	0	paratroops
+落ち口;落口	おちぐち		0	0	crest (of a waterfall)|mouth (of a sewer, etc.); outfall|spout (e.g. of a watering can)
+落し文	おとしぶみ		0	0	letter dropped in the road; Japanese insect
+落手	らくしゅ		0	0	receive
+落札値	らくさつね		0	0	contract price
+落ち目	おちめ		1	0	on the wane (e.g. popularity of something); decline of one's fortunes
+落体	らくたい		0	0	falling body
+落し卵;落とし卵	おとしたまご		0	0	poached egg
+落花	らっか		0	0	falling petals
+落花生	らっかせい;ラッカセイ		1	0	peanut (Arachis hypogaea); groundnut
+落ち武者;落武者	おちむしゃ		0	0	fleeing soldier; warrior fleeing the battlefield; deserter
+落とし前;落し前	おとしまえ		0	0	settlement for a dispute (esp. one caused by an affront or blunder); money paid to settle a dispute
+落胤	らくいん		0	0	nobleman's illegitimate child
+落し胤	おとしだね		0	0	nobleman's illegitimate child
+落莫	らくばく		0	0	desolate; dreary; lonesome
+落とし紙;落し紙	おとしがみ		0	0	toilet paper
+落第生	らくだいせい		0	0	failed student; student required to repeat a year
+落第点	らくだいてん		0	0	failing mark; failing grade
+落ち魚;落魚	おちうお		0	0	fish going downstream (to spawn)|dead fish|fish that moves into deeper waters (to avoid the cold)
+落雁	らくがん		0	0	rakugan; dry confection of starch (e.g. rice, soy or barley flour) and sugar, mixed and pressed into a pattern|geese alighting
+落ち落ち	おちおち;オチオチ		0	1	quietly; calmly; comfortably; peacefully
+落ち葉色	おちばいろ		0	0	russet
+落葉樹	らくようじゅ		1	0	deciduous tree
+落掌	らくしょう		0	0	receive
+落陽	らくよう		0	0	setting sun
+落としぶた;落とし蓋;落し蓋	おとしぶた		0	0	lid resting directly on food; wooden drop-lid for simmering
+落潮	らくちょう		0	0	low tide; decline
+落穂;落ち穂	おちぼ		0	0	fallen ears (of grain); gleanings
+落ち鮎;落鮎	おちあゆ		0	0	sweetfish going downstream to spawn (in autumn)
+落籍	らくせき		0	0	lack of registration (in the census register)|buying a geisha or prostitute her contractual freedom
+帽子屋	ぼうしや		0	0	hat shop; hat store; hatter; hatmaker
+帽子掛け;帽子かけ;帽子掛	ぼうしかけ		0	0	hat rack; hat stand; hat peg
+羽二重	はぶたえ		0	0	habutai; habutae; fine Japanese silk
+羽交い	はがい		0	0	wings; pinion
+羽団扇	はうちわ		0	0	Japanese fan made of feathers
+羽虫	はむし		0	0	biting louse (any louse of order Mallophaga)|small winged insect (esp. a flying ant or termite)
+羽風	はかぜ		0	0	breeze caused by wings flapping
+羽根車	はねぐるま		0	0	(turbine's) impeller
+羽斑蚊;翅斑蚊	はまだらか;ハマダラカ		0	1	Anopheles (genus of mosquitoes)
+羽搏き;羽撃き	はばたき		0	0	fluttering or flapping of wings
+羽繕い	はづくろい		0	0	preening
+羽織袴	はおりはかま		0	0	haori and hakama (Japanese male formal attire)
+咽頭炎	いんとうえん		0	0	pharyngitis; sore throat
+挽き茶;挽茶;碾茶;碾き茶	ひきちゃ;てんちゃ=碾茶		0	0	powdered green tea (steamed and dried before being stone-ground)
+落ちゆく;落ち行く;落行く	おちゆく	5	0	0	to flee; to take flight|to be ruined; to go down in the world|to settle down (e.g. in one location)
+頽唐	たいとう		0	0	decadence; decline
+落とし主;落し主	おとしぬし		0	0	loser; owner of a lost article
+欽定憲法	きんていけんぽう		0	0	constitution granted by the Emperor
+施条	しじょう		0	0	rifling a gun barrel; making lines
+尽忠報国	じんちゅうほうこく		0	0	loyalty and patriotism
+頽齢	たいれい		0	0	declining years
+尽きない	つきない	i	0	0	everlasting; inexhaustible
+挽き臼;碾き臼;挽臼;碾臼	ひきうす		0	0	quern; hand mill
+帽子を取る;帽子をとる	ぼうしをとる	5	0	0	to take off one's hat
+芽を出す	めをだす	5	0	0	to sprout; to put forth buds
+芽を摘む;芽をつむ	めをつむ	5	0	0	to nip (something) in the bud
+羽毛布団;羽毛ふとん	うもうふとん		0	0	down quilt; feather quilt; feather duvet; eiderdown
+稽古場	けいこば		0	0	training room (hall); gymnasium
+稽古日	けいこび		0	0	day for one's lesson
+施行規則	しこうきそく		0	0	enforcement regulations; regulations relative to the application of a law
+抽出物	ちゅうしゅつぶつ		0	0	extract (from)
+抽象化	ちゅうしょうか		1	0	abstraction
+抽象名詞	ちゅうしょうめいし		0	0	abstract noun
+落選者	らくせんしゃ		0	0	unsuccessful candidate
+嚥下;咽下	えんげ;えんか		0	0	swallowing; deglutition
+粽	ちまき		0	0	cake wrapped in bamboo leaves
+咽頭結膜熱	いんとうけつまくねつ		0	0	pharyngoconjunctival fever
+羽隠;隠翅虫;羽隠虫;羽隠し	はねかくし;ハネカクシ		0	1	rove beetle
+羽状複葉	うじょうふくよう		0	0	pinnate compound leaf
+羽状脈	うじょうみゃく		0	0	pinnately venation
+羽虱	はじらみ;ハジラミ		0	1	biting louse (any louse of order Mallophaga); chewing louse
+芽キャベツ	めキャベツ;メキャベツ		0	0	Brussels sprouts (Brassica oleracea var. gemmifera)
+芽条変異	がじょうへんい		0	0	bud mutation; bud sport
+芽接ぎ	めつぎ		0	0	bud grafting
+芽立ち	めだち		0	0	bud; sprout
+落綿	らくめん		0	0	cotton waste
+落筆	らくひつ		0	0	initial brush stroke in calligraphy
+施政方針演説	しせいほうしんえんぜつ		0	0	policy speech
+落ちこぼれる;落ち零れる	おちこぼれる	1	0	0	to fall behind; to drop out|to drop; to fall; to spill; to scatter
+尽くめ	ずくめ;づくめ		0	1	entirely; completely; all; nothing but
+落籍す;引かす	ひかす	5	1	0	to redeem debts (e.g. of a geisha)
+咽ぶ;噎ぶ	むせぶ	5	0	1	to be choked; to be stifled; to be smothered
+落ち込み;落込み	おちこみ		0	0	decline; downturn; drop; fall|(mental) depression; low spirits
+稽古場経費	けいこばけいひ		0	0	allowance paid by the Sumo Association to a coach for each wrestler in his stable
+喉から手が出る;のどから手が出る;咽から手が出る	のどからてがでる	1	0	0	to want something desperately; to want something (so badly one can taste it)
+落花流水	らっかりゅうすい		0	0	mutual love; the love one shows to another person being returned
+落ち窪む	おちくぼむ	5	0	0	to sink in; to cave in
+尽未来際	じんみらいさい;じんみらいざい		0	0	to the end of time; to the crack of doom; for ever and ever
+落花紛々;落花紛紛	らっかふんぷん		0	0	blossoms falling in confusion
+羽化登仙	うかとうせん		0	0	a sense of release (as if one had wings and were riding on air)
+落人伝説	おちゅうどでんせつ		0	0	legend concerning a fugitive clan
+樽俎折衝	そんそせっしょう		0	0	diplomatic negotiations at the dinner table; diplomatic bargaining
+耽溺生活	たんできせいかつ		0	0	a fast (dissolute) life; a life of follies; a life given to dissolute pleasures
+落涙滂沱	らくるいぼうだ		0	0	tears streaming down one's cheeks; shedding copious tears
+崩折れる;頽れる	くずおれる	1	0	1	to collapse (physically or emotionally); to fall down
+羽団扇楓	はうちわかえで;ハウチワカエデ		0	1	Japanese maple (Acer japonicum)
+落葉高木	らくようこうぼく		0	0	deciduous tall tree
+落葉喬木	らくようきょうぼく		0	0	deciduous tall tree
+羽目を外す;ハメを外す;はめを外す;羽目をはずす	はめをはずす=羽目を外す,はめを外す,羽目をはずす;ハメをはずす=ハメを外す	5	0	0	to go over the top; to act without restraint; to cut loose
+落っことす	おっことす	5	0	0	to drop; to lose; to let fall
+落下物	らっかぶつ		0	0	falling object; fallen object
+落慶	らっけい		0	0	celebration of the completion of a temple or shrine's construction
+落とし前をつける;落とし前を付ける	おとしまえをつける	1	0	0	to settle a matter; to get even with someone
+施設庁	しせつちょう		0	0	facilities administration organization (defence, etc.)
+落羽松	らくうしょう		0	1	bald Cypress (Taxodium distichum)
+禽類	きんるい		0	0	birds
+羽目になる	はめになる;ハメになる	5	0	0	to get stuck with (some job); to end up with (something unpleasant)
+咽頭反射	いんとうはんしゃ		0	0	gag reflex
+沽券に関わる;沽券にかかわる	こけんにかかわる	5	0	0	to be a point of honor; to affect someone's good name
+羽織紐;羽織ひも	はおりひも		0	0	string tied across the open chest of a haori
+羽長蝗	はねながいなご		0	0	rice grasshopper
+抽象代数学	ちゅうしょうだいすうがく		0	0	abstract algebra; modern algebra
+芽が出る;芽がでる	めがでる	1	0	0	to bud; to sprout; to germinate|to have luck on one's side; to get lucky
+羽蝶蘭	うちょうらん;ウチョウラン		0	1	Ponerorchis graminifolia (Orchis graminifolia)
+Ν;ν	ニュー		0	0	nu
+羽冠	うかん		0	0	bird's crest
+羽衣虫喰	はごろもむしくい;ハゴロモムシクイ		0	1	American redstart (Setophaga ruticilla)
+羽白小千鳥	はじろこちどり;ハジロコチドリ		0	1	ringed plover (Charadrius hiaticula)
+羽白	はじろ		0	0	any duck with white specula (bright patches on the wings)
+羽振りが良い;羽振りがよい;はぶりが良い	はぶりがよい	i	0	0	influential; powerful; popular; prosperous (when modifying a noun)
+羽軸	うじく		0	0	(ornithological) rachis
+羽柄	うへい		0	0	calamus; quill
+羽弁	うべん		0	0	vexillum; vane (of a feather)
+羽枝	うし		0	0	barb (of a feather)
+芽株;和布蕪	めかぶ;めかぶら		0	1	thick wakame leaves, from near the stalk
+芽鱗	がりん		0	0	bud scale (scaly leaf protecting a bud)
+羽振りの良い;羽振りのよい;はぶりの良い	はぶりのよい	i	0	0	powerful; influential; prosperous; popular
+落射照明	らくしゃしょうめい		0	0	epi-illumination; illumination that impinges on the sample from the viewing direction
+貽貝	いがい;イガイ		0	1	Korean mussel (Mytilus coruscus)
+落書き帳;落書帳;落書きちょう	らくがきちょう		0	0	sketchbook
+羽	う		0	0	fifth degree (of the Japanese and Chinese pentatonic scale)
+羽白海鳩	はじろうみばと;ハジロウミバト		0	1	black guillemot (Cepphus grylle); tystie
+むせび泣き;咽び泣き;噎び泣き	むせびなき		0	0	sobbing
+羽車	はぐるま		0	0	portable shrine used to transport a sacred object
+羽織虫	はおりむし;ハオリムシ		0	1	vestimentiferan (any tube worm of order Vestimentifera)
+尽	じん		0	0	last day (of the month)
+羽毛恐竜	うもうきょうりゅう		0	0	feathered dinosaurs
+尽きせぬ	つきせぬ		0	0	eternal; everlasting; endless; enduring
+落としどころ;落とし所;落しどころ;落し所	おとしどころ		0	0	point of compromise; common ground
+尽くし;尽し	づくし;ずくし		0	0	all sorts of; all kinds of
+抽出モード	ちゅうしゅつモード		0	0	sample mode
+抽出規準	ちゅうしゅつきじゅん		0	0	selection criteria
+抽出条件	ちゅうしゅつじょうけん		0	0	extraction condition
+抽象アソシエーション	ちゅうしょうアソシエーション		0	0	abstract-association
+抽象データ型	ちゅうしょうデータがた		0	0	abstract data type
+抽象構文	ちゅうしょうこうぶん		0	0	abstract syntax
+抽象構文名	ちゅうしょうこうぶんめい		0	0	abstract syntax name
+抽象的試験項目	ちゅうしょうてきしけんこうもく		0	0	abstract test case
+抽象的試験方法論	ちゅうしょうてきしけんほうほうろん		0	0	abstract testing methodology
+咽喉マイク	いんこうマイク		0	0	throat microphone
+落ち鰻;落鰻	おちうなぎ		0	0	eel going downstream to spawn
+落葉状	らくようじょう		0	0	foliaceous; foliaceus
+弓懸け;弓懸;弓掛け;弽;韘	ゆがけ		0	0	archer's glove (with a groove for pulling the string)
+抽出法	ちゅうしゅつほう		0	0	sampling (i.e. as a survey method)
+尽く;尽	ずく;づく		0	1	relying entirely on ...; using solely ...|with the sole purpose of ...|based on (mutual consent, etc.)
+ずく無し;尽無し	ずくなし		0	1	bum; slacker; good-for-nothing; loser
+落札者	らくさつしゃ		0	0	tender winner; successful bidder; contract awardee
+芽茶	めちゃ		0	0	coarse broken tea leaves and buds generated during the sifting process
+抽水植物	ちゅうすいしょくぶつ		0	0	emergent plant
+落とし込む	おとしこむ	5	0	0	to take down in notes (meeting minutes, etc.)|to apply (concepts, ideas, etc. to specific processes or methods)
+落葉剤	らくようざい		0	0	defoliant
+落とし掛け;落とし懸け;落し掛け;落し懸け	おとしがけ		0	0	lintel of the alcove in a tea room or a window in a shoin-style reception room|cloud-shaped carving on the bottom of a transom|metallic bowl used to hold the charcoal in a wooden hibachi
+落とし;落し	おとし		0	0	dropping; losing|missing item; something one forgot to write down|trap|wooden protrusion from a Japanese door frame that fits a hole in the threshold, acting as a lock when closed|conclusion (of a speech, etc.)
+羽根ペン;羽ペン	はねペン		0	0	quill; quill pen
+璽符	じふ		0	0	imperial seal
+芽出し	めだし		0	0	sprouting; sprout
+羽を伸ばす	はねをのばす	5	0	0	to let your hair down; to have fun after a period of work or stress
+羽を広げる	はねをひろげる	1	0	0	to spread one's wings
+羽をたたむ;羽を畳む	はねをたたむ	5	0	0	to fold one's wings
+帽	ぼう		0	0	hat; cap
+稽古本	けいこぼん		0	0	practice book used in jōruri and nagauta
+疽	そ		0	0	type of carbuncle
+落下傘候補	らっかさんこうほ		0	0	party appointee in a safe constituency; parachute candidate
+樽酒	たるざけ;そんしゅ		0	0	sake that has been kept in a wooden cask; cask sake; barreled sake
+羽二重餅	はぶたえもち		0	0	Habutae mochi; mochi smooth and white like habutae silk
+羽裏	はうら		0	0	underside of a bird's wing|lining of a haori
+悽愴;凄愴	せいそう		0	0	pathetic; dreadful
+抽筒子	ちゅうとうし		0	0	extractor (rifle)
+抽筒子痕	ちゅうとうしこん		0	0	extractor mark (on a cartridge)
+羽織芸者	はおりげいしゃ		0	0	geisha from the Fukagawa red light district in Edo (Edo period)
+爽秋	そうしゅう		0	0	refreshing and pleasant autumn
+落成祝;落成祝い	らくせいいわい		0	0	celebration for the completion of a project
+伽羅蕗	きゃらぶき		0	0	stalks of butterbur boiled in soy sauce
+咽頭歯	いんとうし		0	0	pharyngeal tooth; pharyngeal teeth
+羽箒貝	はぼうきがい;ハボウキガイ		0	1	Pinna bicolor (species of pen shell)
+羽衣烏	はごろもがらす;ハゴロモガラス		0	1	red-winged blackbird (Agelaius phoeniceus)
+落雪	らくせつ		0	0	snowslide; small avalanche
+綽号	しゃくごう		0	0	nickname
+咽頭弓	いんとうきゅう		0	0	pharyngeal arch
+落ち札;落札	おちふだ		0	0	prize-winning ticket; winning lottery ticket
+抽象的人間労働	ちゅうしょうてきにんげんろうどう		0	0	abstract human labour; abstract human labor
+落下音	らっかおん		0	0	sound of something falling
+羽衣甘藍	はごろもかんらん;ハゴロモカンラン		0	1	kale (Brassica oleracea var. acephala)
+挽きたて;挽き立て	ひきたて		0	0	freshly-ground (e.g. coffee, pepper); fresh ground
+傾れ;頽れ	なだれ		0	0	sloping; slope|rundown of glaze on a piece of china
+落とし戸;落し戸	おとしと		0	0	trapdoor; flap door
+羽子板市;はごいた市	はごいたいち		0	0	battledore fair
+落下傘兵	らっかさんへい		0	0	paratrooper; parachutist; parachute trooper
+貽貝騙し	いがいだまし;イガイダマシ		0	1	black-striped mussel (Mytilopsis sallei)
+落花生油	らっかせいゆ		0	0	peanut oil
+芽球	がきゅう		0	0	gemmule|blast (cell)
+芽体	がたい		0	0	blastema
+尽れる;末枯れる;闌れる	すがれる	1	0	1	to wither (esp. plants as winter draws near); to fade; to shrivel|to pass one's prime; to start deteriorating; to begin to decline
+落月	らくげつ		0	0	setting moon; moon setting in the West
+落車	らくしゃ		0	0	falling from bicycle, motorcycle, etc. while driving (esp. in a race)
+洛叉;落沙	らくしゃ		0	0	lakh; 100,000 (Indian numbering system)
+落書	らくしょ;おとしがき		0	0	historical graffiti; anonymous satirical graffiti|scrawl; scribble; graffiti
+落照	らくしょう		0	0	light of the evening sun; setting sun
+落勢	らくせい		0	0	bearish market; declining market
+落成検査	らくせいけんさ		0	0	inspection of a completed facility (esp. of radio stations as required under Japanese law); completion inspection
+落想	らくそう		0	0	coming up with an idea; idea
+落帯	らくたい		0	0	skin stretched on the sides of a biwa
+落堕	らくだ		0	0	marrying (of a monk)|returning to secular life (of a monk)
+落脱	らくだつ		0	0	dropping out; falling behind; falling by the wayside; desertion|omission; being left out; missing part|falling off; coming off; shedding
+落鉄	らくてつ		0	0	horseshoe coming off; throwing a shoe
+落剥;落剝	らくはく		0	0	peeling off; coming off
+落梅	らくばい		0	0	fallen ume blossoms; fallen ume fruit
+栽培品種	さいばいひんしゅ		0	0	cultivar; agrotype
+落研;落ち研	おちけん;らっけん=落研		0	0	rakugo research society; rakugo research club
+落語研究会	らくごけんきゅうかい		0	0	rakugo research society; rakugo research club
+施釉	せゆう		0	0	glazing (ceramics)
+抽象表現主義	ちゅうしょうひょうげんしゅぎ		0	0	abstract expressionism (art movement)
+抽象性	ちゅうしょうせい		0	0	abstractness; abstraction
+抽象概念	ちゅうしょうがいねん		0	0	abstract concept; abstraction; abstract idea
+抽象絵画	ちゅうしょうかいが		0	0	abstract painting; abstract art
+落葉低木	らくようていぼく		0	0	deciduous shrub
+吽形	うんぎょう		0	0	closed-mouthed form (statue with closed mouth, symbolizing the "um" half of "aum")
+落っこる	おっこる	5	0	0	to fall down; to drop
+落錘;落鍾	らくすい		0	0	falling weight; drop-weight (e.g. test, impact strength)
+落水	らくすい		0	0	waterpower; running water|falling overboard
+落橋	らっきょう		0	0	bridge collapse
+落魄の身	らくはくのみ		0	0	(being in) reduced circumstances; (having) fallen into poverty
+栽培家	さいばいか		0	0	grower; farmer
+媽祖	まそ		0	0	Mazu; Chinese goddess of the sea
+尽滅	じんめつ		0	0	annihilation
+落ち葉焚き;落葉焚き	おちばたき		0	0	burning fallen leaves; autumn leaf burning
+引き切る;引切る;挽き切る	ひききる	5	0	0	to saw off|to interrupt; to suspend; to discontinue
+羽黒蜻蛉;鉄漿蜻蛉	はぐろとんぼ;ハグロトンボ		0	1	Calopteryx atrata (species of damselfly)
+稽留流産	けいりゅうりゅうざん		0	0	delayed miscarriage; silent miscarriage; missed abortion
+稽留熱	けいりゅうねつ		0	0	continued fever; sustained fever
+芽吹き	めぶき		0	0	bud; sprout; shoot|opening of a bud
+抽選会	ちゅうせんかい		0	0	lottery (event); raffle
+羽抜け	はぬけ		0	0	molting; moulting
+禽竜	きんりゅう		0	0	iguanodon
+芽生	がせい		0	0	gemmation
+羽振りがいい	はぶりがいい	i	0	0	influential; powerful; popular; prosperous (when modifying a noun)
+羽振りのいい	はぶりのいい	i	0	0	powerful; influential; prosperous; popular
+施設栽培	しせつさいばい		0	0	intensive cultivation; greenhouse farming
+落葉性	らくようせい		0	0	deciduous (e.g. tree)
+溽暑	じょくしょ		0	0	sultry; muggy; steamy; sticky|6th month of the lunar calendar
+施設野菜	しせつやさい		0	0	vegetables grown in a greenhouse
+施浴	せよく		0	0	bath at a temple for the poor, sick and prisoners
+落葉広葉樹林	らくようこうようじゅりん		0	0	deciduous broad-leaved forest
+抽送;抽挿	ちゅうそう		0	0	in and out movement (esp. during intercourse); pistoning
+欽定訳聖書	きんていやくせいしょ		0	0	King James Bible; King James Version; Authorized Version
+落下点	らっかてん		0	0	point of fall
+落った	おった		0	0	fell; dropped
+羽子板ボルト	はごいたボルト		0	0	strap bolt
+落木	らくぼく		0	0	tree that has dropped its leaves; bare tree
+落札価格	らくさつかかく		0	0	contract price; successful tender price
+欽仰	きんぎょう;きんこう;きんごう		0	0	reverence; adoration; veneration
+咽喉頭異常感症	いんこうとういじょうかんしょう		0	0	globus pharyngis; lump in one's throat; pharyngolaryngeal paresthesia
+落屑	らくせつ		0	0	desquamation; skin peeling
+落ち武者は薄の穂に怖ず	おちむしゃはすすきのほにおず		0	0	when you are in a state of fear, the smallest thing will startle you; a fleeing soldier takes fright even from a head of silver grass
+施業林	せぎょうりん		0	0	managed forest; managed woodland
+羽板	はいた		0	0	louver slat; louvre slat
+咽頭後壁膿瘍	いんとうこうへきのうよう		0	0	retropharyngeal abscess
+咽頭痛	いんとうつう		0	0	sore throat; pharyngitis; pharyngalgia; pharyngodynia
+羽飾り;羽根飾り	はねかざり		0	0	feather decoration; plume
+噎せっぽい;咽せっぽい	むせっぽい	i	0	1	choking; stifling; suffocating
+落とし格子	おとしこうし		0	0	portcullis
+落ち物パズル	おちものパズル		0	0	Tetris-type game; falling-blocks game
+施与	せよ;しよ		0	0	charity; almsgiving; dispensation
+羽球	うきゅう		0	0	badminton
+伽耶琴;伽倻琴	かやきん;カヤグム		0	0	gayageum (12-stringed Korean zither)
+羽後	うご		0	0	Ugo (former province located in parts of present-day Akita Prefecture)
+羽前	うぜん		0	0	Uzen (former province located in parts of present-day Yamagata Prefecture)
+落丁本	らくちょうぼん		0	0	book with missing pages

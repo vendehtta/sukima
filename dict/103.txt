@@ -1,0 +1,2528 @@
+	である	5	3	0	be; is
+	であろう		0	0	will; probably; may; I think
+	でか;デカ		0	0	detective
+	でかい;でっかい;デカい;デッカい	i	5	0	huge; big; gargantuan
+	でかでか		0	0	in a big way
+	デカパイ;でかぱい		0	0	huge breasts
+出来るようになる	できるようになる	5	0	1	to become possible; to become able to (do)
+	でしょう;でしょ		3	0	it seems; I think; I guess; I wonder|right?; don't you agree?
+	ですから		5	0	so; therefore; accordingly; consequently
+	では		5	0	then; well; so; well then
+	でも		3	0	but; however; though; nevertheless|even|however; no matter how; even if; even though|... or something|either ... or ...; neither ... nor ...
+	でれっと		0	0	slack; slovenly; lackadaisical|moonstruck; love-struck; spoony
+	でれでれ;デレデレ		0	0	idling; lazing; slovenly|flirting; philandering; womanizing; being lovestruck
+	ジステンパー;ディステンパー		0	0	distemper
+	ジレンマ;ディレンマ		3	0	dilemma
+	デーゲーム;デイゲーム;デー・ゲーム;デイ・ゲーム		3	0	day game
+	デイジー;デージー		0	0	daisy
+	データ;データー		5	0	data; datum
+	データのチェック		0	0	data check
+データの先頭	データのせんとう		0	0	beginning of data
+	データオブジェクト		0	0	data-object
+	データクラフト;データ・クラフト		0	0	data craft
+	データグラム		0	0	datagram
+	データグローブ		0	0	data-glove
+	データショウ		0	0	data-show
+	データセット;データ・セット		0	0	data set; data-set
+	データタイプ;データ・タイプ		0	0	data type
+	データバンク;データ・バンク		3	0	data bank
+データビット長	データビットちょう		0	0	data bit length
+	データファイル		0	0	data-file
+	データフロー;データ・フロー		0	0	data flow
+	データプロセシング;データ・プロセシング		0	0	data processing
+	データプロセッサー;データ・プロセッサー		0	0	data processor
+	データベース		3	0	database
+	データマン;データ・マン		0	0	newsroom researcher; magazine researcher
+	データリンク		0	0	datalink
+データ解析	データかいせき		0	0	data analysis
+データ交換	データこうかん		0	0	data exchange
+データ処理	データしょり		0	0	data processing; data handling
+データ通信	データつうしん		3	0	data communication
+	デーツ		0	0	date
+	デート		5	0	date (with someone); (social) outing (for two); date night|date (day)
+	デートクラブ;デート・クラブ		0	0	date club
+	デートスポット;デート・スポット		0	0	date spot; dating spot
+	デーモン		3	0	demon|daemon (in Unix, etc.)
+	デーライト		0	0	daylight
+	デーライトスクリーン;デーライト・スクリーン		0	0	daylight screen
+	デーライトタイプ;デーライト・タイプ		0	0	daylight type
+	デーリー;デイリー		3	0	daily
+	デーリーエキスプレス;デーリー・エキスプレス		0	0	daily express
+	デーリーサテライトフィード;デーリー・サテライト・フィード		0	0	daily satellite feed
+	デーリースプレッド;デーリー・スプレッド		0	0	daily spread
+	ディーゼル;ジーゼル		3	0	diesel
+	ディープ		3	0	deep
+	ディープキス;ディープ・キス		0	0	French kiss
+	ディーモン		0	0	daemon
+	ディーラー;ディーラ;ディラー;デイーラー;デイラー;デイラ		3	0	(car) dealer|(card) dealer|(foreign exchange) dealer
+	ディクショナリ;ディクショナリー		3	0	dictionary
+	ディケイ		0	0	decay
+	ディスインフレ		0	0	disinflation
+	ディスインフレーション		0	0	disinflation
+	ディスカウント		3	0	discount
+	ディスカウントストア;ディスカウント・ストア		0	0	discount store
+	ディスカウントセール;ディスカウント・セール		0	0	discount sale
+	ディスカッション		3	0	discussion
+	ディスカバー		3	0	discover
+	ディスカバラー		0	0	discoverer
+	ディスク		3	0	disk
+	ディスクーリング		0	0	deschooling
+	ディスクジョッキー;ディスク・ジョッキー		3	0	disk jockey; disc jockey
+	ディスクブレーキ;ディスク・ブレーキ		0	0	disk brake
+	ディスクライブ		0	0	describe; description
+	ディスクリプタ		0	0	descriptor
+	ディスクレス		0	0	diskless
+	ディスクロージャー		3	0	disclosure
+	ディスケット		0	0	diskette
+	ディスコ		5	0	disco; discotheque
+	ディスコグラフィー;ディスコグラフィ		0	0	discography
+	ディスコサウンド;ディスコ・サウンド		0	0	disco sound
+	ディスコテーク		0	0	discotheque
+	ディスコネクト		0	0	disconnect
+	ディスターブ		0	0	disturb
+	ディスタンス		0	0	distance
+	ディスティネーション		0	0	destination
+	ディストーション		3	0	distortion
+	ディストラクタ		0	0	destructor
+	ディストリビューション		0	0	distribution
+	ディストリビューター		0	0	distributor
+	ディスパッチ		0	0	dispatch; despatch
+	ディスパッチャ;ディスパッチャー		0	0	dispatcher; despatcher
+	ディスプレイ;ディスプレー		3	0	display
+	ディスプレースメント		0	0	displacement
+	ディスペンサー;ディスペンサ		0	0	dispenser|vending machine|cash dispenser
+	ディスポーザー		0	0	garbage disposal unit (under kitchen sink); garbage disposal; waste disposal unit; garburator
+	ディセントラリゼーション		0	0	decentralization; decentralisation
+	ディゾルブ		0	0	dissolve
+	ディダクション		0	0	deduction
+	ディップ		0	0	dip|dual inline package; DIP
+	ディテール;ディティール;デテール;ディーテイル		3	0	detail
+	ディテクター;ディテクタ		0	0	detector
+	ディナー		3	0	dinner
+	ディナージャケット;ディナー・ジャケット		0	0	dinner jacket
+	ディナースーツ;ディナー・スーツ		0	0	dinner suit
+	ディナーセット;ディナー・セット		0	0	dinner set
+	ディナードレス;ディナー・ドレス		0	0	dinner dress
+	ディナーパーティー;ディナー・パーティー		0	0	dinner party
+	ディバイダー;ディバイダ		0	0	divider
+	ディバイデッドスカート		0	0	divided skirt
+	デバッガ;デバッガー;ディバッガ		0	0	debugger
+	ディバッグ		0	0	debug
+	ディファレンシエーション		0	0	differentiation
+	ディファレンシャルギア;ディファレンシャル・ギア		0	0	differential gear
+	ディフィニション		0	0	definition
+	ディフェンス;デフェンス		3	0	defense; defence
+	ディフォールト;ディフォルト		0	0	default
+	ディフュージョンインデックス		0	0	diffusion index
+	ディプリーション		0	0	depletion
+	ディプロマ		0	0	diploma
+	ディベート		3	0	debate
+	ディヴェルティメント;ディベルティメント		0	0	divertimento
+	ディベロッパー		0	0	developer
+	ディボット		0	0	divot
+	デマンドプルインフレ;ディマンドインフレ;デマンド・プル・インフレ;デマンド・インフレ		0	0	demand-pull inflation
+	ディミヌエンド		3	0	diminuendo
+	ディメンション		0	0	dimension
+	ディルドリン		0	0	dieldrin
+	ディレードスチール;ディレイドスチール;ディレード・スチール;ディレイド・スチール		0	0	delayed steal
+	ディレイ;ディレー		0	0	delay
+	ディレイライン		0	0	delay-line
+	ディレギュレーション		0	0	deregulation
+	ディレクター;ディレクタ		3	0	director
+	ディレクトリ;ディレクトリー;ディレクトリィ		3	0	directory; folder
+	ディレッタンティズム		0	0	dilettantism
+	ディレッタント		0	0	dilettante
+	ディンギー		3	0	dinghy
+	ディンプル		0	0	dimple
+	デイパック;デーパック;デイ・パック;デー・パック		0	0	day pack
+	デイベッド;デーベッド;デイ・ベッド;デー・ベッド		0	0	day bed
+	デイリーニュース;デイリー・ニュース		3	0	daily news
+	デインデート		0	0	day 'n' date (on a wristwatch); day and date
+	デウス		0	0	God
+	デオキシルボ;デオキシリボ		3	0	deoxyribo (nucleic acid)
+	デオドラント		0	0	deodorant
+	デカダン		0	0	decadent
+	デカダンス		0	0	decadence
+	デカルコマニー		3	0	transfer; decalcomanie; decalcomania
+	デカンター;デカンタ		0	0	decanter
+	デキシー;ディキシー		0	0	Dixie; southern states of the USA|Dixieland jazz
+	ディキシーランド;デキシーランド		0	0	Dixieland; southern states of the USA|Dixieland jazz
+	デキシーランドジャズ;ディキシーランドジャズ;デキシーランド・ジャズ;ディキシーランド・ジャズ		0	0	Dixieland jazz
+	デコパージュ;デクパージュ		0	0	découpage; decoration using cut-up colored paper, etc.
+	デクラッセ		0	0	dropout; quitter; deserter; outcast
+	デクラメーション		0	0	declamation
+	デクリメント		0	0	decrement
+	デクレッシェンド		0	0	decrescendo
+	デグリー;ディグリー		0	0	degree
+	デコーダ;デコーダー;ディコーダー		3	0	decoder
+	デコーディング		0	0	decoding
+	デコード		0	0	decoding
+	デコイ		0	0	decoy
+	デコルテ		0	0	décolleté; décolletage; the part of a woman's chest and back exposed by a low neckline|robe décolletée; low-cut dress|low-cut (neckline style); décolleté
+	デコレーション		3	0	decoration
+	デコレーションケーキ;デコレーション・ケーキ		0	0	decorated cake; fancy cake
+	デコンパイラ		0	0	decompiler
+	デサール		3	0	dessert
+	デザート		5	0	dessert|desert
+	デザートワイン;デザート・ワイン		0	0	dessert wine
+	デザイア;デザイアー;ディザイア;ディザイアー		0	0	desire
+	デザイナー		3	0	designer
+	デザイナーブランド;デザイナー・ブランド		0	0	designer brand
+	デザイン		5	0	design
+	デザインプロモーター;デザイン・プロモーター		0	0	design promoter
+	デザインポリシー;デザイン・ポリシー		0	0	design policy
+	デシ		2	0	deci-; 10^-1
+	デシジョン		0	0	decision
+	デシジョンメーキング		0	0	decision-making
+	デシジョンルーム;デシジョン・ルーム		0	0	decision room
+	デシネ		0	0	design
+	デシベル		3	0	decibel; dB
+	デシマル		0	0	decimal
+	デシマルポイント;デシマル・ポイント		0	0	decimal point
+	デシン		0	0	crepe de Chine
+	デジアナ		0	0	digital-analog (e.g. watch, conversion)
+	デジタル;ディジタル		3	0	digital
+	デジタルアート;デジタル・アート		0	0	digital art
+	デジタルオーディオテープ;デジタル・オーディオ・テープ		0	0	digital audio tape; DAT
+	デジタルスピードメーター;デジタル・スピードメーター		0	0	digital speedometer
+	デジタルテレビ;デジタル・テレビ		0	0	digital television
+	デスエデュケーション;デス・エデュケーション		0	0	death education
+	デスカレーション		0	0	de-escalation
+	デスカレート		0	0	de-escalate
+	デスク		3	0	desk|copy editor
+	デスクトップ;ディスクトップ		0	0	desktop|desktop computer|desktop of a computer (the primary screen for most graphical-based computer operating systems)
+	デスクプラン;デスク・プラン		0	0	not yet implemented plan; early plan
+	デスクリプション		0	0	description
+	デスクワーク;デスク・ワーク		0	0	desk work
+	デスティネーション		0	0	destination
+	デスビキャップ		0	0	(engine) distributor cap
+	デスペレート		0	0	desperate
+	デスポティズム		0	0	despotism
+	デスマスク;デス・マスク		0	0	death mask
+	デスマッチ;デス・マッチ		0	0	death match (pro wrestling); deathmatch|fight to the finish; desperate struggle; life-and-death struggle
+	デタッチトコート		0	0	detached coat
+	デタレントギャップ		0	0	deterrent gap
+	デタント		3	0	detente
+	デダクション		0	0	deduction
+	デッキ		3	0	deck (e.g. ship, tape, cassette, observation, train vestibule, etc.)
+	デッキチェア;デッキチェアー;デッキ・チェア;デッキ・チェアー		0	0	deck chair
+	デッサン		3	0	rough sketch
+	デッド		3	0	dead
+	デッドエンド;デッド・エンド		0	0	dead end|tragic ending (e.g. of film)
+	デッドコピー;デッド・コピー		0	0	dead copy
+	デッドストック;デットストック;デッド・ストック;デット・ストック		0	0	dead stock; unsold stock
+	デッドタイム;デッド・タイム		0	0	dead time
+	デッドヒート;デッド・ヒート		3	0	fiercely fought contest; close game (match, race, etc.)|dead heat
+	デッドボール;デッド・ボール		0	0	pitch that hits the batter
+	デッドライン		0	0	deadline
+	デッドロック		0	0	deadlock
+	デテクター		0	0	detector
+	デディケーション		0	0	dedication
+	デディケート;デジケート		0	0	to dedicate
+	デニール		3	0	denier
+	デニム		3	0	denim|jeans
+	デネボラ		0	0	Denebola (star in the constellation Leo); Beta Leonis
+	デノテーショナル		0	0	denotational
+	デノテーション;ディノテーション;デノテイション;ディノテイション		0	0	denotation
+	デノミ		3	0	denomination (reducing the face value of currency after inflation)
+	デノミネーション		0	0	denomination
+	デバイス;ディバイス		3	0	device
+	デバイダー		0	0	divider
+	デバグ		0	0	debug
+	デバッギング		0	0	debugging
+	デバッグ		0	0	debugging
+	デバリュエーション		0	0	devaluation
+	デパーチャー		0	0	departure
+	デパート		5	0	department store|department
+	デパートメント		0	0	department
+	デパートメントストア;デパートメント・ストア		0	0	department store
+	デビスカップ;デビス・カップ		3	0	Davis Cup (tennis)
+	デビュー;デビュウ		3	0	debut; doing something for the first time|starting anew; starting afresh
+	デビュタント		0	0	debutante
+	デビル;デヴィル		0	0	devil
+	デビルズフードケーキ;デビルズ・フード・ケーキ		0	0	devil's food cake
+	デビルフィッシュ		0	0	devilfish
+	デフ		0	0	differential gear
+	デファクト;デ・ファクト		0	0	de facto
+	デフィニション		0	0	definition
+	デフォルト;デフォールト		0	0	default
+デフォルト値;デフォールト値	デフォルトち=デフォルト値;デフォールトち=デフォールト値		0	0	default value
+	デフォルメ;ディフォルメ		3	0	distortion (often used for caricature in manga, etc.); deformation
+	デフコン		0	0	DEFCON (alert state used by the United States Armed Forces); Defense Readiness Condition
+	デフレ		3	0	deflation
+	デフレーション;デフレション		0	0	deflation
+	デフレギャップ;デフレ・ギャップ		0	0	deflationary gap
+	デフロスター		0	0	defroster
+	デブ;でぶ		3	0	fat; chubby|fatso; fatty; fat person
+	デブリ		0	0	debris
+	デプスインタビュー;デプス・インタビュー		0	0	depth interview
+	デプレッション;ディプレッション		0	0	depression
+	デベロッパー;デベロッパ		3	0	developer
+	デベロップメント		0	0	development
+	デポ;デポー		0	0	depot
+	デポジット		3	0	deposit
+	デマ		5	0	false rumor (rumour); false alarm; misinformation
+	デマゴーグ		0	0	demagogue
+	デマゴギー		0	0	false rumor (rumour); false alarm; misinformation|demagogy; demagoguery
+	デマンド;ディマンド		3	0	demand
+	デマンドバス;デマンド・バス		0	0	on-demand bus
+	デミタス;ドミタス		0	0	demitasse; small coffee cup
+	デム		0	0	demagogue
+	デメリット		3	0	disadvantage; drawback; demerit
+	デモ		5	0	demonstration; protest|(giving a) demo; demonstration; presentation
+	デモーニッシュ		0	0	devilish
+	デモクラシー;デモクラシイ		3	0	democracy
+	デモクラット		3	0	democrat
+	デモクラティック		0	0	democratic
+	デモグラフィック		0	0	demographic
+	デモジュレータ		0	0	demodulator
+	デモテープ;デモ・テープ		0	0	demo tape; demonstration tape
+	デモンストレーション		3	0	demonstration; protest|(giving a) demo; demonstration; presentation|exhibition game; exhibition match
+	デモンストレーター		0	0	demonstrator (of a product, e.g. in a store)|(snowboard or ski) instructor
+	デューティーフリー		3	0	duty-free
+	デューティーフリーショップ;デューティーフリー・ショップ		0	0	duty-free shop
+	デュープ		0	0	duplicate
+	デュープリケート		0	0	duplicate
+	デュアリズム		0	0	dualism
+	デュアル		0	0	dual
+	デュアルコート;デュアル・コート		0	0	dual coat
+	デュアルシステム;デュアル・システム		0	0	dual system
+	デュエット		3	0	duet
+	デュオ		3	0	duo
+	デュプリケート		0	0	duplicate
+	デュレイション		0	0	duration
+	デライブド		3	0	derived
+	デラウェア		0	0	Delaware
+	デラックス		3	0	deluxe
+	デリート		3	0	delete
+	デリカ		3	0	delicatessen
+	デリカシー		0	0	delicacy; tact; considerateness; sensitivity
+	デリカショップ		0	0	delicatessen shop
+	デリカテセン;デリカテッセン		0	0	delicatessen
+	デリケート;デリケイト		3	0	delicate; sensitive; subtle
+	デリゲーション		0	0	delegation
+	デリシャス		0	0	delicious
+	デリバリー		0	0	delivery
+	デリミタ		0	0	delimiter
+	デリンジャー		0	0	derringer (pistol)
+Δ;δ	デルタ		3	0	delta
+	デレゲーション		3	0	delegation
+	デンバー;デンヴァー		3	0	Denver
+丁抹	デンマーク		0	1	Denmark
+奥;奧	おく		7	0	inner part; inside; interior; depths (e.g. of a forest)
+火打ち石;火打石;燧石	ひうちいし;すいせき=燧石		0	0	flint
+樫;橿;櫧;檍	かし;かしい=樫;カシ		1	1	evergreen oak
+鴨;鳧	かも;カモ		5	1	duck|easy mark; sucker; sitting duck
+勧め;薦め;奨め	すすめ		4	0	recommendation; advice; suggestion; encouragement
+勧化	かんげ		0	0	religious-fund soliciting; Buddhist preaching
+勧学	かんがく		0	0	encouragement of learning
+勧業	かんぎょう		1	0	(encouragement of) industry
+勧工	かんこう		0	0	encouragement of industry
+勧工場	かんこうば		0	0	fair; bazaar; bazar
+勧降	かんこう		0	0	call to surrender
+勧告	かんこく		5	0	advice; counsel; remonstrance; recommendation
+勧告案	かんこくあん		0	0	recommendation
+勧告者	かんこくしゃ		0	0	adviser; advisor; counselor; counsellor
+勧告状	かんこくじょう		0	0	letter of advice
+勧奨	かんしょう		4	0	encouragement; stimulation
+勧賞	かんしょう		0	0	praise and encouragement
+勧進	かんじん		1	0	temple solicitation
+勧進元	かんじんもと		0	0	backer; promoter
+勧進帳	かんじんちょう		1	0	temple solicitation book
+勧世縒	かんぜより		0	0	twisted paper; twisted-paper string
+勧説	かんぜい		0	0	urging; persuasion
+勧善懲悪	かんぜんちょうあく		1	0	rewarding good and punishing evil; poetic justice
+勧善懲悪劇	かんぜんちょうあくげき		0	0	morality play
+勧農	かんのう		0	0	encouragement of agriculture
+勧誘	かんゆう		4	0	invitation; solicitation; canvassing; canvasing
+勧誘員	かんゆういん		0	0	canvasser; traveling salesman; travelling salesman; door-to-door solicitor
+旧	きゅう		4	0	old; former; ex-|the old; old things; old customs|old times; bygone days|Japan's old (lunisolar) calendar
+旧ソ連	きゅうソれん		0	0	former Soviet Union
+旧悪	きゅうあく		0	0	past misdeeds; old crimes
+旧衣	きゅうい		0	0	worn-out clothes
+旧詠	きゅうえい		0	0	ancient poems; ancient songs
+旧怨	きゅうえん		0	0	old grudge
+旧縁	きゅうえん		0	0	old relationship; old acquaintance
+旧恩	きゅうおん		0	0	old favors; old favours
+旧仮名遣い;旧仮名遣;旧仮名使い	きゅうかなづかい		0	0	old kana orthography (used before 1946 reform); historical kana orthography
+旧家	きゅうか		1	0	old family; old-established family|one's old home; one's childhood home
+旧懐	きゅうかい		0	0	love of antiquity
+旧株	きゅうかぶ		0	0	old stock (in a firm)
+旧刊	きゅうかん		0	0	back number; old edition
+旧勘定	きゅうかんじょう		0	0	old account
+旧官	きゅうかん		0	0	former government official
+旧慣	きゅうかん		0	0	old customs
+旧歓	きゅうかん		0	0	old joy
+旧観	きゅうかん		0	0	former state; former appearance
+旧規	きゅうき		0	0	old regulations
+旧記	きゅうき		0	0	old chronicle; old record
+旧儀	きゅうぎ		0	0	traditional ceremony
+旧誼	きゅうぎ		0	0	old friendship
+旧居	きゅうきょ		0	0	former residence
+旧教	きゅうきょう		0	0	(Roman) Catholicism
+旧教徒	きゅうきょうと		0	0	(Roman) Catholic
+旧形式	きゅうけいしき		0	0	old-structure form
+旧劇	きゅうげき		0	0	classical drama (kabuki, noh, etc.); play of the old school|period drama (film)
+旧故	きゅうこ		0	0	antiquity; old acquaintance
+旧稿	きゅうこう		0	0	old manuscript
+旧号	きゅうごう		0	0	old name; back number
+旧国	きゅうこく		0	0	ancient nation|homeland; one's native land; birthplace
+旧恨	きゅうこん		0	0	old grudge
+旧債	きゅうさい		0	0	old debt
+旧妻	きゅうさい		0	0	former wife
+旧作	きゅうさく		1	0	old work; existing work
+旧市街	きゅうしがい		0	0	the old town
+旧師	きゅうし		0	0	one's former teacher; one's old teacher
+旧思想	きゅうしそう		0	0	old-fashioned idea
+旧字;舊字	きゅうじ		0	0	old character form; traditional form of kanji used in Japan before 1946
+旧字体;舊字體	きゅうじたい		0	0	old character form; kyūjitai; traditional form of kanji used in Japan before 1946
+旧時	きゅうじ		0	0	ancient times
+旧式	きゅうしき		6	0	old type; old style
+旧識	きゅうしき		0	0	old friend
+旧主	きゅうしゅ		0	0	former lord
+旧主人	きゅうしゅじん		0	0	former lord
+旧習	きゅうしゅう		0	0	old customs
+旧称	きゅうしょう		0	0	old name; former title
+旧章	きゅうしょう		0	0	ancient laws
+旧新約聖書	きゅうしんやくせいしょ		0	0	Old and New Testaments
+旧新約全書	きゅうしんやくぜんしょ		0	0	Old and New Testaments
+旧臣	きゅうしん		0	0	old retainer
+旧人	ふるびと		0	0	the deceased; old friend
+旧世界	きゅうせかい		0	0	Old World (i.e., Asia, Africa, Europe)
+旧制	きゅうせい		4	0	old system; old order
+旧制度	きゅうせいど		0	0	old system; old order
+旧姓	きゅうせい		4	0	one's original family name; maiden name
+旧正月	きゅうしょうがつ		4	0	lunar New Year (esp. the Chinese New Year)
+旧製	きゅうせい		0	0	former manufacture; former make
+旧石器時代	きゅうせっきじだい		1	0	Paleolithic; Palaeolithic; Old Stone Age
+旧説	きゅうせつ		0	0	old theory; ancient ideas
+旧蔵	きゅうぞう		0	0	one's old possessions
+旧俗	きゅうぞく		0	0	old customs
+旧村	きゅうそん		0	0	old village
+旧体制	きゅうたいせい		0	0	old regime
+旧態	きゅうたい		4	0	old state of affairs
+旧態依然	きゅうたいいぜん		0	0	remaining unchanged (from the old state of things); none the better for the change (if at all)
+旧大陸	きゅうたいりく		0	0	Old World (i.e., Asia, Africa, Europe)
+旧宅	きゅうたく		0	0	former residence
+旧知	きゅうち		1	0	old friend; old acquaintance
+旧地	きゅうち		0	0	former property; former territory
+旧敵	きゅうてき		0	0	old enemy
+旧典	きゅうてん		0	0	tradition; classic
+旧都	きゅうと		1	0	old capital; former capital
+旧土	きゅうど		0	0	former property or territory
+旧冬	きゅうとう		0	0	former winters; the last winter
+旧套	きゅうとう		0	0	conventionalism; old style
+旧道	きゅうどう		0	0	old road
+旧年末	きゅうねんまつ		0	0	end of last year
+旧波	きゅうは		0	0	old school; old style; conservative people
+旧藩	きゅうはん		0	0	former clan; former fief
+旧藩主	きゅうはんしゅ		0	0	former feudal lord
+旧盤	きゅうばん		0	0	old bowl (platter); old (musical) recording
+旧夫	きゅうふ		0	0	former husband
+旧婦	きゅうふ		0	0	former wife
+旧封	きゅうほう		0	0	former fief
+旧風	きゅうふう		0	0	old customs
+旧物	きゅうぶつ		0	0	old things; ancient things
+旧聞	きゅうぶん		0	0	old news
+旧弊;旧幣	きゅうへい		0	0	old evils; long-standing abuses; old-fashioned ways; outdated notions|old-fashioned; outdated; outmoded; antiquated
+旧法	きゅうほう		1	0	old law|old method
+旧邦	きゅうほう		0	0	old country
+旧盆	きゅうぼん		1	0	Bon Festival of the lunar calendar
+旧幕	きゅうばく		0	0	the old feudal government; shogunate
+旧夢	きゅうむ		0	0	ancient dream; fleeting thing
+旧名	きゅうめい		1	0	former name; maiden name
+旧約	きゅうやく		1	0	old promise; old agreement; old covenant|Old Testament
+旧約聖書	きゅうやくせいしょ		0	0	Old Testament
+旧約全書	きゅうやくぜんしょ		0	0	Old Testament
+旧訳	きゅうやく;くやく		0	0	old translation|pre-Xuanzang Chinese translation (esp. 5th-mid 7th century)
+旧友	きゅうゆう		1	0	old friend; old pal
+旧来	きゅうらい		4	0	traditional; from ancient times; formerly
+旧流	きゅうりゅう		0	0	old current; old style
+旧領	きゅうりょう		0	0	old fief
+旧例	きゅうれい		0	0	old custom; tradition
+旧暦	きゅうれき		1	0	Japan's old (lunisolar) calendar
+旧址;旧趾	きゅうし		0	0	historic ruins; remains; historic site
+旧墟	きゅうきょ		0	0	ruins; remains
+旧痾;久痾	きゅうあ		0	0	persistent disease
+旧臘	きゅうろう		0	0	last December; end of last year
+慧眼	けいがん		0	0	discerning (quick) eye; keen insight
+古;故;旧	ふる		0	0	used item; secondhand item|old; used; previous
+古い;故い;旧い	ふるい	i	6	0	old; aged; ancient; antiquated|long; since long ago; time-honored|of the distant past; long-ago|stale; threadbare; hackneyed; corny|old-fashioned; outmoded; out-of-date
+顧みる;顧る	かえりみる	1	6	0	to look back on (the past); to reflect on; to reminisce about|to look behind (at); to turn round (and look); to look over one's shoulder|to consider; to concern oneself about; to take notice of; to pay attention to
+顧問	こもん		5	0	adviser; advisor; consultant
+顧慮	こりょ		0	0	concern; solicitude; consideration
+好手;巧手	こうしゅ		0	0	expert; skillful person|good move (in shogi, go, etc.); clever move
+巧み	たくみ		7	0	skillful; adroit; dexterous; masterful
+巧言	こうげん		0	0	flattery
+巧言令色	こうげんれいしょく		0	0	flattery; honeyed words
+巧者;功者	こうしゃ		1	0	cleverness; skill; tact|clever person (in a particular field); skillful person (skilful)
+巧拙	こうせつ		1	0	skill; workmanship; dexterity; quality
+巧妙	こうみょう		6	0	ingenious; skillful; clever; deft
+砕く;摧く	くだく	5	5	0	to break; to smash
+砕ける;摧ける	くだける	1	5	0	to break (into pieces); to be broken; to be smashed|to collapse; to crumble; to decline; to cool (e.g. enthusiasm)|to become less formal; to throw off reserve; to become affable|to become easy to understand (e.g. a story)|to be worried
+桟橋;棧橋	さんばし;さんきょう		6	0	wharf; bridge; jetty; pier
+上手い;美味い;旨い;巧い;甘い;美い	うまい	i	3	1	skillful; skilful; clever; expert|delicious; appetizing; appetising; tasty|fortunate; splendid; promising
+上手く;旨く;巧く;甘く	うまく		0	1	skilfully; skillfully; well; aptly|successfully; smoothly|deliciously
+出かわり	でかわり		0	0	periodical relief or replacement of workers
+出くわす;出会す;出喰わす	でくわす	5	1	0	to happen to meet; to come across
+出たとこ勝負;出た所勝負	でたとこしょうぶ		0	0	leaving a matter to chance
+出っ歯	でっぱ		0	0	protruding tooth; overbite; bucktooth
+出っ張り;出っぱり	でっぱり		0	0	projection; protrusion; lump; bulge
+出っ張る;出っぱる	でっぱる	5	0	0	to project; to stand out; to jut out; to protrude
+出る	でる	1	7	0	to leave; to exit; to go out; to come out|to leave (on a journey); to depart; to start out; to set out|to move forward|to come to; to get to; to lead to; to reach|to appear; to come out; to emerge; to surface
+出る前	でるまえ		0	0	before going out
+出る釘は打たれる	でるくぎはうたれる		0	0	the nail that sticks out gets hammered down; people that stick out too much get punished|tall trees catch much wind; people that excel at something become disliked
+出違う	でちがう	5	0	0	to miss a visitor
+出花	でばな		0	0	first brew of tea
+出すぎる;出過ぎる	ですぎる	1	1	0	to stick out too much; to protrude too far; to be too strong (e.g. of tea)|to be too forward; to be too assertive; to be pushy; to be obtrusive
+出会い;出逢い;出合い;出会;出合;出遭い	であい		5	0	meeting; rendezvous; encounter|confluence
+出回り	でまわり		1	0	supply (of a commodity)
+出回る;出まわる;出廻る	でまわる	5	1	0	to appear on the market; to be in season (e.g. fruit)|to circulate widely; to make the rounds; to go around; to float around
+出外れ	ではずれ		0	0	end; extremity (of a village)
+出格子	でごうし		0	0	projecting lattice; latticed bay window
+出殻	でがら		0	0	grounds (of tea and coffee)
+出額	でびたい		0	0	beetle brows; projecting forehead
+出掛け;出がけ;出掛	でがけ;でかけ=出掛け,出掛		1	0	(being) about to start out; (being) about to leave|having just left; (being) on the way
+出稽古	でげいこ		0	0	giving lessons at pupils' homes|going to train in stable other than your own
+出迎え	でむかえ		6	0	meeting; reception
+出迎える	でむかえる	1	4	0	to meet; to greet
+出嫌い	でぎらい		0	0	stay-at-home; shut-in; recluse
+出口	でぐち		7	0	exit; gateway; way out|outlet; vent; leak
+出口調査	でぐちちょうさ		0	0	exit poll
+出向く	でむく	5	4	0	to go to; to proceed to; to leave for
+出際	でぎわ		0	0	the time of setting out
+出仕事	でしごと		0	0	outside work
+出始める;出はじめる	ではじめる	1	0	0	to begin to appear; to begin to come in
+出歯	でば		0	0	protruding tooth; overbite
+出時	でどき		0	0	time of departure
+出渋る	でしぶる	5	0	0	to be unwilling to go out
+出初め	でぞめ		0	0	debut
+出初式;出初め式	でぞめしき		0	0	New Year firefighters' event
+出商い	であきない		0	0	peddling
+出城	でじろ		0	0	branch castle
+出場	でば		0	0	one's time (e.g. to go on stage); one's turn|source; origin; place of production
+出刃	でば		1	0	knife; pointed carver
+出刃包丁;出刃庖丁	でばぼうちょう		0	0	knife; pointed carver
+出尽す;出尽くす	でつくす	5	1	0	to be all out; to exhaust
+出盛る	でさかる	5	0	0	to appear in profusion
+出切る	できる	5	0	0	to be out of; to have no more at hand
+出先	でさき		1	0	one's destination
+出先機関	でさききかん		1	0	branch office
+出前	でまえ		6	0	home delivery (of food); outside catering
+出前持ち;出前持	でまえもち		0	0	delivery person (of food)
+出窓	でまど		1	0	bay window
+出足	であし		5	0	turnout (of people)|start (e.g. race, campaign, term of office)|constant forward movement; initial charge; dash
+出損なう	でそこなう	5	0	0	to fail to go; to fail to come
+出替わり	でがわり		0	0	periodical relief or replacement of workers
+出替わる	でかわる	5	0	0	to take someone's place
+出鱈目	でたらめ;デタラメ		5	1	nonsense; irresponsible remark; codswallop; hogwash|random; haphazard; unsystematic
+出遅れる	でおくれる	1	4	0	to get a late start
+出張り	でばり		0	0	projection; ledge
+出張る	でばる	5	0	0	to project; to stand out; to jut out; to protrude|to go somewhere (e.g. for work); to proceed to; to leave for; to go on an official tour
+出潮	でしお		0	0	high tide
+出直し	でなおし		4	0	adjustment; touch up
+出直す;出なおす	でなおす	5	1	0	to make a fresh start; to turn over a new leaf|to call again; to visit again; to come again
+出直る	でなおる	5	0	0	to set out again
+出店	でみせ		5	0	food stand; food stall|branch store
+出入り;出這入り	でいり=出入り;ではいり		6	0	going in and out; entering and exiting|visiting regularly; frequenting; having regular dealings with|income and expenditure; incomings and outgoings|increase and decrease; surplus and deficit; fluctuation|fight; trouble; quarrel; dispute
+出入りの商人	でいりのしょうにん		0	0	one's regular tradesman
+出任せ;出まかせ	でまかせ		0	0	speaking without thinking; words spoken without much thought
+出番	でばん		5	0	one's turn; one's shift|one's turn on stage; screen time; screentime
+出不精;出無精	でぶしょう		0	0	stay-at-home; homebody
+出払い	ではらい		0	0	being out of
+出払う	ではらう	5	0	0	to be all out (e.g. of people); to be all elsewhere; to be all in use (e.g. of cars)|to be sold out; to have none left
+出物	でもの		0	0	rash; boil; eruption (skin)|secondhand article; bargain; good buy|fart
+出歩く	であるく	5	1	0	to go out; to go around; to walk about; to roam
+出放題	でほうだい		0	0	free flow (of water); random talk; nonsense
+出方	でかた		5	0	attitude; approach; move|theater usher; theatre usher
+出目	でめ		0	0	protruding eyes|number of pips visible after a throw of the dice
+出目金	でめきん;デメキン		0	0	telescope (variety of goldfish); telescope eye; demekin
+出戻り	でもどり		0	0	(of a woman) divorcing and moving back in with her parents|(of an employee) leaving a position only to return to it later|(of a ship) leaving from and returning to the same port
+出様	でよう		0	0	attitude; move; measures (to take)
+出来	でき		3	0	workmanship; craftsmanship; execution; finish|grades; results; score; record|quality (e.g. of a crop)|dealings; transactions
+出来ちゃった結婚;できちゃった結婚	できちゃったけっこん		0	0	marriage due to unintended pregnancy; shotgun wedding
+出来る;出きる;出來る	できる	1	6	1	to be able (in a position) to do; to be up to the task|to be ready; to be completed|to be made; to be built|to be good at; to be permitted (to do)|to become intimate; to take up (with somebody)
+出来るだけ;出来る丈	できるだけ		6	1	as much as one can; as much as possible; if at all possible
+できる限り;出来る限り	できるかぎり		0	0	as ... as one can; as ... as possible; as much as possible
+出来る限り早期;できる限り早期	できるかぎりそうき		0	0	as soon as possible; ASAP
+出来栄え;出来映え;出来ばえ	できばえ		1	0	result; effect; performance; success|workmanship; execution; shape and quality (of an article); finishing touches
+出来具合	できぐあい		0	0	result; effect; performance; success
+出来高	できだか		5	0	yield; crop; production; volume
+出来高仕事	できだかしごと		0	0	piecework
+出来高払い	できだかばらい		0	0	piecework payment
+出来合い	できあい		1	0	ready-made; common-law (wife)
+出来合う	できあう	5	0	0	to be ready-made; to become intimate with
+出来事;出来ごと	できごと;できこと=出来事		7	0	incident; affair; happening; event
+でき次第;出来次第	できしだい		0	0	as soon as completed
+出来秋	できあき		0	0	autumn at harvest time; fall at harvest time
+出来上がり;でき上がり;出来上り	できあがり		6	0	completion; finish|workmanship; result; outcome
+出来上がる;でき上がる;出来あがる;出来上る	できあがる	5	6	0	to be completed; to be finished; to be ready (e.g. to serve or eat)|to be very drunk
+出来心	できごころ		0	0	sudden impulse; passing fancy
+出来星	できぼし		0	0	upstart; mushroom millionaire
+出来値	できね		0	0	selling price
+出来立て;出来たて	できたて		0	1	just made; fresh (from the oven); newly-built (house)
+出がらし;出涸らし;出涸し	でがらし		0	0	used up (tea leaves, coffee grounds); insipid (tea, coffee made from such leaves or grounds); watery
+出べそ;出臍	でべそ		0	1	protruding navel; outie
+照らす	てらす	5	6	0	to shine on; to illuminate|to compare (with); to refer to
+照り返す	てりかえす	5	0	0	to reflect; to throw back light
+照る	てる	5	6	0	to shine|to look slightly upward (of a noh mask; indicating joy, etc.)
+てるてる坊主;照る照る坊主;照照坊主;照々坊主	てるてるぼうず		0	0	paper doll to which children pray for fine weather (usu. white, and shaped like a Buddhist priest)
+照れる	てれる	1	5	0	to be shy; to be bashful; to feel awkward; to feel embarrassed
+照れ屋	てれや		1	0	shy; a very shy person
+照れくさい;照れ臭い	てれくさい	i	0	0	embarrassing; awkward
+照会	しょうかい		6	0	inquiry; enquiry; query; reference
+照合	しょうごう		1	0	collation; comparison
+照射	しょうしゃ		4	0	irradiation; radiation; beaming|exposure (to light); illumination
+照射処理	しょうしゃしょり		0	0	lighting
+照射法	しょうしゃほう		0	0	irradiation
+照準	しょうじゅん		4	0	sight (e.g. of a gun); aim; alignment
+照度	しょうど		1	0	(intensity of) illumination; illuminance
+照りつける;照り付ける;照付ける	てりつける	1	0	0	to blaze down on; to beat down on; to shine down upon
+照明	しょうめい		7	0	illumination; lighting
+真魚鰹;鯧	まながつお;マナガツオ		0	1	butterfish (any fish of family Stromateidae, esp. species Pampus punctatissimus); harvestfish; rudderfish
+赤らめる;赧らめる	あからめる	1	0	0	to blush; to redden
+僧	そう		5	0	monk; priest|sangha (the Buddhist community)
+僧庵	そうあん		0	0	priest's hermitage
+僧庵生活	そうあんせいかつ		0	0	hermit life
+僧位	そうい		0	0	rank (of a monk)
+僧衣	そうい		0	0	priest's garb
+僧院	そういん		1	0	monastery; temple
+僧家	そうか		0	0	Buddhist temple
+僧形	そうぎょう		0	0	the form of a Buddhist priest; priestly attire
+僧号	そうごう		0	0	priest's religious name
+僧寺	そうじ		0	0	Buddhist priest; temple with a resident priest
+僧職	そうしょく		0	0	priesthood
+僧正	そうじょう		0	0	high Buddhist priest
+僧籍	そうせき		1	0	priesthood
+僧俗	そうぞく		0	0	priests and laymen
+僧体	そうたい		0	0	appearance of a Buddhist priest
+僧徒	そうと		0	0	priests; monks
+僧堂	そうどう		1	0	temple meditation hall or certain other temple structures
+僧尼	そうに		0	0	monks and nuns
+僧服	そうふく		0	0	priest's garb
+僧兵	そうへい		0	0	priest soldier; warrior monk
+僧門	そうもん		0	0	priesthood; Buddhism
+僧侶	そうりょ		6	0	priest; monk; bonze
+凧揚げ;たこ揚げ;凧あげ;凧上げ;たこ上げ	たこあげ		0	0	kite flying
+丁稚	でっち		0	0	apprentice; shop boy
+丁稚奉公	でっちぼうこう		0	0	apprenticeship
+弟子入り	でしいり		6	0	becoming a pupil (of); becoming an apprentice
+泥沼;ドロ沼	どろぬま=泥沼;ドロぬま=ドロ沼;でいしょう=泥沼		5	0	bog; marsh; swamp; quagmire|quandary; dire situation from which one cannot extricate oneself; imbroglio
+泥状	でいじょう		0	0	muddy
+泥水	どろみず;でいすい		1	0	muddy water|red-light district
+泥酔	でいすい		1	0	being dead drunk; drunken stupor
+泥炭	でいたん;すくも		1	0	peat
+泥土	でいど		0	0	mud
+泥濘	ぬかるみ;でいねい		0	1	quagmire; sludge; mud; slush
+溺愛	できあい		0	0	infatuation; adoration; blind love; doting (on a child)
+溺死	できし		0	0	death by drowning
+溺水	できすい		0	0	drowning
+伝	でん		0	0	legend; tradition|biography; life|method; way|horseback transportation and communication relay system used in ancient Japan
+伝音器	でんおんき		0	0	megaphone; speaking tube; sound box
+伝家	でんか		1	0	heirloom; trump card; last resort; family tradition
+伝奇	でんき		1	0	romance (fiction)
+伝奇小説	でんきしょうせつ		0	0	romance (fiction)
+伝奇的	でんきてき		0	0	legendary
+伝記	でんき		4	0	biography; life story
+伝記作者	でんきさくしゃ		0	0	biographer
+伝記物	でんきもの		0	0	biographical writings
+伝記文学	でんきぶんがく		0	0	biographical literature
+伝言板	でんごんばん		0	0	message board
+伝授	でんじゅ		1	0	(giving) instruction; initiation
+伝習	でんしゅう		0	0	undergoing training; learning
+伝書鳩;伝書バト	でんしょばと=伝書鳩;でんしょバト=伝書バト		0	0	carrier pigeon; homing pigeon
+伝承;傳承	でんしょう		4	0	handing down (information); legend; tradition; folklore
+伝承文学	でんしょうぶんがく		0	0	oral literature; folk literature
+伝世	でんせい		0	0	transmission from generation to generation
+伝声管	でんせいかん		0	0	speaking tube; voice pipe
+伝声器	でんせいき		0	0	speaking tube
+伝説	でんせつ		7	0	tradition; legend; folklore
+伝染	でんせん		6	0	contagion; infection
+伝染病	でんせんびょう		4	0	contagious disease; communicable disease; transmissible disease; infectious disease
+伝線	でんせん		0	0	run (in a stocking)
+伝奏	でんそう		0	0	delivering a message to the emperor
+伝送	でんそう		4	0	transmission; communication; circulation; dissemination
+伝送エラー	でんそうエラー		0	0	transmission error
+伝送ブロック終結	でんそうブロックしゅうけつ		0	0	end of transmission block; ETB
+伝送終了	でんそうしゅうりょう		0	0	end of transmission; EOT
+伝送制御拡張	でんそうせいぎょかくちょう		0	0	datalink escape; DLE
+伝送先	でんそうさき		0	0	destination (of transmission)
+伝送速度	でんそうそくど		0	0	transmission speed; baud rate
+伝送路	でんそうろ		0	0	line; transmission line; transmission path; transmission route
+伝達	でんたつ		6	0	transmission (e.g. news, chemical signals, electricity); communication; delivery; conveyance
+伝単	でんたん		0	0	propaganda leaflet
+伝統	でんとう		7	0	tradition; convention
+伝統的	でんとうてき		5	0	traditional; conventional
+伝導	でんどう		1	0	conduction; transmission
+伝導性	でんどうせい		0	0	conductivity
+伝導度	でんどうど		0	0	conductivity
+伝導率	でんどうりつ		0	0	conductivity
+伝道	でんどう		4	0	missionary work; proselytizing; preaching; evangelism
+伝道師	でんどうし		1	0	evangelist
+伝道者	でんどうしゃ		0	0	evangelist; evangelistic worker
+伝道集会	でんどうしゅうかい		0	0	evangelistic meeting
+伝道船	でんどうせん		0	0	missionary boat
+伝播	でんぱ;でんぱん		1	0	transmission; propagation; spread; circulation
+伝搬	でんぱん		0	0	transmission; propagation; spread
+伝票	でんぴょう		4	0	chit; sales slip; voucher
+伝聞	でんぶん		1	0	hearsay; rumor; rumour; report
+伝法	でんぼう;でんぽう		1	0	teaching Buddhism; rough person; bullying; ostentatious bravado
+伝法肌	でんぼうはだ		0	0	rough-and-tumble; bullying disposition
+伝来	でんらい		1	0	ancestral; hereditary; imported; transmitted
+伝令	でんれい		1	0	delivering an order; dispatch of an order|messenger; orderly; runner
+伝令者	でんれいしゃ		0	0	herald; orderly; messenger
+殿宇	でんう		0	0	shrine building
+殿下	でんか;てんが		5	0	your Highness; his Highness; her Highness
+殿閣	でんかく		0	0	palace
+殿軍	でんぐん		0	0	rear guard
+殿舎	でんしゃ		0	0	palace
+殿中	でんちゅう		0	0	in the palace
+殿堂	でんどう		4	0	palace; hall; shrine; temple|hall of fame
+でん粉;澱粉;殿粉	でんぷん;デンプン		0	1	starch
+澱粉質	でんぷんしつ		0	0	starchiness; starchy; farinaceous
+田園;田苑	でんえん;でんおん		7	0	the country; countryside; rural districts|cultivated land; fields
+田地	でんち;でんじ		0	0	farmland; rice field or paddy
+田畑;田畠	たはた;でんぱた;でんばた;たはたけ		6	0	fields (of rice and other crops)
+田んぼ;田圃;田ぼ;田畝	たんぼ=田んぼ,田圃,田ぼ;でんぽ=田圃,田畝;でんぼ=田圃,田ぼ,田畝		3	0	paddy field; farm
+電圧	でんあつ		6	0	voltage
+電圧計	でんあつけい		0	0	voltmeter
+電位	でんい		1	0	potential (electric)
+電位差計	でんいさけい		0	0	potentiometer; voltage measuring device
+電化	でんか		4	0	electrification
+電荷	でんか		1	0	electric charge; charge
+電荷結合素子	でんかけつごうそし		0	0	Charge-Coupled Device; CCD
+電解	でんかい		0	0	electrolysis; electrolytic
+電解コンデンサー	でんかいコンデンサー		0	0	electrolytic capacitor
+電解液	でんかいえき		0	0	electrolyte; electrolytic solution
+電解質	でんかいしつ		1	0	electrolyte
+電解槽	でんかいそう		0	0	electrolytic cell; electrolytic bath
+電界	でんかい		0	0	electric field
+電器	でんき		5	0	electric (goods)
+電機	でんき		5	0	electrical machinery; appliances
+電気	でんき		7	0	electricity|(electric) light
+電気スタンド	でんきスタンド		0	0	desk lamp; floor lamp; standard lamp
+電気ストーブ	でんきストーブ		0	0	electric heater
+電気会社	でんきがいしゃ		0	0	electric company
+電気回路	でんきかいろ		0	0	electric circuit
+電気機器	でんききき		0	0	electrical equipment; electrical machinery; electrical appliances
+電気工	でんきこう		0	0	electrician
+電気信号	でんきしんごう		0	0	electrical signal
+電気製品	でんきせいひん		4	0	electronic goods
+電気代	でんきだい		0	0	electric utility expense
+電気カミソリ;電気かみそり;電気剃刀	でんきカミソリ=電気カミソリ;でんきかみそり=電気かみそり,電気剃刀		0	0	electric razor
+電気抵抗	でんきていこう		0	0	electric resistance
+電気電子	でんきでんし		0	0	electrical and electronic
+電気分解	でんきぶんかい		1	0	electrolysis
+電気容量	でんきようりょう		0	0	capacitance
+電球	でんきゅう		6	0	light bulb
+電極	でんきょく		4	0	electrode
+電極電位	でんきょくでんい		0	0	electrode potential
+電撃	でんげき		4	0	electric shock|blitz; lightning attack|sudden and without warning; shocking
+電顕	でんけん		0	0	electron microscope
+電源	でんげん		7	0	source of electricity; electrical power|power (button on TV, etc.)
+電源を切る	でんげんをきる	5	0	0	to turn off power
+電源を入れる	でんげんをいれる	1	0	0	to turn on power
+電源供給	でんげんきょうきゅう		0	0	power supply
+電光	でんこう		4	0	lightning|electric illumination; light from an electric source
+電光石火	でんこうせっか		0	0	flash; instant; lightning (speed)
+電工	でんこう		1	0	electrician|electrical engineering|electric works (following company name)
+電算	でんさん		0	0	computer
+電算機	でんさんき		1	0	electronic computer
+電子	でんし		7	0	electron|electronic
+電子データ処理	でんしデータしょり		0	0	electronic data processing; EDP
+電子ブック	でんしブック		0	0	electronic book; e-book; ebook
+電子メール;電子メイル	でんしメール=電子メール;でんしメイル=電子メイル		3	0	email; e-mail; electronic mail
+電子レンジ	でんしレンジ		0	0	microwave oven
+電子化	でんしか		0	0	electronization; digitization; computerization
+電子回路	でんしかいろ		0	0	electronic circuit
+電子殻	でんしかく		0	0	electron shell
+電子計算機	でんしけいさんき		1	0	computer
+電子工学	でんしこうがく		1	0	electronic engineering; electronics
+電子資金振替	でんししきんふりかえ		0	0	electronic fund transfer; EFT
+電子辞書	でんしじしょ		0	0	electronic dictionary
+電子出版	でんししゅっぱん		0	0	electronic publishing
+電子素子	でんしそし		0	0	(electronic) element
+電子密度	でんしみつど		0	0	electron density
+電磁	でんじ		1	0	electromagnetic
+電磁気	でんじき		1	0	electromagnetism
+電磁石	でんじしゃく		1	0	electromagnet
+電車	でんしゃ		7	0	train; electric train
+電車賃	でんしゃちん		0	0	train fare
+電場	でんば;でんじょう		0	0	electric field
+電信	でんしん		4	0	telegraph
+電線	でんせん		6	0	electric line; electric cable; power cable|telephone line; telegraph wire
+電送	でんそう		1	0	electronic transmission (of data)
+電卓	でんたく		6	0	calculator (electronic); pocket calculator
+電断	でんだん		0	0	interruption of power
+電池	でんち		7	0	battery; cell
+電柱	でんちゅう		6	0	utility pole; power pole; telephone pole; telegraph pole
+電通大	でんつうだい		5	0	University of Electro-Communications
+電鉄	でんてつ		5	0	electric railway
+電灯;電燈	でんとう		6	0	electric light
+電動	でんどう		4	0	electric
+電動歯ブラシ	でんどうはブラシ		0	0	electric toothbrush
+電動発動機	でんどうはつどうき		0	0	electric motor
+電熱器	でんねつき		0	0	electrothermic equipment
+電脳	でんのう		0	0	computer|cyberbrain; digital brain
+電波	でんぱ;デムパ;デンパ		7	0	radio wave; reception; signal|saying strange things
+電波探知機;電波探知器	でんぱたんちき		0	0	radar
+電番	でんばん		0	0	telephone number; directory number
+電文	でんぶん		1	0	telegram
+電報	でんぽう		6	0	telegram
+電離	でんり		1	0	ionization; ionisation|electrolytic dissociation
+電離層	でんりそう		0	0	ionosphere
+電流	でんりゅう		6	0	electric current
+電流計	でんりゅうけい		0	0	amperometer
+電力	でんりょく		7	0	electric power
+電力供給	でんりょくきょうきゅう		0	0	power supply; power distribution
+電鈴	でんれい		0	0	electric bell
+電話	でんわ		7	0	telephone call; phone call|telephone (device); phone
+電話を切る;電話をきる	でんわをきる	5	0	0	to hang up; to end a telephone conversation
+電話回線	でんわかいせん		0	0	telephone line
+電話機	でんわき		4	0	telephone (device)
+電話局	でんわきょく		0	0	telephone company
+電話室	でんわしつ		0	0	telephone booth (indoor)
+電話線	でんわせん		1	0	telephone line
+電話中	でんわちゅう		0	0	during a telephone call; busy line
+電話帳	でんわちょう		5	0	telephone book; telephone directory
+電話調査	でんわちょうさ		0	0	telephone survey
+電話番号	でんわばんごう		3	0	telephone number
+電話付き	でんわつき		0	0	with a telephone
+電話網	でんわもう		0	0	telephone network
+凸坊	でこぼう		0	0	beetle-browed boy; mischief
+奈良時代;平城時代;寧楽時代	ならじだい		0	0	Nara period (710-794 CE)
+湧き出す;わき出す;沸き出す;涌き出す	わきだす	5	0	0	to gush out
+湧き上がる;沸き上がる;わき上がる;湧きあがる;沸きあがる;湧き上る;沸き上る;涌き上る;沸上がる	わきあがる	5	0	0	to boil up; to come to the boil; to seethe|to arise; to break out|to get excited; to be in uproar
+捧げる;献げる	ささげる	1	6	0	to lift up; to hold up; to hold above eye level|to give; to offer; to consecrate|to devote; to sacrifice; to dedicate
+捧持;奉持	ほうじ		0	0	bearing; presenting; holding up (emperor's picture)
+抱腹;捧腹	ほうふく		0	0	convulsions of laughter
+牧師	ぼくし		4	0	pastor; minister; clergyman; reverend
+牧場鳥	まきばどり;マキバドリ		0	1	meadowlark; field lark
+牧人	ぼくじん		0	0	shepherd; herdsman
+牧草	ぼくそう		4	0	pasture; grass
+牧草地	ぼくそうち		0	0	pasture; grassland; meadow
+牧畜	ぼくちく		6	0	stock-farming; livestock farming; cattle breeding
+牧畜業	ぼくちくぎょう		0	0	stock-farming; cattle breeding
+牧童	ぼくどう		0	0	herdboy; shepherd boy; young ranch hand; cowboy
+牧野	ぼくや		4	0	pasture land; ranch
+牧羊	ぼくよう		0	0	sheep farming
+牧羊者	ぼくようしゃ		0	0	sheep breeder; sheepman; shepherd
+麻;苧	あさ=麻;お		5	0	cannabis (Cannabis sativa); hemp (plant)|hemp (fiber); linen; flax; jute
+糧食	りょうしょく		1	0	provisions
+檜;檜木;桧;桧木	ひのき;ひ=檜,桧;ヒノキ		0	1	hinoki cypress (Chamaecyparis obtusa); Japanese cypress
+臀部	でんぶ		0	0	buttocks|gluteal; rear
+盧溝橋;蘆溝橋	ろこうきょう		0	0	Marco Polo Bridge (China)
+蝸牛;でんでん虫	かたつむり=蝸牛;かぎゅう=蝸牛;でんでんむし;カタツムリ		1	1	snail|cochlea
+諧声	かいせい		0	0	vocal harmony; harmonious voice; harmonious voices
+諧調	かいちょう		0	0	harmonious melody; harmony; unity; euphony
+諧謔	かいぎゃく		0	0	joke; jest; banter
+鱧	はも;はむ;ハモ		0	1	daggertooth pike conger (Muraenesox cinereus)|(in Northern Japan) conger eel; garden eel
+かぶり付く;噛り付く;齧り付く;齧りつく;かじり付く;噛りつく	かぶりつく=かぶり付く,噛り付く,齧り付く,齧りつく,噛りつく;かじりつく=噛り付く,齧り付く,齧りつく,かじり付く,噛りつく	5	0	1	to bite into; to sink one's teeth into|to stick to; to cling to; to hold on to
+齧歯類;げっ歯類	げっしるい		0	0	rodent
+旧型	きゅうがた;きゅうけい		1	0	old style; old type
+旧事	きゅうじ;くじ		0	0	past events; bygones
+旧年	きゅうねん;ふるとし		0	0	the old year; last year
+旧版	きゅうはん;きゅうばん		1	0	old edition
+顧客	こきゃく;こかく		7	0	customer; client; patron
+出所;出処;出どころ	しゅっしょ=出所,出処;でどころ;でどこ=出所,出処		4	0	origin; source; authority|birthplace|release from prison; discharge from prison|exit; point of departure|time to take action
+出水	しゅっすい;でみず		1	0	flood; freshet; inundation
+出盛り	でさかり;でざかり		0	0	best time for (corn, etc.); season (for fruit, etc.)
+出船	でふね;でぶね;しゅっせん		0	0	departure of a ship (from a port); setting sail|outgoing ship; ship leaving port
+出端	では		0	0	chance of going out; opportunity (to succeed)|musical accompaniment for an actor going on stage
+出鼻;出端;出ばな;出はな	でばな=出鼻,出端,出ばな;ではな=出鼻,出端,出はな		0	0	projecting part (of a headland, etc.)|moment of departure; (on the) point of going out|outset; start; beginning
+出来物	できもの		0	1	tumour; tumor; growth; boil
+出来物	できぶつ;でけもの		0	0	able man; fine man
+凧;紙鳶;紙凧	たこ=凧,紙凧;いかのぼり=凧,紙鳶;いか=凧,紙鳶;はた=凧		6	0	kite
+弟子	でし;ていし		7	0	pupil; disciple; adherent; follower
+伝言	でんごん		6	0	verbal message; word (from someone)
+凸凹	でこぼこ;とつおう;だくぼく		6	0	unevenness; roughness; ruggedness; bumpiness|inequality; imbalance; unevenness; difference
+牧場	ぼくじょう;まきば		7	0	farm (livestock); stock farm; ranch; station|pasture; meadow; grazing land
+恐れる;怖れる;畏れる;懼れる;惧れる	おそれる	1	6	0	to fear; to be afraid of
+河原;川原;磧	かわら		7	0	dry riverbed; river beach
+旧交;旧好	きゅうこう		1	0	old friendship
+旧棲;旧栖	きゅうせい		0	0	old home; former home; old nest
+勧める;薦める;奨める	すすめる	1	6	0	to recommend (someone to do); to advise; to encourage; to urge|to recommend (a book, someone for a position, etc.); to suggest|to offer (a drink, cigarette, seat, etc.)
+僧坊;僧房	そうぼう		0	0	priests' temple quarters
+照り焼き;照焼;照焼き;照り焼	てりやき		1	0	teriyaki (meat or fish marinated in sweet soy sauce and broiled)
+出会う;出逢う;出合う;出遭う;出あう	であう	5	6	0	to meet (by chance); to come across; to run across; to encounter|to meet (e.g. of rivers, highways, etc.)|to emerge and engage (an enemy)
+出入り口;出入口	でいりぐち		6	0	exit and entrance
+出かける;出掛ける	でかける	1	6	0	to go out (e.g. on an excursion or outing); to leave; to depart; to start|to be about to leave; to be just going out
+出稼ぎ;出かせぎ	でかせぎ		5	0	working away from home
+出そろう;出揃う	でそろう	5	1	0	to appear all together; to be all present
+伝唱;伝誦	でんしょう		0	0	tradition
+旧跡;古跡;旧蹟;古蹟	ふるあと=旧跡,古跡,旧蹟;きゅうせき=旧跡,旧蹟;こせき=古跡,古蹟		1	0	historic spot; historic remains; ruins
+故郷;ふる里;古里;旧里;故里	ふるさと;こきょう=故郷;きゅうり=旧里		7	1	home town; birthplace; native place; one's old home
+奉呈;捧呈	ほうてい		0	0	dedication; presentation; gift
+抱腹絶倒;捧腹絶倒	ほうふくぜっとう		0	0	laughing oneself into convulsions; splitting one's sides laughing; rolling with laughter
+寧ろ;寧	むしろ		5	1	rather; better; instead; if anything
+沸き起こる;湧き起こる;わき起こる;涌き起こる;沸き起る;湧き起る;涌き起る	わきおこる	5	1	0	to well up; to burst; to arise
+湧き出る;わき出る;涌き出る;沸き出る	わきでる	1	0	0	to gush forth
+湧く;涌く	わく	5	5	0	to well (up); to gush forth (of water); to spring out; to surge|to appear (esp. suddenly) (sweat, tears, etc.)|to feel emotions from (joy, bravery, etc.)|to hatch (esp. of parasitic insects, etc.)
+齧る;囓る;噛る	かじる	5	0	1	to gnaw; to nibble; to bite; to munch|to dabble in; to have a smattering of
+	ディズニー		3	0	Disney
+デモ隊	デモたい		3	0	demonstrators
+デ杯	デはい		0	0	Davis Cup
+旧派	きゅうは		4	0	old school; old style
+牧歌的	ぼっかてき		1	0	pastoral; idyllic
+照査	しょうさ		0	0	checking against (up); examining by reference; verification
+牧笛	ぼくてき		0	0	shepherds pipe
+デボン紀	デボンき		3	0	Devonian period
+伝動	でんどう		0	0	transmission (of motive power); drive; gearing
+電磁波	でんじは		1	0	electromagnetic wave
+電気釜	でんきがま		0	0	electric rice-cooker
+電気炉	でんきろ		1	0	electric furnace
+田夫野人	でんぷやじん		0	0	rustic; boor; hick
+田租	でんそ		0	0	farm tariff; rice field tax
+出しゃばる	でしゃばる	5	0	1	to intrude; to butt in; to meddle|to be forward; to be self-assertive; to show off; to be pushy
+	です		3	0	be; is
+電子送稿システム	でんしそうこうシステム		0	0	Electronic Data Interchange; EDI system; text transmission system
+田楽	でんがく		1	0	ritual music and dancing in shrines and temples|rice dance; rice festival|tofu (or fish, etc.) baked and coated with miso|turning something in the manner one would use to cook dengaku-doufu on both sides
+でんぐり返る	でんぐりがえる	5	0	0	to turn a somersault; to turn over (topsy-turvy); to turn head over heels
+出来す;出かす	でかす	5	0	0	to do; to commit; to accomplish; to achieve
+電飾	でんしょく		0	0	decorative lights; illumination
+田麩;田ぶ;田麸	でんぶ		0	1	fish floss; finely shredded and seasoned fish
+電気工学	でんきこうがく		0	0	electrical engineering
+電子工学者	でんしこうがくしゃ		0	0	electronics engineer
+寧日	ねいじつ		0	0	peaceful day
+糧道	りょうどう		0	0	supply line; supply of provisions
+	デミ		2	0	demi-
+湧出;涌出	ゆうしゅつ;ようしゅつ		1	0	gushing out; welling up; springing up
+	ディスコン		0	0	discontinue(d)|disk controller
+出合い頭;出会い頭;出合頭;出会頭	であいがしら		1	0	in passing another (esp. colliding with oncoming traffic, bumping into a person); the moment two persons or objects meet
+湧き水;涌き水;わき水	わきみず		0	0	spring water
+湧出量	ゆうしゅつりょう		0	0	output
+伝受	でんじゅ		0	0	being initiated (e.g. into the arts); receiving instruction
+伝染性	でんせんせい		0	0	contagiousness
+伝統主義	でんとうしゅぎ		0	0	traditionalism
+伝統主義者	でんとうしゅぎしゃ		0	0	traditionalist
+泥中	でいちゅう		0	0	in the mud or mire
+泥火山	でいかざん		0	0	mud volcano
+泥板岩	でいばんがん		0	0	shale
+泥炭地	でいたんち		0	0	peatland; peatlands; peat bog
+泥道;泥路	どろみち;でいろ=泥路		0	0	muddy road
+水鶏;秧鶏	くいな;クイナ		0	1	rail (any bird of family Rallidae, esp. the water rail, Rallus aquaticus)
+巧技	こうぎ		0	0	skill; fine workmanship
+巧知	こうち		0	0	skill; cleverness
+巧遅	こうち		0	0	elaborate but slow execution; polished but slow work
+巧緻	こうち		0	0	elaborate; exquisite; detailed
+照尺	しょうしゃく		0	0	sight (of a firearm)
+照応	しょうおう		0	0	correspondence; being in accordance with; anaphora
+照明弾	しょうめいだん		0	0	a flare
+照明器具	しょうめいきぐ		0	0	lighting equipment
+照明器	しょうめいき		0	0	lighting equipment
+照れ性	てれしょう		0	0	bashful; shy
+照り返し;照りかえし	てりかえし		1	0	reflection; reflected light; reflected heat; glare
+照り雨	てりあめ		0	0	sunshower
+照度計	しょうどけい		0	0	illuminometer; luminometer; illuminance meter
+照星	しょうせい		0	0	bead or front sight of a firearm
+照葉狂言	てりはきょうげん		0	0	type of theater which combines elements of noh, kyogen, and kabuki with dances and popular songs (theatre)
+照れ隠し;てれ隠し	てれかくし		0	0	hiding one's embarrassment
+照影	しょうえい		0	0	portrait
+照覧	しょうらん		0	0	seeing clearly
+照臨	しょうりん		0	0	looking down (from the heavens); visit of a high-ranking person
+電子音楽	でんしおんがく		0	0	electronic music
+電子郵便	でんしゆうびん		0	0	electronic mail service; e-mail service; electronic mail system; e-mail system|letter facsimile service operated by Japan Post
+電子管	でんしかん		0	0	electron tube
+電子銃	でんしじゅう		0	0	electron gun
+電子頭脳	でんしずのう		0	0	electronic brain
+電子顕微鏡	でんしけんびきょう		1	0	electron microscope
+電力計	でんりょくけい		0	0	wattmeter
+電力債	でんりょくさい		0	0	electric company bond
+電力輸送	でんりょくゆそう		0	0	electric power transmission
+電気化学	でんきかがく		0	0	electrochemistry
+電気毛布	でんきもうふ		0	0	electric blanket
+電気自動車	でんきじどうしゃ		0	0	electric car; electric vehicle
+電気伝導	でんきでんどう		0	0	electrical conduction
+電気屋	でんきや		0	0	electric appliance store
+電気洗濯機	でんきせんたくき		0	0	electric washing machine
+電気時計	でんきどけい		0	0	electric clock
+電気陰性度	でんきいんせいど		0	0	electronegativity
+電気掃除機	でんきそうじき		0	0	electric vacuum cleaner
+電気量	でんきりょう		0	0	electric charge; quantity of electricity
+電気椅子	でんきいす		0	0	electric chair
+電気溶接	でんきようせつ		0	0	electric welding
+電気機関車	でんききかんしゃ		0	0	electric locomotive
+電気器具	でんききぐ		1	0	electrical appliance
+電光掲示板	でんこうけいじばん		0	0	electric noticeboard; electric scoreboard; electric bulletin board
+電位差	でんいさ		0	0	(electric) potential difference
+電命	でんめい		0	0	telegraphed instructions
+電波天文学	でんぱてんもんがく		0	0	radio astronomy
+電波法	でんぱほう		0	0	the Radio Law
+電波星	でんぱせい		0	0	radio star
+電波望遠鏡	でんぱぼうえんきょう		1	0	radio telescope
+電波管理	でんぱかんり		0	0	radio wave regulation
+電信局	でんしんきょく		0	0	telegraph office
+電信柱;電しんばしら	でんしんばしら		0	0	telephone pole
+電信為替	でんしんかわせ		0	0	telegraphic transfer
+電信機	でんしんき		0	0	a telegraph
+電送写真	でんそうしゃしん		0	0	phototelegram
+電動機	でんどうき		0	0	electric motor
+電探	でんたん		0	0	radar
+電略	でんりゃく		0	0	abbreviation used in a telegram
+電報料	でんぽうりょう		0	0	telegram charge
+電蓄	でんちく		0	0	electric gramophone
+電話口	でんわぐち		1	0	telephone receiver; telephone mouthpiece|making a telephone call; receiving a telephone call
+電話料	でんわりょう		0	0	telephone charge
+電路	でんろ		0	0	electrical circuit
+電磁場	でんじば		0	0	electromagnetic field
+電撃作戦	でんげきさくせん		0	0	blitzkrieg tactics
+電熱	でんねつ		0	0	electric heat
+電源開発	でんげんかいはつ		4	0	development of electrical power resources
+電請	でんせい		0	0	wire (one's government) for instructions
+電鋳	でんちゅう		0	0	electroforming
+電機子	でんきし		0	0	armature
+糧秣	りょうまつ		0	0	military provisions and cavalry horse fodder
+出たて;出立て	でたて		0	0	right after coming out; just graduated
+出だし;出出し;出々し	でだし		0	0	start; beginning
+出っ尻	でっちり		0	0	protruding buttocks; big butt
+出好き	でずき;ですき		0	0	gadabout
+出来不出来	できふでき		0	0	uneven results
+出来損ない;出来そこない;でき損ない;出来損い;でき損い	できそこない		0	0	failure; defective article; dead loss; botch|good-for-nothing; worthless person; flop
+出始め	ではじめ		0	0	first appearance (of the season)
+出ずっぱり;出突っ張り;出ずっ張り	でずっぱり;でづっぱり=出突っ張り		0	0	being on stage without respite; performing continuously|staying out the entire time; being in attendance continuously (e.g. at a meeting)
+出歯亀;出歯かめ	でばかめ;でばがめ=出歯亀		0	0	voyeur; Peeping Tom
+桧皮;檜皮	ひわだ;ひはだ		0	0	cypress bark
+桧皮葺;桧皮葺き;桧皮ぶき;檜皮葺き;檜皮葺	ひわだぶき		0	0	cypress bark roof; hinoki bark thatching
+檜舞台;桧舞台;ひのき舞台;ヒノキ舞台	ひのきぶたい=檜舞台,桧舞台,ひのき舞台;ヒノキぶたい=ヒノキ舞台		0	0	stage made of Japanese cypress (in noh, kabuki, etc.)|the limelight; the big stage; the big time
+勧善懲悪小説	かんぜんちょうあくしょうせつ		0	0	(Edo-period) didactic novel or fiction
+勧業博覧会	かんぎょうはくらんかい		0	0	industrial fair or exposition
+牧夫	ぼくふ		0	0	herdsman
+牧牛	ぼくぎゅう		0	0	pasturing cattle
+牧民	ぼくみん		0	0	governing
+牧羊犬	ぼくようけん		0	0	sheepdog
+牧羊地	ぼくようち		0	0	pasture or grazing land
+牧地	ぼくち		0	0	pasture or grazing land
+牧者	ぼくしゃ		0	0	herdsman; ranch hand
+牧舎	ぼくしゃ		1	0	barn; stable
+牧神	ぼくしん		0	0	god of shepherds, herdsmen, flocks and herds; Pan; Faunus
+牧師館	ぼくしかん		0	0	parsonage; rectory; vicarage
+牧歌	ぼっか		0	0	shepherd's song|pastoral poem; pastoral song; pastoral; bucolic
+木偶の坊;でくの坊	でくのぼう		0	0	wooden doll|blockhead; good-for-nothing
+溺死体	できしたい		0	0	drowned body
+溺死者	できししゃ		0	0	drowned person
+田夫	でんぷ		0	0	peasant
+田野	でんや		0	0	cultivated fields; countryside
+田紳	でんしん		0	0	country gentleman
+田園風景	でんえんふうけい		0	0	rural landscape
+田園都市	でんえんとし		1	0	rural or garden city
+田園詩	でんえんし		0	0	pastoral poem
+田園詩人	でんえんしじん		0	0	pastoral poet
+田楽刺し	でんがくざし		0	0	skewering
+好走;巧走	こうそう		1	0	good run; fine running; running well
+早苗;秧	さなえ		1	0	rice seedling
+僧都	そうず		0	0	Buddhist priest
+僧帽弁	そうぼうべん		0	0	mitral valve; bicuspid valve
+でっち上げる;捏ち上げる;捏っち上げる	でっちあげる	1	0	0	to fabricate; to invent; to make up (a story); to hoax|to cobble up; to put together in a hurry
+照り上がる	てりあがる	5	0	0	to become bright with sunlight following a shower
+照り込む	てりこむ	5	0	0	to shine into or upon
+照らし合わせる	てらしあわせる	1	1	0	to check; to compare
+照り映える	てりはえる	1	0	0	to shine; to glow
+出外れる	ではずれる	1	0	0	to be or lie just outside of
+出来すぎる;出来過ぎる	できすぎる	1	0	0	to be too much; to be too good to be true
+捧げ物;奉げ物	ささげもの		0	0	offering; sacrifice
+僧伽	そうぎゃ		0	0	sangha (the Buddhist community)
+照り	てり		1	0	sunshine; dry weather; luster; lustre
+湧水	ゆうすい		4	0	spring; welling of water
+顧みて他を言う	かえりみてたをいう	5	0	0	to give an evasive answer
+勧銀	かんぎん		0	0	hypothecary bank
+旧軍人	きゅうぐんじん		0	0	ex-soldier
+巧と拙	こうとせつ		0	0	skillfulness and clumsiness
+巧を誇る	こうをほこる	5	0	0	to be of excellent workmanship
+顧問団	こもんだん		0	0	advisory body; think tank
+照映	しょうえい		0	0	portrait
+照合の上	しょうごうのうえ		0	0	after checking up
+照射野	しょうしゃや		0	0	irradiation field (of X-rays)
+巧まぬ	たくまぬ		0	0	natural; artless; guileless
+出	で		5	0	coming out; going out; outflow; efflux|attending (work); appearing (on stage); one's turn to go on|start; beginning|origins; background; person (or item) originating from ...; graduate of ...|architectural member that projects outward
+泥の像	でいのぞう		0	0	mud image
+手数入り	でずいり		0	0	display of a champion in the ring
+田家	でんか		0	0	rural cottage
+電気で動く	でんきでうごく	5	0	0	to run by electricity
+電気の球	でんきのたま		0	0	electric (light) bulb
+電気を帯びる	でんきをおびる	1	0	0	to be charged with electricity
+田作	でんさく		0	0	rice-field tilling
+伝染を防ぐ	でんせんをふせぐ	5	0	0	to prevent infection
+電算	でんそろ		1	0	electronic calculator combined with a soroban
+電停	でんてい		0	0	tram stop
+電灯をつける;電灯を点ける	でんとうをつける	1	0	0	to turn on an electric light; to switch on a light
+電動式	でんどうしき		0	0	electrically operated; electric powered
+電報局	でんぽうきょく		0	0	telegraph office
+電報を打つ	でんぽうをうつ	5	0	0	to send a telegram
+電話がかかってくる;電話が掛かってくる;電話が掛かって来る	でんわがかかってくる	k	0	0	to get a phone call
+電話をかける;電話を掛ける	でんわをかける	1	0	0	to telephone; to make a phone call
+電話を引く	でんわをひく	5	0	0	to install a telephone
+伝達特性	でんたつとくせい		0	0	transfer characteristic
+伝達関数	でんたつかんすう		0	0	transfer function
+	デストロイヤー		0	0	destroyer
+	デュエル		0	0	duel
+	ディスペル;デスペル		0	0	dispel (esp. magic or potion used to return one's character to normal status in an RPG, etc.)
+	デス		0	0	death|death metal
+ＤＲＳ理論	ディーアールエスりろん		0	0	discourse representation structure theory
+データタイプ理論	データタイプりろん		0	0	data type theory
+	デニる	5	0	0	to eat at Denny's
+顧問弁護士	こもんべんごし		0	0	legal adviser; legal advisor; corporation lawyer; family lawyer
+照会先	しょうかいさき		0	0	reference (e.g. for a job)
+照準器	しょうじゅんき		0	0	sighting device; sights
+伝承叙事詩	でんしょうじょじし		0	0	oral epic
+伝導体	でんどうたい		0	0	conductor; transmitter
+電化製品	でんかせいひん		0	0	electrical appliances; electric appliances
+電気系統	でんきけいとう		0	0	electrical system
+電気装置	でんきそうち		0	0	electrical device; electrical equipment
+電気料金	でんきりょうきん		0	0	electricity charges; power rates
+電気冷蔵庫	でんきれいぞうこ		0	0	electric refrigerator; fridge
+電子音	でんしおん		0	0	electronic sound
+電磁調理器	でんじちょうりき		0	0	induction cooker; electromagnetic cooker
+電鉄会社	でんてつがいしゃ		0	0	(electric) railroad company
+電力会社	でんりょくがいしゃ		0	0	(electric) power company
+電力需要	でんりょくじゅよう		0	0	demand for (electric) power
+でっち上げ;捏ち上げ;捏っち上げ	でっちあげ		0	0	fabrication; put-up job; trumped-up story; frame-up
+旧館	きゅうかん		0	0	old building; older building
+照葉樹林	しょうようじゅりん		1	0	evergreen (glossy-leaved) forest
+泥流	でいりゅう		0	0	(volcanic) mud flow
+齧歯目;げっ歯目	げっしもく		0	0	Rodentia; order comprising the rodents
+木偶	でく		0	0	wooden figure; wooden doll; puppet|blockhead; good-for-nothing; fool
+	ディスクリート		0	0	discrete (semiconductor device)
+デオキシリボ核酸	デオキシリボかくさん		0	0	deoxyribo nucleic acid; DNA
+	デザインイン		0	0	design-in
+	デリバティブ		0	0	derivatives; derivative
+ディーゼル機関車	ディーゼルきかんしゃ		0	0	diesel locomotive
+ディーゼル電気車	ディーゼルでんきしゃ		0	0	diesel electric car
+デジタル計算機	デジタルけいさんき		0	0	digital computer
+デジタル時計	デジタルどけい		0	0	digital watch; digital clock
+デジタル通信	デジタルつうしん		0	0	digital communication
+デヒドロコール酸	デヒドロコールさん		0	0	dehydrocholic acid
+デヒドロ酢酸	デヒドロさくさん		0	0	dehydroacetic acid
+デポジット制度	デポジットせいど		0	0	deposit system
+デモンストレーション効果	デモンストレーションこうか		0	0	demonstration effect
+デモ行進	デモこうしん		0	0	demonstration parade
+デュラム小麦	デュラムこむぎ;デュラムコムギ		0	0	durum wheat (Triticum durum, Triticum turgidum durum)
+デリス剤	デリスざい		0	0	derris compound
+デルファイ法	デルファイほう		0	0	Delphi technique
+デルフト焼き	デルフトやき		0	0	Delftware (ceramics)
+デング熱	デングねつ		0	0	dengue fever
+	ディスラプト		0	0	disrupt(ion)
+	データマイニング;データ・マイニング		0	0	data mining
+	データモデリング;データ・モデリング		0	0	data modelling; data modeling
+	ディフェンダー		0	0	defender
+捧げ銃;ささげ銃	ささげつつ		0	0	presenting arms
+	デューティ		0	0	duty
+	ディルド		0	0	dildo
+	デューディリジェンス;デュー・ディリジェンス		0	0	due diligence
+	ディリジェンス		0	0	diligence
+出る杭は打たれる	でるくいはうたれる		0	0	the nail that sticks out gets hammered down; people that stick out too much get punished|tall trees catch much wind; people that excel at something become disliked
+データ転送速度	データてんそうそくど		0	0	data-transfer rate
+	ディスカウントキャッシュフロー;ディスカウント・キャッシュ・フロー		0	0	discounted cash flow
+	ディフェンディングチャンピオン;ディフェンディング・チャンピオン		0	0	defending champion
+	デイサービス;デーサービス;デイ・サービス;デー・サービス		0	0	nursing in the home by visiting nurses
+	デイトレーダー;デートレーダー;デイ・トレーダー;デー・トレーダー		0	0	day trader
+	デジタルコンテンツ;デジタル・コンテンツ		0	0	digital content
+	デジタルハイビジョン;デジタル・ハイビジョン		0	0	digital Hi-Vision; digital HDTV
+デジタル写真	デジタルしゃしん		0	0	digital photography; digital picture
+	デビットカード;デビット・カード		0	0	debit card
+	デフレスパイラル;デフレ・スパイラル		0	0	deflationary spiral
+	デルタフォース;デルタ・フォース		0	0	Delta Force (US)
+顧客ニーズ	こかくニーズ		0	0	customer needs
+顧客ベース	こかくベース		0	0	customer base
+顧客満足度	こきゃくまんぞくど		0	0	(degree of) customer satisfaction
+出稼ぎ労働者	でかせぎろうどうしゃ		0	0	migrant worker; economic nomad
+出会い系サイト	であいけいサイト		0	0	online dating Web site
+電気ショック	でんきショック		0	0	electric shock
+電気的筋肉刺激	でんきてききんにくしげき		0	0	electric muscle stimulation; EMS
+電子データ交換	でんしデータこうかん		0	0	electronic data interchange; EDI
+電子メールアカウント	でんしメールアカウント		0	0	e-mail account
+電子メールアドレス	でんしメールアドレス		0	0	e-mail address
+電子メールウイルス	でんしメールウイルス		0	0	e-mail virus
+電子メールサーバー	でんしメールサーバー		0	0	e-mail server
+電子決済	でんしけっさい		0	0	electronic payment
+電子財布	でんしさいふ		0	0	e-wallet; electronic wallet
+電子支払い	でんししはらい		0	0	electronic payment
+電子署名	でんししょめい		0	0	e-signature; electronic signature
+電子商取引	でんししょうとりひき		0	0	e-commerce; electronic commerce
+電子納税申告	でんしのうぜいしんこく		0	0	electronic tax filing
+電子番組ガイド	でんしばんぐみガイド		0	0	electronic program guide (programme); EPG
+電信送金	でんしんそうきん		0	0	wire transfer
+電力危機	でんりょくきき		0	0	power crisis
+電力小売り	でんりょくこうり		0	0	power retailing
+電力不足	でんりょくぶそく		0	0	electricity shortage
+電話ボックス	でんわボックス		0	0	telephone booth; telephone box
+電話会社	でんわがいしゃ		0	0	telecommunications company; telco
+電話交換局	でんわこうかんきょく		0	0	telephone switching station; telephone exchange; central office
+電話世論調査	でんわせろんちょうさ		0	0	telephone poll
+旧漢字	きゅうかんじ		0	0	old-style kanji
+	ディスコダンス;ディスコ・ダンス		0	0	disco dancing
+	ディーゼルエンジン;ディーゼル・エンジン		0	0	diesel engine
+電子ブルー	でんしブルー		0	0	electric blue (colour, color)
+電子機器	でんしきき		0	0	electronic device; electronic equipment; electronics
+巧む	たくむ	5	0	0	to devise; to plot; to plan
+	でなければ;でないと		3	0	without; but if; otherwise; or else
+照り輝く	てりかがやく	5	0	0	to shine brilliantly
+電着	でんちゃく		0	0	electrodeposition
+照明灯	しょうめいとう		0	0	light used for brightly lighting up a plaza, building, etc.
+糧;粮	かて;りょう;かりて		0	0	food; provisions|nourishment (mental, spiritual, etc.); sustenance (e.g. of one's life); source of encouragement
+電気ショート	でんきショート		0	0	electrical short circuit
+牧	まき		0	0	pasture; grazing land
+	デジカメ;ディジカメ		0	0	digital camera
+勧進相撲	かんじんずもう		0	0	fund-raising tournaments of Edo period
+電車道相撲	でんしゃみちすもう		0	0	railroading an opponent straight out of the ring
+けりを付ける;鳧を付ける	けりをつける	1	0	1	to settle; to finish; to bring to an end
+泥岩;でい岩	でいがん		0	0	mudstone
+泥地	でいち;どろち		0	0	mud; bog
+	デモる	5	0	0	to demonstrate (e.g. in the streets)
+	デジタルデバイド;デジタルディバイド;デジタル・デバイド;デジタル・ディバイド		0	0	digital divide
+	ディメトロドン		0	0	dimetrodon
+では無いか	ではないか		3	1	isn't it?|let's ...; why don't we ...; how about we ...; shouldn't we ...
+出バン	でバン;デバン		0	1	unloading goods from a container truck, etc.
+	デマメール		0	0	email spreading rumors and false stories (rumours)
+	デリバリーヘルス;デリバリー・ヘルス		0	0	prostitution; call girl business
+	でんと		0	0	imposingly; heavily; conspicuously; in a dignified manner
+	で;にて		3	0	at; in|at; when|by; with|and then; so|and; then
+電子線	でんしせん		0	0	electron beam
+旧套墨守	きゅうとうぼくしゅ		0	0	clinging to old customs; adhering to old traditions
+巧遅拙速	こうちせっそく		0	0	better being rough and ready than slow and elaborate; better being brisk and sharp than slow and prudent
+電界放出	でんかいほうしゅつ		0	0	field emission (electric)
+	でさえ;ですら		3	0	even|but; however
+	デューク		0	0	duke
+旨くやる;巧くやる;甘くやる	うまくやる	5	0	1	to manage something successfully; to be successful
+電光ニュース	でんこうニュース		0	0	illuminated sign spelling out news items
+田園都市開発	でんえんとしかいはつ		0	0	garden-town development; rural city development; urban sprawl
+電食;電喰	でんしょく		0	0	electrolytic corrosion
+旧幕時代	きゅうばくじだい		0	0	the shogunate period; the days of the shogunate regime
+旧弊打破	きゅうへいだは		0	0	breaking down antiquated notions; abandoning old-time ways; correcting long-standing abuses
+出前講師	でまえこうし		0	0	lecturer on demand; guest speaker on demand
+電光一閃	でんこういっせん		0	0	flash of lightning
+電光朝露	でんこうちょうろ		0	0	fleeting; evanescent
+	だが;ですが		3	0	but; however; (and) yet; nevertheless
+電気技術者	でんきぎじゅつしゃ		0	0	electrical engineer; electrician
+	デイケア;デーケア;デイ・ケア;デー・ケア		0	0	day care
+凸ピン;凸ぴん	でこピン=凸ピン;でこぴん=凸ぴん;デコピン		0	1	finger flick to the forehead
+	デジタルアーカイブ;デジタル・アーカイブ		0	0	digital archive
+旧市	きゅうし		0	0	old town; former town
+	ディンゴ		0	0	dingo (Canis (lupus) dingo)
+出来っこない	できっこない		0	1	can never be able to
+檜葉;桧葉	ひば;ヒバ		0	0	hinoki leaf|hiba false arborvitae (species of cypress, Thujopsis dolabrata)|small ornamental false cypress (i.e. a variety of hinoki or a related species)
+ＤＨ	ディーエイチ;ディーエッチ		0	0	designated hitter; DH
+ＤＪ	ディージェー		0	0	DJ; disc jockey
+ＤＤＴ	ディーディーティー		0	0	dichlorodiphenyl-trichloro-ethane; DDT
+	ディーピーイー		0	0	film processing (developing, printing, enlarging); DPE
+	デシメートル		0	0	decimeter
+	デシリットル		0	0	deciliter; decilitre; dl
+	デュアルモードシステム;デュアル・モード・システム		0	0	dual mode system
+デリンジャー現象	デリンジャーげんしょう		0	0	Dellinger phenomenon
+電磁気学	でんじきがく		0	0	electrodynamics; electromagnetism
+苧環;小田巻	おだまき;オダマキ		0	1	fan columbine (Aquilegia flabellata)|hemp yarn wound into a hollow ball|egg custard dish on a base of udon noodles
+	ディスレクシア;ディスレキシア		0	0	dyslexia
+	ディスアセンブル		0	0	disassemble
+電磁弁	でんじべん		0	0	electromagnetic valve; solenoid valve
+電子メディア	でんしメディア		0	0	electronic media; digital media
+筧	かけひ		0	0	open water pipe; conduit
+電気カーペット	でんきカーペット		0	0	electrically heated carpet
+で御座る;でご座る	でござる	5	0	1	be; is
+	ディスクール		0	0	discourse
+	デジャブ;デジャヴュ;デジャビュ;デジャウ;ディジャブ;ディジャヴ;デジャ・ブ;デジャ・ヴュ;デジャ・ビュ;デジャ・ウ;ディジャ・ブ;ディジャ・ヴ		0	0	déjà vu; deja vu; feeling of having seen or experienced something before
+出やすい	でやすい	i	0	0	tending to break out or project easily
+デーン人	デーンじん		0	0	Danish person; Danes; Dane
+電話会議	でんわかいぎ		0	0	phone conference; conference call
+鳧;計里	けり;ケリ		0	1	gray-headed lapwing (Microsarcops cinereus); grey-headed lapwing
+電磁誘導	でんじゆうどう		0	0	electromagnetic induction
+電源装置	でんげんそうち		0	0	power supply (device)
+照り合う	てりあう	5	0	0	to shed light on each other
+	デートレイプ;デート・レイプ		0	0	date rape
+でも無い	でもない	i	3	1	it is not (like that) either
+	でもある	5	3	0	to also be (implies that as well as the earlier stated this is also the case)|to be ... or something
+	ではある	5	0	0	to be (in contrast to something that is not the case)
+盧溝橋事件;蘆溝橋事件	ろこうきょうじけん		0	0	Marco Polo Bridge Incident (July 7, 1937)
+電気通信	でんきつうしん		0	0	telecommunications
+旧交を温める	きゅうこうをあたためる	1	0	0	to renew old friendship
+	デカブリスト		0	0	Decembrist (19th century Russian revolutionary)
+電気蓄音機	でんきちくおんき		0	0	electric gramophone; record player
+	デサリュージョン;デスィリュージョン		0	0	disillusion
+	デカップラ		0	0	decoupler
+電気こんろ;電気焜炉	でんきこんろ		0	0	electric cooking stove; electric heater
+電気アイロン	でんきアイロン		0	0	electric iron
+梯梧;梯姑	でいご;でいこ;デイゴ;デイコ		0	1	Indian coral tree (Erythrina variegata)
+旧婚旅行	きゅうこんりょこう		0	0	second honeymoon
+旧石器	きゅうせっき		0	0	paleolith
+伝言ゲーム	でんごんゲーム		0	0	Chinese whispers; telephone (game)
+	デカチン;でかちん		0	0	large penis; huge dick
+電視	でんし		0	0	television
+電視台	でんしだい		0	0	(Chinese) television station
+	デコポン		0	0	dekopon (Citrus reticulata Siranui); sumo mandarin; sumo citrus
+	デーヴァナーガリー;デーバナーガリー		0	0	Devanagari (script)
+デパ地下	デパちか;デパチカ		3	0	basement of a department store (where foodstuffs are usually sold)
+	デパレス		0	0	restaurant inside a department store
+できるだけ早く;出来るだけ早く	できるだけはやく		3	0	as soon as possible
+ＤＶＤビデオ	ディーブイディービデオ		0	0	Digital Versatile Disc video; DVD video
+旧ソ連圏	きゅうソれんけん		0	0	former Soviet bloc
+旧ソ連圏諸国	きゅうソれんけんしょこく		0	0	member states of the former Soviet bloc
+デブ専;でぶ専	デブせん=デブ専;でぶせん=でぶ専;デブセン		0	0	chubby chaser; person attracted to overweight people
+	デリヘル		0	0	prostitution; call girl business
+電撃的	でんげきてき		0	0	sudden; lightning; immediate; shocking
+デジタル放送	デジタルほうそう		0	0	digital broadcasting
+苧;苧麻;真麻;真苧	からむし=苧,苧麻;むし=苧;ちょま=苧麻;まお=苧麻,真麻,真苧;カラムシ		0	1	ramie (Boehmeria nivea var. nipononivea)
+	デマケーション		0	0	demarcation
+	デマケ		0	0	demarcation
+巧言令色鮮し仁;巧言令色少なし仁;巧言令色すくなし仁	こうげんれいしょくすくなしじん		0	0	those who resort to blandishments and fawning smiles are apt to lack compassion
+	ディスカバリー		0	0	discovery
+出る所に出る;出るところに出る	でるところにでる	1	0	0	to go wherever one has to go (to get a matter settled, e.g. the court)
+出る幕ではない	でるまくではない		0	0	it is none of one's business; it is not one's place to say (do) something
+伝家の宝刀を抜く	でんかのほうとうをぬく	5	0	0	to employ one's secret weapon; to play one's trump card; to use the ace up one's sleeve
+電子部品	でんしぶひん		3	0	electronic parts (components)
+	ではまた;じゃまた		0	0	see you later; goodbye; sincerely
+電子投票	でんしとうひょう		0	0	electronic voting; e-voting
+	であれ		0	0	even if|(it doesn't matter) whether (A or B or ...); whatever|should
+旧渡辺派	きゅうわたなべは		0	0	Former Watanabe Faction (of the LDP)
+でかい顔をする	でかいかおをする	s	0	0	to act self-importantly; to be arrogant; to be high-handed; to puff up
+捧げ持つ;ささげ持つ	ささげもつ	5	0	0	to hold something reverently with both hands
+デジ一	デジいち;デジイチ		0	1	digital single lens reflex camera; digital SLR camera
+	でありなさい		0	0	please be ...
+	でなければならない;でなければいけない;でなければならぬ		3	0	having to be; must be; should be; ought to be
+	デカンタージュ;デキャンタージュ		0	0	decanting (of wine, etc.)
+伝統文化	でんとうぶんか		3	0	traditional culture
+電話加入者	でんわかにゅうしゃ		0	0	telephone subscriber; telephone customer
+電話料金	でんわりょうきん		0	0	telephone fee; telephone service charge
+電話線貸与	でんわせんたいよ		0	0	leased telephone line
+電話対話	でんわたいわ		0	0	telephone dialogue
+電報為替	でんぽうがわせ;でんぽうかわせ		0	0	telegraphic remittance
+	ディクテーション		0	0	dictation
+デキ婚;でき婚;出来婚	デキこん=デキ婚;できこん=でき婚,出来婚		0	0	marriage due to unintended pregnancy; shotgun wedding
+	ディスチャージ		0	0	discharge
+ＤＶＤ	ディーブイディー		0	0	digital versatile disc; DVD
+データ形式	データけいしき		0	0	data format
+電子掲示板	でんしけいじばん		0	0	bulletin board system; BBS
+ＤｏＳ攻撃	ディーオーエスこうげき		0	0	denial-of-service (DoS) attack
+でなくて何だろう	でなくてなんだろう		0	1	if not ... then what is it?; (this) is nothing other than ...; (it) must be ...; (it) is definitely ...
+デカルト座標	デカルトざひょう		0	0	Cartesian coordinates; rectangular coordinates
+電気伝導率	でんきでんどうりつ		0	0	electrical conductivity
+	ディシプリン		0	0	discipline
+檜扇;桧扇	ひおうぎ		0	0	formal folding fan made of hinoki cypress|blackberry lily (Belamcanda Chinensis); leopard lily; leopard flower
+	ディープスロート		0	0	deep throat (i.e. a concealed informant)|deep throat (i.e. deeply penetrative fellatio)
+繧繝;暈繝	うんげん;うげん		0	0	ungen; method of dyeing in which a color repeatedly goes from dense to diffuse, diffuse to dense; used in Buddhist pictures, temple ornaments, etc., during the Nara and Heian periods
+勧請	かんじょう		0	0	praying for the coming of a deity|ceremonial transfer of a divided tutelary deity to a new location
+臧否	ぞうひ		0	0	the good and bad
+	デンタルフロス;デンタル・フロス		0	0	dental floss
+で成らない	でならない	i	0	1	unable to resist; unable to suppress
+	デミグラスソース;ドミグラスソース;デミグラス・ソース;ドミグラス・ソース		0	0	demi-glace (type of brown sauce)
+田楽豆腐	でんがくどうふ		0	0	skewered pieces of tofu baked and coated with miso
+田楽返し	でんがくがえし		0	0	turning something in the manner one would use to cook dengaku-doufu on both sides
+田楽焼き;田楽焼	でんがくやき		0	0	skewered fish (or vegetables, etc.) coated with miso and cooked
+田楽法師	でんがくほうし		0	0	professional dengaku performer (usu. appearing as a monk)
+	デジタルリマスター;デジタル・リマスター		0	0	digital remastering
+	ディセンバー		0	0	December
+旧皮質	きゅうひしつ		0	0	archicortex; archipallium
+です体	ですたい		0	0	style of polite speech in Japanese (with sentences ending in "desu" and verbs ending in "masu")
+ですます体	ですますたい		0	0	style of polite speech in Japanese (with sentences ending in "desu" and verbs ending in "masu")
+である体	であるたい		0	0	literary form imparting a formal written nuance (with sentences ending in "de aru")
+	ディグニティ;ディグニティー		0	0	dignity
+	デスクトップパブリッシング;デスクトップ・パブリッシング		0	0	desktop publishing
+顧客志向;顧客指向	こかくしこう		0	0	customer-orientation
+顧客満足	こかくまんぞく;こきゃくまんぞく		3	0	customer satisfaction
+電子透かし	でんしすかし		0	0	digital watermark; digital watermarking; electronic watermark
+	デジタルカメラ;デジタル・カメラ		0	0	digital camera
+ＤＡＴ	ダット;ディーエーティー		0	0	digital audiotape; DAT
+デジタル信号	デジタルしんごう		0	0	digital signal
+ＤＮＡ	ディーエヌエー		0	0	deoxyribonucleic acid; DNA
+ＤＮＡウイルス	ディーエヌエーウイルス		0	0	DNA virus
+ＤＮＡ鑑定	ディーエヌエーかんてい		0	0	DNA test
+ＤＮＡクローニング	ディーエヌエークローニング		0	0	DNA cloning
+伝令ＲＮＡ	でんれいアールエヌエー		0	0	messenger RNA; mRNA
+	デカログ		0	0	Decalogue (i.e. the Ten Commandments)
+出て行く;出ていく;出てゆく	でていく=出て行く,出ていく;でてゆく=出て行く,出てゆく	5	0	0	to go out and away; to leave
+	デンジャラス		0	0	dangerous
+電気ジャーポット	でんきジャーポット		0	0	hot water dispenser
+電気ポット	でんきポット		0	0	electric water boiler; thermo pot; hot water dispenser
+デロス同盟	デロスどうめい		0	0	Delian League (the Athenian empire)
+	ディアスポラ		0	0	diaspora
+	でもって		0	0	indicates means of action; cause of effect; by
+僧帽筋	そうぼうきん		0	0	trapezius muscle
+慧眼	えげん		0	0	the wisdom eye
+電話が掛かる;電話がかかる	でんわがかかる	5	0	0	to get a phone call
+	ディープダイブ;ディープ・ダイブ		0	0	deep dive
+	デジタルペン;デジタル・ペン		0	0	digital pen
+ＤＩＮバルブ	ディンバルブ		0	0	DIN type scuba tank valve
+	ディスアドバンテージ		0	0	disadvantage
+電動車いす;電動車椅子	でんどうくるまいす		0	0	electric wheelchair; powered wheelchair; powerchair; motorized wheelchair
+伝統的建造物群保存地区	でんとうてきけんぞうぶつぐんほぞんちく		0	0	traditional architectures preservation district
+伝統的論理学	でんとうてきろんりがく		0	0	traditional logic
+	ディヴェルティスマン;ディベルティスマン		0	0	divertissement
+旧北区	きゅうほっく		0	0	Palearctic (region); Palaearctic
+旧熱帯区	きゅうねったいく		0	0	Paleotropical (region)
+泥灰岩	でいかいがん		0	0	marl (unconsolidated lime-rich rock)
+ＤＩＮＫＳ	ディンクス		0	0	dinks (double-income, no kids); childless working couple
+	デオキシリボース		0	0	deoxyribose
+電気クラゲ;電気水母	でんきクラゲ=電気クラゲ;でんきくらげ=電気水母		0	0	Portuguese man-of-war (Physalia physalis)
+元;旧;故	もと		0	0	former; ex-; past; one-time|earlier times; the past; previous state|formerly; previously; originally; before
+電池切れ	でんちぎれ		3	0	running out of battery; battery depletion; going flat; going dead|loss of energy; depletion of stamina
+	デブる;でぶる	5	0	0	to become fat
+電気双極子	でんきそうきょくし		0	0	electric dipole
+電磁相互作用	でんじそうごさよう		0	0	electromagnetic interaction
+デュロンプティの法則	デュロンプティのほうそく		0	0	Dulong-Petit law
+ｄｉｓる	ディスる	5	0	1	to dis; to diss; to disrespect
+電子スピン共鳴	でんしスピンきょうめい		0	0	electron spin resonance; ESR
+電力消費	でんりょくしょうひ		0	0	electricity consumption
+電気ショック療法	でんきショックりょうほう		0	0	electroshock therapy
+電気ウナギ;電気鰻	でんきウナギ=電気ウナギ;でんきうなぎ=電気鰻		0	0	electric eel (Electrophorus electricus)
+電話に出る;電話にでる	でんわにでる	1	0	0	to answer the phone
+凸	でこ		0	1	brow; forehead|bump
+	ディストピア		0	0	dystopia
+できない相談;出来ない相談	できないそうだん		0	0	impossible proposition; unreasonable proposal; tall order
+できる限り早い;出来る限り早い	できるかぎりはやい	i	0	0	as soon as possible; at the earliest time
+旧人	きゅうじん		0	0	paleoanthropic man (e.g. Neanderthal)
+伝染性単核球症	でんせんせいたんかくきゅうしょう		0	0	infectious mononucleosis; mono; glandular fever
+鳧鐘	ふしょう		0	0	temple bell|(in Japan) 7th note of the ancient chromatic scale (approx. G sharp)
+	デンタルリンス;デンタル・リンス		0	0	dental rinse (i.e. mouthwash)
+	ディスカス		0	0	discus
+電離圏	でんりけん		0	0	ionosphere
+電源ケーブル	でんげんケーブル		3	0	power cable; power lead
+電源アダプター	でんげんアダプター		0	0	power adapter
+出歯鼠	でばねずみ;デバネズミ		0	1	African mole rat (any rodent of family Bathyergidae)
+デーヴァナーガリー文字;デーバナーガリー文字	デーヴァナーガリーもじ=デーヴァナーガリー文字;デーバナーガリーもじ=デーバナーガリー文字		0	0	Devanagari script
+で御座います	でございます		0	1	be; is
+	であります		3	0	be; is
+	ディーゼルカー;ディーゼル・カー		0	0	diesel locomotive|diesel powered car
+ディーゼル自動車	ディーゼルじどうしゃ		0	0	diesel powered car
+ディーゼル動車	ディーゼルどうしゃ		0	0	diesel locomotive
+電鳴楽器	でんめいがっき		0	0	electrophone
+電子オルガン	でんしオルガン		0	0	electric organ
+	デーメーテール;デメテル		0	0	Demeter (Greek goddess)
+	ディオニュソス;ディオニソス		0	0	Dionysus (Greek god)
+出隅;出角	ですみ;でずみ		0	0	external corner angle of two walls, planes, etc.
+奸;姦;姧	かん		0	0	cunning and wickedness|cunning and wicked person
+捧ぐ	ささぐ	5	0	0	to lift up; to hold up; to hold above eye level|to give; to offer; to consecrate|to devote; to sacrifice; to dedicate
+ＤＭ	ディーエム		0	0	direct mail|direct message
+電子情報	でんしじょうほう		0	0	electronic information; electronic data; electronics and information
+出来すぎ;出来過ぎ	できすぎ		0	0	too good (in performance, workmanship, etc.)
+電子泳動	でんしえいどう		0	0	electrophoresis
+電気泳動	でんきえいどう		0	0	electrophoresis
+ディスポーサブル手袋	ディスポーサブルてぶくろ		0	0	disposable gloves
+デージーチェーン接続	デージーチェーンせつぞく		0	0	daisy chain connection
+データの階層;データ階層	データのかいそう=データの階層;データかいそう=データ階層		0	0	data hierarchy
+データの汚染	データのおせん		0	0	data corruption; data contamination
+データの完全性	データのかんぜんせい		0	0	data integrity
+データの丸め	データのまるめ		0	0	data rounding
+データの品質	データのひんしつ		0	0	data quality
+データの保全性	データのほぜんせい		0	0	data integrity
+データの要素	データのようそ		0	0	data element
+	データインスタンス;データ・インスタンス		0	0	data instance
+	データインタフェース;データ・インタフェース		0	0	data interface
+	データインテンシブ;データ・インテンシブ		0	0	data intensive
+	データインベントリ;データ・インベントリ		0	0	data inventory
+	データウェアハウス;データ・ウェアハウス		0	0	data warehouse; data warehousing
+	データエンジン;データ・エンジン		0	0	data engine
+	データエントリ;データ・エントリ		0	0	data entry
+	データグラムサービス;データグラム・サービス		0	0	datagram service
+	データコム		0	0	datacom
+	データコンバータ;データ・コンバータ		0	0	data converter
+	データステーション;データ・ステーション		0	0	data station
+	データストレージ;データ・ストレージ		0	0	data storage
+	データセンター;データセンタ;データ・センター;データ・センタ		0	0	data center; data centre
+	データタグ;データ・タグ		0	0	data tag
+データタグ群	データタグぐん		0	0	data tag group
+データタグ形式	データタグけいしき		0	0	data tag pattern
+	データチャネル;データ・チャネル		0	0	data channel
+データチャネル装置	データチャネルそうち		0	0	data channel equipment
+	データチャンネル;データ・チャンネル		0	0	data channel
+	データディクショナリ;データ・ディクショナリ		0	0	data dictionary
+	データバス;データ・バス		0	0	data bus
+	データパイプ;データ・パイプ		0	0	data pipe
+	データパケット;データ・パケット		0	0	data packet
+	データフィールド;データ・フィールド		0	0	data field
+	データフォーク;データ・フォーク		0	0	data fork
+	データブレード		0	0	DataBlade
+	データベースアプリケーション;データベース・アプリケーション		0	0	database application
+	データベースエンジン;データベース・エンジン		0	0	database engine
+	データベースサーバー;データベース・サーバー		0	0	database server
+	データベースソフト;データベース・ソフト		0	0	database software
+	データベースソフトウェア;データベース・ソフトウェア		0	0	database software
+データベース管理	データベースかんり		0	0	database management
+データベース管理システム	データベースかんりシステム		0	0	Data Base Management System; DBMS
+データベース管理者	データベースかんりしゃ		0	0	Data Base Administrator; DBA
+データベース再編成	データベースさいへんせい		0	0	database restructure; database reorganization
+	データマート		0	0	datamart
+	データマルチプレクサ;データ・マルチプレクサ		0	0	data multiplexer
+	データモジュール;データ・モジュール		0	0	data module
+データリンクコネクション識別子	データリンクコネクションしきべつし		0	0	data link connection identifier; DLCI
+	データリンクレベル;データ・リンク・レベル		0	0	data link level
+データリンク層	データリンクそう		0	0	data link layer
+	データレコード;データ・レコード		0	0	data record; DR
+データ圧縮	データあっしゅく		0	0	data compression
+データ暗号化規格	データあんごうかきかく		0	0	Data Encryption Standard; DES
+データ依存ジッタ	データいぞんジッタ		0	0	DDJ; data dependent jitter
+データ依存形障害	データいぞんがたしょうがい		0	0	data-sensitive fault
+データ意味論	データいみろん		0	0	data semantics
+データ回線	データかいせん		0	0	data-circuit
+データ回線終端装置	データかいせんしゅうたんそうち		0	0	data circuit-terminating equipment; DCE
+データ回線透過性	データかいせんとうかせい		0	0	data circuit transparency
+データ確認	データかくにん		0	0	(data) authentication
+データ完全性	データかんぜんせい		0	0	data integrity
+データ管理者	データかんりしゃ		0	0	data administrator
+データ機密保護	データきみつほご		0	0	data security
+データ記述ファイル	データきじゅつファイル		0	0	data descriptor file; DDF
+データ記述レコード	データきじゅつレコード		0	0	data descriptor record
+データ記述言語	データきじゅつげんご		0	0	Data Description Language; DDL
+データ記述項	データきじゅつこう		0	0	data description entry
+データ記録装置	データきろくそうち		0	0	Data Recording Device
+データ共用	データきょうよう		0	0	data sharing
+データ局	データきょく		0	0	data station
+データ句	データく		0	0	data clause
+データ群	データぐん		0	0	data aggregate; data constellation
+データ傾向	データけいこう		0	0	data trend; data tendency
+データ型	データがた		0	0	data type
+データ欠損	データけっそん		0	0	data unavailability; lack of data; shortage of data
+データ交換機	データこうかんき		0	0	data switch
+データ交換制御装置	データこうかんせいぎょそうち		0	0	DXC; Data Exchange Controller
+データ交換装置	データこうかんそうち		0	0	data switching exchange; DSE
+データ構造	データこうぞう		0	0	data structure
+データ項目	データこうもく		0	0	item; data item
+データ辞書	データじしょ		0	0	data dictionary
+データ実体	データじったい		0	0	data entity; data object
+データ実体化	データじったいか		0	0	data materialization
+データ写像	データしゃぞう		0	0	data mapping
+データ取得	データしゅとく		0	0	data acquisition
+データ受信装置	データじゅしんそうち		0	0	data sink
+データ収集	データしゅうしゅう		0	0	data collection; data acquisition
+データ収集管理システム	データしゅうしゅうかんりシステム		0	0	data acquisition and control system
+データ収集端末	データしゅうしゅうたんまつ		0	0	data input station; data collection station
+データ集線装置	データしゅうせんそうち		0	0	data concentrator
+データ処理システム	データしょりシステム		0	0	data processing system; computer system; computing system
+データ処理ステーション	データしょりステーション		0	0	data processing station
+データ処理センター	データしょりセンター		0	0	Data Processing Center; DPC
+データ処理ノード	データしょりノード		0	0	data processing node
+データ処理機械	データしょりきかい		0	0	data processing machine
+データ信号速度	データしんごうそくど		0	0	data signaling rate
+データ整合性	データせいごうせい		0	0	data consistency
+データ精度	データせいど		0	0	data accuracy
+データ専用文字	データせんようもじ		0	0	dedicated data character
+データ操作言語	データそうさげんご		0	0	Data Manipulation Language; DML
+データ送信装置	データそうしんそうち		0	0	data source
+データ属性	データぞくせい		0	0	data attribute
+データ損失	データそんしつ		0	0	data loss
+データ多重変換装置	データたじゅうへんかんそうち		0	0	data multiplexer
+データ対象	データたいしょう		0	0	data object
+データ単位	データたんい		0	0	data unit
+データ端末装置	データたんまつそうち		0	0	data terminal equipment; DTE
+データ段階化	データだんかいか		0	0	data staging
+データ値	データち		0	0	data value
+データ抽象化	データちゅうしょうか		0	0	data abstraction
+データ通信機器	データつうしんきき		0	0	Data Communications Equipment; DCE
+データ通信装置	データつうしんそうち		0	0	data communications equipment
+データ定義言語	データていぎげんご		0	0	Data Definition Language; DDL
+データ転送フェーズ	データてんそうフェーズ		0	0	data transfer phase
+データ転送段階	データてんそうだんかい		0	0	data transfer phase
+データ点	データてん		0	0	data point
+データ伝送	データでんそう		0	0	data transmission
+データ伝送回線	データでんそうかいせん		0	0	data transmission circuit
+データ伝送路	データでんそうろ		0	0	channel; data Transmission channel
+データ登録	データとうろく		0	0	data registration
+データ投入	データとうにゅう		0	0	data entry
+データ独立性	データどくりつせい		0	0	data independence
+データ内容	データないよう		0	0	data content
+データ内容記法	データないようきほう		0	0	data content notation
+データ入力	データにゅうりょく		0	0	data entry
+データ入力端末	データにゅうりょくたんまつ		0	0	data input station; data collection station
+データ媒体	データばいたい		0	0	data medium
+データ媒体変換	データばいたいへんかん		0	0	data transformation
+データ媒体保護機構	データばいたいほごきこう		0	0	data medium protection device
+データ発信元認証	データはっしんもとにんしょう		0	0	data origin authentication
+データ表示	データひょうじ		0	0	data representation
+データ付き出力基本要素	データつきしゅつりょくきほんようそ		0	0	with-data primitives
+データ付き領域集合群	データつきりょういきしゅうごうぐん		0	0	set of fill area sets with data
+データ分析	データぶんせき		0	0	data analysis
+データ文字	データもじ		0	0	data character
+データ変換	データへんかん		0	0	data conversion
+データ変換器	データへんかんき		0	0	data converter
+データ編集者	データへんしゅうしゃ		0	0	data preparer
+データ保護	データほご		0	0	data protection
+データ補間	データほかん		0	0	data interpolation
+データ放送	データほうそう		0	0	data broadcasting; datacasting
+データ密度	データみつど		0	0	data density; packing density (deprecated in this sense)
+データ名	データめい		0	0	data-name
+データ網	データもう		0	0	data network
+データ要素	データようそ		0	0	data element; data entity
+データ流れ	データながれ		0	0	data flow
+データ連鎖	データれんさ		0	0	data chaining
+	デービー		0	0	DB
+	デービーエムエス		0	0	DBMS
+	デービーツー		0	0	DB2
+	デービーデーシー		0	0	DB-DC
+	デービーマジック		0	0	dbMAGIC
+	ディーアイエックス		0	0	DIX
+	ディーイーエス		0	0	DES
+	ディーイーケー		0	0	DEK
+	ディーエーオー		0	0	DAO
+	ディーエーピー		0	0	DAP
+	ディーエスエス		0	0	DSS
+	ディーエスティエヌ		0	0	D-STN
+	ディーエスピー		0	0	DSP
+	ディーエスユー		0	0	DSU
+	ディーエックスツー		0	0	DX2
+	ディーエックスフォー		0	0	DX4
+ＤＮＳ	ディーエヌエス		0	0	DNS; Domain Name System
+	ディーエルエル		0	0	DLL
+	ディーコム		0	0	DCOM
+	ディーシーアイ		0	0	DCI
+	ディーシーイー		0	0	DCE
+	ディーシーエヌエー		0	0	DCNA
+	ディーティーイー		0	0	DTE
+	ディーティーエム		0	0	DTM
+ＤＴＰ	ディーティーピー		0	0	desktop publishing; DTP
+	ディーディーエー		0	0	DDE
+	ディーディーエックス		0	0	DDX
+	ディーディーエックスティーピー		0	0	DDX-TP
+	ディーディーエックスピー		0	0	DDX-P
+	ディーディーエヌ		0	0	DDN
+	ディーディーエル		0	0	DDL
+	ディーピーアイ		0	0	dpi
+ＤＶＤ−ＲＡＭ;ＤＶＤＲＡＭ	ディーブイディーラム		0	0	DVD-RAM
+ＤＶＤ−ＲＯＭ;ＤＶＤＲＯＭ	ディーブイディーロム		0	0	DVD-ROM
+	ディープリンク;ディープ・リンク		0	0	deep link
+	ディーベース		0	0	dBASE
+ＤＲＡＭ	ディーラム		0	0	DRAM
+	ディオン		0	0	DION
+	ディクショナリプロパティ;ディクショナリ・プロパティ		0	0	dictionary property
+	ディザ		0	0	dither
+	ディザリング		0	0	dithering
+ディザ法	ディザほう		0	0	dither method
+	ディシジョンツリー;ディシジョン・ツリー		0	0	decision tree
+	ディシジョンポイント;ディシジョン・ポイント		0	0	decision point
+	ディジタライズ		0	0	digitize
+ディジタルアナログ変換器	ディジタルアナログへんかんき		0	0	digital-to-analog converter; DA converter; DAC
+	ディジタルデータ;ディジタル・データ		0	0	digital data
+	ディジタルビデオディスク;ディジタル・ビデオディスク		0	0	digital video disk; DVD
+ディジタル化	ディジタルか		0	0	digitization
+ディジタル回線	ディジタルかいせん		0	0	digital line
+ディジタル計数形	ディジタルけいすうがた		0	0	digital
+ディジタル検出遅延時間	ディジタルけんしゅつちえんじかん		0	0	recognition time
+ディジタル光ディスク	ディジタルひかりディスク		0	0	optical disk; digital optical disk
+ディジタル署名	ディジタルしょめい		0	0	digital signature
+ディジタル信号	ディジタルしんごう		0	0	digital signal
+ディジタル表現	ディジタルひょうげん		0	0	digital representation
+	ディジット;デジット		0	0	digit
+	ディスエーブル		0	0	disable
+	ディスカバラーニセン		0	0	Discoverer2000
+ディスクの空き領域	ディスクのあきりょういき		0	0	disk space
+	ディスクアットワンス;ディスク・アット・ワンス		0	0	disk at once
+	ディスクアレイ;ディスク・アレイ		0	0	disk array
+	ディスクオペレーティングシステム;ディスク・オペレーティング・システム		0	0	disk operating system; DOS
+	ディスクカートリッジ;ディスク・カートリッジ		0	0	disk cartridge
+	ディスクキャッシュ;ディスク・キャッシュ		0	0	disk cache
+	ディスクキャッシング;ディスク・キャッシング		0	0	disk caching
+	ディスククォータ;ディスク・クォータ		0	0	disk quota
+	ディスクコントローラ;ディスク・コントローラ		0	0	disk controller
+	ディスクスペース;ディスク・スペース		0	0	disk space
+	ディスクダブラー;ディスク・ダブラー		0	0	disk doubler
+	ディスクデバイス;ディスク・デバイス		0	0	disk device
+	ディスクドライブ;ディスク・ドライブ		0	0	disk drive
+	ディスクパーティション;ディスク・パーティション		0	0	disk partition
+	ディスクパック;ディスク・パック		0	0	disk pack
+	ディスクミラーリング;ディスク・ミラーリング		0	0	disk mirroring
+ディスク圧縮	ディスクあっしゅく		0	0	disk compression
+ディスク駆動機構	ディスクくどうきこう		0	0	disk drive
+ディスク装置	ディスクそうち		0	0	disk drive
+ディスク二重化	ディスクにじゅうか		0	0	disk duplexing
+ディスク容量	ディスクようりょう		0	0	disk capacity
+	ディスケットドライブ;ディスケット・ドライブ		0	0	diskette drive
+	ディスケットドライブランプ		0	0	diskette light
+	ディスプレイアダプター;ディスプレイアダプタ;ディスプレーアダプター;ディスプレーアダプタ;ディスプレイ・アダプター;ディスプレイ・アダプタ;ディスプレー・アアダプター;ディスプレー・アアダプタ		0	0	display adapter
+	ディスプレイカード;ディスプレイ・カード		0	0	display card
+	ディスプレイコントローラ;ディスプレイ・コントローラ		0	0	display controller
+	ディスプレイシステム;ディスプレイ・システム		0	0	display system
+	ディスプレイセッション;ディスプレイ・セッション		0	0	display session
+	ディスプレイポストスクリプト;ディスプレイ・ポストスクリプト		0	0	Display PostScript; DPS
+	ディスプレイモデル;ディスプレイ・モデル		0	0	display model
+ディスプレイ装置	ディスプレイそうち		0	0	display unit
+	ディセーブル		0	0	disable
+	ディセンダ		0	0	descender
+	ディップスイッチ;ディップ・スイッチ		0	0	DIP switch; Dual In-line Package switch
+	ディフ		0	0	DIF
+ディファレンシャルマンチェスタ符号化方式	ディファレンシャルマンチェスタふごうかほうしき		0	0	differential Manchester encoding
+	ディプスイッチ		0	0	dip switch
+	ディム		0	0	DIMM
+	ディメンショナリティ		0	0	dimensionality
+	ディメンショニング		0	0	dimensioning
+	ディメンションメンバ;ディメンション・メンバ		0	0	dimension member
+	ディメンションメンバプロパティ		0	0	dimension member property
+	ディメンションレベル;ディメンション・レベル		0	0	dimension level
+	ディレクティブ		0	0	directive
+	ディレクトリエントリ;ディレクトリ・エントリ		0	0	directory entry; link
+	ディレクトリサービス;ディレクトリ・サービス		0	0	directory service
+	ディレクトリシステムエージェント;ディレクトリ・システム・エージェント		0	0	Directory System Agent; DSA
+ディレクトリシステム機能体	ディレクトリシステムきのうたい		0	0	Directory System Agent; DSA
+	ディレクトリスタック;ディレクトリ・スタック		0	0	directory stack
+	ディレクトリストア;ディレクト・リストア;ディレクトリ・ストア		0	0	directory store
+	ディレクトリツリー;ディレクトリ・ツリー		0	0	directory tree
+ディレクトリ管理領域	ディレクトリかんりりょういき		0	0	Directory Management Domain; DMD
+ディレクトリ構造	ディレクトリこうぞう		0	0	directory structure
+ディレクトリ情報ベース	ディレクトリじょうほうベース		0	0	Directory Information Base; DIB
+ディレクトリ名	ディレクトリめい		0	0	directory name
+ディレクトリ利用者エージェント	ディレクトリりようしゃエージェント		0	0	Directory User Agent; DUA
+ディレクトリ利用者機能体	ディレクトリりようしゃきのうたい		0	0	Directory User Agent; DUA
+	ディン		0	0	DIN
+	デイジーチェーン;デージーチェーン;デイジー・チェーン;デージー・チェーン		0	0	daisy-chain; daisy chain
+	デイジーホイールプリンタ;デイジーホイールプリンター;デージーホイールプリンタ;デイジーホイール・プリンタ;デイジー・ホイール・プリンター;デージーホイール・プリンタ		0	0	daisywheel printer; daisy-wheel printer
+	デクリプト		0	0	decrypt
+	デケイ		0	0	decay
+	デコンボリューション		0	0	deconvolution
+	デザインセンター;デザイン・センター		0	0	design center
+デザイン寸法	デザインすんぽう		0	0	design size
+	デシューツ		0	0	Deschutes
+	デシュート		0	0	Deschutes
+	デジタイザ;デジタイザー		0	0	digitizer
+デジタルアナログ変換器	デジタルアナログへんかんき		0	0	digital-to-analog converter; DA converter; DAC
+デジタルＩＤ	デジタルアイディー		0	0	digital ID
+デジタルＰＢＸ	デジタルピービーエックス		0	0	digital Private Branch eXchange; DPBX
+デジタルＲＧＢ	デジタルアージービー		0	0	digital RGB
+デジタルＶＴＲ	デジタルブイティーアー		0	0	digital Video Tape Recorder
+	デジタルからアナログへ		0	0	digital-to-analog (D-A)
+	デジタルインク;デジタル・インク		0	0	digital ink
+	デジタルオーディオ;デジタル・オーディオ		0	0	digital audio; DA
+	デジタルオーディオラジオサービス;デジタル・オーディオ・ラジオ・サービス		0	0	digital audio radio service; DARS
+	デジタルキャッシュ;デジタル・キャッシュ		0	0	digital cash
+	デジタルコンピュータ;デジタルコンピューター;デジタル・コンピュータ;デジタル・コンピューター		0	0	digital computer
+	デジタルシグナルプロセッサ;デジタル・シグナル・プロセッサ		0	0	digital signal processor; DSP
+	デジタルスチルカメラ;デジタル・スチル・カメラ		0	0	digital still camera
+	デジタルビデオ;デジタル・ビデオ		0	0	digital video
+	デジタルビデオカメラ;デジタル・ビデオ・カメラ		0	0	digital video camera
+	デジタルビデオディスク;デジタル・ビデオ・ディスク		0	0	Digital Video Disk
+	デジタルブック;デジタル・ブック		0	0	digital book
+	デジタルライセンス;デジタル・ライセンス		0	0	digital license
+	デジタルラジオ;デジタル・ラジオ		0	0	digital radio
+デジタル衛星放送	デジタルえいせいほうそう		0	0	Digital Satellite Service; DSS
+デジタル音楽	デジタルおんがく		0	0	digital music
+デジタル音楽ファイル	デジタルおんがくファイル		0	0	digital sound file
+デジタル化	デジタルか		0	0	digitization
+デジタル回線	デジタルかいせん		0	0	digital line
+デジタル交換機	デジタルこうかんき		0	0	digital switch
+デジタル交換網	デジタルこうかんもう		0	0	digital data exchange network
+デジタル署名	デジタルしょめい		0	0	digital signature
+デジタル署名アルゴリズム	デジタルしょめいアルゴリズム		0	0	digital signature algorithm
+デジタル証明	デジタルしょうめい		0	0	digital certificate; digital authentication
+デジタル信号プロセッサ	デジタルしんごうプロセッサ		0	0	Digital Signal Processor; DSP
+	デスクアクセサリ;デスク・アクセサリ		0	0	desk accessory; DA
+デスクトップＰＣ	デスクトップピーシー		0	0	desktop PC
+	デスクトップエクスペリエンス;デスクトップ・エクスペリエンス		0	0	desktop experience
+	デスクトップコンピュータ;デスクトップ・コンピュータ		0	0	desktop computer
+	デスクトップパターン;デスクトップ・パターン		0	0	desktop pattern
+	デスクトッププレゼンテーション;デスクトップ・プレゼンテーション		0	0	desktop presentation
+	デスクトップミュージック;デスクトップ・ミュージック		0	0	desktop music; DTM
+デスクトップ会議	デスクトップかいぎ		0	0	desktop conferencing
+デスクトップ環境	デスクトップかんきょう		0	0	desktop environment
+デスクトップ型	デスクトップかた		0	0	desktop-type
+デスクトップ型ＰＣ	デスクトップかたピーシー		0	0	desktop-type PC
+デスクトップ型コンピュータ	デスクトップかたコンピュータ		0	0	desktop-type computer
+デスクトップ出版	デスクトップしゅっぱん		0	0	desktop publishing
+	デスクバンド		0	0	deskband
+	デスクリプタ		0	0	descriptor
+	デスティネーションドライブ;デスティネーション・ドライブ		0	0	destination drive
+	デストラクタ		0	0	destructor
+	デスピュー		0	0	despew
+	デスプーラ		0	0	despooler
+	デタッチ		0	0	detach
+デッドロック回避	デッドロックかいひ		0	0	deadlock avoidance
+デバイスＩＤ	デバイスアイディー		0	0	device ID
+	デバイススタック;デバイス・スタック		0	0	device stack
+	デバイスドライバ;デバイス・ドライバ		0	0	device driver
+	デバイスフォント;デバイス・フォント		0	0	device font
+	デバイスベイ;デバイス・ベイ		0	0	device bay
+デバイス名	デバイスめい		0	0	device name
+	デバッギングモニタ;デバッギング・モニタ		0	0	debugging monitor
+	デバッグフラグ;デバッグ・フラグ		0	0	debug(ger) flag
+デバッグ行	デバッグぎょう		0	0	debugging line
+デバッグ節	デバッグせつ		0	0	debugging section
+	デビアン		0	0	Debian
+	デビットカードサービス;デビットカード・サービス		0	0	debit card service
+	デファクトスタンダード;ディファクトスタンダード;デ・ファクト・スタンダード;ディ・ファクト・スタンダード		0	0	de facto standard
+	デフォルトインスタンス;デフォルト・インスタンス		0	0	default instance
+	デフォルトゲートウェイ;デフォルト・ゲートウェイ		0	0	default gateway
+	デフォルトデータ;デフォルト・データ		0	0	default data
+デフォルト設定	デフォルトせってい		0	0	default setting (setup)
+	デフラグ		0	0	Defrag
+	デフラグメント		0	0	defragment
+	デベロッパーニセン		0	0	Developer2000
+	デマルチプレクサ		0	0	demultiplexer
+	デマルチプレクス		0	0	demultiplexing
+デモ版	デモばん		0	0	demo version (of software); trial version
+	デューティサイクルひずみジッタ		0	0	DCD; duty cycle distortion jitter
+	デュアルアタッチド		0	0	dual attached
+	デュアルインラインパッケージ;デュアル・インライン・パッケージ		0	0	dual inline package; DIP
+	デュアルスキャンディスプレー;デュアル・スキャン・ディスプレー		0	0	dual scan display
+	デュアルスタック;デュアル・スタック		0	0	dual stack
+	デュアルディスクドライブ;デュアル・ディスク・ドライブ		0	0	dual-disk drive
+	デュアルバンド;デュアル・バンド		0	0	dual band
+	デュアルブート;デュアル・ブート		0	0	dual boot
+	デュアルホーミング;デュアル・ホーミング		0	0	dual homing
+	デュアルホームド		0	0	dual homed
+デュアルポートＲＡＭ	デュアルポートラム		0	0	dual port Random Access Memory
+	デュアルモード;デュアル・モード		0	0	dual mode
+	デュプレックス		0	0	duplex (house, transmission system, etc,)
+	デュロン		0	0	Duron
+	デラーク		0	0	delurk
+	デリゲートサーバー		0	0	delegate server
+	デルタインベントリ;デルタ・インベントリ		0	0	delta inventory
+	デルタインベントリファイル		0	0	delta inventory file
+	デルファイ		0	0	Delphi
+旧ＪＩＳ漢字コード	きゅうジェーアイエスかんじコード;きゅうジスかんじコード		0	0	old JIS kanji character code
+旧バージョン	きゅうバージョン		0	0	old version; previous version
+顧客サービス	こきゃくサービス		0	0	customer service
+出口点	でぐちてん		0	0	exit point
+照会言語	しょうかいげんご		0	0	query language
+照会用端末	しょうかいようたんまつ		0	0	inquiry terminal (e.g. for verifying a credit card)
+照合機	しょうごうき		0	0	collator
+照合順序	しょうごうじゅんじょ		0	0	collating sequence
+照合順番	しょうごうじゅんばん		0	0	collating sequence
+照合操作	しょうごうそうさ		0	0	collation operation
+照射方向	しょうしゃほうこう		0	0	light source direction
+照準記号	しょうじゅんきごう		0	0	aiming symbol; aiming circle; aiming field
+伝送スピード	でんそうスピード		0	0	transmission speed
+伝送パス	でんそうパス		0	0	transmission path
+伝送経路遅延	でんそうけいろちえん		0	0	transmission path delay; one-way propagation time
+伝送故障	でんそうこしょう		0	0	transmission fault
+伝送制御プロトコル	でんそうせいぎょプロトコル		0	0	Transmission Control Protocol; TCP
+伝送制御文字	でんそうせいぎょもじ		0	0	transmission control character
+伝送損失	でんそうそんしつ		0	0	transmission loss
+伝送遅延	でんそうちえん		0	0	transmission delay
+伝送遅延変動	でんそうちえんへんどう		0	0	transmission delay variation
+伝送品質	でんそうひんしつ		0	0	transmission quality
+伝送路長	でんそうろちょう		0	0	link length
+伝達情報量	でんたつじょうほうりょう		0	0	transinformation (content); transferred information; transmitted information; mutual information
+伝播側	でんぱんそく		0	0	propagation law
+伝播遅延	でんぱちえん		0	0	propagation delay
+伝搬遅延	でんぱんちえん		0	0	propagation delay
+伝票発行処理	でんぴょうはっこうしょり		0	0	billing
+電界効果トランジスター;電界効果トランジスタ	でんかいこうかトランジスター=電界効果トランジスター;でんかいこうかトランジスタ=電界効果トランジスタ		0	0	Field Effect Transistor; FET
+電気回路ブレーカー	でんきかいろブレーカー		0	0	(electric) circuit breaker
+電源コード	でんげんコード		0	0	power cord
+電源スイッチ	でんげんスイッチ		0	0	power switch
+電源ユニット	でんげんユニット		0	0	power supply unit; PSU; power module
+電源ランプ	でんげんランプ		0	0	power light
+電源回路	でんげんかいろ		0	0	power supply
+電源管理	でんげんかんり		0	0	power management
+電源切断状態	でんげんせつだんじょうたい		0	0	power disconnected (state)
+電源投入	でんげんとうにゅう		0	0	power-up
+電源投入シーケンス	でんげんとうにゅうシーケンス		0	0	power-on sequence
+電源投入時パスワード	でんげんとうにゅうじパスワード		0	0	power-on password
+電子ビジネス	でんしビジネス		0	0	e business
+電子ファイリング	でんしファイリング		0	0	electronic filing
+電子ファイリングシステム	でんしファイリングシステム		0	0	electronic filing system
+電子マネー	でんしマネー		0	0	electronic money
+電子メールシステム	でんしメールシステム		0	0	electronic mail system
+電子メールボックス	でんしメールボックス		0	0	electronic mailbox
+電子会議	でんしかいぎ		0	0	electronic conference
+電子雑誌	でんしざっし		0	0	electronic magazine
+電子紙幣	でんししへい		0	0	electronic money
+電子資金移動	でんししきんいどう		0	0	electronic funds transfer; EFT
+電子式	でんししき		0	0	electronic|electronic formula
+電子手帳	でんしてちょう		0	0	electronic organizer
+電子振替決済	でんしふりかえけっさい		0	0	electronic funds transfer; EFT
+電子新聞	でんししんぶん		0	0	electronic newspaper
+電子図書館	でんしとしょかん		0	0	electronic library
+電子的	でんしてき		0	0	electronic
+電子的資金移動	でんしてきしきんいどう		0	0	electronic funds transfer
+電磁界	でんじかい		0	0	electromagnetic field
+電磁波互換性	でんじはごかんせい		0	0	electromagnetic compatibility
+電磁妨害	でんじぼうがい		0	0	electromagnetic interference; EMI
+電信電話会社	でんしんでんわがいしゃ		0	0	common carrier
+電池式計算器	でんちしきけいさんき		0	0	battery-powered calculator
+電流一致選択	でんりゅういっちせんたく		0	0	coincident-current selection
+電力制限	でんりょくせいげん		0	0	power limitation; power restriction
+電力切れ	でんりょくぎれ		0	0	power (supply) cutoff
+電力束密度	でんりょくそくみつど		0	0	power flux density
+電話ワイヤ	でんわワイヤ		0	0	telephone wire
+電話機器	でんわきき		0	0	telephone equipment
+	デカ		0	0	deca-; 10^1
+電装品	でんそうひん		0	0	electrical component
+田助すいか;田助スイカ	でんすけすいか=田助すいか;でんすけスイカ=田助スイカ		0	1	black-skinned variety of watermelon
+癜風	でんぷう		0	0	chromophytosis; tinea versicolor
+電気式	でんきしき		0	0	electrical; electric
+巧笑;巧咲	こうしょう		0	0	courteous laughter; forced laughter
+	ではありますまいか		0	0	I wonder if it is not (something, a thing)
+データベース化	データベースか		0	0	compilation of a database
+できちゃった婚;出来ちゃった婚	できちゃったこん		0	0	marriage due to unintended pregnancy; shotgun wedding
+電気ノコギリ	でんきノコギリ		0	0	electric saw
+電ノコ	でんノコ		0	0	electric saw
+照会状	しょうかいじょう		0	0	letter of inquiry; letter of enquiry
+電気メス	でんきメス		0	0	electrical scalpel
+旧憲法	きゅうけんぽう		0	0	former constitution (of Japan); Constitution of the Empire of Japan; Meiji Constitution
+電気メーカー;電気メーカ;電機メーカー;電機メーカ	でんきメーカー=電気メーカー,電機メーカー;でんきメーカ=電気メーカ,電機メーカ		0	0	electrical manufacturer; company manufacturing electric devices; electric-appliance maker
+ＤＬ	ディーエル		0	0	download
+電情	でんじょう		0	0	electronic information; electronic data; electronics and information
+	であるから;であるからして		0	0	therefore; and so; for that reason; accordingly
+電話交換手	でんわこうかんしゅ		0	0	telephone operator
+電子媒体	でんしばいたい		0	0	electronic media; digital media
+電炉	でんろ		0	0	electric furnace; electric oven
+	デラシネ		0	0	uprooted person; free spirit; something or someone who has lost (cultural, geographical, family, etc.) roots
+	デカリットル		0	0	decaliter; decalitre
+電気温水器	でんきおんすいき		0	0	electric water heater
+	でっぷり		0	0	stoutness; corpulence
+	でっぷりした		0	0	stout; fat; corpulent; portly
+出物腫れ物所嫌わず	でものはれものところきらわず		0	0	when you've got to go, you've got to go; farts and boils aren't choosy about where (or when) to appear
+桧葉叉	ひばまた;ヒバマタ		0	1	Arctic wrack (Fucus evanescens)
+糧食準備	りょうしょくじゅんび		0	0	food preparation
+電力回生	でんりょくかいせい		0	0	electricity regeneration
+電子対	でんしつい		0	0	electron pair|Cooper pair
+電子雲	でんしうん		0	0	electron cloud
+	ディープエコロジー;ディープ・エコロジー		0	0	deep ecology
+旧族	きゅうぞく		0	0	ancient clan
+出来が悪い	できがわるい	i	0	0	(having) bad marks or results (e.g. in school)|of poor quality or workmanship
+出来うる限り;できうる限り;出来得る限り	できうるかぎり		0	0	as (much) as possible; as (far) as possible
+皓々;皎々;晧々;皓皓;晧晧;皎皎	こうこう;きょうきょう=皎々,皎皎		0	0	bright (esp. of the moon)|broad and empty
+電子タグ	でんしタグ		0	0	RFID tag
+ＤＶＤレコーダー	ディーブイディーレコーダー		0	0	DVD recorder
+ＤＶＤプレーヤー	ディーブイディープレーヤー		3	0	DVD player
+ＤＶＤオーディオ	ディーブイディーオーディオ		0	0	DVD-Audio
+ＤＶＤ−Ｒ;ＤＶＤＲ	ディーブイディーアール		0	0	DVD-R (digital versatile disc recordable)
+矧ぐ	はぐ	5	0	0	to fletch
+	デー;デイ;ディ		2	0	day (as in holiday)|daytime
+出入り禁止;出入禁止	でいりきんし		0	0	ban on entering a building, venue, etc.
+ＤＭＡ	ディーエムエー		0	0	direct memory access; DMA
+ＤＢＭＳ	ディービーエムエス		0	0	database management system; DBMS
+電力供給会社	でんりょくきょうきゅうかいしゃ		0	0	power supply company; power distribution company
+伝達会社	でんたつかいしゃ		0	0	(power, electricity) transmission company
+デコ電	デコでん		0	0	decorated cell phone
+出て来る;出てくる	でてくる	k	0	0	to come out; to appear; to turn up; to emerge
+	デウスエクスマキナ;デウス・エクス・マキナ		0	0	deus ex machina
+	デカップリング;デカプリング		0	0	decoupling
+	デコンストラクション		0	0	deconstruction
+電気生理学	でんきせいりがく		0	0	electrophysiology
+電子伝達系	でんしでんたつけい		0	0	electron transport chain
+旧口動物	きゅうこうどうぶつ		0	0	protostome
+	ディキンソニア		0	0	Dickinsonia
+牧場田雲雀	まきばたひばり;マキバタヒバリ		0	1	meadow pipit (Anthus pratensis); titlark
+齧歯動物;げっ歯動物	げっしどうぶつ		0	0	gnawing animal|rodent
+齧歯	げっし		0	0	rodent
+伝統中国医学	でんとうちゅうごくいがく		0	0	traditional Chinese medicine
+電離放射線	でんりほうしゃせん		0	0	ionizing radiation
+電気解離	でんきかいり		0	0	ionization; ionisation|electrolytic dissociation
+	デルフィニウム;デルフィニューム;デルフィニアム		0	0	delphinium
+泥炭土	でいたんど		0	0	peat soil
+	ディベロップメント;ディベラップメント		0	0	development
+	デモクラチック		0	0	democratic
+でも医者	でもいしゃ		0	0	quack (doctor)
+	デコトラ		0	0	showily decorated truck (e.g. chrome, air-brushed pictures, colored lights); art truck
+データベース技術	データベースぎじゅつ		0	0	database technology
+	デイノニクス		0	0	deinonychus
+電熱線	でんねつせん		0	0	heating element; electrically-heated wire
+	でぶっちょ		0	0	fatty; butterball
+	でぶでぶ		0	0	fat
+電量滴定	でんりょうてきてい		0	0	coulombic titration; coulometric titration
+	デイトレード;デートレード;デイ・トレード;デー・トレード		0	0	day trade
+	ですか		3	0	indicates question
+	デモサイド		0	0	democide; the murder of any person or people by a government
+	デキストリン		0	0	dextrin
+Ｄ層	ディーそう		0	0	D layer (of the ionosphere)
+	ディア		0	0	deer|dear
+	デモティック		0	0	demotic (ancient Egyptian script)
+	デンタル		0	0	dental
+ＤＤＩ;ｄｄＩ	ディーディーアイ		0	0	dideoxyinosine; didanosine; DDI; ddI
+	デニッシュペストリー;デニッシュ・ペストリー		0	0	Danish pastry
+	デッドポイント;デッド・ポイント		0	0	dead point
+	デッドオンアライバル		0	0	dead-on-arrival
+	ディーリングルーム;ディーリング・ルーム		0	0	dealing room
+	ディーリング		0	0	dealing
+	デッキシューズ;デッキ・シューズ		0	0	deck shoes
+	ディマンドバス;ディマンド・バス		0	0	demand bus
+	デンドロビウム		0	0	dendrobe (any orchid of genus Dendrobium)
+	デューテリウム		0	0	deuterium
+	ディアンドル;ディルンドル;ダーンドル;ダーンドゥル;デアンドル		0	0	dirndl; traditional dress from Bavaria, Austria and South Tyrol
+	ディスコミュージック;ディスコ・ミュージック		0	0	disco music
+	ディスカウントショップ;ディスカウント・ショップ		0	0	discount shop
+	ディスカウンター		0	0	discounter
+	ディスタンスレース;ディスタンス・レース		0	0	distance race
+	デュアルタイムレース;デュアル・タイム・レース		0	0	dual time race (skiing)
+	デュープロセスオブロー;デュー・プロセス・オブ・ロー		0	0	due process of law
+泥浴	でいよく		0	0	mud bath
+	デニッシュ		0	0	Danish (pastry)
+電気鯰	でんきなまず;デンキナマズ		0	1	electric catfish (any species of family Malapteruridae, esp. species Malapterurus electricus)
+	デイサイト;デーサイト		0	0	dacite
+	デーホスピタル;デイホスピタル;デー・ホスピタル;デイ・ホスピタル		0	0	day hospital
+	デッドリフト;デッド・リフト		0	0	dead lift
+	デッドスペース;デッド・スペース		0	0	hard-to-use space (in an apartment, etc.)|dead space (artillery, etc.)|(respiratory) dead space
+	デッドウオーター;デッド・ウオーター		0	0	dead water
+	デッドボールライン;デッドボール・ライン;デッド・ボール・ライン		0	0	dead-ball line (rugby)
+	ディーン		0	0	dean
+	デットサービスレシオ;デット・サービス・レシオ		0	0	debt service ratio
+籵	デカメートル		0	1	decametre; decameter; dekametre; dekameter
+	デカール		0	0	decal; transfer
+	デッキブラシ;デッキ・ブラシ		0	0	deck brush
+	デッキプレート;デッキ・プレート		0	0	deck plate
+	デコラティブ		0	0	decorative
+	ディープスペース;ディープ・スペース		0	0	deep space
+	デフレーター		0	0	deflator
+	デフォッガー		0	0	defogger
+	ディグリーデー;ディグリー・デー		0	0	degree day
+	デヒドロゲナーゼ		0	0	dehydrogenase
+	デミウルゴス		0	0	demiurge
+	デモグラフィー		0	0	demography
+	デリック		0	0	derrick
+	デシケーター		0	0	desiccator
+	デザイナードラッグ;デザイナー・ドラッグ		0	0	designer drug
+	デスクセット;デスク・セット		0	0	desk set
+	デスクトップパソコン;デスクトップ・パソコン		0	0	desktop personal computer
+	デスモソーム;デスモゾーム		0	0	desmosome
+	デスポット		0	0	despot
+	デスティニー		0	0	destiny
+	ディテクティブストーリー;ディテクティブ・ストーリー		0	0	detective story
+	ディテクティブ;ディティクティブ;デテクティブ		0	0	detective
+	デトネーション		0	0	detonation
+	デトックス		0	0	detox
+	デトリタス		0	0	detritus
+	デビトロセラミックス		0	0	devitroceramics
+	デキストラン		0	0	dextran
+	ディクション		0	0	diction
+	ディル		0	0	dill (Anethum graveolens)
+	ディオプター		0	0	diopter
+	ディオラマ		0	0	diorama
+	ディプロマット		0	0	diplomat
+	ディレクターズチェア;ディレクターズチェアー;ディレクターズ・チェア;ディレクターズ・チェアー		0	0	director's chair
+	ディルハム		0	0	dirham
+	ディスククラッチ;ディスク・クラッチ		0	0	disc clutch
+	ディスポーザブル		0	0	disposable
+	ディビジョン		0	0	division
+デュワー瓶	デュワーびん		0	0	Dewar vessel
+	ディコンストラクション		0	0	deconstruction
+	ディインダストリアライゼーション		0	0	deindustrialization
+	デントコーン;デント・コーン		0	0	dent corn (Zea mays indentata); field corn
+	デレギュレーション		0	0	deregulation
+	デューテロン		0	0	deuteron
+	ディスインターミディエーション		0	0	disintermediation
+	デュラルミン		0	0	duralumin
+ディーゼル機関	ディーゼルきかん		0	0	diesel engine
+電離箱	でんりばこ		0	0	ionization chamber
+	ディフェンディング		0	0	defending
+	ディフェンディングゾーン;ディフェンディング・ゾーン		0	0	defending zone
+	デイケアセンター;デーケアセンター;デイケア・センター;デーケア・センター		0	0	day-care center
+	ディマンドプルインフレーション;ディマンド・プル・インフレーション		0	0	demand-pull inflation
+	デリス		0	0	derris (Derris elliptica)
+ディオニュソス的	ディオニュソスてき		0	0	Dionysian
+	ディノサウルス		0	0	dinosaurs
+	ダイノソー;ダイノソア;ディノサウル		0	0	dinosaur
+電気力線	でんきりきせん		0	0	line of electric force
+糧米	りょうまい		0	0	rice (as provisions)
+湧き立つ;涌き立つ	わきたつ	5	0	0	to appear suddenly
+電波銀河	でんぱぎんが		0	0	radio galaxy
+	データホルダー;データ・ホルダー		0	0	copy holder
+	デュナミス		0	0	dynamis (philosophy); dunamis
+電波時計	でんぱどけい		0	0	radio clock
+	ディアボロ		0	0	diabolo
+灯;照射	ともし		0	0	light; lamp|baiting deer with a lighted torch
+電子ピアノ	でんしピアノ		0	0	electronic piano; digital piano
+	デジタルシンセサイザー;デジタル・シンセサイザー		0	0	digital synthesizer
+デジタル信号処理	デジタルしんごうしょり		0	0	digital signal processing; DSP
+デジタルアナログ変換回路;デジタル・アナログ変換回路	デジタルアナログへんかんかいろ		0	0	digital-to-analog converter
+電荷移動錯体	でんかいどうさくたい		0	0	charge-transfer complex
+旧国名	きゅうこくめい		0	0	place names used during the Ritsuryo period
+伝統芸能	でんとうげいのう		0	0	traditional art; traditional performance art
+電磁投射砲	でんじとうしゃほう		0	0	railgun; firearm that uses electromagnetism to propel a projectile
+電磁両立性	でんじりょうりつせい		0	0	electromagnetic compatibility; EMC
+	データシリーズ;データ・シリーズ		0	0	data series
+湧泉;涌泉	ゆうせん		0	0	bubbling spring; gushing spring; fountain
+火鑽り;火切り;燧	ひきり		0	0	hand drilling (to start a fire); hand drill
+火打ち金;火打金;燧鉄	ひうちがね		0	0	striker (triangular piece of steel used with flint to create sparks)
+照合写真	しょうごうしゃしん		0	0	portal film (e.g. in radiotherapy)
+照れ笑い	てれわらい		0	0	embarrassed grin
+電子書籍	でんししょせき		0	0	ebook; e-book; electronic book; digital book
+伝染性軟属腫	でんせんせいなんぞくしゅ		0	0	molluscum contagiosum; viral infection of the skin
+照り渡る	てりわたる	5	0	0	to shine over
+電気音響	でんきおんきょう		0	0	electro-acoustic
+電気音響設備	でんきおんきょうせつび		0	0	electro-acoustic equipment; audio equipment
+電気通信工学	でんきつうしんこうがく		0	0	telecommunications engineering
+電気機械	でんききかい		0	0	electric machine|electro mechanical
+電子郵件	でんしゆうけん		0	0	(an item of) electronic mail (e-mail); e-mail message
+佞む;姧む	かだむ;かたむ	5	0	0	to commit adultery
+僧衆	そうしゅう;そうしゅ		0	0	large number of priests
+出会い系	であいけい		0	0	online dating website
+照準を合わせる	しょうじゅんをあわせる	1	0	0	to set one's sights on; to take aim (at); to have one's mind on
+電郵	でんゆう		0	0	(an item of) electronic mail (e-mail); e-mail message|electronic mail (e-mail) service; electronic mail (e-mail) system
+出業者	でぎょうしゃ		0	0	exporter
+	ディップスティック;ディップ・スティック		0	0	dip stick
+出待ち	でまち		0	0	waiting (e.g. at the stage door) for performers or celebrities to exit
+旧情	きゅうじょう		0	0	old friendship; old sentiments; old feelings
+旧情報	きゅうじょうほう		0	0	old information; given information
+出にくい;出難い	でにくい	i	0	0	can't occur easily; difficult to happen
+伝染性紅斑	でんせんせいこうはん		0	0	erythema infectiosum
+電子ペーパー	でんしペーパー		0	0	electronic paper
+電撃殺虫器	でんげきさっちゅうき		0	0	electric bug killer; insectocutor; insect-o-cutor
+電子撮像機	でんしさつぞうき		0	0	electronic camera
+出歯雀鯛	でばすずめだい;デバスズメダイ		0	1	blue green damselfish (Chromis viridis, a damselfish from the Indo-Pacific); blue-green chromis
+	ディープシークロミス		0	0	deepsea chromis (Chromis abyssicola)
+	ディープリーフクロミス		0	0	deep reef chromis (Chromis delta)
+	デモイセル		0	0	demoiselle (Chromis dispilus)
+古々しい;旧々しい;古古しい;旧旧しい	ふるぶるしい	i	0	0	very old
+電波系	でんぱけい		0	0	somebody who has wild fantasies; someone who hears voices; someone who is crazy
+電鍵	でんけん		0	0	telegraph key (switching device used to send Morse code)
+デンマーク語	デンマークご		0	0	Danish (language)
+	デュメリルオオトカゲ		0	0	Dumeril's monitor (Varanus dumerilii, species of carnivorous monitor lizard from Southeast Asia)
+	デスジャーディンズセイルフィンタン		0	0	Desjardin's sailfin tang (Zebrasoma desjardinii, species of Indian Ocean tang); Indian sail-fin surgeonfish; Red Sea sailfin tang
+	ディテクション		0	0	detection
+電波天文台	でんぱてんもんだい		0	0	radio astronomy observatory
+出養生	でようじょう		0	0	travelling somewhere to improve one's health; travelling somewhere to recuperate
+でかい顔する	でかいかおする	s	0	0	to act self-importantly; to be arrogant; to be high-handed; to puff up
+	ディセンシー		0	0	decency
+泥鏝	でいまん		0	0	plastering trowel
+デリースルタン朝	デリースルタンちょう		0	0	Delhi Sultanate (1206-1527 CE)
+デリー王朝	デリーおうちょう		0	0	Delhi Dynasties; the Mamluk, Khilji, Tughlaq, Sayyid, and Lodi dynasties of India
+出しゃばり	でしゃばり		0	1	being intrusive; intrusive person
+	デカンテーション		0	0	decantation
+伝法灌頂	でんぼうかんじょう		0	0	consecration ritual for the conferral of the status of Acharya (in esoteric Buddhism)
+	デクデク;でくでく		0	0	plump; fat
+出居	いでい;でい		0	0	room that served both as a reception room and as a living room in a Heian-period mansion|temporary sitting place installed in the garden at the imperial court, used on the occasion of archery or sumo ceremonies
+泥塑	でいそ		0	0	unfired clay figurine
+泥絵	どろえ;でいえ		0	0	distemper painting|painting made with gold or silver paint (usu. on a dark background)
+赧顔	たんがん		0	0	blushing (with shyness); flushed face
+照葉;照り葉	てりは		0	0	beautiful shiny autumn leaves
+出女	でおんな		0	0	unlicensed prostitute (Edo period)
+Ｄ;ｄ	ディー;ディ		0	0	D; d|director
+電子写真	でんししゃしん		0	0	electrophotography
+諧和	かいわ;かいか		0	0	gentle mutual affection; harmony|harmony
+泥砂;泥沙	でいさ;でいしゃ		0	0	mud and sand
+	デモティキ;ジモティキ		0	0	demotic (everyday form of modern Greek)
+殿筋	でんきん		0	0	gluteus
+牧会書簡	ぼっかいしょかん		0	0	Pastoral Epistles (i.e. Timothy 1 and 2, Titus)
+電力系統	でんりょくけいとう		0	0	electric power system; electric system; power system
+照射線量	しょうしゃせんりょう		0	0	exposure dose
+電気設備	でんきせつび		0	0	electrical equipment
+電話交換機	でんわこうかんき		0	0	telephone switchboard
+電子楽器	でんしがっき		0	0	electrophone; electronic musical instrument
+伝達手段	でんたつしゅだん		0	0	means of communication; media of communication; organ of communication; tool of communication
+	デフラグメンテーション		0	0	defragmentation
+殿楼	でんろう		0	0	high palace tower
+伝統工芸	でんとうこうげい		0	0	traditional craft; traditional handicrafts
+田鼠化して鶉となる	でんそかしてうずらとなる		0	0	time when moles transform into quails (second climate of the third month)
+田鼠	でんそ		0	0	mole
+電力量	でんりょくりょう		0	0	electric energy
+顧問官	こもんかん		0	0	councillor; councilor
+顧み	かえりみ		0	0	looking back|reflecting; reconsidering|consideration; concerning oneself
+	ディファレンシャル;ディファレンシアル		0	0	differential
+電磁単位	でんじたんい		0	0	electromagnetic unit; emu
+電話注文	でんわちゅうもん		0	0	telephone order
+電磁スペクトル	でんじスペクトル		0	0	electromagnetic spectrum
+電波源	でんぱげん		0	0	radio source
+電波天体	でんぱてんたい		0	0	radio star
+電気盆	でんきぼん		0	0	electrophorus
+電気的除細動	でんきてきじょさいどう		0	0	electrical cardioversion; electrical defibrillation
+電気泳動法	でんきえいどうほう		0	0	electrophoresis
+電気ギター	でんきギター		0	0	electric guitar
+電気ドリル	でんきドリル		0	0	electric drill
+電撃療法	でんげきりょうほう		0	0	electroshock therapy
+電子装置	でんしそうち		0	0	electronic equipment
+電子デバイス	でんしデバイス		0	0	electronic device
+電子戦	でんしせん		0	0	electronic warfare
+電子工業	でんしこうぎょう		0	0	electronics industry
+電子増倍管	でんしぞうばいかん		0	0	electron multiplier
+電子光学	でんしこうがく		0	0	electron optics
+電子レンズ	でんしレンズ		0	0	electron lens
+電子ボルト	でんしボルト		0	0	electron volt; electronvolt; eV
+電圧降下	でんあつこうか		0	0	voltage drop
+電信技手	でんしんぎしゅ		0	0	telegraph operator; telegraphist; telegrapher
+電位計	でんいけい		0	0	electrometer
+	デメニギス		0	0	barreleye (Macropinna microstoma)
+桧扇貝	ひおうぎがい;ヒオウギガイ		0	1	noble scallop (Chlamys nobilis)
+	デュープロセス;デュー・プロセス		0	0	due process
+電車通り	でんしゃどおり		0	0	street with streetcar tracks; street with a tram line
+電気炊飯器	でんきすいはんき		0	0	electric rice-cooker
+デルタ波	デルタは		0	0	delta wave
+顧客リスト	こきゃくリスト		0	0	client list; customer list
+田舎人	いなかびと;いなかじん;いなかうど;でんしゃじん		0	0	country dweller
+電気抵抗計	でんきていこうけい		0	0	ohmmeter; electrical resistance meter
+電子産業	でんしさんぎょう		0	0	electronics industry
+デカ尻	デカじり		0	0	large ass; large arse; big bum; big butt
+	でもしか		0	0	for lack of anything better to do
+でもしか先生	でもしかせんせい		0	0	someone who became a teacher for lack of anything better to do
+電気けいれん療法;電気痙攣療法	でんきけいれんりょうほう		0	0	electroconvulsive therapy; ECT
+伝説上	でんせつじょう		0	0	legendary; fabled; fabulous
+湧き;涌き	わき		0	0	welling (up); gushing forth (of water); springing out; surging|appearing (esp. suddenly)|frothing of water (due to an advancing school of fish)
+電灯線	でんとうせん		0	0	electrical light wiring
+電話盗聴	でんわとうちょう		0	0	phone tapping; wiretap
+伝統音楽	でんとうおんがく		0	0	traditional music
+デジタル録音	デジタルろくおん		0	0	digital recording
+	デジタルレコーディング;デジタル・レコーディング		0	0	digital recording
+出来レース	できレース		0	0	fixed game; bid-rigging; put-up job; contest in which the victor is practically known beforehand (e.g. due to unfair conditions or an obvious difference in strength)
+泥酔状態	でいすいじょうたい		0	0	state of drunkenness; (in a) fuddle
+電波妨害	でんぱぼうがい		0	0	(electronic) jamming
+電源車	でんげんしゃ		0	0	vehicle-mounted electricity generator (e.g. for filming, emergencies, etc.)|power-generating railway car (e.g. for air-conditioning on a non-electric train)
+旧帝国大学	きゅうていこくだいがく		0	0	former imperial university
+旧帝大	きゅうていだい		0	0	former imperial university
+出場所	でばしょ		0	0	one's time (e.g. to go on stage); one's turn|source; origin; place of production
+	ディスカレッジ		0	0	discouragement|to discourage; to be discouraged
+電源異常	でんげんいじょう		0	0	power failure
+出語り	でがたり		0	0	onstage appearance of the jōruri musicians and chanters (in kabuki)
+出禁	できん		0	0	ban on entering a building, venue, etc.
+電気ブラン	でんきブラン;デンキブラン		0	0	Denki Bran (brand name); cocktail of brandy, gin, wine, curacao and herbs
+ＤＩ	ディーアイ		0	0	diffusion index|discomfort index|drug information
+旧石器文化	きゅうせっきぶんか		0	0	Palaeolithic culture; Paleolithic culture
+旧仮名;旧かな	きゅうかな		0	0	old kana orthography (used before 1946 reform); historical kana orthography
+Ｄデー;Ｄデイ	ディーデー=Ｄデー;ディーデイ=Ｄデイ		0	0	D-Day
+デカ長	デカちょう		0	0	police sergeant
+	デグー		0	0	degu (Octodon spp.)
+デュラム粉	デュラムこ		0	0	durum flour
+出鼻をくじく;出鼻を挫く;出端をくじく;出端を挫く;出ばなをくじく;出ばなを挫く;出はなをくじく;出はなを挫く	でばなをくじく=出鼻をくじく,出鼻を挫く,出端をくじく,出端を挫く,出ばなをくじく,出ばなを挫く;ではなをくじく=出鼻をくじく,出鼻を挫く,出端をくじく,出端を挫く,出はなをくじく,出はなを挫く	5	0	0	to spoil someone's start; to kill someone's enthusiasm; to take the wind out of someone's sails
+ＤＮＡ修復	ディーエヌエーしゅうふく		0	0	DNA repair
+ＤＮＡ修復酵素	ディーエヌエーしゅうふくこうそ		0	0	DNA repair enzyme
+電子捕獲	でんしほかく		0	0	electron capture
+	デンドライト		0	0	dendrite
+出囃子	でばやし		0	0	on-stage performance by musicians in a kabuki play|shamisen accompaniment when a performer (esp. a rakugo story teller) appears on stage
+出洲;出州	でず;です		0	0	spit (of land)
+電話履歴	でんわりれき		0	0	call log; call history
+電子制御ブレーキシステム	でんしせいぎょブレーキシステム		0	0	electronic brakeforce distribution; electronic brakeforce limitation; EBD; EBFD
+電子制御	でんしせいぎょ		0	0	electronic control
+僧伽藍摩	そうがらんま;そうぎゃらんま		0	0	Buddhist convent or monastery
+	ディッキンソニア		0	0	Dickinsonia; genus of an extinct group of animals
+	デブス		0	0	fat and ugly person; overweight and homely
+	デリケートゾーン;デリケート・ゾーン		0	0	female genital area
+	ディバタグ		0	0	dibatag (Ammodorcas clarkei); Clarke's gazelle
+顧客層	こかくそう		0	0	customer base; constituency; customer segment; patron base
+	デジタルアニメ;デジタル・アニメ		0	0	digital animation; non-cel animation
+電鐘	でんしょう		0	0	electric signal bell (esp. at railway crossings)
+デオキシコール酸	デオキシコールさん		0	0	deoxycholic acid
+	デマンドレスポンス;デマンド・レスポンス		0	0	demand response; DR
+	ディアマン		0	0	diamond
+	ドゥルセデレチェ;デルセデリッチ;ドルセデレチェ;ドゥルセ・デ・レチェ;デルセ・デ・リッチ;ドルセ・デ・レチェ		0	0	dulce de leche; dessert created by heating sweetened milk to caramelize its sugar
+電磁シャワー	でんじシャワー		0	0	cascade shower; electromagnetic shower
+電子シャワー	でんしシャワー		0	0	cascade shower; electron shower
+照葉樹林文化	しょうようじゅりんぶんか		0	0	East Asian evergreen forest culture (theory)
+勧奨退職	かんしょうたいしょく		0	0	retirement at the behest of one's employer
+	ディボース		0	0	divorce
+	ディナーショー;ディナー・ショー		0	0	dinner theater; dinner and a show
+電信売相場	でんしんうりそうば		0	0	telegraphic transfer selling (currency rate); TTS
+電信買相場	でんしんかいそうば		0	0	telegraphic transfer buying (currency rate); TTB
+ｄｉｓ	ディス		0	0	diss; dissing; disrespect
+では無かろうか	ではなかろうか		0	1	is it not so?
+出ておいで;出てお出で	でておいで		0	0	come out!; where are you?
+	ディスコミュニケーション		0	0	communication failure
+	でら;どら;でれ		0	0	very; awfully; exceedingly
+電車道	でんしゃみち		0	0	street with tramline; railroad track|railroading the opponent straight out of the ring
+電気バリカン	でんきバリカン		0	0	electric clipper; electric hair clipper
+慧日	えにち		0	0	sun of wisdom; Buddha's or Bodhisattva's limitless light of wisdom
+電気楽器	でんきがっき		0	0	electric musical instrument; electrical instrument
+	デジ		0	0	digital; digi-
+デジタル一眼レフカメラ	デジタルいちがんレフカメラ		0	0	digital single-lens reflex camera
+電話を返す	でんわをかえす	5	0	0	to return a call
+出かかる;出掛かる;出懸かる;出掛る;出懸る	でかかる	5	0	0	to just appear; to be half out; to be on the tip of one's tongue
+電脳空間	でんのうくうかん		0	0	cyberspace
+電気柵;電気さく	でんきさく		0	0	electric fence
+恵;慧	え		0	0	wisdom; enlightenment|prajñā (one of the three divisions of the noble eightfold path); wisdom
+ＤＶ	ディーブイ		0	0	domestic violence
+伝写	でんしゃ		0	0	copying and transmitting a text
+	デンチャー		0	0	denture
+電磁力	でんじりょく		0	0	electromagnetic force
+電動ガン	でんどうガン		0	0	electric airsoft gun
+伝達性海綿状脳症	でんたつせいかいめんじょうのうしょう		0	0	transmissible spongiform encephalopathy; TSE
+デカ盛り;デカ盛	デカもり		0	0	extremely large portion
+	デジボル;ディジボル		0	0	digital voltmeter
+デビュー作	デビューさく		0	0	one's first work; debut work
+殿堂入り	でんどういり		0	0	being inducted into a hall of fame
+出しな	でしな		0	0	about to leave; about to start out
+出かした;出来した	でかした		0	1	well done; good job
+では無さそう	ではなさそう		0	1	does not seem (to be)
+出ず入らず	でずいらず		0	0	neither gain nor loss; neither too much nor too little
+	デコる	5	0	0	to decorate; to prettify; to attach a decorative sticker, cover, bauble, etc. to a cell phone, notebook, slippers, etc.
+	ディスクレ		0	0	discrepancy (esp. in shipping documentation)
+	ディスクレパンシー		0	0	discrepancy
+	ディスクレション		0	0	discretion
+	ディブク		0	0	dybbuk
+凸凹コンビ	でこぼこコンビ		0	0	odd couple; incongruous couple
+	ディップソース;ディップ・ソース		0	0	dipping sauce; dip sauce; dip
+田舎	でんしゃ;でんじゃ		0	0	country; country home
+照らし出す;照らしだす	てらしだす	5	0	0	to illuminate; to shine a light on; to light up
+デザイナーズ家具	デザイナーズかぐ		0	0	furniture designed by individual designer
+	デスボイス;デスヴォイス;デス・ボイス;デス・ヴォイス		0	0	death growl; death metal vocals
+デス声	デスごえ		0	0	death growl; death metal vocals
+	デフォ		0	0	default
+伝統食	でんとうしょく		0	0	traditional food; ancestral food
+電気石	でんきせき		0	0	tourmaline
+	デバンニング;デバニング		0	0	unloading goods from a container truck
+電磁的記録	でんじてききろく		0	0	electromagnetic record
+電波占有率	でんぱせんゆうりつ		0	0	(radio) channel occupancy
+電気風呂	でんきぶろ		0	0	denkiburo; bath which includes an electric current, allegedly for health reasons
+	デレる;でれる	1	0	0	to act lovestruck; to be fawning; to act affectionate
+	でれつく	5	0	0	to idle; to laze; to be slovenly|to flirt; to philander; to womanize
+電子版	でんしばん		0	0	electronic edition; online edition
+	デコ		0	0	decoration; ornamental item|decompensated congestive heart failure
+	デコチャリ		0	0	bicycle custom-fitted with an ornate, box-shaped body; art bike
+	デコレーションチャリンコ;デコレーション・チャリンコ		0	0	bicycle custom-fitted with an ornate, box-shaped body; art bike
+	デコレーショントラック;デコレーション・トラック		0	0	showily decorated truck (e.g. chrome, air-brushed pictures, colored lights); art truck
+	デーハー		0	0	showy; loud; gay; flashy
+	デカブツ;でかぶつ		0	0	huge; enormous; great big
+	デイホーム;デーホーム;デイ・ホーム;デー・ホーム		0	0	day-care center (usu. for the elderly) (centre); day center
+	デプロイ		0	0	deployment; deploying
+	デプロイメント		0	0	deployment
+	デカマラ		0	0	big dick; large cock
+電波料	でんぱりょう		0	0	television air time cost (for commercials); broadcast fee
+旧太陽暦	きゅうたいようれき		0	0	Julian calendar
+電纜;電らん	でんらん		0	1	(electrical) cable; power cable
+出玉;出球	でだま		0	0	ball won in a game of pachinko
+デカ目	デカめ		0	0	"large eyes" look (makeup technique)
+	ですです		0	0	that's right; that's so
+	ディーテイリング		0	0	detailing (auto, pharmaceutical)
+出っ鼻;出っ端	でっぱな		0	0	projecting part (of a headland, etc.)|moment of departure; (on the) point of going out|outset; start; beginning
+電子探知器	でんしたんちき		0	0	electronic locator; metal detector
+電力ケーブル	でんりょくケーブル		0	0	power cable
+電話代	でんわだい		0	0	telephone bill; telephone rate
+泥漿	でいしょう		0	0	slurry; slip
+	デパガ		0	0	department store salesgirl
+電子債権	でんしさいけん		0	0	electronically recorded monetary claims (system for facilitating business loans)
+旧情を温める	きゅうじょうをあたためる	1	0	0	to renew an old friendship
+ＤＮＡバーコーディング	ディーエヌエーバーコーディング		0	0	DNA barcoding
+ＤＮＡシークエンシング	ディーエヌエーシークエンシング		0	0	DNA sequencing
+ＤＮＡ型鑑定	ディーエヌエーがたかんてい		0	0	DNA test
+出口戦略	でぐちせんりゃく		0	0	exit strategy
+電マ	でんマ		0	0	electric massager|electronic money
+電気マッサージ器	でんきマッサージき		0	0	electric massager
+	ディジーズ		0	0	disease
+	ディジェスティフ;ディジェスチフ		0	0	digestif; digestive
+電子地図	でんしちず		0	0	digital map; electronic map
+	であれば;でれば		0	0	if it is the case that ...
+電解研磨	でんかいけんま		0	0	electrolytic polishing; electro-polishing; electrolytic grinding; electrolytic machining
+出来かねる;出来兼ねる	できかねる	1	0	1	to be unable to do; to find something difficult to do
+電話通信	でんわつうしん		0	0	telephony; telephone communication
+	デジタルサイネージ;デジタル・サイネージ		0	0	digital signage display; electronic billboard; digital signage system
+寧静	ねいせい		0	0	calmness; peacefulness; tranquility
+	デング		0	0	dengue (fever)
+デング出血熱	デングしゅっけつねつ		0	0	dengue hemorrhagic fever; DHF
+	デングウイルス;デング・ウイルス		0	0	dengue virus; DENV
+で無い	でない	i	0	1	is not; am not; are not
+では無い	ではない	i	3	1	is not; am not; are not
+ＤＮＡチップ	ディーエヌエーチップ		0	0	DNA chip
+ＤＮＡバーコード	ディーエヌエーバーコード		0	0	DNA barcode
+ＤＮＡフィンガープリント法	ディーエヌエーフィンガープリントほう		0	0	DNA fingerprinting
+出来れば	できれば		0	1	if possible
+電影	でんえい		0	0	movie; film
+	でしょうか		3	0	don't you think?; indicates question
+伝家の宝刀;殿下の宝刀	でんかのほうとう		0	0	one's last resort; trump card|treasured family sword
+電磁流体力学	でんじりゅうたいりきがく		0	0	magnetohydrodynamics
+出来役	できやく		0	0	scoring combination made with captured cards; meld
+伝記映画	でんきえいが		0	0	biographical film; biographical movie; biopic
+	デジュール;デジュリ;デ・ジュール;デ・ジュリ		0	0	de jure
+	デジュールスタンダード;デジュリスタンダード;デジューレスタンダード;デジュレスタンダード;デ・ジュールス・タンダード;デ・ジュリ・スタンダード;デ・ジューレ・スタンダード;デ・ジュレ・スタンダード		0	0	de jure standard
+	ディアレクティーク		0	0	dialectic; dialectics
+	デギュスタシオン		0	0	dégustation; tasting menu
+凧糸	たこいと		0	0	kite string
+顧問契約	こもんけいやく		0	0	consulting agreement; advisory contract
+照れ	てれ		0	0	abashment; bashfulness
+ディリクレ分布	ディリクレぶんぷ		0	0	Dirichlet distribution
+ディリクレ級数	ディリクレきゅうすう		0	0	Dirichlet series
+	デシマルタブ;デシマル・タブ		0	0	decimal tab
+電装盤	でんそうばん		0	0	circuit box
+電装	でんそう		0	0	fitting (electrical equipment); wiring
+巧まざる	たくまざる		0	0	natural; artless; guileless
+伝統医学	でんとういがく		0	0	traditional medicine
+	ディッシャー		0	0	scoop (icecream, mashed potato, etc.)
+出来年	できどし		0	0	year of good crops; fruitful year; vintage year
+	デジタルパーマ;デジタル・パーマ		0	0	digital perm; hot perm; perm using hot rods regulated by a machine with a digital display
+ＤＸ	ディーエックス		0	0	deluxe
+ＤＸコード	ディーエックスコード		0	0	DX code
+	デフロスト		0	0	defrosting; defrost; defogging
+虧盈	きえい		0	0	waning and waxing (usu. of the moon)
+	ディープラーニング;ディープ・ラーニング		0	0	deep learning; deep machine learning
+田字草	でんじそう;デンジソウ		0	1	European waterclover (Marsilea quadrifolia); pepperwort; water shamrock
+	デンタルダム;デンタル・ダム		0	0	dental dam; rubber dam
+電気工事	でんきこうじ		0	0	electrical work
+電気工事士	でんきこうじし		0	0	licensed electrician
+電気技師	でんきぎし		0	0	electrical engineer; electrician
+	ディフェンシブ		0	0	defensive
+	ディフェンド		0	0	defence; defense
+	ディレクション;ダイレクション		0	0	direction
+電車区	でんしゃく		0	0	railcar depot; train depot
+電磁波過敏症	でんじはかびんしょう		0	0	electromagnetic hypersensitivity; EHS; electro-sensitivity; electrohypersensitivity
+電気あんま	でんきあんま		0	0	gas pedal; pressing one's foot on the genitals of a supine person while pulling on their feet
+	デリ		0	0	delicatessen|delivery
+	デジカム;ディジカム		0	0	digicam
+	デジタルデータ;デジタル・データ		0	0	digital data
+	ディミニッシュ		0	0	diminished chord; diminished triad
+	デスメタル;デス・メタル		0	0	death metal
+顧客関係管理	こきゃくかんけいかんり		0	0	customer relationship management; CRM
+電磁波爆弾	でんじはばくだん		0	0	electromagnetic bomb
+	デジパチ		0	0	digital pachinko; deji pachi; pachinko machine with a screen showing play scores
+	デブちん;でぶちん;デブチン		0	0	fatso; chub; jelly-bean
+電磁気力	でんじきりょく		0	0	electromagnetic force
+電話口に出る	でんわぐちにでる	1	0	0	to make a phone call; to answer the phone
+	ディーバ;ディーヴァ		0	0	diva
+	ディッシュ		0	0	dish|parabolic antenna
+デジタル化権	デジタルかけん		0	0	digital rights; digitization rights; right to digitize a work
+旧札	きゅうさつ		0	0	old bank note; former bank note
+電動車	でんどうしゃ		0	0	electric-powered rail motor; railcar
+	デートコース;デート・コース		0	0	route for a date; course of activities for dating couples
+	デスペラード		0	0	desperado; outlaw
+ディズニー化	ディズニーか		0	0	Disneyfication
+電磁的	でんじてき		0	0	electromagnetic
+デモ活動	デモかつどう		0	0	demonstration; protest
+デモ割	デモわり		0	0	discount aimed specifically at those attending a demonstration
+	てる;でる	1	0	0	to be ...-ing; to have been ...-ing
+	てく;でく	5	0	0	to continue
+Ｄスイッチ	ディースイッチ		0	0	intermediate switch (UK); crossover switch (UK); four-way switch (US)
+	でっしゃろう		0	0	right?; don't you think?; don't you agree?
+	デイトリッパー		0	0	alpha-methyltryptamine; AMT|daytripper
+電話番	でんわばん		0	0	phone duty; being on call
+電磁誘導充電	でんじゆうどうじゅうでん		0	0	inductive charging
+	でっせ		0	0	I assure you it is
+	デジタルアナログ;デジタル・アナログ		0	0	digital-analog (e.g. watch, conversion)
+電波ジャック	でんぱジャック		0	0	frequency hijacking; broadcast signal intrusion
+旧皇族	きゅうこうぞく		0	0	Old Imperial Family; former Imperial family; eleven former houses of the Imperial Family stripped of membership in 1947
+電撃戦	でんげきせん		0	0	blitzkrieg; lightning war
+旧車	きゅうしゃ		0	0	old car; classic car; old motorcycle; classic motorcycle
+旧車会;旧車會	きゅうしゃかい		0	0	classic vehicle club (cars, motorcycles); antique vehicle club|biker group in which members ride customized classic motorcycles
+電話リクエスト	でんわリクエスト		0	0	phone in request (e.g. calling a radio station to request a song)
+電リク	でんリク		0	0	phone in request (e.g. calling a radio station to request a song)
+デジタル書籍	デジタルしょせき		0	0	digital book; electronic book; e-book
+電気通信事業者	でんきつうしんじぎょうしゃ		0	0	telecommunications carrier; telecommunications operator; telephone service provider
+	デカフェ;ディカフェ;ディカフ;ディキャフ		0	0	decaf; decaffeinated coffee; decaffeinated
+電子配置	でんしはいち		0	0	electron configuration
+	ディッキー		0	0	dickey (garment); dicky; dickie; tuxedo front
+電照菊	でんしょうぎく		0	0	chrysanthemum grown with artificial light
+	デネブ		0	0	Deneb (star in the constellation Cygnus); Alpha Cygni
+	ダイモス;デイモス		0	0	Deimos (moon of Mars)
+	ディアーナ;ディーアーナ;ディアナ;ダイアナ		0	0	Diana (Roman goddess)
+電卓を叩く	でんたくをたたく	5	0	0	to use a calculator|to calculate cost-benefit; to calculate profitability
+伝統ある	でんとうある		0	0	long-established; old-established; traditional
+巧詐は拙誠に如かず	こうさはせっせいにしかず		0	0	better shoddy and sincere than clever and deceptive
+電気磁気学	でんきじきがく		0	0	electromagnetism (usu. in engineering)
+	デルマドローム		0	0	dermadrome
+	デスクワゴン;デスク・ワゴン		0	0	desk pedestal
+電波塔	でんぱとう		0	0	radio tower
+	ディップス		0	0	dips (exercise)
+	デューベリー		0	0	dewberry
+電気除細動器	でんきじょさいどうき		0	0	defibrillator; cardioverter
+電子タバコ;電子たばこ;電子煙草	でんしタバコ=電子タバコ;でんしたばこ=電子たばこ,電子煙草		0	0	electronic cigarette; e-cigarette
+電解水	でんかいすい		0	0	electrolysed water
+出ハケ	でハケ		0	0	getting on and off stage
+出足払い	であしばらい;であしはらい		0	0	advancing foot sweep
+伝書	でんしょ		0	0	book or scroll that has been handed down through generations; book of secrets|delivering a letter
+電波工学	でんぱこうがく		0	0	radio-frequency engineering
+	デザインパーマ;デザイン・パーマ		0	0	cold perm; cold wave
+電波高度計	でんぱこうどけい		0	0	radio altimeter
+出オチ;出落ち	でオチ=出オチ;でおち=出落ち		0	0	getting big laughs just from appearing on the stage (or screen, etc.)
+鱧も一期、海老も一期;鱧も一期海老も一期	はももいちごえびもいちご		0	0	all men are alike; all lives are alike; all men live and die; we all bleed the same
+	ディズニーランド		0	0	Disneyland
+	ダマスカス;ダマスクス;ディマシュク		0	0	Damascus (Syria); Dimashq
+データベース検索	データベースけんさく		0	0	database search; database retrieval
+デビュー戦	デビューせん		0	0	debut match; debut fight; debut race
+ＤＫ	ディーケー		0	0	eat-in-kitchen; combination kitchen-dining room|dropkick (rugby)
+電凸;電突	でんとつ		0	0	flooding a company, organization etc. with phone complaints (usu. loosely organized on anonymous online message boards)
+デジタル通貨	デジタルつうか		0	0	digital currency
+	ディナータイム		0	0	dinnertime; dinner time
+ＤＶ夫	ディーブイおっと		0	0	(physically) abusive husband; wife beater
+湧かす;涌かす	わかす	5	0	0	to breed (e.g. maggots); to let breed
+	デスマーチ;デス・マーチ		0	0	death march|death march (in software development); crunch
+Ｄ型肝炎	ディーがたかんえん		0	0	hepatitis D
+電書	でんしょ		0	0	electronic book; e-book; ebook
+電動スクーター	でんどうスクーター		0	0	electric scooter
+電源が入る	でんげんがはいる	5	0	0	to be powered on; to be turned on
+ディンカ族	ディンカぞく		0	0	Dinka people
+ディンカ語	ディンカご		0	0	Dinka (language)
+	でちゅ;でちゅー;でふ		0	0	be; is
+デモ参加者	デモさんかしゃ		0	0	demonstrator; marcher; picketer
+デコ助;でこ助;凸助	デコすけ=デコ助;でこすけ=でこ助,凸助;デコスケ		0	1	big forehead; fivehead; asshole
+電波障害	でんぱしょうがい		0	0	electromagnetic interference; radio interference
+デジタル誘拐	デジタルゆうかい		0	0	digital kidnapping
+	デイユース;デイ・ユース		0	0	day use (of a hotel room, etc.)
+	ディスプレイラック;ディスプレイ・ラック		0	0	display rack
+	デスクチェア;デスク・チェア		0	0	desk chair; office chair; computer chair
+僧階	そうかい		0	0	rank (of a monk)
+電気バス	でんきバス		0	0	electric bus
+巧遅は拙速に如かず	こうちはせっそくにしかず		0	0	it's better to be rough and ready than slow and elaborate
+	データサイエンティスト;データ・サイエンティスト		0	0	data scientist
+	データアナリスト;データ・アナリスト		0	0	data analyst
+寧夏回族自治区	ねいかかいぞくじちく		0	0	Ningxia Hui Autonomous Region (China)
+	デリートキー;デリート・キー		0	0	delete key
+	デートレイプドラッグ;デート・レイプ・ドラッグ		0	0	date rape drug
+電子ビーム	でんしビーム		0	0	electron beam
+ＤＥＮ	デン		0	0	den; small room
+	デン		0	0	den; wild animal dwelling|den (e.g. of thieves); hiding place; hideout|den; small snug room
+デポ剤	デポざい		0	0	depot (drug)
+ＤＮ	ディーエヌ		0	0	downstairs
+出職	でしょく		0	0	job that requires traveling to work sites (e.g. repairman, gardener)
+	デジタルシネマ;デジタル・シネマ		0	0	digital cinema
+出たがり	でたがり		0	0	attention seeking; publicity seeking|attention seeker; publicity seeker
+ディラン効果	ディランこうか		0	0	stuck song syndrome (esp. fragment of a song)
+電子ライター	でんしライター		0	0	electronic lighter; piezoelectric lighter
+電気ケトル	でんきケトル		0	0	electric kettle
+	デザートビール;デザート・ビール		0	0	dessert beer
+	ディリ;ジリ		0	0	Díli (East Timor)
+	デンハーグ;デン・ハーグ		0	0	The Hague (Netherlands)
+電子データ	でんしデータ		0	0	electronic data
+電気事業法	でんきじぎょうほう		0	0	Electricity Business Act
+電気用品安全法	でんきようひんあんぜんほう		0	0	Electrical Appliance and Material Safety Act
+電気通信回線	でんきつうしんかいせん		0	0	telecommunication line
+	デザートコース;デザート・コース		0	0	dessert (course of a meal)|multi-item dessert menu; multi-plate dessert
+	デセール		0	0	dessert
+	デジタルチケット;デジタル・チケット		0	0	digital ticket
+	デジチケ		0	0	digital ticket
+デジタル遺品	デジタルいひん		0	0	digital estate
+ＤＮＳスプーフィング	ディーエヌエススプーフィング		0	0	DNS spoofing
+	ディフューザー		0	0	diffuser
+牧場主	ぼくじょうしゅ		0	0	rancher; cattleman; person who owns or runs a ranch
+	デジタルネイティブ;デジタル・ネイティブ		0	0	digital native; person who has grown up in the age of computers, the Internet, etc.
+出丸	でまる		0	0	small castle projecting from a larger castle; tower projecting from a larger castle
+ＤＩＤ	ディーアイディー		0	0	densely inhabited district; DID
+	でしたら		0	0	if it's the case
+出和了り;出アガリ;出和がり	であがり=出和了り,出和がり;でアガリ=出アガリ;デアガリ		0	0	winning from another's discarded tile
+電話インタビュー	でんわインタビュー		0	0	phone interview; telephone interview
+データ化	データか		0	0	digitization; digitalization
+ＤＩＹ	ディーアイワイ		0	0	DIY; do-it-yourself
+泥酔者	でいすいしゃ		0	0	drunk; drunken person; drunkard
+	ディープフェイク		0	0	deepfake; deep fake
+電子キー	でんしキー		0	0	electronic key (doors, etc.)|electronic cipher
+	てよ;でよ;ってよ		0	0	expresses a firm view or feeling|please ...; would you ...
+電話突撃	でんわとつげき		0	0	flooding a company, organization etc. with phone complaints (usu. loosely organized on anonymous online message boards)
+	ディープウェブ;ディープ・ウェブ		0	0	deep web; invisible web
+	ディクディク		0	0	dik-dik (small antelope of the genus Madoqua)
+	デジタルマネー		0	0	digital money; electronic money
+電子ビザ	でんしビザ		0	0	electronic visa; eVISA
+電子査証	でんしさしょう		0	0	electronic visa; eVISA
+巧	こう		0	0	skilfulness; skillfulness; cleverness
+電子カルテ	でんしカルテ		0	0	electronic health record; electronic medical record
+旧訓	きゅうくん		0	0	former reading (of kanji, classical Chinese, etc.)|ancient teachings
+ディベヒ語	ディベヒご		0	0	Maldivian (language); Dhivehi
+	デュース;ジュース		0	0	deuce (tennis, cards, dice, etc.)
+臀裂	でんれつ		0	0	intergluteal cleft; natal cleft; cluneal cleft
+伝持の八祖	でんじのはっそ		0	0	the eight doctrinal patriarchs who expounded the teachings (Nagarjuna, Nagabodhi, Vajrabodhi, Amoghavajra, Yi Xing, Huigo and Kukai) (in Shingon)
+伝助	でんすけ;デンスケ		0	0	roulette-like street gambling|portable tape-recorder (used by reporters)
+伝助賭博;デンスケ賭博	でんすけとばく=伝助賭博;デンスケとばく=デンスケ賭博		0	0	deceptive betting game (such as the shell game); street fraud; trickery|densuke; roulette-like deceptive street gambling
+泥象	でいしょう		0	0	clay figure (buried with the dead in ancient China); earthen statue
+牧	ぼく		0	0	regional governor in ancient China
+旧著	きゅうちょ		0	0	old work; old book; previously published book
+	ディグる	5	0	0	to look for (esp. music); to dig through
+でんぐり返し	でんぐりがえし		0	0	somersault; tumble; roll
+	デザイナーベビー;デザイナーベイビー;デザイナー・ベビー;デザイナー・ベイビー		0	0	designer baby
+照明効果	しょうめいこうか		0	0	lighting effects
+	デボス		0	0	deboss; debossing
+出羽	でわ;いでわ		0	0	Dewa (former province located in present-day Yamagata and Akita prefectures)
+	ディレクターズカット;ディレクターズ・カット		0	0	director's cut
+電話台	でんわだい		0	0	telephone table; telephone stand
+電話を入れる	でんわをいれる	1	0	0	to telephone; to call in; to ring in; to contact by phone
+	ディスコース		0	0	discourse
+	ディッシュウォッシャー;ディッシュ・ウォッシャー		0	0	dishwasher; dishwashing machine
+	ディプロマシー		0	0	diplomacy
+	デイタイム		0	0	daytime
+	デカスロン		0	0	decathlon
+	デカルコマニア		0	0	decalcomania
+ｄボタン	ディーボタン		0	0	d button; data button; button on a TV remote control for accessing programme information, weather, traffic, etc.
+	デッドスロー		0	0	reeling in a lure very slowly (in fishing)|idle speed (of a boat)
+	ディスコード		0	0	discord
+勧善	かんぜん		0	0	rewarding good deeds
+勧懲	かんちょう		0	0	rewarding good and punishing evil
+伝教	でんぎょう;でんきょう		0	0	missionary work (esp. Buddhist); preaching
+デジタル庁	デジタルちょう		0	0	Digital Agency (administration digitization program by the Suga administration)
+ＤＩＧ	ディグ		0	0	disaster imagination game; disaster simulation exercise; DIG
+デンマーク王国	デンマークおうこく		0	0	Kingdom of Denmark
+久離;旧離	きゅうり		0	0	removal of dissolute sons from the family register (Edo period)
+	デジタルクーポン;デジタル・クーポン		0	0	digital coupon; digital voucher
+桧笠;檜笠;ひのき笠;檜木笠;桧木笠	ひのきがさ;ひがさ=桧笠,檜笠		0	0	conical hat
+旧蔵者	きゅうぞうしゃ		0	0	former owner (e.g. of a collection)
+電子書籍リーダー	でんししょせきリーダー		0	0	e-reader; e-book reader
+電子ブックリーダー	でんしブックリーダー		0	0	e-reader; e-book reader
+	デモイン;デ・モイン		0	0	Des Moines
+	ディスライク		0	0	dislike (on social media)
+データ中継衛星	データちゅうけいえいせい		0	0	data relay satellite; DRS
+電商	でんしょう		0	0	electrical goods merchandising (often in company names)
+	デジタルトランスフォーメーション;デジタル・トランスフォーメーション		0	0	digital transformation
+電車酔い	でんしゃよい		0	0	train sickness; motion sickness on a train
+	デカール;デカアール		0	0	decare (10 ares; 1000 sq. metres)
+デジタルミレニアム著作権法	デジタルミレニアムちょさくけんほう		0	0	Digital Millennium Copyright Act; DMCA
+電気モーター	でんきモーター		0	0	electric motor
+電動モーター	でんどうモーター		0	0	electric motor
+伝本	でんぽん		0	0	existing manuscript; extant copy; manuscript handed down from the past
+伝存	でんそん		0	0	to be handed down from antiquity
+おだまき蒸し;小田巻蒸し;苧環蒸し;小田巻蒸;苧環蒸	おだまきむし		0	0	odamaki mushi; egg custard dish on a base of udon noodles
+旧遊	きゅうゆう		0	0	former visit|friend one used to play with; old friend
+ディラックの海	でぃらっくのうみ		0	0	Dirac Sea
+	ジジム;ディディミアム;ジジミウム		0	0	didymium
